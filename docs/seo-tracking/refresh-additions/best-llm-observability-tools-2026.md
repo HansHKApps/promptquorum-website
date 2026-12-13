@@ -1,0 +1,557 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- LangSmith alternatives open source
+- **Our default pick for most production teams is Langfuse: free to self-host with broad framework coverage. LangSmith fits LangChain and LangGraph stacks, from $39 per seat per month. Helicone still works as a one-line proxy from $79 a month, but it changed owners twice in 2026, so check its roadmap 
+- **Langfuse for flexibility and self-hosting, LangSmith if you are already on LangChain, Helicone if you want cost visibility with a one-line integration, and PromptLayer only if you need prompt versioning rather than full observability.** The choice is mostly structural: LangSmith and Langfuse instr
+- **Best overall:** Langfuse — 
+-  stars, free self-hosting, broadest integrations, but check the Enterprise feature gate first
+- **Proxy option:** Helicone — one line of code, free for 10,000 requests then $79/mo, but owned by Experiential Labs since late 2026
+- Alternatives and switching
+-  GitHub stars, the largest open-source footprint here. Cloud Hobby is free with 50,000 units a month, 30 days of data access and 2 users; Core is $29/mo with 100,000 units and unlimited users; Pro is $199/mo with three years of retention; Enterprise is $2,499/mo. Self-hosting the open-source core is
+- **A correction worth making:** Some comparisons describe Langfuse as MIT-licensed with no feature gate. Its own README says the repository is "MIT licensed, except for the `ee` folders", and its self-host page lists several Enterprise-only features — server-side data masking, project-level RBAC, dat
+- **LangSmith** — Developer is free with up to 5,000 base traces a month and one seat. Plus is $39 per seat per month with up to 10,000 base traces, then usage-based billing in LangChain Standard Units (LSU), at $1.00 per LSU. Enterprise is custom with self-hosted and hybrid options. Base traces are k
+- **Helicone** — a proxy rather than an SDK, so integration is one line and it captures every call without instrumentation. Hobby is free with 10,000 requests, 1 GB and 7-day retention; Pro is $79/mo with unlimited seats and 1-month retention; Team is $799/mo with 3-month retention, and its pricing pa
+- **You want observability today with no SDK rewrite** → Helicone. A proxy means one line of code, and cost data on every request by default. Check the ownership note in the Helicone section first.
+- **Each tool optimises a different point in the stack rather than competing feature for feature.** Prices and ownership come from each vendor\'s own pages, read on 13 December 2026. Star counts come from GitHub.
+-  stars, free self-hosted core, broadest framework coverage
+- Several features are Enterprise-only, including project-level RBAC, audit logs and data masking — see the self-hosting section
+- Use Langfuse if you want optionality. Check the Enterprise feature list first if you need project-level RBAC or audit logs, because those are not in the free tier.
+- Because Helicone is a proxy, adopting it is a change of base URL rather than an instrumentation project, and it captures cost and request data on every call by default without you deciding what to trace. That makes it the fastest of the four to get value from, and it is why cost tracking is its stro
+- Two ownership changes in 2026, and the long-term roadmap under Experiential Labs is not yet detailed
+- Use Helicone when cost visibility is the pain and speed of adoption matters. Pair it with an SDK tracer if you also need agent-step detail. For a new project, ask Experiential Labs about the roadmap before you depend on the proxy.
+- **ClickHouse, Inc. acquired Langfuse on 16 January 2026, announced alongside ClickHouse\'s $400 million Series D led by Dragoneer.** The acquisition was reported at the time by SiliconANGLE and announced on ClickHouse\'s own blog (both linked under Sources).\n\nThe clearest evidence is in the reposi
+- **Of the four, Langfuse is the one whose pricing and self-host pages describe a free self-hosted deployment — but the widely repeated claim that there is no feature gate between free and paid is wrong.** Langfuse\'s own self-host page lists several capabilities as Enterprise-only: server-side data m
+- Base: 14 days; extended: 180 days
+- **Helicone is built around cost visibility, and the proxy architecture is why.** Because every call passes through it, cost and token data are captured by default on every request without anyone deciding what to instrument — so there are no blind spots from a service someone forgot to wrap.\n\nLangf
+- Langfuse and LangSmith alternatives
+- **The closest alternatives depend on which tool you are leaving.** PromptQuorum has not tested any of the tools in this section; the facts come from each project\'s own pages.
+- **Langfuse alternatives:** [Arize Phoenix](https://github.com/Arize-ai/phoenix) is source-available under Elastic License 2.0; the hosted Arize AX has a free tier with 25,000 spans a month and 15 days of retention, and Pro at $50/mo. [Opik](https://www.comet.com/site/pricing/) by Comet is open sourc
+- **LangSmith alternatives, including open source:** Langfuse and Opik are the two open-source options here that you can self-host without a licence fee. Phoenix is also self-hostable, but Elastic License 2.0 is not an OSI-approved open-source licence.
+- **Switching from LangSmith to Helicone:** you replace SDK tracing with a base-URL change. You gain per-request cost data and lose automatic step-level LangGraph traces. Run both on one service for a week before you move the rest, and settle the Helicone ownership question first.
+- **Switching from LangSmith to Langfuse:** you keep SDK-style tracing, and Langfuse ships a LangChain integration. Export the datasets and prompts you need before you cancel, because base traces on LangSmith are only kept 14 days.
+- Before moving, compare retention, data location and the export path, not only the monthly fee.
+- **Small team wanting data residency control** → Langfuse self-hosted, with the Enterprise feature list checked first if project-level RBAC or audit logs are required.
+- **Regulated industry needing SOC-2 or HIPAA** → Helicone Team at $799/mo or Langfuse Pro at $199/mo. Helicone\'s pricing page lists SOC-2 and HIPAA support on Team, and Langfuse\'s pricing page lists SOC2, ISO27001 and a BAA on Pro. Request the current report and agreement from the vendor before rel
+- **European Union** — A trace store holds user inputs verbatim, so under the GDPR it is processing like any other, and a US-hosted observability vendor receiving those traces is a transfer within the meaning of Articles 44 to 49 unless the vendor\'s terms and infrastructure say otherwise. You need an
+- **Japan** — Observability is where an audit trail actually lives — it is the record of what the system did. That makes retention windows a governance question rather than a convenience: Helicone\'s free tier keeps 7 days and Langfuse Hobby gives 30 days of access, so check both against your own audi
+- **China** — Under the Data Security Law (数据安全法) and the CAC\'s cross-border transfer rules, sending traces built from mainland user traffic to a foreign observability vendor is the compliance problem, not observability itself. Deployments serving mainland teams generally need the trace store on dome
+- Langfuse\'s own self-host page lists several Enterprise-only features including project-level RBAC, audit logs and server-side data masking. Teams that self-host specifically for compliance often need exactly those, and discover the gap after the deployment is built.
+- Yes for the core product, with an important caveat. The self-hosted core is MIT-licensed with unlimited usage and covers observability, evals, prompt management, datasets and cost tracking. But Langfuse\'s own self-host page lists several Enterprise-only features, including project-level RBAC, audit
+- What are the best Langfuse alternatives?
+- It depends on why you are leaving. LangSmith suits LangChain and LangGraph teams, Arize Phoenix is source-available and self-hostable, Opik is Apache-2.0 open source, and Helicone works as a proxy but changed owners twice in 2026. PromptQuorum has not tested Phoenix or Opik.
+- Is there an open-source alternative to LangSmith?
+- Yes. Langfuse (MIT core) and Opik (Apache-2.0) can both be self-hosted without a licence fee. Arize Phoenix can be self-hosted too, but its Elastic License 2.0 is source-available rather than OSI-approved.
+- Is Helicone still maintained?
+- Mintlify acquired Helicone on 3 March 2026 and put it in maintenance mode. In December 2026 Experiential Labs announced that it had acquired Helicone and said existing endpoints, keys and SDKs keep working while it migrates the service. Ask the new owner about the roadmap before adopting it for a ne
+- How much does prompt tracking cost as you scale?
+- Entry plans are $29/mo (Langfuse Core), $39 per seat (LangSmith Plus), $49/mo (PromptLayer Pro) and $79/mo (Helicone Pro). Beyond the included quota you pay for usage: Langfuse from $8 per 100,000 units, PromptLayer $0.003 per transaction on Pro. Self-hosting the Langfuse core has no licence fee.
+- **Use Langfuse if** you want the broadest integrations and the option to self-host — next step: start on the free Hobby tier or a Docker Compose deployment, and check the Enterprise feature list if you need project-level RBAC or audit logs.
+- **Use Helicone if** cost visibility is the pain and you want it working today — next step: point one service at the proxy on the free tier and confirm the cost data matches your provider invoice. Check who owns Helicone and what is on its roadmap before you commit new services.
+- The free MIT self-hosted tier and the Enterprise-only features including RBAC, audit logs and data masking.
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- Mintlify acquires Helicone
+- The 3 March 2026 announcement, including maintenance mode.
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs: observability and Helicone
+- The December 2026 acquisition announcement and migration plan.
+- https://langfuse.com/self-hosting/license-key
+- Langfuse Enterprise license key
+- Features that need an Enterprise key when self-hosting.
+- https://langfuse.com/blog/introducing-gateway.md
+- Introducing Langfuse AI Gateway
+- The November 2026 public beta announcement.
+- https://arize.com/pricing
+- Phoenix and Arize AX plans.
+- https://www.comet.com/site/pricing/
+- Open-source and cloud plans for Opik.
+- [Langfuse review](/power-local-llm/langfuse-review) — the self-hosted option in detail
+-  stars, free self-hosted core, broadest framework coverage, though several features are Enterprise-only
+- Proxy option for cost tracking — Apache-2.0, free for 10,000 requests then $79/mo; changed owners twice in 2026
+- LangSmith Alternative Open Source
+- **Unsere Standardempfehlung für die meisten Produktionsteams ist Langfuse: kostenlos selbst hostbar, breite Framework-Abdeckung. LangSmith passt zu LangChain- und LangGraph-Stacks, ab 39 $ pro Platz und Monat. Helicone funktioniert weiter als Proxy mit einer Zeile Code ab 79 $ im Monat, hat aber 202
+- **Langfuse für Flexibilität und Selbstbetrieb, LangSmith wenn Sie ohnehin auf LangChain sind, Helicone für Kostentransparenz mit einzeiliger Integration, und PromptLayer nur, wenn Sie Prompt-Versionierung statt vollständiger Observability brauchen.** Die Wahl ist vor allem strukturell: LangSmith und
+- **Insgesamt am besten:** Langfuse — 
+-  Sterne, kostenloser Selbstbetrieb, breiteste Integrationen, aber prüfen Sie zuerst die Enterprise-Schranke
+- **Proxy-Option:** Helicone — eine Zeile Code, kostenlos bis 10.000 Anfragen, danach 79 $/Monat, seit Ende 2026 bei Experiential Labs
+-  GitHub-Sterne, die größte Open-Source-Präsenz hier. Cloud Hobby ist kostenlos (50.000 Einheiten/Monat, 2 Nutzende); Core 29 $/Monat, Pro 199 $/Monat
+- **Eine Korrektur, die sich lohnt:** Langfuse wird in manchen Vergleichen als MIT-lizenziert ohne Funktionsschranke beschrieben. Die eigene README sagt, das Repository sei „MIT licensed, except for the `ee` folders", und die Self-Host-Seite listet mehrere Enterprise-Funktionen — serverseitige Datenma
+- **LangSmith** — Developer ist kostenlos mit bis zu 5.000 Basis-Traces im Monat und einem Platz. Plus kostet 39 $ pro Platz und Monat mit bis zu 10.000 Basis-Traces, danach nutzungsabhängig in LangChain Standard Units (LSU), 1,00 $ je LSU. Enterprise ist individuell mit selbst gehosteten und hybriden
+- **Helicone** — ein Proxy statt eines SDK, die Integration ist also eine Zeile und erfasst jeden Aufruf ohne Instrumentierung. Hobby ist kostenlos mit 10.000 Anfragen, 1 GB und 7 Tagen Aufbewahrung; Pro kostet 79 $/Monat mit unbegrenzten Plätzen und einem Monat Aufbewahrung; Team 799 $/Monat mit drei
+- **Sie wollen heute Observability ohne SDK-Umbau** → Helicone. Ein Proxy bedeutet eine Zeile Code und Kostendaten bei jeder Anfrage. Lesen Sie vorher den Hinweis zum Eigentümer im Helicone-Abschnitt.
+- **Jedes Werkzeug optimiert eine andere Stelle im Stack, statt Funktion gegen Funktion anzutreten.** Preise und Eigentümerangaben stammen von den Seiten der Anbieter, abgerufen am 13. Dezember 2026. Die Sterne-Zahlen stammen von GitHub.
+-  Sterne, kostenloser selbst gehosteter Kern, breiteste Framework-Abdeckung
+- Mehrere Funktionen sind Enterprise-exklusiv, darunter projektbezogenes RBAC, Audit-Logs und Datenmaskierung — siehe den Abschnitt zum Selbstbetrieb
+- Nutzen Sie Langfuse, wenn Sie sich Optionen offenhalten wollen. Prüfen Sie zuerst die Enterprise-Liste, falls Sie projektbezogenes RBAC oder Audit-Logs brauchen — die sind nicht in der kostenlosen Stufe.
+- Weil Helicone ein Proxy ist, ist die Einführung ein Wechsel der Basis-URL statt eines Instrumentierungsprojekts, und es erfasst Kosten- und Anfragedaten bei jedem Aufruf standardmäßig, ohne dass jemand entscheiden muss, was getract wird. Das macht es zum schnellsten der vier und erklärt, warum Koste
+- Zwei Eigentümerwechsel 2026, die langfristige Roadmap bei Experiential Labs ist noch nicht im Detail bekannt
+- Nutzen Sie Helicone, wenn Kostentransparenz das Problem ist und die Einführungsgeschwindigkeit zählt. Kombinieren Sie es mit einem SDK-Tracer, wenn Sie zusätzlich Agentenschritte brauchen. Fragen Sie bei neuen Projekten Experiential Labs nach der Roadmap, bevor Sie sich auf den Proxy verlassen.
+- **ClickHouse, Inc. hat Langfuse am 16. Januar 2026 übernommen, angekündigt zusammen mit der 400 Millionen Dollar schweren Series D von ClickHouse unter Führung von Dragoneer.** Über die Übernahme berichtete damals SiliconANGLE; sie wurde im ClickHouse-Blog angekündigt (beide Quellen unten verlinkt).
+- **Unter den vier beschreiben nur die Preis- und Self-Host-Seiten von Langfuse einen kostenlosen Selbstbetrieb — doch die vielfach wiederholte Behauptung, es gebe keine Funktionsschranke zwischen kostenlos und bezahlt, ist falsch.** Die eigene Self-Host-Seite listet mehrere Fähigkeiten als Enterprise
+- Basis: 14 Tage; erweitert: 180 Tage
+- **Helicone ist um Kostentransparenz herum gebaut, und die Proxy-Architektur ist der Grund.** Weil jeder Aufruf hindurchgeht, werden Kosten- und Token-Daten standardmäßig bei jeder Anfrage erfasst, ohne dass jemand über die Instrumentierung entscheiden muss — es gibt also keine blinden Flecken durch 
+- Alternativen zu Langfuse und LangSmith
+- **Welche Alternative passt, hängt davon ab, welches Werkzeug Sie verlassen.** PromptQuorum hat keines der Werkzeuge in diesem Abschnitt getestet; die Angaben stammen von den Seiten der jeweiligen Projekte.
+- **Alternativen zu Langfuse:** [Arize Phoenix](https://github.com/Arize-ai/phoenix) ist quelloffen einsehbar unter der Elastic License 2.0; das gehostete Arize AX bietet eine Gratisstufe mit 25.000 Spans im Monat und 15 Tagen Aufbewahrung sowie Pro für 50 $/Monat. [Opik](https://www.comet.com/site/pr
+- **Alternativen zu LangSmith, auch Open Source:** Langfuse und Opik sind hier die beiden Open-Source-Optionen, die Sie ohne Lizenzgebühr selbst hosten können. Phoenix lässt sich ebenfalls selbst hosten, die Elastic License 2.0 ist aber keine von der OSI anerkannte Open-Source-Lizenz.
+- **Wechsel von LangSmith zu Helicone:** Sie ersetzen SDK-Tracing durch eine geänderte Basis-URL. Sie gewinnen Kostendaten je Anfrage und verlieren die automatischen Schritt-Traces in LangGraph. Betreiben Sie eine Woche lang beides für einen Dienst, bevor Sie den Rest umstellen, und klären Sie zuerst 
+- **Wechsel von LangSmith zu Langfuse:** Sie behalten das SDK-basierte Tracing, Langfuse bringt eine LangChain-Integration mit. Exportieren Sie benötigte Datensätze und Prompts vor der Kündigung, denn Basis-Traces bleiben bei LangSmith nur 14 Tage erhalten.
+- Vergleichen Sie vor dem Umzug Aufbewahrung, Speicherort und Exportweg, nicht nur die Monatsgebühr.
+- **Kleines Team, das Datenresidenz kontrollieren will** → Langfuse selbst gehostet, zuvor mit Blick auf die Enterprise-Liste, falls projektbezogenes RBAC oder Audit-Logs nötig sind.
+- **Regulierte Branche mit SOC-2- oder HIPAA-Bedarf** → Helicone Team zu 799 $/Monat oder Langfuse Pro zu 199 $/Monat; laut den Preisseiten der Anbieter sind dort SOC-2 bzw. SOC2, ISO27001 und ein BAA aufgeführt. Fordern Sie die aktuellen Nachweise beim Anbieter an. Helicone hat 2026 den Besitzer gewe
+- **Europäische Union** — Ein Trace-Speicher hält Nutzereingaben wortgetreu vor, ist nach der DSGVO also eine Verarbeitung wie jede andere, und ein in den USA gehosteter Observability-Anbieter, der diese Traces empfängt, stellt eine Übermittlung im Sinne der Artikel 44 bis 49 dar, sofern Vertragsbedin
+- **Japan** — Observability ist der Ort, an dem dieser Prüfpfad tatsächlich liegt — sie ist die Aufzeichnung dessen, was das System getan hat. Damit werden Aufbewahrungsfristen zur Governance-Frage statt zur Bequemlichkeit: Helicones kostenlose Stufe hält 7 Tage, Langfuse Hobby gewährt 30 Tage Zugriff
+- **China** — Unter dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Übermittlung besteht das Compliance-Problem darin, aus Festland-Nutzerverkehr gebildete Traces an einen ausländischen Observability-Anbieter zu senden, nicht in der Observability selbst. Bereitstellunge
+- Die eigene Self-Host-Seite listet mehrere Enterprise-Funktionen, darunter projektbezogenes RBAC, Audit-Logs und serverseitige Datenmaskierung. Teams, die eigens wegen Compliance selbst hosten, brauchen häufig genau diese und entdecken die Lücke erst, wenn die Installation steht.
+- Für das Kernprodukt ja, mit einer wichtigen Einschränkung. Der selbst gehostete Kern ist MIT-lizenziert, in der Nutzung unbegrenzt und deckt Observability, Evaluationen, Prompt-Verwaltung, Datensätze und Kostenverfolgung ab. Die eigene Self-Host-Seite listet jedoch mehrere Enterprise-Funktionen, dar
+- Je nach Teamgröße kann Helicone Pro (79 $/Monat laut Preisseite) die einfachere Einführung sein, weil nur die Basis-URL geändert wird. Langfuse Cloud Core (29 $/Monat) verlangt SDK-Instrumentierung. Selbstbetrieb lohnt sich nur, wenn jemand Postgres und ClickHouse dauerhaft betreut. Helicone hat 202
+- Was sind die besten Alternativen zu Langfuse?
+- Das hängt vom Wechselgrund ab. LangSmith passt zu LangChain- und LangGraph-Teams, Arize Phoenix ist einsehbar und selbst hostbar, Opik ist Open Source unter Apache-2.0, und Helicone arbeitet als Proxy, hat aber 2026 zweimal den Besitzer gewechselt. PromptQuorum hat Phoenix und Opik nicht getestet.
+- Gibt es eine Open-Source-Alternative zu LangSmith?
+- Ja. Langfuse (MIT-Kern) und Opik (Apache-2.0) lassen sich beide ohne Lizenzgebühr selbst hosten. Auch Arize Phoenix ist selbst hostbar, seine Elastic License 2.0 ist aber einsehbar und nicht von der OSI anerkannt.
+- Wird Helicone noch gepflegt?
+- Mintlify übernahm Helicone am 3. März 2026 und stellte es in den Wartungsmodus. Im Dezember 2026 gab Experiential Labs die Übernahme bekannt und erklärte, dass Endpunkte, Schlüssel und SDKs während der Migration weiter funktionieren. Fragen Sie vor neuen Projekten nach der Roadmap.
+- Was kostet Prompt-Tracking, wenn die Nutzung wächst?
+- Die Einstiegstarife liegen bei 29 $/Monat (Langfuse Core), 39 $ pro Platz (LangSmith Plus), 49 $/Monat (PromptLayer Pro) und 79 $/Monat (Helicone Pro). Über das Kontingent hinaus zahlen Sie nach Nutzung: bei Langfuse ab 8 $ je 100.000 Einheiten, bei PromptLayer Pro 0,003 $ je Transaktion. Den Langfu
+- **Nutzen Sie Langfuse, wenn** Sie die breitesten Integrationen und die Option zum Selbstbetrieb wollen — nächster Schritt: mit der kostenlosen Hobby-Stufe oder einem Docker-Compose-Deployment beginnen und die Enterprise-Liste prüfen, falls Sie projektbezogenes RBAC oder Audit-Logs brauchen.
+- **Nutzen Sie Helicone, wenn** Kostentransparenz das Problem ist und es heute laufen soll — nächster Schritt: einen Dienst auf der kostenlosen Stufe über den Proxy leiten und prüfen, ob die Kostendaten zur Anbieterrechnung passen. Klären Sie Eigentümer und Roadmap von Helicone, bevor Sie neue Dienste
+- Die kostenlose MIT-Stufe für den Selbstbetrieb und die Enterprise-Funktionen samt RBAC, Audit-Logs und Datenmaskierung.
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- Mintlify übernimmt Helicone
+- Ankündigung vom 3. März 2026 samt Wartungsmodus.
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs: Observability und Helicone
+- Ankündigung der Übernahme vom Dezember 2026 und Migrationsplan.
+- https://langfuse.com/self-hosting/license-key
+- Langfuse Enterprise-Lizenzschlüssel
+- Funktionen, die beim Selbstbetrieb einen Enterprise-Schlüssel brauchen.
+- https://langfuse.com/blog/introducing-gateway.md
+- Ankündigung der öffentlichen Beta vom November 2026.
+- https://arize.com/pricing
+- Tarife für Phoenix und Arize AX.
+- https://www.comet.com/site/pricing/
+- Open-Source- und Cloud-Tarife für Opik.
+- [Langfuse im Test](/de/power-local-llm/langfuse-review) — die selbst hostbare Option im Detail
+-  Sterne, kostenloser selbst gehosteter Kern, breiteste Framework-Abdeckung, doch mehrere Funktionen sind Enterprise-exklusiv
+- Proxy-Option zur Kostenkontrolle — Apache-2.0, kostenlos bis 10.000 Anfragen, danach 79 $/Monat; 2026 zweimal den Besitzer gewechselt
+- alternativa a LangSmith de código abierto
+- **Nuestra recomendación por defecto para la mayoría de equipos es Langfuse: autoalojamiento gratis y amplia cobertura de frameworks. LangSmith encaja con LangChain y LangGraph, desde 39 $ por puesto al mes. Helicone sigue funcionando como proxy de una línea desde 79 $ al mes, pero cambió de dueño do
+- **Langfuse por flexibilidad y autoalojamiento, LangSmith si ya está en LangChain, Helicone si quiere visibilidad de costes con una integración de una línea, y PromptLayer solo si necesita versionado de prompts en lugar de observabilidad completa.** La decisión es sobre todo estructural: LangSmith y 
+- **Mejor en conjunto:** Langfuse — 
+-  estrellas, autoalojamiento gratuito, integraciones más amplias, pero revise antes el muro de Enterprise
+- **Opción proxy:** Helicone — una línea de código, gratis hasta 10.000 peticiones y luego 79 $/mes, en manos de Experiential Labs desde finales de 2026
+-  estrellas en GitHub, la mayor presencia de código abierto aquí. Hobby en la nube es gratis con 50.000 unidades al mes, 30 días de acceso a datos y 2 usuarios; Core cuesta 29 $/mes con 100.000 unidades y usuarios ilimitados; Pro 199 $/mes con tres años de retención
+- **Una corrección que conviene hacer:** algunas comparativas describen a Langfuse como licenciada bajo MIT sin muro de funciones. Su propio README dice que el repositorio está «MIT licensed, except for the `ee` folders», y su página de autoalojamiento enumera varias funciones exclusivas de Enterprise
+- **LangSmith** — Developer es gratis con hasta 5.000 trazas base al mes y un puesto. Plus cuesta 39 $ por puesto y mes con hasta 10.000 trazas base, y después facturación por consumo en LangChain Standard Units (LSU), a 1,00 $ por LSU. Enterprise es personalizado con opciones autoalojada e híbrida. L
+- **Helicone** — un proxy en lugar de un SDK, así que la integración es una línea y captura cada llamada sin instrumentación. Hobby es gratis con 10.000 peticiones, 1 GB y 7 días de retención; Pro cuesta 79 $/mes con puestos ilimitados y un mes de retención; Team 799 $/mes con tres meses de retención;
+- **Quiere observabilidad hoy sin reescribir con un SDK** → Helicone. Un proxy significa una línea de código y datos de coste en cada petición por defecto. Lee antes la nota sobre la propiedad en la sección de Helicone.
+- **Cada herramienta optimiza un punto distinto del stack en lugar de competir función por función.** Los precios y los datos de propiedad proceden de las páginas de cada proveedor, consultadas el 13 de diciembre de 2026. Las estrellas proceden de GitHub.
+-  estrellas, núcleo autoalojado gratuito, cobertura de frameworks más amplia
+- Varias funciones son exclusivas de Enterprise, incluidas RBAC por proyecto, registros de auditoría y enmascarado de datos — véase la sección de autoalojamiento
+- Use Langfuse si quiere mantener opciones abiertas. Revise antes la lista de Enterprise si necesita RBAC por proyecto o registros de auditoría, porque no están en el nivel gratuito.
+- Como Helicone es un proxy, adoptarla es cambiar la URL base en lugar de emprender un proyecto de instrumentación, y captura datos de coste y petición en cada llamada por defecto sin que nadie decida qué trazar. Eso la convierte en la más rápida de las cuatro en dar valor, y explica por qué el seguim
+- Dos cambios de dueño en 2026 y una hoja de ruta a largo plazo en Experiential Labs aún sin detallar
+- Use Helicone cuando el dolor sea la visibilidad de costes y la velocidad de adopción importe. Combínela con un trazador SDK si además necesita detalle de los pasos del agente. Para un proyecto nuevo, pregunta a Experiential Labs por la hoja de ruta antes de depender del proxy.
+- **ClickHouse, Inc. adquirió Langfuse el 16 de enero de 2026, anunciado junto a la ronda Serie D de 400 millones de dólares de ClickHouse liderada por Dragoneer.** La adquisición fue recogida entonces por SiliconANGLE y anunciada en el blog de ClickHouse (ambos enlazados en Fuentes).\n\nLa evidencia 
+- **De las cuatro, Langfuse es la única cuyas páginas de precios y de autoalojamiento describen un despliegue autoalojado gratuito, pero la afirmación tan repetida de que no hay muro de funciones entre lo gratuito y lo de pago es falsa.** Su propia página de autoalojamiento enumera varias capacidades 
+- Base: 14 días; extendida: 180 días
+- **Helicone está construida en torno a la visibilidad de costes, y la arquitectura de proxy es la razón.** Como cada llamada pasa por ella, los datos de coste y tokens se capturan por defecto en cada petición sin que nadie decida qué instrumentar, así que no hay puntos ciegos por un servicio que algu
+- Alternativas a Langfuse y LangSmith
+- **La alternativa más cercana depende de qué herramienta dejas.** PromptQuorum no ha probado ninguna de las herramientas de esta sección; los datos proceden de las páginas de cada proyecto.
+- **Alternativas a Langfuse:** [Arize Phoenix](https://github.com/Arize-ai/phoenix) tiene código disponible bajo Elastic License 2.0; el servicio alojado Arize AX ofrece un nivel gratuito con 25.000 spans al mes y 15 días de retención, y Pro a 50 $/mes. [Opik](https://www.comet.com/site/pricing/) de C
+- **Alternativas a LangSmith, incluidas las de código abierto:** Langfuse y Opik son aquí las dos opciones de código abierto que puedes autoalojar sin pagar licencia. Phoenix también se puede autoalojar, pero Elastic License 2.0 no es una licencia de código abierto aprobada por la OSI.
+- **Cambiar de LangSmith a Helicone:** sustituyes el trazado por SDK por un cambio de URL base. Ganas datos de coste por petición y pierdes las trazas automáticas paso a paso de LangGraph. Usa ambos una semana en un servicio antes de mover el resto, y resuelve primero la duda sobre la propiedad de Hel
+- **Cambiar de LangSmith a Langfuse:** conservas el trazado con SDK y Langfuse incluye integración con LangChain. Exporta los conjuntos de datos y prompts que necesites antes de cancelar, porque las trazas base de LangSmith solo se conservan 14 días.
+- Antes de migrar, compara retención, ubicación de los datos y vía de exportación, no solo la cuota mensual.
+- **Equipo pequeño que quiere controlar la residencia de datos** → Langfuse autoalojada, revisando antes la lista de Enterprise si necesita RBAC por proyecto o registros de auditoría.
+- **Industria regulada que necesita SOC-2 o HIPAA** → Helicone Team a 799 $/mes o Langfuse Pro a 199 $/mes; según las páginas de precios de los proveedores, figuran allí SOC-2 y HIPAA en Helicone, y SOC2, ISO27001 y un BAA en Langfuse. Solicite al proveedor el informe y el acuerdo vigentes. Helicone c
+- **Unión Europea** — Un almacén de trazas guarda las entradas de los usuarios literalmente, así que bajo el RGPD es tratamiento como cualquier otro, y un proveedor de observabilidad alojado en Estados Unidos que reciba esas trazas constituye una transferencia en el sentido de los artículos 44 a 49 sa
+- **Japón** — La observabilidad es donde vive realmente ese rastro de auditoría: es el registro de lo que hizo el sistema. Eso convierte las ventanas de retención en una cuestión de gobernanza más que de comodidad: el nivel gratuito de Helicone guarda 7 días y Langfuse Hobby da 30 días de acceso, comp
+- **China** — Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas, enviar trazas construidas con tráfico de usuarios de China continental a un proveedor extranjero de observabilidad es el problema de cumplimiento, no la observabilidad en sí. Los despl
+- Su propia página de autoalojamiento enumera varias funciones exclusivas de Enterprise, incluidas RBAC por proyecto, registros de auditoría y enmascarado de datos en servidor. Los equipos que autoalojan precisamente por cumplimiento suelen necesitar justo esas, y descubren la carencia una vez constru
+- Sí para el producto central, con una salvedad importante. El núcleo autoalojado tiene licencia MIT, uso ilimitado, y cubre observabilidad, evaluaciones, gestión de prompts, conjuntos de datos y seguimiento de costes. Pero su propia página de autoalojamiento enumera varias funciones exclusivas de Ent
+- ¿Cuáles son las mejores alternativas a Langfuse?
+- Depende de por qué lo dejas. LangSmith encaja con equipos de LangChain y LangGraph, Arize Phoenix tiene código disponible y se puede autoalojar, Opik es código abierto bajo Apache-2.0 y Helicone funciona como proxy, pero cambió de dueño dos veces en 2026. PromptQuorum no ha probado Phoenix ni Opik.
+- ¿Hay una alternativa de código abierto a LangSmith?
+- Sí. Langfuse (núcleo MIT) y Opik (Apache-2.0) se pueden autoalojar sin pagar licencia. Arize Phoenix también, pero su Elastic License 2.0 permite ver el código sin estar aprobada por la OSI.
+- ¿Sigue manteniéndose Helicone?
+- Mintlify adquirió Helicone el 3 de marzo de 2026 y lo puso en modo mantenimiento. En diciembre de 2026 Experiential Labs anunció que lo había adquirido y señaló que endpoints, claves y SDK siguen funcionando durante la migración. Pregunta por la hoja de ruta antes de usarlo en un proyecto nuevo.
+- ¿Cuánto cuesta el seguimiento de prompts al crecer?
+- Los planes de entrada son 29 $/mes (Langfuse Core), 39 $ por puesto (LangSmith Plus), 49 $/mes (PromptLayer Pro) y 79 $/mes (Helicone Pro). Por encima de la cuota incluida se paga por uso: Langfuse desde 8 $ por 100.000 unidades, PromptLayer Pro 0,003 $ por transacción. Autoalojar el núcleo de Langf
+- **Use Langfuse si** quiere las integraciones más amplias y la opción de autoalojar — siguiente paso: empiece en el nivel Hobby gratuito o con un despliegue de Docker Compose, y revise la lista de Enterprise si necesita RBAC por proyecto o registros de auditoría.
+- **Use Helicone si** la visibilidad de costes es el dolor y lo quiere funcionando hoy — siguiente paso: apunte un servicio al proxy en el nivel gratuito y confirme que los datos de coste cuadran con la factura de su proveedor. Comprueba quién es dueño de Helicone y qué hay en su hoja de ruta antes de
+- El nivel MIT autoalojado gratuito y las funciones exclusivas de Enterprise, incluidas RBAC, registros de auditoría y enmascarado de datos.
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- Mintlify adquiere Helicone
+- Anuncio del 3 de marzo de 2026, con el modo mantenimiento.
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs: observabilidad y Helicone
+- Anuncio de la adquisición de diciembre de 2026 y plan de migración.
+- https://langfuse.com/self-hosting/license-key
+- Clave de licencia Enterprise de Langfuse
+- Funciones que requieren clave Enterprise al autoalojar.
+- https://langfuse.com/blog/introducing-gateway.md
+- Anuncio de la beta pública de noviembre de 2026.
+- https://arize.com/pricing
+- Planes de Phoenix y Arize AX.
+- https://www.comet.com/site/pricing/
+- Planes de código abierto y en la nube de Opik.
+- [Análisis de Langfuse](/es/power-local-llm/langfuse-review) — la opción autoalojada en detalle
+-  estrellas, núcleo autoalojado gratuito, cobertura de frameworks más amplia, aunque varias funciones son exclusivas de Enterprise
+- Opción proxy para costes — Apache-2.0, gratis hasta 10.000 peticiones y luego 79 $/mes; cambió de dueño dos veces en 2026
+- alternative open source à LangSmith
+- **Notre choix par défaut pour la plupart des équipes est Langfuse : auto-hébergement gratuit, large couverture de frameworks. LangSmith convient aux stacks LangChain et LangGraph, dès 39 $ par siège et par mois. Helicone fonctionne toujours en proxy d\'une ligne dès 79 $ par mois, mais il a changé d
+- **Langfuse pour la souplesse et l auto-hebergement, LangSmith si vous etes deja sur LangChain, Helicone si vous voulez de la visibilite sur les couts avec une integration en une ligne, et PromptLayer seulement si vous avez besoin de versionner des prompts plutot que d une observabilite complete.** L
+- **Meilleur globalement :** Langfuse — 
+-  etoiles, auto-hebergement gratuit, integrations les plus larges, mais verifiez d abord le mur Enterprise
+- **Option proxy :** Helicone — une ligne de code, gratuit jusqu\'à 10 000 requêtes puis 79 $/mois, détenu par Experiential Labs depuis fin 2026
+- Alternatives et migration
+-  etoiles sur GitHub, la plus forte presence open source ici. L offre cloud Hobby est gratuite avec 50 000 unites par mois, 30 jours d acces aux donnees et 2 utilisateurs ; Core coute 29 $/mois avec 100 000 unites et un nombre illimite d utilisateurs ; Pro 199 $/mois.
+- **Une correction qui merite d etre faite :** Langfuse est decrit par certains comparatifs comme sous licence MIT sans mur de fonctionnalites. Son propre README indique que le depot est « MIT licensed, except for the `ee` folders », et sa page d auto-hebergement enumere plusieurs fonctionnalites Ente
+- **LangSmith** — Developer est gratuit avec jusqu a 5 000 traces de base par mois et un siege. Plus coute 39 $ par siege et par mois avec jusqu a 10 000 traces de base, puis une facturation a l usage en LangChain Standard Units (LSU), a 1,00 $ par LSU. Enterprise est sur devis avec des options auto-h
+- **Helicone** — un proxy plutot qu un SDK, l integration tient donc en une ligne et capte chaque appel sans instrumentation. Hobby est gratuit avec 10 000 requetes, 1 Go et 7 jours de retention ; Pro coute 79 $/mois avec des sieges illimites et un mois de retention ; Team 799 $/mois avec trois mois d
+- **Vous voulez de l observabilite des aujourd hui sans reecriture SDK** → Helicone. Un proxy, c est une ligne de code et des donnees de cout a chaque requete par defaut. Lisez d\'abord la note sur le propriétaire dans la section Helicone.
+- **Chaque outil optimise un point different de la pile plutot que de rivaliser fonctionnalite par fonctionnalite.** Les tarifs et les informations de propriété proviennent des pages des éditeurs, consultées le 13 décembre 2026. Les étoiles viennent de GitHub.
+-  etoiles, coeur auto-heberge gratuit, couverture de frameworks la plus large
+- Plusieurs fonctionnalites sont reservees a Enterprise, dont le RBAC par projet, les journaux d audit et le masquage des donnees — voyez la section auto-hebergement
+- Utilisez Langfuse si vous voulez garder vos options ouvertes. Verifiez d abord la liste Enterprise si vous avez besoin du RBAC par projet ou des journaux d audit, car ils ne figurent pas dans le niveau gratuit.
+- Parce qu Helicone est un proxy, l adoption consiste a changer l URL de base plutot qu a mener un projet d instrumentation, et il capte les donnees de cout et de requete a chaque appel par defaut, sans que personne ait a decider quoi tracer. Cela en fait le plus rapide des quatre a produire de la val
+- Deux changements de propriétaire en 2026, et une feuille de route à long terme chez Experiential Labs pas encore détaillée
+- Utilisez Helicone quand la visibilite des couts est le probleme et que la vitesse d adoption compte. Associez-le a un traceur SDK si vous avez aussi besoin du detail des etapes d agent. Pour un nouveau projet, interrogez Experiential Labs sur la feuille de route avant de dépendre du proxy.
+- **ClickHouse, Inc. a rachete Langfuse le 16 janvier 2026, annonce en meme temps que la serie D de 400 millions de dollars de ClickHouse menee par Dragoneer.** Le rachat a ete rapporte a l epoque par SiliconANGLE et annonce sur le blog de ClickHouse (les deux sont lies dans Sources).\n\nLa preuve la 
+- **Parmi les quatre, Langfuse est celui dont les pages tarifaire et d auto-hebergement decrivent un deploiement auto-heberge gratuit, mais l affirmation souvent repetee selon laquelle il n y aurait pas de mur de fonctionnalites entre le gratuit et le payant est fausse.** Sa propre page d auto-heberge
+- Base : 14 jours ; étendue : 180 jours
+- **Helicone est concu autour de la visibilite des couts, et l architecture proxy en est la raison.** Comme chaque appel le traverse, les donnees de cout et de tokens sont captees par defaut a chaque requete sans que personne decide quoi instrumenter, donc pas d angle mort du a un service que quelqu u
+- Alternatives à Langfuse et LangSmith
+- **L\'alternative la plus proche dépend de l\'outil que vous quittez.** PromptQuorum n\'a testé aucun des outils de cette section ; les informations viennent des pages de chaque projet.
+- **Alternatives à Langfuse :** [Arize Phoenix](https://github.com/Arize-ai/phoenix) a un code disponible sous Elastic License 2.0 ; le service hébergé Arize AX offre un niveau gratuit avec 25 000 spans par mois et 15 jours de rétention, et une formule Pro à 50 $/mois. [Opik](https://www.comet.com/sit
+- **Alternatives à LangSmith, y compris open source :** Langfuse et Opik sont ici les deux options open source que vous pouvez auto-héberger sans frais de licence. Phoenix s\'auto-héberge aussi, mais l\'Elastic License 2.0 n\'est pas une licence open source approuvée par l\'OSI.
+- **Passer de LangSmith à Helicone :** vous remplacez le traçage SDK par un changement d\'URL de base. Vous gagnez les coûts par requête et perdez les traces automatiques étape par étape de LangGraph. Faites tourner les deux une semaine sur un service avant de migrer le reste, et réglez d\'abord la qu
+- **Passer de LangSmith à Langfuse :** vous gardez un traçage par SDK et Langfuse fournit une intégration LangChain. Exportez les jeux de données et les prompts utiles avant de résilier, car les traces de base de LangSmith ne sont conservées que 14 jours.
+- Avant de migrer, comparez la rétention, la localisation des données et l\'export, pas seulement l\'abonnement mensuel.
+- **Petite equipe voulant maitriser la residence des donnees** → Langfuse auto-heberge, en verifiant d abord la liste Enterprise si le RBAC par projet ou les journaux d audit sont necessaires.
+- **Secteur reglemente exigeant SOC-2 ou HIPAA** → Helicone Team a 799 $/mois ou Langfuse Pro a 199 $/mois ; selon les pages tarifaires des editeurs, elles mentionnent respectivement SOC-2 et HIPAA, et SOC2, ISO27001 et un BAA. Demandez a l editeur le rapport et l accord en vigueur. Helicone a changé 
+- **Union europeenne** — Un magasin de traces conserve les saisies des utilisateurs telles quelles, il s agit donc au sens du RGPD d un traitement comme un autre, et un fournisseur d observabilite heberge aux Etats-Unis qui recoit ces traces constitue un transfert au sens des articles 44 a 49, sauf me
+- **Japon** — L observabilite est precisement la ou reside une piste d audit : c est le registre de ce que le systeme a fait. Les fenetres de retention deviennent donc une question de gouvernance plutot que de confort : le niveau gratuit d Helicone conserve 7 jours et Langfuse Hobby donne 30 jours d a
+- **Chine** — Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, le probleme de conformite est d envoyer a un fournisseur d observabilite etranger des traces construites a partir du trafic d utilisateurs de Chine continentale, pas l observabili
+- Sa propre page d auto-hebergement enumere plusieurs fonctionnalites reservees a Enterprise, dont le RBAC par projet, les journaux d audit et le masquage des donnees cote serveur. Les equipes qui auto-hebergent precisement pour la conformite en ont souvent besoin et decouvrent le manque une fois le d
+- Oui pour le produit central, avec une reserve importante. Le coeur auto-heberge est sous licence MIT, a usage illimite, et couvre l observabilite, les evaluations, la gestion des prompts, les jeux de donnees et le suivi des couts. Mais sa propre page d auto-hebergement enumere plusieurs fonctionnali
+- Quelles sont les meilleures alternatives à Langfuse ?
+- Cela dépend de la raison du départ. LangSmith convient aux équipes LangChain et LangGraph, Arize Phoenix a un code disponible et s\'auto-héberge, Opik est open source sous Apache-2.0 et Helicone agit en proxy, mais il a changé deux fois de propriétaire en 2026. PromptQuorum n\'a pas testé Phoenix ni
+- Existe-t-il une alternative open source à LangSmith ?
+- Oui. Langfuse (cœur MIT) et Opik (Apache-2.0) s\'auto-hébergent sans frais de licence. Arize Phoenix aussi, mais son Elastic License 2.0 rend le code disponible sans être approuvée par l\'OSI.
+- Helicone est-il toujours maintenu ?
+- Mintlify a acquis Helicone le 3 mars 2026 et l\'a placé en mode maintenance. En décembre 2026, Experiential Labs a annoncé l\'avoir acquis et indiqué que endpoints, clés et SDK continuent de fonctionner pendant la migration. Demandez la feuille de route avant de l\'adopter pour un nouveau projet.
+- Combien coûte le suivi des prompts à grande échelle ?
+- Les formules d\'entrée sont à 29 $/mois (Langfuse Core), 39 $ par siège (LangSmith Plus), 49 $/mois (PromptLayer Pro) et 79 $/mois (Helicone Pro). Au-delà du quota, vous payez à l\'usage : Langfuse dès 8 $ pour 100 000 unités, PromptLayer Pro 0,003 $ par transaction. Auto-héberger le cœur de Langfus
+- **Utilisez Langfuse si** vous voulez les integrations les plus larges et l option d auto-heberger — etape suivante : demarrez sur le niveau Hobby gratuit ou un deploiement Docker Compose, et verifiez la liste Enterprise si vous avez besoin du RBAC par projet ou des journaux d audit.
+- **Utilisez Helicone si** la visibilite des couts est le probleme et que vous le voulez operationnel aujourd hui — etape suivante : faites passer un service par le proxy sur le niveau gratuit et verifiez que les donnees de cout correspondent a la facture de votre fournisseur. Vérifiez qui possède Hel
+- Le niveau MIT auto-heberge gratuit et les fonctionnalites reservees a Enterprise, dont RBAC, journaux d audit et masquage des donnees.
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- Mintlify acquiert Helicone
+- Annonce du 3 mars 2026, avec le mode maintenance.
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs : observabilité et Helicone
+- Annonce de l\'acquisition de décembre 2026 et plan de migration.
+- https://langfuse.com/self-hosting/license-key
+- Clé de licence Enterprise Langfuse
+- Fonctions exigeant une clé Enterprise en auto-hébergement.
+- https://langfuse.com/blog/introducing-gateway.md
+- Annonce de la bêta publique de novembre 2026.
+- https://arize.com/pricing
+- Formules Phoenix et Arize AX.
+- https://www.comet.com/site/pricing/
+- Formules open source et cloud d\'Opik.
+- [Test de Langfuse](/fr/power-local-llm/langfuse-review) — l\'option auto-hébergée en détail
+-  etoiles, coeur auto-heberge gratuit, couverture de frameworks la plus large, mais plusieurs fonctionnalites sont reservees a Enterprise
+- Option proxy pour les coûts — Apache-2.0, gratuit jusqu\'à 10 000 requêtes puis 79 $/mois ; deux changements de propriétaire en 2026
+- alternativa de código aberto ao LangSmith
+- **Nossa escolha padrão para a maioria das equipes é o Langfuse: auto-hospedagem gratuita e ampla cobertura. O LangSmith serve a stacks LangChain e LangGraph, desde US$ 39 por assento ao mês. O Helicone continua funcionando como proxy de uma linha desde US$ 79, mas trocou de dono duas vezes em 2026, 
+- **Langfuse para flexibilidade e auto-hospedagem, LangSmith se você já está no LangChain, Helicone para visibilidade de custos com integração de uma linha e PromptLayer apenas se você precisa de versionamento de prompts em vez de observabilidade completa.** A decisão é sobretudo estrutural: LangSmith
+- **Melhor no geral:** Langfuse — 
+-  estrelas, auto-hospedagem gratuita, integrações mais amplas, mas confira antes o muro do Enterprise
+- **Opção proxy:** Helicone — uma linha de código, gratuito até 10 mil requisições e depois US$ 79/mês, com a Experiential Labs desde o fim de 2026
+-  estrelas no GitHub, a maior presença de código aberto aqui. O Hobby na nuvem é gratuito com 50 mil unidades por mês, 30 dias de acesso aos dados e 2 usuários; o Core custa US$ 29/mês com 100 mil unidades e usuários ilimitados; o Pro US$ 199/mês com três anos de retenção
+- **Uma correção que vale a pena:** o Langfuse é descrito por algumas comparações como licenciado sob MIT sem muro de recursos. O próprio README diz que o repositório é "MIT licensed, except for the `ee` folders", e a página de auto-hospedagem lista vários recursos exclusivos do Enterprise: mascaramen
+- **LangSmith** — o Developer é gratuito com até 5.000 traces base por mês e um assento. O Plus custa US$ 39 por assento ao mês com até 10 mil traces base e, acima disso, cobrança por consumo em LangChain Standard Units (LSU), a US$ 1,00 por LSU. O Enterprise é sob consulta, com opções auto-hospedada 
+- **Helicone** — um proxy em vez de um SDK, então a integração é uma linha e captura cada chamada sem instrumentação. O Hobby é gratuito com 10 mil requisições, 1 GB e 7 dias de retenção; o Pro custa US$ 79/mês com assentos ilimitados e um mês de retenção; o Team US$ 799/mês com três meses de retenção
+- **Você quer observabilidade hoje sem reescrever com SDK** → Helicone. Um proxy significa uma linha de código e dados de custo em cada requisição por padrão. Leia antes a nota sobre o dono na seção do Helicone.
+- **Cada ferramenta otimiza um ponto diferente da stack em vez de competir recurso a recurso.** Os preços e os dados de propriedade vêm das páginas dos fornecedores, consultadas em 13 de dezembro de 2026. As estrelas vêm do GitHub.
+-  estrelas, núcleo auto-hospedado gratuito, maior cobertura de frameworks
+- Vários recursos são exclusivos do Enterprise, incluindo RBAC por projeto, registros de auditoria e mascaramento de dados — veja a seção de auto-hospedagem
+- Use o Langfuse se quiser manter as opções abertas. Confira antes a lista do Enterprise se precisar de RBAC por projeto ou registros de auditoria, porque eles não estão no nível gratuito.
+- Como o Helicone é um proxy, adotá-lo é trocar a URL base em vez de tocar um projeto de instrumentação, e ele captura dados de custo e requisição em cada chamada por padrão, sem que ninguém precise decidir o que rastrear. Isso o torna o mais rápido dos quatro a entregar valor e explica por que o acom
+- Duas trocas de dono em 2026, e o roteiro de longo prazo na Experiential Labs ainda não foi detalhado
+- Use o Helicone quando a dor for visibilidade de custos e a velocidade de adoção importar. Combine-o com um rastreador de SDK se também precisar do detalhe dos passos do agente. Em um projeto novo, pergunte à Experiential Labs sobre o roteiro antes de depender do proxy.
+- **A ClickHouse, Inc. adquiriu o Langfuse em 16 de janeiro de 2026, anunciado junto à rodada Série D de 400 milhões de dólares da ClickHouse liderada pela Dragoneer.** A aquisição foi noticiada à época pelo SiliconANGLE e anunciada no blog da ClickHouse (ambos linkados em Fontes).\n\nA evidência mais
+- **Entre os quatro, o Langfuse é aquele cujas páginas de preços e de auto-hospedagem descrevem uma implantação auto-hospedada gratuita, mas a afirmação tão repetida de que não há muro de recursos entre o gratuito e o pago é falsa.** A própria página de auto-hospedagem lista várias capacidades como ex
+- Base: 14 dias; estendido: 180 dias
+- **O Helicone é construído em torno da visibilidade de custos, e a arquitetura de proxy é a razão.** Como cada chamada passa por ele, os dados de custo e tokens são capturados por padrão em cada requisição sem que ninguém decida o que instrumentar, então não há pontos cegos por causa de um serviço qu
+- Alternativas ao Langfuse e ao LangSmith
+- **A alternativa mais próxima depende de qual ferramenta você está deixando.** A PromptQuorum não testou nenhuma das ferramentas desta seção; os dados vêm das páginas de cada projeto.
+- **Alternativas ao Langfuse:** o [Arize Phoenix](https://github.com/Arize-ai/phoenix) tem código disponível sob a Elastic License 2.0; o serviço hospedado Arize AX tem um nível gratuito com 25.000 spans por mês e 15 dias de retenção, e o Pro custa US$ 50/mês. O [Opik](https://www.comet.com/site/prici
+- **Alternativas ao LangSmith, inclusive de código aberto:** Langfuse e Opik são aqui as duas opções de código aberto que você pode auto-hospedar sem taxa de licença. O Phoenix também pode ser auto-hospedado, mas a Elastic License 2.0 não é uma licença de código aberto aprovada pela OSI.
+- **Trocar o LangSmith pelo Helicone:** você substitui o rastreamento por SDK por uma mudança de URL base. Ganha custo por requisição e perde os traces automáticos passo a passo do LangGraph. Rode os dois por uma semana em um serviço antes de mover o resto, e resolva primeiro a questão do dono do Heli
+- **Trocar o LangSmith pelo Langfuse:** você mantém o rastreamento por SDK, e o Langfuse traz integração com LangChain. Exporte os conjuntos de dados e prompts necessários antes de cancelar, porque os traces base do LangSmith ficam só 14 dias.
+- Antes de migrar, compare retenção, local dos dados e forma de exportação, não só a mensalidade.
+- **Equipe pequena querendo controlar a residência dos dados** → Langfuse auto-hospedado, conferindo antes a lista do Enterprise se precisar de RBAC por projeto ou registros de auditoria.
+- **Setor regulado que precisa de SOC-2 ou HIPAA** → Helicone Team a US$ 799/mês ou Langfuse Pro a US$ 199/mês; segundo as páginas de preços dos fornecedores, constam ali SOC-2 e HIPAA no Helicone e SOC2, ISO27001 e um BAA no Langfuse. Solicite ao fornecedor o relatório e o acordo vigentes. O Helicone
+- **União Europeia** — Um repositório de traces guarda as entradas dos usuários literalmente, então sob o RGPD é tratamento como qualquer outro, e um fornecedor de observabilidade hospedado nos Estados Unidos que recebe esses traces constitui uma transferência nos termos dos artigos 44 a 49, salvo se 
+- **Japão** — A observabilidade é onde uma trilha de auditoria de fato reside: é o registro do que o sistema fez. Isso torna as janelas de retenção uma questão de governança em vez de conveniência: o nível gratuito do Helicone guarda 7 dias e o Langfuse Hobby dá 30 dias de acesso, compare ambos com se
+- **China** — Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferências transfronteiriças, o problema de conformidade é enviar traces construídos a partir de tráfego de usuários do continente a um fornecedor estrangeiro de observabilidade, não a observabilidade em si. Implantaçõe
+- A própria página de auto-hospedagem lista vários recursos exclusivos do Enterprise, incluindo RBAC por projeto, registros de auditoria e mascaramento de dados no servidor. Equipes que auto-hospedam justamente por conformidade costumam precisar exatamente desses e descobrem a lacuna depois de a insta
+- Sim para o produto central, com uma ressalva importante. O núcleo auto-hospedado é licenciado sob MIT, tem uso ilimitado e cobre observabilidade, avaliações, gestão de prompts, conjuntos de dados e acompanhamento de custos. Mas a própria página de auto-hospedagem lista vários recursos exclusivos do 
+- Quais são as melhores alternativas ao Langfuse?
+- Depende do motivo da saída. O LangSmith serve a equipes LangChain e LangGraph, o Arize Phoenix tem código disponível e pode ser auto-hospedado, o Opik é código aberto sob Apache-2.0 e o Helicone funciona como proxy, mas trocou de dono duas vezes em 2026. A PromptQuorum não testou o Phoenix nem o Opi
+- Existe uma alternativa de código aberto ao LangSmith?
+- Sim. O Langfuse (núcleo MIT) e o Opik (Apache-2.0) podem ser auto-hospedados sem taxa de licença. O Arize Phoenix também, mas a Elastic License 2.0 deixa o código disponível sem ser aprovada pela OSI.
+- O Helicone ainda é mantido?
+- A Mintlify adquiriu o Helicone em 3 de março de 2026 e o colocou em modo de manutenção. Em dezembro de 2026, a Experiential Labs anunciou que o adquiriu e disse que endpoints, chaves e SDKs continuam funcionando durante a migração. Pergunte sobre o roteiro antes de adotá-lo em um projeto novo.
+- Quanto custa o rastreamento de prompts ao escalar?
+- Os planos de entrada são US$ 29/mês (Langfuse Core), US$ 39 por assento (LangSmith Plus), US$ 49/mês (PromptLayer Pro) e US$ 79/mês (Helicone Pro). Acima da cota você paga pelo uso: Langfuse a partir de US$ 8 por 100.000 unidades, PromptLayer Pro US$ 0,003 por transação. Auto-hospedar o núcleo do La
+- **Use o Langfuse se** quer as integrações mais amplas e a opção de auto-hospedar — próximo passo: comece no nível Hobby gratuito ou em uma instalação com Docker Compose, e confira a lista do Enterprise se precisar de RBAC por projeto ou registros de auditoria.
+- **Use o Helicone se** visibilidade de custos é a dor e você quer isso funcionando hoje — próximo passo: aponte um serviço para o proxy no nível gratuito e confirme que os dados de custo batem com a fatura do seu fornecedor. Verifique quem é dono do Helicone e o que há no roteiro antes de ligar servi
+- O nível MIT auto-hospedado gratuito e os recursos exclusivos do Enterprise, incluindo RBAC, registros de auditoria e mascaramento de dados.
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- Mintlify adquire o Helicone
+- Anúncio de 3 de março de 2026, com o modo de manutenção.
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs: observabilidade e Helicone
+- Anúncio da aquisição de dezembro de 2026 e plano de migração.
+- https://langfuse.com/self-hosting/license-key
+- Chave de licença Enterprise do Langfuse
+- Recursos que exigem chave Enterprise na auto-hospedagem.
+- https://langfuse.com/blog/introducing-gateway.md
+- Anúncio do beta público de novembro de 2026.
+- https://arize.com/pricing
+- Planos Phoenix e Arize AX.
+- https://www.comet.com/site/pricing/
+- Planos de código aberto e em nuvem do Opik.
+- [Análise do Langfuse](/pt/power-local-llm/langfuse-review) — a opção auto-hospedada em detalhe
+-  estrelas, núcleo auto-hospedado gratuito, maior cobertura de frameworks, embora vários recursos sejam exclusivos do Enterprise
+- Opção proxy para custos — Apache-2.0, gratuito até 10 mil requisições e depois US$ 79/mês; trocou de dono duas vezes em 2026
+- **多くの本番チームへの既定の推奨はLangfuseです。セルフホストは無料で、対応フレームワークも幅広いです。LangChainやLangGraph中心ならLangSmith（1席月39ドルから）。Heliconeは今も1行で使えるプロキシ（月79ドルから）ですが、2026年に所有者が2回変わったため、導入前にロードマップを確認してください。LangfuseはClickHouse傘下です。**
+- **柔軟性と自己ホストならLangfuse、すでにLangChainを使っているならLangSmith、1行の導入でコストを可視化したいならHelicone、完全なオブザーバビリティではなくプロンプトのバージョン管理が必要なだけならPromptLayerです。** この選択はおもに構造の問題です。LangSmithとLangfuseはSDKでコードを計装しますが、HeliconeはAPIの手前にプロキシとして入り、計装なしですべての呼び出しを取得します。この違いが得られるデータを決めます。プロキシはリクエストとコストを見ますが、SDKトレーサーはマルチエージェント実行の内部にある推論ステップま
+- **総合的に最良：** Langfuse — スター
+- 件超、自己ホストが無料、対応連携が最も広い。ただしEnterpriseの壁を先に確認
+- **プロキシ型の選択肢：** Helicone — コードは1行、1万リクエストまで無料、以降は月79ドル。2026年末からExperiential Labs傘下
+- 件超で、ここで最大のオープンソース基盤です。クラウドのHobbyは無料で月5万ユニット、データ参照30日間、2ユーザー。Coreは月29ドルで10万ユニットとユーザー数無制限、Proは月199ドルで3年間の保持、Enterpriseは月2,499ドルです。オープンソースのコアを自己ホストする分には無料かつ無制限です。
+- **訂正しておきたい点：** 一部の比較記事はLangfuseを「機能制限のないMITライセンス」と説明していますが、公式READMEは「This repository is MIT licensed, except for the `ee` folders」と述べ、自己ホストの料金ページはサーバー側のデータマスキング、プロジェクト単位のRBAC、保持期間の管理、SCIM、監査ログなど複数の機能をEnterprise限定として挙げています。基本のオブザーバビリティと評価は本当に無料ですが、ガバナンス機能は無料ではありません。
+- **LangSmith** — Developerは無料で、月5,000件までの基本トレースと1席が付きます。Plusは1席あたり月39ドルで基本トレース1万件までが含まれ、それを超えると従量課金となり、LangChain Standard Unit（LSU）単位で、1 LSUは1.00ドルです。Enterpriseは個別見積もりで、自己ホストとハイブリッドの選択肢があります。 基本トレースは14日間、拡張トレースは180日間保持されます。
+- **Helicone** — SDKではなくプロキシなので、導入は1行で済み、計装なしにすべての呼び出しを取得します。Hobbyは無料で1万リクエスト、1GB、保持7日間。Proは月79ドルで席数無制限、保持1か月。Teamは月799ドルで保持3か月、料金ページにはSOC-2とHIPAAへの対応が記載されています。 **所有者：** Mintlifyは2026年3月3日にHeliconeを買収し、保守モード（セキュリティ更新、不具合修正、新モデル対応）に移行しました。2026年12月にはExperiential Labsが買収を発表し、移行中も既存のエンドポイント、キー、SDKは動き続けるとし
+- **SDKの書き換えなしで今日オブザーバビリティがほしい** → Helicone。プロキシなのでコードは1行で、既定ですべてのリクエストにコストデータが付きます。 先にHeliconeの章の所有者に関する注記を確認してください。
+- **4製品は機能を正面から競うのではなく、スタックのそれぞれ異なる地点を最適化しています。** 料金と所有者の情報は2026年12月13日に各社のページで確認し、スター数はGitHubから取得しました。
+- 件超、自己ホストのコアが無料、フレームワーク対応が最も広い
+- プロジェクト単位のRBAC、監査ログ、データマスキングを含む複数の機能がEnterprise専用（自己ホストの章を参照）
+- 選択肢を残しておきたいならLangfuseです。プロジェクト単位のRBACや監査ログが必要なら、無料枠には含まれないため、先にEnterpriseの一覧を確認してください。
+- Heliconeはプロキシなので、導入は計装プロジェクトではなくベースURLの変更で済み、何をトレースするか誰かが決めるまでもなく、既定ですべての呼び出しでコストとリクエストのデータを取得します。そのため4製品で最も早く価値が出ますし、コスト把握が最大の強みである理由もここにあります。リクエスト単位のコスト内訳と、多数のキーやモデルにまたがる支出の可視化が中核の製品であり、トレーシングの上に載せたレポート画面ではありません。Hobbyは無料で1万リクエスト、ストレージ1GB、保持7日間。Proは月79ドルで席数無制限、保持1か月。Teamは月799ドルで保持3か月が加わり、料金ページにはSOC
+- 2026年に所有者が2回変わり、Experiential Labsでの長期ロードマップはまだ詳しく示されていない
+- コストの可視化が課題で、導入の速さが効くならHeliconeです。エージェントのステップ単位の情報も要るなら、SDKトレーサーと併用してください。 新規の案件では、プロキシに依存する前にExperiential Labsへロードマップを確認してください。
+- **ClickHouse, Inc.は2026年1月16日にLangfuseを買収しました。Dragoneerが主導した4億ドルのシリーズDと同時に発表されたものです。** 買収は当時SiliconANGLEが報じ、ClickHouseの公式ブログで発表されました（いずれも出典欄にリンクあり）。\n\n最も明確な裏付けはリポジトリ自体にあります。LICENSEファイルは現在「Copyright (c) 2023-2026 ClickHouse, Inc.」で始まります。プロジェクトは活発に開発が続いており。\n\nこの組み合わせには筋が通っています。Langfuseはもともとトレースの保存先に
+- **4製品のうち、料金ページと自己ホストページで無料の自己ホスト構成を説明しているのはLangfuseですが、「無料版と有料版のあいだに機能の壁はない」という繰り返し語られる主張は誤りです。** 公式の自己ホストページは、サーバー側のデータマスキング、プロジェクト単位のRBAC、データ保持期間の管理、SCIMによるユーザープロビジョニング、組織作成者、UIのカスタマイズ、監査ログ、管理およびインスタンス管理API、保護されたデプロイラベルという複数の機能をEnterprise限定として挙げています。\n\nこの一覧は、自己ホストが誰のためのものかを踏まえて読んでください。チームが自己ホストを選
+- **Heliconeはコストの可視化を軸に作られており、その理由はプロキシという構造にあります。** すべての呼び出しが通過するため、何を計装するか誰かが決めるまでもなく、既定で全リクエストのコストとトークンのデータが取得されます。誰かがラップし忘れたサービスによる死角が生じません。\n\nLangfuseとLangSmithも、より広いオブザーバビリティのデータの一部としてトレース単位のトークン使用量とコストを記録しており、多くのチームにはこれで十分です。ただしどちらも、Heliconeのようにコスト管理を独立した製品面として前に出してはいません。PromptLayerはリクエスト単位のコス
+- **どの代替が近いかは、どのツールから移るかで決まります。** PromptQuorumはこの章のツールを検証していません。情報は各プロジェクトのページによるものです。
+- **Langfuseの代替：** [Arize Phoenix](https://github.com/Arize-ai/phoenix)はElastic License 2.0でソースが公開されています。ホスト版のArize AXは月2.5万スパン・保持15日の無料枠と、月50ドルのProがあります。Cometの[Opik](https://www.comet.com/site/pricing/)はApache-2.0のオープンソースで、クラウドは月2.5万スパン・保持60日まで無料、Proは10万スパンで月19ドルです。
+- **LangSmithの代替（オープンソース含む）：** ライセンス料なしで自己ホストできるオープンソースは、ここではLangfuseとOpikの2つです。Phoenixも自己ホストできますが、Elastic License 2.0はOSI認定のオープンソースライセンスではありません。
+- **LangSmithからHeliconeへ：** SDKトレーシングをベースURLの変更に置き換えます。リクエスト単位のコストは得られますが、LangGraphのステップ単位の自動トレースは失われます。1つのサービスで1週間併用してから残りを移し、先にHeliconeの所有者の問題を整理してください。
+- **LangSmithからLangfuseへ：** SDK型のトレーシングは維持でき、LangfuseにはLangChain連携があります。LangSmithの基本トレースは14日しか残らないため、解約前に必要なデータセットとプロンプトを書き出してください。
+- 移行前には月額だけでなく、保持期間、データの保存場所、エクスポート手段を比較してください。
+- **データ所在地を自分で管理したい小規模チーム** → 自己ホストのLangfuse。プロジェクト単位のRBACや監査ログが必要なら、先にEnterpriseの一覧を確認してください。
+- **SOC-2やHIPAAが必要な規制業種** → 月799ドルのHelicone Team、または月199ドルのLangfuse Pro。各社の料金ページには、前者にSOC-2とHIPAA、後者にSOC2・ISO27001・BAAが記載されています。最新のレポートと契約はベンダーに確認してください。 Heliconeは2026年に所有者が変わったため、最新のコンプライアンス文書は新しい所有者に確認してください。
+- **欧州連合** — トレースの保管庫は利用者の入力をそのまま保持するため、GDPRの下では他と変わらない取扱いにあたります。そのトレースを受け取る米国ホストのオブザーバビリティ事業者は、契約条件とインフラが別段の定めをしていない限り、第44条から第49条の意味での移転を構成します。採用する基盤とは第28条の処理者契約が必要です。トレースが自社インフラから出ないため、これはEUで自己ホストのLangfuseを選ぶ最も強い実務上の論拠になります。ただし、保存前に個人データを取り除けるサーバー側のデータマスキングがEnterprise限定の機能である点には注意してください。
+- **日本** — 監査証跡が実際に置かれる場所こそオブザーバビリティです。システムが何をしたかの記録そのものだからです。そのため保持期間は利便性ではなくガバナンスの問題になります。Heliconeの無料枠は7日間、LangfuseのHobbyはデータ参照30日間で、どちらも自社の監査要件と照らして確認してください。数か月後に挙動を再構成する必要があるなら、実用的な保持期間のあるプランを見込むか、自分で保持を管理できる自己ホストを選んでください。Langfuse Proの3年間は、ここで公表されている最長の保持期間です。
+- **中国** — データセキュリティ法（数据安全法）とCACの越境移転規則の下では、コンプライアンス上の問題はオブザーバビリティ自体ではなく、本土の利用者トラフィックから作られたトレースを国外の事業者に送ることにあります。本土のチームに提供する構成では、トレースの保管庫を国内インフラに置くことが通常求められます。料金ページと自己ホストページで無料の自己ホスト構成が説明されているため、自己ホストのLangfuseが現実的な道です。データ所在地の全体像については[中国でローカルLLMを動かす](/ja/local-llms/deepseek-local-china-data-privacy-202
+- 公式の自己ホストページは、プロジェクト単位のRBAC、監査ログ、サーバー側のデータマスキングを含む複数の機能をEnterprise限定として挙げています。まさにコンプライアンスのために自己ホストするチームがそれらを必要とすることが多く、構築が済んでから不足に気づきます。
+- 中核の製品については無料ですが、重要な但し書きがあります。自己ホストのコアはMITライセンスで使用量は無制限、オブザーバビリティ、評価、プロンプト管理、データセット、コスト把握を含みます。ただし公式の自己ホストページは、プロジェクト単位のRBAC、監査ログ、サーバー側のデータマスキング、保持期間の管理、SCIMなど複数の機能をEnterprise限定として挙げています。中核の機能は無料ですが、ガバナンス機能は無料ではありません。
+- Langfuseの代替にはどんなものがありますか？
+- 移る理由によります。LangChainやLangGraphのチームにはLangSmith、ソース公開で自己ホストできるArize Phoenix、Apache-2.0のOpik、プロキシ型のHelicone（ただし2026年に所有者が2回変更）があります。PromptQuorumはPhoenixとOpikを検証していません。
+- LangSmithのオープンソース代替はありますか？
+- あります。Langfuse（コアはMIT）とOpik（Apache-2.0）はライセンス料なしで自己ホストできます。Arize Phoenixも自己ホストできますが、Elastic License 2.0はOSI認定ではありません。
+- Mintlifyが2026年3月3日に買収し、保守モードにしました。2026年12月にExperiential Labsが買収を発表し、移行中もエンドポイント、キー、SDKは動くと述べています。新規導入の前にロードマップを確認してください。
+- 規模が大きくなるとプロンプト追跡の費用はどうなりますか？
+- 入門プランはLangfuse Coreが月29ドル、LangSmith Plusが1席39ドル、PromptLayer Proが月49ドル、Helicone Proが月79ドルです。枠を超えると従量課金で、Langfuseは10万ユニットあたり8ドルから、PromptLayer Proは1件0.003ドルです。Langfuseのコアの自己ホストにライセンス料はかかりません。
+- **Langfuseを選ぶなら** 連携が最も広く、自己ホストの選択肢もほしい場合。次の一歩：無料のHobby枠かDocker Composeでの構築から始め、プロジェクト単位のRBACや監査ログが要るならEnterpriseの一覧を確認してください。
+- **Heliconeを選ぶなら** コストの可視化が痛みで、今日動かしたい場合。次の一歩：無料枠でサービスを1つプロキシ経由にし、コストのデータが事業者の請求と合うか確かめてください。 新しいサービスを載せる前に、Heliconeの所有者とロードマップを確認してください。
+- 無料のMIT自己ホスト段階と、RBAC・監査ログ・データマスキングを含むEnterprise限定の複数の機能。
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- 2026年3月3日の発表。保守モードについて記載。
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs：オブザーバビリティとHelicone
+- https://langfuse.com/self-hosting/license-key
+- Langfuse Enterpriseライセンスキー
+- 自己ホストでEnterpriseキーが必要な機能。
+- https://langfuse.com/blog/introducing-gateway.md
+- https://arize.com/pricing
+- https://www.comet.com/site/pricing/
+- [Langfuseレビュー](/ja/power-local-llm/langfuse-review) — 自己ホストできる選択肢の詳細
+- 件超、自己ホストのコアが無料、フレームワーク対応が最も広い。ただし複数の機能はEnterprise限定
+- コスト把握向けのプロキシ型 — Apache-2.0、1万リクエストまで無料、以降月79ドル。2026年に所有者が2回変更
+- **对多数生产团队，我们的默认推荐是 Langfuse：可免费自托管，框架覆盖广。LangChain 和 LangGraph 技术栈适合 LangSmith，每席每月 39 美元起。Helicone 仍是一行接入的代理，每月 79 美元起，但 2026 年两次易主，采用前请先确认路线图。Langfuse 现隶属于 ClickHouse。**
+- **要灵活性和自托管选 Langfuse，已经在用 LangChain 选 LangSmith，想一行代码接入并看清成本选 Helicone，只需要提示词版本管理而非完整可观测性则选 PromptLayer。** 这个选择主要是结构性的：LangSmith 与 Langfuse 通过 SDK 对代码做插桩，而 Helicone 作为代理挡在 API 前面，无需插桩即可捕获每一次调用。这一差别决定了你能拿到什么数据。代理看到的是请求与成本；SDK 追踪器看得到多智能体运行内部的推理步骤。 走代理路线要注意 2026 年的变化：Mintlify 于 3 月收购 Helicone 并转入维护模式，1
+- 星标，自托管免费，集成最广，但先看清 Enterprise 那道墙
+- **代理方案：** Helicone——一行代码，1 万次请求内免费，之后每月 79 美元；2026 年底起归 Experiential Labs
+- ，是这里开源体量最大的一个。云端 Hobby 免费，每月 5 万单元、30 天数据可查、2 个用户；Core 每月 29 美元，含 10 万单元且用户数不限；Pro 每月 199 美元，保留三年；Enterprise 每月 2499 美元。自托管开源内核免费且不限量。
+- **一处值得更正的说法：** 部分对比文章将 Langfuse 描述为「MIT 许可、没有功能墙」。但它自己的 README 写着仓库「MIT licensed, except for the `ee` folders」，其自托管定价页更列出多项 Enterprise 专有功能：服务端数据脱敏、按项目 RBAC、保留期管理、SCIM、审计日志等。核心的可观测性与评估确实免费；治理类功能不免费。
+- **LangSmith**——Developer 免费，每月最多 5000 条基础追踪、1 个席位。Plus 每席位每月 39 美元，含最多 1 万条基础追踪，超出后按 LangChain Standard Unit（LSU）按量计费，1 LSU = 1.00 美元。Enterprise 为定制报价，提供自托管与混合部署。 基础追踪保留 14 天，扩展追踪保留 180 天。
+- **Helicone**——是代理而非 SDK，因此接入只需一行，无需插桩即可捕获每一次调用。Hobby 免费，含 1 万次请求、1 GB、7 天保留；Pro 每月 79 美元，席位不限、保留一个月；Team 每月 799 美元，保留三个月，其定价页列有 SOC-2 与 HIPAA 支持。 **归属：** Mintlify 于 2026 年 3 月 3 日收购 Helicone 并转入维护模式（安全更新、缺陷修复、支持新模型）。2026 年 12 月 Experiential Labs 宣布收购 Helicone，并称迁移期间现有端点、密钥和 SDK 照常可用。
+- **你想今天就有可观测性，且不想改 SDK** → Helicone。代理意味着一行代码，并默认在每次请求上带出成本数据。 请先看 Helicone 一节中的归属说明。
+- **四者优化的是技术栈上不同的位置，而不是逐项功能对拼。** 价格与归属信息于 2026 年 12 月 13 日从各厂商页面读取，星标数来自 GitHub。
+- 多项功能为 Enterprise 专有，包括 项目级 RBAC、审计日志与数据脱敏——见自托管一节
+- 想给自己留退路就用 Langfuse。如果需要 项目级 RBAC 或审计日志，请先核对 Enterprise 清单，因为免费层并不包含。
+- 因为 Helicone 是代理，接入就是换个基础 URL，而不是启动一个插桩项目；它默认在每次调用上捕获成本与请求数据，不需要谁去决定追踪什么。这让它成为四者中见效最快的一个，也解释了为什么成本跟踪是它最强的一面：按请求拆解成本、跨多个密钥与模型看清花销，本身就是核心产品，而不是架在追踪之上的报表视图。Hobby 免费，含 1 万次请求、1 GB 存储与 7 天保留；Pro 每月 79 美元，席位不限、保留一个月；Team 每月 799 美元，增加三个月保留，其定价页列有 SOC-2 与 HIPAA 支持（证明与协议请向厂商索取）；Enterprise 增加本地部署、SAML 单点登录与不限保
+- 2026 年两次易主，Experiential Labs 的长期路线图尚未详细公布
+- 当痛点是成本可见性、且上手速度重要时，用 Helicone。如果同时还需要智能体的步骤级细节，就再配一个 SDK 追踪器。 新项目在依赖该代理之前，请先向 Experiential Labs 询问路线图。
+- **ClickHouse, Inc. 于 2026 年 1 月 16 日收购了 Langfuse，与由 Dragoneer 领投的 4 亿美元 D 轮同步宣布。** 当时 SiliconANGLE 对该收购作了报道，ClickHouse 官方博客也发布了公告（两者均链接于「来源」）。\n\n最直接的证据就在仓库里：LICENSE 文件现在以「Copyright (c) 2023-2026 ClickHouse, Inc.」开头。项目仍在活跃开发。\n\n这桩组合有其内在逻辑。Langfuse 本来就把追踪数据存在 ClickHouse 里，因此买方拥有产品底下那套数据库，并不是一个外行收购者。
+- **四者之中，只有 Langfuse 的定价页与自托管页描述了免费自托管部署，但那句被反复重复的「免费版与付费版之间没有功能墙」是错的。** 它自己的自托管页面把多项能力列为 Enterprise 专有：服务端数据脱敏、按项目 RBAC、数据保留期管理、SCIM 用户预置、组织创建者、界面定制、审计日志、管理与实例管理 API，以及受保护的部署标签。\n\n读这份清单时，想想自托管通常是为谁准备的。团队选择自托管，是为了数据驻留或监管压力，而 项目级 RBAC、审计日志与数据脱敏恰恰是受监管团队需要的东西。免费层确实覆盖了可观测性、评估、提示词管理、数据集、追踪与成本跟踪，且用量不限。它没有覆
+- **Helicone 是围绕成本可见性构建的，原因就在代理这个架构。** 由于每次调用都从它经过，成本与令牌数据默认在每次请求上被捕获，不需要谁去决定给什么插桩，因此不会因为有人忘了包装某个服务而留下盲区。\n\nLangfuse 与 LangSmith 也会把令牌用量与每条追踪的成本记录下来，作为其更广的可观测性数据的一部分，这对多数团队够用。但两者都没有像 Helicone 那样，把成本管理当作一个独立的产品面来呈现。PromptLayer 会记录每次请求的成本，但通过日志视图呈现，而非专门的成本看板。\n\n坦率地说，这是侧重点的差别，不是能力的差别。如果你想回答「在十二个服务里，是哪个
+- Langfuse 与 LangSmith 的替代方案
+- **最接近的替代方案取决于你要离开哪个工具。** PromptQuorum 未测试本节中的任何工具，信息来自各项目自己的页面。
+- **Langfuse 的替代：** [Arize Phoenix](https://github.com/Arize-ai/phoenix) 以 Elastic License 2.0 公开源码；托管版 Arize AX 免费层每月 2.5 万 span、保留 15 天，Pro 每月 50 美元。Comet 的 [Opik](https://www.comet.com/site/pricing/) 采用 Apache-2.0 开源；云端每月 2.5 万 span 以内免费、保留 60 天，Pro 每月 19 美元含 10 万 span。
+- **LangSmith 的替代（含开源）：** 这里可免授权费自托管的开源选项是 Langfuse 和 Opik。Phoenix 也能自托管，但 Elastic License 2.0 并非 OSI 认可的开源许可证。
+- **从 LangSmith 换到 Helicone：** 用修改基础 URL 代替 SDK 追踪。你会得到逐请求的成本数据，但失去 LangGraph 的自动步骤级追踪。先在一个服务上并行运行一周再迁移其余部分，并先弄清 Helicone 的归属问题。
+- **从 LangSmith 换到 Langfuse：** 仍是 SDK 式追踪，Langfuse 提供 LangChain 集成。LangSmith 基础追踪只保留 14 天，取消订阅前请导出需要的数据集和提示词。
+- 迁移前请比较保留期、数据存放地点和导出途径，而不只是月费。
+- **想自己掌控数据驻留的小团队** → 自托管 Langfuse；若需要 项目级 RBAC 或审计日志，先核对 Enterprise 清单。
+- **需要 SOC-2 或 HIPAA 的受监管行业** → 每月 799 美元的 Helicone Team，或每月 199 美元的 Langfuse Pro；两家的定价页分别列有 SOC-2 与 HIPAA 支持、SOC2、ISO27001 与 BAA。请向厂商索取当前的报告与协议。 Helicone 在 2026 年已易主，请向新的所有者确认当前的合规文件。
+- **欧盟** — 追踪存储会原样保留用户输入，因此在 GDPR 之下这与其他处理并无二致；而一家位于美国的托管可观测性厂商接收这些追踪，除非其条款与基础设施另有安排，否则构成第 44 至 49 条意义上的传输。你需要与所采用的平台签订第 28 条的处理者合同。这也是在欧盟选择自托管 Langfuse 最有力的现实理由，因为追踪从不离开你的基础设施——但要注意，能让你在存储前剥离个人数据的服务端数据脱敏，正属于 Enterprise 保留的能力之一。
+- **日本** — 可观测性正是审计轨迹的实际所在——它就是系统做了什么的记录。于是保留窗口成了治理问题而非便利问题：Helicone 免费层保留 7 天，Langfuse Hobby 给 30 天可查，请对照自身的审计要求核对。如果你需要在数月之后重建行为，请把预算放在有实质保留期的层级上，或者通过自托管自己掌控。Langfuse Pro 的三年，是这里公布的最长保留期。
+- **中国** — 在《数据安全法》与网信办的跨境传输规则之下，合规问题在于把由内地用户流量构成的追踪数据发往境外可观测性厂商，而不在于可观测性本身。面向内地团队的部署通常要求追踪存储落在境内基础设施上。自托管 Langfuse 是可行路径，因为其定价页与自托管页描述了免费自托管部署——数据驻留的整体图景，见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。
+- 它自己的自托管页面列出了多项 Enterprise 专有功能，包括按项目 RBAC、审计日志与服务端数据脱敏。正是为了合规而自托管的团队往往需要这些，却在部署完成之后才发现缺口。
+- 核心产品是免费的，但有一条重要附注。自托管内核采用 MIT 许可、用量不限，覆盖可观测性、评估、提示词管理、数据集与成本跟踪。不过它自己的自托管页面列出了多项 Enterprise 专有功能，包括按项目 RBAC、审计日志、服务端数据脱敏、保留期管理与 SCIM。核心功能免费；治理类功能不免费。
+- 取决于离开的原因。LangChain 和 LangGraph 团队适合 LangSmith；Arize Phoenix 公开源码且可自托管；Opik 为 Apache-2.0 开源；Helicone 以代理方式工作，但 2026 年两次易主。PromptQuorum 未测试 Phoenix 和 Opik。
+- 有。Langfuse（MIT 核心）和 Opik（Apache-2.0）都可免授权费自托管。Arize Phoenix 也能自托管，但 Elastic License 2.0 只是公开源码，并非 OSI 认可。
+- Mintlify 于 2026 年 3 月 3 日收购 Helicone 并转入维护模式。2026 年 12 月 Experiential Labs 宣布收购，并称迁移期间端点、密钥和 SDK 照常可用。新项目采用前请询问路线图。
+- 入门套餐为 Langfuse Core 每月 29 美元、LangSmith Plus 每席 39 美元、PromptLayer Pro 每月 49 美元、Helicone Pro 每月 79 美元。超出额度按用量付费：Langfuse 每 10 万单元 8 美元起，PromptLayer Pro 每次事务 0.003 美元。自托管 Langfuse 核心无需授权费。
+- **选 Langfuse，如果**你想要最广的集成以及自托管的选项——下一步：从免费的 Hobby 层或一套 Docker Compose 部署开始；若需要 项目级 RBAC 或审计日志，请核对 Enterprise 清单。
+- **选 Helicone，如果**成本可见性是痛点、而且你今天就想跑起来——下一步：在免费层把一个服务指向代理，核对成本数据是否与厂商账单对得上。 在把新服务接上去之前，先确认 Helicone 的归属和路线图。
+- 免费的 MIT 自托管层级，以及包含 RBAC、审计日志与数据脱敏在内的多项 Enterprise 专有功能。
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- 2026 年 3 月 3 日公告，含维护模式说明。
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs：可观测性与 Helicone
+- https://langfuse.com/self-hosting/license-key
+- https://langfuse.com/blog/introducing-gateway.md
+- https://arize.com/pricing
+- https://www.comet.com/site/pricing/
+- [Langfuse 评测](/zh/power-local-llm/langfuse-review)——可自托管方案的详细介绍
+- 星标，自托管内核免费，框架覆盖最广，但有多项功能为 Enterprise 专有
+- 用于成本追踪的代理方案——Apache-2.0，1 万次请求内免费，之后每月 79 美元；2026 年两次易主
+- بديل LangSmith مفتوح المصدر
+- **توصيتنا الافتراضية لمعظم فرق الإنتاج هي Langfuse: استضافة ذاتية مجانية وتغطية واسعة للأطر. يناسب LangSmith حزم LangChain وLangGraph، من 39 دولاراً للمقعد شهرياً. ولا يزال Helicone يعمل وكيلاً (proxy) بسطر واحد من 79 دولاراً شهرياً، لكنه غيّر مالكه مرتين في 2026، فراجع خارطة طريقه أولاً. وأصبح Lang
+- **‏Langfuse للمرونة والاستضافة الذاتية، وLangSmith إن كنت أصلًا على LangChain، وHelicone لوضوح التكاليف بتكامل من سطر واحد، وPromptLayer فقط إن كنت تحتاج إلى إدارة إصدارات المطالبات لا إلى مراقبة كاملة.** القرار بنيوي في جوهره: يعتمد LangSmith وLangfuse على حزمة تطوير تُجهّز شيفرتك، بينما يقف Helico
+- **الأفضل إجمالًا:** ‏Langfuse — 
+-  نجمة، استضافة ذاتية مجانية، أوسع تكاملات، لكن راجع أولًا جدار مستوى Enterprise
+- **خيار الوكيل:** ‏Helicone — سطر واحد من الشيفرة، مجاني حتى 10 آلاف طلب ثم 79 دولاراً شهرياً، وتملكه Experiential Labs منذ أواخر 2026
+-  نجمة على GitHub، وهو الأكبر حضورًا في المصادر المفتوحة هنا. خطة Hobby السحابية مجانية بـ 50 ألف وحدة شهريًا و30 يومًا للوصول إلى البيانات ومستخدمَين؛ وCore بـ 29 دولارًا شهريًا مع 100 ألف وحدة ومستخدمين بلا حد؛ وPro بـ 199 دولارًا شهريًا مع احتفاظ لثلاث سنوات؛ وEnterprise بـ 2499 دولارًا شهريًا. أم
+- **تصحيح يستحق الإيراد:** بعض المقارنات تصف Langfuse بأنه مرخّص بـ MIT دون أي جدار للميزات. لكن ملف README الخاص به يقول إن المستودع «MIT licensed, except for the `ee` folders»، وصفحة الاستضافة الذاتية تُدرج عدة ميزات حصرية لمستوى Enterprise: إخفاء البيانات على الخادم، والتحكم بالصلاحيات على مستوى ال
+- **‏LangSmith** — مستوى Developer مجاني بحد أقصى 5000 تتبّع أساسي شهريًا ومقعد واحد. وPlus بـ 39 دولارًا للمقعد شهريًا بحد أقصى 10 آلاف تتبّع أساسي، ثم فوترة بالاستهلاك بوحدات LangChain Standard Units (LSU)، بواقع 1.00 دولار لكل وحدة. وEnterprise بسعر مخصص مع خيارات للاستضافة الذاتية والهجينة. وتُحفظ
+- **‏Helicone** — وكيل بدل حزمة تطوير، فالتكامل سطر واحد ويلتقط كل نداء دون تجهيز. خطة Hobby مجانية بـ 10 آلاف طلب و1 غيغابايت واحتفاظ 7 أيام؛ وPro بـ 79 دولارًا شهريًا بمقاعد بلا حد واحتفاظ شهر واحد؛ وTeam بـ 799 دولارًا شهريًا مع احتفاظ ثلاثة أشهر، وتذكر صفحة أسعاره دعم SOC-2 وHIPAA. **الملكية:** اس
+- **تريد مراقبة اليوم دون إعادة كتابة بحزمة تطوير** ← Helicone. الوكيل يعني سطرًا واحدًا وبيانات تكلفة مع كل طلب افتراضيًا. اقرأ أولاً ملاحظة الملكية في قسم Helicone.
+- **كل أداة تُحسّن نقطة مختلفة في المنظومة بدل التنافس ميزةً بميزة.** قُرئت الأسعار ومعلومات الملكية من صفحات المزوّدين في 13 ديسمبر 2026، وأعداد النجوم من GitHub.
+-  نجمة، نواة مجانية للاستضافة الذاتية، أوسع تغطية لأطر العمل
+- عدة ميزات حصرية لمستوى Enterprise، منها التحكم بالصلاحيات على مستوى المشروع وسجلات التدقيق وإخفاء البيانات — انظر قسم الاستضافة الذاتية
+- استخدم Langfuse إن أردت إبقاء خياراتك مفتوحة. وراجع قائمة Enterprise أولًا إن كنت تحتاج إلى التحكم بالصلاحيات على مستوى المشروع أو سجلات التدقيق، فهما ليسا ضمن المستوى المجاني.
+- لأن Helicone وكيل، فإن تبنّيه يعني تغيير عنوان الأساس لا إطلاق مشروع تجهيز، وهو يلتقط بيانات التكلفة والطلب في كل نداء افتراضيًا دون أن يقرر أحد ما الذي يُتتبَّع. وهذا يجعله الأسرع بين الأربعة في تحقيق قيمة، ويفسّر لماذا تتبّع التكاليف أقوى جوانبه: فتفصيل التكلفة لكل طلب ووضوح الإنفاق عبر مفاتيح ونم
+- تغيّر المالك مرتين في 2026، ولم تُفصَّل بعد خارطة الطريق طويلة المدى لدى Experiential Labs
+- استخدم Helicone حين يكون وضوح التكاليف هو الوجع وتكون سرعة التبنّي مهمة. واقرنه بمتتبّع حزمة تطوير إن احتجت أيضًا إلى تفاصيل خطوات الوكيل. في أي مشروع جديد اسأل Experiential Labs عن خارطة الطريق قبل أن تعتمد على الوكيل.
+- **استحوذت ClickHouse, Inc. على Langfuse في 16 يناير 2026، وأُعلن ذلك مع جولة التمويل من الفئة D بقيمة 400 مليون دولار التي قادتها Dragoneer.** نشرت SiliconANGLE خبر الاستحواذ حينها، وأُعلن عنه في مدونة ClickHouse الرسمية (والمصدران مرتبطان في قسم المصادر).\n\nوأوضح دليل موجود في المستودع نفسه: ملف L
+- **من بين الأربعة، Langfuse هو الذي تصف صفحتا الأسعار والاستضافة الذاتية لديه نشرًا ذاتيًا مجانيًا، لكن المقولة المكررة بأنه لا يوجد جدار ميزات بين المجاني والمدفوع مقولة خاطئة.** فصفحة الاستضافة الذاتية الخاصة به تُدرج عدة قدرات بوصفها حصرية لمستوى Enterprise: إخفاء البيانات على الخادم، والتحكم بالص
+- أساسي: 14 يوماً؛ ممتد: 180 يوماً
+- **بُني Helicone حول وضوح التكاليف، والسبب هو بنية الوكيل.** فلأن كل نداء يمرّ عبره، تُلتقط بيانات التكلفة والرموز افتراضيًا في كل طلب دون أن يقرر أحد ما الذي يُجهَّز، فلا تنشأ نقاط عمياء بسبب خدمة نسي أحدهم تغليفها.\n\nويسجّل Langfuse وLangSmith استهلاك الرموز والتكلفة لكل تتبّع ضمن بيانات المراقبة 
+- بدائل Langfuse وLangSmith
+- **يتوقف البديل الأقرب على الأداة التي تغادرها.** لم تختبر PromptQuorum أياً من أدوات هذا القسم، والمعلومات من صفحات المشاريع نفسها.
+- **بدائل Langfuse:** ‏[Arize Phoenix](https://github.com/Arize-ai/phoenix) متاح المصدر بموجب Elastic License 2.0؛ وتقدّم الخدمة المستضافة Arize AX طبقة مجانية بـ 25 ألف span شهرياً واحتفاظ 15 يوماً، وPro بـ 50 دولاراً شهرياً. أما [Opik](https://www.comet.com/site/pricing/) من Comet فمفتوح المصدر بموج
+- **بدائل LangSmith بما فيها مفتوحة المصدر:** ‏Langfuse وOpik هما هنا الخياران مفتوحا المصدر اللذان يمكن استضافتهما ذاتياً دون رسوم ترخيص. ويمكن استضافة Phoenix ذاتياً أيضاً، لكن Elastic License 2.0 ليست رخصة مفتوحة المصدر معتمدة من OSI.
+- **الانتقال من LangSmith إلى Helicone:** تستبدل تتبّع حزمة التطوير بتغيير عنوان URL الأساسي. تكسب بيانات التكلفة لكل طلب وتفقد تتبّع خطوات LangGraph التلقائي. شغّل الاثنين أسبوعاً على خدمة واحدة قبل نقل الباقي، واحسم مسألة ملكية Helicone أولاً.
+- **الانتقال من LangSmith إلى Langfuse:** تحتفظ بالتتبّع عبر حزمة التطوير، ويوفّر Langfuse تكاملاً مع LangChain. صدّر مجموعات البيانات والمطالبات التي تحتاجها قبل الإلغاء، لأن التتبعات الأساسية في LangSmith لا تُحفظ سوى 14 يوماً.
+- قبل الانتقال قارن مدة الاحتفاظ وموقع البيانات وطريقة التصدير، لا الرسوم الشهرية وحدها.
+- **فريق صغير يريد التحكم في مقر البيانات** ← Langfuse مستضافًا ذاتيًا، مع مراجعة قائمة Enterprise أولًا إن لزمه التحكم بالصلاحيات على مستوى المشروع أو سجلات التدقيق.
+- **قطاع خاضع للتنظيم يحتاج إلى SOC-2 أو HIPAA** ← Helicone Team بـ 799 دولارًا شهريًا، أو Langfuse Pro بـ 199 دولارًا شهريًا؛ وفق صفحتي أسعار المزوّدين يُذكر SOC-2 وHIPAA لدى Helicone، وSOC2 وISO27001 واتفاقية شريك أعمال لدى Langfuse. اطلب من المزوّد التقرير والاتفاقية الساريين. غيّر Helicone مالكه ف
+- **الاتحاد الأوروبي** — مخزن التتبّعات يحفظ مدخلات المستخدمين حرفيًا، فهو بموجب اللائحة العامة لحماية البيانات معالجة كأي معالجة أخرى، ومزوّد مراقبة مستضاف في الولايات المتحدة يستقبل هذه التتبّعات يشكّل نقلًا بمفهوم المواد 44 إلى 49 ما لم تنص شروطه وبنيته التحتية على خلاف ذلك. وستحتاج إلى عقد معالج ب
+- **اليابان** — يُعدّ سجل ما فعله النظام أثر التدقيق الفعلي، ولذلك تصبح نوافذ الاحتفاظ مسألة حوكمة لا مسألة راحة: المستوى المجاني لدى Helicone يحفظ 7 أيام، وHobby لدى Langfuse تمنح 30 يومًا للوصول، فقارن كليهما بمتطلبات التدقيق لديك. وإن كنت ستحتاج إلى إعادة بناء السلوك بعد شهور، فخصّص ميزانية لمستوى 
+- **الصين** — بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني بشأن النقل عبر الحدود، تكمن مشكلة الامتثال في إرسال تتبّعات مبنية على حركة مستخدمي البر الرئيسي إلى مزوّد مراقبة أجنبي، لا في المراقبة نفسها. وعمليات النشر التي تخدم فرقًا في البر الرئيسي تتطلب عادةً أن يقيم مخزن التتبّعات ع
+- صفحة الاستضافة الذاتية الخاصة به تُدرج عدة ميزات حصرية لمستوى Enterprise، منها التحكم بالصلاحيات على مستوى المشروع وسجلات التدقيق وإخفاء البيانات على الخادم. والفرق التي تستضيف ذاتيًا بدافع الامتثال تحديدًا تحتاج غالبًا إلى هذه بالذات، وتكتشف النقص بعد أن يكون النشر قد اكتمل.
+- نعم بالنسبة إلى المنتج الأساسي، مع تحفّظ مهم. النواة المستضافة ذاتيًا مرخّصة بـ MIT وبلا حد للاستخدام، وتغطي المراقبة والتقييمات وإدارة المطالبات ومجموعات البيانات وتتبّع التكاليف. لكن صفحة الاستضافة الذاتية الخاصة به تُدرج عدة ميزات حصرية لمستوى Enterprise، منها التحكم بالصلاحيات على مستوى المشروع 
+- يتوقف ذلك على سبب المغادرة. يناسب LangSmith فرق LangChain وLangGraph، وArize Phoenix متاح المصدر ويمكن استضافته ذاتياً، وOpik مفتوح المصدر بموجب Apache-2.0، ويعمل Helicone وكيلاً لكنه غيّر مالكه مرتين في 2026. لم تختبر PromptQuorum أداتي Phoenix وOpik.
+- هل يوجد بديل مفتوح المصدر لـ LangSmith؟
+- نعم. يمكن استضافة Langfuse (نواة MIT) وOpik (رخصة Apache-2.0) ذاتياً دون رسوم ترخيص. كذلك Arize Phoenix، لكن رخصته Elastic License 2.0 تتيح المصدر ولا تعتمدها OSI.
+- هل لا يزال Helicone يُصان؟
+- استحوذت Mintlify على Helicone في 3 مارس 2026 ووضعته في وضع الصيانة. وفي ديسمبر 2026 أعلنت Experiential Labs استحواذها عليه، وقالت إن نقاط النهاية والمفاتيح وحزم التطوير تظل تعمل أثناء الترحيل. اسأل عن خارطة الطريق قبل اعتماده في مشروع جديد.
+- كم يكلف تتبّع المطالبات مع التوسع؟
+- خطط الدخول هي 29 دولاراً شهرياً (Langfuse Core) و39 دولاراً للمقعد (LangSmith Plus) و49 دولاراً شهرياً (PromptLayer Pro) و79 دولاراً شهرياً (Helicone Pro). وفوق الحصة تدفع حسب الاستهلاك: Langfuse من 8 دولارات لكل 100 ألف وحدة، وPromptLayer Pro بـ 0.003 دولار للمعاملة. ولا رسوم ترخيص لاستضافة نواة La
+- **استخدم Langfuse إن** أردت أوسع التكاملات وخيار الاستضافة الذاتية — الخطوة التالية: ابدأ من مستوى Hobby المجاني أو من نشر عبر Docker Compose، وراجع قائمة Enterprise إن كنت تحتاج إلى التحكم بالصلاحيات على مستوى المشروع أو سجلات التدقيق.
+- **استخدم Helicone إن** كان وضوح التكاليف هو الوجع وأردت تشغيله اليوم — الخطوة التالية: مرّر خدمة واحدة عبر الوكيل على المستوى المجاني وتأكد من مطابقة بيانات التكلفة لفاتورة مزوّدك. تحقق من مالك Helicone وخارطة طريقه قبل ربط خدمات جديدة به.
+- مستوى MIT المجاني للاستضافة الذاتية والميزات الحصرية لمستوى Enterprise، ومنها التحكم بالصلاحيات وسجلات التدقيق وإخفاء البيانات.
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- Mintlify تستحوذ على Helicone
+- إعلان 3 مارس 2026 ويتضمن وضع الصيانة.
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs: المراقبة وHelicone
+- إعلان الاستحواذ في ديسمبر 2026 وخطة الترحيل.
+- https://langfuse.com/self-hosting/license-key
+- مفتاح ترخيص Langfuse Enterprise
+- الميزات التي تتطلب مفتاح Enterprise عند الاستضافة الذاتية.
+- https://langfuse.com/blog/introducing-gateway.md
+- إعلان النسخة التجريبية العامة في نوفمبر 2026.
+- https://arize.com/pricing
+- https://www.comet.com/site/pricing/
+- خطط Opik مفتوحة المصدر والسحابية.
+- [مراجعة Langfuse](/ar/power-local-llm/langfuse-review) — خيار الاستضافة الذاتية بالتفصيل
+-  نجمة، نواة مجانية للاستضافة الذاتية، أوسع تغطية لأطر العمل، وإن كانت عدة ميزات حصرية لمستوى Enterprise
+- خيار وكيل لتتبّع التكلفة — Apache-2.0، مجاني حتى 10 آلاف طلب ثم 79 دولاراً شهرياً؛ غيّر مالكه مرتين في 2026
+- **대부분의 운영 팀에 대한 기본 추천은 Langfuse입니다. 무료로 자체 호스팅할 수 있고 프레임워크 지원 범위가 넓습니다. LangChain과 LangGraph 스택에는 좌석당 월 39달러부터인 LangSmith가 맞습니다. Helicone은 여전히 한 줄로 붙이는 프록시(월 79달러부터)이지만 2026년에 소유주가 두 번 바뀌었으므로 도입 전에 로드맵을 확인하십시오. Langfuse는 이제 ClickHouse 소속입니다.**
+- **유연성과 자체 호스팅이라면 Langfuse, 이미 LangChain을 쓰고 있다면 LangSmith, 한 줄 연동으로 비용을 들여다보고 싶다면 Helicone, 완전한 옵저버빌리티가 아니라 프롬프트 버전 관리만 필요하다면 PromptLayer입니다.** 이 선택은 본질적으로 구조의 문제입니다. LangSmith와 Langfuse는 SDK로 코드를 계측하지만, Helicone은 API 앞에 프록시로 서서 계측 없이 모든 호출을 잡아냅니다. 이 차이가 어떤 데이터를 얻는지를 결정합니다. 프록시는 요청과 비용을 보고, SDK 트레이서
+- **종합 최고:** Langfuse — 스타 
+- 개 이상, 자체 호스팅 무료, 가장 넓은 연동. 다만 Enterprise 장벽을 먼저 확인
+- **프록시 선택지:** Helicone — 코드 한 줄, 1만 요청까지 무료, 이후 월 79달러. 2026년 말부터 Experiential Labs 소속
+- **Langfuse** — GitHub 스타 
+- 개 이상로, 여기서 오픈소스 기반이 가장 큽니다. 클라우드 Hobby는 무료이며 월 5만 유닛, 데이터 조회 30일, 사용자 2명입니다. Core는 월 29달러로 10만 유닛에 사용자 수 무제한, Pro는 월 199달러로 3년 보존, Enterprise는 월 2,499달러입니다. 오픈소스 코어를 자체 호스팅하는 것은 무료이며 제한이 없습니다.
+- **바로잡을 만한 대목:** 일부 비교 글은 Langfuse를 "기능 장벽 없는 MIT 라이선스"로 소개합니다. 하지만 공식 README는 저장소가 "MIT licensed, except for the `ee` folders"라고 밝히고 있고, 자체 호스팅 요금 페이지는 서버 측 데이터 마스킹, 프로젝트 단위 RBAC, 보존 기간 관리, SCIM, 감사 로그 등 여러 가지를 Enterprise 전용으로 명시합니다. 기본 옵저버빌리티와 평가는 실제로 무료지만, 거버넌스 기능은 그렇지 않습니다.
+- **LangSmith** — Developer는 무료이며 월 최대 5,000건의 기본 트레이스와 좌석 1개를 제공합니다. Plus는 좌석당 월 39달러로 기본 트레이스 1만 건까지 포함하고, 초과분은 사용량 과금으로 LangChain Standard Unit(LSU) 단위이며 1 LSU는 1.00달러입니다. Enterprise는 맞춤 견적이며 자체 호스팅과 하이브리드 옵션을 제공합니다. 기본 트레이스는 14일, 확장 트레이스는 180일 동안 보관됩니다.
+- **Helicone** — SDK가 아닌 프록시라서 연동이 한 줄이면 되고, 계측 없이 모든 호출을 잡습니다. Hobby는 무료로 1만 요청, 1GB, 보존 7일입니다. Pro는 월 79달러로 좌석 무제한에 보존 1개월, Team은 월 799달러로 보존 3개월이며, 요금 페이지에는 SOC-2와 HIPAA 지원이 기재돼 있습니다. **소유 구조:** Mintlify는 2026년 3월 3일 Helicone을 인수해 유지보수 모드(보안 업데이트, 버그 수정, 신규 모델 지원)로 전환했습니다. 2026년 12월 Experiential La
+- **SDK를 고치지 않고 오늘 당장 옵저버빌리티가 필요하다** → Helicone. 프록시라서 코드 한 줄이면 되고, 기본적으로 모든 요청에 비용 데이터가 붙습니다. 먼저 Helicone 절의 소유 구조 안내를 확인하십시오.
+- **네 도구는 기능을 정면으로 겨루기보다 스택의 서로 다른 지점을 최적화합니다.** 가격과 소유 정보는 2026년 12월 13일 각 업체 페이지에서 확인했으며, 스타 수는 GitHub 기준입니다.
+- 개 이상, 무료 자체 호스팅 코어, 가장 넓은 프레임워크 지원
+- 프로젝트 수준 RBAC, 감사 로그, 데이터 마스킹을 포함한 여러 기능이 Enterprise 전용(자체 호스팅 절 참고)
+- 선택지를 열어두고 싶다면 Langfuse입니다. 프로젝트 수준 RBAC나 감사 로그가 필요하다면 무료 등급에 포함되지 않으므로 Enterprise 목록을 먼저 확인하세요.
+- Helicone은 프록시이므로 도입이 계측 프로젝트가 아니라 베이스 URL 변경으로 끝나고, 무엇을 트레이싱할지 누군가 정할 필요 없이 기본적으로 모든 호출에서 비용과 요청 데이터를 수집합니다. 그래서 넷 중 가치가 가장 빨리 나오며, 비용 추적이 가장 강한 면인 이유도 여기 있습니다. 요청 단위 비용 분해와 여러 키·모델에 걸친 지출 가시성이 핵심 제품이지, 트레이싱 위에 얹은 리포트 화면이 아닙니다. Hobby는 무료로 1만 요청, 스토리지 1GB, 보존 7일입니다. Pro는 월 79달러로 좌석 무제한에 보존 1개월, Team은
+- 2026년에 소유주가 두 번 바뀌었고, Experiential Labs의 장기 로드맵은 아직 자세히 공개되지 않음
+- 비용 가시성이 통증이고 도입 속도가 중요하다면 Helicone입니다. 에이전트 단계별 정보까지 필요하다면 SDK 트레이서와 함께 쓰세요. 새 프로젝트라면 프록시에 의존하기 전에 Experiential Labs에 로드맵을 문의하십시오.
+- **ClickHouse, Inc.는 2026년 1월 16일 Langfuse를 인수했으며, Dragoneer가 주도한 4억 달러 규모 시리즈 D와 함께 발표됐습니다.** 인수는 당시 SiliconANGLE이 보도했고 ClickHouse 공식 블로그에서 발표됐습니다(두 출처 모두 출처 섹션에 링크됨).\n\n가장 분명한 근거는 저장소 자체에 있습니다. LICENSE 파일은 이제 "Copyright (c) 2023-2026 ClickHouse, Inc."로 시작합니다. 프로젝트는 여전히 활발히 개발되고 있으며.\n\n여기에는 나름의 논리
+- **넷 중 요금 페이지와 자체 호스팅 페이지에서 무료 자체 호스팅 배포를 설명하는 것은 Langfuse이지만, 무료와 유료 사이에 기능 장벽이 없다는 자주 반복되는 주장은 사실이 아닙니다.** 공식 자체 호스팅 페이지는 여러 가지를 Enterprise 전용으로 명시합니다. 서버 측 데이터 마스킹, 프로젝트 단위 RBAC, 데이터 보존 기간 관리, SCIM 사용자 프로비저닝, 조직 생성자, UI 커스터마이징, 감사 로그, 관리 및 인스턴스 관리 API, 보호된 배포 라벨입니다.\n\n이 목록은 자체 호스팅이 대개 누구를 위한 것인지 
+- **Helicone은 비용 가시성을 중심으로 만들어졌고, 그 이유는 프록시라는 구조에 있습니다.** 모든 호출이 통과하므로 무엇을 계측할지 누군가 정할 필요 없이 기본적으로 모든 요청에서 비용과 토큰 데이터가 수집되며, 누군가 감싸는 것을 잊은 서비스 때문에 사각지대가 생기지 않습니다.\n\nLangfuse와 LangSmith도 더 넓은 옵저버빌리티 데이터의 일부로 트레이스별 토큰 사용량과 비용을 기록하며, 대부분의 팀에는 이것으로 충분합니다. 다만 둘 다 Helicone처럼 비용 관리를 독립된 제품 영역으로 내세우지는 않습니다. 
+- **가장 가까운 대안은 어떤 도구에서 옮기는지에 따라 다릅니다.** PromptQuorum은 이 절의 도구를 테스트하지 않았으며, 정보는 각 프로젝트의 페이지에 근거합니다.
+- **Langfuse 대안:** [Arize Phoenix](https://github.com/Arize-ai/phoenix)는 Elastic License 2.0으로 소스가 공개되어 있습니다. 호스팅 버전 Arize AX는 월 2만 5천 span, 보존 15일의 무료 등급과 월 50달러의 Pro를 제공합니다. Comet의 [Opik](https://www.comet.com/site/pricing/)은 Apache-2.0 오픈소스이며, 클라우드는 월 2만 5천 span까지 보존 60일로 무료이고 Pro는 10만 span에 월 19달러
+- **LangSmith 대안(오픈소스 포함):** 라이선스 비용 없이 자체 호스팅할 수 있는 오픈소스는 여기서 Langfuse와 Opik 두 가지입니다. Phoenix도 자체 호스팅할 수 있지만 Elastic License 2.0은 OSI 승인 오픈소스 라이선스가 아닙니다.
+- **LangSmith에서 Helicone으로:** SDK 트레이싱을 베이스 URL 변경으로 바꿉니다. 요청별 비용 데이터를 얻는 대신 LangGraph의 단계별 자동 트레이스는 잃습니다. 한 서비스에서 일주일간 병행한 뒤 나머지를 옮기고, 먼저 Helicone의 소유 문제를 정리하십시오.
+- **LangSmith에서 Langfuse로:** SDK 방식의 트레이싱은 유지되며 Langfuse는 LangChain 연동을 제공합니다. LangSmith의 기본 트레이스는 14일만 보관되므로 해지 전에 필요한 데이터셋과 프롬프트를 내보내십시오.
+- 옮기기 전에 월 요금뿐 아니라 보존 기간, 데이터 위치, 내보내기 방법을 비교하십시오.
+- **데이터 소재지를 직접 통제하려는 소규모 팀** → 자체 호스팅 Langfuse. 프로젝트 수준 RBAC나 감사 로그가 필요하다면 Enterprise 목록을 먼저 확인하세요.
+- **SOC-2나 HIPAA가 필요한 규제 산업** → 월 799달러 Helicone Team 또는 월 199달러 Langfuse Pro. 각 사 요금 페이지에는 전자에 SOC-2와 HIPAA, 후자에 SOC2·ISO27001·BAA가 기재돼 있습니다. 최신 보고서와 계약은 사업자에 요청하세요. Helicone은 2026년에 소유주가 바뀌었으므로 최신 컴플라이언스 문서를 새 소유사에 확인하십시오.
+- **유럽연합** — 트레이스 저장소는 사용자 입력을 그대로 보관하므로 GDPR 아래에서는 다른 처리와 다를 바 없으며, 이 트레이스를 받는 미국 호스팅 옵저버빌리티 사업자는 약관과 인프라가 달리 정하지 않는 한 제44조에서 제49조가 말하는 이전에 해당합니다. 채택한 플랫폼과 제28조에 따른 처리자 계약이 필요합니다. 트레이스가 자사 인프라를 결코 벗어나지 않으므로 이는 EU에서 Langfuse 자체 호스팅을 택할 가장 강력한 실무적 근거입니다. 다만 저장 전에 개인정보를 제거할 수 있게 해주는 서버 측 데이터 마스킹이 Enterp
+- **일본** — 감사 추적이 실제로 놓이는 곳이 바로 옵저버빌리티입니다. 시스템이 무엇을 했는지에 대한 기록 그 자체이기 때문입니다. 그래서 보존 기간은 편의가 아니라 거버넌스의 문제가 됩니다. Helicone 무료 등급은 7일, Langfuse Hobby는 조회 30일로, 둘 다 자사 감사 요건과 대조해 확인하세요. 수개월 뒤에 동작을 재구성해야 한다면 실질적인 보존 기간을 갖춘 등급을 예산에 잡거나, 직접 통제할 수 있도록 자체 호스팅하세요. Langfuse Pro의 3년은 여기 공개된 가장 긴 보존 기간입니다.
+- **중국** — 데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서 컴플라이언스 문제는 옵저버빌리티 자체가 아니라, 본토 사용자 트래픽으로 만들어진 트레이스를 해외 옵저버빌리티 사업자에게 보내는 데 있습니다. 본토 팀을 대상으로 하는 배포는 대개 트레이스 저장소가 국내 인프라에 있을 것을 요구합니다. 요금 페이지와 자체 호스팅 페이지에서 무료 자체 호스팅 배포를 설명하므로 자체 호스팅 Langfuse가 현실적인 경로입니다. 데이터 소재지의 큰 그림은 [중국에서 로컬 LLM 실행하기](/ko/local-llm
+- 공식 자체 호스팅 페이지는 프로젝트 단위 RBAC, 감사 로그, 서버 측 데이터 마스킹을 포함한 여러 기능을 Enterprise 전용으로 명시합니다. 바로 컴플라이언스 때문에 자체 호스팅하는 팀이 그것들을 필요로 하는 경우가 많은데, 구축을 마친 뒤에야 공백을 발견합니다.
+- 핵심 제품에 대해서는 그렇지만 중요한 단서가 있습니다. 자체 호스팅 코어는 MIT 라이선스에 사용량 제한이 없고 옵저버빌리티, 평가, 프롬프트 관리, 데이터셋, 비용 추적을 포함합니다. 다만 공식 자체 호스팅 페이지는 프로젝트 단위 RBAC, 감사 로그, 서버 측 데이터 마스킹, 보존 기간 관리, SCIM 등 여러 기능을 Enterprise 전용으로 명시합니다. 핵심 기능은 무료이지만 거버넌스 기능은 그렇지 않습니다.
+- 떠나려는 이유에 따라 다릅니다. LangChain과 LangGraph 팀에는 LangSmith, 소스가 공개되고 자체 호스팅이 가능한 Arize Phoenix, Apache-2.0 오픈소스인 Opik, 프록시 방식의 Helicone(2026년 소유주 두 번 변경)이 있습니다. PromptQuorum은 Phoenix와 Opik을 테스트하지 않았습니다.
+- LangSmith의 오픈소스 대안이 있습니까?
+- 있습니다. Langfuse(MIT 코어)와 Opik(Apache-2.0)은 라이선스 비용 없이 자체 호스팅할 수 있습니다. Arize Phoenix도 가능하지만 Elastic License 2.0은 소스 공개일 뿐 OSI 승인 라이선스가 아닙니다.
+- Mintlify가 2026년 3월 3일 인수해 유지보수 모드로 전환했습니다. 2026년 12월 Experiential Labs가 인수를 발표하며 이전 중에도 엔드포인트, 키, SDK가 작동한다고 밝혔습니다. 새 프로젝트에 도입하기 전에 로드맵을 확인하십시오.
+- 규모가 커지면 프롬프트 추적 비용은 얼마입니까?
+- 입문 요금제는 Langfuse Core 월 29달러, LangSmith Plus 좌석당 39달러, PromptLayer Pro 월 49달러, Helicone Pro 월 79달러입니다. 포함량을 넘으면 사용량 과금이며 Langfuse는 10만 유닛당 8달러부터, PromptLayer Pro는 건당 0.003달러입니다. Langfuse 코어의 자체 호스팅에는 라이선스 비용이 없습니다.
+- **Langfuse를 고르세요.** 가장 넓은 연동과 자체 호스팅 선택지를 원한다면. 다음 단계: 무료 Hobby 등급이나 Docker Compose 배포로 시작하고, 프로젝트 수준 RBAC나 감사 로그가 필요하면 Enterprise 목록을 확인하세요.
+- **Helicone을 고르세요.** 비용 가시성이 통증이고 오늘 당장 돌리고 싶다면. 다음 단계: 무료 등급에서 서비스 하나를 프록시로 보내고 비용 데이터가 사업자 청구서와 맞는지 확인하세요. 새 서비스를 연결하기 전에 Helicone의 소유사와 로드맵을 확인하십시오.
+- 무료 MIT 자체 호스팅 등급과 RBAC, 감사 로그, 데이터 마스킹을 포함한 여러 Enterprise 전용 기능.
+- https://mintlify.com/blog/mintlify-acquires-helicone
+- 2026년 3월 3일 발표. 유지보수 모드 포함.
+- https://www.experientiallabs.ai/blog/observability-and-helicone
+- Experiential Labs: 옵저버빌리티와 Helicone
+- https://langfuse.com/self-hosting/license-key
+- Langfuse Enterprise 라이선스 키
+- 자체 호스팅 시 Enterprise 키가 필요한 기능.
+- https://langfuse.com/blog/introducing-gateway.md
+- https://arize.com/pricing
+- https://www.comet.com/site/pricing/
+- [Langfuse 리뷰](/ko/power-local-llm/langfuse-review) — 자체 호스팅 선택지 상세
+- 개 이상, 무료 자체 호스팅 코어, 가장 넓은 프레임워크 지원. 다만 여러 기능은 Enterprise 전용
+- 비용 추적용 프록시 선택지 — Apache-2.0, 1만 요청까지 무료, 이후 월 79달러. 2026년 소유주 두 번 변경

@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: 'Developers and researchers who want a self-hosted, multi-step AI research agent that produces cited reports using local or cloud LLMs of their own choosing',
     primaryTerm: 'Local Deep Research',
@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Research is a free, open-source, self-hosted AI research agent that runs multi-step research across academic and web sources and produces a cited report using an LLM you configure, local or cloud.' },
-          { type: 'plain-terms', text: 'Instead of asking a chatbot one question and getting one unverified answer, Local Deep Research breaks a research question into multiple steps, searches several sources (like arXiv and PubMed for academic topics, or the open web for general ones), and writes up a report that cites where each claim came from — you can run the whole thing on your own machine with a local model like Ollama, so the research question itself never has to leave your computer.' },
+          { type: 'plain-terms', text: 'Instead of asking a chatbot one question and getting one unverified answer, Local Deep Research breaks a research question into multiple steps, searches several sources (like arXiv and PubMed for academic topics, or the open web for general ones), and writes up a report that cites where each claim came from — you can run the whole thing on your own machine with a local model like Ollama, so the language-model work stays on your computer, although search queries still go to the search sources you enable.' },
         ],
         items: [
           'Local Deep Research is free and open-source; the [official LICENSE file](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE) is MIT',
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Core multi-step research engine and CLI', whyItMatters: 'The foundational agentic research loop — planning a query, searching multiple sources, and synthesizing a cited answer — rather than a single search-and-summarize call.' },
           { title: 'Free academic and web search source integrations (arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG, GitHub, Wayback Machine, The Guardian)', whyItMatters: 'Gives the agent access to citable academic literature and general web sources without requiring a paid search API.' },
-          { title: 'Local LLM backend support (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Lets the entire research loop — planning, searching, and report generation — run against a model on your own hardware, with no research query sent to a third party.' },
+          { title: 'Local LLM backend support (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Lets the entire research loop — planning, searching, and report generation — run against a model on your own hardware, although search queries still reach the search sources you enable.' },
           { title: 'Docker Compose deployment with bundled Ollama and SearXNG', whyItMatters: 'Simplifies self-hosting by bringing up the local model server and a self-hosted search engine (SearXNG) alongside the research agent in one `docker compose up -d` command.' },
           { title: 'Per-user AES-256 encrypted databases', whyItMatters: 'Adds encryption at the per-user database level for research history and results, relevant for anyone self-hosting Local Deep Research for multiple users.' },
           { title: 'MCP server for Claude Desktop and Claude Code', whyItMatters: 'Lets Local Deep Research act as a tool inside Claude Desktop or Claude Code via the Model Context Protocol, rather than only as a standalone web UI or CLI.' },
@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Research modes** — quick summaries for a fast overview, detailed research for a deeper multi-source investigation, full report generation, and document analysis over files you provide',
           '**Multi-step agentic search** — the agent plans a research approach, queries multiple configured sources, and synthesizes findings into a report with citations back to each source, rather than returning one unverified chat answer',
-          '**Local LLM support** — run the entire research and writing pipeline against a local model through Ollama (default `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`), or llama.cpp (`http://localhost:8080/v1`), so the research question and results never leave your machine',
+          '**Local LLM support** — run the entire research and writing pipeline against a local model through Ollama (default `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`), or llama.cpp (`http://localhost:8080/v1`, start `llama-server` with `--port 8080`; current builds default to 9931), so model processing stays on your machine (search queries still go to the sources you enable)',
           '**Cloud LLM support** — connect OpenAI, Anthropic Claude, Google Gemini, OpenRouter (100+ models), or Requesty (100+ models) as an opt-in alternative to a local model',
           '**Academic and web search sources** — free sources include arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG (self-hosted meta-search), GitHub, the Wayback Machine, and The Guardian; premium sources (Tavily, Google via SerpAPI, Brave Search) require the user\'s own API key',
           '**Custom and local document search** — search your own local documents, connect LangChain retrievers, or combine multiple sources in a meta-search configuration',
@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Run a fully local, cited literature review',
-            content: 'Install via `pip install local-deep-research`, configure Ollama as the LLM backend, and enable free academic sources like arXiv, PubMed, and Semantic Scholar. Submit a research question through the web UI at `localhost:5000` and let the agent plan a multi-step search, retrieve relevant papers, and generate a report citing each source — with no research query or retrieved content sent to a third-party API, since both the model and the sources involved (aside from the public search requests themselves) run locally.',
+            content: 'Install via `pip install local-deep-research`, configure Ollama as the LLM backend, and enable free academic sources like arXiv, PubMed, and Semantic Scholar. Submit a research question through the web UI at `localhost:5000` and let the agent plan a multi-step search, retrieve relevant papers, and generate a report citing each source — with the model running locally, so no prompt or retrieved content goes to a cloud model API; the search requests themselves still reach the public sources you enable.',
           },
           {
             title: 'Query Local Deep Research programmatically from a Python script',
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: 'Entwicklerinnen und Entwickler sowie Forschende, die einen selbst gehosteten, mehrstufigen KI-Rechercheagenten wollen, der zitierte Berichte mit lokalen oder Cloud-LLMs ihrer Wahl erstellt',
     primaryTerm: 'Local Deep Research',
@@ -341,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Research ist ein kostenloser, quelloffener, selbst gehosteter KI-Rechercheagent, der mehrstufige Recherche über akademische und Web-Quellen durchführt und mit einem von Ihnen konfigurierten LLM, lokal oder in der Cloud, einen zitierten Bericht erstellt.' },
-          { type: 'plain-terms', text: 'Statt einem Chatbot eine Frage zu stellen und eine ungeprüfte Antwort zu erhalten, zerlegt Local Deep Research eine Rechercheanfrage in mehrere Schritte, durchsucht mehrere Quellen (etwa arXiv und PubMed für akademische Themen oder das offene Web für allgemeine) und verfasst einen Bericht, der belegt, woher jede Aussage stammt — Sie können das Ganze auf dem eigenen Rechner mit einem lokalen Modell wie Ollama laufen lassen, sodass die Rechercheanfrage selbst nie Ihren Computer verlassen muss.' },
+          { type: 'plain-terms', text: 'Statt einem Chatbot eine Frage zu stellen und eine ungeprüfte Antwort zu erhalten, zerlegt Local Deep Research eine Rechercheanfrage in mehrere Schritte, durchsucht mehrere Quellen (etwa arXiv und PubMed für akademische Themen oder das offene Web für allgemeine) und verfasst einen Bericht, der belegt, woher jede Aussage stammt — Sie können das Ganze auf dem eigenen Rechner mit einem lokalen Modell wie Ollama laufen lassen, sodass die Arbeit des Sprachmodells auf Ihrem Computer bleibt; Suchanfragen gehen aber weiterhin an die von Ihnen aktivierten Suchquellen.' },
         ],
         items: [
           'Local Deep Research ist kostenlos und quelloffen; die [offizielle LICENSE-Datei](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE) weist MIT aus',
@@ -375,7 +375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Kern-Rechercheengine mit mehreren Schritten und CLI', whyItMatters: 'Die grundlegende agentenbasierte Rechercheschleife — eine Abfrage planen, mehrere Quellen durchsuchen und eine zitierte Antwort synthetisieren — statt eines einzelnen Such-und-Zusammenfassungs-Aufrufs.' },
           { title: 'Kostenlose Integrationen akademischer und Web-Suchquellen (arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG, GitHub, Wayback Machine, The Guardian)', whyItMatters: 'Gibt dem Agenten Zugriff auf zitierfähige akademische Literatur und allgemeine Web-Quellen, ohne eine kostenpflichtige Such-API zu erfordern.' },
-          { title: 'Unterstützung lokaler LLM-Backends (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Lässt die gesamte Rechercheschleife — Planung, Suche und Berichtserstellung — gegen ein Modell auf der eigenen Hardware laufen, ohne dass eine Rechercheanfrage an Dritte gesendet wird.' },
+          { title: 'Unterstützung lokaler LLM-Backends (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Lässt die gesamte Rechercheschleife — Planung, Suche und Berichtserstellung — gegen ein Modell auf der eigenen Hardware laufen, wobei Suchanfragen weiterhin an die von Ihnen aktivierten Suchquellen gehen.' },
           { title: 'Docker-Compose-Deployment mit gebündeltem Ollama und SearXNG', whyItMatters: 'Vereinfacht das Selbsthosten, indem der lokale Modellserver und eine selbst gehostete Suchmaschine (SearXNG) mit einem einzigen Befehl `docker compose up -d` neben dem Rechercheagenten gestartet werden.' },
           { title: 'Pro Nutzer AES-256-verschlüsselte Datenbanken', whyItMatters: 'Fügt Verschlüsselung auf Ebene der nutzerbezogenen Datenbank für Recherchehistorie und -ergebnisse hinzu, relevant für alle, die Local Deep Research für mehrere Nutzer selbst hosten.' },
           { title: 'MCP-Server für Claude Desktop und Claude Code', whyItMatters: 'Lässt Local Deep Research über das Model Context Protocol als Tool innerhalb von Claude Desktop oder Claude Code agieren, statt nur als eigenständige Web-UI oder CLI.' },
@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Recherche-Modi** — schnelle Zusammenfassungen für einen raschen Überblick, detaillierte Recherche für eine tiefere Untersuchung über mehrere Quellen, vollständige Berichtserstellung sowie Dokumentenanalyse über von Ihnen bereitgestellte Dateien',
           '**Mehrstufige, agentenbasierte Suche** — der Agent plant einen Rechercheansatz, fragt mehrere konfigurierte Quellen ab und fasst die Ergebnisse in einem Bericht mit Verweisen auf jede Quelle zusammen, statt eine einzelne ungeprüfte Chat-Antwort zu liefern',
-          '**Unterstützung lokaler LLMs** — die gesamte Recherche- und Schreibpipeline gegen ein lokales Modell über Ollama (Standard `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`) oder llama.cpp (`http://localhost:8080/v1`) laufen lassen, sodass Rechercheanfrage und Ergebnisse Ihren Rechner nie verlassen',
+          '**Unterstützung lokaler LLMs** — die gesamte Recherche- und Schreibpipeline gegen ein lokales Modell über Ollama (Standard `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`) oder llama.cpp (`http://localhost:8080/v1`, `llama-server` mit `--port 8080` starten; aktuelle Builds nutzen standardmäßig 9931) laufen lassen, sodass die Modellverarbeitung auf Ihrem Rechner bleibt (Suchanfragen gehen weiterhin an die aktivierten Quellen)',
           '**Unterstützung von Cloud-LLMs** — OpenAI, Anthropic Claude, Google Gemini, OpenRouter (100+ Modelle) oder Requesty (100+ Modelle) als optionale Alternative zu einem lokalen Modell anbinden',
           '**Akademische und Web-Suchquellen** — kostenlose Quellen umfassen arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG (selbst gehostete Metasuche), GitHub, das Wayback Machine und The Guardian; kostenpflichtige Quellen (Tavily, Google über SerpAPI, Brave Search) benötigen einen eigenen API-Schlüssel',
           '**Benutzerdefinierte und lokale Dokumentsuche** — eigene lokale Dokumente durchsuchen, LangChain-Retriever anbinden oder mehrere Quellen in einer Metasuch-Konfiguration kombinieren',
@@ -407,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Eine vollständig lokale, zitierte Literaturrecherche durchführen',
-            content: 'Per `pip install local-deep-research` installieren, Ollama als LLM-Backend konfigurieren und kostenlose akademische Quellen wie arXiv, PubMed und Semantic Scholar aktivieren. Eine Rechercheanfrage über die Web-UI unter `localhost:5000` einreichen und den Agenten eine mehrstufige Suche planen, relevante Arbeiten abrufen und einen Bericht mit Quellenangaben erstellen lassen — ohne dass Rechercheanfrage oder abgerufene Inhalte an eine Drittanbieter-API gesendet werden, da sowohl das Modell als auch die beteiligten Quellen (abgesehen von den öffentlichen Suchanfragen selbst) lokal laufen.',
+            content: 'Per `pip install local-deep-research` installieren, Ollama als LLM-Backend konfigurieren und kostenlose akademische Quellen wie arXiv, PubMed und Semantic Scholar aktivieren. Eine Rechercheanfrage über die Web-UI unter `localhost:5000` einreichen und den Agenten eine mehrstufige Suche planen, relevante Arbeiten abrufen und einen Bericht mit Quellenangaben erstellen lassen — wobei das Modell lokal läuft, sodass weder Prompt noch abgerufene Inhalte an die API eines Cloud-Modells gehen; die Suchanfragen selbst erreichen weiterhin die von Ihnen aktivierten öffentlichen Quellen.',
           },
           {
             title: 'Local Deep Research programmatisch aus einem Python-Skript abfragen',
@@ -568,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: 'Les développeurs et chercheurs qui veulent un agent de recherche IA auto-hébergé et multi-étapes produisant des rapports cités, avec des LLM locaux ou cloud de leur choix',
     primaryTerm: 'Local Deep Research',
@@ -621,7 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Research est un agent de recherche IA gratuit, open source et auto-hébergé qui exécute une recherche multi-étapes à travers des sources académiques et web et produit un rapport cité à l\'aide d\'un LLM que vous configurez, local ou cloud.' },
-          { type: 'plain-terms', text: 'Plutôt que de poser une seule question à un chatbot et d\'obtenir une réponse unique non vérifiée, Local Deep Research décompose une question de recherche en plusieurs étapes, interroge plusieurs sources (comme arXiv et PubMed pour les sujets académiques, ou le web ouvert pour les sujets généraux), et rédige un rapport citant d\'où vient chaque affirmation — vous pouvez exécuter le tout sur votre propre machine avec un modèle local comme Ollama, de sorte que la question de recherche elle-même n\'a jamais besoin de quitter votre ordinateur.' },
+          { type: 'plain-terms', text: 'Plutôt que de poser une seule question à un chatbot et d\'obtenir une réponse unique non vérifiée, Local Deep Research décompose une question de recherche en plusieurs étapes, interroge plusieurs sources (comme arXiv et PubMed pour les sujets académiques, ou le web ouvert pour les sujets généraux), et rédige un rapport citant d\'où vient chaque affirmation — vous pouvez exécuter le tout sur votre propre machine avec un modèle local comme Ollama, de sorte que le travail du modèle de langage reste sur votre ordinateur, même si les requêtes de recherche partent toujours vers les sources de recherche que vous activez.' },
         ],
         items: [
           'Local Deep Research est gratuit et open source ; le [fichier LICENSE officiel](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE) est MIT',
@@ -655,7 +655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Moteur de recherche multi-étapes principal et CLI', whyItMatters: 'La boucle de recherche agentique fondamentale — planifier une requête, interroger plusieurs sources et synthétiser une réponse citée — plutôt qu\'un seul appel de recherche-et-résumé.' },
           { title: 'Intégrations de sources de recherche académiques et web gratuites (arXiv, PubMed, Semantic Scholar, Wikipédia, SearXNG, GitHub, Wayback Machine, The Guardian)', whyItMatters: 'Donne à l\'agent accès à une littérature académique citable et à des sources web générales sans nécessiter d\'API de recherche payante.' },
-          { title: 'Support de backends LLM locaux (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Permet à toute la boucle de recherche — planification, recherche et génération de rapport — de tourner sur un modèle installé sur votre propre matériel, sans envoyer de requête de recherche à un tiers.' },
+          { title: 'Support de backends LLM locaux (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Permet à toute la boucle de recherche — planification, recherche et génération de rapport — de tourner sur un modèle installé sur votre propre matériel, même si les requêtes de recherche parviennent toujours aux sources de recherche que vous activez.' },
           { title: 'Déploiement Docker Compose avec Ollama et SearXNG inclus', whyItMatters: 'Simplifie l\'auto-hébergement en démarrant le serveur de modèle local et un moteur de recherche auto-hébergé (SearXNG) aux côtés de l\'agent de recherche, en une seule commande `docker compose up -d`.' },
           { title: 'Bases de données chiffrées AES-256 par utilisateur', whyItMatters: 'Ajoute un chiffrement au niveau de la base de données par utilisateur pour l\'historique et les résultats de recherche, pertinent pour quiconque auto-héberge Local Deep Research pour plusieurs utilisateurs.' },
           { title: 'Serveur MCP pour Claude Desktop et Claude Code', whyItMatters: 'Permet à Local Deep Research d\'agir comme un outil dans Claude Desktop ou Claude Code via le Model Context Protocol, plutôt que seulement comme interface web ou CLI autonome.' },
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modes de recherche** — résumés rapides pour un aperçu express, recherche détaillée pour une investigation multi-sources plus approfondie, génération de rapport complet, et analyse de documents sur des fichiers que vous fournissez',
           '**Recherche agentique multi-étapes** — l\'agent planifie une approche de recherche, interroge plusieurs sources configurées, et synthétise les résultats en un rapport avec des citations vers chaque source, plutôt que de renvoyer une seule réponse de chat non vérifiée',
-          '**Support des LLM locaux** — exécutez tout le pipeline de recherche et de rédaction sur un modèle local via Ollama (`http://localhost:11434` par défaut), LM Studio (`http://localhost:1234/v1`) ou llama.cpp (`http://localhost:8080/v1`), afin que la question de recherche et les résultats ne quittent jamais votre machine',
+          '**Support des LLM locaux** — exécutez tout le pipeline de recherche et de rédaction sur un modèle local via Ollama (`http://localhost:11434` par défaut), LM Studio (`http://localhost:1234/v1`) ou llama.cpp (`http://localhost:8080/v1`, lancer `llama-server` avec `--port 8080` ; les versions actuelles utilisent 9931 par défaut), afin que le traitement par le modèle reste sur votre machine (les requêtes de recherche partent toujours vers les sources activées)',
           '**Support des LLM cloud** — connectez OpenAI, Anthropic Claude, Google Gemini, OpenRouter (plus de 100 modèles) ou Requesty (plus de 100 modèles) comme alternative facultative à un modèle local',
           '**Sources de recherche académiques et web** — les sources gratuites incluent arXiv, PubMed, Semantic Scholar, Wikipédia, SearXNG (méta-recherche auto-hébergée), GitHub, la Wayback Machine et The Guardian ; les sources premium (Tavily, Google via SerpAPI, Brave Search) nécessitent la propre clé API de l\'utilisateur',
           '**Recherche de documents personnalisée et locale** — recherchez dans vos propres documents locaux, connectez des retrievers LangChain, ou combinez plusieurs sources dans une configuration de méta-recherche',
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Exécuter une revue de littérature entièrement locale et citée',
-            content: 'Installez via `pip install local-deep-research`, configurez Ollama comme backend LLM, et activez les sources académiques gratuites comme arXiv, PubMed et Semantic Scholar. Soumettez une question de recherche via l\'interface web à `localhost:5000` et laissez l\'agent planifier une recherche multi-étapes, récupérer les articles pertinents, et générer un rapport citant chaque source — sans qu\'aucune requête de recherche ni contenu récupéré ne soit envoyé à une API tierce, puisque le modèle et les sources impliquées (hormis les requêtes de recherche publiques elles-mêmes) tournent localement.',
+            content: 'Installez via `pip install local-deep-research`, configurez Ollama comme backend LLM, et activez les sources académiques gratuites comme arXiv, PubMed et Semantic Scholar. Soumettez une question de recherche via l\'interface web à `localhost:5000` et laissez l\'agent planifier une recherche multi-étapes, récupérer les articles pertinents, et générer un rapport citant chaque source — le modèle tournant en local, de sorte qu’aucun prompt ni contenu récupéré n’est envoyé à l’API d’un modèle cloud ; les requêtes de recherche elles-mêmes atteignent toujours les sources publiques que vous activez.',
           },
           {
             title: 'Interroger Local Deep Research par programmation depuis un script Python',
@@ -848,7 +848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: 'Desarrolladores e investigadores que quieren un agente de investigación de IA autoalojado y de varios pasos que produzca informes citados usando LLMs locales o en la nube de su elección',
     primaryTerm: 'Local Deep Research',
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Research es un agente de investigación de IA gratuito, de código abierto y autoalojado que ejecuta investigación de varios pasos en fuentes académicas y web, y produce un informe citado usando un LLM que tú configuras, local o en la nube.' },
-          { type: 'plain-terms', text: 'En vez de hacerle una pregunta a un chatbot y recibir una única respuesta sin verificar, Local Deep Research divide una pregunta de investigación en varios pasos, busca en varias fuentes (como arXiv y PubMed para temas académicos, o la web abierta para temas generales), y redacta un informe que cita de dónde viene cada afirmación — puedes ejecutar todo el proceso en tu propia máquina con un modelo local como Ollama, de modo que la propia pregunta de investigación nunca tiene que salir de tu ordenador.' },
+          { type: 'plain-terms', text: 'En vez de hacerle una pregunta a un chatbot y recibir una única respuesta sin verificar, Local Deep Research divide una pregunta de investigación en varios pasos, busca en varias fuentes (como arXiv y PubMed para temas académicos, o la web abierta para temas generales), y redacta un informe que cita de dónde viene cada afirmación — puedes ejecutar todo el proceso en tu propia máquina con un modelo local como Ollama, de modo que el trabajo del modelo de lenguaje se queda en tu ordenador, aunque las consultas de búsqueda siguen llegando a las fuentes de búsqueda que actives.' },
         ],
         items: [
           'Local Deep Research es gratuita y de código abierto; el [archivo LICENSE oficial](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE) es MIT',
@@ -935,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Motor de investigación de varios pasos principal y CLI', whyItMatters: 'El bucle fundamental de investigación agéntica — planificar una consulta, buscar en varias fuentes y sintetizar una respuesta citada — en vez de una única llamada de búsqueda y resumen.' },
           { title: 'Integraciones de fuentes de búsqueda académicas y web gratuitas (arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG, GitHub, Wayback Machine, The Guardian)', whyItMatters: 'Da al agente acceso a literatura académica citable y fuentes web generales sin necesitar una API de búsqueda de pago.' },
-          { title: 'Soporte de backend de LLM local (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Permite que todo el bucle de investigación — planificación, búsqueda y generación del informe — se ejecute contra un modelo en tu propio hardware, sin enviar ninguna consulta de investigación a un tercero.' },
+          { title: 'Soporte de backend de LLM local (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Permite que todo el bucle de investigación — planificación, búsqueda y generación del informe — se ejecute contra un modelo en tu propio hardware, aunque las consultas de búsqueda siguen llegando a las fuentes de búsqueda que actives.' },
           { title: 'Despliegue con Docker Compose con Ollama y SearXNG incluidos', whyItMatters: 'Simplifica la autoalojar al levantar el servidor del modelo local y un motor de búsqueda autoalojado (SearXNG) junto al agente de investigación en un solo comando `docker compose up -d`.' },
           { title: 'Bases de datos cifradas con AES-256 por usuario', whyItMatters: 'Añade cifrado a nivel de base de datos por usuario para el historial y los resultados de investigación, relevante para cualquiera que autoaloje Local Deep Research para varios usuarios.' },
           { title: 'Servidor MCP para Claude Desktop y Claude Code', whyItMatters: 'Permite que Local Deep Research actúe como una herramienta dentro de Claude Desktop o Claude Code mediante el Model Context Protocol, en vez de ser solo una interfaz web o CLI independiente.' },
@@ -950,7 +950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modos de investigación** — resúmenes rápidos para una visión general veloz, investigación detallada para una investigación más profunda de varias fuentes, generación de informes completos, y análisis de documentos sobre archivos que tú proporciones',
           '**Búsqueda agéntica de varios pasos** — el agente planifica un enfoque de investigación, consulta varias fuentes configuradas, y sintetiza los hallazgos en un informe con citas de vuelta a cada fuente, en vez de devolver una única respuesta de chat sin verificar',
-          '**Soporte de LLM local** — ejecuta todo el pipeline de investigación y redacción contra un modelo local mediante Ollama (predeterminado `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`) o llama.cpp (`http://localhost:8080/v1`), de modo que la pregunta de investigación y los resultados nunca salen de tu máquina',
+          '**Soporte de LLM local** — ejecuta todo el pipeline de investigación y redacción contra un modelo local mediante Ollama (predeterminado `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`) o llama.cpp (`http://localhost:8080/v1`, inicia `llama-server` con `--port 8080`; las versiones actuales usan 9931 por defecto), de modo que el procesamiento del modelo se queda en tu máquina (las consultas de búsqueda siguen yendo a las fuentes activadas)',
           '**Soporte de LLM en la nube** — conecta OpenAI, Anthropic Claude, Google Gemini, OpenRouter (más de 100 modelos) o Requesty (más de 100 modelos) como alternativa opcional a un modelo local',
           '**Fuentes de búsqueda académica y web** — las fuentes gratuitas incluyen arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG (metabúsqueda autoalojada), GitHub, Wayback Machine y The Guardian; las fuentes premium (Tavily, Google vía SerpAPI, Brave Search) requieren clave de API propia del usuario',
           '**Búsqueda de documentos personalizada y local** — busca en tus propios documentos locales, conecta recuperadores de LangChain, o combina varias fuentes en una configuración de metabúsqueda',
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Ejecuta una revisión bibliográfica citada totalmente local',
-            content: 'Instala con `pip install local-deep-research`, configura Ollama como backend de LLM, y activa fuentes académicas gratuitas como arXiv, PubMed y Semantic Scholar. Envía una pregunta de investigación a través de la interfaz web en `localhost:5000` y deja que el agente planifique una búsqueda de varios pasos, recupere artículos relevantes y genere un informe citando cada fuente — sin que ninguna consulta de investigación ni contenido recuperado se envíe a una API de terceros, ya que tanto el modelo como las fuentes implicadas (aparte de las propias solicitudes de búsqueda públicas) se ejecutan localmente.',
+            content: 'Instala con `pip install local-deep-research`, configura Ollama como backend de LLM, y activa fuentes académicas gratuitas como arXiv, PubMed y Semantic Scholar. Envía una pregunta de investigación a través de la interfaz web en `localhost:5000` y deja que el agente planifique una búsqueda de varios pasos, recupere artículos relevantes y genere un informe citando cada fuente — con el modelo ejecutándose en local, de modo que ningún prompt ni contenido recuperado va a la API de un modelo en la nube; las propias solicitudes de búsqueda sí llegan a las fuentes públicas que actives.',
           },
           {
             title: 'Consulta Local Deep Research mediante programación desde un script de Python',
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: '自分で選んだローカルまたはクラウドのLLMを使い、出典付きレポートを生成するセルフホスト型・多段階AIリサーチエージェントを求める開発者・研究者向け',
     primaryTerm: 'Local Deep Research',
@@ -1181,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Researchは、無料・オープンソースのセルフホスト型AIリサーチエージェントで、学術・Webソースを横断して多段階の調査を実行し、自分で設定したLLM(ローカルまたはクラウド)を使って出典付きレポートを生成します。' },
-          { type: 'plain-terms', text: 'チャットボットに1つ質問して未検証の答えを1つ得るのとは違い、Local Deep Researchはリサーチの質問を複数のステップに分解し、複数のソース(学術的な話題ならarXivやPubMed、一般的な話題なら一般のWebなど)を検索して、各主張の出典を示すレポートを書き上げます。Ollamaのようなローカルモデルを使えば自分のマシン上だけで完結させることもでき、リサーチの質問自体がコンピューターの外に出る必要がありません。' },
+          { type: 'plain-terms', text: 'チャットボットに1つ質問して未検証の答えを1つ得るのとは違い、Local Deep Researchはリサーチの質問を複数のステップに分解し、複数のソース(学術的な話題ならarXivやPubMed、一般的な話題なら一般のWebなど)を検索して、各主張の出典を示すレポートを書き上げます。Ollamaのようなローカルモデルを使えば言語モデルの処理を自分のマシン上にとどめることができます。ただし検索クエリは、有効にした検索ソースへ引き続き送られます。' },
         ],
         items: [
           'Local Deep Researchは無料・オープンソースで、[公式LICENSEファイル](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE)はMIT',
@@ -1215,7 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '中核となる多段階リサーチエンジンとCLI', whyItMatters: '単発の検索・要約呼び出しではなく、クエリを計画し、複数のソースを検索し、出典付きの回答を統合するという基礎的なエージェント的リサーチループ。' },
           { title: '無料の学術・Web検索ソース連携(arXiv、PubMed、Semantic Scholar、Wikipedia、SearXNG、GitHub、Wayback Machine、The Guardian)', whyItMatters: '有料検索APIを必要とせずに、引用可能な学術文献と一般的なWebソースへのアクセスをエージェントに与える。' },
-          { title: 'ローカルLLMバックエンド対応(Ollama、LM Studio、llama.cpp)', whyItMatters: '計画・検索・レポート生成というリサーチループ全体を自分のハードウェア上のモデルに対して実行でき、リサーチクエリを第三者に送信せずに済む。' },
+          { title: 'ローカルLLMバックエンド対応(Ollama、LM Studio、llama.cpp)', whyItMatters: '計画・検索・レポート生成というリサーチループ全体を自分のハードウェア上のモデルに対して実行でき、ただし検索クエリは、有効にした検索ソースに引き続き届く。' },
           { title: 'OllamaとSearXNGを同梱したDocker Composeデプロイ', whyItMatters: 'ローカルモデルサーバーとセルフホスト検索エンジン(SearXNG)をリサーチエージェントと一緒に`docker compose up -d`一発で立ち上げられるようにし、セルフホストを簡素化。' },
           { title: 'ユーザーごとのAES-256暗号化データベース', whyItMatters: 'リサーチ履歴と結果をユーザーごとのデータベースレベルで暗号化。Local Deep Researchを複数ユーザーでセルフホストする場合に関連。' },
           { title: 'Claude DesktopおよびClaude Code向けMCPサーバー', whyItMatters: 'スタンドアロンのWebUIやCLIとしてだけでなく、Model Context Protocol経由でClaude DesktopやClaude Code内のツールとしてLocal Deep Researchを動作させられる。' },
@@ -1230,7 +1230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**リサーチモード** — 手早い概要向けのクイックサマリー、より深い多ソース調査向けの詳細リサーチ、フルレポート生成、そして自分で提供したファイルに対するドキュメント分析',
           '**多段階のエージェント的検索** — 単発の未検証チャット回答を返すのではなく、エージェントがリサーチアプローチを計画し、複数の設定済みソースに問い合わせ、各ソースへの出典を伴うレポートに調査結果を統合する',
-          '**ローカルLLM対応** — Ollama(デフォルト`http://localhost:11434`)、LM Studio(`http://localhost:1234/v1`)、llama.cpp(`http://localhost:8080/v1`)によるローカルモデルに対してリサーチと執筆のパイプライン全体を実行し、リサーチの質問と結果が自分のマシンから外に出ないようにできる',
+          '**ローカルLLM対応** — Ollama(デフォルト`http://localhost:11434`)、LM Studio(`http://localhost:1234/v1`)、llama.cpp(`http://localhost:8080/v1`, 現在の既定ポートは9931のため`llama-server`は`--port 8080`で起動)によるローカルモデルに対してリサーチと執筆のパイプライン全体を実行し、モデルの処理を自分のマシン上にとどめられる(検索クエリは有効にしたソースへ引き続き送られる)',
           '**クラウドLLM対応** — ローカルモデルのオプトインの代替として、OpenAI、Anthropic Claude、Google Gemini、OpenRouter(100以上のモデル)、またはRequesty(100以上のモデル)を接続可能',
           '**学術・Web検索ソース** — 無料ソースにはarXiv、PubMed、Semantic Scholar、Wikipedia、SearXNG(セルフホストのメタ検索)、GitHub、Wayback Machine、The Guardianが含まれる。プレミアムソース(Tavily、SerpAPI経由のGoogle、Brave Search)にはユーザー自身のAPIキーが必要',
           '**カスタム・ローカルドキュメント検索** — 自分自身のローカルドキュメントを検索したり、LangChainのretrieverを接続したり、複数ソースをメタ検索構成に組み合わせたりできる',
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '完全にローカルで出典付きの文献レビューを実行する',
-            content: '`pip install local-deep-research`でインストールし、LLMバックエンドとしてOllamaを設定し、arXiv、PubMed、Semantic Scholarといった無料の学術ソースを有効にします。`localhost:5000`のWebUIからリサーチの質問を送信すると、エージェントが多段階の検索を計画し、関連論文を取得し、各出典を明示したレポートを生成します。モデルと関与するソース(公開の検索リクエスト自体を除く)がすべてローカルで動作するため、リサーチクエリや取得内容がサードパーティAPIへ送信されることはありません。',
+            content: '`pip install local-deep-research`でインストールし、LLMバックエンドとしてOllamaを設定し、arXiv、PubMed、Semantic Scholarといった無料の学術ソースを有効にします。`localhost:5000`のWebUIからリサーチの質問を送信すると、エージェントが多段階の検索を計画し、関連論文を取得し、各出典を明示したレポートを生成します。モデルがローカルで動作するため、プロンプトや取得内容がクラウドモデルのAPIへ送られることはありません。検索リクエスト自体は、有効にした公開ソースに引き続き届きます。',
           },
           {
             title: 'PythonスクリプトからプログラムでLocal Deep Researchに問い合わせる',
@@ -1408,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: '希望使用一款自托管、多步骤 AI 研究代理的开发者和研究人员——该代理使用他们自选的本地或云端 LLM,生成带引用来源的研究报告',
     primaryTerm: 'Local Deep Research',
@@ -1461,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Research 是一款免费、开源、自托管的 AI 研究代理,可跨学术与网络来源运行多步骤研究,并使用你自行配置的 LLM(本地或云端)生成带引用来源的报告。' },
-          { type: 'plain-terms', text: '与向聊天机器人提出一个问题、得到一个未经核实的答案不同,Local Deep Research 会把一个研究问题拆解为多个步骤,搜索多个来源(例如面向学术主题的 arXiv 和 PubMed,或面向一般主题的公开网络),并撰写一份报告,注明每条结论的出处——你可以在自己的机器上,用 Ollama 这样的本地模型完成整个流程,这样研究问题本身也无需离开你的电脑。' },
+          { type: 'plain-terms', text: '与向聊天机器人提出一个问题、得到一个未经核实的答案不同,Local Deep Research 会把一个研究问题拆解为多个步骤,搜索多个来源(例如面向学术主题的 arXiv 和 PubMed,或面向一般主题的公开网络),并撰写一份报告,注明每条结论的出处——你可以在自己的机器上,用 Ollama 这样的本地模型完成整个流程,让语言模型的处理留在本机;但搜索查询仍会发送到你启用的搜索来源。' },
         ],
         items: [
           'Local Deep Research 免费且开源;[官方 LICENSE 文件](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE) 为 MIT 许可',
@@ -1495,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '核心多步骤研究引擎与命令行工具', whyItMatters: '这是基础性的代理式研究循环——规划查询、搜索多个来源、综合生成带引用来源的答案——而不是一次搜索-总结调用。' },
           { title: '免费的学术与网络搜索来源集成(arXiv、PubMed、Semantic Scholar、维基百科、SearXNG、GitHub、Wayback Machine、The Guardian)', whyItMatters: '让代理无需付费搜索 API 即可访问可引用的学术文献和一般网络来源。' },
-          { title: '支持本地 LLM 后端(Ollama、LM Studio、llama.cpp)', whyItMatters: '让整个研究流程——规划、搜索和报告生成——都可以运行在你自己的硬件上的模型之上,不会有研究查询发送给第三方。' },
+          { title: '支持本地 LLM 后端(Ollama、LM Studio、llama.cpp)', whyItMatters: '让整个研究流程——规划、搜索和报告生成——都可以运行在你自己的硬件上的模型之上,但搜索查询仍会到达你启用的搜索来源。' },
           { title: '内置 Ollama 和 SearXNG 的 Docker Compose 部署方式', whyItMatters: '通过一条 `docker compose up -d` 命令,在启动研究代理的同时一并启动本地模型服务(Ollama)和自托管搜索引擎(SearXNG),简化了自托管流程。' },
           { title: '按用户加密的 AES-256 数据库', whyItMatters: '为研究历史和结果新增了按用户数据库级别的加密,对为多个用户自托管 Local Deep Research 的场景尤其重要。' },
           { title: '面向 Claude Desktop 和 Claude Code 的 MCP 服务器', whyItMatters: '让 Local Deep Research 可以通过模型上下文协议,作为 Claude Desktop 或 Claude Code 内部的一个工具使用,而不只是作为独立的 Web 界面或命令行工具。' },
@@ -1510,7 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**研究模式**——快速摘要用于快速概览,详细研究用于更深入的多来源调查,完整报告生成,以及针对你提供的文件的文档分析',
           '**多步骤代理式搜索**——代理会规划研究方案,查询多个已配置来源,并将结果综合为一份带来源引用的报告,而不是返回一个未经核实的单一聊天回答',
-          '**本地 LLM 支持**——通过 Ollama(默认 `http://localhost:11434`)、LM Studio(`http://localhost:1234/v1`)或 llama.cpp(`http://localhost:8080/v1`)在本地模型上运行整个研究与写作流程,让研究问题和结果都不离开你的机器',
+          '**本地 LLM 支持**——通过 Ollama(默认 `http://localhost:11434`)、LM Studio(`http://localhost:1234/v1`)或 llama.cpp(`http://localhost:8080/v1`, 当前默认端口为 9931，请用 `--port 8080` 启动 `llama-server`)在本地模型上运行整个研究与写作流程,让模型处理留在你的机器上(搜索查询仍会发送到已启用的来源)',
           '**云端 LLM 支持**——可连接 OpenAI、Anthropic Claude、Google Gemini、OpenRouter(100 多种模型)或 Requesty(100 多种模型),作为本地模型的可选替代方案',
           '**学术与网络搜索来源**——免费来源包括 arXiv、PubMed、Semantic Scholar、维基百科、SearXNG(自托管的元搜索引擎)、GitHub、Wayback Machine 和 The Guardian;高级来源(Tavily、通过 SerpAPI 的 Google、Brave Search)需要用户自己的 API 密钥',
           '**自定义与本地文档搜索**——搜索你自己的本地文档,连接 LangChain 检索器,或在元搜索配置中组合多个来源',
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '运行一次完全本地、带引用来源的文献综述',
-            content: '通过 `pip install local-deep-research` 安装,将 Ollama 配置为 LLM 后端,并启用 arXiv、PubMed 和 Semantic Scholar 等免费学术来源。在 `localhost:5000` 的 Web 界面中提交一个研究问题,让代理规划多步骤搜索、检索相关论文,并生成一份注明每个来源的报告——由于所用的模型和涉及的来源(除公开搜索请求本身之外)都运行在本地,因此没有研究查询或检索到的内容被发送给第三方 API。',
+            content: '通过 `pip install local-deep-research` 安装,将 Ollama 配置为 LLM 后端,并启用 arXiv、PubMed 和 Semantic Scholar 等免费学术来源。在 `localhost:5000` 的 Web 界面中提交一个研究问题,让代理规划多步骤搜索、检索相关论文,并生成一份注明每个来源的报告——模型在本地运行,因此提示词和检索到的内容不会发送给云端模型 API;搜索请求本身仍会到达你启用的公开来源。',
           },
           {
             title: '通过 Python 脚本以编程方式查询 Local Deep Research',
@@ -1688,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: 'Desenvolvedores e pesquisadores que querem um agente de pesquisa de IA multietapas, autohospedado, que produza relatórios citados usando LLMs locais ou na nuvem de sua escolha',
     primaryTerm: 'Local Deep Research',
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'O Local Deep Research é um agente de pesquisa com IA gratuito, de código aberto e autohospedado, que executa pesquisas multietapas em fontes acadêmicas e web e produz um relatório citado usando um LLM que você configura, local ou na nuvem.' },
-          { type: 'plain-terms', text: 'Em vez de fazer uma pergunta a um chatbot e receber uma resposta única e não verificada, o Local Deep Research divide uma pergunta de pesquisa em várias etapas, busca em diversas fontes (como arXiv e PubMed para temas acadêmicos, ou a web aberta para temas gerais) e escreve um relatório que cita de onde veio cada afirmação — você pode rodar tudo na sua própria máquina com um modelo local como o Ollama, de modo que a pergunta de pesquisa nunca precisa sair do seu computador.' },
+          { type: 'plain-terms', text: 'Em vez de fazer uma pergunta a um chatbot e receber uma resposta única e não verificada, o Local Deep Research divide uma pergunta de pesquisa em várias etapas, busca em diversas fontes (como arXiv e PubMed para temas acadêmicos, ou a web aberta para temas gerais) e escreve um relatório que cita de onde veio cada afirmação — você pode rodar tudo na sua própria máquina com um modelo local como o Ollama, de modo que o trabalho do modelo de linguagem fica no seu computador, embora as consultas de busca continuem indo para as fontes de busca que você ativar.' },
         ],
         items: [
           'O Local Deep Research é gratuito e de código aberto; o [arquivo LICENSE oficial](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE) é MIT',
@@ -1775,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Motor de pesquisa multietapas central e CLI', whyItMatters: 'O laço de pesquisa agêntica fundamental — planejar uma consulta, buscar em várias fontes e sintetizar uma resposta citada — em vez de uma única chamada de busca e resumo.' },
           { title: 'Integrações de fontes de busca acadêmicas e web gratuitas (arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG, GitHub, Wayback Machine, The Guardian)', whyItMatters: 'Dá ao agente acesso a literatura acadêmica citável e fontes web gerais sem exigir uma API de busca paga.' },
-          { title: 'Suporte a back-ends de LLM locais (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Permite que todo o laço de pesquisa — planejamento, busca e geração de relatório — rode em um modelo no seu próprio hardware, sem nenhuma consulta de pesquisa enviada a terceiros.' },
+          { title: 'Suporte a back-ends de LLM locais (Ollama, LM Studio, llama.cpp)', whyItMatters: 'Permite que todo o laço de pesquisa — planejamento, busca e geração de relatório — rode em um modelo no seu próprio hardware, embora as consultas de busca continuem chegando às fontes de busca que você ativar.' },
           { title: 'Implantação via Docker Compose com Ollama e SearXNG incluídos', whyItMatters: 'Simplifica a autohospedagem ao subir o servidor de modelo local e um mecanismo de busca autohospedado (SearXNG) junto com o agente de pesquisa em um único comando `docker compose up -d`.' },
           { title: 'Bancos de dados criptografados em AES-256 por usuário', whyItMatters: 'Adiciona criptografia no nível do banco de dados por usuário para histórico e resultados de pesquisa, relevante para quem autohospeda o Local Deep Research para múltiplos usuários.' },
           { title: 'Servidor MCP para Claude Desktop e Claude Code', whyItMatters: 'Permite que o Local Deep Research atue como uma ferramenta dentro do Claude Desktop ou Claude Code via Model Context Protocol, em vez de apenas como uma interface web ou CLI independente.' },
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modos de pesquisa** — resumos rápidos para uma visão geral veloz, pesquisa detalhada para uma investigação mais profunda com várias fontes, geração de relatório completo e análise de documentos sobre arquivos que você fornece',
           '**Busca agêntica multietapas** — o agente planeja uma abordagem de pesquisa, consulta várias fontes configuradas e sintetiza os achados em um relatório com citações a cada fonte, em vez de retornar uma única resposta de chat não verificada',
-          '**Suporte a LLM local** — rode todo o pipeline de pesquisa e escrita em um modelo local via Ollama (padrão `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`) ou llama.cpp (`http://localhost:8080/v1`), de modo que a pergunta de pesquisa e os resultados nunca saem da sua máquina',
+          '**Suporte a LLM local** — rode todo o pipeline de pesquisa e escrita em um modelo local via Ollama (padrão `http://localhost:11434`), LM Studio (`http://localhost:1234/v1`) ou llama.cpp (`http://localhost:8080/v1`, inicie o `llama-server` com `--port 8080`; as versões atuais usam 9931 por padrão), de modo que o processamento do modelo fica na sua máquina (as consultas de busca continuam indo para as fontes ativadas)',
           '**Suporte a LLM na nuvem** — conecte OpenAI, Anthropic Claude, Google Gemini, OpenRouter (mais de 100 modelos) ou Requesty (mais de 100 modelos) como alternativa opcional a um modelo local',
           '**Fontes de busca acadêmicas e web** — fontes gratuitas incluem arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG (meta-busca autohospedada), GitHub, o Wayback Machine e o The Guardian; fontes premium (Tavily, Google via SerpAPI, Brave Search) exigem chave de API própria do usuário',
           '**Busca em documentos próprios e locais** — busque nos seus próprios documentos locais, conecte retrievers do LangChain, ou combine várias fontes em uma configuração de meta-busca',
@@ -1807,7 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Execute uma revisão de literatura totalmente local e citada',
-            content: 'Instale via `pip install local-deep-research`, configure o Ollama como back-end de LLM e habilite fontes acadêmicas gratuitas como arXiv, PubMed e Semantic Scholar. Envie uma pergunta de pesquisa pela interface web em `localhost:5000` e deixe o agente planejar uma busca multietapas, recuperar artigos relevantes e gerar um relatório citando cada fonte — sem nenhuma consulta de pesquisa ou conteúdo recuperado enviado a uma API de terceiros, já que tanto o modelo quanto as fontes envolvidas (fora as próprias requisições públicas de busca) rodam localmente.',
+            content: 'Instale via `pip install local-deep-research`, configure o Ollama como back-end de LLM e habilite fontes acadêmicas gratuitas como arXiv, PubMed e Semantic Scholar. Envie uma pergunta de pesquisa pela interface web em `localhost:5000` e deixe o agente planejar uma busca multietapas, recuperar artigos relevantes e gerar um relatório citando cada fonte — com o modelo rodando localmente, de modo que nenhum prompt ou conteúdo recuperado vai para a API de um modelo na nuvem; as próprias requisições de busca ainda chegam às fontes públicas que você ativar.',
           },
           {
             title: 'Consulte o Local Deep Research programaticamente a partir de um script Python',
@@ -1968,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: 'المطورون والباحثون الذين يريدون وكيل بحث ذكاء اصطناعي متعدد الخطوات وذاتي الاستضافة ينتج تقارير موثّقة بمصادر باستخدام نماذج لغوية محلية أو سحابية من اختيارهم',
     primaryTerm: 'Local Deep Research',
@@ -2021,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Research وكيل بحث بالذكاء الاصطناعي مجاني ومفتوح المصدر وذاتي الاستضافة يُشغّل بحثاً متعدد الخطوات عبر مصادر أكاديمية وويبية وينتج تقريراً موثّقاً بمصادر باستخدام نموذج لغوي تقوم بضبطه، محلياً أو سحابياً.' },
-          { type: 'plain-terms', text: 'بدلاً من سؤال روبوت محادثة سؤالاً واحداً والحصول على إجابة واحدة غير موثقة، يقسّم Local Deep Research سؤال البحث إلى خطوات متعددة، ويبحث في عدة مصادر (مثل arXiv وPubMed للمواضيع الأكاديمية، أو الويب المفتوح للمواضيع العامة)، ويكتب تقريراً يوثّق مصدر كل ادعاء — ويمكنك تشغيل العملية بأكملها على جهازك الخاص بنموذج محلي مثل Ollama، بحيث لا يغادر سؤال البحث نفسه حاسوبك أبداً.' },
+          { type: 'plain-terms', text: 'بدلاً من سؤال روبوت محادثة سؤالاً واحداً والحصول على إجابة واحدة غير موثقة، يقسّم Local Deep Research سؤال البحث إلى خطوات متعددة، ويبحث في عدة مصادر (مثل arXiv وPubMed للمواضيع الأكاديمية، أو الويب المفتوح للمواضيع العامة)، ويكتب تقريراً يوثّق مصدر كل ادعاء — ويمكنك تشغيل العملية بأكملها على جهازك الخاص بنموذج محلي مثل Ollama، بحيث تبقى معالجة النموذج اللغوي على حاسوبك، وإن كانت استعلامات البحث لا تزال تُرسَل إلى مصادر البحث التي تفعّلها.' },
         ],
         items: [
           'Local Deep Research مجاني ومفتوح المصدر؛ و[ملف LICENSE الرسمي](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE) هو MIT',
@@ -2055,7 +2055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'محرك بحث أساسي متعدد الخطوات وواجهة سطر أوامر', whyItMatters: 'الحلقة التأسيسية للبحث القائم على الوكلاء — تخطيط استعلام، والبحث في مصادر متعددة، وتوليف إجابة موثّقة بمصادر — بدلاً من استدعاء بحث وتلخيص واحد.' },
           { title: 'تكاملات مصادر بحث أكاديمية وويبية مجانية (arXiv، PubMed، Semantic Scholar، ويكيبيديا، SearXNG، GitHub، Wayback Machine، The Guardian)', whyItMatters: 'تمنح الوكيل وصولاً إلى أدبيات أكاديمية قابلة للاستشهاد ومصادر ويب عامة دون الحاجة إلى واجهة بحث مدفوعة.' },
-          { title: 'دعم خلفيات نماذج لغوية محلية (Ollama، LM Studio، llama.cpp)', whyItMatters: 'يتيح تشغيل حلقة البحث بأكملها — التخطيط، البحث، وتوليد التقرير — مقابل نموذج على عتادك الخاص، دون إرسال أي استعلام بحث إلى طرف ثالث.' },
+          { title: 'دعم خلفيات نماذج لغوية محلية (Ollama، LM Studio، llama.cpp)', whyItMatters: 'يتيح تشغيل حلقة البحث بأكملها — التخطيط، البحث، وتوليد التقرير — مقابل نموذج على عتادك الخاص، وإن كانت استعلامات البحث لا تزال تصل إلى مصادر البحث التي تفعّلها.' },
           { title: 'نشر عبر Docker Compose مع Ollama وSearXNG مرفقين', whyItMatters: 'يبسّط الاستضافة الذاتية بتشغيل خادم النموذج المحلي ومحرك بحث ذاتي الاستضافة (SearXNG) إلى جانب وكيل البحث في أمر واحد `docker compose up -d`.' },
           { title: 'قواعد بيانات مشفّرة بـAES-256 لكل مستخدم', whyItMatters: 'يضيف تشفيراً على مستوى قاعدة بيانات كل مستخدم لسجل البحث والنتائج، مهم لمن يستضيف Local Deep Research ذاتياً لعدة مستخدمين.' },
           { title: 'خادم MCP لـClaude Desktop وClaude Code', whyItMatters: 'يتيح لـLocal Deep Research العمل كأداة داخل Claude Desktop أو Claude Code عبر بروتوكول سياق النموذج، لا فقط كواجهة ويب أو سطر أوامر مستقل.' },
@@ -2070,7 +2070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**أوضاع البحث** — ملخصات سريعة لنظرة عامة سريعة، وبحث تفصيلي لتحقيق أعمق متعدد المصادر، وتوليد تقرير كامل، وتحليل مستندات على ملفات تقدّمها',
           '**بحث قائم على وكلاء متعدد الخطوات** — يخطط الوكيل نهج بحث، ويستعلم عن مصادر مُعدَّة متعددة، ويوليف النتائج في تقرير موثّق بروابط لكل مصدر، بدلاً من إعادة إجابة محادثة واحدة غير موثقة',
-          '**دعم النماذج اللغوية المحلية** — شغّل خط أنابيب البحث والكتابة بأكمله مقابل نموذج محلي عبر Ollama (افتراضياً `http://localhost:11434`)، أو LM Studio (`http://localhost:1234/v1`)، أو llama.cpp (`http://localhost:8080/v1`)، بحيث لا يغادر سؤال البحث ونتائجه جهازك أبداً',
+          '**دعم النماذج اللغوية المحلية** — شغّل خط أنابيب البحث والكتابة بأكمله مقابل نموذج محلي عبر Ollama (افتراضياً `http://localhost:11434`)، أو LM Studio (`http://localhost:1234/v1`)، أو llama.cpp (`http://localhost:8080/v1`، شغّل `llama-server` مع `--port 8080`، فالمنفذ الافتراضي حاليًا 9931)، بحيث تبقى معالجة النموذج على جهازك (ولا تزال استعلامات البحث تُرسَل إلى المصادر المفعّلة)',
           '**دعم النماذج اللغوية السحابية** — اتصل بـOpenAI أو Anthropic Claude أو Google Gemini أو OpenRouter (أكثر من 100 نموذج) أو Requesty (أكثر من 100 نموذج) كبديل اختياري لنموذج محلي',
           '**مصادر بحث أكاديمية وويبية** — تشمل المصادر المجانية arXiv وPubMed وSemantic Scholar وويكيبيديا وSearXNG (بحث تلقائي ذاتي الاستضافة) وGitHub وWayback Machine وThe Guardian؛ وتتطلب المصادر المتميزة (Tavily، Google عبر SerpAPI، Brave Search) مفتاح واجهة برمجية خاصاً بالمستخدم',
           '**بحث مخصص ومستندات محلية** — ابحث في مستنداتك المحلية الخاصة، واتصل بمسترجعات LangChain، أو ادمج مصادر متعددة في إعداد بحث تلقائي شامل',
@@ -2087,7 +2087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'شغّل مراجعة أدبية موثّقة بمصادر بشكل محلي بالكامل',
-            content: 'ثبّت عبر `pip install local-deep-research`، واضبط Ollama كخلفية النموذج اللغوي، وفعّل مصادر أكاديمية مجانية مثل arXiv وPubMed وSemantic Scholar. أرسل سؤال بحث عبر واجهة الويب على `localhost:5000` ودع الوكيل يخطط بحثاً متعدد الخطوات، ويسترجع الأوراق ذات الصلة، ويولّد تقريراً يستشهد بكل مصدر — دون إرسال سؤال البحث أو المحتوى المسترجَع إلى واجهة برمجية طرف ثالث، لأن النموذج والمصادر المعنية (باستثناء طلبات البحث العامة نفسها) تعمل محلياً.',
+            content: 'ثبّت عبر `pip install local-deep-research`، واضبط Ollama كخلفية النموذج اللغوي، وفعّل مصادر أكاديمية مجانية مثل arXiv وPubMed وSemantic Scholar. أرسل سؤال بحث عبر واجهة الويب على `localhost:5000` ودع الوكيل يخطط بحثاً متعدد الخطوات، ويسترجع الأوراق ذات الصلة، ويولّد تقريراً يستشهد بكل مصدر — مع تشغيل النموذج محلياً، فلا يُرسَل أي موجّه أو محتوى مسترجَع إلى واجهة برمجية لنموذج سحابي؛ أما طلبات البحث نفسها فلا تزال تصل إلى المصادر العامة التي تفعّلها.',
           },
           {
             title: 'استعلم عن Local Deep Research برمجياً من سكربت Python',
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-19',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-13',
     educationalLevel: 'Advanced',
     audience: '자신이 선택한 로컬 또는 클라우드 LLM을 사용해 출처가 명시된 보고서를 생성하는 셀프 호스팅 다단계 AI 리서치 에이전트를 원하는 개발자와 연구자',
     primaryTerm: 'Local Deep Research',
@@ -2301,7 +2301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Local Deep Research는 학술 및 웹 출처에 걸쳐 다단계 리서치를 실행하고, 로컬이든 클라우드든 사용자가 설정한 LLM을 사용해 출처가 명시된 보고서를 생성하는 무료 오픈소스 셀프 호스팅 AI 리서치 에이전트입니다.' },
-          { type: 'plain-terms', text: '챗봇에 한 가지 질문을 던지고 검증되지 않은 답 하나를 받는 대신, Local Deep Research는 리서치 질문을 여러 단계로 나누고, 여러 출처(학술 주제라면 arXiv와 PubMed 같은 곳, 일반 주제라면 공개 웹)를 검색한 뒤, 각 주장이 어디서 나왔는지 인용한 보고서를 작성합니다 — Ollama 같은 로컬 모델로 전체 과정을 자신의 컴퓨터에서 실행할 수 있으므로, 리서치 질문 자체가 컴퓨터를 벗어날 필요가 없습니다.' },
+          { type: 'plain-terms', text: '챗봇에 한 가지 질문을 던지고 검증되지 않은 답 하나를 받는 대신, Local Deep Research는 리서치 질문을 여러 단계로 나누고, 여러 출처(학술 주제라면 arXiv와 PubMed 같은 곳, 일반 주제라면 공개 웹)를 검색한 뒤, 각 주장이 어디서 나왔는지 인용한 보고서를 작성합니다 — Ollama 같은 로컬 모델로 언어 모델의 처리를 자신의 컴퓨터에 둘 수 있습니다. 다만 검색 질의는 활성화한 검색 출처로 여전히 전송됩니다.' },
         ],
         items: [
           'Local Deep Research는 무료 오픈소스이며, [공식 LICENSE 파일](https://github.com/LearningCircuit/local-deep-research/blob/main/LICENSE)은 MIT입니다',
@@ -2335,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '핵심 다단계 리서치 엔진 및 CLI', whyItMatters: '단순한 한 번의 검색·요약 호출이 아니라, 질의를 계획하고 여러 출처를 검색한 뒤 출처가 명시된 답을 종합하는 기본적인 에이전트 리서치 루프입니다.' },
           { title: '무료 학술·웹 검색 출처 통합(arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG, GitHub, Wayback Machine, The Guardian)', whyItMatters: '유료 검색 API 없이도 에이전트가 인용 가능한 학술 문헌과 일반 웹 출처에 접근할 수 있게 합니다.' },
-          { title: '로컬 LLM 백엔드 지원(Ollama, LM Studio, llama.cpp)', whyItMatters: '계획, 검색, 보고서 생성을 포함한 전체 리서치 루프를 자신의 하드웨어에 있는 모델로 실행할 수 있게 하며, 리서치 질의가 서드파티로 전송되지 않습니다.' },
+          { title: '로컬 LLM 백엔드 지원(Ollama, LM Studio, llama.cpp)', whyItMatters: '계획, 검색, 보고서 생성을 포함한 전체 리서치 루프를 자신의 하드웨어에 있는 모델로 실행할 수 있게 하며, 다만 검색 질의는 활성화한 검색 출처에 여전히 전달됩니다.' },
           { title: 'Ollama와 SearXNG가 번들된 Docker Compose 배포', whyItMatters: '로컬 모델 서버와 셀프 호스팅 검색 엔진(SearXNG)을 리서치 에이전트와 함께 `docker compose up -d` 한 번의 명령으로 띄워 셀프 호스팅을 단순화합니다.' },
           { title: '사용자별 AES-256 암호화 데이터베이스', whyItMatters: '리서치 히스토리와 결과에 대해 사용자별 데이터베이스 수준의 암호화를 추가하며, 여러 사용자를 위해 Local Deep Research를 셀프 호스팅하는 경우 관련성이 있습니다.' },
           { title: 'Claude Desktop 및 Claude Code용 MCP 서버', whyItMatters: 'Model Context Protocol을 통해 Local Deep Research가 독립형 웹 UI나 CLI로서뿐 아니라 Claude Desktop이나 Claude Code 안의 도구로도 작동할 수 있게 합니다.' },
@@ -2350,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**리서치 모드** — 빠른 개요를 위한 간단 요약, 더 깊은 다중 출처 조사를 위한 상세 리서치, 전체 보고서 생성, 그리고 사용자가 제공한 파일에 대한 문서 분석',
           '**다단계 에이전트 검색** — 검증되지 않은 채팅 답 하나를 돌려주는 대신, 에이전트가 리서치 접근 방식을 계획하고 여러 설정된 출처를 질의한 뒤 각 출처로 다시 연결되는 인용과 함께 결과를 종합함',
-          '**로컬 LLM 지원** — Ollama(기본 `http://localhost:11434`), LM Studio(`http://localhost:1234/v1`), 또는 llama.cpp(`http://localhost:8080/v1`)를 통해 전체 리서치·작성 파이프라인을 로컬 모델로 실행할 수 있어, 리서치 질문과 결과가 자신의 컴퓨터를 벗어나지 않음',
+          '**로컬 LLM 지원** — Ollama(기본 `http://localhost:11434`), LM Studio(`http://localhost:1234/v1`), 또는 llama.cpp(`http://localhost:8080/v1`, 현재 기본 포트는 9931이므로 `llama-server`를 `--port 8080`으로 실행)를 통해 전체 리서치·작성 파이프라인을 로컬 모델로 실행할 수 있어, 모델 처리는 자신의 컴퓨터에 머무름(검색 질의는 활성화한 출처로 여전히 전송됨)',
           '**클라우드 LLM 지원** — 로컬 모델의 선택적 대안으로 OpenAI, Anthropic Claude, Google Gemini, OpenRouter(100개 이상 모델), 또는 Requesty(100개 이상 모델)를 연결',
           '**학술·웹 검색 출처** — 무료 출처로는 arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG(셀프 호스팅 메타 검색), GitHub, Wayback Machine, The Guardian이 있으며, 프리미엄 출처(Tavily, SerpAPI를 통한 Google, Brave Search)는 사용자 자신의 API 키가 필요함',
           '**커스텀 및 로컬 문서 검색** — 자신의 로컬 문서를 검색하거나, LangChain 리트리버를 연결하거나, 여러 출처를 메타 검색 설정으로 조합',
@@ -2367,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '완전히 로컬에서 출처 명시형 문헌 리뷰 실행하기',
-            content: '`pip install local-deep-research`로 설치하고, Ollama를 LLM 백엔드로 설정한 뒤, arXiv, PubMed, Semantic Scholar 같은 무료 학술 출처를 활성화합니다. `localhost:5000`의 웹 UI를 통해 리서치 질문을 제출하면, 에이전트가 다단계 검색을 계획하고 관련 논문을 검색해 각 출처를 인용하는 보고서를 생성합니다 — 관련된 모델과 출처(공개 검색 요청 자체를 제외하면)가 모두 로컬에서 실행되므로 리서치 질의나 검색된 콘텐츠가 서드파티 API로 전송되지 않습니다.',
+            content: '`pip install local-deep-research`로 설치하고, Ollama를 LLM 백엔드로 설정한 뒤, arXiv, PubMed, Semantic Scholar 같은 무료 학술 출처를 활성화합니다. `localhost:5000`의 웹 UI를 통해 리서치 질문을 제출하면, 에이전트가 다단계 검색을 계획하고 관련 논문을 검색해 각 출처를 인용하는 보고서를 생성합니다 — 모델이 로컬에서 실행되므로 프롬프트나 검색된 콘텐츠가 클라우드 모델 API로 전송되지 않습니다. 검색 요청 자체는 활성화한 공개 출처에 여전히 전달됩니다.',
           },
           {
             title: 'Python 스크립트에서 프로그래밍 방식으로 Local Deep Research 질의하기',

@@ -1,0 +1,280 @@
+
+## 2026-12-13 (vs origin/main)
+- mlx-lm: made for Apple Silicon, Python package with its own OpenAI-compatible server
+- mlx-lm: für Apple Silicon gemacht, Python-Paket mit eigenem OpenAI-kompatiblem Server
+- mlx-lm : conçu pour Apple Silicon, paquet Python avec son propre serveur compatible OpenAI
+- mlx-lm：Apple Silicon向け、独自のOpenAI互換サーバーを備えたPythonパッケージ
+- mlx-lm：面向 Apple Silicon，自带 OpenAI 兼容服务器的 Python 包
+- <strong>Pick mlx-lm if you have Apple Silicon and want MLX directly.</strong> <a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.location.pathna
+- <strong>Pick llama.cpp directly if you need maximum control</strong>: custom quantization, specific sampling parameters, or inference embedded in a C/C++ application. Setup cost is higher than Ollama, but new features land in <a href="https://github.com/ggml-org/llama.cpp" rel="nofollow noopener nor
+- v0.40.22 (5 December 2026)
+- v0.4.31 (9 December 2026)
+- Apple Silicon server with SSD cache
+- How to Check the Engine, and Where Each One Listens
+- <strong>Run <code>ollama ps</code> to see which engine Ollama is using.</strong> The RUNNER column shows the runner behind each loaded model, MLX or llama.cpp. The Ollama library also lists MLX-specific tags, such as <code>qwen3.5:9b-mlx</code>.
+- <strong>Long chats are now cached to disk.</strong> According to the Ollama 0.40.22 release notes, its MLX runtime writes inactive conversations to disk and restores them later, with a 24-hour expiry. oMLX also keeps a key-value cache on the SSD that survives a server restart, according to its READM
+- Parallel requests are set with OLLAMA_NUM_PARALLEL
+- Its docs say it is not recommended for production
+- Older guides may show 8080; set it with --port
+- Local server is started from the app or the lms CLI
+- OpenAI- and Anthropic-compatible; needs macOS 15+
+- Install mlx-lm with <code>pip install mlx-lm</code>, then run <code>mlx_lm.server --model mlx-community/model-name</code> for an OpenAI-compatible endpoint. Pick a pre-quantized model from the mlx-community organization (4-bit variants are common), or quantize your own with <code>mlx_lm.convert --hf
+- MLX is aimed at Apple Silicon first. Its README also documents Linux packages (<code>pip install mlx[cuda]</code> or CPU-only) but no Windows package, and Ollama\'s release notes list MLX runner changes for NVIDIA GPUs (version 0.40.4). On Windows and Linux the usual choices remain Ollama and llama.
+- MLX is Apple\'s open-source array framework. In Ollama it is the runtime that executes supported model architectures on Apple Silicon instead of llama.cpp. Run <code>ollama ps</code> and read the RUNNER column to see which one serves a loaded model.
+- Does llama.cpp support MLX?
+- No. llama.cpp uses its own ggml backends, with Metal on Apple Silicon, and reads GGUF files. mlx-lm runs on MLX and loads MLX-format models. Ollama ships both engines.
+- oMLX vs Ollama: what is the difference?
+- oMLX is a server for Apple Silicon (macOS 15+) built on MLX, with continuous batching, an SSD-backed cache and OpenAI- and Anthropic-compatible APIs. Ollama runs on macOS, Windows and Linux, has its own model library and uses MLX for supported models on a Mac. PromptQuorum has not tested their speed
+- [Does Ollama Support MLX on Apple Silicon?](/prompt-bites/ollama-mlx-apple-silicon) -- MLX in Ollama
+- [oMLX Review](/power-local-llm/omlx-review) -- oMLX in detail
+- [Ollama blog: MLX preview](https://ollama.com/blog/mlx) -- version 0.19 benchmark
+- [Ollama releases](https://github.com/ollama/ollama/releases) -- versions 0.40.0 to 0.40.22
+- [mlx-lm server documentation](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- port and security note
+- [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases) -- release numbers
+- [llama-server documentation](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- default port
+- [LM Studio changelog](https://lmstudio.ai/changelog) -- app releases
+- [oMLX repository](https://github.com/jundot/omlx) -- requirements and cache design
+- mlx-lm: für Apple Silicon gemacht, Python-Paket mit eigenem OpenAI-kompatiblem Server
+- <strong>Wählen Sie mlx-lm, wenn Sie Apple Silicon haben und MLX direkt nutzen wollen.</strong> <a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:windo
+- <strong>Wählen Sie llama.cpp direkt, wenn Sie maximale Kontrolle brauchen</strong>: eigene Quantisierung, bestimmte Sampling-Parameter oder Inferenz in einer C/C++-Anwendung. Der Einrichtungsaufwand ist höher als bei Ollama, dafür landen neue Funktionen zuerst in <a href="https://github.com/ggml-org
+- v0.40.22 (5. Dezember 2026)
+- v1.1.1 (4. Dezember 2026)
+- v0.4.31 (9. Dezember 2026)
+- Apple-Silicon-Server mit SSD-Cache
+- Mittel (App oder Homebrew)
+- v0.8.5 (4. Dezember 2026)
+- So prüfen Sie die Engine und wo jede lauscht
+- <strong>Mit <code>ollama ps</code> sehen Sie, welche Engine Ollama gerade nutzt.</strong> Die Spalte RUNNER zeigt den Runner hinter jedem geladenen Modell, MLX oder llama.cpp. Die Ollama-Bibliothek führt außerdem eigene MLX-Tags wie <code>qwen3.5:9b-mlx</code>.
+- <strong>Lange Chats werden jetzt auf die Festplatte zwischengespeichert.</strong> Laut den Release Notes zu Ollama 0.40.22 schreibt die MLX-Runtime inaktive Unterhaltungen auf die Platte und stellt sie später wieder her, mit 24 Stunden Ablaufzeit. Auch oMLX hält laut README einen Key-Value-Cache auf
+- Parallele Anfragen steuert OLLAMA_NUM_PARALLEL
+- Laut Doku nicht für den Produktivbetrieb empfohlen
+- Ältere Anleitungen nennen 8080; ändern mit --port
+- Lokaler Server startet aus der App oder per lms-CLI
+- OpenAI- und Anthropic-kompatibel; ab macOS 15
+- Installieren Sie mlx-lm mit <code>pip install mlx-lm</code> und starten Sie <code>mlx_lm.server --model mlx-community/model-name</code> für einen OpenAI-kompatiblen Endpunkt. Wählen Sie ein vorquantisiertes Modell aus der Organisation mlx-community (4-Bit-Varianten sind üblich) oder quantisieren Sie
+- MLX zielt zuerst auf Apple Silicon. Die README dokumentiert auch Linux-Pakete (<code>pip install mlx[cuda]</code> oder nur CPU), aber kein Windows-Paket, und Ollamas Release Notes nennen MLX-Runner-Änderungen für NVIDIA-GPUs (Version 0.40.4). Unter Windows und Linux bleiben Ollama und llama.cpp mit 
+- MLX ist Apples quelloffenes Array-Framework. In Ollama ist es die Runtime, die unterstützte Modellarchitekturen auf Apple Silicon anstelle von llama.cpp ausführt. Mit <code>ollama ps</code> zeigt die Spalte RUNNER, welche Engine ein geladenes Modell bedient.
+- Unterstützt llama.cpp MLX?
+- Nein. llama.cpp nutzt eigene ggml-Backends, auf Apple Silicon Metal, und liest GGUF-Dateien. mlx-lm läuft auf MLX und lädt Modelle im MLX-Format. Ollama bringt beide Engines mit.
+- oMLX vs. Ollama: Was ist der Unterschied?
+- oMLX ist ein auf MLX aufgebauter Server für Apple Silicon (ab macOS 15) mit Continuous Batching, SSD-gestütztem Cache sowie OpenAI- und Anthropic-kompatiblen APIs. Ollama läuft unter macOS, Windows und Linux, hat eine eigene Modellbibliothek und nutzt auf dem Mac MLX für unterstützte Modelle. Prompt
+- [Radeon 6800M für lokale LLMs: Vollständiger Setup-Leitfaden](/de/prompt-bites/radeon-6800m-local-llm) -- Leitfaden für Radeon-GPUs
+- [Strix Halo + Ollama + Vulkan: Performance-Leitfaden](/de/prompt-bites/strix-halo-ollama-vulkan) -- Leitfaden für Strix Halo
+- [Unterstützt Ollama MLX auf Apple Silicon?](/de/prompt-bites/ollama-mlx-apple-silicon) -- MLX in Ollama
+- [oMLX-Test](/de/power-local-llm/omlx-review) -- oMLX im Detail
+- [Ollama-Blog: MLX-Vorschau](https://ollama.com/blog/mlx) -- Benchmark zu Version 0.19
+- [Ollama-Releases](https://github.com/ollama/ollama/releases) -- Versionen 0.40.0 bis 0.40.22
+- [Dokumentation zum mlx-lm-Server](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- Port und Sicherheitshinweis
+- [llama.cpp-Releases](https://github.com/ggml-org/llama.cpp/releases) -- Versionsnummern
+- [Dokumentation zu llama-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Standardport
+- [LM-Studio-Changelog](https://lmstudio.ai/changelog) -- App-Versionen
+- [oMLX-Repository](https://github.com/jundot/omlx) -- Voraussetzungen und Cache-Design
+- mlx-lm : conçu pour Apple Silicon, paquet Python avec son propre serveur compatible OpenAI
+- <strong>Choisissez mlx-lm si vous avez Apple Silicon et voulez MLX directement.</strong> <a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.loca
+- <strong>Choisissez llama.cpp directement si vous avez besoin d\'un contrôle maximal</strong> : quantification personnalisée, paramètres d\'échantillonnage précis ou inférence intégrée à une application C/C++. L\'installation est plus lourde qu\'avec Ollama, mais les nouveautés arrivent dans <a href=
+- v0.40.22 (5 décembre 2026)
+- v0.4.31 (9 décembre 2026)
+- Serveur Apple Silicon à cache SSD
+- Moyenne (app ou Homebrew)
+- Vérifier le moteur utilisé et le port de chacun
+- <strong>Lancez <code>ollama ps</code> pour voir quel moteur Ollama utilise.</strong> La colonne RUNNER indique le runner de chaque modèle chargé, MLX ou llama.cpp. La bibliothèque Ollama propose aussi des tags propres à MLX, comme <code>qwen3.5:9b-mlx</code>.
+- <strong>Les longues conversations sont désormais mises en cache sur disque.</strong> Selon les notes de version d\'Ollama 0.40.22, son runtime MLX écrit les conversations inactives sur le disque et les restaure ensuite, avec une expiration de 24 heures. D\'après son README, oMLX conserve aussi sur l
+- Requêtes parallèles réglées par OLLAMA_NUM_PARALLEL
+- Sa documentation le déconseille en production
+- Les anciens guides indiquent 8080 ; option --port
+- Serveur local lancé depuis l\'app ou la CLI lms
+- Compatible OpenAI et Anthropic ; macOS 15+ requis
+- Installez mlx-lm avec <code>pip install mlx-lm</code>, puis lancez <code>mlx_lm.server --model mlx-community/model-name</code> pour obtenir un point d\'accès compatible OpenAI. Choisissez un modèle déjà quantifié de l\'organisation mlx-community (les variantes 4 bits sont courantes) ou quantifiez le
+- MLX vise d\'abord Apple Silicon. Son README documente aussi des paquets Linux (<code>pip install mlx[cuda]</code> ou CPU seul) mais aucun paquet Windows, et les notes de version d\'Ollama mentionnent des changements du runner MLX pour les GPU NVIDIA (version 0.40.4). Sous Windows et Linux, les choix
+- Qu\'est-ce que MLX dans Ollama ?
+- MLX est le framework de calcul open source d\'Apple. Dans Ollama, c\'est le runtime qui exécute les architectures de modèles prises en charge sur Apple Silicon à la place de llama.cpp. La colonne RUNNER de <code>ollama ps</code> montre lequel sert un modèle chargé.
+- llama.cpp prend-il en charge MLX ?
+- Non. llama.cpp utilise ses propres backends ggml, avec Metal sur Apple Silicon, et lit les fichiers GGUF. mlx-lm s\'appuie sur MLX et charge des modèles au format MLX. Ollama embarque les deux moteurs.
+- oMLX ou Ollama : quelle différence ?
+- oMLX est un serveur pour Apple Silicon (macOS 15+) bâti sur MLX, avec batching continu, cache adossé au SSD et API compatibles OpenAI et Anthropic. Ollama fonctionne sous macOS, Windows et Linux, a sa propre bibliothèque de modèles et utilise MLX sur Mac pour les modèles pris en charge. PromptQuorum
+- [Radeon 6800M pour LLM local : Guide complet](/fr/prompt-bites/radeon-6800m-local-llm) -- Guide des GPU Radeon
+- [Strix Halo + Ollama + Vulkan : Guide de performance](/fr/prompt-bites/strix-halo-ollama-vulkan) -- Guide Strix Halo
+- [Ollama prend-il en charge MLX sur Apple Silicon ?](/fr/prompt-bites/ollama-mlx-apple-silicon) -- MLX dans Ollama
+- [Test d\'oMLX](/fr/power-local-llm/omlx-review) -- oMLX en détail
+- [Blog Ollama : préversion MLX](https://ollama.com/blog/mlx) -- benchmark de la version 0.19
+- [Versions d\'Ollama](https://github.com/ollama/ollama/releases) -- versions 0.40.0 à 0.40.22
+- [Documentation du serveur mlx-lm](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- port et sécurité
+- [Versions de llama.cpp](https://github.com/ggml-org/llama.cpp/releases) -- numéros de version
+- [Documentation de llama-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- port par défaut
+- [Journal des versions de LM Studio](https://lmstudio.ai/changelog) -- versions de l\'app
+- [Dépôt oMLX](https://github.com/jundot/omlx) -- prérequis et cache
+- mlx-lm：Apple Silicon向け、独自のOpenAI互換サーバーを備えたPythonパッケージ
+- <strong>Apple SiliconでMLXを直接使いたいならmlx-lmを選びましょう。</strong><a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.location.pathname,language:\'ja\'})}
+- <strong>最大限の制御が必要ならllama.cppを直接使いましょう</strong>：独自の量子化、特定のサンプリングパラメータ、C/C++アプリへの組み込み推論など。導入コストはOllamaより高いものの、新機能はラッパーより先に<a href="https://github.com/ggml-org/llama.cpp" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'
+- SSDキャッシュを持つApple Silicon用サーバー
+- <strong><code>ollama ps</code>を実行すると、Ollamaがどのエンジンを使っているか分かります。</strong>RUNNER列に、読み込み中の各モデルを動かすランナー（MLXまたはllama.cpp）が表示されます。Ollamaのライブラリには<code>qwen3.5:9b-mlx</code>のようなMLX専用タグもあります。
+- <strong>長いチャットはディスクにキャッシュされるようになりました。</strong>Ollama 0.40.22のリリースノートによると、MLXランタイムは使われていない会話をディスクに書き出して後で復元し、有効期限は24時間です。READMEによると、oMLXもSSD上にキー・バリューキャッシュを持ち、サーバー再起動後も残ります。
+- 並列リクエストはOLLAMA_NUM_PARALLELで設定
+- 古いガイドは8080の場合あり。--portで指定
+- OpenAI・Anthropic互換、macOS 15以降が必要
+- <code>pip install mlx-lm</code>でmlx-lmをインストールし、<code>mlx_lm.server --model mlx-community/model-name</code>を実行するとOpenAI互換エンドポイントが得られます。mlx-communityにある量子化済みモデル（4ビット版が一般的）を選ぶか、<code>mlx_lm.convert --hf-path model-id -q</code>で自分で量子化できます。<a href="/ja/prompt-bites/convert-ollama-model-to-mlx" class="tex
+- MLXはまずApple Silicon向けです。READMEにはLinux向けパッケージ（<code>pip install mlx[cuda]</code>またはCPUのみ）も記載されていますが、Windows向けはありません。OllamaのリリースノートにはNVIDIA GPU向けMLXランナーの変更（バージョン0.40.4）もあります。WindowsやLinuxでは引き続きOllamaや、CUDA/ROCmを使うllama.cppが一般的な選択肢です。
+- MLXはAppleのオープンソースの配列フレームワークです。Ollamaでは、対応するモデルアーキテクチャをApple Silicon上でllama.cppの代わりに実行するランタイムです。<code>ollama ps</code>のRUNNER列で、どちらがモデルを動かしているか確認できます。
+- いいえ。llama.cppは独自のggmlバックエンド（Apple SiliconではMetal）を使い、GGUFファイルを読み込みます。mlx-lmはMLX上で動作し、MLX形式のモデルを読み込みます。Ollamaは両方のエンジンを備えています。
+- oMLXはMLXを基盤にしたApple Silicon用サーバー（macOS 15以降）で、連続バッチ処理、SSDを使うキャッシュ、OpenAI・Anthropic互換APIを備えます。OllamaはmacOS、Windows、Linuxで動作し、独自のモデルライブラリを持ち、Macでは対応モデルにMLXを使います。PromptQuorumは両者の速度を直接テストしていません。
+- [Radeon 6800MでローカルLLMを動かす：完全セットアップガイド](/ja/prompt-bites/radeon-6800m-local-llm) -- Radeon GPUのガイド
+- [Strix Halo + Ollama + Vulkan：パフォーマンスガイド](/ja/prompt-bites/strix-halo-ollama-vulkan) -- Strix Haloのガイド
+- [OllamaはApple SiliconでMLXをサポートしていますか？](/ja/prompt-bites/ollama-mlx-apple-silicon) -- OllamaのMLX
+- [oMLXレビュー](/ja/power-local-llm/omlx-review) -- oMLXの詳細
+- [Ollamaブログ：MLXプレビュー](https://ollama.com/blog/mlx) -- バージョン0.19のベンチマーク
+- [Ollamaのリリース](https://github.com/ollama/ollama/releases) -- バージョン0.40.0から0.40.22
+- [mlx-lmサーバーのドキュメント](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- ポートとセキュリティ注記
+- [llama.cppのリリース](https://github.com/ggml-org/llama.cpp/releases) -- バージョン番号
+- [llama-serverのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- 既定ポート
+- [LM Studioの変更履歴](https://lmstudio.ai/changelog) -- アプリのリリース
+- [oMLXリポジトリ](https://github.com/jundot/omlx) -- 要件とキャッシュ設計
+- mlx-lm: feito para Apple Silicon, pacote Python com servidor próprio compatível com OpenAI
+- <strong>Escolha o mlx-lm se tiver Apple Silicon e quiser MLX diretamente.</strong> O <a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.location
+- <strong>Escolha o llama.cpp diretamente se precisar de controle máximo</strong>: quantização personalizada, parâmetros de amostragem específicos ou inferência embutida em um aplicativo C/C++. A instalação dá mais trabalho que a do Ollama, mas os recursos novos chegam ao <a href="https://github.com/g
+- v0.40.22 (5 de dezembro de 2026)
+- v1.1.1 (4 de dezembro de 2026)
+- v0.4.31 (9 de dezembro de 2026)
+- Servidor Apple Silicon com cache em SSD
+- v0.8.5 (4 de dezembro de 2026)
+- Como ver o motor em uso e a porta de cada um
+- <strong>Execute <code>ollama ps</code> para ver qual motor o Ollama está usando.</strong> A coluna RUNNER mostra o runner de cada modelo carregado, MLX ou llama.cpp. A biblioteca do Ollama também lista tags específicas de MLX, como <code>qwen3.5:9b-mlx</code>.
+- <strong>Conversas longas agora ficam em cache no disco.</strong> Segundo as notas de versão do Ollama 0.40.22, o runtime MLX grava em disco as conversas inativas e as restaura depois, com expiração de 24 horas. De acordo com o README, o oMLX também mantém no SSD um cache chave-valor que sobrevive à 
+- Requisições paralelas: OLLAMA_NUM_PARALLEL
+- A documentação não o recomenda para produção
+- Guias antigos podem citar 8080; use --port
+- Servidor local iniciado pelo app ou pela CLI lms
+- Compatível com OpenAI e Anthropic; requer macOS 15+
+- Instale o mlx-lm com <code>pip install mlx-lm</code> e execute <code>mlx_lm.server --model mlx-community/model-name</code> para obter um endpoint compatível com OpenAI. Escolha um modelo já quantizado da organização mlx-community (variantes de 4 bits são comuns) ou quantize o seu com <code>mlx_lm.co
+- O MLX é voltado primeiro ao Apple Silicon. O README também documenta pacotes para Linux (<code>pip install mlx[cuda]</code> ou só CPU), mas nenhum para Windows, e as notas de versão do Ollama citam mudanças no runner MLX para GPUs NVIDIA (versão 0.40.4). No Windows e no Linux, as opções usuais conti
+- O MLX é o framework de arrays de código aberto da Apple. No Ollama, é o runtime que executa as arquiteturas de modelo compatíveis no Apple Silicon no lugar do llama.cpp. A coluna RUNNER do <code>ollama ps</code> mostra qual deles atende um modelo carregado.
+- O llama.cpp tem suporte a MLX?
+- Não. O llama.cpp usa seus próprios backends ggml, com Metal no Apple Silicon, e lê arquivos GGUF. O mlx-lm roda sobre MLX e carrega modelos no formato MLX. O Ollama traz os dois motores.
+- oMLX vs Ollama: qual é a diferença?
+- O oMLX é um servidor para Apple Silicon (macOS 15+) construído sobre MLX, com batching contínuo, cache apoiado em SSD e APIs compatíveis com OpenAI e Anthropic. O Ollama roda em macOS, Windows e Linux, tem biblioteca própria de modelos e usa MLX no Mac para os modelos compatíveis. A PromptQuorum não
+- [Radeon 6800M para LLM local: Guia completo de configuração](/pt/prompt-bites/radeon-6800m-local-llm) -- Guia para GPUs Radeon
+- [Strix Halo + Ollama + Vulkan: Guia de desempenho](/pt/prompt-bites/strix-halo-ollama-vulkan) -- Guia do Strix Halo
+- [O Ollama oferece suporte a MLX no Apple Silicon?](/pt/prompt-bites/ollama-mlx-apple-silicon) -- MLX no Ollama
+- [Análise do oMLX](/pt/power-local-llm/omlx-review) -- o oMLX em detalhes
+- [Blog do Ollama: prévia do MLX](https://ollama.com/blog/mlx) -- benchmark da versão 0.19
+- [Versões do Ollama](https://github.com/ollama/ollama/releases) -- versões 0.40.0 a 0.40.22
+- [Documentação do servidor mlx-lm](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- porta e segurança
+- [Versões do llama.cpp](https://github.com/ggml-org/llama.cpp/releases) -- números de versão
+- [Documentação do llama-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- porta padrão
+- [Changelog do LM Studio](https://lmstudio.ai/changelog) -- versões do app
+- [Repositório do oMLX](https://github.com/jundot/omlx) -- requisitos e cache
+- mlx-lm: pensado para Apple Silicon, paquete de Python con su propio servidor compatible con OpenAI
+- <strong>Elige mlx-lm si tienes Apple Silicon y quieres MLX directamente.</strong> <a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.location.pa
+- <strong>Elige llama.cpp directamente si necesitas el máximo control</strong>: cuantización personalizada, parámetros de muestreo concretos o inferencia integrada en una aplicación C/C++. La instalación es más laboriosa que con Ollama, pero las novedades llegan a <a href="https://github.com/ggml-org/
+- v0.40.22 (5 de diciembre de 2026)
+- v1.1.1 (4 de diciembre de 2026)
+- v0.4.31 (9 de diciembre de 2026)
+- Servidor Apple Silicon con caché en SSD
+- v0.8.5 (4 de diciembre de 2026)
+- Cómo comprobar el motor en uso y el puerto de cada uno
+- <strong>Ejecuta <code>ollama ps</code> para ver qué motor usa Ollama.</strong> La columna RUNNER muestra el runner de cada modelo cargado, MLX o llama.cpp. La biblioteca de Ollama también ofrece etiquetas específicas de MLX, como <code>qwen3.5:9b-mlx</code>.
+- <strong>Los chats largos ahora se guardan en caché en disco.</strong> Según las notas de versión de Ollama 0.40.22, su runtime MLX escribe en disco las conversaciones inactivas y las recupera después, con una caducidad de 24 horas. Según su README, oMLX también mantiene en el SSD una caché clave-val
+- Las peticiones paralelas: OLLAMA_NUM_PARALLEL
+- Su documentación no lo recomienda en producción
+- Guías antiguas pueden citar 8080; usa --port
+- Servidor local desde la app o la CLI lms
+- Compatible con OpenAI y Anthropic; macOS 15+
+- Instala mlx-lm con <code>pip install mlx-lm</code> y ejecuta <code>mlx_lm.server --model mlx-community/model-name</code> para obtener un endpoint compatible con OpenAI. Elige un modelo ya cuantizado de la organización mlx-community (las variantes de 4 bits son habituales) o cuantiza el tuyo con <cod
+- MLX está pensado primero para Apple Silicon. Su README también documenta paquetes para Linux (<code>pip install mlx[cuda]</code> o solo CPU), pero ninguno para Windows, y las notas de versión de Ollama citan cambios del runner MLX para GPU NVIDIA (versión 0.40.4). En Windows y Linux, las opciones ha
+- MLX es el framework de arrays de código abierto de Apple. En Ollama es el runtime que ejecuta las arquitecturas de modelo compatibles en Apple Silicon en lugar de llama.cpp. La columna RUNNER de <code>ollama ps</code> muestra cuál atiende un modelo cargado.
+- ¿llama.cpp es compatible con MLX?
+- No. llama.cpp usa sus propios backends ggml, con Metal en Apple Silicon, y lee archivos GGUF. mlx-lm funciona sobre MLX y carga modelos en formato MLX. Ollama incluye ambos motores.
+- oMLX vs Ollama: ¿en qué se diferencian?
+- oMLX es un servidor para Apple Silicon (macOS 15+) basado en MLX, con batching continuo, caché apoyada en SSD y APIs compatibles con OpenAI y Anthropic. Ollama funciona en macOS, Windows y Linux, tiene su propia biblioteca de modelos y usa MLX en Mac para los modelos compatibles. PromptQuorum no ha 
+- [Radeon 6800M para LLM local: Guía completa de configuración](/es/prompt-bites/radeon-6800m-local-llm) -- Guía para GPU Radeon
+- [Strix Halo + Ollama + Vulkan: Guía de rendimiento](/es/prompt-bites/strix-halo-ollama-vulkan) -- Guía de Strix Halo
+- [¿Ollama es compatible con MLX en Apple Silicon?](/es/prompt-bites/ollama-mlx-apple-silicon) -- MLX en Ollama
+- [Análisis de oMLX](/es/power-local-llm/omlx-review) -- oMLX en detalle
+- [Blog de Ollama: vista previa de MLX](https://ollama.com/blog/mlx) -- benchmark de la versión 0.19
+- [Versiones de Ollama](https://github.com/ollama/ollama/releases) -- versiones 0.40.0 a 0.40.22
+- [Documentación del servidor mlx-lm](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- puerto y seguridad
+- [Versiones de llama.cpp](https://github.com/ggml-org/llama.cpp/releases) -- números de versión
+- [Documentación de llama-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- puerto por defecto
+- [Registro de cambios de LM Studio](https://lmstudio.ai/changelog) -- versiones de la app
+- [Repositorio de oMLX](https://github.com/jundot/omlx) -- requisitos y caché
+- mlx-lm：面向 Apple Silicon，自带 OpenAI 兼容服务器的 Python 包
+- <strong>如果你使用 Apple Silicon 并想直接使用 MLX，选择 mlx-lm。</strong><a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.location.pathname,language:\'zh\'})
+- <strong>如果需要最大控制权，直接使用 llama.cpp</strong>：自定义量化、特定采样参数，或将推理嵌入 C/C++ 应用。安装成本高于 Ollama，但新功能会先进入 <a href="https://github.com/ggml-org/llama.cpp" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'llama.cpp\',source_page:wi
+- 带 SSD 缓存的 Apple Silicon 服务器
+- <strong>运行 <code>ollama ps</code> 即可查看 Ollama 正在使用哪个引擎。</strong>RUNNER 列显示每个已加载模型背后的运行器：MLX 或 llama.cpp。Ollama 模型库还提供 MLX 专用标签，例如 <code>qwen3.5:9b-mlx</code>。
+- <strong>长对话现在会缓存到磁盘。</strong>根据 Ollama 0.40.22 的发行说明，其 MLX 运行时会把不活跃的对话写入磁盘并在之后恢复，有效期为 24 小时。oMLX 的 README 称它同样在 SSD 上保存键值缓存，服务器重启后依然保留。
+- 并行请求数由 OLLAMA_NUM_PARALLEL 控制
+- 兼容 OpenAI 和 Anthropic；需要 macOS 15+
+- 用 <code>pip install mlx-lm</code> 安装 mlx-lm，然后运行 <code>mlx_lm.server --model mlx-community/model-name</code> 即可获得 OpenAI 兼容端点。可从 mlx-community 组织选择已量化的模型（4 位版本很常见），或用 <code>mlx_lm.convert --hf-path model-id -q</code> 自行量化。参见<a href="/zh/prompt-bites/convert-ollama-model-to-mlx" class="text-primary h
+- MLX 首先面向 Apple Silicon。其 README 也记录了 Linux 安装包（<code>pip install mlx[cuda]</code> 或仅 CPU），但没有 Windows 安装包；Ollama 的发行说明还提到面向 NVIDIA GPU 的 MLX 运行器改动（0.40.4 版）。在 Windows 和 Linux 上，常见选择仍是 Ollama 以及搭配 CUDA 或 ROCm 的 llama.cpp。
+- MLX 是 Apple 开源的数组计算框架。在 Ollama 中，它是在 Apple Silicon 上替代 llama.cpp 运行受支持模型架构的运行时。用 <code>ollama ps</code> 的 RUNNER 列可查看某个已加载模型由哪个引擎提供服务。
+- 不支持。llama.cpp 使用自己的 ggml 后端（在 Apple Silicon 上用 Metal），读取 GGUF 文件。mlx-lm 基于 MLX 运行，加载 MLX 格式的模型。Ollama 同时内置这两种引擎。
+- oMLX 是基于 MLX 的 Apple Silicon 服务器（需 macOS 15+），提供连续批处理、基于 SSD 的缓存以及兼容 OpenAI 和 Anthropic 的 API。Ollama 可在 macOS、Windows 和 Linux 上运行，拥有自己的模型库，并在 Mac 上对受支持的模型使用 MLX。PromptQuorum 没有测试过两者的速度对比。
+- [Radeon 6800M本地LLM：完整设置指南](/zh/prompt-bites/radeon-6800m-local-llm) -- Radeon GPU 指南
+- [Strix Halo + Ollama + Vulkan：性能指南](/zh/prompt-bites/strix-halo-ollama-vulkan) -- Strix Halo 指南
+- [Ollama 在 Apple Silicon 上支持 MLX 吗？](/zh/prompt-bites/ollama-mlx-apple-silicon) -- Ollama 中的 MLX
+- [oMLX 评测](/zh/power-local-llm/omlx-review) -- oMLX 详解
+- [Ollama 博客：MLX 预览版](https://ollama.com/blog/mlx) -- 0.19 版基准测试
+- [Ollama 发行版](https://github.com/ollama/ollama/releases) -- 0.40.0 至 0.40.22 版
+- [mlx-lm 服务器文档](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- 端口与安全说明
+- [llama.cpp 发行版](https://github.com/ggml-org/llama.cpp/releases) -- 版本号
+- [llama-server 文档](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- 默认端口
+- [LM Studio 更新日志](https://lmstudio.ai/changelog) -- 应用版本
+- [oMLX 代码仓库](https://github.com/jundot/omlx) -- 系统要求与缓存设计
+- mlx-lm: مصمَّم لـ Apple Silicon، حزمة Python بخادمها المتوافق مع OpenAI
+- <strong>اختر mlx-lm إذا كان لديك Apple Silicon وتريد MLX مباشرة.</strong> <a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.location.pathname,l
+- <strong>اختر llama.cpp مباشرة إذا احتجت أقصى تحكم</strong>: تكميم مخصص، أو معاملات أخذ عينات محددة، أو تضمين الاستنتاج في تطبيق C/C++. كلفة الإعداد أعلى من Ollama، لكن الميزات الجديدة تصل إلى <a href="https://github.com/ggml-org/llama.cpp" rel="nofollow noopener noreferrer" target="_blank" onclick="
+- خادم لـ Apple Silicon بذاكرة مؤقتة على SSD
+- متوسط (تطبيق أو Homebrew)
+- كيف تعرف المحرك المستخدم وأين يستمع كل محرك
+- <strong>شغّل <code>ollama ps</code> لترى المحرك الذي يستخدمه Ollama.</strong> يعرض العمود RUNNER المشغّل خلف كل نموذج محمَّل: MLX أو llama.cpp. كما تسرد مكتبة Ollama وسوماً خاصة بـ MLX مثل <code>qwen3.5:9b-mlx</code>.
+- <strong>المحادثات الطويلة تُحفظ الآن مؤقتاً على القرص.</strong> وفق ملاحظات إصدار Ollama 0.40.22، يكتب مشغّل MLX المحادثات غير النشطة إلى القرص ويستعيدها لاحقاً، وتنتهي صلاحيتها بعد 24 ساعة. ويحتفظ oMLX أيضاً، بحسب ملف README، بذاكرة مفتاح-قيمة على SSD تبقى بعد إعادة تشغيل الخادم.
+- يُضبط عدد الطلبات المتوازية بـ OLLAMA_NUM_PARALLEL
+- وثائقه لا توصي باستخدامه في الإنتاج
+- قد تذكر أدلة قديمة 8080؛ غيّره بـ --port
+- يُشغَّل الخادم المحلي من التطبيق أو أداة lms
+- متوافق مع OpenAI وAnthropic؛ يتطلب macOS 15+
+- ثبّت mlx-lm بالأمر <code>pip install mlx-lm</code> ثم شغّل <code>mlx_lm.server --model mlx-community/model-name</code> للحصول على نقطة اتصال متوافقة مع OpenAI. اختر نموذجاً مكمَّماً مسبقاً من منظمة mlx-community (نسخ 4 بت شائعة) أو كمِّم نموذجك بنفسك بالأمر <code>mlx_lm.convert --hf-path model-id -q
+- تستهدف MLX أولاً Apple Silicon. ويوثّق ملف README أيضاً حزماً لـ Linux (<code>pip install mlx[cuda]</code> أو المعالج فقط) دون حزمة لـ Windows، وتذكر ملاحظات إصدار Ollama تغييرات في مشغّل MLX لمعالجات NVIDIA (الإصدار 0.40.4). وعلى Windows وLinux تبقى الخيارات المعتادة هي Ollama وllama.cpp مع CUDA أو
+- MLX إطار مصفوفات مفتوح المصدر من Apple. وفي Ollama هو المشغّل الذي ينفّذ بنى النماذج المدعومة على Apple Silicon بدلاً من llama.cpp. ويبيّن العمود RUNNER في <code>ollama ps</code> أيّهما يخدم النموذج المحمَّل.
+- هل يدعم llama.cpp مكتبة MLX؟
+- لا. يستخدم llama.cpp واجهات ggml الخلفية الخاصة به، ومنها Metal على Apple Silicon، ويقرأ ملفات GGUF. أما mlx-lm فيعمل على MLX ويحمّل نماذج بصيغة MLX. ويضم Ollama المحركين معاً.
+- oMLX مقابل Ollama: ما الفرق؟
+- oMLX خادم لـ Apple Silicon (macOS 15+) مبني على MLX، مع تجميع مستمر للطلبات وذاكرة مؤقتة على SSD وواجهات متوافقة مع OpenAI وAnthropic. أما Ollama فيعمل على macOS وWindows وLinux، وله مكتبة نماذج خاصة، ويستخدم MLX على Mac للنماذج المدعومة. ولم تختبر PromptQuorum سرعة أحدهما مقابل الآخر.
+- [Radeon 6800M للنماذج المحلية: دليل الإعداد الكامل](/ar/prompt-bites/radeon-6800m-local-llm) -- دليل معالجات Radeon
+- [Strix Halo + Ollama + Vulkan: دليل الأداء](/ar/prompt-bites/strix-halo-ollama-vulkan) -- دليل Strix Halo
+- [هل يدعم Ollama مكتبة MLX على Apple Silicon؟](/ar/prompt-bites/ollama-mlx-apple-silicon) -- MLX في Ollama
+- [مراجعة oMLX](/ar/power-local-llm/omlx-review) -- oMLX بالتفصيل
+- [مدونة Ollama: معاينة MLX](https://ollama.com/blog/mlx) -- اختبار الإصدار 0.19
+- [إصدارات Ollama](https://github.com/ollama/ollama/releases) -- من 0.40.0 إلى 0.40.22
+- [وثائق خادم mlx-lm](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- المنفذ وملاحظة الأمان
+- [إصدارات llama.cpp](https://github.com/ggml-org/llama.cpp/releases) -- أرقام الإصدارات
+- [وثائق llama-server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- المنفذ الافتراضي
+- [سجل تغييرات LM Studio](https://lmstudio.ai/changelog) -- إصدارات التطبيق
+- [مستودع oMLX](https://github.com/jundot/omlx) -- المتطلبات وتصميم الذاكرة المؤقتة
+- mlx-lm: Apple Silicon용, 자체 OpenAI 호환 서버를 갖춘 Python 패키지
+- <strong>Apple Silicon에서 MLX를 직접 쓰려면 mlx-lm을 선택하십시오.</strong> <a href="https://github.com/ml-explore/mlx-lm" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-lm\',source_page:window.location.pathname,language:\'ko\
+- <strong>최대 제어가 필요하면 llama.cpp를 직접 사용하십시오</strong>: 사용자 지정 양자화, 특정 샘플링 매개변수, C/C++ 애플리케이션에 내장하는 추론 등. 설정 비용은 Ollama보다 높지만 새 기능은 래퍼보다 먼저 <a href="https://github.com/ggml-org/llama.cpp" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{
+- SSD 캐시를 갖춘 Apple Silicon 서버
+- <strong><code>ollama ps</code>를 실행하면 Ollama가 어떤 엔진을 쓰는지 확인할 수 있습니다.</strong> RUNNER 열에 로드된 모델마다 MLX 또는 llama.cpp 러너가 표시됩니다. Ollama 라이브러리에는 <code>qwen3.5:9b-mlx</code> 같은 MLX 전용 태그도 있습니다.
+- <strong>긴 대화는 이제 디스크에 캐시됩니다.</strong> Ollama 0.40.22 릴리스 노트에 따르면 MLX 런타임은 사용하지 않는 대화를 디스크에 기록했다가 나중에 복원하며, 만료 시간은 24시간입니다. README에 따르면 oMLX도 SSD에 키-값 캐시를 두어 서버를 다시 시작해도 유지됩니다.
+- 병렬 요청 수는 OLLAMA_NUM_PARALLEL로 설정합니다
+- 공식 문서는 프로덕션 사용을 권장하지 않습니다
+- 이전 가이드는 8080일 수 있음. --port로 지정
+- 앱 또는 lms CLI에서 로컬 서버를 시작합니다
+- OpenAI·Anthropic 호환, macOS 15 이상 필요
+- <code>pip install mlx-lm</code>으로 mlx-lm을 설치한 뒤 <code>mlx_lm.server --model mlx-community/model-name</code>을 실행하면 OpenAI 호환 엔드포인트를 얻습니다. mlx-community 조직의 사전 양자화 모델(4비트 변형이 흔함)을 고르거나 <code>mlx_lm.convert --hf-path model-id -q</code>로 직접 양자화할 수 있습니다. <a href="/ko/prompt-bites/convert-ollama-model-to-
+- MLX는 우선 Apple Silicon을 대상으로 합니다. README에는 Linux 패키지(<code>pip install mlx[cuda]</code> 또는 CPU 전용)도 안내되어 있지만 Windows 패키지는 없으며, Ollama 릴리스 노트에는 NVIDIA GPU용 MLX 러너 변경 사항(0.40.4 버전)도 있습니다. Windows와 Linux에서는 여전히 Ollama와 CUDA 또는 ROCm을 사용하는 llama.cpp가 일반적인 선택입니다.
+- MLX는 Apple의 오픈 소스 배열 프레임워크입니다. Ollama에서는 Apple Silicon에서 지원 모델 아키텍처를 llama.cpp 대신 실행하는 런타임입니다. <code>ollama ps</code>의 RUNNER 열에서 로드된 모델을 어느 쪽이 처리하는지 확인할 수 있습니다.
+- 아닙니다. llama.cpp는 자체 ggml 백엔드(Apple Silicon에서는 Metal)를 사용하며 GGUF 파일을 읽습니다. mlx-lm은 MLX에서 동작하며 MLX 형식 모델을 불러옵니다. Ollama에는 두 엔진이 모두 들어 있습니다.
+- oMLX는 MLX 기반의 Apple Silicon 서버(macOS 15 이상)로, 연속 배치 처리, SSD 기반 캐시, OpenAI·Anthropic 호환 API를 제공합니다. Ollama는 macOS, Windows, Linux에서 동작하고 자체 모델 라이브러리가 있으며 Mac에서는 지원 모델에 MLX를 사용합니다. PromptQuorum은 두 도구의 속도를 비교 테스트하지 않았습니다.
+- [Strix Halo + Ollama + Vulkan: 성능 가이드](/ko/prompt-bites/strix-halo-ollama-vulkan) -- Strix Halo 가이드
+- [Radeon 6800M 로컬 LLM: 완전 설치 가이드](/ko/prompt-bites/radeon-6800m-local-llm) -- Radeon GPU 가이드
+- [Ollama는 Apple Silicon에서 MLX를 지원합니까?](/ko/prompt-bites/ollama-mlx-apple-silicon) -- Ollama의 MLX
+- [oMLX 리뷰](/ko/power-local-llm/omlx-review) -- oMLX 자세히 보기
+- [Ollama 블로그: MLX 프리뷰](https://ollama.com/blog/mlx) -- 0.19 버전 벤치마크
+- [Ollama 릴리스](https://github.com/ollama/ollama/releases) -- 0.40.0~0.40.22 버전
+- [mlx-lm 서버 문서](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md) -- 포트와 보안 안내
+- [llama.cpp 릴리스](https://github.com/ggml-org/llama.cpp/releases) -- 버전 번호
+- [llama-server 문서](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- 기본 포트
+- [LM Studio 변경 로그](https://lmstudio.ai/changelog) -- 앱 릴리스
+- [oMLX 저장소](https://github.com/jundot/omlx) -- 요구 사항과 캐시 설계

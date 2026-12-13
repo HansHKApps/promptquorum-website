@@ -1,0 +1,363 @@
+
+## 2026-12-13 (vs origin/main)
+- **Isolated network:** No physical connection and no automated logical connection to the corporate network or internet. A VLAN on shared switches is segmentation, not an air gap.
+- **Removable media:** USB ports disabled by default and opened only for approved, logged transfers; CD/DVD drives removed.
+- # 1) Connected staging machine\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) Air-gapped server (Linux service default path: /usr/share/ollama/.ollama/models)\ncp -
+- Which Settings Stop Ollama, vLLM and llama.cpp From Calling Out?
+- **Switch off cloud features, update checks and telemetry in every component, then prove it with blocked-egress logs.** An air gap stops the connection, but the settings avoid hanging requests and errors.
+- **Ollama:** Set `OLLAMA_NO_CLOUD=1` (or `"disable_ollama_cloud": true` in `~/.ollama/server.json`) to turn off cloud models and web search. The macOS and Windows apps download updates automatically, so install new versions manually inside the gap.
+- **vLLM:** Set `HF_HUB_OFFLINE=1` and serve a local model directory. Anonymous usage statistics are on by default in vLLM; disable them with `DO_NOT_TRACK=1` or `VLLM_NO_USAGE_STATS=1`.
+- **llama.cpp:** Point `-m` at a local GGUF file. The server also has an `--offline` option that forces use of the cache and prevents network access.
+- **Hugging Face libraries:** `HF_HUB_DISABLE_TELEMETRY=1` disables telemetry; `HF_HUB_OFFLINE=1` stops HTTP calls to the Hub.
+- **Egress test:** Before classified data arrives, run the full stack behind a default-deny rule for a working day and read the DNS and firewall logs. Every blocked attempt is a setting to fix or a question for the vendor.
+- How Do You Move Software and Models Across the Air Gap?
+- **Build every bundle on a connected staging machine, hash it, and verify the hash again on the isolated side.** Scan and approve each bundle before it crosses.
+- **Container images:** Export with `docker save` to a tar file and import with `docker load`.
+- **Python packages:** Collect them with `pip download`, then install with `pip install --no-index --find-links`.
+- **RAG data:** The embedding model, vector database image and source documents have to cross too, not only the language model.
+- **Rollback and emergencies:** Keep the previous version ready and write down a fast-track approval path for critical security patches.
+- **Hardware and licences:** Disable Wi-Fi and Bluetooth radios, and ask each vendor whether licence checks work without internet. Where data may only flow inward, a hardware data diode enforces the direction.
+- **Air-gapping removes direct network attacks from outside, but other risks remain:**
+- **Physical theft:** Models and data can be highly sensitive. Require locked room, surveillance, intrusion detection.
+- Mostly, but insider threats remain. Air-gapping removes the direct network path for remote attacks, but physical access or insider access can compromise it.
+- Does GDPR still apply to an air-gapped deployment?
+- Yes. GDPR applies to personal data wherever it is processed. An air gap can support security measures under Art. 32 and keeps inference data away from external providers, but compliance also depends on the lawful basis, records, organisational measures and, where required, a data protection impact a
+- Is air-gapping suitable for small and mid-sized companies?
+- It can be, when the data is highly sensitive, for example financial records, customer data or trade secrets. Whether it pays off depends on scope and on having staff for manual updates and audits. Many firms only need blocked outbound traffic on an on-prem server.
+- How do air-gapped AI deployments work for sensitive government data?
+- The model, the inference server and the documents all sit on a network with no connection to the outside. New models and patches are prepared on a separate connected machine, scanned, hashed and carried in through an approved, logged transfer. Prompts and answers stay inside, and access control and 
+- Is AirLLM the same as an air-gapped LLM?
+- No. [AirLLM](https://github.com/lyogavin/airllm) is an open-source library that, according to the project, runs large models on small GPUs by loading them layer by layer. It is about memory use, not network isolation. Air-gapped describes where a model runs: on systems with no connection to outside 
+- Can RAG and AI agents work in an air-gapped environment?
+- Yes, if every part runs inside: the language model, the embedding model, the vector database and the documents. Agent tools that need web search or external APIs must be disabled or replaced with internal ones. Prompt injection hidden in imported documents still works without internet, so limit what
+- What hardware and support does an air-gapped AI deployment need?
+- A GPU server sized to the model, encrypted storage with room for current and previous model versions, a separate connected staging machine and encrypted transfer media. Support has to work without remote access, so plan in-house skills or on-site vendor support. See the [local LLM hardware guide](/l
+- [NIST glossary: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [vLLM usage statistics](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Hugging Face environment variables](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [llama.cpp server documentation](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [AirLLM repository](https://github.com/lyogavin/airllm)
+- Paquetes de transferencia
+- **Red aislada:** sin conexión física ni conexión lógica automatizada con la red corporativa o internet. Una VLAN en switches compartidos es segmentación, no un air gap.
+- **Medios extraíbles:** puertos USB deshabilitados por defecto y abiertos solo para transferencias aprobadas y registradas; unidades CD/DVD eliminadas.
+- # 1) Máquina de preparación con conexión\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) Servidor air-gapped (ruta por defecto del servicio en Linux: /usr/share/olla
+- ¿Qué ajustes impiden que Ollama, vLLM y llama.cpp llamen al exterior?
+- **Desactiva en cada componente las funciones en la nube, las comprobaciones de actualización y la telemetría, y compruébalo después con los registros de tráfico bloqueado.** El air gap corta la conexión; los ajustes evitan peticiones colgadas y errores.
+- **Ollama:** define `OLLAMA_NO_CLOUD=1` (o `"disable_ollama_cloud": true` en `~/.ollama/server.json`) para desactivar los modelos en la nube y la búsqueda web. Las apps de macOS y Windows descargan actualizaciones automáticamente, así que instala las versiones nuevas a mano dentro del entorno aislado
+- **vLLM:** define `HF_HUB_OFFLINE=1` y sirve el modelo desde un directorio local. vLLM recopila estadísticas de uso anónimas por defecto; `VLLM_NO_USAGE_STATS=1` o `DO_NOT_TRACK=1` las desactiva.
+- **llama.cpp:** apunta `-m` a un archivo GGUF local. El servidor también tiene la opción `--offline`, que fuerza el uso de la caché e impide el acceso a la red.
+- **Bibliotecas de Hugging Face:** `HF_HUB_DISABLE_TELEMETRY=1` desactiva la telemetría; `HF_HUB_OFFLINE=1` detiene las llamadas HTTP al Hub.
+- **Prueba de salida:** antes de cargar datos clasificados, ejecuta toda la pila durante una jornada tras una regla de denegación por defecto y revisa los registros de DNS y firewall. Cada intento bloqueado es un ajuste por corregir o una pregunta para el proveedor.
+- ¿Cómo trasladas software y modelos a través del air gap?
+- **Prepara cada paquete en una máquina conectada, calcula su hash y vuelve a verificarlo en el lado aislado.** Cada paquete se analiza y aprueba antes de cruzar.
+- **Imágenes de contenedor:** expórtalas con `docker save` a un archivo tar e impórtalas con `docker load`.
+- **Paquetes de Python:** reúnelos con `pip download` e instálalos con `pip install --no-index --find-links`.
+- **Datos de RAG:** el modelo de embeddings, la imagen de la base de datos vectorial y los documentos también tienen que cruzar, no solo el modelo de lenguaje.
+- **Reversión y emergencias:** conserva la versión anterior y documenta una vía de aprobación urgente para parches de seguridad críticos.
+- **Hardware y licencias:** desactiva las radios Wi-Fi y Bluetooth y pregunta a cada proveedor si la comprobación de licencia funciona sin internet. Si los datos solo pueden entrar, un diodo de datos por hardware impone la dirección.
+- **El air gap elimina los ataques directos por red desde fuera, pero quedan otros riesgos:**
+- **Robo físico:** los modelos y los datos pueden ser muy sensibles. Se requieren sala cerrada, vigilancia y detección de intrusos.
+- En su mayoría, pero las amenazas internas persisten. El air gap elimina la vía de red directa para ataques remotos, pero el acceso físico o el acceso interno pueden comprometerlo.
+- ¿Sigue aplicándose el RGPD a un despliegue air-gapped?
+- Sí. El RGPD se aplica a los datos personales dondequiera que se traten. El air gap puede apoyar las medidas de seguridad del art. 32 y mantiene los datos de inferencia fuera de proveedores externos, pero el cumplimiento depende también de la base legal, los registros, las medidas organizativas y, cu
+- ¿Es adecuado el air gap para pequeñas y medianas empresas?
+- Puede serlo cuando los datos son muy sensibles, por ejemplo registros financieros, datos de clientes o secretos comerciales. Que compense depende del alcance y de contar con personal para las actualizaciones y auditorías manuales. A muchas empresas les basta un servidor propio con el tráfico salient
+- ¿Cómo funcionan los despliegues de IA air-gapped con datos gubernamentales sensibles?
+- El modelo, el servidor de inferencia y los documentos están en una red sin conexión con el exterior. Los modelos y parches nuevos se preparan en una máquina conectada aparte, se analizan, se les calcula el hash y se introducen mediante una transferencia aprobada y registrada. Los prompts y las respu
+- ¿AirLLM es lo mismo que un LLM air-gapped?
+- No. [AirLLM](https://github.com/lyogavin/airllm) es una biblioteca de código abierto que, según el proyecto, ejecuta modelos grandes en GPU pequeñas cargándolos capa por capa. Trata del uso de memoria, no del aislamiento de red. Air-gapped describe dónde se ejecuta un modelo: en sistemas sin conexió
+- ¿Pueden funcionar RAG y agentes de IA en un entorno air-gapped?
+- Sí, si todo se ejecuta dentro: el modelo de lenguaje, el modelo de embeddings, la base de datos vectorial y los documentos. Las herramientas de agente que necesitan búsqueda web o API externas deben desactivarse o sustituirse por internas. La inyección de prompts oculta en documentos importados func
+- ¿Qué hardware y soporte necesita un despliegue de IA air-gapped?
+- Un servidor con GPU dimensionado para el modelo, almacenamiento cifrado con espacio para la versión actual y las anteriores, una máquina de preparación conectada aparte y medios de transferencia cifrados. El soporte tiene que funcionar sin acceso remoto, así que prevé conocimientos propios o soporte
+- [Glosario NIST: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [Preguntas frecuentes de Ollama](https://docs.ollama.com/faq)
+- [Estadísticas de uso de vLLM](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Variables de entorno de Hugging Face](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [Documentación del servidor llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [Repositorio de AirLLM](https://github.com/lyogavin/airllm)
+- **شبكة معزولة:** بلا اتصال مادي ولا اتصال منطقي آلي بشبكة المؤسسة أو الإنترنت. شبكة VLAN على محولات مشتركة هي تقسيم للشبكة وليست عزلًا هوائيًا.
+- **الوسائط القابلة للإزالة:** منافذ USB معطّلة افتراضيًا ولا تُفتح إلا لعمليات نقل معتمدة ومسجّلة، مع إزالة محركات CD/DVD.
+- # 1) جهاز التحضير المتصل بالإنترنت\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) الخادم المعزول (المسار الافتراضي لخدمة Linux: /usr/share/ollama/.ollama/models)\nc
+- ما الإعدادات التي تمنع Ollama وvLLM وllama.cpp من الاتصال بالخارج؟
+- **عطّل في كل مكوّن ميزات السحابة وفحص التحديثات وجمع بيانات الاستخدام، ثم أثبت ذلك بسجلات الاتصالات المحجوبة.** العزل الهوائي يقطع الاتصال، أما الإعدادات فتمنع الطلبات المعلّقة والأخطاء.
+- **Ollama:** اضبط `OLLAMA_NO_CLOUD=1` (أو `"disable_ollama_cloud": true` في `~/.ollama/server.json`) لإيقاف النماذج السحابية والبحث على الويب. تنزّل تطبيقات macOS وWindows التحديثات تلقائيًا، لذا ثبّت الإصدارات الجديدة يدويًا داخل البيئة المعزولة.
+- **vLLM:** اضبط `HF_HUB_OFFLINE=1` وقدّم النموذج من مجلد محلي. يجمع vLLM إحصاءات استخدام مجهولة افتراضيًا، ويمكن إيقافها عبر `VLLM_NO_USAGE_STATS=1` أو `DO_NOT_TRACK=1`.
+- **llama.cpp:** وجّه `-m` إلى ملف GGUF محلي. يوفّر الخادم أيضًا الخيار `--offline` الذي يفرض استخدام الذاكرة المؤقتة ويمنع الوصول إلى الشبكة.
+- **مكتبات Hugging Face:** يعطّل `HF_HUB_DISABLE_TELEMETRY=1` جمع بيانات الاستخدام، ويوقف `HF_HUB_OFFLINE=1` طلبات HTTP إلى Hub.
+- **اختبار الاتصالات الصادرة:** قبل إدخال البيانات المصنّفة، شغّل المنظومة كاملة يوم عمل خلف قاعدة رفض افتراضي وافحص سجلات DNS والجدار الناري. كل محاولة محجوبة إعداد يجب إصلاحه أو سؤال يُوجَّه إلى المورّد.
+- كيف تنقل البرمجيات والنماذج عبر العزل الهوائي؟
+- **أعدّ كل حزمة على جهاز متصل، واحسب قيمة التجزئة، ثم تحقق منها مجددًا في الجانب المعزول.** تُفحص كل حزمة وتُعتمد قبل عبورها.
+- **صور الحاويات:** صدّرها بالأمر `docker save` إلى ملف tar واستوردها بالأمر `docker load`.
+- **حزم Python:** اجمعها بالأمر `pip download` ثم ثبّتها بالأمر `pip install --no-index --find-links`.
+- **بيانات RAG:** يجب نقل نموذج التضمين وصورة قاعدة البيانات المتجهية والوثائق أيضًا، لا النموذج اللغوي وحده.
+- **التراجع والطوارئ:** احتفظ بالإصدار السابق جاهزًا ووثّق مسار اعتماد عاجل للتصحيحات الأمنية الحرجة.
+- **العتاد والتراخيص:** عطّل وحدتي Wi-Fi وBluetooth، واسأل كل مورّد هل يعمل التحقق من الترخيص دون إنترنت. وإذا كان المسموح دخول البيانات فقط، فإن صمام البيانات العتادي (data diode) يفرض هذا الاتجاه.
+- **يزيل العزل الهوائي الهجمات المباشرة عبر الشبكة من الخارج، لكن تبقى مخاطر أخرى:**
+- **السرقة المادية:** قد تكون النماذج والبيانات شديدة الحساسية. مطلوب غرفة مقفلة ومراقبة وكشف اختراق.
+- في معظمه، لكن التهديدات الداخلية تستمر. يزيل العزل المسار الشبكي المباشر للهجمات عن بُعد، لكن الوصول المادي أو الداخلي قد يخترقه.
+- هل تظل قوانين حماية البيانات سارية على النشر المعزول؟
+- نعم. تسري قوانين مثل GDPR أو نظام حماية البيانات الشخصية PDPL على البيانات الشخصية أينما عولجت. قد يدعم العزل الهوائي تدابير الأمن ويُبعد بيانات الاستدلال عن المزودين الخارجيين، لكن الامتثال يعتمد أيضًا على الأساس القانوني والسجلات والتدابير التنظيمية وتقييم الأثر عند لزومه. هذا ليس استشارة قانونية.
+- هل يناسب العزل الهوائي الشركات الصغيرة والمتوسطة؟
+- قد يناسبها عندما تكون البيانات شديدة الحساسية، مثل السجلات المالية أو بيانات العملاء أو الأسرار التجارية. وتتوقف الجدوى على حجم المشروع وتوفر موظفين للتحديثات والتدقيق اليدويين. ويكفي كثيرًا من الشركات خادم داخلي مع حجب الاتصالات الصادرة.
+- كيف تعمل أنظمة الذكاء الاصطناعي المعزولة مع البيانات الحكومية الحساسة؟
+- يوجد النموذج وخادم الاستدلال والوثائق في شبكة بلا أي اتصال بالخارج. تُحضَّر النماذج والتصحيحات الجديدة على جهاز متصل منفصل، ثم تُفحص وتُحسب تجزئتها وتُدخل عبر نقل معتمد ومسجّل. تبقى الأوامر والإجابات في الداخل، وتعالج ضوابط الوصول وسجلات التدقيق خطر العاملين من الداخل. كما تحتاج الأنظمة المصنّفة إلى
+- هل AirLLM هو نفسه النموذج اللغوي المعزول؟
+- لا. [AirLLM](https://github.com/lyogavin/airllm) مكتبة مفتوحة المصدر تشغّل، بحسب المشروع، نماذج كبيرة على وحدات GPU صغيرة بتحميلها طبقة تلو أخرى. الأمر يخص استهلاك الذاكرة لا عزل الشبكة. أما العزل الهوائي فيصف مكان تشغيل النموذج: على أنظمة لا تتصل بشبكات خارجية.
+- هل يعمل RAG ووكلاء الذكاء الاصطناعي في بيئة معزولة؟
+- نعم، إذا عملت كل الأجزاء في الداخل: النموذج اللغوي ونموذج التضمين وقاعدة البيانات المتجهية والوثائق. يجب تعطيل أدوات الوكلاء التي تحتاج إلى البحث على الويب أو واجهات خارجية، أو استبدالها بأدوات داخلية. حقن الأوامر المخفي في وثائق مستوردة يعمل حتى دون إنترنت، لذا قيّد صلاحيات الوكلاء. راجع [RAG للمؤس
+- ما العتاد والدعم اللازمان لنشر ذكاء اصطناعي معزول؟
+- خادم GPU بحجم يناسب النموذج، وتخزين مشفّر يتسع للإصدار الحالي والإصدارات السابقة، وجهاز تحضير متصل منفصل، ووسائط نقل مشفّرة. يجب أن يعمل الدعم دون وصول عن بُعد، لذا خطّط لخبرة داخلية أو دعم ميداني من المورّد. راجع [دليل عتاد النماذج اللغوية المحلية](/ar/local-llms/local-llm-hardware-guide).
+- [مسرد NIST: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)
+- [إحصاءات استخدام vLLM](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [متغيرات البيئة في Hugging Face](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [توثيق خادم llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [مستودع AirLLM](https://github.com/lyogavin/airllm)
+- **Rede isolada:** sem conexão física nem conexão lógica automatizada com a rede corporativa ou a internet. Uma VLAN em switches compartilhados é segmentação, não um air gap.
+- **Mídias removíveis:** portas USB desativadas por padrão e abertas apenas para transferências aprovadas e registradas; drives de CD/DVD removidos.
+- **Monitoramento local:** os logs permanecem no sistema e não são enviados a serviços externos de monitoramento.
+- # 1) Máquina de preparação conectada\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) Servidor air-gapped (caminho padrão do serviço no Linux: /usr/share/ollama/.olla
+- Baixe o modelo em uma máquina conectada à internet (ambiente separado, não classificado).
+- Verifique a integridade do modelo (checksum, assinatura digital).
+- Transfira para o sistema air-gapped por USB criptografado ou servidor de arquivos interno.
+- Validação: execute testes para confirmar que o modelo não foi alterado na transferência.
+- Implantação: carregue o modelo no mecanismo de inferência.
+- Documentação: registre modelos implantados, versões e datas.
+- Quais configurações impedem chamadas externas no Ollama, vLLM e llama.cpp?
+- **Desative em cada componente os recursos de nuvem, as verificações de atualização e a telemetria, e depois comprove com os logs de tráfego bloqueado.** O air gap corta a conexão; as configurações evitam requisições travadas e erros.
+- **Ollama:** defina `OLLAMA_NO_CLOUD=1` (ou `"disable_ollama_cloud": true` em `~/.ollama/server.json`) para desativar modelos em nuvem e busca na web. Os apps de macOS e Windows baixam atualizações automaticamente, então instale versões novas manualmente dentro do ambiente isolado.
+- **vLLM:** defina `HF_HUB_OFFLINE=1` e sirva o modelo a partir de um diretório local. O vLLM coleta estatísticas anônimas de uso por padrão; `VLLM_NO_USAGE_STATS=1` ou `DO_NOT_TRACK=1` desativa.
+- **llama.cpp:** aponte `-m` para um arquivo GGUF local. O servidor também tem a opção `--offline`, que força o uso do cache e impede acesso à rede.
+- **Bibliotecas Hugging Face:** `HF_HUB_DISABLE_TELEMETRY=1` desativa a telemetria; `HF_HUB_OFFLINE=1` interrompe as chamadas HTTP ao Hub.
+- **Teste de saída:** antes de chegarem dados classificados, rode toda a pilha por um dia útil atrás de uma regra de negação por padrão e leia os logs de DNS e firewall. Cada tentativa bloqueada é uma configuração a corrigir ou uma pergunta ao fornecedor.
+- Como levar software e modelos para o outro lado do air gap?
+- **Monte cada pacote em uma máquina conectada, gere o hash e verifique-o novamente no lado isolado.** Cada pacote é escaneado e aprovado antes de atravessar.
+- **Imagens de contêiner:** exporte com `docker save` para um arquivo tar e importe com `docker load`.
+- **Pacotes Python:** reúna com `pip download` e instale com `pip install --no-index --find-links`.
+- **Dados de RAG:** o modelo de embeddings, a imagem do banco vetorial e os documentos também precisam atravessar, não só o modelo de linguagem.
+- **Rollback e emergências:** mantenha a versão anterior pronta e documente um fluxo de aprovação urgente para patches críticos de segurança.
+- **Hardware e licenças:** desative os rádios Wi-Fi e Bluetooth e pergunte a cada fornecedor se a verificação de licença funciona sem internet. Se os dados só podem entrar, um diodo de dados em hardware impõe a direção.
+- **Os modelos LLM em si são arquivos grandes de parâmetros — verifique sempre a integridade com hashes SHA-256 antes e depois da transferência.** Modelos adulterados podem produzir saídas maliciosas.
+- Na maior parte, mas ameaças internas permanecem. O air gap elimina o caminho de rede direto para ataques remotos, mas o acesso físico ou de pessoal interno pode comprometê-lo.
+- A LGPD e o GDPR continuam valendo em uma implantação air-gapped?
+- Sim. As duas leis valem para dados pessoais onde quer que sejam tratados. O air gap pode apoiar as medidas de segurança e mantém os dados de inferência longe de provedores externos, mas a conformidade também depende da base legal, dos registros, das medidas organizacionais e, quando exigido, de um r
+- O air gap é adequado para pequenas e médias empresas?
+- Pode ser, quando os dados são muito sensíveis, como registros financeiros, dados de clientes ou segredos comerciais. Se compensa depende do escopo e de ter equipe para atualizações e auditorias manuais. Para muitas empresas, basta um servidor próprio com o tráfego de saída bloqueado.
+- Como funcionam implantações de IA air-gapped com dados governamentais sensíveis?
+- O modelo, o servidor de inferência e os documentos ficam em uma rede sem conexão com o exterior. Novos modelos e patches são preparados em uma máquina conectada separada, escaneados, recebem hash e entram por uma transferência aprovada e registrada. Prompts e respostas ficam dentro, e controle de ac
+- AirLLM é a mesma coisa que um LLM air-gapped?
+- Não. O [AirLLM](https://github.com/lyogavin/airllm) é uma biblioteca de código aberto que, segundo o projeto, roda modelos grandes em GPUs pequenas carregando-os camada por camada. Trata de uso de memória, não de isolamento de rede. Air-gapped descreve onde o modelo roda: em sistemas sem conexão com
+- RAG e agentes de IA funcionam em um ambiente air-gapped?
+- Sim, se tudo rodar dentro: o modelo de linguagem, o modelo de embeddings, o banco vetorial e os documentos. Ferramentas de agente que precisam de busca na web ou APIs externas devem ser desativadas ou trocadas por internas. Prompt injection escondida em documentos importados funciona sem internet, e
+- Que hardware e suporte uma implantação de IA air-gapped exige?
+- Um servidor com GPU dimensionado para o modelo, armazenamento criptografado com espaço para a versão atual e as anteriores, uma máquina de preparação conectada separada e mídias de transferência criptografadas. O suporte precisa funcionar sem acesso remoto, então planeje conhecimento interno ou supo
+- [Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms)
+- [Conformidade para LLMs locais em empresas](/pt/local-llms/enterprise-compliance-local-llms)
+- [Como escalar LLMs locais na empresa](/pt/local-llms/scaling-local-llms-enterprise)
+- [Checklist de segurança e privacidade para LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist)
+- [Glossário NIST: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [FAQ do Ollama](https://docs.ollama.com/faq)
+- [Estatísticas de uso do vLLM](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Variáveis de ambiente do Hugging Face](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [Documentação do servidor llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [Repositório do AirLLM](https://github.com/lyogavin/airllm)
+- [BSI IT-Grundschutz](https://www.bsi.bund.de/grundschutz)
+- **BSI IT-Grundschutz:** Deutsche Unternehmen können sich an den BSI-IT-Grundschutz-Bausteinen für die IT-Sicherheit von Air-Gapped-Systemen orientieren. Dies ist keine Rechtsberatung.
+- **Isoliertes Netzwerk:** Keine physische und keine automatisierte logische Verbindung zum Unternehmensnetz oder Internet. Ein VLAN auf gemeinsam genutzten Switches ist Segmentierung, kein Air Gap.
+- **Wechselmedien:** USB-Anschlüsse sind standardmäßig deaktiviert und werden nur für genehmigte, protokollierte Übertragungen freigegeben; CD/DVD-Laufwerke sind entfernt.
+- # 1) Verbundener Staging-Rechner\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) Air-Gapped-Server (Standardpfad des Linux-Dienstes: /usr/share/ollama/.ollama/models
+- Welche Einstellungen verhindern Netzwerkaufrufe von Ollama, vLLM und llama.cpp?
+- **Schalten Sie in jeder Komponente Cloud-Funktionen, Update-Prüfungen und Telemetrie ab und belegen Sie das anschließend mit den Protokollen blockierter Verbindungen.** Der Air Gap trennt die Verbindung, die Einstellungen vermeiden hängende Anfragen und Fehler.
+- **Ollama:** Setzen Sie `OLLAMA_NO_CLOUD=1` (oder `"disable_ollama_cloud": true` in `~/.ollama/server.json`), um Cloud-Modelle und Websuche abzuschalten. Die Apps für macOS und Windows laden Updates automatisch herunter; installieren Sie neue Versionen im isolierten Netz daher manuell.
+- **vLLM:** Setzen Sie `HF_HUB_OFFLINE=1` und laden Sie das Modell aus einem lokalen Verzeichnis. vLLM erfasst standardmäßig anonyme Nutzungsstatistiken; `VLLM_NO_USAGE_STATS=1` oder `DO_NOT_TRACK=1` schaltet das ab.
+- **llama.cpp:** Verweisen Sie mit `-m` auf eine lokale GGUF-Datei. Der Server bietet außerdem die Option `--offline`, die den Cache erzwingt und Netzwerkzugriffe unterbindet.
+- **Hugging-Face-Bibliotheken:** `HF_HUB_DISABLE_TELEMETRY=1` deaktiviert die Telemetrie; `HF_HUB_OFFLINE=1` unterbindet HTTP-Aufrufe an den Hub.
+- **Egress-Test:** Betreiben Sie den gesamten Stack, bevor vertrauliche Daten eintreffen, einen Arbeitstag lang hinter einer Default-Deny-Regel und werten Sie DNS- und Firewall-Protokolle aus. Jeder blockierte Versuch ist eine zu korrigierende Einstellung oder eine Frage an den Anbieter.
+- Wie bringen Sie Software und Modelle über den Air Gap?
+- **Erstellen Sie jedes Paket auf einem verbundenen Staging-Rechner, bilden Sie eine Prüfsumme und kontrollieren Sie diese auf der isolierten Seite erneut.** Jedes Paket wird vor der Übertragung gescannt und freigegeben.
+- **Container-Images:** Mit `docker save` als Tar-Datei exportieren und mit `docker load` importieren.
+- **Python-Pakete:** Mit `pip download` sammeln und mit `pip install --no-index --find-links` installieren.
+- **RAG-Daten:** Auch Embedding-Modell, Image der Vektordatenbank und Quelldokumente müssen übertragen werden, nicht nur das Sprachmodell.
+- **Rollback und Notfälle:** Halten Sie die Vorversion bereit und legen Sie einen beschleunigten Freigabeweg für kritische Sicherheitspatches schriftlich fest.
+- **Hardware und Lizenzen:** Deaktivieren Sie WLAN- und Bluetooth-Funkmodule und fragen Sie jeden Anbieter, ob die Lizenzprüfung ohne Internet funktioniert. Dürfen Daten nur hinein fließen, erzwingt eine Hardware-Datendiode diese Richtung.
+- **Ein Air Gap beseitigt direkte Netzwerkangriffe von außen, andere Risiken bleiben:**
+- **Physischer Diebstahl:** Modelle und Daten können hochsensibel sein. Gesperrter Raum, Überwachung und Einbruchserkennung sind erforderlich.
+- **Unvollständige Isolierung:** Ein offener Port, eine aktivierte Wireless-Karte oder erlaubte USB-Geräte heben das Air-Gapping auf. Rigoros prüfen.
+- Nein. Cloud-Backups erfordern Internetverbindung (das hebt das Air-Gapping auf). Verwenden Sie physische Backups (verschlüsselte Festplatten) in separater sicherer Einrichtung.
+- Größtenteils, aber Insider-Bedrohungen bleiben. Ein Air Gap beseitigt den direkten Netzwerkweg für Remote-Angriffe, aber physischer oder Insider-Zugang kann es kompromittieren.
+- Was tun, wenn wir die DSGVO einhalten müssen, aber keinen vollständigen Air Gap brauchen?
+- Für Workloads ohne Air-Gap-Pflicht bieten [in der EU gehostete Cloud-GPU-Angebote →](/de/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) EU-Datenresidenz ohne den Aufwand der Isolation. Die DSGVO-Konformität insgesamt hängt weiterhin von Rechtsgrundlage, Verträgen und Schutzmaßnahme
+- Wie funktionieren Air-Gapped-KI-Systeme bei sensiblen Behördendaten?
+- Modell, Inferenzserver und Dokumente liegen in einem Netz ohne Verbindung nach außen. Neue Modelle und Patches werden auf einem separaten verbundenen Rechner vorbereitet, gescannt, mit Prüfsummen versehen und über eine genehmigte, protokollierte Übertragung eingebracht. Eingaben und Antworten bleibe
+- Ist AirLLM dasselbe wie ein Air-Gapped-LLM?
+- Nein. [AirLLM](https://github.com/lyogavin/airllm) ist eine Open-Source-Bibliothek, die laut Projekt große Modelle auf kleinen GPUs ausführt, indem sie diese Schicht für Schicht lädt. Dabei geht es um Speicherbedarf, nicht um Netzwerktrennung. Air-Gapped beschreibt, wo ein Modell läuft: auf Systemen
+- Funktionieren RAG und KI-Agenten in einer Air-Gapped-Umgebung?
+- Ja, wenn alle Teile intern laufen: Sprachmodell, Embedding-Modell, Vektordatenbank und Dokumente. Agentenwerkzeuge, die Websuche oder externe APIs benötigen, müssen deaktiviert oder durch interne ersetzt werden. In importierten Dokumenten versteckte Prompt Injection wirkt auch ohne Internet, begrenz
+- Welche Hardware und welchen Support braucht ein Air-Gapped-KI-Betrieb?
+- Einen auf das Modell ausgelegten GPU-Server, verschlüsselten Speicher mit Platz für aktuelle und frühere Modellversionen, einen separaten verbundenen Staging-Rechner und verschlüsselte Transfermedien. Der Support muss ohne Fernzugriff funktionieren, planen Sie also eigenes Know-how oder Vor-Ort-Supp
+- [NIST-Glossar: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [vLLM-Nutzungsstatistiken](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Hugging-Face-Umgebungsvariablen](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [Dokumentation zum llama.cpp-Server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [AirLLM-Repository](https://github.com/lyogavin/airllm)
+- **Réseau isolé :** aucune connexion physique ni connexion logique automatisée avec le réseau d\'entreprise ou Internet. Un VLAN sur des commutateurs partagés relève de la segmentation, pas de l\'air gap.
+- **Supports amovibles :** ports USB désactivés par défaut et ouverts uniquement pour des transferts approuvés et journalisés ; lecteurs CD/DVD retirés.
+- # 1) Machine de préparation connectée\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) Serveur air-gapped (chemin par défaut du service Linux : /usr/share/ollama/.oll
+- Quels réglages empêchent Ollama, vLLM et llama.cpp d\'appeler l\'extérieur ?
+- **Désactivez dans chaque composant les fonctions cloud, les vérifications de mise à jour et la télémétrie, puis prouvez-le avec les journaux des flux bloqués.** L\'air gap coupe la connexion ; ces réglages évitent les requêtes bloquées et les erreurs.
+- **Ollama :** définissez `OLLAMA_NO_CLOUD=1` (ou `"disable_ollama_cloud": true` dans `~/.ollama/server.json`) pour désactiver les modèles cloud et la recherche web. Les applications macOS et Windows téléchargent les mises à jour automatiquement : installez donc les nouvelles versions à la main dans l
+- **vLLM :** définissez `HF_HUB_OFFLINE=1` et servez le modèle depuis un répertoire local. vLLM collecte par défaut des statistiques d\'usage anonymes ; `VLLM_NO_USAGE_STATS=1` ou `DO_NOT_TRACK=1` les désactive.
+- **llama.cpp :** pointez `-m` vers un fichier GGUF local. Le serveur propose aussi l\'option `--offline`, qui impose le cache et empêche tout accès réseau.
+- **Bibliothèques Hugging Face :** `HF_HUB_DISABLE_TELEMETRY=1` désactive la télémétrie ; `HF_HUB_OFFLINE=1` stoppe les appels HTTP vers le Hub.
+- **Test de sortie :** avant l\'arrivée de données classifiées, faites tourner toute la pile pendant une journée derrière une règle de refus par défaut et lisez les journaux DNS et pare-feu. Chaque tentative bloquée est un réglage à corriger ou une question à poser à l\'éditeur.
+- Comment faire passer logiciels et modèles à travers l\'air gap ?
+- **Préparez chaque paquet sur une machine connectée, calculez son empreinte et vérifiez-la de nouveau côté isolé.** Chaque paquet est analysé et approuvé avant de passer.
+- **Images de conteneurs :** exportez-les avec `docker save` en fichier tar et importez-les avec `docker load`.
+- **Paquets Python :** rassemblez-les avec `pip download`, puis installez-les avec `pip install --no-index --find-links`.
+- **Données RAG :** le modèle d\'embeddings, l\'image de la base vectorielle et les documents doivent aussi passer, pas seulement le modèle de langage.
+- **Retour arrière et urgences :** gardez la version précédente et documentez une procédure d\'approbation accélérée pour les correctifs de sécurité critiques.
+- **Matériel et licences :** désactivez les radios Wi-Fi et Bluetooth et demandez à chaque éditeur si la vérification de licence fonctionne sans Internet. Si les données ne doivent circuler que vers l\'intérieur, une diode de données matérielle impose ce sens.
+- **L\'air gap supprime les attaques réseau directes venues de l\'extérieur, mais d\'autres risques subsistent :**
+- **Vol physique :** les modèles et les données peuvent être très sensibles. Exigez une salle verrouillée, la surveillance et la détection d\'intrusion.
+- Généralement, mais les menaces d\'initiés persistent. L\'air gap supprime le chemin réseau direct des attaques à distance, mais accès physique ou accès d\'initié peuvent le compromettre.
+- Que faire si nous devons respecter le RGPD sans avoir besoin d\'un air gap complet ?
+- Pour les charges qui n\'exigent pas d\'air gap, des [offres de GPU cloud hébergées dans l\'UE →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) assurent la résidence des données dans l\'UE sans la complexité de l\'isolement. La conformité globale au RGPD dépend toujours de la b
+- Le RGPD s\'applique-t-il encore à un déploiement air-gapped ?
+- Oui. Le RGPD s\'applique aux données personnelles où qu\'elles soient traitées. L\'air gap peut soutenir les mesures de sécurité de l\'art. 32 et tient les données d\'inférence à l\'écart de prestataires externes, mais la conformité dépend aussi de la base légale, du registre, des mesures organisati
+- L\'air gap convient-il aux PME et ETI ?
+- Oui dans certains cas, quand les données sont très sensibles : comptabilité, données clients ou secrets d\'affaires. La rentabilité dépend du périmètre et du personnel disponible pour les mises à jour et audits manuels. Pour beaucoup d\'entreprises, un serveur sur site avec trafic sortant bloqué suf
+- Comment fonctionnent les déploiements d\'IA air-gapped pour des données publiques sensibles ?
+- Le modèle, le serveur d\'inférence et les documents se trouvent sur un réseau sans lien avec l\'extérieur. Les nouveaux modèles et correctifs sont préparés sur une machine connectée distincte, analysés, dotés d\'une empreinte puis introduits par un transfert approuvé et journalisé. Les prompts et le
+- AirLLM est-il la même chose qu\'un LLM air-gapped ?
+- Non. [AirLLM](https://github.com/lyogavin/airllm) est une bibliothèque open source qui, selon le projet, exécute de grands modèles sur de petits GPU en les chargeant couche par couche. Il s\'agit d\'utilisation mémoire, pas d\'isolement réseau. Air-gapped décrit l\'endroit où tourne un modèle : sur 
+- Le RAG et les agents IA fonctionnent-ils en environnement air-gapped ?
+- Oui, si tout tourne à l\'intérieur : modèle de langage, modèle d\'embeddings, base vectorielle et documents. Les outils d\'agent qui exigent une recherche web ou des API externes doivent être désactivés ou remplacés par des outils internes. Une injection de prompt cachée dans des documents importés 
+- Quel matériel et quel support faut-il pour une IA air-gapped ?
+- Un serveur GPU dimensionné pour le modèle, un stockage chiffré avec de la place pour la version actuelle et les précédentes, une machine de préparation connectée distincte et des supports de transfert chiffrés. Le support doit fonctionner sans accès à distance : prévoyez des compétences internes ou 
+- [Glossaire NIST : air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [FAQ Ollama](https://docs.ollama.com/faq)
+- [Statistiques d\'usage de vLLM](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Variables d\'environnement Hugging Face](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [Documentation du serveur llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [Dépôt AirLLM](https://github.com/lyogavin/airllm)
+- **ストレージ:** 暗号化NVMe (LUKS/BitLocker)。容量はモデルの数とサイズに合わせて決めます。
+- **更新メディア:** 暗号化USBまたは専用転送デバイス（承認制）。
+- **隔離されたネットワーク:** 企業ネットワークやインターネットとの物理接続も自動化された論理接続もありません。共有スイッチ上のVLANは分割であり、エアギャップではありません。
+- **リムーバブルメディア:** USBポートは標準で無効にし、承認され記録される転送のときだけ開放します。CD/DVDドライブは撤去します。
+- **初期インストール:** Hugging Faceなど公式の配布元から取得し、ハッシュを検証してからセキュアUSBで持ち込みます。
+- インターネットに接続した別の非機密環境の端末でモデルをダウンロードします。
+- モデルの完全性を確認します（チェックサム、デジタル署名）。
+- 暗号化USBまたは内部ファイルサーバーでエアギャップ側へ転送します。
+- 検証: 転送中に改変されていないことをテストします。
+- 記録: 導入したモデル、バージョン、日付を残します。
+- # 1) インターネット接続されたステージング機\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) エアギャップ側サーバー（Linuxサービスの既定パス: /usr/share/ollama/.ollama/models）\ncp -r /media/usb/ollama-model
+- Ollama、vLLM、llama.cppの外部通信を止める設定は？
+- **各コンポーネントでクラウド機能、更新確認、テレメトリを無効にし、遮断した通信のログで確認します。** エアギャップは接続を断ち、設定はリクエストの停滞やエラーを防ぎます。
+- **Ollama:** `OLLAMA_NO_CLOUD=1`（または `~/.ollama/server.json` の `"disable_ollama_cloud": true`）で、クラウドモデルとWeb検索を無効にします。macOS版とWindows版は更新を自動ダウンロードするため、隔離環境では新版を手動で導入します。
+- **vLLM:** `HF_HUB_OFFLINE=1` を設定し、ローカルのモデルディレクトリから配信します。vLLMは既定で匿名の利用統計を収集しますが、`VLLM_NO_USAGE_STATS=1` または `DO_NOT_TRACK=1` で停止できます。
+- **llama.cpp:** `-m` でローカルのGGUFファイルを指定します。サーバーには、キャッシュを強制利用しネットワークアクセスを防ぐ `--offline` オプションもあります。
+- **Hugging Faceのライブラリ:** `HF_HUB_DISABLE_TELEMETRY=1` でテレメトリを無効化し、`HF_HUB_OFFLINE=1` でHubへのHTTP通信を止めます。
+- **送信テスト:** 機密データを入れる前に、既定拒否のルールの内側で構成全体を1営業日動かし、DNSとファイアウォールのログを確認します。遮断された通信は、直すべき設定かベンダーへの質問事項です。
+- ソフトウェアとモデルをエアギャップ内へどう持ち込むか？
+- **各パッケージは接続されたステージング機で作成してハッシュを取り、隔離側で再び検証します。** 持ち込む前にスキャンと承認を行います。
+- **コンテナイメージ:** `docker save` でtarファイルに書き出し、`docker load` で読み込みます。
+- **Pythonパッケージ:** `pip download` で集め、`pip install --no-index --find-links` でインストールします。
+- **RAGのデータ:** 言語モデルだけでなく、埋め込みモデル、ベクトルデータベースのイメージ、参照文書も持ち込みが必要です。
+- **切り戻しと緊急対応:** 旧バージョンを保持し、重大なセキュリティパッチ向けの緊急承認手順を文書化します。
+- **ハードウェアとライセンス:** Wi-FiとBluetoothの無線を無効にし、ライセンス確認がインターネットなしで動くかを各ベンダーに確認します。内向きの転送しか許さない場合は、ハードウェアのデータダイオードで方向を固定できます。
+- **ソフトウェア更新:** RHEL/Ubuntuのパッチは、隔離環境での検証とセキュリティ承認の後に適用します。
+- **ダウンタイム:** メンテナンスウィンドウを事前に計画します。
+- おおむね安全ですが、内部脅威は残ります。エアギャップは遠隔攻撃の直接のネットワーク経路をなくしますが、物理的アクセスや内部者によるアクセスで侵害される可能性があります。
+- はい。GDPRは、処理場所を問わず個人データに適用されます。エアギャップは第32条の安全管理措置を支え、推論データを外部事業者から遠ざけますが、適合性は法的根拠、処理記録、組織的措置、必要な場合の影響評価にも左右されます。日本の個人情報保護法も別途確認してください。法的助言ではありません。
+- 財務記録、顧客データ、営業秘密など機密性の高いデータを扱う場合は選択肢になります。見合うかどうかは、規模と、手作業の更新・監査を担う人員の有無によります。多くの企業では、外向き通信を遮断したオンプレミスサーバーで足ります。
+- 政府の機密データを扱うエアギャップAIはどのように運用しますか？
+- モデル、推論サーバー、文書はすべて外部と接続のないネットワークに置きます。新しいモデルやパッチは別の接続端末で準備し、スキャンしてハッシュを付け、承認・記録された手順で持ち込みます。プロンプトと回答は内部にとどまり、内部者リスクはアクセス制御と監査ログで抑えます。機密指定のシステムには、所管機関による正式な認定も必要です。
+- AirLLMはエアギャップLLMと同じものですか？
+- いいえ。[AirLLM](https://github.com/lyogavin/airllm)は、プロジェクトによると、モデルを層ごとに読み込むことで小容量GPUでも大規模モデルを動かすオープンソースのライブラリです。メモリ使用量の話で、ネットワーク隔離とは関係ありません。エアギャップは、モデルが外部ネットワークに接続しないシステムで動くことを指します。
+- エアギャップ環境でRAGやAIエージェントは使えますか？
+- 言語モデル、埋め込みモデル、ベクトルデータベース、文書がすべて内部で動けば使えます。Web検索や外部APIが必要なエージェント機能は、無効にするか内部の仕組みに置き換えます。持ち込んだ文書に隠されたプロンプトインジェクションはインターネットがなくても作用するため、エージェントの権限を絞ります。[ローカルLLMによる社内RAG](/ja/local-llms/corporate-rag-local-llms)も参照してください。
+- エアギャップAIの導入にはどんなハードウェアとサポートが必要ですか？
+- モデルに見合ったGPUサーバー、現行版と旧版を保存できる暗号化ストレージ、別の接続されたステージング機、暗号化した転送メディアが必要です。サポートは遠隔接続なしで成り立つ必要があるため、社内の知識かベンダーの訪問対応を確保します。[ローカルLLMのハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)も参照してください。
+- [企業がローカルLLMを使う理由](/ja/local-llms/why-enterprises-use-local-llms)
+- [ローカルLLMの企業向け本番展開](/ja/local-llms/scaling-local-llms-enterprise)
+- [企業向けローカルLLMのコンプライアンス](/ja/local-llms/enterprise-compliance-local-llms)
+- [NIST用語集: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [vLLMの利用統計](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Hugging Faceの環境変数](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [llama.cppサーバーのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [AirLLMリポジトリ](https://github.com/lyogavin/airllm)
+- [BSI IT-Grundschutz](https://www.bsi.bund.de/grundschutz)
+- **隔离网络:** 与企业网络和互联网既无物理连接，也无自动化的逻辑连接。共享交换机上的VLAN只是网络分段，不是气隙。
+- **可移动介质:** USB端口默认禁用，仅为经批准并记录的传输开放；拆除CD/DVD驱动器。
+- # 1) 联网的准备机\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) 气隙服务器（Linux服务默认路径: /usr/share/ollama/.ollama/models）\ncp -r /media/usb/ollama-models/. ~/.ollama/models/\
+- 哪些设置能阻止 Ollama、vLLM 和 llama.cpp 对外连接？
+- **在每个组件中关闭云功能、更新检查和遥测，再用被拦截流量的日志加以验证。** 气隙切断连接，这些设置则避免请求卡住和报错。
+- **Ollama:** 设置 `OLLAMA_NO_CLOUD=1`（或在 `~/.ollama/server.json` 中写入 `"disable_ollama_cloud": true`），关闭云端模型和网页搜索。macOS 和 Windows 应用会自动下载更新，因此在隔离环境中应手动安装新版本。
+- **vLLM:** 设置 `HF_HUB_OFFLINE=1`，从本地模型目录提供服务。vLLM 默认收集匿名使用统计，可用 `VLLM_NO_USAGE_STATS=1` 或 `DO_NOT_TRACK=1` 关闭。
+- **llama.cpp:** 用 `-m` 指向本地 GGUF 文件。服务器还提供 `--offline` 选项，强制使用缓存并阻止网络访问。
+- **Hugging Face 库:** `HF_HUB_DISABLE_TELEMETRY=1` 关闭遥测；`HF_HUB_OFFLINE=1` 停止向 Hub 发起 HTTP 请求。
+- **出站测试:** 在导入涉密数据之前，让整套系统在默认拒绝规则下运行一个工作日，并检查 DNS 和防火墙日志。每一次被拦截的尝试，要么是需要修正的设置，要么是要向供应商提出的问题。
+- **在联网的准备机上制作每个传输包并计算哈希值，进入隔离侧后再次校验。** 每个包在传入前都要扫描并审批。
+- **容器镜像:** 用 `docker save` 导出为 tar 文件，再用 `docker load` 导入。
+- **Python 包:** 用 `pip download` 收集，再用 `pip install --no-index --find-links` 安装。
+- **RAG 数据:** 除语言模型外，嵌入模型、向量数据库镜像和源文档也必须一并传入。
+- **回滚与应急:** 保留上一版本，并书面规定关键安全补丁的加急审批流程。
+- **硬件与许可证:** 禁用 Wi-Fi 和蓝牙无线模块，并向每家供应商确认许可证校验能否离线进行。如果数据只允许流入，可用硬件数据二极管强制单向传输。
+- **气隙消除了来自外部的直接网络攻击，但其他风险依然存在:**
+- **物理盗窃:** 模型和数据可能高度敏感。需要上锁的房间、监控和入侵检测。
+- 大多数情况下是的，但内部威胁仍然存在。气隙切断了远程攻击的直接网络路径，但物理访问或内部访问可能会破坏它。
+- 如果需要遵守 GDPR 但不需要完全气隙，该怎么办？
+- 对不需要气隙的工作负载，[位于欧盟的云 GPU 方案 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)（Hetzner、Scaleway、OVHcloud）可提供欧盟数据驻留，而没有隔离带来的复杂性。整体 GDPR 合规仍取决于合法性基础、合同和保障措施。本内容不构成法律建议。
+- 适用。无论在何处处理个人数据，GDPR 或中国《个人信息保护法》等适用法规依然有效。气隙可以支持安全保护措施，并使推理数据远离外部服务商，但合规还取决于处理依据、记录、组织措施以及必要时的影响评估。本内容不构成法律建议。
+- 当数据高度敏感时可以考虑，例如财务记录、客户数据或商业秘密。是否划算取决于规模，以及有没有人员承担手动更新和审计。很多企业只需在本地服务器上阻断出站流量即可。
+- 模型、推理服务器和文档都位于与外部没有任何连接的网络中。新模型和补丁在单独的联网机器上准备，经扫描和哈希校验后，通过经批准并记录的流程传入。提示词和回答留在内部，内部人员风险由访问控制和审计日志应对。涉密系统还需要主管部门的正式认证。
+- 不是。[AirLLM](https://github.com/lyogavin/airllm) 是一个开源库，据项目介绍，它通过逐层加载模型，让大模型在小显存 GPU 上运行。它解决的是内存占用问题，与网络隔离无关。气隙指的是模型运行的位置：与外部网络没有连接的系统。
+- 可以，前提是所有部分都在内部运行：语言模型、嵌入模型、向量数据库和文档。需要网页搜索或外部 API 的智能体工具必须禁用或换成内部工具。导入文档中隐藏的提示注入即使没有互联网也能生效，因此应限制智能体的权限。参见[使用本地 LLM 的企业 RAG](/zh/local-llms/corporate-rag-local-llms)。
+- 需要按模型规模配置的 GPU 服务器、能容纳当前和历史模型版本的加密存储、单独的联网准备机以及加密传输介质。技术支持必须在没有远程访问的情况下可行，因此要具备内部能力或供应商现场支持。参见[本地 LLM 硬件指南](/zh/local-llms/local-llm-hardware-guide)。
+- [NIST 术语表: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [Ollama 常见问题](https://docs.ollama.com/faq)
+- [vLLM 使用统计说明](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Hugging Face 环境变量](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [llama.cpp 服务器文档](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [AirLLM 代码库](https://github.com/lyogavin/airllm)
+- **격리된 네트워크:** 기업 네트워크나 인터넷과 물리적 연결도, 자동화된 논리적 연결도 없습니다. 공용 스위치의 VLAN은 네트워크 분할일 뿐 에어갭이 아닙니다.
+- **이동식 미디어:** USB 포트는 기본적으로 비활성화하고 승인·기록된 전송에만 개방합니다. CD/DVD 드라이브는 제거합니다.
+- # 1) 인터넷에 연결된 준비용 장비\nollama pull MODEL_TAG\nmkdir -p /media/usb/ollama-models\ncd ~/.ollama/models\nfind . -type f -exec sha256sum {} + > /media/usb/SHA256SUMS\ncp -r . /media/usb/ollama-models/\n\n# 2) 에어갭 서버 (Linux 서비스 기본 경로: /usr/share/ollama/.ollama/models)\ncp -r /media/usb/ollama-models/. ~/.
+- Ollama, vLLM, llama.cpp의 외부 통신은 어떤 설정으로 차단합니까?
+- **모든 구성 요소에서 클라우드 기능, 업데이트 확인, 원격 측정을 끄고, 차단된 트래픽 로그로 이를 확인합니다.** 에어갭은 연결을 끊고, 설정은 요청 지연과 오류를 막습니다.
+- **Ollama:** `OLLAMA_NO_CLOUD=1`(또는 `~/.ollama/server.json`의 `"disable_ollama_cloud": true`)로 클라우드 모델과 웹 검색을 끕니다. macOS와 Windows 앱은 업데이트를 자동으로 내려받으므로, 격리 환경에서는 새 버전을 수동으로 설치합니다.
+- **vLLM:** `HF_HUB_OFFLINE=1`을 설정하고 로컬 모델 디렉터리에서 서비스합니다. vLLM은 기본적으로 익명 사용 통계를 수집하며, `VLLM_NO_USAGE_STATS=1` 또는 `DO_NOT_TRACK=1`로 끌 수 있습니다.
+- **llama.cpp:** `-m`으로 로컬 GGUF 파일을 지정합니다. 서버에는 캐시 사용을 강제하고 네트워크 접근을 막는 `--offline` 옵션도 있습니다.
+- **Hugging Face 라이브러리:** `HF_HUB_DISABLE_TELEMETRY=1`은 원격 측정을 끄고, `HF_HUB_OFFLINE=1`은 Hub로의 HTTP 호출을 중단합니다.
+- **송신 테스트:** 기밀 데이터를 넣기 전에 기본 거부 규칙 안에서 전체 스택을 하루 업무 시간 동안 실행하고 DNS 및 방화벽 로그를 확인합니다. 차단된 시도는 모두 고쳐야 할 설정이거나 공급업체에 물을 사항입니다.
+- 소프트웨어와 모델은 에어갭 안으로 어떻게 옮깁니까?
+- **모든 패키지는 연결된 준비용 장비에서 만들어 해시를 계산하고, 격리 구역에서 다시 검증합니다.** 반입 전에 검사와 승인을 거칩니다.
+- **컨테이너 이미지:** `docker save`로 tar 파일로 내보내고 `docker load`로 불러옵니다.
+- **Python 패키지:** `pip download`로 모은 뒤 `pip install --no-index --find-links`로 설치합니다.
+- **RAG 데이터:** 언어 모델뿐 아니라 임베딩 모델, 벡터 데이터베이스 이미지, 원본 문서도 함께 반입해야 합니다.
+- **롤백과 긴급 대응:** 이전 버전을 준비해 두고, 중대한 보안 패치를 위한 긴급 승인 절차를 문서화합니다.
+- **하드웨어와 라이선스:** Wi-Fi와 Bluetooth 무선을 끄고, 라이선스 확인이 인터넷 없이 가능한지 각 공급업체에 확인합니다. 데이터 반입만 허용한다면 하드웨어 데이터 다이오드로 방향을 강제할 수 있습니다.
+- **에어갭은 외부의 직접적인 네트워크 공격을 없애지만, 다른 위험은 남습니다:**
+- **물리적 도난:** 모델과 데이터는 매우 민감할 수 있습니다. 잠금 서버실, 감시 카메라, 침입 탐지가 필요합니다.
+- 대부분 그렇지만, 내부자 위협은 여전히 존재합니다. 에어갭은 원격 공격의 직접적인 네트워크 경로를 없애지만, 물리적 접근이나 내부자 접근은 보안을 훼손할 수 있습니다.
+- 에어갭 배포에도 개인정보 보호법이 적용됩니까?
+- 적용됩니다. 국내 개인정보 보호법이나 GDPR은 처리 장소와 관계없이 개인정보에 적용됩니다. 에어갭은 안전성 확보 조치를 뒷받침하고 추론 데이터를 외부 사업자에게서 분리하지만, 준수 여부는 처리 근거, 기록, 관리적 조치, 필요한 경우의 영향평가에도 달려 있습니다. 법률 자문이 아닙니다.
+- 재무 기록, 고객 데이터, 영업 비밀처럼 매우 민감한 데이터를 다룬다면 고려할 수 있습니다. 타당성은 규모와 수동 업데이트·감사를 맡을 인력에 달려 있습니다. 많은 기업은 송신 트래픽을 차단한 사내 서버로 충분합니다.
+- 민감한 정부 데이터를 다루는 에어갭 AI는 어떻게 운영됩니까?
+- 모델, 추론 서버, 문서는 모두 외부 연결이 없는 네트워크에 둡니다. 새 모델과 패치는 별도의 연결 장비에서 준비해 검사하고 해시를 계산한 뒤, 승인·기록된 절차로 반입합니다. 프롬프트와 답변은 내부에 남으며, 내부자 위험은 접근 통제와 감사 로그로 관리합니다. 기밀 시스템은 담당 기관의 공식 인증도 필요합니다.
+- AirLLM은 에어갭 LLM과 같은 것입니까?
+- 아닙니다. [AirLLM](https://github.com/lyogavin/airllm)은 프로젝트 설명에 따르면 모델을 레이어 단위로 불러와 작은 GPU에서 대형 모델을 실행하는 오픈소스 라이브러리입니다. 메모리 사용량에 관한 것이며 네트워크 격리와는 관계가 없습니다. 에어갭은 모델이 외부 네트워크와 연결되지 않은 시스템에서 실행된다는 뜻입니다.
+- 에어갭 환경에서 RAG와 AI 에이전트를 사용할 수 있습니까?
+- 언어 모델, 임베딩 모델, 벡터 데이터베이스, 문서가 모두 내부에서 실행되면 가능합니다. 웹 검색이나 외부 API가 필요한 에이전트 도구는 끄거나 내부 도구로 바꿔야 합니다. 반입한 문서에 숨은 프롬프트 인젝션은 인터넷 없이도 작동하므로 에이전트 권한을 제한합니다. [로컬 LLM 기반 기업 RAG](/ko/local-llms/corporate-rag-local-llms)를 참고하십시오.
+- 에어갭 AI 배포에는 어떤 하드웨어와 지원이 필요합니까?
+- 모델 크기에 맞는 GPU 서버, 현재와 이전 모델 버전을 담을 암호화 저장소, 별도의 연결된 준비용 장비, 암호화된 전송 매체가 필요합니다. 지원은 원격 접속 없이 가능해야 하므로 내부 역량이나 공급업체의 현장 지원을 계획하십시오. [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하십시오.
+- [NIST 용어집: air gap](https://csrc.nist.gov/glossary/term/air_gap)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [vLLM 사용 통계](https://docs.vllm.ai/en/latest/usage/usage_stats/)
+- [Hugging Face 환경 변수](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables)
+- [llama.cpp 서버 문서](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)
+- [AirLLM 저장소](https://github.com/lyogavin/airllm)

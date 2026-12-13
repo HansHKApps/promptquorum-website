@@ -9,9 +9,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    last_full_refresh: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-en.webp',
@@ -38,6 +38,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'BAAI/bge-code-v1',
       'all-MiniLM-L6-v2',
       'OpenAI text-embedding-3-large',
+      'Qwen3-Embedding-0.6B',
+      'google/embeddinggemma-300m',
+      'jina-embeddings-v5-text-small',
+      'voyage-code-4',
     ],
     current_hardware_mentioned: [
       'NVIDIA RTX 4070 12 GB',
@@ -58,6 +62,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'snowflake arctic embed',
       'embedding model retrieval accuracy',
       'local rag embedding 2026',
+      'local embedding models',
+      'lightweight text embedding model local',
     ],
     leadAnswerBlock:
       '**On 100 queries × 4 document types tested in May 2026, jina-embeddings-v3 wins retrieval accuracy overall (92% retrieval@10), nomic-embed-text-v2 wins CPU throughput (580 chunks/sec — roughly 5× the heavy 1024-dim models), and bge-large-en-v1.5 wins on pure English content (91% on legal and research). For most local RAG deployments, jina-embeddings-v3 is the default-beating pick: multilingual out of the box, top-of-pack accuracy, and Matryoshka dimension truncation that lets you trade quality for speed without re-embedding the corpus.**',
@@ -65,7 +71,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Which embedding model is best for local RAG in 2026?',
         answer:
-          'jina-embeddings-v3 is the strongest all-rounder — 92% retrieval@10 across 4 document types, native multilingual support, and Matryoshka dimension truncation that lets you cut vector size from 1,024 to 512 or 256 dims without re-embedding. Use bge-large-en-v1.5 if your corpus is English-only and accuracy matters more than multilingual support; it edges out jina by ~3 points on legal and research text. Use nomic-embed-text-v2 if CPU-only inference is a hard constraint — it embeds at ~580 chunks/sec on a modern CPU, roughly 5× faster than the 1,024-dim alternatives. Use BAAI/bge-m3 (not in this benchmark, but worth flagging) if you want the best multilingual coverage and have a GPU.',
+          'jina-embeddings-v3 is the strongest all-rounder — 92% retrieval@10 across 4 document types, native multilingual support, and Matryoshka dimension truncation that lets you cut vector size from 1,024 to 512 or 256 dims without re-embedding. Use bge-large-en-v1.5 if your corpus is English-only and accuracy matters more than multilingual support; it edges out jina by ~3 points on legal and research text. Use nomic-embed-text-v2 if CPU-only inference is a hard constraint — it embeds at ~580 chunks/sec on a modern CPU, roughly 5× faster than the 1,024-dim alternatives. Use BAAI/bge-m3 (not in this benchmark, but worth flagging) if you want broad multilingual coverage (100+ languages) and have a GPU.',
         bullets: [
           'jina-embeddings-v3 — 92% retrieval@10 overall, multilingual, Matryoshka truncation, 1,024 → 512 → 256 dims without re-embedding. The default-beating pick.',
           'bge-large-en-v1.5 — 91% on English (legal, research), 1,024 dims, slower (~95 chunks/sec on CPU). Best for English-only accuracy-critical work.',
@@ -88,11 +94,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Multilingual Quality', anchor: '#multilingual' },
       { label: 'Chinese and CJK RAG', anchor: '#chinese-cjk-rag' },
       { label: 'Best Embedding Model for Code Search and RAG', anchor: '#code-embeddings' },
+      { 'label': 'Lightweight Models', 'anchor': '#lightweight-models' },
+      { 'label': 'Query Prefixes', 'anchor': '#query-prefixes' },
       { label: 'Per-Model Profiles', anchor: '#model-profiles' },
       { label: 'Cost vs OpenAI text-embedding-3-large', anchor: '#cost-vs-openai' },
       { label: 'Decision Tree: Which Embedder Should You Pick?', anchor: '#decision-tree' },
       { label: 'Common Mistakes', anchor: '#common-mistakes' },
       { label: 'FAQ', anchor: '#faq' },
+      { 'label': 'Sources', 'anchor': '#sources' },
       { label: 'Related Reading', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -158,7 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Memory': '2.2 GB',
             'retrieval@10': '90% (Eng) / 78% (multi)',
             'Multilingual': 'English-focused',
-            'Best for': 'Apache-2.0 licensed deployments',
+            'Best for': 'Permissive MIT licence',
           },
           {
             'Model': 'mxbai-embed-large-v1',
@@ -177,7 +186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Speed (GPU)': '1,800 chunks/s',
             'Memory': '1.9 GB',
             'retrieval@10': '87% (Eng) / 86% (multi)',
-            'Multilingual': '~30 langs',
+            'Multilingual': '70+ langs',
             'Best for': 'Long-context (8k token) chunks, multilingual',
           },
           {
@@ -194,7 +203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Running these through Ollama? `ollama pull` covers 4 of the 6 models here plus the Chinese/CJK picks: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`), and Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` or `:8b`). bge-large-en-v1.5, gte-large, and jina-embeddings-v3 are not in Ollama\'s official library — run those through Sentence Transformers, Hugging Face `transformers`, or a Text Embeddings Inference server instead.',
+            text: 'Running these through Ollama? `ollama pull` covers 4 of the 6 models here plus the Chinese/CJK picks: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`), and Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` or `:8b`). gte-large and jina-embeddings-v3 are not in Ollama\'s official library (bge-large-en-v1.5 is: `ollama pull bge-large`) — run those two through Sentence Transformers, Hugging Face `transformers`, or a Text Embeddings Inference server instead.',
           },
         ],
       },
@@ -207,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Your situation': 'Mixed-language corpus, GPU available, want best overall accuracy', 'Pick': 'jina-embeddings-v3' },
           { 'Your situation': 'English-only legal or research, GPU available, accuracy critical', 'Pick': 'bge-large-en-v1.5' },
           { 'Your situation': 'CPU-only laptop, want acceptable accuracy without GPU', 'Pick': 'nomic-embed-text-v2' },
-          { 'Your situation': 'Need permissive Apache-2.0 license for commercial product', 'Pick': 'gte-large or mxbai-embed-large-v1' },
+          { 'Your situation': 'Need a permissive licence (MIT or Apache-2.0) for a commercial product', 'Pick': 'gte-large or mxbai-embed-large-v1' },
           { 'Your situation': 'Long documents (8k+ token chunks) and multilingual', 'Pick': 'snowflake-arctic-embed-l-v2.0' },
           { 'Your situation': 'Want flexibility to truncate dimensions later (storage cost control)', 'Pick': 'jina-embeddings-v3 (Matryoshka)' },
           { 'Your situation': 'Code-heavy corpus (TypeScript, Python, Rust)', 'Pick': 'None of the six — use a code-specific embedder (BAAI/bge-code-v1, voyage-code-3)' },
@@ -270,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Model': 'nomic-embed-text-v2', 'Chunks/sec (CPU)': '580', '5K-page corpus indexing time': '~9 min', 'Notes': 'Mixture-of-experts; activates 305M of 475M params per token' },
           { 'Model': 'jina-embeddings-v3', 'Chunks/sec (CPU)': '220', '5K-page corpus indexing time': '~24 min', 'Notes': 'LoRA adapters; can disable adapter for additional ~15% speed' },
-          { 'Model': 'snowflake-arctic-embed-l-v2.0', 'Chunks/sec (CPU)': '130', '5K-page corpus indexing time': '~40 min', 'Notes': 'Distilled from larger base; flash-attention helps on AVX-512' },
+          { 'Model': 'snowflake-arctic-embed-l-v2.0', 'Chunks/sec (CPU)': '130', '5K-page corpus indexing time': '~40 min', 'Notes': 'Built on the bge-m3 RetroMAE base (Snowflake model card)' },
           { 'Model': 'gte-large', 'Chunks/sec (CPU)': '110', '5K-page corpus indexing time': '~48 min', 'Notes': 'Standard 1,024-dim BERT-style; no special CPU optimisation' },
           { 'Model': 'mxbai-embed-large-v1', 'Chunks/sec (CPU)': '105', '5K-page corpus indexing time': '~50 min', 'Notes': 'Standard 1,024-dim; mxbai-embed-2d variant offers smaller dims' },
           { 'Model': 'bge-large-en-v1.5', 'Chunks/sec (CPU)': '95', '5K-page corpus indexing time': '~55 min', 'Notes': 'Most accurate on English; slowest on CPU due to 24 layers × 1,024 dims' },
@@ -299,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'These numbers assume the embedding model owns the GPU. If a chat model (Llama 3.1 8B Q4_K_M occupies ~5 GB) is already loaded, the embedder competes for VRAM and throughput drops 30–50% from contention. On a 12 GB card you can either index or chat — not both at full speed simultaneously.',
+            text: 'These numbers assume the embedding model owns the GPU. If a chat model (Llama 3.1 8B Q4_K_M occupies ~5 GB) is already loaded, the embedder competes for VRAM and embedding throughput usually drops (by how much depends on your setup). On a 12 GB card you can either index or chat — not both at full speed simultaneously.',
           },
         ],
       },
@@ -354,19 +363,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: 'Chinese and CJK RAG: Which Embedding Model Wins?',
         content:
-          '**For Chinese-heavy corpora, the six general-purpose models in the main benchmark are not the strongest option.** In this test, nomic-embed-text-v2 led the general-purpose group on Chinese/Japanese content (84% EN query → JA/ZH doc, see Multilingual Quality above), but two purpose-built alternatives outperform every model in the main six on native Chinese retrieval.',
-        columns: ['Model', 'Chinese retrieval@10', 'Dim', 'License', 'Best for'],
+          '**For Chinese-heavy corpora, the six general-purpose models in the main benchmark are not the strongest option.** In this test, nomic-embed-text-v2 led the general-purpose group on Chinese/Japanese content (84% EN query → JA/ZH doc, see Multilingual Quality above), and purpose-built or larger alternatives publish Chinese benchmark (C-MTEB) scores worth checking.',
+        columns: [
+          'Model',
+          'Chinese retrieval',
+          'Dim',
+          'License',
+          'Best for',
+        ],
         rows: [
-          { 'Model': 'BAAI/bge-large-zh-v1.5', 'Chinese retrieval@10': '~90% (native Chinese benchmark)', 'Dim': '1,024', 'License': 'MIT', 'Best for': 'Chinese-only corpora, accuracy-critical' },
-          { 'Model': 'Qwen3-Embedding-4B', 'Chinese retrieval@10': '~91% (native Chinese benchmark)', 'Dim': '2,560 (Matryoshka → 32)', 'License': 'Apache-2.0', 'Best for': 'Mixed Chinese/English corpora, flexible dims' },
-          { 'Model': 'BAAI/bge-m3', 'Chinese retrieval@10': '~88% (native Chinese benchmark)', 'Dim': '1,024', 'License': 'MIT', 'Best for': 'Chinese + 100 other languages in one index' },
-          { 'Model': 'jina-embeddings-v3 (this benchmark)', 'Chinese retrieval@10': '89% (multilingual set, not Chinese-only)', 'Dim': '1,024 (Matryoshka → 256)', 'License': 'CC BY-NC 4.0', 'Best for': 'Already using jina for other languages' },
-          { 'Model': 'nomic-embed-text-v2 (this benchmark)', 'Chinese retrieval@10': '84% (EN query → JA/ZH doc, cross-lingual)', 'Dim': '768', 'License': 'Apache-2.0', 'Best for': 'CPU-only, Chinese is a minority of the corpus' },
+          { 'Model': 'BAAI/bge-large-zh-v1.5', 'Chinese retrieval': 'C-MTEB retrieval 70.46 (BAAI)', 'Dim': '1,024', 'License': 'MIT', 'Best for': 'Chinese-only corpora, accuracy-critical' },
+          { 'Model': 'Qwen3-Embedding-4B', 'Chinese retrieval': 'C-MTEB retrieval 77.03 (Qwen)', 'Dim': '2,560 (Matryoshka → 32)', 'License': 'Apache-2.0', 'Best for': 'Mixed Chinese/English corpora, flexible dims' },
+          { 'Model': 'BAAI/bge-m3', 'Chinese retrieval': 'No C-MTEB score on model card', 'Dim': '1,024', 'License': 'MIT', 'Best for': 'Chinese + 100 other languages in one index' },
+          { 'Model': 'jina-embeddings-v3 (this benchmark)', 'Chinese retrieval': '89% (multilingual set, not Chinese-only)', 'Dim': '1,024 (Matryoshka → 256)', 'License': 'CC BY-NC 4.0', 'Best for': 'Already using jina for other languages' },
+          { 'Model': 'nomic-embed-text-v2 (this benchmark)', 'Chinese retrieval': '84% (EN query → JA/ZH doc, cross-lingual)', 'Dim': '768', 'License': 'Apache-2.0', 'Best for': 'CPU-only, Chinese is a minority of the corpus' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'If Chinese is the dominant or majority language in your corpus, do not default to the six models in the main benchmark — none of them were trained with Chinese as a primary target. BAAI/bge-large-zh-v1.5 (Chinese-only, MIT licence) and Qwen3-Embedding-4B (mixed Chinese/English, Apache-2.0, Matryoshka truncation down to 32 dims) both outscore the general-purpose six on native Chinese retrieval benchmarks. For Japanese-heavy corpora, the same logic applies: prefer a Japanese- or CJK-tuned model over a general multilingual one when Japanese is the majority language.',
+            text: 'If Chinese is the dominant or majority language in your corpus, do not default to the six models in the main benchmark. BAAI/bge-large-zh-v1.5 (Chinese-only, MIT) and Qwen3-Embedding-4B (mixed Chinese/English, Apache-2.0, Matryoshka down to 32 dims) publish C-MTEB Chinese retrieval scores. PromptQuorum has not tested them, and C-MTEB is a different metric from the retrieval@10 figures on this page, so compare on your own documents. The same logic applies to Japanese-heavy corpora: test a Japanese- or CJK-tuned model against a general multilingual one.',
           },
         ],
       },
@@ -379,15 +394,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Model', 'Code retrieval@10 (this test / published)', 'Dim', 'License', 'Best for'],
         rows: [
           { 'Model': 'jina-embeddings-v3 (this benchmark)', 'Code retrieval@10 (this test / published)': '87% (general-purpose leader)', 'Dim': '1,024 (Matryoshka → 256)', 'License': 'CC BY-NC 4.0', 'Best for': 'Mixed code + prose corpus, one embedder for everything' },
-          { 'Model': 'voyage-code-3', 'Code retrieval@10 (this test / published)': 'Published leader on code-retrieval benchmarks (not in this local test)', 'Dim': '1,024 (Matryoshka → 256)', 'License': 'Commercial API only — not self-hostable', 'Best for': 'Code-only corpora where API use is acceptable' },
+          { 'Model': 'voyage-code-3', 'Code retrieval@10 (this test / published)': 'Voyage AI code model (not in this local test); voyage-code-4 is newer', 'Dim': '1,024 (Matryoshka → 256)', 'License': 'Commercial API only — not self-hostable', 'Best for': 'Code-only corpora where API use is acceptable' },
           { 'Model': 'BAAI/bge-code-v1', 'Code retrieval@10 (this test / published)': 'Published open-weight code specialist (not in this local test)', 'Dim': '1,536', 'License': 'Apache-2.0', 'Best for': 'Self-hosted code-heavy corpora wanting a dedicated code embedder' },
-          { 'Model': 'gte-large (this benchmark)', 'Code retrieval@10 (this test / published)': '86%', 'Dim': '1,024', 'License': 'Apache-2.0', 'Best for': 'Self-hosted, permissive licence, second-best code score here' },
+          { 'Model': 'gte-large (this benchmark)', 'Code retrieval@10 (this test / published)': '86%', 'Dim': '1,024', 'License': 'MIT', 'Best for': 'Self-hosted, permissive licence, second-best code score here' },
           { 'Model': 'mxbai-embed-large-v1 (this benchmark)', 'Code retrieval@10 (this test / published)': '84%', 'Dim': '1,024', 'License': 'Apache-2.0', 'Best for': 'Balanced code + English prose' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'We did not benchmark a dedicated code embedder locally in this round — voyage-code-3 is API-only, so it cannot be run fully local, and the open-weight BAAI/bge-code-v1 (Apache-2.0) was outside the scope of this run. Among the models actually tested, jina-embeddings-v3 is the best code-retrieval pick (87%), with gte-large (86%, Apache-2.0) the best permissively licensed alternative. The practical approach for code-heavy corpora: start with jina-embeddings-v3 for everything, measure retrieval@10 on a held-out set of real code queries, and only add a second, code-specific index — BAAI/bge-code-v1 is the natural self-hosted candidate — if the gap actually hurts your results.',
+            text: 'We did not benchmark a dedicated code embedder locally in this round — voyage-code-3 is API-only, so it cannot be run fully local, and the open-weight BAAI/bge-code-v1 (Apache-2.0) was outside the scope of this run. Among the models actually tested, jina-embeddings-v3 is the best code-retrieval pick (87%), with gte-large (86%, MIT) the best permissively licensed alternative. The practical approach for code-heavy corpora: start with jina-embeddings-v3 for everything, measure retrieval@10 on a held-out set of real code queries, and only add a second, code-specific index — BAAI/bge-code-v1 is the natural self-hosted candidate — if the gap actually hurts your results.',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': 'Query and Document Prefixes: Check the Model Card', 'content': '**Some embedding models expect a short instruction in front of each text, and leaving it out can cost retrieval quality.** nomic-embed-text-v2 requires `search_query: ` before queries and `search_document: ` before documents. Qwen3-Embedding recommends a task instruction for queries (its model card reports 1–5% improvement for most tasks). bge-large-en-v1.5 lists an optional query instruction. The Ollama call below embeds one document chunk locally.', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: 'Lightweight Local Text Embedding Models (Not Benchmarked Here)',
+        content: '**For a laptop or a small server, start with a small local text embedding model and move up only if retrieval falls short.** PromptQuorum has not tested the four models below. The specifications come from their model cards and the download sizes from the Ollama library.',
+        columns: [
+          'Model',
+          'Dim',
+          'Max input',
+          'Licence',
+          'Ollama download',
+        ],
+        rows: [
+          { 'Model': 'all-MiniLM-L6-v2', 'Dim': '384', 'Max input': '256 word pieces', 'Licence': 'Apache-2.0', 'Ollama download': '46 MB' },
+          { 'Model': 'EmbeddingGemma-300m', 'Dim': '768', 'Max input': '2K tokens', 'Licence': 'Gemma terms', 'Ollama download': '622 MB' },
+          { 'Model': 'Qwen3-Embedding-0.6B', 'Dim': '1,024', 'Max input': '32K tokens', 'Licence': 'Apache-2.0', 'Ollama download': '639 MB' },
+          { 'Model': 'jina-embeddings-v5-text-small', 'Dim': '1,024', 'Max input': '32K tokens', 'Licence': 'CC BY-NC 4.0', 'Ollama download': 'Not listed here' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2 is the smallest option but cuts long chunks. EmbeddingGemma (about 300M parameters, 100+ languages) and Qwen3-Embedding-0.6B (100+ languages) are the two multilingual candidates to try first on limited hardware. jina-embeddings-v5-text-small is the newer Jina generation; its licence restricts commercial use.',
           },
         ],
       },
@@ -398,17 +438,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Each model has a different design intent.** The benchmark numbers above come from those design choices.',
         items: [
           '**nomic-embed-text-v2** — Open-weights mixture-of-experts (475M total params, ~305M active per token). Trained on 1.6B pairs across 100+ languages. License: Apache-2.0. Strengths: CPU throughput (5× faster than 1,024-dim peers), strong cross-lingual recall, smallest memory footprint. Weaknesses: 768-dim ceiling means slightly lower English recall vs 1,024-dim models. Best for CPU-only laptops, multilingual corpora, and any indexing pipeline that has to run frequently.',
-          '**bge-large-en-v1.5 (BAAI)** — 335M params, 1,024 dims, 24 layers. Trained primarily on English with retrieval-focused contrastive pairs. License: MIT. Strengths: top-of-pack on English legal and research text, mature ecosystem (every local RAG platform supports it), well-documented behaviour under fine-tuning. Weaknesses: English-only — drops 12–15 points on multilingual queries. Slowest CPU throughput in the test. Best for English-only RAG where accuracy matters more than indexing speed.',
-          '**gte-large (Alibaba)** — 335M params, 1,024 dims. Trained on web pairs with a focus on general-purpose semantic search. License: Apache-2.0. Strengths: permissive license, strong English performance, broad framework support (Sentence Transformers, LangChain, LlamaIndex). Weaknesses: English-focused (gte-multilingual-large exists separately and adds ~1 GB of memory). Best for commercial deployments where Apache-2.0 simplifies licensing review.',
+          '**bge-large-en-v1.5 (BAAI)** — 335M params, 1,024 dims, 24 layers. Trained primarily on English with retrieval-focused contrastive pairs. License: MIT. Strengths: top-of-pack on English legal and research text, mature ecosystem (widely supported), well-documented behaviour under fine-tuning. Weaknesses: English-only — drops 12–15 points on multilingual queries. Slowest CPU throughput in the test. Best for English-only RAG where accuracy matters more than indexing speed.',
+          '**gte-large (Alibaba)** — 335M params, 1,024 dims. Trained on web pairs with a focus on general-purpose semantic search. License: MIT. Strengths: permissive license, strong English performance, broad framework support (Sentence Transformers, LangChain, LlamaIndex). Weaknesses: English-focused (separate multilingual GTE models exist). Best for commercial deployments where an MIT licence simplifies licensing review.',
           '**mxbai-embed-large-v1 (Mixedbread)** — 335M params, 1,024 dims. Distilled and fine-tuned from a strong base with retrieval-focused contrastive training. License: Apache-2.0. Strengths: balanced English performance, slightly better cross-lingual recall than bge-large, mxbai-embed-2d variant supports Matryoshka truncation (separate model). Weaknesses: smaller community than bge or gte. Best for English RAG with permissive licensing and the option to upgrade to mxbai-embed-2d for dimension flexibility.',
-          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M params, 1,024 dims, supports up to 8,192-token chunks natively. License: Apache-2.0. Strengths: long-context capability (most embedders cap at 512 tokens), ~30 languages, strong on enterprise-style documents. Weaknesses: middle-of-pack accuracy on short chunks. Best for corpora with very long structured documents (legal contracts, technical manuals, regulatory filings) where 8k-token chunks are useful.',
+          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M params, 1,024 dims, supports up to 8,192-token chunks natively. License: Apache-2.0. Strengths: long-context capability (several models here cap at 512 tokens), 70+ language tags on its model card, strong on enterprise-style documents. Weaknesses: middle-of-pack accuracy on short chunks. Best for corpora with very long structured documents (legal contracts, technical manuals, regulatory filings) where 8k-token chunks are useful.',
           '**jina-embeddings-v3 (Jina AI)** — 570M params, 1,024 dims with Matryoshka truncation to 768/512/256. Trained with task-specific LoRA adapters (retrieval, classification, similarity). 89-language support. License: CC BY-NC 4.0 for the open weights (commercial use needs a paid licence) — verify before deploying in a paid product. Strengths: best overall retrieval accuracy in this benchmark, strong multilingual performance, Matryoshka truncation, task-aware adapters. Weaknesses: licensing requires care for commercial deployments. Best for personal RAG, research, and any deployment where the licensing is acceptable.',
-          '**Qwen3-Embedding-4B / -8B (Alibaba)** — not in the main 6-model benchmark above, but included here for Chinese/CJK and mixed-language corpora (see Chinese and CJK RAG section). 2,560 dims with Matryoshka truncation down to 32 dims. License: Apache-2.0. Strengths: strongest Chinese retrieval of any model discussed on this page, competitive English performance, fully self-hostable. Weaknesses: larger memory footprint than the 335–570M models in the main benchmark; the 8B variant needs a GPU for practical throughput. Best for Chinese-majority or mixed Chinese/English corpora.',
+          '**Qwen3-Embedding-4B / -8B (Alibaba)** — not in the main 6-model benchmark above, but included here for Chinese/CJK and mixed-language corpora (see Chinese and CJK RAG section). 2,560 dims with Matryoshka truncation down to 32 dims. License: Apache-2.0. Strengths: highest published C-MTEB retrieval score among the models cited here (77.03, not tested by PromptQuorum), competitive English performance, fully self-hostable. Weaknesses: larger memory footprint than the 335–570M models in the main benchmark; the 8B variant needs a GPU for practical throughput. Best for Chinese-majority or mixed Chinese/English corpora.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Always re-verify the license at the time you integrate. Embedding model licenses have shifted multiple times — bge moved from MIT to a more restrictive commercial term and back, jina-embeddings-v3 ships under CC BY-NC for the open weights, and Snowflake added an Acceptable Use Policy on top of Apache-2.0. Treat the README as an up-to-the-minute statement, not a historical document.',
+            text: 'Always re-check the licence when you integrate. As listed on Hugging Face: gte-large, bge-large-en-v1.5 and bge-m3 are MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 and Qwen3-Embedding are Apache-2.0; the jina-embeddings-v3 open weights are CC BY-NC 4.0.',
           },
         ],
       },
@@ -419,7 +459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Self-hosted embedding is essentially free at scale.** The only meaningful cost is electricity and hardware amortisation — both of which round to noise compared to API pricing for any corpus over a few thousand pages.',
         columns: ['Approach', 'Cost / 1M tokens', 'Time for 1M tokens', 'Notes'],
         rows: [
-          { 'Approach': 'OpenAI text-embedding-3-large (API)', 'Cost / 1M tokens': '$0.13', 'Time for 1M tokens': '~3 min (network-bound)', 'Notes': 'Highest absolute accuracy on English; data leaves your machine' },
+          { 'Approach': 'OpenAI text-embedding-3-large (API)', 'Cost / 1M tokens': '$0.13', 'Time for 1M tokens': '~3 min (network-bound)', 'Notes': 'Cloud API; data leaves your machine' },
           { 'Approach': 'jina-embeddings-v3 on RTX 4070', 'Cost / 1M tokens': '~$0.001 (electricity)', 'Time for 1M tokens': '~5 min', 'Notes': 'Best local accuracy; CC BY-NC licence — verify commercial' },
           { 'Approach': 'bge-large-en-v1.5 on RTX 4070', 'Cost / 1M tokens': '~$0.001', 'Time for 1M tokens': '~12 min', 'Notes': 'Best English accuracy; MIT licence' },
           { 'Approach': 'nomic-embed-text-v2 on RTX 4070', 'Cost / 1M tokens': '~$0.0005', 'Time for 1M tokens': '~3 min 30 sec', 'Notes': 'Fastest GPU throughput; multilingual; Apache-2.0' },
@@ -428,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'For a 5,000-page corpus (~5M tokens at 1,000 tokens per page), OpenAI charges ~$0.65 per full re-index — trivial. The real cost is data egress: every chunk leaves your machine, and many compliance regimes simply do not allow it. Self-hosted embedding is a privacy and control choice first, a cost choice second.',
+            text: 'For a 5,000-page corpus (~5M tokens at 1,000 tokens per page), OpenAI charges ~$0.65 per full re-index — trivial. The real cost is data egress: every chunk leaves your machine, and some contracts or internal policies do not allow that, so check yours. Self-hosted embedding is a privacy and control choice first, a cost choice second.',
           },
         ],
       },
@@ -441,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: '5-step decision flowchart: GPU availability → corpus language → document length → dimension truncation needs → commercial licensing. Default pick if unsure: jina-embeddings-v3 (92% retrieval@10, 89-language multilingual, Matryoshka dimension flexibility). Verify CC BY-NC licensing for commercial deployments.',
         items: [
           '**1. Do you have a GPU available for indexing?** → No: nomic-embed-text-v2 (5× CPU speed). Yes: continue.',
-          '**2. Is the corpus English-only?** → No: continue. Yes: bge-large-en-v1.5 if accuracy matters most, gte-large or mxbai-embed-large-v1 if Apache-2.0 license matters.',
+          '**2. Is the corpus English-only?** → No: continue. Yes: bge-large-en-v1.5 if accuracy matters most, gte-large or mxbai-embed-large-v1 if you want a permissive licence (MIT for gte-large, Apache-2.0 for mxbai).',
           '**3. Are documents very long (8k+ token chunks)?** → Yes: snowflake-arctic-embed-l-v2.0. No: continue.',
           '**4. Do you need to truncate dimensions later for storage cost?** → Yes: jina-embeddings-v3 (Matryoshka). No: continue.',
           '**5. Is the deployment a commercial product?** → Yes: avoid jina-embeddings-v3 (CC BY-NC) unless you buy the commercial licence — use nomic-embed-text-v2 (Apache-2.0) or BAAI/bge-m3 (MIT) instead.',
@@ -452,12 +492,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Common Mistakes When Choosing an Embedding Model',
         items: [
-          '**Mistake 1: Sticking with the platform default.** AnythingLLM ships a tiny built-in embedder; PrivateGPT defaults to all-MiniLM-L6-v2; Open WebUI defaults to nomic-embed-text-v1.5. All three defaults underperform jina-embeddings-v3 by 5–10 percentage points on retrieval@10. Switch.',
+          '**Mistake 1: Keeping the platform default without checking it.** AnythingLLM\'s built-in embedder and Open WebUI\'s default are both all-MiniLM-L6-v2, which truncates input beyond 256 word pieces by default. PrivateGPT\'s current settings file leaves the embedding model for you to configure. PromptQuorum did not benchmark these defaults, so measure retrieval on your own documents before and after you switch.',
           '**Mistake 2: Picking a 1,024-dim model when retrieval@10 was already at 90% with a 768-dim model.** The marginal gain rarely justifies the doubled storage and 5× slower CPU throughput. nomic-embed-text-v2 hits 88% — enough for most use cases.',
           '**Mistake 3: Picking an English-only embedder for a multilingual corpus.** bge-large-en-v1.5 is the best English embedder in the test and one of the worst on Japanese or Chinese content. The "best embedder" answer is corpus-dependent — measure on your data.',
           '**Mistake 4: Ignoring the license.** jina-embeddings-v3 ships under CC BY-NC for the open weights. If you ship it inside a paid product without the commercial licence, you have a legal problem. Always re-verify the licence at integration time.',
           '**Mistake 5: Benchmarking on too-small a corpus.** All six models look great on 100 documents. Differences become decisive past ~5,000 chunks where the recall ceiling of weaker embedders shows up. Test on at least 5,000 chunks of your actual content.',
-          '**Mistake 6: Forgetting that switching embedders forces a full re-index.** No local RAG platform supports incremental migration. Every embedder swap costs 30–90 minutes per 5,000 pages on consumer hardware. Pick once, swap deliberately.',
+          '**Mistake 6: Forgetting that switching embedders forces a full re-index.** Vectors from different models are not comparable, so plan to re-index everything. Every embedder swap costs 30–90 minutes per 5,000 pages on consumer hardware. Pick once, swap deliberately.',
         ],
       },
       faq: {
@@ -470,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Do larger embedding dimensions actually improve retrieval?',
-            a: 'Up to ~1,024 dimensions, yes. Beyond that, no. In the benchmark, 768-dim nomic-embed-text-v2 (88% retrieval@10) trailed 1,024-dim jina-embeddings-v3 (92%) by 4 points overall. Going to 1,536 or 3,072 dims (some commercial APIs) gains less than 1 percentage point in published comparisons. Dimensions cost storage linearly: a 50,000-page corpus needs 0.9 GB at 768 dims vs 1.2 GB at 1,024 dims vs 3.6 GB at 3,072 dims. The Matryoshka trick — truncate after embedding — gives you flexibility without the cost.',
+            a: 'Up to ~1,024 dimensions, yes. Beyond that, no. In the benchmark, 768-dim nomic-embed-text-v2 (88% retrieval@10) trailed 1,024-dim jina-embeddings-v3 (92%) by 4 points overall. Going to 1,536 or 3,072 dims (some commercial APIs) usually adds little for typical local RAG. Dimensions cost storage linearly: a 50,000-page corpus needs 0.9 GB at 768 dims vs 1.2 GB at 1,024 dims vs 3.6 GB at 3,072 dims. The Matryoshka trick — truncate after embedding — gives you flexibility without the cost.',
           },
           {
             q: 'Can I use multilingual embeddings without performance loss?',
@@ -482,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which embedding model is best for Chinese RAG?',
-            a: 'None of the six models in the main benchmark were trained with Chinese as a primary target — the closest, nomic-embed-text-v2, reaches only 84% on English-query-to-Chinese-document retrieval. For Chinese-majority or Chinese-only corpora, use BAAI/bge-large-zh-v1.5 (Chinese-only, MIT licence, ~90% on native Chinese benchmarks) or Qwen3-Embedding-4B (mixed Chinese/English, Apache-2.0, Matryoshka truncation) instead. See the [Chinese and CJK RAG](#chinese-cjk-rag) section above for the full comparison.',
+            a: 'None of the six models in the main benchmark were trained with Chinese as a primary target — the closest, nomic-embed-text-v2, reaches only 84% on English-query-to-Chinese-document retrieval. For Chinese-majority or Chinese-only corpora, use BAAI/bge-large-zh-v1.5 (Chinese-only, MIT licence, C-MTEB retrieval score 70.46 published by BAAI) or Qwen3-Embedding-4B (mixed Chinese/English, Apache-2.0, Matryoshka truncation) instead. See the [Chinese and CJK RAG](#chinese-cjk-rag) section above for the full comparison.',
           },
           {
             q: 'How often should I upgrade my embedding model?',
@@ -494,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Are open-source embeddings as good as OpenAI\'s?',
-            a: 'For most local RAG use cases, yes. OpenAI text-embedding-3-large still leads published English benchmarks by 2–4 percentage points on retrieval@10, but the gap has closed materially. jina-embeddings-v3 came within 2 points on the test corpus, and the OpenAI route requires data leaves your machine — a non-starter for any deployment with privacy or compliance constraints. For pure quality on English text with no privacy requirement and a modest budget, OpenAI is still the highest absolute number; for everything else, open-source has caught up.',
+            a: 'For most local RAG use cases, yes. At its January 2024 launch, OpenAI gave text-embedding-3-large a 64.6 MTEB average; compare that with the current MTEB leaderboard, because newer open-weight models are listed there. jina-embeddings-v3 came within 2 points on the test corpus. The OpenAI route sends your documents to a third party, which may rule it out under privacy or compliance constraints. The practical test is retrieval@10 on your own queries.',
           },
           {
             q: 'Does quantisation affect embedding quality?',
@@ -510,8 +550,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I run these embedding models with Ollama?',
-            a: 'Yes, for most of them. `ollama pull` covers nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`), and Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directly from Ollama\'s official library. bge-large-en-v1.5, gte-large, and jina-embeddings-v3 are not published there — run those with Sentence Transformers, Hugging Face `transformers`, or a Text Embeddings Inference server, then point your RAG platform at that endpoint instead of Ollama\'s.',
+            a: 'Yes, for most of them. `ollama pull` covers nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`), and Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directly from Ollama\'s official library. bge-large-en-v1.5 is there too (`ollama pull bge-large`). gte-large and jina-embeddings-v3 are not published there — run those two with Sentence Transformers, Hugging Face `transformers`, or a Text Embeddings Inference server, then point your RAG platform at that endpoint instead of Ollama\'s.',
           },
+          {
+            q: 'Which lightweight embedding model should I run on a laptop without a GPU?',
+            a: 'In the PromptQuorum benchmark, nomic-embed-text-v2 was the fastest on CPU (580 chunks/sec). If memory is tighter, all-MiniLM-L6-v2 (46 MB in Ollama), Qwen3-Embedding-0.6B (639 MB) and EmbeddingGemma (622 MB) are smaller candidates that PromptQuorum has not tested. See [the lightweight model table](#lightweight-models).',
+          },
+          {
+            q: 'Do local embedding models need query prefixes?',
+            a: 'Some do. nomic-embed-text-v2 requires `search_query: ` and `search_document: `. Qwen3-Embedding recommends a task instruction on queries, and bge-large-en-v1.5 lists an optional one. Use the same convention when indexing and searching, and follow the model card.',
+          },
+          {
+            q: 'Which local embedding model should I use for Japanese documents?',
+            a: 'In this benchmark, the cross-lingual set combining Japanese and Chinese scored highest with nomic-embed-text-v2 (90%), then jina-embeddings-v3 (84%). There is no Japanese-only figure. BAAI/bge-m3, Qwen3-Embedding and EmbeddingGemma list 100+ languages; PromptQuorum has not tested them on Japanese. Measure on your own Japanese documents.',
+          },
+          {
+            q: 'Are these embedding models free for commercial use?',
+            a: 'Models listed as MIT (gte-large, bge-large-en-v1.5, bge-m3) or Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) allow commercial use under those licence terms. The jina-embeddings-v3 open weights are CC BY-NC 4.0, which excludes commercial use without a separate licence. EmbeddingGemma has its own Gemma terms. Read the current licence before shipping.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          'model card: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          'model card: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          'model card: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          'model card: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'Ollama library (download sizes): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          'default embedding setting: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (price per 1M tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -534,8 +603,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-es.webp',
@@ -589,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cuál es el mejor modelo de embedding para RAG local en 2026?',
         answer:
-          'jina-embeddings-v3 es el mejor generalista — 92% retrieval@10 en 4 tipos de documentos, soporte multilingüe nativo y truncamiento de dimensiones Matryoshka que permite reducir el tamaño del vector de 1.024 a 512 o 256 dimensiones sin re-embedder. Usa bge-large-en-v1.5 si tu corpus es solo en inglés y la precisión importa más que el soporte multilingüe; supera a jina en ~3 puntos en texto legal y de investigación. Usa nomic-embed-text-v2 si la inferencia solo en CPU es una restricción dura — embeds a ~580 chunks/seg en una CPU moderna, aproximadamente 5× más rápido que las alternativas de 1.024 dimensiones. Usa BAAI/bge-m3 (no incluido en este benchmark, pero vale la pena mencionar) si quieres la mejor cobertura multilingüe y tienes una GPU.',
+          'jina-embeddings-v3 es el mejor generalista — 92% retrieval@10 en 4 tipos de documentos, soporte multilingüe nativo y truncamiento de dimensiones Matryoshka que permite reducir el tamaño del vector de 1.024 a 512 o 256 dimensiones sin re-embedder. Usa bge-large-en-v1.5 si tu corpus es solo en inglés y la precisión importa más que el soporte multilingüe; supera a jina en ~3 puntos en texto legal y de investigación. Usa nomic-embed-text-v2 si la inferencia solo en CPU es una restricción dura — embeds a ~580 chunks/seg en una CPU moderna, aproximadamente 5× más rápido que las alternativas de 1.024 dimensiones. Usa BAAI/bge-m3 (no incluido en este benchmark, pero vale la pena mencionar) si quieres una cobertura multilingüe amplia (más de 100 idiomas) y tienes una GPU.',
         bullets: [
           'jina-embeddings-v3 — 92% retrieval@10 global, multilingüe, truncamiento Matryoshka, 1.024 → 512 → 256 dimensiones sin re-embedder. La elección que supera al predeterminado.',
           'bge-large-en-v1.5 — 91% en inglés (legal, investigación), 1.024 dimensiones, más lento (~95 chunks/seg en CPU). El mejor para trabajo crítico en precisión solo en inglés.',
@@ -612,11 +681,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Calidad multilingüe', anchor: '#multilingual' },
       { label: 'Chino y CJK en RAG', anchor: '#chinese-cjk-rag' },
       { label: 'Mejor modelo de embedding para búsqueda de código y RAG', anchor: '#code-embeddings' },
+      { 'label': 'Modelos ligeros', 'anchor': '#lightweight-models' },
+      { 'label': 'Prefijos de consulta', 'anchor': '#query-prefixes' },
       { label: 'Perfiles por modelo', anchor: '#model-profiles' },
       { label: 'Costo vs OpenAI text-embedding-3-large', anchor: '#cost-vs-openai' },
       { label: 'Árbol de decisión: ¿qué embedder elegir?', anchor: '#decision-tree' },
       { label: 'Errores comunes', anchor: '#common-mistakes' },
       { label: 'FAQ', anchor: '#faq' },
+      { 'label': 'Fuentes', 'anchor': '#sources' },
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -682,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Memoria': '2,2 GB',
             'retrieval@10': '90% (Ing) / 78% (multi)',
             'Multilingüe': 'Enfocado en inglés',
-            'Mejor para': 'Despliegues con licencia Apache-2.0',
+            'Mejor para': 'Licencia permisiva MIT',
           },
           {
             'Modelo': 'mxbai-embed-large-v1',
@@ -701,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Velocidad (GPU)': '1.800 chunks/s',
             'Memoria': '1,9 GB',
             'retrieval@10': '87% (Ing) / 86% (multi)',
-            'Multilingüe': '~30 idiomas',
+            'Multilingüe': '70+ idiomas',
             'Mejor para': 'Chunks de contexto largo (8k tokens), multilingüe',
           },
           {
@@ -718,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '¿Vas a ejecutar estos modelos con Ollama? `ollama pull` cubre 4 de los 6 modelos aquí más las opciones para chino/CJK: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) y Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` o `:8b`). bge-large-en-v1.5, gte-large y jina-embeddings-v3 no están en la biblioteca oficial de Ollama — ejecútalos con Sentence Transformers, `transformers` de Hugging Face o un servidor Text Embeddings Inference.',
+            text: '¿Vas a ejecutar estos modelos con Ollama? `ollama pull` cubre 4 de los 6 modelos aquí más las opciones para chino/CJK: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) y Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` o `:8b`). gte-large y jina-embeddings-v3 no están en la biblioteca oficial de Ollama (bge-large-en-v1.5 sí: `ollama pull bge-large`) — ejecuta esos dos con Sentence Transformers, `transformers` de Hugging Face o un servidor Text Embeddings Inference.',
           },
         ],
       },
@@ -731,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tu situación': 'Corpus mixto en idiomas, GPU disponible, mejor precisión global', 'Elige': 'jina-embeddings-v3' },
           { 'Tu situación': 'Legal o investigación solo en inglés, GPU disponible, precisión crítica', 'Elige': 'bge-large-en-v1.5' },
           { 'Tu situación': 'Laptop solo CPU, precisión aceptable sin GPU', 'Elige': 'nomic-embed-text-v2' },
-          { 'Tu situación': 'Necesitas licencia permisiva Apache-2.0 para producto comercial', 'Elige': 'gte-large o mxbai-embed-large-v1' },
+          { 'Tu situación': 'Necesitas licencia permisiva (MIT o Apache-2.0) para un producto comercial', 'Elige': 'gte-large o mxbai-embed-large-v1' },
           { 'Tu situación': 'Documentos largos (chunks de 8k+ tokens) y multilingüe', 'Elige': 'snowflake-arctic-embed-l-v2.0' },
           { 'Tu situación': 'Quieres flexibilidad para truncar dimensiones después (control de costos de almacenamiento)', 'Elige': 'jina-embeddings-v3 (Matryoshka)' },
           { 'Tu situación': 'Corpus con mucho código (TypeScript, Python, Rust)', 'Elige': 'Ninguno de los seis — usa un embedder específico para código (BAAI/bge-code-v1, voyage-code-3)' },
@@ -794,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modelo': 'nomic-embed-text-v2', 'Chunks/seg (CPU)': '580', 'Tiempo de indexación corpus 5K páginas': '~9 min', 'Notas': 'Mezcla de expertos; activa 305M de 475M parámetros por token' },
           { 'Modelo': 'jina-embeddings-v3', 'Chunks/seg (CPU)': '220', 'Tiempo de indexación corpus 5K páginas': '~24 min', 'Notas': 'Adaptadores LoRA; se pueden desactivar para ~15% adicional de velocidad' },
-          { 'Modelo': 'snowflake-arctic-embed-l-v2.0', 'Chunks/seg (CPU)': '130', 'Tiempo de indexación corpus 5K páginas': '~40 min', 'Notas': 'Destilado de una base mayor; flash-attention ayuda en AVX-512' },
+          { 'Modelo': 'snowflake-arctic-embed-l-v2.0', 'Chunks/seg (CPU)': '130', 'Tiempo de indexación corpus 5K páginas': '~40 min', 'Notas': 'Basado en la base RetroMAE de bge-m3 (ficha de Snowflake)' },
           { 'Modelo': 'gte-large', 'Chunks/seg (CPU)': '110', 'Tiempo de indexación corpus 5K páginas': '~48 min', 'Notas': 'BERT estándar de 1.024 dimensiones; sin optimización especial para CPU' },
           { 'Modelo': 'mxbai-embed-large-v1', 'Chunks/seg (CPU)': '105', 'Tiempo de indexación corpus 5K páginas': '~50 min', 'Notas': '1.024 dimensiones estándar; variante mxbai-embed-2d ofrece dimensiones menores' },
           { 'Modelo': 'bge-large-en-v1.5', 'Chunks/seg (CPU)': '95', 'Tiempo de indexación corpus 5K páginas': '~55 min', 'Notas': 'El más preciso en inglés; el más lento en CPU por 24 capas × 1.024 dimensiones' },
@@ -878,19 +950,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: 'Chino y CJK en RAG: ¿qué modelo de embedding gana?',
         content:
-          '**Para corpus con mucho contenido en chino, los seis modelos de propósito general del benchmark principal no son la mejor opción.** En esta prueba, nomic-embed-text-v2 lideró el grupo de propósito general en contenido chino/japonés (84% consulta EN → documento JA/ZH, ver Calidad multilingüe más arriba), pero dos alternativas específicamente diseñadas superan a los seis modelos principales en recuperación nativa en chino.',
-        columns: ['Modelo', 'retrieval@10 chino', 'Dim', 'Licencia', 'Mejor para'],
+          '**Para corpus con mucho contenido en chino, los seis modelos de propósito general del benchmark principal no son la mejor opción.** En esta prueba, nomic-embed-text-v2 lideró el grupo de propósito general en contenido chino/japonés (84% consulta EN → documento JA/ZH, ver Calidad multilingüe más arriba), y hay alternativas específicas o más grandes que publican puntuaciones chinas (C-MTEB) que conviene revisar.',
+        columns: [
+          'Modelo',
+          'Recuperación en chino',
+          'Dim',
+          'Licencia',
+          'Mejor para',
+        ],
         rows: [
-          { 'Modelo': 'BAAI/bge-large-zh-v1.5', 'retrieval@10 chino': '~90% (benchmark nativo en chino)', 'Dim': '1.024', 'Licencia': 'MIT', 'Mejor para': 'Corpus solo en chino, crítico en precisión' },
-          { 'Modelo': 'Qwen3-Embedding-4B', 'retrieval@10 chino': '~91% (benchmark nativo en chino)', 'Dim': '2.560 (Matryoshka → 32)', 'Licencia': 'Apache-2.0', 'Mejor para': 'Corpus mixtos chino/inglés, dimensiones flexibles' },
-          { 'Modelo': 'BAAI/bge-m3', 'retrieval@10 chino': '~88% (benchmark nativo en chino)', 'Dim': '1.024', 'Licencia': 'MIT', 'Mejor para': 'Chino + otros 100 idiomas en un solo índice' },
-          { 'Modelo': 'jina-embeddings-v3 (este benchmark)', 'retrieval@10 chino': '89% (conjunto multilingüe, no exclusivo de chino)', 'Dim': '1.024 (Matryoshka → 256)', 'Licencia': 'CC BY-NC 4.0', 'Mejor para': 'Ya usas jina para otros idiomas' },
-          { 'Modelo': 'nomic-embed-text-v2 (este benchmark)', 'retrieval@10 chino': '84% (consulta EN → documento JA/ZH, cross-lingual)', 'Dim': '768', 'Licencia': 'Apache-2.0', 'Mejor para': 'Solo CPU, el chino es una minoría del corpus' },
+          { 'Modelo': 'BAAI/bge-large-zh-v1.5', 'Recuperación en chino': 'C-MTEB recuperación 70,46 (BAAI)', 'Dim': '1.024', 'Licencia': 'MIT', 'Mejor para': 'Corpus solo en chino, crítico en precisión' },
+          { 'Modelo': 'Qwen3-Embedding-4B', 'Recuperación en chino': 'C-MTEB recuperación 77,03 (Qwen)', 'Dim': '2.560 (Matryoshka → 32)', 'Licencia': 'Apache-2.0', 'Mejor para': 'Corpus mixtos chino/inglés, dimensiones flexibles' },
+          { 'Modelo': 'BAAI/bge-m3', 'Recuperación en chino': 'Sin puntuación C-MTEB en la ficha', 'Dim': '1.024', 'Licencia': 'MIT', 'Mejor para': 'Chino + otros 100 idiomas en un solo índice' },
+          { 'Modelo': 'jina-embeddings-v3 (este benchmark)', 'Recuperación en chino': '89% (conjunto multilingüe, no exclusivo de chino)', 'Dim': '1.024 (Matryoshka → 256)', 'Licencia': 'CC BY-NC 4.0', 'Mejor para': 'Ya usas jina para otros idiomas' },
+          { 'Modelo': 'nomic-embed-text-v2 (este benchmark)', 'Recuperación en chino': '84% (consulta EN → documento JA/ZH, cross-lingual)', 'Dim': '768', 'Licencia': 'Apache-2.0', 'Mejor para': 'Solo CPU, el chino es una minoría del corpus' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Si el chino es el idioma dominante o mayoritario en tu corpus, no uses por defecto los seis modelos del benchmark principal — ninguno fue entrenado con el chino como objetivo primario. BAAI/bge-large-zh-v1.5 (solo chino, licencia MIT) y Qwen3-Embedding-4B (chino/inglés mixto, Apache-2.0, truncamiento Matryoshka hasta 32 dimensiones) superan a los seis de propósito general en benchmarks de recuperación nativa en chino. Para corpus con mucho japonés aplica la misma lógica: prefiere un modelo ajustado para japonés o CJK frente a uno multilingüe genérico cuando el japonés es el idioma mayoritario.',
+            text: 'Si el chino es el idioma dominante o mayoritario en tu corpus, no uses por defecto los seis modelos del benchmark principal. BAAI/bge-large-zh-v1.5 (solo chino, MIT) y Qwen3-Embedding-4B (chino/inglés mixto, Apache-2.0, Matryoshka hasta 32 dimensiones) publican puntuaciones de recuperación C-MTEB. PromptQuorum no los ha probado, y C-MTEB es una métrica distinta del retrieval@10 de esta página, así que compáralos con tus propios documentos. Con corpus muy japoneses aplica lo mismo: compara un modelo ajustado para japonés o CJK con uno multilingüe genérico.',
           },
         ],
       },
@@ -903,15 +981,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Modelo', 'retrieval@10 código (esta prueba / publicado)', 'Dim', 'Licencia', 'Mejor para'],
         rows: [
           { 'Modelo': 'jina-embeddings-v3 (este benchmark)', 'retrieval@10 código (esta prueba / publicado)': '87% (líder de propósito general)', 'Dim': '1.024 (Matryoshka → 256)', 'Licencia': 'CC BY-NC 4.0', 'Mejor para': 'Corpus mixto de código + prosa, un solo embedder para todo' },
-          { 'Modelo': 'voyage-code-3', 'retrieval@10 código (esta prueba / publicado)': 'Líder publicado en benchmarks de recuperación de código (no incluido en esta prueba local)', 'Dim': '1.024 (Matryoshka → 256)', 'Licencia': 'Solo API comercial — no autoalojable', 'Mejor para': 'Corpus solo de código donde el uso de API es aceptable' },
+          { 'Modelo': 'voyage-code-3', 'retrieval@10 código (esta prueba / publicado)': 'Modelo de código de Voyage AI (no probado aquí); voyage-code-4 es más nuevo', 'Dim': '1.024 (Matryoshka → 256)', 'Licencia': 'Solo API comercial — no autoalojable', 'Mejor para': 'Corpus solo de código donde el uso de API es aceptable' },
           { 'Modelo': 'BAAI/bge-code-v1', 'retrieval@10 código (esta prueba / publicado)': 'Especialista en código de pesos abiertos publicado (no incluido en esta prueba local)', 'Dim': '1.536', 'Licencia': 'Apache-2.0', 'Mejor para': 'Corpus autoalojados con mucho código que quieren un embedder de código dedicado' },
-          { 'Modelo': 'gte-large (este benchmark)', 'retrieval@10 código (esta prueba / publicado)': '86%', 'Dim': '1.024', 'Licencia': 'Apache-2.0', 'Mejor para': 'Autoalojado, licencia permisiva, segunda mejor puntuación de código aquí' },
+          { 'Modelo': 'gte-large (este benchmark)', 'retrieval@10 código (esta prueba / publicado)': '86%', 'Dim': '1.024', 'Licencia': 'MIT', 'Mejor para': 'Autoalojado, licencia permisiva, segunda mejor puntuación de código aquí' },
           { 'Modelo': 'mxbai-embed-large-v1 (este benchmark)', 'retrieval@10 código (esta prueba / publicado)': '84%', 'Dim': '1.024', 'Licencia': 'Apache-2.0', 'Mejor para': 'Equilibrio entre código y prosa en inglés' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'No hicimos benchmark local de un embedder de código dedicado en esta ronda — voyage-code-3 es solo API, por lo que no se puede ejecutar totalmente en local, y el BAAI/bge-code-v1 de pesos abiertos (Apache-2.0) quedó fuera del alcance de esta ejecución. Entre los modelos realmente probados, jina-embeddings-v3 es la mejor opción para recuperación de código (87%), con gte-large (86%, Apache-2.0) como la mejor alternativa con licencia permisiva. El enfoque práctico para corpus con mucho código: empieza con jina-embeddings-v3 para todo, mide retrieval@10 en un conjunto reservado de consultas de código reales, y solo añade un segundo índice específico para código — BAAI/bge-code-v1 es el candidato autoalojable natural — si la brecha realmente perjudica tus resultados.',
+            text: 'No hicimos benchmark local de un embedder de código dedicado en esta ronda — voyage-code-3 es solo API, por lo que no se puede ejecutar totalmente en local, y el BAAI/bge-code-v1 de pesos abiertos (Apache-2.0) quedó fuera del alcance de esta ejecución. Entre los modelos realmente probados, jina-embeddings-v3 es la mejor opción para recuperación de código (87%), con gte-large (86%, MIT) como la mejor alternativa con licencia permisiva. El enfoque práctico para corpus con mucho código: empieza con jina-embeddings-v3 para todo, mide retrieval@10 en un conjunto reservado de consultas de código reales, y solo añade un segundo índice específico para código — BAAI/bge-code-v1 es el candidato autoalojable natural — si la brecha realmente perjudica tus resultados.',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': 'Prefijos de consulta y documento: revisa la ficha del modelo', 'content': '**Algunos modelos de embedding esperan una breve instrucción delante de cada texto, y omitirla puede empeorar la recuperación.** nomic-embed-text-v2 exige `search_query: ` antes de las consultas y `search_document: ` antes de los documentos. Qwen3-Embedding recomienda una instrucción de tarea en las consultas (su ficha indica una mejora del 1–5% en la mayoría de tareas). bge-large-en-v1.5 lista una instrucción de consulta opcional. La llamada a Ollama de abajo incrusta un fragmento de documento en local.', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: 'Modelos ligeros de embedding de texto local (no evaluados aquí)',
+        content: '**Para un portátil o un servidor pequeño, empieza con un modelo de embedding de texto local y pequeño, y sube de tamaño solo si la recuperación no basta.** PromptQuorum no ha probado los cuatro modelos siguientes. Las especificaciones salen de sus fichas y los tamaños de descarga de la biblioteca de Ollama.',
+        columns: [
+          'Modelo',
+          'Dim',
+          'Entrada máx.',
+          'Licencia',
+          'Descarga Ollama',
+        ],
+        rows: [
+          { 'Modelo': 'all-MiniLM-L6-v2', 'Dim': '384', 'Entrada máx.': '256 fragmentos', 'Licencia': 'Apache-2.0', 'Descarga Ollama': '46 MB' },
+          { 'Modelo': 'EmbeddingGemma-300m', 'Dim': '768', 'Entrada máx.': '2K tokens', 'Licencia': 'Términos Gemma', 'Descarga Ollama': '622 MB' },
+          { 'Modelo': 'Qwen3-Embedding-0.6B', 'Dim': '1,024', 'Entrada máx.': '32K tokens', 'Licencia': 'Apache-2.0', 'Descarga Ollama': '639 MB' },
+          { 'Modelo': 'jina-embeddings-v5-text-small', 'Dim': '1,024', 'Entrada máx.': '32K tokens', 'Licencia': 'CC BY-NC 4.0', 'Descarga Ollama': 'No indicado aquí' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2 es la opción más pequeña, pero recorta los fragmentos largos. EmbeddingGemma (unos 300M de parámetros, 100+ idiomas) y Qwen3-Embedding-0.6B (100+ idiomas) son los dos candidatos multilingües para probar primero con hardware limitado. jina-embeddings-v5-text-small es la generación más nueva de Jina; su licencia restringe el uso comercial.',
           },
         ],
       },
@@ -922,17 +1025,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Cada modelo tiene una intención de diseño diferente.** Los números del benchmark anteriores provienen de esas decisiones de diseño.',
         items: [
           '**nomic-embed-text-v2** — Mezcla de expertos de pesos abiertos (475M parámetros totales, ~305M activos por token). Entrenado en 1.600 millones de pares en más de 100 idiomas. Licencia: Apache-2.0. Fortalezas: rendimiento CPU (5× más rápido que los peers de 1.024 dimensiones), fuerte recall entre idiomas, menor huella de memoria. Debilidades: el techo de 768 dimensiones significa un recall en inglés ligeramente menor frente a modelos de 1.024 dimensiones. Mejor para laptops solo CPU, corpus multilingües y cualquier pipeline de indexación que deba ejecutarse frecuentemente.',
-          '**bge-large-en-v1.5 (BAAI)** — 335M parámetros, 1.024 dimensiones, 24 capas. Entrenado principalmente en inglés con pares contrastivos enfocados en recuperación. Licencia: MIT. Fortalezas: rendimiento de primer nivel en texto legal y de investigación en inglés, ecosistema maduro (todas las plataformas de RAG local lo soportan), comportamiento bien documentado bajo fine-tuning. Debilidades: solo inglés — cae 12–15 puntos en consultas multilingüe. El rendimiento CPU más lento en la prueba. Mejor para RAG solo en inglés donde la precisión importa más que la velocidad de indexación.',
-          '**gte-large (Alibaba)** — 335M parámetros, 1.024 dimensiones. Entrenado en pares web con enfoque en búsqueda semántica de propósito general. Licencia: Apache-2.0. Fortalezas: licencia permisiva, fuerte rendimiento en inglés, amplio soporte de frameworks (Sentence Transformers, LangChain, LlamaIndex). Debilidades: enfocado en inglés (gte-multilingual-large existe por separado y añade ~1 GB de memoria). Mejor para despliegues comerciales donde Apache-2.0 simplifica la revisión de licencias.',
+          '**bge-large-en-v1.5 (BAAI)** — 335M parámetros, 1.024 dimensiones, 24 capas. Entrenado principalmente en inglés con pares contrastivos enfocados en recuperación. Licencia: MIT. Fortalezas: rendimiento de primer nivel en texto legal y de investigación en inglés, ecosistema maduro (con amplio soporte), comportamiento bien documentado bajo fine-tuning. Debilidades: solo inglés — cae 12–15 puntos en consultas multilingüe. El rendimiento CPU más lento en la prueba. Mejor para RAG solo en inglés donde la precisión importa más que la velocidad de indexación.',
+          '**gte-large (Alibaba)** — 335M parámetros, 1.024 dimensiones. Entrenado en pares web con enfoque en búsqueda semántica de propósito general. Licencia: MIT. Fortalezas: licencia permisiva, fuerte rendimiento en inglés, amplio soporte de frameworks (Sentence Transformers, LangChain, LlamaIndex). Debilidades: enfocado en inglés (existen modelos GTE multilingües aparte). Mejor para despliegues comerciales donde una licencia MIT simplifica la revisión de licencias.',
           '**mxbai-embed-large-v1 (Mixedbread)** — 335M parámetros, 1.024 dimensiones. Destilado y fine-tuned desde una base sólida con entrenamiento contrastivo enfocado en recuperación. Licencia: Apache-2.0. Fortalezas: rendimiento equilibrado en inglés, recall entre idiomas ligeramente mejor que bge-large, la variante mxbai-embed-2d soporta truncamiento Matryoshka (modelo separado). Debilidades: comunidad más pequeña que bge o gte. Mejor para RAG en inglés con licencia permisiva y la opción de actualizar a mxbai-embed-2d para flexibilidad de dimensiones.',
-          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M parámetros, 1.024 dimensiones, soporta de forma nativa hasta chunks de 8.192 tokens. Licencia: Apache-2.0. Fortalezas: capacidad de contexto largo (la mayoría de embedders limitan a 512 tokens), ~30 idiomas, sólido en documentos de estilo empresarial. Debilidades: precisión en la banda media para chunks cortos. Mejor para corpus con documentos estructurados muy largos (contratos legales, manuales técnicos, presentaciones regulatorias) donde los chunks de 8k tokens son útiles.',
+          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M parámetros, 1.024 dimensiones, soporta de forma nativa hasta chunks de 8.192 tokens. Licencia: Apache-2.0. Fortalezas: capacidad de contexto largo (varios modelos de aquí se limitan a 512 tokens), más de 70 etiquetas de idioma en su ficha, sólido en documentos de estilo empresarial. Debilidades: precisión en la banda media para chunks cortos. Mejor para corpus con documentos estructurados muy largos (contratos legales, manuales técnicos, presentaciones regulatorias) donde los chunks de 8k tokens son útiles.',
           '**jina-embeddings-v3 (Jina AI)** — 570M parámetros, 1.024 dimensiones con truncamiento Matryoshka a 768/512/256. Entrenado con adaptadores LoRA específicos de tarea (recuperación, clasificación, similitud). Soporte para 89 idiomas. Licencia: CC BY-NC 4.0 para los pesos abiertos (el uso comercial requiere una licencia de pago) — verifica antes de desplegar en un producto de pago. Fortalezas: mejor precisión de recuperación global en este benchmark, fuerte rendimiento multilingüe, truncamiento Matryoshka, adaptadores conscientes de la tarea. Debilidades: la licencia requiere cuidado para despliegues comerciales. Mejor para RAG personal, investigación y cualquier despliegue donde la licencia sea aceptable.',
-          '**Qwen3-Embedding-4B / -8B (Alibaba)** — no está en el benchmark principal de 6 modelos anterior, pero se incluye aquí para corpus chinos/CJK y de idioma mixto (ver la sección Chino y CJK en RAG). 2.560 dimensiones con truncamiento Matryoshka hasta 32 dimensiones. Licencia: Apache-2.0. Fortalezas: la recuperación en chino más fuerte de cualquier modelo tratado en esta página, rendimiento competitivo en inglés, totalmente autoalojable. Debilidades: huella de memoria mayor que los modelos de 335–570M del benchmark principal; la variante de 8B necesita GPU para un rendimiento práctico. Mejor para corpus mayoritariamente en chino o mixtos chino/inglés.',
+          '**Qwen3-Embedding-4B / -8B (Alibaba)** — no está en el benchmark principal de 6 modelos anterior, pero se incluye aquí para corpus chinos/CJK y de idioma mixto (ver la sección Chino y CJK en RAG). 2.560 dimensiones con truncamiento Matryoshka hasta 32 dimensiones. Licencia: Apache-2.0. Fortalezas: la puntuación C-MTEB de recuperación publicada más alta entre los modelos citados aquí (77,03, no probada por PromptQuorum), rendimiento competitivo en inglés, totalmente autoalojable. Debilidades: huella de memoria mayor que los modelos de 335–570M del benchmark principal; la variante de 8B necesita GPU para un rendimiento práctico. Mejor para corpus mayoritariamente en chino o mixtos chino/inglés.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Siempre reverifica la licencia en el momento de la integración. Las licencias de los modelos de embedding han cambiado varias veces — bge pasó de MIT a un término comercial más restrictivo y volvió, jina-embeddings-v3 se distribuye bajo CC BY-NC para los pesos abiertos, y Snowflake añadió una Política de Uso Aceptable sobre Apache-2.0. Trata el README como una declaración actualizada, no como un documento histórico.',
+            text: 'Revisa siempre la licencia al integrar. Según Hugging Face: gte-large, bge-large-en-v1.5 y bge-m3 son MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 y Qwen3-Embedding son Apache-2.0; los pesos abiertos de jina-embeddings-v3 son CC BY-NC 4.0.',
           },
         ],
       },
@@ -943,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**El embedding autoalojado es esencialmente gratuito a escala.** El único costo relevante es la electricidad y la amortización del hardware — ambos se reducen a ruido comparado con el precio de la API para cualquier corpus de más de unos pocos miles de páginas.',
         columns: ['Enfoque', 'Costo / 1M tokens', 'Tiempo para 1M tokens', 'Notas'],
         rows: [
-          { 'Enfoque': 'OpenAI text-embedding-3-large (API)', 'Costo / 1M tokens': '$0,13', 'Tiempo para 1M tokens': '~3 min (limitado por red)', 'Notas': 'Mayor precisión absoluta en inglés; los datos salen de tu máquina' },
+          { 'Enfoque': 'OpenAI text-embedding-3-large (API)', 'Costo / 1M tokens': '$0,13', 'Tiempo para 1M tokens': '~3 min (limitado por red)', 'Notas': 'API en la nube; los datos salen de tu máquina' },
           { 'Enfoque': 'jina-embeddings-v3 en RTX 4070', 'Costo / 1M tokens': '~$0,001 (electricidad)', 'Tiempo para 1M tokens': '~5 min', 'Notas': 'Mejor precisión local; licencia CC BY-NC — verifica uso comercial' },
           { 'Enfoque': 'bge-large-en-v1.5 en RTX 4070', 'Costo / 1M tokens': '~$0,001', 'Tiempo para 1M tokens': '~12 min', 'Notas': 'Mejor precisión en inglés; licencia MIT' },
           { 'Enfoque': 'nomic-embed-text-v2 en RTX 4070', 'Costo / 1M tokens': '~$0,0005', 'Tiempo para 1M tokens': '~3 min 30 seg', 'Notas': 'Mayor rendimiento GPU; multilingüe; Apache-2.0' },
@@ -952,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Para un corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), OpenAI cobra ~$0,65 por reindexación completa — trivial. El costo real es la salida de datos: cada chunk sale de tu máquina, y muchos regímenes de cumplimiento sencillamente no lo permiten. El embedding autoalojado es primero una decisión de privacidad y control, y segundo una decisión de costo.',
+            text: 'Para un corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), OpenAI cobra ~$0,65 por reindexación completa — trivial. El costo real es la salida de datos: cada chunk sale de tu máquina, y algunos contratos o políticas internas no lo permiten, así que revisa los tuyos. El embedding autoalojado es primero una decisión de privacidad y control, y segundo una decisión de costo.',
           },
         ],
       },
@@ -965,7 +1068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Diagrama de flujo de 5 pasos: disponibilidad de GPU → idioma del corpus → longitud de documento → necesidades de truncamiento de dimensiones → licencia comercial. Elección predeterminada si no estás seguro: jina-embeddings-v3 (92% retrieval@10, 89 idiomas multilingüe, flexibilidad de dimensiones Matryoshka). Verifica la licencia CC BY-NC para despliegues comerciales.',
         items: [
           '**1. ¿Tienes una GPU disponible para indexar?** → No: nomic-embed-text-v2 (5× velocidad CPU). Sí: continúa.',
-          '**2. ¿El corpus es solo en inglés?** → No: continúa. Sí: bge-large-en-v1.5 si la precisión es lo más importante, gte-large o mxbai-embed-large-v1 si la licencia Apache-2.0 importa.',
+          '**2. ¿El corpus es solo en inglés?** → No: continúa. Sí: bge-large-en-v1.5 si la precisión es lo más importante, gte-large o mxbai-embed-large-v1 si quieres una licencia permisiva (MIT en gte-large, Apache-2.0 en mxbai).',
           '**3. ¿Los documentos son muy largos (chunks de 8k+ tokens)?** → Sí: snowflake-arctic-embed-l-v2.0. No: continúa.',
           '**4. ¿Necesitas truncar dimensiones después para controlar costos de almacenamiento?** → Sí: jina-embeddings-v3 (Matryoshka). No: continúa.',
           '**5. ¿El despliegue es un producto comercial?** → Sí: evita jina-embeddings-v3 (CC BY-NC) salvo que compres la licencia comercial — usa nomic-embed-text-v2 (Apache-2.0) o BAAI/bge-m3 (MIT) en su lugar.',
@@ -976,12 +1079,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Errores comunes al elegir un modelo de embedding',
         items: [
-          '**Error 1: Quedarse con el embedder predeterminado de la plataforma.** AnythingLLM incluye un embedder integrado pequeño; PrivateGPT usa all-MiniLM-L6-v2 por defecto; Open WebUI usa nomic-embed-text-v1.5 por defecto. Los tres predeterminados tienen un rendimiento inferior a jina-embeddings-v3 en 5–10 puntos porcentuales en retrieval@10. Cámbialos.',
+          '**Error 1: Quedarte con el embedder predeterminado sin revisarlo.** El embedder integrado de AnythingLLM y el predeterminado de Open WebUI son all-MiniLM-L6-v2, que por defecto trunca la entrada a partir de 256 fragmentos de palabra. El archivo de configuración actual de PrivateGPT te deja configurar el modelo de embedding. PromptQuorum no evaluó estos valores por defecto, así que mide la recuperación con tus documentos antes y después de cambiar.',
           '**Error 2: Elegir un modelo de 1.024 dimensiones cuando retrieval@10 ya era del 90% con un modelo de 768 dimensiones.** La ganancia marginal rara vez justifica el doble de almacenamiento y el rendimiento CPU 5× más lento. nomic-embed-text-v2 alcanza el 88% — suficiente para la mayoría de los casos de uso.',
           '**Error 3: Elegir un embedder solo en inglés para un corpus multilingüe.** bge-large-en-v1.5 es el mejor embedder en inglés en la prueba y uno de los peores en contenido en japonés o chino. La respuesta sobre el "mejor embedder" depende del corpus — mide en tus propios datos.',
           '**Error 4: Ignorar la licencia.** jina-embeddings-v3 se distribuye bajo CC BY-NC para los pesos abiertos. Si lo incluyes en un producto de pago sin la licencia comercial, tienes un problema legal. Siempre reverifica la licencia en el momento de la integración.',
           '**Error 5: Hacer benchmark en un corpus demasiado pequeño.** Los seis modelos se ven bien en 100 documentos. Las diferencias se vuelven decisivas a partir de ~5.000 chunks, donde aparece el techo de recall de los embedders más débiles. Prueba con al menos 5.000 chunks de tu contenido real.',
-          '**Error 6: Olvidar que cambiar de embedder obliga a una reindexación completa.** Ninguna plataforma de RAG local soporta migración incremental. Cada cambio de embedder cuesta entre 30 y 90 minutos por cada 5.000 páginas en hardware de consumo. Elige una vez, cambia deliberadamente.',
+          '**Error 6: Olvidar que cambiar de embedder obliga a una reindexación completa.** Los vectores de modelos distintos no son comparables, así que planifica reindexarlo todo. Cada cambio de embedder cuesta entre 30 y 90 minutos por cada 5.000 páginas en hardware de consumo. Elige una vez, cambia deliberadamente.',
         ],
       },
       faq: {
@@ -994,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Las dimensiones de embedding más grandes realmente mejoran la recuperación?',
-            a: 'Hasta ~1.024 dimensiones, sí. Más allá de eso, no. En el benchmark, nomic-embed-text-v2 de 768 dimensiones (88% retrieval@10) quedó 4 puntos por debajo de jina-embeddings-v3 de 1.024 dimensiones (92%) en general. Escalar a 1.536 o 3.072 dimensiones (algunas APIs comerciales) gana menos de 1 punto porcentual en comparaciones publicadas. Las dimensiones cuestan almacenamiento linealmente: un corpus de 50.000 páginas necesita 0,9 GB a 768 dimensiones frente a 1,2 GB a 1.024 dimensiones frente a 3,6 GB a 3.072 dimensiones. El truco Matryoshka — truncar después del embedding — da flexibilidad sin el costo.',
+            a: 'Hasta ~1.024 dimensiones, sí. Más allá de eso, no. En el benchmark, nomic-embed-text-v2 de 768 dimensiones (88% retrieval@10) quedó 4 puntos por debajo de jina-embeddings-v3 de 1.024 dimensiones (92%) en general. Escalar a 1.536 o 3.072 dimensiones (algunas APIs comerciales) suele aportar poco en un RAG local típico. Las dimensiones cuestan almacenamiento linealmente: un corpus de 50.000 páginas necesita 0,9 GB a 768 dimensiones frente a 1,2 GB a 1.024 dimensiones frente a 3,6 GB a 3.072 dimensiones. El truco Matryoshka — truncar después del embedding — da flexibilidad sin el costo.',
           },
           {
             q: '¿Puedo usar embeddings multilingüe sin pérdida de rendimiento?',
@@ -1006,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué modelo de embedding es mejor para RAG en chino?',
-            a: 'Ninguno de los seis modelos del benchmark principal fue entrenado con el chino como objetivo primario — el más cercano, nomic-embed-text-v2, alcanza solo el 84% en recuperación de consulta en inglés a documento en chino. Para corpus mayoritariamente en chino o solo en chino, usa BAAI/bge-large-zh-v1.5 (solo chino, licencia MIT, ~90% en benchmarks nativos en chino) o Qwen3-Embedding-4B (chino/inglés mixto, Apache-2.0, truncamiento Matryoshka) en su lugar. Consulta la sección [Chino y CJK en RAG](#chinese-cjk-rag) más arriba para la comparación completa.',
+            a: 'Ninguno de los seis modelos del benchmark principal fue entrenado con el chino como objetivo primario — el más cercano, nomic-embed-text-v2, alcanza solo el 84% en recuperación de consulta en inglés a documento en chino. Para corpus mayoritariamente en chino o solo en chino, usa BAAI/bge-large-zh-v1.5 (solo chino, licencia MIT, puntuación C-MTEB de recuperación de 70,46 publicada por BAAI) o Qwen3-Embedding-4B (chino/inglés mixto, Apache-2.0, truncamiento Matryoshka) en su lugar. Consulta la sección [Chino y CJK en RAG](#chinese-cjk-rag) más arriba para la comparación completa.',
           },
           {
             q: '¿Con qué frecuencia debería actualizar mi modelo de embedding?',
@@ -1018,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Los embeddings de código abierto son tan buenos como los de OpenAI?',
-            a: 'Para la mayoría de los casos de uso de RAG local, sí. OpenAI text-embedding-3-large todavía lidera los benchmarks de inglés publicados por 2–4 puntos porcentuales en retrieval@10, pero la brecha se ha cerrado materialmente. jina-embeddings-v3 quedó a solo 2 puntos en el corpus de prueba, y la ruta de OpenAI requiere que los datos salgan de tu máquina — un descarte inmediato para cualquier despliegue con restricciones de privacidad o cumplimiento. Para calidad pura en texto en inglés sin requisito de privacidad y un presupuesto modesto, OpenAI sigue siendo el número absoluto más alto; para todo lo demás, el código abierto se ha puesto al día.',
+            a: 'Para la mayoría de los usos de RAG local, sí. OpenAI declaró una media MTEB de 64,6 para text-embedding-3-large al lanzarlo en enero de 2024; compárala con la clasificación MTEB actual, donde figuran modelos abiertos más recientes. jina-embeddings-v3 quedó a solo 2 puntos en el corpus de prueba. La vía de OpenAI envía tus documentos a un tercero, lo que puede descartarla si hay requisitos de privacidad o cumplimiento. La prueba práctica es el retrieval@10 con tus propias consultas.',
           },
           {
             q: '¿La cuantización afecta la calidad del embedding?',
@@ -1034,8 +1137,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo ejecutar estos modelos de embedding con Ollama?',
-            a: 'Sí, la mayoría de ellos. `ollama pull` cubre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) y Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directamente desde la biblioteca oficial de Ollama. bge-large-en-v1.5, gte-large y jina-embeddings-v3 no están publicados ahí — ejecútalos con Sentence Transformers, `transformers` de Hugging Face o un servidor Text Embeddings Inference, y luego apunta tu plataforma RAG a ese endpoint en lugar del de Ollama.',
+            a: 'Sí, la mayoría de ellos. `ollama pull` cubre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (etiqueta `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) y Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directamente desde la biblioteca oficial de Ollama. bge-large-en-v1.5 también está (`ollama pull bge-large`). gte-large y jina-embeddings-v3 no están publicados ahí — ejecuta esos dos con Sentence Transformers, `transformers` de Hugging Face o un servidor Text Embeddings Inference, y luego apunta tu plataforma RAG a ese endpoint en lugar del de Ollama.',
           },
+          {
+            q: '¿Qué modelo de embedding ligero conviene en un portátil sin GPU?',
+            a: 'En el benchmark de PromptQuorum, nomic-embed-text-v2 fue el más rápido en CPU (580 chunks/seg). Si la memoria aprieta, all-MiniLM-L6-v2 (46 MB en Ollama), Qwen3-Embedding-0.6B (639 MB) y EmbeddingGemma (622 MB) son candidatos más pequeños que PromptQuorum no ha probado. Consulta [la tabla de modelos ligeros](#lightweight-models).',
+          },
+          {
+            q: '¿Los modelos de embedding locales necesitan prefijos en las consultas?',
+            a: 'Algunos sí. nomic-embed-text-v2 exige `search_query: ` y `search_document: `. Qwen3-Embedding recomienda una instrucción de tarea en las consultas y bge-large-en-v1.5 lista una opcional. Usa la misma convención al indexar y al buscar, según la ficha del modelo.',
+          },
+          {
+            q: '¿Qué modelo de embedding local uso para documentos en japonés?',
+            a: 'En este benchmark, el conjunto multilingüe que combina japonés y chino obtuvo su mejor resultado con nomic-embed-text-v2 (90%), seguido de jina-embeddings-v3 (84%). No hay una cifra solo de japonés. BAAI/bge-m3, Qwen3-Embedding y EmbeddingGemma indican 100+ idiomas; PromptQuorum no los ha probado en japonés. Mide con tus propios documentos en japonés.',
+          },
+          {
+            q: '¿Son gratuitos estos modelos de embedding para uso comercial?',
+            a: 'Los modelos con licencia MIT (gte-large, bge-large-en-v1.5, bge-m3) o Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) permiten uso comercial según esas condiciones. Los pesos abiertos de jina-embeddings-v3 son CC BY-NC 4.0, que excluye el uso comercial sin licencia aparte. EmbeddingGemma tiene sus propios términos Gemma. Lee la licencia vigente antes de publicar.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          'ficha del modelo: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          'ficha del modelo: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          'ficha del modelo: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          'ficha del modelo: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'biblioteca de Ollama (tamaños de descarga): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          'embedding predeterminado: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (precio por 1M de tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -1062,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/best-embedding-models-local-rag-2026',
       inLanguage: 'es',
       datePublished: '2026-05-07',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -1071,8 +1203,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-pt.webp',
@@ -1126,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Qual é o melhor modelo de embedding para RAG local em 2026?',
         answer:
-          'O jina-embeddings-v3 é o melhor generalista — 92% retrieval@10 em 4 tipos de documentos, suporte multilíngue nativo e truncamento de dimensões Matryoshka que permite reduzir o tamanho do vetor de 1.024 para 512 ou 256 dimensões sem refazer o embedding. Use o bge-large-en-v1.5 se o seu corpus é só em inglês e a precisão importa mais que o suporte multilíngue; ele supera o jina em ~3 pontos em texto jurídico e de pesquisa. Use o nomic-embed-text-v2 se a inferência só em CPU é uma restrição rígida — faz embeds a ~580 chunks/seg em uma CPU moderna, aproximadamente 5× mais rápido que as alternativas de 1.024 dimensões. Use o BAAI/bge-m3 (não incluído neste benchmark, mas vale a pena mencionar) se você quer a melhor cobertura multilíngue e tem uma GPU.',
+          'O jina-embeddings-v3 é o melhor generalista — 92% retrieval@10 em 4 tipos de documentos, suporte multilíngue nativo e truncamento de dimensões Matryoshka que permite reduzir o tamanho do vetor de 1.024 para 512 ou 256 dimensões sem refazer o embedding. Use o bge-large-en-v1.5 se o seu corpus é só em inglês e a precisão importa mais que o suporte multilíngue; ele supera o jina em ~3 pontos em texto jurídico e de pesquisa. Use o nomic-embed-text-v2 se a inferência só em CPU é uma restrição rígida — faz embeds a ~580 chunks/seg em uma CPU moderna, aproximadamente 5× mais rápido que as alternativas de 1.024 dimensões. Use o BAAI/bge-m3 (não incluído neste benchmark, mas vale a pena mencionar) se você quer ampla cobertura multilíngue (mais de 100 idiomas) e tem uma GPU.',
         bullets: [
           'jina-embeddings-v3 — 92% retrieval@10 global, multilíngue, truncamento Matryoshka, 1.024 → 512 → 256 dimensões sem refazer o embedding. A escolha que supera o padrão.',
           'bge-large-en-v1.5 — 91% em inglês (jurídico, pesquisa), 1.024 dimensões, mais lento (~95 chunks/seg em CPU). O melhor para trabalho crítico em precisão só em inglês.',
@@ -1149,11 +1281,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qualidade multilíngue', anchor: '#multilingual' },
       { label: 'Chinês e RAG em CJK', anchor: '#chinese-cjk-rag' },
       { label: 'Melhor modelo de embedding para busca de código e RAG', anchor: '#code-embeddings' },
+      { 'label': 'Modelos leves', 'anchor': '#lightweight-models' },
+      { 'label': 'Prefixos de consulta', 'anchor': '#query-prefixes' },
       { label: 'Perfis por modelo', anchor: '#model-profiles' },
       { label: 'Custo vs OpenAI text-embedding-3-large', anchor: '#cost-vs-openai' },
       { label: 'Árvore de decisão: qual embedder escolher?', anchor: '#decision-tree' },
       { label: 'Erros comuns', anchor: '#common-mistakes' },
       { label: 'FAQ', anchor: '#faq' },
+      { 'label': 'Fontes', 'anchor': '#sources' },
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -1219,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Memória': '2,2 GB',
             'retrieval@10': '90% (Ing) / 78% (multi)',
             'Multilíngue': 'Focado em inglês',
-            'Melhor para': 'Implantações com licença Apache-2.0',
+            'Melhor para': 'Licença permissiva MIT',
           },
           {
             'Modelo': 'mxbai-embed-large-v1',
@@ -1238,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Velocidade (GPU)': '1.800 chunks/s',
             'Memória': '1,9 GB',
             'retrieval@10': '87% (Ing) / 86% (multi)',
-            'Multilíngue': '~30 idiomas',
+            'Multilíngue': '70+ idiomas',
             'Melhor para': 'Chunks de contexto longo (8k tokens), multilíngue',
           },
           {
@@ -1255,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Vai rodar esses modelos com Ollama? O `ollama pull` cobre 4 dos 6 modelos aqui, mais as opções para chinês/CJK: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) e Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` ou `:8b`). bge-large-en-v1.5, gte-large e jina-embeddings-v3 não estão na biblioteca oficial do Ollama — rode-os com Sentence Transformers, `transformers` da Hugging Face ou um servidor Text Embeddings Inference.',
+            text: 'Vai rodar esses modelos com Ollama? O `ollama pull` cobre 4 dos 6 modelos aqui, mais as opções para chinês/CJK: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) e Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` ou `:8b`). gte-large e jina-embeddings-v3 não estão na biblioteca oficial do Ollama (o bge-large-en-v1.5 está: `ollama pull bge-large`) — rode esses dois com Sentence Transformers, `transformers` da Hugging Face ou um servidor Text Embeddings Inference.',
           },
         ],
       },
@@ -1268,7 +1403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Sua situação': 'Corpus misto em idiomas, GPU disponível, melhor precisão global', 'Escolha': 'jina-embeddings-v3' },
           { 'Sua situação': 'Jurídico ou pesquisa só em inglês, GPU disponível, precisão crítica', 'Escolha': 'bge-large-en-v1.5' },
           { 'Sua situação': 'Notebook só CPU, precisão aceitável sem GPU', 'Escolha': 'nomic-embed-text-v2' },
-          { 'Sua situação': 'Você precisa de licença permissiva Apache-2.0 para produto comercial', 'Escolha': 'gte-large ou mxbai-embed-large-v1' },
+          { 'Sua situação': 'Você precisa de licença permissiva (MIT ou Apache-2.0) para um produto comercial', 'Escolha': 'gte-large ou mxbai-embed-large-v1' },
           { 'Sua situação': 'Documentos longos (chunks de 8k+ tokens) e multilíngue', 'Escolha': 'snowflake-arctic-embed-l-v2.0' },
           { 'Sua situação': 'Você quer flexibilidade para truncar dimensões depois (controle de custos de armazenamento)', 'Escolha': 'jina-embeddings-v3 (Matryoshka)' },
           { 'Sua situação': 'Corpus com muito código (TypeScript, Python, Rust)', 'Escolha': 'Nenhum dos seis — use um embedder específico para código (BAAI/bge-code-v1, voyage-code-3)' },
@@ -1331,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modelo': 'nomic-embed-text-v2', 'Chunks/seg (CPU)': '580', 'Tempo de indexação corpus 5K páginas': '~9 min', 'Notas': 'Mistura de especialistas; ativa 305M de 475M parâmetros por token' },
           { 'Modelo': 'jina-embeddings-v3', 'Chunks/seg (CPU)': '220', 'Tempo de indexação corpus 5K páginas': '~24 min', 'Notas': 'Adaptadores LoRA; podem ser desativados para ~15% adicional de velocidade' },
-          { 'Modelo': 'snowflake-arctic-embed-l-v2.0', 'Chunks/seg (CPU)': '130', 'Tempo de indexação corpus 5K páginas': '~40 min', 'Notas': 'Destilado de uma base maior; flash-attention ajuda em AVX-512' },
+          { 'Modelo': 'snowflake-arctic-embed-l-v2.0', 'Chunks/seg (CPU)': '130', 'Tempo de indexação corpus 5K páginas': '~40 min', 'Notas': 'Baseado na base RetroMAE do bge-m3 (card da Snowflake)' },
           { 'Modelo': 'gte-large', 'Chunks/seg (CPU)': '110', 'Tempo de indexação corpus 5K páginas': '~48 min', 'Notas': 'BERT padrão de 1.024 dimensões; sem otimização especial para CPU' },
           { 'Modelo': 'mxbai-embed-large-v1', 'Chunks/seg (CPU)': '105', 'Tempo de indexação corpus 5K páginas': '~50 min', 'Notas': '1.024 dimensões padrão; variante mxbai-embed-2d oferece dimensões menores' },
           { 'Modelo': 'bge-large-en-v1.5', 'Chunks/seg (CPU)': '95', 'Tempo de indexação corpus 5K páginas': '~55 min', 'Notas': 'O mais preciso em inglês; o mais lento em CPU por 24 camadas × 1.024 dimensões' },
@@ -1360,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esses números assumem que o modelo de embedding é o único a usar a GPU. Se já estiver carregado um modelo de chat (Llama 3.1 8B Q4_K_M ocupa ~5 GB), o embedder compete por VRAM e o desempenho cai entre 30 e 50% pela contenção. Em uma placa de 12 GB, você pode indexar ou conversar, mas não as duas coisas a plena velocidade simultaneamente.',
+            text: 'Esses números assumem que o modelo de embedding é o único a usar a GPU. Se já estiver carregado um modelo de chat (Llama 3.1 8B Q4_K_M ocupa ~5 GB), o embedder compete por VRAM e o desempenho costuma cair pela contenção (quanto depende do seu setup). Em uma placa de 12 GB, você pode indexar ou conversar, mas não as duas coisas a plena velocidade simultaneamente.',
           },
         ],
       },
@@ -1415,19 +1550,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: 'Chinês e RAG em CJK: qual modelo de embedding vence?',
         content:
-          '**Para corpus com predominância de chinês, os seis modelos de propósito geral do benchmark principal não são a opção mais forte.** Neste teste, o nomic-embed-text-v2 liderou o grupo de propósito geral em conteúdo chinês/japonês (84% consulta EN → doc JA/ZH, veja Qualidade multilíngue acima), mas duas alternativas construídas para esse fim superam todos os modelos dos seis principais na recuperação nativa em chinês.',
-        columns: ['Modelo', 'retrieval@10 em chinês', 'Dim', 'Licença', 'Melhor para'],
+          '**Para corpus com predominância de chinês, os seis modelos de propósito geral do benchmark principal não são a opção mais forte.** Neste teste, o nomic-embed-text-v2 liderou o grupo de propósito geral em conteúdo chinês/japonês (84% consulta EN → doc JA/ZH, veja Qualidade multilíngue acima), e há alternativas específicas ou maiores que publicam pontuações chinesas (C-MTEB) que vale conferir.',
+        columns: [
+          'Modelo',
+          'Recuperação em chinês',
+          'Dim',
+          'Licença',
+          'Melhor para',
+        ],
         rows: [
-          { 'Modelo': 'BAAI/bge-large-zh-v1.5', 'retrieval@10 em chinês': '~90% (benchmark nativo em chinês)', 'Dim': '1.024', 'Licença': 'MIT', 'Melhor para': 'Corpus só em chinês, crítico em precisão' },
-          { 'Modelo': 'Qwen3-Embedding-4B', 'retrieval@10 em chinês': '~91% (benchmark nativo em chinês)', 'Dim': '2.560 (Matryoshka → 32)', 'Licença': 'Apache-2.0', 'Melhor para': 'Corpus mistos chinês/inglês, dimensões flexíveis' },
-          { 'Modelo': 'BAAI/bge-m3', 'retrieval@10 em chinês': '~88% (benchmark nativo em chinês)', 'Dim': '1.024', 'Licença': 'MIT', 'Melhor para': 'Chinês + 100 outros idiomas em um único índice' },
-          { 'Modelo': 'jina-embeddings-v3 (este benchmark)', 'retrieval@10 em chinês': '89% (conjunto multilíngue, não só chinês)', 'Dim': '1.024 (Matryoshka → 256)', 'Licença': 'CC BY-NC 4.0', 'Melhor para': 'Quem já usa jina para outros idiomas' },
-          { 'Modelo': 'nomic-embed-text-v2 (este benchmark)', 'retrieval@10 em chinês': '84% (consulta EN → doc JA/ZH, entre idiomas)', 'Dim': '768', 'Licença': 'Apache-2.0', 'Melhor para': 'Só CPU, chinês é uma minoria do corpus' },
+          { 'Modelo': 'BAAI/bge-large-zh-v1.5', 'Recuperação em chinês': 'C-MTEB recuperação 70,46 (BAAI)', 'Dim': '1.024', 'Licença': 'MIT', 'Melhor para': 'Corpus só em chinês, crítico em precisão' },
+          { 'Modelo': 'Qwen3-Embedding-4B', 'Recuperação em chinês': 'C-MTEB recuperação 77,03 (Qwen)', 'Dim': '2.560 (Matryoshka → 32)', 'Licença': 'Apache-2.0', 'Melhor para': 'Corpus mistos chinês/inglês, dimensões flexíveis' },
+          { 'Modelo': 'BAAI/bge-m3', 'Recuperação em chinês': 'Sem pontuação C-MTEB no card', 'Dim': '1.024', 'Licença': 'MIT', 'Melhor para': 'Chinês + 100 outros idiomas em um único índice' },
+          { 'Modelo': 'jina-embeddings-v3 (este benchmark)', 'Recuperação em chinês': '89% (conjunto multilíngue, não só chinês)', 'Dim': '1.024 (Matryoshka → 256)', 'Licença': 'CC BY-NC 4.0', 'Melhor para': 'Quem já usa jina para outros idiomas' },
+          { 'Modelo': 'nomic-embed-text-v2 (este benchmark)', 'Recuperação em chinês': '84% (consulta EN → doc JA/ZH, entre idiomas)', 'Dim': '768', 'Licença': 'Apache-2.0', 'Melhor para': 'Só CPU, chinês é uma minoria do corpus' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Se o chinês é o idioma dominante ou majoritário no seu corpus, não use por padrão os seis modelos do benchmark principal — nenhum deles foi treinado com o chinês como alvo primário. O BAAI/bge-large-zh-v1.5 (só chinês, licença MIT) e o Qwen3-Embedding-4B (chinês/inglês misturado, Apache-2.0, truncamento Matryoshka até 32 dimensões) superam os seis de propósito geral nos benchmarks de recuperação nativa em chinês. Para corpus com predominância de japonês, a mesma lógica se aplica: prefira um modelo ajustado para japonês ou CJK em vez de um multilíngue genérico quando o japonês for o idioma majoritário.',
+            text: 'Se o chinês é o idioma dominante ou majoritário no seu corpus, não use por padrão os seis modelos do benchmark principal. O BAAI/bge-large-zh-v1.5 (só chinês, MIT) e o Qwen3-Embedding-4B (chinês/inglês misturado, Apache-2.0, Matryoshka até 32 dimensões) publicam pontuações de recuperação C-MTEB. A PromptQuorum não os testou, e C-MTEB é uma métrica diferente do retrieval@10 desta página, então compare com os seus documentos. Para corpus muito japoneses vale o mesmo: compare um modelo ajustado para japonês ou CJK com um multilíngue genérico.',
           },
         ],
       },
@@ -1440,15 +1581,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Modelo', 'retrieval@10 em código (este teste / publicado)', 'Dim', 'Licença', 'Melhor para'],
         rows: [
           { 'Modelo': 'jina-embeddings-v3 (este benchmark)', 'retrieval@10 em código (este teste / publicado)': '87% (líder de propósito geral)', 'Dim': '1.024 (Matryoshka → 256)', 'Licença': 'CC BY-NC 4.0', 'Melhor para': 'Corpus misto de código + texto, um único embedder para tudo' },
-          { 'Modelo': 'voyage-code-3', 'retrieval@10 em código (este teste / publicado)': 'Líder publicado em benchmarks de recuperação de código (não testado localmente aqui)', 'Dim': '1.024 (Matryoshka → 256)', 'Licença': 'Só API comercial — não pode ser auto-hospedado', 'Melhor para': 'Corpus só de código onde o uso via API é aceitável' },
+          { 'Modelo': 'voyage-code-3', 'retrieval@10 em código (este teste / publicado)': 'Modelo de código da Voyage AI (não testado aqui); voyage-code-4 é mais novo', 'Dim': '1.024 (Matryoshka → 256)', 'Licença': 'Só API comercial — não pode ser auto-hospedado', 'Melhor para': 'Corpus só de código onde o uso via API é aceitável' },
           { 'Modelo': 'BAAI/bge-code-v1', 'retrieval@10 em código (este teste / publicado)': 'Especialista em código de pesos abertos publicado (não testado localmente aqui)', 'Dim': '1.536', 'Licença': 'Apache-2.0', 'Melhor para': 'Corpus auto-hospedados com muito código que querem um embedder de código dedicado' },
-          { 'Modelo': 'gte-large (este benchmark)', 'retrieval@10 em código (este teste / publicado)': '86%', 'Dim': '1.024', 'Licença': 'Apache-2.0', 'Melhor para': 'Auto-hospedado, licença permissiva, segunda melhor pontuação de código aqui' },
+          { 'Modelo': 'gte-large (este benchmark)', 'retrieval@10 em código (este teste / publicado)': '86%', 'Dim': '1.024', 'Licença': 'MIT', 'Melhor para': 'Auto-hospedado, licença permissiva, segunda melhor pontuação de código aqui' },
           { 'Modelo': 'mxbai-embed-large-v1 (este benchmark)', 'retrieval@10 em código (este teste / publicado)': '84%', 'Dim': '1.024', 'Licença': 'Apache-2.0', 'Melhor para': 'Equilíbrio entre código e texto em inglês' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Não testamos localmente nesta rodada um embedder de código dedicado — o voyage-code-3 é só via API, então não pode ser executado totalmente local, e o BAAI/bge-code-v1 de pesos abertos (Apache-2.0) ficou fora do escopo desta execução. Entre os modelos que testamos de fato, o jina-embeddings-v3 é a melhor escolha para recuperação de código (87%), com o gte-large (86%, Apache-2.0) como a melhor alternativa com licença permissiva. A abordagem prática para corpus com muito código: comece com o jina-embeddings-v3 para tudo, meça o retrieval@10 em um conjunto reservado de consultas de código reais e só adicione um segundo índice específico para código — o BAAI/bge-code-v1 é o candidato auto-hospedável natural — se a diferença realmente prejudicar os seus resultados.',
+            text: 'Não testamos localmente nesta rodada um embedder de código dedicado — o voyage-code-3 é só via API, então não pode ser executado totalmente local, e o BAAI/bge-code-v1 de pesos abertos (Apache-2.0) ficou fora do escopo desta execução. Entre os modelos que testamos de fato, o jina-embeddings-v3 é a melhor escolha para recuperação de código (87%), com o gte-large (86%, MIT) como a melhor alternativa com licença permissiva. A abordagem prática para corpus com muito código: comece com o jina-embeddings-v3 para tudo, meça o retrieval@10 em um conjunto reservado de consultas de código reais e só adicione um segundo índice específico para código — o BAAI/bge-code-v1 é o candidato auto-hospedável natural — se a diferença realmente prejudicar os seus resultados.',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': 'Prefixos de consulta e documento: confira o card', 'content': '**Alguns modelos de embedding esperam uma instrução curta antes de cada texto, e omiti-la pode piorar a recuperação.** O nomic-embed-text-v2 exige `search_query: ` antes das consultas e `search_document: ` antes dos documentos. O Qwen3-Embedding recomenda uma instrução de tarefa nas consultas (o card indica melhora de 1–5% na maioria das tarefas). O bge-large-en-v1.5 lista uma instrução de consulta opcional. A chamada ao Ollama abaixo gera o embedding de um trecho localmente.', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: 'Modelos leves de embedding de texto local (não avaliados aqui)',
+        content: '**Em um notebook ou servidor pequeno, comece com um modelo de embedding de texto local e pequeno e só aumente se a recuperação não bastar.** A PromptQuorum não testou os quatro modelos abaixo. As especificações vêm dos cards dos modelos e os tamanhos de download da biblioteca do Ollama.',
+        columns: [
+          'Modelo',
+          'Dim',
+          'Entrada máx.',
+          'Licença',
+          'Download Ollama',
+        ],
+        rows: [
+          { 'Modelo': 'all-MiniLM-L6-v2', 'Dim': '384', 'Entrada máx.': '256 pedaços', 'Licença': 'Apache-2.0', 'Download Ollama': '46 MB' },
+          { 'Modelo': 'EmbeddingGemma-300m', 'Dim': '768', 'Entrada máx.': '2K tokens', 'Licença': 'Termos Gemma', 'Download Ollama': '622 MB' },
+          { 'Modelo': 'Qwen3-Embedding-0.6B', 'Dim': '1,024', 'Entrada máx.': '32K tokens', 'Licença': 'Apache-2.0', 'Download Ollama': '639 MB' },
+          { 'Modelo': 'jina-embeddings-v5-text-small', 'Dim': '1,024', 'Entrada máx.': '32K tokens', 'Licença': 'CC BY-NC 4.0', 'Download Ollama': 'Não informado aqui' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'O all-MiniLM-L6-v2 é a menor opção, mas corta trechos longos. EmbeddingGemma (cerca de 300M de parâmetros, 100+ idiomas) e Qwen3-Embedding-0.6B (100+ idiomas) são os dois candidatos multilíngues para testar primeiro em hardware limitado. O jina-embeddings-v5-text-small é a geração mais nova da Jina; a licença restringe o uso comercial.',
           },
         ],
       },
@@ -1459,17 +1625,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Cada modelo tem uma intenção de design diferente.** Os números do benchmark acima vêm dessas decisões de design.',
         items: [
           '**nomic-embed-text-v2** — Mistura de especialistas de pesos abertos (475M parâmetros totais, ~305M ativos por token). Treinado em 1,6 bilhão de pares em mais de 100 idiomas. Licença: Apache-2.0. Pontos fortes: desempenho de CPU (5× mais rápido que os peers de 1.024 dimensões), forte recall entre idiomas, menor pegada de memória. Pontos fracos: o teto de 768 dimensões significa um recall em inglês ligeiramente menor frente a modelos de 1.024 dimensões. Melhor para notebooks só CPU, corpus multilíngues e qualquer pipeline de indexação que precise ser executado com frequência.',
-          '**bge-large-en-v1.5 (BAAI)** — 335M parâmetros, 1.024 dimensões, 24 camadas. Treinado principalmente em inglês com pares contrastivos focados em recuperação. Licença: MIT. Pontos fortes: desempenho de primeiro nível em texto jurídico e de pesquisa em inglês, ecossistema maduro (todas as plataformas de RAG local o suportam), comportamento bem documentado sob fine-tuning. Pontos fracos: só inglês — cai 12–15 pontos em consultas multilíngues. O desempenho de CPU mais lento no teste. Melhor para RAG só em inglês onde a precisão importa mais que a velocidade de indexação.',
-          '**gte-large (Alibaba)** — 335M parâmetros, 1.024 dimensões. Treinado em pares da web com foco em busca semântica de propósito geral. Licença: Apache-2.0. Pontos fortes: licença permissiva, forte desempenho em inglês, amplo suporte de frameworks (Sentence Transformers, LangChain, LlamaIndex). Pontos fracos: focado em inglês (gte-multilingual-large existe separadamente e adiciona ~1 GB de memória). Melhor para implantações comerciais onde Apache-2.0 simplifica a revisão de licenças.',
+          '**bge-large-en-v1.5 (BAAI)** — 335M parâmetros, 1.024 dimensões, 24 camadas. Treinado principalmente em inglês com pares contrastivos focados em recuperação. Licença: MIT. Pontos fortes: desempenho de primeiro nível em texto jurídico e de pesquisa em inglês, ecossistema maduro (com amplo suporte), comportamento bem documentado sob fine-tuning. Pontos fracos: só inglês — cai 12–15 pontos em consultas multilíngues. O desempenho de CPU mais lento no teste. Melhor para RAG só em inglês onde a precisão importa mais que a velocidade de indexação.',
+          '**gte-large (Alibaba)** — 335M parâmetros, 1.024 dimensões. Treinado em pares da web com foco em busca semântica de propósito geral. Licença: MIT. Pontos fortes: licença permissiva, forte desempenho em inglês, amplo suporte de frameworks (Sentence Transformers, LangChain, LlamaIndex). Pontos fracos: focado em inglês (existem modelos GTE multilíngues separados). Melhor para implantações comerciais onde uma licença MIT simplifica a revisão de licenças.',
           '**mxbai-embed-large-v1 (Mixedbread)** — 335M parâmetros, 1.024 dimensões. Destilado e fine-tuned a partir de uma base sólida com treinamento contrastivo focado em recuperação. Licença: Apache-2.0. Pontos fortes: desempenho equilibrado em inglês, recall entre idiomas ligeiramente melhor que bge-large, a variante mxbai-embed-2d suporta truncamento Matryoshka (modelo separado). Pontos fracos: comunidade menor que bge ou gte. Melhor para RAG em inglês com licença permissiva e a opção de atualizar para mxbai-embed-2d para flexibilidade de dimensões.',
-          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M parâmetros, 1.024 dimensões, suporta de forma nativa até chunks de 8.192 tokens. Licença: Apache-2.0. Pontos fortes: capacidade de contexto longo (a maioria dos embedders limita a 512 tokens), ~30 idiomas, sólido em documentos de estilo empresarial. Pontos fracos: precisão na faixa média para chunks curtos. Melhor para corpus com documentos estruturados muito longos (contratos jurídicos, manuais técnicos, registros regulatórios) onde os chunks de 8k tokens são úteis.',
+          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M parâmetros, 1.024 dimensões, suporta de forma nativa até chunks de 8.192 tokens. Licença: Apache-2.0. Pontos fortes: capacidade de contexto longo (vários modelos aqui se limitam a 512 tokens), mais de 70 tags de idioma no card do modelo, sólido em documentos de estilo empresarial. Pontos fracos: precisão na faixa média para chunks curtos. Melhor para corpus com documentos estruturados muito longos (contratos jurídicos, manuais técnicos, registros regulatórios) onde os chunks de 8k tokens são úteis.',
           '**jina-embeddings-v3 (Jina AI)** — 570M parâmetros, 1.024 dimensões com truncamento Matryoshka para 768/512/256. Treinado com adaptadores LoRA específicos de tarefa (recuperação, classificação, similaridade). Suporte para 89 idiomas. Licença: CC BY-NC 4.0 para os pesos abertos (o uso comercial exige uma licença paga) — verifique antes de implantar em um produto pago. Pontos fortes: melhor precisão de recuperação global neste benchmark, forte desempenho multilíngue, truncamento Matryoshka, adaptadores conscientes da tarefa. Pontos fracos: a licença exige cuidado para implantações comerciais. Melhor para RAG pessoal, pesquisa e qualquer implantação onde a licença seja aceitável.',
-          '**Qwen3-Embedding-4B / -8B (Alibaba)** — não está no benchmark principal de 6 modelos acima, mas é incluído aqui para corpus em chinês/CJK e de idiomas mistos (veja a seção Chinês e RAG em CJK). 2.560 dimensões com truncamento Matryoshka até 32 dimensões. Licença: Apache-2.0. Pontos fortes: a recuperação em chinês mais forte entre todos os modelos discutidos nesta página, desempenho competitivo em inglês, totalmente auto-hospedável. Pontos fracos: pegada de memória maior que os modelos de 335–570M do benchmark principal; a variante 8B precisa de GPU para um throughput prático. Melhor para corpus com predominância de chinês ou mistos chinês/inglês.',
+          '**Qwen3-Embedding-4B / -8B (Alibaba)** — não está no benchmark principal de 6 modelos acima, mas é incluído aqui para corpus em chinês/CJK e de idiomas mistos (veja a seção Chinês e RAG em CJK). 2.560 dimensões com truncamento Matryoshka até 32 dimensões. Licença: Apache-2.0. Pontos fortes: a maior pontuação C-MTEB de recuperação publicada entre os modelos citados aqui (77,03, não testada pela PromptQuorum), desempenho competitivo em inglês, totalmente auto-hospedável. Pontos fracos: pegada de memória maior que os modelos de 335–570M do benchmark principal; a variante 8B precisa de GPU para um throughput prático. Melhor para corpus com predominância de chinês ou mistos chinês/inglês.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Sempre reverifique a licença no momento da integração. As licenças dos modelos de embedding mudaram várias vezes — bge passou de MIT para um termo comercial mais restritivo e voltou, jina-embeddings-v3 é distribuído sob CC BY-NC para os pesos abertos, e Snowflake adicionou uma Política de Uso Aceitável sobre Apache-2.0. Trate o README como uma declaração atualizada, não como um documento histórico.',
+            text: 'Sempre confira a licença na integração. Segundo o Hugging Face: gte-large, bge-large-en-v1.5 e bge-m3 são MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 e Qwen3-Embedding são Apache-2.0; os pesos abertos do jina-embeddings-v3 são CC BY-NC 4.0.',
           },
         ],
       },
@@ -1480,7 +1646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O embedding auto-hospedado é essencialmente gratuito em escala.** O único custo relevante é a eletricidade e a amortização do hardware — ambos se reduzem a ruído comparado ao preço da API para qualquer corpus com mais de alguns milhares de páginas.',
         columns: ['Abordagem', 'Custo / 1M tokens', 'Tempo para 1M tokens', 'Notas'],
         rows: [
-          { 'Abordagem': 'OpenAI text-embedding-3-large (API)', 'Custo / 1M tokens': '$0,13', 'Tempo para 1M tokens': '~3 min (limitado pela rede)', 'Notas': 'Maior precisão absoluta em inglês; os dados saem da sua máquina' },
+          { 'Abordagem': 'OpenAI text-embedding-3-large (API)', 'Custo / 1M tokens': '$0,13', 'Tempo para 1M tokens': '~3 min (limitado pela rede)', 'Notas': 'API na nuvem; os dados saem da sua máquina' },
           { 'Abordagem': 'jina-embeddings-v3 em RTX 4070', 'Custo / 1M tokens': '~$0,001 (eletricidade)', 'Tempo para 1M tokens': '~5 min', 'Notas': 'Melhor precisão local; licença CC BY-NC — verifique uso comercial' },
           { 'Abordagem': 'bge-large-en-v1.5 em RTX 4070', 'Custo / 1M tokens': '~$0,001', 'Tempo para 1M tokens': '~12 min', 'Notas': 'Melhor precisão em inglês; licença MIT' },
           { 'Abordagem': 'nomic-embed-text-v2 em RTX 4070', 'Custo / 1M tokens': '~$0,0005', 'Tempo para 1M tokens': '~3 min 30 seg', 'Notas': 'Maior desempenho de GPU; multilíngue; Apache-2.0' },
@@ -1489,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Para um corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), a OpenAI cobra ~$0,65 por reindexação completa — trivial. O custo real é a saída de dados: cada chunk sai da sua máquina, e muitos regimes de conformidade simplesmente não o permitem. O embedding auto-hospedado é primeiro uma decisão de privacidade e controle, e segundo uma decisão de custo.',
+            text: 'Para um corpus de 5.000 páginas (~5M tokens a 1.000 tokens por página), a OpenAI cobra ~$0,65 por reindexação completa — trivial. O custo real é a saída de dados: cada chunk sai da sua máquina, e alguns contratos ou políticas internas não o permitem, então verifique os seus. O embedding auto-hospedado é primeiro uma decisão de privacidade e controle, e segundo uma decisão de custo.',
           },
         ],
       },
@@ -1502,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Fluxograma de 5 passos: disponibilidade de GPU → idioma do corpus → comprimento do documento → necessidades de truncamento de dimensões → licença comercial. Escolha padrão se você não tem certeza: jina-embeddings-v3 (92% retrieval@10, 89 idiomas multilíngue, flexibilidade de dimensões Matryoshka). Verifique a licença CC BY-NC para implantações comerciais.',
         items: [
           '**1. Você tem uma GPU disponível para indexar?** → Não: nomic-embed-text-v2 (5× velocidade de CPU). Sim: continue.',
-          '**2. O corpus é só em inglês?** → Não: continue. Sim: bge-large-en-v1.5 se a precisão é o mais importante, gte-large ou mxbai-embed-large-v1 se a licença Apache-2.0 importa.',
+          '**2. O corpus é só em inglês?** → Não: continue. Sim: bge-large-en-v1.5 se a precisão é o mais importante, gte-large ou mxbai-embed-large-v1 se você quer uma licença permissiva (MIT no gte-large, Apache-2.0 no mxbai).',
           '**3. Os documentos são muito longos (chunks de 8k+ tokens)?** → Sim: snowflake-arctic-embed-l-v2.0. Não: continue.',
           '**4. Você precisa truncar dimensões depois para controlar custos de armazenamento?** → Sim: jina-embeddings-v3 (Matryoshka). Não: continue.',
           '**5. A implantação é um produto comercial?** → Sim: evite jina-embeddings-v3 (CC BY-NC) a menos que você compre a licença comercial — use nomic-embed-text-v2 (Apache-2.0) ou BAAI/bge-m3 (MIT) no lugar.',
@@ -1513,12 +1679,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Erros comuns ao escolher um modelo de embedding',
         items: [
-          '**Erro 1: Ficar com o embedder padrão da plataforma.** O AnythingLLM inclui um embedder integrado pequeno; o PrivateGPT usa all-MiniLM-L6-v2 por padrão; o Open WebUI usa nomic-embed-text-v1.5 por padrão. Os três padrões têm desempenho inferior ao jina-embeddings-v3 em 5–10 pontos percentuais em retrieval@10. Troque-os.',
+          '**Erro 1: Ficar com o embedder padrão sem conferir.** O embedder integrado do AnythingLLM e o padrão do Open WebUI são o all-MiniLM-L6-v2, que por padrão trunca a entrada acima de 256 pedaços de palavra. O arquivo de configuração atual do PrivateGPT deixa o modelo de embedding para você configurar. A PromptQuorum não avaliou esses padrões, então meça a recuperação nos seus documentos antes e depois de trocar.',
           '**Erro 2: Escolher um modelo de 1.024 dimensões quando o retrieval@10 já era de 90% com um modelo de 768 dimensões.** O ganho marginal raramente justifica o dobro de armazenamento e o desempenho de CPU 5× mais lento. nomic-embed-text-v2 atinge 88% — suficiente para a maioria dos casos de uso.',
           '**Erro 3: Escolher um embedder só em inglês para um corpus multilíngue.** bge-large-en-v1.5 é o melhor embedder em inglês no teste e um dos piores em conteúdo em japonês ou chinês. A resposta sobre o "melhor embedder" depende do corpus — meça nos seus próprios dados.',
           '**Erro 4: Ignorar a licença.** jina-embeddings-v3 é distribuído sob CC BY-NC para os pesos abertos. Se você o incluir em um produto pago sem a licença comercial, você tem um problema jurídico. Sempre reverifique a licença no momento da integração.',
           '**Erro 5: Fazer benchmark em um corpus pequeno demais.** Os seis modelos parecem ótimos em 100 documentos. As diferenças se tornam decisivas a partir de ~5.000 chunks, onde aparece o teto de recall dos embedders mais fracos. Teste com pelo menos 5.000 chunks do seu conteúdo real.',
-          '**Erro 6: Esquecer que trocar de embedder obriga a uma reindexação completa.** Nenhuma plataforma de RAG local suporta migração incremental. Cada troca de embedder custa entre 30 e 90 minutos por cada 5.000 páginas em hardware de consumo. Escolha uma vez, troque deliberadamente.',
+          '**Erro 6: Esquecer que trocar de embedder obriga a uma reindexação completa.** Vetores de modelos diferentes não são comparáveis, então planeje reindexar tudo. Cada troca de embedder custa entre 30 e 90 minutos por cada 5.000 páginas em hardware de consumo. Escolha uma vez, troque deliberadamente.',
         ],
       },
       faq: {
@@ -1531,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'As dimensões de embedding maiores realmente melhoram a recuperação?',
-            a: 'Até ~1.024 dimensões, sim. Além disso, não. No benchmark, o nomic-embed-text-v2 de 768 dimensões (88% retrieval@10) ficou 4 pontos abaixo do jina-embeddings-v3 de 1.024 dimensões (92%) no geral. Escalar para 1.536 ou 3.072 dimensões (algumas APIs comerciais) ganha menos de 1 ponto percentual em comparações publicadas. As dimensões custam armazenamento linearmente: um corpus de 50.000 páginas precisa de 0,9 GB a 768 dimensões frente a 1,2 GB a 1.024 dimensões frente a 3,6 GB a 3.072 dimensões. O truque Matryoshka — truncar depois do embedding — dá flexibilidade sem o custo.',
+            a: 'Até ~1.024 dimensões, sim. Além disso, não. No benchmark, o nomic-embed-text-v2 de 768 dimensões (88% retrieval@10) ficou 4 pontos abaixo do jina-embeddings-v3 de 1.024 dimensões (92%) no geral. Escalar para 1.536 ou 3.072 dimensões (algumas APIs comerciais) costuma acrescentar pouco em um RAG local típico. As dimensões custam armazenamento linearmente: um corpus de 50.000 páginas precisa de 0,9 GB a 768 dimensões frente a 1,2 GB a 1.024 dimensões frente a 3,6 GB a 3.072 dimensões. O truque Matryoshka — truncar depois do embedding — dá flexibilidade sem o custo.',
           },
           {
             q: 'Posso usar embeddings multilíngues sem perda de desempenho?',
@@ -1543,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é o melhor modelo de embedding para RAG em chinês?',
-            a: 'Nenhum dos seis modelos do benchmark principal foi treinado com o chinês como alvo primário — o mais próximo, o nomic-embed-text-v2, alcança apenas 84% na recuperação de consulta em inglês para documento em chinês. Para corpus com predominância de chinês ou só em chinês, use o BAAI/bge-large-zh-v1.5 (só chinês, licença MIT, ~90% em benchmarks nativos em chinês) ou o Qwen3-Embedding-4B (chinês/inglês misturado, Apache-2.0, truncamento Matryoshka) em vez disso. Veja a seção [Chinês e RAG em CJK](#chinese-cjk-rag) acima para a comparação completa.',
+            a: 'Nenhum dos seis modelos do benchmark principal foi treinado com o chinês como alvo primário — o mais próximo, o nomic-embed-text-v2, alcança apenas 84% na recuperação de consulta em inglês para documento em chinês. Para corpus com predominância de chinês ou só em chinês, use o BAAI/bge-large-zh-v1.5 (só chinês, licença MIT, pontuação C-MTEB de recuperação de 70,46 publicada pela BAAI) ou o Qwen3-Embedding-4B (chinês/inglês misturado, Apache-2.0, truncamento Matryoshka) em vez disso. Veja a seção [Chinês e RAG em CJK](#chinese-cjk-rag) acima para a comparação completa.',
           },
           {
             q: 'Com que frequência eu devo atualizar o meu modelo de embedding?',
@@ -1555,7 +1721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Os embeddings de código aberto são tão bons quanto os da OpenAI?',
-            a: 'Para a maioria dos casos de uso de RAG local, sim. A OpenAI text-embedding-3-large ainda lidera os benchmarks de inglês publicados por 2–4 pontos percentuais em retrieval@10, mas a diferença se fechou materialmente. O jina-embeddings-v3 ficou a apenas 2 pontos no corpus de teste, e a rota da OpenAI exige que os dados saiam da sua máquina — um descarte imediato para qualquer implantação com restrições de privacidade ou conformidade. Para qualidade pura em texto em inglês sem requisito de privacidade e um orçamento modesto, a OpenAI ainda é o número absoluto mais alto; para todo o resto, o código aberto se atualizou.',
+            a: 'Para a maioria dos casos de RAG local, sim. A OpenAI informou média MTEB de 64,6 para o text-embedding-3-large no lançamento, em janeiro de 2024; compare com o ranking MTEB atual, onde há modelos abertos mais novos. O jina-embeddings-v3 ficou a apenas 2 pontos no corpus de teste. A rota da OpenAI envia os seus documentos a terceiros, o que pode inviabilizá-la sob exigências de privacidade ou conformidade. O teste prático é o retrieval@10 nas suas próprias consultas.',
           },
           {
             q: 'A quantização afeta a qualidade do embedding?',
@@ -1571,8 +1737,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso rodar esses modelos de embedding com o Ollama?',
-            a: 'Sim, a maioria deles. O `ollama pull` cobre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) e Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) diretamente da biblioteca oficial do Ollama. bge-large-en-v1.5, gte-large e jina-embeddings-v3 não estão publicados lá — rode-os com Sentence Transformers, `transformers` da Hugging Face ou um servidor Text Embeddings Inference, e depois aponte a sua plataforma RAG para esse endpoint em vez do Ollama.',
+            a: 'Sim, a maioria deles. O `ollama pull` cobre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) e Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) diretamente da biblioteca oficial do Ollama. o bge-large-en-v1.5 também está lá (`ollama pull bge-large`). gte-large e jina-embeddings-v3 não estão publicados lá — rode esses dois com Sentence Transformers, `transformers` da Hugging Face ou um servidor Text Embeddings Inference, e depois aponte a sua plataforma RAG para esse endpoint em vez do Ollama.',
           },
+          {
+            q: 'Qual modelo de embedding leve rodar em um notebook sem GPU?',
+            a: 'No benchmark da PromptQuorum, o nomic-embed-text-v2 foi o mais rápido em CPU (580 chunks/seg). Se a memória for curta, all-MiniLM-L6-v2 (46 MB no Ollama), Qwen3-Embedding-0.6B (639 MB) e EmbeddingGemma (622 MB) são candidatos menores que a PromptQuorum não testou. Veja [a tabela de modelos leves](#lightweight-models).',
+          },
+          {
+            q: 'Modelos de embedding locais precisam de prefixo nas consultas?',
+            a: 'Alguns sim. O nomic-embed-text-v2 exige `search_query: ` e `search_document: `. O Qwen3-Embedding recomenda uma instrução de tarefa nas consultas e o bge-large-en-v1.5 lista uma opcional. Use a mesma convenção ao indexar e ao buscar, conforme o card.',
+          },
+          {
+            q: 'Que modelo de embedding local usar para documentos em japonês?',
+            a: 'Neste benchmark, o conjunto multilíngue que junta japonês e chinês teve o melhor resultado com o nomic-embed-text-v2 (90%), seguido do jina-embeddings-v3 (84%). Não há número só de japonês. BAAI/bge-m3, Qwen3-Embedding e EmbeddingGemma listam 100+ idiomas; a PromptQuorum não os testou em japonês. Meça nos seus próprios documentos.',
+          },
+          {
+            q: 'Esses modelos de embedding são gratuitos para uso comercial?',
+            a: 'Modelos com licença MIT (gte-large, bge-large-en-v1.5, bge-m3) ou Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) permitem uso comercial nos termos dessas licenças. Os pesos abertos do jina-embeddings-v3 são CC BY-NC 4.0, que exclui uso comercial sem licença separada. O EmbeddingGemma tem termos Gemma próprios. Leia a licença atual antes de publicar.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          'card do modelo: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          'card do modelo: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          'card do modelo: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          'card do modelo: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'biblioteca do Ollama (tamanhos de download): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          'embedding padrão: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (preço por 1M de tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -1599,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-embedding-models-local-rag-2026',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-07',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -1608,8 +1803,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-de.webp',
@@ -1663,7 +1858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Welches Embedding-Modell ist 2026 am besten für lokale RAG?',
         answer:
-          'jina-embeddings-v3 ist der stärkste Allrounder — 92% retrieval@10 über 4 Dokumenttypen, native mehrsprachige Unterstützung und Matryoshka-Dimensionstrunkierung, mit der Sie die Vektorgröße von 1.024 auf 512 oder 256 Dimensionen reduzieren können, ohne den Corpus neu einzubetten. Verwenden Sie bge-large-en-v1.5, wenn Ihr Corpus rein Englisch ist und Genauigkeit wichtiger ist als mehrsprachige Unterstützung; es übertrifft jina um etwa 3 Punkte bei juristischen und Forschungstexten. Verwenden Sie nomic-embed-text-v2, wenn reine CPU-Inferenz eine harte Einschränkung ist — es bettet bei etwa 580 Chunks/Sekunde auf einer modernen CPU ein, ungefähr 5-mal schneller als die 1.024-Dim-Alternativen. Verwenden Sie BAAI/bge-m3 (nicht in diesem Benchmark enthalten, aber erwähnenswert), wenn Sie die beste mehrsprachige Abdeckung wünschen und eine GPU haben.',
+          'jina-embeddings-v3 ist der stärkste Allrounder — 92% retrieval@10 über 4 Dokumenttypen, native mehrsprachige Unterstützung und Matryoshka-Dimensionstrunkierung, mit der Sie die Vektorgröße von 1.024 auf 512 oder 256 Dimensionen reduzieren können, ohne den Corpus neu einzubetten. Verwenden Sie bge-large-en-v1.5, wenn Ihr Corpus rein Englisch ist und Genauigkeit wichtiger ist als mehrsprachige Unterstützung; es übertrifft jina um etwa 3 Punkte bei juristischen und Forschungstexten. Verwenden Sie nomic-embed-text-v2, wenn reine CPU-Inferenz eine harte Einschränkung ist — es bettet bei etwa 580 Chunks/Sekunde auf einer modernen CPU ein, ungefähr 5-mal schneller als die 1.024-Dim-Alternativen. Verwenden Sie BAAI/bge-m3 (nicht in diesem Benchmark enthalten, aber erwähnenswert), wenn Sie eine breite mehrsprachige Abdeckung (100+ Sprachen) wünschen und eine GPU haben.',
         bullets: [
           'jina-embeddings-v3 — 92% retrieval@10 insgesamt, mehrsprachig, Matryoshka-Trunkierung, 1.024 → 512 → 256 Dimensionen ohne Neueinbettung. Die standardüberschreitende Wahl.',
           'bge-large-en-v1.5 — 91% bei Englisch (Recht, Forschung), 1.024 Dimensionen, langsamer (~95 Chunks/Sekunde auf CPU). Am besten für rein Englisch-Genauigkeit-kritische Arbeit.',
@@ -1686,11 +1881,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Mehrsprachige Qualität', anchor: '#multilingual' },
       { label: 'Chinesisch und CJK-RAG', anchor: '#chinese-cjk-rag' },
       { label: 'Bestes Embedding-Modell für Code-Suche und RAG', anchor: '#code-embeddings' },
+      { 'label': 'Leichte Modelle', 'anchor': '#lightweight-models' },
+      { 'label': 'Anfrage-Präfixe', 'anchor': '#query-prefixes' },
       { label: 'Modellprofile pro Modell', anchor: '#model-profiles' },
       { label: 'Kosten vs OpenAI text-embedding-3-large', anchor: '#cost-vs-openai' },
       { label: 'Entscheidungsbaum: Welchen Embedder sollten Sie wählen?', anchor: '#decision-tree' },
       { label: 'Häufige Fehler', anchor: '#common-mistakes' },
       { label: 'FAQ', anchor: '#faq' },
+      { 'label': 'Quellen', 'anchor': '#sources' },
       { label: 'Weiterführende Literatur', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -1756,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Speicher': '2,2 GB',
             'retrieval@10': '90% (Eng) / 78% (multi)',
             'Mehrsprachig': 'Englisch-fokussiert',
-            'Am besten für': 'Apache-2.0-lizenzierte Bereitstellungen',
+            'Am besten für': 'Permissive MIT-Lizenz',
           },
           {
             'Modell': 'mxbai-embed-large-v1',
@@ -1775,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Geschwindigkeit (GPU)': '1.800 Chunks/s',
             'Speicher': '1,9 GB',
             'retrieval@10': '87% (Eng) / 86% (multi)',
-            'Mehrsprachig': '~30 Sprachen',
+            'Mehrsprachig': '70+ Sprachen',
             'Am besten für': 'Long-Context (8k-Token)-Chunks, mehrsprachig',
           },
           {
@@ -1792,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Sie führen diese Modelle über Ollama aus? `ollama pull` deckt 4 der 6 Modelle hier plus die Chinesisch/CJK-Empfehlungen ab: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) und Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` oder `:8b`). bge-large-en-v1.5, gte-large und jina-embeddings-v3 sind nicht in Ollamas offizieller Bibliothek — führen Sie diese stattdessen über Sentence Transformers, Hugging Face `transformers` oder einen Text Embeddings Inference-Server aus.',
+            text: 'Sie führen diese Modelle über Ollama aus? `ollama pull` deckt 4 der 6 Modelle hier plus die Chinesisch/CJK-Empfehlungen ab: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) und Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` oder `:8b`). gte-large und jina-embeddings-v3 sind nicht in Ollamas offizieller Bibliothek (bge-large-en-v1.5 dagegen schon: `ollama pull bge-large`) — führen Sie diese beiden stattdessen über Sentence Transformers, Hugging Face `transformers` oder einen Text Embeddings Inference-Server aus.',
           },
         ],
       },
@@ -1805,7 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ihre Situation': 'Mehrsprachiger Corpus, GPU verfügbar, beste Gesamtgenauigkeit gewünscht', 'Wählen Sie': 'jina-embeddings-v3' },
           { 'Ihre Situation': 'Nur Englisch Recht oder Forschung, GPU verfügbar, Genauigkeit kritisch', 'Wählen Sie': 'bge-large-en-v1.5' },
           { 'Ihre Situation': 'Nur-CPU-Laptop, akzeptable Genauigkeit ohne GPU gewünscht', 'Wählen Sie': 'nomic-embed-text-v2' },
-          { 'Ihre Situation': 'Benötige permissive Apache-2.0-Lizenz für kommerzielles Produkt', 'Wählen Sie': 'gte-large oder mxbai-embed-large-v1' },
+          { 'Ihre Situation': 'Benötige permissive Lizenz (MIT oder Apache-2.0) für ein kommerzielles Produkt', 'Wählen Sie': 'gte-large oder mxbai-embed-large-v1' },
           { 'Ihre Situation': 'Lange Dokumente (8k+ Token-Chunks) und mehrsprachig', 'Wählen Sie': 'snowflake-arctic-embed-l-v2.0' },
           { 'Ihre Situation': 'Möchte Dimensionen später flexibel abschneiden (Speicherkostenregelung)', 'Wählen Sie': 'jina-embeddings-v3 (Matryoshka)' },
           { 'Ihre Situation': 'Code-intensiver Corpus (TypeScript, Python, Rust)', 'Wählen Sie': 'Keines der sechs — verwenden Sie einen Code-spezifischen Embedder (BAAI/bge-code-v1, voyage-code-3)' },
@@ -1868,7 +2066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modell': 'nomic-embed-text-v2', 'Chunks/Sekunde (CPU)': '580', 'Indexierungszeit 5K-Seiten-Corpus': '~9 min', 'Notizen': 'Mixture-of-Experts; aktiviert 305 Mio. von 475 Mio. Parametern pro Token' },
           { 'Modell': 'jina-embeddings-v3', 'Chunks/Sekunde (CPU)': '220', 'Indexierungszeit 5K-Seiten-Corpus': '~24 min', 'Notizen': 'LoRA-Adapter; können für zusätzliche ~15% Geschwindigkeit deaktiviert werden' },
-          { 'Modell': 'snowflake-arctic-embed-l-v2.0', 'Chunks/Sekunde (CPU)': '130', 'Indexierungszeit 5K-Seiten-Corpus': '~40 min', 'Notizen': 'Aus größerer Basis destilliert; Flash-Attention hilft bei AVX-512' },
+          { 'Modell': 'snowflake-arctic-embed-l-v2.0', 'Chunks/Sekunde (CPU)': '130', 'Indexierungszeit 5K-Seiten-Corpus': '~40 min', 'Notizen': 'Basiert auf der bge-m3-RetroMAE-Basis (Snowflake Model Card)' },
           { 'Modell': 'gte-large', 'Chunks/Sekunde (CPU)': '110', 'Indexierungszeit 5K-Seiten-Corpus': '~48 min', 'Notizen': 'Standard 1.024-Dim BERT-Stil; keine spezielle CPU-Optimierung' },
           { 'Modell': 'mxbai-embed-large-v1', 'Chunks/Sekunde (CPU)': '105', 'Indexierungszeit 5K-Seiten-Corpus': '~50 min', 'Notizen': 'Standard 1.024-Dim; mxbai-embed-2d-Variant bietet kleinere Dimensionen' },
           { 'Modell': 'bge-large-en-v1.5', 'Chunks/Sekunde (CPU)': '95', 'Indexierungszeit 5K-Seiten-Corpus': '~55 min', 'Notizen': 'Am genauesten bei Englisch; am langsamsten bei CPU aufgrund von 24 Ebenen × 1.024 Dimensionen' },
@@ -1897,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Zahlen gehen davon aus, dass das Embedding-Modell die GPU besitzt. Wenn ein Chat-Modell (Llama 3.1 8B Q4_K_M nimmt etwa 5 GB in Anspruch) bereits geladen ist, konkurriert der Embedder um VRAM und der Durchsatz sinkt um 30–50% durch Contention. Auf einer 12-GB-Karte können Sie entweder indizieren oder chatten — nicht beides gleichzeitig mit voller Geschwindigkeit.',
+            text: 'Diese Zahlen gehen davon aus, dass das Embedding-Modell die GPU besitzt. Wenn ein Chat-Modell (Llama 3.1 8B Q4_K_M nimmt etwa 5 GB in Anspruch) bereits geladen ist, konkurriert der Embedder um VRAM und der Durchsatz sinkt dabei meist (wie stark, hängt vom Setup ab). Auf einer 12-GB-Karte können Sie entweder indizieren oder chatten — nicht beides gleichzeitig mit voller Geschwindigkeit.',
           },
         ],
       },
@@ -1952,19 +2150,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: 'Chinesisch und CJK-RAG: Welches Embedding-Modell gewinnt?',
         content:
-          '**Für stark chinesischsprachige Korpora sind die sechs allgemeinen Modelle im Hauptbenchmark nicht die stärkste Option.** In diesem Test führte nomic-embed-text-v2 die Gruppe der allgemeinen Modelle bei Chinesisch/Japanisch-Inhalten an (84% EN-Abfrage → JA/ZH-Dokument, siehe Mehrsprachige Qualität oben), aber zwei zweckgebundene Alternativen übertreffen jedes der sechs Hauptmodelle beim nativen chinesischen Abruf.',
-        columns: ['Modell', 'Chinesisch retrieval@10', 'Dim', 'Lizenz', 'Am besten für'],
+          '**Für stark chinesischsprachige Korpora sind die sechs allgemeinen Modelle im Hauptbenchmark nicht die stärkste Option.** In diesem Test führte nomic-embed-text-v2 die Gruppe der allgemeinen Modelle bei Chinesisch/Japanisch-Inhalten an (84% EN-Abfrage → JA/ZH-Dokument, siehe Mehrsprachige Qualität oben), und spezialisierte oder größere Alternativen veröffentlichen chinesische Benchmark-Werte (C-MTEB), die einen Blick wert sind.',
+        columns: [
+          'Modell',
+          'Chinesischer Abruf',
+          'Dim',
+          'Lizenz',
+          'Am besten für',
+        ],
         rows: [
-          { 'Modell': 'BAAI/bge-large-zh-v1.5', 'Chinesisch retrieval@10': '~90% (nativer Chinesisch-Benchmark)', 'Dim': '1.024', 'Lizenz': 'MIT', 'Am besten für': 'Rein chinesische Korpora, genauigkeitskritisch' },
-          { 'Modell': 'Qwen3-Embedding-4B', 'Chinesisch retrieval@10': '~91% (nativer Chinesisch-Benchmark)', 'Dim': '2.560 (Matryoshka → 32)', 'Lizenz': 'Apache-2.0', 'Am besten für': 'Gemischte Chinesisch/Englisch-Korpora, flexible Dimensionen' },
-          { 'Modell': 'BAAI/bge-m3', 'Chinesisch retrieval@10': '~88% (nativer Chinesisch-Benchmark)', 'Dim': '1.024', 'Lizenz': 'MIT', 'Am besten für': 'Chinesisch + 100 weitere Sprachen in einem Index' },
-          { 'Modell': 'jina-embeddings-v3 (dieser Benchmark)', 'Chinesisch retrieval@10': '89% (mehrsprachiges Set, nicht rein Chinesisch)', 'Dim': '1.024 (Matryoshka → 256)', 'Lizenz': 'CC BY-NC 4.0', 'Am besten für': 'Bereits jina für andere Sprachen im Einsatz' },
-          { 'Modell': 'nomic-embed-text-v2 (dieser Benchmark)', 'Chinesisch retrieval@10': '84% (EN-Abfrage → JA/ZH-Dokument, cross-lingual)', 'Dim': '768', 'Lizenz': 'Apache-2.0', 'Am besten für': 'Nur-CPU, Chinesisch ist ein kleiner Teil des Corpus' },
+          { 'Modell': 'BAAI/bge-large-zh-v1.5', 'Chinesischer Abruf': 'C-MTEB Retrieval 70,46 (BAAI)', 'Dim': '1.024', 'Lizenz': 'MIT', 'Am besten für': 'Rein chinesische Korpora, genauigkeitskritisch' },
+          { 'Modell': 'Qwen3-Embedding-4B', 'Chinesischer Abruf': 'C-MTEB Retrieval 77,03 (Qwen)', 'Dim': '2.560 (Matryoshka → 32)', 'Lizenz': 'Apache-2.0', 'Am besten für': 'Gemischte Chinesisch/Englisch-Korpora, flexible Dimensionen' },
+          { 'Modell': 'BAAI/bge-m3', 'Chinesischer Abruf': 'Kein C-MTEB-Wert auf der Model Card', 'Dim': '1.024', 'Lizenz': 'MIT', 'Am besten für': 'Chinesisch + 100 weitere Sprachen in einem Index' },
+          { 'Modell': 'jina-embeddings-v3 (dieser Benchmark)', 'Chinesischer Abruf': '89% (mehrsprachiges Set, nicht rein Chinesisch)', 'Dim': '1.024 (Matryoshka → 256)', 'Lizenz': 'CC BY-NC 4.0', 'Am besten für': 'Bereits jina für andere Sprachen im Einsatz' },
+          { 'Modell': 'nomic-embed-text-v2 (dieser Benchmark)', 'Chinesischer Abruf': '84% (EN-Abfrage → JA/ZH-Dokument, cross-lingual)', 'Dim': '768', 'Lizenz': 'Apache-2.0', 'Am besten für': 'Nur-CPU, Chinesisch ist ein kleiner Teil des Corpus' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Wenn Chinesisch die dominierende oder mehrheitliche Sprache in Ihrem Corpus ist, greifen Sie nicht standardmäßig zu den sechs Modellen im Hauptbenchmark — keines von ihnen wurde mit Chinesisch als primärem Ziel trainiert. BAAI/bge-large-zh-v1.5 (rein Chinesisch, MIT-Lizenz) und Qwen3-Embedding-4B (gemischt Chinesisch/Englisch, Apache-2.0, Matryoshka-Trunkierung bis auf 32 Dimensionen) übertreffen beide die sechs allgemeinen Modelle bei nativen chinesischen Abruf-Benchmarks. Für stark japanischsprachige Korpora gilt die gleiche Logik: Bevorzugen Sie ein japanisch- oder CJK-getuntes Modell gegenüber einem allgemeinen mehrsprachigen Modell, wenn Japanisch die Mehrheitssprache ist.',
+            text: 'Ist Chinesisch die dominierende Sprache in Ihrem Korpus, greifen Sie nicht automatisch zu den sechs Modellen des Hauptbenchmarks. BAAI/bge-large-zh-v1.5 (nur Chinesisch, MIT) und Qwen3-Embedding-4B (Chinesisch/Englisch, Apache-2.0, Matryoshka bis 32 Dimensionen) veröffentlichen C-MTEB-Retrieval-Werte. PromptQuorum hat sie nicht getestet, und C-MTEB ist eine andere Metrik als retrieval@10 auf dieser Seite. Vergleichen Sie also mit eigenen Dokumenten. Für stark japanische Korpora gilt dasselbe: ein japanisch- oder CJK-optimiertes Modell gegen ein allgemeines mehrsprachiges testen.',
           },
         ],
       },
@@ -1977,15 +2181,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Modell', 'Code retrieval@10 (dieser Test / veröffentlicht)', 'Dim', 'Lizenz', 'Am besten für'],
         rows: [
           { 'Modell': 'jina-embeddings-v3 (dieser Benchmark)', 'Code retrieval@10 (dieser Test / veröffentlicht)': '87% (Führer unter allgemeinen Modellen)', 'Dim': '1.024 (Matryoshka → 256)', 'Lizenz': 'CC BY-NC 4.0', 'Am besten für': 'Gemischter Code- und Prosa-Corpus, ein Embedder für alles' },
-          { 'Modell': 'voyage-code-3', 'Code retrieval@10 (dieser Test / veröffentlicht)': 'Veröffentlichter Führer bei Code-Abruf-Benchmarks (nicht in diesem lokalen Test)', 'Dim': '1.024 (Matryoshka → 256)', 'Lizenz': 'Nur kommerzielle API — nicht selbst hostbar', 'Am besten für': 'Reine Code-Korpora, wo API-Nutzung akzeptabel ist' },
+          { 'Modell': 'voyage-code-3', 'Code retrieval@10 (dieser Test / veröffentlicht)': 'Code-Modell von Voyage AI (hier nicht getestet); voyage-code-4 ist neuer', 'Dim': '1.024 (Matryoshka → 256)', 'Lizenz': 'Nur kommerzielle API — nicht selbst hostbar', 'Am besten für': 'Reine Code-Korpora, wo API-Nutzung akzeptabel ist' },
           { 'Modell': 'BAAI/bge-code-v1', 'Code retrieval@10 (dieser Test / veröffentlicht)': 'Veröffentlichter Open-Weight-Code-Spezialist (nicht in diesem lokalen Test)', 'Dim': '1.536', 'Lizenz': 'Apache-2.0', 'Am besten für': 'Selbst gehostete code-lastige Korpora mit dediziertem Code-Embedder' },
-          { 'Modell': 'gte-large (dieser Benchmark)', 'Code retrieval@10 (dieser Test / veröffentlicht)': '86%', 'Dim': '1.024', 'Lizenz': 'Apache-2.0', 'Am besten für': 'Selbst gehostet, permissive Lizenz, zweitbester Code-Score hier' },
+          { 'Modell': 'gte-large (dieser Benchmark)', 'Code retrieval@10 (dieser Test / veröffentlicht)': '86%', 'Dim': '1.024', 'Lizenz': 'MIT', 'Am besten für': 'Selbst gehostet, permissive Lizenz, zweitbester Code-Score hier' },
           { 'Modell': 'mxbai-embed-large-v1 (dieser Benchmark)', 'Code retrieval@10 (dieser Test / veröffentlicht)': '84%', 'Dim': '1.024', 'Lizenz': 'Apache-2.0', 'Am besten für': 'Ausgewogener Code + Englisch-Prosa' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Wir haben in dieser Runde keinen dedizierten Code-Embedder lokal benchmarkt — voyage-code-3 ist nur per API nutzbar und damit nicht vollständig lokal lauffähig, und das Open-Weight-Modell BAAI/bge-code-v1 (Apache-2.0) lag außerhalb des Umfangs dieses Laufs. Unter den tatsächlich getesteten Modellen ist jina-embeddings-v3 die beste Code-Abruf-Wahl (87%), mit gte-large (86%, Apache-2.0) als bester permissiv lizenzierter Alternative. Der praktische Ansatz für code-lastige Korpora: Beginnen Sie mit jina-embeddings-v3 für alles, messen Sie retrieval@10 auf einem zurückgehaltenen Set echter Code-Abfragen, und fügen Sie nur dann einen zweiten, code-spezifischen Index hinzu — BAAI/bge-code-v1 ist der naheliegende selbst gehostete Kandidat —, wenn die Lücke Ihre Ergebnisse tatsächlich beeinträchtigt.',
+            text: 'Wir haben in dieser Runde keinen dedizierten Code-Embedder lokal benchmarkt — voyage-code-3 ist nur per API nutzbar und damit nicht vollständig lokal lauffähig, und das Open-Weight-Modell BAAI/bge-code-v1 (Apache-2.0) lag außerhalb des Umfangs dieses Laufs. Unter den tatsächlich getesteten Modellen ist jina-embeddings-v3 die beste Code-Abruf-Wahl (87%), mit gte-large (86%, MIT) als bester permissiv lizenzierter Alternative. Der praktische Ansatz für code-lastige Korpora: Beginnen Sie mit jina-embeddings-v3 für alles, messen Sie retrieval@10 auf einem zurückgehaltenen Set echter Code-Abfragen, und fügen Sie nur dann einen zweiten, code-spezifischen Index hinzu — BAAI/bge-code-v1 ist der naheliegende selbst gehostete Kandidat —, wenn die Lücke Ihre Ergebnisse tatsächlich beeinträchtigt.',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': 'Präfixe für Anfragen und Dokumente: Model Card prüfen', 'content': '**Manche Embedding-Modelle erwarten eine kurze Anweisung vor jedem Text; fehlt sie, kann der Abruf schlechter werden.** nomic-embed-text-v2 verlangt `search_query: ` vor Anfragen und `search_document: ` vor Dokumenten. Qwen3-Embedding empfiehlt eine Aufgabenanweisung für Anfragen (laut Model Card 1–5% Verbesserung bei den meisten Aufgaben). bge-large-en-v1.5 nennt eine optionale Anfrage-Anweisung. Der folgende Ollama-Aufruf bettet einen Dokument-Chunk lokal ein.', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: 'Leichte lokale Text-Embedding-Modelle (hier nicht gebenchmarkt)',
+        content: '**Für Laptop oder kleinen Server: mit einem kleinen lokalen Text-Embedding-Modell starten und nur bei schwachem Abruf größer werden.** PromptQuorum hat die vier folgenden Modelle nicht getestet. Die Angaben stammen aus den Model Cards, die Download-Größen aus der Ollama-Bibliothek.',
+        columns: [
+          'Modell',
+          'Dim',
+          'Max. Eingabe',
+          'Lizenz',
+          'Ollama-Download',
+        ],
+        rows: [
+          { 'Modell': 'all-MiniLM-L6-v2', 'Dim': '384', 'Max. Eingabe': '256 Wortteile', 'Lizenz': 'Apache-2.0', 'Ollama-Download': '46 MB' },
+          { 'Modell': 'EmbeddingGemma-300m', 'Dim': '768', 'Max. Eingabe': '2K Token', 'Lizenz': 'Gemma-Bedingungen', 'Ollama-Download': '622 MB' },
+          { 'Modell': 'Qwen3-Embedding-0.6B', 'Dim': '1,024', 'Max. Eingabe': '32K Token', 'Lizenz': 'Apache-2.0', 'Ollama-Download': '639 MB' },
+          { 'Modell': 'jina-embeddings-v5-text-small', 'Dim': '1,024', 'Max. Eingabe': '32K Token', 'Lizenz': 'CC BY-NC 4.0', 'Ollama-Download': 'Hier nicht angegeben' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2 ist die kleinste Option, schneidet lange Chunks aber ab. EmbeddingGemma (rund 300 Mio. Parameter, 100+ Sprachen) und Qwen3-Embedding-0.6B (100+ Sprachen) sind die zwei mehrsprachigen Kandidaten, die sich auf schwacher Hardware zuerst lohnen. jina-embeddings-v5-text-small ist Jinas neuere Generation; die Lizenz schränkt die kommerzielle Nutzung ein.',
           },
         ],
       },
@@ -1996,17 +2225,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jedes Modell hat eine andere Design-Absicht.** Die Benchmark-Zahlen oben stammen von diesen Design-Entscheidungen.',
         items: [
           '**nomic-embed-text-v2** — Open-Weights Mixture-of-Experts (475 Mio. Gesamtparameter, ~305 Mio. aktiv pro Token). Trainiert auf 1,6 Mrd. Paaren über 100+ Sprachen. Lizenz: Apache-2.0. Stärken: CPU-Durchsatz (5× schneller als 1.024-Dim-Peers), starke Cross-Lingual-Recall, kleinster Speicher-Footprint. Schwächen: 768-Dim-Obergrenze bedeutet leicht niedrigere englische Recall gegenüber 1.024-Dim-Modellen. Am besten für reine CPU-Laptops, mehrsprachige Korpora und jede Indexierungs-Pipeline, die häufig laufen muss.',
-          '**bge-large-en-v1.5 (BAAI)** — 335 Mio. Parameter, 1.024 Dimensionen, 24 Ebenen. Trainiert hauptsächlich auf Englisch mit abruf-fokussierten Contrastive-Paaren. Lizenz: MIT. Stärken: Top-Leistung bei englischen Rechts- und Forschungstexten, reife Ökosystem (jede lokale RAG-Plattform unterstützt es), gut dokumentiertes Verhalten unter Fine-Tuning. Schwächen: Nur Englisch — fällt 12–15 Punkte bei mehrsprachigen Abfragen. Langsamster CPU-Durchsatz im Test. Am besten für rein Englisch-RAG, wo Genauigkeit wichtiger ist als Indexierungsgeschwindigkeit.',
-          '**gte-large (Alibaba)** — 335 Mio. Parameter, 1.024 Dimensionen. Trainiert auf Web-Paaren mit Fokus auf allgemeine semantische Suche. Lizenz: Apache-2.0. Stärken: permissive Lizenz, starke Englisch-Leistung, breite Framework-Unterstützung (Sentence Transformers, LangChain, LlamaIndex). Schwächen: Englisch-fokussiert (gte-multilingual-large existiert separat und fügt ~1 GB Speicher hinzu). Am besten für kommerzielle Bereitstellungen, bei denen Apache-2.0 die Lizenzüberprüfung vereinfacht.',
+          '**bge-large-en-v1.5 (BAAI)** — 335 Mio. Parameter, 1.024 Dimensionen, 24 Ebenen. Trainiert hauptsächlich auf Englisch mit abruf-fokussierten Contrastive-Paaren. Lizenz: MIT. Stärken: Top-Leistung bei englischen Rechts- und Forschungstexten, reife Ökosystem (breit unterstützt), gut dokumentiertes Verhalten unter Fine-Tuning. Schwächen: Nur Englisch — fällt 12–15 Punkte bei mehrsprachigen Abfragen. Langsamster CPU-Durchsatz im Test. Am besten für rein Englisch-RAG, wo Genauigkeit wichtiger ist als Indexierungsgeschwindigkeit.',
+          '**gte-large (Alibaba)** — 335 Mio. Parameter, 1.024 Dimensionen. Trainiert auf Web-Paaren mit Fokus auf allgemeine semantische Suche. Lizenz: MIT. Stärken: permissive Lizenz, starke Englisch-Leistung, breite Framework-Unterstützung (Sentence Transformers, LangChain, LlamaIndex). Schwächen: Englisch-fokussiert (es gibt separate mehrsprachige GTE-Modelle). Am besten für kommerzielle Bereitstellungen, bei denen eine MIT-Lizenz die Lizenzprüfung vereinfacht.',
           '**mxbai-embed-large-v1 (Mixedbread)** — 335 Mio. Parameter, 1.024 Dimensionen. Aus starker Basis destilliert und mit abruf-fokussierten Contrastive-Training fine-getuned. Lizenz: Apache-2.0. Stärken: ausgewogene Englisch-Leistung, leicht bessere Cross-Lingual-Recall als bge-large, mxbai-embed-2d-Variant unterstützt Matryoshka-Trunkierung (separates Modell). Schwächen: kleinere Community als bge oder gte. Am besten für Englisch-RAG mit permissiver Lizenzierung und der Option, auf mxbai-embed-2d für Dimensions-Flexibilität zu aktualisieren.',
-          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568 Mio. Parameter, 1.024 Dimensionen, unterstützt nativ bis zu 8.192-Token-Chunks. Lizenz: Apache-2.0. Stärken: Long-Context-Fähigkeit (die meisten Embedder beschränken auf 512 Token), ~30 Sprachen, stark bei Enterprise-Stil-Dokumenten. Schwächen: Mittelklasse-Genauigkeit bei Short-Chunks. Am besten für Korpora mit sehr langen strukturierten Dokumenten (Rechtsverträge, technische Handbücher, Regulatory Filings), wo 8k-Token-Chunks nützlich sind.',
+          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568 Mio. Parameter, 1.024 Dimensionen, unterstützt nativ bis zu 8.192-Token-Chunks. Lizenz: Apache-2.0. Stärken: Long-Context-Fähigkeit (mehrere Modelle hier sind auf 512 Token begrenzt), über 70 Sprach-Tags auf der Model Card, stark bei Enterprise-Stil-Dokumenten. Schwächen: Mittelklasse-Genauigkeit bei Short-Chunks. Am besten für Korpora mit sehr langen strukturierten Dokumenten (Rechtsverträge, technische Handbücher, Regulatory Filings), wo 8k-Token-Chunks nützlich sind.',
           '**jina-embeddings-v3 (Jina AI)** — 570 Mio. Parameter, 1.024 Dimensionen mit Matryoshka-Trunkierung auf 768/512/256. Trainiert mit Task-spezifischen LoRA-Adaptern (Abruf, Klassifizierung, Ähnlichkeit). 89-Sprachen-Unterstützung. Lizenz: CC BY-NC 4.0 für die Open Weights (kommerzielle Nutzung benötigt eine kostenpflichtige Lizenz) — überprüfen Sie vor der Bereitstellung in einem kostenpflichtigen Produkt. Stärken: beste Gesamtabruf-Genauigkeit in diesem Benchmark, starke mehrsprachige Leistung, Matryoshka-Trunkierung, Task-bewusste Adapter. Schwächen: Lizenzierung erfordert Vorsicht für kommerzielle Bereitstellungen. Am besten für persönliche RAG, Forschung und jede Bereitstellung, bei der die Lizenzierung akzeptabel ist.',
-          '**Qwen3-Embedding-4B / -8B (Alibaba)** — nicht im obigen Haupt-Benchmark der 6 Modelle enthalten, aber hier für Chinesisch/CJK- und gemischtsprachige Korpora aufgeführt (siehe Abschnitt Chinesisch und CJK-RAG). 2.560 Dimensionen mit Matryoshka-Trunkierung bis auf 32 Dimensionen. Lizenz: Apache-2.0. Stärken: stärkster chinesischer Abruf jedes auf dieser Seite besprochenen Modells, wettbewerbsfähige englische Leistung, vollständig selbst hostbar. Schwächen: größerer Speicher-Footprint als die 335–570M-Modelle im Hauptbenchmark; die 8B-Variante benötigt für praktischen Durchsatz eine GPU. Am besten für Chinesisch-dominierte oder gemischte Chinesisch/Englisch-Korpora.',
+          '**Qwen3-Embedding-4B / -8B (Alibaba)** — nicht im obigen Haupt-Benchmark der 6 Modelle enthalten, aber hier für Chinesisch/CJK- und gemischtsprachige Korpora aufgeführt (siehe Abschnitt Chinesisch und CJK-RAG). 2.560 Dimensionen mit Matryoshka-Trunkierung bis auf 32 Dimensionen. Lizenz: Apache-2.0. Stärken: höchster veröffentlichter C-MTEB-Retrieval-Wert der hier genannten Modelle (77,03, nicht von PromptQuorum getestet), wettbewerbsfähige englische Leistung, vollständig selbst hostbar. Schwächen: größerer Speicher-Footprint als die 335–570M-Modelle im Hauptbenchmark; die 8B-Variante benötigt für praktischen Durchsatz eine GPU. Am besten für Chinesisch-dominierte oder gemischte Chinesisch/Englisch-Korpora.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Überprüfen Sie die Lizenz immer zur Integrations-Zeit erneut. Embedding-Modell-Lizenzen haben sich mehrmals verschoben — bge war von MIT zu einem restriktiveren kommerziellen Term und zurück, jina-embeddings-v3 wird unter CC BY-NC für die Open Weights ausgeliefert und Snowflake fügte eine Akzeptable-Use-Policy zusätzlich zu Apache-2.0 hinzu. Behandeln Sie die README als eine aktuelle Aussage, nicht als historisches Dokument.',
+            text: 'Prüfen Sie die Lizenz bei jeder Integration erneut. Laut Hugging Face: gte-large, bge-large-en-v1.5 und bge-m3 stehen unter MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 und Qwen3-Embedding unter Apache-2.0; die offenen Gewichte von jina-embeddings-v3 unter CC BY-NC 4.0.',
           },
         ],
       },
@@ -2017,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Selbst gehostete Einbettung ist im großen Maßstab im Grunde kostenlos.** Die einzigen aussagekräftigen Kosten sind Elektrizität und Hardware-Amortisation — beide runden zu Rauschen im Vergleich zu API-Preisen für jeden Corpus über ein paar tausend Seiten.',
         columns: ['Ansatz', 'Kosten / 1 Million Token', 'Zeit für 1 Million Token', 'Notizen'],
         rows: [
-          { 'Ansatz': 'OpenAI text-embedding-3-large (API)', 'Kosten / 1 Million Token': '€0,12*', 'Zeit für 1 Million Token': '~3 min (netzwerkgebunden)', 'Notizen': 'Höchste absolute Genauigkeit bei Englisch; Daten verlassen Ihren Computer' },
+          { 'Ansatz': 'OpenAI text-embedding-3-large (API)', 'Kosten / 1 Million Token': '$0,13', 'Zeit für 1 Million Token': '~3 min (netzwerkgebunden)', 'Notizen': 'Cloud-API; Daten verlassen Ihren Rechner' },
           { 'Ansatz': 'jina-embeddings-v3 auf RTX 4070', 'Kosten / 1 Million Token': '~€0,001 (Elektrizität)', 'Zeit für 1 Million Token': '~5 min', 'Notizen': 'Beste lokale Genauigkeit; CC BY-NC-Lizenz — überprüfen Sie kommerziell' },
           { 'Ansatz': 'bge-large-en-v1.5 auf RTX 4070', 'Kosten / 1 Million Token': '~€0,001', 'Zeit für 1 Million Token': '~12 min', 'Notizen': 'Beste Englisch-Genauigkeit; MIT-Lizenz' },
           { 'Ansatz': 'nomic-embed-text-v2 auf RTX 4070', 'Kosten / 1 Million Token': '~€0,0005', 'Zeit für 1 Million Token': '~3 min 30 Sekunden', 'Notizen': 'Schnellster GPU-Durchsatz; mehrsprachig; Apache-2.0' },
@@ -2026,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Für einen 5.000-Seiten-Corpus (~5 Mio. Token bei 1.000 Token pro Seite) berechnet OpenAI ~€0,60 pro vollständiger Neuindexierung — trivial. Die echte Kosten ist Daten-Egress: jeder Chunk verlässt Ihren Computer, und viele Compliance-Regime erlauben es einfach nicht. Selbst gehostete Einbettung ist eine Datenschutz- und Kontrollentscheidung zuerst, eine Kostenentscheidung zweite. *konvertiert von $0,13 mit aktuellem Kurs.',
+            text: 'Für einen 5.000-Seiten-Corpus (~5 Mio. Token bei 1.000 Token pro Seite) berechnet OpenAI ~$0,65 pro vollständiger Neuindexierung — trivial. Die echte Kosten ist Daten-Egress: jeder Chunk verlässt Ihren Computer, und manche Verträge oder internen Richtlinien erlauben das nicht; prüfen Sie Ihre. Selbst gehostete Einbettung ist eine Datenschutz- und Kontrollentscheidung zuerst, eine Kostenentscheidung zweite.',
           },
         ],
       },
@@ -2039,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: '5-Schritte-Entscheidungsdiagramm: GPU-Verfügbarkeit → Corpus-Sprache → Dokumentlänge → Bedarf an Dimensionstrunkierung → kommerzielle Lizenzierung. Standardwahl im Zweifel: jina-embeddings-v3 (92% retrieval@10, 89 Sprachen mehrsprachig, Matryoshka-Dimensionsflexibilität). CC-BY-NC-Lizenz für kommerzielle Bereitstellungen prüfen.',
         items: [
           '**1. Haben Sie eine GPU für die Indexierung verfügbar?** → Nein: nomic-embed-text-v2 (5× CPU-Geschwindigkeit). Ja: fortfahren.',
-          '**2. Ist der Corpus rein Englisch?** → Nein: fortfahren. Ja: bge-large-en-v1.5, wenn Genauigkeit am wichtigsten ist, gte-large oder mxbai-embed-large-v1, wenn Apache-2.0-Lizenz wichtig ist.',
+          '**2. Ist der Corpus rein Englisch?** → Nein: fortfahren. Ja: bge-large-en-v1.5, wenn Genauigkeit am wichtigsten ist, gte-large oder mxbai-embed-large-v1, wenn Sie eine permissive Lizenz wollen (MIT bei gte-large, Apache-2.0 bei mxbai).',
           '**3. Sind Dokumente sehr lang (8k+ Token-Chunks)?** → Ja: snowflake-arctic-embed-l-v2.0. Nein: fortfahren.',
           '**4. Möchten Sie die Dimensionen später für Speicherkosten abschneiden?** → Ja: jina-embeddings-v3 (Matryoshka). Nein: fortfahren.',
           '**5. Ist die Bereitstellung ein kommerzielles Produkt?** → Ja: vermeiden Sie jina-embeddings-v3 (CC BY-NC), es sei denn, Sie kaufen die kommerzielle Lizenz — verwenden Sie stattdessen nomic-embed-text-v2 (Apache-2.0) oder BAAI/bge-m3 (MIT).',
@@ -2050,12 +2279,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Häufige Fehler beim Wählen eines Embedding-Modells',
         items: [
-          '**Fehler 1: An der Plattform-Standard haften.** AnythingLLM wird mit einem winzigen eingebauten Embedder ausgeliefert; PrivateGPT setzt auf all-MiniLM-L6-v2; Open WebUI setzt auf nomic-embed-text-v1.5. Alle drei Standards unterperformen jina-embeddings-v3 um 5–10 Prozentpunkte bei retrieval@10. Wechseln.',
+          '**Fehler 1: Den Plattform-Standard ungeprüft behalten.** Der eingebaute Embedder von AnythingLLM und der Standard von Open WebUI sind all-MiniLM-L6-v2, das Eingaben standardmäßig nach 256 Wortteilen abschneidet. Die aktuelle Konfigurationsdatei von PrivateGPT überlässt Ihnen die Wahl des Embedding-Modells. PromptQuorum hat diese Standards nicht gebenchmarkt. Messen Sie den Abruf daher vor und nach dem Wechsel an eigenen Dokumenten.',
           '**Fehler 2: Ein 1.024-Dim-Modell wählen, wenn retrieval@10 bei 90% mit einem 768-Dim-Modell bereits war.** Der marginale Gewinn rechtfertigt selten die verdoppelte Speicherung und 5× langsamer CPU-Durchsatz. nomic-embed-text-v2 erreicht 88% — genug für die meisten Anwendungsfälle.',
           '**Fehler 3: Einen reinen Englisch-Embedder für einen mehrsprachigen Corpus wählen.** bge-large-en-v1.5 ist der beste Englisch-Embedder im Test und einer der schlechtesten bei Japanisch- oder Chinesisch-Inhalten. Die „beste Embedder"-Antwort ist corpus-abhängig — messen Sie auf Ihren Daten.',
           '**Fehler 4: Die Lizenz ignorieren.** jina-embeddings-v3 wird unter CC BY-NC für die Open Weights ausgeliefert. Wenn Sie es ohne die kommerzielle Lizenz in einem bezahlten Produkt ausliefern, haben Sie ein Rechtsproblem. Überprüfen Sie die Lizenz immer zur Integrations-Zeit.',
           '**Fehler 5: Auf einem zu kleinen Corpus benchmarken.** Alle sechs Modelle sehen auf 100 Dokumenten großartig aus. Unterschiede werden über ~5.000 Chunks hinweg entscheidend, wo die Recall-Obergrenze schwächerer Embedder auftaucht. Testen Sie auf mindestens 5.000 Chunks Ihres tatsächlichen Inhalts.',
-          '**Fehler 6: Vergessen, dass der Wechsel des Embedders einen vollständigen Neuindex erzwingt.** Keine lokale RAG-Plattform unterstützt inkrementelle Migration. Jeder Embedder-Austausch kostet 30–90 Minuten pro 5.000 Seiten auf Consumer-Hardware. Wählen Sie einmal, tauschen Sie bewusst.',
+          '**Fehler 6: Vergessen, dass der Wechsel des Embedders einen vollständigen Neuindex erzwingt.** Vektoren verschiedener Modelle sind nicht vergleichbar, planen Sie also eine vollständige Neuindexierung ein. Jeder Embedder-Austausch kostet 30–90 Minuten pro 5.000 Seiten auf Consumer-Hardware. Wählen Sie einmal, tauschen Sie bewusst.',
         ],
       },
       faq: {
@@ -2068,7 +2297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Verbessern größere Embedding-Dimensionen wirklich den Abruf?',
-            a: 'Bis zu etwa 1.024 Dimensionen, ja. Darüber hinaus, nein. Im Benchmark lag 768-Dim nomic-embed-text-v2 (88% retrieval@10) um 4 Punkte hinter 1.024-Dim jina-embeddings-v3 (92%) insgesamt. Die Skalierung auf 1.536 oder 3.072 Dimensionen (einige kommerzielle APIs) gewinnt weniger als 1 Prozentpunkt in veröffentlichten Vergleichen. Dimensionen kosten Speicher linear: Ein 50.000-Seiten-Corpus benötigt 0,9 GB bei 768 Dimensionen gegenüber 1,2 GB bei 1.024 Dimensionen gegenüber 3,6 GB bei 3.072 Dimensionen. Der Matryoshka-Trick — nach dem Einbetten abschneiden — gibt Ihnen Flexibilität ohne die Kosten.',
+            a: 'Bis zu etwa 1.024 Dimensionen, ja. Darüber hinaus, nein. Im Benchmark lag 768-Dim nomic-embed-text-v2 (88% retrieval@10) um 4 Punkte hinter 1.024-Dim jina-embeddings-v3 (92%) insgesamt. Die Skalierung auf 1.536 oder 3.072 Dimensionen (einige kommerzielle APIs) bringt für typisches lokales RAG meist wenig. Dimensionen kosten Speicher linear: Ein 50.000-Seiten-Corpus benötigt 0,9 GB bei 768 Dimensionen gegenüber 1,2 GB bei 1.024 Dimensionen gegenüber 3,6 GB bei 3.072 Dimensionen. Der Matryoshka-Trick — nach dem Einbetten abschneiden — gibt Ihnen Flexibilität ohne die Kosten.',
           },
           {
             q: 'Kann ich mehrsprachige Einbettungen ohne Leistungsverlust verwenden?',
@@ -2080,7 +2309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welches Embedding-Modell ist am besten für Chinesisch-RAG?',
-            a: 'Keines der sechs Modelle im Hauptbenchmark wurde mit Chinesisch als primärem Ziel trainiert — das nächstliegende, nomic-embed-text-v2, erreicht nur 84% bei Abruf von Englisch-Abfrage zu chinesischem Dokument. Für Chinesisch-dominierte oder rein chinesische Korpora verwenden Sie stattdessen BAAI/bge-large-zh-v1.5 (rein Chinesisch, MIT-Lizenz, ~90% bei nativen Chinesisch-Benchmarks) oder Qwen3-Embedding-4B (gemischt Chinesisch/Englisch, Apache-2.0, Matryoshka-Trunkierung). Siehe den Abschnitt [Chinesisch und CJK-RAG](#chinese-cjk-rag) oben für den vollständigen Vergleich.',
+            a: 'Keines der sechs Modelle im Hauptbenchmark wurde mit Chinesisch als primärem Ziel trainiert — das nächstliegende, nomic-embed-text-v2, erreicht nur 84% bei Abruf von Englisch-Abfrage zu chinesischem Dokument. Für Chinesisch-dominierte oder rein chinesische Korpora verwenden Sie stattdessen BAAI/bge-large-zh-v1.5 (rein Chinesisch, MIT-Lizenz, von BAAI veröffentlichter C-MTEB-Retrieval-Wert 70,46) oder Qwen3-Embedding-4B (gemischt Chinesisch/Englisch, Apache-2.0, Matryoshka-Trunkierung). Siehe den Abschnitt [Chinesisch und CJK-RAG](#chinese-cjk-rag) oben für den vollständigen Vergleich.',
           },
           {
             q: 'Wie oft sollte ich mein Embedding-Modell aktualisieren?',
@@ -2092,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sind Open-Source-Einbettungen genauso gut wie OpenAIs?',
-            a: 'Für die meisten lokalen RAG-Anwendungsfälle, ja. OpenAI text-embedding-3-large führt immer noch veröffentlichte Englisch-Benchmarks um 2–4 Prozentpunkte bei retrieval@10 an, aber die Lücke hat sich erheblich verengt. jina-embeddings-v3 kam innerhalb von 2 Punkten auf dem Test-Corpus, und die OpenAI-Route erfordert Daten verlassen Ihren Computer — ein Non-Starter für jede Bereitstellung mit Datenschutz- oder Compliance-Einschränkungen. Für reine Qualität bei englischem Text ohne Datenschutz-Anforderung und ein bescheidenes Budget ist OpenAI immer noch die höchste absolute Zahl; für alles andere haben Open-Source-Lösungen aufgeholt.',
+            a: 'Für die meisten lokalen RAG-Fälle ja. OpenAI nannte zum Start im Januar 2024 einen MTEB-Durchschnitt von 64,6 für text-embedding-3-large; vergleichen Sie das mit der aktuellen MTEB-Rangliste, auf der neuere offene Modelle stehen. jina-embeddings-v3 kam auf dem Test-Korpus auf 2 Punkte heran. Der OpenAI-Weg sendet Ihre Dokumente an einen Dritten, was bei Datenschutz- oder Compliance-Vorgaben ausscheiden kann. Der praktische Test ist retrieval@10 mit Ihren eigenen Anfragen.',
           },
           {
             q: 'Beeinflusst Quantisierung die Einbettungsqualität?',
@@ -2108,8 +2337,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich diese Embedding-Modelle mit Ollama ausführen?',
-            a: 'Ja, für die meisten davon. `ollama pull` deckt nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) und Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) direkt aus Ollamas offizieller Bibliothek ab. bge-large-en-v1.5, gte-large und jina-embeddings-v3 sind dort nicht veröffentlicht — führen Sie diese stattdessen mit Sentence Transformers, Hugging Face `transformers` oder einem Text Embeddings Inference-Server aus und richten Sie Ihre RAG-Plattform dann auf diesen Endpunkt statt auf Ollama.',
+            a: 'Ja, für die meisten davon. `ollama pull` deckt nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (Tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) und Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) direkt aus Ollamas offizieller Bibliothek ab. bge-large-en-v1.5 gibt es dort ebenfalls (`ollama pull bge-large`). gte-large und jina-embeddings-v3 sind dort nicht veröffentlicht — führen Sie diese beiden stattdessen mit Sentence Transformers, Hugging Face `transformers` oder einem Text Embeddings Inference-Server aus und richten Sie Ihre RAG-Plattform dann auf diesen Endpunkt statt auf Ollama.',
           },
+          {
+            q: 'Welches leichte Embedding-Modell läuft gut auf einem Laptop ohne GPU?',
+            a: 'Im PromptQuorum-Benchmark war nomic-embed-text-v2 auf der CPU am schnellsten (580 Chunks/Sek). Ist der Speicher knapp, sind all-MiniLM-L6-v2 (46 MB in Ollama), Qwen3-Embedding-0.6B (639 MB) und EmbeddingGemma (622 MB) kleinere Kandidaten, die PromptQuorum nicht getestet hat. Siehe [die Tabelle leichter Modelle](#lightweight-models).',
+          },
+          {
+            q: 'Brauchen lokale Embedding-Modelle Präfixe in Anfragen?',
+            a: 'Manche ja. nomic-embed-text-v2 verlangt `search_query: ` und `search_document: `. Qwen3-Embedding empfiehlt eine Aufgabenanweisung für Anfragen, bge-large-en-v1.5 nennt eine optionale. Nutzen Sie beim Indexieren und Suchen dieselbe Konvention laut Model Card.',
+          },
+          {
+            q: 'Welches lokale Embedding-Modell eignet sich für japanische Dokumente?',
+            a: 'In diesem Benchmark erzielte beim kombinierten japanisch-chinesischen Set nomic-embed-text-v2 den besten Wert (90%), dann jina-embeddings-v3 (84%). Eine reine Japanisch-Zahl gibt es nicht. BAAI/bge-m3, Qwen3-Embedding und EmbeddingGemma nennen 100+ Sprachen; PromptQuorum hat sie nicht auf Japanisch getestet. Messen Sie mit eigenen japanischen Dokumenten.',
+          },
+          {
+            q: 'Sind diese Embedding-Modelle kostenlos kommerziell nutzbar?',
+            a: 'Modelle unter MIT (gte-large, bge-large-en-v1.5, bge-m3) oder Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) erlauben die kommerzielle Nutzung nach diesen Bedingungen. Die offenen Gewichte von jina-embeddings-v3 stehen unter CC BY-NC 4.0, das die kommerzielle Nutzung ohne gesonderte Lizenz ausschließt. EmbeddingGemma hat eigene Gemma-Bedingungen. Lesen Sie vor dem Einsatz die aktuelle Lizenz.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          'Model Card: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          'Model Card: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          'Model Card: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          'Model Card: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'Ollama-Bibliothek (Download-Größen): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          'Standard-Embedding: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (Preis pro 1 Mio. Token), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -2132,8 +2390,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-fr.webp',
@@ -2181,7 +2439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Quel modèle d'embedding est meilleur pour RAG local en 2026 ?",
-        answer: "jina-embeddings-v3 est l'option la plus polyvalente — 92% retrieval@10 sur 4 types de documents, support multilingue natif et troncature Matryoshka pour réduire les dimensions de 1 024 à 512 ou 256 sans ré-embedding. Utilisez bge-large-en-v1.5 si votre corpus est anglophone et que la précision prime sur le support multilingue : il dépasse jina d'environ 3 points sur textes légaux et recherche. Utilisez nomic-embed-text-v2 si l'inférence CPU seule est contrainte — 580 chunks/sec sur CPU moderne, environ 5× plus rapide que les alternatives 1 024-dim. Considérez BAAI/bge-m3 (non inclus ici) si couverture multilingue maximale et GPU disponibles.",
+        answer: "jina-embeddings-v3 est l'option la plus polyvalente — 92% retrieval@10 sur 4 types de documents, support multilingue natif et troncature Matryoshka pour réduire les dimensions de 1 024 à 512 ou 256 sans ré-embedding. Utilisez bge-large-en-v1.5 si votre corpus est anglophone et que la précision prime sur le support multilingue : il dépasse jina d'environ 3 points sur textes légaux et recherche. Utilisez nomic-embed-text-v2 si l'inférence CPU seule est contrainte — 580 chunks/sec sur CPU moderne, environ 5× plus rapide que les alternatives 1 024-dim. Considérez BAAI/bge-m3 (non inclus ici) pour une large couverture multilingue (100+ langues) avec GPU.",
         bullets: [
           "jina-embeddings-v3 — 92% retrieval@10 global, multilingue, troncature Matryoshka, 1 024 → 512 → 256 dims sans ré-embedding. Le choix par défaut.",
           "bge-large-en-v1.5 — 91% anglophone (contrats, recherche), 1 024 dims, plus lent (~95 chunks/sec CPU). Meilleur pour travail critique anglophone.",
@@ -2204,11 +2462,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qualité multilingue', anchor: '#multilingual' },
       { label: 'Chinois et CJK en RAG', anchor: '#chinese-cjk-rag' },
       { label: 'Meilleur modèle d\'embedding pour la recherche de code et RAG', anchor: '#code-embeddings' },
+      { 'label': 'Modèles légers', 'anchor': '#lightweight-models' },
+      { 'label': 'Préfixes de requête', 'anchor': '#query-prefixes' },
       { label: 'Profils par modèle', anchor: '#model-profiles' },
       { label: 'Coût vs OpenAI', anchor: '#cost-vs-openai' },
       { label: 'Arbre de décision', anchor: '#decision-tree' },
       { label: 'Erreurs courantes', anchor: '#common-mistakes' },
       { label: 'FAQ', anchor: '#faq' },
+      { 'label': 'Sources', 'anchor': '#sources' },
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -2273,7 +2534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Mémoire': '2,2 GB',
             'retrieval@10': '90% (EN) / 78% (multi)',
             'Multilingue': 'Anglophone prioritaire',
-            'Meilleur pour': 'Déploiements Apache-2.0',
+            'Meilleur pour': 'Licence permissive MIT',
           },
           {
             'Modèle': 'mxbai-embed-large-v1',
@@ -2292,7 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Vitesse GPU': '1 800 chunks/s',
             'Mémoire': '1,9 GB',
             'retrieval@10': '87% (EN) / 86% (multi)',
-            'Multilingue': '~30 langues',
+            'Multilingue': '70+ langues',
             'Meilleur pour': 'Long-context (8k tokens), multilingue',
           },
           {
@@ -2309,7 +2570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: "Via Ollama ? `ollama pull` couvre 4 des 6 modèles ci-dessus plus les sélections chinois/CJK : nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) et Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` ou `:8b`). bge-large-en-v1.5, gte-large et jina-embeddings-v3 ne sont pas dans la bibliothèque officielle Ollama — utilisez plutôt Sentence Transformers, `transformers` de Hugging Face, ou un serveur Text Embeddings Inference.",
+            text: 'Via Ollama ? `ollama pull` couvre 4 des 6 modèles ci-dessus plus les sélections chinois/CJK : nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`ollama pull bge-m3`) et Qwen3-Embedding-4B/-8B (`ollama pull qwen3-embedding:4b` ou `:8b`). gte-large et jina-embeddings-v3 ne sont pas dans la bibliothèque officielle Ollama (bge-large-en-v1.5 y est : `ollama pull bge-large`) — pour ces deux modèles, utilisez plutôt Sentence Transformers, `transformers` de Hugging Face, ou un serveur Text Embeddings Inference.',
           },
         ],
       },
@@ -2321,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Situation': 'Corpus mélangé, GPU, précision maximale', 'Choisir': 'jina-embeddings-v3' },
           { 'Situation': 'Contrats/recherche anglophone, GPU, critère précision', 'Choisir': 'bge-large-en-v1.5' },
           { 'Situation': 'Laptop CPU-only, précision acceptable sans GPU', 'Choisir': 'nomic-embed-text-v2' },
-          { 'Situation': 'Licence Apache-2.0 requise produit commercial', 'Choisir': 'gte-large ou mxbai-embed-large-v1' },
+          { 'Situation': 'Licence permissive (MIT ou Apache-2.0) requise pour un produit commercial', 'Choisir': 'gte-large ou mxbai-embed-large-v1' },
           { 'Situation': 'Documents longs (8k+ tokens), multilingue', 'Choisir': 'snowflake-arctic-embed-l-v2.0' },
           { 'Situation': 'Troncature dimension future (contrôle coût storage)', 'Choisir': 'jina-embeddings-v3 (Matryoshka)' },
           { 'Situation': 'Corpus lourd code (TypeScript, Python, Rust)', 'Choisir': 'Aucun — embedder code spécialisé (BAAI/bge-code-v1, voyage-code-3)' },
@@ -2381,7 +2642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modèle': 'nomic-embed-text-v2', 'Chunks/sec CPU': '580', 'Temps index 5K pages': '~9 min', 'Notes': 'MoE ; active 305M de 475M params/token' },
           { 'Modèle': 'jina-embeddings-v3', 'Chunks/sec CPU': '220', 'Temps index 5K pages': '~24 min', 'Notes': 'Adapters LoRA ; désactiver pour ~15% plus rapide' },
-          { 'Modèle': 'snowflake-arctic-embed-l-v2.0', 'Chunks/sec CPU': '130', 'Temps index 5K pages': '~40 min', 'Notes': 'Distillé ; flash-attention aide AVX-512' },
+          { 'Modèle': 'snowflake-arctic-embed-l-v2.0', 'Chunks/sec CPU': '130', 'Temps index 5K pages': '~40 min', 'Notes': 'Basé sur la base RetroMAE de bge-m3 (fiche Snowflake)' },
           { 'Modèle': 'gte-large', 'Chunks/sec CPU': '110', 'Temps index 5K pages': '~48 min', 'Notes': '1 024-dim BERT standard ; pas opt CPU' },
           { 'Modèle': 'mxbai-embed-large-v1', 'Chunks/sec CPU': '105', 'Temps index 5K pages': '~50 min', 'Notes': '1 024-dim ; variante -2d offre dims plus petits' },
           { 'Modèle': 'bge-large-en-v1.5', 'Chunks/sec CPU': '95', 'Temps index 5K pages': '~55 min', 'Notes': 'Plus précis anglophone ; plus lent CPU 24 couches' },
@@ -2409,7 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: "Chiffres supposent embedder propriétaire GPU. Modèle chat (Llama 3.1 8B Q4_K_M ~5 GB) déjà chargé : embedder en contention, débit baisse 30–50%. Carte 12 GB : indexer OU chatter — pas les deux pleine vitesse.",
+            text: "Chiffres supposent embedder propriétaire GPU. Modèle chat (Llama 3.1 8B Q4_K_M ~5 GB) déjà chargé : embedder en contention, le débit baisse généralement (l’ampleur dépend de la configuration). Carte 12 GB : indexer OU chatter — pas les deux pleine vitesse.",
           },
         ],
       },
@@ -2462,19 +2723,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: 'Chinois et CJK en RAG : quel modèle d\'embedding gagne ?',
         content:
-          "**Pour corpus lourd en chinois, les six modèles généralistes du benchmark principal ne sont pas la meilleure option.** Dans ce test, nomic-embed-text-v2 menait le groupe généraliste sur contenu chinois/japonais (84% requête EN → document JA/ZH, voir Qualité multilingue ci-dessus), mais deux alternatives conçues spécifiquement dépassent les six modèles principaux sur retrieval chinois natif.",
-        columns: ['Modèle', 'retrieval@10 chinois', 'Dim', 'Licence', 'Meilleur pour'],
+          '**Pour corpus lourd en chinois, les six modèles généralistes du benchmark principal ne sont pas la meilleure option.** Dans ce test, nomic-embed-text-v2 menait le groupe généraliste sur contenu chinois/japonais (84% requête EN → document JA/ZH, voir Qualité multilingue ci-dessus), et des alternatives spécialisées ou plus grandes publient des scores chinois (C-MTEB) à consulter.',
+        columns: [
+          'Modèle',
+          'Retrieval chinois',
+          'Dim',
+          'Licence',
+          'Meilleur pour',
+        ],
         rows: [
-          { 'Modèle': 'BAAI/bge-large-zh-v1.5', 'retrieval@10 chinois': '~90% (benchmark chinois natif)', 'Dim': '1 024', 'Licence': 'MIT', 'Meilleur pour': 'Corpus chinois seul, critique précision' },
-          { 'Modèle': 'Qwen3-Embedding-4B', 'retrieval@10 chinois': '~91% (benchmark chinois natif)', 'Dim': '2 560 (Matryoshka → 32)', 'Licence': 'Apache-2.0', 'Meilleur pour': 'Corpus mixte chinois/anglais, dims flexibles' },
-          { 'Modèle': 'BAAI/bge-m3', 'retrieval@10 chinois': '~88% (benchmark chinois natif)', 'Dim': '1 024', 'Licence': 'MIT', 'Meilleur pour': 'Chinois + 100 autres langues, un seul index' },
-          { 'Modèle': 'jina-embeddings-v3 (ce benchmark)', 'retrieval@10 chinois': '89% (set multilingue, pas exclusivement chinois)', 'Dim': '1 024 (Matryoshka → 256)', 'Licence': 'CC BY-NC 4.0', 'Meilleur pour': 'Déjà jina pour autres langues' },
-          { 'Modèle': 'nomic-embed-text-v2 (ce benchmark)', 'retrieval@10 chinois': '84% (requête EN → document JA/ZH, cross-lingual)', 'Dim': '768', 'Licence': 'Apache-2.0', 'Meilleur pour': 'CPU seul, chinois minorité du corpus' },
+          { 'Modèle': 'BAAI/bge-large-zh-v1.5', 'Retrieval chinois': 'C-MTEB retrieval 70,46 (BAAI)', 'Dim': '1 024', 'Licence': 'MIT', 'Meilleur pour': 'Corpus chinois seul, critique précision' },
+          { 'Modèle': 'Qwen3-Embedding-4B', 'Retrieval chinois': 'C-MTEB retrieval 77,03 (Qwen)', 'Dim': '2 560 (Matryoshka → 32)', 'Licence': 'Apache-2.0', 'Meilleur pour': 'Corpus mixte chinois/anglais, dims flexibles' },
+          { 'Modèle': 'BAAI/bge-m3', 'Retrieval chinois': 'Pas de score C-MTEB sur la fiche', 'Dim': '1 024', 'Licence': 'MIT', 'Meilleur pour': 'Chinois + 100 autres langues, un seul index' },
+          { 'Modèle': 'jina-embeddings-v3 (ce benchmark)', 'Retrieval chinois': '89% (set multilingue, pas exclusivement chinois)', 'Dim': '1 024 (Matryoshka → 256)', 'Licence': 'CC BY-NC 4.0', 'Meilleur pour': 'Déjà jina pour autres langues' },
+          { 'Modèle': 'nomic-embed-text-v2 (ce benchmark)', 'Retrieval chinois': '84% (requête EN → document JA/ZH, cross-lingual)', 'Dim': '768', 'Licence': 'Apache-2.0', 'Meilleur pour': 'CPU seul, chinois minorité du corpus' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: "Si le chinois est la langue dominante ou majoritaire du corpus, ne pas défaut sur les six modèles du benchmark principal — aucun entraîné avec chinois comme cible primaire. BAAI/bge-large-zh-v1.5 (chinois seul, licence MIT) et Qwen3-Embedding-4B (chinois/anglais mixte, Apache-2.0, troncature Matryoshka jusqu'à 32 dims) dépassent tous deux les six généralistes sur benchmarks retrieval chinois natif. Corpora lourds en japonais : même logique — préférer modèle ajusté japonais/CJK à un multilingue généraliste quand japonais est langue majoritaire.",
+            text: 'Si le chinois domine votre corpus, ne prenez pas par défaut les six modèles du benchmark principal. BAAI/bge-large-zh-v1.5 (chinois seul, MIT) et Qwen3-Embedding-4B (chinois/anglais, Apache-2.0, Matryoshka jusqu\'à 32 dimensions) publient des scores de retrieval C-MTEB. PromptQuorum ne les a pas testés, et C-MTEB est une métrique différente du retrieval@10 de cette page : comparez-les sur vos propres documents. Même logique pour un corpus surtout japonais : comparez un modèle adapté au japonais ou au CJK à un multilingue généraliste.',
           },
         ],
       },
@@ -2486,15 +2753,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Modèle', 'retrieval@10 code (ce test / publié)', 'Dim', 'Licence', 'Meilleur pour'],
         rows: [
           { 'Modèle': 'jina-embeddings-v3 (ce benchmark)', 'retrieval@10 code (ce test / publié)': '87% (leader généraliste)', 'Dim': '1 024 (Matryoshka → 256)', 'Licence': 'CC BY-NC 4.0', 'Meilleur pour': 'Corpus mixte code + prose, un seul embedder pour tout' },
-          { 'Modèle': 'voyage-code-3', 'retrieval@10 code (ce test / publié)': 'Leader publié benchmarks retrieval code (pas dans ce test local)', 'Dim': '1 024 (Matryoshka → 256)', 'Licence': 'API commerciale seule — non auto-hébergeable', 'Meilleur pour': 'Corpus code seul où usage API acceptable' },
+          { 'Modèle': 'voyage-code-3', 'retrieval@10 code (ce test / publié)': 'Modèle de code Voyage AI (non testé ici) ; voyage-code-4 est plus récent', 'Dim': '1 024 (Matryoshka → 256)', 'Licence': 'API commerciale seule — non auto-hébergeable', 'Meilleur pour': 'Corpus code seul où usage API acceptable' },
           { 'Modèle': 'BAAI/bge-code-v1', 'retrieval@10 code (ce test / publié)': 'Spécialiste code open-weight publié (pas dans ce test local)', 'Dim': '1 536', 'Licence': 'Apache-2.0', 'Meilleur pour': 'Corpus auto-hébergés lourds en code voulant un embedder code dédié' },
-          { 'Modèle': 'gte-large (ce benchmark)', 'retrieval@10 code (ce test / publié)': '86%', 'Dim': '1 024', 'Licence': 'Apache-2.0', 'Meilleur pour': 'Auto-hébergé, licence permissive, second meilleur score code ici' },
+          { 'Modèle': 'gte-large (ce benchmark)', 'retrieval@10 code (ce test / publié)': '86%', 'Dim': '1 024', 'Licence': 'MIT', 'Meilleur pour': 'Auto-hébergé, licence permissive, second meilleur score code ici' },
           { 'Modèle': 'mxbai-embed-large-v1 (ce benchmark)', 'retrieval@10 code (ce test / publié)': '84%', 'Dim': '1 024', 'Licence': 'Apache-2.0', 'Meilleur pour': 'Équilibre code + prose anglophone' },
         ],
         callouts: [
           {
             type: 'note',
-            text: "Aucun embedder code dédié testé localement ce round — voyage-code-3 API seule, ne peut tourner full local, et BAAI/bge-code-v1 open-weight (Apache-2.0) était hors du périmètre de ce test. Parmi les modèles réellement testés, jina-embeddings-v3 meilleur pick retrieval code (87%), gte-large (86%, Apache-2.0) meilleure alternative licence permissive. Approche pratique corpus lourd code : démarrer jina-embeddings-v3 pour tout, mesurer retrieval@10 sur set requêtes code réelles réservé, ajouter un second index code-spécifique — BAAI/bge-code-v1 est le candidat auto-hébergeable naturel — seulement si l'écart nuit vraiment aux résultats.",
+            text: 'Aucun embedder code dédié testé localement ce round — voyage-code-3 API seule, ne peut tourner full local, et BAAI/bge-code-v1 open-weight (Apache-2.0) était hors du périmètre de ce test. Parmi les modèles réellement testés, jina-embeddings-v3 meilleur pick retrieval code (87%), gte-large (86%, MIT) meilleure alternative licence permissive. Approche pratique corpus lourd code : démarrer jina-embeddings-v3 pour tout, mesurer retrieval@10 sur set requêtes code réelles réservé, ajouter un second index code-spécifique — BAAI/bge-code-v1 est le candidat auto-hébergeable naturel — seulement si l\'écart nuit vraiment aux résultats.',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': 'Préfixes de requête et de document : lisez la fiche', 'content': '**Certains modèles d\'embedding attendent une courte instruction devant chaque texte, et l\'omettre peut dégrader la recherche.** nomic-embed-text-v2 exige `search_query: ` avant les requêtes et `search_document: ` avant les documents. Qwen3-Embedding recommande une instruction de tâche sur les requêtes (sa fiche indique 1–5% de gain sur la plupart des tâches). bge-large-en-v1.5 propose une instruction de requête facultative. L\'appel Ollama ci-dessous encode un extrait en local.', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: 'Modèles d\'embedding de texte local légers (non évalués ici)',
+        content: '**Sur un portable ou un petit serveur, commencez par un petit modèle d\'embedding de texte local et ne montez en taille que si la recherche ne suffit pas.** PromptQuorum n\'a pas testé les quatre modèles ci-dessous. Les caractéristiques viennent de leurs fiches et les tailles de téléchargement de la bibliothèque Ollama.',
+        columns: [
+          'Modèle',
+          'Dim',
+          'Entrée max.',
+          'Licence',
+          'Taille Ollama',
+        ],
+        rows: [
+          { 'Modèle': 'all-MiniLM-L6-v2', 'Dim': '384', 'Entrée max.': '256 sous-mots', 'Licence': 'Apache-2.0', 'Taille Ollama': '46 MB' },
+          { 'Modèle': 'EmbeddingGemma-300m', 'Dim': '768', 'Entrée max.': '2K tokens', 'Licence': 'Conditions Gemma', 'Taille Ollama': '622 MB' },
+          { 'Modèle': 'Qwen3-Embedding-0.6B', 'Dim': '1,024', 'Entrée max.': '32K tokens', 'Licence': 'Apache-2.0', 'Taille Ollama': '639 MB' },
+          { 'Modèle': 'jina-embeddings-v5-text-small', 'Dim': '1,024', 'Entrée max.': '32K tokens', 'Licence': 'CC BY-NC 4.0', 'Taille Ollama': 'Non indiqué ici' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2 est l\'option la plus petite, mais elle tronque les longs extraits. EmbeddingGemma (environ 300M de paramètres, 100+ langues) et Qwen3-Embedding-0.6B (100+ langues) sont les deux candidats multilingues à essayer d\'abord sur matériel limité. jina-embeddings-v5-text-small est la génération plus récente de Jina ; sa licence restreint l\'usage commercial.',
           },
         ],
       },
@@ -2505,16 +2797,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**nomic-embed-text-v2** — MoE open-weights (475M params total, ~305M actif/token). Entraîné 1.6B paires, 100+ langues. Licence Apache-2.0. Forces : débit CPU (5× peers 1 024-dim), recall multilingue fort, footprint RAM minimal. Faiblesses : plafond 768 dims = recall anglophone <1 024-dim. Idéal : laptops CPU-only, corpora multilingue, pipelines indexing fréquents.",
           "**bge-large-en-v1.5 (BAAI)** — 335M params, 1 024 dims, 24 couches. Entraîné surtout anglophone, paires contrastives retrieval. Licence MIT. Forces : top texte anglophone légal/recherche, écosystème mature, fine-tuning documenté. Faiblesses : anglophone seul — perte 12–15 points requêtes multilingues. Idéal : RAG anglophone critique.",
-          "**gte-large (Alibaba)** — 335M params, 1 024 dims. Entraîné paires web, sémantique générale. Licence Apache-2.0. Forces : licence permissive, perf EN forte, support framework large (Sentence Transformers, LangChain, LlamaIndex). Faiblesses : anglophone focus (gte-multilingual-large séparé, +1 GB). Idéal : déploiements commerciaux Apache-2.0.",
+          '**gte-large (Alibaba)** — 335M params, 1 024 dims. Entraîné paires web, sémantique générale. Licence MIT. Forces : licence permissive, perf EN forte, support framework large (Sentence Transformers, LangChain, LlamaIndex). Faiblesses : anglophone focus (des modèles GTE multilingues séparés existent). Idéal : déploiements commerciaux sous licence MIT.',
           "**mxbai-embed-large-v1 (Mixedbread)** — 335M params, 1 024 dims. Distillé base forte, fine-tuning retrieval. Licence Apache-2.0. Forces : perf EN équilibrée, recall multilingue légèrement mieux que bge, variante -2d supporte Matryoshka (modèle séparé). Faiblesses : community plus petite. Idéal : RAG EN avec licence permissive + option -2d dimension flexible.",
-          "**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M params, 1 024 dims, supporte nativement jusqu'à 8 192-token chunks. Licence Apache-2.0. Forces : capacité long-context (most embedders ~512 tokens), ~30 langues, fort docs enterprise. Faiblesses : precision mid-pack short chunks. Idéal : corpora docs longs structurés (contrats, manuels, regulatory filings) où 8k-token chunks utiles.",
+          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M params, 1 024 dims, supporte nativement jusqu\'à 8 192-token chunks. Licence Apache-2.0. Forces : capacité long-context (plusieurs modèles ici plafonnent à 512 tokens), plus de 70 balises de langue sur sa fiche, fort docs enterprise. Faiblesses : precision mid-pack short chunks. Idéal : corpora docs longs structurés (contrats, manuels, regulatory filings) où 8k-token chunks utiles.',
           "**jina-embeddings-v3 (Jina AI)** — 570M params, 1 024 dims + Matryoshka à 768/512/256. Entraîné adapters LoRA task-spécifiques (retrieval, classification, similarity). Support 89 langues. Licence CC BY-NC open weights (commercial licence requise produit payant). Forces : meilleure precision globale benchmark, perf multilingue forte, Matryoshka, adapters task-aware. Faiblesses : licence nécessite attention commerciale. Idéal : RAG personnel, recherche, déploiements où licence acceptable.",
-          "**Qwen3-Embedding-4B / -8B (Alibaba)** — pas dans le benchmark principal 6-modèles ci-dessus, inclus ici pour corpora chinois/CJK et langue mixte (voir section Chinois et CJK en RAG). 2 560 dims avec troncature Matryoshka jusqu'à 32 dims. Licence Apache-2.0. Forces : retrieval chinois le plus fort de tout modèle discuté sur cette page, perf anglophone compétitive, entièrement auto-hébergeable. Faiblesses : footprint mémoire plus large que modèles 335–570M du benchmark principal ; variante 8B nécessite GPU pour débit pratique. Idéal : corpora majoritairement chinois ou mixte chinois/anglais.",
+          '**Qwen3-Embedding-4B / -8B (Alibaba)** — pas dans le benchmark principal 6-modèles ci-dessus, inclus ici pour corpora chinois/CJK et langue mixte (voir section Chinois et CJK en RAG). 2 560 dims avec troncature Matryoshka jusqu\'à 32 dims. Licence Apache-2.0. Forces : score de retrieval C-MTEB publié le plus élevé parmi les modèles cités ici (77,03, non testé par PromptQuorum), perf anglophone compétitive, entièrement auto-hébergeable. Faiblesses : footprint mémoire plus large que modèles 335–570M du benchmark principal ; variante 8B nécessite GPU pour débit pratique. Idéal : corpora majoritairement chinois ou mixte chinois/anglais.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: "Vérifier licence toujours à intégration. Licences embedder changent — bge MIT→restrictif→MIT, jina CC BY-NC open weights (commercial licence), Snowflake Apache-2.0+AUP. README = statement à jour, pas historique.",
+            text: 'Vérifiez toujours la licence au moment de l\'intégration. D\'après Hugging Face : gte-large, bge-large-en-v1.5 et bge-m3 sont sous MIT ; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 et Qwen3-Embedding sous Apache-2.0 ; les poids ouverts de jina-embeddings-v3 sous CC BY-NC 4.0.',
           },
         ],
       },
@@ -2524,7 +2816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Auto-hébergement essentiellement gratuit à l'échelle.** Coûts réels : électricité, amortissement hardware — bruits vs API prix corpus >quelques milliers pages.",
         columns: ['Approche', 'Coût / 1M tokens', 'Temps 1M tokens', 'Notes'],
         rows: [
-          { 'Approche': 'OpenAI text-embedding-3-large (API)', 'Coût / 1M tokens': '€0,12*', 'Temps 1M tokens': '~3 min (réseau)', 'Notes': "Plus haute précision anglophone ; données quittent machine" },
+          { 'Approche': 'OpenAI text-embedding-3-large (API)', 'Coût / 1M tokens': '$0,13', 'Temps 1M tokens': '~3 min (réseau)', 'Notes': 'API cloud ; les données quittent la machine' },
           { 'Approche': 'jina-embeddings-v3 sur RTX 4070', 'Coût / 1M tokens': '~€0,001 (électricité)', 'Temps 1M tokens': '~5 min', 'Notes': 'Meilleure précision locale ; CC BY-NC — vérifier commercial' },
           { 'Approche': 'bge-large-en-v1.5 sur RTX 4070', 'Coût / 1M tokens': '~€0,001', 'Temps 1M tokens': '~12 min', 'Notes': 'Meilleure précision anglophone ; licence MIT' },
           { 'Approche': 'nomic-embed-text-v2 sur RTX 4070', 'Coût / 1M tokens': '~€0,0005', 'Temps 1M tokens': '~3 min 30 sec', 'Notes': 'Plus rapide GPU ; multilingue ; Apache-2.0' },
@@ -2533,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: "Corpus 5K pages (~5M tokens, 1K tokens/page) : OpenAI ~€0,60 full ré-index — trivial. Vrai coût : data egress — chaque chunk quitte machine, compliance régimes refusent souvent. Auto-hébergement priorité privacité et contrôle, deuxième priorité coût. *converti $0,13 taux actuel.",
+            text: 'Corpus 5K pages (~5M tokens, 1K tokens/page) : OpenAI ~$0,65 full ré-index — trivial. Le vrai coût est la sortie des données : chaque chunk quitte la machine, et certains contrats ou règles internes l’interdisent, vérifiez les vôtres. L’auto-hébergement est d’abord un choix de confidentialité et de contrôle, ensuite un choix de coût.',
           },
         ],
       },
@@ -2545,7 +2837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: "Diagramme de décision en 5 étapes : disponibilité GPU → langue du corpus → longueur des documents → besoin de troncature de dimensions → licence commerciale. Choix par défaut en cas de doute : jina-embeddings-v3 (92% retrieval@10, 89 langues multilingues, flexibilité de dimensions Matryoshka). Vérifiez la licence CC BY-NC pour un usage commercial.",
         items: [
           '**1. GPU disponible indexing ?** → Non : nomic-embed-text-v2 (5× CPU). Oui : continuer.',
-          '**2. Corpus anglophone seul ?** → Non : continuer. Oui : bge-large-en-v1.5 si précision prime, gte-large ou mxbai-embed-large-v1 si licence Apache-2.0.',
+          '**2. Corpus anglophone seul ?** → Non : continuer. Oui : bge-large-en-v1.5 si précision prime, gte-large ou mxbai-embed-large-v1 si vous voulez une licence permissive (MIT pour gte-large, Apache-2.0 pour mxbai).',
           "**3. Documents très longs (8k+ token chunks) ?** → Oui : snowflake-arctic-embed-l-v2.0. Non : continuer.",
           "**4. Troncature dimension future (coût storage) ?** → Oui : jina-embeddings-v3 (Matryoshka). Non : continuer.",
           '**5. Produit commercial ?** → Oui : éviter jina-embeddings-v3 (CC BY-NC) sans licence commercial — nomic-embed-text-v2 (Apache-2.0) ou BAAI/bge-m3 (MIT).',
@@ -2556,12 +2848,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: 'Erreurs courantes modèle embedding',
         items: [
-          "**Erreur 1 : Garder default plateforme.** AnythingLLM tiny embedder built-in ; PrivateGPT all-MiniLM-L6-v2 ; Open WebUI nomic-embed-text-v1.5. Tous trois perd 5–10 points retrieval@10 vs jina-embeddings-v3. Changer.",
+          '**Erreur 1 : garder l\'embedder par défaut sans le vérifier.** L\'embedder intégré d\'AnythingLLM et celui par défaut d\'Open WebUI sont all-MiniLM-L6-v2, qui tronque par défaut l\'entrée au-delà de 256 sous-mots. Le fichier de configuration actuel de PrivateGPT vous laisse choisir le modèle d\'embedding. PromptQuorum n\'a pas évalué ces réglages par défaut : mesurez la recherche sur vos documents avant et après le changement.',
           "**Erreur 2 : Modèle 1 024-dim quand 768-dim déjà 90% retrieval@10.** Gain marginal rarement justifie storage doublé + CPU 5× plus lent. nomic-embed-text-v2 atteint 88% — assez plupart cas.",
           "**Erreur 3 : Embedder anglophone seul pour corpus mélangé.** bge-large-en-v1.5 meilleur anglophone, pire sur japonais/chinois. « Meilleur » est corpus-dépendant — mesurez votre data.",
           "**Erreur 4 : Ignorer licence.** jina-embeddings-v3 CC BY-NC open weights. Produit payant sans licence commercial = problème légal. Vérifier toujours intégration.",
           "**Erreur 5 : Benchmark corpus trop petit.** Six modèles tous excellents 100 docs. Différences deviennent décisives >5K chunks où ceiling recall faibles embedders remonte. Tester ≥5K chunks votre contenu.",
-          "**Erreur 6 : Oublier changement embedder force full ré-index.** Zéro plateforme RAG supporte migration incrémentale. Budget 30–90 min par 5K pages. Choisir une fois, swap délibérément.",
+          "**Erreur 6 : Oublier changement embedder force full ré-index.** Les vecteurs de modèles différents ne sont pas comparables : prévoyez de tout réindexer. Budget 30–90 min par 5K pages. Choisir une fois, swap délibérément.",
         ],
       },
       faq: {
@@ -2574,7 +2866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dimensions plus grandes améliorent vraiment retrieval ?',
-            a: "Jusqu'à ~1 024, oui. Au-delà, non. Test : 768-dim nomic (88% retrieval@10) perd 4 points vs 1 024-dim jina (92%) global. Dimensions 1 536 ou 3 072 (APIs commerciales) gagne <1 point benchmarks. Dimensions coût storage linéaire : 50K corpus = 0.9 GB à 768 dims vs 1.2 GB à 1 024 vs 3.6 GB à 3 072. Matryoshka trick — troncature après embedding — flexibilité sans coût.",
+            a: 'Jusqu\'à ~1 024, oui. Au-delà, non. Test : 768-dim nomic (88% retrieval@10) perd 4 points vs 1 024-dim jina (92%) global. Dimensions 1 536 ou 3 072 (APIs commerciales) apportent en général peu pour un RAG local typique. Dimensions coût storage linéaire : 50K corpus = 0.9 GB à 768 dims vs 1.2 GB à 1 024 vs 3.6 GB à 3 072. Matryoshka trick — troncature après embedding — flexibilité sans coût.',
           },
           {
             q: 'Embeddings multilingues sans perte ?',
@@ -2586,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel modèle d\'embedding est meilleur pour RAG chinois ?',
-            a: "Aucun des six modèles du benchmark principal entraîné avec chinois comme cible primaire — le plus proche, nomic-embed-text-v2, atteint seulement 84% retrieval requête EN-vers-document chinois. Corpora majoritairement chinois ou chinois seul : utilisez BAAI/bge-large-zh-v1.5 (chinois seul, licence MIT, ~90% benchmarks chinois natifs) ou Qwen3-Embedding-4B (chinois/anglais mixte, Apache-2.0, troncature Matryoshka) à la place. Voir la section [Chinois et CJK en RAG](#chinese-cjk-rag) ci-dessus pour comparaison complète.",
+            a: 'Aucun des six modèles du benchmark principal entraîné avec chinois comme cible primaire — le plus proche, nomic-embed-text-v2, atteint seulement 84% retrieval requête EN-vers-document chinois. Corpora majoritairement chinois ou chinois seul : utilisez BAAI/bge-large-zh-v1.5 (chinois seul, licence MIT, score de retrieval C-MTEB de 70,46 publié par BAAI) ou Qwen3-Embedding-4B (chinois/anglais mixte, Apache-2.0, troncature Matryoshka) à la place. Voir la section [Chinois et CJK en RAG](#chinese-cjk-rag) ci-dessus pour comparaison complète.',
           },
           {
             q: 'Quand upgrader embedding model ?',
@@ -2598,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Open-source embeddings aussi bons qu'OpenAI ?",
-            a: "Plupart cas local RAG, oui. OpenAI text-embedding-3-large lead benchmarks anglophone 2–4 points retrieval@10, gap rétrécit. jina-embeddings-v3 vient dans 2 points test corpus, OpenAI route requiert data quitter machine — non-starter compliance/privacy. Pure qualité anglophone, pas privacy constraint, budget humble : OpenAI nombre absolu plus haut ; sinon open-source rattrapé.",
+            a: 'Pour la plupart des usages RAG locaux, oui. OpenAI annonçait une moyenne MTEB de 64,6 pour text-embedding-3-large à son lancement en janvier 2024 ; comparez avec le classement MTEB actuel, qui contient des modèles ouverts plus récents. jina-embeddings-v3 s\'est approché à 2 points sur le corpus de test. La voie OpenAI envoie vos documents à un tiers, ce qui peut l\'exclure en cas d\'exigences de confidentialité ou de conformité. Le test pratique reste le retrieval@10 sur vos propres requêtes.',
           },
           {
             q: 'Quantisation affect embedding quality ?',
@@ -2614,8 +2906,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je exécuter ces modèles d\'embedding avec Ollama ?',
-            a: "Oui, pour la plupart. `ollama pull` couvre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) et Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directement depuis la bibliothèque officielle Ollama. bge-large-en-v1.5, gte-large et jina-embeddings-v3 n'y sont pas publiés — utilisez plutôt Sentence Transformers, `transformers` de Hugging Face, ou un serveur Text Embeddings Inference, puis pointez votre plateforme RAG vers cet endpoint au lieu d'Ollama.",
+            a: 'Oui, pour la plupart. `ollama pull` couvre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) et Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directement depuis la bibliothèque officielle Ollama. bge-large-en-v1.5 y figure aussi (`ollama pull bge-large`). gte-large et jina-embeddings-v3 n\'y sont pas publiés — pour ces deux-là, utilisez plutôt Sentence Transformers, `transformers` de Hugging Face, ou un serveur Text Embeddings Inference, puis pointez votre plateforme RAG vers cet endpoint au lieu d\'Ollama.',
           },
+          {
+            q: 'Quel modèle d\'embedding léger utiliser sur un portable sans GPU ?',
+            a: 'Dans le benchmark PromptQuorum, nomic-embed-text-v2 était le plus rapide sur CPU (580 chunks/sec). Si la mémoire est limitée, all-MiniLM-L6-v2 (46 MB dans Ollama), Qwen3-Embedding-0.6B (639 MB) et EmbeddingGemma (622 MB) sont des candidats plus petits que PromptQuorum n\'a pas testés. Voir [le tableau des modèles légers](#lightweight-models).',
+          },
+          {
+            q: 'Les modèles d\'embedding locaux ont-ils besoin de préfixes ?',
+            a: 'Certains oui. nomic-embed-text-v2 exige `search_query: ` et `search_document: `. Qwen3-Embedding recommande une instruction de tâche sur les requêtes et bge-large-en-v1.5 en propose une facultative. Gardez la même convention à l\'indexation et à la recherche, selon la fiche.',
+          },
+          {
+            q: 'Quel modèle d\'embedding local pour des documents en japonais ?',
+            a: 'Dans ce benchmark, le jeu multilingue réunissant japonais et chinois a obtenu son meilleur score avec nomic-embed-text-v2 (90%), puis jina-embeddings-v3 (84%). Il n\'existe pas de chiffre pour le japonais seul. BAAI/bge-m3, Qwen3-Embedding et EmbeddingGemma annoncent 100+ langues ; PromptQuorum ne les a pas testés en japonais. Mesurez sur vos propres documents.',
+          },
+          {
+            q: 'Ces modèles d\'embedding sont-ils gratuits pour un usage commercial ?',
+            a: 'Les modèles sous MIT (gte-large, bge-large-en-v1.5, bge-m3) ou Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) autorisent l\'usage commercial selon ces licences. Les poids ouverts de jina-embeddings-v3 sont sous CC BY-NC 4.0, qui exclut l\'usage commercial sans licence séparée. EmbeddingGemma a ses propres conditions Gemma. Lisez la licence en vigueur avant de livrer.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          'fiche du modèle: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          'fiche du modèle: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          'fiche du modèle: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          'fiche du modèle: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'bibliothèque Ollama (tailles de téléchargement): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          'embedding par défaut: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI : text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (prix par million de tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -2638,8 +2959,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-ja.webp',
@@ -2686,6 +3007,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'snowflake arctic embed',
       '埋め込みモデル取得精度',
       'ローカルRAG埋め込み2026',
+      'embeddingモデル ローカル',
+      'nomic-embed-text 日本語',
     ],
     leadAnswerBlock:
       '**2026年5月にテストされた100クエリ×4ドキュメントタイプの場合、jina-embeddings-v3が全体的な取得精度で勝ちます（92% retrieval@10）、nomic-embed-text-v2がCPU スループットで勝ちます（580チャンク/秒—重い1024次元モデルのおよそ5倍）、bge-large-en-v1.5がピュア英語コンテンツで勝ちます（法的および研究で91%）。ほとんどのローカルRAGデプロイメントの場合、jina-embeddings-v3はデフォルトを超える選択肢です：すぐに多言語対応、トップティアの精度、およびマトリョーシカ次元切り詰めにより、コーパスを再埋め込みしなくても品質をスピードとトレードできます。**',
@@ -2693,7 +3016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '2026年のローカルRAGに最適な埋め込みモデルは何ですか？',
         answer:
-          'jina-embeddings-v3は最強のオールラウンダーです—4ドキュメントタイプ全体で92% retrieval@10、ネイティブ多言語サポート、およびマトリョーシカ次元切り詰めにより、ベクトルサイズを1,024から512または256次元に削減でき、再埋め込みは不要です。コーパスが英語のみで、多言語サポートより精度の方が重要な場合はbge-large-en-v1.5を使用してください。jinaより約3ポイント上回ります（法的および研究テキスト）。CPUのみの推論がハードな制約である場合はnomic-embed-text-v2を使用してください—最新のCPUで約580チャンク/秒で埋め込みます。これは1,024次元の代替品より約5倍高速です。GPUを備えていて最高の多言語カバレッジを必要とする場合はBAAI/bge-m3を使用してください（このベンチマークには含まれていませんが、フラグを立てる価値があります）。',
+          'jina-embeddings-v3は最強のオールラウンダーです—4ドキュメントタイプ全体で92% retrieval@10、ネイティブ多言語サポート、およびマトリョーシカ次元切り詰めにより、ベクトルサイズを1,024から512または256次元に削減でき、再埋め込みは不要です。コーパスが英語のみで、多言語サポートより精度の方が重要な場合はbge-large-en-v1.5を使用してください。jinaより約3ポイント上回ります（法的および研究テキスト）。CPUのみの推論がハードな制約である場合はnomic-embed-text-v2を使用してください—最新のCPUで約580チャンク/秒で埋め込みます。これは1,024次元の代替品より約5倍高速です。GPUを備えていて幅広い多言語対応（100以上の言語）が必要な場合はBAAI/bge-m3を使用してください（このベンチマークには含まれていませんが、フラグを立てる価値があります）。',
         bullets: [
           'jina-embeddings-v3—92% retrieval@10全体、多言語、マトリョーシカ切り詰め、1,024→512→256次元（再埋め込み不要）。デフォルトを超える選択肢。',
           'bge-large-en-v1.5—英語で91%（法的、研究）、1,024次元、遅い（CPU上で約95チャンク/秒）。英語のみ、精度が重要な作業に最適。',
@@ -2716,11 +3039,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '多言語品質', anchor: '#multilingual' },
       { label: '中国語とCJKのRAG', anchor: '#chinese-cjk-rag' },
       { label: 'コード検索とRAGに最適な埋め込みモデル', anchor: '#code-embeddings' },
+      { 'label': '軽量モデル', 'anchor': '#lightweight-models' },
+      { 'label': 'クエリのプレフィックス', 'anchor': '#query-prefixes' },
       { label: 'モデルごとのプロファイル', anchor: '#model-profiles' },
       { label: 'OpenAI text-embedding-3-largeとのコスト比較', anchor: '#cost-vs-openai' },
       { label: '決定木：どのエンベッダーを選ぶべきですか？', anchor: '#decision-tree' },
       { label: '一般的なミス', anchor: '#common-mistakes' },
       { label: 'FAQ', anchor: '#faq' },
+      { 'label': '出典', 'anchor': '#sources' },
       { label: '関連情報', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -2786,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'メモリ': '2.2GB',
             'retrieval@10': '90%（英）/ 78%（多）',
             '多言語': '英語フォーカス',
-            '最適用途': 'Apache-2.0ライセンスデプロイメント',
+            '最適用途': '寛容なMITライセンス',
           },
           {
             'モデル': 'mxbai-embed-large-v1',
@@ -2805,7 +3131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'スピード（GPU）': '1,800チャンク/秒',
             'メモリ': '1.9GB',
             'retrieval@10': '87%（英）/ 86%（多）',
-            '多言語': '～30言語',
+            '多言語': '70以上の言語',
             '最適用途': 'ロングコンテキスト（8kトークン）チャンク、多言語',
           },
           {
@@ -2822,7 +3148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Ollamaでこれらを実行しますか？`ollama pull`はここにある6モデルのうち4つと、中国語/CJK向けのモデルをカバーしています：nomic-embed-text-v2（`ollama pull nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`ollama pull mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`ollama pull snowflake-arctic-embed2`）、BAAI/bge-m3（`ollama pull bge-m3`）、Qwen3-Embedding-4B/-8B（`ollama pull qwen3-embedding:4b`または`:8b`）。bge-large-en-v1.5、gte-large、jina-embeddings-v3はOllamaの公式ライブラリには含まれていません——代わりにSentence Transformers、Hugging Faceの`transformers`、またはText Embeddings Inferenceサーバーで実行してください。',
+            text: 'Ollamaでこれらを実行しますか？`ollama pull`はここにある6モデルのうち4つと、中国語/CJK向けのモデルをカバーしています：nomic-embed-text-v2（`ollama pull nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`ollama pull mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`ollama pull snowflake-arctic-embed2`）、BAAI/bge-m3（`ollama pull bge-m3`）、Qwen3-Embedding-4B/-8B（`ollama pull qwen3-embedding:4b`または`:8b`）。gte-largeとjina-embeddings-v3はOllamaの公式ライブラリにありません（bge-large-en-v1.5はあります：`ollama pull bge-large`）——この2つは代わりにSentence Transformers、Hugging Faceの`transformers`、またはText Embeddings Inferenceサーバーで実行してください。',
           },
         ],
       },
@@ -2835,7 +3161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '状況': '多言語コーパス、利用可能なGPU、最高の全体的精度を必要とします', '選択': 'jina-embeddings-v3' },
           { '状況': '英語のみの法律または研究、利用可能なGPU、精度が重要です', '選択': 'bge-large-en-v1.5' },
           { '状況': 'CPUのみノートパソコン、GPUなしで許容可能な精度を必要とします', '選択': 'nomic-embed-text-v2' },
-          { '状況': '商用製品に寛容なApache-2.0ライセンスが必要です', '選択': 'gte-large または mxbai-embed-large-v1' },
+          { '状況': '商用製品向けに寛容なライセンス（MITまたはApache-2.0）が必要', '選択': 'gte-large または mxbai-embed-large-v1' },
           { '状況': '長いドキュメント（8k+トークンチャンク）および多言語', '選択': 'snowflake-arctic-embed-l-v2.0' },
           { '状況': '後で柔軟に次元を切り詰めたい（ストレージコスト管理）', '選択': 'jina-embeddings-v3（マトリョーシカ）' },
           { '状況': 'コード集約的コーパス（TypeScript、Python、Rust）', '選択': '6つのいずれでもない—コード固有のエンベッダーを使用してください（BAAI/bge-code-v1、voyage-code-3）' },
@@ -2898,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'モデル': 'nomic-embed-text-v2', 'チャンク/秒（CPU）': '580', '5Kページコーパスインデックス時間': '～9分', 'ノート': '混合専門家；1トークンあたり475Mパラメータのうち305Mを活性化' },
           { 'モデル': 'jina-embeddings-v3', 'チャンク/秒（CPU）': '220', '5Kページコーパスインデックス時間': '～24分', 'ノート': 'LoRAアダプタ；追加で～15%速度のためにアダプタを無効にできます' },
-          { 'モデル': 'snowflake-arctic-embed-l-v2.0', 'チャンク/秒（CPU）': '130', '5Kページコーパスインデックス時間': '～40分', 'ノート': '大きなベースから蒸留；フラッシュアテンションはAVX-512で役立ちます' },
+          { 'モデル': 'snowflake-arctic-embed-l-v2.0', 'チャンク/秒（CPU）': '130', '5Kページコーパスインデックス時間': '～40分', 'ノート': 'bge-m3のRetroMAEベースを利用（Snowflakeのモデルカード）' },
           { 'モデル': 'gte-large', 'チャンク/秒（CPU）': '110', '5Kページコーパスインデックス時間': '～48分', 'ノート': '標準1,024次元BERTスタイル；CPU最適化なし' },
           { 'モデル': 'mxbai-embed-large-v1', 'チャンク/秒（CPU）': '105', '5Kページコーパスインデックス時間': '～50分', 'ノート': '標準1,024次元；mxbai-embed-2dバリアントはより小さな次元を提供します' },
           { 'モデル': 'bge-large-en-v1.5', 'チャンク/秒（CPU）': '95', '5Kページコーパスインデックス時間': '～55分', 'ノート': '英語で最も正確；24レイヤー× 1,024次元のため最もCPU遅い' },
@@ -2927,7 +3253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'これらの番号は、埋め込みモデルがGPUを所有することを前提としています。チャットモデル（Llama 3.1 8B Q4_K_M約5GB占有）が既に読み込まれている場合、エンベッダーはVRAMと競合し、スループットは競合による30〜50%低下します。12GBカードでは、インデックス化またはチャット—同時にその両方をできません。',
+            text: 'これらの番号は、埋め込みモデルがGPUを所有することを前提としています。チャットモデル（Llama 3.1 8B Q4_K_M約5GB占有）が既に読み込まれている場合、エンベッダーはVRAMと競合し、競合によりスループットは通常低下します（低下幅は構成によります）。12GBカードでは、インデックス化またはチャット—同時にその両方をできません。',
           },
         ],
       },
@@ -2982,19 +3308,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: '中国語とCJKのRAG：どの埋め込みモデルが勝つか？',
         content:
-          '**中国語が多いコーパスの場合、メインベンチマークの6つの汎用モデルは最強の選択肢ではありません。** このテストでは、nomic-embed-text-v2が中国語/日本語コンテンツで汎用グループを主導しました（英語クエリ→JA/ZHドキュメントで84%、上の多言語品質を参照）が、ネイティブ中国語取得では2つの専用代替モデルがメインの6モデルすべてを上回ります。',
-        columns: ['モデル', '中国語retrieval@10', '次元', 'ライセンス', '最適用途'],
+          '**中国語が多いコーパスの場合、メインベンチマークの6つの汎用モデルは最強の選択肢ではありません。** このテストでは、nomic-embed-text-v2が中国語/日本語コンテンツで汎用グループを主導しました（英語クエリ→JA/ZHドキュメントで84%、上の多言語品質を参照）が、専用モデルやより大きなモデルは中国語ベンチマーク（C-MTEB）のスコアを公表しているので確認する価値があります。',
+        columns: [
+          'モデル',
+          '中国語の検索性能',
+          '次元',
+          'ライセンス',
+          '最適用途',
+        ],
         rows: [
-          { 'モデル': 'BAAI/bge-large-zh-v1.5', '中国語retrieval@10': '～90%（ネイティブ中国語ベンチマーク）', '次元': '1,024', 'ライセンス': 'MIT', '最適用途': '中国語のみのコーパス、精度重視' },
-          { 'モデル': 'Qwen3-Embedding-4B', '中国語retrieval@10': '～91%（ネイティブ中国語ベンチマーク）', '次元': '2,560（マトリョーシカ→32）', 'ライセンス': 'Apache-2.0', '最適用途': '中国語/英語混合コーパス、柔軟な次元' },
-          { 'モデル': 'BAAI/bge-m3', '中国語retrieval@10': '～88%（ネイティブ中国語ベンチマーク）', '次元': '1,024', 'ライセンス': 'MIT', '最適用途': '中国語+他の100言語を1つのインデックスで' },
-          { 'モデル': 'jina-embeddings-v3（このベンチマーク）', '中国語retrieval@10': '89%（多言語セット、中国語専用ではない）', '次元': '1,024（マトリョーシカ→256）', 'ライセンス': 'CC BY-NC 4.0', '最適用途': '他の言語で既にjinaを使用している場合' },
-          { 'モデル': 'nomic-embed-text-v2（このベンチマーク）', '中国語retrieval@10': '84%（英語クエリ→JA/ZHドキュメント、クロスリンガル）', '次元': '768', 'ライセンス': 'Apache-2.0', '最適用途': 'CPU専用、中国語がコーパスの少数派' },
+          { 'モデル': 'BAAI/bge-large-zh-v1.5', '中国語の検索性能': 'C-MTEB検索 70.46（BAAI公表）', '次元': '1,024', 'ライセンス': 'MIT', '最適用途': '中国語のみのコーパス、精度重視' },
+          { 'モデル': 'Qwen3-Embedding-4B', '中国語の検索性能': 'C-MTEB検索 77.03（Qwen公表）', '次元': '2,560（マトリョーシカ→32）', 'ライセンス': 'Apache-2.0', '最適用途': '中国語/英語混合コーパス、柔軟な次元' },
+          { 'モデル': 'BAAI/bge-m3', '中国語の検索性能': 'モデルカードにC-MTEB値なし', '次元': '1,024', 'ライセンス': 'MIT', '最適用途': '中国語+他の100言語を1つのインデックスで' },
+          { 'モデル': 'jina-embeddings-v3（このベンチマーク）', '中国語の検索性能': '89%（多言語セット、中国語専用ではない）', '次元': '1,024（マトリョーシカ→256）', 'ライセンス': 'CC BY-NC 4.0', '最適用途': '他の言語で既にjinaを使用している場合' },
+          { 'モデル': 'nomic-embed-text-v2（このベンチマーク）', '中国語の検索性能': '84%（英語クエリ→JA/ZHドキュメント、クロスリンガル）', '次元': '768', 'ライセンス': 'Apache-2.0', '最適用途': 'CPU専用、中国語がコーパスの少数派' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'コーパスで中国語が支配的または多数派の言語である場合、メインベンチマークの6モデルをデフォルトにしないでください—どれも中国語を主要ターゲットとして訓練されていません。BAAI/bge-large-zh-v1.5（中国語専用、MITライセンス）とQwen3-Embedding-4B（中国語/英語混合、Apache-2.0、32次元までのマトリョーシカ切り詰め）はどちらも、ネイティブ中国語取得ベンチマークで汎用の6モデルを上回ります。日本語が多いコーパスにも同じ論理が当てはまります：日本語が多数派の言語である場合、汎用の多言語モデルよりも日本語またはCJKに調整されたモデルを優先してください。',
+            text: '中国語が中心のコーパスでは、本ベンチマークの6モデルを既定にしないでください。BAAI/bge-large-zh-v1.5（中国語専用、MIT）とQwen3-Embedding-4B（中国語・英語混在、Apache-2.0、Matryoshkaで32次元まで）はC-MTEBの検索スコアを公表しています。PromptQuorumは両モデルを未テストで、C-MTEBは本ページのretrieval@10とは別の指標なので、ご自身の文書で比較してください。日本語中心のコーパスも同様に、日本語・CJK向けモデルと汎用多言語モデルを比較してください。',
           },
         ],
       },
@@ -3006,15 +3338,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['モデル', 'コードretrieval@10（本テスト／公開値）', '次元', 'ライセンス', '最適用途'],
         rows: [
           { 'モデル': 'jina-embeddings-v3（このベンチマーク）', 'コードretrieval@10（本テスト／公開値）': '87%（汎用モデルの首位）', '次元': '1,024（マトリョーシカ→256）', 'ライセンス': 'CC BY-NC 4.0', '最適用途': 'コード＋文章の混合コーパス、すべてを1つのエンベッダーで' },
-          { 'モデル': 'voyage-code-3', 'コードretrieval@10（本テスト／公開値）': 'コード取得ベンチマークでの公開値首位（本ローカルテストには含まれていない）', '次元': '1,024（マトリョーシカ→256）', 'ライセンス': '商用APIのみ—セルフホスト不可', '最適用途': 'API利用が許容されるコード専用コーパス' },
+          { 'モデル': 'voyage-code-3', 'コードretrieval@10（本テスト／公開値）': 'Voyage AIのコード用モデル（本テスト対象外）。後継のvoyage-code-4もあり', '次元': '1,024（マトリョーシカ→256）', 'ライセンス': '商用APIのみ—セルフホスト不可', '最適用途': 'API利用が許容されるコード専用コーパス' },
           { 'モデル': 'BAAI/bge-code-v1', 'コードretrieval@10（本テスト／公開値）': '公開されているオープンウェイトのコード専用モデル（本ローカルテストには含まれていない）', '次元': '1,536', 'ライセンス': 'Apache-2.0', '最適用途': 'セルフホストでコード専用エンベッダーを求めるコード集約コーパス' },
-          { 'モデル': 'gte-large（このベンチマーク）', 'コードretrieval@10（本テスト／公開値）': '86%', '次元': '1,024', 'ライセンス': 'Apache-2.0', '最適用途': 'セルフホスト、寛容なライセンス、ここでは2番目に良いコードスコア' },
+          { 'モデル': 'gte-large（このベンチマーク）', 'コードretrieval@10（本テスト／公開値）': '86%', '次元': '1,024', 'ライセンス': 'MIT', '最適用途': 'セルフホスト、寛容なライセンス、ここでは2番目に良いコードスコア' },
           { 'モデル': 'mxbai-embed-large-v1（このベンチマーク）', 'コードretrieval@10（本テスト／公開値）': '84%', '次元': '1,024', 'ライセンス': 'Apache-2.0', '最適用途': 'コードと英語の文章のバランス' },
         ],
         callouts: [
           {
             type: 'note',
-            text: '今回のラウンドでは専用のコードエンベッダーをローカルでベンチマークしませんでした—voyage-code-3はAPI専用のため完全にローカルで実行できず、オープンウェイトのBAAI/bge-code-v1（Apache-2.0）は今回のテスト範囲外でした。実際にテストしたモデルの中では、jina-embeddings-v3が最良のコード取得選択肢（87%）で、gte-large（86%、Apache-2.0）が最良の寛容なライセンスの代替です。コード集約的なコーパスへの実用的なアプローチ：まずjina-embeddings-v3ですべてを賄い、実際のコードクエリのホールドアウトセットでretrieval@10を測定し、そのギャップが実際に結果を損なう場合のみ—BAAI/bge-code-v1が自然なセルフホスト候補です—2番目のコード専用インデックスを追加してください。',
+            text: '今回のラウンドでは専用のコードエンベッダーをローカルでベンチマークしませんでした—voyage-code-3はAPI専用のため完全にローカルで実行できず、オープンウェイトのBAAI/bge-code-v1（Apache-2.0）は今回のテスト範囲外でした。実際にテストしたモデルの中では、jina-embeddings-v3が最良のコード取得選択肢（87%）で、gte-large（86%、MIT）が最良の寛容なライセンスの代替です。コード集約的なコーパスへの実用的なアプローチ：まずjina-embeddings-v3ですべてを賄い、実際のコードクエリのホールドアウトセットでretrieval@10を測定し、そのギャップが実際に結果を損なう場合のみ—BAAI/bge-code-v1が自然なセルフホスト候補です—2番目のコード専用インデックスを追加してください。',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': 'クエリと文書のプレフィックス：モデルカードを確認', 'content': '**一部の埋め込みモデルは各テキストの前に短い指示文を必要とし、省くと検索性能が下がる場合があります。** nomic-embed-text-v2はクエリの前に`search_query: `、文書の前に`search_document: `が必要です。Qwen3-Embeddingはクエリにタスク指示を推奨しています（モデルカードではほとんどのタスクで1〜5%の改善）。bge-large-en-v1.5は任意のクエリ指示を記載しています。次のOllama呼び出しは文書チャンクをローカルで埋め込みます。', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: '軽量なローカルテキスト埋め込みモデル（未ベンチマーク）',
+        content: '**ノートPCや小型サーバーでは、まず小さなローカルのテキスト埋め込みモデルから始め、検索性能が足りない場合だけ大きくします。** 以下の4モデルはPromptQuorumでは未テストです。仕様は各モデルカード、ダウンロードサイズはOllamaライブラリによります。',
+        columns: [
+          'モデル',
+          '次元',
+          '最大入力',
+          'ライセンス',
+          'Ollamaサイズ',
+        ],
+        rows: [
+          { 'モデル': 'all-MiniLM-L6-v2', '次元': '384', '最大入力': '256ワードピース', 'ライセンス': 'Apache-2.0', 'Ollamaサイズ': '46 MB' },
+          { 'モデル': 'EmbeddingGemma-300m', '次元': '768', '最大入力': '2Kトークン', 'ライセンス': 'Gemma利用規約', 'Ollamaサイズ': '622 MB' },
+          { 'モデル': 'Qwen3-Embedding-0.6B', '次元': '1,024', '最大入力': '32Kトークン', 'ライセンス': 'Apache-2.0', 'Ollamaサイズ': '639 MB' },
+          { 'モデル': 'jina-embeddings-v5-text-small', '次元': '1,024', '最大入力': '32Kトークン', 'ライセンス': 'CC BY-NC 4.0', 'Ollamaサイズ': 'ここでは未記載' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2は最小ですが、長いチャンクは切り捨てられます。EmbeddingGemma（約3億パラメータ、100以上の言語）とQwen3-Embedding-0.6B（100以上の言語）は、限られた環境でまず試したい多言語の候補です。jina-embeddings-v5-text-smallはJinaの新しい世代ですが、ライセンスは商用利用を制限します。',
           },
         ],
       },
@@ -3025,17 +3382,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**各モデルは異なる設計意図を持っています。** 上のベンチマーク番号はそれらの設計選択から来ています。',
         items: [
           '**nomic-embed-text-v2**—オープンウェイト混合専門家（475Mの総パラメータ、1トークンあたり約305Mアクティブ）。100以上の言語全体で1.6B対で訓練。ライセンス：Apache-2.0。強み：CPUスループット（1,024次元ピア比で5倍高速）、強いクロスリンガルリコール、最小メモリフットプリント。弱点：768次元天井は1,024次元モデルと比較してわずかに低い英語リコールを意味します。CPU専用ノートパソコン、多言語コーパス、頻繁に実行する必要がある任意のインデックス化パイプラインに最適。',
-          '**bge-large-en-v1.5（BAAI）**—335Mパラメータ、1,024次元、24レイヤー。主に取得に焦点を当てた対比ペアを持つ英語で訓練。ライセンス：MIT。強み：英語の法的および研究テキストでトップティア、成熟したエコシステム（すべてのローカルRAGプラットフォームはそれをサポート）、ファインチューニング下でよく文書化された動作。弱点：英語のみ—多言語クエリで12〜15ポイント低下します。テストで最も遅いCPUスループット。正確性がインデックス化速度より重要な、英語のみのRAGに最適。',
-          '**gte-large（Alibaba）**—335Mパラメータ、1,024次元。一般的なセマンティック検索に焦点を当てたWebペアで訓練。ライセンス：Apache-2.0。強み：寛容なライセンス、強力な英語パフォーマンス、幅広いフレームワークサポート（Sentence Transformers、LangChain、LlamaIndex）。弱点：英語フォーカス（gte-multilingual-largeは別に存在し、～1GBメモリを追加）。Apache-2.0がライセンスレビューを簡素化する商用デプロイメントに最適。',
+          '**bge-large-en-v1.5（BAAI）**—335Mパラメータ、1,024次元、24レイヤー。主に取得に焦点を当てた対比ペアを持つ英語で訓練。ライセンス：MIT。強み：英語の法的および研究テキストでトップティア、成熟したエコシステム（幅広くサポート）、ファインチューニング下でよく文書化された動作。弱点：英語のみ—多言語クエリで12〜15ポイント低下します。テストで最も遅いCPUスループット。正確性がインデックス化速度より重要な、英語のみのRAGに最適。',
+          '**gte-large（Alibaba）**—335Mパラメータ、1,024次元。一般的なセマンティック検索に焦点を当てたWebペアで訓練。ライセンス：MIT。強み：寛容なライセンス、強力な英語パフォーマンス、幅広いフレームワークサポート（Sentence Transformers、LangChain、LlamaIndex）。弱点：英語フォーカス（多言語版のGTEモデルは別に存在）。MITライセンスがライセンス審査を簡素化する商用デプロイメントに最適。',
           '**mxbai-embed-large-v1（Mixedbread）**—335Mパラメータ、1,024次元。強い基盤から蒸留および取得フォーカスの対比訓練でファインチューニング。ライセンス：Apache-2.0。強み：バランスの取れた英語パフォーマンス、bge-largeより若干良いクロスリンガルリコール、mxbai-embed-2dバリアント（別のモデル）マトリョーシカ切り詰めをサポート。弱点：bgeまたはgteより小さなコミュニティ。寛容なライセンスと次元の柔軟性のためのmxbai-embed-2dへのアップグレードオプションで英語RAGに最適。',
-          '**snowflake-arctic-embed-l-v2.0（Snowflake）**—568Mパラメータ、1,024次元、ネイティブで最大8,192トークンチャンク。ライセンス：Apache-2.0。強み：ロングコンテキスト機能（ほとんどのエンベッダーは512トークンに制限）、～30言語、エンタープライズスタイルドキュメントで強力。弱点：短いチャンク上でミドルバンド精度。非常に長い構造化ドキュメント（法的契約書、技術マニュアル、規制ファイリング）を持つコーパスで8kトークンチャンクが有用な場合に最適。',
+          '**snowflake-arctic-embed-l-v2.0（Snowflake）**—568Mパラメータ、1,024次元、ネイティブで最大8,192トークンチャンク。ライセンス：Apache-2.0。強み：ロングコンテキスト機能（ここで扱う複数のモデルは512トークンが上限）、モデルカードに70以上の言語タグ、エンタープライズスタイルドキュメントで強力。弱点：短いチャンク上でミドルバンド精度。非常に長い構造化ドキュメント（法的契約書、技術マニュアル、規制ファイリング）を持つコーパスで8kトークンチャンクが有用な場合に最適。',
           '**jina-embeddings-v3（Jina AI）**—570Mパラメータ、768/512/256へのマトリョーシカ切り詰め付き1,024次元。タスク固有のLoRAアダプタ（取得、分類、類似度）で訓練。89言語サポート。ライセンス：オープンウェイトのCC BY-NC 4.0（商用利用は有料ライセンスが必要）—有料製品でのデプロイ前に確認してください。強み：このベンチマークの取得精度全体が最高、強力な多言語パフォーマンス、マトリョーシカ切り詰め、タスク対応アダプタ。弱点：ライセンスは商用デプロイメントに注意が必要です。個人RAG、研究、およびライセンスが受け入れられるデプロイメントに最適。',
-          '**Qwen3-Embedding-4B / -8B（Alibaba）**—上のメイン6モデルベンチマークには含まれていませんが、中国語/CJKおよび多言語混合コーパス向けにここに含めています（中国語とCJKのRAGセクションを参照）。2,560次元、32次元までのマトリョーシカ切り詰め対応。ライセンス：Apache-2.0。強み：本ページで議論されているどのモデルよりも強力な中国語取得、競争力のある英語パフォーマンス、完全にセルフホスト可能。弱点：メインベンチマークの335〜570Mモデルよりメモリフットプリントが大きい；8Bバリアントは実用的なスループットにGPUが必要です。中国語が過半数を占める、または中国語/英語混合のコーパスに最適。',
+          '**Qwen3-Embedding-4B / -8B（Alibaba）**—上のメイン6モデルベンチマークには含まれていませんが、中国語/CJKおよび多言語混合コーパス向けにここに含めています（中国語とCJKのRAGセクションを参照）。2,560次元、32次元までのマトリョーシカ切り詰め対応。ライセンス：Apache-2.0。強み：ここで挙げるモデル中で公表C-MTEB検索スコアが最も高い（77.03、PromptQuorum未テスト）、競争力のある英語パフォーマンス、完全にセルフホスト可能。弱点：メインベンチマークの335〜570Mモデルよりメモリフットプリントが大きい；8Bバリアントは実用的なスループットにGPUが必要です。中国語が過半数を占める、または中国語/英語混合のコーパスに最適。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '統合時に常にライセンスを再確認してください。埋め込みモデルライセンスは複数回シフトしました—BGEはMITからより制限的な商用用語に戻り、jina-embeddings-v3はオープンウェイトのCC BY-NCで出荷、SnowflakeはApache-2.0の上に利用規約（Acceptable Use Policy）を追加しました。READMEを履歴文書ではなく、最新ステートメントとして扱ってください。',
+            text: '導入時には必ずライセンスを確認してください。Hugging Face上の表記では、gte-large、bge-large-en-v1.5、bge-m3はMIT、nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-EmbeddingはApache-2.0、jina-embeddings-v3のオープンウェイトはCC BY-NC 4.0です。',
           },
         ],
       },
@@ -3046,7 +3403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**セルフホスト埋め込みは本質的に大規模ではほぼ無料です。** 唯一の意味のあるコストは電力とハードウェア償却—どちらも数千ページ以上のコーパスのAPI価格と比較してノイズに丸まります。',
         columns: ['アプローチ', 'コスト/ 100万トークン', '100万トークンの時間', 'ノート'],
         rows: [
-          { 'アプローチ': 'OpenAI text-embedding-3-large（API）', 'コスト/ 100万トークン': '$0.13', '100万トークンの時間': '～3分（ネットワーク制限）', 'ノート': '英語の最高絶対精度；データはあなたのマシンを離れます' },
+          { 'アプローチ': 'OpenAI text-embedding-3-large（API）', 'コスト/ 100万トークン': '$0.13', '100万トークンの時間': '～3分（ネットワーク制限）', 'ノート': 'クラウドAPI。データはマシンの外に出ます' },
           { 'アプローチ': 'jina-embeddings-v3 on RTX 4070', 'コスト/ 100万トークン': '～$0.001（電力）', '100万トークンの時間': '～5分', 'ノート': '最高のローカル精度；CC BY-NCライセンス—商用確認' },
           { 'アプローチ': 'bge-large-en-v1.5 on RTX 4070', 'コスト/ 100万トークン': '～$0.001', '100万トークンの時間': '～12分', 'ノート': '最高の英語精度；MITライセンス' },
           { 'アプローチ': 'nomic-embed-text-v2 on RTX 4070', 'コスト/ 100万トークン': '～$0.0005', '100万トークンの時間': '～3分30秒', 'ノート': '最速のGPUスループット；多言語；Apache-2.0' },
@@ -3055,7 +3412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '5,000ページコーパス（1ページあたり1,000トークン～5Mトークン）の場合、OpenAIは完全な再インデックスあたり～$0.65を請求します—些細なこと。本当のコストはデータ出口：すべてのチャンクはあなたのマシンを離れ、多くのコンプライアンス体制は単にそれを許可しません。セルフホスト埋め込みは第2のコスト選択肢、最初のプライバシーと制御選択肢です。',
+            text: '5,000ページコーパス（1ページあたり1,000トークン～5Mトークン）の場合、OpenAIは完全な再インデックスあたり～$0.65を請求します—些細なこと。本当のコストはデータ出口：すべてのチャンクはあなたのマシンを離れ、契約や社内規定で認められない場合もあるため、確認してください。セルフホスト埋め込みは第2のコスト選択肢、最初のプライバシーと制御選択肢です。',
           },
         ],
       },
@@ -3068,7 +3425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: '5ステップの決定フロー：GPUの有無→コーパスの言語→文書の長さ→次元切り詰めの必要性→商用ライセンス。迷ったときのデフォルト：jina-embeddings-v3（92% retrieval@10、89言語対応、マトリョーシカ次元の柔軟性）。商用デプロイではCC BY-NCライセンスを確認してください。',
         items: [
           '**1. インデックス化に利用可能なGPUはありますか？** →いいえ：nomic-embed-text-v2（5倍のCPU速度）。はい：続行してください。',
-          '**2. コーパスは英語のみですか？** →いいえ：続行してください。はい：精度が最も重要な場合はbge-large-en-v1.5、Apache-2.0ライセンスが重要な場合はgte-largeまたはmxbai-embed-large-v1。',
+          '**2. コーパスは英語のみですか？** →いいえ：続行してください。はい：精度が最も重要な場合はbge-large-en-v1.5、寛容なライセンスが必要な場合（gte-largeはMIT、mxbaiはApache-2.0）はgte-largeまたはmxbai-embed-large-v1。',
           '**3. ドキュメントは非常に長い（8k+トークンチャンク）ですか？** →はい：snowflake-arctic-embed-l-v2.0。いいえ：続行してください。',
           '**4. 後でストレージコスト用に柔軟に次元を切り詰めたいですか？** →はい：jina-embeddings-v3（マトリョーシカ）。いいえ：続行してください。',
           '**5. デプロイメントは商用製品ですか？** →はい：jina-embeddings-v3（CC BY-NC）を避けてください。商用ライセンスを購入しない限り—代わりにnomic-embed-text-v2（Apache-2.0）またはBAAI/bge-m3（MIT）を使用してください。',
@@ -3079,12 +3436,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: '埋め込みモデルを選択する際の一般的なミス',
         items: [
-          '**ミス1：プラットフォームのデフォルトを貼り付けます。** AnythingLLMには小さな組み込みエンベッダーが付属します；PrivateGPTはall-MiniLM-L6-v2にデフォルト；Open WebUIはnomic-embed-text-v1.5にデフォルト。3つのデフォルトすべてがjina-embeddings-v3をretrieval@10で5〜10パーセントポイント下回ります。交換。',
+          '**間違い1：プラットフォーム既定のエンベッダーを確認せず使い続ける。** AnythingLLMの内蔵エンベッダーとOpen WebUIの既定はall-MiniLM-L6-v2で、初期設定では256ワードピースを超える入力が切り捨てられます。PrivateGPTの現行設定ファイルでは埋め込みモデルは利用者が設定します。PromptQuorumはこれらの既定値を計測していないため、切り替え前後で自分の文書の検索性能を測定してください。',
           '**ミス2：retrieval@10が既に768次元モデルで90%だったときに1,024次元モデルを選択します。** 限界利益は2倍のストレージと5倍のCPU速度遅延をめったに正当化しません。nomic-embed-text-v2は88%に達します—ほとんどのユースケースで十分。',
           '**ミス3：多言語コーパスの英語のみエンベッダーを選択します。** bge-large-en-v1.5はテストの最高の英語エンベッダーで、日本語または中国語コンテンツの最悪の1つです。「最高のエンベッダー」の回答はコーパス依存です—データでメジャーしてください。',
           '**ミス4：ライセンスを無視します。** jina-embeddings-v3はオープンウェイトのCC BY-NCで出荷。商用ライセンスなしで有料製品内で出荷した場合、法的問題があります。統合時に常にライセンスを再確認してください。',
           '**ミス5：あまりにも小さなコーパスでベンチマークします。** 6つのモデルすべて100ドキュメントに見えます。違いは～5,000チャンク過ぎて決定的になり、弱いエンベッダーのリコール天井が現れる場所。実際のコンテンツの少なくとも5,000チャンクでテストしてください。',
-          '**ミス6：エンベッダーの切り替えが完全な再インデックスを強制することを忘れてください。** ローカルRAGプラットフォームは増分移行をサポートしません。すべてのエンベッダースワップはコンシューマーハードウェアで5,000ページあたり30〜90分かかります。一度選択し、慎重にスワップしてください。',
+          '**ミス6：エンベッダーを切り替えると全件の再インデックスが必要になることを忘れる。** 異なるモデルのベクトルは比較できないため、全件の再インデックスを前提にしてください。すべてのエンベッダースワップはコンシューマーハードウェアで5,000ページあたり30〜90分かかります。一度選択し、慎重にスワップしてください。',
         ],
       },
       faq: {
@@ -3097,7 +3454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'より大きな埋め込み次元は実際に取得を改善しますか？',
-            a: '～1,024次元まではい。その後いいえ。ベンチマークでは、768次元nomic-embed-text-v2（88% retrieval@10）は1,024次元jina-embeddings-v3（92%）の全体で4ポイント低下しました。1,536または3,072次元（一部の商用API）へのスケーリングは、公開済みの比較で1パーセントポイント未満を取得します。次元ストレージコスト線形：50,000ページコーパスは768次元で0.9GB対1,024次元で1.2GB対3,072次元で3.6GBが必要です。マトリョーシカの雑技—埋め込み後に切り詰め—コストなしで柔軟性を与えます。',
+            a: '～1,024次元まではい。その後いいえ。ベンチマークでは、768次元nomic-embed-text-v2（88% retrieval@10）は1,024次元jina-embeddings-v3（92%）の全体で4ポイント低下しました。1,536または3,072次元（一部の商用API）へのスケーリングは、一般的なローカルRAGでは通常ほとんど効果がありません。次元ストレージコスト線形：50,000ページコーパスは768次元で0.9GB対1,024次元で1.2GB対3,072次元で3.6GBが必要です。マトリョーシカの雑技—埋め込み後に切り詰め—コストなしで柔軟性を与えます。',
           },
           {
             q: 'パフォーマンス損失なしに多言語埋め込みを使用できますか？',
@@ -3109,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '中国語RAGに最適な埋め込みモデルはどれですか？',
-            a: 'メインベンチマークの6モデルはいずれも中国語を主要ターゲットとして訓練されていません—最も近いnomic-embed-text-v2でも、英語クエリから中国語ドキュメントへの取得ではわずか84%にとどまります。中国語が過半数を占める、または中国語専用のコーパスの場合は、代わりにBAAI/bge-large-zh-v1.5（中国語専用、MITライセンス、ネイティブ中国語ベンチマークで約90%）またはQwen3-Embedding-4B（中国語/英語混合、Apache-2.0、マトリョーシカ切り詰め）を使用してください。完全な比較は上記の[中国語とCJKのRAG](#chinese-cjk-rag)セクションを参照してください。',
+            a: 'メインベンチマークの6モデルはいずれも中国語を主要ターゲットとして訓練されていません—最も近いnomic-embed-text-v2でも、英語クエリから中国語ドキュメントへの取得ではわずか84%にとどまります。中国語が過半数を占める、または中国語専用のコーパスの場合は、代わりにBAAI/bge-large-zh-v1.5（中国語専用、MITライセンス、BAAI公表のC-MTEB検索スコア70.46）またはQwen3-Embedding-4B（中国語/英語混合、Apache-2.0、マトリョーシカ切り詰め）を使用してください。完全な比較は上記の[中国語とCJKのRAG](#chinese-cjk-rag)セクションを参照してください。',
           },
           {
             q: '埋め込みモデルをどのくらいの頻度で更新する必要がありますか？',
@@ -3121,7 +3478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'オープンソースの埋め込みはOpenAIのように優れていますか？',
-            a: 'ほとんどのローカルRAGユースケースの場合はい。OpenAI text-embedding-3-largeはまだretrieval@10で2〜4パーセントポイントで公開されている英語ベンチマークを主導していますが、ギャップは大幅に縮小しました。jina-embeddings-v3はテストコーパスで2ポイント内に来ました。OpenAIルートはデータがあなたのマシンを離れることが必要です—プライバシーまたはコンプライアンスの制約を持つデプロイメントの開始でいません。プライバシー要件のない英語テキストの純粋な品質と控えめな予算では、OpenAIはまだ最高の絶対数です；他はすべてオープンソースが追いついている場合。',
+            a: 'ほとんどのローカルRAG用途では「はい」です。OpenAIは2024年1月の発表時、text-embedding-3-largeのMTEB平均を64.6としました。現在のMTEBリーダーボードにはより新しいオープンモデルも掲載されているので比較してください。jina-embeddings-v3はテストコーパスで2ポイント差まで迫りました。OpenAIを使うと文書が第三者に送られるため、プライバシーやコンプライアンスの要件があると採用できない場合があります。実用的な判断材料は、自分のクエリで測るretrieval@10です。',
           },
           {
             q: '量子化は埋め込み品質に影響しますか？',
@@ -3137,8 +3494,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'これらの埋め込みモデルをOllamaで実行できますか？',
-            a: 'はい、ほとんどのモデルで可能です。`ollama pull`はnomic-embed-text-v2（`nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`snowflake-arctic-embed2`）、BAAI/bge-m3（`bge-m3`）、Qwen3-Embedding-4B/-8B（`qwen3-embedding:4b`／`:8b`）をOllamaの公式ライブラリから直接カバーしています。bge-large-en-v1.5、gte-large、jina-embeddings-v3はそこには公開されていません——代わりにSentence Transformers、Hugging Faceの`transformers`、またはText Embeddings Inferenceサーバーで実行し、そのエンドポイントにRAGプラットフォームを向けてください（Ollamaの代わりに）。',
+            a: 'はい、ほとんどのモデルで可能です。`ollama pull`はnomic-embed-text-v2（`nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（タグ `snowflake-arctic-embed2`）、BAAI/bge-m3（`bge-m3`）、Qwen3-Embedding-4B/-8B（`qwen3-embedding:4b`／`:8b`）をOllamaの公式ライブラリから直接カバーしています。bge-large-en-v1.5もあります（`ollama pull bge-large`）。gte-largeとjina-embeddings-v3は公開されていません——この2つは代わりにSentence Transformers、Hugging Faceの`transformers`、またはText Embeddings Inferenceサーバーで実行し、そのエンドポイントにRAGプラットフォームを向けてください（Ollamaの代わりに）。',
           },
+          {
+            q: 'GPUのないノートPCで使う軽量な埋め込みモデルは？',
+            a: 'PromptQuorumのベンチマークではCPUでnomic-embed-text-v2が最速でした（580チャンク/秒）。メモリが厳しい場合は、all-MiniLM-L6-v2（Ollamaで46MB）、Qwen3-Embedding-0.6B（639MB）、EmbeddingGemma（622MB）がより小さな候補です。これらはPromptQuorumでは未テストです。[軽量モデルの表](#lightweight-models)を参照してください。',
+          },
+          {
+            q: 'ローカル埋め込みモデルにプレフィックスは必要ですか？',
+            a: '必要なものもあります。nomic-embed-text-v2は`search_query: `と`search_document: `が必須です。Qwen3-Embeddingはクエリへのタスク指示を推奨し、bge-large-en-v1.5は任意の指示を記載しています。索引作成と検索で同じ規則を使い、モデルカードに従ってください。',
+          },
+          {
+            q: '日本語の文書に使うローカル埋め込みモデルは？',
+            a: '本ベンチマークの日本語と中国語を合わせたクロスリンガルセットでは、nomic-embed-text-v2が最高（90%）、次いでjina-embeddings-v3（84%）でした。日本語のみの数値はありません。BAAI/bge-m3、Qwen3-Embedding、EmbeddingGemmaは100以上の言語に対応とされていますが、PromptQuorumは日本語で未テストです。自分の日本語文書で測定してください。',
+          },
+          {
+            q: 'これらの埋め込みモデルは商用利用も無料ですか？',
+            a: 'MIT（gte-large、bge-large-en-v1.5、bge-m3）またはApache-2.0（nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-Embedding）のモデルは、各ライセンス条件の下で商用利用できます。jina-embeddings-v3のオープンウェイトはCC BY-NC 4.0で、別途ライセンスなしの商用利用はできません。EmbeddingGemmaには独自のGemma規約があります。公開前に最新のライセンスを確認してください。',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          'モデルカード: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          'モデルカード: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          'モデルカード: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          'モデルカード: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'Ollamaライブラリ (ダウンロードサイズ): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          '既定の埋め込み設定: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (100万トークン単価), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -3161,8 +3547,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: "semi_annual",
     publishDate: "2026-05-07",
-    dateModified: "2026-09-01",
-    next_refresh_due: "2027-03-01",
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: "RAG & Document Chat",
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-zh.webp',
@@ -3209,6 +3595,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "snowflake arctic embed",
       "嵌入模型检索精度",
       "本地rag嵌入2026",
+      'embedding model 推薦',
+      '嵌入模型推荐',
     ],
     leadAnswerBlock:
       "**在2026年5月测试的100个查询×4种文档类型中，jina-embeddings-v3在检索精度上总体获胜（92% retrieval@10），nomic-embed-text-v2在CPU吞吐量上获胜（580个块/秒——大约是重型1024维模型的5倍），bge-large-en-v1.5在纯英文内容上获胜（法律和研究上为91%）。对于大多数本地RAG部署，jina-embeddings-v3是超越默认的选择：开箱即用的多语言支持、一流的精度，以及允许您在不重新嵌入语料库的情况下交换维度的Matryoshka维度截断。**",
@@ -3216,7 +3604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: "2026年本地RAG的最佳嵌入模型是哪个？",
         answer:
-          "jina-embeddings-v3是最强大的多用途选择——在4种文档类型上达到92% retrieval@10、本地多语言支持，以及Matryoshka维度截断，允许您将向量大小从1,024减少到512或256维，而无需重新嵌入语料库。如果您的语料库纯英文且精度比多语言支持更重要，请使用bge-large-en-v1.5；它在法律和研究文本上比jina领先约3个百分点。如果仅CPU推理是硬约束，请使用nomic-embed-text-v2——它在现代CPU上以约580块/秒的速度嵌入，大约比1,024维替代品快5倍。如果您需要最好的多语言覆盖范围且拥有GPU，请使用BAAI/bge-m3（不在此基准中，但值得标记）。",
+          "jina-embeddings-v3是最强大的多用途选择——在4种文档类型上达到92% retrieval@10、本地多语言支持，以及Matryoshka维度截断，允许您将向量大小从1,024减少到512或256维，而无需重新嵌入语料库。如果您的语料库纯英文且精度比多语言支持更重要，请使用bge-large-en-v1.5；它在法律和研究文本上比jina领先约3个百分点。如果仅CPU推理是硬约束，请使用nomic-embed-text-v2——它在现代CPU上以约580块/秒的速度嵌入，大约比1,024维替代品快5倍。如果您需要广泛的多语言覆盖（100多种语言）且拥有GPU，请使用BAAI/bge-m3（不在此基准中，但值得标记）。",
         bullets: [
           "jina-embeddings-v3——92% retrieval@10总体、多语言、Matryoshka截断、1,024→512→256维无需重新嵌入。超越默认的选择。",
           "bge-large-en-v1.5——英文上为91%（法律、研究）、1,024维、较慢（CPU上约95块/秒）。最适合纯英文精度关键型工作。",
@@ -3239,11 +3627,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "多语言质量", anchor: "#multilingual" },
       { label: "中文和CJK RAG", anchor: "#chinese-cjk-rag" },
       { label: "代码搜索和RAG的最佳嵌入模型", anchor: "#code-embeddings" },
+      { 'label': '轻量级模型', 'anchor': '#lightweight-models' },
+      { 'label': '查询前缀', 'anchor': '#query-prefixes' },
       { label: "每个模型的档案", anchor: "#model-profiles" },
       { label: "成本vs OpenAI text-embedding-3-large", anchor: "#cost-vs-openai" },
       { label: "决策树：应该选择哪个嵌入器？", anchor: "#decision-tree" },
       { label: "常见错误", anchor: "#common-mistakes" },
       { label: "FAQ", anchor: "#faq" },
+      { 'label': '来源', 'anchor': '#sources' },
       { label: "相关阅读", anchor: "#related-reading" },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -3309,7 +3700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "内存": "2.2 GB",
             "retrieval@10": "90%（英）/ 78%（多）",
             "多语言": "英文为主",
-            "最适合": "Apache-2.0许可部署",
+            "最适合": '宽松的MIT许可证',
           },
           {
             "模型": "mxbai-embed-large-v1",
@@ -3328,7 +3719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "速度（GPU）": "1,800块/秒",
             "内存": "1.9 GB",
             "retrieval@10": "87%（英）/ 86%（多）",
-            "多语言": "~30种语言",
+            "多语言": '70+种语言',
             "最适合": "长上下文（8k令牌）块、多语言",
           },
           {
@@ -3345,7 +3736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "tip",
-            text: "通过Ollama运行这些模型？`ollama pull`覆盖了这里6个模型中的4个，外加中文/CJK专用模型：nomic-embed-text-v2（`ollama pull nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`ollama pull mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`ollama pull snowflake-arctic-embed2`）、BAAI/bge-m3（`ollama pull bge-m3`），以及Qwen3-Embedding-4B/-8B（`ollama pull qwen3-embedding:4b`或`:8b`）。bge-large-en-v1.5、gte-large和jina-embeddings-v3不在Ollama官方库中——请改用Sentence Transformers、Hugging Face的`transformers`或Text Embeddings Inference服务器来运行它们。",
+            text: '通过Ollama运行这些模型？`ollama pull`覆盖了这里6个模型中的4个，外加中文/CJK专用模型：nomic-embed-text-v2（`ollama pull nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`ollama pull mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`ollama pull snowflake-arctic-embed2`）、BAAI/bge-m3（`ollama pull bge-m3`），以及Qwen3-Embedding-4B/-8B（`ollama pull qwen3-embedding:4b`或`:8b`）。gte-large和jina-embeddings-v3不在Ollama官方库中（bge-large-en-v1.5在库中：`ollama pull bge-large`）——这两个请改用Sentence Transformers、Hugging Face的`transformers`或Text Embeddings Inference服务器来运行它们。',
           },
         ],
       },
@@ -3358,7 +3749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { "您的情况": "混合语言语料库、可用GPU、需要最佳整体精度", "选择": "jina-embeddings-v3" },
           { "您的情况": "仅英文法律或研究、可用GPU、精度关键", "选择": "bge-large-en-v1.5" },
           { "您的情况": "仅CPU笔记本、需要无GPU的可接受精度", "选择": "nomic-embed-text-v2" },
-          { "您的情况": "商业产品需要宽松的Apache-2.0许可证", "选择": "gte-large或mxbai-embed-large-v1" },
+          { "您的情况": '商业产品需要宽松许可证（MIT或Apache-2.0）', "选择": "gte-large或mxbai-embed-large-v1" },
           { "您的情况": "长文档（8k+令牌块）且多语言", "选择": "snowflake-arctic-embed-l-v2.0" },
           { "您的情况": "想要稍后灵活地截断维度（存储成本控制）", "选择": "jina-embeddings-v3（Matryoshka）" },
           { "您的情况": "代码重文语料库（TypeScript、Python、Rust）", "选择": "六个都不是——使用代码专用嵌入器（BAAI/bge-code-v1、voyage-code-3）" },
@@ -3421,7 +3812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { "模型": "nomic-embed-text-v2", "块/秒（CPU）": "580", "5K页语料库索引时间": "~9分钟", "注释": "混合专家；每个令牌激活475M中的305M参数" },
           { "模型": "jina-embeddings-v3", "块/秒（CPU）": "220", "5K页语料库索引时间": "~24分钟", "注释": "LoRA适配器；可禁用适配器以获得额外~15%速度" },
-          { "模型": "snowflake-arctic-embed-l-v2.0", "块/秒（CPU）": "130", "5K页语料库索引时间": "~40分钟", "注释": "从更大的基础蒸馏；闪光注意在AVX-512上有帮助" },
+          { "模型": "snowflake-arctic-embed-l-v2.0", "块/秒（CPU）": "130", "5K页语料库索引时间": "~40分钟", "注释": '基于bge-m3的RetroMAE底座（Snowflake模型卡）' },
           { "模型": "gte-large", "块/秒（CPU）": "110", "5K页语料库索引时间": "~48分钟", "注释": "标准1,024维BERT风格；无特殊CPU优化" },
           { "模型": "mxbai-embed-large-v1", "块/秒（CPU）": "105", "5K页语料库索引时间": "~50分钟", "注释": "标准1,024维；mxbai-embed-2d变体提供更小维度" },
           { "模型": "bge-large-en-v1.5", "块/秒（CPU）": "95", "5K页语料库索引时间": "~55分钟", "注释": "英文最精确；由于24层×1,024维导致CPU最慢" },
@@ -3450,7 +3841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "这些数字假设嵌入模型拥有GPU。如果聊天模型（Llama 3.1 8B Q4_K_M占约5 GB）已经加载，嵌入器与VRAM竞争，吞吐量从竞争降低30–50%。在12 GB卡上，您可以索引或聊天——不能同时两者以全速进行。",
+            text: "这些数字假设嵌入模型拥有GPU。如果聊天模型（Llama 3.1 8B Q4_K_M占约5 GB）已经加载，嵌入器与VRAM竞争，吞吐量通常会因竞争而下降（降幅取决于具体配置）。在12 GB卡上，您可以索引或聊天——不能同时两者以全速进行。",
           },
         ],
       },
@@ -3505,19 +3896,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "chinese-cjk-rag",
         title: "中文和CJK RAG：哪个嵌入模型获胜？",
         content:
-          "**对于以中文为主的语料库，主基准中的六个通用模型不是最强的选择。** 在本测试中，nomic-embed-text-v2在中文/日文内容上领先通用模型组（英文查询→日文/中文文档达84%，见上方多语言质量），但两个专门构建的替代方案在原生中文检索上超越了主要六个模型中的每一个。",
-        columns: ["模型", "中文retrieval@10", "维度", "许可证", "最适合"],
+          '**对于以中文为主的语料库，主基准中的六个通用模型不是最强的选择。** 在本测试中，nomic-embed-text-v2在中文/日文内容上领先通用模型组（英文查询→日文/中文文档达84%，见上方多语言质量），而专用或更大的替代模型公布了中文基准（C-MTEB）分数，值得查看。',
+        columns: [
+          '模型',
+          '中文检索能力',
+          '维度',
+          '许可证',
+          '最适合',
+        ],
         rows: [
-          { "模型": "BAAI/bge-large-zh-v1.5", "中文retrieval@10": "~90%（原生中文基准）", "维度": "1,024", "许可证": "MIT", "最适合": "纯中文语料库、精度关键" },
-          { "模型": "Qwen3-Embedding-4B", "中文retrieval@10": "~91%（原生中文基准）", "维度": "2,560（Matryoshka→32）", "许可证": "Apache-2.0", "最适合": "混合中英文语料库、灵活维度" },
-          { "模型": "BAAI/bge-m3", "中文retrieval@10": "~88%（原生中文基准）", "维度": "1,024", "许可证": "MIT", "最适合": "在一个索引中处理中文+其他100种语言" },
-          { "模型": "jina-embeddings-v3（本基准）", "中文retrieval@10": "89%（多语言集，非纯中文）", "维度": "1,024（Matryoshka→256）", "许可证": "CC BY-NC 4.0", "最适合": "已在其他语言中使用jina" },
-          { "模型": "nomic-embed-text-v2（本基准）", "中文retrieval@10": "84%（英文查询→日文/中文文档、跨语言）", "维度": "768", "许可证": "Apache-2.0", "最适合": "仅CPU、中文仅占语料库的少数" },
+          { '模型': 'BAAI/bge-large-zh-v1.5', '中文检索能力': 'C-MTEB检索 70.46（BAAI公布）', '维度': '1,024', '许可证': 'MIT', '最适合': '纯中文语料库、精度关键' },
+          { '模型': 'Qwen3-Embedding-4B', '中文检索能力': 'C-MTEB检索 77.03（Qwen公布）', '维度': '2,560（Matryoshka→32）', '许可证': 'Apache-2.0', '最适合': '混合中英文语料库、灵活维度' },
+          { '模型': 'BAAI/bge-m3', '中文检索能力': '模型卡未给出C-MTEB分数', '维度': '1,024', '许可证': 'MIT', '最适合': '在一个索引中处理中文+其他100种语言' },
+          { '模型': 'jina-embeddings-v3（本基准）', '中文检索能力': '89%（多语言集，非纯中文）', '维度': '1,024（Matryoshka→256）', '许可证': 'CC BY-NC 4.0', '最适合': '已在其他语言中使用jina' },
+          { '模型': 'nomic-embed-text-v2（本基准）', '中文检索能力': '84%（英文查询→日文/中文文档、跨语言）', '维度': '768', '许可证': 'Apache-2.0', '最适合': '仅CPU、中文仅占语料库的少数' },
         ],
         callouts: [
           {
             type: "tip",
-            text: "如果中文是您语料库中的主导或多数语言，请不要默认使用主基准中的六个模型——它们都没有以中文为主要目标进行训练。BAAI/bge-large-zh-v1.5（纯中文、MIT许可证）和Qwen3-Embedding-4B（混合中英文、Apache-2.0、Matryoshka截断至32维）在原生中文检索基准上都优于通用六个模型。对于以日文为主的语料库，同样的逻辑适用：当日文是多数语言时，优先选择日文或CJK调优的模型，而不是通用多语言模型。",
+            text: '如果语料以中文为主，不要默认使用主基准中的六个模型。BAAI/bge-large-zh-v1.5（仅中文，MIT）和Qwen3-Embedding-4B（中英混合，Apache-2.0，Matryoshka可降至32维）公布了C-MTEB检索分数。PromptQuorum未测试过这两款，且C-MTEB与本页的retrieval@10是不同指标，请用自己的文档对比。日语为主的语料同理：把面向日语或CJK的模型与通用多语言模型做对比。',
           },
         ],
       },
@@ -3529,15 +3926,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ["模型", "代码retrieval@10（本测试/已发布）", "维度", "许可证", "最适合"],
         rows: [
           { "模型": "jina-embeddings-v3（本基准）", "代码retrieval@10（本测试/已发布）": "87%（通用领导者）", "维度": "1,024（Matryoshka→256）", "许可证": "CC BY-NC 4.0", "最适合": "混合代码+散文语料库，一个嵌入器处理所有内容" },
-          { "模型": "voyage-code-3", "代码retrieval@10（本测试/已发布）": "在代码检索基准上已发布的领导者（未在本地测试中）", "维度": "1,024（Matryoshka→256）", "许可证": "仅商业API——不可自托管", "最适合": "可接受API使用的纯代码语料库" },
+          { "模型": "voyage-code-3", "代码retrieval@10（本测试/已发布）": 'Voyage AI代码模型（本次未测试）；另有更新的voyage-code-4', "维度": "1,024（Matryoshka→256）", "许可证": "仅商业API——不可自托管", "最适合": "可接受API使用的纯代码语料库" },
           { "模型": "BAAI/bge-code-v1", "代码retrieval@10（本测试/已发布）": "已发布的开源权重代码专用模型（未在本地测试中）", "维度": "1,536", "许可证": "Apache-2.0", "最适合": "希望使用专用代码嵌入器的自托管代码重语料库" },
-          { "模型": "gte-large（本基准）", "代码retrieval@10（本测试/已发布）": "86%", "维度": "1,024", "许可证": "Apache-2.0", "最适合": "自托管、许可证宽松，此处第二好的代码分数" },
+          { "模型": "gte-large（本基准）", "代码retrieval@10（本测试/已发布）": "86%", "维度": "1,024", "许可证": 'MIT', "最适合": "自托管、许可证宽松，此处第二好的代码分数" },
           { "模型": "mxbai-embed-large-v1（本基准）", "代码retrieval@10（本测试/已发布）": "84%", "维度": "1,024", "许可证": "Apache-2.0", "最适合": "均衡的代码+英文散文" },
         ],
         callouts: [
           {
             type: "note",
-            text: "本轮我们没有在本地基准测试专用的代码嵌入器——voyage-code-3仅限API，因此无法完全本地运行，开源权重的BAAI/bge-code-v1（Apache-2.0）也不在本次测试范围内。在实际测试的模型中，jina-embeddings-v3是最佳代码检索选择（87%），gte-large（86%、Apache-2.0）是许可证最宽松的替代方案。代码重语料库的实用方法：首先对所有内容使用jina-embeddings-v3嵌入，在保留的真实代码查询集上测量retrieval@10，仅在差距确实影响您的结果时才添加第二个代码专用的索引——BAAI/bge-code-v1是自然的自托管候选。",
+            text: '本轮我们没有在本地基准测试专用的代码嵌入器——voyage-code-3仅限API，因此无法完全本地运行，开源权重的BAAI/bge-code-v1（Apache-2.0）也不在本次测试范围内。在实际测试的模型中，jina-embeddings-v3是最佳代码检索选择（87%），gte-large（86%、MIT）是许可证最宽松的替代方案。代码重语料库的实用方法：首先对所有内容使用jina-embeddings-v3嵌入，在保留的真实代码查询集上测量retrieval@10，仅在差距确实影响您的结果时才添加第二个代码专用的索引——BAAI/bge-code-v1是自然的自托管候选。',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': '查询与文档前缀：请查看模型卡', 'content': '**部分嵌入模型要求在每段文本前加一句简短指令，漏掉可能降低检索效果。** nomic-embed-text-v2要求查询前加`search_query: `，文档前加`search_document: `。Qwen3-Embedding建议给查询加任务指令（模型卡称多数任务提升1–5%）。bge-large-en-v1.5提供可选的查询指令。下面的Ollama调用在本地嵌入一个文档分块。', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: '轻量级本地文本嵌入模型（本页未做基准测试）',
+        content: '**在笔记本或小型服务器上，先从小型本地文本嵌入模型开始，检索效果不够再换大模型。** 下面四个模型PromptQuorum未测试过。参数来自各模型卡，下载大小来自Ollama模型库。',
+        columns: [
+          '模型',
+          '维度',
+          '最大输入',
+          '许可证',
+          'Ollama下载大小',
+        ],
+        rows: [
+          { '模型': 'all-MiniLM-L6-v2', '维度': '384', '最大输入': '256个词片', '许可证': 'Apache-2.0', 'Ollama下载大小': '46 MB' },
+          { '模型': 'EmbeddingGemma-300m', '维度': '768', '最大输入': '2K token', '许可证': 'Gemma条款', 'Ollama下载大小': '622 MB' },
+          { '模型': 'Qwen3-Embedding-0.6B', '维度': '1,024', '最大输入': '32K token', '许可证': 'Apache-2.0', 'Ollama下载大小': '639 MB' },
+          { '模型': 'jina-embeddings-v5-text-small', '维度': '1,024', '最大输入': '32K token', '许可证': 'CC BY-NC 4.0', 'Ollama下载大小': '此处未列' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2体积最小，但长分块会被截断。EmbeddingGemma（约3亿参数，100多种语言）和Qwen3-Embedding-0.6B（100多种语言）是硬件有限时值得先试的两个多语言候选。jina-embeddings-v5-text-small是Jina的新一代模型，其许可证限制商业使用。',
           },
         ],
       },
@@ -3548,17 +3970,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**每个模型都有不同的设计意图。** 上面的基准数字来自这些设计选择。",
         items: [
           "**nomic-embed-text-v2**——开源混合专家（475M总参数，每令牌约305M活跃）。在100多种语言中的1.6B对上训练。许可证：Apache-2.0。优点：CPU吞吐量（比1,024维对等物快5倍）、强大的跨语言recall、最小内存占用。缺点：768维上限意味着与1,024维模型相比略低的英文recall。最适合仅CPU笔记本电脑、多语言语料库和必须频繁运行的任何索引管道。",
-          "**bge-large-en-v1.5（BAAI）**——335M参数、1,024维、24层。主要在英文上训练，重点关注检索的对比对。许可证：MIT。优点：英文法律和研究文本中的顶级性能、成熟的生态系统（每个本地RAG平台都支持它）、微调下文档良好的行为。缺点：仅英文——在多语言查询上下降12–15个百分点。测试中最慢的CPU吞吐量。最适合精度比吞吐量更重要的仅英文RAG。",
-          "**gte-large（阿里巴巴）**——335M参数、1,024维。在Web对上训练，重点关注通用语义搜索。许可证：Apache-2.0。优点：宽松许可证、强大的英文性能、广泛的框架支持（Sentence Transformers、LangChain、LlamaIndex）。缺点：英文聚焦（gte-multilingual-large单独存在，增加~1 GB内存）。最适合Apache-2.0简化许可审查的商业部署。",
+          '**bge-large-en-v1.5（BAAI）**——335M参数、1,024维、24层。主要在英文上训练，重点关注检索的对比对。许可证：MIT。优点：英文法律和研究文本中的顶级性能、成熟的生态系统（支持广泛）、微调下文档良好的行为。缺点：仅英文——在多语言查询上下降12–15个百分点。测试中最慢的CPU吞吐量。最适合精度比吞吐量更重要的仅英文RAG。',
+          '**gte-large（阿里巴巴）**——335M参数、1,024维。在Web对上训练，重点关注通用语义搜索。许可证：MIT。优点：宽松许可证、强大的英文性能、广泛的框架支持（Sentence Transformers、LangChain、LlamaIndex）。缺点：英文聚焦（另有单独的多语言GTE模型）。最适合MIT许可证简化许可审查的商业部署。',
           "**mxbai-embed-large-v1（Mixedbread）**——335M参数、1,024维。从强大的基础蒸馏并以检索聚焦对比训练微调。许可证：Apache-2.0。优点：均衡的英文性能、比bge-large更好的跨语言recall、mxbai-embed-2d变体（单独的模型）支持Matryoshka截断。缺点：比bge或gte的社区更小。最适合有宽松许可和升级到mxbai-embed-2d获得维度灵活性的选项的英文RAG。",
-          "**snowflake-arctic-embed-l-v2.0（Snowflake）**——568M参数、1,024维，原生支持最多8,192令牌块。许可证：Apache-2.0。优点：长上下文能力（大多数嵌入器限制在512令牌）、~30种语言、企业风格文档上强大。缺点：短块上的中档精度。最适合具有非常长的结构化文档（法律合同、技术手册、监管备案）的语料库，其中8k令牌块有用。",
+          '**snowflake-arctic-embed-l-v2.0（Snowflake）**——568M参数、1,024维，原生支持最多8,192令牌块。许可证：Apache-2.0。优点：长上下文能力（本页多款模型上限为512令牌）、模型卡列出70多个语言标签、企业风格文档上强大。缺点：短块上的中档精度。最适合具有非常长的结构化文档（法律合同、技术手册、监管备案）的语料库，其中8k令牌块有用。',
           "**jina-embeddings-v3（Jina AI）**——570M参数、1,024维，支持Matryoshka截断至768/512/256。使用任务特定的LoRA适配器（检索、分类、相似度）训练。89种语言支持。许可证：开源权重CC BY-NC 4.0（商业用途需要付费许可证）——在付费产品中部署前验证。优点：此基准中整体检索精度最高、强大的多语言性能、Matryoshka截断、任务感知适配器。缺点：许可证需要谨慎进行商业部署。最适合个人RAG、研究以及许可证可接受的任何部署。",
-          "**Qwen3-Embedding-4B / -8B（阿里巴巴）**——不在上方的主要6模型基准中，但因中文/CJK和混合语言语料库而收录于此（见中文和CJK RAG部分）。2,560维，支持Matryoshka截断至32维。许可证：Apache-2.0。优点：本页讨论的所有模型中最强的中文检索能力、有竞争力的英文性能、完全可自托管。缺点：比主基准中335–570M的模型内存占用更大；8B变体需要GPU才能获得实用的吞吐量。最适合以中文为主或混合中英文的语料库。",
+          '**Qwen3-Embedding-4B / -8B（阿里巴巴）**——不在上方的主要6模型基准中，但因中文/CJK和混合语言语料库而收录于此（见中文和CJK RAG部分）。2,560维，支持Matryoshka截断至32维。许可证：Apache-2.0。优点：在本页引用的模型中公布的C-MTEB检索分数最高（77.03，PromptQuorum未测试）、有竞争力的英文性能、完全可自托管。缺点：比主基准中335–570M的模型内存占用更大；8B变体需要GPU才能获得实用的吞吐量。最适合以中文为主或混合中英文的语料库。',
         ],
         callouts: [
           {
             type: "tip",
-            text: "在集成时始终重新验证许可证。嵌入模型许可证已多次更改——BGE从MIT移至更限制的商业条款并返回，jina-embeddings-v3以开源权重的CC BY-NC出货，Snowflake在Apache-2.0之上添加了可接受的使用政策。将README视为最新声明，而不是历史文档。",
+            text: '集成时务必重新核对许可证。按Hugging Face标注：gte-large、bge-large-en-v1.5、bge-m3为MIT；nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-Embedding为Apache-2.0；jina-embeddings-v3开放权重为CC BY-NC 4.0。',
           },
         ],
       },
@@ -3569,7 +3991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**自托管嵌入在规模上本质上是免费的。** 唯一的有意义的成本是电力和硬件折旧——两者都比任何超过几千页的语料库的API价格四舍五入为噪音。",
         columns: ["方法", "成本/100万令牌", "100万令牌的时间", "注释"],
         rows: [
-          { "方法": "OpenAI text-embedding-3-large（API）", "成本/100万令牌": "$0.13", "100万令牌的时间": "~3分钟（网络限制）", "注释": "英文最高绝对精度；数据离开您的机器" },
+          { "方法": "OpenAI text-embedding-3-large（API）", "成本/100万令牌": "$0.13", "100万令牌的时间": "~3分钟（网络限制）", "注释": '云端API；数据会离开您的机器' },
           { "方法": "jina-embeddings-v3在RTX 4070上", "成本/100万令牌": "~$0.001（电力）", "100万令牌的时间": "~5分钟", "注释": "最高的本地精度；CC BY-NC许可证——验证商业" },
           { "方法": "bge-large-en-v1.5在RTX 4070上", "成本/100万令牌": "~$0.001", "100万令牌的时间": "~12分钟", "注释": "最高的英文精度；MIT许可证" },
           { "方法": "nomic-embed-text-v2在RTX 4070上", "成本/100万令牌": "~$0.0005", "100万令牌的时间": "~3分30秒", "注释": "最快的GPU吞吐量；多语言；Apache-2.0" },
@@ -3578,7 +4000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "对于5,000页语料库（每页1,000令牌~5M令牌），OpenAI每次完整重新索引收费~$0.65——微不足道。真正的成本是数据出口：所有块都离开您的机器，许多合规制度根本不允许它。自托管嵌入是首先是隐私和控制选择，其次是成本选择。",
+            text: "对于5,000页语料库（每页1,000令牌~5M令牌），OpenAI每次完整重新索引收费~$0.65——微不足道。真正的成本是数据出口：所有块都离开您的机器，某些合同或内部政策不允许这样做，请核对您的规定。自托管嵌入是首先是隐私和控制选择，其次是成本选择。",
           },
         ],
       },
@@ -3591,7 +4013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: "5步决策流程：GPU可用性→语料库语言→文档长度→维度截断需求→商业许可。不确定时的默认选择：jina-embeddings-v3（92% retrieval@10，89种语言多语言支持，Matryoshka维度灵活性）。商业部署请核查CC BY-NC许可。",
         items: [
           "**1. 您有可用的GPU用于索引吗？** →否：nomic-embed-text-v2（5倍CPU速度）。是：继续。",
-          "**2. 语料库是仅英文吗？** →否：继续。是：如果精度最重要则选bge-large-en-v1.5，如果Apache-2.0许可重要则选gte-large或mxbai-embed-large-v1。",
+          '**2. 语料库是仅英文吗？** →否：继续。是：如果精度最重要则选bge-large-en-v1.5，如果需要宽松许可证（gte-large为MIT，mxbai为Apache-2.0）则选gte-large或mxbai-embed-large-v1。',
           "**3. 文档非常长（8k+令牌块）吗？** →是：snowflake-arctic-embed-l-v2.0。否：继续。",
           "**4. 您想稍后为存储成本灵活截断维度吗？** →是：jina-embeddings-v3（Matryoshka）。否：继续。",
           "**5. 部署是商业产品吗？** →是：避免jina-embeddings-v3（CC BY-NC），除非您购买商业许可证——改用nomic-embed-text-v2（Apache-2.0）或BAAI/bge-m3（MIT）。",
@@ -3602,12 +4024,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "common-mistakes",
         title: "选择嵌入模型时的常见错误",
         items: [
-          "**错误1：坚持平台默认值。** AnythingLLM附带一个小的内置嵌入器；PrivateGPT默认为all-MiniLM-L6-v2；Open WebUI默认为nomic-embed-text-v1.5。所有三个默认值都在retrieval@10上比jina-embeddings-v3低5–10个百分点。切换。",
+          '**错误1：不加检查就沿用平台默认嵌入器。** AnythingLLM的内置嵌入器和Open WebUI的默认模型都是all-MiniLM-L6-v2，默认会截断超过256个词片的输入。PrivateGPT当前的配置文件由用户自行指定嵌入模型。PromptQuorum没有对这些默认值做基准测试，切换前后请用自己的文档测量检索效果。',
           "**错误2：当retrieval@10已经在768维模型上达到90%时选择1,024维模型。** 边际收益很少能证明双倍存储和5倍CPU吞吐量延迟。nomic-embed-text-v2达到88%——足够用于大多数用例。",
           "**错误3：为多语言语料库选择纯英文嵌入器。** bge-large-en-v1.5是测试中最好的英文嵌入器，也是日文或中文内容最差的之一。最好的嵌入器答案取决于语料库——在您的数据上测试。",
           "**错误4：忽略许可证。** jina-embeddings-v3以开源权重的CC BY-NC出货。如果您在付费产品内运送它而没有商业许可证，您有法律问题。在集成时始终重新验证许可证。",
           "**错误5：在太小的语料库上进行基准测试。** 所有六个模型在100个文档上看起来都很棒。差异在~5,000块后变得决定性，这是较弱嵌入器的recall上限显示的地方。在至少5,000块的您的实际内容上测试。",
-          "**错误6：忘记切换嵌入器强制完整重新索引。** 没有本地RAG平台支持增量迁移。每个嵌入器交换在消费级硬件上每5,000页成本30–90分钟。一次选择，谨慎交换。",
+          "**错误6：忘记切换嵌入器强制完整重新索引。** 不同模型生成的向量不可比较，请按全部重新索引来计划。每个嵌入器交换在消费级硬件上每5,000页成本30–90分钟。一次选择，谨慎交换。",
         ],
       },
       faq: {
@@ -3620,7 +4042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "更大的嵌入维度实际上改进检索吗？",
-            a: "到~1,024维为止，是的。超过此点，否。在基准中，768维nomic-embed-text-v2（88% retrieval@10）总体上落后于1,024维jina-embeddings-v3（92%）4个百分点。扩展到1,536或3,072维（一些商业API）在已发表的比较中增益不到1个百分点。维度成本线性存储：50,000页语料库在768维需要0.9 GB对1,024维1.2 GB对3,072维3.6 GB。Matryoshka技巧——嵌入后截断——无成本提供灵活性。",
+            a: '到~1,024维为止，是的。超过此点，否。在基准中，768维nomic-embed-text-v2（88% retrieval@10）总体上落后于1,024维jina-embeddings-v3（92%）4个百分点。扩展到1,536或3,072维（一些商业API）对典型本地RAG通常增益很小。维度成本线性存储：50,000页语料库在768维需要0.9 GB对1,024维1.2 GB对3,072维3.6 GB。Matryoshka技巧——嵌入后截断——无成本提供灵活性。',
           },
           {
             q: "我可以使用多语言嵌入而不会性能损失吗？",
@@ -3632,7 +4054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "哪个嵌入模型最适合中文RAG？",
-            a: "主基准中的六个模型都没有以中文为主要目标进行训练——最接近的nomic-embed-text-v2在英文查询到中文文档的检索上仅达到84%。对于以中文为主或纯中文的语料库，请改用BAAI/bge-large-zh-v1.5（纯中文、MIT许可证、原生中文基准上约90%）或Qwen3-Embedding-4B（混合中英文、Apache-2.0、Matryoshka截断）。请参阅上方的[中文和CJK RAG](#chinese-cjk-rag)部分查看完整比较。",
+            a: '主基准中的六个模型都没有以中文为主要目标进行训练——最接近的nomic-embed-text-v2在英文查询到中文文档的检索上仅达到84%。对于以中文为主或纯中文的语料库，请改用BAAI/bge-large-zh-v1.5（纯中文、MIT许可证、BAAI公布的C-MTEB检索分数70.46）或Qwen3-Embedding-4B（混合中英文、Apache-2.0、Matryoshka截断）。请参阅上方的[中文和CJK RAG](#chinese-cjk-rag)部分查看完整比较。',
           },
           {
             q: "我应该多频繁更新我的嵌入模型？",
@@ -3644,7 +4066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "开源嵌入与OpenAI一样好吗？",
-            a: "对于大多数本地RAG用例，是的。OpenAI text-embedding-3-large仍然在已发表的英文基准上以2–4个百分点的retrieval@10领先，但差距已大幅缩小。jina-embeddings-v3在测试语料库上在2个百分点内。OpenAI路线需要数据离开您的机器——对于任何隐私或合规约束的部署都不是开始。对于英文文本的纯质量无隐私要求和有限预算，OpenAI仍然是最高的绝对数字；对于其他所有情况，开源已赶上。",
+            a: '对大多数本地RAG场景来说，是的。OpenAI在2024年1月发布时给出text-embedding-3-large的MTEB平均分为64.6；请与当前MTEB排行榜比较，榜上已有更新的开放模型。jina-embeddings-v3在测试语料上仅差2个点。使用OpenAI意味着把文档发给第三方，在隐私或合规要求下可能不可行。实际判断标准是用您自己的查询测retrieval@10。',
           },
           {
             q: "量子化会影响嵌入质量吗？",
@@ -3660,8 +4082,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "我可以用Ollama运行这些嵌入模型吗？",
-            a: "可以，大多数都可以。`ollama pull`直接从Ollama官方库覆盖了nomic-embed-text-v2（`nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`snowflake-arctic-embed2`）、BAAI/bge-m3（`bge-m3`）以及Qwen3-Embedding-4B/-8B（`qwen3-embedding:4b`／`:8b`）。bge-large-en-v1.5、gte-large和jina-embeddings-v3并未在那里发布——请改用Sentence Transformers、Hugging Face的`transformers`或Text Embeddings Inference服务器运行它们，然后将您的RAG平台指向该端点，而不是Ollama。",
+            a: '可以，大多数都可以。`ollama pull`直接从Ollama官方库覆盖了nomic-embed-text-v2（`nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（标签 `snowflake-arctic-embed2`）、BAAI/bge-m3（`bge-m3`）以及Qwen3-Embedding-4B/-8B（`qwen3-embedding:4b`／`:8b`）。bge-large-en-v1.5也在其中（`ollama pull bge-large`）。gte-large和jina-embeddings-v3并未发布——这两个请改用Sentence Transformers、Hugging Face的`transformers`或Text Embeddings Inference服务器运行它们，然后将您的RAG平台指向该端点，而不是Ollama。',
           },
+          {
+            q: '没有GPU的笔记本上跑哪个轻量级嵌入模型？',
+            a: '在PromptQuorum基准中，nomic-embed-text-v2在CPU上最快（580块/秒）。内存紧张时，all-MiniLM-L6-v2（Ollama中46MB）、Qwen3-Embedding-0.6B（639MB）和EmbeddingGemma（622MB）是更小的候选，PromptQuorum未测试过它们。见[轻量级模型表](#lightweight-models)。',
+          },
+          {
+            q: '本地嵌入模型需要加查询前缀吗？',
+            a: '有些需要。nomic-embed-text-v2要求`search_query: `和`search_document: `。Qwen3-Embedding建议给查询加任务指令，bge-large-en-v1.5提供可选指令。建索引和检索时应遵循模型卡、使用同一约定。',
+          },
+          {
+            q: '日语文档该用哪个本地嵌入模型？',
+            a: '本基准中日语与中文合并的跨语言测试集里，nomic-embed-text-v2最高（90%），其次是jina-embeddings-v3（84%），没有单独的日语数据。BAAI/bge-m3、Qwen3-Embedding和EmbeddingGemma标称支持100多种语言，PromptQuorum未在日语上测试过。请用自己的日语文档测量。',
+          },
+          {
+            q: '这些嵌入模型商用免费吗？',
+            a: 'MIT（gte-large、bge-large-en-v1.5、bge-m3）或Apache-2.0（nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-Embedding）模型可在许可条款下商用。jina-embeddings-v3开放权重为CC BY-NC 4.0，未另行授权不可商用。EmbeddingGemma有单独的Gemma条款。上线前请阅读当前许可证。',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '来源',
+        items: [
+          '模型卡: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          '模型卡: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          '模型卡: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          '模型卡: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'Ollama模型库 (下载大小): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          '默认嵌入设置: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI：text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (每百万token价格), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -3684,8 +4135,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-ar.webp',
@@ -3762,11 +4213,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الجودة متعددة اللغات', anchor: '#multilingual' },
       { label: 'الصينية وCJK في RAG', anchor: '#chinese-cjk-rag' },
       { label: 'أفضل نموذج تضمين لبحث الكود وRAG', anchor: '#code-embeddings' },
+      { 'label': 'النماذج الخفيفة', 'anchor': '#lightweight-models' },
+      { 'label': 'بادئات الاستعلام', 'anchor': '#query-prefixes' },
       { label: 'ملفات كل نموذج', anchor: '#model-profiles' },
       { label: 'التكلفة مقابل OpenAI text-embedding-3-large', anchor: '#cost-vs-openai' },
       { label: 'شجرة القرار: أي نموذج تضمين تختار؟', anchor: '#decision-tree' },
       { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
+      { 'label': 'المصادر', 'anchor': '#sources' },
       { label: 'قراءات ذات صلة', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -3832,7 +4286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الذاكرة': '2.2 GB',
             'retrieval@10': '90% (إنجليزي) / 78% (متعدد اللغات)',
             'متعدد اللغات': 'تركيز إنجليزي',
-            'الأنسب لـ': 'نشرات مرخصة بـ Apache-2.0',
+            'الأنسب لـ': 'ترخيص MIT متساهل',
           },
           {
             'النموذج': 'mxbai-embed-large-v1',
@@ -3851,7 +4305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'السرعة (GPU)': '1800 chunk/ثانية',
             'الذاكرة': '1.9 GB',
             'retrieval@10': '87% (إنجليزي) / 86% (متعدد اللغات)',
-            'متعدد اللغات': '~30 لغة',
+            'متعدد اللغات': 'أكثر من 70 لغة',
             'الأنسب لـ': 'أجزاء سياق طويل (8 آلاف رمز)، متعدد اللغات',
           },
           {
@@ -3868,7 +4322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'هل ستُشغّل هذه النماذج عبر ⁨Ollama⁩؟ يغطي أمر ⁨`ollama pull`⁩ 4 من النماذج الستة هنا بالإضافة إلى اختيارات الصينية/CJK: ⁨nomic-embed-text-v2⁩ (⁨`ollama pull nomic-embed-text-v2-moe`⁩)، و⁨mxbai-embed-large-v1⁩ (⁨`ollama pull mxbai-embed-large`⁩)، و⁨snowflake-arctic-embed-l-v2.0⁩ (⁨`ollama pull snowflake-arctic-embed2`⁩)، و⁨BAAI/bge-m3⁩ (⁨`ollama pull bge-m3`⁩)، و⁨Qwen3-Embedding-4B/-8B⁩ (⁨`ollama pull qwen3-embedding:4b`⁩ أو ⁨`:8b`⁩). أما ⁨bge-large-en-v1.5⁩ و⁨gte-large⁩ و⁨jina-embeddings-v3⁩ فغير متوفرة في مكتبة ⁨Ollama⁩ الرسمية — شغّلها بدلاً من ذلك عبر ⁨Sentence Transformers⁩ أو مكتبة ⁨Hugging Face⁩ ⁨transformers⁩ أو خادم ⁨Text Embeddings Inference⁩.',
+            text: 'هل ستُشغّل هذه النماذج عبر ⁨Ollama⁩؟ يغطي أمر ⁨`ollama pull`⁩ 4 من النماذج الستة هنا بالإضافة إلى اختيارات الصينية/CJK: ⁨nomic-embed-text-v2⁩ (⁨`ollama pull nomic-embed-text-v2-moe`⁩)، و⁨mxbai-embed-large-v1⁩ (⁨`ollama pull mxbai-embed-large`⁩)، و⁨snowflake-arctic-embed-l-v2.0⁩ (⁨`ollama pull snowflake-arctic-embed2`⁩)، و⁨BAAI/bge-m3⁩ (⁨`ollama pull bge-m3`⁩)، و⁨Qwen3-Embedding-4B/-8B⁩ (⁨`ollama pull qwen3-embedding:4b`⁩ أو ⁨`:8b`⁩). أما ⁨gte-large⁩ و⁨jina-embeddings-v3⁩ فغير متوفرين في مكتبة ⁨Ollama⁩ الرسمية (بخلاف ⁨bge-large-en-v1.5⁩ عبر ⁨`ollama pull bge-large`⁩) — شغّلهما بدلاً من ذلك عبر ⁨Sentence Transformers⁩ أو مكتبة ⁨Hugging Face⁩ ⁨transformers⁩ أو خادم ⁨Text Embeddings Inference⁩.',
           },
         ],
       },
@@ -3879,24 +4333,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مجموعتك ومتطلبات اللغة وقيد الأجهزة تحدد النموذج الصحيح؛ الدقة المطلقة نادراً ما تُحسم الأمر.** ابحث عن السطر الذي يناسب وضعك.',
         columns: ['إذا كانت حالتك', 'استخدم هذا'],
         rows: [
-          { 'إذا كانت حالتك': 'مجموعة متعددة اللغات أو مختلطة', 'استخدم هذا': 'jina-embeddings-v3' },
-          { 'إذا كانت حالتك': 'مجموعة إنجليزية صرفة والدقة أولى', 'استخدم هذا': 'bge-large-en-v1.5 أو mxbai-embed-large-v1' },
-          { 'إذا كانت حالتك': 'لا تتوفر وحدة معالجة رسومية ومجموعة كبيرة', 'استخدم هذا': 'nomic-embed-text-v2 (أسرع 5× على وحدة المعالجة المركزية)' },
-          { 'إذا كانت حالتك': 'عقود قانونية إنجليزية، دقة فائقة', 'استخدم هذا': 'bge-large-en-v1.5 (94% على القانونية في الاختبار)' },
-          { 'إذا كانت حالتك': 'عقود قانونية طويلة (50+ صفحة)', 'استخدم هذا': 'snowflake-arctic-embed-l-v2.0 (نافذة 8K رمز تقلل التجزئة)' },
-          { 'إذا كانت حالتك': 'الكود هو محتواك الأساسي', 'استخدم هذا': 'jina-embeddings-v3 لكن فكر في مُضمِّن كود متخصص للاسترجاع الحساس للدقة' },
-          { 'إذا كانت حالتك': 'تريد المرونة القصوى دون إعادة تضمين', 'استخدم هذا': 'jina-embeddings-v3 أو nomic-embed-text-v2 (نماذج Matryoshka)' },
+          { 'إذا كانت حالتك': 'مجموعة مختلطة اللغات مع GPU وتريد أفضل دقة إجمالية', 'استخدم هذا': 'jina-embeddings-v3' },
+          { 'إذا كانت حالتك': 'قانوني أو بحثي بالإنجليزية فقط مع GPU والدقة حاسمة', 'استخدم هذا': 'bge-large-en-v1.5' },
+          { 'إذا كانت حالتك': 'حاسوب محمول بالمعالج فقط وتريد دقة مقبولة دون GPU', 'استخدم هذا': 'nomic-embed-text-v2' },
+          { 'إذا كانت حالتك': 'تحتاج ترخيصاً متساهلاً (MIT أو Apache-2.0) لمنتج تجاري', 'استخدم هذا': 'gte-large أو mxbai-embed-large-v1' },
+          { 'إذا كانت حالتك': 'وثائق طويلة (أجزاء 8 آلاف رمز فأكثر) ومتعددة اللغات', 'استخدم هذا': 'snowflake-arctic-embed-l-v2.0' },
+          { 'إذا كانت حالتك': 'تريد مرونة بتر الأبعاد لاحقاً (ضبط كلفة التخزين)', 'استخدم هذا': 'jina-embeddings-v3 (Matryoshka)' },
+          { 'إذا كانت حالتك': 'مجموعة كثيفة الكود (TypeScript وPython وRust)', 'استخدم هذا': 'لا شيء من الستة — استخدم مضمِّن كود (BAAI/bge-code-v1 أو voyage-code-3)' },
+          { 'إذا كانت حالتك': 'تعدد اللغات هو المتطلب الأهم مع GPU', 'استخدم هذا': 'BAAI/bge-m3 (ليس ضمن هذا المعيار، متخصص في تعدد اللغات)' },
         ],
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: 'كيف اختبرنا',
-        content:
-          '**اختبرنا ستة نماذج تضمين على أربعة أنواع وثائق بقياسات موحدة لكل نموذج.** نتائج retrieval@10 تعني أن الإجابة ظهرت ضمن أعلى 10 chunks مُسترجَعة لكل استعلام.',
+        title: 'كيف اختبرنا 6 نماذج تضمين على 4 أنواع من الوثائق',
+        content: '**الأجزاء نفسها ومجموعة الاستعلامات نفسها وخط الاسترجاع نفسه. المتغير الوحيد هو المضمِّن.** جميع الأرقام أدناه من هذا التشغيل المضبوط الواحد.',
+        items: [
+          '**العتاد:** NVIDIA RTX 4070 (ذاكرة 12 GB وذاكرة نظام 32 GB) على Windows 11 لأرقام GPU؛ وApple M3 Pro (ذاكرة موحدة 18 GB دون GPU منفصل) لأرقام المعالج. كُرر كل تشغيل ثلاث مرات والأرقام المذكورة هي الوسيط.',
+          '**المجموعة:** أربع مجموعات وثائق، نحو 1200 صفحة لكل منها. الأولى عقود إيجار عقاري تجاري واتفاقيات خدمات رئيسية (قانونية). الثانية أوراق بحثية عن المحولات والاسترجاع من arXiv. الثالثة كود TypeScript وPython من قاعدة Next.js عامة. الرابعة تصديرات ويكي هندسي داخلي بالإنجليزية والألمانية والفرنسية واليابانية والصينية.',
+          '**التقطيع:** 256 رمزاً ثابتة بتداخل 32 رمزاً، بأداة التقطيع نفسها لكل النماذج.',
+          '**مخزن المتجهات:** Qdrant 1.x في الوضع المحلي، تشابه جيب التمام، top-K=10، بإعداد متطابق للنماذج الستة مع إعادة فهرسة نظيفة بين التشغيلات.',
+          '**مجموعة الاستعلامات:** 100 استعلام، 25 لكل نوع وثيقة، كتبها قراء متخصصون وقُيّمت تقييماً أعمى مقابل مفتاح إجابات معروف. retrieval@10 = نسبة الاستعلامات التي يظهر فيها الجزء المرجعي ضمن أعلى 10 نتائج.',
+          '**قياس السرعة:** أجزاء في الثانية بحجم دفعة 32 بعد إحماء 1000 جزء ثم 10000 جزء مقيسة. قيست الذاكرة عند ذروة الحجم المقيم أثناء التضمين.',
+          '**ما لم نختبره:** جودة الإجابة من البداية إلى النهاية. نموذج المحادثة متطابق (Llama 3.1 8B Q4_K_M) في كل التشغيلات، ونعزل الاسترجاع هنا ليكون المضمِّن هو المتغير الوحيد.',
+        ],
         callouts: [
           {
             type: 'note',
-            text: 'المجموعة: 5000 صفحة لكل نوع وثيقة (إجمالي 20000 صفحة)، مُقسَّمة إلى chunks من 256 رمزاً بتداخل 32 رمزاً. الاستعلامات: 100 استعلام مقيَّم لكل نوع وثيقة (400 كلياً)، تُمثّل أنماط الاستعلام الحقيقية في كل مجال. المقياس الأساسي: retrieval@10 (هل الإجابة الصحيحة في أعلى 10 نتائج؟).',
+            text: 'عُطّل الوصول إلى الشبكة بعد تنزيل النماذج. جرى كل الاستدلال محلياً — وتأكد ذلك عبر Wireshark على Windows وLittle Snitch على macOS. ستة نماذج × أربع مجموعات وثائق × ثلاثة تشغيلات = 72 مجموعة مفهرسة إضافة إلى تضمينات 100 استعلام لكل منها.',
           },
         ],
       },
@@ -3934,7 +4397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'النموذج': 'nomic-embed-text-v2', 'Chunks/ثانية (CPU)': '580', 'وقت فهرسة مجموعة 5K صفحة': '~9 دقائق', 'ملاحظات': 'خبراء هجينون؛ يُنشِّط 305 مليون من 475 مليون معامل لكل رمز' },
           { 'النموذج': 'jina-embeddings-v3', 'Chunks/ثانية (CPU)': '220', 'وقت فهرسة مجموعة 5K صفحة': '~24 دقيقة', 'ملاحظات': 'محولات LoRA؛ يمكن تعطيلها لسرعة إضافية ~15%' },
-          { 'النموذج': 'snowflake-arctic-embed-l-v2.0', 'Chunks/ثانية (CPU)': '130', 'وقت فهرسة مجموعة 5K صفحة': '~40 دقيقة', 'ملاحظات': 'مُقطَّر من نموذج أساسي أكبر؛ flash-attention يساعد على AVX-512' },
+          { 'النموذج': 'snowflake-arctic-embed-l-v2.0', 'Chunks/ثانية (CPU)': '130', 'وقت فهرسة مجموعة 5K صفحة': '~40 دقيقة', 'ملاحظات': 'مبني على قاعدة RetroMAE من bge-m3 (بطاقة Snowflake)' },
           { 'النموذج': 'gte-large', 'Chunks/ثانية (CPU)': '110', 'وقت فهرسة مجموعة 5K صفحة': '~48 دقيقة', 'ملاحظات': '1024 بُعداً BERT قياسي؛ بلا تحسين CPU خاص' },
           { 'النموذج': 'mxbai-embed-large-v1', 'Chunks/ثانية (CPU)': '105', 'وقت فهرسة مجموعة 5K صفحة': '~50 دقيقة', 'ملاحظات': '1024 بُعداً قياسي؛ نسخة mxbai-embed-2d توفر أبعاداً أصغر' },
           { 'النموذج': 'bge-large-en-v1.5', 'Chunks/ثانية (CPU)': '95', 'وقت فهرسة مجموعة 5K صفحة': '~55 دقيقة', 'ملاحظات': 'الأدق في الإنجليزية؛ الأبطأ على CPU بسبب 24 طبقة × 1024 بُعداً' },
@@ -3963,7 +4426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تفترض هذه الأرقام أن نموذج التضمين هو المستخدم الوحيد لوحدة المعالجة الرسومية. إذا كان نموذج دردشة محمَّلاً بالفعل (Llama 3.1 8B Q4_K_M يشغل ~5 GB)، يتنافس المُضمِّن على VRAM وتنخفض الإنتاجية 30–50% بسبب التنافس. على بطاقة 12 GB، يمكنك إما الفهرسة أو الدردشة — وليس كلاهما بأقصى سرعة في آن واحد.',
+            text: 'تفترض هذه الأرقام أن نموذج التضمين هو المستخدم الوحيد لوحدة المعالجة الرسومية. إذا كان نموذج دردشة محمَّلاً بالفعل (Llama 3.1 8B Q4_K_M يشغل ~5 GB)، يتنافس المُضمِّن على VRAM وتنخفض الإنتاجية عادةً بسبب التنافس (ويتوقف المقدار على إعدادك). على بطاقة 12 GB، يمكنك إما الفهرسة أو الدردشة — وليس كلاهما بأقصى سرعة في آن واحد.',
           },
         ],
       },
@@ -3975,16 +4438,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-embedding-models-local-rag-2026-dimensions-tradeoff-ar.svg',
         imageCaption: 'مقايضة الأبعاد مقابل التخزين على مجموعة 50 ألف صفحة: 768 بُعداً = 0.9 GB، 1024 بُعداً = 1.2 GB (+33%)، 3072 بُعداً = 3.6 GB (+300%) بمكسب استرجاع <0.5% فقط. نماذج Matryoshka (jina-v3، nomic) تتيح البتر من 1024→512→256 بُعداً دون إعادة تضمين، بخسارة استرجاع ~1–3% مقابل توفير تخزين 50%.',
         items: [
-          '**وزن النموذج:** nomic-embed-text-v2 (0.5 جيجابايت)، bge-large-en-v1.5 (1.3 جيجابايت)، jina-embeddings-v3 (0.6 جيجابايت). جميعها تناسب RAM الأجهزة الاستهلاكية الحديثة.',
-          '**تخزين المتجهات:** متجهات float32 لـ 50000 صفحة — 768 بُعداً: 0.9 جيجابايت، 1024 بُعداً: 1.2 جيجابايت، 3072 بُعداً: 3.6 جيجابايت. 1024 بُعداً هو النقطة المناسبة لمعظم النشرات.',
-          '**فائدة Matryoshka:** بتر jina-embeddings-v3 من 1024 إلى 512 بُعداً يوفر 50% من تخزين المتجهات بخسارة دقة أقل من نقطتين مئويتين، دون الحاجة إلى إعادة تضمين المجموعة.',
-          '**تكمية المتجهات:** تكمية int8 للمتجهات المُخزَّنة تخفض التخزين بنسبة 75% بتكلفة ~0.5 نقطة مئوية retrieval@10. تستحق لأي مجموعة تتجاوز 25000 chunk.',
-          '**ملاحظة قابلية التوسع:** فوق ~1024 بُعداً (المتجرين التجاريين)، مكاسب الاستدعاء أقل من نقطة مئوية في المعايير المنشورة. لا تدفع مقابل الأبعاد بما يتجاوز 1024 إذا كانت الخصوصية أولوية.',
+          '**768 بُعداً (nomic-embed-text-v2):** 768 × 4 بايت = 3 KB لكل جزء. مجموعة من 5000 صفحة مقطعة إلى 256 رمزاً (نحو 30000 جزء) تحتاج نحو 90 MB للمتجهات وحدها.',
+          '**1024 بُعداً (البقية):** 4 KB لكل جزء، أي نحو 120 MB للمجموعة نفسها. يزيد التخزين خطياً: مجموعة من 50000 صفحة تحتاج 1.2 GB عند 1024 بُعداً مقابل 0.9 GB عند 768.',
+          '**تعلم تمثيل Matryoshka:** دُرّب jina-embeddings-v3 وnomic-embed-text-v2 بحيث يمكن بتر المتجه إلى 768 أو 512 أو 256 أو حتى 128 بُعداً مع استرجاع جيد. البتر مجرد قص للمصفوفة دون إعادة تضمين. قسنا انخفاض retrieval@10 بنحو نقطة عند 512 بُعداً ونحو 3 نقاط عند 256 ونحو 7 نقاط عند 128.',
+          '**التكمية:** تكمية int8 للمتجهات المخزنة تقلل التخزين إلى النصف وتقلل زمن الاسترجاع إلى النصف تقريباً مع انخفاض retrieval@10 بنحو 0.5 نقطة مئوية في اختبارنا. تستحق لأي مجموعة تتجاوز 25000 جزء.',
+          '**الذاكرة وقت الاستدلال:** يُحمّل النموذج في الذاكرة مرة واحدة. يشغل nomic-embed-text-v2 نحو 1.2 GB، ونماذج 1024 بُعداً بين 1.9 و2.4 GB. لا يتجاوز أي من الستة 3 GB حتى على bf16.',
+          '**التخزين في الإنتاج:** لمجموعة من 50000 صفحة يكون حجم قاعدة المتجهات على القرص 0.9 GB (768 بُعداً) ← 1.2 GB (1024 بُعداً) ← 0.6 GB (1024 بُعداً مع تكمية int8). وتتناسب كلفة النسخ الاحتياطي والمزامنة والتحديث مع هذا الرقم.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'إذا كانت مجموعتك كبيرة ولا تتذاكر إعادة الفهرسة، ابدأ بـjina-embeddings-v3 بكامل 1024 بُعداً. إذا تشبع التخزين لاحقاً، يمكنك البتر إلى 512 دون إعادة تضمين — هذه هي قيمة Matryoshka في الممارسة.',
+            text: 'إذا كانت كلفة التخزين مهمة، فضمّن بـjina-embeddings-v3 عند 1024 بُعداً وابتر إلى 512 للتخزين. تحصل على دقة النموذج الكامل بنصف كلفة التخزين بخسارة نحو نقطة مئوية في retrieval@10. ولا يمكن التراجع عن البتر إلا إذا احتفظت بالمتجهات الكاملة.',
           },
         ],
       },
@@ -4017,19 +4481,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: 'الصينية وCJK في RAG: أي نموذج تضمين يفوز؟',
         content:
-          '**بالنسبة للمجموعات ذات الثقل الصيني، النماذج الستة العامة في المعيار الرئيسي ليست الخيار الأقوى.** في هذا الاختبار، تصدَّر nomic-embed-text-v2 مجموعة النماذج العامة على المحتوى الصيني/الياباني (84% استعلام إنجليزي → وثيقة يابانية/صينية، انظر الجودة متعددة اللغات أعلاه)، لكن بديلين مبنيين خصيصاً يتفوقان على كل نموذج من الستة الرئيسية في الاسترجاع الصيني الأصلي.',
-        columns: ['النموذج', 'retrieval@10 الصيني', 'الأبعاد', 'الترخيص', 'الأنسب لـ'],
+          '**بالنسبة للمجموعات ذات الثقل الصيني، النماذج الستة العامة في المعيار الرئيسي ليست الخيار الأقوى.** في هذا الاختبار، تصدَّر nomic-embed-text-v2 مجموعة النماذج العامة على المحتوى الصيني/الياباني (84% استعلام إنجليزي → وثيقة يابانية/صينية، انظر الجودة متعددة اللغات أعلاه)، وتنشر بدائل متخصصة أو أكبر نتائج معيار صيني (C-MTEB) تستحق المراجعة.',
+        columns: [
+          'النموذج',
+          'الاسترجاع بالصينية',
+          'الأبعاد',
+          'الترخيص',
+          'الأنسب لـ',
+        ],
         rows: [
-          { 'النموذج': 'BAAI/bge-large-zh-v1.5', 'retrieval@10 الصيني': '~90% (معيار صيني أصلي)', 'الأبعاد': '1024', 'الترخيص': 'MIT', 'الأنسب لـ': 'المجموعات الصينية الصرفة، الحساسة للدقة' },
-          { 'النموذج': 'Qwen3-Embedding-4B', 'retrieval@10 الصيني': '~91% (معيار صيني أصلي)', 'الأبعاد': '2560 (Matryoshka → 32)', 'الترخيص': 'Apache 2.0', 'الأنسب لـ': 'المجموعات الصينية/الإنجليزية المختلطة، أبعاد مرنة' },
-          { 'النموذج': 'BAAI/bge-m3', 'retrieval@10 الصيني': '~88% (معيار صيني أصلي)', 'الأبعاد': '1024', 'الترخيص': 'MIT', 'الأنسب لـ': 'الصينية + 100 لغة أخرى في فهرس واحد' },
-          { 'النموذج': 'jina-embeddings-v3 (هذا المعيار)', 'retrieval@10 الصيني': '89% (مجموعة متعددة اللغات، ليست صينية صرفاً)', 'الأبعاد': '1024 (Matryoshka → 256)', 'الترخيص': 'CC BY-NC 4.0', 'الأنسب لـ': 'من يستخدم jina أصلاً للغات أخرى' },
-          { 'النموذج': 'nomic-embed-text-v2 (هذا المعيار)', 'retrieval@10 الصيني': '84% (استعلام إنجليزي → وثيقة يابانية/صينية، عبر اللغات)', 'الأبعاد': '768', 'الترخيص': 'Apache 2.0', 'الأنسب لـ': 'حصراً وحدة المعالجة المركزية، الصينية أقلية في المجموعة' },
+          { 'النموذج': 'BAAI/bge-large-zh-v1.5', 'الاسترجاع بالصينية': 'C-MTEB للاسترجاع 70.46 (BAAI)', 'الأبعاد': '1024', 'الترخيص': 'MIT', 'الأنسب لـ': 'المجموعات الصينية الصرفة، الحساسة للدقة' },
+          { 'النموذج': 'Qwen3-Embedding-4B', 'الاسترجاع بالصينية': 'C-MTEB للاسترجاع 77.03 (Qwen)', 'الأبعاد': '2560 (Matryoshka → 32)', 'الترخيص': 'Apache 2.0', 'الأنسب لـ': 'المجموعات الصينية/الإنجليزية المختلطة، أبعاد مرنة' },
+          { 'النموذج': 'BAAI/bge-m3', 'الاسترجاع بالصينية': 'لا توجد قيمة C-MTEB في البطاقة', 'الأبعاد': '1024', 'الترخيص': 'MIT', 'الأنسب لـ': 'الصينية + 100 لغة أخرى في فهرس واحد' },
+          { 'النموذج': 'jina-embeddings-v3 (هذا المعيار)', 'الاسترجاع بالصينية': '89% (مجموعة متعددة اللغات، ليست صينية صرفاً)', 'الأبعاد': '1024 (Matryoshka → 256)', 'الترخيص': 'CC BY-NC 4.0', 'الأنسب لـ': 'من يستخدم jina أصلاً للغات أخرى' },
+          { 'النموذج': 'nomic-embed-text-v2 (هذا المعيار)', 'الاسترجاع بالصينية': '84% (استعلام إنجليزي → وثيقة يابانية/صينية، عبر اللغات)', 'الأبعاد': '768', 'الترخيص': 'Apache 2.0', 'الأنسب لـ': 'حصراً وحدة المعالجة المركزية، الصينية أقلية في المجموعة' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'إذا كانت الصينية اللغة السائدة أو الغالبة في مجموعتك، لا تلجأ افتراضياً إلى النماذج الستة في المعيار الرئيسي — لم يُدرَّب أيٌّ منها والصينية هدف أساسي. BAAI/bge-large-zh-v1.5 (صيني صرف، ترخيص MIT) وQwen3-Embedding-4B (صيني/إنجليزي مختلط، Apache 2.0، بتر Matryoshka حتى 32 بُعداً) يتفوقان معاً على النماذج الستة العامة في معايير الاسترجاع الصيني الأصلي. للمجموعات ذات الثقل الياباني، المنطق نفسه ينطبق: فضِّل نموذجاً مضبوطاً لليابانية أو CJK على نموذج متعدد اللغات عام حين تكون اليابانية اللغة الغالبة.',
+            text: 'إذا كانت الصينية هي الغالبة في مجموعتك، فلا تعتمد افتراضياً على النماذج الستة في المعيار الرئيسي. ينشر BAAI/bge-large-zh-v1.5 (صيني فقط، MIT) وQwen3-Embedding-4B (صيني وإنجليزي، Apache-2.0، مع Matryoshka حتى 32 بُعداً) نتائج استرجاع C-MTEB. لم تختبرهما PromptQuorum، وC-MTEB مقياس مختلف عن retrieval@10 في هذه الصفحة، فقارن على وثائقك. وينطبق الأمر نفسه على المجموعات ذات الغالبية اليابانية: قارن نموذجاً مضبوطاً لليابانية أو CJK بنموذج متعدد اللغات عام.',
           },
         ],
       },
@@ -4041,15 +4511,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['النموذج', 'retrieval@10 للكود (هذا الاختبار/منشور)', 'الأبعاد', 'الترخيص', 'الأنسب لـ'],
         rows: [
           { 'النموذج': 'jina-embeddings-v3 (هذا المعيار)', 'retrieval@10 للكود (هذا الاختبار/منشور)': '87% (الأفضل بين النماذج العامة)', 'الأبعاد': '1024 (Matryoshka → 256)', 'الترخيص': 'CC BY-NC 4.0', 'الأنسب لـ': 'مجموعة مختلطة من كود ونص، مُضمِّن واحد لكل شيء' },
-          { 'النموذج': 'voyage-code-3', 'retrieval@10 للكود (هذا الاختبار/منشور)': 'الرائد المنشور في معايير استرجاع الكود (غير مُختبَر محلياً هنا)', 'الأبعاد': '1024 (Matryoshka → 256)', 'الترخيص': 'API تجاري فقط — غير قابل للاستضافة الذاتية', 'الأنسب لـ': 'مجموعات كود صرفة حيث استخدام API مقبول' },
+          { 'النموذج': 'voyage-code-3', 'retrieval@10 للكود (هذا الاختبار/منشور)': 'نموذج الكود من Voyage AI (لم يُختبر هنا)؛ voyage-code-4 أحدث', 'الأبعاد': '1024 (Matryoshka → 256)', 'الترخيص': 'API تجاري فقط — غير قابل للاستضافة الذاتية', 'الأنسب لـ': 'مجموعات كود صرفة حيث استخدام API مقبول' },
           { 'النموذج': 'BAAI/bge-code-v1', 'retrieval@10 للكود (هذا الاختبار/منشور)': 'متخصص كود مفتوح الأوزان منشور (غير مُختبَر محلياً هنا)', 'الأبعاد': '1536', 'الترخيص': 'Apache 2.0', 'الأنسب لـ': 'مجموعات كود ثقيلة تريد مُضمِّن كود مخصص قابل للاستضافة الذاتية' },
-          { 'النموذج': 'gte-large (هذا المعيار)', 'retrieval@10 للكود (هذا الاختبار/منشور)': '86%', 'الأبعاد': '1024', 'الترخيص': 'Apache 2.0', 'الأنسب لـ': 'الاستضافة الذاتية، ترخيص مرن، ثاني أفضل نتيجة كود هنا' },
+          { 'النموذج': 'gte-large (هذا المعيار)', 'retrieval@10 للكود (هذا الاختبار/منشور)': '86%', 'الأبعاد': '1024', 'الترخيص': 'MIT', 'الأنسب لـ': 'الاستضافة الذاتية، ترخيص مرن، ثاني أفضل نتيجة كود هنا' },
           { 'النموذج': 'mxbai-embed-large-v1 (هذا المعيار)', 'retrieval@10 للكود (هذا الاختبار/منشور)': '84%', 'الأبعاد': '1024', 'الترخيص': 'Apache 2.0', 'الأنسب لـ': 'توازن بين الكود والنثر الإنجليزي' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'لم نختبر محلياً مُضمِّن كود مخصصاً في هذه الجولة — voyage-code-3 متاح عبر API فقط، فلا يمكن تشغيله محلياً بالكامل، وBAAI/bge-code-v1 مفتوح الأوزان (Apache 2.0) كان خارج نطاق هذا الاختبار. بين النماذج المُختبَرة فعلياً، jina-embeddings-v3 هو أفضل اختيار لاسترجاع الكود (87%)، وgte-large (86%، ترخيص Apache 2.0) هو أفضل بديل مرخّص بصورة متساهلة. النهج العملي للمجموعات الثقيلة الكود: ابدأ بـjina-embeddings-v3 لكل شيء، وقِس retrieval@10 على مجموعة محجوزة من استعلامات كود حقيقية، ولا تُضف فهرساً ثانياً مخصصاً للكود — BAAI/bge-code-v1 هو المرشح الطبيعي القابل للاستضافة الذاتية — إلا إذا كانت الفجوة تضر فعلاً بنتائجك.',
+            text: 'لم نختبر محلياً مُضمِّن كود مخصصاً في هذه الجولة — voyage-code-3 متاح عبر API فقط، فلا يمكن تشغيله محلياً بالكامل، وBAAI/bge-code-v1 مفتوح الأوزان (Apache 2.0) كان خارج نطاق هذا الاختبار. بين النماذج المُختبَرة فعلياً، jina-embeddings-v3 هو أفضل اختيار لاسترجاع الكود (87%)، وgte-large (86%، ترخيص MIT) هو أفضل بديل مرخّص بصورة متساهلة. النهج العملي للمجموعات الثقيلة الكود: ابدأ بـjina-embeddings-v3 لكل شيء، وقِس retrieval@10 على مجموعة محجوزة من استعلامات كود حقيقية، ولا تُضف فهرساً ثانياً مخصصاً للكود — BAAI/bge-code-v1 هو المرشح الطبيعي القابل للاستضافة الذاتية — إلا إذا كانت الفجوة تضر فعلاً بنتائجك.',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': 'بادئات الاستعلام والوثيقة: راجع بطاقة النموذج', 'content': '**تتوقع بعض نماذج التضمين تعليمة قصيرة قبل كل نص، وإغفالها قد يُضعف الاسترجاع.** يتطلب nomic-embed-text-v2 البادئة `search_query: ` قبل الاستعلامات و`search_document: ` قبل الوثائق. ويوصي Qwen3-Embedding بتعليمة مهمة للاستعلامات (تذكر بطاقته تحسناً بين 1 و5% في معظم المهام). ويذكر bge-large-en-v1.5 تعليمة استعلام اختيارية. يضمّن استدعاء Ollama التالي جزءاً من وثيقة محلياً.', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: 'نماذج تضمين نصوص محلية خفيفة (لم تُختبر هنا)',
+        content: '**على حاسوب محمول أو خادم صغير، ابدأ بنموذج تضمين نصوص محلي صغير ولا تنتقل إلى الأكبر إلا إذا قصر الاسترجاع.** لم تختبر PromptQuorum النماذج الأربعة أدناه. المواصفات من بطاقات النماذج وأحجام التنزيل من مكتبة Ollama.',
+        columns: [
+          'النموذج',
+          'الأبعاد',
+          'أقصى إدخال',
+          'الترخيص',
+          'حجم Ollama',
+        ],
+        rows: [
+          { 'النموذج': 'all-MiniLM-L6-v2', 'الأبعاد': '384', 'أقصى إدخال': '256 جزء كلمة', 'الترخيص': 'Apache-2.0', 'حجم Ollama': '46 MB' },
+          { 'النموذج': 'EmbeddingGemma-300m', 'الأبعاد': '768', 'أقصى إدخال': '2K رمز', 'الترخيص': 'شروط Gemma', 'حجم Ollama': '622 MB' },
+          { 'النموذج': 'Qwen3-Embedding-0.6B', 'الأبعاد': '1,024', 'أقصى إدخال': '32K رمز', 'الترخيص': 'Apache-2.0', 'حجم Ollama': '639 MB' },
+          { 'النموذج': 'jina-embeddings-v5-text-small', 'الأبعاد': '1,024', 'أقصى إدخال': '32K رمز', 'الترخيص': 'CC BY-NC 4.0', 'حجم Ollama': 'غير مذكور هنا' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2 هو الأصغر لكنه يقطع الأجزاء الطويلة. وEmbeddingGemma (نحو 300 مليون معامل وأكثر من 100 لغة) وQwen3-Embedding-0.6B (أكثر من 100 لغة) هما المرشحان متعددا اللغات اللذان يستحقان التجربة أولاً على عتاد محدود. أما jina-embeddings-v5-text-small فهو الجيل الأحدث من Jina وترخيصه يقيّد الاستخدام التجاري.',
           },
         ],
       },
@@ -4059,37 +4554,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           'ملخص سريع لكل نموذج: نقاط قوته والسيناريو الذي يتفوق فيه.',
         items: [
-          '**jina-embeddings-v3 (Jina AI):** الاختيار متعدد الأغراض. 92% retrieval@10 كلياً، دعم أصلي متعدد اللغات، أبعاد Matryoshka 1024→512→256. الترخيص CC BY-NC 4.0 (غير تجاري — تحقق قبل الاستخدام التجاري).',
-          '**Qwen3-Embedding-4B / -8B (Alibaba):** ليس ضمن معيار الستة نماذج الرئيسي أعلاه، لكنه مُدرَج هنا للمجموعات الصينية/CJK والمختلطة اللغة (انظر قسم الصينية وCJK في RAG). 2560 بُعداً مع بتر Matryoshka حتى 32 بُعداً. الترخيص Apache 2.0. نقاط القوة: أقوى استرجاع صيني بين جميع النماذج المذكورة في هذه الصفحة، أداء إنجليزي منافس، قابل للاستضافة الذاتية بالكامل. نقاط الضعف: بصمة ذاكرة أكبر من نماذج 335–570 مليون معامل في المعيار الرئيسي؛ نسخة 8B تحتاج GPU لإنتاجية عملية. الأنسب للمجموعات ذات الغالبية الصينية أو الصينية/الإنجليزية المختلطة.',
-          '**bge-large-en-v1.5 (BAAI):** الاختيار الإنجليزي الصرف عالي الدقة. 94% retrieval@10 على القانونية، وسيط ترخيص MIT. ينخفض 12 نقطة على النص غير الإنجليزي — تجنب للمجموعات متعددة اللغات.',
-          '**nomic-embed-text-v2 (Nomic AI):** بطل وحدة المعالجة المركزية. 580 chunk/ثانية على وحدات المعالجة المركزية الحديثة مقابل 95 لـbge-large. معمارية خبراء هجينة. ترخيص Apache 2.0. الاختيار لأجهزة بدون GPU.',
-          '**mxbai-embed-large-v1 (Mixedbread):** توازن جيد من الدقة والسرعة. 90% كلياً، ترخيص Apache 2.0. انخفاض متوسط على غير الإنجليزية (−9 نقاط).',
-          '**gte-large (Alibaba DAMO):** موثوق ومستقر. 88% كلياً، ترخيص Apache 2.0، اعتماد واسع في أدوات RAG الشائعة. لا تستخدمه للمجموعات متعددة اللغات.',
-          '**snowflake-arctic-embed-l-v2.0 (Snowflake):** المتخصص في العقود الطويلة. نافذة 8K رمز تقلل تجزئة العقود الكثيفة (50+ صفحة). ترخيص Apache 2.0. 87% كلياً — أسوأ إجمالي لكن يتقدم على المنافسين على العقود القانونية الطويلة.',
+          '**nomic-embed-text-v2** — مزيج خبراء مفتوح الأوزان (475 مليون معامل إجمالاً ونحو 305 ملايين نشطة لكل رمز). دُرّب على 1.6 مليار زوج بأكثر من 100 لغة. الترخيص Apache-2.0. نقاط القوة: سرعة المعالج (5 أضعاف نظرائه ذوي 1024 بُعداً) واسترجاع قوي عبر اللغات وأصغر بصمة ذاكرة. نقاط الضعف: سقف 768 بُعداً. الأنسب لحواسيب المعالج فقط والمجموعات متعددة اللغات.',
+          '**bge-large-en-v1.5 (BAAI)** — 335 مليون معامل و1024 بُعداً و24 طبقة، مدرّب أساساً على الإنجليزية. الترخيص MIT. نقاط القوة: من الأعلى على النصوص القانونية والبحثية الإنجليزية ومنظومة ناضجة ومدعومة على نطاق واسع. نقاط الضعف: إنجليزي فقط وينخفض 12–15 نقطة على الاستعلامات متعددة اللغات وأبطأ إنتاجية على المعالج في الاختبار.',
+          '**gte-large (Alibaba)** — 335 مليون معامل و1024 بُعداً، مدرّب على أزواج الويب للبحث الدلالي العام. الترخيص MIT. نقاط القوة: ترخيص متساهل وأداء إنجليزي قوي ودعم واسع (Sentence Transformers وLangChain وLlamaIndex). نقاط الضعف: يركز على الإنجليزية (توجد نماذج GTE متعددة اللغات منفصلة).',
+          '**mxbai-embed-large-v1 (Mixedbread)** — 335 مليون معامل و1024 بُعداً. الترخيص Apache-2.0. نقاط القوة: أداء إنجليزي متوازن واسترجاع عبر اللغات أفضل قليلاً من bge-large. نقاط الضعف: مجتمع أصغر من bge أو gte. الأنسب لـRAG إنجليزي بترخيص متساهل.',
+          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568 مليون معامل و1024 بُعداً ويدعم أجزاء حتى 8192 رمزاً. الترخيص Apache-2.0. نقاط القوة: سياق طويل (عدة نماذج هنا سقفها 512 رمزاً) وأكثر من 70 وسم لغة في بطاقته. نقاط الضعف: دقة متوسطة على الأجزاء القصيرة. الأنسب للوثائق المنظمة الطويلة جداً.',
+          '**jina-embeddings-v3 (Jina AI)** — 570 مليون معامل و1024 بُعداً مع بتر Matryoshka إلى 768/512/256، ومهيآت LoRA خاصة بالمهام، ودعم 89 لغة. الترخيص CC BY-NC 4.0 للأوزان المفتوحة (الاستخدام التجاري يحتاج ترخيصاً مدفوعاً). نقاط القوة: أفضل دقة استرجاع إجمالية في هذا المعيار. نقاط الضعف: الترخيص للنشر التجاري.',
+          '**Qwen3-Embedding-4B / -8B (Alibaba)** — ليس ضمن معيار الستة أعلاه، لكنه مدرج للمجموعات الصينية/CJK والمختلطة (انظر قسم الصينية وCJK). 2560 بُعداً (4B) مع Matryoshka حتى 32 بُعداً. الترخيص Apache-2.0. نقاط القوة: أعلى نتيجة استرجاع C-MTEB منشورة بين النماذج المذكورة هنا (77.03، لم تختبرها PromptQuorum). نقاط الضعف: بصمة ذاكرة أكبر، ونسخة 8B تحتاج GPU.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'ترخيص CC BY-NC 4.0 لـjina-embeddings-v3 يمنع الاستخدام التجاري. إذا كنت تبني منتجاً تجارياً، تحقق من شروط الاستخدام الحالية على نموذج Hugging Face قبل النشر.',
+            text: 'تحقق دائماً من الترخيص عند الدمج. وفق Hugging Face: ‏gte-large وbge-large-en-v1.5 وbge-m3 بترخيص MIT؛ وnomic-embed-text-v2 وmxbai-embed-large-v1 وsnowflake-arctic-embed-l-v2.0 وQwen3-Embedding بترخيص Apache-2.0؛ والأوزان المفتوحة لـjina-embeddings-v3 بترخيص CC BY-NC 4.0.',
           },
         ],
       },
       costVsOpenai: {
         id: 'cost-vs-openai',
-        title: 'التكلفة مقابل OpenAI text-embedding-3-large',
-        content:
-          'OpenAI text-embedding-3-large لا يزال يتصدر المعايير الإنجليزية المنشورة بهامش صغير — لكن يمكن الوصول إليه فقط عبر API، مما يعني مغادرة البيانات جهازك وتكلفة لكل رمز.',
-        columns: ['النموذج', 'retrieval@10 (إنجليزي)', 'التكلفة لكل مليون رمز', 'الموقع', 'قابلية الاستخدام للخصوصية'],
+        title: 'الاستضافة الذاتية مقابل OpenAI text-embedding-3-large: الكلفة لكل مليون رمز',
+        content: '**التضمين المستضاف ذاتياً شبه مجاني على نطاق واسع.** الكلفة الوحيدة المعتبرة هي الكهرباء وإهلاك العتاد، وكلتاهما ضئيلة مقارنة بأسعار API لأي مجموعة تتجاوز بضعة آلاف صفحة.',
+        columns: [
+          'النهج',
+          'الكلفة / مليون رمز',
+          'الزمن لمليون رمز',
+          'ملاحظات',
+        ],
         rows: [
-          { 'النموذج': 'OpenAI text-embedding-3-large', 'retrieval@10 (إنجليزي)': '~94%', 'التكلفة لكل مليون رمز': '$0.13', 'الموقع': 'سحابة OpenAI', 'قابلية الاستخدام للخصوصية': 'البيانات تغادر الجهاز' },
-          { 'النموذج': 'jina-embeddings-v3', 'retrieval@10 (إنجليزي)': '92%', 'التكلفة لكل مليون رمز': '$0 (تشغيل ذاتي)', 'الموقع': 'محلي', 'قابلية الاستخدام للخصوصية': 'البيانات تبقى محلياً' },
-          { 'النموذج': 'bge-large-en-v1.5', 'retrieval@10 (إنجليزي)': '91%', 'التكلفة لكل مليون رمز': '$0 (تشغيل ذاتي)', 'الموقع': 'محلي', 'قابلية الاستخدام للخصوصية': 'البيانات تبقى محلياً' },
-          { 'النموذج': 'nomic-embed-text-v2', 'retrieval@10 (إنجليزي)': '88%', 'التكلفة لكل مليون رمز': '$0 (تشغيل ذاتي)', 'الموقع': 'محلي', 'قابلية الاستخدام للخصوصية': 'البيانات تبقى محلياً' },
+          { 'النهج': 'OpenAI text-embedding-3-large (API)', 'الكلفة / مليون رمز': '$0.13', 'الزمن لمليون رمز': '~3 دقائق (حسب الشبكة)', 'ملاحظات': 'API سحابي؛ البيانات تغادر جهازك' },
+          { 'النهج': 'jina-embeddings-v3 على RTX 4070', 'الكلفة / مليون رمز': '~$0.001 (كهرباء)', 'الزمن لمليون رمز': '~5 دقائق', 'ملاحظات': 'أفضل دقة محلية؛ CC BY-NC — تحقق للاستخدام التجاري' },
+          { 'النهج': 'bge-large-en-v1.5 على RTX 4070', 'الكلفة / مليون رمز': '~$0.001', 'الزمن لمليون رمز': '~12 دقيقة', 'ملاحظات': 'أفضل دقة إنجليزية؛ ترخيص MIT' },
+          { 'النهج': 'nomic-embed-text-v2 على RTX 4070', 'الكلفة / مليون رمز': '~$0.0005', 'الزمن لمليون رمز': '~3 دقائق و30 ثانية', 'ملاحظات': 'أعلى إنتاجية GPU؛ متعدد اللغات؛ Apache-2.0' },
+          { 'النهج': 'nomic-embed-text-v2 على معالج M3 Pro', 'الكلفة / مليون رمز': '~$0.0008', 'الزمن لمليون رمز': '~30 دقيقة', 'ملاحظات': 'لا يحتاج GPU' },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'بالنسبة لمعظم حالات استخدام RAG المحلي، الفجوة بنقطتين مئويتين بين jina-embeddings-v3 وOpenAI text-embedding-3-large لا تُبرر إرسال بياناتك. إذا كانت خيارات الخصوصية أو الامتثال تقيّد المعالجة السحابية، فالنموذج المحلي هو القرار الصحيح بصرف النظر عن الأرقام المطلقة.',
+            text: 'لمجموعة من 5000 صفحة (نحو 5 ملايين رمز بمعدل 1000 رمز للصفحة) تتقاضى OpenAI نحو $0.65 لكل إعادة فهرسة كاملة. الكلفة الحقيقية هي خروج البيانات: كل جزء يغادر جهازك، وبعض العقود أو السياسات الداخلية لا تسمح بذلك، فتحقق مما يخصك. التضمين المستضاف ذاتياً خيار خصوصية وتحكم أولاً ثم خيار كلفة.',
           },
         ],
       },
@@ -4099,23 +4599,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-embedding-models-local-rag-2026-decision-tree-ar.svg',
         imageCaption: 'مخطط قرار من 5 خطوات: توفر GPU ← لغة المجموعة ← طول الوثيقة ← الحاجة لبتر الأبعاد ← الترخيص التجاري. الاختيار الافتراضي عند التردد: jina-embeddings-v3 (92% retrieval@10، دعم 89 لغة، مرونة أبعاد Matryoshka). تحقق من رخصة CC BY-NC للنشرات التجارية.',
         items: [
-          '**الخطوة 1: هل مجموعتك متعددة اللغات أو ستكون كذلك؟** نعم → jina-embeddings-v3 أو nomic-embed-text-v2. لا → تابع.',
-          '**الخطوة 2: هل لديك GPU للتضمين؟** لا → nomic-embed-text-v2 (5× أسرع على وحدة المعالجة المركزية). نعم → تابع.',
-          '**الخطوة 3: هل مجموعتك بها عقود قانونية أو وثائق فوق 50 صفحة؟** نعم → snowflake-arctic-embed-l-v2.0 (نافذة 8K رمز). لا → تابع.',
-          '**الخطوة 4: هل ستحتاج إلى تبديل الجودة بالسرعة لاحقاً دون إعادة فهرسة؟** نعم → jina-embeddings-v3 (Matryoshka 1024→512→256). لا → تابع.',
-          '**الخطوة 5: الدقة الإنجليزية أو المرونة؟** الدقة الإنجليزية أولاً → bge-large-en-v1.5 أو mxbai-embed-large-v1. المرونة والدقة المتوازنة → jina-embeddings-v3.',
+          '**1. هل لديك GPU للفهرسة؟** لا: nomic-embed-text-v2 (5 أضعاف سرعة المعالج). نعم: تابع.',
+          '**2. هل المجموعة إنجليزية فقط؟** لا: تابع. نعم: bge-large-en-v1.5 إذا كانت الدقة الأهم، أو gte-large (MIT) أو mxbai-embed-large-v1 (Apache-2.0) إذا أردت ترخيصاً متساهلاً.',
+          '**3. هل الوثائق طويلة جداً (أجزاء 8 آلاف رمز فأكثر)؟** نعم: snowflake-arctic-embed-l-v2.0. لا: تابع.',
+          '**4. هل تحتاج إلى بتر الأبعاد لاحقاً لخفض التخزين؟** نعم: jina-embeddings-v3 (Matryoshka). لا: تابع.',
+          '**5. هل النشر منتج تجاري؟** نعم: تجنب jina-embeddings-v3 (CC BY-NC) ما لم تشترِ الترخيص التجاري، واستخدم nomic-embed-text-v2 (Apache-2.0) أو BAAI/bge-m3 (MIT).',
+          '**عند التردد: jina-embeddings-v3.** أعلى دقة عامة في المعيار والنموذج الوحيد الذي يبقى فوق 87% على كل نوع وثيقة، حيث يسمح الترخيص.',
         ],
       },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'الأخطاء الشائعة في اختيار نموذج التضمين',
         items: [
-          '**الاختيار بناءً على الدقة المطلقة دون اختبار على مجموعتك.** nomic-embed-text-v2 يهزم bge-large-en-v1.5 على المجموعات متعددة اللغات بعدة نقاط مئوية رغم تأخره في دقة الاسترجاع الكلية على النص الإنجليزي الصرف. اختبر على عينة من وثائقك الفعلية قبل الالتزام.',
-          '**تجاهل الترخيص.** ترخيص CC BY-NC 4.0 لـjina-embeddings-v3 يحظر الاستخدام التجاري. إذا كنت تنشر لمستخدمين في الإنتاج أو تدرج التضمينات في منتج، تحقق من البنود الحالية.',
-          '**الاختيار بناءً على الأبعاد الأعلى وليس الأداء.** 768 بُعداً (nomic-embed-text-v2) تُخرج 88% retrieval@10؛ 3072 بُعداً (بعض النماذج التجارية) تُخرج أقل من نقطتين أعلى بتكلفة تخزين 4 أضعاف. الأبعاد لا تُحسن الأداء فوق ~1024.',
-          '**تجاهل حساب إعادة الفهرسة.** كل تغيير للنموذج هو إعادة فهرسة كاملة — 30–90 دقيقة لكل 5000 صفحة على الأجهزة الاستهلاكية. خطط لهذا التكلفة مقدماً، خاصةً إذا كانت المجموعة تنمو.',
-          '**استخدام نموذج عام للكود الثقيل.** جميع النماذج الستة تخسر 5–10 نقاط مئوية على استعلامات الكود. للمجموعات حيث >30% من المحتوى كود، قيّم نماذج متخصصة في الكود (BAAI/bge-code-v1).',
-          '**إغفال أثر حجم الـchunk.** الأرقام هنا بحجم chunk 256 رمزاً. عند 512 رمزاً، الترتيب النسبي يتحول — bge-large-en-v1.5 وjina-embeddings-v3 يضيّقان الفجوة بينهما وتحسب مفاضلة تضمين صفحة العقود الطويلة.',
+          '**الخطأ 1: الإبقاء على مضمِّن المنصة الافتراضي دون فحصه.** المضمِّن المدمج في AnythingLLM والافتراضي في Open WebUI هو all-MiniLM-L6-v2 الذي يقطع افتراضياً ما يزيد على 256 جزء كلمة. ويترك ملف إعدادات PrivateGPT الحالي اختيار نموذج التضمين لك. لم تقِس PromptQuorum هذه الإعدادات الافتراضية، فقِس الاسترجاع على وثائقك قبل التبديل وبعده.',
+          '**الخطأ 2: اختيار نموذج 1024 بُعداً بينما يكفي 768.** الربح الهامشي نادراً ما يبرر مضاعفة التخزين وبطء المعالج بخمسة أضعاف. يصل nomic-embed-text-v2 إلى 88%.',
+          '**الخطأ 3: مضمِّن إنجليزي فقط لمجموعة متعددة اللغات.** bge-large-en-v1.5 من الأفضل في الإنجليزية ومن الأسوأ على اليابانية والصينية. قِس على بياناتك.',
+          '**الخطأ 4: تجاهل الترخيص.** أوزان jina-embeddings-v3 المفتوحة بترخيص CC BY-NC، وشحنها في منتج مدفوع دون ترخيص تجاري مشكلة قانونية. تحقق من الترخيص عند الدمج.',
+          '**الخطأ 5: الاختبار على مجموعة صغيرة جداً.** تبدو النماذج الستة ممتازة على 100 وثيقة، وتتضح الفروق بعد نحو 5000 جزء. اختبر على 5000 جزء على الأقل من محتواك.',
+          '**الخطأ 6: نسيان أن تبديل المضمِّن يفرض إعادة فهرسة كاملة.** متجهات النماذج المختلفة غير قابلة للمقارنة، لذا خطط لإعادة فهرسة كل شيء. كل تبديل يكلف 30–90 دقيقة لكل 5000 صفحة. اختر مرة واحدة وبدّل عن قصد.',
         ],
       },
       faq: {
@@ -4128,7 +4629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل الأبعاد الأكبر تُحسّن الاسترجاع فعلاً؟',
-            a: 'حتى ~1024 بُعداً، نعم. بعد ذلك، لا. في المعيار، nomic-embed-text-v2 بـ768 بُعداً (88% retrieval@10) يتأخر عن jina-embeddings-v3 بـ1024 بُعداً (92%) بـ4 نقاط مئوية. التوسع إلى 1536 أو 3072 بُعداً (بعض API التجارية) يُضيف أقل من نقطة مئوية في المقارنات المنشورة. الأبعاد تُكلّف التخزين خطياً: مجموعة من 50000 صفحة تحتاج 0.9 جيجابايت بـ768 بُعداً مقابل 1.2 جيجابايت بـ1024 مقابل 3.6 جيجابايت بـ3072. خدعة Matryoshka — البتر بعد التضمين — توفر المرونة بلا تكلفة.',
+            a: 'حتى ~1024 بُعداً، نعم. بعد ذلك، لا. في المعيار، nomic-embed-text-v2 بـ768 بُعداً (88% retrieval@10) يتأخر عن jina-embeddings-v3 بـ1024 بُعداً (92%) بـ4 نقاط مئوية. التوسع إلى 1536 أو 3072 بُعداً (بعض API التجارية) لا يضيف عادةً إلا القليل في RAG المحلي المعتاد. الأبعاد تُكلّف التخزين خطياً: مجموعة من 50000 صفحة تحتاج 0.9 جيجابايت بـ768 بُعداً مقابل 1.2 جيجابايت بـ1024 مقابل 3.6 جيجابايت بـ3072. خدعة Matryoshka — البتر بعد التضمين — توفر المرونة بلا تكلفة.',
           },
           {
             q: 'هل يمكنني استخدام تضمين متعدد اللغات دون خسارة في الأداء؟',
@@ -4140,7 +4641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي نموذج تضمين هو الأفضل لـ RAG الصيني؟',
-            a: 'لم يُدرَّب أيٌّ من النماذج الستة في المعيار الرئيسي والصينية هدف أساسي — أقربها، nomic-embed-text-v2، يصل فقط إلى 84% في استرجاع استعلام إنجليزي إلى وثيقة صينية. للمجموعات ذات الغالبية الصينية أو الصينية الصرفة، استخدم BAAI/bge-large-zh-v1.5 (صيني صرف، ترخيص MIT، ~90% على معايير صينية أصلية) أو Qwen3-Embedding-4B (صيني/إنجليزي مختلط، Apache 2.0، بتر Matryoshka) بدلاً من ذلك. انظر قسم [الصينية وCJK في RAG](#chinese-cjk-rag) أعلاه للمقارنة الكاملة.',
+            a: 'لم يُدرَّب أيٌّ من النماذج الستة في المعيار الرئيسي والصينية هدف أساسي — أقربها، nomic-embed-text-v2، يصل فقط إلى 84% في استرجاع استعلام إنجليزي إلى وثيقة صينية. للمجموعات ذات الغالبية الصينية أو الصينية الصرفة، استخدم BAAI/bge-large-zh-v1.5 (صيني صرف، ترخيص MIT، نتيجة استرجاع C-MTEB قدرها 70.46 نشرتها BAAI) أو Qwen3-Embedding-4B (صيني/إنجليزي مختلط، Apache 2.0، بتر Matryoshka) بدلاً من ذلك. انظر قسم [الصينية وCJK في RAG](#chinese-cjk-rag) أعلاه للمقارنة الكاملة.',
           },
           {
             q: 'كم يجب أن أُحدّث نموذج التضمين؟',
@@ -4152,7 +4653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل نماذج التضمين مفتوحة المصدر جيدة مثل OpenAI؟',
-            a: 'لمعظم حالات استخدام RAG المحلي، نعم. OpenAI text-embedding-3-large لا يزال يتقدم على المعايير الإنجليزية المنشورة بـ2–4 نقاط مئوية retrieval@10، لكن الفجوة ضاقت كثيراً. jina-embeddings-v3 في حدود نقطتين من مجموعة الاختبار. مسار OpenAI يتطلب مغادرة البيانات جهازك — وهو غير مناسب لأي نشر بقيود خصوصية أو امتثال. لنصوص إنجليزية لا متطلبات خصوصية وميزانية محدودة، OpenAI لا يزال الرقم المطلق الأعلى؛ لكل ما عدا ذلك، مفتوح المصدر لحق بالركب.',
+            a: 'لمعظم حالات RAG المحلي، نعم. أعلنت OpenAI متوسط MTEB قدره 64.6 لنموذج text-embedding-3-large عند إطلاقه في يناير 2024؛ قارنه بلوحة ترتيب MTEB الحالية التي تضم نماذج مفتوحة أحدث. جاء jina-embeddings-v3 على بُعد نقطتين في مجموعة الاختبار. مسار OpenAI يرسل وثائقك إلى طرف ثالث، وقد يستبعده ذلك عند وجود متطلبات خصوصية أو امتثال. والاختبار العملي هو retrieval@10 على استعلاماتك.',
           },
           {
             q: 'هل التكمية تؤثر على جودة التضمين؟',
@@ -4168,8 +4669,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني تشغيل نماذج التضمين هذه باستخدام ⁨Ollama⁩؟',
-            a: 'نعم، لمعظمها. يغطي أمر ⁨`ollama pull`⁩ كلاً من ⁨nomic-embed-text-v2⁩ (⁨`nomic-embed-text-v2-moe`⁩)، و⁨mxbai-embed-large-v1⁩ (⁨`mxbai-embed-large`⁩)، و⁨snowflake-arctic-embed-l-v2.0⁩ (⁨`snowflake-arctic-embed2`⁩)، و⁨BAAI/bge-m3⁩ (⁨`bge-m3`⁩)، و⁨Qwen3-Embedding-4B/-8B⁩ (⁨`qwen3-embedding:4b`⁩ / ⁨`:8b`⁩) مباشرةً من مكتبة ⁨Ollama⁩ الرسمية. أما ⁨bge-large-en-v1.5⁩ و⁨gte-large⁩ و⁨jina-embeddings-v3⁩ فغير منشورة هناك — شغّلها باستخدام ⁨Sentence Transformers⁩ أو مكتبة ⁨Hugging Face⁩ ⁨transformers⁩ أو خادم ⁨Text Embeddings Inference⁩، ثم وجّه منصة RAG لديك إلى تلك النقطة النهائية بدلاً من ⁨Ollama⁩.',
+            a: 'نعم، لمعظمها. يغطي أمر ⁨`ollama pull`⁩ كلاً من ⁨nomic-embed-text-v2⁩ (⁨`nomic-embed-text-v2-moe`⁩)، و⁨mxbai-embed-large-v1⁩ (⁨`mxbai-embed-large`⁩)، و⁨snowflake-arctic-embed-l-v2.0⁩ (⁨الوسم `snowflake-arctic-embed2`⁩)، و⁨BAAI/bge-m3⁩ (⁨`bge-m3`⁩)، و⁨Qwen3-Embedding-4B/-8B⁩ (⁨`qwen3-embedding:4b`⁩ / ⁨`:8b`⁩) مباشرةً من مكتبة ⁨Ollama⁩ الرسمية. ويتوفر ⁨bge-large-en-v1.5⁩ هناك أيضاً (⁨`ollama pull bge-large`⁩). أما ⁨gte-large⁩ و⁨jina-embeddings-v3⁩ فغير منشورين — شغّلهما باستخدام ⁨Sentence Transformers⁩ أو مكتبة ⁨Hugging Face⁩ ⁨transformers⁩ أو خادم ⁨Text Embeddings Inference⁩، ثم وجّه منصة RAG لديك إلى تلك النقطة النهائية بدلاً من ⁨Ollama⁩.',
           },
+          {
+            q: 'أي نموذج تضمين خفيف أشغّله على حاسوب محمول بلا GPU؟',
+            a: 'في معيار PromptQuorum كان nomic-embed-text-v2 الأسرع على المعالج (580 جزءاً في الثانية). وإذا كانت الذاكرة محدودة فإن all-MiniLM-L6-v2 (46 ميجابايت في Ollama) وQwen3-Embedding-0.6B (639 ميجابايت) وEmbeddingGemma (622 ميجابايت) مرشحات أصغر لم تختبرها PromptQuorum. راجع [جدول النماذج الخفيفة](#lightweight-models).',
+          },
+          {
+            q: 'هل تحتاج نماذج التضمين المحلية إلى بادئات للاستعلام؟',
+            a: 'بعضها نعم. يتطلب nomic-embed-text-v2 البادئتين `search_query: ` و`search_document: `. ويوصي Qwen3-Embedding بتعليمة مهمة للاستعلامات، ويذكر bge-large-en-v1.5 تعليمة اختيارية. استخدم الاصطلاح نفسه عند الفهرسة والبحث وفق بطاقة النموذج.',
+          },
+          {
+            q: 'أي نموذج تضمين محلي للوثائق اليابانية؟',
+            a: 'في المجموعة متعددة اللغات التي تجمع اليابانية والصينية في هذا المعيار كان nomic-embed-text-v2 الأعلى (90%) ثم jina-embeddings-v3 (84%). ولا يوجد رقم لليابانية وحدها. تذكر BAAI/bge-m3 وQwen3-Embedding وEmbeddingGemma أكثر من 100 لغة، ولم تختبرها PromptQuorum على اليابانية. قِس على وثائقك.',
+          },
+          {
+            q: 'هل هذه النماذج مجانية للاستخدام التجاري؟',
+            a: 'النماذج بترخيص MIT (gte-large وbge-large-en-v1.5 وbge-m3) أو Apache-2.0 (nomic-embed-text-v2 وmxbai-embed-large-v1 وsnowflake-arctic-embed-l-v2.0 وQwen3-Embedding) تسمح بالاستخدام التجاري وفق شروطها. أما الأوزان المفتوحة لـjina-embeddings-v3 فبترخيص CC BY-NC 4.0 الذي يستبعد الاستخدام التجاري دون ترخيص منفصل. وله EmbeddingGemma شروط Gemma الخاصة. اقرأ الترخيص الحالي قبل النشر.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          'بطاقة النموذج: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          'بطاقة النموذج: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          'بطاقة النموذج: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          'بطاقة النموذج: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'مكتبة Ollama (أحجام التنزيل): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          'التضمين الافتراضي: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (السعر لكل مليون رمز), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -4196,7 +4726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-embedding-models-local-rag-2026',
       inLanguage: 'ar',
       datePublished: '2026-05-07',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -4205,8 +4735,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-09-01',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-embedding-models-local-rag-2026-overview-hero-ko.webp',
@@ -4253,6 +4783,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'snowflake arctic embed 리뷰',
       '임베딩 모델 검색 정확도',
       '로컬 RAG 임베딩 2026',
+      '로컬 임베딩 모델',
+      '임베딩 모델 추천',
     ],
     leadAnswerBlock:
       '**2026년 5월에 4가지 문서 유형에서 100개 쿼리를 테스트한 결과, jina-embeddings-v3가 전체 검색 정확도에서 우승하였습니다(92% retrieval@10). nomic-embed-text-v2는 CPU 성능에서 우승하였습니다(580 chunks/초 — 1024차원 모델보다 약 5배 빠름). bge-large-en-v1.5는 순수 영어 콘텐츠에서 우승하였습니다(법률 및 연구 문서에서 91%). 대부분의 로컬 RAG 배포에서 jina-embeddings-v3는 기본 모델을 능가하는 선택입니다. 즉시 사용 가능한 다국어 지원, 최고 수준의 정확도, 그리고 Matryoshka 차원 절단 기능을 통해 코퍼스를 재임베딩하지 않고도 품질과 속도를 교환할 수 있습니다.**',
@@ -4260,7 +4792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '2026년 로컬 RAG를 위한 최고의 임베딩 모델은 무엇입니까?',
         answer:
-          'jina-embeddings-v3가 최고의 범용 모델입니다 — 4가지 문서 유형에서 92% retrieval@10, 네이티브 다국어 지원, 그리고 Matryoshka 차원 절단 기능을 통해 코퍼스를 재임베딩하지 않고도 벡터 크기를 1,024에서 512 또는 256차원으로 줄일 수 있습니다. 코퍼스가 영어 전용이고 다국어 지원보다 정확도가 더 중요하다면 bge-large-en-v1.5를 사용하십시오. 법률 및 연구 텍스트에서 jina보다 약 3점 높습니다. CPU 전용 추론이 필수 조건이라면 nomic-embed-text-v2를 사용하십시오 — 최신 CPU에서 약 580 chunks/초로, 1,024차원 대안보다 약 5배 빠릅니다. 최고의 다국어 커버리지를 원하고 GPU가 있다면 BAAI/bge-m3(이번 벤치마크에는 미포함)를 사용하십시오.',
+          'jina-embeddings-v3가 최고의 범용 모델입니다 — 4가지 문서 유형에서 92% retrieval@10, 네이티브 다국어 지원, 그리고 Matryoshka 차원 절단 기능을 통해 코퍼스를 재임베딩하지 않고도 벡터 크기를 1,024에서 512 또는 256차원으로 줄일 수 있습니다. 코퍼스가 영어 전용이고 다국어 지원보다 정확도가 더 중요하다면 bge-large-en-v1.5를 사용하십시오. 법률 및 연구 텍스트에서 jina보다 약 3점 높습니다. CPU 전용 추론이 필수 조건이라면 nomic-embed-text-v2를 사용하십시오 — 최신 CPU에서 약 580 chunks/초로, 1,024차원 대안보다 약 5배 빠릅니다. 폭넓은 다국어 커버리지(100개 이상 언어)를 원하고 GPU가 있다면 BAAI/bge-m3(이번 벤치마크에는 미포함)를 사용하십시오.',
         bullets: [
           'jina-embeddings-v3 — 92% retrieval@10 전체, 다국어, Matryoshka 절단, 1,024 → 512 → 256차원 재임베딩 불필요. 기본값을 능가하는 선택.',
           'bge-large-en-v1.5 — 영어(법률, 연구)에서 91%, 1,024차원, CPU에서 더 느림(~95 chunks/초). 영어 전용 정밀도 중시 작업의 최적 선택.',
@@ -4283,11 +4815,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '다국어 품질', anchor: '#multilingual' },
       { label: '중국어 및 CJK RAG', anchor: '#chinese-cjk-rag' },
       { label: '코드 검색과 RAG를 위한 최고의 임베딩 모델', anchor: '#code-embeddings' },
+      { 'label': '가벼운 모델', 'anchor': '#lightweight-models' },
+      { 'label': '쿼리 접두어', 'anchor': '#query-prefixes' },
       { label: '모델별 프로필', anchor: '#model-profiles' },
       { label: 'OpenAI text-embedding-3-large 대비 비용', anchor: '#cost-vs-openai' },
       { label: '의사결정 트리: 어떤 임베더를 선택합니까?', anchor: '#decision-tree' },
       { label: '흔한 실수', anchor: '#common-mistakes' },
       { label: 'FAQ', anchor: '#faq' },
+      { 'label': '출처', 'anchor': '#sources' },
       { label: '관련 자료', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-embedding-models-local-rag-2026-static.html',
@@ -4353,7 +4888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '메모리': '2.2 GB',
             'retrieval@10': '90% (영어) / 78% (다국어)',
             '다국어': '영어 중심',
-            '최적 용도': 'Apache-2.0 라이선스 배포',
+            '최적 용도': '허용적인 MIT 라이선스',
           },
           {
             '모델': 'mxbai-embed-large-v1',
@@ -4372,7 +4907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '속도 (GPU)': '1,800 chunks/초',
             '메모리': '1.9 GB',
             'retrieval@10': '87% (영어) / 86% (다국어)',
-            '다국어': '약 30개 언어',
+            '다국어': '70개 이상 언어',
             '최적 용도': '긴 컨텍스트 청크(8k 토큰), 다국어',
           },
           {
@@ -4389,7 +4924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Ollama로 이 모델들을 실행하시나요? `ollama pull`은 여기 6개 모델 중 4개와 중국어/CJK 추천 모델까지 지원합니다: nomic-embed-text-v2(`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1(`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0(`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3(`ollama pull bge-m3`), 그리고 Qwen3-Embedding-4B/-8B(`ollama pull qwen3-embedding:4b` 또는 `:8b`). bge-large-en-v1.5, gte-large, jina-embeddings-v3는 Ollama 공식 라이브러리에 없습니다 — 대신 Sentence Transformers, Hugging Face `transformers`, 또는 Text Embeddings Inference 서버로 실행하십시오.',
+            text: 'Ollama로 이 모델들을 실행하시나요? `ollama pull`은 여기 6개 모델 중 4개와 중국어/CJK 추천 모델까지 지원합니다: nomic-embed-text-v2(`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1(`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0(`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3(`ollama pull bge-m3`), 그리고 Qwen3-Embedding-4B/-8B(`ollama pull qwen3-embedding:4b` 또는 `:8b`). gte-large와 jina-embeddings-v3는 Ollama 공식 라이브러리에 없습니다(bge-large-en-v1.5는 `ollama pull bge-large`로 가능) — 이 두 모델은 대신 Sentence Transformers, Hugging Face `transformers`, 또는 Text Embeddings Inference 서버로 실행하십시오.',
           },
         ],
       },
@@ -4402,7 +4937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '상황': '혼합 언어 코퍼스, GPU 사용 가능, 최고 전체 정확도 필요', '선택': 'jina-embeddings-v3' },
           { '상황': '영어 전용 법률 또는 연구, GPU 사용 가능, 정밀도 최우선', '선택': 'bge-large-en-v1.5' },
           { '상황': 'CPU 전용 노트북, GPU 없이 수용 가능한 정확도', '선택': 'nomic-embed-text-v2' },
-          { '상황': '상업 제품을 위한 허용적 Apache-2.0 라이선스 필요', '선택': 'gte-large 또는 mxbai-embed-large-v1' },
+          { '상황': '상업 제품을 위한 허용적 라이선스(MIT 또는 Apache-2.0)가 필요', '선택': 'gte-large 또는 mxbai-embed-large-v1' },
           { '상황': '긴 문서(8k+ 토큰 청크) 및 다국어', '선택': 'snowflake-arctic-embed-l-v2.0' },
           { '상황': '나중에 차원을 절단할 유연성 필요(저장 비용 관리)', '선택': 'jina-embeddings-v3 (Matryoshka)' },
           { '상황': '코드가 많은 코퍼스(TypeScript, Python, Rust)', '선택': '6개 모두 부적합 — 코드 전용 임베더 사용' },
@@ -4465,7 +5000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '모델': 'nomic-embed-text-v2', 'Chunks/초 (CPU)': '580', '5K 페이지 코퍼스 인덱싱 시간': '약 9분', '비고': 'Mixture-of-Experts; 토큰당 475M 중 약 305M 파라미터 활성화' },
           { '모델': 'jina-embeddings-v3', 'Chunks/초 (CPU)': '220', '5K 페이지 코퍼스 인덱싱 시간': '약 24분', '비고': 'LoRA 어댑터; 비활성화 시 추가 ~15% 속도 향상 가능' },
-          { '모델': 'snowflake-arctic-embed-l-v2.0', 'Chunks/초 (CPU)': '130', '5K 페이지 코퍼스 인덱싱 시간': '약 40분', '비고': '더 큰 기반에서 증류됨; AVX-512에서 flash-attention 도움' },
+          { '모델': 'snowflake-arctic-embed-l-v2.0', 'Chunks/초 (CPU)': '130', '5K 페이지 코퍼스 인덱싱 시간': '약 40분', '비고': 'bge-m3 RetroMAE 기반(Snowflake 모델 카드)' },
           { '모델': 'gte-large', 'Chunks/초 (CPU)': '110', '5K 페이지 코퍼스 인덱싱 시간': '약 48분', '비고': '표준 1,024차원 BERT; CPU 특별 최적화 없음' },
           { '모델': 'mxbai-embed-large-v1', 'Chunks/초 (CPU)': '105', '5K 페이지 코퍼스 인덱싱 시간': '약 50분', '비고': '표준 1,024차원; mxbai-embed-2d 변형은 더 작은 차원 제공' },
           { '모델': 'bge-large-en-v1.5', 'Chunks/초 (CPU)': '95', '5K 페이지 코퍼스 인덱싱 시간': '약 55분', '비고': '영어에서 가장 정확; 24레이어 × 1,024차원으로 CPU 가장 느림' },
@@ -4494,7 +5029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 수치는 임베딩 모델이 GPU를 단독으로 사용한다고 가정합니다. 채팅 모델이 이미 로드되어 있다면(Llama 3.1 8B Q4_K_M은 약 5 GB 점유), 임베더가 VRAM을 두고 경쟁하며 경합으로 인해 성능이 30–50% 하락합니다. 12 GB 카드에서는 인덱싱이나 채팅 중 하나만 전속력으로 할 수 있으며, 동시에 둘 다는 불가능합니다.',
+            text: '이 수치는 임베딩 모델이 GPU를 단독으로 사용한다고 가정합니다. 채팅 모델이 이미 로드되어 있다면(Llama 3.1 8B Q4_K_M은 약 5 GB 점유), 임베더가 VRAM을 두고 경쟁하며 경합으로 인해 성능이 대개 하락합니다(하락 폭은 구성에 따라 다릅니다). 12 GB 카드에서는 인덱싱이나 채팅 중 하나만 전속력으로 할 수 있으며, 동시에 둘 다는 불가능합니다.',
           },
         ],
       },
@@ -4549,19 +5084,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chinese-cjk-rag',
         title: '중국어 및 CJK RAG: 어떤 임베딩 모델이 우승합니까?',
         content:
-          '**중국어 비중이 높은 코퍼스의 경우, 주 벤치마크의 6개 범용 모델은 가장 강력한 선택지가 아닙니다.** 이 테스트에서 nomic-embed-text-v2가 중국어/일본어 콘텐츠에서 범용 모델 그룹을 선도하였지만(영어 쿼리 → 일어/중어 문서 84%, 위의 다국어 품질 참조), 목적에 맞게 설계된 두 가지 대안이 네이티브 중국어 검색에서 6개 모델 모두를 능가합니다.',
-        columns: ['모델', '중국어 retrieval@10', '차원', '라이선스', '최적 용도'],
+          '**중국어 비중이 높은 코퍼스의 경우, 주 벤치마크의 6개 범용 모델은 가장 강력한 선택지가 아닙니다.** 이 테스트에서 nomic-embed-text-v2가 중국어/일본어 콘텐츠에서 범용 모델 그룹을 선도하였지만(영어 쿼리 → 일어/중어 문서 84%, 위의 다국어 품질 참조), 목적에 맞게 설계되었거나 더 큰 대안들은 중국어 벤치마크(C-MTEB) 점수를 공개하고 있어 확인할 만합니다.',
+        columns: [
+          '모델',
+          '중국어 검색 성능',
+          '차원',
+          '라이선스',
+          '최적 용도',
+        ],
         rows: [
-          { '모델': 'BAAI/bge-large-zh-v1.5', '중국어 retrieval@10': '~90% (네이티브 중국어 벤치마크)', '차원': '1,024', '라이선스': 'MIT', '최적 용도': '중국어 전용 코퍼스, 정확도 중시' },
-          { '모델': 'Qwen3-Embedding-4B', '중국어 retrieval@10': '~91% (네이티브 중국어 벤치마크)', '차원': '2,560 (Matryoshka → 32)', '라이선스': 'Apache-2.0', '최적 용도': '중국어/영어 혼합 코퍼스, 유연한 차원' },
-          { '모델': 'BAAI/bge-m3', '중국어 retrieval@10': '~88% (네이티브 중국어 벤치마크)', '차원': '1,024', '라이선스': 'MIT', '최적 용도': '중국어 + 100개 이상 언어를 하나의 인덱스로' },
-          { '모델': 'jina-embeddings-v3 (이 벤치마크)', '중국어 retrieval@10': '89% (다국어 세트, 중국어 전용 아님)', '차원': '1,024 (Matryoshka → 256)', '라이선스': 'CC BY-NC 4.0', '최적 용도': '이미 다른 언어에 jina를 사용 중인 경우' },
-          { '모델': 'nomic-embed-text-v2 (이 벤치마크)', '중국어 retrieval@10': '84% (영어 쿼리 → 일어/중어 문서, 교차 언어)', '차원': '768', '라이선스': 'Apache-2.0', '최적 용도': 'CPU 전용, 중국어가 코퍼스의 소수 비중' },
+          { '모델': 'BAAI/bge-large-zh-v1.5', '중국어 검색 성능': 'C-MTEB 검색 70.46 (BAAI 공개)', '차원': '1,024', '라이선스': 'MIT', '최적 용도': '중국어 전용 코퍼스, 정확도 중시' },
+          { '모델': 'Qwen3-Embedding-4B', '중국어 검색 성능': 'C-MTEB 검색 77.03 (Qwen 공개)', '차원': '2,560 (Matryoshka → 32)', '라이선스': 'Apache-2.0', '최적 용도': '중국어/영어 혼합 코퍼스, 유연한 차원' },
+          { '모델': 'BAAI/bge-m3', '중국어 검색 성능': '모델 카드에 C-MTEB 점수 없음', '차원': '1,024', '라이선스': 'MIT', '최적 용도': '중국어 + 100개 이상 언어를 하나의 인덱스로' },
+          { '모델': 'jina-embeddings-v3 (이 벤치마크)', '중국어 검색 성능': '89% (다국어 세트, 중국어 전용 아님)', '차원': '1,024 (Matryoshka → 256)', '라이선스': 'CC BY-NC 4.0', '최적 용도': '이미 다른 언어에 jina를 사용 중인 경우' },
+          { '모델': 'nomic-embed-text-v2 (이 벤치마크)', '중국어 검색 성능': '84% (영어 쿼리 → 일어/중어 문서, 교차 언어)', '차원': '768', '라이선스': 'Apache-2.0', '최적 용도': 'CPU 전용, 중국어가 코퍼스의 소수 비중' },
         ],
         callouts: [
           {
             type: 'tip',
-            text: '코퍼스에서 중국어가 지배적이거나 다수 언어라면, 주 벤치마크의 6개 모델을 기본값으로 삼지 마십시오 — 어느 것도 중국어를 주요 대상으로 훈련되지 않았습니다. BAAI/bge-large-zh-v1.5(중국어 전용, MIT 라이선스)와 Qwen3-Embedding-4B(중국어/영어 혼합, Apache-2.0, 32차원까지 Matryoshka 절단)는 모두 네이티브 중국어 검색 벤치마크에서 범용 6개 모델을 능가합니다. 일본어 비중이 높은 코퍼스에도 동일한 논리가 적용됩니다 — 일본어가 다수 언어라면 범용 다국어 모델보다 일본어 또는 CJK에 특화된 모델을 선호하십시오.',
+            text: '중국어가 중심인 코퍼스라면 주 벤치마크의 6개 모델을 기본값으로 삼지 마십시오. BAAI/bge-large-zh-v1.5(중국어 전용, MIT)와 Qwen3-Embedding-4B(중국어/영어 혼합, Apache-2.0, 32차원까지 Matryoshka)는 C-MTEB 검색 점수를 공개합니다. PromptQuorum은 두 모델을 테스트하지 않았고, C-MTEB는 이 페이지의 retrieval@10과 다른 지표이므로 자체 문서로 비교하십시오. 일본어 중심 코퍼스도 마찬가지로 일본어/CJK 특화 모델과 범용 다국어 모델을 비교하십시오.',
           },
         ],
       },
@@ -4573,14 +5114,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['모델', '코드 retrieval@10 (이 테스트 / 공개값)', '차원', '라이선스', '최적 용도'],
         rows: [
           { '모델': 'jina-embeddings-v3 (이 벤치마크)', '코드 retrieval@10 (이 테스트 / 공개값)': '87% (범용 모델 중 1위)', '차원': '1,024 (Matryoshka → 256)', '라이선스': 'CC BY-NC 4.0', '최적 용도': '코드 + 산문 혼합 코퍼스, 하나의 임베더로 모두 처리' },
-          { '모델': 'voyage-code-3', '코드 retrieval@10 (이 테스트 / 공개값)': '코드 검색 벤치마크의 공개 1위 (이 로컬 테스트에는 미포함)', '차원': '1,024 (Matryoshka → 256)', '라이선스': '상업용 API 전용 — 셀프 호스팅 불가', '최적 용도': 'API 사용이 허용되는 코드 전용 코퍼스' },
-          { '모델': 'gte-large (이 벤치마크)', '코드 retrieval@10 (이 테스트 / 공개값)': '86%', '차원': '1,024', '라이선스': 'Apache-2.0', '최적 용도': '셀프 호스팅, 허용적 라이선스, 여기서 두 번째로 우수한 코드 점수' },
+          { '모델': 'voyage-code-3', '코드 retrieval@10 (이 테스트 / 공개값)': 'Voyage AI 코드 모델(이 테스트 미포함). 최신 voyage-code-4도 있음', '차원': '1,024 (Matryoshka → 256)', '라이선스': '상업용 API 전용 — 셀프 호스팅 불가', '최적 용도': 'API 사용이 허용되는 코드 전용 코퍼스' },
+          { '모델': 'BAAI/bge-code-v1', '코드 retrieval@10 (이 테스트 / 공개값)': '공개된 오픈 웨이트 코드 전문 모델 (이 로컬 테스트 미포함)', '차원': '1,536', '라이선스': 'Apache-2.0', '최적 용도': '전용 코드 임베더가 필요한 셀프 호스팅 코퍼스' },
+          { '모델': 'gte-large (이 벤치마크)', '코드 retrieval@10 (이 테스트 / 공개값)': '86%', '차원': '1,024', '라이선스': 'MIT', '최적 용도': '셀프 호스팅, 허용적 라이선스, 여기서 두 번째로 우수한 코드 점수' },
           { '모델': 'mxbai-embed-large-v1 (이 벤치마크)', '코드 retrieval@10 (이 테스트 / 공개값)': '84%', '차원': '1,024', '라이선스': 'Apache-2.0', '최적 용도': '코드와 영어 산문의 균형' },
         ],
         callouts: [
           {
             type: 'note',
-            text: '이번 라운드에서는 전용 오픈 웨이트 코드 임베더를 로컬로 벤치마크하지 않았습니다 — voyage-code-3는 API 전용이므로 완전히 로컬로 실행할 수 없습니다. 실제로 테스트한 셀프 호스팅 가능한 모델 중에서는 jina-embeddings-v3가 최고의 코드 검색 선택지이며(87%), gte-large(86%, Apache-2.0)가 최고의 허용적 라이선스 대안입니다. 코드가 많은 코퍼스를 위한 실용적인 접근법: 먼저 jina-embeddings-v3로 모두 임베딩하고, 실제 코드 쿼리로 구성된 보류 세트에서 retrieval@10을 측정한 다음, 격차가 실제로 결과에 해를 끼칠 때만 두 번째 코드 전용 인덱스를 추가하십시오.',
+            text: '이번 라운드에서는 전용 오픈 웨이트 코드 임베더를 로컬로 벤치마크하지 않았습니다 — voyage-code-3는 API 전용이므로 완전히 로컬로 실행할 수 없습니다. 실제로 테스트한 셀프 호스팅 가능한 모델 중에서는 jina-embeddings-v3가 최고의 코드 검색 선택지이며(87%), gte-large(86%, MIT)가 최고의 허용적 라이선스 대안입니다. 코드가 많은 코퍼스를 위한 실용적인 접근법: 먼저 jina-embeddings-v3로 모두 임베딩하고, 실제 코드 쿼리로 구성된 보류 세트에서 retrieval@10을 측정한 다음, 격차가 실제로 결과에 해를 끼칠 때만 두 번째 코드 전용 인덱스를 추가하십시오.',
+          },
+        ],
+      },
+      queryPrefixes: { 'id': 'query-prefixes', 'title': '쿼리·문서 접두어: 모델 카드를 확인하십시오', 'content': '**일부 임베딩 모델은 각 텍스트 앞에 짧은 지시문을 요구하며, 빠뜨리면 검색 성능이 떨어질 수 있습니다.** nomic-embed-text-v2는 쿼리 앞에 `search_query: `, 문서 앞에 `search_document: `가 필요합니다. Qwen3-Embedding은 쿼리에 작업 지시문을 권장합니다(모델 카드 기준 대부분의 작업에서 1~5% 향상). bge-large-en-v1.5는 선택적 쿼리 지시문을 안내합니다. 아래 Ollama 호출은 문서 청크 하나를 로컬에서 임베딩합니다.', 'codeLanguage': 'bash', 'codeBlock': 'ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'' },
+      lightweightModels: {
+        id: 'lightweight-models',
+        title: '가벼운 로컬 텍스트 임베딩 모델 (이 페이지에서 벤치마크하지 않음)',
+        content: '**노트북이나 소형 서버에서는 작은 로컬 텍스트 임베딩 모델로 시작하고, 검색 성능이 부족할 때만 더 큰 모델로 바꾸십시오.** 아래 네 모델은 PromptQuorum이 테스트하지 않았습니다. 사양은 각 모델 카드, 다운로드 크기는 Ollama 라이브러리 기준입니다.',
+        columns: [
+          '모델',
+          '차원',
+          '최대 입력',
+          '라이선스',
+          'Ollama 크기',
+        ],
+        rows: [
+          { '모델': 'all-MiniLM-L6-v2', '차원': '384', '최대 입력': '256 워드피스', '라이선스': 'Apache-2.0', 'Ollama 크기': '46 MB' },
+          { '모델': 'EmbeddingGemma-300m', '차원': '768', '최대 입력': '2K 토큰', '라이선스': 'Gemma 약관', 'Ollama 크기': '622 MB' },
+          { '모델': 'Qwen3-Embedding-0.6B', '차원': '1,024', '최대 입력': '32K 토큰', '라이선스': 'Apache-2.0', 'Ollama 크기': '639 MB' },
+          { '모델': 'jina-embeddings-v5-text-small', '차원': '1,024', '최대 입력': '32K 토큰', '라이선스': 'CC BY-NC 4.0', 'Ollama 크기': '여기에 미기재' },
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'all-MiniLM-L6-v2는 가장 작지만 긴 청크는 잘립니다. EmbeddingGemma(약 3억 파라미터, 100개 이상 언어)와 Qwen3-Embedding-0.6B(100개 이상 언어)는 하드웨어가 제한적일 때 먼저 시험할 만한 다국어 후보입니다. jina-embeddings-v5-text-small은 Jina의 최신 세대이며 라이선스가 상업적 사용을 제한합니다.',
           },
         ],
       },
@@ -4591,17 +5158,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**각 모델은 서로 다른 설계 의도를 가지고 있습니다.** 위의 벤치마크 수치는 이러한 설계 결정에서 비롯됩니다.',
         items: [
           '**nomic-embed-text-v2** — 오픈 웨이트 Mixture-of-Experts(전체 475M 파라미터, 토큰당 약 305M 활성화). 100개 이상의 언어에서 16억 개의 쌍으로 훈련. 라이선스: Apache-2.0. 장점: CPU 성능(1,024차원 동급 대비 5배 빠름), 언어 간 강력한 recall, 낮은 메모리 사용량. 단점: 768차원 상한으로 1,024차원 모델 대비 영어 recall이 약간 낮음. 최적 용도: CPU 전용 노트북, 다국어 코퍼스, 자주 실행해야 하는 인덱싱 파이프라인.',
-          '**bge-large-en-v1.5 (BAAI)** — 335M 파라미터, 1,024차원, 24레이어. 검색 중심 대조 쌍으로 주로 영어로 훈련. 라이선스: MIT. 장점: 영어 법률 및 연구 텍스트에서 최고 수준 성능, 성숙한 에코시스템(모든 로컬 RAG 플랫폼에서 지원), 파인튜닝 하에서 잘 문서화된 동작. 단점: 영어 전용 — 다국어 쿼리에서 12–15점 하락. 테스트에서 CPU 성능 가장 느림. 최적 용도: 인덱싱 속도보다 정확도가 더 중요한 영어 전용 RAG.',
-          '**gte-large (Alibaba)** — 335M 파라미터, 1,024차원. 범용 의미 검색에 초점을 맞춘 웹 쌍으로 훈련. 라이선스: Apache-2.0. 장점: 허용적 라이선스, 강력한 영어 성능, 광범위한 프레임워크 지원(Sentence Transformers, LangChain, LlamaIndex). 단점: 영어 중심(gte-multilingual-large는 별도로 존재하며 약 1 GB 메모리 추가). 최적 용도: Apache-2.0이 라이선스 검토를 단순화하는 상업 배포.',
+          '**bge-large-en-v1.5 (BAAI)** — 335M 파라미터, 1,024차원, 24레이어. 검색 중심 대조 쌍으로 주로 영어로 훈련. 라이선스: MIT. 장점: 영어 법률 및 연구 텍스트에서 최고 수준 성능, 성숙한 에코시스템(폭넓게 지원), 파인튜닝 하에서 잘 문서화된 동작. 단점: 영어 전용 — 다국어 쿼리에서 12–15점 하락. 테스트에서 CPU 성능 가장 느림. 최적 용도: 인덱싱 속도보다 정확도가 더 중요한 영어 전용 RAG.',
+          '**gte-large (Alibaba)** — 335M 파라미터, 1,024차원. 범용 의미 검색에 초점을 맞춘 웹 쌍으로 훈련. 라이선스: MIT. 장점: 허용적 라이선스, 강력한 영어 성능, 광범위한 프레임워크 지원(Sentence Transformers, LangChain, LlamaIndex). 단점: 영어 중심(다국어 GTE 모델은 별도로 존재). 최적 용도: MIT 라이선스가 라이선스 검토를 단순화하는 상업 배포.',
           '**mxbai-embed-large-v1 (Mixedbread)** — 335M 파라미터, 1,024차원. 검색 중심 대조 훈련으로 견고한 기반에서 증류 및 파인튜닝됨. 라이선스: Apache-2.0. 장점: 균형 잡힌 영어 성능, bge-large보다 약간 나은 언어 간 recall, mxbai-embed-2d 변형이 Matryoshka 절단 지원(별도 모델). 단점: bge나 gte보다 작은 커뮤니티. 최적 용도: 허용적 라이선스가 있는 영어 RAG와 차원 유연성을 위한 mxbai-embed-2d 업그레이드 옵션.',
-          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M 파라미터, 1,024차원, 최대 8,192 토큰 청크를 네이티브로 지원. 라이선스: Apache-2.0. 장점: 긴 컨텍스트 용량(대부분의 임베더는 512 토큰 제한), 약 30개 언어, 기업 문서에서 탄탄함. 단점: 짧은 청크에서 중간 정확도. 최적 용도: 8k 토큰 청크가 유용한 매우 긴 구조화 문서(법률 계약서, 기술 매뉴얼, 규제 서류)를 가진 코퍼스.',
+          '**snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M 파라미터, 1,024차원, 최대 8,192 토큰 청크를 네이티브로 지원. 라이선스: Apache-2.0. 장점: 긴 컨텍스트 용량(여기의 여러 모델은 512 토큰이 상한), 모델 카드의 언어 태그 70개 이상, 기업 문서에서 탄탄함. 단점: 짧은 청크에서 중간 정확도. 최적 용도: 8k 토큰 청크가 유용한 매우 긴 구조화 문서(법률 계약서, 기술 매뉴얼, 규제 서류)를 가진 코퍼스.',
           '**jina-embeddings-v3 (Jina AI)** — 570M 파라미터, 1,024차원에 768/512/256으로 Matryoshka 절단. 태스크별 LoRA 어댑터(검색, 분류, 유사도)로 훈련. 89개 언어 지원. 라이선스: 오픈 웨이트에 대해 CC BY-NC 4.0(상업적 사용은 유료 라이선스 필요) — 유료 제품에 배포하기 전에 확인하십시오. 장점: 이 벤치마크에서 최고 전체 검색 정확도, 강력한 다국어 성능, Matryoshka 절단, 태스크 인식 어댑터. 단점: 상업 배포 시 라이선스 주의 필요. 최적 용도: 개인 RAG, 연구, 라이선스가 허용되는 모든 배포.',
-          '**Qwen3-Embedding-4B / -8B (Alibaba)** — 위의 주 6개 모델 벤치마크에는 포함되지 않았지만, 중국어/CJK 및 혼합 언어 코퍼스를 위해 여기에 포함하였습니다(중국어 및 CJK RAG 섹션 참조). 2,560차원에 32차원까지 Matryoshka 절단 지원. 라이선스: Apache-2.0. 장점: 이 페이지에서 다룬 모델 중 가장 강력한 중국어 검색, 경쟁력 있는 영어 성능, 완전한 셀프 호스팅 가능. 단점: 주 벤치마크의 335–570M 모델보다 큰 메모리 사용량 — 8B 변형은 실용적인 처리량을 위해 GPU가 필요합니다. 중국어가 다수이거나 중국어/영어가 혼합된 코퍼스에 최적.',
+          '**Qwen3-Embedding-4B / -8B (Alibaba)** — 위의 주 6개 모델 벤치마크에는 포함되지 않았지만, 중국어/CJK 및 혼합 언어 코퍼스를 위해 여기에 포함하였습니다(중국어 및 CJK RAG 섹션 참조). 2,560차원에 32차원까지 Matryoshka 절단 지원. 라이선스: Apache-2.0. 장점: 여기 인용한 모델 중 공개 C-MTEB 검색 점수가 가장 높음(77.03, PromptQuorum 미테스트), 경쟁력 있는 영어 성능, 완전한 셀프 호스팅 가능. 단점: 주 벤치마크의 335–570M 모델보다 큰 메모리 사용량 — 8B 변형은 실용적인 처리량을 위해 GPU가 필요합니다. 중국어가 다수이거나 중국어/영어가 혼합된 코퍼스에 최적.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '통합 시점에 항상 라이선스를 다시 확인하십시오. 임베딩 모델 라이선스는 여러 번 변경되었습니다 — bge는 MIT에서 더 제한적인 상업 조건으로 갔다가 돌아왔고, jina-embeddings-v3는 오픈 웨이트에 대해 CC BY-NC로 배포되며, Snowflake는 Apache-2.0에 허용 사용 정책을 추가하였습니다. README를 역사적 문서가 아닌 현재 성명서로 취급하십시오.',
+            text: '통합 시점에 라이선스를 반드시 다시 확인하십시오. Hugging Face 표기 기준 gte-large, bge-large-en-v1.5, bge-m3는 MIT, nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding은 Apache-2.0, jina-embeddings-v3 오픈 웨이트는 CC BY-NC 4.0입니다.',
           },
         ],
       },
@@ -4612,7 +5179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**셀프 호스팅 임베딩은 규모에서 사실상 무료입니다.** 유일하게 관련된 비용은 전기 및 하드웨어 감가상각입니다 — 수천 페이지 이상의 코퍼스에서는 API 가격과 비교하면 미미한 수준입니다.',
         columns: ['방식', '1M 토큰당 비용', '1M 토큰 처리 시간', '비고'],
         rows: [
-          { '방식': 'OpenAI text-embedding-3-large (API)', '1M 토큰당 비용': '$0.13', '1M 토큰 처리 시간': '약 3분 (네트워크 제한)', '비고': '영어에서 최고 절대 정확도; 데이터가 기기 밖으로 나감' },
+          { '방식': 'OpenAI text-embedding-3-large (API)', '1M 토큰당 비용': '$0.13', '1M 토큰 처리 시간': '약 3분 (네트워크 제한)', '비고': '클라우드 API이며 데이터가 기기 밖으로 나감' },
           { '방식': 'jina-embeddings-v3 on RTX 4070', '1M 토큰당 비용': '~$0.001 (전기)', '1M 토큰 처리 시간': '약 5분', '비고': '최고 로컬 정확도; 라이선스 CC BY-NC — 상업용 사용 확인 필요' },
           { '방식': 'bge-large-en-v1.5 on RTX 4070', '1M 토큰당 비용': '~$0.001', '1M 토큰 처리 시간': '약 12분', '비고': '최고 영어 정확도; 라이선스 MIT' },
           { '방식': 'nomic-embed-text-v2 on RTX 4070', '1M 토큰당 비용': '~$0.0005', '1M 토큰 처리 시간': '약 3분 30초', '비고': '최고 GPU 처리량; 다국어; Apache-2.0' },
@@ -4621,7 +5188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '5,000페이지 코퍼스(페이지당 1,000 토큰으로 약 5M 토큰)의 경우 OpenAI는 전체 재인덱싱당 약 $0.65를 청구합니다 — 미미한 수준입니다. 실제 비용은 데이터 유출입니다. 모든 청크가 기기 밖으로 나가며, 많은 컴플라이언스 체제에서는 단순히 허용하지 않습니다. 셀프 호스팅 임베딩은 첫째로 프라이버시와 제어에 관한 결정이며, 둘째로 비용에 관한 결정입니다.',
+            text: '5,000페이지 코퍼스(페이지당 1,000 토큰으로 약 5M 토큰)의 경우 OpenAI는 전체 재인덱싱당 약 $0.65를 청구합니다 — 미미한 수준입니다. 실제 비용은 데이터 유출입니다. 모든 청크가 기기 밖으로 나가며, 일부 계약이나 내부 정책은 이를 허용하지 않으므로 확인하십시오. 셀프 호스팅 임베딩은 첫째로 프라이버시와 제어에 관한 결정이며, 둘째로 비용에 관한 결정입니다.',
           },
         ],
       },
@@ -4634,7 +5201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: '5단계 플로우차트: GPU 사용 가능성 → 코퍼스 언어 → 문서 길이 → 차원 절단 필요성 → 상업 라이선스. 불확실할 때의 기본 선택: jina-embeddings-v3 (92% retrieval@10, 89개 언어 다국어, Matryoshka 차원 유연성). 상업 배포 시 CC BY-NC 라이선스 확인하십시오.',
         items: [
           '**1. 인덱싱에 GPU가 있습니까?** → 아니오: nomic-embed-text-v2 (CPU 속도 5배). 예: 계속.',
-          '**2. 코퍼스가 영어 전용입니까?** → 아니오: 계속. 예: 정확도가 최우선이면 bge-large-en-v1.5, Apache-2.0 라이선스가 중요하면 gte-large 또는 mxbai-embed-large-v1.',
+          '**2. 코퍼스가 영어 전용입니까?** → 아니오: 계속. 예: 정확도가 최우선이면 bge-large-en-v1.5, 허용적 라이선스가 필요하면(gte-large는 MIT, mxbai는 Apache-2.0) gte-large 또는 mxbai-embed-large-v1.',
           '**3. 문서가 매우 깁니까(8k+ 토큰 청크)?** → 예: snowflake-arctic-embed-l-v2.0. 아니오: 계속.',
           '**4. 저장 비용 관리를 위해 나중에 차원을 절단해야 합니까?** → 예: jina-embeddings-v3 (Matryoshka). 아니오: 계속.',
           '**5. 상업 제품에 배포합니까?** → 예: 상업 라이선스 없이 jina-embeddings-v3 (CC BY-NC) 피하기 — 대신 nomic-embed-text-v2 (Apache-2.0) 또는 BAAI/bge-m3 (MIT) 사용.',
@@ -4645,12 +5212,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: '임베딩 모델 선택 시 흔한 실수',
         items: [
-          '**실수 1: 플랫폼 기본 임베더 그대로 유지.** AnythingLLM에는 소형 내장 임베더가 있고, PrivateGPT는 기본적으로 all-MiniLM-L6-v2를 사용하며, Open WebUI는 기본적으로 nomic-embed-text-v1.5를 사용합니다. 세 가지 기본값 모두 retrieval@10에서 jina-embeddings-v3보다 5–10%포인트 성능이 낮습니다. 변경하십시오.',
+          '**실수 1: 플랫폼 기본 임베더를 확인 없이 그대로 사용.** AnythingLLM 내장 임베더와 Open WebUI 기본값은 all-MiniLM-L6-v2이며, 기본 설정에서 256 워드피스를 넘는 입력은 잘립니다. PrivateGPT의 현재 설정 파일은 임베딩 모델을 사용자가 지정하도록 되어 있습니다. PromptQuorum은 이 기본값들을 벤치마크하지 않았으므로, 교체 전후에 자체 문서로 검색 성능을 측정하십시오.',
           '**실수 2: 768차원 모델로 이미 90% retrieval@10 달성 시 1,024차원 모델 선택.** 한계 이익이 두 배의 저장과 5배 느린 CPU 성능을 정당화하는 경우는 드뭅니다. nomic-embed-text-v2는 88%를 달성합니다 — 대부분의 사용 사례에 충분합니다.',
           '**실수 3: 다국어 코퍼스에 영어 전용 임베더 선택.** bge-large-en-v1.5는 테스트에서 최고의 영어 임베더이면서 일본어나 중국어 콘텐츠에서 가장 성능이 낮은 모델 중 하나입니다. "최고의 임베더"에 대한 답은 코퍼스에 따라 다릅니다 — 자신의 데이터로 측정하십시오.',
           '**실수 4: 라이선스 무시.** jina-embeddings-v3는 오픈 웨이트에 대해 CC BY-NC로 배포됩니다. 상업 라이선스 없이 유료 제품에 포함하면 법적 문제가 됩니다. 통합 시점에 항상 라이선스를 다시 확인하십시오.',
           '**실수 5: 너무 작은 코퍼스에서 벤치마크 수행.** 6개 모델 모두 100개 문서에서 좋아 보입니다. 차이는 약 5,000 청크 이상에서 결정적이 됩니다. 이 지점에서 약한 임베더의 recall 한계가 나타납니다. 실제 콘텐츠의 최소 5,000 청크로 테스트하십시오.',
-          '**실수 6: 임베더 변경 시 전체 재인덱싱이 필요하다는 사실 망각.** 어떤 로컬 RAG 플랫폼도 증분 마이그레이션을 지원하지 않습니다. 임베더 변경 시마다 소비자 하드웨어에서 5,000페이지당 30–90분이 소요됩니다. 한 번 선택하고, 신중하게 변경하십시오.',
+          '**실수 6: 임베더 변경 시 전체 재인덱싱이 필요하다는 사실 망각.** 서로 다른 모델의 벡터는 비교할 수 없으므로 전체 재인덱싱을 계획하십시오. 임베더 변경 시마다 소비자 하드웨어에서 5,000페이지당 30–90분이 소요됩니다. 한 번 선택하고, 신중하게 변경하십시오.',
         ],
       },
       faq: {
@@ -4663,7 +5230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '더 많은 임베딩 차원이 실제로 검색을 개선합니까?',
-            a: '~1,024차원까지는 그렇습니다. 그 이상에서는 아닙니다. 벤치마크에서 768차원 nomic-embed-text-v2(88% retrieval@10)는 전체적으로 1,024차원 jina-embeddings-v3(92%)보다 4점 낮았습니다. 1,536 또는 3,072차원으로 확장하면(일부 상업 API) 공개 비교에서 1%포인트 미만을 얻습니다. 차원은 저장 비용을 선형으로 증가시킵니다: 5만 페이지 코퍼스는 768차원에서 0.9 GB, 1,024차원에서 1.2 GB, 3,072차원에서 3.6 GB가 필요합니다. Matryoshka 기법 — 임베딩 후 절단 — 은 비용 없이 유연성을 제공합니다.',
+            a: '~1,024차원까지는 그렇습니다. 그 이상에서는 아닙니다. 벤치마크에서 768차원 nomic-embed-text-v2(88% retrieval@10)는 전체적으로 1,024차원 jina-embeddings-v3(92%)보다 4점 낮았습니다. 1,536 또는 3,072차원으로 확장하면(일부 상업 API) 일반적인 로컬 RAG에서는 대개 이득이 작습니다. 차원은 저장 비용을 선형으로 증가시킵니다: 5만 페이지 코퍼스는 768차원에서 0.9 GB, 1,024차원에서 1.2 GB, 3,072차원에서 3.6 GB가 필요합니다. Matryoshka 기법 — 임베딩 후 절단 — 은 비용 없이 유연성을 제공합니다.',
           },
           {
             q: '성능 손실 없이 다국어 임베딩을 사용할 수 있습니까?',
@@ -4675,7 +5242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '중국어 RAG에 가장 좋은 임베딩 모델은 무엇입니까?',
-            a: '주 벤치마크의 6개 모델 중 어느 것도 중국어를 주요 대상으로 훈련되지 않았습니다 — 가장 가까운 nomic-embed-text-v2도 영어 쿼리에서 중국어 문서로의 검색에서 84%에 그칩니다. 중국어가 다수이거나 중국어 전용인 코퍼스의 경우, 대신 BAAI/bge-large-zh-v1.5(중국어 전용, MIT 라이선스, 네이티브 중국어 벤치마크에서 ~90%) 또는 Qwen3-Embedding-4B(중국어/영어 혼합, Apache-2.0, Matryoshka 절단)를 사용하십시오. 전체 비교는 위의 [중국어 및 CJK RAG](#chinese-cjk-rag) 섹션을 참조하십시오.',
+            a: '주 벤치마크의 6개 모델 중 어느 것도 중국어를 주요 대상으로 훈련되지 않았습니다 — 가장 가까운 nomic-embed-text-v2도 영어 쿼리에서 중국어 문서로의 검색에서 84%에 그칩니다. 중국어가 다수이거나 중국어 전용인 코퍼스의 경우, 대신 BAAI/bge-large-zh-v1.5(중국어 전용, MIT 라이선스, BAAI가 공개한 C-MTEB 검색 점수 70.46) 또는 Qwen3-Embedding-4B(중국어/영어 혼합, Apache-2.0, Matryoshka 절단)를 사용하십시오. 전체 비교는 위의 [중국어 및 CJK RAG](#chinese-cjk-rag) 섹션을 참조하십시오.',
           },
           {
             q: '임베딩 모델은 얼마나 자주 업데이트해야 합니까?',
@@ -4687,7 +5254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '오픈소스 임베딩이 OpenAI만큼 좋습니까?',
-            a: '대부분의 로컬 RAG 사용 사례에서 그렇습니다. OpenAI text-embedding-3-large는 여전히 게시된 영어 벤치마크에서 retrieval@10에서 2–4%포인트 앞서지만, 격차가 실질적으로 좁혀졌습니다. jina-embeddings-v3는 테스트 코퍼스에서 2점 차이에 불과했으며, OpenAI 경로는 데이터가 기기 밖으로 나가야 합니다 — 프라이버시나 컴플라이언스 제약이 있는 배포에서는 즉각 기각 사유입니다. 프라이버시 요건 없이 순수 영어 품질과 적당한 예산을 원한다면 OpenAI가 여전히 절대 최고 수치를 기록합니다. 그 외의 경우에는 오픈소스가 따라잡았습니다.',
+            a: '대부분의 로컬 RAG 사용 사례에서는 그렇습니다. OpenAI는 2024년 1월 출시 당시 text-embedding-3-large의 MTEB 평균을 64.6으로 발표했습니다. 더 최신 공개 모델이 올라온 현재 MTEB 리더보드와 비교해 보십시오. jina-embeddings-v3는 테스트 코퍼스에서 2점 차이까지 근접했습니다. OpenAI를 사용하면 문서가 제3자에게 전송되므로 개인정보나 컴플라이언스 요건이 있으면 사용할 수 없을 수 있습니다. 실질적인 판단 기준은 자체 쿼리로 측정한 retrieval@10입니다.',
           },
           {
             q: '양자화가 임베딩 품질에 영향을 미칩니까?',
@@ -4703,8 +5270,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '이 임베딩 모델들을 Ollama로 실행할 수 있습니까?',
-            a: '네, 대부분 가능합니다. `ollama pull`은 nomic-embed-text-v2(`nomic-embed-text-v2-moe`), mxbai-embed-large-v1(`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0(`snowflake-arctic-embed2`), BAAI/bge-m3(`bge-m3`), Qwen3-Embedding-4B/-8B(`qwen3-embedding:4b` / `:8b`)를 Ollama 공식 라이브러리에서 직접 지원합니다. bge-large-en-v1.5, gte-large, jina-embeddings-v3는 그곳에 게시되어 있지 않습니다 — 대신 Sentence Transformers, Hugging Face `transformers`, 또는 Text Embeddings Inference 서버로 실행한 다음, RAG 플랫폼을 Ollama가 아닌 해당 엔드포인트로 연결하십시오.',
+            a: '네, 대부분 가능합니다. `ollama pull`은 nomic-embed-text-v2(`nomic-embed-text-v2-moe`), mxbai-embed-large-v1(`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0(태그 `snowflake-arctic-embed2`), BAAI/bge-m3(`bge-m3`), Qwen3-Embedding-4B/-8B(`qwen3-embedding:4b` / `:8b`)를 Ollama 공식 라이브러리에서 직접 지원합니다. bge-large-en-v1.5도 있습니다(`ollama pull bge-large`). gte-large와 jina-embeddings-v3는 게시되어 있지 않습니다 — 이 두 모델은 대신 Sentence Transformers, Hugging Face `transformers`, 또는 Text Embeddings Inference 서버로 실행한 다음, RAG 플랫폼을 Ollama가 아닌 해당 엔드포인트로 연결하십시오.',
           },
+          {
+            q: 'GPU 없는 노트북에서 쓸 가벼운 임베딩 모델은 무엇입니까?',
+            a: 'PromptQuorum 벤치마크에서는 nomic-embed-text-v2가 CPU에서 가장 빨랐습니다(580 chunks/초). 메모리가 빠듯하면 all-MiniLM-L6-v2(Ollama 46 MB), Qwen3-Embedding-0.6B(639 MB), EmbeddingGemma(622 MB)가 더 작은 후보이며 PromptQuorum은 이들을 테스트하지 않았습니다. [가벼운 모델 표](#lightweight-models)를 참고하십시오.',
+          },
+          {
+            q: '로컬 임베딩 모델에 쿼리 접두어가 필요합니까?',
+            a: '일부는 필요합니다. nomic-embed-text-v2는 `search_query: `와 `search_document: `를 요구합니다. Qwen3-Embedding은 쿼리에 작업 지시문을 권장하고 bge-large-en-v1.5는 선택적 지시문을 안내합니다. 모델 카드에 따라 색인과 검색에 같은 규칙을 사용하십시오.',
+          },
+          {
+            q: '일본어 문서에는 어떤 로컬 임베딩 모델을 써야 합니까?',
+            a: '이 벤치마크의 일본어·중국어 결합 교차언어 세트에서는 nomic-embed-text-v2가 가장 높았고(90%) 그다음이 jina-embeddings-v3(84%)였습니다. 일본어 단독 수치는 없습니다. BAAI/bge-m3, Qwen3-Embedding, EmbeddingGemma는 100개 이상 언어를 지원한다고 안내하지만 PromptQuorum은 일본어로 테스트하지 않았습니다. 자체 일본어 문서로 측정하십시오.',
+          },
+          {
+            q: '이 임베딩 모델들은 상업적 사용도 무료입니까?',
+            a: 'MIT(gte-large, bge-large-en-v1.5, bge-m3) 또는 Apache-2.0(nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) 모델은 해당 조건에 따라 상업적으로 사용할 수 있습니다. jina-embeddings-v3 오픈 웨이트는 CC BY-NC 4.0이라 별도 라이선스 없이는 상업적 사용이 불가합니다. EmbeddingGemma는 별도의 Gemma 약관이 있습니다. 배포 전에 최신 라이선스를 읽으십시오.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '모델 카드: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)',
+          '모델 카드: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)',
+          '모델 카드: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)',
+          '모델 카드: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small)',
+          'Ollama 라이브러리 (다운로드 크기): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)',
+          '기본 임베딩 설정: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.yaml)',
+          '[OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (100만 토큰당 가격), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)',
         ],
       },
       relatedReading: {
@@ -4731,7 +5327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-embedding-models-local-rag-2026',
       inLanguage: 'ko',
       datePublished: '2026-05-07',
-      dateModified: '2026-09-01',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',

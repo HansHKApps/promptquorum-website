@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '14 min read',
     primaryTerm: 'AI agent orchestration framework',
     targetKeywords: [
@@ -403,21 +403,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'This section is general information, not legal advice. Check your lawful basis, processor agreements and transfer rules with your data protection officer or a qualified lawyer.' }],
         title: 'Agent frameworks in the EU, Japan and China',
-        content: 'An agent framework decides where your prompts, tool outputs and intermediate reasoning go. That makes the hosted-versus-self-hosted question a compliance question in three major markets, not just an operations preference.',
-        subsections: [
-          {
-            title: 'European Union',
-            content: 'Agent workflows tend to touch more personal data than a single prompt does, because tool calls pull in CRM records, tickets and documents as the run proceeds. Under the GDPR that whole trace is processing, and a hosted tracing service that stores it constitutes a transfer if the service runs outside the EU. You need an Article 28 processor agreement with whichever managed layer you adopt — LangSmith or n8n Cloud in practice. The EU AI Act adds a second consideration for agents that act rather than advise: the Digital Omnibus deferred the Annex III high-risk obligations to 2 December 2027, but transparency duties arrive earlier, and an agent taking consequential actions is exactly the kind of system those rules target. Self-hosting all four is possible and keeps the trace inside your perimeter.',
-          },
-          {
-            title: 'Japan',
-            content: 'METI\'s AI governance work pushes Japanese firms towards auditable data paths, and agent systems are where auditability is hardest, since the interesting behaviour is emergent across many steps. This is a concrete argument for LangGraph\'s explicit state graph over a conversational pattern: a graph you can serialise and replay is an audit artefact, whereas a free-form agent conversation is a transcript you have to interpret. If you are also running the models domestically, checkpointing gives you a record of exactly which state produced which action.',
-          },
-          {
-            title: 'China',
-            content: 'Under the Data Security Law (数据安全法) and the CAC\'s cross-border rules, the exposure in an agent system is broader than in a single inference call, because tool outputs and intermediate state also leave the country if the orchestration is hosted abroad. Deployments serving mainland teams generally need both the models and the orchestration running on domestic infrastructure. All four frameworks can be self-hosted, which makes the framework choice less of a constraint here than the model choice — see [running local LLMs in China](/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'An agent framework decides where your prompts, tool outputs and intermediate reasoning go. That makes the hosted-versus-self-hosted question a compliance question in three major markets, not just an operations preference.',
+          '### European Union',
+          'Agent workflows tend to touch more personal data than a single prompt does, because tool calls pull in CRM records, tickets and documents as the run proceeds. Under the GDPR that whole trace is processing, and a hosted tracing service that stores it constitutes a transfer if the service runs outside the EU. You need an Article 28 processor agreement with whichever managed layer you adopt — LangSmith or n8n Cloud in practice. The EU AI Act adds a second consideration for agents that act rather than advise: the Digital Omnibus deferred the Annex III high-risk obligations to 2 December 2027, but transparency duties arrive earlier, and an agent taking consequential actions is exactly the kind of system those rules target. Self-hosting all four is possible and keeps the trace inside your perimeter, provided the models and tracing you connect also run there.',
+          '### Japan',
+          'METI\'s AI governance work pushes Japanese firms towards auditable data paths, and agent systems are where auditability is hardest, since the interesting behaviour is emergent across many steps. This is a concrete argument for LangGraph\'s explicit state graph over a conversational pattern: a graph you can serialise and replay is an audit artefact, whereas a free-form agent conversation is a transcript you have to interpret. If you are also running the models domestically, checkpointing gives you a record of exactly which state produced which action.',
+          '### China',
+          'Under the Data Security Law (数据安全法) and the CAC\'s cross-border rules, the exposure in an agent system is broader than in a single inference call, because tool outputs and intermediate state also leave the country if the orchestration is hosted abroad. Deployments serving mainland teams generally need both the models and the orchestration running on domestic infrastructure. All four frameworks can be self-hosted, which makes the framework choice less of a constraint here than the model choice — see [running local LLMs in China](/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Self-host the orchestration in any market where the full execution trace, not just the prompt, has to stay inside your jurisdiction. All four support it.',
       },
@@ -487,17 +482,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'LangGraph repository', description: 'Star count and MIT licence, read from the GitHub API on 28 August 2026.' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'CrewAI repository', description: 'Star count and MIT licence.' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Microsoft AutoGen repository', description: 'The maintenance-mode banner, the pointer to Microsoft Agent Framework, and the dual LICENSE and LICENSE-CODE files.' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Microsoft Agent Framework repository', description: 'Star count, MIT licence, .NET, Python and Go support, and the Python 1.16.0 release of 28 August 2026.' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'AG2 repository', description: 'The community fork of AutoGen: 4.9k stars and Apache-2.0 licence, contradicting the widely quoted 60k figure.' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'n8n repository', description: 'Star count and the non-standard licence flag corresponding to the Sustainable Use License.' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'LangGraph Platform pricing', description: 'Developer, Plus and Enterprise tiers with trace allowances and per-seat pricing.' },
-          { url: 'https://www.crewai.com/pricing', title: 'CrewAI pricing', description: 'Free Basic plan with 50 executions a month and custom Enterprise pricing.' },
-          { url: 'https://n8n.io/pricing/', title: 'n8n pricing', description: 'Starter, Pro, Business and Enterprise plans with execution allowances.' },
-          { url: 'https://n8n.io/affiliates/', title: 'n8n affiliate programme', description: 'The 30% for 12 months terms, 100 euro payout threshold, and prohibition on paid advertising.' },
+        items: [
+          '[LangGraph repository](https://github.com/langchain-ai/langgraph) — Star count and MIT licence, read from the GitHub API on 28 August 2026.',
+          '[CrewAI repository](https://github.com/crewAIInc/crewAI) — Star count and MIT licence.',
+          '[Microsoft AutoGen repository](https://github.com/microsoft/autogen) — The maintenance-mode banner, the pointer to Microsoft Agent Framework, and the dual LICENSE and LICENSE-CODE files.',
+          '[Microsoft Agent Framework repository](https://github.com/microsoft/agent-framework) — Star count, MIT licence, .NET, Python and Go support, and the Python 1.16.0 release of 28 August 2026.',
+          '[AG2 repository](https://github.com/ag2ai/ag2) — The community fork of AutoGen: 4.9k stars and Apache-2.0 licence, contradicting the widely quoted 60k figure.',
+          '[n8n repository](https://github.com/n8n-io/n8n) — Star count and the non-standard licence flag corresponding to the Sustainable Use License.',
+          '[LangGraph Platform pricing](https://www.langchain.com/pricing-langgraph-platform) — Developer, Plus and Enterprise tiers with trace allowances and per-seat pricing.',
+          '[CrewAI pricing](https://www.crewai.com/pricing) — Free Basic plan with 50 executions a month and custom Enterprise pricing.',
+          '[n8n pricing](https://n8n.io/pricing/) — Starter, Pro, Business and Enterprise plans with execution allowances.',
+          '[n8n affiliate programme](https://n8n.io/affiliates/) — The 30% for 12 months terms, 100 euro payout threshold, and prohibition on paid advertising.',
         ],
       },
       relatedReading: {
@@ -633,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Entwickler, die mehrstufige KI-Agenten-Workflows bauen',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '14 Min. Lesezeit',
     primaryTerm: 'KI-Agenten-Framework',
     targetKeywords: [
@@ -1021,21 +1016,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Dieser Abschnitt ist allgemeine Information und keine Rechtsberatung. Klären Sie Rechtsgrundlage, Auftragsverarbeitung und Übermittlungen mit Ihrem Datenschutzbeauftragten oder Ihrer Rechtsberatung.' }],
         title: 'Agenten-Frameworks in der EU, in Japan und in China',
-        content: 'Ein Agenten-Framework entscheidet, wohin Ihre Prompts, Werkzeugausgaben und Zwischenschritte gehen. Damit wird die Frage nach gehostet oder selbst betrieben in drei wichtigen Märkten zur Compliance-Frage und nicht nur zur Betriebspräferenz.',
-        subsections: [
-          {
-            title: 'Europäische Union',
-            content: 'Agenten-Workflows berühren tendenziell mehr personenbezogene Daten als ein einzelner Prompt, weil Werkzeugaufrufe im Verlauf CRM-Datensätze, Tickets und Dokumente hereinziehen. Nach der DSGVO ist dieser gesamte Ablauf eine Verarbeitung, und ein gehosteter Tracing-Dienst, der ihn speichert, stellt eine Übermittlung dar, wenn er außerhalb der EU läuft. Sie brauchen einen Auftragsverarbeitungsvertrag nach Artikel 28 mit der verwalteten Ebene, für die Sie sich entscheiden — in der Praxis LangSmith oder n8n Cloud. Der EU AI Act bringt eine zweite Überlegung für Agenten, die handeln statt beraten: Der Digital Omnibus hat die Hochrisiko-Pflichten aus Anhang III auf den 2. Dezember 2027 verschoben, doch Transparenzpflichten greifen früher, und ein Agent, der folgenreiche Handlungen ausführt, ist genau die Art System, auf die diese Regeln zielen. Alle vier lassen sich selbst hosten, wodurch der Ablauf in Ihrem Perimeter bleibt.',
-          },
-          {
-            title: 'Japan',
-            content: 'Die AI-Governance-Arbeit des METI drängt japanische Unternehmen zu auditierbaren Datenwegen, und bei Agentensystemen ist Auditierbarkeit am schwersten, da das interessante Verhalten über viele Schritte hinweg entsteht. Das ist ein konkretes Argument für LangGraphs expliziten Zustandsgraphen gegenüber einem Konversationsmuster: Ein Graph, den Sie serialisieren und erneut abspielen können, ist ein Prüfartefakt, während ein freies Agentengespräch ein Protokoll ist, das Sie interpretieren müssen. Wenn Sie die Modelle zusätzlich im Inland betreiben, liefert Checkpointing einen Nachweis darüber, welcher Zustand genau welche Handlung erzeugt hat.',
-          },
-          {
-            title: 'China',
-            content: 'Unter dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Übermittlung ist das Risiko in einem Agentensystem breiter als bei einem einzelnen Inferenzaufruf, weil auch Werkzeugausgaben und Zwischenzustände das Land verlassen, wenn die Orchestrierung im Ausland gehostet wird. Bereitstellungen für Teams auf dem Festland verlangen in der Regel, dass sowohl die Modelle als auch die Orchestrierung auf inländischer Infrastruktur laufen. Alle vier Frameworks lassen sich selbst hosten, wodurch die Framework-Wahl hier weniger einschränkend ist als die Modellwahl — siehe [lokale LLMs in China betreiben](/de/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Ein Agenten-Framework entscheidet, wohin Ihre Prompts, Werkzeugausgaben und Zwischenschritte gehen. Damit wird die Frage nach gehostet oder selbst betrieben in drei wichtigen Märkten zur Compliance-Frage und nicht nur zur Betriebspräferenz.',
+          '### Europäische Union',
+          'Agenten-Workflows berühren tendenziell mehr personenbezogene Daten als ein einzelner Prompt, weil Werkzeugaufrufe im Verlauf CRM-Datensätze, Tickets und Dokumente hereinziehen. Nach der DSGVO ist dieser gesamte Ablauf eine Verarbeitung, und ein gehosteter Tracing-Dienst, der ihn speichert, stellt eine Übermittlung dar, wenn er außerhalb der EU läuft. Sie brauchen einen Auftragsverarbeitungsvertrag nach Artikel 28 mit der verwalteten Ebene, für die Sie sich entscheiden — in der Praxis LangSmith oder n8n Cloud. Der EU AI Act bringt eine zweite Überlegung für Agenten, die handeln statt beraten: Der Digital Omnibus hat die Hochrisiko-Pflichten aus Anhang III auf den 2. Dezember 2027 verschoben, doch Transparenzpflichten greifen früher, und ein Agent, der folgenreiche Handlungen ausführt, ist genau die Art System, auf die diese Regeln zielen. Alle vier lassen sich selbst hosten, wodurch der Ablauf in Ihrem Perimeter bleibt, sofern auch die angebundenen Modelle und das Tracing dort laufen.',
+          '### Japan',
+          'Die AI-Governance-Arbeit des METI drängt japanische Unternehmen zu auditierbaren Datenwegen, und bei Agentensystemen ist Auditierbarkeit am schwersten, da das interessante Verhalten über viele Schritte hinweg entsteht. Das ist ein konkretes Argument für LangGraphs expliziten Zustandsgraphen gegenüber einem Konversationsmuster: Ein Graph, den Sie serialisieren und erneut abspielen können, ist ein Prüfartefakt, während ein freies Agentengespräch ein Protokoll ist, das Sie interpretieren müssen. Wenn Sie die Modelle zusätzlich im Inland betreiben, liefert Checkpointing einen Nachweis darüber, welcher Zustand genau welche Handlung erzeugt hat.',
+          '### China',
+          'Unter dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Übermittlung ist das Risiko in einem Agentensystem breiter als bei einem einzelnen Inferenzaufruf, weil auch Werkzeugausgaben und Zwischenzustände das Land verlassen, wenn die Orchestrierung im Ausland gehostet wird. Bereitstellungen für Teams auf dem Festland verlangen in der Regel, dass sowohl die Modelle als auch die Orchestrierung auf inländischer Infrastruktur laufen. Alle vier Frameworks lassen sich selbst hosten, wodurch die Framework-Wahl hier weniger einschränkend ist als die Modellwahl — siehe [lokale LLMs in China betreiben](/de/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Hosten Sie die Orchestrierung in jedem Markt selbst, in dem der vollständige Ausführungsverlauf und nicht nur der Prompt in Ihrer Rechtsordnung bleiben muss. Alle vier unterstützen das.',
       },
@@ -1088,8 +1078,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Ist n8n Open Source?', a: 'Nicht im Sinne der OSI. n8n nutzt die Sustainable Use License, die den Quelltext einsehbar und die Community Edition kostenlos selbst hostbar macht, aber den Weiterverkauf von n8n selbst einschränkt. LangGraph, CrewAI und Microsoft Agent Framework sind alle MIT-lizenziert und kennen diese Einschränkung nicht. Lesen Sie den Lizenztext, bevor Sie ein kommerzielles Produkt auf n8n aufbauen.' },
             { q: 'Hat eines davon ein Affiliate-Programm?', a: 'Nur n8n. Es zahlt 30 % der Nettoerlöse auf n8n-Cloud-Empfehlungen über 12 Monate, monatlich per PayPal ab einem Guthaben von 100 Euro, und bezahlte Werbung ist nach den Programmbedingungen ausdrücklich untersagt. Es gilt nur für Cloud-Abonnements, nicht für die kostenlose selbst gehostete Community Edition. Für LangChain, CrewAI und Microsoft haben wir kein öffentliches Programm gefunden. PromptQuorum ist bei keinem angemeldet.' },
             { q: 'Brauche ich Kubernetes, um diese selbst zu hosten?', a: 'Nein. LangGraph, CrewAI und Microsoft Agent Framework laufen als gewöhnliche Anwendungsprozesse und werden so ausgerollt, wie Sie ohnehin Dienste ausrollen. n8ns Community Edition läuft für kleine Lasten als einzelner Docker-Container; skalierte Aufbauten brauchen mehr Infrastruktur, was Teil dessen ist, was die kostenpflichtigen Stufen vorgefertigt liefern.' },
-            { q: 'Ist der Einsatz dieser Frameworks DSGVO-konform möglich?', a: 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, ist der einfachste Weg zur Rechtskonformität, Orchestrierung und Tracing im eigenen Perimeter zu belassen.' },
-            { q: 'Welches Framework passt zu einem Mittelständler ohne großes Entwicklerteam?', a: 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für den internen Einsatz ist sie unproblematisch. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.' },
+            { q: 'Ist der Einsatz dieser Frameworks DSGVO-konform möglich?', a: 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, vermeidet es zusätzliche Übermittlungen an Dritte, wenn Orchestrierung, Tracing und Modelle im eigenen Perimeter laufen. Damit allein ist noch keine Rechtskonformität erreicht; dies ist keine Rechtsberatung.' },
+            { q: 'Welches Framework passt zu einem Mittelständler ohne großes Entwicklerteam?', a: 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für interne Geschäftszwecke erlaubt sie die Nutzung grundsätzlich, maßgeblich ist aber der Lizenztext in Ihrem Einzelfall. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.' },
             { q: 'Haben KI-Agenten-Frameworks Affiliate-Programme?', a: 'Nur n8n zahlt 30 % der Nettoerlöse auf Cloud-Empfehlungen über 12 Monate per PayPal ab 100 Euro, wobei bezahlte Werbung untersagt ist. Für LangChain, CrewAI und Microsoft wurde kein öffentliches Programm gefunden.' },
           ],
       },
@@ -1108,17 +1098,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'LangGraph-Repository', description: 'Sternzahl und MIT-Lizenz, gelesen über die GitHub-API am 28. August 2026.' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'CrewAI-Repository', description: 'Sternzahl und MIT-Lizenz.' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Microsoft-AutoGen-Repository', description: 'Der Hinweis auf den Wartungsmodus, der Verweis auf Microsoft Agent Framework und die beiden Dateien LICENSE und LICENSE-CODE.' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Microsoft-Agent-Framework-Repository', description: 'Sternzahl, MIT-Lizenz, Unterstützung für .NET, Python und Go sowie das Release Python 1.16.0 vom 28. August 2026.' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'AG2-Repository', description: 'Der Community-Fork von AutoGen: 4,9k Sterne und Apache-2.0-Lizenz, im Widerspruch zur oft genannten 60k-Zahl.' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'n8n-Repository', description: 'Sternzahl und die nicht standardisierte Lizenzkennzeichnung, die der Sustainable Use License entspricht.' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'LangGraph-Platform-Preise', description: 'Developer-, Plus- und Enterprise-Stufen mit Trace-Kontingenten und Preisen pro Platz.' },
-          { url: 'https://www.crewai.com/pricing', title: 'CrewAI-Preise', description: 'Kostenloser Basic-Tarif mit 50 Ausführungen im Monat und individuelle Enterprise-Preise.' },
-          { url: 'https://n8n.io/pricing/', title: 'n8n-Preise', description: 'Tarife Starter, Pro, Business und Enterprise mit Ausführungskontingenten.' },
-          { url: 'https://n8n.io/affiliates/', title: 'n8n-Affiliate-Programm', description: 'Die Bedingungen 30 % über 12 Monate, die Auszahlungsschwelle von 100 Euro und das Verbot bezahlter Werbung.' },
+        items: [
+          '[LangGraph-Repository](https://github.com/langchain-ai/langgraph) — Sternzahl und MIT-Lizenz, gelesen über die GitHub-API am 28. August 2026.',
+          '[CrewAI-Repository](https://github.com/crewAIInc/crewAI) — Sternzahl und MIT-Lizenz.',
+          '[Microsoft-AutoGen-Repository](https://github.com/microsoft/autogen) — Der Hinweis auf den Wartungsmodus, der Verweis auf Microsoft Agent Framework und die beiden Dateien LICENSE und LICENSE-CODE.',
+          '[Microsoft-Agent-Framework-Repository](https://github.com/microsoft/agent-framework) — Sternzahl, MIT-Lizenz, Unterstützung für .NET, Python und Go sowie das Release Python 1.16.0 vom 28. August 2026.',
+          '[AG2-Repository](https://github.com/ag2ai/ag2) — Der Community-Fork von AutoGen: 4,9k Sterne und Apache-2.0-Lizenz, im Widerspruch zur oft genannten 60k-Zahl.',
+          '[n8n-Repository](https://github.com/n8n-io/n8n) — Sternzahl und die nicht standardisierte Lizenzkennzeichnung, die der Sustainable Use License entspricht.',
+          '[LangGraph-Platform-Preise](https://www.langchain.com/pricing-langgraph-platform) — Developer-, Plus- und Enterprise-Stufen mit Trace-Kontingenten und Preisen pro Platz.',
+          '[CrewAI-Preise](https://www.crewai.com/pricing) — Kostenloser Basic-Tarif mit 50 Ausführungen im Monat und individuelle Enterprise-Preise.',
+          '[n8n-Preise](https://n8n.io/pricing/) — Tarife Starter, Pro, Business und Enterprise mit Ausführungskontingenten.',
+          '[n8n-Affiliate-Programm](https://n8n.io/affiliates/) — Die Bedingungen 30 % über 12 Monate, die Auszahlungsschwelle von 100 Euro und das Verbot bezahlter Werbung.',
         ],
       },
       relatedReading: {
@@ -1230,7 +1220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist der Einsatz dieser Frameworks DSGVO-konform möglich?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, ist der einfachste Weg zur Rechtskonformität, Orchestrierung und Tracing im eigenen Perimeter zu belassen.',
+              'text': 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, vermeidet es zusätzliche Übermittlungen an Dritte, wenn Orchestrierung, Tracing und Modelle im eigenen Perimeter laufen. Damit allein ist noch keine Rechtskonformität erreicht; dies ist keine Rechtsberatung.',
             },
           },
           {
@@ -1238,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Welches Framework passt zu einem Mittelständler ohne großes Entwicklerteam?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für den internen Einsatz ist sie unproblematisch. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.',
+              'text': 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für interne Geschäftszwecke erlaubt sie die Nutzung grundsätzlich, maßgeblich ist aber der Lizenztext in Ihrem Einzelfall. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.',
             },
           },
           {
@@ -1278,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desarrolladores que construyen flujos de agentes de IA de varios pasos',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '14 min de lectura',
     primaryTerm: 'framework de orquestación de agentes de IA',
     targetKeywords: [
@@ -1666,21 +1656,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta sección es información general, no asesoramiento jurídico. Revise la base jurídica, los contratos de encargado y las reglas de transferencia con su delegado de protección de datos o un abogado cualificado.' }],
         title: 'Frameworks de agentes en la UE, Japón y China',
-        content: 'Un framework de agentes decide adónde van sus prompts, las salidas de las herramientas y el razonamiento intermedio. Eso convierte la pregunta entre alojado y autoalojado en una cuestión de cumplimiento en tres mercados importantes, no en una simple preferencia operativa.',
-        subsections: [
-          {
-            title: 'Unión Europea',
-            content: 'Los flujos de agentes suelen tocar más datos personales que un solo prompt, porque las llamadas a herramientas van incorporando registros de CRM, tickets y documentos a medida que avanza la ejecución. Bajo el RGPD toda esa traza es tratamiento, y un servicio alojado de trazas que la almacene constituye una transferencia si opera fuera de la UE. Necesita un contrato de encargado del artículo 28 con la capa gestionada que adopte, en la práctica LangSmith o n8n Cloud. El Reglamento de IA añade una segunda consideración para agentes que actúan en lugar de aconsejar: el Digital Omnibus aplazó las obligaciones de alto riesgo del anexo III al 2 de diciembre de 2027, pero los deberes de transparencia llegan antes, y un agente que ejecuta acciones con consecuencias es exactamente el tipo de sistema al que apuntan esas normas. Los cuatro pueden autoalojarse, lo que mantiene la traza dentro de su perímetro.',
-          },
-          {
-            title: 'Japón',
-            content: 'El trabajo de gobernanza de IA del METI empuja a las empresas japonesas hacia rutas de datos auditables, y en los sistemas de agentes la auditabilidad es lo más difícil, porque el comportamiento interesante emerge a lo largo de muchos pasos. Este es un argumento concreto a favor del grafo de estado explícito de LangGraph frente a un patrón conversacional: un grafo que se puede serializar y reproducir es un artefacto de auditoría, mientras que una conversación libre entre agentes es una transcripción que hay que interpretar. Si además ejecuta los modelos en el país, el checkpointing le da constancia de qué estado exacto produjo qué acción.',
-          },
-          {
-            title: 'China',
-            content: 'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas, la exposición en un sistema de agentes es más amplia que en una sola llamada de inferencia, porque las salidas de herramientas y el estado intermedio también salen del país si la orquestación está alojada fuera. Los despliegues que dan servicio a equipos de China continental suelen requerir que tanto los modelos como la orquestación se ejecuten en infraestructura nacional. Los cuatro frameworks pueden autoalojarse, con lo que aquí la elección de framework limita menos que la de modelo — véase [ejecutar LLM locales en China](/es/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Un framework de agentes decide adónde van sus prompts, las salidas de las herramientas y el razonamiento intermedio. Eso convierte la pregunta entre alojado y autoalojado en una cuestión de cumplimiento en tres mercados importantes, no en una simple preferencia operativa.',
+          '### Unión Europea',
+          'Los flujos de agentes suelen tocar más datos personales que un solo prompt, porque las llamadas a herramientas van incorporando registros de CRM, tickets y documentos a medida que avanza la ejecución. Bajo el RGPD toda esa traza es tratamiento, y un servicio alojado de trazas que la almacene constituye una transferencia si opera fuera de la UE. Necesita un contrato de encargado del artículo 28 con la capa gestionada que adopte, en la práctica LangSmith o n8n Cloud. El Reglamento de IA añade una segunda consideración para agentes que actúan en lugar de aconsejar: el Digital Omnibus aplazó las obligaciones de alto riesgo del anexo III al 2 de diciembre de 2027, pero los deberes de transparencia llegan antes, y un agente que ejecuta acciones con consecuencias es exactamente el tipo de sistema al que apuntan esas normas. Los cuatro pueden autoalojarse, lo que mantiene la traza dentro de su perímetro, siempre que los modelos y el trazado conectados también se ejecuten allí.',
+          '### Japón',
+          'El trabajo de gobernanza de IA del METI empuja a las empresas japonesas hacia rutas de datos auditables, y en los sistemas de agentes la auditabilidad es lo más difícil, porque el comportamiento interesante emerge a lo largo de muchos pasos. Este es un argumento concreto a favor del grafo de estado explícito de LangGraph frente a un patrón conversacional: un grafo que se puede serializar y reproducir es un artefacto de auditoría, mientras que una conversación libre entre agentes es una transcripción que hay que interpretar. Si además ejecuta los modelos en el país, el checkpointing le da constancia de qué estado exacto produjo qué acción.',
+          '### China',
+          'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas, la exposición en un sistema de agentes es más amplia que en una sola llamada de inferencia, porque las salidas de herramientas y el estado intermedio también salen del país si la orquestación está alojada fuera. Los despliegues que dan servicio a equipos de China continental suelen requerir que tanto los modelos como la orquestación se ejecuten en infraestructura nacional. Los cuatro frameworks pueden autoalojarse, con lo que aquí la elección de framework limita menos que la de modelo — véase [ejecutar LLM locales en China](/es/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Autoaloje la orquestación en cualquier mercado donde la traza completa de ejecución, y no solo el prompt, deba permanecer en su jurisdicción. Los cuatro lo permiten.',
       },
@@ -1751,17 +1736,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'Repositorio de LangGraph', description: 'Número de estrellas y licencia MIT, leídos de la API de GitHub el 28 de agosto de 2026.' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'Repositorio de CrewAI', description: 'Número de estrellas y licencia MIT.' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Repositorio de Microsoft AutoGen', description: 'El aviso de modo mantenimiento, la remisión a Microsoft Agent Framework y los archivos LICENSE y LICENSE-CODE.' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Repositorio de Microsoft Agent Framework', description: 'Estrellas, licencia MIT, soporte de .NET, Python y Go, y la versión Python 1.16.0 del 28 de agosto de 2026.' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'Repositorio de AG2', description: 'El fork comunitario de AutoGen: 4,9k estrellas y licencia Apache-2.0, en contra de la cifra de 60k que suele citarse.' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'Repositorio de n8n', description: 'Número de estrellas y la marca de licencia no estándar correspondiente a la Sustainable Use License.' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'Precios de LangGraph Platform', description: 'Niveles Developer, Plus y Enterprise con cuotas de trazas y precio por puesto.' },
-          { url: 'https://www.crewai.com/pricing', title: 'Precios de CrewAI', description: 'Plan Basic gratuito con 50 ejecuciones al mes y precios Enterprise personalizados.' },
-          { url: 'https://n8n.io/pricing/', title: 'Precios de n8n', description: 'Planes Starter, Pro, Business y Enterprise con cuotas de ejecuciones.' },
-          { url: 'https://n8n.io/affiliates/', title: 'Programa de afiliados de n8n', description: 'Las condiciones del 30 % durante 12 meses, el umbral de pago de 100 euros y la prohibición de publicidad de pago.' },
+        items: [
+          '[Repositorio de LangGraph](https://github.com/langchain-ai/langgraph) — Número de estrellas y licencia MIT, leídos de la API de GitHub el 28 de agosto de 2026.',
+          '[Repositorio de CrewAI](https://github.com/crewAIInc/crewAI) — Número de estrellas y licencia MIT.',
+          '[Repositorio de Microsoft AutoGen](https://github.com/microsoft/autogen) — El aviso de modo mantenimiento, la remisión a Microsoft Agent Framework y los archivos LICENSE y LICENSE-CODE.',
+          '[Repositorio de Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Estrellas, licencia MIT, soporte de .NET, Python y Go, y la versión Python 1.16.0 del 28 de agosto de 2026.',
+          '[Repositorio de AG2](https://github.com/ag2ai/ag2) — El fork comunitario de AutoGen: 4,9k estrellas y licencia Apache-2.0, en contra de la cifra de 60k que suele citarse.',
+          '[Repositorio de n8n](https://github.com/n8n-io/n8n) — Número de estrellas y la marca de licencia no estándar correspondiente a la Sustainable Use License.',
+          '[Precios de LangGraph Platform](https://www.langchain.com/pricing-langgraph-platform) — Niveles Developer, Plus y Enterprise con cuotas de trazas y precio por puesto.',
+          '[Precios de CrewAI](https://www.crewai.com/pricing) — Plan Basic gratuito con 50 ejecuciones al mes y precios Enterprise personalizados.',
+          '[Precios de n8n](https://n8n.io/pricing/) — Planes Starter, Pro, Business y Enterprise con cuotas de ejecuciones.',
+          '[Programa de afiliados de n8n](https://n8n.io/affiliates/) — Las condiciones del 30 % durante 12 meses, el umbral de pago de 100 euros y la prohibición de publicidad de pago.',
         ],
       },
       relatedReading: {
@@ -1905,7 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Developpeurs construisant des flux d\'agents IA en plusieurs etapes',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '14 min de lecture',
     primaryTerm: 'framework d\'orchestration d\'agents IA',
     targetKeywords: [
@@ -2293,21 +2278,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Cette section fournit des informations générales et ne constitue pas un conseil juridique. Vérifiez la base légale, les contrats de sous-traitance et les règles de transfert avec votre délégué à la protection des données ou un juriste qualifié.' }],
         title: 'Les frameworks d\'agents dans l\'UE, au Japon et en Chine',
-        content: 'Un framework d\'agents decide ou partent vos invites, les sorties d\'outils et le raisonnement intermediaire. La question de l\'heberge contre l\'auto-heberge devient donc une question de conformite sur trois marches majeurs, et non une simple preference d\'exploitation.',
-        subsections: [
-          {
-            title: 'Union europeenne',
-            content: 'Les flux d\'agents touchent generalement plus de donnees personnelles qu\'une invite isolee, car les appels d\'outils font entrer des fiches CRM, des tickets et des documents au fil de l\'execution. Au sens du RGPD, l\'ensemble de cette trace constitue un traitement, et un service de tracage heberge qui la conserve constitue un transfert s\'il opere hors de l\'UE. Il vous faut un contrat de sous-traitance au titre de l\'article 28 avec la couche geree que vous adoptez — LangSmith ou n8n Cloud en pratique. Le reglement europeen sur l\'IA ajoute une seconde consideration pour les agents qui agissent plutot qu\'ils ne conseillent : le Digital Omnibus a reporte les obligations a haut risque de l\'annexe III au 2 decembre 2027, mais les devoirs de transparence arrivent plus tot, et un agent executant des actions consequentes est exactement le type de systeme que ces regles visent. Les quatre peuvent etre auto-heberges, ce qui maintient la trace dans votre perimetre.',
-          },
-          {
-            title: 'Japon',
-            content: 'Les travaux de gouvernance de l\'IA du METI poussent les entreprises japonaises vers des chemins de donnees auditables, et c\'est dans les systemes d\'agents que l\'auditabilite est la plus difficile, puisque le comportement interessant emerge au fil de nombreuses etapes. C\'est un argument concret en faveur du graphe d\'etat explicite de LangGraph face a un motif conversationnel : un graphe que l\'on peut serialiser et rejouer est un artefact d\'audit, tandis qu\'une conversation libre entre agents est une transcription qu\'il faut interpreter. Si vous faites en outre tourner les modeles sur le territoire, les points de reprise vous donnent la trace de l\'etat exact ayant produit chaque action.',
-          },
-          {
-            title: 'Chine',
-            content: 'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, l\'exposition dans un systeme d\'agents est plus large que pour un simple appel d\'inference, car les sorties d\'outils et l\'etat intermediaire quittent eux aussi le pays si l\'orchestration est hebergee a l\'etranger. Les deploiements servant des equipes de Chine continentale exigent generalement que les modeles comme l\'orchestration tournent sur une infrastructure domestique. Les quatre frameworks peuvent etre auto-heberges, ce qui rend ici le choix du framework moins contraignant que celui du modele — voir [executer des LLM locaux en Chine](/fr/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Un framework d\'agents decide ou partent vos invites, les sorties d\'outils et le raisonnement intermediaire. La question de l\'heberge contre l\'auto-heberge devient donc une question de conformite sur trois marches majeurs, et non une simple preference d\'exploitation.',
+          '### Union europeenne',
+          'Les flux d\'agents touchent generalement plus de donnees personnelles qu\'une invite isolee, car les appels d\'outils font entrer des fiches CRM, des tickets et des documents au fil de l\'execution. Au sens du RGPD, l\'ensemble de cette trace constitue un traitement, et un service de tracage heberge qui la conserve constitue un transfert s\'il opere hors de l\'UE. Il vous faut un contrat de sous-traitance au titre de l\'article 28 avec la couche geree que vous adoptez — LangSmith ou n8n Cloud en pratique. Le reglement europeen sur l\'IA ajoute une seconde consideration pour les agents qui agissent plutot qu\'ils ne conseillent : le Digital Omnibus a reporte les obligations a haut risque de l\'annexe III au 2 decembre 2027, mais les devoirs de transparence arrivent plus tot, et un agent executant des actions consequentes est exactement le type de systeme que ces regles visent. Les quatre peuvent etre auto-heberges, ce qui maintient la trace dans votre perimetre, à condition que les modèles et le traçage connectés y tournent aussi.',
+          '### Japon',
+          'Les travaux de gouvernance de l\'IA du METI poussent les entreprises japonaises vers des chemins de donnees auditables, et c\'est dans les systemes d\'agents que l\'auditabilite est la plus difficile, puisque le comportement interessant emerge au fil de nombreuses etapes. C\'est un argument concret en faveur du graphe d\'etat explicite de LangGraph face a un motif conversationnel : un graphe que l\'on peut serialiser et rejouer est un artefact d\'audit, tandis qu\'une conversation libre entre agents est une transcription qu\'il faut interpreter. Si vous faites en outre tourner les modeles sur le territoire, les points de reprise vous donnent la trace de l\'etat exact ayant produit chaque action.',
+          '### Chine',
+          'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, l\'exposition dans un systeme d\'agents est plus large que pour un simple appel d\'inference, car les sorties d\'outils et l\'etat intermediaire quittent eux aussi le pays si l\'orchestration est hebergee a l\'etranger. Les deploiements servant des equipes de Chine continentale exigent generalement que les modeles comme l\'orchestration tournent sur une infrastructure domestique. Les quatre frameworks peuvent etre auto-heberges, ce qui rend ici le choix du framework moins contraignant que celui du modele — voir [executer des LLM locaux en Chine](/fr/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Auto-hebergez l\'orchestration sur tout marche ou la trace complete d\'execution, et pas seulement l\'invite, doit rester dans votre juridiction. Les quatre le permettent.',
       },
@@ -2378,17 +2358,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'Depot LangGraph', description: 'Nombre d\'etoiles et licence MIT, releves via l\'API GitHub le 28 aout 2026.' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'Depot CrewAI', description: 'Nombre d\'etoiles et licence MIT.' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Depot Microsoft AutoGen', description: 'Le bandeau de mode maintenance, le renvoi vers Microsoft Agent Framework et les deux fichiers LICENSE et LICENSE-CODE.' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Depot Microsoft Agent Framework', description: 'Etoiles, licence MIT, prise en charge de .NET, Python et Go, et la version Python 1.16.0 du 28 aout 2026.' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'Depot AG2', description: 'Le fork communautaire d\'AutoGen : 4,9k etoiles et licence Apache-2.0, contredisant le chiffre de 60k souvent cite.' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'Depot n8n', description: 'Nombre d\'etoiles et l\'indicateur de licence non standard correspondant a la Sustainable Use License.' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'Tarifs LangGraph Platform', description: 'Offres Developer, Plus et Enterprise avec quotas de traces et tarifs par siege.' },
-          { url: 'https://www.crewai.com/pricing', title: 'Tarifs CrewAI', description: 'Offre Basic gratuite avec 50 executions par mois et tarifs Enterprise sur devis.' },
-          { url: 'https://n8n.io/pricing/', title: 'Tarifs n8n', description: 'Offres Starter, Pro, Business et Enterprise avec quotas d\'executions.' },
-          { url: 'https://n8n.io/affiliates/', title: 'Programme d\'affiliation n8n', description: 'Les conditions de 30 % pendant 12 mois, le seuil de versement de 100 euros et l\'interdiction de la publicite payante.' },
+        items: [
+          '[Depot LangGraph](https://github.com/langchain-ai/langgraph) — Nombre d\'etoiles et licence MIT, releves via l\'API GitHub le 28 aout 2026.',
+          '[Depot CrewAI](https://github.com/crewAIInc/crewAI) — Nombre d\'etoiles et licence MIT.',
+          '[Depot Microsoft AutoGen](https://github.com/microsoft/autogen) — Le bandeau de mode maintenance, le renvoi vers Microsoft Agent Framework et les deux fichiers LICENSE et LICENSE-CODE.',
+          '[Depot Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Etoiles, licence MIT, prise en charge de .NET, Python et Go, et la version Python 1.16.0 du 28 aout 2026.',
+          '[Depot AG2](https://github.com/ag2ai/ag2) — Le fork communautaire d\'AutoGen : 4,9k etoiles et licence Apache-2.0, contredisant le chiffre de 60k souvent cite.',
+          '[Depot n8n](https://github.com/n8n-io/n8n) — Nombre d\'etoiles et l\'indicateur de licence non standard correspondant a la Sustainable Use License.',
+          '[Tarifs LangGraph Platform](https://www.langchain.com/pricing-langgraph-platform) — Offres Developer, Plus et Enterprise avec quotas de traces et tarifs par siege.',
+          '[Tarifs CrewAI](https://www.crewai.com/pricing) — Offre Basic gratuite avec 50 executions par mois et tarifs Enterprise sur devis.',
+          '[Tarifs n8n](https://n8n.io/pricing/) — Offres Starter, Pro, Business et Enterprise avec quotas d\'executions.',
+          '[Programme d\'affiliation n8n](https://n8n.io/affiliates/) — Les conditions de 30 % pendant 12 mois, le seuil de versement de 100 euros et l\'interdiction de la publicite payante.',
         ],
       },
       relatedReading: {
@@ -2532,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desenvolvedores que constroem fluxos de agentes de IA em varias etapas',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '14 min de leitura',
     primaryTerm: 'framework de orquestracao de agentes de IA',
     targetKeywords: [
@@ -2848,21 +2828,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta seção traz informações gerais e não constitui aconselhamento jurídico. Confirme a base legal, os contratos de operador e as regras de transferência com seu encarregado de proteção de dados ou um advogado qualificado.' }],
         title: 'Frameworks de agentes na UE, no Japao e na China',
-        content: 'Um framework de agentes decide para onde vao seus prompts, as saidas das ferramentas e o raciocinio intermediario. Isso transforma a questao entre hospedado e auto-hospedado numa questao de conformidade em tres mercados importantes, e nao numa simples preferencia operacional.',
-        subsections: [
-          {
-            title: 'Uniao Europeia',
-            content: 'Fluxos de agentes costumam tocar mais dados pessoais que um unico prompt, porque as chamadas de ferramenta trazem registros de CRM, tickets e documentos conforme a execucao avanca. Sob o GDPR todo esse traco e tratamento, e um servico hospedado de rastreamento que o armazene constitui transferencia se operar fora da UE. Voce precisa de um contrato de operador nos termos do artigo 28 com a camada gerenciada que adotar — LangSmith ou n8n Cloud na pratica. O Regulamento de IA acrescenta uma segunda consideracao para agentes que agem em vez de aconselhar: o Digital Omnibus adiou as obrigacoes de alto risco do anexo III para 2 de dezembro de 2027, mas os deveres de transparencia chegam antes, e um agente que executa acoes com consequencias e exatamente o tipo de sistema visado por essas regras. Os quatro podem ser auto-hospedados, o que mantem o traco dentro do seu perimetro.',
-          },
-          {
-            title: 'Japao',
-            content: 'O trabalho de governanca de IA do METI empurra empresas japonesas para caminhos de dados auditaveis, e em sistemas de agentes a auditabilidade e o mais dificil, ja que o comportamento interessante emerge ao longo de muitas etapas. Este e um argumento concreto a favor do grafo de estado explicito do LangGraph frente a um padrao conversacional: um grafo que se pode serializar e reproduzir e um artefato de auditoria, ao passo que uma conversa livre entre agentes e uma transcricao que precisa ser interpretada. Se voce ainda roda os modelos no pais, os checkpoints dao registro de qual estado exato produziu qual acao.',
-          },
-          {
-            title: 'China',
-            content: 'Sob a Lei de Seguranca de Dados (数据安全法) e as regras da CAC para transferencias transfronteiricas, a exposicao num sistema de agentes e mais ampla que numa unica chamada de inferencia, porque saidas de ferramentas e estado intermediario tambem saem do pais se a orquestracao estiver hospedada fora. Implantacoes que atendem times na China continental normalmente exigem que tanto os modelos quanto a orquestracao rodem em infraestrutura domestica. Os quatro frameworks podem ser auto-hospedados, o que torna a escolha de framework menos limitante aqui do que a de modelo — veja [executar LLMs locais na China](/pt/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Um framework de agentes decide para onde vao seus prompts, as saidas das ferramentas e o raciocinio intermediario. Isso transforma a questao entre hospedado e auto-hospedado numa questao de conformidade em tres mercados importantes, e nao numa simples preferencia operacional.',
+          '### Uniao Europeia',
+          'Fluxos de agentes costumam tocar mais dados pessoais que um unico prompt, porque as chamadas de ferramenta trazem registros de CRM, tickets e documentos conforme a execucao avanca. Sob o GDPR todo esse traco e tratamento, e um servico hospedado de rastreamento que o armazene constitui transferencia se operar fora da UE. Voce precisa de um contrato de operador nos termos do artigo 28 com a camada gerenciada que adotar — LangSmith ou n8n Cloud na pratica. O Regulamento de IA acrescenta uma segunda consideracao para agentes que agem em vez de aconselhar: o Digital Omnibus adiou as obrigacoes de alto risco do anexo III para 2 de dezembro de 2027, mas os deveres de transparencia chegam antes, e um agente que executa acoes com consequencias e exatamente o tipo de sistema visado por essas regras. Os quatro podem ser auto-hospedados, o que mantem o traco dentro do seu perimetro, desde que os modelos e o rastreamento conectados também rodem ali.',
+          '### Japao',
+          'O trabalho de governanca de IA do METI empurra empresas japonesas para caminhos de dados auditaveis, e em sistemas de agentes a auditabilidade e o mais dificil, ja que o comportamento interessante emerge ao longo de muitas etapas. Este e um argumento concreto a favor do grafo de estado explicito do LangGraph frente a um padrao conversacional: um grafo que se pode serializar e reproduzir e um artefato de auditoria, ao passo que uma conversa livre entre agentes e uma transcricao que precisa ser interpretada. Se voce ainda roda os modelos no pais, os checkpoints dao registro de qual estado exato produziu qual acao.',
+          '### China',
+          'Sob a Lei de Seguranca de Dados (数据安全法) e as regras da CAC para transferencias transfronteiricas, a exposicao num sistema de agentes e mais ampla que numa unica chamada de inferencia, porque saidas de ferramentas e estado intermediario tambem saem do pais se a orquestracao estiver hospedada fora. Implantacoes que atendem times na China continental normalmente exigem que tanto os modelos quanto a orquestracao rodem em infraestrutura domestica. Os quatro frameworks podem ser auto-hospedados, o que torna a escolha de framework menos limitante aqui do que a de modelo — veja [executar LLMs locais na China](/pt/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Auto-hospede a orquestracao em qualquer mercado onde o traco completo de execucao, e nao apenas o prompt, precise permanecer na sua jurisdicao. Os quatro permitem isso.',
       },
@@ -2932,17 +2907,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'Repositorio do LangGraph', description: 'Contagem de estrelas e licenca MIT, lidas da API do GitHub em 28 de agosto de 2026.' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'Repositorio do CrewAI', description: 'Contagem de estrelas e licenca MIT.' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Repositorio do Microsoft AutoGen', description: 'O aviso de modo manutencao, o encaminhamento ao Microsoft Agent Framework e os arquivos LICENSE e LICENSE-CODE.' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Repositorio do Microsoft Agent Framework', description: 'Estrelas, licenca MIT, suporte a .NET, Python e Go, e a versao Python 1.16.0 de 28 de agosto de 2026.' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'Repositorio do AG2', description: 'O fork comunitario do AutoGen: 4,9 mil estrelas e licenca Apache-2.0, contrariando o numero de 60 mil frequentemente citado.' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'Repositorio do n8n', description: 'Contagem de estrelas e a marcacao de licenca nao padrao correspondente a Sustainable Use License.' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'Precos do LangGraph Platform', description: 'Niveis Developer, Plus e Enterprise com cotas de tracos e preco por assento.' },
-          { url: 'https://www.crewai.com/pricing', title: 'Precos do CrewAI', description: 'Plano Basic gratuito com 50 execucoes por mes e precos Enterprise sob medida.' },
-          { url: 'https://n8n.io/pricing/', title: 'Precos do n8n', description: 'Planos Starter, Pro, Business e Enterprise com cotas de execucoes.' },
-          { url: 'https://n8n.io/affiliates/', title: 'Programa de afiliados do n8n', description: 'Os termos de 30% por 12 meses, o limite de pagamento de 100 euros e a proibicao de publicidade paga.' },
+        items: [
+          '[Repositorio do LangGraph](https://github.com/langchain-ai/langgraph) — Contagem de estrelas e licenca MIT, lidas da API do GitHub em 28 de agosto de 2026.',
+          '[Repositorio do CrewAI](https://github.com/crewAIInc/crewAI) — Contagem de estrelas e licenca MIT.',
+          '[Repositorio do Microsoft AutoGen](https://github.com/microsoft/autogen) — O aviso de modo manutencao, o encaminhamento ao Microsoft Agent Framework e os arquivos LICENSE e LICENSE-CODE.',
+          '[Repositorio do Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Estrelas, licenca MIT, suporte a .NET, Python e Go, e a versao Python 1.16.0 de 28 de agosto de 2026.',
+          '[Repositorio do AG2](https://github.com/ag2ai/ag2) — O fork comunitario do AutoGen: 4,9 mil estrelas e licenca Apache-2.0, contrariando o numero de 60 mil frequentemente citado.',
+          '[Repositorio do n8n](https://github.com/n8n-io/n8n) — Contagem de estrelas e a marcacao de licenca nao padrao correspondente a Sustainable Use License.',
+          '[Precos do LangGraph Platform](https://www.langchain.com/pricing-langgraph-platform) — Niveis Developer, Plus e Enterprise com cotas de tracos e preco por assento.',
+          '[Precos do CrewAI](https://www.crewai.com/pricing) — Plano Basic gratuito com 50 execucoes por mes e precos Enterprise sob medida.',
+          '[Precos do n8n](https://n8n.io/pricing/) — Planos Starter, Pro, Business e Enterprise com cotas de execucoes.',
+          '[Programa de afiliados do n8n](https://n8n.io/affiliates/) — Os termos de 30% por 12 meses, o limite de pagamento de 100 euros e a proibicao de publicidade paga.',
         ],
       },
       relatedReading: {
@@ -3078,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '多段のAIエージェントワークフローを構築する開発者',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '14分で読めます',
     primaryTerm: 'AIエージェント基盤',
     targetKeywords: [
@@ -3466,21 +3441,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'このセクションは一般的な情報であり、法的助言ではありません。処理の法的根拠、処理者契約、移転に関するルールは、データ保護責任者または専門の弁護士にご確認ください。' }],
         title: 'EU・日本・中国におけるエージェント基盤',
-        content: 'エージェント基盤は、プロンプト、ツールの出力、途中の推論がどこへ行くかを決めます。そのためホスト型か自社運用かという問いは、主要3市場では運用上の好みではなくコンプライアンスの問題になります。',
-        subsections: [
-          {
-            title: '欧州連合',
-            content: 'エージェントのワークフローは単一のプロンプトより多くの個人データに触れがちです。実行が進むにつれ、ツール呼び出しがCRMのレコードやチケット、文書を引き込むからです。GDPRのもとではその一連の記録全体が処理にあたり、それを保存するホスト型のトレースサービスは、EU域外で稼働していれば移転にあたります。採用するマネージド層、実務上はLangSmithかn8n Cloudとの間で、第28条に基づく処理者契約が必要です。助言ではなく行動するエージェントについては、EU AI法がもう一つの論点を加えます。Digital OmnibusはAnnex IIIの高リスク義務を2027年12月2日へ先送りしましたが、透明性の義務はそれより早く到来し、結果を伴う行動をとるエージェントはまさにこれらの規則が狙う類型です。4つとも自社運用が可能で、そうすれば記録は自社の境界内に留まります。',
-          },
-          {
-            title: '日本',
-            content: '経済産業省のAIガバナンスの取り組みは、日本企業を監査可能なデータ経路へ向かわせます。そしてエージェントシステムは、興味深い挙動が多数の手順にまたがって現れるため、監査可能性が最も難しい領域です。これは会話型の方式に対してLangGraphの明示的な状態グラフを支持する具体的な論拠になります。直列化して再生できるグラフは監査証跡そのものですが、エージェント同士の自由な会話は解釈を要する記録にすぎません。加えてモデルを国内で動かしているなら、チェックポイントによって、どの状態がどの行動を生んだかの記録が残ります。',
-          },
-          {
-            title: '中国',
-            content: 'データセキュリティ法（数据安全法）とCACの越境移転規則のもとでは、エージェントシステムにおける露出は単一の推論呼び出しより広くなります。オーケストレーションを国外でホストしていれば、ツールの出力や途中の状態も国外へ出るからです。中国本土のチームに提供する場合、通常はモデルとオーケストレーションの双方を国内インフラで動かす必要があります。4つの基盤はいずれも自社運用が可能なので、ここでは基盤の選択よりモデルの選択のほうが制約になります。[中国でローカルLLMを運用する](/ja/local-llms/deepseek-local-china-data-privacy-2026)をご覧ください。',
-          },
+        content: [
+          'エージェント基盤は、プロンプト、ツールの出力、途中の推論がどこへ行くかを決めます。そのためホスト型か自社運用かという問いは、主要3市場では運用上の好みではなくコンプライアンスの問題になります。',
+          '### 欧州連合',
+          'エージェントのワークフローは単一のプロンプトより多くの個人データに触れがちです。実行が進むにつれ、ツール呼び出しがCRMのレコードやチケット、文書を引き込むからです。GDPRのもとではその一連の記録全体が処理にあたり、それを保存するホスト型のトレースサービスは、EU域外で稼働していれば移転にあたります。採用するマネージド層、実務上はLangSmithかn8n Cloudとの間で、第28条に基づく処理者契約が必要です。助言ではなく行動するエージェントについては、EU AI法がもう一つの論点を加えます。Digital OmnibusはAnnex IIIの高リスク義務を2027年12月2日へ先送りしましたが、透明性の義務はそれより早く到来し、結果を伴う行動をとるエージェントはまさにこれらの規則が狙う類型です。4つとも自社運用が可能で、接続するモデルとトレーシングも境界内で動かす場合、記録は自社の境界内に留まります。',
+          '### 日本',
+          '経済産業省のAIガバナンスの取り組みは、日本企業を監査可能なデータ経路へ向かわせます。そしてエージェントシステムは、興味深い挙動が多数の手順にまたがって現れるため、監査可能性が最も難しい領域です。これは会話型の方式に対してLangGraphの明示的な状態グラフを支持する具体的な論拠になります。直列化して再生できるグラフは監査証跡そのものですが、エージェント同士の自由な会話は解釈を要する記録にすぎません。加えてモデルを国内で動かしているなら、チェックポイントによって、どの状態がどの行動を生んだかの記録が残ります。',
+          '### 中国',
+          'データセキュリティ法（数据安全法）とCACの越境移転規則のもとでは、エージェントシステムにおける露出は単一の推論呼び出しより広くなります。オーケストレーションを国外でホストしていれば、ツールの出力や途中の状態も国外へ出るからです。中国本土のチームに提供する場合、通常はモデルとオーケストレーションの双方を国内インフラで動かす必要があります。4つの基盤はいずれも自社運用が可能なので、ここでは基盤の選択よりモデルの選択のほうが制約になります。[中国でローカルLLMを運用する](/ja/local-llms/deepseek-local-china-data-privacy-2026)をご覧ください。',
         ],
         note: 'プロンプトだけでなく実行の記録全体を自国の法域内に留める必要がある市場では、オーケストレーションを自社運用してください。4つともそれが可能です。',
       },
@@ -3550,17 +3520,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '出典',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'LangGraphリポジトリ', description: 'スター数とMITライセンス。2026年8月28日にGitHub APIから取得。' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'CrewAIリポジトリ', description: 'スター数とMITライセンス。' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Microsoft AutoGenリポジトリ', description: 'メンテナンスモードの告知、Microsoft Agent Frameworkへの案内、LICENSEとLICENSE-CODEの二つのファイル。' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Microsoft Agent Frameworkリポジトリ', description: 'スター数、MITライセンス、.NET・Python・Go対応、2026年8月28日のPython 1.16.0リリース。' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'AG2リポジトリ', description: 'AutoGenのコミュニティ版フォーク。スター0.49万、Apache-2.0で、広く引用される6万という数字と矛盾する。' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'n8nリポジトリ', description: 'スター数と、Sustainable Use Licenseに対応する非標準ライセンスの表示。' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'LangGraph Platform 料金', description: 'Developer・Plus・Enterpriseの各層、トレースの枠、席あたりの価格。' },
-          { url: 'https://www.crewai.com/pricing', title: 'CrewAI 料金', description: '月50実行の無料Basicプランと、個別見積のEnterprise。' },
-          { url: 'https://n8n.io/pricing/', title: 'n8n 料金', description: 'Starter・Pro・Business・Enterpriseの各プランと実行回数の枠。' },
-          { url: 'https://n8n.io/affiliates/', title: 'n8n アフィリエイトプログラム', description: '12か月間30％の条件、100ユーロの支払い基準、有料広告の禁止。' },
+        items: [
+          '[LangGraphリポジトリ](https://github.com/langchain-ai/langgraph)：スター数とMITライセンス。2026年8月28日にGitHub APIから取得。',
+          '[CrewAIリポジトリ](https://github.com/crewAIInc/crewAI)：スター数とMITライセンス。',
+          '[Microsoft AutoGenリポジトリ](https://github.com/microsoft/autogen)：メンテナンスモードの告知、Microsoft Agent Frameworkへの案内、LICENSEとLICENSE-CODEの二つのファイル。',
+          '[Microsoft Agent Frameworkリポジトリ](https://github.com/microsoft/agent-framework)：スター数、MITライセンス、.NET・Python・Go対応、2026年8月28日のPython 1.16.0リリース。',
+          '[AG2リポジトリ](https://github.com/ag2ai/ag2)：AutoGenのコミュニティ版フォーク。スター0.49万、Apache-2.0で、広く引用される6万という数字と矛盾する。',
+          '[n8nリポジトリ](https://github.com/n8n-io/n8n)：スター数と、Sustainable Use Licenseに対応する非標準ライセンスの表示。',
+          '[LangGraph Platform 料金](https://www.langchain.com/pricing-langgraph-platform)：Developer・Plus・Enterpriseの各層、トレースの枠、席あたりの価格。',
+          '[CrewAI 料金](https://www.crewai.com/pricing)：月50実行の無料Basicプランと、個別見積のEnterprise。',
+          '[n8n 料金](https://n8n.io/pricing/)：Starter・Pro・Business・Enterpriseの各プランと実行回数の枠。',
+          '[n8n アフィリエイトプログラム](https://n8n.io/affiliates/)：12か月間30％の条件、100ユーロの支払い基準、有料広告の禁止。',
         ],
       },
       relatedReading: {
@@ -3696,7 +3666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '构建多步骤 AI 智能体工作流的开发者',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '阅读时长 14 分钟',
     primaryTerm: 'AI 智能体编排框架',
     targetKeywords: [
@@ -4084,21 +4054,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '本节仅为一般性信息，不构成法律建议。请就处理的合法性基础、处理者协议和数据传输规则咨询你的数据保护官或专业律师。' }],
         title: '欧盟、日本与中国的智能体框架',
-        content: '智能体框架决定了你的提示词、工具输出与中间推理会去往何处。因此在三个主要市场，托管还是自托管是合规问题，而不只是运维偏好。',
-        subsections: [
-          {
-            title: '欧盟',
-            content: '智能体工作流通常比单条提示接触更多个人数据，因为随着运行推进，工具调用会不断引入 CRM 记录、工单与文档。在 GDPR 下，整条执行轨迹都属于处理活动，而存储该轨迹的托管追踪服务，若运行在欧盟境外，即构成传输。你需要与所采用的托管层——实践中是 LangSmith 或 n8n Cloud——签订第 28 条下的处理者协议。对于会采取行动而非仅提供建议的智能体，《人工智能法案》还带来第二重考量：Digital Omnibus 将附件三的高风险义务推迟至 2027 年 12 月 2 日，但透明度义务生效更早，而执行具有实际后果动作的智能体，正是这些规则所针对的系统类型。四者都可自托管，从而把执行轨迹留在你自己的边界之内。',
-          },
-          {
-            title: '日本',
-            content: '日本经济产业省的人工智能治理工作推动企业走向可审计的数据路径，而在智能体系统中，可审计性最难做到，因为有意思的行为是跨许多步骤涌现出来的。这为 LangGraph 的显式状态图相对于对话式范式提供了具体论据：可序列化并重放的图本身就是审计凭据，而智能体之间自由的对话只是一份需要解读的记录。如果你同时在境内运行模型，检查点还能留下究竟是哪一状态产生了哪一动作的记录。',
-          },
-          {
-            title: '中国',
-            content: '在《数据安全法》与国家网信办的跨境传输规则之下，智能体系统的暴露面比单次推理调用更广，因为若编排托管在境外，工具输出与中间状态同样会出境。面向中国大陆团队的部署通常要求模型与编排都运行在境内基础设施上。四个框架都支持自托管，因此在这里框架选择的约束反而小于模型选择——参见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。',
-          },
+        content: [
+          '智能体框架决定了你的提示词、工具输出与中间推理会去往何处。因此在三个主要市场，托管还是自托管是合规问题，而不只是运维偏好。',
+          '### 欧盟',
+          '智能体工作流通常比单条提示接触更多个人数据，因为随着运行推进，工具调用会不断引入 CRM 记录、工单与文档。在 GDPR 下，整条执行轨迹都属于处理活动，而存储该轨迹的托管追踪服务，若运行在欧盟境外，即构成传输。你需要与所采用的托管层——实践中是 LangSmith 或 n8n Cloud——签订第 28 条下的处理者协议。对于会采取行动而非仅提供建议的智能体，《人工智能法案》还带来第二重考量：Digital Omnibus 将附件三的高风险义务推迟至 2027 年 12 月 2 日，但透明度义务生效更早，而执行具有实际后果动作的智能体，正是这些规则所针对的系统类型。四者都可自托管，只要所接入的模型和追踪服务也在边界内运行，执行轨迹就留在你自己的边界之内。',
+          '### 日本',
+          '日本经济产业省的人工智能治理工作推动企业走向可审计的数据路径，而在智能体系统中，可审计性最难做到，因为有意思的行为是跨许多步骤涌现出来的。这为 LangGraph 的显式状态图相对于对话式范式提供了具体论据：可序列化并重放的图本身就是审计凭据，而智能体之间自由的对话只是一份需要解读的记录。如果你同时在境内运行模型，检查点还能留下究竟是哪一状态产生了哪一动作的记录。',
+          '### 中国',
+          '在《数据安全法》与国家网信办的跨境传输规则之下，智能体系统的暴露面比单次推理调用更广，因为若编排托管在境外，工具输出与中间状态同样会出境。面向中国大陆团队的部署通常要求模型与编排都运行在境内基础设施上。四个框架都支持自托管，因此在这里框架选择的约束反而小于模型选择——参见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。',
         ],
         note: '在任何要求完整执行轨迹（而不仅是提示词）必须留在本司法辖区内的市场，都应自托管编排层。四者都支持。',
       },
@@ -4169,17 +4134,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '来源',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'LangGraph 代码仓库', description: '星标数与 MIT 许可，于 2026 年 8 月 28 日读取自 GitHub API。' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'CrewAI 代码仓库', description: '星标数与 MIT 许可。' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Microsoft AutoGen 代码仓库', description: '维护模式横幅、指向 Microsoft Agent Framework 的引导，以及 LICENSE 与 LICENSE-CODE 两个文件。' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Microsoft Agent Framework 代码仓库', description: '星标数、MIT 许可、对 .NET、Python 与 Go 的支持，以及 2026 年 8 月 28 日的 Python 1.16.0 版本。' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'AG2 代码仓库', description: 'AutoGen 的社区分支：4.9 千星标与 Apache-2.0 许可，与广为引用的 6 万这一数字相矛盾。' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'n8n 代码仓库', description: '星标数，以及对应 Sustainable Use License 的非标准许可标记。' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'LangGraph Platform 定价', description: 'Developer、Plus 与 Enterprise 各层的追踪额度与按席位价格。' },
-          { url: 'https://www.crewai.com/pricing', title: 'CrewAI 定价', description: '含每月 50 次执行的免费 Basic 套餐，以及定制报价的 Enterprise。' },
-          { url: 'https://n8n.io/pricing/', title: 'n8n 定价', description: 'Starter、Pro、Business 与 Enterprise 各套餐及其执行次数额度。' },
-          { url: 'https://n8n.io/affiliates/', title: 'n8n 联盟计划', description: '12 个月 30% 的条款、100 欧元的支付门槛，以及对付费广告的禁止。' },
+        items: [
+          '[LangGraph 代码仓库](https://github.com/langchain-ai/langgraph)：星标数与 MIT 许可，于 2026 年 8 月 28 日读取自 GitHub API。',
+          '[CrewAI 代码仓库](https://github.com/crewAIInc/crewAI)：星标数与 MIT 许可。',
+          '[Microsoft AutoGen 代码仓库](https://github.com/microsoft/autogen)：维护模式横幅、指向 Microsoft Agent Framework 的引导，以及 LICENSE 与 LICENSE-CODE 两个文件。',
+          '[Microsoft Agent Framework 代码仓库](https://github.com/microsoft/agent-framework)：星标数、MIT 许可、对 .NET、Python 与 Go 的支持，以及 2026 年 8 月 28 日的 Python 1.16.0 版本。',
+          '[AG2 代码仓库](https://github.com/ag2ai/ag2)：AutoGen 的社区分支：4.9 千星标与 Apache-2.0 许可，与广为引用的 6 万这一数字相矛盾。',
+          '[n8n 代码仓库](https://github.com/n8n-io/n8n)：星标数，以及对应 Sustainable Use License 的非标准许可标记。',
+          '[LangGraph Platform 定价](https://www.langchain.com/pricing-langgraph-platform)：Developer、Plus 与 Enterprise 各层的追踪额度与按席位价格。',
+          '[CrewAI 定价](https://www.crewai.com/pricing)：含每月 50 次执行的免费 Basic 套餐，以及定制报价的 Enterprise。',
+          '[n8n 定价](https://n8n.io/pricing/)：Starter、Pro、Business 与 Enterprise 各套餐及其执行次数额度。',
+          '[n8n 联盟计划](https://n8n.io/affiliates/)：12 个月 30% 的条款、100 欧元的支付门槛，以及对付费广告的禁止。',
         ],
       },
       relatedReading: {
@@ -4323,7 +4288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'المطورون الذين يبنون تدفقات وكلاء ذكاء اصطناعي متعددة الخطوات',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: 'قراءة 14 دقيقة',
     primaryTerm: 'إطار تنسيق وكلاء الذكاء الاصطناعي',
     targetKeywords: [
@@ -4639,21 +4604,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'هذا القسم معلومات عامة وليس استشارة قانونية. تحقّق من الأساس القانوني للمعالجة واتفاقيات المعالجين وقواعد نقل البيانات مع مسؤول حماية البيانات لديك أو محامٍ مؤهل.' }],
         title: 'أطر الوكلاء في الاتحاد الأوروبي واليابان والصين',
-        content: 'يحدد إطار الوكلاء إلى أين تذهب موجّهاتك ومخرجات أدواتك واستدلالك الوسيط. وهذا يجعل سؤال الاستضافة لدى مزوّد أم لديك سؤالَ امتثال في ثلاث أسواق كبرى، لا مجرد تفضيل تشغيلي.',
-        subsections: [
-          {
-            title: 'الاتحاد الأوروبي',
-            content: 'تلامس تدفقات الوكلاء عادةً بيانات شخصية أكثر مما يلامسه موجّه مفرد، لأن استدعاءات الأدوات تجلب سجلات إدارة العملاء والتذاكر والمستندات مع تقدّم التشغيل. وبموجب اللائحة العامة لحماية البيانات يُعد هذا الأثر كله معالجة، وخدمة التتبّع المستضافة التي تخزّنه تشكّل نقلًا إن كانت تعمل خارج الاتحاد. وتحتاج إلى عقد معالجة بموجب المادة 28 مع أي طبقة مُدارة تعتمدها — وهي عمليًا LangSmith أو n8n Cloud. ويضيف قانون الذكاء الاصطناعي اعتبارًا ثانيًا للوكلاء الذين يتصرفون لا الذين ينصحون فحسب: فقد أرجأت حزمة Digital Omnibus التزامات الملحق الثالث عالية المخاطر إلى 2 ديسمبر 2027، لكن واجبات الشفافية تحلّ قبل ذلك، والوكيل الذي ينفّذ أفعالًا ذات أثر هو تحديدًا نوع الأنظمة التي تستهدفها تلك القواعد. والأربعة جميعًا قابلة للاستضافة الذاتية، ما يُبقي الأثر داخل نطاقك.',
-          },
-          {
-            title: 'اليابان',
-            content: 'يدفع عمل وزارة الاقتصاد والتجارة والصناعة في حوكمة الذكاء الاصطناعي الشركات اليابانية نحو مسارات بيانات قابلة للتدقيق، وأنظمة الوكلاء هي أصعب المواضع في تحقيق ذلك، لأن السلوك المهم ينشأ عبر خطوات كثيرة. وهذه حجة ملموسة لصالح رسم الحالة الصريح في LangGraph مقابل النمط الحواري: فالرسم الذي يمكن حفظه وإعادة تشغيله أثرٌ للتدقيق، بينما محادثة حرة بين الوكلاء مجرد نص يحتاج إلى تأويل. وإن كنت تشغّل النماذج محليًا أيضًا، فإن نقاط الحفظ تمنحك سجلًا بأي حالة أنتجت أي فعل بالضبط.',
-          },
-          {
-            title: 'الصين',
-            content: 'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني للنقل العابر للحدود، يكون التعرّض في نظام وكلاء أوسع منه في استدعاء استدلال مفرد، لأن مخرجات الأدوات والحالة الوسيطة تغادر البلاد أيضًا إن كان التنسيق مستضافًا في الخارج. وعمليات النشر التي تخدم فرقًا في البر الرئيسي تتطلب عادةً تشغيل النماذج والتنسيق معًا على بنية تحتية محلية. والأطر الأربعة قابلة للاستضافة الذاتية، ما يجعل اختيار الإطار هنا أقل تقييدًا من اختيار النموذج — راجع [تشغيل النماذج اللغوية المحلية في الصين](/ar/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'يحدد إطار الوكلاء إلى أين تذهب موجّهاتك ومخرجات أدواتك واستدلالك الوسيط. وهذا يجعل سؤال الاستضافة لدى مزوّد أم لديك سؤالَ امتثال في ثلاث أسواق كبرى، لا مجرد تفضيل تشغيلي.',
+          '### الاتحاد الأوروبي',
+          'تلامس تدفقات الوكلاء عادةً بيانات شخصية أكثر مما يلامسه موجّه مفرد، لأن استدعاءات الأدوات تجلب سجلات إدارة العملاء والتذاكر والمستندات مع تقدّم التشغيل. وبموجب اللائحة العامة لحماية البيانات يُعد هذا الأثر كله معالجة، وخدمة التتبّع المستضافة التي تخزّنه تشكّل نقلًا إن كانت تعمل خارج الاتحاد. وتحتاج إلى عقد معالجة بموجب المادة 28 مع أي طبقة مُدارة تعتمدها — وهي عمليًا LangSmith أو n8n Cloud. ويضيف قانون الذكاء الاصطناعي اعتبارًا ثانيًا للوكلاء الذين يتصرفون لا الذين ينصحون فحسب: فقد أرجأت حزمة Digital Omnibus التزامات الملحق الثالث عالية المخاطر إلى 2 ديسمبر 2027، لكن واجبات الشفافية تحلّ قبل ذلك، والوكيل الذي ينفّذ أفعالًا ذات أثر هو تحديدًا نوع الأنظمة التي تستهدفها تلك القواعد. والأربعة جميعًا قابلة للاستضافة الذاتية، ما يُبقي الأثر داخل نطاقك، بشرط أن تعمل النماذج وخدمة التتبع المتصلة داخله أيضًا.',
+          '### اليابان',
+          'يدفع عمل وزارة الاقتصاد والتجارة والصناعة في حوكمة الذكاء الاصطناعي الشركات اليابانية نحو مسارات بيانات قابلة للتدقيق، وأنظمة الوكلاء هي أصعب المواضع في تحقيق ذلك، لأن السلوك المهم ينشأ عبر خطوات كثيرة. وهذه حجة ملموسة لصالح رسم الحالة الصريح في LangGraph مقابل النمط الحواري: فالرسم الذي يمكن حفظه وإعادة تشغيله أثرٌ للتدقيق، بينما محادثة حرة بين الوكلاء مجرد نص يحتاج إلى تأويل. وإن كنت تشغّل النماذج محليًا أيضًا، فإن نقاط الحفظ تمنحك سجلًا بأي حالة أنتجت أي فعل بالضبط.',
+          '### الصين',
+          'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني للنقل العابر للحدود، يكون التعرّض في نظام وكلاء أوسع منه في استدعاء استدلال مفرد، لأن مخرجات الأدوات والحالة الوسيطة تغادر البلاد أيضًا إن كان التنسيق مستضافًا في الخارج. وعمليات النشر التي تخدم فرقًا في البر الرئيسي تتطلب عادةً تشغيل النماذج والتنسيق معًا على بنية تحتية محلية. والأطر الأربعة قابلة للاستضافة الذاتية، ما يجعل اختيار الإطار هنا أقل تقييدًا من اختيار النموذج — راجع [تشغيل النماذج اللغوية المحلية في الصين](/ar/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'استضِف طبقة التنسيق ذاتيًا في أي سوق يتعيّن فيه أن يبقى أثر التشغيل الكامل، لا الموجّه وحده، داخل ولايتك القضائية. والأربعة تدعم ذلك.',
       },
@@ -4723,17 +4683,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'مستودع LangGraph', description: 'عدد النجوم ورخصة MIT، قُرئا من واجهة GitHub البرمجية في 28 أغسطس 2026.' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'مستودع CrewAI', description: 'عدد النجوم ورخصة MIT.' },
-          { url: 'https://github.com/microsoft/autogen', title: 'مستودع Microsoft AutoGen', description: 'لافتة وضع الصيانة، والإحالة إلى Microsoft Agent Framework، وملفا LICENSE وLICENSE-CODE.' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'مستودع Microsoft Agent Framework', description: 'عدد النجوم ورخصة MIT ودعم ‎.NET وPython وGo، وإصدار Python 1.16.0 في 28 أغسطس 2026.' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'مستودع AG2', description: 'النسخة المتفرعة المجتمعية من AutoGen: 4.9 ألف نجمة ورخصة Apache-2.0، بما يناقض رقم الستين ألفًا الشائع.' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'مستودع n8n', description: 'عدد النجوم وعلامة الرخصة غير القياسية المقابلة لرخصة Sustainable Use License.' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'أسعار LangGraph Platform', description: 'باقات Developer وPlus وEnterprise مع حصص الآثار والسعر لكل مقعد.' },
-          { url: 'https://www.crewai.com/pricing', title: 'أسعار CrewAI', description: 'باقة Basic المجانية بخمسين تنفيذًا شهريًا وأسعار Enterprise المخصصة.' },
-          { url: 'https://n8n.io/pricing/', title: 'أسعار n8n', description: 'باقات Starter وPro وBusiness وEnterprise مع حصص التنفيذات.' },
-          { url: 'https://n8n.io/affiliates/', title: 'برنامج عمولة n8n', description: 'شروط 30% لمدة 12 شهرًا، وعتبة الصرف البالغة 100 يورو، ومنع الإعلانات المدفوعة.' },
+        items: [
+          '[مستودع LangGraph](https://github.com/langchain-ai/langgraph) — عدد النجوم ورخصة MIT، قُرئا من واجهة GitHub البرمجية في 28 أغسطس 2026.',
+          '[مستودع CrewAI](https://github.com/crewAIInc/crewAI) — عدد النجوم ورخصة MIT.',
+          '[مستودع Microsoft AutoGen](https://github.com/microsoft/autogen) — لافتة وضع الصيانة، والإحالة إلى Microsoft Agent Framework، وملفا LICENSE وLICENSE-CODE.',
+          '[مستودع Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — عدد النجوم ورخصة MIT ودعم ‎.NET وPython وGo، وإصدار Python 1.16.0 في 28 أغسطس 2026.',
+          '[مستودع AG2](https://github.com/ag2ai/ag2) — النسخة المتفرعة المجتمعية من AutoGen: 4.9 ألف نجمة ورخصة Apache-2.0، بما يناقض رقم الستين ألفًا الشائع.',
+          '[مستودع n8n](https://github.com/n8n-io/n8n) — عدد النجوم وعلامة الرخصة غير القياسية المقابلة لرخصة Sustainable Use License.',
+          '[أسعار LangGraph Platform](https://www.langchain.com/pricing-langgraph-platform) — باقات Developer وPlus وEnterprise مع حصص الآثار والسعر لكل مقعد.',
+          '[أسعار CrewAI](https://www.crewai.com/pricing) — باقة Basic المجانية بخمسين تنفيذًا شهريًا وأسعار Enterprise المخصصة.',
+          '[أسعار n8n](https://n8n.io/pricing/) — باقات Starter وPro وBusiness وEnterprise مع حصص التنفيذات.',
+          '[برنامج عمولة n8n](https://n8n.io/affiliates/) — شروط 30% لمدة 12 شهرًا، وعتبة الصرف البالغة 100 يورو، ومنع الإعلانات المدفوعة.',
         ],
       },
       relatedReading: {
@@ -4869,7 +4829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '여러 단계의 AI 에이전트 워크플로를 구축하는 개발자',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '읽는 데 14분',
     primaryTerm: 'AI 에이전트 오케스트레이션 프레임워크',
     targetKeywords: [
@@ -5185,21 +5145,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '이 섹션은 일반적인 정보이며 법률 자문이 아닙니다. 처리의 법적 근거, 처리자 계약, 이전 규정은 데이터 보호 책임자나 자격을 갖춘 변호사와 확인하세요.' }],
         title: 'EU·일본·중국에서의 에이전트 프레임워크',
-        content: '에이전트 프레임워크는 프롬프트와 도구 출력, 중간 추론이 어디로 가는지를 결정합니다. 그래서 호스팅형이냐 자체 호스팅이냐는 주요 세 시장에서 운영 취향이 아니라 컴플라이언스 문제가 됩니다.',
-        subsections: [
-          {
-            title: '유럽연합',
-            content: '에이전트 워크플로는 실행이 진행되면서 도구 호출이 CRM 레코드와 티켓, 문서를 끌어오기 때문에 단일 프롬프트보다 더 많은 개인정보에 닿는 경향이 있습니다. GDPR에서는 그 전체 실행 기록이 처리에 해당하며, 그것을 저장하는 호스팅형 추적 서비스가 EU 밖에서 운영된다면 이전에 해당합니다. 채택하는 관리형 계층, 실무적으로는 LangSmith나 n8n Cloud와 제28조에 따른 처리자 계약이 필요합니다. 조언이 아니라 행동하는 에이전트에는 AI법이 두 번째 고려사항을 더합니다. Digital Omnibus가 부속서 III의 고위험 의무를 2027년 12월 2일로 미뤘지만 투명성 의무는 그보다 먼저 도래하며, 결과를 낳는 행동을 수행하는 에이전트야말로 그 규정이 겨냥하는 유형입니다. 넷 다 자체 호스팅이 가능해 실행 기록을 자사 경계 안에 둘 수 있습니다.',
-          },
-          {
-            title: '일본',
-            content: '경제산업성의 AI 거버넌스 작업은 일본 기업을 감사 가능한 데이터 경로로 이끌고, 에이전트 시스템은 흥미로운 동작이 여러 단계에 걸쳐 창발하기 때문에 감사 가능성이 가장 어려운 영역입니다. 이는 대화형 방식에 맞서 LangGraph의 명시적 상태 그래프를 지지하는 구체적 논거입니다. 직렬화해 재생할 수 있는 그래프는 그 자체가 감사 산출물이지만, 에이전트 간 자유로운 대화는 해석이 필요한 기록일 뿐입니다. 모델까지 국내에서 돌린다면 체크포인트는 어떤 상태가 어떤 행동을 낳았는지에 대한 기록을 남겨줍니다.',
-          },
-          {
-            title: '중국',
-            content: '데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서, 에이전트 시스템의 노출 범위는 단일 추론 호출보다 넓습니다. 오케스트레이션이 해외에 호스팅되어 있으면 도구 출력과 중간 상태도 국외로 나가기 때문입니다. 중국 본토 팀을 대상으로 하는 배포는 대개 모델과 오케스트레이션 모두 국내 인프라에서 실행할 것을 요구합니다. 네 프레임워크 모두 자체 호스팅이 가능하므로 여기서는 프레임워크 선택이 모델 선택보다 덜 제약적입니다 — [중국에서 로컬 LLM 운영하기](/ko/local-llms/deepseek-local-china-data-privacy-2026)를 참고하세요.',
-          },
+        content: [
+          '에이전트 프레임워크는 프롬프트와 도구 출력, 중간 추론이 어디로 가는지를 결정합니다. 그래서 호스팅형이냐 자체 호스팅이냐는 주요 세 시장에서 운영 취향이 아니라 컴플라이언스 문제가 됩니다.',
+          '### 유럽연합',
+          '에이전트 워크플로는 실행이 진행되면서 도구 호출이 CRM 레코드와 티켓, 문서를 끌어오기 때문에 단일 프롬프트보다 더 많은 개인정보에 닿는 경향이 있습니다. GDPR에서는 그 전체 실행 기록이 처리에 해당하며, 그것을 저장하는 호스팅형 추적 서비스가 EU 밖에서 운영된다면 이전에 해당합니다. 채택하는 관리형 계층, 실무적으로는 LangSmith나 n8n Cloud와 제28조에 따른 처리자 계약이 필요합니다. 조언이 아니라 행동하는 에이전트에는 AI법이 두 번째 고려사항을 더합니다. Digital Omnibus가 부속서 III의 고위험 의무를 2027년 12월 2일로 미뤘지만 투명성 의무는 그보다 먼저 도래하며, 결과를 낳는 행동을 수행하는 에이전트야말로 그 규정이 겨냥하는 유형입니다. 넷 다 자체 호스팅이 가능해 연결하는 모델과 트레이싱도 경계 안에서 실행한다면 실행 기록을 자사 경계 안에 둘 수 있습니다.',
+          '### 일본',
+          '경제산업성의 AI 거버넌스 작업은 일본 기업을 감사 가능한 데이터 경로로 이끌고, 에이전트 시스템은 흥미로운 동작이 여러 단계에 걸쳐 창발하기 때문에 감사 가능성이 가장 어려운 영역입니다. 이는 대화형 방식에 맞서 LangGraph의 명시적 상태 그래프를 지지하는 구체적 논거입니다. 직렬화해 재생할 수 있는 그래프는 그 자체가 감사 산출물이지만, 에이전트 간 자유로운 대화는 해석이 필요한 기록일 뿐입니다. 모델까지 국내에서 돌린다면 체크포인트는 어떤 상태가 어떤 행동을 낳았는지에 대한 기록을 남겨줍니다.',
+          '### 중국',
+          '데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서, 에이전트 시스템의 노출 범위는 단일 추론 호출보다 넓습니다. 오케스트레이션이 해외에 호스팅되어 있으면 도구 출력과 중간 상태도 국외로 나가기 때문입니다. 중국 본토 팀을 대상으로 하는 배포는 대개 모델과 오케스트레이션 모두 국내 인프라에서 실행할 것을 요구합니다. 네 프레임워크 모두 자체 호스팅이 가능하므로 여기서는 프레임워크 선택이 모델 선택보다 덜 제약적입니다 — [중국에서 로컬 LLM 운영하기](/ko/local-llms/deepseek-local-china-data-privacy-2026)를 참고하세요.',
         ],
         note: '프롬프트만이 아니라 전체 실행 기록이 자국 관할 안에 머물러야 하는 시장이라면 오케스트레이션을 자체 호스팅하세요. 넷 다 지원합니다.',
       },
@@ -5270,17 +5225,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://github.com/langchain-ai/langgraph', title: 'LangGraph 저장소', description: '별 개수와 MIT 라이선스. 2026년 8월 28일 GitHub API에서 확인.' },
-          { url: 'https://github.com/crewAIInc/crewAI', title: 'CrewAI 저장소', description: '별 개수와 MIT 라이선스.' },
-          { url: 'https://github.com/microsoft/autogen', title: 'Microsoft AutoGen 저장소', description: '유지보수 모드 배너, Microsoft Agent Framework로의 안내, LICENSE와 LICENSE-CODE 두 파일.' },
-          { url: 'https://github.com/microsoft/agent-framework', title: 'Microsoft Agent Framework 저장소', description: '별 개수, MIT 라이선스, .NET·Python·Go 지원, 2026년 8월 28일 Python 1.16.0 배포.' },
-          { url: 'https://github.com/ag2ai/ag2', title: 'AG2 저장소', description: 'AutoGen의 커뮤니티 포크: 별 4.9천과 Apache-2.0 라이선스로, 널리 인용되는 6만이라는 수치와 배치됨.' },
-          { url: 'https://github.com/n8n-io/n8n', title: 'n8n 저장소', description: '별 개수와 Sustainable Use License에 대응하는 비표준 라이선스 표시.' },
-          { url: 'https://www.langchain.com/pricing-langgraph-platform', title: 'LangGraph Platform 가격', description: 'Developer·Plus·Enterprise 등급의 트레이스 할당량과 좌석당 가격.' },
-          { url: 'https://www.crewai.com/pricing', title: 'CrewAI 가격', description: '월 50회 실행이 포함된 무료 Basic 요금제와 맞춤 견적 Enterprise.' },
-          { url: 'https://n8n.io/pricing/', title: 'n8n 가격', description: 'Starter·Pro·Business·Enterprise 요금제와 실행 횟수 할당량.' },
-          { url: 'https://n8n.io/affiliates/', title: 'n8n 제휴 프로그램', description: '12개월 30% 조건, 100유로 지급 기준, 유료 광고 금지.' },
+        items: [
+          '[LangGraph 저장소](https://github.com/langchain-ai/langgraph) — 별 개수와 MIT 라이선스. 2026년 8월 28일 GitHub API에서 확인.',
+          '[CrewAI 저장소](https://github.com/crewAIInc/crewAI) — 별 개수와 MIT 라이선스.',
+          '[Microsoft AutoGen 저장소](https://github.com/microsoft/autogen) — 유지보수 모드 배너, Microsoft Agent Framework로의 안내, LICENSE와 LICENSE-CODE 두 파일.',
+          '[Microsoft Agent Framework 저장소](https://github.com/microsoft/agent-framework) — 별 개수, MIT 라이선스, .NET·Python·Go 지원, 2026년 8월 28일 Python 1.16.0 배포.',
+          '[AG2 저장소](https://github.com/ag2ai/ag2) — AutoGen의 커뮤니티 포크: 별 4.9천과 Apache-2.0 라이선스로, 널리 인용되는 6만이라는 수치와 배치됨.',
+          '[n8n 저장소](https://github.com/n8n-io/n8n) — 별 개수와 Sustainable Use License에 대응하는 비표준 라이선스 표시.',
+          '[LangGraph Platform 가격](https://www.langchain.com/pricing-langgraph-platform) — Developer·Plus·Enterprise 등급의 트레이스 할당량과 좌석당 가격.',
+          '[CrewAI 가격](https://www.crewai.com/pricing) — 월 50회 실행이 포함된 무료 Basic 요금제와 맞춤 견적 Enterprise.',
+          '[n8n 가격](https://n8n.io/pricing/) — Starter·Pro·Business·Enterprise 요금제와 실행 횟수 할당량.',
+          '[n8n 제휴 프로그램](https://n8n.io/affiliates/) — 12개월 30% 조건, 100유로 지급 기준, 유료 광고 금지.',
         ],
       },
       relatedReading: {

@@ -1,0 +1,317 @@
+
+## 2026-12-13 (vs origin/main)
+- In 2026, reasoning-capable models such as Claude Opus 5.5 and OpenAI\'s reasoning models (for example GPT-6.3 Astra) have **built-in reasoning modes** that usually make prompt-level CoT unnecessary — you typically don\'t need to say "think step by step" on these models.
+- It is telling the model to show its work. Made to reason out loud, it can catch some of its own mistakes partway through instead of blurting a confident guess — which is why it helps on maths and logic and adds little for looking up a fact.
+- **2026 evolution:** Built-in reasoning modes (OpenAI GPT-6.3 Astra, Claude adaptive thinking) now automate CoT internally
+- Chain-of-Thought Reasoning Example: Zero-Shot and Few-Shot
+- **A chain-of-thought reasoning example shows the steps between the question and the answer.** The two prompts below can be copied; the answers are illustrative, not the recorded output of a specific model.
+- **Zero-shot prompt:** "A room is booked from 9:40 for three sessions of 35 minutes, with a 10-minute break between sessions. When does the last session end? Let\'s think step by step."
+- **Illustrative answer:** "1) Sessions: 3 × 35 = 105 minutes. 2) Breaks: three sessions have two breaks between them, so 2 × 10 = 20 minutes. 3) Total: 125 minutes, or 2 hours 5 minutes. 4) 9:40 + 2:05 = 11:45. Answer: 11:45."
+- **Few-shot prompt:** "Q: A shop has 4 boxes of 12 pens and sells 17. How many pens are left? A: 4 × 12 = 48 pens. 48 − 17 = 31. The answer is 31. Q: A warehouse has 6 pallets of 24 cans and ships 50. How many cans are left? A:"
+- **Illustrative answer:** "6 × 24 = 144 cans. 144 − 50 = 94. The answer is 94."
+- **In 2026, reasoning-capable models—Claude Opus 5.5, OpenAI\'s reasoning models (for example GPT-6.3 Astra) and Gemini 4 Carbon—have built-in reasoning modes that internalize chain-of-thought automatically.** You usually do not need to add "think step by step" instructions on these models.
+- Summaries on request via API
+- Open weights (MIT); hardware or API costs
+- Reasoning text returned with the answer
+- If you\'re building for cost, use prompt-level CoT on smaller models. If you\'re building for accuracy on hard problems, use GPT-6.3 Astra or Claude adaptive thinking and let the model handle reasoning internally.
+- $4 / $20 per 1M tokens (in / out)
+- Thinking mode returns reasoning text
+- Not equally well. Wei et al. (2022) found that chain-of-thought prompting only gave gains with models of around 100B parameters or more, and that smaller models often wrote fluent but illogical steps. Results vary by model and task, so test small or local models on your own prompts. On frontier mode
+- Yes. Prompt-level CoT increases output tokens because the model writes out its reasoning before the final answer. Built-in reasoning modes (Claude adaptive thinking, OpenAI GPT-6.3 Astra) also spend thinking tokens, which Anthropic and OpenAI bill as output tokens. Test both on your use case to comp
+- Does OpenAI GPT-6.3 Astra require chain-of-thought prompting?
+- Usually not. OpenAI\'s reasoning models, such as GPT-6.3 Astra, have built-in reasoning that activates automatically. You typically do not need to add "think step by step" instructions. Just give GPT-6.3 Astra the problem and set the effort level (low/medium/high/xhigh/max) to control how much reaso
+- Yes, but it depends on the model. On Claude 5 models, the thinking text is hidden by default; you can request a summary through the API. OpenAI does not expose raw reasoning tokens and offers summaries instead. For reasoning you can read in the output, use prompt-level CoT or an open model that stre
+- What is chain-of-thought (CoT) prompting?
+- Chain-of-thought (CoT) prompting asks a language model to write out intermediate reasoning steps before its final answer. Google researchers (Wei et al., 2022) described the method with worked examples in the prompt (few-shot CoT). Kojima et al. (2022) showed that a cue such as "Let\'s think step by
+- Does zero-shot CoT always produce short answers?
+- No. A cue such as "Let\'s think step by step" makes the model write out its reasoning, so the output usually gets longer. Kojima et al. (2022) used a second prompt to extract the short final answer from that reasoning. If you want the result at a glance, ask for a last line that starts with "Answer:
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- Not equally well. Wei et al. (2022) found that chain-of-thought prompting only gave gains with models of around 100B parameters or more, and that smaller models often wrote fluent but illogical steps. Results vary by model and task, so test small or local models on your own prompts. On frontier mode
+- Yes. Prompt-level CoT increases output tokens because the model writes out its reasoning before the final answer. Built-in reasoning modes (Claude adaptive thinking, OpenAI GPT-6.3 Astra) also spend thinking tokens, which Anthropic and OpenAI bill as output tokens. Test both on your use case to comp
+- Does OpenAI GPT-6.3 Astra require chain-of-thought prompting?
+- Usually not. OpenAI\'s reasoning models, such as GPT-6.3 Astra, have built-in reasoning that activates automatically. You typically do not need to add "think step by step" instructions. Just give GPT-6.3 Astra the problem and set the effort level (low/medium/high/xhigh/max) to control how much reaso
+- Yes, but it depends on the model. On Claude 5 models, the thinking text is hidden by default; you can request a summary through the API. OpenAI does not expose raw reasoning tokens and offers summaries instead. For reasoning you can read in the output, use prompt-level CoT or an open model that stre
+- What is chain-of-thought (CoT) prompting?
+- Chain-of-thought (CoT) prompting asks a language model to write out intermediate reasoning steps before its final answer. Google researchers (Wei et al., 2022) described the method with worked examples in the prompt (few-shot CoT). Kojima et al. (2022) showed that a cue such as "Let\'s think step by
+- Does zero-shot CoT always produce short answers?
+- No. A cue such as "Let\'s think step by step" makes the model write out its reasoning, so the output usually gets longer. Kojima et al. (2022) used a second prompt to extract the short final answer from that reasoning. If you want the result at a glance, ask for a last line that starts with "Answer:
+- 2026 haben Reasoning-fähige Modelle wie Claude Opus 5.5 und die Reasoning-Modelle von OpenAI (zum Beispiel GPT-6.3 Astra) **integrierte Thinking-Modi**, die Prompt-Level CoT meist überflüssig machen – Sie müssen bei diesen Modellen in der Regel nicht „denk Schritt für Schritt" sagen.
+- Sie fordern das Modell auf, den Rechenweg zu zeigen. Wer laut denkt, bemerkt manche Fehler unterwegs, statt eine selbstbewusste Vermutung herauszuschießen. Deshalb hilft es bei Mathematik und Logik — und bringt wenig, wenn nur ein Fakt nachzuschlagen ist.
+- **Entwicklung 2026:** Integrierte Reasoning-Modi (OpenAI GPT-6.3 Astra, Claude Adaptive Thinking) automatisieren CoT intern
+- Chain-of-Thought-Reasoning mit Beispiel: Zero-Shot und Few-Shot
+- **Ein Beispiel für Chain-of-Thought-Reasoning zeigt die Schritte zwischen Frage und Antwort.** Die beiden Prompts unten können Sie kopieren; die Antworten dienen der Veranschaulichung und sind keine aufgezeichnete Ausgabe eines bestimmten Modells.
+- **Zero-Shot-Prompt:** „Ein Raum ist ab 9:40 Uhr für drei Sitzungen zu je 35 Minuten gebucht, mit 10 Minuten Pause zwischen den Sitzungen. Wann endet die letzte Sitzung? Denken wir Schritt für Schritt."
+- **Beispielantwort:** „1) Sitzungen: 3 × 35 = 105 Minuten. 2) Pausen: Zwischen drei Sitzungen liegen zwei Pausen, also 2 × 10 = 20 Minuten. 3) Gesamt: 125 Minuten, also 2 Stunden 5 Minuten. 4) 9:40 + 2:05 = 11:45. Antwort: 11:45 Uhr."
+- **Few-Shot-Prompt:** „F: Ein Laden hat 4 Schachteln mit je 12 Stiften und verkauft 17. Wie viele Stifte bleiben? A: 4 × 12 = 48 Stifte. 48 − 17 = 31. Die Antwort ist 31. F: Ein Lager hat 6 Paletten mit je 24 Dosen und verschickt 50. Wie viele Dosen bleiben? A:"
+- **Beispielantwort:** „6 × 24 = 144 Dosen. 144 − 50 = 94. Die Antwort ist 94."
+- **2026 haben Reasoning-fähige Modelle – Claude Opus 5.5, die Reasoning-Modelle von OpenAI (zum Beispiel GPT-6.3 Astra) und Gemini 4 Carbon – integrierte Denkmodi, die Chain-of-Thought automatisch internalisieren.** Auf diesen Modellen müssen Sie in der Regel keine „denk Schritt für Schritt"-Anweisun
+- Zusammenfassung per API auf Wunsch
+- Offene Gewichte (MIT); Hardware- oder API-Kosten
+- Denktext wird mit der Antwort ausgegeben
+- Verwenden Sie für kostenbewusste Systeme Prompt-Level CoT auf kleineren Modellen. Wenn es Ihnen auf Genauigkeit bei schwierigen Problemen ankommt, nutzen Sie GPT-6.3 Astra oder Claude adaptive thinking und lassen das Modell das Denken intern handhaben.
+- 4 $ / 20 $ je 1 Mio. Tokens (Ein-/Ausgabe)
+- Thinking-Modus liefert den Denktext
+- Nicht gleich gut. Wei et al. (2022) stellten fest, dass Chain-of-Thought Prompting nur bei Modellen ab etwa 100 Mrd. Parametern Zugewinne brachte und kleinere Modelle oft flüssige, aber unlogische Schritte schrieben. Die Ergebnisse variieren je nach Modell und Aufgabe, testen Sie kleine oder lokale 
+- Ja. Prompt-Level CoT erhöht die Ausgabe-Tokens, weil das Modell seinen Denkweg vor der Endantwort ausschreibt. Integrierte Reasoning-Modi (Claude Adaptive Thinking, OpenAI GPT-6.3 Astra) verbrauchen zusätzlich Denk-Tokens, die Anthropic und OpenAI wie Ausgabe-Tokens abrechnen. Testen Sie beides an I
+- Muss ich bei OpenAI GPT-6.3 Astra Chain-of-Thought Prompting verwenden?
+- In der Regel nicht. Die Reasoning-Modelle von OpenAI, etwa GPT-6.3 Astra, haben integriertes Thinking, das automatisch aktiviert wird. Meist müssen Sie keine „denk Schritt für Schritt"-Anweisungen hinzufügen. Geben Sie GPT-6.3 Astra einfach das Problem und stellen Sie das Effort Level (low/medium/hi
+- Ja, aber es hängt vom Modell ab. Bei Claude-5-Modellen ist der Thinking-Text standardmäßig ausgeblendet; über die API können Sie eine Zusammenfassung anfordern. OpenAI legt die rohen Reasoning-Tokens nicht offen und bietet stattdessen Zusammenfassungen. Für Denkschritte, die Sie in der Ausgabe lesen
+- Was ist Chain-of-Thought (CoT) Prompting?
+- Chain-of-Thought (CoT) Prompting, auf Deutsch auch Gedankenkette, fordert ein Sprachmodell auf, vor der Endantwort Zwischenschritte auszuschreiben. Forscher von Google (Wei et al., 2022) beschrieben die Methode mit ausgearbeiteten Beispielen im Prompt (Few-Shot CoT). Kojima et al. (2022) zeigten, da
+- Liefert Zero-Shot CoT immer kurze Antworten?
+- Nein. Ein Hinweis wie "Let\'s think step by step" bringt das Modell dazu, seinen Denkweg auszuschreiben, die Ausgabe wird also meist länger. Kojima et al. (2022) holten die kurze Endantwort mit einem zweiten Prompt aus diesem Denkweg. Wenn Sie das Ergebnis auf einen Blick wollen, verlangen Sie eine 
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- Nicht gleich gut. Wei et al. (2022) stellten fest, dass Chain-of-Thought Prompting nur bei Modellen ab etwa 100 Mrd. Parametern Zugewinne brachte und kleinere Modelle oft flüssige, aber unlogische Schritte schrieben. Die Ergebnisse variieren je nach Modell und Aufgabe, testen Sie kleine oder lokale 
+- Ja. Prompt-Level CoT erhöht die Ausgabe-Tokens, weil das Modell seinen Denkweg vor der Endantwort ausschreibt. Integrierte Reasoning-Modi (Claude Adaptive Thinking, OpenAI GPT-6.3 Astra) verbrauchen zusätzlich Denk-Tokens, die Anthropic und OpenAI wie Ausgabe-Tokens abrechnen. Testen Sie beides an I
+- Muss ich bei OpenAI GPT-6.3 Astra Chain-of-Thought Prompting verwenden?
+- In der Regel nicht. Die Reasoning-Modelle von OpenAI, etwa GPT-6.3 Astra, haben integriertes Thinking, das automatisch aktiviert wird. Meist müssen Sie keine „denk Schritt für Schritt"-Anweisungen hinzufügen. Geben Sie GPT-6.3 Astra einfach das Problem und stellen Sie das Effort Level (low/medium/hi
+- Ja, aber es hängt vom Modell ab. Bei Claude-5-Modellen ist der Thinking-Text standardmäßig ausgeblendet; über die API können Sie eine Zusammenfassung anfordern. OpenAI legt die rohen Reasoning-Tokens nicht offen und bietet stattdessen Zusammenfassungen. Für Denkschritte, die Sie in der Ausgabe lesen
+- Was ist Chain-of-Thought (CoT) Prompting?
+- Chain-of-Thought (CoT) Prompting, auf Deutsch auch Gedankenkette, fordert ein Sprachmodell auf, vor der Endantwort Zwischenschritte auszuschreiben. Forscher von Google (Wei et al., 2022) beschrieben die Methode mit ausgearbeiteten Beispielen im Prompt (Few-Shot CoT). Kojima et al. (2022) zeigten, da
+- Liefert Zero-Shot CoT immer kurze Antworten?
+- Nein. Ein Hinweis wie "Let\'s think step by step" bringt das Modell dazu, seinen Denkweg auszuschreiben, die Ausgabe wird also meist länger. Kojima et al. (2022) holten die kurze Endantwort mit einem zweiten Prompt aus diesem Denkweg. Wenn Sie das Ergebnis auf einen Blick wollen, verlangen Sie eine 
+- En 2026, los modelos con capacidad de razonamiento, como Claude Opus 5.5 y los modelos de razonamiento de OpenAI (por ejemplo, GPT-6.3 Astra), tienen **modos de razonamiento integrados** que suelen hacer innecesario el CoT a nivel de prompt; normalmente no necesitas decir "piensa paso a paso" en est
+- Es pedirle al modelo que muestre el desarrollo. Al razonar en voz alta puede detectar algunos errores a mitad de camino en lugar de soltar una conjetura segura; por eso ayuda en matemáticas y lógica y aporta poco para consultar un dato.
+- **Evolución en 2026:** Los modos de razonamiento integrados (OpenAI GPT-6.3 Astra, Claude adaptive thinking) automatizan el CoT internamente
+- Ejemplo de razonamiento de cadena de pensamiento: zero-shot y few-shot
+- **Un ejemplo de razonamiento de cadena de pensamiento muestra los pasos entre la pregunta y la respuesta.** Puedes copiar los dos prompts siguientes; las respuestas son ilustrativas, no la salida registrada de un modelo concreto.
+- **Prompt zero-shot:** "Una sala está reservada desde las 9:40 para tres sesiones de 35 minutos, con una pausa de 10 minutos entre sesiones. ¿A qué hora termina la última? Pensemos paso a paso."
+- **Respuesta ilustrativa:** "1) Sesiones: 3 × 35 = 105 minutos. 2) Pausas: entre tres sesiones hay dos pausas, 2 × 10 = 20 minutos. 3) Total: 125 minutos, es decir, 2 horas y 5 minutos. 4) 9:40 + 2:05 = 11:45. Respuesta: 11:45."
+- **Prompt few-shot:** "P: Una tienda tiene 4 cajas de 12 bolígrafos y vende 17. ¿Cuántos quedan? R: 4 × 12 = 48 bolígrafos. 48 − 17 = 31. La respuesta es 31. P: Un almacén tiene 6 palés de 24 latas y envía 50. ¿Cuántas latas quedan? R:"
+- **Respuesta ilustrativa:** "6 × 24 = 144 latas. 144 − 50 = 94. La respuesta es 94."
+- **En 2026, los modelos con capacidad de razonamiento — Claude Opus 5.5, los modelos de razonamiento de OpenAI (por ejemplo, GPT-6.3 Astra) y Gemini 4 Carbon — tienen modos de razonamiento integrados que internalizan chain-of-thought automáticamente.** Normalmente no necesitas añadir instrucciones "p
+- Resumen vía API si se solicita
+- Pesos abiertos (MIT); costo de hardware o API
+- El texto del razonamiento llega con la respuesta
+- Si construyes pensando en el costo, usa CoT a nivel de prompt en modelos más pequeños. Si construyes para precisión en problemas difíciles, usa GPT-6.3 Astra o Claude adaptive thinking y deja que el modelo gestione el razonamiento internamente.
+- US$ 4 / US$ 20 por 1M de tokens (entrada/salida)
+- El modo de pensamiento devuelve el razonamiento
+- No igual de bien. Wei et al. (2022) observaron que el chain-of-thought prompting solo daba mejoras en modelos de unos 100B parámetros o más, y que los modelos pequeños solían escribir pasos fluidos pero ilógicos. Los resultados varían según el modelo y la tarea, así que prueba los modelos pequeños o
+- Sí. El CoT a nivel de prompt aumenta los tokens de salida porque el modelo escribe el razonamiento antes de la respuesta final. Los modos de razonamiento integrados (Claude adaptive thinking, OpenAI GPT-6.3 Astra) también gastan tokens de pensamiento, que Anthropic y OpenAI facturan como tokens de s
+- ¿OpenAI GPT-6.3 Astra requiere chain-of-thought prompting?
+- Normalmente no. Los modelos de razonamiento de OpenAI, como GPT-6.3 Astra, tienen razonamiento integrado que se activa automáticamente. Normalmente no necesitas añadir instrucciones "piensa paso a paso". Solo dale a GPT-6.3 Astra el problema y establece el nivel de esfuerzo (low/medium/high/xhigh/ma
+- Sí, pero depende del modelo. En los modelos Claude 5, el texto del pensamiento está oculto por defecto; puedes pedir un resumen a través de la API. OpenAI no expone los tokens de razonamiento en bruto y ofrece resúmenes. Para obtener un razonamiento legible en la salida, usa CoT a nivel de prompt o 
+- ¿En qué consiste el chain-of-thought prompting?
+- El chain-of-thought (CoT) prompting, o cadena de pensamiento, consiste en pedir a un modelo de lenguaje que escriba los pasos intermedios de razonamiento antes de la respuesta final. Investigadores de Google (Wei et al., 2022) describieron el método con ejemplos resueltos en el prompt (CoT few-shot)
+- ¿El CoT zero-shot siempre produce respuestas cortas?
+- No. Una indicación como "Let\'s think step by step" hace que el modelo escriba su razonamiento, así que la salida suele alargarse. Kojima et al. (2022) usaron un segundo prompt para extraer la respuesta final breve de ese razonamiento. Si quieres ver el resultado de un vistazo, pide una última línea
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- No igual de bien. Wei et al. (2022) observaron que el chain-of-thought prompting solo daba mejoras en modelos de unos 100B parámetros o más, y que los modelos pequeños solían escribir pasos fluidos pero ilógicos. Los resultados varían según el modelo y la tarea, así que prueba los modelos pequeños o
+- Sí. El CoT a nivel de prompt aumenta los tokens de salida porque el modelo escribe el razonamiento antes de la respuesta final. Los modos de razonamiento integrados (Claude adaptive thinking, OpenAI GPT-6.3 Astra) también gastan tokens de pensamiento, que Anthropic y OpenAI facturan como tokens de s
+- ¿OpenAI GPT-6.3 Astra requiere chain-of-thought prompting?
+- Normalmente no. Los modelos de razonamiento de OpenAI, como GPT-6.3 Astra, tienen razonamiento integrado que se activa automáticamente. Normalmente no necesitas añadir instrucciones "piensa paso a paso". Solo dale a GPT-6.3 Astra el problema y establece el nivel de esfuerzo (low/medium/high/xhigh/ma
+- Sí, pero depende del modelo. En los modelos Claude 5, el texto del pensamiento está oculto por defecto; puedes pedir un resumen a través de la API. OpenAI no expone los tokens de razonamiento en bruto y ofrece resúmenes. Para obtener un razonamiento legible en la salida, usa CoT a nivel de prompt o 
+- ¿En qué consiste el chain-of-thought prompting?
+- El chain-of-thought (CoT) prompting, o cadena de pensamiento, consiste en pedir a un modelo de lenguaje que escriba los pasos intermedios de razonamiento antes de la respuesta final. Investigadores de Google (Wei et al., 2022) describieron el método con ejemplos resueltos en el prompt (CoT few-shot)
+- ¿El CoT zero-shot siempre produce respuestas cortas?
+- No. Una indicación como "Let\'s think step by step" hace que el modelo escriba su razonamiento, así que la salida suele alargarse. Kojima et al. (2022) usaron un segundo prompt para extraer la respuesta final breve de ese razonamiento. Si quieres ver el resultado de un vistazo, pide una última línea
+- في 2026، النماذج القادرة على الاستدلال مثل Claude Opus 5.5 ونماذج الاستدلال من OpenAI (مثل GPT-6.3 Astra) تمتلك **أوضاع استدلال مُدمَجة** تجعل CoT على مستوى التعليمات غير ضروري في الغالب؛ وعادةً لست بحاجة إلى قول "فكِّر خطوةً بخطوة" في هذه النماذج.
+- إنه أن تطلب من النموذج أن يُظهر خطوات حلّه. حين يفكر بصوت مسموع قد يلتقط بعض أخطائه في منتصف الطريق بدل أن يطلق تخميناً واثقاً؛ ولهذا يفيد في الرياضيات والمنطق ولا يضيف الكثير عند البحث عن معلومة.
+- **التطور في 2026:** أوضاع الاستدلال المدمجة (OpenAI GPT-6.3 Astra وClaude adaptive thinking) تؤتمت CoT داخليًا
+- مثال على الاستدلال بسلسلة الأفكار: بدون أمثلة ومع أمثلة
+- **يُظهر مثال سلسلة الأفكار الخطوات بين السؤال والإجابة.** يمكنك نسخ التعليمتين أدناه؛ الإجابات للتوضيح فقط وليست مخرجات مسجَّلة من نموذج محدد.
+- **تعليمة Zero-shot:** «قاعة محجوزة من الساعة 9:40 لثلاث جلسات مدة كل منها 35 دقيقة، مع استراحة 10 دقائق بين الجلسات. متى تنتهي الجلسة الأخيرة؟ لنفكر خطوة بخطوة.»
+- **إجابة توضيحية:** «1) الجلسات: 3 × 35 = 105 دقائق. 2) الاستراحات: بين ثلاث جلسات استراحتان، أي 2 × 10 = 20 دقيقة. 3) المجموع: 125 دقيقة، أي ساعتان و5 دقائق. 4) 9:40 + 2:05 = 11:45. الإجابة: 11:45.»
+- **تعليمة Few-shot:** «س: لدى متجر 4 علب في كل منها 12 قلمًا وباع 17 قلمًا. كم قلمًا بقي؟ ج: 4 × 12 = 48 قلمًا. 48 − 17 = 31. الإجابة 31. س: لدى مستودع 6 منصات على كل منها 24 عبوة وشحن 50 عبوة. كم عبوة بقيت؟ ج:»
+- **إجابة توضيحية:** «6 × 24 = 144 عبوة. 144 − 50 = 94. الإجابة 94.»
+- **في 2026، النماذج القادرة على الاستدلال — Claude Opus 5.5 ونماذج الاستدلال من OpenAI (مثل GPT-6.3 Astra) وGemini 4 Carbon — تمتلك أوضاع استدلال مُدمَجة تُدخِل سلسلة الأفكار تلقائيًا.** لست بحاجة عادةً إلى إضافة تعليمات "فكِّر خطوةً بخطوة" في هذه النماذج.
+- أوزان مفتوحة (MIT)؛ تكاليف العتاد أو API
+- يُعاد نص الاستدلال مع الإجابة
+- إذا كنت تبني مع مراعاة التكلفة، استخدم CoT على مستوى التعليمات في النماذج الأصغر. إذا كنت تبني للدقة في المشكلات الصعبة، استخدم GPT-6.3 Astra أو Claude adaptive thinking ودع النموذج يُدير الاستدلال داخليًا.
+- 4 $ / 20 $ لكل مليون رمز (إدخال/إخراج)
+- وضع التفكير يعيد نص الاستدلال
+- ليس بالقدر نفسه. وجد Wei وآخرون (2022) أن توجيه سلسلة الأفكار لم يحقق مكاسب إلا في النماذج التي تبلغ نحو 100B معامل فأكثر، وأن النماذج الأصغر كثيرًا ما كتبت خطوات سلسة لكنها غير منطقية. تتفاوت النتائج بحسب النموذج والمهمة، فاختبر النماذج الصغيرة أو المحلية بتعليماتك الخاصة. وفي النماذج المتقدمة ذات 
+- نعم. يزيد CoT على مستوى التعليمات رموز الإخراج لأن النموذج يكتب استدلاله قبل الإجابة النهائية. كما تستهلك أوضاع الاستدلال المدمجة (Claude adaptive thinking وOpenAI GPT-6.3 Astra) رموز تفكير تحتسبها Anthropic وOpenAI بسعر رموز الإخراج. اختبر الخيارين على حالتك لمقارنة التكلفة بالدقة.
+- هل يتطلب OpenAI GPT-6.3 Astra توجيه سلسلة الأفكار؟
+- عادةً لا. نماذج الاستدلال من OpenAI، مثل GPT-6.3 Astra، تمتلك استدلالًا مُدمَجًا يُفعَّل تلقائيًا. عادةً لست بحاجة إلى إضافة تعليمات "فكِّر خطوةً بخطوة". فقط أعطِه المشكلة وحدِّد مستوى الجهد (low/medium/high/xhigh/max) للتحكم في حجم ميزانية الاستدلال المُنفَق.
+- نعم، لكن ذلك يعتمد على النموذج. في نماذج Claude 5 يكون نص التفكير مخفيًا افتراضيًا، ويمكنك طلب ملخص له عبر API. أما OpenAI فلا تكشف رموز الاستدلال الخام وتقدم ملخصات بدلًا منها. وللحصول على استدلال يمكن قراءته في المخرجات استخدم CoT على مستوى التعليمات أو نموذجًا مفتوحًا يعرض استدلاله مثل DeepSeek-V
+- ما هو توجيه سلسلة الأفكار (CoT)؟
+- توجيه سلسلة الأفكار (CoT) يطلب من النموذج اللغوي أن يكتب خطوات الاستدلال الوسيطة قبل إجابته النهائية. وصف باحثون من Google الطريقة (Wei et al., 2022) باستخدام أمثلة محلولة داخل التعليمات (few-shot). وأظهر Kojima et al. (2022) أن عبارة مثل "Let\'s think step by step" تعمل أيضًا دون أمثلة (zero-shot).
+- هل ينتج CoT بدون أمثلة دائمًا إجابات قصيرة؟
+- لا. عبارة مثل "Let\'s think step by step" تجعل النموذج يكتب استدلاله، لذا تصبح المخرجات أطول عادةً. وقد استخدم Kojima et al. (2022) تعليمة ثانية لاستخراج الإجابة النهائية القصيرة من ذلك الاستدلال. إذا أردت رؤية النتيجة بسرعة فاطلب سطرًا أخيرًا يبدأ بكلمة «الإجابة:».
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- ليس بالقدر نفسه. وجد Wei وآخرون (2022) أن توجيه سلسلة الأفكار لم يحقق مكاسب إلا في النماذج التي تبلغ نحو 100B معامل فأكثر، وأن النماذج الأصغر كثيرًا ما كتبت خطوات سلسة لكنها غير منطقية. تتفاوت النتائج بحسب النموذج والمهمة، فاختبر النماذج الصغيرة أو المحلية بتعليماتك الخاصة. وفي النماذج المتقدمة ذات 
+- نعم. يزيد CoT على مستوى التعليمات رموز الإخراج لأن النموذج يكتب استدلاله قبل الإجابة النهائية. كما تستهلك أوضاع الاستدلال المدمجة (Claude adaptive thinking وOpenAI GPT-6.3 Astra) رموز تفكير تحتسبها Anthropic وOpenAI بسعر رموز الإخراج. اختبر الخيارين على حالتك لمقارنة التكلفة بالدقة.
+- هل يتطلب OpenAI GPT-6.3 Astra توجيه سلسلة الأفكار؟
+- عادةً لا. نماذج الاستدلال من OpenAI، مثل GPT-6.3 Astra، تمتلك استدلالًا مُدمَجًا يُفعَّل تلقائيًا. عادةً لست بحاجة إلى إضافة تعليمات "فكِّر خطوةً بخطوة". فقط أعطِه المشكلة وحدِّد مستوى الجهد (low/medium/high/xhigh/max) للتحكم في حجم ميزانية الاستدلال المُنفَق.
+- نعم، لكن ذلك يعتمد على النموذج. في نماذج Claude 5 يكون نص التفكير مخفيًا افتراضيًا، ويمكنك طلب ملخص له عبر API. أما OpenAI فلا تكشف رموز الاستدلال الخام وتقدم ملخصات بدلًا منها. وللحصول على استدلال يمكن قراءته في المخرجات استخدم CoT على مستوى التعليمات أو نموذجًا مفتوحًا يعرض استدلاله مثل DeepSeek-V
+- ما هو توجيه سلسلة الأفكار (CoT)؟
+- توجيه سلسلة الأفكار (CoT) يطلب من النموذج اللغوي أن يكتب خطوات الاستدلال الوسيطة قبل إجابته النهائية. وصف باحثون من Google الطريقة (Wei et al., 2022) باستخدام أمثلة محلولة داخل التعليمات (few-shot). وأظهر Kojima et al. (2022) أن عبارة مثل "Let\'s think step by step" تعمل أيضًا دون أمثلة (zero-shot).
+- هل ينتج CoT بدون أمثلة دائمًا إجابات قصيرة؟
+- لا. عبارة مثل "Let\'s think step by step" تجعل النموذج يكتب استدلاله، لذا تصبح المخرجات أطول عادةً. وقد استخدم Kojima et al. (2022) تعليمة ثانية لاستخراج الإجابة النهائية القصيرة من ذلك الاستدلال. إذا أردت رؤية النتيجة بسرعة فاطلب سطرًا أخيرًا يبدأ بكلمة «الإجابة:».
+- Em 2026, modelos com capacidade de raciocínio, como o Claude Opus 5.5 e os modelos de raciocínio da OpenAI (por exemplo, GPT-6.3 Astra), têm **modos de raciocínio integrados** que costumam tornar o CoT no nível do prompt desnecessário; em geral, você não precisa dizer "pense passo a passo" nesses mo
+- É pedir que o modelo mostre a conta. Raciocinando em voz alta, ele pode pegar alguns dos próprios erros no meio do caminho em vez de soltar um palpite confiante — por isso ajuda em matemática e lógica e acrescenta pouco para consultar um fato.
+- **Evolução em 2026:** Os modos de raciocínio integrados (OpenAI GPT-6.3 Astra, Claude adaptive thinking) automatizam o CoT internamente
+- O raciocínio chain-of-thought ajuda um agente que chama ferramentas a se manter confiável em tarefas de várias etapas. Para um conjunto local de agentes em que um modelo com CoT consulta bancos de dados e edita arquivos, veja [Agentes de IA local com MCP](/pt/power-local-llm/local-ai-agents-with-mcp
+- Exemplo de raciocínio em cadeia de pensamento: zero-shot e few-shot
+- **Um exemplo de raciocínio em cadeia de pensamento mostra os passos entre a pergunta e a resposta.** Você pode copiar os dois prompts abaixo; as respostas são ilustrativas, não a saída registrada de um modelo específico.
+- **Prompt zero-shot:** "Uma sala está reservada a partir das 9h40 para três sessões de 35 minutos, com intervalo de 10 minutos entre as sessões. A que horas termina a última? Vamos pensar passo a passo."
+- **Resposta ilustrativa:** "1) Sessões: 3 × 35 = 105 minutos. 2) Intervalos: três sessões têm dois intervalos entre elas, 2 × 10 = 20 minutos. 3) Total: 125 minutos, ou 2 horas e 5 minutos. 4) 9h40 + 2h05 = 11h45. Resposta: 11h45."
+- **Prompt few-shot:** "P: Uma loja tem 4 caixas com 12 canetas e vende 17. Quantas sobram? R: 4 × 12 = 48 canetas. 48 − 17 = 31. A resposta é 31. P: Um depósito tem 6 paletes com 24 latas e envia 50. Quantas latas sobram? R:"
+- **Resposta ilustrativa:** "6 × 24 = 144 latas. 144 − 50 = 94. A resposta é 94."
+- **Em 2026, modelos com capacidade de raciocínio — Claude Opus 5.5, os modelos de raciocínio da OpenAI (por exemplo, GPT-6.3 Astra) e Gemini 4 Carbon — têm modos de raciocínio integrados que internalizam chain-of-thought automaticamente.** Em geral, você não precisa adicionar instruções "pense passo 
+- Resumo via API quando solicitado
+- Pesos abertos (MIT); custo de hardware ou API
+- O texto do raciocínio vem com a resposta
+- Se você está construindo pensando no custo, use CoT no nível do prompt em modelos menores. Se está construindo para precisão em problemas difíceis, use GPT-6.3 Astra ou Claude adaptive thinking e deixe o modelo gerenciar o raciocínio internamente.
+- US$ 4 / US$ 20 por 1M de tokens (entrada/saída)
+- O modo de pensamento devolve o raciocínio
+- Não igualmente bem. Wei et al. (2022) observaram que o chain-of-thought prompting só trazia ganhos em modelos com cerca de 100B de parâmetros ou mais, e que modelos menores muitas vezes escreviam passos fluentes, mas ilógicos. Os resultados variam conforme o modelo e a tarefa, então teste modelos pe
+- Sim. O CoT no nível do prompt aumenta os tokens de saída porque o modelo escreve o raciocínio antes da resposta final. Os modos de raciocínio integrados (Claude adaptive thinking, OpenAI GPT-6.3 Astra) também gastam tokens de pensamento, que Anthropic e OpenAI cobram como tokens de saída. Teste os d
+- O OpenAI GPT-6.3 Astra requer chain-of-thought prompting?
+- Em geral, não. Os modelos de raciocínio da OpenAI, como GPT-6.3 Astra, têm raciocínio integrado que se ativa automaticamente. Em geral, você não precisa adicionar instruções "pense passo a passo". Basta dar a GPT-6.3 Astra o problema e definir o nível de esforço (low/medium/high/xhigh/max).
+- Sim, mas depende do modelo. Nos modelos Claude 5, o texto do pensamento fica oculto por padrão; você pode pedir um resumo pela API. A OpenAI não expõe os tokens de raciocínio brutos e oferece resumos. Para ter um raciocínio legível na saída, use CoT no nível do prompt ou um modelo aberto que emita s
+- O que é chain-of-thought (CoT) prompting?
+- Chain-of-thought (CoT) prompting, ou cadeia de pensamento, pede que um modelo de linguagem escreva os passos intermediários do raciocínio antes da resposta final. Pesquisadores do Google (Wei et al., 2022) descreveram o método com exemplos resolvidos no prompt (CoT few-shot). Kojima et al. (2022) mo
+- O CoT zero-shot sempre produz respostas curtas?
+- Não. Uma instrução como "Let\'s think step by step" faz o modelo escrever o raciocínio, então a saída costuma ficar mais longa. Kojima et al. (2022) usaram um segundo prompt para extrair a resposta final curta desse raciocínio. Se você quer ver o resultado de relance, peça uma última linha que comec
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- Não igualmente bem. Wei et al. (2022) observaram que o chain-of-thought prompting só trazia ganhos em modelos com cerca de 100B de parâmetros ou mais, e que modelos menores muitas vezes escreviam passos fluentes, mas ilógicos. Os resultados variam conforme o modelo e a tarefa, então teste modelos pe
+- Sim. O CoT no nível do prompt aumenta os tokens de saída porque o modelo escreve o raciocínio antes da resposta final. Os modos de raciocínio integrados (Claude adaptive thinking, OpenAI GPT-6.3 Astra) também gastam tokens de pensamento, que Anthropic e OpenAI cobram como tokens de saída. Teste os d
+- O OpenAI GPT-6.3 Astra requer chain-of-thought prompting?
+- Em geral, não. Os modelos de raciocínio da OpenAI, como GPT-6.3 Astra, têm raciocínio integrado que se ativa automaticamente. Em geral, você não precisa adicionar instruções "pense passo a passo". Basta dar a GPT-6.3 Astra o problema e definir o nível de esforço (low/medium/high/xhigh/max).
+- Sim, mas depende do modelo. Nos modelos Claude 5, o texto do pensamento fica oculto por padrão; você pode pedir um resumo pela API. A OpenAI não expõe os tokens de raciocínio brutos e oferece resumos. Para ter um raciocínio legível na saída, use CoT no nível do prompt ou um modelo aberto que emita s
+- O que é chain-of-thought (CoT) prompting?
+- Chain-of-thought (CoT) prompting, ou cadeia de pensamento, pede que um modelo de linguagem escreva os passos intermediários do raciocínio antes da resposta final. Pesquisadores do Google (Wei et al., 2022) descreveram o método com exemplos resolvidos no prompt (CoT few-shot). Kojima et al. (2022) mo
+- O CoT zero-shot sempre produz respostas curtas?
+- Não. Uma instrução como "Let\'s think step by step" faz o modelo escrever o raciocínio, então a saída costuma ficar mais longa. Kojima et al. (2022) usaram um segundo prompt para extrair a resposta final curta desse raciocínio. Se você quer ver o resultado de relance, peça uma última linha que comec
+- En 2026, les modèles dotés de capacités de raisonnement, comme Claude Opus 5.5 et les modèles de raisonnement d\'OpenAI (par exemple GPT-6.3 Astra), disposent de **modes de raisonnement intégrés** qui rendent le CoT au niveau du prompt le plus souvent inutile – en général, vous n\'avez pas besoin de
+- C\'est demander au modèle de montrer son raisonnement. En réfléchissant à voix haute, il peut repérer certaines de ses erreurs en cours de route au lieu de lâcher une supposition assurée : d\'où son utilité en maths et en logique, et son faible apport pour retrouver un fait.
+- **Évolution en 2026 :** Les modes de raisonnement intégrés (OpenAI GPT-6.3 Astra, Claude adaptive thinking) automatisent le CoT en interne
+- Exemple de raisonnement en chaîne de pensée : zero-shot et few-shot
+- **Un exemple de raisonnement en chaîne de pensée montre les étapes entre la question et la réponse.** Vous pouvez copier les deux prompts ci-dessous ; les réponses sont illustratives et ne sont pas la sortie enregistrée d\'un modèle précis.
+- **Prompt zero-shot :** « Une salle est réservée à partir de 9 h 40 pour trois sessions de 35 minutes, avec 10 minutes de pause entre les sessions. À quelle heure finit la dernière ? Raisonnons étape par étape. »
+- **Réponse illustrative :** « 1) Sessions : 3 × 35 = 105 minutes. 2) Pauses : trois sessions sont séparées par deux pauses, soit 2 × 10 = 20 minutes. 3) Total : 125 minutes, soit 2 h 05. 4) 9 h 40 + 2 h 05 = 11 h 45. Réponse : 11 h 45. »
+- **Prompt few-shot :** « Q : Une boutique a 4 boîtes de 12 stylos et en vend 17. Combien en reste-t-il ? R : 4 × 12 = 48 stylos. 48 − 17 = 31. La réponse est 31. Q : Un entrepôt a 6 palettes de 24 canettes et en expédie 50. Combien en reste-t-il ? R : »
+- **Réponse illustrative :** « 6 × 24 = 144 canettes. 144 − 50 = 94. La réponse est 94. »
+- **En 2026, les modèles dotés de capacités de raisonnement – Claude Opus 5.5, les modèles de raisonnement d\'OpenAI (par exemple GPT-6.3 Astra) et Gemini 4 Carbon – disposent de modes de raisonnement intégrés qui internalisent automatiquement le Chain-of-Thought.** En général, vous n\'avez pas besoin
+- Résumés via API sur demande
+- Poids ouverts (MIT) ; coûts matériel ou API
+- Le texte du raisonnement accompagne la réponse
+- Pour les coûts, utilisez le CoT au niveau du prompt sur les modèles plus petits. Si la précision sur les problèmes difficiles est votre priorité, utilisez GPT-6.3 Astra ou Claude adaptive thinking et laissez le modèle gérer le raisonnement en interne.
+- 4 $ / 20 $ par million de tokens (entrée/sortie)
+- Le mode réflexion renvoie le raisonnement
+- Pas aussi bien partout. Wei et al. (2022) ont constaté que le chain-of-thought prompting n\'apportait des gains qu\'aux modèles d\'environ 100 Md de paramètres ou plus, et que les petits modèles écrivaient souvent des étapes fluides mais illogiques. Les résultats varient selon le modèle et la tâche 
+- Oui. Le CoT au niveau du prompt augmente les tokens de sortie, car le modèle écrit son raisonnement avant la réponse finale. Les modes de raisonnement intégrés (Claude adaptive thinking, OpenAI GPT-6.3 Astra) consomment aussi des tokens de réflexion, qu\'Anthropic et OpenAI facturent comme des token
+- OpenAI GPT-6.3 Astra nécessite-t-il du Chain-of-Thought Prompting ?
+- Généralement non. Les modèles de raisonnement d\'OpenAI, comme GPT-6.3 Astra, disposent d\'un raisonnement intégré qui s\'active automatiquement. En général, vous n\'avez pas besoin d\'ajouter des instructions « réfléchis pas à pas ». Donnez simplement à GPT-6.3 Astra le problème et réglez le niveau
+- Oui, mais cela dépend du modèle. Sur les modèles Claude 5, le texte de réflexion est masqué par défaut ; vous pouvez demander un résumé via l\'API. OpenAI n\'expose pas les tokens de raisonnement bruts et propose des résumés. Pour obtenir un raisonnement lisible dans la sortie, utilisez le CoT au ni
+- Qu\'est-ce que le chain-of-thought (CoT) prompting ?
+- Le chain-of-thought (CoT) prompting, ou chaîne de pensée, demande à un modèle de langage d\'écrire les étapes intermédiaires de son raisonnement avant la réponse finale. Des chercheurs de Google (Wei et al., 2022) ont décrit la méthode avec des exemples résolus dans le prompt (CoT few-shot). Kojima 
+- Le CoT zero-shot produit-il toujours des réponses courtes ?
+- Non. Une consigne comme « Let\'s think step by step » amène le modèle à écrire son raisonnement, la sortie est donc généralement plus longue. Kojima et al. (2022) utilisaient un second prompt pour extraire la réponse finale courte de ce raisonnement. Pour voir le résultat d\'un coup d\'œil, demandez
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- Pas aussi bien partout. Wei et al. (2022) ont constaté que le chain-of-thought prompting n\'apportait des gains qu\'aux modèles d\'environ 100 Md de paramètres ou plus, et que les petits modèles écrivaient souvent des étapes fluides mais illogiques. Les résultats varient selon le modèle et la tâche 
+- Oui. Le CoT au niveau du prompt augmente les tokens de sortie, car le modèle écrit son raisonnement avant la réponse finale. Les modes de raisonnement intégrés (Claude adaptive thinking, OpenAI GPT-6.3 Astra) consomment aussi des tokens de réflexion, qu\'Anthropic et OpenAI facturent comme des token
+- OpenAI GPT-6.3 Astra nécessite-t-il du Chain-of-Thought Prompting ?
+- Généralement non. Les modèles de raisonnement d\'OpenAI, comme GPT-6.3 Astra, disposent d\'un raisonnement intégré qui s\'active automatiquement. En général, vous n\'avez pas besoin d\'ajouter des instructions « réfléchis pas à pas ». Donnez simplement à GPT-6.3 Astra le problème et réglez le niveau
+- Oui, mais cela dépend du modèle. Sur les modèles Claude 5, le texte de réflexion est masqué par défaut ; vous pouvez demander un résumé via l\'API. OpenAI n\'expose pas les tokens de raisonnement bruts et propose des résumés. Pour obtenir un raisonnement lisible dans la sortie, utilisez le CoT au ni
+- Qu\'est-ce que le chain-of-thought (CoT) prompting ?
+- Le chain-of-thought (CoT) prompting, ou chaîne de pensée, demande à un modèle de langage d\'écrire les étapes intermédiaires de son raisonnement avant la réponse finale. Des chercheurs de Google (Wei et al., 2022) ont décrit la méthode avec des exemples résolus dans le prompt (CoT few-shot). Kojima 
+- Le CoT zero-shot produit-il toujours des réponses courtes ?
+- Non. Une consigne comme « Let\'s think step by step » amène le modèle à écrire son raisonnement, la sortie est donc généralement plus longue. Kojima et al. (2022) utilisaient un second prompt pour extraire la réponse finale courte de ce raisonnement. Pour voir le résultat d\'un coup d\'œil, demandez
+- 2026年、Claude Opus 5.5やOpenAIの推論モデル（たとえばGPT-6.3 Astra）のように推論機能を備えたモデルは **組み込み推論モード** を備えており、プロンプトレベルのCoTは多くの場合不要です—通常は「ステップバイステップで考えて」と言う必要はありません。
+- モデルに途中式を書かせるということです。声に出して考えさせると、自信満々の当てずっぽうを口にする前に、自分の誤りに途中で気づくことがあります。数学や論理で効く一方、事実を調べるだけの用途ではあまり役に立ちません。
+- **2026年の進化:** 組み込み推論モード（OpenAI GPT-6.3 Astra、Claude adaptive thinking）がCoTを内部で自動化
+- 思考の連鎖（Chain-of-Thought）推論の例：Zero-ShotとFew-Shot
+- **Chain-of-Thought推論の例は、質問から答えまでの途中のステップを示します。** 以下の2つのプロンプトはコピーして使えます。回答は説明用の例で、特定のモデルの実際の出力を記録したものではありません。
+- **Zero-Shotプロンプト：** 「会議室は9:40から、35分のセッション3回分が予約されています。セッションの間には10分の休憩があります。最後のセッションは何時に終わりますか。ステップバイステップで考えましょう。」
+- **回答例：** 「1) セッション：3 × 35 = 105分。2) 休憩：3回のセッションの間の休憩は2回なので、2 × 10 = 20分。3) 合計：125分、つまり2時間5分。4) 9:40 + 2:05 = 11:45。答え：11:45。」
+- **Few-Shotプロンプト：** 「問：店に12本入りのペンが4箱あり、17本売れました。残りは何本ですか。答：4 × 12 = 48本。48 − 17 = 31。答えは31です。問：倉庫に24缶を積んだパレットが6枚あり、50缶を出荷しました。残りは何缶ですか。答：」
+- **回答例：** 「6 × 24 = 144缶。144 − 50 = 94。答えは94です。」
+- **2026年、推論機能を備えたモデル – Claude Opus 5.5、OpenAIの推論モデル（たとえばGPT-6.3 Astra）、Gemini 4 Carbon – は、Chain-of-Thoughtを自動的に内部化する組み込み推論モードを備えています。** これらのモデルに「ステップバイステップで考えて」という指示を追加する必要は通常ありません。
+- オープンウェイト(MIT)、ハードウェア費用またはAPI料金
+- コスト効率のためには、小さいモデルでプロンプトレベルのCoTを使用してください。難しい問題で精度を重視する場合は、GPT-6.3 AstraまたはClaude adaptive thinkingを使用し、モデルに推論を内部で処理させてください。
+- 同じようには機能しません。Wei et al.（2022）は、Chain-of-Thoughtプロンプティングが効果を示したのは約100Bパラメータ以上のモデルだけで、小さいモデルは流暢でも非論理的なステップを書くことが多いと報告しています。結果はモデルとタスクで異なるため、小型モデルやローカルモデルは自分のプロンプトで試してください。組み込み推論を持つフロンティアモデル（Claude Opus 5.5、GPT-6.3 Astra）では、組み込みモードによってプロンプトレベルのCoTが不要になることが多いです。
+- はい。プロンプトレベルのCoTは、モデルが最終回答の前に推論を書き出すため、出力トークンが増えます。組み込み推論モード（Claude adaptive thinking、OpenAI GPT-6.3 Astra）も思考トークンを消費し、AnthropicとOpenAIはこれを出力トークンとして課金します。ユースケースで両方を試し、コストと精度を比較してください。
+- OpenAI GPT-6.3 AstraはChain-of-Thoughtプロンプティングが必要ですか?
+- 通常は不要です。OpenAIの推論モデル（GPT-6.3 Astraなど）は、自動的にアクティブになる組み込み推論を備えています。「ステップバイステップで考えて」という指示を追加する必要は通常ありません。GPT-6.3 Astraに問題を与え、エフォートレベル(low/medium/high/xhigh/max)を設定して、支出する思考予算を制御します。
+- はい。ただしモデルによります。Claude 5系のモデルでは思考テキストは既定で非表示で、API経由で要約をリクエストできます。OpenAIは生の推論トークンを公開せず、要約を提供します。出力で読める推論が必要な場合は、プロンプトレベルのCoTか、DeepSeek-V4-Proのように推論を出力するオープンモデルを使います。書き出された推論は有用な確認手段ですが、モデルが実際にどのように答えに至ったかを証明するものではありません。
+- CoT（Chain-of-Thought）プロンプティングとは何ですか？
+- CoTプロンプティング（思考の連鎖）は、最終的な答えの前に途中の推論ステップを言語モデルに書き出させる手法です。Googleの研究者（Wei et al., 2022）は、解き方を示した例をプロンプトに含める方法（Few-shot CoT）を報告しました。Kojima et al.（2022）は、"Let\'s think step by step"のような一言だけで例がなくても機能すること（Zero-shot CoT）を示しました。
+- Zero-shot CoTの回答は必ず短くなりますか？
+- いいえ。"Let\'s think step by step"のような指示を加えるとモデルは推論を書き出すため、出力は通常長くなります。Kojima et al.（2022）は、2つ目のプロンプトでその推論から短い最終回答を取り出しました。結果をすぐ確認したい場合は、最後の行を「答え：」で始めるように指定してください。
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- 同じようには機能しません。Wei et al.（2022）は、Chain-of-Thoughtプロンプティングが効果を示したのは約100Bパラメータ以上のモデルだけで、小さいモデルは流暢でも非論理的なステップを書くことが多いと報告しています。結果はモデルとタスクで異なるため、小型モデルやローカルモデルは自分のプロンプトで試してください。組み込み推論を持つフロンティアモデル（Claude Opus 5.5、GPT-6.3 Astra）では、組み込みモードによってプロンプトレベルのCoTが不要になることが多いです。
+- はい。プロンプトレベルのCoTは、モデルが最終回答の前に推論を書き出すため、出力トークンが増えます。組み込み推論モード（Claude adaptive thinking、OpenAI GPT-6.3 Astra）も思考トークンを消費し、AnthropicとOpenAIはこれを出力トークンとして課金します。ユースケースで両方を試し、コストと精度を比較してください。
+- OpenAI GPT-6.3 AstraはChain-of-Thoughtプロンプティングが必要ですか?
+- 通常は不要です。OpenAIの推論モデル（GPT-6.3 Astraなど）は、自動的にアクティブになる組み込み推論を備えています。「ステップバイステップで考えて」という指示を追加する必要は通常ありません。GPT-6.3 Astraに問題を与え、エフォートレベル(low/medium/high/xhigh/max)を設定して、支出する思考予算を制御します。
+- はい。ただしモデルによります。Claude 5系のモデルでは思考テキストは既定で非表示で、API経由で要約をリクエストできます。OpenAIは生の推論トークンを公開せず、要約を提供します。出力で読める推論が必要な場合は、プロンプトレベルのCoTか、DeepSeek-V4-Proのように推論を出力するオープンモデルを使います。書き出された推論は有用な確認手段ですが、モデルが実際にどのように答えに至ったかを証明するものではありません。
+- CoT（Chain-of-Thought）プロンプティングとは何ですか？
+- CoTプロンプティング（思考の連鎖）は、最終的な答えの前に途中の推論ステップを言語モデルに書き出させる手法です。Googleの研究者（Wei et al., 2022）は、解き方を示した例をプロンプトに含める方法（Few-shot CoT）を報告しました。Kojima et al.（2022）は、"Let\'s think step by step"のような一言だけで例がなくても機能すること（Zero-shot CoT）を示しました。
+- Zero-shot CoTの回答は必ず短くなりますか？
+- いいえ。"Let\'s think step by step"のような指示を加えるとモデルは推論を書き出すため、出力は通常長くなります。Kojima et al.（2022）は、2つ目のプロンプトでその推論から短い最終回答を取り出しました。結果をすぐ確認したい場合は、最後の行を「答え：」で始めるように指定してください。
+- 2026年，具备推理能力的模型（如Claude Opus 5.5和OpenAI的推理模型，例如GPT-6.3 Astra）具有**内置推理模式**，通常可使提示词级CoT变得不必要——你一般不需要在这些模型上说「逐步思考」。
+- 就是让模型把演算过程写出来。被要求出声思考时，它有时能在半路发现自己的错误，而不是脱口给出一个笃定的猜测；这也是它对数学和逻辑有效、对查一个事实帮助不大的原因。
+- **2026年的演进:** 内置推理模式（OpenAI GPT-6.3 Astra、Claude adaptive thinking）在内部自动完成CoT
+- **链式思维推理示例展示的是问题与答案之间的中间步骤。** 下面两个提示词可以直接复制；其中的回答仅作说明，并非某个模型的实际输出记录。
+- **零样本提示词：**「会议室从9:40起预订了三场会议，每场35分钟，场次之间休息10分钟。最后一场几点结束？让我们一步一步思考。」
+- **示例回答：**「1) 会议：3 × 35 = 105分钟。2) 休息：三场会议之间有两次休息，即2 × 10 = 20分钟。3) 合计：125分钟，即2小时5分钟。4) 9:40 + 2:05 = 11:45。答案：11:45。」
+- **少样本提示词：**「问：商店有4盒笔，每盒12支，卖出17支，还剩几支？答：4 × 12 = 48支。48 − 17 = 31。答案是31。问：仓库有6个托盘，每个托盘24罐，发出50罐，还剩几罐？答：」
+- **示例回答：**「6 × 24 = 144罐。144 − 50 = 94。答案是94。」
+- **2026年，具备推理能力的模型 – Claude Opus 5.5、OpenAI的推理模型（例如GPT-6.3 Astra）、Gemini 4 Carbon – 具有内置推理模式，可自动内部化链式思维。** 你通常不需要在这些模型上添加「逐步思考」指令。
+- 为降低成本,在较小的模型上使用提示词级CoT。若在难题上更看重准确率,可使用GPT-6.3 Astra或Claude adaptive thinking并让模型内部处理推理。
+- 效果并不相同。Wei et al.（2022）发现，链式思维提示只对约100B参数及以上的模型带来提升，较小的模型往往写出流畅但不合逻辑的步骤。结果因模型和任务而异，请用自己的提示词测试小型或本地模型。对于带内置推理的前沿模型（Claude Opus 5.5、GPT-6.3 Astra），内置模式通常使提示词级CoT变得不必要。
+- 会。提示词级CoT会增加输出token，因为模型要在最终答案前写出推理过程。内置推理模式（Claude adaptive thinking、OpenAI GPT-6.3 Astra）同样消耗思考token，Anthropic和OpenAI按输出token计费。请在你的场景中测试两者，比较成本与准确率。
+- OpenAI GPT-6.3 Astra需要链式思维提示词吗?
+- 通常不需要。OpenAI的推理模型（如GPT-6.3 Astra）具有自动激活的内置推理。你一般不需要添加「逐步思考」指令。只需给GPT-6.3 Astra问题并设置努力级别(low/medium/high/xhigh/max)以控制要花费多少思维预算。
+- 可以，但取决于模型。在Claude 5系列模型上，思考文本默认隐藏；你可以通过API请求摘要。OpenAI不公开原始推理token，而是提供摘要。如需在输出中看到推理过程，请使用提示词级CoT，或像DeepSeek-V4-Pro这样输出推理过程的开源模型。书面推理是有用的核对手段，但并不能证明模型实际是如何得出答案的。
+- 链式思维（CoT）提示词要求语言模型在给出最终答案前写出中间推理步骤。Google的研究者（Wei et al., 2022）描述了在提示词中加入解题示例的方法（少样本CoT）。Kojima et al.（2022）则表明，"Let\'s think step by step"这样的提示语在没有示例时也有效（零样本CoT）。
+- 不是。加入"Let\'s think step by step"这类提示后，模型会写出推理过程，因此输出通常更长。Kojima et al.（2022）用第二个提示词从推理过程中提取简短的最终答案。如果想一眼看到结果，可以要求最后一行以「答案：」开头。
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- 效果并不相同。Wei et al.（2022）发现，链式思维提示只对约100B参数及以上的模型带来提升，较小的模型往往写出流畅但不合逻辑的步骤。结果因模型和任务而异，请用自己的提示词测试小型或本地模型。对于带内置推理的前沿模型（Claude Opus 5.5、GPT-6.3 Astra），内置模式通常使提示词级CoT变得不必要。
+- 会。提示词级CoT会增加输出token，因为模型要在最终答案前写出推理过程。内置推理模式（Claude adaptive thinking、OpenAI GPT-6.3 Astra）同样消耗思考token，Anthropic和OpenAI按输出token计费。请在你的场景中测试两者，比较成本与准确率。
+- OpenAI GPT-6.3 Astra需要链式思维提示词吗?
+- 通常不需要。OpenAI的推理模型（如GPT-6.3 Astra）具有自动激活的内置推理。你一般不需要添加「逐步思考」指令。只需给GPT-6.3 Astra问题并设置努力级别(low/medium/high/xhigh/max)以控制要花费多少思维预算。
+- 可以，但取决于模型。在Claude 5系列模型上，思考文本默认隐藏；你可以通过API请求摘要。OpenAI不公开原始推理token，而是提供摘要。如需在输出中看到推理过程，请使用提示词级CoT，或像DeepSeek-V4-Pro这样输出推理过程的开源模型。书面推理是有用的核对手段，但并不能证明模型实际是如何得出答案的。
+- 链式思维（CoT）提示词要求语言模型在给出最终答案前写出中间推理步骤。Google的研究者（Wei et al., 2022）描述了在提示词中加入解题示例的方法（少样本CoT）。Kojima et al.（2022）则表明，"Let\'s think step by step"这样的提示语在没有示例时也有效（零样本CoT）。
+- 不是。加入"Let\'s think step by step"这类提示后，模型会写出推理过程，因此输出通常更长。Kojima et al.（2022）用第二个提示词从推理过程中提取简短的最终答案。如果想一眼看到结果，可以要求最后一行以「答案：」开头。
+- 2026년에 Claude Opus 5.5와 OpenAI의 추론 모델(예: GPT-6.3 Astra)처럼 추론 기능을 갖춘 모델들은 **내장 추론 모드**를 갖추고 있어 프롬프트 수준의 CoT가 대체로 필요 없습니다.
+- 모델에게 풀이 과정을 적으라고 하는 것입니다. 소리 내어 생각하게 하면 확신에 찬 추측을 내뱉기 전에 중간에서 스스로 일부 오류를 잡아낼 수 있습니다. 수학과 논리에는 효과가 있지만 사실을 찾아보는 일에는 큰 도움이 되지 않는 이유입니다.
+- **2026년의 변화:** 내장 추론 모드(OpenAI GPT-6.3 Astra, Claude adaptive thinking)가 CoT를 내부적으로 자동화
+- Chain-of-Thought 추론 예시: 제로샷과 퓨샷
+- **Chain-of-Thought 추론 예시는 질문과 답 사이의 중간 단계를 보여줍니다.** 아래 두 프롬프트는 복사해서 사용할 수 있습니다. 답변은 설명용 예시이며 특정 모델의 실제 출력 기록이 아닙니다.
+- **제로샷 프롬프트:** "회의실이 9:40부터 35분짜리 세션 3개로 예약되어 있고 세션 사이에는 10분 휴식이 있습니다. 마지막 세션은 몇 시에 끝납니까? 단계별로 생각해 봅시다."
+- **답변 예시:** "1) 세션: 3 × 35 = 105분. 2) 휴식: 세션 3개 사이의 휴식은 2번이므로 2 × 10 = 20분. 3) 합계: 125분, 즉 2시간 5분. 4) 9:40 + 2:05 = 11:45. 답: 11:45."
+- **퓨샷 프롬프트:** "문: 가게에 12자루씩 든 펜 상자가 4개 있고 17자루를 팔았습니다. 몇 자루가 남습니까? 답: 4 × 12 = 48자루. 48 − 17 = 31. 답은 31입니다. 문: 창고에 캔 24개를 실은 팔레트가 6개 있고 50개를 출고했습니다. 캔은 몇 개 남습니까? 답:"
+- **답변 예시:** "6 × 24 = 144개. 144 − 50 = 94. 답은 94입니다."
+- **2026년에는 Claude Opus 5.5, OpenAI의 추론 모델(예: GPT-6.3 Astra), Gemini 4 Carbon 같은 추론 기능을 갖춘 모델들이 chain-of-thought를 자동으로 내부화하는 내장 추론 모드를 갖추고 있습니다.** 이러한 모델에는 단계별로 생각해라는 지시를 추가할 필요가 대체로 없습니다.
+- 오픈 가중치(MIT), 하드웨어 또는 API 비용
+- 비용을 고려하여 개발한다면 더 작은 모델에서 프롬프트 수준 CoT를 사용하세요. 어려운 문제에서 정확도를 위해 개발한다면 GPT-6.3 Astra 또는 Claude adaptive thinking을 사용하고 추론은 모델에게 맡기세요.
+- 똑같이 잘 작동하지는 않습니다. Wei et al.(2022)은 chain-of-thought 프롬프팅이 약 100B 파라미터 이상의 모델에서만 효과를 냈고, 작은 모델은 유창하지만 비논리적인 단계를 쓰는 경우가 많았다고 보고했습니다. 결과는 모델과 작업에 따라 다르므로 소형 또는 로컬 모델은 직접 만든 프롬프트로 테스트하십시오. 내장 추론을 갖춘 최전선 모델(Claude Opus 5.5, GPT-6.3 Astra)에서는 내장 모드가 프롬프트 수준 CoT를 불필요하게 만드는 경우가 많습니다.
+- 예. 프롬프트 수준 CoT는 모델이 최종 답변 전에 추론을 적기 때문에 출력 토큰이 늘어납니다. 내장 추론 모드(Claude adaptive thinking, OpenAI GPT-6.3 Astra)도 사고 토큰을 소비하며, Anthropic과 OpenAI는 이를 출력 토큰으로 과금합니다. 사용 사례에서 둘을 모두 시험해 비용과 정확도를 비교하십시오.
+- OpenAI GPT-6.3 Astra는 chain-of-thought 프롬프팅이 필요합니까?
+- 대체로 필요하지 않습니다. OpenAI의 추론 모델(예: GPT-6.3 Astra)은 자동으로 활성화되는 내장 추론 기능을 갖추고 있습니다. 단계별로 생각해 지시를 추가할 필요가 대체로 없습니다. GPT-6.3 Astra에 문제를 제시하고 지출할 추론 예산을 제어하기 위해 노력 수준 (low/medium/high/xhigh/max)을 설정하기만 하면 됩니다.
+- 예. 다만 모델에 따라 다릅니다. Claude 5 모델에서는 사고 텍스트가 기본적으로 숨겨져 있으며, API를 통해 요약을 요청할 수 있습니다. OpenAI는 원시 추론 토큰을 공개하지 않고 요약을 제공합니다. 출력에서 읽을 수 있는 추론이 필요하면 프롬프트 수준 CoT나 DeepSeek-V4-Pro처럼 추론을 출력하는 오픈 모델을 사용하십시오. 서면 추론은 유용한 확인 수단이지만, 모델이 실제로 어떻게 답에 도달했는지를 증명하지는 않습니다.
+- CoT(Chain-of-Thought) 프롬프팅이란 무엇입니까?
+- CoT 프롬프팅은 언어 모델이 최종 답을 내기 전에 중간 추론 단계를 작성하도록 요청하는 기법입니다. Google 연구진(Wei et al., 2022)은 풀이 예시를 프롬프트에 넣는 방법(퓨샷 CoT)을 제시했습니다. Kojima et al.(2022)은 "Let\'s think step by step" 같은 문구만으로 예시 없이도 작동함(제로샷 CoT)을 보였습니다.
+- 제로샷 CoT는 항상 짧은 답변을 생성합니까?
+- 아닙니다. "Let\'s think step by step" 같은 문구를 넣으면 모델이 추론 과정을 작성하므로 출력은 대체로 길어집니다. Kojima et al.(2022)은 두 번째 프롬프트로 그 추론에서 짧은 최종 답을 추출했습니다. 결과를 한눈에 보려면 마지막 줄을 "답:"으로 시작하도록 요청하십시오.
+- Google. [Gemini API: Thinking](https://aistudio.google.com/docs/thinking).
+- DeepSeek. [DeepSeek API: Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode).
+- OpenAI. [OpenAI API: Models](https://developers.openai.com/api/docs/models).
+- 똑같이 잘 작동하지는 않습니다. Wei et al.(2022)은 chain-of-thought 프롬프팅이 약 100B 파라미터 이상의 모델에서만 효과를 냈고, 작은 모델은 유창하지만 비논리적인 단계를 쓰는 경우가 많았다고 보고했습니다. 결과는 모델과 작업에 따라 다르므로 소형 또는 로컬 모델은 직접 만든 프롬프트로 테스트하십시오. 내장 추론을 갖춘 최전선 모델(Claude Opus 5.5, GPT-6.3 Astra)에서는 내장 모드가 프롬프트 수준 CoT를 불필요하게 만드는 경우가 많습니다.
+- 예. 프롬프트 수준 CoT는 모델이 최종 답변 전에 추론을 적기 때문에 출력 토큰이 늘어납니다. 내장 추론 모드(Claude adaptive thinking, OpenAI GPT-6.3 Astra)도 사고 토큰을 소비하며, Anthropic과 OpenAI는 이를 출력 토큰으로 과금합니다. 사용 사례에서 둘을 모두 시험해 비용과 정확도를 비교하십시오.
+- OpenAI GPT-6.3 Astra는 chain-of-thought 프롬프팅이 필요합니까?
+- 대체로 필요하지 않습니다. OpenAI의 추론 모델(예: GPT-6.3 Astra)은 자동으로 활성화되는 내장 추론 기능을 갖추고 있습니다. 단계별로 생각해 지시를 추가할 필요가 대체로 없습니다. GPT-6.3 Astra에 문제를 제시하고 지출할 추론 예산을 제어하기 위해 노력 수준 (low/medium/high/xhigh/max)을 설정하기만 하면 됩니다.
+- 예. 다만 모델에 따라 다릅니다. Claude 5 모델에서는 사고 텍스트가 기본적으로 숨겨져 있으며, API를 통해 요약을 요청할 수 있습니다. OpenAI는 원시 추론 토큰을 공개하지 않고 요약을 제공합니다. 출력에서 읽을 수 있는 추론이 필요하면 프롬프트 수준 CoT나 DeepSeek-V4-Pro처럼 추론을 출력하는 오픈 모델을 사용하십시오. 서면 추론은 유용한 확인 수단이지만, 모델이 실제로 어떻게 답에 도달했는지를 증명하지는 않습니다.
+- CoT(Chain-of-Thought) 프롬프팅이란 무엇입니까?
+- CoT 프롬프팅은 언어 모델이 최종 답을 내기 전에 중간 추론 단계를 작성하도록 요청하는 기법입니다. Google 연구진(Wei et al., 2022)은 풀이 예시를 프롬프트에 넣는 방법(퓨샷 CoT)을 제시했습니다. Kojima et al.(2022)은 "Let\'s think step by step" 같은 문구만으로 예시 없이도 작동함(제로샷 CoT)을 보였습니다.
+- 제로샷 CoT는 항상 짧은 답변을 생성합니까?
+- 아닙니다. "Let\'s think step by step" 같은 문구를 넣으면 모델이 추론 과정을 작성하므로 출력은 대체로 길어집니다. Kojima et al.(2022)은 두 번째 프롬프트로 그 추론에서 짧은 최종 답을 추출했습니다. 결과를 한눈에 보려면 마지막 줄을 "답:"으로 시작하도록 요청하십시오.

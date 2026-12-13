@@ -1,0 +1,1620 @@
+
+## 2026-12-13 (vs origin/main)
+- The GMKtec EVO-X5 Pro is a mini PC built around the AMD Ryzen AI Max+ PRO 495 with 192 GB of soldered LPDDR5X-8533, launched by GMKtec on 2026-09-28. NVIDIA\'s DGX Spark has 128 GB and lists the same 273 GB/s memory bandwidth, and since NVIDIA\'s price increase the two now cost about the same, so th
+- **The GMKtec EVO-X5 Pro is a Ryzen AI Max+ PRO 495 mini PC with 192 GB of unified memory, 64 GB more than the 128 GB DGX Spark, at about the same US price: $6,799 with 2 TB against a reported $6,950 for the 128 GB / 4 TB Spark.** One published comparison found similar text-generation speed but clear
+- Better for fitting larger models: it has 192 GB against 128 GB, runs Windows or Linux and costs about the same ($6,799 for 2 TB versus a reported $6,950 for the 128 GB / 4 TB Spark). The Spark is the better choice for CUDA and for long inputs: a MindStudio comparison found its prompt processing 1.5 
+- US price: $6,799 for 192 GB / 2 TB versus a reported $6,950 for the 128 GB / 4 TB Spark
+- The GMKtec EVO-X5 Pro is a mini PC with an AMD Ryzen AI Max+ PRO 495 and 192 GB of unified memory that lists the same 273 GB/s bandwidth as the 128 GB NVIDIA DGX Spark and costs about the same at the cited dates ($6,799 versus a reported $6,950).
+- Speed: a MindStudio comparison reports generation speed close to the Spark, typically within about 9%, but prompt processing 1.5 to 3 times slower on the EVO-X5 Pro.
+- Price: $6,799 for 192 GB / 2 TB in the US; NVIDIA\'s 128 GB / 4 TB DGX Spark is reported at $6,950, so the list prices are about $150 apart and the Spark has twice the storage.
+- GMKtec states that the machine runs language models of up to 320 billion parameters fully offline, and adds that actual compatibility and performance depend on the model, software, quantization, workload and system configuration. The company\'s earlier design target was 300 billion. We treat both nu
+- The "GPU software" row for the EVO-X5 Pro describes AMD\'s general platform. The Spark price is the one reported by [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) on 2026-10-03; NVIDIA had set the Founders Edition at $4,699 in February 2026
+- **In the US, reviews published in November quote $6,799 for the 192 GB / 2 TB model.** Prices differ by country and have moved repeatedly in 2026, so open the live listing before ordering.
+- [ServeTheHome review](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (about $6,800)
+- Also quoted by TechRadar, 2026-11-04
+- [TechRadar review](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), read 2026-12-13
+- Retailer price, listed in stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- For 4 TB, [Notebookcheck](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html) and [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099-super-ea
+- **Independent reviews now exist, and they show a capable box that does not change the speed class of a Strix Halo machine.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) measured a system peak of 198 W, about 35-36 dBA a
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) reported 45 tokens per second with Qwen3-Coder-Next, and said DeepSeek-V4-Flash (155.7 GB) ran but was too slow to be useful. A video test by ETA Prime, summarised by [Geeky Gadgets](https://www.geeky-gadgets.co
+- A [MindStudio comparison](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) with the DGX Spark reports generation speed within about 9% on several mid-sized models, but 1.5 to 3 times slower prompt processing on the EVO-X5 Pro: about 30 seconds against 12 seconds to 
+- GMKtec\'s own figures are higher and are vendor measurements: [about 75 tokens per second](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) for Qwen3.8-Flash-Next with the specialised Halogen engine against about 23 with llama.cpp, an
+- **Skip:** buyers whose work is mostly long inputs, such as coding agents that re-read large files, if waiting for prompt processing matters more than memory size.
+- [DGX Spark](/local-llms/nvidia-dgx-spark-local-ai-workstation): NVIDIA\'s CUDA system with 128 GB and 200 Gbps networking, at a reported $6,950 for 128 GB / 4 TB; see the [category comparison](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec states it supports fully offline inference of up to 320 billion parameters, depending on model, software, quantization and configuration. GMKtec\'s own blog reports 28-33 tokens per second for the 320B-class GLM-5.3-Flash; that is a vendor measurement. PromptQuorum has not tested it.
+- Not clearly. A MindStudio comparison reports text generation within about 9% on several mid-sized models, but the Spark processed long prompts 1.5 to 3 times faster. NVIDIA\'s CUDA and AMD\'s software stack differ, so results change with model and engine.
+- How much does the GMKtec EVO-X5 Pro cost?
+- Reviews from November 2026 quote $6,799 in the US for 192 GB / 2 TB. The EU launch price was €6,599 (2 TB) and €6,899 (4 TB). Materiel.net in France listed the 4 TB model at €9,799.95 on 2026-12-13, and a Japanese shop report of 2026-11-30 gives ¥1,250,000.
+- How loud is it and how much power does it draw?
+- ServeTheHome measured about 35-36 dBA at idle and 41-42 dBA under load, and a peak of 198 W for the whole system. The adapter in the box is rated at 330 W.
+- Do I need Linux or a BIOS change for large models?
+- According to MindStudio\'s comparison, the BIOS assigns 128 GB to graphics by default and you have to raise it to 160 GB for models above that. It also reports that WSL cannot use this GPU, so GPU-accelerated Linux needs a separate Linux installation.
+- Is there a 192 GB DGX Spark?
+- No. NVIDIA lists the DGX Spark with 128 GB, plus a 64 GB version sold by partner manufacturers. Two units can be linked, but 192 GB in one box is an option of systems such as the EVO-X5 Pro.
+- Review of 2026-11-04: $6,799 and £5,299 prices, local LLM tests including 45 tokens per second.
+- Launch coverage of 2026-09-28: $6,799 (2 TB) and $7,099 (4 TB) regular prices, early bird tiers.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Review of 2026-11-30: power, noise, llama.cpp tests and price.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparison of 2026-11-11: generation and prompt-processing speed, BIOS memory setting, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Summary of ETA Prime\'s test with tokens-per-second figures.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Vendor measurement: 75 tokens per second with Halogen against 23 with llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Vendor measurement: 28-33 tokens per second for GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Launch report with EU store prices.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- French retail price for the 4 TB model.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Japanese shop price and arrival report.
+- The GMKtec EVO-X5 Pro is a mini PC with an AMD Ryzen AI Max+ PRO 495 and 192 GB of unified memory that lists the same 273 GB/s bandwidth as the 128 GB NVIDIA DGX Spark and costs about the same at the cited dates ($6,799 versus a reported $6,950).
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB aufgelötetem LPDDR5X-8533, den GMKtec am 2026-09-28 vorgestellt hat. Die DGX Spark von NVIDIA hat 128 GB und nennt dieselbe Speicherbandbreite von 273 GB/s, und seit der Preiserhöhung von NVIDIA kosten beide etwa gleich v
+- **Der GMKtec EVO-X5 Pro ist ein Mini-PC mit Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, 64 GB mehr als die DGX Spark mit 128 GB, zu etwa demselben US-Preis: 6.799 $ mit 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB.** Ein veröffentlichter Vergleich fand ähnliche Geschwindigk
+- Besser für größere Modelle: Er hat 192 GB statt 128 GB, läuft mit Windows oder Linux und kostet etwa gleich viel (6.799 $ mit 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB). Die Spark ist die bessere Wahl für CUDA und lange Eingaben: Ein Vergleich von MindStudio fand ihre Prompt-
+- US-Preis: 6.799 $ für 192 GB / 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, der dieselbe Bandbreite von 273 GB/s nennt wie die NVIDIA DGX Spark mit 128 GB und zu den genannten Stichtagen etwa gleich viel kostet (6.799 $ gegenüber gemeldeten 6.950 $).
+- Geschwindigkeit: Ein Vergleich von MindStudio meldet eine Ausgabegeschwindigkeit nahe an der Spark, meist innerhalb von etwa 9 %, aber eine 1,5- bis 3-mal langsamere Prompt-Verarbeitung beim EVO-X5 Pro.
+- Preis: 6.799 $ für 192 GB / 2 TB in den USA; die DGX Spark von NVIDIA mit 128 GB / 4 TB wird mit 6.950 $ gemeldet. Die Listenpreise liegen etwa 150 $ auseinander, und die Spark hat den doppelten Massenspeicher.
+- GMKtec gibt an, dass das Gerät Sprachmodelle mit bis zu 320 Milliarden Parametern vollständig offline ausführt, und fügt hinzu, dass tatsächliche Kompatibilität und Leistung von Modell, Software, Quantisierung, Workload und Systemkonfiguration abhängen. Das frühere Entwicklungsziel des Unternehmens 
+- Die Zeile „GPU-Software“ beim EVO-X5 Pro beschreibt die allgemeine Plattform von AMD. Der Spark-Preis ist der von [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) am 2026-10-03 gemeldete; NVIDIA hatte die Founders Edition im Februar 2026 auf 
+- **In den USA nennen im November erschienene Tests 6.799 $ für das Modell mit 192 GB / 2 TB.** Die Preise unterscheiden sich je nach Land und haben sich 2026 mehrfach bewegt; öffnen Sie vor der Bestellung das aktuelle Angebot.
+- [Test von ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (etwa 6.800 $)
+- Auch von TechRadar genannt, 2026-11-04
+- [Test von TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Regulärer Preis zum Start
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), gelesen am 2026-12-13
+- Händlerpreis, als lieferbar geführt
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Für 4 TB nennen der [Bericht zur Einführung](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html) und [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-waterin
+- **Inzwischen gibt es unabhängige Tests: Sie zeigen ein leistungsfähiges Gerät, das die Geschwindigkeitsklasse eines Strix-Halo-Systems nicht verändert.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) maß eine Spitze von 1
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) meldete 45 Token pro Sekunde mit Qwen3-Coder-Next; DeepSeek-V4-Flash (155,7 GB) lief, war aber für die Praxis zu langsam. Ein Videotest von ETA Prime, zusammengefasst von [Geeky Gadgets](https://www.geeky-gadget
+- Ein [Vergleich von MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) mit der DGX Spark meldet bei mehreren mittelgroßen Modellen eine Ausgabegeschwindigkeit innerhalb von etwa 9 %, aber eine 1,5- bis 3-mal langsamere Prompt-Verarbeitung beim EVO-X5 Pro: e
+- Die Werte von GMKtec liegen höher und sind Herstellermessungen: [etwa 75 Token pro Sekunde](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) für Qwen3.8-Flash-Next mit der spezialisierten Engine Halogen gegenüber etwa 23 mit llama.cpp
+- **Eher nicht:** wer vor allem mit langen Eingaben arbeitet, etwa mit Coding-Agenten, die große Dateien erneut lesen, und dem die Wartezeit bei der Prompt-Verarbeitung wichtiger ist als die Speichergröße.
+- [DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation): das CUDA-System von NVIDIA mit 128 GB und 200-Gbit/s-Netzwerk, mit 128 GB / 4 TB für gemeldete 6.950 $; siehe den [Kategorievergleich](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec gibt an, das Gerät unterstütze vollständig offline Inferenz mit bis zu 320 Milliarden Parametern, abhängig von Modell, Software, Quantisierung und Konfiguration. Der GMKtec-Blog nennt für GLM-5.3-Flash der 320B-Klasse 28–33 Token pro Sekunde; das ist eine Herstellermessung. PromptQuorum hat e
+- Nicht eindeutig. Ein Vergleich von MindStudio meldet bei mehreren mittelgroßen Modellen eine Textausgabe innerhalb von etwa 9 %, die Spark verarbeitete lange Prompts aber 1,5- bis 3-mal schneller. CUDA von NVIDIA und der Software-Stack von AMD unterscheiden sich, daher ändern sich die Ergebnisse mit
+- Was kostet der GMKtec EVO-X5 Pro?
+- Tests vom November 2026 nennen in den USA 6.799 $ für 192 GB / 2 TB. Der EU-Startpreis lag bei 6.599 € (2 TB) und 6.899 € (4 TB). Materiel.net in Frankreich führte das 4-TB-Modell am 2026-12-13 mit 9.799,95 €, ein japanischer Ladenbericht vom 2026-11-30 nennt 1.250.000 ¥.
+- Wie laut ist er und wie viel Strom braucht er?
+- ServeTheHome maß etwa 35–36 dBA im Leerlauf und 41–42 dBA unter Last sowie eine Spitze von 198 W für das gesamte System. Das beiliegende Netzteil ist für 330 W ausgelegt.
+- Brauche ich für große Modelle Linux oder eine BIOS-Änderung?
+- Laut dem Vergleich von MindStudio weist das BIOS der Grafik standardmäßig 128 GB zu; für größere Modelle müssen Sie auf 160 GB erhöhen. Dem Beitrag zufolge kann WSL diese GPU nicht nutzen, für GPU-Beschleunigung unter Linux ist daher eine eigene Linux-Installation nötig.
+- Gibt es eine DGX Spark mit 192 GB?
+- Nein. NVIDIA führt die DGX Spark mit 128 GB sowie eine 64-GB-Version, die Partnerhersteller verkaufen. Zwei Geräte lassen sich verbinden, 192 GB in einem Gehäuse bieten aber Systeme wie der EVO-X5 Pro.
+- Test vom 2026-11-04: Preise von 6.799 $ und 5.299 £, lokale LLM-Tests mit 45 Token pro Sekunde.
+- Bericht vom 2026-09-28: reguläre Preise 6.799 $ (2 TB) und 7.099 $ (4 TB), Early-Bird-Stufen.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Test vom 2026-11-30: Leistungsaufnahme, Lautstärke, llama.cpp-Tests und Preis.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Vergleich vom 2026-11-11: Ausgabe- und Prompt-Geschwindigkeit, BIOS-Speichereinstellung, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Zusammenfassung des Tests von ETA Prime mit Werten in Token pro Sekunde.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Herstellermessung: 75 Token pro Sekunde mit Halogen gegenüber 23 mit llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Herstellermessung: 28–33 Token pro Sekunde für GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Bericht zur Einführung mit Preisen des EU-Shops.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Französischer Händlerpreis für das 4-TB-Modell.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Japanischer Ladenpreis und Bericht zum Verkaufsstart.
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, der dieselbe Bandbreite von 273 GB/s nennt wie die NVIDIA DGX Spark mit 128 GB und zu den genannten Stichtagen etwa gleich viel kostet (6.799 $ gegenüber gemeldeten 6.950 $).
+- Le GMKtec EVO-X5 Pro est un mini-PC construit autour de l\'AMD Ryzen AI Max+ PRO 495 avec 192 Go de LPDDR5X-8533 soudée, lancé par GMKtec le 2026-09-28. Le DGX Spark de NVIDIA compte 128 Go et affiche la même bande passante mémoire de 273 GB/s, et depuis la hausse de prix de NVIDIA les deux machines
+- **Le GMKtec EVO-X5 Pro est un mini-PC Ryzen AI Max+ PRO 495 avec 192 Go de mémoire unifiée, soit 64 Go de plus que le DGX Spark de 128 Go, pour un prix américain voisin : $6,799 avec 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To.** Un comparatif publié a relevé une vitesse de génération pr
+- Meilleur pour loger de grands modèles : 192 Go contre 128 Go, Windows ou Linux, et un prix voisin ($6,799 avec 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To). Le Spark est préférable pour CUDA et les entrées longues : un comparatif de MindStudio y a mesuré un traitement des prompts 1,5 à 3
+- Prix US : $6,799 pour 192 Go / 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To
+- Le GMKtec EVO-X5 Pro est un mini-PC avec AMD Ryzen AI Max+ PRO 495 et 192 Go de mémoire unifiée, qui affiche la même bande passante de 273 GB/s que le NVIDIA DGX Spark de 128 Go et coûte à peu près autant aux dates citées ($6,799 contre $6,950 signalés).
+- Vitesse : un comparatif de MindStudio indique une génération proche du Spark, à environ 9 % près en général, mais un traitement des prompts 1,5 à 3 fois plus lent sur l\'EVO-X5 Pro.
+- Prix : $6,799 pour 192 Go / 2 To aux États-Unis ; le DGX Spark 128 Go / 4 To de NVIDIA est signalé à $6,950. L\'écart est d\'environ $150 et le Spark a deux fois plus de stockage.
+- GMKtec indique que la machine exécute des modèles de langage jusqu\'à 320 milliards de paramètres entièrement hors ligne, et précise que la compatibilité et les performances réelles dépendent du modèle, du logiciel, de la quantification, de la charge de travail et de la configuration du système. L\'
+- La ligne « Logiciel GPU » de l\'EVO-X5 Pro décrit la plateforme générale d\'AMD. Le prix du Spark est celui signalé par [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) le 2026-10-03 ; NVIDIA avait fixé la Founders Edition à $4,699 en février
+- **Aux États-Unis, des tests parus en novembre citent $6,799 pour le modèle 192 Go / 2 To.** Les prix varient selon le pays et ont bougé plusieurs fois en 2026 ; ouvrez l\'annonce en direct avant de commander.
+- [Test ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (environ $6,800)
+- Aussi cité par TechRadar, 2026-11-04
+- [Test TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consulté le 2026-12-13
+- Prix revendeur, affiché en stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Prix en boutique à Akihabara
+- Pour 4 To, l\'[article de lancement](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html) et [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-09
+- **Des tests indépendants existent désormais : ils montrent une machine capable, qui ne change pas la classe de vitesse d\'un système Strix Halo.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) a mesuré un pic de 198 W pou
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) a relevé 45 tokens par seconde avec Qwen3-Coder-Next ; DeepSeek-V4-Flash (155,7 Go) fonctionnait mais trop lentement pour être utile. Un test vidéo d\'ETA Prime, résumé par [Geeky Gadgets](https://www.geeky-gadg
+- Un [comparatif de MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) avec le DGX Spark indique une génération à environ 9 % près sur plusieurs modèles moyens, mais un traitement des prompts 1,5 à 3 fois plus lent sur l\'EVO-X5 Pro : environ 30 secondes con
+- Les chiffres de GMKtec sont plus élevés et sont des mesures du fabricant : [environ 75 tokens par seconde](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) pour Qwen3.8-Flash-Next avec le moteur spécialisé Halogen contre environ 23 av
+- **À éviter :** les acheteurs qui travaillent surtout avec de longues entrées, comme des agents de code relisant de gros fichiers, si l\'attente du traitement des prompts compte plus que la taille de la mémoire.
+- [DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation) : le système CUDA de NVIDIA avec 128 Go et un réseau de 200 Gbps, signalé à $6,950 en 128 Go / 4 To ; voir le [comparatif de catégorie](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec indique qu\'il prend en charge l\'inférence entièrement hors ligne jusqu\'à 320 milliards de paramètres, selon le modèle, le logiciel, la quantification et la configuration. Le blog de GMKtec annonce 28 à 33 tokens par seconde pour GLM-5.3-Flash, de classe 320B ; il s\'agit d\'une mesure du f
+- Pas clairement. Un comparatif de MindStudio indique une génération à environ 9 % près sur plusieurs modèles moyens, mais le Spark traitait les longs prompts 1,5 à 3 fois plus vite. CUDA de NVIDIA et la pile logicielle d\'AMD diffèrent, les résultats changent donc avec le modèle et le moteur.
+- Combien coûte le GMKtec EVO-X5 Pro ?
+- Des tests de novembre 2026 citent $6,799 aux États-Unis pour 192 Go / 2 To. Le prix de lancement dans l\'UE était de 6 599 € (2 To) et 6 899 € (4 To). En France, Materiel.net affichait le modèle 4 To à 9 799,95 € le 2026-12-13, et un reportage en boutique japonaise du 2026-11-30 donne 1 250 000 ¥.
+- Quel bruit fait-il et combien consomme-t-il ?
+- ServeTheHome a mesuré environ 35-36 dBA au repos et 41-42 dBA en charge, avec un pic de 198 W pour l\'ensemble du système. Le bloc d\'alimentation fourni est de 330 W.
+- Faut-il Linux ou un réglage du BIOS pour les grands modèles ?
+- D\'après le comparatif de MindStudio, le BIOS attribue 128 Go au graphique par défaut et il faut passer à 160 Go pour les modèles plus gros. Il indique aussi que WSL ne peut pas utiliser ce GPU : l\'accélération GPU sous Linux demande donc une installation Linux séparée.
+- Existe-t-il un DGX Spark de 192 Go ?
+- Non. NVIDIA propose le DGX Spark avec 128 Go, plus une version 64 Go vendue par des fabricants partenaires. On peut relier deux unités, mais 192 Go dans un seul boîtier relèvent de machines comme l\'EVO-X5 Pro.
+- Test du 2026-11-04 : prix de $6,799 et 5 299 £, essais de LLM locaux dont 45 tokens par seconde.
+- Article du 2026-09-28 : prix normaux de $6,799 (2 To) et $7,099 (4 To), paliers early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Test du 2026-11-30 : consommation, bruit, essais llama.cpp et prix.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparatif du 2026-11-11 : génération, traitement des prompts, réglage BIOS, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Résumé du test d\'ETA Prime avec des chiffres en tokens par seconde.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Mesure du fabricant : 75 tokens par seconde avec Halogen contre 23 avec llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Mesure du fabricant : 28 à 33 tokens par seconde pour GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Article de lancement avec les prix de la boutique UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Prix revendeur français du modèle 4 To.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Prix en boutique et arrivée au Japon.
+- Le GMKtec EVO-X5 Pro est un mini-PC avec AMD Ryzen AI Max+ PRO 495 et 192 Go de mémoire unifiée, qui affiche la même bande passante de 273 GB/s que le NVIDIA DGX Spark de 128 Go et coûte à peu près autant aux dates citées ($6,799 contre $6,950 signalés).
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのはんだ付けLPDDR5X-8533を搭載したmini PCで、GMKtecが2026-09-28に発売を発表しました。NVIDIAのDGX Sparkは128GBで、同じ273 GB/sのメモリ帯域幅を掲載しています。NVIDIAの値上げにより両機の価格はほぼ同じになったため、実際の論点はメモリ容量、ソフトウェア、プロンプト処理速度、ネットワークです。このページは公表仕様、価格、第三者のテスト報告を比較したもので、PromptQuorumはどちらのマシンもテストしていません。
+- **GMKtec EVO-X5 Proは、Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCです。128GBのDGX Sparkより64GB多く、米国価格はほぼ同じで、2TB構成が$6,799、128GB / 4TBのSparkは$6,950と報じられています。** 公開された比較では、テキスト生成速度は近いものの、プロンプト処理はSparkより明らかに遅く、EVO-X5 ProにはCUDAも200 Gbpsの接続もありません。
+- 大きなモデルを載せる目的なら有利です。メモリは192GB対128GBで、WindowsまたはLinuxが使え、価格はほぼ同じです（2TBで$6,799、128GB / 4TBのSparkは$6,950と報道）。CUDAと長い入力にはSparkが向きます。MindStudioの比較では、生成速度は近い一方、プロンプト処理はSparkが1.5～3倍速いとされています。PromptQuorumはどちらもテストしていません。
+- 米国価格: 192GB / 2TBが$6,799、128GB / 4TBのSparkは$6,950と報道
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCで、128GBのNVIDIA DGX Sparkと同じ273 GB/sの帯域幅を掲載し、引用した時点の価格もほぼ同じです（$6,799対$6,950との報道）。
+- 速度: MindStudioの比較では、生成速度はSparkに近く（おおむね約9%以内）、プロンプト処理はEVO-X5 Proが1.5～3倍遅いとされています。
+- 価格: 米国では192GB / 2TBが$6,799で、NVIDIAの128GB / 4TBのDGX Sparkは$6,950と報じられています。差は約$150で、Sparkはストレージが2倍です。
+- GMKtecは、このマシンが最大3,200億パラメータの言語モデルを完全オフラインで実行できると述べていますが、実際の互換性と性能はモデル、ソフトウェア、量子化、ワークロード、システム構成によって変わるとも付け加えています。同社の以前の設計目標は3,000億でした。どちらの数値もベンダーの主張として扱います。
+- EVO-X5 Proの「GPUソフトウェア」の行はAMDの一般的なプラットフォームについての記述です。Sparkの価格は[ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)が2026-10-03に報じたもので、NVIDIAは2026年2月にFounders Editionを$4,699としていました。パートナー製のGB10システムや販売店の価格は異なる場合があります。
+- **米国では、11月公開のレビューが192GB / 2TBモデルを$6,799と伝えています。** 価格は国によって異なり、2026年は何度も変動しているため、注文前に最新の掲載ページを確認してください。
+- [ServeTheHomeのレビュー](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)、2026-11-30（約$6,800）
+- [TechRadarのレビュー](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)、2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)、2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)、2026-12-13に確認
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)、2026-11-30
+- 4TBについては、[発売時の報道](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html)と[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099-super-early-bird-dea
+- **独立したレビューが公開されました。高性能ではあるものの、Strix Haloマシンの速度クラスを変えるものではないという内容です。** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)（2026-11-30）は、システム全体のピークを198 W、アイドル時約35～36 dBA、負荷時41～42 dBAと測定し、追加のメモリはトークン/秒をあまり変えないと述べています。Qwen3.8 27BとQwen3.6 35B-A3
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)（2026-11-04）はQwen3-Coder-Nextで毎秒45トークンを報告し、DeepSeek-V4-Flash（155.7GB）は動作するものの実用には遅すぎたとしています。ETA Primeの動画テストを要約した[Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)によると、122BのQwen 3モデルで毎秒20.8トークン、GPT-OSSで
+- DGX Sparkと比べた[MindStudioの記事](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)（2026-11-11）は、中規模モデル数種の生成速度が約9%以内である一方、プロンプト処理はEVO-X5 Proが1.5～3倍遅いと報告しています。27Bモデルに1万トークンのファイルを入力した場合、最初のトークンまで約30秒対12秒です。BIOSは初期設定でグラフィックスに128GBしか割り当てず、160GBに上げると約140～157GBのモデルが毎秒約14～16トークンで動いたとも述べています。
+- GMKtec自身の数値はより高く、ベンダー測定です。専用エンジンHalogenでQwen3.8-Flash-Nextが[毎秒約75トークン](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)（llama.cppでは約23）、GLM-5.3-Flashが[毎秒28～33トークン](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-
+- **見送り:** 大きなファイルを繰り返し読むコーディングエージェントなど長い入力が中心で、メモリ容量よりプロンプト処理の待ち時間を重視する人。
+- [DGX Spark](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation): 128GBと200 Gbpsネットワークを備えるNVIDIAのCUDAシステム。128GB / 4TBは$6,950と報じられています。[カテゴリ比較](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)も参照。
+- GMKtecは、モデル、ソフトウェア、量子化、構成によるとしたうえで、最大3,200億パラメータの完全オフライン推論に対応すると述べています。GMKtecのブログは320B級のGLM-5.3-Flashで毎秒28～33トークンとしていますが、これはベンダー測定です。PromptQuorumはテストしていません。
+- 明確には言えません。MindStudioの比較では中規模モデル数種の生成速度は約9%以内でしたが、長いプロンプトの処理はSparkが1.5～3倍速い結果でした。NVIDIAのCUDAとAMDのソフトウェアは異なるため、結果はモデルとエンジンで変わります。
+- GMKtec EVO-X5 Proの価格はいくらですか？
+- 2026年11月のレビューは米国で192GB / 2TBを$6,799と伝えています。EUの発売時価格は€6,599（2TB）と€6,899（4TB）でした。フランスのMateriel.netは2026-12-13時点で4TBモデルを€9,799.95、日本の店頭報道（2026-11-30）は¥1,250,000としています。
+- ServeTheHomeの測定では、アイドル時約35～36 dBA、負荷時41～42 dBA、システム全体のピークは198 Wです。付属の電源アダプターは330 Wです。
+- 大きなモデルにはLinuxやBIOS設定の変更が必要ですか？
+- MindStudioの比較によると、BIOSは初期設定でグラフィックスに128GBを割り当てるため、それより大きいモデルには160GBへの変更が必要です。WSLはこのGPUを使えないとも報告されており、LinuxでGPUを使うには別途Linuxのインストールが必要です。
+- ありません。NVIDIAのDGX Sparkは128GBで、パートナーメーカーが販売する64GB版もあります。2台を接続できますが、1台で192GBという構成はEVO-X5 Proのようなマシンの選択肢です。
+- 2026-11-04のレビュー。$6,799と£5,299の価格、毎秒45トークンを含むローカルLLMテスト。
+- 2026-09-28の発売報道。通常価格$6,799（2TB）と$7,099（4TB）、早割価格。
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30のレビュー。消費電力、騒音、llama.cppテスト、価格。
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11の比較記事。生成とプロンプト処理の速度、BIOSのメモリ設定、WSL。
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ETA Primeのテストをトークン/秒の数値とともに要約。
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- ベンダー測定。Halogenで毎秒75トークン、llama.cppで23。
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- ベンダー測定。GLM-5.3-Flashで毎秒28～33トークン。
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCで、128GBのNVIDIA DGX Sparkと同じ273 GB/sの帯域幅を掲載し、引用した時点の価格もほぼ同じです（$6,799対$6,950との報道）。
+- GMKtec EVO-X5 Pro是一款围绕AMD Ryzen AI Max+ PRO 495打造的迷你主机，配备192 GB焊接式LPDDR5X-8533内存，由GMKtec于2026-09-28发布。NVIDIA的DGX Spark内存为128 GB，列出的内存带宽同为273 GB/s；在NVIDIA涨价之后，两者价格大致相同，因此真正要看的是内存容量、软件、提示词处理速度和网络。本页对比公布的规格、价格和第三方测试报道；PromptQuorum没有测试过这两台机器。
+- **GMKtec EVO-X5 Pro是一款搭载Ryzen AI Max+ PRO 495、192 GB统一内存的迷你主机，比128 GB的DGX Spark多64 GB，美国价格大致相同：2 TB版$6,799，128 GB / 4 TB的Spark据报道为$6,950。** 一篇公开的对比发现两者文本生成速度接近，但提示词处理明显慢于Spark，而且EVO-X5 Pro没有CUDA，也没有200 Gbps互联。
+- 要装下更大的模型，它更合适：192 GB对128 GB，可选Windows或Linux，价格大致相同（2 TB版$6,799，128 GB / 4 TB的Spark据报道为$6,950）。需要CUDA和长输入时Spark更合适：MindStudio的对比显示其提示词处理快1.5到3倍，生成速度则接近。PromptQuorum没有测试过这两台机器。
+- 美国价格：192 GB / 2 TB为$6,799，128 GB / 4 TB的Spark据报道为$6,950
+- GMKtec EVO-X5 Pro是一款配备AMD Ryzen AI Max+ PRO 495和192 GB统一内存的迷你主机，列出与128 GB NVIDIA DGX Spark相同的273 GB/s带宽，在所引用日期价格也大致相同（$6,799对比报道的$6,950）。
+- 速度：MindStudio的对比称生成速度接近Spark，通常相差约9%以内，但EVO-X5 Pro的提示词处理慢1.5到3倍。
+- 价格：美国192 GB / 2 TB版$6,799；NVIDIA的128 GB / 4 TB DGX Spark据报道为$6,950，两者标价相差约$150，且Spark的存储多一倍。
+- GMKtec表示，这台机器可以完全离线运行最高3200亿参数的语言模型，并补充说，实际兼容性和性能取决于模型、软件、量化方式、工作负载和系统配置。该公司早先的设计目标是3000亿。我们把这两个数字都视为厂商的说法。
+- EVO-X5 Pro的“GPU软件”一行描述的是AMD的通用平台。Spark价格为[ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)于2026-10-03报道的价格；NVIDIA曾在2026年2月将Founders Edition定为$4,699。合作厂商的GB10系统和零售商价格可能不同。
+- **在美国，11月发布的评测给出的192 GB / 2 TB型号价格为$6,799。** 各国价格不同，且2026年多次波动，下单前请打开实时页面。
+- [ServeTheHome评测](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)，2026-11-30（约$6,800）
+- [TechRadar评测](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)，2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)，2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)，2026-12-13查看
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)，2026-11-30
+- 4 TB版方面，[发布报道](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html)和[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099-super-early-bird-deal-c
+- **现在已经有独立评测：它们显示这是一台能力不错的机器，但并没有改变Strix Halo系统的速度级别。** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)（2026-11-30）测得整机峰值198 W，空闲约35-36 dBA，负载下41-42 dBA，并指出多出的内存对每秒token数影响不大。其使用Qwen3.8 27B和Qwen3.6 35B-A3B的llama.cpp测试显示，它接近一台高速的Ryzen AI 
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)（2026-11-04）报告Qwen3-Coder-Next达到每秒45个token，并称DeepSeek-V4-Flash（155.7 GB）可以运行，但太慢而不实用。ETA Prime的视频测试经[Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)整理：122B的Qwen 3模型每秒20.8个token，GPT-OSS为54.2，比EVO-X2高几
+- [MindStudio的对比](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)（2026-11-11）称，与DGX Spark相比，几款中等模型的生成速度相差约9%以内，但EVO-X5 Pro的提示词处理慢1.5到3倍：27B模型处理1万token的文件，首个token约需30秒对12秒。文章还称BIOS默认只给显卡分配128 GB；调到160 GB后，约140-157 GB的模型能加载，速度约每秒14-16个token。
+- GMKtec自己的数字更高，属于厂商测量：使用专用引擎Halogen运行Qwen3.8-Flash-Next[约每秒75个token](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)，llama.cpp约23个；GLM-5.3-Flash为[每秒28-33个token](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo
+- **跳过：** 主要处理长输入的人（例如反复读取大文件的编程代理），如果提示词处理的等待时间比内存容量更重要。
+- [DGX Spark](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)：NVIDIA的CUDA系统，128 GB内存、200 Gbps网络，128 GB / 4 TB据报道为$6,950；参见[品类对比](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)。
+- GMKtec表示它支持完全离线推理最高3200亿参数的模型，具体取决于模型、软件、量化方式和配置。GMKtec博客称320B级的GLM-5.3-Flash为每秒28-33个token，这是厂商测量。PromptQuorum没有测试过。
+- 并不明确。MindStudio的对比称几款中等模型的生成速度相差约9%以内，但Spark处理长提示词快1.5到3倍。NVIDIA的CUDA与AMD的软件栈不同，因此结果随模型和引擎而变。
+- 2026年11月的评测给出美国192 GB / 2 TB版$6,799。欧盟发布价为€6,599（2 TB）和€6,899（4 TB）。法国Materiel.net在2026-12-13标价4 TB版€9,799.95，日本门店报道（2026-11-30）为¥1,250,000。
+- ServeTheHome测得空闲约35-36 dBA，负载下41-42 dBA，整机峰值198 W。随附的电源适配器额定330 W。
+- 据MindStudio的对比，BIOS默认给显卡分配128 GB，运行更大的模型需调到160 GB。文章还称WSL无法使用这块GPU，因此在Linux下使用GPU加速需要单独安装Linux。
+- 没有。NVIDIA的DGX Spark为128 GB，另有由合作厂商销售的64 GB版本。两台可以互联，但单机192 GB是EVO-X5 Pro这类机器的选择。
+- 2026-11-04评测：$6,799和£5,299价格，本地大模型测试含每秒45个token。
+- 2026-09-28发布报道：正常价$6,799（2 TB）和$7,099（4 TB），早鸟价档位。
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30评测：功耗、噪音、llama.cpp测试与价格。
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11对比：生成与提示词处理速度、BIOS内存设置、WSL。
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- 厂商测量：Halogen每秒75个token，llama.cpp为23。
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- 厂商测量：GLM-5.3-Flash每秒28-33个token。
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Pro是一款配备AMD Ryzen AI Max+ PRO 495和192 GB统一内存的迷你主机，列出与128 GB NVIDIA DGX Spark相同的273 GB/s带宽，在所引用日期价格也大致相同（$6,799对比报道的$6,950）。
+- El GMKtec EVO-X5 Pro es un mini PC basado en el AMD Ryzen AI Max+ PRO 495 con 192 GB de LPDDR5X-8533 soldada, lanzado por GMKtec el 2026-09-28. La DGX Spark de NVIDIA tiene 128 GB e indica el mismo ancho de banda de 273 GB/s y, desde la subida de precio de NVIDIA, ambos cuestan más o menos lo mismo,
+- **El GMKtec EVO-X5 Pro es un mini PC con Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada, 64 GB más que la DGX Spark de 128 GB, por un precio parecido en EE. UU.: $6,799 con 2 TB frente a los $6,950 publicados para la Spark de 128 GB / 4 TB.** Una comparativa publicada halló una velocidad de gen
+- Es mejor para cargar modelos más grandes: 192 GB frente a 128 GB, Windows o Linux y un precio parecido ($6,799 con 2 TB frente a los $6,950 publicados para la Spark de 128 GB / 4 TB). La Spark conviene más para CUDA y entradas largas: una comparativa de MindStudio midió un procesamiento de prompts e
+- Precio en EE. UU.: $6,799 por 192 GB / 2 TB frente a $6,950 publicados para la Spark de 128 GB / 4 TB
+- El GMKtec EVO-X5 Pro es un mini PC con AMD Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada que indica el mismo ancho de banda de 273 GB/s que la NVIDIA DGX Spark de 128 GB y cuesta más o menos lo mismo en las fechas citadas ($6,799 frente a $6,950 publicados).
+- Velocidad: una comparativa de MindStudio indica una generación cercana a la de la Spark, normalmente con una diferencia de un 9 % como máximo, pero un procesamiento de prompts entre 1,5 y 3 veces más lento en el EVO-X5 Pro.
+- Precio: $6,799 por 192 GB / 2 TB en EE. UU.; la DGX Spark de 128 GB / 4 TB de NVIDIA se publica a $6,950. La diferencia es de unos $150 y la Spark tiene el doble de almacenamiento.
+- GMKtec afirma que el equipo ejecuta modelos de lenguaje de hasta 320 mil millones de parámetros totalmente sin conexión, y añade que la compatibilidad y el rendimiento reales dependen del modelo, el software, la cuantización, la carga de trabajo y la configuración del sistema. El objetivo de diseño 
+- La fila "Software de GPU" del EVO-X5 Pro describe la plataforma general de AMD. El precio de la Spark es el publicado por [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) el 2026-10-03; NVIDIA había fijado la Founders Edition en $4,699 en feb
+- **En EE. UU., las reseñas publicadas en noviembre citan $6,799 para el modelo de 192 GB / 2 TB.** Los precios cambian según el país y se han movido varias veces en 2026; abre el anuncio en vivo antes de pedir.
+- [Reseña de ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (unos $6,800)
+- También en TechRadar, 2026-11-04
+- [Reseña de TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Precio normal de lanzamiento
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consultado el 2026-12-13
+- Precio de tienda, en stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Precio en tienda de Akihabara
+- Para 4 TB, la [noticia de lanzamiento](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html) y [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-0
+- **Ya hay reseñas independientes: muestran un equipo capaz que no cambia la clase de velocidad de un sistema Strix Halo.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) midió un pico de 198 W en todo el sistema, unos 35-36
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) registró 45 tokens por segundo con Qwen3-Coder-Next; DeepSeek-V4-Flash (155,7 GB) funcionaba, pero demasiado lento para ser útil. Una prueba en vídeo de ETA Prime, resumida por [Geeky Gadgets](https://www.geeky-
+- Una [comparativa de MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) con la DGX Spark indica una generación con diferencias de hasta un 9 % en varios modelos medianos, pero un procesamiento de prompts entre 1,5 y 3 veces más lento en el EVO-X5 Pro: unos 
+- Las cifras de GMKtec son más altas y son mediciones del fabricante: [unos 75 tokens por segundo](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) con Qwen3.8-Flash-Next y el motor especializado Halogen, frente a unos 23 con llama.cpp,
+- **Descártalo:** quien trabaje sobre todo con entradas largas, como agentes de código que releen archivos grandes, si la espera del procesamiento de prompts pesa más que el tamaño de la memoria.
+- [DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation): el sistema CUDA de NVIDIA con 128 GB y red de 200 Gbps, publicado a $6,950 en 128 GB / 4 TB; consulta la [comparación de la categoría](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec afirma que admite inferencia totalmente sin conexión de hasta 320 mil millones de parámetros, según el modelo, el software, la cuantización y la configuración. El blog de GMKtec da 28-33 tokens por segundo para GLM-5.3-Flash, de clase 320B; es una medición del fabricante. PromptQuorum no lo h
+- No claramente. Una comparativa de MindStudio indica una generación con diferencias de hasta un 9 % en varios modelos medianos, pero la Spark procesó los prompts largos entre 1,5 y 3 veces más rápido. CUDA de NVIDIA y el software de AMD difieren, así que los resultados cambian con el modelo y el moto
+- ¿Cuánto cuesta el GMKtec EVO-X5 Pro?
+- Las reseñas de noviembre de 2026 citan $6,799 en EE. UU. por 192 GB / 2 TB. El precio de lanzamiento en la UE fue de 6.599 € (2 TB) y 6.899 € (4 TB). En Francia, Materiel.net listaba el modelo de 4 TB a 9.799,95 € el 2026-12-13, y un reportaje de tienda japonesa del 2026-11-30 da 1.250.000 ¥.
+- ¿Cuánto ruido hace y cuánto consume?
+- ServeTheHome midió unos 35-36 dBA en reposo y 41-42 dBA bajo carga, con un pico de 198 W en todo el sistema. El adaptador incluido es de 330 W.
+- ¿Necesito Linux o cambiar la BIOS para modelos grandes?
+- Según la comparativa de MindStudio, la BIOS asigna 128 GB a los gráficos por defecto y hay que subirlo a 160 GB para modelos mayores. También indica que WSL no puede usar esta GPU, así que la aceleración por GPU en Linux requiere una instalación de Linux aparte.
+- ¿Existe una DGX Spark de 192 GB?
+- No. NVIDIA ofrece la DGX Spark con 128 GB, además de una versión de 64 GB vendida por fabricantes asociados. Se pueden enlazar dos unidades, pero 192 GB en una sola caja es una opción de equipos como el EVO-X5 Pro.
+- Reseña del 2026-11-04: precios de $6,799 y 5.299 £, pruebas con LLM locales, entre ellas 45 tokens por segundo.
+- Noticia del 2026-09-28: precios normales de $6,799 (2 TB) y $7,099 (4 TB), tramos early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Reseña del 2026-11-30: consumo, ruido, pruebas con llama.cpp y precio.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparativa del 2026-11-11: generación, procesamiento de prompts, ajuste de BIOS y WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Resumen de la prueba de ETA Prime con cifras en tokens por segundo.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Medición del fabricante: 75 tokens por segundo con Halogen frente a 23 con llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Medición del fabricante: 28-33 tokens por segundo con GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Noticia de lanzamiento con precios de la tienda de la UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Precio de tienda en Francia del modelo de 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Precio en tienda y llegada a Japón.
+- El GMKtec EVO-X5 Pro es un mini PC con AMD Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada que indica el mismo ancho de banda de 273 GB/s que la NVIDIA DGX Spark de 128 GB y cuesta más o menos lo mismo en las fechas citadas ($6,799 frente a $6,950 publicados).
+- O GMKtec EVO-X5 Pro é um mini PC construído em torno do AMD Ryzen AI Max+ PRO 495 com 192 GB de LPDDR5X-8533 soldada, lançado pela GMKtec em 2026-09-28. O DGX Spark da NVIDIA tem 128 GB e lista a mesma largura de banda de 273 GB/s e, desde o aumento de preço da NVIDIA, os dois custam quase o mesmo, 
+- **O GMKtec EVO-X5 Pro é um mini PC com Ryzen AI Max+ PRO 495 e 192 GB de memória unificada, 64 GB a mais que o DGX Spark de 128 GB, por um preço parecido nos EUA: $6,799 com 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB.** Uma comparação publicada encontrou velocidade de geração pareci
+- É melhor para carregar modelos maiores: 192 GB contra 128 GB, Windows ou Linux e preço parecido ($6,799 com 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB). O Spark é melhor para CUDA e entradas longas: uma comparação da MindStudio mediu processamento de prompts de 1,5 a 3 vezes mais rá
+- Preço nos EUA: $6,799 para 192 GB / 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB
+- O GMKtec EVO-X5 Pro é um mini PC com AMD Ryzen AI Max+ PRO 495 e 192 GB de memória unificada que lista a mesma largura de banda de 273 GB/s do NVIDIA DGX Spark de 128 GB e custa quase o mesmo nas datas citadas ($6,799 contra $6,950 reportados).
+- Velocidade: uma comparação da MindStudio indica geração próxima à do Spark, em geral com diferença de até cerca de 9%, mas processamento de prompts de 1,5 a 3 vezes mais lento no EVO-X5 Pro.
+- Preço: $6,799 para 192 GB / 2 TB nos EUA; o DGX Spark de 128 GB / 4 TB da NVIDIA é reportado a $6,950. A diferença é de cerca de $150 e o Spark tem o dobro de armazenamento.
+- A GMKtec afirma que a máquina executa modelos de linguagem de até 320 bilhões de parâmetros totalmente offline, e acrescenta que a compatibilidade e o desempenho reais dependem do modelo, do software, da quantização, da carga de trabalho e da configuração do sistema. A meta de projeto anterior da em
+- A linha "Software de GPU" do EVO-X5 Pro descreve a plataforma geral da AMD. O preço do Spark é o reportado pela [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) em 2026-10-03; a NVIDIA havia fixado a Founders Edition em $4,699 em fevereiro de
+- **Nos EUA, análises publicadas em novembro citam $6,799 para o modelo de 192 GB / 2 TB.** Os preços variam por país e mudaram várias vezes em 2026; abra o anúncio atual antes de pedir.
+- [Análise da ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (cerca de $6,800)
+- Também na TechRadar, 2026-11-04
+- [Análise da TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Preço regular no lançamento
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consultado em 2026-12-13
+- Preço de loja, em estoque
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Preço em loja de Akihabara
+- Para 4 TB, a [notícia de lançamento](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html) e a [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-0
+- **Já existem análises independentes: elas mostram uma máquina capaz que não muda a classe de velocidade de um sistema Strix Halo.** A [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) mediu pico de 198 W no sistema inteiro, c
+- A [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) registrou 45 tokens por segundo com o Qwen3-Coder-Next; o DeepSeek-V4-Flash (155,7 GB) rodou, mas lento demais para ser útil. Um teste em vídeo do ETA Prime, resumido pela [Geeky Gadgets](https://www.geeky-gad
+- Uma [comparação da MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) com o DGX Spark indica geração com diferença de até cerca de 9% em vários modelos médios, mas processamento de prompts de 1,5 a 3 vezes mais lento no EVO-X5 Pro: cerca de 30 segundos con
+- Os números da GMKtec são mais altos e são medições do fabricante: [cerca de 75 tokens por segundo](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) no Qwen3.8-Flash-Next com o motor especializado Halogen, contra cerca de 23 no llama.c
+- **Evite:** quem trabalha principalmente com entradas longas, como agentes de código que releem arquivos grandes, se a espera no processamento de prompts pesar mais que o tamanho da memória.
+- [DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation): o sistema CUDA da NVIDIA com 128 GB e rede de 200 Gbps, reportado a $6,950 na versão de 128 GB / 4 TB; veja a [comparação da categoria](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- A GMKtec afirma que ele suporta inferência totalmente offline de até 320 bilhões de parâmetros, dependendo do modelo, do software, da quantização e da configuração. O blog da GMKtec informa 28-33 tokens por segundo no GLM-5.3-Flash, da classe 320B; é uma medição do fabricante. A PromptQuorum não o t
+- Não de forma clara. Uma comparação da MindStudio indica geração com diferença de até cerca de 9% em vários modelos médios, mas o Spark processou prompts longos de 1,5 a 3 vezes mais rápido. O CUDA da NVIDIA e o software da AMD diferem, então os resultados mudam conforme o modelo e o motor.
+- Quanto custa o GMKtec EVO-X5 Pro?
+- Análises de novembro de 2026 citam $6,799 nos EUA para 192 GB / 2 TB. O preço de lançamento na UE foi de € 6.599 (2 TB) e € 6.899 (4 TB). Na França, a Materiel.net listava o modelo de 4 TB a € 9.799,95 em 2026-12-13, e uma reportagem de loja japonesa de 2026-11-30 informa ¥ 1.250.000.
+- Qual é o ruído e o consumo?
+- A ServeTheHome mediu cerca de 35-36 dBA em repouso e 41-42 dBA sob carga, com pico de 198 W no sistema inteiro. A fonte incluída é de 330 W.
+- Preciso de Linux ou mudar o BIOS para modelos grandes?
+- Segundo a comparação da MindStudio, o BIOS reserva 128 GB para os gráficos por padrão, e é preciso subir para 160 GB em modelos maiores. O texto também diz que o WSL não usa esta GPU, então a aceleração por GPU no Linux exige uma instalação separada do Linux.
+- Existe um DGX Spark de 192 GB?
+- Não. A NVIDIA oferece o DGX Spark com 128 GB, além de uma versão de 64 GB vendida por fabricantes parceiros. É possível ligar duas unidades, mas 192 GB em uma única caixa é opção de máquinas como o EVO-X5 Pro.
+- Análise de 2026-11-04: preços de $6,799 e £ 5.299, testes de LLM local, incluindo 45 tokens por segundo.
+- Notícia de 2026-09-28: preços regulares de $6,799 (2 TB) e $7,099 (4 TB), faixas early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Análise de 2026-11-30: consumo, ruído, testes com llama.cpp e preço.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparação de 2026-11-11: geração, processamento de prompts, ajuste do BIOS e WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Resumo do teste do ETA Prime com números em tokens por segundo.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Medição do fabricante: 75 tokens por segundo com Halogen contra 23 com llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Medição do fabricante: 28-33 tokens por segundo no GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Notícia de lançamento com preços da loja da UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Preço de loja na França do modelo de 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Preço em loja e chegada ao Japão.
+- O GMKtec EVO-X5 Pro é um mini PC com AMD Ryzen AI Max+ PRO 495 e 192 GB de memória unificada que lista a mesma largura de banda de 273 GB/s do NVIDIA DGX Spark de 128 GB e custa quase o mesmo nas datas citadas ($6,799 contra $6,950 reportados).
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر مبني على AMD Ryzen AI Max+ PRO 495 بذاكرة LPDDR5X-8533 ملحومة بسعة 192 GB، أطلقته GMKtec في 2026-09-28. يملك NVIDIA DGX Spark ذاكرة بسعة 128 GB ويعلن عرض النطاق نفسه 273 GB/s، وبعد رفع NVIDIA سعره صار الجهازان متقاربين في الثمن، فتتركز الأسئلة في سعة الذاكرة والبر
+- **جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، أي أكثر بـ 64 GB من DGX Spark ذي 128 GB، بسعر أمريكي متقارب: $6,799 مع 2 TB مقابل $6,950 ذُكرت لطراز Spark بسعة 128 GB / 4 TB.** وجدت مقارنة منشورة سرعة توليد متقاربة، لكن معالجة المطالبات أبطأ بوضوح من Spar
+- هو الأفضل لتحميل نماذج أكبر: 192 GB مقابل 128 GB، مع Windows أو Linux وسعر متقارب ($6,799 مع 2 TB مقابل $6,950 ذُكرت لـ Spark بسعة 128 GB / 4 TB). أما Spark فأنسب لـ CUDA والمدخلات الطويلة: وجدت مقارنة من MindStudio أن معالجته للمطالبات أسرع 1.5 إلى 3 مرات مع سرعة توليد متقاربة. لم تختبر PromptQuoru
+- السعر الأمريكي: $6,799 لطراز 192 GB / 2 TB مقابل $6,950 ذُكرت لـ Spark بسعة 128 GB / 4 TB
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج AMD Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، يعلن عرض النطاق نفسه 273 GB/s كما في NVIDIA DGX Spark بسعة 128 GB، وسعرهما متقارب في التواريخ المذكورة ($6,799 مقابل $6,950 المذكورة).
+- السرعة: تذكر مقارنة MindStudio أن سرعة التوليد قريبة من Spark، بفارق لا يتجاوز نحو 9% عادةً، لكن معالجة المطالبات على EVO-X5 Pro أبطأ 1.5 إلى 3 مرات.
+- السعر: $6,799 لطراز 192 GB / 2 TB في الولايات المتحدة؛ ويُذكر سعر DGX Spark بسعة 128 GB / 4 TB من NVIDIA عند $6,950. الفارق نحو $150 ولدى Spark ضعف التخزين.
+- تذكر GMKtec أن الجهاز يشغّل نماذج لغوية تصل إلى 320 مليار معامل دون اتصال بالإنترنت بالكامل، وتضيف أن التوافق والأداء الفعليين يعتمدان على النموذج والبرنامج والتكميم وحمل العمل وإعداد النظام. وكان هدف تصميمها السابق 300 مليار. نعدّ الرقمين ادعاءً من الشركة المصنّعة.
+- يصف سطر "برمجيات الرسومات" لـ EVO-X5 Pro منصة AMD العامة. وسعر Spark هو ما ذكرته [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) في 2026-10-03؛ وكانت NVIDIA قد حددت سعر Founders Edition عند $4,699 في فبراير 2026. وقد تختلف أسعار أنظمة GB10 ل
+- **في الولايات المتحدة، تذكر مراجعات نُشرت في نوفمبر سعر $6,799 لطراز 192 GB / 2 TB.** تختلف الأسعار من بلد إلى آخر وقد تحركت مرارًا في 2026؛ افتح القائمة الحية قبل الطلب.
+- [مراجعة ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)، 2026-11-30 (نحو $6,800)
+- وذكرته TechRadar في 2026-11-04
+- [مراجعة TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)، 2026-11-04
+- الاتحاد الأوروبي: 2 TB / 4 TB
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)، 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)، قُرئت في 2026-12-13
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)، 2026-11-30
+- لطراز 4 TB يذكر [خبر الإطلاق](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html) و[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099-super-e
+- **صدرت الآن مراجعات مستقلة: تُظهر جهازًا قادرًا لا يغيّر فئة السرعة المعهودة لأنظمة Strix Halo.** قاست [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) ذروة 198 W للنظام كله، ونحو 35-36 dBA في السكون و41-42 dBA تحت الحمل، ور
+- ذكرت [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) 45 token في الثانية مع Qwen3-Coder-Next، وأن DeepSeek-V4-Flash (155.7 GB) اشتغل لكنه أبطأ من أن يكون مفيدًا. وقاس اختبار مصوّر لـ ETA Prime لخّصته [Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5
+- تذكر [مقارنة MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) مع DGX Spark أن سرعة التوليد تختلف بنحو 9% على الأكثر في عدة نماذج متوسطة، لكن معالجة المطالبات على EVO-X5 Pro أبطأ 1.5 إلى 3 مرات: نحو 30 ثانية مقابل 12 ثانية حتى أول token لملف من 10,000 tok
+- أرقام GMKtec أعلى وهي قياسات الشركة المصنّعة: [نحو 75 token في الثانية](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) لنموذج Qwen3.8-Flash-Next بمحرك Halogen المتخصص مقابل نحو 23 مع llama.cpp، و[28-33 token في الثانية](https://de.g
+- **تجنّبه:** من يعمل أساسًا بمدخلات طويلة، مثل وكلاء البرمجة الذين يعيدون قراءة ملفات كبيرة، إذا كان انتظار معالجة المطالبات أهم لديه من سعة الذاكرة.
+- [DGX Spark](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation): نظام NVIDIA مع CUDA بذاكرة 128 GB وشبكة 200 Gbps، ويُذكر سعر طراز 128 GB / 4 TB عند $6,950؛ راجع [المقارنة بين الفئات](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- تذكر GMKtec أنه يدعم الاستدلال دون اتصال بالإنترنت بالكامل لنماذج تصل إلى 320 مليار معامل، بحسب النموذج والبرنامج والتكميم والإعداد. وتذكر مدونة GMKtec 28-33 token في الثانية لنموذج GLM-5.3-Flash من فئة 320B، وهذا قياس الشركة المصنّعة. ولم تختبره PromptQuorum.
+- ليس بوضوح. تذكر مقارنة MindStudio أن سرعة توليد النص تختلف بنحو 9% على الأكثر في عدة نماذج متوسطة، لكن Spark عالج المطالبات الطويلة أسرع 1.5 إلى 3 مرات. ويختلف CUDA من NVIDIA عن برمجيات AMD، لذا تتغير النتائج بحسب النموذج والمحرك.
+- كم سعر GMKtec EVO-X5 Pro؟
+- تذكر مراجعات نوفمبر 2026 سعر $6,799 في الولايات المتحدة لطراز 192 GB / 2 TB. وكان سعر الإطلاق في الاتحاد الأوروبي €6,599 (2 TB) و€6,899 (4 TB). وعرض Materiel.net في فرنسا طراز 4 TB بسعر €9,799.95 في 2026-12-13، ويذكر تقرير متجر ياباني بتاريخ 2026-11-30 سعر ¥1,250,000.
+- ما مدى ضجيجه واستهلاكه للطاقة؟
+- قاست ServeTheHome نحو 35-36 dBA في السكون و41-42 dBA تحت الحمل، وذروة 198 W للنظام كله. ومحوّل الطاقة المرفق مصنّف عند 330 W.
+- هل أحتاج إلى Linux أو تغيير في BIOS للنماذج الكبيرة؟
+- بحسب مقارنة MindStudio يخصص BIOS للرسومات 128 GB افتراضيًا، ويلزم رفعها إلى 160 GB للنماذج الأكبر. وتذكر أيضًا أن WSL لا يستطيع استخدام هذا المعالج الرسومي، لذا يتطلب تسريع GPU على Linux تثبيتًا منفصلًا له.
+- هل يوجد DGX Spark بسعة 192 GB؟
+- لا. تقدم NVIDIA جهاز DGX Spark بسعة 128 GB، إضافة إلى نسخة 64 GB يبيعها المصنّعون الشركاء. يمكن ربط وحدتين، لكن 192 GB في صندوق واحد خيار متاح في أجهزة مثل EVO-X5 Pro.
+- مراجعة 2026-11-04: سعرا $6,799 و£5,299 واختبارات LLM محلية منها 45 token في الثانية.
+- خبر 2026-09-28: السعران العاديان $6,799 (2 TB) و$7,099 (4 TB) وشرائح الحجز المبكر.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- مراجعة 2026-11-30: الطاقة والضجيج واختبارات llama.cpp والسعر.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- مقارنة 2026-11-11: سرعة التوليد ومعالجة المطالبات وإعداد ذاكرة BIOS وWSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ملخص اختبار ETA Prime بأرقام tokens في الثانية.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- قياس الشركة: 75 token في الثانية مع Halogen مقابل 23 مع llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- قياس الشركة: 28-33 token في الثانية لنموذج GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- خبر الإطلاق مع أسعار المتجر الأوروبي.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- سعر متجر فرنسي لطراز 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- سعر المتجر في اليابان ووصول الجهاز.
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج AMD Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، يعلن عرض النطاق نفسه 273 GB/s كما في NVIDIA DGX Spark بسعة 128 GB، وسعرهما متقارب في التواريخ المذكورة ($6,799 مقابل $6,950 المذكورة).
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB의 납땜형 LPDDR5X-8533을 탑재한 미니 PC로, GMKtec이 2026-09-28에 출시했습니다. NVIDIA의 DGX Spark는 128GB이며 동일한 273 GB/s 메모리 대역폭을 안내합니다. NVIDIA의 가격 인상 이후 두 기기의 가격이 비슷해졌으므로 실제 쟁점은 메모리 용량, 소프트웨어, 프롬프트 처리 속도, 네트워킹입니다. 이 페이지는 공개된 사양과 가격, 제3자의 테스트 보도를 비교하며, PromptQuorum은 두 기
+- **GMKtec EVO-X5 Pro는 Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB DGX Spark보다 64GB가 많으면서 미국 가격은 비슷합니다. 2TB 모델은 $6,799이고, 128GB / 4TB Spark는 $6,950로 보도되었습니다.** 공개된 비교에서는 텍스트 생성 속도는 비슷했지만 프롬프트 처리가 Spark보다 뚜렷이 느렸으며, EVO-X5 Pro에는 CUDA와 200 Gbps 링크가 없습니다.
+- 더 큰 모델을 올리기에는 유리합니다. 메모리가 192GB 대 128GB이고 Windows 또는 Linux를 쓸 수 있으며 가격이 비슷합니다(2TB $6,799, 128GB / 4TB Spark는 $6,950로 보도). CUDA와 긴 입력에는 Spark가 낫습니다. MindStudio의 비교에서 Spark의 프롬프트 처리는 1.5~3배 빨랐고 생성 속도는 비슷했습니다. PromptQuorum은 두 기기 모두 테스트하지 않았습니다.
+- 미국 가격: 192GB / 2TB $6,799, 128GB / 4TB Spark는 $6,950로 보도
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB NVIDIA DGX Spark와 같은 273 GB/s 대역폭을 안내하며 인용한 시점의 가격도 비슷합니다($6,799 대 보도된 $6,950).
+- 속도: MindStudio의 비교에 따르면 생성 속도는 Spark와 비슷해 대체로 약 9% 이내이지만, EVO-X5 Pro의 프롬프트 처리는 1.5~3배 느렸습니다.
+- 가격: 미국에서 192GB / 2TB는 $6,799이며, NVIDIA의 128GB / 4TB DGX Spark는 $6,950로 보도되었습니다. 차이는 약 $150이고 Spark의 저장 용량이 두 배입니다.
+- GMKtec은 이 기기가 최대 3,200억 개 파라미터의 언어 모델을 완전 오프라인으로 실행한다고 밝히면서, 실제 호환성과 성능은 모델, 소프트웨어, 양자화, 워크로드, 시스템 구성에 따라 달라진다고 덧붙입니다. 회사의 이전 설계 목표는 3,000억 개였습니다. 두 수치 모두 벤더의 주장으로 취급합니다.
+- EVO-X5 Pro의 "GPU 소프트웨어" 행은 AMD의 일반 플랫폼을 설명합니다. Spark 가격은 [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)이 2026-10-03에 보도한 값이며, NVIDIA는 2026년 2월 Founders Edition을 $4,699로 정했습니다. 파트너 GB10 시스템과 판매점의 가격은 다를 수 있습니다.
+- **미국에서는 11월에 공개된 리뷰들이 192GB / 2TB 모델을 $6,799로 전합니다.** 가격은 국가마다 다르고 2026년에 여러 차례 움직였으므로, 주문 전에 실시간 목록을 확인하십시오.
+- [ServeTheHome 리뷰](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (약 $6,800)
+- TechRadar도 2026-11-04에 게재
+- [TechRadar 리뷰](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), 2026-12-13 확인
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- 4TB는 [출시 보도](https://www.notebookcheck.net/AMD-Gorgon-Halo-equipped-GMKtec-mini-PC-launches-with-160GB-VRAM-support.1410281.0.html)와 [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099-super-early-bird-deal-cu
+- **이제 독립 리뷰가 나왔습니다. 성능이 좋은 기기이지만 Strix Halo 시스템의 속도 등급을 바꾸지는 않는다는 내용입니다.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)(2026-11-30)은 시스템 전체 최대 198 W, 유휴 시 약 35~36 dBA, 부하 시 41~42 dBA를 측정했고, 추가 메모리가 초당 토큰 수를 크게 바꾸지는 않는다고 밝혔습니다. Qwen3.8
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)(2026-11-04)는 Qwen3-Coder-Next에서 초당 45토큰을 보고했고, DeepSeek-V4-Flash(155.7GB)는 실행되지만 쓰기에는 너무 느리다고 했습니다. ETA Prime의 영상 테스트를 정리한 [Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)에 따르면 122B Qwen 3 모델은 초당 20
+- DGX Spark와 비교한 [MindStudio 글](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)(2026-11-11)은 중형 모델 여러 개의 생성 속도는 약 9% 이내이지만 EVO-X5 Pro의 프롬프트 처리가 1.5~3배 느리다고 전합니다. 27B 모델에 1만 토큰 파일을 입력하면 첫 토큰까지 약 30초 대 12초였습니다. BIOS가 기본적으로 그래픽에 128GB만 할당하며, 160GB로 올리면 약 140~157GB 모델이 초당 약 14~16토큰으로
+- GMKtec의 수치는 더 높으며 벤더 측정값입니다. 전용 엔진 Halogen으로 Qwen3.8-Flash-Next에서 [초당 약 75토큰](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)(llama.cpp는 약 23), GLM-5.3-Flash에서 [초당 28~33토큰](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-furth
+- **피하십시오:** 큰 파일을 반복해서 읽는 코딩 에이전트처럼 긴 입력이 주된 작업이고, 메모리 용량보다 프롬프트 처리 대기 시간이 더 중요한 경우입니다.
+- [DGX Spark](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation): 128GB와 200 Gbps 네트워킹을 갖춘 NVIDIA의 CUDA 시스템으로, 128GB / 4TB는 $6,950로 보도되었습니다. [범주 비교](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)를 참고하십시오.
+- GMKtec은 모델, 소프트웨어, 양자화, 구성에 따라 최대 3,200억 개 파라미터의 완전 오프라인 추론을 지원한다고 밝힙니다. GMKtec 블로그는 320B급 GLM-5.3-Flash에서 초당 28~33토큰을 안내하며, 이는 벤더 측정값입니다. PromptQuorum은 테스트하지 않았습니다.
+- 분명하게 말하기 어렵습니다. MindStudio의 비교에서 중형 모델 여러 개의 생성 속도는 약 9% 이내였지만, 긴 프롬프트 처리는 Spark가 1.5~3배 빨랐습니다. NVIDIA의 CUDA와 AMD의 소프트웨어가 달라 결과는 모델과 엔진에 따라 바뀝니다.
+- GMKtec EVO-X5 Pro의 가격은 얼마입니까?
+- 2026년 11월 리뷰는 미국에서 192GB / 2TB를 $6,799로 전합니다. EU 출시 가격은 €6,599(2TB)와 €6,899(4TB)였습니다. 프랑스 Materiel.net은 2026-12-13에 4TB 모델을 €9,799.95로 표시했고, 2026-11-30 일본 매장 보도는 ¥1,250,000입니다.
+- ServeTheHome은 유휴 시 약 35~36 dBA, 부하 시 41~42 dBA, 시스템 전체 최대 198 W를 측정했습니다. 동봉 어댑터는 330 W입니다.
+- 큰 모델을 쓰려면 Linux나 BIOS 변경이 필요합니까?
+- MindStudio의 비교에 따르면 BIOS는 기본으로 그래픽에 128GB를 할당하므로 더 큰 모델은 160GB로 올려야 합니다. WSL은 이 GPU를 사용할 수 없다고도 하므로, Linux에서 GPU 가속을 쓰려면 Linux를 따로 설치해야 합니다.
+- 없습니다. NVIDIA의 DGX Spark는 128GB이며 파트너 제조사가 판매하는 64GB 버전도 있습니다. 두 대를 연결할 수는 있지만 한 대에 192GB는 EVO-X5 Pro 같은 기기의 선택지입니다.
+- 2026-11-04 리뷰: $6,799와 £5,299 가격, 초당 45토큰을 포함한 로컬 LLM 테스트.
+- 2026-09-28 출시 보도: 정가 $6,799(2TB)와 $7,099(4TB), 얼리버드 구간.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30 리뷰: 전력, 소음, llama.cpp 테스트, 가격.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11 비교: 생성·프롬프트 처리 속도, BIOS 메모리 설정, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ETA Prime 테스트를 초당 토큰 수치와 함께 정리.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- 벤더 측정: Halogen 초당 75토큰, llama.cpp 23.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- 벤더 측정: GLM-5.3-Flash 초당 28~33토큰.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB NVIDIA DGX Spark와 같은 273 GB/s 대역폭을 안내하며 인용한 시점의 가격도 비슷합니다($6,799 대 보도된 $6,950).
+
+## 2026-12-13 (vs origin/main)
+- The GMKtec EVO-X5 Pro is a mini PC built around the AMD Ryzen AI Max+ PRO 495 with 192 GB of soldered LPDDR5X-8533, launched by GMKtec on 2026-09-28. NVIDIA\'s DGX Spark has 128 GB and lists the same 273 GB/s memory bandwidth, and since NVIDIA\'s price increase the two now cost about the same, so th
+- **The GMKtec EVO-X5 Pro is a Ryzen AI Max+ PRO 495 mini PC with 192 GB of unified memory, 64 GB more than the 128 GB DGX Spark, at about the same US price: $6,799 with 2 TB against a reported $6,950 for the 128 GB / 4 TB Spark.** One published comparison found similar text-generation speed but clear
+- Better for fitting larger models: it has 192 GB against 128 GB, runs Windows or Linux and costs about the same ($6,799 for 2 TB versus a reported $6,950 for the 128 GB / 4 TB Spark). The Spark is the better choice for CUDA and for long inputs: a MindStudio comparison found its prompt processing 1.5 
+- US price: $6,799 for 192 GB / 2 TB versus a reported $6,950 for the 128 GB / 4 TB Spark
+- The GMKtec EVO-X5 Pro is a mini PC with an AMD Ryzen AI Max+ PRO 495 and 192 GB of unified memory that lists the same 273 GB/s bandwidth as the 128 GB NVIDIA DGX Spark and costs about the same at the cited dates ($6,799 versus a reported $6,950).
+- Speed: a MindStudio comparison reports generation speed close to the Spark, typically within about 9%, but prompt processing 1.5 to 3 times slower on the EVO-X5 Pro.
+- Price: $6,799 for 192 GB / 2 TB in the US; NVIDIA\'s 128 GB / 4 TB DGX Spark is reported at $6,950, so the list prices are about $150 apart and the Spark has twice the storage.
+- GMKtec states that the machine runs language models of up to 320 billion parameters fully offline, and adds that actual compatibility and performance depend on the model, software, quantization, workload and system configuration. The company\'s earlier design target was 300 billion. We treat both nu
+- **The two machines list identical memory bandwidth and cost about the same, so the gap is capacity, software, networking and, according to one comparison, prompt-processing speed.** NVIDIA\'s figures come from its [DGX Spark product page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/
+- The "GPU software" row for the EVO-X5 Pro describes AMD\'s general platform. The Spark price is the one reported by [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) on 2026-10-03; NVIDIA had set the Founders Edition at $4,699 in February 2026
+- **In the US, reviews published in November quote $6,799 for the 192 GB / 2 TB model.** Prices differ by country and have moved repeatedly in 2026, so open the live listing before ordering.
+- [ServeTheHome review](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (about $6,800)
+- Also quoted by TechRadar, 2026-11-04
+- [TechRadar review](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), read 2026-12-13
+- Retailer price, listed in stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- For 4 TB, [GMKtec\'s launch post](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) and [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-a
+- **Independent reviews now exist, and they show a capable box that does not change the speed class of a Strix Halo machine.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) measured a system peak of 198 W, about 35-36 dBA a
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) reported 45 tokens per second with Qwen3-Coder-Next, and said DeepSeek-V4-Flash (155.7 GB) ran but was too slow to be useful. A video test by ETA Prime, summarised by [Geeky Gadgets](https://www.geeky-gadgets.co
+- A [MindStudio comparison](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) with the DGX Spark reports generation speed within about 9% on several mid-sized models, but 1.5 to 3 times slower prompt processing on the EVO-X5 Pro: about 30 seconds against 12 seconds to 
+- GMKtec\'s own figures are higher and are vendor measurements: [about 75 tokens per second](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) for Qwen3.8-Flash-Next with the specialised Halogen engine against about 23 with llama.cpp, an
+- **Skip:** buyers whose work is mostly long inputs, such as coding agents that re-read large files, if waiting for prompt processing matters more than memory size.
+- [DGX Spark](/local-llms/nvidia-dgx-spark-local-ai-workstation): NVIDIA\'s CUDA system with 128 GB and 200 Gbps networking, at a reported $6,950 for 128 GB / 4 TB; see the [category comparison](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec states it supports fully offline inference of up to 320 billion parameters, depending on model, software, quantization and configuration. GMKtec\'s own blog reports 28-33 tokens per second for the 320B-class GLM-5.3-Flash; that is a vendor measurement. PromptQuorum has not tested it.
+- Not clearly. A MindStudio comparison reports text generation within about 9% on several mid-sized models, but the Spark processed long prompts 1.5 to 3 times faster. NVIDIA\'s CUDA and AMD\'s software stack differ, so results change with model and engine.
+- How much does the GMKtec EVO-X5 Pro cost?
+- Reviews from November 2026 quote $6,799 in the US for 192 GB / 2 TB. The EU launch price was €6,599 (2 TB) and €6,899 (4 TB). Materiel.net in France listed the 4 TB model at €9,799.95 on 2026-12-13, and a Japanese shop report of 2026-11-30 gives ¥1,250,000.
+- How loud is it and how much power does it draw?
+- ServeTheHome measured about 35-36 dBA at idle and 41-42 dBA under load, and a peak of 198 W for the whole system. The adapter in the box is rated at 330 W.
+- Do I need Linux or a BIOS change for large models?
+- According to MindStudio\'s comparison, the BIOS assigns 128 GB to graphics by default and you have to raise it to 160 GB for models above that. It also reports that WSL cannot use this GPU, so GPU-accelerated Linux needs a separate Linux installation.
+- Is there a 192 GB DGX Spark?
+- No. NVIDIA lists the DGX Spark with 128 GB, plus a 64 GB version sold by partner manufacturers. Two units can be linked, but 192 GB in one box is an option of systems such as the EVO-X5 Pro.
+- Review of 2026-11-04: $6,799 and £5,299 prices, local LLM tests including 45 tokens per second.
+- Launch coverage of 2026-09-28: $6,799 (2 TB) and $7,099 (4 TB) regular prices, early bird tiers.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Review of 2026-11-30: power, noise, llama.cpp tests and price.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparison of 2026-11-11: generation and prompt-processing speed, BIOS memory setting, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Summary of ETA Prime\'s test with tokens-per-second figures.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Vendor measurement: 75 tokens per second with Halogen against 23 with llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Vendor measurement: 28-33 tokens per second for GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Launch report with EU store prices.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- French retail price for the 4 TB model.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Japanese shop price and arrival report.
+- The GMKtec EVO-X5 Pro is a mini PC with an AMD Ryzen AI Max+ PRO 495 and 192 GB of unified memory that lists the same 273 GB/s bandwidth as the 128 GB NVIDIA DGX Spark and costs about the same at the cited dates ($6,799 versus a reported $6,950).
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB aufgelötetem LPDDR5X-8533, den GMKtec am 2026-09-28 vorgestellt hat. Die DGX Spark von NVIDIA hat 128 GB und nennt dieselbe Speicherbandbreite von 273 GB/s, und seit der Preiserhöhung von NVIDIA kosten beide etwa gleich v
+- **Der GMKtec EVO-X5 Pro ist ein Mini-PC mit Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, 64 GB mehr als die DGX Spark mit 128 GB, zu etwa demselben US-Preis: 6.799 $ mit 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB.** Ein veröffentlichter Vergleich fand ähnliche Geschwindigk
+- Besser für größere Modelle: Er hat 192 GB statt 128 GB, läuft mit Windows oder Linux und kostet etwa gleich viel (6.799 $ mit 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB). Die Spark ist die bessere Wahl für CUDA und lange Eingaben: Ein Vergleich von MindStudio fand ihre Prompt-
+- US-Preis: 6.799 $ für 192 GB / 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, der dieselbe Bandbreite von 273 GB/s nennt wie die NVIDIA DGX Spark mit 128 GB und zu den genannten Stichtagen etwa gleich viel kostet (6.799 $ gegenüber gemeldeten 6.950 $).
+- Geschwindigkeit: Ein Vergleich von MindStudio meldet eine Ausgabegeschwindigkeit nahe an der Spark, meist innerhalb von etwa 9 %, aber eine 1,5- bis 3-mal langsamere Prompt-Verarbeitung beim EVO-X5 Pro.
+- Preis: 6.799 $ für 192 GB / 2 TB in den USA; die DGX Spark von NVIDIA mit 128 GB / 4 TB wird mit 6.950 $ gemeldet. Die Listenpreise liegen etwa 150 $ auseinander, und die Spark hat den doppelten Massenspeicher.
+- GMKtec gibt an, dass das Gerät Sprachmodelle mit bis zu 320 Milliarden Parametern vollständig offline ausführt, und fügt hinzu, dass tatsächliche Kompatibilität und Leistung von Modell, Software, Quantisierung, Workload und Systemkonfiguration abhängen. Das frühere Entwicklungsziel des Unternehmens 
+- **Beide Geräte nennen identische Speicherbandbreite und kosten etwa gleich viel; der Unterschied liegt daher bei Kapazität, Software, Netzwerk und, laut einem Vergleich, bei der Prompt-Verarbeitung.** Die Angaben zu NVIDIA stammen von der [Produktseite der DGX Spark](https://www.nvidia.com/en-us/pro
+- Die Zeile „GPU-Software“ beim EVO-X5 Pro beschreibt die allgemeine Plattform von AMD. Der Spark-Preis ist der von [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) am 2026-10-03 gemeldete; NVIDIA hatte die Founders Edition im Februar 2026 auf 
+- **In den USA nennen im November erschienene Tests 6.799 $ für das Modell mit 192 GB / 2 TB.** Die Preise unterscheiden sich je nach Land und haben sich 2026 mehrfach bewegt; öffnen Sie vor der Bestellung das aktuelle Angebot.
+- [Test von ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (etwa 6.800 $)
+- Auch von TechRadar genannt, 2026-11-04
+- [Test von TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Regulärer Preis zum Start
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), gelesen am 2026-12-13
+- Händlerpreis, als lieferbar geführt
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Für 4 TB nennen der [Bericht zur Einführung](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) und [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192g
+- **Inzwischen gibt es unabhängige Tests: Sie zeigen ein leistungsfähiges Gerät, das die Geschwindigkeitsklasse eines Strix-Halo-Systems nicht verändert.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) maß eine Spitze von 1
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) meldete 45 Token pro Sekunde mit Qwen3-Coder-Next; DeepSeek-V4-Flash (155,7 GB) lief, war aber für die Praxis zu langsam. Ein Videotest von ETA Prime, zusammengefasst von [Geeky Gadgets](https://www.geeky-gadget
+- Ein [Vergleich von MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) mit der DGX Spark meldet bei mehreren mittelgroßen Modellen eine Ausgabegeschwindigkeit innerhalb von etwa 9 %, aber eine 1,5- bis 3-mal langsamere Prompt-Verarbeitung beim EVO-X5 Pro: e
+- Die Werte von GMKtec liegen höher und sind Herstellermessungen: [etwa 75 Token pro Sekunde](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) für Qwen3.8-Flash-Next mit der spezialisierten Engine Halogen gegenüber etwa 23 mit llama.cpp
+- **Eher nicht:** wer vor allem mit langen Eingaben arbeitet, etwa mit Coding-Agenten, die große Dateien erneut lesen, und dem die Wartezeit bei der Prompt-Verarbeitung wichtiger ist als die Speichergröße.
+- [DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation): das CUDA-System von NVIDIA mit 128 GB und 200-Gbit/s-Netzwerk, mit 128 GB / 4 TB für gemeldete 6.950 $; siehe den [Kategorievergleich](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec gibt an, das Gerät unterstütze vollständig offline Inferenz mit bis zu 320 Milliarden Parametern, abhängig von Modell, Software, Quantisierung und Konfiguration. Der GMKtec-Blog nennt für GLM-5.3-Flash der 320B-Klasse 28–33 Token pro Sekunde; das ist eine Herstellermessung. PromptQuorum hat e
+- Nicht eindeutig. Ein Vergleich von MindStudio meldet bei mehreren mittelgroßen Modellen eine Textausgabe innerhalb von etwa 9 %, die Spark verarbeitete lange Prompts aber 1,5- bis 3-mal schneller. CUDA von NVIDIA und der Software-Stack von AMD unterscheiden sich, daher ändern sich die Ergebnisse mit
+- Was kostet der GMKtec EVO-X5 Pro?
+- Tests vom November 2026 nennen in den USA 6.799 $ für 192 GB / 2 TB. Der EU-Startpreis lag bei 6.599 € (2 TB) und 6.899 € (4 TB). Materiel.net in Frankreich führte das 4-TB-Modell am 2026-12-13 mit 9.799,95 €, ein japanischer Ladenbericht vom 2026-11-30 nennt 1.250.000 ¥.
+- Wie laut ist er und wie viel Strom braucht er?
+- ServeTheHome maß etwa 35–36 dBA im Leerlauf und 41–42 dBA unter Last sowie eine Spitze von 198 W für das gesamte System. Das beiliegende Netzteil ist für 330 W ausgelegt.
+- Brauche ich für große Modelle Linux oder eine BIOS-Änderung?
+- Laut dem Vergleich von MindStudio weist das BIOS der Grafik standardmäßig 128 GB zu; für größere Modelle müssen Sie auf 160 GB erhöhen. Dem Beitrag zufolge kann WSL diese GPU nicht nutzen, für GPU-Beschleunigung unter Linux ist daher eine eigene Linux-Installation nötig.
+- Gibt es eine DGX Spark mit 192 GB?
+- Nein. NVIDIA führt die DGX Spark mit 128 GB sowie eine 64-GB-Version, die Partnerhersteller verkaufen. Zwei Geräte lassen sich verbinden, 192 GB in einem Gehäuse bieten aber Systeme wie der EVO-X5 Pro.
+- Test vom 2026-11-04: Preise von 6.799 $ und 5.299 £, lokale LLM-Tests mit 45 Token pro Sekunde.
+- Bericht vom 2026-09-28: reguläre Preise 6.799 $ (2 TB) und 7.099 $ (4 TB), Early-Bird-Stufen.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Test vom 2026-11-30: Leistungsaufnahme, Lautstärke, llama.cpp-Tests und Preis.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Vergleich vom 2026-11-11: Ausgabe- und Prompt-Geschwindigkeit, BIOS-Speichereinstellung, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Zusammenfassung des Tests von ETA Prime mit Werten in Token pro Sekunde.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Herstellermessung: 75 Token pro Sekunde mit Halogen gegenüber 23 mit llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Herstellermessung: 28–33 Token pro Sekunde für GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Bericht zur Einführung mit Preisen des EU-Shops.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Französischer Händlerpreis für das 4-TB-Modell.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Japanischer Ladenpreis und Bericht zum Verkaufsstart.
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, der dieselbe Bandbreite von 273 GB/s nennt wie die NVIDIA DGX Spark mit 128 GB und zu den genannten Stichtagen etwa gleich viel kostet (6.799 $ gegenüber gemeldeten 6.950 $).
+- Le GMKtec EVO-X5 Pro est un mini-PC construit autour de l\'AMD Ryzen AI Max+ PRO 495 avec 192 Go de LPDDR5X-8533 soudée, lancé par GMKtec le 2026-09-28. Le DGX Spark de NVIDIA compte 128 Go et affiche la même bande passante mémoire de 273 GB/s, et depuis la hausse de prix de NVIDIA les deux machines
+- **Le GMKtec EVO-X5 Pro est un mini-PC Ryzen AI Max+ PRO 495 avec 192 Go de mémoire unifiée, soit 64 Go de plus que le DGX Spark de 128 Go, pour un prix américain voisin : $6,799 avec 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To.** Un comparatif publié a relevé une vitesse de génération pr
+- Meilleur pour loger de grands modèles : 192 Go contre 128 Go, Windows ou Linux, et un prix voisin ($6,799 avec 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To). Le Spark est préférable pour CUDA et les entrées longues : un comparatif de MindStudio y a mesuré un traitement des prompts 1,5 à 3
+- Prix US : $6,799 pour 192 Go / 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To
+- Le GMKtec EVO-X5 Pro est un mini-PC avec AMD Ryzen AI Max+ PRO 495 et 192 Go de mémoire unifiée, qui affiche la même bande passante de 273 GB/s que le NVIDIA DGX Spark de 128 Go et coûte à peu près autant aux dates citées ($6,799 contre $6,950 signalés).
+- Vitesse : un comparatif de MindStudio indique une génération proche du Spark, à environ 9 % près en général, mais un traitement des prompts 1,5 à 3 fois plus lent sur l\'EVO-X5 Pro.
+- Prix : $6,799 pour 192 Go / 2 To aux États-Unis ; le DGX Spark 128 Go / 4 To de NVIDIA est signalé à $6,950. L\'écart est d\'environ $150 et le Spark a deux fois plus de stockage.
+- GMKtec indique que la machine exécute des modèles de langage jusqu\'à 320 milliards de paramètres entièrement hors ligne, et précise que la compatibilité et les performances réelles dépendent du modèle, du logiciel, de la quantification, de la charge de travail et de la configuration du système. L\'
+- **Les deux machines indiquent la même bande passante mémoire et coûtent à peu près autant : l\'écart porte sur la capacité, le logiciel, le réseau et, selon un comparatif, le traitement des prompts.** Les chiffres de NVIDIA proviennent de sa [page produit DGX Spark](https://www.nvidia.com/en-us/prod
+- La ligne « Logiciel GPU » de l\'EVO-X5 Pro décrit la plateforme générale d\'AMD. Le prix du Spark est celui signalé par [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) le 2026-10-03 ; NVIDIA avait fixé la Founders Edition à $4,699 en février
+- **Aux États-Unis, des tests parus en novembre citent $6,799 pour le modèle 192 Go / 2 To.** Les prix varient selon le pays et ont bougé plusieurs fois en 2026 ; ouvrez l\'annonce en direct avant de commander.
+- [Test ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (environ $6,800)
+- Aussi cité par TechRadar, 2026-11-04
+- [Test TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consulté le 2026-12-13
+- Prix revendeur, affiché en stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Prix en boutique à Akihabara
+- Pour 4 To, l\'[article de lancement](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) et [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for
+- **Des tests indépendants existent désormais : ils montrent une machine capable, qui ne change pas la classe de vitesse d\'un système Strix Halo.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) a mesuré un pic de 198 W pou
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) a relevé 45 tokens par seconde avec Qwen3-Coder-Next ; DeepSeek-V4-Flash (155,7 Go) fonctionnait mais trop lentement pour être utile. Un test vidéo d\'ETA Prime, résumé par [Geeky Gadgets](https://www.geeky-gadg
+- Un [comparatif de MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) avec le DGX Spark indique une génération à environ 9 % près sur plusieurs modèles moyens, mais un traitement des prompts 1,5 à 3 fois plus lent sur l\'EVO-X5 Pro : environ 30 secondes con
+- Les chiffres de GMKtec sont plus élevés et sont des mesures du fabricant : [environ 75 tokens par seconde](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) pour Qwen3.8-Flash-Next avec le moteur spécialisé Halogen contre environ 23 av
+- **À éviter :** les acheteurs qui travaillent surtout avec de longues entrées, comme des agents de code relisant de gros fichiers, si l\'attente du traitement des prompts compte plus que la taille de la mémoire.
+- [DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation) : le système CUDA de NVIDIA avec 128 Go et un réseau de 200 Gbps, signalé à $6,950 en 128 Go / 4 To ; voir le [comparatif de catégorie](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec indique qu\'il prend en charge l\'inférence entièrement hors ligne jusqu\'à 320 milliards de paramètres, selon le modèle, le logiciel, la quantification et la configuration. Le blog de GMKtec annonce 28 à 33 tokens par seconde pour GLM-5.3-Flash, de classe 320B ; il s\'agit d\'une mesure du f
+- Pas clairement. Un comparatif de MindStudio indique une génération à environ 9 % près sur plusieurs modèles moyens, mais le Spark traitait les longs prompts 1,5 à 3 fois plus vite. CUDA de NVIDIA et la pile logicielle d\'AMD diffèrent, les résultats changent donc avec le modèle et le moteur.
+- Combien coûte le GMKtec EVO-X5 Pro ?
+- Des tests de novembre 2026 citent $6,799 aux États-Unis pour 192 Go / 2 To. Le prix de lancement dans l\'UE était de 6 599 € (2 To) et 6 899 € (4 To). En France, Materiel.net affichait le modèle 4 To à 9 799,95 € le 2026-12-13, et un reportage en boutique japonaise du 2026-11-30 donne 1 250 000 ¥.
+- Quel bruit fait-il et combien consomme-t-il ?
+- ServeTheHome a mesuré environ 35-36 dBA au repos et 41-42 dBA en charge, avec un pic de 198 W pour l\'ensemble du système. Le bloc d\'alimentation fourni est de 330 W.
+- Faut-il Linux ou un réglage du BIOS pour les grands modèles ?
+- D\'après le comparatif de MindStudio, le BIOS attribue 128 Go au graphique par défaut et il faut passer à 160 Go pour les modèles plus gros. Il indique aussi que WSL ne peut pas utiliser ce GPU : l\'accélération GPU sous Linux demande donc une installation Linux séparée.
+- Existe-t-il un DGX Spark de 192 Go ?
+- Non. NVIDIA propose le DGX Spark avec 128 Go, plus une version 64 Go vendue par des fabricants partenaires. On peut relier deux unités, mais 192 Go dans un seul boîtier relèvent de machines comme l\'EVO-X5 Pro.
+- Test du 2026-11-04 : prix de $6,799 et 5 299 £, essais de LLM locaux dont 45 tokens par seconde.
+- Article du 2026-09-28 : prix normaux de $6,799 (2 To) et $7,099 (4 To), paliers early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Test du 2026-11-30 : consommation, bruit, essais llama.cpp et prix.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparatif du 2026-11-11 : génération, traitement des prompts, réglage BIOS, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Résumé du test d\'ETA Prime avec des chiffres en tokens par seconde.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Mesure du fabricant : 75 tokens par seconde avec Halogen contre 23 avec llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Mesure du fabricant : 28 à 33 tokens par seconde pour GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Article de lancement avec les prix de la boutique UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Prix revendeur français du modèle 4 To.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Prix en boutique et arrivée au Japon.
+- Le GMKtec EVO-X5 Pro est un mini-PC avec AMD Ryzen AI Max+ PRO 495 et 192 Go de mémoire unifiée, qui affiche la même bande passante de 273 GB/s que le NVIDIA DGX Spark de 128 Go et coûte à peu près autant aux dates citées ($6,799 contre $6,950 signalés).
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのはんだ付けLPDDR5X-8533を搭載したmini PCで、GMKtecが2026-09-28に発売を発表しました。NVIDIAのDGX Sparkは128GBで、同じ273 GB/sのメモリ帯域幅を掲載しています。NVIDIAの値上げにより両機の価格はほぼ同じになったため、実際の論点はメモリ容量、ソフトウェア、プロンプト処理速度、ネットワークです。このページは公表仕様、価格、第三者のテスト報告を比較したもので、PromptQuorumはどちらのマシンもテストしていません。
+- **GMKtec EVO-X5 Proは、Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCです。128GBのDGX Sparkより64GB多く、米国価格はほぼ同じで、2TB構成が$6,799、128GB / 4TBのSparkは$6,950と報じられています。** 公開された比較では、テキスト生成速度は近いものの、プロンプト処理はSparkより明らかに遅く、EVO-X5 ProにはCUDAも200 Gbpsの接続もありません。
+- 大きなモデルを載せる目的なら有利です。メモリは192GB対128GBで、WindowsまたはLinuxが使え、価格はほぼ同じです（2TBで$6,799、128GB / 4TBのSparkは$6,950と報道）。CUDAと長い入力にはSparkが向きます。MindStudioの比較では、生成速度は近い一方、プロンプト処理はSparkが1.5～3倍速いとされています。PromptQuorumはどちらもテストしていません。
+- 米国価格: 192GB / 2TBが$6,799、128GB / 4TBのSparkは$6,950と報道
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCで、128GBのNVIDIA DGX Sparkと同じ273 GB/sの帯域幅を掲載し、引用した時点の価格もほぼ同じです（$6,799対$6,950との報道）。
+- 速度: MindStudioの比較では、生成速度はSparkに近く（おおむね約9%以内）、プロンプト処理はEVO-X5 Proが1.5～3倍遅いとされています。
+- 価格: 米国では192GB / 2TBが$6,799で、NVIDIAの128GB / 4TBのDGX Sparkは$6,950と報じられています。差は約$150で、Sparkはストレージが2倍です。
+- GMKtecは、このマシンが最大3,200億パラメータの言語モデルを完全オフラインで実行できると述べていますが、実際の互換性と性能はモデル、ソフトウェア、量子化、ワークロード、システム構成によって変わるとも付け加えています。同社の以前の設計目標は3,000億でした。どちらの数値もベンダーの主張として扱います。
+- **両機は同じメモリ帯域幅を掲載し、価格もほぼ同じです。違いは容量、ソフトウェア、ネットワーク、そしてある比較によればプロンプト処理速度にあります。** NVIDIAの数値は[DGX Sparkの製品ページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)によるもので、私たちの[DGX Sparkのページ](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)に記録しています。
+- EVO-X5 Proの「GPUソフトウェア」の行はAMDの一般的なプラットフォームについての記述です。Sparkの価格は[ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)が2026-10-03に報じたもので、NVIDIAは2026年2月にFounders Editionを$4,699としていました。パートナー製のGB10システムや販売店の価格は異なる場合があります。
+- **米国では、11月公開のレビューが192GB / 2TBモデルを$6,799と伝えています。** 価格は国によって異なり、2026年は何度も変動しているため、注文前に最新の掲載ページを確認してください。
+- [ServeTheHomeのレビュー](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)、2026-11-30（約$6,800）
+- [TechRadarのレビュー](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)、2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)、2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)、2026-12-13に確認
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)、2026-11-30
+- 4TBについては、[発売時の報道](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai)と[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-
+- **独立したレビューが公開されました。高性能ではあるものの、Strix Haloマシンの速度クラスを変えるものではないという内容です。** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)（2026-11-30）は、システム全体のピークを198 W、アイドル時約35～36 dBA、負荷時41～42 dBAと測定し、追加のメモリはトークン/秒をあまり変えないと述べています。Qwen3.8 27BとQwen3.6 35B-A3
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)（2026-11-04）はQwen3-Coder-Nextで毎秒45トークンを報告し、DeepSeek-V4-Flash（155.7GB）は動作するものの実用には遅すぎたとしています。ETA Primeの動画テストを要約した[Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)によると、122BのQwen 3モデルで毎秒20.8トークン、GPT-OSSで
+- DGX Sparkと比べた[MindStudioの記事](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)（2026-11-11）は、中規模モデル数種の生成速度が約9%以内である一方、プロンプト処理はEVO-X5 Proが1.5～3倍遅いと報告しています。27Bモデルに1万トークンのファイルを入力した場合、最初のトークンまで約30秒対12秒です。BIOSは初期設定でグラフィックスに128GBしか割り当てず、160GBに上げると約140～157GBのモデルが毎秒約14～16トークンで動いたとも述べています。
+- GMKtec自身の数値はより高く、ベンダー測定です。専用エンジンHalogenでQwen3.8-Flash-Nextが[毎秒約75トークン](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)（llama.cppでは約23）、GLM-5.3-Flashが[毎秒28～33トークン](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-
+- **見送り:** 大きなファイルを繰り返し読むコーディングエージェントなど長い入力が中心で、メモリ容量よりプロンプト処理の待ち時間を重視する人。
+- [DGX Spark](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation): 128GBと200 Gbpsネットワークを備えるNVIDIAのCUDAシステム。128GB / 4TBは$6,950と報じられています。[カテゴリ比較](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)も参照。
+- GMKtecは、モデル、ソフトウェア、量子化、構成によるとしたうえで、最大3,200億パラメータの完全オフライン推論に対応すると述べています。GMKtecのブログは320B級のGLM-5.3-Flashで毎秒28～33トークンとしていますが、これはベンダー測定です。PromptQuorumはテストしていません。
+- 明確には言えません。MindStudioの比較では中規模モデル数種の生成速度は約9%以内でしたが、長いプロンプトの処理はSparkが1.5～3倍速い結果でした。NVIDIAのCUDAとAMDのソフトウェアは異なるため、結果はモデルとエンジンで変わります。
+- GMKtec EVO-X5 Proの価格はいくらですか？
+- 2026年11月のレビューは米国で192GB / 2TBを$6,799と伝えています。EUの発売時価格は€6,599（2TB）と€6,899（4TB）でした。フランスのMateriel.netは2026-12-13時点で4TBモデルを€9,799.95、日本の店頭報道（2026-11-30）は¥1,250,000としています。
+- ServeTheHomeの測定では、アイドル時約35～36 dBA、負荷時41～42 dBA、システム全体のピークは198 Wです。付属の電源アダプターは330 Wです。
+- 大きなモデルにはLinuxやBIOS設定の変更が必要ですか？
+- MindStudioの比較によると、BIOSは初期設定でグラフィックスに128GBを割り当てるため、それより大きいモデルには160GBへの変更が必要です。WSLはこのGPUを使えないとも報告されており、LinuxでGPUを使うには別途Linuxのインストールが必要です。
+- ありません。NVIDIAのDGX Sparkは128GBで、パートナーメーカーが販売する64GB版もあります。2台を接続できますが、1台で192GBという構成はEVO-X5 Proのようなマシンの選択肢です。
+- 2026-11-04のレビュー。$6,799と£5,299の価格、毎秒45トークンを含むローカルLLMテスト。
+- 2026-09-28の発売報道。通常価格$6,799（2TB）と$7,099（4TB）、早割価格。
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30のレビュー。消費電力、騒音、llama.cppテスト、価格。
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11の比較記事。生成とプロンプト処理の速度、BIOSのメモリ設定、WSL。
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ETA Primeのテストをトークン/秒の数値とともに要約。
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- ベンダー測定。Halogenで毎秒75トークン、llama.cppで23。
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- ベンダー測定。GLM-5.3-Flashで毎秒28～33トークン。
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCで、128GBのNVIDIA DGX Sparkと同じ273 GB/sの帯域幅を掲載し、引用した時点の価格もほぼ同じです（$6,799対$6,950との報道）。
+- GMKtec EVO-X5 Pro是一款围绕AMD Ryzen AI Max+ PRO 495打造的迷你主机，配备192 GB焊接式LPDDR5X-8533内存，由GMKtec于2026-09-28发布。NVIDIA的DGX Spark内存为128 GB，列出的内存带宽同为273 GB/s；在NVIDIA涨价之后，两者价格大致相同，因此真正要看的是内存容量、软件、提示词处理速度和网络。本页对比公布的规格、价格和第三方测试报道；PromptQuorum没有测试过这两台机器。
+- **GMKtec EVO-X5 Pro是一款搭载Ryzen AI Max+ PRO 495、192 GB统一内存的迷你主机，比128 GB的DGX Spark多64 GB，美国价格大致相同：2 TB版$6,799，128 GB / 4 TB的Spark据报道为$6,950。** 一篇公开的对比发现两者文本生成速度接近，但提示词处理明显慢于Spark，而且EVO-X5 Pro没有CUDA，也没有200 Gbps互联。
+- 要装下更大的模型，它更合适：192 GB对128 GB，可选Windows或Linux，价格大致相同（2 TB版$6,799，128 GB / 4 TB的Spark据报道为$6,950）。需要CUDA和长输入时Spark更合适：MindStudio的对比显示其提示词处理快1.5到3倍，生成速度则接近。PromptQuorum没有测试过这两台机器。
+- 美国价格：192 GB / 2 TB为$6,799，128 GB / 4 TB的Spark据报道为$6,950
+- GMKtec EVO-X5 Pro是一款配备AMD Ryzen AI Max+ PRO 495和192 GB统一内存的迷你主机，列出与128 GB NVIDIA DGX Spark相同的273 GB/s带宽，在所引用日期价格也大致相同（$6,799对比报道的$6,950）。
+- 速度：MindStudio的对比称生成速度接近Spark，通常相差约9%以内，但EVO-X5 Pro的提示词处理慢1.5到3倍。
+- 价格：美国192 GB / 2 TB版$6,799；NVIDIA的128 GB / 4 TB DGX Spark据报道为$6,950，两者标价相差约$150，且Spark的存储多一倍。
+- GMKtec表示，这台机器可以完全离线运行最高3200亿参数的语言模型，并补充说，实际兼容性和性能取决于模型、软件、量化方式、工作负载和系统配置。该公司早先的设计目标是3000亿。我们把这两个数字都视为厂商的说法。
+- **两台机器列出的内存带宽相同，价格也大致相同，因此差别在于容量、软件、网络，以及某篇对比所说的提示词处理速度。** NVIDIA的数据来自其[DGX Spark产品页面](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)，并已记录在我们的[DGX Spark页面](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)上。
+- EVO-X5 Pro的“GPU软件”一行描述的是AMD的通用平台。Spark价格为[ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)于2026-10-03报道的价格；NVIDIA曾在2026年2月将Founders Edition定为$4,699。合作厂商的GB10系统和零售商价格可能不同。
+- **在美国，11月发布的评测给出的192 GB / 2 TB型号价格为$6,799。** 各国价格不同，且2026年多次波动，下单前请打开实时页面。
+- [ServeTheHome评测](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)，2026-11-30（约$6,800）
+- [TechRadar评测](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)，2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)，2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)，2026-12-13查看
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)，2026-11-30
+- 4 TB版方面，[发布报道](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai)和[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099
+- **现在已经有独立评测：它们显示这是一台能力不错的机器，但并没有改变Strix Halo系统的速度级别。** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)（2026-11-30）测得整机峰值198 W，空闲约35-36 dBA，负载下41-42 dBA，并指出多出的内存对每秒token数影响不大。其使用Qwen3.8 27B和Qwen3.6 35B-A3B的llama.cpp测试显示，它接近一台高速的Ryzen AI 
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)（2026-11-04）报告Qwen3-Coder-Next达到每秒45个token，并称DeepSeek-V4-Flash（155.7 GB）可以运行，但太慢而不实用。ETA Prime的视频测试经[Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)整理：122B的Qwen 3模型每秒20.8个token，GPT-OSS为54.2，比EVO-X2高几
+- [MindStudio的对比](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)（2026-11-11）称，与DGX Spark相比，几款中等模型的生成速度相差约9%以内，但EVO-X5 Pro的提示词处理慢1.5到3倍：27B模型处理1万token的文件，首个token约需30秒对12秒。文章还称BIOS默认只给显卡分配128 GB；调到160 GB后，约140-157 GB的模型能加载，速度约每秒14-16个token。
+- GMKtec自己的数字更高，属于厂商测量：使用专用引擎Halogen运行Qwen3.8-Flash-Next[约每秒75个token](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)，llama.cpp约23个；GLM-5.3-Flash为[每秒28-33个token](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo
+- **跳过：** 主要处理长输入的人（例如反复读取大文件的编程代理），如果提示词处理的等待时间比内存容量更重要。
+- [DGX Spark](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)：NVIDIA的CUDA系统，128 GB内存、200 Gbps网络，128 GB / 4 TB据报道为$6,950；参见[品类对比](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)。
+- GMKtec表示它支持完全离线推理最高3200亿参数的模型，具体取决于模型、软件、量化方式和配置。GMKtec博客称320B级的GLM-5.3-Flash为每秒28-33个token，这是厂商测量。PromptQuorum没有测试过。
+- 并不明确。MindStudio的对比称几款中等模型的生成速度相差约9%以内，但Spark处理长提示词快1.5到3倍。NVIDIA的CUDA与AMD的软件栈不同，因此结果随模型和引擎而变。
+- 2026年11月的评测给出美国192 GB / 2 TB版$6,799。欧盟发布价为€6,599（2 TB）和€6,899（4 TB）。法国Materiel.net在2026-12-13标价4 TB版€9,799.95，日本门店报道（2026-11-30）为¥1,250,000。
+- ServeTheHome测得空闲约35-36 dBA，负载下41-42 dBA，整机峰值198 W。随附的电源适配器额定330 W。
+- 据MindStudio的对比，BIOS默认给显卡分配128 GB，运行更大的模型需调到160 GB。文章还称WSL无法使用这块GPU，因此在Linux下使用GPU加速需要单独安装Linux。
+- 没有。NVIDIA的DGX Spark为128 GB，另有由合作厂商销售的64 GB版本。两台可以互联，但单机192 GB是EVO-X5 Pro这类机器的选择。
+- 2026-11-04评测：$6,799和£5,299价格，本地大模型测试含每秒45个token。
+- 2026-09-28发布报道：正常价$6,799（2 TB）和$7,099（4 TB），早鸟价档位。
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30评测：功耗、噪音、llama.cpp测试与价格。
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11对比：生成与提示词处理速度、BIOS内存设置、WSL。
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- 厂商测量：Halogen每秒75个token，llama.cpp为23。
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- 厂商测量：GLM-5.3-Flash每秒28-33个token。
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Pro是一款配备AMD Ryzen AI Max+ PRO 495和192 GB统一内存的迷你主机，列出与128 GB NVIDIA DGX Spark相同的273 GB/s带宽，在所引用日期价格也大致相同（$6,799对比报道的$6,950）。
+- El GMKtec EVO-X5 Pro es un mini PC basado en el AMD Ryzen AI Max+ PRO 495 con 192 GB de LPDDR5X-8533 soldada, lanzado por GMKtec el 2026-09-28. La DGX Spark de NVIDIA tiene 128 GB e indica el mismo ancho de banda de 273 GB/s y, desde la subida de precio de NVIDIA, ambos cuestan más o menos lo mismo,
+- **El GMKtec EVO-X5 Pro es un mini PC con Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada, 64 GB más que la DGX Spark de 128 GB, por un precio parecido en EE. UU.: $6,799 con 2 TB frente a los $6,950 publicados para la Spark de 128 GB / 4 TB.** Una comparativa publicada halló una velocidad de gen
+- Es mejor para cargar modelos más grandes: 192 GB frente a 128 GB, Windows o Linux y un precio parecido ($6,799 con 2 TB frente a los $6,950 publicados para la Spark de 128 GB / 4 TB). La Spark conviene más para CUDA y entradas largas: una comparativa de MindStudio midió un procesamiento de prompts e
+- Precio en EE. UU.: $6,799 por 192 GB / 2 TB frente a $6,950 publicados para la Spark de 128 GB / 4 TB
+- El GMKtec EVO-X5 Pro es un mini PC con AMD Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada que indica el mismo ancho de banda de 273 GB/s que la NVIDIA DGX Spark de 128 GB y cuesta más o menos lo mismo en las fechas citadas ($6,799 frente a $6,950 publicados).
+- Velocidad: una comparativa de MindStudio indica una generación cercana a la de la Spark, normalmente con una diferencia de un 9 % como máximo, pero un procesamiento de prompts entre 1,5 y 3 veces más lento en el EVO-X5 Pro.
+- Precio: $6,799 por 192 GB / 2 TB en EE. UU.; la DGX Spark de 128 GB / 4 TB de NVIDIA se publica a $6,950. La diferencia es de unos $150 y la Spark tiene el doble de almacenamiento.
+- GMKtec afirma que el equipo ejecuta modelos de lenguaje de hasta 320 mil millones de parámetros totalmente sin conexión, y añade que la compatibilidad y el rendimiento reales dependen del modelo, el software, la cuantización, la carga de trabajo y la configuración del sistema. El objetivo de diseño 
+- **Ambos equipos indican el mismo ancho de banda de memoria y cuestan más o menos lo mismo, así que la diferencia está en la capacidad, el software, la red y, según una comparativa, el procesamiento de prompts.** Las cifras de NVIDIA proceden de su [página de producto de la DGX Spark](https://www.nvi
+- La fila "Software de GPU" del EVO-X5 Pro describe la plataforma general de AMD. El precio de la Spark es el publicado por [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) el 2026-10-03; NVIDIA había fijado la Founders Edition en $4,699 en feb
+- **En EE. UU., las reseñas publicadas en noviembre citan $6,799 para el modelo de 192 GB / 2 TB.** Los precios cambian según el país y se han movido varias veces en 2026; abre el anuncio en vivo antes de pedir.
+- [Reseña de ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (unos $6,800)
+- También en TechRadar, 2026-11-04
+- [Reseña de TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Precio normal de lanzamiento
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consultado el 2026-12-13
+- Precio de tienda, en stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Precio en tienda de Akihabara
+- Para 4 TB, la [noticia de lanzamiento](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) y [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-fo
+- **Ya hay reseñas independientes: muestran un equipo capaz que no cambia la clase de velocidad de un sistema Strix Halo.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) midió un pico de 198 W en todo el sistema, unos 35-36
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) registró 45 tokens por segundo con Qwen3-Coder-Next; DeepSeek-V4-Flash (155,7 GB) funcionaba, pero demasiado lento para ser útil. Una prueba en vídeo de ETA Prime, resumida por [Geeky Gadgets](https://www.geeky-
+- Una [comparativa de MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) con la DGX Spark indica una generación con diferencias de hasta un 9 % en varios modelos medianos, pero un procesamiento de prompts entre 1,5 y 3 veces más lento en el EVO-X5 Pro: unos 
+- Las cifras de GMKtec son más altas y son mediciones del fabricante: [unos 75 tokens por segundo](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) con Qwen3.8-Flash-Next y el motor especializado Halogen, frente a unos 23 con llama.cpp,
+- **Descártalo:** quien trabaje sobre todo con entradas largas, como agentes de código que releen archivos grandes, si la espera del procesamiento de prompts pesa más que el tamaño de la memoria.
+- [DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation): el sistema CUDA de NVIDIA con 128 GB y red de 200 Gbps, publicado a $6,950 en 128 GB / 4 TB; consulta la [comparación de la categoría](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec afirma que admite inferencia totalmente sin conexión de hasta 320 mil millones de parámetros, según el modelo, el software, la cuantización y la configuración. El blog de GMKtec da 28-33 tokens por segundo para GLM-5.3-Flash, de clase 320B; es una medición del fabricante. PromptQuorum no lo h
+- No claramente. Una comparativa de MindStudio indica una generación con diferencias de hasta un 9 % en varios modelos medianos, pero la Spark procesó los prompts largos entre 1,5 y 3 veces más rápido. CUDA de NVIDIA y el software de AMD difieren, así que los resultados cambian con el modelo y el moto
+- ¿Cuánto cuesta el GMKtec EVO-X5 Pro?
+- Las reseñas de noviembre de 2026 citan $6,799 en EE. UU. por 192 GB / 2 TB. El precio de lanzamiento en la UE fue de 6.599 € (2 TB) y 6.899 € (4 TB). En Francia, Materiel.net listaba el modelo de 4 TB a 9.799,95 € el 2026-12-13, y un reportaje de tienda japonesa del 2026-11-30 da 1.250.000 ¥.
+- ¿Cuánto ruido hace y cuánto consume?
+- ServeTheHome midió unos 35-36 dBA en reposo y 41-42 dBA bajo carga, con un pico de 198 W en todo el sistema. El adaptador incluido es de 330 W.
+- ¿Necesito Linux o cambiar la BIOS para modelos grandes?
+- Según la comparativa de MindStudio, la BIOS asigna 128 GB a los gráficos por defecto y hay que subirlo a 160 GB para modelos mayores. También indica que WSL no puede usar esta GPU, así que la aceleración por GPU en Linux requiere una instalación de Linux aparte.
+- ¿Existe una DGX Spark de 192 GB?
+- No. NVIDIA ofrece la DGX Spark con 128 GB, además de una versión de 64 GB vendida por fabricantes asociados. Se pueden enlazar dos unidades, pero 192 GB en una sola caja es una opción de equipos como el EVO-X5 Pro.
+- Reseña del 2026-11-04: precios de $6,799 y 5.299 £, pruebas con LLM locales, entre ellas 45 tokens por segundo.
+- Noticia del 2026-09-28: precios normales de $6,799 (2 TB) y $7,099 (4 TB), tramos early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Reseña del 2026-11-30: consumo, ruido, pruebas con llama.cpp y precio.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparativa del 2026-11-11: generación, procesamiento de prompts, ajuste de BIOS y WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Resumen de la prueba de ETA Prime con cifras en tokens por segundo.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Medición del fabricante: 75 tokens por segundo con Halogen frente a 23 con llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Medición del fabricante: 28-33 tokens por segundo con GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Noticia de lanzamiento con precios de la tienda de la UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Precio de tienda en Francia del modelo de 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Precio en tienda y llegada a Japón.
+- El GMKtec EVO-X5 Pro es un mini PC con AMD Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada que indica el mismo ancho de banda de 273 GB/s que la NVIDIA DGX Spark de 128 GB y cuesta más o menos lo mismo en las fechas citadas ($6,799 frente a $6,950 publicados).
+- O GMKtec EVO-X5 Pro é um mini PC construído em torno do AMD Ryzen AI Max+ PRO 495 com 192 GB de LPDDR5X-8533 soldada, lançado pela GMKtec em 2026-09-28. O DGX Spark da NVIDIA tem 128 GB e lista a mesma largura de banda de 273 GB/s e, desde o aumento de preço da NVIDIA, os dois custam quase o mesmo, 
+- **O GMKtec EVO-X5 Pro é um mini PC com Ryzen AI Max+ PRO 495 e 192 GB de memória unificada, 64 GB a mais que o DGX Spark de 128 GB, por um preço parecido nos EUA: $6,799 com 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB.** Uma comparação publicada encontrou velocidade de geração pareci
+- É melhor para carregar modelos maiores: 192 GB contra 128 GB, Windows ou Linux e preço parecido ($6,799 com 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB). O Spark é melhor para CUDA e entradas longas: uma comparação da MindStudio mediu processamento de prompts de 1,5 a 3 vezes mais rá
+- Preço nos EUA: $6,799 para 192 GB / 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB
+- O GMKtec EVO-X5 Pro é um mini PC com AMD Ryzen AI Max+ PRO 495 e 192 GB de memória unificada que lista a mesma largura de banda de 273 GB/s do NVIDIA DGX Spark de 128 GB e custa quase o mesmo nas datas citadas ($6,799 contra $6,950 reportados).
+- Velocidade: uma comparação da MindStudio indica geração próxima à do Spark, em geral com diferença de até cerca de 9%, mas processamento de prompts de 1,5 a 3 vezes mais lento no EVO-X5 Pro.
+- Preço: $6,799 para 192 GB / 2 TB nos EUA; o DGX Spark de 128 GB / 4 TB da NVIDIA é reportado a $6,950. A diferença é de cerca de $150 e o Spark tem o dobro de armazenamento.
+- A GMKtec afirma que a máquina executa modelos de linguagem de até 320 bilhões de parâmetros totalmente offline, e acrescenta que a compatibilidade e o desempenho reais dependem do modelo, do software, da quantização, da carga de trabalho e da configuração do sistema. A meta de projeto anterior da em
+- **As duas máquinas listam a mesma largura de banda de memória e custam quase o mesmo, então a diferença está na capacidade, no software, na rede e, segundo uma comparação, no processamento de prompts.** Os números da NVIDIA vêm de sua [página do produto DGX Spark](https://www.nvidia.com/en-us/produc
+- A linha "Software de GPU" do EVO-X5 Pro descreve a plataforma geral da AMD. O preço do Spark é o reportado pela [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) em 2026-10-03; a NVIDIA havia fixado a Founders Edition em $4,699 em fevereiro de
+- **Nos EUA, análises publicadas em novembro citam $6,799 para o modelo de 192 GB / 2 TB.** Os preços variam por país e mudaram várias vezes em 2026; abra o anúncio atual antes de pedir.
+- [Análise da ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (cerca de $6,800)
+- Também na TechRadar, 2026-11-04
+- [Análise da TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Preço regular no lançamento
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consultado em 2026-12-13
+- Preço de loja, em estoque
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Preço em loja de Akihabara
+- Para 4 TB, a [notícia de lançamento](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) e a [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-fo
+- **Já existem análises independentes: elas mostram uma máquina capaz que não muda a classe de velocidade de um sistema Strix Halo.** A [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) mediu pico de 198 W no sistema inteiro, c
+- A [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) registrou 45 tokens por segundo com o Qwen3-Coder-Next; o DeepSeek-V4-Flash (155,7 GB) rodou, mas lento demais para ser útil. Um teste em vídeo do ETA Prime, resumido pela [Geeky Gadgets](https://www.geeky-gad
+- Uma [comparação da MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) com o DGX Spark indica geração com diferença de até cerca de 9% em vários modelos médios, mas processamento de prompts de 1,5 a 3 vezes mais lento no EVO-X5 Pro: cerca de 30 segundos con
+- Os números da GMKtec são mais altos e são medições do fabricante: [cerca de 75 tokens por segundo](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) no Qwen3.8-Flash-Next com o motor especializado Halogen, contra cerca de 23 no llama.c
+- **Evite:** quem trabalha principalmente com entradas longas, como agentes de código que releem arquivos grandes, se a espera no processamento de prompts pesar mais que o tamanho da memória.
+- [DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation): o sistema CUDA da NVIDIA com 128 GB e rede de 200 Gbps, reportado a $6,950 na versão de 128 GB / 4 TB; veja a [comparação da categoria](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- A GMKtec afirma que ele suporta inferência totalmente offline de até 320 bilhões de parâmetros, dependendo do modelo, do software, da quantização e da configuração. O blog da GMKtec informa 28-33 tokens por segundo no GLM-5.3-Flash, da classe 320B; é uma medição do fabricante. A PromptQuorum não o t
+- Não de forma clara. Uma comparação da MindStudio indica geração com diferença de até cerca de 9% em vários modelos médios, mas o Spark processou prompts longos de 1,5 a 3 vezes mais rápido. O CUDA da NVIDIA e o software da AMD diferem, então os resultados mudam conforme o modelo e o motor.
+- Quanto custa o GMKtec EVO-X5 Pro?
+- Análises de novembro de 2026 citam $6,799 nos EUA para 192 GB / 2 TB. O preço de lançamento na UE foi de € 6.599 (2 TB) e € 6.899 (4 TB). Na França, a Materiel.net listava o modelo de 4 TB a € 9.799,95 em 2026-12-13, e uma reportagem de loja japonesa de 2026-11-30 informa ¥ 1.250.000.
+- Qual é o ruído e o consumo?
+- A ServeTheHome mediu cerca de 35-36 dBA em repouso e 41-42 dBA sob carga, com pico de 198 W no sistema inteiro. A fonte incluída é de 330 W.
+- Preciso de Linux ou mudar o BIOS para modelos grandes?
+- Segundo a comparação da MindStudio, o BIOS reserva 128 GB para os gráficos por padrão, e é preciso subir para 160 GB em modelos maiores. O texto também diz que o WSL não usa esta GPU, então a aceleração por GPU no Linux exige uma instalação separada do Linux.
+- Existe um DGX Spark de 192 GB?
+- Não. A NVIDIA oferece o DGX Spark com 128 GB, além de uma versão de 64 GB vendida por fabricantes parceiros. É possível ligar duas unidades, mas 192 GB em uma única caixa é opção de máquinas como o EVO-X5 Pro.
+- Análise de 2026-11-04: preços de $6,799 e £ 5.299, testes de LLM local, incluindo 45 tokens por segundo.
+- Notícia de 2026-09-28: preços regulares de $6,799 (2 TB) e $7,099 (4 TB), faixas early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Análise de 2026-11-30: consumo, ruído, testes com llama.cpp e preço.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparação de 2026-11-11: geração, processamento de prompts, ajuste do BIOS e WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Resumo do teste do ETA Prime com números em tokens por segundo.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Medição do fabricante: 75 tokens por segundo com Halogen contra 23 com llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Medição do fabricante: 28-33 tokens por segundo no GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Notícia de lançamento com preços da loja da UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Preço de loja na França do modelo de 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Preço em loja e chegada ao Japão.
+- O GMKtec EVO-X5 Pro é um mini PC com AMD Ryzen AI Max+ PRO 495 e 192 GB de memória unificada que lista a mesma largura de banda de 273 GB/s do NVIDIA DGX Spark de 128 GB e custa quase o mesmo nas datas citadas ($6,799 contra $6,950 reportados).
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر مبني على AMD Ryzen AI Max+ PRO 495 بذاكرة LPDDR5X-8533 ملحومة بسعة 192 GB، أطلقته GMKtec في 2026-09-28. يملك NVIDIA DGX Spark ذاكرة بسعة 128 GB ويعلن عرض النطاق نفسه 273 GB/s، وبعد رفع NVIDIA سعره صار الجهازان متقاربين في الثمن، فتتركز الأسئلة في سعة الذاكرة والبر
+- **جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، أي أكثر بـ 64 GB من DGX Spark ذي 128 GB، بسعر أمريكي متقارب: $6,799 مع 2 TB مقابل $6,950 ذُكرت لطراز Spark بسعة 128 GB / 4 TB.** وجدت مقارنة منشورة سرعة توليد متقاربة، لكن معالجة المطالبات أبطأ بوضوح من Spar
+- هو الأفضل لتحميل نماذج أكبر: 192 GB مقابل 128 GB، مع Windows أو Linux وسعر متقارب ($6,799 مع 2 TB مقابل $6,950 ذُكرت لـ Spark بسعة 128 GB / 4 TB). أما Spark فأنسب لـ CUDA والمدخلات الطويلة: وجدت مقارنة من MindStudio أن معالجته للمطالبات أسرع 1.5 إلى 3 مرات مع سرعة توليد متقاربة. لم تختبر PromptQuoru
+- السعر الأمريكي: $6,799 لطراز 192 GB / 2 TB مقابل $6,950 ذُكرت لـ Spark بسعة 128 GB / 4 TB
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج AMD Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، يعلن عرض النطاق نفسه 273 GB/s كما في NVIDIA DGX Spark بسعة 128 GB، وسعرهما متقارب في التواريخ المذكورة ($6,799 مقابل $6,950 المذكورة).
+- السرعة: تذكر مقارنة MindStudio أن سرعة التوليد قريبة من Spark، بفارق لا يتجاوز نحو 9% عادةً، لكن معالجة المطالبات على EVO-X5 Pro أبطأ 1.5 إلى 3 مرات.
+- السعر: $6,799 لطراز 192 GB / 2 TB في الولايات المتحدة؛ ويُذكر سعر DGX Spark بسعة 128 GB / 4 TB من NVIDIA عند $6,950. الفارق نحو $150 ولدى Spark ضعف التخزين.
+- تذكر GMKtec أن الجهاز يشغّل نماذج لغوية تصل إلى 320 مليار معامل دون اتصال بالإنترنت بالكامل، وتضيف أن التوافق والأداء الفعليين يعتمدان على النموذج والبرنامج والتكميم وحمل العمل وإعداد النظام. وكان هدف تصميمها السابق 300 مليار. نعدّ الرقمين ادعاءً من الشركة المصنّعة.
+- **يعلن الجهازان عرض نطاق الذاكرة نفسه وسعرهما متقارب، فيكمن الفرق في السعة والبرمجيات والشبكات، وفي سرعة معالجة المطالبات بحسب إحدى المقارنات.** أرقام NVIDIA مأخوذة من [صفحة منتج DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) كما سجلناها في [صفحة DGX Spark](/ar/local-llms/
+- يصف سطر "برمجيات الرسومات" لـ EVO-X5 Pro منصة AMD العامة. وسعر Spark هو ما ذكرته [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) في 2026-10-03؛ وكانت NVIDIA قد حددت سعر Founders Edition عند $4,699 في فبراير 2026. وقد تختلف أسعار أنظمة GB10 ل
+- **في الولايات المتحدة، تذكر مراجعات نُشرت في نوفمبر سعر $6,799 لطراز 192 GB / 2 TB.** تختلف الأسعار من بلد إلى آخر وقد تحركت مرارًا في 2026؛ افتح القائمة الحية قبل الطلب.
+- [مراجعة ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)، 2026-11-30 (نحو $6,800)
+- وذكرته TechRadar في 2026-11-04
+- [مراجعة TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)، 2026-11-04
+- الاتحاد الأوروبي: 2 TB / 4 TB
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)، 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)، قُرئت في 2026-12-13
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)، 2026-11-30
+- لطراز 4 TB يذكر [خبر الإطلاق](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) و[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-w
+- **صدرت الآن مراجعات مستقلة: تُظهر جهازًا قادرًا لا يغيّر فئة السرعة المعهودة لأنظمة Strix Halo.** قاست [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) ذروة 198 W للنظام كله، ونحو 35-36 dBA في السكون و41-42 dBA تحت الحمل، ور
+- ذكرت [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) 45 token في الثانية مع Qwen3-Coder-Next، وأن DeepSeek-V4-Flash (155.7 GB) اشتغل لكنه أبطأ من أن يكون مفيدًا. وقاس اختبار مصوّر لـ ETA Prime لخّصته [Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5
+- تذكر [مقارنة MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) مع DGX Spark أن سرعة التوليد تختلف بنحو 9% على الأكثر في عدة نماذج متوسطة، لكن معالجة المطالبات على EVO-X5 Pro أبطأ 1.5 إلى 3 مرات: نحو 30 ثانية مقابل 12 ثانية حتى أول token لملف من 10,000 tok
+- أرقام GMKtec أعلى وهي قياسات الشركة المصنّعة: [نحو 75 token في الثانية](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) لنموذج Qwen3.8-Flash-Next بمحرك Halogen المتخصص مقابل نحو 23 مع llama.cpp، و[28-33 token في الثانية](https://de.g
+- **تجنّبه:** من يعمل أساسًا بمدخلات طويلة، مثل وكلاء البرمجة الذين يعيدون قراءة ملفات كبيرة، إذا كان انتظار معالجة المطالبات أهم لديه من سعة الذاكرة.
+- [DGX Spark](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation): نظام NVIDIA مع CUDA بذاكرة 128 GB وشبكة 200 Gbps، ويُذكر سعر طراز 128 GB / 4 TB عند $6,950؛ راجع [المقارنة بين الفئات](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- تذكر GMKtec أنه يدعم الاستدلال دون اتصال بالإنترنت بالكامل لنماذج تصل إلى 320 مليار معامل، بحسب النموذج والبرنامج والتكميم والإعداد. وتذكر مدونة GMKtec 28-33 token في الثانية لنموذج GLM-5.3-Flash من فئة 320B، وهذا قياس الشركة المصنّعة. ولم تختبره PromptQuorum.
+- ليس بوضوح. تذكر مقارنة MindStudio أن سرعة توليد النص تختلف بنحو 9% على الأكثر في عدة نماذج متوسطة، لكن Spark عالج المطالبات الطويلة أسرع 1.5 إلى 3 مرات. ويختلف CUDA من NVIDIA عن برمجيات AMD، لذا تتغير النتائج بحسب النموذج والمحرك.
+- كم سعر GMKtec EVO-X5 Pro؟
+- تذكر مراجعات نوفمبر 2026 سعر $6,799 في الولايات المتحدة لطراز 192 GB / 2 TB. وكان سعر الإطلاق في الاتحاد الأوروبي €6,599 (2 TB) و€6,899 (4 TB). وعرض Materiel.net في فرنسا طراز 4 TB بسعر €9,799.95 في 2026-12-13، ويذكر تقرير متجر ياباني بتاريخ 2026-11-30 سعر ¥1,250,000.
+- ما مدى ضجيجه واستهلاكه للطاقة؟
+- قاست ServeTheHome نحو 35-36 dBA في السكون و41-42 dBA تحت الحمل، وذروة 198 W للنظام كله. ومحوّل الطاقة المرفق مصنّف عند 330 W.
+- هل أحتاج إلى Linux أو تغيير في BIOS للنماذج الكبيرة؟
+- بحسب مقارنة MindStudio يخصص BIOS للرسومات 128 GB افتراضيًا، ويلزم رفعها إلى 160 GB للنماذج الأكبر. وتذكر أيضًا أن WSL لا يستطيع استخدام هذا المعالج الرسومي، لذا يتطلب تسريع GPU على Linux تثبيتًا منفصلًا له.
+- هل يوجد DGX Spark بسعة 192 GB؟
+- لا. تقدم NVIDIA جهاز DGX Spark بسعة 128 GB، إضافة إلى نسخة 64 GB يبيعها المصنّعون الشركاء. يمكن ربط وحدتين، لكن 192 GB في صندوق واحد خيار متاح في أجهزة مثل EVO-X5 Pro.
+- مراجعة 2026-11-04: سعرا $6,799 و£5,299 واختبارات LLM محلية منها 45 token في الثانية.
+- خبر 2026-09-28: السعران العاديان $6,799 (2 TB) و$7,099 (4 TB) وشرائح الحجز المبكر.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- مراجعة 2026-11-30: الطاقة والضجيج واختبارات llama.cpp والسعر.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- مقارنة 2026-11-11: سرعة التوليد ومعالجة المطالبات وإعداد ذاكرة BIOS وWSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ملخص اختبار ETA Prime بأرقام tokens في الثانية.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- قياس الشركة: 75 token في الثانية مع Halogen مقابل 23 مع llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- قياس الشركة: 28-33 token في الثانية لنموذج GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- خبر الإطلاق مع أسعار المتجر الأوروبي.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- سعر متجر فرنسي لطراز 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- سعر المتجر في اليابان ووصول الجهاز.
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج AMD Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، يعلن عرض النطاق نفسه 273 GB/s كما في NVIDIA DGX Spark بسعة 128 GB، وسعرهما متقارب في التواريخ المذكورة ($6,799 مقابل $6,950 المذكورة).
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB의 납땜형 LPDDR5X-8533을 탑재한 미니 PC로, GMKtec이 2026-09-28에 출시했습니다. NVIDIA의 DGX Spark는 128GB이며 동일한 273 GB/s 메모리 대역폭을 안내합니다. NVIDIA의 가격 인상 이후 두 기기의 가격이 비슷해졌으므로 실제 쟁점은 메모리 용량, 소프트웨어, 프롬프트 처리 속도, 네트워킹입니다. 이 페이지는 공개된 사양과 가격, 제3자의 테스트 보도를 비교하며, PromptQuorum은 두 기
+- **GMKtec EVO-X5 Pro는 Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB DGX Spark보다 64GB가 많으면서 미국 가격은 비슷합니다. 2TB 모델은 $6,799이고, 128GB / 4TB Spark는 $6,950로 보도되었습니다.** 공개된 비교에서는 텍스트 생성 속도는 비슷했지만 프롬프트 처리가 Spark보다 뚜렷이 느렸으며, EVO-X5 Pro에는 CUDA와 200 Gbps 링크가 없습니다.
+- 더 큰 모델을 올리기에는 유리합니다. 메모리가 192GB 대 128GB이고 Windows 또는 Linux를 쓸 수 있으며 가격이 비슷합니다(2TB $6,799, 128GB / 4TB Spark는 $6,950로 보도). CUDA와 긴 입력에는 Spark가 낫습니다. MindStudio의 비교에서 Spark의 프롬프트 처리는 1.5~3배 빨랐고 생성 속도는 비슷했습니다. PromptQuorum은 두 기기 모두 테스트하지 않았습니다.
+- 미국 가격: 192GB / 2TB $6,799, 128GB / 4TB Spark는 $6,950로 보도
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB NVIDIA DGX Spark와 같은 273 GB/s 대역폭을 안내하며 인용한 시점의 가격도 비슷합니다($6,799 대 보도된 $6,950).
+- 속도: MindStudio의 비교에 따르면 생성 속도는 Spark와 비슷해 대체로 약 9% 이내이지만, EVO-X5 Pro의 프롬프트 처리는 1.5~3배 느렸습니다.
+- 가격: 미국에서 192GB / 2TB는 $6,799이며, NVIDIA의 128GB / 4TB DGX Spark는 $6,950로 보도되었습니다. 차이는 약 $150이고 Spark의 저장 용량이 두 배입니다.
+- GMKtec은 이 기기가 최대 3,200억 개 파라미터의 언어 모델을 완전 오프라인으로 실행한다고 밝히면서, 실제 호환성과 성능은 모델, 소프트웨어, 양자화, 워크로드, 시스템 구성에 따라 달라진다고 덧붙입니다. 회사의 이전 설계 목표는 3,000억 개였습니다. 두 수치 모두 벤더의 주장으로 취급합니다.
+- **두 기기는 동일한 메모리 대역폭을 안내하고 가격도 비슷하므로, 차이는 용량, 소프트웨어, 네트워킹, 그리고 한 비교에 따르면 프롬프트 처리 속도에 있습니다.** NVIDIA의 수치는 [DGX Spark 제품 페이지](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)에서 가져온 것이며 저희 [DGX Spark 페이지](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation)에 기록되어 있습니다.
+- EVO-X5 Pro의 "GPU 소프트웨어" 행은 AMD의 일반 플랫폼을 설명합니다. Spark 가격은 [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)이 2026-10-03에 보도한 값이며, NVIDIA는 2026년 2월 Founders Edition을 $4,699로 정했습니다. 파트너 GB10 시스템과 판매점의 가격은 다를 수 있습니다.
+- **미국에서는 11월에 공개된 리뷰들이 192GB / 2TB 모델을 $6,799로 전합니다.** 가격은 국가마다 다르고 2026년에 여러 차례 움직였으므로, 주문 전에 실시간 목록을 확인하십시오.
+- [ServeTheHome 리뷰](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (약 $6,800)
+- TechRadar도 2026-11-04에 게재
+- [TechRadar 리뷰](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), 2026-12-13 확인
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- 4TB는 [출시 보도](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai)와 [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099-
+- **이제 독립 리뷰가 나왔습니다. 성능이 좋은 기기이지만 Strix Halo 시스템의 속도 등급을 바꾸지는 않는다는 내용입니다.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)(2026-11-30)은 시스템 전체 최대 198 W, 유휴 시 약 35~36 dBA, 부하 시 41~42 dBA를 측정했고, 추가 메모리가 초당 토큰 수를 크게 바꾸지는 않는다고 밝혔습니다. Qwen3.8
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)(2026-11-04)는 Qwen3-Coder-Next에서 초당 45토큰을 보고했고, DeepSeek-V4-Flash(155.7GB)는 실행되지만 쓰기에는 너무 느리다고 했습니다. ETA Prime의 영상 테스트를 정리한 [Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)에 따르면 122B Qwen 3 모델은 초당 20
+- DGX Spark와 비교한 [MindStudio 글](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)(2026-11-11)은 중형 모델 여러 개의 생성 속도는 약 9% 이내이지만 EVO-X5 Pro의 프롬프트 처리가 1.5~3배 느리다고 전합니다. 27B 모델에 1만 토큰 파일을 입력하면 첫 토큰까지 약 30초 대 12초였습니다. BIOS가 기본적으로 그래픽에 128GB만 할당하며, 160GB로 올리면 약 140~157GB 모델이 초당 약 14~16토큰으로
+- GMKtec의 수치는 더 높으며 벤더 측정값입니다. 전용 엔진 Halogen으로 Qwen3.8-Flash-Next에서 [초당 약 75토큰](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)(llama.cpp는 약 23), GLM-5.3-Flash에서 [초당 28~33토큰](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-furth
+- **피하십시오:** 큰 파일을 반복해서 읽는 코딩 에이전트처럼 긴 입력이 주된 작업이고, 메모리 용량보다 프롬프트 처리 대기 시간이 더 중요한 경우입니다.
+- [DGX Spark](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation): 128GB와 200 Gbps 네트워킹을 갖춘 NVIDIA의 CUDA 시스템으로, 128GB / 4TB는 $6,950로 보도되었습니다. [범주 비교](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)를 참고하십시오.
+- GMKtec은 모델, 소프트웨어, 양자화, 구성에 따라 최대 3,200억 개 파라미터의 완전 오프라인 추론을 지원한다고 밝힙니다. GMKtec 블로그는 320B급 GLM-5.3-Flash에서 초당 28~33토큰을 안내하며, 이는 벤더 측정값입니다. PromptQuorum은 테스트하지 않았습니다.
+- 분명하게 말하기 어렵습니다. MindStudio의 비교에서 중형 모델 여러 개의 생성 속도는 약 9% 이내였지만, 긴 프롬프트 처리는 Spark가 1.5~3배 빨랐습니다. NVIDIA의 CUDA와 AMD의 소프트웨어가 달라 결과는 모델과 엔진에 따라 바뀝니다.
+- GMKtec EVO-X5 Pro의 가격은 얼마입니까?
+- 2026년 11월 리뷰는 미국에서 192GB / 2TB를 $6,799로 전합니다. EU 출시 가격은 €6,599(2TB)와 €6,899(4TB)였습니다. 프랑스 Materiel.net은 2026-12-13에 4TB 모델을 €9,799.95로 표시했고, 2026-11-30 일본 매장 보도는 ¥1,250,000입니다.
+- ServeTheHome은 유휴 시 약 35~36 dBA, 부하 시 41~42 dBA, 시스템 전체 최대 198 W를 측정했습니다. 동봉 어댑터는 330 W입니다.
+- 큰 모델을 쓰려면 Linux나 BIOS 변경이 필요합니까?
+- MindStudio의 비교에 따르면 BIOS는 기본으로 그래픽에 128GB를 할당하므로 더 큰 모델은 160GB로 올려야 합니다. WSL은 이 GPU를 사용할 수 없다고도 하므로, Linux에서 GPU 가속을 쓰려면 Linux를 따로 설치해야 합니다.
+- 없습니다. NVIDIA의 DGX Spark는 128GB이며 파트너 제조사가 판매하는 64GB 버전도 있습니다. 두 대를 연결할 수는 있지만 한 대에 192GB는 EVO-X5 Pro 같은 기기의 선택지입니다.
+- 2026-11-04 리뷰: $6,799와 £5,299 가격, 초당 45토큰을 포함한 로컬 LLM 테스트.
+- 2026-09-28 출시 보도: 정가 $6,799(2TB)와 $7,099(4TB), 얼리버드 구간.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30 리뷰: 전력, 소음, llama.cpp 테스트, 가격.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11 비교: 생성·프롬프트 처리 속도, BIOS 메모리 설정, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ETA Prime 테스트를 초당 토큰 수치와 함께 정리.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- 벤더 측정: Halogen 초당 75토큰, llama.cpp 23.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- 벤더 측정: GLM-5.3-Flash 초당 28~33토큰.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB NVIDIA DGX Spark와 같은 273 GB/s 대역폭을 안내하며 인용한 시점의 가격도 비슷합니다($6,799 대 보도된 $6,950).
+
+## 2026-12-13 (vs origin/main)
+- The GMKtec EVO-X5 Pro is a mini PC built around the AMD Ryzen AI Max+ PRO 495 with 192 GB of soldered LPDDR5X-8533, launched by GMKtec on 2026-09-28. NVIDIA\'s DGX Spark has 128 GB and lists the same 273 GB/s memory bandwidth, and since NVIDIA\'s price increase the two now cost about the same, so th
+- **The GMKtec EVO-X5 Pro is a Ryzen AI Max+ PRO 495 mini PC with 192 GB of unified memory, 64 GB more than the 128 GB DGX Spark, at about the same US price: $6,799 with 2 TB against a reported $6,950 for the 128 GB / 4 TB Spark.** One published comparison found similar text-generation speed but clear
+- Better for fitting larger models: it has 192 GB against 128 GB, runs Windows or Linux and costs about the same ($6,799 for 2 TB versus a reported $6,950 for the 128 GB / 4 TB Spark). The Spark is the better choice for CUDA and for long inputs: a MindStudio comparison found its prompt processing 1.5 
+- US price: $6,799 for 192 GB / 2 TB versus a reported $6,950 for the 128 GB / 4 TB Spark
+- The GMKtec EVO-X5 Pro is a mini PC with an AMD Ryzen AI Max+ PRO 495 and 192 GB of unified memory that lists the same 273 GB/s bandwidth as the 128 GB NVIDIA DGX Spark and costs about the same at the cited dates ($6,799 versus a reported $6,950).
+- Speed: a MindStudio comparison reports generation speed close to the Spark, typically within about 9%, but prompt processing 1.5 to 3 times slower on the EVO-X5 Pro.
+- Price: $6,799 for 192 GB / 2 TB in the US; NVIDIA\'s 128 GB / 4 TB DGX Spark is reported at $6,950, so the list prices are about $150 apart and the Spark has twice the storage.
+- GMKtec states that the machine runs language models of up to 320 billion parameters fully offline, and adds that actual compatibility and performance depend on the model, software, quantization, workload and system configuration. The company\'s earlier design target was 300 billion. We treat both nu
+- **The two machines list identical memory bandwidth and cost about the same, so the gap is capacity, software, networking and, according to one comparison, prompt-processing speed.** NVIDIA\'s figures come from its [DGX Spark product page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/
+- The "GPU software" row for the EVO-X5 Pro describes AMD\'s general platform. The Spark price is the one reported by [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) on 2026-10-03; NVIDIA had set the Founders Edition at $4,699 in February 2026
+- **In the US, reviews published in November quote $6,799 for the 192 GB / 2 TB model.** Prices differ by country and have moved repeatedly in 2026, so open the live listing before ordering.
+- [ServeTheHome review](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (about $6,800)
+- Also quoted by TechRadar, 2026-11-04
+- [TechRadar review](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), read 2026-12-13
+- Retailer price, listed in stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- For 4 TB, [GMKtec\'s launch post](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) and [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-a
+- **Independent reviews now exist, and they show a capable box that does not change the speed class of a Strix Halo machine.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) measured a system peak of 198 W, about 35-36 dBA a
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) reported 45 tokens per second with Qwen3-Coder-Next, and said DeepSeek-V4-Flash (155.7 GB) ran but was too slow to be useful. A video test by ETA Prime, summarised by [Geeky Gadgets](https://www.geeky-gadgets.co
+- A [MindStudio comparison](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) with the DGX Spark reports generation speed within about 9% on several mid-sized models, but 1.5 to 3 times slower prompt processing on the EVO-X5 Pro: about 30 seconds against 12 seconds to 
+- GMKtec\'s own figures are higher and are vendor measurements: [about 75 tokens per second](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) for Qwen3.8-Flash-Next with the specialised Halogen engine against about 23 with llama.cpp, an
+- **Skip:** buyers whose work is mostly long inputs, such as coding agents that re-read large files, if waiting for prompt processing matters more than memory size.
+- [DGX Spark](/local-llms/nvidia-dgx-spark-local-ai-workstation): NVIDIA\'s CUDA system with 128 GB and 200 Gbps networking, at a reported $6,950 for 128 GB / 4 TB; see the [category comparison](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec states it supports fully offline inference of up to 320 billion parameters, depending on model, software, quantization and configuration. GMKtec\'s own blog reports 28-33 tokens per second for the 320B-class GLM-5.3-Flash; that is a vendor measurement. PromptQuorum has not tested it.
+- Not clearly. A MindStudio comparison reports text generation within about 9% on several mid-sized models, but the Spark processed long prompts 1.5 to 3 times faster. NVIDIA\'s CUDA and AMD\'s software stack differ, so results change with model and engine.
+- How much does the GMKtec EVO-X5 Pro cost?
+- Reviews from November 2026 quote $6,799 in the US for 192 GB / 2 TB. The EU launch price was €6,599 (2 TB) and €6,899 (4 TB). Materiel.net in France listed the 4 TB model at €9,799.95 on 2026-12-13, and a Japanese shop report of 2026-11-30 gives ¥1,250,000.
+- How loud is it and how much power does it draw?
+- ServeTheHome measured about 35-36 dBA at idle and 41-42 dBA under load, and a peak of 198 W for the whole system. The adapter in the box is rated at 330 W.
+- Do I need Linux or a BIOS change for large models?
+- According to MindStudio\'s comparison, the BIOS assigns 128 GB to graphics by default and you have to raise it to 160 GB for models above that. It also reports that WSL cannot use this GPU, so GPU-accelerated Linux needs a separate Linux installation.
+- Is there a 192 GB DGX Spark?
+- No. NVIDIA lists the DGX Spark with 128 GB, plus a 64 GB version sold by partner manufacturers. Two units can be linked, but 192 GB in one box is an option of systems such as the EVO-X5 Pro.
+- Review of 2026-11-04: $6,799 and £5,299 prices, local LLM tests including 45 tokens per second.
+- Launch coverage of 2026-09-28: $6,799 (2 TB) and $7,099 (4 TB) regular prices, early bird tiers.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Review of 2026-11-30: power, noise, llama.cpp tests and price.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparison of 2026-11-11: generation and prompt-processing speed, BIOS memory setting, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Summary of ETA Prime\'s test with tokens-per-second figures.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Vendor measurement: 75 tokens per second with Halogen against 23 with llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Vendor measurement: 28-33 tokens per second for GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Launch report with EU store prices.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- French retail price for the 4 TB model.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Japanese shop price and arrival report.
+- The GMKtec EVO-X5 Pro is a mini PC with an AMD Ryzen AI Max+ PRO 495 and 192 GB of unified memory that lists the same 273 GB/s bandwidth as the 128 GB NVIDIA DGX Spark and costs about the same at the cited dates ($6,799 versus a reported $6,950).
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB aufgelötetem LPDDR5X-8533, den GMKtec am 2026-09-28 vorgestellt hat. Die DGX Spark von NVIDIA hat 128 GB und nennt dieselbe Speicherbandbreite von 273 GB/s, und seit der Preiserhöhung von NVIDIA kosten beide etwa gleich v
+- **Der GMKtec EVO-X5 Pro ist ein Mini-PC mit Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, 64 GB mehr als die DGX Spark mit 128 GB, zu etwa demselben US-Preis: 6.799 $ mit 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB.** Ein veröffentlichter Vergleich fand ähnliche Geschwindigk
+- Besser für größere Modelle: Er hat 192 GB statt 128 GB, läuft mit Windows oder Linux und kostet etwa gleich viel (6.799 $ mit 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB). Die Spark ist die bessere Wahl für CUDA und lange Eingaben: Ein Vergleich von MindStudio fand ihre Prompt-
+- US-Preis: 6.799 $ für 192 GB / 2 TB gegenüber gemeldeten 6.950 $ für die Spark mit 128 GB / 4 TB
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, der dieselbe Bandbreite von 273 GB/s nennt wie die NVIDIA DGX Spark mit 128 GB und zu den genannten Stichtagen etwa gleich viel kostet (6.799 $ gegenüber gemeldeten 6.950 $).
+- Geschwindigkeit: Ein Vergleich von MindStudio meldet eine Ausgabegeschwindigkeit nahe an der Spark, meist innerhalb von etwa 9 %, aber eine 1,5- bis 3-mal langsamere Prompt-Verarbeitung beim EVO-X5 Pro.
+- Preis: 6.799 $ für 192 GB / 2 TB in den USA; die DGX Spark von NVIDIA mit 128 GB / 4 TB wird mit 6.950 $ gemeldet. Die Listenpreise liegen etwa 150 $ auseinander, und die Spark hat den doppelten Massenspeicher.
+- GMKtec gibt an, dass das Gerät Sprachmodelle mit bis zu 320 Milliarden Parametern vollständig offline ausführt, und fügt hinzu, dass tatsächliche Kompatibilität und Leistung von Modell, Software, Quantisierung, Workload und Systemkonfiguration abhängen. Das frühere Entwicklungsziel des Unternehmens 
+- **Beide Geräte nennen identische Speicherbandbreite und kosten etwa gleich viel; der Unterschied liegt daher bei Kapazität, Software, Netzwerk und, laut einem Vergleich, bei der Prompt-Verarbeitung.** Die Angaben zu NVIDIA stammen von der [Produktseite der DGX Spark](https://www.nvidia.com/en-us/pro
+- Die Zeile „GPU-Software“ beim EVO-X5 Pro beschreibt die allgemeine Plattform von AMD. Der Spark-Preis ist der von [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) am 2026-10-03 gemeldete; NVIDIA hatte die Founders Edition im Februar 2026 auf 
+- **In den USA nennen im November erschienene Tests 6.799 $ für das Modell mit 192 GB / 2 TB.** Die Preise unterscheiden sich je nach Land und haben sich 2026 mehrfach bewegt; öffnen Sie vor der Bestellung das aktuelle Angebot.
+- [Test von ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (etwa 6.800 $)
+- Auch von TechRadar genannt, 2026-11-04
+- [Test von TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Regulärer Preis zum Start
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), gelesen am 2026-12-13
+- Händlerpreis, als lieferbar geführt
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Für 4 TB nennen der [Bericht zur Einführung](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) und [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192g
+- **Inzwischen gibt es unabhängige Tests: Sie zeigen ein leistungsfähiges Gerät, das die Geschwindigkeitsklasse eines Strix-Halo-Systems nicht verändert.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) maß eine Spitze von 1
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) meldete 45 Token pro Sekunde mit Qwen3-Coder-Next; DeepSeek-V4-Flash (155,7 GB) lief, war aber für die Praxis zu langsam. Ein Videotest von ETA Prime, zusammengefasst von [Geeky Gadgets](https://www.geeky-gadget
+- Ein [Vergleich von MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) mit der DGX Spark meldet bei mehreren mittelgroßen Modellen eine Ausgabegeschwindigkeit innerhalb von etwa 9 %, aber eine 1,5- bis 3-mal langsamere Prompt-Verarbeitung beim EVO-X5 Pro: e
+- Die Werte von GMKtec liegen höher und sind Herstellermessungen: [etwa 75 Token pro Sekunde](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) für Qwen3.8-Flash-Next mit der spezialisierten Engine Halogen gegenüber etwa 23 mit llama.cpp
+- **Eher nicht:** wer vor allem mit langen Eingaben arbeitet, etwa mit Coding-Agenten, die große Dateien erneut lesen, und dem die Wartezeit bei der Prompt-Verarbeitung wichtiger ist als die Speichergröße.
+- [DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation): das CUDA-System von NVIDIA mit 128 GB und 200-Gbit/s-Netzwerk, mit 128 GB / 4 TB für gemeldete 6.950 $; siehe den [Kategorievergleich](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec gibt an, das Gerät unterstütze vollständig offline Inferenz mit bis zu 320 Milliarden Parametern, abhängig von Modell, Software, Quantisierung und Konfiguration. Der GMKtec-Blog nennt für GLM-5.3-Flash der 320B-Klasse 28–33 Token pro Sekunde; das ist eine Herstellermessung. PromptQuorum hat e
+- Nicht eindeutig. Ein Vergleich von MindStudio meldet bei mehreren mittelgroßen Modellen eine Textausgabe innerhalb von etwa 9 %, die Spark verarbeitete lange Prompts aber 1,5- bis 3-mal schneller. CUDA von NVIDIA und der Software-Stack von AMD unterscheiden sich, daher ändern sich die Ergebnisse mit
+- Was kostet der GMKtec EVO-X5 Pro?
+- Tests vom November 2026 nennen in den USA 6.799 $ für 192 GB / 2 TB. Der EU-Startpreis lag bei 6.599 € (2 TB) und 6.899 € (4 TB). Materiel.net in Frankreich führte das 4-TB-Modell am 2026-12-13 mit 9.799,95 €, ein japanischer Ladenbericht vom 2026-11-30 nennt 1.250.000 ¥.
+- Wie laut ist er und wie viel Strom braucht er?
+- ServeTheHome maß etwa 35–36 dBA im Leerlauf und 41–42 dBA unter Last sowie eine Spitze von 198 W für das gesamte System. Das beiliegende Netzteil ist für 330 W ausgelegt.
+- Brauche ich für große Modelle Linux oder eine BIOS-Änderung?
+- Laut dem Vergleich von MindStudio weist das BIOS der Grafik standardmäßig 128 GB zu; für größere Modelle müssen Sie auf 160 GB erhöhen. Dem Beitrag zufolge kann WSL diese GPU nicht nutzen, für GPU-Beschleunigung unter Linux ist daher eine eigene Linux-Installation nötig.
+- Gibt es eine DGX Spark mit 192 GB?
+- Nein. NVIDIA führt die DGX Spark mit 128 GB sowie eine 64-GB-Version, die Partnerhersteller verkaufen. Zwei Geräte lassen sich verbinden, 192 GB in einem Gehäuse bieten aber Systeme wie der EVO-X5 Pro.
+- Test vom 2026-11-04: Preise von 6.799 $ und 5.299 £, lokale LLM-Tests mit 45 Token pro Sekunde.
+- Bericht vom 2026-09-28: reguläre Preise 6.799 $ (2 TB) und 7.099 $ (4 TB), Early-Bird-Stufen.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Test vom 2026-11-30: Leistungsaufnahme, Lautstärke, llama.cpp-Tests und Preis.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Vergleich vom 2026-11-11: Ausgabe- und Prompt-Geschwindigkeit, BIOS-Speichereinstellung, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Zusammenfassung des Tests von ETA Prime mit Werten in Token pro Sekunde.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Herstellermessung: 75 Token pro Sekunde mit Halogen gegenüber 23 mit llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Herstellermessung: 28–33 Token pro Sekunde für GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Bericht zur Einführung mit Preisen des EU-Shops.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Französischer Händlerpreis für das 4-TB-Modell.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Japanischer Ladenpreis und Bericht zum Verkaufsstart.
+- Der GMKtec EVO-X5 Pro ist ein Mini-PC mit AMD Ryzen AI Max+ PRO 495 und 192 GB Unified Memory, der dieselbe Bandbreite von 273 GB/s nennt wie die NVIDIA DGX Spark mit 128 GB und zu den genannten Stichtagen etwa gleich viel kostet (6.799 $ gegenüber gemeldeten 6.950 $).
+- Le GMKtec EVO-X5 Pro est un mini-PC construit autour de l\'AMD Ryzen AI Max+ PRO 495 avec 192 Go de LPDDR5X-8533 soudée, lancé par GMKtec le 2026-09-28. Le DGX Spark de NVIDIA compte 128 Go et affiche la même bande passante mémoire de 273 GB/s, et depuis la hausse de prix de NVIDIA les deux machines
+- **Le GMKtec EVO-X5 Pro est un mini-PC Ryzen AI Max+ PRO 495 avec 192 Go de mémoire unifiée, soit 64 Go de plus que le DGX Spark de 128 Go, pour un prix américain voisin : $6,799 avec 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To.** Un comparatif publié a relevé une vitesse de génération pr
+- Meilleur pour loger de grands modèles : 192 Go contre 128 Go, Windows ou Linux, et un prix voisin ($6,799 avec 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To). Le Spark est préférable pour CUDA et les entrées longues : un comparatif de MindStudio y a mesuré un traitement des prompts 1,5 à 3
+- Prix US : $6,799 pour 192 Go / 2 To contre $6,950 signalés pour le Spark 128 Go / 4 To
+- Le GMKtec EVO-X5 Pro est un mini-PC avec AMD Ryzen AI Max+ PRO 495 et 192 Go de mémoire unifiée, qui affiche la même bande passante de 273 GB/s que le NVIDIA DGX Spark de 128 Go et coûte à peu près autant aux dates citées ($6,799 contre $6,950 signalés).
+- Vitesse : un comparatif de MindStudio indique une génération proche du Spark, à environ 9 % près en général, mais un traitement des prompts 1,5 à 3 fois plus lent sur l\'EVO-X5 Pro.
+- Prix : $6,799 pour 192 Go / 2 To aux États-Unis ; le DGX Spark 128 Go / 4 To de NVIDIA est signalé à $6,950. L\'écart est d\'environ $150 et le Spark a deux fois plus de stockage.
+- GMKtec indique que la machine exécute des modèles de langage jusqu\'à 320 milliards de paramètres entièrement hors ligne, et précise que la compatibilité et les performances réelles dépendent du modèle, du logiciel, de la quantification, de la charge de travail et de la configuration du système. L\'
+- **Les deux machines indiquent la même bande passante mémoire et coûtent à peu près autant : l\'écart porte sur la capacité, le logiciel, le réseau et, selon un comparatif, le traitement des prompts.** Les chiffres de NVIDIA proviennent de sa [page produit DGX Spark](https://www.nvidia.com/en-us/prod
+- La ligne « Logiciel GPU » de l\'EVO-X5 Pro décrit la plateforme générale d\'AMD. Le prix du Spark est celui signalé par [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) le 2026-10-03 ; NVIDIA avait fixé la Founders Edition à $4,699 en février
+- **Aux États-Unis, des tests parus en novembre citent $6,799 pour le modèle 192 Go / 2 To.** Les prix varient selon le pays et ont bougé plusieurs fois en 2026 ; ouvrez l\'annonce en direct avant de commander.
+- [Test ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (environ $6,800)
+- Aussi cité par TechRadar, 2026-11-04
+- [Test TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consulté le 2026-12-13
+- Prix revendeur, affiché en stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Prix en boutique à Akihabara
+- Pour 4 To, l\'[article de lancement](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) et [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for
+- **Des tests indépendants existent désormais : ils montrent une machine capable, qui ne change pas la classe de vitesse d\'un système Strix Halo.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) a mesuré un pic de 198 W pou
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) a relevé 45 tokens par seconde avec Qwen3-Coder-Next ; DeepSeek-V4-Flash (155,7 Go) fonctionnait mais trop lentement pour être utile. Un test vidéo d\'ETA Prime, résumé par [Geeky Gadgets](https://www.geeky-gadg
+- Un [comparatif de MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) avec le DGX Spark indique une génération à environ 9 % près sur plusieurs modèles moyens, mais un traitement des prompts 1,5 à 3 fois plus lent sur l\'EVO-X5 Pro : environ 30 secondes con
+- Les chiffres de GMKtec sont plus élevés et sont des mesures du fabricant : [environ 75 tokens par seconde](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) pour Qwen3.8-Flash-Next avec le moteur spécialisé Halogen contre environ 23 av
+- **À éviter :** les acheteurs qui travaillent surtout avec de longues entrées, comme des agents de code relisant de gros fichiers, si l\'attente du traitement des prompts compte plus que la taille de la mémoire.
+- [DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation) : le système CUDA de NVIDIA avec 128 Go et un réseau de 200 Gbps, signalé à $6,950 en 128 Go / 4 To ; voir le [comparatif de catégorie](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec indique qu\'il prend en charge l\'inférence entièrement hors ligne jusqu\'à 320 milliards de paramètres, selon le modèle, le logiciel, la quantification et la configuration. Le blog de GMKtec annonce 28 à 33 tokens par seconde pour GLM-5.3-Flash, de classe 320B ; il s\'agit d\'une mesure du f
+- Pas clairement. Un comparatif de MindStudio indique une génération à environ 9 % près sur plusieurs modèles moyens, mais le Spark traitait les longs prompts 1,5 à 3 fois plus vite. CUDA de NVIDIA et la pile logicielle d\'AMD diffèrent, les résultats changent donc avec le modèle et le moteur.
+- Combien coûte le GMKtec EVO-X5 Pro ?
+- Des tests de novembre 2026 citent $6,799 aux États-Unis pour 192 Go / 2 To. Le prix de lancement dans l\'UE était de 6 599 € (2 To) et 6 899 € (4 To). En France, Materiel.net affichait le modèle 4 To à 9 799,95 € le 2026-12-13, et un reportage en boutique japonaise du 2026-11-30 donne 1 250 000 ¥.
+- Quel bruit fait-il et combien consomme-t-il ?
+- ServeTheHome a mesuré environ 35-36 dBA au repos et 41-42 dBA en charge, avec un pic de 198 W pour l\'ensemble du système. Le bloc d\'alimentation fourni est de 330 W.
+- Faut-il Linux ou un réglage du BIOS pour les grands modèles ?
+- D\'après le comparatif de MindStudio, le BIOS attribue 128 Go au graphique par défaut et il faut passer à 160 Go pour les modèles plus gros. Il indique aussi que WSL ne peut pas utiliser ce GPU : l\'accélération GPU sous Linux demande donc une installation Linux séparée.
+- Existe-t-il un DGX Spark de 192 Go ?
+- Non. NVIDIA propose le DGX Spark avec 128 Go, plus une version 64 Go vendue par des fabricants partenaires. On peut relier deux unités, mais 192 Go dans un seul boîtier relèvent de machines comme l\'EVO-X5 Pro.
+- Test du 2026-11-04 : prix de $6,799 et 5 299 £, essais de LLM locaux dont 45 tokens par seconde.
+- Article du 2026-09-28 : prix normaux de $6,799 (2 To) et $7,099 (4 To), paliers early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Test du 2026-11-30 : consommation, bruit, essais llama.cpp et prix.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparatif du 2026-11-11 : génération, traitement des prompts, réglage BIOS, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Résumé du test d\'ETA Prime avec des chiffres en tokens par seconde.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Mesure du fabricant : 75 tokens par seconde avec Halogen contre 23 avec llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Mesure du fabricant : 28 à 33 tokens par seconde pour GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Article de lancement avec les prix de la boutique UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Prix revendeur français du modèle 4 To.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Prix en boutique et arrivée au Japon.
+- Le GMKtec EVO-X5 Pro est un mini-PC avec AMD Ryzen AI Max+ PRO 495 et 192 Go de mémoire unifiée, qui affiche la même bande passante de 273 GB/s que le NVIDIA DGX Spark de 128 Go et coûte à peu près autant aux dates citées ($6,799 contre $6,950 signalés).
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのはんだ付けLPDDR5X-8533を搭載したmini PCで、GMKtecが2026-09-28に発売を発表しました。NVIDIAのDGX Sparkは128GBで、同じ273 GB/sのメモリ帯域幅を掲載しています。NVIDIAの値上げにより両機の価格はほぼ同じになったため、実際の論点はメモリ容量、ソフトウェア、プロンプト処理速度、ネットワークです。このページは公表仕様、価格、第三者のテスト報告を比較したもので、PromptQuorumはどちらのマシンもテストしていません。
+- **GMKtec EVO-X5 Proは、Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCです。128GBのDGX Sparkより64GB多く、米国価格はほぼ同じで、2TB構成が$6,799、128GB / 4TBのSparkは$6,950と報じられています。** 公開された比較では、テキスト生成速度は近いものの、プロンプト処理はSparkより明らかに遅く、EVO-X5 ProにはCUDAも200 Gbpsの接続もありません。
+- 大きなモデルを載せる目的なら有利です。メモリは192GB対128GBで、WindowsまたはLinuxが使え、価格はほぼ同じです（2TBで$6,799、128GB / 4TBのSparkは$6,950と報道）。CUDAと長い入力にはSparkが向きます。MindStudioの比較では、生成速度は近い一方、プロンプト処理はSparkが1.5～3倍速いとされています。PromptQuorumはどちらもテストしていません。
+- 米国価格: 192GB / 2TBが$6,799、128GB / 4TBのSparkは$6,950と報道
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCで、128GBのNVIDIA DGX Sparkと同じ273 GB/sの帯域幅を掲載し、引用した時点の価格もほぼ同じです（$6,799対$6,950との報道）。
+- 速度: MindStudioの比較では、生成速度はSparkに近く（おおむね約9%以内）、プロンプト処理はEVO-X5 Proが1.5～3倍遅いとされています。
+- 価格: 米国では192GB / 2TBが$6,799で、NVIDIAの128GB / 4TBのDGX Sparkは$6,950と報じられています。差は約$150で、Sparkはストレージが2倍です。
+- GMKtecは、このマシンが最大3,200億パラメータの言語モデルを完全オフラインで実行できると述べていますが、実際の互換性と性能はモデル、ソフトウェア、量子化、ワークロード、システム構成によって変わるとも付け加えています。同社の以前の設計目標は3,000億でした。どちらの数値もベンダーの主張として扱います。
+- **両機は同じメモリ帯域幅を掲載し、価格もほぼ同じです。違いは容量、ソフトウェア、ネットワーク、そしてある比較によればプロンプト処理速度にあります。** NVIDIAの数値は[DGX Sparkの製品ページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)によるもので、私たちの[DGX Sparkのページ](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)に記録しています。
+- EVO-X5 Proの「GPUソフトウェア」の行はAMDの一般的なプラットフォームについての記述です。Sparkの価格は[ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)が2026-10-03に報じたもので、NVIDIAは2026年2月にFounders Editionを$4,699としていました。パートナー製のGB10システムや販売店の価格は異なる場合があります。
+- **米国では、11月公開のレビューが192GB / 2TBモデルを$6,799と伝えています。** 価格は国によって異なり、2026年は何度も変動しているため、注文前に最新の掲載ページを確認してください。
+- [ServeTheHomeのレビュー](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)、2026-11-30（約$6,800）
+- [TechRadarのレビュー](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)、2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)、2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)、2026-12-13に確認
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)、2026-11-30
+- 4TBについては、[発売時の報道](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai)と[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-
+- **独立したレビューが公開されました。高性能ではあるものの、Strix Haloマシンの速度クラスを変えるものではないという内容です。** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)（2026-11-30）は、システム全体のピークを198 W、アイドル時約35～36 dBA、負荷時41～42 dBAと測定し、追加のメモリはトークン/秒をあまり変えないと述べています。Qwen3.8 27BとQwen3.6 35B-A3
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)（2026-11-04）はQwen3-Coder-Nextで毎秒45トークンを報告し、DeepSeek-V4-Flash（155.7GB）は動作するものの実用には遅すぎたとしています。ETA Primeの動画テストを要約した[Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)によると、122BのQwen 3モデルで毎秒20.8トークン、GPT-OSSで
+- DGX Sparkと比べた[MindStudioの記事](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)（2026-11-11）は、中規模モデル数種の生成速度が約9%以内である一方、プロンプト処理はEVO-X5 Proが1.5～3倍遅いと報告しています。27Bモデルに1万トークンのファイルを入力した場合、最初のトークンまで約30秒対12秒です。BIOSは初期設定でグラフィックスに128GBしか割り当てず、160GBに上げると約140～157GBのモデルが毎秒約14～16トークンで動いたとも述べています。
+- GMKtec自身の数値はより高く、ベンダー測定です。専用エンジンHalogenでQwen3.8-Flash-Nextが[毎秒約75トークン](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)（llama.cppでは約23）、GLM-5.3-Flashが[毎秒28～33トークン](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-
+- **見送り:** 大きなファイルを繰り返し読むコーディングエージェントなど長い入力が中心で、メモリ容量よりプロンプト処理の待ち時間を重視する人。
+- [DGX Spark](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation): 128GBと200 Gbpsネットワークを備えるNVIDIAのCUDAシステム。128GB / 4TBは$6,950と報じられています。[カテゴリ比較](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)も参照。
+- GMKtecは、モデル、ソフトウェア、量子化、構成によるとしたうえで、最大3,200億パラメータの完全オフライン推論に対応すると述べています。GMKtecのブログは320B級のGLM-5.3-Flashで毎秒28～33トークンとしていますが、これはベンダー測定です。PromptQuorumはテストしていません。
+- 明確には言えません。MindStudioの比較では中規模モデル数種の生成速度は約9%以内でしたが、長いプロンプトの処理はSparkが1.5～3倍速い結果でした。NVIDIAのCUDAとAMDのソフトウェアは異なるため、結果はモデルとエンジンで変わります。
+- GMKtec EVO-X5 Proの価格はいくらですか？
+- 2026年11月のレビューは米国で192GB / 2TBを$6,799と伝えています。EUの発売時価格は€6,599（2TB）と€6,899（4TB）でした。フランスのMateriel.netは2026-12-13時点で4TBモデルを€9,799.95、日本の店頭報道（2026-11-30）は¥1,250,000としています。
+- ServeTheHomeの測定では、アイドル時約35～36 dBA、負荷時41～42 dBA、システム全体のピークは198 Wです。付属の電源アダプターは330 Wです。
+- 大きなモデルにはLinuxやBIOS設定の変更が必要ですか？
+- MindStudioの比較によると、BIOSは初期設定でグラフィックスに128GBを割り当てるため、それより大きいモデルには160GBへの変更が必要です。WSLはこのGPUを使えないとも報告されており、LinuxでGPUを使うには別途Linuxのインストールが必要です。
+- ありません。NVIDIAのDGX Sparkは128GBで、パートナーメーカーが販売する64GB版もあります。2台を接続できますが、1台で192GBという構成はEVO-X5 Proのようなマシンの選択肢です。
+- 2026-11-04のレビュー。$6,799と£5,299の価格、毎秒45トークンを含むローカルLLMテスト。
+- 2026-09-28の発売報道。通常価格$6,799（2TB）と$7,099（4TB）、早割価格。
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30のレビュー。消費電力、騒音、llama.cppテスト、価格。
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11の比較記事。生成とプロンプト処理の速度、BIOSのメモリ設定、WSL。
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ETA Primeのテストをトークン/秒の数値とともに要約。
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- ベンダー測定。Halogenで毎秒75トークン、llama.cppで23。
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- ベンダー測定。GLM-5.3-Flashで毎秒28～33トークン。
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Proは、AMD Ryzen AI Max+ PRO 495と192GBのユニファイドメモリを備えるmini PCで、128GBのNVIDIA DGX Sparkと同じ273 GB/sの帯域幅を掲載し、引用した時点の価格もほぼ同じです（$6,799対$6,950との報道）。
+- GMKtec EVO-X5 Pro是一款围绕AMD Ryzen AI Max+ PRO 495打造的迷你主机，配备192 GB焊接式LPDDR5X-8533内存，由GMKtec于2026-09-28发布。NVIDIA的DGX Spark内存为128 GB，列出的内存带宽同为273 GB/s；在NVIDIA涨价之后，两者价格大致相同，因此真正要看的是内存容量、软件、提示词处理速度和网络。本页对比公布的规格、价格和第三方测试报道；PromptQuorum没有测试过这两台机器。
+- **GMKtec EVO-X5 Pro是一款搭载Ryzen AI Max+ PRO 495、192 GB统一内存的迷你主机，比128 GB的DGX Spark多64 GB，美国价格大致相同：2 TB版$6,799，128 GB / 4 TB的Spark据报道为$6,950。** 一篇公开的对比发现两者文本生成速度接近，但提示词处理明显慢于Spark，而且EVO-X5 Pro没有CUDA，也没有200 Gbps互联。
+- 要装下更大的模型，它更合适：192 GB对128 GB，可选Windows或Linux，价格大致相同（2 TB版$6,799，128 GB / 4 TB的Spark据报道为$6,950）。需要CUDA和长输入时Spark更合适：MindStudio的对比显示其提示词处理快1.5到3倍，生成速度则接近。PromptQuorum没有测试过这两台机器。
+- 美国价格：192 GB / 2 TB为$6,799，128 GB / 4 TB的Spark据报道为$6,950
+- GMKtec EVO-X5 Pro是一款配备AMD Ryzen AI Max+ PRO 495和192 GB统一内存的迷你主机，列出与128 GB NVIDIA DGX Spark相同的273 GB/s带宽，在所引用日期价格也大致相同（$6,799对比报道的$6,950）。
+- 速度：MindStudio的对比称生成速度接近Spark，通常相差约9%以内，但EVO-X5 Pro的提示词处理慢1.5到3倍。
+- 价格：美国192 GB / 2 TB版$6,799；NVIDIA的128 GB / 4 TB DGX Spark据报道为$6,950，两者标价相差约$150，且Spark的存储多一倍。
+- GMKtec表示，这台机器可以完全离线运行最高3200亿参数的语言模型，并补充说，实际兼容性和性能取决于模型、软件、量化方式、工作负载和系统配置。该公司早先的设计目标是3000亿。我们把这两个数字都视为厂商的说法。
+- **两台机器列出的内存带宽相同，价格也大致相同，因此差别在于容量、软件、网络，以及某篇对比所说的提示词处理速度。** NVIDIA的数据来自其[DGX Spark产品页面](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)，并已记录在我们的[DGX Spark页面](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)上。
+- EVO-X5 Pro的“GPU软件”一行描述的是AMD的通用平台。Spark价格为[ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)于2026-10-03报道的价格；NVIDIA曾在2026年2月将Founders Edition定为$4,699。合作厂商的GB10系统和零售商价格可能不同。
+- **在美国，11月发布的评测给出的192 GB / 2 TB型号价格为$6,799。** 各国价格不同，且2026年多次波动，下单前请打开实时页面。
+- [ServeTheHome评测](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)，2026-11-30（约$6,800）
+- [TechRadar评测](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)，2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)，2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)，2026-12-13查看
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)，2026-11-30
+- 4 TB版方面，[发布报道](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai)和[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099
+- **现在已经有独立评测：它们显示这是一台能力不错的机器，但并没有改变Strix Halo系统的速度级别。** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)（2026-11-30）测得整机峰值198 W，空闲约35-36 dBA，负载下41-42 dBA，并指出多出的内存对每秒token数影响不大。其使用Qwen3.8 27B和Qwen3.6 35B-A3B的llama.cpp测试显示，它接近一台高速的Ryzen AI 
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)（2026-11-04）报告Qwen3-Coder-Next达到每秒45个token，并称DeepSeek-V4-Flash（155.7 GB）可以运行，但太慢而不实用。ETA Prime的视频测试经[Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)整理：122B的Qwen 3模型每秒20.8个token，GPT-OSS为54.2，比EVO-X2高几
+- [MindStudio的对比](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)（2026-11-11）称，与DGX Spark相比，几款中等模型的生成速度相差约9%以内，但EVO-X5 Pro的提示词处理慢1.5到3倍：27B模型处理1万token的文件，首个token约需30秒对12秒。文章还称BIOS默认只给显卡分配128 GB；调到160 GB后，约140-157 GB的模型能加载，速度约每秒14-16个token。
+- GMKtec自己的数字更高，属于厂商测量：使用专用引擎Halogen运行Qwen3.8-Flash-Next[约每秒75个token](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)，llama.cpp约23个；GLM-5.3-Flash为[每秒28-33个token](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo
+- **跳过：** 主要处理长输入的人（例如反复读取大文件的编程代理），如果提示词处理的等待时间比内存容量更重要。
+- [DGX Spark](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)：NVIDIA的CUDA系统，128 GB内存、200 Gbps网络，128 GB / 4 TB据报道为$6,950；参见[品类对比](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)。
+- GMKtec表示它支持完全离线推理最高3200亿参数的模型，具体取决于模型、软件、量化方式和配置。GMKtec博客称320B级的GLM-5.3-Flash为每秒28-33个token，这是厂商测量。PromptQuorum没有测试过。
+- 并不明确。MindStudio的对比称几款中等模型的生成速度相差约9%以内，但Spark处理长提示词快1.5到3倍。NVIDIA的CUDA与AMD的软件栈不同，因此结果随模型和引擎而变。
+- 2026年11月的评测给出美国192 GB / 2 TB版$6,799。欧盟发布价为€6,599（2 TB）和€6,899（4 TB）。法国Materiel.net在2026-12-13标价4 TB版€9,799.95，日本门店报道（2026-11-30）为¥1,250,000。
+- ServeTheHome测得空闲约35-36 dBA，负载下41-42 dBA，整机峰值198 W。随附的电源适配器额定330 W。
+- 据MindStudio的对比，BIOS默认给显卡分配128 GB，运行更大的模型需调到160 GB。文章还称WSL无法使用这块GPU，因此在Linux下使用GPU加速需要单独安装Linux。
+- 没有。NVIDIA的DGX Spark为128 GB，另有由合作厂商销售的64 GB版本。两台可以互联，但单机192 GB是EVO-X5 Pro这类机器的选择。
+- 2026-11-04评测：$6,799和£5,299价格，本地大模型测试含每秒45个token。
+- 2026-09-28发布报道：正常价$6,799（2 TB）和$7,099（4 TB），早鸟价档位。
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30评测：功耗、噪音、llama.cpp测试与价格。
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11对比：生成与提示词处理速度、BIOS内存设置、WSL。
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- 厂商测量：Halogen每秒75个token，llama.cpp为23。
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- 厂商测量：GLM-5.3-Flash每秒28-33个token。
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Pro是一款配备AMD Ryzen AI Max+ PRO 495和192 GB统一内存的迷你主机，列出与128 GB NVIDIA DGX Spark相同的273 GB/s带宽，在所引用日期价格也大致相同（$6,799对比报道的$6,950）。
+- El GMKtec EVO-X5 Pro es un mini PC basado en el AMD Ryzen AI Max+ PRO 495 con 192 GB de LPDDR5X-8533 soldada, lanzado por GMKtec el 2026-09-28. La DGX Spark de NVIDIA tiene 128 GB e indica el mismo ancho de banda de 273 GB/s y, desde la subida de precio de NVIDIA, ambos cuestan más o menos lo mismo,
+- **El GMKtec EVO-X5 Pro es un mini PC con Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada, 64 GB más que la DGX Spark de 128 GB, por un precio parecido en EE. UU.: $6,799 con 2 TB frente a los $6,950 publicados para la Spark de 128 GB / 4 TB.** Una comparativa publicada halló una velocidad de gen
+- Es mejor para cargar modelos más grandes: 192 GB frente a 128 GB, Windows o Linux y un precio parecido ($6,799 con 2 TB frente a los $6,950 publicados para la Spark de 128 GB / 4 TB). La Spark conviene más para CUDA y entradas largas: una comparativa de MindStudio midió un procesamiento de prompts e
+- Precio en EE. UU.: $6,799 por 192 GB / 2 TB frente a $6,950 publicados para la Spark de 128 GB / 4 TB
+- El GMKtec EVO-X5 Pro es un mini PC con AMD Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada que indica el mismo ancho de banda de 273 GB/s que la NVIDIA DGX Spark de 128 GB y cuesta más o menos lo mismo en las fechas citadas ($6,799 frente a $6,950 publicados).
+- Velocidad: una comparativa de MindStudio indica una generación cercana a la de la Spark, normalmente con una diferencia de un 9 % como máximo, pero un procesamiento de prompts entre 1,5 y 3 veces más lento en el EVO-X5 Pro.
+- Precio: $6,799 por 192 GB / 2 TB en EE. UU.; la DGX Spark de 128 GB / 4 TB de NVIDIA se publica a $6,950. La diferencia es de unos $150 y la Spark tiene el doble de almacenamiento.
+- GMKtec afirma que el equipo ejecuta modelos de lenguaje de hasta 320 mil millones de parámetros totalmente sin conexión, y añade que la compatibilidad y el rendimiento reales dependen del modelo, el software, la cuantización, la carga de trabajo y la configuración del sistema. El objetivo de diseño 
+- **Ambos equipos indican el mismo ancho de banda de memoria y cuestan más o menos lo mismo, así que la diferencia está en la capacidad, el software, la red y, según una comparativa, el procesamiento de prompts.** Las cifras de NVIDIA proceden de su [página de producto de la DGX Spark](https://www.nvi
+- La fila "Software de GPU" del EVO-X5 Pro describe la plataforma general de AMD. El precio de la Spark es el publicado por [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) el 2026-10-03; NVIDIA había fijado la Founders Edition en $4,699 en feb
+- **En EE. UU., las reseñas publicadas en noviembre citan $6,799 para el modelo de 192 GB / 2 TB.** Los precios cambian según el país y se han movido varias veces en 2026; abre el anuncio en vivo antes de pedir.
+- [Reseña de ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (unos $6,800)
+- También en TechRadar, 2026-11-04
+- [Reseña de TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Precio normal de lanzamiento
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consultado el 2026-12-13
+- Precio de tienda, en stock
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Precio en tienda de Akihabara
+- Para 4 TB, la [noticia de lanzamiento](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) y [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-fo
+- **Ya hay reseñas independientes: muestran un equipo capaz que no cambia la clase de velocidad de un sistema Strix Halo.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) midió un pico de 198 W en todo el sistema, unos 35-36
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) registró 45 tokens por segundo con Qwen3-Coder-Next; DeepSeek-V4-Flash (155,7 GB) funcionaba, pero demasiado lento para ser útil. Una prueba en vídeo de ETA Prime, resumida por [Geeky Gadgets](https://www.geeky-
+- Una [comparativa de MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) con la DGX Spark indica una generación con diferencias de hasta un 9 % en varios modelos medianos, pero un procesamiento de prompts entre 1,5 y 3 veces más lento en el EVO-X5 Pro: unos 
+- Las cifras de GMKtec son más altas y son mediciones del fabricante: [unos 75 tokens por segundo](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) con Qwen3.8-Flash-Next y el motor especializado Halogen, frente a unos 23 con llama.cpp,
+- **Descártalo:** quien trabaje sobre todo con entradas largas, como agentes de código que releen archivos grandes, si la espera del procesamiento de prompts pesa más que el tamaño de la memoria.
+- [DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation): el sistema CUDA de NVIDIA con 128 GB y red de 200 Gbps, publicado a $6,950 en 128 GB / 4 TB; consulta la [comparación de la categoría](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- GMKtec afirma que admite inferencia totalmente sin conexión de hasta 320 mil millones de parámetros, según el modelo, el software, la cuantización y la configuración. El blog de GMKtec da 28-33 tokens por segundo para GLM-5.3-Flash, de clase 320B; es una medición del fabricante. PromptQuorum no lo h
+- No claramente. Una comparativa de MindStudio indica una generación con diferencias de hasta un 9 % en varios modelos medianos, pero la Spark procesó los prompts largos entre 1,5 y 3 veces más rápido. CUDA de NVIDIA y el software de AMD difieren, así que los resultados cambian con el modelo y el moto
+- ¿Cuánto cuesta el GMKtec EVO-X5 Pro?
+- Las reseñas de noviembre de 2026 citan $6,799 en EE. UU. por 192 GB / 2 TB. El precio de lanzamiento en la UE fue de 6.599 € (2 TB) y 6.899 € (4 TB). En Francia, Materiel.net listaba el modelo de 4 TB a 9.799,95 € el 2026-12-13, y un reportaje de tienda japonesa del 2026-11-30 da 1.250.000 ¥.
+- ¿Cuánto ruido hace y cuánto consume?
+- ServeTheHome midió unos 35-36 dBA en reposo y 41-42 dBA bajo carga, con un pico de 198 W en todo el sistema. El adaptador incluido es de 330 W.
+- ¿Necesito Linux o cambiar la BIOS para modelos grandes?
+- Según la comparativa de MindStudio, la BIOS asigna 128 GB a los gráficos por defecto y hay que subirlo a 160 GB para modelos mayores. También indica que WSL no puede usar esta GPU, así que la aceleración por GPU en Linux requiere una instalación de Linux aparte.
+- ¿Existe una DGX Spark de 192 GB?
+- No. NVIDIA ofrece la DGX Spark con 128 GB, además de una versión de 64 GB vendida por fabricantes asociados. Se pueden enlazar dos unidades, pero 192 GB en una sola caja es una opción de equipos como el EVO-X5 Pro.
+- Reseña del 2026-11-04: precios de $6,799 y 5.299 £, pruebas con LLM locales, entre ellas 45 tokens por segundo.
+- Noticia del 2026-09-28: precios normales de $6,799 (2 TB) y $7,099 (4 TB), tramos early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Reseña del 2026-11-30: consumo, ruido, pruebas con llama.cpp y precio.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparativa del 2026-11-11: generación, procesamiento de prompts, ajuste de BIOS y WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Resumen de la prueba de ETA Prime con cifras en tokens por segundo.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Medición del fabricante: 75 tokens por segundo con Halogen frente a 23 con llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Medición del fabricante: 28-33 tokens por segundo con GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Noticia de lanzamiento con precios de la tienda de la UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Precio de tienda en Francia del modelo de 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Precio en tienda y llegada a Japón.
+- El GMKtec EVO-X5 Pro es un mini PC con AMD Ryzen AI Max+ PRO 495 y 192 GB de memoria unificada que indica el mismo ancho de banda de 273 GB/s que la NVIDIA DGX Spark de 128 GB y cuesta más o menos lo mismo en las fechas citadas ($6,799 frente a $6,950 publicados).
+- O GMKtec EVO-X5 Pro é um mini PC construído em torno do AMD Ryzen AI Max+ PRO 495 com 192 GB de LPDDR5X-8533 soldada, lançado pela GMKtec em 2026-09-28. O DGX Spark da NVIDIA tem 128 GB e lista a mesma largura de banda de 273 GB/s e, desde o aumento de preço da NVIDIA, os dois custam quase o mesmo, 
+- **O GMKtec EVO-X5 Pro é um mini PC com Ryzen AI Max+ PRO 495 e 192 GB de memória unificada, 64 GB a mais que o DGX Spark de 128 GB, por um preço parecido nos EUA: $6,799 com 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB.** Uma comparação publicada encontrou velocidade de geração pareci
+- É melhor para carregar modelos maiores: 192 GB contra 128 GB, Windows ou Linux e preço parecido ($6,799 com 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB). O Spark é melhor para CUDA e entradas longas: uma comparação da MindStudio mediu processamento de prompts de 1,5 a 3 vezes mais rá
+- Preço nos EUA: $6,799 para 192 GB / 2 TB contra $6,950 reportados para o Spark de 128 GB / 4 TB
+- O GMKtec EVO-X5 Pro é um mini PC com AMD Ryzen AI Max+ PRO 495 e 192 GB de memória unificada que lista a mesma largura de banda de 273 GB/s do NVIDIA DGX Spark de 128 GB e custa quase o mesmo nas datas citadas ($6,799 contra $6,950 reportados).
+- Velocidade: uma comparação da MindStudio indica geração próxima à do Spark, em geral com diferença de até cerca de 9%, mas processamento de prompts de 1,5 a 3 vezes mais lento no EVO-X5 Pro.
+- Preço: $6,799 para 192 GB / 2 TB nos EUA; o DGX Spark de 128 GB / 4 TB da NVIDIA é reportado a $6,950. A diferença é de cerca de $150 e o Spark tem o dobro de armazenamento.
+- A GMKtec afirma que a máquina executa modelos de linguagem de até 320 bilhões de parâmetros totalmente offline, e acrescenta que a compatibilidade e o desempenho reais dependem do modelo, do software, da quantização, da carga de trabalho e da configuração do sistema. A meta de projeto anterior da em
+- **As duas máquinas listam a mesma largura de banda de memória e custam quase o mesmo, então a diferença está na capacidade, no software, na rede e, segundo uma comparação, no processamento de prompts.** Os números da NVIDIA vêm de sua [página do produto DGX Spark](https://www.nvidia.com/en-us/produc
+- A linha "Software de GPU" do EVO-X5 Pro descreve a plataforma geral da AMD. O preço do Spark é o reportado pela [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) em 2026-10-03; a NVIDIA havia fixado a Founders Edition em $4,699 em fevereiro de
+- **Nos EUA, análises publicadas em novembro citam $6,799 para o modelo de 192 GB / 2 TB.** Os preços variam por país e mudaram várias vezes em 2026; abra o anúncio atual antes de pedir.
+- [Análise da ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (cerca de $6,800)
+- Também na TechRadar, 2026-11-04
+- [Análise da TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- Preço regular no lançamento
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), consultado em 2026-12-13
+- Preço de loja, em estoque
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- Preço em loja de Akihabara
+- Para 4 TB, a [notícia de lançamento](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) e a [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-fo
+- **Já existem análises independentes: elas mostram uma máquina capaz que não muda a classe de velocidade de um sistema Strix Halo.** A [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) mediu pico de 198 W no sistema inteiro, c
+- A [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) registrou 45 tokens por segundo com o Qwen3-Coder-Next; o DeepSeek-V4-Flash (155,7 GB) rodou, mas lento demais para ser útil. Um teste em vídeo do ETA Prime, resumido pela [Geeky Gadgets](https://www.geeky-gad
+- Uma [comparação da MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) com o DGX Spark indica geração com diferença de até cerca de 9% em vários modelos médios, mas processamento de prompts de 1,5 a 3 vezes mais lento no EVO-X5 Pro: cerca de 30 segundos con
+- Os números da GMKtec são mais altos e são medições do fabricante: [cerca de 75 tokens por segundo](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) no Qwen3.8-Flash-Next com o motor especializado Halogen, contra cerca de 23 no llama.c
+- **Evite:** quem trabalha principalmente com entradas longas, como agentes de código que releem arquivos grandes, se a espera no processamento de prompts pesar mais que o tamanho da memória.
+- [DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation): o sistema CUDA da NVIDIA com 128 GB e rede de 200 Gbps, reportado a $6,950 na versão de 128 GB / 4 TB; veja a [comparação da categoria](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- A GMKtec afirma que ele suporta inferência totalmente offline de até 320 bilhões de parâmetros, dependendo do modelo, do software, da quantização e da configuração. O blog da GMKtec informa 28-33 tokens por segundo no GLM-5.3-Flash, da classe 320B; é uma medição do fabricante. A PromptQuorum não o t
+- Não de forma clara. Uma comparação da MindStudio indica geração com diferença de até cerca de 9% em vários modelos médios, mas o Spark processou prompts longos de 1,5 a 3 vezes mais rápido. O CUDA da NVIDIA e o software da AMD diferem, então os resultados mudam conforme o modelo e o motor.
+- Quanto custa o GMKtec EVO-X5 Pro?
+- Análises de novembro de 2026 citam $6,799 nos EUA para 192 GB / 2 TB. O preço de lançamento na UE foi de € 6.599 (2 TB) e € 6.899 (4 TB). Na França, a Materiel.net listava o modelo de 4 TB a € 9.799,95 em 2026-12-13, e uma reportagem de loja japonesa de 2026-11-30 informa ¥ 1.250.000.
+- Qual é o ruído e o consumo?
+- A ServeTheHome mediu cerca de 35-36 dBA em repouso e 41-42 dBA sob carga, com pico de 198 W no sistema inteiro. A fonte incluída é de 330 W.
+- Preciso de Linux ou mudar o BIOS para modelos grandes?
+- Segundo a comparação da MindStudio, o BIOS reserva 128 GB para os gráficos por padrão, e é preciso subir para 160 GB em modelos maiores. O texto também diz que o WSL não usa esta GPU, então a aceleração por GPU no Linux exige uma instalação separada do Linux.
+- Existe um DGX Spark de 192 GB?
+- Não. A NVIDIA oferece o DGX Spark com 128 GB, além de uma versão de 64 GB vendida por fabricantes parceiros. É possível ligar duas unidades, mas 192 GB em uma única caixa é opção de máquinas como o EVO-X5 Pro.
+- Análise de 2026-11-04: preços de $6,799 e £ 5.299, testes de LLM local, incluindo 45 tokens por segundo.
+- Notícia de 2026-09-28: preços regulares de $6,799 (2 TB) e $7,099 (4 TB), faixas early bird.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- Análise de 2026-11-30: consumo, ruído, testes com llama.cpp e preço.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- Comparação de 2026-11-11: geração, processamento de prompts, ajuste do BIOS e WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- Resumo do teste do ETA Prime com números em tokens por segundo.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- Medição do fabricante: 75 tokens por segundo com Halogen contra 23 com llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- Medição do fabricante: 28-33 tokens por segundo no GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- Notícia de lançamento com preços da loja da UE.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- Preço de loja na França do modelo de 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- Preço em loja e chegada ao Japão.
+- O GMKtec EVO-X5 Pro é um mini PC com AMD Ryzen AI Max+ PRO 495 e 192 GB de memória unificada que lista a mesma largura de banda de 273 GB/s do NVIDIA DGX Spark de 128 GB e custa quase o mesmo nas datas citadas ($6,799 contra $6,950 reportados).
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر مبني على AMD Ryzen AI Max+ PRO 495 بذاكرة LPDDR5X-8533 ملحومة بسعة 192 GB، أطلقته GMKtec في 2026-09-28. يملك NVIDIA DGX Spark ذاكرة بسعة 128 GB ويعلن عرض النطاق نفسه 273 GB/s، وبعد رفع NVIDIA سعره صار الجهازان متقاربين في الثمن، فتتركز الأسئلة في سعة الذاكرة والبر
+- **جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، أي أكثر بـ 64 GB من DGX Spark ذي 128 GB، بسعر أمريكي متقارب: $6,799 مع 2 TB مقابل $6,950 ذُكرت لطراز Spark بسعة 128 GB / 4 TB.** وجدت مقارنة منشورة سرعة توليد متقاربة، لكن معالجة المطالبات أبطأ بوضوح من Spar
+- هو الأفضل لتحميل نماذج أكبر: 192 GB مقابل 128 GB، مع Windows أو Linux وسعر متقارب ($6,799 مع 2 TB مقابل $6,950 ذُكرت لـ Spark بسعة 128 GB / 4 TB). أما Spark فأنسب لـ CUDA والمدخلات الطويلة: وجدت مقارنة من MindStudio أن معالجته للمطالبات أسرع 1.5 إلى 3 مرات مع سرعة توليد متقاربة. لم تختبر PromptQuoru
+- السعر الأمريكي: $6,799 لطراز 192 GB / 2 TB مقابل $6,950 ذُكرت لـ Spark بسعة 128 GB / 4 TB
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج AMD Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، يعلن عرض النطاق نفسه 273 GB/s كما في NVIDIA DGX Spark بسعة 128 GB، وسعرهما متقارب في التواريخ المذكورة ($6,799 مقابل $6,950 المذكورة).
+- السرعة: تذكر مقارنة MindStudio أن سرعة التوليد قريبة من Spark، بفارق لا يتجاوز نحو 9% عادةً، لكن معالجة المطالبات على EVO-X5 Pro أبطأ 1.5 إلى 3 مرات.
+- السعر: $6,799 لطراز 192 GB / 2 TB في الولايات المتحدة؛ ويُذكر سعر DGX Spark بسعة 128 GB / 4 TB من NVIDIA عند $6,950. الفارق نحو $150 ولدى Spark ضعف التخزين.
+- تذكر GMKtec أن الجهاز يشغّل نماذج لغوية تصل إلى 320 مليار معامل دون اتصال بالإنترنت بالكامل، وتضيف أن التوافق والأداء الفعليين يعتمدان على النموذج والبرنامج والتكميم وحمل العمل وإعداد النظام. وكان هدف تصميمها السابق 300 مليار. نعدّ الرقمين ادعاءً من الشركة المصنّعة.
+- **يعلن الجهازان عرض نطاق الذاكرة نفسه وسعرهما متقارب، فيكمن الفرق في السعة والبرمجيات والشبكات، وفي سرعة معالجة المطالبات بحسب إحدى المقارنات.** أرقام NVIDIA مأخوذة من [صفحة منتج DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) كما سجلناها في [صفحة DGX Spark](/ar/local-llms/
+- يصف سطر "برمجيات الرسومات" لـ EVO-X5 Pro منصة AMD العامة. وسعر Spark هو ما ذكرته [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) في 2026-10-03؛ وكانت NVIDIA قد حددت سعر Founders Edition عند $4,699 في فبراير 2026. وقد تختلف أسعار أنظمة GB10 ل
+- **في الولايات المتحدة، تذكر مراجعات نُشرت في نوفمبر سعر $6,799 لطراز 192 GB / 2 TB.** تختلف الأسعار من بلد إلى آخر وقد تحركت مرارًا في 2026؛ افتح القائمة الحية قبل الطلب.
+- [مراجعة ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)، 2026-11-30 (نحو $6,800)
+- وذكرته TechRadar في 2026-11-04
+- [مراجعة TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)، 2026-11-04
+- الاتحاد الأوروبي: 2 TB / 4 TB
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/)، 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html)، قُرئت في 2026-12-13
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html)، 2026-11-30
+- لطراز 4 TB يذكر [خبر الإطلاق](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai) و[Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-w
+- **صدرت الآن مراجعات مستقلة: تُظهر جهازًا قادرًا لا يغيّر فئة السرعة المعهودة لأنظمة Strix Halo.** قاست [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) (2026-11-30) ذروة 198 W للنظام كله، ونحو 35-36 dBA في السكون و41-42 dBA تحت الحمل، ور
+- ذكرت [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review) (2026-11-04) 45 token في الثانية مع Qwen3-Coder-Next، وأن DeepSeek-V4-Flash (155.7 GB) اشتغل لكنه أبطأ من أن يكون مفيدًا. وقاس اختبار مصوّر لـ ETA Prime لخّصته [Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5
+- تذكر [مقارنة MindStudio](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm) (2026-11-11) مع DGX Spark أن سرعة التوليد تختلف بنحو 9% على الأكثر في عدة نماذج متوسطة، لكن معالجة المطالبات على EVO-X5 Pro أبطأ 1.5 إلى 3 مرات: نحو 30 ثانية مقابل 12 ثانية حتى أول token لملف من 10,000 tok
+- أرقام GMKtec أعلى وهي قياسات الشركة المصنّعة: [نحو 75 token في الثانية](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second) لنموذج Qwen3.8-Flash-Next بمحرك Halogen المتخصص مقابل نحو 23 مع llama.cpp، و[28-33 token في الثانية](https://de.g
+- **تجنّبه:** من يعمل أساسًا بمدخلات طويلة، مثل وكلاء البرمجة الذين يعيدون قراءة ملفات كبيرة، إذا كان انتظار معالجة المطالبات أهم لديه من سعة الذاكرة.
+- [DGX Spark](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation): نظام NVIDIA مع CUDA بذاكرة 128 GB وشبكة 200 Gbps، ويُذكر سعر طراز 128 GB / 4 TB عند $6,950؛ راجع [المقارنة بين الفئات](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- تذكر GMKtec أنه يدعم الاستدلال دون اتصال بالإنترنت بالكامل لنماذج تصل إلى 320 مليار معامل، بحسب النموذج والبرنامج والتكميم والإعداد. وتذكر مدونة GMKtec 28-33 token في الثانية لنموذج GLM-5.3-Flash من فئة 320B، وهذا قياس الشركة المصنّعة. ولم تختبره PromptQuorum.
+- ليس بوضوح. تذكر مقارنة MindStudio أن سرعة توليد النص تختلف بنحو 9% على الأكثر في عدة نماذج متوسطة، لكن Spark عالج المطالبات الطويلة أسرع 1.5 إلى 3 مرات. ويختلف CUDA من NVIDIA عن برمجيات AMD، لذا تتغير النتائج بحسب النموذج والمحرك.
+- كم سعر GMKtec EVO-X5 Pro؟
+- تذكر مراجعات نوفمبر 2026 سعر $6,799 في الولايات المتحدة لطراز 192 GB / 2 TB. وكان سعر الإطلاق في الاتحاد الأوروبي €6,599 (2 TB) و€6,899 (4 TB). وعرض Materiel.net في فرنسا طراز 4 TB بسعر €9,799.95 في 2026-12-13، ويذكر تقرير متجر ياباني بتاريخ 2026-11-30 سعر ¥1,250,000.
+- ما مدى ضجيجه واستهلاكه للطاقة؟
+- قاست ServeTheHome نحو 35-36 dBA في السكون و41-42 dBA تحت الحمل، وذروة 198 W للنظام كله. ومحوّل الطاقة المرفق مصنّف عند 330 W.
+- هل أحتاج إلى Linux أو تغيير في BIOS للنماذج الكبيرة؟
+- بحسب مقارنة MindStudio يخصص BIOS للرسومات 128 GB افتراضيًا، ويلزم رفعها إلى 160 GB للنماذج الأكبر. وتذكر أيضًا أن WSL لا يستطيع استخدام هذا المعالج الرسومي، لذا يتطلب تسريع GPU على Linux تثبيتًا منفصلًا له.
+- هل يوجد DGX Spark بسعة 192 GB؟
+- لا. تقدم NVIDIA جهاز DGX Spark بسعة 128 GB، إضافة إلى نسخة 64 GB يبيعها المصنّعون الشركاء. يمكن ربط وحدتين، لكن 192 GB في صندوق واحد خيار متاح في أجهزة مثل EVO-X5 Pro.
+- مراجعة 2026-11-04: سعرا $6,799 و£5,299 واختبارات LLM محلية منها 45 token في الثانية.
+- خبر 2026-09-28: السعران العاديان $6,799 (2 TB) و$7,099 (4 TB) وشرائح الحجز المبكر.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- مراجعة 2026-11-30: الطاقة والضجيج واختبارات llama.cpp والسعر.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- مقارنة 2026-11-11: سرعة التوليد ومعالجة المطالبات وإعداد ذاكرة BIOS وWSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ملخص اختبار ETA Prime بأرقام tokens في الثانية.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- قياس الشركة: 75 token في الثانية مع Halogen مقابل 23 مع llama.cpp.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- قياس الشركة: 28-33 token في الثانية لنموذج GLM-5.3-Flash.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- خبر الإطلاق مع أسعار المتجر الأوروبي.
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- سعر متجر فرنسي لطراز 4 TB.
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- سعر المتجر في اليابان ووصول الجهاز.
+- جهاز GMKtec EVO-X5 Pro كمبيوتر مصغر بمعالج AMD Ryzen AI Max+ PRO 495 وذاكرة موحدة بسعة 192 GB، يعلن عرض النطاق نفسه 273 GB/s كما في NVIDIA DGX Spark بسعة 128 GB، وسعرهما متقارب في التواريخ المذكورة ($6,799 مقابل $6,950 المذكورة).
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB의 납땜형 LPDDR5X-8533을 탑재한 미니 PC로, GMKtec이 2026-09-28에 출시했습니다. NVIDIA의 DGX Spark는 128GB이며 동일한 273 GB/s 메모리 대역폭을 안내합니다. NVIDIA의 가격 인상 이후 두 기기의 가격이 비슷해졌으므로 실제 쟁점은 메모리 용량, 소프트웨어, 프롬프트 처리 속도, 네트워킹입니다. 이 페이지는 공개된 사양과 가격, 제3자의 테스트 보도를 비교하며, PromptQuorum은 두 기
+- **GMKtec EVO-X5 Pro는 Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB DGX Spark보다 64GB가 많으면서 미국 가격은 비슷합니다. 2TB 모델은 $6,799이고, 128GB / 4TB Spark는 $6,950로 보도되었습니다.** 공개된 비교에서는 텍스트 생성 속도는 비슷했지만 프롬프트 처리가 Spark보다 뚜렷이 느렸으며, EVO-X5 Pro에는 CUDA와 200 Gbps 링크가 없습니다.
+- 더 큰 모델을 올리기에는 유리합니다. 메모리가 192GB 대 128GB이고 Windows 또는 Linux를 쓸 수 있으며 가격이 비슷합니다(2TB $6,799, 128GB / 4TB Spark는 $6,950로 보도). CUDA와 긴 입력에는 Spark가 낫습니다. MindStudio의 비교에서 Spark의 프롬프트 처리는 1.5~3배 빨랐고 생성 속도는 비슷했습니다. PromptQuorum은 두 기기 모두 테스트하지 않았습니다.
+- 미국 가격: 192GB / 2TB $6,799, 128GB / 4TB Spark는 $6,950로 보도
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB NVIDIA DGX Spark와 같은 273 GB/s 대역폭을 안내하며 인용한 시점의 가격도 비슷합니다($6,799 대 보도된 $6,950).
+- 속도: MindStudio의 비교에 따르면 생성 속도는 Spark와 비슷해 대체로 약 9% 이내이지만, EVO-X5 Pro의 프롬프트 처리는 1.5~3배 느렸습니다.
+- 가격: 미국에서 192GB / 2TB는 $6,799이며, NVIDIA의 128GB / 4TB DGX Spark는 $6,950로 보도되었습니다. 차이는 약 $150이고 Spark의 저장 용량이 두 배입니다.
+- GMKtec은 이 기기가 최대 3,200억 개 파라미터의 언어 모델을 완전 오프라인으로 실행한다고 밝히면서, 실제 호환성과 성능은 모델, 소프트웨어, 양자화, 워크로드, 시스템 구성에 따라 달라진다고 덧붙입니다. 회사의 이전 설계 목표는 3,000억 개였습니다. 두 수치 모두 벤더의 주장으로 취급합니다.
+- **두 기기는 동일한 메모리 대역폭을 안내하고 가격도 비슷하므로, 차이는 용량, 소프트웨어, 네트워킹, 그리고 한 비교에 따르면 프롬프트 처리 속도에 있습니다.** NVIDIA의 수치는 [DGX Spark 제품 페이지](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)에서 가져온 것이며 저희 [DGX Spark 페이지](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation)에 기록되어 있습니다.
+- EVO-X5 Pro의 "GPU 소프트웨어" 행은 AMD의 일반 플랫폼을 설명합니다. Spark 가격은 [ServeTheHome](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)이 2026-10-03에 보도한 값이며, NVIDIA는 2026년 2월 Founders Edition을 $4,699로 정했습니다. 파트너 GB10 시스템과 판매점의 가격은 다를 수 있습니다.
+- **미국에서는 11월에 공개된 리뷰들이 192GB / 2TB 모델을 $6,799로 전합니다.** 가격은 국가마다 다르고 2026년에 여러 차례 움직였으므로, 주문 전에 실시간 목록을 확인하십시오.
+- [ServeTheHome 리뷰](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/), 2026-11-30 (약 $6,800)
+- TechRadar도 2026-11-04에 게재
+- [TechRadar 리뷰](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review), 2026-11-04
+- [Igor\'sLAB](https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/), 2026-09-28
+- [Materiel.net](https://www.materiel.net/produit/202610270066.html), 2026-12-13 확인
+- [AKIBA PC Hotline](https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html), 2026-11-30
+- 4TB는 [출시 보도](https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai)와 [Tom\'s Hardware](https://www.tomshardware.com/desktops/mini-pcs/early-amd-gorgon-halo-ai-mini-pc-packs-192gb-ram-for-an-eye-watering-usd7-099-
+- **이제 독립 리뷰가 나왔습니다. 성능이 좋은 기기이지만 Strix Halo 시스템의 속도 등급을 바꾸지는 않는다는 내용입니다.** [ServeTheHome](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/)(2026-11-30)은 시스템 전체 최대 198 W, 유휴 시 약 35~36 dBA, 부하 시 41~42 dBA를 측정했고, 추가 메모리가 초당 토큰 수를 크게 바꾸지는 않는다고 밝혔습니다. Qwen3.8
+- [TechRadar](https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review)(2026-11-04)는 Qwen3-Coder-Next에서 초당 45토큰을 보고했고, DeepSeek-V4-Flash(155.7GB)는 실행되지만 쓰기에는 너무 느리다고 했습니다. ETA Prime의 영상 테스트를 정리한 [Geeky Gadgets](https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/)에 따르면 122B Qwen 3 모델은 초당 20
+- DGX Spark와 비교한 [MindStudio 글](https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm)(2026-11-11)은 중형 모델 여러 개의 생성 속도는 약 9% 이내이지만 EVO-X5 Pro의 프롬프트 처리가 1.5~3배 느리다고 전합니다. 27B 모델에 1만 토큰 파일을 입력하면 첫 토큰까지 약 30초 대 12초였습니다. BIOS가 기본적으로 그래픽에 128GB만 할당하며, 160GB로 올리면 약 140~157GB 모델이 초당 약 14~16토큰으로
+- GMKtec의 수치는 더 높으며 벤더 측정값입니다. 전용 엔진 Halogen으로 Qwen3.8-Flash-Next에서 [초당 약 75토큰](https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second)(llama.cpp는 약 23), GLM-5.3-Flash에서 [초당 28~33토큰](https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-furth
+- **피하십시오:** 큰 파일을 반복해서 읽는 코딩 에이전트처럼 긴 입력이 주된 작업이고, 메모리 용량보다 프롬프트 처리 대기 시간이 더 중요한 경우입니다.
+- [DGX Spark](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation): 128GB와 200 Gbps 네트워킹을 갖춘 NVIDIA의 CUDA 시스템으로, 128GB / 4TB는 $6,950로 보도되었습니다. [범주 비교](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)를 참고하십시오.
+- GMKtec은 모델, 소프트웨어, 양자화, 구성에 따라 최대 3,200억 개 파라미터의 완전 오프라인 추론을 지원한다고 밝힙니다. GMKtec 블로그는 320B급 GLM-5.3-Flash에서 초당 28~33토큰을 안내하며, 이는 벤더 측정값입니다. PromptQuorum은 테스트하지 않았습니다.
+- 분명하게 말하기 어렵습니다. MindStudio의 비교에서 중형 모델 여러 개의 생성 속도는 약 9% 이내였지만, 긴 프롬프트 처리는 Spark가 1.5~3배 빨랐습니다. NVIDIA의 CUDA와 AMD의 소프트웨어가 달라 결과는 모델과 엔진에 따라 바뀝니다.
+- GMKtec EVO-X5 Pro의 가격은 얼마입니까?
+- 2026년 11월 리뷰는 미국에서 192GB / 2TB를 $6,799로 전합니다. EU 출시 가격은 €6,599(2TB)와 €6,899(4TB)였습니다. 프랑스 Materiel.net은 2026-12-13에 4TB 모델을 €9,799.95로 표시했고, 2026-11-30 일본 매장 보도는 ¥1,250,000입니다.
+- ServeTheHome은 유휴 시 약 35~36 dBA, 부하 시 41~42 dBA, 시스템 전체 최대 198 W를 측정했습니다. 동봉 어댑터는 330 W입니다.
+- 큰 모델을 쓰려면 Linux나 BIOS 변경이 필요합니까?
+- MindStudio의 비교에 따르면 BIOS는 기본으로 그래픽에 128GB를 할당하므로 더 큰 모델은 160GB로 올려야 합니다. WSL은 이 GPU를 사용할 수 없다고도 하므로, Linux에서 GPU 가속을 쓰려면 Linux를 따로 설치해야 합니다.
+- 없습니다. NVIDIA의 DGX Spark는 128GB이며 파트너 제조사가 판매하는 64GB 버전도 있습니다. 두 대를 연결할 수는 있지만 한 대에 192GB는 EVO-X5 Pro 같은 기기의 선택지입니다.
+- 2026-11-04 리뷰: $6,799와 £5,299 가격, 초당 45토큰을 포함한 로컬 LLM 테스트.
+- 2026-09-28 출시 보도: 정가 $6,799(2TB)와 $7,099(4TB), 얼리버드 구간.
+- https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/
+- ServeTheHome: GMKtec EVO-X5 Pro Review
+- 2026-11-30 리뷰: 전력, 소음, llama.cpp 테스트, 가격.
+- https://www.mindstudio.ai/blog/dgx-spark-vs-gmk-evo-x5-pro-local-llm
+- MindStudio: DGX Spark vs GMK Evo X5 Pro
+- 2026-11-11 비교: 생성·프롬프트 처리 속도, BIOS 메모리 설정, WSL.
+- https://www.geeky-gadgets.com/gmktec-evo-x5-pro-hands-on/
+- Geeky Gadgets: EVO X5 Pro hands-on
+- ETA Prime 테스트를 초당 토큰 수치와 함께 정리.
+- https://www.gmktec.com/blogs/news/same-chip-different-ai-speed-how-gmktec-evo-x5-pro-reaches-75-tokens-per-second
+- GMKtec: 75 tokens per second (vendor blog)
+- 벤더 측정: Halogen 초당 75토큰, llama.cpp 23.
+- https://de.gmktec.com/en/blogs/news/pushing-desktop-ai-further-gmktec-evo-x5-pro-accelerates-320b-glm-5-3-flash-inference
+- GMKtec: GLM-5.3-Flash speeds (vendor blog)
+- 벤더 측정: GLM-5.3-Flash 초당 28~33토큰.
+- https://www.igorslab.de/en/gmktec-evo-x5-pro-launches-192-gb-ram-ryzen-ai-max-pro-495-local-320b-models/
+- Igor\'sLAB: EVO-X5 Pro launch and EU prices
+- https://www.materiel.net/produit/202610270066.html
+- Materiel.net: EVO-X5 Pro 4 TB listing
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/2160206.html
+- AKIBA PC Hotline: EVO-X5 Pro in Japan
+- GMKtec EVO-X5 Pro는 AMD Ryzen AI Max+ PRO 495와 192GB 통합 메모리를 갖춘 미니 PC로, 128GB NVIDIA DGX Spark와 같은 273 GB/s 대역폭을 안내하며 인용한 시점의 가격도 비슷합니다($6,799 대 보도된 $6,950).

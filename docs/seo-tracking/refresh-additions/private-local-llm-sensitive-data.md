@@ -1,0 +1,1015 @@
+
+## 2026-12-13 (vs origin/main)
+- **A local LLM processes medical records, financial documents and legal briefs on your own hardware, so they are not sent to a model vendor.** Teams under HIPAA, PCI DSS or attorney-client confidentiality often consider local or air-gapped inference. This guide covers setup, audit logging, legal duti
+- Local LLM for sensitive data: HIPAA, PCI DSS, legal and GDPR duties, air-gapped setup, audit logs and a data privacy audit checklist for your machine.
+- **A local LLM processes medical records, financial documents and legal briefs on your own hardware, so they are not sent to a model vendor.**
+- A local LLM keeps prompts and documents such as medical records, financial files and legal briefs on your own hardware, which is why teams under HIPAA, PCI DSS or legal confidentiality duties consider local or air-gapped inference.
+- If you send medical records, financial data or privileged legal documents to a cloud AI API, a third party processes them, so you need contracts (BAA or DPA) and a review. A model running on your own machine sends nothing to a model vendor, provided cloud features and telemetry are switched off. Aud
+- **HIPAA (healthcare):** Patient data may go to a vendor only under a Business Associate Agreement. A local LLM avoids a model vendor, but still needs access control, encryption and logs.
+- **PCI DSS (payment cards):** Keep full card numbers (PAN) out of prompts. A system that receives card data is in PCI DSS scope, including a local LLM server.
+- **Legal (confidentiality):** Lawyers have confidentiality duties when using generative AI (ABA Formal Opinion 512). A local setup keeps client files under the firm\'s control.
+- **Setup:** Ollama or vLLM on an isolated Linux server, encrypted disks (LUKS), audit logging, no internet access for the most sensitive work.
+- **EU/GDPR:** Article 32 security measures, an Article 35 DPIA where risk is high, and an EU AI Act risk check. Running locally does not make you compliant by itself.
+- **vs cloud APIs:** Cloud use needs vendor contracts and retention settings. Local use puts the whole security job on you.
+- Cloud API data flow versus local LLM: a cloud API sends data to a vendor, which needs a contract such as a BAA or DPA. A local LLM keeps data on your machine, and you secure that machine yourself.
+- **Cloud APIs (ChatGPT, Claude, Gemini) need a contract and a review before they receive regulated data:**
+- - Contracts: PHI needs a Business Associate Agreement; personal data under the GDPR needs a processing agreement (Article 28).
+- - Terms: major vendors state that business API data is not used for training by default; retention periods and covered features differ by plan.
+- - Dependence: an outage, a terms change or a breach at the vendor affects you.
+- What a local setup gives you:
+- - No prompts sent to a model vendor; an air-gapped machine has no network path at all.
+- - An audit trail that you design, store and control.
+- - No per-token fees after you buy the hardware; you still pay for power and administration.
+- Protected Health Information (PHI) needs the HIPAA Security Rule safeguards. 45 CFR 164.312 covers access control, audit controls, integrity, authentication and transmission security; encryption is an "addressable" specification. HHS proposed stricter rules in January 2025, and they are not final.
+- **Encrypt storage:** LUKS full-disk encryption with AES-256 and a strong passphrase. It protects the data if powered-off hardware is stolen.
+- **Network isolation:** Use a dedicated VLAN behind a VPN with MFA, or a fully air-gapped machine with terminal access only.
+- **Retention policy:** Keep required HIPAA documentation for 6 years (45 CFR 164.316). HIPAA sets no fixed period for raw inference logs, so set one in your policy and check state law.
+- **Business Associate Agreement (BAA):** Applies to vendors that handle PHI for you. A downloaded open-weight model involves no vendor, so document your compliance internally.
+- **Security testing:** Test the server regularly. A yearly penetration test is part of the 2025 HHS proposal, not of the current rule.
+- PCI DSS v4.0.1 applies to every system that stores, processes or transmits cardholder data, and the PCI Security Standards Council says the same for AI systems in scope.
+- **Keep full card numbers out of prompts.** Use tokens or truncated numbers. This keeps the LLM server easier to keep out of PCI DSS scope.
+- **Key management:** Keep encryption keys separate from the LLM server; a hardware security module (HSM) is one option.
+- **Scanning and testing:** For in-scope systems, run internal and external vulnerability scans every three months, penetration tests at least yearly, and patch critical flaws within one month.
+- **Software is not a provider:** Ollama and vLLM are software you run, not payment service providers. Compliance of the deployment stays your responsibility.
+- The most restrictive option: the machine has no network connection at all.
+- **Trade-off:** Manual USB transfer adds minutes of delay, in return for removing the network attack path. Physical access and removable media remain risks.
+- The GDPR and the EU AI Act (Regulation (EU) 2024/1689) can both apply, and they ask for different assessments. This section is general information, not legal advice; have a qualified adviser check your case.
+- **GDPR Article 32 (security):** Apply measures that fit the risk, such as pseudonymisation, encryption, confidentiality, integrity, resilience and regular testing. Local inference removes a transfer to a model vendor but does not satisfy Article 32 on its own.
+- **GDPR Article 35 (impact assessment):** A DPIA is required when processing is likely to be high risk, for example large-scale processing of health data.
+- **GDPR Article 17 (erasure):** People can ask for deletion, with exceptions such as legal retention duties. Be able to find and delete personal data in logs, chat history and vector stores.
+- **EU AI Act:** The risk class depends on the use, not on where the model runs. After Regulation (EU) 2026/1744, high-risk duties apply from 2 December 2027 for Annex III uses and from 2 August 2028 for AI in regulated products such as medical devices.
+- **DPIA content:** Describe the processing and its purpose, assess necessity and risks to people, and list the safeguards (encryption, access control, logs, retention).
+- **German BDSG:** Adds national rules to the GDPR, for example safeguards for special categories of data (§ 22) and when a data protection officer is required (§ 38).
+- 80 GB-class GPU, e.g. H100
+- OpenAI: runs within 80 GB; Apache 2.0
+- 48 GB+ GPU or unified memory
+- 43 GB default download in Ollama
+- OpenAI: needs 16 GB; Apache 2.0
+- 15 GB download; room for context
+- Prompts stay on your machine if cloud features are off. You secure disk, network and access.
+- Data goes to vendor servers. Business APIs often exclude training by default; check retention.
+- No model vendor acts as processor. Controls, lawful basis, logs and, where required, a DPIA remain yours.
+- Needs a BAA (HIPAA) or processing agreement (GDPR Article 28), plus transfer safeguards where data leaves the EEA.
+- Hardware up front, then power and administration. No per-token fee.
+- Little up-front cost. Pay per token or per seat, so cost grows with use.
+- A breach of your own server is your responsibility.
+- Duties are shared by contract; you stay responsible as controller or covered entity.
+- If on-premises is too restrictive, [EU cloud GPU providers with GDPR terms →](/local-llms/eu-cloud-gpu-gdpr-2026) are a middle path when you need cloud scale.
+- How to Audit a Local AI Setup for Data Privacy
+- A local AI data privacy audit checks where prompts, files and logs go, not only where the model runs. These steps are based on vendor documentation; PromptQuorum has not tested these tools with a network capture.
+- **List the data paths:** prompts, uploaded files, chat history, embeddings, logs, backups and any connected tools.
+- **Turn off cloud features:** Ollama has two switches, the variable `OLLAMA_NO_CLOUD=1` and the key `"disable_ollama_cloud": true` in the file `~/.ollama/server.json`. Use one, restart, and look for "Ollama cloud disabled: true" in the log. See the [Ollama FAQ](https://docs.ollama.com/faq).
+- **Check the listening address:** By default Ollama accepts connections only from the same machine (127.0.0.1, port 11434). Setting `OLLAMA_HOST` to 0.0.0.0 opens it to the network, and the local API asks for no login.
+- **Check stored history:** `ollama run` keeps a prompt history unless `OLLAMA_NOHISTORY=1` is set. Desktop apps and web interfaces store chats on disk, so encrypt that disk.
+- **Check app connections:** [LM Studio](https://lmstudio.ai/docs/app/offline) says chat input stays on the device but checks for updates online. In [Open WebUI](https://docs.openwebui.com/reference/env-configuration), `OFFLINE_MODE` stops update checks and downloads, not external model APIs or web se
+- **Watch outbound traffic:** Block outbound connections by default, send a test prompt with a marker string, and review firewall or packet-capture logs.
+- **Record and repeat:** Note versions, settings and results, and run the audit again after updates.
+- **Tools:** ELK Stack (Elasticsearch/Logstash/Kibana) or Splunk for aggregation and search.
+- **Retention policy:** PCI DSS Requirement 10.5.1 asks for at least 12 months of audit logs for in-scope systems, the last 3 months immediately available. HIPAA keeps required documentation 6 years. The GDPR allows no longer storage than needed.
+- **Example review schedule:** Monthly log spot checks, a quarterly trace of sample queries back to their source, and a yearly independent assessment.
+- **Using a cloud chatbot for patient data without a BAA.** This breaks HIPAA. Civil penalties run from $145 to $2,190,294 per violation depending on the culpability tier (2025 inflation figures, still applied in 2026).
+- **Air-gapped server behind an unlocked door.** Network isolation does not help if anyone can walk up to the machine or plug in a drive.
+- **Logs stored on the same server as the data.** Whoever compromises that server can also alter the audit trail. Keep a separate log system.
+- **Unencrypted data transfer.** A lost USB drive or a shared network exposes medical records. Encrypt files (for example with GPG) and verify checksums.
+- **No retention schedule.** Write down how long each log and document is kept, then automate deletion.
+- **Cloud features or telemetry left on.** A "local" app can still use cloud models, web search or update checks. Turn them off and check outbound traffic.
+- **Unencrypted backups.** Encrypt every backup and test restores.
+- **Outdated software.** Patch Ollama, vLLM, the operating system and GPU drivers on a schedule.
+- **No test environment.** Try the setup with dummy data before real records go in.
+- Not by hashing alone. Hashing a few fields does not de-identify free text. HIPAA de-identification needs the Safe Harbor or Expert Determination method (45 CFR 164.514), and pseudonymised data is still personal data under the GDPR. A cloud service can be lawful with a BAA or processing agreement; wi
+- HIPAA does not require air-gapping. Consider it for the most sensitive records, such as genetic or psychiatric data. Otherwise a segmented local network with VPN, MFA and logging is a common design.
+- Disable accounts and VPN access the same day, remove the user from access lists, review their logged queries as your policy requires, check for data exports, and keep the records as your retention schedule says.
+- Yes, with attorney supervision. Local processing avoids sharing files with a model vendor, but privilege and e-discovery duties (such as FRCP 34) depend on your procedures. Document chain of custody and access.
+- Isolate the server, preserve logs and investigate. Disk encryption protects a stolen, powered-off disk, not a running compromised server. Under the GDPR, notify the authority within 72 hours where required (Article 33). HIPAA requires notice to individuals without unreasonable delay and within 60 da
+- It depends on the GPU, the model size and the number of users, so measure with your own prompts. Batch work such as document review tolerates slower responses better than live chat.
+- Only if you encrypt before upload with keys that you hold. Server-side encryption by the provider still lets the provider\'s systems decrypt. Check your BAA or processing agreement and data residency duties.
+- How do I audit a local AI setup for data privacy?
+- List every place prompts and files are stored or sent, turn off cloud features and telemetry, bind the server to localhost, encrypt disks and backups, then watch outbound traffic while sending a test prompt. Repeat after updates.
+- What does a local LLM cost to run?
+- There is no per-token fee. You pay for hardware, electricity and administration time. The amount depends mainly on the GPU or memory your model needs, so size the model first.
+- Which model should I use for medical data?
+- Llama 3.3 70B or gpt-oss-120b are possible options for medical text. PromptQuorum has not tested them for clinical use. Validate output on your own cases and keep a clinician in the loop.
+- Are open-weight models legal for commercial use?
+- Often yes, but read each licence. gpt-oss and Mistral Small 3.2 use Apache 2.0. Llama 3.3 uses the Llama Community License, which has extra conditions, including for services with more than 700 million monthly users.
+- Can I run a local LLM on a Mac or laptop?
+- Yes, if it has enough memory. A 16 GB machine suits small models. The default Llama 3.3 70B download is 43 GB, so plan for 64 GB of unified memory or more.
+- What is the difference between offline and air-gapped?
+- An offline machine has no internet access but may still be on a local network. An air-gapped machine has no network connection to other systems; data moves only on removable media.
+- Do I need a data protection officer for a local LLM?
+- The model does not decide this. GDPR Article 37 requires one for certain organisations, for example with large-scale processing of health data. In Germany, § 38 BDSG adds cases such as 20 or more people regularly processing personal data.
+- Can a local LLM leak sensitive data in its answers?
+- Yes. A model can repeat text from its context or training data, and a retrieval system can show documents a user may not see. Apply access control to retrieval, filter outputs and review critical answers.
+- [HHS: HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316: documentation retention](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404: breach notification](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal: civil penalty amounts](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC: AI principles for payment environments](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [PCI SSC document library: PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [Regulation (EU) 2026/1744 amending the AI Act](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [German Federal Data Protection Act (BDSG)](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI: gpt-oss models](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama: Llama 3.3](https://ollama.com/library/llama3.3)
+- **Un LLM local procesa historiales médicos, documentos financieros y escritos legales en tu propio hardware, así que no se envían a un proveedor de modelos.** Los equipos sujetos a HIPAA, PCI DSS o al secreto entre abogado y cliente suelen valorar la inferencia local o air-gapped. Esta guía trata la
+- LLM local para datos sensibles: HIPAA, PCI DSS, secreto legal y GDPR, configuración air-gapped, registros de auditoría y lista para auditar tu equipo.
+- **Un LLM local procesa historiales médicos, documentos financieros y escritos legales en tu propio hardware, así que no se envían a un proveedor de modelos.**
+- Un LLM local mantiene prompts y documentos como historiales médicos, archivos financieros y escritos legales en tu propio hardware; por eso los equipos con obligaciones HIPAA, PCI DSS o de secreto profesional valoran la inferencia local o air-gapped.
+- Si envías historiales médicos, datos financieros o documentos legales privilegiados a una API de IA en la nube, un tercero los trata, así que necesitas contratos (BAA o acuerdo de tratamiento) y una revisión. Un modelo en tu propia máquina no envía nada a un proveedor de modelos, siempre que desacti
+- **HIPAA (sanidad):** Los datos de pacientes solo pueden ir a un proveedor con un acuerdo de socio comercial (BAA). Un LLM local evita ese proveedor, pero sigue necesitando control de acceso, cifrado y registros.
+- **PCI DSS (tarjetas de pago):** No incluyas números de tarjeta completos (PAN) en los prompts. Un sistema que recibe datos de tarjetas entra en el alcance de PCI DSS, también un servidor LLM local.
+- **Legal (confidencialidad):** Los abogados tienen deberes de confidencialidad al usar IA generativa (ABA Formal Opinion 512). Una instalación local mantiene los expedientes bajo control del despacho.
+- **Configuración:** Ollama o vLLM en un servidor Linux aislado, discos cifrados (LUKS), registro de auditoría y sin internet para el trabajo más sensible.
+- **UE/GDPR:** Medidas de seguridad del artículo 32, evaluación de impacto del artículo 35 si el riesgo es alto y revisión de riesgo según la AI Act. Ejecutar en local no basta para cumplir.
+- **Frente a APIs en la nube:** La nube exige contratos con el proveedor y ajustes de retención. En local, toda la seguridad recae en ti.
+- Flujo de datos: la API en la nube envía datos a un proveedor, lo que exige un contrato como un BAA o un acuerdo de tratamiento. El LLM local mantiene los datos en tu máquina, y la seguridad de esa máquina es cosa tuya.
+- **Las APIs en la nube (ChatGPT, Claude, Gemini) necesitan un contrato y una revisión antes de recibir datos regulados:**
+- - Contratos: la PHI requiere un BAA; los datos personales bajo el GDPR requieren un acuerdo de tratamiento (artículo 28).
+- - Condiciones: los grandes proveedores indican que los datos de API empresarial no se usan para entrenar por defecto; los plazos de retención y las funciones cubiertas varían según el plan.
+- - Dependencia: una caída, un cambio de condiciones o una brecha en el proveedor te afectan.
+- Lo que aporta una instalación local:
+- - Ningún prompt se envía a un proveedor de modelos; una máquina air-gapped no tiene ninguna vía de red.
+- - Una pista de auditoría que tú diseñas, almacenas y controlas.
+- - Sin cargos por token tras comprar el hardware; sigues pagando electricidad y administración.
+- Configuración para HIPAA (Sanidad)
+- La información de salud protegida (PHI) necesita las salvaguardas de la Security Rule de HIPAA. 45 CFR 164.312 cubre control de acceso, controles de auditoría, integridad, autenticación y seguridad de la transmisión; el cifrado es una especificación "addressable". El HHS propuso reglas más estrictas
+- **Cifrar el almacenamiento:** Cifrado de disco completo LUKS con AES-256 y una frase de contraseña robusta. Protege los datos si roban el equipo apagado.
+- **Aislamiento de red:** Usa una VLAN dedicada detrás de una VPN con MFA, o una máquina totalmente air-gapped con acceso solo por terminal físico.
+- **Política de retención:** Conserva la documentación exigida por HIPAA durante 6 años (45 CFR 164.316). HIPAA no fija un plazo para los registros de inferencia en bruto: defínelo en tu política y revisa la ley estatal.
+- **Acuerdo de socio comercial (BAA):** Aplica a los proveedores que tratan PHI por ti. Un modelo de pesos abiertos descargado no implica proveedor: documenta el cumplimiento internamente.
+- **Pruebas de seguridad:** Prueba el servidor con regularidad. La prueba de penetración anual forma parte de la propuesta del HHS de 2025, no de la norma vigente.
+- Configuración para PCI DSS (Finanzas)
+- PCI DSS v4.0.1 se aplica a todo sistema que almacene, procese o transmita datos de titulares de tarjetas, y el PCI Security Standards Council indica lo mismo para los sistemas de IA dentro del alcance.
+- **No pongas números de tarjeta completos en los prompts.** Usa tokens o números truncados. Así es más fácil mantener el servidor LLM fuera del alcance de PCI DSS.
+- **Gestión de claves:** Guarda las claves de cifrado separadas del servidor LLM; un módulo de seguridad de hardware (HSM) es una opción.
+- **Escaneos y pruebas:** En los sistemas dentro del alcance, haz escaneos de vulnerabilidades internos y externos cada tres meses, pruebas de penetración al menos anuales y parchea los fallos críticos en un mes.
+- **El software no es un proveedor de pagos:** Ollama y vLLM son software que tú ejecutas, no prestadores de servicios de pago. El cumplimiento del despliegue sigue siendo tu responsabilidad.
+- La opción más restrictiva: la máquina no tiene ninguna conexión de red.
+- **Compensación:** La transferencia manual por USB añade minutos de espera a cambio de eliminar la vía de ataque por red. El acceso físico y los soportes extraíbles siguen siendo riesgos.
+- El GDPR y la AI Act de la UE (Reglamento (UE) 2024/1689) pueden aplicarse a la vez y piden evaluaciones distintas. Esta sección es información general, no asesoramiento jurídico; consulte su caso con un profesional cualificado.
+- **GDPR artículo 32 (seguridad):** Aplica medidas acordes al riesgo: seudonimización, cifrado, confidencialidad, integridad, resiliencia y pruebas periódicas. La inferencia local evita un envío al proveedor del modelo, pero por sí sola no cumple el artículo 32.
+- **GDPR artículo 35 (evaluación de impacto):** La EIPD es obligatoria cuando el tratamiento puede entrañar alto riesgo, por ejemplo datos de salud a gran escala.
+- **GDPR artículo 17 (supresión):** Las personas pueden pedir el borrado, con excepciones como las obligaciones legales de conservación. Debes poder localizar y borrar datos personales en registros, historial de chat y bases vectoriales.
+- **AI Act:** La clase de riesgo depende del uso, no de dónde se ejecute el modelo. Tras el Reglamento (UE) 2026/1744, las obligaciones de alto riesgo se aplican desde el 2 de diciembre de 2027 a los usos del Anexo III y desde el 2 de agosto de 2028 a la IA en productos regulados como los sanitarios.
+- **Contenido de la EIPD:** Describe el tratamiento y su finalidad, evalúa necesidad y riesgos para las personas y enumera las salvaguardas (cifrado, control de acceso, registros, retención).
+- **BDSG alemana:** Añade normas nacionales al GDPR, por ejemplo garantías para categorías especiales de datos (§ 22) y cuándo se necesita delegado de protección de datos (§ 38).
+- GPU de clase 80 GB, p. ej. H100
+- OpenAI: cabe en 80 GB; Apache 2.0
+- GPU o memoria unificada 48 GB+
+- Descarga de 43 GB en Ollama
+- OpenAI: necesita 16 GB; Apache 2.0
+- Descarga de 15 GB; margen de contexto
+- Los prompts se quedan en tu máquina si la nube está desactivada. Tú proteges disco, red y accesos.
+- Los datos van a servidores del proveedor. Las API empresariales suelen excluir el entrenamiento por defecto; revisa la retención.
+- Ningún proveedor de modelos actúa como encargado. Controles, base jurídica, registros y, si procede, la EIPD siguen siendo tuyos.
+- Requiere un BAA (HIPAA) o acuerdo de tratamiento (artículo 28 del GDPR) y garantías de transferencia si los datos salen del EEE.
+- Hardware al principio, después electricidad y administración. Sin cargo por token.
+- Poco coste inicial. Pagas por token o por usuario, así que crece con el uso.
+- Una brecha en tu propio servidor es responsabilidad tuya.
+- Las obligaciones se reparten por contrato; sigues siendo responsable del tratamiento o entidad cubierta.
+- Si el despliegue local es demasiado restrictivo, los [proveedores de GPU en la nube de la UE con condiciones GDPR →](/es/local-llms/eu-cloud-gpu-gdpr-2026) son una vía intermedia cuando necesitas escala.
+- Cómo auditar la privacidad de datos de una IA local
+- Una auditoría de privacidad de IA local comprueba adónde van prompts, archivos y registros, no solo dónde se ejecuta el modelo. Estos pasos se basan en la documentación de los proveedores; PromptQuorum no ha probado estas herramientas con una captura de red.
+- **Enumera las rutas de datos:** prompts, archivos subidos, historial de chat, embeddings, registros, copias de seguridad y herramientas conectadas.
+- **Desactiva las funciones en la nube:** En Ollama define `OLLAMA_NO_CLOUD=1` (o `"disable_ollama_cloud": true` en `~/.ollama/server.json`), reinicia y busca "Ollama cloud disabled: true" en el registro. Consulta las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq).
+- **Revisa la dirección de escucha:** Ollama usa 127.0.0.1:11434 por defecto. Poner `OLLAMA_HOST` en 0.0.0.0 lo abre a la red, y la API local no pide inicio de sesión.
+- **Revisa el historial guardado:** `ollama run` conserva un historial de prompts salvo con `OLLAMA_NOHISTORY=1`. Las apps de escritorio e interfaces web guardan chats en disco: cifra ese disco.
+- **Revisa las conexiones de las apps:** [LM Studio](https://lmstudio.ai/docs/app/offline) indica que lo que escribes no sale del equipo, pero busca actualizaciones en línea. En [Open WebUI](https://docs.openwebui.com/reference/env-configuration), `OFFLINE_MODE` detiene actualizaciones y descargas, no
+- **Vigila el tráfico saliente:** Bloquea por defecto las conexiones salientes, envía un prompt de prueba con una marca y revisa los registros del cortafuegos o la captura de paquetes.
+- **Anota y repite:** Registra versiones, ajustes y resultados, y repite la auditoría tras las actualizaciones.
+- **Herramientas:** ELK Stack (Elasticsearch/Logstash/Kibana) o Splunk para agregación y búsqueda.
+- **Política de retención:** El requisito 10.5.1 de PCI DSS pide al menos 12 meses de registros de auditoría para sistemas dentro del alcance, con los últimos 3 meses disponibles de inmediato. HIPAA conserva la documentación exigida 6 años. El GDPR no permite guardar más tiempo del necesario.
+- **Calendario de revisión de ejemplo:** Comprobaciones mensuales de registros, rastreo trimestral de consultas de muestra hasta su origen y evaluación independiente anual.
+- **Usar un chatbot en la nube con datos de pacientes sin BAA.** Incumple HIPAA. Las sanciones civiles van de $145 a $2,190,294 por infracción según el nivel de culpabilidad (cifras ajustadas de 2025, aún aplicadas en 2026).
+- **Servidor air-gapped tras una puerta abierta.** El aislamiento de red no sirve si cualquiera puede acercarse a la máquina o conectar una unidad.
+- **Registros en el mismo servidor que los datos.** Quien comprometa ese servidor puede alterar también la pista de auditoría. Usa un sistema de registros separado.
+- **Transferencia de datos sin cifrar.** Un USB perdido o una red compartida exponen historiales médicos. Cifra los archivos (por ejemplo con GPG) y verifica los checksums.
+- **Sin calendario de retención.** Define cuánto se conserva cada registro y documento y automatiza el borrado.
+- **Funciones en la nube o telemetría activadas.** Una app "local" puede seguir usando modelos en la nube, búsqueda web o comprobaciones de actualización. Desactívalas y revisa el tráfico saliente.
+- **Copias de seguridad sin cifrar.** Cifra todas las copias y prueba las restauraciones.
+- **Software desactualizado.** Parchea Ollama, vLLM, el sistema operativo y los controladores GPU según un calendario.
+- **Sin entorno de pruebas.** Prueba la instalación con datos ficticios antes de introducir datos reales.
+- No solo con hashear. Hashear algunos campos no desidentifica el texto libre. La desidentificación HIPAA exige el método Safe Harbor o el dictamen de un experto (45 CFR 164.514), y los datos seudonimizados siguen siendo personales según el GDPR. Un servicio en la nube puede ser lícito con un BAA o ac
+- HIPAA no exige air-gapping. Considéralo para los datos más sensibles, como los genéticos o psiquiátricos. En otros casos, una red local segmentada con VPN, MFA y registros es un diseño habitual.
+- Desactiva cuentas y VPN el mismo día, retira al usuario de las listas de acceso, revisa sus consultas registradas según tu política, comprueba exportaciones de datos y conserva los registros según tu calendario de retención.
+- Sí, con supervisión de un abogado. El tratamiento local evita compartir archivos con un proveedor de modelos, pero el secreto profesional y el descubrimiento electrónico (como FRCP 34) dependen de tus procedimientos. Documenta la cadena de custodia y los accesos.
+- Aísla el servidor, preserva los registros e investiga. El cifrado de disco protege un disco robado y apagado, no un servidor en marcha comprometido. Según el GDPR, notifica a la autoridad en 72 horas cuando proceda (artículo 33). HIPAA exige avisar a los afectados sin demora injustificada y en un má
+- Depende de la GPU, del tamaño del modelo y del número de usuarios, así que mídelo con tus propios prompts. El trabajo por lotes, como la revisión de documentos, tolera mejor respuestas lentas que el chat en vivo.
+- Solo si cifras antes de subir con claves que tú controlas. El cifrado del lado del servidor permite que los sistemas del proveedor descifren. Revisa tu BAA o acuerdo de tratamiento y los requisitos de residencia.
+- ¿Cómo audito la privacidad de datos de una IA local?
+- Enumera dónde se guardan o envían prompts y archivos, desactiva funciones en la nube y telemetría, limita el servidor a localhost, cifra discos y copias y vigila el tráfico saliente mientras envías un prompt de prueba. Repítelo tras las actualizaciones.
+- ¿Cuánto cuesta usar un LLM local?
+- No hay cargo por token. Pagas hardware, electricidad y tiempo de administración. La cifra depende sobre todo de la GPU o memoria que necesite el modelo, así que dimensiona primero el modelo.
+- ¿Qué modelo uso para datos médicos?
+- Llama 3.3 70B o gpt-oss-120b son opciones posibles para texto médico. PromptQuorum no los ha probado para uso clínico. Valida los resultados con tus casos y mantén a un profesional sanitario en el proceso.
+- ¿Es legal el uso comercial de modelos de pesos abiertos?
+- A menudo sí, pero lee cada licencia. gpt-oss y Mistral Small 3.2 usan Apache 2.0. Llama 3.3 usa la Llama Community License, con condiciones adicionales, también para servicios con más de 700 millones de usuarios mensuales.
+- ¿Puedo ejecutar un LLM local en un Mac o portátil?
+- Sí, con memoria suficiente. Un equipo de 16 GB sirve para modelos pequeños. La descarga por defecto de Llama 3.3 70B ocupa 43 GB, así que prevé 64 GB de memoria unificada o más.
+- ¿Qué diferencia hay entre offline y air-gapped?
+- Una máquina offline no tiene internet, pero puede seguir en una red local. Una air-gapped no tiene conexión de red con otros sistemas; los datos solo se mueven en soportes extraíbles.
+- ¿Necesito un delegado de protección de datos para un LLM local?
+- No lo decide el modelo. El artículo 37 del GDPR lo exige a ciertas organizaciones, por ejemplo con datos de salud a gran escala. En Alemania, el § 38 BDSG añade casos como 20 o más personas tratando datos personales de forma habitual.
+- ¿Puede un LLM local filtrar datos sensibles en sus respuestas?
+- Sí. El modelo puede repetir texto de su contexto o de su entrenamiento, y un sistema de recuperación puede mostrar documentos que un usuario no debería ver. Aplica control de acceso a la recuperación, filtra salidas y revisa las respuestas críticas.
+- [HHS: Security Rule de HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316: conservación de documentación](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404: notificación de brechas](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal: importes de las sanciones civiles](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC: principios de IA en entornos de pago](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [Biblioteca de documentos PCI SSC: PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [GDPR, Reglamento (UE) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [AI Act, Reglamento (UE) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [Reglamento (UE) 2026/1744 que modifica la AI Act](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [Ley federal alemana de protección de datos (BDSG)](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI: modelos gpt-oss](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama: Llama 3.3](https://ollama.com/library/llama3.3)
+- **يعالج LLM المحلي السجلات الطبية والمستندات المالية والمحررات القانونية على عتادك الخاص، فلا تُرسل إلى مزوّد النموذج.** الفرق الخاضعة لـ HIPAA أو PCI DSS أو لسرية العلاقة بين المحامي وموكله تنظر غالبًا في الاستدلال المحلي أو المعزول. يتناول هذا الدليل التهيئة وسجلات التدقيق والالتزامات القانونية وك
+- LLM محلي للبيانات الحساسة: التزامات HIPAA وPCI DSS والسرية القانونية وGDPR، تهيئة معزولة وسجلات تدقيق وقائمة فحص لخصوصية جهازك.
+- **يعالج LLM المحلي السجلات الطبية والمستندات المالية والمحررات القانونية على عتادك الخاص، فلا تُرسل إلى مزوّد النموذج.**
+- يبقي LLM المحلي المطالبات والمستندات مثل السجلات الطبية والملفات المالية والمحررات القانونية على عتادك الخاص، ولذلك تنظر الفرق الملزمة بـ HIPAA أو PCI DSS أو بالسرية المهنية في الاستدلال المحلي أو المعزول.
+- إذا أرسلت سجلات طبية أو بيانات مالية أو مستندات قانونية سرية إلى واجهة ذكاء اصطناعي سحابية، فإن طرفًا ثالثًا يعالجها، ولذا تحتاج إلى عقود (BAA أو اتفاقية معالجة) ومراجعة. النموذج الذي يعمل على جهازك لا يرسل شيئًا إلى مزوّد النموذج، بشرط إيقاف الميزات السحابية والقياس عن بعد. وتساعد سجلات التدقيق على
+- **HIPAA (الصحة):** لا يجوز تسليم بيانات المرضى لمزوّد إلا بموجب Business Associate Agreement. يتجنب LLM المحلي مزوّد النموذج، لكنه يظل بحاجة إلى ضبط الوصول والتشفير والسجلات.
+- **PCI DSS (بطاقات الدفع):** لا تضع أرقام البطاقات الكاملة (PAN) في المطالبات. أي نظام يستقبل بيانات البطاقات يدخل في نطاق PCI DSS، ومنه خادم LLM المحلي.
+- **القانون (السرية):** على المحامين التزامات سرية عند استخدام الذكاء الاصطناعي التوليدي (ABA Formal Opinion 512). التهيئة المحلية تبقي ملفات الموكلين تحت سيطرة المكتب.
+- **التهيئة:** تشغيل Ollama أو vLLM على خادم Linux معزول، وأقراص مشفّرة (LUKS)، وسجلات تدقيق، ودون إنترنت للأعمال الأشد حساسية.
+- **الاتحاد الأوروبي/GDPR:** تدابير أمنية وفق المادة 32، وتقييم أثر وفق المادة 35 عند ارتفاع المخاطر، وفحص مستوى المخاطر وفق قانون الذكاء الاصطناعي. التشغيل المحلي وحده لا يعني الامتثال.
+- **مقارنة بواجهات API السحابية:** السحابة تتطلب عقود المزوّد وإعدادات الاحتفاظ. محليًا تقع المسؤولية الأمنية كلها عليك.
+- تدفق البيانات: ترسل واجهة API السحابية البيانات إلى مزوّد، ما يتطلب عقدًا مثل BAA أو اتفاقية معالجة. أما LLM المحلي فيبقي البيانات على جهازك، وعليك تأمين الجهاز بنفسك.
+- **تحتاج واجهات API السحابية (ChatGPT وClaude وGemini) إلى عقد ومراجعة قبل تلقي البيانات الخاضعة للتنظيم:**
+- - العقود: تتطلب PHI اتفاقية BAA، وتتطلب البيانات الشخصية بموجب GDPR عقد معالجة (المادة 28).
+- - الشروط: تذكر الشركات الكبرى أن بيانات واجهات الأعمال لا تُستخدم للتدريب افتراضيًا، وتختلف مدد الاحتفاظ والميزات المشمولة حسب الخطة.
+- - الاعتماد: أي انقطاع أو تغيير في الشروط أو تسرب لدى المزوّد يؤثر عليك.
+- ما تقدمه التهيئة المحلية:
+- - لا تُرسل أي مطالبات إلى مزوّد النموذج، والجهاز المعزول لا يملك أي مسار شبكي.
+- - سجل تدقيق تصممه وتخزّنه وتتحكم فيه بنفسك.
+- - لا رسوم لكل رمز بعد شراء العتاد، وتبقى تكاليف الكهرباء والإدارة.
+- تهيئة HIPAA (الرعاية الصحية)
+- تحتاج المعلومات الصحية المحمية (PHI) إلى ضوابط قاعدة الأمن HIPAA Security Rule. تغطي 45 CFR 164.312 ضبط الوصول وضوابط التدقيق والسلامة والمصادقة وأمن النقل، ويُعد التشفير مواصفة "addressable". اقترحت وزارة الصحة الأمريكية (HHS) قواعد أشد في يناير 2025 ولم تُقرّ بعد.
+- **تشفير التخزين:** تشفير كامل للقرص عبر LUKS بمعيار AES-256 وعبارة مرور قوية. يحمي البيانات إذا سُرق الجهاز وهو مطفأ.
+- **عزل الشبكة:** استخدم VLAN مخصصة خلف VPN مع MFA، أو جهازًا معزولًا تمامًا يُستخدم من الطرفية فقط.
+- **سياسة الاحتفاظ:** احتفظ بالوثائق التي تطلبها HIPAA لمدة 6 سنوات (45 CFR 164.316). لا تحدد HIPAA مدة لسجلات الاستدلال الخام، فحدّدها في سياستك وراجع قانون الولاية.
+- **اتفاقية BAA:** تنطبق على المزوّدين الذين يعالجون PHI نيابة عنك. النموذج مفتوح الأوزان الذي تنزّله لا يتضمن مزوّدًا، فوثّق الامتثال داخليًا.
+- **اختبارات الأمان:** اختبر الخادم بانتظام. اختبار الاختراق السنوي ورد في مقترح HHS لعام 2025 وليس في القاعدة السارية.
+- تهيئة PCI DSS (القطاع المالي)
+- ينطبق PCI DSS v4.0.1 على كل نظام يخزّن بيانات حاملي البطاقات أو يعالجها أو ينقلها، ويؤكد PCI Security Standards Council الأمر نفسه لأنظمة الذكاء الاصطناعي الداخلة في النطاق.
+- **لا تُدخل أرقام البطاقات الكاملة في المطالبات.** استخدم الرموز البديلة أو الأرقام المقتطعة، فيسهل إبقاء خادم LLM خارج نطاق PCI DSS.
+- **إدارة المفاتيح:** احتفظ بمفاتيح التشفير منفصلة عن خادم LLM، ووحدة أمن العتاد (HSM) أحد الخيارات.
+- **الفحص والاختبار:** للأنظمة الداخلة في النطاق، نفّذ فحصًا داخليًا وخارجيًا للثغرات كل ثلاثة أشهر، واختبار اختراق سنويًا على الأقل، وأصلح الثغرات الحرجة خلال شهر.
+- **البرنامج ليس مزوّد خدمة دفع:** Ollama وvLLM برمجيات تشغّلها بنفسك وليست مزوّدي خدمات دفع. تبقى مسؤولية امتثال النشر عليك.
+- الخيار الأشد تقييدًا: لا يملك الجهاز أي اتصال شبكي.
+- **المقايضة:** يضيف النقل اليدوي عبر USB دقائق من التأخير مقابل إزالة مسار الهجوم الشبكي. وتبقى مخاطر الوصول المادي والوسائط القابلة للإزالة.
+- قد ينطبق GDPR وقانون الذكاء الاصطناعي الأوروبي (اللائحة (EU) 2024/1689) معًا، ويطلب كل منهما تقييمًا مختلفًا. هذا القسم معلومات عامة وليس استشارة قانونية؛ اعرض حالتك على مستشار مؤهل.
+- **GDPR المادة 32 (الأمن):** طبّق تدابير تناسب المخاطر مثل إخفاء الهوية المستعار والتشفير والسرية والسلامة والمرونة والاختبار الدوري. الاستدلال المحلي يلغي النقل إلى مزوّد النموذج، لكنه لا يستوفي المادة 32 وحده.
+- **GDPR المادة 35 (تقييم الأثر):** يلزم DPIA عندما يُرجَّح أن تكون المعالجة عالية المخاطر، مثل معالجة البيانات الصحية على نطاق واسع.
+- **GDPR المادة 17 (المحو):** يحق للأشخاص طلب الحذف مع استثناءات مثل واجبات الحفظ القانونية. تأكد من قدرتك على العثور على البيانات الشخصية في السجلات وسجل المحادثات ومخازن المتجهات وحذفها.
+- **قانون الذكاء الاصطناعي:** تتحدد فئة المخاطر بحسب الاستخدام لا بمكان تشغيل النموذج. بعد اللائحة (EU) 2026/1744 تسري التزامات المخاطر العالية من 2 ديسمبر 2027 لاستخدامات الملحق الثالث، ومن 2 أغسطس 2028 للذكاء الاصطناعي في المنتجات المنظَّمة مثل الأجهزة الطبية.
+- **محتوى DPIA:** صف المعالجة والغرض منها، وقيّم الضرورة والمخاطر على الأفراد، واذكر الضمانات (التشفير وضبط الوصول والسجلات ومدة الاحتفاظ).
+- **قانون BDSG الألماني:** يضيف قواعد وطنية إلى GDPR، مثل ضمانات الفئات الخاصة من البيانات (§ 22) وحالات وجوب تعيين مسؤول حماية البيانات (§ 38).
+- GPU من فئة 80 GB مثل H100
+- OpenAI: يعمل ضمن 80 GB؛ Apache 2.0
+- GPU أو ذاكرة موحدة 48 GB+
+- تنزيل افتراضي 43 GB في Ollama
+- OpenAI: يحتاج 16 GB؛ Apache 2.0
+- تنزيل 15 GB مع هامش للسياق
+- تبقى المطالبات على جهازك عند إيقاف السحابة. تحمي أنت القرص والشبكة والصلاحيات.
+- تنتقل البيانات إلى خوادم المزوّد. تستثني واجهات الأعمال التدريب غالبًا افتراضيًا؛ تحقّق من مدة الاحتفاظ.
+- لا يعمل أي مزوّد نماذج كمعالج. تبقى الضوابط والأساس القانوني والسجلات وتقييم الأثر عند لزومه مسؤوليتك.
+- يتطلب BAA (HIPAA) أو عقدًا وفق المادة 28 من GDPR، مع ضمانات للنقل خارج المنطقة الاقتصادية الأوروبية.
+- عتاد في البداية ثم كهرباء وإدارة. لا رسوم لكل رمز.
+- تكلفة أولية قليلة. الدفع لكل رمز أو مستخدم فتزيد مع الاستخدام.
+- أي تسرب من خادمك مسؤوليتك.
+- تُقسَّم الواجبات تعاقديًا، وتبقى مسؤولًا بصفتك المتحكم أو الجهة المشمولة.
+- إذا كان النشر المحلي مقيِّدًا جدًا، فإن [مزوّدي GPU السحابي في الاتحاد الأوروبي بشروط GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) خيار وسط عند الحاجة إلى التوسع.
+- كيف تدقّق خصوصية البيانات في ذكاء اصطناعي محلي
+- يتحقق تدقيق خصوصية الذكاء الاصطناعي المحلي من وجهة المطالبات والملفات والسجلات، لا من مكان تشغيل النموذج فقط. تستند هذه الخطوات إلى وثائق المطورين؛ ولم تختبر PromptQuorum هذه الأدوات بالتقاط حركة الشبكة.
+- **احصر مسارات البيانات:** المطالبات والملفات المرفوعة وسجل المحادثات والتضمينات والسجلات والنسخ الاحتياطية والأدوات المتصلة.
+- **أوقف الميزات السحابية:** في Ollama عيّن `OLLAMA_NO_CLOUD=1` (أو `"disable_ollama_cloud": true` في `~/.ollama/server.json`) ثم أعد التشغيل وابحث في السجل عن "Ollama cloud disabled: true". راجع [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq).
+- **تحقق من عنوان الاستماع:** يستمع Ollama افتراضيًا على 127.0.0.1:11434. ضبط `OLLAMA_HOST` على 0.0.0.0 يفتحه للشبكة، وواجهة API المحلية لا تطلب تسجيل دخول.
+- **تحقق من السجل المحفوظ:** يحتفظ `ollama run` بسجل المطالبات ما لم تعيّن `OLLAMA_NOHISTORY=1`. تحفظ تطبيقات سطح المكتب وواجهات الويب المحادثات على القرص، فشفّره.
+- **تحقق من اتصالات التطبيقات:** يذكر [LM Studio](https://lmstudio.ai/docs/app/offline) أن ما تكتبه لا يغادر جهازك لكنه يبحث عن التحديثات عبر الإنترنت. وفي [Open WebUI](https://docs.openwebui.com/reference/env-configuration) يوقف `OFFLINE_MODE` التحديثات والتنزيلات، لا واجهات النماذج الخارجية ولا بحث 
+- **راقب حركة البيانات الخارجة:** احظر الاتصالات الخارجة افتراضيًا، وأرسل مطالبة اختبار تحمل علامة، وراجع سجلات الجدار الناري أو التقاط الحزم.
+- **وثّق وكرّر:** سجّل الإصدارات والإعدادات والنتائج وأعد التدقيق بعد التحديثات.
+- **الأدوات:** استخدم ELK Stack (Elasticsearch/Logstash/Kibana) أو Splunk للتجميع والبحث.
+- **سياسة الاحتفاظ:** يشترط المتطلب 10.5.1 من PCI DSS حفظ سجلات التدقيق للأنظمة الداخلة في النطاق 12 شهرًا على الأقل، مع إتاحة آخر 3 أشهر فورًا. تحفظ HIPAA الوثائق المطلوبة 6 سنوات. ولا يسمح GDPR بحفظ أطول من اللازم.
+- **مثال على جدول المراجعة:** فحص عينات من السجلات شهريًا، وتتبع استعلامات مختارة كل ربع سنة، وتقييم مستقل سنويًا.
+- **استخدام روبوت محادثة سحابي لبيانات المرضى دون BAA.** هذا انتهاك لـ HIPAA. تتراوح الغرامات المدنية من $145 إلى $2,190,294 لكل مخالفة بحسب درجة التقصير (أرقام معدلة لعام 2025 وما زالت تطبق في 2026).
+- **خادم معزول خلف باب مفتوح.** لا يفيد عزل الشبكة إذا استطاع أي شخص الوصول إلى الجهاز أو توصيل قرص.
+- **حفظ السجلات على خادم البيانات نفسه.** من يخترق الخادم يستطيع تعديل سجل التدقيق أيضًا. افصل نظام السجلات.
+- **نقل بيانات غير مشفّر.** ذاكرة USB مفقودة أو شبكة مشتركة تكشف السجلات الطبية. شفّر الملفات (مثلًا بـ GPG) وتحقق من المجاميع الاختبارية.
+- **غياب جدول الاحتفاظ.** حدّد مدة حفظ كل سجل ومستند ثم أتمت الحذف.
+- **ترك الميزات السحابية أو القياس عن بعد مفعّلة.** قد يستخدم تطبيق "محلي" نماذج سحابية أو بحث الويب أو فحص التحديثات. أوقفها وافحص حركة البيانات الخارجة.
+- **نسخ احتياطية غير مشفّرة.** شفّر كل النسخ واختبر الاستعادة.
+- **برمجيات قديمة.** حدّث Ollama وvLLM ونظام التشغيل وتعريفات GPU وفق جدول.
+- **غياب بيئة اختبار.** جرّب التهيئة ببيانات وهمية قبل إدخال سجلات حقيقية.
+- لا يكفي التجزئة (hashing) وحدها. تجزئة بعض الحقول لا تزيل هوية النص الحر. تتطلب إزالة الهوية وفق HIPAA طريقة Safe Harbor أو حكم خبير (45 CFR 164.514)، وتبقى البيانات ذات الهوية المستعارة بيانات شخصية وفق GDPR. قد تكون الخدمة السحابية مشروعة بوجود BAA أو عقد معالجة، وإلا فأبقِ البيانات محليًا.
+- لا تشترط HIPAA العزل الكامل. فكّر فيه للبيانات الأشد حساسية مثل الوراثية أو النفسية. وفي غير ذلك تُعد الشبكة المحلية المقسمة مع VPN وMFA والسجلات تصميمًا شائعًا.
+- عطّل الحسابات وVPN في اليوم نفسه، واحذف المستخدم من قوائم الوصول، وراجع استعلاماته المسجلة حسب سياستك، وتحقق من تصدير البيانات، واحتفظ بالسجلات وفق جدولك.
+- نعم، بإشراف محامٍ. تتجنب المعالجة المحلية مشاركة الملفات مع مزوّد النموذج، لكن السرية والإفصاح الإلكتروني (مثل FRCP 34) يعتمدان على إجراءاتك. وثّق سلسلة الحيازة والوصول.
+- اعزل الخادم واحفظ السجلات وحقّق. يحمي تشفير القرص قرصًا مسروقًا مطفأً، لا خادمًا مخترقًا قيد التشغيل. وفق GDPR أبلغ السلطة خلال 72 ساعة عند اللزوم (المادة 33). وتشترط HIPAA إبلاغ الأفراد دون تأخير غير مبرر وخلال 60 يومًا على الأكثر (45 CFR 164.404).
+- يعتمد ذلك على GPU وحجم النموذج وعدد المستخدمين، فقِسه بمطالباتك. تتحمل المعالجة الدفعية، مثل مراجعة المستندات، بطء الردود أكثر من المحادثة الفورية.
+- فقط إذا شفّرت قبل الرفع بمفاتيح تملكها. أما التشفير على جانب الخادم فيتيح لأنظمة المزوّد فك التشفير. راجع BAA أو العقد ومتطلبات مكان البيانات.
+- كيف أدقّق خصوصية البيانات في ذكاء اصطناعي محلي؟
+- احصر أماكن حفظ المطالبات والملفات أو إرسالها، وأوقف الميزات السحابية والقياس عن بعد، واحصر الخادم في localhost، وشفّر الأقراص والنسخ الاحتياطية، ثم راقب البيانات الخارجة أثناء إرسال مطالبة اختبار. كرّر بعد التحديثات.
+- لا رسوم لكل رمز. تدفع ثمن العتاد والكهرباء ووقت الإدارة. ويعتمد المبلغ أساسًا على GPU أو الذاكرة التي يحتاجها النموذج، فحدّد النموذج أولًا.
+- أي نموذج أستخدم للبيانات الطبية؟
+- يعد Llama 3.3 70B أو gpt-oss-120b خيارين ممكنين للنصوص الطبية. لم تختبرهما PromptQuorum للاستخدام السريري. تحقق من النتائج على حالاتك وأبقِ الطبيب صاحب القرار.
+- هل يجوز استخدام النماذج مفتوحة الأوزان تجاريًا؟
+- غالبًا نعم، لكن اقرأ كل ترخيص. gpt-oss وMistral Small 3.2 بترخيص Apache 2.0. أما Llama 3.3 فبترخيص Llama Community License مع شروط إضافية، منها للخدمات التي يتجاوز مستخدموها 700 مليون شهريًا.
+- هل يمكن تشغيل LLM محلي على Mac أو حاسوب محمول؟
+- نعم إذا كانت الذاكرة كافية. جهاز بسعة 16 GB يناسب النماذج الصغيرة. تنزيل Llama 3.3 70B الافتراضي حجمه 43 GB، فخطط لذاكرة موحدة 64 GB أو أكثر.
+- ما الفرق بين "دون اتصال" و"معزول" (air-gapped)؟
+- الجهاز دون اتصال لا يملك إنترنت لكنه قد يبقى على شبكة محلية. الجهاز المعزول لا يملك أي اتصال شبكي بأنظمة أخرى، وتنتقل البيانات بوسائط قابلة للإزالة فقط.
+- هل أحتاج إلى مسؤول حماية بيانات لـ LLM محلي؟
+- النموذج لا يحدد ذلك. تشترط المادة 37 من GDPR تعيينه على جهات معينة، مثل من يعالج بيانات صحية على نطاق واسع. ويضيف § 38 BDSG الألماني حالات، منها وجود 20 شخصًا أو أكثر يعالجون بيانات شخصية بانتظام.
+- هل يمكن أن يسرّب LLM محلي بيانات حساسة في إجاباته؟
+- نعم. قد يكرر النموذج نصوصًا من سياقه أو تدريبه، وقد يعرض نظام الاسترجاع مستندات لا يحق للمستخدم رؤيتها. اضبط الوصول عند الاسترجاع، ورشّح المخرجات، وراجع الإجابات الحرجة.
+- [HHS: قاعدة الأمن HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316: حفظ الوثائق](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404: الإبلاغ عن الخروقات](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal: قيم الغرامات المدنية](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC: مبادئ الذكاء الاصطناعي في بيئات الدفع](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [مكتبة وثائق PCI SSC: PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [GDPR، اللائحة (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [قانون الذكاء الاصطناعي، اللائحة (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [اللائحة (EU) 2026/1744 المعدِّلة لقانون الذكاء الاصطناعي](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [القانون الاتحادي الألماني لحماية البيانات (BDSG)](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI: نماذج gpt-oss](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama: Llama 3.3](https://ollama.com/library/llama3.3)
+- **Um LLM local processa prontuários, documentos financeiros e peças jurídicas no seu próprio hardware, então eles não são enviados a um fornecedor de modelo.** Equipes sujeitas a HIPAA, PCI DSS ou sigilo entre advogado e cliente costumam avaliar inferência local ou air-gapped. Este guia cobre config
+- LLM local para dados sensíveis: HIPAA, PCI DSS, sigilo jurídico e GDPR, ambiente air-gapped, logs de auditoria e checklist para auditar sua máquina.
+- **Um LLM local processa prontuários, documentos financeiros e peças jurídicas no seu próprio hardware, então eles não são enviados a um fornecedor de modelo.**
+- Um LLM local mantém prompts e documentos como prontuários, arquivos financeiros e peças jurídicas no seu próprio hardware; por isso equipes com deveres de HIPAA, PCI DSS ou sigilo profissional avaliam inferência local ou air-gapped.
+- Se você envia prontuários, dados financeiros ou documentos jurídicos sigilosos a uma API de IA na nuvem, um terceiro os processa, e você precisa de contratos (BAA ou acordo de tratamento) e de uma análise. Um modelo na sua máquina não envia nada a um fornecedor de modelo, desde que os recursos de nu
+- **HIPAA (saúde):** Dados de pacientes só podem ir a um fornecedor com um Business Associate Agreement. Um LLM local evita esse fornecedor, mas ainda precisa de controle de acesso, criptografia e logs.
+- **PCI DSS (cartões de pagamento):** Não coloque números de cartão completos (PAN) nos prompts. Um sistema que recebe dados de cartão entra no escopo do PCI DSS, inclusive um servidor LLM local.
+- **Jurídico (sigilo):** Advogados têm deveres de confidencialidade ao usar IA generativa (ABA Formal Opinion 512). Um ambiente local mantém os arquivos dos clientes sob controle do escritório.
+- **Configuração:** Ollama ou vLLM em servidor Linux isolado, discos criptografados (LUKS), logs de auditoria e sem internet para o trabalho mais sensível.
+- **UE/GDPR:** Medidas de segurança do artigo 32, avaliação de impacto do artigo 35 quando o risco for alto e análise de risco pelo AI Act. Rodar localmente não garante conformidade por si só.
+- **Comparado às APIs na nuvem:** A nuvem exige contratos com o fornecedor e ajustes de retenção. No local, toda a segurança é sua.
+- Fluxo de dados: a API na nuvem envia dados a um fornecedor, o que exige um contrato como BAA ou acordo de tratamento. O LLM local mantém os dados na sua máquina, e a segurança dela fica por sua conta.
+- **APIs na nuvem (ChatGPT, Claude, Gemini) precisam de contrato e análise antes de receber dados regulados:**
+- - Contratos: PHI exige um BAA; dados pessoais sob o GDPR exigem contrato de operador (artigo 28). No Brasil, a LGPD também se aplica.
+- - Termos: grandes fornecedores informam que dados de API empresarial não são usados para treinamento por padrão; prazos de retenção e recursos cobertos variam conforme o plano.
+- - Dependência: uma queda, mudança de termos ou vazamento no fornecedor afetam você.
+- O que um ambiente local oferece:
+- - Nenhum prompt enviado a um fornecedor de modelo; uma máquina air-gapped não tem caminho de rede.
+- - Uma trilha de auditoria que você desenha, armazena e controla.
+- - Sem cobrança por token depois de comprar o hardware; energia e administração continuam sendo custo.
+- Configuração para HIPAA (Saúde)
+- Informações de saúde protegidas (PHI) precisam das salvaguardas da Security Rule da HIPAA. O 45 CFR 164.312 cobre controle de acesso, controles de auditoria, integridade, autenticação e segurança de transmissão; a criptografia é uma especificação "addressable". O HHS propôs regras mais rígidas em ja
+- **Criptografe o armazenamento:** criptografia de disco completo LUKS com AES-256 e frase-senha forte. Protege os dados se o equipamento desligado for roubado.
+- **Isolamento de rede:** use uma VLAN dedicada atrás de VPN com MFA ou uma máquina totalmente air-gapped, com acesso só pelo terminal.
+- **Política de retenção:** guarde a documentação exigida pela HIPAA por 6 anos (45 CFR 164.316). A HIPAA não define prazo para logs brutos de inferência: defina um na sua política e verifique a lei estadual.
+- **Business Associate Agreement (BAA):** vale para fornecedores que tratam PHI para você. Um modelo de pesos abertos baixado não envolve fornecedor: documente a conformidade internamente.
+- **Testes de segurança:** teste o servidor com regularidade. O teste de invasão anual está na proposta do HHS de 2025, não na regra atual.
+- Configuração para PCI DSS (Finanças)
+- O PCI DSS v4.0.1 vale para todo sistema que armazena, processa ou transmite dados de portadores de cartão, e o PCI Security Standards Council diz o mesmo para sistemas de IA no escopo.
+- **Não coloque números de cartão completos nos prompts.** Use tokens ou números truncados. Assim fica mais fácil manter o servidor LLM fora do escopo do PCI DSS.
+- **Gestão de chaves:** mantenha as chaves de criptografia separadas do servidor LLM; um módulo de segurança de hardware (HSM) é uma opção.
+- **Varreduras e testes:** nos sistemas em escopo, faça varreduras de vulnerabilidade internas e externas a cada três meses, testes de invasão ao menos anuais e corrija falhas críticas em um mês.
+- **Software não é prestador de serviço:** Ollama e vLLM são softwares que você executa, não prestadores de pagamento. A conformidade do ambiente continua sendo sua.
+- A opção mais restritiva: a máquina não tem nenhuma conexão de rede.
+- **Contrapartida:** a transferência manual por USB acrescenta minutos, em troca de eliminar o caminho de ataque pela rede. Acesso físico e mídias removíveis continuam sendo riscos.
+- O GDPR e o AI Act da UE (Regulamento (UE) 2024/1689) podem se aplicar juntos e pedem avaliações diferentes. Esta seção é informação geral, não aconselhamento jurídico; peça a um profissional qualificado que avalie o seu caso.
+- **GDPR artigo 32 (segurança):** adote medidas proporcionais ao risco, como pseudonimização, criptografia, confidencialidade, integridade, resiliência e testes regulares. A inferência local evita o envio ao fornecedor do modelo, mas sozinha não atende ao artigo 32.
+- **GDPR artigo 35 (avaliação de impacto):** a DPIA é obrigatória quando o tratamento tende a ter alto risco, por exemplo dados de saúde em larga escala.
+- **GDPR artigo 17 (eliminação):** as pessoas podem pedir a exclusão, com exceções como deveres legais de guarda. Saiba localizar e apagar dados pessoais em logs, histórico de conversas e bases vetoriais.
+- **AI Act:** a classe de risco depende do uso, não de onde o modelo roda. Após o Regulamento (UE) 2026/1744, as obrigações de alto risco valem a partir de 2 de dezembro de 2027 para usos do Anexo III e de 2 de agosto de 2028 para IA em produtos regulados, como dispositivos médicos.
+- **Conteúdo da DPIA:** descreva o tratamento e a finalidade, avalie necessidade e riscos às pessoas e liste as salvaguardas (criptografia, controle de acesso, logs, retenção).
+- **BDSG alemã:** acrescenta regras nacionais ao GDPR, como garantias para categorias especiais de dados (§ 22) e quando é preciso um encarregado de proteção de dados (§ 38).
+- GPU da classe 80 GB, ex. H100
+- OpenAI: cabe em 80 GB; Apache 2.0
+- GPU ou memória unificada 48 GB+
+- Download de 43 GB no Ollama
+- OpenAI: exige 16 GB; Apache 2.0
+- Download de 15 GB; folga de contexto
+- Os prompts ficam na sua máquina com a nuvem desligada. Você protege disco, rede e acessos.
+- Os dados vão para servidores do fornecedor. APIs empresariais costumam excluir treinamento por padrão; verifique a retenção.
+- Nenhum fornecedor de modelo atua como operador. Controles, base legal, logs e, quando exigida, DPIA continuam com você.
+- Exige BAA (HIPAA) ou contrato de operador (artigo 28 do GDPR), além de salvaguardas de transferência fora do EEE.
+- Hardware no início, depois energia e administração. Sem cobrança por token.
+- Pouco custo inicial. Cobrança por token ou usuário, que cresce com o uso.
+- Responsabilidade por vazamento
+- Um vazamento no seu servidor é sua responsabilidade.
+- Deveres são divididos por contrato; você segue como controlador ou entidade coberta.
+- Se o ambiente próprio for restritivo demais, [provedores de GPU em nuvem da UE com termos GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) são um meio-termo quando você precisa de escala.
+- Como auditar a privacidade de dados de uma IA local
+- Uma auditoria de privacidade de IA local verifica para onde vão prompts, arquivos e logs, não só onde o modelo roda. Estes passos se baseiam na documentação dos fornecedores; a PromptQuorum não testou essas ferramentas com captura de rede.
+- **Liste os caminhos dos dados:** prompts, arquivos enviados, histórico, embeddings, logs, backups e ferramentas conectadas.
+- **Desligue os recursos de nuvem:** no Ollama, defina `OLLAMA_NO_CLOUD=1` (ou `"disable_ollama_cloud": true` em `~/.ollama/server.json`), reinicie e procure "Ollama cloud disabled: true" no log. Veja o [FAQ do Ollama](https://docs.ollama.com/faq).
+- **Confira o endereço de escuta:** o Ollama usa 127.0.0.1:11434 por padrão. `OLLAMA_HOST` em 0.0.0.0 o abre para a rede, e a API local não pede login.
+- **Confira o histórico salvo:** `ollama run` guarda um histórico de prompts, a menos que `OLLAMA_NOHISTORY=1` esteja definido. Apps de desktop e interfaces web gravam conversas em disco: criptografe-o.
+- **Confira as conexões dos apps:** o [LM Studio](https://lmstudio.ai/docs/app/offline) informa que o que você digita não sai do dispositivo, mas busca atualizações on-line. No [Open WebUI](https://docs.openwebui.com/reference/env-configuration), `OFFLINE_MODE` para atualizações e downloads, não APIs 
+- **Observe o tráfego de saída:** bloqueie conexões de saída por padrão, envie um prompt de teste com um marcador e revise os logs do firewall ou a captura de pacotes.
+- **Registre e repita:** anote versões, ajustes e resultados e repita a auditoria após atualizações.
+- **Ferramentas:** ELK Stack (Elasticsearch/Logstash/Kibana) ou Splunk para agregação e busca.
+- **Retenção:** o requisito 10.5.1 do PCI DSS pede ao menos 12 meses de logs de auditoria para sistemas em escopo, com os 3 últimos meses disponíveis de imediato. A HIPAA mantém a documentação exigida por 6 anos. O GDPR não permite guardar além do necessário.
+- **Exemplo de calendário de revisão:** verificações mensais de logs, rastreamento trimestral de consultas de amostra até a origem e avaliação independente anual.
+- **Usar um chatbot na nuvem com dados de pacientes sem BAA.** Viola a HIPAA. As multas civis vão de $145 a $2,190,294 por violação conforme o nível de culpa (valores ajustados de 2025, ainda aplicados em 2026).
+- **Servidor air-gapped atrás de porta aberta.** O isolamento de rede não ajuda se qualquer pessoa pode chegar à máquina ou conectar uma unidade.
+- **Logs no mesmo servidor dos dados.** Quem comprometer o servidor também pode alterar a trilha de auditoria. Use um sistema de logs separado.
+- **Transferência de dados sem criptografia.** Um pendrive perdido ou uma rede compartilhada expõem prontuários. Criptografe os arquivos (por exemplo com GPG) e confira os checksums.
+- **Sem calendário de retenção.** Defina por quanto tempo cada log e documento é guardado e automatize a exclusão.
+- **Recursos de nuvem ou telemetria ligados.** Um app "local" ainda pode usar modelos na nuvem, busca na web ou verificação de atualização. Desligue e confira o tráfego de saída.
+- **Backups sem criptografia.** Criptografe todos os backups e teste as restaurações.
+- **Software desatualizado.** Atualize Ollama, vLLM, sistema operacional e drivers de GPU em calendário.
+- **Sem ambiente de teste.** Teste o ambiente com dados fictícios antes de usar registros reais.
+- Só com hash, não. Aplicar hash a alguns campos não anonimiza texto livre. A desidentificação HIPAA exige o método Safe Harbor ou parecer de especialista (45 CFR 164.514), e dados pseudonimizados continuam sendo pessoais no GDPR. Com BAA ou contrato de operador, um serviço em nuvem pode ser lícito; s
+- A HIPAA não exige air-gap. Considere-o para os dados mais sensíveis, como genéticos ou psiquiátricos. Nos demais casos, uma rede local segmentada com VPN, MFA e logs é um desenho comum.
+- Desative contas e VPN no mesmo dia, remova o usuário das listas de acesso, revise as consultas registradas conforme sua política, verifique exportações e guarde os registros pelo seu calendário.
+- Sim, com supervisão de advogado. O processamento local evita compartilhar arquivos com um fornecedor de modelo, mas o sigilo e a e-discovery (como a FRCP 34) dependem dos seus procedimentos. Documente a cadeia de custódia e os acessos.
+- Isole o servidor, preserve os logs e investigue. A criptografia de disco protege um disco roubado e desligado, não um servidor comprometido em execução. No GDPR, notifique a autoridade em 72 horas quando exigido (artigo 33). A HIPAA exige avisar os afetados sem atraso injustificado e em até 60 dias 
+- Depende da GPU, do tamanho do modelo e do número de usuários; meça com seus próprios prompts. Trabalho em lote, como revisão de documentos, tolera respostas lentas melhor que chat ao vivo.
+- Somente se você criptografar antes do envio com chaves que controla. A criptografia no servidor ainda permite que os sistemas do provedor descriptografem. Verifique o BAA ou contrato e as exigências de residência.
+- Como auditar a privacidade de dados de uma IA local?
+- Liste onde prompts e arquivos são guardados ou enviados, desligue recursos de nuvem e telemetria, limite o servidor ao localhost, criptografe discos e backups e observe o tráfego de saída enquanto envia um prompt de teste. Repita após atualizações.
+- Quanto custa manter um LLM local?
+- Não há cobrança por token. Você paga hardware, energia e tempo de administração. O valor depende principalmente da GPU ou memória que o modelo exige; dimensione primeiro o modelo.
+- Qual modelo usar para dados médicos?
+- Llama 3.3 70B ou gpt-oss-120b são opções possíveis para textos médicos. A PromptQuorum não os testou para uso clínico. Valide os resultados com seus casos e mantenha um profissional de saúde no processo.
+- Modelos de pesos abertos podem ser usados comercialmente?
+- Em muitos casos sim, mas leia cada licença. gpt-oss e Mistral Small 3.2 usam Apache 2.0. Llama 3.3 usa a Llama Community License, com condições extras, inclusive para serviços com mais de 700 milhões de usuários mensais.
+- Dá para rodar um LLM local em Mac ou notebook?
+- Sim, com memória suficiente. Uma máquina de 16 GB serve para modelos pequenos. O download padrão do Llama 3.3 70B tem 43 GB, então planeje 64 GB de memória unificada ou mais.
+- Qual a diferença entre offline e air-gapped?
+- Uma máquina offline não tem internet, mas pode continuar em uma rede local. Uma air-gapped não tem conexão de rede com outros sistemas; os dados só passam por mídia removível.
+- Preciso de um encarregado de proteção de dados para um LLM local?
+- Não é o modelo que decide. O artigo 37 do GDPR o exige de certas organizações, por exemplo com dados de saúde em larga escala. No Brasil, a LGPD tem regras próprias sobre o encarregado.
+- Um LLM local pode vazar dados sensíveis nas respostas?
+- Sim. O modelo pode repetir texto do contexto ou do treinamento, e um sistema de recuperação pode mostrar documentos que o usuário não deveria ver. Controle o acesso, filtre as saídas e revise respostas críticas.
+- [HHS: Security Rule da HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316: guarda de documentação](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404: notificação de violações](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal: valores das multas civis](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC: princípios de IA em ambientes de pagamento](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [Biblioteca do PCI SSC: PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [GDPR, Regulamento (UE) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [AI Act, Regulamento (UE) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [Regulamento (UE) 2026/1744 que altera o AI Act](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [Lei federal alemã de proteção de dados (BDSG)](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI: modelos gpt-oss](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama: Llama 3.3](https://ollama.com/library/llama3.3)
+- **Un LLM local traite dossiers médicaux, documents financiers et pièces juridiques sur votre propre matériel : ils ne sont pas envoyés à un fournisseur de modèle.** Les équipes soumises à HIPAA, à PCI DSS ou au secret professionnel envisagent souvent une inférence locale ou air-gapped. Ce guide couv
+- LLM local pour données sensibles : RGPD, HIPAA, PCI DSS, secret professionnel, déploiement air-gapped, journaux d\'audit et liste de contrôle.
+- **Un LLM local traite dossiers médicaux, documents financiers et pièces juridiques sur votre propre matériel : ils ne sont pas envoyés à un fournisseur de modèle.**
+- Auditer votre installation
+- Un LLM local garde les prompts et les documents (dossiers médicaux, pièces financières, écritures juridiques) sur votre propre matériel ; c\'est pourquoi les équipes soumises à HIPAA, PCI DSS ou au secret professionnel envisagent une inférence locale ou air-gapped.
+- Envoyer des dossiers médicaux, des données financières ou des documents juridiques confidentiels à une API d\'IA cloud, c\'est les faire traiter par un tiers : il faut des contrats (BAA ou accord de sous-traitance) et un examen. Un modèle sur votre machine n\'envoie rien à un fournisseur de modèle, 
+- **HIPAA (santé) :** Les données de patients ne peuvent aller chez un fournisseur qu\'avec un Business Associate Agreement. Un LLM local évite ce fournisseur, mais exige toujours contrôle d\'accès, chiffrement et journaux.
+- **PCI DSS (cartes de paiement) :** Ne mettez pas de numéros de carte complets (PAN) dans les prompts. Un système qui reçoit des données de carte entre dans le périmètre PCI DSS, serveur LLM local compris.
+- **Juridique (confidentialité) :** Les avocats ont des devoirs de confidentialité lorsqu\'ils utilisent l\'IA générative (ABA Formal Opinion 512). Une installation locale garde les dossiers sous le contrôle du cabinet.
+- **Mise en place :** Ollama ou vLLM sur un serveur Linux isolé, disques chiffrés (LUKS), journalisation d\'audit, aucun accès internet pour les travaux les plus sensibles.
+- **UE/RGPD :** Mesures de sécurité de l\'article 32, analyse d\'impact (article 35) si le risque est élevé et examen du niveau de risque selon l\'AI Act. Le local ne suffit pas à lui seul pour être conforme.
+- **Face aux API cloud :** Le cloud exige des contrats fournisseur et des réglages de conservation. En local, toute la sécurité repose sur vous.
+- Flux de données : l\'API cloud envoie les données à un fournisseur, ce qui exige un contrat comme un BAA ou un accord de sous-traitance. Le LLM local garde les données sur votre machine, que vous devez sécuriser vous-même.
+- **Les API cloud (ChatGPT, Claude, Gemini) exigent un contrat et un examen avant de recevoir des données réglementées :**
+- - Contrats : les données de santé protégées (PHI) exigent un BAA ; les données personnelles relevant du RGPD exigent un contrat de sous-traitance (article 28).
+- - Conditions : les grands fournisseurs indiquent que les données d\'API professionnelles ne servent pas à l\'entraînement par défaut ; durées de conservation et fonctions couvertes varient selon l\'offre.
+- - Dépendance : une panne, un changement de conditions ou une fuite chez le fournisseur vous touchent.
+- Ce qu\'apporte une installation locale :
+- - Aucun prompt envoyé à un fournisseur de modèle ; une machine air-gapped n\'a aucune voie réseau.
+- - Une piste d\'audit que vous concevez, stockez et contrôlez.
+- - Aucun coût par token après l\'achat du matériel ; il reste l\'électricité et l\'administration.
+- Mise en place pour HIPAA (santé)
+- Les données de santé protégées (PHI) nécessitent les garanties de la HIPAA Security Rule. Le 45 CFR 164.312 couvre le contrôle d\'accès, les contrôles d\'audit, l\'intégrité, l\'authentification et la sécurité des transmissions ; le chiffrement est une spécification « addressable ». Le HHS a proposé
+- **Chiffrer le stockage :** chiffrement complet du disque LUKS en AES-256 avec une phrase secrète forte. Il protège les données si le matériel éteint est volé.
+- **Isolation réseau :** un VLAN dédié derrière un VPN avec MFA, ou une machine totalement air-gapped accessible uniquement au terminal.
+- **Conservation :** gardez la documentation exigée par HIPAA pendant 6 ans (45 CFR 164.316). HIPAA ne fixe aucune durée pour les journaux d\'inférence bruts : définissez-en une et vérifiez le droit de l\'État concerné.
+- **Business Associate Agreement (BAA) :** s\'applique aux fournisseurs qui traitent des PHI pour vous. Un modèle à poids ouverts téléchargé n\'implique aucun fournisseur : documentez la conformité en interne.
+- **Tests de sécurité :** testez le serveur régulièrement. Le test d\'intrusion annuel figure dans la proposition du HHS de 2025, pas dans la règle en vigueur.
+- Mise en place pour PCI DSS (finance)
+- PCI DSS v4.0.1 s\'applique à tout système qui stocke, traite ou transmet des données de titulaires de carte, et le PCI Security Standards Council dit de même pour les systèmes d\'IA dans le périmètre.
+- **Aucun numéro de carte complet dans les prompts.** Utilisez des jetons ou des numéros tronqués. Le serveur LLM reste ainsi plus facile à maintenir hors du périmètre PCI DSS.
+- **Gestion des clés :** conservez les clés de chiffrement à part du serveur LLM ; un module matériel de sécurité (HSM) est une option.
+- **Analyses et tests :** pour les systèmes du périmètre, analyses de vulnérabilités internes et externes tous les trois mois, tests d\'intrusion au moins annuels, correction des failles critiques sous un mois.
+- **Un logiciel n\'est pas un prestataire :** Ollama et vLLM sont des logiciels que vous exécutez, pas des prestataires de paiement. La conformité du déploiement reste de votre responsabilité.
+- L\'option la plus restrictive : la machine n\'a aucune connexion réseau.
+- **Compromis :** le transfert manuel par USB ajoute des minutes, en échange de la suppression de la voie d\'attaque réseau. L\'accès physique et les supports amovibles restent des risques.
+- Le RGPD et l\'AI Act (règlement (UE) 2024/1689) peuvent s\'appliquer ensemble et demandent des évaluations différentes. Cette section fournit une information générale et ne constitue pas un conseil juridique ; faites vérifier votre cas par un professionnel qualifié.
+- **RGPD article 32 (sécurité) :** mesures adaptées au risque : pseudonymisation, chiffrement, confidentialité, intégrité, résilience et tests réguliers. L\'inférence locale évite un transfert au fournisseur du modèle, mais ne suffit pas à satisfaire l\'article 32.
+- **RGPD article 35 (analyse d\'impact) :** une AIPD est requise quand le traitement présente probablement un risque élevé, par exemple des données de santé à grande échelle.
+- **RGPD article 17 (effacement) :** les personnes peuvent demander la suppression, avec des exceptions comme les obligations légales de conservation. Sachez retrouver et effacer les données personnelles dans les journaux, l\'historique et les bases vectorielles.
+- **AI Act :** le niveau de risque dépend de l\'usage, pas du lieu d\'exécution. Depuis le règlement (UE) 2026/1744, les obligations à haut risque s\'appliquent à partir du 2 décembre 2027 pour les usages de l\'annexe III et du 2 août 2028 pour l\'IA dans les produits réglementés comme les dispositifs
+- **Contenu de l\'AIPD :** décrivez le traitement et sa finalité, évaluez la nécessité et les risques pour les personnes, listez les garanties (chiffrement, contrôle d\'accès, journaux, conservation).
+- **BDSG allemande :** ajoute des règles nationales au RGPD, par exemple des garanties pour les catégories particulières de données (§ 22) et la désignation d\'un délégué à la protection des données (§ 38).
+- GPU de classe 80 Go, ex. H100
+- OpenAI : tient en 80 Go ; Apache 2.0
+- GPU ou mémoire unifiée 48 Go+
+- Téléchargement de 43 Go (Ollama)
+- OpenAI : 16 Go requis ; Apache 2.0
+- Fichier de 15 Go ; marge de contexte
+- Les prompts restent sur votre machine si le cloud est désactivé. Vous sécurisez disque, réseau et accès.
+- Les données vont chez le fournisseur. Les API professionnelles excluent souvent l\'entraînement par défaut ; vérifiez la conservation.
+- Aucun fournisseur de modèle n\'est sous-traitant. Mesures, base légale, journaux et, si requise, AIPD restent à votre charge.
+- Exige un BAA (HIPAA) ou un contrat au titre de l\'article 28 du RGPD, plus des garanties de transfert hors EEE.
+- Matériel au départ, puis électricité et administration. Aucun coût par token.
+- Peu de coût initial. Facturation par token ou par utilisateur, qui croît avec l\'usage.
+- Responsabilité en cas de fuite
+- Une fuite sur votre serveur relève de votre responsabilité.
+- Les obligations sont partagées par contrat ; vous restez responsable du traitement ou entité couverte.
+- Si le sur site est trop contraignant, les [fournisseurs de GPU cloud de l\'UE avec conditions RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) offrent une voie intermédiaire pour passer à l\'échelle.
+- Comment auditer la confidentialité d\'une IA locale
+- Un audit de confidentialité d\'une IA locale vérifie où vont les prompts, les fichiers et les journaux, pas seulement où tourne le modèle. Ces étapes reposent sur la documentation des éditeurs ; PromptQuorum n\'a pas testé ces outils avec une capture réseau.
+- **Lister les chemins de données :** prompts, fichiers importés, historique, embeddings, journaux, sauvegardes et outils connectés.
+- **Désactiver le cloud :** dans Ollama, définissez `OLLAMA_NO_CLOUD=1` (ou `"disable_ollama_cloud": true` dans `~/.ollama/server.json`), redémarrez et cherchez « Ollama cloud disabled: true » dans le journal. Voir la [FAQ d\'Ollama](https://docs.ollama.com/faq).
+- **Vérifier l\'adresse d\'écoute :** Ollama écoute sur 127.0.0.1:11434 par défaut. `OLLAMA_HOST` sur 0.0.0.0 l\'ouvre au réseau, et l\'API locale ne demande aucune connexion.
+- **Vérifier l\'historique :** `ollama run` garde un historique des prompts sauf avec `OLLAMA_NOHISTORY=1`. Les applications de bureau et interfaces web enregistrent les discussions sur disque : chiffrez-le.
+- **Vérifier les connexions des applications :** [LM Studio](https://lmstudio.ai/docs/app/offline) indique que vos saisies restent sur l\'appareil, mais cherche des mises à jour en ligne. Dans [Open WebUI](https://docs.openwebui.com/reference/env-configuration), `OFFLINE_MODE` bloque mises à jour et t
+- **Surveiller le trafic sortant :** bloquez les connexions sortantes par défaut, envoyez un prompt test avec un marqueur et examinez les journaux du pare-feu ou une capture de paquets.
+- **Noter et répéter :** consignez versions, réglages et résultats, puis refaites l\'audit après les mises à jour.
+- **Outils :** ELK Stack (Elasticsearch/Logstash/Kibana) ou Splunk pour l\'agrégation et la recherche.
+- **Conservation :** l\'exigence 10.5.1 de PCI DSS demande au moins 12 mois de journaux d\'audit pour les systèmes du périmètre, dont les 3 derniers mois disponibles immédiatement. HIPAA : 6 ans pour la documentation exigée. Le RGPD interdit de conserver plus longtemps que nécessaire.
+- **Exemple de calendrier de revue :** contrôles mensuels des journaux, traçage trimestriel de requêtes échantillons et évaluation indépendante annuelle.
+- **Utiliser un chatbot cloud avec des données de patients sans BAA.** C\'est une violation de HIPAA. Les pénalités civiles vont de $145 à $2,190,294 par violation selon le niveau de faute (montants ajustés de 2025, encore appliqués en 2026).
+- **Serveur air-gapped derrière une porte ouverte.** L\'isolation réseau ne sert à rien si n\'importe qui peut approcher la machine ou brancher un support.
+- **Journaux sur le même serveur que les données.** Qui compromet ce serveur peut aussi modifier la piste d\'audit. Séparez le système de journaux.
+- **Transfert de données non chiffré.** Une clé USB perdue ou un réseau partagé exposent des dossiers médicaux. Chiffrez les fichiers (par exemple avec GPG) et vérifiez les sommes de contrôle.
+- **Aucun calendrier de conservation.** Fixez la durée de chaque journal et document, puis automatisez la suppression.
+- **Fonctions cloud ou télémétrie laissées actives.** Une application « locale » peut encore utiliser des modèles cloud, la recherche web ou des vérifications de mise à jour. Désactivez-les et contrôlez le trafic sortant.
+- **Sauvegardes non chiffrées.** Chiffrez toutes les sauvegardes et testez les restaurations.
+- **Logiciels obsolètes.** Mettez à jour Ollama, vLLM, le système et les pilotes GPU selon un calendrier.
+- **Pas d\'environnement de test.** Essayez l\'installation avec des données fictives avant les vraies données.
+- Pas avec le hachage seul. Hacher quelques champs ne désidentifie pas un texte libre. La désidentification HIPAA exige la méthode Safe Harbor ou l\'avis d\'un expert (45 CFR 164.514), et des données pseudonymisées restent personnelles au sens du RGPD. Avec un BAA ou un contrat de sous-traitance, un s
+- HIPAA n\'impose pas l\'air-gap. Envisagez-le pour les données les plus sensibles (génétique, psychiatrie). Sinon, un réseau local segmenté avec VPN, MFA et journalisation est une conception courante.
+- Désactivez comptes et VPN le jour même, retirez l\'utilisateur des listes d\'accès, examinez ses requêtes journalisées selon votre politique, vérifiez les exports et conservez les traces selon votre calendrier.
+- Oui, sous la supervision d\'un avocat. Le traitement local évite de partager les fichiers avec un fournisseur de modèle, mais le secret professionnel et l\'e-discovery (comme la FRCP 34) dépendent de vos procédures. Documentez la chaîne de conservation et les accès.
+- Isolez le serveur, préservez les journaux et enquêtez. Le chiffrement du disque protège un disque volé et éteint, pas un serveur compromis en fonctionnement. Selon le RGPD, notifiez l\'autorité sous 72 heures quand c\'est requis (article 33). HIPAA impose d\'informer les personnes sans retard injust
+- Cela dépend du GPU, de la taille du modèle et du nombre d\'utilisateurs : mesurez avec vos propres prompts. Le traitement par lots, comme la revue de documents, tolère mieux des réponses lentes qu\'un chat en direct.
+- Seulement si vous chiffrez avant l\'envoi avec des clés que vous détenez. Le chiffrement côté serveur permet aux systèmes du fournisseur de déchiffrer. Vérifiez votre BAA ou contrat et les exigences de localisation.
+- Comment auditer la confidentialité d\'une IA locale ?
+- Listez où les prompts et fichiers sont stockés ou envoyés, désactivez le cloud et la télémétrie, limitez le serveur à localhost, chiffrez disques et sauvegardes, puis observez le trafic sortant pendant un prompt test. Recommencez après les mises à jour.
+- Combien coûte un LLM local à l\'usage ?
+- Il n\'y a pas de coût par token. Vous payez le matériel, l\'électricité et le temps d\'administration. Le montant dépend surtout du GPU ou de la mémoire requis : dimensionnez d\'abord le modèle.
+- Quel modèle pour des données médicales ?
+- Llama 3.3 70B ou gpt-oss-120b sont des options possibles pour du texte médical. PromptQuorum ne les a pas testés pour un usage clinique. Validez les résultats sur vos cas et gardez un soignant dans la boucle.
+- Les modèles à poids ouverts sont-ils autorisés pour un usage commercial ?
+- Souvent oui, mais lisez chaque licence. gpt-oss et Mistral Small 3.2 sont sous Apache 2.0. Llama 3.3 relève de la Llama Community License, avec des conditions supplémentaires, notamment au-delà de 700 millions d\'utilisateurs mensuels.
+- Peut-on exécuter un LLM local sur un Mac ou un portable ?
+- Oui, avec assez de mémoire. Une machine de 16 Go convient aux petits modèles. Le téléchargement par défaut de Llama 3.3 70B pèse 43 Go : prévoyez au moins 64 Go de mémoire unifiée.
+- Quelle différence entre hors ligne et air-gapped ?
+- Une machine hors ligne n\'a pas internet mais peut rester sur un réseau local. Une machine air-gapped n\'a aucune connexion réseau avec d\'autres systèmes ; les données passent uniquement par des supports amovibles.
+- Faut-il un délégué à la protection des données pour un LLM local ?
+- Ce n\'est pas le modèle qui le décide. L\'article 37 du RGPD l\'impose à certains organismes, par exemple pour des données de santé à grande échelle. En Allemagne, le § 38 BDSG ajoute des cas, comme 20 personnes ou plus traitant régulièrement des données personnelles.
+- Un LLM local peut-il divulguer des données sensibles dans ses réponses ?
+- Oui. Un modèle peut répéter du texte issu de son contexte ou de son entraînement, et un système de recherche documentaire peut montrer des documents non autorisés. Contrôlez les accès, filtrez les sorties et relisez les réponses critiques.
+- [HHS : HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316 : conservation de la documentation](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404 : notification des violations](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal : montants des pénalités civiles](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC : principes d\'IA pour les environnements de paiement](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [Bibliothèque PCI SSC : PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [RGPD, règlement (UE) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [AI Act, règlement (UE) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [Règlement (UE) 2026/1744 modifiant l\'AI Act](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [Loi fédérale allemande sur la protection des données (BDSG)](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI : modèles gpt-oss](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama : Llama 3.3](https://ollama.com/library/llama3.3)
+- **ローカルLLMは医療記録、財務資料、法務書類を自社のハードウェア上で処理するため、モデル提供事業者に送信されません。** HIPAA、PCI DSS、弁護士の守秘義務の対象となるチームは、ローカルまたはエアギャップでの推論を検討することがあります。このガイドでは、構成、監査ログ、法的義務、そして何も外部に出ていないかを確認する方法を説明します。
+- 機密データ向けローカルLLM：HIPAA、PCI DSS、守秘義務、GDPR、エアギャップ構成、監査ログ、自分の環境のプライバシー監査チェックリスト。
+- **ローカルLLMは医療記録、財務資料、法務書類を自社のハードウェア上で処理するため、モデル提供事業者に送信されません。**
+- ローカルLLMは、医療記録、財務資料、法務書類などのプロンプトや文書を自社ハードウェアに保持するため、HIPAA、PCI DSS、守秘義務を負うチームはローカルまたはエアギャップ推論を検討します。
+- 医療記録、金融データ、機密の法務文書をクラウドAI APIに送ると第三者が処理することになり、契約（BAAやデータ処理契約）と確認が必要です。自分のマシンで動くモデルは、クラウド機能とテレメトリを無効にしていれば、モデル提供事業者に何も送りません。監査ログはその説明に役立ちます。
+- **HIPAA（医療）：** 患者データを事業者に渡せるのはBusiness Associate Agreementがある場合だけです。ローカルLLMは事業者を介しませんが、アクセス制御、暗号化、ログは必要です。
+- **PCI DSS（決済カード）：** 完全なカード番号（PAN）はプロンプトに入れないでください。カードデータを受け取るシステムは、ローカルLLMサーバーもPCI DSSの対象になります。
+- **法務（守秘義務）：** 弁護士が生成AIを使う際には守秘義務があります（ABA Formal Opinion 512）。ローカル構成なら依頼者のファイルを事務所の管理下に置けます。
+- **構成：** 隔離したLinuxサーバーでOllamaまたはvLLMを実行し、ディスクを暗号化（LUKS）して監査ログを取り、最も機密性の高い作業はインターネット接続なしで行います。
+- **EU/GDPR：** 第32条の安全管理措置、高リスクの場合は第35条の影響評価、EU AI Actのリスク確認が必要です。ローカル運用だけでは準拠になりません。
+- **クラウドAPIとの違い：** クラウドは事業者との契約と保存期間の設定が必要です。ローカルはセキュリティのすべてが自分の責任です。
+- データフロー：クラウドAPIはデータを事業者へ送るため、BAAやデータ処理契約などが必要です。ローカルLLMはデータを自分のマシンに保持しますが、そのマシンの保護は自分の責任です。
+- **クラウドAPI（ChatGPT、Claude、Gemini）に規制対象データを渡す前には、契約と確認が必要です：**
+- - 契約：PHIにはBAA、GDPR下の個人データには処理委託契約（第28条）が必要です。
+- - 条件：大手事業者は、法人向けAPIのデータを既定では学習に使わないと説明していますが、保存期間や対象機能はプランにより異なります。
+- - 依存：事業者の障害、規約変更、情報漏えいは利用者にも影響します。
+- - モデル提供事業者にプロンプトを送りません。エアギャップ機にはネットワーク経路そのものがありません。
+- - ハードウェア購入後のトークン課金はありません。電気代と管理の手間は残ります。
+- 保護対象保健情報（PHI）にはHIPAA Security Ruleの保護措置が必要です。45 CFR 164.312はアクセス制御、監査統制、完全性、認証、伝送の安全を定め、暗号化は「addressable」仕様です。HHSは2025年1月により厳しい規則を提案しましたが、まだ確定していません。
+- **ストレージの暗号化：** LUKSによるAES-256のフルディスク暗号化と強いパスフレーズ。電源を切った機器が盗まれてもデータを保護します。
+- **ネットワーク分離：** MFA付きVPNの内側の専用VLAN、または端末操作のみの完全なエアギャップ機を使います。
+- **保存方針：** HIPAAが求める文書は6年間保存します（45 CFR 164.316）。推論の生ログの保存期間はHIPAAに定めがないため、自社の方針で決め、州法も確認してください。
+- **Business Associate Agreement（BAA）：** PHIを代わりに扱う事業者が対象です。ダウンロードしたオープンウェイトモデルに事業者はいないため、社内で遵守状況を文書化します。
+- **セキュリティテスト：** サーバーを定期的に検査します。年1回のペネトレーションテストは2025年のHHS提案に含まれるもので、現行規則の要件ではありません。
+- PCI DSS v4.0.1はカード会員データを保存、処理、伝送するすべてのシステムに適用され、PCI Security Standards Councilは対象範囲内のAIシステムも同様としています。
+- **完全なカード番号はプロンプトに入れません。** トークンや切り捨てた番号を使うと、LLMサーバーをPCI DSSの対象外に保ちやすくなります。
+- **鍵管理：** 暗号鍵はLLMサーバーと分離して保管します。ハードウェアセキュリティモジュール（HSM）も選択肢です。
+- **スキャンとテスト：** 対象システムは3か月ごとに内部と外部の脆弱性スキャン、年1回以上のペネトレーションテストを行い、重大な欠陥は1か月以内に修正します。
+- **ソフトウェアは決済事業者ではありません：** OllamaやvLLMは自分で実行するソフトウェアで、決済サービス提供者ではありません。構成の準拠責任は利用者にあります。
+- 最も厳格な選択肢です。マシンにはネットワーク接続が一切ありません。
+- **トレードオフ：** USBの手作業による受け渡しには数分かかりますが、ネットワーク経由の攻撃経路はなくなります。物理アクセスと外部メディアのリスクは残ります。
+- GDPRとEU AI Act（規則(EU) 2024/1689）は同時に適用されることがあり、それぞれ異なる評価を求めます。このセクションは一般的な情報であり、法的助言ではありません。個別の事案は専門家に確認してください。
+- **GDPR第32条（安全管理）：** 仮名化、暗号化、機密性、完全性、可用性、定期的な検証などリスクに見合う措置を講じます。ローカル推論はモデル事業者への送信をなくしますが、それだけでは第32条を満たしません。
+- **GDPR第35条（影響評価）：** 大規模な健康データの処理など、高リスクになりやすい処理にはDPIAが必要です。
+- **GDPR第17条（消去）：** 本人は消去を請求できます（法定保存義務などの例外あり）。ログ、チャット履歴、ベクトルストア内の個人データを特定して削除できるようにします。
+- **EU AI Act：** リスク区分は実行場所ではなく用途で決まります。規則(EU) 2026/1744により、高リスクの義務はAnnex III用途が2027年12月2日から、医療機器などの規制製品のAIが2028年8月2日から適用されます。
+- **DPIAの内容：** 処理とその目的を記述し、必要性と本人へのリスクを評価し、保護措置（暗号化、アクセス制御、ログ、保存期間）を列挙します。
+- **ドイツのBDSG：** 特別な種類のデータの保護措置（§22）やデータ保護責任者が必要な場合（§38）などの国内規定をGDPRに追加します。
+- OpenAI：80 GBで動作。Apache 2.0
+- OpenAI：16 GB必要。Apache 2.0
+- クラウド機能を切れば、プロンプトは自分のマシンに留まります。ディスク、ネットワーク、権限は自分で守ります。
+- データは事業者のサーバーへ送られます。法人向けAPIは既定で学習に使わないことが多いですが、保存期間を確認してください。
+- モデル事業者は処理者になりません。管理措置、法的根拠、ログ、必要な場合のDPIAは自分の責任です。
+- BAA（HIPAA）やGDPR第28条の契約が必要で、EEA外への移転には保護措置も必要です。
+- 最初にハードウェア、その後は電気代と管理。トークン課金はありません。
+- 初期費用は少額。トークンや利用者数の課金で、利用が増えるほど増えます。
+- 義務は契約で分担しますが、管理者や対象事業体としての責任は残ります。
+- オンプレミスが制約になる場合は、[GDPR条件を備えたEUのクラウドGPU事業者 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)が規模を確保する中間の選択肢です。
+- ローカルAIのプライバシー監査では、モデルが動く場所だけでなく、プロンプト、ファイル、ログの行き先を確認します。手順は各ソフトの公式ドキュメントに基づくもので、PromptQuorumはネットワークキャプチャによる検証をしていません。
+- **データの経路を洗い出す：** プロンプト、アップロードしたファイル、チャット履歴、埋め込み、ログ、バックアップ、連携ツール。
+- **クラウド機能を無効にする：** Ollamaで`OLLAMA_NO_CLOUD=1`（または`~/.ollama/server.json`に`"disable_ollama_cloud": true`）を設定して再起動し、ログの「Ollama cloud disabled: true」を確認します。[Ollama FAQ](https://docs.ollama.com/faq)を参照。
+- **待ち受けアドレスを確認する：** Ollamaの既定は127.0.0.1:11434です。`OLLAMA_HOST`を0.0.0.0にするとネットワークに公開され、ローカルAPIはログインを求めません。
+- **保存される履歴を確認する：** `ollama run`は`OLLAMA_NOHISTORY=1`でない限りプロンプト履歴を残します。デスクトップアプリやWeb画面はチャットをディスクに保存するので、暗号化します。
+- **アプリの通信を確認する：** [LM Studio](https://lmstudio.ai/docs/app/offline)は入力内容が端末外に出ないと説明していますが、更新確認はオンラインで行います。[Open WebUI](https://docs.openwebui.com/reference/env-configuration)の`OFFLINE_MODE`は更新とダウンロードを止めますが、外部モデルAPIやウェブ検索は止めません。
+- **外向き通信を監視する：** 外向き接続を既定で遮断し、目印を入れたテストプロンプトを送り、ファイアウォールやパケットキャプチャを確認します。
+- **記録して繰り返す：** バージョン、設定、結果を記録し、更新後に再監査します。
+- **ツール：** 集約と検索にはELK Stack（Elasticsearch/Logstash/Kibana）やSplunkを使います。
+- **保存方針：** PCI DSS要件10.5.1は、対象システムの監査ログを12か月以上保存し、直近3か月はすぐ参照できることを求めます。HIPAAの必要文書は6年。GDPRは必要な期間を超える保存を認めません。
+- **点検スケジュールの例：** 毎月のログの抜き取り確認、四半期ごとのサンプルクエリの追跡、年1回の第三者評価。
+- **BAAなしでクラウドのチャットボットに患者データを入力する。** HIPAA違反です。民事制裁金は過失の区分により1件あたり$145から$2,190,294です（2025年のインフレ調整額で、2026年も適用）。
+- **施錠していない部屋のエアギャップサーバー。** 誰でもマシンに近づきドライブを挿せるなら、ネットワーク分離は役に立ちません。
+- **ログをデータと同じサーバーに置く。** そのサーバーを侵害した者は監査証跡も改ざんできます。ログは別のシステムに置きます。
+- **暗号化しないデータ転送。** 紛失したUSBや共有ネットワークから医療記録が漏れます。ファイルを暗号化（GPGなど）し、チェックサムを確認します。
+- **保存期間の定めがない。** 各ログと文書の保存期間を定め、削除を自動化します。
+- **クラウド機能やテレメトリが有効なまま。** 「ローカル」アプリでもクラウドモデル、ウェブ検索、更新確認を使うことがあります。無効にして外向き通信を確認します。
+- **暗号化していないバックアップ。** すべて暗号化し、復元を試験します。
+- **古いソフトウェア。** Ollama、vLLM、OS、GPUドライバーを計画的に更新します。
+- **テスト環境がない。** 実データを入れる前にダミーデータで試します。
+- ハッシュ化だけではできません。一部の項目をハッシュ化しても自由記述は匿名化されません。HIPAAの非識別化にはSafe Harborか専門家判定が必要で（45 CFR 164.514）、仮名化データはGDPR上も個人データです。BAAや処理委託契約があればクラウド利用が適法な場合もあります。なければローカルに留めてください。
+- HIPAAはエアギャップを義務付けていません。遺伝情報や精神科の記録など特に機微なデータでは検討してください。それ以外はVPN、MFA、ログを備えた分離ネットワークが一般的です。
+- 当日中にアカウントとVPNを無効化し、アクセスリストから外し、方針に沿ってクエリログを確認し、持ち出しを調べ、保存期間に従って記録を保管します。
+- 弁護士の監督があれば可能です。ローカル処理はモデル事業者との共有を避けますが、守秘義務や電子証拠開示（FRCP 34など）は運用手順次第です。保管の連鎖とアクセスを記録してください。
+- サーバーを隔離し、ログを保全して調査します。ディスク暗号化は盗まれた停止中のディスクを守りますが、稼働中に侵害されたサーバーは守れません。GDPRでは必要な場合72時間以内に監督機関へ通知します（第33条）。HIPAAは不当な遅滞なく、60日以内に本人へ通知します（45 CFR 164.404）。
+- GPU、モデルの大きさ、利用者数によるため、自分のプロンプトで測定してください。文書レビューなどの一括処理は、リアルタイムのチャットより遅さを許容できます。
+- 自分が管理する鍵でアップロード前に暗号化する場合のみです。サーバー側暗号化では事業者のシステムが復号できます。BAAや契約、データの保管場所の要件を確認してください。
+- ローカルAIのデータプライバシーはどう監査しますか？
+- プロンプトとファイルの保存先や送信先を洗い出し、クラウド機能とテレメトリを無効にし、サーバーをlocalhostに限定し、ディスクとバックアップを暗号化して、テストプロンプト送信中の外向き通信を確認します。更新後は繰り返します。
+- トークン課金はありません。ハードウェア、電気代、管理の時間がかかります。金額は主にモデルが必要とするGPUやメモリで決まるため、先にモデルを選んで見積もってください。
+- Llama 3.3 70Bやgpt-oss-120bは医療テキストの候補です。PromptQuorumは臨床用途で検証していません。自分の事例で確認し、医療従事者が判断してください。
+- 多くは可能ですがライセンスを確認してください。gpt-ossとMistral Small 3.2はApache 2.0です。Llama 3.3はLlama Community Licenseで、月間利用者が7億人を超えるサービスなどに追加条件があります。
+- メモリが足りれば動きます。16 GBの機種は小型モデル向けです。Llama 3.3 70Bの標準ダウンロードは43 GBなので、64 GB以上の統合メモリを見込んでください。
+- オフライン機はインターネットに接続しませんが、LANには残ることがあります。エアギャップ機は他のシステムとネットワーク接続がなく、データは外部メディアだけで移動します。
+- モデルの種類で決まるものではありません。GDPR第37条は大規模な健康データ処理などの組織に義務付けます。ドイツでは§38 BDSGが、常時20人以上が個人データを扱う場合などを追加しています。
+- ローカルLLMが回答で機密データを漏らすことはありますか？
+- あります。モデルは文脈や学習データの文章を繰り返すことがあり、検索システムは権限のない文書を表示することがあります。検索時の権限管理、出力フィルター、重要な回答の確認を行ってください。
+- [HHS：HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316：文書の保存](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404：漏えい通知](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal：民事制裁金の額](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC：決済環境のAI原則](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [PCI SSC文書ライブラリ：PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [GDPR（規則(EU) 2016/679）](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act（規則(EU) 2024/1689）](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [AI Actを改正する規則(EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [ドイツ連邦データ保護法（BDSG）](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI：gpt-ossモデル](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama：Llama 3.3](https://ollama.com/library/llama3.3)
+- **本地 LLM 在您自己的硬件上处理病历、财务文件和法律文书，这些内容不会发送给模型服务商。** 受 HIPAA、PCI DSS 或律师保密义务约束的团队，常会考虑本地或气隙（air-gapped）推理。本指南介绍配置方法、审计日志、法律义务，以及如何确认数据没有离开您的机器。
+- 敏感数据的本地 LLM：HIPAA、PCI DSS、律师保密与 GDPR 义务、气隙部署、审计日志，以及检查自己设备是否外传数据的隐私审计清单。
+- **本地 LLM 在您自己的硬件上处理病历、财务文件和法律文书，这些内容不会发送给模型服务商。**
+- 本地 LLM 把提示词以及病历、财务文件、法律文书等内容保留在自有硬件上，因此受 HIPAA、PCI DSS 或保密义务约束的团队会考虑本地或气隙推理。
+- 如果把病历、财务数据或受保密特权保护的法律文件发给云端 AI API，就由第三方处理这些数据，需要合同（BAA 或数据处理协议）和审查。在自己机器上运行的模型，只要关闭云功能和遥测，就不会向模型服务商发送任何内容。审计日志有助于证明这一点。
+- **HIPAA（医疗）：** 患者数据只有在签署 Business Associate Agreement 后才能交给服务商。本地 LLM 不需要模型服务商，但仍需访问控制、加密和日志。
+- **PCI DSS（支付卡）：** 不要在提示词中输入完整卡号（PAN）。接收卡数据的系统（包括本地 LLM 服务器）属于 PCI DSS 范围。
+- **法律（保密）：** 律师使用生成式 AI 时负有保密义务（ABA Formal Opinion 512）。本地部署让客户文件留在律所控制之下。
+- **配置：** 在隔离的 Linux 服务器上运行 Ollama 或 vLLM，磁盘加密（LUKS），记录审计日志，最敏感的工作不联网。
+- **欧盟/GDPR：** 需落实第 32 条安全措施；高风险时按第 35 条做影响评估；并按《欧盟人工智能法案》判断风险级别。仅本地运行并不等于合规。
+- **与云端 API 对比：** 云端需要服务商合同和保存期限设置；本地部署的安全责任全部由您承担。
+- 数据流向：云端 API 将数据发送给服务商，需要 BAA 或数据处理协议等合同。本地 LLM 把数据留在您的机器上，但这台机器的安全由您自己负责。
+- **云端 API（ChatGPT、Claude、Gemini）接收受监管数据之前，需要合同和审查：**
+- - 合同：PHI 需要 BAA；GDPR 下的个人数据需要数据处理协议（第 28 条）。
+- - 条款：主要服务商表示企业 API 数据默认不用于训练；保存期限和覆盖的功能因套餐而异。
+- - 依赖：服务商宕机、条款变更或数据泄露都会影响到您。
+- - 提示词不发送给模型服务商；气隙机器根本没有网络通道。
+- - 购买硬件后没有按 token 计费，但仍需支付电费和运维。
+- 受保护健康信息（PHI）需要 HIPAA Security Rule 规定的保护措施。45 CFR 164.312 涵盖访问控制、审计控制、完整性、身份认证和传输安全；加密属于“addressable”规范。美国卫生与公众服务部（HHS）于 2025 年 1 月提出更严格的规则，目前尚未定稿。
+- **加密存储：** 使用 LUKS 全盘加密（AES-256）和强口令。关机状态的设备被盗时可保护数据。
+- **网络隔离：** 使用带 MFA 的 VPN 后面的专用 VLAN，或只能在终端操作的完全气隙机器。
+- **保存政策：** HIPAA 要求的文件保存 6 年（45 CFR 164.316）。HIPAA 未规定原始推理日志的保存期限，请在政策中明确，并核查州法律。
+- **Business Associate Agreement（BAA）：** 适用于代您处理 PHI 的服务商。下载的开放权重模型没有服务商，请在内部记录合规情况。
+- **安全测试：** 定期测试服务器。年度渗透测试出现在 HHS 2025 年的提案中，并非现行规则的要求。
+- PCI DSS v4.0.1 适用于一切存储、处理或传输持卡人数据的系统；PCI Security Standards Council 表示，范围内的 AI 系统同样适用。
+- **提示词中不输入完整卡号。** 使用令牌或截断卡号，这样更容易让 LLM 服务器处于 PCI DSS 范围之外。
+- **密钥管理：** 加密密钥与 LLM 服务器分开保存，硬件安全模块（HSM）是一种选择。
+- **扫描与测试：** 范围内系统每三个月做一次内外部漏洞扫描，每年至少一次渗透测试，严重漏洞一个月内修补。
+- **软件不是支付服务商：** Ollama 和 vLLM 是您自行运行的软件，不是支付服务提供商。部署是否合规仍由您负责。
+- **取舍：** 人工用 U 盘传输会多花几分钟，换来的是去掉网络攻击路径。物理接触和移动介质的风险仍然存在。
+- GDPR 和《欧盟人工智能法案》（第 2024/1689 号条例）可能同时适用，两者要求的评估不同。本节为一般性信息，不构成法律意见；具体情况请咨询合格的专业人士。
+- **GDPR 第 32 条（安全）：** 采取与风险相称的措施，如假名化、加密、保密性、完整性、韧性和定期测试。本地推理省去了向模型服务商传输，但仅凭这一点并不满足第 32 条。
+- **GDPR 第 35 条（影响评估）：** 处理活动很可能带来高风险时（例如大规模处理健康数据）必须做 DPIA。
+- **GDPR 第 17 条（删除权）：** 个人可要求删除，但有法定保存义务等例外。应能在日志、聊天记录和向量库中定位并删除个人数据。
+- **人工智能法案：** 风险级别取决于用途，而不是模型运行地点。根据第 2026/1744 号条例，附件三用途的高风险义务自 2027 年 12 月 2 日起适用，医疗器械等受监管产品中的 AI 自 2028 年 8 月 2 日起适用。
+- **DPIA 内容：** 描述处理活动及目的，评估必要性和对个人的风险，列出保障措施（加密、访问控制、日志、保存期限）。
+- **德国 BDSG：** 在 GDPR 之上增加本国规定，例如特殊类别数据的保护措施（§ 22），以及何时必须任命数据保护官（§ 38）。
+- OpenAI：80 GB 内可运行；Apache 2.0
+- OpenAI：需 16 GB；Apache 2.0
+- 关闭云功能后提示词留在本机。磁盘、网络和权限由您保护。
+- 数据发送到服务商服务器。企业 API 默认通常不用于训练，请确认保存期限。
+- 没有模型服务商充当处理者。控制措施、合法依据、日志以及必要时的 DPIA 仍由您负责。
+- 需要 BAA（HIPAA）或 GDPR 第 28 条协议；数据离开欧洲经济区时还需传输保障。
+- 先投入硬件，之后是电费和运维。没有按 token 计费。
+- 初期投入少。按 token 或用户数计费，随使用量增长。
+- 义务按合同分担，但您作为控制者或受管实体仍需负责。
+- 如果本地部署限制过多，[提供 GDPR 条款的欧盟云 GPU 服务商 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026) 是需要扩展规模时的折中方案。
+- 本地 AI 数据隐私审计要查清提示词、文件和日志的去向，而不只是模型在哪里运行。以下步骤依据各软件的官方文档；PromptQuorum 未用网络抓包测试过这些工具。
+- **列出数据路径：** 提示词、上传文件、聊天记录、向量、日志、备份以及接入的工具。
+- **关闭云功能：** 在 Ollama 中设置 `OLLAMA_NO_CLOUD=1`（或在 `~/.ollama/server.json` 中写入 `"disable_ollama_cloud": true`），重启后在日志中查找“Ollama cloud disabled: true”。参见 [Ollama FAQ](https://docs.ollama.com/faq)。
+- **检查监听地址：** Ollama 默认监听 127.0.0.1:11434。把 `OLLAMA_HOST` 设为 0.0.0.0 会对网络开放，而本地 API 不要求登录。
+- **检查保存的历史：** 除非设置 `OLLAMA_NOHISTORY=1`，`ollama run` 会保留提示词历史。桌面应用和网页界面把对话存在磁盘上，请加密磁盘。
+- **检查应用连接：** [LM Studio](https://lmstudio.ai/docs/app/offline) 称聊天输入不会离开设备，但会联网检查更新。[Open WebUI](https://docs.openwebui.com/reference/env-configuration) 的 `OFFLINE_MODE` 会停止更新和下载，但不停止外部模型 API 或网络搜索。
+- **观察出站流量：** 默认阻止出站连接，发送带标记的测试提示词，查看防火墙日志或抓包结果。
+- **记录并复查：** 记录版本、设置和结果，更新后重新审计。
+- **工具：** 用 ELK Stack（Elasticsearch/Logstash/Kibana）或 Splunk 汇总和检索日志。
+- **保存政策：** PCI DSS 要求 10.5.1 规定，范围内系统的审计日志至少保存 12 个月，最近 3 个月须可立即调阅。HIPAA 要求的文件保存 6 年。GDPR 不允许超出必要期限保存。
+- **复查周期示例：** 每月抽查日志，每季度对抽样查询做溯源，每年做一次独立评估。
+- **未签 BAA 就把患者数据输入云端聊天机器人。** 这违反 HIPAA。民事罚款按过错级别为每次违规 $145 至 $2,190,294（2025 年通胀调整金额，2026 年仍适用）。
+- **气隙服务器放在不上锁的房间。** 如果任何人都能接触机器或插入移动硬盘，网络隔离毫无作用。
+- **日志与数据放在同一台服务器。** 入侵该服务器的人也能篡改审计轨迹。日志应放在独立系统。
+- **数据传输未加密。** 丢失的 U 盘或共享网络会暴露病历。请加密文件（如用 GPG）并核对校验值。
+- **没有保存期限表。** 明确每类日志和文件的保存时间，并自动删除。
+- **云功能或遥测未关闭。** “本地”应用仍可能使用云端模型、网络搜索或更新检查。请关闭并检查出站流量。
+- **备份未加密。** 所有备份都要加密，并测试恢复。
+- **软件过旧。** 按计划更新 Ollama、vLLM、操作系统和 GPU 驱动。
+- **没有测试环境。** 在放入真实记录之前，先用虚拟数据试运行。
+- 仅靠哈希不行。对部分字段做哈希并不能让自由文本去标识化。HIPAA 去标识化需要 Safe Harbor 方法或专家判定（45 CFR 164.514），假名化数据在 GDPR 下仍是个人数据。签有 BAA 或数据处理协议时，云服务可能合法；否则请留在本地。
+- HIPAA 并不要求气隙部署。对遗传或精神科记录等最敏感的数据可以考虑。其他情况常见做法是带 VPN、MFA 和日志的分段本地网络。
+- 当天停用账户和 VPN，从访问列表中移除，按政策审查其查询日志，检查是否导出数据，并按保存期限留存记录。
+- 可以，但需律师监督。本地处理避免把文件交给模型服务商，但保密特权和电子取证义务（如 FRCP 34）取决于您的流程。请记录保管链和访问情况。
+- 隔离服务器、保全日志并调查。磁盘加密能保护被盗且关机的硬盘，不能保护运行中被入侵的服务器。按 GDPR，需通知时应在 72 小时内向监管机构报告（第 33 条）。HIPAA 要求不得无故拖延、最迟 60 天内通知个人（45 CFR 164.404）。
+- 取决于 GPU、模型大小和用户数量，请用自己的提示词实测。文档审阅等批处理比实时聊天更能容忍较慢的响应。
+- 只有在上传前用自己掌握的密钥加密才可以。仅靠服务商的服务器端加密，服务商系统仍可解密。请核对 BAA 或协议以及数据驻留要求。
+- 列出提示词和文件存放或发送的所有位置，关闭云功能和遥测，让服务器只监听 localhost，加密磁盘和备份，然后在发送测试提示词时观察出站流量。更新后重复检查。
+- 没有按 token 收费。您需要支付硬件、电费和运维时间。金额主要取决于模型所需的 GPU 或内存，因此应先确定模型。
+- Llama 3.3 70B 或 gpt-oss-120b 是处理医学文本的可选方案。PromptQuorum 未测试过它们的临床用途。请用自己的案例验证，并由医务人员把关。
+- 很多可以，但要逐一阅读许可证。gpt-oss 和 Mistral Small 3.2 采用 Apache 2.0。Llama 3.3 采用 Llama Community License，附带条件，例如针对月活超过 7 亿的服务。
+- 内存足够就可以。16 GB 机器适合小模型。Llama 3.3 70B 默认下载为 43 GB，建议配备 64 GB 或以上统一内存。
+- 离线机器没有互联网，但可能仍在局域网内。气隙机器与其他系统没有任何网络连接，数据只能通过移动介质传递。
+- 这不由模型决定。GDPR 第 37 条要求某些组织任命，例如大规模处理健康数据的机构。德国 § 38 BDSG 另有规定，如通常有 20 人以上经常处理个人数据。
+- 会。模型可能复述上下文或训练数据中的文字，检索系统也可能显示用户无权查看的文件。应对检索做权限控制、过滤输出并复核关键回答。
+- [HHS：HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316：文件保存](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404：泄露通知](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal：民事罚款金额](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC：支付环境中的 AI 原则](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [PCI SSC 文件库：PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [GDPR（欧盟第 2016/679 号条例）](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [欧盟人工智能法案（第 2024/1689 号条例）](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [修订人工智能法案的第 2026/1744 号条例](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [德国联邦数据保护法（BDSG）](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI：gpt-oss 模型](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama：Llama 3.3](https://ollama.com/library/llama3.3)
+- **Ein lokales LLM verarbeitet Patientenakten, Finanzdokumente und Schriftsätze auf Ihrer eigenen Hardware; sie werden also nicht an einen Modellanbieter gesendet.** Teams, die HIPAA, PCI DSS oder dem Anwaltsgeheimnis unterliegen, prüfen oft lokale oder Air-Gapped-Inferenz. Dieser Leitfaden behandelt
+- Lokales LLM für sensible Daten: DSGVO, HIPAA, PCI DSS, Anwaltsgeheimnis, Air-Gapped-Setup, Audit-Logs und Checkliste für den Datenschutz-Audit.
+- **Ein lokales LLM verarbeitet Patientenakten, Finanzdokumente und Schriftsätze auf Ihrer eigenen Hardware; sie werden also nicht an einen Modellanbieter gesendet.**
+- Air-Gapped-Bereitstellung
+- Ein lokales LLM hält Prompts und Dokumente wie Patientenakten, Finanzunterlagen und Schriftsätze auf Ihrer eigenen Hardware; deshalb prüfen Teams mit HIPAA-, PCI-DSS- oder Verschwiegenheitspflichten lokale oder Air-Gapped-Inferenz.
+- Wer Patientenakten, Finanzdaten oder vertrauliche Rechtsdokumente an eine Cloud-KI-API sendet, lässt sie von einem Dritten verarbeiten und braucht dafür Verträge (BAA oder Auftragsverarbeitungsvertrag) und eine Prüfung. Ein Modell auf dem eigenen Rechner sendet nichts an einen Modellanbieter, sofern
+- **HIPAA (Gesundheitswesen):** Patientendaten dürfen nur mit einem Business Associate Agreement an einen Anbieter gehen. Ein lokales LLM vermeidet den Modellanbieter, braucht aber Zugriffskontrolle, Verschlüsselung und Logs.
+- **PCI DSS (Zahlungskarten):** Vollständige Kartennummern (PAN) gehören nicht in Prompts. Ein System, das Kartendaten erhält, fällt in den PCI-DSS-Geltungsbereich, auch ein lokaler LLM-Server.
+- **Recht (Verschwiegenheit):** Anwälte haben beim Einsatz generativer KI Verschwiegenheitspflichten (ABA Formal Opinion 512). Ein lokales Setup hält Mandantenakten unter Kontrolle der Kanzlei.
+- **Setup:** Ollama oder vLLM auf einem isolierten Linux-Server, verschlüsselte Datenträger (LUKS), Audit-Logs und für die sensibelsten Aufgaben kein Internet.
+- **EU/DSGVO:** Sicherheitsmaßnahmen nach Art. 32, bei hohem Risiko eine Folgenabschätzung nach Art. 35 und eine Risikoprüfung nach der KI-Verordnung. Lokaler Betrieb allein macht noch nicht konform.
+- **Im Vergleich zur Cloud-API:** Die Cloud erfordert Anbieterverträge und Einstellungen zur Speicherdauer. Lokal liegt die gesamte Sicherheit bei Ihnen.
+- Datenfluss: Die Cloud-API sendet Daten an einen Anbieter, was einen Vertrag wie BAA oder Auftragsverarbeitungsvertrag erfordert. Das lokale LLM hält die Daten auf Ihrem Rechner, den Sie selbst absichern müssen.
+- Warum lokale LLMs für sensible Daten?
+- **Cloud-APIs (ChatGPT, Claude, Gemini) brauchen Vertrag und Prüfung, bevor sie regulierte Daten erhalten:**
+- - Verträge: PHI erfordert ein Business Associate Agreement; personenbezogene Daten nach DSGVO einen Auftragsverarbeitungsvertrag (Art. 28).
+- - Bedingungen: Große Anbieter geben an, API-Daten von Geschäftskunden standardmäßig nicht zum Training zu nutzen; Speicherfristen und abgedeckte Funktionen unterscheiden sich je nach Tarif.
+- - Abhängigkeit: Ein Ausfall, geänderte Bedingungen oder eine Datenpanne beim Anbieter treffen auch Sie.
+- Das bietet ein lokales Setup:
+- - Keine Prompts an einen Modellanbieter; ein Air-Gapped-Rechner hat gar keinen Netzwerkweg.
+- - Ein Audit-Trail, den Sie selbst gestalten, speichern und kontrollieren.
+- - Kontrolle (Daten, Schlüssel und der gesamte Stack liegen bei Ihnen).
+- - Keine Gebühren pro Token nach dem Hardwarekauf; Strom und Administration bleiben als Kosten.
+- HIPAA-Setup (Gesundheitswesen)
+- Geschützte Gesundheitsdaten (PHI) brauchen die Schutzmaßnahmen der HIPAA Security Rule. 45 CFR 164.312 regelt Zugriffskontrolle, Audit-Kontrollen, Integrität, Authentifizierung und Übertragungssicherheit; Verschlüsselung ist eine sogenannte "addressable" Vorgabe. Das US-Gesundheitsministerium (HHS) 
+- **Server isolieren:** Eigener Linux-Rechner ohne Internet, Datenübergabe nur über verschlüsselte USB-Datenträger.
+- **Speicher verschlüsseln:** LUKS-Vollverschlüsselung mit AES-256 und starker Passphrase. Schützt die Daten, wenn das ausgeschaltete Gerät gestohlen wird.
+- **Netzwerk isolieren:** Eigenes VLAN hinter einem VPN mit MFA oder ein vollständig getrennter Rechner mit Zugriff nur am Terminal.
+- **Audit-Logs:** Jede Anfrage protokollieren: Zeitstempel, Benutzer-ID, Dokument-Hash (kein Klartext), Antwortlänge, Modell. Logs auf einem separaten verschlüsselten Syslog-Server speichern.
+- **Zugriffskontrolle:** Rollenbasiert (Ärzte, Administratoren, Forschende), MFA, keine geteilten Passwörter, Konten beim Ausscheiden sperren.
+- **Aufbewahrung:** Von HIPAA verlangte Dokumentation 6 Jahre aufbewahren (45 CFR 164.316). Für rohe Inferenz-Logs gibt HIPAA keine Frist vor; legen Sie eine fest und prüfen Sie das Recht des US-Bundesstaats.
+- **Business Associate Agreement (BAA):** Gilt für Anbieter, die PHI für Sie verarbeiten. Bei heruntergeladenen Open-Weight-Modellen gibt es keinen Anbieter; dokumentieren Sie die Einhaltung intern.
+- **Sicherheitstests:** Server regelmäßig testen. Der jährliche Penetrationstest steht im HHS-Vorschlag von 2025, nicht in der geltenden Regel.
+- PCI DSS v4.0.1 gilt für jedes System, das Karteninhaberdaten speichert, verarbeitet oder überträgt; laut PCI Security Standards Council gilt das auch für KI-Systeme im Geltungsbereich.
+- **Keine vollständigen Kartennummern in Prompts.** Nutzen Sie Tokens oder gekürzte Nummern. So lässt sich der LLM-Server leichter außerhalb des PCI-DSS-Geltungsbereichs halten.
+- **Verschlüsseln:** Dateien mit AES-256, Netzwerkverkehr mit TLS 1.3. Kartendaten vor dem Verlassen des Terminals verschlüsseln.
+- **Netzwerk segmentieren:** LLM-Server in eigenes VLAN mit Firewall-Regeln, ohne Internet- und Firmennetzzugang.
+- **Schlüsselverwaltung:** Schlüssel getrennt vom LLM-Server aufbewahren; ein Hardware-Sicherheitsmodul (HSM) ist eine Möglichkeit.
+- **Protokollierung und Überwachung:** Echtzeit-Warnungen bei Dateizugriffen, Anmeldeversuchen und Datenabfluss, angebunden an ein SIEM (Splunk, ELK).
+- **Scans und Tests:** Für Systeme im Geltungsbereich alle drei Monate interne und externe Schwachstellenscans, mindestens jährlich Penetrationstests, kritische Lücken innerhalb eines Monats schließen.
+- **Software ist kein Zahlungsdienstleister:** Ollama und vLLM sind Software, die Sie selbst betreiben. Die Konformität des Deployments bleibt Ihre Verantwortung.
+- Air-Gapped-Bereitstellung: die strengste Variante
+- Die strengste Variante: Der Rechner hat keinerlei Netzwerkverbindung.
+- **Physische Isolation:** Server in einem abgeschlossenen Raum, kein Netzwerkkabel, WLAN und Bluetooth im BIOS deaktiviert.
+- **Modelle laden:** Auf einem verbundenen Rechner herunterladen und per verschlüsseltem USB-Datenträger (GPG, AES-256) übertragen.
+- **Daten hinein:** Dokumente per verschlüsseltem USB-Datenträger übergeben und vor der Verarbeitung auf Schadsoftware prüfen.
+- **Inferenz:** LLM lokal ausführen (Ollama, vLLM), Ausgabe auf USB speichern, keine Netzwerkaufrufe.
+- **Daten hinaus:** Verschlüsselten Datenträger zurückgeben und auf einem getrennten, unkritischen Rechner entschlüsseln; nach Prüfung sicher löschen oder vernichten.
+- **Abwägung:** Die manuelle USB-Übergabe kostet Minuten, dafür entfällt der Angriffsweg über das Netzwerk. Physischer Zugriff und Wechseldatenträger bleiben Risiken.
+- **Einsatzfälle:** Juristische Dokumentenprüfung, Auswertung medizinischer Unterlagen, Stapelverarbeitung. Für viele Praxen und KMU reicht eine Netzwerksegmentierung mit VLAN und Firewall.
+- EU, DSGVO, BDSG und KI-Verordnung
+- DSGVO und KI-Verordnung (Verordnung (EU) 2024/1689) können nebeneinander gelten und verlangen unterschiedliche Prüfungen. Dieser Abschnitt ist eine allgemeine Information und keine Rechtsberatung; lassen Sie Ihren Fall von einer qualifizierten Stelle prüfen.
+- **DSGVO Art. 32 (Sicherheit):** Dem Risiko angemessene Maßnahmen wie Pseudonymisierung, Verschlüsselung, Vertraulichkeit, Integrität, Belastbarkeit und regelmäßige Prüfung. Lokale Inferenz erspart die Übermittlung an den Modellanbieter, erfüllt Art. 32 aber nicht allein.
+- **DSGVO Art. 35 (Folgenabschätzung):** Erforderlich, wenn die Verarbeitung voraussichtlich ein hohes Risiko birgt, etwa umfangreiche Gesundheitsdaten.
+- **DSGVO Art. 17 (Löschung):** Betroffene können Löschung verlangen; Ausnahmen sind etwa gesetzliche Aufbewahrungspflichten. Personenbezogene Daten in Logs, Chatverlauf und Vektorspeichern müssen auffindbar und löschbar sein.
+- **KI-Verordnung:** Die Risikoklasse hängt vom Einsatz ab, nicht vom Standort des Modells. Nach der Verordnung (EU) 2026/1744 gelten die Hochrisiko-Pflichten ab dem 2. Dezember 2027 für Anwendungen nach Anhang III und ab dem 2. August 2028 für KI in regulierten Produkten wie Medizinprodukten.
+- **Inhalt der Folgenabschätzung:** Verarbeitung und Zweck beschreiben, Notwendigkeit und Risiken für Betroffene bewerten, Schutzmaßnahmen auflisten (Verschlüsselung, Zugriffskontrolle, Logs, Aufbewahrung).
+- **BDSG:** Ergänzt die DSGVO um nationale Regeln, etwa Schutzmaßnahmen für besondere Datenkategorien (§ 22) und die Benennung eines Datenschutzbeauftragten (§ 38).
+- Empfohlene Modelle und Hardware-Größe
+- GPU der 80-GB-Klasse, z. B. H100
+- OpenAI: läuft in 80 GB; Apache 2.0
+- GPU/gemeinsamer Speicher ab 48 GB
+- 43-GB-Standard-Download in Ollama
+- OpenAI: braucht 16 GB; Apache 2.0
+- 15-GB-Download; Platz für Kontext
+- Wählen Sie Modelle nach Compliance-Anforderungen und Größe der Infrastruktur.
+- Lokales LLM vs. Cloud-API im Vergleich
+- Prompts bleiben auf Ihrem Rechner, wenn Cloud-Funktionen aus sind. Datenträger, Netz und Zugriffe sichern Sie.
+- Daten gehen an Anbieterserver. Geschäfts-APIs schließen Training oft standardmäßig aus; prüfen Sie die Speicherdauer.
+- Kein Modellanbieter ist Auftragsverarbeiter. Maßnahmen, Rechtsgrundlage, Logs und ggf. Folgenabschätzung bleiben bei Ihnen.
+- Erfordert BAA (HIPAA) oder Vertrag nach Art. 28 DSGVO, dazu Transfergarantien, wenn Daten den EWR verlassen.
+- Hardware vorab, danach Strom und Administration. Keine Gebühr pro Token.
+- Geringe Anfangskosten. Abrechnung pro Token oder Nutzer, wächst mit der Nutzung.
+- Eine Panne auf dem eigenen Server liegt in Ihrer Verantwortung.
+- Pflichten werden vertraglich geteilt; Sie bleiben Verantwortlicher bzw. Covered Entity.
+- Direkter Vergleich der beiden Betriebsmodelle.
+- Wenn der Betrieb im eigenen Haus zu einschränkend ist, sind [EU-Cloud-GPU-Anbieter mit DSGVO-Bedingungen →](/de/local-llms/eu-cloud-gpu-gdpr-2026) ein Mittelweg für mehr Skalierung.
+- So prüfen Sie den Datenschutz Ihrer lokalen KI
+- Ein Datenschutz-Audit für lokale KI prüft, wohin Prompts, Dateien und Logs gehen, nicht nur, wo das Modell läuft. Die Schritte beruhen auf der Herstellerdokumentation; PromptQuorum hat diese Werkzeuge nicht mit einem Netzwerkmitschnitt getestet.
+- **Datenwege auflisten:** Prompts, hochgeladene Dateien, Chatverlauf, Embeddings, Logs, Backups und angebundene Werkzeuge.
+- **Cloud-Funktionen abschalten:** Ollama bietet zwei Schalter: die Variable `OLLAMA_NO_CLOUD=1` oder den Eintrag `"disable_ollama_cloud": true` in der Datei `~/.ollama/server.json`. Einen setzen, neu starten und im Log "Ollama cloud disabled: true" suchen. Siehe [Ollama-FAQ](https://docs.ollama.com/f
+- **Lauschadresse prüfen:** Ollama bindet standardmäßig an 127.0.0.1:11434. `OLLAMA_HOST` auf 0.0.0.0 öffnet den Dienst ins Netz, und die lokale API verlangt keine Anmeldung.
+- **Gespeicherten Verlauf prüfen:** `ollama run` führt einen Prompt-Verlauf, sofern nicht `OLLAMA_NOHISTORY=1` gesetzt ist. Desktop-Apps und Weboberflächen speichern Chats auf der Platte; verschlüsseln Sie diese.
+- **Verbindungen der Apps prüfen:** [LM Studio](https://lmstudio.ai/docs/app/offline) gibt an, dass Chat-Eingaben das Gerät nicht verlassen, sucht aber online nach Updates. In [Open WebUI](https://docs.openwebui.com/reference/env-configuration) stoppt `OFFLINE_MODE` Updates und Downloads, nicht extern
+- **Ausgehenden Verkehr beobachten:** Ausgehende Verbindungen standardmäßig blockieren, einen Test-Prompt mit Markierung senden und Firewall- oder Paketmitschnitte auswerten.
+- **Festhalten und wiederholen:** Versionen, Einstellungen und Ergebnisse notieren und nach Updates erneut prüfen.
+- Audit-Logging und Data Governance
+- **Was protokollieren:** Jede Anfrage (Zeitstempel, Benutzer, Prompt-Hash, Antwortlänge, Modellversion), Dateizugriffe, An- und Abmeldungen (IP, MFA-Status).
+- **Wo speichern:** Verschlüsselter Syslog-Server auf separater Hardware, damit eine Panne nicht auch die Logs trifft.
+- **Manipulationsschutz:** Signierte Logs (SHA-256, Admin-Schlüssel), Speicher, an den nur angehängt werden kann (z. B. WORM).
+- **Werkzeuge:** ELK Stack (Elasticsearch/Logstash/Kibana) oder Splunk zur Sammlung und Suche.
+- **Aufbewahrung:** PCI-DSS-Anforderung 10.5.1 verlangt für Systeme im Geltungsbereich mindestens 12 Monate Audit-Logs, die letzten 3 Monate sofort verfügbar. HIPAA-Dokumentation: 6 Jahre. Die DSGVO erlaubt keine Speicherung länger als erforderlich.
+- **Beispiel für Prüfintervalle:** Monatliche Stichproben der Logs, vierteljährliche Rückverfolgung ausgewählter Anfragen und jährliche unabhängige Prüfung.
+- Häufige Compliance-Fehler
+- **Cloud-Chatbot für Patientendaten ohne BAA.** Das verstößt gegen HIPAA. Zivilstrafen reichen je nach Verschuldensstufe von $145 bis $2,190,294 pro Verstoß (inflationsangepasste Werte 2025, 2026 weiter angewendet).
+- **Air-Gapped-Server hinter offener Tür.** Netzwerktrennung hilft nicht, wenn jeder an den Rechner herankommt oder ein Laufwerk anstecken kann.
+- **Logs auf demselben Server wie die Daten.** Wer den Server übernimmt, kann auch den Audit-Trail ändern. Trennen Sie das Log-System.
+- **Unverschlüsselte Datenübergabe.** Ein verlorener USB-Stick oder ein geteiltes Netz legt Patientenakten offen. Dateien verschlüsseln (z. B. GPG) und Prüfsummen vergleichen.
+- **BAA für Open-Source-Modelle suchen.** Für heruntergeladene Modelle gibt es keinen Anbieter, der unterschreibt. Dokumentieren Sie stattdessen intern (Logs, Risikobewertung, Folgenabschätzung).
+- **Keine Löschfristen.** Legen Sie für jedes Log und Dokument eine Frist fest und automatisieren Sie das Löschen.
+- **Cloud-Funktionen oder Telemetrie bleiben an.** Eine "lokale" App kann weiter Cloud-Modelle, Websuche oder Update-Prüfungen nutzen. Abschalten und ausgehenden Verkehr prüfen.
+- **Unverschlüsselte Backups.** Alle Backups verschlüsseln und die Wiederherstellung testen.
+- **Veraltete Software.** Ollama, vLLM, Betriebssystem und GPU-Treiber nach Plan aktualisieren.
+- **Keine Testumgebung.** Das Setup mit Testdaten erproben, bevor echte Daten hineinkommen.
+- Darf ich Cloud-LLMs mit regulierten Daten nutzen, wenn ich personenbezogene Daten hashe?
+- Durch Hashen allein nicht. Gehashte Einzelfelder anonymisieren keinen Freitext. HIPAA verlangt zur De-Identifizierung Safe Harbor oder ein Expertengutachten (45 CFR 164.514), und pseudonymisierte Daten bleiben nach DSGVO personenbezogen. Mit BAA oder Auftragsverarbeitungsvertrag kann ein Cloud-Diens
+- Brauche ich ein BAA für Llama- oder Mistral-Modelle?
+- Nein. Bei heruntergeladenen Modellen gibt es keinen Anbieter, der ein BAA unterzeichnet. Dokumentieren Sie intern: Risikobewertung, Verarbeitungsabläufe, Audit-Logs, Löschfristen. Ein BAA brauchen Sie, wenn ein Anbieter PHI für Sie verarbeitet.
+- Ist Air-Gapping für HIPAA übertrieben?
+- HIPAA schreibt kein Air-Gapping vor. Erwägen Sie es für besonders sensible Daten, etwa genetische oder psychiatrische. Sonst ist ein segmentiertes lokales Netz mit VPN, MFA und Logging ein übliches Design.
+- Wie gehe ich sicher mit dem Ausscheiden von Mitarbeitenden um?
+- Konten und VPN am selben Tag sperren, aus Zugriffslisten entfernen, protokollierte Anfragen nach Richtlinie prüfen, Datenexporte kontrollieren und die Aufzeichnungen nach Löschkonzept aufbewahren.
+- Kann ich lokale LLMs für die juristische Beweissichtung (E-Discovery) nutzen?
+- Ja, unter anwaltlicher Aufsicht. Lokale Verarbeitung vermeidet die Weitergabe an einen Modellanbieter, doch Verschwiegenheit und E-Discovery-Pflichten (z. B. FRCP 34) hängen von Ihren Abläufen ab. Dokumentieren Sie Beweiskette und Zugriffe.
+- Was tun bei einer Kompromittierung des lokalen Servers?
+- Server isolieren, Logs sichern und untersuchen. Festplattenverschlüsselung schützt eine gestohlene, ausgeschaltete Platte, nicht einen laufenden kompromittierten Server. Nach DSGVO meldepflichtige Pannen innerhalb von 72 Stunden an die Aufsichtsbehörde melden (Art. 33). HIPAA verlangt die Benachrich
+- Ist lokale Inferenz langsamer als Cloud-APIs?
+- Das hängt von GPU, Modellgröße und Nutzerzahl ab; messen Sie mit eigenen Prompts. Stapelverarbeitung wie Dokumentenprüfung verträgt langsamere Antworten besser als Live-Chat.
+- Darf ich Ausgaben des lokalen LLM in der Cloud speichern?
+- Nur wenn Sie vor dem Upload mit eigenen Schlüsseln verschlüsseln. Bei serverseitiger Verschlüsselung kann das System des Anbieters entschlüsseln. Prüfen Sie BAA bzw. Vertrag und Anforderungen an den Speicherort.
+- Wie prüfe ich den Datenschutz meiner lokalen KI?
+- Listen Sie auf, wo Prompts und Dateien gespeichert oder gesendet werden, schalten Sie Cloud-Funktionen und Telemetrie ab, binden Sie den Server an localhost, verschlüsseln Sie Datenträger und Backups und beobachten Sie den ausgehenden Verkehr bei einem Test-Prompt. Nach Updates wiederholen.
+- Was kostet der Betrieb eines lokalen LLM?
+- Es fällt keine Gebühr pro Token an. Sie bezahlen Hardware, Strom und Administration. Die Höhe hängt vor allem davon ab, welche GPU oder wie viel Speicher das Modell braucht; bestimmen Sie deshalb zuerst das Modell.
+- Welches Modell eignet sich für medizinische Daten?
+- Llama 3.3 70B oder gpt-oss-120b sind mögliche Optionen für medizinische Texte. PromptQuorum hat sie nicht für den klinischen Einsatz getestet. Prüfen Sie Ergebnisse an eigenen Fällen und lassen Sie Fachpersonal entscheiden.
+- Ist die kommerzielle Nutzung von Open-Weight-Modellen erlaubt?
+- Oft ja, aber lesen Sie jede Lizenz. gpt-oss und Mistral Small 3.2 stehen unter Apache 2.0. Llama 3.3 nutzt die Llama Community License mit Zusatzbedingungen, auch für Dienste mit mehr als 700 Millionen monatlich aktiven Nutzern.
+- Läuft ein lokales LLM auf Mac oder Laptop?
+- Ja, bei genügend Speicher. Ein Gerät mit 16 GB eignet sich für kleine Modelle. Der Standard-Download von Llama 3.3 70B ist 43 GB groß; planen Sie mindestens 64 GB gemeinsamen Speicher ein.
+- Was unterscheidet "offline" von "Air-Gapped"?
+- Ein Offline-Rechner hat kein Internet, kann aber noch im lokalen Netz hängen. Ein Air-Gapped-Rechner hat keine Netzwerkverbindung zu anderen Systemen; Daten wandern nur über Wechseldatenträger.
+- Brauche ich für ein lokales LLM einen Datenschutzbeauftragten?
+- Das entscheidet nicht das Modell. Art. 37 DSGVO verlangt ihn für bestimmte Organisationen, etwa bei umfangreicher Verarbeitung von Gesundheitsdaten. § 38 BDSG nennt zusätzliche Fälle, z. B. wenn in der Regel mindestens 20 Personen ständig personenbezogene Daten automatisiert verarbeiten.
+- Kann ein lokales LLM sensible Daten in Antworten preisgeben?
+- Ja. Ein Modell kann Text aus Kontext oder Training wiederholen, und ein Retrieval-System kann Dokumente zeigen, die ein Nutzer nicht sehen darf. Regeln Sie den Zugriff beim Retrieval, filtern Sie Ausgaben und prüfen Sie kritische Antworten.
+- [Lokales LLM für Teams einrichten](/de/local-llms/local-llm-setup-for-teams)
+- [Sicherer Offline-Workflow mit lokalem LLM](/de/local-llms/secure-offline-local-llm-workflow)
+- [Air-Gapped-LLM im eigenen Haus](/de/local-llms/on-prem-air-gapped-local-llm)
+- [Warum Unternehmen lokale LLMs nutzen](/de/local-llms/why-enterprises-use-local-llms)
+- [Compliance im Unternehmen mit lokalen LLMs](/de/local-llms/enterprise-compliance-local-llms)
+- [Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide)
+- [Wie viel VRAM braucht ein lokales LLM?](/de/local-llms/how-much-vram-local-llm)
+- [HHS: HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316: Aufbewahrung der Dokumentation](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404: Benachrichtigung bei Datenpannen](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal: Höhe der Zivilstrafen](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC: KI-Grundsätze für Zahlungsumgebungen](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [PCI-SSC-Dokumentenbibliothek: PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [DSGVO, Verordnung (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [KI-Verordnung (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [Verordnung (EU) 2026/1744 zur Änderung der KI-Verordnung](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [Bundesdatenschutzgesetz (BDSG)](https://www.gesetze-im-internet.de/bdsg_2018/)
+- [OpenAI: gpt-oss-Modelle](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama: Llama 3.3](https://ollama.com/library/llama3.3)
+- **로컬 LLM은 의료 기록, 금융 문서, 법률 서류를 자체 하드웨어에서 처리하므로 모델 공급업체로 전송되지 않습니다.** HIPAA, PCI DSS 또는 변호사 비밀유지 의무를 지는 팀은 로컬 또는 에어갭 추론을 검토하곤 합니다. 이 가이드는 구성, 감사 로깅, 법적 의무, 그리고 아무것도 기기 밖으로 나가지 않는지 확인하는 방법을 다룹니다.
+- 민감 데이터용 로컬 LLM: HIPAA, PCI DSS, 비밀유지와 GDPR 의무, 에어갭 구성, 감사 로그, 내 장비의 데이터 프라이버시 감사 체크리스트.
+- **로컬 LLM은 의료 기록, 금융 문서, 법률 서류를 자체 하드웨어에서 처리하므로 모델 공급업체로 전송되지 않습니다.**
+- 로컬 LLM은 의료 기록, 금융 파일, 법률 서류 같은 프롬프트와 문서를 자체 하드웨어에 보관하므로, HIPAA, PCI DSS 또는 비밀유지 의무가 있는 팀은 로컬 또는 에어갭 추론을 검토합니다.
+- 의료 기록, 금융 데이터, 비밀 법률 문서를 클라우드 AI API로 보내면 제3자가 처리하게 되므로 계약(BAA 또는 데이터 처리 계약)과 검토가 필요합니다. 내 기기에서 실행하는 모델은 클라우드 기능과 텔레메트리를 끄면 모델 공급업체에 아무것도 보내지 않습니다. 감사 로그가 이를 입증하는 데 도움이 됩니다.
+- **HIPAA(의료):** 환자 데이터는 Business Associate Agreement가 있어야 공급업체에 전달할 수 있습니다. 로컬 LLM은 모델 공급업체가 필요 없지만 접근 통제, 암호화, 로그는 여전히 필요합니다.
+- **PCI DSS(결제 카드):** 전체 카드 번호(PAN)는 프롬프트에 넣지 마십시오. 카드 데이터를 받는 시스템은 로컬 LLM 서버를 포함해 PCI DSS 범위에 들어갑니다.
+- **법률(비밀유지):** 변호사는 생성형 AI를 사용할 때 비밀유지 의무를 집니다(ABA Formal Opinion 512). 로컬 구성은 의뢰인 파일을 사무소의 통제 아래 둡니다.
+- **구성:** 격리된 Linux 서버에서 Ollama 또는 vLLM을 실행하고 디스크를 암호화(LUKS)하며 감사 로그를 남기고, 가장 민감한 작업은 인터넷 없이 수행합니다.
+- **EU/GDPR:** 제32조 보안 조치, 위험이 높으면 제35조 영향 평가, EU AI Act 위험 검토가 필요합니다. 로컬 실행만으로 준수가 되지는 않습니다.
+- **클라우드 API와 비교:** 클라우드는 공급업체 계약과 보존 설정이 필요합니다. 로컬은 보안 전체가 사용자의 책임입니다.
+- 데이터 흐름: 클라우드 API는 데이터를 공급업체로 보내므로 BAA나 데이터 처리 계약이 필요합니다. 로컬 LLM은 데이터를 내 기기에 두며, 그 기기의 보안은 직접 책임져야 합니다.
+- **클라우드 API(ChatGPT, Claude, Gemini)에 규제 데이터를 보내기 전에는 계약과 검토가 필요합니다:**
+- - 계약: PHI에는 BAA, GDPR상 개인정보에는 처리 위탁 계약(제28조)이 필요합니다.
+- - 약관: 주요 공급업체는 기업용 API 데이터를 기본적으로 학습에 사용하지 않는다고 밝히지만, 보존 기간과 적용 기능은 요금제마다 다릅니다.
+- - 의존성: 공급업체의 장애, 약관 변경, 유출은 사용자에게도 영향을 줍니다.
+- - 프롬프트를 모델 공급업체로 보내지 않습니다. 에어갭 기기에는 네트워크 경로 자체가 없습니다.
+- - 직접 설계하고 저장하며 관리하는 감사 추적.
+- - 하드웨어 구매 후 토큰당 요금이 없습니다. 전기료와 관리 비용은 남습니다.
+- 보호 건강 정보(PHI)에는 HIPAA Security Rule의 보호 조치가 필요합니다. 45 CFR 164.312는 접근 통제, 감사 통제, 무결성, 인증, 전송 보안을 다루며 암호화는 "addressable" 사양입니다. HHS는 2025년 1월 더 엄격한 규칙을 제안했으며 아직 확정되지 않았습니다.
+- **스토리지 암호화:** LUKS 전체 디스크 암호화(AES-256)와 강한 암호 문구를 사용합니다. 전원이 꺼진 장비가 도난당해도 데이터를 보호합니다.
+- **네트워크 격리:** MFA VPN 뒤의 전용 VLAN 또는 터미널에서만 접근하는 완전한 에어갭 기기를 사용합니다.
+- **보존 정책:** HIPAA가 요구하는 문서는 6년간 보존합니다(45 CFR 164.316). 원시 추론 로그의 보존 기간은 HIPAA에 정해져 있지 않으므로 정책으로 정하고 주법도 확인하십시오.
+- **Business Associate Agreement(BAA):** PHI를 대신 처리하는 공급업체에 적용됩니다. 내려받은 오픈 웨이트 모델에는 공급업체가 없으므로 내부적으로 준수 사항을 문서화합니다.
+- **보안 테스트:** 서버를 정기적으로 점검합니다. 연 1회 침투 테스트는 2025년 HHS 제안에 있는 내용이며 현행 규칙의 요건은 아닙니다.
+- PCI DSS v4.0.1은 카드 소유자 데이터를 저장, 처리, 전송하는 모든 시스템에 적용되며, PCI Security Standards Council은 범위 내 AI 시스템도 마찬가지라고 안내합니다.
+- **프롬프트에 전체 카드 번호를 넣지 않습니다.** 토큰이나 잘라낸 번호를 사용하면 LLM 서버를 PCI DSS 범위 밖으로 유지하기가 쉬워집니다.
+- **키 관리:** 암호화 키는 LLM 서버와 분리해 보관합니다. 하드웨어 보안 모듈(HSM)도 선택지입니다.
+- **스캔과 테스트:** 범위 내 시스템은 3개월마다 내부 및 외부 취약점 스캔, 최소 연 1회 침투 테스트를 실시하고 치명적 결함은 한 달 안에 패치합니다.
+- **소프트웨어는 결제 사업자가 아닙니다:** Ollama와 vLLM은 직접 실행하는 소프트웨어이며 결제 서비스 제공자가 아닙니다. 배포 환경의 준수 책임은 사용자에게 있습니다.
+- 가장 엄격한 방식: 기기에 어떤 네트워크 연결도 없습니다.
+- **트레이드오프:** USB 수동 전송은 몇 분이 걸리지만 네트워크 공격 경로를 없앱니다. 물리적 접근과 이동식 매체의 위험은 남습니다.
+- GDPR과 EU AI Act(규정 (EU) 2024/1689)는 함께 적용될 수 있으며 서로 다른 평가를 요구합니다. 이 섹션은 일반 정보이며 법률 자문이 아닙니다. 구체적인 사안은 자격 있는 전문가의 검토를 받으세요.
+- **GDPR 제32조(보안):** 가명처리, 암호화, 기밀성, 무결성, 복원력, 정기 점검 등 위험에 맞는 조치를 적용합니다. 로컬 추론은 모델 공급업체로의 전송을 없애지만 그것만으로 제32조를 충족하지는 않습니다.
+- **GDPR 제35조(영향 평가):** 대규모 건강 데이터 처리처럼 높은 위험이 예상되는 처리에는 DPIA가 필요합니다.
+- **GDPR 제17조(삭제권):** 개인은 삭제를 요청할 수 있으며 법정 보존 의무 같은 예외가 있습니다. 로그, 대화 기록, 벡터 저장소의 개인정보를 찾아 삭제할 수 있어야 합니다.
+- **EU AI Act:** 위험 등급은 실행 위치가 아니라 용도로 정해집니다. 규정 (EU) 2026/1744에 따라 고위험 의무는 Annex III 용도는 2027년 12월 2일부터, 의료기기 등 규제 제품의 AI는 2028년 8월 2일부터 적용됩니다.
+- **DPIA 내용:** 처리와 목적을 설명하고 필요성과 개인에 대한 위험을 평가하며 보호 조치(암호화, 접근 통제, 로그, 보존)를 정리합니다.
+- **독일 BDSG:** 특수 범주 데이터 보호 조치(§ 22), 데이터 보호 책임자 지정 요건(§ 38) 등 국내 규정을 GDPR에 더합니다.
+- OpenAI: 80 GB에서 실행; Apache 2.0
+- OpenAI: 16 GB 필요; Apache 2.0
+- 클라우드 기능을 끄면 프롬프트가 내 기기에 남습니다. 디스크, 네트워크, 권한은 직접 보호합니다.
+- 데이터가 공급업체 서버로 갑니다. 기업용 API는 기본적으로 학습에서 제외하는 경우가 많으며 보존 기간을 확인하십시오.
+- 모델 공급업체가 수탁자가 되지 않습니다. 통제, 법적 근거, 로그, 필요한 경우 DPIA는 사용자 몫입니다.
+- BAA(HIPAA) 또는 GDPR 제28조 계약이 필요하며, EEA 밖으로 이전하면 보호 장치도 필요합니다.
+- 초기 하드웨어 비용 후 전기료와 관리비. 토큰 요금은 없습니다.
+- 초기 비용이 적습니다. 토큰 또는 사용자 단위 과금이라 사용량에 따라 늘어납니다.
+- 의무는 계약으로 나누지만 컨트롤러 또는 적용 대상 기관의 책임은 남습니다.
+- 온프레미스가 너무 제한적이면 [GDPR 조건을 갖춘 EU 클라우드 GPU 제공업체 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)가 확장이 필요할 때의 절충안입니다.
+- 로컬 AI 프라이버시 감사는 모델이 어디서 실행되는지뿐 아니라 프롬프트, 파일, 로그가 어디로 가는지 확인합니다. 아래 단계는 각 소프트웨어의 공식 문서를 바탕으로 하며, PromptQuorum은 이 도구들을 네트워크 캡처로 시험하지 않았습니다.
+- **데이터 경로 정리:** 프롬프트, 업로드 파일, 대화 기록, 임베딩, 로그, 백업, 연결된 도구.
+- **클라우드 기능 끄기:** Ollama에서 `OLLAMA_NO_CLOUD=1`(또는 `~/.ollama/server.json`에 `"disable_ollama_cloud": true`)을 설정하고 재시작한 뒤 로그에서 "Ollama cloud disabled: true"를 확인합니다. [Ollama FAQ](https://docs.ollama.com/faq) 참고.
+- **수신 주소 확인:** Ollama는 기본적으로 127.0.0.1:11434에 바인딩합니다. `OLLAMA_HOST`를 0.0.0.0으로 하면 네트워크에 공개되며 로컬 API는 로그인을 요구하지 않습니다.
+- **저장된 기록 확인:** `ollama run`은 `OLLAMA_NOHISTORY=1`이 아니면 프롬프트 기록을 남깁니다. 데스크톱 앱과 웹 화면은 대화를 디스크에 저장하므로 디스크를 암호화하십시오.
+- **앱 통신 확인:** [LM Studio](https://lmstudio.ai/docs/app/offline)는 입력 내용이 기기를 벗어나지 않는다고 밝히지만 업데이트는 온라인으로 확인합니다. [Open WebUI](https://docs.openwebui.com/reference/env-configuration)의 `OFFLINE_MODE`는 업데이트와 다운로드를 막지만 외부 모델 API나 웹 검색은 막지 않습니다.
+- **외부 통신 관찰:** 외부 연결을 기본 차단하고 표식을 넣은 테스트 프롬프트를 보낸 뒤 방화벽 로그나 패킷 캡처를 확인합니다.
+- **기록하고 반복:** 버전, 설정, 결과를 기록하고 업데이트 후 다시 감사합니다.
+- **도구:** 수집과 검색에는 ELK Stack(Elasticsearch/Logstash/Kibana) 또는 Splunk를 사용합니다.
+- **보존 정책:** PCI DSS 요건 10.5.1은 범위 내 시스템의 감사 로그를 12개월 이상 보존하고 최근 3개월은 즉시 조회할 수 있도록 요구합니다. HIPAA 필수 문서는 6년. GDPR은 필요 이상 보관을 허용하지 않습니다.
+- **점검 주기 예시:** 월별 로그 표본 점검, 분기별 샘플 쿼리 추적, 연 1회 독립 평가.
+- **BAA 없이 클라우드 챗봇에 환자 데이터 입력.** HIPAA 위반입니다. 민사 제재금은 과실 등급에 따라 위반당 $145에서 $2,190,294입니다(2025년 물가 조정액, 2026년에도 적용).
+- **잠기지 않은 방의 에어갭 서버.** 누구나 기기에 접근해 드라이브를 꽂을 수 있다면 네트워크 격리는 소용이 없습니다.
+- **데이터와 같은 서버에 로그 저장.** 그 서버를 침해한 사람은 감사 추적도 바꿀 수 있습니다. 로그 시스템을 분리하십시오.
+- **암호화하지 않은 데이터 전송.** 분실한 USB나 공유 네트워크로 의료 기록이 노출됩니다. 파일을 암호화(예: GPG)하고 체크섬을 확인하십시오.
+- **보존 일정 없음.** 각 로그와 문서의 보관 기간을 정하고 삭제를 자동화하십시오.
+- **클라우드 기능이나 텔레메트리를 켜 둠.** "로컬" 앱도 클라우드 모델, 웹 검색, 업데이트 확인을 사용할 수 있습니다. 끄고 외부 통신을 확인하십시오.
+- **암호화하지 않은 백업.** 모든 백업을 암호화하고 복원을 테스트하십시오.
+- **오래된 소프트웨어.** Ollama, vLLM, 운영체제, GPU 드라이버를 일정에 따라 패치하십시오.
+- **테스트 환경 없음.** 실제 기록을 넣기 전에 가상 데이터로 시험하십시오.
+- 해시만으로는 안 됩니다. 일부 필드를 해시해도 자유 텍스트는 비식별화되지 않습니다. HIPAA 비식별화에는 Safe Harbor 또는 전문가 판정이 필요하고(45 CFR 164.514), 가명정보는 GDPR상 여전히 개인정보입니다. BAA나 처리 계약이 있으면 클라우드 이용이 적법할 수 있으며, 없으면 로컬에 두십시오.
+- HIPAA는 에어갭을 요구하지 않습니다. 유전 정보나 정신과 기록처럼 가장 민감한 데이터라면 고려하십시오. 그 외에는 VPN, MFA, 로깅을 갖춘 분리된 로컬 네트워크가 일반적입니다.
+- 당일에 계정과 VPN을 비활성화하고 접근 목록에서 삭제하며, 정책에 따라 쿼리 로그를 검토하고 데이터 반출을 확인한 뒤 보존 일정에 따라 기록을 보관합니다.
+- 변호사의 감독이 있으면 가능합니다. 로컬 처리는 모델 공급업체와의 파일 공유를 피하지만, 비밀유지 특권과 전자증거개시(FRCP 34 등) 의무는 절차에 달려 있습니다. 보관 연속성과 접근 기록을 문서화하십시오.
+- 서버를 격리하고 로그를 보존한 뒤 조사합니다. 디스크 암호화는 도난당한 꺼진 디스크를 보호하지만 실행 중에 침해된 서버는 보호하지 못합니다. GDPR상 필요한 경우 72시간 안에 감독기관에 통지합니다(제33조). HIPAA는 부당한 지체 없이 60일 이내에 개인에게 알리도록 요구합니다(45 CFR 164.404).
+- GPU, 모델 크기, 사용자 수에 따라 다르므로 자신의 프롬프트로 측정하십시오. 문서 검토 같은 일괄 작업은 실시간 채팅보다 느린 응답을 더 잘 견딥니다.
+- 직접 보유한 키로 업로드 전에 암호화하는 경우에만 가능합니다. 서버 측 암호화는 제공업체 시스템이 복호화할 수 있습니다. BAA나 계약, 데이터 상주 요건을 확인하십시오.
+- 로컬 AI의 데이터 프라이버시는 어떻게 감사합니까?
+- 프롬프트와 파일이 저장되거나 전송되는 곳을 정리하고, 클라우드 기능과 텔레메트리를 끄고, 서버를 localhost로 제한하며, 디스크와 백업을 암호화한 뒤 테스트 프롬프트를 보내면서 외부 통신을 관찰합니다. 업데이트 후 반복합니다.
+- 토큰당 요금은 없습니다. 하드웨어, 전기료, 관리 시간이 듭니다. 금액은 주로 모델에 필요한 GPU나 메모리에 달려 있으므로 모델부터 정하십시오.
+- 의료 데이터에는 어떤 모델을 사용해야 합니까?
+- Llama 3.3 70B 또는 gpt-oss-120b가 의료 텍스트용 후보입니다. PromptQuorum은 임상 용도로 시험하지 않았습니다. 자체 사례로 검증하고 의료진이 판단하게 하십시오.
+- 오픈 웨이트 모델을 상업적으로 사용할 수 있습니까?
+- 대체로 가능하지만 라이선스를 각각 확인하십시오. gpt-oss와 Mistral Small 3.2는 Apache 2.0입니다. Llama 3.3은 Llama Community License이며 월간 사용자 7억 명 초과 서비스 등에 추가 조건이 있습니다.
+- Mac이나 노트북에서 로컬 LLM을 실행할 수 있습니까?
+- 메모리가 충분하면 가능합니다. 16 GB 기기는 소형 모델에 적합합니다. Llama 3.3 70B 기본 다운로드는 43 GB이므로 통합 메모리 64 GB 이상을 고려하십시오.
+- 오프라인 기기는 인터넷이 없지만 로컬 네트워크에는 연결될 수 있습니다. 에어갭 기기는 다른 시스템과 네트워크 연결이 없으며 데이터는 이동식 매체로만 옮깁니다.
+- 로컬 LLM에 데이터 보호 책임자가 필요합니까?
+- 모델이 결정하는 문제가 아닙니다. GDPR 제37조는 대규모 건강 데이터 처리 등 특정 조직에 지정을 요구합니다. 독일 § 38 BDSG는 통상 20명 이상이 개인정보를 처리하는 경우 등을 추가합니다.
+- 로컬 LLM이 답변에서 민감 정보를 유출할 수 있습니까?
+- 가능합니다. 모델은 컨텍스트나 학습 데이터의 문장을 반복할 수 있고, 검색 시스템은 권한 없는 문서를 보여줄 수 있습니다. 검색 권한 통제, 출력 필터, 중요 답변 검토를 적용하십시오.
+- [HHS: HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+- [45 CFR 164.316: 문서 보존](https://www.law.cornell.edu/cfr/text/45/164.316)
+- [45 CFR 164.404: 유출 통지](https://www.law.cornell.edu/cfr/text/45/164.404)
+- [HIPAA Journal: 민사 제재금 금액](https://www.hipaajournal.com/what-are-the-penalties-for-hipaa-violations-7096/)
+- [PCI SSC: 결제 환경의 AI 원칙](https://blog.pcisecuritystandards.org/ai-principles-securing-the-use-of-ai-in-payment-environments)
+- [PCI SSC 문서 라이브러리: PCI DSS v4.0.1](https://www.pcisecuritystandards.org/document_library/)
+- [GDPR, 규정 (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, 규정 (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [AI Act를 개정하는 규정 (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)
+- [독일 연방 데이터보호법 (BDSG)](https://www.gesetze-im-internet.de/englisch_bdsg/)
+- [OpenAI: gpt-oss 모델](https://openai.com/index/introducing-gpt-oss/)
+- [Ollama: Llama 3.3](https://ollama.com/library/llama3.3)

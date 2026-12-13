@@ -1,0 +1,535 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+-  stars, actively receiving commits
+- IBM offers Langflow Desktop and a watsonx Orchestrate integration
+- DataStax removed its hosted Langflow from Astra on 
+-  GitHub stars and active development, unlike the archived Flowise repository
+- The hosted DataStax Langflow was removed from Astra on 
+- ; self-hosting is the standard route
+- Run a current release: several critical security flaws were disclosed and fixed in 2025 and 2026
+-  The latest release at the time of this review is version 1.14.0, published 
+- ; the repository was last updated 
+- This ownership chain matters for longevity in a way it did not for Flowise, which was maintained by a small independent company (FlowiseAI) that shut down its own operations in 2026. 
+- IBM sells support for the open-source project (IBM Elite Support for Langflow), offers IBM Langflow Desktop and connects Langflow flows to watsonx Orchestrate, which gives it a commercial reason to keep funding development.
+- IBM lists an integration that runs Langflow flows in watsonx Orchestrate
+- DataStax removed DataStax Langflow from Astra
+- The MIT-licensed core project stays fully open source and self-hostable regardless of who owns the trademark. The same code runs whether or not you use IBM\'s paid products.
+- Langflow is an open-source (MIT license, github.com/langflow-ai/langflow) low-code platform for building and deploying AI agents and RAG applications through a visual, node-based interface built on Python. Its site tagline is "Drag. Drop. Deploy," and the repository has passed 
+- **Yes — RAG and agent orchestration are Langflow\'s core use cases, not add-ons.** The platform ships dedicated component categories for both, and components for Astra DB, the vector database of DataStax (now part of IBM), are included.
+- The Astra DB component connects to a database that IBM now owns. Langflow also supports other vector stores, so you are not tied to it.
+- For Docker: run `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=YOUR_STRONG_PASSWORD langflowai/langflow:latest`, then open http://localhost:7860 and sign in.
+- For pip/uv: install Python 3.11–3.14, run `uv pip install langflow -U`, set a superuser password in `LANGFLOW_SUPERUSER_PASSWORD`, then start the server with `uv run langflow run`.
+- No. The open-source langflow package on GitHub and PyPI runs without any DataStax or IBM account. You only need an account if you connect a paid service such as Astra DB.
+- The documented minimum is a dual-core CPU and 2 GB RAM; a multi-core CPU and at least 4 GB RAM are recommended. The pip/uv installation requires Python 3.11 through 3.14.
+- Is Langflow Secure Enough to Self-Host?
+- **Only if you keep it updated and locked down.** Langflow runs user-defined Python, so anyone who gets into an instance can do a lot with it.
+- CISA\'s Known Exploited Vulnerabilities catalog lists Langflow flaws added in 2025 and 2026, including unauthenticated remote code execution (CVE-2026-33017, fixed in 1.9.0)
+- A separate critical flaw let attackers obtain a superuser token through the auto-login endpoint (CVE-2026-9103, fixed in 1.13.0)
+- Run the current release and follow the project\'s GitHub security advisories
+- Keep `LANGFLOW_AUTO_LOGIN=false`, set a strong superuser password and an explicit `LANGFLOW_SECRET_KEY`
+- Do not expose the port directly; use a reverse proxy with authentication
+- Code in custom components runs with the server\'s file and network access; isolate the container and do not run untrusted flows
+- PromptQuorum has not run its own security audit of Langflow.
+- Your team already uses (or plans to use) Astra DB or IBM watsonx Orchestrate and wants first-party integration
+- You are wary of a large enterprise vendor eventually steering the roadmap toward its own commercial products (Astra DB, watsonx Orchestrate)
+- The core Langflow package stays MIT-licensed and fully self-hostable without any connection to IBM or DataStax. IBM\'s paid offers, such as IBM Elite Support for Langflow, watsonx Orchestrate and Astra DB, are optional. Langflow does send pseudonymous usage telemetry by default; set `DO_NOT_TRACK=Tr
+- Yes. Version 1.14.0 was released on 
+- , and the repository keeps receiving commits. Flowise, by contrast, is archived.
+- Yes. The open-source langflow package installs via Docker, pip/uv or the Langflow Desktop app and runs on your own hardware. An IBM or DataStax account is only needed for paid services such as Astra DB.
+- A dual-core CPU and 2 GB RAM at minimum; a multi-core CPU and at least 4 GB RAM are recommended. The pip/uv installation path requires Python 3.11 through 3.14.
+- Is there still a hosted DataStax Langflow?
+- No. DataStax removed DataStax Langflow from Astra on 
+-  and pointed users to the open-source project. IBM\'s product page mentions Langflow Cloud as a deployment target; check its current availability with IBM before planning around it.
+- Is Langflow the same as LangChain?
+- No. LangChain is a code framework; Langflow is a visual builder on top of it, where you connect components on a canvas and can still edit them in Python. LangGraph is the related LangChain project for agent workflows modeled as graphs.
+- How much does Langflow cost?
+- The open-source software and Langflow Desktop are free to download. You still pay for your own hardware or server and for any paid model API or managed database you connect. A local model through Ollama avoids per-request model fees.
+- Is Langflow safe to expose to the internet?
+- Not without protection. Several critical flaws, including remote code execution, were disclosed in 2025 and 2026, and CISA lists Langflow flaws as actively exploited. Run the current release, keep auto-login off and put Langflow behind an authenticated reverse proxy.
+- What is IBM Langflow Desktop?
+- It is the desktop app IBM lists for local development and prototyping on macOS and Windows, with support for local models. It lacks the Shareable Playground and Voice Mode of the server version.
+- Does self-hosting Langflow settle data protection questions?
+- No. Self-hosting keeps flows and files on your infrastructure, but data still leaves it if a flow calls a cloud model or a managed database, and telemetry is on unless you disable it. Review your obligations with a qualified advisor; this is not legal advice.
+- Is Langflow suitable for a small or mid-size business?
+- It can be, if someone on the team can run a server, apply updates and restrict access. The MIT license allows self-hosting without license fees. IBM sells support separately; PromptQuorum has not tested that service.
+- https://github.com/langflow-ai/langflow/security/advisories
+- Langflow security advisories
+- The project\'s published vulnerabilities and fixed versions.
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- Release notes, including breaking changes.
+- https://docs.datastax.com/en/langflow/changelog.html
+- Entry removing DataStax Langflow from Astra.
+- https://www.ibm.com/products/langflow
+- IBM Langflow product page
+- IBM\'s editions, desktop app and watsonx Orchestrate integration.
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- CISA Known Exploited Vulnerabilities catalog
+- US government list of vulnerabilities under attack.
+-  Sterne, laufend neue Commits
+- IBM bietet Langflow Desktop und eine Anbindung an watsonx Orchestrate
+- DataStax hat das gehostete Langflow am 
+-  GitHub-Sterne und aktive Entwicklung, anders als das archivierte Flowise-Repository
+- Das gehostete DataStax Langflow wurde am 
+-  aus Astra entfernt; Self-Hosting ist der Standardweg
+- Eine aktuelle Version nutzen: 2025 und 2026 wurden mehrere kritische Sicherheitslücken bekannt und behoben
+-  Die neueste Version zum Zeitpunkt dieses Tests ist 1.14.0 vom 
+- ; das Repository wurde zuletzt am 
+- Diese Eigentümerkette ist für die Langlebigkeit relevant, in einer Weise, die bei Flowise nicht galt: Flowise wurde von einem kleinen unabhängigen Unternehmen (FlowiseAI) gepflegt, das seinen eigenen Betrieb 2026 einstellte. 
+- IBM verkauft Support für das Open-Source-Projekt (IBM Elite Support for Langflow), bietet IBM Langflow Desktop an und bindet Langflow-Abläufe an watsonx Orchestrate an. Das gibt IBM einen kommerziellen Grund, die Entwicklung weiter zu finanzieren.
+- IBM nennt eine Anbindung, die Langflow-Abläufe in watsonx Orchestrate ausführt
+- Gehosteter Dienst entfernt
+- DataStax entfernt DataStax Langflow aus Astra
+- Das MIT-lizenzierte Kernprojekt bleibt vollständig quelloffen und selbst hostbar, unabhängig davon, wem die Marke gehört. Derselbe Code läuft, ob Sie kostenpflichtige IBM-Produkte nutzen oder nicht.
+- Langflow ist eine Open-Source-Plattform (MIT-Lizenz, github.com/langflow-ai/langflow) für den Bau und die Bereitstellung von KI-Agenten und RAG-Anwendungen über eine visuelle, knotenbasierte, in Python entwickelte Oberfläche. Der Slogan lautet "Drag. Drop. Deploy.", und das Repository hat 
+-  GitHub-Sterne überschritten.
+- **Ja — RAG und Agenten-Orchestrierung sind Langflows Kernanwendungsfälle, keine Zusatzfunktionen.** Die Plattform liefert eigene Komponentenkategorien für beides, darunter Komponenten für Astra DB, die Vektordatenbank von DataStax (heute Teil von IBM).
+- Die Astra-DB-Komponente verbindet mit einer Datenbank, die heute IBM gehört. Langflow unterstützt auch andere Vektordatenbanken, Sie sind also nicht daran gebunden.
+- Für Docker: `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=IHR_STARKES_PASSWORT langflowai/langflow:latest` ausführen, dann http://localhost:7860 öffnen und anmelden.
+- Für pip/uv: Python 3.11–3.14 installieren, `uv pip install langflow -U` ausführen, ein Superuser-Passwort in `LANGFLOW_SUPERUSER_PASSWORD` setzen und den Server mit `uv run langflow run` starten.
+- Nein. Das Open-Source-Paket langflow auf GitHub und PyPI läuft ohne DataStax- oder IBM-Konto. Ein Konto brauchen Sie nur, wenn Sie einen kostenpflichtigen Dienst wie Astra DB anbinden.
+- Dokumentiert sind mindestens eine Dual-Core-CPU und 2 GB RAM; empfohlen werden eine Multi-Core-CPU und mindestens 4 GB RAM. Die Installation über pip/uv erfordert Python 3.11 bis 3.14.
+- Ist Langflow sicher genug zum Self-Hosting?
+- **Nur, wenn es aktuell gehalten und abgesichert wird.** Langflow führt von Nutzern definierten Python-Code aus, wer in eine Instanz eindringt, kann also viel damit anstellen.
+- Der CISA-Katalog aktiv ausgenutzter Schwachstellen führt 2025 und 2026 aufgenommene Langflow-Lücken, darunter Remote-Codeausführung ohne Anmeldung (CVE-2026-33017, behoben in 1.9.0)
+- Eine weitere kritische Lücke erlaubte über den Auto-Login-Endpunkt ein Superuser-Token (CVE-2026-9103, behoben in 1.13.0)
+- Die aktuelle Version nutzen und die Sicherheitshinweise des Projekts auf GitHub verfolgen
+- `LANGFLOW_AUTO_LOGIN=false` beibehalten, ein starkes Passwort und einen expliziten `LANGFLOW_SECRET_KEY` setzen
+- Den Port nicht direkt freigeben, sondern einen Reverse Proxy mit Authentifizierung nutzen
+- Code in eigenen Komponenten hat Zugriff auf Dateien und Netzwerk des Servers; Container isolieren und keine nicht vertrauenswürdigen Abläufe ausführen
+- PromptQuorum hat kein eigenes Sicherheitsaudit von Langflow durchgeführt.
+- Ihr Team bereits Astra DB oder IBM watsonx Orchestrate nutzt (oder plant) und eine native Integration wünscht
+- Sie skeptisch sind, dass ein großer Enterprise-Anbieter die Roadmap irgendwann zu seinen eigenen kommerziellen Produkten (Astra DB, watsonx Orchestrate) hin lenkt
+- Das Kernpaket von Langflow bleibt MIT-lizenziert und ohne Verbindung zu IBM oder DataStax vollständig selbst hostbar. Kostenpflichtige Angebote wie IBM Elite Support for Langflow, watsonx Orchestrate und Astra DB sind optional. Langflow sendet allerdings standardmäßig pseudonyme Nutzungstelemetrie; 
+- Ja. Version 1.14.0 erschien am 
+- , und das Repository erhält weiterhin Commits. Flowise ist dagegen archiviert.
+- Ja. Das Open-Source-Paket langflow lässt sich über Docker, pip/uv oder die App Langflow Desktop installieren und läuft auf eigener Hardware. Ein IBM- oder DataStax-Konto ist nur für kostenpflichtige Dienste wie Astra DB nötig.
+- Mindestens eine Dual-Core-CPU und 2 GB RAM; empfohlen eine Multi-Core-CPU und mindestens 4 GB RAM. Die Installation über pip/uv erfordert Python 3.11 bis 3.14.
+- Gibt es noch ein gehostetes DataStax Langflow?
+- Nein. DataStax hat DataStax Langflow am 
+-  aus Astra entfernt und auf das Open-Source-Projekt verwiesen. Die IBM-Produktseite nennt Langflow Cloud als Bereitstellungsziel; klären Sie die aktuelle Verfügbarkeit mit IBM, bevor Sie damit planen.
+- Ja. Self-Hosting hält Abläufe und Dateien auf eigener Infrastruktur, Daten verlassen sie aber, wenn ein Ablauf ein Cloud-Modell oder eine verwaltete Datenbank aufruft, und die Telemetrie ist aktiv, bis Sie sie abschalten. Ob ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nötig ist, hängt von de
+- Es kann passen, wenn jemand einen Server betreibt, Updates einspielt und Zugriffe beschränkt. Die MIT-Lizenz erlaubt Self-Hosting ohne Lizenzgebühr. Eine Orientierung für den Betrieb bietet der BSI-Grundschutz; IBM verkauft Support separat, PromptQuorum hat diesen Dienst nicht getestet.
+- Ist Langflow dasselbe wie LangChain?
+- Nein. LangChain ist ein Code-Framework; Langflow ist ein visueller Builder darauf, in dem Sie Komponenten auf einer Fläche verbinden und weiterhin in Python anpassen können. LangGraph ist das verwandte LangChain-Projekt für Agentenabläufe als Graphen.
+- Die Open-Source-Software und Langflow Desktop sind kostenlos. Bezahlen müssen Sie weiterhin eigene Hardware oder einen Server sowie jede kostenpflichtige Modell-API oder verwaltete Datenbank, die Sie anbinden. Ein lokales Modell über Ollama vermeidet Modellgebühren pro Anfrage.
+- Kann man Langflow sicher im Internet erreichbar machen?
+- Nicht ohne Schutz. 2025 und 2026 wurden mehrere kritische Lücken bis hin zur Remote-Codeausführung bekannt, und die US-Behörde CISA führt Langflow-Lücken als aktiv ausgenutzt. Nutzen Sie die aktuelle Version, lassen Sie Auto-Login aus und schalten Sie einen Reverse Proxy mit Authentifizierung davor.
+- Was ist IBM Langflow Desktop?
+- Die Desktop-App, die IBM für lokale Entwicklung und Prototypen unter macOS und Windows führt, mit Unterstützung für lokale Modelle. Ihr fehlen Shareable Playground und Voice Mode der Server-Version.
+- https://github.com/langflow-ai/langflow/security/advisories
+- Langflow-Sicherheitshinweise
+- Veröffentlichte Schwachstellen und korrigierte Versionen.
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- Versionshinweise inklusive inkompatibler Änderungen.
+- https://docs.datastax.com/en/langflow/changelog.html
+- DataStax-Versionshinweise
+- Eintrag zur Entfernung von DataStax Langflow aus Astra.
+- https://www.ibm.com/products/langflow
+- IBM-Produktseite zu Langflow
+- Editionen, Desktop-App und Anbindung an watsonx Orchestrate.
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- CISA-Katalog ausgenutzter Schwachstellen
+- US-Behördenliste angegriffener Schwachstellen.
+-  étoiles, commits réguliers
+- IBM propose Langflow Desktop et une intégration à watsonx Orchestrate
+- DataStax a retiré son Langflow hébergé d\'Astra le 
+-  étoiles GitHub et un développement actif, contrairement au dépôt archivé de Flowise
+- Le service hébergé DataStax Langflow a été retiré d\'Astra le 
+-  ; l\'auto-hébergement est la voie standard
+- Utilisez une version récente : plusieurs failles critiques ont été divulguées et corrigées en 2025 et 2026
+-  La dernière version au moment de cet avis est la 1.14.0, publiée le 
+-  ; le dépôt a été mis à jour pour la dernière fois le 
+- Cette chaîne de propriété compte pour la pérennité, d\'une manière qui n\'existait pas pour Flowise, maintenu par une petite entreprise indépendante (FlowiseAI) qui a cessé ses activités en 2026. 
+- IBM vend du support pour le projet open source (IBM Elite Support for Langflow), propose IBM Langflow Desktop et relie les flux Langflow à watsonx Orchestrate, ce qui lui donne une raison commerciale de continuer à financer le développement.
+- IBM indique une intégration qui exécute des flux Langflow dans watsonx Orchestrate
+- DataStax retire DataStax Langflow d\'Astra
+- Le projet principal sous licence MIT reste entièrement open source et auto-hébergeable, quel que soit le propriétaire de la marque. Le même code tourne, que vous utilisiez ou non les produits payants d\'IBM.
+- **Oui — le RAG et l\'orchestration d\'agents sont les usages centraux de Langflow, pas des ajouts.** La plateforme fournit des catégories de composants dédiées aux deux, dont des composants pour Astra DB, la base vectorielle de DataStax (désormais intégrée à IBM).
+- Le composant Astra DB se connecte à une base de données qui appartient désormais à IBM. Langflow prend aussi en charge d\'autres bases vectorielles : vous n\'y êtes pas lié.
+- Pour Docker : exécutez `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=VOTRE_MOT_DE_PASSE_FORT langflowai/langflow:latest`, puis ouvrez http://localhost:7860 et connectez-vous.
+- Pour pip/uv : installez Python 3.11–3.14, exécutez `uv pip install langflow -U`, définissez le mot de passe superutilisateur dans `LANGFLOW_SUPERUSER_PASSWORD`, puis lancez le serveur avec `uv run langflow run`.
+- Non. Le paquet open source langflow, sur GitHub et PyPI, fonctionne sans compte DataStax ni IBM. Un compte n\'est nécessaire que si vous connectez un service payant comme Astra DB.
+- Le minimum documenté est un CPU double cœur et 2 Go de RAM ; un CPU multi-cœur et au moins 4 Go de RAM sont recommandés. L\'installation via pip/uv exige Python 3.11 à 3.14.
+- Langflow est-il assez sûr pour l\'auto-hébergement ?
+- **Seulement s\'il est tenu à jour et verrouillé.** Langflow exécute du Python défini par l\'utilisateur : quiconque entre dans une instance peut donc faire beaucoup de choses.
+- Le catalogue CISA des vulnérabilités exploitées recense des failles Langflow ajoutées en 2025 et 2026, dont une exécution de code à distance sans authentification (CVE-2026-33017, corrigée en 1.9.0)
+- Une autre faille critique permettait d\'obtenir un jeton superutilisateur via la connexion automatique (CVE-2026-9103, corrigée en 1.13.0)
+- Utilisez la version actuelle et suivez les avis de sécurité GitHub du projet
+- Gardez `LANGFLOW_AUTO_LOGIN=false`, un mot de passe fort et un `LANGFLOW_SECRET_KEY` explicite
+- N\'exposez pas le port directement ; placez un reverse proxy avec authentification
+- Le code des composants personnalisés a accès aux fichiers et au réseau du serveur ; isolez le conteneur et n\'exécutez pas de flux non fiables
+- PromptQuorum n\'a pas mené son propre audit de sécurité de Langflow.
+- Votre équipe utilise déjà (ou prévoit d\'utiliser) Astra DB ou IBM watsonx Orchestrate et souhaite une intégration native
+- Vous vous méfiez d\'un grand éditeur d\'entreprise qui pourrait, à terme, orienter la feuille de route vers ses propres produits commerciaux (Astra DB, watsonx Orchestrate)
+- Le paquet principal de Langflow reste sous licence MIT et entièrement auto-hébergeable sans aucune connexion à IBM ou DataStax. Les offres payantes, comme IBM Elite Support for Langflow, watsonx Orchestrate et Astra DB, sont facultatives. Langflow envoie toutefois par défaut une télémétrie d\'usage 
+- Oui. La version 1.14.0 est sortie le 
+-  et le dépôt reçoit toujours des commits. Flowise, à l\'inverse, est archivé.
+- Oui. Le paquet open source langflow s\'installe via Docker, pip/uv ou l\'application Langflow Desktop et tourne sur votre propre matériel. Un compte IBM ou DataStax n\'est nécessaire que pour des services payants comme Astra DB.
+- Au minimum un CPU double cœur et 2 Go de RAM ; un CPU multi-cœur et au moins 4 Go de RAM sont recommandés. L\'installation via pip/uv exige Python 3.11 à 3.14.
+- Existe-t-il encore un DataStax Langflow hébergé ?
+- Non. DataStax a retiré DataStax Langflow d\'Astra le 
+-  et a renvoyé les utilisateurs vers le projet open source. La page produit d\'IBM mentionne Langflow Cloud comme cible de déploiement ; vérifiez sa disponibilité actuelle auprès d\'IBM avant de compter dessus.
+- Langflow est-il la même chose que LangChain ?
+- Non. LangChain est un framework de code ; Langflow est un éditeur visuel construit par-dessus, où l\'on relie des composants sur une zone de travail tout en pouvant les modifier en Python. LangGraph est le projet LangChain voisin pour des flux d\'agents en graphes.
+- Le logiciel open source et Langflow Desktop sont gratuits. Restent à payer votre matériel ou serveur ainsi que toute API de modèle ou base de données gérée payante que vous connectez. Un modèle local via Ollama évite les frais de modèle à la requête.
+- Peut-on exposer Langflow sur Internet sans risque ?
+- Pas sans protection. Plusieurs failles critiques, dont l\'exécution de code à distance, ont été divulguées en 2025 et 2026, et l\'agence américaine CISA recense des failles Langflow activement exploitées. Utilisez la version actuelle, laissez la connexion automatique désactivée et placez un reverse 
+- Qu\'est-ce qu\'IBM Langflow Desktop ?
+- L\'application de bureau qu\'IBM propose pour développer et prototyper en local sous macOS et Windows, avec prise en charge de modèles locaux. Il lui manque le Shareable Playground et le mode vocal de la version serveur.
+- L\'auto-hébergement de Langflow règle-t-il la question du RGPD ?
+- Non. L\'auto-hébergement garde flux et fichiers sur votre infrastructure, mais des données en sortent si un flux appelle un modèle cloud ou une base gérée, et la télémétrie est active tant que vous ne la désactivez pas. Faites vérifier vos obligations, par exemple au regard des recommandations de la
+- Langflow convient-il à une PME ?
+- Il peut convenir si quelqu\'un sait exploiter un serveur, appliquer les mises à jour et restreindre les accès. La licence MIT permet l\'auto-hébergement sans frais de licence. IBM vend du support à part ; PromptQuorum n\'a pas testé ce service.
+- https://github.com/langflow-ai/langflow/security/advisories
+- Avis de sécurité Langflow
+- Vulnérabilités publiées et versions corrigées.
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- Notes de version, changements incompatibles compris.
+- https://docs.datastax.com/en/langflow/changelog.html
+- Notes de version DataStax
+- Entrée retirant DataStax Langflow d\'Astra.
+- https://www.ibm.com/products/langflow
+- Page produit IBM Langflow
+- Éditions, application de bureau et intégration watsonx Orchestrate.
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Catalogue CISA des vulnérabilités exploitées
+- Liste officielle américaine des failles attaquées.
+- IBMはLangflow Desktopとwatsonx Orchestrate連携を提供
+- 超で開発も活発。アーカイブされたFlowiseとは対照的
+- にAstraから削除され、セルフホストが標準的な方法に
+- 最新版を使うこと。2025年と2026年に複数の重大な脆弱性が公表・修正されている
+- 公開のバージョン1.14.0で、リポジトリの最終更新は
+- この所有関係の連鎖は、継続性という点でFlowiseとは事情が異なる。Flowiseは小規模な独立企業（FlowiseAI）が保守していたが、2026年に自社事業を終了した。
+- IBMはオープンソース版の有償サポート（IBM Elite Support for Langflow）とIBM Langflow Desktopを提供し、Langflowのフローをwatsonx Orchestrateに連携できるようにしているため、開発資金を出し続ける商業的な理由がある。
+- IBMはLangflowのフローをwatsonx Orchestrateで実行する連携を案内
+- DataStaxがAstraからDataStax Langflowを削除
+- MITライセンスの中核プロジェクトは、商標の所有者にかかわらず完全にオープンソースでセルフホスト可能。IBMの有償製品を使うかどうかに関係なく、同じコードが動く。
+- Langflow（github.com/langflow-ai/langflow、MITライセンス）はPythonで構築されたビジュアルなノードベースインターフェースを通じてAIエージェントとRAGアプリケーションを構築・デプロイするオープンソースのローコードプラットフォームである。サイトのタグラインは「Drag. Drop. Deploy.」で、リポジトリは
+- **対応している。RAGとエージェントオーケストレーションはLangflowの中核的なユースケースであり、後付けの機能ではない。** 両方に専用のコンポーネントカテゴリがあり、DataStax（現在はIBM傘下）のベクトルデータベースAstra DB用のコンポーネントも含まれる。
+- Astra DBコンポーネントは現在IBMが所有するデータベースに接続する。Langflowは他のベクトルデータベースにも対応しているため、これに縛られることはない。
+- Dockerの場合：`docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=強力なパスワード langflowai/langflow:latest` を実行し、http://localhost:7860 を開いてログインする。
+- pip/uvの場合：Python 3.11〜3.14を用意し、`uv pip install langflow -U` を実行、`LANGFLOW_SUPERUSER_PASSWORD` にスーパーユーザーのパスワードを設定して、`uv run langflow run` でサーバーを起動する。
+- 不要。GitHubとPyPIのオープンソースパッケージlangflowは、DataStaxやIBMのアカウントなしで動作する。アカウントが必要なのは、Astra DBなどの有償サービスを接続する場合のみ。
+- ドキュメント上の最低要件はデュアルコアCPUとRAM 2GBで、マルチコアCPUと4GB以上のRAMが推奨される。pip/uvでのインストールにはPython 3.11〜3.14が必要。
+- **最新版を保ち、アクセスを制限すれば、という条件付き。** Langflowは利用者が定義したPythonを実行するため、インスタンスに侵入されると多くの操作が可能になる。
+- 米CISAの悪用が確認された脆弱性カタログには、2025年と2026年に追加されたLangflowの脆弱性があり、認証不要のリモートコード実行（CVE-2026-33017、1.9.0で修正）も含まれる
+- 別の重大な脆弱性では、自動ログイン用エンドポイントからスーパーユーザーのトークンを取得できた（CVE-2026-9103、1.13.0で修正）
+- 最新版を使い、プロジェクトのGitHubセキュリティアドバイザリを確認する
+- `LANGFLOW_AUTO_LOGIN=false`を維持し、強力なパスワードと明示的な`LANGFLOW_SECRET_KEY`を設定する
+- ポートを直接公開せず、認証付きのリバースプロキシを使う
+- カスタムコンポーネントのコードはサーバーのファイルとネットワークにアクセスできるため、コンテナを分離し、信頼できないフローは実行しない
+- PromptQuorumはLangflowの独自のセキュリティ監査を実施していない。
+- チームがすでにAstra DBやIBM watsonx Orchestrateを使っている（または使う予定がある）場合で、ネイティブな統合を求める場合
+- 大企業ベンダーがいずれロードマップを自社の商用製品（Astra DB、watsonx Orchestrate）寄りに誘導することを懸念する場合
+- Langflowの中核パッケージはMITライセンスのままで、IBMやDataStaxに接続せず完全にセルフホストできる。IBM Elite Support for Langflow、watsonx Orchestrate、Astra DBなどの有償サービスは任意。ただしLangflowは初期設定で仮名化された利用状況データを送信するため、止めるには`DO_NOT_TRACK=True`を設定する。
+- に公開され、リポジトリへのコミットも続いている。一方、Flowiseはアーカイブ済み。
+- できる。オープンソースパッケージlangflowはDocker、pip/uv、Langflow Desktopアプリで導入でき、自前のハードウェアで動作する。IBMやDataStaxのアカウントが必要なのはAstra DBなどの有償サービスのみ。
+- 最低でもデュアルコアCPUとRAM 2GB、推奨はマルチコアCPUと4GB以上のRAM。pip/uvでのインストールにはPython 3.11〜3.14が必要。
+- ホスト版のDataStax Langflowは今も使えるか？
+- にDataStax LangflowをAstraから削除し、利用者にオープンソース版を案内した。IBMの製品ページはデプロイ先としてLangflow Cloudに触れているが、利用を前提にする前に現在の提供状況をIBMに確認してほしい。
+- LangflowとLangChainは同じものか？
+- 別のもの。LangChainはコードで使うフレームワークで、Langflowはその上に作られたビジュアルビルダー。キャンバス上でコンポーネントをつなぎ、Pythonで編集もできる。LangGraphはエージェントの処理をグラフとして扱う関連プロジェクト。
+- オープンソース版とLangflow Desktopは無料で入手できる。ハードウェアやサーバー、接続する有償のモデルAPIやマネージドデータベースの費用は別途かかる。Ollamaでローカルモデルを使えば、リクエストごとのモデル利用料はかからない。
+- Langflowをインターネットに公開しても安全か？
+- 保護なしでは安全ではない。2025年と2026年にリモートコード実行を含む重大な脆弱性が複数公表され、米CISAはLangflowの脆弱性を悪用確認済みとして掲載している。最新版を使い、自動ログインは無効のまま、認証付きリバースプロキシの背後に置くこと。
+- IBM Langflow Desktopとは何か？
+- IBMがローカルでの開発・試作向けに案内しているmacOSとWindows用のデスクトップアプリで、ローカルモデルに対応する。サーバー版のShareable PlaygroundとVoice Modeは利用できない。
+- セルフホストすれば個人情報保護の対応は不要になるか？
+- ならない。フローやファイルは自社環境に残るが、フローがクラウドのモデルやマネージドデータベースを呼び出せばデータは外部に出る。利用状況の送信も無効化するまで有効。個人情報保護法上の対応は専門家に確認してほしい。これは法的助言ではない。
+- サーバー運用、アップデート適用、アクセス制限を担える人がいれば選択肢になる。MITライセンスのためライセンス料なしでセルフホストできる。IBMは有償サポートを別途提供しているが、PromptQuorumはそのサービスを試していない。
+- https://github.com/langflow-ai/langflow/security/advisories
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- https://docs.datastax.com/en/langflow/changelog.html
+- DataStax LangflowをAstraから削除した記載。
+- https://www.ibm.com/products/langflow
+- エディション、デスクトップアプリ、watsonx Orchestrate連携。
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- IBM提供Langflow Desktop以及与watsonx Orchestrate的集成
+- 请使用最新版本：2025年和2026年披露并修复了多个严重安全漏洞
+- 这条所有权链条对项目的长期存续意义重大，这一点在Flowise身上并不成立：Flowise由一家小型独立公司FlowiseAI维护，而该公司已于2026年停止运营。
+- IBM为该开源项目出售支持服务（IBM Elite Support for Langflow），提供IBM Langflow Desktop，并支持将Langflow流程接入watsonx Orchestrate，这使其有商业理由继续投入开发。
+- IBM列出可在watsonx Orchestrate中运行Langflow流程的集成
+- DataStax从Astra移除DataStax Langflow
+- 无论商标归谁所有，MIT许可的核心项目都保持完全开源、可自托管。无论是否使用IBM的付费产品，运行的都是同一套代码。
+- Langflow（MIT许可，github.com/langflow-ai/langflow）是一个开源低代码平台，通过基于Python构建的可视化节点界面来搭建和部署AI智能体与RAG应用。其官网标语是"Drag. Drop. Deploy."（拖拽、放置、部署），仓库星标数已超过
+- **支持——RAG和智能体编排是Langflow的核心用例，而非附加功能。** 平台为两者都提供专门的组件类别，其中包括DataStax（现属IBM）向量数据库Astra DB的组件。
+- Astra DB组件连接的是现归IBM所有的数据库。Langflow也支持其他向量数据库，因此不会被其绑定。
+- 使用Docker：运行 `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=你的强密码 langflowai/langflow:latest`，然后打开 http://localhost:7860 登录。
+- 使用pip/uv：安装Python 3.11–3.14，运行 `uv pip install langflow -U`，在 `LANGFLOW_SUPERUSER_PASSWORD` 中设置超级用户密码，再用 `uv run langflow run` 启动服务器。
+- 不需要。GitHub和PyPI上的开源langflow软件包无需DataStax或IBM账户即可运行。只有接入Astra DB等付费服务时才需要账户。
+- 文档给出的最低要求是双核CPU和2GB内存，建议使用多核CPU和至少4GB内存。通过pip/uv安装需要Python 3.11到3.14。
+- **前提是保持更新并做好访问限制。** Langflow会执行用户定义的Python代码，一旦实例被入侵，攻击者能做很多事情。
+- 美国CISA的已知被利用漏洞目录收录了2025年和2026年新增的Langflow漏洞，包括无需认证的远程代码执行（CVE-2026-33017，1.9.0修复）
+- 另一个严重漏洞允许通过自动登录接口获取超级用户令牌（CVE-2026-9103，1.13.0修复）
+- 使用最新版本，并关注项目在GitHub发布的安全公告
+- 保持`LANGFLOW_AUTO_LOGIN=false`，设置强密码和明确的`LANGFLOW_SECRET_KEY`
+- 自定义组件中的代码拥有服务器的文件和网络访问权限；请隔离容器，不要运行不可信的流程
+- PromptQuorum未对Langflow进行过自己的安全审计。
+- 团队已在使用（或计划使用）Astra DB或IBM watsonx Orchestrate，希望获得原生集成
+- 担心大型企业厂商未来会把产品路线图引导向自家商业产品（Astra DB、watsonx Orchestrate）
+- Langflow核心软件包仍为MIT许可，无需连接IBM或DataStax即可完全自托管。IBM Elite Support for Langflow、watsonx Orchestrate和Astra DB等付费产品均为可选。但Langflow默认会发送假名化的使用遥测数据，设置`DO_NOT_TRACK=True`可关闭。
+- 发布，仓库仍在持续提交。相比之下，Flowise已归档。
+- 可以。开源软件包langflow可通过Docker、pip/uv或Langflow Desktop应用安装，运行在你自己的硬件上。只有Astra DB等付费服务才需要IBM或DataStax账户。
+- 最低为双核CPU和2GB内存，建议多核CPU和至少4GB内存。通过pip/uv安装需要Python 3.11到3.14。
+- 托管版DataStax Langflow还能用吗？
+- 从Astra移除DataStax Langflow，并引导用户使用开源项目。IBM产品页面将Langflow Cloud列为部署目标，规划前请向IBM确认其当前可用性。
+- 不是。LangChain是代码框架；Langflow是构建在其上的可视化工具，可在画布上连接组件，也可以用Python修改。LangGraph是相关的LangChain项目，用图来描述智能体流程。
+- 开源软件和Langflow Desktop可免费获取。硬件或服务器、以及接入的付费模型API或托管数据库仍需付费。通过Ollama使用本地模型可避免按请求收取的模型费用。
+- 没有防护就不安全。2025年和2026年披露了多个严重漏洞（包括远程代码执行），美国CISA也将Langflow漏洞列为正被利用。请使用最新版本，保持自动登录关闭，并置于带身份验证的反向代理之后。
+- 这是IBM列出的用于macOS和Windows本地开发与原型设计的桌面应用，支持本地模型。它不具备服务器版的Shareable Playground和Voice Mode。
+- 没有。自托管让流程和文件留在自己的基础设施上，但如果流程调用云端模型或托管数据库，数据仍会外传；遥测在关闭前也默认开启。请就《个人信息保护法》等义务咨询专业人士；本文不构成法律建议。
+- 如果团队中有人能维护服务器、安装更新并限制访问，可以考虑。MIT许可允许免许可费自托管。IBM单独出售支持服务；PromptQuorum未测试过该服务。
+- https://github.com/langflow-ai/langflow/security/advisories
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- https://docs.datastax.com/en/langflow/changelog.html
+- 记录从Astra移除DataStax Langflow。
+- https://www.ibm.com/products/langflow
+- 版本、桌面应用与watsonx Orchestrate集成。
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Repositorio de GitHub: más de 
+-  estrellas, con commits activos
+- IBM ofrece Langflow Desktop e integración con watsonx Orchestrate
+- DataStax retiró su Langflow alojado de Astra el 
+-  estrellas en GitHub y desarrollo activo, a diferencia del repositorio archivado de Flowise
+- El DataStax Langflow alojado se retiró de Astra el 
+- ; el autoalojamiento es la vía estándar
+- Usa una versión actual: en 2025 y 2026 se divulgaron y corrigieron varios fallos críticos de seguridad
+-  La versión más reciente al escribir este análisis es la 1.14.0, publicada el 
+- ; el repositorio se actualizó por última vez el 
+- Esta cadena de propiedad importa para la continuidad del proyecto de una forma que no aplicaba a Flowise, mantenido por una pequeña empresa independiente (FlowiseAI) que cerró sus operaciones en 2026. 
+- IBM vende soporte para el proyecto de código abierto (IBM Elite Support for Langflow), ofrece IBM Langflow Desktop y conecta los flujos de Langflow con watsonx Orchestrate, lo que le da un motivo comercial para seguir financiando el desarrollo.
+- IBM indica una integración que ejecuta flujos de Langflow en watsonx Orchestrate
+- Servicio alojado retirado
+- DataStax retira DataStax Langflow de Astra
+- El proyecto principal con licencia MIT sigue siendo totalmente de código abierto y autoalojable, sea quien sea el dueño de la marca. Se ejecuta el mismo código uses o no los productos de pago de IBM.
+- Langflow es una plataforma low-code de código abierto (licencia MIT, github.com/langflow-ai/langflow) para construir y desplegar agentes de IA y aplicaciones RAG mediante una interfaz visual, basada en nodos y desarrollada en Python. Su lema es "Drag. Drop. Deploy." (arrastra, suelta, despliega), y 
+- **Sí: RAG y la orquestación de agentes son los casos de uso centrales de Langflow, no añadidos.** La plataforma incluye categorías de componentes dedicadas a ambos, entre ellos componentes para Astra DB, la base de datos vectorial de DataStax (hoy parte de IBM).
+- El componente de Astra DB se conecta a una base de datos que hoy pertenece a IBM. Langflow admite otras bases vectoriales, así que no dependes de ella.
+- Para Docker: ejecuta `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=TU_CONTRASEÑA_SEGURA langflowai/langflow:latest`, abre http://localhost:7860 e inicia sesión.
+- Para pip/uv: instala Python 3.11–3.14, ejecuta `uv pip install langflow -U`, define la contraseña de superusuario en `LANGFLOW_SUPERUSER_PASSWORD` y arranca el servidor con `uv run langflow run`.
+- No. El paquete de código abierto langflow en GitHub y PyPI funciona sin cuenta de DataStax ni de IBM. Solo necesitas una si conectas un servicio de pago como Astra DB.
+- El mínimo documentado es una CPU de doble núcleo y 2 GB de RAM; se recomiendan una CPU multinúcleo y al menos 4 GB de RAM. La instalación con pip/uv requiere Python 3.11 a 3.14.
+- ¿Es Langflow seguro para autoalojar?
+- **Solo si se mantiene actualizado y protegido.** Langflow ejecuta Python definido por el usuario, así que quien entre en una instancia puede hacer mucho con ella.
+- El catálogo de vulnerabilidades explotadas de CISA incluye fallos de Langflow añadidos en 2025 y 2026, entre ellos ejecución remota de código sin autenticación (CVE-2026-33017, corregido en 1.9.0)
+- Otro fallo crítico permitía obtener un token de superusuario mediante el inicio de sesión automático (CVE-2026-9103, corregido en 1.13.0)
+- Usa la versión actual y sigue los avisos de seguridad del proyecto en GitHub
+- Mantén `LANGFLOW_AUTO_LOGIN=false`, una contraseña segura y un `LANGFLOW_SECRET_KEY` explícito
+- No expongas el puerto directamente; usa un proxy inverso con autenticación
+- El código de los componentes personalizados tiene acceso a archivos y red del servidor; aísla el contenedor y no ejecutes flujos no fiables
+- PromptQuorum no ha realizado su propia auditoría de seguridad de Langflow.
+- Tu equipo ya usa (o planea usar) Astra DB o IBM watsonx Orchestrate y quiere integración nativa
+- Te preocupa que un gran proveedor empresarial acabe orientando la hoja de ruta hacia sus propios productos comerciales (Astra DB, watsonx Orchestrate)
+- El paquete principal de Langflow sigue con licencia MIT y es totalmente autoalojable sin conexión con IBM ni DataStax. Las ofertas de pago, como IBM Elite Support for Langflow, watsonx Orchestrate y Astra DB, son opcionales. Langflow sí envía por defecto telemetría de uso seudónima; `DO_NOT_TRACK=Tr
+- Sí. La versión 1.14.0 se publicó el 
+-  y el repositorio sigue recibiendo commits. Flowise, en cambio, está archivado.
+- Sí. El paquete de código abierto langflow se instala con Docker, pip/uv o la app Langflow Desktop y funciona en tu propio hardware. Solo hace falta una cuenta de IBM o DataStax para servicios de pago como Astra DB.
+- Como mínimo, una CPU de doble núcleo y 2 GB de RAM; se recomiendan una CPU multinúcleo y al menos 4 GB de RAM. La instalación con pip/uv requiere Python 3.11 a 3.14.
+- ¿Sigue existiendo un DataStax Langflow alojado?
+- No. DataStax retiró DataStax Langflow de Astra el 
+-  y remitió a los usuarios al proyecto de código abierto. La página de producto de IBM menciona Langflow Cloud como destino de despliegue; confirma con IBM su disponibilidad actual antes de contar con él.
+- ¿Es Langflow lo mismo que LangChain?
+- No. LangChain es un framework de código; Langflow es un constructor visual sobre él, donde conectas componentes en un lienzo y puedes editarlos en Python. LangGraph es el proyecto relacionado de LangChain para flujos de agentes en forma de grafo.
+- El software de código abierto y Langflow Desktop son gratuitos. Sigues pagando tu hardware o servidor y cualquier API de modelo o base de datos gestionada de pago que conectes. Un modelo local con Ollama evita cuotas de modelo por petición.
+- ¿Es seguro exponer Langflow a internet?
+- No sin protección. En 2025 y 2026 se divulgaron varios fallos críticos, incluida la ejecución remota de código, y la agencia estadounidense CISA recoge fallos de Langflow explotados activamente. Usa la versión actual, deja desactivado el inicio de sesión automático y coloca delante un proxy inverso 
+- ¿Qué es IBM Langflow Desktop?
+- Es la aplicación de escritorio que IBM ofrece para desarrollar y prototipar en local en macOS y Windows, con soporte para modelos locales. No incluye Shareable Playground ni Voice Mode de la versión de servidor.
+- ¿Autoalojar Langflow resuelve la protección de datos?
+- No. El autoalojamiento mantiene flujos y archivos en tu infraestructura, pero los datos salen si un flujo llama a un modelo en la nube o a una base gestionada, y la telemetría está activa hasta que la desactivas. Revisa tus obligaciones, por ejemplo las del RGPD, con un profesional; esto no es aseso
+- ¿Sirve Langflow para una pyme?
+- Puede servir si alguien sabe mantener un servidor, aplicar actualizaciones y restringir el acceso. La licencia MIT permite autoalojarlo sin cuotas de licencia. IBM vende soporte aparte; PromptQuorum no ha probado ese servicio.
+- https://github.com/langflow-ai/langflow/security/advisories
+- Avisos de seguridad de Langflow
+- Vulnerabilidades publicadas y versiones corregidas.
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- Notas de la versión, con cambios incompatibles.
+- https://docs.datastax.com/en/langflow/changelog.html
+- Notas de versión de DataStax
+- Entrada que retira DataStax Langflow de Astra.
+- https://www.ibm.com/products/langflow
+- Ediciones, app de escritorio e integración con watsonx Orchestrate.
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Catálogo de vulnerabilidades explotadas de CISA
+- Lista oficial estadounidense de fallos atacados.
+- Repositório no GitHub: mais de 
+-  estrelas, com commits ativos
+- A IBM oferece o Langflow Desktop e integração com o watsonx Orchestrate
+- A DataStax removeu o Langflow hospedado do Astra em 
+-  estrelas no GitHub e desenvolvimento ativo, diferente do repositório arquivado do Flowise
+- O DataStax Langflow hospedado foi removido do Astra em 
+- ; o self-hosting é o caminho padrão
+- Use uma versão atual: várias falhas críticas de segurança foram divulgadas e corrigidas em 2025 e 2026
+-  A versão mais recente no momento desta análise é a 1.14.0, publicada em 
+- ; o repositório foi atualizado pela última vez em 
+- Essa cadeia de propriedade importa para a longevidade do projeto de um jeito que não se aplicava ao Flowise, mantido por uma pequena empresa independente (a FlowiseAI), que encerrou suas operações em 2026. 
+- A IBM vende suporte para o projeto de código aberto (IBM Elite Support for Langflow), oferece o IBM Langflow Desktop e conecta fluxos do Langflow ao watsonx Orchestrate, o que dá a ela um motivo comercial para continuar financiando o desenvolvimento.
+- A IBM indica uma integração que executa fluxos do Langflow no watsonx Orchestrate
+- Serviço hospedado removido
+- A DataStax remove o DataStax Langflow do Astra
+- O projeto principal sob licença MIT continua totalmente aberto e passível de self-hosting, seja quem for o dono da marca. O mesmo código roda, usando ou não os produtos pagos da IBM.
+- O Langflow é uma plataforma low-code de código aberto (licença MIT, github.com/langflow-ai/langflow) para construir e implantar agentes de IA e aplicações RAG por meio de uma interface visual, baseada em nós, desenvolvida em Python. O slogan do site é "Drag. Drop. Deploy." (arraste, solte, implante)
+- **Sim — RAG e orquestração de agentes são os casos de uso centrais do Langflow, não extras.** A plataforma traz categorias de componentes dedicadas aos dois, incluindo componentes para o Astra DB, o banco vetorial da DataStax (hoje parte da IBM).
+- O componente do Astra DB se conecta a um banco de dados que hoje pertence à IBM. O Langflow também aceita outros bancos vetoriais, então você não fica preso a ele.
+- Para Docker: rode `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=SUA_SENHA_FORTE langflowai/langflow:latest`, abra http://localhost:7860 e faça login.
+- Para pip/uv: instale Python 3.11–3.14, rode `uv pip install langflow -U`, defina a senha de superusuário em `LANGFLOW_SUPERUSER_PASSWORD` e inicie o servidor com `uv run langflow run`.
+- Não. O pacote de código aberto langflow, no GitHub e no PyPI, roda sem conta na DataStax ou na IBM. Você só precisa de uma se conectar um serviço pago como o Astra DB.
+- O mínimo documentado é uma CPU dual-core e 2 GB de RAM; recomenda-se CPU multi-core e pelo menos 4 GB de RAM. A instalação via pip/uv exige Python 3.11 a 3.14.
+- O Langflow é seguro o bastante para self-hosting?
+- **Só se for mantido atualizado e protegido.** O Langflow executa Python definido pelo usuário, então quem entrar em uma instância pode fazer muita coisa.
+- O catálogo de vulnerabilidades exploradas da CISA inclui falhas do Langflow adicionadas em 2025 e 2026, entre elas execução remota de código sem autenticação (CVE-2026-33017, corrigida na 1.9.0)
+- Outra falha crítica permitia obter um token de superusuário pelo login automático (CVE-2026-9103, corrigida na 1.13.0)
+- Use a versão atual e acompanhe os avisos de segurança do projeto no GitHub
+- Mantenha `LANGFLOW_AUTO_LOGIN=false`, uma senha forte e um `LANGFLOW_SECRET_KEY` explícito
+- Não exponha a porta diretamente; use um proxy reverso com autenticação
+- O código de componentes personalizados acessa arquivos e rede do servidor; isole o contêiner e não rode fluxos não confiáveis
+- A PromptQuorum não fez auditoria de segurança própria do Langflow.
+- Seu time já usa (ou planeja usar) Astra DB ou IBM watsonx Orchestrate e quer integração nativa
+- Você desconfia que um grande fornecedor corporativo acabe direcionando o roadmap para seus próprios produtos comerciais (Astra DB, watsonx Orchestrate)
+- O pacote principal do Langflow continua sob licença MIT e pode ser hospedado por você sem conexão com a IBM ou a DataStax. Ofertas pagas, como IBM Elite Support for Langflow, watsonx Orchestrate e Astra DB, são opcionais. O Langflow envia por padrão telemetria de uso pseudonimizada; `DO_NOT_TRACK=Tr
+- Sim. A versão 1.14.0 saiu em 
+-  e o repositório continua recebendo commits. O Flowise, por outro lado, está arquivado.
+- Sim. O pacote de código aberto langflow se instala via Docker, pip/uv ou o app Langflow Desktop e roda no seu próprio hardware. Conta na IBM ou na DataStax só é necessária para serviços pagos como o Astra DB.
+- No mínimo, CPU dual-core e 2 GB de RAM; recomenda-se CPU multi-core e pelo menos 4 GB de RAM. A instalação via pip/uv exige Python 3.11 a 3.14.
+- Ainda existe um DataStax Langflow hospedado?
+- Não. A DataStax removeu o DataStax Langflow do Astra em 
+-  e direcionou os usuários ao projeto open source. A página de produto da IBM cita o Langflow Cloud como destino de implantação; confirme com a IBM a disponibilidade atual antes de contar com ele.
+- Langflow é a mesma coisa que LangChain?
+- Não. O LangChain é um framework de código; o Langflow é um construtor visual sobre ele, em que você conecta componentes em uma tela e ainda pode editá-los em Python. O LangGraph é o projeto relacionado do LangChain para fluxos de agentes em grafos.
+- O software open source e o Langflow Desktop são gratuitos. Você ainda paga o hardware ou servidor e qualquer API de modelo ou banco gerenciado pago que conectar. Um modelo local via Ollama evita cobrança de modelo por requisição.
+- É seguro expor o Langflow na internet?
+- Não sem proteção. Várias falhas críticas, incluindo execução remota de código, foram divulgadas em 2025 e 2026, e a agência americana CISA lista falhas do Langflow como exploradas ativamente. Use a versão atual, deixe o login automático desligado e coloque um proxy reverso com autenticação na frente
+- O que é o IBM Langflow Desktop?
+- É o app de desktop que a IBM oferece para desenvolvimento e prototipagem local em macOS e Windows, com suporte a modelos locais. Não tem o Shareable Playground nem o Voice Mode da versão de servidor.
+- O self-hosting do Langflow resolve a questão da LGPD?
+- Não. O self-hosting mantém fluxos e arquivos na sua infraestrutura, mas os dados saem se um fluxo chamar um modelo na nuvem ou um banco gerenciado, e a telemetria fica ativa até você desativar. Avalie suas obrigações perante a LGPD e a ANPD com um profissional; isto não é aconselhamento jurídico.
+- O Langflow serve para uma pequena ou média empresa?
+- Pode servir se alguém souber manter um servidor, aplicar atualizações e restringir o acesso. A licença MIT permite self-hosting sem taxa de licença. A IBM vende suporte à parte; a PromptQuorum não testou esse serviço.
+- https://github.com/langflow-ai/langflow/security/advisories
+- Avisos de segurança do Langflow
+- Vulnerabilidades publicadas e versões corrigidas.
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- Notas da versão, com mudanças incompatíveis.
+- https://docs.datastax.com/en/langflow/changelog.html
+- Notas de versão da DataStax
+- Registro da remoção do DataStax Langflow do Astra.
+- https://www.ibm.com/products/langflow
+- Edições, app de desktop e integração com watsonx Orchestrate.
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Catálogo de vulnerabilidades exploradas da CISA
+- Lista oficial dos EUA de falhas sob ataque.
+- توفر IBM تطبيق Langflow Desktop وتكاملًا مع watsonx Orchestrate
+- أزالت DataStax خدمة Langflow المستضافة من Astra في 
+-  نجمة على GitHub وتطوير نشط، خلافًا لمستودع Flowise المؤرشف
+- أُزيلت خدمة DataStax Langflow المستضافة من Astra في 
+- ، والاستضافة الذاتية هي الطريق المعتاد
+- استخدم إصدارًا حديثًا: كُشف عن عدة ثغرات أمنية حرجة وأُصلحت في 2025 و2026
+-  أحدث إصدار وقت كتابة هذه المراجعة هو 1.14.0 المنشور في 
+- ، وآخر تحديث للمستودع كان في 
+- تُعد سلسلة الملكية هذه مهمة لاستمرارية المشروع على نحو لم يكن قائمًا مع Flowise، التي كانت تصونها شركة صغيرة مستقلة (FlowiseAI) أوقفت عملياتها عام 2026. 
+- تبيع IBM دعمًا للمشروع مفتوح المصدر (IBM Elite Support for Langflow)، وتوفر IBM Langflow Desktop، وتربط مسارات Langflow بمنصة watsonx Orchestrate، ما يمنحها دافعًا تجاريًا لمواصلة تمويل التطوير.
+- تذكر IBM تكاملًا يشغّل مسارات Langflow داخل watsonx Orchestrate
+- تزيل DataStax خدمة DataStax Langflow من Astra
+- يظل المشروع الأساسي بترخيص MIT مفتوح المصدر بالكامل وقابلًا للاستضافة الذاتية أيًّا كان مالك العلامة. ويعمل الكود نفسه سواء استخدمت منتجات IBM المدفوعة أم لا.
+- Langflow منصة مفتوحة المصدر منخفضة الكود (ترخيص MIT، github.com/langflow-ai/langflow) لبناء ونشر وكلاء ذكاء اصطناعي وتطبيقات RAG عبر واجهة بصرية قائمة على العُقد، مبنية بلغة Python. شعار الموقع هو "Drag. Drop. Deploy." (اسحب، أفلت، انشر)، وتجاوز المستودع 
+- **نعم — يُعد RAG وتنسيق الوكلاء الاستخدامين الأساسيين لـ Langflow، لا إضافتين.** توفر المنصة فئات مكونات مخصصة لكليهما، ومنها مكونات Astra DB، قاعدة البيانات المتجهية التابعة لـ DataStax (التي أصبحت جزءًا من IBM).
+- يتصل مكون Astra DB بقاعدة بيانات تملكها IBM الآن. ويدعم Langflow قواعد متجهية أخرى أيضًا، فلست مقيدًا بها.
+- لـ Docker: نفّذ `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=YOUR_STRONG_PASSWORD langflowai/langflow:latest` ثم افتح http://localhost:7860 وسجّل الدخول.
+- لـ pip/uv: ثبّت Python 3.11–3.14، ونفّذ `uv pip install langflow -U`، واضبط كلمة مرور المستخدم الأعلى في `LANGFLOW_SUPERUSER_PASSWORD`، ثم شغّل الخادم بالأمر `uv run langflow run`.
+- لا. تعمل الحزمة مفتوحة المصدر langflow على GitHub وPyPI دون أي حساب لدى DataStax أو IBM. لا تحتاج إلى حساب إلا عند ربط خدمة مدفوعة مثل Astra DB.
+- الحد الأدنى الموثق معالج ثنائي النواة و2 جيجابايت رام، ويُوصى بمعالج متعدد النوى و4 جيجابايت رام على الأقل. يتطلب التثبيت عبر pip/uv إصدار Python من 3.11 إلى 3.14.
+- هل Langflow آمن بما يكفي للاستضافة الذاتية؟
+- **فقط إذا حُدّث باستمرار وقُيّد الوصول إليه.** ينفذ Langflow شيفرة Python يحددها المستخدم، ولذلك يستطيع من يخترق النسخة فعل الكثير.
+- يضم فهرس CISA للثغرات المستغلة ثغرات في Langflow أضيفت في 2025 و2026، منها تنفيذ أوامر عن بُعد دون مصادقة (CVE-2026-33017، أُصلحت في 1.9.0)
+- سمحت ثغرة حرجة أخرى بالحصول على رمز المستخدم الأعلى عبر الدخول التلقائي (CVE-2026-9103، أُصلحت في 1.13.0)
+- استخدم الإصدار الحالي وتابع التنبيهات الأمنية للمشروع على GitHub
+- أبقِ `LANGFLOW_AUTO_LOGIN=false` واضبط كلمة مرور قوية و`LANGFLOW_SECRET_KEY` صريحًا
+- لا تكشف المنفذ مباشرة، واستخدم وكيلًا عكسيًا يتطلب المصادقة
+- تملك شيفرة المكونات المخصصة وصولًا إلى ملفات الخادم وشبكته، فاعزل الحاوية ولا تشغّل مسارات غير موثوقة
+- لم تجرِ PromptQuorum تدقيقًا أمنيًا خاصًا بها لـ Langflow.
+- كان فريقك يستخدم بالفعل (أو يخطط لاستخدام) Astra DB أو IBM watsonx Orchestrate ويريد تكاملًا أصيلًا
+- كنت متحفظًا من احتمال أن يوجّه مورّد مؤسسي كبير خارطة الطريق مستقبلًا نحو منتجاته التجارية الخاصة (Astra DB، watsonx Orchestrate)
+- تظل الحزمة الأساسية لـ Langflow بترخيص MIT وقابلة للاستضافة الذاتية بالكامل دون اتصال بـ IBM أو DataStax. العروض المدفوعة مثل IBM Elite Support for Langflow وwatsonx Orchestrate وAstra DB اختيارية. لكن Langflow يرسل افتراضيًا بيانات استخدام بمعرّفات مستعارة، ويمكن إيقافها بضبط `DO_NOT_TRACK=True`.
+- نعم. صدر الإصدار 1.14.0 في 
+- ، ولا يزال المستودع يتلقى المساهمات. أما Flowise فمؤرشف.
+- نعم. تُثبَّت الحزمة مفتوحة المصدر langflow عبر Docker أو pip/uv أو تطبيق Langflow Desktop وتعمل على عتادك. لا يلزم حساب IBM أو DataStax إلا للخدمات المدفوعة مثل Astra DB.
+- معالج ثنائي النواة و2 جيجابايت رام كحد أدنى، ويُوصى بمعالج متعدد النوى و4 جيجابايت رام على الأقل. يتطلب التثبيت عبر pip/uv إصدار Python من 3.11 إلى 3.14.
+- هل ما زالت هناك نسخة DataStax Langflow مستضافة؟
+- لا. أزالت DataStax خدمة DataStax Langflow من Astra في 
+-  ووجّهت المستخدمين إلى المشروع مفتوح المصدر. تذكر صفحة منتج IBM خدمة Langflow Cloud كوجهة للنشر، فتحقق من توفرها الحالي لدى IBM قبل الاعتماد عليها.
+- هل Langflow هو نفسه LangChain؟
+- لا. LangChain إطار عمل برمجي، أما Langflow فأداة بناء بصرية فوقه تربط فيها المكونات على لوحة ويمكنك تعديلها بلغة Python. وLangGraph مشروع LangChain المرتبط به لمسارات الوكلاء على شكل رسوم بيانية.
+- البرنامج مفتوح المصدر وتطبيق Langflow Desktop مجانيان. وتبقى عليك تكلفة العتاد أو الخادم وأي واجهة نماذج أو قاعدة بيانات مُدارة مدفوعة تربطها. ويجنّبك استخدام نموذج محلي عبر Ollama رسوم النموذج لكل طلب.
+- هل من الآمن إتاحة Langflow على الإنترنت؟
+- ليس دون حماية. كُشف عن عدة ثغرات حرجة، منها تنفيذ الأوامر عن بُعد، في 2025 و2026، وتدرج وكالة CISA الأمريكية ثغرات في Langflow ضمن المستغلة فعليًا. استخدم الإصدار الحالي، وأبقِ الدخول التلقائي معطلًا، وضعه خلف وكيل عكسي يتطلب المصادقة.
+- ما هو IBM Langflow Desktop؟
+- هو تطبيق سطح المكتب الذي تعرضه IBM للتطوير والنمذجة محليًا على macOS وWindows مع دعم النماذج المحلية. ولا يتضمن Shareable Playground ولا Voice Mode الموجودين في نسخة الخادم.
+- هل تحسم الاستضافة الذاتية مسألة حماية البيانات؟
+- لا. تبقي الاستضافة الذاتية المسارات والملفات على بنيتك، لكن البيانات تخرج إذا استدعى المسار نموذجًا سحابيًا أو قاعدة مُدارة، ويظل إرسال بيانات الاستخدام مفعلًا حتى توقفه. راجع التزاماتك، مثل أنظمة حماية البيانات الشخصية في دول الخليج، مع مختص؛ هذا ليس استشارة قانونية.
+- هل يناسب Langflow الشركات الصغيرة والمتوسطة؟
+- قد يناسبها إذا كان في الفريق من يدير الخادم ويطبق التحديثات ويقيّد الوصول. ويسمح ترخيص MIT بالاستضافة الذاتية دون رسوم ترخيص. تبيع IBM الدعم بشكل منفصل، ولم تختبر PromptQuorum تلك الخدمة.
+- https://github.com/langflow-ai/langflow/security/advisories
+- التنبيهات الأمنية لـ Langflow
+- الثغرات المنشورة والإصدارات المصلحة.
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- ملاحظات الإصدار بما فيها التغييرات غير المتوافقة.
+- https://docs.datastax.com/en/langflow/changelog.html
+- قيد إزالة DataStax Langflow من Astra.
+- https://www.ibm.com/products/langflow
+- الإصدارات وتطبيق سطح المكتب وتكامل watsonx Orchestrate.
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- فهرس CISA للثغرات المستغلة
+- قائمة حكومية أمريكية بالثغرات التي تُهاجم.
+- IBM은 Langflow Desktop과 watsonx Orchestrate 연동을 제공
+- 에 호스팅형 Langflow를 Astra에서 제거
+- 개 이상, 개발이 활발해 아카이브된 Flowise 저장소와 대조적
+- 에 Astra에서 제거되어 셀프호스팅이 기본 방식
+- 최신 버전을 사용할 것: 2025년과 2026년에 여러 심각한 보안 취약점이 공개·수정됨
+- 이러한 소유권 구조는 Flowise와는 다른 방식으로 지속성에 중요한 의미를 갖는다. Flowise는 2026년 자체 사업을 종료한 소규모 독립 회사(FlowiseAI)가 유지보수했다. 
+- IBM은 오픈소스 프로젝트용 지원(IBM Elite Support for Langflow)을 판매하고 IBM Langflow Desktop을 제공하며 Langflow 플로를 watsonx Orchestrate에 연결한다. 이는 개발에 계속 자금을 댈 상업적 이유가 된다.
+- IBM은 Langflow 플로를 watsonx Orchestrate에서 실행하는 연동을 안내
+- DataStax가 Astra에서 DataStax Langflow 제거
+- MIT 라이선스의 핵심 프로젝트는 상표 소유자와 관계없이 완전한 오픈소스이며 셀프호스팅할 수 있다. IBM의 유료 제품을 쓰든 쓰지 않든 같은 코드가 실행된다.
+- Langflow(MIT 라이선스, github.com/langflow-ai/langflow)는 Python으로 구축된 시각적 노드 기반 인터페이스를 통해 AI 에이전트와 RAG 애플리케이션을 만들고 배포하는 오픈소스 로우코드 플랫폼이다. 사이트 태그라인은 "Drag. Drop. Deploy."이며, 저장소는 GitHub 스타 
+- **그렇다 — RAG와 에이전트 오케스트레이션은 Langflow의 부가 기능이 아니라 핵심 사용 사례다.** 두 가지를 위한 전용 컴포넌트 카테고리가 있으며, DataStax(현재 IBM 소속)의 벡터 데이터베이스인 Astra DB용 컴포넌트도 포함된다.
+- Astra DB 컴포넌트는 현재 IBM이 소유한 데이터베이스에 연결한다. Langflow는 다른 벡터 데이터베이스도 지원하므로 여기에 묶이지 않는다.
+- Docker의 경우: `docker run -p 7860:7860 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER_PASSWORD=강력한_비밀번호 langflowai/langflow:latest`를 실행한 뒤 http://localhost:7860 을 열고 로그인한다.
+- pip/uv의 경우: Python 3.11–3.14를 설치하고 `uv pip install langflow -U`를 실행한 다음 `LANGFLOW_SUPERUSER_PASSWORD`에 슈퍼유저 비밀번호를 설정하고 `uv run langflow run`으로 서버를 시작한다.
+- 필요 없다. GitHub와 PyPI의 오픈소스 langflow 패키지는 DataStax나 IBM 계정 없이 동작한다. Astra DB 같은 유료 서비스를 연결할 때만 계정이 필요하다.
+- 문서상 최소 사양은 듀얼코어 CPU와 RAM 2GB이며, 멀티코어 CPU와 4GB 이상의 RAM이 권장된다. pip/uv 설치에는 Python 3.11~3.14가 필요하다.
+- Langflow는 셀프호스팅하기에 충분히 안전한가?
+- **최신 상태를 유지하고 접근을 제한할 때에만 그렇다.** Langflow는 사용자가 정의한 Python을 실행하므로, 인스턴스에 침입하면 많은 일을 할 수 있다.
+- 미국 CISA의 악용 확인 취약점 목록에는 2025년과 2026년에 추가된 Langflow 취약점이 있으며, 인증 없는 원격 코드 실행(CVE-2026-33017, 1.9.0에서 수정)도 포함된다
+- 또 다른 심각한 취약점은 자동 로그인 엔드포인트로 슈퍼유저 토큰을 얻을 수 있게 했다(CVE-2026-9103, 1.13.0에서 수정)
+- 최신 버전을 사용하고 프로젝트의 GitHub 보안 권고를 확인한다
+- `LANGFLOW_AUTO_LOGIN=false`를 유지하고 강력한 비밀번호와 명시적인 `LANGFLOW_SECRET_KEY`를 설정한다
+- 포트를 직접 노출하지 말고 인증이 있는 리버스 프록시를 사용한다
+- 커스텀 컴포넌트의 코드는 서버의 파일과 네트워크에 접근할 수 있으므로 컨테이너를 격리하고 신뢰할 수 없는 플로는 실행하지 않는다
+- PromptQuorum은 Langflow에 대한 자체 보안 감사를 하지 않았다.
+- 팀이 이미 Astra DB나 IBM watsonx Orchestrate를 사용 중이거나 사용할 계획이 있고 네이티브 통합을 원하는 경우
+- 대형 엔터프라이즈 벤더가 결국 로드맵을 자사의 상업적 제품(Astra DB, watsonx Orchestrate) 쪽으로 유도할 가능성을 경계하는 경우
+- Langflow의 핵심 패키지는 MIT 라이선스이며 IBM이나 DataStax에 연결하지 않고 완전히 셀프호스팅할 수 있다. IBM Elite Support for Langflow, watsonx Orchestrate, Astra DB 같은 유료 제품은 선택 사항이다. 다만 Langflow는 기본적으로 가명 처리된 사용 텔레메트리를 전송하며 `DO_NOT_TRACK=True`로 끌 수 있다.
+- 에 출시되었고 저장소에는 커밋이 계속되고 있다. 반면 Flowise는 아카이브되었다.
+- 가능하다. 오픈소스 langflow 패키지는 Docker, pip/uv 또는 Langflow Desktop 앱으로 설치하며 자체 하드웨어에서 실행된다. IBM이나 DataStax 계정은 Astra DB 같은 유료 서비스에만 필요하다.
+- 최소 듀얼코어 CPU와 RAM 2GB, 권장은 멀티코어 CPU와 4GB 이상의 RAM이다. pip/uv 설치에는 Python 3.11~3.14가 필요하다.
+- 호스팅형 DataStax Langflow는 아직 있는가?
+- 에 DataStax Langflow를 Astra에서 제거하고 오픈소스 프로젝트를 안내했다. IBM 제품 페이지는 배포 대상으로 Langflow Cloud를 언급하지만, 계획에 넣기 전에 현재 이용 가능 여부를 IBM에 확인해야 한다.
+- Langflow(랭플로우)와 LangChain은 같은 것인가?
+- 아니다. LangChain은 코드 프레임워크이고 Langflow(랭플로우)는 그 위에 만든 시각적 빌더다. 캔버스에서 컴포넌트를 연결하고 Python으로 수정할 수도 있다. LangGraph는 에이전트 흐름을 그래프로 다루는 관련 LangChain 프로젝트다.
+- 오픈소스 소프트웨어와 Langflow Desktop은 무료다. 하드웨어나 서버, 연결하는 유료 모델 API나 관리형 데이터베이스 비용은 따로 든다. Ollama로 로컬 모델을 쓰면 요청당 모델 요금이 없다.
+- Langflow를 인터넷에 공개해도 안전한가?
+- 보호 장치 없이는 안전하지 않다. 2025년과 2026년에 원격 코드 실행을 포함한 심각한 취약점이 여럿 공개되었고, 미국 CISA는 Langflow 취약점을 실제 악용 사례로 등재했다. 최신 버전을 사용하고 자동 로그인은 끈 채 인증이 있는 리버스 프록시 뒤에 두어야 한다.
+- IBM Langflow Desktop이란 무엇인가?
+- IBM이 macOS와 Windows에서의 로컬 개발·프로토타이핑용으로 안내하는 데스크톱 앱이며 로컬 모델을 지원한다. 서버 버전의 Shareable Playground와 Voice Mode는 없다.
+- 셀프호스팅하면 개인정보 보호 문제가 해결되는가?
+- 아니다. 셀프호스팅하면 플로와 파일은 자체 인프라에 남지만, 플로가 클라우드 모델이나 관리형 데이터베이스를 호출하면 데이터가 외부로 나가며 텔레메트리는 끄기 전까지 켜져 있다. 개인정보보호법상 의무는 전문가에게 확인해야 한다. 이는 법률 자문이 아니다.
+- 서버를 운영하고 업데이트를 적용하며 접근을 제한할 사람이 있다면 고려할 만하다. MIT 라이선스라서 라이선스 비용 없이 셀프호스팅할 수 있다. IBM은 지원을 별도로 판매하며 PromptQuorum은 그 서비스를 테스트하지 않았다.
+- https://github.com/langflow-ai/langflow/security/advisories
+- https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+- https://docs.datastax.com/en/langflow/changelog.html
+- Astra에서 DataStax Langflow를 제거한 기록.
+- https://www.ibm.com/products/langflow
+- 에디션, 데스크톱 앱, watsonx Orchestrate 연동.
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- 실제 공격이 확인된 취약점의 미국 정부 목록.

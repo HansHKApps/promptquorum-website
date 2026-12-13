@@ -60,7 +60,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**No eGPU works natively on Apple Silicon MacBooks (M1–M5): macOS has no driver for external GPUs, and Razer states its Core X V2 is "not supported by M1 & later Mac devices". The only route is Tiny Corp\'s TinyGPU driver, which Tiny Corp says Apple approved: it runs AI compute on AMD RDNA 3+ or NVIDIA Ampere+ eGPUs over Thunderbolt or USB4, but its documentation covers only tinygrad — not Ollama, llama.cpp or MLX. For a supported setup, use a Mac mini M5 Pro or an OCuLink mini PC served over your LAN.**',
     quickAnswerTop: {
@@ -143,39 +143,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'What to Do Instead: Real Alternatives',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro (up to 64 GB) — Best macOS Option',
-            content: 'Apple\'s Mac mini with M5 Pro (available since September 22, 2026) starts at $1,699 and offers up to 64 GB of unified memory at 307 GB/s. Token generation is limited by memory bandwidth, so a 32B Q4 model of roughly 19–20 GB has a theoretical ceiling near 15 tok/s at that bandwidth; real speeds are lower. Choose it for 32B-class models that must fit in memory without a separate GPU machine. The base Mac mini M6 (from $899, up to 32 GB, 170 GB/s) suits 7B–14B models.',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro on Amazon', url: 'https://www.amazon.com/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'OCuLink Mini PC + RTX 3090 (Best GPU/Portable Combo)',
-            content: 'A mini PC with an OCuLink port — such as the Minisforum UM890 Pro (Ryzen 9 8945HS, barebones from $479 at its 2024 launch) or the AOOSTAR GEM12+ Pro (barebones listed around $359) — connects to a desktop GPU in an OCuLink dock. OCuLink is not hot-swappable: power the PC off before connecting. Community llama.cpp benchmarks report roughly 90–95 tok/s for an 8B Q4_K_M model on an RTX 3090; sources disagree and results depend on context length and build. Run Ollama on the mini PC and serve it over LAN; the MacBook stays the client.',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink on Amazon', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro on Amazon', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB on Amazon', url: 'https://www.amazon.com/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'TinyGPU Driver + eGPU on Apple Silicon Mac (Experimental)',
-            content: 'Tiny Corp\'s TinyGPU driver enables compute on AMD RDNA 3+ and NVIDIA Ampere+ eGPUs over Thunderbolt or USB4 on macOS 13+. It is documented for tinygrad only (run with DEV=AMD or DEV=NV python3 -m tinygrad.llm), NVIDIA cards need Docker Desktop, and Plugable reported little improvement over baseline on an M2 MacBook Pro. It is a third-party driver, not Apple-native Metal support, so expect compatibility changes as macOS evolves. Treat it as an experiment, not a daily setup.',
-            affiliateLinks: [
-              { label: 'RTX 4090 eGPU on Amazon (for TinyGPU setup)', url: 'https://www.amazon.com/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'Thunderbolt eGPU on Windows/Linux Laptop (If Not on Mac)',
-            content: 'On an x86 Windows or Linux laptop with Thunderbolt 4 or 5, an eGPU works with Ollama. The link is slower than a native PCIe slot, but once the model sits in VRAM, token generation depends mostly on the GPU\'s own memory bandwidth, so real-world losses are smaller than the link gap suggests. The Razer Core X V2 ($349.99, Thunderbolt 5, no power supply included) is built for Windows; Razer\'s page states eGPUs are not supported on M1 and later Macs.',
-            affiliateLinks: [
-              { label: 'Razer Core X V2 eGPU Enclosure on Amazon', url: 'https://www.amazon.com/dp/B0FFQFDZWX' },
-              { label: 'Razer Core X (original) on Amazon', url: 'https://www.amazon.com/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro (up to 64 GB) — Best macOS Option', content: 'Apple\'s Mac mini with M5 Pro (available since September 22, 2026) starts at $1,699 and offers up to 64 GB of unified memory at 307 GB/s. Token generation is limited by memory bandwidth, so a 32B Q4 model of roughly 19–20 GB has a theoretical ceiling near 15 tok/s at that bandwidth; real speeds are lower. Choose it for 32B-class models that must fit in memory without a separate GPU machine. The base Mac mini M6 (from $899, up to 32 GB, 170 GB/s) suits 7B–14B models.', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro on Amazon', url: 'https://www.amazon.com/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'OCuLink Mini PC + RTX 3090 (Best GPU/Portable Combo)', content: 'A mini PC with an OCuLink port — such as the Minisforum UM890 Pro (Ryzen 9 8945HS, barebones from $479 at its 2024 launch) or the AOOSTAR GEM12+ Pro (barebones listed around $359) — connects to a desktop GPU in an OCuLink dock. OCuLink is not hot-swappable: power the PC off before connecting. Community llama.cpp benchmarks report roughly 90–95 tok/s for an 8B Q4_K_M model on an RTX 3090; sources disagree and results depend on context length and build. Run Ollama on the mini PC and serve it over LAN; the MacBook stays the client.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink on Amazon', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro on Amazon', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB on Amazon', url: 'https://www.amazon.com/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'TinyGPU Driver + eGPU on Apple Silicon Mac (Experimental)', content: 'Tiny Corp\'s TinyGPU driver enables compute on AMD RDNA 3+ and NVIDIA Ampere+ eGPUs over Thunderbolt or USB4 on macOS 13+. It is documented for tinygrad only (run with DEV=AMD or DEV=NV python3 -m tinygrad.llm), NVIDIA cards need Docker Desktop, and Plugable reported little improvement over baseline on an M2 MacBook Pro. It is a third-party driver, not Apple-native Metal support, so expect compatibility changes as macOS evolves. Treat it as an experiment, not a daily setup.', affiliateLinks: [
+{ label: 'RTX 4090 eGPU on Amazon (for TinyGPU setup)', url: 'https://www.amazon.com/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'Thunderbolt eGPU on Windows/Linux Laptop (If Not on Mac)', content: 'On an x86 Windows or Linux laptop with Thunderbolt 4 or 5, an eGPU works with Ollama. The link is slower than a native PCIe slot, but once the model sits in VRAM, token generation depends mostly on the GPU\'s own memory bandwidth, so real-world losses are smaller than the link gap suggests. The Razer Core X V2 ($349.99, Thunderbolt 5, no power supply included) is built for Windows; Razer\'s page states eGPUs are not supported on M1 and later Macs.', affiliateLinks: [
+{ label: 'Razer Core X V2 eGPU Enclosure on Amazon', url: 'https://www.amazon.com/dp/B0FFQFDZWX' },
+{ label: 'Razer Core X (original) on Amazon', url: 'https://www.amazon.com/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -323,7 +302,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**Keine eGPU läuft nativ an einem Apple-Silicon-MacBook (M1–M5): macOS hat keinen Treiber für externe GPUs, und Razer gibt für das Core X V2 an: „not supported by M1 & later Mac devices“. Der einzige Weg ist Tiny Corps TinyGPU-Treiber, den laut Tiny Corp Apple freigegeben hat: Er ermöglicht KI-Compute auf AMD-RDNA-3+- oder NVIDIA-Ampere+-eGPUs über Thunderbolt oder USB4, ist aber nur für tinygrad dokumentiert — nicht für Ollama, llama.cpp oder MLX. Für ein unterstütztes Setup: Mac mini M5 Pro oder ein OCuLink-Mini-PC, der im LAN bereitgestellt wird.**',
     quickAnswerTop: {
@@ -406,39 +385,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'Echte Alternativen für GPU-beschleunigtes LLM am Mac',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro (bis 64 GB) — Beste macOS-Option',
-            content: 'Apples Mac mini mit M5 Pro (seit 22. September 2026 erhältlich) startet bei 1.699 $ (US-Preis) und bietet bis zu 64 GB Unified Memory mit 307 GB/s. Die Token-Generierung ist durch die Speicherbandbreite begrenzt: Ein 32B-Q4-Modell von etwa 19–20 GB hat bei dieser Bandbreite eine theoretische Obergrenze von rund 15 Tok/s; reale Werte liegen darunter. Geeignet für 32B-Modelle, die ohne separaten GPU-Rechner in den Speicher passen sollen. Der Basis-Mac-mini M6 (ab 899 $, bis 32 GB, 170 GB/s) passt zu 7B–14B-Modellen.',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro bei Amazon.de', url: 'https://www.amazon.de/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'OCuLink-Mini-PC + RTX 3090 (Beste GPU/Portable-Kombination)',
-            content: 'Ein Mini-PC mit OCuLink-Anschluss — etwa Minisforum UM890 Pro (Ryzen 9 8945HS, Barebone zum Marktstart 2024 ab 479 $) oder AOOSTAR GEM12+ Pro (Barebone um 359 $ gelistet) — verbindet sich über ein OCuLink-Dock mit einer Desktop-GPU. OCuLink ist nicht hot-swap-fähig: PC vor dem Anschließen ausschalten. Community-Benchmarks mit llama.cpp nennen grob 90–95 Tok/s für ein 8B-Q4_K_M-Modell auf einer RTX 3090; die Quellen weichen ab, Ergebnisse hängen von Kontextlänge und Build ab. Ollama auf dem Mini-PC betreiben und per LAN bereitstellen; das MacBook bleibt Client.',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink bei Amazon.de', url: 'https://www.amazon.de/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro bei Amazon.de', url: 'https://www.amazon.de/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB bei Amazon.de', url: 'https://www.amazon.de/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'TinyGPU-Treiber + eGPU am Apple-Silicon-Mac (experimentell)',
-            content: 'Tiny Corps TinyGPU-Treiber ermöglicht Compute auf AMD-RDNA-3+- und NVIDIA-Ampere+-eGPUs über Thunderbolt oder USB4 ab macOS 13. Er ist nur für tinygrad dokumentiert (Start mit DEV=AMD oder DEV=NV python3 -m tinygrad.llm), NVIDIA-Karten brauchen Docker Desktop, und Plugable sah an einem M2 MacBook Pro kaum Verbesserung gegenüber der Basis. Es ist ein Treiber eines Drittanbieters, keine native Metal-Unterstützung; Kompatibilitätsänderungen mit neuen macOS-Versionen sind zu erwarten. Als Experiment betrachten, nicht als Alltags-Setup.',
-            affiliateLinks: [
-              { label: 'RTX 4090 eGPU bei Amazon.de (für TinyGPU-Setup)', url: 'https://www.amazon.de/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'Thunderbolt-eGPU an Windows-/Linux-Laptop (falls kein Mac)',
-            content: 'An einem x86-Laptop mit Windows oder Linux und Thunderbolt 4 oder 5 funktioniert eine eGPU mit Ollama. Der Link ist langsamer als ein nativer PCIe-Slot, doch sobald das Modell im VRAM liegt, hängt die Token-Generierung vor allem von der Speicherbandbreite der GPU ab; reale Einbußen sind kleiner, als die Linklücke vermuten lässt. Das Razer Core X V2 (349,99 $, Thunderbolt 5, ohne Netzteil) ist für Windows gebaut; Razers Seite nennt eGPUs an M1 und neueren Macs als nicht unterstützt.',
-            affiliateLinks: [
-              { label: 'Razer Core X V2 eGPU-Gehäuse bei Amazon.de', url: 'https://www.amazon.de/s?k=Razer+Core+X+V2' },
-              { label: 'Razer Core X (Original) bei Amazon.de', url: 'https://www.amazon.de/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro (bis 64 GB) — Beste macOS-Option', content: 'Apples Mac mini mit M5 Pro (seit 22. September 2026 erhältlich) startet bei 1.699 $ (US-Preis) und bietet bis zu 64 GB Unified Memory mit 307 GB/s. Die Token-Generierung ist durch die Speicherbandbreite begrenzt: Ein 32B-Q4-Modell von etwa 19–20 GB hat bei dieser Bandbreite eine theoretische Obergrenze von rund 15 Tok/s; reale Werte liegen darunter. Geeignet für 32B-Modelle, die ohne separaten GPU-Rechner in den Speicher passen sollen. Der Basis-Mac-mini M6 (ab 899 $, bis 32 GB, 170 GB/s) passt zu 7B–14B-Modellen.', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro bei Amazon.de', url: 'https://www.amazon.de/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'OCuLink-Mini-PC + RTX 3090 (Beste GPU/Portable-Kombination)', content: 'Ein Mini-PC mit OCuLink-Anschluss — etwa Minisforum UM890 Pro (Ryzen 9 8945HS, Barebone zum Marktstart 2024 ab 479 $) oder AOOSTAR GEM12+ Pro (Barebone um 359 $ gelistet) — verbindet sich über ein OCuLink-Dock mit einer Desktop-GPU. OCuLink ist nicht hot-swap-fähig: PC vor dem Anschließen ausschalten. Community-Benchmarks mit llama.cpp nennen grob 90–95 Tok/s für ein 8B-Q4_K_M-Modell auf einer RTX 3090; die Quellen weichen ab, Ergebnisse hängen von Kontextlänge und Build ab. Ollama auf dem Mini-PC betreiben und per LAN bereitstellen; das MacBook bleibt Client.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink bei Amazon.de', url: 'https://www.amazon.de/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro bei Amazon.de', url: 'https://www.amazon.de/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB bei Amazon.de', url: 'https://www.amazon.de/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'TinyGPU-Treiber + eGPU am Apple-Silicon-Mac (experimentell)', content: 'Tiny Corps TinyGPU-Treiber ermöglicht Compute auf AMD-RDNA-3+- und NVIDIA-Ampere+-eGPUs über Thunderbolt oder USB4 ab macOS 13. Er ist nur für tinygrad dokumentiert (Start mit DEV=AMD oder DEV=NV python3 -m tinygrad.llm), NVIDIA-Karten brauchen Docker Desktop, und Plugable sah an einem M2 MacBook Pro kaum Verbesserung gegenüber der Basis. Es ist ein Treiber eines Drittanbieters, keine native Metal-Unterstützung; Kompatibilitätsänderungen mit neuen macOS-Versionen sind zu erwarten. Als Experiment betrachten, nicht als Alltags-Setup.', affiliateLinks: [
+{ label: 'RTX 4090 eGPU bei Amazon.de (für TinyGPU-Setup)', url: 'https://www.amazon.de/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'Thunderbolt-eGPU an Windows-/Linux-Laptop (falls kein Mac)', content: 'An einem x86-Laptop mit Windows oder Linux und Thunderbolt 4 oder 5 funktioniert eine eGPU mit Ollama. Der Link ist langsamer als ein nativer PCIe-Slot, doch sobald das Modell im VRAM liegt, hängt die Token-Generierung vor allem von der Speicherbandbreite der GPU ab; reale Einbußen sind kleiner, als die Linklücke vermuten lässt. Das Razer Core X V2 (349,99 $, Thunderbolt 5, ohne Netzteil) ist für Windows gebaut; Razers Seite nennt eGPUs an M1 und neueren Macs als nicht unterstützt.', affiliateLinks: [
+{ label: 'Razer Core X V2 eGPU-Gehäuse bei Amazon.de', url: 'https://www.amazon.de/s?k=Razer+Core+X+V2' },
+{ label: 'Razer Core X (Original) bei Amazon.de', url: 'https://www.amazon.de/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -586,7 +544,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**Aucune eGPU ne fonctionne nativement sur un MacBook Apple Silicon (M1–M5) : macOS n\'a pas de pilote pour les GPU externes, et Razer indique que son Core X V2 est « not supported by M1 & later Mac devices ». La seule voie est le pilote TinyGPU de Tiny Corp, que Tiny Corp dit approuvé par Apple : il exécute du calcul IA sur des eGPU AMD RDNA 3+ ou NVIDIA Ampere+ via Thunderbolt ou USB4, mais sa documentation ne couvre que tinygrad — pas Ollama, llama.cpp ni MLX. Pour une configuration prise en charge : un Mac mini M5 Pro ou un mini PC OCuLink servi sur votre réseau local.**',
     quickAnswerTop: {
@@ -669,39 +627,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'Vraies alternatives pour l\'inférence GPU sur Mac',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro (jusqu\'à 64 Go) — Meilleure option macOS',
-            content: 'Le Mac mini M5 Pro d\'Apple (disponible depuis le 22 septembre 2026) démarre à 1 699 $ (prix US) et offre jusqu\'à 64 Go de mémoire unifiée à 307 Go/s. La génération de tokens est limitée par la bande passante mémoire : un modèle 32B Q4 d\'environ 19–20 Go a un plafond théorique proche de 15 tok/s à cette bande passante ; les vitesses réelles sont inférieures. À choisir pour des modèles de classe 32B qui doivent tenir en mémoire sans machine GPU séparée. Le Mac mini M6 de base (dès 899 $, jusqu\'à 32 Go, 170 Go/s) convient aux modèles 7B–14B.',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'Mini PC OCuLink + RTX 3090 (Meilleure combo GPU/portable)',
-            content: 'Un mini PC avec port OCuLink — comme le Minisforum UM890 Pro (Ryzen 9 8945HS, barebone dès 479 $ à son lancement en 2024) ou l\'AOOSTAR GEM12+ Pro (barebone listé autour de 359 $) — se relie à un GPU de bureau via un dock OCuLink. OCuLink ne se branche pas à chaud : éteignez le PC avant de connecter. Des benchmarks communautaires llama.cpp indiquent environ 90–95 tok/s pour un modèle 8B Q4_K_M sur une RTX 3090 ; les sources divergent et les résultats dépendent de la longueur de contexte et de la version. Exécutez Ollama sur le mini PC et servez-le en LAN ; le MacBook reste le client.',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink sur Amazon.fr', url: 'https://www.amazon.fr/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB sur Amazon.fr', url: 'https://www.amazon.fr/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'Pilote TinyGPU + eGPU sur Mac Apple Silicon (expérimental)',
-            content: 'Le pilote TinyGPU de Tiny Corp active le calcul sur des eGPU AMD RDNA 3+ et NVIDIA Ampere+ via Thunderbolt ou USB4 sous macOS 13+. Il n\'est documenté que pour tinygrad (lancement avec DEV=AMD ou DEV=NV python3 -m tinygrad.llm), les cartes NVIDIA exigent Docker Desktop, et Plugable a constaté peu d\'amélioration par rapport à la base sur un MacBook Pro M2. C\'est un pilote tiers, pas une prise en charge Metal native ; attendez-vous à des changements de compatibilité au fil de macOS. À traiter comme une expérience, pas comme une configuration quotidienne.',
-            affiliateLinks: [
-              { label: 'eGPU RTX 4090 sur Amazon.fr (pour TinyGPU)', url: 'https://www.amazon.fr/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'eGPU Thunderbolt sur portable Windows/Linux (hors Mac)',
-            content: 'Sur un portable x86 Windows ou Linux avec Thunderbolt 4 ou 5, une eGPU fonctionne avec Ollama. La liaison est plus lente qu\'un slot PCIe natif, mais une fois le modèle en VRAM, la génération de tokens dépend surtout de la bande passante mémoire du GPU ; les pertes réelles sont plus faibles que l\'écart de liaison ne le laisse penser. Le Razer Core X V2 (349,99 $, Thunderbolt 5, alimentation non incluse) est conçu pour Windows ; la page de Razer indique que les eGPU ne sont pas pris en charge sur les Mac M1 et suivants.',
-            affiliateLinks: [
-              { label: 'Boîtier eGPU Razer Core X V2 sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Razer+Core+X+V2' },
-              { label: 'Razer Core X (original) sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro (jusqu\'à 64 Go) — Meilleure option macOS', content: 'Le Mac mini M5 Pro d\'Apple (disponible depuis le 22 septembre 2026) démarre à 1 699 $ (prix US) et offre jusqu\'à 64 Go de mémoire unifiée à 307 Go/s. La génération de tokens est limitée par la bande passante mémoire : un modèle 32B Q4 d\'environ 19–20 Go a un plafond théorique proche de 15 tok/s à cette bande passante ; les vitesses réelles sont inférieures. À choisir pour des modèles de classe 32B qui doivent tenir en mémoire sans machine GPU séparée. Le Mac mini M6 de base (dès 899 $, jusqu\'à 32 Go, 170 Go/s) convient aux modèles 7B–14B.', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Meilleure combo GPU/portable)', content: 'Un mini PC avec port OCuLink — comme le Minisforum UM890 Pro (Ryzen 9 8945HS, barebone dès 479 $ à son lancement en 2024) ou l\'AOOSTAR GEM12+ Pro (barebone listé autour de 359 $) — se relie à un GPU de bureau via un dock OCuLink. OCuLink ne se branche pas à chaud : éteignez le PC avant de connecter. Des benchmarks communautaires llama.cpp indiquent environ 90–95 tok/s pour un modèle 8B Q4_K_M sur une RTX 3090 ; les sources divergent et les résultats dépendent de la longueur de contexte et de la version. Exécutez Ollama sur le mini PC et servez-le en LAN ; le MacBook reste le client.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink sur Amazon.fr', url: 'https://www.amazon.fr/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB sur Amazon.fr', url: 'https://www.amazon.fr/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'Pilote TinyGPU + eGPU sur Mac Apple Silicon (expérimental)', content: 'Le pilote TinyGPU de Tiny Corp active le calcul sur des eGPU AMD RDNA 3+ et NVIDIA Ampere+ via Thunderbolt ou USB4 sous macOS 13+. Il n\'est documenté que pour tinygrad (lancement avec DEV=AMD ou DEV=NV python3 -m tinygrad.llm), les cartes NVIDIA exigent Docker Desktop, et Plugable a constaté peu d\'amélioration par rapport à la base sur un MacBook Pro M2. C\'est un pilote tiers, pas une prise en charge Metal native ; attendez-vous à des changements de compatibilité au fil de macOS. À traiter comme une expérience, pas comme une configuration quotidienne.', affiliateLinks: [
+{ label: 'eGPU RTX 4090 sur Amazon.fr (pour TinyGPU)', url: 'https://www.amazon.fr/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'eGPU Thunderbolt sur portable Windows/Linux (hors Mac)', content: 'Sur un portable x86 Windows ou Linux avec Thunderbolt 4 ou 5, une eGPU fonctionne avec Ollama. La liaison est plus lente qu\'un slot PCIe natif, mais une fois le modèle en VRAM, la génération de tokens dépend surtout de la bande passante mémoire du GPU ; les pertes réelles sont plus faibles que l\'écart de liaison ne le laisse penser. Le Razer Core X V2 (349,99 $, Thunderbolt 5, alimentation non incluse) est conçu pour Windows ; la page de Razer indique que les eGPU ne sont pas pris en charge sur les Mac M1 et suivants.', affiliateLinks: [
+{ label: 'Boîtier eGPU Razer Core X V2 sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Razer+Core+X+V2' },
+{ label: 'Razer Core X (original) sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -849,7 +786,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**Apple Silicon搭載MacBook（M1〜M5）では、eGPUはネイティブに動作しません。macOSには外部GPU用ドライバがなく、RazerもCore X V2を「not supported by M1 & later Mac devices」としています。唯一の経路はTiny CorpのTinyGPUドライバ（Tiny Corpによれば、Appleが承認済み）で、ThunderboltまたはUSB4経由でAMD RDNA 3以降／NVIDIA Ampere以降のeGPUでAI計算を実行できますが、ドキュメントがあるのはtinygradのみで、Ollama・llama.cpp・MLXは対象外です。サポートされる構成としては、Mac mini M5 Proか、LAN経由で提供するOCuLinkミニPCを使います。**',
     quickAnswerTop: {
@@ -932,39 +869,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'Mac上のGPU推論のための実際の代替案',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro（最大64GB）——最良のmacOS選択肢',
-            content: 'AppleのMac mini M5 Pro（2026年9月22日発売）は米国価格1,699ドルからで、最大64GBのユニファイドメモリ（307GB/s）を搭載します。トークン生成はメモリ帯域に制約され、約19〜20GBの32B Q4モデルは、この帯域での理論上限が約15 tok/sです。実測はこれより低くなります。別のGPUマシンなしで32Bクラスのモデルをメモリに載せたい場合に適します。ベースのMac mini M6（899ドルから、最大32GB、170GB/s）は7B〜14Bモデル向けです。',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'OCuLinkミニPC + RTX 3090（最良のGPU／ポータブル構成）',
-            content: 'OCuLinkポート付きミニPC（例：Minisforum UM890 Pro＝Ryzen 9 8945HS、2024年発売時のベアボーンは479ドルから。AOOSTAR GEM12+ Pro＝ベアボーン約359ドルで掲載）を、OCuLinkドック経由でデスクトップ用GPUに接続します。OCuLinkはホットスワップ不可なので、接続前にPCの電源を切ってください。コミュニティのllama.cppベンチマークでは、RTX 3090で8B Q4_K_Mモデルがおおよそ90〜95 tok/sと報告されていますが、情報源により差があり、コンテキスト長やビルドに依存します。ミニPCでOllamaを動かしLANで提供し、MacBookはクライアントのままにします。',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'TinyGPUドライバ + Apple Silicon MacのeGPU（実験的）',
-            content: 'Tiny CorpのTinyGPUドライバは、macOS 13以降でThunderboltまたはUSB4経由のAMD RDNA 3以降／NVIDIA Ampere以降のeGPUでの計算を可能にします。ドキュメントがあるのはtinygradのみ（DEV=AMDまたはDEV=NV python3 -m tinygrad.llmで実行）で、NVIDIAカードにはDocker Desktopが必要です。PlugableはM2 MacBook Proでベースラインからの改善は小さいと報告しています。サードパーティ製ドライバでありAppleネイティブのMetal対応ではないため、macOSの更新に伴う互換性の変化が起こり得ます。日常用ではなく実験として扱ってください。',
-            affiliateLinks: [
-              { label: 'RTX 4090 eGPU（Amazon.co.jp、TinyGPU用）', url: 'https://www.amazon.co.jp/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'Windows／LinuxノートPCのThunderbolt eGPU（Macを使わない場合）',
-            content: 'ThunderboltのあるWindowsまたはLinuxのx86ノートPCでは、eGPUはOllamaで動作します。リンクはネイティブのPCIeスロットより遅いものの、モデルがVRAMに載れば、トークン生成は主にGPUのメモリ帯域に依存するため、実際の低下はリンク差から想像するより小さくなります。Razer Core X V2（349.99ドル、Thunderbolt 5、電源別売）はWindows向けで、RazerのページにはM1以降のMacではeGPU非対応とあります。',
-            affiliateLinks: [
-              { label: 'Razer Core X V2 eGPU筐体（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Razer+Core+X+V2' },
-              { label: 'Razer Core X（初代）（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro（最大64GB）——最良のmacOS選択肢', content: 'AppleのMac mini M5 Pro（2026年9月22日発売）は米国価格1,699ドルからで、最大64GBのユニファイドメモリ（307GB/s）を搭載します。トークン生成はメモリ帯域に制約され、約19〜20GBの32B Q4モデルは、この帯域での理論上限が約15 tok/sです。実測はこれより低くなります。別のGPUマシンなしで32Bクラスのモデルをメモリに載せたい場合に適します。ベースのMac mini M6（899ドルから、最大32GB、170GB/s）は7B〜14Bモデル向けです。', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'OCuLinkミニPC + RTX 3090（最良のGPU／ポータブル構成）', content: 'OCuLinkポート付きミニPC（例：Minisforum UM890 Pro＝Ryzen 9 8945HS、2024年発売時のベアボーンは479ドルから。AOOSTAR GEM12+ Pro＝ベアボーン約359ドルで掲載）を、OCuLinkドック経由でデスクトップ用GPUに接続します。OCuLinkはホットスワップ不可なので、接続前にPCの電源を切ってください。コミュニティのllama.cppベンチマークでは、RTX 3090で8B Q4_K_Mモデルがおおよそ90〜95 tok/sと報告されていますが、情報源により差があり、コンテキスト長やビルドに依存します。ミニPCでOllamaを動かしLANで提供し、MacBookはクライアントのままにします。', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'TinyGPUドライバ + Apple Silicon MacのeGPU（実験的）', content: 'Tiny CorpのTinyGPUドライバは、macOS 13以降でThunderboltまたはUSB4経由のAMD RDNA 3以降／NVIDIA Ampere以降のeGPUでの計算を可能にします。ドキュメントがあるのはtinygradのみ（DEV=AMDまたはDEV=NV python3 -m tinygrad.llmで実行）で、NVIDIAカードにはDocker Desktopが必要です。PlugableはM2 MacBook Proでベースラインからの改善は小さいと報告しています。サードパーティ製ドライバでありAppleネイティブのMetal対応ではないため、macOSの更新に伴う互換性の変化が起こり得ます。日常用ではなく実験として扱ってください。', affiliateLinks: [
+{ label: 'RTX 4090 eGPU（Amazon.co.jp、TinyGPU用）', url: 'https://www.amazon.co.jp/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'Windows／LinuxノートPCのThunderbolt eGPU（Macを使わない場合）', content: 'ThunderboltのあるWindowsまたはLinuxのx86ノートPCでは、eGPUはOllamaで動作します。リンクはネイティブのPCIeスロットより遅いものの、モデルがVRAMに載れば、トークン生成は主にGPUのメモリ帯域に依存するため、実際の低下はリンク差から想像するより小さくなります。Razer Core X V2（349.99ドル、Thunderbolt 5、電源別売）はWindows向けで、RazerのページにはM1以降のMacではeGPU非対応とあります。', affiliateLinks: [
+{ label: 'Razer Core X V2 eGPU筐体（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Razer+Core+X+V2' },
+{ label: 'Razer Core X（初代）（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -1112,7 +1028,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**搭载Apple Silicon的MacBook（M1–M5）无法原生使用eGPU：macOS没有外置GPU驱动，Razer也注明Core X V2“not supported by M1 & later Mac devices”。唯一途径是Tiny Corp的TinyGPU驱动（Tiny Corp称已获Apple批准），可通过Thunderbolt或USB4让AMD RDNA 3+或NVIDIA Ampere+ eGPU运行AI计算，但其文档仅涵盖tinygrad，不包括Ollama、llama.cpp或MLX。要获得受支持的方案，请使用Mac mini M5 Pro，或通过局域网提供服务的OCuLink迷你PC。**',
     quickAnswerTop: {
@@ -1195,39 +1111,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'Mac上GPU推理的真实替代方案',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro（最高64GB）——最佳macOS选择',
-            content: 'Apple的Mac mini M5 Pro（2026年9月22日起发售）美国售价1,699美元起，最高提供64GB统一内存，带宽307GB/s。token生成受内存带宽限制：约19–20GB的32B Q4模型在该带宽下理论上限约为15 tok/s，实际速度更低。适合需要在不借助独立GPU机器的情况下把32B级模型装进内存的场景。基础款Mac mini M6（899美元起，最高32GB，170GB/s）适合7B–14B模型。',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro（京东）', url: 'https://search.jd.com/Search?keyword=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'OCuLink迷你PC + RTX 3090（最佳GPU/便携组合）',
-            content: '带OCuLink接口的迷你PC——例如Minisforum UM890 Pro（Ryzen 9 8945HS，2024年上市时准系统479美元起）或AOOSTAR GEM12+ Pro（准系统标价约359美元）——通过OCuLink扩展坞连接台式GPU。OCuLink不支持热插拔：连接前请先关机。社区llama.cpp基准测试报告RTX 3090上8B Q4_K_M模型约为90–95 tok/s；不同来源之间有出入，结果取决于上下文长度和构建版本。在迷你PC上运行Ollama并通过局域网提供服务；MacBook继续作为客户端。',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink（京东）', url: 'https://search.jd.com/Search?keyword=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro（京东）', url: 'https://search.jd.com/Search?keyword=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB（京东）', url: 'https://search.jd.com/Search?keyword=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'TinyGPU驱动 + Apple Silicon Mac上的eGPU（实验性）',
-            content: 'Tiny Corp的TinyGPU驱动可在macOS 13+上通过Thunderbolt或USB4启用AMD RDNA 3+和NVIDIA Ampere+ eGPU的计算。它仅有tinygrad文档（运行DEV=AMD或DEV=NV python3 -m tinygrad.llm），NVIDIA显卡需要Docker Desktop，Plugable在M2 MacBook Pro上发现相比基线提升很小。这是第三方驱动，不是Apple原生Metal支持；随着macOS演进，预计会出现兼容性变化。请把它当作实验，而不是日常方案。',
-            affiliateLinks: [
-              { label: 'RTX 4090 eGPU（京东，用于TinyGPU）', url: 'https://search.jd.com/Search?keyword=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'Windows/Linux笔记本上的Thunderbolt eGPU（不用Mac时）',
-            content: '在带Thunderbolt 4或5的x86 Windows或Linux笔记本上，eGPU可配合Ollama使用。链路比原生PCIe插槽慢，但模型装入显存后，token生成主要取决于GPU自身的显存带宽，因此实际损失比链路差距所暗示的要小。Razer Core X V2（349.99美元，Thunderbolt 5，不含电源）为Windows设计；Razer页面注明M1及更新的Mac不支持eGPU。',
-            affiliateLinks: [
-              { label: 'Razer Core X V2 eGPU外壳（京东）', url: 'https://search.jd.com/Search?keyword=Razer+Core+X+V2' },
-              { label: 'Razer Core X（初代）（京东）', url: 'https://search.jd.com/Search?keyword=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro（最高64GB）——最佳macOS选择', content: 'Apple的Mac mini M5 Pro（2026年9月22日起发售）美国售价1,699美元起，最高提供64GB统一内存，带宽307GB/s。token生成受内存带宽限制：约19–20GB的32B Q4模型在该带宽下理论上限约为15 tok/s，实际速度更低。适合需要在不借助独立GPU机器的情况下把32B级模型装进内存的场景。基础款Mac mini M6（899美元起，最高32GB，170GB/s）适合7B–14B模型。', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro（京东）', url: 'https://search.jd.com/Search?keyword=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'OCuLink迷你PC + RTX 3090（最佳GPU/便携组合）', content: '带OCuLink接口的迷你PC——例如Minisforum UM890 Pro（Ryzen 9 8945HS，2024年上市时准系统479美元起）或AOOSTAR GEM12+ Pro（准系统标价约359美元）——通过OCuLink扩展坞连接台式GPU。OCuLink不支持热插拔：连接前请先关机。社区llama.cpp基准测试报告RTX 3090上8B Q4_K_M模型约为90–95 tok/s；不同来源之间有出入，结果取决于上下文长度和构建版本。在迷你PC上运行Ollama并通过局域网提供服务；MacBook继续作为客户端。', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink（京东）', url: 'https://search.jd.com/Search?keyword=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro（京东）', url: 'https://search.jd.com/Search?keyword=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB（京东）', url: 'https://search.jd.com/Search?keyword=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'TinyGPU驱动 + Apple Silicon Mac上的eGPU（实验性）', content: 'Tiny Corp的TinyGPU驱动可在macOS 13+上通过Thunderbolt或USB4启用AMD RDNA 3+和NVIDIA Ampere+ eGPU的计算。它仅有tinygrad文档（运行DEV=AMD或DEV=NV python3 -m tinygrad.llm），NVIDIA显卡需要Docker Desktop，Plugable在M2 MacBook Pro上发现相比基线提升很小。这是第三方驱动，不是Apple原生Metal支持；随着macOS演进，预计会出现兼容性变化。请把它当作实验，而不是日常方案。', affiliateLinks: [
+{ label: 'RTX 4090 eGPU（京东，用于TinyGPU）', url: 'https://search.jd.com/Search?keyword=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'Windows/Linux笔记本上的Thunderbolt eGPU（不用Mac时）', content: '在带Thunderbolt 4或5的x86 Windows或Linux笔记本上，eGPU可配合Ollama使用。链路比原生PCIe插槽慢，但模型装入显存后，token生成主要取决于GPU自身的显存带宽，因此实际损失比链路差距所暗示的要小。Razer Core X V2（349.99美元，Thunderbolt 5，不含电源）为Windows设计；Razer页面注明M1及更新的Mac不支持eGPU。', affiliateLinks: [
+{ label: 'Razer Core X V2 eGPU外壳（京东）', url: 'https://search.jd.com/Search?keyword=Razer+Core+X+V2' },
+{ label: 'Razer Core X（初代）（京东）', url: 'https://search.jd.com/Search?keyword=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -1375,7 +1270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**Ninguna eGPU funciona de forma nativa en un MacBook Apple Silicon (M1–M5): macOS no tiene controlador para GPU externas, y Razer indica que su Core X V2 es «not supported by M1 & later Mac devices». La única vía es el controlador TinyGPU de Tiny Corp, que según Tiny Corp Apple aprobó: ejecuta cómputo de IA en eGPU AMD RDNA 3+ o NVIDIA Ampere+ por Thunderbolt o USB4, pero su documentación solo cubre tinygrad — no Ollama, llama.cpp ni MLX. Para una configuración compatible: un Mac mini M5 Pro o un mini PC OCuLink servido por tu red local.**',
     quickAnswerTop: {
@@ -1458,39 +1353,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'Alternativas reales: qué hacer en su lugar',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro (hasta 64 GB) — Mejor opción macOS',
-            content: 'El Mac mini con M5 Pro de Apple (disponible desde el 22 de septiembre de 2026) parte de 1699 $ (precio EE. UU.) y ofrece hasta 64 GB de memoria unificada a 307 GB/s. La generación de tokens está limitada por el ancho de banda de memoria: un modelo 32B Q4 de unos 19–20 GB tiene un techo teórico cercano a 15 tok/s con ese ancho de banda; las velocidades reales son menores. Elígelo para modelos de clase 32B que deban caber en memoria sin una máquina GPU aparte. El Mac mini M6 base (desde 899 $, hasta 32 GB, 170 GB/s) sirve para modelos 7B–14B.',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro en Amazon.es', url: 'https://www.amazon.es/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'Mini PC OCuLink + RTX 3090 (Mejor combo GPU/portátil)',
-            content: 'Un mini PC con puerto OCuLink — como el Minisforum UM890 Pro (Ryzen 9 8945HS, barebone desde 479 $ en su lanzamiento de 2024) o el AOOSTAR GEM12+ Pro (barebone listado en torno a 359 $) — se conecta a una GPU de sobremesa mediante un dock OCuLink. OCuLink no admite conexión en caliente: apaga el PC antes de conectar. Benchmarks de la comunidad con llama.cpp indican aproximadamente 90–95 tok/s para un modelo 8B Q4_K_M en una RTX 3090; las fuentes discrepan y los resultados dependen de la longitud de contexto y la compilación. Ejecuta Ollama en el mini PC y sírvelo por LAN; el MacBook sigue siendo el cliente.',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink en Amazon.es', url: 'https://www.amazon.es/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro en Amazon.es', url: 'https://www.amazon.es/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB en Amazon.es', url: 'https://www.amazon.es/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'Controlador TinyGPU + eGPU en Mac Apple Silicon (experimental)',
-            content: 'El controlador TinyGPU de Tiny Corp habilita cómputo en eGPU AMD RDNA 3+ y NVIDIA Ampere+ por Thunderbolt o USB4 en macOS 13+. Solo está documentado para tinygrad (se ejecuta con DEV=AMD o DEV=NV python3 -m tinygrad.llm), las tarjetas NVIDIA necesitan Docker Desktop y Plugable vio poca mejora sobre la base en un MacBook Pro M2. Es un controlador de terceros, no compatibilidad nativa con Metal; espera cambios de compatibilidad según evolucione macOS. Trátalo como un experimento, no como una configuración diaria.',
-            affiliateLinks: [
-              { label: 'eGPU RTX 4090 en Amazon.es (para TinyGPU)', url: 'https://www.amazon.es/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'eGPU Thunderbolt en portátil Windows/Linux (si no usas Mac)',
-            content: 'En un portátil x86 con Windows o Linux y Thunderbolt 4 o 5, una eGPU funciona con Ollama. El enlace es más lento que una ranura PCIe nativa, pero cuando el modelo está en VRAM, la generación de tokens depende sobre todo del ancho de banda de memoria de la GPU; las pérdidas reales son menores de lo que sugiere la diferencia del enlace. El Razer Core X V2 (349,99 $, Thunderbolt 5, sin fuente de alimentación) está pensado para Windows; la página de Razer indica que las eGPU no son compatibles con Mac M1 y posteriores.',
-            affiliateLinks: [
-              { label: 'Carcasa eGPU Razer Core X V2 en Amazon.es', url: 'https://www.amazon.es/s?k=Razer+Core+X+V2' },
-              { label: 'Razer Core X (original) en Amazon.es', url: 'https://www.amazon.es/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro (hasta 64 GB) — Mejor opción macOS', content: 'El Mac mini con M5 Pro de Apple (disponible desde el 22 de septiembre de 2026) parte de 1699 $ (precio EE. UU.) y ofrece hasta 64 GB de memoria unificada a 307 GB/s. La generación de tokens está limitada por el ancho de banda de memoria: un modelo 32B Q4 de unos 19–20 GB tiene un techo teórico cercano a 15 tok/s con ese ancho de banda; las velocidades reales son menores. Elígelo para modelos de clase 32B que deban caber en memoria sin una máquina GPU aparte. El Mac mini M6 base (desde 899 $, hasta 32 GB, 170 GB/s) sirve para modelos 7B–14B.', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro en Amazon.es', url: 'https://www.amazon.es/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Mejor combo GPU/portátil)', content: 'Un mini PC con puerto OCuLink — como el Minisforum UM890 Pro (Ryzen 9 8945HS, barebone desde 479 $ en su lanzamiento de 2024) o el AOOSTAR GEM12+ Pro (barebone listado en torno a 359 $) — se conecta a una GPU de sobremesa mediante un dock OCuLink. OCuLink no admite conexión en caliente: apaga el PC antes de conectar. Benchmarks de la comunidad con llama.cpp indican aproximadamente 90–95 tok/s para un modelo 8B Q4_K_M en una RTX 3090; las fuentes discrepan y los resultados dependen de la longitud de contexto y la compilación. Ejecuta Ollama en el mini PC y sírvelo por LAN; el MacBook sigue siendo el cliente.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink en Amazon.es', url: 'https://www.amazon.es/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro en Amazon.es', url: 'https://www.amazon.es/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB en Amazon.es', url: 'https://www.amazon.es/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'Controlador TinyGPU + eGPU en Mac Apple Silicon (experimental)', content: 'El controlador TinyGPU de Tiny Corp habilita cómputo en eGPU AMD RDNA 3+ y NVIDIA Ampere+ por Thunderbolt o USB4 en macOS 13+. Solo está documentado para tinygrad (se ejecuta con DEV=AMD o DEV=NV python3 -m tinygrad.llm), las tarjetas NVIDIA necesitan Docker Desktop y Plugable vio poca mejora sobre la base en un MacBook Pro M2. Es un controlador de terceros, no compatibilidad nativa con Metal; espera cambios de compatibilidad según evolucione macOS. Trátalo como un experimento, no como una configuración diaria.', affiliateLinks: [
+{ label: 'eGPU RTX 4090 en Amazon.es (para TinyGPU)', url: 'https://www.amazon.es/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'eGPU Thunderbolt en portátil Windows/Linux (si no usas Mac)', content: 'En un portátil x86 con Windows o Linux y Thunderbolt 4 o 5, una eGPU funciona con Ollama. El enlace es más lento que una ranura PCIe nativa, pero cuando el modelo está en VRAM, la generación de tokens depende sobre todo del ancho de banda de memoria de la GPU; las pérdidas reales son menores de lo que sugiere la diferencia del enlace. El Razer Core X V2 (349,99 $, Thunderbolt 5, sin fuente de alimentación) está pensado para Windows; la página de Razer indica que las eGPU no son compatibles con Mac M1 y posteriores.', affiliateLinks: [
+{ label: 'Carcasa eGPU Razer Core X V2 en Amazon.es', url: 'https://www.amazon.es/s?k=Razer+Core+X+V2' },
+{ label: 'Razer Core X (original) en Amazon.es', url: 'https://www.amazon.es/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -1637,7 +1511,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**Nenhuma eGPU funciona nativamente em um MacBook Apple Silicon (M1–M5): o macOS não tem driver para GPUs externas, e a Razer informa que o Core X V2 é «not supported by M1 & later Mac devices». O único caminho é o driver TinyGPU da Tiny Corp, que segundo a Tiny Corp a Apple aprovou: ele executa computação de IA em eGPUs AMD RDNA 3+ ou NVIDIA Ampere+ via Thunderbolt ou USB4, mas sua documentação cobre apenas o tinygrad — não Ollama, llama.cpp nem MLX. Para uma configuração com suporte: um Mac mini M5 Pro ou um mini PC OCuLink servido pela sua rede local.**',
     quickAnswerTop: {
@@ -1720,39 +1594,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'Alternativas reais: o que fazer em vez disso',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro (até 64 GB) — Melhor opção macOS',
-            content: 'O Mac mini com M5 Pro da Apple (disponível desde 22 de setembro de 2026) começa em US$ 1.699 (preço nos EUA) e oferece até 64 GB de memória unificada a 307 GB/s. A geração de tokens é limitada pela largura de banda de memória: um modelo 32B Q4 de cerca de 19–20 GB tem teto teórico próximo de 15 tok/s nessa largura de banda; as velocidades reais são menores. Escolha-o para modelos da classe 32B que precisam caber na memória sem uma máquina de GPU separada. O Mac mini M6 básico (a partir de US$ 899, até 32 GB, 170 GB/s) atende modelos 7B–14B.',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'Mini PC OCuLink + RTX 3090 (Melhor combo GPU/portátil)',
-            content: 'Um mini PC com porta OCuLink — como o Minisforum UM890 Pro (Ryzen 9 8945HS, barebone a partir de US$ 479 no lançamento em 2024) ou o AOOSTAR GEM12+ Pro (barebone listado em torno de US$ 359) — conecta-se a uma GPU de desktop por um dock OCuLink. OCuLink não permite conexão a quente: desligue o PC antes de conectar. Benchmarks da comunidade com llama.cpp relatam cerca de 90–95 tok/s para um modelo 8B Q4_K_M em uma RTX 3090; as fontes divergem e os resultados dependem do tamanho de contexto e da versão. Execute o Ollama no mini PC e sirva pela LAN; o MacBook continua sendo o cliente.',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'Driver TinyGPU + eGPU em Mac Apple Silicon (experimental)',
-            content: 'O driver TinyGPU da Tiny Corp habilita computação em eGPUs AMD RDNA 3+ e NVIDIA Ampere+ via Thunderbolt ou USB4 no macOS 13+. Está documentado apenas para o tinygrad (execute com DEV=AMD ou DEV=NV python3 -m tinygrad.llm), placas NVIDIA exigem o Docker Desktop e a Plugable viu pouca melhora sobre a base em um MacBook Pro M2. É um driver de terceiros, não suporte nativo a Metal; espere mudanças de compatibilidade conforme o macOS evolui. Trate como experimento, não como configuração diária.',
-            affiliateLinks: [
-              { label: 'eGPU RTX 4090 na Amazon.com.br (para TinyGPU)', url: 'https://www.amazon.com.br/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'eGPU Thunderbolt em notebook Windows/Linux (se não usar Mac)',
-            content: 'Em um notebook x86 com Windows ou Linux e Thunderbolt 4 ou 5, uma eGPU funciona com o Ollama. O enlace é mais lento que um slot PCIe nativo, mas com o modelo na VRAM a geração de tokens depende principalmente da largura de banda de memória da GPU; as perdas reais são menores do que a diferença do enlace sugere. O Razer Core X V2 (US$ 349,99, Thunderbolt 5, fonte não incluída) foi feito para Windows; a página da Razer informa que eGPUs não têm suporte em Macs M1 e posteriores.',
-            affiliateLinks: [
-              { label: 'Gabinete eGPU Razer Core X V2 na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Razer+Core+X+V2' },
-              { label: 'Razer Core X (original) na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro (até 64 GB) — Melhor opção macOS', content: 'O Mac mini com M5 Pro da Apple (disponível desde 22 de setembro de 2026) começa em US$ 1.699 (preço nos EUA) e oferece até 64 GB de memória unificada a 307 GB/s. A geração de tokens é limitada pela largura de banda de memória: um modelo 32B Q4 de cerca de 19–20 GB tem teto teórico próximo de 15 tok/s nessa largura de banda; as velocidades reais são menores. Escolha-o para modelos da classe 32B que precisam caber na memória sem uma máquina de GPU separada. O Mac mini M6 básico (a partir de US$ 899, até 32 GB, 170 GB/s) atende modelos 7B–14B.', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Melhor combo GPU/portátil)', content: 'Um mini PC com porta OCuLink — como o Minisforum UM890 Pro (Ryzen 9 8945HS, barebone a partir de US$ 479 no lançamento em 2024) ou o AOOSTAR GEM12+ Pro (barebone listado em torno de US$ 359) — conecta-se a uma GPU de desktop por um dock OCuLink. OCuLink não permite conexão a quente: desligue o PC antes de conectar. Benchmarks da comunidade com llama.cpp relatam cerca de 90–95 tok/s para um modelo 8B Q4_K_M em uma RTX 3090; as fontes divergem e os resultados dependem do tamanho de contexto e da versão. Execute o Ollama no mini PC e sirva pela LAN; o MacBook continua sendo o cliente.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'Driver TinyGPU + eGPU em Mac Apple Silicon (experimental)', content: 'O driver TinyGPU da Tiny Corp habilita computação em eGPUs AMD RDNA 3+ e NVIDIA Ampere+ via Thunderbolt ou USB4 no macOS 13+. Está documentado apenas para o tinygrad (execute com DEV=AMD ou DEV=NV python3 -m tinygrad.llm), placas NVIDIA exigem o Docker Desktop e a Plugable viu pouca melhora sobre a base em um MacBook Pro M2. É um driver de terceiros, não suporte nativo a Metal; espere mudanças de compatibilidade conforme o macOS evolui. Trate como experimento, não como configuração diária.', affiliateLinks: [
+{ label: 'eGPU RTX 4090 na Amazon.com.br (para TinyGPU)', url: 'https://www.amazon.com.br/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'eGPU Thunderbolt em notebook Windows/Linux (se não usar Mac)', content: 'Em um notebook x86 com Windows ou Linux e Thunderbolt 4 ou 5, uma eGPU funciona com o Ollama. O enlace é mais lento que um slot PCIe nativo, mas com o modelo na VRAM a geração de tokens depende principalmente da largura de banda de memória da GPU; as perdas reais são menores do que a diferença do enlace sugere. O Razer Core X V2 (US$ 349,99, Thunderbolt 5, fonte não incluída) foi feito para Windows; a página da Razer informa que eGPUs não têm suporte em Macs M1 e posteriores.', affiliateLinks: [
+{ label: 'Gabinete eGPU Razer Core X V2 na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Razer+Core+X+V2' },
+{ label: 'Razer Core X (original) na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -1899,7 +1752,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-13',
     parentArticle: '/ar/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**لا تعمل أي eGPU أصليًا على أجهزة MacBook بمعالج Apple Silicon (M1–M5): فنظام macOS لا يملك مشغّلًا لمعالجات الرسومات الخارجية، وتذكر Razer أن Core X V2 "not supported by M1 & later Mac devices". الطريق الوحيد هو مشغّل TinyGPU من Tiny Corp (الذي تقول Tiny Corp إن Apple وافقت عليه)، وهو ينفّذ حوسبة الذكاء الاصطناعي على eGPU من AMD RDNA 3+ أو NVIDIA Ampere+ عبر Thunderbolt أو USB4، لكن وثائقه تغطي tinygrad فقط — لا Ollama ولا llama.cpp ولا MLX. للحصول على إعداد مدعوم، استخدم Mac mini M5 Pro أو حاسب OCuLink مصغرًا تتم خدمته عبر شبكتك المحلية.**',
     quickAnswerTop: {
@@ -1982,39 +1835,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'البدائل الحقيقية: ماذا تفعل بدلاً من ذلك',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro (حتى 64 جيجابايت) — أفضل خيار لـ macOS',
-            content: 'يبدأ Mac mini بمعالج M5 Pro من Apple (متاح منذ 22 سبتمبر 2026) من 1,699 دولارًا بسعر الولايات المتحدة، ويوفر حتى 64 جيجابايت من الذاكرة الموحدة بنطاق 307 جيجابايت/ث. يقيّد النطاق الترددي للذاكرة توليد الرموز، لذا فإن نموذج 32B بصيغة Q4 بحجم 19–20 جيجابايت تقريبًا له سقف نظري قرب 15 رمزًا/ثانية عند هذا النطاق؛ والسرعات الفعلية أقل. اخترها لنماذج فئة 32B التي يجب أن تتسع في الذاكرة دون جهاز GPU منفصل. أما Mac mini M6 الأساسي (من 899 دولارًا، حتى 32 جيجابايت، 170 جيجابايت/ث) فيناسب نماذج 7B–14B.',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro على Amazon.ae', url: 'https://www.amazon.ae/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'حاسب OCuLink مصغر + RTX 3090 (أفضل مزيج GPU/محمول)',
-            content: 'يتصل حاسب مصغر بمنفذ OCuLink — مثل Minisforum UM890 Pro (Ryzen 9 8945HS، وهيكل بلا مكونات من 479 دولارًا عند إطلاقه في 2024) أو AOOSTAR GEM12+ Pro (هيكل بلا مكونات مدرج بنحو 359 دولارًا) — بمعالج رسومات مكتبي عبر قاعدة OCuLink. لا يدعم OCuLink التوصيل أثناء التشغيل: أطفئ الحاسب قبل التوصيل. تفيد اختبارات المجتمع مع llama.cpp بنحو 90–95 رمزًا/ثانية لنموذج 8B Q4_K_M على RTX 3090؛ وتتباين المصادر وتعتمد النتائج على طول السياق وإصدار البناء. شغّل Ollama على الحاسب المصغر وقدّمه عبر LAN؛ ويبقى الـ MacBook هو العميل.',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink على Amazon.ae', url: 'https://www.amazon.ae/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro على Amazon.ae', url: 'https://www.amazon.ae/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB على Amazon.ae', url: 'https://www.amazon.ae/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'مشغّل TinyGPU + eGPU على Mac بمعالج Apple Silicon (تجريبي)',
-            content: 'يتيح مشغّل TinyGPU من Tiny Corp الحوسبة على eGPU من AMD RDNA 3+ وNVIDIA Ampere+ عبر Thunderbolt أو USB4 على macOS 13+. وهو موثّق لـ tinygrad فقط (يُشغَّل بـ DEV=AMD أو DEV=NV python3 -m tinygrad.llm)، وتحتاج بطاقات NVIDIA إلى Docker Desktop، ولاحظت Plugable تحسنًا ضئيلًا عن الأساس على MacBook Pro M2. إنه مشغّل من جهة خارجية وليس دعمًا أصليًا لـ Metal، فتوقّع تغيّرات في التوافق مع تطور macOS. تعامل معه كتجربة لا كإعداد يومي.',
-            affiliateLinks: [
-              { label: 'eGPU RTX 4090 على Amazon.ae (لإعداد TinyGPU)', url: 'https://www.amazon.ae/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'eGPU عبر Thunderbolt على محمول Windows/Linux (إن لم تكن على Mac)',
-            content: 'على محمول x86 بنظام Windows أو Linux مع Thunderbolt 4 أو 5 تعمل eGPU مع Ollama. الوصلة أبطأ من منفذ PCIe أصلي، لكن بعد اتساع النموذج في VRAM يعتمد توليد الرموز أساسًا على النطاق الترددي لذاكرة معالج الرسومات نفسه، فالخسائر الفعلية أقل مما توحي به فجوة الوصلة. صُمّم Razer Core X V2 (349.99 دولارًا، Thunderbolt 5، دون مصدر طاقة) لنظام Windows؛ وتذكر صفحة Razer أن eGPU غير مدعومة على أجهزة Mac من M1 فما بعد.',
-            affiliateLinks: [
-              { label: 'علبة eGPU طراز Razer Core X V2 على Amazon.ae', url: 'https://www.amazon.ae/s?k=Razer+Core+X+V2' },
-              { label: 'Razer Core X (الأصلي) على Amazon.ae', url: 'https://www.amazon.ae/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro (حتى 64 جيجابايت) — أفضل خيار لـ macOS', content: 'يبدأ Mac mini بمعالج M5 Pro من Apple (متاح منذ 22 سبتمبر 2026) من 1,699 دولارًا بسعر الولايات المتحدة، ويوفر حتى 64 جيجابايت من الذاكرة الموحدة بنطاق 307 جيجابايت/ث. يقيّد النطاق الترددي للذاكرة توليد الرموز، لذا فإن نموذج 32B بصيغة Q4 بحجم 19–20 جيجابايت تقريبًا له سقف نظري قرب 15 رمزًا/ثانية عند هذا النطاق؛ والسرعات الفعلية أقل. اخترها لنماذج فئة 32B التي يجب أن تتسع في الذاكرة دون جهاز GPU منفصل. أما Mac mini M6 الأساسي (من 899 دولارًا، حتى 32 جيجابايت، 170 جيجابايت/ث) فيناسب نماذج 7B–14B.', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro على Amazon.ae', url: 'https://www.amazon.ae/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'حاسب OCuLink مصغر + RTX 3090 (أفضل مزيج GPU/محمول)', content: 'يتصل حاسب مصغر بمنفذ OCuLink — مثل Minisforum UM890 Pro (Ryzen 9 8945HS، وهيكل بلا مكونات من 479 دولارًا عند إطلاقه في 2024) أو AOOSTAR GEM12+ Pro (هيكل بلا مكونات مدرج بنحو 359 دولارًا) — بمعالج رسومات مكتبي عبر قاعدة OCuLink. لا يدعم OCuLink التوصيل أثناء التشغيل: أطفئ الحاسب قبل التوصيل. تفيد اختبارات المجتمع مع llama.cpp بنحو 90–95 رمزًا/ثانية لنموذج 8B Q4_K_M على RTX 3090؛ وتتباين المصادر وتعتمد النتائج على طول السياق وإصدار البناء. شغّل Ollama على الحاسب المصغر وقدّمه عبر LAN؛ ويبقى الـ MacBook هو العميل.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink على Amazon.ae', url: 'https://www.amazon.ae/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro على Amazon.ae', url: 'https://www.amazon.ae/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB على Amazon.ae', url: 'https://www.amazon.ae/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'مشغّل TinyGPU + eGPU على Mac بمعالج Apple Silicon (تجريبي)', content: 'يتيح مشغّل TinyGPU من Tiny Corp الحوسبة على eGPU من AMD RDNA 3+ وNVIDIA Ampere+ عبر Thunderbolt أو USB4 على macOS 13+. وهو موثّق لـ tinygrad فقط (يُشغَّل بـ DEV=AMD أو DEV=NV python3 -m tinygrad.llm)، وتحتاج بطاقات NVIDIA إلى Docker Desktop، ولاحظت Plugable تحسنًا ضئيلًا عن الأساس على MacBook Pro M2. إنه مشغّل من جهة خارجية وليس دعمًا أصليًا لـ Metal، فتوقّع تغيّرات في التوافق مع تطور macOS. تعامل معه كتجربة لا كإعداد يومي.', affiliateLinks: [
+{ label: 'eGPU RTX 4090 على Amazon.ae (لإعداد TinyGPU)', url: 'https://www.amazon.ae/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'eGPU عبر Thunderbolt على محمول Windows/Linux (إن لم تكن على Mac)', content: 'على محمول x86 بنظام Windows أو Linux مع Thunderbolt 4 أو 5 تعمل eGPU مع Ollama. الوصلة أبطأ من منفذ PCIe أصلي، لكن بعد اتساع النموذج في VRAM يعتمد توليد الرموز أساسًا على النطاق الترددي لذاكرة معالج الرسومات نفسه، فالخسائر الفعلية أقل مما توحي به فجوة الوصلة. صُمّم Razer Core X V2 (349.99 دولارًا، Thunderbolt 5، دون مصدر طاقة) لنظام Windows؛ وتذكر صفحة Razer أن eGPU غير مدعومة على أجهزة Mac من M1 فما بعد.', affiliateLinks: [
+{ label: 'علبة eGPU طراز Razer Core X V2 على Amazon.ae', url: 'https://www.amazon.ae/s?k=Razer+Core+X+V2' },
+{ label: 'Razer Core X (الأصلي) على Amazon.ae', url: 'https://www.amazon.ae/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',
@@ -2191,7 +2023,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
     leadAnswerBlock: '**Apple Silicon MacBook(M1–M5)은 eGPU를 기본 지원하지 않습니다. macOS에는 외장 GPU 드라이버가 없으며 Razer도 Core X V2를 "not supported by M1 & later Mac devices"라고 명시합니다. Apple Silicon에서 eGPU로 AI 연산을 실행하는 방법으로 저희가 확인한 것은 Tiny Corp의 TinyGPU 드라이버(Tiny Corp에 따르면 Apple이 승인)뿐이며, Thunderbolt 또는 USB4를 통해 AMD RDNA 3+ 또는 NVIDIA Ampere+ eGPU에서 AI 연산을 실행하지만 문서화된 것은 tinygrad뿐이며 Ollama, llama.cpp, MLX는 해당되지 않습니다. 지원되는 구성으로는 Mac mini M5 Pro 또는 LAN으로 제공하는 OCuLink 미니 PC를 사용하십시오.**',
     quickAnswerTop: {
@@ -2284,39 +2116,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       alternatives: {
         title: 'Mac에서 GPU 추론을 위한 실제 대안',
-        productItems: [
-          {
-            title: 'Mac mini M5 Pro(최대 64GB) — 추천 macOS 선택',
-            content: 'Apple의 Mac mini M5 Pro(2026년 9월 22일부터 판매)는 미국 가격 1,699달러부터 시작하며 최대 64GB 통합 메모리(307GB/s)를 제공합니다. 토큰 생성은 메모리 대역폭에 제한되므로, 약 19–20GB의 32B Q4 모델은 이 대역폭에서 이론상 상한이 약 15 tok/s이며 실제 속도는 이보다 낮습니다. 별도의 GPU 머신 없이 32B급 모델을 메모리에 올려야 할 때 적합합니다. 기본형 Mac mini M6(미국 가격 899달러부터, 최대 32GB, 170GB/s)는 7B–14B 모델에 맞습니다. 이 글의 달러 가격은 미국 기준이며 국내 판매가는 세금, 수입 비용, 환율에 따라 다르므로 다나와에서 여러 판매처의 가격을 비교하고 쿠팡 등 주요 쇼핑몰에서 재고와 가격을 확인하세요. 아래 링크에서 다나와의 최신 최저가를 바로 확인할 수 있습니다. 국내 정식 유통 제품인지, 국내 AS가 가능한지도 구매 전에 확인하는 것이 좋습니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하세요. 이 확인 항목은 구매 전 참고용이며 전기·수입에 관한 전문적인 조언이 아닙니다.',
-            affiliateLinks: [
-              { label: 'Apple Mac Mini M5 Pro (Amazon)', url: 'https://www.amazon.com/s?k=Mac+Mini+M5+Pro' },
-            ],
-          },
-          {
-            title: 'OCuLink 미니 PC + RTX 3090(GPU/휴대 조합 추천)',
-            content: 'OCuLink 포트가 있는 미니 PC(예: Minisforum UM890 Pro — Ryzen 9 8945HS, 2024년 출시 당시 미국 가격 베어본 479달러부터, AOOSTAR GEM12+ Pro — 미국 가격 베어본 약 359달러로 게재)를 OCuLink 독으로 데스크톱 GPU에 연결합니다. OCuLink는 핫스왑이 안 되므로 연결 전에 PC 전원을 끄십시오. 커뮤니티 llama.cpp 벤치마크는 RTX 3090에서 8B Q4_K_M 모델이 대략 90–95 tok/s라고 보고하지만 출처마다 차이가 있고 컨텍스트 길이와 빌드에 따라 달라집니다. 미니 PC에서 Ollama를 실행해 LAN으로 제공하고 MacBook은 클라이언트로 유지합니다.',
-            affiliateLinks: [
-              { label: 'AOOSTAR GEM12 Pro OCuLink (Amazon)', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
-              { label: 'Minisforum UM890 Pro (Amazon)', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
-              { label: 'RTX 3090 24GB (Amazon)', url: 'https://www.amazon.com/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' },
-            ],
-          },
-          {
-            title: 'TinyGPU 드라이버 + Apple Silicon Mac의 eGPU(실험적)',
-            content: 'Tiny Corp의 TinyGPU 드라이버는 macOS 13+에서 Thunderbolt 또는 USB4를 통해 AMD RDNA 3+ 및 NVIDIA Ampere+ eGPU의 연산을 활성화합니다. tinygrad만 문서화되어 있고(DEV=AMD 또는 DEV=NV python3 -m tinygrad.llm으로 실행), NVIDIA 카드는 Docker Desktop이 필요하며, Plugable은 M2 MacBook Pro에서 기준 대비 향상이 작다고 보고했습니다. 서드파티 드라이버이며 Apple 기본 Metal 지원이 아니므로 macOS가 바뀔 때 호환성 변화가 있을 수 있습니다. 일상 구성이 아닌 실험으로 취급하십시오.',
-            affiliateLinks: [
-              { label: 'RTX 4090 eGPU (Amazon, TinyGPU용)', url: 'https://www.amazon.com/s?k=RTX+4090+eGPU+enclosure' },
-            ],
-          },
-          {
-            title: 'Windows/Linux 노트북의 Thunderbolt eGPU(Mac이 아닌 경우)',
-            content: 'Thunderbolt 4 또는 5가 있는 x86 Windows·Linux 노트북에서는 eGPU가 Ollama와 함께 작동합니다. 링크는 기본 PCIe 슬롯보다 느리지만 모델이 VRAM에 올라가면 토큰 생성은 주로 GPU 자체의 메모리 대역폭에 좌우되므로 실제 손실은 링크 격차가 시사하는 것보다 작습니다. Razer Core X V2(미국 가격 349.99달러, Thunderbolt 5, 전원 공급 장치 미포함)는 Windows용이며 Razer 페이지는 M1 이후 Mac에서 eGPU가 지원되지 않는다고 명시합니다.',
-            affiliateLinks: [
-              { label: 'Razer Core X V2 eGPU 인클로저 (Amazon)', url: 'https://www.amazon.com/s?k=Razer+Core+X+V2' },
-              { label: 'Razer Core X(초기형) (Amazon)', url: 'https://www.amazon.com/s?k=Razer+Core+X+eGPU' },
-            ],
-          },
-        ],
+        rankedItems: [
+{ rank: 1, title: 'Mac mini M5 Pro(최대 64GB) — 추천 macOS 선택', content: 'Apple의 Mac mini M5 Pro(2026년 9월 22일부터 판매)는 미국 가격 1,699달러부터 시작하며 최대 64GB 통합 메모리(307GB/s)를 제공합니다. 토큰 생성은 메모리 대역폭에 제한되므로, 약 19–20GB의 32B Q4 모델은 이 대역폭에서 이론상 상한이 약 15 tok/s이며 실제 속도는 이보다 낮습니다. 별도의 GPU 머신 없이 32B급 모델을 메모리에 올려야 할 때 적합합니다. 기본형 Mac mini M6(미국 가격 899달러부터, 최대 32GB, 170GB/s)는 7B–14B 모델에 맞습니다. 이 글의 달러 가격은 미국 기준이며 국내 판매가는 세금, 수입 비용, 환율에 따라 다르므로 다나와에서 여러 판매처의 가격을 비교하고 쿠팡 등 주요 쇼핑몰에서 재고와 가격을 확인하세요. 아래 링크에서 다나와의 최신 최저가를 바로 확인할 수 있습니다. 국내 정식 유통 제품인지, 국내 AS가 가능한지도 구매 전에 확인하는 것이 좋습니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하세요. 이 확인 항목은 구매 전 참고용이며 전기·수입에 관한 전문적인 조언이 아닙니다.', affiliateLinks: [
+{ label: 'Apple Mac Mini M5 Pro (Amazon)', url: 'https://www.amazon.com/s?k=Mac+Mini+M5+Pro' }] },
+{ rank: 2, title: 'OCuLink 미니 PC + RTX 3090(GPU/휴대 조합 추천)', content: 'OCuLink 포트가 있는 미니 PC(예: Minisforum UM890 Pro — Ryzen 9 8945HS, 2024년 출시 당시 미국 가격 베어본 479달러부터, AOOSTAR GEM12+ Pro — 미국 가격 베어본 약 359달러로 게재)를 OCuLink 독으로 데스크톱 GPU에 연결합니다. OCuLink는 핫스왑이 안 되므로 연결 전에 PC 전원을 끄십시오. 커뮤니티 llama.cpp 벤치마크는 RTX 3090에서 8B Q4_K_M 모델이 대략 90–95 tok/s라고 보고하지만 출처마다 차이가 있고 컨텍스트 길이와 빌드에 따라 달라집니다. 미니 PC에서 Ollama를 실행해 LAN으로 제공하고 MacBook은 클라이언트로 유지합니다.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12 Pro OCuLink (Amazon)', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
+{ label: 'Minisforum UM890 Pro (Amazon)', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
+{ label: 'RTX 3090 24GB (Amazon)', url: 'https://www.amazon.com/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
+{ rank: 3, title: 'TinyGPU 드라이버 + Apple Silicon Mac의 eGPU(실험적)', content: 'Tiny Corp의 TinyGPU 드라이버는 macOS 13+에서 Thunderbolt 또는 USB4를 통해 AMD RDNA 3+ 및 NVIDIA Ampere+ eGPU의 연산을 활성화합니다. tinygrad만 문서화되어 있고(DEV=AMD 또는 DEV=NV python3 -m tinygrad.llm으로 실행), NVIDIA 카드는 Docker Desktop이 필요하며, Plugable은 M2 MacBook Pro에서 기준 대비 향상이 작다고 보고했습니다. 서드파티 드라이버이며 Apple 기본 Metal 지원이 아니므로 macOS가 바뀔 때 호환성 변화가 있을 수 있습니다. 일상 구성이 아닌 실험으로 취급하십시오.', affiliateLinks: [
+{ label: 'RTX 4090 eGPU (Amazon, TinyGPU용)', url: 'https://www.amazon.com/s?k=RTX+4090+eGPU+enclosure' }] },
+{ rank: 4, title: 'Windows/Linux 노트북의 Thunderbolt eGPU(Mac이 아닌 경우)', content: 'Thunderbolt 4 또는 5가 있는 x86 Windows·Linux 노트북에서는 eGPU가 Ollama와 함께 작동합니다. 링크는 기본 PCIe 슬롯보다 느리지만 모델이 VRAM에 올라가면 토큰 생성은 주로 GPU 자체의 메모리 대역폭에 좌우되므로 실제 손실은 링크 격차가 시사하는 것보다 작습니다. Razer Core X V2(미국 가격 349.99달러, Thunderbolt 5, 전원 공급 장치 미포함)는 Windows용이며 Razer 페이지는 M1 이후 Mac에서 eGPU가 지원되지 않는다고 명시합니다.', affiliateLinks: [
+{ label: 'Razer Core X V2 eGPU 인클로저 (Amazon)', url: 'https://www.amazon.com/s?k=Razer+Core+X+V2' },
+{ label: 'Razer Core X(초기형) (Amazon)', url: 'https://www.amazon.com/s?k=Razer+Core+X+eGPU' }] }],
       },
       faq: {
         id: 'faq',

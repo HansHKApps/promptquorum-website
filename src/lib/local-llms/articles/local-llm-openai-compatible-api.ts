@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "publishDate": "2026-04-04",
     "leadAnswerBlock": "**LM Studio, Ollama, vLLM and the llama.cpp llama-server expose OpenAI-format REST endpoints on localhost. To use a local model with the official OpenAI Python or Node.js SDK, set base_url to the local server (for Ollama: http://localhost:11434/v1) and pass a placeholder api_key.**",
     "audience": "Beginners running their first local LLM on consumer hardware",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11 min read",
     "educationalLevel": "Beginner to Advanced",
     "primaryTerm": "OpenAI-compatible API",
@@ -232,7 +232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Platform": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "Port": "localhost:8080",
+            "Port": "localhost:8080 (--port 8080)",
             "Best For": "Lightweight C++ server, GGUF models",
             "GPU Required": "No (CPU works)",
             "Last update": "December 4, 2026"
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Use the OpenAI SDK with LM Studio (1234), Ollama (11434), vLLM (8000) and llama-server (8080): endpoints, Python, Node.js, streaming, coding-tool setup.",
       "url": "https://www.promptquorum.com/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "publishDate": "2026-04-04",
     "leadAnswerBlock": "**LM Studio, Ollama, vLLM und der llama-server von llama.cpp stellen REST-Endpoints im OpenAI-Format auf localhost bereit. Um ein lokales Modell mit dem offiziellen OpenAI-SDK für Python oder Node.js zu nutzen, setzen Sie base_url auf den lokalen Server (bei Ollama: http://localhost:11434/v1) und übergeben einen Platzhalter als api_key.**",
     "audience": "Einsteiger, die ihr erstes lokales LLM auf Standard-Hardware betreiben",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11 Min. Lesezeit",
     "educationalLevel": "Beginner to Advanced",
     "primaryTerm": "OpenAI-compatible API",
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plattform": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "Port": "localhost:8080",
+            "Port": "localhost:8080 (--port 8080)",
             "Beste für": "Schlanker C++-Server, GGUF-Modelle",
             "GPU erforderlich": "Nein (CPU funktioniert)",
             "Letztes Update": "4. Dezember 2026"
@@ -1161,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "OpenAI-SDK mit LM Studio (1234), Ollama (11434), vLLM (8000) und llama-server (8080): Endpoints, Python, Node.js, Streaming, Einrichtung von Coding-Tools.",
       "url": "https://www.promptquorum.com/de/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "SDK OpenAI avec LM Studio (1234), Ollama (11434), vLLM (8000) et llama-server (8080) : endpoints, Python, Node.js, streaming, configuration des outils de code.",
     "heroImage": "/images/local-llm-openai-compatible-api-one-line-change-hero-fr.webp",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11 min de lecture",
     "educationalLevel": "Beginner to Advanced",
     "primaryTerm": "API compatible OpenAI",
@@ -1651,7 +1651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plateforme": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "Port": "localhost:8080",
+            "Port": "localhost:8080 (--port 8080)",
             "Idéal pour": "Serveur C++ léger, modèles GGUF",
             "GPU requis": "Non (CPU fonctionne)",
             "Dernière mise à jour": "4 décembre 2026"
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "SDK OpenAI avec LM Studio (1234), Ollama (11434), vLLM (8000) et llama-server (8080) : endpoints, Python, Node.js, streaming, configuration des outils de code.",
       "url": "https://www.promptquorum.com/fr/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -2144,7 +2144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "LM Studio(1234)、Ollama(11434)、vLLM(8000)、llama-server(8080)でOpenAI SDKを使う方法。エンドポイント、Python、Node.js、ストリーミング、コーディングツール設定。",
     "heroImage": "/images/local-llm-openai-compatible-api-one-line-change-hero-ja.webp",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11分で読める",
     "educationalLevel": "Beginner to Advanced",
     "primaryTerm": "OpenAI互換API",
@@ -2353,7 +2353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "プラットフォーム": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "ポート": "localhost:8080",
+            "ポート": "localhost:8080 (--port 8080)",
             "最適用途": "軽量C++サーバー、GGUFモデル",
             "GPU必要": "不要（CPUで動作）",
             "最終更新": "2026年12月4日"
@@ -2566,7 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "LM Studio(1234)、Ollama(11434)、vLLM(8000)、llama-server(8080)でOpenAI SDKを使う方法。エンドポイント、Python、Node.js、ストリーミング、コーディングツール設定。",
       "url": "https://www.promptquorum.com/ja/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -2845,7 +2845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "在 LM Studio(1234)、Ollama(11434)、vLLM(8000) 和 llama-server(8080) 上使用 OpenAI SDK：端点、Python、Node.js、流式传输与编程工具配置。",
     "heroImage": "/images/local-llm-openai-compatible-api-one-line-change-hero-zh.webp",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "阅读约11分钟",
     "educationalLevel": "Beginner to Advanced",
     "primaryTerm": "OpenAI兼容API",
@@ -3054,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "平台": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "端口": "localhost:8080",
+            "端口": "localhost:8080 (--port 8080)",
             "最适用途": "轻量 C++ 服务器，GGUF 模型",
             "需要GPU": "否（CPU可运行）",
             "最近更新": "2026年12月4日"
@@ -3267,7 +3267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "在 LM Studio(1234)、Ollama(11434)、vLLM(8000) 和 llama-server(8080) 上使用 OpenAI SDK：端点、Python、Node.js、流式传输与编程工具配置。",
       "url": "https://www.promptquorum.com/zh/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -3548,7 +3548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "publishDate": "2026-04-04",
     "leadAnswerBlock": "**LM Studio, Ollama, vLLM y el llama-server de llama.cpp exponen endpoints REST en formato OpenAI en localhost. Para usar un modelo local con el SDK oficial de OpenAI para Python o Node.js, define base_url con el servidor local (en Ollama: http://localhost:11434/v1) y pasa una api_key de relleno.**",
     "audience": "Principiantes que ejecutan su primer LLM local en hardware de consumo",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11 min de lectura",
     "educationalLevel": "Beginner to Advanced",
     "primaryTerm": "OpenAI-compatible API",
@@ -3760,7 +3760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plataforma": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "Puerto": "localhost:8080",
+            "Puerto": "localhost:8080 (--port 8080)",
             "Ideal para": "Servidor C++ ligero, modelos GGUF",
             "GPU requerida": "No (CPU funciona)",
             "Última actualización": "4 de diciembre de 2026"
@@ -3977,7 +3977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "SDK de OpenAI con LM Studio (1234), Ollama (11434), vLLM (8000) y llama-server (8080): endpoints, Python, Node.js, streaming y configuración de herramientas de código.",
       "url": "https://www.promptquorum.com/es/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -4259,7 +4259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "publishDate": "2026-04-04",
     "leadAnswerBlock": "**يوفّر LM Studio وOllama وvLLM وllama-server من llama.cpp نقاط نهاية REST بصيغة OpenAI على localhost. لاستخدام نموذج محلي مع OpenAI SDK الرسمي لـ Python أو Node.js، اضبط base_url على الخادم المحلي (في Ollama: http://localhost:11434/v1) ومرّر api_key بقيمة بديلة.**",
     "audience": "المبتدئون الذين يشغّلون أول نموذج LLM محلي على عتاد استهلاكي",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11 دقائق للقراءة",
     "educationalLevel": "Beginner to Advanced",
     "primaryTerm": "OpenAI-compatible API",
@@ -4471,7 +4471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "المنصة": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "المنفذ": "localhost:8080",
+            "المنفذ": "localhost:8080 (--port 8080)",
             "الأنسب لـ": "خادم C++ خفيف، نماذج GGUF",
             "يتطلب GPU": "لا (يعمل على CPU)",
             "آخر تحديث": "4 ديسمبر 2026"
@@ -4688,7 +4688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "استخدم OpenAI SDK مع LM Studio (1234) وOllama (11434) وvLLM (8000) وllama-server (8080): نقاط النهاية وPython وNode.js والبث وإعداد أدوات البرمجة.",
       "url": "https://www.promptquorum.com/ar/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "inLanguage": "ar",
       "author": {
         "@type": "Person",
@@ -4973,7 +4973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "publishDate": "2026-04-04",
     "leadAnswerBlock": "**LM Studio, Ollama, vLLM e o llama-server do llama.cpp expõem endpoints REST no formato da OpenAI em localhost. Para usar um modelo local com o SDK oficial da OpenAI para Python ou Node.js, defina base_url com o servidor local (no Ollama: http://localhost:11434/v1) e passe uma api_key de preenchimento.**",
     "audience": "Iniciantes que rodam o primeiro LLM local em hardware comum",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11 min de leitura",
     "educationalLevel": "Intermediate",
     "primaryTerm": "API compatível com OpenAI para LLM local",
@@ -5051,7 +5051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/pt/local-llms/local-llm-openai-compatible-api",
       "inLanguage": "pt-BR",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -5429,7 +5429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plataforma": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "Porta": "localhost:8080",
+            "Porta": "localhost:8080 (--port 8080)",
             "Ideal para": "Servidor C++ leve, modelos GGUF",
             "GPU necessária": "No (CPU works)",
             "Última atualização": "4 de dezembro de 2026"
@@ -5656,7 +5656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "publishDate": "2026-04-04",
     "leadAnswerBlock": "**LM Studio, Ollama, vLLM, llama.cpp의 llama-server는 localhost에서 OpenAI 형식의 REST 엔드포인트를 제공합니다. 공식 OpenAI SDK(Python 또는 Node.js)로 로컬 모델을 사용하려면 base_url을 로컬 서버(Ollama의 경우 http://localhost:11434/v1)로 설정하고 api_key에 임의의 값을 전달합니다.**",
     "audience": "일반 하드웨어에서 첫 로컬 LLM을 실행하는 입문자",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "readTime": "11분 읽기",
     "educationalLevel": "초급에서 고급까지",
     "primaryTerm": "OpenAI 호환 API",
@@ -5868,7 +5868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "플랫폼": "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
-            "포트": "localhost:8080",
+            "포트": "localhost:8080 (--port 8080)",
             "적합한 용도": "경량 C++ 서버, GGUF 모델",
             "GPU 필요": "아니오 (CPU 가능)",
             "마지막 업데이트": "2026년 12월 4일"
@@ -6150,7 +6150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "LM Studio(1234), Ollama(11434), vLLM(8000), llama-server(8080)에서 OpenAI SDK 사용하기: 엔드포인트, Python, Node.js, 스트리밍, 코딩 도구 설정.",
       "url": "https://www.promptquorum.com/ko/local-llms/local-llm-openai-compatible-api",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",

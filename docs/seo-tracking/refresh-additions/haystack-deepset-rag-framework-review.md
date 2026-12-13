@@ -1,0 +1,499 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Haystack is an open-source Python framework, licensed Apache 2.0, built by deepset (a Germany-based company) for building search, question-answering, and retrieval-augmented generation (RAG) pipelines. The current release is Haystack 3.6.0, published December 10, 2026. It is installed via pip instal
+- Current version: Haystack 3.6.0 (released 2026-12-10)
+- What Changed From Haystack 2.0 to 3.x?
+- Haystack is deepset\'s open-source (Apache 2.0) Python framework for building production search and RAG pipelines out of explicit, typed Component and Pipeline abstractions, currently at version 3.6.0.
+- [Hayhooks](https://github.com/deepset-ai/hayhooks), deepset\'s own tool, deploys a Haystack pipeline as a local REST API and MCP tool server, running on Uvicorn (default `http://localhost:1416`); its README also lists OpenAI-compatible chat endpoints
+- Model-provider agnostic: integrates with OpenAI, Anthropic, Mistral, Cohere, Hugging Face, Google, Azure OpenAI, and AWS Bedrock, several of them through separate integration packages
+- Rewritten around Haystack 2.0 into the current Component/Pipeline architecture, now at version 3.6.0 (released 2026-12-10)
+- Last upstream update: December 11, 2026 (repository activity); latest release 3.6.0 on December 10, 2026
+- What Changed From Haystack 2.0 to 3.x?
+- Haystack 2.0 introduced the current Component and Pipeline design; Haystack 3.0 kept it and made a few breaking changes, mainly around agents, async execution and packaging. Code written for 2.x may need edits before it runs on 3.x.
+- The Agent component gained a hooks system and runs tools itself; the standalone ToolInvoker was removed
+- AsyncPipeline was merged into Pipeline, which now offers both run() and run_async()
+- Older non-chat Generators such as OpenAIGenerator were removed in favor of Chat Generators
+- 30 components moved out of the core into separately installed integration packages, including Sentence Transformers, Hugging Face and Whisper
+- ChatPromptBuilder now treats every template variable as required by default
+- Pipeline loading from YAML is limited to an allowlist of trusted modules
+- Python 3.11 or newer is required by current releases
+- Source: deepset\'s [Haystack 3.0 release notes](https://haystack.deepset.ai/release-notes/3.0.0) and [migration guide](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md). PromptQuorum has not tested a 2.x to 3.x migration.
+- A Component wraps one unit of work — retrieve documents, embed text, build a prompt, call an LLM, convert a file. Each component declares typed inputs and outputs, so a component that outputs a list of Document objects can only connect to an input that accepts that type. You write custom components 
+- Because connections are explicit, connecting mismatched types raises an error at .connect() time, before the pipeline runs
+- Agents: Haystack compared with LangGraph
+- Haystack has an Agent component that runs the model and tool loop with exit conditions. deepset publishes a [LangChain and LangGraph migration guide](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack) that maps nodes to Components, graphs to Pipelines or Agents, and
+- Document Stores: an in-memory store ships for development; production deployments connect to Elasticsearch, Weaviate, Pinecone, or other supported vector databases through the same Component interface, using separately installed integration packages
+- Agents: the Agent component lets a model decide which tool to call next, and a whole pipeline can be exposed to it as a tool
+- Install the package: pip install haystack-ai. Current releases need Python 3.11 or newer.
+- Import the pieces you need: from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.components.b
+- Define the prompt and the question: prompt_template is a list of ChatMessage objects that loops over the retrieved documents and inserts {{ question }}, as in the code below.
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- The example above uses OpenAIChatGenerator, but Haystack also has generator components for Hugging Face, Anthropic, Mistral, Cohere, Google, Azure OpenAI, and AWS Bedrock, plus local-model integrations — you are not locked into one model provider. To run the model locally, install ollama-haystack an
+- Haystack 3.6.0, released December 10, 2026. The framework was substantially rewritten around Haystack 2.0 into its current Component/Pipeline architecture.
+- What does Haystack AI refer to?
+- It usually means deepset\'s Haystack framework, which is published on PyPI as haystack-ai from version 2.0 on. The older 1.x line was published as farm-haystack. It is a framework you install, not a chatbot.
+- What happened to Haystack 2.0?
+- Haystack 2.0 was the rewrite that introduced the Component and Pipeline design. The project has since moved to 3.x, with 3.6.0 released on December 10, 2026. A 2.31.1 maintenance release was also published on November 3, 2026.
+- Which Python version does Haystack need?
+- Python 3.11 or newer for current releases. Support for Python 3.10 was dropped in Haystack 3.4.0.
+- Is this the same as the Haystack intranet software?
+- No. An unrelated company sells an intranet product also called Haystack. deepset\'s Haystack is a developer framework for building search and RAG applications, not a ready-made replacement for SharePoint or Slack.
+- Can Haystack keep documents on your own servers?
+- The framework runs on your own infrastructure, but external model APIs and hosted document stores receive whatever you send them. Haystack also sends anonymous usage telemetry unless you set HAYSTACK_TELEMETRY_ENABLED to "False"; deepset states it does not collect queries or document contents.
+- Is Haystack suitable for teams without developers?
+- Not as a first choice. The open-source framework needs Python code. Teams without developers are usually better served by a ready-made RAG application or by deepset\'s paid platform with a visual builder.
+- https://haystack.deepset.ai/release-notes/3.0.0
+- Haystack 3.0 release notes
+- Official list of new features and breaking changes in 3.0.
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Haystack migration guide (MIGRATION.md)
+- Component moves, removed classes and behavior changes.
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- Migrating from LangGraph/LangChain to Haystack
+- deepset\'s own concept mapping between the frameworks.
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- OllamaChatGenerator documentation
+- Install command and usage for local models through Ollama.
+- https://docs.haystack.deepset.ai/docs/telemetry
+- Haystack telemetry documentation
+- What is collected and how to opt out.
+- https://github.com/deepset-ai/haystack/releases
+- Haystack releases on GitHub
+- Release dates and version history.
+- Haystack ist ein Open-Source-Python-Framework unter Apache-2.0-Lizenz von deepset, einem in Deutschland ansässigen Unternehmen, für Such-, Frage-Antwort- und Retrieval-Augmented-Generation-Pipelines (RAG). Die aktuelle Version ist Haystack 3.6.0, veröffentlicht am 10. Dezember 2026. Installation per
+- Aktuelle Version: Haystack 3.6.0 (veröffentlicht am 10.12.2026)
+- Was hat sich von Haystack 2.0 zu 3.x geändert?
+- Haystack ist deepsets quelloffenes (Apache 2.0) Python-Framework für produktive Such- und RAG-Pipelines aus expliziten, typisierten Component- und Pipeline-Abstraktionen, aktuell in Version 3.6.0.
+- [Hayhooks](https://github.com/deepset-ai/hayhooks), ein eigenes Tool von deepset, stellt eine Haystack-Pipeline als lokalen REST-API- und MCP-Tool-Server bereit, läuft auf Uvicorn (Standard `http://localhost:1416`); die README nennt außerdem OpenAI-kompatible Chat-Endpunkte
+- Anbieterunabhängig bei Modellen: Integration mit OpenAI, Anthropic, Mistral, Cohere, Hugging Face, Google, Azure OpenAI und AWS Bedrock, mehrere davon über separate Integrationspakete
+- Rund um Haystack 2.0 grundlegend auf die aktuelle Component-/Pipeline-Architektur umgeschrieben, aktuell Version 3.6.0 (veröffentlicht am 10.12.2026)
+- Letztes Upstream-Update: 11. Dezember 2026 (Aktivität im Repository); neuestes Release 3.6.0 vom 10. Dezember 2026
+- Was hat sich von Haystack 2.0 zu 3.x geändert?
+- Haystack 2.0 führte das heutige Design aus Components und Pipelines ein; Haystack 3.0 behielt es bei und brachte einige inkompatible Änderungen, vor allem bei Agenten, asynchroner Ausführung und Paketierung. Für 2.x geschriebener Code muss für 3.x eventuell angepasst werden.
+- Die Agent-Component hat ein Hook-System erhalten und führt Tools selbst aus; der eigenständige ToolInvoker wurde entfernt
+- AsyncPipeline ist in Pipeline aufgegangen, die nun run() und run_async() bietet
+- Ältere Generatoren ohne Chat-Schnittstelle wie OpenAIGenerator wurden zugunsten der Chat-Generatoren entfernt
+- 30 Components sind aus dem Kern in separat zu installierende Integrationspakete gewandert, darunter Sentence Transformers, Hugging Face und Whisper
+- ChatPromptBuilder behandelt jetzt standardmäßig jede Template-Variable als Pflichtangabe
+- Das Laden von Pipelines aus YAML ist auf eine Positivliste vertrauenswürdiger Module beschränkt
+- Aktuelle Releases setzen Python 3.11 oder neuer voraus
+- Quelle: deepsets [Release Notes zu Haystack 3.0](https://haystack.deepset.ai/release-notes/3.0.0) und [Migrationsleitfaden](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md). PromptQuorum hat eine Migration von 2.x auf 3.x nicht getestet.
+- Eine Component kapselt eine Arbeitseinheit — Dokumente abrufen, Text einbetten, einen Prompt bauen, ein LLM aufrufen, eine Datei konvertieren. Jede Component deklariert typisierte Ein- und Ausgaben, sodass eine Component, die eine Liste von Document-Objekten ausgibt, nur mit einer Eingabe verbunden 
+- Da Verbindungen explizit sind, führt das Verbinden nicht passender Typen schon bei .connect() zu einem Fehler, bevor die Pipeline läuft
+- Agenten: Haystack im Vergleich mit LangGraph
+- Haystack hat eine Agent-Component, die die Schleife aus Modell und Tools mit Abbruchbedingungen ausführt. deepset veröffentlicht einen [Migrationsleitfaden für LangChain und LangGraph](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack), der Nodes auf Components, Gra
+- Document Stores: Ein In-Memory-Store ist für die Entwicklung enthalten; Produktivumgebungen verbinden sich über dieselbe Component-Schnittstelle mit Elasticsearch, Weaviate, Pinecone oder anderen unterstützten Vektordatenbanken; dafür werden Integrationspakete separat installiert
+- Agenten: Die Agent-Component lässt ein Modell entscheiden, welches Tool es als Nächstes aufruft; auch eine ganze Pipeline kann ihm als Tool bereitgestellt werden
+- Paket installieren: pip install haystack-ai. Aktuelle Releases benötigen Python 3.11 oder neuer.
+- Benötigte Teile importieren: from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.components.
+- Prompt und Frage definieren: prompt_template ist eine Liste von ChatMessage-Objekten, die über die gefundenen Dokumente iteriert und {{ question }} einsetzt, wie im Code unten.
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- Das obige Beispiel nutzt OpenAIChatGenerator, aber Haystack hat auch Generator-Components für Hugging Face, Anthropic, Mistral, Cohere, Google, Azure OpenAI und AWS Bedrock sowie Integrationen für lokale Modelle — Sie sind nicht an einen Modellanbieter gebunden. Um das Modell lokal auszuführen, inst
+- Haystack 3.6.0, veröffentlicht am 10. Dezember 2026. Das Framework wurde rund um Haystack 2.0 grundlegend auf die aktuelle Component-/Pipeline-Architektur umgeschrieben.
+- Das Framework läuft auf Ihrer eigenen Infrastruktur, doch externe Modell-APIs und gehostete Document Stores erhalten alles, was Sie an sie senden. Haystack sendet außerdem anonyme Nutzungstelemetrie, solange HAYSTACK_TELEMETRY_ENABLED nicht auf "False" steht; laut deepset werden weder Anfragen noch 
+- Was ist mit Haystack AI gemeint?
+- Meist ist deepsets Haystack-Framework gemeint, das ab Version 2.0 auf PyPI als haystack-ai erscheint. Die ältere 1.x-Reihe hieß farm-haystack. Es ist ein Framework zum Installieren, kein Chatbot.
+- Was wurde aus Haystack 2.0?
+- Haystack 2.0 war die Neuentwicklung, die das Design aus Components und Pipelines eingeführt hat. Das Projekt ist inzwischen bei 3.x, Version 3.6.0 erschien am 10. Dezember 2026. Am 3. November 2026 wurde außerdem das Wartungsrelease 2.31.1 veröffentlicht.
+- Welche Python-Version braucht Haystack?
+- Aktuelle Releases benötigen Python 3.11 oder neuer. Die Unterstützung für Python 3.10 endete mit Haystack 3.4.0.
+- Ist das dieselbe Software wie das Intranet Haystack?
+- Nein. Ein anderes Unternehmen vertreibt ein Intranet-Produkt, das ebenfalls Haystack heißt. deepsets Haystack ist ein Entwickler-Framework für Such- und RAG-Anwendungen und kein fertiger Ersatz für SharePoint oder Slack.
+- https://haystack.deepset.ai/release-notes/3.0.0
+- Release Notes zu Haystack 3.0
+- Offizielle Liste der Neuerungen und inkompatiblen Änderungen in 3.0.
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Haystack-Migrationsleitfaden (MIGRATION.md)
+- Verschobene Components, entfernte Klassen und geändertes Verhalten.
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- Migration von LangGraph/LangChain zu Haystack
+- deepsets eigene Gegenüberstellung der Konzepte.
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- Dokumentation zu OllamaChatGenerator
+- Installation und Nutzung lokaler Modelle über Ollama.
+- https://docs.haystack.deepset.ai/docs/telemetry
+- Haystack-Dokumentation zur Telemetrie
+- Was erfasst wird und wie man widerspricht.
+- https://github.com/deepset-ai/haystack/releases
+- Haystack-Releases auf GitHub
+- Release-Termine und Versionshistorie.
+- Haystack est un framework Python open source, sous licence Apache 2.0, développé par deepset, une entreprise basée en Allemagne, pour construire des pipelines de recherche, de question-réponse et de génération augmentée par récupération (RAG). La version actuelle est Haystack 3.6.0, publiée le 10 dé
+- Version actuelle : Haystack 3.6.0 (publiée le 10/12/2026)
+- Qu\'est-ce qui a changé entre Haystack 2.0 et 3.x ?
+- Haystack est le framework Python open source (Apache 2.0) de deepset pour construire des pipelines de recherche et de RAG en production à partir d\'abstractions Component et Pipeline explicites et typées, actuellement en version 3.6.0.
+- [Hayhooks](https://github.com/deepset-ai/hayhooks), l\'outil propre de deepset, déploie une pipeline Haystack en tant que serveur API REST et MCP local, fonctionnant sur Uvicorn (par défaut `http://localhost:1416`) ; son README mentionne aussi des points d\'accès de chat compatibles OpenAI
+- Agnostique côté fournisseur de modèles : intégration avec OpenAI, Anthropic, Mistral, Cohere, Hugging Face, Google, Azure OpenAI et AWS Bedrock, plusieurs via des paquets d\'intégration séparés
+- Réécrit en profondeur autour de Haystack 2.0 vers l\'architecture Component/Pipeline actuelle, désormais en version 3.6.0 (publiée le 10/12/2026)
+- Dernière mise à jour en amont : 11 décembre 2026 (activité du dépôt) ; dernière version 3.6.0 le 10 décembre 2026
+- Qu\'est-ce qui a changé entre Haystack 2.0 et 3.x ?
+- Haystack 2.0 a introduit la conception actuelle en Components et Pipelines ; Haystack 3.0 l\'a conservée avec quelques changements incompatibles, surtout pour les agents, l\'exécution asynchrone et les paquets. Du code écrit pour 2.x peut devoir être adapté pour 3.x.
+- La Component Agent a reçu un système de hooks et exécute elle-même les outils ; le ToolInvoker autonome a été supprimé
+- AsyncPipeline a été fusionné avec Pipeline, qui propose run() et run_async()
+- Les anciens générateurs non conversationnels comme OpenAIGenerator ont été retirés au profit des Chat Generators
+- 30 components ont quitté le cœur pour des paquets d\'intégration à installer séparément, dont Sentence Transformers, Hugging Face et Whisper
+- ChatPromptBuilder considère désormais chaque variable de template comme obligatoire par défaut
+- Le chargement de pipelines YAML est limité à une liste de modules autorisés
+- Les versions actuelles exigent Python 3.11 ou plus récent
+- Source : les [notes de version de Haystack 3.0](https://haystack.deepset.ai/release-notes/3.0.0) et le [guide de migration](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md) de deepset. PromptQuorum n\'a pas testé de migration de 2.x vers 3.x.
+- Une Component encapsule une unité de travail — récupérer des documents, encoder du texte, construire un prompt, appeler un LLM, convertir un fichier. Chaque component déclare des entrées et sorties typées, si bien qu\'une component qui produit une liste d\'objets Document ne peut se connecter qu\'à 
+- Les connexions étant explicites, relier des types incompatibles provoque une erreur dès .connect(), avant l\'exécution du pipeline
+- Agents : Haystack face à LangGraph
+- Haystack propose une Component Agent qui exécute la boucle modèle et outils avec des conditions de sortie. deepset publie un [guide de migration depuis LangChain et LangGraph](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack) qui fait correspondre les nodes aux Com
+- Document Stores : un store en mémoire est fourni pour le développement ; les déploiements en production se connectent à Elasticsearch, Weaviate, Pinecone ou d\'autres bases vectorielles prises en charge, via la même interface Component, avec des paquets d\'intégration installés séparément
+- Agents : la Component Agent laisse un modèle choisir le prochain outil à appeler, et un pipeline entier peut lui être proposé comme outil
+- Installer le paquet : pip install haystack-ai. Les versions actuelles exigent Python 3.11 ou plus récent.
+- Importer les éléments nécessaires : from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.comp
+- Définir le prompt et la question : prompt_template est une liste d\'objets ChatMessage qui parcourt les documents récupérés et insère {{ question }}, comme dans le code ci-dessous.
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- L\'exemple ci-dessus utilise OpenAIChatGenerator, mais Haystack propose aussi des components générateurs pour Hugging Face, Anthropic, Mistral, Cohere, Google, Azure OpenAI et AWS Bedrock, ainsi que des intégrations de modèles locaux — vous n\'êtes lié à aucun fournisseur en particulier. Pour exécut
+- Haystack 3.6.0, publiée le 10 décembre 2026. Le framework a été profondément réécrit autour de Haystack 2.0 vers son architecture Component/Pipeline actuelle.
+- Que désigne Haystack AI ?
+- Il s\'agit généralement du framework Haystack de deepset, publié sur PyPI sous le nom haystack-ai depuis la version 2.0. L\'ancienne branche 1.x s\'appelait farm-haystack. C\'est un framework à installer, pas un chatbot.
+- Qu\'est devenu Haystack 2.0 ?
+- Haystack 2.0 est la réécriture qui a introduit les Components et les Pipelines. Le projet en est désormais à la branche 3.x, avec la version 3.6.0 publiée le 10 décembre 2026. Une version de maintenance 2.31.1 a aussi été publiée le 3 novembre 2026.
+- Quelle version de Python faut-il pour Haystack ?
+- Python 3.11 ou plus récent pour les versions actuelles. La prise en charge de Python 3.10 a été abandonnée dans Haystack 3.4.0.
+- S\'agit-il du logiciel intranet Haystack ?
+- Non. Une autre entreprise vend un produit intranet également nommé Haystack. Haystack de deepset est un framework pour développeurs destiné aux applications de recherche et de RAG, et non un remplaçant clé en main de SharePoint ou de Slack.
+- Haystack permet-il de garder les documents sur vos serveurs ?
+- Le framework s\'exécute sur votre infrastructure, mais les API de modèles externes et les document stores hébergés reçoivent tout ce que vous leur envoyez. Haystack envoie aussi une télémétrie d\'usage anonyme, sauf si HAYSTACK_TELEMETRY_ENABLED vaut "False" ; deepset indique ne collecter ni requête
+- Haystack convient-il à une équipe sans développeurs ?
+- Pas en premier choix. Le framework open source demande du code Python. Une équipe sans développeurs sera généralement mieux servie par une application RAG prête à l\'emploi ou par la plateforme payante de deepset avec son éditeur visuel.
+- https://haystack.deepset.ai/release-notes/3.0.0
+- Notes de version de Haystack 3.0
+- Liste officielle des nouveautés et changements incompatibles de la 3.0.
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Guide de migration Haystack (MIGRATION.md)
+- Components déplacées, classes supprimées et comportements modifiés.
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- Migrer de LangGraph/LangChain vers Haystack
+- La correspondance des concepts proposée par deepset.
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- Documentation d\'OllamaChatGenerator
+- Installation et usage de modèles locaux via Ollama.
+- https://docs.haystack.deepset.ai/docs/telemetry
+- Documentation Haystack sur la télémétrie
+- Les données collectées et la désactivation.
+- https://github.com/deepset-ai/haystack/releases
+- Versions de Haystack sur GitHub
+- Dates de publication et historique des versions.
+- Haystack es un framework Python de código abierto, bajo licencia Apache 2.0, desarrollado por deepset, una empresa con sede en Alemania, para construir pipelines de búsqueda, preguntas y respuestas, y generación aumentada por recuperación (RAG). La versión actual es Haystack 3.6.0, publicada el 10 d
+- Versión actual: Haystack 3.6.0 (publicada el 10/12/2026)
+- ¿Qué cambió de Haystack 2.0 a 3.x?
+- Haystack es el framework Python open source (Apache 2.0) de deepset para construir pipelines de búsqueda y RAG en producción a partir de abstracciones Component y Pipeline explícitas y tipadas, actualmente en la versión 3.6.0.
+- [Hayhooks](https://github.com/deepset-ai/hayhooks), la propia herramienta de deepset, despliega un pipeline de Haystack como servidor API REST y MCP local, ejecutándose sobre Uvicorn (por defecto `http://localhost:1416`); su README también menciona endpoints de chat compatibles con OpenAI
+- Independiente del proveedor de modelos: se integra con OpenAI, Anthropic, Mistral, Cohere, Hugging Face, Google, Azure OpenAI y AWS Bedrock, varios de ellos mediante paquetes de integración separados
+- Reescrito a fondo en torno a Haystack 2.0 hacia la arquitectura Component/Pipeline actual, ahora en la versión 3.6.0 (publicada el 10/12/2026)
+- Última actualización del proyecto: 11 de diciembre de 2026 (actividad del repositorio); última versión 3.6.0 del 10 de diciembre de 2026
+- ¿Qué cambió de Haystack 2.0 a 3.x?
+- Haystack 2.0 introdujo el diseño actual de Components y Pipelines; Haystack 3.0 lo mantuvo e hizo algunos cambios incompatibles, sobre todo en agentes, ejecución asíncrona y empaquetado. El código escrito para 2.x puede necesitar ajustes para funcionar en 3.x.
+- La Component Agent ganó un sistema de hooks y ejecuta las herramientas ella misma; se eliminó el ToolInvoker independiente
+- AsyncPipeline se fusionó con Pipeline, que ofrece run() y run_async()
+- Los antiguos generadores sin interfaz de chat, como OpenAIGenerator, se retiraron en favor de los Chat Generators
+- 30 components salieron del núcleo a paquetes de integración que se instalan por separado, entre ellos Sentence Transformers, Hugging Face y Whisper
+- ChatPromptBuilder ahora trata por defecto todas las variables de plantilla como obligatorias
+- La carga de pipelines desde YAML está limitada a una lista de módulos permitidos
+- Las versiones actuales requieren Python 3.11 o superior
+- Fuente: las [notas de la versión Haystack 3.0](https://haystack.deepset.ai/release-notes/3.0.0) y la [guía de migración](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md) de deepset. PromptQuorum no ha probado una migración de 2.x a 3.x.
+- Una Component encapsula una unidad de trabajo — recuperar documentos, generar embeddings de texto, construir un prompt, llamar a un LLM, convertir un archivo. Cada component declara entradas y salidas tipadas, de modo que una component que produce una lista de objetos Document solo puede conectarse 
+- Como las conexiones son explícitas, conectar tipos incompatibles produce un error ya en .connect(), antes de ejecutar el pipeline
+- Agentes: Haystack frente a LangGraph
+- Haystack tiene una Component Agent que ejecuta el ciclo de modelo y herramientas con condiciones de salida. deepset publica una [guía de migración desde LangChain y LangGraph](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack) que asigna los nodos a Components, los 
+- Document Stores: se incluye un store en memoria para desarrollo; los despliegues en producción se conectan a Elasticsearch, Weaviate, Pinecone u otras bases de datos vectoriales compatibles a través de la misma interfaz Component mediante paquetes de integración que se instalan por separado
+- Agentes: la Component Agent permite que un modelo decida qué herramienta llamar después, y un pipeline completo puede ofrecérsele como herramienta
+- Instalar el paquete: pip install haystack-ai. Las versiones actuales requieren Python 3.11 o superior.
+- Importar las piezas necesarias: from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.componen
+- Definir el prompt y la pregunta: prompt_template es una lista de objetos ChatMessage que recorre los documentos recuperados e inserta {{ question }}, como en el código de abajo.
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- El ejemplo anterior usa OpenAIChatGenerator, pero Haystack también tiene components generadores para Hugging Face, Anthropic, Mistral, Cohere, Google, Azure OpenAI y AWS Bedrock, además de integraciones con modelos locales — no está atado a un único proveedor de modelos. Para ejecutar el modelo en l
+- Haystack 3.6.0, publicada el 10 de diciembre de 2026. El framework se reescribió a fondo en torno a Haystack 2.0 hacia su arquitectura Component/Pipeline actual.
+- ¿A qué se refiere Haystack AI?
+- Normalmente al framework Haystack de deepset, publicado en PyPI como haystack-ai desde la versión 2.0. La antigua serie 1.x se publicaba como farm-haystack. Es un framework que se instala, no un chatbot.
+- ¿Qué pasó con Haystack 2.0?
+- Haystack 2.0 fue la reescritura que introdujo los Components y Pipelines. El proyecto ya va por la serie 3.x, con la versión 3.6.0 publicada el 10 de diciembre de 2026. El 3 de noviembre de 2026 también se publicó la versión de mantenimiento 2.31.1.
+- ¿Qué versión de Python necesita Haystack?
+- Python 3.11 o superior en las versiones actuales. El soporte de Python 3.10 se retiró en Haystack 3.4.0.
+- ¿Es el mismo software que la intranet Haystack?
+- No. Otra empresa vende un producto de intranet que también se llama Haystack. Haystack de deepset es un framework para desarrolladores de aplicaciones de búsqueda y RAG, no un sustituto listo para usar de SharePoint o Slack.
+- ¿Permite Haystack mantener los documentos en sus servidores?
+- El framework se ejecuta en su infraestructura, pero las API de modelos externos y los document stores alojados reciben todo lo que se les envíe. Haystack además envía telemetría de uso anónima salvo que HAYSTACK_TELEMETRY_ENABLED sea "False"; deepset afirma que no recopila consultas ni contenido de 
+- ¿Sirve Haystack para equipos sin desarrolladores?
+- No como primera opción. El framework open source requiere código en Python. A un equipo sin desarrolladores suele convenirle más una aplicación RAG ya hecha o la plataforma de pago de deepset con constructor visual.
+- https://haystack.deepset.ai/release-notes/3.0.0
+- Notas de la versión Haystack 3.0
+- Lista oficial de novedades y cambios incompatibles de la 3.0.
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Guía de migración de Haystack (MIGRATION.md)
+- Components trasladadas, clases eliminadas y cambios de comportamiento.
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- Migrar de LangGraph/LangChain a Haystack
+- La equivalencia de conceptos según deepset.
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- Documentación de OllamaChatGenerator
+- Instalación y uso de modelos locales con Ollama.
+- https://docs.haystack.deepset.ai/docs/telemetry
+- Documentación de telemetría de Haystack
+- Qué se recopila y cómo desactivarlo.
+- https://github.com/deepset-ai/haystack/releases
+- Versiones de Haystack en GitHub
+- Fechas de publicación e historial de versiones.
+- Haystack é um framework Python de código aberto, sob licença Apache 2.0, desenvolvido pela deepset, empresa sediada na Alemanha, para construir pipelines de busca, perguntas e respostas, e geração aumentada por recuperação (RAG). A versão atual é o Haystack 3.6.0, publicada em 10 de dezembro de 2026
+- Versão atual: Haystack 3.6.0 (publicada em 10/12/2026)
+- O que mudou do Haystack 2.0 para o 3.x?
+- Haystack é o framework Python de código aberto (Apache 2.0) da deepset para construir pipelines de busca e RAG em produção a partir de abstrações explícitas e tipadas de Component e Pipeline, atualmente na versão 3.6.0.
+- O [Hayhooks](https://github.com/deepset-ai/hayhooks), ferramenta própria da deepset, implanta um pipeline do Haystack como servidor de API REST e MCP local, rodando sobre Uvicorn (padrão `http://localhost:1416`); o README também lista endpoints de chat compatíveis com a OpenAI
+- Independente de provedor de modelo: integra-se com OpenAI, Anthropic, Mistral, Cohere, Hugging Face, Google, Azure OpenAI e AWS Bedrock, vários deles por pacotes de integração separados
+- Reescrito profundamente em torno do Haystack 2.0 rumo à arquitetura Component/Pipeline atual, agora na versão 3.6.0 (publicada em 10/12/2026)
+- Última atualização do projeto: 11 de dezembro de 2026 (atividade no repositório); versão mais recente 3.6.0, de 10 de dezembro de 2026
+- O que mudou do Haystack 2.0 para o 3.x?
+- O Haystack 2.0 introduziu o design atual de Components e Pipelines; o Haystack 3.0 manteve esse design e fez algumas mudanças incompatíveis, principalmente em agentes, execução assíncrona e empacotamento. Código escrito para 2.x pode precisar de ajustes para rodar no 3.x.
+- A Component Agent ganhou um sistema de hooks e executa as ferramentas por conta própria; o ToolInvoker independente foi removido
+- O AsyncPipeline foi incorporado ao Pipeline, que oferece run() e run_async()
+- Geradores antigos sem interface de chat, como o OpenAIGenerator, foram removidos em favor dos Chat Generators
+- 30 components saíram do núcleo para pacotes de integração instalados à parte, incluindo Sentence Transformers, Hugging Face e Whisper
+- O ChatPromptBuilder agora trata por padrão toda variável de template como obrigatória
+- O carregamento de pipelines em YAML é limitado a uma lista de módulos permitidos
+- As versões atuais exigem Python 3.11 ou mais recente
+- Fonte: as [notas de versão do Haystack 3.0](https://haystack.deepset.ai/release-notes/3.0.0) e o [guia de migração](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md) da deepset. A PromptQuorum não testou uma migração do 2.x para o 3.x.
+- Uma Component encapsula uma unidade de trabalho — recuperar documentos, gerar embeddings de texto, construir um prompt, chamar um LLM, converter um arquivo. Cada component declara entradas e saídas tipadas, então uma component que produz uma lista de objetos Document só pode se conectar a uma entrad
+- Como as conexões são explícitas, conectar tipos incompatíveis gera erro já no .connect(), antes de o pipeline rodar
+- Agentes: Haystack comparado ao LangGraph
+- O Haystack tem uma Component Agent que executa o ciclo de modelo e ferramentas com condições de saída. A deepset publica um [guia de migração de LangChain e LangGraph](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack) que associa nodes a Components, grafos a Pipeli
+- Document Stores: um store em memória vem pronto para desenvolvimento; implantações em produção se conectam a Elasticsearch, Weaviate, Pinecone ou outros bancos vetoriais suportados pela mesma interface Component por meio de pacotes de integração instalados à parte
+- Agentes: a Component Agent deixa um modelo decidir qual ferramenta chamar em seguida, e um pipeline inteiro pode ser oferecido a ele como ferramenta
+- Instalar o pacote: pip install haystack-ai. As versões atuais exigem Python 3.11 ou mais recente.
+- Importar as peças necessárias: from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.component
+- Definir o prompt e a pergunta: prompt_template é uma lista de objetos ChatMessage que percorre os documentos recuperados e insere {{ question }}, como no código abaixo.
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- O exemplo acima usa OpenAIChatGenerator, mas o Haystack também tem components geradoras para Hugging Face, Anthropic, Mistral, Cohere, Google, Azure OpenAI e AWS Bedrock, além de integrações com modelos locais — você não fica preso a um único provedor de modelo. Para rodar o modelo localmente, insta
+- Haystack 3.6.0, publicada em 10 de dezembro de 2026. O framework foi profundamente reescrito em torno do Haystack 2.0 rumo à arquitetura Component/Pipeline atual.
+- A que se refere Haystack AI?
+- Em geral, ao framework Haystack da deepset, publicado no PyPI como haystack-ai a partir da versão 2.0. A série antiga 1.x era publicada como farm-haystack. É um framework que você instala, não um chatbot.
+- O que aconteceu com o Haystack 2.0?
+- O Haystack 2.0 foi a reescrita que introduziu Components e Pipelines. O projeto já está na série 3.x, com a versão 3.6.0 publicada em 10 de dezembro de 2026. Em 3 de novembro de 2026 também saiu a versão de manutenção 2.31.1.
+- Qual versão do Python o Haystack exige?
+- Python 3.11 ou mais recente nas versões atuais. O suporte ao Python 3.10 foi removido no Haystack 3.4.0.
+- É o mesmo software da intranet Haystack?
+- Não. Outra empresa vende um produto de intranet também chamado Haystack. O Haystack da deepset é um framework para desenvolvedores de aplicações de busca e RAG, não um substituto pronto para SharePoint ou Slack.
+- O Haystack permite manter os documentos nos seus servidores?
+- O framework roda na sua infraestrutura, mas APIs de modelos externos e document stores hospedados recebem tudo o que você enviar. O Haystack também envia telemetria de uso anônima, a menos que HAYSTACK_TELEMETRY_ENABLED seja "False"; a deepset informa que não coleta consultas nem conteúdo de documen
+- O Haystack serve para equipes sem desenvolvedores?
+- Não como primeira opção. O framework open source exige código em Python. Equipes sem desenvolvedores costumam ser mais bem atendidas por um aplicativo de RAG pronto ou pela plataforma paga da deepset com construtor visual.
+- https://haystack.deepset.ai/release-notes/3.0.0
+- Notas de versão do Haystack 3.0
+- Lista oficial de novidades e mudanças incompatíveis da 3.0.
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Guia de migração do Haystack (MIGRATION.md)
+- Components movidas, classes removidas e mudanças de comportamento.
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- Migrar de LangGraph/LangChain para o Haystack
+- O mapeamento de conceitos feito pela deepset.
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- Documentação do OllamaChatGenerator
+- Instalação e uso de modelos locais com o Ollama.
+- https://docs.haystack.deepset.ai/docs/telemetry
+- Documentação de telemetria do Haystack
+- O que é coletado e como desativar.
+- https://github.com/deepset-ai/haystack/releases
+- Versões do Haystack no GitHub
+- Datas de lançamento e histórico de versões.
+- Haystackはドイツに拠点を置くdeepsetが開発する、Apache 2.0ライセンスのオープンソースPythonフレームワークで、検索・質問応答・検索拡張生成(RAG)のパイプラインを構築する。現行バージョンはHaystack 3.6.0で、2026年12月10日にリリースされた。pip install haystack-aiでインストールでき、ソースコードはgithub.com/deepset-ai/haystackにあり、GitHubスター数は${starsFor('ja')('haystack', 'plus')}。
+- 現行バージョン:Haystack 3.6.0(2026年12月10日リリース)
+- Haystack 2.0から3.xで何が変わったか
+- Haystackはdeepset製のオープンソース(Apache 2.0)Pythonフレームワークで、型付きの明示的なComponentとPipelineの抽象化から本番環境の検索・RAGパイプラインを構築する。現行バージョンは3.6.0。
+- deepset自身のツール[Hayhooks](https://github.com/deepset-ai/hayhooks)を使うと、HaystackパイプラインをローカルのREST APIおよびMCPツールサーバーとしてデプロイでき、Uvicorn上で動作する(デフォルト`http://localhost:1416`)。READMEにはOpenAI互換のチャットエンドポイントも記載されている
+- モデルプロバイダーに依存しない:OpenAI、Anthropic、Mistral、Cohere、Hugging Face、Google、Azure OpenAI、AWS Bedrockと連携。一部は別パッケージの連携機能を使う
+- Haystack 2.0前後で現行のComponent/Pipelineアーキテクチャへ大幅に書き換えられ、現在はバージョン3.6.0(2026年12月10日リリース)
+- 最終更新:2026年12月11日(リポジトリの活動)。最新リリースは2026年12月10日の3.6.0
+- Haystack 2.0から3.xで何が変わったか
+- Haystack 2.0で現在のComponentとPipelineの設計が導入され、3.0はそれを維持しつつ、主にエージェント、非同期実行、パッケージ構成で互換性のない変更を加えました。2.x向けのコードは3.xで修正が必要になる場合があります。
+- Agent Componentにhookの仕組みが追加され、ツール実行もAgentが担う。単独のToolInvokerは削除された
+- AsyncPipelineはPipelineに統合され、run()とrun_async()の両方を使える
+- OpenAIGeneratorなどの旧Generatorは削除され、Chat Generatorに置き換わった
+- Sentence Transformers、Hugging Face、Whisperを含む30のComponentがコアから別途インストールする連携パッケージへ移った
+- ChatPromptBuilderはテンプレート変数を既定ですべて必須として扱う
+- YAMLからのpipeline読み込みは信頼されたモジュールの許可リストに限定される
+- 出典:deepsetの[Haystack 3.0リリースノート](https://haystack.deepset.ai/release-notes/3.0.0)と[移行ガイド](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md)。PromptQuorumは2.xから3.xへの移行を検証していません。
+- Componentは1つの作業単位をカプセル化する——文書の取得、テキストのembedding、プロンプトの構築、LLMの呼び出し、ファイルの変換など。各Componentは型付きの入出力を宣言するため、Documentオブジェクトのリストを出力するComponentは、その型を受け付ける入力にしか接続できない。カスタムComponentは、Pythonのクラスに@componentデコレーターを付け、出力型を宣言したrun()メソッドを定義して作成します。
+- 接続が明示的なため、型が合わないもの同士をつなぐと、pipeline実行前の.connect()の時点でエラーになる
+- エージェント:HaystackとLangGraphの違い
+- HaystackのAgent Componentは、終了条件を持つモデルとツールのループを実行します。deepsetは[LangChain/LangGraphからの移行ガイド](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack)で、nodeをComponent、graphをPipelineまたはAgent、subgraphをSuperComponentに対応づけています。これは競合フレームワークに対するdeepset自身の見方です。
+- Document Store:開発用にインメモリストアが標準搭載。本番デプロイでは同じComponentインターフェースを通じてElasticsearch、Weaviate、Pineconeなど対応するベクトルデータベースに接続する(別途インストールする連携パッケージ経由)
+- エージェント:Agent Componentでは次に呼ぶツールをモデルが決める。pipeline全体をツールとして渡すこともできる
+- パッケージをインストール:pip install haystack-ai。現行リリースにはPython 3.11以降が必要です。
+- 必要な要素をインポート:from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.components.builders import C
+- プロンプトと質問を定義:prompt_templateはChatMessageのリストで、取得した文書を順に埋め込み、{{ question }}を挿入します(下のコードを参照)。
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- 上の例ではOpenAIChatGeneratorを使っているが、HaystackにはHugging Face、Anthropic、Mistral、Cohere、Google、Azure OpenAI、AWS Bedrock向けのgenerator Componentもあり、ローカルモデル連携も存在する——1つのモデルプロバイダーに縛られることはない。モデルをローカルで動かすには、ollama-haystackをインストールし、Ollamaで取得したモデルを[OllamaChatGenerator](https://docs.haystack.deepset.ai/docs/ollamachat
+- Haystack 3.6.0、2026年12月10日リリース。Haystack 2.0前後で現行のComponent/Pipelineアーキテクチャへ大幅に書き換えられた。
+- 通常はdeepsetのHaystackフレームワークを指し、バージョン2.0以降はPyPIでhaystack-aiとして公開されています。旧1.x系はfarm-haystackでした。インストールして使うフレームワークであり、チャットボットではありません。
+- Haystack 2.0はComponentとPipelineの設計を導入した書き直し版です。現在は3.x系で、3.6.0が2026年12月10日にリリースされました。2026年11月3日には保守リリースの2.31.1も公開されています。
+- HaystackにはどのPythonバージョンが必要か?
+- 現行リリースはPython 3.11以降が必要です。Python 3.10のサポートはHaystack 3.4.0で終了しました。
+- イントラネット製品のHaystackと同じものか?
+- 違います。別の会社が同じHaystackという名前のイントラネット製品を販売しています。deepsetのHaystackは検索やRAGアプリを作る開発者向けフレームワークで、SharePointやSlackをそのまま置き換える製品ではありません。
+- Haystackなら文書を自社サーバーに留められるか?
+- フレームワークは自社の環境で動きますが、外部のモデルAPIやホスト型Document Storeには送ったデータがそのまま渡ります。また、HAYSTACK_TELEMETRY_ENABLEDを"False"にしない限り匿名の利用統計が送信されます。deepsetはクエリや文書の内容は収集しないとしています。
+- 第一の選択肢にはなりません。オープンソース版はPythonのコードが必要です。開発者がいない場合は、完成品のRAGアプリか、ビジュアルビルダーを備えたdeepsetの有料プラットフォームが適しています。
+- https://haystack.deepset.ai/release-notes/3.0.0
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Haystack移行ガイド(MIGRATION.md)
+- 移動したComponent、削除されたクラス、動作の変更。
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- LangGraph/LangChainからHaystackへの移行
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- OllamaChatGeneratorのドキュメント
+- https://docs.haystack.deepset.ai/docs/telemetry
+- https://github.com/deepset-ai/haystack/releases
+- Haystack是一个开源Python框架,采用Apache 2.0许可证,由总部位于德国的deepset开发,用于构建搜索、问答和检索增强生成(RAG)管道。当前版本为Haystack 3.6.0,于2026年12月10日发布。通过pip install haystack-ai安装,源代码位于github.com/deepset-ai/haystack,GitHub星标${starsFor('zh')('haystack', 'plus')}。
+- 当前版本:Haystack 3.6.0(2026年12月10日发布)
+- Haystack是deepset开发的开源(Apache 2.0)Python框架,通过显式、带类型的Component与Pipeline抽象搭建生产级搜索与RAG管道,当前版本为3.6.0。
+- deepset自家工具[Hayhooks](https://github.com/deepset-ai/hayhooks)可将Haystack管道部署为本地REST API和MCP工具服务器,运行在Uvicorn上(默认`http://localhost:1416`);其README还列出了兼容OpenAI的聊天接口
+- 不绑定模型提供商:可与OpenAI、Anthropic、Mistral、Cohere、Hugging Face、Google、Azure OpenAI、AWS Bedrock集成,其中部分需安装单独的集成包
+- 围绕Haystack 2.0大幅重写为当前的Component/Pipeline架构,目前版本为3.6.0(2026年12月10日发布)
+- 上游最近更新:2026年12月11日(仓库活动);最新版本为2026年12月10日发布的3.6.0
+- Haystack 2.0引入了现在的Component与Pipeline设计;3.0保留了这一设计,并在agent、异步执行和打包方式上做了一些不兼容改动。为2.x编写的代码在3.x上可能需要修改。
+- Agent Component新增hook机制并自行执行工具;独立的ToolInvoker已移除
+- AsyncPipeline并入Pipeline,同时提供run()和run_async()
+- OpenAIGenerator等旧的非对话Generator已移除,改用Chat Generator
+- 30个Component从核心库移到需单独安装的集成包,包括Sentence Transformers、Hugging Face和Whisper
+- ChatPromptBuilder现在默认把所有模板变量视为必填
+- 从YAML加载pipeline仅限受信任模块的白名单
+- 来源:deepset的[Haystack 3.0发布说明](https://haystack.deepset.ai/release-notes/3.0.0)和[迁移指南](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md)。PromptQuorum尚未测试过从2.x到3.x的迁移。
+- Component封装一个工作单元——获取文档、生成文本embedding、构建prompt、调用LLM、转换文件。每个Component都声明带类型的输入输出,因此一个输出Document对象列表的Component,只能连接到接受该类型的输入。编写自定义Component时,用@component装饰一个Python类,并定义声明了输出类型的run()方法。
+- 由于连接是显式的,类型不匹配的组件在调用.connect()时就会报错,早于pipeline运行
+- Agent:Haystack与LangGraph对比
+- Haystack提供Agent Component,负责按退出条件运行模型与工具的循环。deepset发布了[从LangChain和LangGraph迁移的指南](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack),把node对应到Component,graph对应到Pipeline或Agent,subgraph对应到SuperComponent。该指南代表deepset自己对竞品框架的看法。
+- Document Store:开发环境自带内存存储;生产部署可通过同一Component接口连接Elasticsearch、Weaviate、Pinecone等支持的向量数据库(通过单独安装的集成包)
+- Agent:Agent Component让模型决定下一步调用哪个工具,也可以把整条pipeline作为工具提供给它
+- 安装包:pip install haystack-ai。当前版本需要Python 3.11或更高。
+- 导入所需模块:from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.components.builders import ChatPr
+- 定义提示词和问题:prompt_template是一个ChatMessage列表,遍历检索到的文档并插入{{ question }},见下方代码。
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- 上面的示例使用OpenAIChatGenerator,但Haystack还提供Hugging Face、Anthropic、Mistral、Cohere、Google、Azure OpenAI、AWS Bedrock的generator Component,以及本地模型集成——不会被绑定在某一个模型提供商上。如需在本地运行模型,安装ollama-haystack,并用[OllamaChatGenerator](https://docs.haystack.deepset.ai/docs/ollamachatgenerator)调用已在Ollama中拉取的模型。PromptQuorum尚未测试该配
+- Haystack 3.6.0,于2026年12月10日发布。该框架围绕Haystack 2.0进行了大幅重写,形成了当前的Component/Pipeline架构。
+- 通常指deepset的Haystack框架,自2.0版本起在PyPI上以haystack-ai发布。旧的1.x系列名为farm-haystack。它是需要安装的开发框架,不是聊天机器人。
+- Haystack 2.0是引入Component与Pipeline设计的重写版本。项目现已进入3.x系列,3.6.0于2026年12月10日发布。2026年11月3日还发布了维护版本2.31.1。
+- 当前版本要求Python 3.11或更高。Haystack 3.4.0起不再支持Python 3.10。
+- 不是。另一家公司销售同样名为Haystack的内网产品。deepset的Haystack是用于构建搜索和RAG应用的开发者框架,并非可直接替代SharePoint或Slack的现成产品。
+- 框架运行在你自己的基础设施上,但外部模型API和托管的Document Store会收到你发送给它们的内容。除非将HAYSTACK_TELEMETRY_ENABLED设为"False",Haystack还会发送匿名使用统计;deepset称不收集查询内容和文档内容。
+- 不适合作为首选。开源框架需要编写Python代码。没有开发人员的团队通常更适合现成的RAG应用,或deepset带可视化构建器的付费平台。
+- https://haystack.deepset.ai/release-notes/3.0.0
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Haystack迁移指南(MIGRATION.md)
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- 从LangGraph/LangChain迁移到Haystack
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- https://docs.haystack.deepset.ai/docs/telemetry
+- https://github.com/deepset-ai/haystack/releases
+- Haystack إطار عمل Python مفتوح المصدر، مرخّص بموجب Apache 2.0، طوّرته deepset، شركة مقرها ألمانيا، لبناء أنظمة البحث والإجابة على الأسئلة والتوليد المعزَّز بالاسترجاع (RAG). الإصدار الحالي هو Haystack 3.6.0، الصادر في 10 ديسمبر 2026. يُثبَّت عبر pip install haystack-ai، والشيفرة المصدرية على github.
+- الإصدار الحالي: Haystack 3.6.0 (صدر في 2026-12-10)
+- ما الذي تغيّر من Haystack 2.0 إلى 3.x؟
+- Haystack إطار عمل Python مفتوح المصدر (Apache 2.0) من deepset لبناء أنظمة بحث و RAG إنتاجية من تجريدات Component و Pipeline صريحة ومحددة النوع، وهو حاليًا في الإصدار 3.6.0.
+- تتيح أداة [Hayhooks](https://github.com/deepset-ai/hayhooks) الخاصة بـ deepset نشر خط أنابيب Haystack كخادم API من نوع REST وأداة MCP محليًا، يعمل على Uvicorn (الافتراضي `http://localhost:1416`)؛ ويذكر ملف README أيضًا نقاط محادثة متوافقة مع OpenAI
+- مستقل عن مزوّد النموذج: يتكامل مع OpenAI وAnthropic وMistral وCohere وHugging Face وGoogle وAzure OpenAI وAWS Bedrock، وبعضها عبر حزم تكامل منفصلة
+- أُعيدت كتابته بشكل جوهري حول Haystack 2.0 نحو بنية Component/Pipeline الحالية، وهو حاليًا في الإصدار 3.6.0 (صدر في 2026-12-10)
+- آخر تحديث للمشروع: 11 ديسمبر 2026 (نشاط المستودع)؛ أحدث إصدار 3.6.0 بتاريخ 10 ديسمبر 2026
+- ما الذي تغيّر من Haystack 2.0 إلى 3.x؟
+- قدّم Haystack 2.0 تصميم Component وPipeline الحالي، وحافظ Haystack 3.0 عليه مع بعض التغييرات غير المتوافقة، خصوصًا في الوكلاء والتنفيذ غير المتزامن وتقسيم الحزم. قد تحتاج الشيفرة المكتوبة للإصدار 2.x إلى تعديلات لتعمل على 3.x.
+- حصلت Component Agent على نظام hooks وأصبحت تنفّذ الأدوات بنفسها؛ وأُزيل ToolInvoker المستقل
+- دُمج AsyncPipeline في Pipeline الذي يوفّر run() وrun_async()
+- أُزيلت المولّدات القديمة غير المحادثية مثل OpenAIGenerator لصالح Chat Generators
+- انتقلت 30 من الـcomponents من النواة إلى حزم تكامل تُثبَّت بشكل منفصل، منها Sentence Transformers وHugging Face وWhisper
+- يعامل ChatPromptBuilder الآن كل متغير في القالب على أنه مطلوب افتراضيًا
+- يقتصر تحميل الـpipelines من YAML على قائمة وحدات موثوقة
+- تتطلب الإصدارات الحالية Python 3.11 أو أحدث
+- المصدر: [ملاحظات إصدار Haystack 3.0](https://haystack.deepset.ai/release-notes/3.0.0) و[دليل الترحيل](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md) من deepset. لم تختبر PromptQuorum الترحيل من 2.x إلى 3.x.
+- تُغلِّف الـComponent وحدة عمل واحدة — استرجاع مستندات، ترميز نص، بناء prompt، استدعاء نموذج لغوي، تحويل ملف. تعلن كل Component عن مدخلات ومخرجات محددة النوع، فلا يمكن لـComponent تُخرج قائمة من كائنات Document أن تتصل إلا بمدخل يقبل هذا النوع. لكتابة Component مخصصة، ضع المزخرف @component على صنف Py
+- لأن الاتصالات صريحة، فإن ربط أنواع غير متطابقة يعطي خطأ عند .connect() قبل تشغيل الـpipeline
+- الوكلاء: Haystack مقارنة بـLangGraph
+- يوفّر Haystack الـComponent المسماة Agent التي تشغّل حلقة النموذج والأدوات مع شروط خروج. وتنشر deepset [دليل ترحيل من LangChain وLangGraph](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack) يقابل الـnodes بالـComponents، والرسوم البيانية بالـPipelines أو الـAgents،
+- مخازن المستندات: يتوفر مخزن في الذاكرة للتطوير؛ تتصل عمليات النشر الإنتاجي بـElasticsearch أو Weaviate أو Pinecone أو قواعد بيانات متجهية أخرى مدعومة عبر واجهة Component نفسها عبر حزم تكامل تُثبَّت بشكل منفصل
+- الوكلاء: تتيح Component Agent للنموذج أن يقرر الأداة التالية، ويمكن تقديم pipeline كامل له بوصفه أداة
+- ثبّت الحزمة: pip install haystack-ai. تتطلب الإصدارات الحالية Python 3.11 أو أحدث.
+- استورد ما تحتاجه: from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.components.builders im
+- عرّف الـprompt والسؤال: prompt_template قائمة من كائنات ChatMessage تمرّ على المستندات المسترجعة وتُدرج {{ question }}، كما في الشيفرة أدناه.
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- يستخدم المثال أعلاه OpenAIChatGenerator، لكن Haystack يوفر أيضًا Components مولّدة لـHugging Face وAnthropic وMistral وCohere وGoogle وAzure OpenAI وAWS Bedrock، إضافة إلى تكاملات مع نماذج محلية — فأنت لست مقيدًا بمزوّد نموذج واحد. لتشغيل النموذج محليًا، ثبّت ollama-haystack واستخدم [OllamaChatGener
+- Haystack 3.6.0، صدر في 10 ديسمبر 2026. أُعيدت كتابة إطار العمل بشكل جوهري حول Haystack 2.0 نحو بنية Component/Pipeline الحالية.
+- ما المقصود بـHaystack AI؟
+- المقصود عادةً إطار Haystack من deepset، المنشور على PyPI باسم haystack-ai منذ الإصدار 2.0. أما سلسلة 1.x القديمة فكانت باسم farm-haystack. إنه إطار عمل تثبّته، وليس روبوت محادثة.
+- كان Haystack 2.0 إعادة الكتابة التي قدّمت تصميم Component وPipeline. وقد انتقل المشروع الآن إلى سلسلة 3.x، وصدر 3.6.0 في 10 ديسمبر 2026. كما نُشر إصدار الصيانة 2.31.1 في 3 نوفمبر 2026.
+- أي إصدار من Python يحتاجه Haystack؟
+- تتطلب الإصدارات الحالية Python 3.11 أو أحدث. وتوقف دعم Python 3.10 في Haystack 3.4.0.
+- هل هو نفسه برنامج الإنترانت Haystack؟
+- لا. تبيع شركة أخرى منتج إنترانت يحمل الاسم نفسه Haystack. أما Haystack من deepset فهو إطار للمطورين لبناء تطبيقات البحث وRAG، وليس بديلًا جاهزًا عن SharePoint أو Slack.
+- هل يتيح Haystack إبقاء المستندات على خوادمك؟
+- يعمل إطار العمل على بنيتك التحتية، لكن واجهات النماذج الخارجية ومخازن المستندات المستضافة تتلقى كل ما ترسله إليها. كما يرسل Haystack إحصاءات استخدام مجهولة ما لم تضبط HAYSTACK_TELEMETRY_ENABLED على "False"؛ وتقول deepset إنها لا تجمع الاستعلامات ولا محتوى المستندات.
+- هل يناسب Haystack فرقًا بلا مطورين؟
+- ليس خيارًا أول. يتطلب إطار العمل مفتوح المصدر كتابة شيفرة Python. والفرق التي لا مطورين فيها يناسبها غالبًا تطبيق RAG جاهز أو منصة deepset المدفوعة ذات أداة البناء المرئية.
+- https://haystack.deepset.ai/release-notes/3.0.0
+- ملاحظات إصدار Haystack 3.0
+- القائمة الرسمية للميزات الجديدة والتغييرات غير المتوافقة في 3.0.
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- دليل ترحيل Haystack (MIGRATION.md)
+- الـcomponents المنقولة والأصناف المحذوفة وتغيّرات السلوك.
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- الترحيل من LangGraph/LangChain إلى Haystack
+- مقابلة المفاهيم كما تقدمها deepset.
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- توثيق OllamaChatGenerator
+- التثبيت واستخدام النماذج المحلية عبر Ollama.
+- https://docs.haystack.deepset.ai/docs/telemetry
+- توثيق القياس عن بُعد في Haystack
+- ما الذي يُجمع وكيف يُعطَّل.
+- https://github.com/deepset-ai/haystack/releases
+- إصدارات Haystack على GitHub
+- تواريخ الإصدار وسجل الإصدارات.
+- Haystack은 독일에 본사를 둔 deepset이 만든 Apache 2.0 라이선스의 오픈소스 Python 프레임워크로, 검색·질의응답·검색 증강 생성(RAG) 파이프라인을 구축하는 데 쓰인다. 현재 버전은 Haystack 3.6.0로, 2026년 12월 10일 출시되었다. pip install haystack-ai로 설치하며, 소스코드는 github.com/deepset-ai/haystack에 있고 GitHub 스타는 ${starsFor('ko')('haystack', 'plus')}개이다.
+- 현재 버전: Haystack 3.6.0(2026-12-10 출시)
+- Haystack 2.0에서 3.x로 무엇이 바뀌었는가
+- Haystack은 deepset이 만든 오픈소스(Apache 2.0) Python 프레임워크로, 명시적이고 타입이 지정된 Component·Pipeline 추상화로 프로덕션 검색·RAG 파이프라인을 구축하며, 현재 버전은 3.6.0이다.
+- deepset 자체 도구인 [Hayhooks](https://github.com/deepset-ai/hayhooks)를 사용하면 Haystack 파이프라인을 로컬 REST API 및 MCP 도구 서버로 배포할 수 있으며, Uvicorn에서 실행됨(기본값 `http://localhost:1416`). README에는 OpenAI 호환 채팅 엔드포인트도 나와 있다
+- 모델 제공업체에 종속되지 않음: OpenAI, Anthropic, Mistral, Cohere, Hugging Face, Google, Azure OpenAI, AWS Bedrock과 통합, 일부는 별도의 통합 패키지를 사용한다
+- Haystack 2.0을 전후로 현재의 Component/Pipeline 아키텍처로 대폭 재작성되었고, 현재는 버전 3.6.0(2026-12-10 출시)
+- 최근 업스트림 업데이트: 2026년 12월 11일(저장소 활동). 최신 릴리스는 2026년 12월 10일의 3.6.0
+- Haystack 2.0에서 3.x로 무엇이 바뀌었는가
+- Haystack 2.0은 현재의 Component·Pipeline 설계를 도입했고, 3.0은 이를 유지하면서 주로 에이전트, 비동기 실행, 패키지 구성에서 호환되지 않는 변경을 했다. 2.x용 코드는 3.x에서 수정이 필요할 수 있다.
+- Agent Component에 hook 체계가 추가되었고 도구 실행을 직접 담당한다. 별도의 ToolInvoker는 제거되었다
+- AsyncPipeline이 Pipeline에 통합되어 run()과 run_async()를 모두 제공한다
+- OpenAIGenerator 같은 이전 Generator는 제거되고 Chat Generator로 대체되었다
+- Sentence Transformers, Hugging Face, Whisper를 포함한 30개 Component가 코어에서 별도 설치 통합 패키지로 옮겨졌다
+- ChatPromptBuilder는 이제 모든 템플릿 변수를 기본적으로 필수로 처리한다
+- YAML에서 파이프라인을 불러올 때는 신뢰 모듈 허용 목록으로 제한된다
+- 현재 릴리스는 Python 3.11 이상이 필요하다
+- 출처: deepset의 [Haystack 3.0 릴리스 노트](https://haystack.deepset.ai/release-notes/3.0.0)와 [마이그레이션 가이드](https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md). PromptQuorum은 2.x에서 3.x로의 마이그레이션을 테스트하지 않았다.
+- Component는 하나의 작업 단위를 캡슐화한다 — 문서 검색, 텍스트 embedding, 프롬프트 구성, LLM 호출, 파일 변환 등. 각 Component는 타입이 지정된 입출력을 선언하므로, Document 객체 목록을 출력하는 Component는 그 타입을 받아들이는 입력에만 연결될 수 있다. 커스텀 Component는 Python 클래스에 @component 데코레이터를 붙이고 출력 타입을 선언한 run() 메서드를 정의해 작성한다.
+- 연결이 명시적이므로 타입이 맞지 않는 연결은 파이프라인 실행 전 .connect() 시점에 오류가 난다
+- 에이전트: Haystack과 LangGraph 비교
+- Haystack의 Agent Component는 종료 조건을 두고 모델과 도구의 반복을 실행한다. deepset은 [LangChain·LangGraph 마이그레이션 가이드](https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack)에서 node는 Component, graph는 Pipeline 또는 Agent, subgraph는 SuperComponent에 대응시킨다. 이 가이드는 경쟁 프레임워크에 대한 deepset 자체의 설명이다.
+- Document Store: 개발용으로 인메모리 스토어가 기본 제공되며, 프로덕션 배포는 동일한 Component 인터페이스를 통해 Elasticsearch, Weaviate, Pinecone 등 지원되는 벡터 데이터베이스에 연결된다(별도로 설치하는 통합 패키지 사용)
+- 에이전트: Agent Component는 모델이 다음에 호출할 도구를 정하며, 파이프라인 전체를 도구로 제공할 수도 있다
+- 패키지 설치: pip install haystack-ai. 현재 릴리스는 Python 3.11 이상이 필요하다.
+- 필요한 요소 임포트: from haystack import Pipeline, Document; from haystack.components.generators.chat import OpenAIChatGenerator; from haystack.components.retrievers import InMemoryBM25Retriever; from haystack.document_stores.in_memory import InMemoryDocumentStore; from haystack.components.builders import C
+- 프롬프트와 질문 정의: prompt_template은 ChatMessage 목록으로, 검색된 문서를 순회해 넣고 {{ question }}을 삽입한다(아래 코드 참조).
+- from haystack import Pipeline, Document\nfrom haystack.components.generators.chat import OpenAIChatGenerator\nfrom haystack.components.retrievers import InMemoryBM25Retriever\nfrom haystack.document_stores.in_memory import InMemoryDocumentStore\nfrom haystack.components.builders import ChatPromptBui
+- 위 예제는 OpenAIChatGenerator를 사용하지만, Haystack에는 Hugging Face, Anthropic, Mistral, Cohere, Google, Azure OpenAI, AWS Bedrock용 generator Component도 있고 로컬 모델 통합도 존재한다 — 특정 모델 제공업체에 묶이지 않는다. 모델을 로컬에서 실행하려면 ollama-haystack을 설치하고 Ollama에 받아 둔 모델을 [OllamaChatGenerator](https://docs.haystack.deepset.ai/docs/ol
+- Haystack 3.6.0로, 2026년 12월 10일 출시되었다. 이 프레임워크는 Haystack 2.0을 전후로 현재의 Component/Pipeline 아키텍처로 대폭 재작성되었다.
+- 보통 deepset의 Haystack 프레임워크를 말하며, 버전 2.0부터 PyPI에 haystack-ai로 배포된다. 이전 1.x 계열은 farm-haystack이었다. 설치해서 쓰는 프레임워크이며 챗봇이 아니다.
+- Haystack 2.0은 Component·Pipeline 설계를 도입한 재작성 버전이다. 현재는 3.x 계열이며 3.6.0이 2026년 12월 10일 출시되었다. 2026년 11월 3일에는 유지보수 릴리스 2.31.1도 나왔다.
+- Haystack에는 어떤 Python 버전이 필요한가?
+- 현재 릴리스는 Python 3.11 이상이 필요하다. Python 3.10 지원은 Haystack 3.4.0에서 중단되었다.
+- 인트라넷 소프트웨어 Haystack과 같은 것인가?
+- 아니다. 다른 회사가 같은 Haystack이라는 이름의 인트라넷 제품을 판매한다. deepset의 Haystack은 검색·RAG 애플리케이션을 만드는 개발자용 프레임워크이며, SharePoint나 Slack을 바로 대체하는 완성품이 아니다.
+- Haystack으로 문서를 자체 서버에 둘 수 있는가?
+- 프레임워크는 자체 인프라에서 실행되지만, 외부 모델 API와 호스팅형 Document Store는 보낸 데이터를 그대로 받는다. 또한 HAYSTACK_TELEMETRY_ENABLED를 "False"로 설정하지 않으면 익명 사용 통계가 전송된다. deepset은 쿼리와 문서 내용은 수집하지 않는다고 밝힌다.
+- 개발자가 없는 팀에도 Haystack이 적합한가?
+- 첫 번째 선택으로는 적합하지 않다. 오픈소스 프레임워크는 Python 코드가 필요하다. 개발자가 없는 팀에는 보통 완성형 RAG 앱이나 시각적 빌더를 갖춘 deepset의 유료 플랫폼이 더 맞는다.
+- https://haystack.deepset.ai/release-notes/3.0.0
+- 3.0의 새 기능과 호환되지 않는 변경의 공식 목록.
+- https://github.com/deepset-ai/haystack/blob/main/MIGRATION.md
+- Haystack 마이그레이션 가이드(MIGRATION.md)
+- 이동한 Component, 삭제된 클래스, 동작 변화.
+- https://docs.haystack.deepset.ai/docs/migrating-from-langgraphlangchain-to-haystack
+- LangGraph/LangChain에서 Haystack으로 이전
+- https://docs.haystack.deepset.ai/docs/ollamachatgenerator
+- Ollama로 로컬 모델을 쓰는 설치와 사용법.
+- https://docs.haystack.deepset.ai/docs/telemetry
+- https://github.com/deepset-ai/haystack/releases

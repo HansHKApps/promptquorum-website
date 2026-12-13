@@ -85,7 +85,10 @@ const PAGES = [
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
+  { slug: 'best-prompt-optimization-tools-teams', image: 'best-prompt-optimization-tools-teams-overview', quote: true },
   { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
+  { slug: 'chain-of-thought-prompting', image: 'chain-of-thought-prompting-overview', quote: true },
+  { slug: 'constrained-prompting', image: 'constrained-prompting-overview', quoteLangs: ['ja', 'zh'], bullets: (a) => a.sections.tldr.items.slice(0, 4) },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
@@ -135,7 +138,7 @@ footer{position:relative;display:flex;justify-content:space-between;padding:0 60
 const footer = (left) => `<footer><span><bdi>${esc(left)}</bdi></span><span dir="ltr">promptquorum.com</span></footer>`
 const head = (title, sub) => `<header><h1><span class="mark"><i></i><i></i><i></i><i></i></span><span>${esc(title)}</span></h1>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}</header>`
 
-const browser = await chromium.launch()
+const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {})
 const page = await browser.newPage({ viewport: { width: 1200, height: 675 } })
 const problems = []
 
@@ -159,7 +162,8 @@ for (const spec of PAGES.filter((p) => !only.length || only.includes(p.slug))) {
   const article = await loadArticle(spec.slug)
   for (const lang of LANGS) {
     const a = article[lang]
-    const body = spec.quote
+    const quote = spec.quote || spec.quoteLangs?.includes(lang)
+    const body = quote
       ? `<main><blockquote>${esc(a.metaDescription)}</blockquote></main>`
       : `<main><ol>${spec.bullets(a, lang).map((t, i) => `<li><span class="n">${i + 1}</span><span>${inline(t)}</span></li>`).join('')}</ol></main>`
     await render(lang, shell(lang, head(a.title, spec.quote ? '' : a.metaDescription) + body + footer('Prompt Engineering Guide')), `${spec.image}-hero-${lang}`)

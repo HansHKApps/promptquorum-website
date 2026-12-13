@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['audio'],
-  url: 'github.com/rhasspy/piper',
+  url: 'github.com/OHF-Voice/piper1-gpl',
   tagline: {
     en: 'Lightweight multilingual text-to-speech, runs on CPU',
     de: 'Schlanke mehrsprachige Text-zu-Sprache-Lösung, läuft auf der CPU',

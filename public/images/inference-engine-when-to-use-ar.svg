@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 435"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata><style>.t{font-family:system-ui,-apple-system,sans-serif;direction:rtl}</style><rect width="900" height="435" fill="#FFFFFF"/>
+<rect x="602" y="20" width="283" height="40" fill="#6750A4" rx="8"/>
+<text x="743.5" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">اختر llama.cpp</text>
+<rect x="602" y="70" width="283" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="860" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="735.5" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">مستخدم واحد</text>
+<text x="860" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="735.5" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">CPU أو Mac أو GPU صغيرة</text>
+<text x="860" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="735.5" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">محادثة ويب مدمجة</text>
+<text x="860" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="735.5" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">ملفات GGUF</text>
+<text x="860" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="735.5" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">أيضًا عبر Ollama</text>
+<rect x="308" y="20" width="284" height="40" fill="#7D5260" rx="8"/>
+<text x="450.0" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">اختر vLLM</text>
+<rect x="308" y="70" width="284" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="567" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="442.0" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">طلبات متزامنة كثيرة</text>
+<text x="567" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="442.0" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">خدمة API</text>
+<text x="567" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="442.0" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">GPU من CUDA أو ROCm أو Intel</text>
+<text x="567" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="442.0" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">نماذج Hugging Face</text>
+<text x="567" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="442.0" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Mac: إضافة vLLM-Metal</text>
+<rect x="15" y="20" width="283" height="40" fill="#49454F" rx="8"/>
+<text x="156.5" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">اختر Text-Generation-WebUI</text>
+<rect x="15" y="70" width="283" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="273" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="148.5" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">تدريب LoRA</text>
+<text x="273" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="148.5" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">مقارنة المحركات</text>
+<text x="273" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="148.5" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">إعدادات متقدمة</text>
+<text x="273" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="148.5" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">تطبيق سطح مكتب</text>
+<text x="273" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="148.5" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">بلا تحديث منذ أغسطس 2026</text>
+<text x="450" y="400" class="t" font-size="12" font-weight="400" fill="#49454F" text-anchor="middle">مفتوح المصدر ومستضاف ذاتيًا. لا يلزم مفتاح API سحابي.</text>
+<text x="450" y="422" class="t" font-size="11" font-weight="400" fill="#79747E" text-anchor="middle">promptquorum.com</text>
+</svg>

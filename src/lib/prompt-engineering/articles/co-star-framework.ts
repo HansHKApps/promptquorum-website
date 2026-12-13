@@ -28,7 +28,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'The CO-STAR Framework',
         description: 'How the CO-STAR Framework (Context, Objective, Style, Tone, Audience, Response) works, when to use it, and how PromptQuorum offers CO-STAR as a built-in option.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['CO-STAR Framework', 'Context Objective Style Tone Audience Response', 'prompt frameworks', 'prompt engineering', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'What are the best alternatives to the CO-STAR framework?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Situation, Problem, Examples, Constraints, Style—problem-solving), and TRACE (Task, Requirements, Actions, Context, Examples—reasoning-oriented). Choose based on your task type and complexity needs.',
+              'text': 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Situation, Problem, Examples, Constraints, Style—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.',
             },
           },
           {
@@ -326,7 +326,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Do I need all six CO-STAR components in every prompt?', a: 'No. Context and Objective are essential. Style, Tone, Audience, and Response improve quality but can be omitted for simple tasks. Start with Context + Objective + Response as the minimum viable CO-STAR prompt, then add Style, Tone, and Audience when the output needs calibration.' },
             { q: 'Can I combine CO-STAR with Chain-of-Thought or APE?', a: 'Yes. CO-STAR defines WHAT the model should produce and HOW it should feel. Chain-of-Thought or APE define how the model should THINK. You can use CO-STAR for the brief and add "Think step by step before producing the final response" as an additional instruction. The frameworks are complementary, not competing.' },
             { q: 'How do you use the CO-STAR method to write a prompt?', a: 'Fill out each of the six CO-STAR fields: write the context, state your objective, specify the style (bullets, narrative, steps), choose the tone (formal, casual, technical), identify the audience, and define the response format. You can format them as labeled lines or structured text. Send all six components together as one prompt to the AI model.' },
-            { q: 'What are the best alternatives to the CO-STAR framework?', a: 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Situation, Problem, Examples, Constraints, Style—problem-solving), and TRACE (Task, Requirements, Actions, Context, Examples—reasoning-oriented). Choose based on your task type and complexity needs.' },
+            { q: 'What are the best alternatives to the CO-STAR framework?', a: 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Situation, Problem, Examples, Constraints, Style—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.' },
             { q: 'How does CO-STAR compare to RISEN, CRAFT, and other prompt frameworks?', a: 'CO-STAR (6 components, audience-centric) is for communication-heavy tasks. CRAFT (5 components, role-focused) is for task execution. RISEN emphasizes role and goals. SPECS focuses on problem-solving with constraints. TRACE adds reasoning transparency. CO-STAR excels when audience, tone, and style matter equally; other frameworks shine for different task profiles.' },
           ],
         },
@@ -386,7 +386,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'CO-STAR-Framework: Kontext, Ziel, Stil, Ton, Zielgruppe, Response',
         description: 'Das CO-STAR-Framework strukturiert komplexe Prompts in 6 Komponenten: Kontext, Ziel, Stil, Ton, Zielgruppe und Response. Wie es funktioniert, wann man es einsetzt, und wie PromptQuorum es als integrierte Option anbietet.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['CO-STAR-Framework', 'Prompt-Engineering', 'KI-Prompts', 'Prompt-Struktur', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Ist das CO-STAR-Framework DSGVO-konform?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können Sie sicherstellen, dass personenbezogene Daten lokal verbleiben. Dies erfüllt DSGVO-Anforderungen an Datenresidenz und -verarbeitung. BSI-Grundschutz-Kataloge empfehlen für sensitive Daten die Verwendung von lokalen Inferenzbasis-Systemen, die CO-STAR unterstützt.',
+              'text': 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können die Prompt-Daten auf Ihrem Rechner bleiben, sofern keine Cloud-Dienste eingebunden sind. Ob die Verarbeitung DSGVO-konform ist, hängt aber unter anderem von Rechtsgrundlage, Zweck und technischen und organisatorischen Maßnahmen ab, nicht vom Framework. Dies ist keine Rechtsberatung; klären Sie den Einzelfall mit Ihrem Datenschutzbeauftragten.',
             },
           },
           {
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Ist das CO-STAR-Framework für den deutschen Mittelstand geeignet?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja, besonders für den Mittelstand. Viele mittelständische Unternehmen in Deutschland, Österreich und der Schweiz nutzen CO-STAR für interne Dokumentation, Kundenkommunikation und Team-Workflows. Das Framework passt zu bestehenden IT-Sicherheitsstandards (BSI-Grundschutz) und ermöglicht es KMUs, KI-Prompts strukturiert und zuverlässig zu verwenden, ohne externe Abhängigkeiten. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.',
+              'text': 'Es kann gut passen: CO-STAR eignet sich für interne Dokumentation, Kundenkommunikation und Team-Workflows, weil es Prompts einheitlich strukturiert und keine eigene Software braucht. Die IT-Sicherheit und der Datenschutz hängen vom eingesetzten KI-System ab, nicht vom Framework. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.',
             },
           },
           {
@@ -771,11 +771,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Ist das CO-STAR-Framework DSGVO-konform?',
-              a: 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können Sie sicherstellen, dass personenbezogene Daten lokal verbleiben. Dies erfüllt DSGVO-Anforderungen an Datenresidenz und -verarbeitung. BSI-Grundschutz-Kataloge empfehlen für sensitive Daten die Verwendung von lokalen Inferenzbasis-Systemen, die CO-STAR unterstützt.'
+              a: 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können die Prompt-Daten auf Ihrem Rechner bleiben, sofern keine Cloud-Dienste eingebunden sind. Ob die Verarbeitung DSGVO-konform ist, hängt aber unter anderem von Rechtsgrundlage, Zweck und technischen und organisatorischen Maßnahmen ab, nicht vom Framework. Dies ist keine Rechtsberatung; klären Sie den Einzelfall mit Ihrem Datenschutzbeauftragten.'
             },
             {
               q: 'Ist das CO-STAR-Framework für den deutschen Mittelstand geeignet?',
-              a: 'Ja, besonders für den Mittelstand. Viele mittelständische Unternehmen in Deutschland, Österreich und der Schweiz nutzen CO-STAR für interne Dokumentation, Kundenkommunikation und Team-Workflows. Das Framework passt zu bestehenden IT-Sicherheitsstandards (BSI-Grundschutz) und ermöglicht es KMUs, KI-Prompts strukturiert und zuverlässig zu verwenden, ohne externe Abhängigkeiten. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.'
+              a: 'Es kann gut passen: CO-STAR eignet sich für interne Dokumentation, Kundenkommunikation und Team-Workflows, weil es Prompts einheitlich strukturiert und keine eigene Software braucht. Die IT-Sicherheit und der Datenschutz hängen vom eingesetzten KI-System ab, nicht vom Framework. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.'
             },
           ],
         },
@@ -851,7 +851,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Framework CO-STAR: Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta',
         description: 'Cómo funciona el Framework CO-STAR (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta), cuándo usarlo y cómo PromptQuorum lo ofrece como opción integrada.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['Framework CO-STAR', 'Contexto Objetivo Estilo Tono Audiencia Respuesta', 'frameworks de prompt', 'prompt engineering', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1040,7 +1040,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '¿Cuáles son las mejores alternativas al framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo — resolución de problemas) y TRACE (Tarea, Requisitos, Acciones, Contexto, Ejemplos — orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.',
+              'text': 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.',
             },
           },
         ],
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: '¿Funciona CO-STAR con modelos locales como Ollama?', a: 'Sí, absolutamente. CO-STAR es una técnica a nivel de prompt — funciona con cualquier modelo que siga instrucciones. Los modelos locales responden a la misma estructura de seis partes. Los modelos más pequeños pueden manejar menos restricciones simultáneamente, así que prioriza los 3-4 componentes más importantes con modelos bajo 7B parámetros.' },
             { q: '¿Qué significa CO-STAR en prompt engineering?', a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tono, Audiencia y Respuesta. Estos seis componentes trabajan juntos para darle al modelo de IA un brief completo. El Contexto proporciona antecedentes, el Objetivo establece el objetivo, el Estilo define la estructura, el Tono establece la voz, la Audiencia aclara quién lo leerá y la Respuesta especifica el formato exacto necesario.' },
             { q: '¿Cómo se usa el método CO-STAR para escribir un prompt?', a: 'Completa cada uno de los seis campos CO-STAR: escribe el contexto, establece tu objetivo, especifica el estilo (puntos, narrativa, pasos), elige el tono (formal, casual, técnico), identifica la audiencia y define el formato de respuesta. Puedes formatearlos como líneas etiquetadas o texto estructurado. Envía los seis componentes juntos como un prompt al modelo de IA.' },
-            { q: '¿Cuáles son las mejores alternativas al framework CO-STAR?', a: 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo — resolución de problemas) y TRACE (Tarea, Requisitos, Acciones, Contexto, Ejemplos — orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.' },
+            { q: '¿Cuáles son las mejores alternativas al framework CO-STAR?', a: 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.' },
           ],
         },
       },
@@ -1320,7 +1320,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'إطار CO-STAR: السياق، الهدف، الأسلوب، النبرة، الجمهور، الاستجابة',
         description: 'كيف يعمل إطار CO-STAR (السياق، الهدف، الأسلوب، النبرة، الجمهور، الاستجابة)، ومتى تستخدمه، وكيف تقدمه PromptQuorum كخيار متكامل.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['إطار CO-STAR', 'السياق الهدف الأسلوب النبرة الجمهور الاستجابة', 'أطر الموجّهات', 'هندسة الموجّهات', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1509,7 +1509,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'ما أفضل بدائل إطار CO-STAR؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (الموقف، المشكلة، الأمثلة، القيود، الأسلوب — حل مشكلات)، وTRACE (المهمة، المتطلبات، الإجراءات، السياق، الأمثلة — موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.',
+              'text': 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (الموقف، المشكلة، الأمثلة، القيود، الأسلوب — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.',
             },
           },
           {
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'هل يعمل CO-STAR مع النماذج المحلية مثل Ollama؟', a: 'نعم، تمامًا. CO-STAR تقنية على مستوى الموجّه — تعمل مع أي نموذج يتبع التعليمات. تستجيب النماذج المحلية لنفس البنية المكوّنة من ست أجزاء. أعطِ الأولوية لأهم 3-4 مكوّنات مع النماذج الأقل من 7B معامل.' },
             { q: 'ما معنى CO-STAR في هندسة الموجّهات؟', a: 'CO-STAR اختصار للسياق والهدف والأسلوب والنبرة والجمهور والاستجابة. تعمل هذه المكوّنات الست معًا لمنح نموذج الذكاء الاصطناعي نبذة كاملة. يوفر السياق خلفية المعلومات، ويحدد الهدف الغرض، ويعرّف الأسلوب البنية، وتضبط النبرة الصوت، ويوضّح الجمهور من سيقرأ المحتوى، وتحدد الاستجابة التنسيق المطلوب بالضبط.' },
             { q: 'كيف أستخدم طريقة CO-STAR لكتابة موجّه؟', a: 'أكمل كل حقل من الحقول الست: اكتب السياق، وحدد هدفك، وعيّن الأسلوب (نقاط أو سرد أو خطوات)، واختر النبرة (رسمية أو غير رسمية أو تقنية)، وحدد الجمهور، وعرّف تنسيق الاستجابة. يمكنك تنسيقها كأسطر موسومة أو نص منظّم. أرسل المكوّنات الست معًا كموجّه واحد للنموذج.' },
-            { q: 'ما أفضل بدائل إطار CO-STAR؟', a: 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (الموقف، المشكلة، الأمثلة، القيود، الأسلوب — حل مشكلات)، وTRACE (المهمة، المتطلبات، الإجراءات، السياق، الأمثلة — موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.' },
+            { q: 'ما أفضل بدائل إطار CO-STAR؟', a: 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (الموقف، المشكلة، الأمثلة، القيود، الأسلوب — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.' },
             { q: 'كيف يقارن CO-STAR بـRISEN وCRAFT وأطر أخرى؟', a: 'CO-STAR (6 مكوّنات، مرتكز على الجمهور) مناسب للمهام ذات المحتوى التواصلي العالي. CRAFT (5 مكوّنات، موجّه للدور) مناسب لتنفيذ المهام. RISEN يُركّز على الدور والأهداف. SPECS يركّز على حل المشكلات بقيود. TRACE يضيف الشفافية للتفكير. يتميز CO-STAR حين يهم الجمهور والنبرة والأسلوب بالتساوي.' },
           ],
         },
@@ -1789,7 +1789,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Framework CO-STAR: Contexto, Objetivo, Estilo, Tom, Audiência, Resposta',
         description: 'Como funciona o Framework CO-STAR (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta), quando usá-lo e como o PromptQuorum o oferece como opção integrada.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['Framework CO-STAR', 'Contexto Objetivo Estilo Tom Audiência Resposta', 'frameworks de prompt', 'prompt engineering', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1978,7 +1978,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Quais são as melhores alternativas ao framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Situação, Problema, Exemplos, Restrições, Estilo — resolução de problemas) e TRACE (Tarefa, Requisitos, Ações, Contexto, Exemplos — orientado ao raciocínio).',
+              'text': 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Situação, Problema, Exemplos, Restrições, Estilo — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).',
             },
           },
           {
@@ -2238,7 +2238,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'O CO-STAR funciona com modelos locais como Ollama?', a: 'Sim, absolutamente. CO-STAR é uma técnica no nível do prompt — funciona com qualquer modelo que siga instruções.' },
             { q: 'O que significa CO-STAR em prompt engineering?', a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tom, Audiência e Resposta. Esses seis componentes trabalham juntos para dar ao modelo de IA um briefing completo.' },
             { q: 'Como se usa o método CO-STAR para escrever um prompt?', a: 'Preencha cada um dos seis campos CO-STAR: escreva o contexto, estabeleça seu objetivo, especifique o estilo, escolha o tom, identifique a audiência e defina o formato de resposta. Envie os seis componentes juntos como um prompt ao modelo de IA.' },
-            { q: 'Quais são as melhores alternativas ao framework CO-STAR?', a: 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Situação, Problema, Exemplos, Restrições, Estilo — resolução de problemas) e TRACE (Tarefa, Requisitos, Ações, Contexto, Exemplos — orientado ao raciocínio).' },
+            { q: 'Quais são as melhores alternativas ao framework CO-STAR?', a: 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Situação, Problema, Exemplos, Restrições, Estilo — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).' },
             { q: 'Como o CO-STAR se compara ao RISEN, CRAFT e outros frameworks?', a: 'CO-STAR (6 componentes, centrado na audiência) é para tarefas com muita comunicação. CRAFT (5 componentes, orientado ao papel) é para a execução de tarefas. RISEN enfatiza o papel e os objetivos. SPECS foca na resolução de problemas com restrições. TRACE adiciona transparência ao raciocínio.' },
           ],
         },
@@ -2263,7 +2263,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Framework CO-STAR : Contexte, Objectif, Style, Ton, Audience, Réponse',
         description: 'Comment fonctionne le framework CO-STAR (Contexte, Objectif, Style, Ton, Audience, Réponse), quand l\'utiliser, et comment PromptQuorum l\'intègre comme option native.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['Framework CO-STAR', 'Prompt Engineering', 'IA', 'Prompts structurés', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -2459,7 +2459,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR est-il pertinent pour le marché français et francophone ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Absolument. Les entreprises et équipes en France, Belgique et pays francophones utilisent CO-STAR pour documentation produit, communication client et workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.',
+              'text': 'Oui, il peut convenir aux entreprises et équipes en France, en Belgique et dans les pays francophones pour la documentation produit, la communication client et les workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.',
             },
           },
         ]
@@ -2713,7 +2713,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Dois-je placer les éléments CO-STAR dans un ordre spécifique?', a: 'Aucun ordre strict requis. Commencez par Objective pour que le modèle sache ce que vous voulez. Puis ajoutez Contexte, Audience, Style et Ton selon les besoins. Response peut être placé n\'importe où où cela a du sens. Expérimentez pour trouver ce qui fonctionne pour votre cas d\'usage.' },
             { q: 'Ai-je besoin de tous les six composants CO-STAR?', a: 'Non. Contexte et Objectif sont essentiels. Style, Ton, Audience et Response améliorent la qualité mais peuvent être omis pour les tâches simples. Commencez avec Context + Objective + Response comme prompt CO-STAR minimal viable, puis ajoutez Style, Ton et Audience quand la sortie nécessite un calibrage.' },
             { q: 'CO-STAR fonctionne-t-il avec les modèles locaux comme Ollama?', a: 'Absolument. CO-STAR est une technique au niveau du prompt — elle fonctionne avec n\'importe quel modèle qui suit les instructions. Les modèles locaux répondent à la même structure à six éléments. Les modèles plus petits peuvent gérer moins de contraintes simultanément, donc priorisez les 3–4 composants les plus importants avec des modèles sous 7B paramètres.' },
-            { q: 'CO-STAR est-il pertinent pour le marché français et francophone ?', a: 'Absolument. Les entreprises et équipes en France, Belgique et pays francophones utilisent CO-STAR pour documentation produit, communication client et workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.' },
+            { q: 'CO-STAR est-il pertinent pour le marché français et francophone ?', a: 'Oui, il peut convenir aux entreprises et équipes en France, en Belgique et dans les pays francophones pour la documentation produit, la communication client et les workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.' },
           ],
         },
       },
@@ -2737,7 +2737,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'CO-STARフレームワーク：コンテキスト、目的、スタイル、トーン、対象者、レスポンス',
         description: 'CO-STARフレームワークの仕組み、使用するタイミング、PromptQuorumがどのように組み込みオプションとして実装しているかについてのガイド。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['CO-STARフレームワーク', 'プロンプトエンジニアリング', 'AI', '構造化プロンプト', 'PromptQuorum'],
         author: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -2829,7 +2829,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '日本企業でCO-STARは使用されていますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい。日本企業の多くが内部ドキュメント、顧客コミュニケーション、チームワークフローに使用しています。構造化されたアプローチは品質基準に適合し、AIプロンプトの一貫性と信頼性を向上させます。',
+              'text': 'CO-STARは社内ドキュメント、顧客コミュニケーション、チームワークフローに活用できます。構造化されたアプローチにより、AIプロンプトの一貫性を高めやすくなります。',
             },
           },
           {
@@ -3123,7 +3123,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '日本企業でCO-STARは使用されていますか？',
-              a: 'はい。日本企業の多くが内部ドキュメント、顧客コミュニケーション、チームワークフローに使用しています。構造化されたアプローチは品質基準に適合し、AIプロンプトの一貫性と信頼性を向上させます。'
+              a: 'CO-STARは社内ドキュメント、顧客コミュニケーション、チームワークフローに活用できます。構造化されたアプローチにより、AIプロンプトの一貫性を高めやすくなります。'
             },
             {
               q: 'CO-STARのすべての要素を毎回使用する必要はありますか？',
@@ -3203,7 +3203,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'CO-STAR框架：背景、目标、风格、语调、受众、回应',
         description: 'CO-STAR框架如何运作，何时使用，以及PromptQuorum如何将CO-STAR作为内置选项实现的指南。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         keywords: ['CO-STAR框架', '提示工程', 'AI', '结构化提示', 'PromptQuorum'],
         author: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -3445,10 +3445,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '地区合规和企业部署',
           content: [
             '## 中国（数据安全法）',
-            '中国的2021年数据安全法要求个人数据和敏感业务数据保留在中国境内。使用本地推理（Local Inference）或在Alibaba Cloud、Tencent Cloud或Huawei Cloud上运行模型可以满足这些要求。CO-STAR框架在背景组件中支持明确的数据处理说明，使企业能够在保持合规性的同时获得AI的好处。',
+            '中国的《数据安全法》《个人信息保护法》等对部分数据的存储和出境有要求，具体取决于数据类型和企业身份。本地推理可以让提示数据留在自己的设备上，但这本身并不代表合规。可以在CO-STAR的背景组件中写明数据处理要求。以上不构成法律建议。',
             '',
             '## 亚太地区（数据跨境）',
-            '许多亚太地区（日本、韩国、新加坡、澳大利亚）有数据本地化要求。使用CO-STAR框架时，在背景组件中明确指定"本地处理"或"欧盟/亚太地区数据中心"可以确保AI处理符合当地法规。',
+            '日本、韩国、新加坡、澳大利亚等地对个人数据及其跨境传输各有规定。在背景组件中写明"本地处理"等要求只是给模型的说明，并不能确保合规；实际处理地点和方式需另行核实，并咨询法律专业人士。',
             '',
             '## 企业部署',
             '金融、医疗和法律部门需要特别的治理。使用CO-STAR框架的企业应在背景组件中包含：(1)适用的合规框架（GDPR、HIPAA、PII处理），(2)数据处理位置，(3)审计和日志记录要求。这样可以使AI输出与企业政策保持一致。',
@@ -3555,8 +3555,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '来源和资料',
           items: [
             '数据来自May 2026年AI提示工程最佳实践和行业标准',
-            'Structured prompting研究表明，明确框架将输出质量提高60-80%',
-            'PromptQuorum内部用户研究显示，CO-STAR用户报告精确度提高，重复次数减少',
           ],
         },
         'relatedReading': {
@@ -3618,7 +3616,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'CO-STAR 프레임워크: 컨텍스트, 목표, 스타일, 어조, 대상, 응답',
       description: 'CO-STAR 프레임워크(컨텍스트, 목표, 스타일, 어조, 대상, 응답)의 작동 방식, 사용 시기 및 PromptQuorum이 이를 내장 옵션으로 제공하는 방법에 대한 설명입니다.',
       datePublished: '2026-03-24',
-      dateModified: '2026-08-30',
+      dateModified: '2026-12-13',
       keywords: ['CO-STAR 프레임워크', '컨텍스트 목표 스타일 어조 대상 응답', '프롬프트 프레임워크', '프롬프트 엔지니어링', 'PromptQuorum'],
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -3807,7 +3805,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(상황, 문제, 예시, 제약, 스타일), TRACE(작업, 요구사항, 행동, 컨텍스트, 예시) 등이 있습니다.',
+              'text': '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(상황, 문제, 예시, 제약, 스타일), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.',
             },
           },
           {
@@ -4060,7 +4058,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'CO-STAR는 Ollama와 같은 로컬 모델에서 작동합니까?', a: '물론입니다. CO-STAR는 프롬프트 수준의 기법으로 지시를 따르는 모든 모델에서 작동합니다. 7B 파라미터 미만의 모델은 가장 중요한 3-4개의 구성 요소를 우선시하십시오.' },
             { q: '프롬프트 엔지니어링에서 CO-STAR의 의미는 무엇입니까?', a: 'CO-STAR는 컨텍스트, 목표, 스타일, 어조, 대상, 응답을 의미합니다. 이 6개의 구성 요소는 AI 모델에 완전한 브리프를 제공하여 정확하고 일관된 출력을 가능하게 합니다.' },
             { q: 'CO-STAR 방법을 사용하여 프롬프트를 작성하는 방법은 무엇입니까?', a: '6개의 CO-STAR 필드(컨텍스트, 목표, 스타일, 어조, 대상, 응답)를 각각 작성하여 하나의 프롬프트로 AI 모델에 보내십시오.' },
-            { q: 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?', a: '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(상황, 문제, 예시, 제약, 스타일), TRACE(작업, 요구사항, 행동, 컨텍스트, 예시) 등이 있습니다.' },
+            { q: 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?', a: '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(상황, 문제, 예시, 제약, 스타일), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.' },
             { q: 'CO-STAR가 RISEN, CRAFT 및 다른 프레임워크와 어떻게 비교됩니까?', a: 'CO-STAR(6요소, 대상 중심)는 커뮤니케이션 작업에 적합합니다. CRAFT(5요소, 역할 지향)는 작업 실행에, RISEN은 역할과 목표에, SPECS는 문제 해결에 집중합니다.' },
           ],
       },

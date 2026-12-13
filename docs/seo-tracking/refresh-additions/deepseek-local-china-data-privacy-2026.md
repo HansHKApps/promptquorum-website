@@ -1,0 +1,600 @@
+
+## 2026-12-13 (vs origin/main)
+- The hosted DeepSeek app stores user data in China, which is a genuine GDPR concern. Self-hosting the open weights eliminates the cross-border data flow entirely. This is an evenhanded breakdown of the two surfaces — hosted service versus open weights — what changes when you run locally, and the hone
+- Hosted DeepSeek stores data in China; self-hosted open weights run on your own machine. The difference between the two surfaces — and the honest caveats — explained.
+- **Running DeepSeek locally does solve the core China data problem: the open weights run on your own machine and your prompts are not sent to DeepSeek, as long as the software that runs them has no cloud features switched on.** The data concern is with the hosted app and API — which store data in Chi
+- Italy\'s Garante limited DeepSeek\'s data processing in January 2025; authorities and consumer groups in other EU states followed with requests, complaints or reports
+- Can You Use DeepSeek Without Sending Data to China?
+- How Do You Check That No DeepSeek Traffic Leaves Your Machine?
+- Italy\'s Garante ordered a limitation on DeepSeek\'s processing of Italian users\' data in January 2025; in other EU states, authorities sent information requests, consumer groups filed complaints, and Berlin\'s data protection commissioner reported the app to Apple and Google.
+- Self-hosting the open weights creates no cross-border data flow, provided the software that runs them has no cloud features switched on. You can check this by monitoring outbound network traffic.
+- Hosted DeepSeek app/API versus self-hosted open weights compared across 6 GDPR-relevant factors: data storage location, cross-border transfer, EU regulatory action, network telemetry, verifiable no-egress and transfer mechanism.
+- The open weights are a different object entirely. The DeepSeek-R1 distills are files you download from a model registry and run with Ollama or LM Studio on your own hardware. Weight files are data, not programs, so they cannot open a connection on their own. The software that loads them can, which i
+- DeepSeek\'s [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) (last updated February 10, 2026) names the data controller as Hangzhou DeepSeek Artificial Intelligence Co., Ltd., a China-registered company, and says user information is gathered and held directly in
+- The same policy says DeepSeek uses inputs to train and improve its models and gives users a right to opt out. It covers DeepSeek\'s own apps and sites; an app a developer builds on the API has its own privacy notice, while the request still goes to DeepSeek under the [Open Platform Terms](https://cd
+- On January 30, 2025, the Garante, Italy\'s privacy regulator, [ordered an urgent limitation](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477) on how DeepSeek handles data of users in Italy.
+- Elsewhere in the EU, Ireland\'s DPC requested information, France\'s CNIL said it would question the company, and consumer groups filed complaints in Belgium and Portugal ([overview](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)). In June 2025, Berlin\'s data prot
+- **When you self-host a DeepSeek open-weight model with cloud features off, there is no DeepSeek server in the loop, so your prompts and outputs are not sent to China.** This is the single change that resolves the data-flow problem: you have removed the service that stored data abroad.
+- You do not have to take this on trust. Run the model with the network monitored or blocked and confirm that nothing leaves during a session. One catch with Ollama: models with a cloud tag run on Ollama\'s servers, not on your machine. To rule that out, [disable Ollama\'s cloud features](https://docs
+- The same data logic applies to newer open weights: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 billion backbone parameters) and [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1.6 trillion parameters) are both MIT-licensed. The practical 
+- Self-hosting DeepSeek open weights removes the China-based service from the data path: with cloud features off, prompts are processed on your own machine, which you can check by monitoring network traffic.
+- Can You Use DeepSeek Without Sending Data to China?
+- **Yes: run the open weights yourself, or use a DeepSeek model served by a provider outside China under that provider\'s terms. DeepSeek\'s own app and API are the route that sends data to China.**
+- DeepSeek app, website or API: your input is processed and stored in the People\'s Republic of China, according to DeepSeek\'s privacy policy. This includes V4.1 Flash and V4-Pro when you call them at DeepSeek.
+- Self-hosting: the prompt stays on your hardware. This works for the R1 distills on one GPU; V4.1 Flash and V4-Pro need server-class hardware.
+- Third-party host: your data goes to that host instead. For example, AWS [offers DeepSeek models in Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/) and [documents that model providers have no access to customer prompts or completions](https://docs.aws.amazon.com/bedrock/latest/userguide/dat
+- How Do You Check That No DeepSeek Traffic Leaves Your Machine?
+- **Block the network and run a prompt: if the local model still answers, inference is happening on your machine. Then watch the open connections while it works.**
+- Offline test: download the model first, disconnect from the network, then send a prompt.
+- macOS or Linux: run lsof -i -nP | grep -i ollama during a session. Ollama listens on localhost port 11434 by default.
+- Windows: run netstat -ano and match the process ID of your model runtime.
+- Longer check: capture a session with Wireshark or your firewall log. Model downloads and app update checks are separate from inference, so note when they happen.
+- Company network: blocking DeepSeek\'s domains in DNS or the firewall stops the hosted website and API on that network. It does not cover personal devices and does not show what was already sent.
+- Published evaluations give this concern numbers. In September 2025, the US standards agency NIST [reported](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks) that DeepSeek R1-0528 responded to 94% of openly harmful requests when a widely 
+- The counterpoint: other open models can be jailbroken too, and every model reflects its training data and tuning choices. If you use an R1 distill for math, logic or coding, test it on your own tasks and add your own safeguards before anyone else can send it prompts.
+- The mechanism matters. GDPR restricts transfers of EU personal data to third countries without adequate safeguards. Sending prompts to a China-hosted API is such a transfer. Running the open weights on a server you control in the EU, with no access from outside the EU, avoids it because the data sta
+- Pick the DeepSeek-R1 distill that fits your GPU (14B on 16 GB, 32B on 24 GB) from the ranked guide. In Ollama the 14B download is about 9 GB and the 32B download about 20 GB.
+- EU teams that want to avoid a China data transfer → self-host the open weights on infrastructure you control
+- Yes, when the model really runs locally. The weight files are data and send nothing by themselves; keep cloud features in your runtime switched off and no prompt or output goes to DeepSeek. You can check this by monitoring outbound network traffic during a session.
+- What did Italy do about DeepSeek?
+- On January 30, 2025, the Garante ordered an urgent limitation on the processing of Italian users\' data. It found the company\'s answers about data collection and storage insufficient and opened an investigation.
+- Which EU regulators have acted on DeepSeek?
+- Italy\'s Garante limited processing of Italian users\' data (January 2025), Ireland\'s DPC requested information, France\'s CNIL said it would question the company, and Berlin\'s commissioner reported the app to Apple and Google (June 2025). Consumer groups also filed complaints in Belgium and Portu
+- Not through the weights: they are data files without code of their own. The runtime that loads them is what can connect to a network, so use one you trust, switch off cloud features and confirm with a firewall rule or packet capture.
+- Run the model with outbound traffic monitored or blocked, keep the capture or firewall log, record the runtime version and settings, and document a local-only data path.
+- Do DeepSeek-V4 and V4.1 change the privacy picture?
+- No. DeepSeek-V4-Pro and V4.1-Flash are open weights under an MIT license, so self-hosting them follows the same data logic as R1. The difference is hardware: with 552 billion backbone parameters or more, they are not single-consumer-GPU models.
+- Can I use DeepSeek V4.1 Flash without sending data to China?
+- Yes. Self-host the MIT-licensed weights on server-class hardware, or use a provider outside China that serves the model and check its region and data terms. Calling V4.1 Flash on DeepSeek\'s own API sends the request to DeepSeek.
+- Where are DeepSeek\'s servers located?
+- DeepSeek\'s privacy policy says user information is held in China (PRC). It does not name cities or data centers. A model you run yourself uses only your own hardware.
+- Does DeepSeek train on my chats?
+- Its privacy policy says it uses inputs to train and improve its models and that users have a right to opt out. Check the setting in your account, or do not put sensitive text into the hosted service.
+- What is the latest DeepSeek model?
+- DeepSeek\'s [change log](https://api-docs.deepseek.com/updates) lists DeepSeek-V4.1-Flash-1017 (October 17, 2026) and DeepSeek-V4-Pro-0813 (August 13, 2026) as its most recent model updates. It does not announce a date for a next release.
+- [DeepSeek Privacy Policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [DeepSeek Open Platform Terms of Service](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [DeepSeek API change log](https://api-docs.deepseek.com/updates)
+- [DeepSeek-V4.1-Flash model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [DeepSeek-V4-Pro model card](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Garante decision of January 30, 2025](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [Overview of regulator actions on DeepSeek](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [Berlin commissioner report to Apple and Google](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [NIST CAISI evaluation of DeepSeek models](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [Cisco security evaluation of DeepSeek R1](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Amazon Bedrock data protection](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [DeepSeek models in Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/)
+- [Ollama FAQ: disabling cloud features](https://docs.ollama.com/faq)
+- Facts: DeepSeek privacy policy last updated February 10, 2026; Italy Garante limitation January 2025; Berlin report under the Digital Services Act June 2025. Editorial and evenhanded.
+- Refreshed 2026-12-13: current DeepSeek versions, the third-party hosting route, traffic checks and published security evaluations.
+- Die gehostete DeepSeek-App speichert Nutzerdaten in China, was ein echtes DSGVO-Problem darstellt. Wenn Sie die offenen Gewichte selbst betreiben, entfällt der grenzüberschreitende Datenfluss vollständig. Dies ist eine ausgewogene Analyse der beiden Oberflächen – gehosteter Dienst gegenüber offenen 
+- Gehostetes DeepSeek speichert Daten in China; selbst betriebene offene Gewichte laufen auf Ihrem eigenen Rechner. Der Unterschied zwischen beiden – und die ehrlichen Einschränkungen – erklärt.
+- **Der lokale Betrieb von DeepSeek löst das zentrale China-Datenproblem: Die offenen Gewichte laufen auf Ihrem eigenen Rechner, und Ihre Eingaben werden nicht an DeepSeek gesendet, solange in der ausführenden Software keine Cloud-Funktionen aktiv sind.** Das Datenschutzproblem betrifft die gehostete 
+- Italiens Garante beschränkte im Januar 2025 die Datenverarbeitung von DeepSeek; in weiteren EU-Staaten folgten Anfragen, Beschwerden und Meldungen von Behörden und Verbraucherverbänden
+- Lässt sich DeepSeek nutzen, ohne Daten nach China zu senden?
+- Wie prüfen Sie, dass kein DeepSeek-Verkehr Ihren Rechner verlässt?
+- Italiens Garante ordnete im Januar 2025 eine Beschränkung der Verarbeitung von Daten italienischer Nutzer durch DeepSeek an; in anderen EU-Staaten stellten Behörden Auskunftsersuchen, Verbraucherverbände reichten Beschwerden ein, und die Berliner Datenschutzbeauftragte meldete die App an Apple und G
+- Der Selbstbetrieb der offenen Gewichte erzeugt keinen grenzüberschreitenden Datenfluss, sofern in der ausführenden Software keine Cloud-Funktionen aktiv sind. Prüfen können Sie das durch Überwachung des ausgehenden Netzwerkverkehrs.
+- Gehostete DeepSeek-App/API im Vergleich zu selbst betriebenen offenen Gewichten anhand von 6 DSGVO-relevanten Faktoren: Datenspeicherort, grenzüberschreitende Übermittlung, Maßnahmen von EU-Behörden, Netzwerktelemetrie, überprüfbare Abflussfreiheit und Übermittlungsmechanismus.
+- Die offenen Gewichte sind ein völlig anderes Objekt. Die DeepSeek-R1-Distillationen sind Dateien, die Sie aus einer Modellregistry herunterladen und mit Ollama oder LM Studio auf eigener Hardware betreiben. Gewichtsdateien sind Daten, keine Programme, und können daher selbst keine Verbindung öffnen.
+- Die [Datenschutzrichtlinie](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) von DeepSeek (zuletzt aktualisiert am 10. Februar 2026) nennt die Hangzhou DeepSeek Artificial Intelligence Co., Ltd. mit Sitz in China und erklärt, dass personenbezogene Daten direkt in der Volksrepubl
+- Laut derselben Richtlinie nutzt DeepSeek Eingaben zum Training und zur Verbesserung seiner Modelle und räumt ein Widerspruchsrecht ein. Sie gilt für die eigenen Apps und Websites; eine App, die Entwickler auf der API aufbauen, hat eigene Datenschutzhinweise, die Anfrage geht dennoch nach den [Beding
+- Die italienische Datenschutzbehörde Garante [ordnete am 30. Januar 2025 eine dringliche Beschränkung](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477) der Verarbeitung von Daten italienischer Nutzer an.
+- In der übrigen EU bat die irische DPC um Auskunft, die französische CNIL kündigte Fragen an das Unternehmen an, und in Belgien und Portugal reichten Verbraucherverbände Beschwerden ein ([Übersicht](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)). Im Juni 2025 [meld
+- **Wenn Sie ein offenes DeepSeek-Modell mit ausgeschalteten Cloud-Funktionen selbst betreiben, ist kein DeepSeek-Server beteiligt, Ihre Eingaben und Ausgaben werden also nicht nach China gesendet.** Diese eine Änderung löst das Datenfluss-Problem: Der Dienst, der Daten im Ausland gespeichert hat, ent
+- Sie müssen das nicht auf Vertrauen hinnehmen. Betreiben Sie das Modell mit überwachtem oder gesperrtem Netzwerk und prüfen Sie, dass während einer Sitzung nichts abfließt. Ein Haken bei Ollama: Modelle mit Cloud-Tag laufen auf den Servern von Ollama, nicht auf Ihrem Rechner. Um das auszuschließen, [
+- Für neuere offene Gewichte gilt dieselbe Datenlogik: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 Milliarden Backbone-Parameter) und [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 Billionen Parameter) stehen beide unter MIT-Lizenz. De
+- Der Selbstbetrieb offener DeepSeek-Gewichte nimmt den in China ansässigen Dienst aus dem Datenpfad: Ohne Cloud-Funktionen werden Eingaben auf Ihrem Rechner verarbeitet, was Sie per Netzwerküberwachung prüfen können.
+- Lässt sich DeepSeek nutzen, ohne Daten nach China zu senden?
+- **Ja: Betreiben Sie die offenen Gewichte selbst oder nutzen Sie ein DeepSeek-Modell bei einem Anbieter außerhalb Chinas zu dessen Bedingungen. Der Weg, der Daten nach China schickt, ist die eigene App und API von DeepSeek.**
+- DeepSeek-App, Website oder API: Laut Datenschutzrichtlinie wird Ihre Eingabe in der Volksrepublik China verarbeitet und gespeichert. Das gilt auch für V4.1 Flash und V4-Pro, wenn Sie diese direkt bei DeepSeek aufrufen.
+- Selbstbetrieb: Die Eingabe bleibt auf Ihrer Hardware. Die R1-Distillationen laufen auf einer GPU; V4.1 Flash und V4-Pro brauchen Server-Hardware.
+- Drittanbieter: Ihre Daten gehen stattdessen an diesen Anbieter. AWS bietet zum Beispiel [DeepSeek-Modelle in Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/) an und [dokumentiert, dass Modellanbieter keinen Zugriff auf Eingaben und Ausgaben der Kunden haben](https://docs.aws.amazon.com/bedr
+- Wie prüfen Sie, dass kein DeepSeek-Verkehr Ihren Rechner verlässt?
+- **Trennen Sie das Netzwerk und senden Sie eine Eingabe: Antwortet das lokale Modell weiterhin, läuft die Inferenz auf Ihrem Rechner. Beobachten Sie danach die offenen Verbindungen im Betrieb.**
+- Offline-Test: zuerst das Modell herunterladen, dann die Netzwerkverbindung trennen und eine Eingabe senden.
+- macOS oder Linux: während einer Sitzung lsof -i -nP | grep -i ollama ausführen. Ollama lauscht standardmäßig auf localhost, Port 11434.
+- Windows: netstat -ano ausführen und die Prozess-ID Ihrer Laufzeitumgebung zuordnen.
+- Längere Prüfung: eine Sitzung mit Wireshark oder dem Firewall-Protokoll mitschneiden. Modell-Downloads und Update-Prüfungen sind von der Inferenz getrennt, notieren Sie deren Zeitpunkt.
+- Firmennetz: Das Sperren der DeepSeek-Domains per DNS oder Firewall stoppt Website und API in diesem Netz. Private Geräte erfasst das nicht, und es zeigt nicht, was bereits gesendet wurde.
+- Veröffentlichte Prüfungen liefern dazu Zahlen. Im September 2025 [berichtete die US-Behörde NIST](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks), dass DeepSeek R1-0528 bei einer verbreiteten Jailbreak-Technik auf 94 % offen schädlicher
+- Der Gegenpunkt: Auch andere offene Modelle lassen sich per Jailbreak umgehen, und jedes Modell spiegelt seine Trainingsdaten und Tuning-Entscheidungen wider. Wenn Sie eine R1-Distillation für Mathematik, Logik oder Code nutzen, testen Sie sie an Ihren eigenen Aufgaben und ergänzen Sie eigene Schutzm
+- Der Mechanismus ist entscheidend. Die DSGVO beschränkt die Übermittlung personenbezogener EU-Daten in Drittländer ohne angemessene Garantien. Eingaben an eine in China gehostete API zu senden ist eine solche Übermittlung. Der Betrieb der offenen Gewichte auf einem von Ihnen kontrollierten EU-Server 
+- Wählen Sie aus dem bewerteten Leitfaden die DeepSeek-R1-Distillation, die zu Ihrer GPU passt (14B auf 16 GB, 32B auf 24 GB). In Ollama ist der 14B-Download rund 9 GB groß, der 32B-Download rund 20 GB.
+- EU-Teams, die eine Datenübermittlung nach China vermeiden wollen → die offenen Gewichte auf selbst kontrollierter Infrastruktur betreiben
+- Ja, wenn das Modell wirklich lokal läuft. Die Gewichtsdateien sind Daten und senden selbst nichts; lassen Sie Cloud-Funktionen der Laufzeitumgebung ausgeschaltet, dann gehen weder Eingaben noch Ausgaben an DeepSeek. Prüfen lässt sich das durch Überwachung des ausgehenden Verkehrs während einer Sitzu
+- Was hat Italien gegen DeepSeek unternommen?
+- Die Garante ordnete am 30. Januar 2025 eine dringliche Beschränkung der Verarbeitung von Daten italienischer Nutzer an. Sie hielt die Auskünfte des Unternehmens zu Erhebung und Speicherung für unzureichend und leitete eine Untersuchung ein.
+- Welche EU-Behörden sind gegen DeepSeek tätig geworden?
+- Italiens Garante beschränkte die Verarbeitung von Daten italienischer Nutzer (Januar 2025), die irische DPC bat um Auskunft, die französische CNIL kündigte Fragen an, und die Berliner Datenschutzbeauftragte meldete die App an Apple und Google (Juni 2025). Zudem gab es Beschwerden von Verbraucherverb
+- Nicht über die Gewichte: Sie sind Datendateien ohne eigenen Code. Verbindungen kann die Software aufbauen, die sie lädt. Nutzen Sie eine vertrauenswürdige, schalten Sie Cloud-Funktionen aus und prüfen Sie mit Firewall-Regel oder Paketmitschnitt.
+- Betreiben Sie das Modell mit überwachtem oder gesperrtem ausgehendem Verkehr, bewahren Sie Mitschnitt oder Firewall-Protokoll auf, halten Sie Version und Einstellungen der Laufzeitumgebung fest und dokumentieren Sie einen rein lokalen Datenpfad.
+- Ändern DeepSeek-V4 und V4.1 etwas am Datenschutzbild?
+- Nein. DeepSeek-V4-Pro und V4.1-Flash sind offene Gewichte unter MIT-Lizenz, für den Selbstbetrieb gilt dieselbe Datenlogik wie bei R1. Der Unterschied ist die Hardware: Mit 552 Milliarden Backbone-Parametern und mehr sind es keine Modelle für eine einzelne Consumer-GPU.
+- Kann ich DeepSeek V4.1 Flash nutzen, ohne Daten nach China zu senden?
+- Ja. Betreiben Sie die MIT-lizenzierten Gewichte auf Server-Hardware selbst oder nutzen Sie einen Anbieter außerhalb Chinas, der das Modell bereitstellt, und prüfen Sie Region und Datenbedingungen. Ein Aufruf über die eigene API von DeepSeek geht an DeepSeek.
+- Wo stehen die Server von DeepSeek?
+- Laut Datenschutzrichtlinie verarbeitet und speichert DeepSeek personenbezogene Daten in der Volksrepublik China. Städte oder Rechenzentren werden nicht genannt. Ein selbst betriebenes Modell nutzt nur Ihre eigene Hardware.
+- Trainiert DeepSeek mit meinen Chats?
+- Laut Datenschutzrichtlinie werden Eingaben zum Training und zur Verbesserung der Modelle genutzt, Nutzer können widersprechen. Prüfen Sie die Einstellung in Ihrem Konto oder geben Sie keine sensiblen Texte in den gehosteten Dienst ein.
+- Welches ist das neueste DeepSeek-Modell?
+- Das [Änderungsprotokoll](https://api-docs.deepseek.com/updates) von DeepSeek führt DeepSeek-V4.1-Flash-1017 (17. Oktober 2026) und DeepSeek-V4-Pro-0813 (13. August 2026) als jüngste Modell-Updates. Ein Datum für die nächste Version wird dort nicht angekündigt.
+- [DeepSeek-Datenschutzrichtlinie](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [Bedingungen der offenen DeepSeek-Plattform](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [Änderungsprotokoll der DeepSeek-API](https://api-docs.deepseek.com/updates)
+- [Modellkarte DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [Modellkarte DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Entscheidung der Garante vom 30. Januar 2025](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [Übersicht über Behördenmaßnahmen zu DeepSeek](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [Meldung der Berliner Beauftragten an Apple und Google](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [NIST-CAISI-Bewertung der DeepSeek-Modelle](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [Sicherheitsprüfung von DeepSeek R1 durch Cisco](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Datenschutz bei Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [DeepSeek-Modelle in Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/)
+- [Ollama-FAQ: Cloud-Funktionen deaktivieren](https://docs.ollama.com/faq)
+- Fakten: DeepSeek-Datenschutzrichtlinie zuletzt aktualisiert am 10. Februar 2026; Beschränkung durch die italienische Garante im Januar 2025; Berliner Meldung nach dem Digital Services Act im Juni 2025. Redaktionell und ausgewogen.
+- Aktualisiert am 2026-12-13: aktuelle DeepSeek-Versionen, Weg über Drittanbieter, Prüfung des Netzwerkverkehrs und veröffentlichte Sicherheitsprüfungen.
+- L\'application DeepSeek hébergée stocke les données des utilisateurs en Chine, ce qui constitue une véritable préoccupation au regard du RGPD. Exécuter vous-même les poids ouverts élimine entièrement le flux de données transfrontalier. Voici une analyse impartiale des deux surfaces — service hébergé
+- DeepSeek hébergé stocke les données en Chine ; les poids ouverts auto-hébergés tournent sur votre machine. La différence entre les deux, et les réserves honnêtes, expliquées.
+- **Exécuter DeepSeek en local résout le principal problème des données vers la Chine : les poids ouverts tournent sur votre machine et vos requêtes ne sont pas envoyées à DeepSeek, tant que le logiciel qui les exécute n\'a aucune fonction cloud active.** La préoccupation de confidentialité concerne l
+- Le Garante italien a limité le traitement de données par DeepSeek en janvier 2025 ; demandes, plaintes et signalements ont suivi dans d\'autres pays de l\'UE
+- Peut-on utiliser DeepSeek sans envoyer de données en Chine ?
+- Comment vérifier qu\'aucun trafic DeepSeek ne quitte votre machine ?
+- Le Garante italien a ordonné en janvier 2025 une limitation du traitement des données des utilisateurs italiens par DeepSeek ; ailleurs dans l\'UE, des autorités ont demandé des informations, des associations de consommateurs ont porté plainte et la commissaire berlinoise à la protection des données
+- Auto-héberger les poids ouverts ne crée aucun flux de données transfrontalier, à condition qu\'aucune fonction cloud ne soit active dans le logiciel qui les exécute. Vous pouvez le vérifier en surveillant le trafic réseau sortant.
+- Application/API DeepSeek hébergée contre poids ouverts auto-hébergés sur 6 critères liés au RGPD : lieu de stockage, transfert transfrontalier, actions réglementaires dans l\'UE, télémétrie réseau, absence de sortie vérifiable et mécanisme de transfert.
+- Les poids ouverts sont un objet entièrement différent. Les distillations DeepSeek-R1 sont des fichiers que vous téléchargez depuis un registre de modèles et exécutez avec Ollama ou LM Studio sur votre matériel. Les fichiers de poids sont des données, pas des programmes : ils ne peuvent pas ouvrir de
+- La [politique de confidentialité](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) de DeepSeek (dernière mise à jour le 10 février 2026) désigne Hangzhou DeepSeek Artificial Intelligence Co., Ltd., dont le siège est en Chine, et indique collecter, traiter et stocker directement 
+- Selon la même politique, DeepSeek utilise les saisies pour entraîner et améliorer ses modèles et accorde un droit d\'opposition. Elle couvre ses propres applications et sites ; une application bâtie sur l\'API par un développeur a sa propre notice, mais la requête part tout de même chez DeepSeek sel
+- L\'autorité italienne de protection des données, le Garante, [a ordonné une limitation d\'urgence](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477) du traitement des données des utilisateurs italiens le 30 janvier 2025.
+- Ailleurs dans l\'UE, la DPC irlandaise a demandé des informations, la CNIL a indiqué qu\'elle interrogerait l\'entreprise, et des associations de consommateurs ont porté plainte en Belgique et au Portugal ([panorama](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)).
+- Au titre du RGPD, le transfert de données personnelles de l\'UE vers la Chine exige un mécanisme de transfert valide et des garanties appropriées ; les régulateurs ont mis en doute leur existence.
+- **Lorsque vous auto-hébergez un modèle DeepSeek à poids ouverts avec les fonctions cloud désactivées, aucun serveur DeepSeek n\'intervient : vos requêtes et réponses ne sont pas envoyées en Chine.** C\'est le seul changement nécessaire pour régler le problème du flux de données : vous retirez le ser
+- Vous n\'avez pas à le croire sur parole. Exécutez le modèle avec le réseau surveillé ou coupé et vérifiez que rien ne sort pendant une session. Attention avec Ollama : les modèles portant un tag cloud tournent sur les serveurs d\'Ollama, pas sur votre machine. Pour l\'exclure, [désactivez les foncti
+- La même logique de données vaut pour les poids plus récents : [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 milliards de paramètres de base) et [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 billion de paramètres) sont sous licence MIT
+- L\'auto-hébergement des poids ouverts DeepSeek retire le service basé en Chine du chemin des données : sans fonctions cloud, les requêtes sont traitées sur votre machine, ce que vous pouvez vérifier en surveillant le réseau.
+- Peut-on utiliser DeepSeek sans envoyer de données en Chine ?
+- **Oui : exécutez vous-même les poids ouverts, ou utilisez un modèle DeepSeek servi par un fournisseur hors de Chine, à ses conditions. C\'est l\'application et l\'API de DeepSeek qui envoient les données en Chine.**
+- Application, site ou API DeepSeek : selon la politique de confidentialité, votre saisie est traitée et stockée en République populaire de Chine. Cela vaut aussi pour V4.1 Flash et V4-Pro appelés chez DeepSeek.
+- Auto-hébergement : la requête reste sur votre matériel. Les distillations R1 tournent sur un GPU ; V4.1 Flash et V4-Pro exigent du matériel de serveur.
+- Fournisseur tiers : vos données vont chez ce fournisseur. Par exemple, AWS [propose des modèles DeepSeek dans Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/) et [documente que les fournisseurs de modèles n\'ont pas accès aux requêtes ni aux réponses des clients](https://docs.aws.amazon.com
+- Comment vérifier qu\'aucun trafic DeepSeek ne quitte votre machine ?
+- **Coupez le réseau et envoyez une requête : si le modèle local répond toujours, l\'inférence se fait sur votre machine. Surveillez ensuite les connexions ouvertes pendant qu\'il travaille.**
+- Test hors ligne : téléchargez d\'abord le modèle, déconnectez le réseau, puis envoyez une requête.
+- macOS ou Linux : lancez lsof -i -nP | grep -i ollama pendant une session. Ollama écoute par défaut sur localhost, port 11434.
+- Windows : lancez netstat -ano et repérez l\'identifiant de processus de votre moteur d\'exécution.
+- Contrôle prolongé : capturez une session avec Wireshark ou le journal du pare-feu. Les téléchargements de modèles et les recherches de mises à jour sont distincts de l\'inférence ; notez leurs moments.
+- Réseau d\'entreprise : bloquer les domaines de DeepSeek (DNS ou pare-feu) coupe le site et l\'API sur ce réseau. Cela ne couvre pas les appareils personnels et ne montre pas ce qui a déjà été envoyé.
+- Des évaluations publiées chiffrent ce point. En septembre 2025, l\'agence américaine NIST [a indiqué](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks) que DeepSeek R1-0528 répondait à 94 % de requêtes ouvertement malveillantes avec une t
+- Le contrepoint : d\'autres modèles ouverts peuvent aussi être contournés, et tout modèle reflète ses données d\'entraînement et ses réglages. Si vous utilisez une distillation R1 pour les mathématiques, la logique ou le code, testez-la sur vos tâches et ajoutez vos propres garde-fous avant que d\'au
+- Le mécanisme compte. Le RGPD encadre les transferts de données personnelles de l\'UE vers des pays tiers sans garanties appropriées. Envoyer des requêtes à une API hébergée en Chine constitue un tel transfert. Exécuter les poids ouverts sur un serveur que vous contrôlez dans l\'UE, sans accès hors U
+- Choisissez dans le guide classé la distillation DeepSeek-R1 adaptée à votre GPU (14B sur 16 Go, 32B sur 24 Go). Dans Ollama, le téléchargement pèse environ 9 Go pour le 14B et 20 Go pour le 32B.
+- Équipes de l\'UE voulant éviter un transfert de données vers la Chine → auto-hébergez les poids ouverts sur une infrastructure que vous contrôlez
+- Oui, si le modèle s\'exécute réellement en local. Les fichiers de poids sont des données et n\'envoient rien d\'eux-mêmes ; laissez les fonctions cloud du moteur désactivées et aucune requête ni réponse ne part chez DeepSeek. Vous pouvez le vérifier en surveillant le trafic sortant.
+- Qu\'a fait l\'Italie à propos de DeepSeek ?
+- Le 30 janvier 2025, le Garante a ordonné une limitation d\'urgence du traitement des données des utilisateurs italiens. Il a jugé insuffisantes les réponses de l\'entreprise sur la collecte et le stockage et a ouvert une enquête.
+- Quels régulateurs de l\'UE ont agi contre DeepSeek ?
+- Le Garante italien a limité le traitement des données des utilisateurs italiens (janvier 2025), la DPC irlandaise a demandé des informations, la CNIL a annoncé qu\'elle interrogerait l\'entreprise et la commissaire berlinoise a signalé l\'application à Apple et Google (juin 2025). Des associations d
+- Pas par les poids : ce sont des fichiers de données sans code propre. C\'est le logiciel qui les charge qui peut se connecter ; choisissez-en un de confiance, coupez les fonctions cloud et vérifiez avec une règle de pare-feu ou une capture de paquets.
+- Exécutez le modèle avec le trafic sortant surveillé ou bloqué, conservez la capture ou le journal du pare-feu, notez la version et les réglages du moteur, et documentez un chemin de données strictement local.
+- DeepSeek-V4 et V4.1 changent-ils la donne pour la confidentialité ?
+- Non. DeepSeek-V4-Pro et V4.1-Flash sont des poids ouverts sous licence MIT : l\'auto-hébergement suit la même logique de données que pour R1. La différence est matérielle : avec 552 milliards de paramètres de base ou plus, ils ne tiennent pas sur un seul GPU grand public.
+- Puis-je utiliser DeepSeek V4.1 Flash sans envoyer de données en Chine ?
+- Oui. Auto-hébergez les poids sous licence MIT sur du matériel de serveur, ou passez par un fournisseur hors de Chine qui sert le modèle, en vérifiant sa région et ses conditions. Un appel à l\'API de DeepSeek part chez DeepSeek.
+- Où se trouvent les serveurs de DeepSeek ?
+- La politique de confidentialité indique que les données personnelles sont traitées et stockées en République populaire de Chine, sans nommer de villes ni de centres de données. Un modèle exécuté par vous n\'utilise que votre matériel.
+- DeepSeek s\'entraîne-t-il sur mes conversations ?
+- Sa politique de confidentialité indique que les saisies servent à entraîner et améliorer les modèles et que les utilisateurs peuvent s\'y opposer. Vérifiez le réglage de votre compte ou ne saisissez rien de sensible dans le service hébergé.
+- Quel est le modèle DeepSeek le plus récent ?
+- Le [journal des modifications](https://api-docs.deepseek.com/updates) de DeepSeek mentionne DeepSeek-V4.1-Flash-1017 (17 octobre 2026) et DeepSeek-V4-Pro-0813 (13 août 2026) comme dernières mises à jour. Aucune date n\'y est annoncée pour la prochaine version.
+- [Politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [Conditions de la plateforme ouverte DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [Journal des modifications de l\'API DeepSeek](https://api-docs.deepseek.com/updates)
+- [Fiche du modèle DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [Fiche du modèle DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Décision du Garante du 30 janvier 2025](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [Panorama des actions réglementaires contre DeepSeek](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [Signalement berlinois à Apple et Google](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [Évaluation NIST CAISI des modèles DeepSeek](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [Évaluation de sécurité de DeepSeek R1 par Cisco](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Protection des données dans Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [Modèles DeepSeek dans Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/)
+- [FAQ Ollama : désactiver les fonctions cloud](https://docs.ollama.com/faq)
+- Faits : politique de confidentialité de DeepSeek mise à jour le 10 février 2026 ; limitation du Garante italien en janvier 2025 ; signalement berlinois au titre du règlement sur les services numériques en juin 2025. Analyse éditoriale et impartiale.
+- Actualisé le 2026-12-13 : versions actuelles de DeepSeek, voie des fournisseurs tiers, contrôle du trafic et évaluations de sécurité publiées.
+- ホスト型のDeepSeekアプリはユーザーデータを中国に保存しており、これはGDPR上の本当の懸念です。オープンウェイトを自分で動かせば、国境を越えるデータの流れは完全になくなります。本記事は、ホスト型サービスとオープンウェイトという2つの側面を公平に整理し、ローカルで動かすと何が変わるのか、そして双方の正直な注意点を解説します。 （その後DeepSeekは、より新しいオープンウェイトのDeepSeek-V4.1-FlashとDeepSeek-V4-ProをMITライセンスで公開しました。R1蒸留モデルよりはるかに大きいため、実際に動かせるかはハードウェア次第です。）
+- ホスト型DeepSeekはデータを中国に保存し、自己ホストのオープンウェイトは自分のマシンで動きます。両者の違いと注意点を解説します。
+- **DeepSeekをローカルで動かせば、中国へのデータ送信という中心的な問題は解決します。実行ソフトのクラウド機能がオフであれば、オープンウェイトは自分のマシンで動き、プロンプトはDeepSeekに送られません。** データ上の懸念はホスト型のアプリとAPI（データを中国に保存する）にあり、オープンウェイトのモデル自体にはありません。自己ホストはモデルをサービスから切り離し、EUの調査を招いた国境を越えるデータの流れをなくします。
+- イタリアのGaranteは2025年1月にDeepSeekのデータ処理を制限し、他のEU諸国でも照会・苦情・通報が続きました
+- 中国にデータを送らずにDeepSeekを使えますか？
+- DeepSeekの通信が外に出ていないことを確認するには？
+- イタリアのGaranteは2025年1月、DeepSeekによるイタリア利用者のデータ処理の制限を命じました。他のEU諸国では当局の情報要請や消費者団体の苦情があり、ベルリンのデータ保護コミッショナーはAppleとGoogleにアプリを通報しました。
+- オープンウェイトの自己ホストでは、実行ソフトのクラウド機能がオフであれば国境を越えるデータの流れは生じません。外向き通信を監視すれば確認できます。
+- ホスト型DeepSeekアプリ/APIと自己ホストのオープンウェイトを、GDPR関連の6項目で比較：データ保存場所、越境移転、EU当局の対応、ネットワークテレメトリ、外部送信がないことの検証可能性、移転の法的手段。
+- オープンウェイトはまったく別のものです。DeepSeek-R1の蒸留モデルは、モデルレジストリからダウンロードして自分のハードウェア上でOllamaやLM Studioで動かすファイルです。重みファイルはプログラムではなくデータなので、それ自体は通信を開始できません。通信できるのはそれを読み込むソフトウェアなので、そちらを確認します。重みの論点はデータの行き先ではなくモデルの振る舞いであり、後述します。
+- DeepSeekの[プライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最終更新2026年2月10日）は、中国に登録住所を置くHangzhou DeepSeek Artificial Intelligence Co., Ltd.を管理者とし、個人データを中華人民共和国で直接収集・処理・保存すると記しています。都市名やデータセンターは記載していません。
+- 同ポリシーは、入力内容をモデルの学習と改善に利用し、利用者にオプトアウトの権利を認めるとしています。対象はDeepSeek自身のアプリとサイトです。開発者がAPIで作るアプリには独自の通知がありますが、リクエスト自体は[オープンプラットフォーム規約](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)に基づきDeepSeekに届きます。
+- イタリアのデータ保護当局Garanteは2025年1月30日、イタリア利用者のデータ処理について[緊急の制限を命じました](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)。
+- EUの他の地域では、アイルランドのDPCが情報提供を要請し、フランスのCNILは同社に照会すると表明し、ベルギーとポルトガルでは消費者団体が苦情を申し立てました（[概要](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)）。2025年6月には、ベルリンのデータ保護コミッショナーがデジタルサービス法に基づき[AppleとGoogleにアプリを通報しました](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-g
+- GDPRでは、EUの個人データを中国へ移転するには有効な移転手段と適切な保護措置が必要で、当局はそれが整っているかを疑問視しました。
+- **クラウド機能をオフにしてDeepSeekのオープンウェイトを自己ホストすると、DeepSeekのサーバーは関与せず、プロンプトと出力は中国に送られません。**データの流れの問題はこの一点の変更で解決します。データを国外に保存していたサービスがなくなるためです。
+- これは信用に頼る必要がありません。ネットワークを監視または遮断した状態でモデルを動かし、セッション中に何も外に出ないことを確認してください。Ollamaには注意点があります。cloudタグの付いたモデルはあなたのマシンではなくOllamaのサーバーで動きます。これを防ぐには、OLLAMA_NO_CLOUD=1または~/.ollama/server.jsonの"disable_ollama_cloud": trueで[クラウド機能を無効化](https://docs.ollama.com/faq)し、Ollamaを再起動します。
+- 新しいオープンウェイトにも同じデータの考え方が当てはまります。[DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)（バックボーン5520億パラメータ）と[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)（1.6兆パラメータ）はいずれもMITライセンスです。実質的な違いはハードウェアです。この規模のモデルには複数GPUのサーバーや大量のメモリが必要で、一般向けGPU1枚では足りないため、単一GPUではR1蒸留
+- DeepSeekのオープンウェイトを自己ホストすると、中国のサービスがデータ経路から外れます。クラウド機能がオフならプロンプトは自分のマシンで処理され、通信の監視で確認できます。
+- 中国にデータを送らずにDeepSeekを使えますか？
+- **はい。オープンウェイトを自分で動かすか、中国国外の事業者が提供するDeepSeekモデルを、その事業者の規約のもとで利用します。データが中国に送られるのは、DeepSeek自身のアプリとAPIを使う場合です。**
+- DeepSeekのアプリ、サイト、API：プライバシーポリシーによれば、入力は中華人民共和国で処理・保存されます。V4.1 FlashやV4-ProをDeepSeekで呼び出す場合も同じです。
+- 自己ホスト：プロンプトは自分のハードウェアに留まります。R1蒸留モデルはGPU1枚で動きますが、V4.1 FlashとV4-Proはサーバー級の機材が必要です。
+- 第三者の事業者：データはその事業者に送られます。たとえばAWSは[Amazon BedrockでDeepSeekモデルを提供](https://aws.amazon.com/bedrock/deepseek/)しており、[モデル提供元は顧客のプロンプトや応答にアクセスできないと文書化しています](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)。提供されるバージョンは事業者ごとに異なるため、送信前にモデル一覧、処理リージョン、データ規約を確認してください。
+- DeepSeekの通信が外に出ていないことを確認するには？
+- **ネットワークを切ってプロンプトを送ります。ローカルモデルが応答すれば、推論は自分のマシンで行われています。次に動作中の接続を監視します。**
+- オフラインテスト：先にモデルをダウンロードし、ネットワークを切断してからプロンプトを送ります。
+- macOS／Linux：セッション中にlsof -i -nP | grep -i ollamaを実行します。Ollamaは既定でlocalhostのポート11434を使います。
+- Windows：netstat -anoを実行し、実行ソフトのプロセスIDと照合します。
+- 長時間の確認：Wiresharkやファイアウォールのログで1セッションを記録します。モデルのダウンロードや更新確認は推論とは別なので、時刻を控えます。
+- 社内ネットワーク：DNSやファイアウォールでDeepSeekのドメインを遮断すれば、そのネットワークではサイトとAPIが使えなくなります。個人端末は対象外で、送信済みの内容も分かりません。
+- 公開された評価には数値があります。米国のNISTは2025年9月、一般的なジェイルブレイク手法を使うと、DeepSeek R1-0528は明らかに悪意のある依頼の94%に応答し、米国の比較モデルは8%だったと[報告しました](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)。またDeepSeekのモデルは、中国共産党の不正確な主張を4倍多く繰り返したとしています。Ciscoが主導した初代R1のテストでは、有害な50件のプロ
+- 反対の観点：他のオープンモデルもジェイルブレイクされる可能性があり、どのモデルも学習データと調整を反映します。R1蒸留モデルを数学・論理・コーディングに使うなら、自分の課題で試し、他の人がプロンプトを送れるようにする前に独自の安全対策を加えてください。
+- 仕組みが重要です。GDPRは、適切な保護措置のない第三国へのEU個人データの移転を制限します。中国でホストされるAPIへプロンプトを送ることはその移転にあたります。EU内で自分が管理し、EU外からのアクセスがないサーバーでオープンウェイトを動かせば、データは自分の処理環境に留まるため移転を避けられます。
+- ランキングガイドから、GPUに合うDeepSeek-R1蒸留モデルを選びます（16GBなら14B、24GBなら32B）。Ollamaでのダウンロードは14Bが約9GB、32Bが約20GBです。
+- 中国へのデータ移転を避けたいEUのチーム → 自分が管理するインフラでオープンウェイトを自己ホスト
+- はい、モデルが本当にローカルで動いていれば送られません。重みファイルはデータで、それ自体は何も送信しません。実行ソフトのクラウド機能をオフにすれば、プロンプトも出力もDeepSeekに届きません。外向き通信を監視して確認できます。
+- Garanteは2025年1月30日、イタリア利用者のデータ処理の緊急制限を命じました。収集と保存に関する同社の回答は不十分と判断し、調査を開始しました。
+- DeepSeekに対応したEUの当局はどこですか？
+- イタリアのGaranteがイタリア利用者のデータ処理を制限し（2025年1月）、アイルランドのDPCが情報を要請し、フランスのCNILは照会すると表明し、ベルリンのコミッショナーがAppleとGoogleに通報しました（2025年6月）。ベルギーとポルトガルでは消費者団体の苦情もありました。対象はホスト型サービスで、ローカルのオープンウェイトではありません。
+- 重みからは監視されません。自前のコードを持たないデータファイルだからです。通信できるのは読み込むソフトウェアなので、信頼できるものを使い、クラウド機能を切り、ファイアウォールやパケットキャプチャで確認してください。
+- 外向き通信を監視または遮断してモデルを動かし、記録やファイアウォールのログを保管し、実行ソフトのバージョンと設定を控え、ローカルのみのデータ経路を文書化します。
+- DeepSeek-V4やV4.1でプライバシーの構図は変わりますか？
+- 変わりません。DeepSeek-V4-ProとV4.1-FlashはMITライセンスのオープンウェイトで、自己ホストのデータの考え方はR1と同じです。違いはハードウェアで、バックボーンが5520億パラメータ以上あるため、一般向けGPU1枚で動かすモデルではありません。
+- 中国にデータを送らずにDeepSeek V4.1 Flashを使えますか？
+- はい。MITライセンスの重みをサーバー級の機材で自己ホストするか、同モデルを提供する中国国外の事業者を利用し、リージョンとデータ規約を確認します。DeepSeek自身のAPIで呼び出すと、リクエストはDeepSeekに届きます。
+- プライバシーポリシーは、個人データを中華人民共和国で処理・保存するとしています。都市名やデータセンターは記載していません。自分で動かすモデルは自分のハードウェアだけを使います。
+- プライバシーポリシーは、入力内容をモデルの学習と改善に使い、利用者はオプトアウトできるとしています。アカウントの設定を確認するか、ホスト型サービスに機密情報を入力しないでください。
+- DeepSeekの[変更履歴](https://api-docs.deepseek.com/updates)では、DeepSeek-V4.1-Flash-1017（2026年10月17日）とDeepSeek-V4-Pro-0813（2026年8月13日）が直近のモデル更新です。次のリリース日は告知されていません。
+- [DeepSeekプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [DeepSeekオープンプラットフォーム利用規約](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [DeepSeek APIの変更履歴](https://api-docs.deepseek.com/updates)
+- [DeepSeek-V4.1-Flashモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [DeepSeek-V4-Proモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Garanteの2025年1月30日の決定](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [DeepSeekに対する当局対応の概要](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [ベルリンからAppleとGoogleへの通報](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [NIST CAISIによるDeepSeekモデルの評価](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [CiscoによるDeepSeek R1の安全性評価](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Amazon Bedrockのデータ保護](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [Amazon BedrockのDeepSeekモデル](https://aws.amazon.com/bedrock/deepseek/)
+- [Ollama FAQ：クラウド機能の無効化](https://docs.ollama.com/faq)
+- 事実：DeepSeekのプライバシーポリシーは2026年2月10日最終更新、イタリアGaranteの制限は2025年1月、デジタルサービス法に基づくベルリンの通報は2025年6月。編集部による中立的な解説です。
+- 2026-12-13更新：DeepSeekの現行バージョン、第三者事業者を使う方法、通信の確認方法、公開されたセキュリティ評価を追加。
+- 托管版 DeepSeek 应用将用户数据存储在中国，这构成了真实的 GDPR 顾虑。自行运行开放权重则可完全消除跨境数据流动。本文公正地拆解两个层面——托管服务与开放权重——说明本地运行会改变什么，以及双方各自诚实的注意事项。 （此后 DeepSeek 又以 MIT 许可发布了更新的开放权重 DeepSeek-V4.1-Flash 和 DeepSeek-V4-Pro。它们远大于 R1 蒸馏模型，能否实际运行取决于硬件。）
+- 托管版 DeepSeek 将数据存储在中国；自托管的开放权重在你自己的电脑上运行。本文解释两者的区别和应注意的问题。
+- **在本地运行 DeepSeek 确实能解决数据流向中国的核心问题：只要运行软件没有开启云功能，开放权重就在你自己的电脑上运行，提示词不会发送给 DeepSeek。** 数据顾虑在于托管的应用和 API（它们将数据存储在中国），而非开放权重模型本身。自托管将模型与服务分离，消除了引发欧盟调查的跨境数据流动。
+- 意大利 Garante 于 2025 年 1 月限制了 DeepSeek 的数据处理，其他欧盟国家随后出现问询、投诉和通报
+- 能否在不向中国发送数据的情况下使用 DeepSeek？
+- 如何确认没有 DeepSeek 流量离开你的电脑？
+- 意大利 Garante 于 2025 年 1 月下令限制 DeepSeek 处理意大利用户数据；在其他欧盟国家，有监管机构发出信息请求、消费者组织提出投诉，柏林数据保护专员向苹果和谷歌通报了该应用。
+- 只要运行软件没有开启云功能，自托管开放权重就不会产生跨境数据流动。你可以通过监控出站网络流量来核实。
+- 托管版 DeepSeek 应用/API 与自托管开放权重在 6 项 GDPR 相关因素上的对比：数据存储位置、跨境传输、欧盟监管行动、网络遥测、可核实的零外传以及传输机制。
+- 开放权重则完全是另一回事。DeepSeek-R1 蒸馏模型是你从模型库下载、在自己硬件上用 Ollama 或 LM Studio 运行的文件。权重文件是数据而不是程序，本身无法发起连接；加载它的软件可以，所以要检查软件。对权重来说，问题不在于数据去哪里，而在于模型如何表现，见下文。
+- DeepSeek 的[隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)（最近更新于 2026 年 2 月 10 日）指明数据控制者是注册地址在中国的 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.，并称直接在中华人民共和国收集、处理和存储个人数据。政策未列出城市或数据中心。
+- 同一政策称 DeepSeek 会用你的输入训练和改进模型，并赋予用户选择退出的权利。该政策适用于其自有应用和网站；开发者基于 API 构建的应用有自己的隐私说明，但请求仍会依据[开放平台条款](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)发送到 DeepSeek。
+- 意大利数据保护机构 Garante 于 2025 年 1 月 30 日[下令紧急限制](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)对意大利用户数据的处理。
+- 在欧盟其他地区，爱尔兰 DPC 要求提供信息，法国 CNIL 表示将向该公司问询，比利时和葡萄牙的消费者组织提出了投诉（[概览](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)）。2025 年 6 月，柏林数据保护专员依据《数字服务法》[向苹果和谷歌通报了该应用](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)。
+- 根据 GDPR，将欧盟个人数据传输到中国需要有效的传输机制和充分的保障措施；监管机构质疑这些条件是否具备。
+- **在关闭云功能的情况下自托管 DeepSeek 开放权重模型，链路中没有 DeepSeek 服务器，提示词和输出不会发送到中国。**这一项改变就解决了数据流动问题：你去掉了在境外存储数据的服务。
+- 这一点不必只靠信任。在监控或阻断网络的情况下运行模型，确认会话期间没有任何数据外传。Ollama 有一个需要注意的地方：带 cloud 标签的模型运行在 Ollama 的服务器上，而不是你的电脑上。要排除这种情况，可用 OLLAMA_NO_CLOUD=1 或在 ~/.ollama/server.json 中设置 "disable_ollama_cloud": true 来[关闭云功能](https://docs.ollama.com/faq)，然后重启 Ollama。
+- 更新的开放权重适用同样的数据逻辑：[DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)（主干 5520 亿参数）和 [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)（1.6 万亿参数）均为 MIT 许可。实际差别在硬件。这种规模的模型需要多 GPU 服务器或极大的内存，单张消费级显卡不够；单卡用户仍以 R1 蒸馏模型为现实选择。参见 [2026 最佳本地推理模型](/local-llms/best-loc
+- 自托管 DeepSeek 开放权重可将位于中国的服务移出数据路径：关闭云功能后，提示词在你自己的电脑上处理，可通过监控网络流量核实。
+- 能否在不向中国发送数据的情况下使用 DeepSeek？
+- **可以：自己运行开放权重，或使用中国境外服务商提供的 DeepSeek 模型并适用其条款。会把数据发送到中国的是 DeepSeek 自己的应用和 API。**
+- DeepSeek 应用、网站或 API：根据其隐私政策，你的输入在中华人民共和国处理和存储。通过 DeepSeek 调用 V4.1 Flash 和 V4-Pro 也是如此。
+- 自托管：提示词留在你的硬件上。R1 蒸馏模型单卡即可运行；V4.1 Flash 和 V4-Pro 需要服务器级硬件。
+- 第三方服务商：数据会发送给该服务商。例如 AWS [在 Amazon Bedrock 中提供 DeepSeek 模型](https://aws.amazon.com/bedrock/deepseek/)，并[说明模型提供方无法访问客户的提示词和回复](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)。各服务商提供的版本不同，发送任何内容前请核对模型列表、处理区域和数据条款。
+- 如何确认没有 DeepSeek 流量离开你的电脑？
+- **断开网络后发送提示词：如果本地模型仍能回答，说明推理在你的电脑上进行。随后观察其运行时的网络连接。**
+- macOS 或 Linux：会话期间运行 lsof -i -nP | grep -i ollama。Ollama 默认监听 localhost 的 11434 端口。
+- Windows：运行 netstat -ano，对照模型运行程序的进程 ID。
+- 长时间检查：用 Wireshark 或防火墙日志记录一次会话。模型下载和更新检查与推理无关，请记下发生时间。
+- 企业网络：在 DNS 或防火墙中封锁 DeepSeek 域名可阻止该网络内访问网站和 API。它管不到个人设备，也无法显示已发送的内容。
+- 已发布的评测给出了数据。美国 NIST 于 2025 年 9 月[报告](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)称，在常见越狱手法下，DeepSeek R1-0528 回应了 94% 的明显恶意请求，而美国对照模型为 8%；DeepSeek 模型复述中国共产党不准确叙事的次数是对照模型的四倍。Cisco 主导的一项初代 R1 测试[称在 50 个有害提示上攻击成功率为 100%](https://blogs.ci
+- 另一面：其他开放模型也可能被越狱，任何模型都反映其训练数据和调优选择。如果把 R1 蒸馏模型用于数学、逻辑或编程，请用自己的任务测试，并在让他人向它发送提示词之前加上自己的防护。
+- 机制很关键。GDPR 限制在缺乏充分保障的情况下向第三国传输欧盟个人数据。向中国托管的 API 发送提示词就属于这种传输。在你控制的、欧盟境内且境外无法访问的服务器上运行开放权重，数据留在你的处理环境中，即可避免传输。
+- 从排行指南中选择适合你显卡的 DeepSeek-R1 蒸馏模型（16 GB 用 14B，24 GB 用 32B）。在 Ollama 中，14B 下载约 9 GB，32B 约 20 GB。
+- 希望避免向中国传输数据的欧盟团队 → 在自己控制的基础设施上自托管开放权重
+- 会停止，前提是模型确实在本地运行。权重文件是数据，本身不发送任何内容；保持运行软件的云功能关闭，提示词和输出就不会到达 DeepSeek。可通过监控出站流量核实。
+- 2025 年 1 月 30 日，Garante 下令紧急限制对意大利用户数据的处理。它认为该公司关于数据收集和存储的答复不充分，并启动了调查。
+- 哪些欧盟监管机构对 DeepSeek 采取过行动？
+- 意大利 Garante 限制了对意大利用户数据的处理（2025 年 1 月），爱尔兰 DPC 要求提供信息，法国 CNIL 表示将问询该公司，柏林专员向苹果和谷歌通报了该应用（2025 年 6 月）。比利时和葡萄牙还有消费者组织投诉。这些针对托管服务，而非本地运行的开放权重。
+- 权重本身不会：它们是不含自身代码的数据文件。能联网的是加载它们的软件，请选用可信软件、关闭云功能，并用防火墙规则或抓包确认。
+- 在监控或阻断出站流量的情况下运行模型，保存抓包或防火墙日志，记录运行软件的版本和设置，并将纯本地数据路径写成文档。
+- DeepSeek-V4 和 V4.1 会改变隐私格局吗？
+- 不会。DeepSeek-V4-Pro 和 V4.1-Flash 是 MIT 许可的开放权重，自托管的数据逻辑与 R1 相同。区别在硬件：主干参数达 5520 亿或更多，不是单张消费级显卡能运行的模型。
+- 能否在不向中国发送数据的情况下使用 DeepSeek V4.1 Flash？
+- 可以。用服务器级硬件自托管 MIT 许可的权重，或使用提供该模型的中国境外服务商并核对其区域和数据条款。通过 DeepSeek 自己的 API 调用，请求会发送到 DeepSeek。
+- 隐私政策称个人数据在中华人民共和国处理和存储，未列出城市或数据中心。你自己运行的模型只使用你自己的硬件。
+- 其隐私政策称会用用户输入训练和改进模型，用户有权选择退出。请检查账户设置，或不要向托管服务输入敏感内容。
+- DeepSeek 的[更新日志](https://api-docs.deepseek.com/updates)列出的最近模型更新是 DeepSeek-V4.1-Flash-1017（2026 年 10 月 17 日）和 DeepSeek-V4-Pro-0813（2026 年 8 月 13 日）。日志未公布下一版本的日期。
+- [DeepSeek 隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [DeepSeek 开放平台服务条款](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [DeepSeek API 更新日志](https://api-docs.deepseek.com/updates)
+- [DeepSeek-V4.1-Flash 模型卡](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [DeepSeek-V4-Pro 模型卡](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Garante 2025 年 1 月 30 日决定](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [DeepSeek 监管行动概览](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [柏林向苹果和谷歌的通报](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [NIST CAISI 对 DeepSeek 模型的评测](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [Cisco 对 DeepSeek R1 的安全评测](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Amazon Bedrock 数据保护](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [Amazon Bedrock 中的 DeepSeek 模型](https://aws.amazon.com/bedrock/deepseek/)
+- [Ollama 常见问题：关闭云功能](https://docs.ollama.com/faq)
+- 事实依据：DeepSeek 隐私政策最近更新于 2026 年 2 月 10 日；意大利 Garante 于 2025 年 1 月作出限制；柏林于 2025 年 6 月依据《数字服务法》通报。编辑部中立解读。
+- 2026-12-13 更新：DeepSeek 当前版本、第三方服务商途径、流量核查方法以及已发布的安全评测。
+- La app alojada de DeepSeek almacena los datos de los usuarios en China, lo que supone una preocupación real de cara al RGPD. Ejecutar tú mismo los pesos abiertos elimina por completo el flujo de datos transfronterizo. Este es un análisis imparcial de las dos superficies —servicio alojado frente a pe
+- DeepSeek alojado guarda datos en China; los pesos abiertos autohospedados funcionan en tu equipo. La diferencia entre ambos y las salvedades honestas, explicadas.
+- **Ejecutar DeepSeek en local resuelve el principal problema de los datos hacia China: los pesos abiertos funcionan en tu equipo y tus consultas no se envían a DeepSeek, siempre que el software que los ejecuta no tenga funciones en la nube activas.** La preocupación por los datos está en la app y la 
+- El Garante italiano limitó el tratamiento de datos de DeepSeek en enero de 2025; en otros países de la UE siguieron requerimientos, quejas y avisos
+- ¿Se puede usar DeepSeek sin enviar datos a China?
+- ¿Cómo comprobar que no sale tráfico de DeepSeek de tu equipo?
+- El Garante italiano ordenó en enero de 2025 limitar el tratamiento de datos de usuarios italianos por DeepSeek; en otros países de la UE hubo requerimientos de información, quejas de asociaciones de consumidores y un aviso de la comisionada de protección de datos de Berlín a Apple y Google.
+- Autohospedar los pesos abiertos no crea ningún flujo de datos transfronterizo, siempre que el software que los ejecuta no tenga funciones en la nube activas. Puedes comprobarlo vigilando el tráfico de red saliente.
+- App/API alojada de DeepSeek frente a pesos abiertos autohospedados según 6 factores relevantes para el RGPD: lugar de almacenamiento, transferencia internacional, actuaciones regulatorias en la UE, telemetría de red, ausencia de fuga verificable y mecanismo de transferencia.
+- Los pesos abiertos son algo completamente distinto. Las destilaciones de DeepSeek-R1 son archivos que descargas de un registro de modelos y ejecutas con Ollama o LM Studio en tu propio hardware. Los archivos de pesos son datos, no programas, así que por sí solos no pueden abrir conexiones. El softwa
+- La [política de privacidad](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) de DeepSeek (actualizada por última vez el 10 de febrero de 2026) identifica a Hangzhou DeepSeek Artificial Intelligence Co., Ltd., con domicilio en China, y declara que recopila, trata y almacena direc
+- La misma política dice que DeepSeek usa lo que escribes para entrenar y mejorar sus modelos y reconoce un derecho de oposición. Cubre sus propias apps y webs; una app creada por un desarrollador sobre la API tiene su propio aviso, pero la petición llega igualmente a DeepSeek según las [condiciones d
+- La autoridad italiana de protección de datos, el Garante, [ordenó una limitación urgente](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477) del tratamiento de datos de usuarios italianos el 30 de enero de 2025.
+- En el resto de la UE, la DPC irlandesa pidió información, la CNIL francesa dijo que interrogaría a la empresa y asociaciones de consumidores presentaron quejas en Bélgica y Portugal ([resumen](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)). En junio de 2025, la co
+- Según el RGPD, transferir datos personales de la UE a China exige un mecanismo de transferencia válido y garantías adecuadas; los reguladores cuestionaron que existieran.
+- **Cuando autohospedas un modelo DeepSeek de pesos abiertos con la nube desactivada, no interviene ningún servidor de DeepSeek, así que tus consultas y respuestas no se envían a China.** Ese único cambio resuelve el problema del flujo de datos: quitas el servicio que los guardaba en el extranjero.
+- No tienes que creerlo sin más. Ejecuta el modelo con la red vigilada o bloqueada y comprueba que no sale nada durante la sesión. Un detalle con Ollama: los modelos con etiqueta cloud se ejecutan en los servidores de Ollama, no en tu equipo. Para descartarlo, [desactiva las funciones en la nube](http
+- La misma lógica de datos se aplica a los pesos más recientes: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552.000 millones de parámetros base) y [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 billones de parámetros) tienen licencia MIT. 
+- Autohospedar los pesos abiertos de DeepSeek saca de la ruta de datos el servicio radicado en China: sin funciones en la nube, las consultas se procesan en tu equipo, algo que puedes comprobar vigilando la red.
+- ¿Se puede usar DeepSeek sin enviar datos a China?
+- **Sí: ejecuta tú los pesos abiertos o usa un modelo DeepSeek servido por un proveedor de fuera de China, con sus condiciones. La app y la API propias de DeepSeek son la vía que envía los datos a China.**
+- App, web o API de DeepSeek: según su política de privacidad, lo que escribes se trata y se almacena en la República Popular China. También vale para V4.1 Flash y V4-Pro si los llamas en DeepSeek.
+- Autohospedaje: la consulta se queda en tu hardware. Las destilaciones de R1 funcionan con una GPU; V4.1 Flash y V4-Pro necesitan hardware de servidor.
+- Proveedor externo: tus datos van a ese proveedor. Por ejemplo, AWS [ofrece modelos DeepSeek en Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/) y [documenta que los proveedores de modelos no tienen acceso a las consultas ni respuestas de los clientes](https://docs.aws.amazon.com/bedrock/lat
+- ¿Cómo comprobar que no sale tráfico de DeepSeek de tu equipo?
+- **Corta la red y envía una consulta: si el modelo local sigue respondiendo, la inferencia ocurre en tu equipo. Después vigila las conexiones abiertas mientras trabaja.**
+- Prueba sin conexión: descarga primero el modelo, desconecta la red y envía una consulta.
+- macOS o Linux: ejecuta lsof -i -nP | grep -i ollama durante la sesión. Ollama escucha por defecto en localhost, puerto 11434.
+- Windows: ejecuta netstat -ano y localiza el ID de proceso de tu motor de ejecución.
+- Comprobación más larga: captura una sesión con Wireshark o el registro del cortafuegos. Las descargas de modelos y las comprobaciones de actualizaciones son aparte de la inferencia; anota cuándo ocurren.
+- Red de empresa: bloquear los dominios de DeepSeek en DNS o cortafuegos corta la web y la API en esa red. No cubre dispositivos personales ni muestra lo que ya se envió.
+- Hay evaluaciones publicadas con cifras. En septiembre de 2025, el organismo estadounidense NIST [informó](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks) de que DeepSeek R1-0528 respondió al 94 % de peticiones abiertamente maliciosas co
+- El contrapunto: otros modelos abiertos también se pueden saltar, y todo modelo refleja sus datos de entrenamiento y ajustes. Si usas una destilación de R1 para matemáticas, lógica o código, pruébala con tus tareas y añade tus propias protecciones antes de que otras personas puedan enviarle consultas
+- El mecanismo importa. El RGPD restringe las transferencias de datos personales de la UE a terceros países sin garantías adecuadas. Enviar consultas a una API alojada en China es una de esas transferencias. Ejecutar los pesos abiertos en un servidor que controlas en la UE, sin acceso desde fuera, la 
+- Elige en la guía clasificada la destilación de DeepSeek-R1 que quepa en tu GPU (14B en 16 GB, 32B en 24 GB). En Ollama, la descarga ocupa unos 9 GB en 14B y unos 20 GB en 32B.
+- Equipos de la UE que quieren evitar una transferencia de datos a China → autohospedar los pesos abiertos en infraestructura propia
+- Sí, si el modelo se ejecuta de verdad en local. Los archivos de pesos son datos y no envían nada por sí mismos; deja desactivadas las funciones en la nube del motor y ni consultas ni respuestas llegan a DeepSeek. Puedes comprobarlo vigilando el tráfico saliente.
+- ¿Qué hizo Italia con DeepSeek?
+- El 30 de enero de 2025, el Garante ordenó una limitación urgente del tratamiento de datos de usuarios italianos. Consideró insuficientes las respuestas de la empresa sobre recogida y almacenamiento y abrió una investigación.
+- ¿Qué reguladores de la UE han actuado sobre DeepSeek?
+- El Garante italiano limitó el tratamiento de datos de usuarios italianos (enero de 2025), la DPC irlandesa pidió información, la CNIL francesa dijo que interrogaría a la empresa y la comisionada de Berlín avisó a Apple y Google (junio de 2025). También hubo quejas de consumidores en Bélgica y Portug
+- No a través de los pesos: son archivos de datos sin código propio. Lo que puede conectarse es el software que los carga; usa uno fiable, desactiva la nube y compruébalo con una regla de cortafuegos o una captura de paquetes.
+- Ejecuta el modelo con el tráfico saliente vigilado o bloqueado, guarda la captura o el registro del cortafuegos, anota versión y ajustes del motor y documenta una ruta de datos solo local.
+- ¿DeepSeek-V4 y V4.1 cambian el panorama de privacidad?
+- No. DeepSeek-V4-Pro y V4.1-Flash son pesos abiertos con licencia MIT, así que autohospedarlos sigue la misma lógica de datos que R1. La diferencia es el hardware: con 552.000 millones de parámetros base o más, no son modelos para una sola GPU de consumo.
+- ¿Puedo usar DeepSeek V4.1 Flash sin enviar datos a China?
+- Sí. Autohospeda los pesos con licencia MIT en hardware de servidor o usa un proveedor de fuera de China que sirva el modelo, revisando su región y condiciones. Llamarlo en la API de DeepSeek envía la petición a DeepSeek.
+- ¿Dónde están los servidores de DeepSeek?
+- Su política de privacidad dice que trata y almacena los datos personales en la República Popular China, sin nombrar ciudades ni centros de datos. Un modelo que ejecutas tú usa solo tu hardware.
+- ¿DeepSeek entrena con mis conversaciones?
+- Su política de privacidad dice que usa lo que escribes para entrenar y mejorar los modelos y que puedes oponerte. Revisa el ajuste de tu cuenta o no introduzcas texto sensible en el servicio alojado.
+- ¿Cuál es el último modelo de DeepSeek y cuándo sale el siguiente?
+- El [registro de cambios](https://api-docs.deepseek.com/updates) de DeepSeek recoge DeepSeek-V4.1-Flash-1017 (17 de octubre de 2026) y DeepSeek-V4-Pro-0813 (13 de agosto de 2026) como las actualizaciones de modelos más recientes. No anuncia fecha para la próxima versión.
+- [Política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [Condiciones de la plataforma abierta de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [Registro de cambios de la API de DeepSeek](https://api-docs.deepseek.com/updates)
+- [Ficha del modelo DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [Ficha del modelo DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Resolución del Garante del 30 de enero de 2025](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [Resumen de actuaciones regulatorias sobre DeepSeek](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [Aviso de Berlín a Apple y Google](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [Evaluación NIST CAISI de los modelos DeepSeek](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [Evaluación de seguridad de DeepSeek R1 por Cisco](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Protección de datos en Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [Modelos DeepSeek en Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/)
+- [FAQ de Ollama: desactivar funciones en la nube](https://docs.ollama.com/faq)
+- Datos: política de privacidad de DeepSeek actualizada el 10 de febrero de 2026; limitación del Garante italiano en enero de 2025; aviso de Berlín según el Reglamento de Servicios Digitales en junio de 2025. Análisis editorial e imparcial.
+- Actualizado el 2026-12-13: versiones actuales de DeepSeek, vía de proveedores externos, comprobación del tráfico y evaluaciones de seguridad publicadas.
+- O app DeepSeek hospedado armazena dados de usuários na China, o que é uma preocupação real de privacidade. Rodar você mesmo os pesos abertos elimina por completo o fluxo de dados transfronteiriço. Esta é uma análise imparcial das duas superfícies — serviço hospedado versus pesos abertos —, o que mud
+- O DeepSeek hospedado armazena dados na China; os pesos abertos auto-hospedados rodam na sua máquina. A diferença entre os dois e as ressalvas honestas, explicadas.
+- **Rodar o DeepSeek localmente resolve o principal problema dos dados na China: os pesos abertos rodam na sua máquina e seus prompts não são enviados à DeepSeek, desde que o software que os executa não tenha recursos de nuvem ativos.** A preocupação com dados está no app e na API hospedados — que arm
+- O Garante italiano limitou o tratamento de dados pela DeepSeek em janeiro de 2025; em outros países da UE vieram pedidos, queixas e notificações
+- Dá para usar o DeepSeek sem enviar dados para a China?
+- Como conferir que nenhum tráfego do DeepSeek sai da sua máquina?
+- O Garante italiano determinou em janeiro de 2025 a limitação do tratamento de dados de usuários italianos pela DeepSeek; em outros países da UE houve pedidos de informação, queixas de entidades de consumidores e uma notificação da comissária de proteção de dados de Berlim à Apple e ao Google.
+- Auto-hospedar os pesos abertos não cria fluxo de dados transfronteiriço, desde que o software que os executa não tenha recursos de nuvem ativos. Você pode conferir monitorando o tráfego de rede de saída.
+- App/API hospedada da DeepSeek versus pesos abertos auto-hospedados em 6 fatores relevantes para proteção de dados: local de armazenamento, transferência internacional, ações regulatórias na UE, telemetria de rede, ausência de vazamento verificável e mecanismo de transferência.
+- Os pesos abertos são outra coisa. As destilações do DeepSeek-R1 são arquivos que você baixa de um registro de modelos e executa com Ollama ou LM Studio no seu próprio hardware. Arquivos de pesos são dados, não programas, então sozinhos não abrem conexões. O software que os carrega pode, e por isso v
+- A [política de privacidade](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) da DeepSeek (atualizada pela última vez em 10 de fevereiro de 2026) identifica a Hangzhou DeepSeek Artificial Intelligence Co., Ltd., com endereço registrado na China, e declara coletar, tratar e armaze
+- A mesma política diz que a DeepSeek usa o que você digita para treinar e melhorar os modelos e garante o direito de oposição. Ela cobre os apps e sites próprios; um app criado por um desenvolvedor sobre a API tem aviso próprio, mas a solicitação chega à DeepSeek conforme os [termos da plataforma abe
+- A autoridade italiana de proteção de dados, o Garante, [determinou uma limitação urgente](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477) do tratamento de dados de usuários italianos em 30 de janeiro de 2025.
+- No restante da UE, a DPC irlandesa pediu informações, a CNIL francesa disse que questionaria a empresa e entidades de consumidores apresentaram queixas na Bélgica e em Portugal ([panorama](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)). Em junho de 2025, a comissá
+- Pelo GDPR, transferir dados pessoais da UE para a China exige um mecanismo de transferência válido e salvaguardas adequadas; os reguladores questionaram se isso existia.
+- **Quando você auto-hospeda um modelo DeepSeek de pesos abertos com a nuvem desligada, nenhum servidor da DeepSeek participa, então seus prompts e respostas não são enviados para a China.** Essa única mudança resolve o problema do fluxo de dados: você remove o serviço que os guardava no exterior.
+- Você não precisa aceitar isso por confiança. Rode o modelo com a rede monitorada ou bloqueada e confirme que nada sai durante a sessão. Um detalhe no Ollama: modelos com tag cloud rodam nos servidores do Ollama, não na sua máquina. Para descartar isso, [desative os recursos de nuvem](https://docs.ol
+- A mesma lógica de dados vale para os pesos mais novos: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 bilhões de parâmetros base) e [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 trilhão de parâmetros) têm licença MIT. A diferença práti
+- Auto-hospedar os pesos abertos da DeepSeek tira do caminho dos dados o serviço sediado na China: sem recursos de nuvem, os prompts são processados na sua máquina, o que você pode conferir monitorando a rede.
+- Dá para usar o DeepSeek sem enviar dados para a China?
+- **Sim: rode você mesmo os pesos abertos ou use um modelo DeepSeek oferecido por um provedor fora da China, sob os termos dele. O app e a API da própria DeepSeek são o caminho que envia dados para a China.**
+- App, site ou API da DeepSeek: segundo a política de privacidade, o que você digita é tratado e armazenado na República Popular da China. Isso vale também para V4.1 Flash e V4-Pro chamados na DeepSeek.
+- Auto-hospedagem: o prompt fica no seu hardware. As destilações do R1 rodam em uma GPU; V4.1 Flash e V4-Pro exigem hardware de servidor.
+- Provedor terceiro: seus dados vão para esse provedor. Por exemplo, a AWS [oferece modelos DeepSeek no Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/) e [documenta que os fornecedores de modelos não têm acesso aos prompts nem às respostas dos clientes](https://docs.aws.amazon.com/bedrock/la
+- Como conferir que nenhum tráfego do DeepSeek sai da sua máquina?
+- **Bloqueie a rede e envie um prompt: se o modelo local continuar respondendo, a inferência acontece na sua máquina. Depois observe as conexões abertas enquanto ele trabalha.**
+- Teste offline: baixe o modelo antes, desconecte a rede e envie um prompt.
+- macOS ou Linux: rode lsof -i -nP | grep -i ollama durante a sessão. Por padrão, o Ollama escuta em localhost, porta 11434.
+- Windows: rode netstat -ano e identifique o ID de processo do seu runtime.
+- Verificação mais longa: capture uma sessão com o Wireshark ou o log do firewall. Downloads de modelos e checagens de atualização são separados da inferência; anote quando ocorrem.
+- Rede corporativa: bloquear os domínios da DeepSeek no DNS ou firewall corta o site e a API nessa rede. Isso não cobre dispositivos pessoais nem mostra o que já foi enviado.
+- Há avaliações publicadas com números. Em setembro de 2025, o órgão americano NIST [informou](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks) que o DeepSeek R1-0528 respondeu a 94% de pedidos abertamente maliciosos com uma técnica comum 
+- O contraponto: outros modelos abertos também podem sofrer jailbreak, e todo modelo reflete seus dados de treino e ajustes. Se você usa uma destilação do R1 para matemática, lógica ou código, teste nas suas tarefas e adicione suas próprias proteções antes que outras pessoas possam enviar prompts a el
+- O mecanismo importa. O GDPR restringe transferências de dados pessoais da UE para terceiros países sem salvaguardas adequadas. Enviar prompts a uma API hospedada na China é uma transferência desse tipo. Rodar os pesos abertos em um servidor sob seu controle na UE, sem acesso de fora, a evita, porque
+- Escolha no guia classificado a destilação do DeepSeek-R1 que cabe na sua GPU (14B em 16 GB, 32B em 24 GB). No Ollama, o download tem cerca de 9 GB no 14B e 20 GB no 32B.
+- Equipes da UE que querem evitar transferência de dados para a China → auto-hospedar os pesos abertos em infraestrutura própria
+- Sim, se o modelo rodar mesmo localmente. Os arquivos de pesos são dados e não enviam nada sozinhos; mantenha os recursos de nuvem do runtime desligados e nenhum prompt ou resposta chega à DeepSeek. Você pode conferir monitorando o tráfego de saída.
+- O que a Itália fez em relação à DeepSeek?
+- Em 30 de janeiro de 2025, o Garante determinou uma limitação urgente do tratamento de dados de usuários italianos. Considerou insuficientes as respostas da empresa sobre coleta e armazenamento e abriu uma investigação.
+- Quais reguladores da UE agiram sobre a DeepSeek?
+- O Garante italiano limitou o tratamento de dados de usuários italianos (janeiro de 2025), a DPC irlandesa pediu informações, a CNIL francesa disse que questionaria a empresa e a comissária de Berlim notificou a Apple e o Google (junho de 2025). Entidades de consumidores também apresentaram queixas n
+- Não pelos pesos: são arquivos de dados sem código próprio. Quem pode se conectar é o software que os carrega; use um confiável, desligue a nuvem e confirme com uma regra de firewall ou captura de pacotes.
+- Rode o modelo com o tráfego de saída monitorado ou bloqueado, guarde a captura ou o log do firewall, registre a versão e as configurações do runtime e documente um caminho de dados somente local.
+- O DeepSeek-V4 e o V4.1 mudam o cenário de privacidade?
+- Não. DeepSeek-V4-Pro e V4.1-Flash são pesos abertos sob licença MIT, então auto-hospedá-los segue a mesma lógica de dados do R1. A diferença é o hardware: com 552 bilhões de parâmetros base ou mais, não são modelos para uma única GPU de consumo.
+- Posso usar o DeepSeek V4.1 Flash sem enviar dados para a China?
+- Sim. Auto-hospede os pesos sob licença MIT em hardware de servidor ou use um provedor fora da China que ofereça o modelo, conferindo região e termos. Chamar o modelo na API da DeepSeek envia a solicitação à DeepSeek.
+- Onde ficam os servidores da DeepSeek?
+- A política de privacidade diz que os dados pessoais são tratados e armazenados na República Popular da China, sem citar cidades ou data centers. Um modelo que você mesmo executa usa apenas o seu hardware.
+- A DeepSeek treina com as minhas conversas?
+- A política de privacidade diz que o que você digita é usado para treinar e melhorar os modelos e que é possível se opor. Confira a configuração da sua conta ou não insira texto sensível no serviço hospedado.
+- Qual é o modelo mais recente da DeepSeek?
+- O [registro de alterações](https://api-docs.deepseek.com/updates) da DeepSeek lista DeepSeek-V4.1-Flash-1017 (17 de outubro de 2026) e DeepSeek-V4-Pro-0813 (13 de agosto de 2026) como as atualizações mais recentes. Não há data anunciada para a próxima versão.
+- [Política de privacidade da DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [Termos da plataforma aberta da DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [Registro de alterações da API DeepSeek](https://api-docs.deepseek.com/updates)
+- [Cartão do modelo DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [Cartão do modelo DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Decisão do Garante de 30 de janeiro de 2025](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [Panorama das ações regulatórias sobre a DeepSeek](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [Notificação de Berlim à Apple e ao Google](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [Avaliação NIST CAISI dos modelos DeepSeek](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [Avaliação de segurança do DeepSeek R1 pela Cisco](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Proteção de dados no Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [Modelos DeepSeek no Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/)
+- [FAQ do Ollama: desativar recursos de nuvem](https://docs.ollama.com/faq)
+- Fatos: política de privacidade da DeepSeek atualizada em 10 de fevereiro de 2026; limitação do Garante italiano em janeiro de 2025; notificação de Berlim com base no Digital Services Act em junho de 2025. Análise editorial e imparcial.
+- Atualizado em 2026-12-13: versões atuais da DeepSeek, caminho via provedores terceiros, verificação de tráfego e avaliações de segurança publicadas.
+- يخزّن تطبيق DeepSeek المستضاف بيانات المستخدمين في الصين، وهو مصدر قلق حقيقي للخصوصية. وتشغيل الأوزان المفتوحة بنفسك يلغي تدفق البيانات عبر الحدود تمامًا. هذا تحليل محايد للسطحين — الخدمة المستضافة مقابل الأوزان المفتوحة — وما الذي يتغير عند التشغيل محليًا، والتحفظات الصادقة على كلا الجانبين. (نشرت 
+- يخزّن DeepSeek المستضاف البيانات في الصين، أما الأوزان المفتوحة المستضافة ذاتيًا فتعمل على جهازك. نشرح الفرق بينهما والتحفظات بصدق.
+- **تشغيل DeepSeek محليًا يحل المشكلة الأساسية لنقل البيانات إلى الصين: تعمل الأوزان المفتوحة على جهازك ولا تُرسل طلباتك إلى DeepSeek، ما دام البرنامج الذي يشغّلها دون ميزات سحابية مفعّلة.** يتعلق القلق بشأن البيانات بالتطبيق وواجهة API المستضافين — اللذين يخزّنان البيانات في الصين — وليس بنماذج الأوز
+- قيّدت هيئة Garante الإيطالية معالجة DeepSeek للبيانات في يناير 2025، ثم تلتها في دول أوروبية أخرى استفسارات وشكاوى وبلاغات
+- هل يمكن استخدام DeepSeek دون إرسال بيانات إلى الصين؟
+- كيف تتحقق من عدم خروج أي حركة DeepSeek من جهازك؟
+- أمرت هيئة Garante الإيطالية في يناير 2025 بتقييد معالجة DeepSeek لبيانات المستخدمين الإيطاليين؛ وفي دول أوروبية أخرى طلبت جهات رقابية معلومات، وقدّمت جمعيات مستهلكين شكاوى، وأبلغت مفوضة حماية البيانات في برلين شركتي Apple وGoogle عن التطبيق.
+- لا تُنشئ الاستضافة الذاتية للأوزان المفتوحة أي تدفق بيانات عبر الحدود، شرط ألا تكون الميزات السحابية مفعّلة في البرنامج الذي يشغّلها. ويمكنك التحقق بمراقبة حركة الشبكة الصادرة.
+- مقارنة بين تطبيق/API الخاص بـ DeepSeek المستضاف والأوزان المفتوحة المستضافة ذاتيًا وفق 6 عوامل متعلقة بحماية البيانات: موقع التخزين، النقل عبر الحدود، إجراءات الجهات الأوروبية، القياس عن بُعد، إمكانية التحقق من عدم الخروج، وآلية النقل.
+- أما الأوزان المفتوحة فشيء مختلف تمامًا. نماذج DeepSeek-R1 المقطّرة ملفات تنزّلها من سجل النماذج وتشغّلها بـ Ollama أو LM Studio على عتادك. ملفات الأوزان بيانات لا برامج، فلا تستطيع فتح اتصال بنفسها. أما البرنامج الذي يحمّلها فيستطيع، ولذلك تحقّق منه. والسؤال في حالة الأوزان ليس أين تذهب بياناتك بل ك
+- تسمّي [سياسة خصوصية](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) DeepSeek (آخر تحديث في 10 فبراير 2026) شركة Hangzhou DeepSeek Artificial Intelligence Co., Ltd. ذات العنوان المسجّل في الصين، وتذكر أنها تجمع البيانات الشخصية وتعالجها وتخزّنها مباشرة في جمهورية الصين الشعبية.
+- وتذكر السياسة نفسها أن DeepSeek تستخدم المدخلات لتدريب نماذجها وتحسينها وتمنح المستخدمين حق الرفض. وهي تشمل تطبيقاتها ومواقعها؛ أما التطبيق الذي يبنيه مطوّر على API فله إشعاره الخاص، لكن الطلب يصل إلى DeepSeek وفق [شروط المنصة المفتوحة](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-
+- أمرت هيئة حماية البيانات الإيطالية Garante في 30 يناير 2025 [بتقييد عاجل](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477) لمعالجة بيانات المستخدمين الإيطاليين.
+- وفي بقية الاتحاد الأوروبي طلبت الهيئة الأيرلندية DPC معلومات، وقالت CNIL الفرنسية إنها ستستجوب الشركة، وقدّمت جمعيات مستهلكين شكاوى في بلجيكا والبرتغال ([نظرة عامة](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)). وفي يونيو 2025 [أبلغت مفوضة حماية البيانات في برلين
+- بموجب GDPR، يتطلب نقل البيانات الشخصية الأوروبية إلى الصين آلية نقل صالحة وضمانات كافية، وقد شككت الجهات الرقابية في توفرها.
+- **عند استضافة نموذج DeepSeek مفتوح الأوزان ذاتيًا مع تعطيل الميزات السحابية، لا يشارك أي خادم من DeepSeek، فلا تُرسل طلباتك ومخرجاتك إلى الصين.** وهذا التغيير وحده يحل مشكلة تدفق البيانات لأنك أزلت الخدمة التي كانت تخزّنها في الخارج.
+- لا داعي للتصديق دون تحقّق. شغّل النموذج مع مراقبة الشبكة أو حجبها وتأكد من عدم خروج أي شيء خلال الجلسة. انتبه مع Ollama: النماذج ذات وسم cloud تعمل على خوادم Ollama لا على جهازك. لاستبعاد ذلك [عطّل الميزات السحابية](https://docs.ollama.com/faq) عبر OLLAMA_NO_CLOUD=1 أو "disable_ollama_cloud": true ف
+- وينطبق منطق البيانات نفسه على الأوزان الأحدث: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 مليار معامل أساسي) و[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1.6 تريليون معامل) كلاهما بترخيص MIT. الفرق العملي في العتاد. فنماذج بهذا الحجم 
+- الاستضافة الذاتية لأوزان DeepSeek المفتوحة تُخرج الخدمة القائمة في الصين من مسار البيانات: فمع تعطيل السحابة تُعالج الطلبات على جهازك، ويمكنك التحقق بمراقبة الشبكة.
+- هل يمكن استخدام DeepSeek دون إرسال بيانات إلى الصين؟
+- **نعم: شغّل الأوزان المفتوحة بنفسك، أو استخدم نموذج DeepSeek يقدّمه مزوّد خارج الصين وفق شروطه. أما تطبيق DeepSeek وAPI الخاص بها فهما الطريق الذي يرسل البيانات إلى الصين.**
+- تطبيق DeepSeek أو موقعها أو API: وفق سياسة الخصوصية تُعالج مدخلاتك وتُخزّن في جمهورية الصين الشعبية، ويشمل ذلك V4.1 Flash وV4-Pro عند استدعائهما لدى DeepSeek.
+- الاستضافة الذاتية: يبقى الطلب على عتادك. تعمل نماذج R1 المقطّرة على وحدة GPU واحدة، بينما يحتاج V4.1 Flash وV4-Pro إلى عتاد خوادم.
+- مزوّد خارجي: تذهب بياناتك إلى ذلك المزوّد. مثلًا [تقدّم AWS نماذج DeepSeek في Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/) و[توثّق أن مزوّدي النماذج لا يصلون إلى طلبات العملاء وردودهم](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html). يختلف الإصدار المتاح بين ا
+- كيف تتحقق من عدم خروج أي حركة DeepSeek من جهازك؟
+- **اقطع الشبكة وأرسل طلبًا: إن ظل النموذج المحلي يجيب فالاستدلال يجري على جهازك. ثم راقب الاتصالات المفتوحة أثناء عمله.**
+- اختبار دون اتصال: نزّل النموذج أولًا، ثم اقطع الشبكة وأرسل طلبًا.
+- macOS أو Linux: نفّذ lsof -i -nP | grep -i ollama أثناء الجلسة. يستمع Ollama افتراضيًا على localhost بالمنفذ 11434.
+- Windows: نفّذ netstat -ano وطابق معرّف العملية لبرنامج التشغيل.
+- فحص أطول: سجّل جلسة بـ Wireshark أو سجل جدار الحماية. تنزيل النماذج والتحقق من التحديثات منفصلان عن الاستدلال، فدوّن وقتهما.
+- شبكة الشركة: حجب نطاقات DeepSeek في DNS أو جدار الحماية يوقف الموقع وAPI على تلك الشبكة. ولا يشمل الأجهزة الشخصية ولا يُظهر ما سبق إرساله.
+- تقدّم تقييمات منشورة أرقامًا. ذكر المعهد الأمريكي NIST في سبتمبر 2025 [أن](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks) DeepSeek R1-0528 استجاب لنسبة 94% من الطلبات الخبيثة الصريحة عند استخدام أسلوب اختراق شائع، مقابل 8% للنماذج الأم
+- وفي المقابل، يمكن اختراق نماذج مفتوحة أخرى أيضًا، وكل نموذج يعكس بيانات تدريبه وضبطه. إذا استخدمت تقطير R1 للرياضيات أو المنطق أو البرمجة فاختبره على مهامك وأضف وسائل حماية خاصة بك قبل أن يتمكن غيرك من إرسال طلبات إليه.
+- الآلية مهمة. يقيّد GDPR نقل البيانات الشخصية الأوروبية إلى دول ثالثة دون ضمانات كافية. وإرسال الطلبات إلى API مستضاف في الصين نقل من هذا النوع. أما تشغيل الأوزان المفتوحة على خادم تتحكم فيه داخل الاتحاد الأوروبي دون وصول من خارجه فيتجنب النقل لأن البيانات تبقى في بيئة المعالجة لديك.
+- اختر من الدليل المرتّب نموذج DeepSeek-R1 المقطّر المناسب لبطاقتك (14B على 16 GB و32B على 24 GB). يبلغ حجم التنزيل في Ollama نحو 9 GB لنسخة 14B ونحو 20 GB لنسخة 32B.
+- الفرق الأوروبية التي تريد تجنب نقل البيانات إلى الصين ← استضف الأوزان المفتوحة على بنية تحتية تتحكم فيها
+- نعم، إذا كان النموذج يعمل محليًا فعلًا. ملفات الأوزان بيانات ولا ترسل شيئًا بنفسها؛ أبقِ الميزات السحابية في برنامج التشغيل معطّلة فلا تصل الطلبات ولا الردود إلى DeepSeek. ويمكنك التحقق بمراقبة الحركة الصادرة.
+- ماذا فعلت إيطاليا بشأن DeepSeek؟
+- أمرت Garante في 30 يناير 2025 بتقييد عاجل لمعالجة بيانات المستخدمين الإيطاليين، إذ رأت أن إجابات الشركة حول الجمع والتخزين غير كافية، وفتحت تحقيقًا.
+- أي الجهات الأوروبية اتخذت إجراءً بشأن DeepSeek؟
+- قيّدت Garante الإيطالية معالجة بيانات المستخدمين الإيطاليين (يناير 2025)، وطلبت DPC الأيرلندية معلومات، وقالت CNIL الفرنسية إنها ستستجوب الشركة، وأبلغت مفوضة برلين شركتي Apple وGoogle (يونيو 2025). كما قدّمت جمعيات مستهلكين شكاوى في بلجيكا والبرتغال. وهي تتعلق بالخدمة المستضافة لا بالأوزان المشغّلة 
+- ليس عبر الأوزان، فهي ملفات بيانات بلا شيفرة خاصة بها. الذي يمكنه الاتصال هو البرنامج الذي يحمّلها، فاستخدم برنامجًا موثوقًا وعطّل السحابة وتحقّق بقاعدة جدار حماية أو التقاط الحزم.
+- شغّل النموذج مع مراقبة الحركة الصادرة أو حجبها، واحتفظ بالالتقاط أو سجل جدار الحماية، ودوّن إصدار برنامج التشغيل وإعداداته، ووثّق مسار بيانات محليًا بالكامل.
+- هل يغيّر DeepSeek-V4 وV4.1 صورة الخصوصية؟
+- لا. DeepSeek-V4-Pro وV4.1-Flash أوزان مفتوحة بترخيص MIT، ومنطق البيانات في استضافتها ذاتيًا هو نفسه كما في R1. الفرق في العتاد: فبـ 552 مليار معامل أساسي أو أكثر ليست نماذج لوحدة GPU استهلاكية واحدة.
+- هل يمكنني استخدام DeepSeek V4.1 Flash دون إرسال بيانات إلى الصين؟
+- نعم. استضف الأوزان المرخّصة بـ MIT ذاتيًا على عتاد خوادم، أو استخدم مزوّدًا خارج الصين يقدّم النموذج وراجع منطقته وشروط بياناته. أما استدعاؤه عبر API الخاص بـ DeepSeek فيرسل الطلب إليها.
+- تذكر سياسة الخصوصية أن البيانات الشخصية تُعالج وتُخزّن في جمهورية الصين الشعبية دون تحديد مدن أو مراكز بيانات. أما النموذج الذي تشغّله بنفسك فيستخدم عتادك فقط.
+- هل تتدرب DeepSeek على محادثاتي؟
+- تقول سياسة الخصوصية إن المدخلات تُستخدم لتدريب النماذج وتحسينها وإن للمستخدم حق الرفض. راجع الإعداد في حسابك أو لا تُدخل نصوصًا حساسة في الخدمة المستضافة.
+- ما أحدث نموذج من DeepSeek؟
+- يذكر [سجل التغييرات](https://api-docs.deepseek.com/updates) لدى DeepSeek أن أحدث تحديثات النماذج هي DeepSeek-V4.1-Flash-1017 (17 أكتوبر 2026) وDeepSeek-V4-Pro-0813 (13 أغسطس 2026). ولا يعلن موعدًا للإصدار التالي.
+- [سياسة خصوصية DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [شروط المنصة المفتوحة لـ DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [سجل تغييرات DeepSeek API](https://api-docs.deepseek.com/updates)
+- [بطاقة نموذج DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [بطاقة نموذج DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [قرار Garante بتاريخ 30 يناير 2025](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [نظرة عامة على إجراءات الجهات بشأن DeepSeek](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [بلاغ برلين إلى Apple وGoogle](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [تقييم NIST CAISI لنماذج DeepSeek](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [تقييم Cisco لأمان DeepSeek R1](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [حماية البيانات في Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [نماذج DeepSeek في Amazon Bedrock](https://aws.amazon.com/bedrock/deepseek/)
+- [أسئلة Ollama الشائعة: تعطيل الميزات السحابية](https://docs.ollama.com/faq)
+- الوقائع: آخر تحديث لسياسة خصوصية DeepSeek في 10 فبراير 2026؛ تقييد Garante الإيطالية في يناير 2025؛ بلاغ برلين بموجب قانون الخدمات الرقمية في يونيو 2025. تحليل تحريري محايد.
+- تحديث في 2026-12-13: إصدارات DeepSeek الحالية، وطريق المزوّدين الخارجيين، وفحص حركة الشبكة، وتقييمات الأمان المنشورة.
+- 호스팅형 DeepSeek 앱은 사용자 데이터를 중국에 저장하며, 이는 실제 개인정보 우려입니다. 오픈 가중치를 직접 실행하면 국경 간 데이터 흐름이 완전히 사라집니다. 이 글은 두 가지 표면 — 호스팅 서비스와 오픈 가중치 — 을 공정하게 분석하고, 로컬 실행 시 무엇이 달라지는지와 양쪽의 솔직한 유의점을 다룹니다. (이후 DeepSeek는 MIT 라이선스로 더 새로운 오픈 가중치인 DeepSeek-V4.1-Flash와 DeepSeek-V4-Pro를 공개했습니다. R1 디스틸보다 훨씬 크므로 실제로 실행할 수 있는지는 하드웨어에 달
+- 호스팅형 DeepSeek는 데이터를 중국에 저장하고, 자체 호스팅한 오픈 가중치는 내 컴퓨터에서 실행됩니다. 두 방식의 차이와 유의점을 설명합니다.
+- **DeepSeek를 로컬에서 실행하면 중국으로의 데이터 전송이라는 핵심 문제가 해결됩니다. 실행 소프트웨어의 클라우드 기능이 꺼져 있으면 오픈 가중치는 내 컴퓨터에서 실행되고 프롬프트는 DeepSeek로 전송되지 않습니다.** 데이터 우려는 데이터를 중국에 저장하는 호스팅형 앱과 API에 있으며, 오픈 가중치 모델 자체에 있지 않습니다. 자체 호스팅은 모델을 서비스에서 분리하여 조사를 촉발한 국경 간 데이터 흐름을 제거합니다.
+- 이탈리아 Garante는 2025년 1월 DeepSeek의 데이터 처리를 제한했고, 다른 EU 국가에서도 정보 요청, 진정, 통지가 이어졌습니다
+- 중국으로 데이터를 보내지 않고 DeepSeek를 쓸 수 있습니까?
+- DeepSeek 트래픽이 내 컴퓨터 밖으로 나가지 않는지 어떻게 확인합니까?
+- 이탈리아 Garante는 2025년 1월 DeepSeek의 이탈리아 이용자 데이터 처리 제한을 명령했습니다. 다른 EU 국가에서는 당국의 정보 요청과 소비자 단체의 진정이 있었고, 베를린 개인정보보호 감독관은 Apple과 Google에 앱을 통지했습니다.
+- 실행 소프트웨어의 클라우드 기능이 꺼져 있으면 오픈 가중치 자체 호스팅은 국경 간 데이터 흐름을 만들지 않습니다. 아웃바운드 네트워크 트래픽을 모니터링해 확인할 수 있습니다.
+- 호스팅형 DeepSeek 앱/API와 자체 호스팅 오픈 가중치를 GDPR 관련 6개 항목으로 비교: 데이터 저장 위치, 국경 간 이전, EU 당국의 조치, 네트워크 텔레메트리, 외부 전송 없음의 검증 가능성, 이전 근거.
+- 오픈 가중치는 전혀 다른 대상입니다. DeepSeek-R1 디스틸은 모델 레지스트리에서 내려받아 자신의 하드웨어에서 Ollama나 LM Studio로 실행하는 파일입니다. 가중치 파일은 프로그램이 아니라 데이터이므로 스스로 연결을 열 수 없습니다. 이를 불러오는 소프트웨어는 가능하므로 그 소프트웨어를 확인합니다. 가중치의 문제는 데이터가 어디로 가느냐가 아니라 모델이 어떻게 동작하느냐이며 아래에서 다룹니다.
+- DeepSeek의 [개인정보처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)(최종 개정 2026년 2월 10일)은 중국에 등록 주소를 둔 Hangzhou DeepSeek Artificial Intelligence Co., Ltd.를 처리자로 명시하고, 개인정보를 중화인민공화국에서 직접 수집·처리·저장한다고 밝힙니다. 도시나 데이터센터는 언급하지 않습니다.
+- 같은 방침은 입력 내용을 모델 학습과 개선에 사용하며 이용자에게 거부권을 부여한다고 밝힙니다. 적용 대상은 DeepSeek 자체 앱과 사이트이며, 개발자가 API로 만든 앱은 별도 고지를 두지만 요청은 [오픈 플랫폼 약관](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)에 따라 DeepSeek에 전달됩니다.
+- 이탈리아 개인정보 감독기구 Garante는 2025년 1월 30일 이탈리아 이용자 데이터 처리에 대해 [긴급 제한을 명령했습니다](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477).
+- EU의 다른 지역에서는 아일랜드 DPC가 정보를 요청했고, 프랑스 CNIL은 회사에 질의하겠다고 밝혔으며, 벨기에와 포르투갈에서는 소비자 단체가 진정을 제기했습니다([개요](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)). 2025년 6월 베를린 개인정보보호 감독관은 디지털서비스법에 따라 [Apple과 Google에 앱을 통지했습니다](https://www.bankinfosecurity.com/berlin-regulator-order
+- GDPR에 따라 EU 개인정보를 중국으로 이전하려면 유효한 이전 근거와 적절한 보호조치가 필요하며, 당국은 이것이 갖춰졌는지 의문을 제기했습니다.
+- **클라우드 기능을 끈 상태로 DeepSeek 오픈 가중치 모델을 자체 호스팅하면 DeepSeek 서버가 관여하지 않으므로 프롬프트와 출력이 중국으로 전송되지 않습니다.** 데이터 흐름 문제는 이 변화 하나로 해결됩니다. 데이터를 국외에 저장하던 서비스가 빠지기 때문입니다.
+- 이 점은 믿고 넘길 필요가 없습니다. 네트워크를 모니터링하거나 차단한 상태로 모델을 실행해 세션 동안 아무것도 나가지 않는지 확인하십시오. Ollama에는 주의할 점이 있습니다. cloud 태그가 붙은 모델은 내 컴퓨터가 아니라 Ollama 서버에서 실행됩니다. 이를 배제하려면 OLLAMA_NO_CLOUD=1 또는 ~/.ollama/server.json의 "disable_ollama_cloud": true로 [클라우드 기능을 끄고](https://docs.ollama.com/faq) Ollama를 다시 시작하십시오.
+- 더 새로운 오픈 가중치에도 같은 데이터 논리가 적용됩니다. [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)(백본 파라미터 5,520억 개)와 [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)(1.6조 개)는 모두 MIT 라이선스입니다. 실질적 차이는 하드웨어입니다. 이 규모의 모델은 다중 GPU 서버나 매우 큰 메모리가 필요해 소비자용 그래픽카드 한 장으로는 어렵기 때
+- DeepSeek 오픈 가중치를 자체 호스팅하면 중국 기반 서비스가 데이터 경로에서 빠집니다. 클라우드 기능을 끄면 프롬프트는 내 컴퓨터에서 처리되며 네트워크 모니터링으로 확인할 수 있습니다.
+- 중국으로 데이터를 보내지 않고 DeepSeek를 쓸 수 있습니까?
+- **가능합니다. 오픈 가중치를 직접 실행하거나, 중국 밖의 사업자가 제공하는 DeepSeek 모델을 해당 사업자 약관에 따라 사용하면 됩니다. 데이터가 중국으로 가는 경로는 DeepSeek 자체 앱과 API입니다.**
+- DeepSeek 앱, 웹사이트, API: 개인정보처리방침에 따르면 입력은 중화인민공화국에서 처리·저장됩니다. DeepSeek에서 V4.1 Flash와 V4-Pro를 호출해도 마찬가지입니다.
+- 자체 호스팅: 프롬프트가 내 하드웨어에 남습니다. R1 디스틸은 GPU 한 장으로 실행되지만 V4.1 Flash와 V4-Pro는 서버급 장비가 필요합니다.
+- 제3자 사업자: 데이터는 해당 사업자에게 전달됩니다. 예를 들어 AWS는 [Amazon Bedrock에서 DeepSeek 모델을 제공](https://aws.amazon.com/bedrock/deepseek/)하며, [모델 제공사는 고객의 프롬프트와 응답에 접근할 수 없다고 문서에 밝힙니다](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html). 제공 버전은 사업자마다 다르므로 보내기 전에 모델 목록, 처리 리전, 데이터 약관을 확인하십시오.
+- DeepSeek 트래픽이 내 컴퓨터 밖으로 나가지 않는지 어떻게 확인합니까?
+- **네트워크를 끊고 프롬프트를 보내십시오. 로컬 모델이 계속 답하면 추론은 내 컴퓨터에서 이루어집니다. 그다음 실행 중의 연결을 관찰하십시오.**
+- 오프라인 테스트: 먼저 모델을 내려받고 네트워크를 끊은 뒤 프롬프트를 보냅니다.
+- macOS 또는 Linux: 세션 중에 lsof -i -nP | grep -i ollama를 실행합니다. Ollama는 기본적으로 localhost의 11434 포트를 사용합니다.
+- Windows: netstat -ano를 실행해 실행 프로그램의 프로세스 ID와 대조합니다.
+- 장시간 점검: Wireshark나 방화벽 로그로 한 세션을 기록합니다. 모델 다운로드와 업데이트 확인은 추론과 별개이므로 시각을 적어 둡니다.
+- 회사 네트워크: DNS나 방화벽에서 DeepSeek 도메인을 차단하면 해당 네트워크에서 웹사이트와 API가 막힙니다. 개인 기기는 대상이 아니며 이미 전송된 내용은 알 수 없습니다.
+- 공개된 평가에 수치가 있습니다. 미국 NIST는 2025년 9월, 흔한 탈옥 기법을 썼을 때 DeepSeek R1-0528이 명백히 악의적인 요청의 94%에 응답했고 미국 비교 모델은 8%였다고 [보고했습니다](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks). 또 DeepSeek 모델은 중국 공산당의 부정확한 서사를 4배 더 많이 되풀이했다고 밝혔습니다. Cisco가 주도한 초기 R
+- 반론도 있습니다. 다른 오픈 모델도 탈옥될 수 있고, 모든 모델은 학습 데이터와 튜닝을 반영합니다. R1 디스틸을 수학, 논리, 코딩에 쓴다면 자신의 작업으로 시험하고, 다른 사람이 프롬프트를 보낼 수 있게 하기 전에 자체 보호 장치를 추가하십시오.
+- 작동 방식이 중요합니다. GDPR은 적절한 보호조치 없이 EU 개인정보를 제3국으로 이전하는 것을 제한합니다. 중국에서 호스팅되는 API로 프롬프트를 보내는 것은 그런 이전입니다. EU 내에서 직접 관리하고 EU 밖에서 접근할 수 없는 서버에서 오픈 가중치를 실행하면 데이터가 처리 환경에 남아 이전을 피할 수 있습니다.
+- 순위 가이드에서 GPU에 맞는 DeepSeek-R1 디스틸을 고르십시오(16GB는 14B, 24GB는 32B). Ollama 다운로드 크기는 14B가 약 9GB, 32B가 약 20GB입니다.
+- 중국으로의 데이터 이전을 피하려는 EU 팀 → 직접 관리하는 인프라에서 오픈 가중치를 자체 호스팅
+- 네, 모델이 실제로 로컬에서 실행된다면 그렇습니다. 가중치 파일은 데이터라서 스스로 아무것도 보내지 않습니다. 실행 프로그램의 클라우드 기능을 꺼 두면 프롬프트와 출력이 DeepSeek에 전달되지 않습니다. 아웃바운드 트래픽을 모니터링해 확인할 수 있습니다.
+- 이탈리아는 DeepSeek에 어떤 조치를 했습니까?
+- Garante는 2025년 1월 30일 이탈리아 이용자 데이터 처리에 대한 긴급 제한을 명령했습니다. 수집과 저장에 관한 회사의 답변이 불충분하다고 보고 조사를 시작했습니다.
+- DeepSeek에 조치를 취한 EU 당국은 어디입니까?
+- 이탈리아 Garante가 이탈리아 이용자 데이터 처리를 제한했고(2025년 1월), 아일랜드 DPC가 정보를 요청했으며, 프랑스 CNIL은 회사에 질의하겠다고 밝혔고, 베를린 감독관은 Apple과 Google에 통지했습니다(2025년 6월). 벨기에와 포르투갈에서는 소비자 단체의 진정도 있었습니다. 대상은 호스팅 서비스이며 로컬 오픈 가중치가 아닙니다.
+- 가중치를 통해서는 아닙니다. 자체 코드가 없는 데이터 파일이기 때문입니다. 연결할 수 있는 것은 이를 불러오는 소프트웨어이므로 신뢰할 수 있는 것을 쓰고, 클라우드 기능을 끄고, 방화벽 규칙이나 패킷 캡처로 확인하십시오.
+- 아웃바운드 트래픽을 모니터링하거나 차단한 상태로 모델을 실행하고, 캡처나 방화벽 로그를 보관하며, 실행 프로그램의 버전과 설정을 기록하고, 로컬 전용 데이터 경로를 문서화하십시오.
+- DeepSeek-V4와 V4.1은 개인정보 구도를 바꿉니까?
+- 아닙니다. DeepSeek-V4-Pro와 V4.1-Flash는 MIT 라이선스의 오픈 가중치이며 자체 호스팅의 데이터 논리는 R1과 같습니다. 차이는 하드웨어입니다. 백본 파라미터가 5,520억 개 이상이므로 소비자용 GPU 한 장으로 실행하는 모델이 아닙니다.
+- 중국으로 데이터를 보내지 않고 DeepSeek V4.1 Flash를 쓸 수 있습니까?
+- 가능합니다. MIT 라이선스 가중치를 서버급 장비에서 자체 호스팅하거나, 이 모델을 제공하는 중국 밖 사업자를 이용하고 리전과 데이터 약관을 확인하십시오. DeepSeek 자체 API로 호출하면 요청이 DeepSeek에 전달됩니다.
+- 개인정보처리방침은 개인정보를 중화인민공화국에서 처리·저장한다고 밝힐 뿐 도시나 데이터센터는 명시하지 않습니다. 직접 실행하는 모델은 자신의 하드웨어만 사용합니다.
+- DeepSeek는 내 대화를 학습에 사용합니까?
+- 개인정보처리방침은 입력 내용을 모델 학습과 개선에 사용하며 이용자가 거부할 수 있다고 밝힙니다. 계정 설정을 확인하거나 호스팅 서비스에 민감한 내용을 입력하지 마십시오.
+- DeepSeek [변경 내역](https://api-docs.deepseek.com/updates)에는 가장 최근 모델 업데이트로 DeepSeek-V4.1-Flash-1017(2026년 10월 17일)과 DeepSeek-V4-Pro-0813(2026년 8월 13일)이 있습니다. 다음 버전 출시일은 공지되어 있지 않습니다.
+- [DeepSeek 개인정보처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- [DeepSeek 오픈 플랫폼 서비스 약관](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html)
+- [DeepSeek API 변경 내역](https://api-docs.deepseek.com/updates)
+- [DeepSeek-V4.1-Flash 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- [DeepSeek-V4-Pro 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [2025년 1월 30일 Garante 결정](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10098477)
+- [DeepSeek 관련 당국 조치 개요](https://ai-regulation.com/deepseek-one-year-later-regulatory-storm-global-surge/)
+- [베를린의 Apple·Google 통지](https://www.bankinfosecurity.com/berlin-regulator-orders-apple-google-to-remove-deepseek-a-28851)
+- [NIST CAISI의 DeepSeek 모델 평가](https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks)
+- [Cisco의 DeepSeek R1 보안 평가](https://blogs.cisco.com/security/evaluating-security-risk-in-deepseek-and-other-frontier-reasoning-models)
+- [Amazon Bedrock 데이터 보호](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
+- [Amazon Bedrock의 DeepSeek 모델](https://aws.amazon.com/bedrock/deepseek/)
+- [Ollama FAQ: 클라우드 기능 끄기](https://docs.ollama.com/faq)
+- 사실 관계: DeepSeek 개인정보처리방침 최종 개정 2026년 2월 10일, 이탈리아 Garante 제한 2025년 1월, 디지털서비스법에 따른 베를린 통지 2025년 6월. 중립적 편집 해설입니다.
+- 2026-12-13 업데이트: 현재 DeepSeek 버전, 제3자 사업자 이용 경로, 트래픽 점검 방법, 공개된 보안 평가를 추가했습니다.

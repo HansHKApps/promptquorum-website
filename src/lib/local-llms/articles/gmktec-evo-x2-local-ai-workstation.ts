@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -193,13 +193,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: 'Specifications, memory and storage variants, ports, warranty and the US prices read on 2026-11-14.' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: '128 GB / 1 TB variant, $3,649 Amazon price, $1,500 gap to 64 GB, 96 GB GPU allocation.' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: 'April 2025 launch, CNY 14,999 price, early specification.' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: 'Review of the 64 GB unit: verdict, cooling and maintenance comments.' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: 'Report on GMKtec\'s own comparison against the DGX Spark.' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: 'Review headline only; the body did not load, so no figures are used.' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc) — Specifications, memory and storage variants, ports, warranty and the US prices read on 2026-11-14.',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html) — 128 GB / 1 TB variant, $3,649 Amazon price, $1,500 gap to 64 GB, 96 GB GPU allocation.',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html) — April 2025 launch, CNY 14,999 price, early specification.',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html) — Review of the 64 GB unit: verdict, cooling and maintenance comments.',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html) — Report on GMKtec\'s own comparison against the DGX Spark.',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) — Review headline only; the body did not load, so no figures are used.',
         ],
       },
     },
@@ -231,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -418,13 +418,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: 'Spezifikationen, Varianten bei Speicher und Massenspeicher, Anschlüsse, Garantie und die am 2026-11-14 gelesenen US-Preise.' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: 'Variante mit 128 GB / 1 TB, Amazon-Preis von 3.649 $, Abstand von 1.500 $ zu 64 GB, GPU-Zuweisung von 96 GB.' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: 'Markteinführung im April 2025, Preis von 14.999 CNY, frühe Spezifikation.' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: 'Test des Geräts mit 64 GB: Urteil sowie Anmerkungen zu Kühlung und Wartung.' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: 'Bericht über den eigenen Vergleich von GMKtec mit der DGX Spark.' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: 'Nur die Überschrift des Tests; der Text lud nicht, daher werden keine Werte verwendet.' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc) — Spezifikationen, Varianten bei Speicher und Massenspeicher, Anschlüsse, Garantie und die am 2026-11-14 gelesenen US-Preise.',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html) — Variante mit 128 GB / 1 TB, Amazon-Preis von 3.649 $, Abstand von 1.500 $ zu 64 GB, GPU-Zuweisung von 96 GB.',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html) — Markteinführung im April 2025, Preis von 14.999 CNY, frühe Spezifikation.',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html) — Test des Geräts mit 64 GB: Urteil sowie Anmerkungen zu Kühlung und Wartung.',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html) — Bericht über den eigenen Vergleich von GMKtec mit der DGX Spark.',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) — Nur die Überschrift des Tests; der Text lud nicht, daher werden keine Werte verwendet.',
         ],
       },
     },
@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -643,13 +643,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: 'Spécifications, variantes de mémoire et de stockage, ports, garantie et prix US relevés le 2026-11-14.' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: "Variante 128 Go / 1 To, prix Amazon de $3,649, écart de $1,500 avec le 64 Go, allocation de 96 Go au GPU." },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: "Lancement d'avril 2025, prix de CNY 14,999, spécifications initiales." },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: "Test de l'exemplaire 64 Go : verdict, remarques sur le refroidissement et la maintenance." },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: "Rapport sur la comparaison menée par GMKtec lui-même avec le DGX Spark." },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: "Titre du test uniquement ; le corps ne s'est pas chargé, aucun chiffre n'est donc utilisé." },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc) — Spécifications, variantes de mémoire et de stockage, ports, garantie et prix US relevés le 2026-11-14.',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html) — Variante 128 Go / 1 To, prix Amazon de $3,649, écart de $1,500 avec le 64 Go, allocation de 96 Go au GPU.',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html) — Lancement d\'avril 2025, prix de CNY 14,999, spécifications initiales.',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html) — Test de l\'exemplaire 64 Go : verdict, remarques sur le refroidissement et la maintenance.',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html) — Rapport sur la comparaison menée par GMKtec lui-même avec le DGX Spark.',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) — Titre du test uniquement ; le corps ne s\'est pas chargé, aucun chiffre n\'est donc utilisé.',
         ],
       },
     },
@@ -681,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -868,13 +868,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '情報源',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: '仕様、メモリとストレージの構成、ポート、保証、2026-11-14に確認した米国価格。' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: '128GB / 1TB構成、Amazon価格$3,649、64GBとの$1,500の差、96GBのGPU割り当て。' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: '2025年4月の発売、CNY 14,999の価格、初期の仕様。' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: '64GB機のレビュー: 評価、冷却とメンテナンスに関するコメント。' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: 'GMKtec自身によるDGX Sparkとの比較についての報道。' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: 'レビューの見出しのみ。本文が読み込めなかったため、数値は使用していません。' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc)：仕様、メモリとストレージの構成、ポート、保証、2026-11-14に確認した米国価格。',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html)：128GB / 1TB構成、Amazon価格$3,649、64GBとの$1,500の差、96GBのGPU割り当て。',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html)：2025年4月の発売、CNY 14,999の価格、初期の仕様。',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html)：64GB機のレビュー: 評価、冷却とメンテナンスに関するコメント。',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html)：GMKtec自身によるDGX Sparkとの比較についての報道。',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review)：レビューの見出しのみ。本文が読み込めなかったため、数値は使用していません。',
         ],
       },
     },
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -1092,13 +1092,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '来源',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: '规格、内存与存储变体、接口、保修，以及2026-11-14读取的美国价格。' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: '128 GB / 1 TB变体、$3,649的Amazon价格、与64 GB相差$1,500、96 GB的GPU分配。' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: '2025年4月发布、CNY 14,999的价格、早期规格。' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: '64 GB机型评测：结论、散热和维护方面的评论。' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: '关于GMKtec自己对比DGX Spark的报道。' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: '仅有评测标题；正文未能加载，因此不使用任何数据。' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc)：规格、内存与存储变体、接口、保修，以及2026-11-14读取的美国价格。',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html)：128 GB / 1 TB变体、$3,649的Amazon价格、与64 GB相差$1,500、96 GB的GPU分配。',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html)：2025年4月发布、CNY 14,999的价格、早期规格。',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html)：64 GB机型评测：结论、散热和维护方面的评论。',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html)：关于GMKtec自己对比DGX Spark的报道。',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review)：仅有评测标题；正文未能加载，因此不使用任何数据。',
         ],
       },
     },
@@ -1129,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -1316,13 +1316,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: 'Especificaciones, variantes de memoria y almacenamiento, puertos, garantía y los precios de EE. UU. leídos el 2026-11-14.' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: 'Variante de 128 GB / 1 TB, precio de $3,649 en Amazon, diferencia de $1,500 con el modelo de 64 GB, asignación de 96 GB a la GPU.' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: 'Lanzamiento de abril de 2025, precio de CNY 14,999, especificación inicial.' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: 'Reseña de la unidad de 64 GB: veredicto, comentarios sobre refrigeración y mantenimiento.' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: 'Informe sobre la comparación de la propia GMKtec con la DGX Spark.' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: 'Solo el titular de la reseña; el cuerpo no se cargó, así que no se usan cifras.' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc) — Especificaciones, variantes de memoria y almacenamiento, puertos, garantía y los precios de EE. UU. leídos el 2026-11-14.',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html) — Variante de 128 GB / 1 TB, precio de $3,649 en Amazon, diferencia de $1,500 con el modelo de 64 GB, asignación de 96 GB a la GPU.',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html) — Lanzamiento de abril de 2025, precio de CNY 14,999, especificación inicial.',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html) — Reseña de la unidad de 64 GB: veredicto, comentarios sobre refrigeración y mantenimiento.',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html) — Informe sobre la comparación de la propia GMKtec con la DGX Spark.',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) — Solo el titular de la reseña; el cuerpo no se cargó, así que no se usan cifras.',
         ],
       },
     },
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -1541,13 +1541,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: 'Especificações, variantes de memória e armazenamento, portas, garantia e os preços dos EUA lidos em 2026-11-14.' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: 'Variante de 128 GB / 1 TB, preço de $3,649 na Amazon, diferença de $1,500 para 64 GB, alocação de 96 GB para a GPU.' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: 'Lançamento de abril de 2025, preço de CNY 14,999, especificação inicial.' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: 'Análise da unidade de 64 GB: veredito, comentários sobre refrigeração e manutenção.' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: 'Relato sobre a comparação feita pela própria GMKtec contra o DGX Spark.' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: 'Apenas o título da análise; o corpo não carregou, então nenhum número é usado.' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc) — Especificações, variantes de memória e armazenamento, portas, garantia e os preços dos EUA lidos em 2026-11-14.',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html) — Variante de 128 GB / 1 TB, preço de $3,649 na Amazon, diferença de $1,500 para 64 GB, alocação de 96 GB para a GPU.',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html) — Lançamento de abril de 2025, preço de CNY 14,999, especificação inicial.',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html) — Análise da unidade de 64 GB: veredito, comentários sobre refrigeração e manutenção.',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html) — Relato sobre a comparação feita pela própria GMKtec contra o DGX Spark.',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) — Apenas o título da análise; o corpo não carregou, então nenhum número é usado.',
         ],
       },
     },
@@ -1579,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -1766,13 +1766,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: 'المواصفات ونسخ الذاكرة والتخزين والمنافذ والضمان والأسعار الأمريكية المقروءة في 2026-11-14.' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: 'نسخة 128 GB / 1 TB وسعر Amazon البالغ $3,649 والفارق البالغ $1,500 عن 64 GB وتخصيص 96 GB للرسومات.' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: 'إطلاق أبريل 2025 وسعر CNY 14,999 والمواصفات المبكرة.' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: 'مراجعة وحدة 64 GB: الحكم وملاحظات التبريد والصيانة.' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: 'تقرير عن مقارنة GMKtec الخاصة مع DGX Spark.' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: 'عنوان المراجعة فقط؛ لم يُحمَّل المتن، فلا تُستخدم أي أرقام منه.' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc) — المواصفات ونسخ الذاكرة والتخزين والمنافذ والضمان والأسعار الأمريكية المقروءة في 2026-11-14.',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html) — نسخة 128 GB / 1 TB وسعر Amazon البالغ $3,649 والفارق البالغ $1,500 عن 64 GB وتخصيص 96 GB للرسومات.',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html) — إطلاق أبريل 2025 وسعر CNY 14,999 والمواصفات المبكرة.',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html) — مراجعة وحدة 64 GB: الحكم وملاحظات التبريد والصيانة.',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html) — تقرير عن مقارنة GMKtec الخاصة مع DGX Spark.',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) — عنوان المراجعة فقط؛ لم يُحمَّل المتن، فلا تُستخدم أي أرقام منه.',
         ],
       },
     },
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'GMKtec EVO-X2',
@@ -1990,13 +1990,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc', title: 'GMKtec EVO-X2 — Official Product Page', description: '사양, 메모리 및 저장 장치 변종, 포트, 보증, 2026-11-14에 확인한 미국 가격.' },
-          { url: 'https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html', title: 'Notebookcheck: GMKtec releases cheaper Strix Halo desktop', description: '128GB / 1TB 변종, Amazon 가격 $3,649, 64GB와의 $1,500 차이, 96GB GPU 할당.' },
-          { url: 'https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html', title: 'Notebookcheck: EVO-X2 launches with a hefty price tag', description: '2025년 4월 출시, CNY 14,999 가격, 초기 사양.' },
-          { url: 'https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html', title: 'Notebookcheck: GMKtec EVO-X2 review', description: '64GB 기기 리뷰: 평가, 냉각 및 유지 보수 관련 의견.' },
-          { url: 'https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html', title: 'Notebookcheck: DGX Spark vs. EVO-X2', description: 'GMKtec이 직접 진행한 DGX Spark 비교에 대한 보도.' },
-          { url: 'https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review', title: 'Tom\'s Hardware: GMKtec Evo X2 review', description: '리뷰 헤드라인만 확인되었고 본문이 불러와지지 않아 수치는 사용하지 않았습니다.' },
+        items: [
+          '[GMKtec EVO-X2 — Official Product Page](https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc) — 사양, 메모리 및 저장 장치 변종, 포트, 보증, 2026-11-14에 확인한 미국 가격.',
+          '[Notebookcheck: GMKtec releases cheaper Strix Halo desktop](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html) — 128GB / 1TB 변종, Amazon 가격 $3,649, 64GB와의 $1,500 차이, 96GB GPU 할당.',
+          '[Notebookcheck: EVO-X2 launches with a hefty price tag](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html) — 2025년 4월 출시, CNY 14,999 가격, 초기 사양.',
+          '[Notebookcheck: GMKtec EVO-X2 review](https://www.notebookcheck.net/AMD-Strix-Halo-in-the-GMKtec-EVO-X2-Powerful-mini-PC-with-AMD-Ryzen-AI-Max-395-and-Radeon-8060S-reviewed.1102641.0.html) — 64GB 기기 리뷰: 평가, 냉각 및 유지 보수 관련 의견.',
+          '[Notebookcheck: DGX Spark vs. EVO-X2](https://www.notebookcheck.net/Nvidia-DGX-Spark-vs-AMD-Strix-Halo-4-000-AI-supercomputer-challenged-by-2-199-mini-PC-with-better-real-time-performance.1159829.0.html) — GMKtec이 직접 진행한 DGX Spark 비교에 대한 보도.',
+          '[Tom\'s Hardware: GMKtec Evo X2 review](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) — 리뷰 헤드라인만 확인되었고 본문이 불러와지지 않아 수치는 사용하지 않았습니다.',
         ],
       },
     },

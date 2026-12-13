@@ -1,10 +1,12 @@
 // Photoview Review: Self-Hosted Photo Gallery with Local Face Recognition
 // Slug: photoview-review
+// Refreshed 2026-12-13: README, compose example, project website, Releases API, commits, Docker Hub tags, go.mod, PeoplePage code. Last upstream
+// update 2026-12-11 (latest master commit). Demo moved to the community-hosted instance named in the README; photos.qpqp.dk returned 404.
 // Companion to: photoprism-review, immich-review, facet-review
-// Sources (all checked 2026-10-30, no hands-on testing): photoview.github.io (home), the photoview/photoview GitHub repository (README, GitHub API,
+// Original sources (2026-10-30, no hands-on testing): photoview.github.io (home), the photoview/photoview GitHub repository (README, GitHub API,
 // Releases API, api/go.mod, api/scanner/face_detection/face_detector_impl.go, api/utils/environment_variables.go, api/data/models listing,
 // docker-compose example/example.env, ui/package.json and ui/src/components/mapbox) and the Docker Hub tag list for photoview/photoview.
-// Last upstream update: 2026-10-29 (GitHub pushed_at / latest master commit; Docker Hub latest + 2.4.0 tags pushed the same day). Newest tagged release:
+// Earlier upstream state: 2026-10-29 (GitHub pushed_at / latest master commit; Docker Hub latest + 2.4.0 tags pushed the same day). Newest tagged release:
 // 2.4.0, published 2024-06-23, no release assets. NOT stale (3-month rule). No privacy policy page found on the website or in the README.
 // No prices exist (free, AGPL-3.0), so no per-storefront currency research applies to the translations.
 
@@ -16,21 +18,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-en.webp',
     title: 'Photoview Review: Self-Hosted Photo Gallery with Local Face Recognition',
     seoTitle: 'Photoview Review: Self-Hosted Gallery, Face Recognition',
     intro:
-      'Photoview is a free, open-source photo gallery for self-hosted personal servers: you point it at a folder, it scans the pictures and videos, and you browse them in a web browser. Its one AI feature is face recognition that groups photos of the same person. This review is based on the project\'s website, README and GitHub repository, checked on 30 October 2026; PromptQuorum has not tested the software hands-on.',
+      'Photoview is a free, open-source photo gallery for self-hosted personal servers: you point it at a folder, it scans the pictures and videos, and you browse them in a web browser. Its one AI feature is face recognition that groups photos of the same person. This review is based on the project\'s website, README and GitHub repository; PromptQuorum has not tested the software hands-on.',
     metaDescription:
       'Photoview review: a free, open-source photo gallery for your own server with face recognition that runs on that server. Docker setup, what is untested.',
     twitterDescription:
       'Photoview review: a self-hosted photo gallery with local face recognition, free under AGPL-3.0. What the sources confirm and what they leave open.',
     audience:
       'Self-hosters and photographers who keep pictures in folders on their own server and want to know what the sources confirm, what the project only claims and what it costs.',
-    readTime: '6 min read',
+    readTime: '7 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'Photoview review',
@@ -41,6 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'photoview docker compose',
       'self-hosted google photos alternative',
       'photoview raw photos',
+      'photoview demo',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -57,7 +60,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Thumbnails are generated in advance so large libraries stay quick to browse.',
           'Hardware acceleration for video is optional.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -93,16 +96,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the last tagged release is 2.4.0 from 23 June 2024, but the master branch received commits on 29 October 2026 and Docker Hub tags were rebuilt that day, so no stale-project warning applies.',
+          'Maintenance: the last tagged release is 2.4.0 from 23 June 2024, but the master branch received commits on 11 December 2026 and Docker Hub tags were rebuilt on 10 December 2026, so no stale-project warning applies.',
           'Setup: Docker Compose with a database and an environment file; no desktop installer or app-store app is listed.',
           'AI: one feature, face recognition; the README and website list no labelling or semantic search.',
           'Cost: free under AGPL-3.0; no paid edition appears in the README or on the website.',
-          'Reach: browser interface only; no mobile app is listed.',
+          'Reach: browser interface; the official iOS app is no longer maintained or on the App Store, according to the project website.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the project\'s website, README and GitHub repository, checked on 30 October 2026. PromptQuorum has not installed Photoview, so face-recognition accuracy, speed and resource use are not assessed.',
+            text: 'This review is based on the project\'s website, README and GitHub repository. PromptQuorum has not installed Photoview, so face-recognition accuracy, speed and resource use are not assessed.',
           },
         ],
       },
@@ -118,7 +121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Get It',
         content: [
-          '**Photoview is a server you install yourself; the documented route is Docker Compose, and there is no desktop or phone installer.**',
+          '**Photoview is a server you install yourself; the documented route is Docker Compose, with no desktop installer and no maintained official phone app.**',
         ],
         columns: ['Option', 'How to get it'],
         rows: [
@@ -128,9 +131,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Website', 'How to get it': '[photoview.github.io](https://photoview.github.io/)' },
           { 'Option': 'Privacy policy', 'How to get it': 'No privacy policy page was found on the website or in the README' },
           { 'Option': 'Source code', 'How to get it': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { 'Option': 'Public demo', 'How to get it': '[photos.qpqp.dk](https://photos.qpqp.dk/) with the login shown in the README' },
+          { 'Option': 'Public demo', 'How to get it': 'Community-run, not by maintainers: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)' },
         ],
-        note: 'Version reviewed: release 2.4.0, published on 23 June 2024, the newest tagged release; GitHub lists no downloadable files for it. The master branch had commits through 29 October 2026, and the latest and 2.4.0 tags on [Docker Hub](https://hub.docker.com/r/photoview/photoview) were last pushed that day. A terminal and Docker are required.',
+        note: 'Version reviewed: release 2.4.0, published on 23 June 2024, the newest tagged release; GitHub lists no downloadable files for it. The master branch had commits through 11 December 2026, and the latest and 2.4.0 tags on [Docker Hub](https://hub.docker.com/r/photoview/photoview) were last pushed on 10 December 2026. A terminal and Docker are required.',
       },
       requirements: {
         id: 'requirements',
@@ -183,6 +186,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sharing.** Albums and single items can be shared with a public link, optionally password-protected.',
           '**Maps.** Photos with GPS coordinates in their EXIF data can be shown on a map; per the example config this needs a free Mapbox access token that you create.',
           '**Access control.** Media files are protected by a cookie token, passwords are hashed and the API uses a strict CORS policy, according to the README.',
+          '**Your files.** The example compose file mounts the media folder read-only, and thumbnails go to a separate cache folder.',
+          '**Formats and hardware.** Per the project website, Darktable converts RAW images, FFmpeg converts videos for the web, and Photoview also runs on ARM devices such as the Raspberry Pi.',
+          '**Rescans.** A periodic scan interval can be set so that new files are picked up without a manual scan.',
         ],
       },
       aiFeatures: {
@@ -196,6 +202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Model files.** Three dlib model files for face detection, landmarks and recognition sit in the repository\'s data/models folder, and their path is configurable.',
           '**Where it runs.** The [face-detection code](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) calls the local library directly, with no network request in the files we read.',
           '**Switching off.** Setting PHOTOVIEW_DISABLE_FACE_RECOGNITION to 1 skips the feature.',
+          '**Correcting results.** The [People page code](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) includes dialogs to name a person, merge face groups and move or detach single faces.',
         ],
         note: 'These are statements from the README and code; PromptQuorum did not time or test the recognition.',
       },
@@ -230,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Release gap.** The newest tagged release dates from June 2024 and master has moved on; how far it differs from 2.4.0 was not compared, and the README says PostgreSQL 18 is the recommended version for the next release.',
           '**Mapbox data flow.** What the map feature sends to Mapbox, and Mapbox\'s terms for the free token, were not checked.',
           '**Resource use.** No RAM or CPU figures are published, and real usage was not measured.',
-          '**Phone experience.** No mobile app is listed; how the browser interface behaves on phones was not tested.',
+          '**Phone experience.** The project website says the official iOS app is no longer maintained or available; how the browser interface behaves on phones was not tested.',
         ],
       },
       vsAlternatives: {
@@ -238,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competitors and Alternatives',
         content: [
-          'Three photo-library tools in the directory also recognize faces; they differ in how much else they add.',
+          'Three photo-library tools in the directory also recognize faces; they differ in how much else they add. The README itself names other self-hosted galleries: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee).',
         ],
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
@@ -268,6 +275,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Where can I get help?',
             a: 'The README points to a [Discord server](https://discord.gg/jQ392948u9) for setup and development questions, and the project does not support Portainer or other layers on top of Docker Compose.',
           },
+          {
+            q: 'Is there a Photoview demo?',
+            a: 'Yes. The README links a community-hosted demo at [photoview.demo.simafri.com](https://photoview.demo.simafri.com) with user demo and password demo1234. The maintainers do not run it or vouch for its security, and it resets nightly.',
+          },
+          {
+            q: 'How do I install Photoview with Docker?',
+            a: 'Copy the files from the [compose example folder](https://github.com/photoview/photoview/tree/master/docker-compose%20example), set your media path and database passwords, then run make all. A minimal compose file is also provided, and the Makefile has backup and update targets.',
+          },
+          {
+            q: 'Is there a Photoview mobile app?',
+            a: 'The project website says the official iOS app is no longer maintained or available on the App Store; its [source code](https://github.com/photoview/photoview-ios) is still on GitHub. No Android app is listed, so phones use the browser.',
+          },
+          {
+            q: 'How do I add new photos?',
+            a: 'Put files into the media folder on the server, for example through a Samba or FTP file share or from a Nextcloud folder, as the project website describes. A rescan then picks them up.',
+          },
+          {
+            q: 'Which face recognition library does Photoview use?',
+            a: 'It uses go-face, a Go wrapper for dlib, with three dlib model files from the repository. The dependency is pinned to a go-face commit from June 2021.',
+          },
         ],
       },
       verdict: {
@@ -280,11 +307,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Photoview website](https://photoview.github.io/) — feature overview, checked 30 October 2026.',
-          '[Photoview README](https://github.com/photoview/photoview) — features, platforms, databases, setup and security notes, checked 30 October 2026.',
+          '[Photoview website](https://photoview.github.io/) — feature overview.',
+          '[Photoview README](https://github.com/photoview/photoview) — features, platforms, databases, setup and security notes.',
           '[Photoview releases](https://github.com/photoview/photoview/releases) — release 2.4.0, published 23 June 2024.',
-          '[Photoview face-detection code](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — recognition library and environment settings, checked 30 October 2026.',
-          '[Photoview on Docker Hub](https://hub.docker.com/r/photoview/photoview) — image tags, checked 30 October 2026.',
+          '[Photoview face-detection code](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — recognition library and environment settings.',
+          '[Photoview on Docker Hub](https://hub.docker.com/r/photoview/photoview) — image tags.',
+          '[Photoview Docker documentation](https://photoview.github.io/en/docs/installation-docker) — compose setup, volumes and updating.',
+          '[Photoview compose example](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — read-only media mount, database services and backup targets.',
+          '[Photoview People page code](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — naming, merging and moving faces.',
         ],
       },
       relatedReading: {
@@ -306,7 +336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/photoview-review',
       inLanguage: 'en',
       datePublished: '2026-10-30',
-      dateModified: '2026-10-30',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -334,21 +364,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-de.webp',
     title: 'Photoview-Rezension: Selbst gehostete Fotogalerie mit lokaler Gesichtserkennung',
     seoTitle: 'Photoview-Rezension: Fotogalerie mit Gesichtserkennung',
     intro:
-      'Photoview ist eine kostenlose Open-Source-Fotogalerie für selbst gehostete private Server: Sie verweisen auf einen Ordner, die Software scannt Bilder und Videos, und Sie durchsuchen sie im Webbrowser. Die einzige KI-Funktion ist die Gesichtserkennung, die Fotos derselben Person gruppiert. Diese Rezension stützt sich auf Website, README und GitHub-Repository des Projekts, geprüft am 30. Oktober 2026; PromptQuorum hat die Software nicht selbst getestet.',
+      'Photoview ist eine kostenlose Open-Source-Fotogalerie für selbst gehostete private Server: Sie verweisen auf einen Ordner, die Software scannt Bilder und Videos, und Sie durchsuchen sie im Webbrowser. Als Bildverwaltung mit Gesichtserkennung bietet sie genau eine KI-Funktion, die die Fotos derselben Person gruppiert. Diese Rezension stützt sich auf Website, README und GitHub-Repository des Projekts; PromptQuorum hat die Software nicht selbst getestet.',
     metaDescription:
       'Photoview-Rezension: kostenlose Open-Source-Fotogalerie für den eigenen Server mit lokaler Gesichtserkennung. Docker-Setup und Ungetestetes.',
     twitterDescription:
       'Photoview-Rezension: selbst gehostete Fotogalerie mit lokaler Gesichtserkennung, kostenlos unter AGPL-3.0. Was die Quellen bestätigen und was offen bleibt.',
     audience:
       'Selbsthoster und Fotografen, die Bilder in Ordnern auf dem eigenen Server ablegen und wissen möchten, was die Quellen bestätigen, was das Projekt nur behauptet und was es kostet.',
-    readTime: '6 Min. Lesezeit',
+    readTime: '7 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'Photoview Rezension',
@@ -359,6 +389,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'photoview docker compose',
       'google fotos alternative selbst hosten',
       'photoview raw fotos',
+      'bildverwaltung mit gesichtserkennung',
+      'fotoverwaltung mit gesichtserkennung',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -375,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vorschaubilder werden vorab erzeugt, damit große Bibliotheken schnell durchsuchbar bleiben.',
           'Die Hardwarebeschleunigung für Videos ist optional.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -411,16 +443,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Der letzte getaggte Release ist 2.4.0 vom 23. Juni 2024, doch der master-Branch erhielt am 29. Oktober 2026 Commits und die Docker-Hub-Tags wurden am selben Tag neu gebaut; eine Warnung vor einem veralteten Projekt entfällt.',
+          'Pflege: Der letzte getaggte Release ist 2.4.0 vom 23. Juni 2024, doch der master-Branch erhielt am 11. Dezember 2026 Commits und die Docker-Hub-Tags wurden am 10. Dezember 2026 neu gebaut; eine Warnung vor einem veralteten Projekt entfällt.',
           'Einrichtung: Docker Compose mit Datenbank und Umgebungsdatei; ein Desktop-Installer oder eine App-Store-App ist nicht aufgeführt.',
           'KI: eine Funktion, die Gesichtserkennung; README und Website nennen weder Verschlagwortung noch semantische Suche.',
           'Kosten: kostenlos unter AGPL-3.0; eine kostenpflichtige Edition erscheint weder im README noch auf der Website.',
-          'Zugang: nur Browseroberfläche; eine mobile App ist nicht aufgeführt.',
+          'Zugang: Browseroberfläche; laut Projektwebsite wird die offizielle iOS-App nicht mehr gepflegt und ist nicht mehr im App Store.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf Website, README und GitHub-Repository des Projekts, geprüft am 30. Oktober 2026. PromptQuorum hat Photoview nicht installiert; Genauigkeit, Geschwindigkeit und Ressourcenbedarf der Gesichtserkennung wurden daher nicht bewertet.',
+            text: 'Diese Rezension stützt sich auf Website, README und GitHub-Repository des Projekts. PromptQuorum hat Photoview nicht installiert; Genauigkeit, Geschwindigkeit und Ressourcenbedarf der Gesichtserkennung wurden daher nicht bewertet.',
           },
         ],
       },
@@ -436,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Bezugsquelle',
         content: [
-          '**Photoview ist ein Server, den Sie selbst installieren; der dokumentierte Weg ist Docker Compose, einen Desktop- oder Smartphone-Installer gibt es nicht.**',
+          '**Photoview ist ein Server, den Sie selbst installieren; der dokumentierte Weg ist Docker Compose, ohne Desktop-Installer und ohne gepflegte offizielle Smartphone-App.**',
         ],
         columns: ['Option', 'Bezug'],
         rows: [
@@ -446,9 +478,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Website', 'Bezug': '[photoview.github.io](https://photoview.github.io/)' },
           { 'Option': 'Datenschutzerklärung', 'Bezug': 'Auf der Website und im README wurde keine Datenschutzerklärung gefunden' },
           { 'Option': 'Quellcode', 'Bezug': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { 'Option': 'Öffentliche Demo', 'Bezug': '[photos.qpqp.dk](https://photos.qpqp.dk/) mit den im README genannten Zugangsdaten' },
+          { 'Option': 'Öffentliche Demo', 'Bezug': 'Von der Community, nicht vom Projekt: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)' },
         ],
-        note: 'Geprüfte Version: Release 2.4.0, veröffentlicht am 23. Juni 2024, der neueste getaggte Release; GitHub führt dafür keine herunterladbaren Dateien auf. Der master-Branch hatte Commits bis zum 29. Oktober 2026, und die Tags latest und 2.4.0 auf [Docker Hub](https://hub.docker.com/r/photoview/photoview) wurden an diesem Tag zuletzt aktualisiert. Ein Terminal und Docker sind erforderlich.',
+        note: 'Geprüfte Version: Release 2.4.0, veröffentlicht am 23. Juni 2024, der neueste getaggte Release; GitHub führt dafür keine herunterladbaren Dateien auf. Der master-Branch hatte Commits bis zum 11. Dezember 2026, und die Tags latest und 2.4.0 auf [Docker Hub](https://hub.docker.com/r/photoview/photoview) wurden zuletzt am 10. Dezember 2026 aktualisiert. Ein Terminal und Docker sind erforderlich.',
       },
       requirements: {
         id: 'requirements',
@@ -501,6 +533,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Teilen.** Alben und einzelne Medien lassen sich über einen öffentlichen Link teilen, wahlweise mit Passwortschutz.',
           '**Karten.** Fotos mit GPS-Koordinaten in den EXIF-Daten können auf einer Karte angezeigt werden; laut Beispielkonfiguration braucht das ein kostenloses Mapbox-Zugriffstoken, das Sie selbst erstellen.',
           '**Zugriffsschutz.** Mediendateien sind laut README durch ein Cookie-Token geschützt, Passwörter werden gehasht und die API nutzt eine strikte CORS-Richtlinie.',
+          '**Ihre Dateien.** Die Beispiel-Compose-Datei bindet den Medienordner nur lesend ein, Vorschaubilder landen in einem separaten Cache-Ordner.',
+          '**Formate und Hardware.** Laut Projektwebsite wandelt Darktable RAW-Bilder um, FFmpeg bereitet Videos fürs Web auf, und Photoview läuft auch auf ARM-Geräten wie dem Raspberry Pi.',
+          '**Erneutes Scannen.** Ein Intervall für regelmäßige Scans lässt sich einstellen, damit neue Dateien ohne manuellen Scan erscheinen.',
         ],
       },
       aiFeatures: {
@@ -514,6 +549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelldateien.** Drei dlib-Modelldateien für Gesichtserkennung, Landmarken und Wiedererkennung liegen im Ordner data/models des Repositorys, ihr Pfad ist konfigurierbar.',
           '**Wo sie läuft.** Der [Code zur Gesichtserkennung](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) ruft die lokale Bibliothek direkt auf; in den gelesenen Dateien gibt es keine Netzwerkanfrage.',
           '**Abschalten.** Wird PHOTOVIEW_DISABLE_FACE_RECOGNITION auf 1 gesetzt, entfällt die Funktion.',
+          '**Ergebnisse korrigieren.** Der [Code der Personen-Seite](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) enthält Dialoge, um Personen zu benennen, Gesichtergruppen zusammenzuführen und einzelne Gesichter zu verschieben oder abzutrennen.',
         ],
         note: 'Das sind Angaben aus README und Code; PromptQuorum hat die Erkennung weder zeitlich gemessen noch getestet.',
       },
@@ -548,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Abstand zum Release.** Der neueste getaggte Release stammt aus dem Juni 2024, master ist weitergezogen; wie stark er von 2.4.0 abweicht, wurde nicht verglichen, und laut README ist PostgreSQL 18 die empfohlene Version für den nächsten Release.',
           '**Datenfluss zu Mapbox.** Was die Kartenfunktion an Mapbox sendet und welche Bedingungen Mapbox für das kostenlose Token stellt, wurde nicht geprüft.',
           '**Ressourcenbedarf.** Es gibt keine veröffentlichten RAM- oder CPU-Werte, und die tatsächliche Nutzung wurde nicht gemessen.',
-          '**Smartphone-Nutzung.** Eine mobile App ist nicht aufgeführt; wie sich die Browseroberfläche auf Smartphones verhält, wurde nicht getestet.',
+          '**Smartphone-Nutzung.** Laut Projektwebsite wird die offizielle iOS-App nicht mehr gepflegt oder angeboten; wie sich die Browseroberfläche auf Smartphones verhält, wurde nicht getestet.',
         ],
       },
       vsAlternatives: {
@@ -556,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Wettbewerber und Alternativen',
         content: [
-          'Drei Foto-Bibliotheken im Verzeichnis erkennen ebenfalls Gesichter; sie unterscheiden sich darin, was sie darüber hinaus bieten.',
+          'Drei Foto-Bibliotheken im Verzeichnis erkennen ebenfalls Gesichter; sie unterscheiden sich darin, was sie darüber hinaus bieten. Das README selbst nennt weitere selbst gehostete Galerien: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee).',
         ],
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
@@ -586,6 +622,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wo bekomme ich Hilfe?',
             a: 'Das README verweist für Fragen zu Einrichtung und Entwicklung auf einen [Discord-Server](https://discord.gg/jQ392948u9); Portainer oder andere Schichten über Docker Compose unterstützt das Projekt nicht.',
           },
+          {
+            q: 'Gibt es eine Photoview-Demo?',
+            a: 'Ja. Das README verlinkt eine von der Community betriebene Demo unter [photoview.demo.simafri.com](https://photoview.demo.simafri.com) mit Benutzer demo und Passwort demo1234. Die Maintainer betreiben sie nicht und garantieren keine Sicherheit; sie wird jede Nacht zurückgesetzt.',
+          },
+          {
+            q: 'Wie installiere ich Photoview mit Docker?',
+            a: 'Kopieren Sie die Dateien aus dem [Compose-Beispielordner](https://github.com/photoview/photoview/tree/master/docker-compose%20example), setzen Sie Medienpfad und Datenbankpasswörter und führen Sie make all aus. Es gibt auch eine minimale Compose-Datei, und das Makefile hat Ziele für Backup und Update.',
+          },
+          {
+            q: 'Gibt es eine Photoview-App fürs Smartphone?',
+            a: 'Laut Projektwebsite wird die offizielle iOS-App nicht mehr gepflegt und ist nicht mehr im App Store; der [Quellcode](https://github.com/photoview/photoview-ios) liegt weiter auf GitHub. Eine Android-App ist nicht aufgeführt, Smartphones nutzen also den Browser.',
+          },
+          {
+            q: 'Wie füge ich neue Fotos hinzu?',
+            a: 'Legen Sie Dateien in den Medienordner auf dem Server, zum Beispiel über eine Samba- oder FTP-Freigabe oder aus einem Nextcloud-Ordner, wie es die Projektwebsite beschreibt. Ein erneuter Scan nimmt sie auf.',
+          },
+          {
+            q: 'Welche Bibliothek zur Gesichtserkennung nutzt Photoview?',
+            a: 'Photoview nutzt go-face, einen Go-Wrapper für dlib, mit drei dlib-Modelldateien aus dem Repository. Die Abhängigkeit ist auf einen go-face-Stand vom Juni 2021 festgelegt.',
+          },
         ],
       },
       verdict: {
@@ -598,11 +654,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Photoview-Website](https://photoview.github.io/) — Funktionsübersicht, geprüft am 30. Oktober 2026.',
-          '[Photoview-README](https://github.com/photoview/photoview) — Funktionen, Plattformen, Datenbanken, Einrichtung und Sicherheitshinweise, geprüft am 30. Oktober 2026.',
+          '[Photoview-Website](https://photoview.github.io/) — Funktionsübersicht.',
+          '[Photoview-README](https://github.com/photoview/photoview) — Funktionen, Plattformen, Datenbanken, Einrichtung und Sicherheitshinweise.',
           '[Photoview-Releases](https://github.com/photoview/photoview/releases) — Release 2.4.0, veröffentlicht am 23. Juni 2024.',
-          '[Photoview-Code zur Gesichtserkennung](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — Erkennungsbibliothek und Umgebungseinstellungen, geprüft am 30. Oktober 2026.',
-          '[Photoview auf Docker Hub](https://hub.docker.com/r/photoview/photoview) — Image-Tags, geprüft am 30. Oktober 2026.',
+          '[Photoview-Code zur Gesichtserkennung](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — Erkennungsbibliothek und Umgebungseinstellungen.',
+          '[Photoview auf Docker Hub](https://hub.docker.com/r/photoview/photoview) — Image-Tags.',
+          '[Photoview-Docker-Dokumentation](https://photoview.github.io/en/docs/installation-docker) — Compose-Einrichtung, Volumes und Aktualisierung.',
+          '[Photoview-Compose-Beispiel](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — schreibgeschützter Medien-Mount, Datenbankdienste und Backup-Ziele.',
+          '[Code der Photoview-Personen-Seite](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — Gesichter benennen, zusammenführen und verschieben.',
         ],
       },
       relatedReading: {
@@ -620,21 +679,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-es.webp',
     title: 'Reseña de Photoview: galería de fotos autoalojada con reconocimiento facial local',
     seoTitle: 'Reseña de Photoview: galería con reconocimiento facial',
     intro:
-      'Photoview es una galería de fotos gratuita y de código abierto para servidores personales autoalojados: la apuntas a una carpeta, escanea las imágenes y los vídeos y los exploras desde el navegador. Su única función de IA es un reconocimiento facial que agrupa las fotos de una misma persona. Esta reseña se basa en el sitio web, el README y el repositorio de GitHub del proyecto, consultados el 30 de octubre de 2026; PromptQuorum no ha probado el software en la práctica.',
+      'Photoview es una galería de fotos gratuita y de código abierto para servidores personales autoalojados: la apuntas a una carpeta, escanea las imágenes y los vídeos y los exploras desde el navegador. Su única función de IA es un reconocimiento facial que agrupa las fotos de una misma persona. Esta reseña se basa en el sitio web, el README y el repositorio de GitHub del proyecto; PromptQuorum no ha probado el software en la práctica.',
     metaDescription:
       'Reseña de Photoview: galería de fotos gratuita y de código abierto para tu servidor, con reconocimiento facial local. Docker y lo que no se probó.',
     twitterDescription:
       'Reseña de Photoview: galería de fotos autoalojada con reconocimiento facial local, gratuita con AGPL-3.0. Lo que confirman las fuentes y lo que queda abierto.',
     audience:
       'Autoalojadores y fotógrafos que guardan sus imágenes en carpetas de su propio servidor y quieren saber qué confirman las fuentes, qué solo afirma el proyecto y cuánto cuesta.',
-    readTime: '6 min de lectura',
+    readTime: '7 min de lectura',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'reseña Photoview',
@@ -661,7 +720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Las miniaturas se generan de antemano para que las bibliotecas grandes se exploren con rapidez.',
           'La aceleración por hardware para vídeo es opcional.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -697,16 +756,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la última versión etiquetada es la 2.4.0 del 23 de junio de 2024, pero la rama master recibió commits el 29 de octubre de 2026 y las etiquetas de Docker Hub se reconstruyeron ese día, así que no corresponde una advertencia de proyecto abandonado.',
+          'Mantenimiento: la última versión etiquetada es la 2.4.0 del 23 de junio de 2024, pero la rama master recibió commits el 11 de diciembre de 2026 y las etiquetas de Docker Hub se reconstruyeron el 10 de diciembre de 2026, así que no corresponde una advertencia de proyecto abandonado.',
           'Instalación: Docker Compose con una base de datos y un archivo de entorno; no figura instalador de escritorio ni app en una tienda.',
           'IA: una sola función, el reconocimiento facial; el README y el sitio web no mencionan etiquetado ni búsqueda semántica.',
           'Coste: gratuita con AGPL-3.0; ni el README ni el sitio web muestran una edición de pago.',
-          'Acceso: solo interfaz de navegador; no figura ninguna app móvil.',
+          'Acceso: interfaz de navegador; según el sitio web del proyecto, la app oficial de iOS ya no se mantiene ni está en la App Store.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, el README y el repositorio de GitHub del proyecto, consultados el 30 de octubre de 2026. PromptQuorum no ha instalado Photoview, así que no se evalúan la precisión, la velocidad ni el consumo de recursos del reconocimiento facial.',
+            text: 'Esta reseña se basa en el sitio web, el README y el repositorio de GitHub del proyecto. PromptQuorum no ha instalado Photoview, así que no se evalúan la precisión, la velocidad ni el consumo de recursos del reconocimiento facial.',
           },
         ],
       },
@@ -722,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Dónde conseguirlo',
         content: [
-          '**Photoview es un servidor que instalas tú mismo; la vía documentada es Docker Compose y no hay instalador de escritorio ni para el móvil.**',
+          '**Photoview es un servidor que instalas tú mismo; la vía documentada es Docker Compose, sin instalador de escritorio ni app móvil oficial mantenida.**',
         ],
         columns: ['Opción', 'Cómo conseguirlo'],
         rows: [
@@ -732,9 +791,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[photoview.github.io](https://photoview.github.io/)' },
           { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': 'No se encontró ninguna página de política de privacidad en el sitio web ni en el README' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { 'Opción': 'Demo pública', 'Cómo conseguirlo': '[photos.qpqp.dk](https://photos.qpqp.dk/) con el acceso indicado en el README' },
+          { 'Opción': 'Demo pública', 'Cómo conseguirlo': 'De la comunidad, no de los mantenedores: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)' },
         ],
-        note: 'Versión revisada: la 2.4.0, publicada el 23 de junio de 2024, la última versión etiquetada; GitHub no lista archivos descargables para ella. La rama master tuvo commits hasta el 29 de octubre de 2026, y las etiquetas latest y 2.4.0 en [Docker Hub](https://hub.docker.com/r/photoview/photoview) se actualizaron por última vez ese día. Hacen falta una terminal y Docker.',
+        note: 'Versión revisada: la 2.4.0, publicada el 23 de junio de 2024, la última versión etiquetada; GitHub no lista archivos descargables para ella. La rama master tuvo commits hasta el 11 de diciembre de 2026, y las etiquetas latest y 2.4.0 en [Docker Hub](https://hub.docker.com/r/photoview/photoview) se actualizaron por última vez el 10 de diciembre de 2026. Hacen falta una terminal y Docker.',
       },
       requirements: {
         id: 'requirements',
@@ -787,6 +846,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Compartir.** Los álbumes y los elementos sueltos se pueden compartir con un enlace público, opcionalmente protegido con contraseña.',
           '**Mapas.** Las fotos con coordenadas GPS en sus datos EXIF pueden mostrarse en un mapa; según la configuración de ejemplo, esto requiere un token de acceso de Mapbox gratuito que creas tú.',
           '**Control de acceso.** Según el README, los archivos multimedia están protegidos con un token en una cookie, las contraseñas se almacenan con hash y la API aplica una política CORS estricta.',
+          '**Tus archivos.** El archivo compose de ejemplo monta la carpeta de medios en solo lectura, y las miniaturas van a una carpeta de caché aparte.',
+          '**Formatos y hardware.** Según el sitio web del proyecto, Darktable convierte las imágenes RAW, FFmpeg adapta los vídeos para la web y Photoview también funciona en equipos ARM como la Raspberry Pi.',
+          '**Nuevos escaneos.** Se puede fijar un intervalo de escaneo periódico para que los archivos nuevos aparezcan sin lanzarlo a mano.',
         ],
       },
       aiFeatures: {
@@ -800,6 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Archivos de modelo.** Tres archivos de modelo de dlib para detección de rostros, puntos de referencia y reconocimiento están en la carpeta data/models del repositorio, y su ruta es configurable.',
           '**Dónde se ejecuta.** El [código de detección de rostros](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) llama directamente a la biblioteca local, sin ninguna petición de red en los archivos que leímos.',
           '**Desactivarlo.** Si se establece PHOTOVIEW_DISABLE_FACE_RECOGNITION en 1, la función se omite.',
+          '**Corregir resultados.** El [código de la página Personas](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) incluye diálogos para poner nombre a una persona, fusionar grupos de rostros y mover o separar rostros concretos.',
         ],
         note: 'Son afirmaciones del README y del código; PromptQuorum no midió los tiempos ni probó el reconocimiento.',
       },
@@ -834,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Distancia respecto a la versión.** La última versión etiquetada es de junio de 2024 y master ha avanzado; no se comparó cuánto difiere de la 2.4.0, y el README indica que PostgreSQL 18 será la versión recomendada para la próxima versión.',
           '**Flujo de datos hacia Mapbox.** No se comprobó qué envía la función de mapas a Mapbox ni qué condiciones aplica Mapbox al token gratuito.',
           '**Uso de recursos.** No hay cifras publicadas de RAM ni de CPU, y no se midió el uso real.',
-          '**Experiencia en el móvil.** No figura ninguna app móvil; no se probó cómo se comporta la interfaz de navegador en teléfonos.',
+          '**Uso en el móvil.** El sitio web del proyecto indica que la app oficial de iOS ya no se mantiene ni está disponible; no se ha probado cómo se comporta la interfaz web en el teléfono.',
         ],
       },
       vsAlternatives: {
@@ -842,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competidores y alternativas',
         content: [
-          'Otras tres herramientas de bibliotecas de fotos del directorio también reconocen rostros; se distinguen por lo que añaden.',
+          'Otras tres herramientas de bibliotecas de fotos del directorio también reconocen rostros; se distinguen por lo que añaden. El propio README cita otras galerías autoalojadas: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee).',
         ],
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
@@ -872,6 +935,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Dónde puedo obtener ayuda?',
             a: 'El README remite a un [servidor de Discord](https://discord.gg/jQ392948u9) para dudas de instalación y desarrollo, y el proyecto no da soporte a Portainer ni a otras capas sobre Docker Compose.',
           },
+          {
+            q: '¿Hay una demo de Photoview?',
+            a: 'Sí. El README enlaza una demo alojada por la comunidad en [photoview.demo.simafri.com](https://photoview.demo.simafri.com) con usuario demo y contraseña demo1234. Los mantenedores no la gestionan ni garantizan su seguridad, y se restablece cada noche.',
+          },
+          {
+            q: '¿Cómo instalo Photoview con Docker?',
+            a: 'Copia los archivos de la [carpeta de ejemplo de Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example), define la ruta de tus medios y las contraseñas de la base de datos y ejecuta make all. También hay un archivo compose mínimo, y el Makefile incluye tareas de copia de seguridad y actualización.',
+          },
+          {
+            q: '¿Tiene Photoview una app para móvil?',
+            a: 'Según el sitio web del proyecto, la app oficial de iOS ya no se mantiene ni está en la App Store; su [código fuente](https://github.com/photoview/photoview-ios) sigue en GitHub. No figura ninguna app de Android, así que en el teléfono se usa el navegador.',
+          },
+          {
+            q: '¿Cómo añado fotos nuevas?',
+            a: 'Copia los archivos a la carpeta de medios del servidor, por ejemplo mediante un recurso compartido Samba o FTP o desde una carpeta de Nextcloud, como describe el sitio web del proyecto. Un nuevo escaneo los incorpora.',
+          },
+          {
+            q: '¿Qué biblioteca de reconocimiento facial usa Photoview?',
+            a: 'Usa go-face, un envoltorio en Go para dlib, con tres archivos de modelo de dlib incluidos en el repositorio. La dependencia está fijada a una versión de go-face de junio de 2021.',
+          },
         ],
       },
       verdict: {
@@ -884,11 +967,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio web de Photoview](https://photoview.github.io/) — resumen de funciones, consultado el 30 de octubre de 2026.',
-          '[README de Photoview](https://github.com/photoview/photoview) — funciones, plataformas, bases de datos, instalación y notas de seguridad, consultado el 30 de octubre de 2026.',
+          '[Sitio web de Photoview](https://photoview.github.io/) — resumen de funciones.',
+          '[README de Photoview](https://github.com/photoview/photoview) — funciones, plataformas, bases de datos, instalación y notas de seguridad.',
           '[Versiones de Photoview](https://github.com/photoview/photoview/releases) — versión 2.4.0, publicada el 23 de junio de 2024.',
-          '[Código de detección de rostros de Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — biblioteca de reconocimiento y variables de entorno, consultado el 30 de octubre de 2026.',
-          '[Photoview en Docker Hub](https://hub.docker.com/r/photoview/photoview) — etiquetas de imagen, consultadas el 30 de octubre de 2026.',
+          '[Código de detección de rostros de Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — biblioteca de reconocimiento y variables de entorno.',
+          '[Photoview en Docker Hub](https://hub.docker.com/r/photoview/photoview) — etiquetas de imagen.',
+          '[Documentación de Docker de Photoview](https://photoview.github.io/en/docs/installation-docker) — configuración con Compose, volúmenes y actualización.',
+          '[Ejemplo de Compose de Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — montaje de medios en solo lectura, bases de datos y copias de seguridad.',
+          '[Código de la página Personas de Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — nombrar, fusionar y mover rostros.',
         ],
       },
       relatedReading: {
@@ -906,21 +992,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-fr.webp',
     title: 'Test de Photoview : galerie photo auto-hébergée avec reconnaissance faciale locale',
     seoTitle: 'Test de Photoview : galerie photo à reconnaissance faciale',
     intro:
-      'Photoview est une galerie photo gratuite et open source pour serveurs personnels auto-hébergés : vous la pointez vers un dossier, elle analyse les images et les vidéos, et vous les parcourez dans un navigateur web. Sa seule fonction d’IA est une reconnaissance faciale qui regroupe les photos d’une même personne. Ce test s’appuie sur le site web, le README et le dépôt GitHub du projet, consultés le 30 octobre 2026 ; PromptQuorum n’a pas essayé le logiciel en pratique.',
+      'Photoview est une galerie photo gratuite et open source pour serveurs personnels auto-hébergés : vous la pointez vers un dossier, elle analyse les images et les vidéos, et vous les parcourez dans un navigateur web. Sa seule fonction d’IA est une reconnaissance faciale qui regroupe les photos d’une même personne. Ce test s’appuie sur le site web, le README et le dépôt GitHub du projet ; PromptQuorum n’a pas essayé le logiciel en pratique.',
     metaDescription:
       'Test de Photoview : galerie photo gratuite et open source pour votre serveur, avec reconnaissance faciale locale. Docker et points non testés.',
     twitterDescription:
       'Test de Photoview : galerie photo auto-hébergée avec reconnaissance faciale locale, gratuite sous AGPL-3.0. Ce que confirment les sources et ce qui reste ouvert.',
     audience:
       'Auto-hébergeurs et photographes qui rangent leurs images dans des dossiers sur leur propre serveur et veulent savoir ce que les sources confirment, ce que le projet affirme seulement et ce que cela coûte.',
-    readTime: '6 min de lecture',
+    readTime: '7 min de lecture',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'test Photoview',
@@ -947,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les miniatures sont générées à l’avance pour que les grandes bibliothèques restent rapides à parcourir.',
           'L’accélération matérielle pour la vidéo est facultative.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -983,16 +1069,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la dernière version étiquetée est la 2.4.0 du 23 juin 2024, mais la branche master a reçu des commits le 29 octobre 2026 et les étiquettes Docker Hub ont été reconstruites ce jour-là ; aucun avertissement de projet abandonné ne s’applique.',
+          'Maintenance : la dernière version étiquetée est la 2.4.0 du 23 juin 2024, mais la branche master a reçu des commits le 11 décembre 2026 et les étiquettes Docker Hub ont été reconstruites le 10 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.',
           'Installation : Docker Compose avec une base de données et un fichier d’environnement ; aucun installateur de bureau ni application de magasin n’est indiqué.',
           'IA : une seule fonction, la reconnaissance faciale ; le README et le site web ne mentionnent ni étiquetage ni recherche sémantique.',
           'Coût : gratuit sous AGPL-3.0 ; aucune édition payante n’apparaît dans le README ni sur le site web.',
-          'Accès : interface de navigateur uniquement ; aucune application mobile n’est indiquée.',
+          'Accès : interface web ; selon le site du projet, l’application iOS officielle n’est plus maintenue ni proposée sur l’App Store.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s’appuie sur le site web, le README et le dépôt GitHub du projet, consultés le 30 octobre 2026. PromptQuorum n’a pas installé Photoview ; la précision, la vitesse et la consommation de ressources de la reconnaissance faciale ne sont donc pas évaluées.',
+            text: 'Ce test s’appuie sur le site web, le README et le dépôt GitHub du projet. PromptQuorum n’a pas installé Photoview ; la précision, la vitesse et la consommation de ressources de la reconnaissance faciale ne sont donc pas évaluées.',
           },
         ],
       },
@@ -1008,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Où l’obtenir',
         content: [
-          '**Photoview est un serveur que vous installez vous-même ; la voie documentée est Docker Compose, et il n’existe pas d’installateur de bureau ni pour téléphone.**',
+          '**Photoview est un serveur que vous installez vous-même ; la voie documentée est Docker Compose, sans installateur de bureau ni application mobile officielle maintenue.**',
         ],
         columns: ['Option', 'Comment l’obtenir'],
         rows: [
@@ -1018,9 +1104,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Site web', 'Comment l’obtenir': '[photoview.github.io](https://photoview.github.io/)' },
           { 'Option': 'Politique de confidentialité', 'Comment l’obtenir': 'Aucune page de politique de confidentialité n’a été trouvée sur le site web ni dans le README' },
           { 'Option': 'Code source', 'Comment l’obtenir': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { 'Option': 'Démo publique', 'Comment l’obtenir': '[photos.qpqp.dk](https://photos.qpqp.dk/) avec l’identifiant indiqué dans le README' },
+          { 'Option': 'Démo publique', 'Comment l’obtenir': 'Gérée par la communauté, pas par le projet : [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)' },
         ],
-        note: 'Version examinée : la 2.4.0, publiée le 23 juin 2024, la plus récente version étiquetée ; GitHub n’indique aucun fichier à télécharger pour elle. La branche master a reçu des commits jusqu’au 29 octobre 2026, et les étiquettes latest et 2.4.0 sur [Docker Hub](https://hub.docker.com/r/photoview/photoview) ont été mises à jour pour la dernière fois ce jour-là. Un terminal et Docker sont nécessaires.',
+        note: 'Version examinée : la 2.4.0, publiée le 23 juin 2024, la plus récente version étiquetée ; GitHub n’indique aucun fichier à télécharger pour elle. La branche master a reçu des commits jusqu’au 11 décembre 2026, et les étiquettes latest et 2.4.0 sur [Docker Hub](https://hub.docker.com/r/photoview/photoview) ont été mises à jour pour la dernière fois le 10 décembre 2026. Un terminal et Docker sont nécessaires.',
       },
       requirements: {
         id: 'requirements',
@@ -1073,6 +1159,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Partage.** Les albums et les éléments isolés peuvent être partagés par un lien public, éventuellement protégé par un mot de passe.',
           '**Cartes.** Les photos dont les données EXIF contiennent des coordonnées GPS peuvent s’afficher sur une carte ; d’après la configuration d’exemple, cela exige un jeton d’accès Mapbox gratuit que vous créez vous-même.',
           '**Contrôle d’accès.** Selon le README, les fichiers multimédias sont protégés par un jeton dans un cookie, les mots de passe sont hachés et l’API applique une politique CORS stricte.',
+          '**Vos fichiers.** Le fichier compose d’exemple monte le dossier des médias en lecture seule, et les miniatures vont dans un dossier de cache séparé.',
+          '**Formats et matériel.** Selon le site du projet, Darktable convertit les images RAW, FFmpeg adapte les vidéos pour le web et Photoview fonctionne aussi sur des appareils ARM comme le Raspberry Pi.',
+          '**Nouvelles analyses.** Un intervalle d’analyse périodique peut être réglé pour que les nouveaux fichiers apparaissent sans lancement manuel.',
         ],
       },
       aiFeatures: {
@@ -1086,6 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fichiers de modèle.** Trois fichiers de modèle dlib pour la détection des visages, les points de repère et la reconnaissance se trouvent dans le dossier data/models du dépôt, et leur chemin est configurable.',
           '**Où elle s’exécute.** Le [code de détection des visages](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) appelle directement la bibliothèque locale, sans requête réseau dans les fichiers que nous avons lus.',
           '**Désactivation.** Si PHOTOVIEW_DISABLE_FACE_RECOGNITION est défini à 1, la fonction est ignorée.',
+          '**Corriger les résultats.** Le [code de la page Personnes](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) comprend des boîtes de dialogue pour nommer une personne, fusionner des groupes de visages et déplacer ou détacher des visages.',
         ],
         note: 'Ce sont des affirmations du README et du code ; PromptQuorum n’a ni chronométré ni testé la reconnaissance.',
       },
@@ -1120,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Écart avec la version.** La dernière version étiquetée date de juin 2024 et master a évolué ; l’écart avec la 2.4.0 n’a pas été comparé, et le README indique que PostgreSQL 18 sera la version recommandée pour la prochaine version.',
           '**Flux de données vers Mapbox.** Nous n’avons pas vérifié ce que la fonction de cartes envoie à Mapbox ni les conditions de Mapbox pour le jeton gratuit.',
           '**Consommation de ressources.** Aucun chiffre de RAM ou de processeur n’est publié, et l’utilisation réelle n’a pas été mesurée.',
-          '**Expérience sur téléphone.** Aucune application mobile n’est indiquée ; le comportement de l’interface de navigateur sur téléphone n’a pas été testé.',
+          '**Usage sur téléphone.** Le site du projet indique que l’application iOS officielle n’est plus maintenue ni disponible ; le comportement de l’interface web sur téléphone n’a pas été testé.',
         ],
       },
       vsAlternatives: {
@@ -1128,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concurrents et alternatives',
         content: [
-          'Trois autres outils de bibliothèque photo du répertoire reconnaissent aussi les visages ; ils se distinguent par ce qu’ils ajoutent.',
+          'Trois autres outils de bibliothèque photo du répertoire reconnaissent aussi les visages ; ils se distinguent par ce qu’ils ajoutent. Le README cite lui-même d’autres galeries auto-hébergées : [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee).',
         ],
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
@@ -1158,6 +1248,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Où obtenir de l’aide ?',
             a: 'Le README renvoie vers un [serveur Discord](https://discord.gg/jQ392948u9) pour les questions d’installation et de développement, et le projet ne prend pas en charge Portainer ni d’autres couches au-dessus de Docker Compose.',
           },
+          {
+            q: 'Existe-t-il une démo de Photoview ?',
+            a: 'Oui. Le README renvoie à une démo hébergée par la communauté sur [photoview.demo.simafri.com](https://photoview.demo.simafri.com), avec l’utilisateur demo et le mot de passe demo1234. Les mainteneurs ne la gèrent pas et n’en garantissent pas la sécurité ; elle est réinitialisée chaque nuit.',
+          },
+          {
+            q: 'Comment installer Photoview avec Docker ?',
+            a: 'Copiez les fichiers du [dossier d’exemple Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example), indiquez le chemin de vos médias et les mots de passe de la base, puis lancez make all. Un fichier compose minimal est aussi fourni, et le Makefile propose des cibles de sauvegarde et de mise à jour.',
+          },
+          {
+            q: 'Photoview a-t-il une application mobile ?',
+            a: 'Selon le site du projet, l’application iOS officielle n’est plus maintenue ni disponible sur l’App Store ; son [code source](https://github.com/photoview/photoview-ios) reste sur GitHub. Aucune application Android n’est mentionnée : sur téléphone, on passe par le navigateur.',
+          },
+          {
+            q: 'Comment ajouter de nouvelles photos ?',
+            a: 'Placez les fichiers dans le dossier des médias du serveur, par exemple via un partage Samba ou FTP ou depuis un dossier Nextcloud, comme le décrit le site du projet. Une nouvelle analyse les prend en compte.',
+          },
+          {
+            q: 'Quelle bibliothèque de reconnaissance faciale Photoview utilise-t-il ?',
+            a: 'Il utilise go-face, une surcouche Go de dlib, avec trois fichiers de modèle dlib fournis dans le dépôt. La dépendance est figée sur une version de go-face de juin 2021.',
+          },
         ],
       },
       verdict: {
@@ -1170,11 +1280,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site web de Photoview](https://photoview.github.io/) — aperçu des fonctions, consulté le 30 octobre 2026.',
-          '[README de Photoview](https://github.com/photoview/photoview) — fonctions, plateformes, bases de données, installation et notes de sécurité, consulté le 30 octobre 2026.',
+          '[Site web de Photoview](https://photoview.github.io/) — aperçu des fonctions.',
+          '[README de Photoview](https://github.com/photoview/photoview) — fonctions, plateformes, bases de données, installation et notes de sécurité.',
           '[Versions de Photoview](https://github.com/photoview/photoview/releases) — version 2.4.0, publiée le 23 juin 2024.',
-          '[Code de détection des visages de Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — bibliothèque de reconnaissance et paramètres d’environnement, consulté le 30 octobre 2026.',
-          '[Photoview sur Docker Hub](https://hub.docker.com/r/photoview/photoview) — étiquettes d’image, consultées le 30 octobre 2026.',
+          '[Code de détection des visages de Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — bibliothèque de reconnaissance et paramètres d’environnement.',
+          '[Photoview sur Docker Hub](https://hub.docker.com/r/photoview/photoview) — étiquettes d’image.',
+          '[Documentation Docker de Photoview](https://photoview.github.io/en/docs/installation-docker) — configuration Compose, volumes et mise à jour.',
+          '[Exemple Compose de Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — médias montés en lecture seule, bases de données et sauvegardes.',
+          '[Code de la page Personnes de Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — nommer, fusionner et déplacer des visages.',
         ],
       },
       relatedReading: {
@@ -1192,21 +1305,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-ja.webp',
     title: 'Photoviewレビュー：顔認識をローカルで行うセルフホスト型フォトギャラリー',
     seoTitle: 'Photoviewレビュー：顔認識対応のセルフホスト型ギャラリー',
     intro:
-      'Photoviewは、セルフホストの個人サーバー向けに作られた無料のオープンソース・フォトギャラリーです。フォルダを指定すると写真や動画をスキャンし、ブラウザで閲覧できます。AI機能は、同じ人物の写真をまとめる顔認識だけです。このレビューはプロジェクトのウェブサイト、README、GitHubリポジトリ（2026年10月30日確認）に基づいており、PromptQuorumは実機での動作テストを行っていません。',
+      'Photoviewは、セルフホストの個人サーバー向けに作られた無料のオープンソース・フォトギャラリーです。フォルダを指定すると写真や動画をスキャンし、ブラウザで閲覧できます。AI機能は、同じ人物の写真をまとめる顔認識だけです。このレビューはプロジェクトのウェブサイト、README、GitHubリポジトリに基づいており、PromptQuorumは実機での動作テストを行っていません。',
     metaDescription:
       'Photoviewのレビュー。自分のサーバーで動く顔認識を備えた無料のオープンソース・フォトギャラリーです。Dockerでの導入と、未検証の点を整理します。',
     twitterDescription:
       'Photoviewのレビュー。顔認識をローカルで行うセルフホスト型フォトギャラリーで、AGPL-3.0のもと無料です。情報源が裏付ける点と未確認の点を整理します。',
     audience:
       '自分のサーバーのフォルダに写真を保管し、情報源が確認している内容、プロジェクトが主張しているだけの内容、費用を知りたいセルフホスト利用者と写真家向けです。',
-    readTime: '6分で読める',
+    readTime: '7分で読める',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'Photoview レビュー',
@@ -1233,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'サムネイルを事前に生成するため、大きなライブラリでも素早く閲覧できます。',
           '動画のハードウェアアクセラレーションは任意です。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1269,16 +1382,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：最新のタグ付きリリースは2024年6月23日の2.4.0ですが、masterブランチには2026年10月29日にコミットがあり、Docker Hubのタグも同日に再ビルドされているため、放置プロジェクトの警告は不要です。',
+          'メンテナンス：最新のタグ付きリリースは2024年6月23日の2.4.0ですが、masterブランチには2026年12月11日にコミットがあり、Docker Hubのタグは2026年12月10日に再ビルドされているため、放置プロジェクトの警告は不要です。',
           '導入：データベースと環境ファイルを使うDocker Composeで、デスクトップ用インストーラーやアプリストア版は掲載されていません。',
           'AI：機能は顔認識のみで、READMEとウェブサイトにラベル付けやセマンティック検索の記載はありません。',
           '費用：AGPL-3.0で無料。READMEとウェブサイトに有料エディションの記載はありません。',
-          '利用方法：ブラウザ画面のみで、モバイルアプリは掲載されていません。',
+          '利用方法：ブラウザの画面を使います。公式サイトによると、公式iOSアプリはメンテナンスが終了し、App Storeでは提供されていません。',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'このレビューはプロジェクトのウェブサイト、README、GitHubリポジトリ（2026年10月30日確認）に基づいています。PromptQuorumはPhotoviewを導入していないため、顔認識の精度、速度、リソース使用量は評価していません。',
+            text: 'このレビューはプロジェクトのウェブサイト、README、GitHubリポジトリに基づいています。PromptQuorumはPhotoviewを導入していないため、顔認識の精度、速度、リソース使用量は評価していません。',
           },
         ],
       },
@@ -1294,7 +1407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '入手方法',
         content: [
-          '**Photoviewは自分で導入するサーバーです。文書化されている方法はDocker Composeで、デスクトップ用やスマートフォン用のインストーラーはありません。**',
+          '**Photoviewは自分で導入するサーバーソフトです。文書化された方法はDocker Composeで、デスクトップ用インストーラーも、保守されている公式スマホアプリもありません。**',
         ],
         columns: ['項目', '入手方法'],
         rows: [
@@ -1304,9 +1417,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'ウェブサイト', '入手方法': '[photoview.github.io](https://photoview.github.io/)' },
           { '項目': 'プライバシーポリシー', '入手方法': 'ウェブサイトにもREADMEにも、プライバシーポリシーのページは見つかりませんでした' },
           { '項目': 'ソースコード', '入手方法': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { '項目': '公開デモ', '入手方法': '[photos.qpqp.dk](https://photos.qpqp.dk/)（ログイン情報はREADMEに記載）' },
+          { '項目': '公開デモ', '入手方法': 'コミュニティ運営（開発者の運営ではありません）：[photoview.demo.simafri.com](https://photoview.demo.simafri.com)（demo / demo1234）' },
         ],
-        note: '確認したバージョン：2024年6月23日公開のリリース2.4.0で、最新のタグ付きリリースです。GitHubにはダウンロード用ファイルが掲載されていません。masterブランチには2026年10月29日までのコミットがあり、[Docker Hub](https://hub.docker.com/r/photoview/photoview)のlatestと2.4.0のタグも同日が最終更新でした。ターミナルとDockerが必要です。',
+        note: '確認したバージョン：2024年6月23日公開のリリース2.4.0で、最新のタグ付きリリースです。GitHubにはダウンロード用ファイルが掲載されていません。masterブランチには2026年12月11日までのコミットがあり、[Docker Hub](https://hub.docker.com/r/photoview/photoview)のlatestと2.4.0のタグは2026年12月10日が最終更新でした。ターミナルとDockerが必要です。',
       },
       requirements: {
         id: 'requirements',
@@ -1359,6 +1472,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**共有。** アルバムや個別のメディアを公開リンクで共有でき、パスワード保護も任意で設定できます。',
           '**地図。** EXIFデータにGPS座標がある写真は地図に表示できます。サンプル設定によると、自分で作成する無料のMapboxアクセストークンが必要です。',
           '**アクセス制御。** READMEによると、メディアファイルはCookieトークンで保護され、パスワードはハッシュ化され、APIは厳格なCORSポリシーを採用しています。',
+          '**ファイルの扱い。** サンプルのcomposeファイルは写真フォルダを読み取り専用でマウントし、サムネイルは別のキャッシュフォルダに保存します。',
+          '**形式とハードウェア。** 公式サイトによると、RAW画像はDarktable、動画のWeb向け変換はFFmpegが担当し、Raspberry PiなどのARM機器でも動作します。',
+          '**再スキャン。** 定期スキャンの間隔を設定すると、手動で実行しなくても新しいファイルが取り込まれます。',
         ],
       },
       aiFeatures: {
@@ -1372,6 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**モデルファイル。** 顔検出、ランドマーク、認識用のdlibモデルファイル3つが、リポジトリのdata/modelsフォルダにあり、パスは変更できます。',
           '**実行場所。** [顔検出のコード](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection)はローカルのライブラリを直接呼び出しており、確認したファイルにネットワークリクエストはありません。',
           '**無効化。** PHOTOVIEW_DISABLE_FACE_RECOGNITIONを1に設定すると、この機能は実行されません。',
+          '**結果の修正。** [人物ページのコード](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage)には、人物に名前を付ける、顔グループを統合する、個々の顔を移動・分離するための画面があります。',
         ],
         note: 'これらはREADMEとコードの記載です。PromptQuorumは認識の速度計測もテストも行っていません。',
       },
@@ -1406,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**リリースとの差。** 最新のタグ付きリリースは2024年6月のもので、masterはその後も進んでいます。2.4.0とどの程度違うかは比較しておらず、READMEは次のリリースで推奨されるバージョンがPostgreSQL 18だとしています。',
           '**Mapboxへのデータの流れ。** 地図機能がMapboxに何を送るか、無料トークンに対するMapboxの規約は確認していません。',
           '**リソース使用量。** RAMやCPUの公表値はなく、実際の使用量も測定していません。',
-          '**スマートフォンでの使い心地。** モバイルアプリは掲載されておらず、ブラウザ画面のスマートフォンでの動作はテストしていません。',
+          '**スマートフォンでの利用。** 公式サイトは公式iOSアプリの保守・提供が終了したとしています。ブラウザ画面のスマホでの使い勝手はテストしていません。',
         ],
       },
       vsAlternatives: {
@@ -1414,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '競合と代替ツール',
         content: [
-          'ディレクトリには、顔認識を備えたフォトライブラリが他に3つあります。違いは、それ以外に何を加えるかです。',
+          'ディレクトリには、顔認識を備えたフォトライブラリが他に3つあります。違いは、それ以外に何を加えるかです。README自体も、他のセルフホスト型ギャラリーとして[Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee)を挙げています。',
         ],
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
@@ -1444,6 +1561,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'どこでサポートを受けられますか？',
             a: 'READMEはセットアップや開発の質問先として[Discordサーバー](https://discord.gg/jQ392948u9)を案内しています。Portainerなど、Docker Composeの上に重ねる仕組みはプロジェクトの対象外です。',
           },
+          {
+            q: 'Photoviewのデモはありますか？',
+            a: 'はい。READMEはコミュニティが運営するデモ[photoview.demo.simafri.com](https://photoview.demo.simafri.com)を紹介しています（ユーザー名demo、パスワードdemo1234）。開発者は運営しておらず安全性も保証していません。毎晩リセットされます。',
+          },
+          {
+            q: 'PhotoviewをDockerでインストールするには？',
+            a: '[composeサンプルフォルダ](https://github.com/photoview/photoview/tree/master/docker-compose%20example)のファイルをコピーし、写真フォルダのパスとデータベースのパスワードを設定してmake allを実行します。最小構成のcomposeファイルもあり、Makefileにはバックアップと更新のターゲットがあります。',
+          },
+          {
+            q: 'Photoviewのスマホアプリはありますか？',
+            a: '公式サイトによると、公式iOSアプリは保守が終了し、App Storeでは提供されていません。[ソースコード](https://github.com/photoview/photoview-ios)はGitHubに残っています。Androidアプリの記載はないため、スマホではブラウザを使います。',
+          },
+          {
+            q: '新しい写真はどうやって追加しますか？',
+            a: '公式サイトの説明のとおり、SambaやFTPの共有、Nextcloudのフォルダなどからサーバーの写真フォルダにファイルを置きます。再スキャンで取り込まれます。',
+          },
+          {
+            q: 'Photoviewはどの顔認識ライブラリを使っていますか？',
+            a: 'dlibのGo向けラッパーであるgo-faceを使い、リポジトリ内の3つのdlibモデルファイルを読み込みます。依存関係は2021年6月時点のgo-faceに固定されています。',
+          },
         ],
       },
       verdict: {
@@ -1456,11 +1593,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Photoviewのウェブサイト](https://photoview.github.io/) — 機能の概要（2026年10月30日確認）。',
-          '[PhotoviewのREADME](https://github.com/photoview/photoview) — 機能、プラットフォーム、データベース、導入手順、セキュリティ上の注意（2026年10月30日確認）。',
+          '[Photoviewのウェブサイト](https://photoview.github.io/) — 機能の概要。',
+          '[PhotoviewのREADME](https://github.com/photoview/photoview) — 機能、プラットフォーム、データベース、導入手順、セキュリティ上の注意。',
           '[Photoviewのリリース](https://github.com/photoview/photoview/releases) — リリース2.4.0（2024年6月23日公開）。',
-          '[Photoviewの顔検出コード](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 認識ライブラリと環境設定（2026年10月30日確認）。',
-          '[Docker HubのPhotoview](https://hub.docker.com/r/photoview/photoview) — イメージのタグ（2026年10月30日確認）。',
+          '[Photoviewの顔検出コード](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 認識ライブラリと環境設定。',
+          '[Docker HubのPhotoview](https://hub.docker.com/r/photoview/photoview) — イメージのタグ。',
+          '[PhotoviewのDockerドキュメント](https://photoview.github.io/en/docs/installation-docker) — Composeの設定、ボリューム、更新方法。',
+          '[Photoviewのcomposeサンプル](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — 読み取り専用のメディアマウント、データベース、バックアップ。',
+          '[Photoviewの人物ページのコード](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — 顔の命名、統合、移動。',
         ],
       },
       relatedReading: {
@@ -1478,21 +1618,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-pt.webp',
     title: 'Análise do Photoview: galeria de fotos auto-hospedada com reconhecimento facial local',
     seoTitle: 'Análise do Photoview: galeria com reconhecimento facial',
     intro:
-      'O Photoview é uma galeria de fotos gratuita e de código aberto para servidores pessoais auto-hospedados: você aponta para uma pasta, ele varre as imagens e os vídeos e você os navega no navegador. Sua única função de IA é um reconhecimento facial que agrupa fotos da mesma pessoa. Esta análise se baseia no site, no README e no repositório do GitHub do projeto, consultados em 30 de outubro de 2026; a PromptQuorum não testou o software na prática.',
+      'O Photoview é uma galeria de fotos gratuita e de código aberto para servidores pessoais auto-hospedados: você aponta para uma pasta, ele varre as imagens e os vídeos e você os navega no navegador. Sua única função de IA é um reconhecimento facial que agrupa fotos da mesma pessoa. Esta análise se baseia no site, no README e no repositório do GitHub do projeto; a PromptQuorum não testou o software na prática.',
     metaDescription:
       'Análise do Photoview: galeria de fotos gratuita e de código aberto para o seu servidor, com reconhecimento facial local. Docker e o que não foi testado.',
     twitterDescription:
       'Análise do Photoview: galeria de fotos auto-hospedada com reconhecimento facial local, gratuita sob AGPL-3.0. O que as fontes confirmam e o que fica em aberto.',
     audience:
       'Quem faz auto-hospedagem e fotógrafos que guardam as imagens em pastas no próprio servidor e querem saber o que as fontes confirmam, o que o projeto apenas afirma e quanto custa.',
-    readTime: '6 min de leitura',
+    readTime: '7 min de leitura',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'análise Photoview',
@@ -1519,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'As miniaturas são geradas com antecedência para que bibliotecas grandes continuem rápidas de navegar.',
           'A aceleração de hardware para vídeo é opcional.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1555,16 +1695,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a última versão marcada é a 2.4.0, de 23 de junho de 2024, mas a branch master recebeu commits em 29 de outubro de 2026 e as tags do Docker Hub foram reconstruídas nesse dia, então não há aviso de projeto abandonado.',
+          'Manutenção: a última versão marcada é a 2.4.0, de 23 de junho de 2024, mas a branch master recebeu commits em 11 de dezembro de 2026 e as tags do Docker Hub foram reconstruídas em 10 de dezembro de 2026, então não há aviso de projeto abandonado.',
           'Instalação: Docker Compose com banco de dados e arquivo de ambiente; não há instalador de desktop nem app de loja listado.',
           'IA: uma única função, o reconhecimento facial; o README e o site não mencionam etiquetagem nem busca semântica.',
           'Custo: gratuito sob AGPL-3.0; nenhuma edição paga aparece no README nem no site.',
-          'Acesso: apenas interface de navegador; nenhum app móvel está listado.',
+          'Acesso: interface no navegador; segundo o site do projeto, o app oficial para iOS não é mais mantido nem está na App Store.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site, no README e no repositório do GitHub do projeto, consultados em 30 de outubro de 2026. A PromptQuorum não instalou o Photoview, então precisão, velocidade e uso de recursos do reconhecimento facial não foram avaliados.',
+            text: 'Esta análise se baseia no site, no README e no repositório do GitHub do projeto. A PromptQuorum não instalou o Photoview, então precisão, velocidade e uso de recursos do reconhecimento facial não foram avaliados.',
           },
         ],
       },
@@ -1580,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'Onde obter',
         content: [
-          '**O Photoview é um servidor que você mesmo instala; o caminho documentado é o Docker Compose, e não há instalador para desktop nem para celular.**',
+          '**O Photoview é um servidor que você mesmo instala; o caminho documentado é o Docker Compose, sem instalador para desktop nem app oficial de celular mantido.**',
         ],
         columns: ['Opção', 'Onde obter'],
         rows: [
@@ -1590,9 +1730,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opção': 'Site', 'Onde obter': '[photoview.github.io](https://photoview.github.io/)' },
           { 'Opção': 'Política de privacidade', 'Onde obter': 'Nenhuma página de política de privacidade foi encontrada no site nem no README' },
           { 'Opção': 'Código-fonte', 'Onde obter': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { 'Opção': 'Demo pública', 'Onde obter': '[photos.qpqp.dk](https://photos.qpqp.dk/) com o login indicado no README' },
+          { 'Opção': 'Demo pública', 'Onde obter': 'Da comunidade, não dos mantenedores: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)' },
         ],
-        note: 'Versão analisada: a 2.4.0, publicada em 23 de junho de 2024, a versão marcada mais recente; o GitHub não lista arquivos para download dela. A branch master teve commits até 29 de outubro de 2026, e as tags latest e 2.4.0 no [Docker Hub](https://hub.docker.com/r/photoview/photoview) foram atualizadas pela última vez nesse dia. São necessários um terminal e o Docker.',
+        note: 'Versão analisada: a 2.4.0, publicada em 23 de junho de 2024, a versão marcada mais recente; o GitHub não lista arquivos para download dela. A branch master teve commits até 11 de dezembro de 2026, e as tags latest e 2.4.0 no [Docker Hub](https://hub.docker.com/r/photoview/photoview) foram atualizadas pela última vez em 10 de dezembro de 2026. São necessários um terminal e o Docker.',
       },
       requirements: {
         id: 'requirements',
@@ -1645,6 +1785,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Compartilhamento.** Álbuns e itens individuais podem ser compartilhados por um link público, opcionalmente protegido por senha.',
           '**Mapas.** Fotos com coordenadas GPS nos dados EXIF podem ser exibidas em um mapa; segundo a configuração de exemplo, isso exige um token de acesso gratuito do Mapbox que você mesmo cria.',
           '**Controle de acesso.** Segundo o README, os arquivos de mídia são protegidos por um token em cookie, as senhas são armazenadas com hash e a API usa uma política CORS estrita.',
+          '**Seus arquivos.** O arquivo compose de exemplo monta a pasta de mídia como somente leitura, e as miniaturas vão para uma pasta de cache separada.',
+          '**Formatos e hardware.** Segundo o site do projeto, o Darktable converte imagens RAW, o FFmpeg prepara vídeos para a web e o Photoview também roda em equipamentos ARM como o Raspberry Pi.',
+          '**Novas varreduras.** É possível definir um intervalo de varredura periódica para que arquivos novos apareçam sem ação manual.',
         ],
       },
       aiFeatures: {
@@ -1658,6 +1801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Arquivos de modelo.** Três arquivos de modelo do dlib, para detecção de rostos, pontos de referência e reconhecimento, ficam na pasta data/models do repositório, e o caminho é configurável.',
           '**Onde roda.** O [código de detecção de rostos](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) chama a biblioteca local diretamente, sem nenhuma requisição de rede nos arquivos que lemos.',
           '**Desativar.** Definir PHOTOVIEW_DISABLE_FACE_RECOGNITION como 1 faz o recurso ser ignorado.',
+          '**Corrigir resultados.** O [código da página Pessoas](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) inclui diálogos para dar nome a uma pessoa, mesclar grupos de rostos e mover ou separar rostos.',
         ],
         note: 'Estas são afirmações do README e do código; a PromptQuorum não mediu o tempo nem testou o reconhecimento.',
       },
@@ -1692,7 +1836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Distância em relação ao release.** A versão marcada mais recente é de junho de 2024 e a master avançou; não comparamos o quanto ela difere da 2.4.0, e o README diz que o PostgreSQL 18 é a versão recomendada para o próximo release.',
           '**Fluxo de dados para o Mapbox.** Não verificamos o que o recurso de mapas envia ao Mapbox nem os termos do Mapbox para o token gratuito.',
           '**Uso de recursos.** Não há números publicados de RAM ou CPU, e o uso real não foi medido.',
-          '**Experiência no celular.** Nenhum app móvel está listado; não testamos como a interface de navegador se comporta em telefones.',
+          '**Uso no celular.** O site do projeto informa que o app oficial para iOS não é mais mantido nem está disponível; o comportamento da interface web no celular não foi testado.',
         ],
       },
       vsAlternatives: {
@@ -1700,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concorrentes e alternativas',
         content: [
-          'Outras três ferramentas de biblioteca de fotos do diretório também reconhecem rostos; elas diferem no que acrescentam.',
+          'Outras três ferramentas de biblioteca de fotos do diretório também reconhecem rostos; elas diferem no que acrescentam. O próprio README cita outras galerias auto-hospedadas: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee).',
         ],
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
@@ -1730,6 +1874,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Onde posso conseguir ajuda?',
             a: 'O README indica um [servidor do Discord](https://discord.gg/jQ392948u9) para dúvidas de instalação e desenvolvimento, e o projeto não dá suporte ao Portainer nem a outras camadas sobre o Docker Compose.',
           },
+          {
+            q: 'Existe uma demo do Photoview?',
+            a: 'Sim. O README aponta uma demo hospedada pela comunidade em [photoview.demo.simafri.com](https://photoview.demo.simafri.com), com usuário demo e senha demo1234. Os mantenedores não a administram nem garantem a segurança, e ela é redefinida toda noite.',
+          },
+          {
+            q: 'Como instalo o Photoview com Docker?',
+            a: 'Copie os arquivos da [pasta de exemplo do Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example), defina o caminho das suas mídias e as senhas do banco de dados e execute make all. Há também um arquivo compose mínimo, e o Makefile traz tarefas de backup e atualização.',
+          },
+          {
+            q: 'O Photoview tem app para celular?',
+            a: 'Segundo o site do projeto, o app oficial para iOS não é mais mantido nem está na App Store; o [código-fonte](https://github.com/photoview/photoview-ios) continua no GitHub. Nenhum app para Android é listado, então no celular se usa o navegador.',
+          },
+          {
+            q: 'Como adiciono fotos novas?',
+            a: 'Coloque os arquivos na pasta de mídia do servidor, por exemplo por um compartilhamento Samba ou FTP ou a partir de uma pasta do Nextcloud, como descreve o site do projeto. Uma nova varredura os inclui.',
+          },
+          {
+            q: 'Qual biblioteca de reconhecimento facial o Photoview usa?',
+            a: 'Ele usa o go-face, um wrapper em Go para o dlib, com três arquivos de modelo do dlib presentes no repositório. A dependência está fixada em uma versão do go-face de junho de 2021.',
+          },
         ],
       },
       verdict: {
@@ -1742,11 +1906,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Photoview](https://photoview.github.io/) — visão geral dos recursos, consultado em 30 de outubro de 2026.',
-          '[README do Photoview](https://github.com/photoview/photoview) — recursos, plataformas, bancos de dados, instalação e notas de segurança, consultado em 30 de outubro de 2026.',
+          '[Site do Photoview](https://photoview.github.io/) — visão geral dos recursos.',
+          '[README do Photoview](https://github.com/photoview/photoview) — recursos, plataformas, bancos de dados, instalação e notas de segurança.',
           '[Releases do Photoview](https://github.com/photoview/photoview/releases) — versão 2.4.0, publicada em 23 de junho de 2024.',
-          '[Código de detecção de rostos do Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — biblioteca de reconhecimento e variáveis de ambiente, consultado em 30 de outubro de 2026.',
-          '[Photoview no Docker Hub](https://hub.docker.com/r/photoview/photoview) — tags de imagem, consultadas em 30 de outubro de 2026.',
+          '[Código de detecção de rostos do Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — biblioteca de reconhecimento e variáveis de ambiente.',
+          '[Photoview no Docker Hub](https://hub.docker.com/r/photoview/photoview) — tags de imagem.',
+          '[Documentação Docker do Photoview](https://photoview.github.io/en/docs/installation-docker) — configuração com Compose, volumes e atualização.',
+          '[Exemplo de Compose do Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — mídia montada como somente leitura, bancos de dados e backup.',
+          '[Código da página Pessoas do Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — nomear, mesclar e mover rostos.',
         ],
       },
       relatedReading: {
@@ -1764,21 +1931,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-ar.webp',
     title: 'مراجعة Photoview: معرض صور مستضاف ذاتيًا مع تعرّف محلي على الوجوه',
     seoTitle: 'مراجعة Photoview: معرض صور مستضاف مع تعرّف على الوجوه',
     intro:
-      'Photoview معرض صور مجاني ومفتوح المصدر للخوادم الشخصية المستضافة ذاتيًا: تحدّد له مجلدًا فيفحص الصور ومقاطع الفيديو، وتتصفحها من المتصفح. ميزة الذكاء الاصطناعي الوحيدة فيه هي التعرّف على الوجوه الذي يجمع صور الشخص نفسه معًا. تستند هذه المراجعة إلى موقع المشروع وملف README ومستودع GitHub، وقد اطُّلع عليها في 30 أكتوبر 2026؛ ولم تختبر PromptQuorum البرنامج عمليًا.',
+      'Photoview معرض صور مجاني ومفتوح المصدر للخوادم الشخصية المستضافة ذاتيًا: تحدّد له مجلدًا فيفحص الصور ومقاطع الفيديو، وتتصفحها من المتصفح. ميزة الذكاء الاصطناعي الوحيدة فيه هي التعرّف على الوجوه الذي يجمع صور الشخص نفسه معًا. تستند هذه المراجعة إلى موقع المشروع وملف README ومستودع GitHub؛ ولم تختبر PromptQuorum البرنامج عمليًا.',
     metaDescription:
       'مراجعة Photoview: معرض صور مجاني ومفتوح المصدر لخادمك الخاص مع تعرّف على الوجوه يعمل على ذلك الخادم نفسه. التثبيت عبر Docker وما لم يُختبر هنا.',
     twitterDescription:
       'مراجعة Photoview: معرض صور مستضاف ذاتيًا مع تعرّف محلي على الوجوه، مجاني بترخيص AGPL-3.0. ما تؤكده المصادر وما يبقى مفتوحًا.',
     audience:
       'المستضيفون الذاتيون والمصورون الذين يحفظون صورهم في مجلدات على خادمهم الخاص ويريدون معرفة ما تؤكده المصادر وما يكتفي المشروع بادعائه وكم يكلّف.',
-    readTime: '6 دقائق للقراءة',
+    readTime: '7 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'مراجعة Photoview',
@@ -1805,7 +1972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تُنشأ الصور المصغّرة مسبقًا ليبقى تصفح المكتبات الكبيرة سريعًا.',
           'التسريع العتادي للفيديو اختياري.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1841,16 +2008,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: آخر إصدار موسوم هو 2.4.0 بتاريخ 23 يونيو 2024، لكن فرع master تلقّى إيداعات في 29 أكتوبر 2026 وأُعيد بناء وسوم Docker Hub في اليوم نفسه، لذلك لا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: آخر إصدار موسوم هو 2.4.0 بتاريخ 23 يونيو 2024، لكن فرع master تلقّى إيداعات في 11 ديسمبر 2026 وأُعيد بناء وسوم Docker Hub في 10 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المتوقف.',
           'التثبيت: Docker Compose مع قاعدة بيانات وملف بيئة؛ ولا يُذكر مثبّت لسطح المكتب ولا تطبيق في متجر.',
           'الذكاء الاصطناعي: ميزة واحدة هي التعرّف على الوجوه؛ ولا يذكر README ولا الموقع وسم الصور ولا البحث الدلالي.',
           'التكلفة: مجاني بترخيص AGPL-3.0؛ ولا تظهر نسخة مدفوعة في README ولا في الموقع.',
-          'الوصول: واجهة متصفح فقط؛ ولا يُذكر تطبيق للجوال.',
+          'الوصول: واجهة في المتصفح؛ ووفقًا لموقع المشروع لم يعد تطبيق iOS الرسمي مُصانًا ولا متاحًا في App Store.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى موقع المشروع وملف README ومستودع GitHub، وقد اطُّلع عليها في 30 أكتوبر 2026. لم تثبّت PromptQuorum برنامج Photoview، لذلك لم تُقيَّم دقة التعرّف على الوجوه ولا سرعته ولا استهلاكه للموارد.',
+            text: 'تستند هذه المراجعة إلى موقع المشروع وملف README ومستودع GitHub. لم تثبّت PromptQuorum برنامج Photoview، لذلك لم تُقيَّم دقة التعرّف على الوجوه ولا سرعته ولا استهلاكه للموارد.',
           },
         ],
       },
@@ -1866,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: 'كيف تحصل عليه',
         content: [
-          '**Photoview خادم تثبّته بنفسك؛ والطريقة الموثّقة هي Docker Compose، ولا يوجد مثبّت لسطح المكتب أو للجوال.**',
+          '**Photoview خادم تثبّته بنفسك؛ الطريقة الموثّقة هي Docker Compose، ولا يوجد مثبّت لسطح المكتب ولا تطبيق هاتف رسمي مُصان.**',
         ],
         columns: ['الخيار', 'مصدر الحصول عليه'],
         rows: [
@@ -1876,9 +2043,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخيار': 'الموقع', 'مصدر الحصول عليه': '[photoview.github.io](https://photoview.github.io/)' },
           { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': 'لم نعثر على صفحة لسياسة الخصوصية في الموقع ولا في README' },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { 'الخيار': 'عرض تجريبي عام', 'مصدر الحصول عليه': '[photos.qpqp.dk](https://photos.qpqp.dk/) مع بيانات الدخول المذكورة في README' },
+          { 'الخيار': 'عرض تجريبي عام', 'مصدر الحصول عليه': 'يديره المجتمع وليس القائمون على المشروع: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)' },
         ],
-        note: 'الإصدار الذي رُوجع: 2.4.0، نُشر في 23 يونيو 2024، وهو أحدث إصدار موسوم؛ ولا يعرض GitHub ملفات قابلة للتنزيل له. وصلت إيداعات فرع master إلى 29 أكتوبر 2026، وكان آخر دفع لوسمَي latest و2.4.0 على [Docker Hub](https://hub.docker.com/r/photoview/photoview) في اليوم نفسه. يلزم وجود طرفية وDocker.',
+        note: 'الإصدار الذي رُوجع: 2.4.0، نُشر في 23 يونيو 2024، وهو أحدث إصدار موسوم؛ ولا يعرض GitHub ملفات قابلة للتنزيل له. وصلت إيداعات فرع master إلى 11 ديسمبر 2026، وكان آخر دفع لوسمَي latest و2.4.0 على [Docker Hub](https://hub.docker.com/r/photoview/photoview) في 10 ديسمبر 2026. يلزم وجود طرفية وDocker.',
       },
       requirements: {
         id: 'requirements',
@@ -1931,6 +2098,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**المشاركة.** يمكن مشاركة الألبومات والعناصر المفردة برابط عام، مع حماية اختيارية بكلمة مرور.',
           '**الخرائط.** يمكن عرض الصور التي تحمل إحداثيات GPS في بيانات EXIF على خريطة؛ وبحسب الإعداد النموذجي يتطلب ذلك رمز وصول مجانيًا من Mapbox تنشئه بنفسك.',
           '**التحكم في الوصول.** بحسب README، تُحمى ملفات الوسائط برمز في ملف تعريف ارتباط، وتُخزَّن كلمات المرور مجزّأة، وتطبّق واجهة API سياسة CORS صارمة.',
+          '**ملفاتك.** يركّب ملف compose النموذجي مجلد الوسائط للقراءة فقط، وتُحفظ المصغّرات في مجلد تخزين مؤقت منفصل.',
+          '**الصيغ والعتاد.** وفقًا لموقع المشروع، يحوّل Darktable صور RAW، ويهيّئ FFmpeg مقاطع الفيديو للويب، ويعمل Photoview أيضًا على أجهزة ARM مثل Raspberry Pi.',
+          '**إعادة الفحص.** يمكن ضبط فاصل زمني للفحص الدوري لتظهر الملفات الجديدة دون تشغيل يدوي.',
         ],
       },
       aiFeatures: {
@@ -1944,6 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ملفات النماذج.** توجد ثلاثة ملفات نماذج من dlib للكشف عن الوجوه ونقاط الارتكاز والتعرّف في مجلد data/models بالمستودع، ومسارها قابل للضبط.',
           '**أين تعمل.** يستدعي [شيفرة كشف الوجوه](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) المكتبة المحلية مباشرة، دون أي طلب شبكة في الملفات التي قرأناها.',
           '**الإيقاف.** عند ضبط PHOTOVIEW_DISABLE_FACE_RECOGNITION على 1 تُتخطى الميزة.',
+          '**تصحيح النتائج.** تتضمن [شيفرة صفحة الأشخاص](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) نوافذ لتسمية شخص ودمج مجموعات الوجوه ونقل وجوه منفردة أو فصلها.',
         ],
         note: 'هذه أقوال من README والشيفرة؛ ولم تقِس PromptQuorum زمن التعرّف ولم تختبره.',
       },
@@ -1978,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الفجوة عن الإصدار.** أحدث إصدار موسوم يعود إلى يونيو 2024 وقد تقدّم فرع master؛ ولم نقارن مدى اختلافه عن 2.4.0، ويقول README إن PostgreSQL 18 هو الإصدار الموصى به للإصدار التالي.',
           '**تدفق البيانات إلى Mapbox.** لم نتحقق مما ترسله ميزة الخرائط إلى Mapbox ولا من شروط Mapbox للرمز المجاني.',
           '**استهلاك الموارد.** لا توجد أرقام منشورة للذاكرة أو المعالج، ولم يُقَس الاستخدام الفعلي.',
-          '**التجربة على الجوال.** لا يُذكر تطبيق للجوال؛ ولم نختبر سلوك واجهة المتصفح على الهواتف.',
+          '**الاستخدام على الهاتف.** يذكر موقع المشروع أن تطبيق iOS الرسمي لم يعد مُصانًا ولا متاحًا؛ ولم يُختبر أداء واجهة المتصفح على الهواتف.',
         ],
       },
       vsAlternatives: {
@@ -1986,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'المنافسون والبدائل',
         content: [
-          'هناك ثلاث أدوات أخرى لمكتبات الصور في الدليل تتعرّف أيضًا على الوجوه؛ وتختلف فيما تضيفه.',
+          'هناك ثلاث أدوات أخرى لمكتبات الصور في الدليل تتعرّف أيضًا على الوجوه؛ وتختلف فيما تضيفه. ويذكر ملف README نفسه معارض أخرى تُستضاف ذاتيًا: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee).',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
@@ -2016,6 +2187,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'أين أجد المساعدة؟',
             a: 'يحيل README أسئلة الإعداد والتطوير إلى [خادم Discord](https://discord.gg/jQ392948u9)، ولا يدعم المشروع Portainer ولا أي طبقات أخرى فوق Docker Compose.',
           },
+          {
+            q: 'هل يوجد عرض تجريبي لـ Photoview؟',
+            a: 'نعم. يشير ملف README إلى عرض يستضيفه المجتمع على [photoview.demo.simafri.com](https://photoview.demo.simafri.com) باسم المستخدم demo وكلمة المرور demo1234. لا يديره القائمون على المشروع ولا يضمنون أمانه، ويُعاد ضبطه كل ليلة.',
+          },
+          {
+            q: 'كيف أثبّت Photoview باستخدام Docker؟',
+            a: 'انسخ ملفات [مجلد مثال Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example)، وحدّد مسار الوسائط وكلمات مرور قاعدة البيانات، ثم نفّذ make all. يتوفر أيضًا ملف compose مصغّر، ويتضمن Makefile أوامر للنسخ الاحتياطي والتحديث.',
+          },
+          {
+            q: 'هل لدى Photoview تطبيق للهاتف؟',
+            a: 'وفقًا لموقع المشروع لم يعد تطبيق iOS الرسمي مُصانًا ولا متاحًا في App Store، ولا تزال [شيفرته المصدرية](https://github.com/photoview/photoview-ios) على GitHub. لا يُذكر أي تطبيق لنظام Android، لذا يُستخدم المتصفح على الهاتف.',
+          },
+          {
+            q: 'كيف أضيف صورًا جديدة؟',
+            a: 'ضع الملفات في مجلد الوسائط على الخادم، مثلًا عبر مشاركة Samba أو FTP أو من مجلد Nextcloud، كما يصف موقع المشروع. ثم تلتقطها عملية فحص جديدة.',
+          },
+          {
+            q: 'ما مكتبة التعرّف على الوجوه التي يستخدمها Photoview؟',
+            a: 'يستخدم go-face، وهي واجهة بلغة Go لمكتبة dlib، مع ثلاثة ملفات نماذج من dlib موجودة في المستودع. والاعتمادية مثبّتة على نسخة من go-face تعود إلى يونيو 2021.',
+          },
         ],
       },
       verdict: {
@@ -2028,11 +2219,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Photoview](https://photoview.github.io/) — نظرة عامة على الميزات، اطُّلع عليه في 30 أكتوبر 2026.',
-          '[ملف README الخاص بـ Photoview](https://github.com/photoview/photoview) — الميزات والمنصات وقواعد البيانات والإعداد وملاحظات الأمان، اطُّلع عليه في 30 أكتوبر 2026.',
+          '[موقع Photoview](https://photoview.github.io/) — نظرة عامة على الميزات.',
+          '[ملف README الخاص بـ Photoview](https://github.com/photoview/photoview) — الميزات والمنصات وقواعد البيانات والإعداد وملاحظات الأمان.',
           '[إصدارات Photoview](https://github.com/photoview/photoview/releases) — الإصدار 2.4.0، نُشر في 23 يونيو 2024.',
-          '[شيفرة كشف الوجوه في Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — مكتبة التعرّف وإعدادات البيئة، اطُّلع عليها في 30 أكتوبر 2026.',
-          '[Photoview على Docker Hub](https://hub.docker.com/r/photoview/photoview) — وسوم الصور، اطُّلع عليها في 30 أكتوبر 2026.',
+          '[شيفرة كشف الوجوه في Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — مكتبة التعرّف وإعدادات البيئة.',
+          '[Photoview على Docker Hub](https://hub.docker.com/r/photoview/photoview) — وسوم الصور.',
+          '[توثيق Docker الخاص بـ Photoview](https://photoview.github.io/en/docs/installation-docker) — إعداد Compose ووحدات التخزين والتحديث.',
+          '[مثال Compose الخاص بـ Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — تركيب الوسائط للقراءة فقط وقواعد البيانات والنسخ الاحتياطي.',
+          '[شيفرة صفحة الأشخاص في Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — تسمية الوجوه ودمجها ونقلها.',
         ],
       },
       relatedReading: {
@@ -2050,21 +2244,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-zh.webp',
     title: 'Photoview 评测：支持本地人脸识别的自托管相册',
     seoTitle: 'Photoview 评测：支持本地人脸识别的自托管相册应用',
     intro:
-      'Photoview 是一款免费、开源的相册应用，面向自托管的个人服务器：指定一个文件夹后，它会扫描其中的图片和视频，你在浏览器里即可浏览。它唯一的 AI 功能是人脸识别，用来把同一个人的照片归到一起。本评测基于项目官网、README 和 GitHub 仓库（2026 年 10 月 30 日查阅），PromptQuorum 没有实际测试过这款软件。',
+      'Photoview 是一款免费、开源的相册应用，面向自托管的个人服务器：指定一个文件夹后，它会扫描其中的图片和视频，你在浏览器里即可浏览。它唯一的 AI 功能是人脸识别，用来把同一个人的照片归到一起。本评测基于项目官网、README 和 GitHub 仓库，PromptQuorum 没有实际测试过这款软件。',
     metaDescription:
       'Photoview 评测：免费开源、可在自己服务器上运行的相册，人脸识别在该服务器本地完成。介绍 Docker 部署方式，并说明哪些内容未经测试。',
     twitterDescription:
       'Photoview 评测：支持本地人脸识别的自托管相册，AGPL-3.0 许可、免费。来源已证实的内容与仍不确定的部分。',
     audience:
       '把照片按文件夹存放在自己服务器上的自托管用户和摄影师，他们想知道来源证实了什么、项目只是宣称了什么，以及要花多少钱。',
-    readTime: '阅读约6分钟',
+    readTime: '阅读约7分钟',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'Photoview 评测',
@@ -2091,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '缩略图预先生成，大型图库也能快速浏览。',
           '视频硬件加速是可选的。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2127,16 +2321,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：最新的带标签版本是 2024 年 6 月 23 日的 2.4.0，但 master 分支在 2026 年 10 月 29 日仍有提交，Docker Hub 标签也在当天重新构建，因此无需显示项目停更警告。',
+          '维护情况：最新的带标签版本是 2024 年 6 月 23 日的 2.4.0，但 master 分支在 2026 年 12 月 11 日仍有提交，Docker Hub 标签于 2026 年 12 月 10 日重新构建，因此无需显示项目停更警告。',
           '部署：使用带数据库和环境文件的 Docker Compose；未列出桌面安装程序或应用商店版本。',
           'AI：只有一项功能，即人脸识别；README 和官网都没有提到图片打标签或语义搜索。',
           '费用：AGPL-3.0 许可、免费；README 和官网中都没有出现付费版本。',
-          '使用方式：仅提供浏览器界面；未列出移动应用。',
+          '使用方式：浏览器界面；项目官网称官方 iOS 应用已停止维护，App Store 中也不再提供。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于项目官网、README 和 GitHub 仓库（2026 年 10 月 30 日查阅）。PromptQuorum 没有安装过 Photoview，因此未评估人脸识别的准确度、速度和资源占用。',
+            text: '本评测基于项目官网、README 和 GitHub 仓库。PromptQuorum 没有安装过 Photoview，因此未评估人脸识别的准确度、速度和资源占用。',
           },
         ],
       },
@@ -2152,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '获取方式',
         content: [
-          '**Photoview 是需要你自己安装的服务器程序；文档推荐的方式是 Docker Compose，没有桌面或手机安装程序。**',
+          '**Photoview 是需要自行安装的服务器软件；文档给出的方式是 Docker Compose，没有桌面安装包，也没有仍在维护的官方手机应用。**',
         ],
         columns: ['选项', '获取方式'],
         rows: [
@@ -2162,9 +2356,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '选项': '官网', '获取方式': '[photoview.github.io](https://photoview.github.io/)' },
           { '选项': '隐私政策', '获取方式': '在官网和 README 中都没有找到隐私政策页面' },
           { '选项': '源代码', '获取方式': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { '选项': '公开演示', '获取方式': '[photos.qpqp.dk](https://photos.qpqp.dk/)，登录信息见 README' },
+          { '选项': '公开演示', '获取方式': '社区运营，并非维护者提供：[photoview.demo.simafri.com](https://photoview.demo.simafri.com)（demo / demo1234）' },
         ],
-        note: '评测的版本：2.4.0，发布于 2024 年 6 月 23 日，是最新的带标签版本；GitHub 上没有为它列出可下载文件。master 分支的提交持续到 2026 年 10 月 29 日，[Docker Hub](https://hub.docker.com/r/photoview/photoview) 上的 latest 和 2.4.0 标签也在当天最后一次推送。需要终端和 Docker。',
+        note: '评测的版本：2.4.0，发布于 2024 年 6 月 23 日，是最新的带标签版本；GitHub 上没有为它列出可下载文件。master 分支的提交持续到 2026 年 12 月 11 日，[Docker Hub](https://hub.docker.com/r/photoview/photoview) 上的 latest 和 2.4.0 标签最后一次推送是在 2026 年 12 月 10 日。需要终端和 Docker。',
       },
       requirements: {
         id: 'requirements',
@@ -2217,6 +2411,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**分享。** 相册和单个媒体都可以通过公开链接分享，也可以设置密码保护。',
           '**地图。** EXIF 数据中带 GPS 坐标的照片可以显示在地图上；按示例配置，这需要你自己创建一个免费的 Mapbox 访问令牌。',
           '**访问控制。** 据 README，媒体文件由 Cookie 令牌保护，密码经过哈希处理，API 采用严格的 CORS 策略。',
+          '**你的文件。** 示例 compose 文件以只读方式挂载媒体文件夹，缩略图写入单独的缓存文件夹。',
+          '**格式与硬件。** 项目官网称，RAW 图像由 Darktable 转换，视频由 FFmpeg 转为适合网页播放的格式，Photoview 也能在 Raspberry Pi 等 ARM 设备上运行。',
+          '**重新扫描。** 可以设置定期扫描间隔，新文件无需手动扫描即可出现。',
         ],
       },
       aiFeatures: {
@@ -2230,6 +2427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**模型文件。** 用于人脸检测、关键点和识别的三个 dlib 模型文件位于仓库的 data/models 文件夹，其路径可配置。',
           '**运行位置。** [人脸检测代码](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection)直接调用本地库，在我们读过的文件中没有网络请求。',
           '**关闭方式。** 将 PHOTOVIEW_DISABLE_FACE_RECOGNITION 设为 1，即可跳过该功能。',
+          '**修正结果。** [人物页面代码](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage)包含为人物命名、合并人脸分组、移动或拆分单张人脸的对话框。',
         ],
         note: '以上来自 README 和代码的说明；PromptQuorum 没有对识别进行计时或测试。',
       },
@@ -2264,7 +2462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**与发布版本的差距。** 最新带标签版本来自 2024 年 6 月，而 master 已继续向前；它与 2.4.0 差多少没有比较过，README 还提到 PostgreSQL 18 是下一个版本的推荐版本。',
           '**发送给 Mapbox 的数据。** 地图功能会向 Mapbox 发送什么，以及 Mapbox 对免费令牌的条款，均未核实。',
           '**资源占用。** 没有公布内存或 CPU 数据，实际占用也未测量。',
-          '**手机使用体验。** 未列出移动应用；浏览器界面在手机上的表现没有测试。',
+          '**手机体验。** 项目官网称官方 iOS 应用已停止维护和提供；浏览器界面在手机上的表现未经测试。',
         ],
       },
       vsAlternatives: {
@@ -2272,7 +2470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '竞品与替代方案',
         content: [
-          '目录中另有三款相册工具同样支持人脸识别，区别在于各自额外提供什么。',
+          '目录中另有三款相册工具同样支持人脸识别，区别在于各自额外提供什么。README 本身还列出了其他自托管相册：[Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee)。',
         ],
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
@@ -2302,6 +2500,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '在哪里可以获得帮助？',
             a: 'README 把安装和开发方面的问题引向 [Discord 服务器](https://discord.gg/jQ392948u9)；项目不支持 Portainer 等叠加在 Docker Compose 之上的管理层。',
           },
+          {
+            q: 'Photoview 有演示站点吗？',
+            a: '有。README 链接了一个由社区托管的演示 [photoview.demo.simafri.com](https://photoview.demo.simafri.com)，用户名 demo，密码 demo1234。它并非由维护者运营，安全性没有保证，每晚重置。',
+          },
+          {
+            q: '如何用 Docker 安装 Photoview？',
+            a: '复制 [compose 示例文件夹](https://github.com/photoview/photoview/tree/master/docker-compose%20example)中的文件，设置媒体路径和数据库密码，然后运行 make all。项目还提供精简版 compose 文件，Makefile 中有备份和更新命令。',
+          },
+          {
+            q: 'Photoview 有手机应用吗？',
+            a: '项目官网称官方 iOS 应用已停止维护，App Store 中不再提供；其[源代码](https://github.com/photoview/photoview-ios)仍在 GitHub 上。未列出 Android 应用，因此手机上请使用浏览器。',
+          },
+          {
+            q: '如何添加新照片？',
+            a: '按照项目官网的说明，把文件放进服务器上的媒体文件夹，例如通过 Samba 或 FTP 共享，或来自 Nextcloud 文件夹。重新扫描后即可显示。',
+          },
+          {
+            q: 'Photoview 使用哪个人脸识别库？',
+            a: '它使用 dlib 的 Go 封装库 go-face，并加载仓库中的三个 dlib 模型文件。该依赖固定在 2021 年 6 月的一个 go-face 版本上。',
+          },
         ],
       },
       verdict: {
@@ -2314,11 +2532,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Photoview 官网](https://photoview.github.io/) — 功能概览（2026 年 10 月 30 日查阅）。',
-          '[Photoview README](https://github.com/photoview/photoview) — 功能、平台、数据库、部署与安全提示（2026 年 10 月 30 日查阅）。',
+          '[Photoview 官网](https://photoview.github.io/) — 功能概览。',
+          '[Photoview README](https://github.com/photoview/photoview) — 功能、平台、数据库、部署与安全提示。',
           '[Photoview 发布页](https://github.com/photoview/photoview/releases) — 2.4.0 版，发布于 2024 年 6 月 23 日。',
-          '[Photoview 人脸检测代码](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 识别库与环境设置（2026 年 10 月 30 日查阅）。',
-          '[Docker Hub 上的 Photoview](https://hub.docker.com/r/photoview/photoview) — 镜像标签（2026 年 10 月 30 日查阅）。',
+          '[Photoview 人脸检测代码](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 识别库与环境设置。',
+          '[Docker Hub 上的 Photoview](https://hub.docker.com/r/photoview/photoview) — 镜像标签。',
+          '[Photoview Docker 文档](https://photoview.github.io/en/docs/installation-docker) — Compose 配置、卷和更新方法。',
+          '[Photoview compose 示例](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — 只读媒体挂载、数据库服务和备份命令。',
+          '[Photoview 人物页面代码](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — 人脸命名、合并和移动。',
         ],
       },
       relatedReading: {
@@ -2336,21 +2557,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Image & Video Generation',
     heroImage: '/images/photoview-review-hero-ko.webp',
     title: 'Photoview 리뷰: 얼굴 인식을 로컬로 처리하는 셀프 호스팅 사진 갤러리',
     seoTitle: 'Photoview 리뷰: 얼굴 인식 셀프 호스팅 갤러리',
     intro:
-      'Photoview는 셀프 호스팅 개인 서버를 위한 무료 오픈소스 사진 갤러리입니다. 폴더를 지정하면 사진과 동영상을 스캔하고, 웹 브라우저에서 둘러볼 수 있습니다. AI 기능은 같은 사람의 사진을 묶어 주는 얼굴 인식 하나뿐입니다. 이 리뷰는 프로젝트의 웹사이트, README, GitHub 저장소(2026년 10월 30일 확인)를 바탕으로 하며, PromptQuorum은 소프트웨어를 직접 테스트하지 않았습니다.',
+      'Photoview는 셀프 호스팅 개인 서버를 위한 무료 오픈소스 사진 갤러리입니다. 폴더를 지정하면 사진과 동영상을 스캔하고, 웹 브라우저에서 둘러볼 수 있습니다. AI 기능은 같은 사람의 사진을 묶어 주는 얼굴 인식 하나뿐입니다. 이 리뷰는 프로젝트의 웹사이트, README, GitHub 저장소를 바탕으로 하며, PromptQuorum은 소프트웨어를 직접 테스트하지 않았습니다.',
     metaDescription:
       'Photoview 리뷰: 내 서버에서 얼굴 인식이 실행되는 무료 오픈소스 사진 갤러리입니다. Docker 설치 방법과 테스트하지 못한 부분을 정리했습니다.',
     twitterDescription:
       'Photoview 리뷰: 얼굴 인식을 로컬로 처리하는 셀프 호스팅 사진 갤러리로, AGPL-3.0 무료입니다. 출처가 확인한 내용과 남은 의문점입니다.',
     audience:
       '자기 서버의 폴더에 사진을 보관하면서, 출처가 확인한 내용과 프로젝트가 주장만 하는 내용, 그리고 비용을 알고 싶은 셀프 호스팅 사용자와 사진가입니다.',
-    readTime: '6분 읽기',
+    readTime: '7분 읽기',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'Photoview 리뷰',
@@ -2377,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '썸네일을 미리 생성하므로 규모가 큰 라이브러리도 빠르게 둘러볼 수 있습니다.',
           '동영상 하드웨어 가속은 선택 사항입니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2413,16 +2634,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지보수: 태그가 붙은 최신 릴리스는 2024년 6월 23일의 2.4.0이지만, master 브랜치에는 2026년 10월 29일에 커밋이 있었고 Docker Hub 태그도 같은 날 다시 빌드되었으므로 방치된 프로젝트 경고는 적용되지 않습니다.',
+          '유지보수: 태그가 붙은 최신 릴리스는 2024년 6월 23일의 2.4.0이지만, master 브랜치에는 2026년 12월 11일에 커밋이 있었고 Docker Hub 태그는 2026년 12월 10일에 다시 빌드되었으므로 방치된 프로젝트 경고는 적용되지 않습니다.',
           '설치: 데이터베이스와 환경 파일을 사용하는 Docker Compose이며, 데스크톱 설치 프로그램이나 앱 스토어 앱은 나와 있지 않습니다.',
           'AI: 기능은 얼굴 인식 하나이며, README와 웹사이트에는 라벨링이나 시맨틱 검색이 언급되어 있지 않습니다.',
           '비용: AGPL-3.0 라이선스로 무료이며, README와 웹사이트에 유료 에디션은 나와 있지 않습니다.',
-          '이용 방식: 브라우저 인터페이스만 제공하며, 모바일 앱은 나와 있지 않습니다.',
+          '이용 방식: 브라우저 화면을 사용합니다. 프로젝트 웹사이트에 따르면 공식 iOS 앱은 더 이상 유지보수되지 않으며 App Store에서도 제공되지 않습니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 프로젝트의 웹사이트, README, GitHub 저장소(2026년 10월 30일 확인)를 바탕으로 합니다. PromptQuorum은 Photoview를 설치하지 않았으므로 얼굴 인식의 정확도, 속도, 리소스 사용량은 평가하지 않았습니다.',
+            text: '이 리뷰는 프로젝트의 웹사이트, README, GitHub 저장소를 바탕으로 합니다. PromptQuorum은 Photoview를 설치하지 않았으므로 얼굴 인식의 정확도, 속도, 리소스 사용량은 평가하지 않았습니다.',
           },
         ],
       },
@@ -2438,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'get-it',
         title: '입수 방법',
         content: [
-          '**Photoview는 직접 설치하는 서버이며, 문서화된 방법은 Docker Compose입니다. 데스크톱용이나 휴대전화용 설치 프로그램은 없습니다.**',
+          '**Photoview는 직접 설치하는 서버 소프트웨어입니다. 문서에 나온 방법은 Docker Compose이며, 데스크톱 설치 파일이나 유지보수되는 공식 휴대폰 앱은 없습니다.**',
         ],
         columns: ['옵션', '입수 방법'],
         rows: [
@@ -2448,9 +2669,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '옵션': '웹사이트', '입수 방법': '[photoview.github.io](https://photoview.github.io/)' },
           { '옵션': '개인정보 처리방침', '입수 방법': '웹사이트와 README에서 개인정보 처리방침 페이지를 찾지 못했습니다' },
           { '옵션': '소스 코드', '입수 방법': '[github.com/photoview/photoview](https://github.com/photoview/photoview)' },
-          { '옵션': '공개 데모', '입수 방법': '[photos.qpqp.dk](https://photos.qpqp.dk/) (로그인 정보는 README에 있음)' },
+          { '옵션': '공개 데모', '입수 방법': '개발팀이 아닌 커뮤니티 운영: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)' },
         ],
-        note: '확인한 버전: 2024년 6월 23일에 공개된 릴리스 2.4.0이며, 태그가 붙은 가장 최근 릴리스입니다. GitHub에는 내려받을 파일이 나와 있지 않습니다. master 브랜치에는 2026년 10월 29일까지 커밋이 있었고, [Docker Hub](https://hub.docker.com/r/photoview/photoview)의 latest와 2.4.0 태그도 그날 마지막으로 푸시되었습니다. 터미널과 Docker가 필요합니다.',
+        note: '확인한 버전: 2024년 6월 23일에 공개된 릴리스 2.4.0이며, 태그가 붙은 가장 최근 릴리스입니다. GitHub에는 내려받을 파일이 나와 있지 않습니다. master 브랜치에는 2026년 12월 11일까지 커밋이 있었고, [Docker Hub](https://hub.docker.com/r/photoview/photoview)의 latest와 2.4.0 태그는 2026년 12월 10일에 마지막으로 푸시되었습니다. 터미널과 Docker가 필요합니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2503,6 +2724,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**공유.** 앨범과 개별 미디어를 공개 링크로 공유할 수 있으며, 비밀번호 보호도 선택할 수 있습니다.',
           '**지도.** EXIF 데이터에 GPS 좌표가 있는 사진은 지도에 표시할 수 있으며, 예시 설정에 따르면 직접 발급하는 무료 Mapbox 액세스 토큰이 필요합니다.',
           '**접근 제어.** README에 따르면 미디어 파일은 쿠키 토큰으로 보호되고, 비밀번호는 해시 처리되며, API는 엄격한 CORS 정책을 사용합니다.',
+          '**파일 처리.** 예시 compose 파일은 미디어 폴더를 읽기 전용으로 마운트하고, 섬네일은 별도의 캐시 폴더에 저장합니다.',
+          '**형식과 하드웨어.** 프로젝트 웹사이트에 따르면 RAW 이미지는 Darktable이, 웹용 동영상 변환은 FFmpeg가 처리하며 Raspberry Pi 같은 ARM 기기에서도 실행됩니다.',
+          '**다시 스캔.** 주기적 스캔 간격을 설정하면 수동 스캔 없이 새 파일이 반영됩니다.',
         ],
       },
       aiFeatures: {
@@ -2516,6 +2740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모델 파일.** 얼굴 감지, 랜드마크, 인식을 위한 dlib 모델 파일 세 개가 저장소의 data/models 폴더에 있으며, 경로는 설정할 수 있습니다.',
           '**실행 위치.** [얼굴 감지 코드](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection)는 로컬 라이브러리를 직접 호출하며, 읽어 본 파일에는 네트워크 요청이 없었습니다.',
           '**끄기.** PHOTOVIEW_DISABLE_FACE_RECOGNITION을 1로 설정하면 이 기능을 건너뜁니다.',
+          '**결과 수정.** [인물 페이지 코드](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage)에는 인물 이름 지정, 얼굴 그룹 병합, 개별 얼굴 이동·분리 대화상자가 있습니다.',
         ],
         note: 'README와 코드에 나와 있는 내용이며, PromptQuorum은 인식 속도를 측정하거나 테스트하지 않았습니다.',
       },
@@ -2550,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**릴리스와의 격차.** 태그가 붙은 최신 릴리스는 2024년 6월 것이고 master는 그 뒤로 진행되었습니다. 2.4.0과 얼마나 다른지는 비교하지 않았으며, README는 다음 릴리스에서 PostgreSQL 18을 권장 버전으로 삼는다고 밝히고 있습니다.',
           '**Mapbox로 가는 데이터.** 지도 기능이 Mapbox에 무엇을 보내는지, 무료 토큰에 대한 Mapbox의 약관은 확인하지 못했습니다.',
           '**리소스 사용량.** RAM이나 CPU 수치는 공개되어 있지 않으며, 실제 사용량은 측정하지 않았습니다.',
-          '**휴대전화 사용 경험.** 모바일 앱은 나와 있지 않으며, 브라우저 인터페이스가 휴대전화에서 어떻게 동작하는지는 테스트하지 않았습니다.',
+          '**휴대폰 사용.** 프로젝트 웹사이트는 공식 iOS 앱의 유지보수와 제공이 중단되었다고 밝힙니다. 브라우저 화면이 휴대폰에서 어떻게 작동하는지는 테스트하지 않았습니다.',
         ],
       },
       vsAlternatives: {
@@ -2558,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '경쟁 제품과 대안',
         content: [
-          '디렉터리에는 얼굴 인식을 갖춘 사진 라이브러리 도구가 세 가지 더 있으며, 그 밖에 무엇을 더하는지가 서로 다릅니다.',
+          '디렉터리에는 얼굴 인식을 갖춘 사진 라이브러리 도구가 세 가지 더 있으며, 그 밖에 무엇을 더하는지가 서로 다릅니다. README에서도 다른 셀프 호스팅 갤러리로 [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee)를 언급합니다.',
         ],
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
         rows: [
@@ -2588,6 +2813,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '도움은 어디서 받을 수 있나요?',
             a: 'README는 설치와 개발 관련 질문을 [Discord 서버](https://discord.gg/jQ392948u9)로 안내하며, 프로젝트는 Portainer 등 Docker Compose 위에 얹는 도구는 지원하지 않습니다.',
           },
+          {
+            q: 'Photoview 데모가 있나요?',
+            a: '네. README는 커뮤니티가 운영하는 데모 [photoview.demo.simafri.com](https://photoview.demo.simafri.com)를 안내합니다(사용자 demo, 비밀번호 demo1234). 개발팀이 운영하지 않고 보안을 보증하지 않으며 매일 밤 초기화됩니다.',
+          },
+          {
+            q: 'Docker로 Photoview를 어떻게 설치하나요?',
+            a: '[compose 예시 폴더](https://github.com/photoview/photoview/tree/master/docker-compose%20example)의 파일을 복사하고 미디어 경로와 데이터베이스 비밀번호를 설정한 뒤 make all을 실행합니다. 최소 구성 compose 파일도 있으며 Makefile에는 백업과 업데이트 명령이 있습니다.',
+          },
+          {
+            q: 'Photoview 휴대폰 앱이 있나요?',
+            a: '프로젝트 웹사이트에 따르면 공식 iOS 앱은 더 이상 유지보수되지 않고 App Store에서도 제공되지 않습니다. [소스 코드](https://github.com/photoview/photoview-ios)는 GitHub에 남아 있습니다. Android 앱은 안내되어 있지 않아 휴대폰에서는 브라우저를 사용합니다.',
+          },
+          {
+            q: '새 사진은 어떻게 추가하나요?',
+            a: '프로젝트 웹사이트 설명대로 Samba나 FTP 공유, Nextcloud 폴더 등을 통해 서버의 미디어 폴더에 파일을 넣습니다. 다시 스캔하면 반영됩니다.',
+          },
+          {
+            q: 'Photoview는 어떤 얼굴 인식 라이브러리를 사용하나요?',
+            a: 'dlib의 Go 래퍼인 go-face를 사용하며 저장소에 있는 dlib 모델 파일 세 개를 불러옵니다. 이 의존성은 2021년 6월 시점의 go-face 버전에 고정되어 있습니다.',
+          },
         ],
       },
       verdict: {
@@ -2600,11 +2845,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Photoview 웹사이트](https://photoview.github.io/) — 기능 개요, 2026년 10월 30일 확인.',
-          '[Photoview README](https://github.com/photoview/photoview) — 기능, 플랫폼, 데이터베이스, 설치 및 보안 참고 사항, 2026년 10월 30일 확인.',
+          '[Photoview 웹사이트](https://photoview.github.io/) — 기능 개요.',
+          '[Photoview README](https://github.com/photoview/photoview) — 기능, 플랫폼, 데이터베이스, 설치 및 보안 참고 사항.',
           '[Photoview 릴리스](https://github.com/photoview/photoview/releases) — 릴리스 2.4.0, 2024년 6월 23일 공개.',
-          '[Photoview 얼굴 감지 코드](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 인식 라이브러리와 환경 설정, 2026년 10월 30일 확인.',
-          '[Docker Hub의 Photoview](https://hub.docker.com/r/photoview/photoview) — 이미지 태그, 2026년 10월 30일 확인.',
+          '[Photoview 얼굴 감지 코드](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 인식 라이브러리와 환경 설정.',
+          '[Docker Hub의 Photoview](https://hub.docker.com/r/photoview/photoview) — 이미지 태그.',
+          '[Photoview Docker 문서](https://photoview.github.io/en/docs/installation-docker) — Compose 설정, 볼륨, 업데이트 방법.',
+          '[Photoview compose 예시](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — 읽기 전용 미디어 마운트, 데이터베이스, 백업 명령.',
+          '[Photoview 인물 페이지 코드](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — 얼굴 이름 지정, 병합, 이동.',
         ],
       },
       relatedReading: {

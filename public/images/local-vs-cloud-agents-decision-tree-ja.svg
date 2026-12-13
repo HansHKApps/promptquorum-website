@@ -9,19 +9,19 @@
 
   <text x="48" y="110" font-size="12" font-weight="700" fill="#1C1B1F" font-family="system-ui, sans-serif">最適：</text>
   <text x="48" y="130" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• 複雑な推論タスク</text>
-  <text x="48" y="148" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• インタラクティブ チャット UI (&lt;500ms)</text>
-  <text x="48" y="166" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• 低ボリューム (&lt;50M/月)</text>
+  <text x="48" y="148" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• インタラクティブ チャット UI</text>
+  <text x="48" y="166" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• 低ボリューム (&lt;2000万/月)</text>
   <text x="48" y="184" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• 非機密データ</text>
   <text x="48" y="202" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• DevOps不要</text>
 
   <line x1="48" y1="220" x2="308" y2="220" stroke="#E8DEF8" stroke-width="1"/>
 
   <text x="48" y="240" font-size="12" font-weight="700" fill="#1C1B1F" font-family="system-ui, sans-serif">モデル:</text>
-  <text x="48" y="258" font-size="11" fill="#49454F" font-family="'SF Mono', Monaco, monospace">GPT-4, Claude 4.6,</text>
-  <text x="48" y="273" font-size="11" fill="#49454F" font-family="'SF Mono', Monaco, monospace">Gemini 2.5 Pro</text>
+  <text x="48" y="258" font-size="11" fill="#49454F" font-family="'SF Mono', Monaco, monospace">GPT-5.6, Claude Sonnet 5</text>
+  <text x="48" y="273" font-size="11" fill="#49454F" font-family="'SF Mono', Monaco, monospace"></text>
 
   <text x="48" y="300" font-size="12" font-weight="700" fill="#1C1B1F" font-family="system-ui, sans-serif">コスト:</text>
-  <text x="48" y="318" font-size="11" font-weight="700" fill="#34A853" font-family="'SF Mono', Monaco, monospace">$20/1M トークン</text>
+  <text x="48" y="318" font-size="11" font-weight="700" fill="#34A853" font-family="'SF Mono', Monaco, monospace">$4〜4.50/1M トークン</text>
 
   <text x="48" y="345" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">問題: ベンダー ロック イン</text>
 
@@ -32,7 +32,7 @@
 
   <text x="452" y="110" font-size="12" font-weight="700" fill="#1C1B1F" font-family="system-ui, sans-serif">最適：</text>
   <text x="452" y="130" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• プライバシー重視データ</text>
-  <text x="452" y="148" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• 高ボリューム (&gt;50M/月)</text>
+  <text x="452" y="148" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• 高ボリューム (&gt;3000万/月)</text>
   <text x="452" y="166" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• GDPR/HIPAA/SOC2</text>
   <text x="452" y="184" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• カスタム制御</text>
   <text x="452" y="202" font-size="11" fill="#49454F" font-family="system-ui, sans-serif">• オフライン操作</text>

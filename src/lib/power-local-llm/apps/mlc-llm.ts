@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // per llm.mlc.ai/docs: MLC LLM is a universal deployment engine targeting many backends (CUDA/ROCm/Metal/Vulkan GPUs, WebGPU, iOS, Android, and CPU via LLVM) — its docs state a model must "fit within the memory and computing budget of the corresponding hardware backend" but publish no single fixed RAM/VRAM floor or GPU requirement across all of them, verified 2026-09-13
-  stars: 23134,
+  stars: 23441,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['serve'],
@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-06', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest commit), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/mlc-ai/mlc-llm',
 }

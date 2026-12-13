@@ -1,0 +1,191 @@
+
+## 2026-12-13 (vs origin/main)
+- How to Measure AI Hallucinations
+- Measure hallucinations on your own task: collect questions whose correct answers you know, run them through the model, and count the answers that contain an unsupported or false claim. Divide that count by the number of answers to get your rate.
+- **Build a test set.** Use real questions from your work, including some the model should answer with "I don\'t know".
+- **Score against the source.** For document-based answers, the Ragas [faithfulness metric](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) divides the claims supported by the retrieved text by all claims in the response.
+- **Automate the check.** Tools such as the DeepEval [hallucination metric](https://deepeval.com/docs/metrics-hallucination) compare an output with the context you supply. An automated score can be wrong, so spot-check it by hand.
+- **Re-run after changes.** Repeat the same test set when you change the model, the prompt or the retrieval setup.
+- How to Debug a Hallucinated Answer
+- Debug a hallucination by finding out which input led to the false claim. Change one thing at a time and re-run the same question.
+- **Reproduce it.** Save the exact prompt, context, model name and settings, then run it several times.
+- **Check the context.** Was the correct fact in the text the model received? If not, fix the data or the retrieval step first.
+- **Check the instruction.** If the fact was there, require a quote from the text and allow "not found" as an answer.
+- **Check the chain.** In multi-step or agent workflows, verify each intermediate result, because a later step can treat an invented one as fact.
+- **Keep the case.** Add the failing prompt to your test set so the error is noticed if it returns.
+- Regulators increasingly expect organizations to manage inaccurate AI output. In the EU, [Article 15 of the AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15) requires high-risk AI systems to reach an appropriate level of accuracy, robustness and cybersecurity throughout their lif
+- Does a lower temperature stop hallucinations?
+- No. Temperature controls how random the word selection is, so a lower value gives more repeatable answers, not verified ones ([Google prompting guide](https://ai.google.dev/gemini-api/docs/prompting-strategies)). The model can give the same wrong answer every time. Some current models ignore a custo
+- Does fine-tuning reduce hallucinations?
+- Not automatically. A 2024 study found that fine-tuning examples containing facts new to the model were learned more slowly and, once learned, increased its tendency to hallucinate ([Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)). For changing or missing facts, supplying the documents with 
+- Google. "Prompt design strategies." [Gemini API docs](https://ai.google.dev/gemini-api/docs/prompting-strategies) — describes the temperature setting.
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024). "Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?" [arXiv](https://arxiv.org/abs/2405.05904) — effect of fine-tuning on new facts.
+- Ragas. "Faithfulness." [Ragas documentation](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — claim-support score for answers from retrieved text.
+- DeepEval. "Hallucination Metric." [DeepEval documentation](https://deepeval.com/docs/metrics-hallucination) — checks output against supplied context.
+- KI-Halluzinationen messen
+- Messen Sie Halluzinationen an Ihrer eigenen Aufgabe: Sammeln Sie Fragen, deren richtige Antworten Sie kennen, lassen Sie das Modell antworten und zählen Sie die Antworten mit einer unbelegten oder falschen Aussage. Teilen Sie diese Zahl durch die Zahl aller Antworten, erhalten Sie Ihre Quote.
+- **Testsatz aufbauen.** Nutzen Sie echte Fragen aus Ihrer Arbeit, darunter einige, auf die das Modell mit „Ich weiß es nicht" antworten sollte.
+- **Gegen die Quelle bewerten.** Bei dokumentbasierten Antworten teilt die Ragas-Metrik [Faithfulness](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) die durch den abgerufenen Text belegten Aussagen durch alle Aussagen der Antwort.
+- **Prüfung automatisieren.** Werkzeuge wie die DeepEval-[Halluzinationsmetrik](https://deepeval.com/docs/metrics-hallucination) vergleichen eine Ausgabe mit dem mitgegebenen Kontext. Ein automatischer Wert kann falsch liegen, prüfen Sie daher stichprobenartig von Hand.
+- **Nach Änderungen wiederholen.** Führen Sie denselben Testsatz erneut aus, wenn Sie Modell, Prompt oder Retrieval ändern.
+- So debuggen Sie eine halluzinierte Antwort
+- Beim Debuggen einer Halluzination finden Sie heraus, welche Eingabe zur falschen Aussage geführt hat. Ändern Sie immer nur eine Sache und stellen Sie dieselbe Frage erneut.
+- **Reproduzieren.** Speichern Sie den genauen Prompt, den Kontext, den Modellnamen und die Einstellungen und führen Sie den Aufruf mehrmals aus.
+- **Kontext prüfen.** Stand die richtige Tatsache in dem Text, den das Modell erhalten hat? Falls nicht, korrigieren Sie zuerst die Daten oder das Retrieval.
+- **Anweisung prüfen.** War die Tatsache vorhanden, verlangen Sie ein wörtliches Zitat aus dem Text und erlauben Sie „nicht gefunden" als Antwort.
+- **Kette prüfen.** Bei mehrstufigen Abläufen oder Agenten kontrollieren Sie jedes Zwischenergebnis, denn ein späterer Schritt kann ein erfundenes als Tatsache behandeln.
+- **Fall aufbewahren.** Nehmen Sie den fehlerhaften Prompt in Ihren Testsatz auf, damit ein erneuter Fehler auffällt.
+- Regulierer erwarten zunehmend, dass Organisationen ungenaue KI-Ausgaben beherrschen. In der EU verlangt [Artikel 15 der KI-Verordnung](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15), dass Hochrisiko-KI-Systeme über ihren gesamten Lebenszyklus ein angemessenes Maß an Genauigkeit, Robu
+- Stoppt eine niedrigere Temperatur Halluzinationen?
+- Nein. Die Temperatur steuert, wie zufällig die Wortauswahl ist. Ein niedriger Wert liefert wiederholbarere, aber keine geprüften Antworten ([Google-Leitfaden zum Prompting](https://ai.google.dev/gemini-api/docs/prompting-strategies)). Das Modell kann jedes Mal dieselbe falsche Antwort geben. Manche 
+- Verringert Fine-Tuning Halluzinationen?
+- Nicht automatisch. Eine Studie von 2024 ergab, dass Fine-Tuning-Beispiele mit für das Modell neuen Fakten langsamer gelernt wurden und danach die Neigung zu Halluzinationen erhöhten ([Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)). Bei neuen oder fehlenden Fakten ist es meist der bessere e
+- Google. „Prompt design strategies." [Gemini-API-Dokumentation](https://ai.google.dev/gemini-api/docs/prompting-strategies) — beschreibt die Temperatur-Einstellung.
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024). „Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?" [arXiv](https://arxiv.org/abs/2405.05904) — Wirkung von Fine-Tuning mit neuen Fakten.
+- Ragas. „Faithfulness." [Ragas-Dokumentation](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — Anteil belegter Aussagen bei Antworten aus abgerufenem Text.
+- DeepEval. „Hallucination Metric." [DeepEval-Dokumentation](https://deepeval.com/docs/metrics-hallucination) — prüft Ausgaben gegen den mitgegebenen Kontext.
+- Cómo medir las alucinaciones de IA
+- Mide las alucinaciones en tu propia tarea: reúne preguntas cuya respuesta correcta conozcas, pásalas por el modelo y cuenta las respuestas con una afirmación falsa o sin respaldo. Divide ese número entre el total de respuestas para obtener tu tasa.
+- **Crea un conjunto de prueba.** Usa preguntas reales de tu trabajo, incluidas algunas a las que el modelo debería responder "no lo sé".
+- **Puntúa contra la fuente.** En respuestas basadas en documentos, la [métrica de fidelidad](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) de Ragas divide las afirmaciones respaldadas por el texto recuperado entre todas las afirmaciones.
+- **Automatiza la revisión.** Herramientas como la [métrica de alucinación](https://deepeval.com/docs/metrics-hallucination) de DeepEval comparan la salida con el contexto que aportas. Una puntuación automática puede fallar, así que revisa muestras a mano.
+- **Repite tras cada cambio.** Vuelve a ejecutar el mismo conjunto cuando cambies el modelo, el prompt o la recuperación.
+- Depuración de IA: cómo depurar una respuesta alucinada
+- Depurar una alucinación consiste en averiguar qué entrada llevó a la afirmación falsa. Cambia una sola cosa cada vez y vuelve a hacer la misma pregunta.
+- **Reprodúcela.** Guarda el prompt exacto, el contexto, el nombre del modelo y los ajustes, y ejecútalo varias veces.
+- **Revisa el contexto.** ¿Estaba el dato correcto en el texto que recibió el modelo? Si no, corrige primero los datos o la recuperación.
+- **Revisa la instrucción.** Si el dato estaba, exige una cita literal del texto y permite responder "no encontrado".
+- **Revisa la cadena.** En flujos de varios pasos o con agentes, verifica cada resultado intermedio, porque un paso posterior puede tratar uno inventado como un hecho.
+- **Conserva el caso.** Añade el prompt que falló a tu conjunto de prueba para detectar el error si vuelve.
+- Los reguladores esperan cada vez más que las organizaciones controlen las salidas inexactas de la IA. En la UE, el [artículo 15 del Reglamento de IA](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15) exige que los sistemas de IA de alto riesgo alcancen un nivel adecuado de exactitud, so
+- ¿Bajar la temperatura evita las alucinaciones?
+- No. La temperatura controla cuánto azar hay en la elección de palabras; un valor bajo da respuestas más repetibles, no verificadas ([guía de prompting de Google](https://ai.google.dev/gemini-api/docs/prompting-strategies)). El modelo puede dar la misma respuesta errónea siempre. Algunos modelos actu
+- ¿El fine-tuning reduce las alucinaciones?
+- No automáticamente. Un estudio de 2024 halló que los ejemplos de fine-tuning con datos nuevos para el modelo se aprendían más despacio y, una vez aprendidos, aumentaban su tendencia a alucinar ([Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)). Para datos que cambian o faltan, suele ser mejo
+- Google. «Prompt design strategies». [Documentación de la API de Gemini](https://ai.google.dev/gemini-api/docs/prompting-strategies) — describe el ajuste de temperatura.
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024). «Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?» [arXiv](https://arxiv.org/abs/2405.05904) — efecto del fine-tuning con datos nuevos.
+- Ragas. «Faithfulness». [Documentación de Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — proporción de afirmaciones respaldadas en respuestas con texto recuperado.
+- DeepEval. «Hallucination Metric». [Documentación de DeepEval](https://deepeval.com/docs/metrics-hallucination) — compara la salida con el contexto aportado.
+- كيف تقيس هلوسات الذكاء الاصطناعي
+- قِس الهلوسة على مهمتك أنت: اجمع أسئلة تعرف إجاباتها الصحيحة، ومرّرها على النموذج، ثم احسب الإجابات التي تحتوي على ادعاء خاطئ أو بلا سند. اقسم هذا العدد على عدد الإجابات كلها لتحصل على معدلك.
+- **أنشئ مجموعة اختبار.** استخدم أسئلة حقيقية من عملك، ومنها أسئلة يجب أن يجيب النموذج عنها بـ«لا أعرف».
+- **قيّم مقابل المصدر.** في الإجابات المبنية على المستندات، يقسم [مقياس Faithfulness](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) من Ragas عدد الادعاءات المدعومة بالنص المسترجَع على عدد ادعاءات الإجابة كلها.
+- **أتمت الفحص.** تقارن أدوات مثل [مقياس الهلوسة](https://deepeval.com/docs/metrics-hallucination) من DeepEval المخرجات بالسياق الذي تقدّمه. قد تخطئ الدرجة الآلية، فراجع عينات يدويًا.
+- **أعد الاختبار بعد التغييرات.** شغّل المجموعة نفسها عند تغيير النموذج أو التعليمات أو إعداد الاسترجاع.
+- كيف تتتبع سبب إجابة مهلوسة وتصلحها
+- تصحيح الهلوسة يعني معرفة المُدخل الذي أدى إلى الادعاء الخاطئ. غيّر أمرًا واحدًا في كل مرة ثم أعد طرح السؤال نفسه.
+- **أعد إنتاج الخطأ.** احفظ التعليمات والسياق واسم النموذج والإعدادات كما هي، ثم شغّلها عدة مرات.
+- **افحص السياق.** هل كانت المعلومة الصحيحة موجودة في النص الذي تلقاه النموذج؟ إن لم تكن، فأصلح البيانات أو خطوة الاسترجاع أولًا.
+- **افحص التعليمات.** إن كانت المعلومة موجودة، فاطلب اقتباسًا حرفيًا من النص واسمح بالإجابة «غير موجود».
+- **افحص سلسلة الخطوات.** في المهام متعددة الخطوات أو مع الوكلاء، تحقق من كل نتيجة وسيطة، لأن خطوة لاحقة قد تعامل معلومة مختلقة على أنها حقيقة.
+- **احتفظ بالحالة.** أضف التعليمات التي فشلت إلى مجموعة الاختبار حتى تلاحظ الخطأ إذا عاد.
+- يتوقع المنظّمون بصورة متزايدة أن تتحكم المؤسسات في المخرجات غير الدقيقة للذكاء الاصطناعي. ففي الاتحاد الأوروبي تشترط [المادة 15 من قانون الذكاء الاصطناعي](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15) أن تبلغ أنظمة الذكاء الاصطناعي عالية المخاطر مستوى مناسبًا من الدقة والمتانة والأم
+- هل يمنع خفض قيمة temperature الهلوسة؟
+- لا. يتحكم temperature في درجة العشوائية عند اختيار الكلمات، فالقيمة المنخفضة تعطي إجابات أكثر تكرارًا لا إجابات مُتحقَّقًا منها ([دليل Google لصياغة التعليمات](https://ai.google.dev/gemini-api/docs/prompting-strategies)). وقد يعطي النموذج الإجابة الخاطئة نفسها في كل مرة. بعض النماذج الحالية تتجاهل ا
+- هل يقلل الضبط الدقيق (fine-tuning) الهلوسة؟
+- ليس تلقائيًا. وجدت دراسة عام 2024 أن أمثلة الضبط الدقيق التي تحوي حقائق جديدة على النموذج تُتعلَّم ببطء أكبر، وبعد تعلمها تزيد ميله إلى الهلوسة ([Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)). وللحقائق المتغيرة أو الناقصة يكون تزويد النموذج بالمستندات عبر الاسترجاع خطوة أولى أفضل عادةً.
+- Google. «Prompt design strategies». [وثائق Gemini API](https://ai.google.dev/gemini-api/docs/prompting-strategies) — يشرح إعداد temperature.
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024). «Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?» [arXiv](https://arxiv.org/abs/2405.05904) — أثر الضبط الدقيق بحقائق جديدة.
+- Ragas. «Faithfulness». [وثائق Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — نسبة الادعاءات المدعومة بالنص المسترجَع.
+- DeepEval. «Hallucination Metric». [وثائق DeepEval](https://deepeval.com/docs/metrics-hallucination) — يقارن المخرجات بالسياق المقدَّم.
+- Teste de alucinação em LLMs: como medir
+- Meça as alucinações na sua própria tarefa: reúna perguntas cujas respostas corretas você conhece, envie-as ao modelo e conte as respostas com uma afirmação falsa ou sem respaldo. Divida esse número pelo total de respostas para obter a sua taxa.
+- **Monte um conjunto de teste.** Use perguntas reais do seu trabalho, incluindo algumas às quais o modelo deveria responder "não sei".
+- **Pontue contra a fonte.** Em respostas baseadas em documentos, a [métrica de fidelidade](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) do Ragas divide as afirmações sustentadas pelo texto recuperado por todas as afirmações.
+- **Automatize a checagem.** Ferramentas como a [métrica de alucinação](https://deepeval.com/docs/metrics-hallucination) do DeepEval comparam a saída com o contexto fornecido. Uma nota automática pode errar, então confira amostras manualmente.
+- **Repita após mudanças.** Rode o mesmo conjunto quando mudar o modelo, o prompt ou a recuperação.
+- Como depurar uma resposta alucinada em agentes e LLMs
+- Depurar uma alucinação é descobrir qual entrada levou à afirmação falsa. Mude uma coisa de cada vez e faça a mesma pergunta novamente.
+- **Reproduza.** Salve o prompt exato, o contexto, o nome do modelo e as configurações e execute várias vezes.
+- **Confira o contexto.** O fato correto estava no texto que o modelo recebeu? Se não, corrija primeiro os dados ou a recuperação.
+- **Confira a instrução.** Se o fato estava lá, exija uma citação literal do texto e permita "não encontrado" como resposta.
+- **Confira a cadeia.** Em fluxos de várias etapas ou com agentes, verifique cada resultado intermediário, pois uma etapa posterior pode tratar um dado inventado como fato.
+- **Guarde o caso.** Adicione o prompt que falhou ao conjunto de teste para perceber o erro se ele voltar.
+- Os reguladores esperam cada vez mais que as organizações controlem saídas imprecisas de IA. Na UE, o [artigo 15 da Lei de IA](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15) exige que sistemas de IA de alto risco atinjam um nível adequado de exatidão, robustez e cibersegurança durante
+- Uma temperatura mais baixa acaba com as alucinações?
+- Não. A temperatura controla o grau de aleatoriedade na escolha das palavras; um valor baixo gera respostas mais repetíveis, não verificadas ([guia de prompts do Google](https://ai.google.dev/gemini-api/docs/prompting-strategies)). O modelo pode dar a mesma resposta errada sempre. Alguns modelos atua
+- O fine-tuning reduz alucinações?
+- Não automaticamente. Um estudo de 2024 constatou que exemplos de fine-tuning com fatos novos para o modelo eram aprendidos mais devagar e, depois de aprendidos, aumentavam a tendência a alucinar ([Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)). Para fatos que mudam ou faltam, fornecer os d
+- Google. "Prompt design strategies." [Documentação da API Gemini](https://ai.google.dev/gemini-api/docs/prompting-strategies) — descreve a configuração de temperatura.
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024). "Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?" [arXiv](https://arxiv.org/abs/2405.05904) — efeito do fine-tuning com fatos novos.
+- Ragas. "Faithfulness." [Documentação do Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — proporção de afirmações sustentadas pelo texto recuperado.
+- DeepEval. "Hallucination Metric." [Documentação do DeepEval](https://deepeval.com/docs/metrics-hallucination) — compara a saída com o contexto fornecido.
+- Comment mesurer les hallucinations d\'un LLM
+- Mesurez les hallucinations sur votre propre tâche : réunissez des questions dont vous connaissez la bonne réponse, soumettez-les au modèle et comptez les réponses contenant une affirmation fausse ou non étayée. Divisez ce nombre par le total des réponses pour obtenir votre taux d\'hallucination.
+- **Créez un jeu de test.** Utilisez de vraies questions de votre travail, dont certaines auxquelles le modèle devrait répondre « je ne sais pas ».
+- **Notez par rapport à la source.** Pour les réponses fondées sur des documents, la [métrique de fidélité](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) de Ragas divise les affirmations étayées par le texte récupéré par le total des affirmations.
+- **Automatisez la vérification.** Des outils comme la [métrique d\'hallucination](https://deepeval.com/docs/metrics-hallucination) de DeepEval comparent une sortie au contexte fourni. Un score automatique peut se tromper : contrôlez un échantillon à la main.
+- **Relancez après chaque changement.** Repassez le même jeu de test quand vous changez de modèle, d\'invite ou de système de récupération.
+- Comment déboguer une réponse hallucinée
+- Déboguer une hallucination, c\'est trouver quelle entrée a produit l\'affirmation fausse. Changez un seul élément à la fois et reposez la même question.
+- **Reproduisez-la.** Enregistrez l\'invite exacte, le contexte, le nom du modèle et les réglages, puis relancez plusieurs fois.
+- **Vérifiez le contexte.** La bonne information figurait-elle dans le texte reçu par le modèle ? Sinon, corrigez d\'abord les données ou la récupération.
+- **Vérifiez la consigne.** Si l\'information y était, exigez une citation littérale et autorisez la réponse « introuvable ».
+- **Vérifiez la chaîne.** Dans un processus en plusieurs étapes ou avec des agents, contrôlez chaque résultat intermédiaire, car une étape suivante peut prendre une invention pour un fait.
+- **Conservez le cas.** Ajoutez l\'invite fautive à votre jeu de test pour repérer l\'erreur si elle revient.
+- Les régulateurs attendent de plus en plus des organisations qu\'elles maîtrisent les sorties inexactes de l\'IA. Dans l\'UE, l\'[article 15 du règlement sur l\'IA](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15) exige que les systèmes d\'IA à haut risque atteignent un niveau approprié
+- Une température plus basse empêche-t-elle les hallucinations ?
+- Non. La température règle la part de hasard dans le choix des mots : une valeur basse donne des réponses plus reproductibles, pas des réponses vérifiées ([guide de Google sur les invites](https://ai.google.dev/gemini-api/docs/prompting-strategies)). Le modèle peut répéter la même erreur à chaque foi
+- Le fine-tuning réduit-il les hallucinations ?
+- Pas automatiquement. Une étude de 2024 a montré que les exemples de fine-tuning contenant des faits nouveaux pour le modèle étaient appris plus lentement et, une fois appris, augmentaient sa tendance à halluciner ([Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)). Pour des faits manquants ou
+- Google. « Prompt design strategies. » [Documentation de l\'API Gemini](https://ai.google.dev/gemini-api/docs/prompting-strategies) — décrit le réglage de température.
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024). « Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations? » [arXiv](https://arxiv.org/abs/2405.05904) — effet du fine-tuning sur des faits nouveaux.
+- Ragas. « Faithfulness. » [Documentation Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — part des affirmations étayées par le texte récupéré.
+- DeepEval. « Hallucination Metric. » [Documentation DeepEval](https://deepeval.com/docs/metrics-hallucination) — compare la sortie au contexte fourni.
+- ハルシネーションは自分の用途で測定します。正しい答えが分かっている質問を集めてモデルに回答させ、誤りや根拠のない主張を含む回答を数えます。その数を回答の総数で割ると発生率になります。
+- **テストセットを作る。** 実務の質問を使い、「わかりません」と答えるべき質問も含めます。
+- **出典と照らして採点する。** 文書に基づく回答では、Ragasの[Faithfulness指標](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/)が、取得した文章に裏付けられる主張の数を回答内の全主張の数で割ります。
+- **確認を自動化する。** DeepEvalの[ハルシネーション指標](https://deepeval.com/docs/metrics-hallucination)などは、出力を与えた文脈と比較します。自動スコアは誤ることがあるため、一部は手作業で確認してください。
+- **変更後に再実行する。** モデル、プロンプト、検索の設定を変えたら、同じテストセットをもう一度実行します。
+- ハルシネーションのデバッグとは、どの入力が誤った主張につながったかを突き止めることです。一度に変えるのは一か所だけにして、同じ質問をもう一度実行します。
+- **再現する。** プロンプト、文脈、モデル名、設定をそのまま保存し、複数回実行します。
+- **文脈を確認する。** 正しい事実は、モデルに渡した文章に含まれていましたか。含まれていなければ、まずデータか検索の処理を直します。
+- **指示を確認する。** 事実が含まれていた場合は、本文からの引用を求め、「見つからない」という回答を許可します。
+- **処理の連鎖を確認する。** 複数ステップやエージェントの処理では、途中の結果を一つずつ検証します。後のステップが作り話を事実として扱うことがあるためです。
+- **事例を残す。** 失敗したプロンプトをテストセットに追加し、再発に気づけるようにします。
+- 規制当局は、組織が不正確なAI出力を管理することをますます求めています。EUでは、[AI規則の第15条](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15)が、高リスクAIシステムにライフサイクル全体を通じて適切なレベルの正確性、堅牢性、サイバーセキュリティを求めています。米国では、NIST の Generative AI Profile（[NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1)）が、組織が管理すべきリスクの1つとしてconfabulation（作話）を
+- temperatureを下げればハルシネーションはなくなりますか？
+- いいえ。temperatureは単語選択のランダム性を調整する設定です。値を下げると回答は再現しやすくなりますが、検証されるわけではありません（[Googleのプロンプト設計ガイド](https://ai.google.dev/gemini-api/docs/prompting-strategies)）。毎回同じ誤答を返すこともあります。独自のtemperatureを無視する現行モデルもあるため、提供元のドキュメントを確認してください。
+- ファインチューニングでハルシネーションは減りますか？
+- 自動的には減りません。2024年の研究では、モデルが知らなかった事実を含むファインチューニング例は学習が遅く、学習された後はハルシネーションの傾向を高めました（[Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)）。変化する情報や不足する情報には、まず検索で文書を与える方法が一般に適しています。
+- Google「Prompt design strategies」[Gemini APIドキュメント](https://ai.google.dev/gemini-api/docs/prompting-strategies) — temperature設定の説明。
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024)「Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?」[arXiv](https://arxiv.org/abs/2405.05904) — 新しい事実でのファインチューニングの影響。
+- Ragas「Faithfulness」[Ragasドキュメント](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — 取得文章に裏付けられる主張の割合。
+- DeepEval「Hallucination Metric」[DeepEvalドキュメント](https://deepeval.com/docs/metrics-hallucination) — 出力を与えた文脈と照合。
+- 应在自己的任务上测量AI幻觉：收集一批你知道正确答案的问题，让模型作答，统计含有错误或无依据说法的回答数量，再除以回答总数，即得到你的幻觉率。
+- **建立测试集。** 使用工作中的真实问题，其中应包含一些模型本该回答“我不知道”的问题。
+- **对照来源评分。** 对基于文档的回答，Ragas的[忠实度指标](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/)用检索文本所支持的主张数除以回答中的全部主张数。
+- **自动化检查。** DeepEval的[幻觉指标](https://deepeval.com/docs/metrics-hallucination)等工具会把输出与你提供的上下文进行比较。自动评分可能出错，请人工抽查。
+- **改动后重新测试。** 当你更换模型、提示词或检索设置时，用同一测试集再跑一遍。
+- 调试AI幻觉，就是找出是哪一项输入导致了错误说法。每次只改动一处，然后重新提出同一个问题。
+- **复现问题。** 保存完整的提示词、上下文、模型名称和参数，然后多运行几次。
+- **检查上下文。** 正确的事实是否在模型收到的文本里？如果不在，先修正数据或检索环节。
+- **检查指令。** 如果事实在文本里，就要求模型引用原文，并允许回答“未找到”。
+- **检查链路。** 在多步骤或智能体流程中，逐一核实中间结果，因为后续步骤可能把编造的内容当成事实。
+- **保留案例。** 把出错的提示词加入测试集，这样错误再次出现时能及时发现。
+- 监管机构越来越期望各组织管控不准确的AI输出。在欧盟，[《AI法案》第15条](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15)要求高风险AI系统在其整个生命周期内达到适当水平的准确性、稳健性和网络安全。在美国，NIST 的 Generative AI Profile（[NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1)）把confabulation（虚构）列为组织应当管理的风险之一。 根据欧盟《人工智能数字综合法案》，高风险义务对独立系统自2027年12月2日起
+- 不能。温度参数控制选词的随机程度，调低后回答更容易复现，但并未经过核实（[Google提示词设计指南](https://ai.google.dev/gemini-api/docs/prompting-strategies)）。模型可能每次都给出同一个错误答案。部分现行模型会忽略自定义温度值，请查阅服务商文档。
+- 不会自动减少。2024年的一项研究发现，含有模型原本不知道的事实的微调样本学得更慢，学会之后还会提高模型产生幻觉的倾向（[Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)）。对于经常变化或缺失的事实，通常应先通过检索把文档提供给模型。
+- Google《Prompt design strategies》[Gemini API文档](https://ai.google.dev/gemini-api/docs/prompting-strategies) — 介绍温度参数。
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024)《Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?》[arXiv](https://arxiv.org/abs/2405.05904) — 用新事实微调的影响。
+- Ragas《Faithfulness》[Ragas文档](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — 检索文本所支持主张的比例。
+- DeepEval《Hallucination Metric》[DeepEval文档](https://deepeval.com/docs/metrics-hallucination) — 将输出与所给上下文对照。
+- AI 환각은 자신의 작업에서 직접 측정해야 합니다. 정답을 알고 있는 질문을 모아 모델에게 답하게 한 뒤, 거짓이거나 근거 없는 주장이 담긴 답변을 셉니다. 그 수를 전체 답변 수로 나누면 환각 발생률이 됩니다.
+- **테스트 세트를 만듭니다.** 실제 업무 질문을 사용하고, 모델이 "모릅니다"라고 답해야 하는 질문도 포함합니다.
+- **출처와 대조해 채점합니다.** 문서 기반 답변에서는 Ragas의 [충실도 지표](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/)가 검색된 텍스트로 뒷받침되는 주장 수를 답변의 전체 주장 수로 나눕니다.
+- **확인을 자동화합니다.** DeepEval의 [환각 지표](https://deepeval.com/docs/metrics-hallucination) 같은 도구는 출력을 제공한 문맥과 비교합니다. 자동 점수는 틀릴 수 있으므로 일부는 직접 확인하세요.
+- **변경 후 다시 실행합니다.** 모델, 프롬프트 또는 검색 설정을 바꾸면 같은 테스트 세트를 다시 돌립니다.
+- 환각 디버깅은 어떤 입력이 거짓 주장을 낳았는지 찾아내는 작업입니다. 한 번에 한 가지만 바꾸고 같은 질문을 다시 실행합니다.
+- **재현합니다.** 프롬프트, 문맥, 모델 이름, 설정을 그대로 저장한 뒤 여러 번 실행합니다.
+- **문맥을 확인합니다.** 올바른 사실이 모델에 전달한 텍스트에 있었나요? 없었다면 먼저 데이터나 검색 단계를 고칩니다.
+- **지시를 확인합니다.** 사실이 있었다면 본문 인용을 요구하고 "찾을 수 없음"이라는 답을 허용합니다.
+- **연결 단계를 확인합니다.** 여러 단계나 에이전트 흐름에서는 중간 결과를 하나씩 검증합니다. 뒤 단계가 지어낸 내용을 사실로 다룰 수 있기 때문입니다.
+- **사례를 보관합니다.** 실패한 프롬프트를 테스트 세트에 추가해 오류가 다시 나타나면 알아차릴 수 있게 합니다.
+- 규제 당국은 조직이 부정확한 AI 출력을 관리하기를 점점 더 기대하고 있습니다. EU에서는 [AI법 제15조](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15)가 고위험 AI 시스템이 전체 수명 주기 동안 적절한 수준의 정확성, 견고성, 사이버 보안을 달성하도록 요구합니다. 미국에서는 NIST의 Generative AI Profile([NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1))이 조직이 관리해야 할 위험 중 하나로 
+- temperature를 낮추면 환각이 사라지나요?
+- 아닙니다. temperature는 단어 선택의 무작위성을 조절합니다. 값을 낮추면 답변이 더 일정해질 뿐 검증되는 것은 아닙니다([Google 프롬프트 설계 가이드](https://ai.google.dev/gemini-api/docs/prompting-strategies)). 모델이 매번 같은 오답을 낼 수도 있습니다. 일부 최신 모델은 사용자 지정 temperature를 무시하므로 제공업체 문서를 확인하세요.
+- 자동으로 줄지는 않습니다. 2024년 연구에 따르면 모델이 몰랐던 사실이 담긴 파인튜닝 예시는 더 느리게 학습되었고, 학습된 뒤에는 환각 경향을 높였습니다([Gekhman et al., 2024](https://arxiv.org/abs/2405.05904)). 바뀌거나 빠진 사실은 보통 검색으로 문서를 제공하는 것이 더 나은 첫 단계입니다.
+- Google. "Prompt design strategies." [Gemini API 문서](https://ai.google.dev/gemini-api/docs/prompting-strategies) — temperature 설정 설명.
+- Gekhman, Z., Yona, G., Aharoni, R., et al. (2024). "Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?" [arXiv](https://arxiv.org/abs/2405.05904) — 새로운 사실로 파인튜닝할 때의 영향.
+- Ragas. "Faithfulness." [Ragas 문서](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) — 검색 텍스트가 뒷받침하는 주장의 비율.
+- DeepEval. "Hallucination Metric." [DeepEval 문서](https://deepeval.com/docs/metrics-hallucination) — 출력을 제공한 문맥과 대조.

@@ -1,0 +1,950 @@
+
+## 2026-12-13 (vs origin/main)
+- How to Check What You Already Own
+- Thread 1.4 was released in September 2024 (the Thread Group currently offers revision 1.4.1), and since 1 January 2026 new Thread Border Routers can only be certified against Thread 1.4.
+- **Border routers come from five device families: mesh Wi-Fi systems, smart speakers and displays, streamers, smart home hubs and DIY radios.** The list below follows vendor pages and the Matter Alpha directory (updated 26 October 2026); it is not complete and it does not mean every product runs Thre
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2nd, 3rd (Wi-Fi + Ethernet), 4th gen
+- Wi-Fi-only 3rd gen: not listed
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 or ZBT-1
+- Needs the OpenThread Border Router app
+- eero\'s support page names its supported models as Thread 1.3.0, so check for a Thread 1.4 update before you count on cross-brand sharing.
+- Not every smart speaker qualifies: Nest Mini and Nest Audio are not on Google\'s list of Thread border routers.
+- How to Check What You Already Own
+- **Look for the words "Thread border router" on the maker\'s page for your exact model and generation, because "Matter" or "Thread" support alone is not the same thing.**
+- A Matter controller sets up and controls devices; a Thread border router carries traffic between Thread and your home network. Many boxes do both, some only one.
+- You need a border router only for Thread devices. Matter devices that run over Wi-Fi connect without one.
+- Start with one. Add a second in another part of the home for range and backup, and leave it powered all the time.
+- In your smart home app, check which Thread network each border router belongs to; two separate networks mean the brands are not sharing credentials yet.
+- Rollout is uneven: SmartThings hubs have been upgraded to Thread 1.4 with credential sharing, and Home Assistant\'s OpenThread Border Router app has added Thread 1.4 credential sharing, while eero\'s support page still lists its models as Thread 1.3.0.
+- Mesh systems listed as Thread border routers include eero 7, Pro 7, PoE 7, Max 7 and Outdoor 7, several eero 6 models and Google Nest Wifi Pro. Many people already have one in a smart speaker, display, HomePod, Apple TV 4K, Google TV Streamer or hub, so check those first.
+- What is a Thread border router (Thread gateway)?
+- It is the device that connects a Thread mesh to your Wi-Fi or Ethernet network so phones and hubs can reach Thread devices. It is sometimes called a Thread gateway, but it does not translate Zigbee or other protocols; that is the job of a bridge.
+- Which smart speakers have a built-in Thread border router?
+- Examples are HomePod mini, HomePod mini 2, HomePod (2nd gen), Echo (4th gen), Echo Dot Max, Echo Studio and Google Home Speaker (2026). Check the exact generation, because older speakers such as Nest Mini and Nest Audio are not on Google\'s list.
+- Can an Apple TV 4K or HomePod mini 2 act as a Thread border router?
+- Yes for the Apple TV 4K (2nd gen), the Wi-Fi + Ethernet model of the 3rd gen and the 4th gen, which Apple says has built-in Thread. Apple lists Thread for HomePod mini 2, and the Matter Alpha directory names it as a border router. The Wi-Fi-only 3rd gen Apple TV 4K is not listed.
+- Does Google have a Wi-Fi 7 router with a Thread border router?
+- Google\'s page of Thread border routers names one router, Nest Wifi Pro, which is a Wi-Fi 6E system. No Wi-Fi 7 Nest router appears on that page.
+- What is the difference between a Thread border router and a Matter controller?
+- The border router moves data between the Thread mesh and your home network. The Matter controller adds devices, runs automations and gives you the app control. Many speakers and hubs do both jobs.
+- Does Thread use the same 2.4 GHz band as Wi-Fi?
+- Yes. Thread uses the IEEE 802.15.4 radio in the 2.4 GHz band with a maximum data rate of 250 kbit/s, which suits sensors and locks, not video. It shares the band with 2.4 GHz Wi-Fi, so keep a border router some distance from your Wi-Fi router if devices drop.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (device families, updated 26 October 2026)
+- [Thread Group](https://www.threadgroup.org/support) (Thread 1.4.1 specification and certification)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (Thread 1.4 credential sharing)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (Google devices with a Thread border router)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (Apple devices with Thread)
+- Mesh systems listed as Thread border routers include eero 7, Pro 7, PoE 7, Max 7 and Outdoor 7, several eero 6 models and Google Nest Wifi Pro. Many people already have one in a smart speaker, display, HomePod, Apple TV 4K, Google TV Streamer or hub, so check those first.
+- What is a Thread border router (Thread gateway)?
+- It is the device that connects a Thread mesh to your Wi-Fi or Ethernet network so phones and hubs can reach Thread devices. It is sometimes called a Thread gateway, but it does not translate Zigbee or other protocols; that is the job of a bridge.
+- Which smart speakers have a built-in Thread border router?
+- Examples are HomePod mini, HomePod mini 2, HomePod (2nd gen), Echo (4th gen), Echo Dot Max, Echo Studio and Google Home Speaker (2026). Check the exact generation, because older speakers such as Nest Mini and Nest Audio are not on Google\'s list.
+- Can an Apple TV 4K or HomePod mini 2 act as a Thread border router?
+- Yes for the Apple TV 4K (2nd gen), the Wi-Fi + Ethernet model of the 3rd gen and the 4th gen, which Apple says has built-in Thread. Apple lists Thread for HomePod mini 2, and the Matter Alpha directory names it as a border router. The Wi-Fi-only 3rd gen Apple TV 4K is not listed.
+- Does Google have a Wi-Fi 7 router with a Thread border router?
+- Google\'s page of Thread border routers names one router, Nest Wifi Pro, which is a Wi-Fi 6E system. No Wi-Fi 7 Nest router appears on that page.
+- What is the difference between a Thread border router and a Matter controller?
+- The border router moves data between the Thread mesh and your home network. The Matter controller adds devices, runs automations and gives you the app control. Many speakers and hubs do both jobs.
+- Does Thread use the same 2.4 GHz band as Wi-Fi?
+- Yes. Thread uses the IEEE 802.15.4 radio in the 2.4 GHz band with a maximum data rate of 250 kbit/s, which suits sensors and locks, not video. It shares the band with 2.4 GHz Wi-Fi, so keep a border router some distance from your Wi-Fi router if devices drop.
+- So prüfst du, was du schon besitzt
+- Thread 1.4 erschien im September 2024 (die Thread Group bietet derzeit die Revision 1.4.1 an), und seit dem 1. Januar 2026 können neue Thread-Border-Router nur noch gegen Thread 1.4 zertifiziert werden.
+- **Border Router stammen aus fünf Gerätefamilien: Mesh-WLAN-Systeme, Smart Speaker und Displays, Streamer, Smart-Home-Hubs und DIY-Funkmodule.** Die Liste folgt Herstellerseiten und dem Verzeichnis von Matter Alpha (aktualisiert am 26. Oktober 2026); sie ist nicht vollständig und bedeutet nicht, dass
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2., 3. (WLAN + Ethernet), 4. Gen.
+- 3. Gen. nur WLAN: nicht gelistet
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 oder ZBT-1
+- Braucht die OpenThread-Border-Router-App
+- Die Support-Seite von eero führt die unterstützten Modelle als Thread 1.3.0; prüfe daher, ob es ein Update auf Thread 1.4 gibt, bevor du auf markenübergreifendes Teilen setzt.
+- Nicht jeder Smart Speaker zählt: Nest Mini und Nest Audio stehen nicht auf Googles Liste der Thread-Border-Router.
+- So prüfst du, was du schon besitzt
+- **Suche auf der Herstellerseite für genau dein Modell und deine Generation nach den Worten „Thread Border Router“, denn „Matter“- oder „Thread“-Unterstützung allein ist nicht dasselbe.**
+- Ein Matter-Controller richtet Geräte ein und steuert sie; ein Thread-Border-Router transportiert Daten zwischen Thread und deinem Heimnetz. Viele Geräte können beides, manche nur eines.
+- Einen Border Router brauchst du nur für Thread-Geräte. Matter-Geräte, die über WLAN laufen, verbinden sich ohne ihn.
+- Starte mit einem. Ergänze einen zweiten in einem anderen Teil der Wohnung für Reichweite und Ausfallsicherheit und lass ihn dauerhaft am Strom.
+- Prüfe in deiner Smart-Home-App, zu welchem Thread-Netzwerk jeder Border Router gehört; zwei getrennte Netze bedeuten, dass die Marken noch keine Zugangsdaten teilen.
+- Die Verbreitung ist uneinheitlich: SmartThings-Hubs wurden mit Credential Sharing auf Thread 1.4 aktualisiert, und die OpenThread-Border-Router-App von Home Assistant hat Credential Sharing nach Thread 1.4 ergänzt, während die Support-Seite von eero ihre Modelle noch als Thread 1.3.0 führt.
+- Als Thread-Border-Router gelistete Mesh-Systeme sind unter anderem eero 7, Pro 7, PoE 7, Max 7 und Outdoor 7, mehrere eero-6-Modelle sowie Google Nest Wifi Pro. Viele haben schon einen in einem Smart Speaker, Display, HomePod, Apple TV 4K, Google TV Streamer oder Hub, prüfe diese also zuerst.
+- Was ist ein Thread-Border-Router (Thread-Gateway)?
+- Er ist das Gerät, das ein Thread-Mesh mit deinem WLAN oder Ethernet verbindet, damit Smartphones und Hubs Thread-Geräte erreichen. Manchmal heißt er Thread-Gateway, er übersetzt aber weder Zigbee noch andere Protokolle; das ist Aufgabe einer Bridge.
+- Welche smarten Lautsprecher haben einen Thread-Border-Router eingebaut?
+- Beispiele sind HomePod mini, HomePod mini 2, HomePod (2. Gen.), Echo (4. Gen.), Echo Dot Max, Echo Studio und Google Home Speaker (2026). Prüfe die genaue Generation, denn ältere Lautsprecher wie Nest Mini und Nest Audio stehen nicht auf Googles Liste.
+- Kann ein Apple TV 4K oder HomePod mini 2 als Thread-Border-Router dienen?
+- Ja beim Apple TV 4K der 2. Generation, beim Modell der 3. Generation mit WLAN und Ethernet und bei der 4. Generation, die laut Apple Thread eingebaut hat. Apple führt Thread für den HomePod mini 2 auf, und das Matter-Alpha-Verzeichnis nennt ihn als Border Router. Die 3. Generation nur mit WLAN ist n
+- Hat Google einen Wi-Fi-7-Router mit Thread-Border-Router?
+- Googles Seite zu Thread-Border-Routern nennt einen Router, den Nest Wifi Pro, ein Wi-Fi-6E-System. Ein Nest-Router mit Wi-Fi 7 steht dort nicht.
+- Was ist der Unterschied zwischen Thread-Border-Router und Matter-Controller?
+- Der Border Router transportiert Daten zwischen Thread-Mesh und Heimnetz. Der Matter-Controller fügt Geräte hinzu, führt Automationen aus und ermöglicht die Steuerung per App. Viele Speaker und Hubs übernehmen beides.
+- Nutzt Thread dasselbe 2,4-GHz-Band wie WLAN?
+- Ja. Thread verwendet Funk nach IEEE 802.15.4 im 2,4-GHz-Band mit höchstens 250 kbit/s; das reicht für Sensoren und Schlösser, nicht für Video. Es teilt sich das Band mit 2,4-GHz-WLAN, stelle den Border Router daher etwas entfernt vom WLAN-Router auf, falls Geräte ausfallen.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (Gerätefamilien, aktualisiert am 26. Oktober 2026)
+- [Thread Group](https://www.threadgroup.org/support) (Thread-1.4.1-Spezifikation und Zertifizierung)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (Credential Sharing nach Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (Google-Geräte mit Thread-Border-Router)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (Apple-Geräte mit Thread)
+- Als Thread-Border-Router gelistete Mesh-Systeme sind unter anderem eero 7, Pro 7, PoE 7, Max 7 und Outdoor 7, mehrere eero-6-Modelle sowie Google Nest Wifi Pro. Viele haben schon einen in einem Smart Speaker, Display, HomePod, Apple TV 4K, Google TV Streamer oder Hub, prüfe diese also zuerst.
+- Was ist ein Thread-Border-Router (Thread-Gateway)?
+- Er ist das Gerät, das ein Thread-Mesh mit deinem WLAN oder Ethernet verbindet, damit Smartphones und Hubs Thread-Geräte erreichen. Manchmal heißt er Thread-Gateway, er übersetzt aber weder Zigbee noch andere Protokolle; das ist Aufgabe einer Bridge.
+- Welche smarten Lautsprecher haben einen Thread-Border-Router eingebaut?
+- Beispiele sind HomePod mini, HomePod mini 2, HomePod (2. Gen.), Echo (4. Gen.), Echo Dot Max, Echo Studio und Google Home Speaker (2026). Prüfe die genaue Generation, denn ältere Lautsprecher wie Nest Mini und Nest Audio stehen nicht auf Googles Liste.
+- Kann ein Apple TV 4K oder HomePod mini 2 als Thread-Border-Router dienen?
+- Ja beim Apple TV 4K der 2. Generation, beim Modell der 3. Generation mit WLAN und Ethernet und bei der 4. Generation, die laut Apple Thread eingebaut hat. Apple führt Thread für den HomePod mini 2 auf, und das Matter-Alpha-Verzeichnis nennt ihn als Border Router. Die 3. Generation nur mit WLAN ist n
+- Hat Google einen Wi-Fi-7-Router mit Thread-Border-Router?
+- Googles Seite zu Thread-Border-Routern nennt einen Router, den Nest Wifi Pro, ein Wi-Fi-6E-System. Ein Nest-Router mit Wi-Fi 7 steht dort nicht.
+- Was ist der Unterschied zwischen Thread-Border-Router und Matter-Controller?
+- Der Border Router transportiert Daten zwischen Thread-Mesh und Heimnetz. Der Matter-Controller fügt Geräte hinzu, führt Automationen aus und ermöglicht die Steuerung per App. Viele Speaker und Hubs übernehmen beides.
+- Nutzt Thread dasselbe 2,4-GHz-Band wie WLAN?
+- Ja. Thread verwendet Funk nach IEEE 802.15.4 im 2,4-GHz-Band mit höchstens 250 kbit/s; das reicht für Sensoren und Schlösser, nicht für Video. Es teilt sich das Band mit 2,4-GHz-WLAN, stelle den Border Router daher etwas entfernt vom WLAN-Router auf, falls Geräte ausfallen.
+- Comment vérifier ce que vous possédez déjà
+- Thread 1.4 est sorti en septembre 2024 (le Thread Group propose actuellement la révision 1.4.1) et, depuis le 1er janvier 2026, les nouveaux routeurs de bordure Thread ne peuvent être certifiés que selon Thread 1.4.
+- **Les routeurs de bordure viennent de cinq familles : systèmes Wi-Fi mesh, enceintes et écrans connectés, boîtiers TV, hubs domotiques et clés radio à monter soi-même.** La liste suit les pages des fabricants et l\'annuaire Matter Alpha (mis à jour le 26 octobre 2026) ; elle n\'est pas complète et n
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K : 2e, 3e (Wi-Fi + Ethernet), 4e gén.
+- 3e gén. Wi-Fi seul : absente
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Hub et routeur de bordure
+- Home Assistant Connect ZBT-2 ou ZBT-1
+- Nécessite l\'application OpenThread Border Router
+- La page d\'assistance d\'eero indique Thread 1.3.0 pour ses modèles compatibles ; vérifiez qu\'une mise à jour Thread 1.4 existe avant de compter sur le partage entre marques.
+- Toutes les enceintes ne conviennent pas : Nest Mini et Nest Audio ne figurent pas dans la liste Google des routeurs de bordure Thread.
+- Comment vérifier ce que vous possédez déjà
+- **Cherchez la mention « routeur de bordure Thread » sur la page du fabricant pour votre modèle et votre génération exacts : la seule prise en charge de « Matter » ou de « Thread » n\'est pas la même chose.**
+- Un contrôleur Matter ajoute et pilote les appareils ; un routeur de bordure Thread fait circuler les données entre Thread et votre réseau. Beaucoup de boîtiers font les deux, certains un seul.
+- Un routeur de bordure n\'est nécessaire que pour les appareils Thread. Les appareils Matter en Wi-Fi s\'en passent.
+- Commencez avec un seul. Ajoutez-en un second ailleurs dans le logement pour la portée et la redondance, et laissez-le alimenté en permanence.
+- Dans votre application domotique, vérifiez à quel réseau Thread appartient chaque routeur de bordure ; deux réseaux distincts signifient que les marques ne partagent pas encore les identifiants.
+- Le déploiement est inégal : les hubs SmartThings sont passés à Thread 1.4 avec partage des identifiants, et l\'application OpenThread Border Router de Home Assistant a ajouté le partage d\'identifiants Thread 1.4, tandis que la page d\'assistance d\'eero indique encore Thread 1.3.0 pour ses modèles.
+- Les systèmes mesh répertoriés comme routeurs de bordure Thread comprennent eero 7, Pro 7, PoE 7, Max 7 et Outdoor 7, plusieurs modèles eero 6 et Google Nest Wifi Pro. Beaucoup en ont déjà un dans une enceinte, un écran, un HomePod, une Apple TV 4K, un Google TV Streamer ou un hub : vérifiez-les d\'a
+- Qu\'est-ce qu\'un routeur de bordure Thread (passerelle Thread) ?
+- C\'est l\'appareil qui relie un réseau maillé Thread à votre Wi-Fi ou Ethernet pour que téléphones et hubs atteignent les appareils Thread. On parle parfois de passerelle Thread, mais il ne traduit ni Zigbee ni d\'autres protocoles : c\'est le rôle d\'un pont.
+- Quelles enceintes connectées intègrent un routeur de bordure Thread ?
+- Par exemple HomePod mini, HomePod mini 2, HomePod (2e gén.), Echo (4e gén.), Echo Dot Max, Echo Studio et Google Home Speaker (2026). Vérifiez la génération exacte : les anciennes enceintes comme Nest Mini et Nest Audio ne figurent pas dans la liste de Google.
+- Une Apple TV 4K ou un HomePod mini 2 peut-il servir de routeur de bordure Thread ?
+- Oui pour l\'Apple TV 4K de 2e génération, le modèle Wi-Fi + Ethernet de 3e génération et la 4e génération, qui intègre Thread selon Apple. Apple mentionne Thread pour le HomePod mini 2 et l\'annuaire Matter Alpha le cite comme routeur de bordure. La 3e génération Wi-Fi seul n\'est pas répertoriée.
+- Google propose-t-il un routeur Wi-Fi 7 avec routeur de bordure Thread ?
+- La page Google des routeurs de bordure Thread cite un seul routeur, Nest Wifi Pro, un système Wi-Fi 6E. Aucun routeur Nest Wi-Fi 7 n\'y figure.
+- Quelle différence entre un routeur de bordure Thread et un contrôleur Matter ?
+- Le routeur de bordure transporte les données entre le réseau Thread et votre réseau domestique. Le contrôleur Matter ajoute les appareils, exécute les automatisations et permet le pilotage par application. Beaucoup d\'enceintes et de hubs font les deux.
+- Thread utilise-t-il la même bande 2,4 GHz que le Wi-Fi ?
+- Oui. Thread s\'appuie sur la radio IEEE 802.15.4 dans la bande 2,4 GHz, avec un débit maximal de 250 kbit/s, adapté aux capteurs et serrures, pas à la vidéo. Il partage la bande avec le Wi-Fi 2,4 GHz : éloignez un peu le routeur de bordure du routeur Wi-Fi si des appareils décrochent.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (familles d\'appareils, mise à jour du 26 octobre 2026)
+- [Thread Group](https://www.threadgroup.org/support) (spécification Thread 1.4.1 et certification)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (partage d\'identifiants Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (appareils Google avec routeur de bordure Thread)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (appareils Apple avec Thread)
+- Les systèmes mesh répertoriés comme routeurs de bordure Thread comprennent eero 7, Pro 7, PoE 7, Max 7 et Outdoor 7, plusieurs modèles eero 6 et Google Nest Wifi Pro. Beaucoup en ont déjà un dans une enceinte, un écran, un HomePod, une Apple TV 4K, un Google TV Streamer ou un hub : vérifiez-les d\'a
+- Qu\'est-ce qu\'un routeur de bordure Thread (passerelle Thread) ?
+- C\'est l\'appareil qui relie un réseau maillé Thread à votre Wi-Fi ou Ethernet pour que téléphones et hubs atteignent les appareils Thread. On parle parfois de passerelle Thread, mais il ne traduit ni Zigbee ni d\'autres protocoles : c\'est le rôle d\'un pont.
+- Quelles enceintes connectées intègrent un routeur de bordure Thread ?
+- Par exemple HomePod mini, HomePod mini 2, HomePod (2e gén.), Echo (4e gén.), Echo Dot Max, Echo Studio et Google Home Speaker (2026). Vérifiez la génération exacte : les anciennes enceintes comme Nest Mini et Nest Audio ne figurent pas dans la liste de Google.
+- Une Apple TV 4K ou un HomePod mini 2 peut-il servir de routeur de bordure Thread ?
+- Oui pour l\'Apple TV 4K de 2e génération, le modèle Wi-Fi + Ethernet de 3e génération et la 4e génération, qui intègre Thread selon Apple. Apple mentionne Thread pour le HomePod mini 2 et l\'annuaire Matter Alpha le cite comme routeur de bordure. La 3e génération Wi-Fi seul n\'est pas répertoriée.
+- Google propose-t-il un routeur Wi-Fi 7 avec routeur de bordure Thread ?
+- La page Google des routeurs de bordure Thread cite un seul routeur, Nest Wifi Pro, un système Wi-Fi 6E. Aucun routeur Nest Wi-Fi 7 n\'y figure.
+- Quelle différence entre un routeur de bordure Thread et un contrôleur Matter ?
+- Le routeur de bordure transporte les données entre le réseau Thread et votre réseau domestique. Le contrôleur Matter ajoute les appareils, exécute les automatisations et permet le pilotage par application. Beaucoup d\'enceintes et de hubs font les deux.
+- Thread utilise-t-il la même bande 2,4 GHz que le Wi-Fi ?
+- Oui. Thread s\'appuie sur la radio IEEE 802.15.4 dans la bande 2,4 GHz, avec un débit maximal de 250 kbit/s, adapté aux capteurs et serrures, pas à la vidéo. Il partage la bande avec le Wi-Fi 2,4 GHz : éloignez un peu le routeur de bordure du routeur Wi-Fi si des appareils décrochent.
+- Thread 1.4は2024年9月に公開され（Thread Groupが現在提供しているのはリビジョン1.4.1です）、2026年1月1日以降、新しいThreadボーダールーターはThread 1.4でのみ認証できます。
+- **ボーダールーターは、メッシュWi-Fi、スマートスピーカーとディスプレイ、ストリーミング端末、スマートホームハブ、DIY用無線機の5系統があります。** 以下はメーカーのページとMatter Alphaの一覧（2026年10月26日更新）に基づきます。網羅的ではなく、全製品がThread 1.4という意味でもありません。
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K：第2・第3（Wi-Fi＋Ethernet）・第4世代
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2またはZBT-1
+- OpenThread Border Routerアプリが必要
+- eeroのサポートページは対応モデルをThread 1.3.0としています。ブランドをまたぐ共有を当てにする前に、Thread 1.4への更新があるか確認してください。
+- すべてのスマートスピーカーが対象ではありません。Nest MiniとNest Audioは、GoogleのThreadボーダールーター一覧にありません。
+- Thread機器がすでにスピーカーやApple TV経由で使えているなら、Wi-Fi 7にしても変化はありません。
+- **お使いの機種と世代について、メーカーのページで「Threadボーダールーター」という表記を探してください。「Matter対応」や「Thread対応」だけでは同じ意味になりません。**
+- Matterコントローラーは機器の登録と操作を行い、Threadボーダールーターは Threadと家庭内ネットワークの間でデータを運びます。両方を兼ねる機器も、片方だけの機器もあります。
+- ボーダールーターが必要なのはThread機器だけです。Wi-Fiで動くMatter機器は不要です。
+- まずは1台で始め、範囲と予備のために家の別の場所に2台目を追加し、常時通電してください。
+- スマートホームアプリで各ボーダールーターが属するThreadネットワークを確認してください。ネットワークが2つに分かれていれば、認証情報はまだ共有されていません。
+- 対応状況には差があります。SmartThingsのハブは認証情報共有を含むThread 1.4に更新され、Home AssistantのOpenThread Border Routerアプリも同機能を追加しましたが、eeroのサポートページでは同社モデルはまだThread 1.3.0とされています。
+- Threadボーダールーターとして掲載されているメッシュシステムには、eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、eero 6の複数モデル、Google Nest Wifi Proがあります。スマートスピーカー、ディスプレイ、HomePod、Apple TV 4K、Google TV Streamer、ハブにすでに内蔵されていることも多いため、まず確認してください。
+- Threadボーダールーター（Threadゲートウェイ）とは何ですか？
+- Threadメッシュと自宅のWi-Fiや有線LANをつなぎ、スマートフォンやハブからThread機器に届くようにする装置です。Threadゲートウェイと呼ばれることもありますが、Zigbeeなど別の規格の変換はしません。それはブリッジの役割です。
+- Threadボーダールーターになるスマートスピーカーはどれですか？
+- 例として、HomePod mini、HomePod mini 2、HomePod（第2世代）、Echo（第4世代）、Echo Dot Max、Echo Studio、Google Home Speaker（2026）があります。Nest MiniやNest Audioなど古い機種はGoogleの一覧にないため、世代まで確認してください。
+- Apple TV 4KやHomePod mini 2はThreadボーダールーターになりますか？
+- Apple TV 4Kは第2世代、第3世代のWi-Fi＋Ethernetモデル、そしてAppleがThread内蔵とする第4世代が対応します。HomePod mini 2はAppleがThread搭載を記載し、Matter Alphaの一覧はボーダールーターとして挙げています。第3世代のWi-Fiのみモデルは掲載されていません。
+- GoogleにThreadボーダールーター搭載のWi-Fi 7ルーターはありますか？
+- GoogleのThreadボーダールーターのページに載るルーターはNest Wifi Proのみで、Wi-Fi 6Eの製品です。Wi-Fi 7のNestルーターは掲載されていません。
+- ThreadボーダールーターとMatterコントローラーの違いは何ですか？
+- ボーダールーターはThreadメッシュと家庭内ネットワークの間でデータを運びます。Matterコントローラーは機器の追加、オートメーションの実行、アプリからの操作を担います。多くのスピーカーやハブは両方を兼ねます。
+- ThreadはWi-Fiと同じ2.4 GHz帯を使いますか？
+- はい。ThreadはIEEE 802.15.4の無線を2.4 GHz帯で使い、最大通信速度は250 kbit/sです。センサーや鍵には十分ですが映像には向きません。2.4 GHzのWi-Fiと帯域を共有するため、接続が切れる場合はボーダールーターをWi-Fiルーターから少し離してください。
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) （機器の系統、2026年10月26日更新）
+- [Thread Group](https://www.threadgroup.org/support)（Thread 1.4.1の仕様と認証）
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) （Thread 1.4の認証情報共有）
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) （Threadボーダールーター搭載のGoogle機器）
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) （Thread搭載のApple機器）
+- Threadボーダールーターとして掲載されているメッシュシステムには、eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、eero 6の複数モデル、Google Nest Wifi Proがあります。スマートスピーカー、ディスプレイ、HomePod、Apple TV 4K、Google TV Streamer、ハブにすでに内蔵されていることも多いため、まず確認してください。
+- Threadボーダールーター（Threadゲートウェイ）とは何ですか？
+- Threadメッシュと自宅のWi-Fiや有線LANをつなぎ、スマートフォンやハブからThread機器に届くようにする装置です。Threadゲートウェイと呼ばれることもありますが、Zigbeeなど別の規格の変換はしません。それはブリッジの役割です。
+- Threadボーダールーターになるスマートスピーカーはどれですか？
+- 例として、HomePod mini、HomePod mini 2、HomePod（第2世代）、Echo（第4世代）、Echo Dot Max、Echo Studio、Google Home Speaker（2026）があります。Nest MiniやNest Audioなど古い機種はGoogleの一覧にないため、世代まで確認してください。
+- Apple TV 4KやHomePod mini 2はThreadボーダールーターになりますか？
+- Apple TV 4Kは第2世代、第3世代のWi-Fi＋Ethernetモデル、そしてAppleがThread内蔵とする第4世代が対応します。HomePod mini 2はAppleがThread搭載を記載し、Matter Alphaの一覧はボーダールーターとして挙げています。第3世代のWi-Fiのみモデルは掲載されていません。
+- GoogleにThreadボーダールーター搭載のWi-Fi 7ルーターはありますか？
+- GoogleのThreadボーダールーターのページに載るルーターはNest Wifi Proのみで、Wi-Fi 6Eの製品です。Wi-Fi 7のNestルーターは掲載されていません。
+- ThreadボーダールーターとMatterコントローラーの違いは何ですか？
+- ボーダールーターはThreadメッシュと家庭内ネットワークの間でデータを運びます。Matterコントローラーは機器の追加、オートメーションの実行、アプリからの操作を担います。多くのスピーカーやハブは両方を兼ねます。
+- ThreadはWi-Fiと同じ2.4 GHz帯を使いますか？
+- はい。ThreadはIEEE 802.15.4の無線を2.4 GHz帯で使い、最大通信速度は250 kbit/sです。センサーや鍵には十分ですが映像には向きません。2.4 GHzのWi-Fiと帯域を共有するため、接続が切れる場合はボーダールーターをWi-Fiルーターから少し離してください。
+- Thread 1.4于2024年9月发布（Thread Group目前提供1.4.1修订版），自2026年1月1日起，新的Thread边界路由器只能按Thread 1.4认证。
+- **边界路由器分为五类：Mesh Wi-Fi系统、智能音箱和屏幕、流媒体盒、智能家居中枢和DIY无线模块。** 下表依据厂商页面和Matter Alpha目录（2026年10月26日更新），并不完整，也不代表每款产品都运行Thread 1.4。
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K：第2、第3（Wi-Fi+以太网）、第4代
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2或ZBT-1
+- 需要OpenThread Border Router应用
+- eero支持页面把兼容机型标为Thread 1.3.0，指望跨品牌共享之前，请先确认是否有Thread 1.4更新。
+- 并非每款智能音箱都算：Nest Mini和Nest Audio不在Google的Thread边界路由器名单上。
+- 如果您的Thread设备已通过音箱或Apple TV正常工作，升级到Wi-Fi 7对它们没有任何帮助。
+- **请在厂商页面上针对您的确切型号和世代查找"Thread边界路由器"字样，仅标注支持"Matter"或"Thread"并不是一回事。**
+- Matter控制器负责添加和控制设备；Thread边界路由器负责在Thread与家庭网络之间传输数据。很多设备两者兼备，有些只有其一。
+- 只有Thread设备才需要边界路由器。走Wi-Fi的Matter设备无需它。
+- 先用一台即可。需要扩大覆盖和备份时，在家中另一处加第二台，并保持常通电。
+- 在智能家居应用中查看每台边界路由器属于哪个Thread网络；出现两个独立网络说明品牌之间尚未共享凭证。
+- 各家进度不一：SmartThings中枢已升级到支持凭证共享的Thread 1.4，Home Assistant的OpenThread Border Router应用也加入了该功能，而eero支持页面仍将其机型标为Thread 1.3.0。
+- 被列为Thread边界路由器的Mesh系统包括eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、多款eero 6机型以及Google Nest Wifi Pro。很多人的智能音箱、屏幕、HomePod、Apple TV 4K、Google TV Streamer或中枢里已经内置，请先检查这些。
+- 什么是Thread边界路由器（Thread网关）？
+- 它把Thread网状网络接入您的Wi-Fi或以太网，让手机和中枢能够访问Thread设备。有时也叫Thread网关，但它不转换Zigbee等其他协议，那是网桥的工作。
+- 例如HomePod mini、HomePod mini 2、HomePod（第2代）、Echo（第4代）、Echo Dot Max、Echo Studio和Google Home Speaker（2026）。请核对具体世代，Nest Mini、Nest Audio等旧款不在Google名单上。
+- Apple TV 4K或HomePod mini 2能当Thread边界路由器吗？
+- Apple TV 4K第2代、第3代的Wi-Fi+以太网版以及苹果称内置Thread的第4代可以。苹果标明HomePod mini 2支持Thread，Matter Alpha目录将其列为边界路由器。第3代仅Wi-Fi版未列入。
+- Google有带Thread边界路由器的Wi-Fi 7路由器吗？
+- Google的Thread边界路由器页面只列出一款路由器Nest Wifi Pro，它是Wi-Fi 6E产品。该页面上没有Wi-Fi 7的Nest路由器。
+- Thread边界路由器和Matter控制器有什么区别？
+- 边界路由器在Thread网状网络与家庭网络之间传输数据。Matter控制器负责添加设备、执行自动化并提供应用控制。很多音箱和中枢兼任两者。
+- Thread和Wi-Fi使用同一个2.4 GHz频段吗？
+- 是的。Thread在2.4 GHz频段使用IEEE 802.15.4无线标准，最高速率250 kbit/s，适合传感器和门锁，不适合视频。它与2.4 GHz Wi-Fi共享频段，若设备掉线，可让边界路由器与Wi-Fi路由器稍微拉开距离。
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) （设备类别，2026年10月26日更新）
+- [Thread Group](https://www.threadgroup.org/support)（Thread 1.4.1规范与认证）
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) （Thread 1.4凭证共享）
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) （内置Thread边界路由器的Google设备）
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) （支持Thread的苹果设备）
+- 被列为Thread边界路由器的Mesh系统包括eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、多款eero 6机型以及Google Nest Wifi Pro。很多人的智能音箱、屏幕、HomePod、Apple TV 4K、Google TV Streamer或中枢里已经内置，请先检查这些。
+- 什么是Thread边界路由器（Thread网关）？
+- 它把Thread网状网络接入您的Wi-Fi或以太网，让手机和中枢能够访问Thread设备。有时也叫Thread网关，但它不转换Zigbee等其他协议，那是网桥的工作。
+- 例如HomePod mini、HomePod mini 2、HomePod（第2代）、Echo（第4代）、Echo Dot Max、Echo Studio和Google Home Speaker（2026）。请核对具体世代，Nest Mini、Nest Audio等旧款不在Google名单上。
+- Apple TV 4K或HomePod mini 2能当Thread边界路由器吗？
+- Apple TV 4K第2代、第3代的Wi-Fi+以太网版以及苹果称内置Thread的第4代可以。苹果标明HomePod mini 2支持Thread，Matter Alpha目录将其列为边界路由器。第3代仅Wi-Fi版未列入。
+- Google有带Thread边界路由器的Wi-Fi 7路由器吗？
+- Google的Thread边界路由器页面只列出一款路由器Nest Wifi Pro，它是Wi-Fi 6E产品。该页面上没有Wi-Fi 7的Nest路由器。
+- Thread边界路由器和Matter控制器有什么区别？
+- 边界路由器在Thread网状网络与家庭网络之间传输数据。Matter控制器负责添加设备、执行自动化并提供应用控制。很多音箱和中枢兼任两者。
+- Thread和Wi-Fi使用同一个2.4 GHz频段吗？
+- 是的。Thread在2.4 GHz频段使用IEEE 802.15.4无线标准，最高速率250 kbit/s，适合传感器和门锁，不适合视频。它与2.4 GHz Wi-Fi共享频段，若设备掉线，可让边界路由器与Wi-Fi路由器稍微拉开距离。
+- Cómo comprobar lo que ya tienes
+- Thread 1.4 se publicó en septiembre de 2024 (el Thread Group ofrece actualmente la revisión 1.4.1) y, desde el 1 de enero de 2026, los nuevos routers de borde Thread solo pueden certificarse con Thread 1.4.
+- **Los routers de borde vienen de cinco familias: sistemas Wi-Fi mesh, altavoces y pantallas, reproductores de streaming, hubs domóticos y radios para montar tú mismo.** La lista sigue las páginas de los fabricantes y el directorio de Matter Alpha (actualizado el 26 de octubre de 2026); no es complet
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2.ª, 3.ª (Wi-Fi + Ethernet), 4.ª gen
+- 3.ª gen solo Wi-Fi: no figura
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 o ZBT-1
+- Requiere la app OpenThread Border Router
+- La página de soporte de eero indica Thread 1.3.0 para sus modelos compatibles; comprueba que haya actualización a Thread 1.4 antes de contar con compartir la red entre marcas.
+- No todos los altavoces sirven: Nest Mini y Nest Audio no figuran en la lista de Google de routers de borde Thread.
+- Si tus dispositivos Thread ya funcionan a través de un altavoz o un Apple TV, pasar a Wi-Fi 7 no les aportará nada.
+- Cómo comprobar lo que ya tienes
+- **Busca las palabras «router de borde Thread» en la página del fabricante para tu modelo y generación exactos, porque admitir «Matter» o «Thread» no es lo mismo.**
+- Un controlador Matter añade y controla dispositivos; un router de borde Thread mueve datos entre Thread y tu red. Muchos aparatos hacen ambas cosas, algunos solo una.
+- Solo necesitas un router de borde para dispositivos Thread. Los dispositivos Matter por Wi-Fi funcionan sin él.
+- Empieza con uno. Añade un segundo en otra zona de casa para ganar alcance y respaldo, y déjalo siempre enchufado.
+- En tu app domótica, mira a qué red Thread pertenece cada router de borde; dos redes separadas indican que las marcas aún no comparten credenciales.
+- El despliegue es desigual: los hubs SmartThings se actualizaron a Thread 1.4 con uso compartido de credenciales y la app OpenThread Border Router de Home Assistant añadió esa función de Thread 1.4, mientras que la página de soporte de eero aún indica Thread 1.3.0 para sus modelos.
+- Entre los sistemas mesh listados como routers de borde Thread están eero 7, Pro 7, PoE 7, Max 7 y Outdoor 7, varios modelos eero 6 y Google Nest Wifi Pro. Muchas personas ya tienen uno en un altavoz, pantalla, HomePod, Apple TV 4K, Google TV Streamer o hub, así que revísalos primero.
+- ¿Qué es un router de borde Thread (gateway Thread)?
+- Es el dispositivo que conecta una red mesh Thread con tu Wi-Fi o Ethernet para que móviles y hubs lleguen a los dispositivos Thread. A veces se llama gateway Thread, pero no traduce Zigbee ni otros protocolos; eso lo hace un puente.
+- ¿Qué altavoces inteligentes incluyen un router de borde Thread?
+- Por ejemplo HomePod mini, HomePod mini 2, HomePod (2.ª gen), Echo (4.ª gen), Echo Dot Max, Echo Studio y Google Home Speaker (2026). Revisa la generación exacta, porque altavoces antiguos como Nest Mini y Nest Audio no figuran en la lista de Google.
+- ¿Puede un Apple TV 4K o un HomePod mini 2 actuar como router de borde Thread?
+- Sí en el Apple TV 4K de 2.ª generación, el modelo Wi-Fi + Ethernet de 3.ª y la 4.ª generación, que según Apple trae Thread integrado. Apple indica Thread para el HomePod mini 2 y el directorio de Matter Alpha lo cita como router de borde. La 3.ª generación solo Wi-Fi no figura.
+- ¿Tiene Google un router Wi-Fi 7 con router de borde Thread?
+- La página de Google sobre routers de borde Thread cita un solo router, Nest Wifi Pro, que es un sistema Wi-Fi 6E. No aparece ningún router Nest con Wi-Fi 7.
+- ¿En qué se diferencian un router de borde Thread y un controlador Matter?
+- El router de borde mueve datos entre la red Thread y tu red doméstica. El controlador Matter añade dispositivos, ejecuta automatizaciones y permite el control desde la app. Muchos altavoces y hubs hacen ambas cosas.
+- ¿Thread usa la misma banda de 2,4 GHz que el Wi-Fi?
+- Sí. Thread usa la radio IEEE 802.15.4 en la banda de 2,4 GHz, con un máximo de 250 kbit/s, adecuado para sensores y cerraduras, no para vídeo. Comparte banda con el Wi-Fi de 2,4 GHz, así que separa un poco el router de borde del router Wi-Fi si hay desconexiones.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (familias de dispositivos, actualizado el 26 de octubre de 2026)
+- [Thread Group](https://www.threadgroup.org/support) (especificación y certificación de Thread 1.4.1)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (credenciales compartidas de Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (dispositivos Google con router de borde Thread)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (dispositivos Apple con Thread)
+- Entre los sistemas mesh listados como routers de borde Thread están eero 7, Pro 7, PoE 7, Max 7 y Outdoor 7, varios modelos eero 6 y Google Nest Wifi Pro. Muchas personas ya tienen uno en un altavoz, pantalla, HomePod, Apple TV 4K, Google TV Streamer o hub, así que revísalos primero.
+- ¿Qué es un router de borde Thread (gateway Thread)?
+- Es el dispositivo que conecta una red mesh Thread con tu Wi-Fi o Ethernet para que móviles y hubs lleguen a los dispositivos Thread. A veces se llama gateway Thread, pero no traduce Zigbee ni otros protocolos; eso lo hace un puente.
+- ¿Qué altavoces inteligentes incluyen un router de borde Thread?
+- Por ejemplo HomePod mini, HomePod mini 2, HomePod (2.ª gen), Echo (4.ª gen), Echo Dot Max, Echo Studio y Google Home Speaker (2026). Revisa la generación exacta, porque altavoces antiguos como Nest Mini y Nest Audio no figuran en la lista de Google.
+- ¿Puede un Apple TV 4K o un HomePod mini 2 actuar como router de borde Thread?
+- Sí en el Apple TV 4K de 2.ª generación, el modelo Wi-Fi + Ethernet de 3.ª y la 4.ª generación, que según Apple trae Thread integrado. Apple indica Thread para el HomePod mini 2 y el directorio de Matter Alpha lo cita como router de borde. La 3.ª generación solo Wi-Fi no figura.
+- ¿Tiene Google un router Wi-Fi 7 con router de borde Thread?
+- La página de Google sobre routers de borde Thread cita un solo router, Nest Wifi Pro, que es un sistema Wi-Fi 6E. No aparece ningún router Nest con Wi-Fi 7.
+- ¿En qué se diferencian un router de borde Thread y un controlador Matter?
+- El router de borde mueve datos entre la red Thread y tu red doméstica. El controlador Matter añade dispositivos, ejecuta automatizaciones y permite el control desde la app. Muchos altavoces y hubs hacen ambas cosas.
+- ¿Thread usa la misma banda de 2,4 GHz que el Wi-Fi?
+- Sí. Thread usa la radio IEEE 802.15.4 en la banda de 2,4 GHz, con un máximo de 250 kbit/s, adecuado para sensores y cerraduras, no para vídeo. Comparte banda con el Wi-Fi de 2,4 GHz, así que separa un poco el router de borde del router Wi-Fi si hay desconexiones.
+- Como verificar o que você já tem
+- O Thread 1.4 foi lançado em setembro de 2024 (o Thread Group oferece atualmente a revisão 1.4.1) e, desde 1º de janeiro de 2026, novos roteadores de borda Thread só podem ser certificados no Thread 1.4.
+- **Os roteadores de borda vêm de cinco famílias: sistemas Wi-Fi mesh, alto-falantes e telas, dispositivos de streaming, hubs de casa inteligente e rádios para montar.** A lista segue as páginas dos fabricantes e o diretório Matter Alpha (atualizado em 26 de outubro de 2026); não é completa nem signif
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2ª, 3ª (Wi-Fi + Ethernet), 4ª geração
+- 3ª geração só Wi-Fi: não listada
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 ou ZBT-1
+- Requer o app OpenThread Border Router
+- A página de suporte da eero indica Thread 1.3.0 para os modelos compatíveis; verifique se há atualização para o Thread 1.4 antes de contar com o compartilhamento entre marcas.
+- Nem todo alto-falante serve: Nest Mini e Nest Audio não estão na lista do Google de roteadores de borda Thread.
+- Se os seus dispositivos Thread já funcionam por um alto-falante ou Apple TV, mudar para o Wi-Fi 7 não traz nada para eles.
+- Como verificar o que você já tem
+- **Procure a expressão "roteador de borda Thread" na página do fabricante para o seu modelo e geração exatos, pois suporte a "Matter" ou "Thread" sozinho não é a mesma coisa.**
+- Um controlador Matter adiciona e controla dispositivos; um roteador de borda Thread transporta dados entre o Thread e a sua rede. Muitos aparelhos fazem os dois, alguns só um.
+- Você só precisa de um roteador de borda para dispositivos Thread. Dispositivos Matter por Wi-Fi funcionam sem ele.
+- Comece com um. Adicione um segundo em outra parte da casa para ter alcance e redundância, e deixe-o sempre ligado.
+- No app da casa inteligente, veja a qual rede Thread cada roteador de borda pertence; duas redes separadas indicam que as marcas ainda não compartilham credenciais.
+- A adoção é desigual: os hubs SmartThings foram atualizados para o Thread 1.4 com compartilhamento de credenciais, e o app OpenThread Border Router do Home Assistant adicionou esse recurso do Thread 1.4, enquanto a página de suporte da eero ainda indica Thread 1.3.0 para seus modelos.
+- Entre os sistemas mesh listados como roteadores de borda Thread estão eero 7, Pro 7, PoE 7, Max 7 e Outdoor 7, vários modelos eero 6 e Google Nest Wifi Pro. Muita gente já tem um em um alto-falante, tela, HomePod, Apple TV 4K, Google TV Streamer ou hub, então verifique esses primeiro.
+- O que é um roteador de borda Thread (gateway Thread)?
+- É o aparelho que liga uma rede mesh Thread ao seu Wi-Fi ou Ethernet para que celulares e hubs alcancem os dispositivos Thread. Às vezes é chamado de gateway Thread, mas não traduz Zigbee nem outros protocolos; isso é função de uma ponte.
+- Quais alto-falantes inteligentes têm roteador de borda Thread integrado?
+- Exemplos são HomePod mini, HomePod mini 2, HomePod (2ª geração), Echo (4ª geração), Echo Dot Max, Echo Studio e Google Home Speaker (2026). Confira a geração exata, pois alto-falantes antigos como Nest Mini e Nest Audio não estão na lista do Google.
+- Uma Apple TV 4K ou um HomePod mini 2 pode funcionar como roteador de borda Thread?
+- Sim na Apple TV 4K de 2ª geração, no modelo Wi-Fi + Ethernet da 3ª e na 4ª geração, que segundo a Apple tem Thread integrado. A Apple indica Thread no HomePod mini 2, e o diretório Matter Alpha o cita como roteador de borda. A 3ª geração só com Wi-Fi não está listada.
+- O Google tem um roteador Wi-Fi 7 com roteador de borda Thread?
+- A página do Google sobre roteadores de borda Thread cita um só roteador, o Nest Wifi Pro, um sistema Wi-Fi 6E. Nenhum roteador Nest com Wi-Fi 7 aparece nela.
+- Qual é a diferença entre um roteador de borda Thread e um controlador Matter?
+- O roteador de borda transporta dados entre a rede Thread e a rede da casa. O controlador Matter adiciona dispositivos, executa automações e permite o controle pelo app. Muitos alto-falantes e hubs fazem os dois.
+- O Thread usa a mesma faixa de 2,4 GHz do Wi-Fi?
+- Sim. O Thread usa o rádio IEEE 802.15.4 na faixa de 2,4 GHz, com taxa máxima de 250 kbit/s, adequada para sensores e fechaduras, não para vídeo. Ele divide a faixa com o Wi-Fi de 2,4 GHz, então afaste um pouco o roteador de borda do roteador Wi-Fi se houver quedas.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (famílias de dispositivos, atualizado em 26 de outubro de 2026)
+- [Thread Group](https://www.threadgroup.org/support) (especificação e certificação do Thread 1.4.1)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (compartilhamento de credenciais do Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (aparelhos Google com roteador de borda Thread)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (aparelhos Apple com Thread)
+- Entre os sistemas mesh listados como roteadores de borda Thread estão eero 7, Pro 7, PoE 7, Max 7 e Outdoor 7, vários modelos eero 6 e Google Nest Wifi Pro. Muita gente já tem um em um alto-falante, tela, HomePod, Apple TV 4K, Google TV Streamer ou hub, então verifique esses primeiro.
+- O que é um roteador de borda Thread (gateway Thread)?
+- É o aparelho que liga uma rede mesh Thread ao seu Wi-Fi ou Ethernet para que celulares e hubs alcancem os dispositivos Thread. Às vezes é chamado de gateway Thread, mas não traduz Zigbee nem outros protocolos; isso é função de uma ponte.
+- Quais alto-falantes inteligentes têm roteador de borda Thread integrado?
+- Exemplos são HomePod mini, HomePod mini 2, HomePod (2ª geração), Echo (4ª geração), Echo Dot Max, Echo Studio e Google Home Speaker (2026). Confira a geração exata, pois alto-falantes antigos como Nest Mini e Nest Audio não estão na lista do Google.
+- Uma Apple TV 4K ou um HomePod mini 2 pode funcionar como roteador de borda Thread?
+- Sim na Apple TV 4K de 2ª geração, no modelo Wi-Fi + Ethernet da 3ª e na 4ª geração, que segundo a Apple tem Thread integrado. A Apple indica Thread no HomePod mini 2, e o diretório Matter Alpha o cita como roteador de borda. A 3ª geração só com Wi-Fi não está listada.
+- O Google tem um roteador Wi-Fi 7 com roteador de borda Thread?
+- A página do Google sobre roteadores de borda Thread cita um só roteador, o Nest Wifi Pro, um sistema Wi-Fi 6E. Nenhum roteador Nest com Wi-Fi 7 aparece nela.
+- Qual é a diferença entre um roteador de borda Thread e um controlador Matter?
+- O roteador de borda transporta dados entre a rede Thread e a rede da casa. O controlador Matter adiciona dispositivos, executa automações e permite o controle pelo app. Muitos alto-falantes e hubs fazem os dois.
+- O Thread usa a mesma faixa de 2,4 GHz do Wi-Fi?
+- Sim. O Thread usa o rádio IEEE 802.15.4 na faixa de 2,4 GHz, com taxa máxima de 250 kbit/s, adequada para sensores e fechaduras, não para vídeo. Ele divide a faixa com o Wi-Fi de 2,4 GHz, então afaste um pouco o roteador de borda do roteador Wi-Fi se houver quedas.
+- كيف تتحقق مما تملكه بالفعل
+- صدر Thread 1.4 في سبتمبر 2024 (وتقدم Thread Group حالياً المراجعة 1.4.1)، ومنذ 1 يناير 2026 لا تُعتمد موجّهات Thread الحدودية الجديدة إلا وفق Thread 1.4.
+- **تأتي الموجّهات الحدودية من خمس فئات: أنظمة Wi-Fi المتشابكة، والسماعات والشاشات الذكية، وأجهزة البث، ومحاور المنزل الذكي، ووحدات الراديو التي تركّبها بنفسك.** تستند القائمة إلى صفحات الشركات ودليل Matter Alpha (محدّث في 26 أكتوبر 2026)، وهي غير كاملة ولا تعني أن كل منتج يعمل بإصدار Thread 1.4.
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: الأجيال 2 و3 (Wi-Fi + Ethernet) و4
+- الجيل 3 بـWi-Fi فقط: غير مدرج
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 أو ZBT-1
+- يتطلب تطبيق OpenThread Border Router
+- تذكر صفحة دعم eero أن طرازاتها المتوافقة على Thread 1.3.0، لذا تحقق من وجود تحديث إلى Thread 1.4 قبل الاعتماد على المشاركة بين العلامات.
+- ليست كل سماعة ذكية مؤهلة: لا يرد Nest Mini وNest Audio في قائمة Google لموجّهات Thread الحدودية.
+- إذا كانت أجهزة Thread لديك تعمل أصلاً عبر سماعة أو Apple TV فلن تضيف الترقية إلى Wi-Fi 7 شيئاً لها.
+- كيف تتحقق مما تملكه بالفعل
+- **ابحث في صفحة الشركة المصنّعة عن عبارة «موجّه Thread الحدودي» لطرازك وجيله تحديداً، فدعم «Matter» أو «Thread» وحده ليس الأمر نفسه.**
+- يضيف متحكم Matter الأجهزة ويتحكم بها، أما موجّه Thread الحدودي فينقل البيانات بين Thread وشبكتك. تؤدي أجهزة كثيرة الدورين وبعضها دوراً واحداً.
+- لا تحتاج إلى موجّه حدودي إلا لأجهزة Thread. أجهزة Matter التي تعمل عبر Wi-Fi لا تحتاجه.
+- ابدأ بواحد، ثم أضف ثانياً في جزء آخر من المنزل لزيادة التغطية والاحتياط، وأبقه موصولاً بالكهرباء.
+- تحقق في تطبيق المنزل الذكي من شبكة Thread التي ينتمي إليها كل موجّه حدودي؛ وجود شبكتين منفصلتين يعني أن العلامات لم تتشارك بيانات الاعتماد بعد.
+- التبني متفاوت: حُدّثت محاور SmartThings إلى Thread 1.4 مع مشاركة بيانات الاعتماد، وأضاف تطبيق OpenThread Border Router في Home Assistant هذه الميزة، بينما لا تزال صفحة دعم eero تذكر Thread 1.3.0 لطرازاتها.
+- من أنظمة الشبكة المتشابكة المدرجة كموجّهات Thread حدودية: eero 7 وPro 7 وPoE 7 وMax 7 وOutdoor 7، وعدة طرازات من eero 6، وGoogle Nest Wifi Pro. كثيرون لديهم واحد أصلاً في سماعة أو شاشة ذكية أو HomePod أو Apple TV 4K أو Google TV Streamer أو محور، فتحقق من هذه أولاً.
+- ما هو موجّه Thread الحدودي (بوابة Thread)؟
+- هو الجهاز الذي يربط شبكة Thread المتشابكة بشبكة Wi-Fi أو Ethernet لديك لتصل الهواتف والمحاور إلى أجهزة Thread. يسمى أحياناً بوابة Thread، لكنه لا يترجم Zigbee أو بروتوكولات أخرى، فذلك دور الجسر.
+- ما السماعات الذكية التي تتضمن موجّه Thread حدودياً؟
+- من الأمثلة HomePod mini وHomePod mini 2 وHomePod (الجيل 2) وEcho (الجيل 4) وEcho Dot Max وEcho Studio وGoogle Home Speaker (2026). تحقق من الجيل تحديداً، فالسماعات الأقدم مثل Nest Mini وNest Audio غير واردة في قائمة Google.
+- هل يمكن أن يعمل Apple TV 4K أو HomePod mini 2 كموجّه Thread حدودي؟
+- نعم في Apple TV 4K من الجيل الثاني، وطراز الجيل الثالث المزود بـWi-Fi وEthernet، والجيل الرابع الذي تقول Apple إن Thread مدمج فيه. تذكر Apple دعم Thread في HomePod mini 2 ويسميه دليل Matter Alpha موجّهاً حدودياً. أما الجيل الثالث بـWi-Fi فقط فغير مدرج.
+- هل لدى Google موجّه Wi-Fi 7 بموجّه Thread حدودي؟
+- تسمي صفحة Google لموجّهات Thread الحدودية موجّهاً واحداً هو Nest Wifi Pro وهو نظام Wi-Fi 6E. ولا يظهر فيها أي موجّه Nest بمعيار Wi-Fi 7.
+- ما الفرق بين موجّه Thread الحدودي ومتحكم Matter؟
+- ينقل الموجّه الحدودي البيانات بين شبكة Thread وشبكة المنزل، أما متحكم Matter فيضيف الأجهزة وينفذ الأتمتة ويتيح التحكم من التطبيق. كثير من السماعات والمحاور تؤدي الدورين.
+- هل يستخدم Thread نطاق 2.4 GHz نفسه الذي يستخدمه Wi-Fi؟
+- نعم. يستخدم Thread راديو IEEE 802.15.4 في نطاق 2.4 GHz بسرعة قصوى 250 kbit/s، وهي تناسب المستشعرات والأقفال لا الفيديو. ويشترك في النطاق مع Wi-Fi بتردد 2.4 GHz، فأبعد الموجّه الحدودي قليلاً عن موجّه Wi-Fi إذا انقطعت الأجهزة.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (فئات الأجهزة، محدّث في 26 أكتوبر 2026)
+- [Thread Group](https://www.threadgroup.org/support) (مواصفة Thread 1.4.1 والاعتماد)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (مشاركة بيانات الاعتماد في Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (أجهزة Google المزودة بموجّه Thread حدودي)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (أجهزة Apple التي تدعم Thread)
+- من أنظمة الشبكة المتشابكة المدرجة كموجّهات Thread حدودية: eero 7 وPro 7 وPoE 7 وMax 7 وOutdoor 7، وعدة طرازات من eero 6، وGoogle Nest Wifi Pro. كثيرون لديهم واحد أصلاً في سماعة أو شاشة ذكية أو HomePod أو Apple TV 4K أو Google TV Streamer أو محور، فتحقق من هذه أولاً.
+- ما هو موجّه Thread الحدودي (بوابة Thread)؟
+- هو الجهاز الذي يربط شبكة Thread المتشابكة بشبكة Wi-Fi أو Ethernet لديك لتصل الهواتف والمحاور إلى أجهزة Thread. يسمى أحياناً بوابة Thread، لكنه لا يترجم Zigbee أو بروتوكولات أخرى، فذلك دور الجسر.
+- ما السماعات الذكية التي تتضمن موجّه Thread حدودياً؟
+- من الأمثلة HomePod mini وHomePod mini 2 وHomePod (الجيل 2) وEcho (الجيل 4) وEcho Dot Max وEcho Studio وGoogle Home Speaker (2026). تحقق من الجيل تحديداً، فالسماعات الأقدم مثل Nest Mini وNest Audio غير واردة في قائمة Google.
+- هل يمكن أن يعمل Apple TV 4K أو HomePod mini 2 كموجّه Thread حدودي؟
+- نعم في Apple TV 4K من الجيل الثاني، وطراز الجيل الثالث المزود بـWi-Fi وEthernet، والجيل الرابع الذي تقول Apple إن Thread مدمج فيه. تذكر Apple دعم Thread في HomePod mini 2 ويسميه دليل Matter Alpha موجّهاً حدودياً. أما الجيل الثالث بـWi-Fi فقط فغير مدرج.
+- هل لدى Google موجّه Wi-Fi 7 بموجّه Thread حدودي؟
+- تسمي صفحة Google لموجّهات Thread الحدودية موجّهاً واحداً هو Nest Wifi Pro وهو نظام Wi-Fi 6E. ولا يظهر فيها أي موجّه Nest بمعيار Wi-Fi 7.
+- ما الفرق بين موجّه Thread الحدودي ومتحكم Matter؟
+- ينقل الموجّه الحدودي البيانات بين شبكة Thread وشبكة المنزل، أما متحكم Matter فيضيف الأجهزة وينفذ الأتمتة ويتيح التحكم من التطبيق. كثير من السماعات والمحاور تؤدي الدورين.
+- هل يستخدم Thread نطاق 2.4 GHz نفسه الذي يستخدمه Wi-Fi؟
+- نعم. يستخدم Thread راديو IEEE 802.15.4 في نطاق 2.4 GHz بسرعة قصوى 250 kbit/s، وهي تناسب المستشعرات والأقفال لا الفيديو. ويشترك في النطاق مع Wi-Fi بتردد 2.4 GHz، فأبعد الموجّه الحدودي قليلاً عن موجّه Wi-Fi إذا انقطعت الأجهزة.
+- Thread 1.4는 2024년 9월에 공개되었고(Thread Group은 현재 1.4.1 개정판을 제공합니다), 2026년 1월 1일부터 새 Thread 경계 라우터는 Thread 1.4로만 인증받을 수 있습니다.
+- **경계 라우터는 메시 Wi-Fi, 스마트 스피커와 디스플레이, 스트리밍 기기, 스마트 홈 허브, DIY 무선 모듈의 다섯 계열에서 나옵니다.** 아래 목록은 제조사 페이지와 Matter Alpha 디렉터리(2026년 10월 26일 갱신)를 따릅니다. 전부는 아니며 모든 제품이 Thread 1.4라는 뜻도 아닙니다.
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo (4th gen), Echo Dot Max, Echo Studio, Echo Show 8/11
+- Google Home Speaker (2026), Nest Hub (2nd gen), Nest Hub Max
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2, 3(Wi-Fi+이더넷), 4세대
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 또는 ZBT-1
+- OpenThread Border Router 앱 필요
+- eero 지원 페이지는 호환 모델을 Thread 1.3.0으로 표시하므로, 브랜드 간 공유를 기대하기 전에 Thread 1.4 업데이트가 있는지 확인하십시오.
+- 모든 스마트 스피커가 해당되는 것은 아닙니다. Nest Mini와 Nest Audio는 Google의 Thread 경계 라우터 목록에 없습니다.
+- Thread 기기가 이미 스피커나 Apple TV를 통해 작동한다면 Wi-Fi 7로 바꿔도 달라지는 것이 없습니다.
+- **제조사 페이지에서 정확한 모델과 세대에 대해 "Thread 경계 라우터"라는 문구를 찾으십시오. "Matter"나 "Thread" 지원 표시만으로는 같은 뜻이 아닙니다.**
+- Matter 컨트롤러는 기기를 등록하고 제어하며, Thread 경계 라우터는 Thread와 가정 네트워크 사이에서 데이터를 전달합니다. 두 역할을 모두 하는 기기도 있고 하나만 하는 기기도 있습니다.
+- 경계 라우터는 Thread 기기에만 필요합니다. Wi-Fi로 작동하는 Matter 기기는 없어도 됩니다.
+- 한 대로 시작하고, 범위와 백업을 위해 집의 다른 곳에 두 번째를 추가한 뒤 항상 전원을 연결해 두십시오.
+- 스마트 홈 앱에서 각 경계 라우터가 속한 Thread 네트워크를 확인하십시오. 네트워크가 둘로 나뉘어 있으면 아직 자격 증명을 공유하지 않는 것입니다.
+- 적용 속도는 제각각입니다. SmartThings 허브는 자격 증명 공유가 포함된 Thread 1.4로 업데이트되었고 Home Assistant의 OpenThread Border Router 앱도 이 기능을 추가했지만, eero 지원 페이지는 자사 모델을 여전히 Thread 1.3.0으로 표시합니다.
+- Thread 경계 라우터로 등록된 메시 시스템에는 eero 7, Pro 7, PoE 7, Max 7, Outdoor 7, 여러 eero 6 모델, Google Nest Wifi Pro가 있습니다. 스마트 스피커, 디스플레이, HomePod, Apple TV 4K, Google TV Streamer, 허브에 이미 내장된 경우가 많으니 먼저 확인하십시오.
+- Thread 경계 라우터(Thread 게이트웨이)란 무엇입니까?
+- Thread 메시를 집의 Wi-Fi나 이더넷에 연결해 휴대폰과 허브가 Thread 기기에 접근하도록 하는 장치입니다. Thread 게이트웨이라고도 하지만 Zigbee 같은 다른 프로토콜을 변환하지는 않으며, 그것은 브리지의 역할입니다.
+- Thread 경계 라우터가 내장된 스마트 스피커는 무엇입니까?
+- 예로 HomePod mini, HomePod mini 2, HomePod(2세대), Echo(4세대), Echo Dot Max, Echo Studio, Google Home Speaker(2026)가 있습니다. Nest Mini와 Nest Audio 같은 구형은 Google 목록에 없으므로 세대까지 확인하십시오.
+- Apple TV 4K나 HomePod mini 2를 Thread 경계 라우터로 쓸 수 있습니까?
+- Apple TV 4K는 2세대, 3세대 Wi-Fi+이더넷 모델, 그리고 Apple이 Thread 내장이라고 밝힌 4세대가 가능합니다. HomePod mini 2는 Apple이 Thread를 표기하고 Matter Alpha 디렉터리가 경계 라우터로 꼽습니다. 3세대 Wi-Fi 전용은 목록에 없습니다.
+- Google에 Thread 경계 라우터가 있는 Wi-Fi 7 라우터가 있습니까?
+- Google의 Thread 경계 라우터 페이지에 나오는 라우터는 Wi-Fi 6E 제품인 Nest Wifi Pro 하나입니다. Wi-Fi 7 Nest 라우터는 그 페이지에 없습니다.
+- Thread 경계 라우터와 Matter 컨트롤러는 어떻게 다릅니까?
+- 경계 라우터는 Thread 메시와 가정 네트워크 사이에서 데이터를 옮깁니다. Matter 컨트롤러는 기기를 추가하고 자동화를 실행하며 앱 제어를 제공합니다. 많은 스피커와 허브가 두 역할을 함께 합니다.
+- Thread는 Wi-Fi와 같은 2.4 GHz 대역을 사용합니까?
+- 그렇습니다. Thread는 2.4 GHz 대역에서 IEEE 802.15.4 무선을 쓰며 최대 속도는 250 kbit/s로, 센서와 잠금장치에는 충분하지만 영상에는 맞지 않습니다. 2.4 GHz Wi-Fi와 대역을 공유하므로 기기가 끊기면 경계 라우터를 Wi-Fi 라우터에서 조금 떨어뜨리십시오.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (기기 계열, 2026년 10월 26일 갱신)
+- [Thread Group](https://www.threadgroup.org/support) (Thread 1.4.1 사양 및 인증)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (Thread 1.4 자격 증명 공유)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (Thread 경계 라우터가 있는 Google 기기)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (Thread를 지원하는 Apple 기기)
+- Thread 경계 라우터로 등록된 메시 시스템에는 eero 7, Pro 7, PoE 7, Max 7, Outdoor 7, 여러 eero 6 모델, Google Nest Wifi Pro가 있습니다. 스마트 스피커, 디스플레이, HomePod, Apple TV 4K, Google TV Streamer, 허브에 이미 내장된 경우가 많으니 먼저 확인하십시오.
+- Thread 경계 라우터(Thread 게이트웨이)란 무엇입니까?
+- Thread 메시를 집의 Wi-Fi나 이더넷에 연결해 휴대폰과 허브가 Thread 기기에 접근하도록 하는 장치입니다. Thread 게이트웨이라고도 하지만 Zigbee 같은 다른 프로토콜을 변환하지는 않으며, 그것은 브리지의 역할입니다.
+- Thread 경계 라우터가 내장된 스마트 스피커는 무엇입니까?
+- 예로 HomePod mini, HomePod mini 2, HomePod(2세대), Echo(4세대), Echo Dot Max, Echo Studio, Google Home Speaker(2026)가 있습니다. Nest Mini와 Nest Audio 같은 구형은 Google 목록에 없으므로 세대까지 확인하십시오.
+- Apple TV 4K나 HomePod mini 2를 Thread 경계 라우터로 쓸 수 있습니까?
+- Apple TV 4K는 2세대, 3세대 Wi-Fi+이더넷 모델, 그리고 Apple이 Thread 내장이라고 밝힌 4세대가 가능합니다. HomePod mini 2는 Apple이 Thread를 표기하고 Matter Alpha 디렉터리가 경계 라우터로 꼽습니다. 3세대 Wi-Fi 전용은 목록에 없습니다.
+- Google에 Thread 경계 라우터가 있는 Wi-Fi 7 라우터가 있습니까?
+- Google의 Thread 경계 라우터 페이지에 나오는 라우터는 Wi-Fi 6E 제품인 Nest Wifi Pro 하나입니다. Wi-Fi 7 Nest 라우터는 그 페이지에 없습니다.
+- Thread 경계 라우터와 Matter 컨트롤러는 어떻게 다릅니까?
+- 경계 라우터는 Thread 메시와 가정 네트워크 사이에서 데이터를 옮깁니다. Matter 컨트롤러는 기기를 추가하고 자동화를 실행하며 앱 제어를 제공합니다. 많은 스피커와 허브가 두 역할을 함께 합니다.
+- Thread는 Wi-Fi와 같은 2.4 GHz 대역을 사용합니까?
+- 그렇습니다. Thread는 2.4 GHz 대역에서 IEEE 802.15.4 무선을 쓰며 최대 속도는 250 kbit/s로, 센서와 잠금장치에는 충분하지만 영상에는 맞지 않습니다. 2.4 GHz Wi-Fi와 대역을 공유하므로 기기가 끊기면 경계 라우터를 Wi-Fi 라우터에서 조금 떨어뜨리십시오.
+
+## 2026-12-13 (vs origin/main)
+- How to Check What You Already Own
+- Thread 1.4 was released in September 2024 (the Thread Group currently offers revision 1.4.1), and since 1 January 2026 new Thread Border Routers can only be certified against Thread 1.4, according to the Thread Group.
+- **Border routers come from five device families: mesh Wi-Fi systems, smart speakers and displays, streamers, smart home hubs and DIY radios.** The list below follows vendor pages and the Matter Alpha directory; it is not complete and it does not mean every product runs Thread 1.4.
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2nd, 3rd (Wi-Fi + Ethernet), 4th gen
+- Wi-Fi-only 3rd gen: not listed
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 or ZBT-1
+- Needs the OpenThread Border Router app
+- eero\'s support page names its supported models as Thread 1.3.0, so check for a Thread 1.4 update before you count on cross-brand sharing.
+- Not every smart speaker qualifies: Nest Mini and Nest Audio are not on Google\'s list of Thread border routers.
+- How to Check What You Already Own
+- **Look for the words "Thread border router" on the maker\'s page for your exact model and generation, because "Matter" or "Thread" support alone is not the same thing.**
+- A Matter controller sets up and controls devices; a Thread border router carries traffic between Thread and your home network. Many boxes do both, some only one.
+- You need a border router only for Thread devices. Matter devices that run over Wi-Fi connect without one.
+- Start with one. Add a second in another part of the home for range and backup, and leave it powered all the time.
+- In your smart home app, check which Thread network each border router belongs to; two separate networks mean the brands are not sharing credentials yet.
+- Rollout is uneven: SmartThings hubs have been upgraded to Thread 1.4 with credential sharing, and Home Assistant\'s OpenThread Border Router app has added Thread 1.4 credential sharing, while eero\'s support page still lists its models as Thread 1.3.0.
+- Mesh systems listed as Thread border routers include eero 7, Pro 7, PoE 7, Max 7 and Outdoor 7, several eero 6 models and Google Nest Wifi Pro. Many people already have one in a smart speaker, display, HomePod, Apple TV 4K, Google TV Streamer or hub, so check those first.
+- What is a Thread border router (Thread gateway)?
+- It is the device that connects a Thread mesh to your Wi-Fi or Ethernet network so phones and hubs can reach Thread devices. It is sometimes called a Thread gateway, but it does not translate Zigbee or other protocols; that is the job of a bridge.
+- Which smart speakers have a built-in Thread border router?
+- Examples are HomePod mini, HomePod mini 2, HomePod (2nd gen), Echo (4th gen), Echo Dot Max, Echo Studio and Google Home Speaker (2026). Check the exact generation, because older speakers such as Nest Mini and Nest Audio are not on Google\'s list.
+- Can an Apple TV 4K or HomePod mini 2 act as a Thread border router?
+- Yes for Apple TV 4K units of the 2nd gen, 3rd gen with Ethernet, and 4th gen; Apple says the 4th gen has Thread built in. Apple lists Thread for HomePod mini 2, and the Matter Alpha directory names it as a border router. The Wi-Fi-only 3rd gen Apple TV 4K is not listed.
+- Does Google have a Wi-Fi 7 router with a Thread border router?
+- Google\'s page of Thread border routers names one router, Nest Wifi Pro, which is a Wi-Fi 6E system. No Wi-Fi 7 Nest router appears on that page.
+- What is the difference between a Thread border router and a Matter controller?
+- The border router moves data between the Thread mesh and your home network. The Matter controller adds devices, runs automations and gives you the app control. Many speakers and hubs do both jobs.
+- Does Thread use the same 2.4 GHz band as Wi-Fi?
+- Yes. Thread uses the IEEE 802.15.4 radio in the 2.4 GHz band with a maximum data rate of 250 kbit/s, which suits sensors and locks, not video. It shares the band with 2.4 GHz Wi-Fi, so keep a border router some distance from your Wi-Fi router if devices drop.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (device families)
+- [Thread Group](https://www.threadgroup.org/support) (Thread 1.4.1 specification and certification)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (Thread 1.4 credential sharing)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (Google devices with a Thread border router)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (Apple devices with Thread)
+- Mesh systems listed as Thread border routers include eero 7, Pro 7, PoE 7, Max 7 and Outdoor 7, several eero 6 models and Google Nest Wifi Pro. Many people already have one in a smart speaker, display, HomePod, Apple TV 4K, Google TV Streamer or hub, so check those first.
+- What is a Thread border router (Thread gateway)?
+- It is the device that connects a Thread mesh to your Wi-Fi or Ethernet network so phones and hubs can reach Thread devices. It is sometimes called a Thread gateway, but it does not translate Zigbee or other protocols; that is the job of a bridge.
+- Which smart speakers have a built-in Thread border router?
+- Examples are HomePod mini, HomePod mini 2, HomePod (2nd gen), Echo (4th gen), Echo Dot Max, Echo Studio and Google Home Speaker (2026). Check the exact generation, because older speakers such as Nest Mini and Nest Audio are not on Google\'s list.
+- Can an Apple TV 4K or HomePod mini 2 act as a Thread border router?
+- Yes for Apple TV 4K units of the 2nd gen, 3rd gen with Ethernet, and 4th gen; Apple says the 4th gen has Thread built in. Apple lists Thread for HomePod mini 2, and the Matter Alpha directory names it as a border router. The Wi-Fi-only 3rd gen Apple TV 4K is not listed.
+- Does Google have a Wi-Fi 7 router with a Thread border router?
+- Google\'s page of Thread border routers names one router, Nest Wifi Pro, which is a Wi-Fi 6E system. No Wi-Fi 7 Nest router appears on that page.
+- What is the difference between a Thread border router and a Matter controller?
+- The border router moves data between the Thread mesh and your home network. The Matter controller adds devices, runs automations and gives you the app control. Many speakers and hubs do both jobs.
+- Does Thread use the same 2.4 GHz band as Wi-Fi?
+- Yes. Thread uses the IEEE 802.15.4 radio in the 2.4 GHz band with a maximum data rate of 250 kbit/s, which suits sensors and locks, not video. It shares the band with 2.4 GHz Wi-Fi, so keep a border router some distance from your Wi-Fi router if devices drop.
+- So prüfst du, was du schon besitzt
+- Thread 1.4 erschien im September 2024 (die Thread Group bietet derzeit die Revision 1.4.1 an), und seit dem 1. Januar 2026 können neue Thread-Border-Router laut Thread Group nur noch gegen Thread 1.4 zertifiziert werden.
+- **Border Router stammen aus fünf Gerätefamilien: Mesh-WLAN-Systeme, Smart Speaker und Displays, Streamer, Smart-Home-Hubs und DIY-Funkmodule.** Die Liste folgt Herstellerseiten und dem Verzeichnis von Matter Alpha; sie ist nicht vollständig und bedeutet nicht, dass jedes Produkt Thread 1.4 nutzt.
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2., 3. (WLAN + Ethernet), 4. Gen.
+- 3. Gen. nur WLAN: nicht gelistet
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 oder ZBT-1
+- Braucht die OpenThread-Border-Router-App
+- Die Support-Seite von eero führt die unterstützten Modelle als Thread 1.3.0; prüfe daher, ob es ein Update auf Thread 1.4 gibt, bevor du auf markenübergreifendes Teilen setzt.
+- Nicht jeder Smart Speaker zählt: Nest Mini und Nest Audio stehen nicht auf Googles Liste der Thread-Border-Router.
+- So prüfst du, was du schon besitzt
+- **Suche auf der Herstellerseite für genau dein Modell und deine Generation nach den Worten „Thread Border Router“, denn „Matter“- oder „Thread“-Unterstützung allein ist nicht dasselbe.**
+- Ein Matter-Controller richtet Geräte ein und steuert sie; ein Thread-Border-Router transportiert Daten zwischen Thread und deinem Heimnetz. Viele Geräte können beides, manche nur eines.
+- Einen Border Router brauchst du nur für Thread-Geräte. Matter-Geräte, die über WLAN laufen, verbinden sich ohne ihn.
+- Starte mit einem. Ergänze einen zweiten in einem anderen Teil der Wohnung für Reichweite und Ausfallsicherheit und lass ihn dauerhaft am Strom.
+- Prüfe in deiner Smart-Home-App, zu welchem Thread-Netzwerk jeder Border Router gehört; zwei getrennte Netze bedeuten, dass die Marken noch keine Zugangsdaten teilen.
+- Die Verbreitung ist uneinheitlich: SmartThings-Hubs wurden mit Credential Sharing auf Thread 1.4 aktualisiert, und die OpenThread-Border-Router-App von Home Assistant hat Credential Sharing nach Thread 1.4 ergänzt, während die Support-Seite von eero ihre Modelle noch als Thread 1.3.0 führt.
+- Als Thread-Border-Router gelistete Mesh-Systeme sind unter anderem eero 7, Pro 7, PoE 7, Max 7 und Outdoor 7, mehrere eero-6-Modelle sowie Google Nest Wifi Pro. Viele haben schon einen in einem Smart Speaker, Display, HomePod, Apple TV 4K, Google TV Streamer oder Hub, prüfe diese also zuerst.
+- Was ist ein Thread-Border-Router (Thread-Gateway)?
+- Er ist das Gerät, das ein Thread-Mesh mit deinem WLAN oder Ethernet verbindet, damit Smartphones und Hubs Thread-Geräte erreichen. Manchmal heißt er Thread-Gateway, er übersetzt aber weder Zigbee noch andere Protokolle; das ist Aufgabe einer Bridge.
+- Welche smarten Lautsprecher haben einen Thread-Border-Router eingebaut?
+- Beispiele sind HomePod mini, HomePod mini 2, HomePod (2. Gen.), Echo (4. Gen.), Echo Dot Max, Echo Studio und Google Home Speaker (2026). Prüfe die genaue Generation, denn ältere Lautsprecher wie Nest Mini und Nest Audio stehen nicht auf Googles Liste.
+- Kann ein Apple TV 4K oder HomePod mini 2 als Thread-Border-Router dienen?
+- Ja beim Apple TV 4K der 2. Generation, beim Modell der 3. Generation mit WLAN und Ethernet und bei der 4. Generation, die laut Apple Thread eingebaut hat. Apple führt Thread für den HomePod mini 2 auf, und das Matter-Alpha-Verzeichnis nennt ihn als Border Router. Die 3. Generation nur mit WLAN ist n
+- Hat Google einen Wi-Fi-7-Router mit Thread-Border-Router?
+- Googles Seite zu Thread-Border-Routern nennt einen Router, den Nest Wifi Pro, ein Wi-Fi-6E-System. Ein Nest-Router mit Wi-Fi 7 steht dort nicht.
+- Was ist der Unterschied zwischen Thread-Border-Router und Matter-Controller?
+- Der Border Router transportiert Daten zwischen Thread-Mesh und Heimnetz. Der Matter-Controller fügt Geräte hinzu, führt Automationen aus und ermöglicht die Steuerung per App. Viele Speaker und Hubs übernehmen beides.
+- Nutzt Thread dasselbe 2,4-GHz-Band wie WLAN?
+- Ja. Thread verwendet Funk nach IEEE 802.15.4 im 2,4-GHz-Band mit höchstens 250 kbit/s; das reicht für Sensoren und Schlösser, nicht für Video. Es teilt sich das Band mit 2,4-GHz-WLAN, stelle den Border Router daher etwas entfernt vom WLAN-Router auf, falls Geräte ausfallen.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (Gerätefamilien)
+- [Thread Group](https://www.threadgroup.org/support) (Thread-1.4.1-Spezifikation und Zertifizierung)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (Credential Sharing nach Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (Google-Geräte mit Thread-Border-Router)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (Apple-Geräte mit Thread)
+- Als Thread-Border-Router gelistete Mesh-Systeme sind unter anderem eero 7, Pro 7, PoE 7, Max 7 und Outdoor 7, mehrere eero-6-Modelle sowie Google Nest Wifi Pro. Viele haben schon einen in einem Smart Speaker, Display, HomePod, Apple TV 4K, Google TV Streamer oder Hub, prüfe diese also zuerst.
+- Was ist ein Thread-Border-Router (Thread-Gateway)?
+- Er ist das Gerät, das ein Thread-Mesh mit deinem WLAN oder Ethernet verbindet, damit Smartphones und Hubs Thread-Geräte erreichen. Manchmal heißt er Thread-Gateway, er übersetzt aber weder Zigbee noch andere Protokolle; das ist Aufgabe einer Bridge.
+- Welche smarten Lautsprecher haben einen Thread-Border-Router eingebaut?
+- Beispiele sind HomePod mini, HomePod mini 2, HomePod (2. Gen.), Echo (4. Gen.), Echo Dot Max, Echo Studio und Google Home Speaker (2026). Prüfe die genaue Generation, denn ältere Lautsprecher wie Nest Mini und Nest Audio stehen nicht auf Googles Liste.
+- Kann ein Apple TV 4K oder HomePod mini 2 als Thread-Border-Router dienen?
+- Ja beim Apple TV 4K der 2. Generation, beim Modell der 3. Generation mit WLAN und Ethernet und bei der 4. Generation, die laut Apple Thread eingebaut hat. Apple führt Thread für den HomePod mini 2 auf, und das Matter-Alpha-Verzeichnis nennt ihn als Border Router. Die 3. Generation nur mit WLAN ist n
+- Hat Google einen Wi-Fi-7-Router mit Thread-Border-Router?
+- Googles Seite zu Thread-Border-Routern nennt einen Router, den Nest Wifi Pro, ein Wi-Fi-6E-System. Ein Nest-Router mit Wi-Fi 7 steht dort nicht.
+- Was ist der Unterschied zwischen Thread-Border-Router und Matter-Controller?
+- Der Border Router transportiert Daten zwischen Thread-Mesh und Heimnetz. Der Matter-Controller fügt Geräte hinzu, führt Automationen aus und ermöglicht die Steuerung per App. Viele Speaker und Hubs übernehmen beides.
+- Nutzt Thread dasselbe 2,4-GHz-Band wie WLAN?
+- Ja. Thread verwendet Funk nach IEEE 802.15.4 im 2,4-GHz-Band mit höchstens 250 kbit/s; das reicht für Sensoren und Schlösser, nicht für Video. Es teilt sich das Band mit 2,4-GHz-WLAN, stelle den Border Router daher etwas entfernt vom WLAN-Router auf, falls Geräte ausfallen.
+- Comment vérifier ce que vous possédez déjà
+- Thread 1.4 est sorti en septembre 2024 (le Thread Group propose actuellement la révision 1.4.1) et, depuis le 1er janvier 2026, les nouveaux routeurs de bordure Thread ne peuvent être certifiés que selon Thread 1.4, d\'après le Thread Group.
+- **Les routeurs de bordure viennent de cinq familles : systèmes Wi-Fi mesh, enceintes et écrans connectés, boîtiers TV, hubs domotiques et clés radio à monter soi-même.** La liste suit les pages des fabricants et l\'annuaire Matter Alpha ; elle n\'est pas complète et ne signifie pas que chaque produi
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K : 2e, 3e (Wi-Fi + Ethernet), 4e gén.
+- 3e gén. Wi-Fi seul : absente
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Hub et routeur de bordure
+- Home Assistant Connect ZBT-2 ou ZBT-1
+- Nécessite l\'application OpenThread Border Router
+- La page d\'assistance d\'eero indique Thread 1.3.0 pour ses modèles compatibles ; vérifiez qu\'une mise à jour Thread 1.4 existe avant de compter sur le partage entre marques.
+- Toutes les enceintes ne conviennent pas : Nest Mini et Nest Audio ne figurent pas dans la liste Google des routeurs de bordure Thread.
+- Comment vérifier ce que vous possédez déjà
+- **Cherchez la mention « routeur de bordure Thread » sur la page du fabricant pour votre modèle et votre génération exacts : la seule prise en charge de « Matter » ou de « Thread » n\'est pas la même chose.**
+- Un contrôleur Matter ajoute et pilote les appareils ; un routeur de bordure Thread fait circuler les données entre Thread et votre réseau. Beaucoup de boîtiers font les deux, certains un seul.
+- Un routeur de bordure n\'est nécessaire que pour les appareils Thread. Les appareils Matter en Wi-Fi s\'en passent.
+- Commencez avec un seul. Ajoutez-en un second ailleurs dans le logement pour la portée et la redondance, et laissez-le alimenté en permanence.
+- Dans votre application domotique, vérifiez à quel réseau Thread appartient chaque routeur de bordure ; deux réseaux distincts signifient que les marques ne partagent pas encore les identifiants.
+- Le déploiement est inégal : les hubs SmartThings sont passés à Thread 1.4 avec partage des identifiants, et l\'application OpenThread Border Router de Home Assistant a ajouté le partage d\'identifiants Thread 1.4, tandis que la page d\'assistance d\'eero indique encore Thread 1.3.0 pour ses modèles.
+- Les systèmes mesh répertoriés comme routeurs de bordure Thread comprennent eero 7, Pro 7, PoE 7, Max 7 et Outdoor 7, plusieurs modèles eero 6 et Google Nest Wifi Pro. Beaucoup en ont déjà un dans une enceinte, un écran, un HomePod, une Apple TV 4K, un Google TV Streamer ou un hub : vérifiez-les d\'a
+- Qu\'est-ce qu\'un routeur de bordure Thread (passerelle Thread) ?
+- C\'est l\'appareil qui relie un réseau maillé Thread à votre Wi-Fi ou Ethernet pour que téléphones et hubs atteignent les appareils Thread. On parle parfois de passerelle Thread, mais il ne traduit ni Zigbee ni d\'autres protocoles : c\'est le rôle d\'un pont.
+- Quelles enceintes connectées intègrent un routeur de bordure Thread ?
+- Par exemple HomePod mini, HomePod mini 2, HomePod (2e gén.), Echo (4e gén.), Echo Dot Max, Echo Studio et Google Home Speaker (2026). Vérifiez la génération exacte : les anciennes enceintes comme Nest Mini et Nest Audio ne figurent pas dans la liste de Google.
+- Une Apple TV 4K ou un HomePod mini 2 peut-il servir de routeur de bordure Thread ?
+- Oui pour l\'Apple TV 4K de 2e génération, le modèle Wi-Fi + Ethernet de 3e génération et la 4e génération, qui intègre Thread selon Apple. Apple mentionne Thread pour le HomePod mini 2 et l\'annuaire Matter Alpha le cite comme routeur de bordure. La 3e génération Wi-Fi seul n\'est pas répertoriée.
+- Google propose-t-il un routeur Wi-Fi 7 avec routeur de bordure Thread ?
+- La page Google des routeurs de bordure Thread cite un seul routeur, Nest Wifi Pro, un système Wi-Fi 6E. Aucun routeur Nest Wi-Fi 7 n\'y figure.
+- Quelle différence entre un routeur de bordure Thread et un contrôleur Matter ?
+- Le routeur de bordure transporte les données entre le réseau Thread et votre réseau domestique. Le contrôleur Matter ajoute les appareils, exécute les automatisations et permet le pilotage par application. Beaucoup d\'enceintes et de hubs font les deux.
+- Thread utilise-t-il la même bande 2,4 GHz que le Wi-Fi ?
+- Oui. Thread s\'appuie sur la radio IEEE 802.15.4 dans la bande 2,4 GHz, avec un débit maximal de 250 kbit/s, adapté aux capteurs et serrures, pas à la vidéo. Il partage la bande avec le Wi-Fi 2,4 GHz : éloignez un peu le routeur de bordure du routeur Wi-Fi si des appareils décrochent.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (familles d\'appareils)
+- [Thread Group](https://www.threadgroup.org/support) (spécification Thread 1.4.1 et certification)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (partage d\'identifiants Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (appareils Google avec routeur de bordure Thread)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (appareils Apple avec Thread)
+- Les systèmes mesh répertoriés comme routeurs de bordure Thread comprennent eero 7, Pro 7, PoE 7, Max 7 et Outdoor 7, plusieurs modèles eero 6 et Google Nest Wifi Pro. Beaucoup en ont déjà un dans une enceinte, un écran, un HomePod, une Apple TV 4K, un Google TV Streamer ou un hub : vérifiez-les d\'a
+- Qu\'est-ce qu\'un routeur de bordure Thread (passerelle Thread) ?
+- C\'est l\'appareil qui relie un réseau maillé Thread à votre Wi-Fi ou Ethernet pour que téléphones et hubs atteignent les appareils Thread. On parle parfois de passerelle Thread, mais il ne traduit ni Zigbee ni d\'autres protocoles : c\'est le rôle d\'un pont.
+- Quelles enceintes connectées intègrent un routeur de bordure Thread ?
+- Par exemple HomePod mini, HomePod mini 2, HomePod (2e gén.), Echo (4e gén.), Echo Dot Max, Echo Studio et Google Home Speaker (2026). Vérifiez la génération exacte : les anciennes enceintes comme Nest Mini et Nest Audio ne figurent pas dans la liste de Google.
+- Une Apple TV 4K ou un HomePod mini 2 peut-il servir de routeur de bordure Thread ?
+- Oui pour l\'Apple TV 4K de 2e génération, le modèle Wi-Fi + Ethernet de 3e génération et la 4e génération, qui intègre Thread selon Apple. Apple mentionne Thread pour le HomePod mini 2 et l\'annuaire Matter Alpha le cite comme routeur de bordure. La 3e génération Wi-Fi seul n\'est pas répertoriée.
+- Google propose-t-il un routeur Wi-Fi 7 avec routeur de bordure Thread ?
+- La page Google des routeurs de bordure Thread cite un seul routeur, Nest Wifi Pro, un système Wi-Fi 6E. Aucun routeur Nest Wi-Fi 7 n\'y figure.
+- Quelle différence entre un routeur de bordure Thread et un contrôleur Matter ?
+- Le routeur de bordure transporte les données entre le réseau Thread et votre réseau domestique. Le contrôleur Matter ajoute les appareils, exécute les automatisations et permet le pilotage par application. Beaucoup d\'enceintes et de hubs font les deux.
+- Thread utilise-t-il la même bande 2,4 GHz que le Wi-Fi ?
+- Oui. Thread s\'appuie sur la radio IEEE 802.15.4 dans la bande 2,4 GHz, avec un débit maximal de 250 kbit/s, adapté aux capteurs et serrures, pas à la vidéo. Il partage la bande avec le Wi-Fi 2,4 GHz : éloignez un peu le routeur de bordure du routeur Wi-Fi si des appareils décrochent.
+- Thread 1.4は2024年9月に公開され（Thread Groupが現在提供しているのはリビジョン1.4.1です）、2026年1月1日以降、Thread Groupによると、新しいThreadボーダールーターはThread 1.4でのみ認証できます。
+- **ボーダールーターは、メッシュWi-Fi、スマートスピーカーとディスプレイ、ストリーミング端末、スマートホームハブ、DIY用無線機の5系統があります。** 以下はメーカーのページとMatter Alphaの一覧に基づきます。網羅的ではなく、全製品がThread 1.4という意味でもありません。
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K：第2・第3（Wi-Fi＋Ethernet）・第4世代
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2またはZBT-1
+- OpenThread Border Routerアプリが必要
+- eeroのサポートページは対応モデルをThread 1.3.0としています。ブランドをまたぐ共有を当てにする前に、Thread 1.4への更新があるか確認してください。
+- すべてのスマートスピーカーが対象ではありません。Nest MiniとNest Audioは、GoogleのThreadボーダールーター一覧にありません。
+- Thread機器がすでにスピーカーやApple TV経由で使えているなら、Wi-Fi 7にしても変化はありません。
+- **お使いの機種と世代について、メーカーのページで「Threadボーダールーター」という表記を探してください。「Matter対応」や「Thread対応」だけでは同じ意味になりません。**
+- Matterコントローラーは機器の登録と操作を行い、Threadボーダールーターは Threadと家庭内ネットワークの間でデータを運びます。両方を兼ねる機器も、片方だけの機器もあります。
+- ボーダールーターが必要なのはThread機器だけです。Wi-Fiで動くMatter機器は不要です。
+- まずは1台で始め、範囲と予備のために家の別の場所に2台目を追加し、常時通電してください。
+- スマートホームアプリで各ボーダールーターが属するThreadネットワークを確認してください。ネットワークが2つに分かれていれば、認証情報はまだ共有されていません。
+- 対応状況には差があります。SmartThingsのハブは認証情報共有を含むThread 1.4に更新され、Home AssistantのOpenThread Border Routerアプリも同機能を追加しましたが、eeroのサポートページでは同社モデルはまだThread 1.3.0とされています。
+- Threadボーダールーターとして掲載されているメッシュシステムには、eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、eero 6の複数モデル、Google Nest Wifi Proがあります。スマートスピーカー、ディスプレイ、HomePod、Apple TV 4K、Google TV Streamer、ハブにすでに内蔵されていることも多いため、まず確認してください。
+- Threadボーダールーター（Threadゲートウェイ）とは何ですか？
+- Threadメッシュと自宅のWi-Fiや有線LANをつなぎ、スマートフォンやハブからThread機器に届くようにする装置です。Threadゲートウェイと呼ばれることもありますが、Zigbeeなど別の規格の変換はしません。それはブリッジの役割です。
+- Threadボーダールーターになるスマートスピーカーはどれですか？
+- 例として、HomePod mini、HomePod mini 2、HomePod（第2世代）、Echo（第4世代）、Echo Dot Max、Echo Studio、Google Home Speaker（2026）があります。Nest MiniやNest Audioなど古い機種はGoogleの一覧にないため、世代まで確認してください。
+- Apple TV 4KやHomePod mini 2はThreadボーダールーターになりますか？
+- Apple TV 4Kは第2世代、第3世代のWi-Fi＋Ethernetモデル、そしてAppleがThread内蔵とする第4世代が対応します。HomePod mini 2はAppleがThread搭載を記載し、Matter Alphaの一覧はボーダールーターとして挙げています。第3世代のWi-Fiのみモデルは掲載されていません。
+- GoogleにThreadボーダールーター搭載のWi-Fi 7ルーターはありますか？
+- GoogleのThreadボーダールーターのページに載るルーターはNest Wifi Proのみで、Wi-Fi 6Eの製品です。Wi-Fi 7のNestルーターは掲載されていません。
+- ThreadボーダールーターとMatterコントローラーの違いは何ですか？
+- ボーダールーターはThreadメッシュと家庭内ネットワークの間でデータを運びます。Matterコントローラーは機器の追加、オートメーションの実行、アプリからの操作を担います。多くのスピーカーやハブは両方を兼ねます。
+- ThreadはWi-Fiと同じ2.4 GHz帯を使いますか？
+- はい。ThreadはIEEE 802.15.4の無線を2.4 GHz帯で使い、最大通信速度は250 kbit/sです。センサーや鍵には十分ですが映像には向きません。2.4 GHzのWi-Fiと帯域を共有するため、接続が切れる場合はボーダールーターをWi-Fiルーターから少し離してください。
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) （機器の系統）
+- [Thread Group](https://www.threadgroup.org/support)（Thread 1.4.1の仕様と認証）
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) （Thread 1.4の認証情報共有）
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) （Threadボーダールーター搭載のGoogle機器）
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) （Thread搭載のApple機器）
+- Threadボーダールーターとして掲載されているメッシュシステムには、eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、eero 6の複数モデル、Google Nest Wifi Proがあります。スマートスピーカー、ディスプレイ、HomePod、Apple TV 4K、Google TV Streamer、ハブにすでに内蔵されていることも多いため、まず確認してください。
+- Threadボーダールーター（Threadゲートウェイ）とは何ですか？
+- Threadメッシュと自宅のWi-Fiや有線LANをつなぎ、スマートフォンやハブからThread機器に届くようにする装置です。Threadゲートウェイと呼ばれることもありますが、Zigbeeなど別の規格の変換はしません。それはブリッジの役割です。
+- Threadボーダールーターになるスマートスピーカーはどれですか？
+- 例として、HomePod mini、HomePod mini 2、HomePod（第2世代）、Echo（第4世代）、Echo Dot Max、Echo Studio、Google Home Speaker（2026）があります。Nest MiniやNest Audioなど古い機種はGoogleの一覧にないため、世代まで確認してください。
+- Apple TV 4KやHomePod mini 2はThreadボーダールーターになりますか？
+- Apple TV 4Kは第2世代、第3世代のWi-Fi＋Ethernetモデル、そしてAppleがThread内蔵とする第4世代が対応します。HomePod mini 2はAppleがThread搭載を記載し、Matter Alphaの一覧はボーダールーターとして挙げています。第3世代のWi-Fiのみモデルは掲載されていません。
+- GoogleにThreadボーダールーター搭載のWi-Fi 7ルーターはありますか？
+- GoogleのThreadボーダールーターのページに載るルーターはNest Wifi Proのみで、Wi-Fi 6Eの製品です。Wi-Fi 7のNestルーターは掲載されていません。
+- ThreadボーダールーターとMatterコントローラーの違いは何ですか？
+- ボーダールーターはThreadメッシュと家庭内ネットワークの間でデータを運びます。Matterコントローラーは機器の追加、オートメーションの実行、アプリからの操作を担います。多くのスピーカーやハブは両方を兼ねます。
+- ThreadはWi-Fiと同じ2.4 GHz帯を使いますか？
+- はい。ThreadはIEEE 802.15.4の無線を2.4 GHz帯で使い、最大通信速度は250 kbit/sです。センサーや鍵には十分ですが映像には向きません。2.4 GHzのWi-Fiと帯域を共有するため、接続が切れる場合はボーダールーターをWi-Fiルーターから少し離してください。
+- Thread 1.4于2024年9月发布（Thread Group目前提供1.4.1修订版），自2026年1月1日起，据Thread Group称，新的Thread边界路由器只能按Thread 1.4认证。
+- **边界路由器分为五类：Mesh Wi-Fi系统、智能音箱和屏幕、流媒体盒、智能家居中枢和DIY无线模块。** 下表依据厂商页面和Matter Alpha目录，并不完整，也不代表每款产品都运行Thread 1.4。
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K：第2、第3（Wi-Fi+以太网）、第4代
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2或ZBT-1
+- 需要OpenThread Border Router应用
+- eero支持页面把兼容机型标为Thread 1.3.0，指望跨品牌共享之前，请先确认是否有Thread 1.4更新。
+- 并非每款智能音箱都算：Nest Mini和Nest Audio不在Google的Thread边界路由器名单上。
+- 如果您的Thread设备已通过音箱或Apple TV正常工作，升级到Wi-Fi 7对它们没有任何帮助。
+- **请在厂商页面上针对您的确切型号和世代查找"Thread边界路由器"字样，仅标注支持"Matter"或"Thread"并不是一回事。**
+- Matter控制器负责添加和控制设备；Thread边界路由器负责在Thread与家庭网络之间传输数据。很多设备两者兼备，有些只有其一。
+- 只有Thread设备才需要边界路由器。走Wi-Fi的Matter设备无需它。
+- 先用一台即可。需要扩大覆盖和备份时，在家中另一处加第二台，并保持常通电。
+- 在智能家居应用中查看每台边界路由器属于哪个Thread网络；出现两个独立网络说明品牌之间尚未共享凭证。
+- 各家进度不一：SmartThings中枢已升级到支持凭证共享的Thread 1.4，Home Assistant的OpenThread Border Router应用也加入了该功能，而eero支持页面仍将其机型标为Thread 1.3.0。
+- 被列为Thread边界路由器的Mesh系统包括eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、多款eero 6机型以及Google Nest Wifi Pro。很多人的智能音箱、屏幕、HomePod、Apple TV 4K、Google TV Streamer或中枢里已经内置，请先检查这些。
+- 什么是Thread边界路由器（Thread网关）？
+- 它把Thread网状网络接入您的Wi-Fi或以太网，让手机和中枢能够访问Thread设备。有时也叫Thread网关，但它不转换Zigbee等其他协议，那是网桥的工作。
+- 例如HomePod mini、HomePod mini 2、HomePod（第2代）、Echo（第4代）、Echo Dot Max、Echo Studio和Google Home Speaker（2026）。请核对具体世代，Nest Mini、Nest Audio等旧款不在Google名单上。
+- Apple TV 4K或HomePod mini 2能当Thread边界路由器吗？
+- Apple TV 4K第2代、第3代的Wi-Fi+以太网版以及苹果称内置Thread的第4代可以。苹果标明HomePod mini 2支持Thread，Matter Alpha目录将其列为边界路由器。第3代仅Wi-Fi版未列入。
+- Google有带Thread边界路由器的Wi-Fi 7路由器吗？
+- Google的Thread边界路由器页面只列出一款路由器Nest Wifi Pro，它是Wi-Fi 6E产品。该页面上没有Wi-Fi 7的Nest路由器。
+- Thread边界路由器和Matter控制器有什么区别？
+- 边界路由器在Thread网状网络与家庭网络之间传输数据。Matter控制器负责添加设备、执行自动化并提供应用控制。很多音箱和中枢兼任两者。
+- Thread和Wi-Fi使用同一个2.4 GHz频段吗？
+- 是的。Thread在2.4 GHz频段使用IEEE 802.15.4无线标准，最高速率250 kbit/s，适合传感器和门锁，不适合视频。它与2.4 GHz Wi-Fi共享频段，若设备掉线，可让边界路由器与Wi-Fi路由器稍微拉开距离。
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) （设备类别）
+- [Thread Group](https://www.threadgroup.org/support)（Thread 1.4.1规范与认证）
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) （Thread 1.4凭证共享）
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) （内置Thread边界路由器的Google设备）
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) （支持Thread的苹果设备）
+- 被列为Thread边界路由器的Mesh系统包括eero 7、Pro 7、PoE 7、Max 7、Outdoor 7、多款eero 6机型以及Google Nest Wifi Pro。很多人的智能音箱、屏幕、HomePod、Apple TV 4K、Google TV Streamer或中枢里已经内置，请先检查这些。
+- 什么是Thread边界路由器（Thread网关）？
+- 它把Thread网状网络接入您的Wi-Fi或以太网，让手机和中枢能够访问Thread设备。有时也叫Thread网关，但它不转换Zigbee等其他协议，那是网桥的工作。
+- 例如HomePod mini、HomePod mini 2、HomePod（第2代）、Echo（第4代）、Echo Dot Max、Echo Studio和Google Home Speaker（2026）。请核对具体世代，Nest Mini、Nest Audio等旧款不在Google名单上。
+- Apple TV 4K或HomePod mini 2能当Thread边界路由器吗？
+- Apple TV 4K第2代、第3代的Wi-Fi+以太网版以及苹果称内置Thread的第4代可以。苹果标明HomePod mini 2支持Thread，Matter Alpha目录将其列为边界路由器。第3代仅Wi-Fi版未列入。
+- Google有带Thread边界路由器的Wi-Fi 7路由器吗？
+- Google的Thread边界路由器页面只列出一款路由器Nest Wifi Pro，它是Wi-Fi 6E产品。该页面上没有Wi-Fi 7的Nest路由器。
+- Thread边界路由器和Matter控制器有什么区别？
+- 边界路由器在Thread网状网络与家庭网络之间传输数据。Matter控制器负责添加设备、执行自动化并提供应用控制。很多音箱和中枢兼任两者。
+- Thread和Wi-Fi使用同一个2.4 GHz频段吗？
+- 是的。Thread在2.4 GHz频段使用IEEE 802.15.4无线标准，最高速率250 kbit/s，适合传感器和门锁，不适合视频。它与2.4 GHz Wi-Fi共享频段，若设备掉线，可让边界路由器与Wi-Fi路由器稍微拉开距离。
+- Cómo comprobar lo que ya tienes
+- Thread 1.4 se publicó en septiembre de 2024 (el Thread Group ofrece actualmente la revisión 1.4.1) y, desde el 1 de enero de 2026, los nuevos routers de borde Thread solo pueden certificarse con Thread 1.4, según el Thread Group.
+- **Los routers de borde vienen de cinco familias: sistemas Wi-Fi mesh, altavoces y pantallas, reproductores de streaming, hubs domóticos y radios para montar tú mismo.** La lista sigue las páginas de los fabricantes y el directorio de Matter Alpha; no es completa ni significa que todos los productos 
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2.ª, 3.ª (Wi-Fi + Ethernet), 4.ª gen
+- 3.ª gen solo Wi-Fi: no figura
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 o ZBT-1
+- Requiere la app OpenThread Border Router
+- La página de soporte de eero indica Thread 1.3.0 para sus modelos compatibles; comprueba que haya actualización a Thread 1.4 antes de contar con compartir la red entre marcas.
+- No todos los altavoces sirven: Nest Mini y Nest Audio no figuran en la lista de Google de routers de borde Thread.
+- Si tus dispositivos Thread ya funcionan a través de un altavoz o un Apple TV, pasar a Wi-Fi 7 no les aportará nada.
+- Cómo comprobar lo que ya tienes
+- **Busca las palabras «router de borde Thread» en la página del fabricante para tu modelo y generación exactos, porque admitir «Matter» o «Thread» no es lo mismo.**
+- Un controlador Matter añade y controla dispositivos; un router de borde Thread mueve datos entre Thread y tu red. Muchos aparatos hacen ambas cosas, algunos solo una.
+- Solo necesitas un router de borde para dispositivos Thread. Los dispositivos Matter por Wi-Fi funcionan sin él.
+- Empieza con uno. Añade un segundo en otra zona de casa para ganar alcance y respaldo, y déjalo siempre enchufado.
+- En tu app domótica, mira a qué red Thread pertenece cada router de borde; dos redes separadas indican que las marcas aún no comparten credenciales.
+- El despliegue es desigual: los hubs SmartThings se actualizaron a Thread 1.4 con uso compartido de credenciales y la app OpenThread Border Router de Home Assistant añadió esa función de Thread 1.4, mientras que la página de soporte de eero aún indica Thread 1.3.0 para sus modelos.
+- Entre los sistemas mesh listados como routers de borde Thread están eero 7, Pro 7, PoE 7, Max 7 y Outdoor 7, varios modelos eero 6 y Google Nest Wifi Pro. Muchas personas ya tienen uno en un altavoz, pantalla, HomePod, Apple TV 4K, Google TV Streamer o hub, así que revísalos primero.
+- ¿Qué es un router de borde Thread (gateway Thread)?
+- Es el dispositivo que conecta una red mesh Thread con tu Wi-Fi o Ethernet para que móviles y hubs lleguen a los dispositivos Thread. A veces se llama gateway Thread, pero no traduce Zigbee ni otros protocolos; eso lo hace un puente.
+- ¿Qué altavoces inteligentes incluyen un router de borde Thread?
+- Por ejemplo HomePod mini, HomePod mini 2, HomePod (2.ª gen), Echo (4.ª gen), Echo Dot Max, Echo Studio y Google Home Speaker (2026). Revisa la generación exacta, porque altavoces antiguos como Nest Mini y Nest Audio no figuran en la lista de Google.
+- ¿Puede un Apple TV 4K o un HomePod mini 2 actuar como router de borde Thread?
+- Sí en el Apple TV 4K de 2.ª generación, el modelo Wi-Fi + Ethernet de 3.ª y la 4.ª generación, que según Apple trae Thread integrado. Apple indica Thread para el HomePod mini 2 y el directorio de Matter Alpha lo cita como router de borde. La 3.ª generación solo Wi-Fi no figura.
+- ¿Tiene Google un router Wi-Fi 7 con router de borde Thread?
+- La página de Google sobre routers de borde Thread cita un solo router, Nest Wifi Pro, que es un sistema Wi-Fi 6E. No aparece ningún router Nest con Wi-Fi 7.
+- ¿En qué se diferencian un router de borde Thread y un controlador Matter?
+- El router de borde mueve datos entre la red Thread y tu red doméstica. El controlador Matter añade dispositivos, ejecuta automatizaciones y permite el control desde la app. Muchos altavoces y hubs hacen ambas cosas.
+- ¿Thread usa la misma banda de 2,4 GHz que el Wi-Fi?
+- Sí. Thread usa la radio IEEE 802.15.4 en la banda de 2,4 GHz, con un máximo de 250 kbit/s, adecuado para sensores y cerraduras, no para vídeo. Comparte banda con el Wi-Fi de 2,4 GHz, así que separa un poco el router de borde del router Wi-Fi si hay desconexiones.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (familias de dispositivos)
+- [Thread Group](https://www.threadgroup.org/support) (especificación y certificación de Thread 1.4.1)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (credenciales compartidas de Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (dispositivos Google con router de borde Thread)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (dispositivos Apple con Thread)
+- Entre los sistemas mesh listados como routers de borde Thread están eero 7, Pro 7, PoE 7, Max 7 y Outdoor 7, varios modelos eero 6 y Google Nest Wifi Pro. Muchas personas ya tienen uno en un altavoz, pantalla, HomePod, Apple TV 4K, Google TV Streamer o hub, así que revísalos primero.
+- ¿Qué es un router de borde Thread (gateway Thread)?
+- Es el dispositivo que conecta una red mesh Thread con tu Wi-Fi o Ethernet para que móviles y hubs lleguen a los dispositivos Thread. A veces se llama gateway Thread, pero no traduce Zigbee ni otros protocolos; eso lo hace un puente.
+- ¿Qué altavoces inteligentes incluyen un router de borde Thread?
+- Por ejemplo HomePod mini, HomePod mini 2, HomePod (2.ª gen), Echo (4.ª gen), Echo Dot Max, Echo Studio y Google Home Speaker (2026). Revisa la generación exacta, porque altavoces antiguos como Nest Mini y Nest Audio no figuran en la lista de Google.
+- ¿Puede un Apple TV 4K o un HomePod mini 2 actuar como router de borde Thread?
+- Sí en el Apple TV 4K de 2.ª generación, el modelo Wi-Fi + Ethernet de 3.ª y la 4.ª generación, que según Apple trae Thread integrado. Apple indica Thread para el HomePod mini 2 y el directorio de Matter Alpha lo cita como router de borde. La 3.ª generación solo Wi-Fi no figura.
+- ¿Tiene Google un router Wi-Fi 7 con router de borde Thread?
+- La página de Google sobre routers de borde Thread cita un solo router, Nest Wifi Pro, que es un sistema Wi-Fi 6E. No aparece ningún router Nest con Wi-Fi 7.
+- ¿En qué se diferencian un router de borde Thread y un controlador Matter?
+- El router de borde mueve datos entre la red Thread y tu red doméstica. El controlador Matter añade dispositivos, ejecuta automatizaciones y permite el control desde la app. Muchos altavoces y hubs hacen ambas cosas.
+- ¿Thread usa la misma banda de 2,4 GHz que el Wi-Fi?
+- Sí. Thread usa la radio IEEE 802.15.4 en la banda de 2,4 GHz, con un máximo de 250 kbit/s, adecuado para sensores y cerraduras, no para vídeo. Comparte banda con el Wi-Fi de 2,4 GHz, así que separa un poco el router de borde del router Wi-Fi si hay desconexiones.
+- Como verificar o que você já tem
+- O Thread 1.4 foi lançado em setembro de 2024 (o Thread Group oferece atualmente a revisão 1.4.1) e, desde 1º de janeiro de 2026, novos roteadores de borda Thread só podem ser certificados no Thread 1.4, segundo o Thread Group.
+- **Os roteadores de borda vêm de cinco famílias: sistemas Wi-Fi mesh, alto-falantes e telas, dispositivos de streaming, hubs de casa inteligente e rádios para montar.** A lista segue as páginas dos fabricantes e o diretório Matter Alpha; não é completa nem significa que todos os produtos usem Thread 
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2ª, 3ª (Wi-Fi + Ethernet), 4ª geração
+- 3ª geração só Wi-Fi: não listada
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 ou ZBT-1
+- Requer o app OpenThread Border Router
+- A página de suporte da eero indica Thread 1.3.0 para os modelos compatíveis; verifique se há atualização para o Thread 1.4 antes de contar com o compartilhamento entre marcas.
+- Nem todo alto-falante serve: Nest Mini e Nest Audio não estão na lista do Google de roteadores de borda Thread.
+- Se os seus dispositivos Thread já funcionam por um alto-falante ou Apple TV, mudar para o Wi-Fi 7 não traz nada para eles.
+- Como verificar o que você já tem
+- **Procure a expressão "roteador de borda Thread" na página do fabricante para o seu modelo e geração exatos, pois suporte a "Matter" ou "Thread" sozinho não é a mesma coisa.**
+- Um controlador Matter adiciona e controla dispositivos; um roteador de borda Thread transporta dados entre o Thread e a sua rede. Muitos aparelhos fazem os dois, alguns só um.
+- Você só precisa de um roteador de borda para dispositivos Thread. Dispositivos Matter por Wi-Fi funcionam sem ele.
+- Comece com um. Adicione um segundo em outra parte da casa para ter alcance e redundância, e deixe-o sempre ligado.
+- No app da casa inteligente, veja a qual rede Thread cada roteador de borda pertence; duas redes separadas indicam que as marcas ainda não compartilham credenciais.
+- A adoção é desigual: os hubs SmartThings foram atualizados para o Thread 1.4 com compartilhamento de credenciais, e o app OpenThread Border Router do Home Assistant adicionou esse recurso do Thread 1.4, enquanto a página de suporte da eero ainda indica Thread 1.3.0 para seus modelos.
+- Entre os sistemas mesh listados como roteadores de borda Thread estão eero 7, Pro 7, PoE 7, Max 7 e Outdoor 7, vários modelos eero 6 e Google Nest Wifi Pro. Muita gente já tem um em um alto-falante, tela, HomePod, Apple TV 4K, Google TV Streamer ou hub, então verifique esses primeiro.
+- O que é um roteador de borda Thread (gateway Thread)?
+- É o aparelho que liga uma rede mesh Thread ao seu Wi-Fi ou Ethernet para que celulares e hubs alcancem os dispositivos Thread. Às vezes é chamado de gateway Thread, mas não traduz Zigbee nem outros protocolos; isso é função de uma ponte.
+- Quais alto-falantes inteligentes têm roteador de borda Thread integrado?
+- Exemplos são HomePod mini, HomePod mini 2, HomePod (2ª geração), Echo (4ª geração), Echo Dot Max, Echo Studio e Google Home Speaker (2026). Confira a geração exata, pois alto-falantes antigos como Nest Mini e Nest Audio não estão na lista do Google.
+- Uma Apple TV 4K ou um HomePod mini 2 pode funcionar como roteador de borda Thread?
+- Sim na Apple TV 4K de 2ª geração, no modelo Wi-Fi + Ethernet da 3ª e na 4ª geração, que segundo a Apple tem Thread integrado. A Apple indica Thread no HomePod mini 2, e o diretório Matter Alpha o cita como roteador de borda. A 3ª geração só com Wi-Fi não está listada.
+- O Google tem um roteador Wi-Fi 7 com roteador de borda Thread?
+- A página do Google sobre roteadores de borda Thread cita um só roteador, o Nest Wifi Pro, um sistema Wi-Fi 6E. Nenhum roteador Nest com Wi-Fi 7 aparece nela.
+- Qual é a diferença entre um roteador de borda Thread e um controlador Matter?
+- O roteador de borda transporta dados entre a rede Thread e a rede da casa. O controlador Matter adiciona dispositivos, executa automações e permite o controle pelo app. Muitos alto-falantes e hubs fazem os dois.
+- O Thread usa a mesma faixa de 2,4 GHz do Wi-Fi?
+- Sim. O Thread usa o rádio IEEE 802.15.4 na faixa de 2,4 GHz, com taxa máxima de 250 kbit/s, adequada para sensores e fechaduras, não para vídeo. Ele divide a faixa com o Wi-Fi de 2,4 GHz, então afaste um pouco o roteador de borda do roteador Wi-Fi se houver quedas.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (famílias de dispositivos)
+- [Thread Group](https://www.threadgroup.org/support) (especificação e certificação do Thread 1.4.1)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (compartilhamento de credenciais do Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (aparelhos Google com roteador de borda Thread)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (aparelhos Apple com Thread)
+- Entre os sistemas mesh listados como roteadores de borda Thread estão eero 7, Pro 7, PoE 7, Max 7 e Outdoor 7, vários modelos eero 6 e Google Nest Wifi Pro. Muita gente já tem um em um alto-falante, tela, HomePod, Apple TV 4K, Google TV Streamer ou hub, então verifique esses primeiro.
+- O que é um roteador de borda Thread (gateway Thread)?
+- É o aparelho que liga uma rede mesh Thread ao seu Wi-Fi ou Ethernet para que celulares e hubs alcancem os dispositivos Thread. Às vezes é chamado de gateway Thread, mas não traduz Zigbee nem outros protocolos; isso é função de uma ponte.
+- Quais alto-falantes inteligentes têm roteador de borda Thread integrado?
+- Exemplos são HomePod mini, HomePod mini 2, HomePod (2ª geração), Echo (4ª geração), Echo Dot Max, Echo Studio e Google Home Speaker (2026). Confira a geração exata, pois alto-falantes antigos como Nest Mini e Nest Audio não estão na lista do Google.
+- Uma Apple TV 4K ou um HomePod mini 2 pode funcionar como roteador de borda Thread?
+- Sim na Apple TV 4K de 2ª geração, no modelo Wi-Fi + Ethernet da 3ª e na 4ª geração, que segundo a Apple tem Thread integrado. A Apple indica Thread no HomePod mini 2, e o diretório Matter Alpha o cita como roteador de borda. A 3ª geração só com Wi-Fi não está listada.
+- O Google tem um roteador Wi-Fi 7 com roteador de borda Thread?
+- A página do Google sobre roteadores de borda Thread cita um só roteador, o Nest Wifi Pro, um sistema Wi-Fi 6E. Nenhum roteador Nest com Wi-Fi 7 aparece nela.
+- Qual é a diferença entre um roteador de borda Thread e um controlador Matter?
+- O roteador de borda transporta dados entre a rede Thread e a rede da casa. O controlador Matter adiciona dispositivos, executa automações e permite o controle pelo app. Muitos alto-falantes e hubs fazem os dois.
+- O Thread usa a mesma faixa de 2,4 GHz do Wi-Fi?
+- Sim. O Thread usa o rádio IEEE 802.15.4 na faixa de 2,4 GHz, com taxa máxima de 250 kbit/s, adequada para sensores e fechaduras, não para vídeo. Ele divide a faixa com o Wi-Fi de 2,4 GHz, então afaste um pouco o roteador de borda do roteador Wi-Fi se houver quedas.
+- كيف تتحقق مما تملكه بالفعل
+- صدر Thread 1.4 في سبتمبر 2024 (وتقدم Thread Group حالياً المراجعة 1.4.1)، ومنذ 1 يناير 2026 لا تُعتمد موجّهات Thread الحدودية الجديدة إلا وفق Thread 1.4، بحسب Thread Group.
+- **تأتي الموجّهات الحدودية من خمس فئات: أنظمة Wi-Fi المتشابكة، والسماعات والشاشات الذكية، وأجهزة البث، ومحاور المنزل الذكي، ووحدات الراديو التي تركّبها بنفسك.** تستند القائمة إلى صفحات الشركات ودليل Matter Alpha، وهي غير كاملة ولا تعني أن كل منتج يعمل بإصدار Thread 1.4.
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: الأجيال 2 و3 (Wi-Fi + Ethernet) و4
+- الجيل 3 بـWi-Fi فقط: غير مدرج
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 أو ZBT-1
+- يتطلب تطبيق OpenThread Border Router
+- تذكر صفحة دعم eero أن طرازاتها المتوافقة على Thread 1.3.0، لذا تحقق من وجود تحديث إلى Thread 1.4 قبل الاعتماد على المشاركة بين العلامات.
+- ليست كل سماعة ذكية مؤهلة: لا يرد Nest Mini وNest Audio في قائمة Google لموجّهات Thread الحدودية.
+- إذا كانت أجهزة Thread لديك تعمل أصلاً عبر سماعة أو Apple TV فلن تضيف الترقية إلى Wi-Fi 7 شيئاً لها.
+- كيف تتحقق مما تملكه بالفعل
+- **ابحث في صفحة الشركة المصنّعة عن عبارة «موجّه Thread الحدودي» لطرازك وجيله تحديداً، فدعم «Matter» أو «Thread» وحده ليس الأمر نفسه.**
+- يضيف متحكم Matter الأجهزة ويتحكم بها، أما موجّه Thread الحدودي فينقل البيانات بين Thread وشبكتك. تؤدي أجهزة كثيرة الدورين وبعضها دوراً واحداً.
+- لا تحتاج إلى موجّه حدودي إلا لأجهزة Thread. أجهزة Matter التي تعمل عبر Wi-Fi لا تحتاجه.
+- ابدأ بواحد، ثم أضف ثانياً في جزء آخر من المنزل لزيادة التغطية والاحتياط، وأبقه موصولاً بالكهرباء.
+- تحقق في تطبيق المنزل الذكي من شبكة Thread التي ينتمي إليها كل موجّه حدودي؛ وجود شبكتين منفصلتين يعني أن العلامات لم تتشارك بيانات الاعتماد بعد.
+- التبني متفاوت: حُدّثت محاور SmartThings إلى Thread 1.4 مع مشاركة بيانات الاعتماد، وأضاف تطبيق OpenThread Border Router في Home Assistant هذه الميزة، بينما لا تزال صفحة دعم eero تذكر Thread 1.3.0 لطرازاتها.
+- من أنظمة الشبكة المتشابكة المدرجة كموجّهات Thread حدودية: eero 7 وPro 7 وPoE 7 وMax 7 وOutdoor 7، وعدة طرازات من eero 6، وGoogle Nest Wifi Pro. كثيرون لديهم واحد أصلاً في سماعة أو شاشة ذكية أو HomePod أو Apple TV 4K أو Google TV Streamer أو محور، فتحقق من هذه أولاً.
+- ما هو موجّه Thread الحدودي (بوابة Thread)؟
+- هو الجهاز الذي يربط شبكة Thread المتشابكة بشبكة Wi-Fi أو Ethernet لديك لتصل الهواتف والمحاور إلى أجهزة Thread. يسمى أحياناً بوابة Thread، لكنه لا يترجم Zigbee أو بروتوكولات أخرى، فذلك دور الجسر.
+- ما السماعات الذكية التي تتضمن موجّه Thread حدودياً؟
+- من الأمثلة HomePod mini وHomePod mini 2 وHomePod (الجيل 2) وEcho (الجيل 4) وEcho Dot Max وEcho Studio وGoogle Home Speaker (2026). تحقق من الجيل تحديداً، فالسماعات الأقدم مثل Nest Mini وNest Audio غير واردة في قائمة Google.
+- هل يمكن أن يعمل Apple TV 4K أو HomePod mini 2 كموجّه Thread حدودي؟
+- نعم في Apple TV 4K من الجيل الثاني، وطراز الجيل الثالث المزود بـWi-Fi وEthernet، والجيل الرابع الذي تقول Apple إن Thread مدمج فيه. تذكر Apple دعم Thread في HomePod mini 2 ويسميه دليل Matter Alpha موجّهاً حدودياً. أما الجيل الثالث بـWi-Fi فقط فغير مدرج.
+- هل لدى Google موجّه Wi-Fi 7 بموجّه Thread حدودي؟
+- تسمي صفحة Google لموجّهات Thread الحدودية موجّهاً واحداً هو Nest Wifi Pro وهو نظام Wi-Fi 6E. ولا يظهر فيها أي موجّه Nest بمعيار Wi-Fi 7.
+- ما الفرق بين موجّه Thread الحدودي ومتحكم Matter؟
+- ينقل الموجّه الحدودي البيانات بين شبكة Thread وشبكة المنزل، أما متحكم Matter فيضيف الأجهزة وينفذ الأتمتة ويتيح التحكم من التطبيق. كثير من السماعات والمحاور تؤدي الدورين.
+- هل يستخدم Thread نطاق 2.4 GHz نفسه الذي يستخدمه Wi-Fi؟
+- نعم. يستخدم Thread راديو IEEE 802.15.4 في نطاق 2.4 GHz بسرعة قصوى 250 kbit/s، وهي تناسب المستشعرات والأقفال لا الفيديو. ويشترك في النطاق مع Wi-Fi بتردد 2.4 GHz، فأبعد الموجّه الحدودي قليلاً عن موجّه Wi-Fi إذا انقطعت الأجهزة.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (فئات الأجهزة)
+- [Thread Group](https://www.threadgroup.org/support) (مواصفة Thread 1.4.1 والاعتماد)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (مشاركة بيانات الاعتماد في Thread 1.4)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (أجهزة Google المزودة بموجّه Thread حدودي)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (أجهزة Apple التي تدعم Thread)
+- من أنظمة الشبكة المتشابكة المدرجة كموجّهات Thread حدودية: eero 7 وPro 7 وPoE 7 وMax 7 وOutdoor 7، وعدة طرازات من eero 6، وGoogle Nest Wifi Pro. كثيرون لديهم واحد أصلاً في سماعة أو شاشة ذكية أو HomePod أو Apple TV 4K أو Google TV Streamer أو محور، فتحقق من هذه أولاً.
+- ما هو موجّه Thread الحدودي (بوابة Thread)؟
+- هو الجهاز الذي يربط شبكة Thread المتشابكة بشبكة Wi-Fi أو Ethernet لديك لتصل الهواتف والمحاور إلى أجهزة Thread. يسمى أحياناً بوابة Thread، لكنه لا يترجم Zigbee أو بروتوكولات أخرى، فذلك دور الجسر.
+- ما السماعات الذكية التي تتضمن موجّه Thread حدودياً؟
+- من الأمثلة HomePod mini وHomePod mini 2 وHomePod (الجيل 2) وEcho (الجيل 4) وEcho Dot Max وEcho Studio وGoogle Home Speaker (2026). تحقق من الجيل تحديداً، فالسماعات الأقدم مثل Nest Mini وNest Audio غير واردة في قائمة Google.
+- هل يمكن أن يعمل Apple TV 4K أو HomePod mini 2 كموجّه Thread حدودي؟
+- نعم في Apple TV 4K من الجيل الثاني، وطراز الجيل الثالث المزود بـWi-Fi وEthernet، والجيل الرابع الذي تقول Apple إن Thread مدمج فيه. تذكر Apple دعم Thread في HomePod mini 2 ويسميه دليل Matter Alpha موجّهاً حدودياً. أما الجيل الثالث بـWi-Fi فقط فغير مدرج.
+- هل لدى Google موجّه Wi-Fi 7 بموجّه Thread حدودي؟
+- تسمي صفحة Google لموجّهات Thread الحدودية موجّهاً واحداً هو Nest Wifi Pro وهو نظام Wi-Fi 6E. ولا يظهر فيها أي موجّه Nest بمعيار Wi-Fi 7.
+- ما الفرق بين موجّه Thread الحدودي ومتحكم Matter؟
+- ينقل الموجّه الحدودي البيانات بين شبكة Thread وشبكة المنزل، أما متحكم Matter فيضيف الأجهزة وينفذ الأتمتة ويتيح التحكم من التطبيق. كثير من السماعات والمحاور تؤدي الدورين.
+- هل يستخدم Thread نطاق 2.4 GHz نفسه الذي يستخدمه Wi-Fi؟
+- نعم. يستخدم Thread راديو IEEE 802.15.4 في نطاق 2.4 GHz بسرعة قصوى 250 kbit/s، وهي تناسب المستشعرات والأقفال لا الفيديو. ويشترك في النطاق مع Wi-Fi بتردد 2.4 GHz، فأبعد الموجّه الحدودي قليلاً عن موجّه Wi-Fi إذا انقطعت الأجهزة.
+- Thread 1.4는 2024년 9월에 공개되었고(Thread Group은 현재 1.4.1 개정판을 제공합니다), 2026년 1월 1일부터 Thread Group에 따르면 새 Thread 경계 라우터는 Thread 1.4로만 인증받을 수 있습니다.
+- **경계 라우터는 메시 Wi-Fi, 스마트 스피커와 디스플레이, 스트리밍 기기, 스마트 홈 허브, DIY 무선 모듈의 다섯 계열에서 나옵니다.** 아래 목록은 제조사 페이지와 Matter Alpha 디렉터리를 따릅니다. 전부는 아니며 모든 제품이 Thread 1.4라는 뜻도 아닙니다.
+- eero 7, Pro 7, PoE 7, Max 7, Outdoor 7
+- eero 6, 6+, Pro 6, PoE 6, Pro 6E
+- Echo Studio, Echo Dot Max, Echo Show 8/11, Echo (4th gen)
+- Nest Hub (2nd gen), Nest Hub Max, Google Home Speaker (2026)
+- HomePod mini, HomePod mini 2, HomePod (2nd gen)
+- Apple TV 4K: 2, 3(Wi-Fi+이더넷), 4세대
+- SmartThings Station, Aqara Hub M3 / M200, IKEA DIRIGERA
+- Home Assistant Connect ZBT-2 또는 ZBT-1
+- OpenThread Border Router 앱 필요
+- eero 지원 페이지는 호환 모델을 Thread 1.3.0으로 표시하므로, 브랜드 간 공유를 기대하기 전에 Thread 1.4 업데이트가 있는지 확인하십시오.
+- 모든 스마트 스피커가 해당되는 것은 아닙니다. Nest Mini와 Nest Audio는 Google의 Thread 경계 라우터 목록에 없습니다.
+- Thread 기기가 이미 스피커나 Apple TV를 통해 작동한다면 Wi-Fi 7로 바꿔도 달라지는 것이 없습니다.
+- **제조사 페이지에서 정확한 모델과 세대에 대해 "Thread 경계 라우터"라는 문구를 찾으십시오. "Matter"나 "Thread" 지원 표시만으로는 같은 뜻이 아닙니다.**
+- Matter 컨트롤러는 기기를 등록하고 제어하며, Thread 경계 라우터는 Thread와 가정 네트워크 사이에서 데이터를 전달합니다. 두 역할을 모두 하는 기기도 있고 하나만 하는 기기도 있습니다.
+- 경계 라우터는 Thread 기기에만 필요합니다. Wi-Fi로 작동하는 Matter 기기는 없어도 됩니다.
+- 한 대로 시작하고, 범위와 백업을 위해 집의 다른 곳에 두 번째를 추가한 뒤 항상 전원을 연결해 두십시오.
+- 스마트 홈 앱에서 각 경계 라우터가 속한 Thread 네트워크를 확인하십시오. 네트워크가 둘로 나뉘어 있으면 아직 자격 증명을 공유하지 않는 것입니다.
+- 적용 속도는 제각각입니다. SmartThings 허브는 자격 증명 공유가 포함된 Thread 1.4로 업데이트되었고 Home Assistant의 OpenThread Border Router 앱도 이 기능을 추가했지만, eero 지원 페이지는 자사 모델을 여전히 Thread 1.3.0으로 표시합니다.
+- Thread 경계 라우터로 등록된 메시 시스템에는 eero 7, Pro 7, PoE 7, Max 7, Outdoor 7, 여러 eero 6 모델, Google Nest Wifi Pro가 있습니다. 스마트 스피커, 디스플레이, HomePod, Apple TV 4K, Google TV Streamer, 허브에 이미 내장된 경우가 많으니 먼저 확인하십시오.
+- Thread 경계 라우터(Thread 게이트웨이)란 무엇입니까?
+- Thread 메시를 집의 Wi-Fi나 이더넷에 연결해 휴대폰과 허브가 Thread 기기에 접근하도록 하는 장치입니다. Thread 게이트웨이라고도 하지만 Zigbee 같은 다른 프로토콜을 변환하지는 않으며, 그것은 브리지의 역할입니다.
+- Thread 경계 라우터가 내장된 스마트 스피커는 무엇입니까?
+- 예로 HomePod mini, HomePod mini 2, HomePod(2세대), Echo(4세대), Echo Dot Max, Echo Studio, Google Home Speaker(2026)가 있습니다. Nest Mini와 Nest Audio 같은 구형은 Google 목록에 없으므로 세대까지 확인하십시오.
+- Apple TV 4K나 HomePod mini 2를 Thread 경계 라우터로 쓸 수 있습니까?
+- Apple TV 4K는 2세대, 3세대 Wi-Fi+이더넷 모델, 그리고 Apple이 Thread 내장이라고 밝힌 4세대가 가능합니다. HomePod mini 2는 Apple이 Thread를 표기하고 Matter Alpha 디렉터리가 경계 라우터로 꼽습니다. 3세대 Wi-Fi 전용은 목록에 없습니다.
+- Google에 Thread 경계 라우터가 있는 Wi-Fi 7 라우터가 있습니까?
+- Google의 Thread 경계 라우터 페이지에 나오는 라우터는 Wi-Fi 6E 제품인 Nest Wifi Pro 하나입니다. Wi-Fi 7 Nest 라우터는 그 페이지에 없습니다.
+- Thread 경계 라우터와 Matter 컨트롤러는 어떻게 다릅니까?
+- 경계 라우터는 Thread 메시와 가정 네트워크 사이에서 데이터를 옮깁니다. Matter 컨트롤러는 기기를 추가하고 자동화를 실행하며 앱 제어를 제공합니다. 많은 스피커와 허브가 두 역할을 함께 합니다.
+- Thread는 Wi-Fi와 같은 2.4 GHz 대역을 사용합니까?
+- 그렇습니다. Thread는 2.4 GHz 대역에서 IEEE 802.15.4 무선을 쓰며 최대 속도는 250 kbit/s로, 센서와 잠금장치에는 충분하지만 영상에는 맞지 않습니다. 2.4 GHz Wi-Fi와 대역을 공유하므로 기기가 끊기면 경계 라우터를 Wi-Fi 라우터에서 조금 떨어뜨리십시오.
+- [Matter Alpha: Thread border routers, the complete list](https://www.matteralpha.com/frequently-asked-questions/thread-border-routers-the-complete-list) (기기 계열)
+- [Thread Group](https://www.threadgroup.org/support) (Thread 1.4.1 사양 및 인증)
+- [Home Assistant: OpenThread Border Router changelog](https://github.com/home-assistant/addons/blob/master/openthread_border_router/CHANGELOG.md) (Thread 1.4 자격 증명 공유)
+- [Google Nest Help](https://support.google.com/googlenest/answer/9249088) (Thread 경계 라우터가 있는 Google 기기)
+- [Apple: Apple TV 4K](https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/) · [HomePod mini 2](https://www.apple.com/homepod-mini/specs/) · [Apple Support](https://support.apple.com/en-us/102078) (Thread를 지원하는 Apple 기기)
+- Thread 경계 라우터로 등록된 메시 시스템에는 eero 7, Pro 7, PoE 7, Max 7, Outdoor 7, 여러 eero 6 모델, Google Nest Wifi Pro가 있습니다. 스마트 스피커, 디스플레이, HomePod, Apple TV 4K, Google TV Streamer, 허브에 이미 내장된 경우가 많으니 먼저 확인하십시오.
+- Thread 경계 라우터(Thread 게이트웨이)란 무엇입니까?
+- Thread 메시를 집의 Wi-Fi나 이더넷에 연결해 휴대폰과 허브가 Thread 기기에 접근하도록 하는 장치입니다. Thread 게이트웨이라고도 하지만 Zigbee 같은 다른 프로토콜을 변환하지는 않으며, 그것은 브리지의 역할입니다.
+- Thread 경계 라우터가 내장된 스마트 스피커는 무엇입니까?
+- 예로 HomePod mini, HomePod mini 2, HomePod(2세대), Echo(4세대), Echo Dot Max, Echo Studio, Google Home Speaker(2026)가 있습니다. Nest Mini와 Nest Audio 같은 구형은 Google 목록에 없으므로 세대까지 확인하십시오.
+- Apple TV 4K나 HomePod mini 2를 Thread 경계 라우터로 쓸 수 있습니까?
+- Apple TV 4K는 2세대, 3세대 Wi-Fi+이더넷 모델, 그리고 Apple이 Thread 내장이라고 밝힌 4세대가 가능합니다. HomePod mini 2는 Apple이 Thread를 표기하고 Matter Alpha 디렉터리가 경계 라우터로 꼽습니다. 3세대 Wi-Fi 전용은 목록에 없습니다.
+- Google에 Thread 경계 라우터가 있는 Wi-Fi 7 라우터가 있습니까?
+- Google의 Thread 경계 라우터 페이지에 나오는 라우터는 Wi-Fi 6E 제품인 Nest Wifi Pro 하나입니다. Wi-Fi 7 Nest 라우터는 그 페이지에 없습니다.
+- Thread 경계 라우터와 Matter 컨트롤러는 어떻게 다릅니까?
+- 경계 라우터는 Thread 메시와 가정 네트워크 사이에서 데이터를 옮깁니다. Matter 컨트롤러는 기기를 추가하고 자동화를 실행하며 앱 제어를 제공합니다. 많은 스피커와 허브가 두 역할을 함께 합니다.
+- Thread는 Wi-Fi와 같은 2.4 GHz 대역을 사용합니까?
+- 그렇습니다. Thread는 2.4 GHz 대역에서 IEEE 802.15.4 무선을 쓰며 최대 속도는 250 kbit/s로, 센서와 잠금장치에는 충분하지만 영상에는 맞지 않습니다. 2.4 GHz Wi-Fi와 대역을 공유하므로 기기가 끊기면 경계 라우터를 Wi-Fi 라우터에서 조금 떨어뜨리십시오.

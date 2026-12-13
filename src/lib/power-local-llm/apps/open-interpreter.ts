@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/OpenInterpreter/open-interpreter README: a coding-agent CLI/harness that runs against a configured provider or local model backend; no hardware minimum is published for the tool itself — verified 2026-09-13
-  stars: 68200,
+  stars: 69100,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['agent', 'code'],
@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { mcp: true, codeExecution: true, sandbox: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-11', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-13', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/openinterpreter/openinterpreter',
 }

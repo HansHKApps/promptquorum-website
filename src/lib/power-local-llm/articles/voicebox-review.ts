@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-en.webp',
@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox (version 0.5.0) is an MIT-licensed desktop app that combines voice cloning, text-to-speech and Whisper dictation, and the sources say it keeps your recordings, voice profiles and transcripts on your own computer.** It also runs a local API and an MCP server so AI agents can speak in a cloned voice, and every statement here comes from the maker\'s website, documentation and GitHub repository.',
+    leadAnswerBlock: '**Voicebox (reviewed version 0.5.0) is an MIT-licensed desktop app that combines voice cloning, text-to-speech and Whisper dictation, and the sources say it keeps your recordings, voice profiles and transcripts on your own computer.** It also runs a local API and an MCP server so AI agents can speak in a cloned voice, and every statement here comes from the maker\'s website, documentation and GitHub repository.',
     quickAnswerTop: {
       en: {
         question: 'Does Voicebox keep my voice data on my computer?',
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the main branch last changed on 7 October 2026, so no stale-project warning applies; the latest tagged release, 0.5.0, dates from 25 April 2026.',
+          'Maintenance: actively developed, so no stale-project warning applies; the latest release is 0.7.3 of 11 December 2026, while this review describes version 0.5.0 and the sources checked on 26 October 2026.',
           'Cost: the local app is free; an optional paid Cloud backup is announced but not yet released.',
           'Engines: the README lists eight text-to-speech engines and Whisper for transcription.',
           'Platforms: installers for macOS and Windows; Linux needs a build from source.',
@@ -181,7 +181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'How to get it': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox), MIT license',
           },
         ],
-        note: 'Version reviewed: 0.5.0, published on 25 April 2026 per the [GitHub Releases page](https://github.com/jamiepine/voicebox/releases/latest), which lists the macOS and Windows installers; the newest change to the main branch was on 7 October 2026. Plans are covered under Plans.',
+        note: 'Version reviewed: [0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0), published on 25 April 2026, with macOS and Windows installers. Newer releases have followed; the latest, [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3), is dated 11 December 2026 and is not covered here. Plans are covered under Plans.',
       },
       requirements: {
         id: 'requirements',
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Every item below comes from the website, the documentation or the README; none has been independently tested.**',
         ],
         items: [
-          '**Voice cloning and presets.** Zero-shot cloning from a short reference sample, plus preset voices through Kokoro and Qwen CustomVoice; the README counts eight engines and 23 languages, with the broadest coverage in Chatterbox Multilingual.',
+          '**Voice cloning and presets.** Zero-shot cloning from a short reference sample, plus preset voices through Kokoro and Qwen CustomVoice; the README counts eight engines and 23 languages, with the broadest coverage in Chatterbox Multilingual. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
           '**Expressive speech and effects.** Chatterbox Turbo reads tags such as [laugh] and [sigh], and eight post-processing effects from Spotify\'s pedalboard library can be applied after generation.',
           '**Long text and stories.** Long scripts are split at sentence boundaries and crossfaded, up to 50,000 characters, and a multi-track timeline arranges several voices into a story.',
           '**Dictation and captures.** A global hotkey transcribes with Whisper, or Whisper Turbo, and pastes into the focused field on macOS; every recording is kept in a Captures tab with its transcript.',
@@ -279,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Voice quality and speed.** PromptQuorum did not listen to output, measure real-time factors or test cloning accuracy on any engine.',
           '**Model licenses.** The MIT license covers Voicebox\'s code; each speech model has its own terms, and a recent commit note describes the newly added OmniVoice engine as having non-commercial weights. We did not check any model license.',
           '**Engine count.** The README lists eight engines including Qwen VoiceDesign, while the website lists seven; we cannot tell which is current.',
-          '**Release cadence.** The newest tagged release is from April 2026 although the main branch changed in October, so whether the installers include the latest engines is unclear.',
+          '**Newer releases.** This review describes version 0.5.0 and the sources checked on 26 October 2026. Releases up to 0.7.3 (11 December 2026) have appeared since, and PromptQuorum has not checked what they change.',
           '**Installer signing.** Whether the macOS and Windows installers are notarized or code-signed was not checked.',
         ],
       },
@@ -322,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Which engine should I start with?',
-            a: 'The README describes Kokoro as a tiny 82-million-parameter model with 50 preset voices and fast CPU use, and Chatterbox Multilingual as the broadest for languages, so a CPU-only machine is the case for Kokoro. We did not compare output quality.',
+            a: 'The README describes Kokoro as a tiny 82-million-parameter model with 50 preset voices and fast CPU use, and Chatterbox Multilingual as the broadest for languages, so a CPU-only machine is the case for Kokoro. We did not compare output quality. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
           },
           {
             q: 'Can an AI agent really talk through it?',
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'Voicebox is an actively developed, MIT-licensed way to clone voices, generate speech and dictate on your own computer, with an API and MCP server that let agents speak. The privacy statements are strong for the free local app, but they are the maker\'s claims, the last tagged release is from April while the code kept changing into October, Linux needs a source build, and auto-paste is confirmed only on macOS. It suits creators and developers who want one free local voice tool and are willing to download several large models; anyone who needs proven voice quality, commercial-use clarity for each model or a polished Linux install should test it and read each model\'s license first.',
+        content: 'Voicebox is an actively developed, MIT-licensed way to clone voices, generate speech and dictate on your own computer, with an API and MCP server that let agents speak. The privacy statements are strong for the free local app, but they are the maker\'s claims, this review covers version 0.5.0 while newer releases (up to 0.7.3, 11 December 2026) are already out, Linux needs a source build, and auto-paste is confirmed only on macOS. It suits creators and developers who want one free local voice tool and are willing to download several large models; anyone who needs proven voice quality, commercial-use clarity for each model or a polished Linux install should test it and read each model\'s license first.',
       },
       sources: {
         id: 'sources',
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/voicebox-review',
       inLanguage: 'en',
       datePublished: '2026-10-26',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -451,7 +451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-de.webp',
@@ -476,7 +476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox (Version 0.5.0) ist eine Desktop-App unter MIT-Lizenz, die Stimmklonen, Text-to-Speech und Whisper-Diktat vereint, und laut den Quellen bleiben Ihre Aufnahmen, Stimmprofile und Transkripte auf Ihrem eigenen Computer.** Sie betreibt außerdem eine lokale API und einen MCP-Server, damit KI-Agenten in einer geklonten Stimme sprechen können, und jede Aussage hier stammt aus der Website des Herstellers, der Dokumentation und dem GitHub-Repository.',
+    leadAnswerBlock: '**Voicebox (betrachtete Version: 0.5.0) ist eine Desktop-App unter MIT-Lizenz, die Stimmklonen, Text-to-Speech und Whisper-Diktat vereint, und laut den Quellen bleiben Ihre Aufnahmen, Stimmprofile und Transkripte auf Ihrem eigenen Computer.** Sie betreibt außerdem eine lokale API und einen MCP-Server, damit KI-Agenten in einer geklonten Stimme sprechen können, und jede Aussage hier stammt aus der Website des Herstellers, der Dokumentation und dem GitHub-Repository.',
     quickAnswerTop: {
       de: {
         question: 'Bleiben meine Sprachdaten bei Voicebox auf meinem Rechner?',
@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Der Hauptzweig wurde zuletzt am 7. Oktober 2026 geändert, eine Warnung vor einem veralteten Projekt entfällt daher; das neueste getaggte Release, 0.5.0, stammt vom 25. April 2026.',
+          'Pflege: aktiv entwickelt, eine Warnung vor einem veralteten Projekt entfällt daher; die neueste Version ist 0.7.3 vom 11. Dezember 2026, dieser Test beschreibt Version 0.5.0 und die am 26. Oktober 2026 geprüften Quellen.',
           'Kosten: Die lokale App ist kostenlos; ein optionales kostenpflichtiges Cloud-Backup ist angekündigt, aber noch nicht erschienen.',
           'Engines: Die README nennt acht Text-to-Speech-Engines und Whisper für die Transkription.',
           'Plattformen: Installer für macOS und Windows; Linux erfordert einen Build aus dem Quellcode.',
@@ -618,7 +618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezug: '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox), MIT-Lizenz',
           },
         ],
-        note: 'Geprüfte Version: 0.5.0, laut [GitHub-Releases-Seite](https://github.com/jamiepine/voicebox/releases/latest) am 25. April 2026 veröffentlicht; dort sind die Installer für macOS und Windows aufgeführt. Die jüngste Änderung am Hauptzweig stammt vom 7. Oktober 2026. Die Tarife stehen unter Tarife.',
+        note: 'Geprüfte Version: [0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0), am 25. April 2026 mit Installern für macOS und Windows veröffentlicht. Seitdem sind neuere Versionen erschienen; die neueste, [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3), stammt vom 11. Dezember 2026 und ist hier nicht berücksichtigt. Die Tarife stehen unter Tarife.',
       },
       requirements: {
         id: 'requirements',
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Alle folgenden Punkte stammen aus der Website, der Dokumentation oder der README; keiner wurde unabhängig getestet.**',
         ],
         items: [
-          '**Stimmklonen und Voreinstellungen.** Zero-Shot-Klonen aus einer kurzen Referenzprobe sowie voreingestellte Stimmen über Kokoro und Qwen CustomVoice; die README zählt acht Engines und 23 Sprachen, mit der breitesten Abdeckung in Chatterbox Multilingual.',
+          '**Stimmklonen und Voreinstellungen.** Zero-Shot-Klonen aus einer kurzen Referenzprobe sowie voreingestellte Stimmen über Kokoro und Qwen CustomVoice; die README zählt acht Engines und 23 Sprachen, mit der breitesten Abdeckung in Chatterbox Multilingual. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
           '**Ausdrucksstarke Sprache und Effekte.** Chatterbox Turbo liest Tags wie [laugh] und [sigh], und acht Nachbearbeitungseffekte aus der pedalboard-Bibliothek von Spotify lassen sich nach der Generierung anwenden.',
           '**Lange Texte und Stories.** Lange Skripte werden an Satzgrenzen geteilt und übergeblendet, bis zu 50.000 Zeichen, und eine Mehrspur-Zeitleiste ordnet mehrere Stimmen zu einer Story an.',
           '**Diktat und Aufnahmen.** Ein globales Tastenkürzel transkribiert mit Whisper oder Whisper Turbo und fügt unter macOS in das aktive Feld ein; jede Aufnahme bleibt mit ihrem Transkript in einem Tab „Captures“ erhalten.',
@@ -716,7 +716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Stimmqualität und Geschwindigkeit.** PromptQuorum hat keine Ausgaben angehört, keine Echtzeitfaktoren gemessen und die Klongenauigkeit bei keiner Engine getestet.',
           '**Modell-Lizenzen.** Die MIT-Lizenz deckt den Code von Voicebox ab; jedes Sprachmodell hat eigene Bedingungen, und eine aktuelle Commit-Notiz beschreibt die neu hinzugefügte Engine OmniVoice mit Gewichten für nicht-kommerzielle Nutzung. Wir haben keine Modell-Lizenz geprüft.',
           '**Zahl der Engines.** Die README nennt acht Engines einschließlich Qwen VoiceDesign, die Website sieben; wir können nicht sagen, welche Angabe aktuell ist.',
-          '**Release-Rhythmus.** Das neueste getaggte Release stammt vom April 2026, obwohl sich der Hauptzweig im Oktober änderte; ob die Installer die neuesten Engines enthalten, ist unklar.',
+          '**Neuere Releases.** Dieser Test beschreibt Version 0.5.0 und die am 26. Oktober 2026 geprüften Quellen. Seitdem sind Releases bis 0.7.3 (11. Dezember 2026) erschienen; was sie ändern, hat PromptQuorum nicht geprüft.',
           '**Signierung der Installer.** Ob die Installer für macOS und Windows notarisiert oder per Code-Signatur signiert sind, wurde nicht geprüft.',
         ],
       },
@@ -759,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Mit welcher Engine sollte ich beginnen?',
-            a: 'Die README beschreibt Kokoro als winziges Modell mit 82 Millionen Parametern, 50 voreingestellten Stimmen und schneller CPU-Nutzung und Chatterbox Multilingual als das sprachlich breiteste; ein Rechner nur mit CPU ist also der Fall für Kokoro. Wir haben die Ausgabequalität nicht verglichen.',
+            a: 'Die README beschreibt Kokoro als winziges Modell mit 82 Millionen Parametern, 50 voreingestellten Stimmen und schneller CPU-Nutzung und Chatterbox Multilingual als das sprachlich breiteste; ein Rechner nur mit CPU ist also der Fall für Kokoro. Wir haben die Ausgabequalität nicht verglichen. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
           },
           {
             q: 'Kann ein KI-Agent wirklich darüber sprechen?',
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Fazit',
-        content: 'Voicebox ist ein aktiv entwickelter Weg unter MIT-Lizenz, auf dem eigenen Computer Stimmen zu klonen, Sprache zu erzeugen und zu diktieren, mit einer API und einem MCP-Server, über die Agenten sprechen können. Die Datenschutzaussagen sind für die kostenlose lokale App deutlich, aber sie sind Angaben des Herstellers, das letzte getaggte Release stammt vom April, während der Code bis in den Oktober weiter geändert wurde, Linux erfordert einen Build aus dem Quellcode, und automatisches Einfügen ist nur unter macOS bestätigt. Es passt zu Kreativen und Entwicklern, die ein kostenloses lokales Sprachwerkzeug wollen und bereit sind, mehrere große Modelle herunterzuladen; wer belegte Stimmqualität, Klarheit zur kommerziellen Nutzung jedes Modells oder eine ausgereifte Linux-Installation braucht, sollte es testen und zuerst die Lizenz jedes Modells lesen.',
+        content: 'Voicebox ist ein aktiv entwickelter Weg unter MIT-Lizenz, auf dem eigenen Computer Stimmen zu klonen, Sprache zu erzeugen und zu diktieren, mit einer API und einem MCP-Server, über die Agenten sprechen können. Die Datenschutzaussagen sind für die kostenlose lokale App deutlich, aber sie sind Angaben des Herstellers, dieser Test behandelt Version 0.5.0, während bereits neuere Releases erschienen sind (bis 0.7.3 vom 11. Dezember 2026), Linux erfordert einen Build aus dem Quellcode, und automatisches Einfügen ist nur unter macOS bestätigt. Es passt zu Kreativen und Entwicklern, die ein kostenloses lokales Sprachwerkzeug wollen und bereit sind, mehrere große Modelle herunterzuladen; wer belegte Stimmqualität, Klarheit zur kommerziellen Nutzung jedes Modells oder eine ausgereifte Linux-Installation braucht, sollte es testen und zuerst die Lizenz jedes Modells lesen.',
       },
       sources: {
         id: 'sources',
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-es.webp',
@@ -841,7 +841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox (versión 0.5.0) es una app de escritorio con licencia MIT que combina clonación de voz, texto a voz y dictado con Whisper, y las fuentes dicen que guarda tus grabaciones, perfiles de voz y transcripciones en tu propio ordenador.** También ejecuta una API local y un servidor MCP para que los agentes de IA hablen con una voz clonada, y cada afirmación de aquí procede del sitio web del desarrollador, su documentación y su repositorio de GitHub.',
+    leadAnswerBlock: '**Voicebox (versión analizada: 0.5.0) es una app de escritorio con licencia MIT que combina clonación de voz, texto a voz y dictado con Whisper, y las fuentes dicen que guarda tus grabaciones, perfiles de voz y transcripciones en tu propio ordenador.** También ejecuta una API local y un servidor MCP para que los agentes de IA hablen con una voz clonada, y cada afirmación de aquí procede del sitio web del desarrollador, su documentación y su repositorio de GitHub.',
     quickAnswerTop: {
       es: {
         question: '¿Voicebox guarda mis datos de voz en mi ordenador?',
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la rama principal cambió por última vez el 7 de octubre de 2026, así que no aplica ningún aviso de proyecto abandonado; la última versión etiquetada, la 0.5.0, es del 25 de abril de 2026.',
+          'Mantenimiento: en desarrollo activo, así que no aplica ningún aviso de proyecto abandonado; la última versión es la 0.7.3, del 11 de diciembre de 2026, y este análisis describe la 0.5.0 y las fuentes consultadas el 26 de octubre de 2026.',
           'Coste: la app local es gratuita; una copia de seguridad Cloud de pago opcional está anunciada, pero todavía no se ha lanzado.',
           'Motores: el README lista ocho motores de texto a voz y Whisper para la transcripción.',
           'Plataformas: instaladores para macOS y Windows; Linux requiere compilar desde el código fuente.',
@@ -983,7 +983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Cómo conseguirlo': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox), licencia MIT',
           },
         ],
-        note: 'Versión analizada: 0.5.0, publicada el 25 de abril de 2026 según la [página de Releases de GitHub](https://github.com/jamiepine/voicebox/releases/latest), que lista los instaladores de macOS y Windows; el cambio más reciente en la rama principal fue el 7 de octubre de 2026. Los planes se tratan en Planes.',
+        note: 'Versión analizada: [0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0), publicada el 25 de abril de 2026 con instaladores para macOS y Windows. Desde entonces han salido versiones más nuevas; la última, [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3), es del 11 de diciembre de 2026 y no se cubre aquí. Los planes se tratan en Planes.',
       },
       requirements: {
         id: 'requirements',
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Todo lo que sigue procede del sitio web, la documentación o el README; nada se ha probado de forma independiente.**',
         ],
         items: [
-          '**Clonación de voz y voces predefinidas.** Clonación zero-shot a partir de una breve muestra de referencia, además de voces predefinidas con Kokoro y Qwen CustomVoice; el README cuenta ocho motores y 23 idiomas, con la cobertura más amplia en Chatterbox Multilingual.',
+          '**Clonación de voz y voces predefinidas.** Clonación zero-shot a partir de una breve muestra de referencia, además de voces predefinidas con Kokoro y Qwen CustomVoice; el README cuenta ocho motores y 23 idiomas, con la cobertura más amplia en Chatterbox Multilingual. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
           '**Voz expresiva y efectos.** Chatterbox Turbo lee etiquetas como [laugh] y [sigh], y después de la generación se pueden aplicar ocho efectos de posprocesado de la biblioteca pedalboard de Spotify.',
           '**Textos largos e historias.** Los guiones largos se dividen en los límites de las frases y se enlazan con fundidos cruzados, hasta 50 000 caracteres, y una línea de tiempo multipista organiza varias voces en una historia.',
           '**Dictado y capturas.** Un atajo global transcribe con Whisper, o con Whisper Turbo, y pega en el campo con el foco en macOS; cada grabación se conserva en una pestaña Captures con su transcripción.',
@@ -1081,7 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Calidad de la voz y velocidad.** PromptQuorum no escuchó ninguna salida, no midió factores de tiempo real ni probó la precisión de la clonación en ningún motor.',
           '**Licencias de los modelos.** La licencia MIT cubre el código de Voicebox; cada modelo de voz tiene sus propios términos, y la nota de un commit reciente describe el motor OmniVoice, añadido hace poco, como con pesos de uso no comercial. No comprobamos ninguna licencia de modelo.',
           '**Número de motores.** El README lista ocho motores, incluido Qwen VoiceDesign, mientras que el sitio web lista siete; no podemos saber cuál es el actual.',
-          '**Ritmo de lanzamientos.** La última versión etiquetada es de abril de 2026, aunque la rama principal cambió en octubre, así que no está claro si los instaladores incluyen los motores más recientes.',
+          '**Versiones más nuevas.** Este análisis describe la versión 0.5.0 y las fuentes consultadas el 26 de octubre de 2026. Desde entonces han salido versiones hasta la 0.7.3 (11 de diciembre de 2026), y PromptQuorum no ha comprobado qué cambian.',
           '**Firma de los instaladores.** No se comprobó si los instaladores de macOS y Windows están notarizados o firmados con certificado de desarrollador.',
         ],
       },
@@ -1124,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Con qué motor debería empezar?',
-            a: 'El README describe Kokoro como un modelo diminuto de 82 millones de parámetros con 50 voces predefinidas y uso rápido en CPU, y Chatterbox Multilingual como el más amplio en idiomas, así que un equipo solo con CPU es el caso de Kokoro. No comparamos la calidad de la salida.',
+            a: 'El README describe Kokoro como un modelo diminuto de 82 millones de parámetros con 50 voces predefinidas y uso rápido en CPU, y Chatterbox Multilingual como el más amplio en idiomas, así que un equipo solo con CPU es el caso de Kokoro. No comparamos la calidad de la salida. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
           },
           {
             q: '¿Un agente de IA puede hablar de verdad a través de Voicebox?',
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'Voicebox es una forma activa y con licencia MIT de clonar voces, generar voz y dictar en tu propio ordenador, con una API y un servidor MCP que permiten que los agentes hablen. Las declaraciones de privacidad son sólidas para la app local gratuita, pero son afirmaciones del desarrollador, la última versión etiquetada es de abril mientras el código siguió cambiando hasta octubre, Linux requiere una compilación desde el código fuente y el pegado automático solo está confirmado en macOS. Encaja con creadores y desarrolladores que quieren una sola herramienta de voz local y gratuita y están dispuestos a descargar varios modelos grandes; quien necesite calidad de voz demostrada, claridad sobre el uso comercial de cada modelo o una instalación pulida en Linux debería probarla y leer antes la licencia de cada modelo.',
+        content: 'Voicebox es una forma activa y con licencia MIT de clonar voces, generar voz y dictar en tu propio ordenador, con una API y un servidor MCP que permiten que los agentes hablen. Las declaraciones de privacidad son sólidas para la app local gratuita, pero son afirmaciones del desarrollador, este análisis cubre la versión 0.5.0 y ya hay versiones más nuevas (hasta la 0.7.3, del 11 de diciembre de 2026), Linux requiere una compilación desde el código fuente y el pegado automático solo está confirmado en macOS. Encaja con creadores y desarrolladores que quieren una sola herramienta de voz local y gratuita y están dispuestos a descargar varios modelos grandes; quien necesite calidad de voz demostrada, claridad sobre el uso comercial de cada modelo o una instalación pulida en Linux debería probarla y leer antes la licencia de cada modelo.',
       },
       sources: {
         id: 'sources',
@@ -1181,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-fr.webp',
@@ -1206,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox (version 0.5.0) est une application de bureau sous licence MIT qui réunit clonage de voix, synthèse vocale et dictée Whisper, et, selon les sources, elle garde vos enregistrements, profils de voix et transcriptions sur votre propre ordinateur.** Elle exécute aussi une API locale et un serveur MCP pour que des agents IA parlent avec une voix clonée, et chaque affirmation ici provient du site web de l’éditeur, de sa documentation et du dépôt GitHub.',
+    leadAnswerBlock: '**Voicebox (version examinée : 0.5.0) est une application de bureau sous licence MIT qui réunit clonage de voix, synthèse vocale et dictée Whisper, et, selon les sources, elle garde vos enregistrements, profils de voix et transcriptions sur votre propre ordinateur.** Elle exécute aussi une API locale et un serveur MCP pour que des agents IA parlent avec une voix clonée, et chaque affirmation ici provient du site web de l’éditeur, de sa documentation et du dépôt GitHub.',
     quickAnswerTop: {
       fr: {
         question: 'Voicebox garde-t-il mes données vocales sur mon ordinateur ?',
@@ -1290,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la branche principale a changé pour la dernière fois le 7 octobre 2026, donc aucun avertissement de projet abandonné ne s’applique ; la dernière version étiquetée, la 0.5.0, date du 25 avril 2026.',
+          'Maintenance : projet activement développé, donc aucun avertissement de projet abandonné ne s’applique ; la dernière version est la 0.7.3 du 11 décembre 2026, et ce test décrit la version 0.5.0 et les sources consultées le 26 octobre 2026.',
           'Coût : l’appli locale est gratuite ; une sauvegarde Cloud payante facultative est annoncée mais pas encore publiée.',
           'Moteurs : le README liste huit moteurs de synthèse vocale et Whisper pour la transcription.',
           'Plateformes : installateurs pour macOS et Windows ; Linux exige une compilation depuis les sources.',
@@ -1348,7 +1348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Comment l’obtenir': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox), licence MIT',
           },
         ],
-        note: 'Version testée : 0.5.0, publiée le 25 avril 2026 selon la [page Releases de GitHub](https://github.com/jamiepine/voicebox/releases/latest), qui liste les installateurs macOS et Windows ; la modification la plus récente de la branche principale date du 7 octobre 2026. Les offres sont traitées dans Offres.',
+        note: 'Version testée : [0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0), publiée le 25 avril 2026 avec des installateurs macOS et Windows. Des versions plus récentes ont suivi ; la dernière, [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3), date du 11 décembre 2026 et n’est pas couverte ici. Les offres sont traitées dans Offres.',
       },
       requirements: {
         id: 'requirements',
@@ -1393,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tout ce qui suit provient du site web, de la documentation ou du README ; rien n’a été testé de façon indépendante.**',
         ],
         items: [
-          '**Clonage de voix et voix prédéfinies.** Clonage « zero-shot » à partir d’un court échantillon de référence, plus des voix prédéfinies via Kokoro et Qwen CustomVoice ; le README compte huit moteurs et 23 langues, la couverture la plus large revenant à Chatterbox Multilingual.',
+          '**Clonage de voix et voix prédéfinies.** Clonage « zero-shot » à partir d’un court échantillon de référence, plus des voix prédéfinies via Kokoro et Qwen CustomVoice ; le README compte huit moteurs et 23 langues, la couverture la plus large revenant à Chatterbox Multilingual. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
           '**Parole expressive et effets.** Chatterbox Turbo lit des balises comme [laugh] et [sigh], et huit effets de post-traitement de la bibliothèque pedalboard de Spotify peuvent être appliqués après la génération.',
           '**Longs textes et histoires.** Les longs scripts sont découpés aux limites des phrases puis enchaînés en fondu, jusqu’à 50 000 caractères, et une chronologie multipiste organise plusieurs voix en une histoire.',
           '**Dictée et captures.** Un raccourci global transcrit avec Whisper, ou Whisper Turbo, et colle dans le champ actif sous macOS ; chaque enregistrement est conservé dans un onglet Captures avec sa transcription.',
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualité de la voix et vitesse.** PromptQuorum n’a pas écouté les sorties, mesuré de facteurs temps réel ni testé la fidélité du clonage sur aucun moteur.',
           '**Licences des modèles.** La licence MIT couvre le code de Voicebox ; chaque modèle de parole a ses propres conditions, et une note de commit récente décrit le moteur OmniVoice, tout juste ajouté, comme ayant des poids à usage non commercial. Nous n’avons vérifié la licence d’aucun modèle.',
           '**Nombre de moteurs.** Le README liste huit moteurs, dont Qwen VoiceDesign, alors que le site web en liste sept ; nous ne pouvons pas dire lequel est à jour.',
-          '**Rythme des versions.** La dernière version étiquetée date d’avril 2026 alors que la branche principale a changé en octobre ; on ne sait donc pas si les installateurs incluent les moteurs les plus récents.',
+          '**Versions plus récentes.** Ce test décrit la version 0.5.0 et les sources consultées le 26 octobre 2026. Des versions allant jusqu’à la 0.7.3 (11 décembre 2026) sont sorties depuis, et PromptQuorum n’a pas vérifié ce qu’elles changent.',
           '**Signature des installateurs.** Nous n’avons pas vérifié si les installateurs macOS et Windows sont notarisés ou signés avec un certificat de développeur.',
         ],
       },
@@ -1489,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Par quel moteur commencer ?',
-            a: 'Le README décrit Kokoro comme un minuscule modèle de 82 millions de paramètres avec 50 voix prédéfinies et un usage rapide sur CPU, et Chatterbox Multilingual comme le plus étendu pour les langues ; une machine sans GPU relève donc de Kokoro. Nous n’avons pas comparé la qualité des sorties.',
+            a: 'Le README décrit Kokoro comme un minuscule modèle de 82 millions de paramètres avec 50 voix prédéfinies et un usage rapide sur CPU, et Chatterbox Multilingual comme le plus étendu pour les langues ; une machine sans GPU relève donc de Kokoro. Nous n’avons pas comparé la qualité des sorties. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
           },
           {
             q: 'Un agent IA peut-il vraiment parler avec Voicebox ?',
@@ -1513,7 +1513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'Voicebox est un moyen activement développé et sous licence MIT de cloner des voix, de générer de la parole et de dicter sur votre propre ordinateur, avec une API et un serveur MCP qui permettent aux agents de parler. Les déclarations de confidentialité sont solides pour l’appli locale gratuite, mais ce sont des affirmations de l’éditeur, la dernière version étiquetée date d’avril alors que le code a continué d’évoluer jusqu’en octobre, Linux exige une compilation depuis les sources, et le collage automatique n’est confirmé que sous macOS. Elle convient aux créateurs et aux développeurs qui veulent un seul outil vocal local gratuit et acceptent de télécharger plusieurs gros modèles ; qui a besoin d’une qualité de voix prouvée, d’une clarté d’usage commercial pour chaque modèle ou d’une installation Linux soignée devrait la tester et lire d’abord la licence de chaque modèle.',
+        content: 'Voicebox est un moyen activement développé et sous licence MIT de cloner des voix, de générer de la parole et de dicter sur votre propre ordinateur, avec une API et un serveur MCP qui permettent aux agents de parler. Les déclarations de confidentialité sont solides pour l’appli locale gratuite, mais ce sont des affirmations de l’éditeur, ce test porte sur la version 0.5.0 alors que des versions plus récentes sont déjà sorties (jusqu’à la 0.7.3 du 11 décembre 2026), Linux exige une compilation depuis les sources, et le collage automatique n’est confirmé que sous macOS. Elle convient aux créateurs et aux développeurs qui veulent un seul outil vocal local gratuit et acceptent de télécharger plusieurs gros modèles ; qui a besoin d’une qualité de voix prouvée, d’une clarté d’usage commercial pour chaque modèle ou d’une installation Linux soignée devrait la tester et lire d’abord la licence de chaque modèle.',
       },
       sources: {
         id: 'sources',
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-ja.webp',
@@ -1571,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox（バージョン0.5.0）は、音声クローン、読み上げ、Whisperによる音声入力をまとめたMITライセンスのデスクトップアプリで、情報源によると録音、声のプロファイル、文字起こしは自分のパソコン内に保たれます。** ローカルAPIとMCPサーバーも備えており、AIエージェントがクローンした声で話せます。ここに書いた内容はすべて開発元の公式サイト、ドキュメント、GitHubリポジトリに基づいています。',
+    leadAnswerBlock: '**Voicebox（本レビューの対象はバージョン0.5.0）は、音声クローン、読み上げ、Whisperによる音声入力をまとめたMITライセンスのデスクトップアプリで、情報源によると録音、声のプロファイル、文字起こしは自分のパソコン内に保たれます。** ローカルAPIとMCPサーバーも備えており、AIエージェントがクローンした声で話せます。ここに書いた内容はすべて開発元の公式サイト、ドキュメント、GitHubリポジトリに基づいています。',
     quickAnswerTop: {
       ja: {
         question: 'Voiceboxは声のデータを自分のパソコン内にとどめますか。',
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：メインブランチは2026年10月7日に最後に変更されたため、放置プロジェクトの警告は該当しません。最新のタグ付きリリースである0.5.0は2026年4月25日のものです。',
+          'メンテナンス：活発に開発されているため、放置プロジェクトの警告は該当しません。最新リリースは2026年12月11日の0.7.3で、本レビューはバージョン0.5.0と2026年10月26日に確認した情報源に基づきます。',
           '費用：ローカルアプリは無料です。有料のクラウドバックアップ（任意）は予告されていますが、まだ公開されていません。',
           'エンジン：READMEには8つの読み上げエンジンと、文字起こし用のWhisperが挙げられています。',
           '対応環境：macOSとWindows向けのインストーラーがあり、Linuxはソースからのビルドが必要です。',
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手方法': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox)、MITライセンス',
           },
         ],
-        note: '確認したバージョン：0.5.0。[GitHubのReleasesページ](https://github.com/jamiepine/voicebox/releases/latest)によると2026年4月25日に公開され、macOSとWindows用のインストーラーが掲載されています。メインブランチの最新の変更は2026年10月7日でした。プランは「プラン」で扱います。',
+        note: '確認したバージョン：[0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0)。2026年4月25日にmacOSとWindows用のインストーラー付きで公開されました。その後も新しいリリースが出ており、最新の[0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3)（2026年12月11日）は本レビューの対象外です。プランは「プラン」で扱います。',
       },
       requirements: {
         id: 'requirements',
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下はすべて公式サイト、ドキュメント、READMEに基づく内容で、独自に検証したものはありません。**',
         ],
         items: [
-          '**音声クローンとプリセット。** 短い参照サンプルからのゼロショットのクローン作成に加え、KokoroとQwen CustomVoiceによるプリセットの声があります。READMEは8つのエンジンと23言語を挙げ、対応範囲が最も広いのはChatterbox Multilingualです。',
+          '**音声クローンとプリセット。** 短い参照サンプルからのゼロショットのクローン作成に加え、KokoroとQwen CustomVoiceによるプリセットの声があります。READMEは8つのエンジンと23言語を挙げ、対応範囲が最も広いのはChatterbox Multilingualです。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
           '**表現力のある音声とエフェクト。** Chatterbox Turboは[laugh]や[sigh]などのタグを読み取り、生成後にSpotifyのpedalboardライブラリによる8種類の後処理エフェクトを適用できます。',
           '**長文とストーリー。** 長い原稿は文の区切りで分割してクロスフェードでつなぎ、最大50,000文字まで扱えます。マルチトラックのタイムラインで、複数の声をストーリーにまとめられます。',
           '**音声入力とキャプチャ。** グローバルショートカットでWhisperまたはWhisper Turboにより文字起こしし、macOSではフォーカス中の入力欄に貼り付けます。すべての録音は、文字起こしとともにCapturesタブに保存されます。',
@@ -1811,7 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**音声の品質と速度。** どのエンジンについても、PromptQuorumは出力を聞いておらず、リアルタイム係数の測定やクローンの精度の検証も行っていません。',
           '**モデルのライセンス。** MITライセンスが対象とするのはVoiceboxのコードです。各音声モデルには独自の規約があり、最近のコミットのメモは、新しく追加されたOmniVoiceエンジンのウェイトを非商用と説明しています。モデルのライセンスはいずれも確認していません。',
           '**エンジン数。** READMEはQwen VoiceDesignを含む8つのエンジンを挙げていますが、公式サイトは7つを挙げており、どちらが最新かは判断できません。',
-          '**リリースの頻度。** 最新のタグ付きリリースは2026年4月のものですが、メインブランチは10月に変更されているため、インストーラーに最新のエンジンが含まれるかは不明です。',
+          '**新しいリリース。** 本レビューはバージョン0.5.0と2026年10月26日に確認した情報源に基づきます。その後0.7.3（2026年12月11日）までのリリースが出ていますが、PromptQuorumは変更内容を確認していません。',
           '**インストーラーの署名。** macOSとWindowsのインストーラーが公証済みか、コード署名されているかは確認していません。',
         ],
       },
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '最初に使うエンジンはどれがよいですか。',
-            a: 'READMEは、Kokoroを8200万パラメータの小型モデルで、50種類のプリセットの声があり、CPUでも高速に動くと説明し、Chatterbox Multilingualを言語の対応範囲が最も広いと説明しています。そのため、CPUだけのマシンならKokoroが候補になります。出力品質は比較していません。',
+            a: 'READMEは、Kokoroを8200万パラメータの小型モデルで、50種類のプリセットの声があり、CPUでも高速に動くと説明し、Chatterbox Multilingualを言語の対応範囲が最も広いと説明しています。そのため、CPUだけのマシンならKokoroが候補になります。出力品質は比較していません。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
           },
           {
             q: 'AIエージェントは本当にこれで話せますか。',
@@ -1878,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '総評',
-        content: 'Voiceboxは、MITライセンスで活発に開発されており、自分のパソコン上で声のクローン、音声の生成、音声入力ができ、APIとMCPサーバーでエージェントにも話させられます。無料のローカルアプリについてのプライバシーの記述は強い内容ですが、開発元の主張であり、最新のタグ付きリリースは4月のものなのにコードは10月まで変更が続いていて、Linuxはソースからのビルドが必要で、自動貼り付けが確認できるのはmacOSだけです。無料のローカル音声ツールを1つにまとめたく、大きなモデルを複数ダウンロードしても構わないクリエイターや開発者に向いています。実証済みの音声品質、各モデルの商用利用の明確さ、完成度の高いLinuxのインストールが必要な場合は、まず試用し、各モデルのライセンスを読んでください。',
+        content: 'Voiceboxは、MITライセンスで活発に開発されており、自分のパソコン上で声のクローン、音声の生成、音声入力ができ、APIとMCPサーバーでエージェントにも話させられます。無料のローカルアプリについてのプライバシーの記述は強い内容ですが、開発元の主張であり、本レビューの対象はバージョン0.5.0で、すでに新しいリリース（2026年12月11日の0.7.3まで）が出ており、Linuxはソースからのビルドが必要で、自動貼り付けが確認できるのはmacOSだけです。無料のローカル音声ツールを1つにまとめたく、大きなモデルを複数ダウンロードしても構わないクリエイターや開発者に向いています。実証済みの音声品質、各モデルの商用利用の明確さ、完成度の高いLinuxのインストールが必要な場合は、まず試用し、各モデルのライセンスを読んでください。',
       },
       sources: {
         id: 'sources',
@@ -1911,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-pt.webp',
@@ -1936,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**O Voicebox (versão 0.5.0) é um app de desktop com licença MIT que reúne clonagem de voz, texto em fala e ditado com Whisper, e as fontes dizem que ele mantém as suas gravações, perfis de voz e transcrições no seu próprio computador.** Ele também roda uma API local e um servidor MCP para que agentes de IA falem com uma voz clonada, e cada afirmação aqui vem do site, da documentação e do repositório do GitHub do desenvolvedor.',
+    leadAnswerBlock: '**O Voicebox (versão analisada: 0.5.0) é um app de desktop com licença MIT que reúne clonagem de voz, texto em fala e ditado com Whisper, e as fontes dizem que ele mantém as suas gravações, perfis de voz e transcrições no seu próprio computador.** Ele também roda uma API local e um servidor MCP para que agentes de IA falem com uma voz clonada, e cada afirmação aqui vem do site, da documentação e do repositório do GitHub do desenvolvedor.',
     quickAnswerTop: {
       pt: {
         question: 'O Voicebox mantém os meus dados de voz no meu computador?',
@@ -2020,7 +2020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: o branch principal mudou pela última vez em 7 de outubro de 2026, então não se aplica aviso de projeto abandonado; a última versão publicada, a 0.5.0, é de 25 de abril de 2026.',
+          'Manutenção: em desenvolvimento ativo, então não se aplica aviso de projeto abandonado; a versão mais recente é a 0.7.3, de 11 de dezembro de 2026, e esta análise descreve a versão 0.5.0 e as fontes consultadas em 26 de outubro de 2026.',
           'Custo: o app local é gratuito; um backup pago opcional na nuvem foi anunciado, mas ainda não foi lançado.',
           'Motores: o README lista oito motores de texto em fala e o Whisper para transcrição.',
           'Plataformas: instaladores para macOS e Windows; o Linux exige compilar a partir do código-fonte.',
@@ -2078,7 +2078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox), licença MIT',
           },
         ],
-        note: 'Versão analisada: 0.5.0, publicada em 25 de abril de 2026 segundo a [página de Releases do GitHub](https://github.com/jamiepine/voicebox/releases/latest), que lista os instaladores de macOS e Windows; a mudança mais recente no branch principal foi em 7 de outubro de 2026. Os planos são tratados em Planos.',
+        note: 'Versão analisada: [0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0), publicada em 25 de abril de 2026 com instaladores para macOS e Windows. Depois vieram versões mais novas; a mais recente, [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3), é de 11 de dezembro de 2026 e não é coberta aqui. Os planos são tratados em Planos.',
       },
       requirements: {
         id: 'requirements',
@@ -2123,7 +2123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tudo o que segue vem do site, da documentação ou do README; nada foi testado de forma independente.**',
         ],
         items: [
-          '**Clonagem de voz e vozes predefinidas.** Clonagem zero-shot a partir de uma amostra de referência curta, além de vozes predefinidas pelo Kokoro e pelo Qwen CustomVoice; o README conta oito motores e 23 idiomas, com a cobertura mais ampla no Chatterbox Multilingual.',
+          '**Clonagem de voz e vozes predefinidas.** Clonagem zero-shot a partir de uma amostra de referência curta, além de vozes predefinidas pelo Kokoro e pelo Qwen CustomVoice; o README conta oito motores e 23 idiomas, com a cobertura mais ampla no Chatterbox Multilingual. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
           '**Fala expressiva e efeitos.** O Chatterbox Turbo lê marcas como [laugh] e [sigh], e oito efeitos de pós-processamento da biblioteca pedalboard, do Spotify, podem ser aplicados depois da geração.',
           '**Textos longos e histórias.** Roteiros longos são divididos nos limites das frases e unidos com transição suave, até 50.000 caracteres, e uma linha do tempo com várias faixas organiza várias vozes em uma história.',
           '**Ditado e capturas.** Um atalho global transcreve com o Whisper, ou o Whisper Turbo, e cola no campo em foco no macOS; cada gravação fica guardada em uma aba Captures com a sua transcrição.',
@@ -2176,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualidade de voz e velocidade.** A PromptQuorum não ouviu a saída, não mediu fatores de tempo real nem testou a precisão da clonagem em nenhum motor.',
           '**Licenças dos modelos.** A licença MIT cobre o código do Voicebox; cada modelo de voz tem seus próprios termos, e uma nota de commit recente descreve o motor OmniVoice, adicionado há pouco, como tendo pesos de uso não comercial. Não verificamos nenhuma licença de modelo.',
           '**Número de motores.** O README lista oito motores, incluindo o Qwen VoiceDesign, enquanto o site lista sete; não temos como saber qual está atualizado.',
-          '**Ritmo de lançamentos.** A versão publicada mais recente é de abril de 2026, embora o branch principal tenha mudado em outubro, então não está claro se os instaladores incluem os motores mais recentes.',
+          '**Versões mais novas.** Esta análise descreve a versão 0.5.0 e as fontes consultadas em 26 de outubro de 2026. Desde então saíram versões até a 0.7.3 (11 de dezembro de 2026), e o PromptQuorum não verificou o que elas mudam.',
           '**Assinatura dos instaladores.** Não verificamos se os instaladores de macOS e Windows são notarizados ou assinados com certificado de desenvolvedor.',
         ],
       },
@@ -2219,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Com qual motor devo começar?',
-            a: 'O README descreve o Kokoro como um modelo minúsculo de 82 milhões de parâmetros, com 50 vozes predefinidas e uso rápido na CPU, e o Chatterbox Multilingual como o de maior cobertura de idiomas; portanto, uma máquina só com CPU é o caso do Kokoro. Não comparamos a qualidade da saída.',
+            a: 'O README descreve o Kokoro como um modelo minúsculo de 82 milhões de parâmetros, com 50 vozes predefinidas e uso rápido na CPU, e o Chatterbox Multilingual como o de maior cobertura de idiomas; portanto, uma máquina só com CPU é o caso do Kokoro. Não comparamos a qualidade da saída. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
           },
           {
             q: 'Um agente de IA consegue mesmo falar por ele?',
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'O Voicebox é um jeito ativo e com licença MIT de clonar vozes, gerar fala e ditar no seu próprio computador, com uma API e um servidor MCP que permitem que agentes falem. As declarações de privacidade são fortes para o app local gratuito, mas são afirmações do desenvolvedor, a última versão publicada é de abril enquanto o código continuou mudando até outubro, o Linux exige compilação a partir do código-fonte e a colagem automática só está confirmada no macOS. Ele serve para criadores e desenvolvedores que querem uma só ferramenta de voz local e gratuita e aceitam baixar vários modelos grandes; quem precisa de qualidade de voz comprovada, de clareza sobre o uso comercial de cada modelo ou de uma instalação refinada no Linux deve testá-lo e ler antes a licença de cada modelo.',
+        content: 'O Voicebox é um jeito ativo e com licença MIT de clonar vozes, gerar fala e ditar no seu próprio computador, com uma API e um servidor MCP que permitem que agentes falem. As declarações de privacidade são fortes para o app local gratuito, mas são afirmações do desenvolvedor, esta análise cobre a versão 0.5.0 e já há versões mais novas (até a 0.7.3, de 11 de dezembro de 2026), o Linux exige compilação a partir do código-fonte e a colagem automática só está confirmada no macOS. Ele serve para criadores e desenvolvedores que querem uma só ferramenta de voz local e gratuita e aceitam baixar vários modelos grandes; quem precisa de qualidade de voz comprovada, de clareza sobre o uso comercial de cada modelo ou de uma instalação refinada no Linux deve testá-lo e ler antes a licença de cada modelo.',
       },
       sources: {
         id: 'sources',
@@ -2276,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-ar.webp',
@@ -2301,7 +2301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox (الإصدار 0.5.0) تطبيق لسطح المكتب بترخيص MIT يجمع استنساخ الصوت وتحويل النص إلى كلام وإملاء Whisper، وتقول المصادر إنه يُبقي تسجيلاتك وملفات الأصوات والنصوص المنسوخة على حاسوبك.** ويشغّل أيضًا واجهة API محلية وخادم MCP كي يتحدث وكلاء الذكاء الاصطناعي بصوت مستنسخ، وكل عبارة هنا مصدرها موقع الجهة المطورة وتوثيقها ومستودع GitHub.',
+    leadAnswerBlock: '**Voicebox (الإصدار الذي راجعناه: 0.5.0) تطبيق لسطح المكتب بترخيص MIT يجمع استنساخ الصوت وتحويل النص إلى كلام وإملاء Whisper، وتقول المصادر إنه يُبقي تسجيلاتك وملفات الأصوات والنصوص المنسوخة على حاسوبك.** ويشغّل أيضًا واجهة API محلية وخادم MCP كي يتحدث وكلاء الذكاء الاصطناعي بصوت مستنسخ، وكل عبارة هنا مصدرها موقع الجهة المطورة وتوثيقها ومستودع GitHub.',
     quickAnswerTop: {
       ar: {
         question: 'هل يُبقي Voicebox بياناتي الصوتية على حاسوبي؟',
@@ -2385,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: آخر تغيير على الفرع الرئيسي كان في 7 أكتوبر 2026، لذا لا ينطبق تحذير المشروع المتوقف؛ وآخر إصدار موسوم، 0.5.0، يعود إلى 25 أبريل 2026.',
+          'الصيانة: المشروع قيد تطوير نشط، لذا لا ينطبق تحذير المشروع المتوقف؛ أحدث إصدار هو 0.7.3 بتاريخ 11 ديسمبر 2026، بينما تصف هذه المراجعة الإصدار 0.5.0 والمصادر التي فُحصت في 26 أكتوبر 2026.',
           'التكلفة: التطبيق المحلي مجاني؛ ونسخ Cloud الاحتياطي المدفوع الاختياري مُعلن عنه لكنه لم يصدر بعد.',
           'المحركات: يسرد README ثمانية محركات لتحويل النص إلى كلام، إضافة إلى Whisper للنسخ.',
           'المنصات: مثبّتات لـ macOS وWindows؛ أما Linux فيحتاج إلى بناء من الشيفرة المصدرية.',
@@ -2443,7 +2443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مصدر الحصول عليه': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox)، ترخيص MIT',
           },
         ],
-        note: 'الإصدار الذي راجعناه: 0.5.0، نُشر في 25 أبريل 2026 بحسب [صفحة Releases على GitHub](https://github.com/jamiepine/voicebox/releases/latest) التي تسرد مثبّتات macOS وWindows؛ وكان أحدث تغيير على الفرع الرئيسي في 7 أكتوبر 2026. وتُعالَج الخطط في قسم الخطط.',
+        note: 'الإصدار الذي راجعناه: [0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0)، نُشر في 25 أبريل 2026 مع مثبّتات macOS وWindows. وصدرت بعده إصدارات أحدث؛ أحدثها [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3) بتاريخ 11 ديسمبر 2026 ولا تغطيه هذه المراجعة. وتُعالَج الخطط في قسم الخطط.',
       },
       requirements: {
         id: 'requirements',
@@ -2488,7 +2488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**كل ما يلي مأخوذ من الموقع أو التوثيق أو ملف README؛ ولم يُختبر شيء منه بشكل مستقل.**',
         ],
         items: [
-          '**استنساخ الصوت والأصوات الجاهزة.** استنساخ بلا أمثلة مسبقة (zero-shot) من عيّنة مرجعية قصيرة، إضافة إلى أصوات جاهزة عبر Kokoro وQwen CustomVoice؛ ويعد README ثمانية محركات و23 لغة، وأوسع تغطية في Chatterbox Multilingual.',
+          '**استنساخ الصوت والأصوات الجاهزة.** استنساخ بلا أمثلة مسبقة (zero-shot) من عيّنة مرجعية قصيرة، إضافة إلى أصوات جاهزة عبر Kokoro وQwen CustomVoice؛ ويعد README ثمانية محركات و23 لغة، وأوسع تغطية في Chatterbox Multilingual. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
           '**كلام معبّر ومؤثرات.** يقرأ Chatterbox Turbo وسومًا مثل [laugh] و[sigh]، ويمكن تطبيق ثمانية مؤثرات معالجة لاحقة من مكتبة pedalboard التابعة لـ Spotify بعد التوليد.',
           '**النصوص الطويلة والقصص.** تُقسَّم النصوص الطويلة عند حدود الجمل وتُدمج بتلاشٍ متداخل حتى 50,000 حرف، ويرتب خط زمني متعدد المسارات عدة أصوات في قصة.',
           '**الإملاء والتسجيلات.** اختصار عام ينسخ بواسطة Whisper أو Whisper Turbo ويلصق في الحقل النشط على macOS؛ ويُحتفظ بكل تسجيل في تبويب Captures مع نصه المنسوخ.',
@@ -2541,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**جودة الصوت والسرعة.** لم تستمع PromptQuorum إلى المخرجات ولم تقِس عوامل الزمن الفعلي ولم تختبر دقة الاستنساخ على أي محرك.',
           '**تراخيص النماذج.** يغطي ترخيص MIT شيفرة Voicebox؛ ولكل نموذج كلام شروطه الخاصة، وتصف ملاحظة إيداع حديث محرك OmniVoice المضاف حديثًا بأن أوزانه غير مخصصة للاستخدام التجاري. ولم نتحقق من ترخيص أي نموذج.',
           '**عدد المحركات.** يسرد README ثمانية محركات منها Qwen VoiceDesign، بينما يسرد الموقع سبعة؛ ولا نعرف أيهما الحالي.',
-          '**وتيرة الإصدارات.** أحدث إصدار موسوم يعود إلى أبريل 2026 رغم أن الفرع الرئيسي تغيّر في أكتوبر، لذا ليس واضحًا هل تتضمن المثبّتات أحدث المحركات.',
+          '**إصدارات أحدث.** تصف هذه المراجعة الإصدار 0.5.0 والمصادر التي فُحصت في 26 أكتوبر 2026. وصدرت منذ ذلك الحين إصدارات حتى 0.7.3 (11 ديسمبر 2026)، ولم تتحقق PromptQuorum مما تغيّره.',
           '**توقيع المثبّتات.** لم نتحقق مما إذا كانت مثبّتات macOS وWindows موثّقة أو موقّعة بشهادة مطوّر.',
         ],
       },
@@ -2584,7 +2584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'بأي محرك أبدأ؟',
-            a: 'يصف README نموذج Kokoro بأنه نموذج صغير من 82 مليون معامل بـ 50 صوتًا جاهزًا واستخدام سريع على المعالج، ويصف Chatterbox Multilingual بأنه الأوسع لغةً، لذا فحالة الحاسوب الذي يعتمد على المعالج فقط هي حالة Kokoro. ولم نقارن جودة المخرجات.',
+            a: 'يصف README نموذج Kokoro بأنه نموذج صغير من 82 مليون معامل بـ 50 صوتًا جاهزًا واستخدام سريع على المعالج، ويصف Chatterbox Multilingual بأنه الأوسع لغةً، لذا فحالة الحاسوب الذي يعتمد على المعالج فقط هي حالة Kokoro. ولم نقارن جودة المخرجات. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
           },
           {
             q: 'هل يستطيع وكيل ذكاء اصطناعي التحدث حقًا من خلاله؟',
@@ -2608,7 +2608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: 'Voicebox طريقة نشطة التطوير وبترخيص MIT لاستنساخ الأصوات وتوليد الكلام والإملاء على حاسوبك، مع واجهة API وخادم MCP يتيحان للوكلاء التحدث. وعبارات الخصوصية قوية للتطبيق المحلي المجاني، لكنها ادعاءات من الجهة المطورة، وآخر إصدار موسوم يعود إلى أبريل بينما استمرت الشيفرة في التغير حتى أكتوبر، ويحتاج Linux إلى بناء من الشيفرة المصدرية، ولا يتأكد اللصق التلقائي إلا على macOS. يناسب المبدعين والمطورين الذين يريدون أداة صوتية محلية مجانية واحدة ولا يمانعون تنزيل عدة نماذج كبيرة؛ ومن يحتاج إلى جودة صوت مثبتة أو وضوح في الاستخدام التجاري لكل نموذج أو تثبيتًا متقنًا على Linux فعليه أن يجرّبه وأن يقرأ ترخيص كل نموذج أولًا.',
+        content: 'Voicebox طريقة نشطة التطوير وبترخيص MIT لاستنساخ الأصوات وتوليد الكلام والإملاء على حاسوبك، مع واجهة API وخادم MCP يتيحان للوكلاء التحدث. وعبارات الخصوصية قوية للتطبيق المحلي المجاني، لكنها ادعاءات من الجهة المطورة، وتتناول هذه المراجعة الإصدار 0.5.0 بينما صدرت إصدارات أحدث (حتى 0.7.3 بتاريخ 11 ديسمبر 2026)، ويحتاج Linux إلى بناء من الشيفرة المصدرية، ولا يتأكد اللصق التلقائي إلا على macOS. يناسب المبدعين والمطورين الذين يريدون أداة صوتية محلية مجانية واحدة ولا يمانعون تنزيل عدة نماذج كبيرة؛ ومن يحتاج إلى جودة صوت مثبتة أو وضوح في الاستخدام التجاري لكل نموذج أو تثبيتًا متقنًا على Linux فعليه أن يجرّبه وأن يقرأ ترخيص كل نموذج أولًا.',
       },
       sources: {
         id: 'sources',
@@ -2641,7 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-zh.webp',
@@ -2666,7 +2666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox（版本 0.5.0）是一款 MIT 许可的桌面应用，集声音克隆、文字转语音和 Whisper 听写于一体；来源称它把你的录音、声音档案和转写文本保留在你自己的电脑上。** 它还运行本地 API 和 MCP 服务器，让 AI 代理用克隆的声音说话；本文所有说法均来自开发方的官网、文档和 GitHub 仓库。',
+    leadAnswerBlock: '**Voicebox（本评测版本：0.5.0）是一款 MIT 许可的桌面应用，集声音克隆、文字转语音和 Whisper 听写于一体；来源称它把你的录音、声音档案和转写文本保留在你自己的电脑上。** 它还运行本地 API 和 MCP 服务器，让 AI 代理用克隆的声音说话；本文所有说法均来自开发方的官网、文档和 GitHub 仓库。',
     quickAnswerTop: {
       zh: {
         question: 'Voicebox 会把我的语音数据留在本机吗？',
@@ -2750,7 +2750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：主分支最近一次更改在 2026年10月7日，因此不适用停更警告；最新的带标签发布版本 0.5.0 发布于 2026年4月25日。',
+          '维护情况：开发活跃，因此不适用停更警告；最新版本是 2026年12月11日的 0.7.3，本评测描述的是 0.5.0 版本以及 2026年10月26日核对的来源。',
           '费用：本地应用免费；可选的付费云备份已宣布，但尚未发布。',
           '引擎：README 列出八个文字转语音引擎，转写使用 Whisper。',
           '平台：提供 macOS 和 Windows 安装包；Linux 需要从源码构建。',
@@ -2808,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox)，MIT 许可证',
           },
         ],
-        note: '评测版本：0.5.0，据 [GitHub Releases 页面](https://github.com/jamiepine/voicebox/releases/latest) 于 2026年4月25日发布，该页面列出了 macOS 和 Windows 安装包；主分支最新的更改在 2026年10月7日。套餐见“套餐”一节。',
+        note: '评测版本：[0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0)，于 2026年4月25日发布，附 macOS 和 Windows 安装包。此后又发布了更新版本，最新的 [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3) 发布于 2026年12月11日，本文未涵盖。套餐见“套餐”一节。',
       },
       requirements: {
         id: 'requirements',
@@ -2853,7 +2853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下内容均来自官网、文档或 README，均未经独立测试。**',
         ],
         items: [
-          '**声音克隆与预设。** 用一小段参考音频进行零样本克隆，另可通过 Kokoro 和 Qwen CustomVoice 使用预设声音；README 列出八个引擎和 23 种语言，其中 Chatterbox Multilingual 的语言覆盖最广。',
+          '**声音克隆与预设。** 用一小段参考音频进行零样本克隆，另可通过 Kokoro 和 Qwen CustomVoice 使用预设声音；README 列出八个引擎和 23 种语言，其中 Chatterbox Multilingual 的语言覆盖最广。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
           '**富有表现力的语音与效果。** Chatterbox Turbo 能读懂 [laugh]、[sigh] 等标签，生成后还可套用 Spotify pedalboard 库的八种后期处理效果。',
           '**长文本与故事。** 长脚本按句子边界切分并交叉淡入淡出，最多 50,000 个字符，多轨时间线可把多个声音编排成一个故事。',
           '**听写与录音记录。** 全局快捷键用 Whisper 或 Whisper Turbo 转写，并在 macOS 上粘贴到当前输入框；每条录音及其转写文本都保存在“Captures”标签页中。',
@@ -2906,7 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**语音质量和速度。** PromptQuorum 没有试听输出、测量实时率，也没有在任何引擎上测试克隆的准确度。',
           '**模型许可证。** MIT 许可证只涵盖 Voicebox 的代码；每个语音模型有各自的条款，近期一条提交说明称新加入的 OmniVoice 引擎使用非商业权重。我们没有检查任何模型的许可证。',
           '**引擎数量。** README 列出八个引擎（含 Qwen VoiceDesign），而官网列出七个；我们无法判断哪个是最新的。',
-          '**发布节奏。** 最新的带标签发布版本是 2026年4月的，而主分支在 10 月仍有更改，因此安装包是否包含最新引擎并不清楚。',
+          '**更新的版本。** 本评测描述的是 0.5.0 版本以及 2026年10月26日核对的来源。此后已发布至 0.7.3（2026年12月11日）的版本，PromptQuorum 未核查其改动内容。',
           '**安装包签名。** 未检查 macOS 和 Windows 安装包是否经过公证或代码签名。',
         ],
       },
@@ -2949,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '我应该先用哪个引擎？',
-            a: 'README 将 Kokoro 描述为只有 8200 万参数的小模型，带 50 种预设声音，CPU 运行很快；将 Chatterbox Multilingual 描述为语言覆盖最广的引擎，因此只有 CPU 的机器适合选 Kokoro。我们没有比较输出质量。',
+            a: 'README 将 Kokoro 描述为只有 8200 万参数的小模型，带 50 种预设声音，CPU 运行很快；将 Chatterbox Multilingual 描述为语言覆盖最广的引擎，因此只有 CPU 的机器适合选 Kokoro。我们没有比较输出质量。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
           },
           {
             q: 'AI 代理真的能通过它说话吗？',
@@ -2973,7 +2973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '结论',
-        content: 'Voicebox 是一款开发活跃、MIT 许可的工具，可在你自己的电脑上克隆声音、生成语音和听写，并提供让代理开口说话的 API 和 MCP 服务器。就免费的本地应用而言，隐私声明相当有力，但它们是开发方的说法；最新的带标签发布版本是 4 月的，而代码一直更新到 10 月，Linux 需要从源码构建，自动粘贴也只在 macOS 上得到确认。适合想要一个免费本地语音工具、并愿意下载多个大型模型的创作者和开发者；需要经证实的语音质量、每个模型的商用许可清晰度或顺畅的 Linux 安装的用户，应先试用并阅读各模型的许可证。',
+        content: 'Voicebox 是一款开发活跃、MIT 许可的工具，可在你自己的电脑上克隆声音、生成语音和听写，并提供让代理开口说话的 API 和 MCP 服务器。就免费的本地应用而言，隐私声明相当有力，但它们是开发方的说法；本评测针对 0.5.0 版本，而更新的版本已经发布（最高到 2026年12月11日的 0.7.3），Linux 需要从源码构建，自动粘贴也只在 macOS 上得到确认。适合想要一个免费本地语音工具、并愿意下载多个大型模型的创作者和开发者；需要经证实的语音质量、每个模型的商用许可清晰度或顺畅的 Linux 安装的用户，应先试用并阅读各模型的许可证。',
       },
       sources: {
         id: 'sources',
@@ -3006,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-ko.webp',
@@ -3031,7 +3031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Qwen3-TTS', 'Chatterbox', 'Kokoro', 'Whisper'],
     current_hardware_mentioned: ['Apple silicon', 'NVIDIA GPU'],
-    leadAnswerBlock: '**Voicebox(버전 0.5.0)는 음성 복제, 텍스트 음성 변환, Whisper 받아쓰기를 하나로 묶은 MIT 라이선스 데스크톱 앱이며, 출처에 따르면 녹음, 음성 프로필, 받아쓴 텍스트를 내 컴퓨터에 보관합니다.** 로컬 API와 MCP 서버도 실행해 AI 에이전트가 복제된 음성으로 말하게 할 수 있으며, 이 글의 모든 내용은 개발사의 웹사이트, 문서, GitHub 저장소에서 가져왔습니다.',
+    leadAnswerBlock: '**Voicebox(리뷰 대상 버전 0.5.0)는 음성 복제, 텍스트 음성 변환, Whisper 받아쓰기를 하나로 묶은 MIT 라이선스 데스크톱 앱이며, 출처에 따르면 녹음, 음성 프로필, 받아쓴 텍스트를 내 컴퓨터에 보관합니다.** 로컬 API와 MCP 서버도 실행해 AI 에이전트가 복제된 음성으로 말하게 할 수 있으며, 이 글의 모든 내용은 개발사의 웹사이트, 문서, GitHub 저장소에서 가져왔습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Voicebox는 내 음성 데이터를 내 컴퓨터에 보관합니까?',
@@ -3115,7 +3115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 메인 브랜치는 2026년 10월 7일에 마지막으로 바뀌어 방치 프로젝트 경고는 해당되지 않으며, 최신 태그 릴리스인 0.5.0은 2026년 4월 25일에 나왔습니다.',
+          '유지 관리: 활발히 개발 중이므로 방치 프로젝트 경고는 해당되지 않습니다. 최신 릴리스는 2026년 12월 11일의 0.7.3이며, 이 리뷰는 0.5.0 버전과 2026년 10월 26일에 확인한 출처를 설명합니다.',
           '비용: 로컬 앱은 무료이며, 선택 사항인 유료 Cloud 백업은 발표되었지만 아직 출시되지 않았습니다.',
           '엔진: README는 텍스트 음성 변환 엔진 8개와 받아쓰기용 Whisper를 나열합니다.',
           '플랫폼: macOS와 Windows용 설치 파일이 있으며, Linux는 소스에서 직접 빌드해야 합니다.',
@@ -3173,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '입수 방법': '[github.com/jamiepine/voicebox](https://github.com/jamiepine/voicebox), MIT 라이선스',
           },
         ],
-        note: '확인한 버전: 0.5.0. [GitHub Releases 페이지](https://github.com/jamiepine/voicebox/releases/latest)에 따르면 2026년 4월 25일에 공개되었고, macOS와 Windows 설치 파일이 그곳에 나열되어 있습니다. 메인 브랜치의 가장 최근 변경은 2026년 10월 7일입니다. 요금제는 요금제 항목에서 다룹니다.',
+        note: '확인한 버전: [0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0). 2026년 4월 25일에 macOS와 Windows 설치 파일과 함께 공개되었습니다. 이후 더 새로운 릴리스가 나왔으며, 최신 [0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3)(2026년 12월 11일)은 여기서 다루지 않습니다. 요금제는 요금제 항목에서 다룹니다.',
       },
       requirements: {
         id: 'requirements',
@@ -3218,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**아래 항목은 모두 웹사이트, 문서 또는 README에서 가져왔으며, 어느 것도 독자적으로 테스트하지 않았습니다.**',
         ],
         items: [
-          '**음성 복제와 프리셋.** 짧은 참조 샘플로 하는 제로샷 복제와 함께 Kokoro 및 Qwen CustomVoice의 프리셋 음성이 있으며, README는 엔진 8개와 언어 23개를 꼽고 Chatterbox Multilingual이 가장 폭넓게 지원한다고 밝힙니다.',
+          '**음성 복제와 프리셋.** 짧은 참조 샘플로 하는 제로샷 복제와 함께 Kokoro 및 Qwen CustomVoice의 프리셋 음성이 있으며, README는 엔진 8개와 언어 23개를 꼽고 Chatterbox Multilingual이 가장 폭넓게 지원한다고 밝힙니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
           '**표현력 있는 음성과 효과.** Chatterbox Turbo는 [laugh], [sigh] 같은 태그를 읽고, Spotify의 pedalboard 라이브러리가 제공하는 후처리 효과 8가지를 생성 뒤에 적용할 수 있습니다.',
           '**긴 텍스트와 스토리.** 긴 스크립트는 문장 경계에서 나뉘어 크로스페이드로 이어지며 최대 50,000자까지 가능하고, 멀티트랙 타임라인에서 여러 음성을 하나의 스토리로 배치합니다.',
           '**받아쓰기와 캡처.** 전역 단축키가 Whisper 또는 Whisper Turbo로 받아쓰고 macOS에서는 포커스가 있는 입력란에 붙여 넣으며, 모든 녹음은 받아쓴 텍스트와 함께 Captures 탭에 보관됩니다.',
@@ -3271,7 +3271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**음성 품질과 속도.** PromptQuorum은 출력을 들어 보지 않았고, 실시간 계수를 측정하지 않았으며, 어떤 엔진의 복제 정확도도 테스트하지 않았습니다.',
           '**모델 라이선스.** MIT 라이선스는 Voicebox의 코드에 적용되며, 각 음성 모델에는 자체 약관이 있습니다. 최근 커밋 메모는 새로 추가된 OmniVoice 엔진의 가중치가 비상업용이라고 설명하지만, 저희는 어떤 모델 라이선스도 확인하지 않았습니다.',
           '**엔진 수.** README는 Qwen VoiceDesign을 포함해 엔진 8개를 나열하고 웹사이트는 7개를 나열하는데, 어느 쪽이 최신인지 알 수 없습니다.',
-          '**릴리스 주기.** 최신 태그 릴리스는 2026년 4월 것인데 메인 브랜치는 10월에도 바뀌었으므로, 설치 파일에 최신 엔진이 포함되는지는 분명하지 않습니다.',
+          '**더 새로운 릴리스.** 이 리뷰는 0.5.0 버전과 2026년 10월 26일에 확인한 출처를 설명합니다. 이후 0.7.3(2026년 12월 11일)까지의 릴리스가 나왔으며, PromptQuorum은 변경 내용을 확인하지 않았습니다.',
           '**설치 파일 서명.** macOS와 Windows 설치 파일이 공증되었는지, 코드 서명되었는지는 확인하지 않았습니다.',
         ],
       },
@@ -3314,7 +3314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '어떤 엔진으로 시작해야 합니까?',
-            a: 'README는 Kokoro를 프리셋 음성 50개를 갖추고 CPU에서 빠르게 동작하는 8,200만 파라미터의 작은 모델로, Chatterbox Multilingual을 언어 지원이 가장 넓은 모델로 설명하므로, CPU만 있는 컴퓨터라면 Kokoro가 해당합니다. 출력 품질은 비교하지 않았습니다.',
+            a: 'README는 Kokoro를 프리셋 음성 50개를 갖추고 CPU에서 빠르게 동작하는 8,200만 파라미터의 작은 모델로, Chatterbox Multilingual을 언어 지원이 가장 넓은 모델로 설명하므로, CPU만 있는 컴퓨터라면 Kokoro가 해당합니다. 출력 품질은 비교하지 않았습니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
           },
           {
             q: 'AI 에이전트가 정말 이 앱으로 말할 수 있습니까?',
@@ -3338,7 +3338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '결론',
-        content: 'Voicebox는 활발히 개발되는 MIT 라이선스 앱으로, 내 컴퓨터에서 음성을 복제하고, 음성을 생성하고, 받아쓸 수 있으며, API와 MCP 서버로 에이전트가 말하게 할 수 있습니다. 무료 로컬 앱에 대한 개인정보 선언은 강하지만 개발사의 주장이며, 마지막 태그 릴리스는 4월 것인데 코드는 10월까지 계속 바뀌었고, Linux는 소스 빌드가 필요하며, 자동 붙여 넣기는 macOS에서만 확인됩니다. 무료 로컬 음성 도구 하나를 원하고 큰 모델 여러 개를 내려받을 의향이 있는 창작자와 개발자에게 적합합니다. 검증된 음성 품질, 모델별 상업적 이용의 명확성, 매끄러운 Linux 설치가 필요한 분은 먼저 직접 써 보고 각 모델의 라이선스를 읽어 보십시오.',
+        content: 'Voicebox는 활발히 개발되는 MIT 라이선스 앱으로, 내 컴퓨터에서 음성을 복제하고, 음성을 생성하고, 받아쓸 수 있으며, API와 MCP 서버로 에이전트가 말하게 할 수 있습니다. 무료 로컬 앱에 대한 개인정보 선언은 강하지만 개발사의 주장이며, 이 리뷰는 0.5.0 버전을 다루지만 이미 더 새로운 릴리스(2026년 12월 11일의 0.7.3까지)가 나왔고, Linux는 소스 빌드가 필요하며, 자동 붙여 넣기는 macOS에서만 확인됩니다. 무료 로컬 음성 도구 하나를 원하고 큰 모델 여러 개를 내려받을 의향이 있는 창작자와 개발자에게 적합합니다. 검증된 음성 품질, 모델별 상업적 이용의 명확성, 매끄러운 Linux 설치가 필요한 분은 먼저 직접 써 보고 각 모델의 라이선스를 읽어 보십시오.',
       },
       sources: {
         id: 'sources',

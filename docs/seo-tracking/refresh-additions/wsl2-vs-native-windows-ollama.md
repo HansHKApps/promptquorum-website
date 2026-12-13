@@ -1,0 +1,259 @@
+
+## 2026-12-13 (vs origin/main)
+- Common Problems With WSL2 and Native Windows Side by Side
+- Run Ollama natively on Windows unless you specifically need a Linux-only tool alongside it. Native Windows Ollama has direct GPU access with no passthrough layer, while WSL2 adds a GPU passthrough layer and generally is not necessary for Ollama alone.
+- Most users get a simpler setup and similar speed from the native Windows build.
+- Native Windows: Windows 10 22H2 or newer, an up-to-date NVIDIA driver (minimum version in the Ollama Windows docs), no administrator rights, and at least 4 GB of disk space for the install before any models.
+- AMD Radeon on Windows: a ROCm v7 capable driver stack, or a Vulkan capable Radeon driver as the fallback.
+- WSL2 with NVIDIA: Windows 11, or Windows 10 21H2 or newer, with an up-to-date Windows NVIDIA driver and no Linux display driver inside WSL2.
+- Native Linux: NVIDIA driver 550 or newer for supported cards, or the AMD ROCm v7 driver.
+- Sources: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+- WSL2: open PowerShell as administrator, run wsl --install and restart, which installs Ubuntu by default. There is no separate GPU passthrough switch: WSL2 uses the Windows GPU driver.
+- WSL2: inside Ubuntu, run curl -fsSL https://ollama.com/install.sh | sh, then load a model and check ollama ps. If PROCESSOR shows CPU, GPU access is not working.
+- Both paths end with the same Ollama command-line interface and the same model library — the difference is entirely in the setup and the GPU access path, not in daily usage once installed.
+- <strong>On the same NVIDIA GPU, native Windows, WSL2, and native Linux generate tokens at similar speeds, because all three run the same Ollama engine on the same GPU hardware.</strong> Community comparisons mostly report differences of a few percent, with isolated reports of larger gaps in favor of
+- Published comparisons: [Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11) tested four models from 14B to 27B on one high-end NVIDIA GPU and found almost identical speed in WSL and native Windows. [NVIDIA\'s earlier CUD
+- Common Problems With WSL2 and Native Windows Side by Side
+- Port clash: Ollama listens on local port 11434 by default, so run one install at a time, or move one with the OLLAMA_HOST variable. The command wsl --shutdown stops WSL2.
+- Model folders: native Windows uses %USERPROFILE%\\.ollama\\models; the Linux install script service uses /usr/share/ollama/.ollama/models. The OLLAMA_MODELS variable changes the location.
+- Slow model loading: keep models inside the Linux filesystem of WSL2, not under /mnt/c.
+- Memory: the WSL2 virtual machine gets 50% of Windows RAM by default. Set memory= under [wsl2] in the .wslconfig file, then run wsl --shutdown.
+- GPU check: load a model and run ollama ps. The PROCESSOR column should read 100% GPU when the model fits in VRAM.
+- Sources: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/en-us/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/en-us/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- How much overhead does running Ollama under WSL2 add?
+- Usually little on an NVIDIA GPU when the model fits in VRAM: Windows Central measured almost identical speed in WSL and native Windows on a high-end NVIDIA GPU. The extra costs are the memory the WSL2 virtual machine uses and slower loading of files stored under /mnt/c. PromptQuorum has not benchmar
+- No. There is no separate GPU passthrough setting to switch on. With an up-to-date Windows GPU driver, WSL2 makes the GPU available to Linux by default, and that stays after a restart. Check with nvidia-smi on NVIDIA cards.
+- Ollama is an open-source (MIT) tool that downloads and runs open-weight language models on your own computer, with a command line and a local API on port 11434. It is available for Windows, macOS and Linux.
+- How do I install Ollama on WSL2?
+- Run wsl --install in an administrator PowerShell and restart. Open Ubuntu and run curl -fsSL https://ollama.com/install.sh | sh. Then start a model with ollama run and check with ollama ps that it runs on the GPU.
+- Do I need WSL2 to run Ollama on Windows?
+- No. Ollama has a native Windows app with NVIDIA and AMD Radeon GPU support that installs without administrator rights. Add WSL2 only if another tool needs a Linux environment.
+- Was jede Variante voraussetzt
+- Typische Probleme, wenn WSL2 und natives Windows parallel laufen
+- Führen Sie Ollama nativ unter Windows aus, es sei denn, Sie benötigen ausdrücklich ein reines Linux-Tool daneben. Natives Windows-Ollama hat direkten GPU-Zugriff ohne Passthrough-Schicht, während WSL2 eine GPU-Passthrough-Schicht hinzufügt und für Ollama allein meist nicht nötig ist.
+- Die meisten Nutzer erhalten mit der nativen Windows-Version eine einfachere Einrichtung bei ähnlicher Geschwindigkeit.
+- Was jede Variante voraussetzt
+- Natives Windows: Windows 10 22H2 oder neuer, ein aktueller NVIDIA-Treiber (Mindestversion in der Ollama-Windows-Doku), keine Administratorrechte und mindestens 4 GB Speicherplatz für die Installation, Modelle nicht eingerechnet.
+- AMD Radeon unter Windows: ein ROCm-v7-fähiger Treiber oder als Ausweichlösung ein Radeon-Treiber mit Vulkan.
+- WSL2 mit NVIDIA: Windows 11 oder Windows 10 21H2 oder neuer, ein aktueller Windows-NVIDIA-Treiber und kein Linux-Grafiktreiber in WSL2.
+- Natives Linux: NVIDIA-Treiber 550 oder neuer für unterstützte Karten oder der AMD-ROCm-v7-Treiber.
+- Quellen: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/de-de/windows/wsl/install)
+- WSL2: Öffnen Sie PowerShell als Administrator, führen Sie wsl --install aus und starten Sie neu; standardmäßig wird Ubuntu installiert. Einen eigenen Schalter für GPU-Passthrough gibt es nicht: WSL2 nutzt den Windows-GPU-Treiber.
+- WSL2: Führen Sie in Ubuntu curl -fsSL https://ollama.com/install.sh | sh aus, laden Sie dann ein Modell und prüfen Sie ollama ps. Steht unter PROCESSOR CPU, funktioniert der GPU-Zugriff nicht.
+- Beide Wege enden mit derselben Ollama-Kommandozeilenoberfläche und derselben Modellbibliothek — der Unterschied liegt vollständig in der Einrichtung und dem GPU-Zugriffspfad, nicht in der täglichen Nutzung nach der Installation.
+- <strong>Auf derselben NVIDIA-GPU erzeugen natives Windows, WSL2 und natives Linux Tokens mit ähnlicher Geschwindigkeit, weil alle drei dieselbe Ollama-Engine auf derselben GPU-Hardware nutzen.</strong> Community-Vergleiche berichten meist Unterschiede von wenigen Prozent; vereinzelt werden größere L
+- Veröffentlichte Vergleiche: [Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11) testete vier Modelle von 14B bis 27B auf einer High-End-GPU von NVIDIA und fand nahezu identische Geschwindigkeit in WSL und nativem Window
+- Typische Probleme, wenn WSL2 und natives Windows parallel laufen
+- Port-Konflikt: Ollama lauscht standardmäßig auf dem lokalen Port 11434. Betreiben Sie nur eine Installation gleichzeitig oder verlegen Sie eine über die Variable OLLAMA_HOST. Der Befehl wsl --shutdown beendet WSL2.
+- Modellordner: Natives Windows nutzt %USERPROFILE%\\.ollama\\models, der Dienst aus dem Linux-Installationsskript /usr/share/ollama/.ollama/models. Die Variable OLLAMA_MODELS ändert den Ort.
+- Langsames Laden: Speichern Sie Modelle im Linux-Dateisystem von WSL2, nicht unter /mnt/c.
+- Arbeitsspeicher: Die WSL2-VM erhält standardmäßig 50% des Windows-RAM. Setzen Sie memory= unter [wsl2] in der Datei .wslconfig und führen Sie dann wsl --shutdown aus.
+- GPU-Prüfung: Laden Sie ein Modell und führen Sie ollama ps aus. Passt das Modell in den VRAM, sollte die Spalte PROCESSOR 100% GPU zeigen.
+- Quellen: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/de-de/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/de-de/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- Wie viel Overhead verursacht Ollama unter WSL2?
+- Auf einer NVIDIA-GPU meist wenig, wenn das Modell in den VRAM passt: Windows Central maß auf einer High-End-GPU von NVIDIA nahezu identische Geschwindigkeit in WSL und nativem Windows. Zusätzliche Kosten sind der Arbeitsspeicher der WSL2-VM und langsameres Laden von Dateien unter /mnt/c. PromptQuoru
+- Nein. Es gibt keine eigene Einstellung für GPU-Passthrough, die Sie einschalten müssten. Mit einem aktuellen Windows-GPU-Treiber stellt WSL2 die GPU standardmäßig unter Linux bereit, auch nach einem Neustart. Prüfen Sie das bei NVIDIA-Karten mit nvidia-smi.
+- Ollama ist ein Open-Source-Werkzeug (MIT), das Open-Weight-Sprachmodelle auf Ihren Rechner lädt und dort ausführt, mit Kommandozeile und lokaler API auf Port 11434. Es ist für Windows, macOS und Linux verfügbar.
+- Wie installiere ich Ollama unter WSL2?
+- Führen Sie wsl --install in einer Administrator-PowerShell aus und starten Sie neu. Öffnen Sie Ubuntu und führen Sie curl -fsSL https://ollama.com/install.sh | sh aus. Starten Sie dann ein Modell mit ollama run und prüfen Sie mit ollama ps, ob es auf der GPU läuft.
+- Brauche ich WSL2, um Ollama unter Windows zu nutzen?
+- Nein. Ollama hat eine native Windows-App mit Unterstützung für NVIDIA- und AMD-Radeon-GPUs, die sich ohne Administratorrechte installieren lässt. WSL2 lohnt nur, wenn ein anderes Werkzeug eine Linux-Umgebung braucht.
+- Les prérequis de chaque configuration
+- Problèmes fréquents quand WSL2 et Windows natif cohabitent
+- Exécutez Ollama nativement sous Windows, sauf si vous avez spécifiquement besoin d\'un outil exclusivement Linux à ses côtés. Ollama natif sous Windows accède directement au GPU sans couche de passthrough, tandis que WSL2 ajoute une couche de passthrough GPU généralement inutile pour Ollama seul.
+- La plupart des utilisateurs obtiennent avec la version Windows native une installation plus simple et une vitesse comparable.
+- Les prérequis de chaque configuration
+- Windows natif : Windows 10 22H2 ou plus récent, un pilote NVIDIA récent (version minimale dans la doc Windows d\'Ollama), aucun droit administrateur et au moins 4 GB d\'espace disque pour l\'installation, hors modèles.
+- AMD Radeon sous Windows : un pilote compatible ROCm v7 ou, à défaut, un pilote Radeon compatible Vulkan.
+- WSL2 avec NVIDIA : Windows 11, ou Windows 10 21H2 ou plus récent, avec un pilote NVIDIA Windows récent et aucun pilote graphique Linux dans WSL2.
+- Linux natif : pilote NVIDIA 550 ou plus récent pour les cartes prises en charge, ou le pilote AMD ROCm v7.
+- Sources: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/fr-fr/windows/wsl/install)
+- WSL2 : ouvrez PowerShell en administrateur, exécutez wsl --install puis redémarrez ; Ubuntu est installé par défaut. Il n\'existe pas d\'interrupteur séparé pour le passthrough GPU : WSL2 utilise le pilote GPU de Windows.
+- WSL2 : dans Ubuntu, exécutez curl -fsSL https://ollama.com/install.sh | sh, chargez un modèle puis vérifiez avec ollama ps. Si PROCESSOR indique CPU, l\'accès au GPU ne fonctionne pas.
+- Les deux chemins aboutissent à la même interface en ligne de commande Ollama et à la même bibliothèque de modèles — la différence réside entièrement dans l\'installation et le chemin d\'accès au GPU, pas dans l\'usage quotidien une fois installé.
+- <strong>Sur le même GPU NVIDIA, Windows natif, WSL2 et Linux natif génèrent des tokens à des vitesses similaires, car les trois exécutent le même moteur Ollama sur le même matériel GPU.</strong> Les comparaisons de la communauté font surtout état d\'écarts de quelques pour cent, avec des écarts plus
+- Comparaisons publiées : [Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11) a testé quatre modèles de 14B à 27B sur un GPU NVIDIA haut de gamme et relevé des vitesses presque identiques sous WSL et Windows natif. [Les t
+- Problèmes fréquents quand WSL2 et Windows natif cohabitent
+- Conflit de port : Ollama écoute par défaut sur le port local 11434. Lancez une seule installation à la fois ou déplacez-en une avec la variable OLLAMA_HOST. La commande wsl --shutdown arrête WSL2.
+- Dossiers des modèles : Windows natif utilise %USERPROFILE%\\.ollama\\models, le service créé par le script Linux utilise /usr/share/ollama/.ollama/models. La variable OLLAMA_MODELS change l\'emplacement.
+- Chargement lent : conservez les modèles dans le système de fichiers Linux de WSL2, pas sous /mnt/c.
+- Mémoire : la machine virtuelle WSL2 reçoit par défaut 50% de la RAM de Windows. Définissez memory= sous [wsl2] dans le fichier .wslconfig, puis exécutez wsl --shutdown.
+- Vérification du GPU : chargez un modèle et exécutez ollama ps. La colonne PROCESSOR doit indiquer 100% GPU si le modèle tient dans la VRAM.
+- Sources: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/fr-fr/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/fr-fr/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- Quel surcoût Ollama subit-il sous WSL2 ?
+- Généralement faible sur un GPU NVIDIA quand le modèle tient dans la VRAM : Windows Central a mesuré des vitesses presque identiques sous WSL et Windows natif sur un GPU NVIDIA haut de gamme. Les coûts supplémentaires sont la mémoire utilisée par la machine virtuelle WSL2 et le chargement plus lent d
+- Non. Il n\'y a pas de réglage de passthrough GPU à activer. Avec un pilote GPU Windows récent, WSL2 met par défaut le GPU à disposition de Linux, y compris après un redémarrage. Vérifiez avec nvidia-smi sur les cartes NVIDIA.
+- Ollama est un outil open source (MIT) qui télécharge et exécute des modèles de langage à poids ouverts sur votre ordinateur, avec une ligne de commande et une API locale sur le port 11434. Il existe pour Windows, macOS et Linux.
+- Comment installer Ollama sous WSL2 ?
+- Exécutez wsl --install dans un PowerShell administrateur puis redémarrez. Ouvrez Ubuntu et exécutez curl -fsSL https://ollama.com/install.sh | sh. Lancez ensuite un modèle avec ollama run et vérifiez avec ollama ps qu\'il tourne sur le GPU.
+- Ai-je besoin de WSL2 pour utiliser Ollama sous Windows ?
+- Non. Ollama propose une application Windows native, compatible avec les GPU NVIDIA et AMD Radeon, qui s\'installe sans droits d\'administrateur. N\'ajoutez WSL2 que si un autre outil exige un environnement Linux.
+- WSL2とネイティブWindowsを併用するときのよくある問題
+- Linux専用ツールを併用する明確な必要がない限り、OllamaはネイティブWindowsで実行してください。ネイティブWindows版Ollamaはパススルー層を介さずGPUに直接アクセスできますが、WSL2はGPUパススルー層が追加され、Ollama単体では通常不要です。
+- ほとんどのユーザーは、ネイティブWindows版のほうがセットアップが簡単で、速度も同程度です。
+- ネイティブWindows：Windows 10 22H2以降、最新のNVIDIAドライバー（最低バージョンはOllamaのWindowsドキュメントに記載）。管理者権限は不要で、インストールにはモデルを除き4 GB以上の空き容量が必要です。
+- WindowsのAMD Radeon：ROCm v7対応のドライバー、または代替としてVulkan対応のRadeonドライバー。
+- NVIDIAのWSL2：Windows 11、またはWindows 10 21H2以降と最新のWindows用NVIDIAドライバー。WSL2内にLinux用ディスプレイドライバーは入れません。
+- ネイティブLinux：対応カードではNVIDIAドライバー550以降、AMDはROCm v7ドライバー。
+- 出典: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/ja-jp/windows/wsl/install)
+- WSL2：管理者としてPowerShellを開き、wsl --installを実行して再起動します。既定ではUbuntuがインストールされます。GPUパススルー専用のスイッチはなく、WSL2はWindowsのGPUドライバーを使います。
+- WSL2：Ubuntu内でcurl -fsSL https://ollama.com/install.sh | shを実行し、モデルを読み込んでollama psで確認します。PROCESSOR欄がCPUなら、GPUが使えていません。
+- どちらの方法でも、最終的には同じOllamaコマンドラインインターフェースと同じモデルライブラリに行き着きます — 違いはセットアップとGPUアクセス経路にのみあり、インストール後の日常的な使い方には違いはありません。
+- <strong>同じNVIDIA GPUでは、ネイティブWindows・WSL2・ネイティブLinuxのトークン生成速度は似ています。3つとも同じOllamaエンジンを同じGPUハードウェア上で動かすためです。</strong>コミュニティの比較では差は数％程度とする報告が中心で、ネイティブLinuxのほうが大きく速いという個別の報告もあります。PromptQuorumはこれらの環境を実測していないため、数値はあくまで目安とし、ご自身のマシンで測定してください。
+- 公開されている比較：[Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11)は14B〜27Bの4モデルをハイエンドのNVIDIA GPU 1枚で試し、WSLとネイティブWindowsの速度はほぼ同じと報告しています。[NVIDIAが以前公開したWSL2のCUDAテスト](https://developer.nvidia.com/blog/leveling-up-cuda-performan
+- WSL2とネイティブWindowsを併用するときのよくある問題
+- ポートの競合：Ollamaは既定でローカルのポート11434で待ち受けます。一度に動かすのは片方にするか、OLLAMA_HOST変数でポートを変えてください。wsl --shutdownでWSL2を停止できます。
+- モデルの保存先：ネイティブWindowsは%USERPROFILE%\\.ollama\\models、Linuxのインストールスクリプトで作られるサービスは/usr/share/ollama/.ollama/modelsです。OLLAMA_MODELS変数で変更できます。
+- 読み込みが遅い場合：モデルは/mnt/c配下ではなく、WSL2のLinuxファイルシステムに置いてください。
+- メモリ：WSL2の仮想マシンには、既定でWindowsのRAMの50%が割り当てられます。.wslconfigファイルの[wsl2]にmemory=を指定し、wsl --shutdownを実行します。
+- GPUの確認：モデルを読み込んでollama psを実行します。モデルがVRAMに収まれば、PROCESSOR欄は100% GPUになります。
+- 出典: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/ja-jp/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- WSL2でOllamaを動かすとオーバーヘッドはどのくらいですか？
+- NVIDIA GPUでモデルがVRAMに収まる場合、通常はわずかです。Windows CentralはハイエンドのNVIDIA GPUで、WSLとネイティブWindowsの速度がほぼ同じと計測しています。追加のコストは、WSL2の仮想マシンが使うメモリと、/mnt/c配下のファイルの読み込みの遅さです。PromptQuorumは未計測のため、ご自身のマシンでeval rateを比較してください。
+- いいえ。有効にすべきGPUパススルー専用の設定はありません。最新のWindows用GPUドライバーがあれば、WSL2は既定でGPUをLinuxから使えるようにし、再起動後もそのままです。NVIDIAカードはnvidia-smiで確認できます。
+- Ollamaは、オープンウェイトの言語モデルを自分のPCにダウンロードして実行するオープンソース（MIT）のツールです。コマンドラインと、ポート11434のローカルAPIを備え、Windows・macOS・Linuxで使えます。
+- 管理者のPowerShellでwsl --installを実行して再起動します。Ubuntuを開き、curl -fsSL https://ollama.com/install.sh | shを実行します。その後ollama runでモデルを起動し、ollama psでGPUで動いていることを確認します。
+- WindowsでOllamaを使うのにWSL2は必要ですか？
+- いいえ。OllamaにはNVIDIAとAMD RadeonのGPUに対応したネイティブWindowsアプリがあり、管理者権限なしでインストールできます。WSL2は、ほかのツールがLinux環境を必要とする場合にだけ追加してください。
+- WSL2 与原生 Windows 并存时的常见问题
+- 除非你确实需要在 Ollama 旁运行仅支持 Linux 的工具,否则应在原生 Windows 上运行 Ollama。原生 Windows 版 Ollama 无需直通层即可直接访问 GPU,而 WSL2 多了一层 GPU 直通,单独运行 Ollama 通常并不需要。
+- 大多数用户使用原生 Windows 版，设置更简单，速度也相近。
+- 原生 Windows：Windows 10 22H2 或更新版本，较新的 NVIDIA 驱动（最低版本见 Ollama 的 Windows 文档），无需管理员权限，安装至少需要 4 GB 磁盘空间（不含模型）。
+- Windows 上的 AMD Radeon：支持 ROCm v7 的驱动，或作为备选的支持 Vulkan 的 Radeon 驱动。
+- NVIDIA 的 WSL2：Windows 11，或 Windows 10 21H2 及更新版本，安装较新的 Windows 版 NVIDIA 驱动，WSL2 内不安装 Linux 显示驱动。
+- 原生 Linux：受支持的显卡需要 NVIDIA 驱动 550 或更新版本，AMD 需要 ROCm v7 驱动。
+- 来源: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/zh-cn/windows/wsl/install)
+- WSL2：以管理员身份打开 PowerShell，运行 wsl --install 后重启，默认安装 Ubuntu。没有单独的 GPU 直通开关：WSL2 使用 Windows 的 GPU 驱动。
+- WSL2：在 Ubuntu 中运行 curl -fsSL https://ollama.com/install.sh | sh，然后加载模型并用 ollama ps 检查。如果 PROCESSOR 显示 CPU，说明 GPU 访问没有生效。
+- 两种方式最终都会得到相同的 Ollama 命令行界面和相同的模型库 — 区别完全在于设置过程和 GPU 访问路径,而不是安装完成后的日常使用方式。
+- <strong>在同一块 NVIDIA GPU 上，原生 Windows、WSL2 和原生 Linux 的 token 生成速度相近，因为三者都在同样的 GPU 硬件上运行同一个 Ollama 引擎。</strong>社区对比多数报告差距在几个百分点以内，也有个别报告称原生 Linux 明显更快。PromptQuorum 没有对这些配置做过基准测试，请将所有数字仅作参考，并在自己的机器上实测。
+- 已公开的对比：[Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11) 在一块高端 NVIDIA GPU 上测试了 14B 到 27B 的四个模型，发现 WSL 与原生 Windows 速度几乎相同。[NVIDIA 早先的 WSL2 CUDA 测试](https://developer.nvidia.com/blog/leveling-up-cuda-performance-on-wsl2
+- WSL2 与原生 Windows 并存时的常见问题
+- 端口冲突：Ollama 默认监听本地端口 11434。请同一时间只运行一个安装，或用 OLLAMA_HOST 变量改掉其中一个。命令 wsl --shutdown 可停止 WSL2。
+- 模型目录：原生 Windows 使用 %USERPROFILE%\\.ollama\\models，Linux 安装脚本创建的服务使用 /usr/share/ollama/.ollama/models。可用 OLLAMA_MODELS 变量更改位置。
+- 加载慢：把模型放在 WSL2 的 Linux 文件系统中，不要放在 /mnt/c 下。
+- 内存：WSL2 虚拟机默认分得 Windows 内存的 50%。在 .wslconfig 文件的 [wsl2] 下设置 memory=，然后运行 wsl --shutdown。
+- GPU 检查：加载模型后运行 ollama ps。模型能装进显存时，PROCESSOR 列应显示 100% GPU。
+- 来源: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/zh-cn/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/zh-cn/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- 在 WSL2 中运行 Ollama 会增加多少开销？
+- 在 NVIDIA GPU 上且模型能装进显存时通常很小：Windows Central 在高端 NVIDIA GPU 上测得 WSL 与原生 Windows 速度几乎相同。额外代价是 WSL2 虚拟机占用的内存，以及 /mnt/c 下文件加载较慢。PromptQuorum 没有实测过，请在自己的机器上比较 eval rate。
+- 不需要。没有需要单独开启的 GPU 直通设置。只要 Windows 端的 GPU 驱动较新，WSL2 默认就让 Linux 可以使用 GPU，重启后依然如此。NVIDIA 显卡可用 nvidia-smi 检查。
+- Ollama 是一款开源（MIT）工具，可把开放权重的语言模型下载到你自己的电脑上运行，提供命令行和端口 11434 上的本地 API，支持 Windows、macOS 和 Linux。
+- 在管理员 PowerShell 中运行 wsl --install 并重启。打开 Ubuntu，运行 curl -fsSL https://ollama.com/install.sh | sh。然后用 ollama run 启动模型，并用 ollama ps 确认它在 GPU 上运行。
+- 在 Windows 上使用 Ollama 需要 WSL2 吗？
+- 不需要。Ollama 提供支持 NVIDIA 和 AMD Radeon 显卡的原生 Windows 应用，无需管理员权限即可安装。只有当其他工具需要 Linux 环境时才添加 WSL2。
+- Requisitos de cada configuración
+- Problemas frecuentes al tener WSL2 y Windows nativo a la vez
+- Ejecuta Ollama de forma nativa en Windows a menos que necesites específicamente una herramienta exclusiva de Linux junto a él. Ollama nativo en Windows tiene acceso directo a la GPU sin capa de passthrough, mientras que WSL2 añade una capa de passthrough de GPU que generalmente no es necesario solo 
+- La mayoría de los usuarios obtiene con la versión nativa de Windows una configuración más sencilla y una velocidad similar.
+- Requisitos de cada configuración
+- Windows nativo: Windows 10 22H2 o posterior, un controlador NVIDIA actualizado (versión mínima en la documentación de Ollama para Windows), sin permisos de administrador y al menos 4 GB de disco para la instalación, sin contar modelos.
+- AMD Radeon en Windows: un controlador compatible con ROCm v7 o, como alternativa, un controlador Radeon con Vulkan.
+- WSL2 con NVIDIA: Windows 11, o Windows 10 21H2 o posterior, con un controlador NVIDIA de Windows actual y sin controlador gráfico de Linux dentro de WSL2.
+- Linux nativo: controlador NVIDIA 550 o posterior para las tarjetas compatibles, o el controlador AMD ROCm v7.
+- Fuentes: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/es-es/windows/wsl/install)
+- WSL2: abre PowerShell como administrador, ejecuta wsl --install y reinicia; por defecto se instala Ubuntu. No hay un interruptor aparte para el passthrough de GPU: WSL2 usa el controlador de GPU de Windows.
+- WSL2: dentro de Ubuntu ejecuta curl -fsSL https://ollama.com/install.sh | sh, carga un modelo y compruébalo con ollama ps. Si PROCESSOR muestra CPU, el acceso a la GPU no funciona.
+- Ambos caminos terminan con la misma interfaz de línea de comandos de Ollama y la misma biblioteca de modelos — la diferencia está completamente en la configuración y en la ruta de acceso a la GPU, no en el uso diario una vez instalado.
+- <strong>Con la misma GPU NVIDIA, Windows nativo, WSL2 y Linux nativo generan tokens a velocidades similares, porque los tres ejecutan el mismo motor de Ollama sobre el mismo hardware de GPU.</strong> Las comparaciones de la comunidad señalan sobre todo diferencias de unos pocos puntos porcentuales, 
+- Comparaciones publicadas: [Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11) probó cuatro modelos de 14B a 27B en una GPU NVIDIA de gama alta y halló una velocidad casi idéntica en WSL y en Windows nativo. [Las pruebas
+- Problemas frecuentes al tener WSL2 y Windows nativo a la vez
+- Conflicto de puerto: Ollama escucha en el puerto local 11434 de forma predeterminada. Ejecuta una sola instalación a la vez o cambia una con la variable OLLAMA_HOST. El comando wsl --shutdown detiene WSL2.
+- Carpetas de modelos: Windows nativo usa %USERPROFILE%\\.ollama\\models; el servicio del script de instalación de Linux usa /usr/share/ollama/.ollama/models. La variable OLLAMA_MODELS cambia la ubicación.
+- Carga lenta: guarda los modelos en el sistema de archivos Linux de WSL2, no en /mnt/c.
+- Memoria: la máquina virtual de WSL2 recibe por defecto el 50% de la RAM de Windows. Define memory= bajo [wsl2] en el archivo .wslconfig y ejecuta wsl --shutdown.
+- Comprobación de GPU: carga un modelo y ejecuta ollama ps. La columna PROCESSOR debe mostrar 100% GPU si el modelo cabe en la VRAM.
+- Fuentes: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/es-es/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/es-es/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- ¿Cuánta sobrecarga añade ejecutar Ollama en WSL2?
+- Normalmente poca en una GPU NVIDIA cuando el modelo cabe en la VRAM: Windows Central midió una velocidad casi idéntica en WSL y en Windows nativo con una GPU NVIDIA de gama alta. Los costes extra son la memoria que usa la máquina virtual de WSL2 y la carga más lenta de archivos guardados en /mnt/c. 
+- No. No hay un ajuste aparte de passthrough de GPU que activar. Con un controlador de GPU de Windows actual, WSL2 pone la GPU a disposición de Linux por defecto, también tras reiniciar. En tarjetas NVIDIA, compruébalo con nvidia-smi.
+- Ollama es una herramienta de código abierto (MIT) que descarga y ejecuta modelos de lenguaje de pesos abiertos en tu propio equipo, con línea de comandos y una API local en el puerto 11434. Está disponible para Windows, macOS y Linux.
+- ¿Cómo instalo Ollama en WSL2?
+- Ejecuta wsl --install en un PowerShell de administrador y reinicia. Abre Ubuntu y ejecuta curl -fsSL https://ollama.com/install.sh | sh. Después inicia un modelo con ollama run y comprueba con ollama ps que usa la GPU.
+- ¿Necesito WSL2 para usar Ollama en Windows?
+- No. Ollama tiene una aplicación nativa para Windows, compatible con GPU NVIDIA y AMD Radeon, que se instala sin permisos de administrador. Añade WSL2 solo si otra herramienta necesita un entorno Linux.
+- O que cada configuração exige
+- Problemas comuns com WSL2 e Windows nativo lado a lado
+- Execute o Ollama nativamente no Windows, a menos que você precise especificamente de uma ferramenta exclusiva do Linux junto com ele. O Ollama nativo no Windows tem acesso direto à GPU sem camada de passthrough, enquanto o WSL2 adiciona uma camada de passthrough de GPU que geralmente não é necessári
+- A maioria dos usuários tem com a versão nativa do Windows uma configuração mais simples e velocidade parecida.
+- O que cada configuração exige
+- Windows nativo: Windows 10 22H2 ou mais recente, um driver NVIDIA atualizado (versão mínima na documentação do Ollama para Windows), sem direitos de administrador e pelo menos 4 GB de disco para a instalação, sem contar os modelos.
+- AMD Radeon no Windows: um driver compatível com ROCm v7 ou, como alternativa, um driver Radeon com Vulkan.
+- WSL2 com NVIDIA: Windows 11, ou Windows 10 21H2 ou mais recente, com driver NVIDIA do Windows atual e sem driver gráfico Linux dentro do WSL2.
+- Linux nativo: driver NVIDIA 550 ou mais recente nas placas compatíveis, ou o driver AMD ROCm v7.
+- Fontes: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/pt-br/windows/wsl/install)
+- WSL2: abra o PowerShell como administrador, execute wsl --install e reinicie; por padrão é instalado o Ubuntu. Não existe uma chave separada para o passthrough de GPU: o WSL2 usa o driver de GPU do Windows.
+- WSL2: dentro do Ubuntu, execute curl -fsSL https://ollama.com/install.sh | sh, carregue um modelo e confira com ollama ps. Se PROCESSOR mostrar CPU, o acesso à GPU não está funcionando.
+- Ambos os caminhos terminam com a mesma interface de linha de comando do Ollama e a mesma biblioteca de modelos — a diferença está inteiramente na configuração e no caminho de acesso à GPU, não no uso diário depois de instalado.
+- <strong>Na mesma GPU NVIDIA, Windows nativo, WSL2 e Linux nativo geram tokens em velocidades semelhantes, porque os três executam o mesmo mecanismo do Ollama no mesmo hardware de GPU.</strong> Comparações da comunidade relatam, em geral, diferenças de poucos pontos percentuais, com relatos isolados 
+- Comparações publicadas: o [Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11) testou quatro modelos de 14B a 27B em uma GPU NVIDIA topo de linha e viu velocidade quase idêntica no WSL e no Windows nativo. [Testes anteri
+- Problemas comuns com WSL2 e Windows nativo lado a lado
+- Conflito de porta: o Ollama escuta na porta local 11434 por padrão. Rode uma instalação por vez ou mude uma delas com a variável OLLAMA_HOST. O comando wsl --shutdown encerra o WSL2.
+- Pastas de modelos: o Windows nativo usa %USERPROFILE%\\.ollama\\models; o serviço criado pelo script de instalação do Linux usa /usr/share/ollama/.ollama/models. A variável OLLAMA_MODELS muda o local.
+- Carregamento lento: mantenha os modelos no sistema de arquivos Linux do WSL2, não em /mnt/c.
+- Memória: a máquina virtual do WSL2 recebe por padrão 50% da RAM do Windows. Defina memory= em [wsl2] no arquivo .wslconfig e execute wsl --shutdown.
+- Verificação da GPU: carregue um modelo e execute ollama ps. A coluna PROCESSOR deve mostrar 100% GPU quando o modelo cabe na VRAM.
+- Fontes: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/pt-br/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/pt-br/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- Quanta sobrecarga o WSL2 adiciona ao rodar o Ollama?
+- Em geral pouca em uma GPU NVIDIA quando o modelo cabe na VRAM: o Windows Central mediu velocidade quase idêntica no WSL e no Windows nativo com uma GPU NVIDIA topo de linha. Os custos extras são a memória usada pela máquina virtual do WSL2 e o carregamento mais lento de arquivos em /mnt/c. A PromptQ
+- Não. Não há um ajuste separado de passthrough de GPU para ativar. Com um driver de GPU do Windows atual, o WSL2 disponibiliza a GPU para o Linux por padrão, inclusive após reiniciar. Em placas NVIDIA, confira com nvidia-smi.
+- O Ollama é uma ferramenta de código aberto (MIT) que baixa e executa modelos de linguagem de pesos abertos no seu próprio computador, com linha de comando e uma API local na porta 11434. Está disponível para Windows, macOS e Linux.
+- Como instalar o Ollama no WSL2?
+- Execute wsl --install em um PowerShell de administrador e reinicie. Abra o Ubuntu e execute curl -fsSL https://ollama.com/install.sh | sh. Depois inicie um modelo com ollama run e confirme com ollama ps que ele usa a GPU.
+- Preciso do WSL2 para usar o Ollama no Windows?
+- Não. O Ollama tem um aplicativo nativo para Windows, com suporte a GPUs NVIDIA e AMD Radeon, que se instala sem direitos de administrador. Adicione o WSL2 só se outra ferramenta precisar de um ambiente Linux.
+- مشكلات شائعة عند وجود WSL2 وWindows الأصلي معًا
+- شغّل Ollama بشكل أصلي على Windows ما لم تكن بحاجة تحديداً إلى أداة تعمل فقط على Linux إلى جانبه. يتمتع Ollama الأصلي على Windows بوصول مباشر إلى معالج الرسومات بدون طبقة تمرير، بينما يضيف WSL2 طبقة تمرير لمعالج الرسومات وهي غير ضرورية عموماً لتشغيل Ollama وحده.
+- يحصل معظم المستخدمين من نسخة Windows الأصلية على إعداد أبسط وسرعة متقاربة.
+- Windows الأصلي: ‏Windows 10 22H2 أو أحدث، وتعريف NVIDIA حديث (أدنى إصدار مذكور في وثائق Ollama لنظام Windows)، دون صلاحيات المسؤول، ومساحة لا تقل عن 4 GB للتثبيت دون احتساب النماذج.
+- بطاقات AMD Radeon على Windows: تعريف يدعم ROCm v7، أو تعريف Radeon يدعم Vulkan كبديل.
+- WSL2 مع NVIDIA: ‏Windows 11 أو Windows 10 21H2 فما أحدث، مع تعريف NVIDIA حديث على Windows ودون تعريف عرض Linux داخل WSL2.
+- Linux الأصلي: تعريف NVIDIA بالإصدار 550 أو أحدث للبطاقات المدعومة، أو تعريف AMD ROCm v7.
+- المصادر: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/ar-sa/windows/wsl/install)
+- WSL2: افتح PowerShell بصلاحيات المسؤول وشغّل wsl --install ثم أعد التشغيل، ويُثبَّت Ubuntu افتراضيًا. لا يوجد مفتاح منفصل لتمرير GPU: يستخدم WSL2 تعريف GPU الخاص بـ Windows.
+- WSL2: داخل Ubuntu شغّل curl -fsSL https://ollama.com/install.sh | sh، ثم حمّل نموذجًا وتحقق بالأمر ollama ps. إذا أظهر PROCESSOR القيمة CPU فالوصول إلى GPU لا يعمل.
+- ينتهي كلا المسارين بنفس واجهة سطر أوامر Ollama ونفس مكتبة النماذج — يكمن الفرق بالكامل في الإعداد ومسار الوصول إلى معالج الرسومات، وليس في الاستخدام اليومي بعد التثبيت.
+- <strong>على بطاقة NVIDIA نفسها، يولّد Windows الأصلي وWSL2 وLinux الأصلي الرموز بسرعات متشابهة، لأن الثلاثة يشغّلون محرك Ollama نفسه على عتاد GPU نفسه.</strong> تشير مقارنات المجتمع في معظمها إلى فروق بضع نقاط مئوية، مع تقارير فردية عن فروق أكبر لصالح Linux الأصلي. لم تُجرِ PromptQuorum قياسات لهذه 
+- مقارنات منشورة: اختبر [Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11) أربعة نماذج من 14B إلى 27B على بطاقة NVIDIA من الفئة العليا ووجد سرعة شبه متطابقة بين WSL وWindows الأصلي. أما [اختبارات NVIDIA السابقة لـ CUDA ع
+- مشكلات شائعة عند وجود WSL2 وWindows الأصلي معًا
+- تعارض المنفذ: يستمع Ollama افتراضيًا على المنفذ المحلي 11434، فشغّل تثبيتًا واحدًا في كل مرة أو انقل أحدهما بالمتغير OLLAMA_HOST. يوقف الأمر wsl --shutdown تشغيل WSL2.
+- مجلدات النماذج: يستخدم Windows الأصلي المسار %USERPROFILE%\\.ollama\\models، وتستخدم خدمة سكربت التثبيت على Linux المسار /usr/share/ollama/.ollama/models. ويغيّر المتغير OLLAMA_MODELS الموقع.
+- بطء التحميل: احفظ النماذج داخل نظام ملفات Linux في WSL2 لا تحت /mnt/c.
+- الذاكرة: تحصل آلة WSL2 الافتراضية على 50% من ذاكرة Windows افتراضيًا. اضبط memory= تحت [wsl2] في ملف .wslconfig ثم شغّل wsl --shutdown.
+- فحص GPU: حمّل نموذجًا وشغّل ollama ps. يجب أن يُظهر العمود PROCESSOR القيمة 100% GPU عندما يتسع النموذج في VRAM.
+- المصادر: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/ar-sa/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/ar-sa/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- ما مقدار العبء الإضافي لتشغيل Ollama داخل WSL2؟
+- عادةً قليل على بطاقة NVIDIA عندما يتسع النموذج في VRAM: فقد قاس Windows Central سرعة شبه متطابقة بين WSL وWindows الأصلي على بطاقة NVIDIA من الفئة العليا. التكلفة الإضافية هي الذاكرة التي تستهلكها آلة WSL2 الافتراضية وبطء تحميل الملفات الموجودة تحت /mnt/c. لم تقِس PromptQuorum ذلك، فقارن eval rate ع
+- لا. لا يوجد إعداد منفصل لتمرير GPU عليك تفعيله. مع تعريف GPU حديث على Windows يتيح WSL2 البطاقة لـ Linux افتراضيًا، ويبقى ذلك بعد إعادة التشغيل. تحقق على بطاقات NVIDIA بالأمر nvidia-smi.
+- Ollama أداة مفتوحة المصدر (MIT) تنزّل نماذج لغوية مفتوحة الأوزان وتشغّلها على حاسوبك، مع سطر أوامر وواجهة برمجية محلية على المنفذ 11434. وهي متاحة لأنظمة Windows وmacOS وLinux.
+- كيف أثبّت Ollama على WSL2؟
+- شغّل wsl --install في PowerShell بصلاحيات المسؤول ثم أعد التشغيل. افتح Ubuntu وشغّل curl -fsSL https://ollama.com/install.sh | sh. بعد ذلك ابدأ نموذجًا بالأمر ollama run وتأكد بالأمر ollama ps من أنه يعمل على GPU.
+- هل أحتاج إلى WSL2 لاستخدام Ollama على Windows؟
+- لا. يوفّر Ollama تطبيقًا أصليًا لـ Windows يدعم بطاقات NVIDIA وAMD Radeon ويُثبَّت دون صلاحيات المسؤول. أضف WSL2 فقط إذا احتاجت أداة أخرى إلى بيئة Linux.
+- WSL2와 네이티브 Windows를 함께 쓸 때 흔한 문제
+- 특별히 Ollama와 함께 Linux 전용 도구가 필요한 경우가 아니라면 Ollama를 네이티브 Windows에서 실행하십시오. 네이티브 Windows용 Ollama는 패스스루 계층 없이 GPU에 직접 접근하는 반면, WSL2는 GPU 패스스루 계층을 추가하며 Ollama만 사용할 경우 일반적으로 필요하지 않습니다.
+- 대부분의 사용자는 네이티브 Windows 빌드에서 더 간단한 설정과 비슷한 속도를 얻습니다.
+- 네이티브 Windows: Windows 10 22H2 이상, 최신 NVIDIA 드라이버가 필요합니다(최소 버전은 Ollama Windows 문서 참조). 관리자 권한은 필요 없으며 설치에는 모델을 제외하고 4 GB 이상의 디스크 공간이 필요합니다.
+- Windows의 AMD Radeon: ROCm v7 지원 드라이버가 필요하며, 대안으로 Vulkan을 지원하는 Radeon 드라이버를 쓸 수 있습니다.
+- NVIDIA를 쓰는 WSL2: Windows 11 또는 Windows 10 21H2 이상과 최신 Windows용 NVIDIA 드라이버가 필요합니다. WSL2 안에는 Linux 디스플레이 드라이버를 설치하지 않습니다.
+- 네이티브 Linux: 지원되는 카드에는 NVIDIA 드라이버 550 이상, AMD에는 ROCm v7 드라이버가 필요합니다.
+- 출처: [Ollama Windows](https://docs.ollama.com/windows), [Ollama GPU](https://docs.ollama.com/gpu), [NVIDIA CUDA on WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html), [Microsoft WSL](https://learn.microsoft.com/ko-kr/windows/wsl/install)
+- WSL2: 관리자 권한으로 PowerShell을 열고 wsl --install을 실행한 뒤 재시작하면 기본적으로 Ubuntu가 설치됩니다. 별도의 GPU 패스스루 스위치는 없으며 WSL2는 Windows GPU 드라이버를 사용합니다.
+- WSL2: Ubuntu 안에서 curl -fsSL https://ollama.com/install.sh | sh를 실행한 다음 모델을 로드하고 ollama ps로 확인하십시오. PROCESSOR에 CPU가 표시되면 GPU를 사용하지 못하는 상태입니다.
+- 두 경로 모두 결국 동일한 Ollama 명령줄 인터페이스와 동일한 모델 라이브러리로 귀결됩니다 — 차이는 오로지 설정 과정과 GPU 접근 경로에만 있으며, 설치 후 일상적인 사용에는 차이가 없습니다.
+- <strong>같은 NVIDIA GPU에서는 네이티브 Windows, WSL2, 네이티브 Linux의 토큰 생성 속도가 비슷합니다. 세 환경 모두 같은 GPU 하드웨어에서 같은 Ollama 엔진을 실행하기 때문입니다.</strong> 커뮤니티 비교는 대부분 몇 퍼센트 수준의 차이를 보고하며, 네이티브 Linux가 더 크게 앞선다는 개별 보고도 있습니다. PromptQuorum은 이 구성들을 직접 벤치마크하지 않았으므로 모든 수치는 참고용으로만 보고 직접 측정해 보세요.
+- 공개된 비교: [Windows Central](https://www.windowscentral.com/artificial-intelligence/ollama-on-wsl-works-just-as-well-as-natively-on-windows-11)은 고급 NVIDIA GPU 한 대에서 14B~27B 모델 네 개를 시험해 WSL과 네이티브 Windows의 속도가 거의 같다고 보고했습니다. [NVIDIA의 이전 WSL2 CUDA 테스트](https://developer.nvidia.com/blog/leveling-up-cuda-pe
+- WSL2와 네이티브 Windows를 함께 쓸 때 흔한 문제
+- 포트 충돌: Ollama는 기본적으로 로컬 11434 포트에서 대기합니다. 한 번에 하나의 설치만 실행하거나 OLLAMA_HOST 변수로 한쪽을 바꾸십시오. wsl --shutdown 명령은 WSL2를 종료합니다.
+- 모델 폴더: 네이티브 Windows는 %USERPROFILE%\\.ollama\\models, Linux 설치 스크립트로 만든 서비스는 /usr/share/ollama/.ollama/models를 사용합니다. OLLAMA_MODELS 변수로 위치를 바꿀 수 있습니다.
+- 로딩이 느릴 때: 모델은 /mnt/c가 아니라 WSL2의 Linux 파일 시스템에 두십시오.
+- 메모리: WSL2 가상 머신은 기본적으로 Windows RAM의 50%를 받습니다. .wslconfig 파일의 [wsl2] 아래에 memory=를 설정한 뒤 wsl --shutdown을 실행하십시오.
+- GPU 확인: 모델을 로드하고 ollama ps를 실행하십시오. 모델이 VRAM에 들어가면 PROCESSOR 열에 100% GPU가 표시되어야 합니다.
+- 출처: [Ollama FAQ](https://docs.ollama.com/faq), [Microsoft .wslconfig](https://learn.microsoft.com/ko-kr/windows/wsl/wsl-config), [Microsoft WSL filesystems](https://learn.microsoft.com/ko-kr/windows/wsl/filesystems), [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
+- WSL2에서 Ollama를 실행하면 오버헤드가 얼마나 됩니까?
+- NVIDIA GPU에서 모델이 VRAM에 들어가면 대개 작습니다. Windows Central은 고급 NVIDIA GPU에서 WSL과 네이티브 Windows의 속도가 거의 같다고 측정했습니다. 추가 비용은 WSL2 가상 머신이 쓰는 메모리와 /mnt/c 아래 파일의 느린 로딩입니다. PromptQuorum은 직접 측정하지 않았으므로 사용 중인 PC에서 eval rate를 비교해 보십시오.
+- 아닙니다. 따로 켜야 하는 GPU 패스스루 설정은 없습니다. 최신 Windows GPU 드라이버가 있으면 WSL2는 기본적으로 Linux에서 GPU를 쓸 수 있게 하며 재시작 후에도 유지됩니다. NVIDIA 카드는 nvidia-smi로 확인하십시오.
+- Ollama는 오픈 웨이트 언어 모델을 내 컴퓨터에 내려받아 실행하는 오픈 소스(MIT) 도구입니다. 명령줄과 11434 포트의 로컬 API를 제공하며 Windows, macOS, Linux에서 사용할 수 있습니다.
+- 관리자 PowerShell에서 wsl --install을 실행하고 재시작합니다. Ubuntu를 열고 curl -fsSL https://ollama.com/install.sh | sh를 실행합니다. 그다음 ollama run으로 모델을 시작하고 ollama ps로 GPU에서 실행되는지 확인합니다.
+- Windows에서 Ollama를 쓰려면 WSL2가 필요합니까?
+- 아닙니다. Ollama에는 NVIDIA와 AMD Radeon GPU를 지원하는 네이티브 Windows 앱이 있으며 관리자 권한 없이 설치됩니다. 다른 도구에 Linux 환경이 필요할 때만 WSL2를 추가하십시오.

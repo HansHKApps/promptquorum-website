@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '13 min read',
     primaryTerm: 'LLM evaluation tool',
     targetKeywords: [
@@ -298,21 +298,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'This section is general information, not legal advice. Check your lawful basis, processor agreements and transfer rules with your data protection officer or a qualified lawyer.' }],
         title: 'Evaluation tooling in the EU, Japan and China',
-        content: 'Eval datasets are usually built from production traffic, which makes them some of the most sensitive data in an LLM stack. That turns the hosted-versus-local choice into a compliance question in three major markets.',
-        subsections: [
-          {
-            title: 'European Union',
-            content: 'An eval dataset pulled from production logs contains whatever your users typed, which under the GDPR is processing like any other, and sending it to a US-hosted platform is a transfer within the meaning of Articles 44 to 49 unless the vendor\'s terms say otherwise. You need an Article 28 processor agreement with Braintrust or Weights & Biases if you use them. The EU AI Act also matters here in a way that favours evaluation generally: for systems in scope, being able to show you tested before deployment is part of the obligation rather than a nicety, and the Digital Omnibus deferred the Annex III high-risk duties to 2 December 2027 without removing them. Promptfoo running locally sidesteps the transfer question because the dataset never leaves.',
-          },
-          {
-            title: 'Japan',
-            content: 'METI\'s AI governance programme pushes firms towards auditable evidence that a system was tested before release, and eval runs are exactly that evidence when they are stored where you control them. A Promptfoo config committed to version control alongside its results is an audit artefact in a way that a hosted dashboard is not, because you can reproduce it from the repository years later. If you use a hosted platform instead, check retention: Braintrust\'s free tier keeps data 14 days, which is shorter than most audit expectations.',
-          },
-          {
-            title: 'China',
-            content: 'Under the Data Security Law (数据安全法) and the CAC\'s cross-border transfer rules, uploading an eval dataset built from mainland user traffic to a foreign platform is the compliance problem, not the evaluation itself. Deployments serving mainland teams generally need the eval to run on domestic infrastructure. Promptfoo is the only one of the three that does this by default, which makes it the practical choice regardless of feature preference — see [running local LLMs in China](/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Eval datasets are usually built from production traffic, which makes them some of the most sensitive data in an LLM stack. That turns the hosted-versus-local choice into a compliance question in three major markets.',
+          '### European Union',
+          'An eval dataset pulled from production logs contains whatever your users typed, which under the GDPR is processing like any other, and sending it to a US-hosted platform is a transfer within the meaning of Articles 44 to 49 unless the vendor\'s terms say otherwise. You need an Article 28 processor agreement with Braintrust or Weights & Biases if you use them. The EU AI Act also matters here in a way that favours evaluation generally: for systems in scope, being able to show you tested before deployment is part of the obligation rather than a nicety, and the Digital Omnibus deferred the Annex III high-risk duties to 2 December 2027 without removing them. Promptfoo running locally sidesteps the transfer question as long as the models it calls also run locally.',
+          '### Japan',
+          'METI\'s AI governance programme pushes firms towards auditable evidence that a system was tested before release, and eval runs are exactly that evidence when they are stored where you control them. A Promptfoo config committed to version control alongside its results is an audit artefact in a way that a hosted dashboard is not, because you can reproduce it from the repository years later. If you use a hosted platform instead, check retention: Braintrust\'s free tier keeps data 14 days, which is shorter than most audit expectations.',
+          '### China',
+          'Under the Data Security Law (数据安全法) and the CAC\'s cross-border transfer rules, uploading an eval dataset built from mainland user traffic to a foreign platform is the compliance problem, not the evaluation itself. Deployments serving mainland teams generally need the eval to run on domestic infrastructure. Promptfoo is the only one of the three that does this by default, which makes it the practical choice regardless of feature preference — see [running local LLMs in China](/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Run evals locally in any market where the dataset itself is the sensitive asset. Promptfoo makes that the default; the other two make it an enterprise conversation.',
       },
@@ -382,14 +377,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Braintrust pricing', description: 'Starter, Pro and Enterprise tiers with score, data and retention limits, and the startup promotion.' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Weights & Biases pricing', description: 'Weave free, Pro and Enterprise tiers, the under-50-employees restriction and the $0.10/MB ingestion rate.' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Promptfoo repository', description: 'Star count, MIT licence, and the project\'s own description of red-teaming and vulnerability scanning.' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI: acquiring Promptfoo', description: 'OpenAI\'s own announcement, including the commitment to keep Promptfoo open source under its current licence.' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo: joining OpenAI', description: 'Promptfoo\'s own account of the acquisition.' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI acquires Promptfoo (TechCrunch)', description: 'Independent confirmation of the 9 March 2026 announcement.' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI to buy Promptfoo (CNBC)', description: 'Second independent report of the acquisition and its security framing.' },
+        items: [
+          '[Braintrust pricing](https://www.braintrust.dev/pricing) — Starter, Pro and Enterprise tiers with score, data and retention limits, and the startup promotion.',
+          '[Weights & Biases pricing](https://wandb.ai/site/pricing/) — Weave free, Pro and Enterprise tiers, the under-50-employees restriction and the $0.10/MB ingestion rate.',
+          '[Promptfoo repository](https://github.com/promptfoo/promptfoo) — Star count, MIT licence, and the project\'s own description of red-teaming and vulnerability scanning.',
+          '[OpenAI: acquiring Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — OpenAI\'s own announcement, including the commitment to keep Promptfoo open source under its current licence.',
+          '[Promptfoo: joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — Promptfoo\'s own account of the acquisition.',
+          '[OpenAI acquires Promptfoo (TechCrunch)](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/) — Independent confirmation of the 9 March 2026 announcement.',
+          '[OpenAI to buy Promptfoo (CNBC)](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html) — Second independent report of the acquisition and its security framing.',
         ],
       },
       relatedReading: {
@@ -524,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Entwicklungsteams, die LLM-Anwendungen vor dem Release testen',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '13 Min. Lesezeit',
     primaryTerm: 'LLM-Evaluationstool',
     targetKeywords: [
@@ -807,21 +802,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Dieser Abschnitt ist allgemeine Information und keine Rechtsberatung. Klären Sie Rechtsgrundlage, Auftragsverarbeitung und Übermittlungen mit Ihrem Datenschutzbeauftragten oder Ihrer Rechtsberatung.' }],
         title: 'Evaluationswerkzeuge in der EU, in Japan und in China',
-        content: 'Evaluationsdatensätze entstehen meist aus Produktionsverkehr und gehören damit zu den sensibelsten Daten im LLM-Stack. Das macht die Wahl zwischen gehostet und lokal in drei wichtigen Märkten zur Compliance-Frage.',
-        subsections: [
-          {
-            title: 'Europäische Union',
-            content: 'Ein aus Produktionsprotokollen gezogener Evaluationsdatensatz enthält, was Ihre Nutzenden getippt haben, und ist nach der DSGVO eine Verarbeitung wie jede andere; ihn an eine in den USA gehostete Plattform zu senden, ist eine Übermittlung im Sinne der Artikel 44 bis 49, sofern die Vertragsbedingungen nichts anderes vorsehen. Für Braintrust oder Weights & Biases brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28. Der EU AI Act wirkt hier zugunsten von Evaluation überhaupt: Für erfasste Systeme gehört der Nachweis, vor dem Einsatz getestet zu haben, zur Pflicht und ist keine Kür; der Digital Omnibus hat die Hochrisiko-Pflichten aus Anhang III auf den 2. Dezember 2027 verschoben, nicht aufgehoben. Lokal betriebenes Promptfoo umgeht die Übermittlungsfrage, weil der Datensatz das Haus nie verlässt.',
-          },
-          {
-            title: 'Japan',
-            content: 'Das AI-Governance-Programm des METI drängt Unternehmen zu auditierbaren Nachweisen, dass ein System vor dem Release getestet wurde, und Evaluationsläufe sind genau dieser Nachweis, wenn sie dort liegen, wo Sie sie kontrollieren. Eine in die Versionsverwaltung eingecheckte Promptfoo-Konfiguration samt Ergebnissen ist ein Prüfartefakt, wie es ein gehostetes Dashboard nicht ist, weil Sie sie Jahre später aus dem Repository reproduzieren können. Nutzen Sie stattdessen eine gehostete Plattform, prüfen Sie die Aufbewahrung: Die kostenlose Stufe von Braintrust hält Daten 14 Tage, kürzer als die meisten Prüferwartungen.',
-          },
-          {
-            title: 'China',
-            content: 'Unter dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Übermittlung besteht das Compliance-Problem darin, einen aus Festland-Nutzerverkehr gebildeten Evaluationsdatensatz auf eine ausländische Plattform zu laden, nicht in der Evaluation selbst. Bereitstellungen für Festlandteams verlangen in der Regel, dass die Auswertung auf inländischer Infrastruktur läuft. Promptfoo ist das einzige der drei, das dies standardmäßig tut, und damit unabhängig von Funktionsvorlieben die praktische Wahl — siehe [lokale LLMs in China betreiben](/de/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Evaluationsdatensätze entstehen meist aus Produktionsverkehr und gehören damit zu den sensibelsten Daten im LLM-Stack. Das macht die Wahl zwischen gehostet und lokal in drei wichtigen Märkten zur Compliance-Frage.',
+          '### Europäische Union',
+          'Ein aus Produktionsprotokollen gezogener Evaluationsdatensatz enthält, was Ihre Nutzenden getippt haben, und ist nach der DSGVO eine Verarbeitung wie jede andere; ihn an eine in den USA gehostete Plattform zu senden, ist eine Übermittlung im Sinne der Artikel 44 bis 49, sofern die Vertragsbedingungen nichts anderes vorsehen. Für Braintrust oder Weights & Biases brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28. Der EU AI Act wirkt hier zugunsten von Evaluation überhaupt: Für erfasste Systeme gehört der Nachweis, vor dem Einsatz getestet zu haben, zur Pflicht und ist keine Kür; der Digital Omnibus hat die Hochrisiko-Pflichten aus Anhang III auf den 2. Dezember 2027 verschoben, nicht aufgehoben. Lokal betriebenes Promptfoo umgeht die Übermittlungsfrage, sofern auch die aufgerufenen Modelle lokal laufen.',
+          '### Japan',
+          'Das AI-Governance-Programm des METI drängt Unternehmen zu auditierbaren Nachweisen, dass ein System vor dem Release getestet wurde, und Evaluationsläufe sind genau dieser Nachweis, wenn sie dort liegen, wo Sie sie kontrollieren. Eine in die Versionsverwaltung eingecheckte Promptfoo-Konfiguration samt Ergebnissen ist ein Prüfartefakt, wie es ein gehostetes Dashboard nicht ist, weil Sie sie Jahre später aus dem Repository reproduzieren können. Nutzen Sie stattdessen eine gehostete Plattform, prüfen Sie die Aufbewahrung: Die kostenlose Stufe von Braintrust hält Daten 14 Tage, kürzer als die meisten Prüferwartungen.',
+          '### China',
+          'Unter dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Übermittlung besteht das Compliance-Problem darin, einen aus Festland-Nutzerverkehr gebildeten Evaluationsdatensatz auf eine ausländische Plattform zu laden, nicht in der Evaluation selbst. Bereitstellungen für Festlandteams verlangen in der Regel, dass die Auswertung auf inländischer Infrastruktur läuft. Promptfoo ist das einzige der drei, das dies standardmäßig tut, und damit unabhängig von Funktionsvorlieben die praktische Wahl — siehe [lokale LLMs in China betreiben](/de/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Führen Sie Evaluationen lokal aus, wo der Datensatz selbst das schützenswerte Gut ist. Promptfoo macht das zum Standard, die anderen beiden zum Enterprise-Gespräch.',
       },
@@ -874,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Welches kann ich selbst betreiben?', a: 'Promptfoo standardmäßig, da es CLI und Bibliothek ist und dort läuft, wo Sie es starten. Braintrust bietet On-Premises- oder gehostete Bereitstellung in seinem Enterprise-Tarif. Weave bietet eine Single-Tenant-Enterprise-Option mit kundenverwalteten Schlüsseln, was eine dedizierte Instanz und kein echter Eigenbetrieb ist; klären Sie die Details, wenn Sie eine strikte On-Premises-Anforderung haben.' },
             { q: 'Haben diese Anbieter Affiliate-Programme?', a: 'Wir haben bei Braintrust, Weights & Biases und Promptfoo kein öffentliches Affiliate- oder Empfehlungsprogramm für Publisher gefunden. Weights & Biases betreibt ein Partnerprogramm, dessen öffentliche Seite jedoch Wiederverkaufs- und Integrationspartnerschaften für Beratungshäuser beschreibt und keine Vergütung pro Empfehlung. Beachten Sie außerdem, dass usebraintrust.com ein separater Talentmarktplatz ist und nichts mit braintrust.dev zu tun hat. PromptQuorum verdient an dieser Seite nichts.' },
             { q: 'Was ist der Unterschied zwischen Evaluation und Monitoring?', a: 'Evaluation lässt vor dem Release einen festen Datensatz laufen und sagt Ihnen, ob eine Änderung die Qualität verbessert oder verschlechtert hat. Monitoring beobachtet den Live-Verkehr nach dem Release und sagt Ihnen, was das System gerade tut. Diese Seite behandelt das Erste. Beides ergänzt sich, und viele Teams tun beides, doch Werkzeuge und Fragestellung unterscheiden sich.' },
-            { q: 'Ist DSGVO-konforme Evaluation mit einer US-Plattform möglich?', a: 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze ist lokal ausgeführtes Promptfoo der deutlich einfachere Weg zur Rechtskonformität.' },
+            { q: 'Ist DSGVO-konforme Evaluation mit einer US-Plattform möglich?', a: 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze kann lokal ausgeführtes Promptfoo mit lokal laufenden Modellen die Übermittlungsfrage vermeiden. Die übrigen DSGVO-Pflichten bleiben bestehen; dies ist keine Rechtsberatung.' },
             { q: 'Welches Werkzeug passt zu einem Mittelständler ohne eigenes ML-Team?', a: 'In den meisten Fällen Promptfoo auf der bestehenden CI, weil es kostenlos ist, keine Vertragsprüfung auslöst und die Testdaten das Haus nicht verlassen — was die datenschutzrechtliche Bewertung erheblich verkürzt. Braintrusts kostenlose Stufe lohnt sich zusätzlich, wenn Fachabteilungen die Ergebnisse ansehen sollen, da unbegrenzt viele Nutzende enthalten sind. Weave Pro ist mit 60 $ zwar günstig, für einen Mittelständler mit mehr als 50 Mitarbeitenden aber schlicht nicht verfügbar; kalkulieren Sie dann Enterprise oder lassen Sie es.' },
           ],
       },
@@ -893,14 +883,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Braintrust-Preise', description: 'Stufen Starter, Pro und Enterprise mit Score-, Daten- und Aufbewahrungsgrenzen sowie der Startup-Aktion.' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Preise von Weights & Biases', description: 'Weave-Stufen frei, Pro und Enterprise, die 50-Mitarbeitenden-Begrenzung und der Satz von 0,10 $/MB.' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Promptfoo-Repository', description: 'Sternzahl, MIT-Lizenz und die eigene Beschreibung von Red Teaming und Schwachstellenanalyse.' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI: Übernahme von Promptfoo', description: 'Die eigene Ankündigung von OpenAI samt Zusage, Promptfoo unter der bisherigen Lizenz quelloffen zu halten.' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo: Zusammenschluss mit OpenAI', description: 'Die Darstellung der Übernahme durch Promptfoo selbst.' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI übernimmt Promptfoo (TechCrunch)', description: 'Unabhängige Bestätigung der Ankündigung vom 9. März 2026.' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI kauft Promptfoo (CNBC)', description: 'Zweiter unabhängiger Bericht zur Übernahme und ihrer Sicherheitsausrichtung.' },
+        items: [
+          '[Braintrust-Preise](https://www.braintrust.dev/pricing) — Stufen Starter, Pro und Enterprise mit Score-, Daten- und Aufbewahrungsgrenzen sowie der Startup-Aktion.',
+          '[Preise von Weights & Biases](https://wandb.ai/site/pricing/) — Weave-Stufen frei, Pro und Enterprise, die 50-Mitarbeitenden-Begrenzung und der Satz von 0,10 $/MB.',
+          '[Promptfoo-Repository](https://github.com/promptfoo/promptfoo) — Sternzahl, MIT-Lizenz und die eigene Beschreibung von Red Teaming und Schwachstellenanalyse.',
+          '[OpenAI: Übernahme von Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — Die eigene Ankündigung von OpenAI samt Zusage, Promptfoo unter der bisherigen Lizenz quelloffen zu halten.',
+          '[Promptfoo: Zusammenschluss mit OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — Die Darstellung der Übernahme durch Promptfoo selbst.',
+          '[OpenAI übernimmt Promptfoo (TechCrunch)](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/) — Unabhängige Bestätigung der Ankündigung vom 9. März 2026.',
+          '[OpenAI kauft Promptfoo (CNBC)](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html) — Zweiter unabhängiger Bericht zur Übernahme und ihrer Sicherheitsausrichtung.',
         ],
       },
       relatedReading: {
@@ -1012,7 +1002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist DSGVO-konforme Evaluation mit einer US-Plattform möglich?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze ist lokal ausgeführtes Promptfoo der deutlich einfachere Weg zur Rechtskonformität.',
+              'text': 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze kann lokal ausgeführtes Promptfoo mit lokal laufenden Modellen die Übermittlungsfrage vermeiden. Die übrigen DSGVO-Pflichten bleiben bestehen; dies ist keine Rechtsberatung.',
             },
           },
           {
@@ -1051,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Equipos de ingeniería que prueban aplicaciones de LLM antes de publicarlas',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '13 min de lectura',
     primaryTerm: 'herramienta de evaluación de LLM',
     targetKeywords: [
@@ -1334,21 +1324,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta sección es información general, no asesoramiento jurídico. Revise la base jurídica, los contratos de encargado y las reglas de transferencia con su delegado de protección de datos o un abogado cualificado.' }],
         title: 'Herramientas de evaluación en la UE, Japón y China',
-        content: 'Los conjuntos de datos de evaluación suelen construirse a partir del tráfico de producción, lo que los convierte en algunos de los datos más sensibles de una pila de LLM. Eso transforma la elección entre alojado y local en una cuestión de cumplimiento en tres mercados importantes.',
-        subsections: [
-          {
-            title: 'Unión Europea',
-            content: 'Un conjunto de evaluación extraído de registros de producción contiene lo que sus usuarios escribieron, lo que bajo el RGPD es tratamiento como cualquier otro, y enviarlo a una plataforma alojada en Estados Unidos es una transferencia en el sentido de los artículos 44 a 49 salvo que los términos del proveedor digan otra cosa. Necesita un contrato de encargado del artículo 28 con Braintrust o Weights & Biases si los usa. El Reglamento de IA también cuenta aquí de un modo que favorece a la evaluación en general: para los sistemas dentro de su ámbito, poder demostrar que probó antes del despliegue forma parte de la obligación y no es un detalle, y el Digital Omnibus aplazó los deberes de alto riesgo del anexo III al 2 de diciembre de 2027 sin eliminarlos. Promptfoo ejecutado en local esquiva la cuestión de la transferencia porque el conjunto de datos nunca sale.',
-          },
-          {
-            title: 'Japón',
-            content: 'El programa de gobernanza de IA del METI empuja a las empresas hacia pruebas auditables de que un sistema se verificó antes de publicarlo, y las ejecuciones de evaluación son exactamente esa prueba cuando se almacenan donde usted las controla. Una configuración de Promptfoo versionada junto a sus resultados es un artefacto de auditoría como no lo es un panel alojado, porque puede reproducirla desde el repositorio años después. Si en cambio usa una plataforma alojada, revise la retención: el nivel gratuito de Braintrust conserva los datos 14 días, menos de lo que suelen esperar las auditorías.',
-          },
-          {
-            title: 'China',
-            content: 'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas, el problema de cumplimiento es subir a una plataforma extranjera un conjunto de evaluación construido con tráfico de usuarios de China continental, no la evaluación en sí. Los despliegues que dan servicio a equipos del continente suelen exigir que la evaluación se ejecute en infraestructura nacional. Promptfoo es la única de las tres que hace esto por defecto, lo que la convierte en la opción práctica al margen de preferencias de funciones: véase [ejecutar LLM locales en China](/es/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Los conjuntos de datos de evaluación suelen construirse a partir del tráfico de producción, lo que los convierte en algunos de los datos más sensibles de una pila de LLM. Eso transforma la elección entre alojado y local en una cuestión de cumplimiento en tres mercados importantes.',
+          '### Unión Europea',
+          'Un conjunto de evaluación extraído de registros de producción contiene lo que sus usuarios escribieron, lo que bajo el RGPD es tratamiento como cualquier otro, y enviarlo a una plataforma alojada en Estados Unidos es una transferencia en el sentido de los artículos 44 a 49 salvo que los términos del proveedor digan otra cosa. Necesita un contrato de encargado del artículo 28 con Braintrust o Weights & Biases si los usa. El Reglamento de IA también cuenta aquí de un modo que favorece a la evaluación en general: para los sistemas dentro de su ámbito, poder demostrar que probó antes del despliegue forma parte de la obligación y no es un detalle, y el Digital Omnibus aplazó los deberes de alto riesgo del anexo III al 2 de diciembre de 2027 sin eliminarlos. Promptfoo ejecutado en local esquiva la cuestión de la transferencia siempre que los modelos a los que llama también se ejecuten en local.',
+          '### Japón',
+          'El programa de gobernanza de IA del METI empuja a las empresas hacia pruebas auditables de que un sistema se verificó antes de publicarlo, y las ejecuciones de evaluación son exactamente esa prueba cuando se almacenan donde usted las controla. Una configuración de Promptfoo versionada junto a sus resultados es un artefacto de auditoría como no lo es un panel alojado, porque puede reproducirla desde el repositorio años después. Si en cambio usa una plataforma alojada, revise la retención: el nivel gratuito de Braintrust conserva los datos 14 días, menos de lo que suelen esperar las auditorías.',
+          '### China',
+          'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas, el problema de cumplimiento es subir a una plataforma extranjera un conjunto de evaluación construido con tráfico de usuarios de China continental, no la evaluación en sí. Los despliegues que dan servicio a equipos del continente suelen exigir que la evaluación se ejecute en infraestructura nacional. Promptfoo es la única de las tres que hace esto por defecto, lo que la convierte en la opción práctica al margen de preferencias de funciones: véase [ejecutar LLM locales en China](/es/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Ejecute las evaluaciones en local en cualquier mercado donde el propio conjunto de datos sea el activo sensible. Promptfoo lo hace por defecto; las otras dos lo convierten en una conversación Enterprise.',
       },
@@ -1419,14 +1404,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Precios de Braintrust', description: 'Niveles Starter, Pro y Enterprise con límites de puntuaciones, datos y retención, y la promoción para startups.' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Precios de Weights & Biases', description: 'Niveles gratuito, Pro y Enterprise de Weave, la restricción de menos de 50 empleados y la tarifa de 0,10 $/MB.' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Repositorio de Promptfoo', description: 'Número de estrellas, licencia MIT y la propia descripción del proyecto sobre red teaming y análisis de vulnerabilidades.' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI: adquisición de Promptfoo', description: 'El anuncio de la propia OpenAI, incluido el compromiso de mantener Promptfoo de código abierto bajo su licencia actual.' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo: se une a OpenAI', description: 'La versión de la adquisición contada por el propio Promptfoo.' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI adquiere Promptfoo (TechCrunch)', description: 'Confirmación independiente del anuncio del 9 de marzo de 2026.' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI comprará Promptfoo (CNBC)', description: 'Segundo informe independiente de la adquisición y su enfoque de seguridad.' },
+        items: [
+          '[Precios de Braintrust](https://www.braintrust.dev/pricing) — Niveles Starter, Pro y Enterprise con límites de puntuaciones, datos y retención, y la promoción para startups.',
+          '[Precios de Weights & Biases](https://wandb.ai/site/pricing/) — Niveles gratuito, Pro y Enterprise de Weave, la restricción de menos de 50 empleados y la tarifa de 0,10 $/MB.',
+          '[Repositorio de Promptfoo](https://github.com/promptfoo/promptfoo) — Número de estrellas, licencia MIT y la propia descripción del proyecto sobre red teaming y análisis de vulnerabilidades.',
+          '[OpenAI: adquisición de Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — El anuncio de la propia OpenAI, incluido el compromiso de mantener Promptfoo de código abierto bajo su licencia actual.',
+          '[Promptfoo: se une a OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — La versión de la adquisición contada por el propio Promptfoo.',
+          '[OpenAI adquiere Promptfoo (TechCrunch)](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/) — Confirmación independiente del anuncio del 9 de marzo de 2026.',
+          '[OpenAI comprará Promptfoo (CNBC)](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html) — Segundo informe independiente de la adquisición y su enfoque de seguridad.',
         ],
       },
       relatedReading: {
@@ -1569,7 +1554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Equipes d\'ingenierie testant des applications LLM avant mise en production',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '13 min de lecture',
     primaryTerm: 'outil d\'evaluation de LLM',
     targetKeywords: [
@@ -1852,21 +1837,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Cette section fournit des informations générales et ne constitue pas un conseil juridique. Vérifiez la base légale, les contrats de sous-traitance et les règles de transfert avec votre délégué à la protection des données ou un juriste qualifié.' }],
         title: 'Les outils d\'evaluation dans l\'UE, au Japon et en Chine',
-        content: 'Les jeux de donnees d\'evaluation sont generalement construits a partir du trafic de production, ce qui en fait certaines des donnees les plus sensibles d\'une pile LLM. Le choix entre heberge et local devient donc une question de conformite sur trois marches majeurs.',
-        subsections: [
-          {
-            title: 'Union europeenne',
-            content: 'Un jeu d\'evaluation tire des journaux de production contient ce que vos utilisateurs ont ecrit, ce qui constitue un traitement au sens du RGPD comme n\'importe quel autre, et l\'envoyer vers une plateforme hebergee aux Etats-Unis est un transfert au sens des articles 44 a 49 sauf mention contraire dans les conditions de l\'editeur. Il vous faut un contrat de sous-traitance au titre de l\'article 28 avec Braintrust ou Weights & Biases si vous les utilisez. Le reglement europeen sur l\'IA compte aussi ici, d\'une maniere qui favorise l\'evaluation en general : pour les systemes concernes, pouvoir demontrer que vous avez teste avant deploiement releve de l\'obligation et non de l\'agrement, et le Digital Omnibus a reporte les devoirs a haut risque de l\'annexe III au 2 decembre 2027 sans les supprimer. Promptfoo execute en local contourne la question du transfert, puisque le jeu de donnees ne sort jamais.',
-          },
-          {
-            title: 'Japon',
-            content: 'Le programme de gouvernance de l\'IA du METI pousse les entreprises vers des preuves auditables qu\'un systeme a ete teste avant sa mise en service, et les executions d\'evaluation sont exactement cette preuve lorsqu\'elles sont conservees la ou vous les maitrisez. Une configuration Promptfoo versionnee a cote de ses resultats est un artefact d\'audit, ce qu\'un tableau de bord heberge n\'est pas, puisque vous pouvez la reproduire depuis le depot des annees plus tard. Si vous utilisez plutot une plateforme hebergee, verifiez la retention : l\'offre gratuite de Braintrust conserve les donnees 14 jours, moins que ce qu\'attendent la plupart des audits.',
-          },
-          {
-            title: 'Chine',
-            content: 'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC relatives aux transferts transfrontaliers, le probleme de conformite consiste a televerser vers une plateforme etrangere un jeu d\'evaluation construit a partir du trafic d\'utilisateurs de Chine continentale, et non l\'evaluation elle-meme. Les deploiements servant des equipes du continent exigent generalement que l\'evaluation s\'execute sur une infrastructure domestique. Promptfoo est le seul des trois a le faire par defaut, ce qui en fait le choix pratique independamment des preferences fonctionnelles — voir [executer des LLM locaux en Chine](/fr/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Les jeux de donnees d\'evaluation sont generalement construits a partir du trafic de production, ce qui en fait certaines des donnees les plus sensibles d\'une pile LLM. Le choix entre heberge et local devient donc une question de conformite sur trois marches majeurs.',
+          '### Union europeenne',
+          'Un jeu d\'evaluation tire des journaux de production contient ce que vos utilisateurs ont ecrit, ce qui constitue un traitement au sens du RGPD comme n\'importe quel autre, et l\'envoyer vers une plateforme hebergee aux Etats-Unis est un transfert au sens des articles 44 a 49 sauf mention contraire dans les conditions de l\'editeur. Il vous faut un contrat de sous-traitance au titre de l\'article 28 avec Braintrust ou Weights & Biases si vous les utilisez. Le reglement europeen sur l\'IA compte aussi ici, d\'une maniere qui favorise l\'evaluation en general : pour les systemes concernes, pouvoir demontrer que vous avez teste avant deploiement releve de l\'obligation et non de l\'agrement, et le Digital Omnibus a reporte les devoirs a haut risque de l\'annexe III au 2 decembre 2027 sans les supprimer. Promptfoo execute en local contourne la question du transfert, à condition que les modèles appelés tournent eux aussi en local.',
+          '### Japon',
+          'Le programme de gouvernance de l\'IA du METI pousse les entreprises vers des preuves auditables qu\'un systeme a ete teste avant sa mise en service, et les executions d\'evaluation sont exactement cette preuve lorsqu\'elles sont conservees la ou vous les maitrisez. Une configuration Promptfoo versionnee a cote de ses resultats est un artefact d\'audit, ce qu\'un tableau de bord heberge n\'est pas, puisque vous pouvez la reproduire depuis le depot des annees plus tard. Si vous utilisez plutot une plateforme hebergee, verifiez la retention : l\'offre gratuite de Braintrust conserve les donnees 14 jours, moins que ce qu\'attendent la plupart des audits.',
+          '### Chine',
+          'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC relatives aux transferts transfrontaliers, le probleme de conformite consiste a televerser vers une plateforme etrangere un jeu d\'evaluation construit a partir du trafic d\'utilisateurs de Chine continentale, et non l\'evaluation elle-meme. Les deploiements servant des equipes du continent exigent generalement que l\'evaluation s\'execute sur une infrastructure domestique. Promptfoo est le seul des trois a le faire par defaut, ce qui en fait le choix pratique independamment des preferences fonctionnelles — voir [executer des LLM locaux en Chine](/fr/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Executez les evaluations en local sur tout marche ou le jeu de donnees lui-meme constitue l\'actif sensible. Promptfoo en fait la norme ; les deux autres en font une discussion Enterprise.',
       },
@@ -1937,14 +1917,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Tarifs Braintrust', description: 'Offres Starter, Pro et Enterprise avec limites de scores, de donnees et de retention, et la promotion pour start-ups.' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Tarifs Weights & Biases', description: 'Offres Weave gratuite, Pro et Enterprise, la restriction des moins de 50 salaries et le tarif de 0,10 $/Mo.' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Depot Promptfoo', description: 'Nombre d\'etoiles, licence MIT, et la description par le projet de son red teaming et de son analyse de vulnerabilites.' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI : acquisition de Promptfoo', description: 'L\'annonce d\'OpenAI elle-meme, dont l\'engagement a garder Promptfoo open source sous sa licence actuelle.' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo rejoint OpenAI', description: 'Le recit de l\'acquisition par Promptfoo lui-meme.' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI acquiert Promptfoo (TechCrunch)', description: 'Confirmation independante de l\'annonce du 9 mars 2026.' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI rachete Promptfoo (CNBC)', description: 'Second compte rendu independant de l\'acquisition et de son orientation securite.' },
+        items: [
+          '[Tarifs Braintrust](https://www.braintrust.dev/pricing) — Offres Starter, Pro et Enterprise avec limites de scores, de donnees et de retention, et la promotion pour start-ups.',
+          '[Tarifs Weights & Biases](https://wandb.ai/site/pricing/) — Offres Weave gratuite, Pro et Enterprise, la restriction des moins de 50 salaries et le tarif de 0,10 $/Mo.',
+          '[Depot Promptfoo](https://github.com/promptfoo/promptfoo) — Nombre d\'etoiles, licence MIT, et la description par le projet de son red teaming et de son analyse de vulnerabilites.',
+          '[OpenAI : acquisition de Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — L\'annonce d\'OpenAI elle-meme, dont l\'engagement a garder Promptfoo open source sous sa licence actuelle.',
+          '[Promptfoo rejoint OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — Le recit de l\'acquisition par Promptfoo lui-meme.',
+          '[OpenAI acquiert Promptfoo (TechCrunch)](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/) — Confirmation independante de l\'annonce du 9 mars 2026.',
+          '[OpenAI rachete Promptfoo (CNBC)](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html) — Second compte rendu independant de l\'acquisition et de son orientation securite.',
         ],
       },
       relatedReading: {
@@ -2087,7 +2067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Times de engenharia que testam aplicacoes de LLM antes do lancamento',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '13 min de leitura',
     primaryTerm: 'ferramenta de avaliacao de LLM',
     targetKeywords: [
@@ -2370,21 +2350,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta seção traz informações gerais e não constitui aconselhamento jurídico. Confirme a base legal, os contratos de operador e as regras de transferência com seu encarregado de proteção de dados ou um advogado qualificado.' }],
         title: 'Ferramentas de avaliacao na UE, no Japao e na China',
-        content: 'Conjuntos de dados de avaliacao costumam ser construidos a partir do trafego de producao, o que os torna alguns dos dados mais sensiveis de uma pilha de LLM. Isso transforma a escolha entre hospedado e local numa questao de conformidade em tres mercados importantes.',
-        subsections: [
-          {
-            title: 'Uniao Europeia',
-            content: 'Um conjunto de avaliacao extraido de registros de producao contem o que seus usuarios digitaram, o que sob o GDPR e tratamento como qualquer outro, e envia-lo a uma plataforma hospedada nos EUA e transferencia nos termos dos artigos 44 a 49, salvo se os termos do fornecedor disserem o contrario. Voce precisa de um contrato de operador nos termos do artigo 28 com o Braintrust ou o Weights & Biases se os usar. O Regulamento de IA tambem pesa aqui de um jeito que favorece a avaliacao em geral: para sistemas no escopo, poder demonstrar que testou antes da implantacao faz parte da obrigacao e nao e um detalhe, e o Digital Omnibus adiou os deveres de alto risco do anexo III para 2 de dezembro de 2027 sem elimina-los. O Promptfoo rodando localmente contorna a questao da transferencia porque o conjunto de dados nunca sai.',
-          },
-          {
-            title: 'Japao',
-            content: 'O programa de governanca de IA do METI empurra empresas para provas auditaveis de que um sistema foi testado antes do lancamento, e execucoes de avaliacao sao exatamente essa prova quando ficam armazenadas onde voce as controla. Uma configuracao do Promptfoo versionada ao lado de seus resultados e um artefato de auditoria como um painel hospedado nao e, porque voce pode reproduzi-la do repositorio anos depois. Se em vez disso usar uma plataforma hospedada, verifique a retencao: o nivel gratuito do Braintrust guarda dados por 14 dias, menos do que a maioria das auditorias espera.',
-          },
-          {
-            title: 'China',
-            content: 'Sob a Lei de Seguranca de Dados (数据安全法) e as regras da CAC para transferencias transfronteiricas, o problema de conformidade e enviar a uma plataforma estrangeira um conjunto de avaliacao construido com trafego de usuarios da China continental, nao a avaliacao em si. Implantacoes que atendem times do continente normalmente exigem que a avaliacao rode em infraestrutura domestica. O Promptfoo e o unico dos tres que faz isso por padrao, o que o torna a escolha pratica independentemente de preferencias de recursos — veja [executar LLMs locais na China](/pt/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'Conjuntos de dados de avaliacao costumam ser construidos a partir do trafego de producao, o que os torna alguns dos dados mais sensiveis de uma pilha de LLM. Isso transforma a escolha entre hospedado e local numa questao de conformidade em tres mercados importantes.',
+          '### Uniao Europeia',
+          'Um conjunto de avaliacao extraido de registros de producao contem o que seus usuarios digitaram, o que sob o GDPR e tratamento como qualquer outro, e envia-lo a uma plataforma hospedada nos EUA e transferencia nos termos dos artigos 44 a 49, salvo se os termos do fornecedor disserem o contrario. Voce precisa de um contrato de operador nos termos do artigo 28 com o Braintrust ou o Weights & Biases se os usar. O Regulamento de IA tambem pesa aqui de um jeito que favorece a avaliacao em geral: para sistemas no escopo, poder demonstrar que testou antes da implantacao faz parte da obrigacao e nao e um detalhe, e o Digital Omnibus adiou os deveres de alto risco do anexo III para 2 de dezembro de 2027 sem elimina-los. O Promptfoo rodando localmente contorna a questao da transferencia desde que os modelos chamados também rodem localmente.',
+          '### Japao',
+          'O programa de governanca de IA do METI empurra empresas para provas auditaveis de que um sistema foi testado antes do lancamento, e execucoes de avaliacao sao exatamente essa prova quando ficam armazenadas onde voce as controla. Uma configuracao do Promptfoo versionada ao lado de seus resultados e um artefato de auditoria como um painel hospedado nao e, porque voce pode reproduzi-la do repositorio anos depois. Se em vez disso usar uma plataforma hospedada, verifique a retencao: o nivel gratuito do Braintrust guarda dados por 14 dias, menos do que a maioria das auditorias espera.',
+          '### China',
+          'Sob a Lei de Seguranca de Dados (数据安全法) e as regras da CAC para transferencias transfronteiricas, o problema de conformidade e enviar a uma plataforma estrangeira um conjunto de avaliacao construido com trafego de usuarios da China continental, nao a avaliacao em si. Implantacoes que atendem times do continente normalmente exigem que a avaliacao rode em infraestrutura domestica. O Promptfoo e o unico dos tres que faz isso por padrao, o que o torna a escolha pratica independentemente de preferencias de recursos — veja [executar LLMs locais na China](/pt/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'Rode as avaliacoes localmente em qualquer mercado onde o proprio conjunto de dados seja o ativo sensivel. O Promptfoo faz disso o padrao; os outros dois transformam isso numa conversa Enterprise.',
       },
@@ -2455,14 +2430,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Precos do Braintrust', description: 'Niveis Starter, Pro e Enterprise com limites de pontuacoes, dados e retencao, e a promocao para startups.' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Precos do Weights & Biases', description: 'Niveis gratuito, Pro e Enterprise do Weave, a restricao de menos de 50 funcionarios e a tarifa de US$ 0,10/MB.' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Repositorio do Promptfoo', description: 'Contagem de estrelas, licenca MIT e a descricao do proprio projeto sobre red teaming e analise de vulnerabilidades.' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI: aquisicao do Promptfoo', description: 'O anuncio da propria OpenAI, incluindo o compromisso de manter o Promptfoo de codigo aberto sob sua licenca atual.' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo: juntando-se a OpenAI', description: 'O relato da aquisicao pelo proprio Promptfoo.' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI adquire Promptfoo (TechCrunch)', description: 'Confirmacao independente do anuncio de 9 de marco de 2026.' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI comprara o Promptfoo (CNBC)', description: 'Segundo relato independente da aquisicao e de seu enquadramento de seguranca.' },
+        items: [
+          '[Precos do Braintrust](https://www.braintrust.dev/pricing) — Niveis Starter, Pro e Enterprise com limites de pontuacoes, dados e retencao, e a promocao para startups.',
+          '[Precos do Weights & Biases](https://wandb.ai/site/pricing/) — Niveis gratuito, Pro e Enterprise do Weave, a restricao de menos de 50 funcionarios e a tarifa de US$ 0,10/MB.',
+          '[Repositorio do Promptfoo](https://github.com/promptfoo/promptfoo) — Contagem de estrelas, licenca MIT e a descricao do proprio projeto sobre red teaming e analise de vulnerabilidades.',
+          '[OpenAI: aquisicao do Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — O anuncio da propria OpenAI, incluindo o compromisso de manter o Promptfoo de codigo aberto sob sua licenca atual.',
+          '[Promptfoo: juntando-se a OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — O relato da aquisicao pelo proprio Promptfoo.',
+          '[OpenAI adquire Promptfoo (TechCrunch)](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/) — Confirmacao independente do anuncio de 9 de marco de 2026.',
+          '[OpenAI comprara o Promptfoo (CNBC)](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html) — Segundo relato independente da aquisicao e de seu enquadramento de seguranca.',
         ],
       },
       relatedReading: {
@@ -2605,7 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'リリース前にLLMアプリケーションを検証する開発チーム',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '13分で読めます',
     primaryTerm: 'LLM評価ツール',
     targetKeywords: [
@@ -2888,21 +2863,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'このセクションは一般的な情報であり、法的助言ではありません。処理の法的根拠、処理者契約、移転に関するルールは、データ保護責任者または専門の弁護士にご確認ください。' }],
         title: 'EU・日本・中国における評価ツール',
-        content: '評価データセットはたいてい本番のトラフィックから作られるため、LLM基盤の中でもとりわけ機微なデータになります。そのため、ホスト型かローカルかという選択は主要3市場でコンプライアンスの問題になります。',
-        subsections: [
-          {
-            title: '欧州連合',
-            content: '本番ログから抽出した評価データセットには利用者が入力した内容がそのまま含まれ、GDPRのもとでは他の処理と同様に扱われます。それを米国でホストされる基盤へ送ることは、提供者の契約条件に別段の定めがない限り第44条から第49条にいう移転にあたります。BraintrustやWeights & Biasesを使うなら、第28条に基づく処理者契約が必要です。EU AI法もここでは評価そのものを後押しする形で関わります。適用対象のシステムでは、導入前に検証したことを示せることが義務の一部であり任意の配慮ではありません。Digital OmnibusはAnnex IIIの高リスク義務を2027年12月2日へ先送りしましたが、なくしたわけではありません。ローカルで動かすPromptfooは、データセットが外に出ないため移転の問題自体を回避します。',
-          },
-          {
-            title: '日本',
-            content: '経済産業省のAIガバナンスの取り組みは、システムがリリース前に検証されたことを監査可能な形で示すよう企業を促します。評価の実行結果は、自分で管理できる場所に保管されていれば、まさにその証跡になります。バージョン管理に登録されたPromptfooの設定と結果は、ホスト型のダッシュボードにはない監査証跡です。数年後でもリポジトリから再現できるからです。代わりにホスト型を使うなら保持期間を確認してください。Braintrustの無料枠はデータを14日しか保持せず、多くの監査で期待される期間より短くなります。',
-          },
-          {
-            title: '中国',
-            content: 'データセキュリティ法（数据安全法）とCACの越境移転規則のもとでは、コンプライアンス上の問題は評価そのものではなく、中国本土の利用者トラフィックから作った評価データセットを国外の基盤へアップロードすることにあります。本土のチームに提供する場合、通常は評価を国内インフラで実行することが求められます。三つのうち既定でそれを満たすのはPromptfooだけであり、機能の好みにかかわらず現実的な選択になります。[中国でローカルLLMを運用する](/ja/local-llms/deepseek-local-china-data-privacy-2026)をご覧ください。',
-          },
+        content: [
+          '評価データセットはたいてい本番のトラフィックから作られるため、LLM基盤の中でもとりわけ機微なデータになります。そのため、ホスト型かローカルかという選択は主要3市場でコンプライアンスの問題になります。',
+          '### 欧州連合',
+          '本番ログから抽出した評価データセットには利用者が入力した内容がそのまま含まれ、GDPRのもとでは他の処理と同様に扱われます。それを米国でホストされる基盤へ送ることは、提供者の契約条件に別段の定めがない限り第44条から第49条にいう移転にあたります。BraintrustやWeights & Biasesを使うなら、第28条に基づく処理者契約が必要です。EU AI法もここでは評価そのものを後押しする形で関わります。適用対象のシステムでは、導入前に検証したことを示せることが義務の一部であり任意の配慮ではありません。Digital OmnibusはAnnex IIIの高リスク義務を2027年12月2日へ先送りしましたが、なくしたわけではありません。ローカルで動かすPromptfooは、呼び出すモデルもローカルで動く限り、移転の問題自体を回避します。',
+          '### 日本',
+          '経済産業省のAIガバナンスの取り組みは、システムがリリース前に検証されたことを監査可能な形で示すよう企業を促します。評価の実行結果は、自分で管理できる場所に保管されていれば、まさにその証跡になります。バージョン管理に登録されたPromptfooの設定と結果は、ホスト型のダッシュボードにはない監査証跡です。数年後でもリポジトリから再現できるからです。代わりにホスト型を使うなら保持期間を確認してください。Braintrustの無料枠はデータを14日しか保持せず、多くの監査で期待される期間より短くなります。',
+          '### 中国',
+          'データセキュリティ法（数据安全法）とCACの越境移転規則のもとでは、コンプライアンス上の問題は評価そのものではなく、中国本土の利用者トラフィックから作った評価データセットを国外の基盤へアップロードすることにあります。本土のチームに提供する場合、通常は評価を国内インフラで実行することが求められます。三つのうち既定でそれを満たすのはPromptfooだけであり、機能の好みにかかわらず現実的な選択になります。[中国でローカルLLMを運用する](/ja/local-llms/deepseek-local-china-data-privacy-2026)をご覧ください。',
         ],
         note: 'データセットそのものが守るべき資産となる市場では、評価をローカルで実行してください。Promptfooはそれを既定とし、他の二つはEnterpriseの相談事にします。',
       },
@@ -2972,14 +2942,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '出典',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Braintrust 料金', description: 'Starter・Pro・Enterpriseの各枠と、スコア・データ・保持期間の上限、スタートアップ向け特典。' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Weights & Biases 料金', description: 'Weaveの無料・Pro・Enterpriseの各枠、従業員50人未満という制限、1MBあたり0.10ドルの取り込み料金。' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Promptfooリポジトリ', description: 'スター数、MITライセンス、レッドチーミングと脆弱性診断に関するプロジェクト自身の説明。' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI：Promptfooの買収', description: 'OpenAI自身の発表。現行ライセンスのままオープンソースを維持するという表明を含む。' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo：OpenAIへの参画', description: 'Promptfoo自身による買収の説明。' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAIがPromptfooを買収（TechCrunch）', description: '2026年3月9日の発表に関する独立した確認。' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAIがPromptfooを買収へ（CNBC）', description: '買収とそのセキュリティ面の位置づけに関する二つ目の独立した報道。' },
+        items: [
+          '[Braintrust 料金](https://www.braintrust.dev/pricing)：Starter・Pro・Enterpriseの各枠と、スコア・データ・保持期間の上限、スタートアップ向け特典。',
+          '[Weights & Biases 料金](https://wandb.ai/site/pricing/)：Weaveの無料・Pro・Enterpriseの各枠、従業員50人未満という制限、1MBあたり0.10ドルの取り込み料金。',
+          '[Promptfooリポジトリ](https://github.com/promptfoo/promptfoo)：スター数、MITライセンス、レッドチーミングと脆弱性診断に関するプロジェクト自身の説明。',
+          '[OpenAI：Promptfooの買収](https://openai.com/index/openai-to-acquire-promptfoo/)：OpenAI自身の発表。現行ライセンスのままオープンソースを維持するという表明を含む。',
+          '[Promptfoo：OpenAIへの参画](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)：Promptfoo自身による買収の説明。',
+          '[OpenAIがPromptfooを買収（TechCrunch）](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/)：2026年3月9日の発表に関する独立した確認。',
+          '[OpenAIがPromptfooを買収へ（CNBC）](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html)：買収とそのセキュリティ面の位置づけに関する二つ目の独立した報道。',
         ],
       },
       relatedReading: {
@@ -3114,7 +3084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '在发布前测试大模型应用的工程团队',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '阅读时长 13 分钟',
     primaryTerm: 'LLM 评估工具',
     targetKeywords: [
@@ -3397,21 +3367,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '本节仅为一般性信息，不构成法律建议。请就处理的合法性基础、处理者协议和数据传输规则咨询你的数据保护官或专业律师。' }],
         title: '欧盟、日本与中国的评估工具',
-        content: '评估数据集通常由生产流量构建而成，因而属于大模型技术栈中最敏感的数据之一。这使得托管与本地之间的选择，在三个主要市场都成为合规问题。',
-        subsections: [
-          {
-            title: '欧盟',
-            content: '从生产日志中提取的评估数据集包含用户实际输入的内容，在 GDPR 之下与其他处理活动一样受约束；将其发送到托管于美国的平台，除非供应商条款另有说明，否则构成第 44 至 49 条意义上的传输。若使用 Braintrust 或 Weights & Biases，你需要与其签订第 28 条下的处理者协议。《人工智能法案》在这里的作用也总体上有利于评估：对于纳入监管范围的系统，能够证明你在部署前进行过测试属于义务的一部分，而非锦上添花；Digital Omnibus 将附件三的高风险义务推迟至 2027 年 12 月 2 日，但并未取消。在本地运行的 Promptfoo 绕开了传输问题，因为数据集根本不会外流。',
-          },
-          {
-            title: '日本',
-            content: '日本经济产业省的人工智能治理项目推动企业留存可审计的证据，证明系统在发布前经过测试；而当评估的运行记录保存在你可控的地方时，它正是这种证据。与结果一同纳入版本控制的 Promptfoo 配置是一份审计凭据，托管仪表盘则不是，因为你可以在数年之后从仓库中复现它。如果你改用托管平台，请留意留存期：Braintrust 免费档只保留 14 天数据，短于多数审计的期望。',
-          },
-          {
-            title: '中国',
-            content: '在《数据安全法》与国家网信办的跨境传输规则之下，合规问题在于把由中国大陆用户流量构建的评估数据集上传到境外平台，而不在评估本身。面向大陆团队的部署通常要求评估在境内基础设施上运行。三者之中只有 Promptfoo 默认如此，这使它无论功能偏好如何都是务实之选——参见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。',
-          },
+        content: [
+          '评估数据集通常由生产流量构建而成，因而属于大模型技术栈中最敏感的数据之一。这使得托管与本地之间的选择，在三个主要市场都成为合规问题。',
+          '### 欧盟',
+          '从生产日志中提取的评估数据集包含用户实际输入的内容，在 GDPR 之下与其他处理活动一样受约束；将其发送到托管于美国的平台，除非供应商条款另有说明，否则构成第 44 至 49 条意义上的传输。若使用 Braintrust 或 Weights & Biases，你需要与其签订第 28 条下的处理者协议。《人工智能法案》在这里的作用也总体上有利于评估：对于纳入监管范围的系统，能够证明你在部署前进行过测试属于义务的一部分，而非锦上添花；Digital Omnibus 将附件三的高风险义务推迟至 2027 年 12 月 2 日，但并未取消。在本地运行的 Promptfoo 只要它调用的模型也在本地运行，就能绕开传输问题。',
+          '### 日本',
+          '日本经济产业省的人工智能治理项目推动企业留存可审计的证据，证明系统在发布前经过测试；而当评估的运行记录保存在你可控的地方时，它正是这种证据。与结果一同纳入版本控制的 Promptfoo 配置是一份审计凭据，托管仪表盘则不是，因为你可以在数年之后从仓库中复现它。如果你改用托管平台，请留意留存期：Braintrust 免费档只保留 14 天数据，短于多数审计的期望。',
+          '### 中国',
+          '在《数据安全法》与国家网信办的跨境传输规则之下，合规问题在于把由中国大陆用户流量构建的评估数据集上传到境外平台，而不在评估本身。面向大陆团队的部署通常要求评估在境内基础设施上运行。三者之中只有 Promptfoo 默认如此，这使它无论功能偏好如何都是务实之选——参见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。',
         ],
         note: '在数据集本身即为敏感资产的任何市场，都应在本地运行评估。Promptfoo 把这一点作为默认，另外两者则把它变成一场 Enterprise 层面的商谈。',
       },
@@ -3482,14 +3447,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '来源',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Braintrust 定价', description: 'Starter、Pro 与 Enterprise 各档的评分、数据与留存上限，以及面向初创公司的促销。' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Weights & Biases 定价', description: 'Weave 的免费、Pro 与 Enterprise 档位，员工少于 50 人的限制，以及每 MB 0.10 美元的摄入费率。' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Promptfoo 代码仓库', description: '星标数、MIT 许可，以及项目自身关于红队测试与漏洞扫描的描述。' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI：收购 Promptfoo', description: 'OpenAI 自己的公告，含在现有许可下保持 Promptfoo 开源的承诺。' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo：加入 OpenAI', description: 'Promptfoo 自己对这次收购的说明。' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI 收购 Promptfoo（TechCrunch）', description: '对 2026 年 3 月 9 日公告的独立确认。' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI 将收购 Promptfoo（CNBC）', description: '关于这次收购及其安全定位的第二份独立报道。' },
+        items: [
+          '[Braintrust 定价](https://www.braintrust.dev/pricing)：Starter、Pro 与 Enterprise 各档的评分、数据与留存上限，以及面向初创公司的促销。',
+          '[Weights & Biases 定价](https://wandb.ai/site/pricing/)：Weave 的免费、Pro 与 Enterprise 档位，员工少于 50 人的限制，以及每 MB 0.10 美元的摄入费率。',
+          '[Promptfoo 代码仓库](https://github.com/promptfoo/promptfoo)：星标数、MIT 许可，以及项目自身关于红队测试与漏洞扫描的描述。',
+          '[OpenAI：收购 Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/)：OpenAI 自己的公告，含在现有许可下保持 Promptfoo 开源的承诺。',
+          '[Promptfoo：加入 OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)：Promptfoo 自己对这次收购的说明。',
+          '[OpenAI 收购 Promptfoo（TechCrunch）](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/)：对 2026 年 3 月 9 日公告的独立确认。',
+          '[OpenAI 将收购 Promptfoo（CNBC）](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html)：关于这次收购及其安全定位的第二份独立报道。',
         ],
       },
       relatedReading: {
@@ -3632,7 +3597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'فرق الهندسة التي تختبر تطبيقات النماذج اللغوية قبل الإطلاق',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: 'قراءة 13 دقيقة',
     primaryTerm: 'أداة تقييم النماذج اللغوية',
     targetKeywords: [
@@ -3915,21 +3880,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'هذا القسم معلومات عامة وليس استشارة قانونية. تحقّق من الأساس القانوني للمعالجة واتفاقيات المعالجين وقواعد نقل البيانات مع مسؤول حماية البيانات لديك أو محامٍ مؤهل.' }],
         title: 'أدوات التقييم في الاتحاد الأوروبي واليابان والصين',
-        content: 'تُبنى مجموعات بيانات التقييم عادةً من حركة الإنتاج، ما يجعلها من أكثر البيانات حساسية في منظومة النماذج اللغوية. وهذا يحوّل الاختيار بين المستضاف والمحلي إلى مسألة امتثال في ثلاث أسواق كبرى.',
-        subsections: [
-          {
-            title: 'الاتحاد الأوروبي',
-            content: 'مجموعة تقييم مستخرجة من سجلات الإنتاج تحتوي ما كتبه مستخدموك فعلًا، وهو بموجب اللائحة العامة لحماية البيانات معالجة كأي معالجة أخرى، وإرسالها إلى منصة مستضافة في الولايات المتحدة نقلٌ بمفهوم المواد من 44 إلى 49 ما لم تنص شروط المزوّد على خلاف ذلك. وتحتاج إلى عقد معالجة بموجب المادة 28 مع Braintrust أو Weights & Biases إن استخدمتهما. ويؤثر قانون الذكاء الاصطناعي هنا أيضًا على نحو يخدم التقييم عمومًا: فبالنسبة إلى الأنظمة المشمولة، تُعد القدرة على إثبات أنك اختبرت قبل النشر جزءًا من الالتزام لا تحسينًا اختياريًا، وقد أرجأت حزمة Digital Omnibus التزامات الملحق الثالث عالية المخاطر إلى 2 ديسمبر 2027 دون إلغائها. وتشغيل Promptfoo محليًا يتجاوز مسألة النقل أصلًا لأن مجموعة البيانات لا تغادر.',
-          },
-          {
-            title: 'اليابان',
-            content: 'يدفع برنامج حوكمة الذكاء الاصطناعي التابع لوزارة الاقتصاد والتجارة والصناعة الشركات نحو أدلة قابلة للتدقيق تثبت اختبار النظام قبل الإطلاق، وعمليات التقييم هي هذا الدليل بعينه حين تُحفظ حيث تتحكم بها. فملف إعدادات Promptfoo المودَع في نظام إدارة الإصدارات مع نتائجه أثرٌ للتدقيق بما لا تكونه لوحة معلومات مستضافة، لأنك تستطيع إعادة إنتاجه من المستودع بعد سنوات. وإن استخدمت منصة مستضافة بدلًا من ذلك، فتحقق من مدة الاحتفاظ: تحتفظ الباقة المجانية لدى Braintrust بالبيانات أربعة عشر يومًا، وهي أقصر مما تتوقعه معظم عمليات التدقيق.',
-          },
-          {
-            title: 'الصين',
-            content: 'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني بشأن النقل العابر للحدود، تكمن مشكلة الامتثال في رفع مجموعة تقييم مبنية من حركة مستخدمين في البر الرئيسي إلى منصة أجنبية، لا في التقييم نفسه. وعمليات النشر التي تخدم فرقًا في البر الرئيسي تتطلب عادةً تشغيل التقييم على بنية تحتية محلية. وPromptfoo هي الوحيدة بين الثلاث التي تفعل ذلك افتراضيًا، ما يجعلها الخيار العملي بصرف النظر عن تفضيلات الميزات — راجع [تشغيل النماذج اللغوية المحلية في الصين](/ar/local-llms/deepseek-local-china-data-privacy-2026).',
-          },
+        content: [
+          'تُبنى مجموعات بيانات التقييم عادةً من حركة الإنتاج، ما يجعلها من أكثر البيانات حساسية في منظومة النماذج اللغوية. وهذا يحوّل الاختيار بين المستضاف والمحلي إلى مسألة امتثال في ثلاث أسواق كبرى.',
+          '### الاتحاد الأوروبي',
+          'مجموعة تقييم مستخرجة من سجلات الإنتاج تحتوي ما كتبه مستخدموك فعلًا، وهو بموجب اللائحة العامة لحماية البيانات معالجة كأي معالجة أخرى، وإرسالها إلى منصة مستضافة في الولايات المتحدة نقلٌ بمفهوم المواد من 44 إلى 49 ما لم تنص شروط المزوّد على خلاف ذلك. وتحتاج إلى عقد معالجة بموجب المادة 28 مع Braintrust أو Weights & Biases إن استخدمتهما. ويؤثر قانون الذكاء الاصطناعي هنا أيضًا على نحو يخدم التقييم عمومًا: فبالنسبة إلى الأنظمة المشمولة، تُعد القدرة على إثبات أنك اختبرت قبل النشر جزءًا من الالتزام لا تحسينًا اختياريًا، وقد أرجأت حزمة Digital Omnibus التزامات الملحق الثالث عالية المخاطر إلى 2 ديسمبر 2027 دون إلغائها. وتشغيل Promptfoo محليًا يتجاوز مسألة النقل أصلًا، ما دامت النماذج التي يستدعيها تعمل محليًا أيضًا.',
+          '### اليابان',
+          'يدفع برنامج حوكمة الذكاء الاصطناعي التابع لوزارة الاقتصاد والتجارة والصناعة الشركات نحو أدلة قابلة للتدقيق تثبت اختبار النظام قبل الإطلاق، وعمليات التقييم هي هذا الدليل بعينه حين تُحفظ حيث تتحكم بها. فملف إعدادات Promptfoo المودَع في نظام إدارة الإصدارات مع نتائجه أثرٌ للتدقيق بما لا تكونه لوحة معلومات مستضافة، لأنك تستطيع إعادة إنتاجه من المستودع بعد سنوات. وإن استخدمت منصة مستضافة بدلًا من ذلك، فتحقق من مدة الاحتفاظ: تحتفظ الباقة المجانية لدى Braintrust بالبيانات أربعة عشر يومًا، وهي أقصر مما تتوقعه معظم عمليات التدقيق.',
+          '### الصين',
+          'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني بشأن النقل العابر للحدود، تكمن مشكلة الامتثال في رفع مجموعة تقييم مبنية من حركة مستخدمين في البر الرئيسي إلى منصة أجنبية، لا في التقييم نفسه. وعمليات النشر التي تخدم فرقًا في البر الرئيسي تتطلب عادةً تشغيل التقييم على بنية تحتية محلية. وPromptfoo هي الوحيدة بين الثلاث التي تفعل ذلك افتراضيًا، ما يجعلها الخيار العملي بصرف النظر عن تفضيلات الميزات — راجع [تشغيل النماذج اللغوية المحلية في الصين](/ar/local-llms/deepseek-local-china-data-privacy-2026).',
         ],
         note: 'شغّل التقييمات محليًا في أي سوق تكون فيه مجموعة البيانات نفسها هي الأصل الحساس. فـPromptfoo تجعل ذلك الوضع الافتراضي، بينما تحوّله الأداتان الأخريان إلى محادثة على مستوى Enterprise.',
       },
@@ -4000,14 +3960,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'أسعار Braintrust', description: 'باقات Starter وPro وEnterprise بحدود التقييمات والبيانات والاحتفاظ، والعرض الموجّه للشركات الناشئة.' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'أسعار Weights & Biases', description: 'باقات Weave المجانية وPro وEnterprise، وقيد الخمسين موظفًا، وسعر 0.10 دولار لكل ميغابايت.' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'مستودع Promptfoo', description: 'عدد النجوم ورخصة MIT ووصف المشروع نفسه لاختبار الفريق الأحمر وفحص الثغرات.' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI: الاستحواذ على Promptfoo', description: 'إعلان OpenAI نفسها، ويتضمن الالتزام بإبقاء Promptfoo مفتوحة المصدر بموجب رخصتها الحالية.' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo: الانضمام إلى OpenAI', description: 'رواية Promptfoo نفسها عن الاستحواذ.' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI تستحوذ على Promptfoo (TechCrunch)', description: 'تأكيد مستقل لإعلان 9 مارس 2026.' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI تشتري Promptfoo (CNBC)', description: 'تقرير مستقل ثانٍ عن الاستحواذ وإطاره الأمني.' },
+        items: [
+          '[أسعار Braintrust](https://www.braintrust.dev/pricing) — باقات Starter وPro وEnterprise بحدود التقييمات والبيانات والاحتفاظ، والعرض الموجّه للشركات الناشئة.',
+          '[أسعار Weights & Biases](https://wandb.ai/site/pricing/) — باقات Weave المجانية وPro وEnterprise، وقيد الخمسين موظفًا، وسعر 0.10 دولار لكل ميغابايت.',
+          '[مستودع Promptfoo](https://github.com/promptfoo/promptfoo) — عدد النجوم ورخصة MIT ووصف المشروع نفسه لاختبار الفريق الأحمر وفحص الثغرات.',
+          '[OpenAI: الاستحواذ على Promptfoo](https://openai.com/index/openai-to-acquire-promptfoo/) — إعلان OpenAI نفسها، ويتضمن الالتزام بإبقاء Promptfoo مفتوحة المصدر بموجب رخصتها الحالية.',
+          '[Promptfoo: الانضمام إلى OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — رواية Promptfoo نفسها عن الاستحواذ.',
+          '[OpenAI تستحوذ على Promptfoo (TechCrunch)](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/) — تأكيد مستقل لإعلان 9 مارس 2026.',
+          '[OpenAI تشتري Promptfoo (CNBC)](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html) — تقرير مستقل ثانٍ عن الاستحواذ وإطاره الأمني.',
         ],
       },
       relatedReading: {
@@ -4150,7 +4110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '출시 전에 LLM 애플리케이션을 테스트하는 엔지니어링 팀',
     affiliateDisclosure: true,
     publishDate: '2026-08-28',
-    dateModified: '2026-08-28',
+    dateModified: '2026-12-13',
     readTime: '읽는 데 13분',
     primaryTerm: 'LLM 평가 도구',
     targetKeywords: [
@@ -4433,21 +4393,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '이 섹션은 일반적인 정보이며 법률 자문이 아닙니다. 처리의 법적 근거, 처리자 계약, 이전 규정은 데이터 보호 책임자나 자격을 갖춘 변호사와 확인하세요.' }],
         title: 'EU·일본·중국에서의 평가 도구',
-        content: '평가 데이터셋은 대개 프로덕션 트래픽으로 만들어지므로, LLM 스택에서 가장 민감한 데이터에 속합니다. 그래서 호스팅형이냐 로컬이냐의 선택이 세 주요 시장에서 컴플라이언스 문제가 됩니다.',
-        subsections: [
-          {
-            title: '유럽연합',
-            content: '프로덕션 로그에서 뽑은 평가 데이터셋에는 사용자가 실제로 입력한 내용이 담기며, 이는 GDPR상 다른 처리와 마찬가지입니다. 이를 미국에 호스팅된 플랫폼으로 보내는 것은 벤더 약관에 별도 명시가 없는 한 제44조부터 제49조가 말하는 이전에 해당합니다. Braintrust나 Weights & Biases를 쓴다면 제28조에 따른 처리자 계약이 필요합니다. AI법도 여기서는 평가 전반에 유리하게 작용합니다. 적용 대상 시스템이라면 배포 전에 테스트했음을 보일 수 있는 것이 선택이 아니라 의무의 일부이며, Digital Omnibus는 부속서 III의 고위험 의무를 2027년 12월 2일로 미뤘을 뿐 없애지 않았습니다. 로컬에서 실행하는 Promptfoo는 데이터셋이 나가지 않으므로 이전 문제 자체를 비켜갑니다.',
-          },
-          {
-            title: '일본',
-            content: '경제산업성의 AI 거버넌스 프로그램은 시스템이 출시 전에 테스트되었다는 감사 가능한 증거를 갖추도록 기업을 이끌며, 평가 실행 기록은 여러분이 통제하는 곳에 보관될 때 바로 그 증거가 됩니다. 결과와 함께 버전 관리에 커밋된 Promptfoo 설정은 호스팅 대시보드에는 없는 감사 산출물입니다. 몇 년 뒤에도 저장소에서 재현할 수 있기 때문입니다. 대신 호스팅 플랫폼을 쓴다면 보존 기간을 확인하세요. Braintrust 무료 등급은 데이터를 14일 보관하는데, 이는 대부분의 감사 기대치보다 짧습니다.',
-          },
-          {
-            title: '중국',
-            content: '데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서, 컴플라이언스 문제는 평가 자체가 아니라 중국 본토 사용자 트래픽으로 만든 평가 데이터셋을 해외 플랫폼에 올리는 데 있습니다. 본토 팀을 대상으로 하는 배포는 대개 평가가 국내 인프라에서 실행될 것을 요구합니다. 셋 중 기본값으로 이를 충족하는 것은 Promptfoo뿐이며, 기능 선호와 무관하게 실용적인 선택이 됩니다. [중국에서 로컬 LLM 운영하기](/ko/local-llms/deepseek-local-china-data-privacy-2026)를 참고하세요.',
-          },
+        content: [
+          '평가 데이터셋은 대개 프로덕션 트래픽으로 만들어지므로, LLM 스택에서 가장 민감한 데이터에 속합니다. 그래서 호스팅형이냐 로컬이냐의 선택이 세 주요 시장에서 컴플라이언스 문제가 됩니다.',
+          '### 유럽연합',
+          '프로덕션 로그에서 뽑은 평가 데이터셋에는 사용자가 실제로 입력한 내용이 담기며, 이는 GDPR상 다른 처리와 마찬가지입니다. 이를 미국에 호스팅된 플랫폼으로 보내는 것은 벤더 약관에 별도 명시가 없는 한 제44조부터 제49조가 말하는 이전에 해당합니다. Braintrust나 Weights & Biases를 쓴다면 제28조에 따른 처리자 계약이 필요합니다. AI법도 여기서는 평가 전반에 유리하게 작용합니다. 적용 대상 시스템이라면 배포 전에 테스트했음을 보일 수 있는 것이 선택이 아니라 의무의 일부이며, Digital Omnibus는 부속서 III의 고위험 의무를 2027년 12월 2일로 미뤘을 뿐 없애지 않았습니다. 로컬에서 실행하는 Promptfoo는 호출하는 모델도 로컬에서 실행되는 한 이전 문제 자체를 비켜갑니다.',
+          '### 일본',
+          '경제산업성의 AI 거버넌스 프로그램은 시스템이 출시 전에 테스트되었다는 감사 가능한 증거를 갖추도록 기업을 이끌며, 평가 실행 기록은 여러분이 통제하는 곳에 보관될 때 바로 그 증거가 됩니다. 결과와 함께 버전 관리에 커밋된 Promptfoo 설정은 호스팅 대시보드에는 없는 감사 산출물입니다. 몇 년 뒤에도 저장소에서 재현할 수 있기 때문입니다. 대신 호스팅 플랫폼을 쓴다면 보존 기간을 확인하세요. Braintrust 무료 등급은 데이터를 14일 보관하는데, 이는 대부분의 감사 기대치보다 짧습니다.',
+          '### 중국',
+          '데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서, 컴플라이언스 문제는 평가 자체가 아니라 중국 본토 사용자 트래픽으로 만든 평가 데이터셋을 해외 플랫폼에 올리는 데 있습니다. 본토 팀을 대상으로 하는 배포는 대개 평가가 국내 인프라에서 실행될 것을 요구합니다. 셋 중 기본값으로 이를 충족하는 것은 Promptfoo뿐이며, 기능 선호와 무관하게 실용적인 선택이 됩니다. [중국에서 로컬 LLM 운영하기](/ko/local-llms/deepseek-local-china-data-privacy-2026)를 참고하세요.',
         ],
         note: '데이터셋 자체가 민감 자산인 시장에서는 평가를 로컬에서 실행하세요. Promptfoo는 이를 기본값으로 삼고, 나머지 둘은 Enterprise 상담 사안으로 만듭니다.',
       },
@@ -4518,14 +4473,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://www.braintrust.dev/pricing', title: 'Braintrust 가격', description: 'Starter·Pro·Enterprise 등급의 채점·데이터·보존 한도와 스타트업 프로모션.' },
-          { url: 'https://wandb.ai/site/pricing/', title: 'Weights & Biases 가격', description: 'Weave 무료·Pro·Enterprise 등급, 직원 50명 미만 제한, MB당 0.10달러 수집 요율.' },
-          { url: 'https://github.com/promptfoo/promptfoo', title: 'Promptfoo 저장소', description: '별 수, MIT 라이선스, 레드팀과 취약점 스캐닝에 관한 프로젝트 자체 설명.' },
-          { url: 'https://openai.com/index/openai-to-acquire-promptfoo/', title: 'OpenAI: Promptfoo 인수', description: 'OpenAI 자체 발표. 현재 라이선스로 Promptfoo의 오픈소스를 유지하겠다는 약속 포함.' },
-          { url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/', title: 'Promptfoo: OpenAI 합류', description: 'Promptfoo 자체의 인수 설명.' },
-          { url: 'https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/', title: 'OpenAI, Promptfoo 인수(TechCrunch)', description: '2026년 3월 9일 발표에 대한 독립적 확인.' },
-          { url: 'https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html', title: 'OpenAI, Promptfoo 인수 예정(CNBC)', description: '인수와 그 보안 맥락에 관한 두 번째 독립 보도.' },
+        items: [
+          '[Braintrust 가격](https://www.braintrust.dev/pricing) — Starter·Pro·Enterprise 등급의 채점·데이터·보존 한도와 스타트업 프로모션.',
+          '[Weights & Biases 가격](https://wandb.ai/site/pricing/) — Weave 무료·Pro·Enterprise 등급, 직원 50명 미만 제한, MB당 0.10달러 수집 요율.',
+          '[Promptfoo 저장소](https://github.com/promptfoo/promptfoo) — 별 수, MIT 라이선스, 레드팀과 취약점 스캐닝에 관한 프로젝트 자체 설명.',
+          '[OpenAI: Promptfoo 인수](https://openai.com/index/openai-to-acquire-promptfoo/) — OpenAI 자체 발표. 현재 라이선스로 Promptfoo의 오픈소스를 유지하겠다는 약속 포함.',
+          '[Promptfoo: OpenAI 합류](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — Promptfoo 자체의 인수 설명.',
+          '[OpenAI, Promptfoo 인수(TechCrunch)](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/) — 2026년 3월 9일 발표에 대한 독립적 확인.',
+          '[OpenAI, Promptfoo 인수 예정(CNBC)](https://www.cnbc.com/2026/03/09/open-ai-cybersecurity-promptfoo-ai-agents.html) — 인수와 그 보안 맥락에 관한 두 번째 독립 보도.',
         ],
       },
       relatedReading: {

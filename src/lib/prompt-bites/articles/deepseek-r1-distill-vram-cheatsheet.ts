@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM Cheatsheet 2026: Every Quant',
     metaDescription: 'DeepSeek-R1 14B needs ~9.5 GB VRAM at Q4_K_M and fits a 16 GB card. Every distill (1.5B–70B) by quant: Q8_0, FP16, file size and minimum GPU.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Local LLM users sizing a GPU for a DeepSeek-R1 distill across quantization levels',
     affiliateDisclosure: true,
@@ -76,12 +76,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'Min GPU (Q4_K_M)': 'RTX 4090 24GB (tight)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'Min GPU (Q4_K_M)': 'Dual-GPU / 48 GB' },
         ],
-        note: 'Files install at Q4_K_M by default: `ollama run deepseek-r1:14b`. The full 671B R1 is excluded — it requires ~376–404 GB at Q4 and is datacenter-only.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Files install at Q4_K_M by default: <code>ollama run deepseek-r1:14b</code>. The full 671B R1 is excluded — it requires ~376–404 GB at Q4 and is datacenter-only.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -117,7 +118,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'DeepSeek-R1 Distill Licensing: Two Layers, Not One',
         content: [
           '**DeepSeek licenses the R1 series — the model weights and this repository — under the MIT License,** which explicitly permits commercial use, modification and distillation into other models. That MIT grant covers DeepSeek\'s own code and the fine-tuning work it did to produce the distills.',
-          '**The Qwen-based distills (1.5B, 7B, 14B, 32B) are fine-tunes of Qwen2.5, which Alibaba licenses under Apache 2.0** — a permissive license with no field-of-use restriction, so stacking DeepSeek\'s MIT terms on top of it creates no extra compliance burden.',
+          '**The Qwen-based distills (1.5B, 7B, 14B, 32B) are fine-tunes of Qwen2.5, which Alibaba licenses under Apache 2.0** — a permissive license with no field-of-use restriction, and DeepSeek\'s MIT terms add no further use restriction. Keep the licence and notice texts of both.',
           '**The Llama-based distills (8B, 70B) are fine-tunes of Meta\'s Llama 3.1-8B and Llama 3.3-70B, which carry the Llama Community License, not a plain permissive license.** That license requires attribution ("Built with Llama") and bars any product or service with more than 700 million monthly active users from using the model without a separate license from Meta. DeepSeek\'s MIT label applies to its own contribution; it does not erase these upstream terms, and whether an MIT grant can fully override a base model\'s own license has been publicly questioned and is not authoritatively resolved. Before deploying the 8B or 70B distill commercially, check the Llama 3.1/3.3 Community License terms directly, not just DeepSeek\'s MIT notice.',
         ],
       },
@@ -159,7 +160,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM-Tabelle 2026: Jede Quant',
     metaDescription: 'DeepSeek-R1 14B braucht ~9.5 GB VRAM bei Q4_K_M und passt auf eine 16-GB-Karte. Jeder Distill (1.5B–70B) je Quant: Q8_0, FP16, Dateigröße, Mindest-GPU.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Lokale-LLM-Nutzer, die eine GPU für einen DeepSeek-R1 Distill über mehrere Quantisierungsstufen hinweg dimensionieren',
     affiliateDisclosure: true,
@@ -174,7 +175,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Wie viel VRAM benötigt jeder DeepSeek-R1 Distill?',
         answer: 'Bei Q4_K_M (Ollama-Standard): 1.5B ≈ 1.6 GB, 7B ≈ 5.5 GB, 8B ≈ 6 GB, 14B ≈ 9.5 GB, 32B ≈ 20.5 GB, 70B ≈ 44 GB. Q8_0 ist etwa das 2-Fache der Q4_K_M-Größe und FP16 etwa das 4-Fache, sodass der 32B bei FP16 ein 80-GB-Setup benötigt.',
         bullets: [
-          '1.5B: ~1.1 GB Datei, ~4 GB VRAM (oder CPU) bei Q4_K_M',
+          '1.5B: ~1.1 GB Datei, ~1.6 GB VRAM (oder CPU) bei Q4_K_M',
           '7B: ~4.7 GB Datei, ~5.5 GB VRAM — RTX 3060 12GB',
           '14B: ~9 GB Datei, ~9.5 GB VRAM — RTX 4060 Ti 16GB',
           '32B: ~20 GB Datei, ~20.5 GB VRAM — RTX 4090 24GB (knapp)',
@@ -221,12 +222,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'Mindest-GPU (Q4_K_M)': 'RTX 4090 24GB (knapp)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'Mindest-GPU (Q4_K_M)': 'Zwei GPUs / 48 GB' },
         ],
-        note: 'Dateien installieren standardmäßig mit Q4_K_M: `ollama run deepseek-r1:14b`. Der volle 671B R1 ist ausgenommen — er benötigt ~376–404 GB bei Q4 und ist nur für Rechenzentren geeignet.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB bei Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB bei Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB bei Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Dateien installieren standardmäßig mit Q4_K_M: <code>ollama run deepseek-r1:14b</code>. Der volle 671B R1 ist ausgenommen — er benötigt ~376–404 GB bei Q4 und ist nur für Rechenzentren geeignet.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -262,7 +264,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'DeepSeek-R1-Distill-Lizenzierung: Zwei Ebenen, nicht eine',
         content: [
           '**DeepSeek lizenziert die R1-Serie — die Modellgewichte und dieses Repository — unter der MIT-Lizenz,** die ausdrücklich kommerzielle Nutzung, Modifikation und Distillation in andere Modelle erlaubt. Diese MIT-Freigabe gilt für DeepSeeks eigenen Code und die Fine-Tuning-Arbeit, mit der die Distills erzeugt wurden.',
-          '**Die Qwen-basierten Distills (1.5B, 7B, 14B, 32B) sind Fine-Tunes von Qwen2.5, das Alibaba unter Apache 2.0 lizenziert** — eine permissive Lizenz ohne Einschränkung des Einsatzzwecks, sodass das Aufsetzen von DeepSeeks MIT-Bedingungen keinen zusätzlichen Compliance-Aufwand erzeugt.',
+          '**Die Qwen-basierten Distills (1.5B, 7B, 14B, 32B) sind Fine-Tunes von Qwen2.5, das Alibaba unter Apache 2.0 lizenziert** — eine permissive Lizenz ohne Einschränkung des Einsatzzwecks, und DeepSeeks MIT-Bedingungen fügen keine weitere Nutzungsbeschränkung hinzu. Bewahren Sie die Lizenz- und Hinweistexte beider auf.',
           '**Die Llama-basierten Distills (8B, 70B) sind Fine-Tunes von Metas Llama 3.1-8B und Llama 3.3-70B, die unter der Llama Community License stehen — keiner rein permissiven Lizenz.** Diese verlangt eine Namensnennung ("Built with Llama") und untersagt die Nutzung durch Produkte oder Dienste mit mehr als 700 Millionen monatlich aktiven Nutzern ohne eine separate Lizenz von Meta. DeepSeeks MIT-Hinweis gilt für den eigenen Beitrag; er hebt diese vorgelagerten Bedingungen nicht auf, und ob eine MIT-Freigabe die Lizenz eines Basismodells vollständig überschreiben kann, wurde öffentlich infrage gestellt und ist nicht abschließend geklärt. Prüfen Sie vor einem kommerziellen Einsatz des 8B- oder 70B-Distills die Bedingungen der Llama-3.1/3.3-Community-Lizenz direkt, nicht nur DeepSeeks MIT-Hinweis.',
         ],
       },
@@ -304,7 +306,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM DeepSeek-R1 Distill 2026 : chaque quant',
     metaDescription: 'DeepSeek-R1 14B demande ~9.5 GB de VRAM en Q4_K_M et tient sur une carte 16 GB. Chaque distillation (1.5B–70B) par quant : Q8_0, FP16, fichier, GPU minimum.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs de LLM locaux dimensionnant un GPU pour une distillation DeepSeek-R1 selon les niveaux de quantification',
     affiliateDisclosure: true,
@@ -319,7 +321,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Combien de VRAM nécessite chaque distillation DeepSeek-R1 ?',
         answer: 'En Q4_K_M (par défaut Ollama) : 1.5B ≈ 1.6 GB, 7B ≈ 5.5 GB, 8B ≈ 6 GB, 14B ≈ 9.5 GB, 32B ≈ 20.5 GB, 70B ≈ 44 GB. Q8_0 représente environ 2× la taille Q4_K_M et FP16 environ 4×, donc le 32B en FP16 nécessite une configuration de classe 80 GB.',
         bullets: [
-          '1.5B : fichier ~1.1 GB, ~4 GB VRAM (ou CPU) en Q4_K_M',
+          '1.5B : fichier ~1.1 GB, ~1.6 GB VRAM (ou CPU) en Q4_K_M',
           '7B : fichier ~4.7 GB, ~5.5 GB VRAM — RTX 3060 12GB',
           '14B : fichier ~9 GB, ~9.5 GB VRAM — RTX 4060 Ti 16GB',
           '32B : fichier ~20 GB, ~20.5 GB VRAM — RTX 4090 24GB (juste)',
@@ -366,12 +368,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distillation': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'GPU minimum (Q4_K_M)': 'RTX 4090 24GB (juste)' },
           { 'Distillation': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'GPU minimum (Q4_K_M)': 'Deux GPU / 48 GB' },
         ],
-        note: 'Les fichiers s\'installent en Q4_K_M par défaut : `ollama run deepseek-r1:14b`. Le R1 complet 671B est exclu — il requiert ~376–404 GB en Q4 et est réservé aux centres de données.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Les fichiers s\'installent en Q4_K_M par défaut : <code>ollama run deepseek-r1:14b</code>. Le R1 complet 671B est exclu — il requiert ~376–404 GB en Q4 et est réservé aux centres de données.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -407,7 +410,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Licence des distillations DeepSeek-R1 : deux niveaux, pas un seul',
         content: [
           '**DeepSeek place la série R1 — les poids du modèle et ce dépôt — sous licence MIT,** qui autorise explicitement l\'usage commercial, la modification et la distillation vers d\'autres modèles. Cette licence MIT couvre le code propre de DeepSeek et le travail de fine-tuning ayant produit les distillations.',
-          '**Les distillations basées sur Qwen (1.5B, 7B, 14B, 32B) sont des fine-tunes de Qwen2.5, que Alibaba place sous licence Apache 2.0** — une licence permissive sans restriction de domaine d\'usage, donc superposer les conditions MIT de DeepSeek n\'ajoute aucune contrainte de conformité.',
+          '**Les distillations basées sur Qwen (1.5B, 7B, 14B, 32B) sont des fine-tunes de Qwen2.5, que Alibaba place sous licence Apache 2.0** — une licence permissive sans restriction de domaine d\'usage, et les conditions MIT de DeepSeek n\'ajoutent aucune restriction d\'usage. Conservez les textes de licence et les mentions des deux.',
           '**Les distillations basées sur Llama (8B, 70B) sont des fine-tunes des modèles Llama 3.1-8B et Llama 3.3-70B de Meta, régis par la Llama Community License, qui n\'est pas une licence purement permissive.** Elle impose une attribution (« Built with Llama ») et interdit l\'usage par tout produit ou service de plus de 700 millions d\'utilisateurs actifs mensuels sans licence séparée de Meta. La mention MIT de DeepSeek couvre sa propre contribution ; elle n\'efface pas ces conditions amont, et la question de savoir si une licence MIT peut primer sur la licence d\'un modèle de base a été publiquement soulevée sans réponse définitive. Avant tout déploiement commercial de la distillation 8B ou 70B, vérifiez directement les termes de la Llama 3.1/3.3 Community License, pas seulement la mention MIT de DeepSeek.',
         ],
       },
@@ -449,7 +452,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM早見表 2026：全量子化',
     metaDescription: 'DeepSeek-R1 14BはQ4_K_Mで約9.5 GBのVRAMを使い、16 GBカードに収まります。全Distill（1.5B〜70B）の量子化別VRAM・ファイルサイズ・最小GPUを掲載。',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '量子化レベルを横断してDeepSeek-R1 Distill向けにGPUをサイジングするローカルLLMユーザー',
     affiliateDisclosure: true,
@@ -464,7 +467,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'DeepSeek-R1の各Distillに必要なVRAMはどれくらいですか？',
         answer: 'Q4_K_M（Ollamaデフォルト）の場合：1.5B ≈ 1.6 GB、7B ≈ 5.5 GB、8B ≈ 6 GB、14B ≈ 9.5 GB、32B ≈ 20.5 GB、70B ≈ 44 GB。Q8_0はQ4_K_Mサイズの約2倍、FP16は約4倍なので、FP16の32Bには80 GBクラスの構成が必要です。',
         bullets: [
-          '1.5B：ファイル~1.1 GB、Q4_K_Mで~4 GB VRAM（またはCPU）',
+          '1.5B：ファイル~1.1 GB、Q4_K_Mで~1.6 GB VRAM（またはCPU）',
           '7B：ファイル~4.7 GB、~5.5 GB VRAM — RTX 3060 12GB',
           '14B：ファイル~9 GB、~9.5 GB VRAM — RTX 4060 Ti 16GB',
           '32B：ファイル~20 GB、~20.5 GB VRAM — RTX 4090 24GB（ギリギリ）',
@@ -511,12 +514,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', '最小GPU (Q4_K_M)': 'RTX 4090 24GB（ギリギリ）' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', '最小GPU (Q4_K_M)': 'デュアルGPU / 48 GB' },
         ],
-        note: 'ファイルはデフォルトでQ4_K_Mでインストールされます：`ollama run deepseek-r1:14b`。フルの671B R1は除外されています — Q4で~376–404 GBが必要で、データセンター専用です。',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'AmazonでRTX 3060 12GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'AmazonでRTX 4060 Ti 16GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'AmazonでRTX 4090 24GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'ファイルはデフォルトでQ4_K_Mでインストールされます：<code>ollama run deepseek-r1:14b</code>。フルの671B R1は除外されています — Q4で~376–404 GBが必要で、データセンター専用です。' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -552,7 +556,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'DeepSeek-R1 Distillのライセンス:1層ではなく2層',
         content: [
           '**DeepSeekはR1シリーズ(モデルの重みとこのリポジトリ)をMITライセンスで公開しています。** これは商用利用、改変、他モデルへのdistillationを明示的に許可するものです。このMITライセンスはDeepSeek自身のコードと、distillを作成するためのfine-tuning作業に適用されます。',
-          '**Qwenベースのdistill(1.5B、7B、14B、32B)はQwen2.5のfine-tuneで、AlibabaはこれをApache 2.0ライセンスで公開しています。** Apache 2.0は用途を制限しないpermissiveなライセンスのため、DeepSeekのMIT条件を重ねてもコンプライアンス上の追加負担は発生しません。',
+          '**Qwenベースのdistill(1.5B、7B、14B、32B)はQwen2.5のfine-tuneで、AlibabaはこれをApache 2.0ライセンスで公開しています。** Apache 2.0は用途を制限しないpermissiveなライセンスのため、DeepSeekのMIT条件が加わっても用途の制限は増えません。両方のライセンス文と通知は保持してください。',
           '**Llamaベースのdistill(8B、70B)はMetaのLlama 3.1-8BおよびLlama 3.3-70Bのfine-tuneで、単純なpermissiveライセンスではないLlama Community Licenseの対象です。** このライセンスは「Built with Llama」の表示義務を課し、月間アクティブユーザーが7億人を超える製品・サービスについてはMetaから別途ライセンスを取得しない限り利用を禁止しています。DeepSeekのMIT表記は自社の貢献分に適用されるものであり、この上流のライセンス条件を無効化するものではありません。MITライセンスがベースモデル自体のライセンスを完全に上書きできるかどうかは公に疑問視されており、決着していません。8Bまたは70Bのdistillを商用で展開する前に、DeepSeekのMIT表記だけでなくLlama 3.1/3.3 Community Licenseの条件を直接確認してください。',
         ],
       },
@@ -594,7 +598,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill 显存速查表 2026：全量化',
     metaDescription: 'DeepSeek-R1 14B 在 Q4_K_M 下约需 9.5 GB 显存，可装入 16 GB 显卡。按量化等级列出全部 distill（1.5B–70B）的显存、文件大小和最低 GPU。',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '需要为跨量化等级的 DeepSeek-R1 distill 选配 GPU 的本地 LLM 用户',
     affiliateDisclosure: true,
@@ -609,7 +613,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '每个 DeepSeek-R1 distill 需要多少显存？',
         answer: '在 Q4_K_M（Ollama 默认）下：1.5B ≈ 1.6 GB，7B ≈ 5.5 GB，8B ≈ 6 GB，14B ≈ 9.5 GB，32B ≈ 20.5 GB，70B ≈ 44 GB。Q8_0 约为 Q4_K_M 大小的 2 倍，FP16 约为 4 倍，因此 FP16 的 32B 需要 80 GB 级别的配置。',
         bullets: [
-          '1.5B：文件 ~1.1 GB，Q4_K_M 下 ~4 GB 显存（或 CPU）',
+          '1.5B：文件 ~1.1 GB，Q4_K_M 下 ~1.6 GB 显存（或 CPU）',
           '7B：文件 ~4.7 GB，~5.5 GB 显存 — RTX 3060 12GB',
           '14B：文件 ~9 GB，~9.5 GB 显存 — RTX 4060 Ti 16GB',
           '32B：文件 ~20 GB，~20.5 GB 显存 — RTX 4090 24GB（紧张）',
@@ -656,12 +660,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (显存)': '~20.5 GB', 'Q8_0 (显存)': '~36 GB', 'FP16 (显存)': '~67 GB', '最低 GPU (Q4_K_M)': 'RTX 4090 24GB（紧张）' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (显存)': '~44 GB', 'Q8_0 (显存)': '~76 GB', 'FP16 (显存)': '~142 GB', '最低 GPU (Q4_K_M)': '双 GPU / 48 GB' },
         ],
-        note: '文件默认以 Q4_K_M 安装：`ollama run deepseek-r1:14b`。完整的 671B R1 不在此列——它在 Q4 下需要 ~376–404 GB，仅限数据中心。',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: '在亚马逊购买 RTX 3060 12GB（产品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: '在亚马逊购买 RTX 4060 Ti 16GB（产品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: '在亚马逊购买 RTX 4090 24GB（产品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: '文件默认以 Q4_K_M 安装：<code>ollama run deepseek-r1:14b</code>。完整的 671B R1 不在此列——它在 Q4 下需要 ~376–404 GB，仅限数据中心。' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -697,7 +702,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'DeepSeek-R1 蒸馏版的许可:两层,而非一层',
         content: [
           '**DeepSeek 将 R1 系列——模型权重和本仓库——以 MIT 许可发布,** 明确允许商业使用、修改以及蒸馏到其他模型。该 MIT 许可适用于 DeepSeek 自身的代码以及生成这些蒸馏版所做的微调工作。',
-          '**基于 Qwen 的蒸馏版(1.5B、7B、14B、32B)是 Qwen2.5 的微调版本,阿里巴巴以 Apache 2.0 许可发布 Qwen2.5**——这是一种不限制使用场景的宽松许可,因此叠加 DeepSeek 的 MIT 条款不会带来额外的合规负担。',
+          '**基于 Qwen 的蒸馏版(1.5B、7B、14B、32B)是 Qwen2.5 的微调版本,阿里巴巴以 Apache 2.0 许可发布 Qwen2.5**——这是一种不限制使用场景的宽松许可,DeepSeek 的 MIT 条款也不增加新的使用限制。请保留两者的许可证和声明文本。',
           '**基于 Llama 的蒸馏版(8B、70B)是 Meta 的 Llama 3.1-8B 和 Llama 3.3-70B 的微调版本,受 Llama Community License 约束,而非单纯的宽松许可。** 该许可要求署名("Built with Llama"),并禁止月活跃用户超过 7 亿的产品或服务在未从 Meta 获得单独许可的情况下使用该模型。DeepSeek 的 MIT 标注仅覆盖其自身的贡献部分,并不会抹去这些上游条款;MIT 许可能否完全覆盖基础模型自身的许可,这一问题已被公开质疑,尚无权威结论。在将 8B 或 70B 蒸馏版用于商业部署之前,应直接核查 Llama 3.1/3.3 Community License 的条款,而不仅是 DeepSeek 的 MIT 标注。',
         ],
       },
@@ -739,7 +744,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM de DeepSeek-R1 Distill 2026: cada cuant.',
     metaDescription: 'DeepSeek-R1 14B necesita ~9.5 GB de VRAM en Q4_K_M y cabe en una tarjeta de 16 GB. Cada distill (1.5B–70B) por cuantización: Q8_0, FP16, archivo y GPU mínima.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios de LLM locales que dimensionan una GPU para un distill de DeepSeek-R1 según los niveles de cuantización',
     affiliateDisclosure: true,
@@ -754,7 +759,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '¿Cuánta VRAM necesita cada distill de DeepSeek-R1?',
         answer: 'En Q4_K_M (predeterminado de Ollama): 1.5B ≈ 1.6 GB, 7B ≈ 5.5 GB, 8B ≈ 6 GB, 14B ≈ 9.5 GB, 32B ≈ 20.5 GB, 70B ≈ 44 GB. Q8_0 es unas 2× el tamaño de Q4_K_M y FP16 unas 4×, por lo que el 32B en FP16 necesita una configuración de clase 80 GB.',
         bullets: [
-          '1.5B: archivo ~1.1 GB, ~4 GB de VRAM (o CPU) en Q4_K_M',
+          '1.5B: archivo ~1.1 GB, ~1.6 GB de VRAM (o CPU) en Q4_K_M',
           '7B: archivo ~4.7 GB, ~5.5 GB de VRAM — RTX 3060 12GB',
           '14B: archivo ~9 GB, ~9.5 GB de VRAM — RTX 4060 Ti 16GB',
           '32B: archivo ~20 GB, ~20.5 GB de VRAM — RTX 4090 24GB (ajustado)',
@@ -801,12 +806,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'GPU mínima (Q4_K_M)': 'RTX 4090 24GB (ajustado)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'GPU mínima (Q4_K_M)': 'Doble GPU / 48 GB' },
         ],
-        note: 'Los archivos se instalan en Q4_K_M de forma predeterminada: `ollama run deepseek-r1:14b`. El R1 completo de 671B queda excluido: requiere ~376–404 GB en Q4 y es solo para centros de datos.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Los archivos se instalan en Q4_K_M de forma predeterminada: <code>ollama run deepseek-r1:14b</code>. El R1 completo de 671B queda excluido: requiere ~376–404 GB en Q4 y es solo para centros de datos.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -842,7 +848,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Licencia de los destilados DeepSeek-R1: dos capas, no una',
         content: [
           '**DeepSeek publica la serie R1 —los pesos del modelo y este repositorio— bajo la licencia MIT,** que permite explícitamente el uso comercial, la modificación y la destilación hacia otros modelos. Esa licencia MIT cubre el código propio de DeepSeek y el trabajo de fine-tuning con el que se produjeron los destilados.',
-          '**Los destilados basados en Qwen (1.5B, 7B, 14B, 32B) son fine-tunes de Qwen2.5, que Alibaba licencia bajo Apache 2.0** —una licencia permisiva sin restricciones de uso, por lo que superponer las condiciones MIT de DeepSeek no añade ninguna carga de cumplimiento adicional.',
+          '**Los destilados basados en Qwen (1.5B, 7B, 14B, 32B) son fine-tunes de Qwen2.5, que Alibaba licencia bajo Apache 2.0** —una licencia permisiva sin restricciones de uso, y las condiciones MIT de DeepSeek no añaden ninguna restricción de uso. Conserva los textos de licencia y avisos de ambas.',
           '**Los destilados basados en Llama (8B, 70B) son fine-tunes de Llama 3.1-8B y Llama 3.3-70B de Meta, regidos por la Llama Community License, que no es una licencia puramente permisiva.** Esa licencia exige atribución ("Built with Llama") y prohíbe su uso por cualquier producto o servicio con más de 700 millones de usuarios activos mensuales sin una licencia separada de Meta. El aviso MIT de DeepSeek cubre su propia contribución; no elimina estas condiciones previas, y si una licencia MIT puede anular por completo la licencia de un modelo base es una cuestión planteada públicamente y sin resolución definitiva. Antes de desplegar comercialmente el destilado de 8B o 70B, verifica directamente los términos de la Llama 3.1/3.3 Community License, no solo el aviso MIT de DeepSeek.',
         ],
       },
@@ -884,7 +890,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM do DeepSeek-R1 Distill 2026: cada quant.',
     metaDescription: 'DeepSeek-R1 14B precisa de ~9.5 GB de VRAM no Q4_K_M e cabe em uma placa de 16 GB. Cada distill (1.5B–70B) por quant: Q8_0, FP16, arquivo e GPU mínima.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Usuários de LLMs locais dimensionando uma GPU para um distill do DeepSeek-R1 entre níveis de quantização',
     affiliateDisclosure: true,
@@ -899,7 +905,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Quanta VRAM cada distill do DeepSeek-R1 precisa?',
         answer: 'No Q4_K_M (padrão do Ollama): 1.5B ≈ 1.6 GB, 7B ≈ 5.5 GB, 8B ≈ 6 GB, 14B ≈ 9.5 GB, 32B ≈ 20.5 GB, 70B ≈ 44 GB. O Q8_0 é cerca de 2× o tamanho do Q4_K_M e o FP16 cerca de 4×, então o 32B em FP16 precisa de uma configuração da classe de 80 GB.',
         bullets: [
-          '1.5B: arquivo ~1.1 GB, ~4 GB de VRAM (ou CPU) no Q4_K_M',
+          '1.5B: arquivo ~1.1 GB, ~1.6 GB de VRAM (ou CPU) no Q4_K_M',
           '7B: arquivo ~4.7 GB, ~5.5 GB de VRAM — RTX 3060 12GB',
           '14B: arquivo ~9 GB, ~9.5 GB de VRAM — RTX 4060 Ti 16GB',
           '32B: arquivo ~20 GB, ~20.5 GB de VRAM — RTX 4090 24GB (apertado)',
@@ -946,12 +952,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'GPU mínima (Q4_K_M)': 'RTX 4090 24GB (apertado)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'GPU mínima (Q4_K_M)': 'Duas GPUs / 48 GB' },
         ],
-        note: 'Os arquivos são instalados em Q4_K_M por padrão: `ollama run deepseek-r1:14b`. O R1 completo de 671B está excluído — ele exige ~376–404 GB no Q4 e é apenas para data center.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Os arquivos são instalados em Q4_K_M por padrão: <code>ollama run deepseek-r1:14b</code>. O R1 completo de 671B está excluído — ele exige ~376–404 GB no Q4 e é apenas para data center.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -987,7 +994,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Licença dos destilados DeepSeek-R1: duas camadas, não uma',
         content: [
           '**A DeepSeek publica a série R1 — os pesos do modelo e este repositório — sob a licença MIT,** que permite explicitamente uso comercial, modificação e destilação para outros modelos. Essa licença MIT cobre o código da própria DeepSeek e o trabalho de fine-tuning usado para produzir os destilados.',
-          '**Os destilados baseados em Qwen (1.5B, 7B, 14B, 32B) são fine-tunes do Qwen2.5, que a Alibaba licencia sob Apache 2.0** — uma licença permissiva sem restrição de uso, então sobrepor os termos MIT da DeepSeek não cria nenhuma carga extra de conformidade.',
+          '**Os destilados baseados em Qwen (1.5B, 7B, 14B, 32B) são fine-tunes do Qwen2.5, que a Alibaba licencia sob Apache 2.0** — uma licença permissiva sem restrição de uso, e os termos MIT da DeepSeek não acrescentam nenhuma restrição de uso. Mantenha os textos de licença e avisos de ambos.',
           '**Os destilados baseados em Llama (8B, 70B) são fine-tunes do Llama 3.1-8B e do Llama 3.3-70B da Meta, regidos pela Llama Community License, que não é uma licença puramente permissiva.** Ela exige atribuição ("Built with Llama") e proíbe o uso por qualquer produto ou serviço com mais de 700 milhões de usuários ativos mensais sem uma licença separada da Meta. O aviso MIT da DeepSeek cobre apenas sua própria contribuição; ele não anula esses termos anteriores, e se uma licença MIT pode sobrepor por completo a licença de um modelo-base é uma questão levantada publicamente e sem resolução definitiva. Antes de implantar comercialmente o destilado de 8B ou 70B, verifique diretamente os termos da Llama 3.1/3.3 Community License, não apenas o aviso MIT da DeepSeek.',
         ],
       },
@@ -1029,7 +1036,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'جدول ⁨VRAM⁩ لـ ⁨DeepSeek-R1 Distill 2026⁩',
     metaDescription: 'يحتاج ⁨DeepSeek-R1 14B⁩ إلى نحو ⁨9.5 GB⁩ من ⁨VRAM⁩ عند ⁨Q4_K_M⁩ ويتسع في بطاقة ⁨16 GB⁩. كل نماذج ⁨distill⁩ (من ⁨1.5B⁩ إلى ⁨70B⁩) حسب التكميم: ⁨VRAM⁩ وحجم الملف وأدنى ⁨GPU⁩.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'مستخدمو نماذج LLM المحلية الذين يحددون حجم GPU لنموذج DeepSeek-R1 distill عبر مستويات التكميم',
     affiliateDisclosure: true,
@@ -1044,7 +1051,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'كم VRAM يحتاج كل نموذج DeepSeek-R1 distill؟',
         answer: 'عند Q4_K_M (الافتراضي في Ollama): 1.5B ≈ 1.6 GB، و7B ≈ 5.5 GB، و8B ≈ 6 GB، و14B ≈ 9.5 GB، و32B ≈ 20.5 GB، و70B ≈ 44 GB. يبلغ Q8_0 نحو ضعف حجم Q4_K_M، وFP16 نحو 4 أضعاف، لذا يحتاج 32B عند FP16 إلى إعداد من فئة 80 GB.',
         bullets: [
-          '1.5B: ملف ~1.1 GB، و~4 GB من VRAM (أو CPU) عند Q4_K_M',
+          '1.5B: ملف ~1.1 GB، و~1.6 GB من VRAM (أو CPU) عند Q4_K_M',
           '7B: ملف ~4.7 GB، و~5.5 GB من VRAM — RTX 3060 12GB',
           '14B: ملف ~9 GB، و~9.5 GB من VRAM — RTX 4060 Ti 16GB',
           '32B: ملف ~20 GB، و~20.5 GB من VRAM — RTX 4090 24GB (على الحد)',
@@ -1091,12 +1098,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'أدنى GPU (Q4_K_M)': 'RTX 4090 24GB (على الحد)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'أدنى GPU (Q4_K_M)': 'GPU مزدوج / 48 GB' },
         ],
-        note: 'تُثبّت الملفات بصيغة Q4_K_M افتراضيًا: `ollama run deepseek-r1:14b`. نموذج R1 الكامل بحجم 671B مستبعد — فهو يتطلب ~376–404 GB عند Q4 وهو مخصص لمراكز البيانات فقط.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'تُثبّت الملفات بصيغة Q4_K_M افتراضيًا: <code>ollama run deepseek-r1:14b</code>. نموذج R1 الكامل بحجم 671B مستبعد — فهو يتطلب ~376–404 GB عند Q4 وهو مخصص لمراكز البيانات فقط.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -1132,7 +1140,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'ترخيص نماذج DeepSeek-R1 المُقطّرة: طبقتان، لا طبقة واحدة',
         content: [
           '**تُرخّص DeepSeek سلسلة R1 — أوزان النموذج وهذا المستودع — بموجب ترخيص MIT،** الذي يسمح صريحًا بالاستخدام التجاري والتعديل والتقطير إلى نماذج أخرى. يشمل ترخيص MIT هذا كود DeepSeek نفسه وعمل الضبط الدقيق (fine-tuning) الذي أنتج هذه النماذج المُقطّرة.',
-          '**النماذج المُقطّرة المبنية على Qwen (1.5B، 7B، 14B، 32B) هي ضبط دقيق لـ Qwen2.5، الذي ترخّصه Alibaba بموجب Apache 2.0** — ترخيص متسامح لا يقيّد مجال الاستخدام، فتكديس شروط MIT الخاصة بـ DeepSeek فوقه لا يضيف أي عبء امتثال إضافي.',
+          '**النماذج المُقطّرة المبنية على Qwen (1.5B، 7B، 14B، 32B) هي ضبط دقيق لـ Qwen2.5، الذي ترخّصه Alibaba بموجب Apache 2.0** — ترخيص متسامح لا يقيّد مجال الاستخدام، ولا تضيف شروط MIT الخاصة بـ DeepSeek أي قيد إضافي على الاستخدام. احتفظ بنصوص الترخيص والإشعارات لكليهما.',
           '**النماذج المُقطّرة المبنية على Llama (8B، 70B) هي ضبط دقيق لـ Llama 3.1-8B وLlama 3.3-70B من Meta، وتخضع لترخيص Llama Community License، وهو ليس ترخيصًا متسامحًا بحتًا.** يفرض هذا الترخيص إسنادًا صريحًا ("Built with Llama") ويمنع استخدامه من قِبل أي منتج أو خدمة يتجاوز عدد مستخدميها النشطين شهريًا 700 مليون مستخدم دون ترخيص مستقل من Meta. إشعار MIT من DeepSeek يغطي مساهمتها الخاصة فقط؛ وهو لا يُلغي هذه الشروط السابقة، وما إذا كان ترخيص MIT يمكنه تجاوز ترخيص النموذج الأساسي بالكامل هو أمر أُثير علنًا ولم يُحسم بشكل نهائي. قبل أي استخدام تجاري للنموذج المُقطّر 8B أو 70B، يجب مراجعة شروط Llama 3.1/3.3 Community License مباشرة، لا إشعار MIT من DeepSeek فقط.',
         ],
       },
@@ -1174,7 +1182,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM 치트시트 2026',
     metaDescription: 'DeepSeek-R1 14B는 Q4_K_M에서 약 9.5 GB VRAM이 필요해 16 GB 카드에 들어갑니다. 모든 distill(1.5B–70B)의 양자화별 VRAM, 파일 크기, 최소 GPU를 정리했습니다.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '양자화 수준 전반에 걸쳐 DeepSeek-R1 distill용 GPU를 산정하는 로컬 LLM 사용자',
     affiliateDisclosure: true,
@@ -1189,7 +1197,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '각 DeepSeek-R1 distill은 VRAM이 얼마나 필요합니까?',
         answer: 'Q4_K_M(Ollama 기본값) 기준: 1.5B ≈ 1.6 GB, 7B ≈ 5.5 GB, 8B ≈ 6 GB, 14B ≈ 9.5 GB, 32B ≈ 20.5 GB, 70B ≈ 44 GB입니다. Q8_0은 Q4_K_M 크기의 약 2배, FP16은 약 4배이므로 FP16의 32B에는 80 GB급 구성이 필요합니다.',
         bullets: [
-          '1.5B: 파일 ~1.1 GB, Q4_K_M에서 ~4 GB VRAM(또는 CPU)',
+          '1.5B: 파일 ~1.1 GB, Q4_K_M에서 ~1.6 GB VRAM(또는 CPU)',
           '7B: 파일 ~4.7 GB, ~5.5 GB VRAM — RTX 3060 12GB',
           '14B: 파일 ~9 GB, ~9.5 GB VRAM — RTX 4060 Ti 16GB',
           '32B: 파일 ~20 GB, ~20.5 GB VRAM — RTX 4090 24GB(빠듯함)',
@@ -1236,12 +1244,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', '최소 GPU (Q4_K_M)': 'RTX 4090 24GB(빠듯함)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', '최소 GPU (Q4_K_M)': '듀얼 GPU / 48 GB' },
         ],
-        note: '파일은 기본적으로 Q4_K_M으로 설치됩니다: `ollama run deepseek-r1:14b`. 전체 671B R1은 제외됩니다 — Q4에서 ~376–404 GB가 필요하며 데이터센터 전용입니다.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'Amazon에서 RTX 3060 12GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'Amazon에서 RTX 4060 Ti 16GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'Amazon에서 RTX 4090 24GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: '파일은 기본적으로 Q4_K_M으로 설치됩니다: <code>ollama run deepseek-r1:14b</code>. 전체 671B R1은 제외됩니다 — Q4에서 ~376–404 GB가 필요하며 데이터센터 전용입니다.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -1277,7 +1286,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'DeepSeek-R1 Distill 라이선스: 하나가 아니라 두 개의 층',
         content: [
           '**DeepSeek는 R1 시리즈(모델 가중치와 이 저장소)를 MIT 라이선스로 공개합니다.** 이는 상업적 사용, 수정, 그리고 다른 모델로의 distillation을 명시적으로 허용합니다. 이 MIT 라이선스는 DeepSeek 자체 코드와 distill을 만들기 위한 fine-tuning 작업에 적용됩니다.',
-          '**Qwen 기반 distill(1.5B, 7B, 14B, 32B)은 Qwen2.5의 fine-tune이며, Alibaba는 Qwen2.5를 Apache 2.0 라이선스로 공개합니다.** Apache 2.0은 사용 분야를 제한하지 않는 permissive 라이선스이므로, DeepSeek의 MIT 조건을 그 위에 적용해도 추가적인 컴플라이언스 부담이 생기지 않습니다.',
+          '**Qwen 기반 distill(1.5B, 7B, 14B, 32B)은 Qwen2.5의 fine-tune이며, Alibaba는 Qwen2.5를 Apache 2.0 라이선스로 공개합니다.** Apache 2.0은 사용 분야를 제한하지 않는 permissive 라이선스이므로, DeepSeek의 MIT 조건도 사용 제한을 추가하지 않습니다. 두 라이선스 문구와 고지는 모두 유지하십시오.',
           '**Llama 기반 distill(8B, 70B)은 Meta의 Llama 3.1-8B 및 Llama 3.3-70B의 fine-tune이며, 단순한 permissive 라이선스가 아닌 Llama Community License의 적용을 받습니다.** 이 라이선스는 "Built with Llama" 표기를 의무화하며, 월간 활성 사용자(MAU)가 7억 명을 초과하는 제품이나 서비스는 Meta로부터 별도 라이선스를 받지 않으면 사용할 수 없도록 금지합니다. DeepSeek의 MIT 표기는 자사의 기여분에만 적용되며, 이러한 상위 라이선스 조건을 무효화하지 않습니다. MIT 라이선스가 기반 모델 자체의 라이선스를 완전히 대체할 수 있는지는 공개적으로 의문이 제기되었으며 아직 명확히 해결되지 않았습니다. 8B 또는 70B distill을 상업적으로 배포하기 전에는 DeepSeek의 MIT 표기뿐만 아니라 Llama 3.1/3.3 Community License 조항을 직접 확인해야 합니다.',
         ],
       },

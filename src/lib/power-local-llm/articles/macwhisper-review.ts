@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "Disclosure: this review mentions AquaVoice, which gave PromptQuorum free access to its product. PromptQuorum receives no payment and no commission from AquaVoice. The opinions and the usage described here are the author's own.",
     educationalLevel: 'Beginner',
     audience: 'Mac users who want local, on-device speech-to-text with a polished graphical app instead of a command-line tool',
@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper is a macOS app that transcribes audio, video, and live dictation on-device using OpenAI's Whisper models and Nvidia's Parakeet models, built by [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper).** It has a free tier (Whisper Base and Small models, microphone recording, 100+ languages, `.srt`/`.vtt`/`.txt` export) and a Pro tier sold as a **one-time purchase of €64 with lifetime updates** on [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), adding system-wide dictation, automatic meeting recording, speaker recognition, and batch transcription. A separate Mac App Store listing, \"Whisper Transcription\" by Good Snooze, uses a different model: free to download with in-app purchase tiers plus an optional cloud-based \"Assistant\" **subscription** — distinct from the one-time-purchase Gumroad Pro license. MacWhisper is macOS-only, with no official Windows or Linux build.",
+    leadAnswerBlock: "**MacWhisper is a macOS app that transcribes audio, video, and live dictation on-device using OpenAI's Whisper models and Nvidia's Parakeet models, built by [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper).** It has a free tier (Whisper Base and Small models, microphone recording, 100+ languages, `.srt`/`.vtt`/`.txt` export) and a Pro tier sold as a **one-time purchase of €64 with lifetime updates** on [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), adding system-wide dictation, automatic meeting recording, speaker recognition, and batch transcription. A separate Mac App Store listing, \"Whisper Transcription\" by Good Snooze, uses a different model: free to download with in-app purchase tiers plus an optional cloud-based \"Assistant\" **subscription** — distinct from the one-time-purchase Gumroad Pro license. MacWhisper is Apple-only, with no official Windows or Linux build. The App Store edition, Whisper Transcription, also runs on iPhone and iPad.",
     quickAnswerTop: {
       en: {
         question: 'Is MacWhisper free, and does it run fully offline?',
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pricing (Gumroad, direct): Free tier, and Pro at €64 one-time with lifetime updates — no subscription for the Gumroad license',
           'Pricing (Mac App Store SKU): free download with in-app-purchase Pro tiers and a separate, optional cloud "Assistant" subscription — a different structure from the Gumroad license',
           'Models: OpenAI Whisper (Base and Small on the free tier; larger sizes on Pro) plus Nvidia Parakeet models, per macwhisper.com\'s own description — no further public detail on which Parakeet variant is bundled',
-          'Platform: macOS only — no official Windows or Linux build as of this review',
+          'Platform: Mac (direct download); the App Store edition, Whisper Transcription, also runs on iPhone and iPad',
           'Mac App Store rating for "Whisper Transcription": 3.9 out of 5 from 158 ratings, verified directly on the App Store listing (id1668083311) as of this review — the only citable engagement number found; macwhisper.com itself makes no download-count or "most popular" claim',
         ],
         updatedDate: '2026-09',
@@ -84,7 +84,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pro tier: €64 one-time purchase with lifetime updates via [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) — system-wide dictation, automatic meeting recording, speaker recognition, batch transcription',
           'A separate Mac App Store SKU ("Whisper Transcription") uses in-app purchases plus an optional cloud "Assistant" subscription — a different pricing model from the Gumroad license',
           'Models: OpenAI Whisper and Nvidia Parakeet, both run on-device for core transcription',
-          'macOS only — no official Windows or Linux build',
+          'No Windows or Linux build; the direct Gumroad download is Mac only',
           'Mac App Store rating: 3.9/5 from 158 ratings (verified on the App Store listing, September 2026) — the only citable public engagement number; no independent popularity ranking was found for the Gumroad-distributed version',
         ],
         callouts: [
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: 'Platform Support and Hardware Requirements',
-        content: "**MacWhisper runs on macOS only.** [macwhisper.com](https://www.macwhisper.com)'s own product pages do not publish an exact minimum macOS version for the direct Gumroad download; the separate Mac App Store listing states a minimum of **macOS 15.0 or later**, which is the only officially documented version floor this review could confirm directly.",
+        content: "**The direct MacWhisper download runs on macOS only; the App Store edition, Whisper Transcription, also runs on iPhone and iPad.** [macwhisper.com](https://www.macwhisper.com)'s own product pages do not publish an exact minimum macOS version for the direct Gumroad download; the separate Mac App Store listing states a minimum of **macOS 15.0 or later**, which is the only officially documented version floor this review could confirm directly.",
         itemHeadings: true,
         columns: ['Platform', 'Support level', 'Notes'],
         rows: [
@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'You use a Mac and want a point-and-click app for transcribing files, meetings, and live dictation without installing Python or a terminal tool',
               'You would rather pay once (€64, Pro, via Gumroad) than assemble and maintain a free open-source pipeline yourself',
               'You want built-in extras beyond raw transcription — automatic meeting recording, speaker recognition, and system-wide dictation',
-              'You are comfortable with a macOS-only tool and do not need to run the same workflow on Windows or Linux',
+              'You are comfortable with a Apple-only tool and do not need to run the same workflow on Windows or Linux',
             ],
           },
           {
@@ -174,10 +174,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: 'Competitors and Alternatives',
-        content: "MacWhisper's closest comparisons are the two other local speech-to-text tools this site has reviewed. All three run speech recognition on your own hardware, but they target very different users: MacWhisper is a polished, paid, macOS-only consumer app, while whisper.cpp and faster-whisper are free, open-source, developer-facing tools you run from a command line or embed in your own code.",
+        content: "MacWhisper's closest comparisons are the two other local speech-to-text tools this site has reviewed. All three run speech recognition on your own hardware, but they target very different users: MacWhisper is a polished, paid, Apple-only consumer app, while whisper.cpp and faster-whisper are free, open-source, developer-facing tools you run from a command line or embed in your own code.",
         columns: ['Tool', 'Interface', 'Platforms', 'Price', 'Best For'],
         rows: [
-          { 'Tool': 'MacWhisper', 'Interface': 'Packaged GUI app', 'Platforms': 'macOS only', 'Price': 'Free tier / €64 Pro one-time', 'Best For': 'Mac users who want a point-and-click app' },
+          { 'Tool': 'MacWhisper', 'Interface': 'Packaged GUI app', 'Platforms': 'macOS; App Store edition also iPhone/iPad', 'Price': 'Free tier / €64 Pro one-time', 'Best For': 'Mac users who want a point-and-click app' },
           { 'Tool': '[whisper.cpp](/power-local-llm/whisper-cpp-review)', 'Interface': 'CLI / library (C/C++)', 'Platforms': 'Mac/Win/Linux + Raspberry Pi', 'Price': 'Free, MIT license', 'Best For': 'Developers embedding STT with no Python runtime' },
           { 'Tool': '[faster-whisper](/power-local-llm/faster-whisper-review)', 'Interface': 'Python library', 'Platforms': 'Mac/Win/Linux', 'Price': 'Free, MIT license', 'Best For': 'Developers wanting CTranslate2-accelerated Whisper in Python' },
           { 'Tool': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interface': "Cloud dictation app", 'Platforms': "macOS/Windows/iOS/Android", 'Price': "Free tier / from $8 per month", 'Best For': "Dictating prompts into any app" },
@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Common Mistakes When Evaluating MacWhisper',
-        content: 'These mistakes come from conflating MacWhisper\'s two different distribution channels, or expecting it to behave like a cross-platform developer library rather than the paid, macOS-only consumer app it actually is.',
+        content: 'These mistakes come from conflating MacWhisper\'s two different distribution channels, or expecting it to behave like a cross-platform developer library rather than the paid, Apple-only consumer app it actually is.',
         subsections: [
           {
             title: 'Mistake 1: Assuming the Gumroad Pro price and the App Store price are the same purchase',
@@ -220,7 +220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'Is MacWhisper free?', a: "MacWhisper has a free tier (Whisper Base and Small models, mic recording, 100+ languages, srt/vtt/txt export) per macwhisper.com. The Pro tier is a one-time purchase of €64 with lifetime updates on Gumroad — not a subscription. A separate Mac App Store SKU uses in-app purchases plus an optional subscription add-on." },
-          { q: 'Does MacWhisper run on Windows or Linux?', a: "No. MacWhisper is macOS-only, with no Windows or Linux build found on macwhisper.com as of this review." },
+          { q: 'Does MacWhisper run on Windows or Linux?', a: "No. MacWhisper is Apple-only, with no Windows or Linux build found on macwhisper.com as of this review. The App Store edition, Whisper Transcription, also runs on iPhone and iPad." },
           { q: 'Does MacWhisper support Nvidia Parakeet models?', a: "Yes — macwhisper.com's own product description lists \"Whisper, Parakeet and other AI models\" as supported, though it does not specify which Parakeet variant is bundled." },
           { q: 'Is the MacWhisper Pro license a subscription?', a: "The Gumroad-distributed Pro license is a one-time purchase (€64) with lifetime updates, not a subscription. The separate Mac App Store SKU (\"Whisper Transcription\") offers an optional cloud-based \"Assistant\" feature as a recurring subscription, in addition to one-time in-app-purchase tiers — check which product you're buying." },
           { q: 'What is MacWhisper\'s Mac App Store rating?', a: "The \"Whisper Transcription\" Mac App Store listing (id1668083311) shows 3.9 out of 5 from 158 ratings, verified directly on the App Store as of this review. This is the only citable public engagement number found for MacWhisper; the developer's own site makes no download-count or popularity claim." },
@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "Offenlegung: Diese Rezension erwähnt AquaVoice, das PromptQuorum kostenlosen Zugang zu seinem Produkt gewährt hat. PromptQuorum erhält von AquaVoice weder eine Zahlung noch eine Provision. Die Meinungen und die hier beschriebene Nutzung sind die des Autors.",
     educationalLevel: 'Beginner',
     audience: 'Mac-Nutzer, die lokale Sprache-zu-Text-Umwandlung mit einer aufgeräumten grafischen App statt einem Kommandozeilen-Tool möchten',
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper ist eine macOS-App von [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper), die Audio, Video und Live-Diktate lokal auf dem Gerät mithilfe der Whisper-Modelle von OpenAI und der Parakeet-Modelle von Nvidia transkribiert.** Es gibt eine kostenlose Stufe (Whisper Base und Small, Mikrofonaufnahme, über 100 Sprachen, `.srt`/`.vtt`/`.txt`-Export) und eine Pro-Stufe, die als **Einmalkauf für €64 mit lebenslangen Updates** über [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) verkauft wird — dazu kommen systemweites Diktieren, automatische Meeting-Aufnahme, Sprechererkennung und Batch-Transkription. Ein separater Mac-App-Store-Eintrag namens \"Whisper Transcription\" von Good Snooze nutzt ein anderes Modell: kostenloser Download mit In-App-Käufen sowie einem optionalen Cloud-basierten \"Assistant\"-**Abonnement** — getrennt von der einmalig gekauften Gumroad-Pro-Lizenz. MacWhisper läuft ausschließlich unter macOS, ohne offiziellen Windows- oder Linux-Build.",
+    leadAnswerBlock: "**MacWhisper ist eine macOS-App von [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper), die Audio, Video und Live-Diktate lokal auf dem Gerät mithilfe der Whisper-Modelle von OpenAI und der Parakeet-Modelle von Nvidia transkribiert.** Es gibt eine kostenlose Stufe (Whisper Base und Small, Mikrofonaufnahme, über 100 Sprachen, `.srt`/`.vtt`/`.txt`-Export) und eine Pro-Stufe, die als **Einmalkauf für €64 mit lebenslangen Updates** über [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) verkauft wird — dazu kommen systemweites Diktieren, automatische Meeting-Aufnahme, Sprechererkennung und Batch-Transkription. Ein separater Mac-App-Store-Eintrag namens \"Whisper Transcription\" von Good Snooze nutzt ein anderes Modell: kostenloser Download mit In-App-Käufen sowie einem optionalen Cloud-basierten \"Assistant\"-**Abonnement** — getrennt von der einmalig gekauften Gumroad-Pro-Lizenz. MacWhisper läuft ausschließlich unter macOS, ohne offiziellen Windows- oder Linux-Build. Die App-Store-Ausgabe Whisper Transcription läuft auch auf iPhone und iPad.",
     quickAnswerTop: {
       de: {
         question: 'Ist MacWhisper kostenlos, und läuft es vollständig offline?',
@@ -290,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preise (Gumroad, direkt): kostenlose Stufe, Pro für €64 einmalig mit lebenslangen Updates — kein Abonnement für die Gumroad-Lizenz',
           'Preise (Mac-App-Store-SKU): kostenloser Download mit In-App-Kauf-Pro-Stufen und einem separaten, optionalen Cloud-\"Assistant\"-Abonnement — eine andere Struktur als die Gumroad-Lizenz',
           'Modelle: OpenAI Whisper (Base und Small in der kostenlosen Stufe, größere Modelle in Pro) sowie Nvidia-Parakeet-Modelle, laut der eigenen Beschreibung von macwhisper.com — keine weiteren öffentlichen Details zur gebündelten Parakeet-Variante',
-          'Plattform: nur macOS — kein offizieller Windows- oder Linux-Build zum Zeitpunkt dieser Bewertung',
+          'Plattform: Mac (Direktdownload); die App-Store-Ausgabe Whisper Transcription läuft auch auf iPhone und iPad',
           'Mac-App-Store-Bewertung für \"Whisper Transcription\": 3,9 von 5 bei 158 Bewertungen, direkt im App-Store-Eintrag (id1668083311) verifiziert — die einzige belastbare Kennzahl; macwhisper.com selbst nennt keine Download-Zahl oder Popularitätsangabe',
         ],
         updatedDate: '2026-09',
@@ -322,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pro-Stufe: €64 Einmalkauf mit lebenslangen Updates über [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) — systemweites Diktieren, automatische Meeting-Aufnahme, Sprechererkennung, Batch-Transkription',
           'Eine separate Mac-App-Store-SKU (\"Whisper Transcription\") nutzt In-App-Käufe plus ein optionales Cloud-\"Assistant\"-Abonnement — ein anderes Preismodell als die Gumroad-Lizenz',
           'Modelle: OpenAI Whisper und Nvidia Parakeet, beide für die Kern-Transkription lokal auf dem Gerät ausgeführt',
-          'Nur macOS — kein offizieller Windows- oder Linux-Build',
+          'Kein Windows- oder Linux-Build; der Gumroad-Direktdownload ist nur für den Mac',
           'Mac-App-Store-Bewertung: 3,9/5 bei 158 Bewertungen (im App-Store-Eintrag verifiziert, September 2026) — die einzige belastbare öffentliche Kennzahl; für die über Gumroad vertriebene Version wurde kein unabhängiges Popularitätsranking gefunden',
         ],
         callouts: [
@@ -373,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: 'Plattformen und Hardwareanforderungen',
-        content: "**MacWhisper läuft ausschließlich unter macOS.** Die eigenen Produktseiten von [macwhisper.com](https://www.macwhisper.com) nennen für den direkten Gumroad-Download keine exakte Mindest-macOS-Version; der separate Mac-App-Store-Eintrag gibt **macOS 15.0 oder neuer** als Minimum an — die einzige offiziell dokumentierte Versionsuntergrenze, die diese Bewertung direkt bestätigen konnte.",
+        content: "**Der MacWhisper-Direktdownload läuft nur auf macOS; die App-Store-Ausgabe Whisper Transcription läuft auch auf iPhone und iPad.** Die eigenen Produktseiten von [macwhisper.com](https://www.macwhisper.com) nennen für den direkten Gumroad-Download keine exakte Mindest-macOS-Version; der separate Mac-App-Store-Eintrag gibt **macOS 15.0 oder neuer** als Minimum an — die einzige offiziell dokumentierte Versionsuntergrenze, die diese Bewertung direkt bestätigen konnte.",
         itemHeadings: true,
         columns: ['Plattform', 'Unterstützungsgrad', 'Hinweise'],
         rows: [
@@ -415,7 +415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "MacWhisper lässt sich am direktesten mit den zwei anderen, auf dieser Seite bewerteten lokalen Sprache-zu-Text-Tools vergleichen. Alle drei führen Spracherkennung auf eigener Hardware aus, richten sich aber an sehr unterschiedliche Nutzergruppen: MacWhisper ist eine aufgeräumte, kostenpflichtige, nur für macOS verfügbare Consumer-App, während whisper.cpp und faster-whisper kostenlose, quelloffene, entwicklerorientierte Tools sind, die per Kommandozeile ausgeführt oder in eigenen Code eingebettet werden.",
         columns: ['Tool', 'Oberfläche', 'Plattformen', 'Preis', 'Am besten für'],
         rows: [
-          { 'Tool': 'MacWhisper', 'Oberfläche': 'Verpackte GUI-App', 'Plattformen': 'Nur macOS', 'Preis': 'Kostenlose Stufe / €64 Pro einmalig', 'Am besten für': 'Mac-Nutzer, die eine klickbare App wollen' },
+          { 'Tool': 'MacWhisper', 'Oberfläche': 'Verpackte GUI-App', 'Plattformen': 'macOS; App-Store-Ausgabe auch iPhone/iPad', 'Preis': 'Kostenlose Stufe / €64 Pro einmalig', 'Am besten für': 'Mac-Nutzer, die eine klickbare App wollen' },
           { 'Tool': '[whisper.cpp](/de/power-local-llm/whisper-cpp-review)', 'Oberfläche': 'CLI / Bibliothek (C/C++)', 'Plattformen': 'Mac/Win/Linux + Raspberry Pi', 'Preis': 'Kostenlos, MIT-Lizenz', 'Am besten für': 'Entwickler, die STT ohne Python-Runtime einbetten' },
           { 'Tool': '[faster-whisper](/de/power-local-llm/faster-whisper-review)', 'Oberfläche': 'Python-Bibliothek', 'Plattformen': 'Mac/Win/Linux', 'Preis': 'Kostenlos, MIT-Lizenz', 'Am besten für': 'Entwickler, die CTranslate2-beschleunigtes Whisper in Python wollen' },
           { 'Tool': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Oberfläche': "Cloud-Diktier-App", 'Plattformen': "macOS/Windows/iOS/Android", 'Preis': "Gratis-Stufe / ab $8 pro Monat", 'Am besten für': "Prompts in beliebige Apps diktieren" },
@@ -458,7 +458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Ist MacWhisper kostenlos?', a: "MacWhisper hat laut macwhisper.com eine kostenlose Stufe (Whisper Base und Small, Mikrofonaufnahme, über 100 Sprachen, srt/vtt/txt-Export). Die Pro-Stufe ist ein Einmalkauf für €64 mit lebenslangen Updates über Gumroad — kein Abonnement. Eine separate Mac-App-Store-SKU nutzt In-App-Käufe plus ein optionales Abonnement-Add-on." },
-          { q: 'Läuft MacWhisper unter Windows oder Linux?', a: "Nein. MacWhisper läuft ausschließlich unter macOS; auf macwhisper.com wurde zum Zeitpunkt dieser Bewertung kein Windows- oder Linux-Build gefunden." },
+          { q: 'Läuft MacWhisper unter Windows oder Linux?', a: "Nein. MacWhisper läuft ausschließlich unter macOS; auf macwhisper.com wurde zum Zeitpunkt dieser Bewertung kein Windows- oder Linux-Build gefunden. Die App-Store-Ausgabe Whisper Transcription läuft auch auf iPhone und iPad." },
           { q: 'Unterstützt MacWhisper Nvidia-Parakeet-Modelle?', a: "Ja — die eigene Produktbeschreibung von macwhisper.com listet \"Whisper, Parakeet und weitere KI-Modelle\" als unterstützt, nennt aber nicht, welche Parakeet-Variante gebündelt ist." },
           { q: 'Ist die MacWhisper-Pro-Lizenz ein Abonnement?', a: "Die über Gumroad vertriebene Pro-Lizenz ist ein Einmalkauf (€64) mit lebenslangen Updates, kein Abonnement. Die separate Mac-App-Store-SKU (\"Whisper Transcription\") bietet zusätzlich zu einmaligen In-App-Kauf-Stufen eine optionale, Cloud-basierte \"Assistant\"-Funktion als wiederkehrendes Abonnement — prüfen Sie, welches Produkt Sie kaufen." },
           { q: 'Wie ist die Mac-App-Store-Bewertung von MacWhisper?', a: "Der Mac-App-Store-Eintrag \"Whisper Transcription\" (id1668083311) zeigt 3,9 von 5 bei 158 Bewertungen, direkt im App Store verifiziert zum Zeitpunkt dieser Bewertung. Dies ist die einzige belastbare öffentliche Kennzahl für MacWhisper; die eigene Website des Entwicklers nennt keine Download-Zahl oder Popularitätsangabe." },
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "Transparence : cette analyse mentionne AquaVoice, qui a offert à PromptQuorum un accès gratuit à son produit. PromptQuorum ne reçoit ni paiement ni commission de la part d'AquaVoice. Les opinions et l'usage décrits ici sont ceux de l'auteur.",
     educationalLevel: 'Beginner',
     audience: 'Utilisateurs Mac qui veulent une transcription vocale locale via une application graphique soignée plutôt qu\'un outil en ligne de commande',
@@ -518,7 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper est une application macOS de [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) qui transcrit l'audio, la vidéo et la dictée en direct sur l'appareil grâce aux modèles Whisper d'OpenAI et Parakeet de Nvidia.** Elle propose un niveau gratuit (modèles Whisper Base et Small, enregistrement micro, plus de 100 langues, export `.srt`/`.vtt`/`.txt`) et un niveau Pro vendu en **achat unique à 64 € avec mises à jour à vie** sur [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), ajoutant la dictée système, l'enregistrement automatique de réunions, la reconnaissance des locuteurs et la transcription par lots. Une fiche séparée sur le Mac App Store, \"Whisper Transcription\" par Good Snooze, utilise un autre modèle : téléchargement gratuit avec paliers d'achat intégré et un **abonnement** cloud optionnel \"Assistant\" — distinct de la licence Pro Gumroad à achat unique. MacWhisper est exclusivement macOS, sans build Windows ou Linux officiel.",
+    leadAnswerBlock: "**MacWhisper est une application macOS de [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) qui transcrit l'audio, la vidéo et la dictée en direct sur l'appareil grâce aux modèles Whisper d'OpenAI et Parakeet de Nvidia.** Elle propose un niveau gratuit (modèles Whisper Base et Small, enregistrement micro, plus de 100 langues, export `.srt`/`.vtt`/`.txt`) et un niveau Pro vendu en **achat unique à 64 € avec mises à jour à vie** sur [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), ajoutant la dictée système, l'enregistrement automatique de réunions, la reconnaissance des locuteurs et la transcription par lots. Une fiche séparée sur le Mac App Store, \"Whisper Transcription\" par Good Snooze, utilise un autre modèle : téléchargement gratuit avec paliers d'achat intégré et un **abonnement** cloud optionnel \"Assistant\" — distinct de la licence Pro Gumroad à achat unique. MacWhisper est exclusivement macOS, sans build Windows ou Linux officiel. L’édition App Store, Whisper Transcription, fonctionne aussi sur iPhone et iPad.",
     quickAnswerTop: {
       fr: {
         question: 'MacWhisper est-il gratuit, et fonctionne-t-il entièrement hors ligne ?',
@@ -528,7 +528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tarifs (Gumroad, direct) : niveau gratuit, et Pro à 64 € en achat unique avec mises à jour à vie — pas d\'abonnement pour la licence Gumroad',
           'Tarifs (fiche Mac App Store) : téléchargement gratuit avec paliers Pro en achat intégré et un abonnement cloud \"Assistant\" séparé et optionnel — une structure différente de la licence Gumroad',
           'Modèles : OpenAI Whisper (Base et Small dans le niveau gratuit, tailles supérieures en Pro) plus les modèles Nvidia Parakeet, selon la description de macwhisper.com — aucun détail public supplémentaire sur la variante Parakeet incluse',
-          'Plateforme : macOS uniquement — aucun build Windows ou Linux officiel au moment de cet avis',
+          'Plateforme : Mac (téléchargement direct) ; l’édition App Store, Whisper Transcription, fonctionne aussi sur iPhone et iPad',
           'Note sur le Mac App Store pour \"Whisper Transcription\" : 3,9 sur 5 pour 158 notes, vérifiée directement sur la fiche App Store (id1668083311) au moment de cet avis — le seul chiffre d\'engagement citable trouvé ; macwhisper.com lui-même ne revendique aucun nombre de téléchargements ni popularité',
         ],
         updatedDate: '2026-09',
@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Niveau Pro : 64 € en achat unique avec mises à jour à vie via [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) — dictée système, enregistrement automatique de réunions, reconnaissance des locuteurs, transcription par lots',
           'Une fiche Mac App Store séparée (\"Whisper Transcription\") utilise des achats intégrés plus un abonnement cloud \"Assistant\" optionnel — un modèle tarifaire différent de la licence Gumroad',
           'Modèles : OpenAI Whisper et Nvidia Parakeet, tous deux exécutés sur l\'appareil pour la transcription principale',
-          'macOS uniquement — aucun build Windows ou Linux officiel',
+          'Aucun build Windows ou Linux ; le téléchargement direct Gumroad est réservé au Mac',
           'Note Mac App Store : 3,9/5 pour 158 notes (vérifiée sur la fiche App Store, septembre 2026) — le seul chiffre d\'engagement public citable ; aucun classement de popularité indépendant trouvé pour la version distribuée via Gumroad',
         ],
         callouts: [
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: 'Plateformes et configuration matérielle requise',
-        content: "**MacWhisper fonctionne uniquement sur macOS.** Les pages produit de [macwhisper.com](https://www.macwhisper.com) ne publient pas de version macOS minimale exacte pour le téléchargement direct via Gumroad ; la fiche Mac App Store séparée indique un minimum de **macOS 15.0 ou ultérieur**, la seule limite de version officiellement documentée que cet avis a pu confirmer directement.",
+        content: "**Le téléchargement direct de MacWhisper fonctionne uniquement sur macOS ; l’édition App Store, Whisper Transcription, fonctionne aussi sur iPhone et iPad.** Les pages produit de [macwhisper.com](https://www.macwhisper.com) ne publient pas de version macOS minimale exacte pour le téléchargement direct via Gumroad ; la fiche Mac App Store séparée indique un minimum de **macOS 15.0 ou ultérieur**, la seule limite de version officiellement documentée que cet avis a pu confirmer directement.",
         itemHeadings: true,
         columns: ['Plateforme', 'Niveau de support', 'Remarques'],
         rows: [
@@ -653,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "Les comparaisons les plus directes pour MacWhisper sont les deux autres outils de transcription vocale locale évalués sur ce site. Les trois exécutent la reconnaissance vocale sur votre propre matériel, mais visent des utilisateurs très différents : MacWhisper est une application grand public soignée, payante, exclusivement macOS, tandis que whisper.cpp et faster-whisper sont des outils gratuits, open source, destinés aux développeurs, exécutés en ligne de commande ou intégrés dans votre propre code.",
         columns: ['Outil', 'Interface', 'Plateformes', 'Prix', 'Idéal pour'],
         rows: [
-          { 'Outil': 'MacWhisper', 'Interface': 'Application GUI packagée', 'Plateformes': 'macOS uniquement', 'Prix': 'Niveau gratuit / Pro 64 € en achat unique', 'Idéal pour': 'Utilisateurs Mac voulant une application cliquable' },
+          { 'Outil': 'MacWhisper', 'Interface': 'Application GUI packagée', 'Plateformes': 'macOS ; édition App Store aussi sur iPhone/iPad', 'Prix': 'Niveau gratuit / Pro 64 € en achat unique', 'Idéal pour': 'Utilisateurs Mac voulant une application cliquable' },
           { 'Outil': '[whisper.cpp](/fr/power-local-llm/whisper-cpp-review)', 'Interface': 'CLI / bibliothèque (C/C++)', 'Plateformes': 'Mac/Win/Linux + Raspberry Pi', 'Prix': 'Gratuit, licence MIT', 'Idéal pour': 'Développeurs intégrant la transcription sans runtime Python' },
           { 'Outil': '[faster-whisper](/fr/power-local-llm/faster-whisper-review)', 'Interface': 'Bibliothèque Python', 'Plateformes': 'Mac/Win/Linux', 'Prix': 'Gratuit, licence MIT', 'Idéal pour': 'Développeurs voulant Whisper accéléré par CTranslate2 en Python' },
           { 'Outil': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interface': "Application de dictée cloud", 'Plateformes': "macOS/Windows/iOS/Android", 'Prix': "Offre gratuite / dès $8 par mois", 'Idéal pour': "Dicter des prompts dans toute application" },
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'MacWhisper est-il gratuit ?', a: "MacWhisper propose un niveau gratuit (modèles Whisper Base et Small, enregistrement micro, plus de 100 langues, export srt/vtt/txt) selon macwhisper.com. Le niveau Pro est un achat unique de 64 € avec mises à jour à vie sur Gumroad — pas un abonnement. Une fiche Mac App Store distincte utilise des achats intégrés plus un module d'abonnement optionnel." },
-          { q: 'MacWhisper fonctionne-t-il sous Windows ou Linux ?', a: "Non. MacWhisper est exclusivement macOS ; aucun build Windows ou Linux n'a été trouvé sur macwhisper.com au moment de cet avis." },
+          { q: 'MacWhisper fonctionne-t-il sous Windows ou Linux ?', a: "Non. MacWhisper est exclusivement macOS ; aucun build Windows ou Linux n'a été trouvé sur macwhisper.com au moment de cet avis. L’édition App Store, Whisper Transcription, fonctionne aussi sur iPhone et iPad." },
           { q: 'MacWhisper prend-il en charge les modèles Nvidia Parakeet ?', a: "Oui — la description produit de macwhisper.com liste \"Whisper, Parakeet et d'autres modèles d'IA\" comme pris en charge, sans préciser quelle variante Parakeet est incluse." },
           { q: 'La licence MacWhisper Pro est-elle un abonnement ?', a: "La licence Pro distribuée via Gumroad est un achat unique (64 €) avec mises à jour à vie, pas un abonnement. La fiche Mac App Store séparée (\"Whisper Transcription\") propose en plus une fonction cloud \"Assistant\" optionnelle sous forme d'abonnement récurrent, en complément de paliers d'achat intégré uniques — vérifiez quel produit vous achetez." },
           { q: 'Quelle est la note de MacWhisper sur le Mac App Store ?', a: "La fiche Mac App Store \"Whisper Transcription\" (id1668083311) affiche 3,9 sur 5 pour 158 notes, vérifiée directement sur l'App Store au moment de cet avis. C'est le seul chiffre d'engagement public citable trouvé pour MacWhisper ; le site du développeur ne revendique aucun nombre de téléchargements ni popularité." },
@@ -736,7 +736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "Divulgación: esta reseña menciona AquaVoice, que dio a PromptQuorum acceso gratuito a su producto. PromptQuorum no recibe ningún pago ni comisión de AquaVoice. Las opiniones y el uso descrito aquí son del autor.",
     educationalLevel: 'Beginner',
     audience: 'Usuarios de Mac que quieren transcripción de voz a texto local con una aplicación gráfica cuidada en lugar de una herramienta de línea de comandos',
@@ -756,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper es una app de macOS de [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) que transcribe audio, vídeo y dictado en vivo en el dispositivo usando los modelos Whisper de OpenAI y Parakeet de Nvidia.** Tiene un nivel gratuito (modelos Whisper Base y Small, grabación por micrófono, más de 100 idiomas, exportación `.srt`/`.vtt`/`.txt`) y un nivel Pro que se vende como **compra única de 64 € con actualizaciones de por vida** en [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), que añade dictado en todo el sistema, grabación automática de reuniones, reconocimiento de hablantes y transcripción por lotes. Una ficha separada en la Mac App Store, \"Whisper Transcription\" de Good Snooze, usa otro modelo: descarga gratuita con compras dentro de la app y una **suscripción** opcional en la nube llamada \"Assistant\" — distinta de la licencia Pro de pago único de Gumroad. MacWhisper es exclusivo de macOS, sin build oficial para Windows o Linux.",
+    leadAnswerBlock: "**MacWhisper es una app de macOS de [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) que transcribe audio, vídeo y dictado en vivo en el dispositivo usando los modelos Whisper de OpenAI y Parakeet de Nvidia.** Tiene un nivel gratuito (modelos Whisper Base y Small, grabación por micrófono, más de 100 idiomas, exportación `.srt`/`.vtt`/`.txt`) y un nivel Pro que se vende como **compra única de 64 € con actualizaciones de por vida** en [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), que añade dictado en todo el sistema, grabación automática de reuniones, reconocimiento de hablantes y transcripción por lotes. Una ficha separada en la Mac App Store, \"Whisper Transcription\" de Good Snooze, usa otro modelo: descarga gratuita con compras dentro de la app y una **suscripción** opcional en la nube llamada \"Assistant\" — distinta de la licencia Pro de pago único de Gumroad. MacWhisper es exclusivo de macOS, sin build oficial para Windows o Linux. La edición de App Store, Whisper Transcription, también funciona en iPhone y iPad.",
     quickAnswerTop: {
       es: {
         question: '¿MacWhisper es gratis, y funciona totalmente sin conexión?',
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Precios (Gumroad, directo): nivel gratuito, y Pro a 64 € de pago único con actualizaciones de por vida — sin suscripción para la licencia de Gumroad',
           'Precios (ficha de la Mac App Store): descarga gratuita con niveles Pro de compra dentro de la app y una suscripción en la nube "Assistant" separada y opcional — una estructura distinta a la licencia de Gumroad',
           'Modelos: OpenAI Whisper (Base y Small en el nivel gratuito, tamaños mayores en Pro) más modelos Nvidia Parakeet, según la propia descripción de macwhisper.com — sin más detalles públicos sobre qué variante de Parakeet se incluye',
-          'Plataforma: solo macOS — sin build oficial para Windows o Linux al momento de esta reseña',
+          'Plataforma: Mac (descarga directa); la edición de App Store, Whisper Transcription, también funciona en iPhone y iPad',
           'Valoración en la Mac App Store para "Whisper Transcription": 3,9 de 5 con 158 valoraciones, verificado directamente en la ficha de la App Store (id1668083311) al momento de esta reseña — la única cifra de participación citable encontrada; macwhisper.com no reclama ningún número de descargas ni afirmación de popularidad',
         ],
         updatedDate: '2026-09',
@@ -798,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nivel Pro: 64 € de pago único con actualizaciones de por vida vía [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) — dictado en todo el sistema, grabación automática de reuniones, reconocimiento de hablantes, transcripción por lotes',
           'Una ficha separada en la Mac App Store ("Whisper Transcription") usa compras dentro de la app más una suscripción opcional en la nube "Assistant" — un modelo de precios distinto al de la licencia de Gumroad',
           'Modelos: OpenAI Whisper y Nvidia Parakeet, ambos ejecutados en el dispositivo para la transcripción principal',
-          'Solo macOS — sin build oficial para Windows o Linux',
+          'Sin build para Windows o Linux; la descarga directa de Gumroad es solo para Mac',
           'Valoración en la Mac App Store: 3,9/5 con 158 valoraciones (verificado en la ficha de la App Store, septiembre de 2026) — la única cifra pública de participación citable; no se encontró ningún ranking de popularidad independiente para la versión distribuida por Gumroad',
         ],
         callouts: [
@@ -849,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: 'Compatibilidad de plataformas y requisitos de hardware',
-        content: "**MacWhisper solo funciona en macOS.** Las páginas de producto de [macwhisper.com](https://www.macwhisper.com) no publican una versión mínima exacta de macOS para la descarga directa de Gumroad; la ficha separada de la Mac App Store indica un mínimo de **macOS 15.0 o posterior**, el único límite de versión documentado oficialmente que esta reseña pudo confirmar directamente.",
+        content: "**La descarga directa de MacWhisper funciona solo en macOS; la edición de App Store, Whisper Transcription, también funciona en iPhone y iPad.** Las páginas de producto de [macwhisper.com](https://www.macwhisper.com) no publican una versión mínima exacta de macOS para la descarga directa de Gumroad; la ficha separada de la Mac App Store indica un mínimo de **macOS 15.0 o posterior**, el único límite de versión documentado oficialmente que esta reseña pudo confirmar directamente.",
         itemHeadings: true,
         columns: ['Plataforma', 'Nivel de soporte', 'Notas'],
         rows: [
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "Las comparaciones más directas de MacWhisper son las otras dos herramientas de transcripción de voz local que este sitio ha reseñado. Las tres ejecutan reconocimiento de voz en tu propio hardware, pero apuntan a usuarios muy distintos: MacWhisper es una app de consumo cuidada, de pago y exclusiva de macOS, mientras que whisper.cpp y faster-whisper son herramientas gratuitas, de código abierto y orientadas a desarrolladores, que se ejecutan desde la línea de comandos o se integran en tu propio código.",
         columns: ['Herramienta', 'Interfaz', 'Plataformas', 'Precio', 'Ideal para'],
         rows: [
-          { 'Herramienta': 'MacWhisper', 'Interfaz': 'App GUI empaquetada', 'Plataformas': 'Solo macOS', 'Precio': 'Nivel gratuito / Pro 64 € de pago único', 'Ideal para': 'Usuarios de Mac que quieren una app de apuntar y hacer clic' },
+          { 'Herramienta': 'MacWhisper', 'Interfaz': 'App GUI empaquetada', 'Plataformas': 'macOS; edición App Store también iPhone/iPad', 'Precio': 'Nivel gratuito / Pro 64 € de pago único', 'Ideal para': 'Usuarios de Mac que quieren una app de apuntar y hacer clic' },
           { 'Herramienta': '[whisper.cpp](/es/power-local-llm/whisper-cpp-review)', 'Interfaz': 'CLI / biblioteca (C/C++)', 'Plataformas': 'Mac/Win/Linux + Raspberry Pi', 'Precio': 'Gratis, licencia MIT', 'Ideal para': 'Desarrolladores que integran STT sin runtime de Python' },
           { 'Herramienta': '[faster-whisper](/es/power-local-llm/faster-whisper-review)', 'Interfaz': 'Biblioteca Python', 'Plataformas': 'Mac/Win/Linux', 'Precio': 'Gratis, licencia MIT', 'Ideal para': 'Desarrolladores que quieren Whisper acelerado con CTranslate2 en Python' },
           { 'Herramienta': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interfaz': "App de dictado en la nube", 'Plataformas': "macOS/Windows/iOS/Android", 'Precio': "Nivel gratis / desde $8 al mes", 'Ideal para': "Dictar prompts en cualquier app" },
@@ -934,7 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿MacWhisper es gratis?', a: "MacWhisper tiene un nivel gratuito (modelos Whisper Base y Small, grabación por micrófono, más de 100 idiomas, exportación srt/vtt/txt) según macwhisper.com. El nivel Pro es una compra única de 64 € con actualizaciones de por vida en Gumroad — no una suscripción. Una ficha separada de la Mac App Store usa compras dentro de la app más un complemento de suscripción opcional." },
-          { q: '¿MacWhisper funciona en Windows o Linux?', a: "No. MacWhisper es exclusivo de macOS; no se encontró ningún build para Windows o Linux en macwhisper.com al momento de esta reseña." },
+          { q: '¿MacWhisper funciona en Windows o Linux?', a: "No. MacWhisper es exclusivo de macOS; no se encontró ningún build para Windows o Linux en macwhisper.com al momento de esta reseña. La edición de App Store, Whisper Transcription, también funciona en iPhone y iPad." },
           { q: '¿MacWhisper es compatible con los modelos Nvidia Parakeet?', a: "Sí — la propia descripción del producto en macwhisper.com lista \"Whisper, Parakeet y otros modelos de IA\" como compatibles, aunque no especifica qué variante de Parakeet se incluye." },
           { q: '¿La licencia Pro de MacWhisper es una suscripción?', a: "La licencia Pro distribuida por Gumroad es una compra única (64 €) con actualizaciones de por vida, no una suscripción. La ficha separada de la Mac App Store (\"Whisper Transcription\") ofrece además una función opcional en la nube \"Assistant\" como suscripción recurrente, además de niveles de compra única dentro de la app — comprueba qué producto estás comprando." },
           { q: '¿Cuál es la valoración de MacWhisper en la Mac App Store?', a: "La ficha de la Mac App Store \"Whisper Transcription\" (id1668083311) muestra 3,9 de 5 con 158 valoraciones, verificado directamente en la App Store al momento de esta reseña. Es la única cifra pública de participación citable encontrada para MacWhisper; el propio sitio del desarrollador no reclama ningún número de descargas ni popularidad." },
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "Divulgação: esta análise menciona o AquaVoice, que deu ao PromptQuorum acesso gratuito ao produto. O PromptQuorum não recebe pagamento nem comissão do AquaVoice. As opiniões e o uso descrito aqui são do autor.",
     educationalLevel: 'Beginner',
     audience: 'Usuários de Mac que querem transcrição de voz para texto local com um aplicativo gráfico bem-acabado em vez de uma ferramenta de linha de comando',
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper é um app de macOS da [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) que transcreve áudio, vídeo e ditado ao vivo no dispositivo usando os modelos Whisper da OpenAI e Parakeet da Nvidia.** Ele tem um nível gratuito (modelos Whisper Base e Small, gravação por microfone, mais de 100 idiomas, exportação `.srt`/`.vtt`/`.txt`) e um nível Pro vendido como **compra única de €64 com atualizações vitalícias** no [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), adicionando ditado em todo o sistema, gravação automática de reuniões, reconhecimento de locutores e transcrição em lote. Uma listagem separada na Mac App Store, \"Whisper Transcription\" da Good Snooze, usa outro modelo: download gratuito com níveis de compra no app e uma **assinatura** opcional em nuvem chamada \"Assistant\" — distinta da licença Pro de compra única do Gumroad. O MacWhisper é exclusivo para macOS, sem build oficial para Windows ou Linux.",
+    leadAnswerBlock: "**MacWhisper é um app de macOS da [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) que transcreve áudio, vídeo e ditado ao vivo no dispositivo usando os modelos Whisper da OpenAI e Parakeet da Nvidia.** Ele tem um nível gratuito (modelos Whisper Base e Small, gravação por microfone, mais de 100 idiomas, exportação `.srt`/`.vtt`/`.txt`) e um nível Pro vendido como **compra única de €64 com atualizações vitalícias** no [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper), adicionando ditado em todo o sistema, gravação automática de reuniões, reconhecimento de locutores e transcrição em lote. Uma listagem separada na Mac App Store, \"Whisper Transcription\" da Good Snooze, usa outro modelo: download gratuito com níveis de compra no app e uma **assinatura** opcional em nuvem chamada \"Assistant\" — distinta da licença Pro de compra única do Gumroad. O MacWhisper é exclusivo para macOS, sem build oficial para Windows ou Linux. A edição da App Store, Whisper Transcription, também roda em iPhone e iPad.",
     quickAnswerTop: {
       pt: {
         question: 'O MacWhisper é gratuito, e funciona totalmente offline?',
@@ -1004,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preços (Gumroad, direto): nível gratuito, e Pro por €64 em compra única com atualizações vitalícias — sem assinatura para a licença do Gumroad',
           'Preços (listagem da Mac App Store): download gratuito com níveis Pro de compra no app e uma assinatura em nuvem "Assistant" separada e opcional — uma estrutura diferente da licença do Gumroad',
           'Modelos: OpenAI Whisper (Base e Small no nível gratuito, tamanhos maiores no Pro) mais modelos Nvidia Parakeet, segundo a própria descrição do macwhisper.com — sem mais detalhes públicos sobre qual variante do Parakeet está incluída',
-          'Plataforma: apenas macOS — sem build oficial para Windows ou Linux no momento desta análise',
+          'Plataforma: Mac (download direto); a edição da App Store, Whisper Transcription, também roda em iPhone e iPad',
           'Avaliação na Mac App Store para "Whisper Transcription": 3,9 de 5 com 158 avaliações, verificado diretamente na listagem da App Store (id1668083311) no momento desta análise — o único número de engajamento citável encontrado; o próprio macwhisper.com não reivindica nenhum número de downloads ou popularidade',
         ],
         updatedDate: '2026-09',
@@ -1036,7 +1036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nível Pro: €64 em compra única com atualizações vitalícias via [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) — ditado em todo o sistema, gravação automática de reuniões, reconhecimento de locutores, transcrição em lote',
           'Uma listagem separada na Mac App Store ("Whisper Transcription") usa compras no app mais uma assinatura opcional em nuvem "Assistant" — um modelo de preços diferente da licença do Gumroad',
           'Modelos: OpenAI Whisper e Nvidia Parakeet, ambos executados no dispositivo para a transcrição principal',
-          'Apenas macOS — sem build oficial para Windows ou Linux',
+          'Sem build para Windows ou Linux; o download direto pelo Gumroad é só para Mac',
           'Avaliação na Mac App Store: 3,9/5 com 158 avaliações (verificado na listagem da App Store, setembro de 2026) — o único número público de engajamento citável; nenhum ranking de popularidade independente foi encontrado para a versão distribuída pelo Gumroad',
         ],
         callouts: [
@@ -1087,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: 'Suporte a plataformas e requisitos de hardware',
-        content: "**O MacWhisper roda apenas em macOS.** As páginas de produto do [macwhisper.com](https://www.macwhisper.com) não publicam uma versão mínima exata do macOS para o download direto do Gumroad; a listagem separada da Mac App Store indica um mínimo de **macOS 15.0 ou posterior**, o único limite de versão oficialmente documentado que esta análise conseguiu confirmar diretamente.",
+        content: "**O download direto do MacWhisper roda apenas em macOS; a edição da App Store, Whisper Transcription, também roda em iPhone e iPad.** As páginas de produto do [macwhisper.com](https://www.macwhisper.com) não publicam uma versão mínima exata do macOS para o download direto do Gumroad; a listagem separada da Mac App Store indica um mínimo de **macOS 15.0 ou posterior**, o único limite de versão oficialmente documentado que esta análise conseguiu confirmar diretamente.",
         itemHeadings: true,
         columns: ['Plataforma', 'Nível de suporte', 'Notas'],
         rows: [
@@ -1129,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "As comparações mais diretas do MacWhisper são as outras duas ferramentas de transcrição de voz local que este site já analisou. As três executam reconhecimento de voz no seu próprio hardware, mas visam usuários bem diferentes: o MacWhisper é um app de consumo bem-acabado, pago e exclusivo de macOS, enquanto whisper.cpp e faster-whisper são ferramentas gratuitas, de código aberto e voltadas a desenvolvedores, executadas por linha de comando ou incorporadas ao seu próprio código.",
         columns: ['Ferramenta', 'Interface', 'Plataformas', 'Preço', 'Melhor para'],
         rows: [
-          { 'Ferramenta': 'MacWhisper', 'Interface': 'App GUI empacotado', 'Plataformas': 'Apenas macOS', 'Preço': 'Nível gratuito / Pro €64 compra única', 'Melhor para': 'Usuários de Mac que querem um app de apontar e clicar' },
+          { 'Ferramenta': 'MacWhisper', 'Interface': 'App GUI empacotado', 'Plataformas': 'macOS; edição da App Store também iPhone/iPad', 'Preço': 'Nível gratuito / Pro €64 compra única', 'Melhor para': 'Usuários de Mac que querem um app de apontar e clicar' },
           { 'Ferramenta': '[whisper.cpp](/pt/power-local-llm/whisper-cpp-review)', 'Interface': 'CLI / biblioteca (C/C++)', 'Plataformas': 'Mac/Win/Linux + Raspberry Pi', 'Preço': 'Gratuito, licença MIT', 'Melhor para': 'Desenvolvedores que incorporam STT sem runtime Python' },
           { 'Ferramenta': '[faster-whisper](/pt/power-local-llm/faster-whisper-review)', 'Interface': 'Biblioteca Python', 'Plataformas': 'Mac/Win/Linux', 'Preço': 'Gratuito, licença MIT', 'Melhor para': 'Desenvolvedores que querem Whisper acelerado por CTranslate2 em Python' },
           { 'Ferramenta': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interface': "App de ditado na nuvem", 'Plataformas': "macOS/Windows/iOS/Android", 'Preço': "Nível grátis / a partir de $8 por mês", 'Melhor para': "Ditar prompts em qualquer app" },
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O MacWhisper é gratuito?', a: "O MacWhisper tem um nível gratuito (modelos Whisper Base e Small, gravação por microfone, mais de 100 idiomas, exportação srt/vtt/txt) segundo o macwhisper.com. O nível Pro é uma compra única de €64 com atualizações vitalícias no Gumroad — não uma assinatura. Uma listagem separada da Mac App Store usa compras no app mais um complemento de assinatura opcional." },
-          { q: 'O MacWhisper roda em Windows ou Linux?', a: "Não. O MacWhisper é exclusivo de macOS; nenhum build para Windows ou Linux foi encontrado no macwhisper.com no momento desta análise." },
+          { q: 'O MacWhisper roda em Windows ou Linux?', a: "Não. O MacWhisper é exclusivo de macOS; nenhum build para Windows ou Linux foi encontrado no macwhisper.com no momento desta análise. A edição da App Store, Whisper Transcription, também roda em iPhone e iPad." },
           { q: 'O MacWhisper suporta os modelos Nvidia Parakeet?', a: "Sim — a própria descrição do produto no macwhisper.com lista \"Whisper, Parakeet e outros modelos de IA\" como suportados, embora não especifique qual variante do Parakeet está incluída." },
           { q: 'A licença Pro do MacWhisper é uma assinatura?', a: "A licença Pro distribuída pelo Gumroad é uma compra única (€64) com atualizações vitalícias, não uma assinatura. A listagem separada da Mac App Store (\"Whisper Transcription\") oferece, além dos níveis de compra única no app, um recurso opcional em nuvem chamado \"Assistant\" como assinatura recorrente — verifique qual produto você está comprando." },
           { q: 'Qual é a avaliação do MacWhisper na Mac App Store?', a: "A listagem da Mac App Store \"Whisper Transcription\" (id1668083311) mostra 3,9 de 5 com 158 avaliações, verificado diretamente na App Store no momento desta análise. Esse é o único número público de engajamento citável encontrado para o MacWhisper; o próprio site do desenvolvedor não reivindica número de downloads nem popularidade." },
@@ -1212,7 +1212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "開示：本レビューで取り上げるAquaVoiceは、PromptQuorumに製品への無料アクセスを提供した。PromptQuorumはAquaVoiceから報酬も手数料も受け取っていない。ここで述べる意見と使用体験は筆者自身のものである。",
     educationalLevel: 'Beginner',
     audience: 'コマンドラインツールではなく、洗練されたグラフィカルアプリでローカル音声文字起こしを使いたいMacユーザー',
@@ -1232,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisperは[Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper)によるmacOSアプリで、OpenAIのWhisperモデルとNvidiaのParakeetモデルを使い、音声・動画・ライブ音声入力をデバイス上で文字起こしする。** 無料プラン（Whisper BaseとSmallモデル、マイク録音、100以上の言語、`.srt`/`.vtt`/`.txt`エクスポート）と、[Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)で**買い切り64ユーロ・永久アップデート付き**で販売されるProプランがあり、システム全体での音声入力、自動会議録音、話者認識、バッチ文字起こしが追加される。Good Snoozeによる別のMac App Storeリスト「Whisper Transcription」は異なるモデルを採用しており、無料ダウンロードにアプリ内課金のプラン、およびオプションのクラウドベース「Assistant」**サブスクリプション**がある——買い切りのGumroad Proライセンスとは別物。MacWhisperはmacOS専用で、公式のWindowsまたはLinuxビルドはない。",
+    leadAnswerBlock: "**MacWhisperは[Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper)によるmacOSアプリで、OpenAIのWhisperモデルとNvidiaのParakeetモデルを使い、音声・動画・ライブ音声入力をデバイス上で文字起こしする。** 無料プラン（Whisper BaseとSmallモデル、マイク録音、100以上の言語、`.srt`/`.vtt`/`.txt`エクスポート）と、[Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)で**買い切り64ユーロ・永久アップデート付き**で販売されるProプランがあり、システム全体での音声入力、自動会議録音、話者認識、バッチ文字起こしが追加される。Good Snoozeによる別のMac App Storeリスト「Whisper Transcription」は異なるモデルを採用しており、無料ダウンロードにアプリ内課金のプラン、およびオプションのクラウドベース「Assistant」**サブスクリプション**がある——買い切りのGumroad Proライセンスとは別物。MacWhisperはmacOS専用で、公式のWindowsまたはLinuxビルドはない。App Store版のWhisper TranscriptionはiPhoneとiPadでも動作する。",
     quickAnswerTop: {
       ja: {
         question: 'MacWhisperは無料か、完全にオフラインで動作するか？',
@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '価格（Gumroad、直接）: 無料プラン、そしてProは買い切り64ユーロ・永久アップデート付き——Gumroadライセンスにサブスクリプションなし',
           '価格（Mac App Storeリスト）: 無料ダウンロード、アプリ内課金のProプラン、および別のオプションのクラウド「Assistant」サブスクリプション——Gumroadライセンスとは異なる構造',
           'モデル: OpenAI Whisper（無料プランはBaseとSmall、Proでより大きいサイズ）に加え、macwhisper.com自身の説明によるとNvidia Parakeetモデル——どのParakeetバリアントが同梱されているかについての公開された詳細はさらにない',
-          'プラットフォーム: macOSのみ——本レビュー時点で公式のWindowsまたはLinuxビルドはなし',
+          'プラットフォーム: Mac（直接ダウンロード）。App Store版のWhisper TranscriptionはiPhoneとiPadでも動作',
           '「Whisper Transcription」のMac App Store評価: 5点満点中3.9点、158件の評価——本レビュー時点でApp Storeリスト（id1668083311）上で直接確認された唯一の引用可能なエンゲージメント数値。macwhisper.com自体はダウンロード数や「最も人気」といった主張は一切していない',
         ],
         updatedDate: '2026-09',
@@ -1274,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Proプラン: [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)経由で買い切り64ユーロ・永久アップデート付き——システム全体での音声入力、自動会議録音、話者認識、バッチ文字起こし',
           '別のMac App Storeリスト（「Whisper Transcription」）はアプリ内課金と、オプションのクラウド「Assistant」サブスクリプションを採用——Gumroadライセンスとは異なる価格モデル',
           'モデル: OpenAI WhisperとNvidia Parakeetの両方が、コア文字起こしのためにデバイス上で実行される',
-          'macOSのみ——公式のWindowsまたはLinuxビルドはなし',
+          'WindowsおよびLinux版はなし。Gumroadの直接ダウンロード版はMac専用',
           'Mac App Store評価: 5点満点中3.9点、158件の評価（App Storeリストで確認、2026年9月時点）——唯一の引用可能な公開エンゲージメント数値。Gumroad配布版については独立した人気ランキングは見つからなかった',
         ],
         callouts: [
@@ -1325,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: 'プラットフォーム対応とハードウェア要件',
-        content: "**MacWhisperはmacOS専用で動作する。** [macwhisper.com](https://www.macwhisper.com)自身の製品ページでは、直接のGumroadダウンロードに関する正確な最小macOSバージョンは公開されていない。別のMac App Storeリストでは**macOS 15.0以降**が最小要件とされており、これは本レビューが直接確認できた唯一の公式に文書化されたバージョン下限である。",
+        content: "**MacWhisperの直接ダウンロード版はmacOSのみで動作し、App Store版のWhisper TranscriptionはiPhoneとiPadでも動作する。** [macwhisper.com](https://www.macwhisper.com)自身の製品ページでは、直接のGumroadダウンロードに関する正確な最小macOSバージョンは公開されていない。別のMac App Storeリストでは**macOS 15.0以降**が最小要件とされており、これは本レビューが直接確認できた唯一の公式に文書化されたバージョン下限である。",
         itemHeadings: true,
         columns: ['プラットフォーム', 'サポートレベル', '備考'],
         rows: [
@@ -1367,7 +1367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "MacWhisperの最も直接的な比較対象は、本サイトがレビュー済みの他の2つのローカル音声文字起こしツールである。3つとも自分のハードウェア上で音声認識を実行するが、対象ユーザーは大きく異なる。MacWhisperは洗練された有料の、macOS専用のコンシューマー向けアプリであるのに対し、whisper.cppとfaster-whisperは無料でオープンソースの、開発者向けツールであり、コマンドラインから実行するか自分のコードに組み込む。",
         columns: ['ツール', 'インターフェース', 'プラットフォーム', '価格', '最適な用途'],
         rows: [
-          { 'ツール': 'MacWhisper', 'インターフェース': 'パッケージ化されたGUIアプリ', 'プラットフォーム': 'macOSのみ', '価格': '無料プラン / Pro買い切り64ユーロ', '最適な用途': 'クリック操作のアプリが欲しいMacユーザー' },
+          { 'ツール': 'MacWhisper', 'インターフェース': 'パッケージ化されたGUIアプリ', 'プラットフォーム': 'macOS（App Store版はiPhone/iPadも対応）', '価格': '無料プラン / Pro買い切り64ユーロ', '最適な用途': 'クリック操作のアプリが欲しいMacユーザー' },
           { 'ツール': '[whisper.cpp](/ja/power-local-llm/whisper-cpp-review)', 'インターフェース': 'CLI / ライブラリ（C/C++）', 'プラットフォーム': 'Mac/Win/Linux + Raspberry Pi', '価格': '無料、MITライセンス', '最適な用途': 'Pythonランタイムなしで STTを組み込む開発者' },
           { 'ツール': '[faster-whisper](/ja/power-local-llm/faster-whisper-review)', 'インターフェース': 'Pythonライブラリ', 'プラットフォーム': 'Mac/Win/Linux', '価格': '無料、MITライセンス', '最適な用途': 'PythonでCTranslate2高速化Whisperを使いたい開発者' },
           { 'ツール': "[AquaVoice](/power-local-llm/aquavoice-review)", 'インターフェース': "クラウド型音声入力アプリ", 'プラットフォーム': "macOS/Windows/iOS/Android", '価格': "無料プラン / 月額$8から", '最適な用途': "あらゆるアプリへのプロンプト音声入力" },
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'MacWhisperは無料ですか？', a: "macwhisper.comによると、MacWhisperには無料プラン（Whisper BaseとSmallモデル、マイク録音、100以上の言語、srt/vtt/txtエクスポート）がある。Proプランは、Gumroadで買い切り64ユーロ・永久アップデート付き——サブスクリプションではない。別のMac App Storeリストではアプリ内課金とオプションのサブスクリプション追加機能を使用する。" },
-          { q: 'MacWhisperはWindowsやLinuxで動作しますか？', a: "いいえ。MacWhisperはmacOS専用であり、本レビュー時点でmacwhisper.comにWindowsまたはLinuxビルドは見つからなかった。" },
+          { q: 'MacWhisperはWindowsやLinuxで動作しますか？', a: "いいえ。MacWhisperはmacOS専用であり、本レビュー時点でmacwhisper.comにWindowsまたはLinuxビルドは見つからなかった。App Store版のWhisper TranscriptionはiPhoneとiPadでも動作する。" },
           { q: 'MacWhisperはNvidia Parakeetモデルに対応していますか？', a: "はい——macwhisper.com自身の製品説明は「Whisper、Parakeet、その他のAIモデル」を対応として挙げているが、どのParakeetバリアントが同梱されているかは明記していない。" },
           { q: 'MacWhisper Proライセンスはサブスクリプションですか？', a: "Gumroadで配布されるProライセンスは買い切り（64ユーロ）・永久アップデート付きであり、サブスクリプションではない。別のMac App Storeリスト（「Whisper Transcription」）は、一度限りのアプリ内課金プランに加え、クラウドベースの「Assistant」機能をオプションの継続的なサブスクリプションとして提供している——どちらの商品を購入しているか確認すること。" },
           { q: 'MacWhisperのMac App Store評価はどれくらいですか？', a: "Mac App Storeの「Whisper Transcription」リスト（id1668083311）は、本レビュー時点でApp Store上で直接確認したところ、5点満点中3.9点、158件の評価を示している。これはMacWhisperについて見つかった唯一の引用可能な公開エンゲージメント数値であり、開発元自身のサイトはダウンロード数や人気に関する主張を一切していない。" },
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "披露声明：本评测提到的AquaVoice为PromptQuorum提供了其产品的免费使用权限。PromptQuorum未从AquaVoice获得任何付款或佣金。文中的观点和所述使用体验均为作者个人所有。",
     educationalLevel: 'Beginner',
     audience: '希望通过精美的图形应用而非命令行工具进行本地语音转文字的Mac用户',
@@ -1470,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper是[Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper)开发的一款macOS应用,使用OpenAI的Whisper模型和Nvidia的Parakeet模型在设备本地转录音频、视频和实时听写。** 它提供免费版(Whisper Base和Small模型、麦克风录音、100多种语言、`.srt`/`.vtt`/`.txt`导出)以及在[Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)上以**一次性64欧元、附带终身更新**方式销售的Pro版,增加了系统级听写、自动会议录制、说话人识别和批量转录功能。Good Snooze旗下另一个独立的Mac App Store条目\"Whisper Transcription\"采用不同模式:免费下载,附带应用内购买档位,以及可选的云端\"Assistant\"**订阅**——与一次性购买的Gumroad Pro许可证不同。MacWhisper仅支持macOS,没有官方Windows或Linux版本。",
+    leadAnswerBlock: "**MacWhisper是[Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper)开发的一款macOS应用,使用OpenAI的Whisper模型和Nvidia的Parakeet模型在设备本地转录音频、视频和实时听写。** 它提供免费版(Whisper Base和Small模型、麦克风录音、100多种语言、`.srt`/`.vtt`/`.txt`导出)以及在[Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)上以**一次性64欧元、附带终身更新**方式销售的Pro版,增加了系统级听写、自动会议录制、说话人识别和批量转录功能。Good Snooze旗下另一个独立的Mac App Store条目\"Whisper Transcription\"采用不同模式:免费下载,附带应用内购买档位,以及可选的云端\"Assistant\"**订阅**——与一次性购买的Gumroad Pro许可证不同。MacWhisper仅支持macOS,没有官方Windows或Linux版本。App Store 版本 Whisper Transcription 也支持 iPhone 和 iPad。",
     quickAnswerTop: {
       zh: {
         question: 'MacWhisper是免费的吗?它是否完全离线运行?',
@@ -1480,7 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '定价(Gumroad,直接购买):免费版,以及一次性64欧元、附带终身更新的Pro版——Gumroad许可证无订阅',
           '定价(Mac App Store条目):免费下载,附带应用内购买的Pro档位,以及独立的可选云端\"Assistant\"订阅——与Gumroad许可证结构不同',
           '模型:根据macwhisper.com自身描述,提供OpenAI Whisper(免费版为Base和Small,Pro版为更大尺寸)以及Nvidia Parakeet模型——尚无关于具体捆绑哪种Parakeet变体的公开细节',
-          '平台:仅支持macOS——截至本评测时无官方Windows或Linux版本',
+          '平台：Mac（直接下载）；App Store 版本 Whisper Transcription 也支持 iPhone 和 iPad',
           '\"Whisper Transcription\"的Mac App Store评分:5分中的3.9分,共158条评分,截至本评测时直接在App Store条目(id1668083311)上验证——这是找到的唯一可引用的参与度数据;macwhisper.com本身未声称任何下载量或\"最受欢迎\"之类的说法',
         ],
         updatedDate: '2026-09',
@@ -1512,7 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pro版:通过[Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)一次性支付64欧元、附带终身更新——系统级听写、自动会议录制、说话人识别、批量转录',
           '独立的Mac App Store条目(\"Whisper Transcription\")采用应用内购买加可选云端\"Assistant\"订阅——与Gumroad许可证不同的定价模式',
           '模型:OpenAI Whisper和Nvidia Parakeet均在设备本地运行,用于核心转录',
-          '仅支持macOS——无官方Windows或Linux版本',
+          '无 Windows 或 Linux 版本；Gumroad 直接下载版仅限 Mac',
           'Mac App Store评分:5分中的3.9分,共158条评分(在App Store条目上验证,2026年9月)——唯一可引用的公开参与度数据;未找到针对Gumroad发行版本的独立人气排名',
         ],
         callouts: [
@@ -1563,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: '平台支持与硬件要求',
-        content: "**MacWhisper仅在macOS上运行。** [macwhisper.com](https://www.macwhisper.com)自身的产品页面并未为直接的Gumroad下载版本公布确切的最低macOS版本;独立的Mac App Store条目则注明最低要求为**macOS 15.0或更高版本**,这是本评测能够直接确认的唯一官方文档记录的版本下限。",
+        content: "**MacWhisper 直接下载版仅在 macOS 上运行；App Store 版本 Whisper Transcription 也支持 iPhone 和 iPad。** [macwhisper.com](https://www.macwhisper.com)自身的产品页面并未为直接的Gumroad下载版本公布确切的最低macOS版本;独立的Mac App Store条目则注明最低要求为**macOS 15.0或更高版本**,这是本评测能够直接确认的唯一官方文档记录的版本下限。",
         itemHeadings: true,
         columns: ['平台', '支持程度', '备注'],
         rows: [
@@ -1585,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '你使用Mac,希望有一款点击即用的应用来转录文件、会议和实时听写,而无需安装Python或终端工具',
               '相比自己搭建并维护免费开源流程,你更愿意一次性付费(64欧元,Pro,通过Gumroad)',
               '除了纯转录之外,你还想要内置的额外功能——自动会议录制、说话人识别和系统级听写',
-              '你能接受一款仅支持macOS的工具,不需要在Windows或Linux上运行相同的工作流程',
+              '你能接受一款仅支持苹果平台的工具,不需要在Windows或Linux上运行相同的工作流程',
             ],
           },
           {
@@ -1602,10 +1602,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: '竞品与替代方案',
-        content: "与MacWhisper最直接可比的是本站已评测过的另外两款本地语音转文字工具。三者都在你自己的硬件上运行语音识别,但面向截然不同的用户群体:MacWhisper是一款精美、收费、仅限macOS的消费级应用,而whisper.cpp和faster-whisper是免费、开源、面向开发者的工具,通过命令行运行或嵌入你自己的代码中。",
+        content: "与MacWhisper最直接可比的是本站已评测过的另外两款本地语音转文字工具。三者都在你自己的硬件上运行语音识别,但面向截然不同的用户群体:MacWhisper是一款精美、收费、仅限苹果平台的消费级应用,而whisper.cpp和faster-whisper是免费、开源、面向开发者的工具,通过命令行运行或嵌入你自己的代码中。",
         columns: ['工具', '界面', '平台', '价格', '最适合'],
         rows: [
-          { '工具': 'MacWhisper', '界面': '打包式GUI应用', '平台': '仅限macOS', '价格': '免费版 / Pro一次性64欧元', '最适合': '想要点击即用应用的Mac用户' },
+          { '工具': 'MacWhisper', '界面': '打包式GUI应用', '平台': 'macOS；App Store 版也支持 iPhone/iPad', '价格': '免费版 / Pro一次性64欧元', '最适合': '想要点击即用应用的Mac用户' },
           { '工具': '[whisper.cpp](/zh/power-local-llm/whisper-cpp-review)', '界面': 'CLI / 库(C/C++)', '平台': 'Mac/Win/Linux + 树莓派', '价格': '免费,MIT许可证', '最适合': '无需Python运行环境即可嵌入STT的开发者' },
           { '工具': '[faster-whisper](/zh/power-local-llm/faster-whisper-review)', '界面': 'Python库', '平台': 'Mac/Win/Linux', '价格': '免费,MIT许可证', '最适合': '想在Python中使用CTranslate2加速版Whisper的开发者' },
           { '工具': "[AquaVoice](/power-local-llm/aquavoice-review)", '界面': "云端听写应用", '平台': "macOS/Windows/iOS/Android", '价格': "免费版 / 每月 $8 起", '最适合': "向任意应用听写提示词" },
@@ -1627,7 +1627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       commonMistakes: {
         id: 'common-mistakes',
         title: '评估MacWhisper时的常见误区',
-        content: '这些误区源于混淆MacWhisper的两个不同发行渠道,或期望它像跨平台开发者库一样运作,而非它实际上是一款收费、仅限macOS的消费级应用。',
+        content: '这些误区源于混淆MacWhisper的两个不同发行渠道,或期望它像跨平台开发者库一样运作,而非它实际上是一款收费、仅限苹果平台的消费级应用。',
         subsections: [
           {
             title: '误区一:假设Gumroad的Pro价格和App Store的价格是同一次购买',
@@ -1648,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: 'MacWhisper是免费的吗?', a: "根据macwhisper.com,MacWhisper提供免费版(Whisper Base和Small模型、麦克风录音、100多种语言、srt/vtt/txt导出)。Pro版是在Gumroad上一次性支付64欧元、附带终身更新——并非订阅。另有一个独立的Mac App Store条目使用应用内购买加可选订阅附加功能。" },
-          { q: 'MacWhisper能在Windows或Linux上运行吗?', a: "不能。MacWhisper仅支持macOS;截至本评测时,在macwhisper.com上未找到Windows或Linux版本。" },
+          { q: 'MacWhisper能在Windows或Linux上运行吗?', a: "不能。MacWhisper仅支持macOS;截至本评测时,在macwhisper.com上未找到Windows或Linux版本。App Store 版本 Whisper Transcription 也支持 iPhone 和 iPad。" },
           { q: 'MacWhisper支持Nvidia Parakeet模型吗?', a: "支持——macwhisper.com自身的产品描述将\"Whisper、Parakeet及其他AI模型\"列为受支持,但未说明具体捆绑的是哪种Parakeet变体。" },
           { q: 'MacWhisper Pro许可证是订阅制吗?', a: "通过Gumroad发行的Pro许可证是一次性购买(64欧元)、附带终身更新,并非订阅。独立的Mac App Store条目(\"Whisper Transcription\")除了提供一次性应用内购买档位外,还提供一个基于云端的\"Assistant\"功能作为持续性订阅——购买前请确认你购买的是哪种产品。" },
           { q: 'MacWhisper的Mac App Store评分是多少?', a: "截至本评测时,Mac App Store上\"Whisper Transcription\"条目(id1668083311)直接显示为5分中的3.9分,共158条评分。这是关于MacWhisper找到的唯一可引用的公开参与度数据;开发者自己的网站未声称任何下载量或人气说法。" },
@@ -1688,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "إفصاح: تتناول هذه المراجعة AquaVoice، التي منحت PromptQuorum وصولاً مجانياً إلى منتجها. لا تتلقى PromptQuorum أي مدفوعات ولا أي عمولة من AquaVoice. الآراء وتجربة الاستخدام الموصوفة هنا تعود إلى الكاتب وحده.",
     educationalLevel: 'Beginner',
     audience: 'مستخدمو Mac الذين يريدون تحويل الكلام إلى نص محليًا عبر تطبيق رسومي أنيق بدلاً من أداة سطر أوامر',
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper تطبيق macOS من [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) يحوّل الصوت والفيديو والإملاء المباشر إلى نص على الجهاز نفسه باستخدام نماذج Whisper من OpenAI وParakeet من Nvidia.** يتوفر مستوى مجاني (نموذجا Whisper Base وSmall، تسجيل عبر الميكروفون، أكثر من 100 لغة، تصدير بصيغ `.srt`/`.vtt`/`.txt`) ومستوى Pro يُباع كـ**شراء لمرة واحدة بسعر 64 يورو مع تحديثات مدى الحياة** عبر [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)، يضيف الإملاء على مستوى النظام بأكمله، وتسجيل الاجتماعات تلقائيًا، والتعرف على المتحدثين، والنسخ الدفعي. أما القائمة المنفصلة على متجر Mac App Store باسم \"Whisper Transcription\" من Good Snooze فتستخدم نموذجًا مختلفًا: تنزيل مجاني مع مستويات شراء داخل التطبيق، بالإضافة إلى **اشتراك** سحابي اختياري باسم \"Assistant\" — منفصل عن ترخيص Pro أحادي الشراء عبر Gumroad. يعمل MacWhisper حصريًا على macOS، دون إصدار رسمي لـ Windows أو Linux.",
+    leadAnswerBlock: "**MacWhisper تطبيق macOS من [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper) يحوّل الصوت والفيديو والإملاء المباشر إلى نص على الجهاز نفسه باستخدام نماذج Whisper من OpenAI وParakeet من Nvidia.** يتوفر مستوى مجاني (نموذجا Whisper Base وSmall، تسجيل عبر الميكروفون، أكثر من 100 لغة، تصدير بصيغ `.srt`/`.vtt`/`.txt`) ومستوى Pro يُباع كـ**شراء لمرة واحدة بسعر 64 يورو مع تحديثات مدى الحياة** عبر [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)، يضيف الإملاء على مستوى النظام بأكمله، وتسجيل الاجتماعات تلقائيًا، والتعرف على المتحدثين، والنسخ الدفعي. أما القائمة المنفصلة على متجر Mac App Store باسم \"Whisper Transcription\" من Good Snooze فتستخدم نموذجًا مختلفًا: تنزيل مجاني مع مستويات شراء داخل التطبيق، بالإضافة إلى **اشتراك** سحابي اختياري باسم \"Assistant\" — منفصل عن ترخيص Pro أحادي الشراء عبر Gumroad. يعمل MacWhisper حصريًا على macOS، دون إصدار رسمي لـ Windows أو Linux. نسخة App Store باسم Whisper Transcription تعمل أيضًا على iPhone وiPad.",
     quickAnswerTop: {
       ar: {
         question: 'هل MacWhisper مجاني، وهل يعمل بالكامل دون اتصال بالإنترنت؟',
@@ -1718,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الأسعار (Gumroad، مباشرة): مستوى مجاني، ومستوى Pro بسعر 64 يورو لمرة واحدة مع تحديثات مدى الحياة — لا يوجد اشتراك لترخيص Gumroad',
           'الأسعار (قائمة Mac App Store): تنزيل مجاني مع مستويات Pro عبر الشراء داخل التطبيق واشتراك سحابي منفصل واختياري باسم \"Assistant\" — هيكل مختلف عن ترخيص Gumroad',
           'النماذج: OpenAI Whisper (Base وSmall في المستوى المجاني، أحجام أكبر في Pro) بالإضافة إلى نماذج Nvidia Parakeet، وفقًا لوصف macwhisper.com نفسه — دون تفاصيل عامة إضافية حول نسخة Parakeet المرفقة تحديدًا',
-          'المنصة: macOS فقط — لا يوجد إصدار رسمي لـ Windows أو Linux وقت إعداد هذه المراجعة',
+          'المنصة: ‏Mac (تنزيل مباشر)؛ نسخة App Store باسم Whisper Transcription تعمل أيضًا على iPhone وiPad',
           'تقييم \"Whisper Transcription\" على متجر Mac App Store: 3.9 من 5 بناءً على 158 تقييمًا، تم التحقق منه مباشرة على صفحة المتجر (المعرّف id1668083311) وقت إعداد هذه المراجعة — وهو الرقم الوحيد القابل للاستشهاد الذي عُثر عليه؛ لا يذكر موقع macwhisper.com نفسه أي رقم للتنزيلات أو ادعاء بالشعبية',
         ],
         updatedDate: '2026-09',
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مستوى Pro: شراء لمرة واحدة بسعر 64 يورو مع تحديثات مدى الحياة عبر [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper) — إملاء على مستوى النظام، تسجيل اجتماعات تلقائي، تعرّف على المتحدثين، نسخ دفعي',
           'قائمة منفصلة على متجر Mac App Store (\"Whisper Transcription\") تعتمد على الشراء داخل التطبيق واشتراك سحابي اختياري باسم \"Assistant\" — نموذج تسعير مختلف عن ترخيص Gumroad',
           'النماذج: OpenAI Whisper وNvidia Parakeet، كلاهما يعمل على الجهاز نفسه للنسخ الأساسي',
-          'macOS فقط — لا يوجد إصدار رسمي لـ Windows أو Linux',
+          'لا يوجد إصدار لـ Windows أو Linux؛ التنزيل المباشر من Gumroad مخصص لـ Mac فقط',
           'تقييم متجر Mac App Store: 3.9/5 بناءً على 158 تقييمًا (تم التحقق منه على صفحة المتجر، سبتمبر 2026) — وهو الرقم العام الوحيد القابل للاستشهاد؛ لم يُعثر على أي تصنيف شعبية مستقل للنسخة الموزعة عبر Gumroad',
         ],
         callouts: [
@@ -1801,7 +1801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: 'دعم المنصات ومتطلبات الأجهزة',
-        content: "**يعمل MacWhisper على macOS فقط.** لا تنشر صفحات منتج [macwhisper.com](https://www.macwhisper.com) نفسها إصدار macOS الأدنى الدقيق للتنزيل المباشر عبر Gumroad؛ بينما تحدد قائمة Mac App Store المنفصلة **macOS 15.0 أو أحدث** كحد أدنى — وهو الحد الأدنى الموثّق رسميًا الوحيد الذي تمكّنت هذه المراجعة من تأكيده مباشرة.",
+        content: "**يعمل التنزيل المباشر من MacWhisper على macOS فقط؛ أما نسخة App Store باسم Whisper Transcription فتعمل أيضًا على iPhone وiPad.** لا تنشر صفحات منتج [macwhisper.com](https://www.macwhisper.com) نفسها إصدار macOS الأدنى الدقيق للتنزيل المباشر عبر Gumroad؛ بينما تحدد قائمة Mac App Store المنفصلة **macOS 15.0 أو أحدث** كحد أدنى — وهو الحد الأدنى الموثّق رسميًا الوحيد الذي تمكّنت هذه المراجعة من تأكيده مباشرة.",
         itemHeadings: true,
         columns: ['المنصة', 'مستوى الدعم', 'ملاحظات'],
         rows: [
@@ -1843,7 +1843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "أقرب مقارنة لـ MacWhisper هي الأداتان الأخريان لتحويل الكلام إلى نص محليًا اللتان راجعهما هذا الموقع. تنفّذ الأدوات الثلاث التعرف على الكلام على جهازك الخاص، لكنها تستهدف مستخدمين مختلفين تمامًا: MacWhisper تطبيق استهلاكي أنيق ومدفوع وحصري لـ macOS، بينما whisper.cpp وfaster-whisper أداتان مجانيتان مفتوحتا المصدر وموجهتان للمطورين، تُشغَّلان من سطر الأوامر أو تُدمجان في الكود الخاص بك.",
         columns: ['الأداة', 'الواجهة', 'المنصات', 'السعر', 'الأفضل لـ'],
         rows: [
-          { 'الأداة': 'MacWhisper', 'الواجهة': 'تطبيق رسومي جاهز', 'المنصات': 'macOS فقط', 'السعر': 'مستوى مجاني / Pro 64 يورو لمرة واحدة', 'الأفضل لـ': 'مستخدمو Mac الذين يريدون تطبيقًا سهل الاستخدام بالنقر' },
+          { 'الأداة': 'MacWhisper', 'الواجهة': 'تطبيق رسومي جاهز', 'المنصات': 'macOS؛ ونسخة App Store تدعم iPhone/iPad أيضًا', 'السعر': 'مستوى مجاني / Pro 64 يورو لمرة واحدة', 'الأفضل لـ': 'مستخدمو Mac الذين يريدون تطبيقًا سهل الاستخدام بالنقر' },
           { 'الأداة': '[whisper.cpp](/ar/power-local-llm/whisper-cpp-review)', 'الواجهة': 'سطر أوامر / مكتبة (C/C++)', 'المنصات': 'Mac/Win/Linux + Raspberry Pi', 'السعر': 'مجاني، ترخيص MIT', 'الأفضل لـ': 'مطورون يدمجون تحويل الكلام إلى نص دون بيئة تشغيل Python' },
           { 'الأداة': '[faster-whisper](/ar/power-local-llm/faster-whisper-review)', 'الواجهة': 'مكتبة Python', 'المنصات': 'Mac/Win/Linux', 'السعر': 'مجاني، ترخيص MIT', 'الأفضل لـ': 'مطورون يريدون Whisper مسرَّعًا عبر CTranslate2 بلغة Python' },
           { 'الأداة': "[AquaVoice](/power-local-llm/aquavoice-review)", 'الواجهة': "تطبيق إملاء سحابي", 'المنصات': "macOS/Windows/iOS/Android", 'السعر': "مستوى مجاني / من $8 شهرياً", 'الأفضل لـ': "إملاء الـ prompts داخل أي تطبيق" },
@@ -1886,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'هل MacWhisper مجاني؟', a: "يمتلك MacWhisper مستوى مجانيًا (نموذجا Whisper Base وSmall، تسجيل عبر الميكروفون، أكثر من 100 لغة، تصدير srt/vtt/txt) وفقًا لموقع macwhisper.com. مستوى Pro هو شراء لمرة واحدة بسعر 64 يورو مع تحديثات مدى الحياة على Gumroad — وليس اشتراكًا. تستخدم قائمة منفصلة على متجر Mac App Store الشراء داخل التطبيق مع إضافة اشتراك اختيارية." },
-          { q: 'هل يعمل MacWhisper على Windows أو Linux؟', a: "لا. يعمل MacWhisper حصريًا على macOS؛ لم يُعثر على إصدار Windows أو Linux على macwhisper.com وقت إعداد هذه المراجعة." },
+          { q: 'هل يعمل MacWhisper على Windows أو Linux؟', a: "لا. يعمل MacWhisper حصريًا على macOS؛ لم يُعثر على إصدار Windows أو Linux على macwhisper.com وقت إعداد هذه المراجعة. نسخة App Store باسم Whisper Transcription تعمل أيضًا على iPhone وiPad." },
           { q: 'هل يدعم MacWhisper نماذج Nvidia Parakeet؟', a: "نعم — يدرج وصف المنتج على macwhisper.com نفسه \"Whisper وParakeet ونماذج ذكاء اصطناعي أخرى\" ضمن الدعم، لكنه لا يحدد نسخة Parakeet المرفقة." },
           { q: 'هل ترخيص MacWhisper Pro اشتراك؟', a: "ترخيص Pro الموزَّع عبر Gumroad هو شراء لمرة واحدة (64 يورو) مع تحديثات مدى الحياة، وليس اشتراكًا. أما قائمة متجر Mac App Store المنفصلة (\"Whisper Transcription\") فتقدّم بالإضافة إلى مستويات الشراء لمرة واحدة داخل التطبيق، ميزة سحابية اختيارية باسم \"Assistant\" كاشتراك متكرر — تحقق من المنتج الذي تشتريه." },
           { q: 'ما تقييم MacWhisper على متجر Mac App Store؟', a: "تُظهر قائمة متجر Mac App Store \"Whisper Transcription\" (المعرّف id1668083311) تقييم 3.9 من 5 بناءً على 158 تقييمًا، تم التحقق منه مباشرة على المتجر وقت إعداد هذه المراجعة. هذا هو الرقم العام الوحيد القابل للاستشهاد الذي عُثر عليه بخصوص MacWhisper؛ لا يذكر موقع المطوّر نفسه أي رقم للتنزيلات أو ادعاء بالشعبية." },
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-12',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-13',
     disclosureNote: "공개 사항: 이 리뷰에서 다루는 AquaVoice는 PromptQuorum에 제품 무료 이용 권한을 제공했습니다. PromptQuorum은 AquaVoice로부터 어떠한 대가나 수수료도 받지 않습니다. 여기에 서술된 의견과 사용 경험은 필자 본인의 것입니다.",
     educationalLevel: 'Beginner',
     audience: '명령줄 도구 대신 세련된 그래픽 앱으로 로컬 음성-텍스트 변환을 원하는 Mac 사용자',
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper small', 'Nvidia Parakeet'],
     current_hardware_mentioned: ['Apple Silicon', 'Intel Mac'],
-    leadAnswerBlock: "**MacWhisper는 [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper)가 만든 macOS 앱으로, OpenAI의 Whisper 모델과 Nvidia의 Parakeet 모델을 사용해 오디오, 비디오, 실시간 받아쓰기를 기기에서 직접 텍스트로 변환한다.** 무료 등급(Whisper Base 및 Small 모델, 마이크 녹음, 100개 이상 언어, `.srt`/`.vtt`/`.txt` 내보내기)과 [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)에서 **일회성 64유로, 평생 업데이트 포함**으로 판매되는 Pro 등급이 있으며, Pro는 시스템 전체 받아쓰기, 자동 회의 녹음, 화자 인식, 배치 전사 기능을 추가한다. Good Snooze의 별도 Mac App Store 목록 \"Whisper Transcription\"은 다른 모델을 사용한다: 무료 다운로드에 앱 내 구매 등급, 그리고 선택적 클라우드 기반 \"Assistant\" **구독**이 있으며 — 이는 일회성 구매인 Gumroad Pro 라이선스와는 별개다. MacWhisper는 macOS 전용이며, 공식 Windows 또는 Linux 빌드는 없다.",
+    leadAnswerBlock: "**MacWhisper는 [Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper)가 만든 macOS 앱으로, OpenAI의 Whisper 모델과 Nvidia의 Parakeet 모델을 사용해 오디오, 비디오, 실시간 받아쓰기를 기기에서 직접 텍스트로 변환한다.** 무료 등급(Whisper Base 및 Small 모델, 마이크 녹음, 100개 이상 언어, `.srt`/`.vtt`/`.txt` 내보내기)과 [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)에서 **일회성 64유로, 평생 업데이트 포함**으로 판매되는 Pro 등급이 있으며, Pro는 시스템 전체 받아쓰기, 자동 회의 녹음, 화자 인식, 배치 전사 기능을 추가한다. Good Snooze의 별도 Mac App Store 목록 \"Whisper Transcription\"은 다른 모델을 사용한다: 무료 다운로드에 앱 내 구매 등급, 그리고 선택적 클라우드 기반 \"Assistant\" **구독**이 있으며 — 이는 일회성 구매인 Gumroad Pro 라이선스와는 별개다. MacWhisper는 Apple 플랫폼 전용이며, 공식 Windows 또는 Linux 빌드는 없다. App Store 버전인 Whisper Transcription은 iPhone과 iPad에서도 작동한다.",
     quickAnswerTop: {
       ko: {
         question: 'MacWhisper는 무료인가, 완전히 오프라인으로 작동하는가?',
@@ -1956,7 +1956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '가격(Gumroad, 직접): 무료 등급, 그리고 일회성 64유로에 평생 업데이트가 포함된 Pro — Gumroad 라이선스에는 구독이 없음',
           '가격(Mac App Store 목록): 무료 다운로드에 앱 내 구매 Pro 등급, 그리고 별도의 선택적 클라우드 "Assistant" 구독 — Gumroad 라이선스와는 다른 구조',
           '모델: macwhisper.com 자체 설명에 따르면 OpenAI Whisper(무료 등급은 Base와 Small, Pro는 더 큰 크기)와 Nvidia Parakeet 모델 — 어떤 Parakeet 변형이 번들되어 있는지에 대한 추가 공개 정보는 없음',
-          '플랫폼: macOS 전용 — 이 리뷰 작성 시점 기준 공식 Windows 또는 Linux 빌드 없음',
+          '플랫폼: Mac(직접 다운로드). App Store 버전인 Whisper Transcription은 iPhone과 iPad에서도 작동',
           '"Whisper Transcription"의 Mac App Store 평점: 5점 만점에 3.9점, 158개 평가, 이 리뷰 작성 시점 기준 App Store 목록(id1668083311)에서 직접 확인됨 — 발견된 유일하게 인용 가능한 참여 지표이며, macwhisper.com 자체는 다운로드 수나 "가장 인기 있는" 등의 주장을 하지 않음',
         ],
         updatedDate: '2026-09',
@@ -1988,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pro 등급: [Gumroad](https://goodsnooze.gumroad.com/l/macwhisper)를 통해 일회성 64유로, 평생 업데이트 포함 — 시스템 전체 받아쓰기, 자동 회의 녹음, 화자 인식, 배치 전사',
           '별도의 Mac App Store 목록("Whisper Transcription")은 앱 내 구매와 선택적 클라우드 "Assistant" 구독을 사용 — Gumroad 라이선스와는 다른 가격 모델',
           '모델: OpenAI Whisper와 Nvidia Parakeet 모두 핵심 전사를 위해 기기에서 직접 실행',
-          'macOS 전용 — 공식 Windows 또는 Linux 빌드 없음',
+          'Windows 또는 Linux 빌드 없음. Gumroad 직접 다운로드는 Mac 전용',
           'Mac App Store 평점: 5점 만점에 3.9점, 158개 평가(App Store 목록에서 확인, 2026년 9월) — 인용 가능한 유일한 공개 참여 지표이며, Gumroad로 배포되는 버전에 대한 독립적인 인기 순위는 발견되지 않음',
         ],
         callouts: [
@@ -2039,7 +2039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       platformsHardware: {
         id: 'platform-hardware',
         title: '플랫폼 지원 및 하드웨어 요구 사항',
-        content: "**MacWhisper는 macOS에서만 작동한다.** [macwhisper.com](https://www.macwhisper.com) 자체 제품 페이지는 Gumroad 직접 다운로드에 대한 정확한 최소 macOS 버전을 공개하지 않는다. 별도의 Mac App Store 목록은 최소 **macOS 15.0 이상**을 명시하며, 이는 이 리뷰가 직접 확인할 수 있었던 공식적으로 문서화된 유일한 버전 하한선이다.",
+        content: "**MacWhisper 직접 다운로드 버전은 macOS에서만 작동하며, App Store 버전인 Whisper Transcription은 iPhone과 iPad에서도 작동한다.** [macwhisper.com](https://www.macwhisper.com) 자체 제품 페이지는 Gumroad 직접 다운로드에 대한 정확한 최소 macOS 버전을 공개하지 않는다. 별도의 Mac App Store 목록은 최소 **macOS 15.0 이상**을 명시하며, 이는 이 리뷰가 직접 확인할 수 있었던 공식적으로 문서화된 유일한 버전 하한선이다.",
         itemHeadings: true,
         columns: ['플랫폼', '지원 수준', '참고'],
         rows: [
@@ -2061,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Mac을 사용하며, Python이나 터미널 도구를 설치하지 않고 파일, 회의, 실시간 받아쓰기를 전사할 클릭형 앱을 원하는 경우',
               '무료 오픈소스 파이프라인을 직접 구축하고 유지 관리하기보다, 한 번만 결제(64유로, Pro, Gumroad 경유)하는 편을 선호하는 경우',
               '단순 전사를 넘어선 내장 기능 — 자동 회의 녹음, 화자 인식, 시스템 전체 받아쓰기 — 을 원하는 경우',
-              'macOS 전용 도구에 만족하며 Windows나 Linux에서 동일한 워크플로를 실행할 필요가 없는 경우',
+              'Apple 플랫폼 전용 도구에 만족하며 Windows나 Linux에서 동일한 워크플로를 실행할 필요가 없는 경우',
             ],
           },
           {
@@ -2078,10 +2078,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: '경쟁 제품 및 대안',
-        content: "MacWhisper와 가장 직접적으로 비교되는 것은 본 사이트가 리뷰한 다른 두 개의 로컬 음성-텍스트 변환 도구다. 셋 모두 사용자 자신의 하드웨어에서 음성 인식을 실행하지만, 대상 사용자는 매우 다르다: MacWhisper는 세련되고 유료이며 macOS 전용인 소비자 앱인 반면, whisper.cpp와 faster-whisper는 무료 오픈소스이며 개발자 대상 도구로, 명령줄에서 실행하거나 자신의 코드에 내장한다.",
+        content: "MacWhisper와 가장 직접적으로 비교되는 것은 본 사이트가 리뷰한 다른 두 개의 로컬 음성-텍스트 변환 도구다. 셋 모두 사용자 자신의 하드웨어에서 음성 인식을 실행하지만, 대상 사용자는 매우 다르다: MacWhisper는 세련되고 유료이며 Apple 플랫폼 전용인 소비자 앱인 반면, whisper.cpp와 faster-whisper는 무료 오픈소스이며 개발자 대상 도구로, 명령줄에서 실행하거나 자신의 코드에 내장한다.",
         columns: ['도구', '인터페이스', '플랫폼', '가격', '최적 대상'],
         rows: [
-          { '도구': 'MacWhisper', '인터페이스': '패키징된 GUI 앱', '플랫폼': 'macOS 전용', '가격': '무료 등급 / Pro 일회성 64유로', '최적 대상': '클릭형 앱을 원하는 Mac 사용자' },
+          { '도구': 'MacWhisper', '인터페이스': '패키징된 GUI 앱', '플랫폼': 'macOS, App Store 버전은 iPhone/iPad도 지원', '가격': '무료 등급 / Pro 일회성 64유로', '최적 대상': '클릭형 앱을 원하는 Mac 사용자' },
           { '도구': '[whisper.cpp](/ko/power-local-llm/whisper-cpp-review)', '인터페이스': 'CLI / 라이브러리(C/C++)', '플랫폼': 'Mac/Win/Linux + Raspberry Pi', '가격': '무료, MIT 라이선스', '최적 대상': 'Python 런타임 없이 STT를 내장하는 개발자' },
           { '도구': '[faster-whisper](/ko/power-local-llm/faster-whisper-review)', '인터페이스': 'Python 라이브러리', '플랫폼': 'Mac/Win/Linux', '가격': '무료, MIT 라이선스', '최적 대상': 'Python에서 CTranslate2로 가속된 Whisper를 원하는 개발자' },
           { '도구': "[AquaVoice](/power-local-llm/aquavoice-review)", '인터페이스': "클라우드 받아쓰기 앱", '플랫폼': "macOS/Windows/iOS/Android", '가격': "무료 플랜 / 월 $8부터", '최적 대상': "모든 앱에 프롬프트 받아쓰기" },
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       commonMistakes: {
         id: 'common-mistakes',
         title: 'MacWhisper 평가 시 흔한 오해',
-        content: '이러한 오해는 MacWhisper의 두 가지 서로 다른 배포 채널을 혼동하거나, 실제로는 유료이며 macOS 전용인 소비자 앱인 MacWhisper를 크로스플랫폼 개발자 라이브러리처럼 기대하는 데서 비롯된다.',
+        content: '이러한 오해는 MacWhisper의 두 가지 서로 다른 배포 채널을 혼동하거나, 실제로는 유료이며 Apple 플랫폼 전용인 소비자 앱인 MacWhisper를 크로스플랫폼 개발자 라이브러리처럼 기대하는 데서 비롯된다.',
         subsections: [
           {
             title: '오해 1: Gumroad Pro 가격과 App Store 가격이 같은 구매라고 가정',
@@ -2124,7 +2124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: 'MacWhisper는 무료인가?', a: "macwhisper.com에 따르면 MacWhisper에는 무료 등급(Whisper Base 및 Small 모델, 마이크 녹음, 100개 이상 언어, srt/vtt/txt 내보내기)이 있다. Pro 등급은 Gumroad에서 일회성 64유로, 평생 업데이트 포함으로 구독이 아니다. 별도의 Mac App Store 목록은 앱 내 구매와 선택적 구독 애드온을 사용한다." },
-          { q: 'MacWhisper는 Windows나 Linux에서 작동하는가?', a: "아니다. MacWhisper는 macOS 전용이며, 이 리뷰 작성 시점 기준 macwhisper.com에서 Windows나 Linux 빌드는 발견되지 않았다." },
+          { q: 'MacWhisper는 Windows나 Linux에서 작동하는가?', a: "아니다. MacWhisper는 Apple 플랫폼 전용이며, 이 리뷰 작성 시점 기준 macwhisper.com에서 Windows나 Linux 빌드는 발견되지 않았다. App Store 버전인 Whisper Transcription은 iPhone과 iPad에서도 작동한다." },
           { q: 'MacWhisper는 Nvidia Parakeet 모델을 지원하는가?', a: "그렇다 — macwhisper.com 자체 제품 설명은 \"Whisper, Parakeet 및 기타 AI 모델\"을 지원한다고 명시하지만, 어떤 Parakeet 변형이 번들되어 있는지는 구체적으로 밝히지 않는다." },
           { q: 'MacWhisper Pro 라이선스는 구독인가?', a: "Gumroad로 배포되는 Pro 라이선스는 일회성 구매(64유로)에 평생 업데이트가 포함되며 구독이 아니다. 별도의 Mac App Store 목록(\"Whisper Transcription\")은 일회성 앱 내 구매 등급 외에도 선택적 클라우드 기반 \"Assistant\" 기능을 반복 구독으로 제공한다 — 어떤 제품을 구매하는지 확인할 것." },
           { q: 'MacWhisper의 Mac App Store 평점은 어떻게 되는가?', a: "Mac App Store의 \"Whisper Transcription\" 목록(id1668083311)은 이 리뷰 작성 시점 기준 App Store에서 직접 확인한 결과 5점 만점에 3.9점, 158개 평가를 보여준다. 이는 MacWhisper에 대해 발견된 유일하게 인용 가능한 공개 참여 지표이며, 개발사 자체 사이트는 다운로드 수나 인기에 대한 주장을 하지 않는다." },
