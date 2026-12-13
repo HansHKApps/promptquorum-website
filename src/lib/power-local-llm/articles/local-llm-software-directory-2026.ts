@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Start with a runtime — Ollama is the fastest path for almost everyone, llama.cpp if you want the lowest-level control, vLLM if you need to serve multiple users. Add a desktop app (LM Studio, Jan, GPT4All) or web UI (Open WebUI, LibreChat) on top for chat. Add a coding harness (PearAI, Cline, Aider — Continue.dev is discontinued) if you want autocomplete and chat in your editor or terminal. Add a RAG system (AnythingLLM, PrivateGPT, Open WebUI built-in RAG) if you want to chat with your own documents. Add an agent framework (LangChain, CrewAI) if you need multi-step orchestration. Beyond that the catalogue covers voice/audio, mobile clients, Obsidian/Logseq integrations, and image generation. The full directory below lists ' + TOTAL_TOOL_COUNT + ' projects with licences and primary URLs.',
         bullets: [
           'Pick a runtime first — Ollama (easiest), llama.cpp (foundational), or vLLM (multi-user serving) cover most use cases.',
-          'Add a chat surface — LM Studio (best GUI), Jan (privacy-first), or Open WebUI (browser-based, popular self-host).',
+          'Add a chat surface — LM Studio (graphical app), Jan (privacy-first), or Open WebUI (browser-based, popular self-host).',
           'For IDE coding: PearAI or Windsurf for full IDE environments, Cline for autonomous edits (Continue.dev is discontinued).',
           'For terminal coding: Aider for git-native diffs, ShellGPT or aichat for command generation and chat.',
           'For RAG: AnythingLLM (easiest), PrivateGPT (offline-leaning), Open WebUI (built-in RAG inside the chat UI).',
@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', 'Description', 'License', 'Stars'],
         rows: [
           { 'Tool': '[**AnythingLLM**](/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Description': 'Easiest all-in-one personal RAG with workspaces', 'License': 'MIT' },
-          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Description': 'Fully offline enterprise-leaning RAG', 'License': 'Apache 2.0', 'Stars': '57.5k'},
+          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Description': 'Enterprise-leaning RAG API for local model servers', 'License': 'Apache 2.0', 'Stars': '57.5k'},
           { 'Tool': '**Quivr**', 'Link': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', 'Description': 'Engine that turns documents and images into search and alerts (V2)', 'License': 'MIT', 'Stars': '39.7k'},
           { 'Tool': '**Khoj**', 'Link': '[khoj.dev](https://khoj.dev)', 'Description': 'Personal AI second brain, syncs with Obsidian and Notion', 'License': 'AGPL 3.0' },
           { 'Tool': '**Dify**', 'Link': '[dify.ai](https://dify.ai)', 'Description': 'AI workflow builder with RAG and agent support', 'License': 'Modified Apache 2.0' },
@@ -546,7 +546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which tools support Apple Silicon (M-series chips) natively?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM, and most Electron/Tauri apps run natively on Apple Silicon and use the Metal backend. MLX-LM is Apple-specific and the fastest for large models on M-series. vLLM, TensorRT-LLM, and ExLlamaV2 are NVIDIA-focused and either do not run or run poorly on Apple Silicon — for Apple users, Ollama with the Metal backend is the default.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM, and most Electron/Tauri apps run natively on Apple Silicon and use the Metal backend. MLX-LM is built specifically for Apple Silicon. vLLM, TensorRT-LLM, and ExLlamaV2 are NVIDIA-focused and either do not run or run poorly on Apple Silicon — for Apple users, Ollama with the Metal backend is the default.',
           },
           {
             q: 'Do all these tools support GGUF model format?',
@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Beginnen Sie mit einer Laufzeitumgebung — Ollama ist für fast alle der schnellste Einstieg, llama.cpp für maximale Kontrolle auf unterster Ebene, vLLM wenn Sie mehrere Nutzer gleichzeitig bedienen müssen. Fügen Sie eine Desktop-App (LM Studio, Jan, GPT4All) oder ein Web-UI (Open WebUI, LibreChat) als Chat-Oberfläche hinzu. Ergänzen Sie ein Coding-Werkzeug (PearAI, Cline, Aider — Continue.dev ist eingestellt) wenn Sie Autovervollständigung und Chat in Ihrem Editor oder Terminal wünschen. Ergänzen Sie ein RAG-System (AnythingLLM, PrivateGPT, Open WebUI mit integriertem RAG) wenn Sie mit eigenen Dokumenten chatten möchten. Ergänzen Sie ein Agenten-Framework (LangChain, CrewAI), wenn Sie mehrstufige Orchestrierung benötigen. Darüber hinaus deckt der Katalog Sprache/Audio, Mobile-Clients, Obsidian/Logseq-Integrationen und Bildgenerierung ab. Das vollständige Verzeichnis unten listet ' + TOTAL_TOOL_COUNT + ' Projekte mit Lizenzen und primären URLs auf.',
         bullets: [
           'Wählen Sie zuerst eine Laufzeitumgebung — Ollama (am einfachsten), llama.cpp (grundlegend) oder vLLM (Multi-User-Serving) decken die meisten Anwendungsfälle ab.',
-          'Fügen Sie eine Chat-Oberfläche hinzu — LM Studio (beste GUI), Jan (datenschutzorientiert) oder Open WebUI (browserbasiert, beliebtes Self-Hosting).',
+          'Fügen Sie eine Chat-Oberfläche hinzu — LM Studio (grafische Oberfläche), Jan (datenschutzorientiert) oder Open WebUI (browserbasiert, beliebtes Self-Hosting).',
           'Für IDE-Coding: PearAI oder Windsurf für vollständige IDE-Umgebungen, Cline für autonome Edits (Continue.dev ist eingestellt).',
           'Für Terminal-Coding: Aider für git-native Diffs, ShellGPT oder aichat für Befehlsgenerierung und Chat.',
           'Für RAG: AnythingLLM (am einfachsten), PrivateGPT (offline-fokussiert), Open WebUI (integriertes RAG in der Chat-Oberfläche).',
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', 'Beschreibung', 'Lizenz', 'Sterne'],
         rows: [
           { 'Tool': '[**AnythingLLM**](/de/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Beschreibung': 'Einfachstes All-in-One-Personal-RAG mit Arbeitsbereichen', 'Lizenz': 'MIT' },
-          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Beschreibung': 'Vollständig offline betreibbares, enterprise-orientiertes RAG', 'Lizenz': 'Apache 2.0', 'Sterne': '57.5k'},
+          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Beschreibung': 'Enterprise-orientierte RAG-API für lokale Modellserver', 'Lizenz': 'Apache 2.0', 'Sterne': '57.5k'},
           { 'Tool': '**Quivr**', 'Link': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', 'Beschreibung': 'Engine, die Dokumente und Bilder durchsuchbar macht und Alerts auslöst (V2)', 'Lizenz': 'MIT', 'Sterne': '39.7k'},
           { 'Tool': '**Khoj**', 'Link': '[khoj.dev](https://khoj.dev)', 'Beschreibung': 'Persönliches KI-Second-Brain, synchronisiert mit Obsidian und Notion', 'Lizenz': 'AGPL 3.0' },
           { 'Tool': '**Dify**', 'Link': '[dify.ai](https://dify.ai)', 'Beschreibung': 'KI-Workflow-Builder mit RAG- und Agenten-Unterstützung', 'Lizenz': 'Modified Apache 2.0' },
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Tools unterstützen Apple Silicon (M-Serie) nativ?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM und die meisten Electron/Tauri-Apps laufen nativ auf Apple Silicon und nutzen das Metal-Backend. MLX-LM ist Apple-spezifisch und auf M-Series-Geräten für große Modelle am schnellsten. vLLM, TensorRT-LLM und ExLlamaV2 sind NVIDIA-fokussiert und laufen auf Apple Silicon entweder nicht oder nur eingeschränkt — für Apple-Nutzer ist Ollama mit Metal-Backend die Standardempfehlung.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM und die meisten Electron/Tauri-Apps laufen nativ auf Apple Silicon und nutzen das Metal-Backend. MLX-LM ist speziell für Apple Silicon entwickelt. vLLM, TensorRT-LLM und ExLlamaV2 sind NVIDIA-fokussiert und laufen auf Apple Silicon entweder nicht oder nur eingeschränkt — für Apple-Nutzer ist Ollama mit Metal-Backend die Standardempfehlung.',
           },
           {
             q: 'Unterstützen alle diese Tools das GGUF-Modellformat?',
@@ -1282,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Commencez par un runtime — Ollama est le chemin le plus rapide pour presque tout le monde, llama.cpp pour un contrôle de bas niveau, vLLM pour servir plusieurs utilisateurs en parallèle. Ajoutez une application bureau (LM Studio, Jan, GPT4All) ou une interface web (Open WebUI, LibreChat) pour le chat. Ajoutez un outil de codage (PearAI, Cline, Aider — Continue.dev est abandonné) pour l\'autocomplétion et le chat dans votre éditeur ou votre terminal. Ajoutez un système RAG (AnythingLLM, PrivateGPT, RAG intégré d\'Open WebUI) pour interroger vos propres documents. Ajoutez un framework d\'agents (LangChain, CrewAI) si vous avez besoin d\'orchestration multi-étapes. Le catalogue couvre aussi la voix/audio, les clients mobiles, les intégrations Obsidian/Logseq et la génération d\'images. Le répertoire complet ci-dessous recense ' + TOTAL_TOOL_COUNT + ' projets avec licences et URLs principales.',
         bullets: [
           'Choisissez d\'abord un runtime — Ollama (le plus simple), llama.cpp (fondamental) ou vLLM (multi-utilisateurs) couvrent la plupart des cas.',
-          'Ajoutez une interface de chat — LM Studio (meilleure GUI), Jan (axé vie privée) ou Open WebUI (navigateur, auto-hébergement populaire).',
+          'Ajoutez une interface de chat — LM Studio (interface graphique), Jan (axé vie privée) ou Open WebUI (navigateur, auto-hébergement populaire).',
           'Pour le codage en IDE : PearAI ou Windsurf pour des environnements IDE complets, Cline pour les éditions autonomes (Continue.dev est abandonné).',
           'Pour le codage en terminal : Aider pour les diffs natifs git, ShellGPT ou aichat pour la génération de commandes et le chat.',
           'Pour le RAG : AnythingLLM (le plus simple), PrivateGPT (hors ligne), Open WebUI (RAG intégré dans l\'interface de chat).',
@@ -1509,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', 'Description', 'Licence', 'Étoiles'],
         rows: [
           { 'Tool': '[**AnythingLLM**](/fr/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Description': 'RAG personnel tout-en-un le plus simple, avec espaces de travail', 'Licence': 'MIT' },
-          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Description': 'RAG entièrement hors ligne, orienté entreprise', 'Licence': 'Apache 2.0', 'Étoiles': '57.5k'},
+          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Description': 'API RAG orientée entreprise pour serveurs de modèles locaux', 'Licence': 'Apache 2.0', 'Étoiles': '57.5k'},
           { 'Tool': '**Quivr**', 'Link': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', 'Description': 'Moteur qui transforme documents et images en recherche et alertes (V2)', 'Licence': 'MIT', 'Étoiles': '39.7k'},
           { 'Tool': '**Khoj**', 'Link': '[khoj.dev](https://khoj.dev)', 'Description': 'Second cerveau IA personnel, synchronisé avec Obsidian et Notion', 'Licence': 'AGPL 3.0' },
           { 'Tool': '**Dify**', 'Link': '[dify.ai](https://dify.ai)', 'Description': 'Constructeur de workflows IA avec support RAG et agents', 'Licence': 'Modified Apache 2.0' },
@@ -1769,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quels outils supportent Apple Silicon (puces M) nativement ?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM et la plupart des applications Electron/Tauri fonctionnent nativement sur Apple Silicon avec le backend Metal. MLX-LM est spécifique à Apple et le plus rapide sur M-series pour les grands modèles. vLLM, TensorRT-LLM et ExLlamaV2 sont centrés NVIDIA et ne fonctionnent pas ou mal sur Apple Silicon — pour les utilisateurs Apple, Ollama avec le backend Metal est la recommandation par défaut.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM et la plupart des applications Electron/Tauri fonctionnent nativement sur Apple Silicon avec le backend Metal. MLX-LM est conçu spécifiquement pour Apple Silicon. vLLM, TensorRT-LLM et ExLlamaV2 sont centrés NVIDIA et ne fonctionnent pas ou mal sur Apple Silicon — pour les utilisateurs Apple, Ollama avec le backend Metal est la recommandation par défaut.',
           },
           {
             q: 'Tous ces outils supportent-ils le format GGUF ?',
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'まずランタイムから始めてください。ほぼ全員にOllamaが最速の選択肢です。低レベル制御が必要ならllama.cpp、複数ユーザーへの提供が必要ならvLLMを選びます。チャット用にデスクトップアプリ（LM Studio、Jan、GPT4All）またはWeb UI（Open WebUI、LibreChat）を追加します。エディタやターミナルでの自動補完やチャットが必要ならコーディングツール（PearAI、Cline、Aider — Continue.devは提供終了）を追加します。自分のドキュメントとチャットしたいならRAGシステム（AnythingLLM、PrivateGPT、Open WebUI内蔵RAG）を追加します。マルチステップのオーケストレーションが必要ならエージェントフレームワーク（LangChain、CrewAI）を追加します。カタログには音声/オーディオ、モバイルクライアント、Obsidian/Logseq統合、画像生成も掲載しています。以下の完全なディレクトリには、ライセンスと主要URL付きで' + TOTAL_TOOL_COUNT + 'のプロジェクトが掲載されています。',
         bullets: [
           'まずランタイムを選ぶ — Ollama（最も簡単）、llama.cpp（基盤）、vLLM（マルチユーザーサービング）でほとんどのユースケースをカバー。',
-          'チャット画面を追加 — LM Studio（最良のGUI）、Jan（プライバシー重視）、Open WebUI（ブラウザベース、人気のセルフホスト）。',
+          'チャット画面を追加 — LM Studio（グラフィカルUI）、Jan（プライバシー重視）、Open WebUI（ブラウザベース、人気のセルフホスト）。',
           'IDEコーディング用：PearAIまたはWindsurfで完全なIDE環境、Clineで自律的な編集（Continue.devは提供終了）。',
           'ターミナルコーディング用：Aiderでgitネイティブなdiff、ShellGPTまたはaichatでコマンド生成とチャット。',
           'RAG用：AnythingLLM（最も簡単）、PrivateGPT（オフライン重視）、Open WebUI（チャットUIにRAG内蔵）。',
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', '概要', 'ライセンス', 'スター'],
         rows: [
           { 'Tool': '[**AnythingLLM**](/ja/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', '概要': 'ワークスペース付きの最も簡単なオールインワン個人RAG', 'ライセンス': 'MIT' },
-          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', '概要': '完全オフライン対応のエンタープライズ向けRAG', 'ライセンス': 'Apache 2.0', 'スター': '57.5k'},
+          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', '概要': 'ローカルモデルサーバー向けのエンタープライズRAG API', 'ライセンス': 'Apache 2.0', 'スター': '57.5k'},
           { 'Tool': '**Quivr**', 'Link': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', '概要': '文書と画像を検索・アラートに変えるエンジン（V2）', 'ライセンス': 'MIT', 'スター': '39.7k'},
           { 'Tool': '**Khoj**', 'Link': '[khoj.dev](https://khoj.dev)', '概要': 'ObsidianとNotionと同期する個人AI第二の脳', 'ライセンス': 'AGPL 3.0' },
           { 'Tool': '**Dify**', 'Link': '[dify.ai](https://dify.ai)', '概要': 'RAGとエージェントサポート付きAIワークフロービルダー', 'ライセンス': 'Modified Apache 2.0' },
@@ -2377,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Apple Silicon（Mシリーズ）をネイティブサポートするツールはどれですか？',
-            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、AnythingLLM、ほとんどのElectron/TauriアプリがApple SiliconでネイティブにMetalバックエンドを使って動作します。MLX-LMはApple専用でMシリーズの大型モデルに最速です。vLLM、TensorRT-LLM、ExLlamaV2はNVIDIA重視でApple Siliconでは動作しないか性能が低いです — Appleユーザーにはメタルバックエンドのollamaがデフォルト推奨です。',
+            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、AnythingLLM、ほとんどのElectron/TauriアプリがApple SiliconでネイティブにMetalバックエンドを使って動作します。MLX-LMはApple Silicon専用に開発されています。vLLM、TensorRT-LLM、ExLlamaV2はNVIDIA重視でApple Siliconでは動作しないか性能が低いです — Appleユーザーにはメタルバックエンドのollamaがデフォルト推奨です。',
           },
           {
             q: 'これらのツールはすべてGGUFモデル形式をサポートしていますか？',
@@ -2496,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '从运行时开始——Ollama是几乎所有人的最快路径，llama.cpp适合需要最底层控制的场景，vLLM适合需要为多用户提供服务的场景。在上层叠加桌面应用（LM Studio、Jan、GPT4All）或Web界面（Open WebUI、LibreChat）用于聊天。如果需要编辑器或终端内自动补全和聊天，添加编程工具（PearAI、Cline、Aider——Continue.dev已停止维护）。如果需要基于自有文档的问答，添加RAG系统（AnythingLLM、PrivateGPT、Open WebUI内置RAG）。如果需要多步骤编排，添加智能体框架（LangChain、CrewAI）。此外，本目录还覆盖语音与音频、移动端客户端、Obsidian/Logseq集成以及图像生成。完整目录列出了' + TOTAL_TOOL_COUNT + '个项目的许可证和主要链接。',
         bullets: [
           '优先选择运行时——Ollama（最易上手）、llama.cpp（基础引擎）或vLLM（多用户服务）覆盖大多数使用场景。',
-          '添加聊天界面——LM Studio（最佳GUI）、Jan（隐私优先）或Open WebUI（基于浏览器，热门自托管方案）。',
+          '添加聊天界面——LM Studio（图形界面）、Jan（隐私优先）或Open WebUI（基于浏览器，热门自托管方案）。',
           'IDE编程：PearAI或Windsurf用于完整IDE环境，Cline用于自主编辑（Continue.dev已停止维护）。',
           '终端编程：Aider用于git原生diff，ShellGPT或aichat用于命令生成和聊天。',
           '文档问答：AnythingLLM（最简单）、PrivateGPT（偏离线）、Open WebUI（聊天界面内置RAG）。',
@@ -2723,7 +2723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', '描述', '许可证', '星标'],
         rows: [
           { 'Tool': '[**AnythingLLM**](/zh/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', '描述': '最易上手的一体化个人RAG工具，支持工作区', '许可证': 'MIT' },
-          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', '描述': '完全离线的企业级RAG方案', '许可证': 'Apache 2.0', '星标': '57.5k'},
+          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', '描述': '面向本地模型服务器的企业级RAG API', '许可证': 'Apache 2.0', '星标': '57.5k'},
           { 'Tool': '**Quivr**', 'Link': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', '描述': '将文档和图片变为可搜索内容并发送提醒的引擎（V2）', '许可证': 'MIT', '星标': '39.7k'},
           { 'Tool': '**Khoj**', 'Link': '[khoj.dev](https://khoj.dev)', '描述': '个人AI第二大脑，可与Obsidian和Notion同步', '许可证': 'AGPL 3.0' },
           { 'Tool': '**Dify**', 'Link': '[dify.ai](https://dify.ai)', '描述': '支持RAG和智能体的AI工作流构建工具', '许可证': 'Modified Apache 2.0' },
@@ -2985,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '哪些工具原生支持Apple Silicon（M系列芯片）？',
-            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、AnythingLLM以及大多数Electron/Tauri应用均可原生运行于Apple Silicon并使用Metal后端。MLX-LM专为Apple设计，是M系列芯片上大型模型的最快选择。vLLM、TensorRT-LLM和ExLlamaV2以NVIDIA为主，在Apple Silicon上无法运行或性能欠佳——对于Apple用户，使用Metal后端的Ollama是默认选择。',
+            a: 'Ollama、llama.cpp、MLX-LM、LM Studio、Jan、Enchanted、GPT4All、AnythingLLM以及大多数Electron/Tauri应用均可原生运行于Apple Silicon并使用Metal后端。MLX-LM是专为Apple Silicon打造的框架。vLLM、TensorRT-LLM和ExLlamaV2以NVIDIA为主，在Apple Silicon上无法运行或性能欠佳——对于Apple用户，使用Metal后端的Ollama是默认选择。',
           },
           {
             q: '这些工具都支持GGUF模型格式吗？',
@@ -3104,7 +3104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Comienza con un runtime — Ollama es el camino más rápido para casi todo el mundo, llama.cpp si quieres el control más bajo nivel, vLLM si necesitas servir múltiples usuarios. Agrega una app de escritorio (LM Studio, Jan, GPT4All) o interfaz web (Open WebUI, LibreChat) para el chat. Agrega una herramienta de código (PearAI, Cline, Aider — Continue.dev está descontinuado) si quieres autocompletado y chat en tu editor o terminal. Agrega un sistema RAG (AnythingLLM, PrivateGPT, RAG integrado de Open WebUI) si quieres chatear con tus propios documentos. Agrega un framework de agentes (LangChain, CrewAI) si necesitas orquestación de varios pasos. Más allá de eso, el catálogo cubre voz/audio, clientes móviles, integraciones con Obsidian/Logseq y generación de imágenes. El directorio completo a continuación lista ' + TOTAL_TOOL_COUNT + ' proyectos con licencias y URLs principales.',
         bullets: [
           'Elige primero un runtime — Ollama (el más fácil), llama.cpp (fundamental) o vLLM (serving multiusuario) cubren la mayoría de los casos de uso.',
-          'Agrega una interfaz de chat — LM Studio (mejor GUI), Jan (privacidad primero) u Open WebUI (basado en navegador, popular para self-hosting).',
+          'Agrega una interfaz de chat — LM Studio (interfaz gráfica), Jan (privacidad primero) u Open WebUI (basado en navegador, popular para self-hosting).',
           'Para código en IDE: PearAI o Windsurf para entornos IDE completos, Cline para ediciones autónomas (Continue.dev está descontinuado).',
           'Para código en terminal: Aider para diffs nativos de git, ShellGPT o aichat para generación de comandos y chat.',
           'Para RAG: AnythingLLM (el más fácil), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro de la interfaz de chat).',
@@ -3331,7 +3331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Link', 'Descripción', 'Licencia', 'Estrellas'],
         rows: [
           { 'Tool': '[**AnythingLLM**](/es/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Descripción': 'RAG personal todo-en-uno más fácil, con espacios de trabajo', 'Licencia': 'MIT' },
-          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Descripción': 'RAG completamente offline orientado a empresas', 'Licencia': 'Apache 2.0', 'Estrellas': '57.5k'},
+          { 'Tool': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Descripción': 'API RAG orientada a empresas para servidores de modelos locales', 'Licencia': 'Apache 2.0', 'Estrellas': '57.5k'},
           { 'Tool': '**Quivr**', 'Link': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', 'Descripción': 'Motor que convierte documentos e imágenes en búsqueda y alertas (V2)', 'Licencia': 'MIT', 'Estrellas': '39.7k'},
           { 'Tool': '**Khoj**', 'Link': '[khoj.dev](https://khoj.dev)', 'Descripción': 'Segundo cerebro IA personal, sincronizado con Obsidian y Notion', 'Licencia': 'AGPL 3.0' },
           { 'Tool': '**Dify**', 'Link': '[dify.ai](https://dify.ai)', 'Descripción': 'Constructor de flujos de trabajo IA con soporte RAG y agentes', 'Licencia': 'Modified Apache 2.0' },
@@ -3593,7 +3593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué herramientas soportan Apple Silicon (chips de la serie M) de forma nativa?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM y la mayoría de las apps Electron/Tauri funcionan de forma nativa en Apple Silicon y usan el backend Metal. MLX-LM es específico de Apple y el más rápido para modelos grandes en chips M-series. vLLM, TensorRT-LLM y ExLlamaV2 están centrados en NVIDIA y no funcionan o funcionan mal en Apple Silicon — para usuarios de Apple, Ollama con el backend Metal es la opción por defecto.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM y la mayoría de las apps Electron/Tauri funcionan de forma nativa en Apple Silicon y usan el backend Metal. MLX-LM está diseñado específicamente para Apple Silicon. vLLM, TensorRT-LLM y ExLlamaV2 están centrados en NVIDIA y no funcionan o funcionan mal en Apple Silicon — para usuarios de Apple, Ollama con el backend Metal es la opción por defecto.',
           },
           {
             q: '¿Todas estas herramientas soportan el formato de modelo GGUF?',
@@ -3726,7 +3726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Comece com um runtime — Ollama é o caminho mais rápido para quase todo mundo, llama.cpp se você quer o controle de mais baixo nível, vLLM se precisa servir múltiplos usuários. Adicione um app de desktop (LM Studio, Jan, GPT4All) ou interface web (Open WebUI, LibreChat) para o chat. Adicione uma ferramenta de código (PearAI, Cline, Aider — o Continue.dev foi descontinuado) se quiser autocompletar e chat no seu editor ou terminal. Adicione um sistema RAG (AnythingLLM, PrivateGPT, RAG integrado do Open WebUI) se quiser conversar com seus próprios documentos. Adicione um framework de agentes (LangChain, CrewAI) se precisar de orquestração multietapas. Além disso, o catálogo cobre voz/áudio, clientes mobile, integrações com Obsidian/Logseq e geração de imagens. O diretório completo abaixo lista ' + TOTAL_TOOL_COUNT + ' projetos com licenças e URLs principais.',
         bullets: [
           'Escolha primeiro um runtime — Ollama (o mais fácil), llama.cpp (fundamental) ou vLLM (serving multiusuário) cobrem a maioria dos casos de uso.',
-          'Adicione uma interface de chat — LM Studio (melhor GUI), Jan (privacidade em primeiro lugar) ou Open WebUI (baseado em navegador, popular para self-hosting).',
+          'Adicione uma interface de chat — LM Studio (interface gráfica), Jan (privacidade em primeiro lugar) ou Open WebUI (baseado em navegador, popular para self-hosting).',
           'Para código em IDE: PearAI ou Windsurf para ambientes IDE completos, Cline para edições autônomas (o Continue.dev foi descontinuado).',
           'Para código em terminal: Aider para diffs nativos de git, ShellGPT ou aichat para geração de comandos e chat.',
           'Para RAG: AnythingLLM (o mais fácil), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro da interface de chat).',
@@ -3953,7 +3953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ferramenta', 'Link', 'Descrição', 'Licença', 'Estrelas'],
         rows: [
           { 'Ferramenta': '[**AnythingLLM**](/pt/power-local-llm/anythingllm-review)', 'Link': '[anythingllm.com](https://anythingllm.com)', 'Descrição': 'RAG pessoal tudo-em-um mais fácil, com espaços de trabalho', 'Licença': 'MIT' },
-          { 'Ferramenta': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Descrição': 'RAG completamente offline orientado a empresas', 'Licença': 'Apache 2.0', 'Estrelas': '57.5k'},
+          { 'Ferramenta': '**PrivateGPT**', 'Link': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'Descrição': 'API RAG voltada a empresas para servidores de modelos locais', 'Licença': 'Apache 2.0', 'Estrelas': '57.5k'},
           { 'Ferramenta': '**Quivr**', 'Link': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', 'Descrição': 'Motor que transforma documentos e imagens em busca e alertas (V2)', 'Licença': 'MIT', 'Estrelas': '39.7k'},
           { 'Ferramenta': '**Khoj**', 'Link': '[khoj.dev](https://khoj.dev)', 'Descrição': 'Segundo cérebro IA pessoal, sincronizado com Obsidian e Notion', 'Licença': 'AGPL 3.0' },
           { 'Ferramenta': '**Dify**', 'Link': '[dify.ai](https://dify.ai)', 'Descrição': 'Construtor de fluxos de trabalho IA com suporte RAG e agentes', 'Licença': 'Modified Apache 2.0' },
@@ -4215,7 +4215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais ferramentas suportam Apple Silicon (chips da série M) nativamente?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM e a maioria dos apps Electron/Tauri funcionam nativamente no Apple Silicon e usam o backend Metal. MLX-LM é específico da Apple e o mais rápido para modelos grandes em chips M-series. vLLM, TensorRT-LLM e ExLlamaV2 estão focados na NVIDIA e não funcionam ou funcionam mal no Apple Silicon.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM e a maioria dos apps Electron/Tauri funcionam nativamente no Apple Silicon e usam o backend Metal. MLX-LM foi desenvolvido especificamente para Apple Silicon. vLLM, TensorRT-LLM e ExLlamaV2 estão focados na NVIDIA e não funcionam ou funcionam mal no Apple Silicon.',
           },
           {
             q: 'Todas essas ferramentas suportam o formato de modelo GGUF?',
@@ -4347,7 +4347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ابدأ بـruntime — Ollama هو الطريق الأسرع لمعظم الناس، llama.cpp إذا أردت أدنى مستوى من التحكم، vLLM إذا احتجت خدمة مستخدمين متعددين. أضف تطبيق سطح مكتب (LM Studio أو Jan أو GPT4All) أو واجهة ويب (Open WebUI أو LibreChat) للدردشة. أضف أداة كود (PearAI أو Cline أو Aider — علماً بأن Continue.dev متوقف) لإكمال تلقائي ودردشة في المحرر أو الطرفية. أضف نظام RAG (AnythingLLM أو PrivateGPT أو RAG المدمج في Open WebUI) إذا أردت الدردشة مع مستنداتك. أضف إطار عملاء ذكيين (LangChain أو CrewAI) إذا احتجت تنسيقاً متعدد الخطوات. الدليل الكامل أدناه يسرد ' + TOTAL_TOOL_COUNT + ' مشروعاً مع التراخيص وعناوين URL الرئيسية.',
         bullets: [
           'اختر runtime أولاً — Ollama (الأسهل) أو llama.cpp (الأساسي) أو vLLM (serving متعدد المستخدمين) تغطي معظم حالات الاستخدام.',
-          'أضف واجهة دردشة — LM Studio (أفضل واجهة رسومية) أو Jan (الخصوصية أولاً) أو Open WebUI (قائم على المتصفح، شائع للاستضافة الذاتية).',
+          'أضف واجهة دردشة — LM Studio (واجهة رسومية) أو Jan (الخصوصية أولاً) أو Open WebUI (قائم على المتصفح، شائع للاستضافة الذاتية).',
           'لكود IDE: PearAI أو Windsurf لبيئات IDE كاملة، Cline للتعديلات المستقلة (Continue.dev متوقف).',
           'لكود الطرفية: Aider للفروقات المتوافقة مع git، ShellGPT أو aichat لتوليد الأوامر والدردشة.',
           'لـRAG: AnythingLLM (الأسهل)، PrivateGPT (موجَّه للعمل دون اتصال)، Open WebUI (RAG مدمج داخل واجهة الدردشة).',
@@ -4574,7 +4574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الأداة', 'الرابط', 'الوصف', 'الترخيص', 'النجوم'],
         rows: [
           { 'الأداة': '[**AnythingLLM**](/ar/power-local-llm/anythingllm-review)', 'الرابط': '[anythingllm.com](https://anythingllm.com)', 'الوصف': 'أسهل RAG شخصي متكامل مع مساحات عمل', 'الترخيص': 'MIT' },
-          { 'الأداة': '**PrivateGPT**', 'الرابط': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'الوصف': 'RAG كامل بدون اتصال موجَّه للمؤسسات', 'الترخيص': 'Apache 2.0', 'النجوم': '57.5k'},
+          { 'الأداة': '**PrivateGPT**', 'الرابط': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', 'الوصف': 'واجهة RAG برمجية للمؤسسات لخوادم النماذج المحلية', 'الترخيص': 'Apache 2.0', 'النجوم': '57.5k'},
           { 'الأداة': '**Quivr**', 'الرابط': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', 'الوصف': 'محرك يحوّل المستندات والصور إلى بحث وتنبيهات (V2)', 'الترخيص': 'MIT', 'النجوم': '39.7k'},
           { 'الأداة': '**Khoj**', 'الرابط': '[khoj.dev](https://khoj.dev)', 'الوصف': 'دماغ ذكاء اصطناعي ثانٍ شخصي، متزامن مع Obsidian وNotion', 'الترخيص': 'AGPL 3.0' },
           { 'الأداة': '**Dify**', 'الرابط': '[dify.ai](https://dify.ai)', 'الوصف': 'منشئ سير عمل ذكاء اصطناعي مع دعم RAG والعملاء الذكيين', 'الترخيص': 'Modified Apache 2.0' },
@@ -4836,7 +4836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الأدوات التي تدعم Apple Silicon (رقائق سلسلة M) بشكل أصلي؟',
-            a: 'Ollama وllama.cpp وMLX-LM وLM Studio وJan وEnchanted وGPT4All وAnythingLLM ومعظم تطبيقات Electron/Tauri تعمل بشكل أصلي على Apple Silicon وتستخدم backend Metal. MLX-LM خاص بـApple والأسرع للنماذج الكبيرة على رقائق M-series. vLLM وTensorRT-LLM وExLlamaV2 متمحورة حول NVIDIA.',
+            a: 'Ollama وllama.cpp وMLX-LM وLM Studio وJan وEnchanted وGPT4All وAnythingLLM ومعظم تطبيقات Electron/Tauri تعمل بشكل أصلي على Apple Silicon وتستخدم backend Metal. MLX-LM مصمَّم خصيصًا لرقائق Apple Silicon. vLLM وTensorRT-LLM وExLlamaV2 متمحورة حول NVIDIA.',
           },
           {
             q: 'هل تدعم كل هذه الأدوات تنسيق نموذج GGUF؟',
@@ -4968,7 +4968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '런타임부터 시작하십시오. Ollama는 거의 모든 사람에게 가장 빠른 경로입니다. 낮은 수준의 제어가 필요하다면 llama.cpp, 여러 사용자에게 서비스해야 한다면 vLLM을 선택하십시오. 채팅을 위해 데스크톱 앱(LM Studio, Jan, GPT4All) 또는 웹 UI(Open WebUI, LibreChat)를 추가하십시오. 편집기나 터미널에서 자동 완성 및 채팅이 필요하다면 코딩 도구(PearAI, Cline, Aider — Continue.dev는 단종됨)를 추가하십시오. 자신의 문서와 대화하고 싶다면 RAG 시스템(AnythingLLM, PrivateGPT, Open WebUI 내장 RAG)을 추가하십시오. 멀티스텝 오케스트레이션이 필요하다면 에이전트 프레임워크(LangChain, CrewAI)를 추가하십시오. 카탈로그에는 음성/오디오, 모바일 클라이언트, Obsidian/Logseq 연동, 이미지 생성도 포함되어 있습니다. 아래 전체 디렉토리에는 ' + TOTAL_TOOL_COUNT + '개 프로젝트의 라이선스 및 주요 URL이 수록되어 있습니다.',
         bullets: [
           '먼저 런타임 선택 — Ollama(가장 쉬운), llama.cpp(기반), vLLM(멀티유저 서비스)으로 대부분의 사용 사례를 커버합니다.',
-          '채팅 화면 추가 — LM Studio(최고의 GUI), Jan(프라이버시 우선), Open WebUI(브라우저 기반, 셀프호스팅에 인기).',
+          '채팅 화면 추가 — LM Studio(그래픽 앱), Jan(프라이버시 우선), Open WebUI(브라우저 기반, 셀프호스팅에 인기).',
           'IDE 코딩용: PearAI 또는 Windsurf로 완전한 IDE 환경, Cline으로 자율 편집(Continue.dev는 단종됨).',
           '터미널 코딩용: Aider로 git 네이티브 diff, ShellGPT 또는 aichat으로 명령어 생성 및 채팅.',
           'RAG용: AnythingLLM(가장 쉬운), PrivateGPT(오프라인 중심), Open WebUI(채팅 UI 내 RAG 내장).',
@@ -5199,7 +5199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['도구', '링크', '설명', '라이선스', '스타'],
         rows: [
           { '도구': '[**AnythingLLM**](/ko/power-local-llm/anythingllm-review)', '링크': '[anythingllm.com](https://anythingllm.com)', '설명': '워크스페이스가 있는 가장 쉬운 올인원 개인 RAG', '라이선스': 'MIT' },
-          { '도구': '**PrivateGPT**', '링크': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', '설명': '기업 지향의 완전 오프라인 RAG', '라이선스': 'Apache 2.0', '스타': '57.5k'},
+          { '도구': '**PrivateGPT**', '링크': '[github.com/zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)', '설명': '로컬 모델 서버용 기업 지향 RAG API', '라이선스': 'Apache 2.0', '스타': '57.5k'},
           { '도구': '**Quivr**', '링크': '[github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr)', '설명': '문서와 이미지를 검색·알림으로 바꾸는 엔진(V2)', '라이선스': 'MIT', '스타': '39.7k'},
           { '도구': '**Khoj**', '링크': '[khoj.dev](https://khoj.dev)', '설명': 'Obsidian 및 Notion과 동기화되는 개인 AI 제2의 뇌', '라이선스': 'AGPL 3.0' },
           { '도구': '**Dify**', '링크': '[dify.ai](https://dify.ai)', '설명': 'RAG 및 에이전트 지원을 갖춘 AI 워크플로 빌더', '라이선스': 'Modified Apache 2.0' },
@@ -5461,7 +5461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '네이티브로 Apple Silicon(M 시리즈 칩)을 지원하는 도구는 무엇입니까?',
-            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM 및 대부분의 Electron/Tauri 앱은 Apple Silicon에서 네이티브로 작동하며 Metal 백엔드를 사용합니다. MLX-LM은 Apple 전용이며 M 시리즈 칩의 대형 모델에 가장 빠릅니다. vLLM, TensorRT-LLM, ExLlamaV2는 NVIDIA 중심이며 Apple Silicon에서 작동하지 않거나 제대로 작동하지 않습니다 — Apple 사용자에게는 Metal 백엔드가 있는 Ollama가 기본 선택입니다.',
+            a: 'Ollama, llama.cpp, MLX-LM, LM Studio, Jan, Enchanted, GPT4All, AnythingLLM 및 대부분의 Electron/Tauri 앱은 Apple Silicon에서 네이티브로 작동하며 Metal 백엔드를 사용합니다. MLX-LM은 Apple Silicon 전용으로 만들어졌습니다. vLLM, TensorRT-LLM, ExLlamaV2는 NVIDIA 중심이며 Apple Silicon에서 작동하지 않거나 제대로 작동하지 않습니다 — Apple 사용자에게는 Metal 백엔드가 있는 Ollama가 기본 선택입니다.',
           },
           {
             q: '이 도구들은 모두 GGUF 모델 형식을 지원합니까?',
