@@ -5,15 +5,15 @@ import { useLang } from '@/hooks/useLang'
 
 type Language = 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko'
 
-// Rough reference throughput bands per hardware tier, for a compact VLA/VLM-class model
-// (~0.5–3B params) doing single-frame task-level inference. These are engineering estimates
-// for budgeting, not vendor benchmarks — see article text for the sourced figures they derive from.
+// Starting values for one camera stream. AGX Thor and AGX Orin are rounded from NVIDIA's published
+// GR00T N1.7 benchmark (two cameras, TensorRT); the smaller boards are rough scaling assumptions,
+// not measurements. The article text states this next to the calculator.
 const HARDWARE_HZ: Record<string, { label: string; hz: number }> = {
-  'hailo-10h': { label: 'Hailo-10H (accelerator)', hz: 3 },
-  'orin-nano': { label: 'Jetson Orin Nano Super', hz: 8 },
-  'orin-nx': { label: 'Jetson Orin NX', hz: 15 },
-  'agx-orin': { label: 'Jetson AGX Orin 64GB', hz: 25 },
-  'agx-thor': { label: 'Jetson AGX Thor', hz: 45 },
+  'hailo-10h': { label: 'Hailo-10H (accelerator)', hz: 1 },
+  'orin-nano': { label: 'Jetson Orin Nano Super', hz: 2 },
+  'orin-nx': { label: 'Jetson Orin NX', hz: 4 },
+  'agx-orin': { label: 'Jetson AGX Orin 64GB', hz: 7 },
+  'agx-thor': { label: 'Jetson AGX Thor', hz: 28 },
 }
 
 const UI: Record<Language, {
@@ -36,7 +36,7 @@ export function RobotInferenceBudgetCalculator() {
   const lang = (useLang() as Language) || 'en'
   const t = UI[lang] ?? UI.en
 
-  const [hardware, setHardware] = useState('orin-nx')
+  const [hardware, setHardware] = useState('agx-orin')
   const [decisionRate, setDecisionRate] = useState(5)
   const [cameras, setCameras] = useState(1)
 
