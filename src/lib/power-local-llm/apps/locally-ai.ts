@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { voice: true, offline: true, modelDownloads: true, visionInput: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // App Store version history, read 2026-10-16
+  lastUpstreamUpdate: '2026-11-04', // App Store (iTunes lookup) v1.67.0, read 2026-12-13
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/locally-ai/id6741426692',
 }

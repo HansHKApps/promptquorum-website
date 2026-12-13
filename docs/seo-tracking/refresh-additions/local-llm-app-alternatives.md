@@ -1,0 +1,491 @@
+
+## 2026-12-13 (vs origin/main)
+- Local LLM App Alternatives 2026: 15 Apps Compared
+- If LM Studio, Ollama, Open WebUI or PocketPal AI does not fit, this guide lists the closest alternatives for each, with cost, license, platform and the latest release read from official sources. It covers 15 apps in four groups: desktop apps, runtimes, browser interfaces and phone apps.
+- Alternatives to LM Studio, Ollama, Open WebUI and PocketPal AI: 15 local LLM apps compared by cost, license, platform and latest release date.
+- ollama alternative windows
+- lm studio open source alternative
+- **The closest alternative depends on what you want to change: Ollama or Jan if you are leaving LM Studio, LM Studio or oMLX if you are leaving Ollama, LibreChat or AnythingLLM if you are leaving Open WebUI, and Locally AI, Private LLM or Google AI Edge Gallery if you are leaving PocketPal AI.** All 
+- All 15 apps were updated within the last 3 months except MLC Chat (last update 27 Sep 2024).
+- Engines, Servers and Other Options
+- **Apps compared:** 15 — Ollama, Jan, Msty, AnythingLLM, Open WebUI, LM Studio, oMLX, LibreChat, LobeHub, Chatbox, Locally AI, Private LLM, Google AI Edge Gallery, MLC Chat, PocketPal AI.
+- **Source of facts:** GitHub releases, official changelogs and App Store listings.
+- **Release candidates:** oMLX v0.8.6rc1 (7 Dec 2026) is a release candidate; this page lists the stable v0.8.5.
+- **Ollama** (v0.40.22, 5 Dec 2026): MIT-licensed runtime with a command line, HTTP API and desktop app; best when other tools need a local API. [Review](/power-local-llm/ollama-review)
+- **Msty** (Msty Studio 3.0.2, 8 Dec 2026): Closed-source chat client with a free tier; it can use local models and cloud providers. [Review](/power-local-llm/msty-review)
+- **AnythingLLM** (v1.21.0, 11 Dec 2026): MIT-licensed app with built-in document chat and a bundled vector store. [Review](/power-local-llm/anythingllm-review)
+- **LM Studio** (0.4.31, 9 Dec 2026): Graphical app with a model browser and a local server mode; closed source, free for personal and business use per the directory record. [Review](/power-local-llm/lm-studio-review)
+- **oMLX** (v0.8.5, 4 Dec 2026): Apache-2.0 MLX inference server with a Mac app; Apple Silicon only, macOS 15 or later. [Review](/power-local-llm/omlx-review)
+- **LibreChat** (v0.8.9, 17 Nov 2026): MIT-licensed self-hosted chat interface that connects to local backends such as Ollama. [Review](/power-local-llm/librechat-review)
+- **LobeHub** (v2.3.9, 10 Dec 2026): Self-hostable chat app under the custom LobeHub Community License; read the license before commercial use. [Review](/local-llms/lobechat-review)
+- **AnythingLLM** (v1.21.0, 11 Dec 2026): MIT-licensed; adds built-in document chat on desktop and web. [Review](/power-local-llm/anythingllm-review)
+- **Chatbox** (v1.25.0, 11 Dec 2026): Lightweight cross-platform client; the Community Edition is GPL-3.0. [Review](/local-llms/chatbox-review)
+- **PocketPal AI (free, MIT) is an open-source phone app; switch to Locally AI for MLX, Private LLM for Siri and Shortcuts, or Google AI Edge Gallery for Google\'s on-device app.** PocketPal AI runs on iOS 15.1 or later and Android, and sells an optional one-time PocketPal Plus purchase in store build
+- **Locally AI** (1.67.0, 4 Nov 2026): Free, by the LM Studio team; needs iOS 18.1 or later and uses Apple MLX. [Review](/power-local-llm/locally-ai-review)
+- **Private LLM** (1.9.18, 28 Oct 2026): $4.99 one-time on the US App Store (price as of 13 Dec 2026), iOS 17.0 or later; the developer states it works with Siri and Shortcuts. [Review](/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery** (1.0.24, 8 Dec 2026): Google\'s free open-source app (Apache-2.0) for Android 12+ and iOS 17+, with a macOS download; runs open-source models such as Gemma. [Review](/power-local-llm/google-ai-edge-gallery-review)
+- Engines, Servers and Other Options
+- **Some searches for an alternative are really about a different layer: the engine or the server, not the chat app.** These tools are not part of the 15-app table above.
+- **llama.cpp** (MIT): the inference engine behind many local tools; its `llama-server` offers an OpenAI-compatible API. Pick it for direct control. [Explainer](/power-local-llm/llama-cpp-explained)
+- **KoboldCpp** (AGPL-3.0, v1.126.2, 4 Dec 2026): a single executable file for Windows, Linux and macOS with no installation. [Review](/power-local-llm/koboldcpp-review)
+- **LocalAI** (MIT, v5.2.0, 5 Dec 2026): a self-hosted server with OpenAI- and Anthropic-compatible APIs; the project lists its Windows desktop installer as experimental. [Explainer](/power-local-llm/localai-explained)
+- **vLLM** (Apache-2.0, v0.35.0, 8 Dec 2026): a high-throughput serving library for servers with many requests, not a desktop chat app. [Explainer](/power-local-llm/vllm-explained)
+- **⚠️ GPT4All has had no repository update since 27 May 2025 (more than 6 months).** It is likely an inactive project; check before installing. MIT desktop app, latest release v3.10.0 (25 Feb 2025). [Review](/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com) (latest release v0.40.22, 5 Dec 2026; [release notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (latest release Msty Studio 3.0.2, 8 Dec 2026; [release notes](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (latest release v1.21.0, 11 Dec 2026; [release notes](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (latest release v0.14.0, 7 Dec 2026; [release notes](https://github.com/open-webui/open-webui/releases)).
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (latest release 0.4.31, 9 Dec 2026; [release notes](https://lmstudio.ai/changelog/lmstudio)).
+- oMLX — [omlx.ai](https://omlx.ai) (latest release v0.8.5, 4 Dec 2026; [release notes](https://github.com/jundot/omlx/releases)).
+- LibreChat — [librechat.ai](https://www.librechat.ai) (latest release v0.8.9, 17 Nov 2026; [release notes](https://github.com/danny-avila/LibreChat/releases)).
+- LobeHub — [lobehub.com](https://lobehub.com) (latest release v2.3.9, 10 Dec 2026; [release notes](https://github.com/lobehub/lobehub/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (latest release v1.25.0, 11 Dec 2026; [release notes](https://github.com/chatboxai/chatbox/releases)).
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally) (latest release 1.67.0, 4 Nov 2026; [release notes](https://apps.apple.com/us/app/locally-ai/id6741426692)).
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) (latest release 1.0.24, 8 Dec 2026; [release notes](https://github.com/google-ai-edge/gallery/releases)).
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) (latest release v1.25.1, 2 Dec 2026; [release notes](https://github.com/a-ghorbani/pocketpal-ai/releases)).
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT; llama-server with an OpenAI-compatible API).
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) (latest release v1.126.2, 4 Dec 2026; [release notes](https://github.com/LostRuins/koboldcpp/releases)).
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI) (latest release v5.2.0, 5 Dec 2026; [release notes](https://github.com/mudler/LocalAI/releases)).
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm) (latest release v0.35.0, 8 Dec 2026; [release notes](https://github.com/vllm-project/vllm/releases)).
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) (latest release v3.10.0, 25 Feb 2025; [release notes](https://github.com/nomic-ai/gpt4all/releases)).
+- LM Studio system requirements — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements).
+- Ollama (command line and API), Jan (open-source chat app), Msty (free tier, closed source) and AnythingLLM (document chat). LM Studio itself is closed source and needs Apple Silicon on a Mac. The open-source options here are Jan, Ollama and AnythingLLM.
+- What are the best AnythingLLM alternatives?
+- Open WebUI and LibreChat if you want a browser interface; Jan, LM Studio or Msty if you want a desktop chat window. Compare each app’s document features with what you use in AnythingLLM before you switch.
+- What are the best oMLX alternatives?
+- LM Studio is the closest graphical option and runs MLX models on Apple Silicon; Ollama suits command line and API use; llama.cpp gives direct control. oMLX itself needs Apple Silicon and macOS 15 or later.
+- Which Ollama alternative works on Windows?
+- LM Studio (x64 and ARM), Jan, KoboldCpp (single .exe file) and llama.cpp run on Windows. oMLX is for Apple Silicon Macs only.
+- LM Studio & Ollama Alternativen 2026: 15 lokale LLM-Apps
+- Wenn LM Studio, Ollama, Open WebUI oder PocketPal AI nicht passt, listet dieser Leitfaden die nächstliegenden Alternativen mit Kosten, Lizenz, Plattform und der jeweils aktuellen Version aus offiziellen Quellen. Er umfasst 15 Apps in vier Gruppen: Desktop-Apps, Runtimes, Browser-Oberflächen und Smar
+- Alternativen zu LM Studio, Ollama, Open WebUI und PocketPal AI: 15 lokale LLM-Apps im Vergleich nach Kosten, Lizenz, Plattform und aktuellem Release.
+- ollama alternative windows
+- **Die nächstliegende Alternative hängt davon ab, was Sie ändern möchten: Ollama oder Jan, wenn Sie LM Studio verlassen, LM Studio oder oMLX, wenn Sie Ollama verlassen, LibreChat oder AnythingLLM, wenn Sie Open WebUI verlassen, und Locally AI, Private LLM oder Google AI Edge Gallery, wenn Sie PocketP
+- Alle 15 Apps wurden in den letzten 3 Monaten aktualisiert, außer MLC Chat (letztes Update 27. Sept. 2024).
+- Engines, Server und weitere Optionen
+- **Alternativen zu PocketPal AI:** Locally AI (kostenlos, iOS 18.1+), Private LLM (5,99 € einmalig, iOS 17.0+) und Google AI Edge Gallery (kostenlos, Android 12+ und iOS 17+).
+- **Verglichene Apps:** 15 — Ollama, Jan, Msty, AnythingLLM, Open WebUI, LM Studio, oMLX, LibreChat, LobeHub, Chatbox, Locally AI, Private LLM, Google AI Edge Gallery, MLC Chat, PocketPal AI.
+- **Quellen der Fakten:** GitHub-Releases, offizielle Changelogs und App-Store-Einträge.
+- **Release Candidates:** oMLX v0.8.6rc1 (7 Dez. 2026) ist ein Release Candidate; diese Seite nennt die stabile v0.8.5.
+- Kostenlose Smartphone-App
+- **Ollama** (v0.40.22, 5 Dez. 2026): Runtime unter MIT-Lizenz mit Kommandozeile, HTTP-API und Desktop-App; am besten, wenn andere Tools eine lokale API brauchen. [Review](/de/power-local-llm/ollama-review)
+- **Msty** (Msty Studio 3.0.2, 8 Dez. 2026): Chat-Client als Closed Source mit kostenloser Stufe; nutzt lokale Modelle und Cloud-Anbieter. [Review](/de/power-local-llm/msty-review)
+- **AnythingLLM** (v1.21.0, 11 Dez. 2026): MIT-lizenzierte App mit eingebautem Dokumenten-Chat und mitgeliefertem Vektorspeicher. [Review](/de/power-local-llm/anythingllm-review)
+- **LM Studio** (0.4.31, 9 Dez. 2026): Grafische App mit Modellbrowser und lokalem Servermodus; Closed Source, laut Verzeichniseintrag für private und geschäftliche Nutzung kostenlos. [Review](/de/power-local-llm/lm-studio-review)
+- **oMLX** (v0.8.5, 4 Dez. 2026): MLX-Inferenzserver unter Apache-2.0 mit Mac-App; nur Apple Silicon, macOS 15 oder neuer. [Review](/de/power-local-llm/omlx-review)
+- **LibreChat** (v0.8.9, 17 Nov. 2026): MIT-lizenzierte, selbst gehostete Chat-Oberfläche, die sich mit lokalen Backends wie Ollama verbindet. [Review](/de/power-local-llm/librechat-review)
+- **LobeHub** (v2.3.9, 10 Dez. 2026): Selbst hostbare Chat-App unter der eigenen LobeHub Community License; lesen Sie die Lizenz vor kommerzieller Nutzung. [Review](/de/local-llms/lobechat-review)
+- **AnythingLLM** (v1.21.0, 11 Dez. 2026): MIT-lizenziert; ergänzt Dokumenten-Chat auf Desktop und im Web. [Review](/de/power-local-llm/anythingllm-review)
+- **Chatbox** (v1.25.0, 11 Dez. 2026): Schlanker plattformübergreifender Client; die Community Edition steht unter GPL-3.0. [Review](/de/local-llms/chatbox-review)
+- **PocketPal AI (kostenlos, MIT) ist eine Open-Source-App fürs Smartphone; wechseln Sie zu Locally AI für MLX, Private LLM für Siri und Kurzbefehle oder Google AI Edge Gallery für Googles On-Device-App.** PocketPal AI läuft ab iOS 15.1 und auf Android und bietet in den Store-Versionen einen optionale
+- **Locally AI** (1.67.0, 4 Nov. 2026): Kostenlos, vom LM-Studio-Team; braucht iOS 18.1 oder neuer und nutzt Apple MLX. [Review](/de/power-local-llm/locally-ai-review)
+- **Private LLM** (1.9.18, 28 Okt. 2026): 5,99 € einmalig im deutschen App Store (Preis vom 13 Dez. 2026), iOS 17.0 oder neuer; laut Entwickler funktioniert es mit Siri und Kurzbefehlen. [Review](/de/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery** (1.0.24, 8 Dez. 2026): Googles kostenlose Open-Source-App (Apache-2.0) für Android 12+ und iOS 17+, mit macOS-Download; führt Open-Source-Modelle wie Gemma aus. [Review](/de/power-local-llm/google-ai-edge-gallery-review)
+- Engines, Server und weitere Optionen
+- **Hinter der Suche nach einer Alternative steckt manchmal eine andere Ebene: die Engine oder der Server, nicht die Chat-App.** Diese Tools gehören nicht zur Tabelle mit den 15 Apps.
+- **llama.cpp** (MIT): die Inferenz-Engine hinter vielen lokalen Tools; ihr `llama-server` bietet eine OpenAI-kompatible API. Die Wahl für direkte Kontrolle. [Erklärung](/de/power-local-llm/llama-cpp-explained)
+- **KoboldCpp** (AGPL-3.0, v1.126.2, 4 Dez. 2026): eine einzige ausführbare Datei für Windows, Linux und macOS, ohne Installation. [Review](/de/power-local-llm/koboldcpp-review)
+- **LocalAI** (MIT, v5.2.0, 5 Dez. 2026): selbst gehosteter Server mit OpenAI- und Anthropic-kompatiblen APIs; den Windows-Installer der Desktop-App führt das Projekt als experimentell. [Erklärung](/de/power-local-llm/localai-explained)
+- **vLLM** (Apache-2.0, v0.35.0, 8 Dez. 2026): Serving-Bibliothek mit hohem Durchsatz für Server mit vielen Anfragen, keine Desktop-Chat-App. [Erklärung](/de/power-local-llm/vllm-explained)
+- **⚠️ GPT4All hat seit dem 27. Mai 2025 kein Repository-Update erhalten (mehr als 6 Monate).** Das Projekt ist wahrscheinlich inaktiv; prüfen Sie das vor der Installation. Desktop-App unter MIT-Lizenz, letzte Version v3.10.0 (25. Feb. 2025). [Review](/de/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com) (aktuelle Version v0.40.22, 5 Dez. 2026; [Release Notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (aktuelle Version Msty Studio 3.0.2, 8 Dez. 2026; [Release Notes](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (aktuelle Version v1.21.0, 11 Dez. 2026; [Release Notes](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (aktuelle Version v0.14.0, 7 Dez. 2026; [Release Notes](https://github.com/open-webui/open-webui/releases)).
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (aktuelle Version 0.4.31, 9 Dez. 2026; [Release Notes](https://lmstudio.ai/changelog/lmstudio)).
+- oMLX — [omlx.ai](https://omlx.ai) (aktuelle Version v0.8.5, 4 Dez. 2026; [Release Notes](https://github.com/jundot/omlx/releases)).
+- LibreChat — [librechat.ai](https://www.librechat.ai) (aktuelle Version v0.8.9, 17 Nov. 2026; [Release Notes](https://github.com/danny-avila/LibreChat/releases)).
+- LobeHub — [lobehub.com](https://lobehub.com) (aktuelle Version v2.3.9, 10 Dez. 2026; [Release Notes](https://github.com/lobehub/lobehub/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (aktuelle Version v1.25.0, 11 Dez. 2026; [Release Notes](https://github.com/chatboxai/chatbox/releases)).
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally) (aktuelle Version 1.67.0, 4 Nov. 2026; [Release Notes](https://apps.apple.com/us/app/locally-ai/id6741426692)).
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) (aktuelle Version 1.0.24, 8 Dez. 2026; [Release Notes](https://github.com/google-ai-edge/gallery/releases)).
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) (aktuelle Version v1.25.1, 2 Dez. 2026; [Release Notes](https://github.com/a-ghorbani/pocketpal-ai/releases)).
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT; llama-server mit OpenAI-kompatibler API).
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) (aktuelle Version v1.126.2, 4 Dez. 2026; [Release Notes](https://github.com/LostRuins/koboldcpp/releases)).
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI) (aktuelle Version v5.2.0, 5 Dez. 2026; [Release Notes](https://github.com/mudler/LocalAI/releases)).
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm) (aktuelle Version v0.35.0, 8 Dez. 2026; [Release Notes](https://github.com/vllm-project/vllm/releases)).
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) (aktuelle Version v3.10.0, 25. Feb. 2025; [Release Notes](https://github.com/nomic-ai/gpt4all/releases)).
+- Systemvoraussetzungen von LM Studio — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements).
+- Ollama (Kommandozeile und API), Jan (Open-Source-Chat-App), Msty (kostenlose Stufe, Closed Source) und AnythingLLM (Dokumenten-Chat). LM Studio selbst ist Closed Source und braucht auf dem Mac Apple Silicon. Open-Source-Optionen aus dieser Liste sind Jan, Ollama und AnythingLLM.
+- Locally AI (kostenlos, iOS 18.1+), Private LLM (5,99 € einmalig, iOS 17.0+) und Google AI Edge Gallery (kostenlos, Android 12+ und iOS 17+). MLC Chat hat auf dem iPhone seit dem 27. Sept. 2024 kein Update erhalten.
+- Was sind die besten Alternativen zu AnythingLLM?
+- Open WebUI und LibreChat, wenn Sie eine Browser-Oberfläche möchten; Jan, LM Studio oder Msty, wenn Sie ein Chat-Fenster auf dem Desktop möchten. Vergleichen Sie vor dem Wechsel die Dokumentenfunktionen jeder App mit dem, was Sie in AnythingLLM nutzen.
+- Was sind die besten Alternativen zu oMLX?
+- LM Studio ist die nächste grafische Option und führt MLX-Modelle auf Apple Silicon aus; Ollama passt für Kommandozeile und API; llama.cpp bietet direkte Kontrolle. oMLX selbst braucht Apple Silicon und macOS 15 oder neuer.
+- Welche Ollama-Alternative läuft unter Windows?
+- LM Studio (x64 und ARM), Jan, KoboldCpp (eine einzelne .exe-Datei) und llama.cpp laufen unter Windows. oMLX gibt es nur für Macs mit Apple Silicon.
+- ローカルLLMアプリ代替2026：LM Studio等15本
+- LM Studio、Ollama、Open WebUI、PocketPal AIが合わない場合に、それぞれに近い代替アプリを費用、ライセンス、対応プラットフォーム、公式ソースで確認した最新リリースとともに紹介します。デスクトップアプリ、ランタイム、ブラウザUI、スマートフォンアプリの4グループ、全15本を扱います。
+- LM Studio、Ollama、Open WebUI、PocketPal AIの代替ローカルLLMアプリ15本を、費用、ライセンス、プラットフォーム、最新リリースで比較します。
+- **最も近い代替は、何を変えたいかで決まります。LM Studioをやめるなら OllamaかJan、Ollamaをやめるなら LM StudioかoMLX、Open WebUIをやめるなら LibreChatかAnythingLLM、PocketPal AIをやめるなら Locally AI、Private LLM、Google AI Edge Galleryが候補です。** 以下の15本は公式ソースをもとに比較しています。
+- 15本すべてが直近3か月以内に更新されています。例外はMLC Chat（最終更新2024年9月27日）です。
+- **PocketPal AIの代替：** Locally AI（無料、iOS 18.1以降）、Private LLM（¥800の買い切り、iOS 17.0以降）、Google AI Edge Gallery（無料、Android 12以降とiOS 17以降）。
+- **比較したアプリ：** 15本。Ollama、Jan、Msty、AnythingLLM、Open WebUI、LM Studio、oMLX、LibreChat、LobeHub、Chatbox、Locally AI、Private LLM、Google AI Edge Gallery、MLC Chat、PocketPal AI。
+- **情報の出典：** GitHubのリリース、公式の変更履歴、App Storeの掲載情報。
+- **リリース候補：** oMLX v0.8.6rc1（2026年12月7日）はリリース候補です。このページでは安定版のv0.8.5を掲載しています。
+- **Ollama**（v0.40.22、2026年12月5日）：MITライセンスのランタイムで、コマンドライン、HTTP API、デスクトップアプリを備えます。他のツールにローカルAPIが必要なときに最適です。 [レビュー](/ja/power-local-llm/ollama-review)
+- **Msty**（Msty Studio 3.0.2、2026年12月8日）：無料枠のあるクローズドソースのチャットクライアント。ローカルモデルとクラウドプロバイダーの両方を使えます。 [レビュー](/ja/power-local-llm/msty-review)
+- **AnythingLLM**（v1.21.0、2026年12月11日）：MITライセンスで、文書チャットとベクトルストアを内蔵しています。 [レビュー](/ja/power-local-llm/anythingllm-review)
+- **LM Studio**（0.4.31、2026年12月9日）：モデルブラウザとローカルサーバーモードを備えたGUIアプリ。クローズドソースで、ディレクトリの記録では個人・業務ともに無料です。 [レビュー](/ja/power-local-llm/lm-studio-review)
+- **oMLX**（v0.8.5、2026年12月4日）：Apache-2.0のMLX推論サーバーとMacアプリ。Apple Silicon専用でmacOS 15以降が必要です。 [レビュー](/ja/power-local-llm/omlx-review)
+- **LibreChat**（v0.8.9、2026年11月17日）：MITライセンスのセルフホスト型チャットUIで、Ollamaなどのローカルバックエンドに接続します。 [レビュー](/ja/power-local-llm/librechat-review)
+- **LobeHub**（v2.3.9、2026年12月10日）：独自のLobeHub Community Licenseで自前運用できるチャットアプリ。商用利用の前にライセンスをお読みください。 [レビュー](/ja/local-llms/lobechat-review)
+- **AnythingLLM**（v1.21.0、2026年12月11日）：MITライセンスで、デスクトップとWebで文書チャットを追加できます。 [レビュー](/ja/power-local-llm/anythingllm-review)
+- **Chatbox**（v1.25.0、2026年12月11日）：軽量なクロスプラットフォームクライアント。Community EditionはGPL-3.0です。 [レビュー](/ja/local-llms/chatbox-review)
+- **PocketPal AI（無料、MIT）はオープンソースのスマートフォンアプリです。MLXならLocally AI、SiriとShortcutsならPrivate LLM、Google製のオンデバイスアプリならGoogle AI Edge Galleryに切り替えましょう。** PocketPal AIはiOS 15.1以降とAndroidで動作し、ストア版ではPocketPal Plusの買い切りが任意で用意されています。詳しくは[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)をご覧ください
+- **Locally AI**（1.67.0、2026年11月4日）：無料、LM Studioチーム製。iOS 18.1以降が必要で、Apple MLXを使います。 [レビュー](/ja/power-local-llm/locally-ai-review)
+- **Private LLM**（1.9.18、2026年10月28日）：日本のApp Storeで¥800の買い切り（2026年12月13日時点の価格）、iOS 17.0以降。開発元はSiriとShortcutsに対応するとしています。 [レビュー](/ja/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery**（1.0.24、2026年12月8日）：Google製の無料オープンソースアプリ（Apache-2.0）。Android 12以降とiOS 17以降に対応し、macOS版のダウンロードもあります。Gemmaなどのオープンソースモデルを実行します。 [レビュー](/ja/power-local-llm/google-ai-edge-gallery-review)
+- **代替を探していても、実際に必要なのがチャットアプリではなく、エンジンやサーバーという別の層のこともあります。** 以下のツールは上の15本の表には含まれません。
+- **llama.cpp**（MIT）：多くのローカルツールの基盤となる推論エンジンで、`llama-server`はOpenAI互換APIを提供します。直接細かく制御したい場合に向きます。 [解説](/ja/power-local-llm/llama-cpp-explained)
+- **KoboldCpp**（AGPL-3.0、v1.126.2、2026年12月4日）：Windows、Linux、macOS向けの単一実行ファイルで、インストール不要です。 [レビュー](/ja/power-local-llm/koboldcpp-review)
+- **LocalAI**（MIT、v5.2.0、2026年12月5日）：OpenAI互換とAnthropic互換のAPIを持つセルフホスト型サーバー。デスクトップアプリのWindowsインストーラーは実験的とされています。 [解説](/ja/power-local-llm/localai-explained)
+- **vLLM**（Apache-2.0、v0.35.0、2026年12月8日）：多数のリクエストを処理するサーバー向けの高スループットな推論ライブラリで、デスクトップのチャットアプリではありません。 [解説](/ja/power-local-llm/vllm-explained)
+- **⚠️ GPT4Allは2025年5月27日以降、リポジトリの更新がありません（6か月以上）。** 開発が止まっている可能性が高いため、導入前に確認してください。MITライセンスのデスクトップアプリで、最新リリースはv3.10.0（2025年2月25日）です。 [レビュー](/ja/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com)（最新リリースv0.40.22、2026年12月5日、[リリースノート](https://github.com/ollama/ollama/releases)）。
+- Msty — [msty.ai](https://msty.ai)（最新リリースMsty Studio 3.0.2、2026年12月8日、[リリースノート](https://msty.ai/changelog)）。
+- AnythingLLM — [anythingllm.com](https://anythingllm.com)（最新リリースv1.21.0、2026年12月11日、[リリースノート](https://github.com/Mintplex-Labs/anything-llm/releases)）。
+- Open WebUI — [openwebui.com](https://openwebui.com)（最新リリースv0.14.0、2026年12月7日、[リリースノート](https://github.com/open-webui/open-webui/releases)）。
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)（最新リリース0.4.31、2026年12月9日、[リリースノート](https://lmstudio.ai/changelog/lmstudio)）。
+- oMLX — [omlx.ai](https://omlx.ai)（最新リリースv0.8.5、2026年12月4日、[リリースノート](https://github.com/jundot/omlx/releases)）。
+- LibreChat — [librechat.ai](https://www.librechat.ai)（最新リリースv0.8.9、2026年11月17日、[リリースノート](https://github.com/danny-avila/LibreChat/releases)）。
+- LobeHub — [lobehub.com](https://lobehub.com)（最新リリースv2.3.9、2026年12月10日、[リリースノート](https://github.com/lobehub/lobehub/releases)）。
+- Chatbox — [chatboxai.app](https://chatboxai.app)（最新リリースv1.25.0、2026年12月11日、[リリースノート](https://github.com/chatboxai/chatbox/releases)）。
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally)（最新リリース1.67.0、2026年11月4日、[リリースノート](https://apps.apple.com/us/app/locally-ai/id6741426692)）。
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)（最新リリース1.0.24、2026年12月8日、[リリースノート](https://github.com/google-ai-edge/gallery/releases)）。
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)（最新リリースv1.25.1、2026年12月2日、[リリースノート](https://github.com/a-ghorbani/pocketpal-ai/releases)）。
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)（MIT、OpenAI互換APIを持つllama-server）。
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp)（最新リリースv1.126.2、2026年12月4日、[リリースノート](https://github.com/LostRuins/koboldcpp/releases)）。
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI)（最新リリースv5.2.0、2026年12月5日、[リリースノート](https://github.com/mudler/LocalAI/releases)）。
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm)（最新リリースv0.35.0、2026年12月8日、[リリースノート](https://github.com/vllm-project/vllm/releases)）。
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)（最新リリースv3.10.0、2025年2月25日、[リリースノート](https://github.com/nomic-ai/gpt4all/releases)）。
+- LM Studioの動作環境 — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements)。
+- Ollama（コマンドラインとAPI）、Jan（オープンソースのチャットアプリ）、Msty（無料枠あり、クローズドソース）、AnythingLLM（文書チャット）です。LM Studio自体はクローズドソースで、MacではApple Siliconが必要です。この中のオープンソースの選択肢はJan、Ollama、AnythingLLMです。
+- Locally AI（無料、iOS 18.1以降）、Private LLM（¥800の買い切り、iOS 17.0以降）、Google AI Edge Gallery（無料、Android 12以降とiOS 17以降）です。MLC ChatはiPhone向けの更新が2024年9月27日から止まっています。
+- ブラウザで使うならOpen WebUIとLibreChat、デスクトップのチャット画面がほしいならJan、LM Studio、Mstyです。切り替える前に、AnythingLLMで使っている文書機能があるかを各アプリで確認してください。
+- グラフィカルな選択肢として最も近いのはApple SiliconでMLXモデルを実行できるLM Studioです。コマンドラインとAPIにはOllama、直接制御にはllama.cppが向きます。oMLX自体はApple SiliconとmacOS 15以降が必要です。
+- LM Studio（x64とARM）、Jan、KoboldCpp（単一の.exeファイル）、llama.cppがWindowsで動きます。oMLXはApple Silicon搭載のMac専用です。
+- Alternatives à LM Studio et Ollama 2026 : 15 apps LLM
+- Si LM Studio, Ollama, Open WebUI ou PocketPal AI ne vous convient pas, ce guide présente les alternatives les plus proches de chacun, avec coût, licence, plateforme et dernière version lue à la source officielle. Il couvre 15 apps en quatre groupes : apps de bureau, runtimes, interfaces navigateur e
+- Alternatives à LM Studio, Ollama, Open WebUI et PocketPal AI : 15 apps LLM locales comparées par coût, licence, plateforme et dernière version.
+- **L’alternative la plus proche dépend de ce que vous voulez changer : Ollama ou Jan si vous quittez LM Studio, LM Studio ou oMLX si vous quittez Ollama, LibreChat ou AnythingLLM si vous quittez Open WebUI, et Locally AI, Private LLM ou Google AI Edge Gallery si vous quittez PocketPal AI.** Les 15 ap
+- Les 15 apps ont été mises à jour ces 3 derniers mois, sauf MLC Chat (dernière mise à jour le 27 sept. 2024).
+- Moteurs, serveurs et autres options
+- **Alternatives à PocketPal AI :** Locally AI (gratuit, iOS 18.1+), Private LLM (5,99 € une fois, iOS 17.0+) et Google AI Edge Gallery (gratuit, Android 12+ et iOS 17+).
+- **Apps comparées :** 15 — Ollama, Jan, Msty, AnythingLLM, Open WebUI, LM Studio, oMLX, LibreChat, LobeHub, Chatbox, Locally AI, Private LLM, Google AI Edge Gallery, MLC Chat, PocketPal AI.
+- **Origine des données :** versions GitHub, journaux de modifications officiels et fiches App Store.
+- **Versions candidates :** oMLX v0.8.6rc1 (7 déc. 2026) est une version candidate ; cette page indique la version stable v0.8.5.
+- **Ollama** (v0.40.22, 5 déc. 2026) : Runtime sous licence MIT avec ligne de commande, API HTTP et app de bureau ; idéal quand d’autres outils ont besoin d’une API locale. [Test](/fr/power-local-llm/ollama-review)
+- **Msty** (Msty Studio 3.0.2, 8 déc. 2026) : Client de chat à code fermé avec offre gratuite ; il peut utiliser des modèles locaux et des fournisseurs cloud. [Test](/fr/power-local-llm/msty-review)
+- **AnythingLLM** (v1.21.0, 11 déc. 2026) : App sous licence MIT avec chat de documents intégré et base vectorielle incluse. [Test](/fr/power-local-llm/anythingllm-review)
+- **LM Studio** (0.4.31, 9 déc. 2026) : App graphique avec navigateur de modèles et mode serveur local ; code fermé, gratuite pour un usage personnel et professionnel selon la fiche de l’annuaire. [Test](/fr/power-local-llm/lm-studio-review)
+- **oMLX** (v0.8.5, 4 déc. 2026) : Serveur d’inférence MLX sous Apache-2.0 avec app Mac ; Apple Silicon uniquement, macOS 15 ou plus récent. [Test](/fr/power-local-llm/omlx-review)
+- **LibreChat** (v0.8.9, 17 nov. 2026) : Interface de chat auto-hébergée sous licence MIT qui se connecte à des backends locaux comme Ollama. [Test](/fr/power-local-llm/librechat-review)
+- **LobeHub** (v2.3.9, 10 déc. 2026) : App de chat auto-hébergeable sous la licence personnalisée LobeHub Community License ; lisez la licence avant un usage commercial. [Test](/fr/local-llms/lobechat-review)
+- **AnythingLLM** (v1.21.0, 11 déc. 2026) : Sous licence MIT ; ajoute un chat de documents sur bureau et web. [Test](/fr/power-local-llm/anythingllm-review)
+- **Chatbox** (v1.25.0, 11 déc. 2026) : Client multiplateforme léger ; la Community Edition est sous GPL-3.0. [Test](/fr/local-llms/chatbox-review)
+- **PocketPal AI (gratuit, MIT) est une app mobile open source ; passez à Locally AI pour MLX, à Private LLM pour Siri et Raccourcis, ou à Google AI Edge Gallery pour l’app embarquée de Google.** PocketPal AI fonctionne à partir d’iOS 15.1 et sur Android, et propose dans les versions des stores un ach
+- **Locally AI** (1.67.0, 4 nov. 2026) : Gratuit, par l’équipe LM Studio ; exige iOS 18.1 ou plus récent et utilise Apple MLX. [Test](/fr/power-local-llm/locally-ai-review)
+- **Private LLM** (1.9.18, 28 oct. 2026) : 5,99 € une fois sur l’App Store français (prix au 13 déc. 2026), iOS 17.0 ou plus récent ; selon le développeur, il fonctionne avec Siri et Raccourcis. [Test](/fr/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery** (1.0.24, 8 déc. 2026) : App gratuite et open source de Google (Apache-2.0) pour Android 12+ et iOS 17+, avec un téléchargement macOS ; exécute des modèles open source comme Gemma. [Test](/fr/power-local-llm/google-ai-edge-gallery-review)
+- Moteurs, serveurs et autres options
+- **Chercher une alternative revient parfois à changer de couche : le moteur ou le serveur, et non l’application de chat.** Ces outils ne figurent pas dans le tableau des 15 apps.
+- **llama.cpp** (MIT) : le moteur d’inférence derrière de nombreux outils locaux ; son `llama-server` offre une API compatible OpenAI. À choisir pour un contrôle direct. [Explications](/fr/power-local-llm/llama-cpp-explained)
+- **KoboldCpp** (AGPL-3.0, v1.126.2, 4 déc. 2026) : un seul fichier exécutable pour Windows, Linux et macOS, sans installation. [Test](/fr/power-local-llm/koboldcpp-review)
+- **LocalAI** (MIT, v5.2.0, 5 déc. 2026) : serveur auto-hébergé avec des API compatibles OpenAI et Anthropic ; le projet qualifie d’expérimental son installateur Windows. [Explications](/fr/power-local-llm/localai-explained)
+- **vLLM** (Apache-2.0, v0.35.0, 8 déc. 2026) : bibliothèque de service à haut débit pour des serveurs très sollicités, et non une app de chat de bureau. [Explications](/fr/power-local-llm/vllm-explained)
+- **⚠️ GPT4All n’a reçu aucune mise à jour de son dépôt depuis le 27 mai 2025 (plus de 6 mois).** Le projet est probablement inactif ; vérifiez avant de l’installer. App de bureau sous licence MIT, dernière version v3.10.0 (25 févr. 2025). [Test](/fr/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com) (dernière version v0.40.22, 5 déc. 2026 ; [notes de version](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (dernière version Msty Studio 3.0.2, 8 déc. 2026 ; [notes de version](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (dernière version v1.21.0, 11 déc. 2026 ; [notes de version](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (dernière version v0.14.0, 7 déc. 2026 ; [notes de version](https://github.com/open-webui/open-webui/releases)).
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (dernière version 0.4.31, 9 déc. 2026 ; [notes de version](https://lmstudio.ai/changelog/lmstudio)).
+- oMLX — [omlx.ai](https://omlx.ai) (dernière version v0.8.5, 4 déc. 2026 ; [notes de version](https://github.com/jundot/omlx/releases)).
+- LibreChat — [librechat.ai](https://www.librechat.ai) (dernière version v0.8.9, 17 nov. 2026 ; [notes de version](https://github.com/danny-avila/LibreChat/releases)).
+- LobeHub — [lobehub.com](https://lobehub.com) (dernière version v2.3.9, 10 déc. 2026 ; [notes de version](https://github.com/lobehub/lobehub/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (dernière version v1.25.0, 11 déc. 2026 ; [notes de version](https://github.com/chatboxai/chatbox/releases)).
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally) (dernière version 1.67.0, 4 nov. 2026 ; [notes de version](https://apps.apple.com/us/app/locally-ai/id6741426692)).
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) (dernière version 1.0.24, 8 déc. 2026 ; [notes de version](https://github.com/google-ai-edge/gallery/releases)).
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) (dernière version v1.25.1, 2 déc. 2026 ; [notes de version](https://github.com/a-ghorbani/pocketpal-ai/releases)).
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT ; llama-server avec API compatible OpenAI).
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) (dernière version v1.126.2, 4 déc. 2026 ; [notes de version](https://github.com/LostRuins/koboldcpp/releases)).
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI) (dernière version v5.2.0, 5 déc. 2026 ; [notes de version](https://github.com/mudler/LocalAI/releases)).
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm) (dernière version v0.35.0, 8 déc. 2026 ; [notes de version](https://github.com/vllm-project/vllm/releases)).
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) (dernière version v3.10.0, 25 févr. 2025 ; [notes de version](https://github.com/nomic-ai/gpt4all/releases)).
+- Configuration requise de LM Studio — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements).
+- Ollama (ligne de commande et API), Jan (app de chat open source), Msty (offre gratuite, code fermé) et AnythingLLM (chat de documents). LM Studio est lui-même à code fermé et exige Apple Silicon sur Mac. Les options open source de la liste sont Jan, Ollama et AnythingLLM.
+- Locally AI (gratuit, iOS 18.1+), Private LLM (5,99 € une fois, iOS 17.0+) et Google AI Edge Gallery (gratuit, Android 12+ et iOS 17+). MLC Chat n’a reçu aucune mise à jour sur iPhone depuis le 27 sept. 2024.
+- Quelles sont les meilleures alternatives à AnythingLLM ?
+- Open WebUI et LibreChat pour une interface dans le navigateur ; Jan, LM Studio ou Msty pour une fenêtre de chat sur ordinateur. Avant de changer, comparez les fonctions documentaires de chaque app avec celles que vous utilisez dans AnythingLLM.
+- Quelles sont les meilleures alternatives à oMLX ?
+- LM Studio est l’option graphique la plus proche et exécute des modèles MLX sur Apple Silicon ; Ollama convient à la ligne de commande et à l’API ; llama.cpp offre un contrôle direct. oMLX exige Apple Silicon et macOS 15 ou plus récent.
+- Quelle alternative à Ollama fonctionne sous Windows ?
+- LM Studio (x64 et ARM), Jan, KoboldCpp (un seul fichier .exe) et llama.cpp fonctionnent sous Windows. oMLX est réservé aux Mac Apple Silicon.
+- 2026本地LLM应用替代方案：LM Studio等15款对比
+- 如果LM Studio、Ollama、Open WebUI或PocketPal AI不适合你，本文为每一款列出最接近的替代品，并给出费用、许可证、平台，以及取自官方来源的最新版本。内容涵盖15款应用，分为四类：桌面应用、运行时、浏览器界面和手机应用。
+- LM Studio、Ollama、Open WebUI和PocketPal AI的替代品：对比15款本地LLM应用的费用、许可证、平台和最新版本，找到最接近的选择。
+- **最接近的替代品取决于你想改变什么：离开LM Studio选Ollama或Jan，离开Ollama选LM Studio或oMLX，离开Open WebUI选LibreChat或AnythingLLM，离开PocketPal AI选Locally AI、Private LLM或Google AI Edge Gallery。** 下列15款应用均依据官方来源进行对比。
+- 15款应用中，除MLC Chat（最后更新于2024年9月27日）外，均在近3个月内更新。
+- **对比的应用：** 15款——Ollama、Jan、Msty、AnythingLLM、Open WebUI、LM Studio、oMLX、LibreChat、LobeHub、Chatbox、Locally AI、Private LLM、Google AI Edge Gallery、MLC Chat、PocketPal AI。
+- **信息来源：** GitHub发布页、官方更新日志和App Store页面。
+- **候选版本：** oMLX v0.8.6rc1（2026年12月7日）是候选版本；本页列出的是稳定版v0.8.5。
+- **Ollama**（v0.40.22，2026年12月5日）：MIT许可证的运行时，提供命令行、HTTP API和桌面应用；当其他工具需要本地API时最合适。 [评测](/zh/power-local-llm/ollama-review)
+- **Msty**（Msty Studio 3.0.2，2026年12月8日）：带免费版的闭源聊天客户端；可同时使用本地模型和云服务商。 [评测](/zh/power-local-llm/msty-review)
+- **AnythingLLM**（v1.21.0，2026年12月11日）：MIT许可证，内置文档聊天和向量库。 [评测](/zh/power-local-llm/anythingllm-review)
+- **LM Studio**（0.4.31，2026年12月9日）：带模型浏览器和本地服务器模式的图形应用；闭源，据目录记录个人和商业使用均免费。 [评测](/zh/power-local-llm/lm-studio-review)
+- **oMLX**（v0.8.5，2026年12月4日）：Apache-2.0的MLX推理服务器，附Mac应用；仅限Apple Silicon，需要macOS 15或更高版本。 [评测](/zh/power-local-llm/omlx-review)
+- **LibreChat**（v0.8.9，2026年11月17日）：MIT许可证的自托管聊天界面，可连接Ollama等本地后端。 [评测](/zh/power-local-llm/librechat-review)
+- **LobeHub**（v2.3.9，2026年12月10日）：可自托管的聊天应用，采用自定义的LobeHub Community License；商用前请先阅读许可证。 [评测](/zh/local-llms/lobechat-review)
+- **AnythingLLM**（v1.21.0，2026年12月11日）：MIT许可证；在桌面和网页上增加文档聊天。 [评测](/zh/power-local-llm/anythingllm-review)
+- **Chatbox**（v1.25.0，2026年12月11日）：轻量级跨平台客户端；社区版为GPL-3.0。 [评测](/zh/local-llms/chatbox-review)
+- **PocketPal AI（免费，MIT）是开源手机应用；想用MLX就换Locally AI，想要Siri和快捷指令就换Private LLM，想用Google的端侧应用就换Google AI Edge Gallery。** PocketPal AI支持iOS 15.1及以上和Android，商店版提供可选的一次性PocketPal Plus购买。更多内容见[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)。
+- **Locally AI**（1.67.0，2026年11月4日）：免费，由LM Studio团队开发；需要iOS 18.1或更高版本，使用Apple MLX。 [评测](/zh/power-local-llm/locally-ai-review)
+- **Private LLM**（1.9.18，2026年10月28日）：美国App Store上$4.99一次性买断（2026年12月13日价格），需要iOS 17.0或更高版本；开发者称其支持Siri和快捷指令。 [评测](/zh/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery**（1.0.24，2026年12月8日）：Google的免费开源应用（Apache-2.0），支持Android 12及以上和iOS 17及以上，另有macOS下载；可运行Gemma等开源模型。 [评测](/zh/power-local-llm/google-ai-edge-gallery-review)
+- **有时寻找替代品，真正要换的是另一层：推理引擎或服务器，而不是聊天应用。** 以下工具不在上面15款应用的对比表中。
+- **llama.cpp**（MIT）：许多本地工具背后的推理引擎，其`llama-server`提供兼容OpenAI的API。适合需要直接精细控制的用户。 [详解](/zh/power-local-llm/llama-cpp-explained)
+- **KoboldCpp**（AGPL-3.0，v1.126.2，2026年12月4日）：单个可执行文件，支持Windows、Linux和macOS，无需安装。 [评测](/zh/power-local-llm/koboldcpp-review)
+- **LocalAI**（MIT，v5.2.0，2026年12月5日）：自托管服务器，提供兼容OpenAI和Anthropic的API；项目将桌面应用的Windows安装程序标为实验性。 [详解](/zh/power-local-llm/localai-explained)
+- **vLLM**（Apache-2.0，v0.35.0，2026年12月8日）：面向高并发服务器的高吞吐推理服务库，不是桌面聊天应用。 [详解](/zh/power-local-llm/vllm-explained)
+- **⚠️ GPT4All的代码仓库自2025年5月27日起没有更新（超过6个月）。** 该项目很可能已停滞，安装前请先确认。MIT许可的桌面应用，最新版本v3.10.0（2025年2月25日）。 [评测](/zh/power-local-llm/gpt4all-review)
+- Ollama——[ollama.com](https://ollama.com)（最新版本v0.40.22，2026年12月5日；[发布说明](https://github.com/ollama/ollama/releases)）。
+- Msty——[msty.ai](https://msty.ai)（最新版本Msty Studio 3.0.2，2026年12月8日；[发布说明](https://msty.ai/changelog)）。
+- AnythingLLM——[anythingllm.com](https://anythingllm.com)（最新版本v1.21.0，2026年12月11日；[发布说明](https://github.com/Mintplex-Labs/anything-llm/releases)）。
+- Open WebUI——[openwebui.com](https://openwebui.com)（最新版本v0.14.0，2026年12月7日；[发布说明](https://github.com/open-webui/open-webui/releases)）。
+- LM Studio——[lmstudio.ai](https://lmstudio.ai)（最新版本0.4.31，2026年12月9日；[发布说明](https://lmstudio.ai/changelog/lmstudio)）。
+- oMLX——[omlx.ai](https://omlx.ai)（最新版本v0.8.5，2026年12月4日；[发布说明](https://github.com/jundot/omlx/releases)）。
+- LibreChat——[librechat.ai](https://www.librechat.ai)（最新版本v0.8.9，2026年11月17日；[发布说明](https://github.com/danny-avila/LibreChat/releases)）。
+- LobeHub——[lobehub.com](https://lobehub.com)（最新版本v2.3.9，2026年12月10日；[发布说明](https://github.com/lobehub/lobehub/releases)）。
+- Chatbox——[chatboxai.app](https://chatboxai.app)（最新版本v1.25.0，2026年12月11日；[发布说明](https://github.com/chatboxai/chatbox/releases)）。
+- Locally AI——[lmstudio.ai/locally](https://lmstudio.ai/locally)（最新版本1.67.0，2026年11月4日；[发布说明](https://apps.apple.com/us/app/locally-ai/id6741426692)）。
+- Google AI Edge Gallery——[github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)（最新版本1.0.24，2026年12月8日；[发布说明](https://github.com/google-ai-edge/gallery/releases)）。
+- PocketPal AI——[github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)（最新版本v1.25.1，2026年12月2日；[发布说明](https://github.com/a-ghorbani/pocketpal-ai/releases)）。
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)（MIT；llama-server提供兼容OpenAI的API）。
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp)（最新版本v1.126.2，2026年12月4日，[发布说明](https://github.com/LostRuins/koboldcpp/releases)）。
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI)（最新版本v5.2.0，2026年12月5日，[发布说明](https://github.com/mudler/LocalAI/releases)）。
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm)（最新版本v0.35.0，2026年12月8日，[发布说明](https://github.com/vllm-project/vllm/releases)）。
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)（最新版本v3.10.0，2025年2月25日，[发布说明](https://github.com/nomic-ai/gpt4all/releases)）。
+- LM Studio系统要求 — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements)。
+- Ollama（命令行和API）、Jan（开源聊天应用）、Msty（有免费版，闭源）和AnythingLLM（文档聊天）。LM Studio本身是闭源软件，在Mac上需要Apple Silicon。列表中的开源选择是Jan、Ollama和AnythingLLM。
+- 需要浏览器界面可选Open WebUI和LibreChat；需要桌面聊天窗口可选Jan、LM Studio或Msty。更换前请对照各应用的文档功能是否满足你在AnythingLLM中的用法。
+- LM Studio是最接近的图形界面选择，可在Apple Silicon上运行MLX模型；Ollama适合命令行和API；llama.cpp提供直接控制。oMLX本身需要Apple Silicon和macOS 15或更高版本。
+- LM Studio（x64和ARM）、Jan、KoboldCpp（单个.exe文件）和llama.cpp都可在Windows上运行。oMLX仅支持Apple Silicon Mac。
+- Alternativas a Ollama y LM Studio 2026: 15 apps de LLM
+- Si LM Studio, Ollama, Open WebUI o PocketPal AI no encaja, esta guía recoge las alternativas más cercanas a cada uno, con coste, licencia, plataforma y la última versión leída en su fuente oficial. Cubre 15 apps en cuatro grupos: apps de escritorio, runtimes, interfaces de navegador y apps de móvil.
+- Alternativas a LM Studio, Ollama, Open WebUI y PocketPal AI: 15 apps de LLM local comparadas por coste, licencia, plataforma y última versión.
+- **La alternativa más cercana depende de lo que quieras cambiar: Ollama o Jan si dejas LM Studio, LM Studio u oMLX si dejas Ollama, LibreChat o AnythingLLM si dejas Open WebUI, y Locally AI, Private LLM o Google AI Edge Gallery si dejas PocketPal AI.** Las 15 apps de abajo se comparan con fuentes ofi
+- Las 15 apps se actualizaron en los últimos 3 meses, salvo MLC Chat (última actualización el 27 sep 2024).
+- Motores, servidores y otras opciones
+- **Alternativas a PocketPal AI:** Locally AI (gratuita, iOS 18.1+), Private LLM (5,99 € pago único, iOS 17.0+) y Google AI Edge Gallery (gratuita, Android 12+ e iOS 17+).
+- **Apps comparadas:** 15 — Ollama, Jan, Msty, AnythingLLM, Open WebUI, LM Studio, oMLX, LibreChat, LobeHub, Chatbox, Locally AI, Private LLM, Google AI Edge Gallery, MLC Chat, PocketPal AI.
+- **Origen de los datos:** versiones de GitHub, registros de cambios oficiales y fichas de App Store.
+- **Versiones candidatas:** oMLX v0.8.6rc1 (7 dic 2026) es una versión candidata; esta página indica la estable v0.8.5.
+- App gráfica de escritorio
+- **Ollama** (v0.40.22, 5 dic 2026): Runtime con licencia MIT con línea de comandos, API HTTP y app de escritorio; ideal cuando otras herramientas necesitan una API local. [Reseña](/es/power-local-llm/ollama-review)
+- **Msty** (Msty Studio 3.0.2, 8 dic 2026): Cliente de chat de código cerrado con nivel gratuito; puede usar modelos locales y proveedores en la nube. [Reseña](/es/power-local-llm/msty-review)
+- **AnythingLLM** (v1.21.0, 11 dic 2026): App con licencia MIT con chat de documentos integrado y almacén de vectores incluido. [Reseña](/es/power-local-llm/anythingllm-review)
+- **LM Studio** (0.4.31, 9 dic 2026): App gráfica con explorador de modelos y modo servidor local; código cerrado, gratuita para uso personal y profesional según el registro del directorio. [Reseña](/es/power-local-llm/lm-studio-review)
+- **oMLX** (v0.8.5, 4 dic 2026): Servidor de inferencia MLX con licencia Apache-2.0 y app para Mac; solo Apple Silicon, macOS 15 o posterior. [Reseña](/es/power-local-llm/omlx-review)
+- **LibreChat** (v0.8.9, 17 nov 2026): Interfaz de chat autoalojada con licencia MIT que se conecta a backends locales como Ollama. [Reseña](/es/power-local-llm/librechat-review)
+- **LobeHub** (v2.3.9, 10 dic 2026): App de chat autoalojable con la licencia propia LobeHub Community License; lee la licencia antes de un uso comercial. [Reseña](/es/local-llms/lobechat-review)
+- **AnythingLLM** (v1.21.0, 11 dic 2026): Con licencia MIT; añade chat de documentos en escritorio y web. [Reseña](/es/power-local-llm/anythingllm-review)
+- **Chatbox** (v1.25.0, 11 dic 2026): Cliente multiplataforma ligero; la Community Edition es GPL-3.0. [Reseña](/es/local-llms/chatbox-review)
+- **PocketPal AI (gratuita, MIT) es una app de móvil de código abierto; cambia a Locally AI para MLX, a Private LLM para Siri y Atajos, o a Google AI Edge Gallery para la app on-device de Google.** PocketPal AI funciona desde iOS 15.1 y en Android, y ofrece en las versiones de las tiendas una compra ú
+- **Locally AI** (1.67.0, 4 nov 2026): Gratuita, del equipo de LM Studio; requiere iOS 18.1 o posterior y usa Apple MLX. [Reseña](/es/power-local-llm/locally-ai-review)
+- **Private LLM** (1.9.18, 28 oct 2026): 5,99 € pago único en la App Store de España (precio a 13 dic 2026), iOS 17.0 o posterior; según el desarrollador, funciona con Siri y Atajos. [Reseña](/es/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery** (1.0.24, 8 dic 2026): App gratuita y de código abierto de Google (Apache-2.0) para Android 12+ e iOS 17+, con descarga para macOS; ejecuta modelos de código abierto como Gemma. [Reseña](/es/power-local-llm/google-ai-edge-gallery-review)
+- Motores, servidores y otras opciones
+- **A veces, buscar una alternativa significa cambiar de capa: el motor o el servidor, no la app de chat.** Estas herramientas no están en la tabla de las 15 apps.
+- **llama.cpp** (MIT): el motor de inferencia detrás de muchas herramientas locales; su `llama-server` ofrece una API compatible con OpenAI. Elígelo si quieres control directo. [Explicación](/es/power-local-llm/llama-cpp-explained)
+- **KoboldCpp** (AGPL-3.0, v1.126.2, 4 dic 2026): un único ejecutable para Windows, Linux y macOS, sin instalación. [Reseña](/es/power-local-llm/koboldcpp-review)
+- **LocalAI** (MIT, v5.2.0, 5 dic 2026): servidor autoalojado con API compatibles con OpenAI y Anthropic; el proyecto marca como experimental su instalador para Windows. [Explicación](/es/power-local-llm/localai-explained)
+- **vLLM** (Apache-2.0, v0.35.0, 8 dic 2026): biblioteca de servicio de alto rendimiento para servidores con muchas peticiones, no una app de chat de escritorio. [Explicación](/es/power-local-llm/vllm-explained)
+- **⚠️ GPT4All no actualiza su repositorio desde el 27 may 2025 (más de 6 meses).** Es probable que el proyecto esté inactivo; compruébalo antes de instalarlo. App de escritorio con licencia MIT, última versión v3.10.0 (25 feb 2025). [Reseña](/es/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com) (última versión v0.40.22, 5 dic 2026; [notas de la versión](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versión Msty Studio 3.0.2, 8 dic 2026; [notas de la versión](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (última versión v1.21.0, 11 dic 2026; [notas de la versión](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versión v0.14.0, 7 dic 2026; [notas de la versión](https://github.com/open-webui/open-webui/releases)).
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versión 0.4.31, 9 dic 2026; [notas de la versión](https://lmstudio.ai/changelog/lmstudio)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versión v0.8.5, 4 dic 2026; [notas de la versión](https://github.com/jundot/omlx/releases)).
+- LibreChat — [librechat.ai](https://www.librechat.ai) (última versión v0.8.9, 17 nov 2026; [notas de la versión](https://github.com/danny-avila/LibreChat/releases)).
+- LobeHub — [lobehub.com](https://lobehub.com) (última versión v2.3.9, 10 dic 2026; [notas de la versión](https://github.com/lobehub/lobehub/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versión v1.25.0, 11 dic 2026; [notas de la versión](https://github.com/chatboxai/chatbox/releases)).
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally) (última versión 1.67.0, 4 nov 2026; [notas de la versión](https://apps.apple.com/us/app/locally-ai/id6741426692)).
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) (última versión 1.0.24, 8 dic 2026; [notas de la versión](https://github.com/google-ai-edge/gallery/releases)).
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) (última versión v1.25.1, 2 dic 2026; [notas de la versión](https://github.com/a-ghorbani/pocketpal-ai/releases)).
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT; llama-server con API compatible con OpenAI).
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) (última versión v1.126.2, 4 dic 2026; [notas de la versión](https://github.com/LostRuins/koboldcpp/releases)).
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI) (última versión v5.2.0, 5 dic 2026; [notas de la versión](https://github.com/mudler/LocalAI/releases)).
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm) (última versión v0.35.0, 8 dic 2026; [notas de la versión](https://github.com/vllm-project/vllm/releases)).
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) (última versión v3.10.0, 25 feb 2025; [notas de la versión](https://github.com/nomic-ai/gpt4all/releases)).
+- Requisitos de LM Studio — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements).
+- Ollama (línea de comandos y API), Jan (app de chat de código abierto), Msty (nivel gratuito, código cerrado) y AnythingLLM (chat de documentos). LM Studio es de código cerrado y en Mac requiere Apple Silicon. Las opciones de código abierto de la lista son Jan, Ollama y AnythingLLM.
+- Locally AI (gratuita, iOS 18.1+), Private LLM (5,99 € pago único, iOS 17.0+) y Google AI Edge Gallery (gratuita, Android 12+ e iOS 17+). MLC Chat no recibe actualizaciones en iPhone desde el 27 sep 2024.
+- ¿Cuáles son las mejores alternativas a AnythingLLM?
+- Open WebUI y LibreChat si quieres una interfaz en el navegador; Jan, LM Studio o Msty si prefieres una ventana de chat de escritorio. Antes de cambiar, compara las funciones de documentos de cada app con las que usas en AnythingLLM.
+- ¿Cuáles son las mejores alternativas a oMLX?
+- LM Studio es la opción gráfica más cercana y ejecuta modelos MLX en Apple Silicon; Ollama encaja para línea de comandos y API; llama.cpp da un control directo. oMLX requiere Apple Silicon y macOS 15 o posterior.
+- ¿Qué alternativa a Ollama funciona en Windows?
+- LM Studio (x64 y ARM), Jan, KoboldCpp (un único archivo .exe) y llama.cpp funcionan en Windows. oMLX es solo para Mac con Apple Silicon.
+- 로컬 LLM 앱 대안 2026: LM Studio 등 15종 비교
+- LM Studio, Ollama, Open WebUI, PocketPal AI가 맞지 않을 때, 각각에 가장 가까운 대안을 비용, 라이선스, 플랫폼, 공식 출처에서 확인한 최신 릴리스와 함께 소개합니다. 데스크톱 앱, 런타임, 브라우저 인터페이스, 스마트폰 앱의 네 그룹, 총 15종을 다룹니다.
+- LM Studio, Ollama, Open WebUI, PocketPal AI 대안 로컬 LLM 앱 15종을 비용, 라이선스, 플랫폼, 최신 릴리스로 비교합니다.
+- **가장 가까운 대안은 무엇을 바꾸고 싶은지에 따라 달라집니다. LM Studio를 떠난다면 Ollama나 Jan, Ollama를 떠난다면 LM Studio나 oMLX, Open WebUI를 떠난다면 LibreChat이나 AnythingLLM, PocketPal AI를 떠난다면 Locally AI, Private LLM, Google AI Edge Gallery입니다.** 아래 15종은 공식 출처를 바탕으로 비교합니다.
+- 15종 모두 최근 3개월 안에 업데이트되었습니다. 예외는 MLC Chat(마지막 업데이트 2024년 9월 27일)입니다.
+- **PocketPal AI 대안:** Locally AI(무료, iOS 18.1 이상), Private LLM(￦7,700 1회 결제, iOS 17.0 이상), Google AI Edge Gallery(무료, Android 12 이상과 iOS 17 이상).
+- **비교한 앱:** 15종 — Ollama, Jan, Msty, AnythingLLM, Open WebUI, LM Studio, oMLX, LibreChat, LobeHub, Chatbox, Locally AI, Private LLM, Google AI Edge Gallery, MLC Chat, PocketPal AI.
+- **정보 출처:** GitHub 릴리스, 공식 변경 내역, App Store 등록 정보.
+- **릴리스 후보:** oMLX v0.8.6rc1(2026년 12월 7일)은 릴리스 후보이며, 이 페이지에는 안정 버전 v0.8.5를 표기합니다.
+- **Ollama**(v0.40.22, 2026년 12월 5일): 명령줄, HTTP API, 데스크톱 앱을 갖춘 MIT 라이선스 런타임. 다른 도구에 로컬 API가 필요할 때 가장 좋습니다. [리뷰](/ko/power-local-llm/ollama-review)
+- **Msty**(Msty Studio 3.0.2, 2026년 12월 8일): 무료 요금제가 있는 비공개 소스 채팅 클라이언트. 로컬 모델과 클라우드 공급자를 모두 쓸 수 있습니다. [리뷰](/ko/power-local-llm/msty-review)
+- **AnythingLLM**(v1.21.0, 2026년 12월 11일): MIT 라이선스이며 문서 채팅과 벡터 저장소가 내장되어 있습니다. [리뷰](/ko/power-local-llm/anythingllm-review)
+- **LM Studio**(0.4.31, 2026년 12월 9일): 모델 탐색기와 로컬 서버 모드를 갖춘 GUI 앱. 비공개 소스이며 디렉토리 기록에는 개인·업무용 모두 무료로 되어 있습니다. [리뷰](/ko/power-local-llm/lm-studio-review)
+- **oMLX**(v0.8.5, 2026년 12월 4일): Apache-2.0 MLX 추론 서버와 Mac 앱. Apple Silicon 전용이며 macOS 15 이상이 필요합니다. [리뷰](/ko/power-local-llm/omlx-review)
+- **LibreChat**(v0.8.9, 2026년 11월 17일): MIT 라이선스 셀프 호스팅 채팅 UI로 Ollama 같은 로컬 백엔드에 연결합니다. [리뷰](/ko/power-local-llm/librechat-review)
+- **LobeHub**(v2.3.9, 2026년 12월 10일): 자체 LobeHub Community License로 직접 호스팅할 수 있는 채팅 앱. 상업적 사용 전에 라이선스를 읽어 보십시오. [리뷰](/ko/local-llms/lobechat-review)
+- **AnythingLLM**(v1.21.0, 2026년 12월 11일): MIT 라이선스. 데스크톱과 웹에서 문서 채팅을 더합니다. [리뷰](/ko/power-local-llm/anythingllm-review)
+- **Chatbox**(v1.25.0, 2026년 12월 11일): 가벼운 크로스 플랫폼 클라이언트. Community Edition은 GPL-3.0입니다. [리뷰](/ko/local-llms/chatbox-review)
+- **PocketPal AI(무료, MIT)는 오픈소스 스마트폰 앱입니다. MLX는 Locally AI, Siri와 단축어는 Private LLM, Google의 온디바이스 앱은 Google AI Edge Gallery로 바꾸십시오.** PocketPal AI는 iOS 15.1 이상과 Android에서 동작하며 스토어 버전에서 PocketPal Plus 1회 결제를 선택할 수 있습니다. 자세한 내용은 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026)
+- **Locally AI**(1.67.0, 2026년 11월 4일): 무료, LM Studio 팀 제작. iOS 18.1 이상이 필요하며 Apple MLX를 사용합니다. [리뷰](/ko/power-local-llm/locally-ai-review)
+- **Private LLM**(1.9.18, 2026년 10월 28일): 한국 App Store에서 ￦7,700 1회 결제(2026년 12월 13일 기준 가격), iOS 17.0 이상. 개발사는 Siri와 단축어에서 동작한다고 밝힙니다. [리뷰](/ko/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery**(1.0.24, 2026년 12월 8일): Google의 무료 오픈소스 앱(Apache-2.0). Android 12 이상과 iOS 17 이상을 지원하고 macOS 다운로드도 있으며 Gemma 같은 오픈소스 모델을 실행합니다. [리뷰](/ko/power-local-llm/google-ai-edge-gallery-review)
+- **대안을 찾는 이유가 채팅 앱이 아니라 다른 계층, 즉 엔진이나 서버인 경우도 있습니다.** 아래 도구는 위의 15종 비교표에 포함되지 않습니다.
+- **llama.cpp**(MIT): 여러 로컬 도구의 바탕이 되는 추론 엔진이며, `llama-server`는 OpenAI 호환 API를 제공합니다. 직접 세밀하게 제어하려는 경우에 맞습니다. [해설](/ko/power-local-llm/llama-cpp-explained)
+- **KoboldCpp**(AGPL-3.0, v1.126.2, 2026년 12월 4일): Windows, Linux, macOS용 단일 실행 파일로 설치가 필요 없습니다. [리뷰](/ko/power-local-llm/koboldcpp-review)
+- **LocalAI**(MIT, v5.2.0, 2026년 12월 5일): OpenAI 및 Anthropic 호환 API를 갖춘 셀프 호스팅 서버입니다. 프로젝트는 데스크톱 앱의 Windows 설치 프로그램을 실험적이라고 표시합니다. [해설](/ko/power-local-llm/localai-explained)
+- **vLLM**(Apache-2.0, v0.35.0, 2026년 12월 8일): 요청이 많은 서버를 위한 고처리량 서빙 라이브러리이며 데스크톱 채팅 앱은 아닙니다. [해설](/ko/power-local-llm/vllm-explained)
+- **⚠️ GPT4All은 2025년 5월 27일 이후 저장소 업데이트가 없습니다(6개월 초과).** 프로젝트가 중단되었을 가능성이 높으므로 설치 전에 확인하십시오. MIT 라이선스 데스크톱 앱이며 최신 릴리스는 v3.10.0(2025년 2월 25일)입니다. [리뷰](/ko/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com)(최신 릴리스 v0.40.22, 2026년 12월 5일, [릴리스 노트](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai)(최신 릴리스 Msty Studio 3.0.2, 2026년 12월 8일, [릴리스 노트](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com)(최신 릴리스 v1.21.0, 2026년 12월 11일, [릴리스 노트](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com)(최신 릴리스 v0.14.0, 2026년 12월 7일, [릴리스 노트](https://github.com/open-webui/open-webui/releases)).
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)(최신 릴리스 0.4.31, 2026년 12월 9일, [릴리스 노트](https://lmstudio.ai/changelog/lmstudio)).
+- oMLX — [omlx.ai](https://omlx.ai)(최신 릴리스 v0.8.5, 2026년 12월 4일, [릴리스 노트](https://github.com/jundot/omlx/releases)).
+- LibreChat — [librechat.ai](https://www.librechat.ai)(최신 릴리스 v0.8.9, 2026년 11월 17일, [릴리스 노트](https://github.com/danny-avila/LibreChat/releases)).
+- LobeHub — [lobehub.com](https://lobehub.com)(최신 릴리스 v2.3.9, 2026년 12월 10일, [릴리스 노트](https://github.com/lobehub/lobehub/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app)(최신 릴리스 v1.25.0, 2026년 12월 11일, [릴리스 노트](https://github.com/chatboxai/chatbox/releases)).
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally)(최신 릴리스 1.67.0, 2026년 11월 4일, [릴리스 노트](https://apps.apple.com/us/app/locally-ai/id6741426692)).
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)(최신 릴리스 1.0.24, 2026년 12월 8일, [릴리스 노트](https://github.com/google-ai-edge/gallery/releases)).
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)(최신 릴리스 v1.25.1, 2026년 12월 2일, [릴리스 노트](https://github.com/a-ghorbani/pocketpal-ai/releases)).
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)(MIT, OpenAI 호환 API를 제공하는 llama-server).
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp)(최신 릴리스 v1.126.2, 2026년 12월 4일, [릴리스 노트](https://github.com/LostRuins/koboldcpp/releases)).
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI)(최신 릴리스 v5.2.0, 2026년 12월 5일, [릴리스 노트](https://github.com/mudler/LocalAI/releases)).
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm)(최신 릴리스 v0.35.0, 2026년 12월 8일, [릴리스 노트](https://github.com/vllm-project/vllm/releases)).
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)(최신 릴리스 v3.10.0, 2025년 2월 25일, [릴리스 노트](https://github.com/nomic-ai/gpt4all/releases)).
+- LM Studio 시스템 요구 사항 — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements).
+- Ollama(명령줄과 API), Jan(오픈소스 채팅 앱), Msty(무료 요금제, 비공개 소스), AnythingLLM(문서 채팅)입니다. LM Studio 자체는 비공개 소스이며 Mac에서는 Apple Silicon이 필요합니다. 목록의 오픈소스 선택지는 Jan, Ollama, AnythingLLM입니다.
+- Locally AI(무료, iOS 18.1 이상), Private LLM(￦7,700 1회 결제, iOS 17.0 이상), Google AI Edge Gallery(무료, Android 12 이상과 iOS 17 이상)입니다. MLC Chat은 iPhone용 업데이트가 2024년 9월 27일 이후 없습니다.
+- AnythingLLM의 좋은 대안은 무엇입니까?
+- 브라우저 인터페이스를 원하면 Open WebUI와 LibreChat, 데스크톱 채팅 창을 원하면 Jan, LM Studio, Msty가 있습니다. 바꾸기 전에 AnythingLLM에서 쓰는 문서 기능이 각 앱에 있는지 확인하십시오.
+- 그래픽 앱 중에서는 Apple Silicon에서 MLX 모델을 실행하는 LM Studio가 가장 가깝습니다. 명령줄과 API에는 Ollama, 직접 제어에는 llama.cpp가 맞습니다. oMLX 자체는 Apple Silicon과 macOS 15 이상이 필요합니다.
+- Windows에서 쓸 수 있는 Ollama 대안은 무엇입니까?
+- LM Studio(x64 및 ARM), Jan, KoboldCpp(단일 .exe 파일), llama.cpp가 Windows에서 동작합니다. oMLX는 Apple Silicon Mac 전용입니다.
+- Alternativas a apps de LLM local 2026: 15 comparados
+- Se o LM Studio, o Ollama, o Open WebUI ou o PocketPal AI não servir, este guia lista as alternativas mais próximas de cada um, com custo, licença, plataforma e a versão mais recente lida na fonte oficial. Ele cobre 15 apps em quatro grupos: apps de desktop, runtimes, interfaces de navegador e apps d
+- Alternativas a LM Studio, Ollama, Open WebUI e PocketPal AI: 15 apps de LLM local comparados por custo, licença, plataforma e versão mais recente.
+- **A alternativa mais próxima depende do que você quer mudar: Ollama ou Jan se você sai do LM Studio, LM Studio ou oMLX se sai do Ollama, LibreChat ou AnythingLLM se sai do Open WebUI, e Locally AI, Private LLM ou Google AI Edge Gallery se sai do PocketPal AI.** Os 15 apps abaixo são comparados com b
+- Os 15 apps foram atualizados nos últimos 3 meses, exceto o MLC Chat (última atualização em 27 set. 2024).
+- Motores, servidores e outras opções
+- **Alternativas ao PocketPal AI:** Locally AI (grátis, iOS 18.1+), Private LLM (R$ 29,90 pagamento único, iOS 17.0+) e Google AI Edge Gallery (grátis, Android 12+ e iOS 17+).
+- **Apps comparados:** 15 — Ollama, Jan, Msty, AnythingLLM, Open WebUI, LM Studio, oMLX, LibreChat, LobeHub, Chatbox, Locally AI, Private LLM, Google AI Edge Gallery, MLC Chat, PocketPal AI.
+- **Origem dos dados:** versões do GitHub, changelogs oficiais e páginas da App Store.
+- **Versões candidatas:** oMLX v0.8.6rc1 (7 dez. 2026) é uma versão candidata; esta página lista a estável v0.8.5.
+- **Ollama** (v0.40.22, 5 dez. 2026): Runtime com licença MIT com linha de comando, API HTTP e app de desktop; ideal quando outras ferramentas precisam de uma API local. [Análise](/pt/power-local-llm/ollama-review)
+- **Msty** (Msty Studio 3.0.2, 8 dez. 2026): Cliente de chat de código fechado com nível gratuito; pode usar modelos locais e provedores na nuvem. [Análise](/pt/power-local-llm/msty-review)
+- **AnythingLLM** (v1.21.0, 11 dez. 2026): App com licença MIT com chat de documentos integrado e armazenamento de vetores incluso. [Análise](/pt/power-local-llm/anythingllm-review)
+- **LM Studio** (0.4.31, 9 dez. 2026): App gráfico com navegador de modelos e modo servidor local; código fechado, gratuito para uso pessoal e comercial segundo o registro do diretório. [Análise](/pt/power-local-llm/lm-studio-review)
+- **oMLX** (v0.8.5, 4 dez. 2026): Servidor de inferência MLX com licença Apache-2.0 e app para Mac; somente Apple Silicon, macOS 15 ou posterior. [Análise](/pt/power-local-llm/omlx-review)
+- **LibreChat** (v0.8.9, 17 nov. 2026): Interface de chat auto-hospedada com licença MIT que se conecta a backends locais como o Ollama. [Análise](/pt/power-local-llm/librechat-review)
+- **LobeHub** (v2.3.9, 10 dez. 2026): App de chat auto-hospedável sob a licença própria LobeHub Community License; leia a licença antes de uso comercial. [Análise](/pt/local-llms/lobechat-review)
+- **AnythingLLM** (v1.21.0, 11 dez. 2026): Com licença MIT; acrescenta chat de documentos no desktop e na web. [Análise](/pt/power-local-llm/anythingllm-review)
+- **Chatbox** (v1.25.0, 11 dez. 2026): Cliente multiplataforma leve; a Community Edition é GPL-3.0. [Análise](/pt/local-llms/chatbox-review)
+- **O PocketPal AI (grátis, MIT) é um app de celular de código aberto; mude para o Locally AI para MLX, o Private LLM para Siri e Atalhos, ou o Google AI Edge Gallery para o app on-device do Google.** O PocketPal AI roda no iOS 15.1 ou posterior e no Android, e oferece nas versões das lojas uma compra
+- **Locally AI** (1.67.0, 4 nov. 2026): Grátis, da equipe do LM Studio; exige iOS 18.1 ou posterior e usa Apple MLX. [Análise](/pt/power-local-llm/locally-ai-review)
+- **Private LLM** (1.9.18, 28 out. 2026): R$ 29,90 pagamento único na App Store do Brasil (preço em 13 dez. 2026), iOS 17.0 ou posterior; segundo o desenvolvedor, funciona com Siri e Atalhos. [Análise](/pt/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery** (1.0.24, 8 dez. 2026): App gratuito e de código aberto do Google (Apache-2.0) para Android 12+ e iOS 17+, com download para macOS; executa modelos de código aberto como o Gemma. [Análise](/pt/power-local-llm/google-ai-edge-gallery-review)
+- Motores, servidores e outras opções
+- **Às vezes, procurar uma alternativa significa trocar de camada: o motor ou o servidor, e não o app de chat.** Estas ferramentas não estão na tabela dos 15 apps.
+- **llama.cpp** (MIT): o motor de inferência por trás de muitas ferramentas locais; o `llama-server` oferece uma API compatível com a OpenAI. Escolha para ter controle direto. [Explicação](/pt/power-local-llm/llama-cpp-explained)
+- **KoboldCpp** (AGPL-3.0, v1.126.2, 4 dez. 2026): um único arquivo executável para Windows, Linux e macOS, sem instalação. [Análise](/pt/power-local-llm/koboldcpp-review)
+- **LocalAI** (MIT, v5.2.0, 5 dez. 2026): servidor auto-hospedado com APIs compatíveis com OpenAI e Anthropic; o projeto marca como experimental o instalador para Windows. [Explicação](/pt/power-local-llm/localai-explained)
+- **vLLM** (Apache-2.0, v0.35.0, 8 dez. 2026): biblioteca de serving de alta vazão para servidores com muitas requisições, não um app de chat para desktop. [Explicação](/pt/power-local-llm/vllm-explained)
+- **⚠️ O GPT4All não atualiza o repositório desde 27 mai. 2025 (mais de 6 meses).** O projeto provavelmente está inativo; verifique antes de instalar. App para desktop com licença MIT, última versão v3.10.0 (25 fev. 2025). [Análise](/pt/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com) (última versão v0.40.22, 5 dez. 2026; [notas da versão](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versão Msty Studio 3.0.2, 8 dez. 2026; [notas da versão](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (última versão v1.21.0, 11 dez. 2026; [notas da versão](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versão v0.14.0, 7 dez. 2026; [notas da versão](https://github.com/open-webui/open-webui/releases)).
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versão 0.4.31, 9 dez. 2026; [notas da versão](https://lmstudio.ai/changelog/lmstudio)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versão v0.8.5, 4 dez. 2026; [notas da versão](https://github.com/jundot/omlx/releases)).
+- LibreChat — [librechat.ai](https://www.librechat.ai) (última versão v0.8.9, 17 nov. 2026; [notas da versão](https://github.com/danny-avila/LibreChat/releases)).
+- LobeHub — [lobehub.com](https://lobehub.com) (última versão v2.3.9, 10 dez. 2026; [notas da versão](https://github.com/lobehub/lobehub/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versão v1.25.0, 11 dez. 2026; [notas da versão](https://github.com/chatboxai/chatbox/releases)).
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally) (última versão 1.67.0, 4 nov. 2026; [notas da versão](https://apps.apple.com/us/app/locally-ai/id6741426692)).
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) (última versão 1.0.24, 8 dez. 2026; [notas da versão](https://github.com/google-ai-edge/gallery/releases)).
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) (última versão v1.25.1, 2 dez. 2026; [notas da versão](https://github.com/a-ghorbani/pocketpal-ai/releases)).
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT; llama-server com API compatível com a OpenAI).
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) (última versão v1.126.2, 4 dez. 2026; [notas da versão](https://github.com/LostRuins/koboldcpp/releases)).
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI) (última versão v5.2.0, 5 dez. 2026; [notas da versão](https://github.com/mudler/LocalAI/releases)).
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm) (última versão v0.35.0, 8 dez. 2026; [notas da versão](https://github.com/vllm-project/vllm/releases)).
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) (última versão v3.10.0, 25 fev. 2025; [notas da versão](https://github.com/nomic-ai/gpt4all/releases)).
+- Requisitos do LM Studio — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements).
+- Ollama (linha de comando e API), Jan (app de chat de código aberto), Msty (nível gratuito, código fechado) e AnythingLLM (chat de documentos). O próprio LM Studio é de código fechado e, no Mac, exige Apple Silicon. As opções de código aberto da lista são Jan, Ollama e AnythingLLM.
+- Locally AI (grátis, iOS 18.1+), Private LLM (R$ 29,90 pagamento único, iOS 17.0+) e Google AI Edge Gallery (grátis, Android 12+ e iOS 17+). O MLC Chat não recebe atualização no iPhone desde 27 set. 2024.
+- Quais são as melhores alternativas ao AnythingLLM?
+- Open WebUI e LibreChat se você quer uma interface no navegador; Jan, LM Studio ou Msty se prefere uma janela de chat no desktop. Antes de trocar, compare os recursos de documentos de cada app com o que você usa no AnythingLLM.
+- Quais são as melhores alternativas ao oMLX?
+- O LM Studio é a opção gráfica mais próxima e roda modelos MLX no Apple Silicon; o Ollama serve para linha de comando e API; o llama.cpp dá controle direto. O oMLX exige Apple Silicon e macOS 15 ou posterior.
+- Qual alternativa ao Ollama funciona no Windows?
+- LM Studio (x64 e ARM), Jan, KoboldCpp (um único arquivo .exe) e llama.cpp funcionam no Windows. O oMLX é só para Macs com Apple Silicon.
+- بدائل تطبيقات LLM المحلية 2026: مقارنة 15 تطبيقاً
+- إذا لم يناسبك LM Studio أو Ollama أو Open WebUI أو PocketPal AI، فيعرض هذا الدليل أقرب البدائل لكل منها مع التكلفة والترخيص والمنصة وأحدث إصدار قُرئ من المصدر الرسمي. ويغطي 15 تطبيقاً في أربع مجموعات: تطبيقات سطح المكتب وبيئات التشغيل وواجهات المتصفح وتطبيقات الهاتف.
+- بدائل LM Studio وOllama وOpen WebUI وPocketPal AI: مقارنة 15 تطبيق LLM محلياً بحسب التكلفة والترخيص والمنصة وأحدث إصدار.
+- **يعتمد أقرب بديل على ما تريد تغييره: Ollama أو Jan إن تركت LM Studio، وLM Studio أو oMLX إن تركت Ollama، وLibreChat أو AnythingLLM إن تركت Open WebUI، وLocally AI أو Private LLM أو Google AI Edge Gallery إن تركت PocketPal AI.** تُقارَن التطبيقات الـ15 أدناه استناداً إلى مصادر رسمية.
+- حُدّثت التطبيقات الـ15 جميعها خلال آخر 3 أشهر ما عدا MLC Chat (آخر تحديث 27 سبتمبر 2024).
+- المحركات والخوادم وخيارات أخرى
+- **التطبيقات المقارَنة:** 15 — Ollama وJan وMsty وAnythingLLM وOpen WebUI وLM Studio وoMLX وLibreChat وLobeHub وChatbox وLocally AI وPrivate LLM وGoogle AI Edge Gallery وMLC Chat وPocketPal AI.
+- **مصدر المعلومات:** إصدارات GitHub وسجلات التغييرات الرسمية وصفحات App Store.
+- **نسخ مرشحة للإصدار:** oMLX v0.8.6rc1 (7 ديسمبر 2026) نسخة مرشحة؛ وتذكر هذه الصفحة الإصدار المستقر v0.8.5.
+- **Ollama** (v0.40.22، 5 ديسمبر 2026): بيئة تشغيل بترخيص MIT مع سطر أوامر وAPI عبر HTTP وتطبيق سطح مكتب؛ الأفضل حين تحتاج أدوات أخرى إلى API محلية. [مراجعة](/ar/power-local-llm/ollama-review)
+- **Msty** (Msty Studio 3.0.2، 8 ديسمبر 2026): عميل دردشة مغلق المصدر بفئة مجانية؛ يستخدم النماذج المحلية والمزوّدين السحابيين. [مراجعة](/ar/power-local-llm/msty-review)
+- **AnythingLLM** (v1.21.0، 11 ديسمبر 2026): بترخيص MIT مع دردشة مستندات مدمجة ومخزن متجهات مرفق. [مراجعة](/ar/power-local-llm/anythingllm-review)
+- **LM Studio** (0.4.31، 9 ديسمبر 2026): تطبيق رسومي مع متصفح للنماذج ووضع خادم محلي؛ مغلق المصدر، ومجاني للاستخدام الشخصي والتجاري بحسب سجل الدليل. [مراجعة](/ar/power-local-llm/lm-studio-review)
+- **oMLX** (v0.8.5، 4 ديسمبر 2026): خادم استدلال MLX بترخيص Apache-2.0 مع تطبيق Mac؛ لـ Apple Silicon فقط وmacOS 15 أو أحدث. [مراجعة](/ar/power-local-llm/omlx-review)
+- **LibreChat** (v0.8.9، 17 نوفمبر 2026): واجهة دردشة مستضافة ذاتياً بترخيص MIT تتصل بخلفيات محلية مثل Ollama. [مراجعة](/ar/power-local-llm/librechat-review)
+- **LobeHub** (v2.3.9، 10 ديسمبر 2026): تطبيق دردشة قابل للاستضافة الذاتية بترخيص LobeHub Community License الخاص؛ اقرأ الترخيص قبل الاستخدام التجاري. [مراجعة](/ar/local-llms/lobechat-review)
+- **AnythingLLM** (v1.21.0، 11 ديسمبر 2026): بترخيص MIT؛ يضيف دردشة المستندات على سطح المكتب والويب. [مراجعة](/ar/power-local-llm/anythingllm-review)
+- **Chatbox** (v1.25.0، 11 ديسمبر 2026): عميل خفيف متعدد المنصات؛ والنسخة المجتمعية بترخيص GPL-3.0. [مراجعة](/ar/local-llms/chatbox-review)
+- **PocketPal AI (مجاني، MIT) هو تطبيق هاتف مفتوح المصدر؛ انتقل إلى Locally AI من أجل MLX، أو Private LLM من أجل Siri والاختصارات، أو Google AI Edge Gallery لتطبيق Google على الجهاز.** يعمل PocketPal AI على iOS 15.1 أو أحدث وعلى Android، ويقدّم في نسخ المتاجر شراءً اختيارياً لمرة واحدة لـ PocketPal Pl
+- **Locally AI** (1.67.0، 4 نوفمبر 2026): مجاني، من فريق LM Studio؛ يتطلب iOS 18.1 أو أحدث ويستخدم Apple MLX. [مراجعة](/ar/power-local-llm/locally-ai-review)
+- **Private LLM** (1.9.18، 28 أكتوبر 2026): $4.99 دفعة واحدة في متجر App Store الأمريكي (السعر في 13 ديسمبر 2026)، iOS 17.0 أو أحدث؛ ويذكر المطوّر أنه يعمل مع Siri والاختصارات. [مراجعة](/ar/power-local-llm/private-llm-review)
+- **Google AI Edge Gallery** (1.0.24، 8 ديسمبر 2026): تطبيق Google المجاني مفتوح المصدر (Apache-2.0) لـ Android 12+ وiOS 17+ مع تنزيل لنظام macOS؛ يشغّل نماذج مفتوحة المصدر مثل Gemma. [مراجعة](/ar/power-local-llm/google-ai-edge-gallery-review)
+- المحركات والخوادم وخيارات أخرى
+- **قد يكون المقصود بالبحث عن بديل طبقةً أخرى: المحرك أو الخادم لا تطبيق الدردشة.** هذه الأدوات ليست ضمن جدول التطبيقات الـ15 أعلاه.
+- **llama.cpp** (MIT): محرك الاستدلال الذي تقوم عليه أدوات محلية كثيرة؛ ويوفر `llama-server` واجهة API متوافقة مع OpenAI. اختره للتحكم المباشر. [شرح](/ar/power-local-llm/llama-cpp-explained)
+- **KoboldCpp** (AGPL-3.0، v1.126.2، 4 ديسمبر 2026): ملف تنفيذي واحد لأنظمة Windows وLinux وmacOS دون تثبيت. [مراجعة](/ar/power-local-llm/koboldcpp-review)
+- **LocalAI** (MIT، v5.2.0، 5 ديسمبر 2026): خادم مستضاف ذاتياً بواجهات API متوافقة مع OpenAI وAnthropic؛ ويصف المشروع مثبّت Windows لتطبيق سطح المكتب بأنه تجريبي. [شرح](/ar/power-local-llm/localai-explained)
+- **vLLM** (Apache-2.0، v0.35.0، 8 ديسمبر 2026): مكتبة تقديم عالية الإنتاجية للخوادم كثيرة الطلبات، وليست تطبيق دردشة لسطح المكتب. [شرح](/ar/power-local-llm/vllm-explained)
+- **⚠️ لم يتلقَّ مستودع GPT4All أي تحديث منذ 27 مايو 2025 (أكثر من 6 أشهر).** الأرجح أن المشروع متوقف؛ تحقّق قبل التثبيت. تطبيق سطح مكتب بترخيص MIT، وأحدث إصدار v3.10.0 (25 فبراير 2025). [مراجعة](/ar/power-local-llm/gpt4all-review)
+- Ollama — [ollama.com](https://ollama.com) (أحدث إصدار v0.40.22، 5 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (أحدث إصدار Msty Studio 3.0.2، 8 ديسمبر 2026؛ [ملاحظات الإصدار](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (أحدث إصدار v1.21.0، 11 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (أحدث إصدار v0.14.0، 7 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/open-webui/open-webui/releases)).
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (أحدث إصدار 0.4.31، 9 ديسمبر 2026؛ [ملاحظات الإصدار](https://lmstudio.ai/changelog/lmstudio)).
+- oMLX — [omlx.ai](https://omlx.ai) (أحدث إصدار v0.8.5، 4 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/jundot/omlx/releases)).
+- LibreChat — [librechat.ai](https://www.librechat.ai) (أحدث إصدار v0.8.9، 17 نوفمبر 2026؛ [ملاحظات الإصدار](https://github.com/danny-avila/LibreChat/releases)).
+- LobeHub — [lobehub.com](https://lobehub.com) (أحدث إصدار v2.3.9، 10 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/lobehub/lobehub/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (أحدث إصدار v1.25.0، 11 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/chatboxai/chatbox/releases)).
+- Locally AI — [lmstudio.ai/locally](https://lmstudio.ai/locally) (أحدث إصدار 1.67.0، 4 نوفمبر 2026؛ [ملاحظات الإصدار](https://apps.apple.com/us/app/locally-ai/id6741426692)).
+- Google AI Edge Gallery — [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) (أحدث إصدار 1.0.24، 8 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/google-ai-edge/gallery/releases)).
+- PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai) (أحدث إصدار v1.25.1، 2 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/a-ghorbani/pocketpal-ai/releases)).
+- llama.cpp — [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT؛ llama-server بواجهة API متوافقة مع OpenAI).
+- KoboldCpp — [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) (أحدث إصدار v1.126.2، 4 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/LostRuins/koboldcpp/releases)).
+- LocalAI — [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI) (أحدث إصدار v5.2.0، 5 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/mudler/LocalAI/releases)).
+- vLLM — [github.com/vllm-project/vllm](https://github.com/vllm-project/vllm) (أحدث إصدار v0.35.0، 8 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/vllm-project/vllm/releases)).
+- GPT4All — [github.com/nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) (أحدث إصدار v3.10.0، 25 فبراير 2025؛ [ملاحظات الإصدار](https://github.com/nomic-ai/gpt4all/releases)).
+- متطلبات تشغيل LM Studio — [lmstudio.ai](https://lmstudio.ai/docs/app/system-requirements).
+- Ollama (سطر الأوامر وAPI) وJan (تطبيق دردشة مفتوح المصدر) وMsty (فئة مجانية، مغلق المصدر) وAnythingLLM (دردشة المستندات). أما LM Studio نفسه فمغلق المصدر ويتطلب Apple Silicon على Mac. والخيارات مفتوحة المصدر في القائمة هي Jan وOllama وAnythingLLM.
+- ما أفضل بدائل AnythingLLM؟
+- Open WebUI وLibreChat إذا أردت واجهة في المتصفح؛ وJan أو LM Studio أو Msty إذا أردت نافذة دردشة على سطح المكتب. قبل التبديل قارن ميزات المستندات في كل تطبيق بما تستخدمه في AnythingLLM.
+- LM Studio هو أقرب خيار رسومي ويشغّل نماذج MLX على Apple Silicon؛ وOllama مناسب لسطر الأوامر وAPI؛ وllama.cpp يمنح تحكماً مباشراً. ويتطلب oMLX نفسه Apple Silicon وmacOS 15 أو أحدث.
+- ما بديل Ollama الذي يعمل على Windows؟
+- تعمل على Windows كلٌّ من LM Studio (x64 وARM) وJan وKoboldCpp (ملف .exe واحد) وllama.cpp. أما oMLX فلأجهزة Mac بشرائح Apple Silicon فقط.
