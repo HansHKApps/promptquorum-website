@@ -155,12 +155,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { Framework: 'Single-Step', 'Stages/Sections': '1 (one instruction)', 'Best For': 'Simple, well-defined tasks', 'Reasoning Visible?': 'No' },
             { Framework: 'CRAFT', 'Stages/Sections': '5 (Context, Role, Action, Format, Target)', 'Best For': 'Comprehensive context definition', 'Reasoning Visible?': 'Optional' },
             { Framework: 'CO-STAR', 'Stages/Sections': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Best For': 'Marketing and communications', 'Reasoning Visible?': 'No' },
-            { Framework: 'SPECS', 'Stages/Sections': '5 (Situation, Problem, Examples, Constraints, Style)', 'Best For': 'Problem-solving with examples', 'Reasoning Visible?': 'Optional' },
+            { Framework: 'SPECS', 'Stages/Sections': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Best For': 'Problem-solving with examples', 'Reasoning Visible?': 'Optional' },
             { Framework: 'Chain-of-Thought', 'Stages/Sections': '1 (with "think step by step")', 'Best For': 'Math, logic, single-pass reasoning', 'Reasoning Visible?': 'Yes — but unstructured' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Did You Know', text: 'APE\'s three-stage structure maps directly to how human experts approach complex problems: understand the problem (Analyze), design the approach (Plan), then produce the deliverable (Execute). Cognitive science research shows this separation reduces errors in both human and AI reasoning.' },
+            { type: 'info', label: 'Did You Know', text: 'APE\'s three-stage structure maps directly to how human experts approach complex problems: understand the problem (Analyze), design the approach (Plan), then produce the deliverable (Execute). Keeping these steps separate makes it easier to see where the reasoning went wrong.' },
           ],
         },
 
@@ -381,12 +381,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { Framework: 'Single-Step', 'Stufen/Abschnitte': '1 (eine Anweisung)', 'Am besten geeignet für': 'Einfache, klar definierte Aufgaben', 'Denken sichtbar?': 'Nein' },
             { Framework: 'CRAFT', 'Stufen/Abschnitte': '5 (Context, Role, Action, Format, Target)', 'Am besten geeignet für': 'Umfassende Kontextdefinition', 'Denken sichtbar?': 'Optional' },
             { Framework: 'CO-STAR', 'Stufen/Abschnitte': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Am besten geeignet für': 'Marketing und Kommunikation', 'Denken sichtbar?': 'Nein' },
-            { Framework: 'SPECS', 'Stufen/Abschnitte': '5 (Situation, Problem, Examples, Constraints, Style)', 'Am besten geeignet für': 'Problemlösung mit Beispielen', 'Denken sichtbar?': 'Optional' },
+            { Framework: 'SPECS', 'Stufen/Abschnitte': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Am besten geeignet für': 'Problemlösung mit Beispielen', 'Denken sichtbar?': 'Optional' },
             { Framework: 'Chain-of-Thought', 'Stufen/Abschnitte': '1 (mit „Schritt für Schritt denken")', 'Am besten geeignet für': 'Mathematik, Logik, Denken in einem Durchgang', 'Denken sichtbar?': 'Ja — aber unstrukturiert' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Wussten Sie schon?', text: 'Die dreistufige Struktur von APE bildet genau ab, wie menschliche Fachleute an komplexe Probleme herangehen: das Problem verstehen (Analyse), das Vorgehen entwerfen (Plan) und dann das Ergebnis erstellen (Ausführung). Kognitionswissenschaftliche Forschung zeigt, dass diese Trennung Fehler sowohl beim menschlichen als auch beim maschinellen Denken reduziert.' },
+            { type: 'info', label: 'Wussten Sie schon?', text: 'Die dreistufige Struktur von APE bildet genau ab, wie menschliche Fachleute an komplexe Probleme herangehen: das Problem verstehen (Analyse), das Vorgehen entwerfen (Plan) und dann das Ergebnis erstellen (Ausführung). Werden diese Schritte getrennt, lässt sich leichter erkennen, wo die Argumentation schiefgelaufen ist.' },
           ],
         },
 
@@ -607,12 +607,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { 'Framework': 'Single-Step', 'Etapas/Secciones': '1 (una instrucción)', 'Mejor Para': 'Tareas simples y bien definidas', '¿Razonamiento Visible?': 'No' },
             { 'Framework': 'CRAFT', 'Etapas/Secciones': '5 (Contexto, Rol, Acción, Formato, Objetivo)', 'Mejor Para': 'Definición de contexto completo', '¿Razonamiento Visible?': 'Opcional' },
             { 'Framework': 'CO-STAR', 'Etapas/Secciones': '6 (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta)', 'Mejor Para': 'Marketing y comunicaciones', '¿Razonamiento Visible?': 'No' },
-            { 'Framework': 'SPECS', 'Etapas/Secciones': '5 (Situación, Problema, Ejemplos, Restricciones, Estilo)', 'Mejor Para': 'Resolución de problemas con ejemplos', '¿Razonamiento Visible?': 'Opcional' },
+            { 'Framework': 'SPECS', 'Etapas/Secciones': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Mejor Para': 'Resolución de problemas con ejemplos', '¿Razonamiento Visible?': 'Opcional' },
             { 'Framework': 'Chain-of-Thought', 'Etapas/Secciones': '1 (con "piensa paso a paso")', 'Mejor Para': 'Matemáticas, lógica, razonamiento en un solo paso', '¿Razonamiento Visible?': 'Sí — pero sin estructura' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '¿Sabías que?', text: 'La estructura de tres etapas de APE corresponde directamente a cómo los expertos humanos abordan problemas complejos: entender el problema (Analizar), diseñar el enfoque (Planificar), luego producir el resultado (Ejecutar). La investigación en ciencias cognitivas muestra que esta separación reduce errores tanto en el razonamiento humano como en el de la IA.' },
+            { type: 'info', label: '¿Sabías que?', text: 'La estructura de tres etapas de APE corresponde directamente a cómo los expertos humanos abordan problemas complejos: entender el problema (Analizar), diseñar el enfoque (Planificar), luego producir el resultado (Ejecutar). Separar estos pasos facilita ver dónde ha fallado el razonamiento.' },
           ],
         },
 
@@ -834,12 +834,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { 'الإطار': 'أحادي الخطوة', 'المراحل/الأقسام': '١ (تعليمة واحدة)', 'الأفضل لـ': 'المهام البسيطة المحدَّدة جيدًا', 'الاستدلال مرئي؟': 'لا' },
             { 'الإطار': 'CRAFT', 'المراحل/الأقسام': '٥ (السياق، الدور، الإجراء، التنسيق، الهدف)', 'الأفضل لـ': 'تعريف السياق الكامل', 'الاستدلال مرئي؟': 'اختياري' },
             { 'الإطار': 'CO-STAR', 'المراحل/الأقسام': '٦ (السياق، الهدف، الأسلوب، النبرة، الجمهور، الرد)', 'الأفضل لـ': 'التسويق والاتصالات', 'الاستدلال مرئي؟': 'لا' },
-            { 'الإطار': 'SPECS', 'المراحل/الأقسام': '٥ (الموقف، المشكلة، الأمثلة، القيود، الأسلوب)', 'الأفضل لـ': 'حل المشكلات بأمثلة', 'الاستدلال مرئي؟': 'اختياري' },
+            { 'الإطار': 'SPECS', 'المراحل/الأقسام': '٥ (Scope، Purpose، Examples، Constraints، Steps)', 'الأفضل لـ': 'حل المشكلات بأمثلة', 'الاستدلال مرئي؟': 'اختياري' },
             { 'الإطار': 'سلسلة التفكير', 'المراحل/الأقسام': '١ (مع "فكِّر خطوة بخطوة")', 'الأفضل لـ': 'الرياضيات والمنطق والاستدلال في خطوة واحدة', 'الاستدلال مرئي؟': 'نعم — لكن بلا هيكل' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'هل تعلم؟', text: 'يتوافق هيكل APE الثلاثي مباشرةً مع كيفية تعامل الخبراء البشريين مع المشكلات المعقدة: فهم المشكلة (التحليل)، تصميم النهج (التخطيط)، ثم إنتاج النتيجة (التنفيذ). تُظهر الأبحاث في علم الإدراك أن هذا الفصل يُقلِّل الأخطاء في كل من الاستدلال البشري واستدلال الذكاء الاصطناعي.' },
+            { type: 'info', label: 'هل تعلم؟', text: 'يتوافق هيكل APE الثلاثي مباشرةً مع كيفية تعامل الخبراء البشريين مع المشكلات المعقدة: فهم المشكلة (التحليل)، تصميم النهج (التخطيط)، ثم إنتاج النتيجة (التنفيذ). والفصل بين هذه الخطوات يسهّل اكتشاف موضع الخلل في الاستدلال.' },
           ],
         },
 
@@ -1060,12 +1060,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { 'Framework': 'Single-Step', 'Etapas/Seções': '1 (uma instrução)', 'Ideal Para': 'Tarefas simples e bem definidas', 'Raciocínio Visível?': 'Não' },
             { 'Framework': 'CRAFT', 'Etapas/Seções': '5 (Contexto, Função, Ação, Formato, Objetivo)', 'Ideal Para': 'Definição de contexto completo', 'Raciocínio Visível?': 'Opcional' },
             { 'Framework': 'CO-STAR', 'Etapas/Seções': '6 (Contexto, Objetivo, Estilo, Tom, Público, Resposta)', 'Ideal Para': 'Marketing e comunicações', 'Raciocínio Visível?': 'Não' },
-            { 'Framework': 'SPECS', 'Etapas/Seções': '5 (Situação, Problema, Exemplos, Restrições, Estilo)', 'Ideal Para': 'Resolução de problemas com exemplos', 'Raciocínio Visível?': 'Opcional' },
+            { 'Framework': 'SPECS', 'Etapas/Seções': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Ideal Para': 'Resolução de problemas com exemplos', 'Raciocínio Visível?': 'Opcional' },
             { 'Framework': 'Chain-of-Thought', 'Etapas/Seções': '1 (com "pense passo a passo")', 'Ideal Para': 'Matemática, lógica, raciocínio em etapa única', 'Raciocínio Visível?': 'Sim — mas sem estrutura' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Você sabia?', text: 'A estrutura de três etapas do APE corresponde diretamente a como especialistas humanos abordam problemas complexos: entender o problema (Analisar), projetar a abordagem (Planejar), depois produzir o resultado (Executar). A pesquisa em ciências cognitivas mostra que essa separação reduz erros tanto no raciocínio humano quanto no da IA.' },
+            { type: 'info', label: 'Você sabia?', text: 'A estrutura de três etapas do APE corresponde diretamente a como especialistas humanos abordam problemas complexos: entender o problema (Analisar), projetar a abordagem (Planejar), depois produzir o resultado (Executar). Separar essas etapas facilita ver onde o raciocínio falhou.' },
           ],
         },
 
@@ -1287,12 +1287,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { Framework: 'Une étape', 'Étapes/Sections': '1 (une instruction)', 'Idéal pour': 'Tâches simples et bien définies', 'Raisonnement visible ?': 'Non' },
             { Framework: 'CRAFT', 'Étapes/Sections': '5 (Context, Role, Action, Format, Target)', 'Idéal pour': 'Définition de contexte exhaustive', 'Raisonnement visible ?': 'Optionnel' },
             { Framework: 'CO-STAR', 'Étapes/Sections': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Idéal pour': 'Marketing et communication', 'Raisonnement visible ?': 'Non' },
-            { Framework: 'SPECS', 'Étapes/Sections': '5 (Situation, Problem, Examples, Constraints, Style)', 'Idéal pour': 'Résolution de problèmes avec exemples', 'Raisonnement visible ?': 'Optionnel' },
+            { Framework: 'SPECS', 'Étapes/Sections': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Idéal pour': 'Résolution de problèmes avec exemples', 'Raisonnement visible ?': 'Optionnel' },
             { Framework: 'Chain-of-Thought', 'Étapes/Sections': '1 (avec « réfléchis étape par étape »)', 'Idéal pour': 'Mathématiques, logique, raisonnement en une passe', 'Raisonnement visible ?': 'Oui — mais non structuré' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Le saviez-vous ?', text: 'La structure en trois étapes d\'APE reproduit la façon dont les experts humains abordent un problème complexe : comprendre le problème (Analyser), concevoir l\'approche (Planifier), puis produire le livrable (Exécuter). Les recherches en sciences cognitives montrent que cette séparation réduit les erreurs, chez l\'humain comme dans le raisonnement des IA.' },
+            { type: 'info', label: 'Le saviez-vous ?', text: 'La structure en trois étapes d\'APE reproduit la façon dont les experts humains abordent un problème complexe : comprendre le problème (Analyser), concevoir l\'approche (Planifier), puis produire le livrable (Exécuter). Séparer ces étapes permet de repérer plus facilement où le raisonnement a dévié.' },
           ],
         },
 
@@ -1513,12 +1513,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { 'フレームワーク': 'シングルステップ', '段階/セクション数': '1（単一の指示）', '適した用途': 'シンプルで明確に定義されたタスク', '推論は可視化されるか': 'いいえ' },
             { 'フレームワーク': 'CRAFT', '段階/セクション数': '5（Context, Role, Action, Format, Target）', '適した用途': '包括的なコンテキスト定義', '推論は可視化されるか': '任意' },
             { 'フレームワーク': 'CO-STAR', '段階/セクション数': '6（Context, Objective, Style, Tone, Audience, Response）', '適した用途': 'マーケティングとコミュニケーション', '推論は可視化されるか': 'いいえ' },
-            { 'フレームワーク': 'SPECS', '段階/セクション数': '5（Situation, Problem, Examples, Constraints, Style）', '適した用途': '実例を用いた問題解決', '推論は可視化されるか': '任意' },
+            { 'フレームワーク': 'SPECS', '段階/セクション数': '5（Scope, Purpose, Examples, Constraints, Steps）', '適した用途': '実例を用いた問題解決', '推論は可視化されるか': '任意' },
             { 'フレームワーク': 'Chain-of-Thought', '段階/セクション数': '1（「ステップバイステップで考えて」を付加）', '適した用途': '数学、論理、単一パスの推論', '推論は可視化されるか': 'はい — ただし非構造的' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '豆知識', text: 'APEの3段階構造は、人間の専門家が複雑な問題に取り組む方法と直接対応しています。問題を理解し（分析）、アプローチを設計し（計画）、成果物を生成する（実行）という流れです。認知科学の研究では、この分離が人間とAIの双方で推論エラーを減らすことが示されています。' },
+            { type: 'info', label: '豆知識', text: 'APEの3段階構造は、人間の専門家が複雑な問題に取り組む方法と直接対応しています。問題を理解し（分析）、アプローチを設計し（計画）、成果物を生成する（実行）という流れです。これらの段階を分けると、推論のどこで誤ったかを見つけやすくなります。' },
           ],
         },
 
@@ -1739,12 +1739,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { '框架': '单步式', '阶段/区块数': '1（一条指令）', '最适合': '简单、定义明确的任务', '推理是否可见': '否' },
             { '框架': 'CRAFT', '阶段/区块数': '5（Context, Role, Action, Format, Target）', '最适合': '全面的上下文定义', '推理是否可见': '可选' },
             { '框架': 'CO-STAR', '阶段/区块数': '6（Context, Objective, Style, Tone, Audience, Response）', '最适合': '营销与传播', '推理是否可见': '否' },
-            { '框架': 'SPECS', '阶段/区块数': '5（Situation, Problem, Examples, Constraints, Style）', '最适合': '基于示例的问题解决', '推理是否可见': '可选' },
+            { '框架': 'SPECS', '阶段/区块数': '5（Scope, Purpose, Examples, Constraints, Steps）', '最适合': '基于示例的问题解决', '推理是否可见': '可选' },
             { '框架': 'Chain-of-Thought', '阶段/区块数': '1（加上"一步步思考"）', '最适合': '数学、逻辑、单轮推理', '推理是否可见': '是——但不结构化' },
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '你知道吗', text: 'APE的三阶段结构直接对应人类专家处理复杂问题的方式：理解问题（分析）、设计方案（规划）、产出交付物（执行）。认知科学研究表明，这种分离能同时降低人类推理和AI推理中的错误率。' },
+            { type: 'info', label: '你知道吗', text: 'APE的三阶段结构直接对应人类专家处理复杂问题的方式：理解问题（分析）、设计方案（规划）、产出交付物（执行）。把这些步骤分开，更容易发现推理在哪一步出了问题。' },
           ],
         },
 
@@ -1965,12 +1965,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '프레임워크': 'Single-Step', '단계/섹션': '1 (단일 지시)', '적합한 경우': '잘 정의된 단순한 작업', '추론 가시성?': '아니오' },
           { '프레임워크': 'CRAFT', '단계/섹션': '5 (컨텍스트, 역할, 행동, 형식, 목표)', '적합한 경우': '완전한 컨텍스트 정의', '추론 가시성?': '선택적' },
           { '프레임워크': 'CO-STAR', '단계/섹션': '6 (컨텍스트, 목표, 스타일, 톤, 대상, 응답)', '적합한 경우': '마케팅 및 커뮤니케이션', '추론 가시성?': '아니오' },
-          { '프레임워크': 'SPECS', '단계/섹션': '5 (상황, 문제, 예시, 제약, 스타일)', '적합한 경우': '예시를 활용한 문제 해결', '추론 가시성?': '선택적' },
+          { '프레임워크': 'SPECS', '단계/섹션': '5 (Scope, Purpose, Examples, Constraints, Steps)', '적합한 경우': '예시를 활용한 문제 해결', '추론 가시성?': '선택적' },
           { '프레임워크': 'Chain-of-Thought', '단계/섹션': '1 ("단계적으로 생각하세요" 포함)', '적합한 경우': '수학, 논리, 단일 단계 추론', '추론 가시성?': '예 — 하지만 구조 없음' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'info', label: '알고 계셨나요?', text: 'APE의 세 단계 구조는 전문가가 복잡한 문제를 접근하는 방식과 직접적으로 대응합니다: 문제 이해(분석), 접근 방식 설계(계획), 결과물 생성(실행). 인지 과학 연구에 따르면 이러한 분리는 인간과 AI 추론 모두에서 오류를 줄입니다.' },
+          { type: 'info', label: '알고 계셨나요?', text: 'APE의 세 단계 구조는 전문가가 복잡한 문제를 접근하는 방식과 직접적으로 대응합니다: 문제 이해(분석), 접근 방식 설계(계획), 결과물 생성(실행). 이 단계를 분리하면 추론이 어디에서 잘못되었는지 더 쉽게 확인할 수 있습니다.' },
         ],
       },
 

@@ -757,6 +757,13 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
         </div>
       )}
 
+      {/* Section note. Tables and "From the Maker" render their own note above. */}
+      {section.note && !(section.rows && section.columns) && section.id !== 'from-the-maker' && (
+        <p className="text-sm text-text-secondary leading-relaxed mt-4 italic">
+          {renderLinks(section.note)}
+        </p>
+      )}
+
       {/* Image with caption */}
       {section.image && (
         <figure role="button" tabIndex={0} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.currentTarget.click() } }} className="my-8 flex flex-col items-center cursor-zoom-in" onClick={() => setLightboxImage({
