@@ -1,0 +1,261 @@
+
+## 2026-12-13 (vs origin/main)
+- Photoview is a free, open-source photo gallery for self-hosted personal servers: you point it at a folder, it scans the pictures and videos, and you browse them in a web browser. Its one AI feature is face recognition that groups photos of the same person. This review is based on the project\'s webs
+- Maintenance: the last tagged release is 2.4.0 from 23 June 2024, but the master branch received commits on 11 December 2026 and Docker Hub tags were rebuilt on 10 December 2026, so no stale-project warning applies.
+- Reach: browser interface; the official iOS app is no longer maintained or on the App Store, according to the project website.
+- This review is based on the project\'s website, README and GitHub repository. PromptQuorum has not installed Photoview, so face-recognition accuracy, speed and resource use are not assessed.
+- **Photoview is a server you install yourself; the documented route is Docker Compose, with no desktop installer and no maintained phone app.**
+- Community-run, not by maintainers: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)
+- Version reviewed: release 2.4.0, published on 23 June 2024, the newest tagged release; GitHub lists no downloadable files for it. The master branch had commits through 11 December 2026, and the latest and 2.4.0 tags on [Docker Hub](https://hub.docker.com/r/photoview/photoview) were last pushed on 10
+- **Your files.** The example compose file mounts the media folder read-only, and thumbnails go to a separate cache folder.
+- **Formats and hardware.** Per the project website, Darktable converts RAW images, FFmpeg converts videos for the web, and Photoview also runs on ARM devices such as the Raspberry Pi.
+- **Rescans.** A periodic scan interval can be set so that new files are picked up without a manual scan.
+- **Correcting results.** The [People page code](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) includes dialogs to name a person, merge face groups and move or detach single faces.
+- **Phone experience.** The project website says the official iOS app is no longer maintained or available; how the browser interface behaves on phones was not tested.
+- Three photo-library tools in the directory also recognize faces; they differ in how much else they add. The README itself names other self-hosted galleries: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photopri
+- Is there a Photoview demo?
+- Yes. The README links a community-hosted demo at [photoview.demo.simafri.com](https://photoview.demo.simafri.com) with user demo and password demo1234. The maintainers do not run it or vouch for its security, and it resets nightly.
+- How do I install Photoview with Docker?
+- Copy the files from the [compose example folder](https://github.com/photoview/photoview/tree/master/docker-compose%20example), set your media path and database passwords, then run make all. A minimal compose file is also provided, and the Makefile has backup and update targets.
+- Is there a Photoview mobile app?
+- The project website says the official iOS app is no longer maintained or available on the App Store; its [source code](https://github.com/photoview/photoview-ios) is still on GitHub. No Android app is listed, so phones use the browser.
+- Put files into the media folder on the server, for example through a Samba or FTP file share or from a Nextcloud folder, as the project website describes. A rescan then picks them up.
+- Which face recognition library does Photoview use?
+- It uses go-face, a Go wrapper for dlib, with three dlib model files from the repository. The dependency is pinned to a go-face commit from June 2021.
+- [Photoview website](https://photoview.github.io/) — feature overview.
+- [Photoview README](https://github.com/photoview/photoview) — features, platforms, databases, setup and security notes.
+- [Photoview face-detection code](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — recognition library and environment settings.
+- [Photoview on Docker Hub](https://hub.docker.com/r/photoview/photoview) — image tags.
+- [Photoview Docker documentation](https://photoview.github.io/en/docs/installation-docker) — compose setup, volumes and updating.
+- [Photoview compose example](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — read-only media mount, database services and backup targets.
+- [Photoview People page code](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — naming, merging and moving faces.
+- Photoview ist eine kostenlose Open-Source-Fotogalerie für selbst gehostete private Server: Sie verweisen auf einen Ordner, die Software scannt Bilder und Videos, und Sie durchsuchen sie im Webbrowser. Als Bildverwaltung mit Gesichtserkennung bietet sie genau eine KI-Funktion, die die Fotos derselben
+- bildverwaltung mit gesichtserkennung
+- fotoverwaltung mit gesichtserkennung
+- Pflege: Der letzte getaggte Release ist 2.4.0 vom 23. Juni 2024, doch der master-Branch erhielt am 11. Dezember 2026 Commits und die Docker-Hub-Tags wurden am 10. Dezember 2026 neu gebaut; eine Warnung vor einem veralteten Projekt entfällt.
+- Zugang: Browseroberfläche; laut Projektwebsite wird die offizielle iOS-App nicht mehr gepflegt und ist nicht mehr im App Store.
+- Diese Rezension stützt sich auf Website, README und GitHub-Repository des Projekts. PromptQuorum hat Photoview nicht installiert; Genauigkeit, Geschwindigkeit und Ressourcenbedarf der Gesichtserkennung wurden daher nicht bewertet.
+- **Photoview ist ein Server, den Sie selbst installieren; der dokumentierte Weg ist Docker Compose, ohne Desktop-Installer und ohne gepflegte Smartphone-App.**
+- Von der Community, nicht vom Projekt: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)
+- Geprüfte Version: Release 2.4.0, veröffentlicht am 23. Juni 2024, der neueste getaggte Release; GitHub führt dafür keine herunterladbaren Dateien auf. Der master-Branch hatte Commits bis zum 11. Dezember 2026, und die Tags latest und 2.4.0 auf [Docker Hub](https://hub.docker.com/r/photoview/photovie
+- **Ihre Dateien.** Die Beispiel-Compose-Datei bindet den Medienordner nur lesend ein, Vorschaubilder landen in einem separaten Cache-Ordner.
+- **Formate und Hardware.** Laut Projektwebsite wandelt Darktable RAW-Bilder um, FFmpeg bereitet Videos fürs Web auf, und Photoview läuft auch auf ARM-Geräten wie dem Raspberry Pi.
+- **Erneutes Scannen.** Ein Intervall für regelmäßige Scans lässt sich einstellen, damit neue Dateien ohne manuellen Scan erscheinen.
+- **Ergebnisse korrigieren.** Der [Code der Personen-Seite](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) enthält Dialoge, um Personen zu benennen, Gesichtergruppen zusammenzuführen und einzelne Gesichter zu verschieben oder abzutrennen.
+- **Smartphone-Nutzung.** Laut Projektwebsite wird die offizielle iOS-App nicht mehr gepflegt oder angeboten; wie sich die Browseroberfläche auf Smartphones verhält, wurde nicht getestet.
+- Drei Foto-Bibliotheken im Verzeichnis erkennen ebenfalls Gesichter; sie unterscheiden sich darin, was sie darüber hinaus bieten. Das README selbst nennt weitere selbst gehostete Galerien: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPri
+- Gibt es eine Photoview-Demo?
+- Ja. Das README verlinkt eine von der Community betriebene Demo unter [photoview.demo.simafri.com](https://photoview.demo.simafri.com) mit Benutzer demo und Passwort demo1234. Die Maintainer betreiben sie nicht und garantieren keine Sicherheit; sie wird jede Nacht zurückgesetzt.
+- Wie installiere ich Photoview mit Docker?
+- Kopieren Sie die Dateien aus dem [Compose-Beispielordner](https://github.com/photoview/photoview/tree/master/docker-compose%20example), setzen Sie Medienpfad und Datenbankpasswörter und führen Sie make all aus. Es gibt auch eine minimale Compose-Datei, und das Makefile hat Ziele für Backup und Updat
+- Gibt es eine Photoview-App fürs Smartphone?
+- Laut Projektwebsite wird die offizielle iOS-App nicht mehr gepflegt und ist nicht mehr im App Store; der [Quellcode](https://github.com/photoview/photoview-ios) liegt weiter auf GitHub. Eine Android-App ist nicht aufgeführt, Smartphones nutzen also den Browser.
+- Wie füge ich neue Fotos hinzu?
+- Legen Sie Dateien in den Medienordner auf dem Server, zum Beispiel über eine Samba- oder FTP-Freigabe oder aus einem Nextcloud-Ordner, wie es die Projektwebsite beschreibt. Ein erneuter Scan nimmt sie auf.
+- Welche Bibliothek zur Gesichtserkennung nutzt Photoview?
+- Photoview nutzt go-face, einen Go-Wrapper für dlib, mit drei dlib-Modelldateien aus dem Repository. Die Abhängigkeit ist auf einen go-face-Stand vom Juni 2021 festgelegt.
+- [Photoview-Website](https://photoview.github.io/) — Funktionsübersicht.
+- [Photoview-README](https://github.com/photoview/photoview) — Funktionen, Plattformen, Datenbanken, Einrichtung und Sicherheitshinweise.
+- [Photoview-Code zur Gesichtserkennung](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — Erkennungsbibliothek und Umgebungseinstellungen.
+- [Photoview auf Docker Hub](https://hub.docker.com/r/photoview/photoview) — Image-Tags.
+- [Photoview-Docker-Dokumentation](https://photoview.github.io/en/docs/installation-docker) — Compose-Einrichtung, Volumes und Aktualisierung.
+- [Photoview-Compose-Beispiel](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — schreibgeschützter Medien-Mount, Datenbankdienste und Backup-Ziele.
+- [Code der Photoview-Personen-Seite](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — Gesichter benennen, zusammenführen und verschieben.
+- Photoview es una galería de fotos gratuita y de código abierto para servidores personales autoalojados: la apuntas a una carpeta, escanea las imágenes y los vídeos y los exploras desde el navegador. Su única función de IA es un reconocimiento facial que agrupa las fotos de una misma persona. Esta re
+- Mantenimiento: la última versión etiquetada es la 2.4.0 del 23 de junio de 2024, pero la rama master recibió commits el 11 de diciembre de 2026 y las etiquetas de Docker Hub se reconstruyeron el 10 de diciembre de 2026, así que no corresponde una advertencia de proyecto abandonado.
+- Acceso: interfaz de navegador; según el sitio web del proyecto, la app oficial de iOS ya no se mantiene ni está en la App Store.
+- Esta reseña se basa en el sitio web, el README y el repositorio de GitHub del proyecto. PromptQuorum no ha instalado Photoview, así que no se evalúan la precisión, la velocidad ni el consumo de recursos del reconocimiento facial.
+- **Photoview es un servidor que instalas tú mismo; la vía documentada es Docker Compose, sin instalador de escritorio ni app móvil mantenida.**
+- De la comunidad, no de los mantenedores: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)
+- Versión revisada: la 2.4.0, publicada el 23 de junio de 2024, la última versión etiquetada; GitHub no lista archivos descargables para ella. La rama master tuvo commits hasta el 11 de diciembre de 2026, y las etiquetas latest y 2.4.0 en [Docker Hub](https://hub.docker.com/r/photoview/photoview) se a
+- **Tus archivos.** El archivo compose de ejemplo monta la carpeta de medios en solo lectura, y las miniaturas van a una carpeta de caché aparte.
+- **Formatos y hardware.** Según el sitio web del proyecto, Darktable convierte las imágenes RAW, FFmpeg adapta los vídeos para la web y Photoview también funciona en equipos ARM como la Raspberry Pi.
+- **Nuevos escaneos.** Se puede fijar un intervalo de escaneo periódico para que los archivos nuevos aparezcan sin lanzarlo a mano.
+- **Corregir resultados.** El [código de la página Personas](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) incluye diálogos para poner nombre a una persona, fusionar grupos de rostros y mover o separar rostros concretos.
+- **Uso en el móvil.** El sitio web del proyecto indica que la app oficial de iOS ya no se mantiene ni está disponible; no se ha probado cómo se comporta la interfaz web en el teléfono.
+- Otras tres herramientas de bibliotecas de fotos del directorio también reconocen rostros; se distinguen por lo que añaden. El propio README cita otras galerías autoalojadas: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://gi
+- ¿Hay una demo de Photoview?
+- Sí. El README enlaza una demo alojada por la comunidad en [photoview.demo.simafri.com](https://photoview.demo.simafri.com) con usuario demo y contraseña demo1234. Los mantenedores no la gestionan ni garantizan su seguridad, y se restablece cada noche.
+- ¿Cómo instalo Photoview con Docker?
+- Copia los archivos de la [carpeta de ejemplo de Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example), define la ruta de tus medios y las contraseñas de la base de datos y ejecuta make all. También hay un archivo compose mínimo, y el Makefile incluye tareas de copia d
+- ¿Tiene Photoview una app para móvil?
+- Según el sitio web del proyecto, la app oficial de iOS ya no se mantiene ni está en la App Store; su [código fuente](https://github.com/photoview/photoview-ios) sigue en GitHub. No figura ninguna app de Android, así que en el teléfono se usa el navegador.
+- ¿Cómo añado fotos nuevas?
+- Copia los archivos a la carpeta de medios del servidor, por ejemplo mediante un recurso compartido Samba o FTP o desde una carpeta de Nextcloud, como describe el sitio web del proyecto. Un nuevo escaneo los incorpora.
+- ¿Qué biblioteca de reconocimiento facial usa Photoview?
+- Usa go-face, un envoltorio en Go para dlib, con tres archivos de modelo de dlib incluidos en el repositorio. La dependencia está fijada a una versión de go-face de junio de 2021.
+- [Sitio web de Photoview](https://photoview.github.io/) — resumen de funciones.
+- [README de Photoview](https://github.com/photoview/photoview) — funciones, plataformas, bases de datos, instalación y notas de seguridad.
+- [Código de detección de rostros de Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — biblioteca de reconocimiento y variables de entorno.
+- [Photoview en Docker Hub](https://hub.docker.com/r/photoview/photoview) — etiquetas de imagen.
+- [Documentación de Docker de Photoview](https://photoview.github.io/en/docs/installation-docker) — configuración con Compose, volúmenes y actualización.
+- [Ejemplo de Compose de Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — montaje de medios en solo lectura, bases de datos y copias de seguridad.
+- [Código de la página Personas de Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — nombrar, fusionar y mover rostros.
+- Photoview est une galerie photo gratuite et open source pour serveurs personnels auto-hébergés : vous la pointez vers un dossier, elle analyse les images et les vidéos, et vous les parcourez dans un navigateur web. Sa seule fonction d’IA est une reconnaissance faciale qui regroupe les photos d’une m
+- Maintenance : la dernière version étiquetée est la 2.4.0 du 23 juin 2024, mais la branche master a reçu des commits le 11 décembre 2026 et les étiquettes Docker Hub ont été reconstruites le 10 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.
+- Accès : interface web ; selon le site du projet, l’application iOS officielle n’est plus maintenue ni proposée sur l’App Store.
+- Ce test s’appuie sur le site web, le README et le dépôt GitHub du projet. PromptQuorum n’a pas installé Photoview ; la précision, la vitesse et la consommation de ressources de la reconnaissance faciale ne sont donc pas évaluées.
+- **Photoview est un serveur que vous installez vous-même ; la voie documentée est Docker Compose, sans installateur de bureau ni application mobile maintenue.**
+- Gérée par la communauté, pas par le projet : [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)
+- Version examinée : la 2.4.0, publiée le 23 juin 2024, la plus récente version étiquetée ; GitHub n’indique aucun fichier à télécharger pour elle. La branche master a reçu des commits jusqu’au 11 décembre 2026, et les étiquettes latest et 2.4.0 sur [Docker Hub](https://hub.docker.com/r/photoview/phot
+- **Vos fichiers.** Le fichier compose d’exemple monte le dossier des médias en lecture seule, et les miniatures vont dans un dossier de cache séparé.
+- **Formats et matériel.** Selon le site du projet, Darktable convertit les images RAW, FFmpeg adapte les vidéos pour le web et Photoview fonctionne aussi sur des appareils ARM comme le Raspberry Pi.
+- **Nouvelles analyses.** Un intervalle d’analyse périodique peut être réglé pour que les nouveaux fichiers apparaissent sans lancement manuel.
+- **Corriger les résultats.** Le [code de la page Personnes](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) comprend des boîtes de dialogue pour nommer une personne, fusionner des groupes de visages et déplacer ou détacher des visages.
+- **Usage sur téléphone.** Le site du projet indique que l’application iOS officielle n’est plus maintenue ni disponible ; le comportement de l’interface web sur téléphone n’a pas été testé.
+- Trois autres outils de bibliothèque photo du répertoire reconnaissent aussi les visages ; ils se distinguent par ce qu’ils ajoutent. Le README cite lui-même d’autres galeries auto-hébergées : [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [Phot
+- Existe-t-il une démo de Photoview ?
+- Oui. Le README renvoie à une démo hébergée par la communauté sur [photoview.demo.simafri.com](https://photoview.demo.simafri.com), avec l’utilisateur demo et le mot de passe demo1234. Les mainteneurs ne la gèrent pas et n’en garantissent pas la sécurité ; elle est réinitialisée chaque nuit.
+- Comment installer Photoview avec Docker ?
+- Copiez les fichiers du [dossier d’exemple Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example), indiquez le chemin de vos médias et les mots de passe de la base, puis lancez make all. Un fichier compose minimal est aussi fourni, et le Makefile propose des cibles de s
+- Photoview a-t-il une application mobile ?
+- Selon le site du projet, l’application iOS officielle n’est plus maintenue ni disponible sur l’App Store ; son [code source](https://github.com/photoview/photoview-ios) reste sur GitHub. Aucune application Android n’est mentionnée : sur téléphone, on passe par le navigateur.
+- Comment ajouter de nouvelles photos ?
+- Placez les fichiers dans le dossier des médias du serveur, par exemple via un partage Samba ou FTP ou depuis un dossier Nextcloud, comme le décrit le site du projet. Une nouvelle analyse les prend en compte.
+- Quelle bibliothèque de reconnaissance faciale Photoview utilise-t-il ?
+- Il utilise go-face, une surcouche Go de dlib, avec trois fichiers de modèle dlib fournis dans le dépôt. La dépendance est figée sur une version de go-face de juin 2021.
+- [Site web de Photoview](https://photoview.github.io/) — aperçu des fonctions.
+- [README de Photoview](https://github.com/photoview/photoview) — fonctions, plateformes, bases de données, installation et notes de sécurité.
+- [Code de détection des visages de Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — bibliothèque de reconnaissance et paramètres d’environnement.
+- [Photoview sur Docker Hub](https://hub.docker.com/r/photoview/photoview) — étiquettes d’image.
+- [Documentation Docker de Photoview](https://photoview.github.io/en/docs/installation-docker) — configuration Compose, volumes et mise à jour.
+- [Exemple Compose de Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — médias montés en lecture seule, bases de données et sauvegardes.
+- [Code de la page Personnes de Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — nommer, fusionner et déplacer des visages.
+- Photoviewは、セルフホストの個人サーバー向けに作られた無料のオープンソース・フォトギャラリーです。フォルダを指定すると写真や動画をスキャンし、ブラウザで閲覧できます。AI機能は、同じ人物の写真をまとめる顔認識だけです。このレビューはプロジェクトのウェブサイト、README、GitHubリポジトリに基づいており、PromptQuorumは実機での動作テストを行っていません。
+- メンテナンス：最新のタグ付きリリースは2024年6月23日の2.4.0ですが、masterブランチには2026年12月11日にコミットがあり、Docker Hubのタグは2026年12月10日に再ビルドされているため、放置プロジェクトの警告は不要です。
+- 利用方法：ブラウザの画面を使います。公式サイトによると、公式iOSアプリはメンテナンスが終了し、App Storeでは提供されていません。
+- このレビューはプロジェクトのウェブサイト、README、GitHubリポジトリに基づいています。PromptQuorumはPhotoviewを導入していないため、顔認識の精度、速度、リソース使用量は評価していません。
+- **Photoviewは自分で導入するサーバーソフトです。文書化された方法はDocker Composeで、デスクトップ用インストーラーも、保守されているスマホアプリもありません。**
+- コミュニティ運営（開発者の運営ではありません）：[photoview.demo.simafri.com](https://photoview.demo.simafri.com)（demo / demo1234）
+- 確認したバージョン：2024年6月23日公開のリリース2.4.0で、最新のタグ付きリリースです。GitHubにはダウンロード用ファイルが掲載されていません。masterブランチには2026年12月11日までのコミットがあり、[Docker Hub](https://hub.docker.com/r/photoview/photoview)のlatestと2.4.0のタグは2026年12月10日が最終更新でした。ターミナルとDockerが必要です。
+- **ファイルの扱い。** サンプルのcomposeファイルは写真フォルダを読み取り専用でマウントし、サムネイルは別のキャッシュフォルダに保存します。
+- **形式とハードウェア。** 公式サイトによると、RAW画像はDarktable、動画のWeb向け変換はFFmpegが担当し、Raspberry PiなどのARM機器でも動作します。
+- **再スキャン。** 定期スキャンの間隔を設定すると、手動で実行しなくても新しいファイルが取り込まれます。
+- **結果の修正。** [人物ページのコード](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage)には、人物に名前を付ける、顔グループを統合する、個々の顔を移動・分離するための画面があります。
+- **スマートフォンでの利用。** 公式サイトは公式iOSアプリの保守・提供が終了したとしています。ブラウザ画面のスマホでの使い勝手はテストしていません。
+- ディレクトリには、顔認識を備えたフォトライブラリが他に3つあります。違いは、それ以外に何を加えるかです。README自体も、他のセルフホスト型ギャラリーとして[Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee)を挙げています。
+- はい。READMEはコミュニティが運営するデモ[photoview.demo.simafri.com](https://photoview.demo.simafri.com)を紹介しています（ユーザー名demo、パスワードdemo1234）。開発者は運営しておらず安全性も保証していません。毎晩リセットされます。
+- PhotoviewをDockerでインストールするには？
+- [composeサンプルフォルダ](https://github.com/photoview/photoview/tree/master/docker-compose%20example)のファイルをコピーし、写真フォルダのパスとデータベースのパスワードを設定してmake allを実行します。最小構成のcomposeファイルもあり、Makefileにはバックアップと更新のターゲットがあります。
+- 公式サイトによると、公式iOSアプリは保守が終了し、App Storeでは提供されていません。[ソースコード](https://github.com/photoview/photoview-ios)はGitHubに残っています。Androidアプリの記載はないため、スマホではブラウザを使います。
+- 公式サイトの説明のとおり、SambaやFTPの共有、Nextcloudのフォルダなどからサーバーの写真フォルダにファイルを置きます。再スキャンで取り込まれます。
+- Photoviewはどの顔認識ライブラリを使っていますか？
+- dlibのGo向けラッパーであるgo-faceを使い、リポジトリ内の3つのdlibモデルファイルを読み込みます。依存関係は2021年6月時点のgo-faceに固定されています。
+- [Photoviewのウェブサイト](https://photoview.github.io/) — 機能の概要。
+- [PhotoviewのREADME](https://github.com/photoview/photoview) — 機能、プラットフォーム、データベース、導入手順、セキュリティ上の注意。
+- [Photoviewの顔検出コード](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 認識ライブラリと環境設定。
+- [Docker HubのPhotoview](https://hub.docker.com/r/photoview/photoview) — イメージのタグ。
+- [PhotoviewのDockerドキュメント](https://photoview.github.io/en/docs/installation-docker) — Composeの設定、ボリューム、更新方法。
+- [Photoviewのcomposeサンプル](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — 読み取り専用のメディアマウント、データベース、バックアップ。
+- [Photoviewの人物ページのコード](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — 顔の命名、統合、移動。
+- O Photoview é uma galeria de fotos gratuita e de código aberto para servidores pessoais auto-hospedados: você aponta para uma pasta, ele varre as imagens e os vídeos e você os navega no navegador. Sua única função de IA é um reconhecimento facial que agrupa fotos da mesma pessoa. Esta análise se bas
+- Manutenção: a última versão marcada é a 2.4.0, de 23 de junho de 2024, mas a branch master recebeu commits em 11 de dezembro de 2026 e as tags do Docker Hub foram reconstruídas em 10 de dezembro de 2026, então não há aviso de projeto abandonado.
+- Acesso: interface no navegador; segundo o site do projeto, o app oficial para iOS não é mais mantido nem está na App Store.
+- Esta análise se baseia no site, no README e no repositório do GitHub do projeto. A PromptQuorum não instalou o Photoview, então precisão, velocidade e uso de recursos do reconhecimento facial não foram avaliados.
+- **O Photoview é um servidor que você mesmo instala; o caminho documentado é o Docker Compose, sem instalador para desktop nem app de celular mantido.**
+- Da comunidade, não dos mantenedores: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)
+- Versão analisada: a 2.4.0, publicada em 23 de junho de 2024, a versão marcada mais recente; o GitHub não lista arquivos para download dela. A branch master teve commits até 11 de dezembro de 2026, e as tags latest e 2.4.0 no [Docker Hub](https://hub.docker.com/r/photoview/photoview) foram atualizada
+- **Seus arquivos.** O arquivo compose de exemplo monta a pasta de mídia como somente leitura, e as miniaturas vão para uma pasta de cache separada.
+- **Formatos e hardware.** Segundo o site do projeto, o Darktable converte imagens RAW, o FFmpeg prepara vídeos para a web e o Photoview também roda em equipamentos ARM como o Raspberry Pi.
+- **Novas varreduras.** É possível definir um intervalo de varredura periódica para que arquivos novos apareçam sem ação manual.
+- **Corrigir resultados.** O [código da página Pessoas](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) inclui diálogos para dar nome a uma pessoa, mesclar grupos de rostos e mover ou separar rostos.
+- **Uso no celular.** O site do projeto informa que o app oficial para iOS não é mais mantido nem está disponível; o comportamento da interface web no celular não foi testado.
+- Outras três ferramentas de biblioteca de fotos do diretório também reconhecem rostos; elas diferem no que acrescentam. O próprio README cita outras galerias auto-hospedadas: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://gi
+- Existe uma demo do Photoview?
+- Sim. O README aponta uma demo hospedada pela comunidade em [photoview.demo.simafri.com](https://photoview.demo.simafri.com), com usuário demo e senha demo1234. Os mantenedores não a administram nem garantem a segurança, e ela é redefinida toda noite.
+- Como instalo o Photoview com Docker?
+- Copie os arquivos da [pasta de exemplo do Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example), defina o caminho das suas mídias e as senhas do banco de dados e execute make all. Há também um arquivo compose mínimo, e o Makefile traz tarefas de backup e atualização.
+- O Photoview tem app para celular?
+- Segundo o site do projeto, o app oficial para iOS não é mais mantido nem está na App Store; o [código-fonte](https://github.com/photoview/photoview-ios) continua no GitHub. Nenhum app para Android é listado, então no celular se usa o navegador.
+- Como adiciono fotos novas?
+- Coloque os arquivos na pasta de mídia do servidor, por exemplo por um compartilhamento Samba ou FTP ou a partir de uma pasta do Nextcloud, como descreve o site do projeto. Uma nova varredura os inclui.
+- Qual biblioteca de reconhecimento facial o Photoview usa?
+- Ele usa o go-face, um wrapper em Go para o dlib, com três arquivos de modelo do dlib presentes no repositório. A dependência está fixada em uma versão do go-face de junho de 2021.
+- [Site do Photoview](https://photoview.github.io/) — visão geral dos recursos.
+- [README do Photoview](https://github.com/photoview/photoview) — recursos, plataformas, bancos de dados, instalação e notas de segurança.
+- [Código de detecção de rostos do Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — biblioteca de reconhecimento e variáveis de ambiente.
+- [Photoview no Docker Hub](https://hub.docker.com/r/photoview/photoview) — tags de imagem.
+- [Documentação Docker do Photoview](https://photoview.github.io/en/docs/installation-docker) — configuração com Compose, volumes e atualização.
+- [Exemplo de Compose do Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — mídia montada como somente leitura, bancos de dados e backup.
+- [Código da página Pessoas do Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — nomear, mesclar e mover rostos.
+- Photoview معرض صور مجاني ومفتوح المصدر للخوادم الشخصية المستضافة ذاتيًا: تحدّد له مجلدًا فيفحص الصور ومقاطع الفيديو، وتتصفحها من المتصفح. ميزة الذكاء الاصطناعي الوحيدة فيه هي التعرّف على الوجوه الذي يجمع صور الشخص نفسه معًا. تستند هذه المراجعة إلى موقع المشروع وملف README ومستودع GitHub؛ ولم تختبر P
+- الصيانة: آخر إصدار موسوم هو 2.4.0 بتاريخ 23 يونيو 2024، لكن فرع master تلقّى إيداعات في 11 ديسمبر 2026 وأُعيد بناء وسوم Docker Hub في 10 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المتوقف.
+- الوصول: واجهة في المتصفح؛ ووفقًا لموقع المشروع لم يعد تطبيق iOS الرسمي مُصانًا ولا متاحًا في App Store.
+- تستند هذه المراجعة إلى موقع المشروع وملف README ومستودع GitHub. لم تثبّت PromptQuorum برنامج Photoview، لذلك لم تُقيَّم دقة التعرّف على الوجوه ولا سرعته ولا استهلاكه للموارد.
+- **Photoview خادم تثبّته بنفسك؛ الطريقة الموثّقة هي Docker Compose، ولا يوجد مثبّت لسطح المكتب ولا تطبيق هاتف مُصان.**
+- يديره المجتمع وليس القائمون على المشروع: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)
+- الإصدار الذي رُوجع: 2.4.0، نُشر في 23 يونيو 2024، وهو أحدث إصدار موسوم؛ ولا يعرض GitHub ملفات قابلة للتنزيل له. وصلت إيداعات فرع master إلى 11 ديسمبر 2026، وكان آخر دفع لوسمَي latest و2.4.0 على [Docker Hub](https://hub.docker.com/r/photoview/photoview) في 10 ديسمبر 2026. يلزم وجود طرفية وDocker.
+- **ملفاتك.** يركّب ملف compose النموذجي مجلد الوسائط للقراءة فقط، وتُحفظ المصغّرات في مجلد تخزين مؤقت منفصل.
+- **الصيغ والعتاد.** وفقًا لموقع المشروع، يحوّل Darktable صور RAW، ويهيّئ FFmpeg مقاطع الفيديو للويب، ويعمل Photoview أيضًا على أجهزة ARM مثل Raspberry Pi.
+- **إعادة الفحص.** يمكن ضبط فاصل زمني للفحص الدوري لتظهر الملفات الجديدة دون تشغيل يدوي.
+- **تصحيح النتائج.** تتضمن [شيفرة صفحة الأشخاص](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) نوافذ لتسمية شخص ودمج مجموعات الوجوه ونقل وجوه منفردة أو فصلها.
+- **الاستخدام على الهاتف.** يذكر موقع المشروع أن تطبيق iOS الرسمي لم يعد مُصانًا ولا متاحًا؛ ولم يُختبر أداء واجهة المتصفح على الهواتف.
+- هناك ثلاث أدوات أخرى لمكتبات الصور في الدليل تتعرّف أيضًا على الوجوه؛ وتختلف فيما تضيفه. ويذكر ملف README نفسه معارض أخرى تُستضاف ذاتيًا: [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Ly
+- هل يوجد عرض تجريبي لـ Photoview؟
+- نعم. يشير ملف README إلى عرض يستضيفه المجتمع على [photoview.demo.simafri.com](https://photoview.demo.simafri.com) باسم المستخدم demo وكلمة المرور demo1234. لا يديره القائمون على المشروع ولا يضمنون أمانه، ويُعاد ضبطه كل ليلة.
+- كيف أثبّت Photoview باستخدام Docker؟
+- انسخ ملفات [مجلد مثال Compose](https://github.com/photoview/photoview/tree/master/docker-compose%20example)، وحدّد مسار الوسائط وكلمات مرور قاعدة البيانات، ثم نفّذ make all. يتوفر أيضًا ملف compose مصغّر، ويتضمن Makefile أوامر للنسخ الاحتياطي والتحديث.
+- هل لدى Photoview تطبيق للهاتف؟
+- وفقًا لموقع المشروع لم يعد تطبيق iOS الرسمي مُصانًا ولا متاحًا في App Store، ولا تزال [شيفرته المصدرية](https://github.com/photoview/photoview-ios) على GitHub. لا يُذكر أي تطبيق لنظام Android، لذا يُستخدم المتصفح على الهاتف.
+- ضع الملفات في مجلد الوسائط على الخادم، مثلًا عبر مشاركة Samba أو FTP أو من مجلد Nextcloud، كما يصف موقع المشروع. ثم تلتقطها عملية فحص جديدة.
+- ما مكتبة التعرّف على الوجوه التي يستخدمها Photoview؟
+- يستخدم go-face، وهي واجهة بلغة Go لمكتبة dlib، مع ثلاثة ملفات نماذج من dlib موجودة في المستودع. والاعتمادية مثبّتة على نسخة من go-face تعود إلى يونيو 2021.
+- [موقع Photoview](https://photoview.github.io/) — نظرة عامة على الميزات.
+- [ملف README الخاص بـ Photoview](https://github.com/photoview/photoview) — الميزات والمنصات وقواعد البيانات والإعداد وملاحظات الأمان.
+- [شيفرة كشف الوجوه في Photoview](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — مكتبة التعرّف وإعدادات البيئة.
+- [Photoview على Docker Hub](https://hub.docker.com/r/photoview/photoview) — وسوم الصور.
+- [توثيق Docker الخاص بـ Photoview](https://photoview.github.io/en/docs/installation-docker) — إعداد Compose ووحدات التخزين والتحديث.
+- [مثال Compose الخاص بـ Photoview](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — تركيب الوسائط للقراءة فقط وقواعد البيانات والنسخ الاحتياطي.
+- [شيفرة صفحة الأشخاص في Photoview](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — تسمية الوجوه ودمجها ونقلها.
+- Photoview 是一款免费、开源的相册应用，面向自托管的个人服务器：指定一个文件夹后，它会扫描其中的图片和视频，你在浏览器里即可浏览。它唯一的 AI 功能是人脸识别，用来把同一个人的照片归到一起。本评测基于项目官网、README 和 GitHub 仓库，PromptQuorum 没有实际测试过这款软件。
+- 维护情况：最新的带标签版本是 2024 年 6 月 23 日的 2.4.0，但 master 分支在 2026 年 12 月 11 日仍有提交，Docker Hub 标签于 2026 年 12 月 10 日重新构建，因此无需显示项目停更警告。
+- 使用方式：浏览器界面；项目官网称官方 iOS 应用已停止维护，App Store 中也不再提供。
+- 本评测基于项目官网、README 和 GitHub 仓库。PromptQuorum 没有安装过 Photoview，因此未评估人脸识别的准确度、速度和资源占用。
+- **Photoview 是需要自行安装的服务器软件；文档给出的方式是 Docker Compose，没有桌面安装包，也没有仍在维护的手机应用。**
+- 社区运营，并非维护者提供：[photoview.demo.simafri.com](https://photoview.demo.simafri.com)（demo / demo1234）
+- 评测的版本：2.4.0，发布于 2024 年 6 月 23 日，是最新的带标签版本；GitHub 上没有为它列出可下载文件。master 分支的提交持续到 2026 年 12 月 11 日，[Docker Hub](https://hub.docker.com/r/photoview/photoview) 上的 latest 和 2.4.0 标签最后一次推送是在 2026 年 12 月 10 日。需要终端和 Docker。
+- **你的文件。** 示例 compose 文件以只读方式挂载媒体文件夹，缩略图写入单独的缓存文件夹。
+- **格式与硬件。** 项目官网称，RAW 图像由 Darktable 转换，视频由 FFmpeg 转为适合网页播放的格式，Photoview 也能在 Raspberry Pi 等 ARM 设备上运行。
+- **重新扫描。** 可以设置定期扫描间隔，新文件无需手动扫描即可出现。
+- **修正结果。** [人物页面代码](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage)包含为人物命名、合并人脸分组、移动或拆分单张人脸的对话框。
+- **手机体验。** 项目官网称官方 iOS 应用已停止维护和提供；浏览器界面在手机上的表现未经测试。
+- 目录中另有三款相册工具同样支持人脸识别，区别在于各自额外提供什么。README 本身还列出了其他自托管相册：[Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee)。
+- 有。README 链接了一个由社区托管的演示 [photoview.demo.simafri.com](https://photoview.demo.simafri.com)，用户名 demo，密码 demo1234。它并非由维护者运营，安全性没有保证，每晚重置。
+- 复制 [compose 示例文件夹](https://github.com/photoview/photoview/tree/master/docker-compose%20example)中的文件，设置媒体路径和数据库密码，然后运行 make all。项目还提供精简版 compose 文件，Makefile 中有备份和更新命令。
+- 项目官网称官方 iOS 应用已停止维护，App Store 中不再提供；其[源代码](https://github.com/photoview/photoview-ios)仍在 GitHub 上。未列出 Android 应用，因此手机上请使用浏览器。
+- 按照项目官网的说明，把文件放进服务器上的媒体文件夹，例如通过 Samba 或 FTP 共享，或来自 Nextcloud 文件夹。重新扫描后即可显示。
+- 它使用 dlib 的 Go 封装库 go-face，并加载仓库中的三个 dlib 模型文件。该依赖固定在 2021 年 6 月的一个 go-face 版本上。
+- [Photoview 官网](https://photoview.github.io/) — 功能概览。
+- [Photoview README](https://github.com/photoview/photoview) — 功能、平台、数据库、部署与安全提示。
+- [Photoview 人脸检测代码](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 识别库与环境设置。
+- [Docker Hub 上的 Photoview](https://hub.docker.com/r/photoview/photoview) — 镜像标签。
+- [Photoview Docker 文档](https://photoview.github.io/en/docs/installation-docker) — Compose 配置、卷和更新方法。
+- [Photoview compose 示例](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — 只读媒体挂载、数据库服务和备份命令。
+- [Photoview 人物页面代码](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — 人脸命名、合并和移动。
+- Photoview는 셀프 호스팅 개인 서버를 위한 무료 오픈소스 사진 갤러리입니다. 폴더를 지정하면 사진과 동영상을 스캔하고, 웹 브라우저에서 둘러볼 수 있습니다. AI 기능은 같은 사람의 사진을 묶어 주는 얼굴 인식 하나뿐입니다. 이 리뷰는 프로젝트의 웹사이트, README, GitHub 저장소를 바탕으로 하며, PromptQuorum은 소프트웨어를 직접 테스트하지 않았습니다.
+- 유지보수: 태그가 붙은 최신 릴리스는 2024년 6월 23일의 2.4.0이지만, master 브랜치에는 2026년 12월 11일에 커밋이 있었고 Docker Hub 태그는 2026년 12월 10일에 다시 빌드되었으므로 방치된 프로젝트 경고는 적용되지 않습니다.
+- 이용 방식: 브라우저 화면을 사용합니다. 프로젝트 웹사이트에 따르면 공식 iOS 앱은 더 이상 유지보수되지 않으며 App Store에서도 제공되지 않습니다.
+- 이 리뷰는 프로젝트의 웹사이트, README, GitHub 저장소를 바탕으로 합니다. PromptQuorum은 Photoview를 설치하지 않았으므로 얼굴 인식의 정확도, 속도, 리소스 사용량은 평가하지 않았습니다.
+- **Photoview는 직접 설치하는 서버 소프트웨어입니다. 문서에 나온 방법은 Docker Compose이며, 데스크톱 설치 파일이나 유지보수되는 휴대폰 앱은 없습니다.**
+- 개발팀이 아닌 커뮤니티 운영: [photoview.demo.simafri.com](https://photoview.demo.simafri.com) (demo / demo1234)
+- 확인한 버전: 2024년 6월 23일에 공개된 릴리스 2.4.0이며, 태그가 붙은 가장 최근 릴리스입니다. GitHub에는 내려받을 파일이 나와 있지 않습니다. master 브랜치에는 2026년 12월 11일까지 커밋이 있었고, [Docker Hub](https://hub.docker.com/r/photoview/photoview)의 latest와 2.4.0 태그는 2026년 12월 10일에 마지막으로 푸시되었습니다. 터미널과 Docker가 필요합니다.
+- **파일 처리.** 예시 compose 파일은 미디어 폴더를 읽기 전용으로 마운트하고, 섬네일은 별도의 캐시 폴더에 저장합니다.
+- **형식과 하드웨어.** 프로젝트 웹사이트에 따르면 RAW 이미지는 Darktable이, 웹용 동영상 변환은 FFmpeg가 처리하며 Raspberry Pi 같은 ARM 기기에서도 실행됩니다.
+- **다시 스캔.** 주기적 스캔 간격을 설정하면 수동 스캔 없이 새 파일이 반영됩니다.
+- **결과 수정.** [인물 페이지 코드](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage)에는 인물 이름 지정, 얼굴 그룹 병합, 개별 얼굴 이동·분리 대화상자가 있습니다.
+- **휴대폰 사용.** 프로젝트 웹사이트는 공식 iOS 앱의 유지보수와 제공이 중단되었다고 밝힙니다. 브라우저 화면이 휴대폰에서 어떻게 작동하는지는 테스트하지 않았습니다.
+- 디렉터리에는 얼굴 인식을 갖춘 사진 라이브러리 도구가 세 가지 더 있으며, 그 밖에 무엇을 더하는지가 서로 다릅니다. README에서도 다른 셀프 호스팅 갤러리로 [Piwigo](https://github.com/Piwigo/Piwigo), [LibrePhotos](https://github.com/LibrePhotos/librephotos), [PhotoPrism](https://github.com/photoprism/photoprism), [Lychee](https://github.com/LycheeOrg/Lychee)를 언급합
+- 네. README는 커뮤니티가 운영하는 데모 [photoview.demo.simafri.com](https://photoview.demo.simafri.com)를 안내합니다(사용자 demo, 비밀번호 demo1234). 개발팀이 운영하지 않고 보안을 보증하지 않으며 매일 밤 초기화됩니다.
+- Docker로 Photoview를 어떻게 설치하나요?
+- [compose 예시 폴더](https://github.com/photoview/photoview/tree/master/docker-compose%20example)의 파일을 복사하고 미디어 경로와 데이터베이스 비밀번호를 설정한 뒤 make all을 실행합니다. 최소 구성 compose 파일도 있으며 Makefile에는 백업과 업데이트 명령이 있습니다.
+- 프로젝트 웹사이트에 따르면 공식 iOS 앱은 더 이상 유지보수되지 않고 App Store에서도 제공되지 않습니다. [소스 코드](https://github.com/photoview/photoview-ios)는 GitHub에 남아 있습니다. Android 앱은 안내되어 있지 않아 휴대폰에서는 브라우저를 사용합니다.
+- 프로젝트 웹사이트 설명대로 Samba나 FTP 공유, Nextcloud 폴더 등을 통해 서버의 미디어 폴더에 파일을 넣습니다. 다시 스캔하면 반영됩니다.
+- Photoview는 어떤 얼굴 인식 라이브러리를 사용하나요?
+- dlib의 Go 래퍼인 go-face를 사용하며 저장소에 있는 dlib 모델 파일 세 개를 불러옵니다. 이 의존성은 2021년 6월 시점의 go-face 버전에 고정되어 있습니다.
+- [Photoview 웹사이트](https://photoview.github.io/) — 기능 개요.
+- [Photoview README](https://github.com/photoview/photoview) — 기능, 플랫폼, 데이터베이스, 설치 및 보안 참고 사항.
+- [Photoview 얼굴 감지 코드](https://github.com/photoview/photoview/tree/master/api/scanner/face_detection) — 인식 라이브러리와 환경 설정.
+- [Docker Hub의 Photoview](https://hub.docker.com/r/photoview/photoview) — 이미지 태그.
+- [Photoview Docker 문서](https://photoview.github.io/en/docs/installation-docker) — Compose 설정, 볼륨, 업데이트 방법.
+- [Photoview compose 예시](https://github.com/photoview/photoview/tree/master/docker-compose%20example) — 읽기 전용 미디어 마운트, 데이터베이스, 백업 명령.
+- [Photoview 인물 페이지 코드](https://github.com/photoview/photoview/tree/master/ui/src/Pages/PeoplePage) — 얼굴 이름 지정, 병합, 이동.

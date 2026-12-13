@@ -14,6 +14,9 @@
 // Immich and Facet). No privacy-policy page was found. What Mapbox receives, whether the Docker image bundles the model files, and real resource use are unverified.
 // No `compare` block: the local-search sub-category has no photo-library attributes defined.
 
+// Re-verified 2026-12-13: pushed_at 2026-12-11 (latest master commit), release 2.4.0 unchanged, Docker Hub latest/2.4.0 pushed 2026-12-10, 6579 stars;
+// README now links a community-hosted demo; project website says the official iOS app is no longer maintained or on the App Store.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -28,7 +31,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0', // GitHub API + LICENSE.txt
   price: 'free', // no paid edition in the README or on the website
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // README gives no RAM/CPU minimum; no GPU requirement stated (hardware acceleration is optional and only for video transcoding)
-  stars: 6559, // GitHub API stargazers_count, read 2026-10-30
+  stars: 6579, // GitHub API stargazers_count, read 2026-12-13
   addedDate: '2026-10-30',
   status: 'listed',
   uses: ['image', 'serve'],
@@ -52,12 +55,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'photoview-review',
   pqReview: {
-    date: '2026-10-30',
+    date: '2026-12-13',
     version: '2.4.0',
     versionSourceUrl: 'https://github.com/photoview/photoview/releases',
   },
   verdict: 'Best for folder-minded self-hosters who already run Docker and want to browse, share and group RAW-heavy photo libraries by face on their own server; limited by a newest tagged release from June 2024, a multi-part setup with a database and environment file, face recognition as its only AI feature, maps that need a Mapbox token, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-29', // GitHub API pushed_at 2026-10-29T19:14Z (master); newest tagged release v2.4.0 published 2024-06-23
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-11', // GitHub API pushed_at 2026-12-11T10:48Z (master); newest tagged release v2.4.0 published 2024-06-23
   lastUpstreamUpdateSource: 'https://github.com/photoview/photoview',
 }
