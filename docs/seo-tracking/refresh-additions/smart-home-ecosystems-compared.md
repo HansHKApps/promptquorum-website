@@ -1,7 +1,10 @@
 
 ## 2026-12-13 (vs origin/main)
+- Choose Home Assistant for privacy and full local control, Amazon Alexa or Google Home for the easiest cloud-first setup and very broad voice support, and Apple Home if you want a balance of privacy and simplicity within the Apple world. The decision hinges mostly on how much you value privacy and lo
+- Alexa / Google Home: easiest, cloud-first, very broad device support
 - There are four big smart home platforms. Alexa and Google Home are easiest to set up but run through company clouds. Apple Home is more privacy-minded. Home Assistant takes the most effort but can keep control and data on your own hardware. Your choice mostly comes down to privacy versus convenience
 - Home Assistant: the most private and local; very broad device support via integrations; most setup effort
+- Amazon Alexa: easiest start, very broad voice device support, cloud-first
 - **Amazon Alexa:** Amazon\'s assistant (not Google\'s or Apple\'s), with very broad third-party device support. The generative AI version, Alexa+, runs in the cloud; in the US it is [included with Prime, or $19.99 a month without](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-pri
 - **Google Home:** Google\'s platform, now built around the [Gemini for Home voice assistant](https://support.google.com/googlehome/answer/16618650) (early access, country by country). Basic features are free; Google Home Premium costs [$10 or $20 a month](https://store.google.com/us/product/google_ho
 - **Apple Home:** Apple\'s platform, run through a home hub (HomePod, Apple TV or the HomeView display). [HomeView costs $299 and is not sold in the European Union](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/), because Siri AI is not available in iOS there.
@@ -53,8 +56,11 @@
 - [Home Assistant: voice control](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant: 2026.12.2 security update](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- اختر Home Assistant للخصوصية والتحكم المحلي الكامل، واختر Amazon Alexa أو Google Home للإعداد السحابي الأسهل ودعم صوتي واسع جدًا، واختر Apple Home إذا أردت توازنًا بين الخصوصية والبساطة ضمن عالم Apple. يعتمد القرار في الغالب على مدى تقديرك للخصوصية والتحكم المحلي مقارنةً بسهولة التوصيل والتشغيل.
+- Alexa / Google Home: الأسهل، سحابة أولًا، دعم واسع جدًا للأجهزة
 - توجد أربع منصات كبرى للمنزل الذكي. Alexa وGoogle Home الأسهل في الإعداد لكنهما تعملان عبر سحب الشركات. Apple Home أكثر اهتمامًا بالخصوصية. Home Assistant يتطلب أكبر جهد لكنه يتيح إبقاء التحكم والبيانات على أجهزتك. يختزل اختيارك في الغالب إلى الخصوصية في مقابل الراحة.
 - Home Assistant: الأكثر خصوصية ومحلية، ودعم واسع جدًا للأجهزة عبر التكاملات، وأكبر جهد في الإعداد
+- Amazon Alexa: أسهل بداية، دعم واسع جدًا للأجهزة الصوتية، سحابة أولًا
 - **Amazon Alexa:** مساعد أمازون (وليس تابعًا لـ Google أو Apple)، مع دعم واسع جدًا لأجهزة الأطراف الثالثة. النسخة التوليدية Alexa+ تعمل في السحابة، وفي الولايات المتحدة [تأتي ضمن Prime دون رسوم إضافية أو بسعر $19.99 شهريًا بدونه](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prim
 - **Google Home:** منصة Google التي تقوم الآن على [المساعد الصوتي Gemini for Home](https://support.google.com/googlehome/answer/16618650) (وصول مبكر على مراحل حسب البلد). الميزات الأساسية مجانية، ويكلف Google Home Premium في الولايات المتحدة [$10 أو $20 شهريًا](https://store.google.com/us/product/goog
 - **Apple Home:** منصة Apple وتعمل عبر مركز منزلي (HomePod أو Apple TV أو شاشة HomeView). [يبلغ سعر HomeView $299 ولا يُباع في الاتحاد الأوروبي](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)، ولا ترد دول الخليج في قائمة دول البيع.
@@ -105,8 +111,11 @@
 - [Home Assistant: التحكم الصوتي](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant: تحديث الأمان 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- Wählen Sie Home Assistant für Datenschutz und volle lokale Steuerung, Amazon Alexa oder Google Home für die einfachste Cloud-zuerst-Einrichtung und sehr breite Sprachunterstützung, und Apple Home, wenn Sie innerhalb der Apple-Welt eine Balance aus Datenschutz und Einfachheit wollen. Die Entscheidung
+- Alexa / Google Home: am einfachsten, Cloud-zuerst, sehr breite Geräteunterstützung
 - Es gibt vier große Smart-Home-Plattformen. Alexa und Google Home sind am einfachsten einzurichten, laufen aber über Firmen-Clouds. Apple Home ist stärker datenschutzbewusst. Home Assistant erfordert den meisten Aufwand, kann aber Steuerung und Daten auf eigener Hardware halten. Ihre Wahl läuft meist
 - Home Assistant: am privatesten und lokalsten; sehr breite Geräteunterstützung über Integrationen; höchster Einrichtungsaufwand
+- Amazon Alexa: einfachster Start, sehr breite Sprachgeräteunterstützung, Cloud-zuerst
 - **Amazon Alexa:** der Assistent von Amazon (nicht von Google oder Apple), mit sehr breiter Unterstützung für Drittgeräte. Die generative Version Alexa+ läuft in der Cloud; nach der Early-Access-Phase kostet sie ohne Prime [22,99 € im Monat](https://www.aboutamazon.com/news/devices/alexa-plus-interna
 - **Google Home:** Googles Plattform, inzwischen rund um den [Sprachassistenten Gemini for Home](https://support.google.com/googlehome/answer/16618650) aufgebaut (Early Access, Land für Land). Grundfunktionen sind kostenlos; Google Home Premium kostet [10 € oder 18 € im Monat](https://store.google.com
 - **Apple Home:** Apples Plattform mit Steuerzentrale (HomePod, Apple TV oder dem Display HomeView). [HomeView wird in der Europäischen Union nicht verkauft](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/), weil Siri AI dort unter iOS nicht verfügbar ist; in den USA kostet es 2
@@ -159,8 +168,11 @@
 - [Home Assistant: Sprachsteuerung](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant: Sicherheitsupdate 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- Elige Home Assistant por privacidad y control local total, Amazon Alexa o Google Home por la configuración nube-primero más fácil y un soporte de voz muy amplio, y Apple Home si quieres un equilibrio de privacidad y simplicidad dentro del mundo Apple. La decisión depende sobre todo de cuánto valoras
+- Alexa / Google Home: los más fáciles, nube-primero, compatibilidad muy amplia
 - Hay cuatro grandes plataformas de smart home. Alexa y Google Home son las más fáciles de configurar pero funcionan por las nubes de las empresas. Apple Home es más consciente de la privacidad. Home Assistant requiere más esfuerzo pero puede mantener el control y los datos en tu propio hardware. Tu e
 - Home Assistant: la más privada y local; compatibilidad muy amplia mediante integraciones; la que más configuración exige
+- Amazon Alexa: inicio más fácil, compatibilidad de voz muy amplia, nube-primero
 - **Amazon Alexa:** el asistente de Amazon (no de Google ni de Apple), con compatibilidad muy amplia con dispositivos de terceros. La versión generativa Alexa+ funciona en la nube; tras el acceso anticipado cuesta [22,99 € al mes sin Prime en España](https://www.aboutamazon.com/news/devices/alexa-plus
 - **Google Home:** la plataforma de Google, ahora basada en el [asistente de voz Gemini for Home](https://support.google.com/googlehome/answer/16618650) (acceso anticipado, país por país). Las funciones básicas son gratis; Google Home Premium cuesta [10 € o 18 € al mes](https://store.google.com/es/pro
 - **Apple Home:** la plataforma de Apple, con un centro de control (HomePod, Apple TV o la pantalla HomeView). [HomeView no se vende en la Unión Europea](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/) porque Siri AI no está disponible allí en iOS; en EE. UU. cuesta 299 $.
@@ -217,8 +229,11 @@
 - [Home Assistant: control por voz](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant: actualización de seguridad 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- 프라이버시와 완전한 로컬 제어를 원한다면 Home Assistant를, 가장 쉬운 클라우드 우선 설정과 매우 넓은 음성 지원을 원한다면 Amazon Alexa 또는 Google Home을, Apple 생태계 안에서 프라이버시와 단순성의 균형을 원한다면 Apple Home을 선택하십시오. 선택은 주로 프라이버시·로컬 제어와 플러그-앤-플레이 편의성 중 어느 것을 더 중시하느냐에 달려 있습니다.
+- Alexa / Google Home: 가장 쉬움, 클라우드 우선, 매우 넓은 호환성
 - 4대 스마트홈 플랫폼이 있습니다. Alexa와 Google Home은 설정이 가장 쉽지만 기업 클라우드를 통해 작동합니다. Apple Home은 프라이버시를 더 의식합니다. Home Assistant는 더 많은 노력이 필요하지만 제어와 데이터를 자체 하드웨어에 둘 수 있습니다. 선택은 거의 항상 프라이버시 대 편의성으로 귀결됩니다.
 - Home Assistant: 가장 사적이고 로컬 중심이며, 통합 기능으로 기기 지원이 매우 넓지만 설정 노력이 가장 큽니다
+- Amazon Alexa: 시작 가장 쉬움, 음성 호환성 매우 넓음, 클라우드 우선
 - **Amazon Alexa:** Amazon의 어시스턴트이며(Google이나 Apple의 것이 아닙니다) 타사 기기 지원이 매우 넓습니다. 생성형 AI 버전인 Alexa+는 클라우드에서 실행되며, 미국에서는 [Prime에 추가 비용 없이 포함되고 비회원은 월 $19.99](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)입니다.
 - **Google Home:** Google의 플랫폼으로, 이제 [음성 어시스턴트 Gemini for Home](https://support.google.com/googlehome/answer/16618650)이 중심입니다(국가별 얼리 액세스, 한국도 추가 대상에 포함). 기본 기능은 무료이며 미국에서 Google Home Premium은 [월 $10 또는 $20](https://store.google.com/us/product/google_home_premium?hl=en-US)입니다.
 - **Apple Home:** Apple의 플랫폼으로 홈 허브(HomePod, Apple TV 또는 화면형 HomeView)를 사용합니다. [HomeView는 $299이며 유럽연합에서는 판매되지 않습니다](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/). 한국은 판매 국가 목록에 없습니다.
@@ -264,8 +279,11 @@
 - [Home Assistant: 음성 제어](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant: 2026.12.2 보안 업데이트](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- Choisissez Home Assistant pour la confidentialité et le contrôle local total, Amazon Alexa ou Google Home pour la configuration cloud d\'abord la plus facile et une prise en charge vocale très large, et Apple Home si vous voulez un équilibre entre confidentialité et simplicité dans l\'univers Apple.
+- Alexa / Google Home : les plus faciles, cloud d\'abord, prise en charge très large
 - Il existe quatre grandes plateformes de maison connectée. Alexa et Google Home sont les plus faciles à configurer mais passent par les clouds des entreprises. Apple Home est plus soucieux de la confidentialité. Home Assistant demande le plus d\'effort mais peut garder le contrôle et les données sur 
 - Home Assistant : le plus privé et local ; très large prise en charge via les intégrations ; le plus d\'efforts d\'installation
+- Amazon Alexa : démarrage le plus facile, prise en charge vocale très large, cloud d\'abord
 - **Amazon Alexa :** l\'assistant d\'Amazon (ni de Google ni d\'Apple), avec une très large prise en charge d\'appareils tiers. La version générative Alexa+ fonctionne dans le cloud ; après l\'accès anticipé, elle coûte [22,99 € par mois sans Prime](https://www.aboutamazon.com/news/devices/alexa-plus-
 - **Google Home :** la plateforme de Google, désormais construite autour de [l\'assistant vocal Gemini for Home](https://support.google.com/googlehome/answer/16618650) (accès anticipé, pays par pays). Les fonctions de base sont gratuites ; Google Home Premium coûte [10 € ou 18 € par mois](https://stor
 - **Apple Home :** la plateforme d\'Apple, pilotée par un concentrateur (HomePod, Apple TV ou l\'écran HomeView). [HomeView n\'est pas vendu dans l\'Union européenne](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/), Siri AI n\'y étant pas disponible sur iOS ; aux États-Unis, il
@@ -327,8 +345,11 @@
 - [Home Assistant : commande vocale](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant : mise à jour de sécurité 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- プライバシーと完全なローカル制御なら Home Assistant、最も簡単なクラウド優先のセットアップと非常に広い音声対応なら Amazon Alexa か Google Home、Apple の世界でプライバシーと手軽さのバランスを求めるなら Apple Home を選びましょう。判断は主に、利便性に対してプライバシーとローカル制御をどれだけ重視するかで決まります。
+- Alexa / Google Home：最も簡単、クラウド優先、機器対応が非常に広い
 - 主要なスマートホームプラットフォームは4つあります。Alexa と Google Home は最も設定が簡単ですが企業のクラウド経由で動きます。Apple Home はよりプライバシーに配慮しています。Home Assistant は最も手間がかかりますが、制御とデータを自分の機器にとどめることができます。選択はたいていプライバシー対利便性に行き着きます。
 - Home Assistant：最もプライベートでローカル。統合機能による対応機器は非常に幅広い。設定の手間は最大
+- Amazon Alexa：最も簡単な開始、非常に広い音声機器対応、クラウド優先
 - **Amazon Alexa：** Amazonのアシスタントです（GoogleやAppleのものではありません）。サードパーティ機器への対応が非常に幅広いです。生成AI版のAlexa+はクラウドで動作し、早期アクセス終了後は[プライムに追加料金なしで含まれ、非会員は月額¥3,000](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)です。
 - **Google Home：** Googleのプラットフォームで、[音声アシスタントGemini for Home](https://support.google.com/googlehome/answer/16618650)（国ごとの早期アクセス）が中心になりました。基本機能は無料で、Google Home Premiumは[月額¥1,000または¥2,000](https://store.google.com/jp/product/google_home_premium?hl=ja)です。
 - **Apple Home：** Appleのプラットフォームで、ホームハブ（HomePod、Apple TV、ディスプレイ型のHomeView）を使います。[HomeViewは米国で$299、EUでは販売されていません](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)。日本は販売国の一覧に含まれていません。
@@ -370,8 +391,11 @@
 - [Home Assistant：音声操作](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant：2026.12.2セキュリティ更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- Escolha o Home Assistant por privacidade e controle local total, a Amazon Alexa ou o Google Home pela configuração nuvem-primeiro mais fácil e o suporte de voz muito amplo, e o Apple Home se você quer um equilíbrio de privacidade e simplicidade dentro do mundo Apple. A decisão depende sobretudo de q
+- Alexa / Google Home: os mais fáceis, nuvem-primeiro, suporte muito amplo
 - Há quatro grandes plataformas de casa inteligente. Alexa e Google Home são as mais fáceis de configurar, mas funcionam pelas nuvens das empresas. O Apple Home é mais atento à privacidade. O Home Assistant exige mais esforço, mas pode manter o controle e os dados no seu hardware. Sua escolha quase se
 - Home Assistant: a mais privada e local; suporte muito amplo por meio de integrações; maior esforço de configuração
+- Amazon Alexa: começo mais fácil, suporte de voz muito amplo, nuvem-primeiro
 - **Amazon Alexa:** a assistente da Amazon (não do Google nem da Apple), com suporte muito amplo a aparelhos de terceiros. A versão generativa Alexa+ roda na nuvem; depois do acesso antecipado, sem Prime ela custa [R$ 99,90 por mês](https://www.aboutamazon.com/news/devices/alexa-plus-international-lau
 - **Google Home:** a plataforma do Google, agora baseada no [assistente de voz Gemini for Home](https://support.google.com/googlehome/answer/16618650) (acesso antecipado, país por país; o Brasil está entre os mercados adicionados). Os recursos básicos são gratuitos; nos EUA, o Google Home Premium cust
 - **Apple Home:** a plataforma da Apple, com uma central (HomePod, Apple TV ou a tela HomeView). [O HomeView custa US$ 299 nos EUA e não é vendido na União Europeia](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/); o Brasil não está na lista de países de venda.
@@ -429,8 +453,11 @@
 - [Home Assistant: controle por voz](https://www.home-assistant.io/voice_control/)
 - [Home Assistant Green](https://www.home-assistant.io/green/)
 - [Home Assistant: atualização de segurança 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- 要隐私和完全的本地控制，选 Home Assistant；要最简单的云端优先配置和很广的语音支持，选 Amazon Alexa 或 Google Home；若想在 Apple 世界里兼顾隐私与简便，选 Apple Home。决策主要取决于你在多大程度上看重隐私与本地控制，而非即插即用的便利。
+- Alexa / Google Home：最简单、云端优先、设备支持很广
 - 主要的智能家居平台有四个。Alexa 和 Google Home 最易配置，但要经过企业云端。Apple Home 更注重隐私。Home Assistant 投入最大，但可以把控制和数据保留在自己的硬件上。你的选择多半归结为隐私对便利。
 - Home Assistant：最私密、最本地化；通过集成支持的设备非常广泛；设置工作量最大
+- Amazon Alexa：上手最易、语音设备支持很广、云端优先
 - **Amazon Alexa：** 亚马逊的助手（不属于谷歌或苹果），对第三方设备的支持非常广泛。生成式 AI 版本 Alexa+ 在云端运行；在美国，[Prime 会员免额外费用，非会员每月 $19.99](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)。
 - **Google Home：** 谷歌的平台，现以[语音助手 Gemini for Home](https://support.google.com/googlehome/answer/16618650)为核心（按国家逐步开放抢先体验）。基础功能免费；在美国，Google Home Premium 每月 [$10 或 $20](https://store.google.com/us/product/google_home_premium?hl=en-US)。
 - **Apple Home：** 苹果的平台，需要家居中枢（HomePod、Apple TV 或带屏幕的 HomeView）。[HomeView 售价 $299，未在欧盟销售](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)，中国大陆也不在销售国家名单中。

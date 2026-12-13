@@ -35,10 +35,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Which smart home ecosystem should I choose?',
         answer:
-          'Choose Home Assistant for privacy and full local control, Amazon Alexa or Google Home for the easiest cloud-first setup and widest voice support, and Apple Home if you want a balance of privacy and simplicity within the Apple world. The decision hinges mostly on how much you value privacy and local control versus plug-and-play convenience.',
+          'Choose Home Assistant for privacy and full local control, Amazon Alexa or Google Home for the easiest cloud-first setup and very broad voice support, and Apple Home if you want a balance of privacy and simplicity within the Apple world. The decision hinges mostly on how much you value privacy and local control versus plug-and-play convenience.',
         bullets: [
           'Home Assistant: most private, fully local, most effort',
-          'Alexa / Google Home: easiest, cloud-first, widest device support',
+          'Alexa / Google Home: easiest, cloud-first, very broad device support',
           'Apple Home: privacy-leaning, some local control',
           'Privacy and local control are the deciding factors',
           'You can bridge several ecosystems through Home Assistant',
@@ -70,7 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant: the most private and local; very broad device support via integrations; most setup effort',
-          'Amazon Alexa: easiest start, widest voice device support, cloud-first',
+          'Amazon Alexa: easiest start, very broad voice device support, cloud-first',
           'Google Home: strong voice and broad support, cloud-first',
           'Apple Home: privacy-leaning with some local control, smaller device range',
           'Privacy and local control are the decisive differences, not features',
@@ -274,10 +274,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'أي منظومة منزل ذكي يجب أن أختار؟',
         answer:
-          'اختر Home Assistant للخصوصية والتحكم المحلي الكامل، واختر Amazon Alexa أو Google Home للإعداد السحابي الأسهل والدعم الصوتي الأوسع، واختر Apple Home إذا أردت توازنًا بين الخصوصية والبساطة ضمن عالم Apple. يعتمد القرار في الغالب على مدى تقديرك للخصوصية والتحكم المحلي مقارنةً بسهولة التوصيل والتشغيل.',
+          'اختر Home Assistant للخصوصية والتحكم المحلي الكامل، واختر Amazon Alexa أو Google Home للإعداد السحابي الأسهل ودعم صوتي واسع جدًا، واختر Apple Home إذا أردت توازنًا بين الخصوصية والبساطة ضمن عالم Apple. يعتمد القرار في الغالب على مدى تقديرك للخصوصية والتحكم المحلي مقارنةً بسهولة التوصيل والتشغيل.',
         bullets: [
           'Home Assistant: الأكثر خصوصية، محلي بالكامل، الأكثر جهدًا',
-          'Alexa / Google Home: الأسهل، سحابة أولًا، أوسع دعم للأجهزة',
+          'Alexa / Google Home: الأسهل، سحابة أولًا، دعم واسع جدًا للأجهزة',
           'Apple Home: يميل للخصوصية، مع بعض التحكم المحلي',
           'الخصوصية والتحكم المحلي هما العاملان الحاسمان',
           'يمكن لـ Home Assistant ربط عدة منظومات عبر جسر تكامل',
@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant: الأكثر خصوصية ومحلية، ودعم واسع جدًا للأجهزة عبر التكاملات، وأكبر جهد في الإعداد',
-          'Amazon Alexa: أسهل بداية، أوسع دعم للأجهزة الصوتية، سحابة أولًا',
+          'Amazon Alexa: أسهل بداية، دعم واسع جدًا للأجهزة الصوتية، سحابة أولًا',
           'Google Home: صوت قوي ودعم واسع، سحابة أولًا',
           'Apple Home: يميل للخصوصية مع بعض التحكم المحلي، نطاق أجهزة أضيق',
           'الخصوصية والتحكم المحلي هما الفوارق الحاسمة، لا الميزات',
@@ -513,10 +513,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Welches Smart-Home-Ökosystem soll ich wählen?',
         answer:
-          'Wählen Sie Home Assistant für Datenschutz und volle lokale Steuerung, Amazon Alexa oder Google Home für die einfachste Cloud-zuerst-Einrichtung und breiteste Sprachunterstützung, und Apple Home, wenn Sie innerhalb der Apple-Welt eine Balance aus Datenschutz und Einfachheit wollen. Die Entscheidung hängt vor allem davon ab, wie sehr Sie Datenschutz und lokale Steuerung gegenüber Plug-and-Play-Komfort schätzen.',
+          'Wählen Sie Home Assistant für Datenschutz und volle lokale Steuerung, Amazon Alexa oder Google Home für die einfachste Cloud-zuerst-Einrichtung und sehr breite Sprachunterstützung, und Apple Home, wenn Sie innerhalb der Apple-Welt eine Balance aus Datenschutz und Einfachheit wollen. Die Entscheidung hängt vor allem davon ab, wie sehr Sie Datenschutz und lokale Steuerung gegenüber Plug-and-Play-Komfort schätzen.',
         bullets: [
           'Home Assistant: am privatesten, vollständig lokal, höchster Aufwand',
-          'Alexa / Google Home: am einfachsten, Cloud-zuerst, breiteste Geräteunterstützung',
+          'Alexa / Google Home: am einfachsten, Cloud-zuerst, sehr breite Geräteunterstützung',
           'Apple Home: datenschutzorientiert, etwas lokale Steuerung',
           'Datenschutz und lokale Steuerung sind die entscheidenden Faktoren',
           'Home Assistant kann mehrere Ökosysteme über eine Brücke einbinden',
@@ -548,7 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant: am privatesten und lokalsten; sehr breite Geräteunterstützung über Integrationen; höchster Einrichtungsaufwand',
-          'Amazon Alexa: einfachster Start, breiteste Sprachgeräteunterstützung, Cloud-zuerst',
+          'Amazon Alexa: einfachster Start, sehr breite Sprachgeräteunterstützung, Cloud-zuerst',
           'Google Home: starke Sprachsteuerung und breite Unterstützung, Cloud-zuerst',
           'Apple Home: datenschutzorientiert mit etwas lokaler Steuerung, kleinere Geräteauswahl',
           'Datenschutz und lokale Steuerung sind die entscheidenden Unterschiede, nicht die Funktionen',
@@ -751,10 +751,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Qué ecosistema de smart home debería elegir?',
         answer:
-          'Elige Home Assistant por privacidad y control local total, Amazon Alexa o Google Home por la configuración nube-primero más fácil y el soporte de voz más amplio, y Apple Home si quieres un equilibrio de privacidad y simplicidad dentro del mundo Apple. La decisión depende sobre todo de cuánto valoras la privacidad y el control local frente a la comodidad plug-and-play.',
+          'Elige Home Assistant por privacidad y control local total, Amazon Alexa o Google Home por la configuración nube-primero más fácil y un soporte de voz muy amplio, y Apple Home si quieres un equilibrio de privacidad y simplicidad dentro del mundo Apple. La decisión depende sobre todo de cuánto valoras la privacidad y el control local frente a la comodidad plug-and-play.',
         bullets: [
           'Home Assistant: el más privado, totalmente local, más esfuerzo',
-          'Alexa / Google Home: los más fáciles, nube-primero, mayor compatibilidad',
+          'Alexa / Google Home: los más fáciles, nube-primero, compatibilidad muy amplia',
           'Apple Home: orientado a la privacidad, algo de control local',
           'La privacidad y el control local son los factores decisivos',
           'Home Assistant puede unir varios ecosistemas mediante puente',
@@ -786,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant: la más privada y local; compatibilidad muy amplia mediante integraciones; la que más configuración exige',
-          'Amazon Alexa: inicio más fácil, mayor compatibilidad de voz, nube-primero',
+          'Amazon Alexa: inicio más fácil, compatibilidad de voz muy amplia, nube-primero',
           'Google Home: voz potente y amplio soporte, nube-primero',
           'Apple Home: orientado a la privacidad con algo de control local, menor gama de dispositivos',
           'La privacidad y el control local son las diferencias decisivas, no las funciones',
@@ -989,10 +989,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '어떤 스마트홈 에코시스템을 선택해야 합니까?',
         answer:
-          '프라이버시와 완전한 로컬 제어를 원한다면 Home Assistant를, 가장 쉬운 클라우드 우선 설정과 가장 넓은 음성 지원을 원한다면 Amazon Alexa 또는 Google Home을, Apple 생태계 안에서 프라이버시와 단순성의 균형을 원한다면 Apple Home을 선택하십시오. 선택은 주로 프라이버시·로컬 제어와 플러그-앤-플레이 편의성 중 어느 것을 더 중시하느냐에 달려 있습니다.',
+          '프라이버시와 완전한 로컬 제어를 원한다면 Home Assistant를, 가장 쉬운 클라우드 우선 설정과 매우 넓은 음성 지원을 원한다면 Amazon Alexa 또는 Google Home을, Apple 생태계 안에서 프라이버시와 단순성의 균형을 원한다면 Apple Home을 선택하십시오. 선택은 주로 프라이버시·로컬 제어와 플러그-앤-플레이 편의성 중 어느 것을 더 중시하느냐에 달려 있습니다.',
         bullets: [
           'Home Assistant: 가장 프라이빗, 완전 로컬, 더 많은 노력 필요',
-          'Alexa / Google Home: 가장 쉬움, 클라우드 우선, 더 높은 호환성',
+          'Alexa / Google Home: 가장 쉬움, 클라우드 우선, 매우 넓은 호환성',
           'Apple Home: 프라이버시 지향, 일부 로컬 제어',
           '프라이버시와 로컬 제어가 결정적 요소입니다',
           'Home Assistant는 브리징으로 여러 에코시스템을 통합할 수 있습니다',
@@ -1024,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant: 가장 사적이고 로컬 중심이며, 통합 기능으로 기기 지원이 매우 넓지만 설정 노력이 가장 큽니다',
-          'Amazon Alexa: 시작 가장 쉬움, 음성 호환성 최고, 클라우드 우선',
+          'Amazon Alexa: 시작 가장 쉬움, 음성 호환성 매우 넓음, 클라우드 우선',
           'Google Home: 강력한 음성과 넓은 지원, 클라우드 우선',
           'Apple Home: 프라이버시 지향, 일부 로컬 제어, 기기 범위 좁음',
           '프라이버시와 로컬 제어가 결정적 차이이며, 기능이 아닙니다',
@@ -1228,10 +1228,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Quel écosystème de maison connectée choisir ?',
         answer:
-          'Choisissez Home Assistant pour la confidentialité et le contrôle local total, Amazon Alexa ou Google Home pour la configuration cloud d\'abord la plus facile et la prise en charge vocale la plus large, et Apple Home si vous voulez un équilibre entre confidentialité et simplicité dans l\'univers Apple. La décision dépend surtout de l\'importance que vous accordez à la confidentialité et au contrôle local par rapport à la commodité prête à l\'emploi.',
+          'Choisissez Home Assistant pour la confidentialité et le contrôle local total, Amazon Alexa ou Google Home pour la configuration cloud d\'abord la plus facile et une prise en charge vocale très large, et Apple Home si vous voulez un équilibre entre confidentialité et simplicité dans l\'univers Apple. La décision dépend surtout de l\'importance que vous accordez à la confidentialité et au contrôle local par rapport à la commodité prête à l\'emploi.',
         bullets: [
           'Home Assistant : le plus privé, entièrement local, le plus d\'effort',
-          'Alexa / Google Home : les plus faciles, cloud d\'abord, prise en charge la plus large',
+          'Alexa / Google Home : les plus faciles, cloud d\'abord, prise en charge très large',
           'Apple Home : axé sur la confidentialité, un peu de contrôle local',
           'La confidentialité et le contrôle local sont les facteurs décisifs',
           'Home Assistant peut relier plusieurs écosystèmes via un pont',
@@ -1263,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant : le plus privé et local ; très large prise en charge via les intégrations ; le plus d\'efforts d\'installation',
-          'Amazon Alexa : démarrage le plus facile, la plus large prise en charge vocale, cloud d\'abord',
+          'Amazon Alexa : démarrage le plus facile, prise en charge vocale très large, cloud d\'abord',
           'Google Home : voix puissante et large prise en charge, cloud d\'abord',
           'Apple Home : axé sur la confidentialité avec un peu de contrôle local, gamme d\'appareils plus réduite',
           'La confidentialité et le contrôle local sont les différences décisives, pas les fonctionnalités',
@@ -1466,10 +1466,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'どのスマートホームエコシステムを選ぶべきですか？',
         answer:
-          'プライバシーと完全なローカル制御なら Home Assistant、最も簡単なクラウド優先のセットアップと最も広い音声対応なら Amazon Alexa か Google Home、Apple の世界でプライバシーと手軽さのバランスを求めるなら Apple Home を選びましょう。判断は主に、利便性に対してプライバシーとローカル制御をどれだけ重視するかで決まります。',
+          'プライバシーと完全なローカル制御なら Home Assistant、最も簡単なクラウド優先のセットアップと非常に広い音声対応なら Amazon Alexa か Google Home、Apple の世界でプライバシーと手軽さのバランスを求めるなら Apple Home を選びましょう。判断は主に、利便性に対してプライバシーとローカル制御をどれだけ重視するかで決まります。',
         bullets: [
           'Home Assistant：最もプライベート、完全ローカル、手間は最大',
-          'Alexa / Google Home：最も簡単、クラウド優先、機器対応が最も広い',
+          'Alexa / Google Home：最も簡単、クラウド優先、機器対応が非常に広い',
           'Apple Home：プライバシー寄りで一部ローカル制御',
           'プライバシーとローカル制御が決め手',
           'Home Assistant は複数のエコシステムを橋渡しできる',
@@ -1501,7 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant：最もプライベートでローカル。統合機能による対応機器は非常に幅広い。設定の手間は最大',
-          'Amazon Alexa：最も簡単な開始、最も広い音声機器対応、クラウド優先',
+          'Amazon Alexa：最も簡単な開始、非常に広い音声機器対応、クラウド優先',
           'Google Home：強力な音声と広い対応、クラウド優先',
           'Apple Home：プライバシー寄りで一部ローカル制御、機器の幅は狭め',
           'プライバシーとローカル制御が決定的な違いで、機能ではない',
@@ -1704,10 +1704,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Qual ecossistema de casa inteligente devo escolher?',
         answer:
-          'Escolha o Home Assistant por privacidade e controle local total, a Amazon Alexa ou o Google Home pela configuração nuvem-primeiro mais fácil e o suporte de voz mais amplo, e o Apple Home se você quer um equilíbrio de privacidade e simplicidade dentro do mundo Apple. A decisão depende sobretudo de quanto você valoriza privacidade e controle local frente à comodidade plug-and-play.',
+          'Escolha o Home Assistant por privacidade e controle local total, a Amazon Alexa ou o Google Home pela configuração nuvem-primeiro mais fácil e o suporte de voz muito amplo, e o Apple Home se você quer um equilíbrio de privacidade e simplicidade dentro do mundo Apple. A decisão depende sobretudo de quanto você valoriza privacidade e controle local frente à comodidade plug-and-play.',
         bullets: [
           'Home Assistant: o mais privado, totalmente local, mais esforço',
-          'Alexa / Google Home: os mais fáceis, nuvem-primeiro, maior suporte',
+          'Alexa / Google Home: os mais fáceis, nuvem-primeiro, suporte muito amplo',
           'Apple Home: voltado à privacidade, algum controle local',
           'Privacidade e controle local são os fatores decisivos',
           'O Home Assistant pode unir vários ecossistemas por ponte',
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant: a mais privada e local; suporte muito amplo por meio de integrações; maior esforço de configuração',
-          'Amazon Alexa: começo mais fácil, maior suporte de voz, nuvem-primeiro',
+          'Amazon Alexa: começo mais fácil, suporte de voz muito amplo, nuvem-primeiro',
           'Google Home: voz forte e amplo suporte, nuvem-primeiro',
           'Apple Home: voltado à privacidade com algum controle local, gama de dispositivos menor',
           'Privacidade e controle local são as diferenças decisivas, não os recursos',
@@ -1942,10 +1942,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '我该选择哪个智能家居生态系统？',
         answer:
-          '要隐私和完全的本地控制，选 Home Assistant；要最简单的云端优先配置和最广的语音支持，选 Amazon Alexa 或 Google Home；若想在 Apple 世界里兼顾隐私与简便，选 Apple Home。决策主要取决于你在多大程度上看重隐私与本地控制，而非即插即用的便利。',
+          '要隐私和完全的本地控制，选 Home Assistant；要最简单的云端优先配置和很广的语音支持，选 Amazon Alexa 或 Google Home；若想在 Apple 世界里兼顾隐私与简便，选 Apple Home。决策主要取决于你在多大程度上看重隐私与本地控制，而非即插即用的便利。',
         bullets: [
           'Home Assistant：最私密、完全本地、投入最大',
-          'Alexa / Google Home：最简单、云端优先、设备支持最广',
+          'Alexa / Google Home：最简单、云端优先、设备支持很广',
           'Apple Home：偏重隐私，带部分本地控制',
           '隐私与本地控制是决定性因素',
           'Home Assistant 可桥接多个生态系统',
@@ -1977,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant：最私密、最本地化；通过集成支持的设备非常广泛；设置工作量最大',
-          'Amazon Alexa：上手最易、语音设备支持最广、云端优先',
+          'Amazon Alexa：上手最易、语音设备支持很广、云端优先',
           'Google Home：语音强大、支持广泛、云端优先',
           'Apple Home：偏重隐私并带部分本地控制，设备范围较窄',
           '隐私和本地控制是决定性差异，而非功能',
