@@ -1,0 +1,478 @@
+
+## 2026-12-13 (vs origin/main)
+- On Device AI ([ondevice-ai.app](${APP_SITE_URL})) is a free app by developer Zijie Deng for iPhone, iPad, Apple Silicon Mac, and Apple Vision Pro that runs AI models entirely on the device, using two local inference engines — [llama.cpp](https://github.com/ggml-org/llama.cpp) for GGUF models and MLX
+- **On Device AI is a free app for iPhone, iPad, Apple Silicon Mac, and Apple Vision Pro that runs AI models entirely on the device, giving you a choice of more than 200 downloadable open-weight models rather than a single bundled one.** It uses two local inference engines — [llama.cpp](https://github
+- Free to download; App Store lists Pro subscriptions ($3.99, $34.99) and lifetime Pro ($49.99, $99.99)
+- Also: voice transcription (speaker labels need Pro), Knowledge Libraries, Assistants, Teams and Flows, Scheduled Tasks, AI Browser
+- Runs on iPhone and iPad with A12 Bionic or later (iOS 18+), Apple Silicon Macs (macOS 15+), and Apple Vision Pro (visionOS 2.0+)
+- Also: voice transcription, Knowledge Libraries, Assistants, Teams and Flows, Scheduled Tasks, text-to-speech, AI Browser, native Vision Pro support
+- Requires A12 Bionic or later on iPhone and iPad, an Apple Silicon Mac, or an Apple Vision Pro
+- Custom models: imports compatible GGUF and MLX models from a link, a Hugging Face repository, or a local file
+- Current version: 1.55.0, released December 8, 2026 according to the App Store
+- A12+ iPhone/iPad / M1+ Mac / Vision Pro
+- Step 4: Optionally import a custom GGUF or MLX model if the built-in library does not cover your need
+- Sizing: the developer's guide suggests compact 3B–4B models for 6–8 GB iPhones and names 16 GB or more on a Mac for larger models
+- The developer's getting-started guide recommends an iPhone 14 or later with 6 GB or more of RAM. Actual performance depends on the model's size relative to your device's memory, so check a model's listed size before downloading it.
+- Voice transcription: records meetings and audio on-device; speaker diarization and audio import require Pro
+- Assistants, Teams and Flows: build reusable assistants, combine specialist experts, and chain steps (the free tier allows 1 Flow)
+- On-device text-to-speech: Apple Voices are free, Kokoro includes 10 free uses a month, and further neural engines require Pro
+- Scheduled Tasks: run a prompt daily, weekly or on an interval; tasks that use Pro tools need Pro
+- AI Browser: manual browsing is free, while the Ask AI modes (Read, Assist, Act) require Pro
+- A12 Bionic or later, iOS 18+ — [get it on the App Store](${APP_STORE_URL})
+- A12 Bionic or later, iPadOS 18+ — [get it on the App Store](${APP_STORE_URL})
+- M1 or later, macOS 15+ — [get it on the App Store](${APP_STORE_URL})
+- The App Store sets the minimum (A12 Bionic on iPhone and iPad). The developer recommends an iPhone 14 or later with 6 GB or more of RAM. There is no Android or Windows release — the [Local LLM Software Directory](/directory) lists apps for those platforms.
+- **On Device AI is free to download, and optional Pro purchases unlock more features.** The [App Store listing](${APP_STORE_URL}) lists a Pro Member Subscription at $3.99 and at $34.99, and a Lifetime Pro Member purchase at $49.99 and at $99.99 (US store, checked against the listing for this review).
+- 1 library, up to 5 documents
+- Speaker labels, audio import
+- Up Next queue and RSS feeds
+- Free tier: local model chat, manual browsing, standalone AI Search and Apple Voices; no account required
+- Pro purchases: the developer's guides set out which features are free and which need Pro — the table above shows the main limits
+- Cloud and server connections: optional, with your own key or server; 20 built-in providers, including OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter, Ollama and LM Studio. Any provider costs are billed separately
+- Prices and limits can change between app updates and differ by country. Check the current App Store listing before buying.
+- The App Store privacy section shows \"Data Not Collected\", a developer declaration that Apple says it has not verified
+- If you opt in to a cloud model, web search, a remote MCP server or a messaging integration, the related prompts, queries or messages go to that service
+- You use an iPhone or iPad with A12 or later, an Apple Silicon Mac, or a Vision Pro and want to choose from many local models
+- Your device is below the App Store minimum (an iPhone or iPad older than A12, an Intel Mac, or software older than iOS 18 or macOS 15)
+- You need speaker labels, audio import or the Ask AI browser modes without paying — those require Pro
+- **[Enclave AI](/power-local-llm/enclave-ai-review-2026)** — an iPhone/iPad/Mac app from a different independent developer, free to download with a paid Pro tier, offering downloadable open-source models, personalized assistants, document chat, and Siri/Shortcuts automation; a closer peer to On Devic
+- It is free to download from the [App Store](${APP_STORE_URL}) and core local chat works without an account. The listing shows Pro subscriptions at $3.99 and $34.99 and lifetime Pro purchases at $49.99 and $99.99. Cloud providers are optional and billed separately.
+- Per the App Store: iPhone and iPad with an A12 Bionic chip or later (iOS or iPadOS 18+), Macs with M1 or later (macOS 15+), and Apple Vision Pro (visionOS 2.0+). The developer recommends an iPhone 14 or later with 6 GB or more of RAM. Android, Windows and Intel Macs are not supported.
+- Yes. Beyond the built-in library of 200+ models, it imports compatible GGUF and MLX models from a link, a Hugging Face repository, or a local file.
+- Yes. It transcribes speech on-device and reads text aloud. Apple Voices are free; speaker labels, audio import and most neural speech engines require Pro.
+- Is On Device AI available on a spatial computing headset?
+- Yes, on Apple Vision Pro. On Device AI is a native visionOS app and requires visionOS 2.0 or later. This review found no version for other headsets.
+- What does on-device AI mean?
+- On-device AI means the model runs on your own phone, tablet, computer or headset instead of on a provider's server. In On Device AI that applies to downloaded local models; optional cloud providers are processed remotely.
+- What data leaves the device with On Device AI?
+- According to the developer, local workflows send no analytics or telemetry. Data does go out when you download models, or when you opt in to a cloud model, web search, a remote MCP server or a messaging integration. PromptQuorum has not tested the network traffic.
+- Official App Store listing (App Store ID 6497060890): developer name, version, device requirements and in-app purchase prices.
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- On Device AI privacy policy
+- The developer's statement of what stays on the device and what goes to optional online services.
+- ${APP_SITE_URL}/docs/getting-started.html
+- The developer's getting-started and feature guides, including device recommendations and free versus Pro limits.
+- On Device AI ([ondevice-ai.app](${APP_SITE_URL})) ist eine kostenlose App von Entwickler Zijie Deng für iPhone, iPad, Apple-Silicon-Mac und Apple Vision Pro, die KI-Modelle vollständig auf dem Gerät ausführt — mit zwei lokalen Inferenz-Engines, [llama.cpp](https://github.com/ggml-org/llama.cpp) für 
+- Apple-Silicon-Mac (ab M1)
+- **On Device AI ist eine kostenlose App für iPhone, iPad, Apple-Silicon-Mac und Apple Vision Pro, die KI-Modelle vollständig auf dem Gerät ausführt und Ihnen die Wahl zwischen mehr als 200 herunterladbaren Open-Weight-Modellen lässt, statt eines einzigen fest eingebauten Modells.** Die App nutzt zwei
+- Kostenlos ladbar; im App Store: Pro-Abos (3,99 $, 34,99 $) und lebenslanges Pro (49,99 $, 99,99 $)
+- Außerdem: Transkription (Sprecherlabels nur mit Pro), Wissensbibliotheken, Assistenten, Teams und Flows, geplante Aufgaben, KI-Browser
+- Läuft auf iPhone und iPad ab A12 Bionic (iOS 18+), Apple-Silicon-Macs (macOS 15+) und Apple Vision Pro (visionOS 2.0+)
+- Außerdem: Transkription, Wissensbibliotheken, Assistenten, Teams und Flows, geplante Aufgaben, Text-zu-Sprache, KI-Browser, native Vision-Pro-Unterstützung
+- Erfordert iPhone oder iPad ab A12 Bionic, einen Apple-Silicon-Mac oder eine Apple Vision Pro
+- Eigene Modelle: Import kompatibler GGUF- und MLX-Modelle per Link, aus einem Hugging-Face-Repository oder aus einer lokalen Datei
+- Aktuelle Version: 1.55.0, laut App Store am 8. Dezember 2026 veröffentlicht
+- iPhone/iPad ab A12 / Mac ab M1 / Vision Pro
+- Schritt 4: Optional ein eigenes GGUF- oder MLX-Modell importieren, falls die eingebaute Bibliothek Ihren Bedarf nicht abdeckt
+- Modellgröße: Die Anleitung des Entwicklers nennt kompakte 3B–4B-Modelle für iPhones mit 6–8 GB und ab 16 GB am Mac für größere Modelle
+- Die Einstiegsanleitung des Entwicklers empfiehlt ein iPhone 14 oder neuer mit mindestens 6 GB Arbeitsspeicher. Die tatsächliche Leistung hängt von der Modellgröße im Verhältnis zum Gerätespeicher ab — prüfen Sie die angegebene Größe vor dem Download.
+- Sprachtranskription: nimmt Besprechungen und Audio auf dem Gerät auf; Sprechertrennung und Audio-Import erfordern Pro
+- Assistenten, Teams und Flows: wiederverwendbare Assistenten anlegen, Fachexperten kombinieren, Schritte verketten (kostenlos: 1 Flow)
+- Text-zu-Sprache auf dem Gerät: Apple-Stimmen sind kostenlos, Kokoro bietet 10 Gratisnutzungen im Monat, weitere neuronale Engines erfordern Pro
+- Geplante Aufgaben: einen Prompt täglich, wöchentlich oder im Intervall ausführen; Aufgaben mit Pro-Werkzeugen erfordern Pro
+- KI-Browser: manuelles Surfen ist kostenlos, die Ask-AI-Modi (Read, Assist, Act) erfordern Pro
+- A12 Bionic oder neuer, iOS 18+ — [im App Store holen](${APP_STORE_URL})
+- A12 Bionic oder neuer, iPadOS 18+ — [im App Store holen](${APP_STORE_URL})
+- M1 oder neuer, macOS 15+ — [im App Store holen](${APP_STORE_URL})
+- Das Minimum setzt der App Store (A12 Bionic bei iPhone und iPad). Der Entwickler empfiehlt ein iPhone 14 oder neuer mit mindestens 6 GB Arbeitsspeicher. Es gibt keine Android- oder Windows-Version — das [Local LLM Software Directory](/de/directory) führt Apps für diese Plattformen.
+- **On Device AI ist kostenlos ladbar, optionale Pro-Käufe schalten weitere Funktionen frei.** Der [App-Store-Eintrag](${APP_STORE_URL}) nennt ein Pro-Abo für 3,99 $ und für 34,99 $ sowie einen lebenslangen Pro-Kauf für 49,99 $ und für 99,99 $ (US-Store, für diese Review am Eintrag geprüft). Laut den 
+- 1 Bibliothek, bis 5 Dokumente
+- Sprecherlabels, Audio-Import
+- Websuche als Tool im Chat
+- Up-Next-Liste und RSS-Feeds
+- 5 offene Einträge, 3 Feeds
+- Kostenlose Stufe: Chat mit lokalen Modellen, manuelles Surfen, eigenständige KI-Suche und Apple-Stimmen; kein Konto nötig
+- Pro-Käufe: Die Anleitungen des Entwicklers legen fest, was kostenlos ist und was Pro braucht — die Tabelle zeigt die wichtigsten Grenzen
+- Cloud- und Server-Verbindungen: optional, mit eigenem Schlüssel oder Server; 20 eingebaute Anbieter, darunter OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter, Ollama und LM Studio. Anbieterkosten werden separat berechnet
+- Preise und Grenzen können sich mit App-Updates ändern und unterscheiden sich je nach Land. Prüfen Sie vor dem Kauf den aktuellen App-Store-Eintrag.
+- Die Datenschutzangabe im App Store lautet „Data Not Collected“ — eine Entwicklerangabe, die Apple nach eigenem Hinweis nicht geprüft hat
+- Wenn Sie ein Cloud-Modell, die Websuche, einen externen MCP-Server oder eine Messenger-Anbindung aktivieren, gehen die zugehörigen Prompts, Suchanfragen oder Nachrichten an diesen Dienst
+- ein iPhone oder iPad ab A12, einen Apple-Silicon-Mac oder eine Vision Pro nutzen und aus vielen lokalen Modellen wählen möchten
+- ein Gerät unterhalb des App-Store-Minimums besitzen (iPhone oder iPad älter als A12, Intel-Mac oder Software älter als iOS 18 bzw. macOS 15)
+- Sprecherlabels, Audio-Import oder die Ask-AI-Browsermodi ohne Bezahlung brauchen — diese erfordern Pro
+- **[Enclave AI](/de/power-local-llm/enclave-ai-review-2026)** — eine iPhone-/iPad-/Mac-App eines anderen unabhängigen Entwicklers, kostenlos ladbar mit kostenpflichtiger Pro-Stufe, mit herunterladbaren Open-Source-Modellen, personalisierten Assistenten, Dokumenten-Chat und Siri-/Kurzbefehle-Automatis
+- Die App ist im [App Store](${APP_STORE_URL}) kostenlos ladbar, der zentrale lokale Chat läuft ohne Konto. Der Eintrag nennt Pro-Abos für 3,99 $ und 34,99 $ sowie lebenslange Pro-Käufe für 49,99 $ und 99,99 $. Cloud-Anbieter sind optional und werden separat berechnet.
+- Laut App Store: iPhone und iPad ab A12 Bionic (iOS bzw. iPadOS 18+), Macs ab M1 (macOS 15+) und Apple Vision Pro (visionOS 2.0+). Der Entwickler empfiehlt ein iPhone 14 oder neuer mit mindestens 6 GB Arbeitsspeicher. Android, Windows und Intel-Macs werden nicht unterstützt.
+- Ja. Zusätzlich zur eingebauten Bibliothek mit 200+ Modellen importiert die App kompatible GGUF- und MLX-Modelle per Link, aus einem Hugging-Face-Repository oder aus einer lokalen Datei.
+- Ja. Die App transkribiert Sprache auf dem Gerät und liest Text vor. Apple-Stimmen sind kostenlos; Sprecherlabels, Audio-Import und die meisten neuronalen Sprach-Engines erfordern Pro.
+- Gibt es On Device AI auf einem Spatial-Computing-Headset?
+- Ja, auf der Apple Vision Pro. On Device AI ist eine native visionOS-App und setzt visionOS 2.0 oder neuer voraus. Eine Version für andere Headsets wurde für diese Review nicht gefunden.
+- Was bedeutet On-Device-KI?
+- On-Device-KI heißt, dass das Modell auf Ihrem Smartphone, Tablet, Computer oder Headset läuft statt auf dem Server eines Anbieters. In On Device AI gilt das für heruntergeladene lokale Modelle; optionale Cloud-Anbieter verarbeiten die Daten extern.
+- Welche Daten verlassen bei On Device AI das Gerät?
+- Laut Entwickler senden lokale Abläufe weder Analytik noch Telemetrie. Daten gehen hinaus beim Modell-Download oder wenn Sie ein Cloud-Modell, die Websuche, einen externen MCP-Server oder eine Messenger-Anbindung aktivieren. PromptQuorum hat den Netzwerkverkehr nicht getestet.
+- Offizieller App-Store-Eintrag (App-Store-ID 6497060890): Entwicklername, Version, Geräteanforderungen und In-App-Preise.
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- Datenschutzerklärung von On Device AI
+- Angabe des Entwicklers, was auf dem Gerät bleibt und was an optionale Online-Dienste geht.
+- ${APP_SITE_URL}/docs/getting-started.html
+- Anleitungen zu On Device AI
+- Einstiegs- und Funktionsanleitungen des Entwicklers, inklusive Geräteempfehlungen und Grenzen der kostenlosen Stufe.
+- On Device AI ([ondevice-ai.app](${APP_SITE_URL})) est une application gratuite du développeur Zijie Deng pour iPhone, iPad, Mac Apple Silicon et Apple Vision Pro qui exécute des modèles d'IA entièrement sur l'appareil, grâce à deux moteurs d'inférence locale — [llama.cpp](https://github.com/ggml-org
+- **On Device AI est une application gratuite pour iPhone, iPad, Mac Apple Silicon et Apple Vision Pro qui exécute des modèles d'IA entièrement sur l'appareil, en vous laissant choisir parmi plus de 200 modèles open-weight téléchargeables plutôt qu'un seul modèle intégré.** Elle utilise deux moteurs d
+- Téléchargement gratuit ; l'App Store affiche des abonnements Pro (3,99 $, 34,99 $) et un Pro à vie (49,99 $, 99,99 $)
+- Aussi : transcription (identification des locuteurs en Pro), bibliothèques, assistants, équipes et flux, tâches planifiées, navigateur IA
+- Fonctionne sur iPhone et iPad avec A12 Bionic ou ultérieur (iOS 18+), Mac Apple Silicon (macOS 15+) et Apple Vision Pro (visionOS 2.0+)
+- Aussi : transcription, bibliothèques de connaissances, assistants, équipes et flux, tâches planifiées, synthèse vocale, navigateur IA, Vision Pro natif
+- Nécessite un iPhone ou iPad avec A12 Bionic ou ultérieur, un Mac Apple Silicon ou un Apple Vision Pro
+- Modèles personnalisés : import de modèles GGUF et MLX compatibles depuis un lien, un dépôt Hugging Face ou un fichier local
+- Version actuelle : 1.55.0, publiée le 8 décembre 2026 selon l'App Store
+- iPhone/iPad A12+ / Mac M1+ / Vision Pro
+- Étape 4 : importez au besoin un modèle GGUF ou MLX personnalisé si la bibliothèque intégrée ne suffit pas
+- Taille : le guide du développeur cite des modèles compacts 3B–4B pour les iPhone de 6–8 Go et 16 Go ou plus sur Mac pour les grands modèles
+- Le guide de démarrage du développeur recommande un iPhone 14 ou ultérieur avec 6 Go de mémoire vive ou plus. Les performances réelles dépendent de la taille du modèle par rapport à la mémoire de l'appareil ; vérifiez la taille indiquée avant de télécharger.
+- Transcription vocale : enregistre réunions et audio sur l'appareil ; la séparation des locuteurs et l'import audio exigent Pro
+- Assistants, équipes et flux : créez des assistants réutilisables, réunissez des spécialistes, enchaînez des étapes (1 flux gratuit)
+- Synthèse vocale locale : voix Apple gratuites, 10 utilisations gratuites de Kokoro par mois, autres moteurs neuronaux réservés à Pro
+- Tâches planifiées : exécutez un prompt chaque jour, chaque semaine ou par intervalle ; les tâches avec des outils Pro exigent Pro
+- Navigateur IA : la navigation manuelle est gratuite, les modes Ask AI (Read, Assist, Act) exigent Pro
+- A12 Bionic ou ultérieur, iOS 18+ — [obtenir sur l'App Store](${APP_STORE_URL})
+- A12 Bionic ou ultérieur, iPadOS 18+ — [obtenir sur l'App Store](${APP_STORE_URL})
+- M1 ou ultérieur, macOS 15+ — [obtenir sur l'App Store](${APP_STORE_URL})
+- Le minimum est fixé par l'App Store (A12 Bionic sur iPhone et iPad). Le développeur recommande un iPhone 14 ou ultérieur avec 6 Go de mémoire vive ou plus. Aucune version Android ou Windows — le [Local LLM Software Directory](/fr/directory) recense des applications pour ces plateformes.
+- **On Device AI se télécharge gratuitement et des achats Pro optionnels débloquent davantage de fonctions.** La [fiche App Store](${APP_STORE_URL}) affiche un abonnement Pro à 3,99 $ et à 34,99 $, ainsi qu'un achat Pro à vie à 49,99 $ et à 99,99 $ (boutique américaine, vérifié sur la fiche pour cet a
+- 1 bibliothèque, 5 documents max
+- Locuteurs et import audio
+- Ask AI dans le navigateur
+- Recherche web dans le chat
+- 5 éléments en attente, 3 flux
+- Offre gratuite : chat avec modèles locaux, navigation manuelle, recherche IA autonome et voix Apple ; aucun compte requis
+- Achats Pro : les guides du développeur indiquent ce qui est gratuit et ce qui exige Pro — le tableau montre les principales limites
+- Connexions cloud et serveur : optionnelles, avec votre clé ou serveur ; 20 fournisseurs intégrés, dont OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter, Ollama et LM Studio. Leurs coûts sont facturés à part
+- Les prix et limites peuvent changer d'une mise à jour à l'autre et varient selon le pays. Vérifiez la fiche App Store avant d'acheter.
+- La section confidentialité de l'App Store indique « Data Not Collected », une déclaration du développeur qu'Apple précise ne pas avoir vérifiée
+- Si vous activez un modèle cloud, la recherche web, un serveur MCP distant ou une messagerie, les prompts, requêtes ou messages concernés sont envoyés à ce service
+- utilisez un iPhone ou iPad avec A12 ou ultérieur, un Mac Apple Silicon ou un Vision Pro et voulez choisir parmi de nombreux modèles locaux
+- possédez un appareil sous le minimum de l'App Store (iPhone ou iPad antérieur à A12, Mac Intel, ou logiciel antérieur à iOS 18 ou macOS 15)
+- voulez l'identification des locuteurs, l'import audio ou les modes Ask AI du navigateur sans payer — ils exigent Pro
+- **[Enclave AI](/fr/power-local-llm/enclave-ai-review-2026)** — une application iPhone/iPad/Mac d'un autre développeur indépendant, gratuite au téléchargement avec une offre Pro payante, proposant des modèles open source téléchargeables, des assistants personnalisés, le chat sur documents et l'automa
+- Elle se télécharge gratuitement sur l'[App Store](${APP_STORE_URL}) et le chat local de base fonctionne sans compte. La fiche affiche des abonnements Pro à 3,99 $ et 34,99 $ et des achats Pro à vie à 49,99 $ et 99,99 $. Les fournisseurs cloud sont optionnels et facturés à part.
+- Selon l'App Store : iPhone et iPad avec puce A12 Bionic ou ultérieure (iOS ou iPadOS 18+), Mac M1 ou ultérieur (macOS 15+) et Apple Vision Pro (visionOS 2.0+). Le développeur recommande un iPhone 14 ou ultérieur avec 6 Go de mémoire vive ou plus. Android, Windows et les Mac Intel ne sont pas pris en
+- On Device AI permet-elle d'importer des modèles personnalisés ?
+- Oui. En plus de la bibliothèque de plus de 200 modèles, elle importe des modèles GGUF et MLX compatibles depuis un lien, un dépôt Hugging Face ou un fichier local.
+- On Device AI propose-t-elle des fonctions vocales ?
+- Oui. Elle transcrit la parole sur l'appareil et lit du texte à voix haute. Les voix Apple sont gratuites ; l'identification des locuteurs, l'import audio et la plupart des moteurs neuronaux exigent Pro.
+- On Device AI existe-t-elle sur un casque d'informatique spatiale ?
+- Oui, sur Apple Vision Pro. On Device AI est une application visionOS native et nécessite visionOS 2.0 ou ultérieur. Aucune version pour d'autres casques n'a été trouvée pour cet avis.
+- Que signifie une IA « sur l'appareil » ?
+- Cela signifie que le modèle tourne sur votre téléphone, tablette, ordinateur ou casque plutôt que sur le serveur d'un fournisseur. Dans On Device AI, c'est le cas des modèles locaux téléchargés ; les fournisseurs cloud optionnels traitent les données à distance.
+- Quelles données quittent l'appareil avec On Device AI ?
+- Selon le développeur, les usages locaux n'envoient ni analytique ni télémétrie. Des données sortent lors du téléchargement de modèles, ou si vous activez un modèle cloud, la recherche web, un serveur MCP distant ou une messagerie. PromptQuorum n'a pas testé le trafic réseau.
+- Fiche officielle App Store (ID 6497060890) : nom du développeur, version, appareils requis et prix des achats intégrés.
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- Politique de confidentialité d'On Device AI
+- Déclaration du développeur sur ce qui reste sur l'appareil et ce qui part vers des services en ligne optionnels.
+- ${APP_SITE_URL}/docs/getting-started.html
+- Guides de démarrage et de fonctions du développeur, avec les recommandations matérielles et les limites de l'offre gratuite.
+- On Device AI ([ondevice-ai.app](${APP_SITE_URL})) es una app gratuita del desarrollador Zijie Deng para iPhone, iPad, Mac con Apple Silicon y Apple Vision Pro que ejecuta modelos de IA totalmente en el dispositivo, usando dos motores de inferencia local — [llama.cpp](https://github.com/ggml-org/llam
+- Mac con Apple Silicon (M1+)
+- **On Device AI es una app gratuita para iPhone, iPad, Mac con Apple Silicon y Apple Vision Pro que ejecuta modelos de IA totalmente en el dispositivo, dándote a elegir entre más de 200 modelos de pesos abiertos descargables en lugar de uno solo integrado.** Usa dos motores de inferencia local — [lla
+- Descarga gratuita; la App Store muestra suscripciones Pro ($3.99, $34.99) y Pro de por vida ($49.99, $99.99)
+- También: transcripción (hablantes solo con Pro), bibliotecas de conocimiento, asistentes, equipos y flujos, tareas programadas, navegador IA
+- Funciona en iPhone y iPad con A12 Bionic o posterior (iOS 18+), Mac con Apple Silicon (macOS 15+) y Apple Vision Pro (visionOS 2.0+)
+- También: transcripción, bibliotecas de conocimiento, asistentes, equipos y flujos, tareas programadas, texto a voz, navegador IA y Vision Pro nativo
+- Requiere un iPhone o iPad con A12 Bionic o posterior, un Mac con Apple Silicon o un Apple Vision Pro
+- Modelos propios: importa modelos GGUF y MLX compatibles desde un enlace, un repositorio de Hugging Face o un archivo local
+- Versión actual: 1.55.0, publicada el 8 de diciembre de 2026 según la App Store
+- iPhone/iPad A12+ / Mac M1+ / Vision Pro
+- Paso 4: si la biblioteca integrada no te basta, importa un modelo GGUF o MLX propio
+- Tamaño: la guía del desarrollador cita modelos compactos 3B–4B para iPhone de 6–8 GB y 16 GB o más en Mac para modelos grandes
+- La guía de inicio del desarrollador recomienda un iPhone 14 o posterior con 6 GB de RAM o más. El rendimiento real depende del tamaño del modelo respecto a la memoria del dispositivo; revisa el tamaño indicado antes de descargarlo.
+- Transcripción de voz: graba reuniones y audio en el dispositivo; separar hablantes e importar audio requieren Pro
+- Asistentes, equipos y flujos: crea asistentes reutilizables, combina especialistas y encadena pasos (gratis: 1 flujo)
+- Texto a voz local: las voces de Apple son gratis, Kokoro incluye 10 usos gratuitos al mes y otros motores neuronales requieren Pro
+- Tareas programadas: ejecuta un prompt a diario, cada semana o por intervalos; las tareas con herramientas Pro requieren Pro
+- Navegador IA: navegar manualmente es gratis; los modos Ask AI (Read, Assist, Act) requieren Pro
+- A12 Bionic o posterior, iOS 18+ — [consíguela en la App Store](${APP_STORE_URL})
+- A12 Bionic o posterior, iPadOS 18+ — [consíguela en la App Store](${APP_STORE_URL})
+- M1 o posterior, macOS 15+ — [consíguela en la App Store](${APP_STORE_URL})
+- El mínimo lo fija la App Store (A12 Bionic en iPhone y iPad). El desarrollador recomienda un iPhone 14 o posterior con 6 GB de RAM o más. No hay versión para Android ni Windows: el [Local LLM Software Directory](/es/directory) recoge apps para esas plataformas.
+- **On Device AI se descarga gratis y las compras Pro opcionales desbloquean más funciones.** La [ficha de App Store](${APP_STORE_URL}) muestra una suscripción Pro a $3.99 y a $34.99, y una compra Pro de por vida a $49.99 y a $99.99 (tienda de EE. UU., comprobado en la ficha para esta reseña). Las con
+- Bibliotecas de conocimiento
+- 1 biblioteca, hasta 5 documentos
+- Sin límite, con exportación
+- Hablantes e importar audio
+- Cola Up Next y fuentes RSS
+- Nivel gratuito: chat con modelos locales, navegación manual, búsqueda IA independiente y voces de Apple; sin cuenta
+- Compras Pro: las guías del desarrollador indican qué es gratis y qué requiere Pro; la tabla muestra los límites principales
+- Conexiones en la nube y servidores: opcionales, con tu clave o servidor; 20 proveedores integrados, como OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter, Ollama y LM Studio. Sus costes se cobran aparte
+- Los precios y límites pueden cambiar con las actualizaciones y varían según el país. Revisa la ficha de App Store antes de comprar.
+- La sección de privacidad de App Store indica «Data Not Collected», una declaración del desarrollador que Apple advierte no haber verificado
+- Si activas un modelo en la nube, la búsqueda web, un servidor MCP remoto o una integración de mensajería, los prompts, consultas o mensajes correspondientes van a ese servicio
+- usas un iPhone o iPad con A12 o posterior, un Mac con Apple Silicon o un Vision Pro y quieres elegir entre muchos modelos locales
+- tu dispositivo está por debajo del mínimo de App Store (iPhone o iPad anterior a A12, Mac con Intel, o software anterior a iOS 18 o macOS 15)
+- necesitas etiquetas de hablante, importar audio o los modos Ask AI del navegador sin pagar: requieren Pro
+- **[Enclave AI](/es/power-local-llm/enclave-ai-review-2026)** — una app para iPhone/iPad/Mac de otro desarrollador independiente, de descarga gratuita con un nivel Pro de pago, con modelos de código abierto descargables, asistentes personalizados, chat con documentos y automatización con Siri/Atajos;
+- Se descarga gratis en la [App Store](${APP_STORE_URL}) y el chat local básico funciona sin cuenta. La ficha muestra suscripciones Pro a $3.99 y $34.99 y compras Pro de por vida a $49.99 y $99.99. Los proveedores en la nube son opcionales y se cobran aparte.
+- Según App Store: iPhone y iPad con chip A12 Bionic o posterior (iOS o iPadOS 18+), Mac con M1 o posterior (macOS 15+) y Apple Vision Pro (visionOS 2.0+). El desarrollador recomienda un iPhone 14 o posterior con 6 GB de RAM o más. No admite Android, Windows ni Mac con Intel.
+- ¿On Device AI permite importar modelos propios?
+- Sí. Además de la biblioteca de más de 200 modelos, importa modelos GGUF y MLX compatibles desde un enlace, un repositorio de Hugging Face o un archivo local.
+- ¿On Device AI tiene funciones de voz?
+- Sí. Transcribe voz en el dispositivo y lee texto en voz alta. Las voces de Apple son gratis; las etiquetas de hablante, la importación de audio y la mayoría de motores neuronales requieren Pro.
+- ¿On Device AI está disponible en un visor de computación espacial?
+- Sí, en Apple Vision Pro. On Device AI es una app nativa de visionOS y requiere visionOS 2.0 o posterior. Para esta reseña no se encontró versión para otros visores.
+- ¿Qué significa IA en el dispositivo?
+- Que el modelo se ejecuta en tu teléfono, tableta, ordenador o visor en lugar del servidor de un proveedor. En On Device AI ocurre con los modelos locales descargados; los proveedores en la nube opcionales procesan los datos de forma remota.
+- ¿Qué datos salen del dispositivo con On Device AI?
+- Según el desarrollador, el uso local no envía analítica ni telemetría. Salen datos al descargar modelos o si activas un modelo en la nube, la búsqueda web, un servidor MCP remoto o una integración de mensajería. PromptQuorum no ha probado el tráfico de red.
+- Ficha oficial de App Store (ID 6497060890): desarrollador, versión, dispositivos requeridos y precios de compras dentro de la app.
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- Política de privacidad de On Device AI
+- Declaración del desarrollador sobre qué se queda en el dispositivo y qué va a servicios en línea opcionales.
+- ${APP_SITE_URL}/docs/getting-started.html
+- Guías de inicio y de funciones del desarrollador, con recomendaciones de dispositivos y límites del nivel gratuito.
+- On Device AI([ondevice-ai.app](${APP_SITE_URL}))は、開発者Zijie DengによるiPhone・iPad・Apple SiliconMac・Apple Vision Pro向けの無料アプリです。GGUFモデル用の[llama.cpp](https://github.com/ggml-org/llama.cpp)とApple Silicon向けのMLXという2つのローカル推論エンジンを使い、200以上のダウンロード可能なオープンウェイトモデルをサポートしながら、AIモデルを完全に端末上で実行します。[App Store](${APP_STORE_
+- **On Device AIは、iPhone・iPad・Apple SiliconMac・Apple Vision Pro向けの無料アプリで、固定の1モデルではなく200以上のダウンロード可能なオープンウェイトモデルから選んで、AIモデルを完全に端末上で実行できます。**GGUF形式のモデル用[llama.cpp](https://github.com/ggml-org/llama.cpp)とApple Silicon向けMLXという2つのローカル推論エンジンを使い、Llama 3、Gemma 3、Qwen3、DeepSeek、Phi-4、Mistralといったモデルファミリーに対応しています
+- ダウンロード無料。App StoreにはProサブスクリプション（3.99ドル、34.99ドル）と買い切りPro（49.99ドル、99.99ドル）が掲載
+- ほかに、文字起こし（話者識別はPro）、ナレッジライブラリ、アシスタント・チーム・フロー、予約タスク、AIブラウザ
+- A12 Bionic以降のiPhone/iPad（iOS 18+）、Apple Silicon Mac（macOS 15+）、Apple Vision Pro（visionOS 2.0+）で動作
+- ほかに、文字起こし、ナレッジライブラリ、アシスタント・チーム・フロー、予約タスク、音声読み上げ、AIブラウザ、Vision Proネイティブ対応
+- A12 Bionic以降のiPhone/iPad、Apple Silicon Mac、またはApple Vision Proが必要
+- 独自モデル: リンク、Hugging Faceリポジトリ、ローカルファイルから対応するGGUF・MLXモデルをインポート可能
+- 現行バージョン: 1.55.0（App Storeによると2026年12月8日公開）
+- A12以降のiPhone/iPad/M1以降のMac/Vision Pro
+- ステップ4: 内蔵ライブラリで足りない場合は、独自のGGUFまたはMLXモデルをインポート
+- サイズの目安: 開発者のガイドは6〜8GBのiPhoneには3B〜4Bの小型モデル、大型モデルには16GB以上のMacを挙げています
+- 開発者の入門ガイドは、メモリ6GB以上のiPhone 14以降を推奨しています。実際の性能はモデルのサイズと端末メモリの関係で変わるため、ダウンロード前に表示サイズを確認してください。
+- 音声文字起こし: 会議や音声を端末上で記録。話者分離と音声ファイルの取り込みはProが必要
+- アシスタント・チーム・フロー: 再利用できるアシスタントを作り、専門役を組み合わせ、手順を連結（無料はフロー1件）
+- 端末上の音声読み上げ: Appleの音声は無料、Kokoroは月10回まで無料、その他のニューラルエンジンはProが必要
+- 予約タスク: プロンプトを毎日・毎週・一定間隔で実行。Proツールを使うタスクはProが必要
+- AIブラウザ: 手動の閲覧は無料。Ask AIの各モード（Read、Assist、Act）はProが必要
+- A12 Bionic以降、iOS 18以降——[App Storeで入手](${APP_STORE_URL})
+- A12 Bionic以降、iPadOS 18以降——[App Storeで入手](${APP_STORE_URL})
+- M1以降、macOS 15以降——[App Storeで入手](${APP_STORE_URL})
+- 最低要件はApp Storeの定め（iPhone/iPadはA12 Bionic）です。開発者はメモリ6GB以上のiPhone 14以降を推奨しています。Android版とWindows版はありません。該当するアプリは[Local LLM Software Directory](/ja/directory)をご覧ください。
+- **On Device AIは無料でダウンロードでき、任意のPro購入で機能が増えます。**[App Storeの掲載情報](${APP_STORE_URL})には、Proサブスクリプションが3.99ドルと34.99ドル、買い切りのPro購入が49.99ドルと99.99ドルで載っています（米国ストア。本レビュー用に掲載内容を確認）。開発者の利用規約によると、サブスクリプションは解約するまで自動更新されます。
+- 無料プラン: ローカルモデルとのチャット、手動ブラウジング、単体のAI検索、Appleの音声。アカウント不要
+- Pro購入: 無料とProの区分は開発者のガイドに記載されています。主な制限は上の表のとおりです
+- クラウドやサーバーへの接続: 任意で、自分のキーやサーバーを使用。OpenAI、Anthropic、Google Gemini、AWS Bedrock、OpenRouter、Ollama、LM Studioなど20のプロバイダーを内蔵。利用料は別途請求
+- 価格と制限はアプリの更新で変わることがあり、国によっても異なります。購入前にApp Storeの掲載情報を確認してください。
+- App Storeのプライバシー欄は「Data Not Collected」ですが、これは開発者の申告で、Appleは未検証と明記しています
+- クラウドモデル、ウェブ検索、外部MCPサーバー、メッセージ連携を有効にすると、該当するプロンプトや検索語、メッセージはそのサービスに送られます
+- A12以降のiPhone/iPad、Apple Silicon Mac、Vision Proをお使いで、多くのローカルモデルから選びたい方
+- App Storeの最低要件を下回る端末をお持ちの方（A12より前のiPhone/iPad、Intel Mac、iOS 18やmacOS 15より前のOS）——動作しません
+- 話者識別、音声取り込み、ブラウザのAsk AIを無料で使いたい方——これらはProが必要です
+- **[Enclave AI](/ja/power-local-llm/enclave-ai-review-2026)** — 別の独立系開発者によるiPhone/iPad/Macアプリ。ダウンロード無料で有料のProプランがあり、オープンソースモデル、カスタムアシスタント、文書チャット、Siri/ショートカット自動化を提供します。下記の固定モデルアプリよりOn Device AIに近い存在です。
+- [App Store](${APP_STORE_URL})から無料でダウンロードでき、基本のローカルチャットはアカウントなしで使えます。掲載情報ではProサブスクリプションが3.99ドルと34.99ドル、買い切りが49.99ドルと99.99ドルです。クラウドプロバイダーは任意で、料金は別です。
+- App Storeによると、A12 Bionic以降のiPhone/iPad（iOS/iPadOS 18+）、M1以降のMac（macOS 15+）、Apple Vision Pro（visionOS 2.0+）です。開発者はメモリ6GB以上のiPhone 14以降を推奨しています。Android、Windows、Intel Macには対応していません。
+- On Device AIは独自モデルをインポートできますか。
+- はい。200以上の内蔵ライブラリに加え、リンク、Hugging Faceリポジトリ、ローカルファイルから対応するGGUF・MLXモデルを取り込めます。
+- はい。端末上で文字起こしと読み上げができます。Appleの音声は無料ですが、話者識別、音声取り込み、大半のニューラル音声エンジンはProが必要です。
+- On Device AIは空間コンピューティングのヘッドセットで使えますか。
+- はい、Apple Vision Proで使えます。visionOSネイティブのアプリで、visionOS 2.0以降が必要です。本レビューでは他のヘッドセット向けの版は確認できませんでした。
+- AIモデルが提供会社のサーバーではなく、手元のスマートフォン、タブレット、パソコン、ヘッドセット上で動くことです。On Device AIではダウンロードしたローカルモデルが該当し、任意のクラウドプロバイダーは外部で処理します。
+- On Device AIでは何のデータが端末の外に出ますか。
+- 開発者によると、ローカル利用では解析データもテレメトリも送信されません。モデルのダウンロード時や、クラウドモデル、ウェブ検索、外部MCPサーバー、メッセージ連携を有効にした場合はデータが外に出ます。PromptQuorumは通信内容をテストしていません。
+- 公式App Store掲載情報（ID 6497060890）：開発者名、バージョン、対応端末、アプリ内課金の価格。
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- 端末内に残るデータと、任意のオンラインサービスに送られるデータに関する開発者の説明。
+- ${APP_SITE_URL}/docs/getting-started.html
+- 開発者による入門・機能ガイド。推奨端末と無料版の制限を記載。
+- On Device AI([ondevice-ai.app](${APP_SITE_URL}))是开发者Zijie Deng为iPhone、iPad、Apple芯片Mac和Apple Vision Pro打造的免费应用,完全在设备端运行AI模型——通过两个本地推理引擎([llama.cpp](https://github.com/ggml-org/llama.cpp)用于GGUF模型,MLX用于Apple芯片)支持200多种可下载的开放权重模型。该应用通过[App Store](${APP_STORE_URL})免费下载,提供3.99美元到99.99美元的应用内购买,以及可选的外部云端AI提供
+- **On Device AI是一款适用于iPhone、iPad、Apple芯片Mac和Apple Vision Pro的免费应用,完全在设备端运行AI模型,让你从200多种可下载的开放权重模型中选择,而不是使用单一内置模型。**它使用两个本地推理引擎——[llama.cpp](https://github.com/ggml-org/llama.cpp)用于GGUF格式模型,MLX用于Apple芯片——支持Llama 3、Gemma 3、Qwen3、DeepSeek、Phi-4和Mistral等模型系列。除了聊天,它还集成了带说话人识别的语音转录、将文档和RSS源导入"知识库"、多智能体工作流、
+- 免费下载;App Store列出Pro订阅(3.99美元、34.99美元)和终身Pro(49.99美元、99.99美元)
+- 还包括:语音转录(说话人识别需Pro)、知识库、助手/团队/流程、定时任务、AI浏览器
+- 支持A12 Bionic及以上的iPhone和iPad(iOS 18+)、Apple芯片Mac(macOS 15+)和Apple Vision Pro(visionOS 2.0+)
+- 还包括:语音转录、知识库、助手/团队/流程、定时任务、文本转语音、AI浏览器、原生Vision Pro支持
+- 需要A12 Bionic及以上的iPhone或iPad、Apple芯片Mac,或Apple Vision Pro
+- 自定义模型:可从链接、Hugging Face仓库或本地文件导入兼容的GGUF和MLX模型
+- 当前版本:1.55.0,据App Store于2026年12月8日发布
+- A12+ iPhone/iPad/M1+ Mac/Vision Pro
+- 步骤4:如内置模型库不能满足需要,可导入自定义GGUF或MLX模型
+- 选型:开发者指南建议6–8GB内存的iPhone使用3B–4B小模型,较大模型建议16GB及以上的Mac
+- 开发者的入门指南建议使用6GB及以上内存的iPhone 14或更新机型。实际性能取决于模型大小与设备内存的比例,下载前请查看标注的模型大小。
+- 语音转录:在设备端记录会议和音频;说话人分离和音频导入需要Pro
+- 助手、团队与流程:创建可复用的助手,组合专家角色,串联步骤(免费版限1个流程)
+- 设备端文本转语音:Apple语音免费,Kokoro每月可免费使用10次,其他神经网络引擎需要Pro
+- 定时任务:按天、按周或按间隔运行提示词;使用Pro工具的任务需要Pro
+- AI浏览器:手动浏览免费,Ask AI模式(Read、Assist、Act)需要Pro
+- A12 Bionic及以上,iOS 18+——[在App Store获取](${APP_STORE_URL})
+- A12 Bionic及以上,iPadOS 18+——[在App Store获取](${APP_STORE_URL})
+- M1及以上,macOS 15+——[在App Store获取](${APP_STORE_URL})
+- 最低要求由App Store设定(iPhone和iPad为A12 Bionic)。开发者建议使用6GB及以上内存的iPhone 14或更新机型。没有Android或Windows版本——相关应用可查看[Local LLM Software Directory](/zh/directory)。
+- **On Device AI可免费下载,可选的Pro购买会解锁更多功能。**[App Store页面](${APP_STORE_URL})列出的Pro订阅价格为3.99美元和34.99美元,终身Pro购买价格为49.99美元和99.99美元(美国商店,本评测依据该页面核对)。开发者条款说明,订阅在取消前会自动续订。
+- 免费版:本地模型聊天、手动浏览、独立AI搜索和Apple语音;无需账户
+- Pro购买:开发者指南说明了哪些功能免费、哪些需要Pro,上表列出主要限制
+- 云端与服务器连接:可选,使用自己的密钥或服务器;内置20个提供商,包括OpenAI、Anthropic、Google Gemini、AWS Bedrock、OpenRouter、Ollama和LM Studio。相关费用另行收取
+- 价格和限制可能随应用更新而变化,并因国家/地区而异。购买前请查看App Store页面。
+- App Store隐私栏显示“Data Not Collected”,这是开发者的声明,Apple注明未经其核实
+- 如果启用云端模型、网页搜索、远程MCP服务器或即时通讯集成,相关提示词、查询或消息会发送给该服务
+- 你使用A12及以上的iPhone/iPad、Apple芯片Mac或Vision Pro,并希望从众多本地模型中选择
+- 你的设备低于App Store最低要求(A12之前的iPhone/iPad、Intel Mac,或早于iOS 18、macOS 15的系统)——无法运行
+- 你希望免费使用说话人识别、音频导入或浏览器Ask AI模式——这些需要Pro
+- **[Enclave AI](/zh/power-local-llm/enclave-ai-review-2026)** — 另一位独立开发者的iPhone/iPad/Mac应用,免费下载并设有付费Pro层级,提供可下载的开源模型、个性化助手、文档对话以及Siri/快捷指令自动化;比下方的固定模型应用更接近On Device AI。
+- 可在[App Store](${APP_STORE_URL})免费下载,基本的本地聊天无需账户。页面列出Pro订阅3.99美元和34.99美元,终身Pro购买49.99美元和99.99美元。云端提供商为可选项,费用另计。
+- 据App Store:A12 Bionic及以上的iPhone和iPad(iOS或iPadOS 18+)、M1及以上的Mac(macOS 15+)和Apple Vision Pro(visionOS 2.0+)。开发者建议使用6GB及以上内存的iPhone 14或更新机型。不支持Android、Windows或Intel Mac。
+- 可以。除200多个内置模型外,还能从链接、Hugging Face仓库或本地文件导入兼容的GGUF和MLX模型。
+- 支持。可在设备端转录语音并朗读文本。Apple语音免费;说话人识别、音频导入和多数神经网络语音引擎需要Pro。
+- 可以,在Apple Vision Pro上使用。它是原生visionOS应用,需要visionOS 2.0或更新版本。本评测未发现面向其他头显的版本。
+- 指模型运行在你自己的手机、平板、电脑或头显上,而不是提供商的服务器上。在On Device AI中,下载的本地模型即属此类;可选的云端提供商则在远端处理。
+- 使用On Device AI时哪些数据会离开设备?
+- 据开发者称,本地使用不发送分析数据或遥测。下载模型时,或启用云端模型、网页搜索、远程MCP服务器或即时通讯集成时,数据会发出。PromptQuorum未测试其网络流量。
+- 官方App Store页面(ID 6497060890):开发者名称、版本、设备要求和应用内购买价格。
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- 开发者关于哪些数据留在设备上、哪些发送给可选在线服务的说明。
+- ${APP_SITE_URL}/docs/getting-started.html
+- 开发者的入门与功能指南,包括设备建议和免费版限制。
+- On Device AI ([ondevice-ai.app](${APP_SITE_URL})) é um app gratuito do desenvolvedor Zijie Deng para iPhone, iPad, Mac com Apple Silicon e Apple Vision Pro que executa modelos de IA totalmente no dispositivo, usando dois mecanismos de inferência local — [llama.cpp](https://github.com/ggml-org/llama.
+- Mac com Apple Silicon (M1+)
+- **On Device AI é um app gratuito para iPhone, iPad, Mac com Apple Silicon e Apple Vision Pro que executa modelos de IA totalmente no dispositivo, permitindo escolher entre mais de 200 modelos de pesos abertos para baixar, em vez de um único modelo embutido.** Ele usa dois mecanismos de inferência lo
+- Download gratuito; a App Store lista assinaturas Pro ($3,99, $34,99) e Pro vitalício ($49,99, $99,99)
+- Também: transcrição (falantes só no Pro), bibliotecas de conhecimento, assistentes, equipes e fluxos, tarefas agendadas, navegador de IA
+- Roda em iPhone e iPad com A12 Bionic ou posterior (iOS 18+), Macs com Apple Silicon (macOS 15+) e Apple Vision Pro (visionOS 2.0+)
+- Também: transcrição, bibliotecas de conhecimento, assistentes, equipes e fluxos, tarefas agendadas, texto para voz, navegador de IA e Vision Pro nativo
+- Exige iPhone ou iPad com A12 Bionic ou posterior, um Mac com Apple Silicon ou um Apple Vision Pro
+- Modelos próprios: importa modelos GGUF e MLX compatíveis por link, de um repositório do Hugging Face ou de um arquivo local
+- Versão atual: 1.55.0, lançada em 8 de dezembro de 2026 segundo a App Store
+- iPhone/iPad A12+ / Mac M1+ / Vision Pro
+- Passo 4: se a biblioteca integrada não bastar, importe um modelo GGUF ou MLX próprio
+- Tamanho: o guia do desenvolvedor cita modelos compactos 3B–4B para iPhones de 6–8 GB e 16 GB ou mais no Mac para modelos maiores
+- O guia inicial do desenvolvedor recomenda um iPhone 14 ou posterior com 6 GB de RAM ou mais. O desempenho real depende do tamanho do modelo em relação à memória do aparelho; confira o tamanho indicado antes de baixar.
+- Transcrição de voz: grava reuniões e áudio no dispositivo; separar falantes e importar áudio exigem o Pro
+- Assistentes, equipes e fluxos: crie assistentes reutilizáveis, combine especialistas e encadeie etapas (grátis: 1 fluxo)
+- Texto para voz local: vozes da Apple são grátis, o Kokoro inclui 10 usos gratuitos por mês e outros motores neurais exigem o Pro
+- Tarefas agendadas: execute um prompt diariamente, semanalmente ou por intervalo; tarefas com ferramentas Pro exigem o Pro
+- Navegador de IA: navegar manualmente é grátis; os modos Ask AI (Read, Assist, Act) exigem o Pro
+- A12 Bionic ou posterior, iOS 18+ — [obter na App Store](${APP_STORE_URL})
+- A12 Bionic ou posterior, iPadOS 18+ — [obter na App Store](${APP_STORE_URL})
+- M1 ou posterior, macOS 15+ — [obter na App Store](${APP_STORE_URL})
+- O mínimo é definido pela App Store (A12 Bionic no iPhone e iPad). O desenvolvedor recomenda um iPhone 14 ou posterior com 6 GB de RAM ou mais. Não há versão para Android ou Windows — o [Local LLM Software Directory](/pt/directory) lista apps para essas plataformas.
+- **O On Device AI é gratuito para baixar, e compras Pro opcionais liberam mais recursos.** A [ficha da App Store](${APP_STORE_URL}) lista uma assinatura Pro a $3,99 e a $34,99, e uma compra Pro vitalícia a $49,99 e a $99,99 (loja dos EUA, conferido na ficha para este review). Os termos do desenvolved
+- Bibliotecas de conhecimento
+- 1 biblioteca, até 5 documentos
+- Ilimitado, com exportação
+- Falantes e importar áudio
+- 5 itens pendentes, 3 feeds
+- Nível gratuito: chat com modelos locais, navegação manual, busca de IA avulsa e vozes da Apple; sem conta
+- Compras Pro: os guias do desenvolvedor informam o que é grátis e o que exige Pro — a tabela mostra os principais limites
+- Conexões com nuvem e servidores: opcionais, com sua chave ou servidor; 20 provedores integrados, como OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter, Ollama e LM Studio. Os custos são cobrados à parte
+- Preços e limites podem mudar com atualizações do app e variam por país. Confira a ficha da App Store antes de comprar.
+- A seção de privacidade da App Store mostra “Data Not Collected”, uma declaração do desenvolvedor que a Apple informa não ter verificado
+- Se você ativar um modelo na nuvem, a busca na web, um servidor MCP remoto ou uma integração de mensagens, os prompts, consultas ou mensagens correspondentes vão para esse serviço
+- usa um iPhone ou iPad com A12 ou posterior, um Mac com Apple Silicon ou um Vision Pro e quer escolher entre muitos modelos locais
+- tem um aparelho abaixo do mínimo da App Store (iPhone ou iPad anterior ao A12, Mac Intel, ou sistema anterior ao iOS 18 ou macOS 15)
+- precisa de rótulos de falantes, importação de áudio ou modos Ask AI do navegador sem pagar — eles exigem o Pro
+- **[Enclave AI](/pt/power-local-llm/enclave-ai-review-2026)** — um app para iPhone/iPad/Mac de outro desenvolvedor independente, gratuito para baixar com um nível Pro pago, com modelos de código aberto para baixar, assistentes personalizados, chat com documentos e automação Siri/Atalhos; mais próximo
+- Ele é gratuito para baixar na [App Store](${APP_STORE_URL}) e o chat local básico funciona sem conta. A ficha lista assinaturas Pro a $3,99 e $34,99 e compras Pro vitalícias a $49,99 e $99,99. Provedores na nuvem são opcionais e cobrados à parte.
+- Segundo a App Store: iPhone e iPad com chip A12 Bionic ou posterior (iOS ou iPadOS 18+), Macs com M1 ou posterior (macOS 15+) e Apple Vision Pro (visionOS 2.0+). O desenvolvedor recomenda um iPhone 14 ou posterior com 6 GB de RAM ou mais. Android, Windows e Macs Intel não são suportados.
+- O On Device AI permite importar modelos próprios?
+- Sim. Além da biblioteca com mais de 200 modelos, ele importa modelos GGUF e MLX compatíveis por link, de um repositório do Hugging Face ou de um arquivo local.
+- O On Device AI tem recursos de voz?
+- Sim. Ele transcreve fala no dispositivo e lê textos em voz alta. As vozes da Apple são grátis; rótulos de falantes, importação de áudio e a maioria dos motores neurais exigem o Pro.
+- O On Device AI está disponível em um headset de computação espacial?
+- Sim, no Apple Vision Pro. O On Device AI é um app nativo de visionOS e exige visionOS 2.0 ou posterior. Para este review não foi encontrada versão para outros headsets.
+- O que significa IA no dispositivo?
+- Significa que o modelo roda no seu telefone, tablet, computador ou headset, e não no servidor de um provedor. No On Device AI isso vale para os modelos locais baixados; provedores na nuvem opcionais processam os dados remotamente.
+- Quais dados saem do aparelho com o On Device AI?
+- Segundo o desenvolvedor, o uso local não envia analytics nem telemetria. Dados saem ao baixar modelos ou se você ativar um modelo na nuvem, a busca na web, um servidor MCP remoto ou uma integração de mensagens. A PromptQuorum não testou o tráfego de rede.
+- Ficha oficial na App Store (ID 6497060890): desenvolvedor, versão, aparelhos exigidos e preços das compras no app.
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- Política de privacidade do On Device AI
+- Declaração do desenvolvedor sobre o que fica no aparelho e o que vai para serviços on-line opcionais.
+- ${APP_SITE_URL}/docs/getting-started.html
+- Guias de início e de recursos do desenvolvedor, com recomendações de aparelhos e limites do nível gratuito.
+- On Device AI ([ondevice-ai.app](${APP_SITE_URL})) هو تطبيق مجاني من المطور Zijie Deng لأجهزة iPhone وiPad وMac بمعالج Apple Silicon وApple Vision Pro، يشغّل نماذج الذكاء الاصطناعي بالكامل على الجهاز باستخدام محركَي استدلال محليَّين — [llama.cpp](https://github.com/ggml-org/llama.cpp) لنماذج GGUF وML
+- Mac بمعالج Apple Silicon (M1+)
+- **On Device AI هو تطبيق مجاني لأجهزة iPhone وiPad وMac بمعالج Apple Silicon وApple Vision Pro، يشغّل نماذج الذكاء الاصطناعي بالكامل على الجهاز، ويتيح لك الاختيار من بين أكثر من 200 نموذج مفتوح الأوزان قابل للتنزيل بدلاً من نموذج واحد مدمج.** يستخدم التطبيق محركَي استدلال محليَّين — [llama.cpp](https
+- التنزيل مجاني؛ يعرض App Store اشتراكات Pro (3.99 و34.99 دولارًا) وPro مدى الحياة (49.99 و99.99 دولارًا)
+- أيضًا: تفريغ صوتي (تمييز المتحدثين في Pro)، مكتبات معرفة، مساعدون وفرق وتدفقات، مهام مجدولة، متصفح ذكاء اصطناعي
+- يعمل على iPhone وiPad بشريحة A12 Bionic أو أحدث (iOS 18+)، وMac بمعالج Apple Silicon (macOS 15+)، وApple Vision Pro (visionOS 2.0+)
+- أيضًا: تفريغ صوتي، مكتبات معرفة، مساعدون وفرق وتدفقات، مهام مجدولة، تحويل النص إلى كلام، متصفح ذكاء اصطناعي، دعم أصلي لـ Vision Pro
+- يتطلب iPhone أو iPad بشريحة A12 Bionic أو أحدث، أو Mac بمعالج Apple Silicon، أو Apple Vision Pro
+- النماذج المخصصة: استيراد نماذج GGUF وMLX المتوافقة من رابط أو مستودع Hugging Face أو ملف محلي
+- الإصدار الحالي: 1.55.0، صدر في 8 ديسمبر 2026 وفقًا لـ App Store
+- iPhone/iPad بشريحة A12+ / Mac بشريحة M1+ / Vision Pro
+- الخطوة 4: عند الحاجة، استورد نموذج GGUF أو MLX مخصصًا إذا لم تكفِ المكتبة المدمجة
+- الحجم: يقترح دليل المطور نماذج صغيرة 3B–4B لأجهزة iPhone بذاكرة 6–8 غيغابايت، و16 غيغابايت أو أكثر على Mac للنماذج الأكبر
+- يوصي دليل البدء الخاص بالمطور بجهاز iPhone 14 أو أحدث بذاكرة 6 غيغابايت أو أكثر. يعتمد الأداء الفعلي على حجم النموذج مقارنة بذاكرة جهازك، لذا تحقق من الحجم المُدرج قبل التنزيل.
+- التفريغ الصوتي: يسجل الاجتماعات والصوت على الجهاز؛ ويتطلب تمييز المتحدثين واستيراد الصوت اشتراك Pro
+- المساعدون والفرق والتدفقات: أنشئ مساعدين قابلين لإعادة الاستخدام واجمع خبراء واربط الخطوات (المجاني: تدفق واحد)
+- تحويل النص إلى كلام على الجهاز: أصوات Apple مجانية، وKokoro يتيح 10 استخدامات مجانية شهريًا، والمحركات العصبية الأخرى تتطلب Pro
+- المهام المجدولة: شغّل أمرًا يوميًا أو أسبوعيًا أو على فترات؛ المهام التي تستخدم أدوات Pro تتطلب Pro
+- متصفح الذكاء الاصطناعي: التصفح اليدوي مجاني، أما أوضاع Ask AI (Read وAssist وAct) فتتطلب Pro
+- A12 Bionic أو أحدث، iOS 18+‎ — [احصل عليه من App Store](${APP_STORE_URL})
+- A12 Bionic أو أحدث، iPadOS 18+‎ — [احصل عليه من App Store](${APP_STORE_URL})
+- M1 أو أحدث، macOS 15+‎ — [احصل عليه من App Store](${APP_STORE_URL})
+- يحدد App Store الحد الأدنى (A12 Bionic على iPhone وiPad)، ويوصي المطور بجهاز iPhone 14 أو أحدث بذاكرة 6 غيغابايت أو أكثر. لا يوجد إصدار لأندرويد أو ويندوز — يسرد [Local LLM Software Directory](/ar/directory) تطبيقات لتلك المنصات.
+- **تنزيل On Device AI مجاني، وتفتح مشتريات Pro الاختيارية ميزات إضافية.** يعرض [سجل App Store](${APP_STORE_URL}) اشتراك Pro بسعر 3.99 دولارات وبسعر 34.99 دولارًا، وشراء Pro مدى الحياة بسعر 49.99 دولارًا وبسعر 99.99 دولارًا (المتجر الأمريكي، وقد رُوجع السجل لهذه المراجعة). وتنص شروط المطور على أن الاش
+- مكتبة واحدة، حتى 5 مستندات
+- تمييز المتحدثين واستيراد الصوت
+- أداة البحث على الويب في الدردشة
+- قائمة Up Next وخلاصات RSS
+- المستوى المجاني: الدردشة مع النماذج المحلية والتصفح اليدوي والبحث المستقل بالذكاء الاصطناعي وأصوات Apple؛ دون حساب
+- مشتريات Pro: تبيّن أدلة المطور ما هو مجاني وما يتطلب Pro — ويعرض الجدول أهم الحدود
+- اتصالات السحابة والخوادم: اختيارية بمفتاحك أو خادمك؛ 20 مزودًا مدمجًا منها OpenAI وAnthropic وGoogle Gemini وAWS Bedrock وOpenRouter وOllama وLM Studio. وتُحتسب تكاليفهم بشكل منفصل
+- قد تتغير الأسعار والحدود مع تحديثات التطبيق وتختلف حسب البلد. راجع سجل App Store قبل الشراء.
+- يعرض قسم الخصوصية في App Store عبارة «Data Not Collected»، وهي إفادة من المطور تقول Apple إنها لم تتحقق منها
+- إذا فعّلت نموذجًا سحابيًا أو البحث على الويب أو خادم MCP بعيدًا أو تكامل المراسلة، فإن الأوامر أو الاستعلامات أو الرسائل المعنية تُرسل إلى تلك الخدمة
+- تستخدم iPhone أو iPad بشريحة A12 أو أحدث، أو Mac بمعالج Apple Silicon، أو Vision Pro وتريد الاختيار من نماذج محلية كثيرة
+- جهازك دون الحد الأدنى في App Store (iPhone أو iPad أقدم من A12، أو Mac بمعالج Intel، أو نظام أقدم من iOS 18 أو macOS 15)
+- تحتاج إلى تمييز المتحدثين أو استيراد الصوت أو أوضاع Ask AI في المتصفح دون دفع — فهي تتطلب Pro
+- **[Enclave AI](/ar/power-local-llm/enclave-ai-review-2026)** — تطبيق لأجهزة iPhone/iPad/Mac من مطور مستقل آخر، مجاني التنزيل مع مستوى Pro مدفوع، يقدم نماذج مفتوحة المصدر قابلة للتنزيل ومساعدين مخصصين والدردشة مع المستندات وأتمتة Siri/الاختصارات؛ وهو أقرب إلى On Device AI من تطبيق النموذج الثابت أدنا
+- تنزيله مجاني من [App Store](${APP_STORE_URL}) وتعمل الدردشة المحلية الأساسية دون حساب. يعرض السجل اشتراكات Pro بسعر 3.99 و34.99 دولارًا، ومشتريات Pro مدى الحياة بسعر 49.99 و99.99 دولارًا. مزودو السحابة اختياريون وتُحتسب تكلفتهم منفصلة.
+- وفقًا لـ App Store: أجهزة iPhone وiPad بشريحة A12 Bionic أو أحدث (iOS أو iPadOS 18+)، وأجهزة Mac بشريحة M1 أو أحدث (macOS 15+)، وApple Vision Pro (visionOS 2.0+). ويوصي المطور بجهاز iPhone 14 أو أحدث بذاكرة 6 غيغابايت أو أكثر. لا يدعم أندرويد أو ويندوز أو Mac بمعالج Intel.
+- هل يمكن استيراد نماذج مخصصة في On Device AI؟
+- نعم. إضافة إلى المكتبة المدمجة التي تضم أكثر من 200 نموذج، يستورد نماذج GGUF وMLX المتوافقة من رابط أو مستودع Hugging Face أو ملف محلي.
+- هل يدعم On Device AI الميزات الصوتية؟
+- نعم. يفرّغ الكلام على الجهاز ويقرأ النص بصوت مسموع. أصوات Apple مجانية، بينما يتطلب تمييز المتحدثين واستيراد الصوت ومعظم محركات الصوت العصبية اشتراك Pro.
+- هل يتوفر On Device AI على نظارة حوسبة مكانية؟
+- نعم، على Apple Vision Pro. وهو تطبيق أصلي لنظام visionOS ويتطلب visionOS 2.0 أو أحدث. ولم نجد في هذه المراجعة إصدارًا لنظارات أخرى.
+- ماذا يعني الذكاء الاصطناعي على الجهاز؟
+- يعني أن النموذج يعمل على هاتفك أو جهازك اللوحي أو حاسوبك أو نظارتك بدلًا من خادم المزود. وفي On Device AI ينطبق ذلك على النماذج المحلية المنزّلة؛ أما مزودو السحابة الاختياريون فيعالجون البيانات عن بُعد.
+- ما البيانات التي تغادر الجهاز مع On Device AI؟
+- وفقًا للمطور، لا يرسل الاستخدام المحلي تحليلات أو بيانات قياس. وتخرج البيانات عند تنزيل النماذج، أو عند تفعيل نموذج سحابي أو البحث على الويب أو خادم MCP بعيد أو تكامل المراسلة. لم تختبر PromptQuorum حركة الشبكة.
+- سجل App Store الرسمي (المعرّف 6497060890): اسم المطور والإصدار ومتطلبات الأجهزة وأسعار المشتريات داخل التطبيق.
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- سياسة خصوصية On Device AI
+- بيان المطور بشأن ما يبقى على الجهاز وما يُرسل إلى الخدمات الاختيارية عبر الإنترنت.
+- ${APP_SITE_URL}/docs/getting-started.html
+- أدلة البدء والميزات من المطور، وتشمل توصيات الأجهزة وحدود المستوى المجاني.
+- On Device AI([ondevice-ai.app](${APP_SITE_URL}))는 개발자 Zijie Deng이 만든 iPhone·iPad·Apple 실리콘 Mac·Apple Vision Pro용 무료 앱으로, GGUF 모델용 [llama.cpp](https://github.com/ggml-org/llama.cpp)와 Apple 실리콘용 MLX라는 두 가지 로컬 추론 엔진을 사용하여 200개 이상의 다운로드 가능한 오픈 웨이트 모델을 지원하며 AI 모델을 기기에서 완전히 실행합니다. 이 앱은 [App Store](${APP_S
+- **On Device AI는 iPhone·iPad·Apple 실리콘 Mac·Apple Vision Pro용 무료 앱으로, AI 모델을 기기에서 완전히 실행하며 고정된 단일 모델 대신 200개 이상의 다운로드 가능한 오픈 웨이트 모델 중에서 선택할 수 있게 해줍니다.** GGUF 형식 모델용 [llama.cpp](https://github.com/ggml-org/llama.cpp)와 Apple 실리콘용 MLX라는 두 가지 로컬 추론 엔진을 사용하며, Llama 3, Gemma 3, Qwen3, DeepSeek, Phi-4, Mistr
+- 무료 다운로드. App Store에 Pro 구독(3.99달러, 34.99달러)과 평생 Pro(49.99달러, 99.99달러)가 표시됨
+- 그 밖에 음성 전사(화자 구분은 Pro), 지식 라이브러리, 어시스턴트·팀·플로, 예약 작업, AI 브라우저
+- A12 Bionic 이상 iPhone·iPad(iOS 18+), Apple 실리콘 Mac(macOS 15+), Apple Vision Pro(visionOS 2.0+)에서 실행
+- 그 밖에 음성 전사, 지식 라이브러리, 어시스턴트·팀·플로, 예약 작업, 음성 읽기, AI 브라우저, Vision Pro 네이티브 지원
+- A12 Bionic 이상 iPhone 또는 iPad, Apple 실리콘 Mac, 또는 Apple Vision Pro 필요
+- 사용자 모델: 링크, Hugging Face 저장소, 로컬 파일에서 호환 GGUF 및 MLX 모델 가져오기
+- 현재 버전: 1.55.0, App Store 기준 2026년 12월 8일 출시
+- A12+ iPhone/iPad / M1+ Mac / Vision Pro
+- 4단계: 내장 라이브러리로 부족하면 사용자 GGUF 또는 MLX 모델을 가져오기
+- 크기 선택: 개발자 가이드는 6~8GB iPhone에는 3B~4B 소형 모델을, 큰 모델에는 16GB 이상의 Mac을 언급합니다
+- 개발자의 시작 가이드는 RAM 6GB 이상의 iPhone 14 이상을 권장합니다. 실제 성능은 기기 메모리 대비 모델 크기에 좌우되므로 다운로드 전에 표시된 크기를 확인하십시오.
+- 음성 전사: 회의와 오디오를 기기에서 기록합니다. 화자 분리와 오디오 가져오기는 Pro가 필요합니다
+- 어시스턴트·팀·플로: 재사용 어시스턴트를 만들고 전문가를 조합하며 단계를 연결합니다(무료는 플로 1개)
+- 기기 내 음성 읽기: Apple 음성은 무료, Kokoro는 월 10회 무료, 그 밖의 신경망 엔진은 Pro가 필요합니다
+- 예약 작업: 프롬프트를 매일, 매주 또는 일정 간격으로 실행합니다. Pro 도구를 쓰는 작업은 Pro가 필요합니다
+- AI 브라우저: 직접 탐색은 무료이며 Ask AI 모드(Read, Assist, Act)는 Pro가 필요합니다
+- A12 Bionic 이상, iOS 18+ — [App Store에서 받기](${APP_STORE_URL})
+- A12 Bionic 이상, iPadOS 18+ — [App Store에서 받기](${APP_STORE_URL})
+- M1 이상, macOS 15+ — [App Store에서 받기](${APP_STORE_URL})
+- 최소 요건은 App Store 기준입니다(iPhone·iPad는 A12 Bionic). 개발자는 RAM 6GB 이상의 iPhone 14 이상을 권장합니다. Android·Windows 버전은 없으며, 해당 플랫폼 앱은 [Local LLM Software Directory](/ko/directory)에서 확인할 수 있습니다.
+- **On Device AI는 무료로 내려받을 수 있으며, 선택형 Pro 구매로 기능이 늘어납니다.** [App Store 등록 정보](${APP_STORE_URL})에는 Pro 구독이 3.99달러와 34.99달러, 평생 Pro 구매가 49.99달러와 99.99달러로 표시됩니다(미국 스토어, 본 리뷰를 위해 등록 정보에서 확인). 개발자 약관에 따르면 구독은 해지할 때까지 자동 갱신됩니다.
+- 무료 등급: 로컬 모델 채팅, 직접 탐색, 단독 AI 검색, Apple 음성. 계정 불필요
+- Pro 구매: 무료 기능과 Pro 기능은 개발자 가이드에 나와 있으며, 주요 제한은 위 표와 같습니다
+- 클라우드·서버 연결: 선택 사항이며 본인의 키나 서버를 사용합니다. OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter, Ollama, LM Studio 등 20개 제공업체가 내장되어 있고 비용은 별도입니다
+- 가격과 제한은 앱 업데이트에 따라 바뀔 수 있으며 국가마다 다릅니다. 구매 전에 App Store 등록 정보를 확인하십시오.
+- App Store 개인정보 항목에는 \"Data Not Collected\"로 표시되지만, 이는 개발자의 신고이며 Apple은 검증하지 않았다고 밝힙니다
+- 클라우드 모델, 웹 검색, 원격 MCP 서버, 메신저 연동을 켜면 관련 프롬프트, 검색어, 메시지가 해당 서비스로 전송됩니다
+- A12 이상 iPhone·iPad, Apple 실리콘 Mac 또는 Vision Pro를 사용하며 다양한 로컬 모델 중에서 고르고 싶은 경우
+- 기기가 App Store 최소 요건에 못 미치는 경우(A12 이전 iPhone·iPad, Intel Mac, iOS 18 또는 macOS 15 이전 시스템)——작동하지 않습니다
+- 화자 구분, 오디오 가져오기, 브라우저 Ask AI 모드를 무료로 쓰려는 경우——이 기능은 Pro가 필요합니다
+- **[Enclave AI](/ko/power-local-llm/enclave-ai-review-2026)** — 다른 독립 개발자의 iPhone/iPad/Mac 앱으로, 무료 다운로드에 유료 Pro 등급이 있으며 다운로드 가능한 오픈소스 모델, 맞춤 어시스턴트, 문서 채팅, Siri/단축어 자동화를 제공합니다. 아래의 고정 모델 앱보다 On Device AI에 가깝습니다.
+- [App Store](${APP_STORE_URL})에서 무료로 내려받을 수 있고 기본 로컬 채팅은 계정 없이 작동합니다. 등록 정보에는 Pro 구독 3.99달러와 34.99달러, 평생 Pro 49.99달러와 99.99달러가 표시됩니다. 클라우드 제공업체는 선택 사항이며 비용은 별도입니다.
+- App Store 기준으로 A12 Bionic 이상 iPhone·iPad(iOS 또는 iPadOS 18+), M1 이상 Mac(macOS 15+), Apple Vision Pro(visionOS 2.0+)입니다. 개발자는 RAM 6GB 이상의 iPhone 14 이상을 권장합니다. Android, Windows, Intel Mac은 지원하지 않습니다.
+- On Device AI에서 사용자 모델을 가져올 수 있습니까?
+- 네. 200개 이상의 내장 라이브러리 외에 링크, Hugging Face 저장소, 로컬 파일에서 호환 GGUF·MLX 모델을 가져올 수 있습니다.
+- 네. 기기에서 음성을 전사하고 텍스트를 읽어 줍니다. Apple 음성은 무료이며 화자 구분, 오디오 가져오기, 대부분의 신경망 음성 엔진은 Pro가 필요합니다.
+- 공간 컴퓨팅 헤드셋에서 On Device AI를 쓸 수 있습니까?
+- 네, Apple Vision Pro에서 쓸 수 있습니다. 네이티브 visionOS 앱이며 visionOS 2.0 이상이 필요합니다. 본 리뷰에서는 다른 헤드셋용 버전을 확인하지 못했습니다.
+- AI 모델이 제공업체 서버가 아니라 사용자의 휴대전화, 태블릿, 컴퓨터, 헤드셋에서 실행된다는 뜻입니다. On Device AI에서는 내려받은 로컬 모델이 해당하며, 선택형 클라우드 제공업체는 원격에서 처리합니다.
+- On Device AI를 쓸 때 어떤 데이터가 기기 밖으로 나갑니까?
+- 개발자에 따르면 로컬 사용에서는 분석 데이터나 원격 측정이 전송되지 않습니다. 모델을 내려받거나 클라우드 모델, 웹 검색, 원격 MCP 서버, 메신저 연동을 켜면 데이터가 전송됩니다. PromptQuorum은 네트워크 트래픽을 테스트하지 않았습니다.
+- 공식 App Store 등록 정보(ID 6497060890): 개발자 이름, 버전, 기기 요구 사항, 인앱 구매 가격.
+- ${APP_SITE_URL}/pages/privacy-policy.html
+- 기기에 남는 데이터와 선택형 온라인 서비스로 전송되는 데이터에 대한 개발자의 설명입니다.
+- ${APP_SITE_URL}/docs/getting-started.html
+- 개발자의 시작 및 기능 가이드로, 권장 기기와 무료 등급 제한을 담고 있습니다.
