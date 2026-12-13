@@ -17257,7 +17257,7 @@
     "title": "Saudi PDPL & Data Sovereignty: Why AI Must Run Inside the Kingdom (2026)",
     "excerpt": "Saudi PDPL Article 29, SAMA and the CLOUD Act, plus SDAIA's 2026 draft in-Kingdom storage rule: why local AI inside the Kingdom is the most defensible path.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17266,7 +17266,7 @@
     "title": "Saudi-PDPL & Datensouveränität: Warum KI im Königreich laufen muss (2026)",
     "excerpt": "Saudi-PDPL Art. 29, SAMA und CLOUD Act plus SDAIA-Entwurf 2026 zur Speicherung im Königreich: Warum lokale KI im Königreich ein vertretbarer Weg ist.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17275,7 +17275,7 @@
     "title": "PDPL saoudienne et souveraineté des données : pourquoi l'IA doit fonctionner dans le Royaume (2026)",
     "excerpt": "Article 29 de la PDPL saoudienne, SAMA et CLOUD Act, plus le projet 2026 de la SDAIA sur le stockage dans le Royaume : pourquoi l'IA locale est la voie la plus défendable.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17284,7 +17284,7 @@
     "title": "サウジPDPLとデータ主権：なぜAIは王国内で稼働させる必要があるのか（2026年）",
     "excerpt": "サウジPDPL第29条、SAMA、CLOUD Actに加え、SDAIAの2026年王国内保存規定案：王国内のローカルAIが最も妥当な選択である理由。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17293,7 +17293,7 @@
     "title": "沙特 PDPL 与数据主权：为何 AI 必须在王国境内运行（2026）",
     "excerpt": "沙特 PDPL 第 29 条、SAMA 与 CLOUD Act，加上 SDAIA 2026 年境内存储规定草案：为何王国境内的本地 AI 是最稳妥的路径。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17302,7 +17302,7 @@
     "title": "PDPL saudí y soberanía de datos: por qué la IA debe ejecutarse dentro del Reino (2026)",
     "excerpt": "Artículo 29 de la PDPL saudí, SAMA y CLOUD Act, más el borrador 2026 de la SDAIA sobre almacenamiento en el Reino: por qué la IA local es la vía más defendible.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17311,7 +17311,7 @@
     "title": "PDPL saudita e soberania de dados: por que a IA deve rodar dentro do Reino (2026)",
     "excerpt": "Artigo 29 da PDPL saudita, SAMA e CLOUD Act, mais o projeto de 2026 da SDAIA sobre armazenamento no Reino: por que a IA local é o caminho mais defensável.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17320,7 +17320,7 @@
     "title": "نظام حماية البيانات الشخصية السعودي وسيادة البيانات: لماذا يجب تشغيل الذكاء الاصطناعي داخل المملكة (⁨2026⁩)",
     "excerpt": "المادة 29 من PDPL السعودي وSAMA وCLOUD Act، مع مسودة SDAIA لعام 2026 بشأن التخزين داخل المملكة: لماذا الذكاء الاصطناعي المحلي هو الأكثر قابلية للدفاع عنه.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17329,7 +17329,7 @@
     "title": "사우디 PDPL과 데이터 주권: AI를 왕국 내에서 실행해야 하는 이유 (2026)",
     "excerpt": "사우디 PDPL 제29조, SAMA, CLOUD Act와 SDAIA의 2026년 왕국 내 저장 규정 초안: 왕국 내 로컬 AI가 가장 방어 가능한 경로인 이유.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -17743,16 +17743,16 @@
     "title": "Running Local AI on the Galaxy S26: On-Device AI Explained (2026)",
     "excerpt": "Galaxy S26 on-device AI explained: what the Samsung Personal Data Engine does, which Galaxy AI features need the cloud, and how to run local LLMs on Exynos 2600 or Snapdragon.",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
-    "title": "Galaxy S26 Lokale KI Leitfaden: Galaxy AI & NPU erklär (2026)",
+    "title": "Galaxy S26 Lokale KI Leitfaden: Galaxy AI & NPU erklärt (2026)",
     "excerpt": "Galaxy S26 Lokale KI erklärt: Was die Samsung Personal Data Engine leistet, welche Galaxy-AI-Funktionen die Cloud brauchen und wie Sie lokale LLMs ausführen.",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -17761,7 +17761,7 @@
     "title": "Guide Galaxy S26 IA Locale: Galaxy AI et NPU Expliqués (2026)",
     "excerpt": "Galaxy S26 IA locale expliquée: ce que fait le Personal Data Engine de Samsung, quelles fonctions Galaxy AI exigent le cloud, et comment exécuter des LLM locaux sur Exynos 2600 ou Snapdragon.",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -17770,7 +17770,7 @@
     "title": "Galaxy S26 でのローカル AI 実行: オンデバイス AI を完全解説 (2026)",
     "excerpt": "Galaxy S26のオンデバイスAIを解説: Personal Data Engineの役割、クラウドが必要なGalaxy AI機能、Exynos 2600/SnapdragonでのローカルLLM実行方法。",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -17779,7 +17779,7 @@
     "title": "在Galaxy S26上运行本地AI: 本地设备AI解析指南 (2026)",
     "excerpt": "Galaxy S26本地设备AI解析: 三星Personal Data Engine的作用、哪些Galaxy AI功能需要云,以及如何在Exynos 2600或骁龙上运行本地LLM。",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -17788,7 +17788,7 @@
     "title": "Ejecutar IA Local en Galaxy S26: IA en Dispositivo Explicada (2026)",
     "excerpt": "Galaxy S26 IA en dispositivo: qué hace el Personal Data Engine de Samsung, qué funciones Galaxy AI necesitan la nube y cómo ejecutar LLM locales en Exynos 2600 o Snapdragon.",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -17797,7 +17797,7 @@
     "title": "Executar IA Local no Galaxy S26: IA no Dispositivo Explicada (2026)",
     "excerpt": "IA no dispositivo do Galaxy S26: o que faz o Personal Data Engine da Samsung, quais recursos do Galaxy AI precisam de nuvem e como rodar LLMs locais no Exynos 2600 ou Snapdragon.",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -17806,7 +17806,7 @@
     "title": "تشغيل الذكاء الاصطناعي المحلي على ⁨Galaxy S26⁩: شرح الذكاء الاصطناعي على الجهاز (⁨2026⁩)",
     "excerpt": "ما الذي يفعله Samsung Personal Data Engine على Galaxy S26، وأي ميزات Galaxy AI تحتاج إلى السحابة، وكيف تشغّل نماذج LLM محلية على Exynos 2600 أو Snapdragon.",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -17815,7 +17815,7 @@
     "title": "갤럭시 S26 온디바이스 AI 완벽 가이드: Galaxy AI·NPU 작동 원리 (2026)",
     "excerpt": "갤럭시 S26 온디바이스 AI 설명: 삼성 Personal Data Engine의 역할, 클라우드가 필요한 Galaxy AI 기능, Exynos 2600과 Snapdragon에서 로컬 LLM을 실행하는 방법",
     "publishDate": "2026-06-15",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/galaxy-s26-local-ai-on-device-2026",
     "cluster": "local-llms"
   },
@@ -18389,7 +18389,7 @@
   {
     "lang": "en",
     "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
-    "excerpt": "LangGraph has 40.6k stars and is MIT-licensed, CrewAI is free for 50 runs a month, n8n Cloud starts at 20 euros. AutoGen is in maintenance mode.",
+    "excerpt": "LangGraph has 40.6k stars and is MIT-licensed, CrewAI is free for 50 runs a month, n8n Cloud starts at 20 euros. AutoGen is archived.",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/local-llms/best-ai-agent-framework",
@@ -18398,7 +18398,7 @@
   {
     "lang": "de",
     "title": "Bestes KI-Agenten-Framework 2026: LangGraph, CrewAI oder n8n",
-    "excerpt": "LangGraph hat 40,6k Sterne und MIT-Lizenz, CrewAI ist bis 50 Ausführungen im Monat kostenlos, n8n Cloud startet bei 20 Euro. AutoGen ist im Wartungsmodus.",
+    "excerpt": "LangGraph hat 40,6k Sterne und MIT-Lizenz, CrewAI ist bis 50 Ausführungen im Monat kostenlos, n8n Cloud startet bei 20 Euro. AutoGen ist archiviert.",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/de/local-llms/best-ai-agent-framework",
@@ -18407,7 +18407,7 @@
   {
     "lang": "fr",
     "title": "Meilleur framework d'agents IA 2026 : LangGraph, CrewAI ou n8n",
-    "excerpt": "LangGraph compte 40,6k etoiles sous licence MIT, CrewAI est gratuit jusqu'a 50 executions par mois, n8n Cloud demarre a 20 euros. AutoGen est en mode maintenance. Verifie en aout 2026.",
+    "excerpt": "LangGraph compte 40,6k etoiles sous licence MIT, CrewAI est gratuit jusqu'a 50 executions par mois, n8n Cloud demarre a 20 euros. AutoGen est archive. Verifie en aout 2026.",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/fr/local-llms/best-ai-agent-framework",
@@ -18416,7 +18416,7 @@
   {
     "lang": "ja",
     "title": "2026年 最適なAIエージェント基盤：LangGraph・CrewAI・n8n",
-    "excerpt": "LangGraphはスター4.06万でMITライセンス、CrewAIは月50実行まで無料、n8n Cloudは月20ユーロから。AutoGenはメンテナンスモード。2026年8月時点で確認。",
+    "excerpt": "LangGraphはスター4.06万でMITライセンス、CrewAIは月50実行まで無料、n8n Cloudは月20ユーロから。AutoGenはアーカイブ済み。2026年8月時点で確認。",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/ja/local-llms/best-ai-agent-framework",
@@ -18425,7 +18425,7 @@
   {
     "lang": "zh",
     "title": "2026 年最佳 AI 智能体框架：LangGraph、CrewAI 与 n8n",
-    "excerpt": "LangGraph 有 4.06 万星标并采用 MIT 许可，CrewAI 每月 50 次执行免费，n8n Cloud 每月 20 欧元起。AutoGen 已进入维护模式。",
+    "excerpt": "LangGraph 有 4.06 万星标并采用 MIT 许可，CrewAI 每月 50 次执行免费，n8n Cloud 每月 20 欧元起。AutoGen 已归档。",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/zh/local-llms/best-ai-agent-framework",
@@ -18434,7 +18434,7 @@
   {
     "lang": "es",
     "title": "Mejor framework de agentes de IA 2026: LangGraph, CrewAI o n8n",
-    "excerpt": "LangGraph tiene 40,6k estrellas y licencia MIT, CrewAI es gratis hasta 50 ejecuciones al mes, n8n Cloud desde 20 euros. AutoGen está en modo mantenimiento.",
+    "excerpt": "LangGraph tiene 40,6k estrellas y licencia MIT, CrewAI es gratis hasta 50 ejecuciones al mes, n8n Cloud desde 20 euros. AutoGen está archivado.",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/es/local-llms/best-ai-agent-framework",
@@ -18443,7 +18443,7 @@
   {
     "lang": "pt",
     "title": "Melhor framework de agentes de IA 2026: LangGraph, CrewAI ou n8n",
-    "excerpt": "LangGraph tem 40,6 mil estrelas e licenca MIT, CrewAI e gratuito ate 50 execucoes por mes, n8n Cloud comeca em 20 euros. O AutoGen esta em modo manutencao.",
+    "excerpt": "LangGraph tem 40,6 mil estrelas e licenca MIT, CrewAI e gratuito ate 50 execucoes por mes, n8n Cloud comeca em 20 euros. O AutoGen esta arquivado.",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/pt/local-llms/best-ai-agent-framework",
@@ -18452,7 +18452,7 @@
   {
     "lang": "ar",
     "title": "أفضل إطار عمل لوكلاء الذكاء الاصطناعي 2026: LangGraph وCrewAI وn8n",
-    "excerpt": "أداة LangGraph لديها 40.6 ألف نجمة برخصة MIT، وCrewAI مجانية حتى 50 تنفيذًا شهريًا، وn8n Cloud تبدأ من 20 يورو. وAutoGen في وضع الصيانة. جرى.",
+    "excerpt": "أداة LangGraph لديها 40.6 ألف نجمة برخصة MIT، وCrewAI مجانية حتى 50 تنفيذًا شهريًا، وn8n Cloud تبدأ من 20 يورو. وAutoGen مؤرشفة. جرى.",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/ar/local-llms/best-ai-agent-framework",
@@ -18461,7 +18461,7 @@
   {
     "lang": "ko",
     "title": "2026년 최고의 AI 에이전트 프레임워크: LangGraph, CrewAI, n8n",
-    "excerpt": "LangGraph는 별 4.06만에 MIT 라이선스, CrewAI는 월 50회 실행까지 무료, n8n Cloud는 월 20유로부터. AutoGen은 유지보수 모드입니다.",
+    "excerpt": "LangGraph는 별 4.06만에 MIT 라이선스, CrewAI는 월 50회 실행까지 무료, n8n Cloud는 월 20유로부터. AutoGen은 아카이브되었습니다.",
     "publishDate": "2026-08-28",
     "dateModified": "2026-12-13",
     "url": "/ko/local-llms/best-ai-agent-framework",
@@ -19849,7 +19849,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG in 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT on 5,047 pages: AnythingLLM has the best citations (6% hallucination), PrivateGPT the fastest retrieval (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19858,7 +19858,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Die beste lokale RAG 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT auf 5.047 Seiten getestet: AnythingLLM zitiert am besten (6 % Halluzination), PrivateGPT ruft am schnellsten ab (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19867,7 +19867,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI : La meilleure RAG locale 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT sur 5 047 pages : AnythingLLM cite le mieux (6 % d'hallucinations), PrivateGPT récupère le plus vite (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19876,7 +19876,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI：2026年のベストローカルRAG",
     "excerpt": "AnythingLLM・Open WebUI・PrivateGPTを5,047ページで比較。引用はAnythingLLM（ハルシネーション6%）、検索速度はPrivateGPT（240ms）が最良。2026年版。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19885,7 +19885,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI：2026年最佳本地RAG平台",
     "excerpt": "AnythingLLM、Open WebUI、PrivateGPT在5,047页语料上的实测：AnythingLLM引用最佳（幻觉率6%），PrivateGPT检索最快（240毫秒）。2026年。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19894,7 +19894,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: El mejor RAG local en 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT en 5.047 páginas: AnythingLLM cita mejor (6 % de alucinaciones) y PrivateGPT recupera más rápido (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19903,7 +19903,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: O melhor RAG local em 2026",
     "excerpt": "AnythingLLM vs Open WebUI vs PrivateGPT em 5.047 páginas: AnythingLLM cita melhor (6% de alucinações) e PrivateGPT recupera mais rápido (240 ms). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19912,7 +19912,7 @@
     "title": "⁨AnythingLLM⁩ مقابل ⁨PrivateGPT⁩ مقابل ⁨Open WebUI⁩: أفضل ⁨RAG⁩ محلي في ⁨2026⁩",
     "excerpt": "AnythingLLM وOpen WebUI وPrivateGPT على 5,047 صفحة: AnythingLLM الأفضل استشهادًا (هلوسة 6%) وPrivateGPT الأسرع استرجاعًا (240 مللي ثانية). 2026.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -19921,7 +19921,7 @@
     "title": "AnythingLLM vs PrivateGPT vs Open WebUI: 2026년 최고의 로컬 RAG 플랫폼 비교",
     "excerpt": "AnythingLLM·Open WebUI·PrivateGPT를 5,047페이지로 비교. 인용은 AnythingLLM(환각률 6%), 검색 속도는 PrivateGPT(240ms)가 가장 우수합니다. 2026년.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
     "cluster": "power-local-llm"
   },
@@ -20659,7 +20659,7 @@
     "title": "Best VPN for AI Privacy: Protect Your Local LLM Setup 2026",
     "excerpt": "ProtonVPN, NordVPN, Mullvad and Surfshark compared for protecting a local LLM setup: no-logs policy, jurisdiction, WireGuard, and August 2026 pricing.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20668,7 +20668,7 @@
     "title": "Bestes VPN für KI-Datenschutz: Schützen Sie Ihr lokales LLM-Setup 2026",
     "excerpt": "ProtonVPN, NordVPN, Mullvad und Surfshark im Vergleich für lokale LLM-Setups: No-Logs, Rechtsprechung, WireGuard und Preise.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20677,7 +20677,7 @@
     "title": "Meilleur VPN pour la confidentialité de l'IA : protégez votre LLM local 2026",
     "excerpt": "ProtonVPN, NordVPN, Mullvad et Surfshark comparés pour protéger un LLM local : politique sans journaux, juridiction, WireGuard et tarifs de août 2026.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20686,7 +20686,7 @@
     "title": "AIプライバシーに最適なVPN：ローカルLLM環境を守る 2026",
     "excerpt": "ProtonVPN、NordVPN、Mullvad、SurfsharkをローカルLLM環境の保護という観点で比較：ノーログポリシー、管轄地、WireGuard、価格。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20695,7 +20695,7 @@
     "title": "AI 隐私最佳 VPN：保护你的本地 LLM 环境 2026",
     "excerpt": "对比 ProtonVPN、NordVPN、Mullvad 和 Surfshark 对本地 LLM 环境的保护：无日志政策、司法管辖区、WireGuard 以及价格。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20704,7 +20704,7 @@
     "title": "Mejor VPN para la privacidad con IA: protege tu entorno de LLM local 2026",
     "excerpt": "ProtonVPN, NordVPN, Mullvad y Surfshark comparados para proteger un entorno LLM local: política sin registros, jurisdicción, WireGuard y precios de 2026.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20713,7 +20713,7 @@
     "title": "Melhor VPN para privacidade com IA: proteja sua configuração de LLM local 2026",
     "excerpt": "ProtonVPN, NordVPN, Mullvad e Surfshark comparados para proteger uma configuração de LLM local: política sem registros, jurisdição, WireGuard e preços de agosto de 2026.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20722,7 +20722,7 @@
     "title": "أفضل شبكة ⁨VPN⁩ لخصوصية الذكاء الاصطناعي: احمِ بيئة نموذج اللغة المحلي ⁨2026⁩",
     "excerpt": "ProtonVPN وNordVPN وMullvad وSurfshark مقارنةً لحماية نماذج LLM المحلية — تقييم سياسة عدم السجلات والاختصاص القضائي ودعم WireGuard وأسعار 2026.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -20731,7 +20731,7 @@
     "title": "2026년 AI 프라이버시를 위한 최고의 VPN: 로컬 LLM 환경 보호",
     "excerpt": "ProtonVPN, NordVPN, Mullvad, Surfshark를 로컬 LLM 환경 보호 기준으로 비교: 무로그 정책, 관할권, WireGuard, 2026년 가격.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
     "cluster": "power-local-llm"
   },
@@ -21631,7 +21631,7 @@
     "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
     "excerpt": "What local AI on iPhone can and cannot do in 2026: chip and RAM limits, Apple Intelligence, App Store rules, and the iPhone apps we cover by use case.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21640,7 +21640,7 @@
     "title": "Lokale KI auf dem iPhone 2026: Was möglich ist, was nicht und welche iPhone-Apps wir behandeln",
     "excerpt": "Was lokale KI auf dem iPhone 2026 kann und was nicht: Chip- und RAM-Grenzen, Apple Intelligence, App-Store-Regeln und iPhone-Apps nach Einsatzzweck.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21649,7 +21649,7 @@
     "title": "IA locale sur iPhone en 2026 : ce qui est possible, ce qui ne l'est pas, et les applications iPhone que nous couvrons",
     "excerpt": "Ce que l'IA locale sur iPhone peut et ne peut pas faire en 2026 : limites de puce et de RAM, Apple Intelligence, règles App Store et apps par usage.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21658,7 +21658,7 @@
     "title": "2026年のiPhoneローカルAI：できること、できないこと、当サイトが扱うiPhoneアプリ",
     "excerpt": "iPhoneのローカルAIでできること・できないことを2026年版で解説。チップとRAMの限界、Apple Intelligence、App Storeの規則、用途別のiPhoneアプリを紹介します。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21667,7 +21667,7 @@
     "title": "iPhone本地AI 2026：能做什么、不能做什么，以及我们收录的iPhone应用",
     "excerpt": "2026年iPhone本地AI能做什么、不能做什么：芯片与内存限制、Apple Intelligence、App Store规则，以及按用途整理的我们收录的iPhone应用。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21676,7 +21676,7 @@
     "title": "IA local en iPhone en 2026: qué es posible, qué no y las apps de iPhone que cubrimos",
     "excerpt": "Qué puede y qué no puede hacer la IA local en iPhone en 2026: límites de chip y RAM, Apple Intelligence, reglas de la App Store y apps según el uso.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21685,7 +21685,7 @@
     "title": "IA local no iPhone em 2026: o que é possível, o que não é e os apps de iPhone que cobrimos",
     "excerpt": "O que a IA local no iPhone faz e não faz em 2026: limites de chip e RAM, Apple Intelligence, regras da App Store e os apps de iPhone por caso de uso.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21694,7 +21694,7 @@
     "title": "الذكاء الاصطناعي المحلي على iPhone في 2026: ما الممكن وما غير الممكن وتطبيقات iPhone التي نغطيها",
     "excerpt": "ما يمكن للذكاء الاصطناعي المحلي على iPhone فعله وما لا يمكنه في 2026: حدود الشريحة وRAM وApple Intelligence وقواعد App Store وتطبيقات حسب الاستخدام.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -21703,7 +21703,7 @@
     "title": "2026년 iPhone 로컬 AI: 가능한 것, 불가능한 것, 그리고 이 가이드가 다루는 iPhone 앱",
     "excerpt": "2026년 iPhone 로컬 AI로 되는 것과 안 되는 것: 칩·RAM 한계, Apple Intelligence, App Store 규정, 용도별 iPhone 앱 정리.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/local-ai-on-iphone-guide",
     "cluster": "power-local-llm"
   },
@@ -28759,7 +28759,7 @@
     "title": "Agent Zero Review: Features, Install, Alternatives",
     "excerpt": "Agent Zero is a free, MIT-licensed, open-source AI agent framework that runs in Docker. Verified GitHub data, the real docker run install command, features, and alternatives.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28768,7 +28768,7 @@
     "title": "Agent Zero Review: Funktionen, Installation, Alternativen",
     "excerpt": "Agent Zero ist ein kostenloses, MIT-lizenziertes Open-Source-KI-Agenten-Framework, das in Docker läuft. Verifizierte GitHub-Daten, der echte docker-run-Installationsbefehl, Funktionen und Alternativen.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28777,7 +28777,7 @@
     "title": "Agent Zero: fonctionnalités, installation, alternatives",
     "excerpt": "Agent Zero est un framework d'agent IA open source, gratuit, sous licence MIT, qui s'exécute dans Docker. Données GitHub vérifiées, véritable commande d'installation docker run, fonctionnalités et alternatives.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28786,7 +28786,7 @@
     "title": "Agent Zeroレビュー:機能・インストール・代替ツール",
     "excerpt": "Agent Zeroは、Dockerで動く無料・MITライセンスのオープンソースAIエージェントフレームワーク。実際のGitHubデータ、実際のdocker runインストールコマンド、機能、代替ツールを検証。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28795,7 +28795,7 @@
     "title": "Agent Zero 评测：功能、安装与替代方案",
     "excerpt": "Agent Zero 是一个免费、MIT 许可、在 Docker 中运行的开源 AI 智能体框架。本文提供经核实的 GitHub 数据、真实的 docker run 安装命令、功能介绍及替代方案。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28804,7 +28804,7 @@
     "title": "Agent Zero: análisis — funciones, instalación y alternativas",
     "excerpt": "Agent Zero es un framework de agentes de IA gratuito, de código abierto y con licencia MIT, que se ejecuta en Docker. Datos verificados de GitHub, el comando real de instalación con docker run, funciones y alternativas.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28813,7 +28813,7 @@
     "title": "Agent Zero: Análise — Recursos, Instalação, Alternativas",
     "excerpt": "Agent Zero é um framework de agente de IA gratuito, open-source sob licença MIT, que roda em Docker. Dados verificados no GitHub, o comando real de instalação via docker run, recursos e alternativas.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28822,7 +28822,7 @@
     "title": "مراجعة Agent Zero: المزايا والتثبيت والبدائل",
     "excerpt": "Agent Zero إطار عمل مجاني ومفتوح المصدر برخصة MIT لوكيل ذكاء اصطناعي يعمل عبر Docker. بيانات موثقة من GitHub، وأمر التثبيت الفعلي عبر docker run، والمزايا والبدائل.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28831,7 +28831,7 @@
     "title": "Agent Zero 리뷰: 기능, 설치, 대안",
     "excerpt": "Agent Zero는 Docker에서 실행되는 무료 MIT 라이선스 오픈소스 AI 에이전트 프레임워크입니다. 검증된 GitHub 데이터, 실제 docker run 설치 명령어, 기능, 대안을 확인하세요.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/agent-zero-review",
     "cluster": "power-local-llm"
   },
@@ -28921,7 +28921,7 @@
     "title": "TaskWeaver Review: Features, Status, Alternatives",
     "excerpt": "TaskWeaver is Microsoft's free, MIT-licensed code-first agent framework for data analytics — archived March 2026. Verified GitHub data, install steps, and alternatives.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28930,7 +28930,7 @@
     "title": "TaskWeaver Review: Funktionen, Status, Alternativen",
     "excerpt": "TaskWeaver ist Microsofts kostenloses, MIT-lizenziertes code-first Agenten-Framework für Datenanalyse — archiviert im März 2026. Verifizierte GitHub-Daten, Installation, Alternativen.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28939,7 +28939,7 @@
     "title": "TaskWeaver: avis, fonctionnalités, statut, alternatives",
     "excerpt": "TaskWeaver est le framework d'agent code-first gratuit et sous licence MIT de Microsoft pour l'analyse de données — archivé en mars 2026. Données GitHub vérifiées, installation, alternatives.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28948,7 +28948,7 @@
     "title": "TaskWeaverレビュー：機能・状態・代替ツール",
     "excerpt": "TaskWeaverはMicrosoftによる無料・MITライセンスのデータ分析向けコードファーストエージェントフレームワーク——2026年3月にアーカイブ。検証済みGitHubデータ、インストール手順、代替案。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28957,7 +28957,7 @@
     "title": "TaskWeaver评测：功能、状态、替代方案",
     "excerpt": "TaskWeaver是微软免费、MIT许可的数据分析代码优先智能体框架——已于2026年3月归档。已核实的GitHub数据、安装步骤与替代方案。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28966,7 +28966,7 @@
     "title": "TaskWeaver: reseña, funciones, estado, alternativas",
     "excerpt": "TaskWeaver es el framework de agente code-first gratuito y con licencia MIT de Microsoft para análisis de datos — archivado en marzo de 2026. Datos verificados de GitHub, instalación y alternativas.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28975,7 +28975,7 @@
     "title": "TaskWeaver: análise, recursos, status, alternativas",
     "excerpt": "O TaskWeaver é o framework de agente code-first gratuito e licenciado sob MIT da Microsoft para análise de dados — arquivado em março de 2026. Dados verificados do GitHub, instalação e alternativas.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28984,7 +28984,7 @@
     "title": "مراجعة TaskWeaver: الميزات والحالة والبدائل",
     "excerpt": "TaskWeaver هو إطار عمل مايكروسوفت المجاني، المرخّص بموجب MIT، والقائم أولاً على الكود لتحليل البيانات — أُرشف في مارس 2026. بيانات GitHub موثّقة، خطوات التثبيت، والبدائل.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -28993,7 +28993,7 @@
     "title": "TaskWeaver 리뷰: 기능, 상태, 대안",
     "excerpt": "TaskWeaver는 Microsoft의 무료 MIT 라이선스 데이터 분석용 코드 우선 에이전트 프레임워크입니다 — 2026년 3월 보관 처리됨. 검증된 GitHub 데이터, 설치 방법, 대안을 확인하세요.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/taskweaver-review",
     "cluster": "power-local-llm"
   },
@@ -29650,7 +29650,7 @@
     "title": "RAGFlow Review: Citation-Grade RAG for Complex Documents",
     "excerpt": "RAGFlow review 2026: open-source (Apache 2.0) RAG engine with layout-aware document parsing and traceable citations. Self-hosting, setup, and comparison vs Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29659,7 +29659,7 @@
     "title": "RAGFlow-Rezension: Dokumentenverständnis & Zitate ab 16 GB RAM",
     "excerpt": "RAGFlow-Rezension 2026: Open-Source-RAG-Engine (Apache 2.0) mit layoutbewusster Dokumentenanalyse und nachvollziehbaren Zitaten. Self-Hosting, Setup und Vergleich zu Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29668,7 +29668,7 @@
     "title": "RAGFlow: moteur RAG pour documents complexes (guide)",
     "excerpt": "RAGFlow, guide 2026 : moteur RAG open source (Apache 2.0) avec analyse de documents sensible à la mise en page et citations traçables. Auto-hébergement, installation, comparaison avec Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29677,7 +29677,7 @@
     "title": "RAGFlow徹底比較：表・スキャンPDFに強い引用付きRAGエンジン",
     "excerpt": "RAGFlowレビュー2026：レイアウト認識の文書解析と追跡可能な引用を備えたオープンソース（Apache 2.0）RAGエンジン。セルフホスト手順とQuivr・Dify・LlamaIndexとの比較。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29686,7 +29686,7 @@
     "title": "RAGFlow：深度文档理解RAG引擎,支持引用溯源与本地部署",
     "excerpt": "RAGFlow 2026评测:开源(Apache 2.0)RAG引擎,具备版面感知文档解析与可追溯引用。自托管部署步骤,以及与Quivr、Dify、LlamaIndex的对比。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29695,7 +29695,7 @@
     "title": "RAGFlow: motor RAG con citas verificables para documentos complejos",
     "excerpt": "RAGFlow 2026: motor RAG de código abierto (Apache 2.0) con análisis de documentos sensible al diseño y citas verificables. Autoalojamiento, instalación y comparación con Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29704,7 +29704,7 @@
     "title": "RAGFlow: RAG com citações rastreáveis para documentos complexos",
     "excerpt": "RAGFlow, avaliação 2026: motor RAG open source (Apache 2.0) com análise de documentos sensível ao layout e citações rastreáveis. Auto-hospedagem, instalação e comparação com Quivr, Dify, LlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29713,7 +29713,7 @@
     "title": "مراجعة RAGFlow: محرك RAG لفهم المستندات المعقدة والاستشهادات الموثوقة",
     "excerpt": "مراجعة RAGFlow 2026: محرك RAG مفتوح المصدر (Apache 2.0) بتحليل مستندات واعٍ بالتخطيط واستشهادات قابلة للتتبع. الاستضافة الذاتية والإعداد والمقارنة مع Quivr وDify وLlamaIndex.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -29722,7 +29722,7 @@
     "title": "RAGFlow 리뷰: 복잡한 문서 이해와 인용 추적 RAG 엔진",
     "excerpt": "RAGFlow 리뷰 2026: 레이아웃 인식 문서 분석과 추적 가능한 인용을 갖춘 오픈소스(Apache 2.0) RAG 엔진. 셀프호스팅 설치 방법과 Quivr·Dify·LlamaIndex와의 비교.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/ragflow-document-understanding-rag-review",
     "cluster": "power-local-llm"
   },
@@ -34429,7 +34429,7 @@
     "title": "Cognira Review: A Self-Learning AI Assistant With a Local Binary and Private Memory",
     "excerpt": "Cognira is a solo-developer AI chat assistant with a guarded learning loop, private per-user memory, and a local Windows/macOS/Linux binary (Cognira Entity). Pricing and license as the vendor states them, plus open questions.",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34438,7 +34438,7 @@
     "title": "Cognira Review: Ein selbstlernender KI-Assistent mit lokaler Binärdatei und privatem Gedächtnis",
     "excerpt": "Cognira ist ein KI-Chat-Assistent eines Einzelentwicklers mit geführter Lernschleife, privatem Gedächtnis pro Nutzer und lokaler Windows/macOS/Linux-Binärdatei (Cognira Entity). Preise und Lizenz laut Anbieter sowie offene Fragen.",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34447,7 +34447,7 @@
     "title": "Avis Cognira : un assistant IA auto-apprenant avec binaire local et mémoire privée",
     "excerpt": "Cognira est un assistant de chat IA d'un développeur indépendant : boucle d'apprentissage encadrée, mémoire privée par utilisateur, binaire local Windows/macOS/Linux (Cognira Entity). Tarifs, licence et points non vérifiés.",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34456,7 +34456,7 @@
     "title": "Cogniraレビュー：ローカルバイナリとプライベート記憶を備えた自己学習型AIアシスタント",
     "excerpt": "Cogniraは個人開発者によるAIチャットアシスタントで、ガード付き学習ループ、ユーザーごとのプライベート記憶、ローカルのWindows/macOS/Linuxバイナリ（Cognira Entity）を備えます。提供元の公表する料金・ライセンスと未解決の疑問点。",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34465,7 +34465,7 @@
     "title": "Cognira评测：具备本地二进制程序和私人记忆的自学习AI助手",
     "excerpt": "Cognira是一款由个人开发者打造的AI聊天助手，具备受控学习循环、按用户区分的私人记忆，以及本地Windows/macOS/Linux二进制程序（Cognira Entity）。供应商公布的定价、许可与未解疑点。",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34474,7 +34474,7 @@
     "title": "Análisis de Cognira: un asistente de IA autoaprendiz con binario local y memoria privada",
     "excerpt": "Cognira es un asistente de chat de IA de un desarrollador independiente, con bucle de aprendizaje supervisado, memoria privada por usuario y binario local para Windows/macOS/Linux (Cognira Entity). Precios y licencia según el proveedor, y dudas abiertas.",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34483,7 +34483,7 @@
     "title": "Análise do Cognira: um assistente de IA autoaprendiz com binário local e memória privada",
     "excerpt": "Cognira é um assistente de chat de IA de um desenvolvedor independente, com loop de aprendizado supervisionado, memória privada por usuário e binário local para Windows/macOS/Linux (Cognira Entity). Preços e licença conforme o fornecedor, e dúvidas em aberto.",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34492,7 +34492,7 @@
     "title": "مراجعة Cognira: مساعد ذكاء اصطناعي ذاتي التعلم بملف تنفيذي محلي وذاكرة خاصة",
     "excerpt": "Cognira مساعد دردشة ذكاء اصطناعي من مطوّر مستقل، بحلقة تعلّم محروسة وذاكرة خاصة لكل مستخدم وملف تنفيذي محلي لأنظمة Windows وmacOS وLinux (Cognira Entity). الأسعار والترخيص كما يعلنها المزوّد، إضافة إلى النقاط غير المحسومة.",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -34501,7 +34501,7 @@
     "title": "Cognira 리뷰: 로컬 바이너리와 개인 메모리를 갖춘 자기 학습형 AI 어시스턴트",
     "excerpt": "Cognira는 개인 개발자가 만든 AI 채팅 어시스턴트로, 가드 학습 루프, 사용자별 비공개 메모리, 로컬 Windows/macOS/Linux 바이너리(Cognira Entity)를 갖추고 있습니다. 제공업체가 밝힌 가격과 라이선스, 미해결 의문점.",
     "publishDate": "2026-09-26",
-    "dateModified": "2026-10-05",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/cognira-review",
     "cluster": "power-local-llm"
   },
@@ -38965,7 +38965,7 @@
     "title": "LLaMA-Factory Review: Fine-Tune 100+ LLMs via Web UI",
     "excerpt": "LLaMA-Factory fine-tunes 100+ open LLMs free via web UI or CLI. See exact VRAM needs, pip/Docker install steps, and how it compares to Unsloth in 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -38974,7 +38974,7 @@
     "title": "LLaMA-Factory Review: 100+ LLMs per Web-UI Fine-Tunen",
     "excerpt": "LLaMA-Factory passt über 100 offene LLMs kostenlos per Web-UI oder CLI an. VRAM-Bedarf, pip/Docker-Installation und Vergleich mit Unsloth für 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -38983,7 +38983,7 @@
     "title": "LLaMA-Factory: Affiner 100+ LLM via une Interface Web",
     "excerpt": "LLaMA-Factory affine plus de 100 LLM ouverts gratuitement via le web ou la CLI. VRAM nécessaire, installation pip/Docker, comparaison avec Unsloth.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -38992,7 +38992,7 @@
     "title": "LLaMA-Factoryレビュー：Web UIで100以上のLLMをファインチューニング",
     "excerpt": "LLaMA-Factoryは100以上のLLMを無料でWeb UIやCLIから学習。必要VRAM、pip/Dockerの導入手順、Unslothとの比較を2026年版で解説。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -39001,7 +39001,7 @@
     "title": "LLaMA-Factory评测：通过Web界面微调100+个LLM",
     "excerpt": "LLaMA-Factory免费支持通过Web界面或CLI微调100多个开源LLM。查看显存需求、pip/Docker安装步骤，以及2026年与Unsloth的对比。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -39010,7 +39010,7 @@
     "title": "LLaMA-Factory: Ajustar 100+ LLM con Interfaz Web",
     "excerpt": "LLaMA-Factory ajusta más de 100 LLM abiertos gratis vía web o CLI. VRAM necesaria, instalación con pip/Docker y comparación con Unsloth en 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -39019,7 +39019,7 @@
     "title": "LLaMA-Factory: Fine-Tuning de 100+ LLMs via Web",
     "excerpt": "O LLaMA-Factory ajusta mais de 100 LLMs abertos de graça via web ou CLI. VRAM necessária, instalação via pip/Docker e comparação com o Unsloth em 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -39028,7 +39028,7 @@
     "title": "مراجعة LLaMA-Factory: ضبط أكثر من 100 نموذج عبر واجهة ويب",
     "excerpt": "LLaMA-Factory يضبط أكثر من 100 نموذج لغوي مجانًا عبر الويب أو CLI. يوضح احتياجات VRAM وخطوات تثبيت pip/Docker ومقارنته بـUnsloth لعام 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -39037,7 +39037,7 @@
     "title": "LLaMA-Factory 리뷰: 웹 UI로 100개 이상 LLM 파인튜닝",
     "excerpt": "LLaMA-Factory는 웹 UI나 CLI로 100개 이상의 LLM을 무료로 파인튜닝합니다. VRAM 요구량, pip/Docker 설치, 2026년 Unsloth 비교까지 확인하세요.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/llama-factory-review",
     "cluster": "power-local-llm"
   },
@@ -40828,7 +40828,7 @@
     "title": "Local AI Mail Review: Brand-New Android Email Client with an On-Device AI",
     "excerpt": "Local AI Mail review: a very early Android email client that summarizes, translates and drafts replies with on-device AI. 0+ downloads, untested.",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40837,7 +40837,7 @@
     "title": "Local AI Mail im Test: brandneue Android-E-Mail-App mit KI auf dem Gerät",
     "excerpt": "Local AI Mail im Test: sehr frühe Android-E-Mail-App mit KI auf dem Gerät für Zusammenfassungen, Übersetzung und Antworten. 0+ Downloads, ungetestet.",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40846,7 +40846,7 @@
     "title": "Avis Local AI Mail : un client e-mail Android tout récent avec une IA sur l'appareil",
     "excerpt": "Avis Local AI Mail : client e-mail Android très récent qui résume, traduit et rédige des réponses avec une IA sur l'appareil. 0+ téléchargements.",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40855,7 +40855,7 @@
     "title": "Local AI Mail レビュー：端末内AIを搭載した公開直後のAndroidメールアプリ",
     "excerpt": "Local AI Mail レビュー：端末内AIでメールを要約・翻訳し返信を下書きする、公開直後のAndroidメールアプリ。ダウンロード数0+、ソース非公開、未検証。",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40864,7 +40864,7 @@
     "title": "Local AI Mail 评测：刚刚上线、内置设备端 AI 的 Android 邮件应用",
     "excerpt": "Local AI Mail 评测：刚上线的 Android 邮件应用，用设备端 AI 总结、翻译邮件并起草回复。下载量 0+，未公开源码，未经测试。",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40873,7 +40873,7 @@
     "title": "Análisis de Local AI Mail: un cliente de correo para Android recién salido con IA en el dispositivo",
     "excerpt": "Análisis de Local AI Mail: cliente de correo para Android muy temprano que resume, traduce y redacta respuestas con IA en el dispositivo. 0+ descargas.",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40882,7 +40882,7 @@
     "title": "Análise do Local AI Mail: cliente de e-mail para Android recém-lançado com IA no aparelho",
     "excerpt": "Análise do Local AI Mail: cliente de e-mail para Android muito inicial que resume, traduz e redige respostas com IA no aparelho. 0+ downloads.",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40891,7 +40891,7 @@
     "title": "مراجعة Local AI Mail: تطبيق بريد إلكتروني جديد كليًا لنظام Android بذكاء اصطناعي على الجهاز",
     "excerpt": "مراجعة Local AI Mail: تطبيق بريد مبكر جدًا لنظام Android يلخّص الرسائل ويترجمها ويصيغ الردود بذكاء اصطناعي على الجهاز. 0+ تنزيل.",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -40900,7 +40900,7 @@
     "title": "Local AI Mail 리뷰: 기기 내 AI를 갖춘 출시 직후의 Android 메일 앱",
     "excerpt": "Local AI Mail 리뷰: 기기 내 AI로 메일을 요약·번역하고 답장 초안을 쓰는 출시 직후의 Android 메일 앱. 다운로드 0+, 소스 미공개, 미검증.",
     "publishDate": "2026-10-11",
-    "dateModified": "2026-10-11",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/local-ai-mail-review",
     "cluster": "power-local-llm"
   },
@@ -47146,7 +47146,7 @@
     "title": "LocalGhost Review: A Personal AI Server You Host Yourself",
     "excerpt": "LocalGhost review: free, MIT-licensed personal AI server for a Debian box you own, with an Android app. Setup needs, privacy claims, open gaps.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47155,7 +47155,7 @@
     "title": "LocalGhost-Rezension: Ein persönlicher KI-Server zum Selbsthosten",
     "excerpt": "LocalGhost-Rezension: kostenloser persönlicher KI-Server (MIT) für einen eigenen Debian-Rechner mit Android-App. Einrichtung, Datenschutz, offene Punkte.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47164,7 +47164,7 @@
     "title": "LocalGhost : un serveur d’IA personnelle que vous hébergez vous-même",
     "excerpt": "Test de LocalGhost : serveur d’IA personnelle gratuit (MIT) pour une machine Debian à vous, avec appli Android. Installation, vie privée, limites.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47173,7 +47173,7 @@
     "title": "LocalGhostレビュー：自分でホストするパーソナルAIサーバー",
     "excerpt": "LocalGhostのレビュー。自分のDebianマシンで動かす無料のMITライセンス製パーソナルAIサーバーとAndroidアプリ。セットアップ、プライバシーの主張、未実装の点を整理しました。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47182,7 +47182,7 @@
     "title": "LocalGhost 评测：自己托管的个人 AI 服务器",
     "excerpt": "LocalGhost 评测：免费的 MIT 许可个人 AI 服务器，运行在自有 Debian 设备上，配 Android 应用。部署要求、隐私声明和尚未完成的部分。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47191,7 +47191,7 @@
     "title": "Reseña de LocalGhost: un servidor de IA personal que alojas tú",
     "excerpt": "Reseña de LocalGhost: servidor de IA personal gratuito (MIT) para un equipo Debian propio, con app de Android. Instalación, privacidad y lo que falta.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47200,7 +47200,7 @@
     "title": "Análise do LocalGhost: um servidor de IA pessoal que você hospeda",
     "excerpt": "Análise do LocalGhost: servidor de IA pessoal gratuito (MIT) para uma máquina Debian sua, com app Android. Instalação, privacidade e o que falta.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47209,7 +47209,7 @@
     "title": "مراجعة LocalGhost: خادم ذكاء اصطناعي شخصي تستضيفه بنفسك",
     "excerpt": "مراجعة LocalGhost: خادم ذكاء اصطناعي شخصي مجاني بترخيص MIT لجهاز Debian تملكه، مع تطبيق Android. متطلبات الإعداد وادعاءات الخصوصية وما لم يُنجز بعد.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -47218,7 +47218,7 @@
     "title": "LocalGhost 리뷰: 직접 호스팅하는 개인 AI 서버",
     "excerpt": "LocalGhost 리뷰: 직접 소유한 Debian 장비에서 쓰는 무료 MIT 라이선스 개인 AI 서버와 Android 앱. 설치 조건, 개인정보 주장, 아직 없는 기능을 정리했습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/localghost-review",
     "cluster": "power-local-llm"
   },
@@ -52978,7 +52978,7 @@
     "title": "Zeno Review: Free Private AI Workspace for Mac",
     "excerpt": "Zeno review: free macOS AI workspace from Icosa Computing with a bundled 35B model that works on your files offline. Requirements and open questions.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -52987,7 +52987,7 @@
     "title": "Zeno-Rezension: Kostenloser privater KI-Arbeitsplatz für den Mac",
     "excerpt": "Zeno-Rezension: kostenloser macOS-KI-Arbeitsplatz von Icosa Computing mit 35B-Modell, das offline mit Ihren Dateien arbeitet. Anforderungen, offene Fragen.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -52996,7 +52996,7 @@
     "title": "Test de Zeno : espace de travail IA privé et gratuit pour Mac",
     "excerpt": "Test de Zeno : espace IA gratuit pour macOS d'Icosa Computing, modèle 35B intégré qui travaille hors ligne sur vos fichiers. Prérequis et limites.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -53005,7 +53005,7 @@
     "title": "Zenoレビュー：Mac向け無料のプライベートAIワークスペース",
     "excerpt": "Zenoレビュー：Icosa Computing製の無料macOS向けAIワークスペース。350億パラメータのモデルを同梱し、ファイルをオフラインで扱うとされます。必要環境、利用規約、未確認事項を整理。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -53014,7 +53014,7 @@
     "title": "Zeno 评测：适用于 Mac 的免费私有 AI 工作区",
     "excerpt": "Zeno 评测：Icosa Computing 推出的免费 macOS AI 工作区，内置 350 亿参数模型，据称可离线处理文件。运行要求、隐私条款与未经证实的部分。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -53023,7 +53023,7 @@
     "title": "Reseña de Zeno: espacio de trabajo de IA privado y gratuito para Mac",
     "excerpt": "Reseña de Zeno: espacio de IA gratuito para macOS de Icosa Computing con modelo 35B que trabaja sin conexión con tus archivos. Requisitos y dudas abiertas.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -53032,7 +53032,7 @@
     "title": "Análise do Zeno: espaço de trabalho de IA privado e gratuito para Mac",
     "excerpt": "Análise do Zeno: espaço de IA gratuito para macOS da Icosa Computing, com modelo 35B que trabalha offline com seus arquivos. Requisitos e pontos em aberto.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -53041,7 +53041,7 @@
     "title": "مراجعة Zeno: مساحة عمل ذكاء اصطناعي خاصة ومجانية لجهاز Mac",
     "excerpt": "مراجعة Zeno: مساحة عمل ذكاء اصطناعي مجانية لنظام macOS من Icosa Computing بنموذج 35B مدمج يعمل على ملفاتك دون اتصال. المتطلبات والنقاط غير المؤكدة.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -53050,7 +53050,7 @@
     "title": "Zeno 리뷰: Mac용 무료 프라이빗 AI 워크스페이스",
     "excerpt": "Zeno 리뷰: Icosa Computing의 무료 macOS AI 워크스페이스로, 350억 파라미터 모델을 내장해 파일을 오프라인으로 처리한다고 합니다. 요구 사항과 미확인 사항.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/zeno-review",
     "cluster": "power-local-llm"
   },
@@ -54436,7 +54436,7 @@
     "title": "AnyLLM Review: BYOK AI Chat Client for Android",
     "excerpt": "AnyLLM review: Android chat client for your own OpenAI, Anthropic, Google and Groq API keys, with Ollama, MCP tools and web search. Price, privacy, limits.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54445,7 +54445,7 @@
     "title": "AnyLLM-Rezension: KI-Chat-Client für Android mit eigenen API-Schlüsseln",
     "excerpt": "AnyLLM-Rezension: Android-Chat-Client mit eigenen API-Schlüsseln für OpenAI, Anthropic, Google, Groq, plus Ollama, MCP, Websuche. Preis und Datenschutz.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54454,7 +54454,7 @@
     "title": "Test d'AnyLLM : client de chat IA pour Android avec vos propres clés API",
     "excerpt": "Test d'AnyLLM : client de chat Android avec vos clés API OpenAI, Anthropic, Google et Groq, plus Ollama, MCP et recherche web. Prix et confidentialité.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54463,7 +54463,7 @@
     "title": "AnyLLMレビュー:自分のAPIキーで使うAndroid向けAIチャットクライアント",
     "excerpt": "AnyLLMレビュー。OpenAI・Anthropic・Google・Groqを自分のAPIキーで使うAndroidチャット。Ollama、MCP、Web検索に対応。料金とプライバシー、制約。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54472,7 +54472,7 @@
     "title": "AnyLLM 评测：自带 API 密钥的 Android AI 聊天客户端",
     "excerpt": "AnyLLM 评测：用自己的 API 密钥接入 OpenAI、Anthropic、Google 和 Groq 的 Android 聊天客户端，支持 Ollama、MCP 和网页搜索。价格、隐私与局限。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54481,7 +54481,7 @@
     "title": "Reseña de AnyLLM: cliente de chat con IA para Android con tus propias claves API",
     "excerpt": "Reseña de AnyLLM: cliente de chat Android con tus claves API de OpenAI, Anthropic, Google y Groq, más Ollama, MCP y búsqueda web. Precio y privacidad.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54490,7 +54490,7 @@
     "title": "Análise do AnyLLM: cliente de chat com IA para Android com suas próprias chaves de API",
     "excerpt": "Análise do AnyLLM: cliente de chat Android com chaves de API da OpenAI, Anthropic, Google e Groq, mais Ollama, MCP e busca na web. Preço e privacidade.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54499,7 +54499,7 @@
     "title": "مراجعة AnyLLM: عميل دردشة بالذكاء الاصطناعي لنظام Android بمفاتيح API الخاصة بك",
     "excerpt": "مراجعة AnyLLM: عميل دردشة لـ Android بمفاتيح API لدى OpenAI وAnthropic وGoogle وGroq، مع Ollama وMCP والبحث على الويب. السعر والخصوصية والقيود.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54508,7 +54508,7 @@
     "title": "AnyLLM 리뷰: 내 API 키로 쓰는 Android AI 채팅 클라이언트",
     "excerpt": "AnyLLM 리뷰: OpenAI, Anthropic, Google, Groq를 내 API 키로 쓰는 Android 채팅 클라이언트. Ollama, MCP, 웹 검색 지원. 가격과 개인정보, 한계.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/anyllm-review",
     "cluster": "power-local-llm"
   },
@@ -54841,7 +54841,7 @@
     "title": "AnythingLLM Review: Open-Source RAG and Document Chat",
     "excerpt": "AnythingLLM is a free, open-source RAG app for chatting with your own documents — MIT-licensed, self-hostable via Docker, or a signed desktop app. Downloads and pricing.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54850,7 +54850,7 @@
     "title": "AnythingLLM Review: Open-Source-RAG und Dokumenten-Chat",
     "excerpt": "AnythingLLM ist eine kostenlose, quelloffene RAG-App zum Chatten mit eigenen Dokumenten — MIT-lizenziert, per Docker selbst hostbar oder als signierte Desktop-App. Downloads und Preise.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54859,7 +54859,7 @@
     "title": "Avis AnythingLLM : RAG et chat documentaire open source",
     "excerpt": "AnythingLLM est une application RAG gratuite et open source pour discuter avec vos documents — licence MIT, auto-hébergeable via Docker, ou app de bureau signée. Téléchargements et prix.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54868,7 +54868,7 @@
     "title": "AnythingLLMレビュー：オープンソースのRAG・ドキュメントチャット",
     "excerpt": "AnythingLLMは自分のドキュメントとチャットできる無料のオープンソースRAGアプリ。MITライセンス、Docker経由でセルフホスト可能、または署名済みデスクトップアプリ。ダウンロードと料金。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54877,7 +54877,7 @@
     "title": "AnythingLLM 评测：开源 RAG 与文档聊天",
     "excerpt": "AnythingLLM 是一款免费开源的 RAG 应用，可与你自己的文档聊天——MIT 许可、可通过 Docker 自托管，或作为签名桌面应用运行。下载与定价。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54886,7 +54886,7 @@
     "title": "Reseña de AnythingLLM: RAG y chat documental de código abierto",
     "excerpt": "AnythingLLM es una app RAG gratuita y open source para chatear con tus documentos — licencia MIT, autoalojable vía Docker, o app de escritorio firmada. Descargas y precios.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54895,7 +54895,7 @@
     "title": "Análise do AnythingLLM: RAG e chat de documentos open source",
     "excerpt": "AnythingLLM é um app RAG gratuito e open source para conversar com seus documentos — licença MIT, hospedável via Docker, ou app de desktop assinado. Downloads e preços.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54904,7 +54904,7 @@
     "title": "مراجعة AnythingLLM: استرجاع معزز بالتوليد ودردشة مستندات مفتوحة المصدر",
     "excerpt": "AnythingLLM تطبيق RAG مجاني ومفتوح المصدر للدردشة مع مستنداتك الخاصة — برخصة MIT، قابل للاستضافة الذاتية عبر Docker، أو كتطبيق سطح مكتب موقّع. التنزيلات والأسعار.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -54913,7 +54913,7 @@
     "title": "AnythingLLM 리뷰: 오픈소스 RAG 및 문서 채팅",
     "excerpt": "AnythingLLM은 자신의 문서와 대화할 수 있는 무료 오픈소스 RAG 앱입니다 — MIT 라이선스, Docker로 자체 호스팅 가능, 또는 서명된 데스크톱 앱. 다운로드 및 가격.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/anythingllm-review",
     "cluster": "power-local-llm"
   },
@@ -64075,7 +64075,7 @@
     "title": "Oriveo Review: Bring-Your-Own-Key Multi-Model AI Chat",
     "excerpt": "Oriveo review: open-source (AGPL-3.0) BYOK multi-model AI chat for iPhone, Android, and web. 15 providers, local servers, free Community Edition.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64084,7 +64084,7 @@
     "title": "Oriveo Review: KI-Chat mit eigenem API-Schlüssel (BYOK)",
     "excerpt": "Oriveo Review: quelloffener (AGPL-3.0) BYOK-Multi-Modell-KI-Chat für iPhone, Android und das Web. 15 Anbieter, lokale Server, kostenlose Community Edition.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64093,7 +64093,7 @@
     "title": "Oriveo Review : chat IA multi-modèle avec votre propre clé API",
     "excerpt": "Oriveo review : client de chat IA multi-modèle open source (AGPL-3.0) avec votre clé API, pour iPhone, Android et le web. Community Edition gratuite.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64102,7 +64102,7 @@
     "title": "Oriveoレビュー：自分のAPIキーで使うマルチモデルAIチャット",
     "excerpt": "Oriveoレビュー：オープンソース（AGPL-3.0）のBYOKマルチモデルAIチャット。iPhone・Android・Web対応。15プロバイダー、無料のCommunity Edition。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64111,7 +64111,7 @@
     "title": "Oriveo评测：自带API密钥的多模型AI聊天应用",
     "excerpt": "Oriveo评测：开源（AGPL-3.0）BYOK多模型AI聊天客户端，支持iPhone、Android和网页，15家提供商，免费社区版可用。",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64120,7 +64120,7 @@
     "title": "Oriveo Review: chat de IA multimodelo con tu propia clave API",
     "excerpt": "Oriveo review: cliente de chat de IA multimodelo de código abierto (AGPL-3.0) con tu clave API, para iPhone, Android y la web. Community Edition gratuita.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64129,7 +64129,7 @@
     "title": "Oriveo Review: chat de IA multimodelo com sua própria chave de API",
     "excerpt": "Oriveo review: cliente de chat de IA multimodelo de código aberto (AGPL-3.0) com sua chave de API, para iPhone, Android e web. Community Edition gratuita.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64138,7 +64138,7 @@
     "title": "مراجعة Oriveo: محادثة ذكاء اصطناعي متعددة النماذج بمفتاح API خاص بك",
     "excerpt": "مراجعة Oriveo: عميل محادثة ذكاء اصطناعي متعدد النماذج مفتوح المصدر (AGPL-3.0) بمفتاح API خاص بك، لأجهزة iPhone وAndroid. 15 مزوّدًا، نسخة مجتمعية مجانية.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -64147,7 +64147,7 @@
     "title": "Oriveo 리뷰: 자체 API 키로 쓰는 멀티모델 AI 채팅",
     "excerpt": "Oriveo 리뷰: 오픈소스(AGPL-3.0) BYOK 멀티모델 AI 채팅. iPhone, Android, 웹 지원. 15개 제공업체, 무료 커뮤니티 에디션.",
     "publishDate": "2026-11-18",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/oriveo-review",
     "cluster": "power-local-llm"
   },
@@ -75658,7 +75658,7 @@
     "title": "Is Plug-In (Balcony) Solar Legal in My State? US State Guide",
     "excerpt": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York awaits its governor; Texas and Florida have none. Bills, caps, dates.",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-11-27",
+    "dateModified": "2026-12-13",
     "url": "/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75667,7 +75667,7 @@
     "title": "Ist Balkonkraftwerk in meinem Bundesstaat legal? US-Leitfaden nach Bundesstaaten",
     "excerpt": "Balkonkraftwerk in Ihrem US-Bundesstaat legal? 10 Bundesstaaten haben Steckersolar-Gesetze unterzeichnet, New York wartet auf den Gouverneur. Daten, Grenzen.",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/de/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75676,7 +75676,7 @@
     "title": "Le solaire de balcon est-il légal dans mon État ? Guide État par État aux États-Unis",
     "excerpt": "Solaire de balcon légal dans votre État ? 10 États américains ont signé des lois ; New York attend sa gouverneure. Numéros de projets, plafonds et dates.",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/fr/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75685,7 +75685,7 @@
     "title": "バルコニーソーラーは自分の州で合法? 米国州別ガイド",
     "excerpt": "バルコニーソーラーは自分の州で合法？米国10州がプラグイン式の法律に署名済み、ニューヨークは知事の判断待ち。法案番号、出力上限、施行日を確認できます。",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/ja/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75694,7 +75694,7 @@
     "title": "阳台光伏在我所在的州合法吗?美国各州指南",
     "excerpt": "阳台光伏在你所在的州合法吗？美国已有10个州签署插电式光伏法律，纽约等待州长决定。法案编号、功率上限和生效日期一览。",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/zh/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75703,7 +75703,7 @@
     "title": "¿Es legal el balcony solar en mi estado? Guía estado por estado en EE. UU.",
     "excerpt": "¿Es legal el balcony solar en tu estado? 10 estados de EE. UU. firmaron leyes de solar enchufable y Nueva York espera a su gobernadora. Fechas y límites.",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/es/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75712,7 +75712,7 @@
     "title": "A energia solar de varanda é legal no meu estado? Guia estado a estado dos EUA",
     "excerpt": "A energia solar de varanda é legal no seu estado? 10 estados dos EUA assinaram leis de solar plug-in e Nova York aguarda o governo. Projetos, limites e datas.",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/pt/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75721,7 +75721,7 @@
     "title": "هل الطاقة الشمسية للشرفات قانونية في ولايتي؟ دليل الولايات الأمريكية واحدة تلو الأخرى",
     "excerpt": "هل الطاقة الشمسية للشرفات قانونية في ولايتك؟ وقّعت 10 ولايات أمريكية قوانين، وتنتظر نيويورك حاكمتها. أرقام المشاريع والحدود وتواريخ النفاذ.",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/ar/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -75730,7 +75730,7 @@
     "title": "내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드",
     "excerpt": "내 주에서 발코니 태양광이 합법인가요? 미국 10개 주가 플러그인 태양광 법에 서명했고 뉴욕은 주지사 결정을 기다립니다. 법안 번호, 출력 한도, 시행일.",
     "publishDate": "2026-07-02",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/ko/balcony-solar/balcony-solar-legal-us-states",
     "cluster": "balcony-solar"
   },
@@ -76792,7 +76792,7 @@
     "title": "How Plug-In (Balcony) Solar Went From Illegal to Law in 10 US States (2026)",
     "excerpt": "Is balcony solar legal in Florida or Texas? Neither has a law. How Utah and nine other states legalized plug-in solar, plus UL 3700 and New York.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76801,7 +76801,7 @@
     "title": "Wie Balkonkraftwerke in 10 US-Bundesstaaten von illegal zu legal wurden (2026)",
     "excerpt": "Ist ein Balkonkraftwerk in Florida oder Texas legal? Beide haben kein Gesetz. Wie Utah und neun Staaten Plug-in-Solar legalisierten, plus UL 3700.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/de/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76810,7 +76810,7 @@
     "title": "Comment le solaire de balcon est passé de l'illégalité à la loi dans 10 États américains (2026)",
     "excerpt": "Le solaire de balcon est-il légal en Floride ou au Texas ? Aucune loi. Comment l'Utah et neuf États l'ont légalisé, et ce que signifie UL 3700.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/fr/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76819,7 +76819,7 @@
     "title": "バルコニーソーラーは違法から米国10州の法律へ：どう変わったか（2026年）",
     "excerpt": "フロリダ州・テキサス州でバルコニーソーラーは合法？どちらも法律はありません。ユタ州と他の9州が合法化した経緯、UL 3700の意味、ニューヨーク州の状況を解説します。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/ja/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76828,7 +76828,7 @@
     "title": "阳台光伏如何从违法走向美国10个州的法律（2026年）",
     "excerpt": "佛罗里达州和得克萨斯州的阳台光伏合法吗？两州均无专门立法。本文解析犹他州及另外9个州如何使其合法化、UL 3700的意义，以及纽约州的最新进展。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/zh/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76837,7 +76837,7 @@
     "title": "Cómo el balcony solar pasó de ilegal a ley en 10 estados de EE. UU. (2026)",
     "excerpt": "¿Es legal el balcony solar en Florida o Texas? Ninguno tiene ley. Cómo Utah y nueve estados lo legalizaron, qué es UL 3700 y qué pasa en Nueva York.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/es/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76846,7 +76846,7 @@
     "title": "Como a energia solar de varanda passou de ilegal a lei em 10 estados dos EUA (2026)",
     "excerpt": "A energia solar de varanda é legal na Flórida ou no Texas? Nenhum tem lei. Como Utah e nove estados a legalizaram, o que é UL 3700 e o caso de Nova York.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/pt/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76855,7 +76855,7 @@
     "title": "كيف تحولت الطاقة الشمسية للشرفات من غير قانونية إلى قانون في 10 ولايات أمريكية (2026)",
     "excerpt": "هل الطاقة الشمسية للشرفات قانونية في فلوريدا أو تكساس؟ لا قانون فيهما. كيف أجازتها يوتا وتسع ولايات، وماذا يعني UL 3700.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/ar/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },
@@ -76864,7 +76864,7 @@
     "title": "발코니 태양광은 어떻게 불법에서 미국 10개 주의 법이 되었나 (2026)",
     "excerpt": "플로리다·텍사스에서 발코니 태양광은 합법일까요? 두 주 모두 법이 없습니다. 유타와 9개 주의 합법화 경위와 UL 3700의 의미.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-13",
     "url": "/ko/balcony-solar/how-balcony-solar-became-legal-in-the-us",
     "cluster": "balcony-solar"
   },

@@ -2972,7 +2972,7 @@
       ]
     },
     "saudi-pdpl-data-sovereignty-local-ai-2026": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-14",
       "hasSections": true,
@@ -3130,7 +3130,7 @@
       ]
     },
     "galaxy-s26-local-ai-on-device-2026": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-15",
       "hasSections": true,
@@ -3148,11 +3148,11 @@
       "images": [
         {
           "url": "/images/galaxy-s26-npu-comparison-en.svg",
-          "title": "Exynos 2600 vs. Snapdragon 8 Elite Gen 5 on the Galaxy S26: 2nm GAA vs 3nm FinFET, Samsung-claimed +113% vs +39% NPU gen-over-gen (different baselines), and 85.6 GB/s vs 84.8 GB/s LPDDR5X memory bandwidth."
+          "title": "Exynos 2600 vs. Snapdragon 8 Elite Gen 5 on the Galaxy S26: 2nm GAA vs 3nm FinFET, Samsung-claimed +113% vs +39% NPU gen-over-gen (different baselines), and ~85 GB/s vs 84.8 GB/s LPDDR5X memory bandwidth."
         },
         {
           "url": "/images/galaxy-s26-7b-model-throughput-en.svg",
-          "title": "Galaxy S26 7B model decode speed by quantization on LPDDR5X 85.6 GB/s: FP16 (~14 GB) caps at 6 tokens/sec, Q4 4-bit (~3.5 GB) reaches a 24 tokens/sec theoretical ceiling, with 8-15 tokens/sec realistic in practice."
+          "title": "Galaxy S26 7B model decode speed by quantization on LPDDR5X ~85 GB/s: FP16 (~14 GB) caps at 6 tokens/sec, Q4 4-bit (~3.5 GB) reaches a 24 tokens/sec theoretical ceiling, lower in practice (8-15 tokens/sec is a rough, unverified estimate)."
         }
       ]
     },
@@ -5215,7 +5215,7 @@
       "images": []
     },
     "anythingllm-vs-privategpt-vs-openwebui-rag": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -5477,7 +5477,7 @@
       "images": []
     },
     "best-vpn-ai-privacy-local-llm-2026": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -5819,7 +5819,7 @@
       ]
     },
     "local-ai-on-iphone-guide": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -6216,7 +6216,7 @@
         },
         {
           "url": "/images/local-llm-software-directory-2026-rag-systems-en.svg",
-          "title": "Local RAG split: turn-key apps (AnythingLLM, PrivateGPT, Quivr, RAGFlow, Khoj) for no-code document chat vs framework libraries (LlamaIndex, Haystack, Dify, Flowise, txtai) for building custom pipelines."
+          "title": "Local RAG split: turn-key apps (AnythingLLM, PrivateGPT, RAGFlow, Khoj) for no-code document chat vs framework libraries (LlamaIndex, Haystack, Dify, Flowise, txtai) for building custom pipelines."
         },
         {
           "url": "/images/local-llm-software-directory-2026-real-world-stacks-en.svg",
@@ -7826,7 +7826,7 @@
       "images": []
     },
     "agent-zero-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -7862,7 +7862,7 @@
       "images": []
     },
     "taskweaver-review": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -8024,7 +8024,7 @@
       "images": []
     },
     "ragflow-document-understanding-rag-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -9091,7 +9091,7 @@
       "images": []
     },
     "cognira-review": {
-      "dateModified": "2026-10-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-26",
       "hasSections": true,
@@ -10099,7 +10099,7 @@
       "images": []
     },
     "llama-factory-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-14",
       "hasSections": true,
@@ -10513,7 +10513,7 @@
       "images": []
     },
     "local-ai-mail-review": {
-      "dateModified": "2026-10-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-11",
       "hasSections": true,
@@ -11917,7 +11917,7 @@
       "images": []
     },
     "localghost-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13213,7 +13213,7 @@
       "images": []
     },
     "zeno-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13537,7 +13537,7 @@
       "images": []
     },
     "anyllm-review": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -13627,7 +13627,7 @@
       "images": []
     },
     "anythingllm-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -15679,7 +15679,7 @@
       "images": []
     },
     "oriveo-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -19426,7 +19426,7 @@
       "images": []
     },
     "balcony-solar-legal-us-states": {
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -19678,7 +19678,7 @@
       "images": []
     },
     "how-balcony-solar-became-legal-in-the-us": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
