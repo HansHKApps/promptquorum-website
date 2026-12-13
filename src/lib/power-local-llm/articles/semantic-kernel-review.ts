@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Creator: Microsoft, first released as open source in March 2023',
           'License: MIT — free, permissive, self-hostable, no usage caps on the SDK',
-          'Languages: C#/.NET, Python, and Java as native SDKs — a differentiator among agent frameworks, most of which are Python-first',
+          'Languages: C#/.NET, Python, and Java as native SDKs — in the comparison below, the only tool listed with all three',
           `GitHub: microsoft/semantic-kernel, over ${st.en('semantic-kernel', 'bare')} stars`,
           'Status: in maintenance mode since April 2026 — critical bug fixes and security patches, support committed at least into 2027',
           "Successor: Microsoft Agent Framework (MAF), GA April 2, 2026, unifying Semantic Kernel's enterprise foundations with AutoGen's orchestration model",
@@ -87,14 +87,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: 'Who Built Semantic Kernel, and What Happens to It Now?',
         content: [
-          "**Microsoft released Semantic Kernel as an open-source SDK in March 2023, and Microsoft Agent Framework has since become its stated successor.** Semantic Kernel combined large language models with conventional application code through a 'kernel' abstraction, shipping under the permissive MIT license. Unlike most agent frameworks, which target Python first and add other languages later, Semantic Kernel launched with C#/.NET as its primary language and added Python and Java as first-class SDKs, not bolted-on ports.",
+          "**Microsoft released Semantic Kernel as an open-source SDK in March 2023, and Microsoft Agent Framework has since become its stated successor.** Semantic Kernel combined large language models with conventional application code through a 'kernel' abstraction, shipping under the permissive MIT license. Semantic Kernel launched with C#/.NET as its primary language and added Python and Java as first-class SDKs, not bolted-on ports.",
           "Semantic Kernel popularized the 'plugin' and 'planner' vocabulary that much of the industry later adopted under different names. Plugins are native functions or prompt templates the model can discover and call; planners decided which plugin to invoke and in what order. Early dedicated planners — SequentialPlanner, ActionPlanner, StepwisePlanner — were largely superseded once model providers added native function calling, which Semantic Kernel now uses by default through its FunctionChoiceBehavior setting. The Stepwise and Handlebars planners have since been deprecated and removed from the package.",
           "In 2026, Microsoft repositioned Semantic Kernel inside a broader convergence. **Microsoft Agent Framework (MAF) reached general availability on April 2, 2026, unifying Semantic Kernel's enterprise foundations — the Kernel, plugins, filters, observability — with AutoGen's multi-agent orchestration model into one supported platform.** Since then, the microsoft/semantic-kernel repository has been in maintenance mode: Microsoft ships critical bug fixes and security patches, with support committed at least into 2027, while new feature investment goes into Agent Framework.",
         ],
         itemHeadings: true,
         rows: [
           { 'Milestone': 'First release', 'Date': '2023-03', 'What it means': 'Microsoft releases Semantic Kernel as an open-source, MIT-licensed SDK, C#/.NET first' },
-          { 'Milestone': 'Python & Java SDKs', 'Date': '2023', 'What it means': 'Python and Java ports follow as first-class SDKs, making Semantic Kernel one of the few multi-language agent frameworks' },
+          { 'Milestone': 'Python & Java SDKs', 'Date': '2023', 'What it means': 'Python and Java ports follow as first-class SDKs, giving Semantic Kernel SDKs in three languages' },
           { 'Milestone': 'Planners superseded', 'Date': 'ongoing', 'What it means': 'Early dedicated planner classes give way to LLM-native function calling as the default planning mechanism' },
           { 'Milestone': 'Microsoft Agent Framework preview', 'Date': '2025-10', 'What it means': 'Microsoft previews Agent Framework, its stated successor combining Semantic Kernel and AutoGen' },
           { 'Milestone': 'Microsoft Agent Framework GA', 'Date': '2026-04-02', 'What it means': 'MAF reaches general availability; Microsoft positions it as the successor to both Semantic Kernel and AutoGen' },
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Three native SDKs set it apart',
-            content: 'Unlike most frameworks in this series, which are Python-first with a JavaScript port, Semantic Kernel treats C#/.NET, Python, and Java as native SDKs — a direct fit for enterprises with an existing .NET codebase that do not want to introduce a second language stack just to add LLM features. Feature coverage differs by language: Agent Orchestration, for example, is not yet available in Java.',
+            content: 'In the comparison below, only Semantic Kernel lists Java alongside C#/.NET and Python, each as a native SDK — a direct fit for enterprises with an existing .NET codebase that do not want to introduce a second language stack just to add LLM features. Feature coverage differs by language: Agent Orchestration, for example, is not yet available in Java.',
           },
         ],
         note: "See [Semantic Kernel's official documentation](https://learn.microsoft.com/en-us/semantic-kernel/) for the full runnable quickstart in C#, Python, or Java, plus the current list of supported model connectors.",
@@ -324,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Hersteller: Microsoft, erstmals als Open Source im März 2023 veröffentlicht',
           'Lizenz: MIT — kostenlos, permissiv, selbst hostbar, keine Nutzungsobergrenzen für das SDK',
-          'Sprachen: C#/.NET, Python und Java als native SDKs — ein Unterscheidungsmerkmal, da die meisten Agenten-Frameworks Python-first sind',
+          'Sprachen: C#/.NET, Python und Java als native SDKs — im Vergleich unten das einzige Tool, das mit allen drei geführt wird',
           `GitHub: microsoft/semantic-kernel, über ${st.de('semantic-kernel', 'bare')} Sterne`,
           'Status: seit April 2026 im Wartungsmodus — kritische Bugfixes und Sicherheitsupdates, Support zugesagt mindestens bis 2027',
           'Nachfolger: Microsoft Agent Framework (MAF), GA am 2. April 2026, führt Semantic Kernels Enterprise-Grundlagen mit AutoGens Orchestrierungsmodell zusammen',
@@ -370,14 +370,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: 'Wer hat Semantic Kernel entwickelt, und was passiert jetzt damit?',
         content: [
-          "**Microsoft veröffentlichte Semantic Kernel im März 2023 als Open-Source-SDK, und das Microsoft Agent Framework ist seitdem sein erklärter Nachfolger.** Semantic Kernel verband große Sprachmodelle mit klassischem Anwendungscode über eine 'Kernel'-Abstraktion und erschien unter der permissiven MIT-Lizenz. Anders als die meisten Agenten-Frameworks, die zuerst Python adressieren und andere Sprachen später ergänzen, startete Semantic Kernel mit C#/.NET als Hauptsprache und fügte Python und Java als vollwertige SDKs hinzu, nicht als nachträgliche Ports.",
+          "**Microsoft veröffentlichte Semantic Kernel im März 2023 als Open-Source-SDK, und das Microsoft Agent Framework ist seitdem sein erklärter Nachfolger.** Semantic Kernel verband große Sprachmodelle mit klassischem Anwendungscode über eine 'Kernel'-Abstraktion und erschien unter der permissiven MIT-Lizenz. Semantic Kernel startete mit C#/.NET als Hauptsprache und fügte Python und Java als vollwertige SDKs hinzu, nicht als nachträgliche Ports.",
           "Semantic Kernel prägte das Vokabular von 'Plugin' und 'Planner', das die Branche später unter anderen Namen übernahm. Plugins sind native Funktionen oder Prompt-Vorlagen, die das Modell entdecken und aufrufen kann; Planner entschieden, welches Plugin in welcher Reihenfolge aufgerufen wird. Frühe dedizierte Planner — SequentialPlanner, ActionPlanner, StepwisePlanner — wurden größtenteils überflüssig, als Modellanbieter natives Function-Calling einführten, das Semantic Kernel heute standardmäßig über die Einstellung FunctionChoiceBehavior nutzt. Die Planner Stepwise und Handlebars wurden inzwischen als veraltet markiert und aus dem Paket entfernt.",
           "2026 ordnete Microsoft Semantic Kernel in eine größere Zusammenführung ein. **Das Microsoft Agent Framework (MAF) erreichte am 2. April 2026 die allgemeine Verfügbarkeit und führt Semantic Kernels Enterprise-Grundlagen — Kernel, Plugins, Filter, Observability — mit AutoGens Multi-Agenten-Orchestrierungsmodell in einer unterstützten Plattform zusammen.** Seitdem befindet sich das Repository microsoft/semantic-kernel im Wartungsmodus: Microsoft liefert kritische Bugfixes und Sicherheitsupdates, Support ist mindestens bis 2027 zugesagt, während neue Funktionsinvestitionen ins Agent Framework fließen.",
         ],
         itemHeadings: true,
         rows: [
           { 'Meilenstein': 'Erste Veröffentlichung', 'Datum': '2023-03', 'Bedeutung': 'Microsoft veröffentlicht Semantic Kernel als quelloffenes, MIT-lizenziertes SDK, zunächst C#/.NET' },
-          { 'Meilenstein': 'Python- & Java-SDKs', 'Datum': '2023', 'Bedeutung': 'Python- und Java-Ports folgen als vollwertige SDKs, wodurch Semantic Kernel eines der wenigen mehrsprachigen Agenten-Frameworks wird' },
+          { 'Meilenstein': 'Python- & Java-SDKs', 'Datum': '2023', 'Bedeutung': 'Python- und Java-Ports folgen als vollwertige SDKs, womit Semantic Kernel SDKs in drei Sprachen bietet' },
           { 'Meilenstein': 'Planner abgelöst', 'Datum': 'laufend', 'Bedeutung': 'Frühe dedizierte Planner-Klassen weichen LLM-nativem Function-Calling als Standard-Planungsmechanismus' },
           { 'Meilenstein': 'Microsoft Agent Framework Preview', 'Datum': '2025-10', 'Bedeutung': 'Microsoft stellt das Agent Framework vor, seinen erklärten Nachfolger, der Semantic Kernel und AutoGen kombiniert' },
           { 'Meilenstein': 'Microsoft Agent Framework GA', 'Datum': '2026-04-02', 'Bedeutung': 'MAF erreicht die allgemeine Verfügbarkeit; Microsoft positioniert es als Nachfolger von Semantic Kernel und AutoGen' },
@@ -406,7 +406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Drei native SDKs als Unterscheidungsmerkmal',
-            content: 'Anders als die meisten Frameworks in dieser Serie, die Python-first sind und einen JavaScript-Port mitbringen, behandelt Semantic Kernel C#/.NET, Python und Java als native SDKs — ein direkter Vorteil für Unternehmen mit bestehendem .NET-Code, die keinen zweiten Sprach-Stack nur für LLM-Funktionen einführen wollen. Der Funktionsumfang unterscheidet sich je nach Sprache: Die Agent Orchestration gibt es zum Beispiel noch nicht in Java.',
+            content: 'Im Vergleich unten führt nur Semantic Kernel neben C#/.NET und Python auch Java, jeweils als natives SDK — ein direkter Vorteil für Unternehmen mit bestehendem .NET-Code, die keinen zweiten Sprach-Stack nur für LLM-Funktionen einführen wollen. Der Funktionsumfang unterscheidet sich je nach Sprache: Die Agent Orchestration gibt es zum Beispiel noch nicht in Java.',
           },
         ],
         note: "Den vollständigen lauffähigen Schnellstart in C#, Python oder Java sowie die aktuelle Liste unterstützter Modell-Konnektoren finden Sie in der [offiziellen Semantic-Kernel-Dokumentation](https://learn.microsoft.com/en-us/semantic-kernel/).",
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Wie viele GitHub-Sterne hat Semantic Kernel?', a: `Das Repository microsoft/semantic-kernel hat die Marke von ${st.de('semantic-kernel', 'bare')} GitHub-Sternen überschritten.` },
           { q: 'Ist Semantic Kernel besser als LangChain?', a: 'Keines von beiden ist strikt besser — sie passen zu unterschiedlichen Situationen. Semantic Kernel bietet native Mehrsprachen-SDKs (C#/.NET, Python, Java) und Azure-orientierte Enterprise-Komponenten, befindet sich aber im Wartungsmodus; [LangChain](/de/power-local-llm/langchain-review) ist Python-/JavaScript-first mit größerer Community und aktiver Weiterentwicklung.' },
           { q: 'Muss ich beim Selbsthosten von Semantic Kernel die DSGVO beachten?', a: 'Beim Self-Hosting auf eigener Infrastruktur in der EU/DACH-Region verarbeiten Sie die Daten selbst, was Artikel 28 DSGVO (Auftragsverarbeitung) grundsätzlich vereinfacht, solange keine externen LLM-APIs oder verwalteten Dienste außerhalb der EU eingebunden werden. Nutzen Sie Azure OpenAI Service, prüfen Sie die Region der Bereitstellung und den Auftragsverarbeitungsvertrag mit Microsoft gesondert. Dies ist keine Rechtsberatung; lassen Sie die konkrete datenschutzrechtliche Einordnung für Ihren Anwendungsfall von einem Datenschutzbeauftragten oder einer Kanzlei prüfen.' },
-          { q: 'Ist Semantic Kernel für den deutschen Mittelstand geeignet?', a: 'Für Mittelstandsunternehmen mit bestehender .NET-Infrastruktur kann Semantic Kernel sinnvoll sein, um LLM-Funktionen in vorhandene Systeme zu integrieren, insbesondere in Kombination mit Azure-Diensten, die in deutschen Unternehmen bereits verbreitet sind. Da Microsoft neue Projekte inzwischen auf das Microsoft Agent Framework lenkt, lohnt sich vor einem Neustart ein Blick auf beide Optionen und auf die BSI-Empfehlungen zum Betrieb von KI-Diensten.' },
+          { q: 'Ist Semantic Kernel für den deutschen Mittelstand geeignet?', a: 'Für Mittelstandsunternehmen mit bestehender .NET-Infrastruktur kann Semantic Kernel sinnvoll sein, um LLM-Funktionen in vorhandene Systeme zu integrieren, insbesondere in Kombination mit Azure-Diensten, die in deutschen Unternehmen bereits verbreitet sind. Da Microsoft neue Projekte inzwischen auf das Microsoft Agent Framework lenkt, lohnt sich vor einem Neustart ein Blick auf beide Optionen sowie die Prüfung, ob für Ihren Fall Empfehlungen des BSI gelten.' },
           { q: 'Was ist Semantic Kernel?', a: 'Semantic Kernel ist Microsofts Open-Source-SDK, das große Sprachmodelle mit eigenem C#-, Python- oder Java-Code verbindet. Ein zentrales Kernel-Objekt verwaltet die Modelldienste, und Plugins sind die Funktionen, die das Modell aufrufen darf.' },
           { q: 'Was ist die neueste Version von Semantic Kernel?', a: `Die neuesten Releases sind .NET 1.83.0 (${formatDisplayDate('2026-12-04', 'de')}) und Python 1.48.0 (${formatDisplayDate('2026-12-08', 'de')}). Die neueste Java-Version auf Maven Central ist 1.5.0 (${formatDisplayDate('2026-04-23', 'de')}). Das Projekt wird weiterhin aktualisiert.` },
           { q: 'Kann Semantic Kernel lokale Modelle ausführen?', a: 'Ja. Es gibt Konnektoren für Ollama und ONNX: in .NET als Prerelease-Pakete, in Python als Extras semantic-kernel[ollama] und semantic-kernel[onnx]. Die README nennt außerdem LM Studio. PromptQuorum hat diese Konnektoren nicht getestet.' },
@@ -609,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Créateur : Microsoft, publié en open source pour la première fois en mars 2023',
           'Licence : MIT — gratuite, permissive, auto-hébergeable, sans plafond d\'utilisation sur le SDK',
-          'Langages : C#/.NET, Python et Java en SDK natifs — un différenciateur, la plupart des frameworks d\'agents étant Python-first',
+          'Langages : C#/.NET, Python et Java en SDK natifs — dans le comparatif ci-dessous, le seul outil listé avec les trois',
           `GitHub : microsoft/semantic-kernel, plus de ${st.fr('semantic-kernel', 'bare')} étoiles`,
           'Statut : en mode maintenance depuis avril 2026 — correctifs critiques et mises à jour de sécurité, support engagé au moins jusqu\'en 2027',
           "Successeur : Microsoft Agent Framework (MAF), disponibilité générale le 2 avril 2026, unifiant les fondations d'entreprise de Semantic Kernel avec le modèle d'orchestration d'AutoGen",
@@ -655,14 +655,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: "Qui a créé Semantic Kernel, et que devient-il maintenant ?",
         content: [
-          "**Microsoft a publié Semantic Kernel comme SDK open source en mars 2023, et Microsoft Agent Framework en est depuis devenu le successeur désigné.** Semantic Kernel combinait de grands modèles de langage avec du code applicatif classique via une abstraction « kernel », sous licence permissive MIT. Contrairement à la plupart des frameworks d'agents, qui ciblent d'abord Python avant d'ajouter d'autres langages, Semantic Kernel a été lancé avec C#/.NET comme langage principal, puis a ajouté Python et Java comme SDK à part entière, non comme ports tardifs.",
+          "**Microsoft a publié Semantic Kernel comme SDK open source en mars 2023, et Microsoft Agent Framework en est depuis devenu le successeur désigné.** Semantic Kernel combinait de grands modèles de langage avec du code applicatif classique via une abstraction « kernel », sous licence permissive MIT. Semantic Kernel a été lancé avec C#/.NET comme langage principal, puis a ajouté Python et Java comme SDK à part entière, non comme ports tardifs.",
           "Semantic Kernel a popularisé le vocabulaire « plugin » et « planner » que l'industrie a ensuite repris sous d'autres noms. Les plugins sont des fonctions natives ou des modèles de prompts que le modèle peut découvrir et appeler ; les planners décidaient quel plugin invoquer et dans quel ordre. Les premiers planners dédiés — SequentialPlanner, ActionPlanner, StepwisePlanner — ont été largement remplacés une fois que les fournisseurs de modèles ont ajouté le function calling natif, que Semantic Kernel utilise désormais par défaut via son paramètre FunctionChoiceBehavior. Les planners Stepwise et Handlebars ont depuis été dépréciés et retirés du paquet.",
           "En 2026, Microsoft a repositionné Semantic Kernel dans une convergence plus large. **Microsoft Agent Framework (MAF) a atteint la disponibilité générale le 2 avril 2026, unifiant les fondations d'entreprise de Semantic Kernel — Kernel, plugins, filtres, observabilité — avec le modèle d'orchestration multi-agents d'AutoGen en une seule plateforme supportée.** Depuis, le dépôt microsoft/semantic-kernel est en mode maintenance : Microsoft livre des correctifs critiques et des mises à jour de sécurité, avec un support engagé au moins jusqu'en 2027, tandis que les nouveaux investissements fonctionnels vont vers Agent Framework.",
         ],
         itemHeadings: true,
         rows: [
           { 'Étape': 'Première version', 'Date': '2023-03', 'Signification': 'Microsoft publie Semantic Kernel comme SDK open source sous licence MIT, d\'abord en C#/.NET' },
-          { 'Étape': 'SDK Python et Java', 'Date': '2023', 'Signification': "Les ports Python et Java suivent en tant que SDK à part entière, faisant de Semantic Kernel l'un des rares frameworks d'agents multilingues" },
+          { 'Étape': 'SDK Python et Java', 'Date': '2023', 'Signification': "Les ports Python et Java suivent en tant que SDK à part entière, ce qui donne à Semantic Kernel des SDK en trois langages" },
           { 'Étape': 'Planners remplacés', 'Date': 'en cours', 'Signification': 'Les premières classes de planners dédiés cèdent la place au function calling natif des LLM comme mécanisme de planification par défaut' },
           { 'Étape': 'Préversion de Microsoft Agent Framework', 'Date': '2025-10', 'Signification': "Microsoft présente Agent Framework, son successeur désigné combinant Semantic Kernel et AutoGen" },
           { 'Étape': 'GA de Microsoft Agent Framework', 'Date': '2026-04-02', 'Signification': "MAF atteint la disponibilité générale ; Microsoft le positionne comme le successeur de Semantic Kernel et d'AutoGen" },
@@ -691,7 +691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Trois SDK natifs comme différenciateur',
-            content: "Contrairement à la plupart des frameworks de cette série, Python-first avec un port JavaScript, Semantic Kernel traite C#/.NET, Python et Java comme des SDK natifs — un atout direct pour les entreprises disposant déjà d'une base de code .NET qui ne veulent pas introduire une seconde pile technologique juste pour ajouter des fonctionnalités LLM. La couverture varie selon le langage : l’orchestration d’agents, par exemple, n’est pas encore disponible en Java.",
+            content: "Dans le comparatif ci-dessous, seul Semantic Kernel propose Java en plus de C#/.NET et Python, chacun en SDK natif — un atout direct pour les entreprises disposant déjà d'une base de code .NET qui ne veulent pas introduire une seconde pile technologique juste pour ajouter des fonctionnalités LLM. La couverture varie selon le langage : l’orchestration d’agents, par exemple, n’est pas encore disponible en Java.",
           },
         ],
         note: "Consultez la [documentation officielle de Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) pour le guide de démarrage complet en C#, Python ou Java, ainsi que la liste actuelle des connecteurs de modèles supportés.",
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Creador: Microsoft, publicado como código abierto por primera vez en marzo de 2023',
           'Licencia: MIT — gratuita, permisiva, autoalojable, sin límites de uso en el SDK',
-          'Lenguajes: C#/.NET, Python y Java como SDK nativos — un diferenciador, ya que la mayoría de los frameworks de agentes son Python-first',
+          'Lenguajes: C#/.NET, Python y Java como SDK nativos — en la comparativa de abajo, la única herramienta listada con los tres',
           `GitHub: microsoft/semantic-kernel, más de ${st.es('semantic-kernel', 'bare')} estrellas`,
           'Estado: en modo mantenimiento desde abril de 2026 — correcciones críticas y parches de seguridad, soporte comprometido al menos hasta 2027',
           'Sucesor: Microsoft Agent Framework (MAF), disponibilidad general el 2 de abril de 2026, que unifica las bases empresariales de Semantic Kernel con el modelo de orquestación de AutoGen',
@@ -938,14 +938,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: '¿Quién creó Semantic Kernel, y qué pasa con él ahora?',
         content: [
-          "**Microsoft lanzó Semantic Kernel como SDK de código abierto en marzo de 2023, y Microsoft Agent Framework se ha convertido desde entonces en su sucesor declarado.** Semantic Kernel combinaba grandes modelos de lenguaje con código de aplicación convencional mediante una abstracción de 'kernel', bajo la permisiva licencia MIT. A diferencia de la mayoría de los frameworks de agentes, que apuntan primero a Python y añaden otros lenguajes después, Semantic Kernel se lanzó con C#/.NET como lenguaje principal y añadió Python y Java como SDK de primera clase, no como puertos posteriores.",
+          "**Microsoft lanzó Semantic Kernel como SDK de código abierto en marzo de 2023, y Microsoft Agent Framework se ha convertido desde entonces en su sucesor declarado.** Semantic Kernel combinaba grandes modelos de lenguaje con código de aplicación convencional mediante una abstracción de 'kernel', bajo la permisiva licencia MIT. Semantic Kernel se lanzó con C#/.NET como lenguaje principal y añadió Python y Java como SDK de primera clase, no como puertos posteriores.",
           "Semantic Kernel popularizó el vocabulario de 'plugin' y 'planner' que gran parte de la industria adoptó después con otros nombres. Los plugins son funciones nativas o plantillas de prompts que el modelo puede descubrir y llamar; los planners decidían qué plugin invocar y en qué orden. Los primeros planners dedicados — SequentialPlanner, ActionPlanner, StepwisePlanner — quedaron en gran parte obsoletos cuando los proveedores de modelos añadieron function calling nativo, que Semantic Kernel usa hoy por defecto a través de su configuración FunctionChoiceBehavior. Los planners Stepwise y Handlebars se han declarado obsoletos y se han eliminado del paquete.",
           "En 2026, Microsoft reposicionó Semantic Kernel dentro de una convergencia más amplia. **Microsoft Agent Framework (MAF) alcanzó disponibilidad general el 2 de abril de 2026, unificando las bases empresariales de Semantic Kernel — el Kernel, plugins, filtros, observabilidad — con el modelo de orquestación multiagente de AutoGen en una sola plataforma compatible.** Desde entonces, el repositorio microsoft/semantic-kernel está en modo mantenimiento: Microsoft publica correcciones críticas y parches de seguridad, con soporte comprometido al menos hasta 2027, mientras la inversión en nuevas funciones va hacia Agent Framework.",
         ],
         itemHeadings: true,
         rows: [
           { 'Hito': 'Primer lanzamiento', 'Fecha': '2023-03', 'Qué significa': 'Microsoft lanza Semantic Kernel como SDK de código abierto con licencia MIT, primero en C#/.NET' },
-          { 'Hito': 'SDK de Python y Java', 'Fecha': '2023', 'Qué significa': 'Los puertos de Python y Java siguen como SDK de primera clase, haciendo de Semantic Kernel uno de los pocos frameworks de agentes multilingües' },
+          { 'Hito': 'SDK de Python y Java', 'Fecha': '2023', 'Qué significa': 'Los puertos de Python y Java siguen como SDK de primera clase, con lo que Semantic Kernel ofrece SDK en tres lenguajes' },
           { 'Hito': 'Planners reemplazados', 'Fecha': 'en curso', 'Qué significa': 'Las primeras clases de planners dedicados dan paso al function calling nativo de los LLM como mecanismo de planificación por defecto' },
           { 'Hito': 'Vista previa de Microsoft Agent Framework', 'Fecha': '2025-10', 'Qué significa': 'Microsoft presenta Agent Framework, su sucesor declarado que combina Semantic Kernel y AutoGen' },
           { 'Hito': 'GA de Microsoft Agent Framework', 'Fecha': '2026-04-02', 'Qué significa': 'MAF alcanza disponibilidad general; Microsoft lo posiciona como sucesor de Semantic Kernel y AutoGen' },
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Tres SDK nativos como diferenciador',
-            content: 'A diferencia de la mayoría de los frameworks de esta serie, que son Python-first con un puerto de JavaScript, Semantic Kernel trata a C#/.NET, Python y Java como SDK nativos — una ventaja directa para empresas con una base de código .NET existente que no quieren introducir una segunda pila de lenguaje solo para añadir funciones LLM. La cobertura de funciones varía según el lenguaje: la orquestación de agentes, por ejemplo, aún no está disponible en Java.',
+            content: 'En la comparativa de abajo, solo Semantic Kernel incluye Java además de C#/.NET y Python, cada uno como SDK nativo — una ventaja directa para empresas con una base de código .NET existente que no quieren introducir una segunda pila de lenguaje solo para añadir funciones LLM. La cobertura de funciones varía según el lenguaje: la orquestación de agentes, por ejemplo, aún no está disponible en Java.',
           },
         ],
         note: "Consulta la [documentación oficial de Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) para la guía de inicio rápido completa en C#, Python o Java, además de la lista actual de conectores de modelos compatibles.",
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Criador: Microsoft, lançado como código aberto pela primeira vez em março de 2023',
           'Licença: MIT — gratuita, permissiva, pode ser hospedada localmente, sem limites de uso no SDK',
-          'Linguagens: C#/.NET, Python e Java como SDKs nativos — um diferencial, já que a maioria dos frameworks de agentes é Python-first',
+          'Linguagens: C#/.NET, Python e Java como SDKs nativos — na comparação abaixo, a única ferramenta listada com as três',
           `GitHub: microsoft/semantic-kernel, mais de ${st.pt('semantic-kernel', 'bare')} estrelas`,
           'Status: em modo de manutenção desde abril de 2026 — correções críticas e atualizações de segurança, suporte garantido pelo menos até 2027',
           'Sucessor: Microsoft Agent Framework (MAF), disponibilidade geral em 2 de abril de 2026, unificando as bases corporativas do Semantic Kernel com o modelo de orquestração do AutoGen',
@@ -1221,14 +1221,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: 'Quem criou o Semantic Kernel, e o que acontece com ele agora?',
         content: [
-          "**A Microsoft lançou o Semantic Kernel como um SDK de código aberto em março de 2023, e o Microsoft Agent Framework se tornou desde então seu sucessor declarado.** O Semantic Kernel combinava grandes modelos de linguagem com código de aplicação convencional por meio de uma abstração de 'kernel', sob a permissiva licença MIT. Diferente da maioria dos frameworks de agentes, que priorizam Python e adicionam outras linguagens depois, o Semantic Kernel foi lançado com C#/.NET como linguagem principal e adicionou Python e Java como SDKs de primeira classe, não como portes tardios.",
+          "**A Microsoft lançou o Semantic Kernel como um SDK de código aberto em março de 2023, e o Microsoft Agent Framework se tornou desde então seu sucessor declarado.** O Semantic Kernel combinava grandes modelos de linguagem com código de aplicação convencional por meio de uma abstração de 'kernel', sob a permissiva licença MIT. O Semantic Kernel foi lançado com C#/.NET como linguagem principal e adicionou Python e Java como SDKs de primeira classe, não como portes tardios.",
           "O Semantic Kernel popularizou o vocabulário de 'plugin' e 'planner' que grande parte da indústria depois adotou com outros nomes. Plugins são funções nativas ou templates de prompt que o modelo pode descobrir e chamar; planners decidiam qual plugin invocar e em que ordem. Os primeiros planners dedicados — SequentialPlanner, ActionPlanner, StepwisePlanner — ficaram amplamente obsoletos quando os provedores de modelos adicionaram function calling nativo, que o Semantic Kernel agora usa por padrão por meio da configuração FunctionChoiceBehavior. Os planners Stepwise e Handlebars foram depois descontinuados e removidos do pacote.",
           "Em 2026, a Microsoft reposicionou o Semantic Kernel dentro de uma convergência mais ampla. **O Microsoft Agent Framework (MAF) alcançou disponibilidade geral em 2 de abril de 2026, unificando as bases corporativas do Semantic Kernel — Kernel, plugins, filtros, observabilidade — com o modelo de orquestração multiagente do AutoGen em uma única plataforma suportada.** Desde então, o repositório microsoft/semantic-kernel está em modo de manutenção: a Microsoft entrega correções críticas e atualizações de segurança, com suporte garantido pelo menos até 2027, enquanto o investimento em novos recursos vai para o Agent Framework.",
         ],
         itemHeadings: true,
         rows: [
           { 'Marco': 'Primeiro lançamento', 'Data': '2023-03', 'O que significa': 'A Microsoft lança o Semantic Kernel como SDK de código aberto com licença MIT, primeiro em C#/.NET' },
-          { 'Marco': 'SDKs de Python e Java', 'Data': '2023', 'O que significa': 'Os ports de Python e Java seguem como SDKs de primeira classe, tornando o Semantic Kernel um dos poucos frameworks de agentes multilíngues' },
+          { 'Marco': 'SDKs de Python e Java', 'Data': '2023', 'O que significa': 'Os ports de Python e Java seguem como SDKs de primeira classe, dando ao Semantic Kernel SDKs em três linguagens' },
           { 'Marco': 'Planners substituídos', 'Data': 'em andamento', 'O que significa': 'As primeiras classes de planners dedicados dão lugar ao function calling nativo dos LLMs como mecanismo padrão de planejamento' },
           { 'Marco': 'Prévia do Microsoft Agent Framework', 'Data': '2025-10', 'O que significa': 'A Microsoft apresenta o Agent Framework, seu sucessor declarado que combina Semantic Kernel e AutoGen' },
           { 'Marco': 'GA do Microsoft Agent Framework', 'Data': '2026-04-02', 'O que significa': 'O MAF alcança disponibilidade geral; a Microsoft o posiciona como sucessor do Semantic Kernel e do AutoGen' },
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Três SDKs nativos como diferencial',
-            content: 'Diferente da maioria dos frameworks desta série, que são Python-first com um port de JavaScript, o Semantic Kernel trata C#/.NET, Python e Java como SDKs nativos — uma vantagem direta para empresas com uma base de código .NET existente que não querem introduzir uma segunda pilha de linguagem só para adicionar recursos de LLM. A cobertura de recursos varia conforme a linguagem: a orquestração de agentes, por exemplo, ainda não está disponível em Java.',
+            content: 'Na comparação abaixo, só o Semantic Kernel inclui Java além de C#/.NET e Python, cada um como SDK nativo — uma vantagem direta para empresas com uma base de código .NET existente que não querem introduzir uma segunda pilha de linguagem só para adicionar recursos de LLM. A cobertura de recursos varia conforme a linguagem: a orquestração de agentes, por exemplo, ainda não está disponível em Java.',
           },
         ],
         note: "Consulte a [documentação oficial do Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) para o guia de início rápido completo em C#, Python ou Java, além da lista atual de conectores de modelo suportados.",
@@ -1458,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '開発元：Microsoft、2023年3月にオープンソースとして初リリース',
           'ライセンス：MIT——無料、寛容、自己ホスト可能、SDKに利用上限なし',
-          '対応言語：C#/.NET、Python、Javaをネイティブsdkとしてサポート——多くのエージェントフレームワークがPython-firstである中での差別化要因',
+          '対応言語：C#/.NET、Python、Javaをネイティブsdkとしてサポート——下の比較表で3言語すべてが記載されているのはこのツールだけ',
           `GitHub：microsoft/semantic-kernel、${st.ja('semantic-kernel', 'bare')}スター超`,
           'ステータス：2026年4月からメンテナンスモード——重大なバグ修正とセキュリティパッチ、サポートは少なくとも2027年まで約束',
           '後継製品：Microsoft Agent Framework（MAF）、2026年4月2日GA。Semantic Kernelのエンタープライズ基盤とAutoGenのオーケストレーションモデルを統合',
@@ -1504,14 +1504,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: 'Semantic Kernelは誰が開発したのか、そして今後どうなるのか',
         content: [
-          "**Microsoftは2023年3月にSemantic Kernelをオープンソースsdkとしてリリースし、それ以来Microsoft Agent Frameworkがその明言された後継製品となっています。** Semantic Kernelは'カーネル'という抽象化を通じて大規模言語モデルと従来のアプリケーションコードを組み合わせ、寛容なMIT licenseの下で提供されました。多くのエージェントフレームワークがまずPythonを対象にし後から他言語を追加するのに対し、Semantic KernelはC#/.NETを主要言語としてローンチし、PythonとJavaを後付けのポートではなく第一級のsdkとして追加しました。",
+          "**Microsoftは2023年3月にSemantic Kernelをオープンソースsdkとしてリリースし、それ以来Microsoft Agent Frameworkがその明言された後継製品となっています。** Semantic Kernelは'カーネル'という抽象化を通じて大規模言語モデルと従来のアプリケーションコードを組み合わせ、寛容なMIT licenseの下で提供されました。Semantic KernelはC#/.NETを主要言語としてローンチし、PythonとJavaを後付けのポートではなく第一級のsdkとして追加しました。",
           "Semantic Kernelは、業界が後に別の名前で採用した'プラグイン'と'プランナー'という語彙を広めました。プラグインはモデルが発見・呼び出しできるネイティブ関数やプロンプトテンプレートであり、プランナーはどのプラグインをどの順序で呼び出すかを決定していました。初期の専用プランナー——SequentialPlanner、ActionPlanner、StepwisePlanner——は、モデルプロバイダーがネイティブfunction callingを追加したことで大きく置き換えられ、Semantic Kernelは現在FunctionChoiceBehavior設定を通じてこれをデフォルトで使用しています。なお、StepwiseプランナーとHandlebarsプランナーはその後非推奨となり、パッケージから削除されました。",
           "2026年、Microsoftはより大きな統合の中でSemantic Kernelを再定位しました。**Microsoft Agent Framework（MAF）は2026年4月2日に一般提供（GA）に到達し、Semantic Kernelのエンタープライズ基盤——Kernel、プラグイン、フィルター、可観測性——をAutoGenのマルチエージェント・オーケストレーションモデルと統合し、1つのサポート対象プラットフォームにまとめました。**それ以降、microsoft/semantic-kernelリポジトリはメンテナンスモードにあります。Microsoftは重大なバグ修正とセキュリティパッチを提供し、サポートは少なくとも2027年まで約束されていますが、新機能への投資はAgent Frameworkに向けられています。",
         ],
         itemHeadings: true,
         rows: [
           { 'マイルストーン': '初リリース', '日付': '2023-03', '意味': 'MicrosoftがSemantic KernelをオープンソースのMIT-licensed SDKとしてリリース、まずC#/.NET' },
-          { 'マイルストーン': 'Python・Java SDK', '日付': '2023', '意味': 'PythonとJavaのポートが第一級のsdkとして続き、Semantic Kernelは数少ない多言語対応エージェントフレームワークの1つになる' },
+          { 'マイルストーン': 'Python・Java SDK', '日付': '2023', '意味': 'PythonとJavaのポートが第一級のsdkとして続き、Semantic Kernelは3言語のSDKを備える' },
           { 'マイルストーン': 'プランナーの置き換え', '日付': '継続中', '意味': '初期の専用プランナークラスが、デフォルトのプランニング機構としてLLMネイティブのfunction callingに取って代わられる' },
           { 'マイルストーン': 'Microsoft Agent Frameworkプレビュー', '日付': '2025-10', '意味': 'MicrosoftがSemantic KernelとAutoGenを組み合わせた明言された後継製品、Agent Frameworkをプレビュー公開' },
           { 'マイルストーン': 'Microsoft Agent Framework GA', '日付': '2026-04-02', '意味': 'MAFが一般提供に到達。MicrosoftはこれをSemantic KernelとAutoGen両方の後継と位置づける' },
@@ -1540,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '3言語のネイティブSDKが差別化ポイント',
-            content: 'このシリーズのほとんどのフレームワークがPython-firstでJavaScriptポートを持つのに対し、Semantic KernelはC#/.NET、Python、JavaをネイティブSDKとして提供しています——LLM機能を追加するためだけに第2の言語スタックを導入したくない、既存の.NETコードベースを持つ企業にとって直接的なメリットです。ただし機能の対応範囲は言語によって異なり、たとえばエージェントオーケストレーションはJavaではまだ利用できません。',
+            content: '下の比較表で、C#/.NETとPythonに加えてJavaも記載されているのはSemantic Kernelだけで、いずれもネイティブSDKです——LLM機能を追加するためだけに第2の言語スタックを導入したくない、既存の.NETコードベースを持つ企業にとって直接的なメリットです。ただし機能の対応範囲は言語によって異なり、たとえばエージェントオーケストレーションはJavaではまだ利用できません。',
           },
         ],
         note: "C#、Python、Javaでの完全な実行可能なクイックスタートと、現在サポートされているモデルコネクタの一覧については、[Semantic Kernelの公式ドキュメント](https://learn.microsoft.com/en-us/semantic-kernel/)を参照してください。",
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '开发者：微软，2023 年 3 月首次开源发布',
           '许可证：MIT——免费、宽松、可自托管，SDK 本身无使用上限',
-          '语言：C#/.NET、Python 和 Java 均为原生 SDK——这是一个差异化优势，因为大多数智能体框架都是 Python 优先',
+          '语言：C#/.NET、Python 和 Java 均为原生 SDK——在下方对比表中，它是唯一同时列出这三种语言的工具',
           `GitHub：microsoft/semantic-kernel，Star 数超过 ${st.zh('semantic-kernel', 'bare')}`,
           '现状：自 2026 年 4 月起进入维护模式——提供关键错误修复和安全补丁，承诺支持至少持续到 2027 年',
           '继任产品：Microsoft Agent Framework（MAF），2026 年 4 月 2 日 GA，将 Semantic Kernel 的企业级基础与 AutoGen 的编排模型统一起来',
@@ -1787,14 +1787,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: 'Semantic Kernel 是谁开发的？它现在的走向如何？',
         content: [
-          "**微软于 2023 年 3 月将 Semantic Kernel 作为开源 SDK 发布，此后 Microsoft Agent Framework 成为其官方指定的继任产品。** Semantic Kernel 通过 'kernel' 这一抽象，将大语言模型与传统应用代码结合，采用宽松的 MIT license 发布。与大多数先面向 Python、后续再添加其他语言的智能体框架不同，Semantic Kernel 最初以 C#/.NET 为主要语言发布，随后将 Python 和 Java 添加为一等 SDK，而非后期移植。",
+          "**微软于 2023 年 3 月将 Semantic Kernel 作为开源 SDK 发布，此后 Microsoft Agent Framework 成为其官方指定的继任产品。** Semantic Kernel 通过 'kernel' 这一抽象，将大语言模型与传统应用代码结合，采用宽松的 MIT license 发布。Semantic Kernel 最初以 C#/.NET 为主要语言发布，随后将 Python 和 Java 添加为一等 SDK，而非后期移植。",
           "Semantic Kernel 推广了 'plugin（插件）' 和 'planner（规划器）' 这两个术语，后来行业中许多项目以不同名称采用了这套概念。插件是模型可以发现并调用的原生函数或提示词模板；规划器则决定调用哪个插件以及调用顺序。早期专门的规划器——SequentialPlanner、ActionPlanner、StepwisePlanner——在模型提供商加入原生 function calling 后基本被取代，Semantic Kernel 现在默认通过其 FunctionChoiceBehavior 设置使用这一机制。此后，Stepwise 和 Handlebars 规划器已被弃用并从软件包中移除。",
           "2026 年，微软将 Semantic Kernel 重新定位到一场更大范围的融合之中。**Microsoft Agent Framework（MAF）于 2026 年 4 月 2 日正式发布（GA），将 Semantic Kernel 的企业级基础——Kernel、插件、过滤器、可观测性——与 AutoGen 的多智能体编排模型统一为一个受支持的平台。**自那以后，microsoft/semantic-kernel 仓库进入维护模式：微软继续提供关键错误修复和安全补丁，承诺支持至少持续到 2027 年，而新功能投资则流向 Agent Framework。",
         ],
         itemHeadings: true,
         rows: [
           { '里程碑': '首次发布', '日期': '2023-03', '含义': '微软将 Semantic Kernel 作为开源、MIT-licensed 的 SDK 发布，最初为 C#/.NET' },
-          { '里程碑': 'Python 与 Java SDK', '日期': '2023', '含义': 'Python 和 Java 移植版本作为一等 SDK 相继推出，使 Semantic Kernel 成为少数多语言智能体框架之一' },
+          { '里程碑': 'Python 与 Java SDK', '日期': '2023', '含义': 'Python 和 Java 移植版本作为一等 SDK 相继推出，使 Semantic Kernel 拥有三种语言的 SDK' },
           { '里程碑': '规划器被取代', '日期': '持续进行', '含义': '早期专门的规划器类逐渐被 LLM 原生 function calling 取代，成为默认的规划机制' },
           { '里程碑': 'Microsoft Agent Framework 预览', '日期': '2025-10', '含义': '微软预览 Agent Framework，即整合 Semantic Kernel 与 AutoGen 的官方指定继任产品' },
           { '里程碑': 'Microsoft Agent Framework GA', '日期': '2026-04-02', '含义': 'MAF 正式发布，微软将其定位为 Semantic Kernel 与 AutoGen 的共同继任者' },
@@ -1823,7 +1823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '三种语言的原生 SDK 是差异化优势',
-            content: '与本系列中大多数以 Python 为主、附带 JavaScript 移植版本的框架不同，Semantic Kernel 将 C#/.NET、Python 和 Java 作为原生 SDK 提供——这对已有 .NET 代码库、不想为了增加 LLM 功能而引入第二套语言技术栈的企业来说是直接的优势。不过各语言的功能覆盖不同，例如智能体编排目前尚不支持 Java。',
+            content: '在下方对比表中，只有 Semantic Kernel 在 C#/.NET 和 Python 之外还列出了 Java，且均为原生 SDK——这对已有 .NET 代码库、不想为了增加 LLM 功能而引入第二套语言技术栈的企业来说是直接的优势。不过各语言的功能覆盖不同，例如智能体编排目前尚不支持 Java。',
           },
         ],
         note: "有关 C#、Python 或 Java 的完整可运行快速入门以及当前支持的模型连接器列表，请参阅 [Semantic Kernel 官方文档](https://learn.microsoft.com/en-us/semantic-kernel/)。",
@@ -2024,7 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'الجهة المطوّرة: Microsoft، صدر لأول مرة كمصدر مفتوح في مارس 2023',
           'الرخصة: MIT — مجانية ومرنة وقابلة للاستضافة الذاتية، دون حدود استخدام على الـ SDK',
-          'اللغات: C#/.NET وPython وJava كحزم SDK أصلية — عامل تمييز، إذ إن معظم أطر الوكلاء تعطي الأولوية لـPython',
+          'اللغات: C#/.NET وPython وJava كحزم SDK أصلية — وفي المقارنة أدناه هو الأداة الوحيدة المدرجة باللغات الثلاث',
           `GitHub: microsoft/semantic-kernel، أكثر من ${st.ar('semantic-kernel', 'bare')} نجمة`,
           'الحالة: في وضع الصيانة منذ أبريل 2026 — إصلاحات أخطاء حرجة وتصحيحات أمان، والدعم مُلتزَم به حتى 2027 على الأقل',
           'الخليفة: Microsoft Agent Framework (MAF)، إتاحة عامة في 2 أبريل 2026، يوحّد الأسس المؤسسية لـSemantic Kernel مع نموذج التنسيق في AutoGen',
@@ -2070,14 +2070,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: 'من طوّر Semantic Kernel، وماذا يحدث له الآن؟',
         content: [
-          "**أطلقت Microsoft Semantic Kernel كـ SDK مفتوح المصدر في مارس 2023، وأصبح Microsoft Agent Framework منذ ذلك الحين خليفته الذي أعلنته الشركة.** جمع Semantic Kernel بين نماذج اللغة الكبيرة وكود التطبيقات التقليدي عبر تجريد 'kernel'، وصدر بموجب رخصة MIT المرنة. وخلافًا لمعظم أطر الوكلاء التي تستهدف Python أولًا ثم تضيف لغات أخرى لاحقًا، أُطلق Semantic Kernel وC#/.NET هي اللغة الأساسية، ثم أُضيفت Python وJava كحزم SDK كاملة وليست منافذ لاحقة.",
+          "**أطلقت Microsoft Semantic Kernel كـ SDK مفتوح المصدر في مارس 2023، وأصبح Microsoft Agent Framework منذ ذلك الحين خليفته الذي أعلنته الشركة.** جمع Semantic Kernel بين نماذج اللغة الكبيرة وكود التطبيقات التقليدي عبر تجريد 'kernel'، وصدر بموجب رخصة MIT المرنة. وقد أُطلق Semantic Kernel وC#/.NET هي اللغة الأساسية، ثم أُضيفت Python وJava كحزم SDK كاملة وليست منافذ لاحقة.",
           "روّج Semantic Kernel لمصطلحي 'الإضافة' (plugin) و'المخطِّط' (planner) اللذين تبنّتهما الصناعة لاحقًا بأسماء مختلفة. الإضافات هي دوال أصلية أو قوالب تعليمات يمكن للنموذج اكتشافها واستدعاؤها؛ أما المخططات فكانت تقرر أي إضافة يجب استدعاؤها وبأي ترتيب. استُبدلت المخططات المخصصة المبكرة — SequentialPlanner وActionPlanner وStepwisePlanner — إلى حد كبير بعد أن أضافت مزوّدات النماذج استدعاء الدوال الأصلي، الذي يستخدمه Semantic Kernel الآن افتراضيًا عبر إعداد FunctionChoiceBehavior. وقد أُهمل لاحقًا المخططان Stepwise وHandlebars وأُزيلا من الحزمة.",
           "في عام 2026، أعادت Microsoft تموضع Semantic Kernel ضمن تقارب أوسع. **وصل Microsoft Agent Framework (MAF) إلى الإتاحة العامة في 2 أبريل 2026، موحّدًا الأسس المؤسسية لـSemantic Kernel — الـKernel والإضافات والمرشحات والقابلية للمراقبة — مع نموذج التنسيق متعدد الوكلاء في AutoGen ضمن منصة واحدة مدعومة.** ومنذ ذلك الحين، أصبح مستودع microsoft/semantic-kernel في وضع الصيانة: تقدّم Microsoft إصلاحات أخطاء حرجة وتصحيحات أمان، والدعم مُلتزَم به حتى 2027 على الأقل، بينما يتّجه الاستثمار في الميزات الجديدة إلى Agent Framework.",
         ],
         itemHeadings: true,
         rows: [
           { 'المرحلة': 'الإصدار الأول', 'التاريخ': '2023-03', 'ماذا يعني ذلك': 'تصدر Microsoft Semantic Kernel كـ SDK مفتوح المصدر برخصة MIT، أولًا بلغة C#/.NET' },
-          { 'المرحلة': 'حزم SDK لـPython وJava', 'التاريخ': '2023', 'ماذا يعني ذلك': 'تتبع منافذ Python وJava كحزم SDK كاملة، ما يجعل Semantic Kernel من أطر الوكلاء القليلة متعددة اللغات' },
+          { 'المرحلة': 'حزم SDK لـPython وJava', 'التاريخ': '2023', 'ماذا يعني ذلك': 'تتبع منافذ Python وJava كحزم SDK كاملة، ليصبح لدى Semantic Kernel حزم SDK بثلاث لغات' },
           { 'المرحلة': 'استبدال المخططات', 'التاريخ': 'مستمر', 'ماذا يعني ذلك': 'تُستبدَل فئات المخططات المخصصة المبكرة باستدعاء الدوال الأصلي من نماذج اللغة كآلية تخطيط افتراضية' },
           { 'المرحلة': 'معاينة Microsoft Agent Framework', 'التاريخ': '2025-10', 'ماذا يعني ذلك': 'تعرض Microsoft معاينة Agent Framework، خليفتها المُعلَنة التي تجمع Semantic Kernel وAutoGen' },
           { 'المرحلة': 'إتاحة Microsoft Agent Framework', 'التاريخ': '2026-04-02', 'ماذا يعني ذلك': 'يصل MAF إلى الإتاحة العامة، وتضعه Microsoft كخليفة لكل من Semantic Kernel وAutoGen' },
@@ -2106,7 +2106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'ثلاث حزم SDK أصلية هي ما يميّزه',
-            content: 'خلافًا لمعظم الأطر في هذه السلسلة، التي تعطي الأولوية لـPython مع منفذ لـJavaScript، يعامل Semantic Kernel لغات C#/.NET وPython وJava كحزم SDK أصلية — ميزة مباشرة للمؤسسات التي لديها قاعدة كود .NET قائمة ولا تريد إدخال حزمة لغة ثانية فقط لإضافة ميزات LLM. وتختلف تغطية الميزات بحسب اللغة، فتنسيق الوكلاء مثلًا غير متاح بعد في Java.',
+            content: 'في المقارنة أدناه، وحده Semantic Kernel يدرج Java إلى جانب C#/.NET وPython، وكلها حزم SDK أصلية — ميزة مباشرة للمؤسسات التي لديها قاعدة كود .NET قائمة ولا تريد إدخال حزمة لغة ثانية فقط لإضافة ميزات LLM. وتختلف تغطية الميزات بحسب اللغة، فتنسيق الوكلاء مثلًا غير متاح بعد في Java.',
           },
         ],
         note: "راجع [الوثائق الرسمية لـSemantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) للحصول على دليل البدء السريع الكامل والقابل للتشغيل بلغات C# وPython وJava، إضافة إلى القائمة الحالية لموصلات النماذج المدعومة.",
@@ -2307,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '개발사: Microsoft, 2023년 3월 오픈소스로 최초 출시',
           '라이선스: MIT—무료, 관대한(permissive) 조건, 자체 호스팅 가능, SDK 사용에 상한 없음',
-          '언어: C#/.NET, Python, Java를 네이티브 SDK로 지원—대부분의 에이전트 프레임워크가 Python 우선인 가운데 차별화 요소',
+          '언어: C#/.NET, Python, Java를 네이티브 SDK로 지원—아래 비교표에서 세 언어가 모두 표시된 도구는 이것뿐',
           `GitHub: microsoft/semantic-kernel, ${st.ko('semantic-kernel', 'bare')}개 이상의 스타`,
           '현황: 2026년 4월부터 유지보수 모드—중요 버그 수정과 보안 패치를 제공, 지원은 최소 2027년까지 약속됨',
           '후속 제품: Microsoft Agent Framework(MAF), 2026년 4월 2일 GA, Semantic Kernel의 엔터프라이즈 기반과 AutoGen의 오케스트레이션 모델을 통합',
@@ -2353,14 +2353,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'semantic-kernel-history',
         title: 'Semantic Kernel은 누가 만들었으며, 지금은 어떻게 되고 있는가?',
         content: [
-          "**Microsoft는 2023년 3월 Semantic Kernel을 오픈소스 SDK로 출시했으며, 이후 Microsoft Agent Framework가 그 공식 후속작이 되었습니다.** Semantic Kernel은 'kernel' 추상화를 통해 대규모 언어 모델과 기존 애플리케이션 코드를 결합했으며, 관대한 MIT license 하에 제공되었습니다. 대부분의 에이전트 프레임워크가 먼저 Python을 대상으로 하고 이후 다른 언어를 추가하는 것과 달리, Semantic Kernel은 C#/.NET을 주 언어로 출시한 뒤 Python과 Java를 나중에 이식된 것이 아닌 1급 SDK로 추가했습니다.",
+          "**Microsoft는 2023년 3월 Semantic Kernel을 오픈소스 SDK로 출시했으며, 이후 Microsoft Agent Framework가 그 공식 후속작이 되었습니다.** Semantic Kernel은 'kernel' 추상화를 통해 대규모 언어 모델과 기존 애플리케이션 코드를 결합했으며, 관대한 MIT license 하에 제공되었습니다. Semantic Kernel은 C#/.NET을 주 언어로 출시한 뒤 Python과 Java를 나중에 이식된 것이 아닌 1급 SDK로 추가했습니다.",
           "Semantic Kernel은 업계가 이후 다른 이름으로 채택한 '플러그인'과 '플래너'라는 용어를 대중화했습니다. 플러그인은 모델이 발견하고 호출할 수 있는 네이티브 함수나 프롬프트 템플릿이며, 플래너는 어떤 플러그인을 어떤 순서로 호출할지 결정했습니다. 초기의 전용 플래너—SequentialPlanner, ActionPlanner, StepwisePlanner—는 모델 제공업체가 네이티브 function calling을 추가하면서 대부분 대체되었으며, Semantic Kernel은 현재 FunctionChoiceBehavior 설정을 통해 이를 기본값으로 사용합니다. 이후 Stepwise 및 Handlebars 플래너는 지원이 중단되어 패키지에서 제거되었습니다.",
           "2026년 Microsoft는 더 큰 통합 흐름 속에서 Semantic Kernel의 위치를 재조정했습니다. **Microsoft Agent Framework(MAF)는 2026년 4월 2일 정식 출시(GA)에 도달하여 Semantic Kernel의 엔터프라이즈 기반—Kernel, 플러그인, 필터, 관찰 가능성—을 AutoGen의 멀티에이전트 오케스트레이션 모델과 통합해 하나의 지원 플랫폼으로 만들었습니다.** 그 이후 microsoft/semantic-kernel 저장소는 유지보수 모드에 있습니다. Microsoft는 중요 버그 수정과 보안 패치를 제공하며 지원은 최소 2027년까지 약속되어 있지만, 새로운 기능 투자는 Agent Framework로 향하고 있습니다.",
         ],
         itemHeadings: true,
         rows: [
           { '이정표': '최초 출시', '날짜': '2023-03', '의미': 'Microsoft가 Semantic Kernel을 오픈소스 MIT-licensed SDK로 출시, 처음에는 C#/.NET' },
-          { '이정표': 'Python 및 Java SDK', '날짜': '2023', '의미': 'Python과 Java 포트가 1급 SDK로 뒤이어 나오며, Semantic Kernel은 몇 안 되는 다국어 에이전트 프레임워크 중 하나가 됨' },
+          { '이정표': 'Python 및 Java SDK', '날짜': '2023', '의미': 'Python과 Java 포트가 1급 SDK로 뒤이어 나오며, Semantic Kernel은 세 가지 언어의 SDK를 갖춤' },
           { '이정표': '플래너 대체', '날짜': '진행 중', '의미': '초기의 전용 플래너 클래스가 LLM 네이티브 function calling으로 대체되어 기본 계획 메커니즘이 됨' },
           { '이정표': 'Microsoft Agent Framework 프리뷰', '날짜': '2025-10', '의미': 'Microsoft가 Semantic Kernel과 AutoGen을 결합한 공식 후속작인 Agent Framework를 프리뷰로 공개' },
           { '이정표': 'Microsoft Agent Framework GA', '날짜': '2026-04-02', '의미': 'MAF가 정식 출시(GA)에 도달, Microsoft는 이를 Semantic Kernel과 AutoGen 양쪽의 후속작으로 자리매김' },
@@ -2389,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '3개 언어의 네이티브 SDK가 차별점',
-            content: '이 시리즈의 대부분 프레임워크가 Python 우선이며 JavaScript 포트를 곁들이는 것과 달리, Semantic Kernel은 C#/.NET, Python, Java를 네이티브 SDK로 제공합니다—LLM 기능을 추가하기 위해 두 번째 언어 스택을 도입하고 싶지 않은, 기존 .NET 코드베이스를 보유한 기업에 직접적인 장점입니다. 다만 기능 지원 범위는 언어마다 다르며, 예를 들어 에이전트 오케스트레이션은 아직 Java에서 제공되지 않습니다.',
+            content: '아래 비교표에서 C#/.NET, Python과 함께 Java까지 표시된 것은 Semantic Kernel뿐이며, 모두 네이티브 SDK입니다—LLM 기능을 추가하기 위해 두 번째 언어 스택을 도입하고 싶지 않은, 기존 .NET 코드베이스를 보유한 기업에 직접적인 장점입니다. 다만 기능 지원 범위는 언어마다 다르며, 예를 들어 에이전트 오케스트레이션은 아직 Java에서 제공되지 않습니다.',
           },
         ],
         note: "C#, Python, Java로 작성된 완전한 실행 가능 빠른 시작 가이드와 현재 지원되는 모델 커넥터 목록은 [Semantic Kernel 공식 문서](https://learn.microsoft.com/en-us/semantic-kernel/)를 참조하십시오.",
