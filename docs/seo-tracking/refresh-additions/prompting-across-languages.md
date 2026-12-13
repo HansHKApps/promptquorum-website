@@ -1,0 +1,774 @@
+
+## 2026-12-13 (vs origin/main)
+- **The same prompt can give weaker, longer or wrong-language answers when you leave English. Name the output language and register in the system prompt, test English against target-language instructions on your own task, and write few-shot examples in the language you expect back.**
+- Multilingual prompting: name the output language, set the register, count tokens per language and use sourced model scores for German, Arabic, Japanese.
+- The same prompt can give weaker, longer or wrong-language answers when you leave English. Name the output language and register in the system prompt, test English against target-language instructions on your own task, and write few-shot examples in the language you expect back.
+- Models with published multilingual information
+- Publishes per-language Global-MMLU scores relative to English
+- Vendor states fluency in 160+ languages; open weights
+- Model card states support for 100+ languages and dialects; open weights
+- Open-weight models (8B, 35B) built for 23 languages
+- Published benchmarks show LLMs do less well in many non-English languages than in English; the gap depends on the model, the task and the language (Ahuja et al., 2023, MEGA).
+- Name the output language in the system prompt, for example "Respond in formal German (Sie-form)." Do not rely on the model to match the user\'s language.
+- Token counts differ by language. For the same text (Universal Declaration of Human Rights, o200k_base tokenizer), German needs 27% more tokens than English and Japanese 76% more.
+- Start with English task instructions, then test them against target-language instructions. Write tone and register rules with examples in the target language.
+- Use few-shot examples in the language of the task when you have them; in the MGSM study this almost always worked best together with English reasoning steps.
+- Compare models on your own prompts. Vendor language scores show how one model differs between languages, not which vendor is better.
+- **42.7%** of the pages in the Common Crawl web archive (crawl CC-MAIN-2026-47) are primarily English; German 5.9%, Japanese 4.8%, French 4.8%, Chinese 4.4%, Arabic 0.7%. Model vendors do not publish their full training mix.
+- **2,017 tokens** for the English Universal Declaration of Human Rights with OpenAI\'s o200k_base tokenizer; 2,407 for Arabic, 2,320 for Chinese, 3,557 for Japanese.
+- **English reasoning steps** were competitive with or better than native-language steps in the MGSM math benchmark (Shi et al., tested on PaLM and GPT-3 models).
+- **99.1–99.5%** of its English score: Anthropic\'s published German result on Global-MMLU for Claude Fable 5.2 and Opus 5.5.
+- **Say the language out loud:** Anthropic\'s documentation recommends stating the target language explicitly in the system prompt.
+- **Multilingual prompting is more than translation: the model has seen different amounts and kinds of text in each language.** Web text is skewed toward English: in the Common Crawl archive, English is 42.7% of pages, German 5.9%, French 4.8% and Chinese 4.4%. Training mixes differ by model and are u
+- When you prompt in a language with less training text, a model can reason less accurately, follow instructions less consistently or state wrong facts more often. How large the gap is varies, and current frontier models have narrowed it on many tests, so measure it on your own task.
+- Think of it this way: a model has practised some languages far more than others. With less practice in a language it is more likely to slip, so check its answers in that language more carefully.
+- **Sort your target languages into four working tiers to decide how much testing each one needs.** The tiers are a practical guide based on available text and benchmark results, not a fixed ranking of any model.
+- Prompt directly, then test as usual
+- The less text and testing a language has, the more you should test outputs: English first, then large European languages, then large Asian languages, Arabic and Russian, then low-resource languages that need retrieval and human review.
+- **The same text takes a different number of tokens in each language, which changes API cost and how much fits in the context window.** The table counts the Universal Declaration of Human Rights with OpenAI\'s o200k_base tokenizer. It is one formal text and one tokenizer: your ratio will differ, so c
+- **A common starting point is to write task rules in English and tone rules in the target language, then test that against a fully target-language system prompt.** Neither setup wins for every model and task.
+- Why start with English? Some platform vendors, such as Appian, recommend English core instructions because instruction-following training is mainly English. Formatting rules, personas and step-by-step directions are easy to check in both setups.
+- A system prompt written fully in the target language is not wrong, but test it: compare format compliance and accuracy with an English version of the same rules.
+- A short German instruction does not say which register, format or fallback you want, and the model has to guess.
+- **Anthropic publishes per-language scores for its current models; other vendors mostly publish language counts.** The table shows zero-shot Global-MMLU scores as a percentage of the same model\'s English score (Anthropic\'s figures, not a PromptQuorum test). Compare languages within a column, not mo
+- Send your exact prompt to several models in PromptQuorum and compare the outputs side by side. Your language and task can rank models differently from a benchmark.
+- **Token differences show up on the bill.** The figures assume GPT-6.2 Sol input pricing of $2 per 1M tokens (OpenAI\'s price list), the token ratios from the table above, and 50,000, 13,000 and 100,000 English input tokens for the three jobs. Output tokens cost extra.
+- Count tokens per language before budgeting
+- Long inputs: check the context window
+- Short texts repeat the system prompt: cache it
+- **For multi-step tasks, try English reasoning steps with the final answer in the target language.** In the MGSM study (Shi et al.), English chain-of-thought was competitive with or better than native-language chain-of-thought on grade-school math problems in ten languages besides English.
+- The study tested PaLM and GPT-3 models, which are older than current ones. Newer reasoning models decide much of their internal reasoning themselves, so compare both variants before you fix one in a production prompt.
+- Results in one language or task do not carry over automatically. Test a small sample in each target language before you commit, especially for low-resource languages.
+- **Write few-shot examples in the language of the task when you can.** In the MGSM study, native-language examples with English reasoning steps were almost always the best choice. When no native examples exist, a mixed set of multilingual examples did clearly better than English-only examples on non-
+- **Two options:** (1) Native few-shot: all examples in the target language. (2) Zero-shot with explicit instructions: no examples, but clear style and format rules. If you only have English examples, test whether they help or hurt before shipping them.
+- Examples set format and tone as well as content. Check that the language and register of your examples match the answer you want.
+- **State the register. If your use case needs German Sie, French vous or Japanese polite form, write it in the system prompt.** Without it, a model picks a register from context and can change it between answers.
+- **When users mix languages, say which language the answer should use.** Code-switching is common where technical terms stay in English and the rest of the text is in another language. Without a rule, a model may follow the question, a pasted document or a user name.
+- **Copy-ready "same language" rule:** "Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language]."
+- **One prompt, several models, side-by-side comparison.** Send the same French prompt to Mistral, Claude and GPT models and see which gives the register, accuracy and tone you need.
+- **Context overflow alerts** — flags when long inputs approach a model\'s context window; some languages need more tokens for the same content.
+- **Assuming a translated prompt works without adjustment:** a literal translation can carry awkward phrasing into the model. Rewrite and test the prompt for each target language.
+- **Using English examples for non-English tasks without testing:** examples set language and format. Write or source native-language examples where possible.
+- **Ignoring token differences:** the same text can need clearly more tokens outside English. Count tokens per language before you set budgets and limits.
+- Pick two or three candidate models and check what each vendor publishes about your languages.
+- Build a small test set per language, including slang, mixed-language input and very short messages.
+- Have a native speaker review outputs for register, terminology and language mixing.
+- Put user text and documents in clearly marked blocks, separate from your instructions, and re-test each language after every prompt change.
+- **European Union (GDPR):** If a provider processes personal data for you, GDPR Article 28 requires a processing agreement. Check the provider\'s agreement, transfer terms and data location options for the model and plan you use. Do not send personal data without a legal basis. This is not legal advi
+- **Japan (APPI):** The Act on the Protection of Personal Information has rules on providing personal data to third parties, including abroad. Check them with your legal team before sending customer data to a cloud model.
+- **China (PIPL, Data Security Law):** These laws set conditions for processing data, including transfers out of China, and separate rules apply to public AI services. Which services you may use depends on your case; get local legal advice.
+- **Local models:** running a model on your own hardware keeps prompts on that machine, but your other legal duties still apply.
+- Models are trained on far more text in some languages than in others, and most instruction tuning and testing is in English. The size of the gap depends on the model, task and language, so test your own case.
+- There is no single answer. Anthropic reports Japanese Global-MMLU scores of 97.4% to 99.5% of the English score for its current models, but that does not compare vendors. Run your own Japanese test set on two or three models.
+- It depends on the text and tokenizer. For the Universal Declaration of Human Rights with OpenAI\'s o200k_base tokenizer, Arabic needs 19% more tokens than English (2,407 against 2,017). Count your own prompts.
+- Where you can, yes. Examples in the language of the task performed best in the MGSM study when combined with English reasoning steps.
+- You ask for the reasoning steps in English and the final answer in the target language. In the MGSM math study this was competitive with or better than native-language steps; test it on your task.
+- Add to your system prompt: "Verwende ausschließlich die Sie-Form und einen professionellen Ton." Then spot-check long answers, because register can still drift.
+- Code-switching occurs when a user writes in a mix of languages. Without explicit instructions, a model may answer in whichever language it reads as dominant.
+- You can reuse the structure, but not without testing. Check instructions, examples and register in each language; low-resource languages need retrieval and human review.
+- Which prompt libraries or databases support multiple languages?
+- Check four things rather than a label: one template per language or a language variable, version history per language, a test set per language, and clean UTF-8 export including right-to-left text. PromptQuorum has not tested third-party prompt libraries for this page.
+- Should I translate prompts or localize them for each market?
+- Localize. Microsoft\'s localization guidance says a translated prompt is at most a starting point and the prompt work should be repeated for each target language, including output checks.
+- How do I write a prompt in Arabic?
+- State the variety and the output rule, for example "أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي" (answer in formal Modern Standard Arabic). Name a dialect only if you want it. Compare an Arabic and an English version of your task instructions on real inputs.
+- How do I analyze sources in several languages and get the answer in English?
+- Say so directly: "The sources are in several languages. Analyze each in its original language, answer in English, name the source and its language for every claim, and quote key sentences with a translation." Verify important quotes.
+- Which data protection rules apply when I send multilingual prompts to a cloud model?
+- The rules follow the data and the parties, not the language of the prompt. For personal data check the provider\'s processing agreement, transfer terms and your legal basis, for example GDPR in the EU. This is not legal advice.
+- Is multilingual prompting practical for a small business?
+- Yes, if you keep it small: one prompt template per language, a short test set for each, and a native speaker to check the results before customers see them.
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — MGSM benchmark: chain-of-thought in ten languages besides English; source for the reasoning and few-shot findings.
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — Evaluation on 16 datasets in 70 languages; source for the gap between languages.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — Foundational chain-of-thought research.
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — Shows that tokenizers need very different token counts for the same text in different languages.
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — Open-weight multilingual models for 23 languages.
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — Per-language scores and advice to state the response language.
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — Share of primary languages in the crawl CC-MAIN-2026-47.
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — Parallel text used for the token table.
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — Tokenizer library (o200k_base) used for the token table.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — Input price used in the cost example.
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Processor agreement requirement (Article 28).
+- **Derselbe Prompt kann außerhalb des Englischen schwächere, längere oder anderssprachige Antworten liefern. Nennen Sie Ausgabesprache und Register im System-Prompt, testen Sie englische gegen zielsprachige Anweisungen an Ihrer eigenen Aufgabe und schreiben Sie Few-Shot-Beispiele in der Sprache, die 
+- Mehrsprachiges KI-Prompting: Ausgabesprache festlegen, Register setzen, Token je Sprache zählen und belegte Modellwerte für Deutsch und Arabisch nutzen.
+- Derselbe Prompt kann außerhalb des Englischen schwächere, längere oder anderssprachige Antworten liefern. Nennen Sie Ausgabesprache und Register im System-Prompt, testen Sie englische gegen zielsprachige Anweisungen an Ihrer eigenen Aufgabe und schreiben Sie Few-Shot-Beispiele in der Sprache, die Si
+- Modelle mit veröffentlichten Angaben zur Mehrsprachigkeit
+- Veröffentlicht Global-MMLU-Werte je Sprache relativ zu Englisch
+- Laut Anbieter über 160 Sprachen; offene Gewichte
+- Laut Model Card über 100 Sprachen und Dialekte; offene Gewichte
+- Offene Modelle (8B, 35B) für 23 Sprachen
+- Veröffentlichte Benchmarks zeigen: In vielen Sprachen schneiden LLMs schlechter ab als auf Englisch. Der Abstand hängt von Modell, Aufgabe und Sprache ab (Ahuja et al., 2023, MEGA).
+- Nennen Sie die Ausgabesprache im System-Prompt, zum Beispiel „Respond in formal German (Sie-form).“ Verlassen Sie sich nicht darauf, dass das Modell die Sprache des Nutzers übernimmt.
+- Die Token-Zahl hängt von der Sprache ab. Für denselben Text (Allgemeine Erklärung der Menschenrechte, Tokenizer o200k_base) braucht Deutsch 27 % mehr Token als Englisch, Japanisch 76 % mehr.
+- Beginnen Sie mit englischen Aufgabenanweisungen und testen Sie diese gegen zielsprachige. Ton- und Registerregeln schreiben Sie mit Beispielen in der Zielsprache.
+- Nutzen Sie Few-Shot-Beispiele in der Sprache der Aufgabe. In der MGSM-Studie war das zusammen mit englischen Denkschritten fast immer am besten.
+- Vergleichen Sie Modelle an Ihren eigenen Prompts. Sprachwerte eines Anbieters zeigen den Unterschied zwischen Sprachen, nicht welcher Anbieter besser ist.
+- **42,7 %** der Seiten im Webarchiv Common Crawl (Crawl CC-MAIN-2026-47) sind überwiegend englisch; Deutsch 5,9 %, Japanisch 4,8 %, Französisch 4,8 %, Chinesisch 4,4 %, Arabisch 0,7 %. Die Anbieter veröffentlichen ihre vollständige Trainingsmischung nicht.
+- **2.017 Token** hat die englische Allgemeine Erklärung der Menschenrechte mit dem Tokenizer o200k_base von OpenAI; Arabisch 2.407, Chinesisch 2.320, Japanisch 3.557.
+- **Englische Denkschritte** waren im Mathematik-Benchmark MGSM gleichauf oder besser als Schritte in der Muttersprache (Shi et al., getestet mit PaLM- und GPT-3-Modellen).
+- **99,1–99,5 %** des eigenen Englisch-Werts: So hoch liegt laut Anthropic das deutsche Global-MMLU-Ergebnis von Claude Fable 5.2 und Opus 5.5.
+- **Sprache ausdrücklich nennen:** Die Dokumentation von Anthropic empfiehlt, die Zielsprache im System-Prompt anzugeben.
+- **Mehrsprachiges Prompting ist mehr als Übersetzen: Das Modell hat je Sprache unterschiedlich viel und unterschiedliche Art von Text gesehen.** Webtext ist stark englisch geprägt: Im Common-Crawl-Archiv sind 42,7 % der Seiten englisch, 5,9 % deutsch, 4,8 % französisch und 4,4 % chinesisch. Trainings
+- Bei einer Sprache mit weniger Trainingstext kann ein Modell ungenauer schlussfolgern, Anweisungen weniger konsequent befolgen oder häufiger Falsches behaupten. Wie groß der Abstand ist, variiert, und aktuelle Spitzenmodelle haben ihn in vielen Tests verkleinert. Messen Sie ihn an Ihrer Aufgabe.
+- Einfach erklärt: Ein Modell hat manche Sprachen viel häufiger geübt als andere. Bei weniger Übung macht es eher Fehler, prüfen Sie Antworten in dieser Sprache also gründlicher.
+- **Ordnen Sie Ihre Zielsprachen vier Arbeitsstufen zu, um den Testaufwand festzulegen.** Die Stufen sind eine praktische Orientierung nach verfügbarem Text und Benchmarks, keine feste Rangfolge eines Modells.
+- Direkt prompten und wie üblich testen
+- Je weniger Text und Tests es für eine Sprache gibt, desto gründlicher sollten Sie prüfen: zuerst Englisch, dann große europäische Sprachen, dann große asiatische Sprachen, Arabisch und Russisch, schließlich ressourcenarme Sprachen mit Retrieval und menschlicher Prüfung.
+- **Derselbe Text braucht je Sprache unterschiedlich viele Token. Das verändert die API-Kosten und wie viel ins Kontextfenster passt.** Die Tabelle zählt die Allgemeine Erklärung der Menschenrechte mit dem Tokenizer o200k_base von OpenAI. Es ist ein formaler Text und ein Tokenizer: Ihr Verhältnis wird
+- **Ein üblicher Ausgangspunkt: Aufgabenregeln auf Englisch, Tonregeln in der Zielsprache – und das dann gegen einen komplett zielsprachigen System-Prompt testen.** Keine Variante gewinnt bei jedem Modell und jeder Aufgabe.
+- Warum mit Englisch beginnen? Manche Plattformanbieter, etwa Appian, empfehlen englische Kernanweisungen, weil das Instruction-Following-Training überwiegend englisch ist. Formatregeln, Personas und Schrittvorgaben lassen sich in beiden Varianten leicht prüfen.
+- Ein vollständig zielsprachiger System-Prompt ist nicht falsch, sollte aber getestet werden: Vergleichen Sie Formattreue und Genauigkeit mit einer englischen Fassung derselben Regeln.
+- Eine kurze deutsche Anweisung sagt nicht, welches Register, Format oder Ausweichverhalten Sie wollen. Das Modell muss raten.
+- **Anthropic veröffentlicht Werte je Sprache für seine aktuellen Modelle; andere Anbieter nennen meist nur die Zahl der Sprachen.** Die Tabelle zeigt Zero-Shot-Werte auf Global-MMLU in Prozent des Englisch-Werts desselben Modells (Angaben von Anthropic, kein PromptQuorum-Test). Vergleichen Sie Sprach
+- Senden Sie Ihren Prompt in PromptQuorum an mehrere Modelle und vergleichen Sie die Ausgaben nebeneinander. Für Ihre Sprache und Aufgabe kann die Reihenfolge anders sein als im Benchmark.
+- **Token-Unterschiede erscheinen auf der Rechnung.** Angenommen sind der Input-Preis von GPT-6.2 Sol mit 2 $ je 1 Mio. Token (Preisliste von OpenAI), die Token-Verhältnisse aus der Tabelle oben und 50.000, 13.000 und 100.000 englische Input-Token für die drei Aufgaben. Output-Token kosten zusätzlich.
+- Token je Sprache vor der Budgetplanung zählen
+- Lange Eingaben: Kontextfenster prüfen
+- Kurztexte wiederholen den Prompt: cachen
+- **Bei mehrstufigen Aufgaben lohnt der Versuch: Denkschritte auf Englisch, Endantwort in der Zielsprache.** In der MGSM-Studie (Shi et al.) war englisches Chain-of-Thought bei Grundschul-Matheaufgaben in zehn Sprachen neben Englisch gleichauf oder besser als Denkschritte in der jeweiligen Sprache.
+- Die Studie testete PaLM- und GPT-3-Modelle, die älter als die heutigen sind. Neuere Reasoning-Modelle steuern einen großen Teil ihres internen Denkens selbst. Vergleichen Sie beide Varianten, bevor Sie eine im Produktiv-Prompt festschreiben.
+- Ergebnisse aus einer Sprache oder Aufgabe übertragen sich nicht automatisch. Testen Sie vor der Festlegung eine kleine Stichprobe je Zielsprache, besonders bei ressourcenarmen Sprachen.
+- **Schreiben Sie Few-Shot-Beispiele möglichst in der Sprache der Aufgabe.** In der MGSM-Studie waren muttersprachliche Beispiele mit englischen Denkschritten fast immer die beste Wahl. Fehlten sie, schnitt eine gemischt mehrsprachige Auswahl bei nicht-englischen Fragen deutlich besser ab als rein eng
+- **Zwei Möglichkeiten:** (1) Native Few-Shot: alle Beispiele in der Zielsprache. (2) Zero-Shot mit klaren Anweisungen: keine Beispiele, aber eindeutige Stil- und Formatregeln. Haben Sie nur englische Beispiele, testen Sie vor dem Einsatz, ob sie helfen oder schaden.
+- Beispiele bestimmen neben dem Inhalt auch Format und Ton. Prüfen Sie, ob Sprache und Register der Beispiele zur gewünschten Antwort passen.
+- **Legen Sie das Register fest. Wenn Ihr Fall das deutsche Sie, das französische Vous oder die japanische Höflichkeitsform verlangt, gehört das in den System-Prompt.** Ohne Vorgabe wählt das Modell ein Register aus dem Kontext und kann es zwischen Antworten wechseln.
+- **Wenn Nutzer Sprachen mischen, legen Sie fest, in welcher Sprache geantwortet wird.** Code-Switching ist dort verbreitet, wo Fachbegriffe englisch bleiben und der Rest in einer anderen Sprache steht. Ohne Regel kann sich ein Modell an der Frage, an einem eingefügten Dokument oder an einem Namen ori
+- **Kopierfertige Regel „gleiche Sprache“:** „Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language].“
+- **Ein Prompt, mehrere Modelle, Vergleich nebeneinander.** Senden Sie denselben deutschen Prompt an Modelle von Mistral, Claude und GPT und sehen Sie, welches Register, Genauigkeit und Ton trifft.
+- **Warnungen bei Kontextüberlauf** — Hinweis, wenn lange Eingaben das Kontextfenster eines Modells erreichen; manche Sprachen brauchen für denselben Inhalt mehr Token.
+- **Einen übersetzten Prompt ungeprüft übernehmen:** Eine wörtliche Übersetzung kann unnatürliche Formulierungen enthalten. Formulieren und testen Sie den Prompt je Zielsprache.
+- **Englische Beispiele ungetestet für nicht-englische Aufgaben nutzen:** Beispiele bestimmen Sprache und Format. Verwenden Sie möglichst Beispiele in der Zielsprache.
+- **Token-Unterschiede ignorieren:** Derselbe Text kann außerhalb des Englischen deutlich mehr Token brauchen. Zählen Sie je Sprache, bevor Sie Budgets und Limits setzen.
+- Wählen Sie zwei oder drei Kandidatenmodelle und prüfen Sie, was der jeweilige Anbieter zu Ihren Sprachen veröffentlicht.
+- Legen Sie je Sprache ein kleines Testset an, auch mit Umgangssprache, gemischten und sehr kurzen Eingaben.
+- Lassen Sie Muttersprachler Register, Terminologie und Sprachmischung prüfen.
+- Stellen Sie Nutzertext und Dokumente in klar markierte Blöcke, getrennt von den Anweisungen, und testen Sie nach jeder Prompt-Änderung alle Sprachen erneut.
+- **Europäische Union (DSGVO):** Verarbeitet ein Anbieter in Ihrem Auftrag personenbezogene Daten, verlangt Art. 28 DSGVO einen Auftragsverarbeitungsvertrag. Prüfen Sie Vertrag, Übermittlungsregeln und Speicherortoptionen für Modell und Tarif. Ohne Rechtsgrundlage keine personenbezogenen Daten senden.
+- **Deutschland, Österreich, Schweiz:** Der IT-Grundschutz des BSI ist ein verbreiteter Rahmen für Informationssicherheit. Er gibt selbst kein bestimmtes Sprachmodell frei oder verbietet es; bewerten Sie den konkreten Einsatz.
+- **Japan (APPI):** Das japanische Datenschutzgesetz regelt die Weitergabe personenbezogener Daten an Dritte, auch ins Ausland. Klären Sie das mit Ihrer Rechtsabteilung, bevor Kundendaten an ein Cloud-Modell gehen.
+- **China (PIPL, Datensicherheitsgesetz):** Diese Gesetze stellen Bedingungen für die Datenverarbeitung, auch für Übermittlungen ins Ausland; für öffentliche KI-Dienste gelten eigene Regeln. Was zulässig ist, hängt vom Fall ab – holen Sie lokalen Rechtsrat ein.
+- **Lokale Modelle:** Auf eigener Hardware bleiben die Prompts auf diesem Rechner; Ihre übrigen rechtlichen Pflichten gelten weiter.
+- Modelle werden in manchen Sprachen mit weit mehr Text trainiert als in anderen, und Instruction-Tuning und Tests sind überwiegend englisch. Wie groß der Abstand ist, hängt von Modell, Aufgabe und Sprache ab – testen Sie Ihren Fall.
+- Eine einzige Antwort gibt es nicht. Anthropic nennt für seine aktuellen Modelle japanische Global-MMLU-Werte von 97,4 % bis 99,5 % des Englisch-Werts; ein Anbietervergleich ist das nicht. Testen Sie zwei oder drei Modelle mit eigenen japanischen Beispielen.
+- Das hängt von Text und Tokenizer ab. Bei der Allgemeinen Erklärung der Menschenrechte und o200k_base braucht Arabisch 19 % mehr Token als Englisch (2.407 gegenüber 2.017). Zählen Sie Ihre eigenen Prompts.
+- Wenn möglich ja. In der MGSM-Studie waren Beispiele in der Sprache der Aufgabe zusammen mit englischen Denkschritten am besten.
+- Sie verlangen die Denkschritte auf Englisch und die Endantwort in der Zielsprache. In der MGSM-Mathematikstudie war das gleichauf oder besser als Schritte in der Muttersprache; testen Sie es an Ihrer Aufgabe.
+- Ergänzen Sie im System-Prompt: „Verwende ausschließlich die Sie-Form und einen professionellen Ton.“ Prüfen Sie lange Antworten stichprobenartig, denn das Register kann trotzdem abgleiten.
+- Code-Switching tritt auf, wenn ein Nutzer Sprachen mischt (z. B. deutsche Frage mit englischen Fachbegriffen). Ohne explizite Anweisung antwortet ein Modell möglicherweise in der Sprache, die es als dominant liest.
+- Die Struktur können Sie übernehmen, aber nicht ungetestet. Prüfen Sie Anweisungen, Beispiele und Register je Sprache; ressourcenarme Sprachen brauchen Retrieval und menschliche Prüfung.
+- Ja, sobald personenbezogene Daten verarbeitet werden. Bei Cloud-Modellen brauchen Sie in der Regel einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO und eine Rechtsgrundlage. Lokale Modelle halten Prompts auf dem eigenen Rechner, ersetzen aber keine Prüfung. Keine Rechtsberatung.
+- Ja, wenn Sie klein anfangen: eine Prompt-Vorlage je Sprache, ein kurzes Testset und eine Prüfung durch Muttersprachler, bevor Kunden die Ergebnisse sehen.
+- Welche Prompt-Bibliotheken oder -Datenbanken unterstützen mehrere Sprachen?
+- Prüfen Sie vier Dinge statt eines Etiketts: eine Vorlage je Sprache oder eine Sprachvariable, Versionsverlauf je Sprache, ein Testset je Sprache und sauberen UTF-8-Export auch für Rechts-nach-links-Schrift. PromptQuorum hat für diese Seite keine Prompt-Bibliotheken von Drittanbietern getestet.
+- Sollte ich Prompts übersetzen oder für jeden Markt lokalisieren?
+- Lokalisieren. Laut dem Lokalisierungsleitfaden von Microsoft ist ein übersetzter Prompt höchstens ein Ausgangspunkt; das Prompt Engineering sollte je Zielsprache wiederholt und die Ausgabe geprüft werden.
+- Wie schreibe ich einen Prompt auf Arabisch?
+- Nennen Sie Sprachvariante und Ausgaberegel, zum Beispiel „أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي“ (antworte in formellem Hocharabisch). Einen Dialekt nur nennen, wenn Sie ihn wollen. Vergleichen Sie arabische und englische Aufgabenanweisungen an echten Eingaben.
+- Wie analysiere ich Quellen in mehreren Sprachen und bekomme die Antwort auf Deutsch?
+- Sagen Sie es direkt: „Die Quellen sind in mehreren Sprachen. Analysiere jede in der Originalsprache, antworte auf Deutsch, nenne zu jeder Aussage Quelle und Sprache und zitiere Kernsätze mit Übersetzung.“ Prüfen Sie wichtige Zitate nach.
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — MGSM-Benchmark: Chain-of-Thought in zehn Sprachen neben Englisch; Quelle für die Aussagen zu Denkschritten und Few-Shot.
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — Auswertung mit 16 Datensätzen in 70 Sprachen; Quelle für den Abstand zwischen Sprachen.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — Grundlegende Forschung zu Chain-of-Thought.
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — Zeigt, dass Tokenizer für denselben Text je Sprache sehr unterschiedlich viele Token brauchen.
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — Offene mehrsprachige Modelle für 23 Sprachen.
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — Werte je Sprache und Empfehlung, die Antwortsprache zu nennen.
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — Anteil der Hauptsprachen im Crawl CC-MAIN-2026-47.
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — Paralleltext für die Token-Tabelle.
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — Tokenizer-Bibliothek (o200k_base) für die Token-Tabelle.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — Input-Preis für das Kostenbeispiel.
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Pflicht zum Auftragsverarbeitungsvertrag (Art. 28).
+- **El mismo prompt puede dar respuestas más flojas, más largas o en otro idioma fuera del inglés. Indica el idioma y el registro de salida en el prompt de sistema, compara instrucciones en inglés y en el idioma destino con tu propia tarea y escribe los ejemplos few-shot en el idioma que quieres recib
+- Prompting multilingüe: fija el idioma de salida y el registro, cuenta tokens por idioma y usa cifras con fuente de modelos para árabe, japonés y más.
+- El mismo prompt puede dar respuestas más flojas, más largas o en otro idioma fuera del inglés. Indica el idioma y el registro de salida en el prompt de sistema, compara instrucciones en inglés y en el idioma destino con tu propia tarea y escribe los ejemplos few-shot en el idioma que quieres recibir
+- Modelos con información multilingüe publicada
+- Publica puntuaciones Global-MMLU por idioma respecto al inglés
+- El proveedor declara más de 160 idiomas; pesos abiertos
+- La ficha indica más de 100 idiomas y dialectos; pesos abiertos
+- Modelos abiertos (8B, 35B) para 23 idiomas
+- Los benchmarks publicados muestran que los LLM rinden peor en muchos idiomas que en inglés; la diferencia depende del modelo, la tarea y el idioma (Ahuja et al., 2023, MEGA).
+- Indica el idioma de salida en el prompt de sistema, por ejemplo "Respond in formal German (Sie-form)." No des por hecho que el modelo seguirá el idioma del usuario.
+- Los tokens varían según el idioma. Para el mismo texto (Declaración Universal de Derechos Humanos, tokenizador o200k_base), el español necesita un 22 % más que el inglés y el japonés un 76 % más.
+- Empieza con las instrucciones de la tarea en inglés y compáralas con instrucciones en el idioma destino. Las reglas de tono y registro, con ejemplos en ese idioma.
+- Usa ejemplos few-shot en el idioma de la tarea; en el estudio MGSM, junto con pasos de razonamiento en inglés, fue casi siempre lo mejor.
+- Compara modelos con tus propios prompts. Las cifras de un proveedor muestran diferencias entre idiomas, no qué proveedor es mejor.
+- **42,7 %** de las páginas del archivo web Common Crawl (rastreo CC-MAIN-2026-47) son principalmente en inglés; alemán 5,9 %, japonés 4,8 %, francés 4,8 %, chino 4,4 %, árabe 0,7 %. Los proveedores no publican su mezcla completa de entrenamiento.
+- **2.017 tokens** tiene la Declaración Universal de Derechos Humanos en inglés con el tokenizador o200k_base de OpenAI; 2.407 en árabe, 2.320 en chino y 3.557 en japonés.
+- **Los pasos de razonamiento en inglés** igualaron o superaron a los pasos en el idioma nativo en el benchmark matemático MGSM (Shi et al., probado con modelos PaLM y GPT-3).
+- **99,1–99,5 %** de su puntuación en inglés: resultado en alemán en Global-MMLU que publica Anthropic para Claude Fable 5.2 y Opus 5.5.
+- **Nombra el idioma:** la documentación de Anthropic recomienda indicar el idioma destino en el prompt de sistema.
+- **El prompting multilingüe es más que traducir: el modelo ha visto distinta cantidad y tipo de texto en cada idioma.** El texto web se inclina hacia el inglés: en Common Crawl, el inglés es el 42,7 % de las páginas, el alemán el 5,9 %, el francés el 4,8 % y el chino el 4,4 %. La mezcla de entrenamie
+- Al usar un idioma con menos texto de entrenamiento, un modelo puede razonar con menos precisión, seguir peor las instrucciones o afirmar datos erróneos con más frecuencia. La magnitud varía y los modelos punteros actuales la han reducido en muchas pruebas, así que mídela en tu tarea.
+- En pocas palabras: un modelo ha practicado algunos idiomas mucho más que otros. Con menos práctica en un idioma es más fácil que falle, así que revisa con más cuidado sus respuestas en él.
+- **Clasifica tus idiomas destino en cuatro niveles de trabajo para decidir cuánto probar cada uno.** Los niveles son una guía práctica según el texto disponible y los benchmarks, no un ranking fijo de ningún modelo.
+- Prompt directo y prueba habitual
+- Cuanto menos texto y pruebas haya para un idioma, más debes verificar: primero inglés, luego grandes idiomas europeos, después grandes idiomas asiáticos, árabe y ruso, y por último idiomas con pocos recursos, que requieren recuperación y revisión humana.
+- **El mismo texto ocupa distinta cantidad de tokens en cada idioma, lo que cambia el coste de la API y lo que cabe en la ventana de contexto.** La tabla cuenta la Declaración Universal de Derechos Humanos con el tokenizador o200k_base de OpenAI. Es un solo texto formal y un solo tokenizador: tu propo
+- **Un punto de partida habitual es escribir las reglas de la tarea en inglés y las de tono en el idioma destino, y compararlo con un prompt de sistema escrito por completo en ese idioma.** Ninguna opción gana en todos los modelos y tareas.
+- ¿Por qué empezar en inglés? Algunos proveedores de plataformas, como Appian, recomiendan las instrucciones principales en inglés porque el entrenamiento para seguir instrucciones es sobre todo en inglés. Las reglas de formato, las personas y los pasos son fáciles de comprobar en ambas variantes.
+- Un prompt de sistema escrito entero en el idioma destino no es un error, pero pruébalo: compara el respeto del formato y la precisión con una versión en inglés de las mismas reglas.
+- Una instrucción corta en alemán no dice qué registro, formato o comportamiento alternativo quieres, y el modelo tiene que adivinar.
+- **Anthropic publica puntuaciones por idioma para sus modelos actuales; otros proveedores suelen dar solo el número de idiomas.** La tabla muestra resultados zero-shot en Global-MMLU como porcentaje de la puntuación en inglés del mismo modelo (cifras de Anthropic, no una prueba de PromptQuorum). Comp
+- Envía tu prompt exacto a varios modelos en PromptQuorum y compara las respuestas en paralelo. Con tu idioma y tu tarea el orden puede diferir del de un benchmark.
+- **Las diferencias de tokens se notan en la factura.** Se supone el precio de entrada de GPT-6.2 Sol, 2 $ por 1 M de tokens (lista de precios de OpenAI), las proporciones de la tabla anterior y 50.000, 13.000 y 100.000 tokens de entrada en inglés para las tres tareas. La salida se cobra aparte.
+- Cuenta tokens por idioma antes de presupuestar
+- Entradas largas: revisa el contexto
+- Textos cortos repiten el prompt: usa caché
+- **En tareas de varios pasos, prueba el razonamiento en inglés con la respuesta final en el idioma destino.** En el estudio MGSM (Shi et al.), el chain-of-thought en inglés igualó o superó al razonamiento en el idioma nativo en problemas de matemáticas escolares en diez idiomas además del inglés.
+- El estudio probó modelos PaLM y GPT-3, anteriores a los actuales. Los modelos de razonamiento recientes deciden gran parte de su razonamiento interno, así que compara ambas variantes antes de fijar una en producción.
+- Los resultados de un idioma o tarea no se trasladan solos. Prueba una muestra pequeña en cada idioma destino antes de decidir, sobre todo en idiomas con pocos recursos.
+- **Escribe los ejemplos few-shot en el idioma de la tarea siempre que puedas.** En el estudio MGSM, los ejemplos en el idioma nativo con razonamiento en inglés fueron casi siempre la mejor opción. Sin ejemplos nativos, una mezcla multilingüe funcionó claramente mejor que solo ejemplos en inglés en pr
+- **Dos opciones:** (1) Few-shot nativo: todos los ejemplos en el idioma destino. (2) Zero-shot con instrucciones explícitas: sin ejemplos, pero con reglas claras de estilo y formato. Si solo tienes ejemplos en inglés, comprueba antes si ayudan o estorban.
+- Los ejemplos fijan formato y tono además del contenido. Comprueba que el idioma y el registro de los ejemplos coincidan con la respuesta que quieres.
+- **Indica el registro. Si necesitas el Sie alemán, el vous francés o la forma cortés japonesa, escríbelo en el prompt de sistema.** Sin indicación, el modelo elige el registro según el contexto y puede cambiarlo entre respuestas.
+- **Si los usuarios mezclan idiomas, indica en cuál debe responder el modelo.** El code-switching es común donde los términos técnicos se quedan en inglés y el resto va en otro idioma. Sin regla, el modelo puede guiarse por la pregunta, por un documento pegado o por un nombre.
+- **Regla lista para copiar de "mismo idioma":** "Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language]."
+- **Un prompt, varios modelos, comparación en paralelo.** Envía el mismo prompt en español a modelos de Mistral, Claude y GPT y ve cuál logra el registro, la precisión y el tono que necesitas.
+- **Avisos de desbordamiento de contexto** — avisa cuando las entradas largas se acercan a la ventana de un modelo; algunos idiomas necesitan más tokens para lo mismo.
+- **Dar por bueno un prompt traducido sin ajustarlo:** una traducción literal puede llevar giros poco naturales. Reescribe y prueba el prompt en cada idioma.
+- **Usar ejemplos en inglés en tareas en otro idioma sin probarlos:** los ejemplos fijan idioma y formato. Usa ejemplos en el idioma destino cuando puedas.
+- **Ignorar las diferencias de tokens:** el mismo texto puede necesitar bastantes más tokens fuera del inglés. Cuéntalos por idioma antes de fijar presupuestos y límites.
+- Elige dos o tres modelos candidatos y revisa qué publica cada proveedor sobre tus idiomas.
+- Crea un pequeño conjunto de pruebas por idioma, con jerga, mensajes mezclados y muy cortos.
+- Pide a un hablante nativo que revise registro, terminología y mezcla de idiomas.
+- Pon el texto del usuario y los documentos en bloques marcados, separados de las instrucciones, y vuelve a probar cada idioma tras cada cambio.
+- **Unión Europea (RGPD):** si un proveedor trata datos personales por tu cuenta, el artículo 28 del RGPD exige un contrato de encargo. Revisa el contrato, las transferencias y las opciones de ubicación de datos del modelo y plan. No envíes datos personales sin base legal. No es asesoramiento legal.
+- **Japón (APPI):** la ley de protección de datos personales regula la cesión de datos a terceros, también al extranjero. Consúltalo con tu equipo legal antes de enviar datos de clientes a un modelo en la nube.
+- **China (PIPL y Ley de Seguridad de Datos):** fijan condiciones para tratar datos, incluidas las transferencias fuera de China, y hay reglas propias para servicios públicos de IA. Qué puedes usar depende del caso; busca asesoramiento local.
+- **Modelos locales:** un modelo en tu propio equipo mantiene los prompts en esa máquina, pero tus demás obligaciones legales siguen vigentes.
+- Los modelos se entrenan con mucho más texto en unos idiomas que en otros, y el ajuste de instrucciones y las pruebas son sobre todo en inglés. La diferencia depende del modelo, la tarea y el idioma: prueba tu caso.
+- No hay una única respuesta. Anthropic indica para sus modelos actuales puntuaciones en japonés en Global-MMLU de entre 97,4 % y 99,5 % de la inglesa, pero eso no compara proveedores. Prueba dos o tres modelos con tus propios ejemplos en japonés.
+- Depende del texto y del tokenizador. Con la Declaración Universal de Derechos Humanos y o200k_base, el árabe necesita un 19 % más de tokens que el inglés (2.407 frente a 2.017). Cuenta tus propios prompts.
+- Siempre que puedas, sí. En el estudio MGSM, los ejemplos en el idioma de la tarea con razonamiento en inglés fueron lo mejor.
+- Pides los pasos de razonamiento en inglés y la respuesta final en el idioma destino. En el estudio matemático MGSM igualó o superó a los pasos en el idioma nativo; pruébalo en tu tarea.
+- Añade al prompt de sistema: "Verwende ausschließlich die Sie-Form und einen professionellen Ton." Revisa después respuestas largas, porque el registro aún puede desviarse.
+- El code-switching ocurre cuando un usuario mezcla idiomas. Sin instrucciones explícitas, un modelo puede responder en el idioma que interprete como dominante.
+- Puedes reutilizar la estructura, pero no sin probar. Comprueba instrucciones, ejemplos y registro en cada idioma; los idiomas con pocos recursos necesitan recuperación y revisión humana.
+- ¿Qué bibliotecas o bases de prompts admiten varios idiomas?
+- Comprueba cuatro cosas en lugar de una etiqueta: una plantilla por idioma o una variable de idioma, historial de versiones por idioma, un conjunto de pruebas por idioma y exportación UTF-8 limpia, incluida la escritura de derecha a izquierda. PromptQuorum no ha probado bibliotecas de prompts de terc
+- ¿Debo traducir los prompts o localizarlos para cada mercado?
+- Localizarlos. La guía de localización de Microsoft indica que un prompt traducido es, como mucho, un punto de partida y que el trabajo de prompting debe repetirse para cada idioma, con revisión de las respuestas.
+- ¿Cómo escribo un prompt en árabe?
+- Indica la variante y la regla de salida, por ejemplo "أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي" (responde en árabe estándar moderno formal). Menciona un dialecto solo si lo quieres. Compara instrucciones en árabe y en inglés con entradas reales.
+- ¿Cómo analizo fuentes en varios idiomas y obtengo la respuesta en español?
+- Dilo directamente: "Las fuentes están en varios idiomas. Analiza cada una en su idioma original, responde en español, indica la fuente y su idioma en cada afirmación y cita las frases clave con traducción." Verifica las citas importantes.
+- ¿Qué normas de protección de datos aplican al enviar prompts a un modelo en la nube?
+- Las normas siguen a los datos y a las partes, no al idioma del prompt. Con datos personales, revisa el contrato de tratamiento del proveedor, las transferencias y tu base legal, por ejemplo el RGPD en la UE. No es asesoramiento legal.
+- ¿Es práctico el prompting multilingüe para una pequeña empresa?
+- Sí, si empiezas en pequeño: una plantilla por idioma, un conjunto de pruebas breve y un hablante nativo que revise antes de que lo vean los clientes.
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — Benchmark MGSM: chain-of-thought en diez idiomas además del inglés; fuente de los hallazgos sobre razonamiento y few-shot.
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — Evaluación con 16 conjuntos de datos en 70 idiomas; fuente de la diferencia entre idiomas.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — Investigación fundacional sobre chain-of-thought.
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — Muestra que los tokenizadores necesitan cantidades muy distintas de tokens según el idioma.
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — Modelos multilingües de pesos abiertos para 23 idiomas.
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — Puntuaciones por idioma y consejo de indicar el idioma de respuesta.
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — Proporción de idiomas principales en el rastreo CC-MAIN-2026-47.
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — Texto paralelo usado en la tabla de tokens.
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — Biblioteca de tokenización (o200k_base) usada en la tabla.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — Precio de entrada del ejemplo de costes.
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Requisito de contrato de encargo (artículo 28).
+- **O mesmo prompt pode gerar respostas mais fracas, mais longas ou no idioma errado fora do inglês. Informe o idioma e o registro de saída no prompt de sistema, compare instruções em inglês e no idioma-alvo na sua própria tarefa e escreva os exemplos few-shot no idioma que você quer receber.**
+- Prompting multilíngue: defina o idioma de saída e o registro, conte tokens por idioma e use números com fonte sobre modelos em árabe, japonês e mais.
+- O mesmo prompt pode gerar respostas mais fracas, mais longas ou no idioma errado fora do inglês. Informe o idioma e o registro de saída no prompt de sistema, compare instruções em inglês e no idioma-alvo na sua própria tarefa e escreva os exemplos few-shot no idioma que você quer receber.
+- Modelos com informações multilíngues publicadas
+- Publica pontuações Global-MMLU por idioma em relação ao inglês
+- O fornecedor declara mais de 160 idiomas; pesos abertos
+- A ficha do modelo indica mais de 100 idiomas e dialetos; pesos abertos
+- Modelos abertos (8B, 35B) para 23 idiomas
+- Benchmarks publicados mostram que LLMs rendem menos em muitos idiomas do que em inglês; a diferença depende do modelo, da tarefa e do idioma (Ahuja et al., 2023, MEGA).
+- Informe o idioma de saída no prompt de sistema, por exemplo "Respond in formal German (Sie-form)." Não presuma que o modelo vai seguir o idioma do usuário.
+- O número de tokens varia por idioma. Para o mesmo texto (Declaração Universal dos Direitos Humanos, tokenizador o200k_base), o português precisa de 19% mais tokens que o inglês e o japonês, 76% mais.
+- Comece com as instruções da tarefa em inglês e compare com instruções no idioma-alvo. Regras de tom e registro vêm com exemplos nesse idioma.
+- Use exemplos few-shot no idioma da tarefa; no estudo MGSM, com passos de raciocínio em inglês, isso foi quase sempre o melhor.
+- Compare modelos com seus próprios prompts. Os números de um fornecedor mostram diferenças entre idiomas, não qual fornecedor é melhor.
+- **42,7%** das páginas do arquivo web Common Crawl (coleta CC-MAIN-2026-47) são principalmente em inglês; alemão 5,9%, japonês 4,8%, francês 4,8%, chinês 4,4%, árabe 0,7%. Os fornecedores não publicam a mistura completa de treinamento.
+- **2.017 tokens** tem a Declaração Universal dos Direitos Humanos em inglês com o tokenizador o200k_base da OpenAI; 2.407 em árabe, 2.320 em chinês e 3.557 em japonês.
+- **Passos de raciocínio em inglês** igualaram ou superaram passos no idioma nativo no benchmark de matemática MGSM (Shi et al., testado com modelos PaLM e GPT-3).
+- **99,1–99,5%** da própria pontuação em inglês: resultado em alemão no Global-MMLU publicado pela Anthropic para Claude Fable 5.2 e Opus 5.5.
+- **Diga o idioma:** a documentação da Anthropic recomenda indicar o idioma-alvo no prompt de sistema.
+- **Prompting multilíngue é mais que tradução: o modelo viu quantidades e tipos diferentes de texto em cada idioma.** O texto da web pende para o inglês: no Common Crawl, o inglês é 42,7% das páginas, o alemão 5,9%, o francês 4,8% e o chinês 4,4%. A mistura de treinamento muda conforme o modelo e gera
+- Em um idioma com menos texto de treinamento, o modelo pode raciocinar com menos precisão, seguir pior as instruções ou afirmar coisas erradas com mais frequência. O tamanho da diferença varia e os modelos de ponta atuais a reduziram em muitos testes, então meça na sua tarefa.
+- Em poucas palavras: um modelo praticou alguns idiomas muito mais do que outros. Com menos prática, é mais fácil errar, então revise com mais cuidado as respostas nesse idioma.
+- **Separe seus idiomas-alvo em quatro níveis de trabalho para decidir quanto testar cada um.** Os níveis são um guia prático baseado no texto disponível e em benchmarks, não um ranking fixo de modelos.
+- Prompt direto e testes de praxe
+- Quanto menos texto e testes um idioma tiver, mais você deve verificar: primeiro inglês, depois grandes idiomas europeus, depois grandes idiomas asiáticos, árabe e russo e, por fim, idiomas com poucos recursos, que exigem recuperação e revisão humana.
+- **O mesmo texto usa quantidades diferentes de tokens em cada idioma, o que muda o custo da API e quanto cabe na janela de contexto.** A tabela conta a Declaração Universal dos Direitos Humanos com o tokenizador o200k_base da OpenAI. É um único texto formal e um único tokenizador: sua proporção será 
+- **Um ponto de partida comum é escrever as regras da tarefa em inglês e as de tom no idioma-alvo e comparar com um prompt de sistema totalmente no idioma-alvo.** Nenhuma opção vence em todos os modelos e tarefas.
+- Por que começar em inglês? Alguns fornecedores de plataformas, como a Appian, recomendam as instruções principais em inglês porque o treinamento para seguir instruções é sobretudo em inglês. Regras de formato, personas e passos são fáceis de verificar nas duas variantes.
+- Um prompt de sistema todo no idioma-alvo não está errado, mas teste: compare o respeito ao formato e a precisão com uma versão em inglês das mesmas regras.
+- Uma instrução curta em alemão não diz qual registro, formato ou comportamento alternativo você quer, e o modelo precisa adivinhar.
+- **A Anthropic publica pontuações por idioma para seus modelos atuais; outros fornecedores costumam informar só o número de idiomas.** A tabela mostra resultados zero-shot no Global-MMLU em porcentagem da pontuação em inglês do mesmo modelo (números da Anthropic, não um teste da PromptQuorum). Compar
+- Envie seu prompt exato a vários modelos no PromptQuorum e compare as respostas lado a lado. No seu idioma e tarefa a ordem pode ser diferente da de um benchmark.
+- **A diferença de tokens aparece na fatura.** Considera-se o preço de entrada do GPT-6.2 Sol, US$ 2 por 1 milhão de tokens (tabela da OpenAI), as proporções acima e 50.000, 13.000 e 100.000 tokens de entrada em inglês para as três tarefas. A saída é cobrada à parte.
+- Conte tokens por idioma antes de orçar
+- Entradas longas: cheque o contexto
+- Textos curtos repetem o prompt: use cache
+- **Em tarefas de várias etapas, teste o raciocínio em inglês com a resposta final no idioma-alvo.** No estudo MGSM (Shi et al.), o chain-of-thought em inglês igualou ou superou o raciocínio no idioma nativo em problemas de matemática escolar em dez idiomas além do inglês.
+- O estudo testou modelos PaLM e GPT-3, anteriores aos atuais. Modelos de raciocínio recentes decidem boa parte do raciocínio interno sozinhos; compare as duas variantes antes de fixar uma em produção.
+- Resultados de um idioma ou tarefa não se transferem automaticamente. Teste uma pequena amostra em cada idioma-alvo antes de decidir, principalmente em idiomas com poucos recursos.
+- **Escreva os exemplos few-shot no idioma da tarefa sempre que puder.** No estudo MGSM, exemplos no idioma nativo com raciocínio em inglês foram quase sempre a melhor escolha. Sem exemplos nativos, uma mistura multilíngue funcionou claramente melhor que só exemplos em inglês em perguntas não inglesas
+- **Duas opções:** (1) Few-shot nativo: todos os exemplos no idioma-alvo. (2) Zero-shot com instruções explícitas: sem exemplos, mas com regras claras de estilo e formato. Se você só tem exemplos em inglês, teste antes se ajudam ou atrapalham.
+- Os exemplos definem formato e tom além do conteúdo. Verifique se o idioma e o registro dos exemplos combinam com a resposta que você quer.
+- **Informe o registro. Se você precisa do Sie alemão, do vous francês ou da forma polida japonesa, escreva no prompt de sistema.** Sem isso, o modelo escolhe o registro pelo contexto e pode mudá-lo entre respostas.
+- **Quando os usuários misturam idiomas, diga em qual deles a resposta deve vir.** O code-switching é comum onde os termos técnicos ficam em inglês e o resto em outro idioma. Sem regra, o modelo pode se guiar pela pergunta, por um documento colado ou por um nome.
+- **Regra pronta de "mesmo idioma":** "Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language]."
+- **Um prompt, vários modelos, comparação lado a lado.** Envie o mesmo prompt em português a modelos da Mistral, Claude e GPT e veja qual entrega o registro, a precisão e o tom que você precisa.
+- **Alertas de estouro de contexto** — avisa quando entradas longas se aproximam da janela de um modelo; alguns idiomas precisam de mais tokens para o mesmo conteúdo.
+- **Usar um prompt traduzido sem ajustar:** uma tradução literal pode levar construções pouco naturais. Reescreva e teste o prompt em cada idioma.
+- **Usar exemplos em inglês em tarefas em outro idioma sem testar:** os exemplos definem idioma e formato. Use exemplos no idioma-alvo sempre que puder.
+- **Ignorar a diferença de tokens:** o mesmo texto pode exigir bem mais tokens fora do inglês. Conte por idioma antes de definir orçamentos e limites.
+- Escolha dois ou três modelos candidatos e veja o que cada fornecedor publica sobre seus idiomas.
+- Monte um pequeno conjunto de testes por idioma, com gírias, mensagens misturadas e muito curtas.
+- Peça a um falante nativo que revise registro, terminologia e mistura de idiomas.
+- Coloque o texto do usuário e os documentos em blocos marcados, separados das instruções, e teste todos os idiomas a cada mudança.
+- **Brasil (LGPD):** a lei regula o tratamento de dados pessoais, inclusive transferências internacionais. Verifique o contrato do fornecedor e sua base legal antes de enviar dados pessoais a um modelo na nuvem. Isto não é aconselhamento jurídico.
+- **União Europeia (GDPR):** se um fornecedor trata dados pessoais por você, o artigo 28 exige um contrato de tratamento. Verifique contrato, transferências e opções de local dos dados.
+- **Japão (APPI) e China (PIPL, Lei de Segurança de Dados):** há regras próprias sobre repasse a terceiros e transferência ao exterior. Busque orientação jurídica local.
+- **Modelos locais:** um modelo no seu próprio computador mantém os prompts nessa máquina, mas suas demais obrigações legais continuam.
+- Os modelos são treinados com muito mais texto em alguns idiomas do que em outros, e o ajuste por instruções e os testes são sobretudo em inglês. A diferença depende do modelo, da tarefa e do idioma: teste o seu caso.
+- Não há uma única resposta. A Anthropic informa para seus modelos atuais pontuações em japonês no Global-MMLU entre 97,4% e 99,5% da inglesa, mas isso não compara fornecedores. Teste dois ou três modelos com seus exemplos em japonês.
+- Depende do texto e do tokenizador. Na Declaração Universal dos Direitos Humanos com o200k_base, o árabe precisa de 19% mais tokens que o inglês (2.407 contra 2.017). Conte seus próprios prompts.
+- Sempre que possível, sim. No estudo MGSM, exemplos no idioma da tarefa com raciocínio em inglês foram o melhor.
+- Você pede os passos de raciocínio em inglês e a resposta final no idioma-alvo. No estudo de matemática MGSM isso igualou ou superou passos no idioma nativo; teste na sua tarefa.
+- Adicione ao prompt de sistema: "Verwende ausschließlich die Sie-Form und einen professionellen Ton." Depois revise respostas longas, pois o registro ainda pode escorregar.
+- Code-switching é quando o usuário mistura idiomas. Sem instruções explícitas, o modelo pode responder no idioma que entender como dominante.
+- Você pode reaproveitar a estrutura, mas não sem testar. Verifique instruções, exemplos e registro em cada idioma; idiomas com poucos recursos exigem recuperação e revisão humana.
+- Quais bibliotecas ou bancos de prompts suportam vários idiomas?
+- Verifique quatro pontos em vez de um rótulo: um modelo por idioma ou uma variável de idioma, histórico de versões por idioma, um conjunto de testes por idioma e exportação UTF-8 correta, inclusive escrita da direita para a esquerda. A PromptQuorum não testou bibliotecas de prompts de terceiros para 
+- Devo traduzir os prompts ou localizá-los para cada mercado?
+- Localize. O guia de localização da Microsoft diz que um prompt traduzido é no máximo um ponto de partida e que o trabalho de prompt deve ser refeito para cada idioma, com revisão das respostas.
+- Como escrever um prompt em árabe?
+- Informe a variante e a regra de saída, por exemplo "أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي" (responda em árabe padrão moderno e formal). Cite um dialeto só se quiser. Compare instruções em árabe e em inglês com entradas reais.
+- Como analisar fontes em vários idiomas e receber a resposta em português?
+- Diga diretamente: "As fontes estão em vários idiomas. Analise cada uma no idioma original, responda em português, informe a fonte e o idioma de cada afirmação e cite as frases principais com tradução." Confira as citações importantes.
+- Quais regras de proteção de dados valem ao enviar prompts a um modelo na nuvem?
+- As regras seguem os dados e as partes, não o idioma do prompt. Com dados pessoais, verifique o contrato de tratamento do fornecedor, as transferências e sua base legal, por exemplo a LGPD no Brasil. Isto não é aconselhamento jurídico.
+- O prompting multilíngue é viável para uma pequena empresa?
+- Sim, se começar pequeno: um modelo de prompt por idioma, um conjunto curto de testes e um falante nativo revisando antes de os clientes verem.
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — Benchmark MGSM: chain-of-thought em dez idiomas além do inglês; fonte dos achados sobre raciocínio e few-shot.
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — Avaliação com 16 conjuntos de dados em 70 idiomas; fonte da diferença entre idiomas.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — Pesquisa fundamental sobre chain-of-thought.
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — Mostra que tokenizadores precisam de quantidades muito diferentes de tokens por idioma.
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — Modelos multilíngues de pesos abertos para 23 idiomas.
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — Pontuações por idioma e conselho de informar o idioma da resposta.
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — Participação dos idiomas principais na coleta CC-MAIN-2026-47.
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — Texto paralelo usado na tabela de tokens.
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — Biblioteca de tokenização (o200k_base) usada na tabela.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — Preço de entrada usado no exemplo de custo.
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Exigência de contrato de tratamento (artigo 28).
+- **Hors de l\'anglais, un même prompt peut donner des réponses plus faibles, plus longues ou dans la mauvaise langue. Indiquez la langue et le registre attendus dans le prompt système, comparez consignes en anglais et en langue cible sur votre propre tâche et rédigez les exemples few-shot dans la lan
+- Prompts multilingues : fixer la langue de réponse et le registre, compter les tokens par langue et s\'appuyer sur des scores sourcés en arabe et japonais.
+- Hors de l\'anglais, un même prompt peut donner des réponses plus faibles, plus longues ou dans la mauvaise langue. Indiquez la langue et le registre attendus dans le prompt système, comparez consignes en anglais et en langue cible sur votre propre tâche et rédigez les exemples few-shot dans la langu
+- Modèles avec informations multilingues publiées
+- Publie des scores Global-MMLU par langue par rapport à l\'anglais
+- L\'éditeur annonce plus de 160 langues ; poids ouverts
+- La fiche indique plus de 100 langues et dialectes ; poids ouverts
+- Modèles ouverts (8B, 35B) pour 23 langues
+- Les benchmarks publiés montrent que les LLM font moins bien qu\'en anglais dans de nombreuses langues ; l\'écart dépend du modèle, de la tâche et de la langue (Ahuja et al., 2023, MEGA).
+- Indiquez la langue de réponse dans le prompt système, par exemple « Respond in formal German (Sie-form). » Ne comptez pas sur le modèle pour suivre la langue de l\'utilisateur.
+- Le nombre de tokens dépend de la langue. Pour un même texte (Déclaration universelle des droits de l\'homme, tokenizer o200k_base), le français demande 31 % de tokens de plus que l\'anglais, le japonais 76 %.
+- Commencez par des consignes de tâche en anglais et comparez-les à des consignes en langue cible. Ton et registre : avec des exemples dans cette langue.
+- Utilisez des exemples few-shot dans la langue de la tâche ; dans l\'étude MGSM, avec un raisonnement en anglais, c\'était presque toujours le meilleur choix.
+- Comparez les modèles sur vos propres prompts. Les scores d\'un éditeur montrent les écarts entre langues, pas quel éditeur est le meilleur.
+- **42,7 %** des pages de l\'archive web Common Crawl (crawl CC-MAIN-2026-47) sont principalement en anglais ; allemand 5,9 %, japonais 4,8 %, français 4,8 %, chinois 4,4 %, arabe 0,7 %. Les éditeurs ne publient pas leur mélange d\'entraînement complet.
+- **2 017 tokens** pour la Déclaration universelle des droits de l\'homme en anglais avec le tokenizer o200k_base d\'OpenAI ; 2 407 en arabe, 2 320 en chinois, 3 557 en japonais.
+- **Les étapes de raisonnement en anglais** ont égalé ou dépassé celles en langue maternelle dans le benchmark de mathématiques MGSM (Shi et al., testé sur des modèles PaLM et GPT-3).
+- **99,1–99,5 %** du score anglais : résultat en allemand sur Global-MMLU publié par Anthropic pour Claude Fable 5.2 et Opus 5.5.
+- **Nommez la langue :** la documentation d\'Anthropic recommande d\'indiquer la langue cible dans le prompt système.
+- **Le prompting multilingue dépasse la traduction : le modèle a vu des volumes et des types de textes différents selon la langue.** Le web penche vers l\'anglais : dans Common Crawl, l\'anglais représente 42,7 % des pages, l\'allemand 5,9 %, le français 4,8 % et le chinois 4,4 %. Le mélange d\'entraî
+- Dans une langue moins représentée, un modèle peut raisonner moins précisément, suivre moins bien les consignes ou affirmer plus souvent des choses fausses. L\'ampleur varie et les modèles récents l\'ont réduite dans de nombreux tests : mesurez-la sur votre tâche.
+- En clair : un modèle s\'est beaucoup plus exercé dans certaines langues que dans d\'autres. Avec moins de pratique, il se trompe plus facilement : relisez plus attentivement les réponses dans cette langue.
+- **Classez vos langues cibles en quatre niveaux de travail pour décider de l\'effort de test.** Ces niveaux sont un repère pratique fondé sur le texte disponible et les benchmarks, pas un classement fixe d\'un modèle.
+- Prompt direct, puis tests habituels
+- Moins une langue dispose de textes et de tests, plus il faut vérifier : l\'anglais, puis les grandes langues européennes, puis les grandes langues asiatiques, l\'arabe et le russe, enfin les langues peu dotées, qui demandent de la recherche documentaire et une relecture humaine.
+- **Un même texte occupe un nombre de tokens différent selon la langue, ce qui change le coût d\'API et la place dans la fenêtre de contexte.** Le tableau compte la Déclaration universelle des droits de l\'homme avec le tokenizer o200k_base d\'OpenAI. C\'est un seul texte formel et un seul tokenizer :
+- **Un point de départ courant : les règles de la tâche en anglais, les règles de ton dans la langue cible, à comparer avec un prompt système entièrement en langue cible.** Aucune formule ne gagne pour tous les modèles et toutes les tâches.
+- Pourquoi commencer en anglais ? Certains éditeurs de plateformes, comme Appian, recommandent des consignes principales en anglais car l\'entraînement au suivi de consignes est surtout anglophone. Format, persona et étapes se vérifient facilement dans les deux variantes.
+- Un prompt système entièrement en langue cible n\'est pas une erreur, mais testez-le : comparez le respect du format et l\'exactitude avec une version anglaise des mêmes règles.
+- Une consigne courte en allemand ne dit pas quel registre, quel format ni quel comportement de repli vous voulez : le modèle doit deviner.
+- **Anthropic publie des scores par langue pour ses modèles actuels ; les autres éditeurs donnent surtout un nombre de langues.** Le tableau montre les résultats zero-shot sur Global-MMLU en pourcentage du score anglais du même modèle (chiffres d\'Anthropic, pas un test PromptQuorum). Comparez les lan
+- Envoyez votre prompt exact à plusieurs modèles dans PromptQuorum et comparez les réponses côte à côte. Pour votre langue et votre tâche, l\'ordre peut différer d\'un benchmark.
+- **Les écarts de tokens se voient sur la facture.** Hypothèses : prix d\'entrée de GPT-6.2 Sol à 2 $ par million de tokens (tarifs OpenAI), ratios du tableau ci-dessus et 50 000, 13 000 et 100 000 tokens d\'entrée en anglais pour les trois travaux. La sortie est facturée en plus.
+- Compter les tokens par langue avant budget
+- Entrées longues : vérifier le contexte
+- Textes courts répètent le prompt : cache
+- **Pour les tâches à plusieurs étapes, essayez le raisonnement en anglais avec la réponse finale en langue cible.** Dans l\'étude MGSM (Shi et al.), le chain-of-thought en anglais a égalé ou dépassé le raisonnement en langue maternelle sur des problèmes de mathématiques scolaires dans dix langues en 
+- L\'étude a testé des modèles PaLM et GPT-3, antérieurs aux modèles actuels. Les modèles de raisonnement récents pilotent une grande partie de leur raisonnement interne : comparez les deux variantes avant d\'en figer une en production.
+- Un résultat obtenu dans une langue ou une tâche ne se transpose pas automatiquement. Testez un petit échantillon par langue cible avant de décider, surtout pour les langues peu dotées.
+- **Rédigez les exemples few-shot dans la langue de la tâche quand vous le pouvez.** Dans l\'étude MGSM, des exemples en langue maternelle avec raisonnement en anglais étaient presque toujours le meilleur choix. Sans exemples natifs, un mélange multilingue faisait nettement mieux que des exemples uniq
+- **Deux options :** (1) few-shot natif : tous les exemples en langue cible ; (2) zero-shot avec consignes explicites : pas d\'exemples, mais des règles claires de style et de format. Si vous n\'avez que des exemples anglais, vérifiez avant qu\'ils aident.
+- Les exemples fixent le format et le ton autant que le contenu. Vérifiez que leur langue et leur registre correspondent à la réponse voulue.
+- **Précisez le registre. S\'il vous faut le Sie allemand, le vouvoiement français ou la forme polie japonaise, écrivez-le dans le prompt système.** Sinon, le modèle choisit selon le contexte et peut en changer d\'une réponse à l\'autre.
+- **Quand les utilisateurs mélangent les langues, indiquez la langue de réponse.** Le code-switching est fréquent là où les termes techniques restent en anglais et le reste dans une autre langue. Sans règle, le modèle peut suivre la question, un document collé ou un nom.
+- **Règle « même langue » prête à copier :** « Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language]. »
+- **Un prompt, plusieurs modèles, comparaison côte à côte.** Envoyez le même prompt français à des modèles Mistral, Claude et GPT et voyez lequel atteint le registre, l\'exactitude et le ton voulus.
+- **Alertes de dépassement de contexte** — signale les entrées longues proches de la fenêtre d\'un modèle ; certaines langues demandent plus de tokens pour le même contenu.
+- **Reprendre un prompt traduit sans l\'adapter :** une traduction littérale peut introduire des tournures peu naturelles. Réécrivez et testez le prompt dans chaque langue.
+- **Utiliser des exemples anglais pour des tâches dans une autre langue sans tester :** les exemples fixent la langue et le format. Préférez des exemples en langue cible.
+- **Ignorer les écarts de tokens :** un même texte peut demander nettement plus de tokens hors de l\'anglais. Comptez par langue avant de fixer budgets et limites.
+- Choisissez deux ou trois modèles candidats et vérifiez ce que chaque éditeur publie sur vos langues.
+- Constituez un petit jeu de test par langue, avec langage familier, messages mélangés et très courts.
+- Faites relire registre, terminologie et mélange des langues par un locuteur natif.
+- Placez le texte utilisateur et les documents dans des blocs balisés, séparés des consignes, et retestez chaque langue après chaque modification.
+- **Union européenne (RGPD) :** si un fournisseur traite des données personnelles pour vous, l\'article 28 exige un contrat de sous-traitance. Vérifiez le contrat, les transferts et les options de localisation. N\'envoyez pas de données personnelles sans base légale ; consultez les recommandations de 
+- **Japon (APPI) :** la loi sur la protection des données encadre la communication à des tiers, y compris à l\'étranger. Vérifiez avec votre service juridique avant d\'envoyer des données clients à un modèle en ligne.
+- **Chine (PIPL, loi sur la sécurité des données) :** elles fixent des conditions de traitement, transferts hors de Chine compris, et les services d\'IA publics ont leurs propres règles. Selon votre cas, prenez un conseil local.
+- **Modèles locaux :** sur votre propre machine, les prompts restent sur cet appareil, mais vos autres obligations demeurent.
+- Les modèles voient beaucoup plus de texte dans certaines langues, et le réglage par consignes comme les tests sont surtout anglophones. L\'écart dépend du modèle, de la tâche et de la langue : testez votre cas.
+- Il n\'y a pas de réponse unique. Anthropic indique pour ses modèles actuels des scores japonais sur Global-MMLU de 97,4 % à 99,5 % du score anglais, ce qui ne compare pas les éditeurs. Testez deux ou trois modèles avec vos exemples en japonais.
+- Cela dépend du texte et du tokenizer. Pour la Déclaration universelle des droits de l\'homme avec o200k_base, l\'arabe demande 19 % de tokens de plus que l\'anglais (2 407 contre 2 017). Comptez vos propres prompts.
+- Quand c\'est possible, oui. Dans l\'étude MGSM, des exemples dans la langue de la tâche avec un raisonnement en anglais étaient le meilleur choix.
+- Vous demandez le raisonnement en anglais et la réponse finale en langue cible. Dans l\'étude MGSM, cela a égalé ou dépassé le raisonnement en langue maternelle ; testez sur votre tâche.
+- Ajoutez au prompt système : « Verwende ausschließlich die Sie-Form und einen professionellen Ton. » Contrôlez ensuite les réponses longues, le registre pouvant encore dériver.
+- Le code-switching désigne le mélange de langues par un utilisateur. Sans consigne explicite, un modèle peut répondre dans la langue qu\'il juge dominante.
+- La structure se réutilise, mais pas sans test. Vérifiez consignes, exemples et registre dans chaque langue ; les langues peu dotées exigent recherche documentaire et relecture humaine.
+- Quelles bibliothèques ou bases de prompts gèrent plusieurs langues ?
+- Vérifiez quatre points plutôt qu\'une étiquette : un modèle par langue ou une variable de langue, un historique des versions par langue, un jeu de test par langue et un export UTF-8 propre, écriture de droite à gauche comprise. PromptQuorum n\'a pas testé de bibliothèques de prompts tierces pour cet
+- Faut-il traduire les prompts ou les localiser pour chaque marché ?
+- Localisez. Le guide de localisation de Microsoft indique qu\'un prompt traduit n\'est au mieux qu\'un point de départ et que le travail sur le prompt doit être refait pour chaque langue, réponses vérifiées.
+- Comment écrire un prompt en arabe ?
+- Précisez la variété et la règle de sortie, par exemple « أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي » (réponds en arabe standard moderne et formel). Ne citez un dialecte que si vous le voulez. Comparez consignes en arabe et en anglais sur des entrées réelles.
+- Comment analyser des sources en plusieurs langues et obtenir la réponse en français ?
+- Dites-le clairement : « Les sources sont en plusieurs langues. Analyse chacune dans sa langue, réponds en français, indique pour chaque affirmation la source et sa langue et cite les phrases clés avec traduction. » Vérifiez les citations importantes.
+- Quelles règles de protection des données s\'appliquent à un modèle en ligne ?
+- Elles suivent les données et les acteurs, pas la langue du prompt. Pour des données personnelles, vérifiez le contrat de sous-traitance, les transferts et votre base légale, par exemple le RGPD dans l\'UE. Ceci n\'est pas un conseil juridique.
+- Le prompting multilingue est-il praticable pour une petite entreprise ?
+- Oui, en commençant petit : un modèle de prompt par langue, un court jeu de test et un locuteur natif qui relit avant diffusion aux clients.
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — Benchmark MGSM : chain-of-thought dans dix langues en plus de l\'anglais ; source des résultats sur le raisonnement et le few-shot.
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — Évaluation sur 16 jeux de données en 70 langues ; source de l\'écart entre langues.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — Recherche fondatrice sur le chain-of-thought.
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — Montre que les tokenizers demandent des nombres de tokens très différents selon la langue.
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — Modèles multilingues à poids ouverts pour 23 langues.
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — Scores par langue et conseil d\'indiquer la langue de réponse.
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — Part des langues principales dans le crawl CC-MAIN-2026-47.
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — Texte parallèle utilisé pour le tableau des tokens.
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — Bibliothèque de tokenisation (o200k_base) utilisée pour le tableau.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — Prix d\'entrée de l\'exemple de coût.
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Obligation de contrat de sous-traitance (article 28).
+- **英語以外では、同じpromptでも回答の質が下がったり、長くなったり、別の言語で返ってきたりすることがあります。system promptで出力言語と文体を指定し、英語の指示と対象言語の指示を自分のタスクで比較し、few-shot例は返してほしい言語で書きましょう。**
+- 多言語プロンプティング：出力言語と敬語の指定、言語ごとのtoken数の確認、日本語・アラビア語などの出典付きモデル数値をまとめて解説します。
+- 英語以外では、同じpromptでも回答の質が下がったり、長くなったり、別の言語で返ってきたりすることがあります。system promptで出力言語と文体を指定し、英語の指示と対象言語の指示を自分のタスクで比較し、few-shot例は返してほしい言語で書きましょう。
+- 言語別のGlobal-MMLUスコアを英語比で公開
+- ベンダーは160以上の言語に対応と説明。オープンウェイト
+- モデルカードは100以上の言語・方言に対応と記載。オープンウェイト
+- 公開ベンチマークでは、多くの言語でLLMの性能は英語より低くなります。差はモデル、タスク、言語によって異なります（Ahuja et al., 2023, MEGA）。
+- 出力言語はsystem promptで指定します。例：「Respond in formal German (Sie-form).」ユーザーの言語にモデルが合わせるとは想定しないでください。
+- token数は言語で変わります。同じ文章（世界人権宣言、tokenizerはo200k_base）で、日本語は英語より76%多く、ドイツ語は27%多くなります。
+- タスク指示はまず英語で書き、対象言語の指示と比較します。語調と敬語のルールは、対象言語の例と一緒に書きます。
+- few-shot例はタスクと同じ言語を使います。MGSM研究では、英語の推論ステップと組み合わせた場合、ほぼ常にこれが最良でした。
+- モデルは自分のpromptで比較してください。ベンダーの言語別数値が示すのは言語間の差であり、ベンダー間の優劣ではありません。
+- Webアーカイブ Common Crawl（CC-MAIN-2026-47）のページのうち、主に英語のものは**42.7%**。ドイツ語5.9%、日本語4.8%、フランス語4.8%、中国語4.4%、アラビア語0.7%です。各社は学習データの全体構成を公開していません。
+- 英語版の世界人権宣言はOpenAIのtokenizer o200k_baseで**2,017 token**。アラビア語2,407、中国語2,320、日本語3,557です。
+- 数学ベンチマークMGSMでは、**英語の推論ステップ**は母語の推論ステップと同等以上でした（Shi et al.、PaLMとGPT-3系で検証）。
+- Anthropicが公開するClaude Fable 5.2とOpus 5.5のGlobal-MMLUでのドイツ語の値は、自身の英語スコアの**99.1〜99.5%**です。
+- **言語は明示する：**Anthropicのドキュメントは、対象言語をsystem promptに明記することを推奨しています。
+- **多言語プロンプティングは翻訳以上の作業です。モデルが学習した文章の量と種類は言語ごとに異なります。** Webの文章は英語に偏っており、Common Crawlでは英語がページの42.7%、ドイツ語5.9%、フランス語4.8%、中国語4.4%です。学習構成はモデルごとに異なり、多くは非公開なので、この割合は背景情報であり、特定モデルの指標ではありません。
+- 学習データの少ない言語では、推論の正確さが下がる、指示への追従が不安定になる、誤った内容を述べることが増える、といったことが起こり得ます。差の大きさはさまざまで、最新の上位モデルでは多くのテストで縮まっています。自分のタスクで測ってください。
+- 簡単に言えば、モデルは言語によって練習量が大きく違います。練習の少ない言語では間違えやすいので、その言語の回答は特に注意して確認してください。
+- **対象言語を4つの作業上の区分に分けると、どの言語をどれだけテストするかを決めやすくなります。** この区分は利用できる文章量とベンチマークに基づく実務上の目安で、特定モデルの固定順位ではありません。
+- 文章量と検証が少ない言語ほど入念に確認します。英語、主要な欧州言語、主要なアジア言語・アラビア語・ロシア語、そして検索拡張と人手レビューが必要な低リソース言語の順です。
+- **同じ文章でも言語ごとにtoken数が異なり、API費用とコンテキストウィンドウに入る量が変わります。** 表はOpenAIのtokenizer o200k_baseで世界人権宣言を数えたものです。1つの改まった文章と1つのtokenizerによる値なので、比率は変わります。自分のpromptを数えてください。
+- **よくある出発点は、タスクのルールを英語、語調のルールを対象言語で書き、全文を対象言語にしたsystem promptと比較することです。** どのモデル・タスクでも勝つ方式はありません。
+- なぜ英語から始めるのでしょうか。Appianのようなプラットフォーム提供者は、指示追従の学習が主に英語であるため、中核の指示を英語で書くことを勧めています。出力形式、ペルソナ、手順の指示は、どちらの方式でも確認が容易です。
+- system prompt全体を対象言語で書くのは誤りではありませんが、必ずテストしてください。同じルールの英語版と、形式の遵守と正確さを比べます。
+- 短いドイツ語の指示では、敬語レベル、出力形式、例外時の振る舞いが分からず、モデルは推測するしかありません。
+- **Anthropicは現行モデルの言語別スコアを公開しています。他社は主に対応言語数のみです。** 表はGlobal-MMLUのzero-shot結果を、同じモデルの英語スコアに対する割合で示します（Anthropicの公表値で、PromptQuorumのテストではありません）。列内で言語を比べ、モデル同士は比べないでください。
+- PromptQuorumで同じpromptを複数のモデルに送り、出力を並べて比較してください。自分の言語とタスクでは、ベンチマークと順位が異なることがあります。
+- **tokenの差は請求額に表れます。** 前提はGPT-6.2 Solの入力料金100万tokenあたり$2（OpenAIの料金表）、上の表の比率、3つの作業の英語入力token数50,000、13,000、100,000です。出力tokenは別料金です。
+- **複数ステップのタスクでは、推論を英語、最終回答を対象言語にする方法を試す価値があります。** MGSM研究（Shi et al.）では、英語以外の10言語の小学校レベルの算数問題で、英語のchain-of-thoughtは母語の推論と同等以上でした。
+- この研究が検証したのはPaLMとGPT-3系で、現行モデルより古いものです。新しい推論モデルは内部の思考の多くを自ら制御するため、本番で固定する前に両方式を比較してください。
+- ある言語やタスクの結果は、そのまま他に当てはまるとは限りません。決定前に対象言語ごとの少量サンプルで確認してください。低リソース言語では特に重要です。
+- **可能な限り、few-shot例はタスクと同じ言語で書きます。** MGSM研究では、母語の例と英語の推論ステップの組み合わせがほぼ常に最良でした。母語の例がない場合は、英語だけの例より多言語を混ぜた例のほうが、非英語の問題で明らかに良い結果でした。
+- **2つの方法：**(1) ネイティブfew-shot：例をすべて対象言語にする。(2) 明示指示つきzero-shot：例を使わず、文体と形式のルールを明確に書く。英語の例しかない場合は、本番投入前に役立つかどうかを確認してください。
+- 例は内容だけでなく形式と語調も決めます。例の言語と敬語レベルが、望む回答と一致しているか確認してください。
+- **敬語レベルは指定してください。ドイツ語のSie、フランス語のvous、日本語の丁寧語が必要なら、system promptに書きます。** 指定がないと、モデルは文脈から選び、回答ごとに変わることがあります。
+- **ユーザーが言語を混ぜる場合は、回答の言語を指定します。** 技術用語が英語のまま、文章は別の言語という使い方はよくあります。ルールがないと、モデルは質問文、貼り付けた文書、人名のいずれかに引っ張られることがあります。
+- **そのまま使える「同じ言語で」ルール：**「Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language].」
+- **1つのprompt、複数モデル、横並び比較。** 同じ日本語promptをMistral、Claude、GPTの各モデルに送り、敬語、正確さ、語調が合うものを確認できます。
+- **コンテキスト超過の警告** — 長い入力がモデルの上限に近づくと知らせます。言語によっては同じ内容により多くのtokenが必要です。
+- **翻訳したpromptを調整せずに使う：** 直訳では不自然な表現が残ることがあります。対象言語ごとに書き直してテストしてください。
+- **非英語タスクに英語の例を未検証で使う：** 例は言語と形式を決めます。できるだけ対象言語の例を用意してください。
+- **token数の差を無視する：** 同じ文章でも英語以外では大幅に多くのtokenが必要なことがあります。予算と上限を決める前に言語ごとに数えてください。
+- 候補モデルを2〜3個選び、各社が対象言語について何を公開しているか確認します。
+- 言語ごとに小さなテストセットを作り、口語、言語が混ざった入力、ごく短いメッセージも含めます。
+- 敬語、用語、言語の混入をネイティブ話者に確認してもらいます。
+- ユーザー入力と文書は指示と分けた明示的なブロックに入れ、promptを変更するたびに全言語を再テストします。
+- **日本（APPI）：** 個人情報保護法には、個人データの第三者提供や外国にある第三者への提供に関する規定があります。顧客データをクラウドモデルに送る前に法務に確認してください。これは法的助言ではありません。
+- **EU（GDPR）：** 事業者が委託を受けて個人データを処理する場合、第28条は処理契約を求めます。利用するモデルとプランの契約、移転条件、保存場所の選択肢を確認してください。
+- **中国（PIPL、データ安全法）：** 国外移転を含むデータ処理の条件が定められ、公開AIサービスには別の規制もあります。利用可否は事案によるため、現地の法律専門家に相談してください。
+- **ローカルモデル：** 自分の端末で動かせばpromptはその端末に残りますが、その他の法的義務は変わりません。
+- 言語によって学習に使われる文章量が大きく異なり、指示チューニングと評価は主に英語で行われます。差の大きさはモデル、タスク、言語で変わるので、自分のケースで確認してください。
+- 唯一の答えはありません。Anthropicは現行モデルの日本語Global-MMLUスコアを英語比97.4〜99.5%と公表していますが、ベンダー間の比較にはなりません。自分の日本語テストで2〜3モデルを比べてください。
+- 文章とtokenizerによります。世界人権宣言をo200k_baseで数えると、アラビア語は英語より19%多くなります（2,407対2,017）。自分のpromptを数えてください。
+- 可能ならはい。MGSM研究では、タスクと同じ言語の例と英語の推論ステップの組み合わせが最良でした。
+- 推論ステップを英語で、最終回答を対象言語で求める方法です。MGSMの数学研究では母語の推論と同等以上でした。自分のタスクで検証してください。
+- system promptに「Verwende ausschließlich die Sie-Form und einen professionellen Ton.」を追加します。長い回答では文体がずれることがあるので抜き取り確認してください。
+- コードスイッチングとは、ユーザーが複数の言語を混ぜて書くことです。明示的な指示がないと、モデルは主要だと判断した言語で回答することがあります。
+- 構造は再利用できますが、テストは必要です。言語ごとに指示、例、敬語を確認してください。低リソース言語には検索拡張と人手レビューが必要です。
+- 複数言語に対応するpromptライブラリやデータベースはどれですか？
+- 宣伝文句より4点を確認してください。言語ごとのテンプレートか言語変数、言語ごとの版管理、言語ごとのテストセット、右から左の文字を含む正しいUTF-8出力です。PromptQuorumはこのページのために他社のpromptライブラリをテストしていません。
+- promptは翻訳すべきですか、市場ごとにローカライズすべきですか？
+- ローカライズです。Microsoftのローカライズ指針では、翻訳したpromptはせいぜい出発点であり、対象言語ごとにprompt設計をやり直して出力を確認すべきとされています。
+- 言語変種と出力ルールを指定します。例：「أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي」（改まった現代標準アラビア語で回答）。方言は必要な場合のみ指定します。実際の入力で、アラビア語と英語の指示を比較してください。
+- 明確に指示します。「資料は複数の言語で書かれています。原文のまま分析し、日本語で回答し、各主張に出典とその言語を示し、重要な文は訳を付けて引用してください。」重要な引用は確認してください。
+- クラウドモデルにpromptを送るとき、どの個人情報保護ルールが適用されますか？
+- ルールはpromptの言語ではなく、データと当事者に応じて決まります。個人データを含む場合は、事業者の処理契約、国外移転の条件、自社の法的根拠を確認してください（日本ではAPPI、EUではGDPR）。法的助言ではありません。
+- 小規模な企業でも多言語プロンプティングは実践できますか？
+- 小さく始めれば可能です。言語ごとのテンプレート1つと短いテストセットを用意し、顧客に届く前にネイティブ話者が確認します。
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — MGSMベンチマーク。英語以外の10言語でのchain-of-thought。推論とfew-shotの知見の出典。
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — 70言語・16データセットの評価。言語間の差の出典。
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — chain-of-thoughtの基礎研究。
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — 同じ文章でも言語によって必要token数が大きく異なることを示した研究。
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — 23言語向けのオープンウェイト多言語モデル。
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — 言語別スコアと回答言語を指定する推奨。
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — CC-MAIN-2026-47における主要言語の割合。
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — token表に使った対訳テキスト。
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — token表に使ったtokenizerライブラリ（o200k_base）。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — 費用例の入力料金。
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 処理契約の要件（第28条）。
+- **离开英语后，同一条提示词可能给出质量更低、更长或语言不对的回答。请在系统提示中写明输出语言和语体，用自己的任务对比英文指令与目标语言指令，并用希望得到的语言编写few-shot示例。**
+- 多语言提示工程：指定输出语言与语体，按语言统计token数量，并参考有出处的中文、阿拉伯文、日文模型数据，避开常见错误，附可直接复制的提示规则与测试步骤。
+- 离开英语后，同一条提示词可能给出质量更低、更长或语言不对的回答。请在系统提示中写明输出语言和语体，用自己的任务对比英文指令与目标语言指令，并用希望得到的语言编写few-shot示例。
+- 公开基准显示，LLM在许多语言上的表现不如英语；差距大小取决于模型、任务和语言（Ahuja et al., 2023, MEGA）。
+- 在系统提示中指定输出语言，例如“Respond in formal German (Sie-form).”。不要默认模型会跟随用户的语言。
+- 不同语言的token数不同。同一文本（《世界人权宣言》，分词器o200k_base），中文比英语多15%，日语多76%。
+- 先用英文写任务指令，再与目标语言指令对比测试；语气和敬语规则配上目标语言的示例。
+- few-shot示例尽量用任务语言。在MGSM研究中，配合英文推理步骤时，这几乎总是最优做法。
+- 用自己的提示词比较模型。厂商公布的语言分数反映的是语言之间的差异，而不是厂商之间的优劣。
+- 网页存档Common Crawl（CC-MAIN-2026-47）中主要为英语的页面占**42.7%**；德语5.9%、日语4.8%、法语4.8%、中文4.4%、阿拉伯语0.7%。各厂商并未公布完整的训练数据构成。
+- 英文版《世界人权宣言》用OpenAI的o200k_base分词器为**2,017个token**；阿拉伯语2,407，中文2,320，日语3,557。
+- 在数学基准MGSM中，**英文推理步骤**不低于甚至优于母语推理步骤（Shi et al.，测试对象为PaLM和GPT-3系列）。
+- Anthropic公布的Claude Fable 5.2与Opus 5.5德语Global-MMLU成绩为其自身英语成绩的**99.1%–99.5%**。
+- **写明语言：**Anthropic文档建议在系统提示中明确指定目标语言。
+- **多语言提示不只是翻译：模型在各语言中见过的文本数量和类型并不相同。** 网页文本偏重英语：在Common Crawl中，英语占页面的42.7%，德语5.9%，法语4.8%，中文4.4%。训练数据构成因模型而异且通常不公开，因此这些占比只是背景信息，并不代表某个具体模型。
+- 用训练文本较少的语言提问时，模型的推理可能更不准确，指令遵循更不稳定，错误陈述更多。差距大小不一，当前的前沿模型在许多测试中已经缩小了差距，请在自己的任务上实际测量。
+- 简单来说：模型在某些语言上的练习远多于其他语言。练习少的语言更容易出错，因此对该语言的回答要更仔细地检查。
+- **把目标语言分成四个工作层级，决定每种语言需要多少测试。** 层级依据可用文本量和基准结果，是实用参考，并非某个模型的固定排名。
+- 某种语言的文本和测试越少，越需要仔细核验：先英语，再主要欧洲语言，然后主要亚洲语言、阿拉伯语和俄语，最后是需要检索增强和人工审核的低资源语言。
+- **同一文本在不同语言中占用的token数不同，影响API费用和上下文窗口能容纳的内容。** 下表用OpenAI的o200k_base分词器统计《世界人权宣言》。这只是一篇正式文本和一种分词器，你的比例会不同，请统计自己的提示词。
+- **常见的起点是：任务规则用英文、语气规则用目标语言，然后与全部用目标语言写的系统提示对比测试。** 没有一种写法在所有模型和任务上都占优。
+- 为什么从英文开始？一些平台厂商（如Appian）建议核心指令用英文，因为指令遵循训练主要使用英语。格式规则、角色设定和步骤要求在两种写法下都容易核查。
+- 全部用目标语言写系统提示并没有错，但要测试：与同一套规则的英文版比较格式遵守程度和准确度。
+- 一句简短的德语指令没有说明语体、格式或异常处理方式，模型只能猜。
+- **Anthropic公布了当前模型的分语言成绩；其他厂商大多只公布支持语言数量。** 下表为Global-MMLU零样本成绩占同一模型英语成绩的百分比（Anthropic数据，非PromptQuorum测试）。请在同一列内比较语言，不要跨列比较模型。
+- 在PromptQuorum中把同一条提示发给多个模型并排比较。在你的语言和任务上，排序可能与基准不同。
+- **token差异会体现在账单上。** 假设采用GPT-6.2 Sol输入价格每100万token $2（OpenAI价目表）、上表比例，以及三项任务的英文输入量50,000、13,000和100,000 token。输出token另行计费。
+- **多步骤任务可以尝试：用英文推理，用目标语言给出最终答案。** 在MGSM研究（Shi et al.）中，针对英语之外10种语言的小学数学题，英文思维链不低于甚至优于母语推理。
+- 该研究测试的是PaLM和GPT-3系列，早于现有模型。新一代推理模型很大程度上自行控制内部推理，在生产提示中固定写法前请对比两种方式。
+- 某一语言或任务的结果不会自动适用于其他情况。定稿前请在每种目标语言上做小样本测试，低资源语言尤其如此。
+- **尽量用任务语言编写few-shot示例。** 在MGSM研究中，母语示例配合英文推理步骤几乎总是最佳选择。没有母语示例时，在非英语题目上，多语言混合示例明显优于纯英文示例。
+- **两种做法：**（1）母语few-shot：所有示例使用目标语言；（2）明确指令的zero-shot：不给示例，但写清风格和格式规则。如果只有英文示例，上线前先测试它们是帮忙还是添乱。
+- 示例不仅决定内容，也决定格式和语气。请确认示例的语言和语体与期望的回答一致。
+- **写明语体。需要德语Sie、法语vous或日语礼貌体时，请写进系统提示。** 否则模型按上下文自行选择，不同回答之间可能变化。
+- **用户混用语言时，要指定回答使用哪种语言。** 技术术语保留英文、其余用另一种语言的情况很常见。没有规则时，模型可能跟随问题、粘贴的文档或人名。
+- **可直接复制的“同语言”规则：**“Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language].”
+- **一条提示、多个模型、并排比较。** 把同一条中文提示发给Mistral、Claude和GPT模型，看哪个的语体、准确度和语气符合需要。
+- **上下文超限提醒** — 长输入接近模型窗口时提示；部分语言表达同样内容需要更多token。
+- **未经调整就使用翻译后的提示：** 直译可能带入不自然的表达。请按目标语言改写并测试。
+- **非英语任务未经测试就用英文示例：** 示例决定语言和格式，尽量使用目标语言示例。
+- **忽略token差异：** 同一文本在英语之外可能需要多得多的token。设定预算和上限前按语言统计。
+- 选出两到三个候选模型，查看各厂商对你所用语言公布了什么。
+- 为每种语言建立小型测试集，包含口语、混合语言和极短消息。
+- 把用户文本和文档放入明确标记、与指令分开的区块，每次修改提示后重新测试所有语言。
+- **中国（《个人信息保护法》《数据安全法》）：** 两法对数据处理（含向境外提供）规定了条件，面向公众的生成式AI服务另有监管要求。可使用哪些服务取决于具体情形，请咨询当地法律专业人士。本文不构成法律意见。
+- **欧盟（GDPR）：** 服务商代你处理个人数据时，第28条要求签订处理协议。请核对所用模型和套餐的协议、传输条款和数据存放选项。
+- **日本（APPI）：** 个人信息保护法对向第三方（含境外第三方）提供个人数据有规定。向云端模型发送客户数据前请咨询法务。
+- **本地模型：** 在自己的设备上运行时，提示词留在该设备上，但其他法律义务仍然适用。
+- 模型在各语言中学到的文本量差别很大，指令微调和评测也以英语为主。差距取决于模型、任务和语言，请实测你的场景。
+- 没有唯一答案。Anthropic公布其当前模型的日语Global-MMLU成绩为英语的97.4%–99.5%，但这不能用于比较厂商。请用自己的日语测试集比较两三个模型。
+- 取决于文本和分词器。用o200k_base统计《世界人权宣言》，阿拉伯语比英语多19%的token（2,407对2,017）。请统计自己的提示词。
+- 尽量翻译。在MGSM研究中，任务语言示例配合英文推理步骤效果最好。
+- 要求用英文写推理步骤、用目标语言给出最终答案。在MGSM数学研究中不低于甚至优于母语推理；请在自己的任务上验证。
+- 在系统提示中加入“Verwende ausschließlich die Sie-Form und einen professionellen Ton.”。语体仍可能偏移，请抽查长回答。
+- 代码混用指用户在输入中混合多种语言。没有明确指令时，模型可能用它认为占主导的语言回答。
+- 结构可以复用，但必须测试。按语言检查指令、示例和语体；低资源语言需要检索增强和人工审核。
+- 不要只看标签，检查四点：按语言分模板或有语言变量、按语言的版本记录、按语言的测试集，以及包括从右到左文字在内的正确UTF-8导出。PromptQuorum未为本页测试第三方提示库。
+- 应本地化。Microsoft的本地化指南指出，翻译后的提示最多只是起点，应针对每种目标语言重新做提示设计并检查输出。
+- 写明语言变体和输出规则，例如“أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي”（用正式的现代标准阿拉伯语回答）。只有需要方言时才指定。用真实输入比较阿拉伯语和英语指令。
+- 直接说明：“资料为多种语言。请按原文分析，用中文回答，每条结论注明来源及其语言，关键句附译文引用。”重要引文请自行核对。
+- 规则取决于数据和当事方，而不是提示使用的语言。涉及个人信息时，请检查服务商的处理协议、跨境传输条款和你的合法性依据（例如《个人信息保护法》或GDPR）。本文不构成法律意见。
+- 从小处开始就可以：每种语言一个提示模板、一个简短测试集，并在客户看到之前由母语者检查。
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — MGSM基准：英语之外10种语言的思维链；推理与few-shot结论的来源。
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — 16个数据集、70种语言的评测；语言差距的来源。
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — 思维链的基础研究。
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — 研究表明同一文本在不同语言中所需token数差异很大。
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — 面向23种语言的开放权重多语言模型。
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — 分语言成绩及指定回答语言的建议。
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — CC-MAIN-2026-47中各主要语言占比。
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — token表使用的平行文本。
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — token表使用的分词库（o200k_base）。
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — 费用示例使用的输入价格。
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 处理协议要求（第28条）。
+- البرومبت متعدد اللغات: حدِّد لغة الإجابة وأسلوبها، واحسب الـ token لكل لغة، واعتمد على أرقام موثّقة عن النماذج في العربية واليابانية وغيرها.
+- استراتيجيات البرومبت متعدد اللغات: لغة الإجابة والأسلوب وعدد الـ token وأرقام موثّقة عن النماذج.
+- حدِّد لغة الإجابة، واحسب الـ token لكل لغة، واختبر على مهمتك. استراتيجيات عملية مع المصادر.
+- **خارج الإنجليزية قد يعطي البرومبت نفسه إجابات أضعف أو أطول أو بلغة خاطئة. حدِّد لغة المخرجات وأسلوبها في برومبت النظام، وقارن التعليمات الإنجليزية بتعليمات اللغة المستهدفة على مهمتك، واكتب أمثلة few-shot باللغة التي تريد أن تتلقى بها الإجابة.**
+- خارج الإنجليزية قد يعطي البرومبت نفسه إجابات أضعف أو أطول أو بلغة خاطئة. حدِّد لغة المخرجات وأسلوبها في برومبت النظام، وقارن التعليمات الإنجليزية بتعليمات اللغة المستهدفة على مهمتك، واكتب أمثلة few-shot باللغة التي تريد أن تتلقى بها الإجابة.
+- نماذج تنشر معلومات عن تعدد اللغات
+- تنشر درجات Global-MMLU لكل لغة نسبةً إلى الإنجليزية
+- تذكر الشركة دعم أكثر من 160 لغة؛ أوزان مفتوحة
+- تذكر بطاقة النموذج أكثر من 100 لغة ولهجة؛ أوزان مفتوحة
+- نماذج مفتوحة (8B و35B) لـ 23 لغة
+- تُظهر المعايير المنشورة أن نماذج LLM أضعف في كثير من اللغات منها في الإنجليزية، ويختلف الفارق باختلاف النموذج والمهمة واللغة (Ahuja et al., 2023, MEGA).
+- حدِّد لغة المخرجات في برومبت النظام، مثل: "Respond in formal German (Sie-form)." ولا تفترض أن النموذج سيتبع لغة المستخدم.
+- يختلف عدد الـ token بين اللغات. للنص نفسه (الإعلان العالمي لحقوق الإنسان بمُرمِّز o200k_base) تحتاج العربية إلى 19% أكثر من الإنجليزية واليابانية إلى 76% أكثر.
+- ابدأ بتعليمات المهمة بالإنجليزية ثم قارنها بتعليمات اللغة المستهدفة، واكتب قواعد النبرة والأسلوب مع أمثلة بتلك اللغة.
+- استخدم أمثلة few-shot بلغة المهمة؛ ففي دراسة MGSM كان ذلك مع خطوات تفكير بالإنجليزية هو الأفضل في أغلب الحالات.
+- قارن النماذج على برومبتاتك. أرقام الشركة الواحدة تبيّن الفرق بين اللغات لا أيّ الشركات أفضل.
+- **42.7%** من صفحات أرشيف الويب Common Crawl (الزحف CC-MAIN-2026-47) بالإنجليزية أساساً، والألمانية 5.9% واليابانية 4.8% والفرنسية 4.8% والصينية 4.4% والعربية 0.7%. ولا تنشر الشركات خليط بيانات التدريب كاملاً.
+- **2,017 token** للنص الإنجليزي من الإعلان العالمي لحقوق الإنسان بمُرمِّز o200k_base من OpenAI، مقابل 2,407 للعربية و2,320 للصينية و3,557 لليابانية.
+- **خطوات التفكير بالإنجليزية** كانت مساوية أو أفضل من خطوات اللغة الأم في معيار الرياضيات MGSM (Shi et al. على نماذج PaLM وGPT-3).
+- **99.3%** من درجته الإنجليزية: نتيجة العربية على Global-MMLU التي تنشرها Anthropic لنموذج Claude Opus 5.5.
+- **صرِّح باللغة:** توصي وثائق Anthropic بذكر اللغة المستهدفة في برومبت النظام.
+- **البرومبت متعدد اللغات أكثر من ترجمة: فالنموذج رأى في كل لغة كمية ونوعاً مختلفين من النصوص.** نصوص الويب تميل إلى الإنجليزية: في Common Crawl تمثل الإنجليزية 42.7% من الصفحات والألمانية 5.9% والفرنسية 4.8% والصينية 4.4%. ويختلف خليط التدريب من نموذج لآخر ولا يُنشر غالباً، فهذه النسب خلفية عامة لا م
+- عند الكتابة بلغة ذات نصوص تدريب أقل قد يستنتج النموذج بدقة أقل، ويتبع التعليمات باتساق أقل، ويذكر معلومات خاطئة أكثر. حجم الفارق متفاوت، وقد قلّصته النماذج الحديثة في كثير من الاختبارات، فقِسه على مهمتك.
+- ببساطة: تمرّن النموذج على بعض اللغات أكثر بكثير من غيرها، وكلما قلّ التمرين زاد احتمال الخطأ، فراجع إجاباته بتلك اللغة بعناية أكبر.
+- **صنِّف لغاتك المستهدفة في أربعة مستويات عمل لتحديد مقدار الاختبار لكل منها.** المستويات دليل عملي يستند إلى النصوص المتاحة ونتائج المعايير، وليست ترتيباً ثابتاً لأي نموذج.
+- اكتب مباشرة ثم اختبر كالمعتاد
+- كلما قلّت نصوص اللغة واختباراتها وجب التدقيق أكثر: الإنجليزية أولاً، ثم اللغات الأوروبية الكبرى، ثم اللغات الآسيوية الكبرى والعربية والروسية، ثم اللغات قليلة الموارد التي تحتاج إلى استرجاع ومراجعة بشرية.
+- **يحتاج النص نفسه إلى عدد مختلف من الـ token في كل لغة، ما يغيّر تكلفة الـ API وما تتسع له نافذة السياق.** يعدّ الجدول الإعلان العالمي لحقوق الإنسان بمُرمِّز o200k_base من OpenAI. إنه نص رسمي واحد ومُرمِّز واحد، وستختلف نسبتك، فاحسب برومبتاتك بنفسك.
+- **نقطة بداية شائعة: قواعد المهمة بالإنجليزية وقواعد النبرة باللغة المستهدفة، ثم مقارنة ذلك ببرومبت نظام مكتوب كله باللغة المستهدفة.** لا يتفوق أحد الأسلوبين في كل النماذج والمهام.
+- لماذا نبدأ بالإنجليزية؟ توصي بعض منصات مثل Appian بكتابة التعليمات الأساسية بالإنجليزية لأن تدريب اتباع التعليمات إنجليزي في معظمه. قواعد التنسيق والشخصية والخطوات يسهل التحقق منها في الأسلوبين.
+- كتابة برومبت النظام كله باللغة المستهدفة ليست خطأ، لكن اختبرها: قارن الالتزام بالتنسيق والدقة مع نسخة إنجليزية من القواعد نفسها.
+- تعليمة ألمانية قصيرة لا تحدد الأسلوب ولا التنسيق ولا السلوك البديل، فيضطر النموذج إلى التخمين.
+- **تنشر Anthropic درجات لكل لغة لنماذجها الحالية، بينما تكتفي شركات أخرى غالباً بعدد اللغات.** يعرض الجدول نتائج zero-shot على Global-MMLU نسبةً إلى الدرجة الإنجليزية للنموذج نفسه (أرقام Anthropic وليست اختباراً من PromptQuorum). قارن اللغات داخل العمود لا النماذج فيما بينها.
+- أرسل برومبتك نفسه إلى عدة نماذج في PromptQuorum وقارن المخرجات جنباً إلى جنب. قد يختلف ترتيبها في لغتك ومهمتك عن ترتيب المعيار.
+- **فروق الـ token تظهر في الفاتورة.** الافتراضات: سعر إدخال GPT-6.2 Sol وهو $2 لكل مليون token (قائمة أسعار OpenAI)، ونسب الجدول أعلاه، و50,000 و13,000 و100,000 token إدخال إنجليزي للمهام الثلاث. المخرجات تُحتسب إضافياً.
+- احسب الـ token لكل لغة قبل الميزانية
+- المدخلات الطويلة: راجع حد السياق
+- النصوص القصيرة تكرر البرومبت: خزّنه
+- **في المهام متعددة الخطوات جرّب التفكير بالإنجليزية مع الإجابة النهائية باللغة المستهدفة.** في دراسة MGSM (Shi et al.) كان chain-of-thought بالإنجليزية مساوياً أو أفضل من التفكير باللغة الأم في مسائل رياضيات مدرسية بعشر لغات غير الإنجليزية.
+- اختبرت الدراسة نماذج PaLM وGPT-3 الأقدم من النماذج الحالية. تتحكم نماذج التفكير الحديثة في جزء كبير من تفكيرها الداخلي، فقارن الأسلوبين قبل تثبيت أحدهما في الإنتاج.
+- لا تنتقل نتائج لغة أو مهمة تلقائياً إلى غيرها. اختبر عينة صغيرة بكل لغة مستهدفة قبل القرار، خصوصاً في اللغات قليلة الموارد.
+- **اكتب أمثلة few-shot بلغة المهمة متى أمكن.** في دراسة MGSM كانت الأمثلة بلغة السؤال مع خطوات تفكير إنجليزية هي الأفضل في أغلب الحالات، وعند غيابها تفوقت الأمثلة متعددة اللغات بوضوح على الأمثلة الإنجليزية وحدها في الأسئلة غير الإنجليزية.
+- **خياران:** (1) أمثلة بلغة المهمة: كل الأمثلة باللغة المستهدفة. (2) Zero-shot بتعليمات صريحة: بلا أمثلة مع قواعد واضحة للأسلوب والتنسيق. وإن لم تملك إلا أمثلة إنجليزية فاختبر نفعها قبل الاعتماد.
+- تحدد الأمثلة التنسيق والنبرة إلى جانب المحتوى، فتأكد من تطابق لغتها وأسلوبها مع الإجابة المطلوبة.
+- **حدِّد مستوى الخطاب. إن كنت تحتاج صيغة Sie الألمانية أو vous الفرنسية أو الصيغة المهذبة اليابانية فاكتبها في برومبت النظام.** دون ذلك يختار النموذج من السياق وقد يبدّل بين الإجابات.
+- **عندما يخلط المستخدمون اللغات، حدِّد لغة الإجابة.** يشيع ذلك حيث تبقى المصطلحات التقنية بالإنجليزية وبقية النص بلغة أخرى. دون قاعدة قد يتبع النموذج السؤال أو مستنداً ملصقاً أو اسماً.
+- **قاعدة «اللغة نفسها» جاهزة للنسخ:** "Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language]."
+- **برومبت واحد وعدة نماذج ومقارنة جنباً إلى جنب.** أرسل البرومبت العربي نفسه إلى نماذج Mistral وClaude وGPT وانظر أيها يحقق الأسلوب والدقة والنبرة المطلوبة.
+- **تنبيهات تجاوز السياق** — تنبّه عندما تقترب المدخلات الطويلة من نافذة النموذج؛ بعض اللغات تحتاج token أكثر للمحتوى نفسه.
+- **استخدام برومبت مترجم دون تعديله:** قد تنقل الترجمة الحرفية صياغات غير طبيعية. أعد كتابة البرومبت واختبره لكل لغة.
+- **استخدام أمثلة إنجليزية لمهام بلغة أخرى دون اختبار:** الأمثلة تحدد اللغة والتنسيق، فاستخدم أمثلة باللغة المستهدفة ما أمكن.
+- **تجاهل فروق الـ token:** قد يحتاج النص نفسه خارج الإنجليزية إلى token أكثر بوضوح. احسبها لكل لغة قبل تحديد الميزانيات والحدود.
+- اختر نموذجين أو ثلاثة وتحقق مما تنشره كل شركة عن لغاتك.
+- أنشئ مجموعة اختبار صغيرة لكل لغة تشمل العامية والمدخلات المختلطة والرسائل القصيرة جداً.
+- اطلب من متحدث أصلي مراجعة الأسلوب والمصطلحات واختلاط اللغات.
+- ضع نص المستخدم والمستندات في أقسام محددة منفصلة عن التعليمات، وأعد اختبار كل لغة بعد كل تعديل.
+- **منطقة الخليج:** لدى السعودية نظام حماية البيانات الشخصية (PDPL) وللإمارات قانون لحماية البيانات. راجع شروط المعالجة ونقل البيانات خارج البلد قبل إرسال بيانات شخصية إلى نموذج سحابي. هذا ليس استشارة قانونية.
+- **الاتحاد الأوروبي (GDPR):** إذا عالج مزوّد بيانات شخصية نيابة عنك فالمادة 28 تشترط اتفاقية معالجة. راجع الاتفاقية وشروط النقل وخيارات موقع البيانات.
+- **اليابان (APPI) والصين (PIPL وقانون أمن البيانات):** توجد قواعد خاصة بمشاركة البيانات مع طرف ثالث ونقلها إلى الخارج، فاطلب مشورة قانونية محلية.
+- **النماذج المحلية:** تشغيل النموذج على جهازك يبقي البرومبتات عليه، لكن التزاماتك القانونية الأخرى قائمة.
+- تتدرب النماذج على نصوص أكثر بكثير في بعض اللغات، ويغلب على ضبط التعليمات والتقييم أنه بالإنجليزية. يعتمد الفارق على النموذج والمهمة واللغة، فاختبر حالتك.
+- لا توجد إجابة واحدة. تذكر Anthropic أن درجات نماذجها الحالية باليابانية على Global-MMLU تتراوح بين 97.4% و99.5% من الإنجليزية، وهذا لا يقارن بين الشركات. اختبر نموذجين أو ثلاثة بأمثلتك.
+- يعتمد على النص والمُرمِّز. للإعلان العالمي لحقوق الإنسان بمُرمِّز o200k_base تحتاج العربية إلى 19% token أكثر من الإنجليزية (2,407 مقابل 2,017). احسب برومبتاتك.
+- نعم متى أمكن. في دراسة MGSM كانت الأمثلة بلغة المهمة مع خطوات تفكير إنجليزية هي الأفضل.
+- تطلب خطوات التفكير بالإنجليزية والإجابة النهائية باللغة المستهدفة. في دراسة MGSM الرياضية كان ذلك مساوياً أو أفضل من التفكير باللغة الأم؛ تحقق على مهمتك.
+- أضف إلى برومبت النظام: "Verwende ausschließlich die Sie-Form und einen professionellen Ton." ثم راجع الإجابات الطويلة لأن الأسلوب قد ينحرف.
+- التبديل بين اللغات هو أن يخلط المستخدم أكثر من لغة. دون تعليمات صريحة قد يجيب النموذج باللغة التي يعدّها الغالبة.
+- يمكنك إعادة استخدام البنية لكن بعد الاختبار. تحقق من التعليمات والأمثلة والأسلوب بكل لغة، واللغات قليلة الموارد تحتاج إلى استرجاع ومراجعة بشرية.
+- أي مكتبات أو قواعد برومبتات تدعم عدة لغات؟
+- تحقق من أربعة أمور بدلاً من الشعار: قالب لكل لغة أو متغير للغة، وسجل إصدارات لكل لغة، ومجموعة اختبار لكل لغة، وتصدير UTF-8 سليم يشمل الكتابة من اليمين إلى اليسار. لم تختبر PromptQuorum مكتبات برومبتات لجهات أخرى لهذه الصفحة.
+- هل أترجم البرومبتات أم أوطّنها لكل سوق؟
+- وطّنها. يذكر دليل التوطين من Microsoft أن البرومبت المترجم نقطة بداية في أحسن الأحوال، وأن هندسة البرومبت ينبغي تكرارها لكل لغة مع فحص المخرجات.
+- كيف أكتب برومبت بالعربية؟
+- حدِّد المستوى اللغوي وقاعدة الإخراج، مثل: "أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي". اذكر لهجة فقط إن أردتها، وقارن التعليمات العربية بالإنجليزية على مدخلات حقيقية.
+- كيف أحلل مصادر بعدة لغات وأحصل على الإجابة بالعربية؟
+- اطلب ذلك صراحة: "المصادر بعدة لغات. حلّل كلاً منها بلغته الأصلية، وأجب بالعربية، واذكر لكل ادعاء مصدره ولغته، واقتبس الجمل الأساسية مع ترجمتها." وتحقق من الاقتباسات المهمة.
+- ما قواعد حماية البيانات عند إرسال البرومبتات إلى نموذج سحابي؟
+- تتبع القواعد البيانات والأطراف لا لغة البرومبت. عند وجود بيانات شخصية راجع اتفاقية المعالجة وشروط النقل وأساسك القانوني، مثل PDPL في السعودية أو GDPR في الاتحاد الأوروبي. هذا ليس استشارة قانونية.
+- هل البرومبت متعدد اللغات عملي لشركة صغيرة؟
+- نعم إذا بدأت صغيراً: قالب واحد لكل لغة ومجموعة اختبار قصيرة ومراجعة متحدث أصلي قبل أن يرى العملاء النتائج.
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — معيار MGSM: تفكير متسلسل بعشر لغات غير الإنجليزية؛ مصدر نتائج التفكير وfew-shot.
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — تقييم على 16 مجموعة بيانات في 70 لغة؛ مصدر الفارق بين اللغات.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — البحث التأسيسي في chain-of-thought.
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — يبيّن أن المُرمِّزات تحتاج أعداد token شديدة التباين للنص نفسه بين اللغات.
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — نماذج متعددة اللغات مفتوحة الأوزان لـ 23 لغة.
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — درجات لكل لغة وتوصية بتحديد لغة الإجابة.
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — حصة اللغات الأساسية في الزحف CC-MAIN-2026-47.
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — النص المتوازي المستخدم في جدول الـ token.
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — مكتبة الترميز (o200k_base) المستخدمة في الجدول.
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — سعر الإدخال في مثال التكلفة.
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — اشتراط اتفاقية المعالجة (المادة 28).
+- **영어가 아닌 언어에서는 같은 프롬프트라도 답변이 약해지거나 길어지거나 다른 언어로 나올 수 있습니다. 시스템 프롬프트에 출력 언어와 문체를 지정하고, 영어 지시와 대상 언어 지시를 자신의 작업으로 비교하며, 퓨샷 예시는 원하는 답변 언어로 작성하십시오.**
+- 다국어 프롬프팅: 출력 언어와 존댓말 수준을 지정하고, 언어별 토큰 수를 확인하며, 출처가 있는 한국어·아랍어 모델 수치를 활용하는 방법을 설명합니다.
+- 영어가 아닌 언어에서는 같은 프롬프트라도 답변이 약해지거나 길어지거나 다른 언어로 나올 수 있습니다. 시스템 프롬프트에 출력 언어와 문체를 지정하고, 영어 지시와 대상 언어 지시를 자신의 작업으로 비교하며, 퓨샷 예시는 원하는 답변 언어로 작성하십시오.
+- 언어별 Global-MMLU 점수를 영어 대비로 공개
+- 업체는 160개 이상 언어 지원을 명시; 오픈 가중치
+- 모델 카드에 100개 이상 언어·방언 지원 명시; 오픈 가중치
+- 영어가 아닌 언어에서는 같은 프롬프트라도 답변이 약해지거나 길어지거나 다른 언어로 나올 수 있습니다. 시스템 프롬프트에 출력 언어와 문체를 지정하고, 영어 지시와 대상 언어 지시를 자신의 작업으로 비교하며, 퓨샷 예시는 원하는 답변 언어로 작성하십시오.
+- 공개 벤치마크에서 LLM은 여러 언어에서 영어보다 성능이 낮습니다. 격차는 모델, 작업, 언어에 따라 다릅니다(Ahuja et al., 2023, MEGA).
+- 출력 언어는 시스템 프롬프트에 지정하십시오. 예: "Respond in formal German (Sie-form)." 모델이 사용자의 언어를 따를 것이라고 가정하지 마십시오.
+- 토큰 수는 언어마다 다릅니다. 같은 글(세계인권선언, o200k_base 토크나이저)에서 한국어는 영어보다 36%, 일본어는 76% 더 많은 토큰이 필요합니다.
+- 작업 지시는 영어로 시작한 뒤 대상 언어 지시와 비교하십시오. 어조와 격식 규칙은 대상 언어 예시와 함께 작성합니다.
+- 퓨샷 예시는 작업 언어를 사용하십시오. MGSM 연구에서는 영어 추론 단계와 함께 쓸 때 거의 항상 가장 좋았습니다.
+- 모델은 자신의 프롬프트로 비교하십시오. 한 업체의 언어별 수치는 언어 간 차이를 보여줄 뿐 업체 간 우열이 아닙니다.
+- 웹 아카이브 Common Crawl(CC-MAIN-2026-47) 페이지 중 주로 영어인 비율은 **42.7%**이며, 독일어 5.9%, 일본어 4.8%, 프랑스어 4.8%, 중국어 4.4%, 아랍어 0.7%, 한국어 0.9%입니다. 업체들은 전체 학습 데이터 구성을 공개하지 않습니다.
+- 영어 세계인권선언은 OpenAI의 o200k_base 토크나이저로 **2,017토큰**이며, 아랍어 2,407, 중국어 2,320, 일본어 3,557토큰입니다.
+- 수학 벤치마크 MGSM에서 **영어 추론 단계**는 모국어 추론 단계와 비슷하거나 더 좋았습니다(Shi et al., PaLM·GPT-3 계열 대상).
+- Anthropic이 공개한 Claude Opus 5.5의 한국어 Global-MMLU 점수는 자체 영어 점수의 **99.1%**입니다.
+- **언어를 명시하십시오:** Anthropic 문서는 시스템 프롬프트에 대상 언어를 분명히 적을 것을 권장합니다.
+- **다국어 프롬프팅은 번역 이상의 작업입니다. 모델이 학습한 글의 양과 종류는 언어마다 다릅니다.** 웹 텍스트는 영어에 치우쳐 있어 Common Crawl에서 영어는 페이지의 42.7%, 독일어 5.9%, 프랑스어 4.8%, 중국어 4.4%, 한국어 0.9%입니다. 학습 구성은 모델마다 다르고 대개 공개되지 않으므로, 이 비율은 배경 정보일 뿐 특정 모델의 척도가 아닙니다.
+- 학습 데이터가 적은 언어로 질문하면 추론 정확도가 떨어지거나, 지시를 덜 일관되게 따르거나, 잘못된 내용을 더 자주 말할 수 있습니다. 격차의 크기는 다양하고 최신 상위 모델은 많은 테스트에서 이를 줄였으므로 자신의 작업에서 측정하십시오.
+- 쉽게 말해 모델은 언어에 따라 연습량이 크게 다릅니다. 연습이 적은 언어에서는 실수하기 쉬우므로 그 언어의 답변은 더 꼼꼼히 확인하십시오.
+- **대상 언어를 네 가지 작업 단계로 나누면 언어별 테스트 분량을 정하기 쉽습니다.** 이 단계는 확보 가능한 텍스트와 벤치마크에 근거한 실무 지침이며, 특정 모델의 고정 순위가 아닙니다.
+- 텍스트와 검증이 적은 언어일수록 더 꼼꼼히 확인하십시오. 영어, 주요 유럽어, 주요 아시아 언어·아랍어·러시아어, 그리고 검색 증강과 사람 검토가 필요한 저자원 언어 순입니다.
+- **같은 글도 언어마다 토큰 수가 달라 API 비용과 컨텍스트 창에 담기는 분량이 달라집니다.** 표는 OpenAI의 o200k_base 토크나이저로 세계인권선언을 센 것입니다. 하나의 격식 있는 글과 하나의 토크나이저에 대한 값이므로 비율은 달라집니다. 직접 프롬프트를 세어 보십시오.
+- **흔히 쓰는 출발점은 작업 규칙은 영어로, 어조 규칙은 대상 언어로 작성한 뒤 전체를 대상 언어로 쓴 시스템 프롬프트와 비교하는 것입니다.** 모든 모델과 작업에서 이기는 방식은 없습니다.
+- 왜 영어로 시작합니까? Appian 같은 플랫폼 업체는 지시 따르기 학습이 주로 영어로 이루어졌기 때문에 핵심 지시를 영어로 쓰라고 권장합니다. 형식 규칙, 페르소나, 단계 지시는 두 방식 모두 확인이 쉽습니다.
+- 시스템 프롬프트 전체를 대상 언어로 쓰는 것이 잘못은 아니지만 반드시 테스트하십시오. 같은 규칙의 영어판과 형식 준수 및 정확도를 비교합니다.
+- 짧은 독일어 지시만으로는 격식, 형식, 예외 처리 방식을 알 수 없어 모델이 추측해야 합니다.
+- **Anthropic은 현재 모델의 언어별 점수를 공개하며, 다른 업체는 대개 지원 언어 수만 밝힙니다.** 표는 Global-MMLU 제로샷 점수를 같은 모델의 영어 점수 대비 비율로 보여줍니다(Anthropic 수치이며 PromptQuorum 테스트가 아닙니다). 모델끼리가 아니라 열 안에서 언어를 비교하십시오.
+- PromptQuorum에서 같은 프롬프트를 여러 모델에 보내 출력을 나란히 비교하십시오. 자신의 언어와 작업에서는 벤치마크와 순위가 다를 수 있습니다.
+- **토큰 차이는 청구서에 나타납니다.** 가정은 GPT-6.2 Sol 입력 가격 100만 토큰당 $2(OpenAI 가격표), 위 표의 비율, 세 작업의 영어 입력 토큰 50,000, 13,000, 100,000입니다. 출력 토큰은 별도입니다.
+- **여러 단계 작업에서는 추론은 영어로, 최종 답은 대상 언어로 요청해 보십시오.** MGSM 연구(Shi et al.)에서 영어 외 10개 언어의 초등 수학 문제에 대해 영어 연쇄 사고는 모국어 추론과 비슷하거나 더 좋았습니다.
+- 이 연구는 현재보다 오래된 PaLM과 GPT-3 계열을 시험했습니다. 최신 추론 모델은 내부 추론의 상당 부분을 스스로 제어하므로, 운영 프롬프트에 고정하기 전에 두 방식을 비교하십시오.
+- 한 언어나 작업의 결과가 다른 경우에 그대로 적용되지는 않습니다. 확정하기 전에 대상 언어별로 작은 표본을 테스트하십시오. 저자원 언어에서는 특히 중요합니다.
+- **가능하면 퓨샷 예시를 작업 언어로 작성하십시오.** MGSM 연구에서는 모국어 예시와 영어 추론 단계 조합이 거의 항상 가장 좋았습니다. 모국어 예시가 없을 때는 비영어 문제에서 다국어 혼합 예시가 영어 전용 예시보다 뚜렷이 좋았습니다.
+- **두 가지 방법:** (1) 네이티브 퓨샷: 모든 예시를 대상 언어로. (2) 명시적 지시를 둔 제로샷: 예시 없이 문체와 형식 규칙을 분명히 작성. 영어 예시만 있다면 배포 전에 도움이 되는지 확인하십시오.
+- 예시는 내용뿐 아니라 형식과 어조도 정합니다. 예시의 언어와 격식이 원하는 답변과 맞는지 확인하십시오.
+- **격식 수준을 지정하십시오. 독일어 Sie, 프랑스어 vous, 일본어 정중체가 필요하면 시스템 프롬프트에 적으십시오.** 지정하지 않으면 모델이 문맥에 따라 고르며 답변마다 달라질 수 있습니다.
+- **사용자가 언어를 섞어 쓰면 답변 언어를 지정하십시오.** 기술 용어는 영어로 두고 나머지는 다른 언어로 쓰는 경우가 흔합니다. 규칙이 없으면 모델이 질문, 붙여 넣은 문서, 이름 중 하나를 따라갈 수 있습니다.
+- **바로 복사해 쓰는 "같은 언어" 규칙:** "Respond in the language of the user\'s latest message. Ignore the language of quoted documents, code and names. If the message is too short or mixed to tell, respond in [default language]."
+- **프롬프트 하나, 여러 모델, 나란히 비교.** 같은 한국어 프롬프트를 Mistral, Claude, GPT 모델에 보내 격식, 정확도, 어조가 맞는 모델을 확인할 수 있습니다.
+- **컨텍스트 초과 알림** — 긴 입력이 모델 창에 가까워지면 알려줍니다. 일부 언어는 같은 내용에 더 많은 토큰이 필요합니다.
+- **번역한 프롬프트를 조정 없이 사용:** 직역은 어색한 표현을 남길 수 있습니다. 대상 언어별로 다시 작성하고 테스트하십시오.
+- **검증 없이 비영어 작업에 영어 예시 사용:** 예시는 언어와 형식을 정합니다. 가능하면 대상 언어 예시를 사용하십시오.
+- **토큰 차이 무시:** 같은 글도 영어 외 언어에서는 훨씬 많은 토큰이 필요할 수 있습니다. 예산과 한도를 정하기 전에 언어별로 세십시오.
+- 후보 모델 두세 개를 고르고 각 업체가 해당 언어에 대해 공개한 내용을 확인합니다.
+- 언어별로 구어체, 혼합 언어, 아주 짧은 메시지를 포함한 작은 테스트 세트를 만듭니다.
+- 원어민에게 격식, 용어, 언어 혼용을 검토받습니다.
+- 사용자 텍스트와 문서는 지시와 분리된 표시 블록에 넣고, 프롬프트를 바꿀 때마다 모든 언어를 다시 테스트합니다.
+- **한국(개인정보 보호법):** 개인정보의 처리 위탁과 국외 이전에 관한 규정이 있으며 개인정보보호위원회가 관할합니다. 클라우드 모델에 개인정보를 보내기 전에 확인하십시오. 법률 자문이 아닙니다.
+- **유럽연합(GDPR):** 업체가 귀사를 대신해 개인정보를 처리하면 제28조에 따라 처리 계약이 필요합니다. 계약, 이전 조건, 데이터 저장 위치 옵션을 확인하십시오.
+- **일본(APPI)·중국(PIPL, 데이터보안법):** 제3자 제공과 국외 이전에 관한 별도 규정이 있으므로 현지 법률 자문을 받으십시오.
+- **로컬 모델:** 자신의 장비에서 실행하면 프롬프트는 그 장비에 남지만 다른 법적 의무는 그대로입니다.
+- 모델은 일부 언어의 텍스트를 훨씬 많이 학습하며, 지시 튜닝과 평가도 주로 영어로 이루어집니다. 격차는 모델, 작업, 언어에 따라 다르므로 직접 확인하십시오.
+- 정답은 하나가 아닙니다. Anthropic은 현재 모델의 일본어 Global-MMLU 점수가 영어 대비 97.4~99.5%라고 밝히지만 이는 업체 간 비교가 아닙니다. 자신의 일본어 테스트로 두세 모델을 비교하십시오.
+- 글과 토크나이저에 따라 다릅니다. 세계인권선언을 o200k_base로 세면 아랍어는 영어보다 19% 더 많은 토큰이 필요합니다(2,407 대 2,017). 직접 프롬프트를 세어 보십시오.
+- 가능하면 그렇습니다. MGSM 연구에서는 작업 언어 예시와 영어 추론 단계 조합이 가장 좋았습니다.
+- 추론 단계는 영어로, 최종 답은 대상 언어로 요청하는 방식입니다. MGSM 수학 연구에서는 모국어 추론과 비슷하거나 더 좋았습니다. 자신의 작업에서 확인하십시오.
+- 시스템 프롬프트에 "Verwende ausschließlich die Sie-Form und einen professionellen Ton."을 추가하십시오. 긴 답변에서는 문체가 벗어날 수 있으니 점검하십시오.
+- 코드 스위칭은 사용자가 여러 언어를 섞어 쓰는 것입니다. 명시적 지시가 없으면 모델은 주된 언어로 판단한 언어로 답할 수 있습니다.
+- 구조는 재사용할 수 있지만 테스트가 필요합니다. 언어별로 지시, 예시, 격식을 확인하고 저자원 언어에는 검색 증강과 사람 검토를 적용하십시오.
+- 여러 언어를 지원하는 프롬프트 라이브러리나 데이터베이스는 무엇입니까?
+- 표시 문구보다 네 가지를 확인하십시오. 언어별 템플릿 또는 언어 변수, 언어별 버전 기록, 언어별 테스트 세트, 오른쪽에서 왼쪽으로 쓰는 문자를 포함한 올바른 UTF-8 내보내기입니다. PromptQuorum은 이 페이지를 위해 타사 프롬프트 라이브러리를 테스트하지 않았습니다.
+- 프롬프트를 번역해야 합니까, 시장별로 현지화해야 합니까?
+- 현지화하십시오. Microsoft의 현지화 지침은 번역한 프롬프트는 기껏해야 출발점이며 대상 언어마다 프롬프트 설계를 다시 하고 출력을 확인해야 한다고 설명합니다.
+- 언어 변이형과 출력 규칙을 지정하십시오. 예: "أجب بالعربية الفصحى المعاصرة وبأسلوب رسمي"(격식 있는 현대 표준 아랍어로 답하라). 방언은 원할 때만 지정합니다. 실제 입력으로 아랍어와 영어 지시를 비교하십시오.
+- 여러 언어의 자료를 분석해 한국어로 답을 받으려면 어떻게 합니까?
+- 직접 지시하십시오. "자료는 여러 언어로 되어 있습니다. 각각 원문 언어로 분석하고, 한국어로 답하며, 주장마다 출처와 언어를 밝히고, 핵심 문장은 번역과 함께 인용하십시오." 중요한 인용은 직접 확인하십시오.
+- 클라우드 모델에 프롬프트를 보낼 때 어떤 개인정보 규정이 적용됩니까?
+- 규정은 프롬프트 언어가 아니라 데이터와 당사자에 따라 정해집니다. 개인정보가 있으면 업체의 처리 계약, 국외 이전 조건, 법적 근거를 확인하십시오(예: 개인정보 보호법, GDPR). 법률 자문이 아닙니다.
+- 소규모 기업도 다국어 프롬프팅을 할 수 있습니까?
+- 작게 시작하면 가능합니다. 언어별 템플릿 하나와 짧은 테스트 세트를 두고 고객에게 보이기 전에 원어민이 확인합니다.
+- [Shi et al. "Language Models are Multilingual Chain-of-Thought Reasoners." arXiv:2210.03057](https://arxiv.org/abs/2210.03057) — MGSM 벤치마크: 영어 외 10개 언어의 연쇄 사고. 추론·퓨샷 결과의 출처.
+- [Ahuja et al., 2023. "MEGA: Multilingual Evaluation of Generative AI." arXiv:2303.12528](https://arxiv.org/abs/2303.12528) — 70개 언어 16개 데이터셋 평가. 언어 간 격차의 출처.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — 연쇄 사고의 기초 연구.
+- [Petrov et al., 2023. "Language Model Tokenizers Introduce Unfairness Between Languages." arXiv:2305.15425](https://arxiv.org/abs/2305.15425) — 같은 글도 언어에 따라 필요한 토큰 수가 크게 다름을 보인 연구.
+- [Aryabumi et al., 2024. "Aya 23: Open Weight Releases to Further Multilingual Progress." arXiv:2405.15032](https://arxiv.org/abs/2405.15032) — 23개 언어용 오픈 가중치 다국어 모델.
+- [Anthropic: Multilingual support](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) — 언어별 점수와 응답 언어 지정 권장.
+- [Common Crawl statistics: languages](https://commoncrawl.github.io/cc-crawl-statistics/plots/languages) — CC-MAIN-2026-47의 주요 언어 비율.
+- [UDHR in XML (Unicode UDHR project data)](https://github.com/eric-muller/udhr) — 토큰 표에 사용한 병렬 텍스트.
+- [OpenAI tiktoken](https://github.com/openai/tiktoken) — 토큰 표에 사용한 토크나이저 라이브러리(o200k_base).
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — 비용 예시의 입력 가격.
+- [Regulation (EU) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 처리 계약 요건(제28조).
