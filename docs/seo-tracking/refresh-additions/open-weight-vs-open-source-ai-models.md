@@ -1,0 +1,443 @@
+
+## 2026-12-13 (vs origin/main)
+- **"Open weight" means a model\'s trained parameters are downloadable and runnable, with no promise about the license; "open source," as used for licenses, means an Open Source Initiative (OSI) approved license such as Apache 2.0 or MIT. Llama and Gemma 1–3 use custom terms. DeepSeek V4, gpt-oss, Phi
+- An open-weight model has downloadable, runnable parameters, but its license may add conditions and the training code and data are usually not published. An open-source license, in the OSI sense, such as Apache 2.0 or MIT, has no usage-scale or field-of-use restriction. Llama and Gemma 1–3 use custom
+- Llama (Meta) and Gemma 1–3 (Google) are open weight under custom terms; Gemma 4 is Apache 2.0
+- DeepSeek V4, gpt-oss and Phi use MIT or Apache 2.0; Qwen, Mistral, GLM, Kimi and Muse vary by model
+- Closed vs. Open Weight vs. Open Source AI
+- #closed-open-weight-open-source
+- Llama (Meta) and Gemma 1–3 (Google) are open weight but not under an OSI-approved license; Google released Gemma 4 under Apache 2.0.
+- DeepSeek V4, gpt-oss and Phi ship under MIT or Apache 2.0. Qwen, Mistral, GLM and Kimi also have checkpoints under custom terms, so verify the exact one.
+- In practice, most open-weight releases ship with a custom license written by the vendor rather than a standard open-source license. Meta\'s Llama Community License and Google\'s Gemma Terms of Use are the two most common examples on this site\'s model comparisons: both let you download and run the w
+- **A model is "open source" in the strict sense only if its license is approved by the Open Source Initiative (OSI) — the organization that maintains the [Open Source Definition](https://opensource.org/osd).** That definition specifically prohibits licenses that discriminate against fields of endeavo
+- One caveat worth knowing: the Open Source Initiative has also published a separate [Open Source AI Definition](https://opensource.org/ai), which goes further than a permissive code license and asks for meaningful transparency about training data and the training process itself — not just a license t
+- closed-open-weight-open-source
+- Closed, Open Weight and Open Source AI Differ in What You Receive
+- **The quickest way to tell the three apart is to check which artifacts the developer actually hands over.** The last column follows the [OSI Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition).
+- Training and inference code
+- Training data information
+- Detailed information required
+- **Weights-only openness and fully open releases are not the same thing, and the gap between them is usually the training data and code, not the license text.** Several families in the comparison table below are open source in the license sense — the weights ship under Apache 2.0 or MIT — but the dat
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Differs per model — check
+- Apache 2.0 (e.g. Qwen4-35B-A3B) / custom (e.g. Qwen3.8-Max)
+- Differs per model — check
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License (Large 4)
+- Differs per model — check
+- Apache 2.0 (Gemma 4) / Gemma Terms of Use (Gemma 1–3)
+- Depends on the generation
+- MIT (GLM-5.2, 5.3-Flash) / GLM-5.3 License
+- Differs per model — check
+- Modified MIT (K2.x) / Kimi K3 licenses (K3, K3.1-Pro)
+- This table is orientation, not legal advice, and it is not exhaustive; license terms change between model versions. Examples from the license files: [Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE) requires a separate commercial license from Model-as-a-Se
+- **If you are running a model locally for your own use — chatting, coding assistance, writing, experimenting — the open-weight-vs-open-source distinction almost never changes what you can actually do.** The open licenses in the table above and the Llama 4 and Gemma terms generally permit personal, lo
+- **The distinction starts to matter the moment you build something for other people.** If you are shipping a commercial product, offering a hosted API or SaaS built on the model, redistributing the weights (including a fine-tuned derivative), or approaching a scale threshold a license defines (like L
+- By license: DeepSeek V4, gpt-oss, Phi and Gemma 4 use MIT or Apache 2.0, and so do many Qwen, Mistral and GLM checkpoints. By the stricter test of publishing training code and data as well, OLMo from Ai2 is the clearest example in this article.
+- Is Gemma open source or open weight?
+- It depends on the generation. Gemma 4 is released under Apache 2.0, an OSI-approved license. Gemma 1–3 are distributed under the Gemma Terms of Use with a Prohibited Use Policy, which makes them open weight. In both cases, check the model card of the exact file.
+- Usually not. The licenses in this article generally permit personal, local use. One exception: Llama 4 multimodal models are not licensed to individuals domiciled in the European Union. The license matters more once you build a product, redistribute weights or cross a threshold.
+- Is open weight or open source the same as an open standard?
+- No. An open standard is a published specification, such as a file format or protocol, that anyone may implement ([OSI Open Standards Requirement](https://opensource.org/osr)). Open source is about a license, and open weight is about downloadable parameters. A model can use a publicly documented form
+- Are open-weight models free to use?
+- Downloading the weights usually costs nothing, but you pay for hardware and electricity, or per token if a provider hosts the model. Free to download does not mean free of conditions: some licenses require a separate commercial license above a revenue threshold or for Model-as-a-Service businesses.
+- Are my prompts private if I run an open-weight model locally?
+- If the model runs on your own machine, your prompts are processed there instead of being sent to a model vendor\'s API. The app around the model can still have online features or telemetry, and a hosted open-weight API receives your prompts like any other cloud service.
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **„Open Weight" bedeutet, dass die trainierten Parameter eines Modells herunterladbar und ausführbar sind, ohne Zusage zur Lizenz; „Open Source" bezeichnet bei Lizenzen eine von der Open Source Initiative (OSI) genehmigte Lizenz wie Apache 2.0 oder MIT. Llama und Gemma 1–3 nutzen eigene Bedingungen.
+- Ein Open-Weight-Modell hat herunterladbare, ausführbare Parameter, doch die Lizenz kann Bedingungen enthalten, und Trainingscode sowie -daten werden meist nicht veröffentlicht. Eine Open-Source-Lizenz im OSI-Sinn wie Apache 2.0 oder MIT kennt keine Beschränkung nach Nutzungsumfang oder Einsatzzweck.
+- Llama (Meta) und Gemma 1–3 (Google) sind Open Weight mit eigenen Bedingungen; Gemma 4 nutzt Apache 2.0
+- DeepSeek V4, gpt-oss und Phi nutzen MIT oder Apache 2.0; Qwen, Mistral, GLM, Kimi und Muse je nach Modell
+- Geschlossen, Open Weight, Open Source AI
+- #closed-open-weight-open-source
+- Llama (Meta) und Gemma 1–3 (Google) sind Open Weight, aber nicht unter einer OSI-genehmigten Lizenz; Gemma 4 hat Google unter Apache 2.0 veröffentlicht.
+- DeepSeek V4, gpt-oss und Phi erscheinen unter MIT oder Apache 2.0. Qwen, Mistral, GLM und Kimi haben auch Checkpoints mit eigenen Bedingungen — prüfen Sie den konkreten.
+- In der Praxis werden die meisten Open-Weight-Veröffentlichungen mit einer vom Anbieter selbst verfassten Lizenz statt einer Standard-Open-Source-Lizenz ausgeliefert. Metas Llama Community License und Googles Gemma Terms of Use sind die beiden häufigsten Beispiele in den Modellvergleichen dieser Seit
+- **Ein Modell ist im strengen Sinn nur dann „Open Source", wenn seine Lizenz von der Open Source Initiative (OSI) genehmigt ist — der Organisation, die die [Open Source Definition](https://opensource.org/osd) pflegt.** Diese Definition verbietet ausdrücklich Lizenzen, die Einsatzbereiche diskriminier
+- Ein Vorbehalt, den man kennen sollte: Die Open Source Initiative hat auch eine eigene [Open Source AI Definition](https://opensource.org/ai) veröffentlicht, die über eine permissive Code-Lizenz hinausgeht und echte Transparenz über Trainingsdaten und den Trainingsprozess selbst verlangt — nicht nur 
+- closed-open-weight-open-source
+- Geschlossen, Open Weight und Open Source AI unterscheiden sich darin, was Sie erhalten
+- **Am schnellsten unterscheiden Sie die drei, indem Sie prüfen, welche Bestandteile der Entwickler tatsächlich herausgibt.** Die letzte Spalte folgt der [OSI Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition).
+- Trainings- und Inferenzcode
+- Vollständiger Code erforderlich
+- Angaben zu Trainingsdaten
+- Ausführliche Angaben nötig
+- OSI-genehmigte Bedingungen
+- **Offenheit nur bei den Gewichten und vollständig offene Veröffentlichungen sind nicht dasselbe, und die Lücke dazwischen betrifft meist die Trainingsdaten und den Code, nicht den Lizenztext.** Mehrere Familien in der Vergleichstabelle unten sind im Lizenzsinn Open Source — die Gewichte laufen unter
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Je Modell verschieden — prüfen
+- Apache 2.0 (z. B. Qwen4-35B-A3B) / eigene (z. B. Qwen3.8-Max)
+- Je Modell verschieden — prüfen
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License (Large 4)
+- Je Modell verschieden — prüfen
+- Apache 2.0 (Gemma 4) / Gemma Terms of Use (Gemma 1–3)
+- Hängt von der Generation ab
+- MIT (GLM-5.2, 5.3-Flash) / GLM-5.3 License
+- Je Modell verschieden — prüfen
+- Modified MIT (K2.x) / Kimi-K3-Lizenzen (K3, K3.1-Pro)
+- Diese Tabelle dient der Orientierung, ist keine Rechtsberatung und nicht erschöpfend; Lizenzbedingungen ändern sich zwischen Modellversionen. Beispiele aus den Lizenzdateien: [Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE) verlangt von Model-as-a-Service
+- **Wenn Sie ein Modell lokal für den Eigengebrauch ausführen — Chatten, Coding-Unterstützung, Schreiben, Experimentieren —, ändert der Unterschied zwischen Open Weight und Open Source fast nie etwas an dem, was Sie tatsächlich tun können.** Die offenen Lizenzen in der obigen Tabelle sowie die Bedingu
+- **Relevant wird der Unterschied in dem Moment, in dem Sie etwas für andere Menschen bauen.** Wenn Sie ein kommerzielles Produkt ausliefern, eine gehostete API oder ein SaaS-Angebot auf Basis des Modells anbieten, die Gewichte weiterverbreiten (einschließlich einer fein-getunten Ableitung) oder sich 
+- Nach der Lizenz: DeepSeek V4, gpt-oss, Phi und Gemma 4 nutzen MIT oder Apache 2.0, ebenso viele Checkpoints von Qwen, Mistral und GLM. Nach dem strengeren Maßstab, auch Trainingscode und -daten zu veröffentlichen, ist OLMo von Ai2 das klarste Beispiel in diesem Artikel.
+- Ist Gemma Open Source oder Open Weight?
+- Das hängt von der Generation ab. Gemma 4 erscheint unter Apache 2.0, einer OSI-genehmigten Lizenz. Gemma 1–3 werden unter den Gemma Terms of Use mit Prohibited Use Policy vertrieben und sind damit Open Weight. Prüfen Sie in jedem Fall die Modellkarte der konkreten Datei.
+- Meist nicht. Die Lizenzen in diesem Artikel erlauben in der Regel die private, lokale Nutzung. Eine Ausnahme: Die multimodalen Llama-4-Modelle werden Privatpersonen mit Wohnsitz in der EU nicht lizenziert. Wichtiger wird die Lizenz, sobald Sie ein Produkt bauen, Gewichte weitergeben oder eine Schwel
+- Ist Open Weight oder Open Source dasselbe wie ein offener Standard?
+- Nein. Ein offener Standard ist eine veröffentlichte Spezifikation, etwa ein Dateiformat oder Protokoll, die jeder umsetzen darf ([OSI Open Standards Requirement](https://opensource.org/osr)). Open Source betrifft die Lizenz, Open Weight die herunterladbaren Parameter. Ein Modell kann ein offen dokum
+- Sind Open-Weight-Modelle kostenlos?
+- Der Download der Gewichte kostet meist nichts, aber Sie zahlen Hardware und Strom oder pro Token, wenn ein Anbieter das Modell hostet. Kostenlos herunterladbar heißt nicht bedingungsfrei: Manche Lizenzen verlangen oberhalb einer Umsatzschwelle oder für Model-as-a-Service-Geschäfte eine gesonderte ko
+- Bleiben meine Daten privat, wenn ich ein Open-Weight-Modell ausführe?
+- Läuft das Modell auf Ihrem eigenen Rechner, werden Ihre Prompts dort verarbeitet und nicht an die API eines Modellanbieters gesendet. Die Anwendung darum kann trotzdem Online-Funktionen oder Telemetrie haben, und eine gehostete Open-Weight-API erhält Ihre Prompts wie jeder andere Cloud-Dienst.
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **« Open weight » signifie que les paramètres entraînés d\'un modèle sont téléchargeables et exécutables, sans promesse sur la licence ; « open source », appliqué aux licences, désigne une licence approuvée par l\'Open Source Initiative (OSI), comme Apache 2.0 ou MIT. Llama et Gemma 1 à 3 utilisent 
+- Un modèle open weight a des paramètres téléchargeables et exécutables, mais sa licence peut ajouter des conditions, et le code et les données d\'entraînement ne sont généralement pas publiés. Une licence open source au sens de l\'OSI, comme Apache 2.0 ou MIT, n\'impose aucune restriction d\'échelle 
+- Llama (Meta) et Gemma 1 à 3 (Google) sont open weight sous conditions propres ; Gemma 4 est sous Apache 2.0
+- DeepSeek V4, gpt-oss et Phi : MIT ou Apache 2.0 ; Qwen, Mistral, GLM, Kimi et Muse : selon le modèle
+- Fermé, open weight ou Open Source AI
+- #closed-open-weight-open-source
+- Llama (Meta) et Gemma 1 à 3 (Google) sont open weight sans licence approuvée par l\'OSI ; Google a publié Gemma 4 sous Apache 2.0.
+- DeepSeek V4, gpt-oss et Phi sont sous MIT ou Apache 2.0. Qwen, Mistral, GLM et Kimi ont aussi des checkpoints sous conditions propres : vérifiez le vôtre.
+- En pratique, la plupart des versions open weight sont distribuées avec une licence personnalisée rédigée par l\'éditeur plutôt qu\'une licence open source standard. La Llama Community License de Meta et les Gemma Terms of Use de Google sont les deux exemples les plus courants dans les comparatifs de
+- **Un modèle n\'est « open source » au sens strict que si sa licence est approuvée par l\'Open Source Initiative (OSI) — l\'organisation qui maintient l\'[Open Source Definition](https://opensource.org/osd).** Cette définition interdit spécifiquement les licences qui discriminent selon le champ d\'ac
+- Une nuance à connaître : l\'Open Source Initiative a aussi publié une [Open Source AI Definition](https://opensource.org/ai) distincte, qui va plus loin qu\'une licence de code permissive et demande une réelle transparence sur les données d\'entraînement et le processus d\'entraînement lui-même — pa
+- closed-open-weight-open-source
+- Fermé, open weight et Open Source AI : ce que vous recevez diffère
+- **Le plus rapide pour les distinguer est de vérifier quels éléments le développeur fournit réellement.** La dernière colonne suit la [définition Open Source AI 1.0 de l\'OSI](https://opensource.org/ai/open-source-ai-definition).
+- Code d\'entraînement et d\'inférence
+- Souvent l\'inférence seule
+- Informations sur les données
+- Conditions d\'utilisation
+- **L\'ouverture limitée aux poids et les versions entièrement ouvertes ne sont pas la même chose, et l\'écart entre les deux porte généralement sur les données et le code d\'entraînement, pas sur le texte de licence.** Plusieurs familles du tableau comparatif ci-dessous sont open source au sens de la
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Varie selon le modèle — à vérifier
+- Apache 2.0 (ex. Qwen4-35B-A3B) / propre (ex. Qwen3.8-Max)
+- Varie selon le modèle — à vérifier
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License (Large 4)
+- Varie selon le modèle — à vérifier
+- Apache 2.0 (Gemma 4) / Gemma Terms of Use (Gemma 1–3)
+- MIT (GLM-5.2, 5.3-Flash) / GLM-5.3 License
+- Varie selon le modèle — à vérifier
+- Modified MIT (K2.x) / licences Kimi K3 (K3, K3.1-Pro)
+- Conditions supplémentaires
+- Ce tableau sert de repère ; il n\'est ni un avis juridique ni exhaustif, et les conditions changent d\'une version à l\'autre. Exemples tirés des fichiers de licence : [Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE) impose une licence commerciale distinc
+- **Si vous exécutez un modèle localement pour votre usage personnel — discuter, obtenir de l\'aide au code, écrire, expérimenter — la distinction entre open weight et open source ne change presque jamais ce que vous pouvez réellement faire.** Les licences ouvertes du tableau ci-dessus, ainsi que les 
+- **La distinction commence à compter dès l\'instant où vous construisez quelque chose pour d\'autres personnes.** Si vous livrez un produit commercial, proposez une API hébergée ou un SaaS basé sur le modèle, redistribuez les poids (y compris une version affinée), ou approchez un seuil d\'échelle déf
+- Selon la licence : DeepSeek V4, gpt-oss, Phi et Gemma 4 utilisent MIT ou Apache 2.0, comme de nombreux checkpoints Qwen, Mistral et GLM. Selon le critère plus strict de publier aussi le code et les données d\'entraînement, OLMo d\'Ai2 est l\'exemple le plus net de cet article.
+- Gemma est-il open source ou open weight ?
+- Cela dépend de la génération. Gemma 4 est publié sous Apache 2.0, une licence approuvée par l\'OSI. Gemma 1 à 3 sont distribués sous les Gemma Terms of Use avec une Prohibited Use Policy, ce qui en fait des modèles open weight. Dans les deux cas, vérifiez la fiche du fichier exact.
+- La licence compte-t-elle si j\'exécute un modèle en local pour moi seul ?
+- En général non. Les licences de cet article permettent pour l\'essentiel un usage personnel et local. Une exception : les modèles multimodaux Llama 4 ne sont pas concédés aux particuliers domiciliés dans l\'UE. La licence compte davantage dès que vous créez un produit, redistribuez les poids ou fran
+- Open weight ou open source, est-ce la même chose qu\'une norme ouverte ?
+- Non. Une norme ouverte est une spécification publiée, par exemple un format de fichier ou un protocole, que chacun peut implémenter ([exigence de l\'OSI sur les standards ouverts](https://opensource.org/osr)). L\'open source concerne la licence, l\'open weight les paramètres téléchargeables. Un modè
+- Les modèles open weight sont-ils gratuits ?
+- Le téléchargement des poids est généralement gratuit, mais vous payez le matériel et l\'électricité, ou chaque token si un fournisseur héberge le modèle. Gratuit à télécharger ne veut pas dire sans conditions : certaines licences exigent une licence commerciale distincte au-delà d\'un seuil de reven
+- Mes données restent-elles privées avec un modèle open weight ?
+- Si le modèle tourne sur votre propre machine, vos prompts y sont traités au lieu d\'être envoyés à l\'API d\'un éditeur de modèles. L\'application autour du modèle peut néanmoins avoir des fonctions en ligne ou de la télémétrie, et une API open weight hébergée reçoit vos prompts comme tout service c
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **«Open weight» significa que los parámetros entrenados de un modelo se pueden descargar y ejecutar, sin promesa sobre la licencia; «open source», aplicado a licencias, es una licencia aprobada por la Open Source Initiative (OSI), como Apache 2.0 o MIT. Llama y Gemma 1–3 usan condiciones propias. De
+- Un modelo open weight tiene parámetros descargables y ejecutables, pero su licencia puede añadir condiciones y el código y los datos de entrenamiento no suelen publicarse. Una licencia open source en el sentido de la OSI, como Apache 2.0 o MIT, no restringe la escala ni el ámbito de uso. Llama y Gem
+- Llama (Meta) y Gemma 1–3 (Google) son open weight con condiciones propias; Gemma 4 usa Apache 2.0
+- DeepSeek V4, gpt-oss y Phi usan MIT o Apache 2.0; Qwen, Mistral, GLM, Kimi y Muse varían según el modelo
+- Cerrado, open weight u Open Source AI
+- #closed-open-weight-open-source
+- Llama (Meta) y Gemma 1–3 (Google) son open weight sin licencia aprobada por la OSI; Google publicó Gemma 4 con Apache 2.0.
+- DeepSeek V4, gpt-oss y Phi usan MIT o Apache 2.0. Qwen, Mistral, GLM y Kimi también tienen checkpoints con condiciones propias: verifica el concreto.
+- En la práctica, la mayoría de las versiones open weight se distribuyen con una licencia propia redactada por el proveedor en lugar de una licencia open source estándar. La Llama Community License de Meta y las Gemma Terms of Use de Google son los dos ejemplos más comunes en las comparativas de model
+- **Un modelo es "open source" en sentido estricto solo si su licencia está aprobada por la Open Source Initiative (OSI) —la organización que mantiene la [Open Source Definition](https://opensource.org/osd).** Esa definición prohíbe específicamente las licencias que discriminan por ámbito de actividad
+- Una salvedad que conviene conocer: la Open Source Initiative también ha publicado una [Open Source AI Definition](https://opensource.org/ai) aparte, que va más allá de una licencia de código permisiva y pide transparencia real sobre los datos de entrenamiento y el propio proceso de entrenamiento —no
+- closed-open-weight-open-source
+- Cerrado, open weight y Open Source AI se distinguen por lo que recibe
+- **La forma más rápida de distinguirlos es comprobar qué elementos entrega realmente el desarrollador.** La última columna sigue la [definición Open Source AI 1.0 de la OSI](https://opensource.org/ai/open-source-ai-definition).
+- Código de entrenamiento e inferencia
+- Código completo obligatorio
+- Información sobre los datos
+- **La apertura limitada a los pesos y las versiones totalmente abiertas no son lo mismo, y la diferencia entre ambas suele estar en los datos y el código de entrenamiento, no en el texto de la licencia.** Varias familias de la tabla comparativa de abajo son open source en el sentido de la licencia —l
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Varía según el modelo: verificar
+- Apache 2.0 (p. ej. Qwen4-35B-A3B) / propia (p. ej. Qwen3.8-Max)
+- Varía según el modelo: verificar
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License (Large 4)
+- Varía según el modelo: verificar
+- Apache 2.0 (Gemma 4) / Gemma Terms of Use (Gemma 1–3)
+- MIT (GLM-5.2, 5.3-Flash) / GLM-5.3 License
+- Varía según el modelo: verificar
+- Modified MIT (K2.x) / licencias Kimi K3 (K3, K3.1-Pro)
+- Esta tabla es orientativa; no es asesoramiento legal ni exhaustiva, y las condiciones cambian entre versiones. Ejemplos de los archivos de licencia: [Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE) exige una licencia comercial aparte a los negocios de Mod
+- **Si ejecuta un modelo localmente para uso propio —chatear, asistencia de código, escribir, experimentar—, la distinción entre open weight y open source casi nunca cambia lo que realmente puede hacer.** Las licencias abiertas de la tabla de arriba y las condiciones de Llama 4 y Gemma permiten en gen
+- **La distinción empieza a importar en el momento en que construye algo para otras personas.** Si va a lanzar un producto comercial, ofrecer una API alojada o un SaaS basado en el modelo, redistribuir los pesos (incluido un derivado ajustado), o acercarse a un umbral de escala definido por una licenc
+- Según la licencia: DeepSeek V4, gpt-oss, Phi y Gemma 4 usan MIT o Apache 2.0, igual que muchos checkpoints de Qwen, Mistral y GLM. Con el criterio más estricto de publicar además código y datos de entrenamiento, OLMo de Ai2 es el ejemplo más claro de este artículo.
+- ¿Gemma es open source u open weight?
+- Depende de la generación. Gemma 4 se publica con Apache 2.0, una licencia aprobada por la OSI. Gemma 1–3 se distribuyen con las Gemma Terms of Use y una Prohibited Use Policy, por lo que son open weight. En ambos casos, revisa la ficha del archivo exacto.
+- ¿Importa la licencia si solo ejecuto el modelo en local para mí?
+- Normalmente no. Las licencias de este artículo permiten en general el uso personal y local. Una excepción: los modelos multimodales Llama 4 no se licencian a particulares domiciliados en la UE. La licencia pesa más cuando crea un producto, redistribuye pesos o supera un umbral.
+- ¿Open weight u open source es lo mismo que un estándar abierto?
+- No. Un estándar abierto es una especificación publicada, como un formato de archivo o un protocolo, que cualquiera puede implementar ([requisito de la OSI sobre estándares abiertos](https://opensource.org/osr)). El open source se refiere a la licencia y el open weight a los parámetros descargables. 
+- ¿Son gratis los modelos open weight?
+- Descargar los pesos no suele costar nada, pero paga hardware y electricidad, o por token si un proveedor aloja el modelo. Que la descarga sea gratuita no significa que no haya condiciones: algunas licencias exigen una licencia comercial aparte por encima de un umbral de ingresos o para Model-as-a-Se
+- ¿Mis datos quedan privados al ejecutar un modelo open weight?
+- Si el modelo se ejecuta en su propio equipo, sus prompts se procesan ahí en lugar de enviarse a la API de un proveedor de modelos. La aplicación que lo rodea puede tener funciones en línea o telemetría, y una API open weight alojada recibe sus prompts como cualquier servicio en la nube.
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **"Open weight" significa que os parâmetros treinados de um modelo podem ser baixados e executados, sem promessa sobre a licença; "open source", aplicado a licenças, é uma licença aprovada pela Open Source Initiative (OSI), como Apache 2.0 ou MIT. Llama e Gemma 1–3 usam termos próprios. DeepSeek V4,
+- Um modelo open weight tem parâmetros que podem ser baixados e executados, mas a licença pode impor condições, e o código e os dados de treinamento geralmente não são publicados. Uma licença open source no sentido da OSI, como Apache 2.0 ou MIT, não restringe escala nem área de uso. Llama e Gemma 1–3
+- Llama (Meta) e Gemma 1–3 (Google) são open weight com termos próprios; o Gemma 4 usa Apache 2.0
+- DeepSeek V4, gpt-oss e Phi usam MIT ou Apache 2.0; Qwen, Mistral, GLM, Kimi e Muse variam por modelo
+- Fechado, open weight ou Open Source AI
+- #closed-open-weight-open-source
+- Llama (Meta) e Gemma 1–3 (Google) são open weight sem licença aprovada pela OSI; o Google lançou o Gemma 4 sob Apache 2.0.
+- DeepSeek V4, gpt-oss e Phi usam MIT ou Apache 2.0. Qwen, Mistral, GLM e Kimi também têm checkpoints com termos próprios: verifique o específico.
+- Na prática, a maioria dos lançamentos open weight vem com uma licença própria, escrita pelo fornecedor, em vez de uma licença open source padrão. A Llama Community License da Meta e os Gemma Terms of Use do Google são os dois exemplos mais comuns nas comparações de modelos deste site: ambos permitem
+- **Um modelo só é "open source" em sentido estrito se sua licença for aprovada pela Open Source Initiative (OSI) — a organização que mantém a [Open Source Definition](https://opensource.org/osd).** Essa definição proíbe especificamente licenças que discriminam por campo de atuação (por exemplo, "livr
+- Uma ressalva importante: a Open Source Initiative também publicou uma [Open Source AI Definition](https://opensource.org/ai) separada, que vai além de uma licença de código permissiva e pede transparência real sobre os dados de treinamento e o próprio processo de treinamento — não apenas um texto de
+- closed-open-weight-open-source
+- Fechado, open weight e Open Source AI diferem no que você recebe
+- **O jeito mais rápido de distinguir os três é conferir o que o desenvolvedor realmente entrega.** A última coluna segue a [definição Open Source AI 1.0 da OSI](https://opensource.org/ai/open-source-ai-definition).
+- Código de treinamento e inferência
+- Muitas vezes só inferência
+- Código completo obrigatório
+- Informações sobre os dados
+- **Abertura restrita aos pesos e lançamentos totalmente abertos não são a mesma coisa, e a diferença entre eles geralmente está nos dados e no código de treinamento, não no texto da licença.** Várias famílias na tabela comparativa abaixo é open source no sentido da licença — os pesos são distribuídos
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Varia por modelo — verifique
+- Apache 2.0 (ex.: Qwen4-35B-A3B) / própria (ex.: Qwen3.8-Max)
+- Varia por modelo — verifique
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License (Large 4)
+- Varia por modelo — verifique
+- Apache 2.0 (Gemma 4) / Gemma Terms of Use (Gemma 1–3)
+- MIT (GLM-5.2, 5.3-Flash) / GLM-5.3 License
+- Varia por modelo — verifique
+- Modified MIT (K2.x) / licenças Kimi K3 (K3, K3.1-Pro)
+- Esta tabela serve de orientação; não é aconselhamento jurídico nem é exaustiva, e os termos mudam entre versões. Exemplos dos arquivos de licença: [Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE) exige uma licença comercial separada de negócios de Model-a
+- **Se você está executando um modelo localmente para uso próprio — conversar, apoio à programação, escrever, experimentar —, a distinção entre open weight e open source quase nunca muda o que você realmente pode fazer.** As licenças abertas da tabela acima e os termos do Llama 4 e do Gemma em geral p
+- **A distinção começa a importar no momento em que você constrói algo para outras pessoas.** Se você está lançando um produto comercial, oferecendo uma API hospedada ou um SaaS construído sobre o modelo, redistribuindo os pesos (incluindo um derivado com fine-tuning), ou se aproximando de um limiar d
+- Pela licença: DeepSeek V4, gpt-oss, Phi e Gemma 4 usam MIT ou Apache 2.0, assim como muitos checkpoints de Qwen, Mistral e GLM. Pelo critério mais rigoroso de publicar também código e dados de treinamento, o OLMo da Ai2 é o exemplo mais claro deste artigo.
+- O Gemma é open source ou open weight?
+- Depende da geração. O Gemma 4 é lançado sob Apache 2.0, uma licença aprovada pela OSI. Gemma 1–3 são distribuídos sob os Gemma Terms of Use com uma Prohibited Use Policy, o que os torna open weight. Nos dois casos, confira o model card do arquivo exato.
+- A licença importa se eu só rodo o modelo localmente para mim?
+- Geralmente não. As licenças deste artigo em geral permitem uso pessoal e local. Uma exceção: os modelos multimodais Llama 4 não são licenciados a pessoas domiciliadas na UE. A licença pesa mais quando você cria um produto, redistribui pesos ou ultrapassa um limite.
+- Open weight ou open source é o mesmo que um padrão aberto?
+- Não. Um padrão aberto é uma especificação publicada, como um formato de arquivo ou protocolo, que qualquer pessoa pode implementar ([requisito da OSI para padrões abertos](https://opensource.org/osr)). Open source trata da licença; open weight, dos parâmetros que podem ser baixados. Um modelo pode u
+- Modelos open weight são gratuitos?
+- Baixar os pesos geralmente não custa nada, mas você paga hardware e energia, ou por token se um provedor hospedar o modelo. Download gratuito não significa ausência de condições: algumas licenças exigem uma licença comercial separada acima de um patamar de receita ou para Model-as-a-Service.
+- Meus dados ficam privados ao rodar um modelo open weight?
+- Se o modelo roda no seu próprio computador, seus prompts são processados ali em vez de enviados à API de um fornecedor de modelos. O aplicativo em volta ainda pode ter recursos online ou telemetria, e uma API open weight hospedada recebe seus prompts como qualquer serviço em nuvem.
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **«مفتوح الأوزان» يعني أن معاملات النموذج المدرَّبة قابلة للتنزيل والتشغيل، دون أي وعد بشأن الترخيص؛ و«مفتوح المصدر» بالنسبة للتراخيص يعني ترخيصًا معتمدًا من مبادرة المصدر المفتوح (OSI) مثل Apache 2.0 أو MIT. يستخدم Llama وGemma 1–3 شروطًا خاصة. ويصدر DeepSeek V4 وgpt-oss وPhi وGemma 4 بترخيص MIT أو
+- للنموذج مفتوح الأوزان معاملات قابلة للتنزيل والتشغيل، لكن ترخيصه قد يضيف شروطًا، ولا يُنشر كود التدريب وبياناته عادةً. أما الترخيص مفتوح المصدر بمعنى OSI، مثل Apache 2.0 أو MIT، فلا يقيّد حجم الاستخدام ولا مجاله. يستخدم Llama وGemma 1–3 شروطًا خاصة؛ ويستخدم Gemma 4 وDeepSeek V4 وgpt-oss وPhi ترخيص A
+- Llama (من Meta) وGemma 1–3 (من Google) مفتوحة الأوزان بشروط خاصة؛ أما Gemma 4 فبترخيص Apache 2.0
+- DeepSeek V4 وgpt-oss وPhi بترخيص MIT أو Apache 2.0؛ وتختلف Qwen وMistral وGLM وKimi وMuse بحسب النموذج
+- مغلق أم مفتوح الأوزان أم مفتوح المصدر
+- #closed-open-weight-open-source
+- Llama (من Meta) وGemma 1–3 (من Google) مفتوحة الأوزان دون ترخيص معتمد من OSI؛ وقد أصدرت Google نموذج Gemma 4 بترخيص Apache 2.0.
+- يصدر DeepSeek V4 وgpt-oss وPhi بترخيص MIT أو Apache 2.0. ولدى Qwen وMistral وGLM وKimi أيضًا نقاط تفتيش بشروط خاصة، فتحقق من المحددة.
+- عمليًا، تصدر معظم إصدارات الأوزان المفتوحة بترخيص مخصص كتبه المزوِّد بدلًا من ترخيص مصدر مفتوح قياسي. رخصة Llama Community License من Meta وشروط استخدام Gemma من Google هما المثالان الأكثر شيوعًا في مقارنات النماذج على هذا الموقع: كلاهما يسمح بتنزيل الأوزان وتشغيلها، وكلاهما يسمح بالاستخدام التجاري 
+- **النموذج "مفتوح المصدر" بالمعنى الصارم فقط إذا كان ترخيصه معتمدًا من منظمة Open Source Initiative (OSI) — المنظمة التي تحافظ على [تعريف المصدر المفتوح](https://opensource.org/osd).** يحظر هذا التعريف تحديدًا التراخيص التي تميّز بحسب مجال النشاط (مثل "حر للبحث، وليس للاستخدام التجاري") أو بحسب فئات 
+- تنبيه يستحق المعرفة: نشرت منظمة Open Source Initiative أيضًا [تعريف الذكاء الاصطناعي مفتوح المصدر](https://opensource.org/ai) المنفصل، الذي يذهب أبعد من ترخيص كود متساهل ويطلب شفافية حقيقية حول بيانات التدريب وعملية التدريب نفسها — لا مجرد نص ترخيص على الأوزان. لا يكاد أي نموذج في هذه المقارنة يستوف
+- closed-open-weight-open-source
+- المغلق ومفتوح الأوزان والذكاء الاصطناعي مفتوح المصدر تختلف فيما تحصل عليه
+- **أسرع طريقة للتمييز بينها هي التحقق مما يسلّمه المطوّر فعليًا.** العمود الأخير يتبع [تعريف OSI للذكاء الاصطناعي مفتوح المصدر 1.0](https://opensource.org/ai/open-source-ai-definition).
+- **الانفتاح المقتصر على الأوزان والإصدارات المفتوحة بالكامل ليسا الشيء نفسه، والفجوة بينهما عادةً هي بيانات وكود التدريب، لا نص الترخيص.** عدة عائلات في جدول المقارنة أدناه مفتوحة المصدر بمعنى الترخيص — الأوزان تصدر تحت Apache 2.0 أو MIT — لكن مجموعة البيانات التي دُرِّبت عليها، ومزيج البيانات الدقيق
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Apache 2.0 (مثل Qwen4-35B-A3B) / خاص (مثل Qwen3.8-Max)
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License (Large 4)
+- Apache 2.0 (Gemma 4) / Gemma Terms of Use (Gemma 1–3)
+- ترخيص مفتوح المصدر (للأوزان فقط)
+- MIT (GLM-5.2, 5.3-Flash) / GLM-5.3 License
+- ترخيص مفتوح المصدر (للأوزان فقط)
+- Modified MIT (K2.x) / تراخيص Kimi K3 (K3, K3.1-Pro)
+- ترخيص مفتوح المصدر (للأوزان فقط)
+- مفتوح بالكامل — الأوزان والكود والبيانات
+- هذا الجدول للإرشاد فقط، وليس استشارة قانونية ولا شاملًا، وتتغير الشروط بين الإصدارات. أمثلة من ملفات الترخيص: يشترط [Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE) ترخيصًا تجاريًا منفصلًا على أعمال Model-as-a-Service؛ ويفعل ذلك [Qwen3.8-Max](https://hugg
+- **إذا كنت تشغّل نموذجًا محليًا لاستخدامك الشخصي — الدردشة، المساعدة في الكود، الكتابة، التجريب — فإن الفرق بين الأوزان المفتوحة والمصدر المفتوح نادرًا ما يغيّر ما يمكنك فعله فعليًا.** تسمح التراخيص المفتوحة في الجدول أعلاه، وكذلك شروط Llama 4 وGemma، عمومًا بالاستخدام الشخصي المحلي. نزّله، وشغّله عب
+- **يبدأ الفرق بالأهمية بمجرد أن تبني شيئًا لأشخاص آخرين.** إذا كنت تطلق منتجًا تجاريًا، أو تقدّم واجهة برمجة تطبيقات مستضافة أو خدمة SaaS مبنية على النموذج، أو تعيد توزيع الأوزان (بما في ذلك نسخة مُعدَّلة بالضبط الدقيق)، أو تقترب من حد النطاق الذي يحدده الترخيص (مثل سقف المستخدمين النشطين شهريًا لدى 
+- أي نماذج LLM المحلية مفتوحة المصدر فعلًا؟
+- من حيث الترخيص: يستخدم DeepSeek V4 وgpt-oss وPhi وGemma 4 ترخيص MIT أو Apache 2.0، وكذلك كثير من نقاط تفتيش Qwen وMistral وGLM. ووفق المعيار الأشد، أي نشر كود التدريب وبياناته أيضًا، فإن OLMo من Ai2 هو المثال الأوضح في هذا المقال.
+- هل Gemma مفتوح المصدر أم مفتوح الأوزان؟
+- يعتمد ذلك على الجيل. يصدر Gemma 4 بترخيص Apache 2.0 المعتمد من OSI. أما Gemma 1–3 فتوزَّع بموجب Gemma Terms of Use مع Prohibited Use Policy، ما يجعلها مفتوحة الأوزان. وفي الحالتين تحقق من بطاقة الملف المحدد.
+- هل يهم ترخيص النموذج إذا كنت أشغّله محليًا لنفسي فقط؟
+- غالبًا لا. تسمح التراخيص في هذا المقال عمومًا بالاستخدام الشخصي المحلي. استثناء واحد: نماذج Llama 4 متعددة الوسائط غير مرخَّصة للأفراد المقيمين في الاتحاد الأوروبي. وتزداد أهمية الترخيص عند بناء منتج أو إعادة توزيع الأوزان أو تجاوز حد معين.
+- هل مفتوح الأوزان أو مفتوح المصدر هو نفسه المعيار المفتوح؟
+- لا. المعيار المفتوح مواصفة منشورة، كصيغة ملف أو بروتوكول، يمكن لأي شخص تنفيذها ([متطلبات OSI للمعايير المفتوحة](https://opensource.org/osr)). المصدر المفتوح يتعلق بالترخيص، والأوزان المفتوحة تتعلق بمعاملات قابلة للتنزيل. قد يستخدم نموذج صيغة موثَّقة علنًا مثل [GGUF](https://github.com/ggml-org/ggml/
+- هل النماذج مفتوحة الأوزان مجانية؟
+- تنزيل الأوزان لا يكلف شيئًا عادةً، لكنك تدفع ثمن العتاد والكهرباء، أو لكل token إذا استضاف مزوّد النموذج. مجانية التنزيل لا تعني غياب الشروط: تشترط بعض التراخيص ترخيصًا تجاريًا منفصلًا فوق حد إيرادات أو لأعمال Model-as-a-Service.
+- هل تبقى بياناتي خاصة عند تشغيل نموذج مفتوح الأوزان؟
+- إذا كان النموذج يعمل على جهازك، تُعالَج طلباتك فيه بدلًا من إرسالها إلى واجهة API لدى مزوّد النموذج. لكن التطبيق المحيط بالنموذج قد يتضمن ميزات عبر الإنترنت أو قياسًا عن بُعد، وواجهة API المستضافة تستقبل طلباتك مثل أي خدمة سحابية.
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **「オープンウェイト」は学習済みパラメータをダウンロードして実行できることを指し、ライセンスについては何も約束しない。ライセンスの意味での「オープンソース」は、Apache 2.0やMITのようにOpen Source Initiative(OSI)が承認したライセンスを指す。LlamaとGemma 1〜3は独自の条件を使う。DeepSeek V4、gpt-oss、Phi、Gemma 4はMITまたはApache 2.0で公開され、Qwen、Mistral、GLM、Kimi、MetaのMuseはチェックポイントごとにライセンスが異なる。OSIのオープンソースAI定義はライセンス以上のもの、つ
+- オープンウェイトモデルはパラメータをダウンロードして実行できますが、ライセンスに条件が付く場合があり、学習コードや学習データは通常公開されません。Apache 2.0やMITのようなOSIの意味でのオープンソースライセンスには、利用規模や利用分野の制限がありません。LlamaとGemma 1〜3は独自条件、Gemma 4、DeepSeek V4、gpt-oss、PhiはApache 2.0またはMITで、他のいくつかのファミリーはチェックポイントごとに異なります。
+- Llama(Meta)とGemma 1〜3(Google)は独自条件のオープンウェイト。Gemma 4はApache 2.0
+- DeepSeek V4、gpt-oss、PhiはMITかApache 2.0。Qwen、Mistral、GLM、Kimi、Museはモデルごとに異なる
+- #closed-open-weight-open-source
+- Llama(Meta)とGemma 1〜3(Google)はオープンウェイトだがOSI承認ライセンスではない。GoogleはGemma 4をApache 2.0で公開した。
+- DeepSeek V4、gpt-oss、PhiはMITまたはApache 2.0。Qwen、Mistral、GLM、Kimiには独自条件のチェックポイントもあるため、個別に確認すること。
+- 実際には、ほとんどのオープンウェイトのリリースは、標準的なオープンソースライセンスではなく、提供元が独自に作成したライセンスとともに配布される。MetaのLlama Community LicenseとGoogleのGemma利用規約は、本サイトのモデル比較で最もよく見られる2つの例だ。両方とも重みのダウンロードと実行を許可し、ほとんどの組織に商用利用を許可しているが、標準的なオープンソースライセンスにはない条件を付している — Llamaは利用規模の閾値(月間アクティブユーザー数の上限。これを超えると別途契約が必要)、Gemmaは独自の利用規約に加えて行動に基づく禁止事項ポリシーを課している
+- **モデルが厳密な意味で「オープンソース」と言えるのは、そのライセンスがOpen Source Initiative(OSI)によって承認されている場合のみだ — OSIは[オープンソースの定義](https://opensource.org/osd)を維持する組織である。** この定義は、活動分野による差別(例:「研究のみ無料、商用利用不可」)や特定の人々のグループに対する差別を行うライセンスを明確に禁じており、また利用者の事業規模に紐づく制限も禁じている。月間アクティブユーザー数の閾値のような利用ベースの上限は、重み自体が自由にダウンロード可能であっても、この基準を満たさない — これこそ
+- 知っておくべき注意点として、Open Source Initiativeは別途[オープンソースAIの定義](https://opensource.org/ai)も公開しており、これは寛容なコードライセンスにとどまらず、重みに関するライセンス条文だけでなく、学習データや学習プロセス自体についての実質的な透明性を求めている。この比較に挙げたモデルのうち、この、より高いハードルを満たすものはほとんどない。以下で扱うOLMoが、ここに挙げたファミリーの中では最も近い。この区別は本記事が詳しく扱う範囲を超えるが、ある提供元がモデルを「オープンソースAI」として宣伝しており、その主張が実際に何に基づいてい
+- closed-open-weight-open-source
+- クローズド、オープンウェイト、オープンソースAIは受け取れるものが違う
+- **3つを見分ける近道は、開発元が実際に何を提供しているかを確認することだ。**最後の列は[OSIのオープンソースAI定義1.0](https://opensource.org/ai/open-source-ai-definition)に基づく。
+- **重みのみのオープン性と、完全にオープンなリリースは同じではなく、その間のギャップは通常、ライセンス文言ではなく学習データとコードにある。** 下の比較表にあるいくつかのファミリーはライセンスの意味でオープンソースであり — 重みはApache 2.0またはMITの下で配布されている — が、学習に使われたデータセット、正確なデータの組み合わせ、学習パイプライン自体は非公開のままだ。Allen Institute for AIの[OLMo](https://allenai.org/olmo)は、このリストの中で、さらに踏み込んだモデルの最も明確な例である:重みとともに学習コードと相当量の学習
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Apache 2.0(例: Qwen4-35B-A3B)/独自(例: Qwen3.8-Max)
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License(Large 4)
+- Apache 2.0(Gemma 4)/Gemma利用規約(Gemma 1〜3)
+- MIT(GLM-5.2、5.3-Flash)/GLM-5.3 License
+- Modified MIT(K2.x)/Kimi K3系ライセンス(K3、K3.1-Pro)
+- この表は目安であり、法的助言でも網羅的なものでもありません。条件はバージョン間で変わります。ライセンスファイルの例:[Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE)はModel-as-a-Service事業者に別途の商用ライセンスを求める。[Qwen3.8-Max](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)は、直近12か月の収益が5,000万米ドルを超えるModel-as
+- **チャット、コーディング支援、執筆、実験など、モデルを自分だけのためにローカルで実行している場合、オープンウェイトとオープンソースの区別が実際の行動を変えることはほとんどない。** 上の表にあるオープンライセンス、およびLlama 4とGemmaの条件は、一般に個人のローカル利用を認めている。ダウンロードし、Ollamaやllama.cppで実行し、自分のマシン上で自分の目的のためにファインチューニングする限り、「オープンウェイト」と「オープンソース」の実際的な違いはほぼゼロだ。確認すべき例外が一つある。[Llama 4の利用規定](https://github.com/meta-llama
+- **この区別が重要になり始めるのは、他の人々のために何かを作り始めた瞬間からだ。** 商用製品を出荷する、モデルを基にしたホスト型APIやSaaSを提供する、重み(ファインチューニングした派生モデルを含む)を再配布する、あるいはライセンスが定める規模の閾値(Llamaの月間アクティブユーザー数の上限やMistralの収益上限付きチェックポイントなど)に近づく場合、ライセンスのカテゴリが次に何を確認すべきかを示してくれる:Apache 2.0やMITのようなOSI承認ライセンスには通常このような落とし穴はない。LlamaやGemma 1–3のようなオープンウェイトライセンスにはある可能性がある。
+- 本当にオープンソースのローカルLLMはどれですか？
+- ライセンスで見ると、DeepSeek V4、gpt-oss、Phi、Gemma 4はMITまたはApache 2.0で、Qwen、Mistral、GLMの多くのチェックポイントも同様です。学習コードと学習データの公開というより厳しい基準では、この記事で最も明確な例はAi2のOLMoです。
+- Gemmaはオープンソースですか、オープンウェイトですか？
+- 世代によります。Gemma 4はOSI承認ライセンスであるApache 2.0で公開されています。Gemma 1〜3はGemma利用規約と禁止事項ポリシーの下で配布されるため、オープンウェイトです。いずれの場合も、使うファイルのモデルカードを確認してください。
+- 自分だけでローカル実行する場合も、ライセンスは関係しますか？
+- 通常はほとんど関係しません。この記事のライセンスは一般に個人のローカル利用を認めています。例外として、Llama 4のマルチモーダルモデルはEU居住の個人にはライセンスされません。製品開発、重みの再配布、閾値の超過ではライセンスの重要性が増します。
+- オープンウェイトやオープンソースは、オープンスタンダードと同じですか？
+- いいえ。オープンスタンダードは、ファイル形式やプロトコルのように誰でも実装できる公開仕様です([OSIのオープンスタンダード要件](https://opensource.org/osr))。オープンソースはライセンス、オープンウェイトはダウンロード可能なパラメータに関する言葉です。[GGUF](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md)のように公開された形式を使うモデルでも、ライセンスが制限的な場合があります。
+- 重みのダウンロードは通常無料ですが、ハードウェアと電気代、または事業者がホストする場合はトークンごとの料金がかかります。無料でダウンロードできても無条件とは限りません。一定の収益を超える場合やModel-as-a-Service事業では、別途の商用ライセンスを求めるものがあります。
+- オープンウェイトモデルを使えばデータは非公開に保てますか？
+- 自分のマシンで実行すれば、プロンプトはモデル提供元のAPIに送られず、そのマシン上で処理されます。ただしモデルを囲むアプリにはオンライン機能やテレメトリがある場合があり、ホスト型のオープンウェイトAPIは他のクラウドサービスと同じくプロンプトを受け取ります。
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **"开放权重"指模型训练好的参数可以下载并运行，但对许可证不作任何承诺；就许可证而言，"开源"指经开源促进会(OSI)批准的许可证，例如Apache 2.0或MIT。Llama和Gemma 1–3使用自定义条款。DeepSeek V4、gpt-oss、Phi和Gemma 4以MIT或Apache 2.0发布，而Qwen、Mistral、GLM、Kimi和Meta的Muse则因checkpoint不同而采用不同许可证。OSI的开源AI定义要求的不只是许可证：还包括训练代码和训练数据信息。**本文解释术语，不构成法律建议——请核实你实际使用的模型文件所附的许可证。
+- 开放权重模型的参数可以下载和运行，但许可证可能附加条件，训练代码和数据通常不公开。OSI意义上的开源许可证(如Apache 2.0或MIT)不限制使用规模或使用领域。Llama和Gemma 1–3使用自定义条款；Gemma 4、DeepSeek V4、gpt-oss和Phi使用Apache 2.0或MIT；其他一些系列则因checkpoint而异。
+- Llama(Meta)和Gemma 1–3(Google)是自定义条款下的开放权重；Gemma 4采用Apache 2.0
+- DeepSeek V4、gpt-oss和Phi采用MIT或Apache 2.0；Qwen、Mistral、GLM、Kimi和Muse因模型而异
+- #closed-open-weight-open-source
+- Llama(Meta)和Gemma 1–3(Google)是开放权重，但未采用OSI批准的许可证；Google以Apache 2.0发布了Gemma 4。
+- DeepSeek V4、gpt-oss和Phi以MIT或Apache 2.0发布。Qwen、Mistral、GLM和Kimi也有采用自定义条款的checkpoint，请逐一核实。
+- 实际上，大多数开放权重的发布，采用的是由厂商自行撰写的定制许可证，而非标准的开源许可证。Meta的Llama Community License和Google的Gemma使用条款，是本网站模型对比中最常见的两个例子：两者都允许下载和运行权重，都允许大多数组织进行商业使用，也都附加了标准开源许可证不会有的条件——Llama附加了一个使用规模门槛(月活跃用户上限，超过该上限需另行签订协议)，Gemma则在其使用条款之外附加了一项基于行为的禁止使用政策。此后Google以Apache 2.0发布了Gemma 4，因此上述Gemma条款适用于更早的Gemma 1–3。
+- **只有当一个模型的许可证获得Open Source Initiative(OSI，即维护[开源定义](https://opensource.org/osd)的组织)批准时，该模型才在严格意义上属于"开源"。** 该定义明确禁止歧视特定活动领域的许可证(例如"仅限研究免费使用，不可用于商业用途")或歧视特定人群的许可证，也禁止与被许可方企业规模挂钩的限制。像月活跃用户门槛这样基于使用量的上限，即使权重本身可以自由下载，也无法通过这一测试——这正是上文所述的Llama和Gemma 1–3，尽管被广泛下载，却不符合OSI批准的开源资格的原因。
+- 值得注意的一点是：Open Source Initiative还发布了一份独立的[开源AI定义](https://opensource.org/ai)，其要求超出了宽松的代码许可证范畴，要求就训练数据和训练过程本身提供切实的透明度——而不仅仅是关于权重的许可证文本。本文对比的模型中，几乎没有一个能满足这一更高的标准；下文提到的OLMo在所列系列中最为接近。这一区别超出了本文的详细讨论范围，但如果某厂商将某模型宣传为"开源AI"，而你想核实这一说法究竟基于什么，这一点值得了解。该定义1.0版要求提供用于训练和运行系统的完整代码、参数以及训练数据的详细信息——因此仅在权重上采用Apache 2.0
+- closed-open-weight-open-source
+- **区分三者最快的方法，是看开发者实际交付了哪些内容。**最后一列依据[OSI开源AI定义1.0](https://opensource.org/ai/open-source-ai-definition)。
+- **仅权重开放与完全开放的发布并不是一回事，两者之间的差距通常在于训练数据和代码，而不是许可证文本。** 下方对比表中的若干系列在许可证意义上是开源的——权重在Apache 2.0或MIT下发布——但用于训练它们的数据集、确切的数据配比以及训练流水线本身仍是专有的。来自Allen Institute for AI的[OLMo](https://allenai.org/olmo)，是本清单中更进一步的最清晰例子：它在Apache 2.0许可下，随权重一并公开了训练代码和相当一部分训练数据。这种额外的开放层级在当前本地LLM的格局中确实很少见——在能够指出实际公开的数据集和训练代码之前，应将任何模
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Apache 2.0(如Qwen4-35B-A3B)/自定义(如Qwen3.8-Max)
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License(Large 4)
+- Apache 2.0(Gemma 4)/Gemma使用条款(Gemma 1–3)
+- MIT(GLM-5.2、5.3-Flash)/GLM-5.3 License
+- Modified MIT(K2.x)/Kimi K3系列许可证(K3、K3.1-Pro)
+- 本表仅供参考，不构成法律建议，也不详尽，条款会随版本变化。来自许可证文件的例子：[Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE)要求Model-as-a-Service业务另行取得商业许可；[Qwen3.8-Max](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)对12个月收入超过5000万美元的Model-as-a-Service或AI工作助手业务提出同样要求；[Kimi K
+- **如果你在本地运行模型仅用于自己的用途——聊天、编程辅助、写作、实验——开放权重与开源之间的区别几乎不会改变你实际能做的事情。** 上表中的开放许可证以及Llama 4和Gemma的条款，一般都允许个人本地使用。下载它，通过Ollama或llama.cpp运行它，在自己的设备上为自己的目的进行微调，此时"开放权重"和"开源"之间的实际差别接近于零。有一个例外需要核实：[Llama 4使用政策](https://github.com/meta-llama/llama-models/blob/main/models/llama4/USE_POLICY.md)不向居住在欧盟的个人或主要营业地在欧盟
+- **这一区别开始变得重要，是在你为其他人构建东西的那一刻。** 如果你要发布商业产品、提供基于该模型的托管API或SaaS服务、再分发权重(包括微调后的衍生版本)，或者接近许可证所定义的规模门槛(如Llama的月活跃用户上限或Mistral的收入封顶checkpoint)，许可证类别会告诉你接下来该检查什么：像Apache 2.0或MIT这样获OSI批准的许可证，通常没有这类陷阱；而像Llama或Gemma 1–3这样的开放权重许可证，则可能有。
+- 按许可证看：DeepSeek V4、gpt-oss、Phi和Gemma 4采用MIT或Apache 2.0，许多Qwen、Mistral和GLM的checkpoint也是如此。按更严格的标准(同时公开训练代码和数据)，Ai2的OLMo是本文中最清楚的例子。
+- 取决于代次。Gemma 4以OSI批准的Apache 2.0发布。Gemma 1–3按Gemma使用条款和禁止使用政策分发，属于开放权重。两种情况下都应查看具体文件的模型卡。
+- 通常关系不大。本文涉及的许可证一般允许个人本地使用。一个例外：Llama 4多模态模型不向居住在欧盟的个人授权。当你开发产品、再分发权重或超过某一门槛时，许可证就更重要。
+- 不是。开放标准是任何人都可以实现的公开规范，例如文件格式或协议([OSI开放标准要求](https://opensource.org/osr))。开源讲的是许可证，开放权重讲的是可下载的参数。模型即使使用[GGUF](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md)这样公开记录的格式，许可证仍可能有限制。
+- 下载权重通常不收费，但你需要承担硬件和电费，或在由服务商托管时按token付费。免费下载不代表没有条件：有些许可证要求超过一定收入门槛或从事Model-as-a-Service业务时另行取得商业许可。
+- 如果模型在你自己的电脑上运行，提示词就在本机处理，而不会发送到模型厂商的API。但模型外层的应用仍可能带有联网功能或遥测，而托管的开放权重API会像其他云服务一样接收你的提示词。
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
+- **"오픈 웨이트"는 모델의 학습된 파라미터를 내려받아 실행할 수 있다는 뜻이며 라이선스에 대해서는 아무것도 보장하지 않습니다. 라이선스 의미의 "오픈 소스"는 Apache 2.0이나 MIT처럼 Open Source Initiative(OSI)가 승인한 라이선스를 말합니다. Llama와 Gemma 1–3은 자체 조건을 사용합니다. DeepSeek V4, gpt-oss, Phi, Gemma 4는 MIT 또는 Apache 2.0으로 공개되며, Qwen, Mistral, GLM, Kimi, Meta의 Muse는 체크포인트마다 라이선스가 
+- 오픈 웨이트 모델은 파라미터를 내려받아 실행할 수 있지만, 라이선스에 조건이 붙을 수 있고 학습 코드와 데이터는 대개 공개되지 않습니다. Apache 2.0이나 MIT처럼 OSI 의미의 오픈 소스 라이선스는 사용 규모나 분야를 제한하지 않습니다. Llama와 Gemma 1–3은 자체 조건, Gemma 4, DeepSeek V4, gpt-oss, Phi는 Apache 2.0 또는 MIT이며, 다른 몇몇 계열은 체크포인트마다 다릅니다.
+- Llama(Meta)와 Gemma 1–3(Google)은 자체 조건의 오픈 웨이트이며, Gemma 4는 Apache 2.0입니다
+- DeepSeek V4, gpt-oss, Phi는 MIT 또는 Apache 2.0, Qwen·Mistral·GLM·Kimi·Muse는 모델마다 다릅니다
+- #closed-open-weight-open-source
+- Llama(Meta)와 Gemma 1–3(Google)은 오픈 웨이트이지만 OSI 승인 라이선스가 아닙니다. Google은 Gemma 4를 Apache 2.0으로 공개했습니다.
+- DeepSeek V4, gpt-oss, Phi는 MIT 또는 Apache 2.0입니다. Qwen, Mistral, GLM, Kimi에는 자체 조건의 체크포인트도 있으므로 개별 확인이 필요합니다.
+- 실제로 대부분의 오픈 웨이트 릴리스는 표준 오픈 소스 라이선스가 아니라 제공사가 직접 작성한 맞춤형 라이선스와 함께 배포됩니다. Meta의 Llama Community License와 Google의 Gemma 이용약관은 이 사이트의 모델 비교에서 가장 흔한 두 가지 예입니다. 둘 다 가중치를 다운로드하고 실행할 수 있게 하고, 대부분의 조직에 상업적 사용을 허용하지만, 표준 오픈 소스 라이선스에는 없는 조건을 하나씩 추가합니다 — Llama는 사용 규모 한도(월간 활성 사용자 상한, 이를 초과하면 별도 계약 필요)를, Gemma는 
+- **모델이 엄밀한 의미에서 "오픈 소스"가 되려면 그 라이선스가 [오픈 소스 정의](https://opensource.org/osd)를 관리하는 조직인 Open Source Initiative(OSI)의 승인을 받아야 합니다.** 이 정의는 활동 분야를 차별하는 라이선스(예: "연구용으로만 무료, 상업적 사용 불가")나 특정 집단을 차별하는 라이선스를 명시적으로 금지하며, 피허가자의 기업 규모에 연동된 제한도 금지합니다. 월간 활성 사용자 한도와 같은 사용량 기반 상한은 가중치 자체가 자유롭게 다운로드 가능하더라도 이 기준을 통과하
+- 알아둘 만한 한 가지 유의점: Open Source Initiative는 별도로 [오픈 소스 AI 정의](https://opensource.org/ai)도 발표했는데, 이는 관대한 코드 라이선스를 넘어서서 가중치에 대한 라이선스 문구뿐 아니라 학습 데이터와 학습 과정 자체에 대한 실질적인 투명성을 요구합니다. 이 비교에 포함된 모델 중 이 더 높은 기준을 충족하는 것은 거의 없습니다. 아래에서 다루는 OLMo가 여기 나열된 계열 중 가장 가깝습니다. 이 구분은 이 글이 자세히 다루는 범위를 넘어서지만, 어떤 제공사가 모델을 "오픈 
+- closed-open-weight-open-source
+- 폐쇄형, 오픈 웨이트, 오픈 소스 AI는 받는 것이 다릅니다
+- **셋을 가장 빨리 구분하는 방법은 개발사가 실제로 무엇을 제공하는지 확인하는 것입니다.** 마지막 열은 [OSI 오픈 소스 AI 정의 1.0](https://opensource.org/ai/open-source-ai-definition)을 따릅니다.
+- **가중치에만 국한된 개방성과 완전히 개방된 릴리스는 같지 않으며, 그 둘 사이의 간극은 보통 라이선스 문구가 아니라 학습 데이터와 코드에 있습니다.** 아래 비교표의 여러 계열은 라이선스 측면에서 오픈 소스입니다 — 가중치는 Apache 2.0이나 MIT로 배포됩니다 — 하지만 학습에 사용된 데이터셋, 정확한 데이터 구성, 학습 파이프라인 자체는 비공개로 남아 있습니다. Allen Institute for AI의 [OLMo](https://allenai.org/olmo)는 이 목록에서 한 걸음 더 나아간 모델의 가장 분명한 예입니
+- Muse Glimmer / Spark Open
+- Apache 2.0 (Glimmer) / Muse Model License (Spark Open)
+- Apache 2.0(예: Qwen4-35B-A3B) / 자체(예: Qwen3.8-Max)
+- Apache 2.0 / Modified MIT / Mistral Open-Weight License(Large 4)
+- Apache 2.0(Gemma 4) / Gemma 이용약관(Gemma 1–3)
+- MIT(GLM-5.2, 5.3-Flash) / GLM-5.3 License
+- Modified MIT(K2.x) / Kimi K3 계열 라이선스(K3, K3.1-Pro)
+- 이 표는 참고용이며 법률 자문이 아니고 모든 경우를 담지도 않습니다. 조건은 버전에 따라 달라집니다. 라이선스 파일의 예: [Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE)는 Model-as-a-Service 사업자에게 별도 상용 라이선스를 요구합니다. [Qwen3.8-Max](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)는 12개월 매출이 5,0
+- **채팅, 코딩 지원, 글쓰기, 실험 등 본인 용도로 모델을 로컬에서 실행하는 경우라면, 오픈 웨이트와 오픈 소스의 구분이 실제로 할 수 있는 일을 바꾸는 경우는 거의 없습니다.** 위 표의 개방형 라이선스와 Llama 4 및 Gemma 조건은 일반적으로 개인의 로컬 사용을 허용합니다. 다운로드해서 Ollama나 llama.cpp로 실행하고, 본인 기기에서 본인 목적으로 파인튜닝한다면 "오픈 웨이트"와 "오픈 소스"의 실질적인 차이는 거의 0에 가깝습니다. 확인해야 할 예외가 하나 있습니다. [Llama 4 사용 정책](https:
+- **이 구분이 중요해지기 시작하는 시점은 다른 사람을 위해 무언가를 만들기 시작할 때입니다.** 상업용 제품을 출시하거나, 모델 기반의 호스팅 API나 SaaS를 제공하거나, 가중치를(파인튜닝된 파생물 포함) 재배포하거나, 라이선스가 정의한 규모 한도(Llama의 월간 활성 사용자 상한이나 Mistral의 매출 상한 체크포인트 등)에 가까워지는 경우, 라이선스 분류가 다음에 무엇을 확인해야 할지 알려줍니다: Apache 2.0이나 MIT 같은 OSI 승인 라이선스는 대체로 이런 함정이 없지만, Llama나 Gemma 1–3 같은 오
+- 진정한 오픈 소스인 로컬 LLM은 무엇인가요?
+- 라이선스 기준으로는 DeepSeek V4, gpt-oss, Phi, Gemma 4가 MIT 또는 Apache 2.0이며, Qwen, Mistral, GLM의 여러 체크포인트도 그렇습니다. 학습 코드와 데이터까지 공개하는 더 엄격한 기준으로는 이 글에서 Ai2의 OLMo가 가장 분명한 예입니다.
+- Gemma는 오픈 소스인가요, 오픈 웨이트인가요?
+- 세대에 따라 다릅니다. Gemma 4는 OSI 승인 라이선스인 Apache 2.0으로 공개됩니다. Gemma 1–3은 Gemma 이용약관과 금지 사용 정책에 따라 배포되므로 오픈 웨이트입니다. 어느 경우든 사용할 파일의 모델 카드를 확인하십시오.
+- 혼자 로컬에서만 실행한다면 라이선스가 중요한가요?
+- 대개는 그렇지 않습니다. 이 글의 라이선스는 일반적으로 개인의 로컬 사용을 허용합니다. 예외로 Llama 4 멀티모달 모델은 유럽연합 거주 개인에게 라이선스되지 않습니다. 제품을 만들거나 가중치를 재배포하거나 한도를 넘으면 라이선스가 더 중요해집니다.
+- 오픈 웨이트나 오픈 소스는 오픈 표준과 같은 것인가요?
+- 아닙니다. 오픈 표준은 파일 형식이나 프로토콜처럼 누구나 구현할 수 있는 공개 사양입니다([OSI 오픈 표준 요건](https://opensource.org/osr)). 오픈 소스는 라이선스에, 오픈 웨이트는 내려받을 수 있는 파라미터에 관한 말입니다. [GGUF](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md)처럼 공개 문서화된 형식을 쓰는 모델도 라이선스는 제한적일 수 있습니다.
+- 가중치 다운로드는 보통 무료지만 하드웨어와 전기 요금, 또는 제공사가 호스팅하면 토큰당 요금을 냅니다. 무료 다운로드가 무조건 사용을 뜻하지는 않습니다. 일부 라이선스는 매출 기준을 넘거나 Model-as-a-Service 사업인 경우 별도 상용 라이선스를 요구합니다.
+- 오픈 웨이트 모델을 실행하면 데이터가 비공개로 유지되나요?
+- 모델이 자신의 컴퓨터에서 실행되면 프롬프트는 모델 제공사의 API로 전송되지 않고 그곳에서 처리됩니다. 다만 모델을 둘러싼 앱에는 온라인 기능이나 원격 분석이 있을 수 있으며, 호스팅되는 오픈 웨이트 API는 다른 클라우드 서비스처럼 프롬프트를 받습니다.
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Google — Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
+- [Meta — Muse Glimmer](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)
+- [Meta — Muse Spark Open](https://research.meta.ai/blog/muse-spark-open)
+- [Mistral AI — Mistral Medium 3.5 LICENSE](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE)
+- [Qwen — Qwen3.8-Max License](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)
+- [Moonshot AI — Kimi K2.6 LICENSE](https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/LICENSE)
+- [Qwen — Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Open Source Initiative — Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition)
