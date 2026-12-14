@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   installOn: ['mac'],
   exposesApi: true, // seeded 2026-11-01 from the former `api-servers` category (taxonomy v2: API serving is a facet, not a category)
   locality: 'local',
-  platforms: ['mac', 'linux', 'windows'], // README 2026-12-14: Apple Silicon primary, Linux CUDA secondary, ROCm on Linux+Windows (source build), Windows CUDA experimental
+  platforms: ['mac', 'linux', 'win'], // README 2026-12-14: Apple Silicon primary, Linux CUDA secondary, ROCm on Linux+Windows (source build), Windows CUDA experimental
   worksWith: null,
   engine: 'builtin',
   license: 'Apache-2.0', // verified 2026-09-18
