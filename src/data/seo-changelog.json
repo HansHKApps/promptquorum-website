@@ -101124,7 +101124,11 @@
       "ctr": 0.0035398230088495575,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "c159a99d-a79e-45b8-831a-9f9f3ac1db4a",
@@ -101156,7 +101160,11 @@
       "ctr": 0.003987594151528578,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "0b24df95-0dad-4aff-81c5-7b2fb23f30a2",
@@ -101185,7 +101193,11 @@
       "ctr": 0.00558659217877095,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "daac4b3a-7915-4491-8670-681012d1e4c7",
@@ -101214,7 +101226,11 @@
       "ctr": 0.04065040650406504,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "f5cad04e-c62b-4f04-bb96-0957b29bc882",
@@ -101240,7 +101256,11 @@
       "ctr": 0.00558659217877095,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "161ccc4c-6f13-4bc5-898d-7af399806d9c",
@@ -101271,7 +101291,11 @@
       "ctr": 0.007547169811320755,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "8b764e6c-8c6e-4dac-bf59-aaddd02d2e01",
@@ -101297,7 +101321,11 @@
       "ctr": 0,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "987d39e9-2f69-494f-9f91-8b688bb70a3a",
@@ -101323,7 +101351,11 @@
       "ctr": 0.017391304347826087,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   },
   {
     "id": "1cd22b87-e754-4540-a4c6-f1f61026cc66",
@@ -101352,6 +101384,4969 @@
       "ctr": 0.009036144578313253,
       "period": "90d to 2026-12-14"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "246d5279-ab13-4739-9a0c-493e89de9ab5",
+    "slug": "/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.167Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inbox Review 2026: Cloudflare Email AI Agent",
+        "new": "Agentic Inbox on GitHub: Cloudflare Email Agent (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inbox is a free, open-source email client you deploy to your own Cloudflare account, with a built-in AI agent. Here is how it works, what it costs, and its limits.",
+        "new": "Agentic Inbox is Cloudflare's email client on GitHub. No updates since April 2026, and its default AI model line is retired. Setup, costs and limits."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "41097fc4-c644-47a4-88ed-5a260f5b9eb5",
+    "slug": "/de/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inbox Review 2026: Cloudflares E-Mail-KI-Agent",
+        "new": "Agentic Inbox auf GitHub: Cloudflares E-Mail-Agent 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inbox ist ein kostenloser, quelloffener E-Mail-Client, den Sie in Ihrem eigenen Cloudflare-Konto bereitstellen, mit eingebautem KI-Agenten. So funktioniert er, das kostet er, und das sind seine Grenzen.",
+        "new": "Agentic Inbox ist Cloudflares E-Mail-Client auf GitHub. Seit April 2026 ohne Update, die Standard-KI-Modellreihe ist abgeschaltet. Setup und Kosten."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "a74954cd-6086-489d-b92b-7e5cf0b0f214",
+    "slug": "/fr/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inbox 2026 : agent IA email Cloudflare",
+        "new": "Agentic Inbox sur GitHub : l’agent e-mail de Cloudflare"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inbox est un client email gratuit et open source que vous déployez sur votre propre compte Cloudflare, avec un agent IA intégré. Voici son fonctionnement, son coût et ses limites.",
+        "new": "Agentic Inbox, le client e-mail de Cloudflare sur GitHub : aucune mise à jour depuis avril 2026, modèle IA par défaut retiré. Installation et coûts."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "cdb7205a-0f02-4b3f-a8cf-fc41d5d07afa",
+    "slug": "/ja/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inboxレビュー2026: CloudflareのメールAIエージェント",
+        "new": "Agentic Inbox：Cloudflare製メールAI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inboxは、自分のCloudflareアカウントにデプロイする無料・オープンソースのメールクライアントで、AIエージェントを内蔵しています。仕組み、コスト、制約を解説します。",
+        "new": "Agentic InboxはGitHubで公開されたCloudflareのメールクライアントです。2026年4月以降は更新がなく、既定のAIモデル系統は廃止されました。導入手順、費用、制限を解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "62db5475-1c80-4cbe-af5c-d042bee3cb4c",
+    "slug": "/zh/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inbox评测2026：Cloudflare邮件AI代理",
+        "new": "Agentic Inbox：Cloudflare邮件智能体"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inbox是一款免费开源的邮件客户端,部署在你自己的Cloudflare账户中,内置AI代理。本文介绍它的原理、成本与限制。",
+        "new": "Agentic Inbox 是 Cloudflare 在 GitHub 开源的邮件客户端。自2026年4月起无更新，默认 AI 模型系列已停用。本文说明部署步骤、实际费用、发送限制、安全边界，以及内置智能体目前能否使用。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "4d641ce9-b1d5-4a7f-af31-83ebaf2ed074",
+    "slug": "/es/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inbox 2026: agente de IA para correo en Cloudflare",
+        "new": "Agentic Inbox en GitHub: el agente de correo de Cloudflare"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inbox es un cliente de correo gratuito y de código abierto que despliegas en tu propia cuenta de Cloudflare, con un agente de IA integrado. Cómo funciona, qué cuesta y sus límites.",
+        "new": "Agentic Inbox, el cliente de correo de Cloudflare en GitHub: sin cambios desde abril de 2026 y con su modelo de IA retirado. Instalación y costes."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "bfc93436-748b-4335-b618-3e6774c0d828",
+    "slug": "/pt/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inbox 2026: agente de IA de e-mail na Cloudflare",
+        "new": "Agentic Inbox no GitHub: o agente de e-mail da Cloudflare"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O Agentic Inbox é um cliente de e-mail gratuito e de código aberto que você implanta na sua própria conta Cloudflare, com um agente de IA embutido. Veja como funciona, quanto custa e seus limites.",
+        "new": "Agentic Inbox, o cliente de e-mail da Cloudflare no GitHub: sem atualização desde abril de 2026 e com o modelo de IA desativado. Instalação e custos."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ae67211a-2241-43ba-89f7-951d012e0544",
+    "slug": "/ar/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة Agentic Inbox 2026: وكيل AI للبريد على Cloudflare",
+        "new": "Agentic Inbox على GitHub: وكيل بريد من Cloudflare"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inbox عميل بريد إلكتروني مجاني ومفتوح المصدر تنشره على حساب Cloudflare الخاص بك، مزوَّد بوكيل AI مدمج. إليك كيف يعمل، وتكلفته، وحدوده.",
+        "new": "Agentic Inbox عميل البريد من Cloudflare على GitHub: بلا تحديث منذ أبريل 2026 ونموذج AI الافتراضي أُوقف. إليك خطوات الإعداد والتكاليف والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "f88dfc3e-167a-4371-a70d-c5a9d2f723f1",
+    "slug": "/ko/power-local-llm/agentic-inbox-review",
+    "date": "2026-12-14T16:19:46.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Agentic Inbox 리뷰 2026: Cloudflare 이메일 AI 에이전트",
+        "new": "Agentic Inbox: Cloudflare 메일 AI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Agentic Inbox는 자신의 Cloudflare 계정에 배포하는 무료 오픈소스 이메일 클라이언트로, 내장 AI 에이전트를 갖추고 있습니다. 작동 방식, 비용, 한계를 설명합니다.",
+        "new": "Agentic Inbox는 GitHub의 Cloudflare 이메일 클라이언트입니다. 2026년 4월 이후 업데이트가 없고 기본 AI 모델 계열이 중단되었습니다. 설치, 비용, 제한을 정리합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "80d9bcb2-8d5f-4a30-b23c-4484acb76f73",
+    "slug": "/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2API Review 2026: Multi-Protocol AI Proxy",
+        "new": "AIClient2API (AIClient-2-API) Review: GitHub AI Proxy"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2API is a free, self-hosted proxy with 8,700+ GitHub stars that unifies Gemini CLI, Codex, Grok, Kiro, and Antigravity behind one OpenAI-compatible API.",
+        "new": "AIClient2API (AIClient-2-API) reviewed: a free GPL-3.0 proxy from GitHub that puts Codex, Grok and Kiro behind one OpenAI-style API. Setup and risks."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "8101b416-84f2-4ff3-b3d2-b6965495b5c1",
+    "slug": "/de/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2API Review 2026: Multi-Protokoll-KI-Proxy",
+        "new": "AIClient2API (AIClient-2-API) Test: KI-Proxy auf GitHub"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2API ist ein kostenloser, selbst gehosteter Proxy mit über 8.700 GitHub-Stars, der Gemini CLI, Codex, Grok, Kiro und Antigravity hinter einer OpenAI-kompatiblen API vereint.",
+        "new": "AIClient2API (AIClient-2-API) im Test: kostenloser GPL-3.0-Proxy von GitHub, der Codex, Grok und Kiro hinter einer OpenAI-API bündelt. Setup und Risiken."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "8337e9b2-4c94-41f4-864b-763e77022df7",
+    "slug": "/es/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2API Reseña 2026: Proxy Multi-Protocolo de IA",
+        "new": "AIClient2API (AIClient-2-API): análisis del proxy de IA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2API es un proxy gratuito y autoalojado con más de 8.700 estrellas en GitHub que unifica Gemini CLI, Codex, Grok, Kiro y Antigravity detrás de una API compatible con OpenAI.",
+        "new": "Análisis de AIClient2API (AIClient-2-API): proxy gratuito GPL-3.0 en GitHub que reúne Codex, Grok y Kiro tras una API tipo OpenAI. Instalación y riesgos."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "b9ab2e74-8a7c-47f8-ae3e-cc303ea6a2f0",
+    "slug": "/fr/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2API : avis 2026 sur ce proxy IA multi-protocole",
+        "new": "AIClient2API (AIClient-2-API) : avis sur le proxy IA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2API est un proxy gratuit et auto-hébergé, fort de 8 700+ étoiles GitHub, qui unifie Gemini CLI, Codex, Grok, Kiro et Antigravity derrière une seule API compatible OpenAI.",
+        "new": "Avis sur AIClient2API (AIClient-2-API) : proxy gratuit GPL-3.0 sur GitHub réunissant Codex, Grok et Kiro dans une API type OpenAI. Installation et risques."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3c01ef5a-534d-4e10-82a0-f454100bb67f",
+    "slug": "/ja/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2APIレビュー2026:マルチプロトコル対応AIプロキシ",
+        "new": "AIClient-2-API（AIClient2API）レビュー"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2APIはGitHubスター8,700件超の無料セルフホスト型プロキシです。Gemini CLI、Codex、Grok、Kiro、Antigravityを1つのOpenAI互換APIにまとめます。",
+        "new": "AIClient2API（AIClient-2-API）をレビュー。Codex、Grok、KiroをOpenAI互換APIにまとめる無料のGPL-3.0プロキシです。GitHubでの導入方法と注意点を解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "eb7d1b52-0044-40f1-b0ba-aa87a70745df",
+    "slug": "/zh/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2API 评测 2026：多协议 AI 代理",
+        "new": "AIClient-2-API（AIClient2API）评测"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2API 是一款免费、自托管的代理工具,GitHub 星标超过 8,700,能把 Gemini CLI、Codex、Grok、Kiro 和 Antigravity 统一到一个 OpenAI 兼容 API 之下。",
+        "new": "AIClient2API（AIClient-2-API）评测：GitHub上的免费GPL-3.0代理，将Codex、Grok、Kiro统一为兼容OpenAI的API。介绍Docker安装方法、安全升级步骤与使用风险。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "f49d338e-dbe6-4ac6-9251-488f6b88fdc9",
+    "slug": "/pt/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2API: Proxy de IA Multi-Protocolo 2026",
+        "new": "AIClient2API (AIClient-2-API): análise do proxy de IA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O AIClient2API é um proxy gratuito e auto-hospedado, com mais de 8.700 estrelas no GitHub, que unifica Gemini CLI, Codex, Grok, Kiro e Antigravity sob uma única API compatível com OpenAI.",
+        "new": "Análise do AIClient2API (AIClient-2-API): proxy gratuito GPL-3.0 no GitHub que reúne Codex, Grok e Kiro em uma API estilo OpenAI. Instalação e riscos."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "bde318e3-7112-4f6d-b389-f4d879282402",
+    "slug": "/ar/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة AIClient2API 2026: بروكسي ذكاء اصطناعي متعدد البروتوكولات",
+        "new": "مراجعة AIClient2API (AIClient-2-API): وكيل ذكاء اصطناعي"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2API بروكسي مجاني يُستضاف ذاتيًا وحصل على أكثر من 8,700 نجمة على GitHub، يوحّد Gemini CLI وCodex وGrok وKiro وAntigravity خلف واجهة برمجة تطبيقات واحدة متوافقة مع OpenAI.",
+        "new": "مراجعة AIClient2API (AIClient-2-API): وكيل مجاني برخصة GPL-3.0 على GitHub يجمع Codex وGrok وKiro خلف واجهة متوافقة مع OpenAI. التثبيت والمخاطر."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "84d09376-67bf-4f0a-bbe5-8010d7fb0b11",
+    "slug": "/ko/power-local-llm/aiclient2api-review",
+    "date": "2026-12-14T16:19:46.205Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AIClient2API 리뷰 2026: 멀티 프로토콜 AI 프록시",
+        "new": "AIClient-2-API(AIClient2API) 리뷰"
+      },
+      {
+        "field": "metaDescription",
+        "old": "AIClient2API는 GitHub 스타 8,700개 이상을 보유한 무료 셀프 호스팅 프록시로, Gemini CLI, Codex, Grok, Kiro, Antigravity를 하나의 OpenAI 호환 API로 통합합니다.",
+        "new": "AIClient-2-API 리뷰: Codex, Grok, Kiro를 OpenAI 호환 API로 묶는 무료 GPL-3.0 프록시입니다. GitHub 설치법과 위험 요소를 설명합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3aaf0ed9-6f2f-4cf6-9786-2f6565d4cc59",
+    "slug": "/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko Review: Self-Hosted AI Notes with RAG Search",
+        "new": "Blinko Review: Self-Hosted AI Notes, Docker and RAG"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinko Review: Self-Hosted AI Note App",
+        "new": "Blinko Review: Self-Hosted Notes App with Docker"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinko is an open-source, self-hosted note app with AI-powered RAG search over your own notes. Verified install, pricing, and license details for 2026.",
+        "new": "Blinko is a self-hosted, open-source notes app with RAG search, run with Docker. Checked for version 1.8.9: setup, local AI with Ollama, Cloud prices."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 11 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e9e4c267-af16-48e7-9865-e5ea935afaf4",
+    "slug": "/de/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko Review: Selbst gehostete KI-Notizen mit RAG-Suche",
+        "new": "Blinko Review: Selbst gehostete KI-Notizen mit Docker"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinko Review: Selbst gehostete KI-Notiz-App",
+        "new": "Blinko Review: Notiz-App selbst hosten mit Docker"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinko ist eine Open-Source-Notiz-App zum Selbsthosten mit KI-gestützter RAG-Suche über die eigenen Notizen. Geprüfte Installation, Preise und Lizenzdetails für 2026.",
+        "new": "Blinko ist eine quelloffene Notiz-App zum Selbsthosten per Docker mit RAG-Suche. Geprüft für Version 1.8.9: Einrichtung, lokale KI, Cloud-Preise."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e596302b-892c-431f-b605-bfdc163eaee2",
+    "slug": "/fr/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko: notes IA auto-hébergées avec recherche RAG",
+        "new": "Blinko: notes IA auto-hébergées avec Docker et RAG"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinko: appli de notes IA auto-hébergée",
+        "new": "Blinko: appli de notes auto-hébergée avec Docker"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinko est une appli de notes open source et auto-hébergée avec recherche RAG par IA sur vos propres notes. Installation, tarifs et licence vérifiés pour 2026.",
+        "new": "Blinko est une appli de notes open source à héberger avec Docker, avec recherche RAG. Vérifié pour la version 1.8.9 : installation, IA locale, prix."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "9afe76fd-1fe2-47e0-aa5f-3f8eb1b56616",
+    "slug": "/es/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko Review: Notas con IA Autoalojadas y Búsqueda RAG",
+        "new": "Blinko Review: Notas con IA autoalojadas con Docker"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinko Review: App de Notas con IA Autoalojada",
+        "new": "Blinko Review: App de notas autoalojada con Docker"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinko es una app de notas de código abierto y autoalojada con búsqueda RAG potenciada por IA sobre tus propias notas. Instalación, precios y licencia verificados para 2026.",
+        "new": "Blinko es una app de notas de código abierto que se aloja con Docker, con búsqueda RAG. Revisada en la versión 1.8.9: instalación, IA local y precios."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "c882175a-414b-492f-a4fe-c545736cdd72",
+    "slug": "/ja/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko徹底レビュー:RAG検索対応のセルフホスト型AIノートアプリ",
+        "new": "Blinkoレビュー:Dockerで動かすセルフホスト型AIノート"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinkoレビュー:セルフホスト型AIノートアプリ",
+        "new": "Blinkoレビュー:Dockerで使うAIノートアプリ"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinkoはオープンソースのセルフホスト型ノートアプリで、自分のノートをAI搭載のRAG検索で調べられます。2026年版のインストール手順・料金・ライセンス情報を検証済みで解説。",
+        "new": "BlinkoはDockerでセルフホストするオープンソースのノートアプリで、RAG検索を備えます。バージョン1.8.9で導入手順、ローカルAI、Cloud料金を確認しました。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "cd196462-08f6-4284-9fd9-a56632f92c0d",
+    "slug": "/zh/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko 评测:带 RAG 搜索的自托管 AI 笔记应用",
+        "new": "Blinko 评测:用 Docker 自托管的 AI 笔记应用"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinko 评测:自托管 AI 笔记应用",
+        "new": "Blinko 评测:Docker 自托管 AI 笔记应用"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinko 是一款开源、自托管的笔记应用,内置 AI 驱动的 RAG 搜索,可在你自己的笔记中检索信息。本文提供 2026 年经过核实的安装、定价与许可信息。",
+        "new": "Blinko 是用 Docker 自托管的开源笔记应用,内置 RAG 搜索。本文按 1.8.9 版核对了安装步骤、本地 AI(Ollama)设置和 Cloud 价格。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "2ca1e47f-168c-482c-8dad-557697232232",
+    "slug": "/pt/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko Review: Notas com IA Autohospedadas e Busca RAG",
+        "new": "Blinko Review: Notas com IA auto-hospedadas com Docker"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinko Review: App de Notas com IA Autohospedado",
+        "new": "Blinko Review: App de notas com IA e Docker"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O Blinko é um app de notas open source e autohospedado, com busca RAG por IA sobre suas próprias notas. Instalação, preços e licença verificados para 2026.",
+        "new": "Blinko é um app de notas open source que você hospeda com Docker, com busca RAG. Conferido na versão 1.8.9: instalação, IA local e preços do Cloud."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5f55226d-fe1b-4f21-a99b-402612c1d215",
+    "slug": "/ar/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مراجعة Blinko: ملاحظات ذاتية الاستضافة مدعومة بالذكاء الاصطناعي وبحث RAG",
+        "new": "مراجعة Blinko: ملاحظات ذكية ذاتية الاستضافة عبر Docker"
+      },
+      {
+        "field": "seoTitle",
+        "old": "مراجعة Blinko: تطبيق ملاحظات ذاتي الاستضافة بالذكاء الاصطناعي",
+        "new": "مراجعة Blinko: تطبيق ملاحظات يعمل عبر Docker"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinko تطبيق ملاحظات مفتوح المصدر وذاتي الاستضافة مع بحث RAG مدعوم بالذكاء الاصطناعي على ملاحظاتك الخاصة. تفاصيل موثقة عن التثبيت والتسعير والترخيص لعام 2026.",
+        "new": "‏Blinko تطبيق ملاحظات مفتوح المصدر يُستضاف ذاتيًا عبر Docker ويوفر بحث RAG. راجعنا الإصدار 1.8.9: التثبيت والذكاء الاصطناعي المحلي وأسعار Cloud."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "cbcd02bf-b35e-444d-b0a7-7064ee059cda",
+    "slug": "/ko/power-local-llm/blinko-review",
+    "date": "2026-12-14T16:19:46.282Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Blinko 리뷰: RAG 검색을 지원하는 셀프 호스팅 AI 노트 앱",
+        "new": "Blinko 리뷰: Docker로 셀프 호스팅하는 AI 노트 앱"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Blinko 리뷰: 셀프 호스팅 AI 노트 앱",
+        "new": "Blinko 리뷰: Docker 셀프 호스팅 AI 노트 앱"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Blinko는 자신의 노트에 대해 AI 기반 RAG 검색을 제공하는 오픈소스 셀프 호스팅 노트 앱입니다. 2026년 기준 검증된 설치 방법, 가격, 라이선스 정보를 확인하세요.",
+        "new": "Blinko는 Docker로 셀프 호스팅하는 오픈소스 노트 앱이며 RAG 검색을 제공합니다. 1.8.9 버전 기준으로 설치, 로컬 AI, Cloud 가격을 확인했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "417c5a12-5da8-4462-bd9c-735188a2b9ec",
+    "slug": "/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "candle-vllm Review: Rust-Native LLM Serving on CUDA and Metal",
+        "new": "candle-vllm Review: vLLM-Style LLM Server in Rust, on Candle"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllm Review 2026: Rust LLM Serving Engine",
+        "new": "candle-vllm Review: vLLM-Style Rust Server on Candle"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllm is a free, open-source, Rust-native LLM serving engine built on Candle, with an OpenAI-compatible API on CUDA and Apple Metal. Here is how it works and who it fits.",
+        "new": "candle-vllm is a free Rust LLM server built on Candle, with an OpenAI-compatible API for CUDA on Linux and Metal on macOS. Setup, limits and alternatives."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "fe29356a-7102-464f-b3de-0a7a13e33749",
+    "slug": "/de/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "candle-vllm-Rezension: Rust-natives LLM-Serving auf CUDA und Metal",
+        "new": "candle-vllm-Rezension: LLM-Server im vLLM-Stil in Rust"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllm-Rezension 2026: Rust-LLM-Serving-Engine",
+        "new": "candle-vllm-Test: LLM-Server in Rust auf Candle-Basis"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllm ist eine kostenlose, quelloffene, Rust-native LLM-Serving-Engine auf Basis von Candle mit OpenAI-kompatibler API für CUDA und Apple Metal. So funktioniert sie und für wen sie geeignet ist.",
+        "new": "candle-vllm ist ein kostenloser LLM-Server in Rust auf Candle-Basis mit OpenAI-kompatibler API für CUDA unter Linux und Metal unter macOS. Mit Grenzen."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e394733e-1c0c-4f35-a1e5-166171fb2608",
+    "slug": "/fr/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "candle-vllm : moteur de serving LLM Rust-natif sur CUDA et Metal",
+        "new": "candle-vllm : serveur LLM en Rust de style vLLM, sur Candle"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllm : test 2026 du moteur de serving LLM Rust",
+        "new": "candle-vllm : test du serveur vLLM en Rust sur Candle"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllm est un moteur de serving LLM gratuit, open source et Rust-natif, basé sur Candle, avec une API compatible OpenAI sur CUDA et Apple Metal. Fonctionnement et public visé.",
+        "new": "candle-vllm est un serveur LLM gratuit écrit en Rust sur Candle, avec une API compatible OpenAI pour CUDA sous Linux et Metal sur macOS. Limites incluses."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "63f1b759-0371-4ad8-ab21-639f4b2de431",
+    "slug": "/ja/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "candle-vllmレビュー: CUDAとMetal上のRustネイティブLLMサービング",
+        "new": "candle-vllmレビュー: Candle上のRust製vLLM方式LLMサーバー"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllmレビュー: Rust製LLMサービングエンジン",
+        "new": "candle-vllm: Candle製Rust LLMサーバー"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllmは、Candle上に構築された無料・オープンソースのRustネイティブLLMサービングエンジンで、CUDAとApple Metal上でOpenAI互換APIを提供します。仕組みと向いている人を解説します。",
+        "new": "candle-vllmはRustのCandle上で作られた無料のLLMサーバーです。LinuxのCUDAとmacOSのMetalでOpenAI互換APIを提供します。導入方法と制限を解説。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "88b5118b-5d83-4a51-988d-ca4abc0358d9",
+    "slug": "/zh/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "candle-vllm评测：在CUDA和Metal上的Rust原生LLM服务引擎",
+        "new": "candle-vllm评测：基于Candle的Rust版vLLM风格LLM服务器"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllm评测：Rust原生LLM服务引擎",
+        "new": "candle-vllm：基于Candle的Rust推理服务器"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllm是一个基于Candle构建的免费开源Rust原生LLM服务引擎，在CUDA和Apple Metal上提供兼容OpenAI的API。了解其工作原理及适用人群。",
+        "new": "candle-vllm是用Rust基于Candle开发的免费大模型服务器，在Linux的CUDA和macOS的Metal上提供OpenAI兼容API。本文介绍安装方法、网络默认设置与局限。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "4bf89709-f839-4709-82d9-7196a5f5c405",
+    "slug": "/es/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Reseña de candle-vllm: serving de LLM nativo en Rust sobre CUDA y Metal",
+        "new": "Reseña de candle-vllm: servidor LLM estilo vLLM en Rust"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllm: reseña 2026 del motor de serving en Rust",
+        "new": "candle-vllm: servidor LLM en Rust basado en Candle"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllm es un motor de serving de LLM gratuito, open source y nativo en Rust, construido sobre Candle, con API compatible con OpenAI en CUDA y Apple Metal. Cómo funciona y para quién es adecuado.",
+        "new": "candle-vllm es un servidor LLM gratuito en Rust sobre Candle, con API compatible con OpenAI para CUDA en Linux y Metal en macOS. Con sus límites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e884eb51-32f0-4922-97b7-d26e4ea0dfb2",
+    "slug": "/pt/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Análise do candle-vllm: serving de LLM nativo em Rust no CUDA e no Metal",
+        "new": "Análise do candle-vllm: servidor LLM estilo vLLM em Rust"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllm: análise 2026 do mecanismo de serving em Rust",
+        "new": "candle-vllm: servidor LLM em Rust baseado no Candle"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O candle-vllm é um mecanismo de serving de LLM gratuito, open source e nativo em Rust, construído sobre o Candle, com API compatível com OpenAI em CUDA e Apple Metal. Veja como funciona e para quem é indicado.",
+        "new": "candle-vllm é um servidor LLM gratuito em Rust sobre o Candle, com API compatível com a OpenAI para CUDA no Linux e Metal no macOS. Veja os limites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "41e2db3b-e747-4758-ada3-d3fb271cf588",
+    "slug": "/ar/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مراجعة candle-vllm: تقديم نماذج لغوية أصلي بلغة Rust على CUDA وMetal",
+        "new": "مراجعة candle-vllm: خادم LLM بلغة Rust على نمط vLLM"
+      },
+      {
+        "field": "seoTitle",
+        "old": "مراجعة candle-vllm: محرك تقديم نماذج لغوية بلغة Rust",
+        "new": "candle-vllm: خادم LLM بلغة Rust مبني على Candle"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllm محرك تقديم نماذج لغوية مجاني ومفتوح المصدر وأصلي بلغة Rust، مبني على Candle، مع واجهة API متوافقة مع OpenAI على CUDA وApple Metal. إليك كيفية عمله ومن يناسبه.",
+        "new": "candle-vllm خادم LLM مجاني بلغة Rust مبني على Candle، بواجهة متوافقة مع OpenAI على CUDA في Linux وMetal في macOS. مع طريقة التثبيت والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "81cdfa83-0235-49ac-af60-e322c831daa6",
+    "slug": "/ko/power-local-llm/candle-vllm-review",
+    "date": "2026-12-14T16:19:46.317Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "candle-vllm 리뷰: CUDA와 Metal에서의 Rust 네이티브 LLM 서빙",
+        "new": "candle-vllm 리뷰: Candle 기반 Rust vLLM 방식 LLM 서버"
+      },
+      {
+        "field": "seoTitle",
+        "old": "candle-vllm 리뷰: Rust 기반 LLM 서빙 엔진",
+        "new": "candle-vllm: Candle 기반 Rust vLLM 서버"
+      },
+      {
+        "field": "metaDescription",
+        "old": "candle-vllm은 Candle 위에 구축된 무료 오픈소스 Rust 네이티브 LLM 서빙 엔진으로, CUDA와 Apple Metal에서 OpenAI 호환 API를 제공합니다. 작동 방식과 적합한 사용자를 알아봅니다.",
+        "new": "candle-vllm은 Rust의 Candle 위에 만든 무료 LLM 서버로, Linux의 CUDA와 macOS의 Metal에서 OpenAI 호환 API를 제공합니다. 설치와 한계를 정리했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "7 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "550ba2f1-8f99-404a-9d6d-cd36ca194105",
+    "slug": "/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServer Review: One-Command Local AI Server Stack",
+        "new": "DreamServer (ODS) Review: Self-Hosted Local AI Server"
+      },
+      {
+        "field": "seoTitle",
+        "old": "DreamServer Review: Local AI Server Stack",
+        "new": "DreamServer (ODS) Review: Self-Hosted Local AI Server"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServer installs a full local AI stack — inference, chat, voice, agents, RAG, image generation — with one command. Here is what it does and who it fits.",
+        "new": "DreamServer is now ODS by Osmantic: what the default install includes, which parts are optional, the security advisories and who the stack fits."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "284bb4f0-a7a8-4b5b-8b01-c24cf1e58f59",
+    "slug": "/de/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServer Review: Lokaler KI-Server-Stack per Ein-Befehl-Installation",
+        "new": "DreamServer (ODS) Review: lokaler KI-Server zum Selbsthosten"
+      },
+      {
+        "field": "seoTitle",
+        "old": "DreamServer Review: Lokaler KI-Server-Stack",
+        "new": "DreamServer (ODS) Review: lokaler KI-Server selbst hosten"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServer installiert per Ein-Befehl einen vollständigen lokalen KI-Stack — Inferenz, Chat, Sprache, Agenten, RAG, Bildgenerierung. So funktioniert es, und diese Nutzer passt es.",
+        "new": "DreamServer heißt jetzt ODS (Osmantic): was die Standardinstallation enthält, was optional ist, welche Sicherheitshinweise gelten und für wen es passt."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "c30470aa-9e05-45a9-9fec-836da5cbbcb5",
+    "slug": "/es/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServer: Reseña del Stack de Servidor de IA Local con Un Solo Comando",
+        "new": "Análisis de DreamServer (ODS): tu servidor de IA local"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Reseña de DreamServer: Stack de Servidor de IA Local",
+        "new": "DreamServer (ODS): análisis del servidor de IA local"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServer instala un stack completo de IA local — inferencia, chat, voz, agentes, RAG, generación de imágenes — con un solo comando. Así es lo que hace y a quién le conviene.",
+        "new": "DreamServer ahora es ODS, de Osmantic: qué incluye la instalación básica, qué es opcional, los avisos de seguridad y para quién tiene sentido usarlo."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "aacffc8f-a5ff-493a-b415-414a73f0ce38",
+    "slug": "/fr/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServer: avis sur la stack serveur IA locale en une commande",
+        "new": "Test de DreamServer (ODS) : votre serveur d’IA locale"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Avis DreamServer: stack serveur IA locale",
+        "new": "DreamServer (ODS) : avis sur ce serveur d’IA locale"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServer installe une stack IA locale complète — inférence, chat, voix, agents, RAG, génération d'images — en une commande. Fonctionnement et public cible.",
+        "new": "DreamServer s’appelle désormais ODS : ce que contient l’installation de base, les options, les alertes de sécurité et à qui ce serveur convient."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e94bbaaa-36c3-48ec-b575-502c97fcd21b",
+    "slug": "/ja/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServerレビュー: ワンコマンドのローカルAIサーバースタック",
+        "new": "DreamServer（ODS）レビュー：自分で運用するローカルAIサーバー"
+      },
+      {
+        "field": "seoTitle",
+        "old": "DreamServerレビュー: ローカルAIサーバースタック",
+        "new": "DreamServer（ODS）レビュー：ローカルAIサーバー"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServerは、推論、チャット、音声、エージェント、RAG、画像生成を含む完全なローカルAIスタックを1つのコマンドでインストールします。何をするか、誰に向いているかを解説します。",
+        "new": "DreamServerはODSに改称されました。標準インストールの中身、任意の追加機能、公開されたセキュリティ勧告、向いている人を公式情報にもとづいて解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3abe922a-4cf0-47b9-b4c6-85a4b41a930c",
+    "slug": "/pt/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServer: Análise da Stack de Servidor de IA Local em Um Comando",
+        "new": "DreamServer (ODS): análise do servidor de IA local"
+      },
+      {
+        "field": "seoTitle",
+        "old": "DreamServer: Stack de Servidor de IA Local",
+        "new": "DreamServer (ODS): análise do servidor de IA local"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServer instala uma stack completa de IA local — inferência, chat, voz, agentes, RAG, geração de imagens — com um único comando. Veja o que ele faz e para quem é indicado.",
+        "new": "O DreamServer agora é ODS, da Osmantic: o que vem na instalação padrão, o que é opcional, os alertas de segurança e para quem esse servidor faz sentido."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "34685963-4169-447a-9a73-55500dbad00b",
+    "slug": "/ar/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مراجعة DreamServer: حزمة خادم ذكاء اصطناعي محلي بأمر واحد",
+        "new": "مراجعة DreamServer (ODS): خادم ذكاء اصطناعي محلي"
+      },
+      {
+        "field": "seoTitle",
+        "old": "مراجعة DreamServer: حزمة خادم ذكاء اصطناعي محلي",
+        "new": "مراجعة DreamServer (ODS): خادم ذكاء اصطناعي محلي"
+      },
+      {
+        "field": "metaDescription",
+        "old": "يثبّت DreamServer حزمة ذكاء اصطناعي محلية كاملة — استدلال ومحادثة وصوت ووكلاء وRAG وتوليد صور — بأمر واحد. إليك ما يفعله ومن يناسبه.",
+        "new": "أصبح DreamServer يُعرف باسم ODS من Osmantic: ما يتضمنه التثبيت الافتراضي، والمكونات الاختيارية، وتنبيهات الأمان المنشورة، ومن يناسبه هذا الخادم."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e81a6d67-f2e6-4d50-a53e-69519b219cee",
+    "slug": "/zh/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServer 评测：一条命令搭建本地 AI 服务器全家桶",
+        "new": "DreamServer（ODS）评测：自托管本地AI服务器"
+      },
+      {
+        "field": "seoTitle",
+        "old": "DreamServer 评测：本地 AI 服务器全家桶",
+        "new": "DreamServer（ODS）评测：自托管本地AI服务器方案"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServer 一条命令即可安装完整的本地 AI 全家桶——推理、聊天、语音、智能体、RAG、图像生成。本文介绍其功能与适用人群。",
+        "new": "DreamServer 现已更名为 Osmantic 的 ODS。本文根据官方资料说明默认安装包含哪些组件、哪些需自行启用、已公开的安全公告、授权方式，以及它适合哪些用户。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "7622f82f-f32f-4e6c-9720-ddc5680de78d",
+    "slug": "/ko/power-local-llm/dreamserver-review",
+    "date": "2026-12-14T16:19:46.353Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "DreamServer 리뷰: 원커맨드 로컬 AI 서버 스택",
+        "new": "DreamServer(ODS) 리뷰: 직접 운영하는 로컬 AI 서버"
+      },
+      {
+        "field": "seoTitle",
+        "old": "DreamServer 리뷰: 로컬 AI 서버 스택",
+        "new": "DreamServer(ODS) 리뷰: 로컬 AI 서버 직접 운영"
+      },
+      {
+        "field": "metaDescription",
+        "old": "DreamServer는 추론, 채팅, 음성, 에이전트, RAG, 이미지 생성으로 구성된 완전한 로컬 AI 스택을 명령 하나로 설치합니다. 무엇을 하는지, 누구에게 맞는지 정리했습니다.",
+        "new": "DreamServer는 이제 Osmantic의 ODS입니다. 기본 설치 구성과 선택 기능, 공개된 보안 권고, 라이선스, 어떤 사용자에게 맞는지 공식 자료를 바탕으로 정리했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "5 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "d6a9c20a-8265-463a-b86a-408e0e3c7333",
+    "slug": "/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "GreenCube review: Windows desktop AI sold once for 9.99 euros, running Gemma 4 offline. Requirements, hardware tiers, data flow and open questions.",
+        "new": "GreenCube review: Windows desktop AI sold once for 19.99 euros, running Gemma 4 offline. Requirements, hardware tiers, data flow and open questions."
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "daf7bf92-75bf-49fe-b9a5-c1d4d1183426",
+    "slug": "/de/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "GreenCube-Rezension: Windows-KI für einmalig 9,99 Euro, die Gemma 4 offline ausführt. Anforderungen, Hardwarestufen, Datenfluss und offene Fragen.",
+        "new": "GreenCube-Rezension: Windows-KI für einmalig 19,99 Euro, die Gemma 4 offline ausführt. Anforderungen, Hardwarestufen, Datenfluss und offene Fragen."
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "2567082a-2a2c-4a87-bd99-13caa69c2b24",
+    "slug": "/es/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Reseña de GreenCube: IA de escritorio para Windows de pago único (9.99 euros) que ejecuta Gemma 4 sin conexión. Requisitos, niveles, datos y dudas.",
+        "new": "Reseña de GreenCube: IA de escritorio para Windows de pago único (19.99 euros) que ejecuta Gemma 4 sin conexión. Requisitos, niveles, datos y dudas."
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5b0b8f2d-6593-4cc4-9aa5-3b90e4ee74fc",
+    "slug": "/fr/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Test de GreenCube : IA de bureau Windows vendue 9,99 euros en une fois, avec Gemma 4 hors ligne. Configuration, niveaux matériels, données et limites.",
+        "new": "Test de GreenCube : IA de bureau Windows vendue 19,99 euros en une fois, avec Gemma 4 hors ligne. Configuration, niveaux matériels, données et limites."
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "f6d7b38f-af6f-480a-a16e-2a5551640a81",
+    "slug": "/ja/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "GreenCubeレビュー：9.99ユーロの買い切りでGemma 4をオフライン実行するWindows向けAI。動作要件、ハードウェア区分、データの流れ、未確認事項を整理。",
+        "new": "GreenCubeレビュー：19.99ユーロの買い切りでGemma 4をオフライン実行するWindows向けAI。動作要件、ハードウェア区分、データの流れ、未確認事項を整理。"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "29a21d80-ddf2-43e1-8c68-cb766e9c96d0",
+    "slug": "/pt/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Análise do GreenCube: IA para Windows vendida uma vez por 9,99 euros, com Gemma 4 offline. Requisitos, níveis de hardware, dados e dúvidas em aberto.",
+        "new": "Análise do GreenCube: IA para Windows vendida uma vez por 19,99 euros, com Gemma 4 offline. Requisitos, níveis de hardware, dados e dúvidas em aberto."
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ef6fd400-3961-44b8-8f49-68ba43f2ce3c",
+    "slug": "/ar/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "مراجعة GreenCube: ذكاء اصطناعي لـ Windows يُباع مرة واحدة بـ 9.99 يورو ويشغّل Gemma 4 دون إنترنت. المتطلبات والعتاد وتدفق البيانات وما لم يُتحقق منه.",
+        "new": "مراجعة GreenCube: ذكاء اصطناعي لـ Windows يُباع مرة واحدة بـ 19.99 يورو ويشغّل Gemma 4 دون إنترنت. المتطلبات والعتاد وتدفق البيانات وما لم يُتحقق منه."
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "1bbc9429-e7f4-4e99-9675-779a4b6368c4",
+    "slug": "/zh/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "GreenCube 评测：一次付费 9.99 欧元的 Windows 桌面 AI，离线运行 Gemma 4。系统要求、硬件档位、数据流向及未经证实的问题。",
+        "new": "GreenCube 评测：一次付费 19.99 欧元的 Windows 桌面 AI，离线运行 Gemma 4。系统要求、硬件档位、数据流向及未经证实的问题。"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3279c450-5f29-467f-923e-60e577b7ca9c",
+    "slug": "/ko/power-local-llm/greencube-review",
+    "date": "2026-12-14T16:19:46.382Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "GreenCube 리뷰: 9.99유로 1회 결제 Windows 데스크톱 AI로, Gemma 4를 오프라인에서 실행합니다. 요구 사항, 하드웨어 등급, 데이터 흐름, 미확인 사항을 정리했습니다.",
+        "new": "GreenCube 리뷰: 19.99유로 1회 결제 Windows 데스크톱 AI로, Gemma 4를 오프라인에서 실행합니다. 요구 사항, 하드웨어 등급, 데이터 흐름, 미확인 사항을 정리했습니다."
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e284e30a-4536-42d5-9c17-dbc7a05ff89f",
+    "slug": "/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat is a free, open-source RAG and Agent framework for local knowledge-base Q&A, built on LangChain. Verified install steps, license, and version history for 2026.",
+        "new": "Langchain-Chatchat review: free self-hosted RAG and agent app on LangChain. No update since November 2025; setup steps and known security reports."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "2be2de1b-0690-4520-b7ab-427ada1de737",
+    "slug": "/de/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat ist ein kostenloses, quelloffenes RAG- und Agent-Framework für lokale Wissensdatenbank-Q&A, basierend auf LangChain. Geprüfte Installation, Lizenz und Versionsgeschichte für 2026.",
+        "new": "Langchain-Chatchat im Test: kostenlose, selbst gehostete RAG- und Agent-App. Kein Update seit November 2025; Einrichtung und Sicherheitsmeldungen."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "79e1d8fa-0ed0-4851-af46-0b0afa27228b",
+    "slug": "/fr/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat est un framework RAG et Agent gratuit et open source pour les questions-réponses sur base de connaissances locale, basé sur LangChain. Installation, licence et historique vérifiés pour 2026.",
+        "new": "Avis Langchain-Chatchat : application RAG et agent gratuite et auto-hébergée. Sans mise à jour depuis novembre 2025 ; installation et sécurité."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "90132e21-7b14-47d6-8f47-24ae795323b5",
+    "slug": "/ja/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-ChatchatはLangChain上に構築された、無料・オープンソースのローカルナレッジベースQ&A向けRAG・Agentフレームワーク。2026年版のインストール手順、ライセンス、バージョン履歴を確認済みで掲載。",
+        "new": "Langchain-Chatchatレビュー：無料のセルフホスト型RAG・Agentアプリ。2025年11月以降更新なし。導入手順とセキュリティ報告を解説。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "d4213986-6e0e-4430-bcc2-90b01cdd6a72",
+    "slug": "/zh/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat 是基于 LangChain 打造的免费开源 RAG 与 Agent 框架，用于本地知识库问答。本文核实了 2026 年的安装步骤、许可证与版本历史。",
+        "new": "Langchain-Chatchat 评测：免费自托管的 RAG 与 Agent 应用。自 2025 年 11 月起未更新，附安装步骤与已公开的安全漏洞报告，供部署前参考。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "f0322b67-c8d6-4e47-9261-6b9dd0f0139a",
+    "slug": "/es/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat es un framework RAG y Agent gratuito y de código abierto para preguntas y respuestas sobre bases de conocimiento locales, basado en LangChain. Instalación, licencia e historial verificados para 2026.",
+        "new": "Análisis de Langchain-Chatchat: app RAG y de agentes gratuita y autoalojada. Sin actualizar desde noviembre de 2025; instalación y seguridad."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "82f6d711-cf19-483d-a1c6-36cfbfa5aba3",
+    "slug": "/pt/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat é um framework RAG e Agent gratuito e de código aberto para perguntas e respostas sobre bases de conhecimento locais, baseado em LangChain. Instalação, licença e histórico de versões verificados para 2026.",
+        "new": "Análise do Langchain-Chatchat: app de RAG e agentes gratuito e auto-hospedado. Sem atualização desde novembro de 2025; instalação e segurança."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "954c6b1d-d196-4167-a2b2-226d8197b831",
+    "slug": "/ar/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat إطار عمل RAG وAgent مجاني ومفتوح المصدر للأسئلة والأجوبة على قاعدة معرفة محلية، مبني على LangChain. خطوات تثبيت ورخصة وتاريخ إصدارات موثّقة لعام 2026.",
+        "new": "مراجعة Langchain-Chatchat: تطبيق RAG ووكلاء مجاني ذاتي الاستضافة. لا تحديثات منذ نوفمبر 2025، مع خطوات التثبيت وتقارير الثغرات الأمنية المنشورة."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "4af4e3af-2bf6-4ca9-98a1-b73d955ad676",
+    "slug": "/ko/power-local-llm/langchain-chatchat-review",
+    "date": "2026-12-14T16:19:46.417Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Langchain-Chatchat은 LangChain 기반의 무료 오픈소스 RAG·Agent 프레임워크로 로컬 지식베이스 질의응답에 사용됩니다. 2026년 기준으로 검증된 설치 방법, 라이선스, 버전 히스토리를 확인하세요.",
+        "new": "Langchain-Chatchat 리뷰: 무료 셀프호스트 RAG·에이전트 앱. 2025년 11월 이후 업데이트가 없으며 설치 절차와 보안 보고를 정리했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3a74ca83-95b0-4110-b51c-777ca6ed519c",
+    "slug": "/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "little-coder Review: A Coding Agent CLI Built for Small Local Models",
+        "new": "little-coder Review: A Coding Agent Harness for Small Local Models"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coder Review 2026: Coding Agent for Small LLMs",
+        "new": "little-coder Review: Coding Agent Harness for Small LLMs"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder is a free, open-source coding agent CLI tuned for small local models via llama.cpp, Ollama, or LM Studio. Install steps, features, and licensing for 2026.",
+        "new": "little-coder is a free, open-source coding agent harness on pi for small local models. Version 1.20.0, install, benchmarks and little-coder vs pi."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3f377a7d-9130-40f6-92df-20c032aa7505",
+    "slug": "/de/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "little-coder-Rezension: Ein Coding-Agent-CLI für kleine lokale Modelle",
+        "new": "little-coder-Test: Ein Coding-Agent-Harness für kleine lokale Modelle"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coder-Rezension 2026: Coding-Agent für kleine LLMs",
+        "new": "little-coder Test: Coding-Agent-Harness für kleine LLMs"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder ist ein kostenloser, quelloffener Coding-Agent-CLI für kleine lokale Modelle über llama.cpp, Ollama oder LM Studio. Installation, Funktionen und Lizenz für 2026.",
+        "new": "little-coder: kostenloser, quelloffener Coding-Agent-Harness auf pi für kleine lokale Modelle. Version 1.20.0, Installation, Benchmarks, Vergleich mit pi."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "c9341ed5-7663-4271-9cd5-3989e734cdb4",
+    "slug": "/fr/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "little-coder : un agent de code CLI conçu pour les petits modèles locaux",
+        "new": "little-coder : test d’un harnais d’agent de code pour petits modèles locaux"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coder 2026 : agent de code pour petits LLM",
+        "new": "little-coder : test du harnais d’agent pour petits LLM"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder est un agent de code CLI gratuit et open source, adapté aux petits modèles locaux via llama.cpp, Ollama ou LM Studio. Installation, fonctions et licence pour 2026.",
+        "new": "little-coder, harnais d’agent de code libre et gratuit sur pi pour petits modèles locaux : version 1.20.0, installation, benchmarks et comparaison avec pi."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "fa18c36d-da05-43b6-b1ba-483c662a585f",
+    "slug": "/ja/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "little-coderレビュー：小規模ローカルモデル向けのコーディングエージェントCLI",
+        "new": "little-coderレビュー: 小型ローカルLLM向けコーディングエージェント・ハーネス"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coderレビュー2026：小規模LLM向けコーディングエージェント",
+        "new": "little-coder評価: ローカルLLMエージェント"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coderは、llama.cpp、Ollama、LM Studio経由で小規模ローカルモデルに特化した無料・オープンソースのコーディングエージェントCLIです。2026年のインストール手順、機能、ライセンスを解説。",
+        "new": "little-coderは小型ローカルLLM向けの無料OSSコーディングエージェント。piを基盤とし、v1.20.0の導入手順、開発者公表のベンチマーク、piとの違いを解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "bab9d095-49ff-4f1e-9e11-887ffb59ae71",
+    "slug": "/zh/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "little-coder评测：为小型本地模型打造的编码代理CLI",
+        "new": "little-coder 评测:面向小型本地模型的编码智能体框架"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coder评测2026：面向小型LLM的编码代理",
+        "new": "little-coder评测:适合小型本地模型的编码智能体框架"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder是一款免费开源的编码代理CLI，通过llama.cpp、Ollama或LM Studio针对小型本地模型调优。了解2026年的安装步骤、功能与许可协议。",
+        "new": "little-coder是基于pi的免费开源编码智能体框架,面向小型本地模型。本文介绍v1.20.0版本、安装方法、开发者公布的基准测试结果,以及它与pi的区别和适用人群。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "79ce12f9-07f8-43de-8e83-2c1ccedb6b0e",
+    "slug": "/es/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Reseña de little-coder: un agente de codificación CLI creado para modelos locales pequeños",
+        "new": "Análisis de little-coder: un arnés de agente de código para modelos locales pequeños"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coder 2026: agente de código para LLM pequeños",
+        "new": "little-coder: análisis del arnés para LLM pequeños"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder es un agente de codificación CLI gratuito y de código abierto, ajustado para modelos locales pequeños vía llama.cpp, Ollama o LM Studio. Instalación, funciones y licencia para 2026.",
+        "new": "little-coder es un arnés de agente de código gratuito y abierto sobre pi para modelos locales pequeños: versión 1.20.0, instalación, benchmarks y pi."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "fb4c01bd-723f-4e52-a927-b0e644f107de",
+    "slug": "/pt/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Análise do little-coder: um agente de código CLI feito para pequenos modelos locais",
+        "new": "Análise do little-coder: um harness de agente de código para modelos locais pequenos"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coder: análise 2026 do agente de código para LLMs pequenos",
+        "new": "little-coder: análise do harness para LLMs pequenos"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder é um agente de código CLI gratuito e de código aberto ajustado para pequenos modelos locais via llama.cpp, Ollama ou LM Studio. Instalação, recursos e licença para 2026.",
+        "new": "little-coder é um harness de agente de código gratuito e aberto sobre o pi para modelos locais pequenos: versão 1.20.0, instalação, benchmarks e pi."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "a9fce1cb-2a41-406b-b9b0-7d548444da24",
+    "slug": "/ar/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مراجعة little-coder: أداة سطر أوامر لوكيل برمجي مصممة للنماذج المحلية الصغيرة",
+        "new": "مراجعة little-coder: إطار وكيل برمجي للنماذج المحلية الصغيرة"
+      },
+      {
+        "field": "seoTitle",
+        "old": "مراجعة little-coder 2026: وكيل برمجي للنماذج اللغوية الصغيرة",
+        "new": "مراجعة little-coder: وكيل برمجي للنماذج المحلية الصغيرة"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder أداة سطر أوامر مجانية ومفتوحة المصدر لوكيل برمجي مُهيّأة للنماذج المحلية الصغيرة عبر llama.cpp أو Ollama أو LM Studio. خطوات التثبيت والميزات والترخيص لعام 2026.",
+        "new": "little-coder إطار وكيل برمجي مجاني ومفتوح المصدر مبني على pi للنماذج المحلية الصغيرة: الإصدار 1.20.0 والتثبيت ونتائج الاختبارات والفرق عن pi."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e8469ed9-bd36-4b1e-b9a1-47e02bc17d36",
+    "slug": "/ko/power-local-llm/little-coder-review",
+    "date": "2026-12-14T16:19:46.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "little-coder 리뷰: 작은 로컬 모델을 위해 만들어진 코딩 에이전트 CLI",
+        "new": "little-coder 리뷰: 소형 로컬 모델용 코딩 에이전트 하네스"
+      },
+      {
+        "field": "seoTitle",
+        "old": "little-coder 리뷰 2026: 소형 LLM용 코딩 에이전트",
+        "new": "little-coder 리뷰: 소형 로컬 LLM 코딩 에이전트"
+      },
+      {
+        "field": "metaDescription",
+        "old": "little-coder는 llama.cpp, Ollama, LM Studio를 통한 작은 로컬 모델에 맞춰진 무료 오픈소스 코딩 에이전트 CLI입니다. 2026년 설치 방법, 기능, 라이선스를 정리했습니다.",
+        "new": "little-coder는 pi 기반의 무료 오픈소스 코딩 에이전트 하네스로 소형 로컬 모델에 맞춰졌습니다. v1.20.0, 설치 방법, 개발자 공개 벤치마크, pi와의 차이를 다룹니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "13 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "80b6ed54-a1d2-4d3f-8f46-71fb6ea02204",
+    "slug": "/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026: Rust MLX Server for Apple Silicon",
+        "new": "mlxcel Review: Rust MLX Server for Apple Silicon & CUDA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcel is a free, open-source Rust inference runtime for Apple Silicon and NVIDIA CUDA by Lablup. Verified install, features, and licensing for 2026.",
+        "new": "mlxcel is Lablup's free Rust MLX runtime for Apple Silicon, NVIDIA CUDA and AMD ROCm. Install options, WebUI, version 0.9.0, license and limits."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "387bfe04-db12-43e1-9422-b5b9cb351b7d",
+    "slug": "/de/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026: Rust-MLX-Server für Apple Silicon",
+        "new": "mlxcel Test: Rust-MLX-Server für Apple Silicon und CUDA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcel ist eine kostenlose, quelloffene Rust-Inferenz-Runtime von Lablup für Apple Silicon und NVIDIA CUDA. Geprüfte Installation, Funktionen und Lizenzierung für 2026.",
+        "new": "mlxcel ist Lablups kostenlose Rust-Runtime für MLX auf Apple Silicon, NVIDIA CUDA und AMD ROCm: Installation, WebUI, Version 0.9.0, Lizenz, Grenzen."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "bfff67cc-55b6-4f4c-bf74-c503448c635e",
+    "slug": "/fr/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026 : serveur MLX en Rust pour Apple Silicon",
+        "new": "Avis mlxcel : serveur MLX en Rust pour Apple et CUDA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcel est un runtime d'inférence Rust gratuit et open source de Lablup pour Apple Silicon et NVIDIA CUDA. Installation, fonctionnalités et licence vérifiées pour 2026.",
+        "new": "mlxcel, le runtime MLX en Rust et gratuit de Lablup pour Apple Silicon, NVIDIA CUDA et AMD ROCm : installation, WebUI, version 0.9.0, licence, limites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "2ecb726f-1859-4b63-a070-1752d7b0a362",
+    "slug": "/ja/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026: Apple Silicon向けRust製MLXサーバー",
+        "new": "mlxcelレビュー：Rust製MLXサーバー"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcelはLablupが開発した、Apple SiliconとNVIDIA CUDA向けの無料・オープンソースRust推論ランタイムです。2026年版のインストール方法、機能、ライセンスを検証しました。",
+        "new": "mlxcelはLablupの無料のRust製MLXランタイムです。Apple Silicon、NVIDIA CUDA、AMD ROCmへの対応、導入方法、WebUI、バージョン0.9.0、ライセンスと制限を解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "d8b48d62-dd4f-4a36-aee3-a2b4ffd34abe",
+    "slug": "/zh/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026：面向 Apple Silicon 的 Rust MLX 服务器",
+        "new": "mlxcel评测：Rust版MLX推理服务器"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcel 是 Lablup 开发的免费开源 Rust 推理运行时，支持 Apple Silicon 和 NVIDIA CUDA。2026 年版安装、功能与授权信息核实。",
+        "new": "mlxcel是Lablup开源的免费Rust版MLX推理运行时，支持Apple芯片、NVIDIA CUDA和AMD ROCm。本文介绍安装方式、WebUI、0.9.0版本、许可证与使用限制。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "c7495d5c-9eec-40d4-9811-9ceb1b95ab59",
+    "slug": "/es/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026: servidor MLX en Rust para Apple Silicon",
+        "new": "Reseña de mlxcel: servidor MLX en Rust para Mac y CUDA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcel es un runtime de inferencia en Rust gratuito y de código abierto de Lablup para Apple Silicon y NVIDIA CUDA. Instalación, funciones y licencia verificadas para 2026.",
+        "new": "mlxcel es el runtime MLX en Rust y gratuito de Lablup para Apple Silicon, NVIDIA CUDA y AMD ROCm: instalación, WebUI, versión 0.9.0, licencia y límites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ef22158c-f425-4107-8845-f85a9ea65ee1",
+    "slug": "/pt/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026: servidor MLX em Rust para Apple Silicon",
+        "new": "Análise do mlxcel: servidor MLX em Rust para Mac e CUDA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O mlxcel é um runtime de inferência em Rust gratuito e de código aberto da Lablup para Apple Silicon e NVIDIA CUDA. Instalação, recursos e licenciamento verificados para 2026.",
+        "new": "mlxcel é o runtime MLX em Rust e gratuito da Lablup para Apple Silicon, NVIDIA CUDA e AMD ROCm: instalação, WebUI, versão 0.9.0, licença e limites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "6894efbb-8cba-4edd-9c30-877f77d7ee8c",
+    "slug": "/ar/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة mlxcel 2026: خادم MLX بلغة Rust لأجهزة Apple Silicon",
+        "new": "مراجعة mlxcel: خادم MLX بلغة Rust لأجهزة Apple وCUDA"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcel هي بيئة تشغيل استدلال مجانية ومفتوحة المصدر بلغة Rust من Lablup لأجهزة Apple Silicon وNVIDIA CUDA. تحقّقنا من التثبيت والميزات والترخيص لعام 2026.",
+        "new": "mlxcel بيئة تشغيل MLX مجانية بلغة Rust من Lablup لشرائح Apple وNVIDIA CUDA وAMD ROCm: طرق التثبيت وواجهة WebUI والإصدار 0.9.0 والترخيص والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "7d45cd49-1346-4cf1-84f4-8342507b0e92",
+    "slug": "/ko/power-local-llm/mlxcel-review",
+    "date": "2026-12-14T16:19:46.486Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "mlxcel Review 2026: Apple Silicon용 Rust 기반 MLX 서버",
+        "new": "mlxcel 리뷰: Apple·CUDA용 Rust MLX 서버"
+      },
+      {
+        "field": "metaDescription",
+        "old": "mlxcel은 Lablup이 개발한 Apple Silicon과 NVIDIA CUDA용 무료 오픈소스 Rust 추론 런타임입니다. 2026년 기준 설치, 기능, 라이선스를 검증했습니다.",
+        "new": "mlxcel은 Lablup의 무료 Rust MLX 런타임입니다. Apple Silicon, CUDA, ROCm 지원, 설치 방법, WebUI, 0.9.0 버전, 라이선스와 제한을 정리합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "200d5efe-38c0-4f34-897b-1b0b625cac1b",
+    "slug": "/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT Review 2026: Android LLM Inference Server",
+        "new": "OlliteRT Review: Android LLM Server on LiteRT-LM"
+      },
+      {
+        "field": "metaDescription",
+        "old": "OlliteRT turns an Android phone into a fully local, OpenAI-compatible LLM inference server via Google's LiteRT-LM runtime. Requirements, install, and fit for 2026.",
+        "new": "OlliteRT review: the open-source Android LLM server on Google's LiteRT-LM. Models, RAM needs, API endpoints, APK install, security and limits."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3c429702-73ce-4815-8341-21e2e91992c6",
+    "slug": "/de/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT Review 2026: Android LLM-Inferenzserver",
+        "new": "OlliteRT Review: lokaler LLM-Server auf dem Android-Handy"
+      },
+      {
+        "field": "metaDescription",
+        "old": "OlliteRT verwandelt ein Android-Smartphone über Googles LiteRT-LM-Laufzeit in einen vollständig lokalen, OpenAI-kompatiblen LLM-Inferenzserver. Anforderungen, Installation und Eignung für 2026.",
+        "new": "OlliteRT: der quelloffene Android-LLM-Server auf Googles LiteRT-LM. Modelle, RAM-Bedarf, API-Endpunkte, APK-Installation, Sicherheit und Grenzen."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "9ca0bd3c-761a-47dd-bdfb-d9aa1cf8afc8",
+    "slug": "/fr/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT avis 2026 : serveur d'inférence LLM Android",
+        "new": "Avis OlliteRT : serveur LLM local sur téléphone Android"
+      },
+      {
+        "field": "metaDescription",
+        "old": "OlliteRT transforme un smartphone Android en serveur d'inférence LLM entièrement local et compatible OpenAI via le moteur LiteRT-LM de Google. Exigences, installation et pertinence pour 2026.",
+        "new": "OlliteRT : le serveur LLM open source pour Android basé sur LiteRT-LM de Google. Modèles, RAM, points d’API, installation APK, sécurité et limites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "a3ccc762-6ec7-478a-a50c-7c99285d8fce",
+    "slug": "/ja/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT レビュー2026:Android LLM 推論サーバー",
+        "new": "OlliteRTレビュー：AndroidのローカルLLMサーバー"
+      },
+      {
+        "field": "metaDescription",
+        "old": "OlliteRTは、GoogleのLiteRT-LMランタイム経由でAndroidスマートフォンを完全にローカルなOpenAI互換LLM推論サーバーに変えます。要件、インストール、2026年時点での適性。",
+        "new": "OlliteRTはGoogleのLiteRT-LMで動くオープンソースのAndroid向けLLMサーバー。対応モデル、必要RAM、API、APK導入、セキュリティと制限を解説。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "d671589a-0c0b-4c3e-8880-26b0b574f09f",
+    "slug": "/zh/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT 评测 2026:Android LLM 推理服务器",
+        "new": "OlliteRT评测：安卓手机上的本地大模型服务器"
+      },
+      {
+        "field": "metaDescription",
+        "old": "OlliteRT 通过 Google 的 LiteRT-LM 运行时,把 Android 手机变成完全本地、兼容 OpenAI 的 LLM 推理服务器。2026 年的要求、安装与适用性说明。",
+        "new": "OlliteRT是基于谷歌LiteRT-LM的开源安卓大模型服务器。本文介绍支持的模型、内存要求、API接口、APK安装方法、安全设置与局限。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e19a1ecb-d40c-49a5-a531-5e3b06ae58e5",
+    "slug": "/es/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT: Reseña 2026 del servidor de LLM para Android",
+        "new": "Análisis de OlliteRT: servidor LLM local en Android"
+      },
+      {
+        "field": "metaDescription",
+        "old": "OlliteRT convierte un teléfono Android en un servidor de inferencia de LLM totalmente local y compatible con OpenAI mediante el runtime LiteRT-LM de Google. Requisitos, instalación y encaje en 2026.",
+        "new": "OlliteRT: el servidor LLM de código abierto para Android sobre LiteRT-LM de Google. Modelos, RAM, endpoints de API, instalación APK, seguridad y límites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "bdabced3-a1cc-4e74-8573-4e7429d3f7c1",
+    "slug": "/pt/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT: Análise 2026 do servidor de LLM para Android",
+        "new": "Análise do OlliteRT: servidor LLM local no Android"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O OlliteRT transforma um celular Android em um servidor de inferência de LLM totalmente local e compatível com a OpenAI via runtime LiteRT-LM do Google. Requisitos, instalação e uso em 2026.",
+        "new": "OlliteRT: o servidor LLM de código aberto para Android com o LiteRT-LM do Google. Modelos, RAM, endpoints da API, instalação do APK, segurança e limites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "cbb1ebde-585a-472d-9b07-ca51793a0422",
+    "slug": "/ar/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة OlliteRT 2026: خادم استدلال LLM على أندرويد",
+        "new": "مراجعة OlliteRT: خادم LLM محلي على هاتف أندرويد"
+      },
+      {
+        "field": "metaDescription",
+        "old": "يحوّل OlliteRT هاتف أندرويد إلى خادم استدلال LLM محلي بالكامل ومتوافق مع OpenAI عبر بيئة تشغيل LiteRT-LM من Google. المتطلبات والتثبيت والملاءمة لعام 2026.",
+        "new": "OlliteRT خادم LLM مفتوح المصدر لأندرويد يعتمد على LiteRT-LM من Google: النماذج، الذاكرة المطلوبة، واجهات API، تثبيت APK، الأمان والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5bc2f396-4c31-495b-be14-58bdd3301576",
+    "slug": "/ko/power-local-llm/ollitert-review",
+    "date": "2026-12-14T16:19:46.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OlliteRT 리뷰 2026: 안드로이드 LLM 추론 서버",
+        "new": "OlliteRT 리뷰: 안드로이드용 로컬 LLM 서버"
+      },
+      {
+        "field": "metaDescription",
+        "old": "OlliteRT는 Google의 LiteRT-LM 런타임을 통해 안드로이드 폰을 완전 로컬, OpenAI 호환 LLM 추론 서버로 만듭니다. 2026년 요구 사항, 설치, 적합성을 다룹니다.",
+        "new": "OlliteRT는 Google LiteRT-LM 기반의 오픈소스 안드로이드 LLM 서버입니다. 지원 모델, 필요 RAM, API, APK 설치, 보안과 한계를 정리했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "11 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "2be23343-5bbe-43d7-a748-0dc8f46025ea",
+    "slug": "/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "PAIOS review: free, open-source Android chat app (Unlicense) for Google's on-device Gemini Nano. Features, supported devices, privacy details, limits, and how it compares to Layla and PocketPal AI.",
+        "new": "PAIOS (Personal AI Operating System) review: free Android app for local AI chat with Gemini Nano. Version 1.8.9, supported phones, privacy and limits."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "c6540245-8d58-4ed9-92a9-c8cf2c25652a",
+    "slug": "/de/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PAIOS-Rezension: Offline-Chat mit Gemini Nano",
+        "new": "PAIOS im Test: Gemini Nano offline auf Android nutzen"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PAIOS-Rezension: kostenlose, quelloffene Android-Chat-App (Unlicense) für Googles On-Device-Modell Gemini Nano. Funktionen, unterstützte Geräte, Datenschutz, Grenzen und Vergleich mit Layla und PocketPal AI.",
+        "new": "PAIOS (Personal AI Operating System) im Test: kostenlose Android-App für lokale KI mit Gemini Nano. Version 1.8.9, Geräte, Datenschutz und Grenzen."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "de6fe738-f610-4f2a-a075-8f1e0b80d244",
+    "slug": "/fr/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Avis PAIOS: chat Gemini Nano hors ligne sur Android",
+        "new": "Avis PAIOS : utiliser Gemini Nano hors ligne sur Android"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Avis PAIOS : application de chat Android gratuite et open source (Unlicense) pour Gemini Nano de Google sur l'appareil. Fonctionnalités, appareils compatibles, confidentialité, limites et comparaison avec Layla et PocketPal AI.",
+        "new": "Avis PAIOS (Personal AI Operating System) : appli Android gratuite d’IA locale avec Gemini Nano. Version 1.8.9, appareils, confidentialité et limites."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "138de4fe-765e-4cf4-8f37-6c9678887012",
+    "slug": "/ja/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PAIOSレビュー:AndroidのオフラインGemini Nanoチャット",
+        "new": "PAIOSレビュー：AndroidでGemini Nanoをオフライン利用"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PAIOSレビュー:Googleのオンデバイス「Gemini Nano」向け無料オープンソース(Unlicense)Androidチャットアプリ。機能、対応機種、プライバシー、制約、LaylaやPocketPal AIとの比較を解説。",
+        "new": "PAIOS（Personal AI Operating System）レビュー。Gemini Nanoを使う無料のローカルAIアプリ。バージョン1.8.9の対応機種、プライバシー、制約を解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "7f6f4627-6d70-41a6-83fb-86e7a7d7ddef",
+    "slug": "/zh/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PAIOS评测：Android离线Gemini Nano聊天应用",
+        "new": "PAIOS评测：安卓手机上离线使用Gemini Nano"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PAIOS评测：面向Google设备端Gemini Nano的免费开源Android聊天应用（Unlicense）。功能、支持的设备、隐私细节、局限，以及与Layla和PocketPal AI的对比。",
+        "new": "PAIOS（Personal AI Operating System）评测：基于Gemini Nano的免费安卓本地AI应用。介绍1.8.9版本的支持机型、隐私与主要局限。"
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "57bced86-3e2a-45ac-baf6-98e094966db7",
+    "slug": "/es/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Reseña PAIOS: chat offline con Gemini Nano en Android",
+        "new": "PAIOS a examen: Gemini Nano sin conexión en Android"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Reseña de PAIOS: app de chat gratuita y de código abierto (Unlicense) para Android que usa Gemini Nano de Google en el dispositivo. Funciones, dispositivos compatibles, privacidad, límites y comparación con Layla y PocketPal AI.",
+        "new": "Análisis de PAIOS (Personal AI Operating System): app Android gratuita de IA local con Gemini Nano. Versión 1.8.9, móviles, privacidad y límites."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "be105892-ae18-482d-b94b-83edaed7f4c1",
+    "slug": "/pt/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Análise do PAIOS: chat offline com Gemini Nano",
+        "new": "PAIOS em análise: Gemini Nano offline no Android"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Análise do PAIOS: aplicativo de chat Android gratuito e de código aberto (Unlicense) para o Gemini Nano no dispositivo. Recursos, aparelhos compatíveis, privacidade, limites e comparação com Layla e PocketPal AI.",
+        "new": "Análise do PAIOS (Personal AI Operating System): app Android grátis de IA local com Gemini Nano. Versão 1.8.9, aparelhos, privacidade e limites."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "b9140b5a-2902-49ed-b228-86368b04cde3",
+    "slug": "/ar/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة PAIOS: دردشة Gemini Nano دون إنترنت لأندرويد",
+        "new": "مراجعة PAIOS: استخدام Gemini Nano دون إنترنت على Android"
+      },
+      {
+        "field": "metaDescription",
+        "old": "مراجعة PAIOS: تطبيق دردشة أندرويد مجاني ومفتوح المصدر (Unlicense) لنموذج Gemini Nano من جوجل على الجهاز. الميزات والأجهزة المدعومة وتفاصيل الخصوصية والقيود والمقارنة مع Layla وPocketPal AI.",
+        "new": "مراجعة PAIOS (Personal AI Operating System): تطبيق Android مجاني للذكاء الاصطناعي المحلي مع Gemini Nano. الإصدار 1.8.9 والأجهزة والخصوصية والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "0398df49-b68b-4556-9bb6-4630eddee4f6",
+    "slug": "/ko/power-local-llm/paios-review",
+    "date": "2026-12-14T16:19:46.564Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PAIOS 리뷰: 안드로이드 오프라인 Gemini Nano 채팅",
+        "new": "PAIOS 리뷰: 안드로이드에서 Gemini Nano 오프라인 사용"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PAIOS 리뷰: 구글의 온디바이스 Gemini Nano를 위한 무료 오픈소스(Unlicense) 안드로이드 채팅 앱. 기능, 지원 기기, 개인정보 보호 세부 사항, 한계, 그리고 Layla 및 PocketPal AI와의 비교.",
+        "new": "PAIOS(Personal AI Operating System) 리뷰. Gemini Nano를 쓰는 무료 안드로이드 로컬 AI 앱. 1.8.9 버전의 지원 기기, 개인정보, 한계를 정리합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "6 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "b4e10efe-7fa1-4372-aff4-715d59106fec",
+    "slug": "/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Private Mind review: a free, MIT-licensed offline AI chat app for iPhone and Android with on-device document Q&A. Models, privacy, web search, and limits.",
+        "new": "Private Mind AI review: a free, MIT-licensed local AI chat app for iPhone and Android with document Q&A, read aloud, optional web search, and limits."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3b0903d8-9d24-48ca-a5eb-692df8f3c1f2",
+    "slug": "/de/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Private-Mind-Rezension: kostenlose, MIT-lizenzierte Offline-KI-Chat-App für iPhone und Android mit Dokumenten-Q&A. Modelle, Datenschutz, Websuche und Grenzen.",
+        "new": "Private Mind AI im Test: kostenlose, MIT-lizenzierte lokale KI-Chat-App für iPhone und Android mit Dokumentenfragen, Vorlesen, Websuche und Grenzen."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5c8a31db-2009-4129-8a22-3f162f5684bb",
+    "slug": "/es/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Análisis de Private Mind: app de chat de IA offline, gratuita y MIT para iPhone y Android, con preguntas sobre documentos en el dispositivo. Modelos y límites.",
+        "new": "Reseña de Private Mind AI: app de IA local gratuita con licencia MIT para iPhone y Android, con preguntas sobre documentos, voz, web y límites."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "facabda3-367e-49ae-8a29-a3e77d88d478",
+    "slug": "/fr/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Avis Private Mind : app de chat IA hors ligne, gratuite et sous licence MIT, pour iPhone et Android, avec Q&R sur documents. Modèles, confidentialité, limites.",
+        "new": "Avis Private Mind AI : appli d'IA locale gratuite sous licence MIT pour iPhone et Android, questions sur documents, lecture vocale, web et limites."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "7cc65a97-5ff9-44a1-bd32-1e0e57a5abeb",
+    "slug": "/ja/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Private Mindレビュー:端末内ドキュメントQ&Aを備えた、iPhone・Android向けの無料MITライセンスのオフラインAIチャットアプリ。モデル、プライバシー、Web検索、制約を解説します。",
+        "new": "Private Mind AIレビュー。iPhoneとAndroid向けの無料・MITライセンスのローカルAIチャット。文書Q&A、読み上げ、Web検索と注意点を解説。"
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "fc12ee4e-c891-43a4-9c96-ed1639f27d14",
+    "slug": "/pt/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Análise do Private Mind: chat de IA offline, gratuito, licença MIT, para iPhone e Android, com perguntas sobre documentos. Modelos, privacidade e limites.",
+        "new": "Análise do Private Mind AI: app de IA local grátis com licença MIT para iPhone e Android, com perguntas sobre documentos, voz, web e limites."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "04851a6d-96d1-4f0c-855c-bdb362782c69",
+    "slug": "/ar/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "مراجعة Private Mind: تطبيق دردشة مجاني بترخيص MIT دون اتصال لـ iPhone وأندرويد مع أسئلة على المستندات داخل الجهاز. النماذج والخصوصية والبحث على الويب.",
+        "new": "مراجعة Private Mind AI: تطبيق ذكاء اصطناعي محلي مجاني برخصة MIT على iPhone وAndroid، مع أسئلة المستندات والقراءة الصوتية والبحث والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5efb44ee-cfef-4dc8-821a-6e179459c6d7",
+    "slug": "/zh/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Private Mind 评测:免费、MIT 许可的 iPhone 和 Android 离线 AI 聊天应用,支持设备端文档问答。涵盖模型、隐私、网页搜索与局限。",
+        "new": "Private Mind AI 评测:适用于 iPhone 和 Android 的免费本地 AI 聊天应用,MIT 许可证,支持文档问答、朗读和可选联网搜索,并说明局限。"
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "bb362d3c-826d-4a82-a891-7fd3c1cb8138",
+    "slug": "/ko/power-local-llm/private-mind-review",
+    "date": "2026-12-14T16:19:46.596Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Private Mind 리뷰: 온디바이스 문서 Q&A를 갖춘 iPhone·Android용 무료 MIT 라이선스 오프라인 AI 채팅 앱입니다. 제공 모델, 개인정보 처리, 유일하게 온라인으로 연결되는 선택형 웹 검색, 그리고 출처로 확인되지 않은 한계까지 정리했습니다.",
+        "new": "Private Mind AI 리뷰: iPhone과 Android용 무료 MIT 라이선스 로컬 AI 채팅 앱. 문서 질의응답, 읽어주기, 선택형 웹 검색과 한계를 정리합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "9 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ffc8250c-f0db-4d24-9e1f-be25ed1c2579",
+    "slug": "/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.628Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekick Review: Native macOS Local AI Chat App",
+        "new": "Sidekick Review: Local AI Assistant for Mac (macOS)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekick is a free, open-source, native macOS app that chats with a local LLM over your files and folders. Here is how it installs, what it does, and who it fits.",
+        "new": "Sidekick is a free, open-source local AI assistant for Mac that chats over your files and folders. Install command, macOS requirements and limits."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ff3e2181-3c60-47d9-9f0b-45e4e0c0de2f",
+    "slug": "/de/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.628Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekick Review: Native macOS-App für lokale KI-Chats",
+        "new": "Sidekick Review: Lokale KI-App für den Mac (macOS)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekick ist eine kostenlose, quelloffene, native macOS-App, die mit einem lokalen LLM über Ihre Dateien und Ordner chattet. So installiert und funktioniert sie, und dafür eignet sie sich.",
+        "new": "Was ist Sidekick? Eine kostenlose, quelloffene lokale KI-App für den Mac, die mit Dateien und Ordnern chattet. Installation, macOS-Anforderungen, Grenzen."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "04d22754-2f55-40b2-b92d-c668546333d9",
+    "slug": "/fr/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.628Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekick Review: app de chat IA locale native macOS",
+        "new": "Sidekick : avis sur cette IA locale pour Mac (macOS)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekick est une app macOS native et open source qui dialogue avec un LLM local à partir de vos fichiers et dossiers. Voici son installation, ses fonctions et à qui elle convient.",
+        "new": "Sidekick est une application d'IA locale pour Mac, gratuite et open source, qui dialogue avec vos fichiers. Installation, macOS requis et limites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "7e66e0e5-e49b-4418-8d14-0ec61850445d",
+    "slug": "/ja/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.628Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekickレビュー:ネイティブmacOSローカルAIチャットアプリ",
+        "new": "Sidekickレビュー:Mac向けローカルAIアプリ"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekickは無料・オープンソースのネイティブmacOSアプリで、自分のファイルやフォルダを使ってローカルLLMとチャットできます。インストール方法、機能、向いている人を解説します。",
+        "new": "Sidekickは無料・オープンソースのMac向けローカルAIアプリ。ファイルやフォルダを使ってチャットできます。インストール方法、macOS要件、制限を解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "a4fe679c-bf3f-4a70-9715-af64edf882dc",
+    "slug": "/zh/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.628Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekick评测:原生macOS本地AI聊天应用",
+        "new": "Sidekick是什么?Mac本地AI应用评测与安装"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekick是一款免费、开源的原生macOS应用,可通过您自己的文件和文件夹与本地LLM对话。以下是它的安装方式、功能表现,以及适合哪些人使用。",
+        "new": "Sidekick是什么?一款免费开源的Mac本地AI应用,可基于你的文件和文件夹对话,界面支持简体中文。本文介绍安装方法、macOS要求与局限。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "62c70e24-9e02-46ee-9df4-6193c82ee4e1",
+    "slug": "/es/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.628Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekick Review: chat con IA local nativo en macOS",
+        "new": "Sidekick: qué es y review de la IA local para Mac"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekick es una app nativa para macOS, gratuita y de código abierto, que chatea con un LLM local sobre tus archivos y carpetas. Así se instala, qué hace y para quién es adecuada.",
+        "new": "Qué es Sidekick: una app de IA local para Mac, gratuita y de código abierto, que chatea con tus archivos. Instalación, requisitos de macOS y límites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "cf78ab4c-b645-4c76-a829-2a732372b93c",
+    "slug": "/pt/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.628Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekick Review: app de IA local nativo para macOS",
+        "new": "Sidekick: o que é e review da IA local para o Mac"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O Sidekick é um app nativo para macOS, gratuito e de código aberto, que conversa com um LLM local usando seus arquivos e pastas. Veja como instala, o que faz e para quem é indicado.",
+        "new": "O que é o Sidekick: um app de IA local para Mac, gratuito e de código aberto, que conversa com seus arquivos. Instalação, requisitos do macOS e limites."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3ceef1b2-14df-49d9-b7b0-d40895eec77d",
+    "slug": "/ar/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.629Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة Sidekick: تطبيق macOS أصلي للذكاء الاصطناعي المحلي",
+        "new": "مراجعة Sidekick: تطبيق ذكاء اصطناعي محلي لـ Mac"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekick تطبيق macOS أصلي، مجاني ومفتوح المصدر، يتحاور مع نموذج لغوي محلي اعتمادًا على ملفاتك ومجلداتك. إليك كيفية تثبيته وما يفعله ولمن يناسب.",
+        "new": "Sidekick تطبيق ذكاء اصطناعي محلي لأجهزة Mac، مجاني ومفتوح المصدر، يحاور ملفاتك ومجلداتك. طريقة التثبيت ومتطلبات macOS والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "39d9aa0e-ae5f-487d-b107-f1f9ed8cef68",
+    "slug": "/ko/power-local-llm/sidekick-review",
+    "date": "2026-12-14T16:19:46.629Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Sidekick 리뷰: 네이티브 macOS 로컬 AI 채팅 앱",
+        "new": "Sidekick 리뷰: Mac용 로컬 AI 앱 살펴보기"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sidekick은 파일과 폴더를 활용해 로컬 LLM과 채팅할 수 있는 무료 오픈소스 네이티브 macOS 앱입니다. 설치 방법, 기능, 적합한 대상을 설명합니다.",
+        "new": "Sidekick은 파일과 폴더를 바탕으로 대화하는 무료 오픈소스 Mac용 로컬 AI 앱입니다. 설치 방법, macOS 요구 사항과 한계를 정리했습니다."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "0216e92d-9696-4045-8eef-ca04d3ccf38a",
+    "slug": "/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.665Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Surf Review: Deta's Open-Source AI Notebook",
+        "new": "Deta Surf Review: Open-Source AI Notebook for Local AI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Surf Review: Deta's Open-Source AI Notebook",
+        "new": "Deta Surf Review: Open-Source AI Notebook for Local AI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Surf is Deta's free, open-source AI notebook for files, PDFs, and webpages, with local, open, or cloud model choice. Verified downloads and license for 2026.",
+        "new": "Deta Surf review: free, open-source AI notebook for files, PDFs and web pages with local AI or cloud models. Last release April 2026; check upkeep first."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "0038baa0-ca3c-422a-b322-6ba03d699479",
+    "slug": "/de/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.665Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Surf Review: Detas Open-Source-KI-Notizbuch",
+        "new": "Deta Surf Test: Open-Source-KI-Notizbuch für lokale KI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Surf Review: Detas Open-Source-KI-Notizbuch",
+        "new": "Deta Surf Test: Open-Source-KI-Notizbuch für lokale KI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Surf ist Detas kostenloses, quelloffenes KI-Notizbuch für Dateien, PDFs und Webseiten mit freier Modellwahl (lokal, offen, Cloud). Verifizierte Downloads und Lizenz für 2026.",
+        "new": "Deta Surf im Test: kostenloses Open-Source-KI-Notizbuch für Dateien, PDFs und Webseiten, mit lokaler KI oder Cloud. Letzter Release April 2026: prüfen."
+      },
+      {
+        "field": "faqs",
+        "old": "12 FAQ item(s)",
+        "new": "16 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "77619b38-0880-435b-a516-b2f825134e7a",
+    "slug": "/fr/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.666Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Surf: avis sur le carnet IA open source de Deta",
+        "new": "Deta Surf : avis sur le carnet IA open source et local"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Surf: avis sur le carnet IA open source de Deta",
+        "new": "Deta Surf : avis sur le carnet IA open source et local"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Surf est le carnet IA gratuit et open source de Deta pour fichiers, PDF et pages web, avec choix de modèle local, ouvert ou cloud. Téléchargements et licence vérifiés pour 2026.",
+        "new": "Avis sur Deta Surf : carnet IA gratuit et open source pour fichiers, PDF et pages web, avec IA locale ou cloud. Dernière release : avril 2026, à vérifier."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "9a280a59-66df-4a30-b19c-c3aac3897230",
+    "slug": "/ja/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.666Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Surfレビュー:Deta製オープンソースAIノートブック",
+        "new": "Deta Surfレビュー:ローカルAI対応のOSSノート"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Surfレビュー:Deta製オープンソースAIノートブック",
+        "new": "Deta Surfレビュー:ローカルAI対応のOSSノート"
+      },
+      {
+        "field": "metaDescription",
+        "old": "SurfはDeta製の無料・オープンソースAIノートブック。ファイル・PDF・WebページをローカルまたはクラウドAIモデルで整理。2026年版の検証済みダウンロードとライセンス情報。",
+        "new": "Deta Surfレビュー。ファイル・PDF・WebページをまとめてAIノートを作る無料のオープンソースアプリで、ローカルAIにも対応。最新リリースは2026年4月のため、更新状況の確認が必要です。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "d8f37be3-d89d-4a52-9988-0dfafe503840",
+    "slug": "/zh/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.666Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Surf 评测：Deta 的开源 AI 笔记本应用",
+        "new": "Deta Surf 评测：支持本地 AI 的开源笔记本应用"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Surf 评测：Deta 的开源 AI 笔记本应用",
+        "new": "Deta Surf 评测：支持本地 AI 的开源笔记本应用"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Surf 是 Deta 推出的免费开源 AI 笔记本应用，支持文件、PDF 和网页整理，可自由选择本地、开源或云端模型。2026年验证的下载方式与许可证信息。",
+        "new": "Deta Surf 评测：免费开源的 AI 笔记本应用，整理文件、PDF 和网页并生成笔记，支持本地 AI 或云端模型。最新版本发布于 2026 年 4 月，使用前请确认维护状态。"
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "b0a86d39-ccbe-4d55-b51f-a9d26cb8fafd",
+    "slug": "/es/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.666Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Surf Review: el cuaderno de IA de código abierto de Deta",
+        "new": "Deta Surf: reseña del cuaderno de IA local y abierto"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Surf Review: el cuaderno de IA de código abierto de Deta",
+        "new": "Deta Surf: reseña del cuaderno de IA local y abierto"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Surf es el cuaderno de IA gratuito y de código abierto de Deta para archivos, PDF y páginas web, con opción de modelo local, abierto o en la nube. Descargas y licencia verificadas para 2026.",
+        "new": "Reseña de Deta Surf: cuaderno de IA gratuito y abierto para archivos, PDF y webs, con IA local o en la nube. Última versión: abril de 2026; compruébalo."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "99872924-5f30-4608-8793-5a4ea6d5c8be",
+    "slug": "/ar/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.666Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مراجعة Surf: دفتر ملاحظات Deta مفتوح المصدر بالذكاء الاصطناعي",
+        "new": "مراجعة Deta Surf: دفتر مفتوح المصدر للذكاء الاصطناعي المحلي"
+      },
+      {
+        "field": "seoTitle",
+        "old": "مراجعة Surf: دفتر ملاحظات Deta مفتوح المصدر بالذكاء الاصطناعي",
+        "new": "مراجعة Deta Surf: دفتر مفتوح المصدر للذكاء الاصطناعي المحلي"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Surf هو دفتر ملاحظات Deta المجاني ومفتوح المصدر بالذكاء الاصطناعي للملفات وملفات PDF وصفحات الويب، مع إمكانية اختيار نموذج محلي أو مفتوح أو سحابي. روابط تنزيل ورخصة موثقة لعام 2026.",
+        "new": "مراجعة Deta Surf: دفتر ملاحظات مجاني ومفتوح المصدر للملفات وPDF وصفحات الويب، بذكاء اصطناعي محلي أو سحابي. آخر إصدار في أبريل 2026، فتحقّق من صيانته."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "1a446bb6-3476-4da9-b9ac-f3db9e5850e2",
+    "slug": "/ko/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.666Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Surf 리뷰: Deta의 오픈소스 AI 노트북",
+        "new": "Deta Surf 리뷰: 로컬 AI 지원 오픈소스 AI 노트북"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Surf 리뷰: Deta의 오픈소스 AI 노트북",
+        "new": "Deta Surf 리뷰: 로컬 AI 지원 오픈소스 AI 노트북"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Surf는 파일·PDF·웹페이지를 위한 Deta의 무료 오픈소스 AI 노트북으로, 로컬·오픈·클라우드 모델을 선택할 수 있습니다. 2026년 기준 검증된 다운로드와 라이선스 정보를 확인하세요.",
+        "new": "Deta Surf 리뷰: 파일, PDF, 웹페이지를 정리해 AI 노트를 만드는 무료 오픈소스 앱으로 로컬 AI와 클라우드 모델을 지원합니다. 최신 릴리스는 2026년 4월이므로 유지 관리 상태를 확인하십시오."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "34193e23-0a29-4bf5-9805-e1696c9924b1",
+    "slug": "/pt/power-local-llm/surf-review",
+    "date": "2026-12-14T16:19:46.666Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Avaliação do Surf: o Notebook de IA Open Source da Deta",
+        "new": "Deta Surf: avaliação do notebook de IA local e aberto"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Avaliação do Surf: Notebook de IA Open Source da Deta",
+        "new": "Deta Surf: avaliação do notebook de IA local e aberto"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O Surf é o notebook de IA gratuito e open source da Deta para arquivos, PDFs e páginas da web, com escolha entre modelo local, aberto ou na nuvem. Downloads verificados e licença para 2026.",
+        "new": "Avaliação do Deta Surf: notebook de IA grátis e open source para arquivos, PDFs e páginas, com IA local ou nuvem. Último release: abril de 2026; confira."
+      },
+      {
+        "field": "faqs",
+        "old": "10 FAQ item(s)",
+        "new": "14 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ffb4f7fb-0d7d-4196-87da-5a38b396f023",
+    "slug": "/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Tina Review: iPhone Client for Ollama, llama.cpp and ComfyUI",
+        "new": "Tina Review: Ollama Client for iPhone with ComfyUI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Tina Review: iPhone Client for Ollama, llama.cpp and ComfyUI",
+        "new": "Tina Review: Ollama Client for iPhone with ComfyUI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Tina review: iPhone and Mac client for your own Ollama, llama.cpp and ComfyUI servers plus on-device models. Pricing, iOS 26 requirement, privacy label, limits, and alternatives.",
+        "new": "Tina review: connect your iPhone to Ollama, llama.cpp and ComfyUI, or run models on the device. Setup, pricing, iOS 26 requirement, alternatives."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "29e720c6-6fd9-41bf-8d72-0845eccfc1ca",
+    "slug": "/de/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Tina-Rezension: iPhone-Client für Ollama, llama.cpp und ComfyUI",
+        "new": "Tina-Test: Ollama-Client für das iPhone mit ComfyUI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Tina-Rezension: iPhone-Client für Ollama, llama.cpp und ComfyUI",
+        "new": "Tina-Test: Ollama-Client für das iPhone mit ComfyUI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Tina-Rezension: iPhone- und Mac-Client für Ihre eigenen Ollama-, llama.cpp- und ComfyUI-Server sowie On-Device-Modelle. Preise, iOS-26-Voraussetzung, Datenschutzangaben, Grenzen und Alternativen.",
+        "new": "Tina-Test: iPhone mit Ollama, llama.cpp und ComfyUI verbinden oder Modelle auf dem Gerät ausführen. Einrichtung, Preise, iOS 26 und Alternativen."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "8ba32ccd-3a72-47f9-a463-becb7ef33dfe",
+    "slug": "/fr/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Avis Tina: client iPhone pour Ollama, llama.cpp et ComfyUI",
+        "new": "Avis Tina : client Ollama pour iPhone avec ComfyUI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Avis Tina: client iPhone pour Ollama, llama.cpp et ComfyUI",
+        "new": "Avis Tina : client Ollama pour iPhone avec ComfyUI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Avis Tina : client iPhone et Mac pour vos propres serveurs Ollama, llama.cpp et ComfyUI, plus modèles sur l'appareil. Tarifs, prérequis iOS 26, confidentialité, limites et alternatives.",
+        "new": "Avis Tina : reliez votre iPhone à Ollama, llama.cpp et ComfyUI, ou exécutez des modèles sur l'appareil. Réglages, tarifs, iOS 26 requis, alternatives."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "eb2b6e8a-d477-40db-b0db-aa7cd9ecde6e",
+    "slug": "/ja/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Tinaレビュー:Ollama・llama.cpp・ComfyUI対応のiPhoneクライアント",
+        "new": "Tinaレビュー：iPhoneでOllama・ComfyUI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Tinaレビュー:Ollama・llama.cpp・ComfyUI対応iPhoneクライアント",
+        "new": "Tinaレビュー：iPhoneでOllama・ComfyUI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Tinaレビュー:自分のOllama、llama.cpp、ComfyUIサーバーとオンデバイスモデルに対応するiPhoneとMac向けクライアント。料金、iOS 26の要件、プライバシー表示、制約、代替アプリを解説。",
+        "new": "Tinaレビュー：iPhoneからOllama・llama.cpp・ComfyUIに接続する方法、端末上のモデル、料金、iOS 26の要件、代替アプリを解説します。"
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "60a8e321-95e6-4ab8-bdac-3d54421496f3",
+    "slug": "/zh/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Tina评测：适用于Ollama、llama.cpp和ComfyUI的iPhone客户端",
+        "new": "Tina评测：iPhone上的Ollama与ComfyUI客户端"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Tina评测：Ollama、llama.cpp和ComfyUI的iPhone客户端",
+        "new": "Tina评测：iPhone上的Ollama与ComfyUI客户端"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Tina评测：适用于自建Ollama、llama.cpp和ComfyUI服务器及设备端模型的iPhone和Mac客户端。定价、iOS 26要求、隐私标签、局限与替代方案。",
+        "new": "Tina评测：如何用iPhone连接Ollama、llama.cpp和ComfyUI，或在设备上运行模型。涵盖连接设置、价格、iOS 26要求以及其他替代应用。"
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "0085d5aa-16a4-4238-b45f-37bd57a35e14",
+    "slug": "/es/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Reseña de Tina: cliente para iPhone de Ollama, llama.cpp y ComfyUI",
+        "new": "Reseña de Tina: cliente de Ollama para iPhone y ComfyUI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Reseña de Tina: cliente iPhone para Ollama, llama.cpp y ComfyUI",
+        "new": "Reseña de Tina: cliente de Ollama para iPhone y ComfyUI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Reseña de Tina: cliente para iPhone y Mac de tus propios servidores Ollama, llama.cpp y ComfyUI, además de modelos en el dispositivo. Precios, requisito de iOS 26, privacidad, límites y alternativas.",
+        "new": "Reseña de Tina: conecta tu iPhone a Ollama, llama.cpp y ComfyUI o ejecuta modelos en el dispositivo. Configuración, precios, iOS 26 y alternativas."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "0e211cb1-e79e-4bd5-8f5e-e20d9b15c8a7",
+    "slug": "/pt/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Análise do Tina: cliente para iPhone com Ollama, llama.cpp e ComfyUI",
+        "new": "Análise do Tina: cliente Ollama para iPhone e ComfyUI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Análise do Tina: cliente iPhone para Ollama, llama.cpp e ComfyUI",
+        "new": "Análise do Tina: cliente Ollama para iPhone e ComfyUI"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Análise do Tina: cliente para iPhone e Mac que se conecta aos seus servidores Ollama, llama.cpp e ComfyUI, além de modelos no dispositivo. Preços, exigência do iOS 26, privacidade, limites e alternativas.",
+        "new": "Análise do Tina: conecte o iPhone ao Ollama, llama.cpp e ComfyUI ou rode modelos no aparelho. Configuração, preços, exigência do iOS 26 e alternativas."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "cc44e3a7-5a2f-4cd5-8e21-d9b32b5c27a7",
+    "slug": "/ar/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مراجعة Tina: عميل آيفون لـ Ollama وllama.cpp وComfyUI",
+        "new": "مراجعة Tina: عميل Ollama وComfyUI على iPhone"
+      },
+      {
+        "field": "seoTitle",
+        "old": "مراجعة Tina: عميل آيفون لـ Ollama وllama.cpp وComfyUI",
+        "new": "مراجعة Tina: عميل Ollama وComfyUI على iPhone"
+      },
+      {
+        "field": "metaDescription",
+        "old": "مراجعة Tina: عميل لآيفون وماك لخوادم Ollama وllama.cpp وComfyUI الخاصة بك إضافة إلى نماذج على الجهاز. الأسعار ومتطلب iOS 26 وتسمية الخصوصية والقيود والبدائل.",
+        "new": "مراجعة Tina: اربط iPhone بخوادم Ollama وllama.cpp وComfyUI أو شغّل النماذج على الجهاز. طريقة الإعداد والأسعار واشتراط iOS 26 والبدائل."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "46183aae-c8a8-43de-9b25-509562c6061e",
+    "slug": "/ko/power-local-llm/tina-review",
+    "date": "2026-12-14T16:19:46.700Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Tina 리뷰: Ollama, llama.cpp, ComfyUI용 아이폰 클라이언트",
+        "new": "Tina 리뷰: 아이폰용 Ollama·ComfyUI 앱"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Tina 리뷰: Ollama, llama.cpp, ComfyUI용 아이폰 클라이언트",
+        "new": "Tina 리뷰: 아이폰용 Ollama·ComfyUI 앱"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Tina 리뷰: 직접 운영하는 Ollama, llama.cpp, ComfyUI 서버와 온디바이스 모델을 위한 아이폰 및 Mac 클라이언트. 가격, iOS 26 요구 사항, 개인정보 보호 라벨, 한계, 대안.",
+        "new": "Tina 리뷰: 아이폰에서 Ollama, llama.cpp, ComfyUI에 연결하거나 기기에서 모델을 실행하는 방법. 설정, 가격, iOS 26 요구 사항, 대안 앱."
+      },
+      {
+        "field": "faqs",
+        "old": "5 FAQ item(s)",
+        "new": "7 FAQ item(s), 3 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "6605e8c9-ed4a-4493-bf97-88ef4c9b870f",
+    "slug": "/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "WeChat + Local LLM Integration: Developer Guide 2026",
+        "new": "WeChat + Local LLM 2026: Official ClawBot Setup Guide"
+      },
+      {
+        "field": "seoTitle",
+        "old": "WeChat Local LLM Integration 2026: Ollama API Setup",
+        "new": "WeChat LLM: Connect a Local Model via ClawBot (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Connect WeChat to a local LLM in 2026. Three patterns: WeChatFerry, HTTP webhook, mini PC Ollama server. Qwen3 8B for Chinese. No cloud API.",
+        "new": "Connect WeChat to a local LLM through Tencent's ClawBot plugin with OpenClaw or CowAgent and Ollama. WeChatFerry was archived in July 2026. Setup, limits."
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "9add445b-7502-4707-8434-5c108cebaca9",
+    "slug": "/de/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "WeChat + Lokales LLM: Entwicklerleitfaden 2026",
+        "new": "WeChat + lokales LLM 2026: Anleitung mit ClawBot"
+      },
+      {
+        "field": "seoTitle",
+        "old": "WeChat mit lokalem LLM verbinden 2026: Ollama-API",
+        "new": "WeChat mit lokalem LLM verbinden: ClawBot (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "WeChat mit lokalem LLM verbinden 2026: WeChatFerry (Windows), HTTP-Webhook-Brücke, Mini-PC-Ollama-Server. Qwen3 8B für Chinesisch. Keine Cloud-API.",
+        "new": "WeChat mit einem lokalen LLM verbinden: über Tencents ClawBot-Plugin mit OpenClaw oder CowAgent und Ollama. WeChatFerry ist seit Juli 2026 archiviert."
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "26b4994b-d2a2-413e-9951-9b8bf07d487c",
+    "slug": "/fr/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "WeChat + LLM local : Guide développeur 2026",
+        "new": "WeChat + LLM local 2026 : guide ClawBot officiel"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Intégration WeChat LLM local 2026 | Pont API Ollama",
+        "new": "WeChat et LLM local : connexion via ClawBot (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Connecter WeChat à un LLM local en 2026 : WeChatFerry (Windows), pont HTTP webhook, serveur mini PC Ollama. Qwen3 8B pour le chinois. Sans API cloud.",
+        "new": "Reliez WeChat à un LLM local via le plugin ClawBot de Tencent, avec OpenClaw ou CowAgent et Ollama. WeChatFerry est archivé depuis juillet 2026. Limites."
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "1ef5df35-ded0-41a3-ad20-459cf73c942b",
+    "slug": "/ja/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "WeChat + ローカルLLM統合：開発者ガイド 2026",
+        "new": "WeChatとローカルLLM接続ガイド2026年版"
+      },
+      {
+        "field": "seoTitle",
+        "old": "WeChat × ローカルLLM統合開発ガイド 2026：WeChatFerry & Ollama API連携",
+        "new": "WeChat LLM接続：ClawBot（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "2026年版WeChat統合ガイド：WeChatFerry（Windows）、HTTPウェブフック、ミニPCサーバーの3パターンを詳解。中国語チャットはQwen3 8B推奨。クラウドAPI不要で会話データを完全ローカル保持。",
+        "new": "Tencent公式のClawBotプラグインとOpenClawまたはCowAgent、OllamaでWeChatをローカルLLMに接続する方法。WeChatFerryは2026年7月にアーカイブ済みです。"
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "b7c7be09-5396-4550-8ea3-b9ced23c0c8f",
+    "slug": "/zh/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "微信 + 本地LLM集成：开发者指南 2026",
+        "new": "微信接入本地大模型指南2026：ClawBot官方插件"
+      },
+      {
+        "field": "seoTitle",
+        "old": "微信接入本地LLM开发指南 2026：WeChatFerry、Webhook与Ollama服务器配置",
+        "new": "微信机器人接本地LLM：ClawBot与Ollama 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "2026年微信接入本地大模型三种路线：WeChatFerry钩子自动回复、HTTP Webhook桥接、迷你主机Ollama服务器。中文对话推荐Qwen3 8B Q4_K_M，符合《数据安全法》，数据不离开本地设备。",
+        "new": "用腾讯官方ClawBot插件配合OpenClaw或CowAgent和Ollama，把微信接到本地大模型。常见的微信 hook 项目WeChatFerry（wcferry）已于2026年7月归档。含步骤与限制。"
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3814e674-bbac-4768-b046-c3625cc4010b",
+    "slug": "/es/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "WeChat + LLM local: Guía para desarrolladores 2026",
+        "new": "WeChat + LLM local 2026: guía oficial con ClawBot"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Integración WeChat con LLM local 2026 | Puente API Ollama",
+        "new": "WeChat con un LLM local: conexión vía ClawBot (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Conecta WeChat a un LLM local en 2026. Tres patrones: WeChatFerry, HTTP webhook, servidor Ollama en mini PC. Qwen3 8B para chino. Sin API en la nube.",
+        "new": "Conecta WeChat a un LLM local con el plugin ClawBot de Tencent, OpenClaw o CowAgent y Ollama. WeChatFerry está archivado desde julio de 2026. Límites."
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "27a9fd84-cf03-4cf0-a74a-5f79100a3085",
+    "slug": "/pt/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "WeChat + LLM local: Guia para desenvolvedores 2026",
+        "new": "WeChat + LLM local 2026: guia oficial com ClawBot"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Integração WeChat com LLM local 2026 | Ponte API Ollama",
+        "new": "WeChat com LLM local: conexão pelo ClawBot (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Conecte o WeChat a um LLM local em 2026. Três padrões: WeChatFerry, HTTP webhook, servidor Ollama em mini PC. Qwen3 8B para chinês. Sem API de nuvem.",
+        "new": "Conecte o WeChat a um LLM local com o plugin ClawBot da Tencent, OpenClaw ou CowAgent e Ollama. O WeChatFerry está arquivado desde julho de 2026. Limites."
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "02eb5148-d136-45d5-8b41-00c981d40f7a",
+    "slug": "/ar/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "⁨WeChat⁩ + نموذج لغة محلي: دليل المطور ⁨2026⁩",
+        "new": "ربط WeChat بنموذج LLM محلي 2026: دليل ClawBot"
+      },
+      {
+        "field": "seoTitle",
+        "old": "دمج ⁨WeChat⁩ مع ⁨LLM⁩ محلي عبر ⁨Ollama⁩: دليل ⁨2026⁩",
+        "new": "WeChat مع LLM محلي عبر ClawBot: دليل 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "3 أنماط لربط WeChat بنموذج LLM محلي: WeChatFerry على Windows، جسر HTTP webhook، وخادم Ollama على mini PC. Qwen3 8B موصى به للمحادثات بالصينية.",
+        "new": "اربط WeChat بنموذج LLM محلي عبر إضافة ClawBot من Tencent مع OpenClaw أو CowAgent وOllama. مشروع WeChatFerry مؤرشف منذ يوليو 2026. الإعداد والقيود."
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "82054af5-b8e8-4f66-a57c-b6c4bb0412db",
+    "slug": "/ko/power-local-llm/wechat-local-llm-integration-2026",
+    "date": "2026-12-14T16:19:46.730Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "WeChat + 로컬 LLM: 개발자 가이드 2026",
+        "new": "위챗과 로컬 LLM 연결 가이드 2026: ClawBot"
+      },
+      {
+        "field": "seoTitle",
+        "old": "WeChat 로컬 LLM 통합 2026 | Ollama API 브리지",
+        "new": "위챗 API 대신 ClawBot: 로컬 LLM 연결 (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "2026년 WeChat을 로컬 LLM에 연결하기. 세 가지 패턴: WeChatFerry, HTTP webhook, 미니 PC Ollama 서버. 중국어에는 Qwen3 8B. 클라우드 API 없음.",
+        "new": "텐센트의 ClawBot 플러그인과 OpenClaw 또는 CowAgent, Ollama로 위챗을 로컬 LLM에 연결합니다. WeChatFerry는 2026년 7월 보관 처리되었습니다. 설치와 제한."
+      },
+      {
+        "field": "faqs",
+        "old": "7 FAQ item(s)",
+        "new": "8 FAQ item(s), 8 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ea448f6d-946e-4302-b089-2a3974e9aea4",
+    "slug": "/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "82e52d65-7940-48e1-92a4-37c47fefbcc3",
+    "slug": "/de/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "9aa079d0-7a8b-46fd-8708-ba21d2657c01",
+    "slug": "/es/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "e463f248-59b8-418c-9551-99c83baf7d60",
+    "slug": "/pt/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompt engineering para equipes de conteúdo: modelos e revisões",
+        "new": "Prompts para equipes de conteúdo: modelos e revisão"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "47057e88-c182-4f5b-9802-f682d74ccf58",
+    "slug": "/fr/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompt Engineering pour équipes contenu : templates et révisions",
+        "new": "Prompt Engineering : templates pour équipes contenu"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Prompts pour équipes contenu : voix de marque, 5 templates (blog, social, résumé, SEO meta, email), workflow de révision, scoring qualité.",
+        "new": "Prompts pour équipes contenu : voix de marque, 5 templates (blog, social, résumé, SEO, email), limites des canaux, workflow de révision et scoring qualité."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 7 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5ecbad61-d20d-4c15-9db9-12af383cd063",
+    "slug": "/ja/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "コンテンツチームのプロンプトエンジニアリング：テンプレートとレビュー",
+        "new": "コンテンツチーム向けプロンプト：テンプレートとレビュー"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "f10d57f6-c6cc-44f4-a2a5-339d5e6ae959",
+    "slug": "/zh/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "内容团队提示词工程：模板与审核",
+        "new": "内容团队提示词工程：模板、审核流程与质量评分实用指南"
+      },
+      {
+        "field": "metaDescription",
+        "old": "内容团队的提示词工程：品牌声音编码、5个可复用内容模板（博客、社交、摘要、SEO元标签、邮件）、编辑审核工作流和质量评分清单，提升内容输出。",
+        "new": "内容团队的提示词工程：品牌声音编码、5个可复用模板（博客、社交、摘要、SEO元标签、邮件）、各渠道字符上限、填写示例、共享提示词库、编辑审核工作流与质量评分清单。"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ca4561f2-38a6-455b-856d-968781f0cee1",
+    "slug": "/ar/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "هندسة البرومبت لفرق المحتوى: ترميز صوت العلامة التجارية في ⁨4⁩ عناصر، ⁨5⁩ قوالب قابلة للإعادة (مدونة، ⁨SEO⁩، بريد)، سير مراجعة ⁨3⁩ مراحل وتقييم الجودة.",
+        "new": "هندسة البرومبت لفرق المحتوى: ترميز صوت العلامة التجارية، قوالب قابلة للإعادة للمدونة وSEO والبريد، سير مراجعة من ثلاث مراحل وتقييم الجودة."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5a97f2ed-f11f-4d05-aa94-0191b90d2d08",
+    "slug": "/ko/prompt-engineering/pe-for-content-teams",
+    "date": "2026-12-14T16:19:46.760Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "9 FAQ item(s), 6 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "6b2179a9-06a0-424d-bd29-178e85098ab0",
+    "slug": "/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Design support prompts for triage, escalation, and tone control. Guardrails prevent policy errors. Handoff patterns clarify escalation triggers.",
+        "new": "Design support prompts for triage, escalation, and tone control. Guardrails reduce policy errors. Handoff patterns clarify escalation triggers."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "d302eba8-a517-4f0b-ae37-cd5a896d00b9",
+    "slug": "/de/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Support-Prompts für Triage, Eskalation und Tonsteuerung. Guardrails verhindern Richtlinienfehler. Handoff-Muster klären Eskalations-Trigger.",
+        "new": "Support-Prompts für Triage, Eskalation und Tonsteuerung. Guardrails verringern Richtlinienfehler. Handoff-Muster klären Eskalations-Trigger."
+      },
+      {
+        "field": "faqs",
+        "old": "8 FAQ item(s)",
+        "new": "10 FAQ item(s), 4 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "34fabf4e-41ad-4c24-a120-750760e41733",
+    "slug": "/es/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompts de soporte: guía de plantillas",
+        "new": "Prompts de soporte: plantillas y guía de escalado"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Diseña prompts de soporte para triage, escalación y control de tono. Las salvaguardas evitan errores de política y aclaran cuándo escalar un caso.",
+        "new": "Diseña prompts de soporte para triage, escalación y control de tono. Las salvaguardas reducen errores de política y aclaran cuándo escalar un caso."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "ad68b62b-a9d9-4b44-89be-6c2a645a2cd7",
+    "slug": "/pt/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompts de suporte: guia de modelos",
+        "new": "Prompts de suporte: modelos, triagem e guia de escalada"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Projete prompts de suporte para triagem, escalada e controle de tom. As salvaguardas evitam erros de política e esclarecem quando escalar um caso.",
+        "new": "Projete prompts de suporte para triagem, escalada e controle de tom. As salvaguardas reduzem erros de política e esclarecem quando escalar um caso."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5cea4c33-5c32-4211-aec4-e1987d6fabb4",
+    "slug": "/fr/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Prompts support pour triage, escalade et ton. Guardrails de conformité préviennent les erreurs de politique. Patterns de transfert et escalade.",
+        "new": "Prompts support pour triage, escalade et ton. Guardrails de conformité : moins d'erreurs de politique. Modèles clairs de transfert et d'escalade."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "a5cf45a6-f6ef-4b55-81ec-f6a89368ea9e",
+    "slug": "/ja/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "サポートプロンプト：テンプレート設計ガイド",
+        "new": "サポート対応プロンプト：テンプレート設計と運用ガイド"
+      },
+      {
+        "field": "metaDescription",
+        "old": "サポートチームがトリアージ、エスカレーション、トーン制御のプロンプトを設計する方法。ポリシーコンプライアンスガードレールが政策エラーを防ぎます。ハンドオフパターンが人間へのエスカレーショントリガーを明確にします。",
+        "new": "サポートチームがトリアージ、エスカレーション、トーン制御のプロンプトを設計する方法。ポリシーコンプライアンスガードレールが政策エラーを減らします。ハンドオフパターンが人間へのエスカレーショントリガーを明確にします。"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "3e8ca9e9-ffc4-45e5-bb61-0209b632beff",
+    "slug": "/zh/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "客支团队提示词工程：完整指南",
+        "new": "客户支持提示词工程：分诊、升级与回复模板设计指南"
+      },
+      {
+        "field": "metaDescription",
+        "old": "设计客户支持提示词以实现分诊、升级和语气控制。合规护栏防止策略错误。交接模式阐明人工升级触发器。包括完整模板、实际示例和部署前全面测试清单。",
+        "new": "设计客户支持提示词以实现分诊、升级和语气控制。合规护栏减少策略错误。交接模式阐明人工升级触发器。包括完整模板、实际示例和部署前全面测试清单。"
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "10 FAQ item(s), 5 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "fd90fd79-911c-4062-9c72-c908dd0f1a62",
+    "slug": "/ar/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "036dab9b-2915-4814-be5c-f71fe9238c7a",
+    "slug": "/ko/prompt-engineering/pe-for-support-operations",
+    "date": "2026-12-14T16:19:46.789Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "지원팀을 위한 프롬프트 엔지니어링: 템플릿 가이드",
+        "new": "지원팀을 위한 프롬프트 엔지니어링: 템플릿 설계 가이드"
+      },
+      {
+        "field": "metaDescription",
+        "old": "분류, 에스컬레이션, 톤 제어를 위한 지원 프롬프트를 설계하십시오. 가드레일이 정책 오류를 방지합니다. 핸드오프 패턴이 에스컬레이션 트리거를 명확히 합니다.",
+        "new": "분류, 에스컬레이션, 톤 제어를 위한 지원 프롬프트를 설계하십시오. 가드레일이 정책 오류를 줄입니다. 핸드오프 패턴이 에스컬레이션 트리거를 명확히 합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "6 FAQ item(s)",
+        "new": "8 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "9212a009-02d0-4adb-a0af-c895445b3508",
+    "slug": "/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.818Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "31d3e54c-88b7-4e20-96e3-4eab7a0bf704",
+    "slug": "/de/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.818Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate (2026)",
+        "new": "Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate"
+      },
+      {
+        "field": "metaDescription",
+        "old": "6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung und API-Block. Unter 10 Minuten.",
+        "new": "6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung, API-Block. In 10 Minuten."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "5bd4cd68-0ebb-4fef-af3b-017151aca295",
+    "slug": "/es/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.818Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "098e4df1-dcc3-4b64-9684-dc1d01b16bfc",
+    "slug": "/ar/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.818Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "add2629c-cf19-47ce-8dc3-a69806506181",
+    "slug": "/pt/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.818Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Documentação de prompts: 6 modelos para equipes",
+        "new": "Documentação de prompts: 6 modelos para sua equipe"
+      },
+      {
+        "field": "metaDescription",
+        "old": "6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Menos de 10 min.",
+        "new": "6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Com exemplo já preenchido."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "961c8dae-01da-46e2-a4bb-9d8ff084dfc4",
+    "slug": "/fr/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.819Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "abd42317-dc84-40fd-9cf0-590615ad5d09",
+    "slug": "/ja/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.819Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "9bde7a3b-c6b5-4e36-8077-68360ca4f310",
+    "slug": "/zh/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.819Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompt文档化模板：团队适用的6种格式",
+        "new": "Prompt文档化模板：团队可复用的6种格式与示例"
+      },
+      {
+        "field": "metaDescription",
+        "old": "6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块。每个模板10分钟内完成。",
+        "new": "6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块，附填写示例。每个模板10分钟内即可完成。"
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
+  },
+  {
+    "id": "d526d339-94d4-4319-8010-27b8f5b5b307",
+    "slug": "/ko/prompt-engineering/prompt-documentation-templates",
+    "date": "2026-12-14T16:19:46.819Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "프롬프트 문서화 템플릿: 팀을 위한 6가지 형식",
+        "new": "프롬프트 문서화 템플릿: 팀이 바로 쓰는 6가지 형식"
+      },
+      {
+        "field": "metaDescription",
+        "old": "6가지 프롬프트 문서화 템플릿: One-Liner Card, Version Block, Test Suite Header, Decision Log, Change Rationale, API Config. 각각 10분 이내.",
+        "new": "프롬프트 문서화 템플릿 6가지: 한 줄 카드, 버전 블록, 테스트 헤더, 결정 로그, 변경 근거, API 설정. 복사해 쓸 수 있는 작성 예시를 함께 제공합니다."
+      },
+      {
+        "field": "faqs",
+        "old": "9 FAQ item(s)",
+        "new": "10 FAQ item(s), 2 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff 200165812..HEAD. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-14",
+    "measure": {
+      "t14": "2026-12-28",
+      "t28": "2027-01-11"
+    }
   }
 ]
