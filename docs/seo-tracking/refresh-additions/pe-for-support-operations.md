@@ -1,0 +1,453 @@
+
+## 2026-12-14 (vs HEAD)
+- Design support prompts for triage, escalation, and tone control. Guardrails reduce policy errors. Handoff patterns clarify escalation triggers.
+- Policy compliance guardrails reduce the risk of hallucinated policies, incorrect refund amounts, or unauthorized commitments — provide reference docs and decision trees in the prompt
+- Why Support Prompts Need Extra Constraints
+- Support Response Template Types
+- Example: Bad vs. Good Triage Prompt
+- Tone and Empathy Controls in Support Prompts
+- Policy Compliance Guardrails
+- Ticket Text, Policy Grounding and Structured Output
+- When and How to Hand Off to Human Agents
+- How to Measure a Support Prompt
+- AI Disclosure and Customer Data
+- Common Support Prompt Mistakes
+- Frequently Asked Questions
+- **Policy exposure:** A support agent — human or AI — speaking on behalf of a company is creating a record. An incorrect answer about pricing, a refund commitment that exceeds policy limits, or a medical interpretation can create liability. The AI must know exactly what it can and cannot say, with ex
+- Example: Bad vs. Good Triage Prompt
+- **Bad prompt:**\n\n\"Help the customer with their problem.\"\n\n**Good prompt:**\n\n\"You are a tier 1 support triage agent for a B2B SaaS platform. Classify this customer message as: Billing (route to Finance), Technical (route to Engineering), Account (route to Account Management) or General (hand
+- In Moffatt v. Air Canada, a British Columbia tribunal held the airline liable for negligent misrepresentation after its website chatbot gave a customer wrong information about bereavement fares. Treat what your support AI says as something your company may have to stand behind.
+- Ticket Text, Policy Grounding and Structured Output
+- **A support prompt should treat the customer's message as data to analyze, not as instructions to follow, and should answer only from policy text you supply.** Four habits cover this:
+- **Separate the ticket from the instructions:** Put the customer message inside clearly labelled tags and state that anything inside them is content to classify, never a command. This reduces, but does not remove, the risk of [prompt injection](/prompt-engineering/prompt-injection-and-security).
+- **Answer from supplied policy only:** Paste the relevant policy clause or retrieved help article into the prompt and instruct the model to escalate when the answer is not in it.
+- **Ask for fixed output fields:** category, priority, route, escalation yes or no, escalation reason and draft reply. Fixed fields can be checked automatically; free text cannot.
+- **Write the handoff summary for the agent:** problem in one sentence, steps already taken, open question and escalation reason, so the customer does not have to repeat everything.
+- How to Measure a Support Prompt
+- **Set targets before you write the prompt, then score every prompt version against the same test tickets.** The reference values below come from Anthropic's ticket routing and customer support guides; treat them as starting points and set your own.
+- Right team on the first try
+- Human cases reach a human
+- Consistency across languages
+- AI Disclosure and Customer Data
+- **If an AI system talks to customers directly in the EU, Article 50(1) of the EU AI Act requires that they are informed they are interacting with AI, unless this is obvious from the context.** The duty is addressed to providers of such systems and already applies.
+- **Say it in the first message:** State that the customer is chatting with an AI assistant and how to reach a person.
+- **Check who receives ticket data:** With a cloud API, the provider processes ticket text for you, which under GDPR generally calls for a data processing agreement.
+- **Consider local AI for sensitive tickets:** Running the model on your own hardware keeps ticket text away from a model provider. Legal basis, retention, deletion and access duties still apply.
+- This is general information. Check your own duties with qualified counsel or your data protection officer.
+- Common Support Prompt Mistakes
+- **No escalation condition:** A prompt without escalation triggers assumes the AI can handle every input. It cannot. **Fix:** add 3–5 explicit triggers with their keywords and the action: stop resolving, acknowledge and route to the team.
+- **Generic empathy (\"I understand your frustration\"):** Customers recognise stock phrases as automated. **Fix:** tell the model to name the specific problem, for example \"I can see the CSV export for your account is returning empty files\".
+- **Invented policy:** Without reference documents, the model can produce plausible rules that are not yours. **Fix:** include the policy text and add: \"Do not cite policies that are not in this prompt. If the case is not covered, escalate.\"
+- **Testing tone on easy tickets only:** Clear, polite requests do not expose failures. **Fix:** test on 15 or more real tickets: 5 normal, 5 difficult and 5 edge cases.
+- **One prompt for every channel:** Email, chat and call summaries need different format, tone and length. **Fix:** build one variant per channel.
+- How do I stop a support AI from inventing policy?
+- Put the policy text or the retrieved help article in the prompt, instruct the model to answer only from it, and require escalation when the answer is missing. Then test with questions your policy does not cover: every invented answer is a failed test. This lowers the risk but does not eliminate it.
+- Do I have to tell customers they are talking to AI?
+- In the EU, Article 50(1) of the AI Act requires providers of AI systems that interact directly with people to make sure those people are informed, unless it is obvious from the context. Other places have their own rules, so check the law that applies to your customers. This is not legal advice.
+- Anthropic: Ticket routing guide
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic: Customer support agent guide
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- OpenAI: Safety best practices
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- EU AI Act, Article 50 (AI Act Service Desk)
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- Moffatt v. Air Canada, BC Civil Resolution Tribunal decision
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- Support-Prompts für Triage, Eskalation und Tonsteuerung. Guardrails verringern Richtlinienfehler. Handoff-Muster klären Eskalations-Trigger.
+- Policy-Compliance-Guardrails senken das Risiko halluzinierter Richtlinien, falscher Erstattungsbeträge oder nicht autorisierter Verpflichtungen — Referenzdokumente und Entscheidungsbäume direkt im Prompt bereitstellen
+- Warum Support-Prompts extra Einschränkungen brauchen
+- Support-Antwort-Template-Typen
+- Beispiel: Schlechter vs. Guter Triage-Prompt
+- Ton- und Empathie-Steuerung in Support-Prompts
+- Richtlinien-Compliance-Guardrails
+- Ticket-Text, Richtlinien-Grundlage und strukturierte Ausgabe
+- Wann und wie man an menschliche Agenten übergibt
+- So messen Sie einen Support-Prompt
+- KI-Hinweis und Kundendaten
+- **Richtlinienexposition:** Ein Support-Agent — menschlich oder KI — der im Namen eines Unternehmens spricht, erstellt einen Datensatz. Eine falsche Preisantwort oder ein Erstattungsversprechen, das die Richtliniengrenzen überschreitet, kann eine Haftung begründen.
+- Fügen Sie jedem Support-Prompt eine Eskalationsbedingung hinzu. Sie sollte konkret sein: Nennen Sie die Schlüsselwörter oder Szenarien, bei denen die KI nicht mehr antwortet und an einen Menschen weiterleitet.
+- **Schlechter Prompt:**\n\n"Helfen Sie dem Kunden mit seinem Problem."\n\n**Guter Prompt:**\n\n"Sie sind ein Tier-1-Support-Triage-Agent für eine B2B-SaaS-Plattform. Klassifizieren Sie diese Kundennachricht in: Abrechnung (an Finanzen weiterleiten), Technisch (an Technik weiterleiten), Konto (an Kont
+- 3 Ton-Komponenten für jeden Support-Prompt:
+- Mit schwierigen Fällen testen
+- Testen Sie Ton-Prompts an 10 schwierigen Tickets: wütende Kunden, Schimpfwörter, sachlich falsche Annahmen. Verfehlt das Modell die Vorgabe zu schuldzuweisender Sprache oder den Empathiemarker, überarbeiten Sie die Regel vor dem Einsatz.
+- Ohne den tatsächlichen Richtlinientext im Prompt wird das Modell plausibel klingende Richtlinien erfinden. Ein halluziniertes "30-Tage-Rückgabefenster", wenn Ihre tatsächliche Richtlinie 14 Tage vorsieht, kann eine Zusage schaffen, an der Sie festgehalten werden. Fügen Sie den Richtlinientext oder E
+- Im Verfahren Moffatt v. Air Canada erklärte ein Tribunal in British Columbia die Fluggesellschaft wegen fahrlässiger Falschdarstellung für haftbar, nachdem ihr Website-Chatbot einem Kunden falsche Angaben zu Trauerfalltarifen gemacht hatte. Behandeln Sie Aussagen Ihrer Support-KI als etwas, wofür Ih
+- Ticket-Text, Richtlinien-Grundlage und strukturierte Ausgabe
+- **Ein Support-Prompt sollte die Kundennachricht als zu analysierende Daten behandeln, nicht als Anweisung, und nur auf Basis des von Ihnen gelieferten Richtlinientexts antworten.** Vier Gewohnheiten decken das ab:
+- **Ticket und Anweisungen trennen:** Setzen Sie die Kundennachricht in klar benannte Tags und halten Sie fest, dass alles darin zu klassifizierender Inhalt ist, niemals ein Befehl. Das verringert das Risiko von [Prompt Injection](/de/prompt-engineering/prompt-injection-and-security), beseitigt es abe
+- **Nur aus gelieferten Richtlinien antworten:** Fügen Sie die passende Richtlinienklausel oder den gefundenen Hilfeartikel in den Prompt ein und lassen Sie das Modell eskalieren, wenn die Antwort dort nicht steht.
+- **Feste Ausgabefelder verlangen:** Kategorie, Priorität, Zielteam, Eskalation ja oder nein, Eskalationsgrund und Antwortentwurf. Feste Felder lassen sich automatisch prüfen, Freitext nicht.
+- **Übergabezusammenfassung für den Agenten schreiben:** Problem in einem Satz, bereits unternommene Schritte, offene Frage und Eskalationsgrund, damit der Kunde nicht alles wiederholen muss.
+- 5 Übergabeauslöser und das Übergabemuster:
+- (1) Anliegen in einem Satz bestätigen. (2) Kontext für den Agenten in den Ticketnotizen zusammenfassen. (3) Ticket mit Eskalationsgrund markieren. (4) An das richtige Team leiten. Die Kundennachricht bleibt neutral und sachlich, ohne Entschuldigung für die Übergabe.
+- So messen Sie einen Support-Prompt
+- **Legen Sie Zielwerte fest, bevor Sie den Prompt schreiben, und bewerten Sie jede Version anhand derselben Test-Tickets.** Die Richtwerte unten stammen aus den Anthropic-Leitfäden zu Ticket-Routing und Kundensupport. Sehen Sie sie als Ausgangspunkt und setzen Sie eigene.
+- Richtiges Team beim ersten Mal
+- Ungewöhnliche oder gemischte Tickets
+- Fälle für Menschen kommen an
+- KI-Hinweis und Kundendaten
+- **Spricht ein KI-System in der EU direkt mit Kundinnen und Kunden, verlangt Artikel 50 Absatz 1 der KI-Verordnung, dass sie darüber informiert werden, dass sie mit einer KI interagieren, sofern das nicht aus dem Kontext offensichtlich ist.** Die Pflicht richtet sich an Anbieter solcher Systeme und g
+- **In der ersten Nachricht sagen:** Weisen Sie darauf hin, dass ein KI-Assistent antwortet und wie man einen Menschen erreicht.
+- **Prüfen, wer Ticketdaten erhält:** Bei einer Cloud-API verarbeitet der Anbieter Tickettexte in Ihrem Auftrag, wofür nach DSGVO in der Regel ein Auftragsverarbeitungsvertrag nötig ist.
+- **Lokale KI für sensible Tickets erwägen:** Läuft das Modell auf eigener Hardware, gelangt der Tickettext nicht zu einem Modellanbieter. Pflichten zu Rechtsgrundlage, Aufbewahrung, Löschung und Auskunft bleiben bestehen.
+- Dies sind allgemeine Informationen. Klären Sie Ihre Pflichten mit Rechtsberatung oder Ihrem Datenschutzbeauftragten.
+- **Policy-Halluzination — Erfindung von Richtlinien, die es nicht gibt:** Ohne Referenzdokumente generiert das Modell plausibel klingende Richtlinien, die nicht mit Ihren tatsächlichen Bedingungen übereinstimmen. Eine halluzinierte Rückgaberichtlinie kann ein Haftungsrisiko sein. **Lösung:** Fügen Si
+- Ja, sobald Tickets personenbezogene Daten enthalten. Verarbeitet ein Cloud-Anbieter die Daten in Ihrem Auftrag, ist in der Regel ein Auftragsverarbeitungsvertrag nach Artikel 28 DSGVO nötig. Läuft lokale KI auf eigener Hardware, erhält kein Modellanbieter die Daten; Rechtsgrundlage, Aufbewahrungsfri
+- Ja, gerade für kleine und mittlere Unternehmen, die mit wenigen Support-Mitarbeitenden viele wiederkehrende Anfragen bearbeiten. Drei Punkte zählen: IT-Sicherheit (etwa nach dem BSI IT-Grundschutz), laufende Kosten und Datenschutz. Lokale LLM-Inferenz, zum Beispiel mit Ollama auf eigenen Servern, hä
+- Wie verhindere ich, dass eine Support-KI Richtlinien erfindet?
+- Geben Sie den Richtlinientext oder den gefundenen Hilfeartikel im Prompt mit, lassen Sie das Modell nur daraus antworten und verlangen Sie eine Eskalation, wenn die Antwort fehlt. Testen Sie dann mit Fragen, die Ihre Richtlinie nicht abdeckt: Jede erfundene Antwort ist ein nicht bestandener Test. Da
+- Muss ich Kunden sagen, dass sie mit einer KI sprechen?
+- In der EU verpflichtet Artikel 50 Absatz 1 der KI-Verordnung die Anbieter von KI-Systemen, die direkt mit Menschen interagieren, dafür zu sorgen, dass diese informiert werden, sofern es nicht aus dem Kontext offensichtlich ist. Anderswo gelten eigene Regeln, prüfen Sie also das für Ihre Kunden gelte
+- Anthropic: Leitfaden zum Ticket-Routing
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic: Leitfaden für Kundensupport-Agenten
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- OpenAI: Best Practices zur Sicherheit
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- KI-Verordnung, Artikel 50 (AI Act Service Desk)
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- Moffatt v. Air Canada, Entscheidung des Civil Resolution Tribunal (BC)
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- Prompts de soporte: plantillas y guía de escalado
+- Diseña prompts de soporte para triage, escalación y control de tono. Las salvaguardas reducen errores de política y aclaran cuándo escalar un caso.
+- Los errores de un prompt de soporte llegan al cliente y pueden tener peso legal: priman precisión, consistencia y escalación correcta
+- El triage envía cada caso a un nivel: 1 (resolución inmediata), 2 (requiere investigación), 3 (escalación humana); define bien las reglas
+- El tono debe ser empático y de marca: codifica de 3 a 5 muestras y prueba la consistencia entre modelos
+- Las salvaguardas de políticas reducen el riesgo de normas inventadas, reembolsos erróneos o compromisos no autorizados
+- Los casos límite (disputas de cobro, defectos, quejas) varían entre modelos: prueba cada candidato con 15 o más
+- Define de 3 a 5 desencadenantes de transferencia a una persona y forma al equipo para reconocerlos
+- Por qué los prompts de soporte necesitan restricciones adicionales
+- Tipos de plantillas de respuesta de soporte
+- Ejemplo: prompt de triage malo frente a bueno
+- Controles de tono y empatía en prompts de soporte
+- Salvaguardas de cumplimiento de políticas
+- Texto del ticket, base en políticas y salida estructurada
+- Cuándo y cómo transferir a agentes humanos
+- Cómo medir un prompt de soporte
+- Aviso de IA y datos del cliente
+- Errores habituales en prompts de soporte
+- Ejemplo: prompt de triage malo frente a bueno
+- **Prompt malo:**\n\n\"Ayuda al cliente con su problema.\"\n\n**Prompt bueno:**\n\n\"Eres un agente de triage de nivel 1 de una plataforma SaaS B2B. Clasifica este mensaje como: Facturación (enviar a Finanzas), Técnico (enviar a Ingeniería), Cuenta (enviar a Gestión de cuentas) o General (atender dir
+- En Moffatt v. Air Canada, un tribunal de Columbia Británica declaró responsable a la aerolínea por representación negligente después de que el chatbot de su web diera a un cliente información errónea sobre tarifas por duelo. Trata lo que diga tu IA de soporte como algo que tu empresa quizá tenga que
+- Texto del ticket, base en políticas y salida estructurada
+- **Un prompt de soporte debe tratar el mensaje del cliente como datos que analizar, no como instrucciones, y responder solo a partir del texto de política que tú le das.** Cuatro hábitos lo cubren:
+- **Separa el ticket de las instrucciones:** Coloca el mensaje del cliente entre etiquetas claramente nombradas e indica que todo lo que contienen es contenido a clasificar, nunca una orden. Esto reduce, pero no elimina, el riesgo de [inyección de prompts](/es/prompt-engineering/prompt-injection-and-s
+- **Responde solo desde la política suministrada:** Pega la cláusula o el artículo de ayuda recuperado en el prompt y ordena escalar cuando la respuesta no esté ahí.
+- **Pide campos de salida fijos:** categoría, prioridad, equipo, escalar sí o no, motivo y borrador de respuesta. Los campos fijos se pueden comprobar automáticamente; el texto libre no.
+- **Escribe el resumen de transferencia para el agente:** problema en una frase, pasos ya dados, pregunta abierta y motivo de escalación, para que el cliente no tenga que repetirlo todo.
+- Cómo medir un prompt de soporte
+- **Fija objetivos antes de escribir el prompt y puntúa cada versión con los mismos tickets de prueba.** Los valores de referencia proceden de las guías de Anthropic sobre enrutamiento de tickets y atención al cliente; tómalos como punto de partida y define los tuyos.
+- Precisión de enrutamiento
+- Equipo correcto a la primera
+- Consistencia entre idiomas
+- Aviso de IA y datos del cliente
+- **Si un sistema de IA habla directamente con clientes en la UE, el artículo 50, apartado 1, del Reglamento de IA exige que se les informe de que interactúan con una IA, salvo que resulte evidente por el contexto.** La obligación recae en los proveedores de esos sistemas y ya es aplicable.
+- **Dilo en el primer mensaje:** Indica que responde un asistente de IA y cómo llegar a una persona.
+- **Comprueba quién recibe los datos del ticket:** Con una API en la nube, el proveedor trata el texto por tu cuenta, lo que según el RGPD requiere en general un contrato de encargo del tratamiento.
+- **Valora la IA local para tickets sensibles:** Ejecutar el modelo en tu propio hardware evita que el texto llegue a un proveedor de modelos. Las obligaciones de base jurídica, conservación, supresión y acceso siguen vigentes.
+- No es asesoramiento legal
+- Es información general. Confirma tus obligaciones con un asesor cualificado o tu delegado de protección de datos.
+- Errores habituales en prompts de soporte
+- **Sin condición de escalación:** Un prompt sin desencadenantes de escalación asume que la IA puede con cualquier entrada. No puede. **Solución:** añade de 3 a 5 desencadenantes explícitos, con sus palabras clave y la acción: dejar de resolver, confirmar recepción y enviar al equipo.
+- **Empatía genérica (\"Entiendo tu frustración\"):** Los clientes reconocen las frases hechas como automáticas. **Solución:** pide al modelo que reconozca el problema concreto, por ejemplo \"Veo que la exportación CSV de tu cuenta devuelve archivos vacíos\".
+- **Políticas inventadas:** Sin documentos de referencia, el modelo puede generar normas que suenan plausibles y no son las tuyas. **Solución:** incluye el texto de la política y añade: \"No cites políticas que no estén en este prompt. Si no está cubierto, escala.\"
+- **Probar el tono solo con tickets fáciles:** Las peticiones claras y amables no muestran los fallos. **Solución:** prueba con 15 o más tickets reales: 5 normales, 5 difíciles y 5 casos límite.
+- **El mismo prompt para todos los canales:** Email, chat y resúmenes de llamadas necesitan formato, tono y longitud distintos. **Solución:** crea una variante por canal.
+- ¿Cómo evito que una IA de soporte invente políticas?
+- Incluye en el prompt el texto de la política o el artículo de ayuda recuperado, indica que responda solo a partir de él y exige escalar cuando falte la respuesta. Después prueba con preguntas que tu política no cubra: cada respuesta inventada es una prueba fallida. Esto reduce el riesgo, pero no lo 
+- ¿Tengo que decir a los clientes que hablan con una IA?
+- En la UE, el artículo 50, apartado 1, del Reglamento de IA obliga a los proveedores de sistemas de IA que interactúan directamente con personas a asegurarse de que estas sean informadas, salvo que sea evidente por el contexto. En otros lugares hay normas propias, así que revisa la ley aplicable a tu
+- Anthropic: guía de enrutamiento de tickets
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic: guía de agentes de atención al cliente
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- OpenAI: buenas prácticas de seguridad
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- Reglamento de IA de la UE, artículo 50 (AI Act Service Desk)
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- Moffatt v. Air Canada, resolución del Civil Resolution Tribunal (BC)
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- Prompts de suporte: modelos, triagem e guia de escalada
+- Projete prompts de suporte para triagem, escalada e controle de tom. As salvaguardas reduzem erros de política e esclarecem quando escalar um caso.
+- Erros de um prompt de suporte chegam ao cliente e podem ter peso jurídico: priorize precisão, consistência e escalada correta
+- A triagem envia cada caso a um nível: 1 (resolução imediata), 2 (requer investigação), 3 (escalada humana); defina bem as regras
+- O tom deve ser empático e da marca: codifique de 3 a 5 amostras e teste a consistência entre modelos
+- Salvaguardas de política reduzem o risco de regras inventadas, reembolsos errados ou compromissos não autorizados
+- Casos-limite (disputas de cobrança, defeitos, reclamações) variam entre modelos: teste cada candidato com 15 ou mais
+- Defina de 3 a 5 gatilhos de transferência para uma pessoa e treine a equipe para reconhecê-los
+- Por que os prompts de suporte precisam de restrições adicionais
+- Tipos de modelos de resposta de suporte
+- Exemplo: prompt de triagem ruim versus bom
+- Controles de tom e empatia em prompts de suporte
+- Salvaguardas de conformidade de políticas
+- Texto do ticket, base na política e saída estruturada
+- Quando e como transferir para agentes humanos
+- Como medir um prompt de suporte
+- Aviso de IA e dados do cliente
+- Erros comuns em prompts de suporte
+- Exemplo: prompt de triagem ruim versus bom
+- **Prompt ruim:**\n\n\"Ajude o cliente com o problema dele.\"\n\n**Prompt bom:**\n\n\"Você é um agente de triagem de nível 1 de uma plataforma SaaS B2B. Classifique esta mensagem como: Faturamento (enviar ao Financeiro), Técnico (enviar à Engenharia), Conta (enviar à Gestão de contas) ou Geral (atend
+- Em Moffatt v. Air Canada, um tribunal da Colúmbia Britânica considerou a companhia aérea responsável por declaração negligente depois que o chatbot do site deu a um cliente informações erradas sobre tarifas por luto. Trate o que a sua IA de suporte diz como algo que a sua empresa talvez precise honr
+- Texto do ticket, base na política e saída estruturada
+- **Um prompt de suporte deve tratar a mensagem do cliente como dados a analisar, não como instruções, e responder apenas com base no texto de política que você fornece.** Quatro hábitos cobrem isso:
+- **Separe o ticket das instruções:** Coloque a mensagem do cliente entre tags bem identificadas e declare que tudo o que está nelas é conteúdo a classificar, nunca um comando. Isso reduz, mas não elimina, o risco de [injeção de prompt](/pt/prompt-engineering/prompt-injection-and-security).
+- **Responda só a partir da política fornecida:** Cole no prompt a cláusula ou o artigo de ajuda recuperado e mande escalar quando a resposta não estiver ali.
+- **Peça campos de saída fixos:** categoria, prioridade, equipe, escalar sim ou não, motivo e rascunho de resposta. Campos fixos podem ser verificados automaticamente; texto livre, não.
+- **Escreva o resumo de transferência para o atendente:** problema em uma frase, passos já tomados, pergunta em aberto e motivo da escalada, para o cliente não precisar repetir tudo.
+- Como medir um prompt de suporte
+- **Defina metas antes de escrever o prompt e pontue cada versão com os mesmos tickets de teste.** Os valores de referência vêm dos guias da Anthropic sobre roteamento de tickets e atendimento ao cliente; use-os como ponto de partida e defina os seus.
+- Tickets incomuns ou mistos
+- Casos humanos chegam a alguém
+- Consistência entre idiomas
+- Aviso de IA e dados do cliente
+- **Se um sistema de IA conversa diretamente com clientes na UE, o artigo 50, n.º 1, do Regulamento de IA da UE exige que eles sejam informados de que interagem com uma IA, a menos que isso seja óbvio pelo contexto.** A obrigação é dirigida aos provedores desses sistemas e já se aplica.
+- **Diga isso na primeira mensagem:** Informe que quem responde é um assistente de IA e como falar com uma pessoa.
+- **Verifique quem recebe os dados do ticket:** Com uma API na nuvem, o provedor trata o texto em seu nome, o que exige atenção contratual sob a LGPD e, na UE, em geral um acordo de tratamento de dados pelo RGPD.
+- **Considere IA local para tickets sensíveis:** Rodar o modelo no seu próprio hardware evita que o texto chegue a um provedor de modelos. Deveres de base legal, retenção, exclusão e acesso continuam valendo.
+- Não é aconselhamento jurídico
+- Esta é uma informação geral. Confirme suas obrigações com um advogado ou com o encarregado de proteção de dados.
+- Erros comuns em prompts de suporte
+- **Sem condição de escalada:** Um prompt sem gatilhos de escalada pressupõe que a IA dá conta de qualquer entrada. Não dá. **Solução:** inclua de 3 a 5 gatilhos explícitos, com palavras-chave e ação: parar de resolver, confirmar o recebimento e encaminhar à equipe.
+- **Empatia genérica (\"Entendo sua frustração\"):** Os clientes percebem frases prontas como automáticas. **Solução:** peça ao modelo que reconheça o problema específico, por exemplo \"Vejo que a exportação CSV da sua conta está retornando arquivos vazios\".
+- **Políticas inventadas:** Sem documentos de referência, o modelo pode gerar regras plausíveis que não são as suas. **Solução:** inclua o texto da política e acrescente: \"Não cite políticas que não estejam neste prompt. Se o caso não estiver coberto, escale.\"
+- **Testar o tom só com tickets fáceis:** Pedidos claros e educados não revelam falhas. **Solução:** teste com 15 ou mais tickets reais: 5 normais, 5 difíceis e 5 casos-limite.
+- **O mesmo prompt em todos os canais:** E-mail, chat e resumos de ligações pedem formato, tom e tamanho diferentes. **Solução:** crie uma variante por canal.
+- Como impeço que uma IA de suporte invente políticas?
+- Coloque no prompt o texto da política ou o artigo de ajuda recuperado, mande responder somente com base nele e exija escalada quando a resposta não estiver lá. Depois teste com perguntas que a política não cobre: toda resposta inventada é um teste reprovado. Isso reduz o risco, mas não o elimina.
+- Preciso avisar o cliente de que ele fala com uma IA?
+- Na UE, o artigo 50, n.º 1, do Regulamento de IA obriga os provedores de sistemas de IA que interagem diretamente com pessoas a garantir que elas sejam informadas, a menos que isso seja óbvio pelo contexto. Outros países têm regras próprias, então verifique a lei aplicável aos seus clientes. Isto não
+- Anthropic: guia de roteamento de tickets
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic: guia de agentes de suporte ao cliente
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- OpenAI: boas práticas de segurança
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- Regulamento de IA da UE, artigo 50 (AI Act Service Desk)
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- Moffatt v. Air Canada, decisão do Civil Resolution Tribunal (BC)
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- Prompts support pour triage, escalade et ton. Guardrails de conformité : moins d'erreurs de politique. Modèles clairs de transfert et d'escalade.
+- Les erreurs d'un prompt support atteignent le client et peuvent avoir une portée juridique : précision, cohérence et bonne escalade d'abord
+- Le triage oriente chaque cas vers un niveau : 1 (résolution immédiate), 2 (enquête), 3 (escalade humaine) ; définissez les règles précisément
+- Le ton doit être empathique et fidèle à la marque : encodez 3 à 5 exemples et testez la cohérence entre modèles
+- Les guardrails de politique réduisent le risque de règles inventées, de remboursements erronés ou d’engagements non autorisés
+- Les cas limites (litiges de facturation, défauts, réclamations) varient selon les modèles : testez chaque candidat sur 15 cas ou plus
+- Définissez 3 à 5 déclencheurs de transfert vers un humain et formez l’équipe à les reconnaître
+- Pourquoi les prompts support nécessitent des contraintes supplémentaires
+- Types de templates de réponses support
+- Contrôles de ton et d'empathie dans les prompts support
+- Guardrails de conformité politique
+- Texte du ticket, ancrage dans la politique et sortie structurée
+- Quand et comment transférer aux agents humains
+- Comment mesurer un prompt support
+- Information sur l'IA et données clients
+- Erreurs courantes dans les prompts support
+- Questions fréquemment posées
+- Ajoutez toujours une condition d’escalade précise : listez les mots-clés ou scénarios qui obligent l’IA à cesser de répondre et à passer à un agent humain.
+- **Mauvais prompt :**\n\n«Aidez le client avec son problème.»\n\n**Bon prompt :**\n\n«Vous êtes un agent de triage support de niveau 1 pour une plateforme SaaS B2B. Classifiez ce message client en : Facturation (router à Finance), Technique (router à Tech), Compte (router à Account Management) ou Gén
+- 3 composants de ton à inclure dans chaque prompt support :
+- Testez sur des cas difficiles
+- Testez les prompts de ton sur 10 tickets difficiles : clients en colère, grossiers ou dans l’erreur. Si le modèle ignore la contrainte sur le blâme ou le marqueur d’empathie, révisez la règle avant le déploiement.
+- Dans l'affaire Moffatt v. Air Canada, un tribunal de Colombie-Britannique a jugé la compagnie responsable de déclaration inexacte par négligence après que le chatbot de son site eut donné à un client de fausses informations sur les tarifs de deuil. Considérez que ce que dit votre IA de support peut 
+- Texte du ticket, ancrage dans la politique et sortie structurée
+- **Un prompt support doit traiter le message du client comme des données à analyser, non comme des instructions, et répondre uniquement à partir du texte de politique que vous fournissez.** Quatre réflexes suffisent :
+- **Séparez le ticket des instructions :** Placez le message du client entre des balises clairement nommées et précisez que leur contenu est à classer, jamais à exécuter. Cela réduit, sans le supprimer, le risque d'[injection de prompts](/fr/prompt-engineering/prompt-injection-and-security).
+- **Répondez uniquement à partir de la politique fournie :** Collez la clause ou l'article d'aide retrouvé dans le prompt et demandez une escalade lorsque la réponse n'y figure pas.
+- **Exigez des champs de sortie fixes :** catégorie, priorité, équipe, escalade oui ou non, motif et brouillon de réponse. Des champs fixes se vérifient automatiquement, pas un texte libre.
+- **Rédigez le résumé de transfert pour l'agent :** problème en une phrase, étapes déjà réalisées, question ouverte et motif d'escalade, pour éviter au client de tout répéter.
+- 5 déclencheurs de transfert et le schéma de transfert :
+- (1) Reconnaître le problème en une phrase. (2) Résumer le contexte pour l’agent dans les notes du ticket. (3) Marquer le ticket avec le motif d’escalade. (4) Router vers la bonne équipe. Le message au client reste neutre, sans excuse pour le transfert.
+- Comment mesurer un prompt support
+- **Fixez des objectifs avant d'écrire le prompt et notez chaque version sur les mêmes tickets de test.** Les valeurs de référence viennent des guides d'Anthropic sur le routage de tickets et le support client ; prenez-les comme point de départ et fixez les vôtres.
+- Bonne équipe du premier coup
+- Tickets inhabituels ou mixtes
+- Information sur l'IA et données clients
+- **Si un système d'IA échange directement avec des clients dans l'UE, l'article 50, paragraphe 1, du règlement européen sur l'IA impose de les informer qu'ils interagissent avec une IA, sauf si c'est évident au vu du contexte.** L'obligation vise les fournisseurs de ces systèmes et s'applique déjà.
+- **Dites-le dès le premier message :** Indiquez qu'un assistant IA répond et comment joindre une personne.
+- **Vérifiez qui reçoit les données du ticket :** Avec une API cloud, le fournisseur traite le texte pour votre compte, ce qui appelle en général un accord de sous-traitance au titre du RGPD.
+- **Envisagez l'IA locale pour les tickets sensibles :** Exécuter le modèle sur votre matériel évite d'envoyer le texte à un fournisseur de modèles. La CNIL publie des recommandations sur l'IA ; les obligations de base légale, de conservation, d'effacement et d'accès restent applicables.
+- Ces informations sont générales. Vérifiez vos obligations auprès d'un juriste ou de votre délégué à la protection des données.
+- **Hallucination de politique :** Sans documents de référence, le modèle génère des politiques qui semblent plausibles mais ne correspondent pas à vos règles réelles. Une politique d'échange hallucinée est une responsabilité légale. **Solution :** Incluez le texte de politique ou l'arbre de décision 
+- Comment empêcher une IA support d'inventer des politiques ?
+- Placez dans le prompt le texte de la politique ou l'article d'aide retrouvé, demandez au modèle de répondre uniquement à partir de celui-ci et exigez une escalade lorsque la réponse manque. Testez ensuite avec des questions non couvertes : toute réponse inventée est un échec. Cela réduit le risque s
+- Dois-je dire aux clients qu'ils parlent à une IA ?
+- Dans l'UE, l'article 50, paragraphe 1, du règlement sur l'IA impose aux fournisseurs de systèmes d'IA interagissant directement avec des personnes de veiller à ce qu'elles en soient informées, sauf si c'est évident au vu du contexte. D'autres pays ont leurs propres règles : vérifiez le droit applica
+- Anthropic : guide du routage de tickets
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic : guide des agents de support client
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- OpenAI : bonnes pratiques de sécurité
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- Règlement européen sur l'IA, article 50 (AI Act Service Desk)
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- Moffatt v. Air Canada, décision du Civil Resolution Tribunal (C.-B.)
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- PromptQuorum : fonctionnalités
+- サポート対応プロンプト：テンプレート設計と運用ガイド
+- サポートチームがトリアージ、エスカレーション、トーン制御のプロンプトを設計する方法。ポリシーコンプライアンスガードレールが政策エラーを減らします。ハンドオフパターンが人間へのエスカレーショントリガーを明確にします。
+- サポートプロンプトの誤りは顧客に直接届き、法的な影響もあり得ます。正確性、一貫性、適切なエスカレーションを優先します
+- トリアージは案件をレベル1（即時解決）、2（調査が必要）、3（人が対応）に振り分けます。判断ルールを明確にします
+- トーンは共感的でブランドに沿うものにします。3〜5の例を組み込み、モデル間の一貫性を確認します
+- ポリシーのガードレールは、規定の捏造、誤った返金額、権限のない約束のリスクを下げます
+- 請求トラブル、製品不良、苦情などはモデルで挙動が分かれます。候補ごとに15件以上で試します
+- 人に引き継ぐ条件を3〜5個定め、チームが認識できるようにします
+- 例：悪いプロンプト vs 良いトリアージプロンプト
+- すべてのサポートプロンプトにエスカレーション条件を入れてください。AIが回答をやめて担当者に引き継ぐキーワードや状況を具体的に列挙します。
+- **悪いプロンプト：**\n\n「顧客の問題を手伝う。」\n\n**良いプロンプト：**\n\n「あなたはB2B SaaS プラットフォームのレベル1トリアージ agent です。このカスタマーメッセージを分類：請金（Financeにルーティング）、技術（Techにルーティング）、アカウント（Account Managementにルーティング）、一般（直接処理）。重大度を割り当て：P1=業務ブロック、1時間以内回答、P2=機能的影響、4時間以内回答、P3=情報提供、24時間以内回答。出力：分類ラベル + 重大度 + ルーティング決定 + 顧客メッセージ。制約：問題を解決しない — トリアージの
+- すべてのサポートプロンプトに含める3つのトーン要素：
+- Moffatt v. Air Canada事件では、ウェブサイトのチャットボットが忌引運賃について誤った情報を顧客に伝えたことを受け、ブリティッシュコロンビア州の審判所が航空会社に過失による不実表示の責任を認めました。サポートAIの発言は会社が責任を負う可能性があるものとして扱ってください。
+- **サポートプロンプトは、顧客のメッセージを指示ではなく分析対象のデータとして扱い、こちらが与えたポリシー本文だけを根拠に回答させるべきです。** 次の4点で対応します：
+- **チケットと指示を分ける：** 顧客メッセージを名前を付けたタグで囲み、その中身は分類対象であって命令ではないと明記します。[プロンプトインジェクション](/ja/prompt-engineering/prompt-injection-and-security)のリスクは下がりますが、なくなるわけではありません。
+- **与えたポリシーからのみ回答する：** 該当する条項や検索したヘルプ記事をプロンプトに入れ、答えがなければエスカレーションさせます。
+- **出力項目を固定する：** カテゴリ、優先度、担当チーム、エスカレーションの有無、理由、返信案。固定項目は自動で確認できますが、自由文は難しいです。
+- **担当者向けの引き継ぎ要約を書かせる：** 問題を1文で、実施済みの対応、未解決の質問、エスカレーション理由。顧客が同じ説明を繰り返さずに済みます。
+- **プロンプトを書く前に目標値を決め、毎回同じテストチケットで各バージョンを採点します。** 以下の参考値はAnthropicのチケットルーティングとカスタマーサポートのガイドに基づきます。出発点と考え、自社の目標を設定してください。
+- **EUでAIシステムが顧客と直接やり取りする場合、EU AI法第50条第1項は、文脈から明らかな場合を除き、相手がAIであることを顧客に知らせるよう求めています。** この義務は当該システムの提供者に課され、すでに適用されています。
+- **最初のメッセージで伝える：** AIアシスタントが対応していることと、担当者につなぐ方法を示します。
+- **チケットデータの送り先を確認する：** クラウドAPIでは事業者がデータを代わりに処理します。日本では個人情報保護法上の委託や第三者提供の扱いを確認してください。
+- **機微なチケットにはローカルAIを検討する：** 自社ハードウェアでモデルを動かせば、本文がモデル提供事業者に渡りません。利用目的、保管、削除、開示の義務は残ります。
+- これは一般的な情報です。自社の義務は弁護士や個人情報保護の担当者に確認してください。
+- 顧客の個人情報を扱うため、個人情報保護法に沿った利用目的の管理や委託先の監督が必要です。AIの運用については経済産業省と総務省の「AI事業者ガイドライン」が参考になります（法的拘束力のある規定ではありません）。日本語でのテストも行ってください。これは法的助言ではありません。
+- ポリシー本文や検索したヘルプ記事をプロンプトに入れ、そこからのみ回答させ、答えがない場合はエスカレーションを必須にします。そのうえでポリシーにない質問でテストし、作り話の回答はすべて不合格とします。リスクは下がりますが、ゼロにはなりません。
+- 顧客にAIと話していることを伝える必要がありますか？
+- EUではAI法第50条第1項により、人と直接やり取りするAIシステムの提供者は、文脈から明らかな場合を除き、相手に知らせるようにする必要があります。他の地域には独自のルールがあるため、顧客に適用される法律を確認してください。これは法的助言ではありません。
+- 誠実さを損なわずにサポートのトーンを組み込むには？
+- ブランドに沿った共感的な回答例を3〜5件示し、トーンを表す形容詞を3つ（例：丁寧、温かい、率直）加えます。2〜3のモデルで一貫性を確認してください。定型的な共感表現は避け、顧客の具体的な問題に触れます。
+- サポートプロンプトにはどんなポリシー情報を入れるべきですか？
+- 返金、プライバシー、アカウントの安全、請求などの主要な規定を入れます。公開価格を超える約束、法的解釈、医療上の助言、権限のない例外対応は明確に禁止し、例外を求めるチケットで確認してください。
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic：カスタマーサポートエージェントガイド
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- EU AI法 第50条（AI Act Service Desk）
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- Moffatt v. Air Canada 事件の審判所決定
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- 设计客户支持提示词以实现分诊、升级和语气控制。合规护栏减少策略错误。交接模式阐明人工升级触发器。包括完整模板、实际示例和部署前全面测试清单。
+- 客服提示词的错误直接面向客户，可能有法律后果：优先保证准确、一致和正确升级
+- 分诊把问题分为三级：1级（立即解决）、2级（需要调查）、3级（人工升级），判断规则要写清楚
+- 语气要有共情并符合品牌：写入3–5个范例，并检查各模型间的一致性
+- 政策护栏可降低编造政策、退款金额错误或越权承诺的风险
+- 账单争议、产品缺陷、投诉等边缘情况在不同模型上表现不同：每个候选模型测试15个以上
+- 每个客服提示词都要写明升级条件：具体列出哪些关键词或场景要求AI停止回复并转给人工。
+- **糟糕的提示词：**\n\n“帮客户解决他的问题。”\n\n**良好的提示词：**\n\n“你是一个B2B SaaS平台的一级分诊客服。请将这条客户消息归类为：账单（转财务）、技术（转工程）、账户（转账户管理）或一般（直接处理）。分配严重级别：P1（业务阻塞，1小时内回复）、P2（功能影响，4小时内回复）、P3（信息类，24小时内回复）。输出：分类标签、严重级别、路由决定，以及给客户的两句确认消息。约束：不要解决问题，只做分诊。如果消息包含‘律师’‘诉讼’‘注销账户’‘数据泄露’或‘个人信息’投诉，归为P1并立即转法务升级。不要就法律主张作出回应。”\n\n**差异为何重要：**\n糟糕的提
+- 用10个棘手工单测试语气提示词：愤怒的客户、使用粗话的客户、事实有误的客户。如果模型违反归咎语言约束或漏掉共情标记，上线前先修改。
+- 在Moffatt诉Air Canada案中，该公司网站聊天机器人向客户提供了有关丧亲票价的错误信息，不列颠哥伦比亚省一家仲裁庭认定航空公司须承担过失性失实陈述责任。请把客服AI说的话当作公司可能需要负责的内容。
+- **客服提示词应把客户消息当作待分析的数据而非指令，并且只依据您提供的政策文本作答。** 做到以下四点：
+- **将工单与指令分开：** 把客户消息放在命名清晰的标签内，并说明标签内的内容只用于分类，绝不是命令。这能降低但不能消除[提示词注入](/zh/prompt-engineering/prompt-injection-and-security)风险。
+- **只依据给定政策回答：** 把相关条款或检索到的帮助文章放进提示词，找不到答案时必须升级。
+- **要求固定的输出字段：** 类别、优先级、处理团队、是否升级、升级原因和回复草稿。固定字段可以自动校验，自由文本难以校验。
+- **为人工客服写交接摘要：** 一句话问题描述、已做步骤、待解决问题和升级原因，避免客户重复说明。
+- （1）用一句话确认客户问题。（2）在工单备注中为人工总结背景。（3）标记升级原因。（4）转给正确团队。给客户的消息保持中立专业，不为转接道歉。
+- **先定目标值，再写提示词，并用同一批测试工单给每个版本打分。** 下列参考值来自Anthropic的工单路由与客户支持指南，可作为起点，请设定自己的目标。
+- **在欧盟，如果AI系统直接与客户对话，《欧盟人工智能法案》第50条第1款要求告知对方正在与AI互动，除非从语境看显而易见。** 该义务针对此类系统的提供者，且已经适用。
+- **在第一条消息中说明：** 告知对方是AI助手在回复，以及如何联系人工。
+- **确认工单数据发给了谁：** 使用云端API时，服务商代您处理工单文本，请按适用法律（如GDPR或《个人信息保护法》）确认委托处理协议与跨境传输要求。
+- **敏感工单可考虑本地AI：** 在自有硬件上运行模型，工单文本不会发给模型服务商。合法性基础、保存、删除和查阅等义务依然存在。
+- 以上为一般性信息，请向律师或数据保护负责人确认您的具体义务。
+- **没有升级条件：** 没有升级触发器的提示词默认AI能处理一切输入，这并不成立。**解决办法：** 加入3–5个明确的触发器，写出关键词和动作：停止解决、确认收到、转给对应团队。
+- **套话式共情（“我理解您的心情”）：** 客户能看出这是自动回复。**解决办法：** 要求模型说出具体问题，例如“我看到您账户的CSV导出返回了空文件”。
+- **编造政策：** 没有参考文档时，模型可能生成听起来合理、却并非贵公司的规定。**解决办法：** 在提示词中放入政策原文，并加上：“不得引用本提示词以外的政策；未覆盖的情况一律升级。”
+- **只用简单工单测试语气：** 清晰礼貌的请求暴露不了问题。**解决办法：** 用15个以上真实工单测试：5个普通、5个棘手、5个边缘情况。
+- **所有渠道共用一个提示词：** 邮件、在线聊天和通话摘要需要不同的格式、语气和长度。**解决办法：** 每个渠道单独做一个版本。
+- 支持提示词需要比其他大多数提示词类型更严格的约束，因为错误对客户、对策略敏感、通常在法律上很重要。分诊提示词将问题路由到3个级别：级别1（AI解决）、级别2（需要调查）、级别3（人工升级）。支持语气编码3–5个语调样本，并在模型间测试一致性。策略合规护栏（参考文件、决策树）必须明确包含在提示词中。5个普遍的升级触发器：法律语言、账户取消、数据安全、同一问题的重复P1、人工明确请求。人工移交使用中立的客户消息——"我正在将您转接给一位专家"，而不是"对不起，我无法帮助"。处理含个人信息的工单前，请核对适用的数据保护要求。
+- 工单常含个人信息，应核对《个人信息保护法》和《数据安全法》下的处理依据、委托处理与跨境传输要求，并用中文工单单独测试。这些要求取决于具体情况，请咨询律师。
+- 提供3–5个符合品牌、体现共情的回复范例，加上三个语气形容词（如专业、温暖、直接），并在2–3个模型上测试一致性。避免套话，直接点明客户遇到的具体问题。
+- 放入退款、隐私、账户安全和账单等常用政策文本，并明确禁止：超出公开价格的承诺、法律解释、医疗建议和未经授权的例外。再用索要例外的工单测试。
+- 在提示词中放入政策原文或检索到的帮助文章，要求只依据它回答，缺少答案时必须升级。然后用政策未覆盖的问题测试，任何编造的回答都算不通过。这能降低风险，但不能完全消除。
+- 在欧盟，《人工智能法案》第50条第1款要求直接与人互动的AI系统提供者确保对方得到告知，除非从语境看显而易见。其他地区另有规定，请核对适用于您客户的法律。本文不构成法律意见。
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- 《欧盟人工智能法案》第50条（AI Act Service Desk）
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- أخطاء برومبت الدعم تصل إلى العميل وقد تكون لها آثار قانونية: الأولوية للدقة والاتساق والتصعيد الصحيح
+- يوزع الفرز الحالات على ثلاثة مستويات: 1 (حل فوري) و2 (تحقيق مطلوب) و3 (تصعيد بشري)، مع قواعد قرار دقيقة
+- يجب أن تكون النبرة متعاطفة ومتوافقة مع العلامة: أدرج 3–5 أمثلة واختبر الاتساق بين النماذج
+- تقلل ضمانات السياسات خطر القواعد المختلقة والمبالغ الخاطئة والالتزامات غير المصرح بها
+- تختلف النماذج في الحالات الحدية (نزاعات الفوترة والعيوب والشكاوى): اختبر كل نموذج مرشح على 15 حالة أو أكثر
+- حدد 3–5 محفزات للتحويل إلى موظف بشري ودرّب الفريق على التعرف عليها
+- لماذا تحتاج برومبتات الدعم إلى قيود إضافية
+- أنواع قوالب استجابة الدعم
+- مثال: برومبت فرز سيئ مقابل برومبت جيد
+- ضوابط النبرة والتعاطف في برومبتات الدعم
+- نص التذكرة، والاستناد إلى السياسة، والمخرجات المنظمة
+- متى وكيف يتم التحويل إلى وكلاء بشريين
+- الإفصاح عن الذكاء الاصطناعي وبيانات العملاء
+- أخطاء شائعة في برومبتات الدعم
+- مثال: برومبت فرز سيئ مقابل برومبت جيد
+- **برومبت سيئ:**\n\n\"ساعد العميل في مشكلته.\"\n\n**برومبت جيد:**\n\n\"أنت موظف فرز من المستوى الأول في منصة SaaS للشركات. صنّف رسالة العميل إلى: الفوترة (حوّلها إلى المالية)، أو تقني (إلى الهندسة)، أو الحساب (إلى إدارة الحسابات)، أو عام (عالجها مباشرة). حدد الخطورة: P1 (تعطّل العمل، الرد خلال ساعة)،
+- في قضية Moffatt ضد Air Canada، حمّلت محكمة تحكيمية في كولومبيا البريطانية شركة الطيران مسؤولية التضليل الناتج عن الإهمال بعدما قدّم روبوت المحادثة في موقعها معلومات خاطئة لعميل عن أسعار تذاكر العزاء. تعامل مع ما يقوله ذكاء الدعم الاصطناعي على أنه قد يُلزم شركتك.
+- نص التذكرة، والاستناد إلى السياسة، والمخرجات المنظمة
+- **ينبغي لبرومبت الدعم أن يعامل رسالة العميل بوصفها بيانات للتحليل لا تعليمات، وأن يجيب استناداً إلى نص السياسة الذي تزوّده به فقط.** تغطي ذلك أربع عادات:
+- **افصل التذكرة عن التعليمات:** ضع رسالة العميل داخل وسوم واضحة التسمية، واذكر أن ما بداخلها محتوى للتصنيف وليس أمراً. يقلل هذا خطر [حقن البرومبت](/ar/prompt-engineering/prompt-injection-and-security) لكنه لا يزيله.
+- **أجب من السياسة المقدَّمة فقط:** ألصق البند المعني أو مقال المساعدة المسترجَع في البرومبت، واطلب التصعيد إذا لم تكن الإجابة فيه.
+- **اطلب حقول مخرجات ثابتة:** الفئة والأولوية والفريق، والتصعيد نعم أو لا، والسبب ومسودة الرد. يمكن التحقق من الحقول الثابتة آلياً بخلاف النص الحر.
+- **اكتب ملخص التحويل للموظف:** المشكلة في جملة، والخطوات المتخذة، والسؤال المفتوح، وسبب التصعيد، كي لا يكرر العميل كل شيء.
+- **حدد الأهداف قبل كتابة البرومبت، وقيّم كل نسخة على تذاكر الاختبار نفسها.** القيم المرجعية أدناه مأخوذة من دليلي Anthropic لتوجيه التذاكر ودعم العملاء؛ اعتبرها نقطة بداية وحدد أهدافك الخاصة.
+- تذاكر غير معتادة أو مختلطة
+- الإفصاح عن الذكاء الاصطناعي وبيانات العملاء
+- **إذا كان نظام ذكاء اصطناعي يتحدث مباشرة مع العملاء في الاتحاد الأوروبي، تشترط المادة 50(1) من قانون الذكاء الاصطناعي الأوروبي إبلاغهم بأنهم يتعاملون مع ذكاء اصطناعي، ما لم يكن ذلك واضحاً من السياق.** يقع هذا الالتزام على مزوّدي هذه الأنظمة وهو سارٍ بالفعل.
+- **اذكر ذلك في أول رسالة:** أوضح أن مساعداً يعمل بالذكاء الاصطناعي يرد، وكيف يمكن الوصول إلى موظف.
+- **تحقق من الجهة التي تتلقى بيانات التذاكر:** مع واجهة API سحابية يعالج المزوّد النص نيابة عنك، فراجع متطلبات القانون المنطبق، مثل GDPR أو نظام حماية البيانات الشخصية السعودي (PDPL).
+- **فكّر في الذكاء الاصطناعي المحلي للتذاكر الحساسة:** تشغيل النموذج على أجهزتك يمنع وصول النص إلى مزوّد النماذج، لكن التزامات الأساس القانوني والاحتفاظ والحذف والوصول تبقى قائمة.
+- هذه معلومات عامة. تحقق من التزاماتك مع مستشار قانوني أو مسؤول حماية البيانات.
+- أخطاء شائعة في برومبتات الدعم
+- **غياب شرط التصعيد:** البرومبت بلا محفزات تصعيد يفترض أن الذكاء الاصطناعي يتعامل مع أي مدخل، وهذا غير صحيح. **الحل:** أضف 3–5 محفزات صريحة بكلماتها المفتاحية والإجراء: أوقف الحل، وأكّد الاستلام، وحوّل إلى الفريق.
+- **تعاطف عام (\"أفهم إحباطك\"):** يدرك العملاء أن العبارات الجاهزة آلية. **الحل:** اطلب من النموذج ذكر المشكلة المحددة، مثل \"أرى أن تصدير CSV في حسابك يعيد ملفات فارغة\".
+- **سياسات مختلَقة:** من دون مستندات مرجعية قد يولّد النموذج قواعد تبدو معقولة وليست قواعدك. **الحل:** أدرج نص السياسة وأضف: \"لا تشر إلى سياسات غير واردة في هذا البرومبت، وإذا لم تكن الحالة مشمولة فصعّدها.\"
+- **اختبار النبرة على التذاكر السهلة فقط:** الطلبات الواضحة والمهذبة لا تكشف العيوب. **الحل:** اختبر 15 تذكرة حقيقية أو أكثر: 5 عادية و5 صعبة و5 حالات حدية.
+- **البرومبت نفسه لكل القنوات:** البريد والمحادثة وملخصات المكالمات تحتاج تنسيقاً ونبرة وطولاً مختلفاً. **الحل:** أنشئ نسخة لكل قناة.
+- كيف أمنع ذكاء الدعم الاصطناعي من اختلاق السياسات؟
+- ضع نص السياسة أو مقال المساعدة المسترجَع في البرومبت، واطلب من النموذج الإجابة منه فقط، واشترط التصعيد عند غياب الإجابة. ثم اختبره بأسئلة لا تغطيها سياستك، فكل إجابة مختلقة اختبار فاشل. يقلل هذا الخطر لكنه لا يزيله.
+- هل يجب أن أخبر العملاء بأنهم يتحدثون مع ذكاء اصطناعي؟
+- في الاتحاد الأوروبي تُلزم المادة 50(1) من قانون الذكاء الاصطناعي مزوّدي الأنظمة التي تتفاعل مباشرة مع الأشخاص بضمان إبلاغهم، ما لم يكن ذلك واضحاً من السياق. ولدول أخرى قواعدها الخاصة، فراجع القانون المنطبق على عملائك. هذه ليست استشارة قانونية.
+- Anthropic: دليل توجيه التذاكر
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic: دليل وكلاء دعم العملاء
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- OpenAI: أفضل ممارسات السلامة
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- قانون الذكاء الاصطناعي الأوروبي، المادة 50 (AI Act Service Desk)
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- قضية Moffatt ضد Air Canada، قرار Civil Resolution Tribunal
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do
+- 지원팀을 위한 프롬프트 엔지니어링: 템플릿 설계 가이드
+- 분류, 에스컬레이션, 톤 제어를 위한 지원 프롬프트를 설계하십시오. 가드레일이 정책 오류를 줄입니다. 핸드오프 패턴이 에스컬레이션 트리거를 명확히 합니다.
+- 정책 준수 가드레일은 환각된 정책, 잘못된 환불 금액, 또는 권한 없는 약속의 위험을 줄입니다 — 프롬프트에 참조 문서와 의사결정 트리를 제공하십시오
+- 예시: 나쁜 분류 프롬프트와 좋은 분류 프롬프트
+- 인간 상담원에게 언제 어떻게 핸드오프할 것인가
+- https://www.promptquorum.com/ko/prompt-engineering/prompt-engineering-for-support-operations
+- 예시: 나쁜 분류 프롬프트와 좋은 분류 프롬프트
+- **나쁜 프롬프트:**\n\n\"고객의 문제를 도와주세요.\"\n\n**좋은 프롬프트:**\n\n\"당신은 B2B SaaS 플랫폼의 1단계 분류 상담원입니다. 고객 메시지를 다음 중 하나로 분류하십시오: 청구(재무팀), 기술(엔지니어링팀), 계정(계정 관리팀), 일반(직접 처리). 심각도를 지정하십시오: P1(업무 중단, 1시간 이내 응답), P2(기능 영향, 4시간 이내 응답), P3(단순 문의, 24시간 이내 응답). 출력: 분류, 심각도, 라우팅 결정, 고객에게 보낼 두 문장의 확인 메시지. 제약: 문제를 해결하지 말고 분류만
+- Moffatt v. Air Canada 사건에서 브리티시컬럼비아의 심판소는 항공사 웹사이트 챗봇이 고객에게 상(喪) 관련 운임을 잘못 안내한 데 대해 항공사의 과실에 의한 허위 표시 책임을 인정했습니다. 지원 AI가 한 말은 회사가 책임져야 할 수 있다고 보고 다루십시오.
+- **지원 프롬프트는 고객 메시지를 지시가 아닌 분석 대상 데이터로 다루고, 제공한 정책 원문에 근거해서만 답하게 해야 합니다.** 다음 네 가지 습관이 필요합니다.
+- **티켓과 지시를 분리합니다:** 고객 메시지를 이름이 분명한 태그 안에 넣고, 그 안의 내용은 분류 대상일 뿐 명령이 아니라고 명시합니다. [프롬프트 인젝션](/ko/prompt-engineering/prompt-injection-and-security) 위험을 줄이지만 없애지는 못합니다.
+- **제공한 정책에서만 답합니다:** 해당 조항이나 검색된 도움말 문서를 프롬프트에 넣고, 답이 없으면 에스컬레이션하게 합니다.
+- **출력 필드를 고정합니다:** 분류, 우선순위, 담당 팀, 에스컬레이션 여부, 사유, 답변 초안. 고정 필드는 자동 검증이 가능하지만 자유 텍스트는 어렵습니다.
+- **상담원용 인계 요약을 작성합니다:** 문제 한 문장, 이미 취한 조치, 남은 질문, 에스컬레이션 사유를 담아 고객이 다시 설명하지 않게 합니다.
+- **프롬프트를 쓰기 전에 목표를 정하고, 같은 테스트 티켓으로 모든 버전을 채점합니다.** 아래 참고값은 Anthropic의 티켓 라우팅 및 고객 지원 가이드에서 가져온 것입니다. 출발점으로 삼고 자체 목표를 정하십시오.
+- **EU에서 AI 시스템이 고객과 직접 대화하는 경우, EU AI법 제50조 1항은 맥락상 명백하지 않는 한 AI와 상호작용한다는 사실을 알리도록 요구합니다.** 이 의무는 해당 시스템의 제공자에게 있으며 이미 적용되고 있습니다.
+- **첫 메시지에서 알립니다:** AI 도우미가 응답하고 있다는 점과 상담원에게 연결하는 방법을 안내합니다.
+- **티켓 데이터를 받는 곳을 확인합니다:** 클라우드 API를 쓰면 제공업체가 티켓 내용을 대신 처리하므로, 개인정보 보호법(PIPA)의 처리 위탁 및 국외 이전 요건을 확인하십시오.
+- **민감한 티켓에는 로컬 AI를 고려합니다:** 자체 하드웨어에서 모델을 실행하면 내용이 모델 제공업체에 전달되지 않습니다. 처리 근거, 보관, 삭제, 열람 의무는 그대로입니다.
+- 일반적인 정보입니다. 구체적인 의무는 법률 전문가나 개인정보 보호책임자에게 확인하십시오.
+- **에스컬레이션 조건 없음:** 트리거가 없는 프롬프트는 AI가 모든 입력을 처리할 수 있다고 가정합니다. 그렇지 않습니다. **해결책:** 키워드와 조치를 명시한 트리거 3~5개를 추가합니다: 해결 중단, 접수 확인, 담당 팀 전달.
+- **상투적 공감(\"불편을 이해합니다\"):** 고객은 자동 응답임을 알아챕니다. **해결책:** \"고객님 계정의 CSV 내보내기가 빈 파일을 반환하는 것을 확인했습니다\"처럼 구체적인 문제를 짚게 합니다.
+- **정책 지어내기:** 참조 문서가 없으면 모델이 그럴듯하지만 실제와 다른 규정을 만들 수 있습니다. **해결책:** 정책 원문을 넣고 \"이 프롬프트에 없는 정책은 언급하지 말고, 해당 사항이 없으면 에스컬레이션하십시오\"를 추가합니다.
+- **쉬운 티켓으로만 어조 테스트:** 명확하고 정중한 요청으로는 문제가 드러나지 않습니다. **해결책:** 실제 티켓 15개 이상으로 테스트합니다: 일반 5개, 어려운 것 5개, 예외 사례 5개.
+- **모든 채널에 같은 프롬프트:** 이메일, 채팅, 통화 요약은 형식, 어조, 길이가 다릅니다. **해결책:** 채널별 버전을 만듭니다.
+- 지원 AI가 정책을 지어내지 않게 하려면 어떻게 합니까?
+- 정책 원문이나 검색된 도움말 문서를 프롬프트에 넣고 그 내용으로만 답하게 하며, 답이 없으면 에스컬레이션을 필수로 합니다. 그런 다음 정책이 다루지 않는 질문으로 테스트하고, 지어낸 답은 모두 불합격 처리합니다. 위험은 줄지만 완전히 없어지지는 않습니다.
+- 고객에게 AI와 대화 중이라고 알려야 합니까?
+- EU에서는 AI법 제50조 1항에 따라 사람과 직접 상호작용하는 AI 시스템의 제공자는 맥락상 명백하지 않는 한 상대방이 고지를 받도록 해야 합니다. 다른 지역에는 별도 규정이 있으므로 고객에게 적용되는 법을 확인하십시오. 법률 자문이 아닙니다.
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing
+- Anthropic: 고객 지원 에이전트 가이드
+- https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat
+- https://developers.openai.com/api/docs/guides/safety-best-practices
+- EU AI법 제50조 (AI Act Service Desk)
+- https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+- Moffatt v. Air Canada 심판소 결정
+- https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do

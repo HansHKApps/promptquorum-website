@@ -1,0 +1,756 @@
+
+## 2026-12-14 (vs HEAD)
+- Content teams that adopt prompt engineering can reduce review cycles — not by accepting lower-quality AI output, but by encoding quality requirements directly into their prompts before generation starts. This guide covers how to specify brand voice, which templates to standardize, and how to score p
+- **Content teams can reduce review cycles by encoding output requirements — tone, format, word count, and brand constraints — directly into their prompts.** A common content team PE failure is leaving quality criteria implicit and then reviewing for them manually after the fact.
+- Put tone, format, word count and brand limits into the prompt before generation, so reviewers check against written criteria
+- Brand voice encoding requires 4 components: tone descriptors (3 adjectives), vocabulary list (5–10 terms), anti-list (words to avoid), and 3–5 reference examples
+- Use the CRAFT framework (Context, Role, Audience, Format, Tone) as the base for all content prompts — it maps to the 5 dimensions most relevant to content
+- 5 Reusable Content Prompt Templates
+- Channel Limits to Put in Your Templates
+- Example: A Filled LinkedIn Post Prompt
+- Editorial Review Workflow for AI-Generated Content
+- Where to Keep the Templates: A Shared Prompt Library
+- Common Mistakes in Content Team Prompts
+- Frequently Asked Questions
+- https://www.promptquorum.com/prompt-engineering/prompt-engineering-for-content-teams
+- Brand voice encoding requires 4 components: tone descriptor (3 adjectives), vocabulary list (5–10 brand terms), anti-list (5–10 words to avoid), and 3–5 reference examples.
+- Use the CRAFT framework (Context, Role, Audience, Format, Tone) as the base for all content prompts — it organizes the 5 dimensions most relevant to content outputs.
+- Use the CRAFT framework (Context, Role, Audience, Format, Tone) as the base for all content prompts. CRAFT suits marketing and communication writing, where the reader and the voice matter. The built-in CRAFT option in PromptQuorum uses Context, Role, Action, Format, Target instead.
+- **Brand voice encoding requires 4 components in the prompt: tone descriptor, vocabulary list, anti-list, and reference examples.** Test the encoding on your own briefs: tone adjectives alone leave more room for interpretation than approved examples.
+- **Reference examples:** 3–5 approved content samples pasted directly into the prompt, the range [Anthropic\'s prompting guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) recommends. Vary them so the model does not copy one pattern, and t
+- **Five content types cover much of a content team\'s routine output: blog drafts, social posts, content summaries, SEO meta tags, and emails.** Standardizing one template per type eliminates the per-task prompt improvisation that creates inconsistency.
+- Social Post: role=social media manager, platform=[LinkedIn/X/Instagram], topic=[brief], character_limit=[platform limit: LinkedIn 3000, X 280, Instagram 2200], cta=[desired action], brand_voice=[3 tone adjectives]
+- Channel Limits to Put in Your Templates
+- **Write the platform\'s published limit into the template as a ceiling, and set your own shorter target below it.** Limits come from the platforms\' own documentation; X counts Chinese, Japanese and Korean characters twice and every URL as 23 characters.
+- What to set in the template
+- [LinkedIn post](https://www.linkedin.com/help/linkedin/answer/a528176)
+- What to set in the template
+- Your target length, e.g. 150–300 words
+- [X post](https://docs.x.com/fundamentals/counting-characters)
+- What to set in the template
+- Lower target if a link is added
+- [Instagram caption](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- 2,200 characters, 30 hashtags
+- What to set in the template
+- [Google title link](https://developers.google.com/search/docs/appearance/title-link)
+- No fixed limit, cut by width
+- What to set in the template
+- Your house target, e.g. 60
+- [Meta description](https://developers.google.com/search/docs/appearance/snippet)
+- No fixed limit, cut by width
+- What to set in the template
+- Your house target, e.g. 155
+- Example: A Filled LinkedIn Post Prompt
+- **A filled template replaces every bracket with a decision someone on the team has already made.** The product and the samples below are invented; replace them with your own approved material.
+- **A 3-stage editorial review process applies consistent quality standards to AI-generated content without requiring each reviewer to define their own criteria.** The 3 stages map to the 3 quality dimensions where AI-generated content often fails: factual accuracy, brand compliance, and writing quali
+- **A 5-point quality scoring checklist applied across 10 test runs gives you a repeatable threshold for deciding whether to deploy a content prompt to your team.** Without a scoring system, prompt deployment decisions are based on whether the last test run looked good — which is too small a sample to
+- Where to Keep the Templates: A Shared Prompt Library
+- **Keep the templates in one shared place with a named owner for each, so a fix reaches every writer.** A shared document or database is enough to start; developer teams that call a model from code usually keep prompts in the code repository. Record these fields per template:
+- **Name and purpose:** which content type and channel the template serves.
+- **Owner:** the person who approves changes and retires the template.
+- **Inputs:** what the writer must supply, such as brief, audience and source material.
+- **Prompt text and examples:** the full text plus the approved samples it refers to.
+- **Version and change note:** what changed and why, so you can go back.
+- **Last test:** date, model used and average rubric score. See [prompt version control](/prompt-engineering/prompt-version-control-workflows).
+- Common Mistakes in Content Team Prompts
+- **Most weak content prompts fail because a decision was left to the model.** Check for these:
+- **No source material:** the model fills gaps with plausible but unverified claims. Paste the approved facts and say what to do when one is missing.
+- **Banned words without a replacement:** say what to write instead, not only what to avoid.
+- **One template for every channel:** length and structure differ, so split the templates.
+- **Untested edits:** rerun the 10 test runs after changing a template or switching models.
+- Content teams can reduce review cycles by encoding quality requirements — tone, format, word count, and brand constraints — directly into their prompts. Use the CRAFT framework (Context, Role, Audience, Format, Tone) as the base for all content prompts. Brand voice encoding requires 4 components: 3 
+- Content teams can reduce review cycles by encoding quality criteria — tone, format, word count, brand vocabulary, and anti-lists — directly into the prompt before generation. When the output requirements are explicit, AI-generated content arrives closer to the target and requires fewer revision roun
+- CRAFT stands for Context, Role, Audience, Format, and Tone. It is a structured prompt framework suited for creative and content work because it organizes the five dimensions most relevant to content outputs. Use it as the base structure for any content prompt that involves brand voice, format requir
+- Start with 3 to 5 approved samples; Anthropic\'s prompting guide recommends that range. Make them differ in topic so the model picks up the voice rather than one structure, and take them from the target channel. Do not use a LinkedIn example for an email brief.
+- What character limits should social media templates include?
+- LinkedIn posts allow up to 3,000 characters, X posts 280 weighted characters, and Instagram captions 2,200 characters with up to 30 hashtags. X counts Chinese, Japanese and Korean characters twice. Set your own shorter target below the platform limit.
+- Where should a content team store its prompt templates?
+- Store them in one shared document or database, or in the code repository if the prompts run from code. Give each template an owner, a version note, approved examples and the date of its last test.
+- Does AI-drafted content need human review before publishing?
+- Yes. Google\'s guidance on generative AI content says to fact-check and review it before publishing, including titles, meta descriptions, structured data and image alt text. It also warns that producing many pages without added value can breach its spam policy.
+- Prompt library management for teams
+- /prompt-engineering/prompt-library-management-for-teams
+- Prompt version control workflows
+- /prompt-engineering/prompt-version-control-workflows
+- Prompt review workflow for teams
+- /prompt-engineering/prompt-review-workflow-for-teams
+- Prompt framework selection for teams
+- /prompt-engineering/prompt-framework-selection-for-teams
+- Multi-model prompt testing workflows
+- /prompt-engineering/multi-model-prompt-testing-workflows
+- Anthropic: prompting best practices
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- OpenAI: prompt engineering guide
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Google Search: guidance on generative AI content
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- Google Search: title links
+- https://developers.google.com/search/docs/appearance/title-link
+- Google Search: meta descriptions and snippets
+- https://developers.google.com/search/docs/appearance/snippet
+- LinkedIn Help: post character limit
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- https://docs.x.com/fundamentals/counting-characters
+- Meta: Instagram media reference (caption limits)
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- Content-Teams, die Prompt Engineering einsetzen, können Review-Zyklen reduzieren — nicht durch das Akzeptieren schlechterer KI-Ausgaben, sondern durch das direkte Einbetten von Qualitätsanforderungen in Prompts, bevor die Generierung beginnt.
+- **Content-Teams können Review-Zyklen reduzieren, indem sie Ausgabeanforderungen — Ton, Format, Wortzahl und Brand-Einschränkungen — direkt in ihre Prompts kodieren.** Ein häufiger PE-Fehler von Content-Teams ist, Qualitätskriterien implizit zu lassen und sie anschließend manuell zu reviewen.
+- Schreiben Sie Ton, Format, Wortzahl und Markengrenzen vor der Generierung in den Prompt, damit Reviews gegen feste Kriterien prüfen
+- Brand-Voice-Kodierung braucht 4 Komponenten: 3 Ton-Adjektive, Vokabularliste (5–10 Begriffe), Anti-Liste und 3–5 freigegebene Beispiele
+- Nutzen Sie CRAFT (Context, Role, Audience, Format, Tone) als Grundgerüst für Content-Prompts
+- Jeder Kanal braucht ein eigenes Template: Blog (H1/H2, 800–1200 Wörter), LinkedIn (150–300 Wörter), E-Mail (unter 150 Wörter)
+- Der redaktionelle Review hat 3 Stufen: Fakten, Brand-Compliance, Endschliff
+- Deployen Sie erst ab einem Durchschnitt von 1,5 (Skala 0–2) über 10 Testläufe
+- Was macht Content-Team-Prompting besonders?
+- Wie man Brand Voice in einem Prompt kodiert
+- 5 wiederverwendbare Content-Prompt-Templates
+- Kanalgrenzen, die in Ihre Templates gehören
+- Beispiel: ein ausgefüllter Prompt für einen LinkedIn-Post
+- Redaktioneller Review-Workflow für KI-generierte Inhalte
+- Qualitäts-Scoring-Checkliste für Content-Prompts
+- Wo die Templates liegen: eine gemeinsame Prompt-Bibliothek
+- Häufige Fehler in Content-Team-Prompts
+- Brand-Voice-Kodierung erfordert 4 Komponenten: Ton-Descriptor (3 Adjektive), Vokabularliste (5–10 Brand-Begriffe), Anti-Liste (5–10 zu vermeidende Wörter) und 3–5 Referenzbeispiele.
+- Verwenden Sie das CRAFT-Framework (Context, Role, Audience, Format, Tone) als Basis für alle Content-Prompts.
+- CRAFT (Context, Role, Audience, Format, Tone) eignet sich als Basis für Content-Prompts, weil Leserschaft und Ton eigene Felder haben. Die integrierte CRAFT-Option in PromptQuorum nutzt stattdessen Context, Role, Action, Format, Target.
+- **Brand-Voice-Kodierung erfordert 4 Komponenten im Prompt: Ton-Descriptor, Vokabularliste, Anti-Liste und Referenzbeispiele.** Testen Sie die Kodierung an eigenen Briefs: Ton-Adjektive allein lassen mehr Auslegungsspielraum als freigegebene Beispiele.
+- **Referenzbeispiele:** 3–5 freigegebene Content-Samples direkt im Prompt, so wie es der [Prompting-Leitfaden von Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) empfiehlt. Variieren Sie die Beispiele und nehmen Sie sie aus demselbe
+- Führen Sie denselben Brief mit und ohne Brand-Voice-Kodierung aus und lassen Sie beide Ausgaben bewerten. Verbessert sich der Wert nicht um mindestens 20 %, überarbeiten Sie Beispiele und Vokabular.
+- **Fünf Content-Typen decken viele Routineaufgaben von Content-Teams ab: Blog-Entwürfe, Social Posts, Content-Zusammenfassungen, SEO-Meta-Tags und E-Mails.** Die Standardisierung eines Templates pro Typ eliminiert die Pro-Aufgaben-Prompt-Improvisation.
+- Social Post: role=Social-Media-Manager, platform=[LinkedIn/X/Instagram], topic=[Brief], character_limit=[Plattformlimit: LinkedIn 3000, X 280, Instagram 2200], cta=[gewünschte Aktion], brand_voice=[3 Ton-Adjektive]
+- Kanalgrenzen, die in Ihre Templates gehören
+- **Schreiben Sie das veröffentlichte Plattformlimit als Obergrenze ins Template und setzen Sie darunter Ihr eigenes, kürzeres Ziel.** Die Limits stammen aus der Dokumentation der Plattformen; X zählt chinesische, japanische und koreanische Zeichen doppelt und jede URL als 23 Zeichen.
+- [LinkedIn-Post](https://www.linkedin.com/help/linkedin/answer/a528176)
+- Ihre Ziellänge, z. B. 150–300 Wörter
+- [X-Post](https://docs.x.com/fundamentals/counting-characters)
+- Kürzeres Ziel, wenn ein Link folgt
+- [Instagram-Caption](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- 2200 Zeichen, 30 Hashtags
+- Gewünschte Zahl an Hashtags
+- [Google-Titellink](https://developers.google.com/search/docs/appearance/title-link)
+- Kein festes Limit, Kürzung nach Breite
+- [Meta Description](https://developers.google.com/search/docs/appearance/snippet)
+- Kein festes Limit, Kürzung nach Breite
+- Eigene Vorgabe, z. B. 155
+- Beispiel: ein ausgefüllter Prompt für einen LinkedIn-Post
+- **Ein ausgefülltes Template ersetzt jede Klammer durch eine Entscheidung, die im Team bereits gefallen ist.** Produkt und Beispiele sind erfunden; setzen Sie Ihr eigenes freigegebenes Material ein.
+- Stufe 1 entfällt nur bei Content ohne Faktenbehauptungen, etwa kurzen CTAs oder Betreffzeilen. Aussagen zu Produkten, Leistung oder Dritten brauchen alle 3 Stufen.
+- **Eine 5-Punkte-Qualitäts-Scoring-Checkliste über 10 Testläufe gibt Ihnen eine nachvollziehbare Schwelle für die Entscheidung, ob ein Content-Prompt an Ihr Team deployt werden soll.**
+- Die 5 Bewertungskriterien (je 0–2 Punkte pro Lauf):
+- Wo die Templates liegen: eine gemeinsame Prompt-Bibliothek
+- **Legen Sie die Templates an einem gemeinsamen Ort mit einer verantwortlichen Person je Template ab, damit eine Korrektur alle Schreibenden erreicht.** Für den Start reicht ein geteiltes Dokument oder eine Datenbank; Entwicklungsteams, die Modelle aus Code aufrufen, halten Prompts meist im Code-Repo
+- **Name und Zweck:** für welchen Content-Typ und Kanal das Template gedacht ist.
+- **Verantwortlich:** wer Änderungen freigibt und das Template außer Betrieb nimmt.
+- **Eingaben:** was geliefert werden muss, etwa Brief, Zielgruppe und Quellmaterial.
+- **Prompt-Text und Beispiele:** der volle Text samt freigegebener Samples.
+- **Version und Änderungsnotiz:** was sich warum geändert hat, damit Sie zurückkehren können.
+- **Letzter Test:** Datum, verwendetes Modell und durchschnittlicher Score. Siehe [Versionskontrolle für Prompts](/de/prompt-engineering/prompt-version-control-workflows).
+- Häufige Fehler in Content-Team-Prompts
+- **Schwache Content-Prompts scheitern meist daran, dass eine Entscheidung dem Modell überlassen wurde.** Prüfen Sie auf:
+- **Kein Quellmaterial:** Das Modell füllt Lücken mit plausiblen, aber ungeprüften Aussagen. Fügen Sie freigegebene Fakten ein und sagen Sie, was bei Lücken zu tun ist.
+- **Verbotene Wörter ohne Ersatz:** Sagen Sie, was stattdessen geschrieben werden soll.
+- **Ein Template für alle Kanäle:** Länge und Aufbau unterscheiden sich, also trennen.
+- **Ungetestete Änderungen:** Wiederholen Sie die 10 Testläufe nach jeder Template- oder Modelländerung.
+- Content-Teams können Review-Zyklen reduzieren, indem sie Qualitätskriterien — Ton, Format, Wortzahl, Brand-Vokabular und Anti-Listen — direkt vor der Generierung in den Prompt kodieren. Wenn die Ausgabeanforderungen explizit sind, kommt der KI-generierte Content näher am Ziel an und benötigt weniger
+- CRAFT steht für Context, Role, Audience, Format und Tone. Es ist ein strukturiertes Prompt-Framework für kreative und Content-Arbeit, weil es die fünf für Content-Ausgaben relevantesten Dimensionen organisiert. Verwenden Sie es als Basisstruktur für jeden Content-Prompt, der Brand Voice, Formatanfor
+- Beginnen Sie mit 3 bis 5 freigegebenen Samples; diese Spanne empfiehlt der Prompting-Leitfaden von Anthropic. Wählen Sie unterschiedliche Themen, damit das Modell die Stimme und nicht nur einen Aufbau übernimmt, und nehmen Sie Beispiele aus dem Zielkanal. Ein LinkedIn-Beispiel gehört nicht in einen 
+- Welche Zeichenlimits gehören in Social-Media-Templates?
+- LinkedIn-Posts erlauben bis zu 3000 Zeichen, X-Posts 280 gewichtete Zeichen und Instagram-Captions 2200 Zeichen mit bis zu 30 Hashtags. X zählt chinesische, japanische und koreanische Zeichen doppelt. Setzen Sie Ihr eigenes, kürzeres Ziel darunter.
+- Wo sollte ein Content-Team seine Prompt-Templates speichern?
+- In einem gemeinsamen Dokument oder einer Datenbank, bei Aufruf aus Code im Code-Repository. Jedes Template braucht eine verantwortliche Person, eine Versionsnotiz, freigegebene Beispiele und das Datum des letzten Tests.
+- Braucht mit KI entworfener Content eine menschliche Prüfung vor der Veröffentlichung?
+- Ja. Laut den Google-Hinweisen zu generativen KI-Inhalten sollen Fakten vor der Veröffentlichung geprüft werden, auch in Titeln, Meta Descriptions, strukturierten Daten und Alt-Texten. Google warnt außerdem, dass viele Seiten ohne Mehrwert gegen die Spam-Richtlinie verstoßen können.
+- Markenstimme in Prompts kodieren
+- /de/prompt-engineering/your-brand-voice-ai
+- Prompt-Bibliotheken für Teams verwalten
+- /de/prompt-engineering/prompt-library-management-for-teams
+- Versionskontrolle für Prompts
+- /de/prompt-engineering/prompt-version-control-workflows
+- Review-Workflow für Prompts im Team
+- /de/prompt-engineering/prompt-review-workflow-for-teams
+- Prompt-Framework für Teams auswählen
+- /de/prompt-engineering/prompt-framework-selection-for-teams
+- Prompts mit mehreren Modellen testen
+- /de/prompt-engineering/multi-model-prompt-testing-workflows
+- Anthropic: Best Practices für Prompts
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- OpenAI: Leitfaden zum Prompt Engineering
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Google Suche: Hinweise zu generativen KI-Inhalten
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- https://developers.google.com/search/docs/appearance/title-link
+- Google Suche: Meta Descriptions und Snippets
+- https://developers.google.com/search/docs/appearance/snippet
+- LinkedIn-Hilfe: Zeichenlimit für Posts
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- https://docs.x.com/fundamentals/counting-characters
+- Meta: Instagram-Media-Referenz (Caption-Limits)
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- Los equipos de contenido que adoptan el prompt engineering pueden reducir los ciclos de revisión — no aceptando salidas de IA de menor calidad, sino codificando los requisitos de calidad directamente en sus prompts antes de que comience la generación. Esta guía cubre cómo especificar la voz de marca
+- **Los equipos de contenido pueden reducir los ciclos de revisión codificando los requisitos de salida — tono, formato, recuento de palabras y restricciones de marca — directamente en sus prompts.** Un fallo de PE habitual en equipos de contenido es dejar los criterios de calidad implícitos y luego r
+- Escribe tono, formato, extensión y límites de marca en el prompt antes de generar, para revisar contra criterios escritos
+- Codificar la voz de marca requiere 4 componentes: 3 adjetivos de tono, lista de vocabulario (5–10 términos), lista negativa y 3–5 ejemplos aprobados
+- Usa CRAFT (Context, Role, Audience, Format, Tone) como base de los prompts de contenido
+- Cada canal necesita su plantilla: blog (H1/H2, 800–1200 palabras), LinkedIn (150–300 palabras), email (menos de 150 palabras)
+- La revisión editorial tiene 3 fases: datos, marca y pulido final
+- Despliega solo con una media de 1,5 o más (escala 0–2) en 10 ejecuciones
+- ¿Qué hace diferente el prompting de equipos de contenido?
+- Cómo codificar la voz de marca en un prompt
+- 5 plantillas de prompts de contenido reutilizables
+- Límites de cada canal para tus plantillas
+- Ejemplo: un prompt completo para una publicación de LinkedIn
+- Flujo de revisión editorial para contenido generado por IA
+- Checklist de puntuación de calidad para prompts de contenido
+- Dónde guardar las plantillas: una biblioteca de prompts compartida
+- Errores frecuentes en los prompts de equipos de contenido
+- La codificación de voz de marca requiere 4 componentes: descriptor de tono (3 adjetivos), lista de vocabulario (5–10 términos de marca), lista negativa (5–10 palabras a evitar) y 3–5 ejemplos de referencia.
+- Usa el framework CRAFT (Context, Role, Audience, Format, Tone) como base para todos los prompts de contenido — organiza las 5 dimensiones más relevantes para las salidas de contenido.
+- CRAFT (Context, Role, Audience, Format, Tone) sirve como base de los prompts de contenido porque el lector y el tono tienen campo propio. La opción CRAFT integrada en PromptQuorum usa en cambio Context, Role, Action, Format, Target.
+- **La codificación de voz de marca requiere 4 componentes en el prompt: descriptor de tono, lista de vocabulario, lista negativa y ejemplos de referencia.** Prueba la codificación con tus propios briefs: los adjetivos de tono dejan más margen de interpretación que los ejemplos aprobados.
+- Los 4 componentes necesarios:
+- **Ejemplos de referencia:** 3–5 muestras aprobadas pegadas directamente en el prompt, el rango que recomienda la [guía de prompting de Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices). Varíalas y tómalas del mismo canal y tipo de co
+- Ejecuta el mismo brief con y sin codificación de voz y pide que se puntúen ambas salidas. Si la nota no mejora al menos un 20 %, revisa los ejemplos y el vocabulario.
+- **Cinco tipos de contenido cubren buena parte del trabajo habitual de un equipo de contenido: borradores de blog, publicaciones sociales, resúmenes de contenido, etiquetas meta SEO y emails.** Estandarizar una plantilla por tipo elimina la improvisación de prompts por tarea que crea inconsistencia.
+- Publicación social: role=gestor de redes sociales, platform=[LinkedIn/X/Instagram], topic=[brief], character_limit=[límite de plataforma: LinkedIn 3000, X 280, Instagram 2200], cta=[acción deseada], brand_voice=[3 adjetivos de tono]
+- Límites de cada canal para tus plantillas
+- **Escribe en la plantilla el límite publicado por la plataforma como techo y fija debajo tu propio objetivo, más corto.** Los límites proceden de la documentación de cada plataforma; X cuenta doble los caracteres chinos, japoneses y coreanos y cada URL como 23 caracteres.
+- Qué fijar en la plantilla
+- [Publicación de LinkedIn](https://www.linkedin.com/help/linkedin/answer/a528176)
+- Qué fijar en la plantilla
+- Tu longitud objetivo, p. ej. 150–300 palabras
+- [Publicación en X](https://docs.x.com/fundamentals/counting-characters)
+- 280 caracteres ponderados
+- Qué fijar en la plantilla
+- Objetivo menor si añades un enlace
+- [Pie de foto de Instagram](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- 2200 caracteres, 30 hashtags
+- Qué fijar en la plantilla
+- Número de hashtags que quieres
+- [Título en Google](https://developers.google.com/search/docs/appearance/title-link)
+- Sin límite fijo, corte por ancho
+- Qué fijar en la plantilla
+- Tu objetivo interno, p. ej. 60
+- [Meta description](https://developers.google.com/search/docs/appearance/snippet)
+- Sin límite fijo, corte por ancho
+- Qué fijar en la plantilla
+- Tu objetivo interno, p. ej. 155
+- Ejemplo: un prompt completo para una publicación de LinkedIn
+- **Una plantilla completa sustituye cada corchete por una decisión que el equipo ya ha tomado.** El producto y las muestras son inventados; usa tu propio material aprobado.
+- Omite la fase 1 solo en contenido sin afirmaciones fácticas, como CTAs cortos o líneas de asunto. Lo que afirme algo sobre productos, rendimiento o terceros pasa las 3 fases.
+- **Una checklist de puntuación de calidad de 5 puntos aplicada a 10 ejecuciones de prueba te da un umbral repetible para decidir si desplegar un prompt de contenido a tu equipo.** Sin un sistema de puntuación, las decisiones de despliegue de prompts se basan en si la última ejecución de prueba parecí
+- Dónde guardar las plantillas: una biblioteca de prompts compartida
+- **Guarda las plantillas en un único lugar compartido, con una persona responsable de cada una, para que una corrección llegue a todo el equipo.** Para empezar basta un documento o una base de datos compartida; los equipos de desarrollo que llaman al modelo desde código suelen guardar los prompts en 
+- **Nombre y finalidad:** a qué tipo de contenido y canal sirve.
+- **Responsable:** quién aprueba cambios y retira la plantilla.
+- **Entradas:** lo que debe aportar quien escribe: brief, audiencia y material fuente.
+- **Texto del prompt y ejemplos:** el texto completo y las muestras aprobadas.
+- **Versión y nota de cambio:** qué cambió y por qué, para poder volver atrás.
+- **Última prueba:** fecha, modelo usado y puntuación media. Consulta el [control de versiones de prompts](/es/prompt-engineering/prompt-version-control-workflows).
+- Errores frecuentes en los prompts de equipos de contenido
+- **La mayoría de los prompts de contenido flojos fallan porque se dejó una decisión al modelo.** Revisa estos puntos:
+- **Sin material fuente:** el modelo rellena huecos con afirmaciones verosímiles pero no verificadas. Pega los datos aprobados e indica qué hacer si falta alguno.
+- **Palabras prohibidas sin alternativa:** di qué escribir en su lugar, no solo qué evitar.
+- **Una plantilla para todos los canales:** longitud y estructura cambian, así que sepáralas.
+- **Cambios sin probar:** repite las 10 ejecuciones tras cambiar la plantilla o el modelo.
+- Los equipos de contenido pueden reducir los ciclos de revisión codificando los requisitos de calidad — tono, formato, recuento de palabras y restricciones de marca — directamente en sus prompts. Usa el framework CRAFT (Context, Role, Audience, Format, Tone) como base para todos los prompts de conten
+- Los equipos de contenido pueden reducir los ciclos de revisión codificando los criterios de calidad — tono, formato, recuento de palabras, vocabulario de marca y listas negativas — directamente en el prompt antes de la generación. Cuando los requisitos de salida son explícitos, el contenido generado
+- CRAFT significa Context, Role, Audience, Format y Tone. Es un framework de prompts estructurado adecuado para trabajo creativo y de contenido porque organiza las cinco dimensiones más relevantes para las salidas de contenido. Úsalo como estructura base para cualquier prompt de contenido que involucr
+- Empieza con 3 a 5 muestras aprobadas; es el rango que recomienda la guía de prompting de Anthropic. Elige temas distintos para que el modelo capte la voz y no una sola estructura, y tómalas del canal objetivo. No uses un ejemplo de LinkedIn para un brief de email.
+- ¿Qué límites de caracteres deben incluir las plantillas para redes sociales?
+- LinkedIn admite hasta 3000 caracteres por publicación, X 280 caracteres ponderados e Instagram 2200 caracteres con hasta 30 hashtags. X cuenta doble los caracteres chinos, japoneses y coreanos. Fija tu propio objetivo por debajo del límite.
+- ¿Dónde debe guardar un equipo de contenido sus plantillas de prompts?
+- En un documento o base de datos compartida, o en el repositorio de código si los prompts se ejecutan desde código. Cada plantilla necesita responsable, nota de versión, ejemplos aprobados y la fecha de su última prueba.
+- ¿El contenido redactado con IA necesita revisión humana antes de publicarse?
+- Sí. La guía de Google sobre contenido generado con IA pide verificar los datos y revisarlo antes de publicar, incluidos títulos, meta descriptions, datos estructurados y texto alternativo. También advierte que producir muchas páginas sin valor añadido puede infringir su política de spam.
+- Codificar la voz de marca en prompts
+- Gestión de bibliotecas de prompts para equipos
+- /es/prompt-engineering/prompt-library-management-for-teams
+- Control de versiones de prompts
+- /es/prompt-engineering/prompt-version-control-workflows
+- Flujo de revisión de prompts en equipo
+- /es/prompt-engineering/prompt-review-workflow-for-teams
+- Elegir un framework de prompts para equipos
+- Pruebas de prompts con varios modelos
+- Anthropic: buenas prácticas de prompting
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- OpenAI: guía de prompt engineering
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Búsqueda de Google: contenido generado con IA
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- Búsqueda de Google: títulos en los resultados
+- https://developers.google.com/search/docs/appearance/title-link
+- Búsqueda de Google: meta descriptions y fragmentos
+- https://developers.google.com/search/docs/appearance/snippet
+- Ayuda de LinkedIn: límite de caracteres
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- X: recuento de caracteres
+- https://docs.x.com/fundamentals/counting-characters
+- Meta: referencia de Instagram (límites de pie de foto)
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- Prompts para equipes de conteúdo: modelos e revisão
+- As equipes de conteúdo que adotam o prompt engineering podem reduzir os ciclos de revisão — não aceitando saídas de IA de menor qualidade, mas codificando os requisitos de qualidade diretamente em seus prompts antes do início da geração. Este guia cobre como especificar a voz da marca, quais modelos
+- **As equipes de conteúdo podem reduzir os ciclos de revisão codificando os requisitos de saída — tom, formato, contagem de palavras e restrições de marca — diretamente em seus prompts.** Uma falha de PE comum nas equipes de conteúdo é deixar os critérios de qualidade implícitos e então revisá-los ma
+- Coloque tom, formato, tamanho e limites de marca no prompt antes de gerar, para revisar com base em critérios escritos
+- Codificar a voz da marca exige 4 componentes: 3 adjetivos de tom, lista de vocabulário (5–10 termos), lista negativa e 3–5 exemplos aprovados
+- Use o CRAFT (Context, Role, Audience, Format, Tone) como base dos prompts de conteúdo
+- Cada canal precisa de um modelo: blog (H1/H2, 800–1200 palavras), LinkedIn (150–300 palavras), email (menos de 150 palavras)
+- A revisão editorial tem 3 etapas: fatos, marca e polimento final
+- Implante somente com média de 1,5 ou mais (escala 0–2) em 10 execuções
+- O que torna o prompting de equipes de conteúdo diferente?
+- Como codificar a voz da marca em um prompt
+- 5 modelos de prompts de conteúdo reutilizáveis
+- Limites de cada canal para colocar nos modelos
+- Exemplo: um prompt preenchido para um post no LinkedIn
+- Fluxo de revisão editorial para conteúdo gerado por IA
+- Checklist de pontuação de qualidade para prompts de conteúdo
+- Onde guardar os modelos: uma biblioteca de prompts compartilhada
+- Erros comuns em prompts de equipes de conteúdo
+- A codificação de voz da marca requer 4 componentes: descritor de tom (3 adjetivos), lista de vocabulário (5–10 termos de marca), lista negativa (5–10 palavras a evitar) e 3–5 exemplos de referência.
+- Use o framework CRAFT (Context, Role, Audience, Format, Tone) como base para todos os prompts de conteúdo — ele organiza as 5 dimensões mais relevantes para as saídas de conteúdo.
+- O CRAFT (Context, Role, Audience, Format, Tone) serve de base para prompts de conteúdo porque leitor e tom têm campos próprios. A opção CRAFT integrada no PromptQuorum usa, em vez disso, Context, Role, Action, Format, Target.
+- **A codificação de voz da marca requer 4 componentes no prompt: descritor de tom, lista de vocabulário, lista negativa e exemplos de referência.** Teste a codificação nos seus próprios briefs: adjetivos de tom deixam mais margem de interpretação do que exemplos aprovados.
+- Os 4 componentes necessários:
+- **Exemplos de referência:** 3–5 amostras aprovadas coladas direto no prompt, a faixa recomendada pelo [guia de prompting da Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices). Varie os exemplos e use o mesmo canal e tipo de conteúdo d
+- Rode o mesmo brief com e sem a codificação de voz e peça uma nota para as duas saídas. Se a nota não melhorar pelo menos 20%, revise os exemplos e o vocabulário.
+- **Cinco tipos de conteúdo cobrem boa parte da rotina de uma equipe de conteúdo: rascunhos de blog, publicações sociais, resumos de conteúdo, tags meta SEO e emails.** Padronizar um modelo por tipo elimina a improvisação de prompts por tarefa que cria inconsistência.
+- Publicação social: role=gestor de redes sociais, platform=[LinkedIn/X/Instagram], topic=[brief], character_limit=[limite da plataforma: LinkedIn 3000, X 280, Instagram 2200], cta=[ação desejada], brand_voice=[3 adjetivos de tom]
+- Limites de cada canal para colocar nos modelos
+- **Escreva no modelo o limite publicado pela plataforma como teto e defina abaixo dele sua própria meta, mais curta.** Os limites vêm da documentação das plataformas; o X conta em dobro os caracteres chineses, japoneses e coreanos e cada URL como 23 caracteres.
+- [Post no LinkedIn](https://www.linkedin.com/help/linkedin/answer/a528176)
+- Sua meta, ex.: 150–300 palavras
+- [Post no X](https://docs.x.com/fundamentals/counting-characters)
+- 280 caracteres ponderados
+- Meta menor se houver link
+- [Legenda no Instagram](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- 2200 caracteres, 30 hashtags
+- Quantidade de hashtags desejada
+- [Título no Google](https://developers.google.com/search/docs/appearance/title-link)
+- Sem limite fixo, corte pela largura
+- Sua meta interna, ex.: 60
+- [Meta description](https://developers.google.com/search/docs/appearance/snippet)
+- Sem limite fixo, corte pela largura
+- Sua meta interna, ex.: 155
+- Exemplo: um prompt preenchido para um post no LinkedIn
+- **Um modelo preenchido troca cada colchete por uma decisão que o time já tomou.** O produto e as amostras são fictícios; use o seu próprio material aprovado.
+- Pule a etapa 1 só em conteúdo sem afirmações factuais, como CTAs curtos ou linhas de assunto. O que afirma algo sobre produtos, desempenho ou terceiros passa pelas 3 etapas.
+- **Uma checklist de pontuação de qualidade de 5 pontos aplicada em 10 execuções de teste fornece um limite repetível para decidir se deve implantar um prompt de conteúdo para sua equipe.** Sem um sistema de pontuação, as decisões de implantação de prompts são baseadas em se a última execução de teste
+- Onde guardar os modelos: uma biblioteca de prompts compartilhada
+- **Guarde os modelos em um único lugar compartilhado, com um responsável por cada um, para que uma correção chegue a todos os redatores.** Para começar, um documento ou banco de dados compartilhado basta; equipes de desenvolvimento que chamam o modelo pelo código costumam guardar os prompts no reposi
+- **Nome e finalidade:** qual tipo de conteúdo e canal ele atende.
+- **Responsável:** quem aprova mudanças e aposenta o modelo.
+- **Entradas:** o que o redator precisa fornecer: brief, público e material de origem.
+- **Texto do prompt e exemplos:** o texto completo e as amostras aprovadas.
+- **Versão e nota de mudança:** o que mudou e por quê, para poder voltar atrás.
+- **Último teste:** data, modelo usado e pontuação média. Veja [controle de versão de prompts](/pt/prompt-engineering/prompt-version-control-workflows).
+- Erros comuns em prompts de equipes de conteúdo
+- **A maioria dos prompts de conteúdo fracos falha porque uma decisão ficou para o modelo.** Verifique:
+- **Sem material de origem:** o modelo preenche lacunas com afirmações plausíveis, mas não verificadas. Cole os fatos aprovados e diga o que fazer quando faltar um.
+- **Palavras proibidas sem substituição:** diga o que escrever no lugar, não só o que evitar.
+- **Um modelo para todos os canais:** tamanho e estrutura mudam, então separe.
+- **Mudanças sem teste:** repita as 10 execuções depois de alterar o modelo de prompt ou o modelo de linguagem.
+- As equipes de conteúdo podem reduzir os ciclos de revisão codificando os requisitos de qualidade — tom, formato, contagem de palavras e restrições de marca — diretamente em seus prompts. Use o framework CRAFT (Context, Role, Audience, Format, Tone) como base para todos os prompts de conteúdo. A codi
+- As equipes de conteúdo podem reduzir os ciclos de revisão codificando os critérios de qualidade — tom, formato, contagem de palavras, vocabulário de marca e listas negativas — diretamente no prompt antes da geração. Quando os requisitos de saída são explícitos, o conteúdo gerado por IA chega mais pr
+- CRAFT significa Context, Role, Audience, Format e Tone. É um framework de prompts estruturado adequado para trabalho criativo e de conteúdo porque organiza as cinco dimensões mais relevantes para saídas de conteúdo. Use-o como estrutura base para qualquer prompt de conteúdo que envolva voz da marca,
+- Comece com 3 a 5 amostras aprovadas; é a faixa que o guia de prompting da Anthropic recomenda. Escolha temas diferentes para o modelo captar a voz, e não uma única estrutura, e use amostras do canal alvo. Não use um exemplo do LinkedIn para um brief de email.
+- Quais limites de caracteres os modelos para redes sociais devem incluir?
+- Posts no LinkedIn aceitam até 3000 caracteres, posts no X 280 caracteres ponderados e legendas no Instagram 2200 caracteres com até 30 hashtags. O X conta em dobro os caracteres chineses, japoneses e coreanos. Defina sua própria meta abaixo do limite.
+- Onde uma equipe de conteúdo deve guardar seus modelos de prompt?
+- Em um documento ou banco de dados compartilhado, ou no repositório de código se os prompts rodam pelo código. Cada modelo precisa de responsável, nota de versão, exemplos aprovados e a data do último teste.
+- Conteúdo rascunhado com IA precisa de revisão humana antes de publicar?
+- Sim. A orientação do Google sobre conteúdo gerado por IA pede checagem de fatos e revisão antes da publicação, inclusive de títulos, meta descriptions, dados estruturados e texto alternativo. Ela também avisa que produzir muitas páginas sem valor adicional pode violar a política de spam.
+- Como codificar a voz da marca em prompts
+- Gestão de bibliotecas de prompts para equipes
+- /pt/prompt-engineering/prompt-library-management-for-teams
+- Controle de versão de prompts
+- /pt/prompt-engineering/prompt-version-control-workflows
+- Fluxo de revisão de prompts em equipe
+- /pt/prompt-engineering/prompt-review-workflow-for-teams
+- Escolha de framework de prompts para equipes
+- Testes de prompts com vários modelos
+- Anthropic: boas práticas de prompting
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- OpenAI: guia de prompt engineering
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Pesquisa Google: conteúdo gerado por IA
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- Pesquisa Google: links de título
+- https://developers.google.com/search/docs/appearance/title-link
+- Pesquisa Google: meta descriptions e snippets
+- https://developers.google.com/search/docs/appearance/snippet
+- Ajuda do LinkedIn: limite de caracteres
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- X: contagem de caracteres
+- https://docs.x.com/fundamentals/counting-characters
+- Meta: referência do Instagram (limites de legenda)
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- Prompt Engineering : templates pour équipes contenu
+- Prompts pour équipes contenu : voix de marque, 5 templates (blog, social, résumé, SEO, email), limites des canaux, workflow de révision et scoring qualité.
+- Les équipes contenu qui adoptent le prompt engineering peuvent réduire leurs cycles de révision — non pas en acceptant une qualité inférieure, mais en encodant les exigences de qualité directement dans leurs prompts avant la génération.
+- **Les équipes contenu peuvent réduire les cycles de révision en encodant les exigences de sortie — ton, format, nombre de mots et contraintes de marque — directement dans leurs prompts.** Une erreur de PE fréquente des équipes contenu est de laisser les critères qualité implicites puis de les vérifi
+- Inscrivez ton, format, longueur et limites de marque dans le prompt avant la génération, pour relire selon des critères écrits
+- Encoder la voix de marque demande 4 composants : 3 adjectifs de ton, un vocabulaire (5–10 termes), une liste d\'exclusion et 3 à 5 exemples approuvés
+- Utilisez CRAFT (Context, Role, Audience, Format, Tone) comme base des prompts contenu
+- Chaque canal a son template : blog (H1/H2, 800–1200 mots), LinkedIn (150–300 mots), email (moins de 150 mots)
+- La révision éditoriale compte 3 étapes : faits, marque, polish final
+- Déployez à partir de 1,5 de moyenne (échelle 0–2) sur 10 tests
+- Qu'est-ce qui distingue le prompting des équipes contenu ?
+- Comment encoder la voix de marque dans un prompt
+- 5 templates de prompts contenu réutilisables
+- Les limites des canaux à inscrire dans vos templates
+- Exemple : un prompt rempli pour un post LinkedIn
+- Workflow de révision éditoriale pour le contenu généré par IA
+- Checklist de scoring qualité pour les prompts contenu
+- Où ranger les templates : une bibliothèque de prompts partagée
+- Erreurs fréquentes dans les prompts des équipes contenu
+- Questions fréquemment posées
+- L'encodage de la voix de marque nécessite 4 composants : descripteur de ton (3 adjectifs), liste de vocabulaire (5–10 termes de marque), liste d'exclusion (5–10 mots à éviter) et 3–5 exemples de référence.
+- Utilisez le framework CRAFT (Contexte, Rôle, Audience, Format, Ton) comme base pour tous les prompts contenu.
+- CRAFT (Context, Role, Audience, Format, Tone) sert de base aux prompts contenu, car le lecteur et le ton y ont chacun leur champ. L\'option CRAFT intégrée à PromptQuorum utilise en revanche Context, Role, Action, Format, Target.
+- **L\'encodage de la voix de marque nécessite 4 composants dans le prompt : descripteur de ton, liste de vocabulaire, liste d\'exclusion et exemples de référence.** Testez l\'encodage sur vos propres briefs : des adjectifs de ton seuls laissent plus de place à l\'interprétation que des exemples appro
+- Les 4 composants nécessaires :
+- **Exemples de référence :** 3 à 5 échantillons approuvés collés directement dans le prompt, la fourchette recommandée par le [guide de prompting d\'Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices). Variez-les et prenez-les dans le m
+- Lancez le même brief avec et sans encodage de la voix et faites noter les deux sorties. Si la note ne progresse pas d\'au moins 20 %, revoyez les exemples et le vocabulaire.
+- **Cinq types de contenu couvrent une bonne part du travail courant des équipes contenu : brouillons de blog, posts sociaux, résumés, balises SEO meta et emails.**
+- Post social : role=responsable social media, platform=[LinkedIn/X/Instagram], topic=[brief], character_limit=[limite plateforme : LinkedIn 3000, X 280, Instagram 2200], cta=[action souhaitée], brand_voice=[3 adjectifs de ton]
+- Les limites des canaux à inscrire dans vos templates
+- **Inscrivez dans le template la limite publiée par la plateforme comme plafond, puis fixez en dessous votre propre objectif, plus court.** Ces limites viennent de la documentation des plateformes ; X compte double les caractères chinois, japonais et coréens, et chaque URL pour 23 caractères.
+- [Post LinkedIn](https://www.linkedin.com/help/linkedin/answer/a528176)
+- Votre longueur cible, ex. 150–300 mots
+- [Post X](https://docs.x.com/fundamentals/counting-characters)
+- Objectif plus bas si un lien est ajouté
+- [Légende Instagram](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- 2 200 caractères, 30 hashtags
+- [Titre dans Google](https://developers.google.com/search/docs/appearance/title-link)
+- Pas de limite fixe, coupé selon la largeur
+- Votre cible interne, ex. 60
+- [Meta description](https://developers.google.com/search/docs/appearance/snippet)
+- Pas de limite fixe, coupée selon la largeur
+- Votre cible interne, ex. 155
+- Exemple : un prompt rempli pour un post LinkedIn
+- **Un template rempli remplace chaque crochet par une décision déjà prise dans l\'équipe.** Le produit et les exemples sont fictifs ; utilisez vos propres contenus approuvés.
+- Les 3 étapes de révision :
+- Ignorez l\'étape 1 uniquement pour un contenu sans affirmation factuelle, comme un CTA court ou un objet d\'email. Toute affirmation sur des produits, des performances ou des tiers passe les 3 étapes.
+- **Une checklist de scoring qualité en 5 points appliquée sur 10 tests donne un seuil reproductible pour décider si un prompt contenu est prêt pour le déploiement en équipe.**
+- Les 5 critères (notés de 0 à 2 à chaque test) :
+- Déployez le prompt si la moyenne des 5 critères sur 10 tests atteint au moins 1,5 sur 2.
+- Où ranger les templates : une bibliothèque de prompts partagée
+- **Conservez les templates dans un seul espace partagé, avec un responsable pour chacun, afin qu\'une correction profite à toute l\'équipe.** Un document ou une base de données partagée suffit au départ ; les équipes de développement qui appellent le modèle depuis du code gardent souvent les prompts 
+- **Nom et objectif :** le type de contenu et le canal visés.
+- **Responsable :** la personne qui valide les changements et retire le template.
+- **Entrées :** ce que le rédacteur doit fournir : brief, public et sources.
+- **Texte du prompt et exemples :** le texte complet et les échantillons approuvés.
+- **Version et note de changement :** ce qui a changé et pourquoi, pour pouvoir revenir en arrière.
+- **Dernier test :** date, modèle utilisé et score moyen. Voir le [contrôle de version des prompts](/fr/prompt-engineering/prompt-version-control-workflows).
+- Erreurs fréquentes dans les prompts des équipes contenu
+- **La plupart des prompts contenu faibles échouent parce qu\'une décision a été laissée au modèle.** Vérifiez ces points :
+- **Aucune source :** le modèle comble les vides avec des affirmations plausibles mais non vérifiées. Collez les faits approuvés et indiquez quoi faire s\'il en manque un.
+- **Mots interdits sans remplacement :** dites quoi écrire à la place, pas seulement quoi éviter.
+- **Un seul template pour tous les canaux :** longueur et structure diffèrent, séparez-les.
+- **Modifications non testées :** relancez les 10 tests après avoir changé le template ou le modèle.
+- Les équipes contenu peuvent réduire les cycles d\'examen en encodant les critères qualité — ton, format, nombre de mots, vocabulaire de marque — directement dans les prompts avant la génération. La structure CRAFT (Contexte, Rôle, Audience, Format, Ton) est la base de tous les prompts contenu. L\'en
+- Les équipes contenu peuvent réduire les cycles d'examen en encodant les critères qualité — ton, format, nombre de mots, vocabulaire de marque et listes d'exclusion — directement dans le prompt avant la génération.
+- CRAFT signifie Contexte, Rôle, Audience, Format et Ton. C'est un framework structuré adapté au travail créatif et contenu car il organise les cinq dimensions les plus pertinentes pour les sorties contenu.
+- Commencez avec 3 à 5 exemples approuvés ; c\'est la fourchette recommandée par le guide de prompting d\'Anthropic. Choisissez des sujets différents pour que le modèle retienne la voix et non une seule structure, et prenez-les dans le canal visé. N\'utilisez pas un exemple LinkedIn pour un brief d\'e
+- Déployez le prompt si le score moyen sur tous les 5 critères (tâche accomplie, conformité format, correspondance voix de marque, exactitude factuelle, alignement CTA) est 1,5 ou supérieur (sur une échelle 0–2) sur 10 tests.
+- Quelles limites de caractères inscrire dans les templates réseaux sociaux ?
+- LinkedIn autorise 3 000 caractères par post, X 280 caractères pondérés et Instagram 2 200 caractères avec 30 hashtags au plus. X compte double les caractères chinois, japonais et coréens. Fixez votre propre objectif sous la limite.
+- Où une équipe contenu doit-elle stocker ses templates de prompts ?
+- Dans un document ou une base partagée, ou dans le dépôt de code si les prompts sont exécutés depuis du code. Chaque template a besoin d\'un responsable, d\'une note de version, d\'exemples approuvés et de la date du dernier test.
+- Un contenu rédigé avec l\'IA doit-il être relu par un humain avant publication ?
+- Oui. Les consignes de Google sur les contenus générés par IA demandent de vérifier les faits et de relire avant publication, y compris les titres, meta descriptions, données structurées et textes alternatifs. Elles avertissent aussi que produire de nombreuses pages sans valeur ajoutée peut enfreindr
+- Encoder la voix de marque dans les prompts
+- Gérer une bibliothèque de prompts en équipe
+- /fr/prompt-engineering/prompt-library-management-for-teams
+- Contrôle de version des prompts
+- /fr/prompt-engineering/prompt-version-control-workflows
+- Workflow de revue des prompts en équipe
+- /fr/prompt-engineering/prompt-review-workflow-for-teams
+- Choisir un framework de prompts pour les équipes
+- Tester ses prompts sur plusieurs modèles
+- /fr/prompt-engineering/multi-model-prompt-testing-workflows
+- Anthropic : bonnes pratiques de prompting
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- OpenAI : guide du prompt engineering
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Recherche Google : contenus générés par IA
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- Recherche Google : titres dans les résultats
+- https://developers.google.com/search/docs/appearance/title-link
+- Recherche Google : meta descriptions et extraits
+- https://developers.google.com/search/docs/appearance/snippet
+- Aide LinkedIn : limite de caractères
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- X : décompte des caractères
+- https://docs.x.com/fundamentals/counting-characters
+- Meta : référence Instagram (limites des légendes)
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- コンテンツチーム向けプロンプト：テンプレートとレビュー
+- プロンプトエンジニアリングを採用するコンテンツチームは、低品質なAI出力を受け入れることなく、生成前に品質要件を直接プロンプトに組み込むことでレビューサイクルを削減できます。
+- **コンテンツチームは、トーン、フォーマット、文字数、ブランド制約などの出力要件をプロンプトに直接エンコードすることでレビューサイクルを削減できます。** コンテンツチームによくあるPEの失敗は、品質基準を暗黙的なままにし、事後に手動でレビューすることです。
+- トーン、形式、文字数、ブランド上の制約を生成前にプロンプトへ書き、レビューは明文化した基準で行う
+- ブランドボイスのエンコードには4要素が必要です：トーン形容詞3つ、用語リスト5〜10語、禁止リスト、承認済みの例3〜5個
+- コンテンツプロンプトの土台にCRAFT（Context、Role、Audience、Format、Tone）を使う
+- チャネルごとにテンプレートを分ける：ブログ（H1/H2、800〜1200語）、LinkedIn（150〜300語）、メール（150語以内）
+- 編集レビューは3段階：事実確認、ブランド適合、最終仕上げ
+- 10回のテストで平均1.5以上（0〜2の尺度）になってから導入する
+- コンテンツチームのプロンプティングが特別な理由は？
+- 5つの再利用可能なコンテンツプロンプトテンプレート
+- コンテンツプロンプトの品質スコアリングチェックリスト
+- ブランドボイスエンコードには4つの要素が必要です：トーンディスクリプター（3つの形容詞）、ボキャブラリーリスト（5〜10のブランド用語）、禁止リスト（5〜10の避けるべき言葉）、参照例3〜5個。
+- CRAFTフレームワーク（Context、Role、Audience、Format、Tone）をすべてのコンテンツプロンプトの基盤として使用します。
+- CRAFT（Context、Role、Audience、Format、Tone）は読者とトーンに専用の項目があるため、コンテンツプロンプトの土台に向いています。 PromptQuorumに内蔵されたCRAFTは、Context、Role、Action、Format、Targetの5項目です。
+- **ブランドボイスエンコードには、プロンプトに4つの要素が必要です：トーンディスクリプター、ボキャブラリーリスト、禁止リスト、参照例。** 自社のブリーフで試してください。トーンの形容詞だけでは、承認済みの例より解釈の幅が大きくなります。
+- **参照例：** 承認済みサンプル3〜5個をプロンプトに直接貼り付けます。これは[Anthropicのプロンプトガイド](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)が推奨する数です。内容に変化をつけ、出力先と同じチャネル・コンテンツ種別から選びます。
+- 同じブリーフをエンコードありとなしで実行し、両方の出力を採点してもらいます。20%以上改善しない場合は、例と用語を見直してください。
+- **コンテンツチームの日常業務の多くを占める5つのコンテンツタイプ：ブログドラフト、SNS投稿、コンテンツ要約、SEOメタタグ、メール。** タイプごとに1つのテンプレートを標準化することで、タスクごとの即興が排除されます。
+- SNS投稿：role=ソーシャルメディアマネージャー、platform=[LinkedIn/X/Instagram]、topic=[ブリーフ]、character_limit=[プラットフォーム制限：LinkedIn 3000、X 280、Instagram 2200]、cta=[望む行動]、brand_voice=[3つのトーン形容詞]
+- **プラットフォームが公開している上限を天井としてテンプレートに書き、その下に自社の短めの目標を設定します。** 上限は各社の公式ドキュメントに基づきます。Xは日本語・中国語・韓国語の文字を2文字分、URLを23文字として数えます。
+- [LinkedIn投稿](https://www.linkedin.com/help/linkedin/answer/a528176)
+- [Xの投稿](https://docs.x.com/fundamentals/counting-characters)
+- [Instagramのキャプション](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- [Googleのタイトルリンク](https://developers.google.com/search/docs/appearance/title-link)
+- [メタディスクリプション](https://developers.google.com/search/docs/appearance/snippet)
+- **記入済みのテンプレートでは、すべての角括弧がチームで決定済みの内容に置き換わります。** 以下の製品とサンプルは架空です。自社の承認済み素材に差し替えてください。
+- 事実の主張がない短いCTAや件名案などに限り、ステージ1を省けます。製品、性能、第三者に触れる内容は3段階すべてを通します。
+- **10回のテスト実行に適用される5点品質スコアリングチェックリストにより、コンテンツプロンプトをチームにデプロイするかどうかの再現可能な閾値が得られます。**
+- 10回のテストで5基準の平均が2点満点中1.5以上ならプロンプトを導入します。
+- **テンプレートは1か所で共有し、それぞれに担当者を決めます。修正が全員に行き渡るからです。** 最初は共有ドキュメントやデータベースで十分です。コードからモデルを呼び出す開発チームは、プロンプトをコードリポジトリで管理するのが一般的です。テンプレートごとに次を記録します：
+- **名称と目的：** どのコンテンツ種別とチャネル向けか。
+- **入力項目：** ブリーフ、対象読者、元資料など書き手が用意するもの。
+- **本文と例：** プロンプト全文と参照する承認済みサンプル。
+- **版と変更メモ：** 何をなぜ変えたか。前の版に戻せるようにします。
+- **最終テスト：** 日付、使用モデル、平均スコア。[プロンプトのバージョン管理](/ja/prompt-engineering/prompt-version-control-workflows)を参照。
+- **弱いコンテンツプロンプトの多くは、決めるべきことをモデル任せにしています。** 次を確認してください：
+- **元資料がない：** モデルは空白をもっともらしい未確認の内容で埋めます。承認済みの事実を貼り、欠けている場合の対応を指示します。
+- **禁止語に代わりがない：** 避ける言葉だけでなく、代わりに書く内容を示します。
+- **全チャネルに1つのテンプレート：** 長さと構成が違うため分けます。
+- **未テストの変更：** テンプレートやモデルを変えたら10回のテストをやり直します。
+- コンテンツチームは品質基準を生成前にプロンプトに直接エンコードすることで、レビューサイクルを短縮できます。CRAFT構造（Context、Role、Audience、Format、Tone）がすべてのコンテンツプロンプトの基礎です。ブランドボイスエンコーディングには4つのコンポーネントが必要：3つの語調形容詞、5–10のボキャブラリー用語、5–10の除外語、3〜5個の承認済みサンプル。3段階のエディトリアルレビュー（事実正確性→ブランドコンプライアンス→最終磨き）が一貫性のある基準を適用します。プロンプトをデプロイするのは、10のテスト実行にわたってすべての5つの基準（タスク完了、フォーマット
+- コンテンツチームは品質基準—語調、フォーマット、文字数、ブランドボキャブラリー、除外リスト—をプロンプトに直接エンコードすることでレビューサイクルを削減できます。
+- CRAFTは Context、Role、Audience、Format、Tone を表します。これはコンテンツ出力に最も関連のある5つの次元を整理するため、クリエイティブおよびコンテンツワーク向けの構造化フレームワークです。
+- 承認済みサンプル3〜5個から始めてください。Anthropicのプロンプトガイドが推奨する範囲です。題材を変えることで、モデルは1つの構成ではなく文体を学びます。対象チャネルの例を使い、メールのブリーフにLinkedInの例は使わないでください。
+- SNS用テンプレートにはどの文字数上限を入れるべきですか？
+- LinkedInの投稿は3,000文字、Xの投稿は重み付けで280文字、Instagramのキャプションは2,200文字・ハッシュタグ30個までです。Xは日本語を2文字分として数えるため、全角なら140文字が目安です。上限より短い自社目標を設定してください。
+- コンテンツチームはプロンプトテンプレートをどこに保管すべきですか？
+- 共有ドキュメントかデータベース、コードから実行する場合はコードリポジトリです。各テンプレートに担当者、版のメモ、承認済みの例、最終テスト日を付けます。
+- AIで下書きしたコンテンツは公開前に人の確認が必要ですか？
+- 必要です。Googleの生成AIコンテンツに関する指針は、タイトル、メタディスクリプション、構造化データ、代替テキストを含め、公開前の事実確認と見直しを求めています。付加価値のないページを大量に作るとスパムポリシー違反になり得るとも注意しています。
+- /ja/prompt-engineering/prompt-library-management-for-teams
+- /ja/prompt-engineering/prompt-version-control-workflows
+- /ja/prompt-engineering/prompt-review-workflow-for-teams
+- Anthropic：プロンプトのベストプラクティス
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- https://developers.google.com/search/docs/appearance/title-link
+- Google検索：メタディスクリプションとスニペット
+- https://developers.google.com/search/docs/appearance/snippet
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- https://docs.x.com/fundamentals/counting-characters
+- Meta：Instagramメディアのリファレンス（キャプション上限）
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- 内容团队提示词工程：模板、审核流程与质量评分实用指南
+- 内容团队的提示词工程：品牌声音编码、5个可复用模板（博客、社交、摘要、SEO元标签、邮件）、各渠道字符上限、填写示例、共享提示词库、编辑审核工作流与质量评分清单。
+- 采用提示词工程的内容团队通过在生成前将质量要求直接编入提示词来缩短审核周期，而不是接受低质量的AI输出。
+- **内容团队通过将输出要求——语气、格式、字数和品牌约束——直接编入提示词，可以减少审核周期。** 内容团队常见的PE失败是将质量标准隐含化，然后在事后手动审核。
+- 在生成前把语气、格式、字数和品牌约束写进提示词，让审核有书面标准可依
+- 品牌声音编码需要4个要素：3个语气形容词、5–10个词汇、禁用列表和3–5个获批示例
+- 以 CRAFT（Context、Role、Audience、Format、Tone）作为内容提示词的基础框架
+- 每个渠道单独设模板：博客（H1/H2，800–1200字）、LinkedIn（150–300字）、邮件（150字以内）
+- 10次测试平均分达到1.5（0–2分制）以上再部署
+- 品牌声音编码需要4个组成部分：语气描述符（3个形容词）、词汇列表（5-10个品牌术语）、禁用列表（5-10个避免的词）和3-5个参考示例。
+- 使用CRAFT框架（Context、Role、Audience、Format、Tone）作为所有内容提示词的基础。
+- CRAFT（Context、Role、Audience、Format、Tone）为读者和语气单独设项，适合作为内容提示词的基础。PromptQuorum 内置的 CRAFT 选项则使用 Context、Role、Action、Format、Target。
+- **品牌声音编码需要提示词中的4个组成部分：语气描述符、词汇列表、禁用列表和参考示例。** 请用您自己的简介进行测试：只有语气形容词时，可解读的空间比给出获批示例时更大。
+- **参考示例：** 将 3–5 个获批内容样本直接粘贴到提示词中，这是 [Anthropic 提示词指南](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)推荐的数量。样本应有所变化，并来自与目标输出相同的渠道和内容类型。
+- 用同一份简介分别在有、无品牌声音编码的情况下运行，并请人为两份输出评分。若得分提升不足20%，请修订示例和词汇。
+- **五种内容类型覆盖内容团队的许多日常工作：博客草稿、社交帖子、内容摘要、SEO元标签和电子邮件。** 每种类型标准化一个模板可以消除每次任务的即兴创作。
+- 社交帖子：role=社交媒体经理，platform=[LinkedIn/X/Instagram]，topic=[简介]，character_limit=[平台限制：LinkedIn 3000，X 280，Instagram 2200]，cta=[期望行动]，brand_voice=[3个语气形容词]
+- **把平台公布的上限作为天花板写进模板，再在其下设定更短的自定目标。** 上限来自各平台官方文档；X 将中文、日文和韩文字符按 2 个计数，每个网址按 23 个字符计数。
+- [LinkedIn 帖子](https://www.linkedin.com/help/linkedin/answer/a528176)
+- [X 帖子](https://docs.x.com/fundamentals/counting-characters)
+- [Instagram 配文](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- [Google 标题链接](https://developers.google.com/search/docs/appearance/title-link)
+- [元描述](https://developers.google.com/search/docs/appearance/snippet)
+- **填写完整的模板，会把每个方括号换成团队已经做出的决定。** 下面的产品和样本均为虚构，请换成您自己的获批素材。
+- 仅对不含事实主张的内容跳过第1阶段，如简短CTA或邮件主题。涉及产品、性能或第三方的内容须经全部3个阶段。
+- **在10次测试中应用的5点质量评分清单为决定是否将内容提示词部署到团队提供可重复的阈值。**
+- 10次测试中5项标准的平均分达到1.5（满分2分）以上时部署提示词。
+- **把模板集中存放在一个共享位置，并为每个模板指定负责人，这样一次修正就能惠及所有作者。** 起步阶段用共享文档或数据库即可；通过代码调用模型的开发团队通常把提示词放在代码仓库中。每个模板记录以下字段：
+- **输入项：** 作者必须提供的内容，如简介、受众和原始资料。
+- **提示词正文与示例：** 全文及其引用的获批样本。
+- **版本与修改说明：** 改了什么、为什么改，便于回退。
+- **最近一次测试：** 日期、所用模型和平均得分。参见[提示词版本管理](/zh/prompt-engineering/prompt-version-control-workflows)。
+- **多数效果差的内容提示词，是因为把本该确定的事交给了模型。** 请检查：
+- **没有原始资料：** 模型会用看似合理但未经核实的说法填补空白。请粘贴获批事实，并说明缺失时如何处理。
+- **只禁词不给替代：** 要说明应该写什么，而不只是避免什么。
+- **所有渠道共用一个模板：** 长度和结构不同，应分开。
+- **改动未测试：** 修改模板或更换模型后，重新做 10 次测试。
+- 内容团队通过在生成前将质量标准——语气、格式、字数、品牌词汇——直接编码到提示词中，可以缩短审核周期。CRAFT框架（Context、Role、Audience、Format、Tone）是所有内容提示词的基础。品牌声音编码需要4个组件：3个语调形容词、5–10个词汇术语、5–10个禁用词、3–5个批准的样本。3阶段编辑审核流程（事实准确性→品牌合规→最终润色）应用一致的质量标准。仅在提示词在10次测试运行中所有5个标准（任务完成、格式合规、品牌声音匹配、事实准确性、CTA/目标对齐）的平均分数达到1.5或更高（0–2标度）时才部署提示词。
+- 内容团队通过将质量标准——语气、格式、字数、品牌词汇和禁用列表——直接编码到生成前的提示词中，可以减少审核周期。
+- CRAFT代表Context、Role、Audience、Format和Tone。它是为创意和内容工作设计的结构化框架，因为它组织对内容输出最相关的五个维度。
+- 建议从 3–5 个获批样本开始，这是 Anthropic 提示词指南推荐的范围。选择不同主题，让模型学到文风而不是某一种结构，并使用目标渠道的样本。不要把 LinkedIn 示例用于邮件简介。
+- LinkedIn 帖子最多 3,000 字符，X 帖子为 280 个加权字符，Instagram 配文最多 2,200 字符和 30 个话题标签。X 将中文按 2 个字符计数，纯中文约 140 字。请在平台上限之下设定自己的目标。
+- 放在共享文档或数据库中；如果提示词由代码运行，则放在代码仓库中。每个模板都应有负责人、版本说明、获批示例和最近测试日期。
+- 需要。Google 关于生成式 AI 内容的指南要求发布前核实事实并审核，包括标题、元描述、结构化数据和图片替代文本。指南还提醒，批量生成没有附加价值的页面可能违反其垃圾内容政策。
+- /zh/prompt-engineering/prompt-library-management-for-teams
+- /zh/prompt-engineering/prompt-version-control-workflows
+- /zh/prompt-engineering/prompt-review-workflow-for-teams
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- https://developers.google.com/search/docs/appearance/title-link
+- https://developers.google.com/search/docs/appearance/snippet
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- https://docs.x.com/fundamentals/counting-characters
+- Meta：Instagram 媒体参考（配文上限）
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- هندسة البرومبت لفرق المحتوى: ترميز صوت العلامة التجارية، قوالب قابلة للإعادة للمدونة وSEO والبريد، سير مراجعة من ثلاث مراحل وتقييم الجودة.
+- يمكن لفرق المحتوى التي تتبنّى هندسة البرومبت تقليل دورات المراجعة — ليس بقبول مخرجات ذكاء اصطناعي أدنى جودة، بل بترميز متطلبات الجودة مباشرةً في برومبتاتها قبل بدء التوليد. يتناول هذا الدليل كيفية تحديد صوت العلامة التجارية، والقوالب التي ينبغي توحيدها، وكيفية تقييم جودة البرومبتات بمنهجية ممنهجة.
+- **يمكن لفرق المحتوى تقليل دورات المراجعة بترميز متطلبات المخرجات — النبرة والتنسيق وعدد الكلمات وقيود العلامة التجارية — مباشرةً في برومبتاتها.** من أخطاء هندسة البرومبت الشائعة في فرق المحتوى ترك معايير الجودة ضمنيةً ثم مراجعتها يدوياً بعد التوليد.
+- اكتب النبرة والتنسيق وعدد الكلمات وقيود العلامة في البرومبت قبل التوليد، ليراجع المراجعون وفق معايير مكتوبة
+- يتطلب ترميز صوت العلامة 4 مكوّنات: 3 صفات نبرة وقائمة مفردات (5–10 مصطلحات) وقائمة سلبية و3–5 أمثلة معتمدة
+- استخدم إطار CRAFT (Context, Role, Audience, Format, Tone) أساساً لبرومبتات المحتوى
+- لكل قناة قالبها: المدونة (H1/H2، 800–1200 كلمة) وLinkedIn (150–300 كلمة) والبريد (أقل من 150 كلمة)
+- المراجعة التحريرية ثلاث مراحل: المعلومات ثم العلامة ثم التحرير النهائي
+- انشر فقط عند متوسط 1.5 أو أعلى (مقياس 0–2) في 10 اختبارات
+- ما الذي يجعل برومبتات فرق المحتوى مختلفة؟
+- كيفية ترميز صوت العلامة التجارية في برومبت
+- 5 قوالب برومبت محتوى قابلة للإعادة
+- حدود القنوات التي ينبغي كتابتها في القوالب
+- مثال: برومبت مكتمل لمنشور على LinkedIn
+- سير المراجعة التحريرية للمحتوى المُوّلَد بالذكاء الاصطناعي
+- قائمة تحقق تقييم الجودة لبرومبتات المحتوى
+- أين تُحفظ القوالب: مكتبة برومبتات مشتركة
+- أخطاء شائعة في برومبتات فرق المحتوى
+- يتطلب ترميز صوت العلامة التجارية 4 مكوّنات: واصف نبرة (3 صفات)، قائمة مفردات (5–10 مصطلحات للعلامة التجارية)، قائمة سلبية (5–10 كلمات للتجنّب) و3–5 أمثلة مرجعية.
+- استخدم إطار CRAFT (السياق، الدور، الجمهور، التنسيق، النبرة) أساساً لجميع برومبتات المحتوى — ينظّم الأبعاد الخمس الأكثر أهميةً لمخرجات المحتوى.
+- إطار CRAFT (Context, Role, Audience, Format, Tone) مناسب أساساً لبرومبتات المحتوى لأن للقارئ وللنبرة حقلين مستقلين. أما خيار CRAFT المدمج في PromptQuorum فيستخدم Context وRole وAction وFormat وTarget.
+- **يستلزم ترميز صوت العلامة التجارية 4 مكوّنات في البرومبت: واصف النبرة، وقائمة المفردات، والقائمة السلبية، والأمثلة المرجعية.** اختبر الترميز على ملخصاتك أنت: صفات النبرة وحدها تترك مجالاً للتأويل أوسع من الأمثلة المعتمدة.
+- المكوّنات الأربعة المطلوبة:
+- **الأمثلة المرجعية:** من 3 إلى 5 عيّنات محتوى معتمدة تُلصق مباشرةً في البرومبت، وهو العدد الذي يوصي به [دليل Anthropic للبرومبتات](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices). نوّعها واختَرها من القناة ونوع المحتوى المستهدفَين.
+- **تغطي خمسة أنواع من المحتوى جانباً كبيراً من العمل المعتاد لفرق المحتوى: مسودات المدونة ومنشورات وسائل التواصل الاجتماعي وملخّصات المحتوى وعناصر SEO والبريد الإلكتروني.** توحيد قالب لكل نوع يُلغي الارتجال في كتابة البرومبتات مع كل مهمة، مما يُقلّل التذبذب.
+- منشور وسائل التواصل: role=مدير وسائل التواصل، platform=[LinkedIn/X/Instagram]، topic=[الملخص]، character_limit=[حد المنصة: LinkedIn 3000، X 280، Instagram 2200]، cta=[الإجراء المطلوب]، brand_voice=[3 صفات نبرة]
+- حدود القنوات التي ينبغي كتابتها في القوالب
+- **اكتب الحد الذي تنشره المنصة سقفاً أعلى في القالب، ثم حدّد تحته هدفاً خاصاً أقصر.** هذه الحدود من توثيق المنصات نفسها؛ تحتسب X الأحرف الصينية واليابانية والكورية مضاعفة، وتحتسب كل رابط 23 حرفاً.
+- [منشور LinkedIn](https://www.linkedin.com/help/linkedin/answer/a528176)
+- الطول المستهدف، مثلاً 150–300 كلمة
+- [منشور X](https://docs.x.com/fundamentals/counting-characters)
+- [تعليق Instagram](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- [عنوان النتيجة في Google](https://developers.google.com/search/docs/appearance/title-link)
+- لا حد ثابت، يُقتطع حسب العرض
+- [الوصف التعريفي](https://developers.google.com/search/docs/appearance/snippet)
+- لا حد ثابت، يُقتطع حسب العرض
+- مثال: برومبت مكتمل لمنشور على LinkedIn
+- **القالب المكتمل يستبدل بكل قوس قراراً اتخذه الفريق مسبقاً.** المنتج والعيّنات أدناه متخيَّلة؛ استخدم موادك المعتمدة.
+- احذف المرحلة الأولى فقط للمحتوى الخالي من الادعاءات الواقعية، مثل عبارات الدعوة القصيرة أو سطور الموضوع. أي ادعاء عن المنتجات أو الأداء أو أطراف ثالثة يمر بالمراحل الثلاث.
+- **تمنحك قائمة تحقق جودة من 5 معايير مُطبَّقة على 10 اختبارات تجريبية عتبةً قابلة للتكرار لتقرير نشر برومبت المحتوى لفريقك.** دون نظام تقييم، تستند قرارات نشر البرومبتات إلى ما إذا بدا آخر اختبار جيداً — وهذه عيّنة صغيرة جداً لتكون موثوقة.
+- أين تُحفظ القوالب: مكتبة برومبتات مشتركة
+- **احفظ القوالب في مكان مشترك واحد مع مسؤول عن كل قالب، حتى يصل أي تصحيح إلى جميع الكتّاب.** يكفي في البداية مستند أو قاعدة بيانات مشتركة؛ أما فرق التطوير التي تستدعي النموذج من الشيفرة فتحفظ البرومبتات عادةً في مستودع الشيفرة. سجّل لكل قالب:
+- **الاسم والغرض:** نوع المحتوى والقناة التي يخدمها.
+- **المسؤول:** من يعتمد التغييرات ويقرر إيقاف القالب.
+- **المدخلات:** ما يجب أن يقدّمه الكاتب: الملخص والجمهور والمادة المصدر.
+- **نص البرومبت والأمثلة:** النص الكامل والعيّنات المعتمدة.
+- **الإصدار وملاحظة التغيير:** ما الذي تغيّر ولماذا، لتتمكن من الرجوع.
+- **آخر اختبار:** التاريخ والنموذج المستخدم ومتوسط الدرجة. راجع [التحكم في إصدارات البرومبت](/ar/prompt-engineering/prompt-version-control-workflows).
+- أخطاء شائعة في برومبتات فرق المحتوى
+- **تفشل أغلب برومبتات المحتوى الضعيفة لأن قراراً تُرك للنموذج.** تحقّق مما يلي:
+- **غياب المادة المصدر:** يملأ النموذج الفراغات بادعاءات معقولة غير متحقق منها. الصق الحقائق المعتمدة وبيّن ما يجب فعله عند النقص.
+- **كلمات محظورة بلا بديل:** اذكر ما يُكتب مكانها لا ما يُتجنّب فقط.
+- **قالب واحد لكل القنوات:** يختلف الطول والبنية، ففصّل القوالب.
+- **تعديلات دون اختبار:** أعد الاختبارات العشرة بعد تغيير القالب أو النموذج.
+- يمكن لفرق المحتوى تقليل دورات المراجعة بترميز متطلبات الجودة — النبرة والتنسيق وعدد الكلمات وقيود العلامة التجارية — مباشرةً في برومبتاتها. استخدم إطار CRAFT (السياق، الدور، الجمهور، التنسيق، النبرة) أساساً لجميع برومبتات المحتوى. يتطلب ترميز صوت العلامة التجارية 4 مكوّنات: 3 صفات نبرة وقائمة مفردات
+- يمكن لفرق المحتوى تقليل دورات المراجعة بترميز معايير الجودة — النبرة والتنسيق وعدد الكلمات ومفردات العلامة التجارية والقوائم السلبية — مباشرةً في البرومبت قبل التوليد. حين تكون متطلبات المخرجات صريحة، يقترب المحتوى المُوّلَد بالذكاء الاصطناعي من الهدف ويستلزم جولات مراجعة أقل.
+- CRAFT اختصار لـ: السياق (Context) والدور (Role) والجمهور (Audience) والتنسيق (Format) والنبرة (Tone). إطار برومبت منظّم مناسب لعمل المحتوى الإبداعي لأنه ينظّم الأبعاد الخمس الأكثر أهميةً لمخرجاته. استخدمه هيكلاً أساسياً لأي برومبت محتوى يشمل صوت العلامة التجارية أو متطلبات تنسيق أو مراجعة متعددة الأ
+- ابدأ بـ3 إلى 5 عيّنات معتمدة، وهو النطاق الذي يوصي به دليل Anthropic للبرومبتات. اجعل موضوعاتها مختلفة ليلتقط النموذج الأسلوب لا بنية واحدة، وخذها من القناة المستهدفة. لا تستخدم مثال LinkedIn لملخّص بريد إلكتروني.
+- ما حدود الأحرف التي ينبغي تضمينها في قوالب وسائل التواصل؟
+- يسمح LinkedIn بما يصل إلى 3000 حرف للمنشور، وتسمح X بـ280 حرفاً موزوناً، ويسمح Instagram بـ2200 حرف للتعليق مع 30 وسماً كحد أقصى. تحتسب X الأحرف الصينية واليابانية والكورية مضاعفة. حدّد هدفاً خاصاً أقل من حد المنصة.
+- أين ينبغي لفريق المحتوى حفظ قوالب البرومبت؟
+- في مستند أو قاعدة بيانات مشتركة، أو في مستودع الشيفرة إذا كانت البرومبتات تُشغَّل من الشيفرة. يحتاج كل قالب إلى مسؤول وملاحظة إصدار وأمثلة معتمدة وتاريخ آخر اختبار.
+- هل يحتاج المحتوى المصاغ بالذكاء الاصطناعي إلى مراجعة بشرية قبل النشر؟
+- نعم. تطلب إرشادات Google بشأن المحتوى المولَّد بالذكاء الاصطناعي التحقق من الحقائق ومراجعته قبل النشر، بما في ذلك العناوين والأوصاف التعريفية والبيانات المنظمة والنص البديل للصور. وتنبّه أيضاً إلى أن إنتاج صفحات كثيرة بلا قيمة مضافة قد يخالف سياسة البريد المزعج لديها.
+- ترميز صوت العلامة التجارية في البرومبتات
+- إدارة مكتبة البرومبتات للفرق
+- /ar/prompt-engineering/prompt-library-management-for-teams
+- التحكم في إصدارات البرومبت
+- /ar/prompt-engineering/prompt-version-control-workflows
+- سير مراجعة البرومبتات في الفريق
+- /ar/prompt-engineering/prompt-review-workflow-for-teams
+- اختيار إطار البرومبت للفرق
+- اختبار البرومبتات على عدة نماذج
+- Anthropic: أفضل ممارسات البرومبت
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- OpenAI: دليل هندسة البرومبت
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- بحث Google: إرشادات المحتوى المولَّد بالذكاء الاصطناعي
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- بحث Google: روابط العناوين
+- https://developers.google.com/search/docs/appearance/title-link
+- بحث Google: الأوصاف التعريفية والمقتطفات
+- https://developers.google.com/search/docs/appearance/snippet
+- مساعدة LinkedIn: حد أحرف المنشور
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- https://docs.x.com/fundamentals/counting-characters
+- Meta: مرجع وسائط Instagram (حدود التعليق)
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
+- 프롬프트 엔지니어링을 도입한 콘텐츠 팀은 검토 주기를 단축할 수 있습니다 — 낮은 품질의 AI 출력을 수용하는 것이 아니라, 생성 시작 전에 품질 요구사항을 프롬프트에 직접 인코딩함으로써 가능합니다. 이 가이드는 브랜드 보이스를 지정하는 방법, 표준화할 템플릿, 그리고 프롬프트 품질을 체계적으로 점수화하는 방법을 다룹니다.
+- **콘텐츠 팀은 출력 요구사항 — 톤, 형식, 단어 수, 브랜드 제약 조건 — 을 프롬프트에 직접 인코딩함으로써 검토 주기를 단축할 수 있습니다.** 콘텐츠 팀 PE에서 흔한 실패는 품질 기준을 암묵적으로 남겨 두고 나중에 수동으로 검토하는 것입니다.
+- 톤, 형식, 분량, 브랜드 제약을 생성 전에 프롬프트에 적어 검토자가 문서화된 기준으로 확인하게 하십시오
+- 브랜드 보이스 인코딩에는 4가지 구성 요소가 필요합니다: 톤 설명자(형용사 3개), 어휘 목록(5~10개 용어), 금지 목록(피해야 할 단어), 참조 예시 3~5개
+- CRAFT 프레임워크(Context, Role, Audience, Format, Tone)를 모든 콘텐츠 프롬프트의 기반으로 사용하십시오 — 콘텐츠와 가장 관련성 높은 5가지 차원을 매핑합니다
+- 예시: 빈칸을 모두 채운 LinkedIn 게시물 프롬프트
+- AI 생성 콘텐츠를 위한 편집 검토 워크플로우
+- https://www.promptquorum.com/ko/prompt-engineering/prompt-engineering-for-content-teams
+- 브랜드 보이스 인코딩에는 4가지 구성 요소가 필요합니다: 톤 설명자(형용사 3개), 어휘 목록(브랜드 용어 5~10개), 금지 목록(피해야 할 단어 5~10개), 참조 예시 3~5개.
+- CRAFT 프레임워크(Context, Role, Audience, Format, Tone)를 모든 콘텐츠 프롬프트의 기반으로 사용하십시오 — 콘텐츠 출력에 가장 관련성 높은 5가지 차원을 구성합니다.
+- CRAFT 프레임워크(Context, Role, Audience, Format, Tone)를 모든 콘텐츠 프롬프트의 기반으로 사용하십시오. CRAFT는 독자와 문체가 중요한 마케팅·커뮤니케이션 글쓰기에 적합합니다. PromptQuorum에 내장된 CRAFT 옵션은 Context, Role, Action, Format, Target을 사용합니다.
+- **브랜드 보이스 인코딩에는 프롬프트에 4가지 구성 요소가 필요합니다: 톤 설명자, 어휘 목록, 금지 목록, 참조 예시.** 자체 브리프로 시험해 보십시오. 톤 형용사만으로는 승인된 예시를 줄 때보다 해석의 여지가 큽니다.
+- **참조 예시:** 승인된 콘텐츠 샘플 3~5개를 프롬프트에 직접 붙여넣으십시오. [Anthropic 프롬프트 가이드](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)가 권장하는 개수입니다. 내용을 다양하게 하고 목표 출력과 같은 채널·콘텐츠 유형에서 고르십시오.
+- **5가지 콘텐츠 유형이 콘텐츠 팀의 일상 업무 상당 부분을 차지합니다: 블로그 초안, 소셜 포스트, 콘텐츠 요약, SEO 메타 태그, 이메일.** 유형별로 하나의 템플릿을 표준화하면 불일치를 초래하는 작업별 프롬프트 즉흥 작성이 제거됩니다.
+- 소셜 포스트: role=소셜 미디어 관리자, platform=[LinkedIn/X/Instagram], topic=[브리프], character_limit=[플랫폼 제한: LinkedIn 3000, X 280, Instagram 2200], cta=[원하는 행동], brand_voice=[톤 형용사 3개]
+- **플랫폼이 공개한 한도를 상한으로 템플릿에 적고, 그보다 짧은 자체 목표를 정하십시오.** 한도는 각 플랫폼의 공식 문서를 따릅니다. X는 한글·중국어·일본어 문자를 2자로, URL은 23자로 계산합니다.
+- [LinkedIn 게시물](https://www.linkedin.com/help/linkedin/answer/a528176)
+- [X 게시물](https://docs.x.com/fundamentals/counting-characters)
+- [Instagram 캡션](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)
+- [Google 제목 링크](https://developers.google.com/search/docs/appearance/title-link)
+- [메타 설명](https://developers.google.com/search/docs/appearance/snippet)
+- 예시: 빈칸을 모두 채운 LinkedIn 게시물 프롬프트
+- **채워진 템플릿은 모든 대괄호를 팀이 이미 내린 결정으로 바꿉니다.** 아래 제품과 샘플은 가상의 것이므로 승인된 자체 자료로 바꾸십시오.
+- **10회 테스트 실행에 걸쳐 적용되는 5점 품질 점수화 체크리스트는 콘텐츠 프롬프트를 팀에 배포할지 여부를 결정하기 위한 반복 가능한 기준값을 제공합니다.** 점수화 시스템이 없으면 프롬프트 배포 결정은 마지막 테스트 실행이 좋아 보였는지에 근거하게 됩니다 — 이는 신뢰하기에 너무 작은 샘플입니다.
+- **템플릿은 한곳에 공유하고 각 템플릿의 담당자를 정하십시오. 그래야 수정 사항이 모든 작성자에게 전달됩니다.** 처음에는 공유 문서나 데이터베이스로 충분하며, 코드에서 모델을 호출하는 개발 팀은 보통 프롬프트를 코드 저장소에 둡니다. 템플릿마다 다음을 기록하십시오.
+- **이름과 목적:** 어떤 콘텐츠 유형과 채널을 위한 것인지.
+- **담당자:** 변경을 승인하고 폐기를 결정하는 사람.
+- **입력값:** 브리프, 독자, 원본 자료 등 작성자가 제공할 항목.
+- **프롬프트 본문과 예시:** 전체 문구와 참조하는 승인 샘플.
+- **버전과 변경 메모:** 무엇을 왜 바꿨는지 남겨 되돌릴 수 있게 합니다.
+- **마지막 테스트:** 날짜, 사용 모델, 평균 점수. [프롬프트 버전 관리](/ko/prompt-engineering/prompt-version-control-workflows)를 참고하십시오.
+- **성능이 낮은 콘텐츠 프롬프트는 대부분 정해야 할 것을 모델에 맡겨서 생깁니다.** 다음을 확인하십시오.
+- **원본 자료 없음:** 모델이 그럴듯하지만 확인되지 않은 내용으로 빈칸을 채웁니다. 승인된 사실을 붙여넣고 누락 시 처리 방법을 지시하십시오.
+- **대체어 없는 금지어:** 피할 말뿐 아니라 대신 쓸 내용을 알려 주십시오.
+- **모든 채널에 템플릿 하나:** 길이와 구조가 다르므로 나누십시오.
+- **테스트 없는 수정:** 템플릿이나 모델을 바꾸면 10회 테스트를 다시 실행하십시오.
+- 콘텐츠 팀은 품질 요구사항 — 톤, 형식, 단어 수, 브랜드 제약 조건 — 을 프롬프트에 직접 인코딩함으로써 검토 주기를 단축할 수 있습니다. CRAFT 프레임워크(Context, Role, Audience, Format, Tone)를 모든 콘텐츠 프롬프트의 기반으로 사용하십시오. 브랜드 보이스 인코딩에는 4가지 구성 요소가 필요합니다: 톤 형용사 3개, 어휘 목록 5~10개 용어, 금지 목록 5~10개 용어, 참조 예시 3~5개. 채널마다 다른 템플릿이 필요합니다: 블로그(H1/H2 구조와 함께 800~1200단어), Linked
+- 콘텐츠 팀은 품질 기준 — 톤, 형식, 단어 수, 브랜드 어휘, 금지 목록 — 을 생성 전에 프롬프트에 직접 인코딩함으로써 검토 주기를 단축할 수 있습니다. 출력 요구사항이 명시적일 때 AI 생성 콘텐츠는 목표에 더 가깝게 도달하고 더 적은 수정 회차가 필요합니다.
+- CRAFT는 Context(맥락), Role(역할), Audience(독자), Format(형식), Tone(톤)의 약자입니다. 콘텐츠 출력에 가장 관련성 높은 다섯 가지 차원을 구성하기 때문에 창의적이고 콘텐츠 중심의 작업에 적합한 구조화된 프롬프트 프레임워크입니다. 브랜드 보이스, 형식 요구사항 또는 다중 이해관계자 검토가 포함된 콘텐츠 프롬프트의 기본 구조로 사용하십시오.
+- 승인된 샘플 3~5개로 시작하십시오. Anthropic 프롬프트 가이드가 권장하는 범위입니다. 주제를 다르게 해야 모델이 한 가지 구조가 아니라 문체를 익힙니다. 목표 채널의 예시를 사용하고, 이메일 브리프에 LinkedIn 예시를 쓰지 마십시오.
+- 소셜 미디어 템플릿에는 어떤 글자 수 한도를 넣어야 합니까?
+- LinkedIn 게시물은 3,000자, X 게시물은 가중치 기준 280자, Instagram 캡션은 2,200자와 해시태그 30개까지입니다. X는 한글을 2자로 계산합니다. 플랫폼 한도보다 짧은 자체 목표를 정하십시오.
+- 콘텐츠 팀은 프롬프트 템플릿을 어디에 보관해야 합니까?
+- 공유 문서나 데이터베이스에 보관하고, 코드에서 실행한다면 코드 저장소에 두십시오. 템플릿마다 담당자, 버전 메모, 승인된 예시, 마지막 테스트 날짜가 필요합니다.
+- AI로 초안을 작성한 콘텐츠는 게시 전에 사람의 검토가 필요합니까?
+- 필요합니다. 생성형 AI 콘텐츠에 관한 Google 지침은 제목, 메타 설명, 구조화 데이터, 이미지 대체 텍스트를 포함해 게시 전에 사실을 확인하고 검토하라고 안내합니다. 가치 없는 페이지를 대량으로 만들면 스팸 정책에 위반될 수 있다고도 경고합니다.
+- /ko/prompt-engineering/prompt-library-management-for-teams
+- /ko/prompt-engineering/prompt-version-control-workflows
+- /ko/prompt-engineering/prompt-review-workflow-for-teams
+- /ko/prompt-engineering/prompt-framework-selection-for-teams
+- /ko/prompt-engineering/multi-model-prompt-testing-workflows
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+- https://developers.google.com/search/docs/appearance/title-link
+- https://developers.google.com/search/docs/appearance/snippet
+- LinkedIn 고객센터: 게시물 글자 수 한도
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- https://docs.x.com/fundamentals/counting-characters
+- Meta: Instagram 미디어 참조 문서(캡션 한도)
+- https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media

@@ -1,0 +1,393 @@
+
+## 2026-12-14 (vs HEAD)
+- MCP vs. API: What Is the Difference Between Them?
+- What is the difference between MCP and an API? MCP standardizes how AI apps find and call tools; the API does the work. Compare endpoint, setup and use.
+- difference between MCP and API
+- What Can an MCP Server Offer?
+- Is an MCP Server an API Endpoint?
+- #is-an-mcp-server-an-api-endpoint
+- What Does the Same Task Look Like With an API and With MCP?
+- The architecture has two sides. An **MCP server** wraps a tool, data source, or system (a file system, a search index, an internal database, a piece of business software) and exposes its capabilities using structured, standardized schemas — so a client can programmatically discover what actions are 
+- Anthropic introduced MCP and later donated it to the [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), a directed fund under the Linux Foundation. The protocol is therefore an open standard that any vendor or pr
+- What Can an MCP Server Offer?
+- **An MCP server can offer three things: tools (functions the model can execute), resources (context and data for the user or the model) and prompts (templated messages and workflows).** A conventional API description lists operations; MCP also defines a shared way to publish data and reusable prompt
+- **Host:** the AI application the user works in, such as a chat app or a coding assistant.
+- **Client:** the connector inside the host that speaks MCP to a server.
+- **Server:** the program or service that provides tools, resources and prompts.
+- **Elicitation:** the protocol also lets a server ask the user for additional information through the client.
+- **Message format:** MCP messages are encoded with JSON-RPC, on every transport.
+- is-an-mcp-server-an-api-endpoint
+- Is an MCP Server an API Endpoint?
+- **A remote MCP server is reached through a single HTTP endpoint, so technically it is an API, but one whose contract is defined by the protocol instead of by each provider.** A local MCP server does not need a network endpoint at all. The specification defines two standard transports:
+- **stdio:** the client starts the server as a subprocess and exchanges messages over standard input and output. This is the usual pattern for a server on the same machine.
+- **Streamable HTTP:** every message is an HTTP POST to one MCP endpoint, and the reply arrives as a JSON object or a stream for that request.
+- **Discovery and calls:** a client can ask a server for its versions and capabilities (`server/discover`), list its tools (`tools/list`) and call one (`tools/call`).
+- **Stateless requests:** each request carries its own protocol version and client capabilities. Earlier revisions used an initialization handshake and sessions, so check which revision your client and server support; see [what changed in the MCP specification](/power-local-llm/mcp-spec-changes-local-
+- In practice, MCP and function calling are not either/or. The MCP server describes each tool with a name, a description and an input schema; the host application passes those definitions to the model, typically through function calling, and sends the resulting call to the server. MCP adds the discove
+- What Does the Same Task Look Like With an API and With MCP?
+- **The underlying request to the business system is the same in both cases; what differs is who writes the glue code and how the model learns that the tool exists.** Example: an assistant should look up the status of an order.
+- **Direct API, step 1:** you read the order system\'s API documentation and define a function schema inside your application.
+- **Direct API, step 2:** your code executes the request, handles authentication and errors, and returns the result to the model. A second application repeats this work.
+- **MCP, step 1:** someone wraps the order API once as a tool in an MCP server, with a name, a description and an input schema.
+- **MCP, step 2:** the host lists the server\'s tools and passes their definitions to the model, which picks one.
+- **MCP, step 3:** the host should obtain the user\'s consent before it sends the call, and the server runs the same API request and returns the result.
+- **Discoverability matters:** MCP lets a client query a server for its capabilities at runtime, rather than having them hard-coded into the client ahead of time — useful when the set of available tools changes or grows over time.
+- Clients discover tools at runtime
+- Who defines the interface
+- REST, GraphQL, gRPC or other
+- One documented example: [LM Studio describes itself as an MCP host](https://lmstudio.ai/docs/app/mcp) that supports local and remote MCP servers. Its documentation advises never to install MCP servers from untrusted sources, because some can run code, access local files and use the network connectio
+- The MCP specification says hosts must obtain explicit user consent before invoking any tool, and should treat tool descriptions as untrusted unless they come from a trusted server. The protocol cannot enforce this itself, so check how your client implements it.
+- [What Changed in the MCP Specification](/power-local-llm/mcp-spec-changes-local-ai) — stateless requests, deprecations and what they mean for local AI setups.
+- What is the difference between MCP and a REST API?
+- A REST API is a provider-specific set of HTTP endpoints that your code calls directly. MCP is a shared protocol through which an AI application discovers tools and calls them; the MCP server behind it often calls a REST API to do the work.
+- In the general sense, yes: it accepts requests and returns responses. The difference is that the message format and the methods for discovering and calling tools are defined by the MCP specification. A remote server uses an HTTP endpoint; a local server can communicate over standard input and output
+- Is MCP slower or more expensive than a direct API call?
+- It can be. An MCP setup adds a protocol step, and the host passes tool names, descriptions and input schemas to the model, which takes up context and tokens. The effect grows with the number of connected tools. A fixed call made by your own code needs no model decision at all.
+- [Model Context Protocol specification](https://modelcontextprotocol.io/specification) — roles, server features and security principles.
+- [Architecture overview](https://modelcontextprotocol.io/docs/learn/architecture) — hosts, clients, servers, transports and stateless requests.
+- [Anthropic: donating MCP to the Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [LM Studio documentation: MCP](https://lmstudio.ai/docs/app/mcp)
+- MCP vs. API: Der Unterschied zwischen MCP und API
+- Was unterscheidet MCP von einer API? MCP regelt, wie KI-Apps Tools entdecken und aufrufen; die API arbeitet. Dazu Endpunkt, Aufwand und Nutzen.
+- Was kann ein MCP-Server bereitstellen?
+- Ist ein MCP-Server ein API-Endpunkt?
+- #is-an-mcp-server-an-api-endpoint
+- Wie sieht dieselbe Aufgabe mit API und mit MCP aus?
+- Die Architektur hat zwei Seiten. Ein **MCP-Server** kapselt ein Tool, eine Datenquelle oder ein System (Dateisystem, Suchindex, interne Datenbank, Geschäftssoftware) und stellt dessen Fähigkeiten über strukturierte, standardisierte Schemas bereit — sodass ein Client programmatisch erkennen kann, wel
+- Anthropic hat MCP eingeführt und später an die [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation) übergeben, einen zweckgebundenen Fonds unter dem Dach der Linux Foundation. Das Protokoll ist damit ein offener Sta
+- Was kann ein MCP-Server bereitstellen?
+- **Ein MCP-Server kann drei Dinge anbieten: Tools (Funktionen, die das Modell ausführen kann), Ressourcen (Kontext und Daten für Nutzer oder Modell) und Prompts (vorbereitete Nachrichten und Abläufe).** Eine klassische API-Beschreibung listet Operationen auf; MCP legt zusätzlich einen gemeinsamen Weg
+- **Host:** die KI-Anwendung, in der Sie arbeiten, etwa eine Chat-App oder ein Coding-Assistent.
+- **Client:** der Konnektor im Host, der per MCP mit einem Server spricht.
+- **Server:** das Programm oder der Dienst, der Tools, Ressourcen und Prompts bereitstellt.
+- **Elicitation:** Das Protokoll erlaubt einem Server außerdem, über den Client zusätzliche Angaben beim Nutzer anzufragen.
+- **Nachrichtenformat:** MCP-Nachrichten werden bei jedem Transport mit JSON-RPC kodiert.
+- is-an-mcp-server-an-api-endpoint
+- Ist ein MCP-Server ein API-Endpunkt?
+- **Ein entfernter MCP-Server ist über einen einzigen HTTP-Endpunkt erreichbar – technisch ist er also eine API, deren Vertrag jedoch das Protokoll vorgibt und nicht jeder Anbieter selbst.** Ein lokaler MCP-Server braucht gar keinen Netzwerk-Endpunkt. Die Spezifikation definiert zwei Standard-Transpor
+- **stdio:** Der Client startet den Server als Unterprozess und tauscht Nachrichten über Standardeingabe und -ausgabe aus. Das ist das übliche Muster für einen Server auf demselben Rechner.
+- **Streamable HTTP:** Jede Nachricht ist ein HTTP-POST an einen MCP-Endpunkt; die Antwort kommt als JSON-Objekt oder als Stream zu dieser Anfrage.
+- **Erkennen und Aufrufen:** Ein Client kann Versionen und Fähigkeiten eines Servers abfragen (`server/discover`), dessen Tools auflisten (`tools/list`) und eines aufrufen (`tools/call`).
+- **Zustandslose Anfragen:** Jede Anfrage trägt ihre Protokollversion und die Client-Fähigkeiten selbst. Frühere Revisionen nutzten einen Initialisierungs-Handshake und Sitzungen; prüfen Sie daher, welche Revision Client und Server unterstützen – siehe [was sich in der MCP-Spezifikation geändert hat](
+- In der Praxis sind MCP und Function Calling kein Entweder-oder. Der MCP-Server beschreibt jedes Tool mit Name, Beschreibung und Eingabeschema; die Host-Anwendung übergibt diese Definitionen an das Modell, typischerweise per Function Calling, und sendet den daraus entstehenden Aufruf an den Server. M
+- Wie sieht dieselbe Aufgabe mit API und mit MCP aus?
+- **Die eigentliche Anfrage an das Fachsystem ist in beiden Fällen dieselbe; unterschiedlich ist, wer den Verbindungscode schreibt und wie das Modell von dem Tool erfährt.** Beispiel: Ein Assistent soll den Status einer Bestellung nachschlagen.
+- **Direkte API, Schritt 1:** Sie lesen die API-Dokumentation des Bestellsystems und definieren in Ihrer Anwendung ein Funktionsschema.
+- **Direkte API, Schritt 2:** Ihr Code führt die Anfrage aus, kümmert sich um Authentifizierung und Fehler und gibt das Ergebnis an das Modell zurück. Eine zweite Anwendung wiederholt diese Arbeit.
+- **MCP, Schritt 1:** Jemand verpackt die Bestell-API einmal als Tool in einem MCP-Server – mit Name, Beschreibung und Eingabeschema.
+- **MCP, Schritt 2:** Der Host listet die Tools des Servers auf und übergibt ihre Definitionen an das Modell, das eines auswählt.
+- **MCP, Schritt 3:** Der Host soll vor dem Senden des Aufrufs die Zustimmung des Nutzers einholen; der Server führt dieselbe API-Anfrage aus und liefert das Ergebnis.
+- **Auffindbarkeit ist wichtig:** MCP erlaubt einem Client, zur Laufzeit abzufragen, welche Fähigkeiten ein Server bietet, statt diese vorab fest im Client zu hinterlegen — nützlich, wenn sich die verfügbaren Tools im Zeitverlauf ändern oder wachsen.
+- Clients entdecken Tools zur Laufzeit
+- Wer die Schnittstelle vorgibt
+- REST, GraphQL, gRPC u. a.
+- Ein dokumentiertes Beispiel: [LM Studio bezeichnet sich als MCP-Host](https://lmstudio.ai/docs/app/mcp) und unterstützt lokale und entfernte MCP-Server. Die Dokumentation rät, niemals MCP-Server aus nicht vertrauenswürdigen Quellen zu installieren, weil manche Code ausführen, auf lokale Dateien zugr
+- Laut MCP-Spezifikation müssen Hosts vor jedem Tool-Aufruf die ausdrückliche Zustimmung des Nutzers einholen und sollten Tool-Beschreibungen als nicht vertrauenswürdig behandeln, sofern sie nicht von einem vertrauenswürdigen Server stammen. Das Protokoll kann dies nicht selbst erzwingen – prüfen Sie,
+- [Was sich in der MCP-Spezifikation geändert hat](/de/power-local-llm/mcp-spec-changes-local-ai) — zustandslose Anfragen, abgekündigte Funktionen und die Folgen für lokale KI-Setups.
+- Was ist der Unterschied zwischen MCP und einer REST-API?
+- Eine REST-API ist ein anbieterspezifischer Satz von HTTP-Endpunkten, die Ihr Code direkt aufruft. MCP ist ein gemeinsames Protokoll, über das eine KI-Anwendung Tools entdeckt und aufruft; der MCP-Server dahinter ruft für die eigentliche Arbeit oft eine REST-API auf.
+- Ist ein MCP-Server eine API?
+- Im allgemeinen Sinn ja: Er nimmt Anfragen entgegen und gibt Antworten zurück. Der Unterschied: Nachrichtenformat sowie die Methoden zum Entdecken und Aufrufen von Tools sind in der MCP-Spezifikation festgelegt. Ein entfernter Server nutzt einen HTTP-Endpunkt; ein lokaler Server kann ohne Netzwerk-En
+- Ist MCP langsamer oder teurer als ein direkter API-Aufruf?
+- Das kann sein. Ein MCP-Setup fügt einen Protokollschritt hinzu, und der Host übergibt dem Modell Namen, Beschreibungen und Eingabeschemata der Tools, was Kontext und Tokens belegt. Der Effekt wächst mit der Zahl der verbundenen Tools. Ein fest programmierter Aufruf durch Ihren eigenen Code braucht g
+- [Spezifikation des Model Context Protocol](https://modelcontextprotocol.io/specification) — Rollen, Server-Funktionen und Sicherheitsprinzipien.
+- [Architekturüberblick](https://modelcontextprotocol.io/docs/learn/architecture) — Hosts, Clients, Server, Transporte und zustandslose Anfragen.
+- [Anthropic: Übergabe von MCP an die Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [LM-Studio-Dokumentation: MCP](https://lmstudio.ai/docs/app/mcp)
+- MCP vs API : quelle différence entre MCP et API ?
+- Quelle différence entre MCP et API ? MCP standardise la découverte et l’appel d’outils par les applications d’IA ; l’API fait le travail. Comparatif.
+- différence entre MCP et API
+- Que peut proposer un serveur MCP ?
+- Un serveur MCP est-il un endpoint d’API ?
+- #is-an-mcp-server-an-api-endpoint
+- À quoi ressemble la même tâche avec une API et avec MCP ?
+- L\'architecture comporte deux volets. Un **serveur MCP** encapsule un outil, une source de données ou un système (système de fichiers, index de recherche, base de données interne, logiciel métier) et expose ses capacités via des schémas structurés et standardisés — permettant à un client de découvri
+- Anthropic a lancé MCP puis l’a confié à l’[Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), un fonds dédié rattaché à la Linux Foundation. Le protocole est donc un standard ouvert que tout éditeur ou projet peut
+- Que peut proposer un serveur MCP ?
+- **Un serveur MCP peut proposer trois choses : des outils (fonctions que le modèle peut exécuter), des ressources (contexte et données pour l’utilisateur ou le modèle) et des prompts (messages et enchaînements prédéfinis).** Une description d’API classique énumère des opérations ; MCP définit en plus
+- **Hôte :** l’application d’IA dans laquelle vous travaillez, par exemple une application de chat ou un assistant de code.
+- **Client :** le connecteur intégré à l’hôte qui parle MCP avec un serveur.
+- **Serveur :** le programme ou le service qui fournit outils, ressources et prompts.
+- **Elicitation :** le protocole permet aussi à un serveur de demander des informations complémentaires à l’utilisateur par l’intermédiaire du client.
+- **Format des messages :** les messages MCP sont encodés en JSON-RPC, quel que soit le transport.
+- is-an-mcp-server-an-api-endpoint
+- Un serveur MCP est-il un endpoint d’API ?
+- **Un serveur MCP distant est accessible par un seul endpoint HTTP : techniquement, c’est donc une API, mais dont le contrat est défini par le protocole et non par chaque fournisseur.** Un serveur MCP local n’a besoin d’aucun endpoint réseau. La spécification définit deux transports standards :
+- **stdio :** le client lance le serveur comme sous-processus et échange des messages par l’entrée et la sortie standard. C’est le schéma habituel pour un serveur sur la même machine.
+- **Streamable HTTP :** chaque message est une requête HTTP POST vers un endpoint MCP, et la réponse arrive sous forme d’objet JSON ou de flux propre à la requête.
+- **Découverte et appels :** un client peut demander à un serveur ses versions et capacités (`server/discover`), lister ses outils (`tools/list`) et en appeler un (`tools/call`).
+- **Requêtes sans état :** chaque requête porte sa version de protocole et les capacités du client. Les révisions antérieures utilisaient une phase d’initialisation et des sessions ; vérifiez la révision prise en charge par votre client et votre serveur, voir [ce qui a changé dans la spécification MCP
+- En pratique, MCP et function calling ne s’excluent pas. Le serveur MCP décrit chaque outil par un nom, une description et un schéma d’entrée ; l’application hôte transmet ces définitions au modèle, généralement par function calling, puis envoie au serveur l’appel qui en résulte. MCP ajoute autour de
+- À quoi ressemble la même tâche avec une API et avec MCP ?
+- **La requête envoyée au système métier est la même dans les deux cas ; ce qui change, c’est qui écrit le code de liaison et comment le modèle apprend que l’outil existe.** Exemple : un assistant doit consulter le statut d’une commande.
+- **API directe, étape 1 :** vous lisez la documentation de l’API du système de commandes et définissez un schéma de fonction dans votre application.
+- **API directe, étape 2 :** votre code exécute la requête, gère l’authentification et les erreurs, puis renvoie le résultat au modèle. Une deuxième application refait ce travail.
+- **MCP, étape 1 :** quelqu’un encapsule une fois l’API de commandes sous forme d’outil dans un serveur MCP, avec un nom, une description et un schéma d’entrée.
+- **MCP, étape 2 :** l’hôte liste les outils du serveur et transmet leurs définitions au modèle, qui en choisit un.
+- **MCP, étape 3 :** l’hôte doit obtenir l’accord de l’utilisateur avant d’envoyer l’appel ; le serveur exécute la même requête d’API et renvoie le résultat.
+- **La découvrabilité compte :** MCP permet à un client d’interroger un serveur sur ses capacités à l’exécution, au lieu de les coder à l’avance dans le client — utile lorsque l’ensemble des outils disponibles change ou s’agrandit.
+- Outils découverts à l’exécution
+- REST, GraphQL, gRPC ou autre
+- Un exemple documenté : [LM Studio se présente comme un hôte MCP](https://lmstudio.ai/docs/app/mcp) prenant en charge des serveurs MCP locaux et distants. Sa documentation déconseille d’installer des serveurs MCP provenant de sources non fiables, car certains peuvent exécuter du code, accéder à vos f
+- La spécification MCP exige que les hôtes obtiennent le consentement explicite de l’utilisateur avant tout appel d’outil et recommande de considérer les descriptions d’outils comme non fiables, sauf si elles viennent d’un serveur de confiance. Le protocole ne peut pas l’imposer lui-même : vérifiez co
+- [Ce qui a changé dans la spécification MCP](/fr/power-local-llm/mcp-spec-changes-local-ai) — requêtes sans état, fonctions dépréciées et conséquences pour l’IA locale.
+- Quelle est la différence entre MCP et une API REST ?
+- Une API REST est un ensemble d’endpoints HTTP propre à un fournisseur, que votre code appelle directement. MCP est un protocole commun par lequel une application d’IA découvre des outils et les appelle ; le serveur MCP appelle souvent une API REST pour faire le travail.
+- Un serveur MCP est-il une API ?
+- Au sens large, oui : il reçoit des requêtes et renvoie des réponses. La différence est que le format des messages et les méthodes pour découvrir et appeler les outils sont fixés par la spécification MCP. Un serveur distant utilise un endpoint HTTP ; un serveur local peut communiquer par l’entrée et 
+- MCP est-il plus lent ou plus coûteux qu’un appel d’API direct ?
+- C’est possible. MCP ajoute une étape de protocole, et l’hôte transmet au modèle les noms, descriptions et schémas d’entrée des outils, ce qui occupe du contexte et des tokens. L’effet augmente avec le nombre d’outils connectés. Un appel fixe effectué par votre propre code ne demande aucune décision 
+- [Spécification du Model Context Protocol](https://modelcontextprotocol.io/specification) — rôles, fonctions des serveurs et principes de sécurité.
+- [Vue d’ensemble de l’architecture](https://modelcontextprotocol.io/docs/learn/architecture) — hôtes, clients, serveurs, transports et requêtes sans état.
+- [Anthropic : don de MCP à l’Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [Documentation LM Studio : MCP](https://lmstudio.ai/docs/app/mcp)
+- MCPとAPIの違いとは？MCP vs APIをわかりやすく解説
+- MCPとAPIの違いは何か。MCPはAIアプリがツールを発見して呼び出す方法を標準化し、実際の処理はAPIが行います。エンドポイント、手間、使い分けを解説します。
+- #is-an-mcp-server-an-api-endpoint
+- このアーキテクチャには2つの側面があります。**MCPサーバー**は、ツール、データソース、システム（ファイルシステム、検索インデックス、社内データベース、業務ソフトウェアなど）をラップし、構造化された標準スキーマを使ってその機能を公開します——これにより、クライアントはどのアクションが利用可能で、それぞれがどのような入力を期待するかをプログラムで発見できます。**MCPクライアント**——通常はAIアプリケーションやエージェントに組み込まれています——は1つのサーバーとの専用接続を維持し（ホストは利用するサーバーごとにクライアントを1つ作成します）、利用可能なツールの一覧を要求し、AIモデル
+- MCPはAnthropicが公開し、その後Linux Foundation傘下の基金である[Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)に寄贈されました。そのため、どのベンダーやプロジェクトでも実装できるオープンな標準です。
+- **MCPサーバーが提供できるのは、ツール（モデルが実行できる関数）、リソース（ユーザーやモデル向けのコンテキストとデータ）、プロンプト（定型のメッセージや手順）の3つです。** 一般的なAPI仕様は操作の一覧を示しますが、MCPはそれに加えて、データや再利用できるプロンプトを公開する共通の方法も定めています。
+- **ホスト：** ユーザーが使うAIアプリケーション。チャットアプリやコーディング支援ツールなどです。
+- **クライアント：** ホスト内でサーバーとMCPで通信するコネクターです。
+- **サーバー：** ツール、リソース、プロンプトを提供するプログラムやサービスです。
+- **Elicitation：** サーバーがクライアント経由でユーザーに追加情報を求めることもできます。
+- **メッセージ形式：** どのトランスポートでも、MCPのメッセージはJSON-RPCで表現されます。
+- is-an-mcp-server-an-api-endpoint
+- **リモートのMCPサーバーは1つのHTTPエンドポイントで接続するため、技術的にはAPIです。ただし、その取り決めは各提供元ではなくプロトコルが定めています。** ローカルのMCPサーバーにはネットワーク上のエンドポイントは不要です。仕様では2つの標準トランスポートが定義されています。
+- **stdio：** クライアントがサーバーをサブプロセスとして起動し、標準入出力でメッセージをやり取りします。同じマシン上のサーバーで一般的な方式です。
+- **Streamable HTTP：** すべてのメッセージを1つのMCPエンドポイントへのHTTP POSTで送り、応答はJSONオブジェクトか、そのリクエスト用のストリームで返ります。
+- **発見と呼び出し：** クライアントはサーバーの対応バージョンと機能を問い合わせ（`server/discover`）、ツール一覧を取得し（`tools/list`）、呼び出せます（`tools/call`）。
+- **ステートレスなリクエスト：** 各リクエストがプロトコルバージョンとクライアントの機能を持ちます。以前の版では初期化ハンドシェイクとセッションが使われていたため、クライアントとサーバーがどの版に対応しているか確認してください。詳しくは[MCP仕様の変更点](/ja/power-local-llm/mcp-spec-changes-local-ai)をご覧ください。
+- 実際には、MCPとfunction callingは二者択一ではありません。MCPサーバーは各ツールを名前・説明・入力スキーマで記述し、ホストアプリケーションがその定義を通常はfunction callingでモデルに渡して、生成された呼び出しをサーバーに送ります。MCPはこの手順の周りに発見の仕組みと標準化されたトランスポートを加えます。1つのAIアプリケーションがAPIに対して直接関数を定義して呼び出す仕組みは、[OpenAI互換APIとfunction callingガイド](/ja/local-llms/local-llm-openai-compatible-api)を参照してください
+- **業務システムに送るリクエスト自体はどちらも同じです。違うのは、つなぎのコードを誰が書くかと、モデルがツールの存在をどう知るかです。** 例として、アシスタントが注文状況を調べる場合を考えます。
+- **直接API・手順1：** 注文システムのAPIドキュメントを読み、自分のアプリ内に関数スキーマを定義します。
+- **直接API・手順2：** 自分のコードがリクエストを実行し、認証とエラーを処理して、結果をモデルに返します。2つ目のアプリではこの作業を繰り返します。
+- **MCP・手順1：** 誰かが注文APIを、名前・説明・入力スキーマを持つツールとしてMCPサーバーに一度だけ組み込みます。
+- **MCP・手順2：** ホストがサーバーのツール一覧を取得してモデルに定義を渡し、モデルが1つを選びます。
+- **MCP・手順3：** ホストは呼び出しを送る前にユーザーの同意を得る必要があります。呼び出しを受けたサーバーが同じAPIリクエストを実行して結果を返します。
+- **発見可能性が重要：** MCPなら、クライアントは実行時にサーバーの提供機能を問い合わせられます。あらかじめクライアントに組み込む必要がなく、利用できるツールが変化・増加する場合に役立ちます。
+- 公式に文書化された例として、[LM StudioはMCPホストであると説明しており](https://lmstudio.ai/docs/app/mcp)、ローカルとリモートの両方のMCPサーバーに対応しています。同ドキュメントは、信頼できない入手元のMCPサーバーを決してインストールしないよう注意しています。コードの実行、ローカルファイルへのアクセス、ネットワーク接続の利用ができるものがあるためです。
+- MCP仕様では、ホストはツールを実行する前にユーザーの明示的な同意を得る必要があり、信頼できるサーバーから提供されたものでない限り、ツールの説明は信頼しないものとして扱うべきとされています。プロトコル自体はこれを強制できないため、利用するクライアントの実装を確認してください。
+- [MCP仕様の変更点](/ja/power-local-llm/mcp-spec-changes-local-ai) — ステートレス化、非推奨機能、ローカルAI環境への影響。
+- REST APIは提供元ごとに定義されたHTTPエンドポイントの集まりで、自分のコードから直接呼び出します。MCPはAIアプリがツールを発見して呼び出すための共通プロトコルで、MCPサーバーは実際の処理のためにREST APIを呼ぶことがよくあります。
+- 広い意味ではそうです。リクエストを受けて応答を返します。違いは、メッセージ形式とツールの発見・呼び出し方法がMCP仕様で定められている点です。リモートサーバーはHTTPエンドポイントを使い、ローカルサーバーはネットワークのエンドポイントなしで標準入出力により通信できます。
+- MCPは直接のAPI呼び出しより遅い、または高コストですか？
+- そうなる場合があります。MCPはプロトコルの処理が1段増え、ホストはツールの名前・説明・入力スキーマをモデルに渡すため、コンテキストとトークンを消費します。接続するツールが多いほど影響は大きくなります。自分のコードによる固定の呼び出しには、モデルの判断は不要です。
+- [Model Context Protocol仕様](https://modelcontextprotocol.io/specification) — 役割、サーバー機能、セキュリティ原則。
+- [アーキテクチャ概要](https://modelcontextprotocol.io/docs/learn/architecture) — ホスト、クライアント、サーバー、トランスポート、ステートレスなリクエスト。
+- [Anthropic：Agentic AI FoundationへのMCP寄贈](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [LM Studioドキュメント：MCP](https://lmstudio.ai/docs/app/mcp)
+- MCP和API的区别是什么？MCP与API对比解析
+- MCP和API有什么区别？MCP规范了AI应用发现和调用工具的方式，实际工作仍由API完成。本文从端点、传输方式、开发成本和适用场景进行对比，帮助你判断该用哪一个。
+- #is-an-mcp-server-an-api-endpoint
+- 这种架构分为两端。**MCP 服务器**封装一个工具、数据源或系统（文件系统、搜索索引、内部数据库、某个业务软件），并通过结构化的标准化模式（schema）暴露其能力——这样客户端就能以编程方式发现有哪些操作可用，以及每个操作期望什么输入。**MCP 客户端**——通常内嵌在 AI 应用或智能体中——与一个服务器保持专用连接（主机为每个使用的服务器创建一个客户端），请求可用工具列表，并代表 AI 模型往返传递工具调用。
+- MCP由Anthropic推出，后来捐赠给了Linux基金会旗下的定向基金[Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)。因此它是任何厂商或项目都可以实现的开放标准。
+- **MCP服务器可以提供三类内容：工具（模型可执行的函数）、资源（供用户或模型使用的上下文和数据）以及提示词（预设的消息和流程）。** 传统的API说明只列出操作；MCP还规定了在操作之外发布数据和可复用提示词的统一方式。
+- **主机：** 你所使用的AI应用，例如聊天应用或编程助手。
+- **客户端：** 主机内部通过MCP与服务器通信的连接器。
+- **服务器：** 提供工具、资源和提示词的程序或服务。
+- **Elicitation：** 协议还允许服务器通过客户端向用户索取补充信息。
+- **消息格式：** 无论使用哪种传输方式，MCP消息都采用JSON-RPC编码。
+- is-an-mcp-server-an-api-endpoint
+- **远程MCP服务器通过单一的HTTP端点访问，所以从技术上说它就是API，只是接口约定由协议规定，而不是由各家提供方自行规定。** 本地MCP服务器则完全不需要网络端点。规范定义了两种标准传输方式：
+- **stdio：** 客户端将服务器作为子进程启动，通过标准输入和输出交换消息。这是同一台机器上的服务器常用的方式。
+- **Streamable HTTP：** 每条消息都是发往一个MCP端点的HTTP POST请求，响应以JSON对象或该请求专属的数据流返回。
+- **发现与调用：** 客户端可以查询服务器支持的版本和能力（`server/discover`）、列出工具（`tools/list`）并调用工具（`tools/call`）。
+- **无状态请求：** 每个请求自带协议版本和客户端能力。早期版本使用初始化握手和会话，因此请确认你的客户端和服务器支持哪个版本，详见[MCP规范有哪些变化](/zh/power-local-llm/mcp-spec-changes-local-ai)。
+- 实际上，MCP和函数调用并不是二选一。MCP服务器用名称、描述和输入结构来描述每个工具；主机应用通常通过函数调用把这些定义交给模型，再把产生的调用发给服务器。MCP在这一步之外补充了发现层和标准化的传输方式。单个AI应用如何直接面向API定义并调用函数，请参阅[OpenAI兼容API与函数调用指南](/zh/local-llms/local-llm-openai-compatible-api)。
+- **两种方式发给业务系统的请求是一样的；区别在于由谁编写连接代码，以及模型如何得知这个工具的存在。** 示例：让助手查询订单状态。
+- **直接调用API，第1步：** 你阅读订单系统的API文档，在自己的应用里定义函数结构。
+- **直接调用API，第2步：** 你的代码执行请求、处理认证和错误，并把结果返回给模型。第二个应用需要重复这些工作。
+- **MCP，第1步：** 有人把订单API在MCP服务器中一次性封装为工具，包含名称、描述和输入结构。
+- **MCP，第2步：** 主机列出服务器的工具，把定义交给模型，由模型选择其中一个。
+- **MCP，第3步：** 主机应在发送调用前征得用户同意，服务器执行同样的API请求并返回结果。
+- **可发现性很重要：** MCP让客户端能够在运行时查询服务器提供哪些能力，而不必事先把它们写死在客户端里——当可用工具不断变化或增加时尤其有用。
+- 一个有官方文档的例子：[LM Studio称自己是MCP主机](https://lmstudio.ai/docs/app/mcp)，支持本地和远程MCP服务器。其文档提醒，切勿安装来源不可信的MCP服务器，因为有些服务器可以运行代码、访问本地文件并使用网络连接。
+- MCP规范要求主机在调用任何工具之前取得用户的明确同意；除非来自可信服务器，否则工具描述应视为不可信。协议本身无法强制执行这一点，请确认你的客户端是如何实现的。
+- [MCP规范有哪些变化](/zh/power-local-llm/mcp-spec-changes-local-ai) — 无状态请求、弃用功能以及对本地AI环境的影响。
+- REST API是某个提供方自定义的一组HTTP端点，由你的代码直接调用。MCP是一个通用协议，AI应用通过它发现并调用工具；MCP服务器背后常常仍要调用REST API来完成实际工作。
+- 广义上算：它接收请求并返回响应。区别在于，消息格式以及发现和调用工具的方法由MCP规范规定。远程服务器使用HTTP端点；本地服务器可以通过标准输入和输出通信，不需要任何网络端点。
+- 可能会。MCP多了一步协议处理，而且主机要把工具名称、描述和输入结构交给模型，这会占用上下文和token。连接的工具越多，影响越大。由你自己的代码发起的固定调用则完全不需要模型做决定。
+- [Model Context Protocol规范](https://modelcontextprotocol.io/specification) — 角色、服务器功能和安全原则。
+- [架构概览](https://modelcontextprotocol.io/docs/learn/architecture) — 主机、客户端、服务器、传输方式与无状态请求。
+- [Anthropic：将MCP捐赠给Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [LM Studio文档：MCP](https://lmstudio.ai/docs/app/mcp)
+- MCP vs API: diferencia entre MCP y API explicada
+- ¿Cuál es la diferencia entre MCP y API? MCP estandariza cómo las apps de IA descubren y llaman herramientas; la API hace el trabajo. Endpoint y usos.
+- diferencia entre MCP y API
+- diferencia entre API y MCP
+- ¿Qué puede ofrecer un servidor MCP?
+- ¿Es un servidor MCP un endpoint de API?
+- #is-an-mcp-server-an-api-endpoint
+- ¿Cómo se ve la misma tarea con una API y con MCP?
+- La arquitectura tiene dos lados. Un **servidor MCP** envuelve una herramienta, fuente de datos o sistema (un sistema de archivos, un índice de búsqueda, una base de datos interna, un software de negocio) y expone sus capacidades usando esquemas estructurados y estandarizados — de modo que un cliente
+- Anthropic presentó MCP y más tarde lo donó a la [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), un fondo dirigido bajo la Linux Foundation. Por tanto, el protocolo es un estándar abierto que cualquier proveedo
+- ¿Qué puede ofrecer un servidor MCP?
+- **Un servidor MCP puede ofrecer tres cosas: herramientas (funciones que el modelo puede ejecutar), recursos (contexto y datos para el usuario o el modelo) y prompts (mensajes y flujos predefinidos).** La descripción de una API convencional enumera operaciones; MCP define además una forma común de pu
+- **Host:** la aplicación de IA en la que trabajas, por ejemplo una app de chat o un asistente de código.
+- **Cliente:** el conector dentro del host que habla MCP con un servidor.
+- **Servidor:** el programa o servicio que proporciona herramientas, recursos y prompts.
+- **Elicitation:** el protocolo también permite que un servidor pida información adicional al usuario a través del cliente.
+- **Formato de los mensajes:** los mensajes MCP se codifican con JSON-RPC en todos los transportes.
+- is-an-mcp-server-an-api-endpoint
+- ¿Es un servidor MCP un endpoint de API?
+- **Un servidor MCP remoto se alcanza a través de un único endpoint HTTP, así que técnicamente es una API, pero con un contrato definido por el protocolo y no por cada proveedor.** Un servidor MCP local no necesita ningún endpoint de red. La especificación define dos transportes estándar:
+- **stdio:** el cliente inicia el servidor como subproceso e intercambia mensajes por la entrada y salida estándar. Es el patrón habitual para un servidor en el mismo equipo.
+- **Streamable HTTP:** cada mensaje es un HTTP POST a un endpoint MCP, y la respuesta llega como objeto JSON o como flujo de esa solicitud.
+- **Descubrimiento y llamadas:** un cliente puede pedir a un servidor sus versiones y capacidades (`server/discover`), listar sus herramientas (`tools/list`) y llamar a una (`tools/call`).
+- **Solicitudes sin estado:** cada solicitud lleva su versión de protocolo y las capacidades del cliente. Las revisiones anteriores usaban una fase de inicialización y sesiones, así que comprueba qué revisión admiten tu cliente y tu servidor; consulta [qué cambió en la especificación MCP](/es/power-lo
+- En la práctica, MCP y el function calling no son excluyentes. El servidor MCP describe cada herramienta con un nombre, una descripción y un esquema de entrada; la aplicación host pasa esas definiciones al modelo, normalmente mediante function calling, y envía al servidor la llamada resultante. MCP a
+- ¿Cómo se ve la misma tarea con una API y con MCP?
+- **La solicitud al sistema de negocio es la misma en ambos casos; cambia quién escribe el código de conexión y cómo se entera el modelo de que la herramienta existe.** Ejemplo: un asistente debe consultar el estado de un pedido.
+- **API directa, paso 1:** lees la documentación de la API del sistema de pedidos y defines un esquema de función dentro de tu aplicación.
+- **API directa, paso 2:** tu código ejecuta la solicitud, gestiona autenticación y errores y devuelve el resultado al modelo. Una segunda aplicación repite este trabajo.
+- **MCP, paso 1:** alguien envuelve una sola vez la API de pedidos como herramienta en un servidor MCP, con nombre, descripción y esquema de entrada.
+- **MCP, paso 2:** el host lista las herramientas del servidor y pasa sus definiciones al modelo, que elige una.
+- **MCP, paso 3:** el host debe obtener el consentimiento del usuario antes de enviar la llamada; el servidor ejecuta la misma solicitud a la API y devuelve el resultado.
+- **La capacidad de descubrimiento importa:** MCP permite que un cliente consulte en tiempo de ejecución qué capacidades ofrece un servidor, en lugar de fijarlas de antemano en el cliente — útil cuando el conjunto de herramientas disponibles cambia o crece.
+- Se descubren en ejecución
+- REST, GraphQL, gRPC u otro
+- Un ejemplo documentado: [LM Studio se describe como host MCP](https://lmstudio.ai/docs/app/mcp) compatible con servidores MCP locales y remotos. Su documentación aconseja no instalar nunca servidores MCP de fuentes no fiables, porque algunos pueden ejecutar código, acceder a archivos locales y usar 
+- La especificación MCP indica que los hosts deben obtener el consentimiento explícito del usuario antes de invocar cualquier herramienta, y que las descripciones de herramientas deben considerarse no fiables salvo que provengan de un servidor de confianza. El protocolo no puede imponerlo por sí mismo
+- [Qué cambió en la especificación MCP](/es/power-local-llm/mcp-spec-changes-local-ai) — solicitudes sin estado, funciones obsoletas y su efecto en la IA local.
+- ¿Cuál es la diferencia entre MCP y una API REST?
+- Una API REST es un conjunto de endpoints HTTP propio de un proveedor que tu código llama directamente. MCP es un protocolo común con el que una aplicación de IA descubre herramientas y las llama; el servidor MCP suele llamar a una API REST para hacer el trabajo.
+- ¿Un servidor MCP es una API?
+- En sentido general, sí: recibe solicitudes y devuelve respuestas. La diferencia es que el formato de los mensajes y los métodos para descubrir y llamar herramientas los define la especificación MCP. Un servidor remoto usa un endpoint HTTP; uno local puede comunicarse por entrada y salida estándar si
+- ¿Resulta MCP más lento o costoso que llamar directamente a la API?
+- Puede serlo. MCP añade un paso de protocolo, y el host pasa al modelo los nombres, descripciones y esquemas de entrada de las herramientas, lo que ocupa contexto y tokens. El efecto crece con el número de herramientas conectadas. Una llamada fija hecha por tu propio código no necesita ninguna decisi
+- [Especificación del Model Context Protocol](https://modelcontextprotocol.io/specification) — roles, funciones de servidor y principios de seguridad.
+- [Visión general de la arquitectura](https://modelcontextprotocol.io/docs/learn/architecture) — hosts, clientes, servidores, transportes y solicitudes sin estado.
+- [Anthropic: donación de MCP a la Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [Documentación de LM Studio: MCP](https://lmstudio.ai/docs/app/mcp)
+- MCP vs API: qual é a diferença entre MCP e uma API?
+- Qual é a diferença entre MCP e API? O MCP padroniza como apps de IA descobrem e chamam ferramentas; a API faz o trabalho. Endpoint, esforço e quando usar.
+- diferença entre MCP e API
+- O que um servidor MCP pode oferecer?
+- Um servidor MCP é um endpoint de API?
+- #is-an-mcp-server-an-api-endpoint
+- Como fica a mesma tarefa com uma API e com MCP?
+- A arquitetura tem dois lados. Um **servidor MCP** encapsula uma ferramenta, fonte de dados ou sistema (um sistema de arquivos, um índice de busca, um banco de dados interno, um software de negócio) e expõe suas capacidades usando esquemas estruturados e padronizados — de modo que um cliente consiga 
+- A Anthropic lançou o MCP e depois o doou à [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), um fundo dirigido sob a Linux Foundation. O protocolo é, portanto, um padrão aberto que qualquer fornecedor ou projeto
+- O que um servidor MCP pode oferecer?
+- **Um servidor MCP pode oferecer três coisas: ferramentas (funções que o modelo pode executar), recursos (contexto e dados para o usuário ou o modelo) e prompts (mensagens e fluxos prontos).** A descrição de uma API convencional lista operações; o MCP define também uma forma comum de publicar, junto 
+- **Host:** o aplicativo de IA em que você trabalha, como um app de chat ou um assistente de código.
+- **Cliente:** o conector dentro do host que fala MCP com um servidor.
+- **Servidor:** o programa ou serviço que fornece ferramentas, recursos e prompts.
+- **Elicitation:** o protocolo também permite que um servidor peça informações adicionais ao usuário por meio do cliente.
+- **Formato das mensagens:** as mensagens MCP são codificadas em JSON-RPC em qualquer transporte.
+- is-an-mcp-server-an-api-endpoint
+- Um servidor MCP é um endpoint de API?
+- **Um servidor MCP remoto é acessado por um único endpoint HTTP, então tecnicamente é uma API, mas com um contrato definido pelo protocolo e não por cada fornecedor.** Um servidor MCP local não precisa de nenhum endpoint de rede. A especificação define dois transportes padrão:
+- **stdio:** o cliente inicia o servidor como subprocesso e troca mensagens pela entrada e saída padrão. É o padrão usual para um servidor na mesma máquina.
+- **Streamable HTTP:** cada mensagem é um HTTP POST para um endpoint MCP, e a resposta chega como objeto JSON ou como fluxo daquela requisição.
+- **Descoberta e chamadas:** um cliente pode pedir ao servidor suas versões e capacidades (`server/discover`), listar as ferramentas (`tools/list`) e chamar uma delas (`tools/call`).
+- **Requisições sem estado:** cada requisição leva sua versão de protocolo e as capacidades do cliente. Revisões anteriores usavam uma etapa de inicialização e sessões, então verifique qual revisão seu cliente e seu servidor suportam; veja [o que mudou na especificação MCP](/pt/power-local-llm/mcp-spe
+- Na prática, MCP e function calling não são excludentes. O servidor MCP descreve cada ferramenta com nome, descrição e esquema de entrada; o aplicativo host passa essas definições ao modelo, normalmente por function calling, e envia ao servidor a chamada resultante. O MCP acrescenta em torno dessa et
+- Como fica a mesma tarefa com uma API e com MCP?
+- **A requisição ao sistema de negócios é a mesma nos dois casos; o que muda é quem escreve o código de ligação e como o modelo fica sabendo que a ferramenta existe.** Exemplo: um assistente precisa consultar o status de um pedido.
+- **API direta, passo 1:** você lê a documentação da API do sistema de pedidos e define um esquema de função dentro do seu aplicativo.
+- **API direta, passo 2:** seu código executa a requisição, trata autenticação e erros e devolve o resultado ao modelo. Um segundo aplicativo repete esse trabalho.
+- **MCP, passo 1:** alguém empacota uma única vez a API de pedidos como ferramenta em um servidor MCP, com nome, descrição e esquema de entrada.
+- **MCP, passo 2:** o host lista as ferramentas do servidor e passa as definições ao modelo, que escolhe uma.
+- **MCP, passo 3:** o host deve obter o consentimento do usuário antes de enviar a chamada; o servidor executa a mesma requisição à API e devolve o resultado.
+- **A capacidade de descoberta importa:** o MCP permite que um cliente consulte em tempo de execução quais capacidades um servidor oferece, em vez de deixá-las fixas no cliente — útil quando o conjunto de ferramentas disponíveis muda ou cresce.
+- Ferramentas descobertas em execução
+- REST, GraphQL, gRPC ou outro
+- Um exemplo documentado: o [LM Studio se descreve como um host MCP](https://lmstudio.ai/docs/app/mcp) com suporte a servidores MCP locais e remotos. A documentação recomenda nunca instalar servidores MCP de fontes não confiáveis, porque alguns podem executar código, acessar arquivos locais e usar a c
+- A especificação MCP determina que os hosts obtenham o consentimento explícito do usuário antes de acionar qualquer ferramenta e tratem as descrições de ferramentas como não confiáveis, a menos que venham de um servidor confiável. O protocolo não consegue impor isso sozinho, então verifique como seu 
+- [O que mudou na especificação MCP](/pt/power-local-llm/mcp-spec-changes-local-ai) — requisições sem estado, recursos descontinuados e o efeito na IA local.
+- Qual é a diferença entre MCP e uma API REST?
+- Uma API REST é um conjunto de endpoints HTTP específico de um fornecedor, que seu código chama diretamente. O MCP é um protocolo comum pelo qual um aplicativo de IA descobre ferramentas e as chama; o servidor MCP muitas vezes chama uma API REST para fazer o trabalho.
+- Um servidor MCP é uma API?
+- No sentido amplo, sim: ele recebe requisições e devolve respostas. A diferença é que o formato das mensagens e os métodos para descobrir e chamar ferramentas são definidos pela especificação MCP. Um servidor remoto usa um endpoint HTTP; um servidor local pode se comunicar pela entrada e saída padrão
+- O MCP é mais lento ou mais caro que uma chamada direta à API?
+- Pode ser. O MCP acrescenta uma etapa de protocolo, e o host passa ao modelo os nomes, as descrições e os esquemas de entrada das ferramentas, o que ocupa contexto e tokens. O efeito cresce com o número de ferramentas conectadas. Uma chamada fixa feita pelo seu próprio código não exige nenhuma decisã
+- [Especificação do Model Context Protocol](https://modelcontextprotocol.io/specification) — papéis, recursos de servidor e princípios de segurança.
+- [Visão geral da arquitetura](https://modelcontextprotocol.io/docs/learn/architecture) — hosts, clientes, servidores, transportes e requisições sem estado.
+- [Anthropic: doação do MCP à Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [Documentação do LM Studio: MCP](https://lmstudio.ai/docs/app/mcp)
+- الفرق بين MCP و API: شرح مبسط لـ MCP مقابل API
+- ما الفرق بين MCP و API؟ يوحّد MCP طريقة اكتشاف تطبيقات الذكاء الاصطناعي للأدوات واستدعائها، بينما تنفّذ API العمل. مقارنة الجهد والاستخدام.
+- ماذا يمكن أن يقدّم خادم MCP؟
+- هل خادم MCP نقطة نهاية API؟
+- #is-an-mcp-server-an-api-endpoint
+- كيف تبدو المهمة نفسها باستخدام API وباستخدام MCP؟
+- تتكون البنية من طرفين. **خادم MCP** يغلّف أداة أو مصدر بيانات أو نظاماً (نظام ملفات، فهرس بحث، قاعدة بيانات داخلية، برنامج أعمال) ويعرض قدراته باستخدام مخططات منظَّمة وموحَّدة — بحيث يستطيع العميل اكتشاف الإجراءات المتاحة وما تتوقعه كل واحدة من مدخلات، برمجياً. أما **عميل MCP** — والمدمج عادة داخل ت
+- أطلقت Anthropic بروتوكول MCP ثم تبرعت به إلى [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)، وهي صندوق موجّه تابع لمؤسسة Linux Foundation. وبذلك فهو معيار مفتوح يمكن لأي شركة أو مشروع تطبيقه.
+- ماذا يمكن أن يقدّم خادم MCP؟
+- **يمكن لخادم MCP أن يقدّم ثلاثة أشياء: أدوات (دوال يستطيع النموذج تنفيذها)، وموارد (سياق وبيانات للمستخدم أو للنموذج)، وقوالب prompts (رسائل ومسارات عمل جاهزة).** يسرد وصف API التقليدي العمليات فقط، أما MCP فيحدد أيضًا طريقة موحدة لنشر البيانات والقوالب القابلة لإعادة الاستخدام إلى جانبها.
+- **المضيف (Host):** تطبيق الذكاء الاصطناعي الذي تعمل داخله، مثل تطبيق محادثة أو مساعد برمجة.
+- **العميل (Client):** الموصل داخل المضيف الذي يتحدث مع الخادم عبر MCP.
+- **الخادم (Server):** البرنامج أو الخدمة التي توفر الأدوات والموارد والقوالب.
+- **Elicitation:** يتيح البروتوكول أيضًا للخادم طلب معلومات إضافية من المستخدم عن طريق العميل.
+- **صيغة الرسائل:** تُرمَّز رسائل MCP بصيغة JSON-RPC في جميع وسائل النقل.
+- is-an-mcp-server-an-api-endpoint
+- هل خادم MCP نقطة نهاية API؟
+- **يُوصَل إلى خادم MCP البعيد عبر نقطة نهاية HTTP واحدة، فهو من الناحية التقنية API، لكن عقدها يحدده البروتوكول لا كل مزود على حدة.** أما خادم MCP المحلي فلا يحتاج إلى أي نقطة نهاية على الشبكة. تحدد المواصفة وسيلتي نقل قياسيتين:
+- **stdio:** يشغّل العميل الخادم كعملية فرعية ويتبادلان الرسائل عبر الإدخال والإخراج القياسيين. وهو النمط المعتاد لخادم على الجهاز نفسه.
+- **Streamable HTTP:** كل رسالة طلب HTTP POST إلى نقطة نهاية MCP واحدة، ويصل الرد ككائن JSON أو كتدفق خاص بذلك الطلب.
+- **الاكتشاف والاستدعاء:** يستطيع العميل سؤال الخادم عن إصداراته وقدراته (`server/discover`) وسرد أدواته (`tools/list`) واستدعاء إحداها (`tools/call`).
+- **طلبات عديمة الحالة:** يحمل كل طلب إصدار البروتوكول وقدرات العميل. استخدمت المراجعات السابقة خطوة تهيئة وجلسات، لذا تحقق من المراجعة التي يدعمها العميل والخادم لديك، وراجع [ما الذي تغير في مواصفة MCP](/ar/power-local-llm/mcp-spec-changes-local-ai).
+- عمليًا، ليس الأمر اختيارًا بين MCP واستدعاء الدوال. يصف خادم MCP كل أداة باسم ووصف ومخطط إدخال، ويمرر تطبيق المضيف هذه التعريفات إلى النموذج، عادةً عبر استدعاء الدوال، ثم يرسل الاستدعاء الناتج إلى الخادم. ويضيف MCP حول هذه الخطوة طبقة الاكتشاف ووسيلة نقل موحدة. ولمعرفة كيف يعرّف تطبيق ذكاء اصطناعي و
+- كيف تبدو المهمة نفسها باستخدام API وباستخدام MCP؟
+- **الطلب المرسل إلى نظام العمل هو نفسه في الحالتين، والاختلاف في من يكتب شيفرة الربط وكيف يعرف النموذج بوجود الأداة.** مثال: مساعد يجب أن يستعلم عن حالة طلب شراء.
+- **API مباشرة، الخطوة 1:** تقرأ توثيق API لنظام الطلبات وتعرّف مخطط دالة داخل تطبيقك.
+- **API مباشرة، الخطوة 2:** تنفّذ شيفرتك الطلب وتعالج المصادقة والأخطاء وتعيد النتيجة إلى النموذج. ويكرر التطبيق الثاني هذا العمل.
+- **MCP، الخطوة 1:** يغلّف أحدهم API الطلبات مرة واحدة كأداة داخل خادم MCP لها اسم ووصف ومخطط إدخال.
+- **MCP، الخطوة 2:** يسرد المضيف أدوات الخادم ويمرر تعريفاتها إلى النموذج فيختار إحداها.
+- **MCP، الخطوة 3:** ينبغي أن يحصل المضيف على موافقة المستخدم قبل إرسال الاستدعاء، فينفّذ الخادم طلب API نفسه ويعيد النتيجة.
+- **قابلية الاكتشاف مهمة:** يتيح MCP للعميل أن يسأل الخادم عن قدراته أثناء التشغيل بدلًا من تثبيتها مسبقًا في العميل — وهذا مفيد عندما تتغير مجموعة الأدوات المتاحة أو تتوسع.
+- يكتشف العميل الأدوات أثناء التشغيل
+- REST أو GraphQL أو gRPC أو غيرها
+- مثال موثق: [يصف LM Studio نفسه بأنه مضيف MCP](https://lmstudio.ai/docs/app/mcp) يدعم خوادم MCP المحلية والبعيدة. وينصح توثيقه بعدم تثبيت خوادم MCP من مصادر غير موثوقة أبدًا، لأن بعضها يستطيع تشغيل الشيفرة والوصول إلى الملفات المحلية واستخدام اتصال الشبكة.
+- تنص مواصفة MCP على أنه يجب على المضيف الحصول على موافقة صريحة من المستخدم قبل استدعاء أي أداة، وينبغي اعتبار أوصاف الأدوات غير موثوقة ما لم تأت من خادم موثوق. ولا يستطيع البروتوكول فرض ذلك بنفسه، لذا تحقق من كيفية تطبيق العميل لديك لهذا الشرط.
+- [ما الذي تغير في مواصفة MCP](/ar/power-local-llm/mcp-spec-changes-local-ai) — الطلبات عديمة الحالة والميزات المهملة وأثرها على الذكاء الاصطناعي المحلي.
+- ما الفرق بين MCP وواجهة REST API؟
+- REST API مجموعة نقاط نهاية HTTP خاصة بمزود معين تستدعيها شيفرتك مباشرة. أما MCP فبروتوكول مشترك يكتشف به تطبيق الذكاء الاصطناعي الأدوات ويستدعيها، وكثيرًا ما يستدعي خادم MCP واجهة REST لإنجاز العمل.
+- بالمعنى العام نعم، فهو يستقبل الطلبات ويعيد الردود. والفرق أن صيغة الرسائل وطرق اكتشاف الأدوات واستدعائها محددة في مواصفة MCP. يستخدم الخادم البعيد نقطة نهاية HTTP، بينما يستطيع الخادم المحلي التواصل عبر الإدخال والإخراج القياسيين دون أي نقطة نهاية شبكية.
+- هل MCP أبطأ أو أغلى من الاستدعاء المباشر لـ API؟
+- قد يكون كذلك. يضيف MCP خطوة بروتوكول، ويمرر المضيف أسماء الأدوات وأوصافها ومخططات إدخالها إلى النموذج، مما يشغل جزءًا من السياق والـ tokens. ويزداد الأثر مع زيادة عدد الأدوات المتصلة. أما الاستدعاء الثابت من شيفرتك فلا يحتاج إلى أي قرار من النموذج.
+- [مواصفة Model Context Protocol](https://modelcontextprotocol.io/specification) — الأدوار وميزات الخادم ومبادئ الأمان.
+- [نظرة عامة على البنية](https://modelcontextprotocol.io/docs/learn/architecture) — المضيفون والعملاء والخوادم ووسائل النقل والطلبات عديمة الحالة.
+- [Anthropic: التبرع بـ MCP إلى Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [توثيق LM Studio: MCP](https://lmstudio.ai/docs/app/mcp)
+- MCP와 API 차이: MCP vs API 쉽게 정리한 가이드
+- MCP와 API의 차이는 무엇일까요? MCP는 AI 앱이 도구를 찾고 호출하는 방식을 표준화하고, 실제 작업은 API가 수행합니다. 엔드포인트, 개발 부담, 사용 시점을 비교합니다.
+- #is-an-mcp-server-an-api-endpoint
+- 같은 작업을 API와 MCP로 처리하면 어떻게 다릅니까?
+- 이 아키텍처에는 두 측면이 있습니다. **MCP 서버**는 도구, 데이터 소스, 시스템(파일 시스템, 검색 인덱스, 내부 데이터베이스, 업무용 소프트웨어 등)을 감싸고, 구조화된 표준 스키마를 사용해 그 기능을 노출합니다——이를 통해 클라이언트는 어떤 작업이 가능하고 각 작업이 어떤 입력을 기대하는지 프로그래밍 방식으로 발견할 수 있습니다. **MCP 클라이언트**——보통 AI 애플리케이션이나 에이전트에 내장됨——는 하나의 서버와 전용 연결을 유지하며(호스트는 사용하는 서버마다 클라이언트를 하나씩 만듭니다) 사용 가능한 도구 목록을
+- MCP는 Anthropic이 공개했고, 이후 Linux Foundation 산하 기금인 [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)에 기증되었습니다. 따라서 어떤 업체나 프로젝트도 구현할 수 있는 개방형 표준입니다.
+- **MCP 서버는 도구(모델이 실행할 수 있는 함수), 리소스(사용자나 모델을 위한 컨텍스트와 데이터), 프롬프트(정해진 메시지와 작업 흐름)의 세 가지를 제공할 수 있습니다.** 일반적인 API 설명은 작업 목록을 보여 주지만, MCP는 여기에 더해 데이터와 재사용 가능한 프롬프트를 공개하는 공통 방식도 정의합니다.
+- **호스트:** 채팅 앱이나 코딩 도우미처럼 사용자가 작업하는 AI 애플리케이션입니다.
+- **클라이언트:** 호스트 안에서 서버와 MCP로 통신하는 커넥터입니다.
+- **서버:** 도구, 리소스, 프롬프트를 제공하는 프로그램 또는 서비스입니다.
+- **Elicitation:** 서버가 클라이언트를 통해 사용자에게 추가 정보를 요청할 수도 있습니다.
+- **메시지 형식:** 어떤 전송 방식이든 MCP 메시지는 JSON-RPC로 인코딩됩니다.
+- is-an-mcp-server-an-api-endpoint
+- **원격 MCP 서버는 하나의 HTTP 엔드포인트로 접속하므로 기술적으로는 API입니다. 다만 그 규약은 제공업체마다 정하는 것이 아니라 프로토콜이 정합니다.** 로컬 MCP 서버에는 네트워크 엔드포인트가 아예 필요 없습니다. 사양은 두 가지 표준 전송 방식을 정의합니다.
+- **stdio:** 클라이언트가 서버를 하위 프로세스로 실행하고 표준 입출력으로 메시지를 주고받습니다. 같은 컴퓨터에 있는 서버에서 흔히 쓰는 방식입니다.
+- **Streamable HTTP:** 모든 메시지는 하나의 MCP 엔드포인트로 보내는 HTTP POST이며, 응답은 JSON 객체 또는 해당 요청의 스트림으로 돌아옵니다.
+- **탐색과 호출:** 클라이언트는 서버의 지원 버전과 기능을 조회하고(`server/discover`), 도구 목록을 받아(`tools/list`), 호출할 수 있습니다(`tools/call`).
+- **무상태 요청:** 각 요청이 프로토콜 버전과 클라이언트 기능을 직접 담습니다. 이전 버전은 초기화 핸드셰이크와 세션을 사용했으므로 클라이언트와 서버가 지원하는 버전을 확인하십시오. 자세한 내용은 [MCP 사양의 변경 사항](/ko/power-local-llm/mcp-spec-changes-local-ai)을 참고하십시오.
+- 실제로 MCP와 함수 호출은 양자택일이 아닙니다. MCP 서버는 각 도구를 이름, 설명, 입력 스키마로 기술하고, 호스트 애플리케이션은 보통 함수 호출을 통해 이 정의를 모델에 전달한 뒤 생성된 호출을 서버로 보냅니다. MCP는 이 단계 주위에 탐색 계층과 표준화된 전송 방식을 더합니다. 하나의 AI 애플리케이션이 API를 대상으로 함수를 직접 정의하고 호출하는 방식은 [OpenAI 호환 API와 함수 호출 가이드](/ko/local-llms/local-llm-openai-compatible-api)를 참고하십시오.
+- 같은 작업을 API와 MCP로 처리하면 어떻게 다릅니까?
+- **업무 시스템에 보내는 요청 자체는 두 경우가 같습니다. 달라지는 것은 연결 코드를 누가 작성하는지, 모델이 도구의 존재를 어떻게 아는지입니다.** 예를 들어 도우미가 주문 상태를 조회해야 하는 경우입니다.
+- **직접 API, 1단계:** 주문 시스템의 API 문서를 읽고 애플리케이션 안에 함수 스키마를 정의합니다.
+- **직접 API, 2단계:** 코드가 요청을 실행하고 인증과 오류를 처리한 뒤 결과를 모델에 돌려줍니다. 두 번째 애플리케이션은 이 작업을 반복합니다.
+- **MCP, 1단계:** 누군가가 주문 API를 이름, 설명, 입력 스키마를 갖춘 도구로 MCP 서버에 한 번만 감쌉니다.
+- **MCP, 2단계:** 호스트가 서버의 도구 목록을 받아 정의를 모델에 전달하고, 모델이 하나를 선택합니다.
+- **MCP, 3단계:** 호스트가 호출을 보내기 전에 사용자의 동의를 받아야 하며, 호출을 받으면 서버가 같은 API 요청을 실행하고 결과를 반환합니다.
+- **탐색 가능성이 중요한 경우:** MCP를 사용하면 클라이언트가 실행 중에 서버가 제공하는 기능을 조회할 수 있어 클라이언트에 미리 고정해 둘 필요가 없습니다. 사용 가능한 도구가 바뀌거나 늘어나는 경우에 유용합니다.
+- 문서화된 예로, [LM Studio는 자신을 MCP 호스트로 설명하며](https://lmstudio.ai/docs/app/mcp) 로컬과 원격 MCP 서버를 모두 지원합니다. 해당 문서는 신뢰할 수 없는 출처의 MCP 서버는 절대 설치하지 말라고 안내합니다. 일부 서버는 코드를 실행하고 로컬 파일에 접근하며 네트워크 연결을 사용할 수 있기 때문입니다.
+- MCP 사양에 따르면 호스트는 도구를 실행하기 전에 사용자의 명시적 동의를 받아야 하며, 신뢰할 수 있는 서버에서 온 것이 아니라면 도구 설명을 신뢰하지 않아야 합니다. 프로토콜 자체는 이를 강제할 수 없으므로 사용하는 클라이언트의 구현 방식을 확인하십시오.
+- [MCP 사양의 변경 사항](/ko/power-local-llm/mcp-spec-changes-local-ai) — 무상태 요청, 지원 중단 기능, 로컬 AI 환경에 미치는 영향.
+- MCP와 REST API의 차이는 무엇입니까?
+- REST API는 제공업체별 HTTP 엔드포인트 모음으로, 코드가 직접 호출합니다. MCP는 AI 애플리케이션이 도구를 찾고 호출하는 공통 프로토콜이며, MCP 서버는 실제 작업을 위해 REST API를 호출하는 경우가 많습니다.
+- 넓은 의미에서는 그렇습니다. 요청을 받아 응답을 돌려줍니다. 차이는 메시지 형식과 도구를 찾고 호출하는 방법을 MCP 사양이 정한다는 점입니다. 원격 서버는 HTTP 엔드포인트를 사용하고, 로컬 서버는 네트워크 엔드포인트 없이 표준 입출력으로 통신할 수 있습니다.
+- MCP는 직접 API 호출보다 느리거나 비쌉니까?
+- 그럴 수 있습니다. MCP는 프로토콜 단계가 하나 추가되고, 호스트가 도구의 이름, 설명, 입력 스키마를 모델에 전달하므로 컨텍스트와 토큰을 차지합니다. 연결한 도구가 많을수록 영향이 커집니다. 직접 작성한 코드의 고정된 호출에는 모델의 판단이 전혀 필요 없습니다.
+- [Model Context Protocol 사양](https://modelcontextprotocol.io/specification) — 역할, 서버 기능, 보안 원칙.
+- [아키텍처 개요](https://modelcontextprotocol.io/docs/learn/architecture) — 호스트, 클라이언트, 서버, 전송 방식, 무상태 요청.
+- [Anthropic: Agentic AI Foundation에 MCP 기증](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- [LM Studio 문서: MCP](https://lmstudio.ai/docs/app/mcp)
