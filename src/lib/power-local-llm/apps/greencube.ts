@@ -8,7 +8,8 @@
 // windows-x86_64 only). The /buy page's JSON-LD says softwareVersion "1.0", the updater feed says 0.1.47: the feed is the build users actually receive, so it is recorded.
 // The only public GitHub repository of the greencube-ai organisation is the website (greencube-site); the app itself has no public source -> closed source.
 // Re-verified 2026-11-06: updater feed now version 0.1.49 (pub_date 2026-11-05); installer https://models.greencube.app/downloads/latest/GreenCube-windows-x64-setup.exe is 36,819,648 bytes.
-// Last upstream update: 2026-11-05 (updater feed) -> NOT stale (3-month rule).
+// Re-verified 2026-12-14: version 0.1.54 (2026-12-11), installer 40,903,352 bytes, EUR/USD 19.99.
+// Previous upstream update: 2026-11-05 (updater feed) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -22,7 +23,7 @@ export const app: ToolRecord = {
   worksWith: null,
   engine: 'builtin', // ships its own runtime and downloads Gemma 4 E2B / E4B depending on the hardware tier; the runtime is not named in any public source
   license: 'Closed source',
-  price: 'paid', // EUR 9.99 / USD 9.99 once, no subscription; 15-day full refund (site FAQ, 2026-10-30)
+  price: 'paid', // EUR 19.99 / USD 19.99 once, no subscription; 15-day refund (buy page and terms, 2026-12-14)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true, variesByModel: true }, // 8 GB RAM minimum; works without a graphics card, only slower; image generation needs 12 GB RAM
   stars: null,
   addedDate: '2026-10-30',
@@ -33,7 +34,7 @@ export const app: ToolRecord = {
     web: 'https://greencube.app',
   },
   installEffort: 'installer',
-  installEvidence: 'Windows installer GreenCube-windows-x64-setup.exe (36.8 MB) linked from greencube.app/download; updater feed lists GreenCube_0.1.49_x64-setup.exe; no terminal step; sign-in and a model download of a few GB on first run; checked 2026-11-06',
+  installEvidence: 'Windows installer GreenCube-windows-x64-setup.exe (40.9 MB) linked from greencube.app/download; updater feed lists GreenCube_0.1.54_x64-setup.exe; no terminal step; sign-in and a model download of a few GB on first run; checked 2026-12-14',
   installOn: ['win'],
   tagline: {
     en: 'Paid-once Windows desktop AI that chats, codes, makes images and reads files with Gemma 4 on your own PC, offline after the first download',
@@ -48,16 +49,16 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'greencube-review',
   pqReview: {
-    date: '2026-11-06',
-    version: '0.1.49',
+    date: '2026-12-14',
+    version: '0.1.54',
     versionSourceUrl: 'https://models.greencube.app/updates/latest.json',
   },
   // Comparison attributes from the site, FAQ pages and privacy policy on 2026-10-30; a missing key = not stated there, never false.
   // Not set because the sources say nothing: ollama, customEndpoint, mcp, openaiApi.
   compare: { builtInEngine: true, fileChat: true },
   verdict: 'Best for Windows 10/11 users who want a one-time-purchase, no-subscription AI that runs Gemma 4 on their own PC and works offline after the first download; limited by being Windows-only, closed source, a 0.1.x build and by the maker\'s own admission less capable than the biggest cloud models, and PromptQuorum has not run it.',
-  lastVerifiedDate: '2026-11-06',
-  lastUpstreamUpdate: '2026-11-05', // updater feed pub_date for version 0.1.49, read 2026-11-06
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-12-11', // updater feed pub_date for version 0.1.54, read 2026-12-14
   lastUpstreamUpdateSource: 'https://models.greencube.app/updates/latest.json',
   founderReviewedDate: '2026-11-06', // Hector Gras (founder) read the finished review, called it fair and clear and sent corrections plus a note for the page on 2026-11-06; drives the Founder-reviewed banner + star
   founder: {

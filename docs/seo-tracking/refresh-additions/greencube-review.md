@@ -1,0 +1,153 @@
+
+## 2026-12-14 (vs HEAD)
+- GreenCube is a Windows desktop app that runs Google\'s Gemma 4 models on your own PC for chat, coding, image generation and reading files, sold for a single payment of 19.99 euros instead of a subscription. It is a young product (version 0.1.54, updated on 11 December 2026) from a Spanish company, s
+- GreenCube review: Windows desktop AI sold once for 19.99 euros, running Gemma 4 offline. Requirements, hardware tiers, data flow and open questions.
+- **GreenCube (version 0.1.54, updated 11 December 2026) is a Windows 10 and 11 app that runs Gemma 4 on your own PC and, according to its maker, keeps chats, files and images on the machine.** It is closed source and Windows-only. PromptQuorum has not installed or tested it; every statement here come
+- GreenCube is a Windows desktop AI sold once for 19.99 euros that runs Gemma 4 on your own PC and works offline after the first download.
+- Maintenance: the latest build, 0.1.54, was published on 11 December 2026, so no stale-project warning applies.
+- Models: Gemma 4 E2B or E4B by hardware tier; since version 0.1.54, per the maker, also models matched to 6 to 24 GB graphics cards and your own .gguf files.
+- This review is based on the maker\'s website, installer feed and privacy policy, checked on 30 October 2026, with the founder\'s corrections and a re-check of the update feed on 6 November 2026. PromptQuorum has not installed, tested or benchmarked the app. On 14 December 2026 the price, version and
+- €19.99 (US$19.99), paid once
+- Version reviewed: 0.1.54, published on 11 December 2026 per the maker\'s [update feed](https://models.greencube.app/updates/latest.json). The purchase page\'s structured data said "1.0" when first checked; the founder says that was a mistake and it is now fixed. This review follows the feed because 
+- Without a graphics card it works but is slower. Image generation needs at least 12 GB of RAM. The installer is 40.9 MB; the model download adds a few gigabytes. The Sprout row follows the founder\'s correction; the other rows follow the website.
+- **Email, files and drafts.** Since version 0.1.52, per the maker: questions about Gmail, iCloud, Yahoo and other IMAP mail (with an app password), drafted replies and WhatsApp messages, inbox tidying and finding files by their content. Outlook and Microsoft 365 are not supported.
+- **Since the email features, more can leave the PC when you use them.** Per the maker, the app talks to your mail provider and, if you connect Google, to Google, while the Online option sends search terms to search engines and public information services. The privacy policy (effective 2 December 2026
+- **Runtime and models.** No public source checked names the inference engine, and how well other models or your own .gguf files work was not checked.
+- **Version and age.** The app is still on a 0.1.x version number; the maker publishes a changelog.
+- [GreenCube update feed](https://models.greencube.app/updates/latest.json) — version 0.1.54, published 11 December 2026.
+- [GreenCube privacy policy](https://legal.greencube.app/privacy) — data handling and legal basis, effective 2 December 2026.
+- [GreenCube changelog](https://blog.greencube.app/blog/changelog) — versions 0.1.52 to 0.1.54, checked 14 December 2026.
+- GreenCube review: a Windows desktop AI sold once for 19.99 euros that runs Gemma 4 offline. Requirements, hardware tiers, data flow and what the sources leave unconfirmed.
+- GreenCube ist eine Windows-Desktop-App, die Googles Gemma-4-Modelle auf Ihrem eigenen PC für Chat, Programmierung, Bildgenerierung und das Lesen von Dateien ausführt – verkauft für eine einmalige Zahlung von 19,99 Euro statt im Abo. Das Produkt ist jung (Version 0.1.54, aktualisiert am 11. Dezember 
+- GreenCube-Rezension: Windows-KI für einmalig 19,99 Euro, die Gemma 4 offline ausführt. Anforderungen, Hardwarestufen, Datenfluss und offene Fragen.
+- **GreenCube (Version 0.1.54, aktualisiert am 11. Dezember 2026) ist eine App für Windows 10 und 11, die Gemma 4 auf Ihrem eigenen PC ausführt und laut Entwickler Chats, Dateien und Bilder auf dem Rechner behält.** Sie ist nicht quelloffen und nur für Windows erhältlich. PromptQuorum hat sie weder in
+- GreenCube ist eine Windows-Desktop-KI für einmalig 19,99 Euro, die Gemma 4 auf Ihrem eigenen PC ausführt und nach dem ersten Download offline funktioniert.
+- Pflege: Der neueste Build, 0.1.54, wurde am 11. Dezember 2026 veröffentlicht; ein Warnhinweis für veraltete Projekte entfällt daher.
+- Modelle: Gemma 4 E2B oder E4B je nach Hardwarestufe; seit Version 0.1.54 laut Entwickler auch passende Modelle für Grafikkarten von 6 bis 24 GB sowie eigene .gguf-Dateien.
+- Diese Rezension basiert auf der Website des Entwicklers, dem Installer-Feed und der Datenschutzerklärung, geprüft am 30. Oktober 2026, ergänzt um die Korrekturen des Gründers und eine erneute Prüfung des Feeds am 6. November 2026. PromptQuorum hat die App weder installiert noch getestet oder einem B
+- 19,99 € (19,99 US-$), einmalig bezahlt
+- Geprüfte Version: 0.1.54, laut [Update-Feed](https://models.greencube.app/updates/latest.json) des Entwicklers am 11. Dezember 2026 veröffentlicht. Die strukturierten Daten der Kaufseite nannten bei der ersten Prüfung „1.0“; laut Gründer war das ein Fehler und ist inzwischen behoben. Diese Rezension
+- Ohne Grafikkarte funktioniert die App, ist aber langsamer. Die Bildgenerierung braucht mindestens 12 GB RAM. Der Installer ist 40,9 MB groß; der Modell-Download kommt mit einigen Gigabyte hinzu. Die Sprout-Zeile folgt der Korrektur des Gründers; die übrigen Zeilen folgen der Website.
+- **E-Mail, Dateien und Entwürfe.** Seit Version 0.1.52 laut Entwickler: Fragen zu Gmail, iCloud, Yahoo und anderen IMAP-Postfächern (mit App-Passwort), vorbereitete Antworten und WhatsApp-Nachrichten, Aufräumen des Posteingangs und Dateisuche nach Inhalt. Outlook und Microsoft 365 werden nicht unters
+- **Mit den E-Mail-Funktionen kann bei Nutzung mehr den PC verlassen.** Laut Entwickler spricht die App mit Ihrem E-Mail-Anbieter und, wenn Sie Google verbinden, mit Google; die Option „Online“ sendet Suchbegriffe an Suchmaschinen und öffentliche Informationsdienste. Die Datenschutzerklärung (gültig a
+- **Laufzeit und Modelle.** Keine der geprüften öffentlichen Quellen nennt die Inferenz-Engine, und wie gut andere Modelle oder eigene .gguf-Dateien funktionieren, wurde nicht geprüft.
+- **Version und Alter.** Die App trägt weiterhin eine Versionsnummer 0.1.x; der Entwickler veröffentlicht ein Änderungsprotokoll.
+- [GreenCube-Update-Feed](https://models.greencube.app/updates/latest.json) — Version 0.1.54, veröffentlicht am 11. Dezember 2026.
+- [Datenschutzerklärung von GreenCube](https://legal.greencube.app/privacy) — Datenverarbeitung und Rechtsgrundlage, gültig ab 2. Dezember 2026.
+- [Änderungsprotokoll von GreenCube](https://blog.greencube.app/blog/changelog) — Versionen 0.1.52 bis 0.1.54, geprüft am 14. Dezember 2026.
+- GreenCube es una app de escritorio para Windows que ejecuta los modelos Gemma 4 de Google en tu propio PC para chatear, programar, generar imágenes y leer archivos, y se vende por un único pago de 19.99 euros en lugar de una suscripción. Es un producto joven (versión 0.1.54, actualizada el 11 de dic
+- Reseña de GreenCube: IA de escritorio para Windows de pago único (19.99 euros) que ejecuta Gemma 4 sin conexión. Requisitos, niveles, datos y dudas.
+- **GreenCube (versión 0.1.54, actualizada el 11 de diciembre de 2026) es una app para Windows 10 y 11 que ejecuta Gemma 4 en tu propio PC y, según su desarrollador, mantiene los chats, los archivos y las imágenes en el equipo.** Es de código cerrado y solo para Windows. PromptQuorum no la ha instalad
+- GreenCube es una IA de escritorio para Windows que se vende una sola vez por 19.99 euros, ejecuta Gemma 4 en tu propio PC y funciona sin conexión tras la primera descarga.
+- Mantenimiento: la última compilación, la 0.1.54, se publicó el 11 de diciembre de 2026, así que no se aplica ningún aviso de proyecto obsoleto.
+- Modelos: Gemma 4 E2B o E4B según el nivel de hardware; desde la versión 0.1.54, según el desarrollador, también modelos ajustados a tarjetas gráficas de 6 a 24 GB y tus propios archivos .gguf.
+- Esta reseña se basa en la web del desarrollador, su canal de actualizaciones del instalador y su política de privacidad, consultados el 30 de octubre de 2026, con las correcciones del fundador y una nueva consulta del canal el 6 de noviembre de 2026. PromptQuorum no ha instalado, probado ni medido l
+- €19.99 (US$19.99), pago único
+- Versión revisada: 0.1.54, publicada el 11 de diciembre de 2026 según el [canal de actualizaciones](https://models.greencube.app/updates/latest.json) del desarrollador. Los datos estructurados de la página de compra indicaban «1.0» en la primera revisión; según el fundador fue un error y ya está corr
+- Sin tarjeta gráfica funciona, pero más despacio. La generación de imágenes requiere al menos 12 GB de RAM. El instalador pesa 40.9 MB; la descarga del modelo añade unos pocos gigabytes. La fila Sprout sigue la corrección del fundador; las demás filas siguen la web.
+- **Correo, archivos y borradores.** Desde la versión 0.1.52, según el desarrollador: preguntas sobre Gmail, iCloud, Yahoo y otros correos IMAP (con contraseña de aplicación), respuestas y mensajes de WhatsApp preparados, orden de la bandeja de entrada y búsqueda de archivos por su contenido. Outlook 
+- **Con las funciones de correo, puede salir más información del PC cuando las usas.** Según el desarrollador, la app se comunica con tu proveedor de correo y, si conectas Google, con Google; la opción Online envía términos de búsqueda a buscadores y servicios públicos de información. La política de p
+- **Motor y modelos.** Ninguna de las fuentes públicas consultadas nombra el motor de inferencia, y no se ha comprobado cómo funcionan otros modelos o tus archivos .gguf.
+- **Versión y antigüedad.** La app sigue en una versión 0.1.x; el desarrollador publica un registro de cambios.
+- [Canal de actualizaciones de GreenCube](https://models.greencube.app/updates/latest.json) — versión 0.1.54, publicada el 11 de diciembre de 2026.
+- [Política de privacidad de GreenCube](https://legal.greencube.app/privacy) — tratamiento de datos y base jurídica, vigente desde el 2 de diciembre de 2026.
+- [Registro de cambios de GreenCube](https://blog.greencube.app/blog/changelog) — versiones 0.1.52 a 0.1.54, consultado el 14 de diciembre de 2026.
+- GreenCube est une application de bureau Windows qui exécute les modèles Gemma 4 de Google sur votre propre PC pour discuter, programmer, générer des images et lire des fichiers, vendue pour un paiement unique de 19,99 euros au lieu d\'un abonnement. C\'est un produit récent (version 0.1.54, mise à j
+- Test de GreenCube : IA de bureau Windows vendue 19,99 euros en une fois, avec Gemma 4 hors ligne. Configuration, niveaux matériels, données et limites.
+- **GreenCube (version 0.1.54, mise à jour le 11 décembre 2026) est une application pour Windows 10 et 11 qui exécute Gemma 4 sur votre propre PC et, selon son éditeur, garde conversations, fichiers et images sur la machine.** Elle est à code fermé et réservée à Windows. PromptQuorum ne l\'a ni instal
+- GreenCube est une IA de bureau Windows vendue 19,99 euros en une fois, qui exécute Gemma 4 sur votre propre PC et fonctionne hors ligne après le premier téléchargement.
+- Maintenance : la dernière version, 0.1.54, a été publiée le 11 décembre 2026 ; aucun avertissement de projet abandonné ne s\'applique donc.
+- Modèles : Gemma 4 E2B ou E4B selon le niveau matériel ; depuis la version 0.1.54, selon l\'éditeur, aussi des modèles adaptés aux cartes graphiques de 6 à 24 Go et vos propres fichiers .gguf.
+- Ce test repose sur le site de l\'éditeur, son flux d\'installation et sa politique de confidentialité, consultés le 30 octobre 2026, complétés par les corrections du fondateur et une nouvelle vérification du flux le 6 novembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'application. 
+- 19,99 € (19,99 $US), payé une seule fois
+- Version testée : 0.1.54, publiée le 11 décembre 2026 d\'après le [flux de mises à jour](https://models.greencube.app/updates/latest.json) de l\'éditeur. Les données structurées de la page d\'achat indiquaient « 1.0 » lors de la première vérification ; selon le fondateur, c\'était une erreur, désorma
+- Sans carte graphique, l\'application fonctionne mais plus lentement. La génération d\'images exige au moins 12 Go de RAM. L\'installateur pèse 40,9 Mo ; le téléchargement du modèle ajoute quelques gigaoctets. La ligne Sprout suit la correction du fondateur ; les autres lignes suivent le site.
+- **E-mails, fichiers et brouillons.** Depuis la version 0.1.52, selon l\'éditeur : questions sur Gmail, iCloud, Yahoo et d\'autres messageries IMAP (avec un mot de passe d\'application), réponses et messages WhatsApp préparés, rangement de la boîte de réception et recherche de fichiers d\'après leur 
+- **Avec les fonctions e-mail, davantage de données peuvent quitter le PC quand vous les utilisez.** Selon l\'éditeur, l\'application communique avec votre fournisseur de messagerie et, si vous connectez Google, avec Google ; l\'option En ligne envoie des termes de recherche à des moteurs et à des ser
+- **Moteur et modèles.** Aucune des sources publiques consultées ne nomme le moteur d\'inférence, et le fonctionnement d\'autres modèles ou de vos fichiers .gguf n\'a pas été vérifié.
+- **Version et ancienneté.** L\'application reste en version 0.1.x ; l\'éditeur publie un journal des modifications.
+- [Flux de mises à jour de GreenCube](https://models.greencube.app/updates/latest.json) — version 0.1.54, publiée le 11 décembre 2026.
+- [Politique de confidentialité de GreenCube](https://legal.greencube.app/privacy) — traitement des données et base juridique, en vigueur depuis le 2 décembre 2026.
+- [Journal des modifications de GreenCube](https://blog.greencube.app/blog/changelog) — versions 0.1.52 à 0.1.54, consulté le 14 décembre 2026.
+- GreenCubeは、GoogleのGemma 4モデルを自分のPC上で動かし、チャット、コーディング、画像生成、ファイルの読み取りに使えるWindowsデスクトップアプリで、サブスクリプションではなく19.99ユーロの1回払いで販売されています。バージョン0.1.54（2026年12月11日更新）のできて間もない製品でスペインの企業が手がけているため、このレビューは2026年10月30日に確認し、2026年11月6日に創業者の訂正とフィードの再確認を反映した公式サイト、インストーラーの更新フィード、プライバシーポリシーの記載の範囲にとどめています。2026年12月14日に、価格、バージョン、
+- GreenCubeレビュー：19.99ユーロの買い切りでGemma 4をオフライン実行するWindows向けAI。動作要件、ハードウェア区分、データの流れ、未確認事項を整理。
+- **GreenCube（バージョン0.1.54、2026年12月11日更新）は、Gemma 4を自分のPC上で動かすWindows 10・11向けアプリで、開発者によれば、チャット、ファイル、画像はPC内にとどまります。** クローズドソースでWindows専用です。PromptQuorumはインストールも検証も行っておらず、ここでの記述はすべて開発者の公式サイト、インストーラーの更新フィード、プライバシーポリシーに基づきます。
+- GreenCubeは19.99ユーロの1回払いで販売されるWindows向けデスクトップAIで、Gemma 4を自分のPC上で動かし、最初のダウンロード後はオフラインで使えます。
+- メンテナンス：最新ビルドの0.1.54は2026年12月11日に公開されており、放置プロジェクトの警告は該当しません。
+- モデル：ハードウェア区分に応じたGemma 4 E2BまたはE4B。開発者によれば、バージョン0.1.54からは6〜24GBのグラフィックスカード向けのモデルや、手持ちの.ggufファイルも使えます。
+- このレビューは、2026年10月30日に確認し、2026年11月6日に創業者の訂正とフィードの再確認を反映した開発者の公式サイト、更新フィード、プライバシーポリシーに基づきます。PromptQuorumはこのアプリをインストール・検証・ベンチマークしていません。2026年12月14日に、価格、バージョン、プライバシーポリシーを開発者の変更履歴とあわせて再確認しました。
+- 確認したバージョン：0.1.54。開発者の[更新フィード](https://models.greencube.app/updates/latest.json)によれば2026年12月11日公開です。購入ページの構造化データは最初の確認時に「1.0」となっていましたが、創業者によればこれは誤りで、すでに修正されています。このレビューは、ユーザーが受け取るビルドを示すフィードに従っています。開発者のGitHub組織で公開されているリポジトリは、アプリではなくWebサイトだけです。
+- グラフィックスカードがなくても動作しますが、速度は遅くなります。画像生成には12GB以上のRAMが必要です。インストーラーは40.9MBで、モデルのダウンロードに数GBが加わります。 Sproutの行は創業者による訂正に基づき、そのほかの行は公式サイトに基づきます。
+- **メール、ファイル、下書き。** 開発者によれば、バージョン0.1.52から、Gmail、iCloud、Yahooなどのメール（IMAP、アプリパスワード使用）についての質問、返信やWhatsAppメッセージの下書き、受信トレイの整理、内容によるファイル検索ができます。OutlookとMicrosoft 365には対応していません。
+- **メール機能を使うと、PCの外に出る情報が増えることがあります。** 開発者によれば、アプリはメール事業者と通信し、Googleを接続した場合はGoogleとも通信します。オンライン機能は検索語を検索エンジンや公開情報サービスに送ります。プライバシーポリシー（2026年12月2日施行）には、Cookieを使わないサイト訪問の記録と、Google広告経由の購入者について広告クリックID、購入日時、価格をGoogle Adsに送ることも記載されています。
+- **実行エンジンとモデル。** 確認した公開情報に推論エンジンの名称はなく、ほかのモデルや手持ちの.ggufファイルがどの程度動作するかは確認していません。
+- **バージョンと経過期間。** アプリはまだ0.1.x系のバージョン番号です。開発者は変更履歴を公開しています。
+- [GreenCube更新フィード](https://models.greencube.app/updates/latest.json) — バージョン0.1.54、2026年12月11日公開。
+- [GreenCubeのプライバシーポリシー](https://legal.greencube.app/privacy) — データの扱いと法的根拠（施行日：2026年12月2日）。
+- [GreenCubeの変更履歴](https://blog.greencube.app/blog/changelog) — バージョン0.1.52〜0.1.54（2026年12月14日確認）。
+- O GreenCube é um app para Windows que executa os modelos Gemma 4 do Google no seu próprio PC para conversar, programar, gerar imagens e ler arquivos, vendido por um único pagamento de 19,99 euros em vez de uma assinatura. É um produto jovem (versão 0.1.54, atualizada em 11 de dezembro de 2026) de um
+- Análise do GreenCube: IA para Windows vendida uma vez por 19,99 euros, com Gemma 4 offline. Requisitos, níveis de hardware, dados e dúvidas em aberto.
+- **O GreenCube (versão 0.1.54, atualizada em 11 de dezembro de 2026) é um app para Windows 10 e 11 que executa o Gemma 4 no seu próprio PC e, segundo o desenvolvedor, mantém conversas, arquivos e imagens na máquina.** É de código fechado e só para Windows. O PromptQuorum não o instalou nem o testou; 
+- O GreenCube é uma IA para desktop Windows vendida uma vez por 19,99 euros, que executa o Gemma 4 no seu próprio PC e funciona offline depois do primeiro download.
+- Manutenção: a versão mais recente, 0.1.54, foi publicada em 11 de dezembro de 2026, então nenhum aviso de projeto abandonado se aplica.
+- Modelos: Gemma 4 E2B ou E4B conforme o nível de hardware; desde a versão 0.1.54, segundo o desenvolvedor, também modelos ajustados a placas de vídeo de 6 a 24 GB e seus próprios arquivos .gguf.
+- Esta análise se baseia no site do desenvolvedor, no feed do instalador e na política de privacidade, consultados em 30 de outubro de 2026, com as correções do fundador e nova verificação do feed em 6 de novembro de 2026. O PromptQuorum não instalou, testou nem mediu o app. Em 14 de dezembro de 2026,
+- € 19,99 (US$ 19,99), pagos uma só vez
+- Versão analisada: 0.1.54, publicada em 11 de dezembro de 2026 segundo o [feed de atualizações](https://models.greencube.app/updates/latest.json) do desenvolvedor. Os dados estruturados da página de compra diziam «1.0» na primeira verificação; segundo o fundador, foi um erro e já foi corrigido. Esta 
+- Sem placa de vídeo ele funciona, mas é mais lento. A geração de imagens exige pelo menos 12 GB de RAM. O instalador tem 40.9 MB; o download do modelo soma alguns gigabytes. A linha Sprout segue a correção do fundador; as demais linhas seguem o site.
+- **E-mail, arquivos e rascunhos.** Desde a versão 0.1.52, segundo o desenvolvedor: perguntas sobre Gmail, iCloud, Yahoo e outros e-mails IMAP (com senha de app), respostas e mensagens de WhatsApp preparadas, organização da caixa de entrada e busca de arquivos pelo conteúdo. Outlook e Microsoft 365 nã
+- **Com os recursos de e-mail, mais dados podem sair do PC quando você os usa.** Segundo o desenvolvedor, o app se comunica com seu provedor de e-mail e, se você conectar o Google, com o Google; a opção Online envia termos de busca a buscadores e serviços públicos de informação. A política de privacid
+- **Motor e modelos.** Nenhuma das fontes públicas consultadas nomeia o motor de inferência, e não se verificou como outros modelos ou seus arquivos .gguf funcionam.
+- **Versão e idade.** O app ainda está na versão 0.1.x; o desenvolvedor publica um changelog.
+- [Feed de atualizações do GreenCube](https://models.greencube.app/updates/latest.json) — versão 0.1.54, publicada em 11 de dezembro de 2026.
+- [Política de privacidade do GreenCube](https://legal.greencube.app/privacy) — tratamento de dados e base legal, em vigor desde 2 de dezembro de 2026.
+- [Changelog do GreenCube](https://blog.greencube.app/blog/changelog) — versões 0.1.52 a 0.1.54, consultado em 14 de dezembro de 2026.
+- GreenCube تطبيق سطح مكتب لـ Windows يشغّل نماذج Gemma 4 من Google على جهازك الشخصي للدردشة والبرمجة وتوليد الصور وقراءة الملفات، ويُباع بدفعة واحدة قدرها 19.99 يورو بدلًا من اشتراك. هو منتج حديث (الإصدار 0.1.54، حُدّث في 11 ديسمبر 2026) من شركة إسبانية، لذلك تقتصر هذه المراجعة على ما يذكره موقعه وخل
+- مراجعة GreenCube: ذكاء اصطناعي لـ Windows يُباع مرة واحدة بـ 19.99 يورو ويشغّل Gemma 4 دون إنترنت. المتطلبات والعتاد وتدفق البيانات وما لم يُتحقق منه.
+- **GreenCube (الإصدار 0.1.54، حُدّث في 11 ديسمبر 2026) تطبيق لنظامي Windows 10 و11 يشغّل Gemma 4 على جهازك، وتبقى المحادثات والملفات والصور على الجهاز بحسب مطوّره.** وهو مغلق المصدر ويعمل على Windows فقط. لم يثبّته PromptQuorum ولم يختبره؛ وكل ما يرد هنا مصدره موقع المطوّر وخلاصة التحديثات في المثبّت
+- GreenCube ذكاء اصطناعي لسطح مكتب Windows يُباع مرة واحدة بـ 19.99 يورو ويشغّل Gemma 4 على جهازك، ويعمل دون إنترنت بعد التنزيل الأول.
+- الصيانة: صدر أحدث إصدار، 0.1.54، في 11 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- النماذج: Gemma 4 E2B أو E4B بحسب مستوى العتاد؛ ومنذ الإصدار 0.1.54، بحسب المطوّر، نماذج تناسب بطاقات الرسوميات من 6 إلى 24 GB وملفات .gguf الخاصة بك أيضًا.
+- تستند هذه المراجعة إلى موقع المطوّر وخلاصة التحديثات في المثبّت وسياسة الخصوصية، بحسب الاطلاع عليها في 30 أكتوبر 2026، مع تصحيحات المؤسس وإعادة فحص خلاصة التحديثات في 6 نوفمبر 2026. لم يثبّت PromptQuorum التطبيق ولم يختبره أو يقِس أداءه. وفي 14 ديسمبر 2026 أُعيد التحقق من السعر والإصدار وسياسة الخصو
+- 19.99 € (19.99 US$)، تُدفع مرة واحدة
+- الإصدار المراجَع: 0.1.54، صدر في 11 ديسمبر 2026 بحسب [خلاصة التحديثات](https://models.greencube.app/updates/latest.json) لدى المطوّر. كانت البيانات المنظمة في صفحة الشراء تذكر الرقم «1.0» عند الفحص الأول؛ ويقول المؤسس إن ذلك كان خطأً وقد جرى إصلاحه. وتتبع هذه المراجعة الخلاصة لأنها تصف النسخة التي ي
+- يعمل دون بطاقة رسوميات لكن ببطء أكبر. يتطلب توليد الصور 12 GB على الأقل من RAM. حجم المثبّت 40.9 MB، ويضيف تنزيل النموذج بضعة غيغابايت. يتبع صف Sprout تصحيح المؤسس، وتتبع الصفوف الأخرى الموقع.
+- **البريد والملفات والمسودات.** منذ الإصدار 0.1.52، بحسب المطوّر: أسئلة عن Gmail وiCloud وYahoo وغيرها من بريد IMAP (بكلمة مرور خاصة بالتطبيق)، وإعداد ردود ورسائل WhatsApp، وترتيب صندوق الوارد، والعثور على الملفات بحسب محتواها. لا يدعم Outlook ولا Microsoft 365.
+- **مع ميزات البريد قد يخرج من الجهاز قدر أكبر من البيانات عند استخدامها.** بحسب المطوّر، يتواصل التطبيق مع مزوّد بريدك، ومع Google إذا ربطت حسابك، ويرسل خيار «Online» عبارات البحث إلى محركات بحث وخدمات معلومات عامة. وتذكر سياسة الخصوصية (السارية من 2 ديسمبر 2026) أيضًا تسجيل زيارات الموقع دون ملفات ت
+- **محرك التشغيل والنماذج.** لا يذكر أي من المصادر العلنية المراجَعة محرك الاستدلال، ولم يُتحقق من أداء النماذج الأخرى أو ملفات .gguf الخاصة بك.
+- **الإصدار والعمر.** لا يزال رقم إصدار التطبيق 0.1.x، وينشر المطوّر سجلًا للتغييرات.
+- [خلاصة تحديثات GreenCube](https://models.greencube.app/updates/latest.json) — الإصدار 0.1.54، صدر في 11 ديسمبر 2026.
+- [سياسة خصوصية GreenCube](https://legal.greencube.app/privacy) — معالجة البيانات والأساس القانوني، سارية من 2 ديسمبر 2026.
+- [سجل تغييرات GreenCube](https://blog.greencube.app/blog/changelog) — الإصدارات من 0.1.52 إلى 0.1.54، بحسب الاطلاع في 14 ديسمبر 2026.
+- GreenCube 是一款 Windows 桌面应用，在你自己的电脑上运行 Google 的 Gemma 4 模型，用于聊天、编程、图像生成和读取文件，不按订阅收费，只需一次性支付 19.99 欧元。它是一款很新的产品（0.1.54 版，2026 年 12 月 11 日更新），出自一家西班牙公司，因此本评测只依据其官网、安装程序更新源和隐私政策的说法（2026 年 10 月 30 日查阅，并于 2026 年 11 月 6 日纳入创始人的更正、重新核对更新源）。价格、版本、隐私政策以及开发者的更新日志已于 2026 年 12 月 14 日再次核对。
+- GreenCube 评测：一次付费 19.99 欧元的 Windows 桌面 AI，离线运行 Gemma 4。系统要求、硬件档位、数据流向及未经证实的问题。
+- **GreenCube（0.1.54 版，2026 年 12 月 11 日更新）是一款适用于 Windows 10 和 11 的应用，在你自己的电脑上运行 Gemma 4，据开发者称，聊天、文件和图像都保留在本机。** 它是闭源应用，仅支持 Windows。PromptQuorum 没有安装或测试过它；这里的每项陈述都来自开发者的官网、安装程序更新源和隐私政策。
+- GreenCube 是一款一次性付费 19.99 欧元的 Windows 桌面 AI，在你自己的电脑上运行 Gemma 4，首次下载后即可离线使用。
+- 维护：最新版本 0.1.54 于 2026 年 12 月 11 日发布，因此不适用项目停更警告。
+- 模型：按硬件档位使用 Gemma 4 E2B 或 E4B；据开发者称，自 0.1.54 版起还提供适配 6 至 24 GB 显卡的模型，也可使用你自己的 .gguf 文件。
+- 本评测依据 2026 年 10 月 30 日查阅，并于 2026 年 11 月 6 日纳入创始人的更正、重新核对更新源的开发者官网、安装程序更新源和隐私政策。PromptQuorum 没有安装、测试或对该应用做基准测试。价格、版本、隐私政策以及开发者的更新日志已于 2026 年 12 月 14 日再次核对。
+- 评测版本：0.1.54，据开发者的[更新源](https://models.greencube.app/updates/latest.json)于 2026 年 12 月 11 日发布。购买页面的结构化数据在首次查阅时写的是“1.0”；创始人表示这是一个错误，现已修正。本评测以更新源为准，因为它描述的是用户实际收到的版本。开发者 GitHub 组织唯一的公开仓库是网站，不是应用。
+- 没有显卡也能运行，但速度较慢。图像生成至少需要 12 GB 内存。安装程序为 40.9 MB；模型下载还要再增加几 GB。 Sprout 一行依据创始人的更正，其余各行依据官网。
+- **邮件、文件与草稿。** 据开发者称，自 0.1.52 版起：可就 Gmail、iCloud、Yahoo 及其他 IMAP 邮箱（使用应用专用密码）提问，起草回复和 WhatsApp 消息，整理收件箱，并按内容查找文件。不支持 Outlook 和 Microsoft 365。
+- **使用邮件功能时，可能有更多数据离开电脑。** 据开发者称，应用会与你的邮件服务商通信，连接 Google 后也会与 Google 通信；“在线”选项会把搜索词发送给搜索引擎和公共信息服务。隐私政策（2026 年 12 月 2 日生效）还说明网站以无 Cookie 方式记录访问，并对通过 Google 广告到访的购买者，把广告点击 ID、购买时间和价格发送给 Google Ads。
+- **运行时与模型。** 所查阅的公开资料未说明推理引擎，其他模型或你自己的 .gguf 文件运行效果如何也未经核实。
+- **版本与年限。** 应用的版本号仍为 0.1.x；开发者发布了更新日志。
+- [GreenCube 更新源](https://models.greencube.app/updates/latest.json) — 0.1.54 版，2026 年 12 月 11 日发布。
+- [GreenCube 隐私政策](https://legal.greencube.app/privacy) — 数据处理和法律依据，2026 年 12 月 2 日生效。
+- [GreenCube 更新日志](https://blog.greencube.app/blog/changelog) — 0.1.52 至 0.1.54 版，2026 年 12 月 14 日查阅。
+- GreenCube는 Google의 Gemma 4 모델을 내 PC에서 실행해 채팅, 코딩, 이미지 생성, 파일 읽기를 할 수 있는 Windows 데스크톱 앱으로, 구독 대신 19.99유로를 한 번 결제하는 방식으로 판매됩니다. 버전 0.1.54(2026년 12월 11일 업데이트)의 신생 제품이며 스페인 회사가 만들었으므로, 이 리뷰는 2026년 10월 30일에 확인하고 2026년 11월 6일에 창업자의 정정과 피드 재확인을 반영한 웹사이트, 설치 프로그램 피드, 개인정보 처리방침의 내용으로 한정합니다. 2026년 12월 14일에 가격
+- GreenCube 리뷰: 19.99유로 1회 결제 Windows 데스크톱 AI로, Gemma 4를 오프라인에서 실행합니다. 요구 사항, 하드웨어 등급, 데이터 흐름, 미확인 사항을 정리했습니다.
+- **GreenCube(버전 0.1.54, 2026년 12월 11일 업데이트)는 Gemma 4를 내 PC에서 실행하는 Windows 10·11용 앱이며, 개발자에 따르면 채팅, 파일, 이미지를 PC 안에 보관합니다.** 클로즈드 소스이고 Windows 전용입니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았으며, 여기 적힌 모든 내용은 개발자의 웹사이트, 설치 프로그램 피드, 개인정보 처리방침에서 가져왔습니다.
+- GreenCube는 19.99유로를 한 번 결제하는 Windows 데스크톱 AI로, Gemma 4를 내 PC에서 실행하며 처음 다운로드한 뒤에는 오프라인으로 작동합니다.
+- 유지보수: 최신 빌드 0.1.54은 2026년 12월 11일에 공개되었으므로 방치 프로젝트 경고는 해당하지 않습니다.
+- 모델: 하드웨어 등급에 따라 Gemma 4 E2B 또는 E4B. 개발자에 따르면 0.1.54 버전부터는 6~24GB 그래픽 카드에 맞춘 모델과 직접 가진 .gguf 파일도 사용할 수 있습니다.
+- 이 리뷰는 2026년 10월 30일에 확인하고 2026년 11월 6일에 창업자의 정정과 피드 재확인을 반영한 개발자의 웹사이트, 설치 프로그램 피드, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 이 앱을 설치, 테스트, 벤치마크하지 않았습니다. 2026년 12월 14일에 가격, 버전, 개인정보 처리방침을 개발자의 변경 이력과 함께 다시 확인했습니다.
+- 확인한 버전: 0.1.54, 개발자의 [업데이트 피드](https://models.greencube.app/updates/latest.json)에 따르면 2026년 12월 11일에 공개되었습니다. 구매 페이지의 구조화 데이터에는 처음 확인했을 때 "1.0"으로 되어 있었으나, 창업자는 이것이 실수였으며 현재는 수정되었다고 밝혔습니다. 이 리뷰는 사용자가 실제로 받는 빌드를 설명하는 피드를 따릅니다. 개발자의 GitHub 조직에서 공개된 저장소는 웹사이트용 하나뿐이며 앱의 저장소는 아닙니다.
+- 그래픽 카드가 없어도 작동하지만 더 느립니다. 이미지 생성에는 RAM이 최소 12GB 필요합니다. 설치 프로그램은 40.9MB이며, 모델 다운로드가 수 기가바이트 더해집니다. Sprout 행은 창업자의 정정을 따르고, 나머지 행은 웹사이트를 따릅니다.
+- **이메일, 파일, 초안.** 개발자에 따르면 0.1.52 버전부터 Gmail, iCloud, Yahoo 및 기타 IMAP 메일(앱 비밀번호 사용)에 관한 질문, 답장과 WhatsApp 메시지 초안, 받은편지함 정리, 내용으로 파일 찾기가 가능합니다. Outlook과 Microsoft 365는 지원하지 않습니다.
+- **이메일 기능을 사용하면 PC 밖으로 나가는 정보가 늘 수 있습니다.** 개발자에 따르면 앱은 메일 제공업체와 통신하고, Google을 연결하면 Google과도 통신합니다. 온라인 옵션은 검색어를 검색 엔진과 공개 정보 서비스로 보냅니다. 개인정보 처리방침(2026년 12월 2일 시행)에는 쿠키 없는 웹사이트 방문 기록과, Google 광고를 통해 온 구매자의 광고 클릭 ID, 구매 시각, 가격을 Google Ads에 전달한다는 내용도 있습니다.
+- **런타임과 모델.** 확인한 공개 자료에는 추론 엔진 이름이 없으며, 다른 모델이나 직접 가진 .gguf 파일이 얼마나 잘 작동하는지는 확인하지 않았습니다.
+- **버전과 연혁.** 앱의 버전 번호는 아직 0.1.x입니다. 개발자는 변경 이력을 공개합니다.
+- [GreenCube 업데이트 피드](https://models.greencube.app/updates/latest.json) — 버전 0.1.54, 2026년 12월 11일 공개.
+- [GreenCube 개인정보 처리방침](https://legal.greencube.app/privacy) — 데이터 처리와 법적 근거, 2026년 12월 2일 시행.
+- [GreenCube 변경 이력](https://blog.greencube.app/blog/changelog) — 0.1.52~0.1.54 버전, 2026년 12월 14일 확인.

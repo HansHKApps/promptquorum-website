@@ -13,16 +13,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-en.webp',
     title: 'GreenCube Review: One-Time-Purchase Offline AI for Windows',
     seoTitle: 'GreenCube Review: One-Time-Purchase Offline AI for Windows',
     intro:
-      'GreenCube is a Windows desktop app that runs Google\'s Gemma 4 models on your own PC for chat, coding, image generation and reading files, sold for a single payment of 9.99 euros instead of a subscription. It is a young product (version 0.1.49, updated on 5 November 2026) from a Spanish company, so this review sticks to what its website, installer feed and privacy policy say, as checked on 30 October 2026, with the founder\'s corrections and a re-check of the update feed on 6 November 2026.',
+      'GreenCube is a Windows desktop app that runs Google\'s Gemma 4 models on your own PC for chat, coding, image generation and reading files, sold for a single payment of 19.99 euros instead of a subscription. It is a young product (version 0.1.54, updated on 11 December 2026) from a Spanish company, so this review sticks to what its website, installer feed and privacy policy say, as checked on 30 October 2026, with the founder\'s corrections and a re-check of the update feed on 6 November 2026. On 14 December 2026 the price, version and privacy policy were checked again, along with the maker\'s changelog.',
     metaDescription:
-      'GreenCube review: Windows desktop AI sold once for 9.99 euros, running Gemma 4 offline. Requirements, hardware tiers, data flow and open questions.',
+      'GreenCube review: Windows desktop AI sold once for 19.99 euros, running Gemma 4 offline. Requirements, hardware tiers, data flow and open questions.',
     twitterDescription:
       'GreenCube review: a one-time-purchase Windows AI that runs Gemma 4 offline. Price, hardware tiers, data flow and what the sources leave unconfirmed.',
     audience:
@@ -41,19 +41,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube (version 0.1.49, updated 5 November 2026) is a Windows 10 and 11 app that runs Gemma 4 on your own PC and, according to its maker, keeps chats, files and images on the machine.** It is closed source and Windows-only. PromptQuorum has not installed or tested it; every statement here comes from the maker\'s website, its installer feed and its privacy policy.',
+      '**GreenCube (version 0.1.54, updated 11 December 2026) is a Windows 10 and 11 app that runs Gemma 4 on your own PC and, according to its maker, keeps chats, files and images on the machine.** It is closed source and Windows-only. PromptQuorum has not installed or tested it; every statement here comes from the maker\'s website, its installer feed and its privacy policy.',
     quickAnswerTop: {
       en: {
         question: 'Does GreenCube really work offline?',
         answer:
-          'According to the maker, yes after one setup: you need internet once to sign in and download the model, then it runs without a connection. It goes online only for updates or when you switch the Online option on.',
+          'According to the maker, yes after one setup: you need internet once to sign in and download the model, then it runs without a connection. It goes online only for updates or when you switch the Online option on. Per the maker, the email, Google and booking features also need a connection.',
         bullets: [
           'The account exists only to check that you paid, per the website and the privacy policy.',
           'The model is chosen by your hardware tier, from Seed (no graphics card) to Thrive.',
           'Image generation needs at least 12 GB of RAM.',
           'There is one version and one price, with a 15-day refund window.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -81,7 +81,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCube is a Windows desktop AI sold once for 9.99 euros that runs Gemma 4 on your own PC and works offline after the first download.',
+            text: 'GreenCube is a Windows desktop AI sold once for 19.99 euros that runs Gemma 4 on your own PC and works offline after the first download.',
           },
           {
             type: 'plain-terms',
@@ -89,16 +89,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the latest build, 0.1.49, was published on 5 November 2026, so no stale-project warning applies.',
+          'Maintenance: the latest build, 0.1.54, was published on 11 December 2026, so no stale-project warning applies.',
           'Cost: one payment with no renewal; the website offers a full refund within 15 days on request.',
           'Device: Windows 10 or 11 with 8 GB of RAM or more; there is no macOS or Linux version.',
-          'Models: Gemma 4 E2B or E4B, picked by your hardware tier.',
+          'Models: Gemma 4 E2B or E4B by hardware tier; since version 0.1.54, per the maker, also models matched to 6 to 24 GB graphics cards and your own .gguf files.',
           'Transparency: closed source, a 0.x version number and a company publisher (Edunexis SL, Spain).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the maker\'s website, installer feed and privacy policy, checked on 30 October 2026, with the founder\'s corrections and a re-check of the update feed on 6 November 2026. PromptQuorum has not installed, tested or benchmarked the app.',
+            text: 'This review is based on the maker\'s website, installer feed and privacy policy, checked on 30 October 2026, with the founder\'s corrections and a re-check of the update feed on 6 November 2026. PromptQuorum has not installed, tested or benchmarked the app. On 14 December 2026 the price, version and privacy policy were checked again, along with the maker\'s changelog.',
           },
         ],
       },
@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'What Is GreenCube?',
         content: [
-          '**GreenCube is a desktop AI assistant that runs on your own Windows PC, with no message limit, no credits and no monthly fee.** The website lists chat and writing, code and web-page generation, image generation, reading PDFs and photos, and study tools such as flashcards and quizzes, plus export to PowerPoint and Word. Diagrams has shipped, so the app also draws diagrams and charts on request; Automations is still shown as coming soon.',
+          '**GreenCube is a desktop AI assistant that runs on your own Windows PC, with no message limit, no credits and no monthly fee.** The website lists chat and writing, code and web-page generation, image generation, reading PDFs and photos, and study tools such as flashcards and quizzes, plus export to PowerPoint and Word. Diagrams has shipped, so the app also draws diagrams and charts on request.',
           'It is published by Edunexis SL of Cartagena, Spain, under the product name [GreenCube](https://greencube.app). The maker\'s own FAQ is candid about the trade-off: the biggest cloud AIs are smarter, and GreenCube offers no limits, offline use and ownership instead.',
         ],
       },
@@ -120,12 +120,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Platform', 'Details': 'Windows 10 and 11' },
           { 'Item': 'Download', 'Details': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { 'Item': 'Price', 'Details': '€9.99 (US$9.99), paid once' },
+          { 'Item': 'Price', 'Details': '€19.99 (US$19.99), paid once' },
           { 'Item': 'Website', 'Details': '[greencube.app](https://greencube.app)' },
           { 'Item': 'Privacy policy', 'Details': '[GreenCube privacy policy](https://legal.greencube.app/privacy)' },
           { 'Item': 'Source code', 'Details': 'None found for the app' },
         ],
-        note: 'Version reviewed: 0.1.49, published on 5 November 2026 per the maker\'s [update feed](https://models.greencube.app/updates/latest.json). The purchase page\'s structured data said "1.0" when first checked; the founder says that was a mistake and it is now fixed. This review follows the feed because it describes the build users receive. The only public repository of the maker\'s GitHub organization is the website, not the app.',
+        note: 'Version reviewed: 0.1.54, published on 11 December 2026 per the maker\'s [update feed](https://models.greencube.app/updates/latest.json). The purchase page\'s structured data said "1.0" when first checked; the founder says that was a mistake and it is now fixed. This review follows the feed because it describes the build users receive. The only public repository of the maker\'s GitHub organization is the website, not the app.',
       },
       requirements: {
         id: 'requirements',
@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tier': 'Bloom', 'Requirement': 'Card with 8 GB or more, or a 4 GB card with 16 GB RAM' },
           { 'Tier': 'Thrive', 'Requirement': 'Card with 8 GB or more and 24 GB RAM or more' },
         ],
-        note: 'Without a graphics card it works but is slower. Image generation needs at least 12 GB of RAM. The installer is 36.8 MB; the model download adds a few gigabytes. The Sprout row follows the founder\'s correction; the other rows follow the website.',
+        note: 'Without a graphics card it works but is slower. Image generation needs at least 12 GB of RAM. The installer is 40.9 MB; the model download adds a few gigabytes. The Sprout row follows the founder\'s correction; the other rows follow the website.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -183,6 +183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Images.** Image generation on machines with at least 12 GB of RAM.',
           '**Study and export.** Flashcards, quizzes, tables, and PowerPoint and Word export.',
           '**Languages.** The website itself is offered in about 20 languages; which languages the model answers well in is not stated.',
+          '**Email, files and drafts.** Since version 0.1.52, per the maker: questions about Gmail, iCloud, Yahoo and other IMAP mail (with an app password), drafted replies and WhatsApp messages, inbox tidying and finding files by their content. Outlook and Microsoft 365 are not supported.',
         ],
       },
       privacy: {
@@ -191,6 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Per the privacy policy, conversations, documents, images, memories and settings are created and stored on your computer, and the maker says it never receives them.** What the company does handle is the purchase (email, name, billing country, payment details via Stripe), the sign-in with Google or Microsoft, and download-server logs when models or updates are fetched. Purchase records are kept for six years under Spanish tax law.',
           'The app keeps diagnostic logs on your PC that are designed to leave out conversations, although file names can appear, and they reach the maker only if you send them. On content, the website says GreenCube adds no filter of its own and steers its models to answer candidly without retraining them, so they can still refuse; it will not help with harm to people, child exploitation, theft or account break-ins, and the candid-answer setting can be turned off.',
+          '**Since the email features, more can leave the PC when you use them.** Per the maker, the app talks to your mail provider and, if you connect Google, to Google, while the Online option sends search terms to search engines and public information services. The privacy policy (effective 2 December 2026) also describes cookie-free visit records on the website and, for buyers who arrive from a Google ad, passing the ad click ID, purchase time and price to Google Ads.',
         ],
         callouts: [
           {
@@ -222,8 +224,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What We Could Not Verify',
         items: [
           '**Hands-on quality.** PromptQuorum did not run the app, so answer quality, speed and image results are not assessed.',
-          '**Runtime and models.** Only Gemma 4 E2B and E4B are named; no public source names the inference engine or lists other models.',
-          '**Version and age.** The app is still on a 0.1.x version number, and no changelog or release history is published.',
+          '**Runtime and models.** No public source checked names the inference engine, and how well other models or your own .gguf files work was not checked.',
+          '**Version and age.** The app is still on a 0.1.x version number; the maker publishes a changelog.',
           '**Independent checks.** The app has no public source code and no third-party review of its network traffic or its content settings.',
         ],
       },
@@ -274,8 +276,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GreenCube website](https://greencube.app) — product overview, pricing, hardware tiers and FAQ, checked 30 October 2026.',
           '[GreenCube purchase page](https://greencube.app/buy) — price, refund window and structured data.',
-          '[GreenCube update feed](https://models.greencube.app/updates/latest.json) — version 0.1.49, published 5 November 2026.',
-          '[GreenCube privacy policy](https://legal.greencube.app/privacy) — data handling and legal basis, effective 13 October 2026.',
+          '[GreenCube update feed](https://models.greencube.app/updates/latest.json) — version 0.1.54, published 11 December 2026.',
+          '[GreenCube privacy policy](https://legal.greencube.app/privacy) — data handling and legal basis, effective 2 December 2026.',
+          '[GreenCube changelog](https://blog.greencube.app/blog/changelog) — versions 0.1.52 to 0.1.54, checked 14 December 2026.',
         ],
       },
       relatedReading: {
@@ -294,11 +297,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'GreenCube Review: One-Time-Purchase Offline AI for Windows',
       description:
-        'GreenCube review: a Windows desktop AI sold once for 9.99 euros that runs Gemma 4 offline. Requirements, hardware tiers, data flow and what the sources leave unconfirmed.',
+        'GreenCube review: a Windows desktop AI sold once for 19.99 euros that runs Gemma 4 offline. Requirements, hardware tiers, data flow and what the sources leave unconfirmed.',
       url: 'https://www.promptquorum.com/power-local-llm/greencube-review',
       inLanguage: 'en',
       datePublished: '2026-10-30',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -326,16 +329,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-de.webp',
     title: 'GreenCube-Rezension: Offline-KI für Windows im Einmalkauf',
     seoTitle: 'GreenCube-Rezension: Offline-KI für Windows im Einmalkauf',
     intro:
-      'GreenCube ist eine Windows-Desktop-App, die Googles Gemma-4-Modelle auf Ihrem eigenen PC für Chat, Programmierung, Bildgenerierung und das Lesen von Dateien ausführt – verkauft für eine einmalige Zahlung von 9,99 Euro statt im Abo. Das Produkt ist jung (Version 0.1.49, aktualisiert am 5. November 2026) und stammt von einem spanischen Unternehmen; diese Rezension beschränkt sich daher auf das, was Website, Installer-Feed und Datenschutzerklärung aussagen, geprüft am 30. Oktober 2026, ergänzt um die Korrekturen des Gründers und eine erneute Prüfung des Feeds am 6. November 2026.',
+      'GreenCube ist eine Windows-Desktop-App, die Googles Gemma-4-Modelle auf Ihrem eigenen PC für Chat, Programmierung, Bildgenerierung und das Lesen von Dateien ausführt – verkauft für eine einmalige Zahlung von 19,99 Euro statt im Abo. Das Produkt ist jung (Version 0.1.54, aktualisiert am 11. Dezember 2026) und stammt von einem spanischen Unternehmen; diese Rezension beschränkt sich daher auf das, was Website, Installer-Feed und Datenschutzerklärung aussagen, geprüft am 30. Oktober 2026, ergänzt um die Korrekturen des Gründers und eine erneute Prüfung des Feeds am 6. November 2026. Am 14. Dezember 2026 wurden Preis, Version und Datenschutzerklärung erneut geprüft, ebenso das Änderungsprotokoll des Entwicklers.',
     metaDescription:
-      'GreenCube-Rezension: Windows-KI für einmalig 9,99 Euro, die Gemma 4 offline ausführt. Anforderungen, Hardwarestufen, Datenfluss und offene Fragen.',
+      'GreenCube-Rezension: Windows-KI für einmalig 19,99 Euro, die Gemma 4 offline ausführt. Anforderungen, Hardwarestufen, Datenfluss und offene Fragen.',
     twitterDescription:
       'GreenCube-Rezension: eine Windows-KI im Einmalkauf, die Gemma 4 offline ausführt. Preis, Hardwarestufen, Datenfluss und was die Quellen offenlassen.',
     audience:
@@ -354,19 +357,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube (Version 0.1.49, aktualisiert am 5. November 2026) ist eine App für Windows 10 und 11, die Gemma 4 auf Ihrem eigenen PC ausführt und laut Entwickler Chats, Dateien und Bilder auf dem Rechner behält.** Sie ist nicht quelloffen und nur für Windows erhältlich. PromptQuorum hat sie weder installiert noch getestet; jede Angabe hier stammt von der Website des Entwicklers, seinem Installer-Feed und seiner Datenschutzerklärung.',
+      '**GreenCube (Version 0.1.54, aktualisiert am 11. Dezember 2026) ist eine App für Windows 10 und 11, die Gemma 4 auf Ihrem eigenen PC ausführt und laut Entwickler Chats, Dateien und Bilder auf dem Rechner behält.** Sie ist nicht quelloffen und nur für Windows erhältlich. PromptQuorum hat sie weder installiert noch getestet; jede Angabe hier stammt von der Website des Entwicklers, seinem Installer-Feed und seiner Datenschutzerklärung.',
     quickAnswerTop: {
       de: {
         question: 'Funktioniert GreenCube wirklich offline?',
         answer:
-          'Laut Entwickler ja, nach einer einmaligen Einrichtung: Sie brauchen einmal Internet, um sich anzumelden und das Modell herunterzuladen, danach läuft die App ohne Verbindung. Online geht sie nur für Updates oder wenn Sie die Option „Online“ einschalten.',
+          'Laut Entwickler ja, nach einer einmaligen Einrichtung: Sie brauchen einmal Internet, um sich anzumelden und das Modell herunterzuladen, danach läuft die App ohne Verbindung. Online geht sie nur für Updates oder wenn Sie die Option „Online“ einschalten. Laut Entwickler brauchen auch die E-Mail-, Google- und Buchungsfunktionen eine Verbindung.',
         bullets: [
           'Das Konto dient laut Website und Datenschutzerklärung nur dazu, die Zahlung zu prüfen.',
           'Das Modell richtet sich nach Ihrer Hardwarestufe, von Seed (keine Grafikkarte) bis Thrive.',
           'Die Bildgenerierung braucht mindestens 12 GB RAM.',
           'Es gibt eine Version zu einem Preis, mit 15 Tagen Rückgaberecht.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -394,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCube ist eine Windows-Desktop-KI für einmalig 9,99 Euro, die Gemma 4 auf Ihrem eigenen PC ausführt und nach dem ersten Download offline funktioniert.',
+            text: 'GreenCube ist eine Windows-Desktop-KI für einmalig 19,99 Euro, die Gemma 4 auf Ihrem eigenen PC ausführt und nach dem ersten Download offline funktioniert.',
           },
           {
             type: 'plain-terms',
@@ -402,16 +405,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Der neueste Build, 0.1.49, wurde am 5. November 2026 veröffentlicht; ein Warnhinweis für veraltete Projekte entfällt daher.',
+          'Pflege: Der neueste Build, 0.1.54, wurde am 11. Dezember 2026 veröffentlicht; ein Warnhinweis für veraltete Projekte entfällt daher.',
           'Kosten: eine Zahlung ohne Verlängerung; laut Website gibt es auf Anfrage eine volle Erstattung innerhalb von 15 Tagen.',
           'Gerät: Windows 10 oder 11 mit mindestens 8 GB RAM; es gibt keine Version für macOS oder Linux.',
-          'Modelle: Gemma 4 E2B oder E4B, gewählt nach Ihrer Hardwarestufe.',
+          'Modelle: Gemma 4 E2B oder E4B je nach Hardwarestufe; seit Version 0.1.54 laut Entwickler auch passende Modelle für Grafikkarten von 6 bis 24 GB sowie eigene .gguf-Dateien.',
           'Transparenz: nicht quelloffen, eine 0.x-Versionsnummer und ein Unternehmen als Herausgeber (Edunexis SL, Spanien).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension basiert auf der Website des Entwicklers, dem Installer-Feed und der Datenschutzerklärung, geprüft am 30. Oktober 2026, ergänzt um die Korrekturen des Gründers und eine erneute Prüfung des Feeds am 6. November 2026. PromptQuorum hat die App weder installiert noch getestet oder einem Benchmark unterzogen.',
+            text: 'Diese Rezension basiert auf der Website des Entwicklers, dem Installer-Feed und der Datenschutzerklärung, geprüft am 30. Oktober 2026, ergänzt um die Korrekturen des Gründers und eine erneute Prüfung des Feeds am 6. November 2026. PromptQuorum hat die App weder installiert noch getestet oder einem Benchmark unterzogen. Am 14. Dezember 2026 wurden Preis, Version und Datenschutzerklärung erneut geprüft, ebenso das Änderungsprotokoll des Entwicklers.',
           },
         ],
       },
@@ -419,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'Was ist GreenCube?',
         content: [
-          '**GreenCube ist ein Desktop-KI-Assistent, der auf Ihrem eigenen Windows-PC läuft – ohne Nachrichtenlimit, ohne Credits und ohne monatliche Gebühr.** Die Website nennt Chat und Schreiben, die Erzeugung von Code und Webseiten, Bildgenerierung, das Lesen von PDFs und Fotos sowie Lernwerkzeuge wie Karteikarten und Quizze, dazu den Export nach PowerPoint und Word. Diagramme sind inzwischen verfügbar, die App zeichnet also auf Wunsch Diagramme und Grafiken; Automatisierungen werden weiterhin als „demnächst“ angezeigt.',
+          '**GreenCube ist ein Desktop-KI-Assistent, der auf Ihrem eigenen Windows-PC läuft – ohne Nachrichtenlimit, ohne Credits und ohne monatliche Gebühr.** Die Website nennt Chat und Schreiben, die Erzeugung von Code und Webseiten, Bildgenerierung, das Lesen von PDFs und Fotos sowie Lernwerkzeuge wie Karteikarten und Quizze, dazu den Export nach PowerPoint und Word. Diagramme sind inzwischen verfügbar, die App zeichnet also auf Wunsch Diagramme und Grafiken.',
           'Herausgeber ist Edunexis SL aus Cartagena, Spanien, unter dem Produktnamen [GreenCube](https://greencube.app). Die eigene FAQ des Entwicklers benennt den Kompromiss offen: Die größten Cloud-KIs sind klüger, und GreenCube bietet stattdessen keine Limits, Offline-Nutzung und Eigentum.',
         ],
       },
@@ -433,12 +436,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Punkt': 'Plattform', 'Details': 'Windows 10 und 11' },
           { 'Punkt': 'Download', 'Details': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { 'Punkt': 'Preis', 'Details': '9,99 € (9,99 US-$), einmalig bezahlt' },
+          { 'Punkt': 'Preis', 'Details': '19,99 € (19,99 US-$), einmalig bezahlt' },
           { 'Punkt': 'Website', 'Details': '[greencube.app](https://greencube.app)' },
           { 'Punkt': 'Datenschutzerklärung', 'Details': '[Datenschutzerklärung von GreenCube](https://legal.greencube.app/privacy)' },
           { 'Punkt': 'Quellcode', 'Details': 'Keiner für die App gefunden' },
         ],
-        note: 'Geprüfte Version: 0.1.49, laut [Update-Feed](https://models.greencube.app/updates/latest.json) des Entwicklers am 5. November 2026 veröffentlicht. Die strukturierten Daten der Kaufseite nannten bei der ersten Prüfung „1.0“; laut Gründer war das ein Fehler und ist inzwischen behoben. Diese Rezension folgt dem Feed, weil er den Build beschreibt, den Nutzer erhalten. Das einzige öffentliche Repository der GitHub-Organisation des Entwicklers ist die Website, nicht die App.',
+        note: 'Geprüfte Version: 0.1.54, laut [Update-Feed](https://models.greencube.app/updates/latest.json) des Entwicklers am 11. Dezember 2026 veröffentlicht. Die strukturierten Daten der Kaufseite nannten bei der ersten Prüfung „1.0“; laut Gründer war das ein Fehler und ist inzwischen behoben. Diese Rezension folgt dem Feed, weil er den Build beschreibt, den Nutzer erhalten. Das einzige öffentliche Repository der GitHub-Organisation des Entwicklers ist die Website, nicht die App.',
       },
       requirements: {
         id: 'requirements',
@@ -453,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Stufe': 'Bloom', 'Anforderung': 'Karte mit 8 GB oder mehr, oder 4-GB-Karte mit 16 GB RAM' },
           { 'Stufe': 'Thrive', 'Anforderung': 'Karte mit 8 GB oder mehr und 24 GB RAM oder mehr' },
         ],
-        note: 'Ohne Grafikkarte funktioniert die App, ist aber langsamer. Die Bildgenerierung braucht mindestens 12 GB RAM. Der Installer ist 36,8 MB groß; der Modell-Download kommt mit einigen Gigabyte hinzu. Die Sprout-Zeile folgt der Korrektur des Gründers; die übrigen Zeilen folgen der Website.',
+        note: 'Ohne Grafikkarte funktioniert die App, ist aber langsamer. Die Bildgenerierung braucht mindestens 12 GB RAM. Der Installer ist 40,9 MB groß; der Modell-Download kommt mit einigen Gigabyte hinzu. Die Sprout-Zeile folgt der Korrektur des Gründers; die übrigen Zeilen folgen der Website.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -496,6 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bilder.** Bildgenerierung auf Rechnern mit mindestens 12 GB RAM.',
           '**Lernen und Export.** Karteikarten, Quizze, Tabellen sowie Export nach PowerPoint und Word.',
           '**Sprachen.** Die Website selbst gibt es in etwa 20 Sprachen; in welchen Sprachen das Modell gut antwortet, wird nicht angegeben.',
+          '**E-Mail, Dateien und Entwürfe.** Seit Version 0.1.52 laut Entwickler: Fragen zu Gmail, iCloud, Yahoo und anderen IMAP-Postfächern (mit App-Passwort), vorbereitete Antworten und WhatsApp-Nachrichten, Aufräumen des Posteingangs und Dateisuche nach Inhalt. Outlook und Microsoft 365 werden nicht unterstützt.',
         ],
       },
       privacy: {
@@ -504,6 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut Datenschutzerklärung werden Gespräche, Dokumente, Bilder, Erinnerungen und Einstellungen auf Ihrem Computer erstellt und gespeichert, und der Entwickler sagt, er erhalte sie nie.** Das Unternehmen verarbeitet den Kauf (E-Mail, Name, Rechnungsland, Zahlungsdaten über Stripe), die Anmeldung mit Google oder Microsoft sowie Protokolle der Download-Server, wenn Modelle oder Updates abgerufen werden. Kaufbelege werden nach spanischem Steuerrecht sechs Jahre aufbewahrt.',
           'Die App führt auf Ihrem PC Diagnoseprotokolle, die Gespräche auslassen sollen, wobei Dateinamen auftauchen können; sie gelangen nur dann zum Entwickler, wenn Sie sie senden. Zu Inhalten sagt die Website, GreenCube füge keinen eigenen Filter hinzu und lenke seine Modelle ohne erneutes Training zu offenen Antworten, sodass sie dennoch ablehnen können; es helfe nicht bei Schaden an Menschen, Kindesausbeutung, Diebstahl oder dem Einbruch in Konten, und die Einstellung für offene Antworten lasse sich abschalten.',
+          '**Mit den E-Mail-Funktionen kann bei Nutzung mehr den PC verlassen.** Laut Entwickler spricht die App mit Ihrem E-Mail-Anbieter und, wenn Sie Google verbinden, mit Google; die Option „Online“ sendet Suchbegriffe an Suchmaschinen und öffentliche Informationsdienste. Die Datenschutzerklärung (gültig ab 2. Dezember 2026) beschreibt außerdem eine cookiefreie Besuchserfassung auf der Website und bei Käufern, die über eine Google-Anzeige kommen, die Weitergabe von Klick-ID, Kaufzeitpunkt und Preis an Google Ads.',
         ],
         callouts: [
           {
@@ -535,8 +540,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was wir nicht überprüfen konnten',
         items: [
           '**Praxisqualität.** PromptQuorum hat die App nicht ausgeführt; Antwortqualität, Geschwindigkeit und Bildergebnisse sind daher nicht bewertet.',
-          '**Laufzeit und Modelle.** Genannt werden nur Gemma 4 E2B und E4B; keine öffentliche Quelle nennt die Inferenz-Engine oder weitere Modelle.',
-          '**Version und Alter.** Die App trägt weiterhin eine Versionsnummer 0.1.x, und es gibt weder ein Änderungsprotokoll noch einen Veröffentlichungsverlauf.',
+          '**Laufzeit und Modelle.** Keine der geprüften öffentlichen Quellen nennt die Inferenz-Engine, und wie gut andere Modelle oder eigene .gguf-Dateien funktionieren, wurde nicht geprüft.',
+          '**Version und Alter.** Die App trägt weiterhin eine Versionsnummer 0.1.x; der Entwickler veröffentlicht ein Änderungsprotokoll.',
           '**Unabhängige Prüfungen.** Die App hat keinen öffentlichen Quellcode und keine unabhängige Prüfung ihres Netzwerkverkehrs oder ihrer Inhaltseinstellungen.',
         ],
       },
@@ -587,8 +592,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GreenCube-Website](https://greencube.app) — Produktüberblick, Preise, Hardwarestufen und FAQ, geprüft am 30. Oktober 2026.',
           '[GreenCube-Kaufseite](https://greencube.app/buy) — Preis, Rückgabefrist und strukturierte Daten.',
-          '[GreenCube-Update-Feed](https://models.greencube.app/updates/latest.json) — Version 0.1.49, veröffentlicht am 5. November 2026.',
-          '[Datenschutzerklärung von GreenCube](https://legal.greencube.app/privacy) — Datenverarbeitung und Rechtsgrundlage, gültig ab 13. Oktober 2026.',
+          '[GreenCube-Update-Feed](https://models.greencube.app/updates/latest.json) — Version 0.1.54, veröffentlicht am 11. Dezember 2026.',
+          '[Datenschutzerklärung von GreenCube](https://legal.greencube.app/privacy) — Datenverarbeitung und Rechtsgrundlage, gültig ab 2. Dezember 2026.',
+          '[Änderungsprotokoll von GreenCube](https://blog.greencube.app/blog/changelog) — Versionen 0.1.52 bis 0.1.54, geprüft am 14. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -607,16 +613,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-es.webp',
     title: 'Reseña de GreenCube: IA sin conexión de pago único para Windows',
     seoTitle: 'Reseña de GreenCube: IA sin conexión de pago único',
     intro:
-      'GreenCube es una app de escritorio para Windows que ejecuta los modelos Gemma 4 de Google en tu propio PC para chatear, programar, generar imágenes y leer archivos, y se vende por un único pago de 9.99 euros en lugar de una suscripción. Es un producto joven (versión 0.1.49, actualizada el 5 de noviembre de 2026) de una empresa española, así que esta reseña se limita a lo que dicen su web, su canal de actualizaciones del instalador y su política de privacidad, consultados el 30 de octubre de 2026, con las correcciones del fundador y una nueva consulta del canal el 6 de noviembre de 2026.',
+      'GreenCube es una app de escritorio para Windows que ejecuta los modelos Gemma 4 de Google en tu propio PC para chatear, programar, generar imágenes y leer archivos, y se vende por un único pago de 19.99 euros en lugar de una suscripción. Es un producto joven (versión 0.1.54, actualizada el 11 de diciembre de 2026) de una empresa española, así que esta reseña se limita a lo que dicen su web, su canal de actualizaciones del instalador y su política de privacidad, consultados el 30 de octubre de 2026, con las correcciones del fundador y una nueva consulta del canal el 6 de noviembre de 2026. El 14 de diciembre de 2026 se volvieron a comprobar el precio, la versión y la política de privacidad, además del registro de cambios del desarrollador.',
     metaDescription:
-      'Reseña de GreenCube: IA de escritorio para Windows de pago único (9.99 euros) que ejecuta Gemma 4 sin conexión. Requisitos, niveles, datos y dudas.',
+      'Reseña de GreenCube: IA de escritorio para Windows de pago único (19.99 euros) que ejecuta Gemma 4 sin conexión. Requisitos, niveles, datos y dudas.',
     twitterDescription:
       'Reseña de GreenCube: una IA para Windows de pago único que ejecuta Gemma 4 sin conexión. Precio, niveles de hardware, flujo de datos y lo que las fuentes no confirman.',
     audience:
@@ -635,19 +641,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube (versión 0.1.49, actualizada el 5 de noviembre de 2026) es una app para Windows 10 y 11 que ejecuta Gemma 4 en tu propio PC y, según su desarrollador, mantiene los chats, los archivos y las imágenes en el equipo.** Es de código cerrado y solo para Windows. PromptQuorum no la ha instalado ni probado; todo lo que se afirma aquí procede de la web del desarrollador, su canal de actualizaciones del instalador y su política de privacidad.',
+      '**GreenCube (versión 0.1.54, actualizada el 11 de diciembre de 2026) es una app para Windows 10 y 11 que ejecuta Gemma 4 en tu propio PC y, según su desarrollador, mantiene los chats, los archivos y las imágenes en el equipo.** Es de código cerrado y solo para Windows. PromptQuorum no la ha instalado ni probado; todo lo que se afirma aquí procede de la web del desarrollador, su canal de actualizaciones del instalador y su política de privacidad.',
     quickAnswerTop: {
       es: {
         question: '¿GreenCube funciona de verdad sin conexión?',
         answer:
-          'Según el desarrollador, sí tras una configuración inicial: necesitas internet una vez para iniciar sesión y descargar el modelo, y después funciona sin conexión. Solo se conecta para buscar actualizaciones o cuando activas la opción Online.',
+          'Según el desarrollador, sí tras una configuración inicial: necesitas internet una vez para iniciar sesión y descargar el modelo, y después funciona sin conexión. Solo se conecta para buscar actualizaciones o cuando activas la opción Online. Según el desarrollador, las funciones de correo, Google y reservas también necesitan conexión.',
         bullets: [
           'La cuenta existe solo para comprobar que has pagado, según la web y la política de privacidad.',
           'El modelo se elige según el nivel de tu hardware, desde Seed (sin tarjeta gráfica) hasta Thrive.',
           'La generación de imágenes requiere al menos 12 GB de RAM.',
           'Hay una sola versión y un solo precio, con 15 días para pedir el reembolso.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -675,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCube es una IA de escritorio para Windows que se vende una sola vez por 9.99 euros, ejecuta Gemma 4 en tu propio PC y funciona sin conexión tras la primera descarga.',
+            text: 'GreenCube es una IA de escritorio para Windows que se vende una sola vez por 19.99 euros, ejecuta Gemma 4 en tu propio PC y funciona sin conexión tras la primera descarga.',
           },
           {
             type: 'plain-terms',
@@ -683,16 +689,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la última compilación, la 0.1.49, se publicó el 5 de noviembre de 2026, así que no se aplica ningún aviso de proyecto obsoleto.',
+          'Mantenimiento: la última compilación, la 0.1.54, se publicó el 11 de diciembre de 2026, así que no se aplica ningún aviso de proyecto obsoleto.',
           'Coste: un solo pago sin renovación; según la web, hay reembolso completo en 15 días si lo pides.',
           'Dispositivo: Windows 10 u 11 con 8 GB de RAM o más; no hay versión para macOS ni Linux.',
-          'Modelos: Gemma 4 E2B o E4B, según el nivel de tu hardware.',
+          'Modelos: Gemma 4 E2B o E4B según el nivel de hardware; desde la versión 0.1.54, según el desarrollador, también modelos ajustados a tarjetas gráficas de 6 a 24 GB y tus propios archivos .gguf.',
           'Transparencia: código cerrado, número de versión 0.x y una empresa como editora (Edunexis SL, España).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en la web del desarrollador, su canal de actualizaciones del instalador y su política de privacidad, consultados el 30 de octubre de 2026, con las correcciones del fundador y una nueva consulta del canal el 6 de noviembre de 2026. PromptQuorum no ha instalado, probado ni medido la app.',
+            text: 'Esta reseña se basa en la web del desarrollador, su canal de actualizaciones del instalador y su política de privacidad, consultados el 30 de octubre de 2026, con las correcciones del fundador y una nueva consulta del canal el 6 de noviembre de 2026. PromptQuorum no ha instalado, probado ni medido la app. El 14 de diciembre de 2026 se volvieron a comprobar el precio, la versión y la política de privacidad, además del registro de cambios del desarrollador.',
           },
         ],
       },
@@ -700,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: '¿Qué es GreenCube?',
         content: [
-          '**GreenCube es un asistente de IA de escritorio que se ejecuta en tu propio PC con Windows, sin límite de mensajes, sin créditos y sin cuota mensual.** La web enumera chat y redacción, generación de código y de páginas web, generación de imágenes, lectura de PDF y fotos, y herramientas de estudio como tarjetas de memoria y cuestionarios, además de exportación a PowerPoint y Word. Diagramas ya está disponible, así que la app también dibuja diagramas y gráficos a petición; Automatizaciones sigue apareciendo como próximamente.',
+          '**GreenCube es un asistente de IA de escritorio que se ejecuta en tu propio PC con Windows, sin límite de mensajes, sin créditos y sin cuota mensual.** La web enumera chat y redacción, generación de código y de páginas web, generación de imágenes, lectura de PDF y fotos, y herramientas de estudio como tarjetas de memoria y cuestionarios, además de exportación a PowerPoint y Word. Diagramas ya está disponible, así que la app también dibuja diagramas y gráficos a petición.',
           'La publica Edunexis SL, de Cartagena (España), con el nombre de producto [GreenCube](https://greencube.app). Las propias preguntas frecuentes del desarrollador son sinceras sobre el equilibrio: las IA en la nube más grandes son más inteligentes, y GreenCube ofrece a cambio ausencia de límites, uso sin conexión y propiedad.',
         ],
       },
@@ -714,12 +720,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Elemento': 'Plataforma', 'Detalles': 'Windows 10 y 11' },
           { 'Elemento': 'Descarga', 'Detalles': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { 'Elemento': 'Precio', 'Detalles': '€9.99 (US$9.99), pago único' },
+          { 'Elemento': 'Precio', 'Detalles': '€19.99 (US$19.99), pago único' },
           { 'Elemento': 'Sitio web', 'Detalles': '[greencube.app](https://greencube.app)' },
           { 'Elemento': 'Política de privacidad', 'Detalles': '[Política de privacidad de GreenCube](https://legal.greencube.app/privacy)' },
           { 'Elemento': 'Código fuente', 'Detalles': 'No se encontró para la app' },
         ],
-        note: 'Versión revisada: 0.1.49, publicada el 5 de noviembre de 2026 según el [canal de actualizaciones](https://models.greencube.app/updates/latest.json) del desarrollador. Los datos estructurados de la página de compra indicaban «1.0» en la primera revisión; según el fundador fue un error y ya está corregido. Esta reseña sigue el canal porque describe la compilación que reciben los usuarios. El único repositorio público de la organización de GitHub del desarrollador es el sitio web, no la app.',
+        note: 'Versión revisada: 0.1.54, publicada el 11 de diciembre de 2026 según el [canal de actualizaciones](https://models.greencube.app/updates/latest.json) del desarrollador. Los datos estructurados de la página de compra indicaban «1.0» en la primera revisión; según el fundador fue un error y ya está corregido. Esta reseña sigue el canal porque describe la compilación que reciben los usuarios. El único repositorio público de la organización de GitHub del desarrollador es el sitio web, no la app.',
       },
       requirements: {
         id: 'requirements',
@@ -734,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Nivel': 'Bloom', 'Requisito': 'Tarjeta de 8 GB o más, o una de 4 GB con 16 GB de RAM' },
           { 'Nivel': 'Thrive', 'Requisito': 'Tarjeta de 8 GB o más y 24 GB de RAM o más' },
         ],
-        note: 'Sin tarjeta gráfica funciona, pero más despacio. La generación de imágenes requiere al menos 12 GB de RAM. El instalador pesa 36.8 MB; la descarga del modelo añade unos pocos gigabytes. La fila Sprout sigue la corrección del fundador; las demás filas siguen la web.',
+        note: 'Sin tarjeta gráfica funciona, pero más despacio. La generación de imágenes requiere al menos 12 GB de RAM. El instalador pesa 40.9 MB; la descarga del modelo añade unos pocos gigabytes. La fila Sprout sigue la corrección del fundador; las demás filas siguen la web.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -777,6 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Imágenes.** Generación de imágenes en equipos con al menos 12 GB de RAM.',
           '**Estudio y exportación.** Tarjetas de memoria, cuestionarios, tablas y exportación a PowerPoint y Word.',
           '**Idiomas.** La propia web se ofrece en unos 20 idiomas; no se indica en qué idiomas responde bien el modelo.',
+          '**Correo, archivos y borradores.** Desde la versión 0.1.52, según el desarrollador: preguntas sobre Gmail, iCloud, Yahoo y otros correos IMAP (con contraseña de aplicación), respuestas y mensajes de WhatsApp preparados, orden de la bandeja de entrada y búsqueda de archivos por su contenido. Outlook y Microsoft 365 no son compatibles.',
         ],
       },
       privacy: {
@@ -785,6 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según la política de privacidad, las conversaciones, los documentos, las imágenes, los recuerdos y los ajustes se crean y se guardan en tu ordenador, y el desarrollador afirma que nunca los recibe.** Lo que la empresa sí gestiona es la compra (correo electrónico, nombre, país de facturación y datos de pago a través de Stripe), el inicio de sesión con Google o Microsoft y los registros del servidor de descargas cuando se obtienen modelos o actualizaciones. Los registros de compra se conservan seis años por la ley tributaria española.',
           'La app guarda en tu PC registros de diagnóstico diseñados para excluir las conversaciones, aunque pueden aparecer nombres de archivo, y solo llegan al desarrollador si los envías. En cuanto al contenido, la web dice que GreenCube no añade ningún filtro propio y orienta sus modelos para que respondan con franqueza sin reentrenarlos, por lo que aún pueden negarse; no ayudará con daños a personas, explotación infantil, robos ni intrusiones en cuentas, y el ajuste de respuestas francas se puede desactivar.',
+          '**Con las funciones de correo, puede salir más información del PC cuando las usas.** Según el desarrollador, la app se comunica con tu proveedor de correo y, si conectas Google, con Google; la opción Online envía términos de búsqueda a buscadores y servicios públicos de información. La política de privacidad (vigente desde el 2 de diciembre de 2026) describe además un registro de visitas del sitio web sin cookies y, para quienes compran tras llegar desde un anuncio de Google, el envío a Google Ads del identificador de clic, la hora y el precio de la compra.',
         ],
         callouts: [
           {
@@ -816,8 +824,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lo que no pudimos verificar',
         items: [
           '**Calidad en la práctica.** PromptQuorum no ejecutó la app, así que no se evalúan la calidad de las respuestas, la velocidad ni los resultados de las imágenes.',
-          '**Motor y modelos.** Solo se nombran Gemma 4 E2B y E4B; ninguna fuente pública nombra el motor de inferencia ni enumera otros modelos.',
-          '**Versión y antigüedad.** La app sigue en una versión 0.1.x y no se publica ningún registro de cambios ni historial de versiones.',
+          '**Motor y modelos.** Ninguna de las fuentes públicas consultadas nombra el motor de inferencia, y no se ha comprobado cómo funcionan otros modelos o tus archivos .gguf.',
+          '**Versión y antigüedad.** La app sigue en una versión 0.1.x; el desarrollador publica un registro de cambios.',
           '**Verificaciones independientes.** La app no tiene código fuente público ni ninguna reseña de terceros sobre su tráfico de red o sus ajustes de contenido.',
         ],
       },
@@ -868,8 +876,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Sitio web de GreenCube](https://greencube.app) — resumen del producto, precio, niveles de hardware y preguntas frecuentes, consultado el 30 de octubre de 2026.',
           '[Página de compra de GreenCube](https://greencube.app/buy) — precio, plazo de reembolso y datos estructurados.',
-          '[Canal de actualizaciones de GreenCube](https://models.greencube.app/updates/latest.json) — versión 0.1.49, publicada el 5 de noviembre de 2026.',
-          '[Política de privacidad de GreenCube](https://legal.greencube.app/privacy) — tratamiento de datos y base jurídica, vigente desde el 13 de octubre de 2026.',
+          '[Canal de actualizaciones de GreenCube](https://models.greencube.app/updates/latest.json) — versión 0.1.54, publicada el 11 de diciembre de 2026.',
+          '[Política de privacidad de GreenCube](https://legal.greencube.app/privacy) — tratamiento de datos y base jurídica, vigente desde el 2 de diciembre de 2026.',
+          '[Registro de cambios de GreenCube](https://blog.greencube.app/blog/changelog) — versiones 0.1.52 a 0.1.54, consultado el 14 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -888,16 +897,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-fr.webp',
     title: 'Test de GreenCube : IA hors ligne en achat unique sous Windows',
     seoTitle: 'Test de GreenCube : IA hors ligne en achat unique, Windows',
     intro:
-      'GreenCube est une application de bureau Windows qui exécute les modèles Gemma 4 de Google sur votre propre PC pour discuter, programmer, générer des images et lire des fichiers, vendue pour un paiement unique de 9,99 euros au lieu d\'un abonnement. C\'est un produit récent (version 0.1.49, mise à jour le 5 novembre 2026) d\'une société espagnole : ce test se limite donc à ce que disent son site, son flux d\'installation et sa politique de confidentialité, consultés le 30 octobre 2026, complétés par les corrections du fondateur et une nouvelle vérification du flux le 6 novembre 2026.',
+      'GreenCube est une application de bureau Windows qui exécute les modèles Gemma 4 de Google sur votre propre PC pour discuter, programmer, générer des images et lire des fichiers, vendue pour un paiement unique de 19,99 euros au lieu d\'un abonnement. C\'est un produit récent (version 0.1.54, mise à jour le 11 décembre 2026) d\'une société espagnole : ce test se limite donc à ce que disent son site, son flux d\'installation et sa politique de confidentialité, consultés le 30 octobre 2026, complétés par les corrections du fondateur et une nouvelle vérification du flux le 6 novembre 2026. Le 14 décembre 2026, le prix, la version et la politique de confidentialité ont été revérifiés, ainsi que le journal des modifications de l\'éditeur.',
     metaDescription:
-      'Test de GreenCube : IA de bureau Windows vendue 9,99 euros en une fois, avec Gemma 4 hors ligne. Configuration, niveaux matériels, données et limites.',
+      'Test de GreenCube : IA de bureau Windows vendue 19,99 euros en une fois, avec Gemma 4 hors ligne. Configuration, niveaux matériels, données et limites.',
     twitterDescription:
       'Test de GreenCube : une IA Windows en achat unique qui exécute Gemma 4 hors ligne. Prix, niveaux matériels, flux de données et ce que les sources ne confirment pas.',
     audience:
@@ -916,19 +925,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube (version 0.1.49, mise à jour le 5 novembre 2026) est une application pour Windows 10 et 11 qui exécute Gemma 4 sur votre propre PC et, selon son éditeur, garde conversations, fichiers et images sur la machine.** Elle est à code fermé et réservée à Windows. PromptQuorum ne l\'a ni installée ni testée ; tout ce qui suit provient du site de l\'éditeur, de son flux d\'installation et de sa politique de confidentialité.',
+      '**GreenCube (version 0.1.54, mise à jour le 11 décembre 2026) est une application pour Windows 10 et 11 qui exécute Gemma 4 sur votre propre PC et, selon son éditeur, garde conversations, fichiers et images sur la machine.** Elle est à code fermé et réservée à Windows. PromptQuorum ne l\'a ni installée ni testée ; tout ce qui suit provient du site de l\'éditeur, de son flux d\'installation et de sa politique de confidentialité.',
     quickAnswerTop: {
       fr: {
         question: 'GreenCube fonctionne-t-elle vraiment hors ligne ?',
         answer:
-          'Selon l\'éditeur, oui après une configuration unique : une connexion Internet est nécessaire une fois pour se connecter et télécharger le modèle, puis l\'application fonctionne sans réseau. Elle ne se connecte que pour les mises à jour ou si vous activez l\'option En ligne.',
+          'Selon l\'éditeur, oui après une configuration unique : une connexion Internet est nécessaire une fois pour se connecter et télécharger le modèle, puis l\'application fonctionne sans réseau. Elle ne se connecte que pour les mises à jour ou si vous activez l\'option En ligne. Selon l\'éditeur, les fonctions e-mail, Google et réservations ont aussi besoin d\'une connexion.',
         bullets: [
           'D\'après le site et la politique de confidentialité, le compte sert uniquement à vérifier que vous avez payé.',
           'Le modèle dépend de votre niveau matériel, de Seed (sans carte graphique) à Thrive.',
           'La génération d\'images exige au moins 12 Go de RAM.',
           'Il n\'existe qu\'une version et qu\'un prix, avec 15 jours pour demander un remboursement.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -956,7 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCube est une IA de bureau Windows vendue 9,99 euros en une fois, qui exécute Gemma 4 sur votre propre PC et fonctionne hors ligne après le premier téléchargement.',
+            text: 'GreenCube est une IA de bureau Windows vendue 19,99 euros en une fois, qui exécute Gemma 4 sur votre propre PC et fonctionne hors ligne après le premier téléchargement.',
           },
           {
             type: 'plain-terms',
@@ -964,16 +973,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la dernière version, 0.1.49, a été publiée le 5 novembre 2026 ; aucun avertissement de projet abandonné ne s\'applique donc.',
+          'Maintenance : la dernière version, 0.1.54, a été publiée le 11 décembre 2026 ; aucun avertissement de projet abandonné ne s\'applique donc.',
           'Coût : un seul paiement sans renouvellement ; selon le site, un remboursement intégral est possible sur demande dans les 15 jours.',
           'Appareil : Windows 10 ou 11 avec 8 Go de RAM ou plus ; il n\'existe pas de version macOS ni Linux.',
-          'Modèles : Gemma 4 E2B ou E4B, choisis selon votre niveau matériel.',
+          'Modèles : Gemma 4 E2B ou E4B selon le niveau matériel ; depuis la version 0.1.54, selon l\'éditeur, aussi des modèles adaptés aux cartes graphiques de 6 à 24 Go et vos propres fichiers .gguf.',
           'Transparence : code fermé, numéro de version 0.x et une société comme éditeur (Edunexis SL, Espagne).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test repose sur le site de l\'éditeur, son flux d\'installation et sa politique de confidentialité, consultés le 30 octobre 2026, complétés par les corrections du fondateur et une nouvelle vérification du flux le 6 novembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'application.',
+            text: 'Ce test repose sur le site de l\'éditeur, son flux d\'installation et sa politique de confidentialité, consultés le 30 octobre 2026, complétés par les corrections du fondateur et une nouvelle vérification du flux le 6 novembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'application. Le 14 décembre 2026, le prix, la version et la politique de confidentialité ont été revérifiés, ainsi que le journal des modifications de l\'éditeur.',
           },
         ],
       },
@@ -981,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'Qu\'est-ce que GreenCube ?',
         content: [
-          '**GreenCube est un assistant IA de bureau qui s\'exécute sur votre propre PC Windows, sans limite de messages, sans crédits et sans abonnement mensuel.** Le site liste le chat et la rédaction, la génération de code et de pages web, la génération d\'images, la lecture de PDF et de photos, ainsi que des outils d\'étude comme les fiches de révision et les quiz, avec export vers PowerPoint et Word. La fonction Diagrammes est désormais disponible : l\'application dessine aussi des diagrammes et des graphiques sur demande ; Automatisations reste annoncée comme « bientôt disponible ».',
+          '**GreenCube est un assistant IA de bureau qui s\'exécute sur votre propre PC Windows, sans limite de messages, sans crédits et sans abonnement mensuel.** Le site liste le chat et la rédaction, la génération de code et de pages web, la génération d\'images, la lecture de PDF et de photos, ainsi que des outils d\'étude comme les fiches de révision et les quiz, avec export vers PowerPoint et Word. La fonction Diagrammes est désormais disponible : l\'application dessine aussi des diagrammes et des graphiques sur demande.',
           'Elle est publiée par Edunexis SL, basée à Carthagène (Espagne), sous le nom de produit [GreenCube](https://greencube.app). La FAQ de l\'éditeur est franche sur le compromis : les plus grandes IA du cloud sont plus intelligentes, et GreenCube propose en échange l\'absence de limites, l\'usage hors ligne et la propriété.',
         ],
       },
@@ -995,12 +1004,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Élément': 'Plateforme', 'Détails': 'Windows 10 et 11' },
           { 'Élément': 'Téléchargement', 'Détails': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { 'Élément': 'Prix', 'Détails': '9,99 € (9,99 $US), payé une seule fois' },
+          { 'Élément': 'Prix', 'Détails': '19,99 € (19,99 $US), payé une seule fois' },
           { 'Élément': 'Site web', 'Détails': '[greencube.app](https://greencube.app)' },
           { 'Élément': 'Politique de confidentialité', 'Détails': '[Politique de confidentialité de GreenCube](https://legal.greencube.app/privacy)' },
           { 'Élément': 'Code source', 'Détails': 'Aucun trouvé pour l\'application' },
         ],
-        note: 'Version testée : 0.1.49, publiée le 5 novembre 2026 d\'après le [flux de mises à jour](https://models.greencube.app/updates/latest.json) de l\'éditeur. Les données structurées de la page d\'achat indiquaient « 1.0 » lors de la première vérification ; selon le fondateur, c\'était une erreur, désormais corrigée. Ce test suit le flux, car il décrit la version que reçoivent les utilisateurs. Le seul dépôt public de l\'organisation GitHub de l\'éditeur est le site web, pas l\'application.',
+        note: 'Version testée : 0.1.54, publiée le 11 décembre 2026 d\'après le [flux de mises à jour](https://models.greencube.app/updates/latest.json) de l\'éditeur. Les données structurées de la page d\'achat indiquaient « 1.0 » lors de la première vérification ; selon le fondateur, c\'était une erreur, désormais corrigée. Ce test suit le flux, car il décrit la version que reçoivent les utilisateurs. Le seul dépôt public de l\'organisation GitHub de l\'éditeur est le site web, pas l\'application.',
       },
       requirements: {
         id: 'requirements',
@@ -1015,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Niveau': 'Bloom', 'Configuration requise': 'Carte de 8 Go ou plus, ou carte de 4 Go avec 16 Go de RAM' },
           { 'Niveau': 'Thrive', 'Configuration requise': 'Carte de 8 Go ou plus et 24 Go de RAM ou plus' },
         ],
-        note: 'Sans carte graphique, l\'application fonctionne mais plus lentement. La génération d\'images exige au moins 12 Go de RAM. L\'installateur pèse 36,8 Mo ; le téléchargement du modèle ajoute quelques gigaoctets. La ligne Sprout suit la correction du fondateur ; les autres lignes suivent le site.',
+        note: 'Sans carte graphique, l\'application fonctionne mais plus lentement. La génération d\'images exige au moins 12 Go de RAM. L\'installateur pèse 40,9 Mo ; le téléchargement du modèle ajoute quelques gigaoctets. La ligne Sprout suit la correction du fondateur ; les autres lignes suivent le site.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1058,6 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Images.** Génération d\'images sur les machines disposant d\'au moins 12 Go de RAM.',
           '**Étude et export.** Fiches de révision, quiz, tableaux, et export vers PowerPoint et Word.',
           '**Langues.** Le site lui-même est proposé dans une vingtaine de langues ; les langues dans lesquelles le modèle répond bien ne sont pas précisées.',
+          '**E-mails, fichiers et brouillons.** Depuis la version 0.1.52, selon l\'éditeur : questions sur Gmail, iCloud, Yahoo et d\'autres messageries IMAP (avec un mot de passe d\'application), réponses et messages WhatsApp préparés, rangement de la boîte de réception et recherche de fichiers d\'après leur contenu. Outlook et Microsoft 365 ne sont pas pris en charge.',
         ],
       },
       privacy: {
@@ -1066,6 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon la politique de confidentialité, les conversations, documents, images, souvenirs et réglages sont créés et stockés sur votre ordinateur, et l\'éditeur affirme ne jamais les recevoir.** La société traite en revanche l\'achat (e-mail, nom, pays de facturation, données de paiement via Stripe), la connexion avec Google ou Microsoft, et les journaux des serveurs de téléchargement lorsque des modèles ou des mises à jour sont récupérés. Les justificatifs d\'achat sont conservés six ans en vertu du droit fiscal espagnol.',
           'L\'application conserve sur votre PC des journaux de diagnostic conçus pour exclure les conversations, même si des noms de fichiers peuvent y figurer, et ils ne parviennent à l\'éditeur que si vous les envoyez. Côté contenu, le site indique que GreenCube n\'ajoute aucun filtre propre et oriente ses modèles vers des réponses franches sans les réentraîner, de sorte qu\'ils peuvent encore refuser une demande ; elle n\'aidera pas à nuire à autrui, à exploiter des enfants, à voler ou à pirater un compte, et le réglage des réponses franches peut être désactivé.',
+          '**Avec les fonctions e-mail, davantage de données peuvent quitter le PC quand vous les utilisez.** Selon l\'éditeur, l\'application communique avec votre fournisseur de messagerie et, si vous connectez Google, avec Google ; l\'option En ligne envoie des termes de recherche à des moteurs et à des services d\'information publics. La politique de confidentialité (en vigueur depuis le 2 décembre 2026) décrit aussi un relevé des visites du site sans cookies et, pour les acheteurs venus d\'une annonce Google, la transmission à Google Ads de l\'identifiant de clic, de l\'heure et du prix de l\'achat.',
         ],
         callouts: [
           {
@@ -1097,8 +1108,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Ce que nous n\'avons pas pu vérifier',
         items: [
           '**Qualité à l\'usage.** PromptQuorum n\'a pas exécuté l\'application ; qualité des réponses, vitesse et résultats d\'images ne sont donc pas évalués.',
-          '**Moteur et modèles.** Seuls Gemma 4 E2B et E4B sont nommés ; aucune source publique ne nomme le moteur d\'inférence ni ne liste d\'autres modèles.',
-          '**Version et ancienneté.** L\'application reste en version 0.1.x, et aucun journal des modifications ni historique de versions n\'est publié.',
+          '**Moteur et modèles.** Aucune des sources publiques consultées ne nomme le moteur d\'inférence, et le fonctionnement d\'autres modèles ou de vos fichiers .gguf n\'a pas été vérifié.',
+          '**Version et ancienneté.** L\'application reste en version 0.1.x ; l\'éditeur publie un journal des modifications.',
           '**Vérifications indépendantes.** L\'application n\'a pas de code source public ni d\'examen tiers de son trafic réseau ou de ses réglages de contenu.',
         ],
       },
@@ -1149,8 +1160,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Site web de GreenCube](https://greencube.app) — présentation du produit, tarifs, niveaux matériels et FAQ, consultés le 30 octobre 2026.',
           '[Page d\'achat de GreenCube](https://greencube.app/buy) — prix, délai de remboursement et données structurées.',
-          '[Flux de mises à jour de GreenCube](https://models.greencube.app/updates/latest.json) — version 0.1.49, publiée le 5 novembre 2026.',
-          '[Politique de confidentialité de GreenCube](https://legal.greencube.app/privacy) — traitement des données et base juridique, en vigueur depuis le 13 octobre 2026.',
+          '[Flux de mises à jour de GreenCube](https://models.greencube.app/updates/latest.json) — version 0.1.54, publiée le 11 décembre 2026.',
+          '[Politique de confidentialité de GreenCube](https://legal.greencube.app/privacy) — traitement des données et base juridique, en vigueur depuis le 2 décembre 2026.',
+          '[Journal des modifications de GreenCube](https://blog.greencube.app/blog/changelog) — versions 0.1.52 à 0.1.54, consulté le 14 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1169,16 +1181,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-ja.webp',
     title: 'GreenCubeレビュー：買い切りで使えるWindows向けオフラインAI',
     seoTitle: 'GreenCubeレビュー｜Windows向け買い切りAI',
     intro:
-      'GreenCubeは、GoogleのGemma 4モデルを自分のPC上で動かし、チャット、コーディング、画像生成、ファイルの読み取りに使えるWindowsデスクトップアプリで、サブスクリプションではなく9.99ユーロの1回払いで販売されています。バージョン0.1.49（2026年11月5日更新）のできて間もない製品でスペインの企業が手がけているため、このレビューは2026年10月30日に確認し、2026年11月6日に創業者の訂正とフィードの再確認を反映した公式サイト、インストーラーの更新フィード、プライバシーポリシーの記載の範囲にとどめています。',
+      'GreenCubeは、GoogleのGemma 4モデルを自分のPC上で動かし、チャット、コーディング、画像生成、ファイルの読み取りに使えるWindowsデスクトップアプリで、サブスクリプションではなく19.99ユーロの1回払いで販売されています。バージョン0.1.54（2026年12月11日更新）のできて間もない製品でスペインの企業が手がけているため、このレビューは2026年10月30日に確認し、2026年11月6日に創業者の訂正とフィードの再確認を反映した公式サイト、インストーラーの更新フィード、プライバシーポリシーの記載の範囲にとどめています。2026年12月14日に、価格、バージョン、プライバシーポリシーを開発者の変更履歴とあわせて再確認しました。',
     metaDescription:
-      'GreenCubeレビュー：9.99ユーロの買い切りでGemma 4をオフライン実行するWindows向けAI。動作要件、ハードウェア区分、データの流れ、未確認事項を整理。',
+      'GreenCubeレビュー：19.99ユーロの買い切りでGemma 4をオフライン実行するWindows向けAI。動作要件、ハードウェア区分、データの流れ、未確認事項を整理。',
     twitterDescription:
       'GreenCubeレビュー：Gemma 4をオフラインで動かす買い切り型のWindows向けAI。価格、ハードウェア区分、データの流れ、情報源が確認していない点。',
     audience:
@@ -1197,19 +1209,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube（バージョン0.1.49、2026年11月5日更新）は、Gemma 4を自分のPC上で動かすWindows 10・11向けアプリで、開発者によれば、チャット、ファイル、画像はPC内にとどまります。** クローズドソースでWindows専用です。PromptQuorumはインストールも検証も行っておらず、ここでの記述はすべて開発者の公式サイト、インストーラーの更新フィード、プライバシーポリシーに基づきます。',
+      '**GreenCube（バージョン0.1.54、2026年12月11日更新）は、Gemma 4を自分のPC上で動かすWindows 10・11向けアプリで、開発者によれば、チャット、ファイル、画像はPC内にとどまります。** クローズドソースでWindows専用です。PromptQuorumはインストールも検証も行っておらず、ここでの記述はすべて開発者の公式サイト、インストーラーの更新フィード、プライバシーポリシーに基づきます。',
     quickAnswerTop: {
       ja: {
         question: 'GreenCubeは本当にオフラインで動作しますか？',
         answer:
-          '開発者によれば、最初のセットアップ後は動作します。サインインとモデルのダウンロードのために一度だけインターネット接続が必要で、その後は接続なしで動きます。オンラインになるのは、更新時か、オンライン機能をオンにしたときだけです。',
+          '開発者によれば、最初のセットアップ後は動作します。サインインとモデルのダウンロードのために一度だけインターネット接続が必要で、その後は接続なしで動きます。オンラインになるのは、更新時か、オンライン機能をオンにしたときだけです。なお開発者によれば、メール、Google、予約の各機能にも接続が必要です。',
         bullets: [
           'アカウントは、公式サイトとプライバシーポリシーによれば、支払い済みかどうかを確認するためだけに存在します。',
           'モデルはハードウェア区分によって決まり、グラフィックスカードなしのSeedから最上位のThriveまであります。',
           '画像生成には12GB以上のRAMが必要です。',
           'バージョンも価格も1種類で、返金期間は15日間です。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1237,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCubeは9.99ユーロの1回払いで販売されるWindows向けデスクトップAIで、Gemma 4を自分のPC上で動かし、最初のダウンロード後はオフラインで使えます。',
+            text: 'GreenCubeは19.99ユーロの1回払いで販売されるWindows向けデスクトップAIで、Gemma 4を自分のPC上で動かし、最初のダウンロード後はオフラインで使えます。',
           },
           {
             type: 'plain-terms',
@@ -1245,16 +1257,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：最新ビルドの0.1.49は2026年11月5日に公開されており、放置プロジェクトの警告は該当しません。',
+          'メンテナンス：最新ビルドの0.1.54は2026年12月11日に公開されており、放置プロジェクトの警告は該当しません。',
           '費用：更新料のない1回払いで、公式サイトによれば、希望すれば15日以内に全額返金されます。',
           '対応端末：RAM 8GB以上のWindows 10または11で、macOS版とLinux版はありません。',
-          'モデル：ハードウェア区分に応じてGemma 4 E2BまたはE4Bを使います。',
+          'モデル：ハードウェア区分に応じたGemma 4 E2BまたはE4B。開発者によれば、バージョン0.1.54からは6〜24GBのグラフィックスカード向けのモデルや、手持ちの.ggufファイルも使えます。',
           '透明性：クローズドソースで、バージョンは0.x、公開者は企業（スペインのEdunexis SL）です。',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、2026年10月30日に確認し、2026年11月6日に創業者の訂正とフィードの再確認を反映した開発者の公式サイト、更新フィード、プライバシーポリシーに基づきます。PromptQuorumはこのアプリをインストール・検証・ベンチマークしていません。',
+            text: 'このレビューは、2026年10月30日に確認し、2026年11月6日に創業者の訂正とフィードの再確認を反映した開発者の公式サイト、更新フィード、プライバシーポリシーに基づきます。PromptQuorumはこのアプリをインストール・検証・ベンチマークしていません。2026年12月14日に、価格、バージョン、プライバシーポリシーを開発者の変更履歴とあわせて再確認しました。',
           },
         ],
       },
@@ -1262,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'GreenCubeとは',
         content: [
-          '**GreenCubeは、自分のWindows PC上で動くデスクトップAIアシスタントで、メッセージ数の制限もクレジットも月額料金もありません。** 公式サイトには、チャットと文章作成、コードとWebページの生成、画像生成、PDFや写真の読み取り、暗記カードやクイズなどの学習ツール、PowerPointとWordへのエクスポートが挙げられています。図表機能はすでに公開されており、依頼に応じて図表やグラフを描画します。自動化は引き続き「近日公開」と表示されています。',
+          '**GreenCubeは、自分のWindows PC上で動くデスクトップAIアシスタントで、メッセージ数の制限もクレジットも月額料金もありません。** 公式サイトには、チャットと文章作成、コードとWebページの生成、画像生成、PDFや写真の読み取り、暗記カードやクイズなどの学習ツール、PowerPointとWordへのエクスポートが挙げられています。図表機能はすでに公開されており、依頼に応じて図表やグラフを描画します。',
           'スペイン・カルタヘナのEdunexis SLが[GreenCube](https://greencube.app)という製品名で公開しています。開発者自身のFAQはトレードオフを率直に認めており、最大級のクラウドAIのほうが賢い一方、GreenCubeは制限のなさ、オフライン利用、所有を提供するとしています。',
         ],
       },
@@ -1276,12 +1288,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': '対応OS', '内容': 'Windows 10・11' },
           { '項目': 'ダウンロード', '内容': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { '項目': '価格', '内容': '€9.99（US$9.99）、1回払い' },
+          { '項目': '価格', '内容': '€19.99（US$19.99）、1回払い' },
           { '項目': '公式サイト', '内容': '[greencube.app](https://greencube.app)' },
           { '項目': 'プライバシーポリシー', '内容': '[GreenCubeのプライバシーポリシー](https://legal.greencube.app/privacy)' },
           { '項目': 'ソースコード', '内容': 'アプリのものは見つかりませんでした' },
         ],
-        note: '確認したバージョン：0.1.49。開発者の[更新フィード](https://models.greencube.app/updates/latest.json)によれば2026年11月5日公開です。購入ページの構造化データは最初の確認時に「1.0」となっていましたが、創業者によればこれは誤りで、すでに修正されています。このレビューは、ユーザーが受け取るビルドを示すフィードに従っています。開発者のGitHub組織で公開されているリポジトリは、アプリではなくWebサイトだけです。',
+        note: '確認したバージョン：0.1.54。開発者の[更新フィード](https://models.greencube.app/updates/latest.json)によれば2026年12月11日公開です。購入ページの構造化データは最初の確認時に「1.0」となっていましたが、創業者によればこれは誤りで、すでに修正されています。このレビューは、ユーザーが受け取るビルドを示すフィードに従っています。開発者のGitHub組織で公開されているリポジトリは、アプリではなくWebサイトだけです。',
       },
       requirements: {
         id: 'requirements',
@@ -1296,7 +1308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '区分': 'Bloom', '要件': '8GB以上のカード、または4GBのカードとRAM 16GB' },
           { '区分': 'Thrive', '要件': '8GB以上のカードとRAM 24GB以上' },
         ],
-        note: 'グラフィックスカードがなくても動作しますが、速度は遅くなります。画像生成には12GB以上のRAMが必要です。インストーラーは36.8MBで、モデルのダウンロードに数GBが加わります。 Sproutの行は創業者による訂正に基づき、そのほかの行は公式サイトに基づきます。',
+        note: 'グラフィックスカードがなくても動作しますが、速度は遅くなります。画像生成には12GB以上のRAMが必要です。インストーラーは40.9MBで、モデルのダウンロードに数GBが加わります。 Sproutの行は創業者による訂正に基づき、そのほかの行は公式サイトに基づきます。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1339,6 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**画像。** RAM 12GB以上のマシンでの画像生成。',
           '**学習とエクスポート。** 暗記カード、クイズ、表、PowerPointとWordへのエクスポート。',
           '**言語。** 公式サイト自体は約20言語で提供されていますが、モデルがどの言語で良好に回答するかは記載されていません。',
+          '**メール、ファイル、下書き。** 開発者によれば、バージョン0.1.52から、Gmail、iCloud、Yahooなどのメール（IMAP、アプリパスワード使用）についての質問、返信やWhatsAppメッセージの下書き、受信トレイの整理、内容によるファイル検索ができます。OutlookとMicrosoft 365には対応していません。',
         ],
       },
       privacy: {
@@ -1347,6 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**プライバシーポリシーによれば、会話、文書、画像、記憶、設定はユーザーのコンピューター上で作成・保存され、開発者はそれらを受け取らないとしています。** 会社が扱うのは、購入情報（メールアドレス、氏名、請求先の国、Stripe経由の支払い情報）、GoogleまたはMicrosoftでのサインイン、モデルや更新を取得する際のダウンロードサーバーのログです。購入記録はスペインの税法に基づき6年間保管されます。',
           'アプリはPC上に診断ログを保存し、会話を含めない設計ですが、ファイル名が含まれることがあり、ユーザーが送信した場合にのみ開発者に届きます。コンテンツについて公式サイトは、GreenCubeは独自のフィルターを加えず、モデルを再学習せずに率直に答えるよう誘導しているため、モデルが回答を拒否することもあるとしています。人への危害、児童の搾取、窃盗、アカウントへの不正侵入には協力せず、率直に答える設定はオフにできます。',
+          '**メール機能を使うと、PCの外に出る情報が増えることがあります。** 開発者によれば、アプリはメール事業者と通信し、Googleを接続した場合はGoogleとも通信します。オンライン機能は検索語を検索エンジンや公開情報サービスに送ります。プライバシーポリシー（2026年12月2日施行）には、Cookieを使わないサイト訪問の記録と、Google広告経由の購入者について広告クリックID、購入日時、価格をGoogle Adsに送ることも記載されています。',
         ],
         callouts: [
           {
@@ -1378,8 +1392,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '確認できなかった点',
         items: [
           '**実際の使用感。** PromptQuorumはアプリを動かしていないため、回答の質、速度、画像の出来は評価していません。',
-          '**実行エンジンとモデル。** 名前が挙がっているのはGemma 4 E2BとE4Bだけで、推論エンジンやほかのモデルを示す公開情報はありません。',
-          '**バージョンと経過期間。** アプリはまだ0.1.x系のバージョン番号で、変更履歴やリリース履歴も公開されていません。',
+          '**実行エンジンとモデル。** 確認した公開情報に推論エンジンの名称はなく、ほかのモデルや手持ちの.ggufファイルがどの程度動作するかは確認していません。',
+          '**バージョンと経過期間。** アプリはまだ0.1.x系のバージョン番号です。開発者は変更履歴を公開しています。',
           '**第三者による確認。** アプリのソースコードは公開されておらず、通信やコンテンツ設定を第三者が検証したレビューもありません。',
         ],
       },
@@ -1430,8 +1444,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GreenCube公式サイト](https://greencube.app) — 製品概要、価格、ハードウェア区分、FAQ（2026年10月30日確認）。',
           '[GreenCube購入ページ](https://greencube.app/buy) — 価格、返金期間、構造化データ。',
-          '[GreenCube更新フィード](https://models.greencube.app/updates/latest.json) — バージョン0.1.49、2026年11月5日公開。',
-          '[GreenCubeのプライバシーポリシー](https://legal.greencube.app/privacy) — データの扱いと法的根拠（施行日：2026年10月13日）。',
+          '[GreenCube更新フィード](https://models.greencube.app/updates/latest.json) — バージョン0.1.54、2026年12月11日公開。',
+          '[GreenCubeのプライバシーポリシー](https://legal.greencube.app/privacy) — データの扱いと法的根拠（施行日：2026年12月2日）。',
+          '[GreenCubeの変更履歴](https://blog.greencube.app/blog/changelog) — バージョン0.1.52〜0.1.54（2026年12月14日確認）。',
         ],
       },
       relatedReading: {
@@ -1450,16 +1465,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-pt.webp',
     title: 'Análise do GreenCube: IA offline de compra única para Windows',
     seoTitle: 'Análise do GreenCube: IA offline de compra única',
     intro:
-      'O GreenCube é um app para Windows que executa os modelos Gemma 4 do Google no seu próprio PC para conversar, programar, gerar imagens e ler arquivos, vendido por um único pagamento de 9,99 euros em vez de uma assinatura. É um produto jovem (versão 0.1.49, atualizada em 5 de novembro de 2026) de uma empresa espanhola, por isso esta análise se limita ao que dizem o site, o feed do instalador e a política de privacidade, consultados em 30 de outubro de 2026, com as correções do fundador e nova verificação do feed em 6 de novembro de 2026.',
+      'O GreenCube é um app para Windows que executa os modelos Gemma 4 do Google no seu próprio PC para conversar, programar, gerar imagens e ler arquivos, vendido por um único pagamento de 19,99 euros em vez de uma assinatura. É um produto jovem (versão 0.1.54, atualizada em 11 de dezembro de 2026) de uma empresa espanhola, por isso esta análise se limita ao que dizem o site, o feed do instalador e a política de privacidade, consultados em 30 de outubro de 2026, com as correções do fundador e nova verificação do feed em 6 de novembro de 2026. Em 14 de dezembro de 2026, o preço, a versão e a política de privacidade foram verificados novamente, assim como o changelog do desenvolvedor.',
     metaDescription:
-      'Análise do GreenCube: IA para Windows vendida uma vez por 9,99 euros, com Gemma 4 offline. Requisitos, níveis de hardware, dados e dúvidas em aberto.',
+      'Análise do GreenCube: IA para Windows vendida uma vez por 19,99 euros, com Gemma 4 offline. Requisitos, níveis de hardware, dados e dúvidas em aberto.',
     twitterDescription:
       'Análise do GreenCube: uma IA de compra única para Windows que executa o Gemma 4 offline. Preço, níveis de hardware, fluxo de dados e o que as fontes não confirmam.',
     audience:
@@ -1478,19 +1493,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**O GreenCube (versão 0.1.49, atualizada em 5 de novembro de 2026) é um app para Windows 10 e 11 que executa o Gemma 4 no seu próprio PC e, segundo o desenvolvedor, mantém conversas, arquivos e imagens na máquina.** É de código fechado e só para Windows. O PromptQuorum não o instalou nem o testou; tudo o que está aqui vem do site do desenvolvedor, do feed do instalador e da política de privacidade.',
+      '**O GreenCube (versão 0.1.54, atualizada em 11 de dezembro de 2026) é um app para Windows 10 e 11 que executa o Gemma 4 no seu próprio PC e, segundo o desenvolvedor, mantém conversas, arquivos e imagens na máquina.** É de código fechado e só para Windows. O PromptQuorum não o instalou nem o testou; tudo o que está aqui vem do site do desenvolvedor, do feed do instalador e da política de privacidade.',
     quickAnswerTop: {
       pt: {
         question: 'O GreenCube realmente funciona offline?',
         answer:
-          'Segundo o desenvolvedor, sim, depois de uma configuração: você precisa de internet uma vez para entrar na conta e baixar o modelo, e depois ele roda sem conexão. Ele só fica online para atualizações ou quando você ativa a opção Online.',
+          'Segundo o desenvolvedor, sim, depois de uma configuração: você precisa de internet uma vez para entrar na conta e baixar o modelo, e depois ele roda sem conexão. Ele só fica online para atualizações ou quando você ativa a opção Online. Segundo o desenvolvedor, os recursos de e-mail, Google e agendamentos também precisam de conexão.',
         bullets: [
           'A conta existe apenas para confirmar que você pagou, segundo o site e a política de privacidade.',
           'O modelo é escolhido pelo nível do seu hardware, de Seed (sem placa de vídeo) a Thrive.',
           'A geração de imagens exige pelo menos 12 GB de RAM.',
           'Há uma só versão e um só preço, com prazo de reembolso de 15 dias.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1518,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O GreenCube é uma IA para desktop Windows vendida uma vez por 9,99 euros, que executa o Gemma 4 no seu próprio PC e funciona offline depois do primeiro download.',
+            text: 'O GreenCube é uma IA para desktop Windows vendida uma vez por 19,99 euros, que executa o Gemma 4 no seu próprio PC e funciona offline depois do primeiro download.',
           },
           {
             type: 'plain-terms',
@@ -1526,16 +1541,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a versão mais recente, 0.1.49, foi publicada em 5 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica.',
+          'Manutenção: a versão mais recente, 0.1.54, foi publicada em 11 de dezembro de 2026, então nenhum aviso de projeto abandonado se aplica.',
           'Custo: um único pagamento, sem renovação; segundo o site, há reembolso integral em até 15 dias mediante pedido.',
           'Aparelho: Windows 10 ou 11 com 8 GB de RAM ou mais; não há versão para macOS nem Linux.',
-          'Modelos: Gemma 4 E2B ou E4B, escolhidos pelo nível do seu hardware.',
+          'Modelos: Gemma 4 E2B ou E4B conforme o nível de hardware; desde a versão 0.1.54, segundo o desenvolvedor, também modelos ajustados a placas de vídeo de 6 a 24 GB e seus próprios arquivos .gguf.',
           'Transparência: código fechado, número de versão 0.x e uma empresa como editora (Edunexis SL, Espanha).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site do desenvolvedor, no feed do instalador e na política de privacidade, consultados em 30 de outubro de 2026, com as correções do fundador e nova verificação do feed em 6 de novembro de 2026. O PromptQuorum não instalou, testou nem mediu o app.',
+            text: 'Esta análise se baseia no site do desenvolvedor, no feed do instalador e na política de privacidade, consultados em 30 de outubro de 2026, com as correções do fundador e nova verificação do feed em 6 de novembro de 2026. O PromptQuorum não instalou, testou nem mediu o app. Em 14 de dezembro de 2026, o preço, a versão e a política de privacidade foram verificados novamente, assim como o changelog do desenvolvedor.',
           },
         ],
       },
@@ -1543,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'O que é o GreenCube?',
         content: [
-          '**O GreenCube é um assistente de IA para desktop que roda no seu próprio PC com Windows, sem limite de mensagens, sem créditos e sem mensalidade.** O site lista chat e redação, geração de código e de páginas web, geração de imagens, leitura de PDFs e fotos e ferramentas de estudo como flashcards e quizzes, além de exportação para PowerPoint e Word. Diagramas já está disponível, então o app também desenha diagramas e gráficos sob demanda; Automações continua aparecendo como «em breve».',
+          '**O GreenCube é um assistente de IA para desktop que roda no seu próprio PC com Windows, sem limite de mensagens, sem créditos e sem mensalidade.** O site lista chat e redação, geração de código e de páginas web, geração de imagens, leitura de PDFs e fotos e ferramentas de estudo como flashcards e quizzes, além de exportação para PowerPoint e Word. Diagramas já está disponível, então o app também desenha diagramas e gráficos sob demanda.',
           'Ele é publicado pela Edunexis SL, de Cartagena, na Espanha, com o nome de produto [GreenCube](https://greencube.app). O FAQ do próprio desenvolvedor é franco sobre a troca: as maiores IAs na nuvem são mais inteligentes, e o GreenCube oferece, em vez disso, ausência de limites, uso offline e propriedade.',
         ],
       },
@@ -1557,12 +1572,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Plataforma', 'Detalhes': 'Windows 10 e 11' },
           { 'Item': 'Download', 'Detalhes': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { 'Item': 'Preço', 'Detalhes': '€ 9,99 (US$ 9,99), pagos uma só vez' },
+          { 'Item': 'Preço', 'Detalhes': '€ 19,99 (US$ 19,99), pagos uma só vez' },
           { 'Item': 'Site', 'Detalhes': '[greencube.app](https://greencube.app)' },
           { 'Item': 'Política de privacidade', 'Detalhes': '[Política de privacidade do GreenCube](https://legal.greencube.app/privacy)' },
           { 'Item': 'Código-fonte', 'Detalhes': 'Não encontrado para o app' },
         ],
-        note: 'Versão analisada: 0.1.49, publicada em 5 de novembro de 2026 segundo o [feed de atualizações](https://models.greencube.app/updates/latest.json) do desenvolvedor. Os dados estruturados da página de compra diziam «1.0» na primeira verificação; segundo o fundador, foi um erro e já foi corrigido. Esta análise segue o feed porque ele descreve a versão que os usuários recebem. O único repositório público da organização do desenvolvedor no GitHub é o do site, não o do app.',
+        note: 'Versão analisada: 0.1.54, publicada em 11 de dezembro de 2026 segundo o [feed de atualizações](https://models.greencube.app/updates/latest.json) do desenvolvedor. Os dados estruturados da página de compra diziam «1.0» na primeira verificação; segundo o fundador, foi um erro e já foi corrigido. Esta análise segue o feed porque ele descreve a versão que os usuários recebem. O único repositório público da organização do desenvolvedor no GitHub é o do site, não o do app.',
       },
       requirements: {
         id: 'requirements',
@@ -1577,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Nível': 'Bloom', 'Requisito': 'Placa com 8 GB ou mais, ou placa de 4 GB com 16 GB de RAM' },
           { 'Nível': 'Thrive', 'Requisito': 'Placa com 8 GB ou mais e 24 GB de RAM ou mais' },
         ],
-        note: 'Sem placa de vídeo ele funciona, mas é mais lento. A geração de imagens exige pelo menos 12 GB de RAM. O instalador tem 36.8 MB; o download do modelo soma alguns gigabytes. A linha Sprout segue a correção do fundador; as demais linhas seguem o site.',
+        note: 'Sem placa de vídeo ele funciona, mas é mais lento. A geração de imagens exige pelo menos 12 GB de RAM. O instalador tem 40.9 MB; o download do modelo soma alguns gigabytes. A linha Sprout segue a correção do fundador; as demais linhas seguem o site.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1620,6 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Imagens.** Geração de imagens em máquinas com pelo menos 12 GB de RAM.',
           '**Estudo e exportação.** Flashcards, quizzes, tabelas e exportação para PowerPoint e Word.',
           '**Idiomas.** O próprio site é oferecido em cerca de 20 idiomas; não se informa em quais idiomas o modelo responde bem.',
+          '**E-mail, arquivos e rascunhos.** Desde a versão 0.1.52, segundo o desenvolvedor: perguntas sobre Gmail, iCloud, Yahoo e outros e-mails IMAP (com senha de app), respostas e mensagens de WhatsApp preparadas, organização da caixa de entrada e busca de arquivos pelo conteúdo. Outlook e Microsoft 365 não são compatíveis.',
         ],
       },
       privacy: {
@@ -1628,6 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo a política de privacidade, conversas, documentos, imagens, memórias e configurações são criados e armazenados no seu computador, e o desenvolvedor diz que nunca os recebe.** O que a empresa trata é a compra (e-mail, nome, país de cobrança, dados de pagamento via Stripe), o login com Google ou Microsoft e os registros do servidor de downloads quando modelos ou atualizações são baixados. Os registros de compra são guardados por seis anos, conforme a lei tributária espanhola.',
           'O app mantém no seu PC registros de diagnóstico projetados para não incluir conversas, embora nomes de arquivos possam aparecer, e eles só chegam ao desenvolvedor se você os enviar. Quanto ao conteúdo, o site diz que o GreenCube não adiciona filtro próprio e orienta seus modelos a responder com franqueza sem retreiná-los, de modo que eles ainda podem recusar pedidos; ele não ajuda com danos a pessoas, exploração infantil, roubo ou invasão de contas, e a configuração de respostas francas pode ser desativada.',
+          '**Com os recursos de e-mail, mais dados podem sair do PC quando você os usa.** Segundo o desenvolvedor, o app se comunica com seu provedor de e-mail e, se você conectar o Google, com o Google; a opção Online envia termos de busca a buscadores e serviços públicos de informação. A política de privacidade (em vigor desde 2 de dezembro de 2026) descreve ainda um registro de visitas ao site sem cookies e, para compradores que chegam por um anúncio do Google, o envio ao Google Ads do identificador do clique, do horário e do preço da compra.',
         ],
         callouts: [
           {
@@ -1659,8 +1676,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que não conseguimos verificar',
         items: [
           '**Qualidade no uso real.** O PromptQuorum não executou o app, então qualidade das respostas, velocidade e resultados de imagem não foram avaliados.',
-          '**Motor e modelos.** Apenas o Gemma 4 E2B e o E4B são citados; nenhuma fonte pública nomeia o motor de inferência nem lista outros modelos.',
-          '**Versão e idade.** O app ainda está na versão 0.1.x, e não há changelog nem histórico de versões publicado.',
+          '**Motor e modelos.** Nenhuma das fontes públicas consultadas nomeia o motor de inferência, e não se verificou como outros modelos ou seus arquivos .gguf funcionam.',
+          '**Versão e idade.** O app ainda está na versão 0.1.x; o desenvolvedor publica um changelog.',
           '**Verificações independentes.** O app não tem código-fonte público nem revisão de terceiros do tráfego de rede ou das configurações de conteúdo.',
         ],
       },
@@ -1711,8 +1728,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Site do GreenCube](https://greencube.app) — visão geral do produto, preços, níveis de hardware e FAQ, consultados em 30 de outubro de 2026.',
           '[Página de compra do GreenCube](https://greencube.app/buy) — preço, prazo de reembolso e dados estruturados.',
-          '[Feed de atualizações do GreenCube](https://models.greencube.app/updates/latest.json) — versão 0.1.49, publicada em 5 de novembro de 2026.',
-          '[Política de privacidade do GreenCube](https://legal.greencube.app/privacy) — tratamento de dados e base legal, em vigor desde 13 de outubro de 2026.',
+          '[Feed de atualizações do GreenCube](https://models.greencube.app/updates/latest.json) — versão 0.1.54, publicada em 11 de dezembro de 2026.',
+          '[Política de privacidade do GreenCube](https://legal.greencube.app/privacy) — tratamento de dados e base legal, em vigor desde 2 de dezembro de 2026.',
+          '[Changelog do GreenCube](https://blog.greencube.app/blog/changelog) — versões 0.1.52 a 0.1.54, consultado em 14 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1731,16 +1749,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-ar.webp',
     title: 'مراجعة GreenCube: ذكاء اصطناعي دون إنترنت لـ Windows بدفعة واحدة',
     seoTitle: 'مراجعة GreenCube: ذكاء اصطناعي دون إنترنت لـ Windows',
     intro:
-      'GreenCube تطبيق سطح مكتب لـ Windows يشغّل نماذج Gemma 4 من Google على جهازك الشخصي للدردشة والبرمجة وتوليد الصور وقراءة الملفات، ويُباع بدفعة واحدة قدرها 9.99 يورو بدلًا من اشتراك. هو منتج حديث (الإصدار 0.1.49، حُدّث في 5 نوفمبر 2026) من شركة إسبانية، لذلك تقتصر هذه المراجعة على ما يذكره موقعه وخلاصة التحديثات في مثبّته وسياسة الخصوصية، بحسب الاطلاع عليها في 30 أكتوبر 2026، مع تصحيحات المؤسس وإعادة فحص خلاصة التحديثات في 6 نوفمبر 2026.',
+      'GreenCube تطبيق سطح مكتب لـ Windows يشغّل نماذج Gemma 4 من Google على جهازك الشخصي للدردشة والبرمجة وتوليد الصور وقراءة الملفات، ويُباع بدفعة واحدة قدرها 19.99 يورو بدلًا من اشتراك. هو منتج حديث (الإصدار 0.1.54، حُدّث في 11 ديسمبر 2026) من شركة إسبانية، لذلك تقتصر هذه المراجعة على ما يذكره موقعه وخلاصة التحديثات في مثبّته وسياسة الخصوصية، بحسب الاطلاع عليها في 30 أكتوبر 2026، مع تصحيحات المؤسس وإعادة فحص خلاصة التحديثات في 6 نوفمبر 2026. وفي 14 ديسمبر 2026 أُعيد التحقق من السعر والإصدار وسياسة الخصوصية، ومن سجل التغييرات لدى المطوّر.',
     metaDescription:
-      'مراجعة GreenCube: ذكاء اصطناعي لـ Windows يُباع مرة واحدة بـ 9.99 يورو ويشغّل Gemma 4 دون إنترنت. المتطلبات والعتاد وتدفق البيانات وما لم يُتحقق منه.',
+      'مراجعة GreenCube: ذكاء اصطناعي لـ Windows يُباع مرة واحدة بـ 19.99 يورو ويشغّل Gemma 4 دون إنترنت. المتطلبات والعتاد وتدفق البيانات وما لم يُتحقق منه.',
     twitterDescription:
       'مراجعة GreenCube: ذكاء اصطناعي لـ Windows بشراء لمرة واحدة يشغّل Gemma 4 دون إنترنت. السعر ومستويات العتاد وتدفق البيانات وما لا تؤكده المصادر.',
     audience:
@@ -1759,19 +1777,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube (الإصدار 0.1.49، حُدّث في 5 نوفمبر 2026) تطبيق لنظامي Windows 10 و11 يشغّل Gemma 4 على جهازك، وتبقى المحادثات والملفات والصور على الجهاز بحسب مطوّره.** وهو مغلق المصدر ويعمل على Windows فقط. لم يثبّته PromptQuorum ولم يختبره؛ وكل ما يرد هنا مصدره موقع المطوّر وخلاصة التحديثات في المثبّت وسياسة الخصوصية.',
+      '**GreenCube (الإصدار 0.1.54، حُدّث في 11 ديسمبر 2026) تطبيق لنظامي Windows 10 و11 يشغّل Gemma 4 على جهازك، وتبقى المحادثات والملفات والصور على الجهاز بحسب مطوّره.** وهو مغلق المصدر ويعمل على Windows فقط. لم يثبّته PromptQuorum ولم يختبره؛ وكل ما يرد هنا مصدره موقع المطوّر وخلاصة التحديثات في المثبّت وسياسة الخصوصية.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل GreenCube فعلًا دون إنترنت؟',
         answer:
-          'بحسب المطوّر، نعم بعد إعداد واحد: تحتاج إلى الإنترنت مرة واحدة لتسجيل الدخول وتنزيل النموذج، ثم يعمل دون اتصال. ولا يتصل بالإنترنت إلا للتحديثات أو عند تشغيل خيار «Online».',
+          'بحسب المطوّر، نعم بعد إعداد واحد: تحتاج إلى الإنترنت مرة واحدة لتسجيل الدخول وتنزيل النموذج، ثم يعمل دون اتصال. ولا يتصل بالإنترنت إلا للتحديثات أو عند تشغيل خيار «Online». وبحسب المطوّر، تحتاج ميزات البريد وGoogle والحجوزات أيضًا إلى اتصال.',
         bullets: [
           'الحساب موجود فقط للتحقق من أنك دفعت، بحسب الموقع وسياسة الخصوصية.',
           'يُختار النموذج بحسب مستوى عتادك، من Seed (دون بطاقة رسوميات) إلى Thrive.',
           'يتطلب توليد الصور 12 GB على الأقل من RAM.',
           'هناك إصدار واحد وسعر واحد، مع مهلة استرداد مدتها 15 يومًا.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1799,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCube ذكاء اصطناعي لسطح مكتب Windows يُباع مرة واحدة بـ 9.99 يورو ويشغّل Gemma 4 على جهازك، ويعمل دون إنترنت بعد التنزيل الأول.',
+            text: 'GreenCube ذكاء اصطناعي لسطح مكتب Windows يُباع مرة واحدة بـ 19.99 يورو ويشغّل Gemma 4 على جهازك، ويعمل دون إنترنت بعد التنزيل الأول.',
           },
           {
             type: 'plain-terms',
@@ -1807,16 +1825,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: صدر أحدث إصدار، 0.1.49، في 5 نوفمبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: صدر أحدث إصدار، 0.1.54، في 11 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
           'التكلفة: دفعة واحدة دون تجديد؛ ويقول الموقع إن الاسترداد الكامل متاح خلال 15 يومًا عند الطلب.',
           'الجهاز: Windows 10 أو 11 بذاكرة RAM لا تقل عن 8 GB؛ ولا توجد نسخة لـ macOS أو Linux.',
-          'النماذج: Gemma 4 E2B أو E4B بحسب مستوى عتادك.',
+          'النماذج: Gemma 4 E2B أو E4B بحسب مستوى العتاد؛ ومنذ الإصدار 0.1.54، بحسب المطوّر، نماذج تناسب بطاقات الرسوميات من 6 إلى 24 GB وملفات .gguf الخاصة بك أيضًا.',
           'الشفافية: مغلق المصدر، ورقم إصدار 0.x، وناشر شركة (Edunexis SL، إسبانيا).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى موقع المطوّر وخلاصة التحديثات في المثبّت وسياسة الخصوصية، بحسب الاطلاع عليها في 30 أكتوبر 2026، مع تصحيحات المؤسس وإعادة فحص خلاصة التحديثات في 6 نوفمبر 2026. لم يثبّت PromptQuorum التطبيق ولم يختبره أو يقِس أداءه.',
+            text: 'تستند هذه المراجعة إلى موقع المطوّر وخلاصة التحديثات في المثبّت وسياسة الخصوصية، بحسب الاطلاع عليها في 30 أكتوبر 2026، مع تصحيحات المؤسس وإعادة فحص خلاصة التحديثات في 6 نوفمبر 2026. لم يثبّت PromptQuorum التطبيق ولم يختبره أو يقِس أداءه. وفي 14 ديسمبر 2026 أُعيد التحقق من السعر والإصدار وسياسة الخصوصية، ومن سجل التغييرات لدى المطوّر.',
           },
         ],
       },
@@ -1824,7 +1842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'ما هو GreenCube؟',
         content: [
-          '**GreenCube مساعد ذكاء اصطناعي لسطح المكتب يعمل على جهاز Windows الخاص بك، دون حد للرسائل ودون أرصدة ودون رسوم شهرية.** يسرد الموقع الدردشة والكتابة، وتوليد الشيفرة وصفحات الويب، وتوليد الصور، وقراءة ملفات PDF والصور، وأدوات الدراسة مثل البطاقات التعليمية والاختبارات، إضافة إلى التصدير إلى PowerPoint وWord. وقد صدرت ميزة الرسوم التوضيحية فعلًا، فيرسم التطبيق الآن مخططات ورسومًا بيانية عند الطلب، بينما لا تزال الأتمتة معروضة على أنها قادمة قريبًا.',
+          '**GreenCube مساعد ذكاء اصطناعي لسطح المكتب يعمل على جهاز Windows الخاص بك، دون حد للرسائل ودون أرصدة ودون رسوم شهرية.** يسرد الموقع الدردشة والكتابة، وتوليد الشيفرة وصفحات الويب، وتوليد الصور، وقراءة ملفات PDF والصور، وأدوات الدراسة مثل البطاقات التعليمية والاختبارات، إضافة إلى التصدير إلى PowerPoint وWord. وقد صدرت ميزة الرسوم التوضيحية فعلًا، فيرسم التطبيق الآن مخططات ورسومًا بيانية عند الطلب.',
           'ينشره Edunexis SL من قرطاجنة في إسبانيا تحت اسم المنتج [GreenCube](https://greencube.app). وتتحدث الأسئلة الشائعة لدى المطوّر نفسه بصراحة عن المفاضلة: أكبر أنظمة الذكاء الاصطناعي السحابية أذكى، ويقدّم GreenCube بدلًا من ذلك استخدامًا بلا حدود ودون إنترنت وملكية.',
         ],
       },
@@ -1838,12 +1856,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'البند': 'المنصة', 'التفاصيل': 'Windows 10 و11' },
           { 'البند': 'التنزيل', 'التفاصيل': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { 'البند': 'السعر', 'التفاصيل': '9.99 € (9.99 US$)، تُدفع مرة واحدة' },
+          { 'البند': 'السعر', 'التفاصيل': '19.99 € (19.99 US$)، تُدفع مرة واحدة' },
           { 'البند': 'الموقع', 'التفاصيل': '[greencube.app](https://greencube.app)' },
           { 'البند': 'سياسة الخصوصية', 'التفاصيل': '[سياسة خصوصية GreenCube](https://legal.greencube.app/privacy)' },
           { 'البند': 'الشيفرة المصدرية', 'التفاصيل': 'لم نعثر على شيفرة للتطبيق' },
         ],
-        note: 'الإصدار المراجَع: 0.1.49، صدر في 5 نوفمبر 2026 بحسب [خلاصة التحديثات](https://models.greencube.app/updates/latest.json) لدى المطوّر. كانت البيانات المنظمة في صفحة الشراء تذكر الرقم «1.0» عند الفحص الأول؛ ويقول المؤسس إن ذلك كان خطأً وقد جرى إصلاحه. وتتبع هذه المراجعة الخلاصة لأنها تصف النسخة التي يتلقاها المستخدمون. المستودع العلني الوحيد في منظمة المطوّر على GitHub هو الموقع، وليس التطبيق.',
+        note: 'الإصدار المراجَع: 0.1.54، صدر في 11 ديسمبر 2026 بحسب [خلاصة التحديثات](https://models.greencube.app/updates/latest.json) لدى المطوّر. كانت البيانات المنظمة في صفحة الشراء تذكر الرقم «1.0» عند الفحص الأول؛ ويقول المؤسس إن ذلك كان خطأً وقد جرى إصلاحه. وتتبع هذه المراجعة الخلاصة لأنها تصف النسخة التي يتلقاها المستخدمون. المستودع العلني الوحيد في منظمة المطوّر على GitHub هو الموقع، وليس التطبيق.',
       },
       requirements: {
         id: 'requirements',
@@ -1858,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المستوى': 'Bloom', 'المتطلبات': 'بطاقة بذاكرة 8 GB أو أكثر، أو بطاقة 4 GB مع 16 GB من RAM' },
           { 'المستوى': 'Thrive', 'المتطلبات': 'بطاقة بذاكرة 8 GB أو أكثر مع 24 GB من RAM أو أكثر' },
         ],
-        note: 'يعمل دون بطاقة رسوميات لكن ببطء أكبر. يتطلب توليد الصور 12 GB على الأقل من RAM. حجم المثبّت 36.8 MB، ويضيف تنزيل النموذج بضعة غيغابايت. يتبع صف Sprout تصحيح المؤسس، وتتبع الصفوف الأخرى الموقع.',
+        note: 'يعمل دون بطاقة رسوميات لكن ببطء أكبر. يتطلب توليد الصور 12 GB على الأقل من RAM. حجم المثبّت 40.9 MB، ويضيف تنزيل النموذج بضعة غيغابايت. يتبع صف Sprout تصحيح المؤسس، وتتبع الصفوف الأخرى الموقع.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1901,6 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الصور.** توليد الصور على الأجهزة التي تملك 12 GB على الأقل من RAM.',
           '**الدراسة والتصدير.** بطاقات تعليمية واختبارات وجداول، وتصدير إلى PowerPoint وWord.',
           '**اللغات.** يتوفر الموقع نفسه بنحو 20 لغة؛ أما اللغات التي يجيب بها النموذج جيدًا فلم تُذكر.',
+          '**البريد والملفات والمسودات.** منذ الإصدار 0.1.52، بحسب المطوّر: أسئلة عن Gmail وiCloud وYahoo وغيرها من بريد IMAP (بكلمة مرور خاصة بالتطبيق)، وإعداد ردود ورسائل WhatsApp، وترتيب صندوق الوارد، والعثور على الملفات بحسب محتواها. لا يدعم Outlook ولا Microsoft 365.',
         ],
       },
       privacy: {
@@ -1909,6 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب سياسة الخصوصية، تُنشأ المحادثات والمستندات والصور والذكريات والإعدادات وتُخزَّن على حاسوبك، ويقول المطوّر إنه لا يستقبلها أبدًا.** أما ما تتعامل معه الشركة فعلًا فهو عملية الشراء (البريد الإلكتروني والاسم وبلد الفوترة وبيانات الدفع عبر Stripe)، وتسجيل الدخول عبر Google أو Microsoft، وسجلات خادم التنزيل عند جلب النماذج أو التحديثات. وتُحفظ سجلات الشراء ست سنوات بموجب القانون الضريبي الإسباني.',
           'يحتفظ التطبيق بسجلات تشخيصية على جهازك صُمّمت لتستثني المحادثات، وإن كان من الممكن أن تظهر أسماء الملفات، ولا تصل إلى المطوّر إلا إذا أرسلتها بنفسك. وفي شأن المحتوى، يقول الموقع إن GreenCube لا يضيف مرشحًا خاصًا به ويوجّه نماذجه إلى الإجابة بصراحة دون إعادة تدريبها، لذلك قد ترفض أحيانًا؛ ولن يساعد في إيذاء الناس أو استغلال الأطفال أو السرقة أو اختراق الحسابات، ويمكن إيقاف إعداد الإجابة الصريحة.',
+          '**مع ميزات البريد قد يخرج من الجهاز قدر أكبر من البيانات عند استخدامها.** بحسب المطوّر، يتواصل التطبيق مع مزوّد بريدك، ومع Google إذا ربطت حسابك، ويرسل خيار «Online» عبارات البحث إلى محركات بحث وخدمات معلومات عامة. وتذكر سياسة الخصوصية (السارية من 2 ديسمبر 2026) أيضًا تسجيل زيارات الموقع دون ملفات تعريف الارتباط، وإرسال معرّف النقرة ووقت الشراء والسعر إلى Google Ads للمشترين القادمين من إعلان Google.',
         ],
         callouts: [
           {
@@ -1940,8 +1960,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما لم نتمكن من التحقق منه',
         items: [
           '**الجودة في الاستخدام الفعلي.** لم يشغّل PromptQuorum التطبيق، لذا لم تُقيَّم جودة الإجابات ولا السرعة ولا نتائج الصور.',
-          '**محرك التشغيل والنماذج.** لم يُذكر سوى Gemma 4 E2B وE4B؛ ولا يذكر أي مصدر علني محرك الاستدلال ولا قائمة بنماذج أخرى.',
-          '**الإصدار والعمر.** لا يزال رقم إصدار التطبيق 0.1.x، ولا يُنشر سجل تغييرات ولا تاريخ إصدارات.',
+          '**محرك التشغيل والنماذج.** لا يذكر أي من المصادر العلنية المراجَعة محرك الاستدلال، ولم يُتحقق من أداء النماذج الأخرى أو ملفات .gguf الخاصة بك.',
+          '**الإصدار والعمر.** لا يزال رقم إصدار التطبيق 0.1.x، وينشر المطوّر سجلًا للتغييرات.',
           '**فحوص مستقلة.** لا شيفرة مصدرية علنية للتطبيق، ولا مراجعة من طرف ثالث لحركة شبكته أو لإعدادات المحتوى فيه.',
         ],
       },
@@ -1992,8 +2012,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[موقع GreenCube](https://greencube.app) — نظرة عامة على المنتج والأسعار ومستويات العتاد والأسئلة الشائعة، بحسب الاطلاع عليه في 30 أكتوبر 2026.',
           '[صفحة شراء GreenCube](https://greencube.app/buy) — السعر ومهلة الاسترداد والبيانات المنظمة.',
-          '[خلاصة تحديثات GreenCube](https://models.greencube.app/updates/latest.json) — الإصدار 0.1.49، صدر في 5 نوفمبر 2026.',
-          '[سياسة خصوصية GreenCube](https://legal.greencube.app/privacy) — معالجة البيانات والأساس القانوني، سارية من 13 أكتوبر 2026.',
+          '[خلاصة تحديثات GreenCube](https://models.greencube.app/updates/latest.json) — الإصدار 0.1.54، صدر في 11 ديسمبر 2026.',
+          '[سياسة خصوصية GreenCube](https://legal.greencube.app/privacy) — معالجة البيانات والأساس القانوني، سارية من 2 ديسمبر 2026.',
+          '[سجل تغييرات GreenCube](https://blog.greencube.app/blog/changelog) — الإصدارات من 0.1.52 إلى 0.1.54، بحسب الاطلاع في 14 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -2012,16 +2033,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-zh.webp',
     title: 'GreenCube 评测：Windows 上一次性买断的离线 AI',
     seoTitle: 'GreenCube 评测：Windows 买断制离线 AI',
     intro:
-      'GreenCube 是一款 Windows 桌面应用，在你自己的电脑上运行 Google 的 Gemma 4 模型，用于聊天、编程、图像生成和读取文件，不按订阅收费，只需一次性支付 9.99 欧元。它是一款很新的产品（0.1.49 版，2026 年 11 月 5 日更新），出自一家西班牙公司，因此本评测只依据其官网、安装程序更新源和隐私政策的说法（2026 年 10 月 30 日查阅，并于 2026 年 11 月 6 日纳入创始人的更正、重新核对更新源）。',
+      'GreenCube 是一款 Windows 桌面应用，在你自己的电脑上运行 Google 的 Gemma 4 模型，用于聊天、编程、图像生成和读取文件，不按订阅收费，只需一次性支付 19.99 欧元。它是一款很新的产品（0.1.54 版，2026 年 12 月 11 日更新），出自一家西班牙公司，因此本评测只依据其官网、安装程序更新源和隐私政策的说法（2026 年 10 月 30 日查阅，并于 2026 年 11 月 6 日纳入创始人的更正、重新核对更新源）。价格、版本、隐私政策以及开发者的更新日志已于 2026 年 12 月 14 日再次核对。',
     metaDescription:
-      'GreenCube 评测：一次付费 9.99 欧元的 Windows 桌面 AI，离线运行 Gemma 4。系统要求、硬件档位、数据流向及未经证实的问题。',
+      'GreenCube 评测：一次付费 19.99 欧元的 Windows 桌面 AI，离线运行 Gemma 4。系统要求、硬件档位、数据流向及未经证实的问题。',
     twitterDescription:
       'GreenCube 评测：一次性买断、离线运行 Gemma 4 的 Windows AI。价格、硬件档位、数据流向，以及资料中未确认的内容。',
     audience:
@@ -2040,19 +2061,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube（0.1.49 版，2026 年 11 月 5 日更新）是一款适用于 Windows 10 和 11 的应用，在你自己的电脑上运行 Gemma 4，据开发者称，聊天、文件和图像都保留在本机。** 它是闭源应用，仅支持 Windows。PromptQuorum 没有安装或测试过它；这里的每项陈述都来自开发者的官网、安装程序更新源和隐私政策。',
+      '**GreenCube（0.1.54 版，2026 年 12 月 11 日更新）是一款适用于 Windows 10 和 11 的应用，在你自己的电脑上运行 Gemma 4，据开发者称，聊天、文件和图像都保留在本机。** 它是闭源应用，仅支持 Windows。PromptQuorum 没有安装或测试过它；这里的每项陈述都来自开发者的官网、安装程序更新源和隐私政策。',
     quickAnswerTop: {
       zh: {
         question: 'GreenCube 真的能离线使用吗？',
         answer:
-          '据开发者称，完成一次设置后可以：你需要联网一次来登录并下载模型，之后无需连接即可运行。只有在更新时，或你打开“在线”选项时，它才会联网。',
+          '据开发者称，完成一次设置后可以：你需要联网一次来登录并下载模型，之后无需连接即可运行。只有在更新时，或你打开“在线”选项时，它才会联网。另外，据开发者称，邮件、Google 和预约功能也需要联网。',
         bullets: [
           '按官网和隐私政策，账号只用来核实你已付款。',
           '模型由你的硬件档位决定，从 Seed（无显卡）到 Thrive。',
           '图像生成至少需要 12 GB 内存（RAM）。',
           '只有一个版本、一个价格，并提供 15 天退款期。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2080,7 +2101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCube 是一款一次性付费 9.99 欧元的 Windows 桌面 AI，在你自己的电脑上运行 Gemma 4，首次下载后即可离线使用。',
+            text: 'GreenCube 是一款一次性付费 19.99 欧元的 Windows 桌面 AI，在你自己的电脑上运行 Gemma 4，首次下载后即可离线使用。',
           },
           {
             type: 'plain-terms',
@@ -2088,16 +2109,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护：最新版本 0.1.49 于 2026 年 11 月 5 日发布，因此不适用项目停更警告。',
+          '维护：最新版本 0.1.54 于 2026 年 12 月 11 日发布，因此不适用项目停更警告。',
           '费用：一次付款、无需续费；官网称 15 天内可应要求全额退款。',
           '设备：需要 8 GB 或更多内存的 Windows 10 或 11；没有 macOS 或 Linux 版本。',
-          '模型：Gemma 4 E2B 或 E4B，由你的硬件档位决定。',
+          '模型：按硬件档位使用 Gemma 4 E2B 或 E4B；据开发者称，自 0.1.54 版起还提供适配 6 至 24 GB 显卡的模型，也可使用你自己的 .gguf 文件。',
           '透明度：闭源、版本号为 0.x，发布者为公司（Edunexis SL，西班牙）。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测依据 2026 年 10 月 30 日查阅，并于 2026 年 11 月 6 日纳入创始人的更正、重新核对更新源的开发者官网、安装程序更新源和隐私政策。PromptQuorum 没有安装、测试或对该应用做基准测试。',
+            text: '本评测依据 2026 年 10 月 30 日查阅，并于 2026 年 11 月 6 日纳入创始人的更正、重新核对更新源的开发者官网、安装程序更新源和隐私政策。PromptQuorum 没有安装、测试或对该应用做基准测试。价格、版本、隐私政策以及开发者的更新日志已于 2026 年 12 月 14 日再次核对。',
           },
         ],
       },
@@ -2105,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'GreenCube 是什么？',
         content: [
-          '**GreenCube 是一款在你自己的 Windows 电脑上运行的桌面 AI 助手，没有消息数量限制、没有积分，也没有月费。** 官网列出的功能包括聊天与写作、代码和网页生成、图像生成、读取 PDF 和照片，以及闪卡和测验等学习工具，还可导出为 PowerPoint 和 Word。图表功能已经上线，可按需绘制图表和示意图；自动化仍显示为“即将推出”。',
+          '**GreenCube 是一款在你自己的 Windows 电脑上运行的桌面 AI 助手，没有消息数量限制、没有积分，也没有月费。** 官网列出的功能包括聊天与写作、代码和网页生成、图像生成、读取 PDF 和照片，以及闪卡和测验等学习工具，还可导出为 PowerPoint 和 Word。图表功能已经上线，可按需绘制图表和示意图。',
           '它由西班牙卡塔赫纳的 Edunexis SL 以产品名 [GreenCube](https://greencube.app) 发布。开发者自己的常见问题对取舍毫不讳言：最大的云端 AI 更聪明，而 GreenCube 提供的是无限制、离线使用和拥有权。',
         ],
       },
@@ -2119,12 +2140,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '项目': '平台', '详情': 'Windows 10 和 11' },
           { '项目': '下载', '详情': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { '项目': '价格', '详情': '€9.99（US$9.99），一次性付费' },
+          { '项目': '价格', '详情': '€19.99（US$19.99），一次性付费' },
           { '项目': '官网', '详情': '[greencube.app](https://greencube.app)' },
           { '项目': '隐私政策', '详情': '[GreenCube 隐私政策](https://legal.greencube.app/privacy)' },
           { '项目': '源代码', '详情': '未找到该应用的源代码' },
         ],
-        note: '评测版本：0.1.49，据开发者的[更新源](https://models.greencube.app/updates/latest.json)于 2026 年 11 月 5 日发布。购买页面的结构化数据在首次查阅时写的是“1.0”；创始人表示这是一个错误，现已修正。本评测以更新源为准，因为它描述的是用户实际收到的版本。开发者 GitHub 组织唯一的公开仓库是网站，不是应用。',
+        note: '评测版本：0.1.54，据开发者的[更新源](https://models.greencube.app/updates/latest.json)于 2026 年 12 月 11 日发布。购买页面的结构化数据在首次查阅时写的是“1.0”；创始人表示这是一个错误，现已修正。本评测以更新源为准，因为它描述的是用户实际收到的版本。开发者 GitHub 组织唯一的公开仓库是网站，不是应用。',
       },
       requirements: {
         id: 'requirements',
@@ -2139,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '档位': 'Bloom', '要求': '8 GB 或以上显存的显卡，或 4 GB 显卡搭配 16 GB 内存' },
           { '档位': 'Thrive', '要求': '8 GB 或以上显存的显卡，且内存 24 GB 或更多' },
         ],
-        note: '没有显卡也能运行，但速度较慢。图像生成至少需要 12 GB 内存。安装程序为 36.8 MB；模型下载还要再增加几 GB。 Sprout 一行依据创始人的更正，其余各行依据官网。',
+        note: '没有显卡也能运行，但速度较慢。图像生成至少需要 12 GB 内存。安装程序为 40.9 MB；模型下载还要再增加几 GB。 Sprout 一行依据创始人的更正，其余各行依据官网。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2182,6 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**图像。** 在至少有 12 GB 内存的电脑上生成图像。',
           '**学习与导出。** 闪卡、测验、表格，以及导出为 PowerPoint 和 Word。',
           '**语言。** 官网本身提供约 20 种语言；模型在哪些语言上回答得好，资料中没有说明。',
+          '**邮件、文件与草稿。** 据开发者称，自 0.1.52 版起：可就 Gmail、iCloud、Yahoo 及其他 IMAP 邮箱（使用应用专用密码）提问，起草回复和 WhatsApp 消息，整理收件箱，并按内容查找文件。不支持 Outlook 和 Microsoft 365。',
         ],
       },
       privacy: {
@@ -2190,6 +2212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**按隐私政策，对话、文档、图像、记忆和设置都在你的电脑上创建和存储，开发者称自己从不接收这些内容。** 公司实际处理的是购买信息（电子邮件、姓名、账单所在国家、通过 Stripe 处理的支付信息）、通过 Google 或 Microsoft 的登录，以及获取模型或更新时下载服务器产生的日志。根据西班牙税法，购买记录保存六年。',
           '应用会在你的电脑上保留诊断日志，设计上不包含对话，但文件名可能出现，且只有在你发送时才会到达开发者。关于内容，官网称 GreenCube 自己不添加过滤，并且在不重新训练模型的情况下引导模型坦率回答，因此模型仍可能拒绝；它不会协助伤害他人、侵害儿童、盗窃或入侵账号，而坦率回答的设置可以关闭。',
+          '**使用邮件功能时，可能有更多数据离开电脑。** 据开发者称，应用会与你的邮件服务商通信，连接 Google 后也会与 Google 通信；“在线”选项会把搜索词发送给搜索引擎和公共信息服务。隐私政策（2026 年 12 月 2 日生效）还说明网站以无 Cookie 方式记录访问，并对通过 Google 广告到访的购买者，把广告点击 ID、购买时间和价格发送给 Google Ads。',
         ],
         callouts: [
           {
@@ -2221,8 +2244,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '我们无法核实的内容',
         items: [
           '**实际质量。** PromptQuorum 没有运行该应用，因此未评估回答质量、速度和图像效果。',
-          '**运行时与模型。** 资料只提到 Gemma 4 E2B 和 E4B；没有公开资料说明推理引擎或列出其他模型。',
-          '**版本与年限。** 应用的版本号仍为 0.1.x，也没有公布更新日志或发布历史。',
+          '**运行时与模型。** 所查阅的公开资料未说明推理引擎，其他模型或你自己的 .gguf 文件运行效果如何也未经核实。',
+          '**版本与年限。** 应用的版本号仍为 0.1.x；开发者发布了更新日志。',
           '**独立核查。** 该应用没有公开源代码，也没有第三方对其网络流量或内容设置的审查。',
         ],
       },
@@ -2273,8 +2296,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GreenCube 官网](https://greencube.app) — 产品概述、定价、硬件档位和常见问题，2026 年 10 月 30 日查阅。',
           '[GreenCube 购买页面](https://greencube.app/buy) — 价格、退款期和结构化数据。',
-          '[GreenCube 更新源](https://models.greencube.app/updates/latest.json) — 0.1.49 版，2026 年 11 月 5 日发布。',
-          '[GreenCube 隐私政策](https://legal.greencube.app/privacy) — 数据处理和法律依据，2026 年 10 月 13 日生效。',
+          '[GreenCube 更新源](https://models.greencube.app/updates/latest.json) — 0.1.54 版，2026 年 12 月 11 日发布。',
+          '[GreenCube 隐私政策](https://legal.greencube.app/privacy) — 数据处理和法律依据，2026 年 12 月 2 日生效。',
+          '[GreenCube 更新日志](https://blog.greencube.app/blog/changelog) — 0.1.52 至 0.1.54 版，2026 年 12 月 14 日查阅。',
         ],
       },
       relatedReading: {
@@ -2293,16 +2317,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-14',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/greencube-review-hero-ko.webp',
     title: 'GreenCube 리뷰: Windows용 1회 구매 오프라인 AI',
     seoTitle: 'GreenCube 리뷰: Windows 오프라인 AI 1회 구매',
     intro:
-      'GreenCube는 Google의 Gemma 4 모델을 내 PC에서 실행해 채팅, 코딩, 이미지 생성, 파일 읽기를 할 수 있는 Windows 데스크톱 앱으로, 구독 대신 9.99유로를 한 번 결제하는 방식으로 판매됩니다. 버전 0.1.49(2026년 11월 5일 업데이트)의 신생 제품이며 스페인 회사가 만들었으므로, 이 리뷰는 2026년 10월 30일에 확인하고 2026년 11월 6일에 창업자의 정정과 피드 재확인을 반영한 웹사이트, 설치 프로그램 피드, 개인정보 처리방침의 내용으로 한정합니다.',
+      'GreenCube는 Google의 Gemma 4 모델을 내 PC에서 실행해 채팅, 코딩, 이미지 생성, 파일 읽기를 할 수 있는 Windows 데스크톱 앱으로, 구독 대신 19.99유로를 한 번 결제하는 방식으로 판매됩니다. 버전 0.1.54(2026년 12월 11일 업데이트)의 신생 제품이며 스페인 회사가 만들었으므로, 이 리뷰는 2026년 10월 30일에 확인하고 2026년 11월 6일에 창업자의 정정과 피드 재확인을 반영한 웹사이트, 설치 프로그램 피드, 개인정보 처리방침의 내용으로 한정합니다. 2026년 12월 14일에 가격, 버전, 개인정보 처리방침을 개발자의 변경 이력과 함께 다시 확인했습니다.',
     metaDescription:
-      'GreenCube 리뷰: 9.99유로 1회 결제 Windows 데스크톱 AI로, Gemma 4를 오프라인에서 실행합니다. 요구 사항, 하드웨어 등급, 데이터 흐름, 미확인 사항을 정리했습니다.',
+      'GreenCube 리뷰: 19.99유로 1회 결제 Windows 데스크톱 AI로, Gemma 4를 오프라인에서 실행합니다. 요구 사항, 하드웨어 등급, 데이터 흐름, 미확인 사항을 정리했습니다.',
     twitterDescription:
       'GreenCube 리뷰: Gemma 4를 오프라인에서 실행하는 1회 구매 Windows AI. 가격, 하드웨어 등급, 데이터 흐름, 자료가 확인하지 않은 점.',
     audience:
@@ -2321,19 +2345,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Gemma 4'],
     leadAnswerBlock:
-      '**GreenCube(버전 0.1.49, 2026년 11월 5일 업데이트)는 Gemma 4를 내 PC에서 실행하는 Windows 10·11용 앱이며, 개발자에 따르면 채팅, 파일, 이미지를 PC 안에 보관합니다.** 클로즈드 소스이고 Windows 전용입니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았으며, 여기 적힌 모든 내용은 개발자의 웹사이트, 설치 프로그램 피드, 개인정보 처리방침에서 가져왔습니다.',
+      '**GreenCube(버전 0.1.54, 2026년 12월 11일 업데이트)는 Gemma 4를 내 PC에서 실행하는 Windows 10·11용 앱이며, 개발자에 따르면 채팅, 파일, 이미지를 PC 안에 보관합니다.** 클로즈드 소스이고 Windows 전용입니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았으며, 여기 적힌 모든 내용은 개발자의 웹사이트, 설치 프로그램 피드, 개인정보 처리방침에서 가져왔습니다.',
     quickAnswerTop: {
       ko: {
         question: 'GreenCube는 정말 오프라인으로 작동합니까?',
         answer:
-          '개발자에 따르면 처음 설정한 뒤에는 그렇습니다. 로그인과 모델 다운로드를 위해 인터넷이 한 번 필요하고, 그 후에는 연결 없이 실행됩니다. 업데이트를 확인하거나 온라인 옵션을 켰을 때만 인터넷에 연결됩니다.',
+          '개발자에 따르면 처음 설정한 뒤에는 그렇습니다. 로그인과 모델 다운로드를 위해 인터넷이 한 번 필요하고, 그 후에는 연결 없이 실행됩니다. 업데이트를 확인하거나 온라인 옵션을 켰을 때만 인터넷에 연결됩니다. 개발자에 따르면 이메일, Google, 예약 기능에도 연결이 필요합니다.',
         bullets: [
           '웹사이트와 개인정보 처리방침에 따르면 계정은 결제 여부를 확인하는 용도로만 쓰입니다.',
           '모델은 하드웨어 등급에 따라 정해지며, 그래픽 카드가 없는 Seed부터 Thrive까지 있습니다.',
           '이미지 생성에는 RAM이 최소 12GB 필요합니다.',
           '버전은 하나, 가격도 하나이며 15일 환불 기간이 있습니다.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2361,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'GreenCube는 9.99유로를 한 번 결제하는 Windows 데스크톱 AI로, Gemma 4를 내 PC에서 실행하며 처음 다운로드한 뒤에는 오프라인으로 작동합니다.',
+            text: 'GreenCube는 19.99유로를 한 번 결제하는 Windows 데스크톱 AI로, Gemma 4를 내 PC에서 실행하며 처음 다운로드한 뒤에는 오프라인으로 작동합니다.',
           },
           {
             type: 'plain-terms',
@@ -2369,16 +2393,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지보수: 최신 빌드 0.1.49은 2026년 11월 5일에 공개되었으므로 방치 프로젝트 경고는 해당하지 않습니다.',
+          '유지보수: 최신 빌드 0.1.54은 2026년 12월 11일에 공개되었으므로 방치 프로젝트 경고는 해당하지 않습니다.',
           '비용: 갱신 없이 한 번 결제하며, 웹사이트에 따르면 요청 시 15일 이내에 전액 환불받을 수 있습니다.',
           '기기: RAM 8GB 이상의 Windows 10 또는 11이 필요하며 macOS나 Linux 버전은 없습니다.',
-          '모델: 하드웨어 등급에 따라 Gemma 4 E2B 또는 E4B가 선택됩니다.',
+          '모델: 하드웨어 등급에 따라 Gemma 4 E2B 또는 E4B. 개발자에 따르면 0.1.54 버전부터는 6~24GB 그래픽 카드에 맞춘 모델과 직접 가진 .gguf 파일도 사용할 수 있습니다.',
           '투명성: 클로즈드 소스이고 0.x 버전이며, 게시자는 회사(Edunexis SL, 스페인)입니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 30일에 확인하고 2026년 11월 6일에 창업자의 정정과 피드 재확인을 반영한 개발자의 웹사이트, 설치 프로그램 피드, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 이 앱을 설치, 테스트, 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 2026년 10월 30일에 확인하고 2026년 11월 6일에 창업자의 정정과 피드 재확인을 반영한 개발자의 웹사이트, 설치 프로그램 피드, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 이 앱을 설치, 테스트, 벤치마크하지 않았습니다. 2026년 12월 14일에 가격, 버전, 개인정보 처리방침을 개발자의 변경 이력과 함께 다시 확인했습니다.',
           },
         ],
       },
@@ -2386,7 +2410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-greencube',
         title: 'GreenCube란?',
         content: [
-          '**GreenCube는 메시지 한도, 크레딧, 월 요금 없이 내 Windows PC에서 실행되는 데스크톱 AI 어시스턴트입니다.** 웹사이트에는 채팅과 글쓰기, 코드 및 웹 페이지 생성, 이미지 생성, PDF와 사진 읽기, 플래시카드와 퀴즈 같은 학습 도구, PowerPoint와 Word 내보내기가 나와 있습니다. 다이어그램 기능은 이미 출시되어 요청 시 다이어그램과 차트를 그려 주며, 자동화는 여전히 출시 예정으로 표시됩니다.',
+          '**GreenCube는 메시지 한도, 크레딧, 월 요금 없이 내 Windows PC에서 실행되는 데스크톱 AI 어시스턴트입니다.** 웹사이트에는 채팅과 글쓰기, 코드 및 웹 페이지 생성, 이미지 생성, PDF와 사진 읽기, 플래시카드와 퀴즈 같은 학습 도구, PowerPoint와 Word 내보내기가 나와 있습니다. 다이어그램 기능은 이미 출시되어 요청 시 다이어그램과 차트를 그려 줍니다.',
           '스페인 카르타헤나의 Edunexis SL이 [GreenCube](https://greencube.app)라는 제품명으로 게시합니다. 개발자의 FAQ는 장단점을 솔직히 밝힙니다. 가장 큰 클라우드 AI가 더 똑똑하며, GreenCube는 대신 무제한, 오프라인 사용, 소유를 제공한다는 것입니다.',
         ],
       },
@@ -2400,12 +2424,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '항목': '플랫폼', '세부 내용': 'Windows 10, 11' },
           { '항목': '다운로드', '세부 내용': '[GreenCube-windows-x64-setup.exe](https://greencube.app/download)' },
-          { '항목': '가격', '세부 내용': '€9.99(US$9.99), 1회 결제' },
+          { '항목': '가격', '세부 내용': '€19.99(US$19.99), 1회 결제' },
           { '항목': '웹사이트', '세부 내용': '[greencube.app](https://greencube.app)' },
           { '항목': '개인정보 처리방침', '세부 내용': '[GreenCube 개인정보 처리방침](https://legal.greencube.app/privacy)' },
           { '항목': '소스 코드', '세부 내용': '앱의 소스 코드는 찾지 못했습니다' },
         ],
-        note: '확인한 버전: 0.1.49, 개발자의 [업데이트 피드](https://models.greencube.app/updates/latest.json)에 따르면 2026년 11월 5일에 공개되었습니다. 구매 페이지의 구조화 데이터에는 처음 확인했을 때 "1.0"으로 되어 있었으나, 창업자는 이것이 실수였으며 현재는 수정되었다고 밝혔습니다. 이 리뷰는 사용자가 실제로 받는 빌드를 설명하는 피드를 따릅니다. 개발자의 GitHub 조직에서 공개된 저장소는 웹사이트용 하나뿐이며 앱의 저장소는 아닙니다.',
+        note: '확인한 버전: 0.1.54, 개발자의 [업데이트 피드](https://models.greencube.app/updates/latest.json)에 따르면 2026년 12월 11일에 공개되었습니다. 구매 페이지의 구조화 데이터에는 처음 확인했을 때 "1.0"으로 되어 있었으나, 창업자는 이것이 실수였으며 현재는 수정되었다고 밝혔습니다. 이 리뷰는 사용자가 실제로 받는 빌드를 설명하는 피드를 따릅니다. 개발자의 GitHub 조직에서 공개된 저장소는 웹사이트용 하나뿐이며 앱의 저장소는 아닙니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2420,7 +2444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '등급': 'Bloom', '요구 사항': '8GB 이상의 카드, 또는 RAM 16GB와 4GB 카드' },
           { '등급': 'Thrive', '요구 사항': '8GB 이상의 카드와 RAM 24GB 이상' },
         ],
-        note: '그래픽 카드가 없어도 작동하지만 더 느립니다. 이미지 생성에는 RAM이 최소 12GB 필요합니다. 설치 프로그램은 36.8MB이며, 모델 다운로드가 수 기가바이트 더해집니다. Sprout 행은 창업자의 정정을 따르고, 나머지 행은 웹사이트를 따릅니다.',
+        note: '그래픽 카드가 없어도 작동하지만 더 느립니다. 이미지 생성에는 RAM이 최소 12GB 필요합니다. 설치 프로그램은 40.9MB이며, 모델 다운로드가 수 기가바이트 더해집니다. Sprout 행은 창업자의 정정을 따르고, 나머지 행은 웹사이트를 따릅니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2463,6 +2487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**이미지.** RAM이 최소 12GB인 기기에서 이미지를 생성합니다.',
           '**학습과 내보내기.** 플래시카드, 퀴즈, 표, PowerPoint 및 Word 내보내기.',
           '**언어.** 웹사이트 자체는 약 20개 언어로 제공되지만, 모델이 어떤 언어에서 답변을 잘하는지는 나와 있지 않습니다.',
+          '**이메일, 파일, 초안.** 개발자에 따르면 0.1.52 버전부터 Gmail, iCloud, Yahoo 및 기타 IMAP 메일(앱 비밀번호 사용)에 관한 질문, 답장과 WhatsApp 메시지 초안, 받은편지함 정리, 내용으로 파일 찾기가 가능합니다. Outlook과 Microsoft 365는 지원하지 않습니다.',
         ],
       },
       privacy: {
@@ -2471,6 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**개인정보 처리방침에 따르면 대화, 문서, 이미지, 기억, 설정은 내 컴퓨터에서 생성·저장되며, 개발자는 이를 전혀 받지 않는다고 밝힙니다.** 회사가 다루는 정보는 구매(이메일, 이름, 청구 국가, Stripe를 통한 결제 정보), Google 또는 Microsoft 로그인, 모델이나 업데이트를 가져올 때의 다운로드 서버 로그입니다. 구매 기록은 스페인 세법에 따라 6년간 보관됩니다.',
           '앱은 PC에 진단 로그를 남기며, 이 로그는 대화를 제외하도록 설계되었지만 파일 이름은 나타날 수 있고, 직접 보낼 때만 개발자에게 전달됩니다. 콘텐츠에 대해 웹사이트는 GreenCube가 자체 필터를 추가하지 않고, 모델을 재학습시키지 않은 채 솔직하게 답하도록 유도한다고 설명합니다. 따라서 모델이 여전히 거부할 수 있으며, 사람에 대한 위해, 아동 착취, 절도, 계정 침입은 돕지 않고, 솔직한 답변 설정은 끌 수 있습니다.',
+          '**이메일 기능을 사용하면 PC 밖으로 나가는 정보가 늘 수 있습니다.** 개발자에 따르면 앱은 메일 제공업체와 통신하고, Google을 연결하면 Google과도 통신합니다. 온라인 옵션은 검색어를 검색 엔진과 공개 정보 서비스로 보냅니다. 개인정보 처리방침(2026년 12월 2일 시행)에는 쿠키 없는 웹사이트 방문 기록과, Google 광고를 통해 온 구매자의 광고 클릭 ID, 구매 시각, 가격을 Google Ads에 전달한다는 내용도 있습니다.',
         ],
         callouts: [
           {
@@ -2502,8 +2528,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '확인하지 못한 점',
         items: [
           '**직접 써 본 품질.** PromptQuorum은 앱을 실행하지 않았으므로 답변 품질, 속도, 이미지 결과는 평가하지 않았습니다.',
-          '**런타임과 모델.** Gemma 4 E2B와 E4B만 언급되며, 추론 엔진이나 다른 모델을 밝힌 공개 자료는 없습니다.',
-          '**버전과 연혁.** 앱의 버전 번호는 아직 0.1.x이며, 변경 이력이나 릴리스 기록은 공개되어 있지 않습니다.',
+          '**런타임과 모델.** 확인한 공개 자료에는 추론 엔진 이름이 없으며, 다른 모델이나 직접 가진 .gguf 파일이 얼마나 잘 작동하는지는 확인하지 않았습니다.',
+          '**버전과 연혁.** 앱의 버전 번호는 아직 0.1.x입니다. 개발자는 변경 이력을 공개합니다.',
           '**독립적인 검증.** 앱의 소스 코드는 공개되어 있지 않고, 네트워크 트래픽이나 콘텐츠 설정에 대한 제3자 리뷰도 없습니다.',
         ],
       },
@@ -2554,8 +2580,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GreenCube 웹사이트](https://greencube.app) — 제품 개요, 가격, 하드웨어 등급, FAQ. 2026년 10월 30일 확인.',
           '[GreenCube 구매 페이지](https://greencube.app/buy) — 가격, 환불 기간, 구조화 데이터.',
-          '[GreenCube 업데이트 피드](https://models.greencube.app/updates/latest.json) — 버전 0.1.49, 2026년 11월 5일 공개.',
-          '[GreenCube 개인정보 처리방침](https://legal.greencube.app/privacy) — 데이터 처리와 법적 근거, 2026년 10월 13일 시행.',
+          '[GreenCube 업데이트 피드](https://models.greencube.app/updates/latest.json) — 버전 0.1.54, 2026년 12월 11일 공개.',
+          '[GreenCube 개인정보 처리방침](https://legal.greencube.app/privacy) — 데이터 처리와 법적 근거, 2026년 12월 2일 시행.',
+          '[GreenCube 변경 이력](https://blog.greencube.app/blog/changelog) — 0.1.52~0.1.54 버전, 2026년 12월 14일 확인.',
         ],
       },
       relatedReading: {
