@@ -154,7 +154,7 @@
 - ¿En qué se diferencia AIClient2API de CLIProxyAPI?
 - Ambos conectan cuentas de CLI con formatos de API estándar. AIClient2API usa Node.js, tiene licencia GPL-3.0 y documenta soporte para Kiro; CLIProxyAPI tiene licencia MIT y ofrece un SDK de Go para integrarlo.
 - ¿AIClient2API necesita GPU?
-- No. Convierte y reenvía peticiones sin ejecutar modelos, así que basta un servidor pequeño o un PC de sobremesa.
+- No. Convierte y reenvía peticiones sin ejecutar modelos, así que basta un servidor pequeño o un PC.
 - ¿Está permitido usar suscripciones de CLI a través de AIClient2API?
 - Depende de las condiciones de cada proveedor. Los inicios de sesión por CLI, OAuth o cookie no suelen estar pensados para proxies de terceros; léelas antes, porque una cuenta podría quedar restringida.
 - ¿Qué puerto usa la consola web de AIClient2API?
@@ -409,7 +409,7 @@
 - لا. فهو يحوّل الطلبات ويمرّرها دون تشغيل نماذج، ويكفيه خادم صغير أو حاسوب عادي.
 - هل يُسمح باستخدام اشتراكات CLI عبر AIClient2API؟
 - يعتمد ذلك على شروط كل مزوّد. فتسجيلات الدخول عبر CLI أو OAuth أو ملفات تعريف الارتباط ليست مصممة عادةً لوكلاء خارجيين، وقد يُقيَّد الحساب، فاقرأ الشروط أولًا.
-- ما المنفذ الذي تستخدمه وحدة تحكم الويب؟
+- ما المنفذ الذي تستخدمه وحدة تحكم الويب في AIClient2API؟
 - المنفذ 3000. وتستقبل المنافذ الأخرى المنشورة ردود OAuth، مثل 1455 لـ Codex و56121 لـ Grok CLI.
 - المستودع الأصلي للشيفرة المصدرية، برخصة GPL-3.0.
 - https://github.com/router-for-me/CLIProxyAPI

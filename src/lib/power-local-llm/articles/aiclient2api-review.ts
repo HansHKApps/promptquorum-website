@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "¿Adónde van mis prompts si uso AIClient2API?", a: "Al proveedor que hayas configurado. El README indica que el proxy se ejecuta en local y no recoge ni sube datos de usuario, pero puede guardar peticiones y respuestas completas, así que protege la carpeta de registros." },
           { q: "¿Cuál es la contraseña por defecto de AIClient2API?", a: "Las versiones actuales no tienen: en el primer inicio se muestra una contraseña aleatoria en el registro de arranque. Si la pierdes, borra `configs/pwd` y reinicia." },
           { q: "¿En qué se diferencia AIClient2API de CLIProxyAPI?", a: "Ambos conectan cuentas de CLI con formatos de API estándar. AIClient2API usa Node.js, tiene licencia GPL-3.0 y documenta soporte para Kiro; CLIProxyAPI tiene licencia MIT y ofrece un SDK de Go para integrarlo." },
-          { q: "¿AIClient2API necesita GPU?", a: "No. Convierte y reenvía peticiones sin ejecutar modelos, así que basta un servidor pequeño o un PC de sobremesa." },
+          { q: "¿AIClient2API necesita GPU?", a: "No. Convierte y reenvía peticiones sin ejecutar modelos, así que basta un servidor pequeño o un PC." },
           { q: "¿Está permitido usar suscripciones de CLI a través de AIClient2API?", a: "Depende de las condiciones de cada proveedor. Los inicios de sesión por CLI, OAuth o cookie no suelen estar pensados para proxies de terceros; léelas antes, porque una cuenta podría quedar restringida." },
           { q: "¿Qué puerto usa la consola web de AIClient2API?", a: "El 3000. Los demás puertos publicados reciben las respuestas OAuth, por ejemplo 1455 para Codex y 56121 para Grok CLI." },
         ],
@@ -2331,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "ما الفرق بين AIClient2API وCLIProxyAPI؟", a: "كلاهما يربط حسابات CLI بصيغ API قياسية. AIClient2API يعمل على Node.js برخصة GPL-3.0 ويوثّق دعم Kiro، أما CLIProxyAPI فبرخصة MIT ويوفّر حزمة Go SDK للتضمين." },
           { q: "هل يحتاج AIClient2API إلى وحدة معالجة رسومية؟", a: "لا. فهو يحوّل الطلبات ويمرّرها دون تشغيل نماذج، ويكفيه خادم صغير أو حاسوب عادي." },
           { q: "هل يُسمح باستخدام اشتراكات CLI عبر AIClient2API؟", a: "يعتمد ذلك على شروط كل مزوّد. فتسجيلات الدخول عبر CLI أو OAuth أو ملفات تعريف الارتباط ليست مصممة عادةً لوكلاء خارجيين، وقد يُقيَّد الحساب، فاقرأ الشروط أولًا." },
-          { q: "ما المنفذ الذي تستخدمه وحدة تحكم الويب؟", a: "المنفذ 3000. وتستقبل المنافذ الأخرى المنشورة ردود OAuth، مثل 1455 لـ Codex و56121 لـ Grok CLI." },
+          { q: "ما المنفذ الذي تستخدمه وحدة تحكم الويب في AIClient2API؟", a: "المنفذ 3000. وتستقبل المنافذ الأخرى المنشورة ردود OAuth، مثل 1455 لـ Codex و56121 لـ Grok CLI." },
         ],
       },
       sources: {
