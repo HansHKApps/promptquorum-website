@@ -1,5 +1,5 @@
 
-## 2026-12-14 (vs HEAD)
+## 2026-12-14 (vs HEAD~1)
 - WeChat + Local LLM 2026: Official ClawBot Setup Guide
 - WeChat LLM: Connect a Local Model via ClawBot (2026)
 - You can chat with a model that runs on your own computer from inside WeChat. Since 2026 there is a route built on Tencent\'s own ClawBot plugin, while WeChatFerry, the Windows hook many older guides use, has been archived. Your prompts are processed by your local model, but every message still trave
@@ -17,6 +17,7 @@
 - WeChat LLM Routes Compared
 - Set Up OpenClaw, Ollama and ClawBot
 - Alternative: CowAgent With a Local Model
+- Ollama HTTP API: Key Endpoints
 - Which Local Model and Hardware to Use
 - Limits, Account Risk and Security
 - WeChatFerry and wcferry: Current Status
@@ -46,12 +47,19 @@
 - Add a custom model provider with the API base `http://localhost:11434/v1`, then add WeChat under Integrations and scan the QR code.
 - The login QR code expires after about 2 minutes and refreshes. Credentials are saved in `~/.weixin_cow_credentials.json`; delete that file to log in again.
 - The bot can send messages on its own only within 24 hours of your last message.
+- **WeChat Official Account:** if you run one, CowAgent also has Official Account and WeChat Customer Service channels. These use callbacks to your server instead of the ClawBot QR login.
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- Ollama runs a local REST server at `http://localhost:11434`. The local API needs no authentication.
+- **Generate (single turn):** `POST /api/generate` with `model`, `prompt` and `stream: false` returns `response` and `done`.
+- **Chat (multi-turn):** `POST /api/chat` with `model` and a `messages` list of `role` and `content`; send the earlier messages to keep context.
+- **List models:** `GET /api/tags` returns the installed models and their sizes.
 - Which Local Model and Hardware to Use
 - **Qwen3.5 9B** is a reasonable starting point for Chinese and English chat: about 6.6 GB to download, Apache 2.0 licence, tool support.
 - **Smaller machines:** Qwen3.5 4B is about 3.3 to 4 GB. Expect weaker answers in multi-step tasks.
 - **Memory:** a 64,000-token context needs memory on top of the model file. Plan for 16 GB or more (our estimate, not a measurement).
-- **Always-on computer:** a Mac mini with M6 starts at $899 in the US with 16 GB. A Windows or Linux mini PC also works, because neither route needs the WeChat desktop client.
+- **Always-on computer:** a Mac mini with M6 starts at $899 in the US with 16 GB. A Windows or Linux mini PC also works, because neither route needs the WeChat desktop client. Examples are the Minisforum UM890 Pro and the Beelink SER8.
+- **Other options:** `qwen3:8b` (5.2 GB) and `qwen3:14b` (9.3 GB) are the previous Qwen generation; `deepseek-r1:8b` (5.2 GB, MIT) is DeepSeek-R1-0528-Qwen3-8B, a reasoning model.
+- **Auto-start:** `openclaw gateway install` installs the gateway as a background service. Make sure Ollama also starts after a reboot.
 - Limits, Account Risk and Security
 - **No group chats:** the official plugin supports direct chats only.
 - **Tencent sets the rules:** its ClawBot terms allow it to filter or block content, limit which AI services connect, and change or end the feature.
@@ -60,13 +68,14 @@
 - **Agent access:** OpenClaw and CowAgent can use tools on your computer. Run them under a separate user account and turn off tools you do not need.
 - WeChatFerry and wcferry: Current Status
 - The WeChatFerry repository has been archived since July 10, 2026. Its last release is v39.5.2 of March 28, 2026, built for WeChat PC 3.9.12.51. The last `wcferry` package on PyPI, 39.6.0.0, is dated July 9, 2026.
-- It hooks an old Windows client and does not support WeChat 4.x.
+- It hooks an old Windows client and does not support WeChat 4.x. It runs on Windows only and does not support WeChat for Mac.
 - In July 2026 Tencent\'s lawyers asked GitHub to remove a WeChat database decryption tool. The [notice](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md) quotes WeChat\'s ban on unauthorised third-party software that modifies or interferes with WeChat. It does not name WeChat
 - **If you still run a bot on it:** move to the ClawBot route. Group-chat automation has no replacement there.
 - Privacy: What Stays Local
 - **Local:** the model, its inference and the agent\'s memory files stay on your computer, as long as you select a local model and switch off cloud tools such as web search.
 - **Not local:** messages go through WeChat. Tencent\'s ClawBot terms say it does not store your inputs and outputs on its servers, but it collects IP address, operation logs and device information.
 - **Other people\'s data:** if you process messages from others, data protection law such as China\'s PIPL or the EU GDPR can apply, especially for business use. This is not legal advice.
+- **GDPR:** if prompts are processed only by your local model, no LLM provider acts as your processor for that step (Art. 28). Tencent\'s role and your other duties remain.
 - Does the ClawBot route work on a Mac?
 - Yes. OpenClaw and CowAgent run on macOS, Windows and Linux, and you log in by scanning a QR code with WeChat on your phone.
 - Can the bot answer in WeChat groups?
@@ -79,6 +88,9 @@
 - Using the official plugin follows Tencent\'s own terms, which still allow it to block content or suspend the feature. Unofficial hooks carry a higher risk.
 - Which Ollama model is good for Chinese chat?
 - Start with Qwen3.5 9B and compare it with other models on your own messages.
+- Yes, with about 16 GB of memory for a model of this size (our estimate). The laptop has to stay on and awake for the bot to answer.
+- How do multi-turn conversations work?
+- OpenClaw and CowAgent keep the conversation for you. If you call Ollama yourself, send the earlier messages to `/api/chat`.
 - [Tencent: openclaw-weixin plugin (MIT)](https://github.com/Tencent/openclaw-weixin)
 - [Weixin ClawBot terms, in Chinese (copy in a third-party repository)](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent: WeChat channel](https://docs.cowagent.ai/channels/weixin)
@@ -89,10 +101,16 @@
 - [WeChatFerry repository](https://github.com/lich0821/WeChatFerry)
 - [wcferry on PyPI](https://pypi.org/project/wcferry/)
 - [Apple: Mac mini store](https://www.apple.com/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [OpenClaw Review](/power-local-llm/openclaw-review) — the agent behind the official route
 - [Best Mini PC for Local LLM](/prompt-bites/best-mini-pc-for-local-llm) — hardware for an always-on computer
 - [Local AI Agents with MCP](/power-local-llm/local-ai-agents-with-mcp) — add tools to your agent
 - [Local AI Behind a Firewall](/power-local-llm/local-ai-behind-firewall-offline-2026) — network isolation and logging
+- [Replace Zapier with Local AI Agents](/power-local-llm/replace-zapier-with-local-ai-agents) — automation workflows
+- [Best Qwen Model for Coding](/prompt-bites/best-qwen-model-for-coding) — choosing a Qwen coding model
 - WeChat + lokales LLM 2026: Anleitung mit ClawBot
 - WeChat mit lokalem LLM verbinden: ClawBot (2026)
 - Sie können direkt in WeChat mit einem Modell chatten, das auf Ihrem eigenen Rechner läuft. Seit 2026 gibt es dafür einen Weg über Tencents eigenes ClawBot-Plugin. WeChatFerry, der Windows-Hook vieler älterer Anleitungen, ist dagegen archiviert. Ihr lokales Modell verarbeitet die Eingaben, doch jede 
@@ -139,12 +157,19 @@
 - Legen Sie einen eigenen Modellanbieter mit der API-Basis `http://localhost:11434/v1` an, fügen Sie WeChat unter „Integrations“ hinzu und scannen Sie den QR-Code.
 - Der Anmelde-QR-Code läuft nach etwa 2 Minuten ab und wird erneuert. Die Zugangsdaten liegen in `~/.weixin_cow_credentials.json`; löschen Sie die Datei, um sich neu anzumelden.
 - Von sich aus kann der Bot nur innerhalb von 24 Stunden nach Ihrer letzten Nachricht schreiben.
+- **WeChat Official Account:** Wenn Sie einen betreiben: CowAgent hat auch Kanäle für Official Account und WeChat-Kundenservice. Diese nutzen Callbacks an Ihren Server statt der ClawBot-Anmeldung per QR-Code.
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- Ollama betreibt einen lokalen REST-Server unter `http://localhost:11434`. Die lokale API braucht keine Authentifizierung.
+- **Generieren (ein Zug):** `POST /api/generate` mit `model`, `prompt` und `stream: false` liefert `response` und `done`.
+- **Chat (mehrere Züge):** `POST /api/chat` mit `model` und einer Liste `messages` aus `role` und `content`; die früheren Nachrichten mitsenden, um den Kontext zu halten.
+- **Modelle auflisten:** `GET /api/tags` gibt die installierten Modelle mit ihrer Größe zurück.
 - Welches lokale Modell und welche Hardware
 - **Qwen3.5 9B** ist ein sinnvoller Start für chinesische und englische Chats: etwa 6,6 GB Download, Apache-2.0-Lizenz, Tool-Unterstützung.
 - **Kleinere Rechner:** Qwen3.5 4B belegt etwa 3,3 bis 4 GB. Bei mehrstufigen Aufgaben sind schwächere Antworten zu erwarten.
 - **Arbeitsspeicher:** Ein Kontext von 64.000 Token braucht zusätzlichen Speicher. Planen Sie mindestens 16 GB ein (unsere Schätzung, keine Messung).
-- **Dauerbetrieb:** Ein Mac mini mit M6 kostet in Deutschland ab 1.049 € mit 16 GB. Ein Windows- oder Linux-Mini-PC geht auch, denn keiner der Wege braucht den WeChat-Desktop-Client.
+- **Dauerbetrieb:** Ein Mac mini mit M6 kostet in Deutschland ab 1.049 € mit 16 GB. Ein Windows- oder Linux-Mini-PC geht auch, denn keiner der Wege braucht den WeChat-Desktop-Client. Beispiele sind der Minisforum UM890 Pro und der Beelink SER8.
+- **Weitere Optionen:** `qwen3:8b` (5,2 GB) und `qwen3:14b` (9,3 GB) sind die vorherige Qwen-Generation; `deepseek-r1:8b` (5,2 GB, MIT) ist DeepSeek-R1-0528-Qwen3-8B, ein Reasoning-Modell.
+- **Auto-Start:** `openclaw gateway install` richtet das Gateway als Hintergrunddienst ein. Achten Sie darauf, dass auch Ollama nach einem Neustart startet.
 - Grenzen, Kontorisiko und Sicherheit
 - **Keine Gruppenchats:** Das offizielle Plugin unterstützt nur Einzelchats.
 - **Tencent bestimmt die Regeln:** Die ClawBot-Bedingungen erlauben, Inhalte zu filtern oder zu blockieren, verbundene KI-Dienste zu beschränken und die Funktion zu ändern oder einzustellen.
@@ -153,13 +178,14 @@
 - **Zugriff des Agenten:** OpenClaw und CowAgent können Werkzeuge auf Ihrem Rechner nutzen. Betreiben Sie sie unter einem eigenen Benutzerkonto und schalten Sie unnötige Tools ab.
 - WeChatFerry und wcferry: aktueller Stand
 - Das Repository von WeChatFerry ist seit dem 10. Juli 2026 archiviert. Die letzte Version ist v39.5.2 vom 28. März 2026 für WeChat PC 3.9.12.51. Das letzte `wcferry`-Paket auf PyPI, 39.6.0.0, stammt vom 9. Juli 2026.
-- Es hängt sich in einen alten Windows-Client ein und unterstützt WeChat 4.x nicht.
+- Es hängt sich in einen alten Windows-Client ein und unterstützt WeChat 4.x nicht. Es läuft nur unter Windows und unterstützt WeChat für Mac nicht.
 - Im Juli 2026 verlangten Tencents Anwälte von GitHub, ein Entschlüsselungstool für WeChat-Datenbanken zu entfernen. Das [Schreiben](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md) zitiert das WeChat-Verbot nicht autorisierter Drittsoftware, die WeChat verändert oder stört. 
 - **Falls Ihr Bot noch darauf läuft:** Wechseln Sie zum ClawBot-Weg. Für Gruppenautomatisierung gibt es dort keinen Ersatz.
 - Datenschutz: Was lokal bleibt
 - **Lokal:** Modell, Inferenz und Speicherdateien des Agenten bleiben auf Ihrem Rechner, sofern Sie ein lokales Modell wählen und Cloud-Werkzeuge wie die Websuche abschalten.
 - **Nicht lokal:** Nachrichten laufen über WeChat. Laut den ClawBot-Bedingungen speichert Tencent Eingaben und Ausgaben nicht auf seinen Servern, erhebt aber IP-Adresse, Aktionsprotokolle und Geräteinformationen.
 - **Daten anderer Personen:** Wenn Sie Nachrichten Dritter verarbeiten, kann Datenschutzrecht wie die DSGVO oder Chinas PIPL gelten, besonders bei geschäftlicher Nutzung. Dies ist keine Rechtsberatung.
+- **DSGVO:** Verarbeitet nur Ihr lokales Modell die Eingaben, ist für diesen Schritt kein LLM-Anbieter Ihr Auftragsverarbeiter (Art. 28). Die Rolle von Tencent und Ihre übrigen Pflichten bleiben.
 - Funktioniert der ClawBot-Weg auf dem Mac?
 - Ja. OpenClaw und CowAgent laufen unter macOS, Windows und Linux; die Anmeldung erfolgt per QR-Code mit WeChat auf dem Smartphone.
 - Kann der Bot in WeChat-Gruppen antworten?
@@ -172,6 +198,10 @@
 - Das offizielle Plugin folgt Tencents eigenen Bedingungen, die dennoch das Blockieren von Inhalten oder das Aussetzen der Funktion erlauben. Inoffizielle Hooks sind riskanter.
 - Welches Ollama-Modell eignet sich für chinesische Chats?
 - Beginnen Sie mit Qwen3.5 9B und vergleichen Sie es mit anderen Modellen an Ihren eigenen Nachrichten.
+- Kann ich das auf einem Laptop betreiben?
+- Ja, mit etwa 16 GB Arbeitsspeicher für ein Modell dieser Größe (unsere Schätzung). Der Laptop muss eingeschaltet und wach bleiben, damit der Bot antwortet.
+- Wie funktionieren mehrstufige Unterhaltungen?
+- OpenClaw und CowAgent führen den Verlauf für Sie. Wenn Sie Ollama selbst ansprechen, senden Sie die früheren Nachrichten an `/api/chat`.
 - [Tencent: openclaw-weixin-Plugin (MIT)](https://github.com/Tencent/openclaw-weixin)
 - [Weixin-ClawBot-Bedingungen, Chinesisch (Kopie in einem Drittrepository)](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent: WeChat-Kanal](https://docs.cowagent.ai/channels/weixin)
@@ -182,10 +212,16 @@
 - [WeChatFerry-Repository](https://github.com/lich0821/WeChatFerry)
 - [wcferry auf PyPI](https://pypi.org/project/wcferry/)
 - [Apple: Mac mini kaufen](https://www.apple.com/de/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [OpenClaw im Test](/de/power-local-llm/openclaw-review) — der Agent hinter dem offiziellen Weg
 - [Bester Mini-PC für lokale LLMs](/de/prompt-bites/best-mini-pc-for-local-llm) — Hardware für den Dauerbetrieb
 - [Lokale KI-Agenten mit MCP](/de/power-local-llm/local-ai-agents-with-mcp) — dem Agenten Werkzeuge geben
 - [Lokale KI hinter der Firewall](/de/power-local-llm/local-ai-behind-firewall-offline-2026) — Netzwerkisolation und Protokolle
+- [Zapier durch lokale KI-Agenten ersetzen](/de/power-local-llm/replace-zapier-with-local-ai-agents) — Automatisierungs-Workflows
+- [Bestes Qwen-Modell fürs Coding](/de/prompt-bites/best-qwen-model-for-coding) — ein Qwen-Coding-Modell wählen
 - WeChat + LLM local 2026 : guide ClawBot officiel
 - WeChat et LLM local : connexion via ClawBot (2026)
 - Vous pouvez discuter depuis WeChat avec un modèle qui tourne sur votre propre ordinateur. Depuis 2026, une voie passe par le plugin ClawBot de Tencent, tandis que WeChatFerry, le hook Windows de nombreux anciens guides, est archivé. Votre modèle local traite les requêtes, mais chaque message transit
@@ -202,6 +238,7 @@
 - Comparaison des voies WeChat et LLM
 - Installer OpenClaw, Ollama et ClawBot
 - Autre option : CowAgent avec un modèle local
+- API HTTP d\'Ollama : points d\'accès clés
 - Quel modèle local et quel matériel
 - Limites, risque pour le compte et sécurité
 - WeChatFerry et wcferry : état actuel
@@ -232,12 +269,20 @@
 - Ajoutez un fournisseur personnalisé avec l\'API `http://localhost:11434/v1`, puis WeChat dans « Integrations », et scannez le QR code.
 - Le QR code expire après environ 2 minutes et se renouvelle. Les identifiants sont dans `~/.weixin_cow_credentials.json` ; supprimez ce fichier pour vous reconnecter.
 - Le bot ne peut écrire de lui-même que dans les 24 heures suivant votre dernier message.
+- **Compte officiel WeChat :** si vous en gérez un, CowAgent propose aussi les canaux Official Account et service client WeChat. Ils utilisent des rappels vers votre serveur au lieu du QR code ClawBot.
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- API HTTP d\'Ollama : points d\'accès clés
+- Ollama expose un serveur REST local sur `http://localhost:11434`. L\'API locale ne demande aucune authentification.
+- **Génération (un tour) :** `POST /api/generate` avec `model`, `prompt` et `stream: false` renvoie `response` et `done`.
+- **Chat (plusieurs tours) :** `POST /api/chat` avec `model` et une liste `messages` de `role` et `content` ; renvoyez les messages précédents pour garder le contexte.
+- **Lister les modèles :** `GET /api/tags` renvoie les modèles installés et leur taille.
 - Quel modèle local et quel matériel
 - **Qwen3.5 9B** est un bon point de départ en chinois et en anglais : environ 6,6 Go, licence Apache 2.0, prise en charge des outils.
 - **Machines modestes :** Qwen3.5 4B pèse environ 3,3 à 4 Go. Attendez-vous à des réponses plus faibles sur les tâches en plusieurs étapes.
 - **Mémoire :** un contexte de 64 000 tokens consomme de la mémoire en plus du fichier. Prévoyez 16 Go ou plus (notre estimation, pas une mesure).
-- **Machine toujours allumée :** un Mac mini M6 commence à 1 049 € en France avec 16 Go. Un mini PC Windows ou Linux convient aussi, car aucune voie n\'exige le client WeChat de bureau.
+- **Machine toujours allumée :** un Mac mini M6 commence à 1 049 € en France avec 16 Go. Un mini PC Windows ou Linux convient aussi, car aucune voie n\'exige le client WeChat de bureau. Par exemple le Minisforum UM890 Pro ou le Beelink SER8.
+- **Autres choix :** `qwen3:8b` (5,2 Go) et `qwen3:14b` (9,3 Go) sont la génération Qwen précédente ; `deepseek-r1:8b` (5,2 Go, MIT) est DeepSeek-R1-0528-Qwen3-8B, un modèle de raisonnement.
+- **Démarrage automatique :** `openclaw gateway install` installe la passerelle comme service d\'arrière-plan. Vérifiez qu\'Ollama redémarre aussi.
 - Limites, risque pour le compte et sécurité
 - **Pas de groupes :** le plugin officiel ne gère que les conversations privées.
 - **Tencent fixe les règles :** les conditions ClawBot lui permettent de filtrer ou bloquer des contenus, de limiter les services d\'IA connectés et de modifier ou arrêter la fonction.
@@ -246,13 +291,14 @@
 - **Accès de l\'agent :** OpenClaw et CowAgent peuvent utiliser des outils sur votre ordinateur. Utilisez un compte utilisateur séparé et désactivez les outils inutiles.
 - WeChatFerry et wcferry : état actuel
 - Le dépôt WeChatFerry est archivé depuis le 10 juillet 2026. La dernière version est la v39.5.2 du 28 mars 2026, pour WeChat PC 3.9.12.51. Le dernier paquet `wcferry` sur PyPI, 39.6.0.0, date du 9 juillet 2026.
-- Il s\'accroche à un ancien client Windows et ne gère pas WeChat 4.x.
+- Il s\'accroche à un ancien client Windows et ne gère pas WeChat 4.x. Il fonctionne uniquement sous Windows et ne gère pas WeChat pour Mac.
 - En juillet 2026, les avocats de Tencent ont demandé à GitHub de retirer un outil de déchiffrement des bases WeChat. La [notification](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md) cite l\'interdiction des logiciels tiers non autorisés qui modifient ou perturbent WeChat. 
 - **Si votre bot l\'utilise encore :** passez à la voie ClawBot. L\'automatisation de groupes n\'y a pas d\'équivalent.
 - Confidentialité : ce qui reste local
 - **Local :** le modèle, l\'inférence et les fichiers mémoire de l\'agent restent sur votre ordinateur, si vous choisissez un modèle local et coupez les outils cloud comme la recherche web.
 - **Pas local :** les messages passent par WeChat. Selon les conditions ClawBot, Tencent ne conserve pas vos entrées et sorties sur ses serveurs, mais collecte adresse IP, journaux d\'actions et informations sur l\'appareil.
 - **Données d\'autrui :** si vous traitez des messages d\'autres personnes, le RGPD ou la loi chinoise PIPL peuvent s\'appliquer, surtout en contexte professionnel. Ceci n\'est pas un avis juridique.
+- **RGPD :** si seul votre modèle local traite les requêtes, aucun fournisseur de LLM n\'est votre sous-traitant pour cette étape (art. 28). Le rôle de Tencent et vos autres obligations demeurent.
 - La voie ClawBot marche-t-elle sur Mac ?
 - Oui. OpenClaw et CowAgent fonctionnent sous macOS, Windows et Linux, avec connexion par QR code via WeChat sur le téléphone.
 - Le bot peut-il répondre dans les groupes WeChat ?
@@ -265,6 +311,10 @@
 - Le plugin officiel suit les conditions de Tencent, qui permettent tout de même de bloquer des contenus ou de suspendre la fonction. Les hooks non officiels sont plus risqués.
 - Quel modèle Ollama pour discuter en chinois ?
 - Commencez par Qwen3.5 9B et comparez-le à d\'autres sur vos propres messages.
+- Puis-je le faire tourner sur un portable ?
+- Oui, avec environ 16 Go de mémoire pour un modèle de cette taille (notre estimation). Le portable doit rester allumé et éveillé pour que le bot réponde.
+- Comment fonctionnent les conversations à plusieurs tours ?
+- OpenClaw et CowAgent conservent l\'historique. Si vous appelez Ollama vous-même, envoyez les messages précédents à `/api/chat`.
 - [Tencent : plugin openclaw-weixin (MIT)](https://github.com/Tencent/openclaw-weixin)
 - [Conditions Weixin ClawBot, en chinois (copie dans un dépôt tiers)](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent : canal WeChat](https://docs.cowagent.ai/channels/weixin)
@@ -275,10 +325,16 @@
 - [Dépôt WeChatFerry](https://github.com/lich0821/WeChatFerry)
 - [wcferry sur PyPI](https://pypi.org/project/wcferry/)
 - [Apple : acheter un Mac mini](https://www.apple.com/fr/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [Test d\'OpenClaw](/fr/power-local-llm/openclaw-review) — l\'agent de la voie officielle
 - [Meilleur mini PC pour LLM local](/fr/prompt-bites/best-mini-pc-for-local-llm) — matériel toujours allumé
 - [Agents IA locaux avec MCP](/fr/power-local-llm/local-ai-agents-with-mcp) — ajouter des outils
 - [IA locale derrière un pare-feu](/fr/power-local-llm/local-ai-behind-firewall-offline-2026) — isolation réseau et journaux
+- [Remplacer Zapier par des agents IA locaux](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — workflows d\'automatisation
+- [Meilleur modèle Qwen pour coder](/fr/prompt-bites/best-qwen-model-for-coding) — choisir un modèle Qwen pour le code
 - WeChatとローカルLLM接続ガイド2026年版
 - WeChat LLM接続：ClawBot（2026）
 - 自分のパソコンで動くモデルと、WeChatの中から会話できます。2026年からはTencent自身のClawBotプラグインを使う方法があり、一方で多くの古い解説が使うWindows向けフックのWeChatFerryはアーカイブされました。処理するのはローカルモデルですが、メッセージはすべてWeChatを経由します。
@@ -292,6 +348,7 @@
 - WeChatでローカルモデルを使うには、OpenClawかCowAgentを介してOllamaをTencentのClawBotプラグインにつなぎます。
 - AIはあなたのパソコンで動き、WeChatはメッセージを運ぶだけです。
 - OpenClaw・Ollama・ClawBotの設定手順
+- Ollama HTTP APIの主なエンドポイント
 - **WeChatFerryはもう保守されていません：**リポジトリは2026年7月10日にアーカイブされました。
 - TencentのOpenClaw用Weixinプラグインはオープンソース（MIT）で、QRコードでログインします。
 - CowAgent（MIT）も同じWeChatチャネルに対応し、WeChat 8.0.69以降が必要です。
@@ -312,29 +369,40 @@
 - APIベース`http://localhost:11434/v1`のカスタムプロバイダーを追加し、「Integrations」でWeChatを追加してQRコードを読み取ります。
 - QRコードは約2分で期限切れになり更新されます。認証情報は`~/.weixin_cow_credentials.json`に保存され、削除すると再ログインできます。
 - ボットから自発的に送れるのは、あなたの最後のメッセージから24時間以内です。
+- **WeChat公式アカウント：**運用している場合、CowAgentには公式アカウントとWeChatカスタマーサービスのチャネルもあります。ClawBotのQRログインではなく、サーバーへのコールバックを使います。
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- Ollama HTTP APIの主なエンドポイント
+- Ollamaは`http://localhost:11434`でローカルのRESTサーバーを動かします。ローカルAPIは認証不要です。
+- **生成（1回）：**`POST /api/generate`に`model`、`prompt`、`stream: false`を送ると`response`と`done`が返ります。
+- **チャット（複数回）：**`POST /api/chat`に`model`と、`role`と`content`を持つ`messages`を送ります。文脈を保つには過去のメッセージも含めます。
+- **モデル一覧：**`GET /api/tags`でインストール済みモデルとサイズを取得できます。
 - **Qwen3.5 9B**は中国語と英語の会話の出発点に向いています。ダウンロード約6.6 GB、Apache 2.0ライセンス、ツール対応です。
 - **性能が低いPC：**Qwen3.5 4Bは約3.3～4 GBです。複数手順の作業では回答の質が下がります。
 - **メモリ：**64,000トークンのコンテキストはモデル本体とは別にメモリを使います。16 GB以上を見込んでください（当サイトの推定で、実測ではありません）。
-- **常時稼働PC：**M6搭載Mac miniは日本で¥149,800（16 GB）からです。どちらの方法もWeChatのPC版を必要としないため、WindowsやLinuxのミニPCでも動きます。
+- **常時稼働PC：**M6搭載Mac miniは日本で¥149,800（16 GB）からです。どちらの方法もWeChatのPC版を必要としないため、WindowsやLinuxのミニPCでも動きます。例はMinisforum UM890 ProやBeelink SER8です。
+- **その他の選択肢：**`qwen3:8b`（5.2 GB）と`qwen3:14b`（9.3 GB）は前世代のQwenです。`deepseek-r1:8b`（5.2 GB、MIT）は推論モデルのDeepSeek-R1-0528-Qwen3-8Bです。
+- **自動起動：**`openclaw gateway install`でゲートウェイを常駐サービスにできます。再起動後にOllamaも起動するようにしてください。
 - **グループ非対応：**公式プラグインは個別チャットのみです。
 - **ルールはTencentが決定：**ClawBotの規約により、内容の遮断、接続できるAIサービスの制限、機能の変更や終了ができます。
 - **利用可否：**規約はWeixinのものです。海外版WeChatの全アカウントで使えるかは確認していません。
 - **非公式フック：**WeChatの規約はWeChatを改変・妨害する無許可の第三者ソフトを禁じているため、アカウントに影響する可能性があります。
 - **エージェントの権限：**OpenClawとCowAgentはPC上のツールを使えます。専用ユーザーで動かし、不要なツールは無効にしてください。
 - WeChatFerryのリポジトリは2026年7月10日からアーカイブされています。最後のリリースは2026年3月28日のv39.5.2（WeChat PC 3.9.12.51向け）です。PyPIの`wcferry`は2026年7月9日の39.6.0.0が最後です。
-- 古いWindows版クライアントに接続する方式で、WeChat 4.xには対応していません。
+- 古いWindows版クライアントに接続する方式で、WeChat 4.xには対応していません。Windows専用で、Mac版WeChatには対応していません。
 - 2026年7月、Tencentの代理人はWeChatのデータベース復号ツールの削除をGitHubに求めました。[通知](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md)はWeChatを改変・妨害する無許可の第三者ソフトを禁じる条項を引用しています。WeChatFerryの名は挙がっていません。
 - **まだ使っている場合：**ClawBot方式へ移行してください。グループの自動化に代わる機能はありません。
 - **ローカル：**ローカルモデルを選びWeb検索などのクラウド機能を切れば、モデル、推論、エージェントの記憶ファイルは手元に残ります。
 - **ローカルではないもの：**メッセージはWeChatを通ります。ClawBot規約では入力と出力をサーバーに保存しないとされていますが、IPアドレス、操作ログ、端末情報は収集されます。
 - **他人のデータ：**他人のメッセージを処理する場合、特に業務利用では個人情報保護法、中国のPIPL、EUのGDPRが適用される可能性があります。これは法的助言ではありません。
+- **GDPR：**プロンプトをローカルモデルだけで処理する場合、その工程ではLLM事業者は処理者（第28条）になりません。Tencentの役割とその他の義務は残ります。
 - はい。OpenClawとCowAgentはmacOS、Windows、Linuxで動き、スマートフォンのWeChatでQRコードを読み取ってログインします。
 - Tencentの公式プラグインではできません。個別チャットのみです。
 - いいえ。リポジトリは2026年7月10日にアーカイブされ、読み取り専用です。
 - 推論は手元で行われますが、メッセージはTencentのWeChatを経由します。
 - 公式プラグインはTencentの規約に沿いますが、規約上は内容の遮断や機能停止があり得ます。非公式フックはより危険です。
 - まずQwen3.5 9Bを試し、自分のメッセージで他のモデルと比べてください。
+- この規模のモデルなら約16 GBのメモリで動かせます（当サイトの推定）。返信するには、ノートPCを起動したままにする必要があります。
+- OpenClawとCowAgentが会話履歴を管理します。Ollamaを直接呼ぶ場合は、過去のメッセージを`/api/chat`に送ります。
 - [Tencent：openclaw-weixinプラグイン（MIT）](https://github.com/Tencent/openclaw-weixin)
 - [Weixin ClawBot規約（中国語、第三者リポジトリの写し）](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent：WeChatチャネル](https://docs.cowagent.ai/channels/weixin)
@@ -345,10 +413,16 @@
 - [WeChatFerryリポジトリ](https://github.com/lich0821/WeChatFerry)
 - [PyPIのwcferry](https://pypi.org/project/wcferry/)
 - [Apple：Mac mini購入ページ](https://www.apple.com/jp/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [OpenClawレビュー](/ja/power-local-llm/openclaw-review) — 公式方式で使うエージェント
 - [ローカルLLM向けミニPC](/ja/prompt-bites/best-mini-pc-for-local-llm) — 常時稼働のハードウェア
 - [MCPで作るローカルAIエージェント](/ja/power-local-llm/local-ai-agents-with-mcp) — ツールを追加する
 - [ファイアウォール内のローカルAI](/ja/power-local-llm/local-ai-behind-firewall-offline-2026) — ネットワーク分離とログ
+- [ZapierをローカルAIエージェントに置き換える](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — 自動化ワークフロー
+- [コーディング向けQwenモデル](/ja/prompt-bites/best-qwen-model-for-coding) — Qwenのコード用モデルの選び方
 - 微信接入本地大模型指南2026：ClawBot官方插件
 - 微信机器人接本地LLM：ClawBot与Ollama 2026
 - 你可以在微信里和运行在自己电脑上的模型聊天。2026年起有了基于腾讯官方ClawBot插件的方式，而许多旧教程使用的Windows微信 hook 项目WeChatFerry已经归档。请求由本地模型处理，但每条消息仍会经过微信。
@@ -377,25 +451,35 @@
 - 添加自定义模型服务，API地址填`http://localhost:11434/v1`，再在“通道”中添加微信并扫码。
 - 登录二维码约2分钟过期并自动刷新。凭证保存在`~/.weixin_cow_credentials.json`，删除后可重新登录。
 - 机器人只能在你最后一条消息后的24小时内主动发消息。
+- **微信公众号：**如果你在运营公众号，CowAgent也提供公众号和微信客服通道。它们通过回调你的服务器接入，而不是ClawBot扫码登录。
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- Ollama在`http://localhost:11434`提供本地REST服务，本地API无需认证。
+- **生成（单轮）：**向`POST /api/generate`发送`model`、`prompt`和`stream: false`，返回`response`和`done`。
+- **对话（多轮）：**向`POST /api/chat`发送`model`和包含`role`、`content`的`messages`列表；带上之前的消息即可保持上下文。
+- **模型列表：**`GET /api/tags`返回已安装的模型及其大小。
 - **Qwen3.5 9B**适合作为中英文聊天的起点：下载约6.6 GB，Apache 2.0许可，支持工具调用。
 - **配置较低的电脑：**Qwen3.5 4B约3.3至4 GB，多步骤任务的回答会弱一些。
 - **内存：**64,000 token的上下文还要额外占用内存，建议16 GB以上（本站估算，非实测）。
-- **常开主机：**搭载M6的Mac mini在美国起价899美元（16 GB）。两种方式都不需要微信电脑版，Windows或Linux迷你主机同样可用。
+- **常开主机：**搭载M6的Mac mini在美国起价899美元（16 GB）。两种方式都不需要微信电脑版，Windows或Linux迷你主机同样可用。例如铭凡UM890 Pro和零刻SER8。
+- **其他选择：**`qwen3:8b`（5.2 GB）和`qwen3:14b`（9.3 GB）是上一代Qwen；`deepseek-r1:8b`（5.2 GB，MIT）即推理模型DeepSeek-R1-0528-Qwen3-8B。
+- **开机自启：**`openclaw gateway install`可将网关安装为后台服务，同时确保Ollama在重启后也会启动。
 - **规则由腾讯决定：**ClawBot条款允许腾讯拦截内容、限制可连接的AI服务，并变更或终止该功能。
 - **可用范围：**条款为微信（Weixin）条款，本站未确认所有国际版WeChat账号都能使用。
 - **非官方 hook：**微信政策禁止修改或干扰微信的未授权第三方软件，使用 hook 可能危及账号。
 - **智能体权限：**OpenClaw和CowAgent能在你的电脑上调用工具。建议用单独的系统账户运行，并关闭不需要的工具。
 - WeChatFerry仓库自2026年7月10日起归档。最后版本是2026年3月28日的v39.5.2，对应微信PC版3.9.12.51。PyPI上最后的`wcferry`包39.6.0.0发布于2026年7月9日。
-- 它 hook 的是旧版Windows客户端，不支持微信4.x。
+- 它 hook 的是旧版Windows客户端，不支持微信4.x。它仅支持Windows，不支持Mac版微信。
 - 2026年7月，腾讯的律师要求GitHub移除一个微信数据库解密工具。该[通知](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md)引用了微信禁止使用修改或干扰微信的未授权第三方软件的条款，其中未提及WeChatFerry。
 - **如果你仍在使用：**请迁移到ClawBot方式。群聊自动化在该方式下没有替代。
 - **在本地：**只要选用本地模型并关闭联网搜索等云端工具，模型、推理和智能体的记忆文件都留在你的电脑上。
 - **不在本地：**消息经过微信。ClawBot条款称腾讯不在服务器保存输入与输出内容，但会收集IP地址、操作记录和设备信息。
 - **他人信息：**处理他人消息时，尤其用于商业场景，可能适用《个人信息保护法》或欧盟GDPR。本文不构成法律意见。
+- **GDPR：**如果提示内容只由本地模型处理，该环节就没有大模型服务商作为你的数据处理者（第28条）。腾讯的角色和你的其他义务不变。
 - 可以。OpenClaw和CowAgent支持macOS、Windows和Linux，用手机微信扫码登录。
 - 官方插件遵循腾讯自己的条款，但条款仍允许拦截内容或暂停功能。非官方 hook 风险更高。
 - 先试Qwen3.5 9B，再用自己的消息与其他模型比较。
+- 可以，这个体量的模型大约需要16 GB内存（本站估算）。笔记本需要保持开机且不休眠，机器人才能回复。
+- OpenClaw和CowAgent会保存对话历史。如果自己调用Ollama，把之前的消息一起发给`/api/chat`。
 - [腾讯：openclaw-weixin插件（MIT）](https://github.com/Tencent/openclaw-weixin)
 - [微信ClawBot功能使用条款（第三方仓库转载）](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent：微信通道](https://docs.cowagent.ai/channels/weixin)
@@ -406,10 +490,16 @@
 - [WeChatFerry仓库](https://github.com/lich0821/WeChatFerry)
 - [PyPI上的wcferry](https://pypi.org/project/wcferry/)
 - [Apple：Mac mini购买页面](https://www.apple.com/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [OpenClaw评测](/zh/power-local-llm/openclaw-review) — 官方方式使用的智能体
 - [本地大模型迷你主机推荐](/zh/prompt-bites/best-mini-pc-for-local-llm) — 常开硬件
 - [用MCP搭建本地AI智能体](/zh/power-local-llm/local-ai-agents-with-mcp) — 为智能体添加工具
 - [防火墙内的本地AI](/zh/power-local-llm/local-ai-behind-firewall-offline-2026) — 网络隔离与日志
+- [用本地AI智能体替代Zapier](/zh/power-local-llm/replace-zapier-with-local-ai-agents) — 自动化工作流
+- [编程用Qwen模型推荐](/zh/prompt-bites/best-qwen-model-for-coding) — 如何选择Qwen代码模型
 - WeChat + LLM local 2026: guía oficial con ClawBot
 - WeChat con un LLM local: conexión vía ClawBot (2026)
 - Puedes chatear desde WeChat con un modelo que se ejecuta en tu propio equipo. Desde 2026 hay una vía basada en el plugin ClawBot de Tencent, mientras que WeChatFerry, el hook de Windows de muchas guías antiguas, está archivado. Tu modelo local procesa las peticiones, pero cada mensaje sigue pasando 
@@ -426,6 +516,7 @@
 - Comparativa de vías para WeChat y LLM
 - Configurar OpenClaw, Ollama y ClawBot
 - Alternativa: CowAgent con un modelo local
+- API HTTP de Ollama: endpoints principales
 - Qué modelo local y qué hardware usar
 - Límites, riesgo para la cuenta y seguridad
 - WeChatFerry y wcferry: estado actual
@@ -456,12 +547,19 @@
 - Añade un proveedor propio con la API `http://localhost:11434/v1`, luego WeChat en «Integrations» y escanea el QR.
 - El QR caduca a los 2 minutos aproximadamente y se renueva. Las credenciales se guardan en `~/.weixin_cow_credentials.json`; bórralo para volver a iniciar sesión.
 - El bot solo puede escribir por iniciativa propia dentro de las 24 horas posteriores a tu último mensaje.
+- **Cuenta oficial de WeChat:** si tienes una, CowAgent también ofrece canales para Official Account y atención al cliente de WeChat. Usan llamadas a tu servidor en lugar del QR de ClawBot.
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- Ollama ofrece un servidor REST local en `http://localhost:11434`. La API local no requiere autenticación.
+- **Generar (un turno):** `POST /api/generate` con `model`, `prompt` y `stream: false` devuelve `response` y `done`.
+- **Chat (varios turnos):** `POST /api/chat` con `model` y una lista `messages` de `role` y `content`; envía los mensajes anteriores para mantener el contexto.
+- **Listar modelos:** `GET /api/tags` devuelve los modelos instalados y su tamaño.
 - Qué modelo local y qué hardware usar
 - **Qwen3.5 9B** es un buen punto de partida para chino e inglés: unos 6,6 GB, licencia Apache 2.0 y soporte de herramientas.
 - **Equipos modestos:** Qwen3.5 4B ocupa entre 3,3 y 4 GB. Espera respuestas más flojas en tareas de varios pasos.
 - **Memoria:** un contexto de 64.000 tokens consume memoria además del archivo. Prevé 16 GB o más (estimación nuestra, no una medición).
-- **Equipo siempre encendido:** un Mac mini con M6 parte de 899 $ en EE. UU. con 16 GB. Un mini PC con Windows o Linux también sirve, porque ninguna vía necesita el cliente de escritorio de WeChat.
+- **Equipo siempre encendido:** un Mac mini con M6 parte de 899 $ en EE. UU. con 16 GB. Un mini PC con Windows o Linux también sirve, porque ninguna vía necesita el cliente de escritorio de WeChat. Por ejemplo, el Minisforum UM890 Pro o el Beelink SER8.
+- **Otras opciones:** `qwen3:8b` (5,2 GB) y `qwen3:14b` (9,3 GB) son la generación anterior de Qwen; `deepseek-r1:8b` (5,2 GB, MIT) es DeepSeek-R1-0528-Qwen3-8B, un modelo de razonamiento.
+- **Arranque automático:** `openclaw gateway install` instala la pasarela como servicio en segundo plano. Comprueba que Ollama también arranque tras reiniciar.
 - Límites, riesgo para la cuenta y seguridad
 - **Sin grupos:** el plugin oficial solo admite chats individuales.
 - **Tencent pone las reglas:** las condiciones de ClawBot le permiten filtrar o bloquear contenido, limitar los servicios de IA conectados y cambiar o retirar la función.
@@ -470,13 +568,14 @@
 - **Acceso del agente:** OpenClaw y CowAgent pueden usar herramientas en tu equipo. Ejecútalos con un usuario aparte y desactiva lo que no necesites.
 - WeChatFerry y wcferry: estado actual
 - El repositorio de WeChatFerry está archivado desde el 10 de julio de 2026. La última versión es la v39.5.2 del 28 de marzo de 2026, para WeChat PC 3.9.12.51. El último paquete `wcferry` en PyPI, 39.6.0.0, es del 9 de julio de 2026.
-- Se engancha a un cliente antiguo de Windows y no admite WeChat 4.x.
+- Se engancha a un cliente antiguo de Windows y no admite WeChat 4.x. Solo funciona en Windows y no es compatible con WeChat para Mac.
 - En julio de 2026, los abogados de Tencent pidieron a GitHub retirar una herramienta para descifrar bases de datos de WeChat. El [aviso](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md) cita la prohibición de software de terceros no autorizado que modifique o interfiera con 
 - **Si tu bot aún lo usa:** pasa a la vía ClawBot. La automatización de grupos no tiene sustituto allí.
 - Privacidad: qué se queda en local
 - **Local:** el modelo, la inferencia y los archivos de memoria del agente se quedan en tu equipo, si eliges un modelo local y desactivas herramientas en la nube como la búsqueda web.
 - **No local:** los mensajes pasan por WeChat. Según las condiciones de ClawBot, Tencent no guarda tus entradas y salidas en sus servidores, pero recoge IP, registros de operaciones y datos del dispositivo.
 - **Datos de otras personas:** si tratas mensajes de terceros, pueden aplicarse leyes como el RGPD o la PIPL china, sobre todo en uso empresarial. Esto no es asesoramiento legal.
+- **RGPD:** si solo tu modelo local procesa las peticiones, ningún proveedor de LLM actúa como tu encargado del tratamiento en ese paso (art. 28). El papel de Tencent y tus demás obligaciones se mantienen.
 - ¿Funciona la vía ClawBot en Mac?
 - Sí. OpenClaw y CowAgent funcionan en macOS, Windows y Linux, y se inicia sesión escaneando un QR con WeChat en el móvil.
 - ¿Puede el bot responder en grupos de WeChat?
@@ -489,6 +588,10 @@
 - El plugin oficial sigue las condiciones de Tencent, que aun así permiten bloquear contenido o suspender la función. Los hooks no oficiales tienen más riesgo.
 - ¿Qué modelo de Ollama sirve para chatear en chino?
 - Empieza con Qwen3.5 9B y compáralo con otros usando tus propios mensajes.
+- ¿Puedo ejecutarlo en un portátil?
+- Sí, con unos 16 GB de memoria para un modelo de este tamaño (estimación nuestra). El portátil debe seguir encendido y activo para que el bot responda.
+- ¿Cómo funcionan las conversaciones de varios turnos?
+- OpenClaw y CowAgent guardan el historial. Si llamas a Ollama por tu cuenta, envía los mensajes anteriores a `/api/chat`.
 - [Tencent: plugin openclaw-weixin (MIT)](https://github.com/Tencent/openclaw-weixin)
 - [Condiciones de Weixin ClawBot, en chino (copia en un repositorio de terceros)](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent: canal de WeChat](https://docs.cowagent.ai/channels/weixin)
@@ -499,10 +602,16 @@
 - [Repositorio de WeChatFerry](https://github.com/lich0821/WeChatFerry)
 - [wcferry en PyPI](https://pypi.org/project/wcferry/)
 - [Apple: tienda Mac mini](https://www.apple.com/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [Análisis de OpenClaw](/es/power-local-llm/openclaw-review) — el agente de la vía oficial
 - [Mejor mini PC para LLM local](/es/prompt-bites/best-mini-pc-for-local-llm) — hardware siempre encendido
 - [Agentes de IA local con MCP](/es/power-local-llm/local-ai-agents-with-mcp) — añade herramientas
 - [IA local tras un cortafuegos](/es/power-local-llm/local-ai-behind-firewall-offline-2026) — aislamiento de red y registros
+- [Sustituir Zapier por agentes de IA locales](/es/power-local-llm/replace-zapier-with-local-ai-agents) — flujos de automatización
+- [Mejor modelo Qwen para programar](/es/prompt-bites/best-qwen-model-for-coding) — cómo elegir un modelo Qwen de código
 - WeChat + LLM local 2026: guia oficial com ClawBot
 - WeChat com LLM local: conexão pelo ClawBot (2026)
 - Você pode conversar pelo WeChat com um modelo que roda no seu próprio computador. Desde 2026 existe um caminho baseado no plugin ClawBot da Tencent, enquanto o WeChatFerry, o hook para Windows de muitos guias antigos, está arquivado. Seu modelo local processa os pedidos, mas cada mensagem continua p
@@ -519,6 +628,7 @@
 - Caminhos para WeChat e LLM comparados
 - Configurar OpenClaw, Ollama e ClawBot
 - Alternativa: CowAgent com um modelo local
+- API HTTP do Ollama: principais endpoints
 - Qual modelo local e qual hardware usar
 - Limites, risco para a conta e segurança
 - WeChatFerry e wcferry: situação atual
@@ -549,12 +659,20 @@
 - Adicione um provedor personalizado com a API `http://localhost:11434/v1`, depois o WeChat em “Integrations” e leia o QR code.
 - O QR code expira em cerca de 2 minutos e é renovado. As credenciais ficam em `~/.weixin_cow_credentials.json`; apague o arquivo para fazer login de novo.
 - O bot só pode escrever por conta própria nas 24 horas seguintes à sua última mensagem.
+- **Conta oficial do WeChat:** se você tiver uma, o CowAgent também oferece canais para Official Account e atendimento ao cliente do WeChat. Eles usam callbacks para o seu servidor em vez do QR code do ClawBot.
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- API HTTP do Ollama: principais endpoints
+- O Ollama mantém um servidor REST local em `http://localhost:11434`. A API local não exige autenticação.
+- **Gerar (um turno):** `POST /api/generate` com `model`, `prompt` e `stream: false` retorna `response` e `done`.
+- **Chat (vários turnos):** `POST /api/chat` com `model` e uma lista `messages` de `role` e `content`; envie as mensagens anteriores para manter o contexto.
+- **Listar modelos:** `GET /api/tags` retorna os modelos instalados e seus tamanhos.
 - Qual modelo local e qual hardware usar
 - O **Qwen3.5 9B** é um bom começo para chinês e inglês: cerca de 6,6 GB, licença Apache 2.0 e suporte a ferramentas.
 - **Máquinas modestas:** o Qwen3.5 4B ocupa de 3,3 a 4 GB. Espere respostas mais fracas em tarefas de várias etapas.
 - **Memória:** um contexto de 64.000 tokens consome memória além do arquivo. Planeje 16 GB ou mais (estimativa nossa, não uma medição).
-- **Computador sempre ligado:** um Mac mini com M6 parte de R$ 10.799 no Brasil com 16 GB. Um mini PC com Windows ou Linux também serve, porque nenhum caminho precisa do cliente de desktop do WeChat.
+- **Computador sempre ligado:** um Mac mini com M6 parte de R$ 10.799 no Brasil com 16 GB. Um mini PC com Windows ou Linux também serve, porque nenhum caminho precisa do cliente de desktop do WeChat. Exemplos são o Minisforum UM890 Pro e o Beelink SER8.
+- **Outras opções:** `qwen3:8b` (5,2 GB) e `qwen3:14b` (9,3 GB) são a geração anterior do Qwen; `deepseek-r1:8b` (5,2 GB, MIT) é o DeepSeek-R1-0528-Qwen3-8B, um modelo de raciocínio.
+- **Início automático:** `openclaw gateway install` instala o gateway como serviço em segundo plano. Confira se o Ollama também inicia após reiniciar.
 - Limites, risco para a conta e segurança
 - **Sem grupos:** o plugin oficial aceita apenas conversas individuais.
 - **A Tencent define as regras:** os termos do ClawBot permitem filtrar ou bloquear conteúdo, limitar os serviços de IA conectados e alterar ou encerrar o recurso.
@@ -563,13 +681,14 @@
 - **Acesso do agente:** OpenClaw e CowAgent podem usar ferramentas no seu computador. Use um usuário separado e desative o que não precisar.
 - WeChatFerry e wcferry: situação atual
 - O repositório do WeChatFerry está arquivado desde 10 de julho de 2026. A última versão é a v39.5.2, de 28 de março de 2026, para o WeChat PC 3.9.12.51. O último pacote `wcferry` no PyPI, 39.6.0.0, é de 9 de julho de 2026.
-- Ele se acopla a um cliente antigo do Windows e não suporta o WeChat 4.x.
+- Ele se acopla a um cliente antigo do Windows e não suporta o WeChat 4.x. Funciona só no Windows e não suporta o WeChat para Mac.
 - Em julho de 2026, advogados da Tencent pediram ao GitHub a remoção de uma ferramenta que decifrava bancos de dados do WeChat. A [notificação](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md) cita a proibição de software de terceiros não autorizado que modifique ou interfira
 - **Se seu bot ainda usa:** migre para o caminho ClawBot. A automação de grupos não tem substituto nele.
 - Privacidade: o que fica local
 - **Local:** o modelo, a inferência e os arquivos de memória do agente ficam no seu computador, se você escolher um modelo local e desligar ferramentas em nuvem como a busca na web.
 - **Não local:** as mensagens passam pelo WeChat. Segundo os termos do ClawBot, a Tencent não guarda entradas e saídas nos servidores, mas coleta IP, registros de operação e dados do aparelho.
 - **Dados de outras pessoas:** se você tratar mensagens de terceiros, a LGPD, o RGPD ou a PIPL chinesa podem se aplicar, principalmente no uso empresarial. Isto não é orientação jurídica.
+- **LGPD/RGPD:** se apenas o seu modelo local processa os pedidos, nenhum provedor de LLM atua como seu operador nessa etapa. O papel da Tencent e suas demais obrigações continuam.
 - O caminho ClawBot funciona no Mac?
 - Sim. OpenClaw e CowAgent rodam em macOS, Windows e Linux, e o login é feito lendo um QR code com o WeChat no celular.
 - O bot pode responder em grupos do WeChat?
@@ -582,6 +701,10 @@
 - O plugin oficial segue os termos da Tencent, que ainda permitem bloquear conteúdo ou suspender o recurso. Hooks não oficiais têm risco maior.
 - Qual modelo do Ollama usar para conversar em chinês?
 - Comece com o Qwen3.5 9B e compare com outros usando suas próprias mensagens.
+- Posso rodar isso em um notebook?
+- Sim, com cerca de 16 GB de memória para um modelo desse porte (estimativa nossa). O notebook precisa ficar ligado e ativo para o bot responder.
+- Como funcionam conversas com vários turnos?
+- OpenClaw e CowAgent guardam o histórico. Se você chamar o Ollama direto, envie as mensagens anteriores para `/api/chat`.
 - [Tencent: plugin openclaw-weixin (MIT)](https://github.com/Tencent/openclaw-weixin)
 - [Termos do Weixin ClawBot, em chinês (cópia em repositório de terceiros)](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent: canal do WeChat](https://docs.cowagent.ai/channels/weixin)
@@ -592,10 +715,16 @@
 - [Repositório do WeChatFerry](https://github.com/lich0821/WeChatFerry)
 - [wcferry no PyPI](https://pypi.org/project/wcferry/)
 - [Apple: loja Mac mini](https://www.apple.com/br/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [Análise do OpenClaw](/pt/power-local-llm/openclaw-review) — o agente do caminho oficial
 - [Melhor mini PC para LLM local](/pt/prompt-bites/best-mini-pc-for-local-llm) — hardware sempre ligado
 - [Agentes de IA local com MCP](/pt/power-local-llm/local-ai-agents-with-mcp) — adicione ferramentas
 - [IA local atrás de um firewall](/pt/power-local-llm/local-ai-behind-firewall-offline-2026) — isolamento de rede e registros
+- [Substituir o Zapier por agentes de IA locais](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — fluxos de automação
+- [Melhor modelo Qwen para programar](/pt/prompt-bites/best-qwen-model-for-coding) — como escolher um modelo Qwen de código
 - ربط WeChat بنموذج LLM محلي 2026: دليل ClawBot
 - WeChat مع LLM محلي عبر ClawBot: دليل 2026
 - يمكنك من داخل WeChat محادثة نموذج يعمل على حاسوبك. منذ 2026 توجد طريقة تعتمد على إضافة ClawBot من Tencent نفسها، بينما أُرشف مشروع WeChatFerry، وهو أداة الربط على Windows التي تستخدمها أدلة قديمة كثيرة. يعالج نموذجك المحلي الطلبات، لكن كل رسالة تمر عبر WeChat.
@@ -613,6 +742,7 @@
 - مقارنة طرق ربط WeChat بنموذج LLM
 - إعداد OpenClaw وOllama وClawBot
 - بديل: ‏CowAgent مع نموذج محلي
+- واجهة Ollama HTTP API: أهم نقاط الوصول
 - القيود ومخاطر الحساب والأمان
 - الحالة الراهنة لـ WeChatFerry وwcferry
 - **لم يعد WeChatFerry يُصان:** أُرشف المستودع في ١٠ يوليو ٢٠٢٦.
@@ -640,11 +770,19 @@
 - أضف مزوّد نماذج مخصصًا بعنوان `http://localhost:11434/v1`، ثم أضف WeChat من «Integrations» وامسح رمز QR.
 - تنتهي صلاحية رمز الدخول بعد نحو دقيقتين ثم يتجدد. تُحفظ بيانات الدخول في `~/.weixin_cow_credentials.json`، واحذف الملف لتسجيل الدخول من جديد.
 - لا يستطيع الروبوت المبادرة بالإرسال إلا خلال 24 ساعة من آخر رسالة منك.
+- **حساب WeChat الرسمي:** إن كنت تدير حسابًا رسميًا، يوفر CowAgent أيضًا قناتي الحساب الرسمي وخدمة عملاء WeChat، وتعتمدان على استدعاءات إلى خادمك بدل رمز QR الخاص بـ ClawBot.
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- واجهة Ollama HTTP API: أهم نقاط الوصول
+- يشغّل Ollama خادم REST محليًا على `http://localhost:11434`، ولا تتطلب الواجهة المحلية مصادقة.
+- **التوليد (دور واحد):** يعيد `POST /api/generate` مع `model` و`prompt` و`stream: false` الحقلين `response` و`done`.
+- **المحادثة (عدة أدوار):** أرسل إلى `POST /api/chat` الحقل `model` وقائمة `messages` من `role` و`content`، وضمّن الرسائل السابقة للحفاظ على السياق.
+- **قائمة النماذج:** يعيد `GET /api/tags` النماذج المثبتة وأحجامها.
 - **Qwen3.5 9B** نقطة بداية مناسبة للمحادثة بالصينية والإنجليزية: نحو 6.6 GB، برخصة Apache 2.0، ويدعم الأدوات.
 - **الأجهزة الأضعف:** يبلغ حجم Qwen3.5 4B نحو 3.3 إلى 4 GB، وتكون إجاباته أضعف في المهام متعددة الخطوات.
 - **الذاكرة:** سياق من 64,000 رمز يستهلك ذاكرة إضافية فوق ملف النموذج. خطّط لـ 16 GB أو أكثر (تقديرنا وليس قياسًا).
-- **حاسوب يعمل دائمًا:** يبدأ Mac mini بشريحة M6 من 899 دولارًا في الولايات المتحدة بذاكرة 16 GB. ويصلح أيضًا حاسوب مصغّر بنظام Windows أو Linux لأن الطريقتين لا تحتاجان عميل WeChat المكتبي.
+- **حاسوب يعمل دائمًا:** يبدأ Mac mini بشريحة M6 من 899 دولارًا في الولايات المتحدة بذاكرة 16 GB. ويصلح أيضًا حاسوب مصغّر بنظام Windows أو Linux لأن الطريقتين لا تحتاجان عميل WeChat المكتبي. من أمثلتها Minisforum UM890 Pro وBeelink SER8.
+- **خيارات أخرى:** ‏`qwen3:8b` ‏(5.2 GB) و`qwen3:14b` ‏(9.3 GB) من جيل Qwen السابق، و`deepseek-r1:8b` ‏(5.2 GB، رخصة MIT) هو نموذج الاستدلال DeepSeek-R1-0528-Qwen3-8B.
+- **التشغيل التلقائي:** يثبّت `openclaw gateway install` البوابة كخدمة في الخلفية. تأكد من أن Ollama يعمل أيضًا بعد إعادة التشغيل.
 - القيود ومخاطر الحساب والأمان
 - **لا مجموعات:** الإضافة الرسمية تدعم المحادثات الفردية فقط.
 - **Tencent تضع القواعد:** تسمح شروط ClawBot لها بحجب المحتوى وتقييد خدمات الذكاء الاصطناعي المتصلة وتغيير الميزة أو إنهائها.
@@ -653,12 +791,13 @@
 - **صلاحيات الوكيل:** يستطيع OpenClaw وCowAgent استخدام أدوات على حاسوبك. شغّلهما بحساب مستخدم منفصل وعطّل ما لا تحتاجه.
 - الحالة الراهنة لـ WeChatFerry وwcferry
 - مستودع WeChatFerry مؤرشف منذ ١٠ يوليو ٢٠٢٦. آخر إصدار هو v39.5.2 بتاريخ ٢٨ مارس ٢٠٢٦ لنسخة WeChat PC 3.9.12.51. وآخر حزمة `wcferry` على PyPI هي 39.6.0.0 بتاريخ ٩ يوليو ٢٠٢٦.
-- يرتبط بعميل Windows قديم ولا يدعم WeChat 4.x.
+- يرتبط بعميل Windows قديم ولا يدعم WeChat 4.x. يعمل على Windows فقط ولا يدعم WeChat لنظام Mac.
 - في يوليو 2026 طلب محامو Tencent من GitHub إزالة أداة لفك تشفير قواعد بيانات WeChat. يقتبس [الإشعار](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md) حظر البرامج الخارجية غير المصرح بها التي تعدّل WeChat أو تتداخل معه، ولا يذكر WeChatFerry.
 - **إن كان روبوتك لا يزال يعتمد عليه:** انتقل إلى طريقة ClawBot. لا بديل فيها لأتمتة المجموعات.
 - **محلي:** يبقى النموذج والاستدلال وملفات ذاكرة الوكيل على حاسوبك إذا اخترت نموذجًا محليًا وأوقفت الأدوات السحابية مثل البحث على الويب.
 - **غير محلي:** تمر الرسائل عبر WeChat. تنص شروط ClawBot على أن Tencent لا تخزّن المدخلات والمخرجات على خوادمها، لكنها تجمع عنوان IP وسجلات العمليات ومعلومات الجهاز.
 - **بيانات الآخرين:** عند معالجة رسائل غيرك قد تنطبق قوانين مثل PDPL في دول الخليج أو GDPR الأوروبي أو PIPL الصيني، خصوصًا في الاستخدام التجاري. هذا ليس استشارة قانونية.
+- **GDPR:** إذا عالج نموذجك المحلي وحده الطلبات فلا يكون أي مزوّد LLM معالجًا لبياناتك في هذه الخطوة (المادة 28). ويبقى دور Tencent وبقية التزاماتك.
 - هل تعمل طريقة ClawBot على Mac؟
 - نعم. يعمل OpenClaw وCowAgent على macOS وWindows وLinux، ويتم الدخول بمسح رمز QR من WeChat على الهاتف.
 - هل يرد الروبوت في مجموعات WeChat؟
@@ -670,6 +809,10 @@
 - تتبع الإضافة الرسمية شروط Tencent التي تسمح مع ذلك بحجب المحتوى أو تعليق الميزة. أدوات الربط غير الرسمية أخطر.
 - أي نموذج في Ollama يناسب المحادثة بالصينية؟
 - ابدأ بـ Qwen3.5 9B وقارنه بغيره على رسائلك.
+- هل يمكن تشغيله على حاسوب محمول؟
+- نعم، بذاكرة نحو 16 GB لنموذج بهذا الحجم (تقديرنا). ويجب أن يبقى الحاسوب مشغلًا وغير خامل كي يرد الروبوت.
+- كيف تعمل المحادثات متعددة الأدوار؟
+- يحتفظ OpenClaw وCowAgent بسجل المحادثة. وإن استدعيت Ollama بنفسك فأرسل الرسائل السابقة إلى `/api/chat`.
 - [Tencent: إضافة openclaw-weixin ‏(MIT)](https://github.com/Tencent/openclaw-weixin)
 - [شروط Weixin ClawBot بالصينية (نسخة في مستودع خارجي)](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent: قناة WeChat](https://docs.cowagent.ai/channels/weixin)
@@ -680,10 +823,16 @@
 - [مستودع WeChatFerry](https://github.com/lich0821/WeChatFerry)
 - [wcferry على PyPI](https://pypi.org/project/wcferry/)
 - [Apple: متجر Mac mini](https://www.apple.com/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [مراجعة OpenClaw](/ar/power-local-llm/openclaw-review) — الوكيل في الطريقة الرسمية
 - [أفضل حاسوب مصغّر لنماذج LLM المحلية](/ar/prompt-bites/best-mini-pc-for-local-llm) — عتاد يعمل دائمًا
 - [وكلاء الذكاء الاصطناعي المحلي مع MCP](/ar/power-local-llm/local-ai-agents-with-mcp) — أضف الأدوات
 - [الذكاء الاصطناعي المحلي خلف جدار ناري](/ar/power-local-llm/local-ai-behind-firewall-offline-2026) — عزل الشبكة والسجلات
+- [استبدال Zapier بوكلاء ذكاء اصطناعي محليين](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — سير عمل الأتمتة
+- [أفضل نموذج Qwen للبرمجة](/ar/prompt-bites/best-qwen-model-for-coding) — اختيار نموذج Qwen للبرمجة
 - 위챗과 로컬 LLM 연결 가이드 2026: ClawBot
 - 위챗 API 대신 ClawBot: 로컬 LLM 연결 (2026)
 - 위챗 안에서 내 컴퓨터에서 실행되는 모델과 대화할 수 있습니다. 2026년부터는 텐센트의 ClawBot 플러그인을 쓰는 방법이 있고, 예전 가이드가 많이 쓰던 Windows 훅 WeChatFerry는 보관 처리되었습니다. 요청은 로컬 모델이 처리하지만 모든 메시지는 위챗을 거칩니다.
@@ -717,11 +866,18 @@
 - API 주소가 `http://localhost:11434/v1`인 사용자 지정 제공자를 추가한 뒤 “Integrations”에서 위챗을 추가하고 QR 코드를 스캔합니다.
 - QR 코드는 약 2분 후 만료되어 새로 고쳐집니다. 인증 정보는 `~/.weixin_cow_credentials.json`에 저장되며 삭제하면 다시 로그인합니다.
 - 봇이 먼저 메시지를 보낼 수 있는 시간은 마지막 메시지 후 24시간 이내입니다.
+- **위챗 공식 계정:** 운영 중이라면 CowAgent의 공식 계정 및 위챗 고객센터 채널도 있습니다. ClawBot QR 로그인 대신 서버 콜백을 사용합니다.
 - # Linux / macOS\nbash <(curl -fsSL https://cdn.link-ai.tech/code/cow/run.sh)\n# Windows (PowerShell)\nirm https://cdn.link-ai.tech/code/cow/run.ps1 | iex
+- Ollama는 `http://localhost:11434`에서 로컬 REST 서버를 실행합니다. 로컬 API에는 인증이 필요 없습니다.
+- **생성(단일 턴):** `POST /api/generate`에 `model`, `prompt`, `stream: false`를 보내면 `response`와 `done`이 반환됩니다.
+- **채팅(멀티 턴):** `POST /api/chat`에 `model`과 `role`, `content`로 된 `messages` 목록을 보냅니다. 맥락을 유지하려면 이전 메시지를 함께 보냅니다.
+- **모델 목록:** `GET /api/tags`는 설치된 모델과 크기를 반환합니다.
 - **Qwen3.5 9B**는 중국어와 영어 대화의 좋은 출발점입니다. 약 6.6GB, Apache 2.0 라이선스, 도구 사용 지원.
 - **저사양 PC:** Qwen3.5 4B는 약 3.3~4GB입니다. 여러 단계 작업에서는 답변이 약해집니다.
 - **메모리:** 64,000 토큰 컨텍스트는 모델 파일 외에 메모리를 더 씁니다. 16GB 이상을 권합니다(당사 추정치이며 측정값이 아님).
-- **상시 가동 PC:** M6 Mac mini는 미국에서 16GB 기준 899달러부터입니다. 두 방법 모두 위챗 데스크톱 클라이언트가 필요 없어 Windows나 Linux 미니 PC도 사용할 수 있습니다.
+- **상시 가동 PC:** M6 Mac mini는 미국에서 16GB 기준 899달러부터입니다. 두 방법 모두 위챗 데스크톱 클라이언트가 필요 없어 Windows나 Linux 미니 PC도 사용할 수 있습니다. 예로 Minisforum UM890 Pro와 Beelink SER8이 있습니다.
+- **다른 선택지:** `qwen3:8b`(5.2GB)와 `qwen3:14b`(9.3GB)는 이전 세대 Qwen이며, `deepseek-r1:8b`(5.2GB, MIT)는 추론 모델 DeepSeek-R1-0528-Qwen3-8B입니다.
+- **자동 시작:** `openclaw gateway install`은 게이트웨이를 백그라운드 서비스로 설치합니다. 재부팅 후 Ollama도 시작되는지 확인해야 합니다.
 - **그룹 대화 불가:** 공식 플러그인은 1:1 대화만 지원합니다.
 - **규칙은 텐센트가 정함:** ClawBot 약관은 콘텐츠 차단, 연결 가능한 AI 서비스 제한, 기능 변경이나 종료를 허용합니다.
 - **이용 가능 여부:** 약관은 Weixin 약관입니다. 모든 해외 위챗 계정에서 쓸 수 있는지는 확인하지 않았습니다.
@@ -729,12 +885,13 @@
 - **에이전트 권한:** OpenClaw와 CowAgent는 컴퓨터의 도구를 쓸 수 있습니다. 별도 사용자 계정에서 실행하고 불필요한 도구는 꺼야 합니다.
 - WeChatFerry와 wcferry의 현재 상태
 - WeChatFerry 저장소는 2026년 7월 10일부터 보관 상태입니다. 마지막 릴리스는 2026년 3월 28일의 v39.5.2이며 위챗 PC 3.9.12.51용입니다. PyPI의 마지막 `wcferry` 39.6.0.0은 2026년 7월 9일 배포본입니다.
-- 구형 Windows 클라이언트에 후킹하며 위챗 4.x는 지원하지 않습니다.
+- 구형 Windows 클라이언트에 후킹하며 위챗 4.x는 지원하지 않습니다. Windows 전용이며 Mac용 위챗은 지원하지 않습니다.
 - 2026년 7월 텐센트 측 변호사는 GitHub에 위챗 데이터베이스 복호화 도구의 삭제를 요청했습니다. [통지문](https://github.com/github/dmca/blob/master/2026/07/2026-07-13-wechat-3.md)은 위챗을 변경하거나 방해하는 승인되지 않은 타사 소프트웨어 금지 조항을 인용합니다. WeChatFerry는 언급되지 않습니다.
 - **아직 사용 중이라면:** ClawBot 방식으로 옮겨야 합니다. 그룹 자동화는 대체 수단이 없습니다.
 - **로컬:** 로컬 모델을 고르고 웹 검색 같은 클라우드 도구를 끄면 모델, 추론, 에이전트 메모리 파일은 내 컴퓨터에 남습니다.
 - **로컬이 아닌 것:** 메시지는 위챗을 거칩니다. ClawBot 약관상 텐센트는 입력과 출력을 서버에 저장하지 않지만 IP 주소, 작업 기록, 기기 정보를 수집합니다.
 - **타인의 데이터:** 다른 사람의 메시지를 처리하면 특히 업무용일 때 개인정보 보호법, 중국 PIPL, EU GDPR이 적용될 수 있습니다. 법률 자문이 아닙니다.
+- **GDPR:** 프롬프트를 로컬 모델만 처리하면 그 단계에서는 LLM 제공업체가 수탁 처리자(제28조)가 되지 않습니다. 텐센트의 역할과 다른 의무는 그대로 남습니다.
 - ClawBot 방식은 Mac에서도 작동합니까?
 - 그렇습니다. OpenClaw와 CowAgent는 macOS, Windows, Linux에서 실행되며 휴대폰 위챗으로 QR 코드를 스캔해 로그인합니다.
 - 텐센트 공식 플러그인으로는 불가능합니다. 1:1 대화만 지원합니다.
@@ -743,6 +900,8 @@
 - 공식 플러그인은 텐센트 약관을 따르지만 약관상 콘텐츠 차단이나 기능 중지가 가능합니다. 비공식 훅은 위험이 더 큽니다.
 - 중국어 대화에 어떤 Ollama 모델이 좋습니까?
 - Qwen3.5 9B로 시작해 자신의 메시지로 다른 모델과 비교하는 것이 좋습니다.
+- 이 정도 크기의 모델은 약 16GB 메모리로 실행할 수 있습니다(당사 추정). 봇이 답하려면 노트북이 켜져 있고 절전 상태가 아니어야 합니다.
+- OpenClaw와 CowAgent가 대화 기록을 관리합니다. Ollama를 직접 호출한다면 이전 메시지를 `/api/chat`에 함께 보냅니다.
 - [Tencent: openclaw-weixin 플러그인(MIT)](https://github.com/Tencent/openclaw-weixin)
 - [Weixin ClawBot 약관, 중국어(제3자 저장소 사본)](https://github.com/hao-ji-xing/openclaw-weixin/blob/main/protocol.md)
 - [CowAgent: 위챗 채널](https://docs.cowagent.ai/channels/weixin)
@@ -753,7 +912,13 @@
 - [WeChatFerry 저장소](https://github.com/lich0821/WeChatFerry)
 - [PyPI의 wcferry](https://pypi.org/project/wcferry/)
 - [Apple: Mac mini 구매 페이지](https://www.apple.com/shop/buy-mac/mac-mini)
+- [Ollama API](https://docs.ollama.com/api/chat)
+- [OpenClaw: gateway CLI](https://docs.openclaw.ai/cli/gateway)
+- [Ollama: DeepSeek-R1](https://ollama.com/library/deepseek-r1:8b)
+- [CowAgent: channels](https://docs.cowagent.ai/channels/index)
 - [OpenClaw 리뷰](/ko/power-local-llm/openclaw-review) — 공식 방법의 에이전트
 - [로컬 LLM용 미니 PC 추천](/ko/prompt-bites/best-mini-pc-for-local-llm) — 상시 가동 하드웨어
 - [MCP로 만드는 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp) — 도구 추가하기
 - [방화벽 뒤의 로컬 AI](/ko/power-local-llm/local-ai-behind-firewall-offline-2026) — 네트워크 격리와 로그
+- [Zapier를 로컬 AI 에이전트로 대체하기](/ko/power-local-llm/replace-zapier-with-local-ai-agents) — 자동화 워크플로
+- [코딩용 Qwen 모델 추천](/ko/prompt-bites/best-qwen-model-for-coding) — Qwen 코드 모델 고르기
