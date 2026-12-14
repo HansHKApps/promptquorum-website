@@ -101095,5 +101095,263 @@
       "t14": "2026-12-27",
       "t28": "2027-01-10"
     }
+  },
+  {
+    "id": "7984a23f-19ff-437d-a9b9-5ec849311289",
+    "slug": "/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:37.868Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP vs. API Explained: Protocol vs. Endpoint",
+        "new": "MCP vs. API: What Is the Difference Between Them?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MCP standardizes how AI apps discover and call tools; an API is the endpoint doing the work. Compare setup, reusability, and when each approach makes sense.",
+        "new": "What is the difference between MCP and an API? MCP standardizes how AI apps find and call tools; the API does the work. Compare endpoint, setup and use."
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "queries": [
+      "mcp vs api",
+      "difference between mcp and api"
+    ],
+    "baseline": {
+      "position": 24,
+      "impressions": 565,
+      "clicks": 2,
+      "ctr": 0.0035398230088495575,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c159a99d-a79e-45b8-831a-9f9f3ac1db4a",
+    "slug": "/de/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:37.927Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP vs. API erklärt: Protokoll vs. Endpunkt",
+        "new": "MCP vs. API: Der Unterschied zwischen MCP und API"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MCP standardisiert, wie KI-Apps Tools entdecken und aufrufen; eine API ist der Endpunkt, der die Arbeit erledigt. Vergleich von Aufwand, Wiederverwendbarkeit und Einsatzfällen.",
+        "new": "Was unterscheidet MCP von einer API? MCP regelt, wie KI-Apps Tools entdecken und aufrufen; die API arbeitet. Dazu Endpunkt, Aufwand und Nutzen."
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "queries": [
+      "mcp vs api",
+      "unterschied api und mcp",
+      "mcp schnittstelle",
+      "unterschied mcp und api"
+    ],
+    "baseline": {
+      "position": 11.8,
+      "impressions": 2257,
+      "clicks": 9,
+      "ctr": 0.003987594151528578,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0b24df95-0dad-4aff-81c5-7b2fb23f30a2",
+    "slug": "/fr/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:37.982Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP vs. API expliqué : protocole vs. endpoint",
+        "new": "MCP vs API : quelle différence entre MCP et API ?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MCP standardise la découverte et l\\'appel d\\'outils par une IA ; une API est l\\'endpoint qui fait le travail. Comparaison de l\\'effort, de la réutilisabilité et des cas d\\'usage.",
+        "new": "Quelle différence entre MCP et API ? MCP standardise la découverte et l’appel d’outils par les applications d’IA ; l’API fait le travail. Comparatif."
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "queries": [
+      "mcp vs api"
+    ],
+    "baseline": {
+      "position": 8.33,
+      "impressions": 358,
+      "clicks": 2,
+      "ctr": 0.00558659217877095,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "daac4b3a-7915-4491-8670-681012d1e4c7",
+    "slug": "/ja/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:38.036Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP vs. API 解説：プロトコルとエンドポイント",
+        "new": "MCPとAPIの違いとは？MCP vs APIをわかりやすく解説"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MCPはAIがツールを発見・呼び出す方法を標準化し、APIは実際の作業を行うエンドポイントです。構築コスト、再利用性、使い分けを比較します。",
+        "new": "MCPとAPIの違いは何か。MCPはAIアプリがツールを発見して呼び出す方法を標準化し、実際の処理はAPIが行います。エンドポイント、手間、使い分けを解説します。"
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "queries": [
+      "mcp api 違い"
+    ],
+    "baseline": {
+      "position": 13.64,
+      "impressions": 123,
+      "clicks": 5,
+      "ctr": 0.04065040650406504,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f5cad04e-c62b-4f04-bb96-0957b29bc882",
+    "slug": "/zh/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:38.090Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP 与 API 解析：协议与端点",
+        "new": "MCP和API的区别是什么？MCP与API对比解析"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MCP 标准化了 AI 应用发现和调用工具的方式；API 是实际执行工作的端点。比较搭建成本、可复用性以及各自适用场景。",
+        "new": "MCP和API有什么区别？MCP规范了AI应用发现和调用工具的方式，实际工作仍由API完成。本文从端点、传输方式、开发成本和适用场景进行对比，帮助你判断该用哪一个。"
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "baseline": {
+      "position": 7.65,
+      "impressions": 179,
+      "clicks": 1,
+      "ctr": 0.00558659217877095,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "161ccc4c-6f13-4bc5-898d-7af399806d9c",
+    "slug": "/es/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:38.145Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP vs. API explicado: protocolo vs. endpoint",
+        "new": "MCP vs API: diferencia entre MCP y API explicada"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MCP estandariza cómo las apps de IA descubren y llaman herramientas; una API es el endpoint que hace el trabajo. Comparamos esfuerzo, reutilización y cuándo usar cada uno.",
+        "new": "¿Cuál es la diferencia entre MCP y API? MCP estandariza cómo las apps de IA descubren y llaman herramientas; la API hace el trabajo. Endpoint y usos."
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "queries": [
+      "mcp vs api",
+      "api vs mcp",
+      "diferencia entre mcp y api"
+    ],
+    "baseline": {
+      "position": 7.34,
+      "impressions": 795,
+      "clicks": 6,
+      "ctr": 0.007547169811320755,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8b764e6c-8c6e-4dac-bf59-aaddd02d2e01",
+    "slug": "/pt/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:38.200Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP vs. API explicado: protocolo vs. endpoint",
+        "new": "MCP vs API: qual é a diferença entre MCP e uma API?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O MCP padroniza como apps de IA descobrem e chamam ferramentas; uma API é o endpoint que faz o trabalho. Comparamos esforço, reutilização e quando usar cada um.",
+        "new": "Qual é a diferença entre MCP e API? O MCP padroniza como apps de IA descobrem e chamam ferramentas; a API faz o trabalho. Endpoint, esforço e quando usar."
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "baseline": {
+      "position": 11.77,
+      "impressions": 230,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "987d39e9-2f69-494f-9f91-8b688bb70a3a",
+    "slug": "/ar/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:38.255Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP مقابل API: بروتوكول مقابل نقطة نهاية",
+        "new": "الفرق بين MCP و API: شرح مبسط لـ MCP مقابل API"
+      },
+      {
+        "field": "metaDescription",
+        "old": "يوحّد MCP طريقة اكتشاف تطبيقات الذكاء الاصطناعي للأدوات واستدعائها؛ وتظل الـ API نقطة النهاية التي تنفذ العمل. مقارنة بين الجهد وإعادة الاستخدام وحالات الاستخدام.",
+        "new": "ما الفرق بين MCP و API؟ يوحّد MCP طريقة اكتشاف تطبيقات الذكاء الاصطناعي للأدوات واستدعائها، بينما تنفّذ API العمل. مقارنة الجهد والاستخدام."
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "baseline": {
+      "position": 7.1,
+      "impressions": 115,
+      "clicks": 2,
+      "ctr": 0.017391304347826087,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1cd22b87-e754-4540-a4c6-f1f61026cc66",
+    "slug": "/ko/local-llms/mcp-vs-api-explained",
+    "date": "2026-12-14T14:39:38.309Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MCP vs. API 정리: 프로토콜 vs. 엔드포인트",
+        "new": "MCP와 API 차이: MCP vs API 쉽게 정리한 가이드"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MCP는 AI가 도구를 발견하고 호출하는 방식을 표준화하며, API는 실제 작업을 수행하는 엔드포인트입니다. 구축 비용, 재사용성, 선택 기준을 비교합니다.",
+        "new": "MCP와 API의 차이는 무엇일까요? MCP는 AI 앱이 도구를 찾고 호출하는 방식을 표준화하고, 실제 작업은 API가 수행합니다. 엔드포인트, 개발 부담, 사용 시점을 비교합니다."
+      }
+    ],
+    "reason": "full refresh: title/meta to search queries, new sections and FAQs",
+    "queries": [
+      "api mcp 차이"
+    ],
+    "baseline": {
+      "position": 8.4,
+      "impressions": 332,
+      "clicks": 3,
+      "ctr": 0.009036144578313253,
+      "period": "90d to 2026-12-14"
+    },
+    "deployedAt": null
   }
 ]
