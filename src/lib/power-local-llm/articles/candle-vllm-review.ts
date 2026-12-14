@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'メモリ効率化機能: 「TurboQuant」によるKVキャッシュ圧縮。READMEでは2〜4ビットのキャッシュ量子化バリアントにより、コンテキスト長を大幅に拡張できるとされている',
           'マルチGPUとマルチノード: テンソル並列推論（READMEによるとGPU数は2の累乗）と、MPIを使わないTCPベースのノード間連携',
           'ツール連携: Model Context Protocol（MCP）対応とOpenAI互換のツール/関数呼び出しがドキュメント化されている',
-          'サーバーが登録するエンドポイントは`/v1/chat/completions`、`/v1/models`、`/v1/embeddings`。旧形式の`/v1/completions`はサーバーのコードに見当たらない',
+          'サーバーが登録するエンドポイントは`/v1/chat/completions`、`/v1/models`、`/v1/embeddings`。旧形式の`/v1/completions`はサーバーのコードに見当たりません',
           'Qwen3.5、3.6、3.8系モデルの投機的デコード: MTPとDFlash2。DFlash2はv0.9.1の後に追加されたため、ソースからのビルドが必要',
         ],
         note: 'このレビューでは、candle-vllmが自己申告するトークン毎秒の数値を検証済みベンチマークとしては扱っていません。これらの数値はモデルサイズ、量子化、ハードウェアに大きく依存し、PromptQuorumは独立して再現していないためです。数値を利用する前に、プロジェクトのGitHubリポジトリで最新かつハードウェア固有の数値を確認してください。',
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '項目': 'プラットフォーム',
-            'candle-vllmの記載内容': 'サーバープロセスまたはRustライブラリ。LinuxはCUDA 11/12/13、Apple SiliconはMetal。CPU切り替えはコード内のみでCPU専用パッケージはなし。',
+            'candle-vllmの記載内容': 'サーバープロセスまたはRustライブラリ。LinuxはCUDA 11/12/13、Apple SiliconはMetal。CPUへの切り替えはコード内にありますが、CPU専用パッケージはありません。',
           },
           {
             '項目': '費用',
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '項目': 'インストール方法',
             'candle-vllmの記載内容': '1行のシェルスクリプト（DEBまたはバイナリ）、CUDAかMetalを指定した`cargo install`、またはDockerビルド。',
           },
-          { '項目': 'Windows', 'candle-vllmの記載内容': 'リリースにWindows向けパッケージはなく、READMEにもWindowsの手順はない。' },
+          { '項目': 'Windows', 'candle-vllmの記載内容': 'リリースにWindows向けパッケージはなく、READMEにもWindowsの手順はありません。' },
           {
             '項目': 'リリース状況',
             'candle-vllmの記載内容': `v0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}。`,
@@ -1339,8 +1339,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**candle-vllmは初期設定で`0.0.0.0`、つまり自分のPC内だけでなくマシンの全ネットワークインターフェースで待ち受けます。** 以下はサーバーのソースコードを読んで確認した内容です。',
         items: [
           '待ち受けアドレスの初期値は`0.0.0.0`、ポートは2000',
-          'サーバーのコードにはエンドポイントのAPIキー確認が見当たらない',
-          'CORS設定はあらゆるWebオリジンからのリクエストを受け付ける',
+          'サーバーのコードにはエンドポイントのAPIキー確認が見当たりません',
+          'CORS設定はあらゆるWebオリジンからのリクエストを受け付けます',
         ],
         note: '1台だけで使う場合は`--h 127.0.0.1`を付けて起動してください。ネットワーク越しに使う場合は、ファイアウォールか認証付きリバースプロキシの内側に置いてください。',
       },
@@ -3186,7 +3186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '메모리 효율화 기능: "TurboQuant" KV 캐시 압축 — README에 따르면 2~4비트 캐시 양자화 변형을 통해 컨텍스트 길이를 크게 확장할 수 있다고 설명함',
           '멀티 GPU와 멀티 노드: 텐서 병렬 추론(README에 따르면 GPU 수는 2의 거듭제곱)과 MPI 없는 TCP 기반 노드 간 연동',
           '도구 통합: Model Context Protocol(MCP) 지원과 OpenAI 호환 도구/함수 호출이 문서화되어 있음',
-          '서버가 등록하는 엔드포인트는 `/v1/chat/completions`, `/v1/models`, `/v1/embeddings`이며, 서버 코드에는 구형 `/v1/completions` 경로가 없음',
+          '서버가 등록하는 엔드포인트는 `/v1/chat/completions`, `/v1/models`, `/v1/embeddings`이며, 서버 코드에는 구형 `/v1/completions` 경로가 없습니다',
           'Qwen3.5, 3.6, 3.8 계열 모델용 추측 디코딩: MTP와 DFlash2. DFlash2는 v0.9.1 이후 추가되어 소스 빌드가 필요',
         ],
         note: '이 수치들은 모델 크기, 양자화, 하드웨어에 크게 좌우되며 PromptQuorum이 독립적으로 재현하지 않았으므로, 이 리뷰는 candle-vllm이 자체적으로 발표한 초당 토큰 수 수치를 검증된 벤치마크로 제시하지 않습니다. 특정 수치에 의존하기 전에 프로젝트의 GitHub 저장소에서 최신의 하드웨어별 수치를 확인하시기 바랍니다.',
@@ -3199,7 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '항목': '플랫폼',
-            'candle-vllm의 명시 내용': '서버 프로세스 또는 Rust 라이브러리. Linux는 CUDA 11/12/13, Apple Silicon은 Metal. CPU 전환은 코드에만 있고 CPU 전용 패키지는 없음.',
+            'candle-vllm의 명시 내용': '서버 프로세스 또는 Rust 라이브러리. Linux는 CUDA 11/12/13, Apple Silicon은 Metal. CPU 전환은 코드에만 있고 CPU 전용 패키지는 없습니다.',
           },
           {
             '항목': '비용',
@@ -3210,7 +3210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '항목': '설치 방법',
             'candle-vllm의 명시 내용': '한 줄 셸 스크립트(DEB 또는 바이너리), CUDA나 Metal 기능을 지정한 `cargo install` 소스 빌드, 또는 Docker 빌드.',
           },
-          { '항목': 'Windows', 'candle-vllm의 명시 내용': '릴리스에 Windows 패키지가 없고 README에도 Windows 설치 안내가 없음.' },
+          { '항목': 'Windows', 'candle-vllm의 명시 내용': '릴리스에 Windows 패키지가 없고 README에도 Windows 설치 안내가 없습니다.' },
           {
             '항목': '릴리스 현황',
             'candle-vllm의 명시 내용': `v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}.`,
@@ -3247,8 +3247,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-defaults',
         title: '네트워크 기본 설정부터 확인',
         content: '**candle-vllm은 기본적으로 `0.0.0.0`, 즉 내 컴퓨터뿐 아니라 기기의 모든 네트워크 인터페이스에서 대기합니다.** 아래 내용은 서버 소스 코드를 읽고 확인한 것입니다.',
-        items: ['기본 바인드 주소는 `0.0.0.0`, 포트는 2000', '서버 코드에는 엔드포인트의 API 키 확인 절차가 없음', 'CORS 규칙은 모든 웹 출처의 요청을 허용'],
-        note: '한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하세요. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두세요.',
+        items: ['기본 바인드 주소는 `0.0.0.0`, 포트는 2000', '서버 코드에는 엔드포인트의 API 키 확인 절차가 없습니다', 'CORS 규칙은 모든 웹 출처의 요청을 허용합니다'],
+        note: '한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하십시오. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두십시오.',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -3378,27 +3378,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           {
-            q: 'Rust로 작성된 vLLM이 있나요?',
+            q: 'Rust로 작성된 vLLM이 있습니까?',
             a: 'vLLM 프로젝트 자체는 Python입니다. candle-vllm은 연속 배치와 PagedAttention 등 그 설계를 따르는 독립적인 Rust 서버이며 vLLM 논문을 인용합니다.',
           },
           {
-            q: 'candle-vllm은 Candle과 같은 것인가요?',
+            q: 'candle-vllm은 Candle과 같은 것입니까?',
             a: '아닙니다. Candle은 Hugging Face의 Rust 머신러닝 프레임워크이고, candle-vllm은 그 위에 만든 LLM 서버입니다. Candle README에서는 외부 프로젝트로 소개합니다.',
           },
           {
-            q: 'GPU 없이 candle-vllm을 실행할 수 있나요?',
+            q: 'GPU 없이 candle-vllm을 실행할 수 있습니까?',
             a: 'CUDA와 Metal이 모두 없으면 코드가 경고를 남기고 CPU로 전환합니다. 문서와 패키지는 GPU 사용만 다루므로 소스 빌드 후 속도를 직접 확인해야 합니다.',
           },
           {
-            q: 'candle-vllm은 어떻게 설치하나요?',
-            a: '`curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`를 실행한 뒤 `candle-vllm --m <model-id>`로 시작합니다. 실행 전에 스크립트를 읽어 보세요. 소스 빌드와 Docker도 가능합니다.',
+            q: 'candle-vllm은 어떻게 설치합니까?',
+            a: '`curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`를 실행한 뒤 `candle-vllm --m <model-id>`로 시작합니다. 실행 전에 스크립트를 읽어 보십시오. 소스 빌드와 Docker도 가능합니다.',
           },
           {
-            q: 'candle-vllm은 누가 개발하나요?',
+            q: 'candle-vllm은 누가 개발합니까?',
             a: 'Eric Buehler의 GitHub 계정에 있으며, 커밋이 가장 많고 패키지 관리자로 표기된 사람은 Guoqing Bao입니다.',
           },
           {
-            q: 'candle-vllm은 Windows에서 실행되나요?',
+            q: 'candle-vllm은 Windows에서 실행됩니까?',
             a: '릴리스에 Windows 패키지가 없고 README는 CUDA를 쓰는 Linux와 Metal을 쓰는 macOS만 안내합니다. GitHub에 올라온 Windows 11 관련 사용자 질문은 이 페이지의 최종 업데이트 시점에 답변이 없었습니다.',
           },
           {
