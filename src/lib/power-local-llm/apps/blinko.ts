@@ -10,14 +10,14 @@ export const app: ToolRecord = {
   name: 'Blinko',
   categories: ['notes-integrations'],
   interfaces: ['web', 'mobile'],
-  locality: 'hybrid', // self-hosted notes store with local LibSQL vector storage, but RAG search calls a configured external LLM/embedding provider by default, verified 2026-09-18
+  locality: 'hybrid', // self-hosted notes store with local LibSQL vector storage, but AI is off until the user configures a provider, which can be a cloud API or a local Ollama, verified 2026-12-14
   platforms: ['mac', 'win', 'linux', 'android', 'selfhosted'], // researched 2026-11-01 — README (github.com/blinkospace/blinko): Tauri builds for macOS, Windows, Android, Linux + documented Docker deployment; iOS/web not stated
-  worksWith: ['OpenAI API'],
+  worksWith: ['OpenAI API', 'Ollama'],
   engine: 'external',
   license: 'GPL-3.0',
   price: 'free', // self-hosted edition is fully free; Blinko Cloud is a separate paid managed offering, verified 2026-09-18
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 11023, // github.com/blinkospace/blinko, verified 2026-09-18
+  stars: 11299, // github.com/blinkospace/blinko, verified 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['docs'],
@@ -36,7 +36,10 @@ export const app: ToolRecord = {
   reviewSlug: 'blinko-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { noteApp: 'Blinko' },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-08-27', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  installEffort: 'one-command', // server install; the desktop and Android apps are clients for it or for Blinko Cloud
+  installEvidence: 'README one-line install.sh (Docker) and docker-compose files; release 1.8.9 assets DMG/EXE/MSI/AppImage/DEB/RPM/APK are client apps; iOS "coming soon" on blinko.space/en/download, read 2026-12-14',
+  pqReview: { date: '2026-12-14', version: '1.8.9', versionSourceUrl: 'https://github.com/blinkospace/blinko/releases/tag/1.8.9' },
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-12-08', // GitHub API (latest release or push, whichever is newer), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/blinkospace/blinko',
 }
