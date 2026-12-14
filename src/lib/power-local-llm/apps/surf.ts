@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // Apache 2.0 with per-file/patch exceptions noted in the repo, verified 2026-09-18
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // desktop app that supports cloud models, user API keys, and local models interchangeably — hardware floor depends entirely on which local model the user picks, verified 2026-09-18
-  stars: 3500, // reported as ~3.5k by third-party GitHub listings (GitHub API returned 403 for direct verification), verified 2026-09-18
+  stars: 3673, // GitHub API, 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['docs', 'chat'],
@@ -46,7 +46,10 @@ export const app: ToolRecord = {
   reviewSlug: 'surf-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, citations: true, desktopApp: true, noteApp: 'Surf' },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-08-24', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  pqReview: { date: '2026-12-14', version: '1.4.7-beta.0', versionSourceUrl: 'https://github.com/deta/surf/releases' },
+  hqCountry: 'DE', // Deta GmbH, operational headquarters Berlin (privacy policy)
+  hqCountrySource: 'https://deta.surf/privacy',
+  lastUpstreamUpdate: '2026-08-24', // GitHub API (latest release or push, whichever is newer), re-read 2026-12-14: push was a Dependabot branch; latest release 2026-04-29, latest main commit 2026-05-28
   lastUpstreamUpdateSource: 'https://github.com/deta/surf',
 }

@@ -1,0 +1,525 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- Blinko Review: Self-Hosted AI Notes, Docker and RAG
+- Blinko Review: Self-Hosted Notes App with Docker
+- Blinko is a self-hosted, open-source notes app with RAG search, run with Docker. Checked for version 1.8.9: setup, local AI with Ollama, Cloud prices.
+- **Blinko is a free, open-source, self-hosted note-taking app (blinko.space, source at [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)) that stores notes as plain Markdown and adds AI-powered RAG (retrieval-augmented generation) search so you can find notes by asking a question
+- Blinko is a free, open-source, self-hosted note-taking app that stores notes as plain Markdown and adds AI-powered RAG search so you can find past notes by asking a question in natural language. The self-hosted edition (GPL-3.0) is free to run on your own server; Blinko Cloud is a separate managed-h
+- Latest release: [v1.8.9](https://github.com/blinkospace/blinko/releases), ${formatDisplayDate('2026-11-05', 'en')}; last repository update ${formatDisplayDate('2026-12-08', 'en')}
+- Blinko Cloud, the managed edition, has a $0 tier and [paid plans](https://blinko.space/en/pricing) from $5.99 per month
+- Still developed: [version 1.8.9](https://github.com/blinkospace/blinko/releases) was released on ${formatDisplayDate('2026-11-05', 'en')}, and the repository was last updated on ${formatDisplayDate('2026-12-08', 'en')}
+- If you do not want to run a server, [Blinko Cloud](https://blinko.space/en/pricing) offers a free tier with 100 MB of storage and paid plans above it
+- Current version and activity: [1.8.9](https://github.com/blinkospace/blinko/releases), released ${formatDisplayDate('2026-11-05', 'en')}; the last push to the repository was on ${formatDisplayDate('2026-12-08', 'en')}
+- **Blinko has shipped frequent, incremental releases throughout 2025 and 2026**, per its [GitHub releases page](https://github.com/blinkospace/blinko/releases), adding security hardening, AI-provider flexibility, and MCP (Model Context Protocol) support along the way. The releases below are a represe
+- Added LiteLLM as an AI-gateway provider option and streamable-HTTP transport for MCP, per the [official releases page](https://github.com/blinkospace/blinko/releases).
+- v1.8.9 — November 5, 2026: Security hardening and compatibility fixes
+- The project recommends this update. Upgrade server and apps together, back up the database and files first, and note that stdio MCP servers now need an operator allowlist.
+- Version numbers and dates come from Blinko's [official GitHub releases page](https://github.com/blinkospace/blinko/releases). The repository shows ${st.en('blinko')} GitHub stars.
+- **Single sign-on (SSO)** — the self-hosted edition can sign users in through [OAuth 2.0 providers](https://docs.blinko.space/en/settings/sso) such as GitHub or Google
+- AI is off until you switch on "Use AI" and choose a model in the [AI settings](https://docs.blinko.space/en/how-to-use/ai/ai-setting). Ollama can serve both the chat model and the embedding model, which keeps that processing on your own hardware. With a cloud provider, the note text used for search 
+- **The Blinko server is self-hosted, normally with Docker and a PostgreSQL database.** The desktop and Android apps connect to that server or to Blinko Cloud; the [download page](https://blinko.space/en/download) lists iOS as "coming soon". Links come from the official [GitHub README](https://github.
+- [DMG, EXE, MSI, AppImage, DEB, RPM, APK](https://github.com/blinkospace/blinko/releases)
+- Before you expose a server, replace the example `NEXTAUTH_SECRET` and database password. The one-line script sets both to published defaults, and the [install guide](https://docs.blinko.space/en/install) says you must change the secret. The [download page](https://blinko.space/en/download) calls the
+- $0 — 100 MB storage, personal blog, bring your own AI key
+- $5.99 per month — 10 GB, custom domain, CLI and API
+- $10.99 per month — 25 GB storage, all Pro features
+- Cloud prices are in US dollars, billed monthly, from the [official pricing page](https://blinko.space/en/pricing).
+- Yes — Blinko Cloud (free and paid tiers)
+- **Choose Blinko if you want built-in AI search over your notes, and [Memos](https://github.com/usememos/memos) if you want a simpler, MIT-licensed timeline for short notes.** Both are self-hosted and write in Markdown.
+- Short memos on a timeline
+- No built-in AI search in its README
+- Memos details come from its [README](https://github.com/usememos/memos); this page has not reviewed Memos separately.
+- You do not want to run a server: Blinko Cloud has a free tier, but then your notes are on its managed storage
+- You want AI that works without any setup — you have to enable it and connect a model, either a cloud API or a local one such as Ollama
+- You need documented enterprise administration — this review found SSO, but no published enterprise or team plan
+- Most confusion about Blinko comes from assuming its AI features run fully offline by default, mixing it up with a bookmark manager, or missing the difference between the free self-hosted edition and Blinko Cloud.
+- Blinko ships with AI switched off. Once enabled, requests go to the provider you choose. For local AI, set both the chat model and the embedding model to Ollama; choosing a cloud API for either one sends note text out. See the [AI settings guide](https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- The GPL-3.0 edition is free to run yourself. [Blinko Cloud](https://blinko.space/en/pricing) is a second route with a $0 tier and two paid plans, for people who do not want to maintain a server.
+- Blinko is an open-source, self-hosted note-taking app. You capture short "cards" or longer Markdown notes on your own server and can search them by asking a question once AI is set up. The source is at [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko).
+- The self-hosted edition is free under GPL-3.0. [Blinko Cloud](https://blinko.space/en/pricing) has a $0 tier, Pro at $5.99 per month and Pro Plus at $10.99 per month. A cloud AI provider bills you separately.
+- Can Blinko run fully offline?
+- The server can run on your own machine or network. For AI features without internet, connect both the chat and embedding models to Ollama and leave web search and external MCP tools off. See the [AI settings](https://docs.blinko.space/en/how-to-use/ai/ai-setting).
+- The source code includes OpenAI, Anthropic, Google Gemini, Azure, DeepSeek, xAI, OpenRouter, MiniMax, LiteLLM, Ollama and OpenAI-compatible custom endpoints. For embeddings it includes OpenAI, Azure, Voyage, LiteLLM, Ollama and compatible endpoints.
+- How do I install Blinko with Docker Compose?
+- Download a `docker-compose` file from the [repository](https://github.com/blinkospace/blinko) or follow the [install guide](https://docs.blinko.space/en/install), change `NEXTAUTH_SECRET` and the database password, mount the PostgreSQL data volume, and start it. The web app listens on port 1111.
+- Which platforms does Blinko support?
+- The server runs on Docker. Apps for macOS, Windows, Linux and Android are attached to each [release](https://github.com/blinkospace/blinko/releases), and any phone browser can open the web app.
+- Is there a Blinko iOS app?
+- Not yet: the official [download page](https://blinko.space/en/download) lists iOS as "coming soon" (checked ${formatDisplayDate('2026-12-14', 'en')}). On an iPhone, use the web app.
+- It is open source, and the project publishes its [security advisories](https://github.com/blinkospace/blinko/security/advisories). Versions up to 1.8.3 are affected by the flaws listed there, so run a current release, change the default secrets and be careful about exposing the server to the interne
+- Self-hosted Blinko runs on your infrastructure and you handle updates and backups. Blinko Cloud is run for you. The vendor says the two share roughly 90% of their product direction.
+- Yes. MCP server management arrived in v1.8.0 and streamable-HTTP transport in v1.8.8, per the [releases page](https://github.com/blinkospace/blinko/releases).
+- https://blinko.space/en/pricing
+- Cloud plans and prices in US dollars.
+- https://blinko.space/en/download
+- Desktop and Android apps, iOS status.
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- How to enable AI and pick chat and embedding models.
+- https://github.com/blinkospace/blinko/security/advisories
+- Blinko security advisories
+- Published vulnerabilities and affected versions.
+- https://github.com/usememos/memos
+- README and license used for the Memos comparison.
+- Blinko Review: Selbst gehostete KI-Notizen mit Docker
+- Blinko Review: Notiz-App selbst hosten mit Docker
+- Blinko ist eine quelloffene Notiz-App zum Selbsthosten per Docker mit RAG-Suche. Geprüft für Version 1.8.9: Einrichtung, lokale KI, Cloud-Preise.
+- **Blinko ist eine kostenlose, quelloffene, selbst gehostete Notiz-App (blinko.space, Quellcode unter [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)), die Notizen als reinen Markdown-Text speichert und eine KI-gestützte RAG-Suche (Retrieval-Augmented Generation) hinzufügt, sod
+- Blinko ist eine kostenlose, quelloffene, selbst gehostete Notiz-App, die Notizen als reinen Markdown-Text speichert und eine KI-gestützte RAG-Suche hinzufügt, mit der Sie frühere Notizen durch eine Frage in natürlicher Sprache finden. Die selbst gehostete Edition (GPL-3.0) läuft kostenlos auf dem ei
+- Neueste Version: [v1.8.9](https://github.com/blinkospace/blinko/releases) vom ${formatDisplayDate('2026-11-05', 'de')}; letzte Aktualisierung des Repositorys am ${formatDisplayDate('2026-12-08', 'de')}
+- Blinko Cloud, die verwaltete Edition, hat eine Stufe für 0 $ und [Bezahlpläne](https://blinko.space/en/pricing) ab 5,99 $ pro Monat
+- Wird weiterentwickelt: [Version 1.8.9](https://github.com/blinkospace/blinko/releases) erschien am ${formatDisplayDate('2026-11-05', 'de')}, das Repository wurde zuletzt am ${formatDisplayDate('2026-12-08', 'de')} aktualisiert
+- Wer keinen Server betreiben möchte, findet bei [Blinko Cloud](https://blinko.space/en/pricing) eine kostenlose Stufe mit 100 MB Speicher und darüber Bezahlpläne
+- Aktuelle Version und Aktivität: [1.8.9](https://github.com/blinkospace/blinko/releases), erschienen am ${formatDisplayDate('2026-11-05', 'de')}; der letzte Push ins Repository war am ${formatDisplayDate('2026-12-08', 'de')}
+- **Blinko hat laut [GitHub-Releases-Seite](https://github.com/blinkospace/blinko/releases) 2025 und 2026 durchgehend häufige, inkrementelle Releases veröffentlicht** und dabei Sicherheitshärtung, Flexibilität bei KI-Anbietern und Unterstützung für MCP (Model Context Protocol) ergänzt. Die folgenden R
+- Ergänzte LiteLLM als KI-Gateway-Anbieter und den Streamable-HTTP-Transport für MCP, laut [offizieller Releases-Seite](https://github.com/blinkospace/blinko/releases).
+- v1.8.9 — 5. November 2026: Sicherheitshärtung und Kompatibilitätskorrekturen
+- Das Projekt empfiehlt dieses Update. Aktualisieren Sie Server und Apps gemeinsam, sichern Sie vorher Datenbank und Dateien und beachten Sie, dass stdio-MCP-Server nun eine Freigabeliste des Betreibers benötigen.
+- Versionsnummern und Daten stammen von Blinkos [offizieller GitHub-Releases-Seite](https://github.com/blinkospace/blinko/releases). Das Repository zeigt ${st.de('blinko')} GitHub-Sterne.
+- **Single Sign-on (SSO)** — die selbst gehostete Edition kann Nutzer über [OAuth-2.0-Anbieter](https://docs.blinko.space/en/settings/sso) wie GitHub oder Google anmelden
+- Die KI ist aus, bis Sie „Use AI" aktivieren und in den [KI-Einstellungen](https://docs.blinko.space/en/how-to-use/ai/ai-setting) ein Modell wählen. Ollama kann Chat- und Embedding-Modell bereitstellen; dann bleibt diese Verarbeitung auf Ihrer eigenen Hardware. Bei einem Cloud-Anbieter wird der für S
+- **Den Blinko-Server betreiben Sie selbst, üblicherweise mit Docker und einer PostgreSQL-Datenbank.** Die Desktop- und Android-Apps verbinden sich mit diesem Server oder mit Blinko Cloud; die [Download-Seite](https://blinko.space/en/download) führt iOS als „coming soon". Die Links stammen aus dem off
+- Desktop- und Android-Apps
+- [DMG, EXE, MSI, AppImage, DEB, RPM, APK](https://github.com/blinkospace/blinko/releases)
+- Bevor Sie einen Server erreichbar machen, ersetzen Sie das Beispiel für `NEXTAUTH_SECRET` und das Datenbankpasswort. Das Einzeilen-Skript setzt beide auf öffentlich bekannte Standardwerte, und die [Installationsanleitung](https://docs.blinko.space/en/install) verlangt, das Secret zu ändern. Die [Dow
+- 0 $ — 100 MB Speicher, Blog, eigener KI-Schlüssel
+- 5,99 $/Monat — 10 GB, eigene Domain, CLI und API
+- 10,99 $/Monat — 25 GB, alle Pro-Funktionen
+- Cloud-Preise in US-Dollar bei monatlicher Abrechnung, laut [offizieller Preisseite](https://blinko.space/en/pricing).
+- Ja — Blinko Cloud (Gratisstufe und Bezahlpläne)
+- **Blinko passt, wenn Sie eine eingebaute KI-Suche über Ihre Notizen wollen; [Memos](https://github.com/usememos/memos), wenn Ihnen eine einfachere Timeline für Kurznotizen unter MIT-Lizenz genügt.** Beide werden selbst gehostet und nutzen Markdown.
+- Karten und längere Notizen
+- Kurze Memos auf einer Timeline
+- Laut README keine eingebaute KI-Suche
+- Die Angaben zu Memos stammen aus dessen [README](https://github.com/usememos/memos); Memos wurde hier nicht separat getestet oder bewertet.
+- Sie keinen Server betreiben möchten: Blinko Cloud hat eine kostenlose Stufe, dann liegen Ihre Notizen aber im dortigen Speicher
+- Sie KI ohne Einrichtung erwarten — Sie müssen sie aktivieren und ein Modell anbinden, entweder eine Cloud-API oder lokale KI etwa über Ollama
+- Sie eine dokumentierte Enterprise-Verwaltung brauchen — diese Review fand SSO, aber keinen veröffentlichten Enterprise- oder Team-Plan
+- Die meiste Verwirrung um Blinko entsteht durch die Annahme, seine KI-Funktionen liefen standardmäßig vollständig offline, durch die Verwechslung mit einem Lesezeichen-Manager oder durch das Übersehen des Unterschieds zwischen der kostenlosen selbst gehosteten Edition und dem Dienst Blinko Cloud.
+- Blinko wird mit deaktivierter KI ausgeliefert. Nach dem Aktivieren gehen Anfragen an den gewählten Anbieter. Für lokale KI stellen Sie Chat- und Embedding-Modell auf Ollama; eine Cloud-API für eines von beiden sendet Notiztext nach außen. Siehe [Anleitung zu den KI-Einstellungen](https://docs.blinko
+- Die GPL-3.0-Edition können Sie kostenlos selbst betreiben. [Blinko Cloud](https://blinko.space/en/pricing) ist ein zweiter Weg mit einer Stufe für 0 $ und zwei Bezahlplänen für alle, die keinen Server pflegen möchten.
+- Blinko ist eine quelloffene Notiz-App zum Selbsthosten. Sie erfassen kurze „Karten" oder längere Markdown-Notizen auf Ihrem Server und können sie nach Einrichtung der KI per Frage durchsuchen. Der Quellcode liegt unter [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko).
+- Die selbst gehostete Edition ist unter GPL-3.0 kostenlos. [Blinko Cloud](https://blinko.space/en/pricing) hat eine Stufe für 0 $, Pro für 5,99 $ und Pro Plus für 10,99 $ pro Monat. Ein Cloud-KI-Anbieter rechnet separat ab.
+- Der Server kann auf Ihrem Rechner oder in Ihrem Netz laufen. Für KI ohne Internet binden Sie Chat- und Embedding-Modell an Ollama an und lassen Websuche und externe MCP-Tools aus. Siehe [KI-Einstellungen](https://docs.blinko.space/en/how-to-use/ai/ai-setting).
+- Der Quellcode enthält OpenAI, Anthropic, Google Gemini, Azure, DeepSeek, xAI, OpenRouter, MiniMax, LiteLLM, Ollama und eigene OpenAI-kompatible Endpunkte. Für Embeddings sind OpenAI, Azure, Voyage, LiteLLM, Ollama und kompatible Endpunkte vorhanden.
+- Wie installiere ich Blinko mit Docker Compose?
+- Laden Sie eine `docker-compose`-Datei aus dem [Repository](https://github.com/blinkospace/blinko) oder folgen Sie der [Installationsanleitung](https://docs.blinko.space/en/install), ändern Sie `NEXTAUTH_SECRET` und das Datenbankpasswort, binden Sie das PostgreSQL-Datenvolume ein und starten Sie. Die
+- Der Server läuft mit Docker. Apps für macOS, Windows, Linux und Android hängen an jedem [Release](https://github.com/blinkospace/blinko/releases), und jeder Handy-Browser kann die Web-App öffnen.
+- Gibt es eine Blinko-App für iOS?
+- Noch nicht: Die offizielle [Download-Seite](https://blinko.space/en/download) führt iOS als „coming soon" (geprüft am ${formatDisplayDate('2026-12-14', 'de')}). Auf dem iPhone nutzen Sie die Web-App.
+- Der Code ist offen, und das Projekt veröffentlicht seine [Sicherheitshinweise](https://github.com/blinkospace/blinko/security/advisories). Versionen bis 1.8.3 sind von den dort genannten Lücken betroffen. Nutzen Sie daher eine aktuelle Version, ändern Sie die Standard-Secrets und machen Sie den Serv
+- Selbst gehostet läuft Blinko auf Ihrer Infrastruktur, Updates und Backups liegen bei Ihnen. Blinko Cloud wird für Sie betrieben. Laut Anbieter teilen beide rund 90 % der Produktausrichtung.
+- Ja. Die MCP-Serververwaltung kam mit v1.8.0, der Streamable-HTTP-Transport mit v1.8.8, laut [Releases-Seite](https://github.com/blinkospace/blinko/releases).
+- https://blinko.space/en/pricing
+- Cloud-Pläne und Preise in US-Dollar.
+- https://blinko.space/en/download
+- Desktop- und Android-Apps, Stand zu iOS.
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- KI aktivieren und Chat- sowie Embedding-Modell wählen.
+- https://github.com/blinkospace/blinko/security/advisories
+- Blinko-Sicherheitshinweise
+- Veröffentlichte Schwachstellen und betroffene Versionen.
+- https://github.com/usememos/memos
+- README und Lizenz für den Memos-Vergleich.
+- Blinko: notes IA auto-hébergées avec Docker et RAG
+- Blinko: appli de notes auto-hébergée avec Docker
+- Blinko est une appli de notes open source à héberger avec Docker, avec recherche RAG. Vérifié pour la version 1.8.9 : installation, IA locale, prix.
+- **Blinko est une appli de prise de notes gratuite, open source et auto-hébergée (blinko.space, code source sur [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)) qui stocke les notes en Markdown brut et ajoute une recherche RAG (génération augmentée par récupération) propulsée p
+- Blinko est une appli de prise de notes gratuite, open source et auto-hébergée qui stocke les notes en Markdown brut et ajoute une recherche RAG par IA pour retrouver d\'anciennes notes en posant une question en langage naturel. L\'édition auto-hébergée (GPL-3.0) est gratuite sur votre propre serveur
+- Dernière version : [v1.8.9](https://github.com/blinkospace/blinko/releases), du ${formatDisplayDate('2026-11-05', 'fr')} ; dernière mise à jour du dépôt le ${formatDisplayDate('2026-12-08', 'fr')}
+- Blinko Cloud, l\'édition gérée, propose une offre à 0 $ et des [formules payantes](https://blinko.space/en/pricing) à partir de 5,99 $ par mois
+- Toujours développée : la [version 1.8.9](https://github.com/blinkospace/blinko/releases) est sortie le ${formatDisplayDate('2026-11-05', 'fr')} et le dépôt a été mis à jour pour la dernière fois le ${formatDisplayDate('2026-12-08', 'fr')}
+- Sans serveur à gérer, [Blinko Cloud](https://blinko.space/en/pricing) offre un palier gratuit avec 100 Mo de stockage, puis des formules payantes
+- Version actuelle et activité : [1.8.9](https://github.com/blinkospace/blinko/releases), publiée le ${formatDisplayDate('2026-11-05', 'fr')} ; dernier push sur le dépôt le ${formatDisplayDate('2026-12-08', 'fr')}
+- **Blinko publie des versions fréquentes et incrémentales tout au long de 2025 et 2026**, selon sa [page des versions GitHub](https://github.com/blinkospace/blinko/releases), ajoutant au passage un renforcement de la sécurité, une flexibilité accrue des fournisseurs IA et un support MCP (Model Contex
+- Ajout de LiteLLM comme passerelle IA et du transport HTTP diffusable pour MCP, selon la [page officielle des versions](https://github.com/blinkospace/blinko/releases).
+- v1.8.9 — 5 novembre 2026 : durcissement de la sécurité et correctifs de compatibilité
+- Le projet recommande cette mise à jour. Mettez à niveau serveur et applications ensemble, sauvegardez d\'abord la base et les fichiers, et notez que les serveurs MCP stdio exigent désormais une liste d\'autorisation définie par l\'exploitant.
+- Les numéros de version et les dates proviennent de la [page officielle des versions GitHub](https://github.com/blinkospace/blinko/releases). Le dépôt affiche ${st.fr('blinko')} étoiles GitHub.
+- **Authentification unique (SSO)** — l\'édition auto-hébergée peut connecter les utilisateurs via des [fournisseurs OAuth 2.0](https://docs.blinko.space/en/settings/sso) comme GitHub ou Google
+- L\'IA reste désactivée tant que vous n\'activez pas « Use AI » et ne choisissez pas un modèle dans les [réglages IA](https://docs.blinko.space/en/how-to-use/ai/ai-setting). Ollama peut fournir le modèle de conversation et le modèle d\'embedding, ce qui garde ce traitement sur votre matériel. Avec un
+- **Vous hébergez vous-même le serveur Blinko, en général avec Docker et une base PostgreSQL.** Les applications de bureau et Android se connectent à ce serveur ou à Blinko Cloud ; la [page de téléchargement](https://blinko.space/en/download) indique iOS comme « coming soon ». Les liens viennent du [R
+- Applis de bureau et Android
+- [DMG, EXE, MSI, AppImage, DEB, RPM, APK](https://github.com/blinkospace/blinko/releases)
+- Avant d\'exposer un serveur, remplacez la valeur d\'exemple de `NEXTAUTH_SECRET` et le mot de passe de la base. Le script en une ligne utilise des valeurs par défaut publiques, et le [guide d\'installation](https://docs.blinko.space/en/install) impose de changer le secret. La [page de téléchargement
+- 0 $ — 100 Mo, blog, votre propre clé IA
+- 5,99 $/mois — 10 Go, domaine, CLI et API
+- 10,99 $/mois — 25 Go, toutes les fonctions Pro
+- Prix cloud en dollars américains, facturation mensuelle, d\'après la [page tarifaire officielle](https://blinko.space/en/pricing).
+- Oui — Blinko Cloud (gratuit et payant)
+- **Choisissez Blinko pour une recherche IA intégrée dans vos notes, et [Memos](https://github.com/usememos/memos) pour un fil chronologique plus simple de notes courtes sous licence MIT.** Les deux s\'auto-hébergent et utilisent Markdown.
+- Cartes et notes plus longues
+- Mémos courts sur une frise
+- Aucune recherche IA dans son README
+- Application et PostgreSQL
+- Les informations sur Memos viennent de son [README](https://github.com/usememos/memos) ; Memos n\'a pas fait l\'objet d\'un avis séparé ici.
+- Vous ne voulez pas gérer de serveur : Blinko Cloud a une offre gratuite, mais vos notes sont alors sur son stockage
+- Vous attendez une IA sans configuration — il faut l\'activer et connecter un modèle, soit une API cloud, soit une IA locale via Ollama par exemple
+- Vous avez besoin d\'une administration d\'entreprise documentée — cet avis a trouvé le SSO, mais aucune offre entreprise ou équipe publiée
+- La plupart des confusions sur Blinko viennent de l\'hypothèse que ses fonctionnalités IA tournent entièrement hors ligne par défaut, de la confusion avec un gestionnaire de favoris, ou de l\'oubli de la différence entre l\'édition auto-hébergée gratuite et Blinko Cloud.
+- Blinko est livré avec l\'IA désactivée. Une fois activée, les requêtes vont au fournisseur choisi. Pour une IA locale, réglez le modèle de conversation et le modèle d\'embedding sur Ollama ; une API cloud pour l\'un d\'eux envoie du texte de vos notes à l\'extérieur. Voir le [guide des réglages IA](
+- L\'édition GPL-3.0 est gratuite à héberger vous-même. [Blinko Cloud](https://blinko.space/en/pricing) est une seconde voie, avec une offre à 0 $ et deux formules payantes, pour qui ne veut pas entretenir de serveur.
+- Blinko est une application de notes open source à auto-héberger. Vous saisissez des « cartes » courtes ou des notes Markdown plus longues sur votre serveur et pouvez, une fois l\'IA configurée, les interroger par une question. Le code est sur [github.com/blinkospace/blinko](https://github.com/blinko
+- L\'édition auto-hébergée est gratuite sous GPL-3.0. [Blinko Cloud](https://blinko.space/en/pricing) propose une offre à 0 $, Pro à 5,99 $ et Pro Plus à 10,99 $ par mois. Un fournisseur d\'IA cloud facture à part.
+- Blinko fonctionne-t-il entièrement hors ligne ?
+- Le serveur peut tourner sur votre machine ou votre réseau. Pour une IA sans Internet, reliez les modèles de conversation et d\'embedding à Ollama et laissez la recherche web et les outils MCP externes désactivés. Voir les [réglages IA](https://docs.blinko.space/en/how-to-use/ai/ai-setting).
+- Quels fournisseurs d\'IA Blinko prend-il en charge ?
+- Le code source comprend OpenAI, Anthropic, Google Gemini, Azure, DeepSeek, xAI, OpenRouter, MiniMax, LiteLLM, Ollama et des points de terminaison compatibles OpenAI. Pour les embeddings : OpenAI, Azure, Voyage, LiteLLM, Ollama et points compatibles.
+- Comment installer Blinko avec Docker Compose ?
+- Récupérez un fichier `docker-compose` dans le [dépôt](https://github.com/blinkospace/blinko) ou suivez le [guide d\'installation](https://docs.blinko.space/en/install), changez `NEXTAUTH_SECRET` et le mot de passe de la base, montez le volume de données PostgreSQL, puis démarrez. L\'application web 
+- Quelles plateformes Blinko prend-il en charge ?
+- Le serveur tourne avec Docker. Les applications macOS, Windows, Linux et Android sont jointes à chaque [version](https://github.com/blinkospace/blinko/releases), et tout navigateur mobile ouvre l\'application web.
+- Existe-t-il une application Blinko pour iOS ?
+- Pas encore : la [page de téléchargement](https://blinko.space/en/download) officielle indique iOS comme « coming soon » (vérifié le ${formatDisplayDate('2026-12-14', 'fr')}). Sur iPhone, utilisez l'application web.
+- Le code est ouvert et le projet publie ses [avis de sécurité](https://github.com/blinkospace/blinko/security/advisories). Les versions jusqu\'à 1.8.3 sont concernées par les failles listées : utilisez une version récente, changez les secrets par défaut et n\'exposez le serveur sur Internet qu\'avec 
+- Quelle différence entre Blinko et Blinko Cloud ?
+- Auto-hébergé, Blinko tourne sur votre infrastructure et vous gérez mises à jour et sauvegardes. Blinko Cloud est exploité pour vous. Selon l\'éditeur, les deux partagent environ 90 % de leur orientation produit.
+- Blinko prend-il en charge le Model Context Protocol (MCP) ?
+- Oui. La gestion des serveurs MCP est arrivée en v1.8.0 et le transport HTTP diffusable en v1.8.8, selon la [page des versions](https://github.com/blinkospace/blinko/releases).
+- https://blinko.space/en/pricing
+- Formules cloud et prix en dollars américains.
+- https://blinko.space/en/download
+- Applications de bureau et Android, statut iOS.
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- Activer l\'IA et choisir les modèles de conversation et d\'embedding.
+- https://github.com/blinkospace/blinko/security/advisories
+- Vulnérabilités publiées et versions concernées.
+- https://github.com/usememos/memos
+- README et licence utilisés pour la comparaison.
+- Blinko Review: Notas con IA autoalojadas con Docker
+- Blinko Review: App de notas autoalojada con Docker
+- Blinko es una app de notas de código abierto que se aloja con Docker, con búsqueda RAG. Revisada en la versión 1.8.9: instalación, IA local y precios.
+- **Blinko es una app de notas gratuita, de código abierto y autoalojada (blinko.space, código en [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)) que almacena las notas como Markdown plano y añade búsqueda RAG (generación aumentada por recuperación) potenciada por IA para que p
+- Blinko es una app de notas gratuita, de código abierto y autoalojada que almacena las notas como Markdown plano y añade búsqueda RAG potenciada por IA para que puedas encontrar notas pasadas haciendo una pregunta en lenguaje natural. La edición autoalojada (GPL-3.0) es gratuita para ejecutar en tu p
+- Última versión: [v1.8.9](https://github.com/blinkospace/blinko/releases), del ${formatDisplayDate('2026-11-05', 'es')}; última actualización del repositorio el ${formatDisplayDate('2026-12-08', 'es')}
+- Blinko Cloud, la edición gestionada, tiene un nivel de 0 $ y [planes de pago](https://blinko.space/en/pricing) desde 5,99 $ al mes
+- Sigue en desarrollo: la [versión 1.8.9](https://github.com/blinkospace/blinko/releases) salió el ${formatDisplayDate('2026-11-05', 'es')} y el repositorio se actualizó por última vez el ${formatDisplayDate('2026-12-08', 'es')}
+- Si no quieres mantener un servidor, [Blinko Cloud](https://blinko.space/en/pricing) ofrece un nivel gratuito con 100 MB y planes de pago por encima
+- Versión actual y actividad: [1.8.9](https://github.com/blinkospace/blinko/releases), publicada el ${formatDisplayDate('2026-11-05', 'es')}; el último push al repositorio fue el ${formatDisplayDate('2026-12-08', 'es')}
+- **Blinko ha publicado lanzamientos frecuentes e incrementales a lo largo de 2025 y 2026**, según su [página de lanzamientos en GitHub](https://github.com/blinkospace/blinko/releases), añadiendo por el camino refuerzos de seguridad, flexibilidad de proveedores de IA y soporte para MCP (Model Context 
+- Añadió LiteLLM como proveedor de pasarela de IA y el transporte HTTP transmisible para MCP, según la [página oficial de versiones](https://github.com/blinkospace/blinko/releases).
+- v1.8.9 — 5 de noviembre de 2026: refuerzo de seguridad y correcciones de compatibilidad
+- El proyecto recomienda esta actualización. Actualiza servidor y aplicaciones a la vez, haz antes copia de la base de datos y los archivos, y ten en cuenta que los servidores MCP stdio ahora requieren una lista de permitidos del operador.
+- Los números de versión y las fechas proceden de la [página oficial de versiones en GitHub](https://github.com/blinkospace/blinko/releases). El repositorio muestra ${st.es('blinko')} estrellas en GitHub.
+- **Inicio de sesión único (SSO)** — la edición autoalojada puede autenticar usuarios mediante [proveedores OAuth 2.0](https://docs.blinko.space/en/settings/sso) como GitHub o Google
+- La IA está desactivada hasta que actives "Use AI" y elijas un modelo en los [ajustes de IA](https://docs.blinko.space/en/how-to-use/ai/ai-setting). Ollama puede servir tanto el modelo de chat como el de embeddings, y así ese procesamiento se queda en tu hardware. Con un proveedor en la nube, el text
+- **El servidor de Blinko lo alojas tú, normalmente con Docker y una base de datos PostgreSQL.** Las apps de escritorio y Android se conectan a ese servidor o a Blinko Cloud; la [página de descargas](https://blinko.space/en/download) marca iOS como "coming soon". Los enlaces proceden del [README de Gi
+- Apps de escritorio y Android
+- [DMG, EXE, MSI, AppImage, DEB, RPM, APK](https://github.com/blinkospace/blinko/releases)
+- Antes de exponer un servidor, cambia el valor de ejemplo de `NEXTAUTH_SECRET` y la contraseña de la base de datos. El script de una línea usa valores públicos por defecto, y la [guía de instalación](https://docs.blinko.space/en/install) exige cambiar el secreto. La [página de descargas](https://blin
+- 0 $ — 100 MB, blog personal, tu propia clave de IA
+- 5,99 $/mes — 10 GB, dominio propio, CLI y API
+- 10,99 $/mes — 25 GB y todas las funciones Pro
+- Precios de la nube en dólares estadounidenses y facturación mensual, según la [página oficial de precios](https://blinko.space/en/pricing).
+- Sí — Blinko Cloud (gratis y de pago)
+- **Elige Blinko si quieres búsqueda con IA integrada en tus notas, y [Memos](https://github.com/usememos/memos) si prefieres una cronología más sencilla de notas breves con licencia MIT.** Ambos se autoalojan y usan Markdown.
+- Memos breves en cronología
+- Sin búsqueda con IA en su README
+- Un solo contenedor Docker
+- Los datos de Memos proceden de su [README](https://github.com/usememos/memos); aquí no se ha analizado Memos por separado.
+- No quieres mantener un servidor: Blinko Cloud tiene un nivel gratuito, pero entonces tus notas están en su almacenamiento
+- Esperas IA sin configurar nada — hay que activarla y conectar un modelo, ya sea una API en la nube o IA local, por ejemplo con Ollama
+- Necesitas administración empresarial documentada — esta reseña encontró SSO, pero ningún plan publicado para empresas o equipos
+- La mayor parte de la confusión sobre Blinko viene de asumir que sus funciones de IA se ejecutan totalmente sin conexión por defecto, de confundirlo con un gestor de marcadores, o de pasar por alto la diferencia entre la edición autoalojada gratuita y Blinko Cloud.
+- Blinko viene con la IA desactivada. Al activarla, las peticiones van al proveedor elegido. Para IA local, configura en Ollama tanto el modelo de chat como el de embeddings; una API en la nube para cualquiera de ellos envía texto de tus notas fuera. Consulta la [guía de ajustes de IA](https://docs.bl
+- La edición GPL-3.0 se puede alojar gratis. [Blinko Cloud](https://blinko.space/en/pricing) es una segunda vía, con un nivel de 0 $ y dos planes de pago, para quien no quiere mantener un servidor.
+- Blinko es una app de notas de código abierto para autoalojar. Guardas "tarjetas" breves o notas Markdown más largas en tu servidor y, una vez configurada la IA, puedes buscarlas haciendo una pregunta. El código está en [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko).
+- La edición autoalojada es gratuita bajo GPL-3.0. [Blinko Cloud](https://blinko.space/en/pricing) tiene un nivel de 0 $, Pro por 5,99 $ y Pro Plus por 10,99 $ al mes. Un proveedor de IA en la nube factura aparte.
+- ¿Puede Blinko funcionar totalmente sin conexión?
+- El servidor puede ejecutarse en tu equipo o tu red. Para tener IA sin internet, conecta los modelos de chat y de embeddings a Ollama y deja desactivadas la búsqueda web y las herramientas MCP externas. Consulta los [ajustes de IA](https://docs.blinko.space/en/how-to-use/ai/ai-setting).
+- El código incluye OpenAI, Anthropic, Google Gemini, Azure, DeepSeek, xAI, OpenRouter, MiniMax, LiteLLM, Ollama y endpoints compatibles con OpenAI. Para embeddings: OpenAI, Azure, Voyage, LiteLLM, Ollama y endpoints compatibles.
+- ¿Cómo instalo Blinko con Docker Compose?
+- Descarga un archivo `docker-compose` del [repositorio](https://github.com/blinkospace/blinko) o sigue la [guía de instalación](https://docs.blinko.space/en/install), cambia `NEXTAUTH_SECRET` y la contraseña de la base de datos, monta el volumen de datos de PostgreSQL y arranca. La aplicación web esc
+- ¿En qué plataformas funciona Blinko?
+- El servidor funciona con Docker. Las apps para macOS, Windows, Linux y Android se adjuntan a cada [versión](https://github.com/blinkospace/blinko/releases), y cualquier navegador móvil abre la aplicación web.
+- ¿Hay app de Blinko para iOS?
+- Todavía no: la [página de descargas](https://blinko.space/en/download) oficial marca iOS como "coming soon" (comprobado el ${formatDisplayDate('2026-12-14', 'es')}). En iPhone, usa la aplicación web.
+- El código es abierto y el proyecto publica sus [avisos de seguridad](https://github.com/blinkospace/blinko/security/advisories). Las versiones hasta la 1.8.3 están afectadas por los fallos allí descritos: usa una versión actual, cambia los secretos por defecto y expón el servidor a internet con cuid
+- ¿En qué se diferencian Blinko y Blinko Cloud?
+- Autoalojado, Blinko corre en tu infraestructura y tú gestionas actualizaciones y copias. Blinko Cloud lo opera el proveedor, que indica que ambos comparten aproximadamente el 90 % de su rumbo de producto.
+- ¿Blinko admite el Model Context Protocol (MCP)?
+- Sí. La gestión de servidores MCP llegó en la v1.8.0 y el transporte HTTP transmisible en la v1.8.8, según la [página de versiones](https://github.com/blinkospace/blinko/releases).
+- https://blinko.space/en/pricing
+- Planes en la nube y precios en dólares.
+- https://blinko.space/en/download
+- Apps de escritorio y Android, estado de iOS.
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- Cómo activar la IA y elegir los modelos de chat y embeddings.
+- https://github.com/blinkospace/blinko/security/advisories
+- Avisos de seguridad de Blinko
+- Vulnerabilidades publicadas y versiones afectadas.
+- https://github.com/usememos/memos
+- README y licencia usados en la comparación.
+- Blinkoレビュー:Dockerで動かすセルフホスト型AIノート
+- Blinkoレビュー:Dockerで使うAIノートアプリ
+- BlinkoはDockerでセルフホストするオープンソースのノートアプリで、RAG検索を備えます。バージョン1.8.9で導入手順、ローカルAI、Cloud料金を確認しました。
+- **Blinkoは無料・オープンソースのセルフホスト型ノートアプリ(blinko.space、ソースは[github.com/blinkospace/blinko](https://github.com/blinkospace/blinko))で、ノートをプレーンな Markdown として保存し、AI搭載のRAG(検索拡張生成)検索により、正確なキーワードを推測する代わりに質問形式でノートを検索できます。** セルフホスト版は[GPL-3.0](https://github.com/blinkospace/blinko/blob/main/LICENSE)ライセンスで、運用コストはかかりませ
+- 最新版:[v1.8.9](https://github.com/blinkospace/blinko/releases)(${formatDisplayDate('2026-11-05', 'ja')}公開)。リポジトリの最終更新は${formatDisplayDate('2026-12-08', 'ja')}です
+- 運営型のBlinko Cloudには0ドルのプランと、月額5.99ドルからの[有料プラン](https://blinko.space/en/pricing)があります
+- 開発は継続中です。[バージョン1.8.9](https://github.com/blinkospace/blinko/releases)は${formatDisplayDate('2026-11-05', 'ja')}に公開され、リポジトリは${formatDisplayDate('2026-12-08', 'ja')}に最後に更新されました
+- サーバーを運用したくない場合は、[Blinko Cloud](https://blinko.space/en/pricing)に100 MBの無料プランと有料プランがあります
+- 現在のバージョンと開発状況:[1.8.9](https://github.com/blinkospace/blinko/releases)(${formatDisplayDate('2026-11-05', 'ja')}公開)。リポジトリへの最後のプッシュは${formatDisplayDate('2026-12-08', 'ja')}です
+- **Blinkoは[GitHubのリリースページ](https://github.com/blinkospace/blinko/releases)によると、2025年から2026年にかけて頻繁かつ段階的なリリースを重ねており**、その過程でセキュリティ強化、AIプロバイダーの柔軟性向上、MCP(Model Context Protocol)対応などを追加してきました。以下は代表例であり網羅的なリストではありません。最新の全履歴やこのレビュー公開後に出荷された内容はリリースページを直接確認してください。セルフホストのサーバーは最新に保ってください。プロジェクトは2026年3月に、1.8.3以前に
+- AIゲートウェイとしてのLiteLLMと、MCPのStreamable HTTP方式が追加されました([公式リリースページ](https://github.com/blinkospace/blinko/releases))。
+- v1.8.9 — 2026年11月5日:セキュリティ強化と互換性の修正
+- プロジェクトはこの更新を推奨しています。サーバーとアプリを一緒に更新し、事前にデータベースとファイルをバックアップしてください。stdio型のMCPサーバーは運用者の許可リストが必要になりました。
+- バージョン番号と日付はBlinkoの[公式GitHubリリースページ](https://github.com/blinkospace/blinko/releases)に基づきます。リポジトリのGitHubスター数は${st.ja('blinko')}です。
+- **シングルサインオン(SSO)** — セルフホスト版はGitHubやGoogleなどの[OAuth 2.0プロバイダー](https://docs.blinko.space/en/settings/sso)でログインできます
+- AI機能は、[AI設定](https://docs.blinko.space/en/how-to-use/ai/ai-setting)で「Use AI」を有効にしてモデルを選ぶまでオフです。Ollamaはチャット用モデルと埋め込みモデルの両方を提供でき、その処理は自分のハードウェア内にとどまります。クラウドのプロバイダーを使うと、検索や文章支援に使うノート本文がそのプロバイダーに送られます。Web検索(Tavily)や外部MCPツールも、設定すれば外部サービスに接続します。
+- **Blinkoのサーバーは自分でホストし、通常はDockerとPostgreSQLを使います。** デスクトップ版とAndroid版のアプリは、このサーバーかBlinko Cloudに接続します。[ダウンロードページ](https://blinko.space/en/download)ではiOS版は「coming soon」です。リンクは公式の[GitHub README](https://github.com/blinkospace/blinko)と[blinko.space](https://blinko.space)に基づきます。
+- [DMG、EXE、MSI、AppImage、DEB、RPM、APK](https://github.com/blinkospace/blinko/releases)
+- サーバーを公開する前に、サンプルの`NEXTAUTH_SECRET`とデータベースのパスワードを変更してください。ワンライナーのスクリプトは公開されている初期値を使い、[インストールガイド](https://docs.blinko.space/en/install)はシークレットの変更を必須としています。[ダウンロードページ](https://blinko.space/en/download)は、デスクトップ版をプレビュー版とし、OSのセキュリティ警告が出る場合があると説明しています。
+- 月額5.99ドル — 10 GB、独自ドメイン、CLIとAPI
+- 月額10.99ドル — 25 GB、Proの全機能
+- Cloudの料金は米ドル建ての月払いで、[公式料金ページ](https://blinko.space/en/pricing)に基づきます。
+- あり——Blinko Cloud(無料・有料プラン)
+- **ノートをAIで検索したいならBlinko、短いメモを時系列で手軽に残したいならMITライセンスの[Memos](https://github.com/usememos/memos)が向きます。** どちらもセルフホストで、Markdownを使います。
+- Memosの情報は公式[README](https://github.com/usememos/memos)に基づきます。当サイトではMemos単体のレビューは行っていません。
+- サーバーを運用したくない場合:Blinko Cloudには無料プランがありますが、ノートはそのストレージに保存されます
+- 設定なしでAIを使いたい場合:AIは有効化とモデル接続が必要で、クラウドAPIか、OllamaなどのローカルAIを指定します
+- 文書化された企業向け管理機能が必要な場合:SSOはありますが、公開された企業・チーム向けプランは確認できませんでした
+- Blinkoに関する混乱の多くは、AI機能がデフォルトで完全にオフラインで動作すると思い込むこと、ブックマークマネージャーと混同すること、無料のセルフホスト版とBlinko Cloudの違いを見落とすことから生じます。
+- BlinkoはAIがオフの状態で提供されます。有効にすると、リクエストは選んだプロバイダーに送られます。ローカルAIにするには、チャット用と埋め込み用の両方をOllamaにしてください。どちらかをクラウドAPIにすると、ノート本文が外部に送られます。[AI設定ガイド](https://docs.blinko.space/en/how-to-use/ai/ai-setting)を参照してください。
+- GPL-3.0版は自分で無料でホストできます。[Blinko Cloud](https://blinko.space/en/pricing)はもう一つの選択肢で、0ドルのプランと2つの有料プランがあり、サーバーを管理したくない人向けです。
+- Blinkoはセルフホスト型のオープンソースノートアプリです。短い「カード」や長いMarkdownノートを自分のサーバーに保存し、AIを設定すれば質問して検索できます。ソースコードは[github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)にあります。
+- セルフホスト版はGPL-3.0で無料です。[Blinko Cloud](https://blinko.space/en/pricing)は0ドル、Proが月額5.99ドル、Pro Plusが月額10.99ドルです。クラウドAIの利用料は別途かかります。
+- サーバーは自分のPCやネットワーク内で動かせます。インターネットなしでAIを使うには、チャット用と埋め込み用のモデルをOllamaに接続し、Web検索と外部MCPツールはオフにします。[AI設定](https://docs.blinko.space/en/how-to-use/ai/ai-setting)を参照してください。
+- ソースコードにはOpenAI、Anthropic、Google Gemini、Azure、DeepSeek、xAI、OpenRouter、MiniMax、LiteLLM、Ollama、OpenAI互換の独自エンドポイントが含まれます。埋め込みはOpenAI、Azure、Voyage、LiteLLM、Ollama、互換エンドポイントです。
+- Docker Composeでのインストール方法は?
+- [リポジトリ](https://github.com/blinkospace/blinko)の`docker-compose`ファイルを使うか、[インストールガイド](https://docs.blinko.space/en/install)に従います。`NEXTAUTH_SECRET`とDBパスワードを変更し、PostgreSQLのデータボリュームをマウントして起動します。Webアプリはポート1111です。
+- サーバーはDockerで動きます。macOS、Windows、Linux、Android向けアプリは各[リリース](https://github.com/blinkospace/blinko/releases)に添付されており、スマートフォンのブラウザでもWeb版を使えます。
+- まだありません。公式の[ダウンロードページ](https://blinko.space/en/download)ではiOSは「coming soon」です(${formatDisplayDate('2026-12-14', 'ja')}確認)。iPhoneではWeb版を使います。
+- コードは公開され、[セキュリティ勧告](https://github.com/blinkospace/blinko/security/advisories)も公表されています。1.8.3以前はそこに挙げられた脆弱性の影響を受けます。最新版を使い、初期シークレットを変更し、インターネットへの公開は慎重に行ってください。
+- セルフホスト版は自分の環境で動かし、更新とバックアップも自分で行います。Blinko Cloudは運営側が管理します。提供元は、両者の製品方針は約90%共通だと説明しています。
+- はい。[リリースページ](https://github.com/blinkospace/blinko/releases)によると、MCPサーバー管理はv1.8.0、Streamable HTTP方式はv1.8.8で追加されました。
+- https://blinko.space/en/pricing
+- https://blinko.space/en/download
+- デスクトップとAndroidのアプリ、iOSの状況。
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- https://github.com/blinkospace/blinko/security/advisories
+- https://github.com/usememos/memos
+- Blinko 评测:用 Docker 自托管的 AI 笔记应用
+- Blinko 评测:Docker 自托管 AI 笔记应用
+- Blinko 是用 Docker 自托管的开源笔记应用,内置 RAG 搜索。本文按 1.8.9 版核对了安装步骤、本地 AI(Ollama)设置和 Cloud 价格。
+- Blinko 是一款免费、开源、自托管的笔记应用,将笔记以纯 Markdown 形式存储,并加入了 AI 驱动的 RAG 搜索,让你可以用自然语言提问来查找以前写过的笔记。自托管版本(GPL-3.0)在你自己的服务器上运行完全免费;Blinko Cloud 是面向不想自行托管用户的单独托管选项(含免费档和付费套餐)。
+- 最新版本:[v1.8.9](https://github.com/blinkospace/blinko/releases),发布于${formatDisplayDate('2026-11-05', 'zh')};仓库最后更新于${formatDisplayDate('2026-12-08', 'zh')}
+- 托管版 Blinko Cloud 有 0 美元档,[付费套餐](https://blinko.space/en/pricing)每月 5.99 美元起
+- 项目仍在开发:[1.8.9 版](https://github.com/blinkospace/blinko/releases)发布于${formatDisplayDate('2026-11-05', 'zh')},仓库最后一次更新是${formatDisplayDate('2026-12-08', 'zh')}
+- 不想维护服务器的话,[Blinko Cloud](https://blinko.space/en/pricing)提供含 100 MB 存储的免费档以及付费套餐
+- 当前版本与活跃度:[1.8.9](https://github.com/blinkospace/blinko/releases),发布于${formatDisplayDate('2026-11-05', 'zh')};仓库最后一次推送是${formatDisplayDate('2026-12-08', 'zh')}
+- **根据 [GitHub 发布页面](https://github.com/blinkospace/blinko/releases),Blinko 在 2025 年和 2026 年持续发布频繁的小版本更新**,陆续加入了安全加固、AI 提供方灵活性支持,以及 MCP(模型上下文协议)支持。以下版本列表只是代表性样本,并非完整清单——请直接查看发布页面获取完整历史,以及本评测发布日期之后的最新更新。请让自托管服务器保持最新:项目在 2026 年 3 月发布了影响 1.8.3 及更早版本的[10 条安全公告](https://github.com/blinkospace/blinko/securi
+- 新增 LiteLLM 作为 AI 网关提供方,并为 MCP 增加可流式传输的 HTTP(见[官方发布页面](https://github.com/blinkospace/blinko/releases))。
+- v1.8.9 — 2026年11月5日:安全加固与兼容性修复
+- 项目建议更新到此版本。请同时升级服务器和客户端,事先备份数据库与文件;stdio 类型的 MCP 服务器现在需要运维方设置的允许列表。
+- 版本号与日期来自 Blinko 的[官方 GitHub 发布页面](https://github.com/blinkospace/blinko/releases)。仓库的 GitHub 星标数为 ${st.zh('blinko')}。
+- **单点登录(SSO)** —— 自托管版支持通过 GitHub、Google 等 [OAuth 2.0 提供方](https://docs.blinko.space/en/settings/sso)登录
+- 在[AI 设置](https://docs.blinko.space/en/how-to-use/ai/ai-setting)中开启“Use AI”并选择模型之前,AI 功能是关闭的。Ollama 可以同时提供对话模型和嵌入模型,使这部分处理留在你自己的硬件上。若使用云端提供方,用于搜索或写作辅助的笔记文本会发送给该提供方。网页搜索(Tavily)和外部 MCP 工具在配置后也会访问外部服务。
+- **Blinko 服务器需要你自己托管,通常使用 Docker 和 PostgreSQL 数据库。** 桌面版与 Android 应用连接到该服务器或 Blinko Cloud;[下载页面](https://blinko.space/en/download)将 iOS 标为“coming soon”。链接来自官方 [GitHub README](https://github.com/blinkospace/blinko) 和 [blinko.space](https://blinko.space)。
+- [DMG、EXE、MSI、AppImage、DEB、RPM、APK](https://github.com/blinkospace/blinko/releases)
+- 对外开放服务器之前,请替换示例中的 `NEXTAUTH_SECRET` 和数据库密码。一键脚本使用公开的默认值,[安装指南](https://docs.blinko.space/en/install)要求必须更换密钥。[下载页面](https://blinko.space/en/download)称桌面应用为预览版,系统可能弹出安全提示。
+- 0 美元 — 100 MB、博客、自带 AI 密钥
+- 每月 5.99 美元 — 10 GB、自定义域名、CLI 和 API
+- 每月 10.99 美元 — 25 GB、Pro 全部功能
+- Cloud 价格以美元计、按月收费,来自[官方价格页面](https://blinko.space/en/pricing)。
+- 有——Blinko Cloud(免费档和付费套餐)
+- **想用内置 AI 搜索笔记就选 Blinko;只想用更简单的时间线记录短笔记,可选采用 MIT 许可证的 [Memos](https://github.com/usememos/memos)。** 两者都可自托管,都使用 Markdown。
+- Memos 的信息来自其 [README](https://github.com/usememos/memos);本站未对 Memos 单独评测。
+- 你不想维护服务器:Blinko Cloud 有免费档,但笔记会保存在其托管存储中
+- 你希望不做任何设置就能用 AI —— 需要先启用并连接模型,可以是云端 API,也可以是 Ollama 等本地 AI
+- 你需要有文档说明的企业级管理功能 —— 本评测找到了 SSO,但没有找到公开的企业或团队套餐
+- 关于 Blinko 的大多数误解,来自于默认认为其 AI 功能开箱即默认完全离线运行、把它与书签管理工具混淆,或者没有区分清楚免费的自托管版本和Blinko Cloud。
+- Blinko 默认关闭 AI。启用后,请求会发给你选择的提供方。要使用本地 AI,请把对话模型和嵌入模型都设为 Ollama;任何一个使用云端 API,都会把笔记文本发到外部。详见[AI 设置指南](https://docs.blinko.space/en/how-to-use/ai/ai-setting)。
+- GPL-3.0 版可以免费自托管。[Blinko Cloud](https://blinko.space/en/pricing)是另一条路径,含 0 美元档和两个付费套餐,适合不想维护服务器的人。
+- Blinko 是一款开源的自托管笔记应用。你在自己的服务器上记录简短的“卡片”或较长的 Markdown 笔记,配置好 AI 后可以用提问的方式检索。源代码在 [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)。
+- 自托管版按 GPL-3.0 免费。[Blinko Cloud](https://blinko.space/en/pricing) 有 0 美元档、每月 5.99 美元的 Pro 和每月 10.99 美元的 Pro Plus。云端 AI 提供方另行收费。
+- 服务器可以运行在你自己的电脑或局域网中。要在无网络时使用 AI,请把对话模型和嵌入模型都接到 Ollama,并关闭网页搜索和外部 MCP 工具。见[AI 设置](https://docs.blinko.space/en/how-to-use/ai/ai-setting)。
+- 源代码中包括 OpenAI、Anthropic、Google Gemini、Azure、DeepSeek、xAI、OpenRouter、MiniMax、LiteLLM、Ollama 和兼容 OpenAI 的自定义端点。嵌入方面包括 OpenAI、Azure、Voyage、LiteLLM、Ollama 和兼容端点。
+- 如何用 Docker Compose 安装 Blinko?
+- 从[代码仓库](https://github.com/blinkospace/blinko)获取 `docker-compose` 文件或按[安装指南](https://docs.blinko.space/en/install)操作,修改 `NEXTAUTH_SECRET` 和数据库密码,挂载 PostgreSQL 数据卷后启动。网页端监听 1111 端口。
+- 服务器通过 Docker 运行。macOS、Windows、Linux 和 Android 应用随每个[版本发布](https://github.com/blinkospace/blinko/releases)提供,手机浏览器也能打开网页版。
+- 还没有:官方[下载页面](https://blinko.space/en/download)将 iOS 标为“coming soon”(核对于${formatDisplayDate('2026-12-14', 'zh')})。iPhone 用户可使用网页版。
+- 代码开源,项目也公开[安全公告](https://github.com/blinkospace/blinko/security/advisories)。1.8.3 及更早版本受其中所列漏洞影响,请使用最新版本、更换默认密钥,并谨慎将服务器暴露到公网。
+- 自托管版运行在你的基础设施上,更新和备份由你负责。Blinko Cloud 由官方代为运营。官方称两者约 90% 的产品方向一致。
+- 支持。据[发布页面](https://github.com/blinkospace/blinko/releases),v1.8.0 加入 MCP 服务器管理,v1.8.8 加入可流式传输的 HTTP。
+- https://blinko.space/en/pricing
+- https://blinko.space/en/download
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- https://github.com/blinkospace/blinko/security/advisories
+- https://github.com/usememos/memos
+- Blinko Review: Notas com IA auto-hospedadas com Docker
+- Blinko Review: App de notas com IA e Docker
+- O Blinko é um app de notas open source que você hospeda com Docker, com busca RAG. Conferido na versão 1.8.9: instalação, IA local e preços do Cloud.
+- **O Blinko é um aplicativo de anotações gratuito, de código aberto e autohospedado (blinko.space, código-fonte em [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)) que armazena as notas como Markdown puro e adiciona busca RAG (geração aumentada por recuperação) com IA para que 
+- O Blinko é um aplicativo de anotações gratuito, de código aberto e autohospedado, que armazena as notas como Markdown puro e adiciona busca RAG com IA para que você encontre notas antigas fazendo uma pergunta em linguagem natural. A edição autohospedada (GPL-3.0) é gratuita para rodar no seu próprio
+- Versão mais recente: [v1.8.9](https://github.com/blinkospace/blinko/releases), de ${formatDisplayDate('2026-11-05', 'pt')}; última atualização do repositório em ${formatDisplayDate('2026-12-08', 'pt')}
+- O Blinko Cloud, a edição gerenciada, tem um nível de US$ 0 e [planos pagos](https://blinko.space/en/pricing) a partir de US$ 5,99 por mês
+- Segue em desenvolvimento: a [versão 1.8.9](https://github.com/blinkospace/blinko/releases) saiu em ${formatDisplayDate('2026-11-05', 'pt')} e o repositório foi atualizado pela última vez em ${formatDisplayDate('2026-12-08', 'pt')}
+- Se você não quer manter um servidor, o [Blinko Cloud](https://blinko.space/en/pricing) oferece um nível gratuito com 100 MB e planos pagos acima dele
+- Versão atual e atividade: [1.8.9](https://github.com/blinkospace/blinko/releases), lançada em ${formatDisplayDate('2026-11-05', 'pt')}; o último push no repositório foi em ${formatDisplayDate('2026-12-08', 'pt')}
+- **O Blinko lançou versões frequentes e incrementais ao longo de 2025 e 2026**, segundo a [página de releases no GitHub](https://github.com/blinkospace/blinko/releases), adicionando reforços de segurança, flexibilidade de provedores de IA e suporte a MCP (Model Context Protocol) pelo caminho. Os rele
+- Adicionou o LiteLLM como gateway de IA e o transporte HTTP com streaming para MCP, segundo a [página oficial de versões](https://github.com/blinkospace/blinko/releases).
+- v1.8.9 — 5 de novembro de 2026: reforço de segurança e correções de compatibilidade
+- O projeto recomenda esta atualização. Atualize servidor e aplicativos juntos, faça antes backup do banco de dados e dos arquivos e observe que servidores MCP stdio agora exigem uma lista de permissões do operador.
+- Números de versão e datas vêm da [página oficial de versões no GitHub](https://github.com/blinkospace/blinko/releases). O repositório mostra ${st.pt('blinko')} estrelas no GitHub.
+- **Login único (SSO)** — a edição auto-hospedada pode autenticar usuários por [provedores OAuth 2.0](https://docs.blinko.space/en/settings/sso) como GitHub ou Google
+- A IA fica desligada até você ativar "Use AI" e escolher um modelo nas [configurações de IA](https://docs.blinko.space/en/how-to-use/ai/ai-setting). O Ollama pode fornecer o modelo de chat e o de embeddings, mantendo esse processamento no seu próprio hardware. Com um provedor na nuvem, o texto das no
+- **Você mesmo hospeda o servidor do Blinko, normalmente com Docker e um banco PostgreSQL.** Os apps de desktop e Android se conectam a esse servidor ou ao Blinko Cloud; a [página de download](https://blinko.space/en/download) marca o iOS como "coming soon". Os links vêm do [README no GitHub](https://
+- Apps de desktop e Android
+- [DMG, EXE, MSI, AppImage, DEB, RPM, APK](https://github.com/blinkospace/blinko/releases)
+- Antes de expor um servidor, troque o valor de exemplo de `NEXTAUTH_SECRET` e a senha do banco. O script de uma linha usa valores padrão públicos, e o [guia de instalação](https://docs.blinko.space/en/install) exige trocar o segredo. A [página de download](https://blinko.space/en/download) descreve o
+- US$ 0 — 100 MB, blog, sua própria chave de IA
+- US$ 5,99/mês — 10 GB, domínio, CLI e API
+- US$ 10,99/mês — 25 GB e tudo do Pro
+- Preços do Cloud em dólares americanos, cobrança mensal, conforme a [página oficial de preços](https://blinko.space/en/pricing).
+- Sim — Blinko Cloud (gratuito e pago)
+- **Escolha o Blinko se quer busca com IA integrada nas notas, e o [Memos](https://github.com/usememos/memos) se prefere uma linha do tempo mais simples de notas curtas com licença MIT.** Os dois são auto-hospedados e usam Markdown.
+- Memos curtos em linha do tempo
+- README não cita busca com IA
+- Um único contêiner Docker
+- As informações sobre o Memos vêm do [README](https://github.com/usememos/memos); o Memos não foi analisado separadamente aqui.
+- Você não quer manter um servidor: o Blinko Cloud tem um nível gratuito, mas então suas notas ficam no armazenamento dele
+- Você espera IA sem configurar nada — é preciso ativá-la e conectar um modelo, seja uma API na nuvem, seja IA local, por exemplo com Ollama
+- Você precisa de administração corporativa documentada — esta análise encontrou SSO, mas nenhum plano empresarial ou de equipe publicado
+- A maior parte da confusão sobre o Blinko vem de supor que seus recursos de IA rodam totalmente offline por padrão, confundi-lo com um gerenciador de favoritos, ou não perceber a diferença entre a edição autohospedada gratuita e o Blinko Cloud.
+- O Blinko vem com a IA desligada. Depois de ativada, as solicitações vão para o provedor escolhido. Para IA local, configure no Ollama tanto o modelo de chat quanto o de embeddings; uma API na nuvem em qualquer um deles envia texto das notas para fora. Veja o [guia de configurações de IA](https://doc
+- A edição GPL-3.0 pode ser auto-hospedada de graça. O [Blinko Cloud](https://blinko.space/en/pricing) é um segundo caminho, com um nível de US$ 0 e dois planos pagos, para quem não quer manter um servidor.
+- O Blinko é um app de notas open source para auto-hospedagem. Você registra "cartões" curtos ou notas Markdown mais longas no seu servidor e, com a IA configurada, pode buscá-las fazendo uma pergunta. O código está em [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko).
+- A edição auto-hospedada é gratuita sob GPL-3.0. O [Blinko Cloud](https://blinko.space/en/pricing) tem um nível de US$ 0, Pro por US$ 5,99 e Pro Plus por US$ 10,99 por mês. Um provedor de IA na nuvem cobra à parte.
+- O Blinko funciona totalmente offline?
+- O servidor pode rodar no seu computador ou na sua rede. Para ter IA sem internet, conecte os modelos de chat e de embeddings ao Ollama e deixe desligadas a busca na web e as ferramentas MCP externas. Veja as [configurações de IA](https://docs.blinko.space/en/how-to-use/ai/ai-setting).
+- Quais provedores de IA o Blinko aceita?
+- O código inclui OpenAI, Anthropic, Google Gemini, Azure, DeepSeek, xAI, OpenRouter, MiniMax, LiteLLM, Ollama e endpoints compatíveis com OpenAI. Para embeddings: OpenAI, Azure, Voyage, LiteLLM, Ollama e endpoints compatíveis.
+- Como instalar o Blinko com Docker Compose?
+- Baixe um arquivo `docker-compose` do [repositório](https://github.com/blinkospace/blinko) ou siga o [guia de instalação](https://docs.blinko.space/en/install), troque `NEXTAUTH_SECRET` e a senha do banco, monte o volume de dados do PostgreSQL e inicie. O app web escuta na porta 1111.
+- Em quais plataformas o Blinko funciona?
+- O servidor roda com Docker. Apps para macOS, Windows, Linux e Android são anexados a cada [versão](https://github.com/blinkospace/blinko/releases), e qualquer navegador de celular abre o app web.
+- Existe app do Blinko para iOS?
+- Ainda não: a [página de download](https://blinko.space/en/download) oficial marca o iOS como "coming soon" (conferido em ${formatDisplayDate('2026-12-14', 'pt')}). No iPhone, use o app web.
+- O código é aberto e o projeto publica seus [avisos de segurança](https://github.com/blinkospace/blinko/security/advisories). Versões até a 1.8.3 são afetadas pelas falhas listadas: use uma versão atual, troque os segredos padrão e exponha o servidor à internet com cuidado.
+- Qual é a diferença entre Blinko e Blinko Cloud?
+- Auto-hospedado, o Blinko roda na sua infraestrutura e você cuida de atualizações e backups. O Blinko Cloud é operado para você. Segundo o fornecedor, os dois compartilham cerca de 90% da direção do produto.
+- Sim. O gerenciamento de servidores MCP chegou na v1.8.0 e o transporte HTTP com streaming na v1.8.8, segundo a [página de versões](https://github.com/blinkospace/blinko/releases).
+- https://blinko.space/en/pricing
+- Planos na nuvem e preços em dólar.
+- https://blinko.space/en/download
+- Apps de desktop e Android, situação do iOS.
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- Configurações de IA do Blinko
+- Como ativar a IA e escolher os modelos de chat e embeddings.
+- https://github.com/blinkospace/blinko/security/advisories
+- Avisos de segurança do Blinko
+- Vulnerabilidades publicadas e versões afetadas.
+- https://github.com/usememos/memos
+- README e licença usados na comparação.
+- مراجعة Blinko: ملاحظات ذكية ذاتية الاستضافة عبر Docker
+- مراجعة Blinko: تطبيق ملاحظات يعمل عبر Docker
+- ‏Blinko تطبيق ملاحظات مفتوح المصدر يُستضاف ذاتيًا عبر Docker ويوفر بحث RAG. راجعنا الإصدار 1.8.9: التثبيت والذكاء الاصطناعي المحلي وأسعار Cloud.
+- **Blinko تطبيق ملاحظات مجاني ومفتوح المصدر وذاتي الاستضافة (blinko.space، والمصدر على [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)) يخزّن الملاحظات كنص Markdown عادي ويضيف بحث RAG (التوليد المعزز بالاسترجاع) مدعوماً بالذكاء الاصطناعي، بحيث يمكنك العثور على ملاحظاتك بطرح سؤا
+- Blinko تطبيق ملاحظات مجاني ومفتوح المصدر وذاتي الاستضافة يخزّن الملاحظات كنص Markdown عادي ويضيف بحث RAG مدعوماً بالذكاء الاصطناعي، بحيث يمكنك العثور على ملاحظات سابقة بطرح سؤال بلغة طبيعية. نسخة الاستضافة الذاتية (GPL-3.0) مجانية للتشغيل على خادمك الخاص؛ أما Blinko Cloud فهو خيار استضافة مُدارة منف
+- أحدث إصدار: [v1.8.9](https://github.com/blinkospace/blinko/releases) بتاريخ ${formatDisplayDate('2026-11-05', 'ar')}، وآخر تحديث للمستودع في ${formatDisplayDate('2026-12-08', 'ar')}
+- يقدّم Blinko Cloud، النسخة المُدارة، فئة بسعر 0 دولار و[خططًا مدفوعة](https://blinko.space/en/pricing) تبدأ من 5.99 دولار شهريًا
+- التطوير مستمر: صدر [الإصدار 1.8.9](https://github.com/blinkospace/blinko/releases) في ${formatDisplayDate('2026-11-05', 'ar')}، وحُدّث المستودع آخر مرة في ${formatDisplayDate('2026-12-08', 'ar')}
+- إن لم ترغب في تشغيل خادم، يقدّم [Blinko Cloud](https://blinko.space/en/pricing) فئة مجانية بسعة 100 MB وخططًا مدفوعة فوقها
+- الإصدار الحالي والنشاط: [1.8.9](https://github.com/blinkospace/blinko/releases) الصادر في ${formatDisplayDate('2026-11-05', 'ar')}، وآخر دفع إلى المستودع في ${formatDisplayDate('2026-12-08', 'ar')}
+- **أصدر Blinko تحديثات متكررة وتدريجية طوال عامي 2025 و2026**، وفق [صفحة إصدارات GitHub](https://github.com/blinkospace/blinko/releases)، مضيفاً تعزيزات أمنية ومرونة في مزوّدي الذكاء الاصطناعي ودعم بروتوكول سياق النموذج (MCP) على طول الطريق. الإصدارات أدناه عيّنة تمثيلية وليست قائمة شاملة — راجع صفحة
+- أضاف LiteLLM كبوابة ذكاء اصطناعي ونقل HTTP القابل للبث لبروتوكول MCP، وفق [صفحة الإصدارات الرسمية](https://github.com/blinkospace/blinko/releases).
+- v1.8.9 — 5 نوفمبر 2026: تعزيز الأمان وإصلاحات التوافق
+- يوصي المشروع بهذا التحديث. رقِّ الخادم والتطبيقات معًا، وانسخ قاعدة البيانات والملفات احتياطيًا أولًا، ولاحظ أن خوادم MCP من نوع stdio تتطلب الآن قائمة سماح يحددها المشغّل.
+- أرقام الإصدارات وتواريخها من [صفحة إصدارات GitHub الرسمية](https://github.com/blinkospace/blinko/releases). يعرض المستودع ${st.ar('blinko')} نجمة على GitHub.
+- **تسجيل الدخول الموحد (SSO)** — تتيح النسخة ذاتية الاستضافة الدخول عبر [مزودي OAuth 2.0](https://docs.blinko.space/en/settings/sso) مثل GitHub أو Google
+- يبقى الذكاء الاصطناعي متوقفًا حتى تفعّل "Use AI" وتختار نموذجًا من [إعدادات الذكاء الاصطناعي](https://docs.blinko.space/en/how-to-use/ai/ai-setting). يستطيع Ollama توفير نموذج المحادثة ونموذج التضمين معًا، فتبقى هذه المعالجة على أجهزتك. أما مع مزود سحابي فيُرسل إليه نص الملاحظات المستخدم في البحث أو
+- **تستضيف خادم Blinko بنفسك، وغالبًا باستخدام Docker وقاعدة بيانات PostgreSQL.** تتصل تطبيقات سطح المكتب وAndroid بهذا الخادم أو بـ Blinko Cloud، وتذكر [صفحة التنزيل](https://blinko.space/en/download) أن نسخة iOS "coming soon". الروابط من [ملف README على GitHub](https://github.com/blinkospace/blinko)
+- تطبيقات سطح المكتب وAndroid
+- [DMG وEXE وMSI وAppImage وDEB وRPM وAPK](https://github.com/blinkospace/blinko/releases)
+- قبل إتاحة الخادم للآخرين، غيّر القيمة النموذجية لـ `NEXTAUTH_SECRET` وكلمة مرور قاعدة البيانات. يستخدم نص التثبيت ذو السطر الواحد قيمًا افتراضية منشورة، ويشترط [دليل التثبيت](https://docs.blinko.space/en/install) تغيير المفتاح السري. وتصف [صفحة التنزيل](https://blinko.space/en/download) تطبيقات سطح 
+- 0 دولار — 100 MB ومدونة ومفتاحك الخاص للذكاء الاصطناعي
+- 5.99 دولار شهريًا — 10 GB ونطاق خاص وCLI وAPI
+- 10.99 دولار شهريًا — 25 GB وكل مزايا Pro
+- أسعار Cloud بالدولار الأمريكي وتُحصّل شهريًا، وفق [صفحة الأسعار الرسمية](https://blinko.space/en/pricing).
+- نعم — Blinko Cloud (مجاني ومدفوع)
+- **اختر Blinko إن أردت بحثًا ذكيًا مدمجًا في ملاحظاتك، واختر [Memos](https://github.com/usememos/memos) إن أردت خطًا زمنيًا أبسط للملاحظات القصيرة برخصة MIT.** كلاهما ذاتي الاستضافة ويستخدم Markdown.
+- لا يذكر README بحثًا ذكيًا
+- معلومات Memos من [ملف README](https://github.com/usememos/memos)، ولم نراجع Memos بشكل مستقل هنا.
+- لا تريد تشغيل خادم: لدى Blinko Cloud فئة مجانية، لكن ملاحظاتك تُخزَّن حينها لديه
+- تتوقع ذكاءً اصطناعيًا دون أي إعداد — عليك تفعيله وربط نموذج، إما واجهة سحابية أو ذكاء اصطناعي محلي مثل Ollama
+- تحتاج إلى إدارة مؤسسية موثقة — وجدنا SSO، لكن لم نجد خطة منشورة للمؤسسات أو الفرق
+- معظم اللبس حول Blinko ينشأ من افتراض أن ميزاته بالذكاء الاصطناعي تعمل دون اتصال بالكامل افتراضياً، أو الخلط بينه وبين مدير إشارات مرجعية، أو إغفال الفرق بين نسخة الاستضافة الذاتية المجانية وBlinko Cloud.
+- يأتي Blinko والذكاء الاصطناعي فيه متوقف. بعد التفعيل تذهب الطلبات إلى المزود الذي تختاره. للذكاء الاصطناعي المحلي اضبط نموذج المحادثة ونموذج التضمين كليهما على Ollama، فاستخدام واجهة سحابية لأي منهما يرسل نص ملاحظاتك إلى الخارج. راجع [دليل إعدادات الذكاء الاصطناعي](https://docs.blinko.space/en/how-t
+- يمكنك استضافة نسخة GPL-3.0 مجانًا. و[Blinko Cloud](https://blinko.space/en/pricing) طريق ثانٍ بفئة 0 دولار وخطتين مدفوعتين لمن لا يريد صيانة خادم.
+- ‏Blinko تطبيق ملاحظات مفتوح المصدر تستضيفه بنفسك. تسجّل "بطاقات" قصيرة أو ملاحظات Markdown أطول على خادمك، وبعد إعداد الذكاء الاصطناعي يمكنك البحث فيها بطرح سؤال. الشيفرة المصدرية في [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko).
+- النسخة ذاتية الاستضافة مجانية برخصة GPL-3.0. ويقدّم [Blinko Cloud](https://blinko.space/en/pricing) فئة 0 دولار وخطة Pro بـ 5.99 دولار وPro Plus بـ 10.99 دولار شهريًا. ويحاسبك مزود الذكاء الاصطناعي السحابي بشكل منفصل.
+- هل يعمل Blinko دون اتصال تمامًا؟
+- يمكن تشغيل الخادم على جهازك أو شبكتك. للحصول على الذكاء الاصطناعي دون إنترنت اربط نموذجي المحادثة والتضمين بـ Ollama واترك البحث على الويب وأدوات MCP الخارجية متوقفة. راجع [الإعدادات](https://docs.blinko.space/en/how-to-use/ai/ai-setting).
+- ما مزودو الذكاء الاصطناعي الذين يدعمهم Blinko؟
+- تتضمن الشيفرة OpenAI وAnthropic وGoogle Gemini وAzure وDeepSeek وxAI وOpenRouter وMiniMax وLiteLLM وOllama ونقاط وصول متوافقة مع OpenAI. وللتضمين: OpenAI وAzure وVoyage وLiteLLM وOllama والنقاط المتوافقة.
+- كيف أثبّت Blinko باستخدام Docker Compose؟
+- خذ ملف `docker-compose` من [المستودع](https://github.com/blinkospace/blinko) أو اتبع [دليل التثبيت](https://docs.blinko.space/en/install)، وغيّر `NEXTAUTH_SECRET` وكلمة مرور قاعدة البيانات، واربط وحدة تخزين بيانات PostgreSQL ثم شغّل. يعمل تطبيق الويب على المنفذ 1111.
+- يعمل الخادم عبر Docker. تُرفق تطبيقات macOS وWindows وLinux وAndroid مع كل [إصدار](https://github.com/blinkospace/blinko/releases)، ويمكن فتح نسخة الويب من أي متصفح هاتف.
+- هل يوجد تطبيق Blinko لنظام iOS؟
+- ليس بعد: تذكر [صفحة التنزيل](https://blinko.space/en/download) الرسمية أن iOS "coming soon" (تحققنا في ${formatDisplayDate('2026-12-14', 'ar')}). استخدم تطبيق الويب على iPhone.
+- الشيفرة مفتوحة وينشر المشروع [نشراته الأمنية](https://github.com/blinkospace/blinko/security/advisories). الإصدارات حتى 1.8.3 متأثرة بالثغرات المذكورة هناك، لذا استخدم إصدارًا حديثًا وغيّر المفاتيح الافتراضية وكن حذرًا عند إتاحة الخادم على الإنترنت.
+- في الاستضافة الذاتية يعمل Blinko على بنيتك التحتية وتتولى أنت التحديثات والنسخ الاحتياطي. أما Blinko Cloud فيُدار لك. وتقول الجهة المزودة إنهما يشتركان في نحو 90% من توجه المنتج.
+- نعم. أضيفت إدارة خوادم MCP في v1.8.0 ونقل HTTP القابل للبث في v1.8.8، وفق [صفحة الإصدارات](https://github.com/blinkospace/blinko/releases).
+- https://blinko.space/en/pricing
+- خطط Cloud وأسعارها بالدولار.
+- https://blinko.space/en/download
+- تطبيقات سطح المكتب وAndroid وحالة iOS.
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- إعدادات الذكاء الاصطناعي في Blinko
+- تفعيل الذكاء الاصطناعي واختيار نموذجي المحادثة والتضمين.
+- https://github.com/blinkospace/blinko/security/advisories
+- النشرات الأمنية لـ Blinko
+- الثغرات المنشورة والإصدارات المتأثرة.
+- https://github.com/usememos/memos
+- ملف README والترخيص المستخدمان في المقارنة.
+- Blinko 리뷰: Docker로 셀프 호스팅하는 AI 노트 앱
+- Blinko 리뷰: Docker 셀프 호스팅 AI 노트 앱
+- Blinko는 Docker로 셀프 호스팅하는 오픈소스 노트 앱이며 RAG 검색을 제공합니다. 1.8.9 버전 기준으로 설치, 로컬 AI, Cloud 가격을 확인했습니다.
+- **Blinko는 노트를 순수 Markdown으로 저장하고, 정확한 키워드를 떠올리는 대신 질문을 던져 노트를 찾을 수 있는 AI 기반 RAG(검색 증강 생성) 검색을 제공하는 무료 오픈소스 셀프 호스팅 노트 앱(blinko.space, 소스는 [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko))입니다.** 셀프 호스팅 버전은 [GPL-3.0](https://github.com/blinkospace/blinko/blob/main/LICENSE) 라이선스이며 
+- Blinko는 노트를 순수 Markdown으로 저장하고, 자연어 질문으로 과거 노트를 찾을 수 있는 AI 기반 RAG 검색을 제공하는 무료 오픈소스 셀프 호스팅 노트 앱입니다. 셀프 호스팅 버전(GPL-3.0)은 자체 서버에서 무료로 실행할 수 있으며, Blinko Cloud는 셀프 호스팅을 원하지 않는 사용자를 위한 무료·유료 요금제가 있는 별도의 관리형 호스팅 옵션입니다.
+- 최신 버전: [v1.8.9](https://github.com/blinkospace/blinko/releases), ${formatDisplayDate('2026-11-05', 'ko')} 출시. 저장소 마지막 업데이트는 ${formatDisplayDate('2026-12-08', 'ko')}입니다
+- 관리형 Blinko Cloud에는 0달러 요금제와 월 5.99달러부터인 [유료 요금제](https://blinko.space/en/pricing)가 있습니다
+- 개발이 계속되고 있습니다. [1.8.9 버전](https://github.com/blinkospace/blinko/releases)은 ${formatDisplayDate('2026-11-05', 'ko')}에 출시되었고, 저장소는 ${formatDisplayDate('2026-12-08', 'ko')}에 마지막으로 업데이트되었습니다
+- 서버를 직접 운영하고 싶지 않다면 [Blinko Cloud](https://blinko.space/en/pricing)의 100 MB 무료 요금제와 유료 요금제를 이용할 수 있습니다
+- 현재 버전과 활동: [1.8.9](https://github.com/blinkospace/blinko/releases), ${formatDisplayDate('2026-11-05', 'ko')} 출시. 저장소의 마지막 푸시는 ${formatDisplayDate('2026-12-08', 'ko')}입니다
+- **Blinko는 [GitHub 릴리스 페이지](https://github.com/blinkospace/blinko/releases) 기준으로 2025년과 2026년 내내 잦고 점진적인 릴리스를 이어왔으며**, 그 과정에서 보안 강화, AI 제공업체 유연성, MCP(Model Context Protocol) 지원을 추가했습니다. 아래 릴리스는 전체 목록이 아닌 대표 샘플입니다 — 전체 히스토리와 이 리뷰 게시 이후 배포된 내용은 릴리스 페이지에서 직접 확인하세요. 셀프 호스팅 서버는 최신 상태로 유지하십시오. 프로젝트는 2026년 
+- AI 게이트웨이 제공자로 LiteLLM을, MCP에 스트리머블 HTTP 전송을 추가했습니다([공식 릴리스 페이지](https://github.com/blinkospace/blinko/releases) 기준).
+- v1.8.9 — 2026년 11월 5일: 보안 강화 및 호환성 수정
+- 프로젝트는 이 업데이트를 권장합니다. 서버와 앱을 함께 업그레이드하고 먼저 데이터베이스와 파일을 백업하십시오. stdio MCP 서버는 이제 운영자 허용 목록이 필요합니다.
+- 버전 번호와 날짜는 Blinko의 [공식 GitHub 릴리스 페이지](https://github.com/blinkospace/blinko/releases)에서 가져왔습니다. 저장소의 GitHub 스타 수는 ${st.ko('blinko')}입니다.
+- **싱글 사인온(SSO)** — 셀프 호스팅 버전은 GitHub, Google 등의 [OAuth 2.0 제공자](https://docs.blinko.space/en/settings/sso)로 로그인할 수 있습니다
+- [AI 설정](https://docs.blinko.space/en/how-to-use/ai/ai-setting)에서 "Use AI"를 켜고 모델을 선택하기 전까지 AI는 꺼져 있습니다. Ollama는 채팅 모델과 임베딩 모델을 모두 제공할 수 있으며, 이 경우 해당 처리는 자신의 하드웨어에서 이루어집니다. 클라우드 제공업체를 사용하면 검색이나 글쓰기 보조에 쓰이는 노트 텍스트가 해당 업체로 전송됩니다. 웹 검색(Tavily)과 외부 MCP 도구도 설정하면 외부 서비스에 접속합니다.
+- **Blinko 서버는 직접 호스팅하며, 보통 Docker와 PostgreSQL 데이터베이스를 사용합니다.** 데스크톱 및 Android 앱은 이 서버나 Blinko Cloud에 연결합니다. [다운로드 페이지](https://blinko.space/en/download)에는 iOS가 "coming soon"으로 표시되어 있습니다. 링크는 공식 [GitHub README](https://github.com/blinkospace/blinko)와 [blinko.space](https://blinko.space)에서 가져왔습니다.
+- [DMG, EXE, MSI, AppImage, DEB, RPM, APK](https://github.com/blinkospace/blinko/releases)
+- 서버를 외부에 공개하기 전에 예시 `NEXTAUTH_SECRET`과 데이터베이스 비밀번호를 바꾸십시오. 한 줄 설치 스크립트는 공개된 기본값을 사용하며, [설치 가이드](https://docs.blinko.space/en/install)는 시크릿 변경을 필수로 안내합니다. [다운로드 페이지](https://blinko.space/en/download)는 데스크톱 앱을 프리뷰 빌드로 소개하며 시스템 보안 경고가 나타날 수 있다고 설명합니다.
+- 0달러 — 100 MB, 블로그, 직접 AI 키 입력
+- 월 5.99달러 — 10 GB, 사용자 도메인, CLI와 API
+- 월 10.99달러 — 25 GB, Pro 전체 기능
+- Cloud 가격은 미국 달러 기준 월 결제이며 [공식 가격 페이지](https://blinko.space/en/pricing)에서 확인했습니다.
+- **노트를 검색하는 AI 기능이 필요하면 Blinko를, 짧은 메모를 타임라인으로 간단히 남기려면 MIT 라이선스의 [Memos](https://github.com/usememos/memos)를 선택하십시오.** 둘 다 셀프 호스팅하며 Markdown을 사용합니다.
+- Memos 정보는 공식 [README](https://github.com/usememos/memos)에서 가져왔으며, 이 사이트에서 Memos를 별도로 리뷰하지는 않았습니다.
+- 서버를 운영하고 싶지 않은 경우: Blinko Cloud에는 무료 요금제가 있지만 노트는 해당 저장소에 보관됩니다
+- 설정 없이 AI를 쓰려는 경우 — AI를 켜고 모델을 연결해야 하며, 클라우드 API나 Ollama 같은 로컬 AI를 지정합니다
+- 문서화된 기업용 관리 기능이 필요한 경우 — SSO는 확인했지만 공개된 기업·팀 요금제는 찾지 못했습니다
+- Blinko에 대한 혼란은 대부분 AI 기능이 기본적으로 완전히 오프라인으로 실행된다고 가정하거나, 북마크 관리자와 혼동하거나, 무료 셀프 호스팅 버전과 Blinko Cloud의 차이를 놓치는 데서 비롯됩니다.
+- Blinko는 AI가 꺼진 상태로 제공됩니다. 켜면 요청은 선택한 제공업체로 전송됩니다. 로컬 AI를 쓰려면 채팅 모델과 임베딩 모델을 모두 Ollama로 설정하십시오. 둘 중 하나라도 클라우드 API이면 노트 텍스트가 외부로 나갑니다. [AI 설정 가이드](https://docs.blinko.space/en/how-to-use/ai/ai-setting)를 참고하십시오.
+- GPL-3.0 버전은 무료로 직접 호스팅할 수 있습니다. [Blinko Cloud](https://blinko.space/en/pricing)는 0달러 요금제와 두 가지 유료 요금제를 갖춘 또 다른 방법으로, 서버 관리를 원하지 않는 분에게 맞습니다.
+- Blinko는 셀프 호스팅하는 오픈소스 노트 앱입니다. 짧은 "카드"나 긴 Markdown 노트를 자신의 서버에 기록하고, AI를 설정하면 질문으로 검색할 수 있습니다. 소스 코드는 [github.com/blinkospace/blinko](https://github.com/blinkospace/blinko)에 있습니다.
+- 셀프 호스팅 버전은 GPL-3.0으로 무료입니다. [Blinko Cloud](https://blinko.space/en/pricing)는 0달러, Pro 월 5.99달러, Pro Plus 월 10.99달러입니다. 클라우드 AI 비용은 별도로 청구됩니다.
+- Blinko는 완전히 오프라인으로 동작합니까?
+- 서버는 자신의 컴퓨터나 네트워크에서 실행할 수 있습니다. 인터넷 없이 AI를 쓰려면 채팅·임베딩 모델을 Ollama에 연결하고 웹 검색과 외부 MCP 도구를 꺼 두십시오. [AI 설정](https://docs.blinko.space/en/how-to-use/ai/ai-setting)을 참고하십시오.
+- 소스 코드에는 OpenAI, Anthropic, Google Gemini, Azure, DeepSeek, xAI, OpenRouter, MiniMax, LiteLLM, Ollama, OpenAI 호환 엔드포인트가 포함되어 있습니다. 임베딩은 OpenAI, Azure, Voyage, LiteLLM, Ollama, 호환 엔드포인트를 지원합니다.
+- Docker Compose로 어떻게 설치합니까?
+- [저장소](https://github.com/blinkospace/blinko)의 `docker-compose` 파일을 사용하거나 [설치 가이드](https://docs.blinko.space/en/install)를 따르십시오. `NEXTAUTH_SECRET`과 DB 비밀번호를 바꾸고 PostgreSQL 데이터 볼륨을 마운트한 뒤 시작합니다. 웹 앱은 1111 포트를 사용합니다.
+- 서버는 Docker로 실행됩니다. macOS, Windows, Linux, Android 앱은 각 [릴리스](https://github.com/blinkospace/blinko/releases)에 첨부되며, 휴대전화 브라우저에서도 웹 앱을 열 수 있습니다.
+- 아직 없습니다. 공식 [다운로드 페이지](https://blinko.space/en/download)에 iOS는 "coming soon"으로 표시되어 있습니다(${formatDisplayDate('2026-12-14', 'ko')} 확인). iPhone에서는 웹 앱을 사용하십시오.
+- 코드는 공개되어 있고 [보안 권고](https://github.com/blinkospace/blinko/security/advisories)도 게시됩니다. 1.8.3 이하 버전은 해당 취약점의 영향을 받으므로 최신 버전을 사용하고 기본 시크릿을 바꾸며, 서버를 인터넷에 공개할 때는 주의하십시오.
+- Blinko와 Blinko Cloud의 차이는 무엇입니까?
+- 셀프 호스팅은 자신의 인프라에서 실행하며 업데이트와 백업을 직접 관리합니다. Blinko Cloud는 운영을 대신해 줍니다. 제공사는 두 제품의 방향이 약 90% 같다고 설명합니다.
+- Blinko는 Model Context Protocol(MCP)을 지원합니까?
+- 예. [릴리스 페이지](https://github.com/blinkospace/blinko/releases)에 따르면 MCP 서버 관리는 v1.8.0, 스트리머블 HTTP 전송은 v1.8.8에 추가되었습니다.
+- https://blinko.space/en/pricing
+- https://blinko.space/en/download
+- https://docs.blinko.space/en/how-to-use/ai/ai-setting
+- https://github.com/blinkospace/blinko/security/advisories
+- https://github.com/usememos/memos

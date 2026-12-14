@@ -1,0 +1,396 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- @/lib/power-local-llm/apps-barrel
+- /images/surf-review-hero-en.webp
+- Deta Surf Review: Open-Source AI Notebook for Local AI
+- Deta Surf Review: Open-Source AI Notebook for Local AI
+- Deta Surf review: free, open-source AI notebook for files, PDFs and web pages with local AI or cloud models. Last release April 2026; check upkeep first.
+- The GitHub repository has 
+-  stars; the latest release, 1.4.7-beta.0, is dated 
+- Is Surf Maintained, and What Should You Check Before Installing?
+- No repository update since 
+- , more than three months ago, and no new release since 
+- . The project may be unmaintained: check the [Releases page](https://github.com/deta/surf/releases) before you rely on it.
+- Canonical repository: [github.com/deta/surf](https://github.com/deta/surf), the home of Surf\'s source code, releases, and issue tracker
+- Surf\'s GitHub repository was created on **October 20, 2025**. The first tagged release followed two days later, and point releases arrived regularly until April 2026. All of them still carry a `-beta.0` suffix.
+- The latest release on the [official GitHub Releases page](https://github.com/deta/surf/releases) as of this review.
+- Version numbers and dates come from Surf\'s [official GitHub Releases page](https://github.com/deta/surf/releases). The repository has 
+-  stars. The latest commit on the main branch is dated 
+- ; the later repository activity on 
+-  was a branch created by the automated dependency bot Dependabot.
+- Run a model locally with a tool like Ollama, then in Surf\'s settings add a custom model pointing at that server\'s OpenAI-compatible endpoint (typically `http://localhost:11434/v1/chat/completions`). Once connected, Surf\'s note generation and chat features run against your local model instead of a
+- Per Deta\'s [terms](https://deta.surf/terms), using Deta services does not generally require an account, although some features might
+-  Deta\'s [terms](https://deta.surf/terms) also provide for paid subscriptions to Deta services; the open-source install guide names no paid tier.
+- Add a custom model pointing at any OpenAI-compatible endpoint, e.g. a local Ollama server at `http://localhost:11434/v1/chat/completions`
+- This distinction matters for anyone choosing Surf specifically for offline use: installing Surf alone does not give you a working local model out of the box. You need to separately install and run a local model server (Ollama is the most common choice) and then point Surf at it. Once connected, your
+- Is Surf Maintained, and What Should You Check Before Installing?
+- **Surf still installs from GitHub, but its release activity has stopped for now.** Check these points first.
+- **Upkeep:** the latest release is dated 
+-  and the latest commit on the main branch 
+- **Company:** the [privacy policy](https://deta.surf/privacy) names Deta GmbH, with operational headquarters in Berlin, Germany
+- **Browser or notebook:** Surf is a desktop app with tabs, split view and web pages you can save, built around notebooks and AI notes
+- **Telemetry:** the [privacy policy](https://deta.surf/privacy), dated October 22, 2025, names Amplitude, Plausible and Sentry for Deta\'s services and says its open-source repositories do not collect personal data. The source code also lists Deta and Sentry telemetry addresses. We did not test what 
+- **Business model:** in an [October 2025 Hacker News thread](https://news.ycombinator.com/item?id=45680937), a team member named Obsidian as a reference: an open client, with optional paid server features such as sync, mobile and backups considered
+- You are uncomfortable with an unsigned-app security warning on first launch — verify you trust the download source before proceeding
+- You need a project with recent releases: the latest one is from April 2026
+- Deta previously ran a closed-source, code-signed "managed Surf" with built-in AI, auto-updates, and extensions. The current open-source release at [github.com/deta/surf](https://github.com/deta/surf) is a separate codebase; per the [install guide](https://github.com/deta/surf/blob/main/docs/INSTALL.
+- Is Deta Surf a web browser?
+- It combines both: you can open web pages in tabs and split view, then save them into notebooks for AI notes. [TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/) described it at its beta launch as a mix of an AI browser and NotebookLM.
+- Is Deta Surf still being developed?
+- There has been no release since 
+- . We found no announcement from Deta that the project has ended, but plan for fixes not arriving.
+- Does Surf send data off your computer?
+- Your library is stored locally. Per the [library documentation](https://github.com/deta/surf/blob/main/docs/LIBRARY.md), data leaves the device when you use AI features with a hosted model; web searches and telemetry are separate things to check.
+- How does Surf compare with NotebookLM?
+- Both build AI notes from your sources. Surf is a desktop app with local storage and a choice of models, including local AI; NotebookLM is a Google cloud service.
+- https://deta.surf/privacy
+- Company address and the analytics services Deta names.
+- Deta Terms and Conditions
+- Accounts, paid subscriptions and governing law.
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- TechCrunch on the Surf beta
+- Launch coverage from October 2025.
+- https://news.ycombinator.com/item?id=45680937
+- Team replies on business model and local models.
+- /images/surf-review-hero-de.webp
+- Deta Surf Test: Open-Source-KI-Notizbuch für lokale KI
+- Deta Surf Test: Open-Source-KI-Notizbuch für lokale KI
+- Deta Surf im Test: kostenloses Open-Source-KI-Notizbuch für Dateien, PDFs und Webseiten, mit lokaler KI oder Cloud. Letzter Release April 2026: prüfen.
+- Das GitHub-Repository hat 
+-  Sterne; der neueste Release, 1.4.7-beta.0, stammt vom 
+- Wird Surf noch gepflegt, und was sollten Sie vor der Installation prüfen?
+- , also seit mehr als drei Monaten, gab es kein Update im Repository und seit dem 
+-  keinen neuen Release. Das Projekt wird möglicherweise nicht mehr gepflegt: Prüfen Sie die [Releases-Seite](https://github.com/deta/surf/releases), bevor Sie sich darauf verlassen.
+- Kanonisches Repository: [github.com/deta/surf](https://github.com/deta/surf), der Ort für Surfs Quellcode, Releases und Issue-Tracker
+- Surfs GitHub-Repository wurde am **20. Oktober 2025** angelegt. Der erste getaggte Release folgte zwei Tage später, und bis April 2026 erschienen regelmäßig Point-Releases. Alle tragen weiterhin das Suffix `-beta.0`.
+- Der neueste Release auf der [offiziellen GitHub-Releases-Seite](https://github.com/deta/surf/releases) zum Zeitpunkt dieser Review.
+- Versionsnummern und Daten stammen von Surfs [offizieller GitHub-Releases-Seite](https://github.com/deta/surf/releases). Das Repository hat 
+-  Sterne. Der letzte Commit im Hauptzweig datiert vom 
+- ; die spätere Repository-Aktivität am 
+-  war ein Branch, den der automatische Abhängigkeits-Bot Dependabot angelegt hat.
+- Betreiben Sie ein Modell lokal mit einem Tool wie Ollama und fügen Sie dann in Surfs Einstellungen ein benutzerdefiniertes Modell hinzu, das auf den OpenAI-kompatiblen Endpunkt dieses Servers verweist (typischerweise `http://localhost:11434/v1/chat/completions`). Sobald verbunden, laufen Surfs Notiz
+- Laut Detas [Nutzungsbedingungen](https://deta.surf/terms) ist für Deta-Dienste in der Regel kein Konto nötig, für einzelne Funktionen aber möglicherweise schon
+-  Detas [Nutzungsbedingungen](https://deta.surf/terms) sehen außerdem kostenpflichtige Abonnements für Deta-Dienste vor; die Open-Source-Installationsanleitung nennt keine Bezahlstufe.
+- Fügen Sie ein benutzerdefiniertes Modell hinzu, das auf einen beliebigen OpenAI-kompatiblen Endpunkt verweist, z. B. einen lokalen Ollama-Server unter `http://localhost:11434/v1/chat/completions`
+- Diese Unterscheidung ist wichtig für alle, die sich speziell wegen der Offline-Nutzung für Surf entscheiden: Die alleinige Installation von Surf liefert kein sofort funktionierendes lokales Modell out of the box. Sie müssen separat einen lokalen Modellserver installieren und betreiben (Ollama ist di
+- Wird Surf noch gepflegt, und was sollten Sie vor der Installation prüfen?
+- **Surf lässt sich weiterhin von GitHub installieren, neue Releases sind aber derzeit ausgeblieben.** Prüfen Sie zuerst diese Punkte.
+- **Pflege:** Der neueste Release stammt vom 
+- , der letzte Commit im Hauptzweig vom 
+- **Unternehmen:** Die [Datenschutzerklärung](https://deta.surf/privacy) nennt die Deta GmbH mit operativem Hauptsitz in Berlin
+- **Browser oder Notizbuch:** Surf ist eine Desktop-App mit Tabs, geteilter Ansicht und speicherbaren Webseiten, aufgebaut um Notebooks und KI-Notizen
+- **Telemetrie:** Die [Datenschutzerklärung](https://deta.surf/privacy) vom 22. Oktober 2025 nennt Amplitude, Plausible und Sentry für Detas Dienste und erklärt, die Open-Source-Repositories erfassten keine personenbezogenen Daten. Im Quellcode stehen zudem Telemetrie-Adressen von Deta und Sentry. Was
+- **Geschäftsmodell:** In einem [Hacker-News-Thread vom Oktober 2025](https://news.ycombinator.com/item?id=45680937) nannte ein Teammitglied Obsidian als Vorbild: ein offener Client, erwogen werden optionale kostenpflichtige Serverfunktionen wie Synchronisation, mobile App und Backups
+- Sie brauchen ein Projekt mit aktuellen Releases: Der letzte stammt vom April 2026
+- Deta betrieb zuvor ein closed-source, code-signiertes „managed Surf" mit integrierter KI, automatischen Updates und Erweiterungen. Die aktuelle Open-Source-Version unter [github.com/deta/surf](https://github.com/deta/surf) ist eine separate Codebasis; laut der [Installationsanleitung](https://github
+- Da Surf Ihre Bibliothek standardmäßig lokal in offenen Formaten (SFFS) auf Ihrem Gerät speichert, überträgt allein diese Speicherung Ihre Bibliothek nicht an einen externen Dienst. Ob für Ihre konkrete Nutzung dennoch DSGVO-Pflichten entstehen, hängt von Ihrer Rechtsgrundlage, Ihren TOMs und ggf. ei
+- Ist Deta Surf ein Webbrowser?
+- Es verbindet beides: Sie öffnen Webseiten in Tabs und geteilter Ansicht und speichern sie in Notebooks für KI-Notizen. [TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/) beschrieb es zum Beta-Start als Mischung aus KI-Browser und Notebo
+- Wird Deta Surf noch weiterentwickelt?
+-  gab es keinen Release. Eine Ankündigung von Deta zum Ende des Projekts haben wir nicht gefunden; rechnen Sie dennoch damit, dass Fehlerbehebungen ausbleiben können.
+- Sendet Surf Daten von Ihrem Rechner weg?
+- Ihre Bibliothek liegt lokal. Laut [Bibliotheksdokumentation](https://github.com/deta/surf/blob/main/docs/LIBRARY.md) verlassen Daten das Gerät, wenn Sie KI-Funktionen mit einem gehosteten Modell nutzen; Websuche und Telemetrie sollten Sie getrennt prüfen.
+- Wie unterscheidet sich Surf von NotebookLM?
+- Beide erstellen KI-Notizen aus Ihren Quellen. Surf ist eine Desktop-App mit lokaler Speicherung und freier Modellwahl, auch lokale KI; NotebookLM ist ein Cloud-Dienst von Google.
+- https://deta.surf/privacy
+- Deta-Datenschutzerklärung
+- Firmenanschrift und die von Deta genannten Analysedienste.
+- Konten, kostenpflichtige Abonnements und anwendbares Recht.
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- Bericht zum Start im Oktober 2025.
+- https://news.ycombinator.com/item?id=45680937
+- Diskussion auf Hacker News
+- Antworten des Teams zu Geschäftsmodell und lokalen Modellen.
+- /images/surf-review-hero-fr.webp
+- Deta Surf : avis sur le carnet IA open source et local
+- Deta Surf : avis sur le carnet IA open source et local
+- Avis sur Deta Surf : carnet IA gratuit et open source pour fichiers, PDF et pages web, avec IA locale ou cloud. Dernière release : avril 2026, à vérifier.
+-  étoiles ; la dernière release, 1.4.7-beta.0, date du 
+- Surf est-il maintenu, et que vérifier avant de l\'installer ?
+- Aucune mise à jour du dépôt depuis le 
+- , soit plus de trois mois, et aucune nouvelle release depuis le 
+- . Le projet n\'est peut-être plus maintenu : consultez la [page des releases](https://github.com/deta/surf/releases) avant de vous y fier.
+- Dépôt de référence : [github.com/deta/surf](https://github.com/deta/surf), qui héberge le code source, les releases et le suivi des tickets de Surf
+- Le dépôt GitHub de Surf a été créé le **20 octobre 2025**. La première release taguée a suivi deux jours plus tard, et des versions mineures sont sorties régulièrement jusqu\'en avril 2026. Toutes portent encore le suffixe `-beta.0`.
+- La release la plus récente sur la [page officielle des releases GitHub](https://github.com/deta/surf/releases) au moment de cet avis.
+- Les numéros de version et les dates proviennent de la [page officielle des releases GitHub](https://github.com/deta/surf/releases) de Surf. Le dépôt compte 
+-  étoiles. Le dernier commit de la branche principale date du 
+-  ; l\'activité plus récente du 
+-  correspond à une branche créée par Dependabot, le robot de mise à jour des dépendances.
+- Exécutez un modèle en local avec un outil comme Ollama, puis, dans les paramètres de Surf, ajoutez un modèle personnalisé pointant vers le point de terminaison compatible OpenAI de ce serveur (généralement `http://localhost:11434/v1/chat/completions`). Une fois connectées, la génération de notes et 
+- Selon les [conditions](https://deta.surf/terms) de Deta, ses services n\'exigent généralement pas de compte, même si certaines fonctions peuvent en demander un
+-  Les [conditions](https://deta.surf/terms) de Deta prévoient aussi des abonnements payants pour ses services ; le guide d\'installation open source ne mentionne aucune offre payante.
+- Ajoutez un modèle personnalisé pointant vers tout point de terminaison compatible OpenAI, par ex. un serveur Ollama local à `http://localhost:11434/v1/chat/completions`
+- Cette distinction compte pour quiconque choisit Surf spécifiquement pour un usage hors ligne : installer Surf seul ne fournit pas de modèle local fonctionnel d\'emblée. Il faut installer et exécuter séparément un serveur de modèle local (Ollama étant le choix le plus courant), puis y connecter Surf.
+- Surf est-il maintenu, et que vérifier avant de l\'installer ?
+- **Surf s\'installe toujours depuis GitHub, mais les releases se sont arrêtées pour l\'instant.** Vérifiez d\'abord ces points.
+- **Maintenance :** la dernière release date du 
+-  et le dernier commit de la branche principale du 
+- **Entreprise :** la [politique de confidentialité](https://deta.surf/privacy) désigne Deta GmbH, dont le siège opérationnel est à Berlin, en Allemagne
+- **Navigateur ou carnet :** Surf est une application de bureau avec onglets, vue partagée et pages web enregistrables, organisée autour de notebooks et de notes IA
+- **Télémétrie :** la [politique de confidentialité](https://deta.surf/privacy) du 22 octobre 2025 cite Amplitude, Plausible et Sentry pour les services de Deta et indique que ses dépôts open source ne collectent pas de données personnelles. Le code source mentionne aussi des adresses de télémétrie de
+- **Modèle économique :** dans une [discussion Hacker News d\'octobre 2025](https://news.ycombinator.com/item?id=45680937), un membre de l\'équipe a cité Obsidian comme référence : un client ouvert, avec des fonctions serveur payantes et facultatives envisagées, comme la synchronisation, le mobile et 
+- Vous voulez un projet aux releases récentes : la dernière date d\'avril 2026
+- Deta exploitait auparavant un « managed Surf » fermé et signé, avec IA intégrée, mises à jour automatiques et extensions. La version open source actuelle sur [github.com/deta/surf](https://github.com/deta/surf) est une base de code distincte ; selon le [guide d\'installation](https://github.com/deta
+- Deta Surf est-il un navigateur web ?
+- Il réunit les deux : vous ouvrez des pages web en onglets ou en vue partagée, puis les enregistrez dans des notebooks pour créer des notes IA. [TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/) l\'a présenté au lancement de la bêta comm
+- Deta Surf est-il encore développé ?
+- Aucune release n\'est sortie depuis le 
+- . Nous n\'avons trouvé aucune annonce d\'arrêt de la part de Deta, mais prévoyez que des correctifs puissent ne pas arriver.
+- Surf envoie-t-il des données hors de votre ordinateur ?
+- Votre bibliothèque est stockée en local. Selon la [documentation de la bibliothèque](https://github.com/deta/surf/blob/main/docs/LIBRARY.md), des données quittent l\'appareil lorsque vous utilisez l\'IA avec un modèle hébergé ; la recherche web et la télémétrie sont à vérifier séparément.
+- Quelle différence entre Surf et NotebookLM ?
+- Les deux créent des notes IA à partir de vos sources. Surf est une application de bureau avec stockage local et choix du modèle, y compris l\'IA locale ; NotebookLM est un service cloud de Google.
+- https://deta.surf/privacy
+- Politique de confidentialité de Deta
+- Adresse de l\'entreprise et services d\'analyse cités.
+- Conditions d\'utilisation de Deta
+- Comptes, abonnements payants et droit applicable.
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- TechCrunch sur la bêta de Surf
+- Article de lancement d\'octobre 2025.
+- https://news.ycombinator.com/item?id=45680937
+- Réponses de l\'équipe sur le modèle économique et les modèles locaux.
+- /images/surf-review-hero-ja.webp
+- Deta Surfレビュー:ローカルAI対応のOSSノート
+- Deta Surfレビュー:ローカルAI対応のOSSノート
+- Deta Surfレビュー。ファイル・PDF・WebページをまとめてAIノートを作る無料のオープンソースアプリで、ローカルAIにも対応。最新リリースは2026年4月のため、更新状況の確認が必要です。
+- Surfは今もメンテナンスされている?インストール前の確認事項
+- 以降ありません。メンテナンスされていない可能性があります。利用する前に[リリースページ](https://github.com/deta/surf/releases)を確認してください。
+- 公式リポジトリ: [github.com/deta/surf](https://github.com/deta/surf)。Surfのソースコード、リリース、Issueがまとまっています
+- SurfのGitHubリポジトリは**2025年10月20日**に作成されました。2日後に最初のタグ付きリリースが公開され、2026年4月まで小さなリリースが定期的に続きました。いずれも`-beta.0`の接尾辞が付いたままです。
+- 本レビュー時点で[公式GitHub Releasesページ](https://github.com/deta/surf/releases)にある最新リリースです。
+- バージョン番号と日付はSurfの[公式GitHub Releasesページ](https://github.com/deta/surf/releases)によります。リポジトリのスター数は
+- の動きは、依存関係を自動更新するボットDependabotによるブランチ作成です。
+- Ollamaなどのツールでモデルをローカル実行し、Surfの設定でそのサーバーのOpenAI互換エンドポイント(通常`http://localhost:11434/v1/chat/completions`)を指すカスタムモデルを追加します。接続後は、Surfのノート生成やチャット機能がクラウドAPIの代わりにローカルモデルを使って動作します。
+- Detaの[利用規約](https://deta.surf/terms)によると、Detaのサービスは原則としてアカウント不要ですが、一部の機能では必要になる場合があります
+- また、Detaの[利用規約](https://deta.surf/terms)にはサービスの有料サブスクリプションに関する定めがあります。オープンソース版のインストールガイドに有料プランの記載はありません。
+- 任意のOpenAI互換エンドポイント(例:`http://localhost:11434/v1/chat/completions`のローカルOllamaサーバー)を指すカスタムモデルを追加
+- この違いは、オフライン利用のためにSurfを選ぶ人にとって重要です。Surfをインストールしただけでは、すぐに使えるローカルモデルは手に入りません。別途ローカルモデルサーバー(最も一般的なのはOllama)をインストール・実行し、Surfをそれに向ける必要があります。接続後は、ノートやチャットのリクエストはクラウド事業者ではなく、自分のマシン上のモデルに送られます——ただし、セットアップは自動ではなく自分で行う必要があります。
+- Surfは今もメンテナンスされている?インストール前の確認事項
+- **SurfはGitHubから引き続きインストールできますが、現在は新しいリリースが止まっています。** まず次の点を確認してください。
+- **運営会社:** [プライバシーポリシー](https://deta.surf/privacy)にはDeta GmbHと記載され、事業上の本社はドイツのベルリンです
+- **ブラウザかノートか:** Surfはタブ、分割表示、Webページの保存に対応したデスクトップアプリで、ノートブックとAIノートが中心です
+- **テレメトリ:** 2025年10月22日付の[プライバシーポリシー](https://deta.surf/privacy)は、Detaのサービスで利用するAmplitude、Plausible、Sentryを挙げ、オープンソースのリポジトリは個人データを収集しないとしています。ソースコードにはDetaとSentryのテレメトリ送信先も記載されています。配布版が何を送信するかは検証していません
+- **ビジネスモデル:** [2025年10月のHacker Newsのスレッド](https://news.ycombinator.com/item?id=45680937)で、チームのメンバーはObsidianを参考例に挙げました。クライアントはオープンに保ち、同期、モバイル、バックアップなどの任意の有料サーバー機能を検討するという説明です
+- 最近もリリースがあるプロジェクトが必要な場合(最新は2026年4月です)
+- Detaは以前、組み込みAI・自動更新・拡張機能を備えた、クローズドソースでコード署名済みの「managed Surf」を運用していました。現在の[github.com/deta/surf](https://github.com/deta/surf)のオープンソース版は、別のコードベースです。[インストールガイド](https://github.com/deta/surf/blob/main/docs/INSTALL.md)によればデータは移行できますが、両者は同一のビルドではありません。
+- 両方の性格があります。Webページをタブや分割表示で開き、ノートブックに保存してAIノートを作れます。[TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/)はベータ公開時に、AIブラウザとNotebookLMを組み合わせたようなアプリと紹介しています。
+- 以降、リリースはありません。Detaによる終了の告知は見つかっていませんが、修正が提供されない可能性を考えておいてください。
+- ライブラリはローカルに保存されます。[ライブラリのドキュメント](https://github.com/deta/surf/blob/main/docs/LIBRARY.md)によると、ホスト型モデルでAI機能を使うとデータが端末の外に出ます。Web検索とテレメトリは別途確認してください。
+- どちらも手元の資料からAIノートを作ります。Surfはローカル保存のデスクトップアプリで、ローカルAIを含めてモデルを選べます。NotebookLMはGoogleのクラウドサービスです。
+- https://deta.surf/privacy
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- https://news.ycombinator.com/item?id=45680937
+- ビジネスモデルとローカルモデルに関するチームの回答。
+- /images/surf-review-hero-zh.webp
+- Deta Surf 评测：支持本地 AI 的开源笔记本应用
+- Deta Surf 评测：支持本地 AI 的开源笔记本应用
+- Deta Surf 评测：免费开源的 AI 笔记本应用，整理文件、PDF 和网页并生成笔记，支持本地 AI 或云端模型。最新版本发布于 2026 年 4 月，使用前请确认维护状态。
+-  颗星；最新版本 1.4.7-beta.0 发布于 
+-  起也没有发布新版本。该项目可能已无人维护：在依赖它之前，请先查看[发布页面](https://github.com/deta/surf/releases)。
+- 官方仓库：[github.com/deta/surf](https://github.com/deta/surf)，Surf 的源代码、版本发布和问题跟踪都在这里
+- Surf 的 GitHub 仓库创建于 **2025 年 10 月 20 日**。两天后发布了首个标记版本，此后直到 2026 年 4 月都定期发布小版本。所有版本至今仍带有 `-beta.0` 后缀。
+- 截至本评测，这是[官方 GitHub Releases 页面](https://github.com/deta/surf/releases)上的最新版本。
+- 版本号和日期来自 Surf 的[官方 GitHub Releases 页面](https://github.com/deta/surf/releases)。该仓库有 
+-  的仓库活动只是依赖更新机器人 Dependabot 创建了一个分支。
+- 用 Ollama 等工具在本地运行一个模型，然后在 Surf 的设置中添加一个自定义模型，指向该服务器的 OpenAI 兼容端点（通常为 `http://localhost:11434/v1/chat/completions`）。连接完成后，Surf 的笔记生成和聊天功能就会调用你的本地模型，而不是云端 API。
+- 根据 Deta 的[服务条款](https://deta.surf/terms)，使用 Deta 服务一般无需账户，但部分功能可能需要
+- Deta 的[服务条款](https://deta.surf/terms)还规定了 Deta 服务的付费订阅；开源版安装指南未提及任何付费版本。
+- 添加一个指向任意 OpenAI 兼容端点的自定义模型，例如位于 `http://localhost:11434/v1/chat/completions` 的本地 Ollama 服务器
+- 这一区别对专门为离线使用而选择 Surf 的用户很重要：单独安装 Surf 并不会自动提供一个可用的本地模型。你需要另外安装并运行一个本地模型服务器（Ollama 是最常见的选择），然后让 Surf 指向它。一旦连接完成，你的笔记和聊天请求会发送给本机上的模型，而不是云端服务商——但这一设置步骤需要你自己完成，并非自动进行。
+- **Surf 目前仍可从 GitHub 安装，但版本发布暂时停止了。** 请先确认以下几点。
+- **公司：** [隐私政策](https://deta.surf/privacy)写明运营方为 Deta GmbH，运营总部位于德国柏林
+- **浏览器还是笔记本：** Surf 是一款桌面应用，支持标签页、分屏和保存网页，核心是笔记本和 AI 笔记
+- **遥测：** 2025 年 10 月 22 日的[隐私政策](https://deta.surf/privacy)列出 Deta 服务使用 Amplitude、Plausible 和 Sentry，并称其开源仓库不收集个人数据。源代码中还列有 Deta 和 Sentry 的遥测地址。我们没有测试发布版实际发送哪些内容
+- **商业模式：** 在[2025 年 10 月的 Hacker News 讨论](https://news.ycombinator.com/item?id=45680937)中，一名团队成员把 Obsidian 作为参照：客户端保持开放，同步、移动端、备份等可选的付费服务器功能在考虑之中
+- 你需要近期仍在发版的项目：最新版本停留在 2026 年 4 月
+- Deta 此前运营过一个闭源、经过代码签名的"托管版 Surf"，内置 AI、自动更新和扩展功能。目前 [github.com/deta/surf](https://github.com/deta/surf) 上的开源版本是一个独立的代码库；根据[安装指南](https://github.com/deta/surf/blob/main/docs/INSTALL.md)，数据可以迁移过来，但两者并非同一个构建版本。
+- 它兼具两者：可以在标签页或分屏中打开网页，再保存到笔记本里生成 AI 笔记。[TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/) 在测试版发布时称它融合了 AI 浏览器和 NotebookLM。
+-  起没有发布新版本。我们未找到 Deta 宣布停止项目的公告，但请做好可能得不到修复的准备。
+- 资料库保存在本地。根据[资料库文档](https://github.com/deta/surf/blob/main/docs/LIBRARY.md)，当你用托管模型使用 AI 功能时，数据会离开设备；网页搜索和遥测需要另行确认。
+- 两者都能根据你的资料生成 AI 笔记。Surf 是本地存储的桌面应用，可自选模型，包括本地 AI；NotebookLM 是 Google 的云服务。
+- https://deta.surf/privacy
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- TechCrunch 关于 Surf 测试版的报道
+- https://news.ycombinator.com/item?id=45680937
+- /images/surf-review-hero-es.webp
+- Deta Surf: reseña del cuaderno de IA local y abierto
+- Deta Surf: reseña del cuaderno de IA local y abierto
+- Reseña de Deta Surf: cuaderno de IA gratuito y abierto para archivos, PDF y webs, con IA local o en la nube. Última versión: abril de 2026; compruébalo.
+- El repositorio de GitHub tiene 
+-  estrellas; la última versión, 1.4.7-beta.0, es del 
+- ¿Se sigue manteniendo Surf y qué debes revisar antes de instalarlo?
+- No hay actualizaciones del repositorio desde el 
+- , hace más de tres meses, ni versiones nuevas desde el 
+- . Puede que el proyecto ya no se mantenga: revisa la [página de versiones](https://github.com/deta/surf/releases) antes de depender de él.
+- Repositorio de referencia: [github.com/deta/surf](https://github.com/deta/surf), donde están el código fuente, las versiones y las incidencias de Surf
+- El repositorio de GitHub de Surf se creó el **20 de octubre de 2025**. La primera versión etiquetada llegó dos días después y hubo versiones menores con regularidad hasta abril de 2026. Todas llevan todavía el sufijo `-beta.0`.
+- La versión más reciente de la [página oficial de GitHub Releases](https://github.com/deta/surf/releases) en el momento de esta reseña.
+- Los números de versión y las fechas proceden de la [página oficial de GitHub Releases](https://github.com/deta/surf/releases) de Surf. El repositorio tiene 
+-  estrellas. El último commit de la rama principal es del 
+- ; la actividad posterior del 
+-  fue una rama creada por Dependabot, el bot automático de dependencias.
+- Ejecuta un modelo localmente con una herramienta como Ollama, y luego en la configuración de Surf añade un modelo personalizado que apunte al endpoint compatible con OpenAI de ese servidor (normalmente `http://localhost:11434/v1/chat/completions`). Una vez conectado, la generación de notas y las fun
+- Según las [condiciones](https://deta.surf/terms) de Deta, sus servicios no suelen exigir cuenta, aunque algunas funciones podrían pedirla
+-  Las [condiciones](https://deta.surf/terms) de Deta también prevén suscripciones de pago a sus servicios; la guía de instalación de código abierto no menciona ningún plan de pago.
+- Añade un modelo personalizado que apunte a cualquier endpoint compatible con OpenAI, por ejemplo un servidor Ollama local en `http://localhost:11434/v1/chat/completions`
+- Esta distinción importa para quien elija Surf específicamente para uso sin conexión: instalar Surf por sí solo no te da un modelo local funcional listo para usar. Debes instalar y ejecutar por separado un servidor de modelo local (Ollama es la opción más común) y luego apuntar Surf hacia él. Una vez
+- ¿Se sigue manteniendo Surf y qué debes revisar antes de instalarlo?
+- **Surf todavía se instala desde GitHub, pero por ahora ha dejado de publicar versiones.** Revisa primero estos puntos.
+- **Mantenimiento:** la última versión es del 
+-  y el último commit de la rama principal del 
+- **Empresa:** la [política de privacidad](https://deta.surf/privacy) identifica a Deta GmbH, con sede operativa en Berlín, Alemania
+- **Navegador o cuaderno:** Surf es una app de escritorio con pestañas, vista dividida y páginas web que puedes guardar, organizada en torno a notebooks y notas de IA
+- **Telemetría:** la [política de privacidad](https://deta.surf/privacy), del 22 de octubre de 2025, menciona Amplitude, Plausible y Sentry para los servicios de Deta y afirma que sus repositorios de código abierto no recogen datos personales. El código fuente incluye además direcciones de telemetría 
+- **Modelo de negocio:** en un [hilo de Hacker News de octubre de 2025](https://news.ycombinator.com/item?id=45680937), un miembro del equipo citó Obsidian como referencia: un cliente abierto, con funciones de servidor opcionales y de pago en estudio, como sincronización, móvil y copias de seguridad
+- Necesitas un proyecto con versiones recientes: la última es de abril de 2026
+- Deta operaba previamente un "managed Surf" de código cerrado y firmado, con IA integrada, actualizaciones automáticas y extensiones. La versión de código abierto actual en [github.com/deta/surf](https://github.com/deta/surf) es una base de código independiente; según la [guía de instalación](https:/
+- ¿Es Deta Surf un navegador web?
+- Combina ambas cosas: abres páginas web en pestañas o en vista dividida y las guardas en notebooks para crear notas de IA. [TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/) lo describió al lanzarse la beta como una mezcla de navegador c
+- ¿Se sigue desarrollando Deta Surf?
+- No ha habido versiones desde el 
+- . No hemos encontrado ningún anuncio de cierre por parte de Deta, pero cuenta con que puede que no lleguen correcciones.
+- ¿Envía Surf datos fuera de tu ordenador?
+- Tu biblioteca se guarda en local. Según la [documentación de la biblioteca](https://github.com/deta/surf/blob/main/docs/LIBRARY.md), los datos salen del equipo cuando usas la IA con un modelo alojado; la búsqueda web y la telemetría conviene revisarlas aparte.
+- ¿En qué se diferencia Surf de NotebookLM?
+- Ambos crean notas de IA a partir de tus fuentes. Surf es una app de escritorio con almacenamiento local y elección de modelo, incluida la IA local; NotebookLM es un servicio en la nube de Google.
+- https://deta.surf/privacy
+- Política de privacidad de Deta
+- Dirección de la empresa y servicios de analítica que menciona.
+- Cuentas, suscripciones de pago y ley aplicable.
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- TechCrunch sobre la beta de Surf
+- Cobertura del lanzamiento, octubre de 2025.
+- https://news.ycombinator.com/item?id=45680937
+- Respuestas del equipo sobre negocio y modelos locales.
+- /images/surf-review-hero-ar.webp
+- مراجعة Deta Surf: دفتر مفتوح المصدر للذكاء الاصطناعي المحلي
+- مراجعة Deta Surf: دفتر مفتوح المصدر للذكاء الاصطناعي المحلي
+- مراجعة Deta Surf: دفتر ملاحظات مجاني ومفتوح المصدر للملفات وPDF وصفحات الويب، بذكاء اصطناعي محلي أو سحابي. آخر إصدار في أبريل 2026، فتحقّق من صيانته.
+-  نجمة، وأحدث إصدار 1.4.7-beta.0 مؤرخ في 
+- هل ما زال Surf يُصان، وما الذي تتحقق منه قبل التثبيت؟
+- ، أي منذ أكثر من ثلاثة أشهر، ولم يصدر أي إصدار جديد منذ 
+- . قد يكون المشروع بلا صيانة: راجع [صفحة الإصدارات](https://github.com/deta/surf/releases) قبل الاعتماد عليه.
+- المستودع الرسمي: [github.com/deta/surf](https://github.com/deta/surf)، وفيه الكود المصدري لـ Surf وإصداراته ومتتبع المشكلات
+- أُنشئ مستودع Surf على GitHub في **20 أكتوبر 2025**. صدر أول إصدار موسوم بعد يومين، ثم توالت الإصدارات الصغيرة بانتظام حتى أبريل 2026. وما زالت كلها تحمل اللاحقة `-beta.0`.
+- أحدث إصدار على [صفحة إصدارات GitHub الرسمية](https://github.com/deta/surf/releases) حتى وقت هذه المراجعة.
+- أرقام الإصدارات وتواريخها مأخوذة من [صفحة إصدارات GitHub الرسمية](https://github.com/deta/surf/releases) لـ Surf. لدى المستودع 
+-  نجمة. يعود آخر commit في الفرع الرئيسي إلى 
+-  فكان فرعًا أنشأه روبوت تحديث الاعتماديات Dependabot.
+- شغّل نموذجًا محليًا بأداة مثل Ollama، ثم في إعدادات Surf أضف نموذجًا مخصصًا يشير إلى نقطة نهاية ذلك الخادم المتوافقة مع OpenAI (عادةً `http://localhost:11434/v1/chat/completions`). بمجرد الاتصال، تعمل ميزتا توليد الملاحظات والمحادثة في Surf على نموذجك المحلي بدلاً من واجهة برمجة تطبيقات سحابية.
+- وفق [شروط](https://deta.surf/terms) Deta، لا تتطلب خدماتها حسابًا في العادة، لكن قد تتطلبه بعض الميزات
+-  كما تنص [شروط](https://deta.surf/terms) Deta على اشتراكات مدفوعة في خدماتها، ولا يذكر دليل تثبيت النسخة مفتوحة المصدر أي فئة مدفوعة.
+- أضف نموذجًا مخصصًا يشير إلى أي نقطة نهاية متوافقة مع OpenAI، مثل خادم Ollama محلي على `http://localhost:11434/v1/chat/completions`
+- هذا التمييز مهم لأي شخص يختار Surf خصيصًا للاستخدام دون اتصال: تثبيت Surf وحده لا يمنحك نموذجًا محليًا عاملًا من الصندوق. تحتاج إلى تثبيت وتشغيل خادم نموذج محلي بشكل منفصل (Ollama هو الخيار الأكثر شيوعًا) ثم توجيه Surf إليه. بمجرد الاتصال، تُرسل طلبات ملاحظاتك ومحادثاتك إلى النموذج على جهازك، لا إلى
+- هل ما زال Surf يُصان، وما الذي تتحقق منه قبل التثبيت؟
+- **ما زال بالإمكان تثبيت Surf من GitHub، لكن الإصدارات متوقفة حاليًا.** تحقّق من هذه النقاط أولًا.
+- **الصيانة:** أحدث إصدار بتاريخ 
+- ، وآخر commit في الفرع الرئيسي بتاريخ 
+- **الشركة:** تذكر [سياسة الخصوصية](https://deta.surf/privacy) شركة Deta GmbH ومقرها التشغيلي في برلين بألمانيا
+- **متصفح أم دفتر:** Surf تطبيق مكتبي بعلامات تبويب وعرض منقسم وصفحات ويب يمكن حفظها، ومحوره دفاتر الملاحظات وملاحظات الذكاء الاصطناعي
+- **القياس عن بُعد:** تذكر [سياسة الخصوصية](https://deta.surf/privacy) المؤرخة في 22 أكتوبر 2025 خدمات Amplitude وPlausible وSentry لخدمات Deta، وتقول إن مستودعاتها مفتوحة المصدر لا تجمع بيانات شخصية. ويتضمن الكود المصدري أيضًا عناوين قياس تابعة لـ Deta وSentry. لم نختبر ما ترسله النسخ المنشورة
+- **نموذج العمل:** في [نقاش على Hacker News في أكتوبر 2025](https://news.ycombinator.com/item?id=45680937) ذكر أحد أعضاء الفريق Obsidian مرجعًا: عميل مفتوح، مع التفكير في ميزات خادم اختيارية مدفوعة مثل المزامنة والهاتف والنسخ الاحتياطي
+- تحتاج إلى مشروع بإصدارات حديثة: آخرها يعود إلى أبريل 2026
+- شغّلت Deta سابقًا نسخة "Surf المُدار" مغلقة المصدر وموقّعة بالكود تضم ذكاءً اصطناعيًا مدمجًا وتحديثات تلقائية وإضافات. الإصدار الحالي مفتوح المصدر على [github.com/deta/surf](https://github.com/deta/surf) قاعدة كود منفصلة؛ وفقًا لـ[دليل التثبيت](https://github.com/deta/surf/blob/main/docs/INSTALL.md)
+- يجمع بين الأمرين: تفتح صفحات الويب في علامات تبويب أو عرض منقسم ثم تحفظها في دفاتر لإنشاء ملاحظات بالذكاء الاصطناعي. ووصفه [TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/) عند إطلاق النسخة التجريبية بأنه مزيج من متصفح ذكي وNotebookLM.
+- هل ما زال تطوير Deta Surf مستمرًا؟
+- . لم نعثر على إعلان من Deta بإنهاء المشروع، لكن توقّع ألا تصل الإصلاحات.
+- هل يرسل Surf بيانات خارج جهازك؟
+- تُحفظ مكتبتك محليًا. ووفق [توثيق المكتبة](https://github.com/deta/surf/blob/main/docs/LIBRARY.md) تغادر البيانات الجهاز عند استخدام ميزات الذكاء الاصطناعي مع نموذج مستضاف، أما البحث في الويب والقياس عن بُعد فتحقّق منهما على حدة.
+- ما الفرق بين Surf وNotebookLM؟
+- كلاهما ينشئ ملاحظات بالذكاء الاصطناعي من مصادرك. Surf تطبيق مكتبي بتخزين محلي واختيار النموذج، بما في ذلك الذكاء الاصطناعي المحلي، أما NotebookLM فخدمة سحابية من Google.
+- https://deta.surf/privacy
+- عنوان الشركة وخدمات التحليل المذكورة.
+- الحسابات والاشتراكات المدفوعة والقانون الواجب التطبيق.
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- تقرير TechCrunch عن النسخة التجريبية
+- تغطية الإطلاق في أكتوبر 2025.
+- https://news.ycombinator.com/item?id=45680937
+- ردود الفريق حول نموذج العمل والنماذج المحلية.
+- /images/surf-review-hero-ko.webp
+- Deta Surf 리뷰: 로컬 AI 지원 오픈소스 AI 노트북
+- Deta Surf 리뷰: 로컬 AI 지원 오픈소스 AI 노트북
+- Deta Surf 리뷰: 파일, PDF, 웹페이지를 정리해 AI 노트를 만드는 무료 오픈소스 앱으로 로컬 AI와 클라우드 모델을 지원합니다. 최신 릴리스는 2026년 4월이므로 유지 관리 상태를 확인하십시오.
+- 개이며, 최신 릴리스 1.4.7-beta.0의 날짜는 
+- Surf는 아직 유지 관리되고 있습니까? 설치 전 확인 사항
+-  이후 3개월 넘게 업데이트가 없으며, 새 릴리스도 
+-  이후 없습니다. 유지 관리되지 않을 수 있으므로 사용하기 전에 [릴리스 페이지](https://github.com/deta/surf/releases)를 확인하십시오.
+- 공식 저장소: [github.com/deta/surf](https://github.com/deta/surf). Surf의 소스 코드, 릴리스, 이슈 트래커가 있습니다
+- Surf의 GitHub 저장소는 **2025년 10월 20일**에 생성되었습니다. 이틀 뒤 첫 태그 릴리스가 나왔고, 2026년 4월까지 소규모 릴리스가 꾸준히 이어졌습니다. 모든 릴리스에는 지금도 `-beta.0` 접미사가 붙어 있습니다.
+- 이 리뷰 작성 시점에 [공식 GitHub Releases 페이지](https://github.com/deta/surf/releases)에 있는 최신 릴리스입니다.
+- 버전 번호와 날짜는 Surf의 [공식 GitHub Releases 페이지](https://github.com/deta/surf/releases)를 출처로 합니다. 저장소의 스타는 
+- 개입니다. main 브랜치의 최신 커밋 날짜는 
+- 의 활동은 의존성 자동 업데이트 봇 Dependabot이 브랜치를 만든 것입니다.
+- Ollama 같은 도구로 모델을 로컬에서 실행한 다음, Surf 설정에서 해당 서버의 OpenAI 호환 엔드포인트(일반적으로 `http://localhost:11434/v1/chat/completions`)를 가리키는 사용자 지정 모델을 추가합니다. 연결이 완료되면 Surf의 노트 생성과 채팅 기능은 클라우드 API 대신 로컬 모델을 기준으로 작동합니다.
+- Deta의 [약관](https://deta.surf/terms)에 따르면 Deta 서비스는 일반적으로 계정이 필요 없지만, 일부 기능에는 필요할 수 있습니다
+-  또한 Deta의 [약관](https://deta.surf/terms)에는 Deta 서비스의 유료 구독에 관한 조항이 있습니다. 오픈소스 설치 가이드에는 유료 등급이 언급되어 있지 않습니다.
+- OpenAI 호환 엔드포인트(예: `http://localhost:11434/v1/chat/completions`의 로컬 Ollama 서버)를 가리키는 사용자 지정 모델을 추가합니다
+- 이 차이는 오프라인 사용을 위해 Surf를 선택하려는 사람에게 특히 중요합니다: Surf만 설치한다고 해서 바로 작동하는 로컬 모델이 주어지는 것은 아닙니다. 별도로 로컬 모델 서버(가장 흔한 선택은 Ollama)를 설치하고 실행한 뒤 Surf를 그 서버에 연결해야 합니다. 일단 연결되면 노트와 채팅 요청은 클라우드 제공업체가 아니라 사용자 컴퓨터의 모델로 전송되지만, 이 설정 단계는 자동이 아니라 사용자가 직접 해야 합니다.
+- Surf는 아직 유지 관리되고 있습니까? 설치 전 확인 사항
+- **Surf는 지금도 GitHub에서 설치할 수 있지만, 현재는 릴리스가 멈춘 상태입니다.** 먼저 다음 사항을 확인하십시오.
+- **회사:** [개인정보 처리방침](https://deta.surf/privacy)에는 Deta GmbH가 명시되어 있으며, 운영 본사는 독일 베를린에 있습니다
+- **브라우저인가 노트인가:** Surf는 탭, 분할 화면, 웹페이지 저장을 지원하는 데스크톱 앱으로, 노트북과 AI 노트가 중심입니다
+- **텔레메트리:** 2025년 10월 22일자 [개인정보 처리방침](https://deta.surf/privacy)은 Deta 서비스에 쓰는 Amplitude, Plausible, Sentry를 명시하고, 오픈소스 저장소는 개인 데이터를 수집하지 않는다고 밝힙니다. 소스 코드에는 Deta와 Sentry의 텔레메트리 주소도 있습니다. 배포된 빌드가 무엇을 전송하는지는 테스트하지 않았습니다
+- **비즈니스 모델:** [2025년 10월 Hacker News 스레드](https://news.ycombinator.com/item?id=45680937)에서 팀 구성원은 Obsidian을 참고 사례로 들었습니다. 클라이언트는 개방형으로 두고 동기화, 모바일, 백업 같은 선택형 유료 서버 기능을 고려한다는 설명입니다
+- 최근에도 릴리스가 있는 프로젝트가 필요한 경우(최신 릴리스는 2026년 4월입니다)
+- Deta는 이전에 AI 내장, 자동 업데이트, 확장 기능을 갖춘 폐쇄형 소스의 코드 서명된 "매니지드 Surf"를 운영했습니다. 현재 오픈소스 릴리스인 [github.com/deta/surf](https://github.com/deta/surf)는 별개의 코드베이스입니다. [설치 가이드](https://github.com/deta/surf/blob/main/docs/INSTALL.md)에 따르면 데이터는 이전되지만 두 제품은 동일한 빌드가 아닙니다.
+- 두 가지 성격을 함께 가집니다. 웹페이지를 탭이나 분할 화면으로 연 뒤 노트북에 저장해 AI 노트를 만듭니다. [TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/)는 베타 출시 당시 AI 브라우저와 NotebookLM을 결합한 앱으로 소개했습니다.
+-  이후 릴리스가 없습니다. Deta의 프로젝트 종료 공지는 찾지 못했지만, 수정이 제공되지 않을 수 있다고 보고 계획하십시오.
+- 라이브러리는 로컬에 저장됩니다. [라이브러리 문서](https://github.com/deta/surf/blob/main/docs/LIBRARY.md)에 따르면 호스팅 모델로 AI 기능을 사용할 때 데이터가 기기 밖으로 나갑니다. 웹 검색과 텔레메트리는 따로 확인하십시오.
+- Surf와 NotebookLM은 어떻게 다릅니까?
+- 둘 다 자료를 바탕으로 AI 노트를 만듭니다. Surf는 로컬에 저장하는 데스크톱 앱이며 로컬 AI를 포함해 모델을 선택할 수 있고, NotebookLM은 Google의 클라우드 서비스입니다.
+- https://deta.surf/privacy
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- https://news.ycombinator.com/item?id=45680937
+- 비즈니스 모델과 로컬 모델에 대한 팀의 답변.
+- /images/surf-review-hero-pt.webp
+- Deta Surf: avaliação do notebook de IA local e aberto
+- Deta Surf: avaliação do notebook de IA local e aberto
+- Avaliação do Deta Surf: notebook de IA grátis e open source para arquivos, PDFs e páginas, com IA local ou nuvem. Último release: abril de 2026; confira.
+- O repositório no GitHub tem 
+-  estrelas; o release mais recente, 1.4.7-beta.0, é de 
+- O Surf ainda é mantido, e o que você deve conferir antes de instalar?
+- Não há atualização no repositório desde 
+- , há mais de três meses, nem release novo desde 
+- . O projeto pode não ser mais mantido: confira a [página de releases](https://github.com/deta/surf/releases) antes de depender dele.
+- Repositório oficial: [github.com/deta/surf](https://github.com/deta/surf), onde ficam o código-fonte, os releases e o rastreador de problemas do Surf
+- O repositório do Surf no GitHub foi criado em **20 de outubro de 2025**. O primeiro release marcado saiu dois dias depois, e versões pontuais foram publicadas com regularidade até abril de 2026. Todas ainda têm o sufixo `-beta.0`.
+- O release mais recente na [página oficial de GitHub Releases](https://github.com/deta/surf/releases) até esta avaliação.
+- Os números de versão e as datas vêm da [página oficial de GitHub Releases](https://github.com/deta/surf/releases) do Surf. O repositório tem 
+-  estrelas. O último commit na branch principal é de 
+- ; a atividade posterior, em 
+- , foi uma branch criada pelo Dependabot, o robô automático de dependências.
+- Rode um modelo localmente com uma ferramenta como o Ollama, depois, nas configurações do Surf, adicione um modelo personalizado apontando para o endpoint compatível com a API da OpenAI desse servidor (tipicamente `http://localhost:11434/v1/chat/completions`). Uma vez conectado, os recursos de geraçã
+- Segundo os [termos](https://deta.surf/terms) da Deta, os serviços dela em geral não exigem conta, embora alguns recursos possam exigir
+-  Os [termos](https://deta.surf/terms) da Deta também preveem assinaturas pagas dos serviços; o guia de instalação open source não cita nenhum plano pago.
+- Adicione um modelo personalizado apontando para qualquer endpoint compatível com a API da OpenAI, por exemplo um servidor Ollama local em `http://localhost:11434/v1/chat/completions`
+- Essa distinção importa para quem escolhe o Surf especificamente para uso offline: instalar o Surf sozinho não entrega um modelo local funcionando de forma imediata. Você precisa instalar e rodar separadamente um servidor de modelo local (o Ollama é a escolha mais comum) e depois apontar o Surf para 
+- O Surf ainda é mantido, e o que você deve conferir antes de instalar?
+- **O Surf continua instalável pelo GitHub, mas os releases pararam por enquanto.** Confira estes pontos antes.
+- **Manutenção:** o release mais recente é de 
+-  e o último commit na branch principal, de 
+- **Empresa:** a [política de privacidade](https://deta.surf/privacy) identifica a Deta GmbH, com sede operacional em Berlim, na Alemanha
+- **Navegador ou notebook:** o Surf é um app de desktop com abas, tela dividida e páginas da web que você pode salvar, organizado em torno de notebooks e notas de IA
+- **Telemetria:** a [política de privacidade](https://deta.surf/privacy), de 22 de outubro de 2025, cita Amplitude, Plausible e Sentry para os serviços da Deta e afirma que os repositórios open source não coletam dados pessoais. O código-fonte também lista endereços de telemetria da Deta e do Sentry. 
+- **Modelo de negócio:** em uma [discussão no Hacker News de outubro de 2025](https://news.ycombinator.com/item?id=45680937), um integrante da equipe citou o Obsidian como referência: um cliente aberto, com recursos de servidor opcionais e pagos em consideração, como sincronização, versão móvel e back
+- Você precisa de um projeto com releases recentes: o último é de abril de 2026
+- A Deta operava anteriormente um "managed Surf" de código fechado e assinado, com IA embutida, atualizações automáticas e extensões. A atual versão open source em [github.com/deta/surf](https://github.com/deta/surf) é uma base de código separada; segundo o [guia de instalação](https://github.com/deta
+- O Deta Surf é um navegador?
+- Ele junta as duas coisas: você abre páginas em abas ou tela dividida e as salva em notebooks para gerar notas de IA. O [TechCrunch](https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/) o descreveu no lançamento da beta como uma mistura de navegador co
+- O Deta Surf ainda está em desenvolvimento?
+- . Não encontramos anúncio de encerramento da Deta, mas considere que correções podem não chegar.
+- O Surf envia dados para fora do seu computador?
+- Sua biblioteca fica armazenada localmente. Segundo a [documentação da biblioteca](https://github.com/deta/surf/blob/main/docs/LIBRARY.md), dados saem do dispositivo quando você usa IA com um modelo hospedado; busca na web e telemetria merecem conferência à parte.
+- Como o Surf se compara ao NotebookLM?
+- Os dois criam notas de IA a partir das suas fontes. O Surf é um app de desktop com armazenamento local e escolha de modelo, inclusive IA local; o NotebookLM é um serviço em nuvem do Google.
+- https://deta.surf/privacy
+- Política de privacidade da Deta
+- Endereço da empresa e serviços de análise citados.
+- Contas, assinaturas pagas e lei aplicável.
+- https://techcrunch.com/2025/10/01/detas-surf-app-is-an-amalgamation-of-an-ai-browser-and-notebooklm/
+- TechCrunch sobre a beta do Surf
+- Cobertura do lançamento em outubro de 2025.
+- https://news.ycombinator.com/item?id=45680937
+- Respostas da equipe sobre negócio e modelos locais.

@@ -1,46 +1,50 @@
 // Local AI App Directory — DreamServer (layer: runtime / stack manager)
 // Added 2026-09-18 per the queued Friday batch from the 2026-09-14 cross-check.
-// DreamServer is the CURRENT product name of this project; it was also
-// historically called "ODS" (Open Data Stack). The GitHub repo itself is
-// still hosted as github.com/Osmantic/ODS (a prior Light-Heart-Labs/DreamServer
-// path now redirects there per the GitHub API) — listed once here as
-// DreamServer, not duplicated as a separate ODS entry — verified 2026-09-18.
+// Current product name is ODS (Osmantic Deployment System); "Dream Server" /
+// DreamServer is the former name (release titles up to v2.5.2) — README and
+// releases read 2026-12-14. Listed once, not duplicated as a separate ODS entry.
+// License: original code Apache-2.0, bundled Portal runtime under the Pixel
+// License for ODS (ods/LICENSING.md). HQ: GitHub org profile says United States,
+// privacy/imprint pages name no country, so no flag (owner to decide).
 
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
   slug: 'dreamserver',
-  name: 'DreamServer',
+  name: 'ODS (DreamServer)',
   categories: ['one-click-installers', 'runtimes-managers', 'agent-frameworks'],
   interfaces: ['cli', 'web'],
   locality: 'local',
   platforms: ['linux', 'win', 'mac'], // Linux (NVIDIA + AMD), Windows via WSL2, macOS Apple Silicon — verified 2026-09-18
   worksWith: ['Ollama', 'Open WebUI', 'n8n', 'ComfyUI'],
   engine: 'external',
-  license: 'Apache-2.0',
+  license: 'Apache-2.0 (bundled Portal runtime: ODS-only licence)',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // installs and wires together Ollama/Open WebUI/ComfyUI etc. — hardware floor depends entirely on which components and models the user enables, verified 2026-09-18
-  stars: 6566, // github.com/Osmantic/ODS, verified via GitHub API 2026-09-18
+  stars: 8278, // github.com/Osmantic/ODS, verified via GitHub API 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'agent', 'image', 'audio', 'build'],
-  url: 'github.com/Osmantic/ODS',
+  url: 'osmantic.com',
+  storeLinks: { github: 'https://github.com/Osmantic/ODS' },
+  installEffort: 'one-command',
+  installEvidence: 'README: curl -fsSL https://install.osmantic.com/ods.sh | bash (Linux/macOS), PowerShell block (Windows); no release assets — 2026-12-14',
   tagline: {
-    en: 'One-command local AI server stack that installs and wires together LLM inference, chat UI, voice, agents, workflows, RAG, and image generation',
-    de: 'Lokaler KI-Server-Stack per Ein-Befehl-Installation, der LLM-Inferenz, Chat-UI, Sprache, Agenten, Workflows, RAG und Bildgenerierung miteinander verbindet',
-    fr: "Pile de serveur IA locale installable en une commande, qui relie inférence LLM, interface de chat, voix, agents, workflows, RAG et génération d'images",
-    ja: 'ワンコマンドでLLM推論・チャットUI・音声・エージェント・ワークフロー・RAG・画像生成をまとめて構築するローカルAIサーバースタック',
-    zh: '一条命令即可安装的本地AI服务器套件，整合LLM推理、聊天界面、语音、智能体、工作流、RAG与图像生成',
-    es: 'Pila de servidor de IA local instalable con un solo comando que conecta inferencia LLM, interfaz de chat, voz, agentes, flujos de trabajo, RAG y generación de imágenes',
-    pt: 'Pilha de servidor de IA local instalável com um único comando, que conecta inferência de LLM, interface de chat, voz, agentes, fluxos de trabalho, RAG e geração de imagens',
-    ar: 'حزمة خادم ذكاء اصطناعي محلية تُثبَّت بأمر واحد وتربط بين استدلال النماذج اللغوية وواجهة الدردشة والصوت والوكلاء وسير العمل وRAG وتوليد الصور',
-    ko: '한 줄 명령으로 설치되는 로컬 AI 서버 스택으로, LLM 추론, 채팅 UI, 음성, 에이전트, 워크플로, RAG, 이미지 생성을 하나로 엮어 준다',
+    en: 'Self-hosted local AI server: one installer sets up local inference, a dashboard and chat, with voice, agents, RAG and image generation as optional add-ons',
+    de: 'Selbst betriebener lokaler KI-Server: ein Installer richtet Inferenz, Dashboard und Chat ein; Sprache, Agenten, RAG und Bildgenerierung sind optional',
+    fr: "Serveur d'IA locale auto-hébergé : un installateur met en place inférence, tableau de bord et chat ; voix, agents, RAG et images en option",
+    ja: '自分で運用するローカルAIサーバー。推論・ダッシュボード・チャットを導入し、音声・エージェント・RAG・画像生成は任意で追加',
+    zh: '自托管本地AI服务器：一个安装程序部署推理、控制面板和聊天，语音、智能体、RAG与图像生成为可选组件',
+    es: 'Servidor de IA local autoalojado: un instalador monta inferencia, panel y chat; voz, agentes, RAG e imágenes son opcionales',
+    pt: 'Servidor de IA local auto-hospedado: um instalador configura inferência, painel e chat; voz, agentes, RAG e imagens são opcionais',
+    ar: 'خادم ذكاء اصطناعي محلي تستضيفه بنفسك: مثبّت واحد يُعدّ الاستدلال ولوحة التحكم والدردشة، مع الصوت والوكلاء وRAG وتوليد الصور كإضافات اختيارية',
+    ko: '직접 운영하는 로컬 AI 서버: 설치 프로그램이 추론, 대시보드, 채팅을 구성하며 음성, 에이전트, RAG, 이미지 생성은 선택 추가 기능',
   },
   reviewSlug: 'dreamserver-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v2.6.0', versionSourceUrl: 'https://github.com/Osmantic/ODS/releases/tag/v2.6.0' },
+  pqReview: { date: '2026-12-14', version: 'v3.0.0', versionSourceUrl: 'https://github.com/Osmantic/ODS/releases/tag/v3.0.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { headless: true, toolCalling: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-12-10', // GitHub API pushed_at (latest release v3.0.0 is 2026-09-24), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/Osmantic/ODS',
 }

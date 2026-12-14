@@ -1,0 +1,2153 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- candle-vllm Review: vLLM-Style LLM Server in Rust, on Candle
+- candle-vllm Review: vLLM-Style Rust Server on Candle
+- candle-vllm is a free Rust LLM server built on Candle, with an OpenAI-compatible API for CUDA on Linux and Metal on macOS. Setup, limits and alternatives.
+- Free and open source under the MIT license
+- Server written in Rust on Hugging Face\'s Candle framework
+- Prebuilt packages for CUDA on Linux and Metal on Apple Silicon; no Windows package
+- OpenAI-compatible chat and embeddings endpoints, optional web UI
+- Binds to all network interfaces by default, so restrict it before use on a shared network
+- Check the Network Defaults First
+- candle-vllm is a program that runs an AI language model on your own computer or server and lets other apps talk to it in the same request format as OpenAI\'s API, so many tools built for that API can use it after a base-URL change. It is written in Rust and borrows the serving design of the Python p
+- Built on Hugging Face\'s Candle framework; the repository sits under EricLBuehler, and Guoqing Bao (guoqingbao) has the most commits
+- Runs on NVIDIA CUDA (Linux) and Apple Metal (macOS); the code falls back to CPU when it finds no GPU
+- ${st.en('candle-vllm')} GitHub stars
+- Latest release v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}
+- Developers: Eric Buehler (repository owner and license holder) and Guoqing Bao (most commits, listed as package maintainer)
+- Scale: ${st.en('candle-vllm')} GitHub stars and under 100 forks
+- Optional built-in web UI: add `--ui-server`; it listens on the API port minus one (1999 when the API is on 2000)
+- Multi-GPU and multi-node: tensor-parallel inference (the number of GPUs must be a power of 2, per the README) and TCP-based multi-node coordination without MPI
+- Endpoints registered by the server: `/v1/chat/completions`, `/v1/models` and `/v1/embeddings`; the server code shows no legacy `/v1/completions` route
+- Speculative decoding for Qwen3.5, 3.6 and 3.8 models: MTP and DFlash2. DFlash2 was added after release v0.9.1, so it needs a source build
+- Server process or Rust library. CUDA 11/12/13 on Linux, Metal on Apple Silicon; CPU fallback in the code, with no prebuilt CPU-only package.
+- One-line shell script (DEB or binary), `cargo install` from source with CUDA or Metal features, or a Docker build.
+- No Windows package in the releases, and the README documents no Windows setup.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}.
+- Prebuilt packages (Linux DEB and archives, macOS archive)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- The install script picks the package from your GPU. CUDA 12.6 builds need NVIDIA driver 525.60.13 or newer; CUDA 13.0 builds (sm90 and newer) need 580.65.06 or newer. On Linux without an NVIDIA GPU the script stops unless you set a platform by hand. There is no graphical installer.
+- Check the Network Defaults First
+- **By default candle-vllm listens on `0.0.0.0`, which means every network interface of the machine, not only your own computer.** The points below come from reading the server source code.
+- The bind address defaults to `0.0.0.0` on port 2000
+- The server code shows no API-key check on its endpoints
+- Its CORS rule accepts requests from any web origin
+- For single-machine use, start it with `--h 127.0.0.1`. For network access, put it behind a firewall or an authenticating reverse proxy.
+- CUDA, ROCm and others; Apple Silicon through the community-maintained vllm-metal plugin
+- Smaller community (${st.en('candle-vllm')} stars)
+- No ready-made Windows package, so Windows users should look at another server
+- Candle is Hugging Face\'s general-purpose Rust ML framework and ships no API server of its own in the way this project does; candle-vllm is a separate serving engine built on it (it currently builds against a fork of Candle maintained under guoqingbao).
+- The Python serving engine whose design candle-vllm follows
+- [vLLM Explained](/power-local-llm/vllm-explained)
+- Rust inference engine with OpenAI-compatible server; installers for macOS, Linux and Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Is there a vLLM written in Rust?
+- The vLLM project itself is Python. candle-vllm is an independent Rust server that follows its design, with continuous batching and PagedAttention, and cites the vLLM paper.
+- Is candle-vllm the same as Candle?
+- No. Candle is the Rust machine learning framework from Hugging Face; candle-vllm is an LLM server built on top of it, and the Candle README lists it as an external project.
+- Can candle-vllm run without a GPU?
+- The code falls back to the CPU and logs a warning when neither CUDA nor Metal is available. The project documents and packages GPU use only, so expect to build from source and test speed yourself.
+- Run `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, then start it with `candle-vllm --m <model-id>`. Read the script before piping it to a shell; source and Docker builds are the alternatives.
+- Who develops candle-vllm?
+- It lives in Eric Buehler\'s GitHub account, and Guoqing Bao has contributed the most commits and is named as package maintainer.
+- Does candle-vllm run on Windows?
+- There is no Windows package in the releases and the README documents only Linux with CUDA and macOS with Metal. A user question about Windows 11 on GitHub had no answer when this page was last updated.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release dates and the list of prebuilt packages.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Server code: bind address, CORS rule, routes and command-line flags.
+- https://github.com/EricLBuehler/mistral.rs
+- README of the Rust inference engine listed as an alternative.
+- https://github.com/vllm-project/vllm-metal
+- Community-maintained vLLM plugin for Apple Silicon.
+- [Local LLM run and serve tools compared](/power-local-llm/local-llm-run-serve-compared): inference engines, runtimes and gateways side by side.
+- candle-vllm-Rezension: LLM-Server im vLLM-Stil in Rust
+- candle-vllm-Test: LLM-Server in Rust auf Candle-Basis
+- candle-vllm ist ein kostenloser LLM-Server in Rust auf Candle-Basis mit OpenAI-kompatibler API für CUDA unter Linux und Metal unter macOS. Mit Grenzen.
+- Kostenlos und quelloffen unter der MIT-Lizenz
+- In Rust geschriebener Server auf Hugging Faces Candle-Framework
+- Fertige Pakete für CUDA unter Linux und Metal auf Apple Silicon; kein Windows-Paket
+- OpenAI-kompatible Endpunkte für Chat und Embeddings, optionale Weboberfläche
+- Lauscht standardmäßig auf allen Netzwerkschnittstellen, im geteilten Netz also vorher absichern
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- Zusammenfassung: candle-vllm
+- candle-vllm ist ein Programm, das ein KI-Sprachmodell auf dem eigenen Computer oder Server ausführt und anderen Apps im Anfrageformat der OpenAI-API zur Verfügung stellt. Viele dafür gebaute Tools lassen sich nach Änderung der Basis-URL nutzen. Es ist in Rust geschrieben und übernimmt das Serving-De
+- Aufgebaut auf Hugging Faces Candle-Framework; das Repository gehört zu EricLBuehler, die meisten Commits stammen von Guoqing Bao (guoqingbao)
+- Läuft auf NVIDIA CUDA (Linux) und Apple Metal (macOS); findet der Code keine GPU, weicht er auf die CPU aus
+- ${st.de('candle-vllm')} GitHub-Stars
+- Neuestes Release v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}
+- Entwickler: Eric Buehler (Inhaber des Repositorys und Lizenzgeber) und Guoqing Bao (die meisten Commits, als Paket-Maintainer genannt)
+- Umfang: ${st.de('candle-vllm')} GitHub-Stars und unter 100 Forks
+- Optionale integrierte Weboberfläche: mit `--ui-server`; sie nutzt den API-Port minus eins (1999, wenn die API auf 2000 läuft)
+- Multi-GPU und Multi-Node: tensor-parallele Inferenz (laut README muss die GPU-Anzahl eine Zweierpotenz sein) und TCP-basierte Koordination mehrerer Rechner ohne MPI
+- Vom Server registrierte Endpunkte: `/v1/chat/completions`, `/v1/models` und `/v1/embeddings`; eine ältere Route `/v1/completions` ist im Servercode nicht zu finden
+- Spekulatives Decoding für Qwen3.5-, 3.6- und 3.8-Modelle: MTP und DFlash2. DFlash2 kam nach Release v0.9.1 hinzu und erfordert daher einen Quellbau
+- Server-Prozess oder Rust-Bibliothek. CUDA 11/12/13 unter Linux, Metal auf Apple Silicon; CPU-Fallback im Code, aber kein fertiges CPU-Paket.
+- Ein-Zeilen-Shell-Skript (DEB oder Binärdatei), `cargo install` aus dem Quellcode mit CUDA- oder Metal-Features oder ein Docker-Build.
+- Kein Windows-Paket in den Releases, und die README beschreibt keine Windows-Einrichtung.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}.
+- Fertige Pakete (Linux-DEB und Archive, macOS-Archiv)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Das Installationsskript wählt das Paket passend zur GPU. Builds mit CUDA 12.6 brauchen den NVIDIA-Treiber 525.60.13 oder neuer, Builds mit CUDA 13.0 (ab sm90) 580.65.06 oder neuer. Unter Linux ohne NVIDIA-GPU bricht das Skript ab, sofern Sie keine Plattform manuell setzen. Einen grafischen Installer
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- **Standardmäßig lauscht candle-vllm auf `0.0.0.0`, also auf allen Netzwerkschnittstellen des Rechners und nicht nur lokal.** Die folgenden Punkte stammen aus dem Quellcode des Servers.
+- Die Bind-Adresse ist standardmäßig `0.0.0.0`, Port 2000
+- Im Servercode ist keine API-Key-Prüfung für die Endpunkte zu finden
+- Die CORS-Regel akzeptiert Anfragen von jeder Web-Herkunft
+- Für die Nutzung auf nur einem Rechner starten Sie den Server mit `--h 127.0.0.1`. Für den Netzwerkzugriff gehört er hinter eine Firewall oder einen Reverse-Proxy mit Authentifizierung.
+- CUDA, ROCm und weitere; Apple Silicon über das von der Community gepflegte Plugin vllm-metal
+- Kleinere Community (${st.de('candle-vllm')} Stars)
+- Kein fertiges Windows-Paket; Windows-Nutzer sollten einen anderen Server prüfen
+- Candle ist Hugging Faces universelles Rust-ML-Framework und bringt keinen API-Server wie dieses Projekt mit; candle-vllm ist eine eigene Serving-Engine darauf (derzeit auf Basis eines unter guoqingbao gepflegten Forks von Candle).
+- Die Python-Serving-Engine, an deren Design sich candle-vllm orientiert
+- [vLLM erklärt](/de/power-local-llm/vllm-explained)
+- Rust-Engine mit OpenAI-kompatiblem Server; Installer für macOS, Linux, Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Gibt es ein in Rust geschriebenes vLLM?
+- Das vLLM-Projekt selbst ist in Python geschrieben. candle-vllm ist ein unabhängiger Rust-Server, der dessen Design mit Continuous Batching und PagedAttention folgt und das vLLM-Paper zitiert.
+- Ist candle-vllm dasselbe wie Candle?
+- Nein. Candle ist das Rust-Framework für Machine Learning von Hugging Face; candle-vllm ist ein darauf aufbauender LLM-Server, den die Candle-README als externes Projekt aufführt.
+- Läuft candle-vllm ohne GPU?
+- Der Code weicht auf die CPU aus und gibt eine Warnung aus, wenn weder CUDA noch Metal verfügbar ist. Dokumentiert und paketiert ist nur der GPU-Betrieb; rechnen Sie also mit einem Quellbau und testen Sie die Geschwindigkeit selbst.
+- Führen Sie `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` aus und starten Sie mit `candle-vllm --m <model-id>`. Lesen Sie das Skript vorher; Alternativen sind Quellbau und Docker.
+- Wer entwickelt candle-vllm?
+- Das Projekt liegt im GitHub-Konto von Eric Buehler; die meisten Commits stammen von Guoqing Bao, der auch als Paket-Maintainer genannt ist.
+- Läuft candle-vllm unter Windows?
+- In den Releases gibt es kein Windows-Paket, und die README beschreibt nur Linux mit CUDA und macOS mit Metal. Eine Nutzerfrage zu Windows 11 auf GitHub war beim letzten Update dieser Seite unbeantwortet.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release-Daten und Liste der fertigen Pakete.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Servercode: Bind-Adresse, CORS-Regel, Routen und Kommandozeilenoptionen.
+- https://github.com/EricLBuehler/mistral.rs
+- README der als Alternative genannten Rust-Inferenz-Engine.
+- https://github.com/vllm-project/vllm-metal
+- Von der Community gepflegtes vLLM-Plugin für Apple Silicon.
+- [Tools zum Ausführen und Bereitstellen lokaler LLMs im Vergleich](/de/power-local-llm/local-llm-run-serve-compared): Inferenz-Engines, Laufzeiten und Gateways nebeneinander.
+- candle-vllm : serveur LLM en Rust de style vLLM, sur Candle
+- candle-vllm : test du serveur vLLM en Rust sur Candle
+- candle-vllm est un serveur LLM gratuit écrit en Rust sur Candle, avec une API compatible OpenAI pour CUDA sous Linux et Metal sur macOS. Limites incluses.
+- Gratuit et open source sous licence MIT
+- Serveur écrit en Rust sur le framework Candle de Hugging Face
+- Paquets prêts pour CUDA sous Linux et Metal sur Apple Silicon ; aucun paquet Windows
+- Points d\'accès de chat et d\'embeddings compatibles OpenAI, interface web en option
+- Écoute par défaut sur toutes les interfaces réseau : à restreindre sur un réseau partagé
+- Vérifiez d\'abord les réglages réseau
+- Points clés : candle-vllm
+- candle-vllm est un programme qui exécute un modèle de langage sur votre ordinateur ou votre serveur et le met à disposition d\'autres applications au format de l\'API OpenAI. Beaucoup d\'outils conçus pour cette API fonctionnent après un changement d\'URL de base. Écrit en Rust, il reprend la concep
+- Construit sur le framework Candle de Hugging Face ; le dépôt est celui d\'EricLBuehler et Guoqing Bao (guoqingbao) a le plus de commits
+- Fonctionne sur NVIDIA CUDA (Linux) et Apple Metal (macOS) ; sans GPU détecté, le code bascule sur le CPU
+- ${st.fr('candle-vllm')} étoiles GitHub
+- Dernière version v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}
+- Développeurs : Eric Buehler (propriétaire du dépôt et titulaire de la licence) et Guoqing Bao (le plus de commits, désigné mainteneur du paquet)
+- Échelle : ${st.fr('candle-vllm')} étoiles GitHub et moins de 100 forks
+- Interface web intégrée en option : ajoutez `--ui-server` ; elle écoute sur le port de l\'API moins un (1999 si l\'API est sur 2000)
+- Multi-GPU et multi-nœud : inférence en parallélisme de tenseurs (le nombre de GPU doit être une puissance de 2 selon le README) et coordination multi-nœud par TCP sans MPI
+- Points d\'accès enregistrés par le serveur : `/v1/chat/completions`, `/v1/models` et `/v1/embeddings` ; le code du serveur ne montre pas d\'ancienne route `/v1/completions`
+- Décodage spéculatif pour les modèles Qwen3.5, 3.6 et 3.8 : MTP et DFlash2. DFlash2 a été ajouté après la version v0.9.1 et demande donc une compilation depuis les sources
+- Processus serveur ou bibliothèque Rust. CUDA 11/12/13 sous Linux, Metal sur Apple Silicon ; repli CPU dans le code, sans paquet CPU prêt.
+- Script shell en une ligne (DEB ou binaire), `cargo install` depuis les sources avec CUDA ou Metal, ou build Docker.
+- Aucun paquet Windows dans les releases, et le README ne décrit aucune installation Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}.
+- Paquets prêts (DEB et archives Linux, archive macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Le script d\'installation choisit le paquet selon le GPU. Les builds CUDA 12.6 exigent le pilote NVIDIA 525.60.13 ou plus récent, les builds CUDA 13.0 (sm90 et au-delà) le 580.65.06 ou plus récent. Sous Linux sans GPU NVIDIA, le script s\'arrête sauf si vous indiquez la plateforme. Il n\'y a pas d\'
+- Vérifiez d\'abord les réglages réseau
+- **Par défaut, candle-vllm écoute sur `0.0.0.0`, c\'est-à-dire sur toutes les interfaces réseau de la machine et pas seulement en local.** Les points suivants viennent de la lecture du code du serveur.
+- L\'adresse d\'écoute par défaut est `0.0.0.0`, port 2000
+- Le code du serveur ne montre aucune vérification de clé API sur ses points d\'accès
+- La règle CORS accepte les requêtes de toute origine web
+- Pour un usage sur une seule machine, lancez-le avec `--h 127.0.0.1`. Pour un accès réseau, placez-le derrière un pare-feu ou un proxy inverse avec authentification.
+- CUDA, ROCm et autres ; Apple Silicon via le plugin communautaire vllm-metal
+- Communauté plus petite (${st.fr('candle-vllm')} étoiles)
+- Aucun paquet Windows prêt à l\'emploi ; sous Windows, regardez un autre serveur
+- Candle est le framework ML généraliste en Rust de Hugging Face et ne fournit pas de serveur d\'API comme ce projet ; candle-vllm est un moteur de service distinct construit dessus (il s\'appuie actuellement sur un fork de Candle maintenu sous guoqingbao).
+- Le moteur de service Python dont candle-vllm suit la conception
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained)
+- Moteur Rust avec serveur compatible OpenAI ; macOS, Linux et Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe-t-il un vLLM écrit en Rust ?
+- Le projet vLLM lui-même est en Python. candle-vllm est un serveur Rust indépendant qui suit sa conception, avec batching continu et PagedAttention, et cite l\'article de vLLM.
+- candle-vllm et Candle, est-ce la même chose ?
+- Non. Candle est le framework de machine learning en Rust de Hugging Face ; candle-vllm est un serveur LLM construit dessus, que le README de Candle cite comme projet externe.
+- candle-vllm fonctionne-t-il sans GPU ?
+- Le code bascule sur le CPU avec un avertissement si ni CUDA ni Metal ne sont disponibles. Seul l\'usage GPU est documenté et empaqueté : prévoyez une compilation et testez vous-même la vitesse.
+- Exécutez `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, puis lancez `candle-vllm --m <model-id>`. Lisez le script avant ; sinon compilez depuis les sources ou utilisez Docker.
+- Qui développe candle-vllm ?
+- Le projet est hébergé sur le compte GitHub d\'Eric Buehler ; Guoqing Bao a le plus de commits et il est désigné mainteneur du paquet.
+- candle-vllm fonctionne-t-il sous Windows ?
+- Les releases ne contiennent aucun paquet Windows et le README ne documente que Linux avec CUDA et macOS avec Metal. Une question d\'utilisateur sur Windows 11 sur GitHub était sans réponse lors de la dernière mise à jour de cette page.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Dates des versions et liste des paquets prêts.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Code du serveur : adresse d\'écoute, règle CORS, routes et options.
+- https://github.com/EricLBuehler/mistral.rs
+- README du moteur d\'inférence Rust cité comme alternative.
+- https://github.com/vllm-project/vllm-metal
+- Plugin vLLM communautaire pour Apple Silicon.
+- [Comparatif des outils pour exécuter et servir des LLM en local](/fr/power-local-llm/local-llm-run-serve-compared) : moteurs d\'inférence, runtimes et passerelles côte à côte.
+- candle-vllmレビュー: Candle上のRust製vLLM方式LLMサーバー
+- candle-vllm: CandleベースのRust製LLMサーバー
+- candle-vllmはRustのCandle上で作られた無料のLLMサーバーです。LinuxのCUDAとmacOSのMetalでOpenAI互換APIを提供します。導入方法と制限を解説。
+- Hugging FaceのCandleフレームワーク上にRustで書かれたサーバー
+- LinuxのCUDAとApple SiliconのMetal向けビルド済みパッケージあり。Windows向けはなし
+- OpenAI互換のチャットと埋め込みのエンドポイント、任意のWeb UI
+- 初期設定では全ネットワークインターフェースで待ち受けるため、共有ネットワークでは制限が必要
+- candle-vllmは、AIの言語モデルを自分のパソコンやサーバーで動かし、OpenAIのAPIと同じ形式で他のアプリから使えるようにするプログラムです。そのAPI向けのツールの多くは、接続先のベースURLを変えれば利用できます。Rustで書かれており、Python版vLLMのサービング設計を取り入れていますが、Pythonのコードは使っていません。
+- Hugging FaceのCandle上に構築。リポジトリはEricLBuehlerのもので、コミット数が最も多いのはGuoqing Bao（guoqingbao）
+- NVIDIA CUDA（Linux）とApple Metal（macOS）で動作。GPUが見つからない場合はCPUに切り替わる実装
+- GitHubスター数 ${st.ja('candle-vllm')}
+- 最新リリースはv0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}
+- 開発者: Eric Buehler（リポジトリ所有者でライセンスの著作権者）とGuoqing Bao（コミット数が最多でパッケージのメンテナーとして記載）
+- 規模: GitHubスター${st.ja('candle-vllm')}、フォークは100未満
+- 任意の内蔵Web UI: `--ui-server`を付けて起動。APIポートより1小さいポートで待ち受け（APIが2000なら1999）
+- マルチGPUとマルチノード: テンソル並列推論（READMEによるとGPU数は2の累乗）と、MPIを使わないTCPベースのノード間連携
+- サーバーが登録するエンドポイントは`/v1/chat/completions`、`/v1/models`、`/v1/embeddings`。旧形式の`/v1/completions`はサーバーのコードに見当たらない
+- Qwen3.5、3.6、3.8系モデルの投機的デコード: MTPとDFlash2。DFlash2はv0.9.1の後に追加されたため、ソースからのビルドが必要
+- サーバープロセスまたはRustライブラリ。LinuxはCUDA 11/12/13、Apple SiliconはMetal。CPU切り替えはコード内のみでCPU専用パッケージはなし。
+- 1行のシェルスクリプト（DEBまたはバイナリ）、CUDAかMetalを指定した`cargo install`、またはDockerビルド。
+- リリースにWindows向けパッケージはなく、READMEにもWindowsの手順はない。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}。
+- ビルド済みパッケージ（LinuxのDEBとアーカイブ、macOSのアーカイブ）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- インストールスクリプトはGPUに合ったパッケージを選びます。CUDA 12.6版はNVIDIAドライバー525.60.13以上、CUDA 13.0版（sm90以降）は580.65.06以上が必要です。NVIDIA GPUのないLinuxでは、プラットフォームを手動指定しない限り停止します。GUIインストーラーはありません。
+- **candle-vllmは初期設定で`0.0.0.0`、つまり自分のPC内だけでなくマシンの全ネットワークインターフェースで待ち受けます。** 以下はサーバーのソースコードを読んで確認した内容です。
+- 待ち受けアドレスの初期値は`0.0.0.0`、ポートは2000
+- サーバーのコードにはエンドポイントのAPIキー確認が見当たらない
+- CORS設定はあらゆるWebオリジンからのリクエストを受け付ける
+- 1台だけで使う場合は`--h 127.0.0.1`を付けて起動してください。ネットワーク越しに使う場合は、ファイアウォールか認証付きリバースプロキシの内側に置いてください。
+- CUDA、ROCmなど。Apple Siliconはコミュニティ管理のvllm-metalプラグイン経由
+- 小規模なコミュニティ（スター${st.ja('candle-vllm')}）
+- Windows向けのビルド済みパッケージがないため、Windowsでは別のサーバーを検討
+- CandleはHugging Faceの汎用Rust機械学習フレームワークで、本プロジェクトのようなAPIサーバーではありません。candle-vllmはその上に作られた別のサービングエンジンです（現在はguoqingbao管理のCandleフォークを使ってビルド）。
+- candle-vllmが設計の手本にしたPython製サービングエンジン
+- [vLLM解説](/ja/power-local-llm/vllm-explained)
+- OpenAI互換サーバー付きのRust推論エンジン。macOS・Linux・Windows対応
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM本体はPython製です。candle-vllmは独立したRust製サーバーで、連続バッチ処理やPagedAttentionなどの設計を踏襲し、vLLMの論文を参照しています。
+- candle-vllmとCandleは同じですか？
+- 違います。CandleはHugging FaceのRust機械学習フレームワークで、candle-vllmはその上に作られたLLMサーバーです。CandleのREADMEでは外部プロジェクトとして紹介されています。
+- CUDAもMetalも使えない場合、コードは警告を出してCPUに切り替わります。文書化とパッケージ配布があるのはGPU利用だけなので、ソースからビルドして速度を自分で確かめる前提になります。
+- candle-vllmはどうやってインストールしますか？
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`を実行し、`candle-vllm --m <model-id>`で起動します。実行前にスクリプトを読んでください。ソースビルドとDockerも使えます。
+- Eric BuehlerのGitHubアカウントで公開されており、コミット数が最も多くパッケージのメンテナーとして記載されているのはGuoqing Baoです。
+- candle-vllmはWindowsで動きますか？
+- リリースにWindows向けパッケージはなく、READMEが扱うのはCUDAのLinuxとMetalのmacOSだけです。GitHubに投稿されたWindows 11に関する利用者の質問は、このページの最終更新時点で未回答でした。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- サーバーのコード: 待ち受けアドレス、CORS設定、ルート、起動オプション。
+- https://github.com/EricLBuehler/mistral.rs
+- 代替候補として挙げたRust推論エンジンのREADME。
+- https://github.com/vllm-project/vllm-metal
+- コミュニティ管理のApple Silicon向けvLLMプラグイン。
+- [ローカルLLMの実行・配信ツール比較](/ja/power-local-llm/local-llm-run-serve-compared): 推論エンジン、ランタイム、ゲートウェイを横並びで比較。
+- candle-vllm评测：基于Candle的Rust版vLLM风格LLM服务器
+- candle-vllm：基于Candle的Rust大模型推理服务器
+- candle-vllm是用Rust基于Candle开发的免费大模型服务器，在Linux的CUDA和macOS的Metal上提供OpenAI兼容API。本文介绍安装方法、网络默认设置与局限。
+- 基于Hugging Face的Candle框架、用Rust编写的服务器
+- 提供Linux CUDA和Apple Silicon Metal的预编译包，没有Windows包
+- 默认监听所有网络接口，在共享网络中使用前应加以限制
+- candle-vllm是一个在自己的电脑或服务器上运行AI语言模型的程序，并以OpenAI API的请求格式供其他应用调用，许多为该API开发的工具改一下基础URL即可使用。它用Rust编写，借鉴了Python项目vLLM的服务设计，但没有沿用其Python代码。
+- 基于Hugging Face的Candle框架；仓库属于EricLBuehler，提交最多的是Guoqing Bao（guoqingbao）
+- 运行于NVIDIA CUDA（Linux）和Apple Metal（macOS）；检测不到GPU时代码会回退到CPU
+- GitHub星标数 ${st.zh('candle-vllm')}
+- 最新版本v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}
+- 开发者：Eric Buehler（仓库所有者和许可证版权人）与Guoqing Bao（提交最多，列为软件包维护者）
+- 规模：GitHub星标${st.zh('candle-vllm')}，分支不到100个
+- 可选内置Web界面：加上`--ui-server`启动，监听端口为API端口减一（API为2000时是1999）
+- 多GPU与多节点：张量并行推理（README要求GPU数量为2的幂），以及无需MPI、基于TCP的多节点协调
+- 服务器注册的接口有`/v1/chat/completions`、`/v1/models`和`/v1/embeddings`；服务器代码中没有旧式的`/v1/completions`路由
+- 针对Qwen3.5、3.6、3.8系列模型的推测解码：MTP和DFlash2。DFlash2在v0.9.1发布后加入，需要从源码编译
+- 服务器进程或Rust库。Linux上支持CUDA 11/12/13，Apple Silicon上支持Metal；代码内有CPU回退，但没有纯CPU预编译包。
+- 一行shell脚本（DEB或二进制）、带CUDA或Metal特性的`cargo install`源码编译，或Docker构建。
+- 发布页没有Windows安装包，README也没有Windows的安装说明。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}。
+- 预编译包（Linux的DEB和压缩包、macOS压缩包）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 安装脚本会根据GPU选择软件包。CUDA 12.6版本需要NVIDIA驱动525.60.13或更高，CUDA 13.0版本（sm90及以上）需要580.65.06或更高。在没有NVIDIA GPU的Linux上，除非手动指定平台，脚本会直接退出。没有图形化安装程序。
+- **candle-vllm默认监听`0.0.0.0`，也就是机器的所有网络接口，而不只是本机。** 以下几点来自对服务器源码的阅读。
+- 单机使用时请用`--h 127.0.0.1`启动；需要网络访问时，请放在防火墙或带身份验证的反向代理之后。
+- CUDA、ROCm等；Apple Silicon通过社区维护的vllm-metal插件支持
+- 社区规模较小（星标${st.zh('candle-vllm')}）
+- 没有现成的Windows安装包，Windows用户应考虑其他服务器
+- Candle是Hugging Face的通用Rust机器学习框架，并不像本项目那样提供API服务器；candle-vllm是构建在它之上的独立推理服务引擎（目前基于guoqingbao维护的Candle分支编译）。
+- candle-vllm在设计上参照的Python推理服务引擎
+- [vLLM详解](/zh/power-local-llm/vllm-explained)
+- 带OpenAI兼容服务器的Rust推理引擎，支持macOS、Linux和Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM项目本身是用Python编写的。candle-vllm是一个独立的Rust服务器，沿用了连续批处理和PagedAttention等设计，并引用了vLLM论文。
+- 不是。Candle是Hugging Face的Rust机器学习框架；candle-vllm是构建在其上的LLM服务器，Candle的README把它列为外部项目。
+- 当CUDA和Metal都不可用时，代码会给出警告并回退到CPU。项目只为GPU场景提供文档和安装包，因此需要自行从源码编译并测试速度。
+- 执行`curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`，然后用`candle-vllm --m <model-id>`启动。运行前请先阅读脚本，也可以从源码编译或使用Docker。
+- 项目托管在Eric Buehler的GitHub账户下，提交最多并被列为软件包维护者的是Guoqing Bao。
+- candle-vllm能在Windows上运行吗？
+- 发布页没有Windows安装包，README只介绍带CUDA的Linux和带Metal的macOS。GitHub上一位用户关于Windows 11的提问，在本页最后更新时仍无回复。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 服务器代码：监听地址、CORS规则、路由和命令行参数。
+- https://github.com/EricLBuehler/mistral.rs
+- 作为替代方案列出的Rust推理引擎的README。
+- https://github.com/vllm-project/vllm-metal
+- 社区维护的Apple Silicon版vLLM插件。
+- [本地LLM运行与服务工具对比](/zh/power-local-llm/local-llm-run-serve-compared)：推理引擎、运行时与网关并列对比。
+- Reseña de candle-vllm: servidor LLM estilo vLLM en Rust
+- candle-vllm: servidor LLM en Rust basado en Candle
+- candle-vllm es un servidor LLM gratuito en Rust sobre Candle, con API compatible con OpenAI para CUDA en Linux y Metal en macOS. Con sus límites.
+- Gratuito y de código abierto con licencia MIT
+- Servidor escrito en Rust sobre el framework Candle de Hugging Face
+- Paquetes listos para CUDA en Linux y Metal en Apple Silicon; sin paquete para Windows
+- Endpoints de chat y embeddings compatibles con OpenAI, interfaz web opcional
+- Por defecto escucha en todas las interfaces de red: restríngelo en una red compartida
+- Revisa primero la configuración de red
+- Puntos clave: candle-vllm
+- candle-vllm es un programa que ejecuta un modelo de lenguaje en tu propio ordenador o servidor y lo ofrece a otras aplicaciones con el formato de la API de OpenAI. Muchas herramientas creadas para esa API funcionan tras cambiar la URL base. Está escrito en Rust y toma el diseño de servicio del proye
+- Construido sobre el framework Candle de Hugging Face; el repositorio es de EricLBuehler y Guoqing Bao (guoqingbao) tiene más commits
+- Funciona con NVIDIA CUDA (Linux) y Apple Metal (macOS); si no detecta GPU, el código pasa a la CPU
+- ${st.es('candle-vllm')} estrellas en GitHub
+- Última versión v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}
+- Desarrolladores: Eric Buehler (dueño del repositorio y titular de la licencia) y Guoqing Bao (más commits, figura como mantenedor del paquete)
+- Escala: ${st.es('candle-vllm')} estrellas en GitHub y menos de 100 forks
+- Interfaz web integrada opcional: añade `--ui-server`; escucha en el puerto de la API menos uno (1999 si la API está en el 2000)
+- Multi-GPU y multinodo: inferencia con paralelismo de tensores (según el README, el número de GPU debe ser potencia de 2) y coordinación entre nodos por TCP sin MPI
+- Endpoints registrados por el servidor: `/v1/chat/completions`, `/v1/models` y `/v1/embeddings`; el código del servidor no muestra la ruta antigua `/v1/completions`
+- Decodificación especulativa para modelos Qwen3.5, 3.6 y 3.8: MTP y DFlash2. DFlash2 se añadió después de la versión v0.9.1, así que requiere compilar desde el código
+- Proceso servidor o biblioteca Rust. CUDA 11/12/13 en Linux, Metal en Apple Silicon; respaldo en CPU en el código, sin paquete solo CPU.
+- Script de shell de una línea (DEB o binario), `cargo install` desde el código con CUDA o Metal, o compilación con Docker.
+- No hay paquete para Windows en las releases y el README no documenta instalación en Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}.
+- Paquetes listos (DEB y archivos para Linux, archivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- El script elige el paquete según la GPU. Las compilaciones con CUDA 12.6 necesitan el controlador NVIDIA 525.60.13 o posterior y las de CUDA 13.0 (sm90 en adelante) el 580.65.06 o posterior. En Linux sin GPU NVIDIA el script se detiene salvo que indiques la plataforma. No hay instalador gráfico.
+- Revisa primero la configuración de red
+- **Por defecto candle-vllm escucha en `0.0.0.0`, es decir, en todas las interfaces de red del equipo y no solo en local.** Los puntos siguientes salen del código fuente del servidor.
+- La dirección de escucha por defecto es `0.0.0.0`, puerto 2000
+- El código del servidor no muestra comprobación de clave API en sus endpoints
+- La regla CORS acepta peticiones de cualquier origen web
+- Para usarlo en un solo equipo, arráncalo con `--h 127.0.0.1`. Para acceso por red, colócalo detrás de un cortafuegos o de un proxy inverso con autenticación.
+- CUDA, ROCm y otros; Apple Silicon con el plugin comunitario vllm-metal
+- Comunidad más pequeña (${st.es('candle-vllm')} estrellas)
+- No hay paquete listo para Windows; en Windows conviene mirar otro servidor
+- Candle es el framework de ML de propósito general en Rust de Hugging Face y no incluye un servidor de API como este proyecto; candle-vllm es un motor de servicio aparte construido sobre él (hoy compila contra un fork de Candle mantenido bajo guoqingbao).
+- El motor de servicio en Python cuyo diseño sigue candle-vllm
+- [vLLM explicado](/es/power-local-llm/vllm-explained)
+- Motor en Rust con servidor compatible con OpenAI; macOS, Linux y Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- ¿Existe un vLLM escrito en Rust?
+- El proyecto vLLM está escrito en Python. candle-vllm es un servidor Rust independiente que sigue su diseño, con batching continuo y PagedAttention, y cita el artículo de vLLM.
+- ¿candle-vllm es lo mismo que Candle?
+- No. Candle es el framework de machine learning en Rust de Hugging Face; candle-vllm es un servidor LLM construido sobre él, que el README de Candle menciona como proyecto externo.
+- ¿Funciona candle-vllm sin GPU?
+- El código pasa a la CPU y muestra un aviso cuando no hay CUDA ni Metal. Solo el uso con GPU está documentado y empaquetado, así que cuenta con compilar desde el código y medir la velocidad tú mismo.
+- Ejecuta `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` y arranca con `candle-vllm --m <model-id>`. Lee el script antes; las alternativas son compilar o usar Docker.
+- ¿Quién desarrolla candle-vllm?
+- Está en la cuenta de GitHub de Eric Buehler; Guoqing Bao tiene más commits y figura como mantenedor del paquete.
+- ¿candle-vllm funciona en Windows?
+- Las releases no incluyen paquete para Windows y el README solo documenta Linux con CUDA y macOS con Metal. Una pregunta de un usuario sobre Windows 11 en GitHub seguía sin respuesta en la última actualización de esta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Fechas de las versiones y lista de paquetes listos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código del servidor: dirección de escucha, regla CORS, rutas y opciones.
+- https://github.com/EricLBuehler/mistral.rs
+- README del motor de inferencia en Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitario de vLLM para Apple Silicon.
+- [Comparativa de herramientas para ejecutar y servir LLM en local](/es/power-local-llm/local-llm-run-serve-compared): motores de inferencia, runtimes y pasarelas.
+- Análise do candle-vllm: servidor LLM estilo vLLM em Rust
+- candle-vllm: servidor LLM em Rust baseado no Candle
+- candle-vllm é um servidor LLM gratuito em Rust sobre o Candle, com API compatível com a OpenAI para CUDA no Linux e Metal no macOS. Veja os limites.
+- Gratuito e de código aberto sob a licença MIT
+- Servidor escrito em Rust sobre o framework Candle da Hugging Face
+- Pacotes prontos para CUDA no Linux e Metal no Apple Silicon; sem pacote para Windows
+- Endpoints de chat e embeddings compatíveis com a OpenAI, interface web opcional
+- Por padrão escuta em todas as interfaces de rede: restrinja em redes compartilhadas
+- Confira primeiro os padrões de rede
+- Pontos principais: candle-vllm
+- O candle-vllm é um programa que executa um modelo de linguagem no seu próprio computador ou servidor e o oferece a outros aplicativos no formato da API da OpenAI. Muitas ferramentas feitas para essa API funcionam depois de trocar a URL base. Ele é escrito em Rust e adota o desenho de serviço do proj
+- Construído sobre o framework Candle da Hugging Face; o repositório é de EricLBuehler e Guoqing Bao (guoqingbao) tem mais commits
+- Roda em NVIDIA CUDA (Linux) e Apple Metal (macOS); sem GPU detectada, o código passa para a CPU
+- ${st.pt('candle-vllm')} estrelas no GitHub
+- Versão mais recente v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}
+- Desenvolvedores: Eric Buehler (dono do repositório e titular da licença) e Guoqing Bao (mais commits, listado como mantenedor do pacote)
+- Escala: ${st.pt('candle-vllm')} estrelas no GitHub e menos de 100 forks
+- Interface web integrada opcional: adicione `--ui-server`; ela usa a porta da API menos um (1999 quando a API está na 2000)
+- Multi-GPU e multinó: inferência com paralelismo de tensores (segundo o README, o número de GPUs deve ser potência de 2) e coordenação entre nós por TCP sem MPI
+- Endpoints registrados pelo servidor: `/v1/chat/completions`, `/v1/models` e `/v1/embeddings`; o código do servidor não mostra a rota antiga `/v1/completions`
+- Decodificação especulativa para modelos Qwen3.5, 3.6 e 3.8: MTP e DFlash2. O DFlash2 entrou depois da versão v0.9.1, então exige compilar a partir do código
+- Processo servidor ou biblioteca Rust. CUDA 11/12/13 no Linux, Metal no Apple Silicon; alternativa em CPU no código, sem pacote só para CPU.
+- Script de shell em uma linha (DEB ou binário), `cargo install` a partir do código com CUDA ou Metal, ou build com Docker.
+- Não há pacote para Windows nas releases e o README não documenta instalação no Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}.
+- Pacotes prontos (DEB e arquivos para Linux, arquivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- O script escolhe o pacote conforme a GPU. Builds com CUDA 12.6 precisam do driver NVIDIA 525.60.13 ou mais novo, e builds com CUDA 13.0 (sm90 em diante) do 580.65.06 ou mais novo. No Linux sem GPU NVIDIA o script para, a menos que você informe a plataforma. Não há instalador gráfico.
+- Confira primeiro os padrões de rede
+- **Por padrão, o candle-vllm escuta em `0.0.0.0`, ou seja, em todas as interfaces de rede da máquina e não apenas localmente.** Os pontos abaixo vêm do código-fonte do servidor.
+- O endereço de escuta padrão é `0.0.0.0`, porta 2000
+- O código do servidor não mostra verificação de chave de API nos endpoints
+- A regra de CORS aceita requisições de qualquer origem web
+- Para uso em uma só máquina, inicie com `--h 127.0.0.1`. Para acesso pela rede, coloque atrás de um firewall ou de um proxy reverso com autenticação.
+- CUDA, ROCm e outros; Apple Silicon pelo plugin comunitário vllm-metal
+- Comunidade menor (${st.pt('candle-vllm')} estrelas)
+- Não há pacote pronto para Windows; nesse sistema vale procurar outro servidor
+- O Candle é o framework de ML de uso geral em Rust da Hugging Face e não traz um servidor de API como este projeto; o candle-vllm é um motor de serviço separado construído sobre ele (hoje compila contra um fork do Candle mantido sob guoqingbao).
+- O motor de serviço em Python cujo desenho o candle-vllm segue
+- [vLLM explicado](/pt/power-local-llm/vllm-explained)
+- Motor em Rust com servidor compatível com a OpenAI; macOS, Linux e Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe um vLLM escrito em Rust?
+- O projeto vLLM em si é em Python. O candle-vllm é um servidor Rust independente que segue o mesmo desenho, com batching contínuo e PagedAttention, e cita o artigo do vLLM.
+- candle-vllm é a mesma coisa que Candle?
+- Não. O Candle é o framework de machine learning em Rust da Hugging Face; o candle-vllm é um servidor LLM construído sobre ele, citado no README do Candle como projeto externo.
+- O candle-vllm roda sem GPU?
+- O código passa para a CPU e emite um aviso quando não há CUDA nem Metal. Só o uso com GPU é documentado e empacotado, então conte em compilar a partir do código e medir a velocidade você mesmo.
+- Execute `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` e inicie com `candle-vllm --m <model-id>`. Leia o script antes; as alternativas são compilar ou usar Docker.
+- Quem desenvolve o candle-vllm?
+- O projeto fica na conta de Eric Buehler no GitHub; Guoqing Bao tem mais commits e é listado como mantenedor do pacote.
+- O candle-vllm roda no Windows?
+- As releases não trazem pacote para Windows e o README documenta apenas Linux com CUDA e macOS com Metal. Uma pergunta de usuário sobre Windows 11 no GitHub estava sem resposta na última atualização desta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Datas das versões e lista de pacotes prontos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código do servidor: endereço de escuta, regra de CORS, rotas e opções.
+- https://github.com/EricLBuehler/mistral.rs
+- README do motor de inferência em Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitário do vLLM para Apple Silicon.
+- [Comparativo de ferramentas para executar e servir LLMs localmente](/pt/power-local-llm/local-llm-run-serve-compared): motores de inferência, runtimes e gateways.
+- مراجعة candle-vllm: خادم LLM بلغة Rust على نمط vLLM
+- candle-vllm: خادم LLM بلغة Rust مبني على Candle
+- candle-vllm خادم LLM مجاني بلغة Rust مبني على Candle، بواجهة متوافقة مع OpenAI على CUDA في Linux وMetal في macOS. مع طريقة التثبيت والقيود.
+- مجاني ومفتوح المصدر برخصة MIT
+- خادم مكتوب بلغة Rust على إطار Candle من Hugging Face
+- حزم جاهزة لـ CUDA على Linux وMetal على Apple Silicon، ولا توجد حزمة لنظام Windows
+- نقاط وصول للمحادثة والتضمينات متوافقة مع OpenAI وواجهة ويب اختيارية
+- يستمع افتراضيًا على جميع واجهات الشبكة، لذا قيّده قبل استخدامه في شبكة مشتركة
+- راجع إعدادات الشبكة الافتراضية أولًا
+- النقاط الرئيسية: candle-vllm
+- candle-vllm برنامج يشغّل نموذج ذكاء اصطناعي لغويًا على حاسوبك أو خادمك ويتيحه للتطبيقات الأخرى بصيغة طلبات واجهة OpenAI نفسها، فتعمل معه أدوات كثيرة بعد تغيير العنوان الأساسي. وهو مكتوب بلغة Rust ويأخذ تصميم الخدمة من مشروع vLLM المكتوب بلغة Python دون إعادة استخدام شيفرته.
+- مبني على إطار Candle من Hugging Face؛ المستودع تابع لـ EricLBuehler وصاحب أكبر عدد من التعديلات هو Guoqing Bao ‏(guoqingbao)
+- يعمل على NVIDIA CUDA ‏(Linux) وApple Metal ‏(macOS)؛ وإذا لم يجد معالج رسوميات ينتقل إلى المعالج المركزي
+- ${st.ar('candle-vllm')} نجمة على GitHub
+- أحدث إصدار v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}
+- المطورون: Eric Buehler (مالك المستودع وصاحب حقوق الرخصة) وGuoqing Bao (أكثر التعديلات، ومذكور بصفته مشرف الحزمة)
+- الحجم: ${st.ar('candle-vllm')} نجمة على GitHub وأقل من 100 تفرّع
+- واجهة ويب مدمجة اختيارية: أضف `--ui-server`، وتعمل على منفذ الواجهة البرمجية ناقص واحد (1999 حين تكون الواجهة على 2000)
+- تعدد معالجات الرسوميات والعقد: استدلال متوازي للموترات (عدد المعالجات يجب أن يكون من قوى العدد 2 بحسب README) وتنسيق بين العقد عبر TCP دون MPI
+- نقاط الوصول التي يسجلها الخادم: `/v1/chat/completions` و`/v1/models` و`/v1/embeddings`؛ ولا يظهر في شيفرة الخادم المسار القديم `/v1/completions`
+- فك ترميز تخميني لنماذج Qwen3.5 و3.6 و3.8: ‏MTP وDFlash2. أضيف DFlash2 بعد الإصدار v0.9.1، لذا يتطلب البناء من المصدر
+- عملية خادم أو مكتبة Rust. ‏CUDA 11/12/13 على Linux وMetal على Apple Silicon؛ الانتقال للمعالج المركزي موجود في الشيفرة دون حزمة خاصة به.
+- سكربت shell من سطر واحد (DEB أو ملف ثنائي)، أو `cargo install` من المصدر مع CUDA أو Metal، أو بناء Docker.
+- لا توجد حزمة Windows ضمن الإصدارات، ولا يصف README طريقة إعداد على Windows.
+- v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}.
+- حزم جاهزة (DEB وأرشيفات Linux، وأرشيف macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- يختار سكربت التثبيت الحزمة حسب معالج الرسوميات. تتطلب نسخ CUDA 12.6 تعريف NVIDIA ‏525.60.13 أو أحدث، ونسخ CUDA 13.0 ‏(sm90 فما فوق) تعريف 580.65.06 أو أحدث. على Linux دون معالج NVIDIA يتوقف السكربت ما لم تحدد المنصة يدويًا. لا يوجد مثبّت رسومي.
+- راجع إعدادات الشبكة الافتراضية أولًا
+- **يستمع candle-vllm افتراضيًا على `0.0.0.0`، أي على جميع واجهات الشبكة في الجهاز لا على جهازك وحده.** النقاط التالية مستخلصة من قراءة شيفرة الخادم.
+- عنوان الاستماع الافتراضي `0.0.0.0` والمنفذ 2000
+- لا تُظهر شيفرة الخادم أي تحقق من مفتاح API على نقاط الوصول
+- تقبل قاعدة CORS الطلبات من أي مصدر ويب
+- للاستخدام على جهاز واحد شغّله بالخيار `--h 127.0.0.1`. وللوصول عبر الشبكة ضعه خلف جدار ناري أو وكيل عكسي يتحقق من الهوية.
+- CUDA وROCm وغيرها؛ وApple Silicon عبر إضافة vllm-metal التي يصونها المجتمع
+- مجتمع أصغر (${st.ar('candle-vllm')} نجمة)
+- لا توجد حزمة جاهزة لنظام Windows، لذا ينبغي لمستخدميه النظر في خادم آخر
+- Candle إطار تعلم آلي عام بلغة Rust من Hugging Face ولا يقدم خادم واجهة برمجية كهذا المشروع؛ أما candle-vllm فمحرك خدمة منفصل مبني عليه (ويُبنى حاليًا على تفرّع من Candle تحت حساب guoqingbao).
+- محرك الخدمة بلغة Python الذي يتبع candle-vllm تصميمه
+- [شرح vLLM](/ar/power-local-llm/vllm-explained)
+- محرك استدلال بلغة Rust بخادم متوافق مع OpenAI لأنظمة macOS وLinux وWindows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- هل يوجد vLLM مكتوب بلغة Rust؟
+- مشروع vLLM نفسه مكتوب بلغة Python. أما candle-vllm فخادم Rust مستقل يتبع تصميمه بالتجميع المستمر وPagedAttention ويستشهد بورقة vLLM البحثية.
+- هل candle-vllm هو نفسه Candle؟
+- لا. Candle إطار التعلم الآلي بلغة Rust من Hugging Face، وcandle-vllm خادم LLM مبني فوقه، ويذكره README الخاص بـ Candle كمشروع خارجي.
+- هل يعمل candle-vllm دون معالج رسوميات؟
+- تنتقل الشيفرة إلى المعالج المركزي مع تحذير عند غياب CUDA وMetal. لكن التوثيق والحزم تخص معالجات الرسوميات فقط، فتوقع البناء من المصدر واختبر السرعة بنفسك.
+- نفّذ `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` ثم شغّله بالأمر `candle-vllm --m <model-id>`. اقرأ السكربت قبل تنفيذه؛ والبديلان هما البناء من المصدر أو Docker.
+- المشروع في حساب Eric Buehler على GitHub، وصاحب أكبر عدد من التعديلات والمذكور بصفته مشرف الحزمة هو Guoqing Bao.
+- هل يعمل candle-vllm على Windows؟
+- لا تتضمن الإصدارات حزمة Windows، ولا يوثّق README سوى Linux مع CUDA وmacOS مع Metal. وكان سؤال أحد المستخدمين عن Windows 11 على GitHub بلا رد عند آخر تحديث لهذه الصفحة.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- تواريخ الإصدارات وقائمة الحزم الجاهزة.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- شيفرة الخادم: عنوان الاستماع وقاعدة CORS والمسارات وخيارات التشغيل.
+- https://github.com/EricLBuehler/mistral.rs
+- ملف README لمحرك الاستدلال بلغة Rust المذكور كبديل.
+- https://github.com/vllm-project/vllm-metal
+- إضافة vLLM لأجهزة Apple Silicon يصونها المجتمع.
+- [مقارنة أدوات تشغيل وخدمة النماذج اللغوية محليًا](/ar/power-local-llm/local-llm-run-serve-compared): محركات الاستدلال وبيئات التشغيل والبوابات.
+- candle-vllm 리뷰: Candle 기반 Rust vLLM 방식 LLM 서버
+- candle-vllm: Candle 기반 Rust vLLM 서버
+- candle-vllm은 Rust의 Candle 위에 만든 무료 LLM 서버로, Linux의 CUDA와 macOS의 Metal에서 OpenAI 호환 API를 제공합니다. 설치 방법과 한계를 정리했습니다.
+- Hugging Face Candle 프레임워크 위에 Rust로 작성한 서버
+- Linux CUDA와 Apple Silicon Metal용 사전 빌드 패키지 제공, Windows 패키지는 없음
+- OpenAI 호환 채팅 및 임베딩 엔드포인트, 선택형 웹 UI
+- 기본적으로 모든 네트워크 인터페이스에서 대기하므로 공유망에서는 먼저 제한 필요
+- candle-vllm은 AI 언어 모델을 내 컴퓨터나 서버에서 실행하고 OpenAI API와 같은 요청 형식으로 다른 앱에서 쓸 수 있게 해 주는 프로그램입니다. 해당 API용 도구 상당수는 기본 URL만 바꾸면 사용할 수 있습니다. Rust로 작성되었고 Python 프로젝트 vLLM의 서빙 설계를 따르지만 Python 코드는 쓰지 않습니다.
+- Hugging Face Candle 위에 구축. 저장소는 EricLBuehler 소유이며 커밋이 가장 많은 사람은 Guoqing Bao(guoqingbao)
+- NVIDIA CUDA(Linux)와 Apple Metal(macOS)에서 동작. GPU를 찾지 못하면 코드가 CPU로 전환
+- GitHub 스타 ${st.ko('candle-vllm')}
+- 최신 릴리스 v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}
+- 개발자: Eric Buehler(저장소 소유자이자 라이선스 저작권자)와 Guoqing Bao(커밋 최다, 패키지 관리자로 표기)
+- 규모: GitHub 스타 ${st.ko('candle-vllm')}, 포크 100개 미만
+- 선택형 내장 웹 UI: `--ui-server`를 추가하면 API 포트에서 1을 뺀 포트에서 대기(API가 2000이면 1999)
+- 멀티 GPU와 멀티 노드: 텐서 병렬 추론(README에 따르면 GPU 수는 2의 거듭제곱)과 MPI 없는 TCP 기반 노드 간 연동
+- 서버가 등록하는 엔드포인트는 `/v1/chat/completions`, `/v1/models`, `/v1/embeddings`이며, 서버 코드에는 구형 `/v1/completions` 경로가 없음
+- Qwen3.5, 3.6, 3.8 계열 모델용 추측 디코딩: MTP와 DFlash2. DFlash2는 v0.9.1 이후 추가되어 소스 빌드가 필요
+- 서버 프로세스 또는 Rust 라이브러리. Linux는 CUDA 11/12/13, Apple Silicon은 Metal. CPU 전환은 코드에만 있고 CPU 전용 패키지는 없음.
+- 한 줄 셸 스크립트(DEB 또는 바이너리), CUDA나 Metal 기능을 지정한 `cargo install` 소스 빌드, 또는 Docker 빌드.
+- 릴리스에 Windows 패키지가 없고 README에도 Windows 설치 안내가 없음.
+- v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}.
+- 사전 빌드 패키지(Linux DEB 및 압축 파일, macOS 압축 파일)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 설치 스크립트가 GPU에 맞는 패키지를 고릅니다. CUDA 12.6 빌드는 NVIDIA 드라이버 525.60.13 이상, CUDA 13.0 빌드(sm90 이상)는 580.65.06 이상이 필요합니다. NVIDIA GPU가 없는 Linux에서는 플랫폼을 직접 지정하지 않으면 스크립트가 중단됩니다. 그래픽 설치 프로그램은 없습니다.
+- **candle-vllm은 기본적으로 `0.0.0.0`, 즉 내 컴퓨터뿐 아니라 기기의 모든 네트워크 인터페이스에서 대기합니다.** 아래 내용은 서버 소스 코드를 읽고 확인한 것입니다.
+- 기본 바인드 주소는 `0.0.0.0`, 포트는 2000
+- 서버 코드에는 엔드포인트의 API 키 확인 절차가 없음
+- 한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하세요. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두세요.
+- CUDA, ROCm 등. Apple Silicon은 커뮤니티가 관리하는 vllm-metal 플러그인으로 지원
+- 작은 커뮤니티(스타 ${st.ko('candle-vllm')})
+- 바로 쓸 수 있는 Windows 패키지가 없으므로 Windows 사용자는 다른 서버를 검토
+- Candle은 Hugging Face의 범용 Rust 머신러닝 프레임워크로, 이 프로젝트 같은 API 서버를 제공하지 않습니다. candle-vllm은 그 위에 만든 별도의 서빙 엔진입니다(현재 guoqingbao가 관리하는 Candle 포크로 빌드).
+- candle-vllm이 설계를 따르는 Python 서빙 엔진
+- [vLLM 설명](/ko/power-local-llm/vllm-explained)
+- OpenAI 호환 서버를 갖춘 Rust 추론 엔진. macOS, Linux, Windows 지원
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM 프로젝트 자체는 Python입니다. candle-vllm은 연속 배치와 PagedAttention 등 그 설계를 따르는 독립적인 Rust 서버이며 vLLM 논문을 인용합니다.
+- candle-vllm은 Candle과 같은 것인가요?
+- 아닙니다. Candle은 Hugging Face의 Rust 머신러닝 프레임워크이고, candle-vllm은 그 위에 만든 LLM 서버입니다. Candle README에서는 외부 프로젝트로 소개합니다.
+- GPU 없이 candle-vllm을 실행할 수 있나요?
+- CUDA와 Metal이 모두 없으면 코드가 경고를 남기고 CPU로 전환합니다. 문서와 패키지는 GPU 사용만 다루므로 소스 빌드 후 속도를 직접 확인해야 합니다.
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`를 실행한 뒤 `candle-vllm --m <model-id>`로 시작합니다. 실행 전에 스크립트를 읽어 보세요. 소스 빌드와 Docker도 가능합니다.
+- Eric Buehler의 GitHub 계정에 있으며, 커밋이 가장 많고 패키지 관리자로 표기된 사람은 Guoqing Bao입니다.
+- candle-vllm은 Windows에서 실행되나요?
+- 릴리스에 Windows 패키지가 없고 README는 CUDA를 쓰는 Linux와 Metal을 쓰는 macOS만 안내합니다. GitHub에 올라온 Windows 11 관련 사용자 질문은 이 페이지의 최종 업데이트 시점에 답변이 없었습니다.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 서버 코드: 바인드 주소, CORS 규칙, 경로, 명령줄 옵션.
+- https://github.com/EricLBuehler/mistral.rs
+- 대안으로 소개한 Rust 추론 엔진의 README.
+- https://github.com/vllm-project/vllm-metal
+- 커뮤니티가 관리하는 Apple Silicon용 vLLM 플러그인.
+- [로컬 LLM 실행 및 서빙 도구 비교](/ko/power-local-llm/local-llm-run-serve-compared): 추론 엔진, 런타임, 게이트웨이를 나란히 비교.
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- candle-vllm Review: vLLM-Style LLM Server in Rust, on Candle
+- candle-vllm Review: vLLM-Style Rust Server on Candle
+- candle-vllm is a free Rust LLM server built on Candle, with an OpenAI-compatible API for CUDA on Linux and Metal on macOS. Setup, limits and alternatives.
+- Free and open source under the MIT license
+- Server written in Rust on Hugging Face\'s Candle framework
+- Prebuilt packages for CUDA on Linux and Metal on Apple Silicon; no Windows package
+- OpenAI-compatible chat and embeddings endpoints, optional web UI
+- Binds to all network interfaces by default, so restrict it before use on a shared network
+- Check the Network Defaults First
+- candle-vllm is a program that runs an AI language model on your own computer or server and lets other apps talk to it in the same request format as OpenAI\'s API, so many tools built for that API can use it after a base-URL change. It is written in Rust and borrows the serving design of the Python p
+- Built on Hugging Face\'s Candle framework; the repository sits under EricLBuehler, and Guoqing Bao (guoqingbao) has the most commits
+- Runs on NVIDIA CUDA (Linux) and Apple Metal (macOS); the code falls back to CPU when it finds no GPU
+- ${st.en('candle-vllm')} GitHub stars
+- Latest release v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}
+- **candle-vllm is a free, open-source LLM inference and serving engine written entirely in Rust, built on top of Hugging Face\'s Candle machine learning framework, rather than on Python.** Its source is on GitHub in EricLBuehler\'s account.
+- Developers: Eric Buehler (repository owner and license holder) and Guoqing Bao (most commits, listed as package maintainer)
+- Scale: ${st.en('candle-vllm')} GitHub stars and under 100 forks
+- Optional built-in web UI: add `--ui-server`; it listens on the API port minus one (1999 when the API is on 2000)
+- Multi-GPU and multi-node: tensor-parallel inference (the number of GPUs must be a power of 2, per the README) and TCP-based multi-node coordination without MPI
+- Endpoints registered by the server: `/v1/chat/completions`, `/v1/models` and `/v1/embeddings`; the server code shows no legacy `/v1/completions` route
+- Speculative decoding for Qwen3.5, 3.6 and 3.8 models: MTP and DFlash2. DFlash2 was added after release v0.9.1, so it needs a source build
+- Server process or Rust library. CUDA 11/12/13 on Linux, Metal on Apple Silicon; CPU fallback in the code, with no prebuilt CPU-only package.
+- One-line shell script (DEB or binary), `cargo install` from source with CUDA or Metal features, or a Docker build.
+- No Windows package in the releases, and the README documents no Windows setup.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}.
+- Prebuilt packages (Linux DEB and archives, macOS archive)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- The install script picks the package from your GPU. CUDA 12.6 builds need NVIDIA driver 525.60.13 or newer; CUDA 13.0 builds (sm90 and newer) need 580.65.06 or newer. On Linux without an NVIDIA GPU the script stops unless you set a platform by hand. There is no graphical installer.
+- Check the Network Defaults First
+- **By default candle-vllm listens on `0.0.0.0`, which means every network interface of the machine, not only your own computer.** The points below come from reading the server source code.
+- The bind address defaults to `0.0.0.0` on port 2000
+- The server code shows no API-key check on its endpoints
+- Its CORS rule accepts requests from any web origin
+- For single-machine use, start it with `--h 127.0.0.1`. For network access, put it behind a firewall or an authenticating reverse proxy.
+- CUDA, ROCm and others; Apple Silicon through the community-maintained vllm-metal plugin
+- Smaller community (${st.en('candle-vllm')} stars)
+- No ready-made Windows package, so Windows users should look at another server
+- Candle is Hugging Face\'s general-purpose Rust ML framework and ships no API server of its own in the way this project does; candle-vllm is a separate serving engine built on it (it currently builds against a fork of Candle maintained under guoqingbao).
+- The Python serving engine whose design candle-vllm follows
+- [vLLM Explained](/power-local-llm/vllm-explained)
+- Rust inference engine with OpenAI-compatible server; installers for macOS, Linux and Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Is there a vLLM written in Rust?
+- The vLLM project itself is Python. candle-vllm is an independent Rust server that follows its design, with continuous batching and PagedAttention, and cites the vLLM paper.
+- Is candle-vllm the same as Candle?
+- No. Candle is the Rust machine learning framework from Hugging Face; candle-vllm is an LLM server built on top of it, and the Candle README lists it as an external project.
+- Can candle-vllm run without a GPU?
+- The code falls back to the CPU and logs a warning when neither CUDA nor Metal is available. The project documents and packages GPU use only, so expect to build from source and test speed yourself.
+- Run `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, then start it with `candle-vllm --m <model-id>`. Read the script before piping it to a shell; source and Docker builds are the alternatives.
+- Who develops candle-vllm?
+- It lives in Eric Buehler\'s GitHub account, and Guoqing Bao has contributed the most commits and is named as package maintainer.
+- Does candle-vllm run on Windows?
+- There is no Windows package in the releases and the README documents only Linux with CUDA and macOS with Metal. A user question about Windows 11 on GitHub had no answer when this page was last updated.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release dates and the list of prebuilt packages.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Server code: bind address, CORS rule, routes and command-line flags.
+- https://github.com/EricLBuehler/mistral.rs
+- README of the Rust inference engine listed as an alternative.
+- https://github.com/vllm-project/vllm-metal
+- Community-maintained vLLM plugin for Apple Silicon.
+- [Local LLM run and serve tools compared](/power-local-llm/local-llm-run-serve-compared): inference engines, runtimes and gateways side by side.
+- candle-vllm-Rezension: LLM-Server im vLLM-Stil in Rust
+- candle-vllm-Test: LLM-Server in Rust auf Candle-Basis
+- candle-vllm ist ein kostenloser LLM-Server in Rust auf Candle-Basis mit OpenAI-kompatibler API für CUDA unter Linux und Metal unter macOS. Mit Grenzen.
+- Kostenlos und quelloffen unter der MIT-Lizenz
+- In Rust geschriebener Server auf Hugging Faces Candle-Framework
+- Fertige Pakete für CUDA unter Linux und Metal auf Apple Silicon; kein Windows-Paket
+- OpenAI-kompatible Endpunkte für Chat und Embeddings, optionale Weboberfläche
+- Lauscht standardmäßig auf allen Netzwerkschnittstellen, im geteilten Netz also vorher absichern
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- Zusammenfassung: candle-vllm
+- candle-vllm ist ein Programm, das ein KI-Sprachmodell auf dem eigenen Computer oder Server ausführt und anderen Apps im Anfrageformat der OpenAI-API zur Verfügung stellt. Viele dafür gebaute Tools lassen sich nach Änderung der Basis-URL nutzen. Es ist in Rust geschrieben und übernimmt das Serving-De
+- Aufgebaut auf Hugging Faces Candle-Framework; das Repository gehört zu EricLBuehler, die meisten Commits stammen von Guoqing Bao (guoqingbao)
+- Läuft auf NVIDIA CUDA (Linux) und Apple Metal (macOS); findet der Code keine GPU, weicht er auf die CPU aus
+- ${st.de('candle-vllm')} GitHub-Stars
+- Neuestes Release v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}
+- **candle-vllm ist eine kostenlose, quelloffene LLM-Inferenz- und Serving-Engine, die vollständig in Rust geschrieben ist und auf Hugging Faces Candle-Machine-Learning-Framework aufbaut – nicht auf Python.** Der Quellcode liegt auf GitHub im Konto von EricLBuehler.
+- Entwickler: Eric Buehler (Inhaber des Repositorys und Lizenzgeber) und Guoqing Bao (die meisten Commits, als Paket-Maintainer genannt)
+- Umfang: ${st.de('candle-vllm')} GitHub-Stars und unter 100 Forks
+- Optionale integrierte Weboberfläche: mit `--ui-server`; sie nutzt den API-Port minus eins (1999, wenn die API auf 2000 läuft)
+- Multi-GPU und Multi-Node: tensor-parallele Inferenz (laut README muss die GPU-Anzahl eine Zweierpotenz sein) und TCP-basierte Koordination mehrerer Rechner ohne MPI
+- Vom Server registrierte Endpunkte: `/v1/chat/completions`, `/v1/models` und `/v1/embeddings`; eine ältere Route `/v1/completions` ist im Servercode nicht zu finden
+- Spekulatives Decoding für Qwen3.5-, 3.6- und 3.8-Modelle: MTP und DFlash2. DFlash2 kam nach Release v0.9.1 hinzu und erfordert daher einen Quellbau
+- Server-Prozess oder Rust-Bibliothek. CUDA 11/12/13 unter Linux, Metal auf Apple Silicon; CPU-Fallback im Code, aber kein fertiges CPU-Paket.
+- Ein-Zeilen-Shell-Skript (DEB oder Binärdatei), `cargo install` aus dem Quellcode mit CUDA- oder Metal-Features oder ein Docker-Build.
+- Kein Windows-Paket in den Releases, und die README beschreibt keine Windows-Einrichtung.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}.
+- Fertige Pakete (Linux-DEB und Archive, macOS-Archiv)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Das Installationsskript wählt das Paket passend zur GPU. Builds mit CUDA 12.6 brauchen den NVIDIA-Treiber 525.60.13 oder neuer, Builds mit CUDA 13.0 (ab sm90) 580.65.06 oder neuer. Unter Linux ohne NVIDIA-GPU bricht das Skript ab, sofern Sie keine Plattform manuell setzen. Einen grafischen Installer
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- **Standardmäßig lauscht candle-vllm auf `0.0.0.0`, also auf allen Netzwerkschnittstellen des Rechners und nicht nur lokal.** Die folgenden Punkte stammen aus dem Quellcode des Servers.
+- Die Bind-Adresse ist standardmäßig `0.0.0.0`, Port 2000
+- Im Servercode ist keine API-Key-Prüfung für die Endpunkte zu finden
+- Die CORS-Regel akzeptiert Anfragen von jeder Web-Herkunft
+- Für die Nutzung auf nur einem Rechner starten Sie den Server mit `--h 127.0.0.1`. Für den Netzwerkzugriff gehört er hinter eine Firewall oder einen Reverse-Proxy mit Authentifizierung.
+- CUDA, ROCm und weitere; Apple Silicon über das von der Community gepflegte Plugin vllm-metal
+- Kleinere Community (${st.de('candle-vllm')} Stars)
+- Kein fertiges Windows-Paket; Windows-Nutzer sollten einen anderen Server prüfen
+- Candle ist Hugging Faces universelles Rust-ML-Framework und bringt keinen API-Server wie dieses Projekt mit; candle-vllm ist eine eigene Serving-Engine darauf (derzeit auf Basis eines unter guoqingbao gepflegten Forks von Candle).
+- Die Python-Serving-Engine, an deren Design sich candle-vllm orientiert
+- [vLLM erklärt](/de/power-local-llm/vllm-explained)
+- Rust-Engine mit OpenAI-kompatiblem Server; Installer für macOS, Linux, Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Gibt es ein in Rust geschriebenes vLLM?
+- Das vLLM-Projekt selbst ist in Python geschrieben. candle-vllm ist ein unabhängiger Rust-Server, der dessen Design mit Continuous Batching und PagedAttention folgt und das vLLM-Paper zitiert.
+- Ist candle-vllm dasselbe wie Candle?
+- Nein. Candle ist das Rust-Framework für Machine Learning von Hugging Face; candle-vllm ist ein darauf aufbauender LLM-Server, den die Candle-README als externes Projekt aufführt.
+- Läuft candle-vllm ohne GPU?
+- Der Code weicht auf die CPU aus und gibt eine Warnung aus, wenn weder CUDA noch Metal verfügbar ist. Dokumentiert und paketiert ist nur der GPU-Betrieb; rechnen Sie also mit einem Quellbau und testen Sie die Geschwindigkeit selbst.
+- Führen Sie `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` aus und starten Sie mit `candle-vllm --m <model-id>`. Lesen Sie das Skript vorher; Alternativen sind Quellbau und Docker.
+- Wer entwickelt candle-vllm?
+- Das Projekt liegt im GitHub-Konto von Eric Buehler; die meisten Commits stammen von Guoqing Bao, der auch als Paket-Maintainer genannt ist.
+- Läuft candle-vllm unter Windows?
+- In den Releases gibt es kein Windows-Paket, und die README beschreibt nur Linux mit CUDA und macOS mit Metal. Eine Nutzerfrage zu Windows 11 auf GitHub war beim letzten Update dieser Seite unbeantwortet.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release-Daten und Liste der fertigen Pakete.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Servercode: Bind-Adresse, CORS-Regel, Routen und Kommandozeilenoptionen.
+- https://github.com/EricLBuehler/mistral.rs
+- README der als Alternative genannten Rust-Inferenz-Engine.
+- https://github.com/vllm-project/vllm-metal
+- Von der Community gepflegtes vLLM-Plugin für Apple Silicon.
+- [Tools zum Ausführen und Bereitstellen lokaler LLMs im Vergleich](/de/power-local-llm/local-llm-run-serve-compared): Inferenz-Engines, Laufzeiten und Gateways nebeneinander.
+- candle-vllm : serveur LLM en Rust de style vLLM, sur Candle
+- candle-vllm : test du serveur vLLM en Rust sur Candle
+- candle-vllm est un serveur LLM gratuit écrit en Rust sur Candle, avec une API compatible OpenAI pour CUDA sous Linux et Metal sur macOS. Limites incluses.
+- Gratuit et open source sous licence MIT
+- Serveur écrit en Rust sur le framework Candle de Hugging Face
+- Paquets prêts pour CUDA sous Linux et Metal sur Apple Silicon ; aucun paquet Windows
+- Points d\'accès de chat et d\'embeddings compatibles OpenAI, interface web en option
+- Écoute par défaut sur toutes les interfaces réseau : à restreindre sur un réseau partagé
+- Vérifiez d\'abord les réglages réseau
+- Points clés : candle-vllm
+- candle-vllm est un programme qui exécute un modèle de langage sur votre ordinateur ou votre serveur et le met à disposition d\'autres applications au format de l\'API OpenAI. Beaucoup d\'outils conçus pour cette API fonctionnent après un changement d\'URL de base. Écrit en Rust, il reprend la concep
+- Construit sur le framework Candle de Hugging Face ; le dépôt est celui d\'EricLBuehler et Guoqing Bao (guoqingbao) a le plus de commits
+- Fonctionne sur NVIDIA CUDA (Linux) et Apple Metal (macOS) ; sans GPU détecté, le code bascule sur le CPU
+- ${st.fr('candle-vllm')} étoiles GitHub
+- Dernière version v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}
+- **candle-vllm est un moteur d\'inférence et de serving LLM gratuit et open source, écrit entièrement en Rust, construit sur le framework de machine learning Candle de Hugging Face plutôt qu\'en Python.** Son code source est sur GitHub, dans le compte d\'EricLBuehler.
+- Développeurs : Eric Buehler (propriétaire du dépôt et titulaire de la licence) et Guoqing Bao (le plus de commits, désigné mainteneur du paquet)
+- Échelle : ${st.fr('candle-vllm')} étoiles GitHub et moins de 100 forks
+- Interface web intégrée en option : ajoutez `--ui-server` ; elle écoute sur le port de l\'API moins un (1999 si l\'API est sur 2000)
+- Multi-GPU et multi-nœud : inférence en parallélisme de tenseurs (le nombre de GPU doit être une puissance de 2 selon le README) et coordination multi-nœud par TCP sans MPI
+- Points d\'accès enregistrés par le serveur : `/v1/chat/completions`, `/v1/models` et `/v1/embeddings` ; le code du serveur ne montre pas d\'ancienne route `/v1/completions`
+- Décodage spéculatif pour les modèles Qwen3.5, 3.6 et 3.8 : MTP et DFlash2. DFlash2 a été ajouté après la version v0.9.1 et demande donc une compilation depuis les sources
+- Processus serveur ou bibliothèque Rust. CUDA 11/12/13 sous Linux, Metal sur Apple Silicon ; repli CPU dans le code, sans paquet CPU prêt.
+- Script shell en une ligne (DEB ou binaire), `cargo install` depuis les sources avec CUDA ou Metal, ou build Docker.
+- Aucun paquet Windows dans les releases, et le README ne décrit aucune installation Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}.
+- Paquets prêts (DEB et archives Linux, archive macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Le script d\'installation choisit le paquet selon le GPU. Les builds CUDA 12.6 exigent le pilote NVIDIA 525.60.13 ou plus récent, les builds CUDA 13.0 (sm90 et au-delà) le 580.65.06 ou plus récent. Sous Linux sans GPU NVIDIA, le script s\'arrête sauf si vous indiquez la plateforme. Il n\'y a pas d\'
+- Vérifiez d\'abord les réglages réseau
+- **Par défaut, candle-vllm écoute sur `0.0.0.0`, c\'est-à-dire sur toutes les interfaces réseau de la machine et pas seulement en local.** Les points suivants viennent de la lecture du code du serveur.
+- L\'adresse d\'écoute par défaut est `0.0.0.0`, port 2000
+- Le code du serveur ne montre aucune vérification de clé API sur ses points d\'accès
+- La règle CORS accepte les requêtes de toute origine web
+- Pour un usage sur une seule machine, lancez-le avec `--h 127.0.0.1`. Pour un accès réseau, placez-le derrière un pare-feu ou un proxy inverse avec authentification.
+- CUDA, ROCm et autres ; Apple Silicon via le plugin communautaire vllm-metal
+- Communauté plus petite (${st.fr('candle-vllm')} étoiles)
+- Aucun paquet Windows prêt à l\'emploi ; sous Windows, regardez un autre serveur
+- Candle est le framework ML généraliste en Rust de Hugging Face et ne fournit pas de serveur d\'API comme ce projet ; candle-vllm est un moteur de service distinct construit dessus (il s\'appuie actuellement sur un fork de Candle maintenu sous guoqingbao).
+- Le moteur de service Python dont candle-vllm suit la conception
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained)
+- Moteur Rust avec serveur compatible OpenAI ; macOS, Linux et Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe-t-il un vLLM écrit en Rust ?
+- Le projet vLLM lui-même est en Python. candle-vllm est un serveur Rust indépendant qui suit sa conception, avec batching continu et PagedAttention, et cite l\'article de vLLM.
+- candle-vllm et Candle, est-ce la même chose ?
+- Non. Candle est le framework de machine learning en Rust de Hugging Face ; candle-vllm est un serveur LLM construit dessus, que le README de Candle cite comme projet externe.
+- candle-vllm fonctionne-t-il sans GPU ?
+- Le code bascule sur le CPU avec un avertissement si ni CUDA ni Metal ne sont disponibles. Seul l\'usage GPU est documenté et empaqueté : prévoyez une compilation et testez vous-même la vitesse.
+- Exécutez `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, puis lancez `candle-vllm --m <model-id>`. Lisez le script avant ; sinon compilez depuis les sources ou utilisez Docker.
+- Qui développe candle-vllm ?
+- Le projet est hébergé sur le compte GitHub d\'Eric Buehler ; Guoqing Bao a le plus de commits et il est désigné mainteneur du paquet.
+- candle-vllm fonctionne-t-il sous Windows ?
+- Les releases ne contiennent aucun paquet Windows et le README ne documente que Linux avec CUDA et macOS avec Metal. Une question d\'utilisateur sur Windows 11 sur GitHub était sans réponse lors de la dernière mise à jour de cette page.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Dates des versions et liste des paquets prêts.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Code du serveur : adresse d\'écoute, règle CORS, routes et options.
+- https://github.com/EricLBuehler/mistral.rs
+- README du moteur d\'inférence Rust cité comme alternative.
+- https://github.com/vllm-project/vllm-metal
+- Plugin vLLM communautaire pour Apple Silicon.
+- [Comparatif des outils pour exécuter et servir des LLM en local](/fr/power-local-llm/local-llm-run-serve-compared) : moteurs d\'inférence, runtimes et passerelles côte à côte.
+- candle-vllmレビュー: Candle上のRust製vLLM方式LLMサーバー
+- candle-vllm: Candle製Rust LLMサーバー
+- candle-vllmはRustのCandle上で作られた無料のLLMサーバーです。LinuxのCUDAとmacOSのMetalでOpenAI互換APIを提供します。導入方法と制限を解説。
+- Hugging FaceのCandleフレームワーク上にRustで書かれたサーバー
+- LinuxのCUDAとApple SiliconのMetal向けビルド済みパッケージあり。Windows向けはなし
+- OpenAI互換のチャットと埋め込みのエンドポイント、任意のWeb UI
+- 初期設定では全ネットワークインターフェースで待ち受けるため、共有ネットワークでは制限が必要
+- candle-vllmは、AIの言語モデルを自分のパソコンやサーバーで動かし、OpenAIのAPIと同じ形式で他のアプリから使えるようにするプログラムです。そのAPI向けのツールの多くは、接続先のベースURLを変えれば利用できます。Rustで書かれており、Python版vLLMのサービング設計を取り入れていますが、Pythonのコードは使っていません。
+- Hugging FaceのCandle上に構築。リポジトリはEricLBuehlerのもので、コミット数が最も多いのはGuoqing Bao（guoqingbao）
+- NVIDIA CUDA（Linux）とApple Metal（macOS）で動作。GPUが見つからない場合はCPUに切り替わる実装
+- GitHubスター数 ${st.ja('candle-vllm')}
+- 最新リリースはv0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}
+- **candle-vllmは、Pythonではなく完全にRustで書かれ、Hugging FaceのCandle機械学習フレームワーク上に構築された、無料・オープンソースのLLM推論・サービングエンジンです。** ソースコードはGitHubのEricLBuehlerのアカウントで公開されています。
+- 開発者: Eric Buehler（リポジトリ所有者でライセンスの著作権者）とGuoqing Bao（コミット数が最多でパッケージのメンテナーとして記載）
+- 規模: GitHubスター${st.ja('candle-vllm')}、フォークは100未満
+- 任意の内蔵Web UI: `--ui-server`を付けて起動。APIポートより1小さいポートで待ち受け（APIが2000なら1999）
+- マルチGPUとマルチノード: テンソル並列推論（READMEによるとGPU数は2の累乗）と、MPIを使わないTCPベースのノード間連携
+- サーバーが登録するエンドポイントは`/v1/chat/completions`、`/v1/models`、`/v1/embeddings`。旧形式の`/v1/completions`はサーバーのコードに見当たらない
+- Qwen3.5、3.6、3.8系モデルの投機的デコード: MTPとDFlash2。DFlash2はv0.9.1の後に追加されたため、ソースからのビルドが必要
+- サーバープロセスまたはRustライブラリ。LinuxはCUDA 11/12/13、Apple SiliconはMetal。CPU切り替えはコード内のみでCPU専用パッケージはなし。
+- 1行のシェルスクリプト（DEBまたはバイナリ）、CUDAかMetalを指定した`cargo install`、またはDockerビルド。
+- リリースにWindows向けパッケージはなく、READMEにもWindowsの手順はない。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}。
+- ビルド済みパッケージ（LinuxのDEBとアーカイブ、macOSのアーカイブ）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- インストールスクリプトはGPUに合ったパッケージを選びます。CUDA 12.6版はNVIDIAドライバー525.60.13以上、CUDA 13.0版（sm90以降）は580.65.06以上が必要です。NVIDIA GPUのないLinuxでは、プラットフォームを手動指定しない限り停止します。GUIインストーラーはありません。
+- **candle-vllmは初期設定で`0.0.0.0`、つまり自分のPC内だけでなくマシンの全ネットワークインターフェースで待ち受けます。** 以下はサーバーのソースコードを読んで確認した内容です。
+- 待ち受けアドレスの初期値は`0.0.0.0`、ポートは2000
+- サーバーのコードにはエンドポイントのAPIキー確認が見当たらない
+- CORS設定はあらゆるWebオリジンからのリクエストを受け付ける
+- 1台だけで使う場合は`--h 127.0.0.1`を付けて起動してください。ネットワーク越しに使う場合は、ファイアウォールか認証付きリバースプロキシの内側に置いてください。
+- CUDA、ROCmなど。Apple Siliconはコミュニティ管理のvllm-metalプラグイン経由
+- 小規模なコミュニティ（スター${st.ja('candle-vllm')}）
+- Windows向けのビルド済みパッケージがないため、Windowsでは別のサーバーを検討
+- CandleはHugging Faceの汎用Rust機械学習フレームワークで、本プロジェクトのようなAPIサーバーではありません。candle-vllmはその上に作られた別のサービングエンジンです（現在はguoqingbao管理のCandleフォークを使ってビルド）。
+- candle-vllmが設計の手本にしたPython製サービングエンジン
+- [vLLM解説](/ja/power-local-llm/vllm-explained)
+- OpenAI互換サーバー付きのRust推論エンジン。macOS・Linux・Windows対応
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM本体はPython製です。candle-vllmは独立したRust製サーバーで、連続バッチ処理やPagedAttentionなどの設計を踏襲し、vLLMの論文を参照しています。
+- candle-vllmとCandleは同じですか？
+- 違います。CandleはHugging FaceのRust機械学習フレームワークで、candle-vllmはその上に作られたLLMサーバーです。CandleのREADMEでは外部プロジェクトとして紹介されています。
+- CUDAもMetalも使えない場合、コードは警告を出してCPUに切り替わります。文書化とパッケージ配布があるのはGPU利用だけなので、ソースからビルドして速度を自分で確かめる前提になります。
+- candle-vllmはどうやってインストールしますか？
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`を実行し、`candle-vllm --m <model-id>`で起動します。実行前にスクリプトを読んでください。ソースビルドとDockerも使えます。
+- Eric BuehlerのGitHubアカウントで公開されており、コミット数が最も多くパッケージのメンテナーとして記載されているのはGuoqing Baoです。
+- candle-vllmはWindowsで動きますか？
+- リリースにWindows向けパッケージはなく、READMEが扱うのはCUDAのLinuxとMetalのmacOSだけです。GitHubに投稿されたWindows 11に関する利用者の質問は、このページの最終更新時点で未回答でした。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- サーバーのコード: 待ち受けアドレス、CORS設定、ルート、起動オプション。
+- https://github.com/EricLBuehler/mistral.rs
+- 代替候補として挙げたRust推論エンジンのREADME。
+- https://github.com/vllm-project/vllm-metal
+- コミュニティ管理のApple Silicon向けvLLMプラグイン。
+- [ローカルLLMの実行・配信ツール比較](/ja/power-local-llm/local-llm-run-serve-compared): 推論エンジン、ランタイム、ゲートウェイを横並びで比較。
+- candle-vllm评测：基于Candle的Rust版vLLM风格LLM服务器
+- candle-vllm：基于Candle的Rust推理服务器
+- candle-vllm是用Rust基于Candle开发的免费大模型服务器，在Linux的CUDA和macOS的Metal上提供OpenAI兼容API。本文介绍安装方法、网络默认设置与局限。
+- 基于Hugging Face的Candle框架、用Rust编写的服务器
+- 提供Linux CUDA和Apple Silicon Metal的预编译包，没有Windows包
+- 默认监听所有网络接口，在共享网络中使用前应加以限制
+- candle-vllm是一个在自己的电脑或服务器上运行AI语言模型的程序，并以OpenAI API的请求格式供其他应用调用，许多为该API开发的工具改一下基础URL即可使用。它用Rust编写，借鉴了Python项目vLLM的服务设计，但没有沿用其Python代码。
+- 基于Hugging Face的Candle框架；仓库属于EricLBuehler，提交最多的是Guoqing Bao（guoqingbao）
+- 运行于NVIDIA CUDA（Linux）和Apple Metal（macOS）；检测不到GPU时代码会回退到CPU
+- GitHub星标数 ${st.zh('candle-vllm')}
+- 最新版本v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}
+- **candle-vllm是一个免费、开源的LLM推理与服务引擎，完全用Rust编写，构建在Hugging Face的Candle机器学习框架之上，而不是Python。**源代码托管在GitHub上EricLBuehler的账户下。
+- 开发者：Eric Buehler（仓库所有者和许可证版权人）与Guoqing Bao（提交最多，列为软件包维护者）
+- 规模：GitHub星标${st.zh('candle-vllm')}，分支不到100个
+- 可选内置Web界面：加上`--ui-server`启动，监听端口为API端口减一（API为2000时是1999）
+- 多GPU与多节点：张量并行推理（README要求GPU数量为2的幂），以及无需MPI、基于TCP的多节点协调
+- 服务器注册的接口有`/v1/chat/completions`、`/v1/models`和`/v1/embeddings`；服务器代码中没有旧式的`/v1/completions`路由
+- 针对Qwen3.5、3.6、3.8系列模型的推测解码：MTP和DFlash2。DFlash2在v0.9.1发布后加入，需要从源码编译
+- 服务器进程或Rust库。Linux上支持CUDA 11/12/13，Apple Silicon上支持Metal；代码内有CPU回退，但没有纯CPU预编译包。
+- 一行shell脚本（DEB或二进制）、带CUDA或Metal特性的`cargo install`源码编译，或Docker构建。
+- 发布页没有Windows安装包，README也没有Windows的安装说明。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}。
+- 预编译包（Linux的DEB和压缩包、macOS压缩包）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 安装脚本会根据GPU选择软件包。CUDA 12.6版本需要NVIDIA驱动525.60.13或更高，CUDA 13.0版本（sm90及以上）需要580.65.06或更高。在没有NVIDIA GPU的Linux上，除非手动指定平台，脚本会直接退出。没有图形化安装程序。
+- **candle-vllm默认监听`0.0.0.0`，也就是机器的所有网络接口，而不只是本机。** 以下几点来自对服务器源码的阅读。
+- 单机使用时请用`--h 127.0.0.1`启动；需要网络访问时，请放在防火墙或带身份验证的反向代理之后。
+- CUDA、ROCm等；Apple Silicon通过社区维护的vllm-metal插件支持
+- 社区规模较小（星标${st.zh('candle-vllm')}）
+- 没有现成的Windows安装包，Windows用户应考虑其他服务器
+- Candle是Hugging Face的通用Rust机器学习框架，并不像本项目那样提供API服务器；candle-vllm是构建在它之上的独立推理服务引擎（目前基于guoqingbao维护的Candle分支编译）。
+- candle-vllm在设计上参照的Python推理服务引擎
+- [vLLM详解](/zh/power-local-llm/vllm-explained)
+- 带OpenAI兼容服务器的Rust推理引擎，支持macOS、Linux和Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM项目本身是用Python编写的。candle-vllm是一个独立的Rust服务器，沿用了连续批处理和PagedAttention等设计，并引用了vLLM论文。
+- 不是。Candle是Hugging Face的Rust机器学习框架；candle-vllm是构建在其上的LLM服务器，Candle的README把它列为外部项目。
+- 当CUDA和Metal都不可用时，代码会给出警告并回退到CPU。项目只为GPU场景提供文档和安装包，因此需要自行从源码编译并测试速度。
+- 执行`curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`，然后用`candle-vllm --m <model-id>`启动。运行前请先阅读脚本，也可以从源码编译或使用Docker。
+- 项目托管在Eric Buehler的GitHub账户下，提交最多并被列为软件包维护者的是Guoqing Bao。
+- candle-vllm能在Windows上运行吗？
+- 发布页没有Windows安装包，README只介绍带CUDA的Linux和带Metal的macOS。GitHub上一位用户关于Windows 11的提问，在本页最后更新时仍无回复。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 服务器代码：监听地址、CORS规则、路由和命令行参数。
+- https://github.com/EricLBuehler/mistral.rs
+- 作为替代方案列出的Rust推理引擎的README。
+- https://github.com/vllm-project/vllm-metal
+- 社区维护的Apple Silicon版vLLM插件。
+- [本地LLM运行与服务工具对比](/zh/power-local-llm/local-llm-run-serve-compared)：推理引擎、运行时与网关并列对比。
+- Reseña de candle-vllm: servidor LLM estilo vLLM en Rust
+- candle-vllm: servidor LLM en Rust basado en Candle
+- candle-vllm es un servidor LLM gratuito en Rust sobre Candle, con API compatible con OpenAI para CUDA en Linux y Metal en macOS. Con sus límites.
+- Gratuito y de código abierto con licencia MIT
+- Servidor escrito en Rust sobre el framework Candle de Hugging Face
+- Paquetes listos para CUDA en Linux y Metal en Apple Silicon; sin paquete para Windows
+- Endpoints de chat y embeddings compatibles con OpenAI, interfaz web opcional
+- Por defecto escucha en todas las interfaces de red: restríngelo en una red compartida
+- Revisa primero la configuración de red
+- Puntos clave: candle-vllm
+- candle-vllm es un programa que ejecuta un modelo de lenguaje en tu propio ordenador o servidor y lo ofrece a otras aplicaciones con el formato de la API de OpenAI. Muchas herramientas creadas para esa API funcionan tras cambiar la URL base. Está escrito en Rust y toma el diseño de servicio del proye
+- Construido sobre el framework Candle de Hugging Face; el repositorio es de EricLBuehler y Guoqing Bao (guoqingbao) tiene más commits
+- Funciona con NVIDIA CUDA (Linux) y Apple Metal (macOS); si no detecta GPU, el código pasa a la CPU
+- ${st.es('candle-vllm')} estrellas en GitHub
+- Última versión v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}
+- **candle-vllm es un motor de inferencia y serving de LLM gratuito y de código abierto, escrito enteramente en Rust, construido sobre el framework de machine learning Candle de Hugging Face en lugar de sobre Python.** Su código está en GitHub, en la cuenta de EricLBuehler.
+- Desarrolladores: Eric Buehler (dueño del repositorio y titular de la licencia) y Guoqing Bao (más commits, figura como mantenedor del paquete)
+- Escala: ${st.es('candle-vllm')} estrellas en GitHub y menos de 100 forks
+- Interfaz web integrada opcional: añade `--ui-server`; escucha en el puerto de la API menos uno (1999 si la API está en el 2000)
+- Multi-GPU y multinodo: inferencia con paralelismo de tensores (según el README, el número de GPU debe ser potencia de 2) y coordinación entre nodos por TCP sin MPI
+- Endpoints registrados por el servidor: `/v1/chat/completions`, `/v1/models` y `/v1/embeddings`; el código del servidor no muestra la ruta antigua `/v1/completions`
+- Decodificación especulativa para modelos Qwen3.5, 3.6 y 3.8: MTP y DFlash2. DFlash2 se añadió después de la versión v0.9.1, así que requiere compilar desde el código
+- Proceso servidor o biblioteca Rust. CUDA 11/12/13 en Linux, Metal en Apple Silicon; respaldo en CPU en el código, sin paquete solo CPU.
+- Script de shell de una línea (DEB o binario), `cargo install` desde el código con CUDA o Metal, o compilación con Docker.
+- No hay paquete para Windows en las releases y el README no documenta instalación en Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}.
+- Paquetes listos (DEB y archivos para Linux, archivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- El script elige el paquete según la GPU. Las compilaciones con CUDA 12.6 necesitan el controlador NVIDIA 525.60.13 o posterior y las de CUDA 13.0 (sm90 en adelante) el 580.65.06 o posterior. En Linux sin GPU NVIDIA el script se detiene salvo que indiques la plataforma. No hay instalador gráfico.
+- Revisa primero la configuración de red
+- **Por defecto candle-vllm escucha en `0.0.0.0`, es decir, en todas las interfaces de red del equipo y no solo en local.** Los puntos siguientes salen del código fuente del servidor.
+- La dirección de escucha por defecto es `0.0.0.0`, puerto 2000
+- El código del servidor no muestra comprobación de clave API en sus endpoints
+- La regla CORS acepta peticiones de cualquier origen web
+- Para usarlo en un solo equipo, arráncalo con `--h 127.0.0.1`. Para acceso por red, colócalo detrás de un cortafuegos o de un proxy inverso con autenticación.
+- CUDA, ROCm y otros; Apple Silicon con el plugin comunitario vllm-metal
+- Comunidad más pequeña (${st.es('candle-vllm')} estrellas)
+- No hay paquete listo para Windows; en Windows conviene mirar otro servidor
+- Candle es el framework de ML de propósito general en Rust de Hugging Face y no incluye un servidor de API como este proyecto; candle-vllm es un motor de servicio aparte construido sobre él (hoy compila contra un fork de Candle mantenido bajo guoqingbao).
+- El motor de servicio en Python cuyo diseño sigue candle-vllm
+- [vLLM explicado](/es/power-local-llm/vllm-explained)
+- Motor en Rust con servidor compatible con OpenAI; macOS, Linux y Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- ¿Existe un vLLM escrito en Rust?
+- El proyecto vLLM está escrito en Python. candle-vllm es un servidor Rust independiente que sigue su diseño, con batching continuo y PagedAttention, y cita el artículo de vLLM.
+- ¿candle-vllm es lo mismo que Candle?
+- No. Candle es el framework de machine learning en Rust de Hugging Face; candle-vllm es un servidor LLM construido sobre él, que el README de Candle menciona como proyecto externo.
+- ¿Funciona candle-vllm sin GPU?
+- El código pasa a la CPU y muestra un aviso cuando no hay CUDA ni Metal. Solo el uso con GPU está documentado y empaquetado, así que cuenta con compilar desde el código y medir la velocidad tú mismo.
+- Ejecuta `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` y arranca con `candle-vllm --m <model-id>`. Lee el script antes; las alternativas son compilar o usar Docker.
+- ¿Quién desarrolla candle-vllm?
+- Está en la cuenta de GitHub de Eric Buehler; Guoqing Bao tiene más commits y figura como mantenedor del paquete.
+- ¿candle-vllm funciona en Windows?
+- Las releases no incluyen paquete para Windows y el README solo documenta Linux con CUDA y macOS con Metal. Una pregunta de un usuario sobre Windows 11 en GitHub seguía sin respuesta en la última actualización de esta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Fechas de las versiones y lista de paquetes listos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código del servidor: dirección de escucha, regla CORS, rutas y opciones.
+- https://github.com/EricLBuehler/mistral.rs
+- README del motor de inferencia en Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitario de vLLM para Apple Silicon.
+- [Comparativa de herramientas para ejecutar y servir LLM en local](/es/power-local-llm/local-llm-run-serve-compared): motores de inferencia, runtimes y pasarelas.
+- Análise do candle-vllm: servidor LLM estilo vLLM em Rust
+- candle-vllm: servidor LLM em Rust baseado no Candle
+- candle-vllm é um servidor LLM gratuito em Rust sobre o Candle, com API compatível com a OpenAI para CUDA no Linux e Metal no macOS. Veja os limites.
+- Gratuito e de código aberto sob a licença MIT
+- Servidor escrito em Rust sobre o framework Candle da Hugging Face
+- Pacotes prontos para CUDA no Linux e Metal no Apple Silicon; sem pacote para Windows
+- Endpoints de chat e embeddings compatíveis com a OpenAI, interface web opcional
+- Por padrão escuta em todas as interfaces de rede: restrinja em redes compartilhadas
+- Confira primeiro os padrões de rede
+- Pontos principais: candle-vllm
+- O candle-vllm é um programa que executa um modelo de linguagem no seu próprio computador ou servidor e o oferece a outros aplicativos no formato da API da OpenAI. Muitas ferramentas feitas para essa API funcionam depois de trocar a URL base. Ele é escrito em Rust e adota o desenho de serviço do proj
+- Construído sobre o framework Candle da Hugging Face; o repositório é de EricLBuehler e Guoqing Bao (guoqingbao) tem mais commits
+- Roda em NVIDIA CUDA (Linux) e Apple Metal (macOS); sem GPU detectada, o código passa para a CPU
+- ${st.pt('candle-vllm')} estrelas no GitHub
+- Versão mais recente v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}
+- **O candle-vllm é um mecanismo de inferência e serving de LLM gratuito e open source, escrito inteiramente em Rust, construído sobre o framework de machine learning Candle da Hugging Face, em vez de sobre Python.** O código está no GitHub, na conta de EricLBuehler.
+- Desenvolvedores: Eric Buehler (dono do repositório e titular da licença) e Guoqing Bao (mais commits, listado como mantenedor do pacote)
+- Escala: ${st.pt('candle-vllm')} estrelas no GitHub e menos de 100 forks
+- Interface web integrada opcional: adicione `--ui-server`; ela usa a porta da API menos um (1999 quando a API está na 2000)
+- Multi-GPU e multinó: inferência com paralelismo de tensores (segundo o README, o número de GPUs deve ser potência de 2) e coordenação entre nós por TCP sem MPI
+- Endpoints registrados pelo servidor: `/v1/chat/completions`, `/v1/models` e `/v1/embeddings`; o código do servidor não mostra a rota antiga `/v1/completions`
+- Decodificação especulativa para modelos Qwen3.5, 3.6 e 3.8: MTP e DFlash2. O DFlash2 entrou depois da versão v0.9.1, então exige compilar a partir do código
+- Processo servidor ou biblioteca Rust. CUDA 11/12/13 no Linux, Metal no Apple Silicon; alternativa em CPU no código, sem pacote só para CPU.
+- Script de shell em uma linha (DEB ou binário), `cargo install` a partir do código com CUDA ou Metal, ou build com Docker.
+- Não há pacote para Windows nas releases e o README não documenta instalação no Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}.
+- Pacotes prontos (DEB e arquivos para Linux, arquivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- O script escolhe o pacote conforme a GPU. Builds com CUDA 12.6 precisam do driver NVIDIA 525.60.13 ou mais novo, e builds com CUDA 13.0 (sm90 em diante) do 580.65.06 ou mais novo. No Linux sem GPU NVIDIA o script para, a menos que você informe a plataforma. Não há instalador gráfico.
+- Confira primeiro os padrões de rede
+- **Por padrão, o candle-vllm escuta em `0.0.0.0`, ou seja, em todas as interfaces de rede da máquina e não apenas localmente.** Os pontos abaixo vêm do código-fonte do servidor.
+- O endereço de escuta padrão é `0.0.0.0`, porta 2000
+- O código do servidor não mostra verificação de chave de API nos endpoints
+- A regra de CORS aceita requisições de qualquer origem web
+- Para uso em uma só máquina, inicie com `--h 127.0.0.1`. Para acesso pela rede, coloque atrás de um firewall ou de um proxy reverso com autenticação.
+- CUDA, ROCm e outros; Apple Silicon pelo plugin comunitário vllm-metal
+- Comunidade menor (${st.pt('candle-vllm')} estrelas)
+- Não há pacote pronto para Windows; nesse sistema vale procurar outro servidor
+- O Candle é o framework de ML de uso geral em Rust da Hugging Face e não traz um servidor de API como este projeto; o candle-vllm é um motor de serviço separado construído sobre ele (hoje compila contra um fork do Candle mantido sob guoqingbao).
+- O motor de serviço em Python cujo desenho o candle-vllm segue
+- [vLLM explicado](/pt/power-local-llm/vllm-explained)
+- Motor em Rust com servidor compatível com a OpenAI; macOS, Linux e Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe um vLLM escrito em Rust?
+- O projeto vLLM em si é em Python. O candle-vllm é um servidor Rust independente que segue o mesmo desenho, com batching contínuo e PagedAttention, e cita o artigo do vLLM.
+- candle-vllm é a mesma coisa que Candle?
+- Não. O Candle é o framework de machine learning em Rust da Hugging Face; o candle-vllm é um servidor LLM construído sobre ele, citado no README do Candle como projeto externo.
+- O candle-vllm roda sem GPU?
+- O código passa para a CPU e emite um aviso quando não há CUDA nem Metal. Só o uso com GPU é documentado e empacotado, então conte em compilar a partir do código e medir a velocidade você mesmo.
+- Execute `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` e inicie com `candle-vllm --m <model-id>`. Leia o script antes; as alternativas são compilar ou usar Docker.
+- Quem desenvolve o candle-vllm?
+- O projeto fica na conta de Eric Buehler no GitHub; Guoqing Bao tem mais commits e é listado como mantenedor do pacote.
+- O candle-vllm roda no Windows?
+- As releases não trazem pacote para Windows e o README documenta apenas Linux com CUDA e macOS com Metal. Uma pergunta de usuário sobre Windows 11 no GitHub estava sem resposta na última atualização desta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Datas das versões e lista de pacotes prontos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código do servidor: endereço de escuta, regra de CORS, rotas e opções.
+- https://github.com/EricLBuehler/mistral.rs
+- README do motor de inferência em Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitário do vLLM para Apple Silicon.
+- [Comparativo de ferramentas para executar e servir LLMs localmente](/pt/power-local-llm/local-llm-run-serve-compared): motores de inferência, runtimes e gateways.
+- مراجعة candle-vllm: خادم LLM بلغة Rust على نمط vLLM
+- candle-vllm: خادم LLM بلغة Rust مبني على Candle
+- candle-vllm خادم LLM مجاني بلغة Rust مبني على Candle، بواجهة متوافقة مع OpenAI على CUDA في Linux وMetal في macOS. مع طريقة التثبيت والقيود.
+- مجاني ومفتوح المصدر برخصة MIT
+- خادم مكتوب بلغة Rust على إطار Candle من Hugging Face
+- حزم جاهزة لـ CUDA على Linux وMetal على Apple Silicon، ولا توجد حزمة لنظام Windows
+- نقاط وصول للمحادثة والتضمينات متوافقة مع OpenAI وواجهة ويب اختيارية
+- يستمع افتراضيًا على جميع واجهات الشبكة، لذا قيّده قبل استخدامه في شبكة مشتركة
+- راجع إعدادات الشبكة الافتراضية أولًا
+- النقاط الرئيسية: candle-vllm
+- candle-vllm برنامج يشغّل نموذج ذكاء اصطناعي لغويًا على حاسوبك أو خادمك ويتيحه للتطبيقات الأخرى بصيغة طلبات واجهة OpenAI نفسها، فتعمل معه أدوات كثيرة بعد تغيير العنوان الأساسي. وهو مكتوب بلغة Rust ويأخذ تصميم الخدمة من مشروع vLLM المكتوب بلغة Python دون إعادة استخدام شيفرته.
+- مبني على إطار Candle من Hugging Face؛ المستودع تابع لـ EricLBuehler وصاحب أكبر عدد من التعديلات هو Guoqing Bao ‏(guoqingbao)
+- يعمل على NVIDIA CUDA ‏(Linux) وApple Metal ‏(macOS)؛ وإذا لم يجد معالج رسوميات ينتقل إلى المعالج المركزي
+- ${st.ar('candle-vllm')} نجمة على GitHub
+- أحدث إصدار v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}
+- **candle-vllm هو محرك استدلال وتقديم مجاني ومفتوح المصدر للنماذج اللغوية الكبيرة، مكتوب بالكامل بلغة Rust، ومبني على إطار عمل Candle للتعلم الآلي من Hugging Face بدلاً من Python.** شيفرته المصدرية على GitHub في حساب EricLBuehler.
+- المطورون: Eric Buehler (مالك المستودع وصاحب حقوق الرخصة) وGuoqing Bao (أكثر التعديلات، ومذكور بصفته مشرف الحزمة)
+- الحجم: ${st.ar('candle-vllm')} نجمة على GitHub وأقل من 100 تفرّع
+- واجهة ويب مدمجة اختيارية: أضف `--ui-server`، وتعمل على منفذ الواجهة البرمجية ناقص واحد (1999 حين تكون الواجهة على 2000)
+- تعدد معالجات الرسوميات والعقد: استدلال متوازي للموترات (عدد المعالجات يجب أن يكون من قوى العدد 2 بحسب README) وتنسيق بين العقد عبر TCP دون MPI
+- نقاط الوصول التي يسجلها الخادم: `/v1/chat/completions` و`/v1/models` و`/v1/embeddings`؛ ولا يظهر في شيفرة الخادم المسار القديم `/v1/completions`
+- فك ترميز تخميني لنماذج Qwen3.5 و3.6 و3.8: ‏MTP وDFlash2. أضيف DFlash2 بعد الإصدار v0.9.1، لذا يتطلب البناء من المصدر
+- عملية خادم أو مكتبة Rust. ‏CUDA 11/12/13 على Linux وMetal على Apple Silicon؛ الانتقال للمعالج المركزي موجود في الشيفرة دون حزمة خاصة به.
+- سكربت shell من سطر واحد (DEB أو ملف ثنائي)، أو `cargo install` من المصدر مع CUDA أو Metal، أو بناء Docker.
+- لا توجد حزمة Windows ضمن الإصدارات، ولا يصف README طريقة إعداد على Windows.
+- v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}.
+- حزم جاهزة (DEB وأرشيفات Linux، وأرشيف macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- يختار سكربت التثبيت الحزمة حسب معالج الرسوميات. تتطلب نسخ CUDA 12.6 تعريف NVIDIA ‏525.60.13 أو أحدث، ونسخ CUDA 13.0 ‏(sm90 فما فوق) تعريف 580.65.06 أو أحدث. على Linux دون معالج NVIDIA يتوقف السكربت ما لم تحدد المنصة يدويًا. لا يوجد مثبّت رسومي.
+- راجع إعدادات الشبكة الافتراضية أولًا
+- **يستمع candle-vllm افتراضيًا على `0.0.0.0`، أي على جميع واجهات الشبكة في الجهاز لا على جهازك وحده.** النقاط التالية مستخلصة من قراءة شيفرة الخادم.
+- عنوان الاستماع الافتراضي `0.0.0.0` والمنفذ 2000
+- لا تُظهر شيفرة الخادم أي تحقق من مفتاح API على نقاط الوصول
+- تقبل قاعدة CORS الطلبات من أي مصدر ويب
+- للاستخدام على جهاز واحد شغّله بالخيار `--h 127.0.0.1`. وللوصول عبر الشبكة ضعه خلف جدار ناري أو وكيل عكسي يتحقق من الهوية.
+- CUDA وROCm وغيرها؛ وApple Silicon عبر إضافة vllm-metal التي يصونها المجتمع
+- مجتمع أصغر (${st.ar('candle-vllm')} نجمة)
+- لا توجد حزمة جاهزة لنظام Windows، لذا ينبغي لمستخدميه النظر في خادم آخر
+- Candle إطار تعلم آلي عام بلغة Rust من Hugging Face ولا يقدم خادم واجهة برمجية كهذا المشروع؛ أما candle-vllm فمحرك خدمة منفصل مبني عليه (ويُبنى حاليًا على تفرّع من Candle تحت حساب guoqingbao).
+- محرك الخدمة بلغة Python الذي يتبع candle-vllm تصميمه
+- [شرح vLLM](/ar/power-local-llm/vllm-explained)
+- محرك استدلال بلغة Rust بخادم متوافق مع OpenAI لأنظمة macOS وLinux وWindows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- هل يوجد vLLM مكتوب بلغة Rust؟
+- مشروع vLLM نفسه مكتوب بلغة Python. أما candle-vllm فخادم Rust مستقل يتبع تصميمه بالتجميع المستمر وPagedAttention ويستشهد بورقة vLLM البحثية.
+- هل candle-vllm هو نفسه Candle؟
+- لا. Candle إطار التعلم الآلي بلغة Rust من Hugging Face، وcandle-vllm خادم LLM مبني فوقه، ويذكره README الخاص بـ Candle كمشروع خارجي.
+- هل يعمل candle-vllm دون معالج رسوميات؟
+- تنتقل الشيفرة إلى المعالج المركزي مع تحذير عند غياب CUDA وMetal. لكن التوثيق والحزم تخص معالجات الرسوميات فقط، فتوقع البناء من المصدر واختبر السرعة بنفسك.
+- نفّذ `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` ثم شغّله بالأمر `candle-vllm --m <model-id>`. اقرأ السكربت قبل تنفيذه؛ والبديلان هما البناء من المصدر أو Docker.
+- المشروع في حساب Eric Buehler على GitHub، وصاحب أكبر عدد من التعديلات والمذكور بصفته مشرف الحزمة هو Guoqing Bao.
+- هل يعمل candle-vllm على Windows؟
+- لا تتضمن الإصدارات حزمة Windows، ولا يوثّق README سوى Linux مع CUDA وmacOS مع Metal. وكان سؤال أحد المستخدمين عن Windows 11 على GitHub بلا رد عند آخر تحديث لهذه الصفحة.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- تواريخ الإصدارات وقائمة الحزم الجاهزة.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- شيفرة الخادم: عنوان الاستماع وقاعدة CORS والمسارات وخيارات التشغيل.
+- https://github.com/EricLBuehler/mistral.rs
+- ملف README لمحرك الاستدلال بلغة Rust المذكور كبديل.
+- https://github.com/vllm-project/vllm-metal
+- إضافة vLLM لأجهزة Apple Silicon يصونها المجتمع.
+- [مقارنة أدوات تشغيل وخدمة النماذج اللغوية محليًا](/ar/power-local-llm/local-llm-run-serve-compared): محركات الاستدلال وبيئات التشغيل والبوابات.
+- candle-vllm 리뷰: Candle 기반 Rust vLLM 방식 LLM 서버
+- candle-vllm: Candle 기반 Rust vLLM 서버
+- candle-vllm은 Rust의 Candle 위에 만든 무료 LLM 서버로, Linux의 CUDA와 macOS의 Metal에서 OpenAI 호환 API를 제공합니다. 설치와 한계를 정리했습니다.
+- Hugging Face Candle 프레임워크 위에 Rust로 작성한 서버
+- Linux CUDA와 Apple Silicon Metal용 사전 빌드 패키지 제공, Windows 패키지는 없음
+- OpenAI 호환 채팅 및 임베딩 엔드포인트, 선택형 웹 UI
+- 기본적으로 모든 네트워크 인터페이스에서 대기하므로 공유망에서는 먼저 제한 필요
+- candle-vllm은 AI 언어 모델을 내 컴퓨터나 서버에서 실행하고 OpenAI API와 같은 요청 형식으로 다른 앱에서 쓸 수 있게 해 주는 프로그램입니다. 해당 API용 도구 상당수는 기본 URL만 바꾸면 사용할 수 있습니다. Rust로 작성되었고 Python 프로젝트 vLLM의 서빙 설계를 따르지만 Python 코드는 쓰지 않습니다.
+- Hugging Face Candle 위에 구축. 저장소는 EricLBuehler 소유이며 커밋이 가장 많은 사람은 Guoqing Bao(guoqingbao)
+- NVIDIA CUDA(Linux)와 Apple Metal(macOS)에서 동작. GPU를 찾지 못하면 코드가 CPU로 전환
+- GitHub 스타 ${st.ko('candle-vllm')}
+- 최신 릴리스 v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}
+- **candle-vllm은 Python이 아니라 전적으로 Rust로 작성되고, Hugging Face의 Candle 머신러닝 프레임워크 위에 구축된 무료 오픈소스 LLM 추론·서빙 엔진입니다.** 소스 코드는 GitHub의 EricLBuehler 계정에 있습니다.
+- 개발자: Eric Buehler(저장소 소유자이자 라이선스 저작권자)와 Guoqing Bao(커밋 최다, 패키지 관리자로 표기)
+- 규모: GitHub 스타 ${st.ko('candle-vllm')}, 포크 100개 미만
+- 선택형 내장 웹 UI: `--ui-server`를 추가하면 API 포트에서 1을 뺀 포트에서 대기(API가 2000이면 1999)
+- 멀티 GPU와 멀티 노드: 텐서 병렬 추론(README에 따르면 GPU 수는 2의 거듭제곱)과 MPI 없는 TCP 기반 노드 간 연동
+- 서버가 등록하는 엔드포인트는 `/v1/chat/completions`, `/v1/models`, `/v1/embeddings`이며, 서버 코드에는 구형 `/v1/completions` 경로가 없음
+- Qwen3.5, 3.6, 3.8 계열 모델용 추측 디코딩: MTP와 DFlash2. DFlash2는 v0.9.1 이후 추가되어 소스 빌드가 필요
+- 서버 프로세스 또는 Rust 라이브러리. Linux는 CUDA 11/12/13, Apple Silicon은 Metal. CPU 전환은 코드에만 있고 CPU 전용 패키지는 없음.
+- 한 줄 셸 스크립트(DEB 또는 바이너리), CUDA나 Metal 기능을 지정한 `cargo install` 소스 빌드, 또는 Docker 빌드.
+- 릴리스에 Windows 패키지가 없고 README에도 Windows 설치 안내가 없음.
+- v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}.
+- 사전 빌드 패키지(Linux DEB 및 압축 파일, macOS 압축 파일)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 설치 스크립트가 GPU에 맞는 패키지를 고릅니다. CUDA 12.6 빌드는 NVIDIA 드라이버 525.60.13 이상, CUDA 13.0 빌드(sm90 이상)는 580.65.06 이상이 필요합니다. NVIDIA GPU가 없는 Linux에서는 플랫폼을 직접 지정하지 않으면 스크립트가 중단됩니다. 그래픽 설치 프로그램은 없습니다.
+- **candle-vllm은 기본적으로 `0.0.0.0`, 즉 내 컴퓨터뿐 아니라 기기의 모든 네트워크 인터페이스에서 대기합니다.** 아래 내용은 서버 소스 코드를 읽고 확인한 것입니다.
+- 기본 바인드 주소는 `0.0.0.0`, 포트는 2000
+- 서버 코드에는 엔드포인트의 API 키 확인 절차가 없음
+- 한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하세요. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두세요.
+- CUDA, ROCm 등. Apple Silicon은 커뮤니티가 관리하는 vllm-metal 플러그인으로 지원
+- 작은 커뮤니티(스타 ${st.ko('candle-vllm')})
+- 바로 쓸 수 있는 Windows 패키지가 없으므로 Windows 사용자는 다른 서버를 검토
+- Candle은 Hugging Face의 범용 Rust 머신러닝 프레임워크로, 이 프로젝트 같은 API 서버를 제공하지 않습니다. candle-vllm은 그 위에 만든 별도의 서빙 엔진입니다(현재 guoqingbao가 관리하는 Candle 포크로 빌드).
+- candle-vllm이 설계를 따르는 Python 서빙 엔진
+- [vLLM 설명](/ko/power-local-llm/vllm-explained)
+- OpenAI 호환 서버를 갖춘 Rust 추론 엔진. macOS, Linux, Windows 지원
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM 프로젝트 자체는 Python입니다. candle-vllm은 연속 배치와 PagedAttention 등 그 설계를 따르는 독립적인 Rust 서버이며 vLLM 논문을 인용합니다.
+- candle-vllm은 Candle과 같은 것인가요?
+- 아닙니다. Candle은 Hugging Face의 Rust 머신러닝 프레임워크이고, candle-vllm은 그 위에 만든 LLM 서버입니다. Candle README에서는 외부 프로젝트로 소개합니다.
+- GPU 없이 candle-vllm을 실행할 수 있나요?
+- CUDA와 Metal이 모두 없으면 코드가 경고를 남기고 CPU로 전환합니다. 문서와 패키지는 GPU 사용만 다루므로 소스 빌드 후 속도를 직접 확인해야 합니다.
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`를 실행한 뒤 `candle-vllm --m <model-id>`로 시작합니다. 실행 전에 스크립트를 읽어 보세요. 소스 빌드와 Docker도 가능합니다.
+- Eric Buehler의 GitHub 계정에 있으며, 커밋이 가장 많고 패키지 관리자로 표기된 사람은 Guoqing Bao입니다.
+- candle-vllm은 Windows에서 실행되나요?
+- 릴리스에 Windows 패키지가 없고 README는 CUDA를 쓰는 Linux와 Metal을 쓰는 macOS만 안내합니다. GitHub에 올라온 Windows 11 관련 사용자 질문은 이 페이지의 최종 업데이트 시점에 답변이 없었습니다.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 서버 코드: 바인드 주소, CORS 규칙, 경로, 명령줄 옵션.
+- https://github.com/EricLBuehler/mistral.rs
+- 대안으로 소개한 Rust 추론 엔진의 README.
+- https://github.com/vllm-project/vllm-metal
+- 커뮤니티가 관리하는 Apple Silicon용 vLLM 플러그인.
+- [로컬 LLM 실행 및 서빙 도구 비교](/ko/power-local-llm/local-llm-run-serve-compared): 추론 엔진, 런타임, 게이트웨이를 나란히 비교.
+
+## 2026-12-14 (vs b1b3778c2)
+- @/lib/power-local-llm/app-facts
+- candle-vllm Review: vLLM-Style LLM Server in Rust, on Candle
+- candle-vllm Review: vLLM-Style Rust Server on Candle
+- candle-vllm is a free Rust LLM server built on Candle, with an OpenAI-compatible API for CUDA on Linux and Metal on macOS. Setup, limits and alternatives.
+- Free and open source under the MIT license
+- Server written in Rust on Hugging Face\'s Candle framework
+- Prebuilt packages for CUDA on Linux and Metal on Apple Silicon; no Windows package
+- OpenAI-compatible chat and embeddings endpoints, optional web UI
+- Binds to all network interfaces by default, so restrict it before use on a shared network
+- Check the Network Defaults First
+- candle-vllm is a program that runs an AI language model on your own computer or server and lets other apps talk to it in the same request format as OpenAI\'s API, so many tools built for that API can use it after a base-URL change. It is written in Rust and borrows the serving design of the Python p
+- Built on Hugging Face\'s Candle framework; the repository sits under EricLBuehler, and Guoqing Bao (guoqingbao) has the most commits
+- Runs on NVIDIA CUDA (Linux) and Apple Metal (macOS); the code falls back to CPU when it finds no GPU
+- ${st.en('candle-vllm')} GitHub stars
+- Latest release v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}
+- **candle-vllm is a free, open-source LLM inference and serving engine written entirely in Rust, built on top of Hugging Face\'s Candle machine learning framework, rather than on Python.** Its source is on GitHub in EricLBuehler\'s account.
+- Developers: Eric Buehler (repository owner and license holder) and Guoqing Bao (most commits, listed as package maintainer)
+- Scale: ${st.en('candle-vllm')} GitHub stars and under 100 forks
+- Optional built-in web UI: add `--ui-server`; it listens on the API port minus one (1999 when the API is on 2000)
+- Multi-GPU and multi-node: tensor-parallel inference (the number of GPUs must be a power of 2, per the README) and TCP-based multi-node coordination without MPI
+- Endpoints registered by the server: `/v1/chat/completions`, `/v1/models` and `/v1/embeddings`; the server code shows no legacy `/v1/completions` route
+- Speculative decoding for Qwen3.5, 3.6 and 3.8 models: MTP and DFlash2. DFlash2 was added after release v0.9.1, so it needs a source build
+- Server process or Rust library. CUDA 11/12/13 on Linux, Metal on Apple Silicon; CPU fallback in the code, with no prebuilt CPU-only package.
+- One-line shell script (DEB or binary), `cargo install` from source with CUDA or Metal features, or a Docker build.
+- No Windows package in the releases, and the README documents no Windows setup.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}.
+- Prebuilt packages (Linux DEB and archives, macOS archive)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- The install script picks the package from your GPU. CUDA 12.6 builds need NVIDIA driver 525.60.13 or newer; CUDA 13.0 builds (sm90 and newer) need 580.65.06 or newer. On Linux without an NVIDIA GPU the script stops unless you set a platform by hand. There is no graphical installer.
+- Check the Network Defaults First
+- **By default candle-vllm listens on `0.0.0.0`, which means every network interface of the machine, not only your own computer.** The points below come from reading the server source code.
+- The bind address defaults to `0.0.0.0` on port 2000
+- The server code shows no API-key check on its endpoints
+- Its CORS rule accepts requests from any web origin
+- For single-machine use, start it with `--h 127.0.0.1`. For network access, put it behind a firewall or an authenticating reverse proxy.
+- CUDA, ROCm and others; Apple Silicon through the community-maintained vllm-metal plugin
+- Smaller community (${st.en('candle-vllm')} stars)
+- No ready-made Windows package, so Windows users should look at another server
+- Candle is Hugging Face\'s general-purpose Rust ML framework and ships no API server of its own in the way this project does; candle-vllm is a separate serving engine built on it (it currently builds against a fork of Candle maintained under guoqingbao).
+- The Python serving engine whose design candle-vllm follows
+- [vLLM Explained](/power-local-llm/vllm-explained)
+- Rust inference engine with OpenAI-compatible server; installers for macOS, Linux and Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Is there a vLLM written in Rust?
+- The vLLM project itself is Python. candle-vllm is an independent Rust server that follows its design, with continuous batching and PagedAttention, and cites the vLLM paper.
+- Is candle-vllm the same as Candle?
+- No. Candle is the Rust machine learning framework from Hugging Face; candle-vllm is an LLM server built on top of it, and the Candle README lists it as an external project.
+- Can candle-vllm run without a GPU?
+- The code falls back to the CPU and logs a warning when neither CUDA nor Metal is available. The project documents and packages GPU use only, so expect to build from source and test speed yourself.
+- Run `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, then start it with `candle-vllm --m <model-id>`. Read the script before piping it to a shell; source and Docker builds are the alternatives.
+- Who develops candle-vllm?
+- It lives in Eric Buehler\'s GitHub account, and Guoqing Bao has contributed the most commits and is named as package maintainer.
+- Does candle-vllm run on Windows?
+- There is no Windows package in the releases and the README documents only Linux with CUDA and macOS with Metal. A user question about Windows 11 on GitHub had no answer when this page was last updated.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release dates and the list of prebuilt packages.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Server code: bind address, CORS rule, routes and command-line flags.
+- https://github.com/EricLBuehler/mistral.rs
+- README of the Rust inference engine listed as an alternative.
+- https://github.com/vllm-project/vllm-metal
+- Community-maintained vLLM plugin for Apple Silicon.
+- [Local LLM run and serve tools compared](/power-local-llm/local-llm-run-serve-compared): inference engines, runtimes and gateways side by side.
+- candle-vllm-Rezension: LLM-Server im vLLM-Stil in Rust
+- candle-vllm-Test: LLM-Server in Rust auf Candle-Basis
+- candle-vllm ist ein kostenloser LLM-Server in Rust auf Candle-Basis mit OpenAI-kompatibler API für CUDA unter Linux und Metal unter macOS. Mit Grenzen.
+- Kostenlos und quelloffen unter der MIT-Lizenz
+- In Rust geschriebener Server auf Hugging Faces Candle-Framework
+- Fertige Pakete für CUDA unter Linux und Metal auf Apple Silicon; kein Windows-Paket
+- OpenAI-kompatible Endpunkte für Chat und Embeddings, optionale Weboberfläche
+- Lauscht standardmäßig auf allen Netzwerkschnittstellen, im geteilten Netz also vorher absichern
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- Zusammenfassung: candle-vllm
+- candle-vllm ist ein Programm, das ein KI-Sprachmodell auf dem eigenen Computer oder Server ausführt und anderen Apps im Anfrageformat der OpenAI-API zur Verfügung stellt. Viele dafür gebaute Tools lassen sich nach Änderung der Basis-URL nutzen. Es ist in Rust geschrieben und übernimmt das Serving-De
+- Aufgebaut auf Hugging Faces Candle-Framework; das Repository gehört zu EricLBuehler, die meisten Commits stammen von Guoqing Bao (guoqingbao)
+- Läuft auf NVIDIA CUDA (Linux) und Apple Metal (macOS); findet der Code keine GPU, weicht er auf die CPU aus
+- ${st.de('candle-vllm')} GitHub-Stars
+- Neuestes Release v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}
+- **candle-vllm ist eine kostenlose, quelloffene LLM-Inferenz- und Serving-Engine, die vollständig in Rust geschrieben ist und auf Hugging Faces Candle-Machine-Learning-Framework aufbaut – nicht auf Python.** Der Quellcode liegt auf GitHub im Konto von EricLBuehler.
+- Entwickler: Eric Buehler (Inhaber des Repositorys und Lizenzgeber) und Guoqing Bao (die meisten Commits, als Paket-Maintainer genannt)
+- Umfang: ${st.de('candle-vllm')} GitHub-Stars und unter 100 Forks
+- Optionale integrierte Weboberfläche: mit `--ui-server`; sie nutzt den API-Port minus eins (1999, wenn die API auf 2000 läuft)
+- Multi-GPU und Multi-Node: tensor-parallele Inferenz (laut README muss die GPU-Anzahl eine Zweierpotenz sein) und TCP-basierte Koordination mehrerer Rechner ohne MPI
+- Vom Server registrierte Endpunkte: `/v1/chat/completions`, `/v1/models` und `/v1/embeddings`; eine ältere Route `/v1/completions` ist im Servercode nicht zu finden
+- Spekulatives Decoding für Qwen3.5-, 3.6- und 3.8-Modelle: MTP und DFlash2. DFlash2 kam nach Release v0.9.1 hinzu und erfordert daher einen Quellbau
+- Server-Prozess oder Rust-Bibliothek. CUDA 11/12/13 unter Linux, Metal auf Apple Silicon; CPU-Fallback im Code, aber kein fertiges CPU-Paket.
+- Ein-Zeilen-Shell-Skript (DEB oder Binärdatei), `cargo install` aus dem Quellcode mit CUDA- oder Metal-Features oder ein Docker-Build.
+- Kein Windows-Paket in den Releases, und die README beschreibt keine Windows-Einrichtung.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}.
+- Fertige Pakete (Linux-DEB und Archive, macOS-Archiv)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Das Installationsskript wählt das Paket passend zur GPU. Builds mit CUDA 12.6 brauchen den NVIDIA-Treiber 525.60.13 oder neuer, Builds mit CUDA 13.0 (ab sm90) 580.65.06 oder neuer. Unter Linux ohne NVIDIA-GPU bricht das Skript ab, sofern Sie keine Plattform manuell setzen. Einen grafischen Installer
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- **Standardmäßig lauscht candle-vllm auf `0.0.0.0`, also auf allen Netzwerkschnittstellen des Rechners und nicht nur lokal.** Die folgenden Punkte stammen aus dem Quellcode des Servers.
+- Die Bind-Adresse ist standardmäßig `0.0.0.0`, Port 2000
+- Im Servercode ist keine API-Key-Prüfung für die Endpunkte zu finden
+- Die CORS-Regel akzeptiert Anfragen von jeder Web-Herkunft
+- Für die Nutzung auf nur einem Rechner starten Sie den Server mit `--h 127.0.0.1`. Für den Netzwerkzugriff gehört er hinter eine Firewall oder einen Reverse-Proxy mit Authentifizierung.
+- CUDA, ROCm und weitere; Apple Silicon über das von der Community gepflegte Plugin vllm-metal
+- Kleinere Community (${st.de('candle-vllm')} Stars)
+- Kein fertiges Windows-Paket; Windows-Nutzer sollten einen anderen Server prüfen
+- Candle ist Hugging Faces universelles Rust-ML-Framework und bringt keinen API-Server wie dieses Projekt mit; candle-vllm ist eine eigene Serving-Engine darauf (derzeit auf Basis eines unter guoqingbao gepflegten Forks von Candle).
+- Die Python-Serving-Engine, an deren Design sich candle-vllm orientiert
+- [vLLM erklärt](/de/power-local-llm/vllm-explained)
+- Rust-Engine mit OpenAI-kompatiblem Server; Installer für macOS, Linux, Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Gibt es ein in Rust geschriebenes vLLM?
+- Das vLLM-Projekt selbst ist in Python geschrieben. candle-vllm ist ein unabhängiger Rust-Server, der dessen Design mit Continuous Batching und PagedAttention folgt und das vLLM-Paper zitiert.
+- Ist candle-vllm dasselbe wie Candle?
+- Nein. Candle ist das Rust-Framework für Machine Learning von Hugging Face; candle-vllm ist ein darauf aufbauender LLM-Server, den die Candle-README als externes Projekt aufführt.
+- Läuft candle-vllm ohne GPU?
+- Der Code weicht auf die CPU aus und gibt eine Warnung aus, wenn weder CUDA noch Metal verfügbar ist. Dokumentiert und paketiert ist nur der GPU-Betrieb; rechnen Sie also mit einem Quellbau und testen Sie die Geschwindigkeit selbst.
+- Führen Sie `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` aus und starten Sie mit `candle-vllm --m <model-id>`. Lesen Sie das Skript vorher; Alternativen sind Quellbau und Docker.
+- Wer entwickelt candle-vllm?
+- Das Projekt liegt im GitHub-Konto von Eric Buehler; die meisten Commits stammen von Guoqing Bao, der auch als Paket-Maintainer genannt ist.
+- Läuft candle-vllm unter Windows?
+- In den Releases gibt es kein Windows-Paket, und die README beschreibt nur Linux mit CUDA und macOS mit Metal. Eine Nutzerfrage zu Windows 11 auf GitHub war beim letzten Update dieser Seite unbeantwortet.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release-Daten und Liste der fertigen Pakete.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Servercode: Bind-Adresse, CORS-Regel, Routen und Kommandozeilenoptionen.
+- https://github.com/EricLBuehler/mistral.rs
+- README der als Alternative genannten Rust-Inferenz-Engine.
+- https://github.com/vllm-project/vllm-metal
+- Von der Community gepflegtes vLLM-Plugin für Apple Silicon.
+- [Tools zum Ausführen und Bereitstellen lokaler LLMs im Vergleich](/de/power-local-llm/local-llm-run-serve-compared): Inferenz-Engines, Laufzeiten und Gateways nebeneinander.
+- candle-vllm : serveur LLM en Rust de style vLLM, sur Candle
+- candle-vllm : test du serveur vLLM en Rust sur Candle
+- candle-vllm est un serveur LLM gratuit écrit en Rust sur Candle, avec une API compatible OpenAI pour CUDA sous Linux et Metal sur macOS. Limites incluses.
+- Gratuit et open source sous licence MIT
+- Serveur écrit en Rust sur le framework Candle de Hugging Face
+- Paquets prêts pour CUDA sous Linux et Metal sur Apple Silicon ; aucun paquet Windows
+- Points d\'accès de chat et d\'embeddings compatibles OpenAI, interface web en option
+- Écoute par défaut sur toutes les interfaces réseau : à restreindre sur un réseau partagé
+- Vérifiez d\'abord les réglages réseau
+- Points clés : candle-vllm
+- candle-vllm est un programme qui exécute un modèle de langage sur votre ordinateur ou votre serveur et le met à disposition d\'autres applications au format de l\'API OpenAI. Beaucoup d\'outils conçus pour cette API fonctionnent après un changement d\'URL de base. Écrit en Rust, il reprend la concep
+- Construit sur le framework Candle de Hugging Face ; le dépôt est celui d\'EricLBuehler et Guoqing Bao (guoqingbao) a le plus de commits
+- Fonctionne sur NVIDIA CUDA (Linux) et Apple Metal (macOS) ; sans GPU détecté, le code bascule sur le CPU
+- ${st.fr('candle-vllm')} étoiles GitHub
+- Dernière version v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}
+- **candle-vllm est un moteur d\'inférence et de serving LLM gratuit et open source, écrit entièrement en Rust, construit sur le framework de machine learning Candle de Hugging Face plutôt qu\'en Python.** Son code source est sur GitHub, dans le compte d\'EricLBuehler.
+- Développeurs : Eric Buehler (propriétaire du dépôt et titulaire de la licence) et Guoqing Bao (le plus de commits, désigné mainteneur du paquet)
+- Échelle : ${st.fr('candle-vllm')} étoiles GitHub et moins de 100 forks
+- Interface web intégrée en option : ajoutez `--ui-server` ; elle écoute sur le port de l\'API moins un (1999 si l\'API est sur 2000)
+- Multi-GPU et multi-nœud : inférence en parallélisme de tenseurs (le nombre de GPU doit être une puissance de 2 selon le README) et coordination multi-nœud par TCP sans MPI
+- Points d\'accès enregistrés par le serveur : `/v1/chat/completions`, `/v1/models` et `/v1/embeddings` ; le code du serveur ne montre pas d\'ancienne route `/v1/completions`
+- Décodage spéculatif pour les modèles Qwen3.5, 3.6 et 3.8 : MTP et DFlash2. DFlash2 a été ajouté après la version v0.9.1 et demande donc une compilation depuis les sources
+- Processus serveur ou bibliothèque Rust. CUDA 11/12/13 sous Linux, Metal sur Apple Silicon ; repli CPU dans le code, sans paquet CPU prêt.
+- Script shell en une ligne (DEB ou binaire), `cargo install` depuis les sources avec CUDA ou Metal, ou build Docker.
+- Aucun paquet Windows dans les releases, et le README ne décrit aucune installation Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}.
+- Paquets prêts (DEB et archives Linux, archive macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Le script d\'installation choisit le paquet selon le GPU. Les builds CUDA 12.6 exigent le pilote NVIDIA 525.60.13 ou plus récent, les builds CUDA 13.0 (sm90 et au-delà) le 580.65.06 ou plus récent. Sous Linux sans GPU NVIDIA, le script s\'arrête sauf si vous indiquez la plateforme. Il n\'y a pas d\'
+- Vérifiez d\'abord les réglages réseau
+- **Par défaut, candle-vllm écoute sur `0.0.0.0`, c\'est-à-dire sur toutes les interfaces réseau de la machine et pas seulement en local.** Les points suivants viennent de la lecture du code du serveur.
+- L\'adresse d\'écoute par défaut est `0.0.0.0`, port 2000
+- Le code du serveur ne montre aucune vérification de clé API sur ses points d\'accès
+- La règle CORS accepte les requêtes de toute origine web
+- Pour un usage sur une seule machine, lancez-le avec `--h 127.0.0.1`. Pour un accès réseau, placez-le derrière un pare-feu ou un proxy inverse avec authentification.
+- CUDA, ROCm et autres ; Apple Silicon via le plugin communautaire vllm-metal
+- Communauté plus petite (${st.fr('candle-vllm')} étoiles)
+- Aucun paquet Windows prêt à l\'emploi ; sous Windows, regardez un autre serveur
+- Candle est le framework ML généraliste en Rust de Hugging Face et ne fournit pas de serveur d\'API comme ce projet ; candle-vllm est un moteur de service distinct construit dessus (il s\'appuie actuellement sur un fork de Candle maintenu sous guoqingbao).
+- Le moteur de service Python dont candle-vllm suit la conception
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained)
+- Moteur Rust avec serveur compatible OpenAI ; macOS, Linux et Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe-t-il un vLLM écrit en Rust ?
+- Le projet vLLM lui-même est en Python. candle-vllm est un serveur Rust indépendant qui suit sa conception, avec batching continu et PagedAttention, et cite l\'article de vLLM.
+- candle-vllm et Candle, est-ce la même chose ?
+- Non. Candle est le framework de machine learning en Rust de Hugging Face ; candle-vllm est un serveur LLM construit dessus, que le README de Candle cite comme projet externe.
+- candle-vllm fonctionne-t-il sans GPU ?
+- Le code bascule sur le CPU avec un avertissement si ni CUDA ni Metal ne sont disponibles. Seul l\'usage GPU est documenté et empaqueté : prévoyez une compilation et testez vous-même la vitesse.
+- Exécutez `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, puis lancez `candle-vllm --m <model-id>`. Lisez le script avant ; sinon compilez depuis les sources ou utilisez Docker.
+- Qui développe candle-vllm ?
+- Le projet est hébergé sur le compte GitHub d\'Eric Buehler ; Guoqing Bao a le plus de commits et il est désigné mainteneur du paquet.
+- candle-vllm fonctionne-t-il sous Windows ?
+- Les releases ne contiennent aucun paquet Windows et le README ne documente que Linux avec CUDA et macOS avec Metal. Une question d\'utilisateur sur Windows 11 sur GitHub était sans réponse lors de la dernière mise à jour de cette page.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Dates des versions et liste des paquets prêts.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Code du serveur : adresse d\'écoute, règle CORS, routes et options.
+- https://github.com/EricLBuehler/mistral.rs
+- README du moteur d\'inférence Rust cité comme alternative.
+- https://github.com/vllm-project/vllm-metal
+- Plugin vLLM communautaire pour Apple Silicon.
+- [Comparatif des outils pour exécuter et servir des LLM en local](/fr/power-local-llm/local-llm-run-serve-compared) : moteurs d\'inférence, runtimes et passerelles côte à côte.
+- candle-vllmレビュー: Candle上のRust製vLLM方式LLMサーバー
+- candle-vllm: Candle製Rust LLMサーバー
+- candle-vllmはRustのCandle上で作られた無料のLLMサーバーです。LinuxのCUDAとmacOSのMetalでOpenAI互換APIを提供します。導入方法と制限を解説。
+- Hugging FaceのCandleフレームワーク上にRustで書かれたサーバー
+- LinuxのCUDAとApple SiliconのMetal向けビルド済みパッケージあり。Windows向けはなし
+- OpenAI互換のチャットと埋め込みのエンドポイント、任意のWeb UI
+- 初期設定では全ネットワークインターフェースで待ち受けるため、共有ネットワークでは制限が必要
+- candle-vllmは、AIの言語モデルを自分のパソコンやサーバーで動かし、OpenAIのAPIと同じ形式で他のアプリから使えるようにするプログラムです。そのAPI向けのツールの多くは、接続先のベースURLを変えれば利用できます。Rustで書かれており、Python版vLLMのサービング設計を取り入れていますが、Pythonのコードは使っていません。
+- Hugging FaceのCandle上に構築。リポジトリはEricLBuehlerのもので、コミット数が最も多いのはGuoqing Bao（guoqingbao）
+- NVIDIA CUDA（Linux）とApple Metal（macOS）で動作。GPUが見つからない場合はCPUに切り替わる実装
+- GitHubスター数 ${st.ja('candle-vllm')}
+- 最新リリースはv0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}
+- **candle-vllmは、Pythonではなく完全にRustで書かれ、Hugging FaceのCandle機械学習フレームワーク上に構築された、無料・オープンソースのLLM推論・サービングエンジンです。** ソースコードはGitHubのEricLBuehlerのアカウントで公開されています。
+- 開発者: Eric Buehler（リポジトリ所有者でライセンスの著作権者）とGuoqing Bao（コミット数が最多でパッケージのメンテナーとして記載）
+- 規模: GitHubスター${st.ja('candle-vllm')}、フォークは100未満
+- 任意の内蔵Web UI: `--ui-server`を付けて起動。APIポートより1小さいポートで待ち受け（APIが2000なら1999）
+- マルチGPUとマルチノード: テンソル並列推論（READMEによるとGPU数は2の累乗）と、MPIを使わないTCPベースのノード間連携
+- サーバーが登録するエンドポイントは`/v1/chat/completions`、`/v1/models`、`/v1/embeddings`。旧形式の`/v1/completions`はサーバーのコードに見当たりません
+- Qwen3.5、3.6、3.8系モデルの投機的デコード: MTPとDFlash2。DFlash2はv0.9.1の後に追加されたため、ソースからのビルドが必要
+- サーバープロセスまたはRustライブラリ。LinuxはCUDA 11/12/13、Apple SiliconはMetal。CPUへの切り替えはコード内にありますが、CPU専用パッケージはありません。
+- 1行のシェルスクリプト（DEBまたはバイナリ）、CUDAかMetalを指定した`cargo install`、またはDockerビルド。
+- リリースにWindows向けパッケージはなく、READMEにもWindowsの手順はありません。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}。
+- ビルド済みパッケージ（LinuxのDEBとアーカイブ、macOSのアーカイブ）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- インストールスクリプトはGPUに合ったパッケージを選びます。CUDA 12.6版はNVIDIAドライバー525.60.13以上、CUDA 13.0版（sm90以降）は580.65.06以上が必要です。NVIDIA GPUのないLinuxでは、プラットフォームを手動指定しない限り停止します。GUIインストーラーはありません。
+- **candle-vllmは初期設定で`0.0.0.0`、つまり自分のPC内だけでなくマシンの全ネットワークインターフェースで待ち受けます。** 以下はサーバーのソースコードを読んで確認した内容です。
+- 待ち受けアドレスの初期値は`0.0.0.0`、ポートは2000
+- サーバーのコードにはエンドポイントのAPIキー確認が見当たりません
+- CORS設定はあらゆるWebオリジンからのリクエストを受け付けます
+- 1台だけで使う場合は`--h 127.0.0.1`を付けて起動してください。ネットワーク越しに使う場合は、ファイアウォールか認証付きリバースプロキシの内側に置いてください。
+- CUDA、ROCmなど。Apple Siliconはコミュニティ管理のvllm-metalプラグイン経由
+- 小規模なコミュニティ（スター${st.ja('candle-vllm')}）
+- Windows向けのビルド済みパッケージがないため、Windowsでは別のサーバーを検討
+- CandleはHugging Faceの汎用Rust機械学習フレームワークで、本プロジェクトのようなAPIサーバーではありません。candle-vllmはその上に作られた別のサービングエンジンです（現在はguoqingbao管理のCandleフォークを使ってビルド）。
+- candle-vllmが設計の手本にしたPython製サービングエンジン
+- [vLLM解説](/ja/power-local-llm/vllm-explained)
+- OpenAI互換サーバー付きのRust推論エンジン。macOS・Linux・Windows対応
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM本体はPython製です。candle-vllmは独立したRust製サーバーで、連続バッチ処理やPagedAttentionなどの設計を踏襲し、vLLMの論文を参照しています。
+- candle-vllmとCandleは同じですか？
+- 違います。CandleはHugging FaceのRust機械学習フレームワークで、candle-vllmはその上に作られたLLMサーバーです。CandleのREADMEでは外部プロジェクトとして紹介されています。
+- CUDAもMetalも使えない場合、コードは警告を出してCPUに切り替わります。文書化とパッケージ配布があるのはGPU利用だけなので、ソースからビルドして速度を自分で確かめる前提になります。
+- candle-vllmはどうやってインストールしますか？
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`を実行し、`candle-vllm --m <model-id>`で起動します。実行前にスクリプトを読んでください。ソースビルドとDockerも使えます。
+- Eric BuehlerのGitHubアカウントで公開されており、コミット数が最も多くパッケージのメンテナーとして記載されているのはGuoqing Baoです。
+- candle-vllmはWindowsで動きますか？
+- リリースにWindows向けパッケージはなく、READMEが扱うのはCUDAのLinuxとMetalのmacOSだけです。GitHubに投稿されたWindows 11に関する利用者の質問は、このページの最終更新時点で未回答でした。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- サーバーのコード: 待ち受けアドレス、CORS設定、ルート、起動オプション。
+- https://github.com/EricLBuehler/mistral.rs
+- 代替候補として挙げたRust推論エンジンのREADME。
+- https://github.com/vllm-project/vllm-metal
+- コミュニティ管理のApple Silicon向けvLLMプラグイン。
+- [ローカルLLMの実行・配信ツール比較](/ja/power-local-llm/local-llm-run-serve-compared): 推論エンジン、ランタイム、ゲートウェイを横並びで比較。
+- candle-vllm评测：基于Candle的Rust版vLLM风格LLM服务器
+- candle-vllm：基于Candle的Rust推理服务器
+- candle-vllm是用Rust基于Candle开发的免费大模型服务器，在Linux的CUDA和macOS的Metal上提供OpenAI兼容API。本文介绍安装方法、网络默认设置与局限。
+- 基于Hugging Face的Candle框架、用Rust编写的服务器
+- 提供Linux CUDA和Apple Silicon Metal的预编译包，没有Windows包
+- 默认监听所有网络接口，在共享网络中使用前应加以限制
+- candle-vllm是一个在自己的电脑或服务器上运行AI语言模型的程序，并以OpenAI API的请求格式供其他应用调用，许多为该API开发的工具改一下基础URL即可使用。它用Rust编写，借鉴了Python项目vLLM的服务设计，但没有沿用其Python代码。
+- 基于Hugging Face的Candle框架；仓库属于EricLBuehler，提交最多的是Guoqing Bao（guoqingbao）
+- 运行于NVIDIA CUDA（Linux）和Apple Metal（macOS）；检测不到GPU时代码会回退到CPU
+- GitHub星标数 ${st.zh('candle-vllm')}
+- 最新版本v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}
+- **candle-vllm是一个免费、开源的LLM推理与服务引擎，完全用Rust编写，构建在Hugging Face的Candle机器学习框架之上，而不是Python。**源代码托管在GitHub上EricLBuehler的账户下。
+- 开发者：Eric Buehler（仓库所有者和许可证版权人）与Guoqing Bao（提交最多，列为软件包维护者）
+- 规模：GitHub星标${st.zh('candle-vllm')}，分支不到100个
+- 可选内置Web界面：加上`--ui-server`启动，监听端口为API端口减一（API为2000时是1999）
+- 多GPU与多节点：张量并行推理（README要求GPU数量为2的幂），以及无需MPI、基于TCP的多节点协调
+- 服务器注册的接口有`/v1/chat/completions`、`/v1/models`和`/v1/embeddings`；服务器代码中没有旧式的`/v1/completions`路由
+- 针对Qwen3.5、3.6、3.8系列模型的推测解码：MTP和DFlash2。DFlash2在v0.9.1发布后加入，需要从源码编译
+- 服务器进程或Rust库。Linux上支持CUDA 11/12/13，Apple Silicon上支持Metal；代码内有CPU回退，但没有纯CPU预编译包。
+- 一行shell脚本（DEB或二进制）、带CUDA或Metal特性的`cargo install`源码编译，或Docker构建。
+- 发布页没有Windows安装包，README也没有Windows的安装说明。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}。
+- 预编译包（Linux的DEB和压缩包、macOS压缩包）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 安装脚本会根据GPU选择软件包。CUDA 12.6版本需要NVIDIA驱动525.60.13或更高，CUDA 13.0版本（sm90及以上）需要580.65.06或更高。在没有NVIDIA GPU的Linux上，除非手动指定平台，脚本会直接退出。没有图形化安装程序。
+- **candle-vllm默认监听`0.0.0.0`，也就是机器的所有网络接口，而不只是本机。** 以下几点来自对服务器源码的阅读。
+- 单机使用时请用`--h 127.0.0.1`启动；需要网络访问时，请放在防火墙或带身份验证的反向代理之后。
+- CUDA、ROCm等；Apple Silicon通过社区维护的vllm-metal插件支持
+- 社区规模较小（星标${st.zh('candle-vllm')}）
+- 没有现成的Windows安装包，Windows用户应考虑其他服务器
+- Candle是Hugging Face的通用Rust机器学习框架，并不像本项目那样提供API服务器；candle-vllm是构建在它之上的独立推理服务引擎（目前基于guoqingbao维护的Candle分支编译）。
+- candle-vllm在设计上参照的Python推理服务引擎
+- [vLLM详解](/zh/power-local-llm/vllm-explained)
+- 带OpenAI兼容服务器的Rust推理引擎，支持macOS、Linux和Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM项目本身是用Python编写的。candle-vllm是一个独立的Rust服务器，沿用了连续批处理和PagedAttention等设计，并引用了vLLM论文。
+- 不是。Candle是Hugging Face的Rust机器学习框架；candle-vllm是构建在其上的LLM服务器，Candle的README把它列为外部项目。
+- 当CUDA和Metal都不可用时，代码会给出警告并回退到CPU。项目只为GPU场景提供文档和安装包，因此需要自行从源码编译并测试速度。
+- 执行`curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`，然后用`candle-vllm --m <model-id>`启动。运行前请先阅读脚本，也可以从源码编译或使用Docker。
+- 项目托管在Eric Buehler的GitHub账户下，提交最多并被列为软件包维护者的是Guoqing Bao。
+- candle-vllm能在Windows上运行吗？
+- 发布页没有Windows安装包，README只介绍带CUDA的Linux和带Metal的macOS。GitHub上一位用户关于Windows 11的提问，在本页最后更新时仍无回复。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 服务器代码：监听地址、CORS规则、路由和命令行参数。
+- https://github.com/EricLBuehler/mistral.rs
+- 作为替代方案列出的Rust推理引擎的README。
+- https://github.com/vllm-project/vllm-metal
+- 社区维护的Apple Silicon版vLLM插件。
+- [本地LLM运行与服务工具对比](/zh/power-local-llm/local-llm-run-serve-compared)：推理引擎、运行时与网关并列对比。
+- Reseña de candle-vllm: servidor LLM estilo vLLM en Rust
+- candle-vllm: servidor LLM en Rust basado en Candle
+- candle-vllm es un servidor LLM gratuito en Rust sobre Candle, con API compatible con OpenAI para CUDA en Linux y Metal en macOS. Con sus límites.
+- Gratuito y de código abierto con licencia MIT
+- Servidor escrito en Rust sobre el framework Candle de Hugging Face
+- Paquetes listos para CUDA en Linux y Metal en Apple Silicon; sin paquete para Windows
+- Endpoints de chat y embeddings compatibles con OpenAI, interfaz web opcional
+- Por defecto escucha en todas las interfaces de red: restríngelo en una red compartida
+- Revisa primero la configuración de red
+- Puntos clave: candle-vllm
+- candle-vllm es un programa que ejecuta un modelo de lenguaje en tu propio ordenador o servidor y lo ofrece a otras aplicaciones con el formato de la API de OpenAI. Muchas herramientas creadas para esa API funcionan tras cambiar la URL base. Está escrito en Rust y toma el diseño de servicio del proye
+- Construido sobre el framework Candle de Hugging Face; el repositorio es de EricLBuehler y Guoqing Bao (guoqingbao) tiene más commits
+- Funciona con NVIDIA CUDA (Linux) y Apple Metal (macOS); si no detecta GPU, el código pasa a la CPU
+- ${st.es('candle-vllm')} estrellas en GitHub
+- Última versión v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}
+- **candle-vllm es un motor de inferencia y serving de LLM gratuito y de código abierto, escrito enteramente en Rust, construido sobre el framework de machine learning Candle de Hugging Face en lugar de sobre Python.** Su código está en GitHub, en la cuenta de EricLBuehler.
+- Desarrolladores: Eric Buehler (dueño del repositorio y titular de la licencia) y Guoqing Bao (más commits, figura como mantenedor del paquete)
+- Escala: ${st.es('candle-vllm')} estrellas en GitHub y menos de 100 forks
+- Interfaz web integrada opcional: añade `--ui-server`; escucha en el puerto de la API menos uno (1999 si la API está en el 2000)
+- Multi-GPU y multinodo: inferencia con paralelismo de tensores (según el README, el número de GPU debe ser potencia de 2) y coordinación entre nodos por TCP sin MPI
+- Endpoints registrados por el servidor: `/v1/chat/completions`, `/v1/models` y `/v1/embeddings`; el código del servidor no muestra la ruta antigua `/v1/completions`
+- Decodificación especulativa para modelos Qwen3.5, 3.6 y 3.8: MTP y DFlash2. DFlash2 se añadió después de la versión v0.9.1, así que requiere compilar desde el código
+- Proceso servidor o biblioteca Rust. CUDA 11/12/13 en Linux, Metal en Apple Silicon; respaldo en CPU en el código, sin paquete solo CPU.
+- Script de shell de una línea (DEB o binario), `cargo install` desde el código con CUDA o Metal, o compilación con Docker.
+- No hay paquete para Windows en las releases y el README no documenta instalación en Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}.
+- Paquetes listos (DEB y archivos para Linux, archivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- El script elige el paquete según la GPU. Las compilaciones con CUDA 12.6 necesitan el controlador NVIDIA 525.60.13 o posterior y las de CUDA 13.0 (sm90 en adelante) el 580.65.06 o posterior. En Linux sin GPU NVIDIA el script se detiene salvo que indiques la plataforma. No hay instalador gráfico.
+- Revisa primero la configuración de red
+- **Por defecto candle-vllm escucha en `0.0.0.0`, es decir, en todas las interfaces de red del equipo y no solo en local.** Los puntos siguientes salen del código fuente del servidor.
+- La dirección de escucha por defecto es `0.0.0.0`, puerto 2000
+- El código del servidor no muestra comprobación de clave API en sus endpoints
+- La regla CORS acepta peticiones de cualquier origen web
+- Para usarlo en un solo equipo, arráncalo con `--h 127.0.0.1`. Para acceso por red, colócalo detrás de un cortafuegos o de un proxy inverso con autenticación.
+- CUDA, ROCm y otros; Apple Silicon con el plugin comunitario vllm-metal
+- Comunidad más pequeña (${st.es('candle-vllm')} estrellas)
+- No hay paquete listo para Windows; en Windows conviene mirar otro servidor
+- Candle es el framework de ML de propósito general en Rust de Hugging Face y no incluye un servidor de API como este proyecto; candle-vllm es un motor de servicio aparte construido sobre él (hoy compila contra un fork de Candle mantenido bajo guoqingbao).
+- El motor de servicio en Python cuyo diseño sigue candle-vllm
+- [vLLM explicado](/es/power-local-llm/vllm-explained)
+- Motor en Rust con servidor compatible con OpenAI; macOS, Linux y Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- ¿Existe un vLLM escrito en Rust?
+- El proyecto vLLM está escrito en Python. candle-vllm es un servidor Rust independiente que sigue su diseño, con batching continuo y PagedAttention, y cita el artículo de vLLM.
+- ¿candle-vllm es lo mismo que Candle?
+- No. Candle es el framework de machine learning en Rust de Hugging Face; candle-vllm es un servidor LLM construido sobre él, que el README de Candle menciona como proyecto externo.
+- ¿Funciona candle-vllm sin GPU?
+- El código pasa a la CPU y muestra un aviso cuando no hay CUDA ni Metal. Solo el uso con GPU está documentado y empaquetado, así que cuenta con compilar desde el código y medir la velocidad tú mismo.
+- Ejecuta `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` y arranca con `candle-vllm --m <model-id>`. Lee el script antes; las alternativas son compilar o usar Docker.
+- ¿Quién desarrolla candle-vllm?
+- Está en la cuenta de GitHub de Eric Buehler; Guoqing Bao tiene más commits y figura como mantenedor del paquete.
+- ¿candle-vllm funciona en Windows?
+- Las releases no incluyen paquete para Windows y el README solo documenta Linux con CUDA y macOS con Metal. Una pregunta de un usuario sobre Windows 11 en GitHub seguía sin respuesta en la última actualización de esta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Fechas de las versiones y lista de paquetes listos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código del servidor: dirección de escucha, regla CORS, rutas y opciones.
+- https://github.com/EricLBuehler/mistral.rs
+- README del motor de inferencia en Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitario de vLLM para Apple Silicon.
+- [Comparativa de herramientas para ejecutar y servir LLM en local](/es/power-local-llm/local-llm-run-serve-compared): motores de inferencia, runtimes y pasarelas.
+- Análise do candle-vllm: servidor LLM estilo vLLM em Rust
+- candle-vllm: servidor LLM em Rust baseado no Candle
+- candle-vllm é um servidor LLM gratuito em Rust sobre o Candle, com API compatível com a OpenAI para CUDA no Linux e Metal no macOS. Veja os limites.
+- Gratuito e de código aberto sob a licença MIT
+- Servidor escrito em Rust sobre o framework Candle da Hugging Face
+- Pacotes prontos para CUDA no Linux e Metal no Apple Silicon; sem pacote para Windows
+- Endpoints de chat e embeddings compatíveis com a OpenAI, interface web opcional
+- Por padrão escuta em todas as interfaces de rede: restrinja em redes compartilhadas
+- Confira primeiro os padrões de rede
+- Pontos principais: candle-vllm
+- O candle-vllm é um programa que executa um modelo de linguagem no seu próprio computador ou servidor e o oferece a outros aplicativos no formato da API da OpenAI. Muitas ferramentas feitas para essa API funcionam depois de trocar a URL base. Ele é escrito em Rust e adota o desenho de serviço do proj
+- Construído sobre o framework Candle da Hugging Face; o repositório é de EricLBuehler e Guoqing Bao (guoqingbao) tem mais commits
+- Roda em NVIDIA CUDA (Linux) e Apple Metal (macOS); sem GPU detectada, o código passa para a CPU
+- ${st.pt('candle-vllm')} estrelas no GitHub
+- Versão mais recente v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}
+- **O candle-vllm é um mecanismo de inferência e serving de LLM gratuito e open source, escrito inteiramente em Rust, construído sobre o framework de machine learning Candle da Hugging Face, em vez de sobre Python.** O código está no GitHub, na conta de EricLBuehler.
+- Desenvolvedores: Eric Buehler (dono do repositório e titular da licença) e Guoqing Bao (mais commits, listado como mantenedor do pacote)
+- Escala: ${st.pt('candle-vllm')} estrelas no GitHub e menos de 100 forks
+- Interface web integrada opcional: adicione `--ui-server`; ela usa a porta da API menos um (1999 quando a API está na 2000)
+- Multi-GPU e multinó: inferência com paralelismo de tensores (segundo o README, o número de GPUs deve ser potência de 2) e coordenação entre nós por TCP sem MPI
+- Endpoints registrados pelo servidor: `/v1/chat/completions`, `/v1/models` e `/v1/embeddings`; o código do servidor não mostra a rota antiga `/v1/completions`
+- Decodificação especulativa para modelos Qwen3.5, 3.6 e 3.8: MTP e DFlash2. O DFlash2 entrou depois da versão v0.9.1, então exige compilar a partir do código
+- Processo servidor ou biblioteca Rust. CUDA 11/12/13 no Linux, Metal no Apple Silicon; alternativa em CPU no código, sem pacote só para CPU.
+- Script de shell em uma linha (DEB ou binário), `cargo install` a partir do código com CUDA ou Metal, ou build com Docker.
+- Não há pacote para Windows nas releases e o README não documenta instalação no Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}.
+- Pacotes prontos (DEB e arquivos para Linux, arquivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- O script escolhe o pacote conforme a GPU. Builds com CUDA 12.6 precisam do driver NVIDIA 525.60.13 ou mais novo, e builds com CUDA 13.0 (sm90 em diante) do 580.65.06 ou mais novo. No Linux sem GPU NVIDIA o script para, a menos que você informe a plataforma. Não há instalador gráfico.
+- Confira primeiro os padrões de rede
+- **Por padrão, o candle-vllm escuta em `0.0.0.0`, ou seja, em todas as interfaces de rede da máquina e não apenas localmente.** Os pontos abaixo vêm do código-fonte do servidor.
+- O endereço de escuta padrão é `0.0.0.0`, porta 2000
+- O código do servidor não mostra verificação de chave de API nos endpoints
+- A regra de CORS aceita requisições de qualquer origem web
+- Para uso em uma só máquina, inicie com `--h 127.0.0.1`. Para acesso pela rede, coloque atrás de um firewall ou de um proxy reverso com autenticação.
+- CUDA, ROCm e outros; Apple Silicon pelo plugin comunitário vllm-metal
+- Comunidade menor (${st.pt('candle-vllm')} estrelas)
+- Não há pacote pronto para Windows; nesse sistema vale procurar outro servidor
+- O Candle é o framework de ML de uso geral em Rust da Hugging Face e não traz um servidor de API como este projeto; o candle-vllm é um motor de serviço separado construído sobre ele (hoje compila contra um fork do Candle mantido sob guoqingbao).
+- O motor de serviço em Python cujo desenho o candle-vllm segue
+- [vLLM explicado](/pt/power-local-llm/vllm-explained)
+- Motor em Rust com servidor compatível com a OpenAI; macOS, Linux e Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe um vLLM escrito em Rust?
+- O projeto vLLM em si é em Python. O candle-vllm é um servidor Rust independente que segue o mesmo desenho, com batching contínuo e PagedAttention, e cita o artigo do vLLM.
+- candle-vllm é a mesma coisa que Candle?
+- Não. O Candle é o framework de machine learning em Rust da Hugging Face; o candle-vllm é um servidor LLM construído sobre ele, citado no README do Candle como projeto externo.
+- O candle-vllm roda sem GPU?
+- O código passa para a CPU e emite um aviso quando não há CUDA nem Metal. Só o uso com GPU é documentado e empacotado, então conte em compilar a partir do código e medir a velocidade você mesmo.
+- Execute `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` e inicie com `candle-vllm --m <model-id>`. Leia o script antes; as alternativas são compilar ou usar Docker.
+- Quem desenvolve o candle-vllm?
+- O projeto fica na conta de Eric Buehler no GitHub; Guoqing Bao tem mais commits e é listado como mantenedor do pacote.
+- O candle-vllm roda no Windows?
+- As releases não trazem pacote para Windows e o README documenta apenas Linux com CUDA e macOS com Metal. Uma pergunta de usuário sobre Windows 11 no GitHub estava sem resposta na última atualização desta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Datas das versões e lista de pacotes prontos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código do servidor: endereço de escuta, regra de CORS, rotas e opções.
+- https://github.com/EricLBuehler/mistral.rs
+- README do motor de inferência em Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitário do vLLM para Apple Silicon.
+- [Comparativo de ferramentas para executar e servir LLMs localmente](/pt/power-local-llm/local-llm-run-serve-compared): motores de inferência, runtimes e gateways.
+- مراجعة candle-vllm: خادم LLM بلغة Rust على نمط vLLM
+- candle-vllm: خادم LLM بلغة Rust مبني على Candle
+- candle-vllm خادم LLM مجاني بلغة Rust مبني على Candle، بواجهة متوافقة مع OpenAI على CUDA في Linux وMetal في macOS. مع طريقة التثبيت والقيود.
+- مجاني ومفتوح المصدر برخصة MIT
+- خادم مكتوب بلغة Rust على إطار Candle من Hugging Face
+- حزم جاهزة لـ CUDA على Linux وMetal على Apple Silicon، ولا توجد حزمة لنظام Windows
+- نقاط وصول للمحادثة والتضمينات متوافقة مع OpenAI وواجهة ويب اختيارية
+- يستمع افتراضيًا على جميع واجهات الشبكة، لذا قيّده قبل استخدامه في شبكة مشتركة
+- راجع إعدادات الشبكة الافتراضية أولًا
+- النقاط الرئيسية: candle-vllm
+- candle-vllm برنامج يشغّل نموذج ذكاء اصطناعي لغويًا على حاسوبك أو خادمك ويتيحه للتطبيقات الأخرى بصيغة طلبات واجهة OpenAI نفسها، فتعمل معه أدوات كثيرة بعد تغيير العنوان الأساسي. وهو مكتوب بلغة Rust ويأخذ تصميم الخدمة من مشروع vLLM المكتوب بلغة Python دون إعادة استخدام شيفرته.
+- مبني على إطار Candle من Hugging Face؛ المستودع تابع لـ EricLBuehler وصاحب أكبر عدد من التعديلات هو Guoqing Bao ‏(guoqingbao)
+- يعمل على NVIDIA CUDA ‏(Linux) وApple Metal ‏(macOS)؛ وإذا لم يجد معالج رسوميات ينتقل إلى المعالج المركزي
+- ${st.ar('candle-vllm')} نجمة على GitHub
+- أحدث إصدار v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}
+- **candle-vllm هو محرك استدلال وتقديم مجاني ومفتوح المصدر للنماذج اللغوية الكبيرة، مكتوب بالكامل بلغة Rust، ومبني على إطار عمل Candle للتعلم الآلي من Hugging Face بدلاً من Python.** شيفرته المصدرية على GitHub في حساب EricLBuehler.
+- المطورون: Eric Buehler (مالك المستودع وصاحب حقوق الرخصة) وGuoqing Bao (أكثر التعديلات، ومذكور بصفته مشرف الحزمة)
+- الحجم: ${st.ar('candle-vllm')} نجمة على GitHub وأقل من 100 تفرّع
+- واجهة ويب مدمجة اختيارية: أضف `--ui-server`، وتعمل على منفذ الواجهة البرمجية ناقص واحد (1999 حين تكون الواجهة على 2000)
+- تعدد معالجات الرسوميات والعقد: استدلال متوازي للموترات (عدد المعالجات يجب أن يكون من قوى العدد 2 بحسب README) وتنسيق بين العقد عبر TCP دون MPI
+- نقاط الوصول التي يسجلها الخادم: `/v1/chat/completions` و`/v1/models` و`/v1/embeddings`؛ ولا يظهر في شيفرة الخادم المسار القديم `/v1/completions`
+- فك ترميز تخميني لنماذج Qwen3.5 و3.6 و3.8: ‏MTP وDFlash2. أضيف DFlash2 بعد الإصدار v0.9.1، لذا يتطلب البناء من المصدر
+- عملية خادم أو مكتبة Rust. ‏CUDA 11/12/13 على Linux وMetal على Apple Silicon؛ الانتقال للمعالج المركزي موجود في الشيفرة دون حزمة خاصة به.
+- سكربت shell من سطر واحد (DEB أو ملف ثنائي)، أو `cargo install` من المصدر مع CUDA أو Metal، أو بناء Docker.
+- لا توجد حزمة Windows ضمن الإصدارات، ولا يصف README طريقة إعداد على Windows.
+- v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}.
+- حزم جاهزة (DEB وأرشيفات Linux، وأرشيف macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- يختار سكربت التثبيت الحزمة حسب معالج الرسوميات. تتطلب نسخ CUDA 12.6 تعريف NVIDIA ‏525.60.13 أو أحدث، ونسخ CUDA 13.0 ‏(sm90 فما فوق) تعريف 580.65.06 أو أحدث. على Linux دون معالج NVIDIA يتوقف السكربت ما لم تحدد المنصة يدويًا. لا يوجد مثبّت رسومي.
+- راجع إعدادات الشبكة الافتراضية أولًا
+- **يستمع candle-vllm افتراضيًا على `0.0.0.0`، أي على جميع واجهات الشبكة في الجهاز لا على جهازك وحده.** النقاط التالية مستخلصة من قراءة شيفرة الخادم.
+- عنوان الاستماع الافتراضي `0.0.0.0` والمنفذ 2000
+- لا تُظهر شيفرة الخادم أي تحقق من مفتاح API على نقاط الوصول
+- تقبل قاعدة CORS الطلبات من أي مصدر ويب
+- للاستخدام على جهاز واحد شغّله بالخيار `--h 127.0.0.1`. وللوصول عبر الشبكة ضعه خلف جدار ناري أو وكيل عكسي يتحقق من الهوية.
+- CUDA وROCm وغيرها؛ وApple Silicon عبر إضافة vllm-metal التي يصونها المجتمع
+- مجتمع أصغر (${st.ar('candle-vllm')} نجمة)
+- لا توجد حزمة جاهزة لنظام Windows، لذا ينبغي لمستخدميه النظر في خادم آخر
+- Candle إطار تعلم آلي عام بلغة Rust من Hugging Face ولا يقدم خادم واجهة برمجية كهذا المشروع؛ أما candle-vllm فمحرك خدمة منفصل مبني عليه (ويُبنى حاليًا على تفرّع من Candle تحت حساب guoqingbao).
+- محرك الخدمة بلغة Python الذي يتبع candle-vllm تصميمه
+- [شرح vLLM](/ar/power-local-llm/vllm-explained)
+- محرك استدلال بلغة Rust بخادم متوافق مع OpenAI لأنظمة macOS وLinux وWindows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- هل يوجد vLLM مكتوب بلغة Rust؟
+- مشروع vLLM نفسه مكتوب بلغة Python. أما candle-vllm فخادم Rust مستقل يتبع تصميمه بالتجميع المستمر وPagedAttention ويستشهد بورقة vLLM البحثية.
+- هل candle-vllm هو نفسه Candle؟
+- لا. Candle إطار التعلم الآلي بلغة Rust من Hugging Face، وcandle-vllm خادم LLM مبني فوقه، ويذكره README الخاص بـ Candle كمشروع خارجي.
+- هل يعمل candle-vllm دون معالج رسوميات؟
+- تنتقل الشيفرة إلى المعالج المركزي مع تحذير عند غياب CUDA وMetal. لكن التوثيق والحزم تخص معالجات الرسوميات فقط، فتوقع البناء من المصدر واختبر السرعة بنفسك.
+- نفّذ `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` ثم شغّله بالأمر `candle-vllm --m <model-id>`. اقرأ السكربت قبل تنفيذه؛ والبديلان هما البناء من المصدر أو Docker.
+- المشروع في حساب Eric Buehler على GitHub، وصاحب أكبر عدد من التعديلات والمذكور بصفته مشرف الحزمة هو Guoqing Bao.
+- هل يعمل candle-vllm على Windows؟
+- لا تتضمن الإصدارات حزمة Windows، ولا يوثّق README سوى Linux مع CUDA وmacOS مع Metal. وكان سؤال أحد المستخدمين عن Windows 11 على GitHub بلا رد عند آخر تحديث لهذه الصفحة.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- تواريخ الإصدارات وقائمة الحزم الجاهزة.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- شيفرة الخادم: عنوان الاستماع وقاعدة CORS والمسارات وخيارات التشغيل.
+- https://github.com/EricLBuehler/mistral.rs
+- ملف README لمحرك الاستدلال بلغة Rust المذكور كبديل.
+- https://github.com/vllm-project/vllm-metal
+- إضافة vLLM لأجهزة Apple Silicon يصونها المجتمع.
+- [مقارنة أدوات تشغيل وخدمة النماذج اللغوية محليًا](/ar/power-local-llm/local-llm-run-serve-compared): محركات الاستدلال وبيئات التشغيل والبوابات.
+- candle-vllm 리뷰: Candle 기반 Rust vLLM 방식 LLM 서버
+- candle-vllm: Candle 기반 Rust vLLM 서버
+- candle-vllm은 Rust의 Candle 위에 만든 무료 LLM 서버로, Linux의 CUDA와 macOS의 Metal에서 OpenAI 호환 API를 제공합니다. 설치와 한계를 정리했습니다.
+- Hugging Face Candle 프레임워크 위에 Rust로 작성한 서버
+- Linux CUDA와 Apple Silicon Metal용 사전 빌드 패키지 제공, Windows 패키지는 없음
+- OpenAI 호환 채팅 및 임베딩 엔드포인트, 선택형 웹 UI
+- 기본적으로 모든 네트워크 인터페이스에서 대기하므로 공유망에서는 먼저 제한 필요
+- candle-vllm은 AI 언어 모델을 내 컴퓨터나 서버에서 실행하고 OpenAI API와 같은 요청 형식으로 다른 앱에서 쓸 수 있게 해 주는 프로그램입니다. 해당 API용 도구 상당수는 기본 URL만 바꾸면 사용할 수 있습니다. Rust로 작성되었고 Python 프로젝트 vLLM의 서빙 설계를 따르지만 Python 코드는 쓰지 않습니다.
+- Hugging Face Candle 위에 구축. 저장소는 EricLBuehler 소유이며 커밋이 가장 많은 사람은 Guoqing Bao(guoqingbao)
+- NVIDIA CUDA(Linux)와 Apple Metal(macOS)에서 동작. GPU를 찾지 못하면 코드가 CPU로 전환
+- GitHub 스타 ${st.ko('candle-vllm')}
+- 최신 릴리스 v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}
+- **candle-vllm은 Python이 아니라 전적으로 Rust로 작성되고, Hugging Face의 Candle 머신러닝 프레임워크 위에 구축된 무료 오픈소스 LLM 추론·서빙 엔진입니다.** 소스 코드는 GitHub의 EricLBuehler 계정에 있습니다.
+- 개발자: Eric Buehler(저장소 소유자이자 라이선스 저작권자)와 Guoqing Bao(커밋 최다, 패키지 관리자로 표기)
+- 규모: GitHub 스타 ${st.ko('candle-vllm')}, 포크 100개 미만
+- 선택형 내장 웹 UI: `--ui-server`를 추가하면 API 포트에서 1을 뺀 포트에서 대기(API가 2000이면 1999)
+- 멀티 GPU와 멀티 노드: 텐서 병렬 추론(README에 따르면 GPU 수는 2의 거듭제곱)과 MPI 없는 TCP 기반 노드 간 연동
+- 서버가 등록하는 엔드포인트는 `/v1/chat/completions`, `/v1/models`, `/v1/embeddings`이며, 서버 코드에는 구형 `/v1/completions` 경로가 없습니다
+- Qwen3.5, 3.6, 3.8 계열 모델용 추측 디코딩: MTP와 DFlash2. DFlash2는 v0.9.1 이후 추가되어 소스 빌드가 필요
+- 서버 프로세스 또는 Rust 라이브러리. Linux는 CUDA 11/12/13, Apple Silicon은 Metal. CPU 전환은 코드에만 있고 CPU 전용 패키지는 없습니다.
+- 한 줄 셸 스크립트(DEB 또는 바이너리), CUDA나 Metal 기능을 지정한 `cargo install` 소스 빌드, 또는 Docker 빌드.
+- 릴리스에 Windows 패키지가 없고 README에도 Windows 설치 안내가 없습니다.
+- v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}.
+- 사전 빌드 패키지(Linux DEB 및 압축 파일, macOS 압축 파일)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 설치 스크립트가 GPU에 맞는 패키지를 고릅니다. CUDA 12.6 빌드는 NVIDIA 드라이버 525.60.13 이상, CUDA 13.0 빌드(sm90 이상)는 580.65.06 이상이 필요합니다. NVIDIA GPU가 없는 Linux에서는 플랫폼을 직접 지정하지 않으면 스크립트가 중단됩니다. 그래픽 설치 프로그램은 없습니다.
+- **candle-vllm은 기본적으로 `0.0.0.0`, 즉 내 컴퓨터뿐 아니라 기기의 모든 네트워크 인터페이스에서 대기합니다.** 아래 내용은 서버 소스 코드를 읽고 확인한 것입니다.
+- 기본 바인드 주소는 `0.0.0.0`, 포트는 2000
+- 서버 코드에는 엔드포인트의 API 키 확인 절차가 없습니다
+- CORS 규칙은 모든 웹 출처의 요청을 허용합니다
+- 한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하십시오. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두십시오.
+- CUDA, ROCm 등. Apple Silicon은 커뮤니티가 관리하는 vllm-metal 플러그인으로 지원
+- 작은 커뮤니티(스타 ${st.ko('candle-vllm')})
+- 바로 쓸 수 있는 Windows 패키지가 없으므로 Windows 사용자는 다른 서버를 검토
+- Candle은 Hugging Face의 범용 Rust 머신러닝 프레임워크로, 이 프로젝트 같은 API 서버를 제공하지 않습니다. candle-vllm은 그 위에 만든 별도의 서빙 엔진입니다(현재 guoqingbao가 관리하는 Candle 포크로 빌드).
+- candle-vllm이 설계를 따르는 Python 서빙 엔진
+- [vLLM 설명](/ko/power-local-llm/vllm-explained)
+- OpenAI 호환 서버를 갖춘 Rust 추론 엔진. macOS, Linux, Windows 지원
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM 프로젝트 자체는 Python입니다. candle-vllm은 연속 배치와 PagedAttention 등 그 설계를 따르는 독립적인 Rust 서버이며 vLLM 논문을 인용합니다.
+- candle-vllm은 Candle과 같은 것입니까?
+- 아닙니다. Candle은 Hugging Face의 Rust 머신러닝 프레임워크이고, candle-vllm은 그 위에 만든 LLM 서버입니다. Candle README에서는 외부 프로젝트로 소개합니다.
+- GPU 없이 candle-vllm을 실행할 수 있습니까?
+- CUDA와 Metal이 모두 없으면 코드가 경고를 남기고 CPU로 전환합니다. 문서와 패키지는 GPU 사용만 다루므로 소스 빌드 후 속도를 직접 확인해야 합니다.
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`를 실행한 뒤 `candle-vllm --m <model-id>`로 시작합니다. 실행 전에 스크립트를 읽어 보십시오. 소스 빌드와 Docker도 가능합니다.
+- Eric Buehler의 GitHub 계정에 있으며, 커밋이 가장 많고 패키지 관리자로 표기된 사람은 Guoqing Bao입니다.
+- candle-vllm은 Windows에서 실행됩니까?
+- 릴리스에 Windows 패키지가 없고 README는 CUDA를 쓰는 Linux와 Metal을 쓰는 macOS만 안내합니다. GitHub에 올라온 Windows 11 관련 사용자 질문은 이 페이지의 최종 업데이트 시점에 답변이 없었습니다.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 서버 코드: 바인드 주소, CORS 규칙, 경로, 명령줄 옵션.
+- https://github.com/EricLBuehler/mistral.rs
+- 대안으로 소개한 Rust 추론 엔진의 README.
+- https://github.com/vllm-project/vllm-metal
+- 커뮤니티가 관리하는 Apple Silicon용 vLLM 플러그인.
+- [로컬 LLM 실행 및 서빙 도구 비교](/ko/power-local-llm/local-llm-run-serve-compared): 추론 엔진, 런타임, 게이트웨이를 나란히 비교.
+
+## 2026-12-14 (vs b1b3778c2)
+- @/lib/power-local-llm/app-facts
+- candle-vllm Review: vLLM-Style LLM Server in Rust, on Candle
+- candle-vllm Review: vLLM-Style Rust Server on Candle
+- candle-vllm is a free Rust LLM server built on Candle, with an OpenAI-compatible API for CUDA on Linux and Metal on macOS. Setup, limits and alternatives.
+- Free and open source under the MIT license
+- Server written in Rust on Hugging Face\'s Candle framework
+- Prebuilt packages for CUDA on Linux and Metal on Apple Silicon; no Windows package
+- OpenAI-compatible chat and embeddings endpoints, optional web UI
+- Binds to all network interfaces by default, so restrict it before use on a shared network
+- Check the Network Defaults First
+- candle-vllm is a program that runs an AI language model on your own computer or server and lets other apps talk to it in the same request format as OpenAI\'s API, so many tools built for that API can use it after a base-URL change. It is written in Rust and borrows the serving design of the Python p
+- Built on Hugging Face\'s Candle framework; the repository sits under EricLBuehler, and Guoqing Bao (guoqingbao) has the most commits
+- Runs on NVIDIA CUDA (Linux) and Apple Metal (macOS); the code falls back to CPU when it finds no GPU
+- ${st.en('candle-vllm')} GitHub stars
+- Latest release v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}
+- **candle-vllm is a free, open-source LLM inference and serving engine written entirely in Rust, built on top of Hugging Face\'s Candle machine learning framework, rather than on Python.** Its source is on GitHub in EricLBuehler\'s account.
+- Developers: Eric Buehler (repository owner and license holder) and Guoqing Bao (most commits, listed as package maintainer)
+- Scale: ${st.en('candle-vllm')} GitHub stars and under 100 forks
+- Optional built-in web UI: add `--ui-server`; it listens on the API port minus one (1999 when the API is on 2000)
+- Multi-GPU and multi-node: tensor-parallel inference (the number of GPUs must be a power of 2, per the README) and TCP-based multi-node coordination without MPI
+- Endpoints registered by the server: `/v1/chat/completions`, `/v1/models` and `/v1/embeddings`; the server code shows no legacy `/v1/completions` route
+- Speculative decoding for Qwen3.5, 3.6 and 3.8 models: MTP and DFlash2. DFlash2 was added after release v0.9.1, so it needs a source build
+- Server process or Rust library. CUDA 11/12/13 on Linux, Metal on Apple Silicon; CPU fallback in the code, with no prebuilt CPU-only package.
+- One-line shell script (DEB or binary), `cargo install` from source with CUDA or Metal features, or a Docker build.
+- No Windows package in the releases, and the README documents no Windows setup.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'en')}); last code update ${formatDisplayDate('2026-10-18', 'en')}.
+- Prebuilt packages (Linux DEB and archives, macOS archive)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- The install script picks the package from your GPU. CUDA 12.6 builds need NVIDIA driver 525.60.13 or newer; CUDA 13.0 builds (sm90 and newer) need 580.65.06 or newer. On Linux without an NVIDIA GPU the script stops unless you set a platform by hand. There is no graphical installer.
+- Check the Network Defaults First
+- **By default candle-vllm listens on `0.0.0.0`, which means every network interface of the machine, not only your own computer.** The points below come from reading the server source code.
+- The bind address defaults to `0.0.0.0` on port 2000
+- The server code shows no API-key check on its endpoints
+- Its CORS rule accepts requests from any web origin
+- For single-machine use, start it with `--h 127.0.0.1`. For network access, put it behind a firewall or an authenticating reverse proxy. The optional web UI (`--ui-server`) listens on `0.0.0.0` even then, so block its port if others share the network.
+- CUDA, ROCm and others; Apple Silicon through the community-maintained vllm-metal plugin
+- Smaller community (${st.en('candle-vllm')} stars)
+- No ready-made Windows package, so Windows users should look at another server
+- Candle is Hugging Face\'s general-purpose Rust ML framework and ships no API server of its own in the way this project does; candle-vllm is a separate serving engine built on it (it currently builds against a fork of Candle maintained under guoqingbao).
+- The Python serving engine whose design candle-vllm follows
+- [vLLM Explained](/power-local-llm/vllm-explained)
+- Rust inference engine with OpenAI-compatible server; installers for macOS, Linux and Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Is there a vLLM written in Rust?
+- The vLLM project itself is Python. candle-vllm is an independent Rust server that follows its design, with continuous batching and PagedAttention, and cites the vLLM paper.
+- Is candle-vllm the same as Candle?
+- No. Candle is the Rust machine learning framework from Hugging Face; candle-vllm is an LLM server built on top of it, and the Candle README lists it as an external project.
+- Can candle-vllm run without a GPU?
+- The code falls back to the CPU and logs a warning when neither CUDA nor Metal is available. The project documents and packages GPU use only, so expect to build from source and test speed yourself.
+- Run `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, then start it with `candle-vllm --m <model-id>`. Read the script before piping it to a shell; source and Docker builds are the alternatives.
+- Who develops candle-vllm?
+- It lives in Eric Buehler\'s GitHub account, and Guoqing Bao has contributed the most commits and is named as package maintainer.
+- Does candle-vllm run on Windows?
+- There is no Windows package in the releases and the README documents only Linux with CUDA and macOS with Metal. A user question about Windows 11 on GitHub had no answer when this page was last updated.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release dates and the list of prebuilt packages.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Server code: bind address, CORS rule, routes and command-line flags.
+- https://github.com/EricLBuehler/mistral.rs
+- README of the Rust inference engine listed as an alternative.
+- https://github.com/vllm-project/vllm-metal
+- Community-maintained vLLM plugin for Apple Silicon.
+- [Local LLM run and serve tools compared](/power-local-llm/local-llm-run-serve-compared): inference engines, runtimes and gateways side by side.
+- candle-vllm-Rezension: LLM-Server im vLLM-Stil in Rust
+- candle-vllm-Test: LLM-Server in Rust auf Candle-Basis
+- candle-vllm ist ein kostenloser LLM-Server in Rust auf Candle-Basis mit OpenAI-kompatibler API für CUDA unter Linux und Metal unter macOS. Mit Grenzen.
+- Kostenlos und quelloffen unter der MIT-Lizenz
+- In Rust geschriebener Server auf Hugging Faces Candle-Framework
+- Fertige Pakete für CUDA unter Linux und Metal auf Apple Silicon; kein Windows-Paket
+- OpenAI-kompatible Endpunkte für Chat und Embeddings, optionale Weboberfläche
+- Lauscht standardmäßig auf allen Netzwerkschnittstellen, im geteilten Netz also vorher absichern
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- Zusammenfassung: candle-vllm
+- candle-vllm ist ein Programm, das ein KI-Sprachmodell auf dem eigenen Computer oder Server ausführt und anderen Apps im Anfrageformat der OpenAI-API zur Verfügung stellt. Viele dafür gebaute Tools lassen sich nach Änderung der Basis-URL nutzen. Es ist in Rust geschrieben und übernimmt das Serving-De
+- Aufgebaut auf Hugging Faces Candle-Framework; das Repository gehört zu EricLBuehler, die meisten Commits stammen von Guoqing Bao (guoqingbao)
+- Läuft auf NVIDIA CUDA (Linux) und Apple Metal (macOS); findet der Code keine GPU, weicht er auf die CPU aus
+- ${st.de('candle-vllm')} GitHub-Stars
+- Neuestes Release v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}
+- **candle-vllm ist eine kostenlose, quelloffene LLM-Inferenz- und Serving-Engine, die vollständig in Rust geschrieben ist und auf Hugging Faces Candle-Machine-Learning-Framework aufbaut – nicht auf Python.** Der Quellcode liegt auf GitHub im Konto von EricLBuehler.
+- Entwickler: Eric Buehler (Inhaber des Repositorys und Lizenzgeber) und Guoqing Bao (die meisten Commits, als Paket-Maintainer genannt)
+- Umfang: ${st.de('candle-vllm')} GitHub-Stars und unter 100 Forks
+- Optionale integrierte Weboberfläche: mit `--ui-server`; sie nutzt den API-Port minus eins (1999, wenn die API auf 2000 läuft)
+- Multi-GPU und Multi-Node: tensor-parallele Inferenz (laut README muss die GPU-Anzahl eine Zweierpotenz sein) und TCP-basierte Koordination mehrerer Rechner ohne MPI
+- Vom Server registrierte Endpunkte: `/v1/chat/completions`, `/v1/models` und `/v1/embeddings`; eine ältere Route `/v1/completions` ist im Servercode nicht zu finden
+- Spekulatives Decoding für Qwen3.5-, 3.6- und 3.8-Modelle: MTP und DFlash2. DFlash2 kam nach Release v0.9.1 hinzu und erfordert daher einen Quellbau
+- Server-Prozess oder Rust-Bibliothek. CUDA 11/12/13 unter Linux, Metal auf Apple Silicon; CPU-Fallback im Code, aber kein fertiges CPU-Paket.
+- Ein-Zeilen-Shell-Skript (DEB oder Binärdatei), `cargo install` aus dem Quellcode mit CUDA- oder Metal-Features oder ein Docker-Build.
+- Kein Windows-Paket in den Releases, und die README beschreibt keine Windows-Einrichtung.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'de')}); letzte Code-Änderung am ${formatDisplayDate('2026-10-18', 'de')}.
+- Fertige Pakete (Linux-DEB und Archive, macOS-Archiv)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Das Installationsskript wählt das Paket passend zur GPU. Builds mit CUDA 12.6 brauchen den NVIDIA-Treiber 525.60.13 oder neuer, Builds mit CUDA 13.0 (ab sm90) 580.65.06 oder neuer. Unter Linux ohne NVIDIA-GPU bricht das Skript ab, sofern Sie keine Plattform manuell setzen. Einen grafischen Installer
+- Zuerst die Netzwerk-Voreinstellungen prüfen
+- **Standardmäßig lauscht candle-vllm auf `0.0.0.0`, also auf allen Netzwerkschnittstellen des Rechners und nicht nur lokal.** Die folgenden Punkte stammen aus dem Quellcode des Servers.
+- Die Bind-Adresse ist standardmäßig `0.0.0.0`, Port 2000
+- Im Servercode ist keine API-Key-Prüfung für die Endpunkte zu finden
+- Die CORS-Regel akzeptiert Anfragen von jeder Web-Herkunft
+- Für die Nutzung auf nur einem Rechner starten Sie den Server mit `--h 127.0.0.1`. Für den Netzwerkzugriff gehört er hinter eine Firewall oder einen Reverse-Proxy mit Authentifizierung. Die optionale Weboberfläche (`--ui-server`) lauscht auch dann auf `0.0.0.0`; sperren Sie ihren Port in geteilten Ne
+- CUDA, ROCm und weitere; Apple Silicon über das von der Community gepflegte Plugin vllm-metal
+- Kleinere Community (${st.de('candle-vllm')} Stars)
+- Kein fertiges Windows-Paket; Windows-Nutzer sollten einen anderen Server prüfen
+- Candle ist Hugging Faces universelles Rust-ML-Framework und bringt keinen API-Server wie dieses Projekt mit; candle-vllm ist eine eigene Serving-Engine darauf (derzeit auf Basis eines unter guoqingbao gepflegten Forks von Candle).
+- Die Python-Serving-Engine, an deren Design sich candle-vllm orientiert
+- [vLLM erklärt](/de/power-local-llm/vllm-explained)
+- Rust-Engine mit OpenAI-kompatiblem Server; Installer für macOS, Linux, Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Gibt es ein in Rust geschriebenes vLLM?
+- Das vLLM-Projekt selbst ist in Python geschrieben. candle-vllm ist ein unabhängiger Rust-Server, der dessen Design mit Continuous Batching und PagedAttention folgt und das vLLM-Paper zitiert.
+- Ist candle-vllm dasselbe wie Candle?
+- Nein. Candle ist das Rust-Framework für Machine Learning von Hugging Face; candle-vllm ist ein darauf aufbauender LLM-Server, den die Candle-README als externes Projekt aufführt.
+- Läuft candle-vllm ohne GPU?
+- Der Code weicht auf die CPU aus und gibt eine Warnung aus, wenn weder CUDA noch Metal verfügbar ist. Dokumentiert und paketiert ist nur der GPU-Betrieb; rechnen Sie also mit einem Quellbau und testen Sie die Geschwindigkeit selbst.
+- Führen Sie `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` aus und starten Sie mit `candle-vllm --m <model-id>`. Lesen Sie das Skript vorher; Alternativen sind Quellbau und Docker.
+- Wer entwickelt candle-vllm?
+- Das Projekt liegt im GitHub-Konto von Eric Buehler; die meisten Commits stammen von Guoqing Bao, der auch als Paket-Maintainer genannt ist.
+- Läuft candle-vllm unter Windows?
+- In den Releases gibt es kein Windows-Paket, und die README beschreibt nur Linux mit CUDA und macOS mit Metal. Eine Nutzerfrage zu Windows 11 auf GitHub war beim letzten Update dieser Seite unbeantwortet.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Release-Daten und Liste der fertigen Pakete.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Servercode: Bind-Adresse, CORS-Regel, Routen und Kommandozeilenoptionen.
+- https://github.com/EricLBuehler/mistral.rs
+- README der als Alternative genannten Rust-Inferenz-Engine.
+- https://github.com/vllm-project/vllm-metal
+- Von der Community gepflegtes vLLM-Plugin für Apple Silicon.
+- [Tools zum Ausführen und Bereitstellen lokaler LLMs im Vergleich](/de/power-local-llm/local-llm-run-serve-compared): Inferenz-Engines, Laufzeiten und Gateways nebeneinander.
+- candle-vllm : serveur LLM en Rust de style vLLM, sur Candle
+- candle-vllm : test du serveur vLLM en Rust sur Candle
+- candle-vllm est un serveur LLM gratuit écrit en Rust sur Candle, avec une API compatible OpenAI pour CUDA sous Linux et Metal sur macOS. Limites incluses.
+- Gratuit et open source sous licence MIT
+- Serveur écrit en Rust sur le framework Candle de Hugging Face
+- Paquets prêts pour CUDA sous Linux et Metal sur Apple Silicon ; aucun paquet Windows
+- Points d\'accès de chat et d\'embeddings compatibles OpenAI, interface web en option
+- Écoute par défaut sur toutes les interfaces réseau : à restreindre sur un réseau partagé
+- Vérifiez d\'abord les réglages réseau
+- Points clés : candle-vllm
+- candle-vllm est un programme qui exécute un modèle de langage sur votre ordinateur ou votre serveur et le met à disposition d\'autres applications au format de l\'API OpenAI. Beaucoup d\'outils conçus pour cette API fonctionnent après un changement d\'URL de base. Écrit en Rust, il reprend la concep
+- Construit sur le framework Candle de Hugging Face ; le dépôt est celui d\'EricLBuehler et Guoqing Bao (guoqingbao) a le plus de commits
+- Fonctionne sur NVIDIA CUDA (Linux) et Apple Metal (macOS) ; sans GPU détecté, le code bascule sur le CPU
+- ${st.fr('candle-vllm')} étoiles GitHub
+- Dernière version v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}
+- **candle-vllm est un moteur d\'inférence et de serving LLM gratuit et open source, écrit entièrement en Rust, construit sur le framework de machine learning Candle de Hugging Face plutôt qu\'en Python.** Son code source est sur GitHub, dans le compte d\'EricLBuehler.
+- Développeurs : Eric Buehler (propriétaire du dépôt et titulaire de la licence) et Guoqing Bao (le plus de commits, désigné mainteneur du paquet)
+- Échelle : ${st.fr('candle-vllm')} étoiles GitHub et moins de 100 forks
+- Interface web intégrée en option : ajoutez `--ui-server` ; elle écoute sur le port de l\'API moins un (1999 si l\'API est sur 2000)
+- Multi-GPU et multi-nœud : inférence en parallélisme de tenseurs (le nombre de GPU doit être une puissance de 2 selon le README) et coordination multi-nœud par TCP sans MPI
+- Points d\'accès enregistrés par le serveur : `/v1/chat/completions`, `/v1/models` et `/v1/embeddings` ; le code du serveur ne montre pas d\'ancienne route `/v1/completions`
+- Décodage spéculatif pour les modèles Qwen3.5, 3.6 et 3.8 : MTP et DFlash2. DFlash2 a été ajouté après la version v0.9.1 et demande donc une compilation depuis les sources
+- Processus serveur ou bibliothèque Rust. CUDA 11/12/13 sous Linux, Metal sur Apple Silicon ; repli CPU dans le code, sans paquet CPU prêt.
+- Script shell en une ligne (DEB ou binaire), `cargo install` depuis les sources avec CUDA ou Metal, ou build Docker.
+- Aucun paquet Windows dans les releases, et le README ne décrit aucune installation Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'fr')}) ; dernière mise à jour du code le ${formatDisplayDate('2026-10-18', 'fr')}.
+- Paquets prêts (DEB et archives Linux, archive macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- Le script d\'installation choisit le paquet selon le GPU. Les builds CUDA 12.6 exigent le pilote NVIDIA 525.60.13 ou plus récent, les builds CUDA 13.0 (sm90 et au-delà) le 580.65.06 ou plus récent. Sous Linux sans GPU NVIDIA, le script s\'arrête sauf si vous indiquez la plateforme. Il n\'y a pas d\'
+- Vérifiez d\'abord les réglages réseau
+- **Par défaut, candle-vllm écoute sur `0.0.0.0`, c\'est-à-dire sur toutes les interfaces réseau de la machine et pas seulement en local.** Les points suivants viennent de la lecture du code du serveur.
+- L\'adresse d\'écoute par défaut est `0.0.0.0`, port 2000
+- Le code du serveur ne montre aucune vérification de clé API sur ses points d\'accès
+- La règle CORS accepte les requêtes de toute origine web
+- Pour un usage sur une seule machine, lancez-le avec `--h 127.0.0.1`. Pour un accès réseau, placez-le derrière un pare-feu ou un proxy inverse avec authentification. L\'interface web optionnelle (`--ui-server`) écoute même alors sur `0.0.0.0` : bloquez son port sur un réseau partagé.
+- CUDA, ROCm et autres ; Apple Silicon via le plugin communautaire vllm-metal
+- Communauté plus petite (${st.fr('candle-vllm')} étoiles)
+- Aucun paquet Windows prêt à l\'emploi ; sous Windows, regardez un autre serveur
+- Candle est le framework ML généraliste en Rust de Hugging Face et ne fournit pas de serveur d\'API comme ce projet ; candle-vllm est un moteur de service distinct construit dessus (il s\'appuie actuellement sur un fork de Candle maintenu sous guoqingbao).
+- Le moteur de service Python dont candle-vllm suit la conception
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained)
+- Moteur Rust avec serveur compatible OpenAI ; macOS, Linux et Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe-t-il un vLLM écrit en Rust ?
+- Le projet vLLM lui-même est en Python. candle-vllm est un serveur Rust indépendant qui suit sa conception, avec batching continu et PagedAttention, et cite l\'article de vLLM.
+- candle-vllm et Candle, est-ce la même chose ?
+- Non. Candle est le framework de machine learning en Rust de Hugging Face ; candle-vllm est un serveur LLM construit dessus, que le README de Candle cite comme projet externe.
+- candle-vllm fonctionne-t-il sans GPU ?
+- Le code bascule sur le CPU avec un avertissement si ni CUDA ni Metal ne sont disponibles. Seul l\'usage GPU est documenté et empaqueté : prévoyez une compilation et testez vous-même la vitesse.
+- Exécutez `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`, puis lancez `candle-vllm --m <model-id>`. Lisez le script avant ; sinon compilez depuis les sources ou utilisez Docker.
+- Qui développe candle-vllm ?
+- Le projet est hébergé sur le compte GitHub d\'Eric Buehler ; Guoqing Bao a le plus de commits et il est désigné mainteneur du paquet.
+- candle-vllm fonctionne-t-il sous Windows ?
+- Les releases ne contiennent aucun paquet Windows et le README ne documente que Linux avec CUDA et macOS avec Metal. Une question d\'utilisateur sur Windows 11 sur GitHub était sans réponse lors de la dernière mise à jour de cette page.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Dates des versions et liste des paquets prêts.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Code du serveur : adresse d\'écoute, règle CORS, routes et options.
+- https://github.com/EricLBuehler/mistral.rs
+- README du moteur d\'inférence Rust cité comme alternative.
+- https://github.com/vllm-project/vllm-metal
+- Plugin vLLM communautaire pour Apple Silicon.
+- [Comparatif des outils pour exécuter et servir des LLM en local](/fr/power-local-llm/local-llm-run-serve-compared) : moteurs d\'inférence, runtimes et passerelles côte à côte.
+- candle-vllmレビュー: Candle上のRust製vLLM方式LLMサーバー
+- candle-vllm: Candle製Rust LLMサーバー
+- candle-vllmはRustのCandle上で作られた無料のLLMサーバーです。LinuxのCUDAとmacOSのMetalでOpenAI互換APIを提供します。導入方法と制限を解説。
+- Hugging FaceのCandleフレームワーク上にRustで書かれたサーバー
+- LinuxのCUDAとApple SiliconのMetal向けビルド済みパッケージあり。Windows向けはなし
+- OpenAI互換のチャットと埋め込みのエンドポイント、任意のWeb UI
+- 初期設定では全ネットワークインターフェースで待ち受けるため、共有ネットワークでは制限が必要
+- candle-vllmは、AIの言語モデルを自分のパソコンやサーバーで動かし、OpenAIのAPIと同じ形式で他のアプリから使えるようにするプログラムです。そのAPI向けのツールの多くは、接続先のベースURLを変えれば利用できます。Rustで書かれており、Python版vLLMのサービング設計を取り入れていますが、Pythonのコードは使っていません。
+- Hugging FaceのCandle上に構築。リポジトリはEricLBuehlerのもので、コミット数が最も多いのはGuoqing Bao（guoqingbao）
+- NVIDIA CUDA（Linux）とApple Metal（macOS）で動作。GPUが見つからない場合はCPUに切り替わる実装
+- GitHubスター数 ${st.ja('candle-vllm')}
+- 最新リリースはv0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}
+- **candle-vllmは、Pythonではなく完全にRustで書かれ、Hugging FaceのCandle機械学習フレームワーク上に構築された、無料・オープンソースのLLM推論・サービングエンジンです。** ソースコードはGitHubのEricLBuehlerのアカウントで公開されています。
+- 開発者: Eric Buehler（リポジトリ所有者でライセンスの著作権者）とGuoqing Bao（コミット数が最多でパッケージのメンテナーとして記載）
+- 規模: GitHubスター${st.ja('candle-vllm')}、フォークは100未満
+- 任意の内蔵Web UI: `--ui-server`を付けて起動。APIポートより1小さいポートで待ち受け（APIが2000なら1999）
+- マルチGPUとマルチノード: テンソル並列推論（READMEによるとGPU数は2の累乗）と、MPIを使わないTCPベースのノード間連携
+- サーバーが登録するエンドポイントは`/v1/chat/completions`、`/v1/models`、`/v1/embeddings`。旧形式の`/v1/completions`はサーバーのコードに見当たりません
+- Qwen3.5、3.6、3.8系モデルの投機的デコード: MTPとDFlash2。DFlash2はv0.9.1の後に追加されたため、ソースからのビルドが必要
+- サーバープロセスまたはRustライブラリ。LinuxはCUDA 11/12/13、Apple SiliconはMetal。CPUへの切り替えはコード内にありますが、CPU専用パッケージはありません。
+- 1行のシェルスクリプト（DEBまたはバイナリ）、CUDAかMetalを指定した`cargo install`、またはDockerビルド。
+- リリースにWindows向けパッケージはなく、READMEにもWindowsの手順はありません。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'ja')}）。コードの最終更新は${formatDisplayDate('2026-10-18', 'ja')}。
+- ビルド済みパッケージ（LinuxのDEBとアーカイブ、macOSのアーカイブ）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- インストールスクリプトはGPUに合ったパッケージを選びます。CUDA 12.6版はNVIDIAドライバー525.60.13以上、CUDA 13.0版（sm90以降）は580.65.06以上が必要です。NVIDIA GPUのないLinuxでは、プラットフォームを手動指定しない限り停止します。GUIインストーラーはありません。
+- **candle-vllmは初期設定で`0.0.0.0`、つまり自分のPC内だけでなくマシンの全ネットワークインターフェースで待ち受けます。** 以下はサーバーのソースコードを読んで確認した内容です。
+- 待ち受けアドレスの初期値は`0.0.0.0`、ポートは2000
+- サーバーのコードにはエンドポイントのAPIキー確認が見当たりません
+- CORS設定はあらゆるWebオリジンからのリクエストを受け付けます
+- 1台だけで使う場合は`--h 127.0.0.1`を付けて起動してください。ネットワーク越しに使う場合は、ファイアウォールか認証付きリバースプロキシの内側に置いてください。任意のWeb UI（`--ui-server`）はその場合も`0.0.0.0`で待ち受けるため、共有ネットワークではそのポートを遮断してください。
+- CUDA、ROCmなど。Apple Siliconはコミュニティ管理のvllm-metalプラグイン経由
+- 小規模なコミュニティ（スター${st.ja('candle-vllm')}）
+- Windows向けのビルド済みパッケージがないため、Windowsでは別のサーバーを検討
+- CandleはHugging Faceの汎用Rust機械学習フレームワークで、本プロジェクトのようなAPIサーバーではありません。candle-vllmはその上に作られた別のサービングエンジンです（現在はguoqingbao管理のCandleフォークを使ってビルド）。
+- candle-vllmが設計の手本にしたPython製サービングエンジン
+- [vLLM解説](/ja/power-local-llm/vllm-explained)
+- OpenAI互換サーバー付きのRust推論エンジン。macOS・Linux・Windows対応
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM本体はPython製です。candle-vllmは独立したRust製サーバーで、連続バッチ処理やPagedAttentionなどの設計を踏襲し、vLLMの論文を参照しています。
+- candle-vllmとCandleは同じですか？
+- 違います。CandleはHugging FaceのRust機械学習フレームワークで、candle-vllmはその上に作られたLLMサーバーです。CandleのREADMEでは外部プロジェクトとして紹介されています。
+- CUDAもMetalも使えない場合、コードは警告を出してCPUに切り替わります。文書化とパッケージ配布があるのはGPU利用だけなので、ソースからビルドして速度を自分で確かめる前提になります。
+- candle-vllmはどうやってインストールしますか？
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`を実行し、`candle-vllm --m <model-id>`で起動します。実行前にスクリプトを読んでください。ソースビルドとDockerも使えます。
+- Eric BuehlerのGitHubアカウントで公開されており、コミット数が最も多くパッケージのメンテナーとして記載されているのはGuoqing Baoです。
+- candle-vllmはWindowsで動きますか？
+- リリースにWindows向けパッケージはなく、READMEが扱うのはCUDAのLinuxとMetalのmacOSだけです。GitHubに投稿されたWindows 11に関する利用者の質問は、このページの最終更新時点で未回答でした。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- サーバーのコード: 待ち受けアドレス、CORS設定、ルート、起動オプション。
+- https://github.com/EricLBuehler/mistral.rs
+- 代替候補として挙げたRust推論エンジンのREADME。
+- https://github.com/vllm-project/vllm-metal
+- コミュニティ管理のApple Silicon向けvLLMプラグイン。
+- [ローカルLLMの実行・配信ツール比較](/ja/power-local-llm/local-llm-run-serve-compared): 推論エンジン、ランタイム、ゲートウェイを横並びで比較。
+- candle-vllm评测：基于Candle的Rust版vLLM风格LLM服务器
+- candle-vllm：基于Candle的Rust推理服务器
+- candle-vllm是用Rust基于Candle开发的免费大模型服务器，在Linux的CUDA和macOS的Metal上提供OpenAI兼容API。本文介绍安装方法、网络默认设置与局限。
+- 基于Hugging Face的Candle框架、用Rust编写的服务器
+- 提供Linux CUDA和Apple Silicon Metal的预编译包，没有Windows包
+- 默认监听所有网络接口，在共享网络中使用前应加以限制
+- candle-vllm是一个在自己的电脑或服务器上运行AI语言模型的程序，并以OpenAI API的请求格式供其他应用调用，许多为该API开发的工具改一下基础URL即可使用。它用Rust编写，借鉴了Python项目vLLM的服务设计，但没有沿用其Python代码。
+- 基于Hugging Face的Candle框架；仓库属于EricLBuehler，提交最多的是Guoqing Bao（guoqingbao）
+- 运行于NVIDIA CUDA（Linux）和Apple Metal（macOS）；检测不到GPU时代码会回退到CPU
+- GitHub星标数 ${st.zh('candle-vllm')}
+- 最新版本v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}
+- **candle-vllm是一个免费、开源的LLM推理与服务引擎，完全用Rust编写，构建在Hugging Face的Candle机器学习框架之上，而不是Python。**源代码托管在GitHub上EricLBuehler的账户下。
+- 开发者：Eric Buehler（仓库所有者和许可证版权人）与Guoqing Bao（提交最多，列为软件包维护者）
+- 规模：GitHub星标${st.zh('candle-vllm')}，分支不到100个
+- 可选内置Web界面：加上`--ui-server`启动，监听端口为API端口减一（API为2000时是1999）
+- 多GPU与多节点：张量并行推理（README要求GPU数量为2的幂），以及无需MPI、基于TCP的多节点协调
+- 服务器注册的接口有`/v1/chat/completions`、`/v1/models`和`/v1/embeddings`；服务器代码中没有旧式的`/v1/completions`路由
+- 针对Qwen3.5、3.6、3.8系列模型的推测解码：MTP和DFlash2。DFlash2在v0.9.1发布后加入，需要从源码编译
+- 服务器进程或Rust库。Linux上支持CUDA 11/12/13，Apple Silicon上支持Metal；代码内有CPU回退，但没有纯CPU预编译包。
+- 一行shell脚本（DEB或二进制）、带CUDA或Metal特性的`cargo install`源码编译，或Docker构建。
+- 发布页没有Windows安装包，README也没有Windows的安装说明。
+- v0.9.1（${formatDisplayDate('2026-08-20', 'zh')}）；代码最后更新于${formatDisplayDate('2026-10-18', 'zh')}。
+- 预编译包（Linux的DEB和压缩包、macOS压缩包）
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 安装脚本会根据GPU选择软件包。CUDA 12.6版本需要NVIDIA驱动525.60.13或更高，CUDA 13.0版本（sm90及以上）需要580.65.06或更高。在没有NVIDIA GPU的Linux上，除非手动指定平台，脚本会直接退出。没有图形化安装程序。
+- **candle-vllm默认监听`0.0.0.0`，也就是机器的所有网络接口，而不只是本机。** 以下几点来自对服务器源码的阅读。
+- 单机使用时请用`--h 127.0.0.1`启动；需要网络访问时，请放在防火墙或带身份验证的反向代理之后。可选的Web界面（`--ui-server`）即使如此仍监听`0.0.0.0`，在共享网络中请封锁其端口。
+- CUDA、ROCm等；Apple Silicon通过社区维护的vllm-metal插件支持
+- 社区规模较小（星标${st.zh('candle-vllm')}）
+- 没有现成的Windows安装包，Windows用户应考虑其他服务器
+- Candle是Hugging Face的通用Rust机器学习框架，并不像本项目那样提供API服务器；candle-vllm是构建在它之上的独立推理服务引擎（目前基于guoqingbao维护的Candle分支编译）。
+- candle-vllm在设计上参照的Python推理服务引擎
+- [vLLM详解](/zh/power-local-llm/vllm-explained)
+- 带OpenAI兼容服务器的Rust推理引擎，支持macOS、Linux和Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM项目本身是用Python编写的。candle-vllm是一个独立的Rust服务器，沿用了连续批处理和PagedAttention等设计，并引用了vLLM论文。
+- 不是。Candle是Hugging Face的Rust机器学习框架；candle-vllm是构建在其上的LLM服务器，Candle的README把它列为外部项目。
+- 当CUDA和Metal都不可用时，代码会给出警告并回退到CPU。项目只为GPU场景提供文档和安装包，因此需要自行从源码编译并测试速度。
+- 执行`curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`，然后用`candle-vllm --m <model-id>`启动。运行前请先阅读脚本，也可以从源码编译或使用Docker。
+- 项目托管在Eric Buehler的GitHub账户下，提交最多并被列为软件包维护者的是Guoqing Bao。
+- candle-vllm能在Windows上运行吗？
+- 发布页没有Windows安装包，README只介绍带CUDA的Linux和带Metal的macOS。GitHub上一位用户关于Windows 11的提问，在本页最后更新时仍无回复。
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 服务器代码：监听地址、CORS规则、路由和命令行参数。
+- https://github.com/EricLBuehler/mistral.rs
+- 作为替代方案列出的Rust推理引擎的README。
+- https://github.com/vllm-project/vllm-metal
+- 社区维护的Apple Silicon版vLLM插件。
+- [本地LLM运行与服务工具对比](/zh/power-local-llm/local-llm-run-serve-compared)：推理引擎、运行时与网关并列对比。
+- Reseña de candle-vllm: servidor LLM estilo vLLM en Rust
+- candle-vllm: servidor LLM en Rust basado en Candle
+- candle-vllm es un servidor LLM gratuito en Rust sobre Candle, con API compatible con OpenAI para CUDA en Linux y Metal en macOS. Con sus límites.
+- Gratuito y de código abierto con licencia MIT
+- Servidor escrito en Rust sobre el framework Candle de Hugging Face
+- Paquetes listos para CUDA en Linux y Metal en Apple Silicon; sin paquete para Windows
+- Endpoints de chat y embeddings compatibles con OpenAI, interfaz web opcional
+- Por defecto escucha en todas las interfaces de red: restríngelo en una red compartida
+- Revisa primero la configuración de red
+- Puntos clave: candle-vllm
+- candle-vllm es un programa que ejecuta un modelo de lenguaje en tu propio ordenador o servidor y lo ofrece a otras aplicaciones con el formato de la API de OpenAI. Muchas herramientas creadas para esa API funcionan tras cambiar la URL base. Está escrito en Rust y toma el diseño de servicio del proye
+- Construido sobre el framework Candle de Hugging Face; el repositorio es de EricLBuehler y Guoqing Bao (guoqingbao) tiene más commits
+- Funciona con NVIDIA CUDA (Linux) y Apple Metal (macOS); si no detecta GPU, el código pasa a la CPU
+- ${st.es('candle-vllm')} estrellas en GitHub
+- Última versión v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}
+- **candle-vllm es un motor de inferencia y serving de LLM gratuito y de código abierto, escrito enteramente en Rust, construido sobre el framework de machine learning Candle de Hugging Face en lugar de sobre Python.** Su código está en GitHub, en la cuenta de EricLBuehler.
+- Desarrolladores: Eric Buehler (dueño del repositorio y titular de la licencia) y Guoqing Bao (más commits, figura como mantenedor del paquete)
+- Escala: ${st.es('candle-vllm')} estrellas en GitHub y menos de 100 forks
+- Interfaz web integrada opcional: añade `--ui-server`; escucha en el puerto de la API menos uno (1999 si la API está en el 2000)
+- Multi-GPU y multinodo: inferencia con paralelismo de tensores (según el README, el número de GPU debe ser potencia de 2) y coordinación entre nodos por TCP sin MPI
+- Endpoints registrados por el servidor: `/v1/chat/completions`, `/v1/models` y `/v1/embeddings`; el código del servidor no muestra la ruta antigua `/v1/completions`
+- Decodificación especulativa para modelos Qwen3.5, 3.6 y 3.8: MTP y DFlash2. DFlash2 se añadió después de la versión v0.9.1, así que requiere compilar desde el código
+- Proceso servidor o biblioteca Rust. CUDA 11/12/13 en Linux, Metal en Apple Silicon; respaldo en CPU en el código, sin paquete solo CPU.
+- Script de shell de una línea (DEB o binario), `cargo install` desde el código con CUDA o Metal, o compilación con Docker.
+- No hay paquete para Windows en las releases y el README no documenta instalación en Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'es')}); última actualización del código el ${formatDisplayDate('2026-10-18', 'es')}.
+- Paquetes listos (DEB y archivos para Linux, archivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- El script elige el paquete según la GPU. Las compilaciones con CUDA 12.6 necesitan el controlador NVIDIA 525.60.13 o posterior y las de CUDA 13.0 (sm90 en adelante) el 580.65.06 o posterior. En Linux sin GPU NVIDIA el script se detiene salvo que indiques la plataforma. No hay instalador gráfico.
+- Revisa primero la configuración de red
+- **Por defecto candle-vllm escucha en `0.0.0.0`, es decir, en todas las interfaces de red del equipo y no solo en local.** Los puntos siguientes salen del código fuente del servidor.
+- La dirección de escucha por defecto es `0.0.0.0`, puerto 2000
+- El código del servidor no muestra comprobación de clave API en sus endpoints
+- La regla CORS acepta peticiones de cualquier origen web
+- Para usarlo en un solo equipo, arráncalo con `--h 127.0.0.1`. Para acceso por red, colócalo detrás de un cortafuegos o de un proxy inverso con autenticación. La interfaz web opcional (`--ui-server`) sigue escuchando en `0.0.0.0`: bloquea su puerto en redes compartidas.
+- CUDA, ROCm y otros; Apple Silicon con el plugin comunitario vllm-metal
+- Comunidad más pequeña (${st.es('candle-vllm')} estrellas)
+- No hay paquete listo para Windows; en Windows conviene mirar otro servidor
+- Candle es el framework de ML de propósito general en Rust de Hugging Face y no incluye un servidor de API como este proyecto; candle-vllm es un motor de servicio aparte construido sobre él (hoy compila contra un fork de Candle mantenido bajo guoqingbao).
+- El motor de servicio en Python cuyo diseño sigue candle-vllm
+- [vLLM explicado](/es/power-local-llm/vllm-explained)
+- Motor en Rust con servidor compatible con OpenAI; macOS, Linux y Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- ¿Existe un vLLM escrito en Rust?
+- El proyecto vLLM está escrito en Python. candle-vllm es un servidor Rust independiente que sigue su diseño, con batching continuo y PagedAttention, y cita el artículo de vLLM.
+- ¿candle-vllm es lo mismo que Candle?
+- No. Candle es el framework de machine learning en Rust de Hugging Face; candle-vllm es un servidor LLM construido sobre él, que el README de Candle menciona como proyecto externo.
+- ¿Funciona candle-vllm sin GPU?
+- El código pasa a la CPU y muestra un aviso cuando no hay CUDA ni Metal. Solo el uso con GPU está documentado y empaquetado, así que cuenta con compilar desde el código y medir la velocidad tú mismo.
+- Ejecuta `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` y arranca con `candle-vllm --m <model-id>`. Lee el script antes; las alternativas son compilar o usar Docker.
+- ¿Quién desarrolla candle-vllm?
+- Está en la cuenta de GitHub de Eric Buehler; Guoqing Bao tiene más commits y figura como mantenedor del paquete.
+- ¿candle-vllm funciona en Windows?
+- Las releases no incluyen paquete para Windows y el README solo documenta Linux con CUDA y macOS con Metal. Una pregunta de un usuario sobre Windows 11 en GitHub seguía sin respuesta en la última actualización de esta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Fechas de las versiones y lista de paquetes listos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código del servidor: dirección de escucha, regla CORS, rutas y opciones.
+- https://github.com/EricLBuehler/mistral.rs
+- README del motor de inferencia en Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitario de vLLM para Apple Silicon.
+- [Comparativa de herramientas para ejecutar y servir LLM en local](/es/power-local-llm/local-llm-run-serve-compared): motores de inferencia, runtimes y pasarelas.
+- Análise do candle-vllm: servidor LLM estilo vLLM em Rust
+- candle-vllm: servidor LLM em Rust baseado no Candle
+- candle-vllm é um servidor LLM gratuito em Rust sobre o Candle, com API compatível com a OpenAI para CUDA no Linux e Metal no macOS. Veja os limites.
+- Gratuito e de código aberto sob a licença MIT
+- Servidor escrito em Rust sobre o framework Candle da Hugging Face
+- Pacotes prontos para CUDA no Linux e Metal no Apple Silicon; sem pacote para Windows
+- Endpoints de chat e embeddings compatíveis com a OpenAI, interface web opcional
+- Por padrão escuta em todas as interfaces de rede: restrinja em redes compartilhadas
+- Confira primeiro os padrões de rede
+- Pontos principais: candle-vllm
+- O candle-vllm é um programa que executa um modelo de linguagem no seu próprio computador ou servidor e o oferece a outros aplicativos no formato da API da OpenAI. Muitas ferramentas feitas para essa API funcionam depois de trocar a URL base. Ele é escrito em Rust e adota o desenho de serviço do proj
+- Construído sobre o framework Candle da Hugging Face; o repositório é de EricLBuehler e Guoqing Bao (guoqingbao) tem mais commits
+- Roda em NVIDIA CUDA (Linux) e Apple Metal (macOS); sem GPU detectada, o código passa para a CPU
+- ${st.pt('candle-vllm')} estrelas no GitHub
+- Versão mais recente v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}
+- **O candle-vllm é um mecanismo de inferência e serving de LLM gratuito e open source, escrito inteiramente em Rust, construído sobre o framework de machine learning Candle da Hugging Face, em vez de sobre Python.** O código está no GitHub, na conta de EricLBuehler.
+- Desenvolvedores: Eric Buehler (dono do repositório e titular da licença) e Guoqing Bao (mais commits, listado como mantenedor do pacote)
+- Escala: ${st.pt('candle-vllm')} estrelas no GitHub e menos de 100 forks
+- Interface web integrada opcional: adicione `--ui-server`; ela usa a porta da API menos um (1999 quando a API está na 2000)
+- Multi-GPU e multinó: inferência com paralelismo de tensores (segundo o README, o número de GPUs deve ser potência de 2) e coordenação entre nós por TCP sem MPI
+- Endpoints registrados pelo servidor: `/v1/chat/completions`, `/v1/models` e `/v1/embeddings`; o código do servidor não mostra a rota antiga `/v1/completions`
+- Decodificação especulativa para modelos Qwen3.5, 3.6 e 3.8: MTP e DFlash2. O DFlash2 entrou depois da versão v0.9.1, então exige compilar a partir do código
+- Processo servidor ou biblioteca Rust. CUDA 11/12/13 no Linux, Metal no Apple Silicon; alternativa em CPU no código, sem pacote só para CPU.
+- Script de shell em uma linha (DEB ou binário), `cargo install` a partir do código com CUDA ou Metal, ou build com Docker.
+- Não há pacote para Windows nas releases e o README não documenta instalação no Windows.
+- v0.9.1 (${formatDisplayDate('2026-08-20', 'pt')}); última atualização do código em ${formatDisplayDate('2026-10-18', 'pt')}.
+- Pacotes prontos (DEB e arquivos para Linux, arquivo para macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- O script escolhe o pacote conforme a GPU. Builds com CUDA 12.6 precisam do driver NVIDIA 525.60.13 ou mais novo, e builds com CUDA 13.0 (sm90 em diante) do 580.65.06 ou mais novo. No Linux sem GPU NVIDIA o script para, a menos que você informe a plataforma. Não há instalador gráfico.
+- Confira primeiro os padrões de rede
+- **Por padrão, o candle-vllm escuta em `0.0.0.0`, ou seja, em todas as interfaces de rede da máquina e não apenas localmente.** Os pontos abaixo vêm do código-fonte do servidor.
+- O endereço de escuta padrão é `0.0.0.0`, porta 2000
+- O código do servidor não mostra verificação de chave de API nos endpoints
+- A regra de CORS aceita requisições de qualquer origem web
+- Para uso em uma só máquina, inicie com `--h 127.0.0.1`. Para acesso pela rede, coloque atrás de um firewall ou de um proxy reverso com autenticação. A interface web opcional (`--ui-server`) continua escutando em `0.0.0.0`: bloqueie a porta dela em redes compartilhadas.
+- CUDA, ROCm e outros; Apple Silicon pelo plugin comunitário vllm-metal
+- Comunidade menor (${st.pt('candle-vllm')} estrelas)
+- Não há pacote pronto para Windows; nesse sistema vale procurar outro servidor
+- O Candle é o framework de ML de uso geral em Rust da Hugging Face e não traz um servidor de API como este projeto; o candle-vllm é um motor de serviço separado construído sobre ele (hoje compila contra um fork do Candle mantido sob guoqingbao).
+- O motor de serviço em Python cujo desenho o candle-vllm segue
+- [vLLM explicado](/pt/power-local-llm/vllm-explained)
+- Motor em Rust com servidor compatível com a OpenAI; macOS, Linux e Windows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- Existe um vLLM escrito em Rust?
+- O projeto vLLM em si é em Python. O candle-vllm é um servidor Rust independente que segue o mesmo desenho, com batching contínuo e PagedAttention, e cita o artigo do vLLM.
+- candle-vllm é a mesma coisa que Candle?
+- Não. O Candle é o framework de machine learning em Rust da Hugging Face; o candle-vllm é um servidor LLM construído sobre ele, citado no README do Candle como projeto externo.
+- O candle-vllm roda sem GPU?
+- O código passa para a CPU e emite um aviso quando não há CUDA nem Metal. Só o uso com GPU é documentado e empacotado, então conte em compilar a partir do código e medir a velocidade você mesmo.
+- Execute `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` e inicie com `candle-vllm --m <model-id>`. Leia o script antes; as alternativas são compilar ou usar Docker.
+- Quem desenvolve o candle-vllm?
+- O projeto fica na conta de Eric Buehler no GitHub; Guoqing Bao tem mais commits e é listado como mantenedor do pacote.
+- O candle-vllm roda no Windows?
+- As releases não trazem pacote para Windows e o README documenta apenas Linux com CUDA e macOS com Metal. Uma pergunta de usuário sobre Windows 11 no GitHub estava sem resposta na última atualização desta página.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- Datas das versões e lista de pacotes prontos.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- Código do servidor: endereço de escuta, regra de CORS, rotas e opções.
+- https://github.com/EricLBuehler/mistral.rs
+- README do motor de inferência em Rust citado como alternativa.
+- https://github.com/vllm-project/vllm-metal
+- Plugin comunitário do vLLM para Apple Silicon.
+- [Comparativo de ferramentas para executar e servir LLMs localmente](/pt/power-local-llm/local-llm-run-serve-compared): motores de inferência, runtimes e gateways.
+- مراجعة candle-vllm: خادم LLM بلغة Rust على نمط vLLM
+- candle-vllm: خادم LLM بلغة Rust مبني على Candle
+- candle-vllm خادم LLM مجاني بلغة Rust مبني على Candle، بواجهة متوافقة مع OpenAI على CUDA في Linux وMetal في macOS. مع طريقة التثبيت والقيود.
+- مجاني ومفتوح المصدر برخصة MIT
+- خادم مكتوب بلغة Rust على إطار Candle من Hugging Face
+- حزم جاهزة لـ CUDA على Linux وMetal على Apple Silicon، ولا توجد حزمة لنظام Windows
+- نقاط وصول للمحادثة والتضمينات متوافقة مع OpenAI وواجهة ويب اختيارية
+- يستمع افتراضيًا على جميع واجهات الشبكة، لذا قيّده قبل استخدامه في شبكة مشتركة
+- راجع إعدادات الشبكة الافتراضية أولًا
+- النقاط الرئيسية: candle-vllm
+- candle-vllm برنامج يشغّل نموذج ذكاء اصطناعي لغويًا على حاسوبك أو خادمك ويتيحه للتطبيقات الأخرى بصيغة طلبات واجهة OpenAI نفسها، فتعمل معه أدوات كثيرة بعد تغيير العنوان الأساسي. وهو مكتوب بلغة Rust ويأخذ تصميم الخدمة من مشروع vLLM المكتوب بلغة Python دون إعادة استخدام شيفرته.
+- مبني على إطار Candle من Hugging Face؛ المستودع تابع لـ EricLBuehler وصاحب أكبر عدد من التعديلات هو Guoqing Bao ‏(guoqingbao)
+- يعمل على NVIDIA CUDA ‏(Linux) وApple Metal ‏(macOS)؛ وإذا لم يجد معالج رسوميات ينتقل إلى المعالج المركزي
+- ${st.ar('candle-vllm')} نجمة على GitHub
+- أحدث إصدار v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}
+- **candle-vllm هو محرك استدلال وتقديم مجاني ومفتوح المصدر للنماذج اللغوية الكبيرة، مكتوب بالكامل بلغة Rust، ومبني على إطار عمل Candle للتعلم الآلي من Hugging Face بدلاً من Python.** شيفرته المصدرية على GitHub في حساب EricLBuehler.
+- المطورون: Eric Buehler (مالك المستودع وصاحب حقوق الرخصة) وGuoqing Bao (أكثر التعديلات، ومذكور بصفته مشرف الحزمة)
+- الحجم: ${st.ar('candle-vllm')} نجمة على GitHub وأقل من 100 تفرّع
+- واجهة ويب مدمجة اختيارية: أضف `--ui-server`، وتعمل على منفذ الواجهة البرمجية ناقص واحد (1999 حين تكون الواجهة على 2000)
+- تعدد معالجات الرسوميات والعقد: استدلال متوازي للموترات (عدد المعالجات يجب أن يكون من قوى العدد 2 بحسب README) وتنسيق بين العقد عبر TCP دون MPI
+- نقاط الوصول التي يسجلها الخادم: `/v1/chat/completions` و`/v1/models` و`/v1/embeddings`؛ ولا يظهر في شيفرة الخادم المسار القديم `/v1/completions`
+- فك ترميز تخميني لنماذج Qwen3.5 و3.6 و3.8: ‏MTP وDFlash2. أضيف DFlash2 بعد الإصدار v0.9.1، لذا يتطلب البناء من المصدر
+- عملية خادم أو مكتبة Rust. ‏CUDA 11/12/13 على Linux وMetal على Apple Silicon؛ الانتقال للمعالج المركزي موجود في الشيفرة دون حزمة خاصة به.
+- سكربت shell من سطر واحد (DEB أو ملف ثنائي)، أو `cargo install` من المصدر مع CUDA أو Metal، أو بناء Docker.
+- لا توجد حزمة Windows ضمن الإصدارات، ولا يصف README طريقة إعداد على Windows.
+- v0.9.1 ‏(${formatDisplayDate('2026-08-20', 'ar')})؛ آخر تحديث للشيفرة في ${formatDisplayDate('2026-10-18', 'ar')}.
+- حزم جاهزة (DEB وأرشيفات Linux، وأرشيف macOS)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- يختار سكربت التثبيت الحزمة حسب معالج الرسوميات. تتطلب نسخ CUDA 12.6 تعريف NVIDIA ‏525.60.13 أو أحدث، ونسخ CUDA 13.0 ‏(sm90 فما فوق) تعريف 580.65.06 أو أحدث. على Linux دون معالج NVIDIA يتوقف السكربت ما لم تحدد المنصة يدويًا. لا يوجد مثبّت رسومي.
+- راجع إعدادات الشبكة الافتراضية أولًا
+- **يستمع candle-vllm افتراضيًا على `0.0.0.0`، أي على جميع واجهات الشبكة في الجهاز لا على جهازك وحده.** النقاط التالية مستخلصة من قراءة شيفرة الخادم.
+- عنوان الاستماع الافتراضي `0.0.0.0` والمنفذ 2000
+- لا تُظهر شيفرة الخادم أي تحقق من مفتاح API على نقاط الوصول
+- تقبل قاعدة CORS الطلبات من أي مصدر ويب
+- للاستخدام على جهاز واحد شغّله بالخيار `--h 127.0.0.1`. وللوصول عبر الشبكة ضعه خلف جدار ناري أو وكيل عكسي يتحقق من الهوية. وتظل واجهة الويب الاختيارية (`--ui-server`) تستمع على `0.0.0.0`، فاحجب منفذها في الشبكات المشتركة.
+- CUDA وROCm وغيرها؛ وApple Silicon عبر إضافة vllm-metal التي يصونها المجتمع
+- مجتمع أصغر (${st.ar('candle-vllm')} نجمة)
+- لا توجد حزمة جاهزة لنظام Windows، لذا ينبغي لمستخدميه النظر في خادم آخر
+- Candle إطار تعلم آلي عام بلغة Rust من Hugging Face ولا يقدم خادم واجهة برمجية كهذا المشروع؛ أما candle-vllm فمحرك خدمة منفصل مبني عليه (ويُبنى حاليًا على تفرّع من Candle تحت حساب guoqingbao).
+- محرك الخدمة بلغة Python الذي يتبع candle-vllm تصميمه
+- [شرح vLLM](/ar/power-local-llm/vllm-explained)
+- محرك استدلال بلغة Rust بخادم متوافق مع OpenAI لأنظمة macOS وLinux وWindows
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- هل يوجد vLLM مكتوب بلغة Rust؟
+- مشروع vLLM نفسه مكتوب بلغة Python. أما candle-vllm فخادم Rust مستقل يتبع تصميمه بالتجميع المستمر وPagedAttention ويستشهد بورقة vLLM البحثية.
+- هل candle-vllm هو نفسه Candle؟
+- لا. Candle إطار التعلم الآلي بلغة Rust من Hugging Face، وcandle-vllm خادم LLM مبني فوقه، ويذكره README الخاص بـ Candle كمشروع خارجي.
+- هل يعمل candle-vllm دون معالج رسوميات؟
+- تنتقل الشيفرة إلى المعالج المركزي مع تحذير عند غياب CUDA وMetal. لكن التوثيق والحزم تخص معالجات الرسوميات فقط، فتوقع البناء من المصدر واختبر السرعة بنفسك.
+- نفّذ `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash` ثم شغّله بالأمر `candle-vllm --m <model-id>`. اقرأ السكربت قبل تنفيذه؛ والبديلان هما البناء من المصدر أو Docker.
+- المشروع في حساب Eric Buehler على GitHub، وصاحب أكبر عدد من التعديلات والمذكور بصفته مشرف الحزمة هو Guoqing Bao.
+- هل يعمل candle-vllm على Windows؟
+- لا تتضمن الإصدارات حزمة Windows، ولا يوثّق README سوى Linux مع CUDA وmacOS مع Metal. وكان سؤال أحد المستخدمين عن Windows 11 على GitHub بلا رد عند آخر تحديث لهذه الصفحة.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- تواريخ الإصدارات وقائمة الحزم الجاهزة.
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- شيفرة الخادم: عنوان الاستماع وقاعدة CORS والمسارات وخيارات التشغيل.
+- https://github.com/EricLBuehler/mistral.rs
+- ملف README لمحرك الاستدلال بلغة Rust المذكور كبديل.
+- https://github.com/vllm-project/vllm-metal
+- إضافة vLLM لأجهزة Apple Silicon يصونها المجتمع.
+- [مقارنة أدوات تشغيل وخدمة النماذج اللغوية محليًا](/ar/power-local-llm/local-llm-run-serve-compared): محركات الاستدلال وبيئات التشغيل والبوابات.
+- candle-vllm 리뷰: Candle 기반 Rust vLLM 방식 LLM 서버
+- candle-vllm: Candle 기반 Rust vLLM 서버
+- candle-vllm은 Rust의 Candle 위에 만든 무료 LLM 서버로, Linux의 CUDA와 macOS의 Metal에서 OpenAI 호환 API를 제공합니다. 설치와 한계를 정리했습니다.
+- Hugging Face Candle 프레임워크 위에 Rust로 작성한 서버
+- Linux CUDA와 Apple Silicon Metal용 사전 빌드 패키지 제공, Windows 패키지는 없음
+- OpenAI 호환 채팅 및 임베딩 엔드포인트, 선택형 웹 UI
+- 기본적으로 모든 네트워크 인터페이스에서 대기하므로 공유망에서는 먼저 제한 필요
+- candle-vllm은 AI 언어 모델을 내 컴퓨터나 서버에서 실행하고 OpenAI API와 같은 요청 형식으로 다른 앱에서 쓸 수 있게 해 주는 프로그램입니다. 해당 API용 도구 상당수는 기본 URL만 바꾸면 사용할 수 있습니다. Rust로 작성되었고 Python 프로젝트 vLLM의 서빙 설계를 따르지만 Python 코드는 쓰지 않습니다.
+- Hugging Face Candle 위에 구축. 저장소는 EricLBuehler 소유이며 커밋이 가장 많은 사람은 Guoqing Bao(guoqingbao)
+- NVIDIA CUDA(Linux)와 Apple Metal(macOS)에서 동작. GPU를 찾지 못하면 코드가 CPU로 전환
+- GitHub 스타 ${st.ko('candle-vllm')}
+- 최신 릴리스 v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}
+- **candle-vllm은 Python이 아니라 전적으로 Rust로 작성되고, Hugging Face의 Candle 머신러닝 프레임워크 위에 구축된 무료 오픈소스 LLM 추론·서빙 엔진입니다.** 소스 코드는 GitHub의 EricLBuehler 계정에 있습니다.
+- 개발자: Eric Buehler(저장소 소유자이자 라이선스 저작권자)와 Guoqing Bao(커밋 최다, 패키지 관리자로 표기)
+- 규모: GitHub 스타 ${st.ko('candle-vllm')}, 포크 100개 미만
+- 선택형 내장 웹 UI: `--ui-server`를 추가하면 API 포트에서 1을 뺀 포트에서 대기(API가 2000이면 1999)
+- 멀티 GPU와 멀티 노드: 텐서 병렬 추론(README에 따르면 GPU 수는 2의 거듭제곱)과 MPI 없는 TCP 기반 노드 간 연동
+- 서버가 등록하는 엔드포인트는 `/v1/chat/completions`, `/v1/models`, `/v1/embeddings`이며, 서버 코드에는 구형 `/v1/completions` 경로가 없습니다
+- Qwen3.5, 3.6, 3.8 계열 모델용 추측 디코딩: MTP와 DFlash2. DFlash2는 v0.9.1 이후 추가되어 소스 빌드가 필요
+- 서버 프로세스 또는 Rust 라이브러리. Linux는 CUDA 11/12/13, Apple Silicon은 Metal. CPU 전환은 코드에만 있고 CPU 전용 패키지는 없습니다.
+- 한 줄 셸 스크립트(DEB 또는 바이너리), CUDA나 Metal 기능을 지정한 `cargo install` 소스 빌드, 또는 Docker 빌드.
+- 릴리스에 Windows 패키지가 없고 README에도 Windows 설치 안내가 없습니다.
+- v0.9.1(${formatDisplayDate('2026-08-20', 'ko')}), 코드 최종 업데이트 ${formatDisplayDate('2026-10-18', 'ko')}.
+- 사전 빌드 패키지(Linux DEB 및 압축 파일, macOS 압축 파일)
+- [GitHub Releases](https://github.com/EricLBuehler/candle-vllm/releases)
+- 설치 스크립트가 GPU에 맞는 패키지를 고릅니다. CUDA 12.6 빌드는 NVIDIA 드라이버 525.60.13 이상, CUDA 13.0 빌드(sm90 이상)는 580.65.06 이상이 필요합니다. NVIDIA GPU가 없는 Linux에서는 플랫폼을 직접 지정하지 않으면 스크립트가 중단됩니다. 그래픽 설치 프로그램은 없습니다.
+- **candle-vllm은 기본적으로 `0.0.0.0`, 즉 내 컴퓨터뿐 아니라 기기의 모든 네트워크 인터페이스에서 대기합니다.** 아래 내용은 서버 소스 코드를 읽고 확인한 것입니다.
+- 기본 바인드 주소는 `0.0.0.0`, 포트는 2000
+- 서버 코드에는 엔드포인트의 API 키 확인 절차가 없습니다
+- CORS 규칙은 모든 웹 출처의 요청을 허용합니다
+- 한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하십시오. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두십시오. 선택형 웹 UI(`--ui-server`)는 이 경우에도 `0.0.0.0`에서 대기하므로 공유망에서는 해당 포트를 차단하십시오.
+- CUDA, ROCm 등. Apple Silicon은 커뮤니티가 관리하는 vllm-metal 플러그인으로 지원
+- 작은 커뮤니티(스타 ${st.ko('candle-vllm')})
+- 바로 쓸 수 있는 Windows 패키지가 없으므로 Windows 사용자는 다른 서버를 검토
+- Candle은 Hugging Face의 범용 Rust 머신러닝 프레임워크로, 이 프로젝트 같은 API 서버를 제공하지 않습니다. candle-vllm은 그 위에 만든 별도의 서빙 엔진입니다(현재 guoqingbao가 관리하는 Candle 포크로 빌드).
+- candle-vllm이 설계를 따르는 Python 서빙 엔진
+- [vLLM 설명](/ko/power-local-llm/vllm-explained)
+- OpenAI 호환 서버를 갖춘 Rust 추론 엔진. macOS, Linux, Windows 지원
+- [github.com/EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs)
+- vLLM 프로젝트 자체는 Python입니다. candle-vllm은 연속 배치와 PagedAttention 등 그 설계를 따르는 독립적인 Rust 서버이며 vLLM 논문을 인용합니다.
+- candle-vllm은 Candle과 같은 것입니까?
+- 아닙니다. Candle은 Hugging Face의 Rust 머신러닝 프레임워크이고, candle-vllm은 그 위에 만든 LLM 서버입니다. Candle README에서는 외부 프로젝트로 소개합니다.
+- GPU 없이 candle-vllm을 실행할 수 있습니까?
+- CUDA와 Metal이 모두 없으면 코드가 경고를 남기고 CPU로 전환합니다. 문서와 패키지는 GPU 사용만 다루므로 소스 빌드 후 속도를 직접 확인해야 합니다.
+- `curl -sSL https://ericlbuehler.github.io/candle-vllm/install.sh | bash`를 실행한 뒤 `candle-vllm --m <model-id>`로 시작합니다. 실행 전에 스크립트를 읽어 보십시오. 소스 빌드와 Docker도 가능합니다.
+- Eric Buehler의 GitHub 계정에 있으며, 커밋이 가장 많고 패키지 관리자로 표기된 사람은 Guoqing Bao입니다.
+- candle-vllm은 Windows에서 실행됩니까?
+- 릴리스에 Windows 패키지가 없고 README는 CUDA를 쓰는 Linux와 Metal을 쓰는 macOS만 안내합니다. GitHub에 올라온 Windows 11 관련 사용자 질문은 이 페이지의 최종 업데이트 시점에 답변이 없었습니다.
+- https://github.com/EricLBuehler/candle-vllm/releases
+- https://github.com/EricLBuehler/candle-vllm/blob/master/src/main.rs
+- 서버 코드: 바인드 주소, CORS 규칙, 경로, 명령줄 옵션.
+- https://github.com/EricLBuehler/mistral.rs
+- 대안으로 소개한 Rust 추론 엔진의 README.
+- https://github.com/vllm-project/vllm-metal
+- 커뮤니티가 관리하는 Apple Silicon용 vLLM 플러그인.
+- [로컬 LLM 실행 및 서빙 도구 비교](/ko/power-local-llm/local-llm-run-serve-compared): 추론 엔진, 런타임, 게이트웨이를 나란히 비교.

@@ -7277,7 +7277,7 @@
       "images": []
     },
     "wechat-local-llm-integration-2026": {
-      "dateModified": "2026-09-25",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -7292,16 +7292,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/wechat-local-llm-integration-2026-architecture-flow-en.svg",
-          "title": "WeChat + local LLM message flow: WeChatFerry hooks the WeChat PC client, a Python bridge forwards messages to Ollama at localhost:11434, and Qwen3 8B Q4_K_M returns a reply in 2–5 seconds — entirely on local hardware with zero cloud API calls."
-        },
-        {
-          "url": "/images/wechat-local-llm-integration-2026-cjk-tokenization-efficiency-en.svg",
-          "title": "Chinese text tokenization by model: Qwen3 8B needs 42 tokens for a 50-character sentence versus 98 for Llama 3 and 115 for Mistral — native CJK tokenisation cuts token count by 2.3–2.7×."
-        }
-      ]
+      "images": []
     },
     "deepseek-r1-vs-distills-explained-2026": {
       "dateModified": "2026-10-19",
@@ -9757,7 +9748,7 @@
       "images": []
     },
     "paios-review": {
-      "dateModified": "2026-10-05",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-10-02",
       "hasSections": true,
@@ -10405,7 +10396,7 @@
       "images": []
     },
     "private-mind-review": {
-      "dateModified": "2026-10-03",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-10-03",
       "hasSections": true,
@@ -14293,7 +14284,7 @@
       "images": []
     },
     "langchain-chatchat-review": {
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-18",
       "hasSections": true,
@@ -14509,7 +14500,7 @@
       "images": []
     },
     "blinko-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14545,7 +14536,7 @@
       "images": []
     },
     "aiclient2api-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14599,7 +14590,7 @@
       "images": []
     },
     "agentic-inbox-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14671,7 +14662,7 @@
       "images": []
     },
     "dreamserver-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14905,7 +14896,7 @@
       "images": []
     },
     "surf-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14941,7 +14932,7 @@
       "images": []
     },
     "sidekick-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15013,7 +15004,7 @@
       "images": []
     },
     "little-coder-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15067,7 +15058,7 @@
       "images": []
     },
     "ollitert-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15157,7 +15148,7 @@
       "images": []
     },
     "mlxcel-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15229,7 +15220,7 @@
       "images": []
     },
     "candle-vllm-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-14",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,

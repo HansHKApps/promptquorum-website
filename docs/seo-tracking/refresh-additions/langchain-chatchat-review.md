@@ -1,0 +1,493 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- **Warning: Langchain-Chatchat has had no update since 10 November 2025, so it may be unmaintained — check before relying on it.** Langchain-Chatchat ([github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)) is a free, open-source, self-hosted RAG and Agen
+- Langchain-Chatchat review: free self-hosted RAG and agent app on LangChain. No update since November 2025; setup steps and known security reports.
+- **Langchain-Chatchat (formerly langchain-ChatGLM) is a free, Apache-2.0, self-hosted RAG and Agent application — but it has had no update since 10 November 2025 and public security reports have been published about it.** Developed by the chatchat-space GitHub organization, it runs on your own hardwa
+- Developed by the chatchat-space GitHub organization; ${st_en('langchain-chatchat')} GitHub stars and over 6,200 forks
+- Last update: 10 November 2025; latest GitHub release v0.3.1 (12 July 2024), latest package PyPI 0.3.1.3 (23 July 2024)
+- Known Security Reports for Langchain-Chatchat
+- ${st_en('langchain-chatchat')} GitHub stars, over 6,200 forks, and 22 open issues and pull requests (read 14 December 2026); the repository is not archived
+- Latest GitHub release is v0.3.1 (12 July 2024); PyPI carries 0.3.1.3 (23 July 2024); the last repository update was 10 November 2025
+- No update since 10 November 2025 (more than 12 months). The project may be unmaintained, and security reports published since then have no newer release. Check before you rely on it.
+- Scale: ${st_en('langchain-chatchat')} GitHub stars and over 6,200 forks (read 14 December 2026); the repository is not archived
+- **Langchain-Chatchat has been through several architecture changes since its ChatGLM-6B-only release in 2023, and the main branch has had no commits since 10 November 2025.**
+- v0.1.0 — around April 2023: Original release as langchain-ChatGLM — The project\'s starting point: a single-model, ChatGLM-6B-specific local knowledge-base question-answering application.
+- Renamed to Langchain-Chatchat — August 2023, with v0.2.0 shipping FastChat integration — Marked the project\'s shift from a ChatGLM-only tool to a broader, multi-model-backend framework.
+- v0.2.5 — October 2023: Added Agent features — Introduced agent-style, tool-using workflows alongside the original RAG question-answering pipeline.
+- v0.2.8 — December 1, 2023 — Incremental tagged release in the v0.2.x line.
+- v0.2.9 — December 31, 2023 — Incremental tagged release closing out 2023.
+- v0.2.10 — January 25, 2024 — Final release in the v0.2.x line before the v0.3.0 architecture change.
+- v0.3.0 — June 20, 2024: Described in the project\'s own changelog as a "new architecture" — A significant internal rework of the application\'s architecture.
+- v0.3.1 — July 12, 2024: The most recent tagged GitHub release found by this review — This is the newest version tag as of this review — no newer tagged release has been found.
+- The last commit on the repository is dated 10 November 2025, 16 months after the v0.3.1 release tag and more than a year before this update. This review found no newer release on GitHub or PyPI.
+- Docker image (`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`)
+- Create a Python environment
+- The README lists Python 3.8–3.11; the package settings on the main branch require 3.10 or 3.11. Keep it separate from the model server environment.
+- Run `pip install langchain-chatchat -U`, or `pip install "langchain-chatchat[xinference]" -U` if you use Xinference.
+- Run Xinference, Ollama, LocalAI, or FastChat and load a chat model and an embedding model.
+- Run `chatchat init`, then set the model names and platform address in `model_settings.yaml`.
+- Run `chatchat kb -r`. FAISS is the default vector store.
+- Run `chatchat start -a`. By default it listens on 127.0.0.1; the Docker guide shows the web UI on port 8501 and the API on port 7861.
+- The README says the project was tested on Windows, macOS, and Linux, and strongly recommends docker-compose over a plain Docker run. There is no `latest` image tag, so name the tag. The README lists the image above; Docker Hub also carries tags up to November 2024.
+- Known Security Reports for Langchain-Chatchat
+- **Public vulnerability records exist for Langchain-Chatchat, and there is no release newer than July 2024 to upgrade to.** This review read the records; it did not test them.
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) (April 2026): according to NVD, version 0.3.1 allows remote code execution through its MCP STDIO server configuration when the MCP management interface is publicly exposed
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) (May 2026): according to NVD, versions up to 0.3.1.3 have missing authentication on the OpenAI-compatible file endpoints; the attacker needs local network access
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855) (June 2025): path traversal reports against versions up to 0.3.1 or 0.3.1.3
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847) (May 2026): further lower-rated reports against versions up to 0.3.1.3
+- Two proposed fixes were still open and not merged on 14 December 2026: [#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485) (its author describes remote code execution through the tools API, missing authentication, and path traversal) and [#5487](https://github.com/chatchat-space/
+- If you still run it, keep it off the internet and untrusted networks, put authentication in front of its ports, and do not connect MCP servers you do not control.
+- This review did not find a paid enterprise tier, managed cloud offering, or commercial support plan for Langchain-Chatchat — treat it as a free, self-hosted tool with no visible maintenance since November 2025 rather than a vendor product with a paid upgrade path, unless you find a specific, dated s
+- Last update 10 November 2025; release v0.3.1 (July 2024)
+- Release v1.1.0 (7 December 2026)
+- Whether Langchain-Chatchat fits depends on whether you want a free, self-hosted RAG and Agent framework built on LangChain, and whether the lack of any update since 10 November 2025 is acceptable for your use case.
+- Want a maintained project — Langchain-Chatchat has had no update since 10 November 2025
+- Not a PromptQuorum ranking. On 14 December 2026 the RAGFlow, LlamaIndex, Haystack, and MaxKB repositories all had recent activity; RAGFlow and Haystack are Apache-2.0, LlamaIndex is MIT, and MaxKB is GPL-3.0. See the [Local LLM Software Directory](/directory) for more.
+- Mistake 2: Exposing it to a network with default settings
+- Published reports describe missing authentication and remote code execution. Read the security section above before changing the listening address from 127.0.0.1.
+- Create a Python environment, run `pip install langchain-chatchat -U`, start a model server, then run `chatchat init`, edit `model_settings.yaml`, run `chatchat kb -r` and `chatchat start -a`. Docker users should follow the docker-compose guide in the repository.
+- No recent commits are visible: the last update was 10 November 2025, and the latest GitHub release is v0.3.1 from 12 July 2024. Treat it as possibly unmaintained.
+- Is Langchain-Chatchat safe to use?
+- Not without precautions. Vulnerability records such as [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) and [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) are public, and no newer release exists. Run it only in an isolated, trusted environment.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- Remote code execution record for version 0.3.1.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- Missing authentication record for versions up to 0.3.1.3.
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- Proposed security fixes, open on 14 December 2026.
+- **Warnung: Langchain-Chatchat hat seit dem 10. November 2025 kein Update erhalten und wird möglicherweise nicht mehr gepflegt – prüfen Sie das, bevor Sie sich darauf verlassen.** Langchain-Chatchat ([github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat))
+- Langchain-Chatchat im Test: kostenlose, selbst gehostete RAG- und Agent-App. Kein Update seit November 2025; Einrichtung und Sicherheitsmeldungen.
+- **Langchain-Chatchat (früher langchain-ChatGLM) ist eine kostenlose, selbst gehostete RAG- und Agent-Anwendung unter Apache-2.0 – seit dem 10. November 2025 gab es jedoch kein Update, und es liegen öffentliche Sicherheitsmeldungen vor.** Entwickelt von der GitHub-Organisation chatchat-space, läuft s
+- Entwickelt von der GitHub-Organisation chatchat-space; ${st_de('langchain-chatchat')} GitHub-Stars und mehr als 6.200 Forks
+- Letztes Update: 10. November 2025; neueste GitHub-Version v0.3.1 (12. Juli 2024), neuestes Paket PyPI 0.3.1.3 (23. Juli 2024)
+- Bekannte Sicherheitsmeldungen zu Langchain-Chatchat
+- ${st_de('langchain-chatchat')} GitHub-Stars, mehr als 6.200 Forks und 22 offene Issues und Pull Requests (Stand 14. Dezember 2026); das Repository ist nicht archiviert
+- Neueste GitHub-Version ist v0.3.1 (12. Juli 2024); auf PyPI liegt 0.3.1.3 (23. Juli 2024); das letzte Update des Repositorys erfolgte am 10. November 2025
+- Kein Update seit dem 10. November 2025 (mehr als 12 Monate). Das Projekt wird möglicherweise nicht mehr gepflegt, und für die seitdem veröffentlichten Sicherheitsmeldungen gibt es kein neueres Release. Prüfen Sie dies, bevor Sie sich darauf verlassen.
+- Diese Review ist die begleitende Vertiefung zum Eintrag von Langchain-Chatchat im [Local LLM Software Directory](/de/directory) — dort sehen Sie auf einen Blick, wie sich das Tool im Vergleich zu Dutzenden anderer lokaler KI-Tools einordnet.
+- Umfang: ${st_de('langchain-chatchat')} GitHub-Stars und mehr als 6.200 Forks (Stand 14. Dezember 2026); das Repository ist nicht archiviert
+- **Langchain-Chatchat hat seit der reinen ChatGLM-6B-Version von 2023 mehrere Architekturänderungen durchlaufen; seit dem 10. November 2025 gab es im Hauptzweig keine Commits.**
+- v0.1.0 — etwa April 2023: Erste Veröffentlichung als langchain-ChatGLM — Der Ausgangspunkt des Projekts: eine auf ein einzelnes Modell (ChatGLM-6B) zugeschnittene lokale Wissensdatenbank-Frage-Antwort-Anwendung.
+- Umbenennung in Langchain-Chatchat — August 2023, mit FastChat-Integration in v0.2.0 — Markierte den Wandel des Projekts von einem reinen ChatGLM-Tool zu einem breiteren Framework mit mehreren Modell-Backends.
+- v0.2.5 — Oktober 2023: Agent-Funktionen hinzugefügt — Führte agentenartige, werkzeugnutzende Workflows neben der ursprünglichen RAG-Frage-Antwort-Pipeline ein.
+- v0.2.8 — 1. Dezember 2023 — Inkrementelles getaggtes Release in der v0.2.x-Reihe.
+- v0.2.9 — 31. Dezember 2023 — Inkrementelles getaggtes Release zum Abschluss des Jahres 2023.
+- v0.2.10 — 25. Januar 2024 — Letztes Release der v0.2.x-Reihe vor der Architekturänderung in v0.3.0.
+- v0.3.0 — 20. Juni 2024: Im eigenen Changelog des Projekts als "neue Architektur" bezeichnet — Eine bedeutende interne Überarbeitung der Anwendungsarchitektur.
+- v0.3.1 — 12. Juli 2024: Die neueste, von dieser Review gefundene getaggte GitHub-Version — Dies ist der neueste Versions-Tag zum Zeitpunkt dieser Review — es wurde kein neueres getaggtes Release gefunden.
+- Der letzte Commit im Repository datiert vom 10. November 2025, 16 Monate nach dem Release-Tag v0.3.1 und mehr als ein Jahr vor dieser Aktualisierung. Diese Review fand auf GitHub und PyPI keine neuere Version.
+- Docker-Image (`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`)
+- Die README nennt Python 3.8–3.11; die Paketeinstellungen im Hauptzweig verlangen 3.10 oder 3.11. Trennen Sie sie von der Umgebung des Modellservers.
+- Führen Sie `pip install langchain-chatchat -U` aus, mit Xinference `pip install "langchain-chatchat[xinference]" -U`.
+- Starten Sie Xinference, Ollama, LocalAI oder FastChat und laden Sie ein Chat- und ein Embedding-Modell.
+- Initialisieren und konfigurieren
+- Führen Sie `chatchat init` aus und tragen Sie Modellnamen und Plattformadresse in `model_settings.yaml` ein.
+- Wissensdatenbank aufbauen
+- Führen Sie `chatchat kb -r` aus. FAISS ist der Standard-Vektorspeicher.
+- Führen Sie `chatchat start -a` aus. Standardmäßig lauscht sie auf 127.0.0.1; die Docker-Anleitung zeigt die Weboberfläche auf Port 8501 und die API auf Port 7861.
+- Laut README wurde das Projekt unter Windows, macOS und Linux getestet; empfohlen wird ausdrücklich docker-compose. Es gibt kein Image-Tag `latest`, geben Sie daher das Tag an. Die README nennt das oben genannte Image; auf Docker Hub liegen auch Tags bis November 2024.
+- Bekannte Sicherheitsmeldungen zu Langchain-Chatchat
+- **Zu Langchain-Chatchat gibt es öffentliche Schwachstelleneinträge, und es existiert kein neueres Release als von Juli 2024.** Diese Review hat die Einträge gelesen, aber nicht nachgetestet.
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) (April 2026): laut NVD ermöglicht Version 0.3.1 die Ausführung von Code aus der Ferne über die MCP-STDIO-Serverkonfiguration, wenn die MCP-Verwaltungsoberfläche öffentlich erreichbar ist
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) (Mai 2026): laut NVD fehlt bis Version 0.3.1.3 die Authentifizierung an den OpenAI-kompatiblen Datei-Endpunkten; der Angreifer braucht Zugang zum lokalen Netzwerk
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855) (Juni 2025): Meldungen zu Path Traversal in Versionen bis 0.3.1 bzw. 0.3.1.3
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847) (Mai 2026): weitere, niedriger eingestufte Meldungen zu Versionen bis 0.3.1.3
+- Zwei vorgeschlagene Korrekturen waren am 14. Dezember 2026 noch offen und nicht übernommen: [#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485) (der Autor beschreibt Codeausführung über die Tools-API, fehlende Authentifizierung und Path Traversal) und [#5487](https://github.com/c
+- Wenn Sie die Anwendung dennoch betreiben, halten Sie sie vom Internet und von nicht vertrauenswürdigen Netzen fern, schalten Sie eine Authentifizierung vor die Ports und binden Sie keine MCP-Server ein, die Sie nicht kontrollieren.
+- Diese Review fand keine kostenpflichtige Enterprise-Stufe, kein verwaltetes Cloud-Angebot und keinen kommerziellen Support-Plan für Langchain-Chatchat — behandeln Sie es als kostenloses, selbst gehostetes Tool ohne sichtbare Pflege seit November 2025 statt als Anbieterprodukt mit kostenpflichtigem U
+- Letztes Update 10. November 2025; Version v0.3.1 (Juli 2024)
+- Version v1.1.0 (7. Dezember 2026)
+- Ob Langchain-Chatchat passt, hängt davon ab, ob Sie ein kostenloses, selbst gehostetes RAG- und Agent-Framework auf Basis von LangChain möchten und ob das Fehlen jedes Updates seit dem 10. November 2025 für Ihren Anwendungsfall akzeptabel ist.
+- ein gepflegtes Projekt suchen – Langchain-Chatchat hat seit dem 10. November 2025 kein Update erhalten
+- Keine PromptQuorum-Rangliste. Am 14. Dezember 2026 zeigten die Repositorys von RAGFlow, LlamaIndex, Haystack und MaxKB aktuelle Aktivität; RAGFlow und Haystack stehen unter Apache-2.0, LlamaIndex unter MIT, MaxKB unter GPL-3.0. Mehr im [Verzeichnis lokaler LLM-Software](/de/directory).
+- Fehler 2: Die Anwendung mit Standardeinstellungen im Netzwerk freigeben
+- Veröffentlichte Meldungen beschreiben fehlende Authentifizierung und Codeausführung aus der Ferne. Lesen Sie den Sicherheitsabschnitt oben, bevor Sie die Adresse 127.0.0.1 ändern.
+- Legen Sie eine Python-Umgebung an, führen Sie `pip install langchain-chatchat -U` aus, starten Sie einen Modellserver, dann `chatchat init`, `model_settings.yaml` anpassen, `chatchat kb -r` und `chatchat start -a`. Für Docker gilt die docker-compose-Anleitung im Repository.
+- Es sind keine aktuellen Commits sichtbar: Das letzte Update war am 10. November 2025, die neueste GitHub-Version ist v0.3.1 vom 12. Juli 2024. Behandeln Sie es als möglicherweise nicht mehr gepflegt.
+- Ist die Nutzung von Langchain-Chatchat sicher?
+- Nicht ohne Vorkehrungen. Schwachstelleneinträge wie [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) und [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) sind öffentlich, und ein neueres Release gibt es nicht. Betreiben Sie die Anwendung nur in einer isolierten, vertr
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- Eintrag zur Codeausführung aus der Ferne in Version 0.3.1.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- Eintrag zur fehlenden Authentifizierung bis Version 0.3.1.3.
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- Vorgeschlagene Sicherheitskorrekturen, offen am 14. Dezember 2026.
+- **Attention : Langchain-Chatchat n’a reçu aucune mise à jour depuis le 10 novembre 2025 et n’est peut-être plus maintenu — vérifiez avant de vous y fier.** Langchain-Chatchat ([github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)) est une application RA
+- Avis Langchain-Chatchat : application RAG et agent gratuite et auto-hébergée. Sans mise à jour depuis novembre 2025 ; installation et sécurité.
+- **Langchain-Chatchat (anciennement langchain-ChatGLM) est une application RAG et Agent gratuite, auto-hébergée, sous Apache-2.0 — mais elle n’a plus été mise à jour depuis le 10 novembre 2025 et des signalements de sécurité publics la concernent.** Développée par l’organisation GitHub chatchat-space
+- Développé par l’organisation GitHub chatchat-space ; ${st_fr('langchain-chatchat')} étoiles GitHub et plus de 6 200 forks
+- Dernière mise à jour : 10 novembre 2025 ; dernière version GitHub v0.3.1 (12 juillet 2024), dernier paquet PyPI 0.3.1.3 (23 juillet 2024)
+- Signalements de sécurité connus pour Langchain-Chatchat
+- ${st_fr('langchain-chatchat')} étoiles GitHub, plus de 6 200 forks et 22 issues et pull requests ouvertes (relevé le 14 décembre 2026) ; le dépôt n’est pas archivé
+- Dernière version GitHub : v0.3.1 (12 juillet 2024) ; PyPI propose 0.3.1.3 (23 juillet 2024) ; dernière mise à jour du dépôt le 10 novembre 2025
+- Aucune mise à jour depuis le 10 novembre 2025 (plus de 12 mois). Le projet n’est peut-être plus maintenu, et les signalements de sécurité publiés depuis n’ont pas de version plus récente. Vérifiez avant de vous y fier.
+- Ampleur : ${st_fr('langchain-chatchat')} étoiles GitHub et plus de 6 200 forks (relevé le 14 décembre 2026) ; le dépôt n’est pas archivé
+- **Langchain-Chatchat a connu plusieurs changements d’architecture depuis sa version limitée à ChatGLM-6B en 2023, et la branche principale n’a reçu aucun commit depuis le 10 novembre 2025.**
+- v0.1.0 — vers avril 2023 : première publication sous le nom langchain-ChatGLM — Le point de départ du projet : une application de questions-réponses sur base de connaissances locale, centrée sur un seul modèle, ChatGLM-6B.
+- Renommage en Langchain-Chatchat — août 2023, avec l\'intégration de FastChat dans la v0.2.0 — A marqué le passage du projet d\'un outil exclusivement ChatGLM à un framework plus large, multi-backends.
+- v0.2.5 — octobre 2023 : ajout des fonctionnalités Agent — A introduit des workflows de type agent, utilisant des outils, en plus du pipeline RAG de questions-réponses d\'origine.
+- v0.2.8 — 1er décembre 2023 — Version taguée incrémentale de la série v0.2.x.
+- v0.2.9 — 31 décembre 2023 — Version taguée incrémentale clôturant l\'année 2023.
+- v0.2.10 — 25 janvier 2024 — Dernière version de la série v0.2.x avant le changement d\'architecture de la v0.3.0.
+- v0.3.0 — 20 juin 2024 : décrite dans le changelog du projet comme une "nouvelle architecture" — Une refonte interne significative de l\'architecture de l\'application.
+- v0.3.1 — 12 juillet 2024 : la dernière version taguée sur GitHub trouvée par cet avis — C\'est le tag de version le plus récent au moment de cet avis — aucune version taguée plus récente n\'a été trouvée.
+- Le dernier commit du dépôt date du 10 novembre 2025, soit 16 mois après le tag v0.3.1 et plus d’un an avant cette mise à jour. Cet avis n’a trouvé aucune version plus récente sur GitHub ni sur PyPI.
+- Image Docker (`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`)
+- Créer un environnement Python
+- Le README indique Python 3.8–3.11 ; la configuration du paquet sur la branche principale exige 3.10 ou 3.11. Séparez-le de l’environnement du serveur de modèles.
+- Lancez `pip install langchain-chatchat -U`, ou `pip install "langchain-chatchat[xinference]" -U` avec Xinference.
+- Démarrer un serveur de modèles
+- Lancez Xinference, Ollama, LocalAI ou FastChat et chargez un modèle de chat et un modèle d’embedding.
+- Initialiser et configurer
+- Lancez `chatchat init`, puis renseignez les noms de modèles et l’adresse de la plateforme dans `model_settings.yaml`.
+- Construire la base de connaissances
+- Lancez `chatchat kb -r`. FAISS est la base vectorielle par défaut.
+- Lancez `chatchat start -a`. Par défaut, elle écoute sur 127.0.0.1 ; le guide Docker montre l’interface web sur le port 8501 et l’API sur le port 7861.
+- Selon le README, le projet a été testé sous Windows, macOS et Linux, et docker-compose est fortement recommandé. Il n’existe pas de tag `latest` : précisez le tag. Le README cite l’image ci-dessus ; Docker Hub propose aussi des tags jusqu’à novembre 2024.
+- Signalements de sécurité connus pour Langchain-Chatchat
+- **Des fiches de vulnérabilité publiques concernent Langchain-Chatchat, et aucune version postérieure à juillet 2024 n’existe.** Cet avis a lu ces fiches sans les tester.
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) (avril 2026) : selon le NVD, la version 0.3.1 permet l’exécution de code à distance via la configuration du serveur MCP STDIO lorsque l’interface de gestion MCP est exposée publiquement
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) (mai 2026) : selon le NVD, jusqu’à la version 0.3.1.3, les points d’accès de fichiers compatibles OpenAI n’ont pas d’authentification ; l’attaquant doit être sur le réseau local
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855) (juin 2025) : signalements de traversée de répertoires pour les versions jusqu’à 0.3.1 ou 0.3.1.3
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847) (mai 2026) : autres signalements de moindre gravité pour les versions jusqu’à 0.3.1.3
+- Deux correctifs proposés étaient encore ouverts et non fusionnés le 14 décembre 2026 : [#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485) (son auteur décrit une exécution de code via l’API des outils, une absence d’authentification et une traversée de répertoires) et [#5487](htt
+- Si vous l’utilisez malgré tout, gardez-la hors d’Internet et des réseaux non fiables, placez une authentification devant ses ports et ne connectez pas de serveurs MCP que vous ne contrôlez pas.
+- Cet avis n\'a trouvé aucun palier entreprise payant, aucune offre cloud gérée, ni aucun plan de support commercial pour Langchain-Chatchat — considérez-le comme un outil gratuit et auto-hébergé, sans maintenance visible depuis novembre 2025, plutôt que comme un produit d\'éditeur avec un parcours de
+- Dernière mise à jour 10 novembre 2025 ; version v0.3.1 (juillet 2024)
+- Version v1.1.0 (7 décembre 2026)
+- La pertinence de Langchain-Chatchat dépend de votre souhait d\'un framework RAG et Agent gratuit et auto-hébergé, construit sur LangChain, et de l\'acceptabilité pour votre usage de l’absence de toute mise à jour depuis le 10 novembre 2025.
+- voulez un projet maintenu — Langchain-Chatchat n’a reçu aucune mise à jour depuis le 10 novembre 2025
+- Ceci n’est pas un classement PromptQuorum. Le 14 décembre 2026, les dépôts de RAGFlow, LlamaIndex, Haystack et MaxKB montraient une activité récente ; RAGFlow et Haystack sont sous Apache-2.0, LlamaIndex sous MIT et MaxKB sous GPL-3.0. Voir le [répertoire des logiciels LLM locaux](/fr/directory).
+- Erreur 2 : l’exposer au réseau avec les réglages par défaut
+- Les signalements publiés décrivent une absence d’authentification et une exécution de code à distance. Lisez la section sécurité ci-dessus avant de modifier l’adresse d’écoute 127.0.0.1.
+- Créez un environnement Python, lancez `pip install langchain-chatchat -U`, démarrez un serveur de modèles, puis `chatchat init`, modifiez `model_settings.yaml`, lancez `chatchat kb -r` et `chatchat start -a`. Avec Docker, suivez le guide docker-compose du dépôt.
+- Aucun commit récent n’est visible : la dernière mise à jour date du 10 novembre 2025 et la dernière version GitHub est v0.3.1 du 12 juillet 2024. Considérez le projet comme peut-être abandonné.
+- Langchain-Chatchat est-il sûr à utiliser ?
+- Pas sans précautions. Des fiches comme [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) et [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) sont publiques et aucune version plus récente n’existe. Ne l’exécutez que dans un environnement isolé et fiable.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- Fiche d’exécution de code à distance pour la version 0.3.1.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- Fiche d’absence d’authentification jusqu’à la version 0.3.1.3.
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- Correctifs de sécurité proposés, ouverts au 14 décembre 2026.
+- **警告: Langchain-Chatchatは2025年11月10日以降更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。** Langchain-Chatchat（[github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)）は、LangChainをベースにした無料・オープンソースのセルフホスト型RAG・Agentアプリで、旧名はlangchain-ChatGLMです。ChatGLM、Qwen、LlamaなどのローカルAI
+- Langchain-Chatchatレビュー：無料のセルフホスト型RAG・Agentアプリ。2025年11月以降更新なし。導入手順とセキュリティ報告を解説。
+- **Langchain-Chatchat（旧名langchain-ChatGLM）は、Apache-2.0の無料セルフホスト型RAG・Agentアプリですが、2025年11月10日以降更新がなく、公開されたセキュリティ報告があります。** GitHubのchatchat-space組織が開発し、pipまたはDockerで自分のマシンやサーバーに導入して、ローカルのモデル実行基盤かクラウドAPIにつなぎます。隔離した環境で評価し、ネットワークには公開しないでください。
+- chatchat-space GitHub組織が開発。GitHubスターは${st_ja('langchain-chatchat')}、フォークは6,200以上
+- 最終更新は2025年11月10日。GitHubの最新リリースはv0.3.1（2024年7月12日）、最新パッケージはPyPI 0.3.1.3（2024年7月23日）
+- Langchain-Chatchatの公開されているセキュリティ報告
+- GitHubスター${st_ja('langchain-chatchat')}、フォーク6,200以上、未解決のIssueとプルリクエストは22件（2026年12月14日時点）。リポジトリはアーカイブされていません
+- GitHubの最新リリースはv0.3.1（2024年7月12日）、PyPIには0.3.1.3（2024年7月23日）があります。リポジトリの最終更新は2025年11月10日です
+- 2025年11月10日以降、12か月を超えて更新がありません。メンテナンスされていない可能性があり、その後公開されたセキュリティ報告に対応する新しいリリースもありません。利用前にご確認ください。
+- 規模: GitHubスター${st_ja('langchain-chatchat')}、フォーク6,200以上（2026年12月14日時点）。リポジトリはアーカイブされていません
+- **Langchain-ChatchatはChatGLM-6B専用だった2023年の初版から何度も構成を変えてきましたが、mainブランチには2025年11月10日以降コミットがありません。**
+- v0.1.0 — 2023年4月頃: langchain-ChatGLMとしての最初のリリース — プロジェクトの出発点: ChatGLM-6Bに特化した単一モデルのローカルナレッジベース質問応答アプリケーション。
+- Langchain-Chatchatへ改名 — 2023年8月、v0.2.0でFastChat統合を実装 — ChatGLM専用ツールから、より幅広いマルチモデルバックエンドのフレームワークへの転換を示す節目。
+- v0.2.5 — 2023年10月: Agent機能を追加 — 元々のRAG質問応答パイプラインに加え、ツールを使用するエージェント型ワークフローを導入。
+- v0.2.8 — 2023年12月1日 — v0.2.x系列の段階的なタグ付きリリース。
+- v0.2.9 — 2023年12月31日 — 2023年を締めくくる段階的なタグ付きリリース。
+- v0.2.10 — 2024年1月25日 — v0.3.0のアーキテクチャ変更前における、v0.2.x系列最後のリリース。
+- v0.3.0 — 2024年6月20日: プロジェクト自身の変更履歴で「新アーキテクチャ」と説明 — アプリケーションアーキテクチャの大きな内部刷新。
+- v0.3.1 — 2024年7月12日: 本レビューで確認できた最新のタグ付きGitHubリリース — 本レビュー時点での最新バージョンタグ — これより新しいタグ付きリリースは確認されていない。
+- リポジトリの最後のコミットは2025年11月10日で、v0.3.1タグから16か月後、今回の更新の1年以上前です。GitHubにもPyPIにもこれより新しいリリースは見つかりませんでした。
+- Dockerイメージ（`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`）
+- READMEはPython 3.8〜3.11と記載し、mainブランチのパッケージ設定は3.10か3.11を要求します。モデルサーバーの環境とは分けてください。
+- `pip install langchain-chatchat -U`を実行します。Xinferenceを使う場合は`pip install "langchain-chatchat[xinference]" -U`です。
+- Xinference、Ollama、LocalAI、FastChatのいずれかを起動し、チャットモデルと埋め込みモデルを読み込みます。
+- `chatchat init`を実行し、`model_settings.yaml`にモデル名と接続先アドレスを設定します。
+- `chatchat kb -r`を実行します。標準のベクトルストアはFAISSです。
+- `chatchat start -a`を実行します。初期設定では127.0.0.1で待ち受けます。Docker手順ではWeb UIが8501番、APIが7861番ポートです。
+- READMEによるとWindows、macOS、Linuxで動作確認されており、docker-composeが強く推奨されています。`latest`タグは存在しないため、タグを指定してください。上記はREADME記載のイメージで、Docker Hubには2024年11月までのタグもあります。
+- Langchain-Chatchatの公開されているセキュリティ報告
+- **Langchain-Chatchatには公開された脆弱性情報があり、2024年7月より新しいリリースはありません。** 本レビューは情報を読んだのみで、再現試験はしていません。
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617)（2026年4月）: NVDによると、MCP管理画面が公開されている場合、0.3.1はMCP STDIOサーバー設定を通じたリモートコード実行が可能です
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844)（2026年5月）: NVDによると、0.3.1.3までのOpenAI互換ファイルAPIに認証がありません。攻撃にはローカルネットワークへのアクセスが必要です
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855)（2025年6月）: 0.3.1または0.3.1.3までのパストラバーサル報告
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847)（2026年5月）: 0.3.1.3までに対する、より低い評価のその他の報告
+- 修正案2件は2026年12月14日時点で未マージです。[#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485)（作成者によればツールAPI経由のコード実行、認証欠如、パストラバーサル）と[#5487](https://github.com/chatchat-space/Langchain-Chatchat/pull/5487)（ファイルAPIのパストラバーサル）
+- それでも使う場合は、インターネットや信頼できないネットワークから切り離し、ポートの手前に認証を置き、自分で管理していないMCPサーバーは接続しないでください。
+- 本レビューでは、Langchain-Chatchatの有料エンタープライズプラン、マネージドクラウド提供、商用サポートプランは見つかりませんでした。特定の日付付きの反証となる情報源が見つからない限り、有料アップグレードパスを持つベンダー製品ではなく、2025年11月以降保守の動きが見られない無料の自前ホスト型ツールとして扱ってください。
+- 最終更新2025年11月10日。v0.3.1（2024年7月）
+- Langchain-Chatchatが向いているかどうかは、LangChain上に構築された無料の自前ホスト型RAG・Agentフレームワークを求めているか、そして2025年11月10日以降更新がないことが自分の用途にとって許容できるかによります。
+- 保守されているプロジェクトが必要。Langchain-Chatchatは2025年11月10日以降更新がありません
+- PromptQuorumの順位ではありません。2026年12月14日時点でRAGFlow、LlamaIndex、Haystack、MaxKBの各リポジトリには最近の活動がありました。RAGFlowとHaystackはApache-2.0、LlamaIndexはMIT、MaxKBはGPL-3.0です。[ローカルLLMソフトウェアディレクトリ](/ja/directory)もご覧ください。
+- 誤解2: 初期設定のままネットワークに公開してよいと思う
+- 公開された報告では、認証の欠如やリモートコード実行が指摘されています。待ち受けアドレス127.0.0.1を変える前に、上のセキュリティの節をお読みください。
+- Python環境を作り、`pip install langchain-chatchat -U`を実行してモデルサーバーを起動します。次に`chatchat init`、`model_settings.yaml`の編集、`chatchat kb -r`、`chatchat start -a`の順です。Dockerはリポジトリのdocker-compose手順に従ってください。
+- 最近のコミットは見られません。最終更新は2025年11月10日、GitHubの最新リリースは2024年7月12日のv0.3.1です。メンテナンスされていない可能性があるものとして扱ってください。
+- Langchain-Chatchatは安全に使えますか?
+- 対策なしではおすすめできません。[CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617)や[CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844)などの脆弱性情報が公開されており、新しいリリースはありません。隔離された信頼できる環境でのみ実行してください。
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- セキュリティ修正案。2026年12月14日時点で未マージ。
+- **警告：Langchain-Chatchat 自 2025 年 11 月 10 日以来没有任何更新，可能已无人维护，使用前请先核实。** Langchain-Chatchat（[github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)）是基于 LangChain 的免费开源自托管 RAG 与 Agent 应用，原名 langchain-ChatGLM。它借助 ChatGLM、Qwen、Llama 等本地 AI 模型或云端 API，回答关于您自有文档的问
+- Langchain-Chatchat 评测：免费自托管的 RAG 与 Agent 应用。自 2025 年 11 月起未更新，附安装步骤与已公开的安全漏洞报告，供部署前参考。
+- **Langchain-Chatchat（原名 langchain-ChatGLM）是采用 Apache-2.0 许可的免费自托管 RAG 与 Agent 应用，但自 2025 年 11 月 10 日起未再更新，且存在公开的安全报告。** 它由 GitHub 组织 chatchat-space 开发，可用 pip 或 Docker 部署在自己的电脑或服务器上，连接本地模型框架或云端 API。建议在隔离环境中评估，不要暴露到网络。
+- 由 chatchat-space GitHub 组织开发；GitHub star 数 ${st_zh('langchain-chatchat')}，fork 超过 6,200
+- 最后更新：2025 年 11 月 10 日；GitHub 最新版本 v0.3.1（2024 年 7 月 12 日），最新软件包 PyPI 0.3.1.3（2024 年 7 月 23 日）
+- Langchain-Chatchat 已公开的安全报告
+- GitHub star 数 ${st_zh('langchain-chatchat')}，fork 超过 6,200，未关闭的 issue 与拉取请求共 22 个（2026 年 12 月 14 日查询）；仓库未归档
+- GitHub 最新版本为 v0.3.1（2024 年 7 月 12 日）；PyPI 上有 0.3.1.3（2024 年 7 月 23 日）；仓库最后更新于 2025 年 11 月 10 日
+- 自 2025 年 11 月 10 日起超过 12 个月没有更新。项目可能已无人维护，此后公开的安全报告也没有对应的新版本。使用前请先核实。
+- 规模：GitHub star 数 ${st_zh('langchain-chatchat')}，fork 超过 6,200（2026 年 12 月 14 日查询）；仓库未归档
+- **自 2023 年仅支持 ChatGLM-6B 的首版以来，Langchain-Chatchat 经历过多次架构调整，但主分支自 2025 年 11 月 10 日以来没有任何提交。**
+- v0.1.0 — 约 2023 年 4 月：以 langchain-ChatGLM 之名首次发布 — 项目的起点：一款专门围绕单一模型 ChatGLM-6B 构建的本地知识库问答应用。
+- 更名为 Langchain-Chatchat — 2023 年 8 月，v0.2.0 引入 FastChat 集成 — 标志着项目从一款仅支持 ChatGLM 的工具，转向更广泛的多模型后端框架。
+- v0.2.5 — 2023 年 10 月：新增 Agent 功能 — 在原有的 RAG 问答流程之外，引入了使用工具的 Agent 式工作流。
+- v0.2.8 — 2023 年 12 月 1 日 — v0.2.x 系列中的一次增量标记发布。
+- v0.2.9 — 2023 年 12 月 31 日 — 收尾 2023 年的一次增量标记发布。
+- v0.2.10 — 2024 年 1 月 25 日 — v0.3.0 架构调整之前，v0.2.x 系列的最后一个版本。
+- v0.3.0 — 2024 年 6 月 20 日：项目自身的更新日志将其描述为“新架构” — 应用架构的一次重大内部重构。
+- v0.3.1 — 2024 年 7 月 12 日：本评测找到的最新 GitHub 标记版本 — 截至本评测，这是最新的版本标记——尚未发现更新的标记版本。
+- 仓库最后一次提交在 2025 年 11 月 10 日，距 v0.3.1 标签 16 个月，距本次更新一年多。本评测在 GitHub 和 PyPI 上均未发现更新的版本。
+- Docker 镜像（`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`）
+- README 标注支持 Python 3.8–3.11，主分支的软件包配置要求 3.10 或 3.11。请与模型服务环境分开。
+- 运行 `pip install langchain-chatchat -U`；使用 Xinference 时运行 `pip install "langchain-chatchat[xinference]" -U`。
+- 启动 Xinference、Ollama、LocalAI 或 FastChat，并加载一个对话模型和一个嵌入模型。
+- 运行 `chatchat init`，然后在 `model_settings.yaml` 中填写模型名称和平台地址。
+- 运行 `chatchat kb -r`。默认向量库为 FAISS。
+- 运行 `chatchat start -a`。默认监听 127.0.0.1；Docker 指南中 Web 界面使用 8501 端口，API 使用 7861 端口。
+- README 称项目已在 Windows、macOS 和 Linux 上测试，并强烈建议使用 docker-compose。镜像没有 `latest` 标签，请指定版本标签。上述镜像为 README 所列；Docker Hub 上还有更新到 2024 年 11 月的标签。
+- Langchain-Chatchat 已公开的安全报告
+- **Langchain-Chatchat 存在公开的漏洞记录，而且没有 2024 年 7 月之后的新版本可以升级。** 本评测仅阅读了这些记录，未做复现测试。
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617)（2026 年 4 月）：据 NVD，当 MCP 管理界面对外公开时，0.3.1 版可通过 MCP STDIO 服务配置被远程执行代码
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844)（2026 年 5 月）：据 NVD，0.3.1.3 及以下版本的 OpenAI 兼容文件接口缺少身份验证；攻击者需处于本地网络
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855)（2025 年 6 月）：针对 0.3.1 或 0.3.1.3 及以下版本的路径遍历报告
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847)（2026 年 5 月）：针对 0.3.1.3 及以下版本的其他较低级别报告
+- 截至 2026 年 12 月 14 日，两个修复提案仍未合并：[#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485)（提交者称涉及经工具接口执行代码、缺少身份验证和路径遍历）和 [#5487](https://github.com/chatchat-space/Langchain-Chatchat/pull/5487)（文件接口路径遍历）
+- 如仍要使用，请使其远离互联网和不可信网络，在端口前加身份验证，并且不要接入您无法控制的 MCP 服务器。
+- 本评测未发现 Langchain-Chatchat 提供付费的企业级套餐、托管云服务或商业支持计划——除非你找到具体、有日期标注的相反来源，否则应将其视为一款自 2025 年 11 月起看不到维护迹象的免费自托管工具，而非拥有付费升级路径的厂商产品。
+- 最后更新 2025 年 11 月 10 日；版本 v0.3.1（2024 年 7 月）
+- 版本 v1.1.0（2026 年 12 月 7 日）
+- Langchain-Chatchat 是否适合你，取决于你是否想要一个基于 LangChain 构建的免费自托管 RAG 与 Agent 框架，以及自 2025 年 11 月 10 日起没有更新是否可以接受。
+- 需要有人维护的项目——Langchain-Chatchat 自 2025 年 11 月 10 日起没有更新
+- 本列表并非 PromptQuorum 排名。截至 2026 年 12 月 14 日，RAGFlow、LlamaIndex、Haystack 和 MaxKB 的仓库均有近期活动；RAGFlow 与 Haystack 采用 Apache-2.0，LlamaIndex 采用 MIT，MaxKB 采用 GPL-3.0。更多工具见[本地 LLM 软件目录](/zh/directory)。
+- 公开报告指出存在缺少身份验证和远程执行代码的问题。修改监听地址 127.0.0.1 之前，请先阅读上面的安全章节。
+- 创建 Python 环境，运行 `pip install langchain-chatchat -U`，启动模型服务，然后依次执行 `chatchat init`、编辑 `model_settings.yaml`、`chatchat kb -r` 和 `chatchat start -a`。使用 Docker 请参照仓库中的 docker-compose 指南。
+- 目前看不到近期提交：最后更新是 2025 年 11 月 10 日，GitHub 最新版本是 2024 年 7 月 12 日的 v0.3.1。请按可能无人维护来对待。
+- 使用 Langchain-Chatchat 安全吗？
+- 不采取防护措施就不建议使用。[CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617)、[CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) 等漏洞记录已公开，且没有更新的版本。请只在隔离且可信的环境中运行。
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- 安全修复提案，截至 2026 年 12 月 14 日未合并。
+- **Aviso: Langchain-Chatchat no se actualiza desde el 10 de noviembre de 2025 y puede estar sin mantenimiento; compruébalo antes de depender de él.** Langchain-Chatchat ([github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)) es una aplicación RAG y de ag
+- Análisis de Langchain-Chatchat: app RAG y de agentes gratuita y autoalojada. Sin actualizar desde noviembre de 2025; instalación y seguridad.
+- **Langchain-Chatchat (antes langchain-ChatGLM) es una aplicación RAG y de agentes gratuita, autoalojada y con licencia Apache-2.0, pero no se actualiza desde el 10 de noviembre de 2025 y existen avisos de seguridad públicos.** La desarrolla la organización chatchat-space en GitHub y se instala con p
+- Desarrollada por la organización de GitHub chatchat-space; ${st_es('langchain-chatchat')} estrellas en GitHub y más de 6.200 forks
+- Última actualización: 10 de noviembre de 2025; última versión en GitHub v0.3.1 (12 de julio de 2024), último paquete PyPI 0.3.1.3 (23 de julio de 2024)
+- Avisos de seguridad conocidos de Langchain-Chatchat
+- ${st_es('langchain-chatchat')} estrellas en GitHub, más de 6.200 forks y 22 issues y pull requests abiertos (consultado el 14 de diciembre de 2026); el repositorio no está archivado
+- La última versión en GitHub es v0.3.1 (12 de julio de 2024); PyPI ofrece 0.3.1.3 (23 de julio de 2024); la última actualización del repositorio fue el 10 de noviembre de 2025
+- Sin actualizaciones desde el 10 de noviembre de 2025 (más de 12 meses). El proyecto puede estar sin mantenimiento y los avisos de seguridad publicados desde entonces no tienen una versión más nueva. Compruébalo antes de depender de él.
+- Escala: ${st_es('langchain-chatchat')} estrellas en GitHub y más de 6.200 forks (consultado el 14 de diciembre de 2026); el repositorio no está archivado
+- **Langchain-Chatchat ha pasado por varios cambios de arquitectura desde su versión solo para ChatGLM-6B de 2023, y la rama principal no tiene commits desde el 10 de noviembre de 2025.**
+- v0.1.0 — aproximadamente abril de 2023: lanzamiento original como langchain-ChatGLM — El punto de partida del proyecto: una aplicación de preguntas y respuestas sobre base de conocimiento local, centrada en un único modelo, ChatGLM-6B.
+- Renombrado a Langchain-Chatchat — agosto de 2023, con integración de FastChat en la v0.2.0 — Marcó el cambio del proyecto de una herramienta exclusiva de ChatGLM a un framework más amplio, con múltiples backends de modelo.
+- v0.2.5 — octubre de 2023: se añadieron funciones de Agent — Introdujo flujos de trabajo de tipo agente que usan herramientas, junto al pipeline original de preguntas y respuestas RAG.
+- v0.2.8 — 1 de diciembre de 2023 — Lanzamiento etiquetado incremental dentro de la serie v0.2.x.
+- v0.2.9 — 31 de diciembre de 2023 — Lanzamiento etiquetado incremental que cerró el año 2023.
+- v0.2.10 — 25 de enero de 2024 — Último lanzamiento de la serie v0.2.x antes del cambio de arquitectura de la v0.3.0.
+- v0.3.0 — 20 de junio de 2024: descrita en el propio changelog del proyecto como una "nueva arquitectura" — Una reestructuración interna significativa de la arquitectura de la aplicación.
+- v0.3.1 — 12 de julio de 2024: la versión etiquetada más reciente en GitHub encontrada en este análisis — Esta es la etiqueta de versión más reciente al momento de este análisis — no se ha encontrado ninguna etiqueta de versión más nueva.
+- El último commit del repositorio es del 10 de noviembre de 2025, 16 meses después de la etiqueta v0.3.1 y más de un año antes de esta actualización. Este análisis no encontró ninguna versión más nueva en GitHub ni en PyPI.
+- Imagen Docker (`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`)
+- Crea un entorno de Python
+- El README indica Python 3.8–3.11; la configuración del paquete en la rama principal exige 3.10 o 3.11. Sepáralo del entorno del servidor de modelos.
+- Ejecuta `pip install langchain-chatchat -U`, o `pip install "langchain-chatchat[xinference]" -U` si usas Xinference.
+- Arranca un servidor de modelos
+- Ejecuta Xinference, Ollama, LocalAI o FastChat y carga un modelo de chat y uno de embeddings.
+- Ejecuta `chatchat init` e indica los nombres de los modelos y la dirección de la plataforma en `model_settings.yaml`.
+- Crea la base de conocimiento
+- Ejecuta `chatchat kb -r`. FAISS es la base vectorial por defecto.
+- Ejecuta `chatchat start -a`. Por defecto escucha en 127.0.0.1; la guía de Docker muestra la interfaz web en el puerto 8501 y la API en el 7861.
+- Según el README, el proyecto se probó en Windows, macOS y Linux, y recomienda encarecidamente docker-compose. No existe la etiqueta `latest`, así que indica la etiqueta. El README cita la imagen anterior; Docker Hub también tiene etiquetas hasta noviembre de 2024.
+- Avisos de seguridad conocidos de Langchain-Chatchat
+- **Hay registros públicos de vulnerabilidades de Langchain-Chatchat y no existe ninguna versión posterior a julio de 2024.** Este análisis leyó los registros; no los probó.
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) (abril de 2026): según el NVD, la versión 0.3.1 permite la ejecución remota de código a través de la configuración del servidor MCP STDIO cuando la interfaz de gestión de MCP está expuesta públicamente
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) (mayo de 2026): según el NVD, hasta la versión 0.3.1.3 faltan controles de autenticación en los endpoints de archivos compatibles con OpenAI; el atacante necesita acceso a la red local
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855) (junio de 2025): avisos de path traversal en versiones hasta 0.3.1 o 0.3.1.3
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847) (mayo de 2026): otros avisos de menor gravedad en versiones hasta 0.3.1.3
+- Dos correcciones propuestas seguían abiertas y sin integrar el 14 de diciembre de 2026: [#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485) (su autor describe ejecución de código a través de la API de herramientas, falta de autenticación y path traversal) y [#5487](https://github
+- Si aun así la usas, mantenla fuera de internet y de redes no fiables, pon autenticación delante de sus puertos y no conectes servidores MCP que no controles.
+- Este análisis no encontró un plan empresarial de pago, una oferta de nube gestionada ni un plan de soporte comercial para Langchain-Chatchat — trátala como una herramienta gratuita y autoalojada sin mantenimiento visible desde noviembre de 2025, en lugar de un producto de proveedor con una vía de ac
+- Última actualización 10 de noviembre de 2025; versión v0.3.1 (julio de 2024)
+- Versión v1.1.0 (7 de diciembre de 2026)
+- Que Langchain-Chatchat encaje contigo depende de si quieres un framework RAG y Agent gratuito y autoalojado, construido sobre LangChain, y de si la falta de actualizaciones desde el 10 de noviembre de 2025 es aceptable para tu caso de uso.
+- quieres un proyecto mantenido: Langchain-Chatchat no se actualiza desde el 10 de noviembre de 2025
+- No es una clasificación de PromptQuorum. El 14 de diciembre de 2026 los repositorios de RAGFlow, LlamaIndex, Haystack y MaxKB mostraban actividad reciente; RAGFlow y Haystack usan Apache-2.0, LlamaIndex usa MIT y MaxKB usa GPL-3.0. Consulta el [directorio de software de LLM locales](/es/directory).
+- Error 2: exponerla a la red con la configuración por defecto
+- Los avisos publicados describen falta de autenticación y ejecución remota de código. Lee la sección de seguridad anterior antes de cambiar la dirección de escucha 127.0.0.1.
+- Crea un entorno de Python, ejecuta `pip install langchain-chatchat -U`, arranca un servidor de modelos y después `chatchat init`, edita `model_settings.yaml`, ejecuta `chatchat kb -r` y `chatchat start -a`. Con Docker, sigue la guía de docker-compose del repositorio.
+- No se ven commits recientes: la última actualización fue el 10 de noviembre de 2025 y la última versión en GitHub es v0.3.1, del 12 de julio de 2024. Trátalo como posiblemente sin mantenimiento.
+- ¿Es seguro usar Langchain-Chatchat?
+- No sin precauciones. Registros como [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) y [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) son públicos y no existe una versión más nueva. Ejecútalo solo en un entorno aislado y de confianza.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- Registro de ejecución remota de código en la versión 0.3.1.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- Registro de falta de autenticación hasta la versión 0.3.1.3.
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- Correcciones de seguridad propuestas, abiertas el 14 de diciembre de 2026.
+- **Atenção: o Langchain-Chatchat não recebe atualização desde 10 de novembro de 2025 e pode estar sem manutenção — verifique antes de depender dele.** O Langchain-Chatchat ([github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)) é um aplicativo de RAG e a
+- Análise do Langchain-Chatchat: app de RAG e agentes gratuito e auto-hospedado. Sem atualização desde novembro de 2025; instalação e segurança.
+- **O Langchain-Chatchat (antes langchain-ChatGLM) é um aplicativo de RAG e agentes gratuito, auto-hospedado e sob Apache-2.0, mas não é atualizado desde 10 de novembro de 2025 e há alertas de segurança públicos.** Desenvolvido pela organização chatchat-space no GitHub, é instalado com pip ou Docker n
+- Desenvolvido pela organização chatchat-space no GitHub; ${st_pt('langchain-chatchat')} estrelas no GitHub e mais de 6.200 forks
+- Última atualização: 10 de novembro de 2025; versão mais recente no GitHub v0.3.1 (12 de julho de 2024), pacote mais recente PyPI 0.3.1.3 (23 de julho de 2024)
+- Alertas de segurança conhecidos do Langchain-Chatchat
+- ${st_pt('langchain-chatchat')} estrelas no GitHub, mais de 6.200 forks e 22 issues e pull requests abertos (consultado em 14 de dezembro de 2026); o repositório não está arquivado
+- A versão mais recente no GitHub é v0.3.1 (12 de julho de 2024); o PyPI traz 0.3.1.3 (23 de julho de 2024); a última atualização do repositório foi em 10 de novembro de 2025
+- Sem atualização desde 10 de novembro de 2025 (mais de 12 meses). O projeto pode estar sem manutenção, e os alertas de segurança publicados desde então não têm versão mais nova. Verifique antes de depender dele.
+- Escala: ${st_pt('langchain-chatchat')} estrelas no GitHub e mais de 6.200 forks (consultado em 14 de dezembro de 2026); o repositório não está arquivado
+- **O Langchain-Chatchat passou por várias mudanças de arquitetura desde a versão exclusiva para ChatGLM-6B de 2023, e o branch principal não tem commits desde 10 de novembro de 2025.**
+- v0.1.0 — por volta de abril de 2023: lançamento original como langchain-ChatGLM — O ponto de partida do projeto: uma aplicação de perguntas e respostas sobre base de conhecimento local, centrada em um único modelo, o ChatGLM-6B.
+- Renomeado para Langchain-Chatchat — agosto de 2023, com integração ao FastChat na v0.2.0 — Marcou a transição do projeto de uma ferramenta exclusiva do ChatGLM para um framework mais amplo, com múltiplos backends de modelo.
+- v0.2.5 — outubro de 2023: adição de funcionalidades de Agent — Introduziu fluxos de trabalho no estilo agente, que usam ferramentas, além do pipeline original de perguntas e respostas RAG.
+- v0.2.8 — 1º de dezembro de 2023 — Lançamento incremental marcado na série v0.2.x.
+- v0.2.9 — 31 de dezembro de 2023 — Lançamento incremental marcado que encerrou o ano de 2023.
+- v0.2.10 — 25 de janeiro de 2024 — Último lançamento da série v0.2.x antes da mudança de arquitetura da v0.3.0.
+- v0.3.0 — 20 de junho de 2024: descrita no próprio changelog do projeto como uma "nova arquitetura" — Uma reformulação interna significativa da arquitetura da aplicação.
+- v0.3.1 — 12 de julho de 2024: a versão marcada mais recente no GitHub encontrada por esta análise — Esta é a tag de versão mais recente no momento desta análise — nenhuma tag de versão mais nova foi encontrada.
+- O último commit do repositório é de 10 de novembro de 2025, 16 meses depois da tag v0.3.1 e mais de um ano antes desta atualização. Esta análise não encontrou versão mais nova no GitHub nem no PyPI.
+- Imagem Docker (`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`)
+- O README indica Python 3.8–3.11; a configuração do pacote no branch principal exige 3.10 ou 3.11. Mantenha-o separado do ambiente do servidor de modelos.
+- Execute `pip install langchain-chatchat -U`, ou `pip install "langchain-chatchat[xinference]" -U` se usar o Xinference.
+- Inicie um servidor de modelos
+- Rode Xinference, Ollama, LocalAI ou FastChat e carregue um modelo de chat e um de embeddings.
+- Execute `chatchat init` e informe os nomes dos modelos e o endereço da plataforma em `model_settings.yaml`.
+- Monte a base de conhecimento
+- Execute `chatchat kb -r`. O FAISS é o banco vetorial padrão.
+- Execute `chatchat start -a`. Por padrão ele escuta em 127.0.0.1; o guia do Docker mostra a interface web na porta 8501 e a API na porta 7861.
+- Segundo o README, o projeto foi testado em Windows, macOS e Linux, e o docker-compose é fortemente recomendado. Não existe a tag `latest`, então informe a tag. O README cita a imagem acima; o Docker Hub também tem tags até novembro de 2024.
+- Alertas de segurança conhecidos do Langchain-Chatchat
+- **Existem registros públicos de vulnerabilidade do Langchain-Chatchat e não há versão posterior a julho de 2024.** Esta análise leu os registros, sem testá-los.
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) (abril de 2026): segundo o NVD, a versão 0.3.1 permite execução remota de código pela configuração do servidor MCP STDIO quando a interface de gerenciamento MCP está exposta publicamente
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) (maio de 2026): segundo o NVD, até a versão 0.3.1.3 falta autenticação nos endpoints de arquivos compatíveis com OpenAI; o invasor precisa de acesso à rede local
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855) (junho de 2025): alertas de path traversal em versões até 0.3.1 ou 0.3.1.3
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847) (maio de 2026): outros alertas de menor gravidade em versões até 0.3.1.3
+- Duas correções propostas ainda estavam abertas e não incorporadas em 14 de dezembro de 2026: [#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485) (o autor descreve execução de código pela API de ferramentas, falta de autenticação e path traversal) e [#5487](https://github.com/chat
+- Se ainda assim usar, mantenha-o fora da internet e de redes não confiáveis, coloque autenticação na frente das portas e não conecte servidores MCP que você não controla.
+- Esta análise não encontrou um plano empresarial pago, uma oferta de nuvem gerenciada ou um plano de suporte comercial para o Langchain-Chatchat — trate-o como uma ferramenta gratuita e auto-hospedada sem manutenção visível desde novembro de 2025, em vez de um produto de fornecedor com um caminho de 
+- Última atualização em 10 de novembro de 2025; versão v0.3.1 (julho de 2024)
+- Versão v1.1.0 (7 de dezembro de 2026)
+- Se o Langchain-Chatchat é adequado para você depende de querer um framework RAG e Agent gratuito e auto-hospedado, construído sobre o LangChain, e de a falta de atualizações desde 10 de novembro de 2025 ser aceitável para o seu caso de uso.
+- quer um projeto mantido — o Langchain-Chatchat não é atualizado desde 10 de novembro de 2025
+- Não é um ranking do PromptQuorum. Em 14 de dezembro de 2026, os repositórios de RAGFlow, LlamaIndex, Haystack e MaxKB tinham atividade recente; RAGFlow e Haystack usam Apache-2.0, LlamaIndex usa MIT e MaxKB usa GPL-3.0. Veja o [diretório de software de LLM local](/pt/directory).
+- Erro 2: expor o app à rede com as configurações padrão
+- Os alertas publicados descrevem falta de autenticação e execução remota de código. Leia a seção de segurança acima antes de mudar o endereço de escuta 127.0.0.1.
+- Crie um ambiente Python, execute `pip install langchain-chatchat -U`, inicie um servidor de modelos e depois `chatchat init`, edite `model_settings.yaml`, execute `chatchat kb -r` e `chatchat start -a`. Com Docker, siga o guia de docker-compose do repositório.
+- Não há commits recentes visíveis: a última atualização foi em 10 de novembro de 2025 e a versão mais recente no GitHub é a v0.3.1, de 12 de julho de 2024. Trate-o como possivelmente sem manutenção.
+- É seguro usar o Langchain-Chatchat?
+- Não sem precauções. Registros como [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) e [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) são públicos e não há versão mais nova. Execute apenas em um ambiente isolado e confiável.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- Registro de execução remota de código na versão 0.3.1.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- Registro de falta de autenticação até a versão 0.3.1.3.
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- Correções de segurança propostas, abertas em 14 de dezembro de 2026.
+- **تحذير: لم يحصل Langchain-Chatchat على أي تحديث منذ 10 نوفمبر 2025، وقد يكون بلا صيانة، فتحقّق قبل الاعتماد عليه.** Langchain-Chatchat ([github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat)) تطبيق RAG وAgent مجاني مفتوح المصدر وذاتي الاستضافة مبني على 
+- مراجعة Langchain-Chatchat: تطبيق RAG ووكلاء مجاني ذاتي الاستضافة. لا تحديثات منذ نوفمبر 2025، مع خطوات التثبيت وتقارير الثغرات الأمنية المنشورة.
+- **Langchain-Chatchat (المعروف سابقًا باسم langchain-ChatGLM) تطبيق RAG وAgent مجاني ذاتي الاستضافة برخصة Apache-2.0، لكنه بلا تحديث منذ 10 نوفمبر 2025 وتوجد بشأنه تقارير أمنية علنية.** تطوّره مؤسسة chatchat-space على GitHub، ويُثبَّت عبر pip أو Docker على جهازك أو خادمك، مع محركات نماذج محلية أو واج
+- طوّرته مؤسسة chatchat-space على GitHub؛ ${st_ar('langchain-chatchat')} نجمة وأكثر من 6,200 تفرّع
+- آخر تحديث: 10 نوفمبر 2025؛ أحدث إصدار على GitHub هو v0.3.1 (12 يوليو 2024)، وأحدث حزمة PyPI 0.3.1.3 (23 يوليو 2024)
+- التقارير الأمنية المعروفة عن Langchain-Chatchat
+- ${st_ar('langchain-chatchat')} نجمة على GitHub، وأكثر من 6,200 تفرّع، و22 مسألة وطلب دمج مفتوحًا (بتاريخ 14 ديسمبر 2026)؛ المستودع غير مؤرشف
+- أحدث إصدار على GitHub هو v0.3.1 (12 يوليو 2024)؛ وعلى PyPI الإصدار 0.3.1.3 (23 يوليو 2024)؛ وآخر تحديث للمستودع في 10 نوفمبر 2025
+- لا تحديث منذ 10 نوفمبر 2025 (أكثر من 12 شهرًا). قد يكون المشروع بلا صيانة، ولا يوجد إصدار أحدث يقابل التقارير الأمنية المنشورة بعد ذلك. تحقّق قبل الاعتماد عليه.
+- الحجم: ${st_ar('langchain-chatchat')} نجمة على GitHub وأكثر من 6,200 تفرّع (بتاريخ 14 ديسمبر 2026)؛ المستودع غير مؤرشف
+- **مرّ Langchain-Chatchat بعدة تغييرات معمارية منذ نسخته الأولى المقتصرة على ChatGLM-6B عام 2023، ولم يشهد الفرع الرئيسي أي التزام منذ 10 نوفمبر 2025.**
+- v0.1.0 — حوالي أبريل 2023: الإصدار الأصلي باسم langchain-ChatGLM — نقطة انطلاق المشروع: تطبيق أسئلة وأجوبة على قاعدة معرفة محلية، مخصص لنموذج واحد هو ChatGLM-6B.
+- تغيير الاسم إلى Langchain-Chatchat — أغسطس 2023، مع تكامل FastChat في الإصدار v0.2.0 — أشار إلى تحوّل المشروع من أداة مخصصة لـChatGLM فقط إلى إطار عمل أوسع يدعم خلفيات متعددة النماذج.
+- v0.2.5 — أكتوبر 2023: إضافة ميزات Agent — أدخل تدفقات عمل بأسلوب الوكيل (Agent) تستخدم الأدوات، إلى جانب خط أنابيب الأسئلة والأجوبة RAG الأصلي.
+- v0.2.8 — 1 ديسمبر 2023 — إصدار موسوم تدريجي ضمن سلسلة v0.2.x.
+- v0.2.9 — 31 ديسمبر 2023 — إصدار موسوم تدريجي أنهى عام 2023.
+- v0.2.10 — 25 يناير 2024 — آخر إصدار في سلسلة v0.2.x قبل تغيير المعمارية في v0.3.0.
+- v0.3.0 — 20 يونيو 2024: وصفه سجل تغييرات المشروع نفسه بأنه "معمارية جديدة" — إعادة هيكلة داخلية كبيرة لمعمارية التطبيق.
+- v0.3.1 — 12 يوليو 2024: أحدث إصدار موسوم على GitHub عثرت عليه هذه المراجعة — هذا هو وسم الإصدار الأحدث حتى وقت كتابة هذه المراجعة — لم يُعثر على وسم إصدار أحدث منه.
+- آخر التزام في المستودع بتاريخ 10 نوفمبر 2025، أي بعد 16 شهرًا من وسم v0.3.1 وقبل هذا التحديث بأكثر من عام. لم تعثر هذه المراجعة على إصدار أحدث على GitHub أو PyPI.
+- صورة Docker (`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`)
+- يذكر README الإصدارات 3.8–3.11 من Python، وتشترط إعدادات الحزمة في الفرع الرئيسي 3.10 أو 3.11. افصلها عن بيئة خادم النماذج.
+- نفّذ `pip install langchain-chatchat -U`، أو `pip install "langchain-chatchat[xinference]" -U` عند استخدام Xinference.
+- شغّل Xinference أو Ollama أو LocalAI أو FastChat وحمّل نموذج محادثة ونموذج تضمين.
+- نفّذ `chatchat init` ثم أدخل أسماء النماذج وعنوان المنصة في `model_settings.yaml`.
+- نفّذ `chatchat kb -r`. مخزن المتجهات الافتراضي هو FAISS.
+- نفّذ `chatchat start -a`. يستمع افتراضيًا على 127.0.0.1، ويعرض دليل Docker واجهة الويب على المنفذ 8501 والواجهة البرمجية على المنفذ 7861.
+- بحسب README اختُبر المشروع على Windows وmacOS وLinux، ويُوصى بشدة باستخدام docker-compose. لا يوجد وسم `latest`، فحدّد الوسم. الصورة أعلاه هي المذكورة في README، وتتوفر على Docker Hub وسوم حتى نوفمبر 2024.
+- التقارير الأمنية المعروفة عن Langchain-Chatchat
+- **توجد سجلات ثغرات علنية بشأن Langchain-Chatchat، ولا يوجد إصدار أحدث من يوليو 2024.** قرأت هذه المراجعة السجلات ولم تختبرها.
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) (أبريل 2026): وفقًا لـ NVD يتيح الإصدار 0.3.1 تنفيذ تعليمات برمجية عن بُعد عبر إعداد خادم MCP STDIO عندما تكون واجهة إدارة MCP مكشوفة للعموم
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) (مايو 2026): وفقًا لـ NVD تفتقر نقاط نهاية الملفات المتوافقة مع OpenAI إلى المصادقة حتى الإصدار 0.3.1.3، ويحتاج المهاجم إلى الوصول إلى الشبكة المحلية
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855) (يونيو 2025): تقارير اجتياز المسارات في الإصدارات حتى 0.3.1 أو 0.3.1.3
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847) (مايو 2026): تقارير أخرى أقل تصنيفًا للإصدارات حتى 0.3.1.3
+- ظلّ إصلاحان مقترحان مفتوحين دون دمج في 14 ديسمبر 2026: [#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485) (يصف صاحبه تنفيذ تعليمات عبر واجهة الأدوات وغياب المصادقة واجتياز المسارات) و[#5487](https://github.com/chatchat-space/Langchain-Chatchat/pull/5487) (اجتياز المسارات في نقاط
+- إذا شغّلته رغم ذلك فأبقِه بعيدًا عن الإنترنت والشبكات غير الموثوقة، وضع مصادقة أمام منافذه، ولا تربطه بخوادم MCP لا تتحكم فيها.
+- لم تجد هذه المراجعة خطة مؤسسات مدفوعة، أو عرضًا سحابيًا مُدارًا، أو خطة دعم تجارية لـLangchain-Chatchat — تعامل معه كأداة مجانية ذاتية الاستضافة لا تظهر لها صيانة منذ نوفمبر 2025، لا كمنتج مزوّد له مسار ترقية مدفوع، ما لم تجد مصدرًا محددًا ومؤرخًا يفيد بعكس ذلك.
+- آخر تحديث 10 نوفمبر 2025؛ الإصدار v0.3.1 (يوليو 2024)
+- الإصدار v1.1.0 (7 ديسمبر 2026)
+- يعتمد ملاءمة Langchain-Chatchat لك على ما إذا كنت تريد إطار عمل RAG وAgent مجانيًا وذاتي الاستضافة مبنيًا على LangChain، وما إذا كانت غياب أي تحديث منذ 10 نوفمبر 2025 مقبولًا لحالة استخدامك.
+- تريد مشروعًا تجري صيانته، فلم يحصل Langchain-Chatchat على تحديث منذ 10 نوفمبر 2025
+- ليست هذه قائمة ترتيب من PromptQuorum. في 14 ديسمبر 2026 أظهرت مستودعات RAGFlow وLlamaIndex وHaystack وMaxKB نشاطًا حديثًا؛ RAGFlow وHaystack برخصة Apache-2.0، وLlamaIndex برخصة MIT، وMaxKB برخصة GPL-3.0. راجع [دليل برمجيات LLM المحلية](/ar/directory).
+- الخطأ 2: تعريضه للشبكة بالإعدادات الافتراضية
+- تصف التقارير المنشورة غياب المصادقة وتنفيذ تعليمات برمجية عن بُعد. اقرأ قسم الأمان أعلاه قبل تغيير عنوان الاستماع 127.0.0.1.
+- أنشئ بيئة Python ونفّذ `pip install langchain-chatchat -U` وشغّل خادم النماذج، ثم `chatchat init` وعدّل `model_settings.yaml` ونفّذ `chatchat kb -r` و`chatchat start -a`. مع Docker اتبع دليل docker-compose في المستودع.
+- لا تظهر التزامات حديثة: آخر تحديث كان في 10 نوفمبر 2025، وأحدث إصدار على GitHub هو v0.3.1 بتاريخ 12 يوليو 2024. تعامل معه على أنه ربما بلا صيانة.
+- هل استخدام Langchain-Chatchat آمن؟
+- ليس دون احتياطات. سجلات مثل [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617) و[CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) علنية ولا يوجد إصدار أحدث. شغّله فقط في بيئة معزولة وموثوقة.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- سجل تنفيذ تعليمات برمجية عن بُعد في الإصدار 0.3.1.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- سجل غياب المصادقة حتى الإصدار 0.3.1.3.
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- إصلاحات أمنية مقترحة، مفتوحة في 14 ديسمبر 2026.
+- **경고: Langchain-Chatchat은 2025년 11월 10일 이후 업데이트가 없어 유지보수되지 않을 수 있습니다. 사용하기 전에 확인하시기 바랍니다.** Langchain-Chatchat([github.com/chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat))은 LangChain 기반의 무료 오픈소스 셀프호스트 RAG·에이전트 애플리케이션으로, 이전 이름은 langchain-ChatGLM입니다. ChatGLM, Q
+- Langchain-Chatchat 리뷰: 무료 셀프호스트 RAG·에이전트 앱. 2025년 11월 이후 업데이트가 없으며 설치 절차와 보안 보고를 정리했습니다.
+- **Langchain-Chatchat(구 langchain-ChatGLM)은 Apache-2.0의 무료 셀프호스트 RAG·에이전트 앱이지만, 2025년 11월 10일 이후 업데이트가 없고 공개된 보안 보고가 있습니다.** GitHub의 chatchat-space 조직이 개발했으며, pip 또는 Docker로 자신의 컴퓨터나 서버에 설치해 로컬 모델 백엔드나 클라우드 API에 연결합니다. 격리된 환경에서 평가하고 네트워크에는 노출하지 마십시오.
+- chatchat-space GitHub 조직이 개발; GitHub 스타 ${st_ko('langchain-chatchat')}개, 포크 6,200개 이상
+- 마지막 업데이트 2025년 11월 10일; GitHub 최신 릴리스 v0.3.1(2024년 7월 12일), 최신 패키지 PyPI 0.3.1.3(2024년 7월 23일)
+- Langchain-Chatchat의 공개된 보안 보고
+- GitHub 스타 ${st_ko('langchain-chatchat')}개, 포크 6,200개 이상, 열린 이슈와 풀 리퀘스트 22개(2026년 12월 14일 확인); 저장소는 아카이브되지 않았습니다
+- GitHub 최신 릴리스는 v0.3.1(2024년 7월 12일), PyPI에는 0.3.1.3(2024년 7월 23일)이 있으며, 저장소의 마지막 업데이트는 2025년 11월 10일입니다
+- 2025년 11월 10일 이후 12개월 넘게 업데이트가 없습니다. 유지보수되지 않을 수 있으며, 이후 공개된 보안 보고에 대응하는 새 릴리스도 없습니다. 사용하기 전에 확인하시기 바랍니다.
+- 규모: GitHub 스타 ${st_ko('langchain-chatchat')}개, 포크 6,200개 이상(2026년 12월 14일 확인); 저장소는 아카이브되지 않았습니다
+- **Langchain-Chatchat은 ChatGLM-6B 전용이던 2023년 첫 버전 이후 여러 차례 구조를 바꿨지만, 메인 브랜치에는 2025년 11월 10일 이후 커밋이 없습니다.**
+- v0.1.0 — 2023년 4월경: langchain-ChatGLM이라는 이름으로 첫 출시 — 프로젝트의 출발점: ChatGLM-6B 단일 모델에 특화된 로컬 지식베이스 질의응답 애플리케이션.
+- Langchain-Chatchat으로 이름 변경 — 2023년 8월, v0.2.0에서 FastChat 통합 적용 — ChatGLM 전용 도구에서 더 폭넓은 다중 모델 백엔드 프레임워크로의 전환을 알린 이정표.
+- v0.2.5 — 2023년 10월: Agent 기능 추가 — 기존 RAG 질의응답 파이프라인에 더해, 도구를 활용하는 에이전트 방식 워크플로를 도입.
+- v0.2.8 — 2023년 12월 1일 — v0.2.x 시리즈의 단계적 태그 릴리스.
+- v0.2.9 — 2023년 12월 31일 — 2023년을 마무리하는 단계적 태그 릴리스.
+- v0.2.10 — 2024년 1월 25일 — v0.3.0 아키텍처 변경 이전, v0.2.x 시리즈의 마지막 릴리스.
+- v0.3.0 — 2024년 6월 20일: 프로젝트 자체 변경 이력에서 "새 아키텍처"로 설명 — 애플리케이션 아키텍처의 대대적인 내부 재구성.
+- v0.3.1 — 2024년 7월 12일: 이 리뷰에서 확인된 가장 최근의 GitHub 태그 릴리스 — 이 리뷰 작성 시점 기준 가장 최신 버전 태그 — 이보다 더 새로운 태그 릴리스는 확인되지 않음.
+- 저장소의 마지막 커밋은 2025년 11월 10일로, v0.3.1 태그에서 16개월 뒤이며 이번 업데이트보다 1년 이상 앞섭니다. GitHub와 PyPI에서 더 새로운 릴리스는 확인되지 않았습니다.
+- Docker 이미지(`docker pull chatimage/chatchat:0.3.1.3-93e2c87-20240829`)
+- README는 Python 3.8–3.11을 안내하며, 메인 브랜치의 패키지 설정은 3.10 또는 3.11을 요구합니다. 모델 서버 환경과 분리하십시오.
+- `pip install langchain-chatchat -U`를 실행합니다. Xinference를 쓰면 `pip install "langchain-chatchat[xinference]" -U`를 사용합니다.
+- Xinference, Ollama, LocalAI, FastChat 중 하나를 실행하고 대화 모델과 임베딩 모델을 불러옵니다.
+- `chatchat init`을 실행한 뒤 `model_settings.yaml`에 모델 이름과 플랫폼 주소를 입력합니다.
+- `chatchat kb -r`을 실행합니다. 기본 벡터 저장소는 FAISS입니다.
+- `chatchat start -a`를 실행합니다. 기본적으로 127.0.0.1에서 대기하며, Docker 안내에서는 웹 UI가 8501, API가 7861 포트입니다.
+- README에 따르면 Windows, macOS, Linux에서 테스트되었으며 docker-compose를 강력히 권장합니다. `latest` 태그는 없으므로 태그를 지정하십시오. 위 이미지는 README에 적힌 것이며, Docker Hub에는 2024년 11월까지의 태그도 있습니다.
+- Langchain-Chatchat의 공개된 보안 보고
+- **Langchain-Chatchat에는 공개된 취약점 기록이 있으며, 2024년 7월 이후의 새 릴리스가 없습니다.** 이 리뷰는 기록을 읽었을 뿐 재현 테스트는 하지 않았습니다.
+- [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617)(2026년 4월): NVD에 따르면 MCP 관리 인터페이스가 공개된 경우 0.3.1에서 MCP STDIO 서버 설정을 통한 원격 코드 실행이 가능합니다
+- [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844)(2026년 5월): NVD에 따르면 0.3.1.3까지 OpenAI 호환 파일 엔드포인트에 인증이 없습니다. 공격자는 로컬 네트워크 접근이 필요합니다
+- [CVE-2025-6853](https://nvd.nist.gov/vuln/detail/CVE-2025-6853), [CVE-2025-6854](https://nvd.nist.gov/vuln/detail/CVE-2025-6854), [CVE-2025-6855](https://nvd.nist.gov/vuln/detail/CVE-2025-6855)(2025년 6월): 0.3.1 또는 0.3.1.3까지의 경로 탐색 보고
+- [CVE-2026-7845](https://nvd.nist.gov/vuln/detail/CVE-2026-7845), [CVE-2026-7846](https://nvd.nist.gov/vuln/detail/CVE-2026-7846), [CVE-2026-7847](https://nvd.nist.gov/vuln/detail/CVE-2026-7847)(2026년 5월): 0.3.1.3까지에 대한 더 낮은 등급의 기타 보고
+- 제안된 수정 두 건은 2026년 12월 14일 기준 병합되지 않았습니다. [#5485](https://github.com/chatchat-space/Langchain-Chatchat/pull/5485)(작성자에 따르면 도구 API를 통한 코드 실행, 인증 부재, 경로 탐색)와 [#5487](https://github.com/chatchat-space/Langchain-Chatchat/pull/5487)(파일 엔드포인트의 경로 탐색)
+- 그래도 사용한다면 인터넷과 신뢰할 수 없는 네트워크에서 분리하고, 포트 앞에 인증을 두며, 직접 관리하지 않는 MCP 서버는 연결하지 마십시오.
+- 이 리뷰에서는 Langchain-Chatchat의 유료 엔터프라이즈 요금제, 관리형 클라우드 서비스, 상업적 지원 플랜을 발견하지 못했습니다 — 구체적이고 날짜가 명시된 반대 근거를 찾지 못하는 한, 유료 업그레이드 경로가 있는 벤더 제품이 아니라 2025년 11월 이후 유지보수 흔적이 없는 무료 자체 호스팅 도구로 취급하세요.
+- 마지막 업데이트 2025년 11월 10일; 버전 v0.3.1(2024년 7월)
+- Langchain-Chatchat이 적합한지는 LangChain 기반의 무료 자체 호스팅 RAG·Agent 프레임워크를 원하는지, 그리고 2025년 11월 10일 이후 업데이트가 없는 점이 자신의 용도에 수용 가능한지에 달려 있습니다.
+- 유지보수되는 프로젝트를 원한다 — Langchain-Chatchat은 2025년 11월 10일 이후 업데이트가 없습니다
+- PromptQuorum 순위가 아닙니다. 2026년 12월 14일 기준 RAGFlow, LlamaIndex, Haystack, MaxKB 저장소는 모두 최근 활동이 있었습니다. RAGFlow와 Haystack은 Apache-2.0, LlamaIndex는 MIT, MaxKB는 GPL-3.0입니다. [로컬 LLM 소프트웨어 디렉터리](/ko/directory)도 참고하십시오.
+- 오해 2: 기본 설정 그대로 네트워크에 열어도 된다고 생각하기
+- 공개된 보고는 인증 부재와 원격 코드 실행을 지적합니다. 대기 주소 127.0.0.1을 바꾸기 전에 위의 보안 섹션을 읽으십시오.
+- Python 환경을 만들고 `pip install langchain-chatchat -U`를 실행한 뒤 모델 서버를 켭니다. 이어서 `chatchat init`, `model_settings.yaml` 편집, `chatchat kb -r`, `chatchat start -a` 순으로 진행합니다. Docker는 저장소의 docker-compose 안내를 따르십시오.
+- 최근 커밋이 보이지 않습니다. 마지막 업데이트는 2025년 11월 10일이고, GitHub 최신 릴리스는 2024년 7월 12일의 v0.3.1입니다. 유지보수되지 않을 수 있다고 보고 다루십시오.
+- Langchain-Chatchat은 안전하게 사용할 수 있나요?
+- 대비 없이는 권장하지 않습니다. [CVE-2026-30617](https://nvd.nist.gov/vuln/detail/CVE-2026-30617), [CVE-2026-7844](https://nvd.nist.gov/vuln/detail/CVE-2026-7844) 등의 취약점 기록이 공개되어 있고 더 새로운 릴리스가 없습니다. 격리되고 신뢰할 수 있는 환경에서만 실행하십시오.
+- https://nvd.nist.gov/vuln/detail/CVE-2026-30617
+- https://nvd.nist.gov/vuln/detail/CVE-2026-7844
+- https://github.com/chatchat-space/Langchain-Chatchat/pull/5485
+- 보안 수정 제안, 2026년 12월 14일 기준 미병합.

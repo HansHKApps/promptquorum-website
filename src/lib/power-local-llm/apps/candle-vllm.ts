@@ -13,13 +13,15 @@ export const app: ToolRecord = {
   interfaces: ['cli', 'library'], // OpenAI-compatible server run from the CLI; also usable as a Rust crate, verified 2026-09-18
   exposesApi: true, // seeded 2026-11-01 from the former `api-servers` category (taxonomy v2: API serving is a facet, not a category)
   locality: 'local',
-  platforms: ['mac', 'win', 'linux'], // README: CUDA 11/12/13 on Linux, Metal on macOS/Apple Silicon — cross-platform, same codebase, verified 2026-09-18
+  platforms: ['mac', 'linux'], // README: CUDA on Linux, Metal on macOS; no Windows release asset or documented Windows path (issue #466 open), verified 2026-12-14
+  installEffort: 'one-command',
+  installEvidence: 'README: curl install.sh | bash; v0.9.1 assets: Linux .deb/.tar.gz (CUDA), darwin-arm64-metal.tar.gz, no Windows asset (2026-12-14)',
   worksWith: ['OpenAI API'],
   engine: 'builtin',
   license: 'MIT', // verified 2026-09-18
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // README examples range from a quantized 3.8B model on a 16 GB M4 Mac up to 671B on an 80 GB A100 — no single documented floor, verified 2026-09-18
-  stars: 728, // github.com/EricLBuehler/candle-vllm, verified 2026-09-18
+  stars: 750, // github.com/EricLBuehler/candle-vllm, verified 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'serve'],
@@ -36,10 +38,10 @@ export const app: ToolRecord = {
     ko: 'OpenAI 호환 API를 갖춘 Rust 기반 vLLM 방식 추론 및 서빙 플랫폼으로, CUDA와 Apple Metal 모두에서 동작.',
   },
   reviewSlug: 'candle-vllm-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v0.9.1', versionSourceUrl: 'https://github.com/EricLBuehler/candle-vllm/releases/tag/v0.9.1' },
+  pqReview: { date: '2026-12-14', version: 'v0.9.1', versionSourceUrl: 'https://github.com/EricLBuehler/candle-vllm/releases/tag/v0.9.1' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, distributed: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-09-17', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-10-18', // GitHub API (latest release or push, whichever is newer), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/EricLBuehler/candle-vllm',
 }

@@ -23,6 +23,7 @@ const FOOTER = {
   zh: 'PromptQuorum 指南', ar: 'دليل PromptQuorum', ko: 'PromptQuorum 가이드',
 }
 // Strings reused from src/components/local-ai-directory/directory-i18n.ts (priceFree, detailLicense, detailPlatforms)
+const HIGHLIGHTS = {"en":["Free and open source","Gemini Nano on the phone","Images and assistant mode"],"de":["Kostenlos und quelloffen","Gemini Nano auf dem Handy","Bilder und Assistenzmodus"],"fr":["Gratuit et open source","Gemini Nano sur le mobile","Images et mode assistant"],"es":["Gratis y de código abierto","Gemini Nano en el móvil","Imágenes y modo asistente"],"pt":["Grátis e de código aberto","Gemini Nano no celular","Imagens e modo assistente"],"ja":["無料・オープンソース","端末上のGemini Nano","画像とアシスタント"],"zh":["免费开源","手机端Gemini Nano","图片与助手模式"],"ar":["مجاني ومفتوح المصدر","Gemini Nano على الهاتف","صور ووضع المساعد"],"ko":["무료 오픈소스","휴대전화의 Gemini Nano","이미지와 어시스턴트"]}
 const T = {
   priceFree: { en: 'Free', de: 'Kostenlos', fr: 'Gratuit', ja: '無料', zh: '免费', es: 'Gratis', pt: 'Grátis', ar: 'مجاني', ko: '무료' },
   license: { en: 'License', de: 'Lizenz', fr: 'Licence', ja: 'ライセンス', zh: '许可证', es: 'Licencia', pt: 'Licença', ar: 'الترخيص', ko: '라이선스' },
@@ -44,12 +45,12 @@ async function generateOne(article, lang) {
   const webpPath = path.join(IMAGES_DIR, `${SLUG}-hero-${lang}.webp`)
   const block = article[lang]
   if (!block) throw new Error(`no ${lang} block`)
-  const bullets = block.quickAnswerTop[lang].bullets.map(strip)
+  const highlights = HIGHLIGHTS[lang]
   const body = {
     lang,
     title: block.title,
     subtitle: '',
-    bullets,
+    highlights,
     facts: [
       { label: T.price[lang], value: T.priceFree[lang], tone: 'emerald' },
       { label: T.license[lang], value: 'Unlicense', tone: 'slate' },

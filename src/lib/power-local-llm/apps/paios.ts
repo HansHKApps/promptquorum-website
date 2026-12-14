@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Unlicense', // per GitHub API (spdx_id: Unlicense) — a public-domain-style dedication
   price: 'free', // Play listing shows no in-app purchases or ads; the project roadmap lists monetization only as a future, unchecked item
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: false }, // per README: "requires a supported device with Google AI Core (e.g., Pixel 9/10 series)" — a device-support list, not a numeric RAM/VRAM floor, and no CPU-only statement is published — verified 2026-10-02; developer confirms 2026-10-05 these are examples and more phones work
-  stars: 168, // GitHub Puzzaks/PAIOS star count, verified via the GitHub API 2026-10-02
+  stars: 176, // GitHub API 2026-12-14
   addedDate: '2026-10-02',
   status: 'listed',
   uses: ['phone', 'chat'],
@@ -40,16 +40,18 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'paios-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: {
-    date: '2026-10-02', // 1.1.8 = latest GitHub release at that date, published 2026-04-21
-    version: '1.1.8',
+    date: '2026-12-14', // 1.8.9 = latest GitHub release, published 2026-11-20 (Play listing: 1.8.9-PlayStore)
+    version: '1.8.9',
     versionSourceUrl: 'https://github.com/Puzzaks/PAIOS/releases',
   },
   // Comparison attributes: each value verified against the project's official README/ROADMAP on 2026-10-02; a missing key = not stated there, never false.
-  // Only Gemini Nano via AICore is supported (no model import, no in-app model catalogue) and the interface is text-only, so those keys stay unset.
+  // Only Gemini Nano via AICore is supported (no model import), so those keys stay unset.
   compare: { offline: true },
-  lastVerifiedDate: '2026-10-02',
-  lastUpstreamUpdate: '2026-05-17', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
-  lastUpstreamUpdateSource: 'https://github.com/Puzzaks/PAIOS',
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-11-20', // GitHub release v1.8.9 and last push, read 2026-12-14
+  lastUpstreamUpdateSource: 'https://github.com/Puzzaks/PAIOS/releases/tag/v1.8.9',
+  installEffort: 'installer',
+  installEvidence: 'PAIOS_v1.8.9_GitHub.apk release asset and Google Play listing, checked 2026-12-14',
   founderReviewedDate: '2026-10-05', // developer Puzzak read the review and supplied corrections 2026-10-05
   founder: {
     who: {
@@ -87,17 +89,18 @@ export const app: ToolRecord = {
       ko: 'Gemini Nano와 완전히 기기 내에서 대화하는 무료 오픈소스 채팅 앱. 앱이 특정 휴대전화 목록에 묶여 있지 않아, 구글이 Gemini Nano를 활성화하는 모든 휴대전화에서 작동할 수 있습니다.',
     },
     limits: {
-      en: 'Gemini Nano only (no other model soon), no image input yet, needs the Google Play Store, and the developer has limited time to maintain it.',
-      de: 'Nur Gemini Nano (in absehbarer Zeit kein anderes Modell), noch keine Bildeingabe, benötigt den Google Play Store, und der Entwickler hat nur begrenzt Zeit für die Pflege.',
-      fr: 'Gemini Nano uniquement (aucun autre modèle de sitôt), pas encore d\'entrée d\'image, nécessite le Google Play Store, et le développeur a peu de temps pour la maintenance.',
-      ja: 'Gemini Nanoのみ(当面ほかのモデルの予定なし)、画像入力は未対応、Google Playストアが必要、そして開発者がメンテナンスに割ける時間は限られています。',
-      zh: '仅支持Gemini Nano（短期内不会有其他模型），暂无图像输入，需要Google Play商店，且开发者维护时间有限。',
-      es: 'Solo Gemini Nano (sin otro modelo pronto), aún sin entrada de imagen, requiere Google Play Store y el desarrollador tiene poco tiempo para mantenerla.',
-      pt: 'Somente o Gemini Nano (nenhum outro modelo tão cedo), ainda sem entrada de imagem, exige a Google Play Store, e o desenvolvedor tem pouco tempo para a manutenção.',
-      ar: 'Gemini Nano فقط (ولا نموذج آخر قريبًا)، ولا إدخال صور بعد، ويتطلب متجر Google Play، ووقت المطوّر لصيانته محدود.',
-      ko: 'Gemini Nano만 지원(당분간 다른 모델 없음), 아직 이미지 입력 없음, 구글 플레이 스토어 필요, 개발자의 유지 관리 시간이 제한적임.',
+      en: 'As of October 5, 2026: Gemini Nano only (no other model soon), no image input yet, needs the Google Play Store, and the developer has limited time to maintain it. Image input was added later.',
+      de: 'Stand 5. Oktober 2026: Nur Gemini Nano (in absehbarer Zeit kein anderes Modell), noch keine Bildeingabe, benötigt den Google Play Store, und der Entwickler hat nur begrenzt Zeit für die Pflege. Die Bildeingabe kam später hinzu.',
+      fr: 'Au 5 octobre 2026 : Gemini Nano uniquement (aucun autre modèle de sitôt), pas encore d\'entrée d\'image, nécessite le Google Play Store, et le développeur a peu de temps pour la maintenance. L’entrée d’image a été ajoutée depuis.',
+      ja: '2026年10月5日時点：Gemini Nanoのみ(当面ほかのモデルの予定なし)、画像入力は未対応、Google Playストアが必要、そして開発者がメンテナンスに割ける時間は限られています。画像入力はその後追加されました。',
+      zh: '截至 2026 年 10 月 5 日：仅支持Gemini Nano（短期内不会有其他模型），暂无图像输入，需要Google Play商店，且开发者维护时间有限。图片输入已在之后加入。',
+      es: 'A 5 de octubre de 2026: Solo Gemini Nano (sin otro modelo pronto), aún sin entrada de imagen, requiere Google Play Store y el desarrollador tiene poco tiempo para mantenerla. La entrada de imagen se añadió después.',
+      pt: 'Em 5 de outubro de 2026: Somente o Gemini Nano (nenhum outro modelo tão cedo), ainda sem entrada de imagem, exige a Google Play Store, e o desenvolvedor tem pouco tempo para a manutenção. A entrada de imagem foi adicionada depois.',
+      ar: 'حتى 5 أكتوبر 2026: Gemini Nano فقط (ولا نموذج آخر قريبًا)، ولا إدخال صور بعد، ويتطلب متجر Google Play، ووقت المطوّر لصيانته محدود. وأضيف إدخال الصور لاحقاً.',
+      ko: '2026년 10월 5일 기준: Gemini Nano만 지원(당분간 다른 모델 없음), 아직 이미지 입력 없음, 구글 플레이 스토어 필요, 개발자의 유지 관리 시간이 제한적임. 이미지 입력은 이후 추가되었습니다.',
     },
     providedDate: '2026-10-05',
+    // The maker texts below date from 2026-10-05 (version 1.1.8); image input arrived later.
     // Condensed from the developer's reply to the review; same text as the
     // "From the Maker" section in src/lib/power-local-llm/articles/paios-review.ts.
     fullQuote: {
