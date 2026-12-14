@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tina-review",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
+        "url": "/power-local-llm/tina-review",
+        "dateModified": "2026-12-14",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "wechat-local-llm-integration-2026",
         "title": "WeChat + Local LLM 2026: Official ClawBot Setup Guide",
         "url": "/power-local-llm/wechat-local-llm-integration-2026",
@@ -70,14 +78,6 @@
         "slug": "best-nas-storage-local-llm",
         "title": "Best NAS and Storage for Local AI Models",
         "url": "/local-llms/best-nas-storage-local-llm",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-saudi-arabic-local-llms-allam-2026",
-        "title": "ALLaM, AceGPT & the Best Saudi Arabic Local LLMs (2026)",
-        "url": "/local-llms/best-saudi-arabic-local-llms-allam-2026",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -128,6 +128,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "tina-review",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
+        "url": "/power-local-llm/tina-review",
+        "dateModified": "2026-12-14",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "70b-models-consumer-hardware",
         "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
@@ -156,14 +164,6 @@
         "slug": "gmktec-evo-x5-pro-local-ai-workstation",
         "title": "GMKtec EVO-X5 Pro vs DGX Spark: Specs, Price and Verdict",
         "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "laptop-vs-desktop-local-llm",
-        "title": "Laptop vs Desktop for Local LLMs: Thermals, Memory & 2026 Buying Guide",
-        "url": "/local-llms/laptop-vs-desktop-local-llm",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -1556,6 +1556,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "tina-review",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
+        "url": "/power-local-llm/tina-review",
+        "dateModified": "2026-12-14",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
         "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
@@ -1568,14 +1576,6 @@
         "slug": "ekorbia-review",
         "title": "Ekorbia Review: Free Open-Source Local AI Desktop App",
         "url": "/power-local-llm/ekorbia-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gpt4all-review",
-        "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
-        "url": "/power-local-llm/gpt4all-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -6659,6 +6659,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tina-review",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
+        "url": "/power-local-llm/tina-review",
+        "dateModified": "2026-12-14",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "chapper-review",
         "title": "Chapper Review: AI & LM Studio Client for iPhone, iPad, and Mac",
         "url": "/power-local-llm/chapper-review",
@@ -6686,14 +6694,6 @@
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ollama-local-ai-review",
-        "title": "Ollama Local AI Review: Now AI Workspace, LLM & Terminal",
-        "url": "/power-local-llm/ollama-local-ai-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -7099,6 +7099,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tina-review",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
+        "url": "/power-local-llm/tina-review",
+        "dateModified": "2026-12-14",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-app-non-technical-users",
         "title": "Best Local AI App for Non-Technical Users (2026)",
         "url": "/power-local-llm/local-ai-app-non-technical-users",
@@ -7111,14 +7119,6 @@
         "title": "Private LLM Review: On-Device AI Chat for iPhone, iPad, and Mac",
         "url": "/power-local-llm/private-llm-review",
         "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cloak-local-ai-review",
-        "title": "Cloak: Local AI Review: Offline AI Chat for iPhone and Mac",
-        "url": "/power-local-llm/cloak-local-ai-review",
-        "dateModified": "2026-10-30",
         "tier": "mentioned"
       }
     ],
@@ -7337,6 +7337,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tina-review",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
+        "url": "/power-local-llm/tina-review",
+        "dateModified": "2026-12-14",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "controlnet-review",
         "title": "ControlNet Review: Structural Control for Stable Diffusion",
         "url": "/power-local-llm/controlnet-review",
@@ -7396,14 +7404,6 @@
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "locally-uncensored-review",
-        "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
-        "url": "/power-local-llm/locally-uncensored-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -10373,18 +10373,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
+        "slug": "tina-review",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
+        "url": "/power-local-llm/tina-review",
+        "dateModified": "2026-12-14",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "tina-review",
-        "title": "Tina Review: iPhone Client for Ollama, llama.cpp and ComfyUI",
-        "url": "/power-local-llm/tina-review",
-        "dateModified": "2026-10-04",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -15016,7 +15016,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 307,
+    "totalCount": 308,
     "capped": true
   },
   "Qdrant": {
@@ -16120,9 +16120,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "tina-review",
-        "title": "Tina Review: iPhone Client for Ollama, llama.cpp and ComfyUI",
+        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
         "url": "/power-local-llm/tina-review",
-        "dateModified": "2026-10-04",
+        "dateModified": "2026-12-14",
         "tier": "about"
       },
       {

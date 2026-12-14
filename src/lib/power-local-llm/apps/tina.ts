@@ -15,7 +15,7 @@ export const app: ToolRecord = {
   worksWith: ['Ollama', 'llama.cpp', 'ComfyUI'],
   engine: 'both', // chats with on-device models AND with models served from your own Ollama / llama.cpp server or homelab
   license: 'Closed source',
-  price: 'freemium', // free download; listing shows Tina Pro $1.99 and a $12.99 yearly in-app purchase — verified 2026-10-04
+  price: 'freemium', // free download; listing shows Tina Pro $1.99 and a $12.99 yearly in-app purchase — verified 2026-12-14
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // requirement depends on whether you use on-device models or a remote server; the listing publishes no RAM figure
   stars: null,
   addedDate: '2026-10-04',
@@ -38,13 +38,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'tina-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: {
-    date: '2026-10-04', // 1.3.8 = version shown on the App Store listing on that date
-    version: '1.3.8',
+    date: '2026-12-14', // 1.5.2 = version shown on the App Store listing on that date
+    version: '1.5.2',
     versionSourceUrl: 'https://apps.apple.com/us/app/tina-private-local-ai/id6751924571',
   },
   // Comparison attributes: each value taken from the App Store listing on 2026-10-04; a missing key = not stated there, never false.
   compare: { builtInEngine: true, ollama: true, voice: true },
-  lastVerifiedDate: '2026-10-04',
-  lastUpstreamUpdate: '2026-10-02', // App Store version history, read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-11-13', // App Store version 1.5.2 release date, read 2026-12-14
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/tina-private-local-ai/id6751924571',
 }
