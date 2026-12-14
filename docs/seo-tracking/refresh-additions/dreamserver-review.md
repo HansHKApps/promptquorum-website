@@ -1,0 +1,911 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- People who want to self-host a local AI server on their own Linux, Apple Silicon or Windows machine
+- DreamServer (ODS) Review: Self-Hosted Local AI Server
+- DreamServer (ODS) Review: Self-Hosted Local AI Server
+- /images/dreamserver-review-hero-en.webp
+- DreamServer is the former name of ODS, an installer that connects open-source AI services into one server you host yourself.
+- DreamServer is now ODS by Osmantic: what the default install includes, which parts are optional, the security advisories and who the stack fits.
+- self-hosted local AI server
+- **DreamServer, now called ODS (Osmantic Deployment System), is a free installer from Osmantic that sets up a local AI server on your own hardware.** It suits people who want a ready-wired stack and will keep it updated, because the current install source is an unsigned development branch.
+- What happened to DreamServer?
+- It continues as ODS. The repository is github.com/Osmantic/ODS and development is active.
+- Default install: local inference, a dashboard and a chat interface
+- Voice, agents, RAG and image generation are optional add-ons
+- Source version v3.0.0; last repository update ${formatDisplayDate(UPDATED, 'en')}
+- What Is DreamServer (ODS)?
+- Security Advisories and Updates
+- Platforms, Pricing and Licensing
+- DreamServer is the former name of ODS, an installer that connects open-source AI services into one server you host yourself.
+- Instead of wiring a model server, chat page and tools together by hand, you run one script and switch on extras from a dashboard.
+- ODS is the current name; the older releases were titled \"Dream Server\"
+- Original code is Apache-2.0, but the bundled Portal assistant has its own ODS-only licence
+- Free, with no account or subscription, according to the project
+- Read the security notice below before installing or if you already run it
+- Security: the project published five advisories on ${formatDisplayDate(ADVISORIES, 'en')}, one of them critical. The tagged release v3.0.0 is affected and the project says not to deploy it.
+- What Is DreamServer (ODS)?
+- **ODS is not a new inference engine: it is an installer and control layer around existing open-source software.** The installer detects your GPU, picks a model that fits, generates credentials and starts services that are already connected. Most services run in Docker.
+- Maintainer: [Osmantic](https://osmantic.com)
+- Repository: [github.com/Osmantic/ODS](https://github.com/Osmantic/ODS), created ${formatDisplayDate(CREATED, 'en')}
+- Version reviewed: v3.0.0 (source version on the main branch)
+- Last repository update: ${formatDisplayDate(UPDATED, 'en')}
+- Community on ${formatDisplayDate(CHECKED, 'en')}: ${starsFor('en')('dreamserver')} GitHub stars, 1,173 forks, 361 open issues
+- Control: web dashboard and the `ods` command line
+- Security Advisories and Updates
+- **All five advisories are marked as fixed on the main branch, but not in any tagged release.** The critical one, [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq), describes a dashboard admin API reachable without sign-in from the network and through DNS 
+- Severity as published: 1 critical, 2 high, 2 medium ([advisory list](https://github.com/Osmantic/ODS/security/advisories))
+- `ods update` only refreshes container images; it does not apply code fixes
+- To update, the [security policy](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md) says to back up and run the newer installer over the existing one
+- Do not uninstall or use `--force` to update: the project warns this removes chat history and accounts
+- In-place upgrades between versions are not yet release-qualified, per the project
+- **A default Core install is smaller than the full feature list suggests: inference, a dashboard, a chat interface and local operations.** Everything else is chosen in the installer menu or the Extensions page.
+- llama-server, model router; vLLM as alternative
+- Portal or [Open WebUI](/local-llms/open-webui-review)
+- Hermes Agent, [n8n](/power-local-llm/n8n-review), OpenCode
+- Qdrant, SearXNG, Perplexica
+- Whisper, Kokoro, [ComfyUI](/power-local-llm/comfyui-review)
+- Privacy Shield, Token Spy, Langfuse
+- Portal runs on Apple Silicon Macs and on Ubuntu 24.04/26.04 or Debian 12 with systemd, including qualified WSL2 setups. Other hosts get Open WebUI. [LiteLLM](/power-local-llm/litellm-review) handles cloud and hybrid routing.
+- **The one-line installer pulls the main branch, which the project describes as unsigned and changing.** Inspect the script first; the project documents how in [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md).
+- Choose what to install with the known problems in view.
+- Linux or macOS: run `curl -fsSL https://install.osmantic.com/ods.sh | bash`
+- Needs Docker and Compose; macOS also needs Docker Desktop running.
+- Windows: paste the PowerShell block from the README into a normal window
+- It prepares WSL2, Docker Desktop and Ubuntu; 40 GB of free disk is needed.
+- Open the dashboard at `http://localhost:3001`
+- Add optional services and switch models there.
+- The project notes that a loading dashboard does not prove the model answers.
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- This is a terminal install, not a desktop app. On installs that still need a model, a bootstrap model (Qwen3.5 2B, about 1.3 GB) lets you chat while the larger one downloads; the server then restarts and running requests need a retry.
+- Platforms, Pricing and Licensing
+- **ODS itself costs nothing, and the project states that no cloud account or subscription is needed.** Cloud models, an optional Brave Search API and other external services bill under their own terms.
+- Linux with AMD Strix Halo
+- macOS on Apple Silicon (M1+)
+- Windows via Docker Desktop + WSL2
+- AMD discrete GPU on Linux
+- Experimental, not yet validated
+- Licence: original ODS code is [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)
+- The bundled Portal runtime may be used and modified, also commercially, only as part of ODS ([licensing](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md))
+- Bundled services and model weights keep their own licences
+- Without a suitable GPU, `./install.sh --cloud` from a source checkout routes models to cloud providers with your API keys
+- Privacy, as the project describes it: no telemetry; local inference, chats and files stay on your hardware; web searches go to search providers; ODS checks GitHub for releases unless `DISABLE_UPDATE_CHECK=true`.
+- **The project moved from \"Dream Server\" to \"ODS\" during 2026.** Release titles use the old name up to v2.5.2 and ODS from v2.5.3.
+- **ODS builds a whole application stack, while [GPUStack](/power-local-llm/gpustack-review) focuses on serving models across GPUs.** Pick by the job, not by feature count.
+- Chat, tools and add-ons around local models
+- Model serving on GPU clusters
+- Based on each project's documentation, not on a PromptQuorum benchmark.
+- **Choose by how much of the stack you need and how much maintenance you accept.**
+- You want chat, search, automation and images on one box
+- You are comfortable with a terminal and Docker
+- You will follow advisories and update by re-running the installer
+- You only need local models: try [Ollama](/power-local-llm/ollama-review)
+- You need signed, qualified releases for production
+- You want a double-click desktop app
+- **These tools cover parts of the same job.**
+- [GPUStack](/power-local-llm/gpustack-review)
+- GPU cluster model serving
+- [Lemonade](/power-local-llm/lemonade-review)
+- Local AI server with AMD backing
+- [Docker Model Runner](/power-local-llm/docker-model-runner-review)
+- Running models with Docker tooling
+- [goose](/power-local-llm/goose-review)
+- Is Dream Server discontinued?
+- No. The name changed and the repository kept receiving updates after the rename.
+- Why can searching for DreamServer miss the code?
+- The repository is listed as Osmantic/ODS, so search for Osmantic or ODS.
+- Can I use my own GGUF model?
+- Yes, for single-file GGUF models: copy the file into the model folder and load it from Dashboard, then Models.
+- Is ODS reachable from my network by default?
+- Published service ports bind to loopback by default, per the README; LAN exposure is opt-in. The critical advisory covers DNS rebinding even on localhost in older code.
+- How do I check my running model?
+- Send a message in the chat interface; `ods status` shows service health and GPU status.
+- Features, platforms, install commands and privacy statements.
+- https://github.com/Osmantic/ODS/security/advisories
+- Severity, affected versions and fixes.
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Apache-2.0 code and the separate Portal runtime licence.
+- [Local AI Directory](/directory) — All local AI tools in the directory
+- [GPUStack Review](/power-local-llm/gpustack-review) — Another GPU serving option
+- [Lemonade Review](/power-local-llm/lemonade-review) — Local AI server runtime with AMD backing
+- [n8n Review](/power-local-llm/n8n-review) — Workflow automation that ODS can add
+- Personen, die einen lokalen KI-Server auf eigener Linux-, Apple-Silicon- oder Windows-Hardware selbst betreiben möchten
+- DreamServer (ODS) Review: lokaler KI-Server zum Selbsthosten
+- DreamServer (ODS) Review: lokaler KI-Server selbst hosten
+- /images/dreamserver-review-hero-de.webp
+- DreamServer ist der frühere Name von ODS, einem Installer, der quelloffene KI-Dienste zu einem selbst betriebenen Server verbindet.
+- DreamServer heißt jetzt ODS (Osmantic): was die Standardinstallation enthält, was optional ist, welche Sicherheitshinweise gelten und für wen es passt.
+- Osmantic Deployment System
+- **DreamServer, inzwischen ODS (Osmantic Deployment System), ist ein kostenloser Installer von Osmantic, der einen lokalen KI-Server auf Ihrer eigenen Hardware einrichtet.** Er eignet sich, wenn Sie einen fertig verbundenen Stack möchten und ihn selbst aktuell halten, denn die aktuelle Installationsq
+- Was wurde aus DreamServer?
+- Das Projekt läuft als ODS weiter. Das Repository ist github.com/Osmantic/ODS und wird aktiv entwickelt.
+- Standardinstallation: lokale Inferenz, Dashboard und Chat-Oberfläche
+- Sprache, Agenten, RAG und Bildgenerierung sind optionale Erweiterungen
+- Quellcode-Version v3.0.0; letzte Aktualisierung des Repositorys: ${formatDisplayDate(UPDATED, 'de')}
+- Was ist DreamServer (ODS)?
+- Sicherheitshinweise und Updates
+- Plattformen, Kosten und Lizenz
+- Für wen ist ODS geeignet?
+- DreamServer ist der frühere Name von ODS, einem Installer, der quelloffene KI-Dienste zu einem selbst betriebenen Server verbindet.
+- Statt Modellserver, Chat-Seite und Werkzeuge von Hand zu verbinden, starten Sie ein Skript und schalten Extras im Dashboard zu.
+- ODS ist der aktuelle Name; ältere Versionen hießen im Titel „Dream Server“
+- Der eigene Code steht unter Apache-2.0, der mitgelieferte Assistent Portal hat eine eigene, auf ODS beschränkte Lizenz
+- Laut Projekt kostenlos, ohne Konto und ohne Abonnement
+- Lesen Sie den Sicherheitshinweis, bevor Sie installieren oder wenn Sie das System bereits betreiben
+- Sicherheit: Das Projekt hat am ${formatDisplayDate(ADVISORIES, 'de')} fünf Sicherheitshinweise veröffentlicht, einen davon als kritisch. Das getaggte Release v3.0.0 ist betroffen; laut Projekt sollte es nicht eingesetzt werden.
+- Was ist DreamServer (ODS)?
+- **ODS ist keine neue Inferenz-Engine, sondern ein Installer und eine Steuerschicht rund um vorhandene Open-Source-Software.** Der Installer erkennt Ihre GPU, wählt ein passendes Modell, erzeugt Zugangsdaten und startet bereits verbundene Dienste. Die meisten Dienste laufen in Docker.
+- Betreuer: [Osmantic](https://osmantic.com)
+- Repository: [github.com/Osmantic/ODS](https://github.com/Osmantic/ODS), angelegt am ${formatDisplayDate(CREATED, 'de')}
+- Geprüfte Version: v3.0.0 (Quellcode-Version im Hauptzweig)
+- Letzte Aktualisierung des Repositorys: ${formatDisplayDate(UPDATED, 'de')}
+- Community am ${formatDisplayDate(CHECKED, 'de')}: ${starsFor('de')('dreamserver')} GitHub-Sterne, 1.173 Forks, 361 offene Issues
+- Bedienung: Web-Dashboard und Kommandozeile `ods`
+- Sicherheitshinweise und Updates
+- **Alle fünf Hinweise gelten als im Hauptzweig behoben, aber in keinem getaggten Release.** Der kritische, [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq), beschreibt eine Admin-API des Dashboards, die ohne Anmeldung aus dem Netzwerk und per DNS-Rebindin
+- Veröffentlichte Einstufung: 1 kritisch, 2 hoch, 2 mittel ([Liste der Hinweise](https://github.com/Osmantic/ODS/security/advisories))
+- `ods update` erneuert nur Container-Images und spielt keine Code-Korrekturen ein
+- Zum Aktualisieren empfiehlt die [Sicherheitsrichtlinie](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md): sichern und den neueren Installer über die bestehende Installation ausführen
+- Nicht zum Aktualisieren deinstallieren oder `--force` nutzen: Laut Projekt gehen dabei Chatverlauf und Konten verloren
+- Direkte Upgrades zwischen Versionen sind laut Projekt noch nicht für Releases qualifiziert
+- **Die Core-Standardinstallation ist kleiner, als die Funktionsliste vermuten lässt: Inferenz, Dashboard, Chat-Oberfläche und lokaler Betrieb.** Alles Weitere wählen Sie im Installer-Menü oder auf der Seite Extensions.
+- llama-server, Model-Router; alternativ vLLM
+- Portal oder [Open WebUI](/de/local-llms/open-webui-review)
+- Hermes Agent, [n8n](/de/power-local-llm/n8n-review), OpenCode
+- Qdrant, SearXNG, Perplexica
+- Whisper, Kokoro, [ComfyUI](/de/power-local-llm/comfyui-review)
+- Datenschutz und Monitoring
+- Privacy Shield, Token Spy, Langfuse
+- Portal läuft auf Macs mit Apple Silicon sowie unter Ubuntu 24.04/26.04 oder Debian 12 mit systemd, auch in qualifizierten WSL2-Setups. Andere Systeme erhalten Open WebUI. [LiteLLM](/de/power-local-llm/litellm-review) übernimmt Cloud- und Hybrid-Routing.
+- **Der Ein-Zeilen-Installer lädt den Hauptzweig, den das Projekt als unsigniert und laufend geändert beschreibt.** Prüfen Sie das Skript vorher; wie das geht, steht unter [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md).
+- Sicherheitshinweise prüfen
+- So entscheiden Sie in Kenntnis der bekannten Probleme, was Sie installieren.
+- Linux oder macOS: `curl -fsSL https://install.osmantic.com/ods.sh | bash` ausführen
+- Benötigt Docker und Compose; unter macOS muss Docker Desktop laufen.
+- Windows: den PowerShell-Block aus der README in ein normales Fenster einfügen
+- Er bereitet WSL2, Docker Desktop und Ubuntu vor; 40 GB freier Speicher sind nötig.
+- Dashboard unter `http://localhost:3001` öffnen
+- Dort fügen Sie optionale Dienste hinzu und wechseln Modelle.
+- Eine Testnachricht senden
+- Laut Projekt beweist ein geladenes Dashboard nicht, dass das Modell antwortet.
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- Dies ist eine Installation im Terminal, keine Desktop-App. Muss noch ein Modell geladen werden, können Sie mit einem Bootstrap-Modell (Qwen3.5 2B, etwa 1,3 GB) chatten, während das größere lädt; danach startet der Server neu, und laufende Anfragen müssen wiederholt werden.
+- Plattformen, Kosten und Lizenz
+- **ODS selbst kostet nichts, und laut Projekt sind weder Cloud-Konto noch Abonnement nötig.** Cloud-Modelle, die optionale Brave Search API und andere externe Dienste rechnen nach ihren eigenen Bedingungen ab.
+- macOS mit Apple Silicon (ab M1)
+- Windows über Docker Desktop + WSL2
+- Dedizierte AMD-GPU unter Linux
+- Experimentell, noch nicht validiert
+- Lizenz: Der eigene ODS-Code steht unter [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)
+- Die mitgelieferte Portal-Runtime darf genutzt und geändert werden, auch kommerziell, aber nur als Teil von ODS ([Lizenzhinweise](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md))
+- Mitgelieferte Dienste und Modellgewichte behalten ihre eigenen Lizenzen
+- Ohne geeignete GPU leitet `./install.sh --cloud` aus einem Quellcode-Checkout die Modelle mit Ihren API-Schlüsseln an Cloud-Anbieter
+- Datenschutz laut Projekt: keine Telemetrie; lokale Inferenz, Chats und Dateien bleiben auf Ihrer Hardware; Websuchen gehen an Suchanbieter; ODS prüft GitHub auf neue Releases, sofern nicht `DISABLE_UPDATE_CHECK=true` gesetzt ist.
+- **Im Lauf des Jahres 2026 wechselte das Projekt von „Dream Server“ zu „ODS“.** Bis v2.5.2 tragen die Release-Titel den alten Namen, ab v2.5.3 heißt es ODS.
+- **ODS baut einen ganzen Anwendungs-Stack auf, [GPUStack](/de/power-local-llm/gpustack-review) konzentriert sich auf das Bereitstellen von Modellen über GPUs.** Entscheiden Sie nach der Aufgabe, nicht nach der Zahl der Funktionen.
+- Chat, Werkzeuge und Extras um lokale Modelle
+- Modellbereitstellung auf GPU-Clustern
+- Grundlage ist die Dokumentation beider Projekte, kein Benchmark von PromptQuorum.
+- Für wen ist ODS geeignet?
+- **Entscheidend ist, wie viel vom Stack Sie brauchen und wie viel Wartung Sie übernehmen.**
+- Sie Chat, Suche, Automatisierung und Bilder auf einem Rechner möchten
+- Sie mit Terminal und Docker vertraut sind
+- Sie Sicherheitshinweise verfolgen und per erneutem Installer-Lauf aktualisieren
+- Sie nur lokale Modelle brauchen: dann eher [Ollama](/de/power-local-llm/ollama-review)
+- Sie für den Produktivbetrieb signierte, qualifizierte Releases benötigen
+- Sie eine Desktop-App per Doppelklick möchten
+- **Diese Werkzeuge decken Teile derselben Aufgabe ab.**
+- [GPUStack](/de/power-local-llm/gpustack-review)
+- Modellbereitstellung im GPU-Cluster
+- [Lemonade](/de/power-local-llm/lemonade-review)
+- Lokaler KI-Server mit AMD-Unterstützung
+- [Docker Model Runner](/de/power-local-llm/docker-model-runner-review)
+- Modelle mit Docker-Werkzeugen ausführen
+- [goose](/de/power-local-llm/goose-review)
+- Agent mit Fokus auf lokale Nutzung
+- Wurde Dream Server eingestellt?
+- Nein. Der Name hat sich geändert, und das Repository wurde auch nach der Umbenennung aktualisiert.
+- Warum findet die Suche nach DreamServer den Code womöglich nicht?
+- Das Repository läuft unter Osmantic/ODS. Suchen Sie nach Osmantic oder ODS.
+- Kann ich ein eigenes GGUF-Modell verwenden?
+- Ja, bei GGUF-Modellen aus einer Datei: in den Modellordner kopieren und im Dashboard unter Models laden.
+- Ist ODS standardmäßig aus meinem Netzwerk erreichbar?
+- Laut README sind die veröffentlichten Ports standardmäßig an Loopback gebunden; eine LAN-Freigabe müssen Sie aktivieren. Der kritische Hinweis betrifft bei älterem Code DNS-Rebinding selbst auf localhost.
+- Wie prüfe ich, ob mein Modell läuft?
+- Senden Sie eine Nachricht im Chat; `ods status` zeigt den Zustand der Dienste und der GPU.
+- Funktionen, Plattformen, Installationsbefehle und Datenschutzangaben.
+- Namen und Daten der Versionen.
+- https://github.com/Osmantic/ODS/security/advisories
+- Einstufung, betroffene Versionen und Korrekturen.
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Apache-2.0-Code und die separate Lizenz der Portal-Runtime.
+- [Verzeichnis lokaler KI-Werkzeuge](/de/directory) — Alle lokalen KI-Werkzeuge im Verzeichnis
+- [GPUStack Review](/de/power-local-llm/gpustack-review) — Weitere Option zum Bereitstellen auf GPUs
+- [Lemonade Review](/de/power-local-llm/lemonade-review) — Lokaler KI-Server mit AMD-Unterstützung
+- [n8n Review](/de/power-local-llm/n8n-review) — Workflow-Automatisierung, die ODS ergänzen kann
+- Personas que quieren alojar su propio servidor de IA local en un equipo con Linux, Apple Silicon o Windows
+- Análisis de DreamServer (ODS): tu servidor de IA local
+- DreamServer (ODS): análisis del servidor de IA local
+- /images/dreamserver-review-hero-es.webp
+- DreamServer es el antiguo nombre de ODS, un instalador que conecta servicios de IA de código abierto en un servidor que alojas tú.
+- DreamServer ahora es ODS, de Osmantic: qué incluye la instalación básica, qué es opcional, los avisos de seguridad y para quién tiene sentido usarlo.
+- Osmantic Deployment System
+- **DreamServer, que hoy se llama ODS (Osmantic Deployment System), es un instalador gratuito de Osmantic que monta un servidor de IA local en tu propio equipo.** Te conviene si quieres un conjunto ya conectado y vas a mantenerlo al día, porque la fuente de instalación actual es una rama de desarrollo
+- ¿Qué pasó con DreamServer?
+- Continúa como ODS. El repositorio es github.com/Osmantic/ODS y el desarrollo sigue activo.
+- Instalación básica: inferencia local, panel de control e interfaz de chat
+- La voz, los agentes, RAG y las imágenes son complementos opcionales
+- Versión del código v3.0.0; última actualización del repositorio: ${formatDisplayDate(UPDATED, 'es')}
+- ¿Qué es DreamServer (ODS)?
+- Avisos de seguridad y actualizaciones
+- Plataformas, precio y licencia
+- DreamServer es el antiguo nombre de ODS, un instalador que conecta servicios de IA de código abierto en un servidor que alojas tú.
+- En lugar de unir a mano el servidor de modelos, la página de chat y las herramientas, ejecutas un script y activas extras desde un panel.
+- ODS es el nombre actual; las versiones antiguas se titulaban \"Dream Server\"
+- El código propio usa Apache-2.0, pero el asistente Portal incluido tiene su propia licencia limitada a ODS
+- Según el proyecto, es gratis y no requiere cuenta ni suscripción
+- Lee el aviso de seguridad antes de instalarlo o si ya lo estás usando
+- Seguridad: el proyecto publicó cinco avisos el ${formatDisplayDate(ADVISORIES, 'es')}, uno de ellos crítico. La versión etiquetada v3.0.0 está afectada y el proyecto indica que no se despliegue.
+- ¿Qué es DreamServer (ODS)?
+- **ODS no es un motor de inferencia nuevo: es un instalador y una capa de control sobre software de código abierto ya existente.** Detecta tu GPU, elige un modelo que quepa, genera credenciales y arranca servicios ya conectados. La mayoría se ejecutan en Docker.
+- Responsable: [Osmantic](https://osmantic.com)
+- Repositorio: [github.com/Osmantic/ODS](https://github.com/Osmantic/ODS), creado el ${formatDisplayDate(CREATED, 'es')}
+- Versión analizada: v3.0.0 (versión del código en la rama principal)
+- Última actualización del repositorio: ${formatDisplayDate(UPDATED, 'es')}
+- Comunidad a ${formatDisplayDate(CHECKED, 'es')}: ${starsFor('es')('dreamserver')} estrellas en GitHub, 1173 forks, 361 issues abiertas
+- Control: panel web y la línea de comandos `ods`
+- Avisos de seguridad y actualizaciones
+- **Los cinco avisos figuran como corregidos en la rama principal, pero no en ninguna versión etiquetada.** El crítico, [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq), describe una API de administración del panel accesible sin iniciar sesión desde la red
+- Gravedad publicada: 1 crítico, 2 altos, 2 medios ([lista de avisos](https://github.com/Osmantic/ODS/security/advisories))
+- `ods update` solo renueva las imágenes de contenedor; no aplica correcciones del código
+- Para actualizar, la [política de seguridad](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md) indica hacer copia de seguridad y ejecutar el instalador nuevo sobre la instalación existente
+- No desinstales ni uses `--force` para actualizar: el proyecto advierte que se borran el historial de chat y las cuentas
+- Según el proyecto, las actualizaciones directas entre versiones aún no están validadas para releases
+- **La instalación Core por defecto es más pequeña de lo que sugiere la lista de funciones: inferencia, panel, interfaz de chat y operación local.** El resto se elige en el menú del instalador o en la página Extensions.
+- llama-server, enrutador de modelos; vLLM como alternativa
+- Portal u [Open WebUI](/es/local-llms/open-webui-review)
+- Hermes Agent, [n8n](/es/power-local-llm/n8n-review), OpenCode
+- Qdrant, SearXNG, Perplexica
+- Whisper, Kokoro, [ComfyUI](/es/power-local-llm/comfyui-review)
+- Privacy Shield, Token Spy, Langfuse
+- Portal funciona en Mac con Apple Silicon y en Ubuntu 24.04/26.04 o Debian 12 con systemd, incluidas las configuraciones WSL2 compatibles. Los demás equipos usan Open WebUI. [LiteLLM](/es/power-local-llm/litellm-review) gestiona el enrutado en la nube e híbrido.
+- **El instalador de una línea descarga la rama principal, que el proyecto describe como sin firmar y cambiante.** Revisa antes el script; el proyecto explica cómo en [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md).
+- Revisa los avisos de seguridad
+- Así decides qué instalar conociendo los problemas publicados.
+- Linux o macOS: ejecuta `curl -fsSL https://install.osmantic.com/ods.sh | bash`
+- Necesita Docker y Compose; en macOS, además, Docker Desktop en marcha.
+- Windows: pega el bloque de PowerShell del README en una ventana normal
+- Prepara WSL2, Docker Desktop y Ubuntu; hacen falta 40 GB libres en disco.
+- Abre el panel en `http://localhost:3001`
+- Allí añades servicios opcionales y cambias de modelo.
+- Envía un mensaje de prueba
+- El proyecto advierte que ver el panel cargado no demuestra que el modelo responda.
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- Es una instalación por terminal, no una app de escritorio. Si aún falta descargar un modelo, uno de arranque (Qwen3.5 2B, unos 1.3 GB) permite chatear mientras baja el grande; después el servidor se reinicia y hay que repetir las peticiones en curso.
+- Plataformas, precio y licencia
+- **ODS en sí no cuesta nada y el proyecto afirma que no hace falta cuenta en la nube ni suscripción.** Los modelos en la nube, la API opcional de Brave Search y otros servicios externos cobran según sus propias condiciones.
+- macOS con Apple Silicon (M1+)
+- Windows con Docker Desktop + WSL2
+- GPU AMD dedicada en Linux
+- Experimental, aún sin validar
+- Licencia: el código propio de ODS usa [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)
+- El runtime Portal incluido puede usarse y modificarse, también con fines comerciales, solo como parte de ODS ([licencias](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md))
+- Los servicios incluidos y los pesos de los modelos conservan sus propias licencias
+- Sin una GPU adecuada, `./install.sh --cloud` desde una copia del código envía los modelos a proveedores en la nube con tus claves de API
+- Privacidad, según el proyecto: sin telemetría; la inferencia local, los chats y los archivos se quedan en tu equipo; las búsquedas web van a los buscadores; ODS consulta GitHub para ver versiones nuevas salvo con `DISABLE_UPDATE_CHECK=true`.
+- **Durante 2026 el proyecto pasó de \"Dream Server\" a \"ODS\".** Los títulos de las versiones usan el nombre antiguo hasta la v2.5.2 y ODS desde la v2.5.3.
+- **ODS monta un conjunto completo de aplicaciones, mientras que [GPUStack](/es/power-local-llm/gpustack-review) se centra en servir modelos con varias GPU.** Elige según la tarea, no por la cantidad de funciones.
+- Chat, herramientas y extras para modelos locales
+- Servir modelos en clústeres de GPU
+- Basado en la documentación de cada proyecto, no en un benchmark de PromptQuorum.
+- **Decide según cuánto del conjunto necesitas y cuánto mantenimiento aceptas.**
+- Quieres chat, búsqueda, automatización e imágenes en un mismo equipo
+- Te manejas con la terminal y Docker
+- Vas a seguir los avisos y actualizar volviendo a ejecutar el instalador
+- Solo necesitas modelos locales: prueba [Ollama](/es/power-local-llm/ollama-review)
+- Necesitas versiones firmadas y validadas para producción
+- Quieres una app de escritorio con doble clic
+- **Estas herramientas cubren partes de la misma tarea.**
+- [GPUStack](/es/power-local-llm/gpustack-review)
+- Servir modelos en clústeres de GPU
+- [Lemonade](/es/power-local-llm/lemonade-review)
+- Servidor de IA local con respaldo de AMD
+- [Docker Model Runner](/es/power-local-llm/docker-model-runner-review)
+- Ejecutar modelos con herramientas de Docker
+- [goose](/es/power-local-llm/goose-review)
+- Agente centrado en lo local
+- ¿Se ha abandonado Dream Server?
+- No. Cambió de nombre y el repositorio siguió recibiendo actualizaciones después.
+- ¿Por qué buscar DreamServer puede no llevar al código?
+- El repositorio figura como Osmantic/ODS, así que busca Osmantic u ODS.
+- ¿Puedo usar mi propio modelo GGUF?
+- Sí, con modelos GGUF de un solo archivo: cópialo en la carpeta de modelos y cárgalo desde Models en el panel.
+- ¿ODS es accesible desde mi red por defecto?
+- Según el README, los puertos publicados se limitan a loopback por defecto y abrirlos a la red local es opcional. El aviso crítico incluye DNS rebinding incluso en localhost con código antiguo.
+- ¿Cómo compruebo que mi modelo funciona?
+- Envía un mensaje en el chat; `ods status` muestra el estado de los servicios y de la GPU.
+- Funciones, plataformas, comandos de instalación y privacidad.
+- Nombres y fechas de las versiones.
+- https://github.com/Osmantic/ODS/security/advisories
+- Gravedad, versiones afectadas y correcciones.
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Código Apache-2.0 y licencia aparte del runtime Portal.
+- Web del responsable del proyecto.
+- [Directorio de IA local](/es/directory) — Todas las herramientas de IA local del directorio
+- [Análisis de GPUStack](/es/power-local-llm/gpustack-review) — Otra opción para servir modelos con GPU
+- [Análisis de Lemonade](/es/power-local-llm/lemonade-review) — Servidor de IA local con respaldo de AMD
+- [Análisis de n8n](/es/power-local-llm/n8n-review) — Automatización de flujos que ODS puede añadir
+- Les personnes qui veulent héberger leur propre serveur d’IA locale sous Linux, Apple Silicon ou Windows
+- Test de DreamServer (ODS) : votre serveur d’IA locale
+- DreamServer (ODS) : avis sur ce serveur d’IA locale
+- /images/dreamserver-review-hero-fr.webp
+- DreamServer est l’ancien nom d’ODS, un installateur qui relie des services d’IA open source dans un serveur que vous hébergez.
+- DreamServer s’appelle désormais ODS : ce que contient l’installation de base, les options, les alertes de sécurité et à qui ce serveur convient.
+- Osmantic Deployment System
+- **DreamServer, rebaptisé ODS (Osmantic Deployment System), est un installateur gratuit d’Osmantic qui met en place un serveur d’IA locale sur votre propre matériel.** Il convient si vous voulez un ensemble déjà relié et acceptez de le tenir à jour, car la source d’installation actuelle est une branc
+- Qu’est devenu DreamServer ?
+- Le projet continue sous le nom ODS. Le dépôt est github.com/Osmantic/ODS et le développement reste actif.
+- Installation de base : inférence locale, tableau de bord et interface de chat
+- La voix, les agents, le RAG et les images sont des modules facultatifs
+- Version du code v3.0.0 ; dernière mise à jour du dépôt : ${formatDisplayDate(UPDATED, 'fr')}
+- Qu’est-ce que DreamServer (ODS) ?
+- Avis de sécurité et mises à jour
+- Plateformes, prix et licence
+- DreamServer est l’ancien nom d’ODS, un installateur qui relie des services d’IA open source dans un serveur que vous hébergez.
+- Au lieu de relier à la main le serveur de modèles, la page de chat et les outils, vous lancez un script puis activez des options depuis un tableau de bord.
+- ODS est le nom actuel ; les anciennes versions portaient le titre « Dream Server »
+- Le code propre est sous Apache-2.0, mais l’assistant Portal fourni a sa propre licence limitée à ODS
+- Gratuit, sans compte ni abonnement, selon le projet
+- Lisez l’alerte de sécurité avant d’installer, ou si vous l’utilisez déjà
+- Sécurité : le projet a publié cinq avis le ${formatDisplayDate(ADVISORIES, 'fr')}, dont un critique. La version étiquetée v3.0.0 est concernée et le projet demande de ne pas la déployer.
+- Qu’est-ce que DreamServer (ODS) ?
+- **ODS n’est pas un nouveau moteur d’inférence : c’est un installateur et une couche de pilotage autour de logiciels open source existants.** Il détecte votre GPU, choisit un modèle adapté, génère des identifiants et démarre des services déjà reliés. La plupart tournent dans Docker.
+- Mainteneur : [Osmantic](https://osmantic.com)
+- Dépôt : [github.com/Osmantic/ODS](https://github.com/Osmantic/ODS), créé le ${formatDisplayDate(CREATED, 'fr')}
+- Version examinée : v3.0.0 (version du code sur la branche principale)
+- Dernière mise à jour du dépôt : ${formatDisplayDate(UPDATED, 'fr')}
+- Communauté au ${formatDisplayDate(CHECKED, 'fr')} : ${starsFor('fr')('dreamserver')} étoiles GitHub, 1 173 forks, 361 tickets ouverts
+- Pilotage : tableau de bord web et ligne de commande `ods`
+- Avis de sécurité et mises à jour
+- **Les cinq avis sont indiqués comme corrigés sur la branche principale, mais dans aucune version étiquetée.** Le critique, [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq), décrit une API d’administration du tableau de bord accessible sans connexion depu
+- Gravité publiée : 1 critique, 2 élevés, 2 moyens ([liste des avis](https://github.com/Osmantic/ODS/security/advisories))
+- `ods update` ne renouvelle que les images de conteneurs et n’applique pas les correctifs du code
+- Pour mettre à jour, la [politique de sécurité](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md) demande de sauvegarder puis de lancer le nouvel installateur par-dessus l’installation
+- Ne désinstallez pas et n’utilisez pas `--force` pour mettre à jour : le projet prévient que l’historique et les comptes seraient supprimés
+- Les montées de version sur place ne sont pas encore qualifiées, selon le projet
+- **L’installation Core par défaut est plus réduite que la liste des fonctions ne le laisse penser : inférence, tableau de bord, chat et exploitation locale.** Le reste se choisit dans le menu d’installation ou sur la page Extensions.
+- llama-server, routeur de modèles ; vLLM en option
+- Portal ou [Open WebUI](/fr/local-llms/open-webui-review)
+- Hermes Agent, [n8n](/fr/power-local-llm/n8n-review), OpenCode
+- Qdrant, SearXNG, Perplexica
+- Whisper, Kokoro, [ComfyUI](/fr/power-local-llm/comfyui-review)
+- Privacy Shield, Token Spy, Langfuse
+- Portal fonctionne sur les Mac Apple Silicon et sous Ubuntu 24.04/26.04 ou Debian 12 avec systemd, y compris certaines configurations WSL2 qualifiées. Les autres machines utilisent Open WebUI. [LiteLLM](/fr/power-local-llm/litellm-review) gère le routage cloud et hybride.
+- **L’installateur en une ligne récupère la branche principale, que le projet décrit comme non signée et évolutive.** Inspectez d’abord le script ; la méthode est décrite dans [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md).
+- Consultez les avis de sécurité
+- Vous choisissez ainsi quoi installer en connaissant les problèmes publiés.
+- Linux ou macOS : lancez `curl -fsSL https://install.osmantic.com/ods.sh | bash`
+- Docker et Compose sont requis ; sous macOS, Docker Desktop doit être lancé.
+- Windows : collez le bloc PowerShell du README dans une fenêtre normale
+- Il prépare WSL2, Docker Desktop et Ubuntu ; 40 Go d’espace libre sont nécessaires.
+- Ouvrez le tableau de bord sur `http://localhost:3001`
+- Vous y ajoutez des services facultatifs et changez de modèle.
+- Envoyez un message d’essai
+- Le projet précise qu’un tableau de bord affiché ne prouve pas que le modèle répond.
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- Il s’agit d’une installation en terminal, pas d’une application de bureau. S’il reste un modèle à télécharger, un modèle d’amorçage (Qwen3.5 2B, environ 1.3 Go) permet de discuter pendant ce temps ; le serveur redémarre ensuite et les requêtes en cours doivent être relancées.
+- Plateformes, prix et licence
+- **ODS lui-même est gratuit, et le projet indique qu’aucun compte cloud ni abonnement n’est nécessaire.** Les modèles cloud, l’API Brave Search facultative et les autres services externes sont facturés selon leurs propres conditions.
+- Linux avec AMD Strix Halo
+- macOS sur Apple Silicon (M1+)
+- Windows via Docker Desktop + WSL2
+- Expérimental, pas encore validé
+- Licence : le code propre d’ODS est sous [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)
+- Le runtime Portal fourni peut être utilisé et modifié, y compris commercialement, uniquement au sein d’ODS ([licences](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md))
+- Les services fournis et les poids des modèles gardent leurs propres licences
+- Sans GPU adapté, `./install.sh --cloud` depuis le code source envoie les requêtes à des fournisseurs cloud avec vos clés API
+- Confidentialité, telle que la décrit le projet : pas de télémétrie ; l’inférence locale, les conversations et les fichiers restent sur votre machine ; les recherches web vont aux moteurs de recherche ; ODS interroge GitHub sur les nouvelles versions sauf avec `DISABLE_UPDATE_CHECK=true`.
+- **Au cours de 2026, le projet est passé de « Dream Server » à « ODS ».** Les titres des versions gardent l’ancien nom jusqu’à la v2.5.2, puis ODS à partir de la v2.5.3.
+- **ODS assemble un ensemble applicatif complet, tandis que [GPUStack](/fr/power-local-llm/gpustack-review) se concentre sur le service de modèles sur plusieurs GPU.** Choisissez selon la tâche, pas selon le nombre de fonctions.
+- Chat, outils et options autour de modèles locaux
+- Service de modèles sur clusters de GPU
+- Une ou plusieurs machines
+- D’après la documentation de chaque projet, sans benchmark PromptQuorum.
+- **Tout dépend de la part de l’ensemble dont vous avez besoin et de la maintenance que vous acceptez.**
+- Vous voulez chat, recherche, automatisation et images sur une seule machine
+- Le terminal et Docker ne vous gênent pas
+- Vous suivrez les avis et mettrez à jour en relançant l’installateur
+- Vous n’avez besoin que de modèles locaux : voyez [Ollama](/fr/power-local-llm/ollama-review)
+- Il vous faut des versions signées et qualifiées pour la production
+- Vous voulez une application de bureau en double-clic
+- **Ces outils couvrent une partie du même besoin.**
+- [GPUStack](/fr/power-local-llm/gpustack-review)
+- Service de modèles en cluster GPU
+- [Lemonade](/fr/power-local-llm/lemonade-review)
+- Serveur d’IA locale soutenu par AMD
+- [Docker Model Runner](/fr/power-local-llm/docker-model-runner-review)
+- Exécuter des modèles avec les outils Docker
+- [goose](/fr/power-local-llm/goose-review)
+- Dream Server est-il abandonné ?
+- Non. Le nom a changé et le dépôt a continué d’être mis à jour ensuite.
+- Pourquoi une recherche « DreamServer » peut-elle manquer le code ?
+- Le dépôt s’appelle Osmantic/ODS : cherchez Osmantic ou ODS.
+- Puis-je utiliser mon propre modèle GGUF ?
+- Oui, pour un GGUF en un seul fichier : copiez-le dans le dossier des modèles et chargez-le depuis Models dans le tableau de bord.
+- ODS est-il accessible depuis mon réseau par défaut ?
+- Selon le README, les ports publiés sont limités à la boucle locale par défaut et l’ouverture au réseau est facultative. L’avis critique couvre le DNS rebinding même sur localhost avec l’ancien code.
+- Comment vérifier que mon modèle fonctionne ?
+- Envoyez un message dans le chat ; `ods status` indique l’état des services et du GPU.
+- Fonctions, plateformes, commandes d’installation et confidentialité.
+- Noms et dates des versions.
+- https://github.com/Osmantic/ODS/security/advisories
+- Gravité, versions concernées et correctifs.
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Code Apache-2.0 et licence distincte du runtime Portal.
+- [Annuaire de l’IA locale](/fr/directory) — Tous les outils d’IA locale de l’annuaire
+- [Avis sur GPUStack](/fr/power-local-llm/gpustack-review) — Une autre solution pour servir des modèles sur GPU
+- [Avis sur Lemonade](/fr/power-local-llm/lemonade-review) — Serveur d’IA locale soutenu par AMD
+- [Avis sur n8n](/fr/power-local-llm/n8n-review) — Automatisation de tâches qu’ODS peut ajouter
+- Linux、Apple Silicon、Windowsの自分のマシンでローカルAIサーバーを運用したい方
+- DreamServer（ODS）レビュー：自分で運用するローカルAIサーバー
+- DreamServer（ODS）レビュー：ローカルAIサーバー
+- /images/dreamserver-review-hero-ja.webp
+- DreamServerはODSの旧称で、オープンソースのAIサービスをまとめて自分のサーバーにするインストーラーです。
+- DreamServerはODSに改称されました。標準インストールの中身、任意の追加機能、公開されたセキュリティ勧告、向いている人を公式情報にもとづいて解説します。
+- Osmantic Deployment System
+- **DreamServerは現在ODS（Osmantic Deployment System）という名称で、手元のハードウェアにローカルAIサーバーを構築するOsmanticの無料インストーラーです。** 接続済みの構成が欲しく、自分で更新を続けられる方に向いています。現在の導入元は署名のない開発ブランチだからです。
+- ODSとして継続しています。リポジトリはgithub.com/Osmantic/ODSで、開発は続いています。
+- 標準構成はローカル推論、ダッシュボード、チャット画面です
+- 音声、エージェント、RAG、画像生成は任意の追加機能です
+- ソースのバージョンはv3.0.0、リポジトリの最終更新は${formatDisplayDate(UPDATED, 'ja')}です
+- DreamServerはODSの旧称で、オープンソースのAIサービスをまとめて自分のサーバーにするインストーラーです。
+- モデルサーバーやチャット画面を手作業でつなぐ代わりに、スクリプトを1回実行し、追加機能はダッシュボードで有効にします。
+- 現在の名称はODSで、古いリリースの題名は「Dream Server」でした
+- 独自コードはApache-2.0ですが、同梱のアシスタントPortalはODS内に限る別ライセンスです
+- プロジェクトによると無料で、アカウントや定期購読は不要です
+- 導入前、またはすでに運用中の場合は、セキュリティ情報を確認してください
+- セキュリティ：プロジェクトは${formatDisplayDate(ADVISORIES, 'ja')}に5件の勧告を公開し、うち1件は重大（Critical）です。タグ付きのv3.0.0は影響を受けるため、導入しないよう案内されています。
+- **ODSは新しい推論エンジンではなく、既存のオープンソースソフトをまとめるインストーラー兼管理レイヤーです。** GPUを検出して適したモデルを選び、認証情報を生成し、接続済みのサービスを起動します。大半のサービスはDockerで動きます。
+- 開発元：[Osmantic](https://osmantic.com)
+- リポジトリ：[github.com/Osmantic/ODS](https://github.com/Osmantic/ODS)（${formatDisplayDate(CREATED, 'ja')}作成）
+- 確認したバージョン：v3.0.0（mainブランチのソースバージョン）
+- リポジトリの最終更新：${formatDisplayDate(UPDATED, 'ja')}
+- ${formatDisplayDate(CHECKED, 'ja')}時点のコミュニティ：GitHubスター${starsFor('ja')('dreamserver')}、フォーク1,173、未解決Issue 361件
+- 操作方法：Webダッシュボードと`ods`コマンド
+- **5件の勧告はいずれもmainブランチで修正済みとされていますが、タグ付きリリースには含まれていません。** 重大な[GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq)は、ダッシュボードの管理APIにネットワークやDNSリバインディング経由でサインインなしに到達できた問題です。
+- 公開された深刻度：重大1件、高2件、中2件（[勧告一覧](https://github.com/Osmantic/ODS/security/advisories)）
+- `ods update`はコンテナイメージを更新するだけで、コードの修正は適用されません
+- 更新方法は[セキュリティポリシー](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md)のとおり、バックアップ後に新しいインストーラーを上書き実行します
+- 更新目的でアンインストールや`--force`を使わないでください。チャット履歴やアカウントが消えると注意されています
+- バージョン間の上書きアップグレードは、まだリリースとして検証されていないとされています
+- **標準のCore構成は機能一覧の印象より小さく、推論、ダッシュボード、チャット画面、ローカル運用の機能です。** その他はインストーラーのメニューかExtensionsページで選びます。
+- llama-server、モデルルーター（代替にvLLM）
+- Portalまたは[Open WebUI](/ja/local-llms/open-webui-review)
+- Hermes Agent、[n8n](/ja/power-local-llm/n8n-review)、OpenCode
+- Qdrant、SearXNG、Perplexica
+- Whisper、Kokoro、[ComfyUI](/ja/power-local-llm/comfyui-review)
+- Privacy Shield、Token Spy、Langfuse
+- PortalはApple Silicon搭載Mac、およびsystemdを使うUbuntu 24.04/26.04かDebian 12（条件を満たすWSL2を含む）で動きます。その他の環境ではOpen WebUIを使います。クラウドやハイブリッドの振り分けは[LiteLLM](/ja/power-local-llm/litellm-review)が担当します。
+- **ワンライナーが取得するのはmainブランチで、プロジェクトは署名がなく変化し続けるものと説明しています。** 先にスクリプトを確認してください。方法は[Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md)にあります。
+- 既知の問題を踏まえて、何を導入するかを判断できます。
+- LinuxまたはmacOS：`curl -fsSL https://install.osmantic.com/ods.sh | bash`を実行する
+- DockerとComposeが必要で、macOSではDocker Desktopを起動しておきます。
+- Windows：READMEのPowerShellブロックを通常のウィンドウに貼り付ける
+- WSL2、Docker Desktop、Ubuntuを準備します。空き容量40 GBが必要です。
+- `http://localhost:3001`でダッシュボードを開く
+- ダッシュボードが表示されても、モデルが応答する証拠にはならないとされています。
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- デスクトップアプリではなく、ターミナルから導入します。モデルが未取得の場合は、起動用モデル（Qwen3.5 2B、約1.3 GB）でチャットしながら本来のモデルをダウンロードできます。その後サーバーが再起動するため、処理中のリクエストは再送が必要です。
+- **ODS自体は無料で、クラウドのアカウントや定期購読は不要とされています。** クラウドモデル、任意のBrave Search API、その他の外部サービスは各社の条件で課金されます。
+- Apple Silicon（M1以降）のmacOS
+- Docker Desktop + WSL2のWindows
+- ライセンス：ODS独自のコードは[Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)です
+- 同梱のPortalランタイムは、商用を含め利用と改変ができますが、ODSの一部としてに限られます（[ライセンス説明](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md)）
+- 同梱サービスとモデルの重みには、それぞれのライセンスが適用されます
+- 適したGPUがない場合は、ソースから`./install.sh --cloud`を実行し、自分のAPIキーでクラウドのモデルを使います
+- プロジェクトの説明するプライバシー：テレメトリーはなく、ローカル推論、チャット、ファイルは手元に残ります。Web検索は検索事業者に送られます。`DISABLE_UPDATE_CHECK=true`を設定しない限り、GitHubで新しいリリースを確認します。
+- **2026年の間に、名称は「Dream Server」から「ODS」に変わりました。** v2.5.2まではリリース名が旧称、v2.5.3以降はODSです。
+- **ODSはアプリ一式を構築し、[GPUStack](/ja/power-local-llm/gpustack-review)はGPUでのモデル配信に集中します。** 機能の数ではなく用途で選んでください。
+- 各プロジェクトの文書にもとづくもので、PromptQuorumのベンチマークではありません。
+- **必要な範囲と、引き受けられる保守の量で判断してください。**
+- チャット、検索、自動化、画像生成を1台にまとめたい
+- ローカルモデルだけ必要なら[Ollama](/ja/power-local-llm/ollama-review)を検討してください
+- **次のツールは同じ用途の一部をカバーします。**
+- [GPUStack](/ja/power-local-llm/gpustack-review)
+- [Lemonade](/ja/power-local-llm/lemonade-review)
+- [Docker Model Runner](/ja/power-local-llm/docker-model-runner-review)
+- [goose](/ja/power-local-llm/goose-review)
+- いいえ。名称が変わり、その後もリポジトリは更新されています。
+- DreamServerで検索してもコードが見つからないのはなぜですか？
+- リポジトリはOsmantic/ODSです。OsmanticかODSで検索してください。
+- 単一ファイルのGGUFなら使えます。モデルフォルダーにコピーし、ダッシュボードのModelsから読み込みます。
+- READMEによると公開ポートは初期状態でループバックに限定され、LAN公開は任意です。ただし重大な勧告は、古いコードではlocalhostでもDNSリバインディングの影響があるとしています。
+- チャットでメッセージを送ってください。`ods status`でサービスとGPUの状態も確認できます。
+- 機能、対応環境、導入コマンド、プライバシーの説明。
+- https://github.com/Osmantic/ODS/security/advisories
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Apache-2.0のコードと、Portalランタイムの別ライセンス。
+- [ローカルAIディレクトリ](/ja/directory) — ローカルAIツールの一覧
+- [GPUStackレビュー](/ja/power-local-llm/gpustack-review) — GPUでモデルを配信する別の選択肢
+- [Lemonadeレビュー](/ja/power-local-llm/lemonade-review) — AMDが支援するローカルAIサーバー
+- [n8nレビュー](/ja/power-local-llm/n8n-review) — ODSに追加できるワークフロー自動化
+- Pessoas que querem hospedar o próprio servidor de IA local em Linux, Apple Silicon ou Windows
+- DreamServer (ODS): análise do servidor de IA local
+- DreamServer (ODS): análise do servidor de IA local
+- /images/dreamserver-review-hero-pt.webp
+- DreamServer é o nome antigo do ODS, um instalador que conecta serviços de IA de código aberto em um servidor hospedado por você.
+- O DreamServer agora é ODS, da Osmantic: o que vem na instalação padrão, o que é opcional, os alertas de segurança e para quem esse servidor faz sentido.
+- Osmantic Deployment System
+- **O DreamServer, hoje chamado ODS (Osmantic Deployment System), é um instalador gratuito da Osmantic que monta um servidor de IA local no seu próprio hardware.** Ele faz sentido se você quer um conjunto já conectado e vai mantê-lo atualizado, porque a fonte de instalação atual é um ramo de desenvolv
+- O que aconteceu com o DreamServer?
+- Ele continua como ODS. O repositório é github.com/Osmantic/ODS e o desenvolvimento segue ativo.
+- Instalação padrão: inferência local, painel e interface de chat
+- Voz, agentes, RAG e imagens são complementos opcionais
+- Versão do código v3.0.0; última atualização do repositório: ${formatDisplayDate(UPDATED, 'pt')}
+- O que é o DreamServer (ODS)?
+- Alertas de segurança e atualizações
+- Plataformas, preço e licença
+- DreamServer é o nome antigo do ODS, um instalador que conecta serviços de IA de código aberto em um servidor hospedado por você.
+- Em vez de ligar manualmente o servidor de modelos, a página de chat e as ferramentas, você roda um script e ativa extras pelo painel.
+- ODS é o nome atual; as versões antigas tinham \"Dream Server\" no título
+- O código próprio usa Apache-2.0, mas o assistente Portal incluído tem licença própria, restrita ao ODS
+- Segundo o projeto, é gratuito e não exige conta nem assinatura
+- Leia o alerta de segurança antes de instalar ou se você já usa o sistema
+- Segurança: o projeto publicou cinco alertas em ${formatDisplayDate(ADVISORIES, 'pt')}, um deles crítico. A versão marcada v3.0.0 é afetada e o projeto orienta a não implantá-la.
+- O que é o DreamServer (ODS)?
+- **O ODS não é um novo motor de inferência: é um instalador e uma camada de controle sobre softwares de código aberto já existentes.** Ele detecta sua placa de vídeo, escolhe um modelo que caiba, gera credenciais e inicia serviços já conectados. A maioria roda em Docker.
+- Mantenedor: [Osmantic](https://osmantic.com)
+- Repositório: [github.com/Osmantic/ODS](https://github.com/Osmantic/ODS), criado em ${formatDisplayDate(CREATED, 'pt')}
+- Versão analisada: v3.0.0 (versão do código no ramo principal)
+- Última atualização do repositório: ${formatDisplayDate(UPDATED, 'pt')}
+- Comunidade em ${formatDisplayDate(CHECKED, 'pt')}: ${starsFor('pt')('dreamserver')} estrelas no GitHub, 1.173 forks, 361 issues abertas
+- Controle: painel web e a linha de comando `ods`
+- Alertas de segurança e atualizações
+- **Os cinco alertas constam como corrigidos no ramo principal, mas em nenhuma versão marcada.** O crítico, [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq), descreve uma API de administração do painel acessível sem login pela rede e por DNS rebinding.
+- Gravidade publicada: 1 crítico, 2 altos, 2 médios ([lista de alertas](https://github.com/Osmantic/ODS/security/advisories))
+- `ods update` apenas renova as imagens dos contêineres; não aplica correções de código
+- Para atualizar, a [política de segurança](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md) manda fazer backup e rodar o instalador mais novo sobre a instalação existente
+- Não desinstale nem use `--force` para atualizar: o projeto avisa que isso apaga o histórico de chat e as contas
+- Segundo o projeto, atualizações diretas entre versões ainda não são qualificadas para releases
+- **A instalação Core padrão é menor do que a lista de recursos sugere: inferência, painel, interface de chat e operação local.** O restante é escolhido no menu do instalador ou na página Extensions.
+- llama-server, roteador de modelos; vLLM como alternativa
+- Portal ou [Open WebUI](/pt/local-llms/open-webui-review)
+- Hermes Agent, [n8n](/pt/power-local-llm/n8n-review), OpenCode
+- Qdrant, SearXNG, Perplexica
+- Whisper, Kokoro, [ComfyUI](/pt/power-local-llm/comfyui-review)
+- Privacy Shield, Token Spy, Langfuse
+- O Portal roda em Macs com Apple Silicon e no Ubuntu 24.04/26.04 ou Debian 12 com systemd, inclusive em configurações WSL2 qualificadas. Nos demais, usa-se o Open WebUI. O [LiteLLM](/pt/power-local-llm/litellm-review) cuida do roteamento em nuvem e híbrido.
+- **O instalador de uma linha baixa o ramo principal, que o projeto descreve como sem assinatura e em constante mudança.** Inspecione o script antes; o projeto explica como em [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md).
+- Confira os alertas de segurança
+- Assim você decide o que instalar sabendo dos problemas publicados.
+- Linux ou macOS: execute `curl -fsSL https://install.osmantic.com/ods.sh | bash`
+- Exige Docker e Compose; no macOS, o Docker Desktop precisa estar aberto.
+- Windows: cole o bloco PowerShell do README em uma janela comum
+- Ele prepara WSL2, Docker Desktop e Ubuntu; são necessários 40 GB livres em disco.
+- Abra o painel em `http://localhost:3001`
+- Ali você adiciona serviços opcionais e troca de modelo.
+- Envie uma mensagem de teste
+- O projeto alerta que o painel carregado não prova que o modelo responde.
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- É uma instalação pelo terminal, não um aplicativo de desktop. Se ainda faltar baixar um modelo, um modelo inicial (Qwen3.5 2B, cerca de 1.3 GB) permite conversar enquanto o maior é baixado; depois o servidor reinicia e as requisições em andamento precisam ser repetidas.
+- Plataformas, preço e licença
+- **O ODS em si não custa nada, e o projeto afirma que não é preciso conta em nuvem nem assinatura.** Modelos em nuvem, a API opcional do Brave Search e outros serviços externos cobram conforme os próprios termos.
+- macOS com Apple Silicon (M1+)
+- Windows via Docker Desktop + WSL2
+- GPU AMD dedicada no Linux
+- Experimental, ainda não validada
+- Licença: o código próprio do ODS usa [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)
+- O runtime Portal incluído pode ser usado e modificado, inclusive comercialmente, apenas como parte do ODS ([licenças](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md))
+- Os serviços incluídos e os pesos dos modelos mantêm as próprias licenças
+- Sem uma placa adequada, `./install.sh --cloud` a partir do código-fonte envia os modelos para provedores de nuvem com as suas chaves de API
+- Privacidade, segundo o projeto: sem telemetria; inferência local, conversas e arquivos ficam no seu hardware; buscas na web vão aos buscadores; o ODS consulta o GitHub sobre novas versões, exceto com `DISABLE_UPDATE_CHECK=true`.
+- **Ao longo de 2026, o projeto passou de \"Dream Server\" para \"ODS\".** Os títulos das versões usam o nome antigo até a v2.5.2 e ODS a partir da v2.5.3.
+- **O ODS monta um conjunto completo de aplicações, enquanto o [GPUStack](/pt/power-local-llm/gpustack-review) se concentra em servir modelos em várias GPUs.** Escolha pela tarefa, não pela quantidade de recursos.
+- Chat, ferramentas e extras para modelos locais
+- Servir modelos em clusters de GPU
+- Com base na documentação de cada projeto, não em um benchmark da PromptQuorum.
+- **A decisão depende de quanto do conjunto você precisa e de quanta manutenção aceita.**
+- Você quer chat, busca, automação e imagens em uma só máquina
+- Você se vira bem com terminal e Docker
+- Você vai acompanhar os alertas e atualizar rodando o instalador de novo
+- Você só precisa de modelos locais: veja o [Ollama](/pt/power-local-llm/ollama-review)
+- Você precisa de versões assinadas e qualificadas para produção
+- Você quer um aplicativo de desktop de duplo clique
+- **Estas ferramentas cobrem partes da mesma tarefa.**
+- [GPUStack](/pt/power-local-llm/gpustack-review)
+- Servir modelos em cluster de GPUs
+- [Lemonade](/pt/power-local-llm/lemonade-review)
+- Servidor de IA local com apoio da AMD
+- [Docker Model Runner](/pt/power-local-llm/docker-model-runner-review)
+- Rodar modelos com ferramentas do Docker
+- [goose](/pt/power-local-llm/goose-review)
+- Agente focado no uso local
+- O Dream Server foi descontinuado?
+- Não. O nome mudou e o repositório continuou sendo atualizado depois.
+- Por que buscar por DreamServer pode não achar o código?
+- O repositório aparece como Osmantic/ODS; procure por Osmantic ou ODS.
+- Posso usar meu próprio modelo GGUF?
+- Sim, para GGUF de arquivo único: copie para a pasta de modelos e carregue em Models no painel.
+- O ODS fica acessível na minha rede por padrão?
+- Segundo o README, as portas publicadas ficam restritas ao loopback por padrão e a exposição na rede local é opcional. O alerta crítico inclui DNS rebinding até em localhost no código antigo.
+- Como verificar se o modelo está funcionando?
+- Envie uma mensagem no chat; `ods status` mostra o estado dos serviços e da GPU.
+- Recursos, plataformas, comandos de instalação e privacidade.
+- Nomes e datas das versões.
+- https://github.com/Osmantic/ODS/security/advisories
+- Gravidade, versões afetadas e correções.
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Código Apache-2.0 e licença separada do runtime Portal.
+- [Diretório de IA local](/pt/directory) — Todas as ferramentas de IA local do diretório
+- [Análise do GPUStack](/pt/power-local-llm/gpustack-review) — Outra opção para servir modelos em GPU
+- [Análise do Lemonade](/pt/power-local-llm/lemonade-review) — Servidor de IA local com apoio da AMD
+- [Análise do n8n](/pt/power-local-llm/n8n-review) — Automação de fluxos que o ODS pode adicionar
+- من يريد تشغيل خادم ذكاء اصطناعي محلي خاص به على Linux أو Apple Silicon أو Windows
+- مراجعة DreamServer (ODS): خادم ذكاء اصطناعي محلي
+- مراجعة DreamServer (ODS): خادم ذكاء اصطناعي محلي
+- /images/dreamserver-review-hero-ar.webp
+- DreamServer هو الاسم السابق لـ ODS، وهو مثبّت يربط خدمات ذكاء اصطناعي مفتوحة المصدر في خادم تستضيفه بنفسك.
+- أصبح DreamServer يُعرف باسم ODS من Osmantic: ما يتضمنه التثبيت الافتراضي، والمكونات الاختيارية، وتنبيهات الأمان المنشورة، ومن يناسبه هذا الخادم.
+- Dream Server ذكاء اصطناعي محلي
+- Osmantic Deployment System
+- **DreamServer، الذي يحمل الآن اسم ODS (Osmantic Deployment System)، أداة تثبيت مجانية من Osmantic تُنشئ خادم ذكاء اصطناعي محلياً على عتادك.** يناسبك إن أردت منظومة موصولة مسبقاً وكنت ستتولى تحديثها، لأن مصدر التثبيت الحالي فرع تطوير غير موقّع.
+- يستمر المشروع باسم ODS. المستودع هو github.com/Osmantic/ODS والتطوير متواصل.
+- التثبيت الافتراضي: استدلال محلي ولوحة تحكم وواجهة دردشة
+- الصوت والوكلاء وRAG وتوليد الصور إضافات اختيارية
+- إصدار الشيفرة v3.0.0؛ آخر تحديث للمستودع: ${formatDisplayDate(UPDATED, 'ar')}
+- تنبيهات الأمان والتحديثات
+- DreamServer هو الاسم السابق لـ ODS، وهو مثبّت يربط خدمات ذكاء اصطناعي مفتوحة المصدر في خادم تستضيفه بنفسك.
+- بدلاً من ربط خادم النماذج وصفحة الدردشة والأدوات يدوياً، تشغّل نصاً برمجياً واحداً ثم تفعّل الإضافات من لوحة التحكم.
+- الاسم الحالي ODS، وكانت عناوين الإصدارات القديمة تحمل \"Dream Server\"
+- الشيفرة الأصلية برخصة Apache-2.0، لكن المساعد Portal المرفق له رخصة خاصة تقتصر على ODS
+- مجاني دون حساب أو اشتراك بحسب المشروع
+- اقرأ تنبيه الأمان قبل التثبيت، أو إن كنت تشغّله بالفعل
+- الأمان: نشر المشروع خمسة تنبيهات بتاريخ ${formatDisplayDate(ADVISORIES, 'ar')}، أحدها حرج. الإصدار الموسوم v3.0.0 متأثر، ويقول المشروع إنه لا ينبغي نشره.
+- **ODS ليس محرك استدلال جديداً، بل مثبّت وطبقة تحكم حول برمجيات مفتوحة المصدر قائمة.** يكتشف GPU لديك، ويختار نموذجاً مناسباً، وينشئ بيانات الدخول، ويشغّل خدمات موصولة مسبقاً. تعمل معظم الخدمات داخل Docker.
+- الجهة المشرفة: [Osmantic](https://osmantic.com)
+- المستودع: [github.com/Osmantic/ODS](https://github.com/Osmantic/ODS)، أُنشئ في ${formatDisplayDate(CREATED, 'ar')}
+- الإصدار المُراجَع: v3.0.0 (إصدار الشيفرة في الفرع الرئيسي)
+- آخر تحديث للمستودع: ${formatDisplayDate(UPDATED, 'ar')}
+- المجتمع حتى ${formatDisplayDate(CHECKED, 'ar')}: ${starsFor('ar')('dreamserver')} نجمة على GitHub و1,173 تفرعاً و361 مشكلة مفتوحة
+- التحكم: لوحة ويب وسطر الأوامر `ods`
+- تنبيهات الأمان والتحديثات
+- **تُظهر التنبيهات الخمسة أنها أُصلحت في الفرع الرئيسي، لكن ليس في أي إصدار موسوم.** التنبيه الحرج [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq) يصف واجهة إدارة للوحة التحكم كان يمكن الوصول إليها دون تسجيل دخول من الشبكة وعبر DNS rebinding.
+- درجات الخطورة المنشورة: 1 حرج و2 مرتفعان و2 متوسطان ([قائمة التنبيهات](https://github.com/Osmantic/ODS/security/advisories))
+- الأمر `ods update` يجدد صور الحاويات فقط ولا يطبق إصلاحات الشيفرة
+- للتحديث تطلب [سياسة الأمان](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md) أخذ نسخة احتياطية ثم تشغيل المثبّت الأحدث فوق التثبيت القائم
+- لا تحذف التثبيت ولا تستخدم `--force` للتحديث: يحذّر المشروع من فقدان سجل المحادثات والحسابات
+- الترقية المباشرة بين الإصدارات لم تُعتمد بعد للإصدارات بحسب المشروع
+- **تثبيت Core الافتراضي أصغر مما توحي به قائمة الميزات: استدلال ولوحة تحكم وواجهة دردشة وتشغيل محلي.** أما البقية فتُختار من قائمة المثبّت أو من صفحة Extensions.
+- llama-server وموجّه النماذج، مع vLLM كبديل
+- Portal أو [Open WebUI](/ar/local-llms/open-webui-review)
+- Hermes Agent و[n8n](/ar/power-local-llm/n8n-review) وOpenCode
+- Qdrant وSearXNG وPerplexica
+- Whisper وKokoro و[ComfyUI](/ar/power-local-llm/comfyui-review)
+- Privacy Shield وToken Spy وLangfuse
+- يعمل Portal على أجهزة Mac بشرائح Apple Silicon وعلى Ubuntu 24.04/26.04 أو Debian 12 مع systemd، بما في ذلك إعدادات WSL2 المؤهلة. وتستخدم الأجهزة الأخرى Open WebUI. يتولى [LiteLLM](/ar/power-local-llm/litellm-review) التوجيه السحابي والهجين.
+- **المثبّت ذو السطر الواحد يجلب الفرع الرئيسي، الذي يصفه المشروع بأنه غير موقّع ومتغيّر.** افحص النص البرمجي أولاً؛ الطريقة موضحة في [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md).
+- لتقرر ما ستثبّته وأنت على علم بالمشكلات المنشورة.
+- على Linux أو macOS: نفّذ `curl -fsSL https://install.osmantic.com/ods.sh | bash`
+- يتطلب Docker وCompose، وعلى macOS يجب أن يكون Docker Desktop قيد التشغيل.
+- على Windows: الصق كتلة PowerShell من ملف README في نافذة عادية
+- تجهّز WSL2 وDocker Desktop وUbuntu، وتحتاج إلى 40 GB من المساحة الحرة.
+- افتح لوحة التحكم على `http://localhost:3001`
+- منها تضيف الخدمات الاختيارية وتبدّل النماذج.
+- ينبّه المشروع إلى أن ظهور اللوحة لا يثبت أن النموذج يجيب.
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- التثبيت يتم من الطرفية وليس تطبيقاً مكتبياً. إذا لم يكن النموذج قد نُزّل بعد، يتيح نموذج تمهيدي (Qwen3.5 2B بحجم 1.3 GB تقريباً) الدردشة أثناء تنزيل النموذج الأكبر، ثم يعاد تشغيل الخادم وتلزم إعادة الطلبات الجارية.
+- **ODS نفسه مجاني، ويذكر المشروع أنه لا حاجة إلى حساب سحابي أو اشتراك.** أما النماذج السحابية وواجهة Brave Search الاختيارية والخدمات الخارجية الأخرى فتُحاسَب وفق شروطها.
+- macOS على Apple Silicon (M1+)
+- Windows عبر Docker Desktop + WSL2
+- بطاقة AMD منفصلة على Linux
+- تجريبي ولم يُتحقق منه بعد
+- الرخصة: شيفرة ODS الأصلية برخصة [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)
+- يجوز استخدام بيئة Portal المرفقة وتعديلها، تجارياً أيضاً، ضمن ODS فقط ([الترخيص](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md))
+- تحتفظ الخدمات المرفقة وأوزان النماذج برخصها الخاصة
+- دون GPU مناسب، يوجّه الأمر `./install.sh --cloud` من نسخة الشيفرة الطلبات إلى مزودين سحابيين بمفاتيح API الخاصة بك
+- الخصوصية كما يصفها المشروع: لا توجد بيانات قياس عن بُعد؛ يبقى الاستدلال المحلي والمحادثات والملفات على جهازك؛ تذهب عمليات البحث على الويب إلى مزودي البحث؛ ويتحقق ODS من GitHub بحثاً عن إصدارات جديدة ما لم يُضبط `DISABLE_UPDATE_CHECK=true`.
+- **خلال 2026 انتقل المشروع من اسم \"Dream Server\" إلى \"ODS\".** تستخدم عناوين الإصدارات الاسم القديم حتى v2.5.2 واسم ODS بدءاً من v2.5.3.
+- **يبني ODS منظومة تطبيقات كاملة، بينما يركز [GPUStack](/ar/power-local-llm/gpustack-review) على تقديم النماذج عبر عدة وحدات GPU.** اختر حسب المهمة لا حسب عدد الميزات.
+- دردشة وأدوات حول النماذج المحلية
+- تقديم النماذج على عناقيد GPU
+- استناداً إلى وثائق كل مشروع، وليس إلى اختبار أداء من PromptQuorum.
+- **القرار يتوقف على مقدار ما تحتاجه من المنظومة وحجم الصيانة التي تقبلها.**
+- أردت الدردشة والبحث والأتمتة والصور على جهاز واحد
+- كنت مرتاحاً للطرفية وDocker
+- كنت ستتابع التنبيهات وتحدّث بإعادة تشغيل المثبّت
+- كنت تحتاج النماذج المحلية فقط: جرّب [Ollama](/ar/power-local-llm/ollama-review)
+- كنت تحتاج إصدارات موقّعة ومعتمدة للإنتاج
+- كنت تريد تطبيقاً مكتبياً يعمل بنقرتين
+- **تغطي هذه الأدوات أجزاء من المهمة نفسها.**
+- [GPUStack](/ar/power-local-llm/gpustack-review)
+- تقديم النماذج على عناقيد GPU
+- [Lemonade](/ar/power-local-llm/lemonade-review)
+- خادم ذكاء اصطناعي محلي بدعم AMD
+- [Docker Model Runner](/ar/power-local-llm/docker-model-runner-review)
+- تشغيل النماذج بأدوات Docker
+- [goose](/ar/power-local-llm/goose-review)
+- وكيل يركز على العمل المحلي
+- لا. تغيّر الاسم واستمر تحديث المستودع بعد ذلك.
+- لماذا قد لا يقود البحث عن DreamServer إلى الشيفرة؟
+- المستودع مدرج باسم Osmantic/ODS، فابحث عن Osmantic أو ODS.
+- هل يمكنني استخدام نموذج GGUF خاص بي؟
+- نعم لنماذج GGUF المكونة من ملف واحد: انسخه إلى مجلد النماذج وحمّله من Models في لوحة التحكم.
+- هل يمكن الوصول إلى ODS من شبكتي افتراضياً؟
+- بحسب README تُربط المنافذ المنشورة بعنوان loopback افتراضياً، وإتاحتها للشبكة المحلية اختيارية. ويشمل التنبيه الحرج DNS rebinding حتى على localhost في الشيفرة القديمة.
+- كيف أتحقق من أن النموذج يعمل؟
+- أرسل رسالة في الدردشة؛ ويعرض `ods status` حالة الخدمات وGPU.
+- الميزات والمنصات وأوامر التثبيت وبيانات الخصوصية.
+- أسماء الإصدارات وتواريخها.
+- https://github.com/Osmantic/ODS/security/advisories
+- الخطورة والإصدارات المتأثرة والإصلاحات.
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- شيفرة Apache-2.0 ورخصة Portal المنفصلة.
+- [دليل الذكاء الاصطناعي المحلي](/ar/directory) — كل أدوات الذكاء الاصطناعي المحلي في الدليل
+- [مراجعة GPUStack](/ar/power-local-llm/gpustack-review) — خيار آخر لتقديم النماذج على GPU
+- [مراجعة Lemonade](/ar/power-local-llm/lemonade-review) — خادم ذكاء اصطناعي محلي بدعم AMD
+- [مراجعة n8n](/ar/power-local-llm/n8n-review) — أتمتة سير العمل التي يمكن لـ ODS إضافتها
+- 希望在自己的 Linux、Apple Silicon 或 Windows 设备上自建本地AI服务器的用户
+- DreamServer（ODS）评测：自托管本地AI服务器
+- DreamServer（ODS）评测：自托管本地AI服务器方案
+- /images/dreamserver-review-hero-zh.webp
+- DreamServer 是 ODS 的旧名称，这是一个把开源AI服务整合为自托管服务器的安装程序。
+- DreamServer 现已更名为 Osmantic 的 ODS。本文根据官方资料说明默认安装包含哪些组件、哪些需自行启用、已公开的安全公告、授权方式，以及它适合哪些用户。
+- Osmantic Deployment System
+- **DreamServer 现名 ODS（Osmantic Deployment System），是 Osmantic 提供的免费安装程序，可在您自己的硬件上搭建本地AI服务器。** 它适合想要现成集成方案并愿意自行维护更新的用户，因为目前的安装来源是一个未签名的开发分支。
+- 项目以 ODS 之名继续开发，代码仓库为 github.com/Osmantic/ODS，仍在活跃更新。
+- 源码版本 v3.0.0；仓库最后更新：${formatDisplayDate(UPDATED, 'zh')}
+- DreamServer 是 ODS 的旧名称，这是一个把开源AI服务整合为自托管服务器的安装程序。
+- 无需手动连接模型服务器、聊天页面和各种工具，运行一个脚本即可，扩展功能在控制面板里开启。
+- 现用名称为 ODS；旧版本的发布标题为“Dream Server”
+- 自有代码采用 Apache-2.0，但内置助手 Portal 使用仅限 ODS 内使用的单独许可
+- 安全提示：项目方于 ${formatDisplayDate(ADVISORIES, 'zh')} 发布了五条安全公告，其中一条为严重级别。标签版本 v3.0.0 受影响，项目方表示不应部署该版本。
+- **ODS 并不是新的推理引擎，而是围绕现有开源软件的安装与管理层。** 它会检测 GPU、挑选合适的模型、生成访问凭据，并启动已经相互连接的服务。大部分服务运行在 Docker 中。
+- 维护方：[Osmantic](https://osmantic.com)
+- 代码仓库：[github.com/Osmantic/ODS](https://github.com/Osmantic/ODS)，创建于 ${formatDisplayDate(CREATED, 'zh')}
+- 仓库最后更新：${formatDisplayDate(UPDATED, 'zh')}
+- 社区数据（${formatDisplayDate(CHECKED, 'zh')}）：GitHub 星标 ${starsFor('zh')('dreamserver')}、分支 1,173、未关闭的 issue 361 个
+- **五条公告均标注为已在主分支修复，但任何标签版本都不包含这些修复。** 其中严重级别的 [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq) 指出，控制面板的管理 API 可在未登录的情况下经网络或 DNS 重绑定访问。
+- 公布的级别：严重 1 条、高危 2 条、中危 2 条（[公告列表](https://github.com/Osmantic/ODS/security/advisories)）
+- `ods update` 只更新容器镜像，不会应用代码修复
+- 按照[安全政策](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md)，应先备份，再在现有安装上运行新版安装程序
+- 不要通过卸载或 `--force` 来更新：项目方提醒这会删除聊天记录和账户
+- **默认的 Core 安装比功能清单给人的印象要精简：推理、控制面板、聊天界面和本地运维功能。** 其他组件在安装菜单或 Extensions 页面中选择。
+- llama-server、模型路由；可选 vLLM
+- Portal 或 [Open WebUI](/zh/local-llms/open-webui-review)
+- Hermes Agent、[n8n](/zh/power-local-llm/n8n-review)、OpenCode
+- Qdrant、SearXNG、Perplexica
+- Whisper、Kokoro、[ComfyUI](/zh/power-local-llm/comfyui-review)
+- Privacy Shield、Token Spy、Langfuse
+- Portal 支持 Apple Silicon Mac，以及启用 systemd 的 Ubuntu 24.04/26.04 或 Debian 12（含符合条件的 WSL2）。其他主机使用 Open WebUI。云端与混合路由由 [LiteLLM](/zh/power-local-llm/litellm-review) 处理。
+- **一键安装脚本拉取的是主分支，项目方称其未经签名且持续变动。** 请先检查脚本，方法见 [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md)。
+- Linux 或 macOS：运行 `curl -fsSL https://install.osmantic.com/ods.sh | bash`
+- 需要 Docker 和 Compose；macOS 上须先启动 Docker Desktop。
+- Windows：把 README 中的 PowerShell 代码块粘贴到普通窗口
+- 脚本会准备 WSL2、Docker Desktop 和 Ubuntu，需 40 GB 可用磁盘空间。
+- 打开控制面板 `http://localhost:3001`
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- 这是通过终端完成的安装，并非桌面应用。如果模型尚未下载，可以先用引导模型（Qwen3.5 2B，约 1.3 GB）聊天，同时在后台下载大模型；之后服务器会重启，进行中的请求需要重试。
+- **ODS 本身免费，项目方表示无需云账户或订阅。** 云端模型、可选的 Brave Search API 及其他外部服务按各自条款收费。
+- 配备 AMD Strix Halo 的 Linux
+- Apple Silicon（M1+）的 macOS
+- Docker Desktop + WSL2 的 Windows
+- 授权：ODS 自有代码采用 [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)
+- 内置的 Portal 运行时仅可作为 ODS 的一部分使用和修改（含商用），详见[授权说明](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md)
+- 没有合适的 GPU 时，可在源码目录运行 `./install.sh --cloud`，用您的 API 密钥调用云端模型
+- 项目方描述的隐私做法：无遥测；本地推理、聊天和文件留在您的硬件上；网页搜索会发送给搜索服务商；除非设置 `DISABLE_UPDATE_CHECK=true`，ODS 会向 GitHub 检查新版本。
+- **2026 年间，项目名称从“Dream Server”改为“ODS”。** v2.5.2 及以前的发布标题使用旧名，v2.5.3 起使用 ODS。
+- **ODS 搭建一整套应用，[GPUStack](/zh/power-local-llm/gpustack-review) 则专注于在多块 GPU 上提供模型服务。** 请按任务选择，而不是比功能数量。
+- 依据两个项目的官方文档，并非 PromptQuorum 的基准测试。
+- **取决于您需要整套方案中的多少功能，以及愿意承担多少维护工作。**
+- 只需要本地模型：可考虑 [Ollama](/zh/power-local-llm/ollama-review)
+- [GPUStack](/zh/power-local-llm/gpustack-review)
+- [Lemonade](/zh/power-local-llm/lemonade-review)
+- [Docker Model Runner](/zh/power-local-llm/docker-model-runner-review)
+- [goose](/zh/power-local-llm/goose-review)
+- 为什么搜索 DreamServer 可能找不到代码？
+- 仓库名为 Osmantic/ODS，请搜索 Osmantic 或 ODS。
+- 单文件 GGUF 可以：复制到模型文件夹，再在控制面板的 Models 中加载。
+- README 称发布的端口默认只绑定本机回环地址，开放到局域网需手动选择。但严重级别公告指出，旧代码即使在 localhost 上也可能受 DNS 重绑定影响。
+- 在聊天界面发送消息；`ods status` 可查看服务和 GPU 状态。
+- https://github.com/Osmantic/ODS/security/advisories
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Apache-2.0 代码与单独的 Portal 运行时许可。
+- [本地AI工具目录](/zh/directory) — 目录中的全部本地AI工具
+- [GPUStack 评测](/zh/power-local-llm/gpustack-review) — 另一种 GPU 模型服务方案
+- [Lemonade 评测](/zh/power-local-llm/lemonade-review) — AMD 支持的本地AI服务器
+- [n8n 评测](/zh/power-local-llm/n8n-review) — ODS 可添加的工作流自动化工具
+- Linux, Apple Silicon, Windows 장비에서 로컬 AI 서버를 직접 운영하려는 사용자
+- DreamServer(ODS) 리뷰: 직접 운영하는 로컬 AI 서버
+- DreamServer(ODS) 리뷰: 로컬 AI 서버 직접 운영
+- /images/dreamserver-review-hero-ko.webp
+- DreamServer는 ODS의 이전 이름으로, 오픈소스 AI 서비스를 직접 운영하는 서버로 묶어 주는 설치 프로그램입니다.
+- DreamServer는 이제 Osmantic의 ODS입니다. 기본 설치 구성과 선택 기능, 공개된 보안 권고, 라이선스, 어떤 사용자에게 맞는지 공식 자료를 바탕으로 정리했습니다.
+- Osmantic Deployment System
+- **DreamServer는 현재 ODS(Osmantic Deployment System)라는 이름이며, 사용자의 하드웨어에 로컬 AI 서버를 구축하는 Osmantic의 무료 설치 프로그램입니다.** 현재 설치 원본이 서명되지 않은 개발 브랜치이므로, 연결된 구성을 원하고 직접 업데이트를 관리할 수 있는 분께 적합합니다.
+- ODS라는 이름으로 이어지고 있습니다. 저장소는 github.com/Osmantic/ODS이며 개발이 계속되고 있습니다.
+- 기본 설치: 로컬 추론, 대시보드, 채팅 화면
+- 음성, 에이전트, RAG, 이미지 생성은 선택 구성입니다
+- 소스 버전 v3.0.0, 저장소 최종 업데이트 ${formatDisplayDate(UPDATED, 'ko')}
+- DreamServer는 ODS의 이전 이름으로, 오픈소스 AI 서비스를 직접 운영하는 서버로 묶어 주는 설치 프로그램입니다.
+- 모델 서버와 채팅 화면, 도구를 손으로 연결하는 대신 스크립트를 한 번 실행하고 추가 기능은 대시보드에서 켭니다.
+- 현재 이름은 ODS이며, 이전 릴리스 제목에는 \"Dream Server\"가 쓰였습니다
+- 자체 코드는 Apache-2.0이지만, 포함된 도우미 Portal은 ODS 안에서만 쓰는 별도 라이선스입니다
+- 프로젝트에 따르면 무료이며 계정이나 구독이 필요 없습니다
+- 설치하기 전이나 이미 사용 중이라면 보안 안내를 먼저 확인하십시오
+- 보안: 프로젝트는 ${formatDisplayDate(ADVISORIES, 'ko')}에 권고 5건을 공개했으며 그중 1건은 치명적(Critical) 등급입니다. 태그 릴리스 v3.0.0이 영향을 받으며, 프로젝트는 이 버전을 배포하지 말라고 안내합니다.
+- **ODS는 새로운 추론 엔진이 아니라 기존 오픈소스 소프트웨어를 묶는 설치·관리 계층입니다.** GPU를 감지해 맞는 모델을 고르고, 인증 정보를 생성하며, 서로 연결된 서비스를 시작합니다. 대부분의 서비스는 Docker에서 실행됩니다.
+- 관리 주체: [Osmantic](https://osmantic.com)
+- 저장소: [github.com/Osmantic/ODS](https://github.com/Osmantic/ODS), ${formatDisplayDate(CREATED, 'ko')} 생성
+- 검토한 버전: v3.0.0(main 브랜치의 소스 버전)
+- 저장소 최종 업데이트: ${formatDisplayDate(UPDATED, 'ko')}
+- ${formatDisplayDate(CHECKED, 'ko')} 기준 커뮤니티: GitHub 스타 ${starsFor('ko')('dreamserver')}개, 포크 1,173개, 미해결 이슈 361건
+- **권고 5건은 모두 main 브랜치에서 수정된 것으로 표시되지만, 어떤 태그 릴리스에도 반영되어 있지 않습니다.** 치명적 등급의 [GHSA-vqpg-pvjj-4cmq](https://github.com/Osmantic/ODS/security/advisories/GHSA-vqpg-pvjj-4cmq)는 대시보드 관리 API에 네트워크와 DNS 리바인딩을 통해 로그인 없이 접근할 수 있던 문제를 설명합니다.
+- 공개된 등급: 치명적 1건, 높음 2건, 중간 2건([권고 목록](https://github.com/Osmantic/ODS/security/advisories))
+- `ods update`는 컨테이너 이미지만 갱신하며 코드 수정은 적용하지 않습니다
+- [보안 정책](https://github.com/Osmantic/ODS/blob/main/ods/SECURITY.md)은 백업 후 새 설치 프로그램을 기존 설치 위에 실행하라고 안내합니다
+- 업데이트하려고 삭제하거나 `--force`를 쓰지 마십시오. 대화 기록과 계정이 삭제된다고 경고합니다
+- 프로젝트에 따르면 버전 간 제자리 업그레이드는 아직 릴리스 검증을 거치지 않았습니다
+- **기본 Core 설치는 기능 목록에서 받는 인상보다 작으며, 추론, 대시보드, 채팅 화면, 로컬 운영 기능으로 구성됩니다.** 나머지는 설치 메뉴나 Extensions 페이지에서 선택합니다.
+- llama-server, 모델 라우터, 대안으로 vLLM
+- Portal 또는 [Open WebUI](/ko/local-llms/open-webui-review)
+- Hermes Agent, [n8n](/ko/power-local-llm/n8n-review), OpenCode
+- Qdrant, SearXNG, Perplexica
+- Whisper, Kokoro, [ComfyUI](/ko/power-local-llm/comfyui-review)
+- Privacy Shield, Token Spy, Langfuse
+- Portal은 Apple Silicon Mac과 systemd를 쓰는 Ubuntu 24.04/26.04 또는 Debian 12(조건을 갖춘 WSL2 포함)에서 실행됩니다. 그 밖의 환경에서는 Open WebUI를 사용합니다. 클라우드와 하이브리드 라우팅은 [LiteLLM](/ko/power-local-llm/litellm-review)이 담당합니다.
+- **한 줄 설치 명령은 main 브랜치를 가져오며, 프로젝트는 이를 서명되지 않고 계속 바뀌는 코드라고 설명합니다.** 먼저 스크립트를 확인하십시오. 방법은 [Installer Trust](https://github.com/Osmantic/ODS/blob/main/ods/docs/INSTALLER_TRUST.md)에 있습니다.
+- 공개된 문제를 알고 설치 대상을 결정할 수 있습니다.
+- Linux 또는 macOS: `curl -fsSL https://install.osmantic.com/ods.sh | bash`를 실행합니다
+- Docker와 Compose가 필요하며 macOS에서는 Docker Desktop이 실행 중이어야 합니다.
+- Windows: README의 PowerShell 블록을 일반 창에 붙여 넣습니다
+- WSL2, Docker Desktop, Ubuntu를 준비하며 여유 공간 40 GB가 필요합니다.
+- `http://localhost:3001`에서 대시보드를 엽니다
+- 선택 서비스를 추가하고 모델을 바꿀 수 있습니다.
+- 대시보드가 열린다고 모델이 응답한다는 뜻은 아니라고 프로젝트는 안내합니다.
+- [osmantic.com](https://osmantic.com)
+- [macOS Quickstart](https://github.com/Osmantic/ODS/blob/main/ods/docs/MACOS-QUICKSTART.md)
+- 데스크톱 앱이 아니라 터미널에서 설치합니다. 모델을 아직 받아야 하는 경우, 부트스트랩 모델(Qwen3.5 2B, 약 1.3 GB)로 대화하면서 큰 모델을 내려받습니다. 이후 서버가 다시 시작되므로 처리 중이던 요청은 다시 보내야 합니다.
+- **ODS 자체는 무료이며, 프로젝트는 클라우드 계정이나 구독이 필요 없다고 밝힙니다.** 클라우드 모델, 선택 사항인 Brave Search API, 기타 외부 서비스는 각자의 약관에 따라 요금이 부과됩니다.
+- Apple Silicon(M1 이상) macOS
+- Docker Desktop + WSL2의 Windows
+- 라이선스: ODS 자체 코드는 [Apache-2.0](https://github.com/Osmantic/ODS/blob/main/LICENSE)입니다
+- 포함된 Portal 런타임은 상업적 이용을 포함해 사용·수정할 수 있으나 ODS의 일부로만 가능합니다([라이선스 안내](https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md))
+- 포함된 서비스와 모델 가중치는 각자의 라이선스를 따릅니다
+- 적합한 GPU가 없으면 소스 체크아웃에서 `./install.sh --cloud`를 실행해 본인의 API 키로 클라우드 모델을 사용합니다
+- 프로젝트가 설명하는 개인정보 처리: 텔레메트리가 없고, 로컬 추론과 대화, 파일은 사용자 장비에 남습니다. 웹 검색은 검색 제공업체로 전달됩니다. `DISABLE_UPDATE_CHECK=true`를 설정하지 않으면 GitHub에서 새 릴리스를 확인합니다.
+- **2026년 동안 프로젝트 이름이 \"Dream Server\"에서 \"ODS\"로 바뀌었습니다.** v2.5.2까지의 릴리스 제목은 이전 이름을, v2.5.3부터는 ODS를 사용합니다.
+- **ODS는 애플리케이션 전체를 구성하고, [GPUStack](/ko/power-local-llm/gpustack-review)은 여러 GPU에서 모델을 서비스하는 데 집중합니다.** 기능 수가 아니라 작업에 맞춰 선택하십시오.
+- 각 프로젝트의 문서를 바탕으로 했으며 PromptQuorum의 벤치마크가 아닙니다.
+- **필요한 구성 범위와 감당할 수 있는 유지 관리 수준에 따라 결정하십시오.**
+- 채팅, 검색, 자동화, 이미지를 장비 한 대에서 쓰고 싶은 경우
+- 권고를 확인하고 설치 프로그램을 다시 실행해 업데이트할 수 있는 경우
+- 로컬 모델만 필요하다면 [Ollama](/ko/power-local-llm/ollama-review)를 살펴보십시오
+- 운영 환경에 서명·검증된 릴리스가 필요한 경우
+- **다음 도구들은 같은 작업의 일부를 담당합니다.**
+- [GPUStack](/ko/power-local-llm/gpustack-review)
+- [Lemonade](/ko/power-local-llm/lemonade-review)
+- [Docker Model Runner](/ko/power-local-llm/docker-model-runner-review)
+- [goose](/ko/power-local-llm/goose-review)
+- 아닙니다. 이름이 바뀌었고 이후에도 저장소는 업데이트되었습니다.
+- DreamServer로 검색하면 코드가 안 나올 수 있는 이유는 무엇입니까?
+- 저장소 이름이 Osmantic/ODS이므로 Osmantic이나 ODS로 검색하십시오.
+- 단일 파일 GGUF는 가능합니다. 모델 폴더에 복사한 뒤 대시보드의 Models에서 불러옵니다.
+- 기본 상태에서 네트워크로 접속할 수 있습니까?
+- README에 따르면 공개 포트는 기본적으로 루프백에만 바인딩되며 LAN 공개는 선택 사항입니다. 다만 치명적 권고는 이전 코드에서는 localhost에서도 DNS 리바인딩 영향이 있다고 설명합니다.
+- 채팅에서 메시지를 보내 보십시오. `ods status`로 서비스와 GPU 상태도 볼 수 있습니다.
+- 기능, 지원 환경, 설치 명령, 개인정보 설명.
+- https://github.com/Osmantic/ODS/security/advisories
+- https://github.com/Osmantic/ODS/blob/main/ods/LICENSING.md
+- Apache-2.0 코드와 Portal 런타임의 별도 라이선스.
+- [로컬 AI 디렉터리](/ko/directory) — 디렉터리의 전체 로컬 AI 도구
+- [GPUStack 리뷰](/ko/power-local-llm/gpustack-review) — GPU로 모델을 서비스하는 다른 선택지
+- [Lemonade 리뷰](/ko/power-local-llm/lemonade-review) — AMD가 지원하는 로컬 AI 서버
+- [n8n 리뷰](/ko/power-local-llm/n8n-review) — ODS에 추가할 수 있는 워크플로 자동화
