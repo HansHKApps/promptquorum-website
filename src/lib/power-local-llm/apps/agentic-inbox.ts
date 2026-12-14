@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // runs entirely on Cloudflare Workers/Durable Objects, no local inference hardware involved, verified 2026-09-18
-  stars: 7787, // github.com/cloudflare/agentic-inbox, verified via GitHub API 2026-09-18
+  stars: 9007, // github.com/cloudflare/agentic-inbox, verified via GitHub API 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['agent'],
@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   mcpSupport: true, // README documents an MCP server at /mcp for external AI tools to operate on a mailbox — verified 2026-09-18
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { toolUse: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-04-23', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-04-23', // GitHub API (latest release or push, whichever is newer), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/cloudflare/agentic-inbox',
 }

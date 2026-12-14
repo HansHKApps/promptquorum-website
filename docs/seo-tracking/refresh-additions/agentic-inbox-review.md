@@ -1,0 +1,630 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- Agentic Inbox on GitHub: Cloudflare Email Agent (2026)
+- Agentic Inbox ([github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)) is Cloudflare's free, open-source (Apache 2.0) email client that you deploy onto your own Cloudflare account. It pairs send, receive, threading and search with a built-in AI agent that drafts replies, 
+- Agentic Inbox is Cloudflare\'s email client on GitHub. No updates since April 2026, and its default AI model line is retired. Setup, costs and limits.
+- **Agentic Inbox is Cloudflare\'s free, open-source (Apache 2.0) email client with an AI agent, deployed to your own Cloudflare account; it has had no update since April 23, 2026, and the agent\'s hardcoded model has been retired along its upgrade path, so expect to change one line of code.** The AI 
+- Agentic Inbox is a free, open-source (Apache 2.0) email client with an AI agent that you deploy to your own Cloudflare account. The software has no license fee. For normal sending you need the Workers Paid plan, which has a minimum charge of $5 per month per account, plus any usage above the include
+- Built-in AI agent: nine tools to read, search, draft and sort mail; it cannot send, and its hardcoded Workers AI model has been retired
+- MCP server at `/mcp` with 13 tools, including sending and deleting, and no per-mailbox authorization; Cloudflare Access is the only access boundary
+- ${st.en('agentic-inbox')} GitHub stars; created April 2026; no update since April 23, 2026
+- Does the AI Agent Still Work?
+- Sending and Prompt Injection
+- The code calls `@cf/moonshotai/kimi-k2.5` on Cloudflare Workers AI, a cloud model. Cloudflare aliased it to Kimi K2.6 and retired K2.6 on November 20, 2026
+- ${st.en('agentic-inbox')} GitHub stars and about 1,200 forks
+- Maintenance warning: no update since April 23, 2026 (latest commit on the main branch: April 17, 2026). The project may be unmaintained, and, according to Cloudflare’s changelog, the AI model it leads to has been retired. Check the repository before relying on it.
+- Scale: ${st.en('agentic-inbox')} GitHub stars, about 1,200 forks, 29 open issues and 39 open pull requests
+- The last push recorded by GitHub was April 23, 2026, and the latest commit on the main branch is dated April 17, 2026
+- November 20, 2026: Cloudflare retired Kimi K2.6, the model that requests for the hardcoded Kimi K2.5 had been aliased to
+- **Built-in AI agent**: a side panel with nine email tools for listing, reading, searching, drafting, marking read, moving and discarding drafts, built with the Cloudflare Agents SDK (`AIChatAgent`) and AI SDK v6. It has no send tool
+- **MCP server at `/mcp`**: 13 tools for external AI clients (the README names Claude Code and Cursor), including `send_reply`, `send_email` and `delete_email`, with a `mailboxId` parameter to choose the mailbox
+- Does the Built-In AI Agent Still Work?
+- **Expect it to fail until you change the model ID.** The source code hardcodes `@cf/moonshotai/kimi-k2.5` in two places and has not changed since April 2026, while Cloudflare\'s model catalog has. PromptQuorum has not deployed the app to confirm the behavior.
+- May 30, 2026: Cloudflare [aliased requests for Kimi K2.5 to Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- July 28, 2026: Kimi K2.6 [became a Workers Paid model](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)
+- November 20, 2026: Cloudflare [retired Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/); requests to a retired model return `410 Gone`
+- An [open issue from October 2026](https://github.com/cloudflare/agentic-inbox/issues/77) reports the assistant not answering prompts
+- Workaround (untested by PromptQuorum): replace the ID in `workers/agent/index.ts` with a current tool-calling model such as `@cf/google/gemma-4-26b-a4b-it`, one of Cloudflare\'s suggested replacements, then redeploy
+- In the source code, receiving, storing and searching mail does not depend on this model.
+- Can the AI Agent Send Email or Be Tricked by One?
+- **The built-in agent only writes drafts, but a connected MCP client can send and delete mail.** Both facts come from the source code.
+- The built-in agent has no send tool; you review and send drafts in the web interface
+- The MCP send tools ask the client to get confirmation first; that is an instruction to the AI client, not a technical block
+- Before auto-drafting, incoming mail is scanned for prompt injection by Llama 3.1 8B; if the scan flags the mail or fails, no draft is created
+- A second model, Llama 4 Scout, proofreads drafts to remove leftover agent commentary
+- Outside local development the app refuses to run unless Cloudflare Access is configured
+- A scanner lowers the risk of prompt injection but does not remove it. Read every draft, and require manual approval for send and delete tools in your MCP client.
+- Start the one-click deploy from the repository page and name your mail domain; Cloudflare then provisions R2, Durable Objects and Workers AI. Then configure Cloudflare Access and Email Routing per the README\'s "After deploying" steps, create a mailbox, and replace the retired model ID if you want t
+- As designed, and only with a working model ID: Once a mailbox is set up, the built-in Email Agent automatically reads new inbound messages and generates a draft reply in the side panel. You review the draft, edit it if needed, and explicitly confirm before it sends — the agent does not send email on
+- Point an MCP client such as Claude Code or Cursor at the deployment\'s `/mcp` endpoint with a `mailboxId`. It can read, search, draft, send and delete in that mailbox, subject to the same account-wide Access policy. Keep manual approval on for send and delete.
+- Workers Paid has a minimum charge of $5 per month per account. On the Free plan you can only send to verified destination addresses; Paid includes 3,000 outbound emails a month, then $0.35 per 1,000. Incoming mail through Email Routing is unlimited on both plans
+- Workers AI includes 10,000 Neurons a day free, then $0.011 per 1,000 Neurons on Workers Paid, and some models require Workers Paid. R2 includes 10 GB-month of free storage. Total monthly cost depends on your mail and agent volume
+- Agentic Inbox fits developers who already use Cloudflare, want email specifically, and can maintain the code themselves: the project has had no update since April 23, 2026, and may be unmaintained.
+- Need a maintained project: there are no tagged releases and no update since April 23, 2026
+- The built-in agent only saves drafts and you send them yourself. An external client connected over MCP has `send_email` and `send_reply` tools, so the confirmation there depends on how that client is configured.
+- The software is free and open source. Running it costs whatever Cloudflare charges: normal sending needs Workers Paid, with a minimum of $5 per month per account, plus usage above the included allowances.
+- Yes. It exposes an MCP server at `/mcp` with 13 tools, including reading, searching, drafting, sending and deleting. Clients such as Claude Code or Cursor pick a mailbox with `mailboxId`, under one account-wide Cloudflare Access policy.
+- Cloudflare, Inc. published Agentic Inbox alongside its "Email for Agents" blog post. The repository has had no update since April 23, 2026.
+- The built-in agent does not: it has no send tool and only saves drafts. MCP clients connected to the server do have send tools.
+- Is Agentic Inbox still maintained?
+- Possibly not. The last push was April 23, 2026, and there are no releases. The repository had 39 open pull requests when checked, so check it before relying on the project.
+- Why does the Agentic Inbox AI assistant not respond?
+- A likely cause is the model: the code calls Kimi K2.5, which Cloudflare aliased to Kimi K2.6 and then retired on November 20, 2026. Change the model ID in `workers/agent/index.ts` and redeploy. PromptQuorum has not tested this fix.
+- Where is Agentic Inbox on GitHub?
+- The original repository is [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox). Other accounts host forks and copies with the same name, so check the owner before deploying.
+- Cloudflare's source repository, Apache 2.0 licensed, with ${st.en('agentic-inbox')} stars.
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- Agentic Inbox agent source code
+- The hardcoded model ID and the agent tool list.
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Cloudflare changelog, May 2026
+- Kimi K2.5 requests aliased to Kimi K2.6.
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- Cloudflare changelog, July 2026
+- Models that require the Workers Paid plan.
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- Cloudflare changelog, November 2026
+- Model retirements, including Kimi K2.6.
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Cloudflare Email Service pricing
+- Sending limits and prices per plan.
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- Cloudflare Workers AI pricing
+- Free daily allocation and price per 1,000 Neurons.
+- https://developers.cloudflare.com/workers/platform/pricing/
+- Cloudflare Workers pricing
+- Minimum charge of the Workers Paid plan.
+- Agentic Inbox auf GitHub: Cloudflares E-Mail-Agent 2026
+- Agentic Inbox ([github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)) ist Cloudflares kostenloser, quelloffener (Apache 2.0) E-Mail-Client, den Sie in Ihrem eigenen Cloudflare-Konto bereitstellen. Er verbindet Senden, Empfangen, Threads und Suche mit einem eingebauten KI
+- Agentic Inbox ist Cloudflares E-Mail-Client auf GitHub. Seit April 2026 ohne Update, die Standard-KI-Modellreihe ist abgeschaltet. Setup und Kosten.
+- **Agentic Inbox ist Cloudflares kostenloser, quelloffener (Apache 2.0) E-Mail-Client mit KI-Agent für Ihr eigenes Cloudflare-Konto; seit dem 23. April 2026 gab es kein Update, und der fest eingetragene Modellpfad des Agenten ist abgeschaltet, rechnen Sie also mit einer Code-Änderung.** Die KI läuft 
+- Agentic Inbox ist ein kostenloser, quelloffener (Apache 2.0) E-Mail-Client mit KI-Agent, den Sie in Ihrem eigenen Cloudflare-Konto bereitstellen. Die Software kostet keine Lizenzgebühr. Für normalen Versand brauchen Sie den Tarif Workers Paid mit mindestens 5 USD pro Monat und Konto, dazu Verbrauch 
+- Eingebauter KI-Agent mit 9 E-Mail-Tools zum Lesen, Suchen, Entwerfen und Ordnen; er kann nicht senden, und sein fest eingetragenes Workers-AI-Modell ist abgeschaltet
+- MCP-Server unter `/mcp` mit 13 Tools, darunter Senden und Löschen, ohne Berechtigungen je Postfach; Cloudflare Access ist die einzige Zugriffsgrenze
+- ${st.de('agentic-inbox')} GitHub-Sterne; erstellt im April 2026; kein Update seit dem 23. April 2026
+- Funktioniert der KI-Agent noch?
+- Senden und Prompt Injection
+- Der Code ruft `@cf/moonshotai/kimi-k2.5` auf Cloudflare Workers AI auf, ein Cloud-Modell. Cloudflare hat es auf Kimi K2.6 umgeleitet und K2.6 am 20. November 2026 abgeschaltet
+- ${st.de('agentic-inbox')} GitHub-Sterne und rund 1.200 Forks
+- Wartungswarnung: seit dem 23. April 2026 kein Update (letzter Commit im main-Branch: 17. April 2026). Das Projekt wird möglicherweise nicht mehr gepflegt, und laut Cloudflare-Changelog ist das angesteuerte KI-Modell abgeschaltet. Prüfen Sie das Repository, bevor Sie sich darauf verlassen.
+- Umfang: ${st.de('agentic-inbox')} GitHub-Sterne, rund 1.200 Forks, 29 offene Issues und 39 offene Pull Requests
+- Der letzte von GitHub erfasste Push war am 23. April 2026, der letzte Commit im main-Branch stammt vom 17. April 2026
+- 20. November 2026: Cloudflare schaltet Kimi K2.6 ab, das Modell, auf das Anfragen an das fest eingetragene Kimi K2.5 umgeleitet wurden
+- **Eingebauter KI-Agent**: ein Seitenpanel mit neun E-Mail-Tools zum Auflisten, Lesen, Suchen, Entwerfen, als gelesen Markieren, Verschieben und Verwerfen von Entwürfen, gebaut mit dem Cloudflare Agents SDK (`AIChatAgent`) und AI SDK v6. Ein Sende-Tool hat er nicht
+- **MCP-Server unter `/mcp`**: 13 Tools für externe KI-Clients (das README nennt Claude Code und Cursor), darunter `send_reply`, `send_email` und `delete_email`; der Parameter `mailboxId` wählt das Postfach
+- Funktioniert der eingebaute KI-Agent noch?
+- **Rechnen Sie damit, dass er ausfällt, bis Sie die Modell-ID ändern.** Der Quellcode trägt `@cf/moonshotai/kimi-k2.5` an zwei Stellen fest ein und wurde seit April 2026 nicht geändert, Cloudflares Modellkatalog dagegen schon. PromptQuorum hat die App nicht bereitgestellt, um das Verhalten zu bestäti
+- 30. Mai 2026: Cloudflare [leitet Anfragen an Kimi K2.5 auf Kimi K2.6 um](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 28. Juli 2026: Kimi K2.6 [erfordert Workers Paid](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)
+- 20. November 2026: Cloudflare [schaltet Kimi K2.6 ab](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/); Anfragen an abgeschaltete Modelle liefern `410 Gone`
+- Ein [offenes Issue vom Oktober 2026](https://github.com/cloudflare/agentic-inbox/issues/77) berichtet, dass der Assistent nicht auf Eingaben antwortet
+- Abhilfe (von PromptQuorum nicht getestet): die ID in `workers/agent/index.ts` durch ein aktuelles Modell mit Tool Calling ersetzen, etwa `@cf/google/gemma-4-26b-a4b-it`, einen der von Cloudflare vorgeschlagenen Nachfolger, und neu bereitstellen
+- Laut Quellcode hängen Empfang, Speicherung und Suche der E-Mails nicht von diesem Modell ab.
+- Kann der KI-Agent E-Mails senden oder durch eine manipuliert werden?
+- **Der eingebaute Agent schreibt nur Entwürfe, ein verbundener MCP-Client kann aber E-Mails senden und löschen.** Beides ergibt sich aus dem Quellcode.
+- Der eingebaute Agent hat kein Sende-Tool; Entwürfe prüfen und senden Sie in der Weboberfläche
+- Die MCP-Sende-Tools bitten den Client, vorher eine Bestätigung einzuholen; das ist eine Anweisung an den KI-Client, keine technische Sperre
+- Vor dem automatischen Entwurf prüft Llama 3.1 8B eingehende Mails auf Prompt Injection; schlägt die Prüfung an oder scheitert sie, entsteht kein Entwurf
+- Ein zweites Modell, Llama 4 Scout, liest Entwürfe Korrektur und entfernt übrig gebliebene Agentenkommentare
+- Außerhalb der lokalen Entwicklung startet die App nur mit konfiguriertem Cloudflare Access
+- Ein Scanner senkt das Risiko von Prompt Injection, beseitigt es aber nicht. Lesen Sie jeden Entwurf und verlangen Sie in Ihrem MCP-Client eine manuelle Freigabe für Senden und Löschen.
+- Klicken Sie im README auf „Deploy to Cloudflare“, geben Sie die Empfangsdomain an und lassen Sie Cloudflare R2, Durable Objects und Workers AI einrichten. Konfigurieren Sie danach Cloudflare Access und Email Routing nach den Schritten „After deploying“, legen Sie ein Postfach an und ersetzen Sie die
+- Wie vorgesehen und nur mit funktionierender Modell-ID: Sobald ein Postfach eingerichtet ist, liest der eingebaute Email Agent automatisch neue eingehende Nachrichten und generiert im Seitenpanel einen Antwortentwurf. Sie prüfen den Entwurf, bearbeiten ihn bei Bedarf und bestätigen ausdrücklich, bevo
+- Richten Sie einen MCP-Client wie Claude Code oder Cursor mit einer `mailboxId` auf den Endpunkt `/mcp`. Er kann in diesem Postfach lesen, suchen, entwerfen, senden und löschen, unter derselben kontoweiten Access-Richtlinie. Lassen Sie die manuelle Freigabe für Senden und Löschen aktiv.
+- Workers Paid kostet mindestens 5 USD pro Monat und Konto. Im Free-Tarif können Sie nur an verifizierte Zieladressen senden; Paid enthält 3.000 ausgehende E-Mails pro Monat, danach 0,35 USD je 1.000. Eingehende Mail über Email Routing ist in beiden Tarifen unbegrenzt
+- Workers AI enthält täglich 10.000 Neurons kostenlos, danach 0,011 USD je 1.000 Neurons im Tarif Workers Paid; manche Modelle setzen Workers Paid voraus. R2 enthält 10 GB-Monat Speicher kostenlos. Die Gesamtkosten hängen von Mail- und Agentenvolumen ab
+- Agentic Inbox passt zu Entwicklern, die bereits Cloudflare nutzen, gezielt E-Mail brauchen und den Code selbst pflegen können: Das Projekt hat seit dem 23. April 2026 kein Update erhalten und wird möglicherweise nicht mehr gepflegt.
+- ein gepflegtes Projekt benötigen: keine getaggten Releases und kein Update seit dem 23. April 2026
+- Der eingebaute Agent speichert nur Entwürfe, Sie senden selbst. Ein externer Client über MCP hat die Tools `send_email` und `send_reply`, die Bestätigung hängt dort von dessen Konfiguration ab.
+- Die Software ist kostenlos und quelloffen. Der Betrieb kostet, was Cloudflare berechnet: Normaler Versand braucht Workers Paid mit mindestens 5 USD pro Monat und Konto, dazu Verbrauch oberhalb der Freikontingente.
+- Ja. Unter `/mcp` läuft ein MCP-Server mit 13 Tools, darunter Lesen, Suchen, Entwerfen, Senden und Löschen. Clients wie Claude Code oder Cursor wählen das Postfach per `mailboxId`, unter einer kontoweiten Cloudflare-Access-Richtlinie.
+- Cloudflare, Inc. hat Agentic Inbox zusammen mit dem Blogbeitrag „Email for Agents“ veröffentlicht. Das Repository hat seit dem 23. April 2026 kein Update erhalten.
+- Der eingebaute Agent nicht: Er hat kein Sende-Tool und speichert nur Entwürfe. Per MCP verbundene Clients haben Sende-Tools.
+- Wird Agentic Inbox noch gepflegt?
+- Möglicherweise nicht. Der letzte Push war am 23. April 2026, Releases gibt es keine. Bei der Prüfung waren 39 Pull Requests offen; prüfen Sie das Repository, bevor Sie sich darauf verlassen.
+- Warum antwortet der KI-Assistent von Agentic Inbox nicht?
+- Eine wahrscheinliche Ursache ist das Modell: Der Code ruft Kimi K2.5 auf, das Cloudflare auf Kimi K2.6 umgeleitet und am 20. November 2026 abgeschaltet hat. Ändern Sie die Modell-ID in `workers/agent/index.ts` und stellen Sie neu bereit. PromptQuorum hat diese Abhilfe nicht getestet.
+- Wo liegt Agentic Inbox auf GitHub?
+- Das Original-Repository ist [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox). Andere Konten führen Forks und Kopien mit gleichem Namen, prüfen Sie daher den Eigentümer vor der Bereitstellung.
+- Cloudflares Quellcode-Repository unter Apache 2.0 mit ${st.de('agentic-inbox')} Sternen.
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- Quellcode des Agenten von Agentic Inbox
+- Die fest eingetragene Modell-ID und die Tool-Liste des Agenten.
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Cloudflare-Changelog, Mai 2026
+- Umleitung von Kimi K2.5 auf Kimi K2.6.
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- Cloudflare-Changelog, Juli 2026
+- Modelle, die Workers Paid voraussetzen.
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- Cloudflare-Changelog, November 2026
+- Abgeschaltete Modelle, darunter Kimi K2.6.
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Preise für Cloudflare Email Service
+- Versandlimits und Preise je Tarif.
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- Preise für Cloudflare Workers AI
+- Tägliches Freikontingent und Preis je 1.000 Neurons.
+- https://developers.cloudflare.com/workers/platform/pricing/
+- Preise für Cloudflare Workers
+- Mindestbetrag des Tarifs Workers Paid.
+- Agentic Inbox sur GitHub : l’agent e-mail de Cloudflare
+- Agentic Inbox ([github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)) est le client de messagerie gratuit et open source (Apache 2.0) de Cloudflare, que vous déployez sur votre propre compte Cloudflare. Il associe envoi, réception, fils de discussion et recherche à un ag
+- Agentic Inbox, le client e-mail de Cloudflare sur GitHub : aucune mise à jour depuis avril 2026, modèle IA par défaut retiré. Installation et coûts.
+- **Agentic Inbox est le client de messagerie gratuit et open source (Apache 2.0) de Cloudflare avec agent IA, à déployer sur votre compte ; il n’a reçu aucune mise à jour depuis le 23 avril 2026 et le modèle inscrit dans le code a été retiré au terme de sa redirection : prévoyez une modification du c
+- Agentic Inbox est un client de messagerie gratuit et open source (Apache 2.0) avec agent IA, déployé sur votre compte Cloudflare. Le logiciel n’a aucun frais de licence. Pour un envoi normal, il faut l’offre Workers Paid, à partir de 5 $ par mois et par compte, plus l’usage au-delà des quotas inclus
+- Agent IA intégré avec 9 outils e-mail pour lire, chercher, rédiger et classer ; il ne peut pas envoyer, et son modèle Workers AI inscrit dans le code a été retiré
+- Serveur MCP sur `/mcp` avec 13 outils, dont l’envoi et la suppression, sans autorisation par boîte ; Cloudflare Access est la seule barrière d’accès
+- ${st.fr('agentic-inbox')} étoiles GitHub ; créé en avril 2026 ; aucune mise à jour depuis le 23 avril 2026
+- L’agent IA fonctionne-t-il encore ?
+- Envoi et injection de prompt
+- Le code appelle `@cf/moonshotai/kimi-k2.5` sur Cloudflare Workers AI, un modèle cloud. Cloudflare l’a redirigé vers Kimi K2.6, puis a retiré K2.6 le 20 novembre 2026
+- ${st.fr('agentic-inbox')} étoiles GitHub et environ 1 200 forks
+- Alerte de maintenance : aucune mise à jour depuis le 23 avril 2026 (dernier commit sur la branche main : 17 avril 2026). Le projet n’est peut-être plus maintenu et, selon Cloudflare, le modèle d’IA auquel il aboutit a été retiré. Vérifiez le dépôt avant de vous y fier.
+- Ampleur : ${st.fr('agentic-inbox')} étoiles GitHub, environ 1 200 forks, 29 issues ouvertes et 39 pull requests ouvertes
+- Le dernier push enregistré par GitHub date du 23 avril 2026 et le dernier commit de la branche main du 17 avril 2026
+- 20 novembre 2026 : Cloudflare retire Kimi K2.6, le modèle vers lequel étaient redirigées les requêtes destinées à Kimi K2.5
+- **Agent IA intégré** : un panneau latéral avec neuf outils pour lister, lire, chercher, rédiger, marquer comme lu, déplacer et supprimer des brouillons, construit avec le Cloudflare Agents SDK (`AIChatAgent`) et AI SDK v6. Il n’a pas d’outil d’envoi
+- **Serveur MCP sur `/mcp`** : 13 outils pour des clients IA externes (le README cite Claude Code et Cursor), dont `send_reply`, `send_email` et `delete_email` ; le paramètre `mailboxId` choisit la boîte
+- L’agent IA intégré fonctionne-t-il encore ?
+- **Attendez-vous à un échec tant que vous n’avez pas changé l’identifiant du modèle.** Le code inscrit `@cf/moonshotai/kimi-k2.5` à deux endroits et n’a pas changé depuis avril 2026, contrairement au catalogue de Cloudflare. PromptQuorum n’a pas déployé l’application pour confirmer ce comportement.
+- 30 mai 2026 : Cloudflare [redirige les requêtes Kimi K2.5 vers Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 28 juillet 2026 : Kimi K2.6 [exige Workers Paid](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)
+- 20 novembre 2026 : Cloudflare [retire Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/) ; un modèle retiré répond `410 Gone`
+- Une [issue ouverte en octobre 2026](https://github.com/cloudflare/agentic-inbox/issues/77) signale que l’assistant ne répond pas
+- Contournement (non testé par PromptQuorum) : remplacer l’identifiant dans `workers/agent/index.ts` par un modèle actuel avec appel d’outils, comme `@cf/google/gemma-4-26b-a4b-it`, l’un des remplaçants proposés par Cloudflare, puis redéployer
+- D’après le code source, la réception, le stockage et la recherche des e-mails ne dépendent pas de ce modèle.
+- L’agent IA peut-il envoyer des e-mails ou être piégé par un message ?
+- **L’agent intégré ne rédige que des brouillons, mais un client MCP connecté peut envoyer et supprimer des e-mails.** Ces deux points ressortent du code source.
+- L’agent intégré n’a pas d’outil d’envoi ; vous relisez et envoyez les brouillons dans l’interface web
+- Les outils d’envoi MCP demandent au client d’obtenir une confirmation ; c’est une consigne donnée au client IA, pas un blocage technique
+- Avant le brouillon automatique, Llama 3.1 8B analyse le message entrant contre l’injection de prompt ; en cas d’alerte ou d’échec, aucun brouillon n’est créé
+- Un second modèle, Llama 4 Scout, relit les brouillons pour retirer les commentaires de l’agent
+- Hors développement local, l’application refuse de fonctionner sans Cloudflare Access configuré
+- Un filtre réduit le risque d’injection de prompt sans l’éliminer. Relisez chaque brouillon et imposez une validation manuelle pour l’envoi et la suppression dans votre client MCP.
+- Cliquez sur « Deploy to Cloudflare » dans le README, indiquez le domaine de réception et laissez Cloudflare créer R2, Durable Objects et Workers AI. Configurez ensuite Cloudflare Access et Email Routing selon les étapes « After deploying », créez une boîte et remplacez l’identifiant du modèle retiré
+- Tel que prévu, et seulement avec un identifiant de modèle valide : Une fois une boîte mail configurée, l\'Email Agent intégré lit automatiquement les nouveaux messages entrants et génère un brouillon de réponse dans le panneau latéral. Vous relisez le brouillon, le modifiez si nécessaire, et confirm
+- Pointez un client MCP comme Claude Code ou Cursor sur le point d’accès `/mcp` avec un `mailboxId`. Il peut lire, chercher, rédiger, envoyer et supprimer dans cette boîte, sous la même règle Access à l’échelle du compte. Gardez la validation manuelle pour l’envoi et la suppression.
+- Workers Paid coûte au minimum 5 $ par mois et par compte. Avec l’offre gratuite, l’envoi n’est possible que vers des adresses vérifiées ; Paid inclut 3 000 e-mails sortants par mois, puis 0,35 $ les 1 000. La réception via Email Routing est illimitée dans les deux offres
+- Workers AI inclut 10 000 Neurons gratuits par jour, puis 0,011 $ les 1 000 Neurons avec Workers Paid ; certains modèles exigent cette offre. R2 inclut 10 Go-mois de stockage gratuit. Le coût total dépend du volume d’e-mails et d’usage de l’agent
+- Agentic Inbox convient aux développeurs qui utilisent déjà Cloudflare, visent l’e-mail et peuvent maintenir le code eux-mêmes : le projet n’a reçu aucune mise à jour depuis le 23 avril 2026 et n’est peut-être plus maintenu.
+- Avez besoin d’un projet maintenu : aucune version taguée et aucune mise à jour depuis le 23 avril 2026
+- L’agent intégré enregistre seulement des brouillons et vous les envoyez vous-même. Un client externe connecté en MCP dispose de `send_email` et `send_reply` : la confirmation dépend alors de sa configuration.
+- Le logiciel est gratuit et open source. Son exploitation coûte ce que Cloudflare facture : un envoi normal exige Workers Paid, à partir de 5 $ par mois et par compte, plus l’usage au-delà des quotas inclus.
+- Oui. Un serveur MCP sur `/mcp` propose 13 outils, dont lecture, recherche, rédaction, envoi et suppression. Des clients comme Claude Code ou Cursor choisissent la boîte avec `mailboxId`, sous une seule règle Cloudflare Access.
+- Cloudflare, Inc. a publié Agentic Inbox avec son article « Email for Agents ». Le dépôt n’a reçu aucune mise à jour depuis le 23 avril 2026.
+- Pas l’agent intégré : il n’a aucun outil d’envoi et enregistre seulement des brouillons. Les clients MCP connectés disposent d’outils d’envoi.
+- Agentic Inbox est-il encore maintenu ?
+- Peut-être pas. Le dernier push date du 23 avril 2026 et aucune version n’est publiée. Lors de la vérification, 39 pull requests étaient ouvertes : vérifiez le dépôt avant de vous y fier.
+- Pourquoi l’assistant IA d’Agentic Inbox ne répond-il pas ?
+- Une cause probable est le modèle : le code appelle Kimi K2.5, que Cloudflare a redirigé vers Kimi K2.6 puis retiré le 20 novembre 2026. Changez l’identifiant dans `workers/agent/index.ts` et redéployez. PromptQuorum n’a pas testé cette correction.
+- Où trouver Agentic Inbox sur GitHub ?
+- Le dépôt d’origine est [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox). D’autres comptes hébergent des forks et des copies du même nom : vérifiez le propriétaire avant de déployer.
+- Le dépôt source de Cloudflare, sous licence Apache 2.0, avec ${st.fr('agentic-inbox')} étoiles.
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- Code source de l’agent d’Agentic Inbox
+- L’identifiant de modèle inscrit dans le code et la liste des outils.
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Journal des changements Cloudflare, mai 2026
+- Redirection de Kimi K2.5 vers Kimi K2.6.
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- Journal des changements Cloudflare, juillet 2026
+- Modèles réservés à Workers Paid.
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- Journal des changements Cloudflare, novembre 2026
+- Modèles retirés, dont Kimi K2.6.
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Tarifs de Cloudflare Email Service
+- Limites et prix d’envoi par offre.
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- Tarifs de Cloudflare Workers AI
+- Quota quotidien gratuit et prix pour 1 000 Neurons.
+- https://developers.cloudflare.com/workers/platform/pricing/
+- Tarifs de Cloudflare Workers
+- Montant minimal de l’offre Workers Paid.
+- Agentic Inbox：Cloudflare製メールAI
+- Agentic Inbox（[github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)）は、Cloudflareが公開した無料のオープンソース（Apache 2.0）メールクライアントで、自分のCloudflareアカウントにデプロイします。送受信、スレッド、検索に加え、返信案を作るAIエージェントを内蔵し、GitHubスターは${st.ja('agentic-inbox')}です。2026年4月23日以降は更新がなく、Cloudflareの変更履歴によると、コードが呼び出すAIモデルはそ
+- Agentic InboxはGitHubで公開されたCloudflareのメールクライアントです。2026年4月以降は更新がなく、既定のAIモデル系統は廃止されました。導入手順、費用、制限を解説します。
+- **Agentic Inboxは、自分のCloudflareアカウントにデプロイする無料のオープンソース（Apache 2.0）AIエージェント付きメールクライアントです。2026年4月23日以降は更新がなく、コードに固定されたモデルは廃止されたため、コードの修正が必要になる見込みです。** AIはクラウドサービスのCloudflare Workers AIで動き、手元のハードウェアで動くローカルAIではありません。
+- Agentic Inboxは、自分のCloudflareアカウントにデプロイする無料のオープンソース（Apache 2.0）AIエージェント付きメールクライアントです。ライセンス料はありません。通常の送信にはWorkers Paidプラン（アカウントあたり月額最低5ドル）が必要で、含まれる枠を超えた利用分は別途かかります。
+- 内蔵AIエージェントは閲覧、検索、下書き、整理の9ツールを持ちますが送信はできず、固定されたWorkers AIモデルは廃止されています
+- `/mcp`のMCPサーバーは送信と削除を含む13ツールを提供し、メールボックス単位の権限はありません。アクセス境界はCloudflare Accessのみです
+- GitHubスター${st.ja('agentic-inbox')}、2026年4月作成、2026年4月23日以降は更新なし
+- コードはCloudflare Workers AIのクラウドモデル`@cf/moonshotai/kimi-k2.5`を呼び出します。CloudflareはこれをKimi K2.6へ振り替え、K2.6を2026年11月20日に廃止しました
+- GitHubスター${st.ja('agentic-inbox')}、フォーク約1,200
+- メンテナンス警告：2026年4月23日以降は更新がありません（mainブランチの最新コミットは2026年4月17日）。保守されていない可能性があり、Cloudflareの変更履歴によると、呼び出し先のAIモデルは廃止されています。利用前にリポジトリを確認してください。
+- 規模：GitHubスター${st.ja('agentic-inbox')}、フォーク約1,200、未解決Issue 29件、未マージPull Request 39件
+- GitHubに記録された最後のプッシュは2026年4月23日、mainブランチの最新コミットは2026年4月17日です
+- 2026年11月20日：Cloudflareが、固定指定のKimi K2.5の振り替え先だったKimi K2.6を廃止
+- **内蔵AIエージェント**：一覧、閲覧、スレッド参照、検索、下書き、既読化、移動、下書き破棄の9ツールを持つサイドパネルで、Cloudflare Agents SDK（`AIChatAgent`）とAI SDK v6で構築されています。送信ツールはありません
+- **`/mcp`のMCPサーバー**：外部AIクライアント（READMEはClaude CodeとCursorを例示）向けに`send_reply`、`send_email`、`delete_email`を含む13ツールを提供し、`mailboxId`で対象を指定します
+- **モデルIDを変更するまでは失敗すると考えてください。** ソースコードは`@cf/moonshotai/kimi-k2.5`を2か所に固定指定しており、2026年4月から変わっていませんが、Cloudflareのモデル一覧は変わりました。PromptQuorumは実際にデプロイして挙動を確認していません。
+- 2026年5月30日：CloudflareがKimi K2.5への要求を[Kimi K2.6へ振り替え](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 2026年7月28日：Kimi K2.6が[Workers Paid限定](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)に
+- 2026年11月20日：Cloudflareが[Kimi K2.6を廃止](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/)。廃止モデルへの要求は`410 Gone`になります
+- [2026年10月のIssue](https://github.com/cloudflare/agentic-inbox/issues/77)では、アシスタントが応答しないと報告されています
+- 回避策（PromptQuorum未検証）：`workers/agent/index.ts`のIDを、Cloudflareが後継候補に挙げる`@cf/google/gemma-4-26b-a4b-it`などのツール呼び出し対応モデルに置き換えて再デプロイします
+- ソースコード上、メールの受信、保存、検索はこのモデルに依存しません。
+- AIエージェントはメールを送信できますか、また悪意あるメールに操られますか
+- **内蔵エージェントは下書きを作るだけですが、接続したMCPクライアントはメールの送信と削除ができます。** いずれもソースコードから分かる事実です。
+- 内蔵エージェントに送信ツールはなく、下書きはWeb画面で確認して送信します
+- MCPの送信ツールはクライアントに事前確認を求めますが、これはAIクライアントへの指示であり技術的な遮断ではありません
+- 自動下書きの前にLlama 3.1 8Bが受信メールのプロンプトインジェクションを検査し、検出または検査失敗の場合は下書きを作りません
+- 別のモデルLlama 4 Scoutが下書きを校正し、残ったエージェントの注記を取り除きます
+- ローカル開発以外では、Cloudflare Accessを設定しないとアプリは動作しません
+- 検査はプロンプトインジェクションのリスクを下げますが、なくすものではありません。下書きはすべて読み、MCPクライアントでは送信と削除に手動承認を必須にしてください。
+- READMEの「Deploy to Cloudflare」を押し、受信ドメインを指定すると、CloudflareがR2、Durable Objects、Workers AIを用意します。続けて「After deploying」の手順でCloudflare AccessとEmail Routingを設定し、メールボックスを作成します。AIエージェントを使う場合は、廃止されたモデルIDを置き換えます。
+- 設計上の動作で、有効なモデルIDが必要です。メールボックスをセットアップすると、内蔵のEmail Agentが新着メールを自動で読み、サイドパネルに返信案を生成します。案を確認し、必要なら編集し、送信前に明示的に確認します — エージェントが自分の判断でメールを送ることはありません。
+- Claude CodeやCursorなどのMCPクライアントを`/mcp`に接続し、`mailboxId`を指定します。そのメールボックスで閲覧、検索、下書き、送信、削除ができ、アカウント全体のAccessポリシーが適用されます。送信と削除は手動承認を有効にしておいてください。
+- Workers Paidはアカウントあたり月額最低5ドルです。Freeプランでは確認済みの宛先にしか送信できません。Paidには月3,000通の送信が含まれ、超過分は1,000通あたり0.35ドルです。Email Routingでの受信はどちらのプランも無制限です
+- Workers AIは1日10,000 Neuronsまで無料で、超過分はWorkers Paidで1,000 Neuronsあたり0.011ドルです。Workers Paidが必要なモデルもあります。R2には10 GB-monthの無料枠があります。総額はメール量とエージェント利用量で変わります
+- Agentic Inboxは、すでにCloudflareを使い、メールに絞った用途で、コードを自分で保守できる開発者向けです。2026年4月23日以降は更新がなく、保守されていない可能性があります。
+- 保守されているプロジェクトが必要な人：タグ付きリリースがなく、2026年4月23日以降は更新がありません
+- 内蔵エージェントは下書きを保存するだけで、送信は自分で行います。MCPで接続した外部クライアントには`send_email`と`send_reply`があるため、確認の有無はクライアントの設定次第です。
+- ソフトウェアは無料のオープンソースです。運用費はCloudflareの料金で、通常の送信にはWorkers Paid（アカウントあたり月額最低5ドル）が必要です。含まれる枠を超えた分は別途かかります。
+- はい。`/mcp`のMCPサーバーが、閲覧、検索、下書き、送信、削除を含む13ツールを提供します。Claude CodeやCursorなどは`mailboxId`でメールボックスを選び、アカウント全体で1つのCloudflare Accessポリシーが適用されます。
+- Cloudflare, Inc.が「Email for Agents」のブログ記事とともに公開しました。リポジトリは2026年4月23日以降更新されていません。
+- 内蔵エージェントは送信しません。送信ツールがなく、下書きを保存するだけです。MCPで接続したクライアントには送信ツールがあります。
+- Agentic Inboxは現在も保守されていますか？
+- 保守されていない可能性があります。最後のプッシュは2026年4月23日で、リリースはありません。39件のPull Requestが未マージのため、利用前にリポジトリを確認してください。
+- Agentic InboxのAIアシスタントが応答しないのはなぜですか？
+- モデルが原因の可能性があります。コードはKimi K2.5を呼び出しますが、CloudflareはこれをKimi K2.6へ振り替えたうえで2026年11月20日に廃止しました。`workers/agent/index.ts`のモデルIDを変更して再デプロイしてください。この対処はPromptQuorumでは未検証です。
+- Agentic InboxのGitHubリポジトリはどこですか？
+- 本家は[cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)です。同名のフォークや複製が他のアカウントにもあるため、デプロイ前に所有者を確認してください。
+- GitHubのcloudflare/agentic-inbox
+- Cloudflareのソースリポジトリ（Apache 2.0）。スターは${st.ja('agentic-inbox')}です。
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- Agentic Inboxのエージェントのソースコード
+- 固定指定されたモデルIDとエージェントのツール一覧。
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Kimi K2.5からKimi K2.6への振り替え。
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Cloudflare Email Serviceの料金
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- 1日の無料枠と1,000 Neuronsあたりの料金。
+- https://developers.cloudflare.com/workers/platform/pricing/
+- Agentic Inbox：Cloudflare邮件智能体
+- Agentic Inbox（[github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)）是 Cloudflare 发布的免费开源（Apache 2.0）邮件客户端，部署在你自己的 Cloudflare 账户中。它提供收发、会话归组和搜索，并内置可起草回复的 AI 智能体，GitHub 星标为 ${st.zh('agentic-inbox')}。项目自 2026年4月23日起没有更新，据 Cloudflare 更新日志，代码调用的 AI 模型此后已停用。本文是其 [Local LLM Sof
+- Agentic Inbox 是 Cloudflare 在 GitHub 开源的邮件客户端。自2026年4月起无更新，默认 AI 模型系列已停用。本文说明部署步骤、实际费用、发送限制、安全边界，以及内置智能体目前能否使用。
+- **Agentic Inbox 是 Cloudflare 的免费开源（Apache 2.0）带 AI 智能体的邮件客户端，部署到你自己的账户；它自 2026年4月23日起没有更新，代码中写死的模型已沿其迁移路径停用，预计需要改一行代码。** 其 AI 运行在云服务 Cloudflare Workers AI 上，不是在你硬件上运行的本地 AI。
+- Agentic Inbox 是部署到你自己 Cloudflare 账户的免费开源（Apache 2.0）邮件客户端，带 AI 智能体。软件没有许可费。正常发信需要 Workers Paid 套餐（每个账户每月最低 $5），超出内含额度的用量另计。
+- 内置 AI 智能体有 9 个邮件工具，用于阅读、搜索、起草和整理；它不能发送，且写死的 Workers AI 模型已停用
+- `/mcp` 上的 MCP 服务器提供 13 个工具（含发送和删除），没有按邮箱的授权；Cloudflare Access 是唯一访问边界
+- GitHub 星标 ${st.zh('agentic-inbox')}；2026年4月创建；自 2026年4月23日起无更新
+- 代码调用 Cloudflare Workers AI 上的云端模型 `@cf/moonshotai/kimi-k2.5`。Cloudflare 将其转到 Kimi K2.6，并于 2026年11月20日停用 K2.6
+- GitHub 星标 ${st.zh('agentic-inbox')}，约 1,200 个分叉
+- 维护警告：自 2026年4月23日起没有更新（main 分支最新提交为 2026年4月17日）。项目可能已无人维护，且据 Cloudflare 更新日志，它指向的 AI 模型已停用。依赖它之前请先查看仓库。
+- 规模：GitHub 星标 ${st.zh('agentic-inbox')}，约 1,200 个分叉，29 个未关闭 Issue，39 个未合并 Pull Request
+- GitHub 记录的最后一次推送是 2026年4月23日，main 分支最新提交是 2026年4月17日
+- 2026年11月20日：Cloudflare 停用 Kimi K2.6，即写死的 Kimi K2.5 请求被转到的模型
+- **内置 AI 智能体**：侧边栏提供九个工具，用于列出、阅读、查看会话、搜索、起草、标记已读、移动和丢弃草稿，基于 Cloudflare Agents SDK（`AIChatAgent`）和 AI SDK v6 构建。它没有发送工具
+- **`/mcp` 上的 MCP 服务器**：为外部 AI 客户端（README 以 Claude Code 和 Cursor 为例）提供 13 个工具，包括 `send_reply`、`send_email` 和 `delete_email`，用 `mailboxId` 指定邮箱
+- **在改掉模型 ID 之前，应预期它无法工作。** 源代码在两处写死了 `@cf/moonshotai/kimi-k2.5`，自 2026年4月起未变，而 Cloudflare 的模型目录已经变了。PromptQuorum 没有实际部署来确认这一行为。
+- 2026年5月30日：Cloudflare [将 Kimi K2.5 请求转到 Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 2026年7月28日：Kimi K2.6 [改为需要 Workers Paid](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)
+- 2026年11月20日：Cloudflare [停用 Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/)；请求停用模型会返回 `410 Gone`
+- [2026年10月的一个 Issue](https://github.com/cloudflare/agentic-inbox/issues/77) 反映助手对输入没有回应
+- 变通办法（PromptQuorum 未测试）：把 `workers/agent/index.ts` 中的 ID 换成支持工具调用的现行模型，例如 Cloudflare 建议的替代模型之一 `@cf/google/gemma-4-26b-a4b-it`，然后重新部署
+- **内置智能体只写草稿，但接入的 MCP 客户端可以发送和删除邮件。** 这两点都可从源代码看出。
+- 内置智能体没有发送工具，草稿由你在网页界面审核后发送
+- MCP 发送工具要求客户端先取得确认；这是给 AI 客户端的指令，不是技术拦截
+- 自动起草前，Llama 3.1 8B 会扫描来信中的提示词注入；一旦判定有风险或扫描失败，就不生成草稿
+- 另一个模型 Llama 4 Scout 会校对草稿，删去残留的智能体说明
+- 在本地开发环境之外，未配置 Cloudflare Access 时应用拒绝运行
+- 扫描只能降低提示词注入风险，不能消除。请阅读每一份草稿，并在 MCP 客户端中要求发送和删除必须人工批准。
+- 点击 README 中的“Deploy to Cloudflare”按钮，填写收信域名，由 Cloudflare 创建 R2、Durable Objects 和 Workers AI。然后按“After deploying”步骤配置 Cloudflare Access 和 Email Routing，创建邮箱；若要使用 AI 智能体，还需替换已停用的模型 ID。
+- 按设计，且需要有效的模型 ID：邮箱设置完成后,内置的Email Agent会自动读取新收到的邮件,并在侧边栏生成回复草稿。你可以查看草稿,按需编辑,并在发送前明确确认——代理不会自主发送邮件。
+- 把 Claude Code 或 Cursor 等 MCP 客户端指向部署的 `/mcp` 端点并传入 `mailboxId`。它可以在该邮箱中阅读、搜索、起草、发送和删除，受同一套账户级 Access 策略约束。请保持发送和删除需人工批准。
+- Workers Paid 每个账户每月最低收费 $5。Free 套餐只能发给已验证的目标地址；Paid 每月包含 3,000 封外发邮件，之后每 1,000 封 $0.35。两种套餐下通过 Email Routing 收信都不限量
+- Workers AI 每天含 10,000 Neurons 免费额度，超出部分在 Workers Paid 上按每 1,000 Neurons $0.011 计费，部分模型要求 Workers Paid。R2 含 10 GB-month 免费存储。总费用取决于邮件量和智能体用量
+- Agentic Inbox 适合已经在用 Cloudflare、专门处理邮件并能自行维护代码的开发者：项目自 2026年4月23日起没有更新，可能已无人维护。
+- 需要有人维护的项目：没有带标签的版本，且自 2026年4月23日起无更新
+- 内置智能体只保存草稿，由你自己发送。通过 MCP 接入的外部客户端拥有 `send_email` 和 `send_reply` 工具，是否确认取决于该客户端的配置。
+- 软件免费开源。运行费用按 Cloudflare 收费计算：正常发信需要 Workers Paid，每个账户每月最低 $5，超出内含额度的用量另计。
+- 支持。`/mcp` 上的 MCP 服务器提供 13 个工具，包括阅读、搜索、起草、发送和删除。Claude Code、Cursor 等客户端用 `mailboxId` 选择邮箱，受一套账户级 Cloudflare Access 策略约束。
+- Cloudflare, Inc. 随“Email for Agents”博客文章发布了 Agentic Inbox。仓库自 2026年4月23日起没有更新。
+- 内置智能体不会：它没有发送工具，只保存草稿。通过 MCP 接入的客户端则有发送工具。
+- 可能没有。最后一次推送是 2026年4月23日，也没有发布版本。核查时仓库有 39 个未合并 Pull Request，依赖前请先查看。
+- Agentic Inbox 的 AI 助手为什么没有回应？
+- 很可能是模型问题：代码调用 Kimi K2.5，Cloudflare 先将其转到 Kimi K2.6，又于 2026年11月20日停用。修改 `workers/agent/index.ts` 中的模型 ID 并重新部署。PromptQuorum 未测试该修复。
+- Agentic Inbox 在 GitHub 的哪里？
+- 原始仓库是 [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)。其他账户下有同名分叉和副本，部署前请确认所有者。
+- GitHub 上的 cloudflare/agentic-inbox
+- Cloudflare 的源代码仓库，Apache 2.0 许可，星标 ${st.zh('agentic-inbox')}。
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Kimi K2.5 请求转到 Kimi K2.6。
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- Cloudflare 更新日志（2026年11月）
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Cloudflare Email Service 定价
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- 每日免费额度与每 1,000 Neurons 价格。
+- https://developers.cloudflare.com/workers/platform/pricing/
+- Agentic Inbox en GitHub: el agente de correo de Cloudflare
+- Agentic Inbox ([github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)) es el cliente de correo gratuito y de código abierto (Apache 2.0) de Cloudflare que despliegas en tu propia cuenta de Cloudflare. Une envío, recepción, hilos y búsqueda con un agente de IA integrado qu
+- Agentic Inbox, el cliente de correo de Cloudflare en GitHub: sin cambios desde abril de 2026 y con su modelo de IA retirado. Instalación y costes.
+- **Agentic Inbox es el cliente de correo gratuito y de código abierto (Apache 2.0) de Cloudflare con agente de IA, para desplegar en tu cuenta; no se actualiza desde el 23 de abril de 2026 y el modelo fijado en el código quedó retirado tras su redirección, así que prevé cambiar el código.** La IA se 
+- Agentic Inbox es un cliente de correo gratuito y de código abierto (Apache 2.0) con agente de IA que despliegas en tu cuenta de Cloudflare. El software no tiene licencia de pago. Para enviar con normalidad necesitas Workers Paid, con un mínimo de 5 USD al mes por cuenta, más el uso que supere lo inc
+- Agente de IA integrado con 9 herramientas para leer, buscar, redactar y ordenar correo; no puede enviar y su modelo de Workers AI fijado en el código está retirado
+- Servidor MCP en `/mcp` con 13 herramientas, incluidas enviar y borrar, sin autorización por buzón; Cloudflare Access es la única barrera
+- ${st.es('agentic-inbox')} estrellas en GitHub; creado en abril de 2026; sin actualizaciones desde el 23 de abril de 2026
+- ¿Funciona aún el agente de IA?
+- Envío e inyección de prompts
+- El código llama a `@cf/moonshotai/kimi-k2.5` en Cloudflare Workers AI, un modelo en la nube. Cloudflare lo redirigió a Kimi K2.6 y retiró K2.6 el 20 de noviembre de 2026
+- ${st.es('agentic-inbox')} estrellas en GitHub y unos 1.200 forks
+- Aviso de mantenimiento: sin actualizaciones desde el 23 de abril de 2026 (último commit en la rama main: 17 de abril de 2026). El proyecto puede estar abandonado y, según Cloudflare, el modelo de IA al que apunta está retirado. Revisa el repositorio antes de depender de él.
+- Tamaño: ${st.es('agentic-inbox')} estrellas en GitHub, unos 1.200 forks, 29 issues abiertas y 39 pull requests abiertas
+- El último push registrado por GitHub fue el 23 de abril de 2026 y el último commit de la rama main es del 17 de abril de 2026
+- 20 de noviembre de 2026: Cloudflare retira Kimi K2.6, el modelo al que se redirigían las peticiones para Kimi K2.5
+- **Agente de IA integrado**: un panel lateral con nueve herramientas para listar, leer, ver hilos, buscar, redactar, marcar como leído, mover y descartar borradores, creado con Cloudflare Agents SDK (`AIChatAgent`) y AI SDK v6. No tiene herramienta de envío
+- **Servidor MCP en `/mcp`**: 13 herramientas para clientes de IA externos (el README cita Claude Code y Cursor), entre ellas `send_reply`, `send_email` y `delete_email`; `mailboxId` elige el buzón
+- ¿Sigue funcionando el agente de IA integrado?
+- **Cuenta con que falle hasta que cambies el identificador del modelo.** El código fija `@cf/moonshotai/kimi-k2.5` en dos sitios y no cambia desde abril de 2026, pero el catálogo de Cloudflare sí. PromptQuorum no ha desplegado la app para confirmarlo.
+- 30 de mayo de 2026: Cloudflare [redirige las peticiones de Kimi K2.5 a Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 28 de julio de 2026: Kimi K2.6 [pasa a requerir Workers Paid](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)
+- 20 de noviembre de 2026: Cloudflare [retira Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/); un modelo retirado responde `410 Gone`
+- Una [issue abierta en octubre de 2026](https://github.com/cloudflare/agentic-inbox/issues/77) indica que el asistente no responde
+- Solución alternativa (no probada por PromptQuorum): sustituir el identificador en `workers/agent/index.ts` por un modelo actual con llamada a herramientas, como `@cf/google/gemma-4-26b-a4b-it`, uno de los sustitutos que propone Cloudflare, y volver a desplegar
+- Según el código, recibir, guardar y buscar el correo no depende de este modelo.
+- ¿Puede el agente de IA enviar correos o ser engañado por uno?
+- **El agente integrado solo escribe borradores, pero un cliente MCP conectado puede enviar y borrar correo.** Ambas cosas se ven en el código fuente.
+- El agente integrado no tiene herramienta de envío; revisas y envías los borradores en la interfaz web
+- Las herramientas de envío por MCP piden al cliente confirmar antes; es una instrucción al cliente de IA, no un bloqueo técnico
+- Antes del borrador automático, Llama 3.1 8B analiza el correo entrante en busca de inyección de prompts; si la detecta o el análisis falla, no hay borrador
+- Un segundo modelo, Llama 4 Scout, corrige los borradores para quitar comentarios del agente
+- Fuera del desarrollo local, la app no funciona sin Cloudflare Access configurado
+- Un filtro reduce el riesgo de inyección de prompts, no lo elimina. Lee cada borrador y exige aprobación manual para enviar y borrar en tu cliente MCP.
+- Pulsa «Deploy to Cloudflare» en el README, indica el dominio que recibirá correo y deja que Cloudflare cree R2, Durable Objects y Workers AI. Después configura Cloudflare Access y Email Routing según los pasos «After deploying», crea un buzón y sustituye el modelo retirado si quieres usar el agente 
+- Tal como está diseñado, y solo con un modelo válido: Una vez configurado un buzón, el Email Agent integrado lee automáticamente los nuevos mensajes entrantes y genera un borrador de respuesta en el panel lateral. Tú revisas el borrador, lo editas si hace falta y confirmas explícitamente antes de que
+- Apunta un cliente MCP como Claude Code o Cursor al endpoint `/mcp` con un `mailboxId`. Puede leer, buscar, redactar, enviar y borrar en ese buzón, bajo la misma política Access de toda la cuenta. Mantén la aprobación manual para enviar y borrar.
+- Workers Paid tiene un cargo mínimo de 5 USD al mes por cuenta. En el plan Free solo puedes enviar a direcciones verificadas; Paid incluye 3.000 correos salientes al mes y después 0,35 USD por cada 1.000. La recepción con Email Routing es ilimitada en ambos planes
+- Workers AI incluye 10.000 Neurons gratis al día y después 0,011 USD por cada 1.000 en Workers Paid; algunos modelos exigen ese plan. R2 incluye 10 GB-mes de almacenamiento gratis. El coste total depende del volumen de correo y del uso del agente
+- Agentic Inbox encaja con desarrolladores que ya usan Cloudflare, quieren algo específico para correo y pueden mantener el código: el proyecto no se actualiza desde el 23 de abril de 2026 y puede estar abandonado.
+- Necesitas un proyecto mantenido: no hay versiones etiquetadas ni actualizaciones desde el 23 de abril de 2026
+- El agente integrado solo guarda borradores y tú los envías. Un cliente externo conectado por MCP tiene `send_email` y `send_reply`, así que allí la confirmación depende de su configuración.
+- El software es gratuito y de código abierto. Usarlo cuesta lo que cobre Cloudflare: el envío normal requiere Workers Paid, con un mínimo de 5 USD al mes por cuenta, más el uso que supere lo incluido.
+- Sí. Expone un servidor MCP en `/mcp` con 13 herramientas, entre ellas leer, buscar, redactar, enviar y borrar. Clientes como Claude Code o Cursor eligen el buzón con `mailboxId`, bajo una sola política de Cloudflare Access.
+- Cloudflare, Inc. publicó Agentic Inbox junto con su artículo «Email for Agents». El repositorio no se actualiza desde el 23 de abril de 2026.
+- El agente integrado no: no tiene herramienta de envío y solo guarda borradores. Los clientes conectados por MCP sí tienen herramientas de envío.
+- ¿Se sigue manteniendo Agentic Inbox?
+- Puede que no. El último push fue el 23 de abril de 2026 y no hay versiones publicadas. Al revisarlo había 39 pull requests abiertas: revisa el repositorio antes de depender de él.
+- ¿Por qué no responde el asistente de IA de Agentic Inbox?
+- Una causa probable es el modelo: el código llama a Kimi K2.5, que Cloudflare redirigió a Kimi K2.6 y retiró el 20 de noviembre de 2026. Cambia el identificador en `workers/agent/index.ts` y vuelve a desplegar. PromptQuorum no ha probado este arreglo.
+- ¿Dónde está Agentic Inbox en GitHub?
+- El repositorio original es [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox). Otras cuentas alojan forks y copias con el mismo nombre: comprueba el propietario antes de desplegar.
+- El repositorio de Cloudflare, con licencia Apache 2.0 y ${st.es('agentic-inbox')} estrellas.
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- Código del agente de Agentic Inbox
+- El identificador de modelo fijado y la lista de herramientas.
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Registro de cambios de Cloudflare, mayo de 2026
+- Redirección de Kimi K2.5 a Kimi K2.6.
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- Registro de cambios de Cloudflare, julio de 2026
+- Modelos que requieren Workers Paid.
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- Registro de cambios de Cloudflare, noviembre de 2026
+- Modelos retirados, incluido Kimi K2.6.
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Precios de Cloudflare Email Service
+- Límites y precios de envío por plan.
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- Precios de Cloudflare Workers AI
+- Cuota diaria gratuita y precio por 1.000 Neurons.
+- https://developers.cloudflare.com/workers/platform/pricing/
+- Precios de Cloudflare Workers
+- Cargo mínimo de Workers Paid.
+- Agentic Inbox no GitHub: o agente de e-mail da Cloudflare
+- O Agentic Inbox ([github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)) é o cliente de e-mail gratuito e open source (Apache 2.0) da Cloudflare que você implanta na sua própria conta. Ele une envio, recebimento, conversas e busca a um agente de IA integrado que redige re
+- Agentic Inbox, o cliente de e-mail da Cloudflare no GitHub: sem atualização desde abril de 2026 e com o modelo de IA desativado. Instalação e custos.
+- **O Agentic Inbox é o cliente de e-mail gratuito e open source (Apache 2.0) da Cloudflare com agente de IA, para implantar na sua conta; não há atualização desde 23 de abril de 2026 e o modelo fixado no código foi desativado após o redirecionamento, então conte em alterar o código.** A IA roda no Cl
+- O Agentic Inbox é um cliente de e-mail gratuito e open source (Apache 2.0) com agente de IA que você implanta na sua conta Cloudflare. O software não tem taxa de licença. Para enviar normalmente é preciso o plano Workers Paid, com mínimo de US$ 5 por mês por conta, além do uso acima do incluído.
+- Agente de IA integrado com 9 ferramentas para ler, buscar, redigir e organizar e-mails; não envia, e o modelo do Workers AI fixado no código foi desativado
+- Servidor MCP em `/mcp` com 13 ferramentas, incluindo enviar e excluir, sem autorização por caixa; o Cloudflare Access é a única barreira
+- ${st.pt('agentic-inbox')} estrelas no GitHub; criado em abril de 2026; sem atualização desde 23 de abril de 2026
+- O agente de IA ainda funciona?
+- Envio e injeção de prompt
+- O código chama `@cf/moonshotai/kimi-k2.5` no Cloudflare Workers AI, um modelo em nuvem. A Cloudflare o redirecionou para o Kimi K2.6 e desativou o K2.6 em 20 de novembro de 2026
+- ${st.pt('agentic-inbox')} estrelas no GitHub e cerca de 1.200 forks
+- Aviso de manutenção: sem atualização desde 23 de abril de 2026 (último commit na branch main: 17 de abril de 2026). O projeto pode estar sem manutenção, e, segundo a Cloudflare, o modelo de IA para o qual ele aponta foi desativado. Verifique o repositório antes de depender dele.
+- Porte: ${st.pt('agentic-inbox')} estrelas no GitHub, cerca de 1.200 forks, 29 issues abertas e 39 pull requests abertos
+- O último push registrado pelo GitHub foi em 23 de abril de 2026, e o último commit da branch main é de 17 de abril de 2026
+- 20 de novembro de 2026: a Cloudflare desativa o Kimi K2.6, modelo para o qual eram redirecionadas as requisições ao Kimi K2.5
+- **Agente de IA integrado**: um painel lateral com nove ferramentas para listar, ler, ver conversas, buscar, redigir, marcar como lido, mover e descartar rascunhos, criado com o Cloudflare Agents SDK (`AIChatAgent`) e AI SDK v6. Não há ferramenta de envio
+- **Servidor MCP em `/mcp`**: 13 ferramentas para clientes de IA externos (o README cita Claude Code e Cursor), incluindo `send_reply`, `send_email` e `delete_email`; `mailboxId` escolhe a caixa
+- O agente de IA integrado ainda funciona?
+- **Conte com falha até você trocar o ID do modelo.** O código fixa `@cf/moonshotai/kimi-k2.5` em dois pontos e não muda desde abril de 2026, mas o catálogo da Cloudflare mudou. A PromptQuorum não implantou o app para confirmar esse comportamento.
+- 30 de maio de 2026: a Cloudflare [redireciona requisições do Kimi K2.5 para o Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 28 de julho de 2026: o Kimi K2.6 [passa a exigir Workers Paid](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)
+- 20 de novembro de 2026: a Cloudflare [desativa o Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/); um modelo desativado responde `410 Gone`
+- Uma [issue aberta em outubro de 2026](https://github.com/cloudflare/agentic-inbox/issues/77) relata que o assistente não responde
+- Contorno (não testado pela PromptQuorum): trocar o ID em `workers/agent/index.ts` por um modelo atual com chamada de ferramentas, como `@cf/google/gemma-4-26b-a4b-it`, um dos substitutos sugeridos pela Cloudflare, e implantar de novo
+- Pelo código-fonte, receber, armazenar e buscar e-mails não depende desse modelo.
+- O agente de IA pode enviar e-mails ou ser enganado por um?
+- **O agente integrado só escreve rascunhos, mas um cliente MCP conectado pode enviar e excluir e-mails.** As duas coisas aparecem no código-fonte.
+- O agente integrado não tem ferramenta de envio; você revisa e envia os rascunhos na interface web
+- As ferramentas de envio via MCP pedem que o cliente confirme antes; é uma instrução ao cliente de IA, não um bloqueio técnico
+- Antes do rascunho automático, o Llama 3.1 8B verifica o e-mail recebido contra injeção de prompt; se houver alerta ou falha, nenhum rascunho é criado
+- Um segundo modelo, o Llama 4 Scout, revisa os rascunhos para remover comentários do agente
+- Fora do desenvolvimento local, o app não roda sem o Cloudflare Access configurado
+- Um filtro reduz o risco de injeção de prompt, mas não o elimina. Leia cada rascunho e exija aprovação manual para enviar e excluir no seu cliente MCP.
+- Clique em "Deploy to Cloudflare" no README, informe o domínio que vai receber e-mails e deixe a Cloudflare criar R2, Durable Objects e Workers AI. Depois configure o Cloudflare Access e o Email Routing conforme os passos "After deploying", crie uma caixa e troque o modelo desativado se quiser usar o
+- Como projetado, e só com um ID de modelo válido: Depois que uma caixa de entrada é configurada, o Email Agent embutido lê automaticamente as novas mensagens recebidas e gera um rascunho de resposta no painel lateral. Você revisa o rascunho, edita se necessário e confirma explicitamente antes do envi
+- Aponte um cliente MCP como Claude Code ou Cursor para o endpoint `/mcp` com um `mailboxId`. Ele pode ler, buscar, redigir, enviar e excluir nessa caixa, sob a mesma política Access da conta. Mantenha a aprovação manual para enviar e excluir.
+- O Workers Paid tem cobrança mínima de US$ 5 por mês por conta. No plano Free só dá para enviar a endereços verificados; o Paid inclui 3.000 e-mails de saída por mês, depois US$ 0,35 a cada 1.000. O recebimento pelo Email Routing é ilimitado nos dois planos
+- O Workers AI inclui 10.000 Neurons grátis por dia, depois US$ 0,011 a cada 1.000 no Workers Paid; alguns modelos exigem esse plano. O R2 inclui 10 GB-mês de armazenamento grátis. O custo total depende do volume de e-mails e do uso do agente
+- O Agentic Inbox serve a desenvolvedores que já usam Cloudflare, querem algo específico para e-mail e podem manter o código: o projeto não é atualizado desde 23 de abril de 2026 e pode estar sem manutenção.
+- Precisa de um projeto mantido: não há versões com tag nem atualização desde 23 de abril de 2026
+- O agente integrado só salva rascunhos e você envia. Um cliente externo conectado via MCP tem `send_email` e `send_reply`, então a confirmação depende da configuração dele.
+- O software é gratuito e open source. Rodar custa o que a Cloudflare cobra: o envio normal exige o Workers Paid, com mínimo de US$ 5 por mês por conta, além do uso acima do incluído.
+- Sim. Há um servidor MCP em `/mcp` com 13 ferramentas, incluindo ler, buscar, redigir, enviar e excluir. Clientes como Claude Code ou Cursor escolhem a caixa com `mailboxId`, sob uma única política Cloudflare Access.
+- A Cloudflare, Inc. publicou o Agentic Inbox junto com o artigo "Email for Agents". O repositório não é atualizado desde 23 de abril de 2026.
+- O agente integrado não: não tem ferramenta de envio e só salva rascunhos. Clientes conectados via MCP têm ferramentas de envio.
+- O Agentic Inbox ainda é mantido?
+- Talvez não. O último push foi em 23 de abril de 2026 e não há versões publicadas. Na verificação havia 39 pull requests abertos: confira o repositório antes de depender dele.
+- Por que o assistente de IA do Agentic Inbox não responde?
+- Uma causa provável é o modelo: o código chama o Kimi K2.5, que a Cloudflare redirecionou para o Kimi K2.6 e desativou em 20 de novembro de 2026. Troque o ID em `workers/agent/index.ts` e implante de novo. A PromptQuorum não testou essa correção.
+- Onde está o Agentic Inbox no GitHub?
+- O repositório original é [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox). Outras contas hospedam forks e cópias com o mesmo nome: confira o dono antes de implantar.
+- O repositório da Cloudflare, licença Apache 2.0, com ${st.pt('agentic-inbox')} estrelas.
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- Código do agente do Agentic Inbox
+- O ID de modelo fixado e a lista de ferramentas.
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Changelog da Cloudflare, maio de 2026
+- Redirecionamento do Kimi K2.5 para o Kimi K2.6.
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- Changelog da Cloudflare, julho de 2026
+- Modelos que exigem Workers Paid.
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- Changelog da Cloudflare, novembro de 2026
+- Modelos desativados, incluindo o Kimi K2.6.
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Preços do Cloudflare Email Service
+- Limites e preços de envio por plano.
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- Preços do Cloudflare Workers AI
+- Cota diária grátis e preço por 1.000 Neurons.
+- https://developers.cloudflare.com/workers/platform/pricing/
+- Preços do Cloudflare Workers
+- Cobrança mínima do Workers Paid.
+- Agentic Inbox على GitHub: وكيل بريد من Cloudflare
+- Agentic Inbox ([github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)) عميل بريد إلكتروني مجاني ومفتوح المصدر (Apache 2.0) من Cloudflare تنشره على حسابك الخاص في Cloudflare. يجمع بين الإرسال والاستقبال وتسلسل الرسائل والبحث، ومعه وكيل AI مدمج يصيغ الردود، ولديه ${st.ar('a
+- Agentic Inbox عميل البريد من Cloudflare على GitHub: بلا تحديث منذ أبريل 2026 ونموذج AI الافتراضي أُوقف. إليك خطوات الإعداد والتكاليف والقيود.
+- **Agentic Inbox عميل بريد مجاني ومفتوح المصدر (Apache 2.0) من Cloudflare مع وكيل AI تنشره على حسابك، لكنه بلا تحديث منذ 23 أبريل 2026، والنموذج المثبّت في شيفرته أُوقف بعد إعادة توجيهه، فتوقّع تعديل الشيفرة.** يعمل الذكاء الاصطناعي على Cloudflare Workers AI، وهي خدمة سحابية، لا كذكاء اصطناعي محلي عل
+- Agentic Inbox عميل بريد مجاني ومفتوح المصدر (Apache 2.0) مع وكيل AI تنشره على حسابك في Cloudflare. البرنامج بلا رسوم ترخيص. للإرسال المعتاد تحتاج إلى خطة Workers Paid بحد أدنى 5 دولارات شهريا لكل حساب، إضافة إلى ما يتجاوز الحصص المضمنة.
+- وكيل AI مدمج بتسع أدوات للقراءة والبحث وصياغة المسودات والتنظيم؛ لا يستطيع الإرسال، ونموذج Workers AI المثبّت في شيفرته أُوقف
+- خادم MCP على `/mcp` يوفّر 13 أداة منها الإرسال والحذف، دون تفويض لكل صندوق بريد؛ وCloudflare Access هو حد الوصول الوحيد
+- ${st.ar('agentic-inbox')} نجمة على GitHub؛ أُنشئ في أبريل 2026؛ بلا تحديث منذ 23 أبريل 2026
+- تستدعي الشيفرة `@cf/moonshotai/kimi-k2.5` على Cloudflare Workers AI، وهو نموذج سحابي. حوّلته Cloudflare إلى Kimi K2.6 ثم أوقفت K2.6 في 20 نوفمبر 2026
+- ${st.ar('agentic-inbox')} نجمة على GitHub ونحو 1,200 تفرّع
+- تحذير صيانة: لا تحديث منذ 23 أبريل 2026 (أحدث commit على الفرع main بتاريخ 17 أبريل 2026). قد يكون المشروع بلا صيانة، وبحسب Cloudflare أُوقف نموذج AI الذي يؤول إليه. راجع المستودع قبل الاعتماد عليه.
+- الحجم: ${st.ar('agentic-inbox')} نجمة على GitHub ونحو 1,200 تفرّع و29 مشكلة مفتوحة و39 طلب دمج مفتوحا
+- آخر دفع سجّله GitHub كان في 23 أبريل 2026، وأحدث commit على الفرع main بتاريخ 17 أبريل 2026
+- 20 نوفمبر 2026: أوقفت Cloudflare نموذج Kimi K2.6 الذي كانت طلبات Kimi K2.5 المثبّت تُحوَّل إليه
+- **وكيل AI مدمج**: لوحة جانبية بتسع أدوات للسرد والقراءة وعرض المحادثات والبحث وصياغة المسودات والتعليم كمقروء والنقل وحذف المسودات، مبنية على Cloudflare Agents SDK (`AIChatAgent`) وAI SDK v6. لا توجد فيه أداة إرسال
+- **خادم MCP على `/mcp`**: 13 أداة لعملاء AI خارجيين (يذكر README كلا من Claude Code وCursor)، منها `send_reply` و`send_email` و`delete_email`، ويحدد `mailboxId` صندوق البريد
+- هل ما زال وكيل AI المدمج يعمل؟
+- **توقّع أن يفشل إلى أن تغيّر معرّف النموذج.** تثبّت الشيفرة `@cf/moonshotai/kimi-k2.5` في موضعين ولم تتغير منذ أبريل 2026، بينما تغيّر فهرس نماذج Cloudflare. لم تنشر PromptQuorum التطبيق للتأكد من هذا السلوك.
+- 30 مايو 2026: [حوّلت Cloudflare طلبات Kimi K2.5 إلى Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 28 يوليو 2026: [صار Kimi K2.6 يتطلب Workers Paid](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)
+- 20 نوفمبر 2026: [أوقفت Cloudflare نموذج Kimi K2.6](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/)؛ ويردّ النموذج الموقوف بـ `410 Gone`
+- تفيد [مشكلة مفتوحة منذ أكتوبر 2026](https://github.com/cloudflare/agentic-inbox/issues/77) بأن المساعد لا يرد
+- حل بديل (لم تختبره PromptQuorum): استبدل المعرّف في `workers/agent/index.ts` بنموذج حالي يدعم استدعاء الأدوات مثل `@cf/google/gemma-4-26b-a4b-it`، أحد البدائل التي تقترحها Cloudflare، ثم أعد النشر
+- بحسب الشيفرة، لا يعتمد استقبال البريد وتخزينه والبحث فيه على هذا النموذج.
+- هل يستطيع وكيل AI إرسال البريد أو خداعه برسالة؟
+- **الوكيل المدمج يكتب مسودات فقط، لكن عميل MCP المتصل يستطيع الإرسال والحذف.** الأمران ظاهران في الشيفرة المصدرية.
+- لا يملك الوكيل المدمج أداة إرسال؛ تراجع المسودات وترسلها من واجهة الويب
+- تطلب أدوات الإرسال عبر MCP من العميل التأكيد أولا؛ وهذه تعليمة للعميل وليست منعا تقنيا
+- قبل الصياغة التلقائية يفحص Llama 3.1 8B الرسالة الواردة بحثا عن حقن الأوامر؛ وعند الاشتباه أو فشل الفحص لا تُنشأ مسودة
+- يدقق نموذج ثان هو Llama 4 Scout المسودات ليزيل تعليقات الوكيل المتبقية
+- خارج التطوير المحلي يرفض التطبيق العمل ما لم يُضبط Cloudflare Access
+- يقلل الفحص خطر حقن الأوامر ولا يلغيه. اقرأ كل مسودة واشترط موافقة يدوية على الإرسال والحذف في عميل MCP.
+- اضغط "Deploy to Cloudflare" في README وأدخل النطاق الذي سيستقبل البريد ودع Cloudflare تنشئ R2 وDurable Objects وWorkers AI. ثم اضبط Cloudflare Access وEmail Routing وفق خطوات "After deploying"، وأنشئ صندوق بريد، واستبدل معرّف النموذج الموقوف إن أردت وكيل AI.
+- وفق التصميم، وبشرط وجود معرّف نموذج صالح: بمجرد إعداد صندوق بريد، يقرأ Email Agent المدمج تلقائيًا الرسائل الواردة الجديدة ويولّد مسودة رد في اللوحة الجانبية. تراجع المسودة، وتحرّرها عند الحاجة، وتؤكّد صراحة قبل إرسالها — لا يُرسل الوكيل البريد من تلقاء نفسه.
+- وجّه عميل MCP مثل Claude Code أو Cursor إلى نقطة `/mcp` مع `mailboxId`. يستطيع القراءة والبحث والصياغة والإرسال والحذف في ذلك الصندوق ضمن سياسة Access نفسها على مستوى الحساب. أبقِ الموافقة اليدوية على الإرسال والحذف.
+- لخطة Workers Paid حد أدنى 5 دولارات شهريا لكل حساب. في خطة Free لا يمكنك الإرسال إلا إلى عناوين موثّقة؛ وتشمل Paid 3,000 رسالة صادرة شهريا ثم 0.35 دولار لكل 1,000. الاستقبال عبر Email Routing غير محدود في الخطتين
+- يشمل Workers AI عشرة آلاف Neurons مجانية يوميا ثم 0.011 دولار لكل 1,000 ضمن Workers Paid، وبعض النماذج تتطلب هذه الخطة. ويشمل R2 مساحة 10 GB-month مجانية. تتوقف التكلفة الإجمالية على حجم البريد واستخدام الوكيل
+- يناسب Agentic Inbox المطورين الذين يستخدمون Cloudflare ويريدون حلا للبريد تحديدا ويستطيعون صيانة الشيفرة بأنفسهم: لم يُحدَّث المشروع منذ 23 أبريل 2026 وقد يكون بلا صيانة.
+- تحتاج إلى مشروع مُصان: لا توجد إصدارات موسومة ولا تحديث منذ 23 أبريل 2026
+- الوكيل المدمج يحفظ المسودات فقط وأنت ترسلها. أما العميل الخارجي المتصل عبر MCP فلديه `send_email` و`send_reply`، فيتوقف التأكيد على إعداداته.
+- البرنامج مجاني ومفتوح المصدر. تكلفة تشغيله هي ما تحاسب عليه Cloudflare: الإرسال المعتاد يحتاج Workers Paid بحد أدنى 5 دولارات شهريا لكل حساب، إضافة إلى ما يتجاوز الحصص المضمنة.
+- نعم. يوفر خادم MCP على `/mcp` ثلاث عشرة أداة منها القراءة والبحث والصياغة والإرسال والحذف. يختار عملاء مثل Claude Code أو Cursor صندوق البريد عبر `mailboxId` ضمن سياسة Cloudflare Access واحدة.
+- نشرت Cloudflare, Inc. مشروع Agentic Inbox مع مقالها "Email for Agents". لم يُحدَّث المستودع منذ 23 أبريل 2026.
+- الوكيل المدمج لا يرسل: ليست لديه أداة إرسال ويحفظ المسودات فقط. أما العملاء المتصلون عبر MCP فلديهم أدوات إرسال.
+- هل ما زال Agentic Inbox يُصان؟
+- ربما لا. آخر دفع كان في 23 أبريل 2026 ولا توجد إصدارات. كان في المستودع 39 طلب دمج مفتوحا، فراجعه قبل الاعتماد عليه.
+- لماذا لا يرد مساعد AI في Agentic Inbox؟
+- السبب المرجح هو النموذج: تستدعي الشيفرة Kimi K2.5 الذي حوّلته Cloudflare إلى Kimi K2.6 ثم أوقفته في 20 نوفمبر 2026. غيّر المعرّف في `workers/agent/index.ts` وأعد النشر. لم تختبر PromptQuorum هذا الإصلاح.
+- أين يوجد Agentic Inbox على GitHub؟
+- المستودع الأصلي هو [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox). توجد تفرعات ونسخ بالاسم نفسه لدى حسابات أخرى، فتحقق من المالك قبل النشر.
+- مستودع Cloudflare المصدري برخصة Apache 2.0 ولديه ${st.ar('agentic-inbox')} نجمة.
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- الشيفرة المصدرية لوكيل Agentic Inbox
+- معرّف النموذج المثبّت وقائمة أدوات الوكيل.
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- سجل تغييرات Cloudflare، مايو 2026
+- تحويل Kimi K2.5 إلى Kimi K2.6.
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- سجل تغييرات Cloudflare، يوليو 2026
+- النماذج التي تتطلب Workers Paid.
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- سجل تغييرات Cloudflare، نوفمبر 2026
+- النماذج الموقوفة ومنها Kimi K2.6.
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- أسعار Cloudflare Email Service
+- حدود الإرسال وأسعاره حسب الخطة.
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- أسعار Cloudflare Workers AI
+- الحصة اليومية المجانية وسعر كل 1,000 Neurons.
+- https://developers.cloudflare.com/workers/platform/pricing/
+- الحد الأدنى لخطة Workers Paid.
+- Agentic Inbox: Cloudflare 메일 AI
+- Agentic Inbox([github.com/cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox))는 Cloudflare가 공개한 무료 오픈소스(Apache 2.0) 이메일 클라이언트로, 본인의 Cloudflare 계정에 배포합니다. 송수신, 대화 묶음, 검색 기능과 답장 초안을 작성하는 내장 AI 에이전트를 제공하며 GitHub 스타는 ${st.ko('agentic-inbox')}입니다. 2026년 4월 23일 이후 업데이트가 없고, Cloudflare 변
+- Agentic Inbox는 GitHub의 Cloudflare 이메일 클라이언트입니다. 2026년 4월 이후 업데이트가 없고 기본 AI 모델 계열이 중단되었습니다. 설치, 비용, 제한을 정리합니다.
+- **Agentic Inbox는 본인의 Cloudflare 계정에 배포하는 무료 오픈소스(Apache 2.0) AI 에이전트 이메일 클라이언트입니다. 2026년 4월 23일 이후 업데이트가 없고 코드에 고정된 모델은 중단되었으므로 코드 수정이 필요할 것으로 보아야 합니다.** AI는 클라우드 서비스인 Cloudflare Workers AI에서 실행되며, 본인 하드웨어에서 실행되는 로컬 AI가 아닙니다.
+- Agentic Inbox는 본인의 Cloudflare 계정에 배포하는 무료 오픈소스(Apache 2.0) AI 에이전트 이메일 클라이언트입니다. 라이선스 비용은 없습니다. 일반 발송에는 Workers Paid 요금제(계정당 월 최소 $5)가 필요하며, 포함 한도를 넘는 사용량은 별도입니다.
+- 내장 AI 에이전트는 읽기, 검색, 초안 작성, 정리용 9개 도구를 제공합니다. 발송은 할 수 없고 고정된 Workers AI 모델은 중단되었습니다
+- `/mcp`의 MCP 서버는 발송과 삭제를 포함한 13개 도구를 제공하며 메일함별 권한은 없습니다. 접근 경계는 Cloudflare Access뿐입니다
+- GitHub 스타 ${st.ko('agentic-inbox')}, 2026년 4월 생성, 2026년 4월 23일 이후 업데이트 없음
+- 코드는 Cloudflare Workers AI의 클라우드 모델 `@cf/moonshotai/kimi-k2.5`를 호출합니다. Cloudflare는 이를 Kimi K2.6으로 전환했고 2026년 11월 20일 K2.6을 중단했습니다
+- GitHub 스타 ${st.ko('agentic-inbox')}, 포크 약 1,200개
+- 유지보수 경고: 2026년 4월 23일 이후 업데이트가 없습니다(main 브랜치의 최신 커밋은 2026년 4월 17일). 유지보수가 중단되었을 수 있으며 Cloudflare 변경 기록에 따르면 연결되는 AI 모델은 중단되었습니다. 사용 전에 저장소를 확인하십시오.
+- 규모: GitHub 스타 ${st.ko('agentic-inbox')}, 포크 약 1,200개, 열린 Issue 29건, 열린 Pull Request 39건
+- GitHub에 기록된 마지막 푸시는 2026년 4월 23일이며 main 브랜치의 최신 커밋은 2026년 4월 17일입니다
+- 2026년 11월 20일: Cloudflare가 고정된 Kimi K2.5 요청이 전환되던 Kimi K2.6을 중단했습니다
+- **내장 AI 에이전트**: 목록, 읽기, 대화 보기, 검색, 초안 작성, 읽음 표시, 이동, 초안 삭제의 9개 도구를 갖춘 사이드 패널이며 Cloudflare Agents SDK(`AIChatAgent`)와 AI SDK v6으로 구축되었습니다. 발송 도구는 없습니다
+- **`/mcp`의 MCP 서버**: 외부 AI 클라이언트(README는 Claude Code와 Cursor를 예로 듭니다)에 `send_reply`, `send_email`, `delete_email`을 포함한 13개 도구를 제공하며 `mailboxId`로 메일함을 지정합니다
+- **모델 ID를 바꾸기 전까지는 실패한다고 보아야 합니다.** 소스 코드는 `@cf/moonshotai/kimi-k2.5`를 두 곳에 고정해 두었고 2026년 4월 이후 바뀌지 않았지만 Cloudflare의 모델 목록은 바뀌었습니다. PromptQuorum은 앱을 배포해 이 동작을 확인하지 않았습니다.
+- 2026년 5월 30일: Cloudflare가 Kimi K2.5 요청을 [Kimi K2.6으로 전환](https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/)
+- 2026년 7월 28일: Kimi K2.6이 [Workers Paid 전용](https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/)으로 변경
+- 2026년 11월 20일: Cloudflare가 [Kimi K2.6을 중단](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/)했으며, 중단된 모델 요청은 `410 Gone`을 반환합니다
+- [2026년 10월에 열린 Issue](https://github.com/cloudflare/agentic-inbox/issues/77)는 어시스턴트가 응답하지 않는다고 보고합니다
+- 우회 방법(PromptQuorum 미검증): `workers/agent/index.ts`의 ID를 Cloudflare가 대체 모델로 제안한 `@cf/google/gemma-4-26b-a4b-it` 같은 도구 호출 지원 모델로 바꾼 뒤 다시 배포합니다
+- 소스 코드상 메일 수신, 저장, 검색은 이 모델에 의존하지 않습니다.
+- AI 에이전트가 메일을 보내거나 악성 메일에 속을 수 있습니까
+- **내장 에이전트는 초안만 작성하지만 연결된 MCP 클라이언트는 메일을 발송하고 삭제할 수 있습니다.** 두 가지 모두 소스 코드에서 확인됩니다.
+- 내장 에이전트에는 발송 도구가 없으며 초안은 웹 화면에서 검토해 직접 보냅니다
+- MCP 발송 도구는 클라이언트에 먼저 확인받도록 요청하지만, 이는 AI 클라이언트에 대한 지시이지 기술적 차단이 아닙니다
+- 자동 초안 작성 전에 Llama 3.1 8B가 수신 메일의 프롬프트 인젝션을 검사하며, 탐지되거나 검사에 실패하면 초안을 만들지 않습니다
+- 두 번째 모델인 Llama 4 Scout가 초안을 교정해 남은 에이전트 설명을 제거합니다
+- 로컬 개발 환경이 아니면 Cloudflare Access를 설정하지 않은 상태에서는 앱이 실행되지 않습니다
+- 검사는 프롬프트 인젝션 위험을 낮추지만 없애지는 않습니다. 모든 초안을 읽고 MCP 클라이언트에서 발송과 삭제에 수동 승인을 요구하십시오.
+- README의 "Deploy to Cloudflare" 버튼을 누르고 메일을 받을 도메인을 입력하면 Cloudflare가 R2, Durable Objects, Workers AI를 준비합니다. 이어서 "After deploying" 단계에 따라 Cloudflare Access와 Email Routing을 설정하고 메일함을 만듭니다. AI 에이전트를 쓰려면 중단된 모델 ID를 교체합니다.
+- 설계상의 동작이며 유효한 모델 ID가 필요합니다. 메일박스가 설정되면 내장된 Email Agent가 새로 수신된 메시지를 자동으로 읽고 사이드 패널에 답장 초안을 생성합니다. 사용자는 초안을 검토하고 필요하면 수정한 뒤 발송 전 명시적으로 확인합니다 — 에이전트가 스스로 판단해서 이메일을 보내는 일은 없습니다.
+- Claude Code나 Cursor 같은 MCP 클라이언트를 `/mcp` 엔드포인트에 연결하고 `mailboxId`를 지정합니다. 해당 메일함에서 읽기, 검색, 초안 작성, 발송, 삭제가 가능하며 계정 전체의 Access 정책이 적용됩니다. 발송과 삭제의 수동 승인을 유지하십시오.
+- Workers Paid는 계정당 월 최소 $5입니다. Free 요금제에서는 인증된 수신 주소로만 발송할 수 있습니다. Paid에는 월 3,000건의 발송이 포함되고 이후 1,000건당 $0.35입니다. Email Routing 수신은 두 요금제 모두 무제한입니다
+- Workers AI는 하루 10,000 Neurons를 무료로 제공하고 이후 Workers Paid에서 1,000 Neurons당 $0.011이며, 일부 모델은 Workers Paid가 필요합니다. R2에는 10 GB-month의 무료 저장 공간이 있습니다. 총비용은 메일량과 에이전트 사용량에 따라 달라집니다
+- Agentic Inbox는 이미 Cloudflare를 사용하고 이메일 전용 도구가 필요하며 코드를 직접 유지보수할 수 있는 개발자에게 맞습니다. 2026년 4월 23일 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다.
+- 유지보수되는 프로젝트가 필요한 경우: 태그 릴리스가 없고 2026년 4월 23일 이후 업데이트가 없습니다
+- 내장 에이전트는 초안만 저장하며 발송은 직접 합니다. MCP로 연결한 외부 클라이언트에는 `send_email`과 `send_reply` 도구가 있으므로 확인 여부는 해당 클라이언트 설정에 달려 있습니다.
+- 소프트웨어는 무료 오픈소스입니다. 운영 비용은 Cloudflare 요금이며, 일반 발송에는 Workers Paid(계정당 월 최소 $5)가 필요하고 포함 한도를 넘는 사용량은 별도입니다.
+- 예. `/mcp`의 MCP 서버가 읽기, 검색, 초안 작성, 발송, 삭제를 포함한 13개 도구를 제공합니다. Claude Code나 Cursor 같은 클라이언트는 `mailboxId`로 메일함을 선택하며 계정 전체에 하나의 Cloudflare Access 정책이 적용됩니다.
+- Cloudflare, Inc.가 "Email for Agents" 블로그 글과 함께 공개했습니다. 저장소는 2026년 4월 23일 이후 업데이트되지 않았습니다.
+- 내장 에이전트는 보내지 않습니다. 발송 도구가 없고 초안만 저장합니다. MCP로 연결한 클라이언트에는 발송 도구가 있습니다.
+- Agentic Inbox는 아직 유지보수됩니까?
+- 그렇지 않을 수 있습니다. 마지막 푸시는 2026년 4월 23일이고 릴리스는 없습니다. 확인 시점에 열린 Pull Request가 39건이므로 사용 전에 저장소를 확인하십시오.
+- Agentic Inbox의 AI 어시스턴트가 응답하지 않는 이유는 무엇입니까?
+- 모델이 원인일 가능성이 큽니다. 코드는 Kimi K2.5를 호출하는데 Cloudflare는 이를 Kimi K2.6으로 전환한 뒤 2026년 11월 20일에 중단했습니다. `workers/agent/index.ts`의 모델 ID를 바꾸고 다시 배포하십시오. PromptQuorum은 이 방법을 검증하지 않았습니다.
+- Agentic Inbox의 GitHub 저장소는 어디입니까?
+- 원본 저장소는 [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)입니다. 다른 계정에도 같은 이름의 포크와 사본이 있으므로 배포 전에 소유자를 확인하십시오.
+- Cloudflare의 소스 저장소(Apache 2.0)이며 스타는 ${st.ko('agentic-inbox')}입니다.
+- https://github.com/cloudflare/agentic-inbox/blob/main/workers/agent/index.ts
+- 고정된 모델 ID와 에이전트 도구 목록입니다.
+- https://developers.cloudflare.com/changelog/post/2026-05-08-planned-model-deprecations/
+- Cloudflare 변경 기록(2026년 5월)
+- Kimi K2.5에서 Kimi K2.6으로의 전환.
+- https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/
+- Cloudflare 변경 기록(2026년 7월)
+- https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/
+- Cloudflare 변경 기록(2026년 11월)
+- https://developers.cloudflare.com/email-service/platform/pricing/
+- Cloudflare Email Service 요금
+- https://developers.cloudflare.com/workers-ai/platform/pricing/
+- 일일 무료 한도와 1,000 Neurons당 가격.
+- https://developers.cloudflare.com/workers/platform/pricing/
