@@ -10793,6 +10793,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "locul-review",
+        "title": "Locul Review: Scheduled AI Bots on Mac and Windows",
+        "url": "/power-local-llm/locul-review",
+        "dateModified": "2026-12-14",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ollitert-review",
         "title": "OlliteRT Review: Turn an Android Phone Into a Local LLM Server",
         "url": "/power-local-llm/ollitert-review",
@@ -10830,17 +10838,9 @@
         "url": "/power-local-llm/photoview-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "rapr-ai-review",
-        "title": "RAPR AI Review: Local Desktop Command Center for Ollama, Claude and Gemini",
-        "url": "/power-local-llm/rapr-ai-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "FluidVoice": {
@@ -15001,22 +15001,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlxcel-review",
-        "title": "mlxcel Review: Rust-Native MLX Inference Runtime",
-        "url": "/power-local-llm/mlxcel-review",
+        "slug": "locul-review",
+        "title": "Locul Review: Scheduled AI Bots on Mac and Windows",
+        "url": "/power-local-llm/locul-review",
         "dateModified": "2026-12-14",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "surf-review",
-        "title": "Deta Surf Review: Open-Source AI Notebook for Local AI",
-        "url": "/power-local-llm/surf-review",
+        "slug": "mlxcel-review",
+        "title": "mlxcel Review: Rust-Native MLX Inference Runtime",
+        "url": "/power-local-llm/mlxcel-review",
         "dateModified": "2026-12-14",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 308,
+    "totalCount": 309,
     "capped": true
   },
   "Qdrant": {
@@ -17403,6 +17403,36 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Locul": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "locul-review",
+        "title": "Locul Review: Scheduled AI Bots on Mac and Windows",
+        "url": "/power-local-llm/locul-review",
+        "dateModified": "2026-12-14",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-app-alternatives",
+        "title": "Local LLM App Alternatives in 2026: Options to LM Studio, Ollama, Open WebUI and PocketPal AI",
+        "url": "/power-local-llm/local-llm-app-alternatives",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Vanta": {

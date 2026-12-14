@@ -1085,6 +1085,7 @@ const HUB_THEMES: Array<{
       'halo-review',
       'sentient-os-review',
       'rowboat-review',
+      'locul-review',
       'metagpt-review',
       'nvidia-g-assist-review',
       'odysseus-review',

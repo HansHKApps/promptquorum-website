@@ -2019,6 +2019,11 @@
     "urlSlug": "local-ai-huaxiaoman-review",
     "url": "/power-local-llm/local-ai-huaxiaoman-review"
   },
+  "locul": {
+    "cluster": "power-local-llm",
+    "urlSlug": "locul-review",
+    "url": "/power-local-llm/locul-review"
+  },
   "vanta-client": {
     "cluster": "power-local-llm",
     "urlSlug": "vanta-client-review",
