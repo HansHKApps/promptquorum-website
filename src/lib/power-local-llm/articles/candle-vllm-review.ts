@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The server code shows no API-key check on its endpoints',
           'Its CORS rule accepts requests from any web origin',
         ],
-        note: 'For single-machine use, start it with `--h 127.0.0.1`. For network access, put it behind a firewall or an authenticating reverse proxy.',
+        note: 'For single-machine use, start it with `--h 127.0.0.1`. For network access, put it behind a firewall or an authenticating reverse proxy. The optional web UI (`--ui-server`) listens on `0.0.0.0` even then, so block its port if others share the network.',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -567,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Im Servercode ist keine API-Key-Prüfung für die Endpunkte zu finden',
           'Die CORS-Regel akzeptiert Anfragen von jeder Web-Herkunft',
         ],
-        note: 'Für die Nutzung auf nur einem Rechner starten Sie den Server mit `--h 127.0.0.1`. Für den Netzwerkzugriff gehört er hinter eine Firewall oder einen Reverse-Proxy mit Authentifizierung.',
+        note: 'Für die Nutzung auf nur einem Rechner starten Sie den Server mit `--h 127.0.0.1`. Für den Netzwerkzugriff gehört er hinter eine Firewall oder einen Reverse-Proxy mit Authentifizierung. Die optionale Weboberfläche (`--ui-server`) lauscht auch dann auf `0.0.0.0`; sperren Sie ihren Port in geteilten Netzen.',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le code du serveur ne montre aucune vérification de clé API sur ses points d\'accès',
           'La règle CORS accepte les requêtes de toute origine web',
         ],
-        note: 'Pour un usage sur une seule machine, lancez-le avec `--h 127.0.0.1`. Pour un accès réseau, placez-le derrière un pare-feu ou un proxy inverse avec authentification.',
+        note: 'Pour un usage sur une seule machine, lancez-le avec `--h 127.0.0.1`. Pour un accès réseau, placez-le derrière un pare-feu ou un proxy inverse avec authentification. L\'interface web optionnelle (`--ui-server`) écoute même alors sur `0.0.0.0` : bloquez son port sur un réseau partagé.',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'サーバーのコードにはエンドポイントのAPIキー確認が見当たりません',
           'CORS設定はあらゆるWebオリジンからのリクエストを受け付けます',
         ],
-        note: '1台だけで使う場合は`--h 127.0.0.1`を付けて起動してください。ネットワーク越しに使う場合は、ファイアウォールか認証付きリバースプロキシの内側に置いてください。',
+        note: '1台だけで使う場合は`--h 127.0.0.1`を付けて起動してください。ネットワーク越しに使う場合は、ファイアウォールか認証付きリバースプロキシの内側に置いてください。任意のWeb UI（`--ui-server`）はその場合も`0.0.0.0`で待ち受けるため、共有ネットワークではそのポートを遮断してください。',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -1714,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '先检查网络默认设置',
         content: '**candle-vllm默认监听`0.0.0.0`，也就是机器的所有网络接口，而不只是本机。** 以下几点来自对服务器源码的阅读。',
         items: ['监听地址默认为`0.0.0.0`，端口2000', '服务器代码中没有对接口做API密钥校验', 'CORS规则接受任意网页来源的请求'],
-        note: '单机使用时请用`--h 127.0.0.1`启动；需要网络访问时，请放在防火墙或带身份验证的反向代理之后。',
+        note: '单机使用时请用`--h 127.0.0.1`启动；需要网络访问时，请放在防火墙或带身份验证的反向代理之后。可选的Web界面（`--ui-server`）即使如此仍监听`0.0.0.0`，在共享网络中请封锁其端口。',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -2088,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El código del servidor no muestra comprobación de clave API en sus endpoints',
           'La regla CORS acepta peticiones de cualquier origen web',
         ],
-        note: 'Para usarlo en un solo equipo, arráncalo con `--h 127.0.0.1`. Para acceso por red, colócalo detrás de un cortafuegos o de un proxy inverso con autenticación.',
+        note: 'Para usarlo en un solo equipo, arráncalo con `--h 127.0.0.1`. Para acceso por red, colócalo detrás de un cortafuegos o de un proxy inverso con autenticación. La interfaz web opcional (`--ui-server`) sigue escuchando en `0.0.0.0`: bloquea su puerto en redes compartidas.',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -2477,7 +2477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O código do servidor não mostra verificação de chave de API nos endpoints',
           'A regra de CORS aceita requisições de qualquer origem web',
         ],
-        note: 'Para uso em uma só máquina, inicie com `--h 127.0.0.1`. Para acesso pela rede, coloque atrás de um firewall ou de um proxy reverso com autenticação.',
+        note: 'Para uso em uma só máquina, inicie com `--h 127.0.0.1`. Para acesso pela rede, coloque atrás de um firewall ou de um proxy reverso com autenticação. A interface web opcional (`--ui-server`) continua escutando em `0.0.0.0`: bloqueie a porta dela em redes compartilhadas.',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -2866,7 +2866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لا تُظهر شيفرة الخادم أي تحقق من مفتاح API على نقاط الوصول',
           'تقبل قاعدة CORS الطلبات من أي مصدر ويب',
         ],
-        note: 'للاستخدام على جهاز واحد شغّله بالخيار `--h 127.0.0.1`. وللوصول عبر الشبكة ضعه خلف جدار ناري أو وكيل عكسي يتحقق من الهوية.',
+        note: 'للاستخدام على جهاز واحد شغّله بالخيار `--h 127.0.0.1`. وللوصول عبر الشبكة ضعه خلف جدار ناري أو وكيل عكسي يتحقق من الهوية. وتظل واجهة الويب الاختيارية (`--ui-server`) تستمع على `0.0.0.0`، فاحجب منفذها في الشبكات المشتركة.',
       },
       vsVllm: {
         id: 'vs-vllm',
@@ -3248,7 +3248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '네트워크 기본 설정부터 확인',
         content: '**candle-vllm은 기본적으로 `0.0.0.0`, 즉 내 컴퓨터뿐 아니라 기기의 모든 네트워크 인터페이스에서 대기합니다.** 아래 내용은 서버 소스 코드를 읽고 확인한 것입니다.',
         items: ['기본 바인드 주소는 `0.0.0.0`, 포트는 2000', '서버 코드에는 엔드포인트의 API 키 확인 절차가 없습니다', 'CORS 규칙은 모든 웹 출처의 요청을 허용합니다'],
-        note: '한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하십시오. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두십시오.',
+        note: '한 대에서만 쓴다면 `--h 127.0.0.1`로 실행하십시오. 네트워크로 접근하려면 방화벽이나 인증 기능이 있는 리버스 프록시 뒤에 두십시오. 선택형 웹 UI(`--ui-server`)는 이 경우에도 `0.0.0.0`에서 대기하므로 공유망에서는 해당 포트를 차단하십시오.',
       },
       vsVllm: {
         id: 'vs-vllm',
