@@ -47,10 +47,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Yes, if you want one native app that talks to Ollama or llama.cpp, drives ComfyUI, and ties into Home Assistant or Proxmox, and you are on iOS 26 or macOS 26. Skip it if you need open source or Android: the code is not public and only Apple platforms are listed. Enchanted is the free open-source alternative for Ollama on iOS.',
         bullets: [
-          'What it connects to: Ollama, llama.cpp, ComfyUI and on-device models.',
+          'Free download with in-app purchases: Tina Pro $1.99 and a $12.99 yearly option.',
+          'Connects to Ollama, llama.cpp and on-device models; image generation via ComfyUI with a node editor.',
+          'Integrations listed for Home Assistant, Firecrawl, Proxmox and RunPod.',
+          'Needs iOS, macOS (Apple silicon) or visionOS 26.0 or later.',
+          'Closed source; the privacy label lists usage and diagnostics data, not linked to you.',
           'Your server must accept network connections before the iPhone can reach it.',
-          'Newer releases add MCP server integration and an SSH client.',
-          'The developer\'s policy says chat text and server addresses are not sent to them.',
         ],
         updatedDate: '2026-12-14',
       },
@@ -331,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Tina free?',
-            a: 'It is free to download. In-app purchases are listed, and the version history shows that the free tier has limits.',
+            a: 'It is free to download with in-app purchases: Tina Pro at $1.99 and a yearly option at $12.99, as shown on the App Store listing.',
           },
           {
             q: 'Who makes Tina?',
@@ -437,10 +439,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ja, wenn Sie eine native App möchten, die mit Ollama oder llama.cpp spricht, ComfyUI steuert und sich mit Home Assistant oder Proxmox verbindet, und Sie iOS 26 oder macOS 26 nutzen. Verzichten Sie darauf, wenn Sie Open Source oder Android brauchen: Der Code ist nicht öffentlich, und es sind nur Apple-Plattformen gelistet. Enchanted ist die kostenlose, quelloffene Alternative für Ollama unter iOS.',
         bullets: [
-          'Verbindet sich mit: Ollama, llama.cpp, ComfyUI und On-Device-Modellen.',
+          'Kostenloser Download mit In-App-Käufen: Tina Pro für 1,99 € und eine jährliche Option für 14,99 €.',
+          'Verbindet sich mit Ollama, llama.cpp und On-Device-Modellen; Bildgenerierung über ComfyUI mit Node-Editor.',
+          'Gelistete Integrationen: Home Assistant, Firecrawl, Proxmox und RunPod.',
+          'Benötigt iOS, macOS (Apple silicon) oder visionOS 26.0 oder neuer.',
+          'Nicht quelloffen; die Datenschutzangabe listet Nutzungs- und Diagnosedaten, die nicht mit Ihnen verknüpft sind.',
           'Ihr Server muss Netzwerkverbindungen annehmen, bevor das iPhone ihn erreicht.',
-          'Neuere Versionen ergänzen eine MCP-Server-Anbindung und einen SSH-Client.',
-          'Laut Datenschutzerklärung gehen Chattexte und Serveradressen nicht an den Entwickler.',
         ],
         updatedDate: '2026-12-14',
       },
@@ -721,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Tina kostenlos?',
-            a: 'Der Download ist kostenlos. Es sind In-App-Käufe gelistet, und die Versionshistorie zeigt, dass die Gratisstufe Grenzen hat.',
+            a: 'Der Download ist kostenlos, mit In-App-Käufen: Tina Pro für 1,99 € und eine jährliche Option für 14,99 €, wie im App-Store-Eintrag angezeigt.',
           },
           {
             q: 'Wer entwickelt Tina?',
@@ -827,10 +831,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oui, si vous voulez une seule application native qui dialogue avec Ollama ou llama.cpp, pilote ComfyUI et s\'intègre à Home Assistant ou Proxmox, et que vous êtes sous iOS 26 ou macOS 26. Passez votre chemin si vous avez besoin d\'open source ou d\'Android : le code n\'est pas public et seules les plateformes Apple sont listées. Enchanted est l\'alternative open source gratuite pour Ollama sur iOS.',
         bullets: [
-          'Connexions : Ollama, llama.cpp, ComfyUI et modèles sur l\'appareil.',
+          'Téléchargement gratuit avec achats intégrés : Tina Pro à 1,99 € et une option annuelle à 14,99 €.',
+          'Se connecte à Ollama, llama.cpp et à des modèles sur l\'appareil ; génération d\'images via ComfyUI avec éditeur de nœuds.',
+          'Intégrations listées pour Home Assistant, Firecrawl, Proxmox et RunPod.',
+          'Nécessite iOS, macOS (Apple silicon) ou visionOS 26.0 ou ultérieur.',
+          'Code source fermé ; l\'étiquette de confidentialité liste des données d\'usage et de diagnostic, non liées à vous.',
           'Votre serveur doit accepter les connexions réseau pour que l\'iPhone l\'atteigne.',
-          'Les versions récentes ajoutent l\'intégration de serveurs MCP et un client SSH.',
-          'Selon la politique de confidentialité, les messages et adresses de serveur ne sont pas envoyés au développeur.',
         ],
         updatedDate: '2026-12-14',
       },
@@ -1111,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Tina est-elle gratuite ?',
-            a: 'Elle se télécharge gratuitement. Des achats intégrés sont listés, et l\'historique des versions montre que l\'offre gratuite est limitée.',
+            a: 'Elle se télécharge gratuitement, avec des achats intégrés : Tina Pro à 1,99 € et une option annuelle à 14,99 €, comme indiqué sur la fiche App Store.',
           },
           {
             q: 'Qui développe Tina ?',
@@ -1217,10 +1223,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'はい、Ollamaやllama.cppと接続し、ComfyUIを操作し、Home AssistantやProxmoxとも連携できるネイティブアプリを1つ求めていて、iOS 26またはmacOS 26を使っているならおすすめです。オープンソースやAndroid版が必要なら見送ってください。コードは公開されておらず、記載されているのはAppleのプラットフォームだけです。iOSでOllamaを使う無料のオープンソースの代替アプリはEnchantedです。',
         bullets: [
-          '接続先はOllama、llama.cpp、ComfyUI、端末上のモデルです。',
+          'ダウンロードは無料でアプリ内課金あり:Tina Proは¥300、年額プランは¥2,000。',
+          'Ollama、llama.cpp、オンデバイスモデルに接続。ComfyUIによる画像生成はノードエディタ付き。',
+          'Home Assistant、Firecrawl、Proxmox、RunPodとの連携が記載されている。',
+          'iOS、macOS(Apple silicon)、visionOSのいずれも26.0以降が必要。',
+          'クローズドソース。プライバシー表示には、ユーザーに紐付かない利用状況と診断データが記載されている。',
           'iPhoneから接続するには、サーバー側でネットワーク接続を許可する必要があります。',
-          '最近のバージョンでMCPサーバー連携とSSHクライアントが追加されました。',
-          '開発者のポリシーでは、会話文とサーバーアドレスは開発者に送られないとされています。',
         ],
         updatedDate: '2026-12-14',
       },
@@ -1501,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Tinaは無料ですか?',
-            a: 'ダウンロードは無料です。アプリ内課金があり、バージョン履歴から無料枠には上限があることがわかります。',
+            a: 'ダウンロードは無料で、App Storeの掲載情報のとおり、アプリ内課金としてTina Proが¥300、年額プランが¥2,000で提供されています。',
           },
           {
             q: 'Tinaを開発しているのは誰ですか?',
@@ -1607,10 +1615,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           '如果您想要一款原生应用，既能连接Ollama或llama.cpp、驱动ComfyUI，又能接入Home Assistant或Proxmox，并且使用iOS 26或macOS 26，那么值得。如果您需要开源或Android版本，则可以跳过：代码并未公开，且只列出了Apple平台。Enchanted是适用于iOS上Ollama的免费开源替代方案。',
         bullets: [
-          '可连接：Ollama、llama.cpp、ComfyUI和设备端模型。',
+          '免费下载，含应用内购买：Tina Pro $1.99，以及$12.99的年度选项。',
+          '可连接Ollama、llama.cpp和设备端模型；通过ComfyUI生成图像，并带有节点编辑器。',
+          '列出的集成包括Home Assistant、Firecrawl、Proxmox和RunPod。',
+          '需要iOS、macOS（Apple silicon）或visionOS 26.0或更高版本。',
+          '闭源；隐私标签列出了使用情况和诊断数据，且不与您关联。',
           '服务器需要先允许网络连接，iPhone才能访问。',
-          '近期版本新增MCP服务器集成和SSH客户端。',
-          '开发者的隐私政策称，对话文本和服务器地址不会发送给开发者。',
         ],
         updatedDate: '2026-12-14',
       },
@@ -1891,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Tina免费吗？',
-            a: '可免费下载。页面列有应用内购买，版本记录显示免费版有限额。',
+            a: '可免费下载，含应用内购买：Tina Pro $1.99和$12.99的年度选项，见App Store页面。',
           },
           {
             q: 'Tina是谁开发的？',
@@ -1997,10 +2007,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Sí, si quieres una única app nativa que hable con Ollama o llama.cpp, controle ComfyUI y se conecte con Home Assistant o Proxmox, y tienes iOS 26 o macOS 26. Descártala si necesitas código abierto o Android: el código no es público y solo figuran plataformas de Apple. Enchanted es la alternativa gratuita y de código abierto para Ollama en iOS.',
         bullets: [
-          'Se conecta a: Ollama, llama.cpp, ComfyUI y modelos en el dispositivo.',
+          'Descarga gratuita con compras dentro de la app: Tina Pro a 1,99 € y una opción anual de 14,99 €.',
+          'Se conecta a Ollama, llama.cpp y modelos en el dispositivo; generación de imágenes con ComfyUI y un editor de nodos.',
+          'Integraciones indicadas para Home Assistant, Firecrawl, Proxmox y RunPod.',
+          'Requiere iOS, macOS (Apple silicon) o visionOS 26.0 o posterior.',
+          'Código cerrado; la etiqueta de privacidad indica datos de uso y diagnóstico, no vinculados a ti.',
           'Tu servidor debe aceptar conexiones de red para que el iPhone lo alcance.',
-          'Las versiones recientes añaden integración con servidores MCP y un cliente SSH.',
-          'Según su política de privacidad, los chats y las direcciones de servidor no se envían al desarrollador.',
         ],
         updatedDate: '2026-12-14',
       },
@@ -2281,7 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es gratis Tina?',
-            a: 'Se descarga gratis. Figuran compras dentro de la app y el historial de versiones muestra que el plan gratuito tiene límites.',
+            a: 'Se descarga gratis con compras dentro de la app: Tina Pro a 1,99 € y una opción anual a 14,99 €, según la ficha de la App Store.',
           },
           {
             q: '¿Quién desarrolla Tina?',
@@ -2387,10 +2399,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Sim, se você quer um único aplicativo nativo que fale com o Ollama ou o llama.cpp, controle o ComfyUI e se integre ao Home Assistant ou ao Proxmox, e está no iOS 26 ou macOS 26. Não vale a pena se você precisa de código aberto ou de Android: o código não é público e só plataformas Apple são listadas. O Enchanted é a alternativa gratuita e de código aberto para o Ollama no iOS.',
         bullets: [
-          'Conecta-se a: Ollama, llama.cpp, ComfyUI e modelos no aparelho.',
+          'Download gratuito com compras no aplicativo: Tina Pro por R$ 12,90 e uma opção anual de R$ 79,90.',
+          'Conecta-se ao Ollama, ao llama.cpp e a modelos no dispositivo; geração de imagens via ComfyUI com editor de nós.',
+          'Integrações listadas para Home Assistant, Firecrawl, Proxmox e RunPod.',
+          'Exige iOS, macOS (Apple silicon) ou visionOS 26.0 ou posterior.',
+          'Código fechado; o selo de privacidade lista dados de uso e diagnóstico, não vinculados a você.',
           'Seu servidor precisa aceitar conexões de rede para o iPhone alcançá-lo.',
-          'Versões recentes adicionam integração com servidores MCP e um cliente SSH.',
-          'Segundo a política de privacidade, conversas e endereços de servidor não são enviados ao desenvolvedor.',
         ],
         updatedDate: '2026-12-14',
       },
@@ -2671,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Tina é gratuito?',
-            a: 'Ele é gratuito para baixar. Há compras no aplicativo listadas, e o histórico de versões mostra que o plano gratuito tem limites.',
+            a: 'Ele é gratuito para baixar, com compras no aplicativo: o Tina Pro por R$ 12,90 e uma opção anual de R$ 79,90, conforme a ficha da App Store.',
           },
           {
             q: 'Quem faz o Tina?',
@@ -2777,10 +2791,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'نعم، إذا كنت تريد تطبيقًا أصليًا واحدًا يتحدث مع Ollama أو llama.cpp ويتحكم في ComfyUI ويرتبط بـ Home Assistant أو Proxmox، وكنت تستخدم iOS 26 أو macOS 26. تجاوزه إذا كنت تحتاج إلى مصدر مفتوح أو أندرويد: الشيفرة غير متاحة وتُدرج منصات Apple فقط. يظل Enchanted البديل المجاني ومفتوح المصدر لـ Ollama على iOS.',
         bullets: [
-          'يتصل بـ: Ollama وllama.cpp وComfyUI ونماذج على الجهاز.',
+          'تنزيل مجاني مع مشتريات داخل التطبيق: Tina Pro بسعر $1.99 وخيار سنوي بسعر $12.99.',
+          'يتصل بـ Ollama وllama.cpp والنماذج على الجهاز؛ وتوليد الصور عبر ComfyUI مع محرر عُقد (node editor).',
+          'تكاملات مدرجة مع Home Assistant وFirecrawl وProxmox وRunPod.',
+          'يتطلب iOS أو macOS (Apple silicon) أو visionOS بالإصدار 26.0 أو أحدث.',
+          'مغلق المصدر؛ وتدرج تسمية الخصوصية بيانات الاستخدام والتشخيص، غير مرتبطة بهويتك.',
           'يجب أن يقبل خادمك اتصالات الشبكة حتى يصل إليه iPhone.',
-          'تضيف الإصدارات الأخيرة تكامل خوادم MCP وعميل SSH.',
-          'تقول سياسة الخصوصية إن نصوص المحادثات وعناوين الخوادم لا تُرسل إلى المطوّر.',
         ],
         updatedDate: '2026-12-14',
       },
@@ -3061,7 +3077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Tina مجاني؟',
-            a: 'تنزيله مجاني. تُدرج مشتريات داخل التطبيق، ويظهر من سجل الإصدارات أن النسخة المجانية لها حدود.',
+            a: 'تنزيله مجاني مع مشتريات داخل التطبيق: Tina Pro بسعر $1.99 وخيار سنوي بسعر $12.99، كما تعرض صفحة App Store.',
           },
           {
             q: 'من يطوّر Tina؟',
@@ -3167,10 +3183,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           '네, Ollama나 llama.cpp와 연결하고, ComfyUI를 제어하고, Home Assistant나 Proxmox와도 연동되는 네이티브 앱 하나를 원하며 iOS 26 또는 macOS 26을 사용한다면 그렇습니다. 오픈소스나 안드로이드가 필요하다면 건너뛰세요. 코드가 공개되어 있지 않고 Apple 플랫폼만 지원됩니다. iOS에서 Ollama를 쓰는 무료 오픈소스 대안은 Enchanted입니다.',
         bullets: [
-          '연결 대상: Ollama, llama.cpp, ComfyUI, 기기 내 모델.',
+          '앱 내 구매가 있는 무료 다운로드: Tina Pro ￦3,300와 연간 옵션 ￦22,000.',
+          'Ollama, llama.cpp, 온디바이스 모델에 연결; 노드 편집기를 갖춘 ComfyUI로 이미지 생성.',
+          'Home Assistant, Firecrawl, Proxmox, RunPod 연동이 표시되어 있음.',
+          'iOS, macOS(Apple silicon) 또는 visionOS 26.0 이상 필요.',
+          '비공개 소스; 개인정보 보호 라벨에는 사용자와 연결되지 않은 사용 및 진단 데이터가 표시됨.',
           '아이폰이 접속하려면 서버가 네트워크 연결을 허용해야 합니다.',
-          '최근 버전에는 MCP 서버 연동과 SSH 클라이언트가 추가되었습니다.',
-          '개발자의 개인정보 처리방침에 따르면 대화 내용과 서버 주소는 개발자에게 전송되지 않습니다.',
         ],
         updatedDate: '2026-12-14',
       },
@@ -3451,7 +3469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Tina는 무료인가요?',
-            a: '내려받기는 무료입니다. 앱 내 구매가 표시되어 있고, 버전 기록을 보면 무료 등급에는 한도가 있습니다.',
+            a: 'App Store 목록에 표시된 대로 내려받기는 무료이며 앱 내 구매가 있습니다. Tina Pro는 ￦3,300, 연간 옵션은 ￦22,000입니다.',
           },
           {
             q: 'Tina는 누가 만드나요?',
