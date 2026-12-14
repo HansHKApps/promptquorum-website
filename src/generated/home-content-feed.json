@@ -6401,63 +6401,63 @@
   {
     "lang": "en",
     "title": "Prompt Engineering for Support Operations: Consistent, Accurate Response Templates",
-    "excerpt": "Design support prompts for triage, escalation, and tone control. Guardrails prevent policy errors. Handoff patterns clarify escalation triggers.",
+    "excerpt": "Design support prompts for triage, escalation, and tone control. Guardrails reduce policy errors. Handoff patterns clarify escalation triggers.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-14",
     "url": "/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Prompt Engineering für Support-Operationen: Konsistente, genaue Antwort-Templates",
-    "excerpt": "Support-Prompts für Triage, Eskalation und Tonsteuerung. Guardrails verhindern Richtlinienfehler. Handoff-Muster klären Eskalations-Trigger.",
+    "excerpt": "Support-Prompts für Triage, Eskalation und Tonsteuerung. Guardrails verringern Richtlinienfehler. Handoff-Muster klären Eskalations-Trigger.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/de/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Prompt Engineering pour les opérations support : templates de réponses cohérents et précis",
-    "excerpt": "Prompts support pour triage, escalade et ton. Guardrails de conformité préviennent les erreurs de politique. Patterns de transfert et escalade.",
+    "excerpt": "Prompts support pour triage, escalade et ton. Guardrails de conformité : moins d'erreurs de politique. Modèles clairs de transfert et d'escalade.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/fr/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "サポートオペレーションのプロンプトエンジニアリング：一貫性のある正確な回答テンプレート",
-    "excerpt": "サポートチームがトリアージ、エスカレーション、トーン制御のプロンプトを設計する方法。ポリシーコンプライアンスガードレールが政策エラーを防ぎます。ハンドオフパターンが人間へのエスカレーショントリガーを明確にします。",
+    "excerpt": "サポートチームがトリアージ、エスカレーション、トーン制御のプロンプトを設計する方法。ポリシーコンプライアンスガードレールが政策エラーを減らします。ハンドオフパターンが人間へのエスカレーショントリガーを明確にします。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/ja/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "支持运营的提示词工程：一致、准确的响应模板",
-    "excerpt": "设计客户支持提示词以实现分诊、升级和语气控制。合规护栏防止策略错误。交接模式阐明人工升级触发器。包括完整模板、实际示例和部署前全面测试清单。",
+    "excerpt": "设计客户支持提示词以实现分诊、升级和语气控制。合规护栏减少策略错误。交接模式阐明人工升级触发器。包括完整模板、实际示例和部署前全面测试清单。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/zh/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Prompt engineering para operaciones de soporte: plantillas de respuesta consistentes y precisas",
-    "excerpt": "Diseña prompts de soporte para triage, escalación y control de tono. Las salvaguardas evitan errores de política y aclaran cuándo escalar un caso.",
+    "excerpt": "Diseña prompts de soporte para triage, escalación y control de tono. Las salvaguardas reducen errores de política y aclaran cuándo escalar un caso.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/es/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Prompt engineering para operações de suporte: modelos de resposta consistentes e precisos",
-    "excerpt": "Projete prompts de suporte para triagem, escalada e controle de tom. As salvaguardas evitam erros de política e esclarecem quando escalar um caso.",
+    "excerpt": "Projete prompts de suporte para triagem, escalada e controle de tom. As salvaguardas reduzem erros de política e esclarecem quando escalar um caso.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/pt/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
@@ -6466,16 +6466,16 @@
     "title": "هندسة البرومبت لعمليات الدعم: قوالب استجابة متسقة ودقيقة",
     "excerpt": "⁨3⁩ أولويات لبرومبتات الدعم: الدقة، والاتساق، والتصعيد. صمّم قوالب للفرز والتصعيد والتحكم في النبرة مع ضمانات الامتثال للسياسات.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/ar/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "고객 지원 운영을 위한 프롬프트 엔지니어링: 일관되고 정확한 응답 템플릿",
-    "excerpt": "분류, 에스컬레이션, 톤 제어를 위한 지원 프롬프트를 설계하십시오. 가드레일이 정책 오류를 방지합니다. 핸드오프 패턴이 에스컬레이션 트리거를 명확히 합니다.",
+    "excerpt": "분류, 에스컬레이션, 톤 제어를 위한 지원 프롬프트를 설계하십시오. 가드레일이 정책 오류를 줄입니다. 핸드오프 패턴이 에스컬레이션 트리거를 명확히 합니다.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/ko/prompt-engineering/prompt-engineering-for-support-operations",
     "cluster": "prompt-engineering"
   },
