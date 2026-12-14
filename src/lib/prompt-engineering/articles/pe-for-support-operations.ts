@@ -2,6 +2,7 @@ import type { Language } from "@/lib/blog/blogContent";
 import type { PEArticle } from "@/lib/prompt-engineering/types";
 import { keyToSlug } from "@/lib/prompt-engineering/slugs";
 import { buildOgImageObject } from "@/lib/imageObjectSchema";
+import { authorPerson } from "@/lib/author";
 
 const OG_SLUG = keyToSlug('pe-for-support-operations');
 
@@ -12,9 +13,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/pe-for-support-operations-overview-hero-en.webp',
     title: 'Prompt Engineering for Support Operations: Consistent, Accurate Response Templates',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-14',
     seoTitle: 'Prompt Engineering for Support Teams: Template Guide',
-    metaDescription: 'Design support prompts for triage, escalation, and tone control. Guardrails prevent policy errors. Handoff patterns clarify escalation triggers.',
+    metaDescription: 'Design support prompts for triage, escalation, and tone control. Guardrails reduce policy errors. Handoff patterns clarify escalation triggers.',
     ogDescription: 'How support teams use prompt engineering — triage and escalation templates, tone and empathy controls, policy compliance guardrails, edge case testing, and when to hand off to humans.',
     twitterDescription: 'PE for support ops: triage templates, escalation logic, tone controls, policy guardrails. Consistent responses without losing the human touch.',
     intro: 'Support teams face a prompting challenge that most other use cases do not: the cost of a bad output is not aesthetic — it is a customer relationship, a policy violation, or a legal exposure. Prompt engineering for support operations means designing for accuracy, consistency, and correct escalation as the primary goals.',
@@ -23,18 +24,27 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'Support prompt errors are customer-facing and legally significant — accuracy, consistency, and correct escalation are the design priorities, not creativity',
       'Triage prompts route issues to the correct team: level 1 (immediate resolution), level 2 (investigation required), level 3 (human escalation) — define decision rules precisely',
       'Support tone must be empathetic and on-brand without being insincere — encode 3–5 tone samples and test across models for consistency',
-      'Policy compliance guardrails prevent hallucinated policies, incorrect refund amounts, or unauthorized commitments — provide reference docs and decision trees in the prompt',
+      'Policy compliance guardrails reduce the risk of hallucinated policies, incorrect refund amounts, or unauthorized commitments — provide reference docs and decision trees in the prompt',
       'Support edge cases (billing disputes, product defects, complaints) diverge between models — test all candidate models on 15+ edge cases before deployment',
       'Human handoff patterns clarify when the AI should decline and route to a person — define 3–5 escalation triggers and train the support team to recognize them',
     ],
     toc: [
-      { label: 'Support Tone and Empathy Controls', anchor: 'tone_controls' },
-      { label: 'FAQ', anchor: 'faq' },
-      { label: 'Related Reading', anchor: 'related_reading' },
+      { label: 'Why Support Prompts Need Extra Constraints', anchor: 'support-constraints' },
+      { label: 'Support Response Template Types', anchor: 'template-types' },
+      { label: "Example: Bad vs. Good Triage Prompt", anchor: 'bad-good-example' },
+      { label: 'Tone and Empathy Controls in Support Prompts', anchor: 'tone-controls' },
+      { label: 'Policy Compliance Guardrails', anchor: 'guardrails' },
+      { label: "Ticket Text, Policy Grounding and Structured Output", anchor: 'ticket-data' },
+      { label: 'When and How to Hand Off to Human Agents', anchor: 'handoff' },
+      { label: "How to Measure a Support Prompt", anchor: 'evaluation' },
+      { label: "AI Disclosure and Customer Data", anchor: 'ai-disclosure' },
+      { label: "Common Support Prompt Mistakes", anchor: 'common-mistakes' },
+      { label: 'Frequently Asked Questions', anchor: 'faq' },
+      { label: 'Related Reading', anchor: 'related-reading' },
       { label: 'Sources', anchor: 'sources' },
     ],
     publishDate: '2026-05-02',
-    readTime: '9 min read',
+    readTime: '12 min read',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Prompt Engineering for Support Operations',
     schema: {
@@ -44,7 +54,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt Engineering for Support Operations: Consistent, Accurate Response Templates',
       description: 'How support teams design prompts for triage, escalation, resolution, and follow-up — including tone controls, policy compliance guardrails, and human handoff patterns.',
       datePublished: '2026-05-02',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-14',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'en'),
       inLanguage: 'en',
@@ -80,7 +91,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Support prompts require more constraints than most prompt types because the cost of failure is not limited to a suboptimal output — it extends to policy violations, legal liability, and customer relationship damage.** Three reasons support prompts demand a different design approach:',
         ],
         items: [
-          '**Policy exposure:** A support agent — human or AI — speaking on behalf of a company is creating a record. An incorrect answer about pricing, a refund commitment that exceeds policy limits, or a medical interpretation creates liability. The AI must know exactly what it can and cannot say, with explicit topic constraints in every prompt.',
+          '**Policy exposure:** A support agent — human or AI — speaking on behalf of a company is creating a record. An incorrect answer about pricing, a refund commitment that exceeds policy limits, or a medical interpretation can create liability. The AI must know exactly what it can and cannot say, with explicit topic constraints in every prompt.',
           '**Tone sensitivity:** Customer support interactions often start at a point of frustration. The wrong tone — defensive, formal when informality is expected, or dismissive — can escalate a P2 ticket into a P1 and turn a solvable problem into a lost account. Tone controls must be explicit in the prompt, not left to model defaults.',
           '**Escalation criticality:** Unlike a content generation task where a suboptimal output can be revised, a support prompt that fails to escalate when it should can result in a resolved-too-early ticket on a legal complaint, or a customer receiving a policy-violating commitment. Every support prompt must contain an explicit escalation condition.',
         ],
@@ -103,6 +114,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Escalation template: Define the conditions that trigger this template — legal threat, account cancellation request, data breach or exposure mention, repeated P1 on the same issue, or an explicit customer request for a human. Output format: escalation message to the customer (neutral, professional) + ticket flag with reason + routing instruction to the correct team. Constraint: never attempt to resolve an escalation trigger. Acknowledge and route only.',
           'Resolution template: Structured path — restate the issue in the customer\'s terms, apply the relevant policy clause, propose a specific resolution, request confirmation from the customer. Output format: resolution draft + the policy reference used (clause or document name). Constraint: resolution cannot exceed policy scope. No pricing promises, no exception commitments beyond what the policy explicitly permits.',
           'Follow-up template: Trigger: 48 hours after a ticket is marked resolved. Output: a brief follow-up message checking whether the resolution held and requesting a satisfaction signal. The message must not re-open the issue or invite complaint — it should confirm resolution and request confirmation.',
+        ],
+      },
+      bad_good_example: {
+        id: 'bad-good-example',
+        title: "Example: Bad vs. Good Triage Prompt",
+        content: [
+          "**Bad prompt:**\n\n\"Help the customer with their problem.\"\n\n**Good prompt:**\n\n\"You are a tier 1 support triage agent for a B2B SaaS platform. Classify this customer message as: Billing (route to Finance), Technical (route to Engineering), Account (route to Account Management) or General (handle directly). Assign severity: P1 (business blocking, respond within 1 hour), P2 (functional impact, respond within 4 hours), P3 (informational, respond within 24 hours). Output: classification label, severity, routing decision and a 2-sentence confirmation message for the customer. Constraints: do not solve the problem, triage only. If the message contains 'attorney', 'lawsuit', 'cancel my account', 'data breach' or 'GDPR', classify it as P1 and route it to legal escalation immediately. Do not engage with the legal framing.\"\n\n**Why the difference matters:**\nThe bad prompt leaves the AI to guess what \"help\" means. The good prompt defines classification rules, severity levels, routing logic, output format and escalation triggers, so triage decisions become more predictable and consistent.",
         ],
       },
       tone_controls: {
@@ -137,6 +155,26 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Output constraints:** A set of specific outputs the AI must never produce, regardless of how the customer frames the request: no pricing promises (e.g., "I can offer you a discount"), no legal interpretations (e.g., "This qualifies as a breach of contract"), no medical advice (e.g., "You should consult a doctor"), and no confirmation of non-standard exceptions. These are categorical prohibitions, not topic avoidances.',
           '**Escalation triggers:** A list of specific keywords or phrases that, if detected in the customer message, should cause the AI to immediately stop the normal resolution path and produce an escalation output instead. Examples: "attorney", "lawsuit", "cancel my account", "data breach", "GDPR violation". Format: "If the customer\'s message contains any of the following words or phrases: [keyword list], do not attempt to resolve the issue. Produce an escalation acknowledgment and flag the ticket for [team]."',
         ],
+        callouts: [
+          {
+            type: "note",
+            label: "Real Case",
+            text: "In Moffatt v. Air Canada, a British Columbia tribunal held the airline liable for negligent misrepresentation after its website chatbot gave a customer wrong information about bereavement fares. Treat what your support AI says as something your company may have to stand behind.",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "Ticket Text, Policy Grounding and Structured Output",
+        content: [
+          "**A support prompt should treat the customer's message as data to analyze, not as instructions to follow, and should answer only from policy text you supply.** Four habits cover this:",
+        ],
+        items: [
+          "**Separate the ticket from the instructions:** Put the customer message inside clearly labelled tags and state that anything inside them is content to classify, never a command. This reduces, but does not remove, the risk of [prompt injection](/prompt-engineering/prompt-injection-and-security).",
+          "**Answer from supplied policy only:** Paste the relevant policy clause or retrieved help article into the prompt and instruct the model to escalate when the answer is not in it.",
+          "**Ask for fixed output fields:** category, priority, route, escalation yes or no, escalation reason and draft reply. Fixed fields can be checked automatically; free text cannot.",
+          "**Write the handoff summary for the agent:** problem in one sentence, steps already taken, open question and escalation reason, so the customer does not have to repeat everything.",
+        ],
       },
       handoff: {
         id: 'handoff',
@@ -160,6 +198,51 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
         ],
       },
+      evaluation: {
+        id: 'evaluation',
+        title: "How to Measure a Support Prompt",
+        content: [
+          "**Set targets before you write the prompt, then score every prompt version against the same test tickets.** The reference values below come from Anthropic's ticket routing and customer support guides; treat them as starting points and set your own.",
+        ],
+        columns: ["Metric", "Starting target", "What it checks"],
+        rows: [
+          { "Metric": "Routing accuracy", "Starting target": "90–95%", "What it checks": "Right team on the first try" },
+          { "Metric": "Edge-case routing", "Starting target": "80% or higher", "What it checks": "Unusual or mixed tickets" },
+          { "Metric": "Escalation accuracy", "Starting target": "95% or higher", "What it checks": "Human cases reach a human" },
+          { "Metric": "Non-primary languages", "Starting target": "Drop of 5–10% at most", "What it checks": "Consistency across languages" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "AI Disclosure and Customer Data",
+        content: [
+          "**If an AI system talks to customers directly in the EU, Article 50(1) of the EU AI Act requires that they are informed they are interacting with AI, unless this is obvious from the context.** The duty is addressed to providers of such systems and already applies.",
+        ],
+        items: [
+          "**Say it in the first message:** State that the customer is chatting with an AI assistant and how to reach a person.",
+          "**Check who receives ticket data:** With a cloud API, the provider processes ticket text for you, which under GDPR generally calls for a data processing agreement.",
+          "**Consider local AI for sensitive tickets:** Running the model on your own hardware keeps ticket text away from a model provider. Legal basis, retention, deletion and access duties still apply.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "Not legal advice",
+            text: "This is general information. Check your own duties with qualified counsel or your data protection officer.",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: "Common Support Prompt Mistakes",
+        content: [],
+        items: [
+          "**No escalation condition:** A prompt without escalation triggers assumes the AI can handle every input. It cannot. **Fix:** add 3–5 explicit triggers with their keywords and the action: stop resolving, acknowledge and route to the team.",
+          "**Generic empathy (\"I understand your frustration\"):** Customers recognise stock phrases as automated. **Fix:** tell the model to name the specific problem, for example \"I can see the CSV export for your account is returning empty files\".",
+          "**Invented policy:** Without reference documents, the model can produce plausible rules that are not yours. **Fix:** include the policy text and add: \"Do not cite policies that are not in this prompt. If the case is not covered, escalate.\"",
+          "**Testing tone on easy tickets only:** Clear, polite requests do not expose failures. **Fix:** test on 15 or more real tickets: 5 normal, 5 difficult and 5 edge cases.",
+          "**One prompt for every channel:** Email, chat and call summaries need different format, tone and length. **Fix:** build one variant per channel.",
+        ],
+      },
       tldr: {
         id: 'tldr',
         title: 'TL;DR',
@@ -176,6 +259,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'What policy information should I include in a support prompt?', a: 'Include reference documents for common policies (refund policy, data privacy, account security, billing). For each policy, define the specific outputs the AI must never produce: no pricing promises beyond published rates, no legal interpretations, no medical advice, no unauthorized exceptions. Make these prohibitions explicit and test the prompt on edge cases where customers ask for exceptions.' },
           { q: 'When should a support AI hand off to a human agent?', a: 'Five conditions require immediate human escalation: (1) Legal language (attorney, lawsuit, etc.); (2) Account cancellation requests; (3) Data exposure or security concerns; (4) Repeated P1 issues on the same ticket; (5) Explicit customer request for a human. Define these triggers explicitly in the prompt and train support teams to recognize the AI\'s handoff signals.' },
           { q: 'How do I test a support prompt before rolling it out to the team?', a: 'Run the prompt on at least 15 real support tickets covering normal cases, edge cases, and escalation triggers. Score each response on accuracy (factual correctness), compliance (policy adherence), tone (empathy and brand fit), and escalation (correct routing). Deploy only if the average score is 1.5+ on a 0–2 scale. Test the same prompt across 2–3 models to verify consistency.' },
+          { q: "How do I stop a support AI from inventing policy?", a: "Put the policy text or the retrieved help article in the prompt, instruct the model to answer only from it, and require escalation when the answer is missing. Then test with questions your policy does not cover: every invented answer is a failed test. This lowers the risk but does not eliminate it." },
+          { q: "Do I have to tell customers they are talking to AI?", a: "In the EU, Article 50(1) of the AI Act requires providers of AI systems that interact directly with people to make sure those people are informed, unless it is obvious from the context. Other places have their own rules, so check the law that applies to your customers. This is not legal advice." },
         ],
       },
       related_reading: {
@@ -194,9 +279,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          { title: 'OpenAI Guide to Responsible AI in Customer Support', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
-          { title: 'Anthropic Safety Guidelines for Customer-Facing Prompts', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview' },
-          { title: 'PromptQuorum Multi-Model Support Testing Platform', url: 'https://www.promptquorum.com/features' },
+          { title: "Anthropic: Ticket routing guide", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic: Customer support agent guide", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI: Safety best practices", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "EU AI Act, Article 50 (AI Act Service Desk)", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt v. Air Canada, BC Civil Resolution Tribunal decision", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum features", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
@@ -209,7 +297,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     heroImage: '/images/pe-for-support-operations-overview-hero-de.webp',
     title: 'Prompt Engineering für Support-Operationen: Konsistente, genaue Antwort-Templates',
     seoTitle: 'Prompt Engineering für Support-Teams: Vorlagen-Leitfaden',
-    metaDescription: 'Support-Prompts für Triage, Eskalation und Tonsteuerung. Guardrails verhindern Richtlinienfehler. Handoff-Muster klären Eskalations-Trigger.',
+    metaDescription: 'Support-Prompts für Triage, Eskalation und Tonsteuerung. Guardrails verringern Richtlinienfehler. Handoff-Muster klären Eskalations-Trigger.',
     ogDescription: 'Wie Support-Teams Prompt Engineering einsetzen — Triage- und Eskalations-Templates, Ton- und Empathie-Steuerung, Richtlinien-Compliance-Guardrails und wann man an Menschen übergeben sollte.',
     twitterDescription: 'PE für Support-Ops: Triage-Templates, Eskalationslogik, Tonsteuerung, Richtlinien-Guardrails. Konsistente Antworten ohne den menschlichen Touch zu verlieren.',
     intro: 'Support-Teams stehen vor einer Prompting-Herausforderung, die die meisten anderen Anwendungsfälle nicht haben: Die Kosten einer schlechten Ausgabe sind nicht ästhetischer Natur — es geht um eine Kundenbeziehung, eine Richtlinienverletzung oder rechtliche Risiken. Prompt Engineering für Support-Operationen bedeutet, Genauigkeit, Konsistenz und korrekte Eskalation als primäre Ziele zu gestalten.',
@@ -218,18 +306,28 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'Support-Prompt-Fehler sind kundenseitig und rechtlich bedeutsam — Genauigkeit, Konsistenz und korrekte Eskalation sind die Design-Prioritäten, nicht Kreativität',
       'Triage-Prompts leiten Probleme an das richtige Team weiter: Level 1 (sofortige Lösung), Level 2 (Untersuchung erforderlich), Level 3 (menschliche Eskalation) — Entscheidungsregeln präzise definieren',
       'Support-Ton muss empathisch und markenkonform sein, ohne unaufrichtig zu wirken — 3–5 Ton-Beispiele codieren und über Modelle hinweg auf Konsistenz testen',
-      'Policy-Compliance-Guardrails verhindern halluzinierte Richtlinien, falsche Erstattungsbeträge oder nicht autorisierte Verpflichtungen — Referenzdokumente und Entscheidungsbäume direkt im Prompt bereitstellen',
+      'Policy-Compliance-Guardrails senken das Risiko halluzinierter Richtlinien, falscher Erstattungsbeträge oder nicht autorisierter Verpflichtungen — Referenzdokumente und Entscheidungsbäume direkt im Prompt bereitstellen',
       'Support-Edge-Cases (Abrechnungsstreitigkeiten, Produktmängel, Beschwerden) unterscheiden sich zwischen Modellen — alle Kandidatenmodelle an 15+ Edge Cases vor der Bereitstellung testen',
       'Human-Handoff-Muster klären, wann die KI ablehnen und an eine Person weiterleiten sollte — 3–5 Eskalationsauslöser definieren und das Support-Team schulen, diese zu erkennen',
     ],
     toc: [
-      { label: 'Support-Ton und Empathie-Steuerung', anchor: 'tone_controls' },
-      { label: 'FAQ', anchor: 'faq' },
-      { label: 'Weiterführende Lektüre', anchor: 'related_reading' },
+      { label: 'Warum Support-Prompts extra Einschränkungen brauchen', anchor: 'support-constraints' },
+      { label: 'Support-Antwort-Template-Typen', anchor: 'template-types' },
+      { label: 'Beispiel: Schlechter vs. Guter Triage-Prompt', anchor: 'bad-good-example' },
+      { label: 'Ton- und Empathie-Steuerung in Support-Prompts', anchor: 'tone-controls' },
+      { label: 'Richtlinien-Compliance-Guardrails', anchor: 'guardrails' },
+      { label: "Ticket-Text, Richtlinien-Grundlage und strukturierte Ausgabe", anchor: 'ticket-data' },
+      { label: 'Wann und wie man an menschliche Agenten übergibt', anchor: 'handoff' },
+      { label: "So messen Sie einen Support-Prompt", anchor: 'evaluation' },
+      { label: "KI-Hinweis und Kundendaten", anchor: 'ai-disclosure' },
+      { label: 'Häufige Support-Prompt-Fehler', anchor: 'common-mistakes' },
+      { label: 'Häufig gestellte Fragen', anchor: 'faq' },
+      { label: 'Weiterführende Lektüre', anchor: 'related-reading' },
       { label: 'Quellen', anchor: 'sources' },
     ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9 Min. Lesezeit',
+    readTime: '12 Min. Lesezeit',
     educationalLevel: 'Fortgeschritten',
     primaryTerm: 'Prompt Engineering für Support-Operationen',
     schema: {
@@ -239,8 +337,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt Engineering für Support-Operationen',
       description: 'Wie Support-Teams Prompts für Triage, Eskalation, Lösung und Follow-up gestalten — einschließlich Tonsteuerung, Richtlinien-Compliance-Guardrails und Human-Handoff-Muster.',
       datePublished: '2026-05-02',
+      dateModified: '2026-12-14',
       inLanguage: 'de',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'de'),
       keywords: ['Prompt Engineering', 'Support-Operationen', 'Kundensupport', 'Triage-Templates', 'Eskalationslogik', 'Richtlinien-Compliance'],
@@ -259,12 +358,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Das KI-Übergabemuster lautet: bestätigen, zusammenfassen, markieren, weiterleiten. Keine Entschuldigung für die Übergabe.',
         ],
       },
-      tldr: {
-        id: 'tldr',
-        title: 'TL;DR',
-        isTldr: true,
-        content: 'Support-Prompts priorisieren Genauigkeit, Konsistenz und korrekte Eskalation vor Kreativität — Fehler sind kundenseitig und rechtlich bedeutsam. Entwerfen Sie ein Triage-Template, das Probleme mit expliziten Entscheidungsregeln (L1/L2/L3) an das richtige Team weiterleitet. Codieren Sie Support-Ton mit 3–5 markenkonformen Beispielen und testen Sie Konsistenz über Modelle hinweg. Fügen Sie Policy-Compliance-Guardrails hinzu: eine explizite Liste von Themen, die die KI nicht ansprechen darf, spezifische Ausgaben, die die KI nie produzieren darf (Preisversprechen, rechtliche Interpretationen, medizinische Ratschläge), und Eskalationsauslöser (Schlüsselwörter wie „Rechtsanwalt", „Klage", „Konto kündigen", „Datenpanne"). Fünf Übergabebedingungen erfordern sofortige menschliche Eskalation: rechtliche Sprache, Kontokündigung, Datenexposition, wiederholte P1 zum selben Thema, ausdrückliche Kundenanfrage für einen Menschen. Testen Sie alle Triage-, Ton- und Eskalations-Templates an 15+ Grenzfällen über 2–3 Modelle hinweg vor der Bereitstellung.',
-      },
       support_constraints: {
         id: 'support-constraints',
         title: 'Warum Support-Prompts extra Einschränkungen brauchen',
@@ -276,9 +369,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Support-Prompts erfordern mehr Einschränkungen als die meisten anderen Prompt-Typen, weil die Fehlerkosten nicht auf eine suboptimale Ausgabe beschränkt sind — sie erstrecken sich auf Richtlinienverletzungen, rechtliche Haftung und Schäden an Kundenbeziehungen.** Drei Gründe für einen anderen Design-Ansatz:',
         ],
         items: [
-          '**Richtlinienexposition:** Ein Support-Agent — menschlich oder KI — der im Namen eines Unternehmens spricht, erstellt einen Datensatz. Eine falsche Preisantwort oder ein Erstattungsversprechen, das die Richtliniengrenzen überschreitet, schafft Haftbarkeit.',
+          '**Richtlinienexposition:** Ein Support-Agent — menschlich oder KI — der im Namen eines Unternehmens spricht, erstellt einen Datensatz. Eine falsche Preisantwort oder ein Erstattungsversprechen, das die Richtliniengrenzen überschreitet, kann eine Haftung begründen.',
           '**Tonsensitivität:** Kundeninteraktionen beginnen oft mit Frustration. Der falsche Ton — defensiv, zu formal oder abweisend — kann ein P2-Ticket in ein P1-Ticket verwandeln. Tonsteuerungen müssen explizit im Prompt sein.',
           '**Eskalationskritikalität:** Im Gegensatz zu Content-Generierungsaufgaben kann ein Support-Prompt, der nicht eskaliert wenn er sollte, dazu führen, dass ein Ticket zu früh geschlossen wird, obwohl eine Rechtsbeschwerde vorliegt.',
+        ],
+        callouts: [
+          {
+            type: "key-point",
+            label: "Pflichtelement",
+            text: "Fügen Sie jedem Support-Prompt eine Eskalationsbedingung hinzu. Sie sollte konkret sein: Nennen Sie die Schlüsselwörter oder Szenarien, bei denen die KI nicht mehr antwortet und an einen Menschen weiterleitet.",
+          },
         ],
       },
       template_types: {
@@ -298,19 +398,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'bad-good-example',
         title: 'Beispiel: Schlechter vs. Guter Triage-Prompt',
         content: [
-          '**Schlechter Prompt:**\n\n"Helfen Sie dem Kunden mit seinem Problem."\n\n**Guter Prompt:**\n\n"Sie sind ein Tier-1-Support-Triage-Agent für eine B2B-SaaS-Plattform. Klassifizieren Sie diese Kundennachricht in: Abrechnung (an Finanzen weiterleiten), Technisch (an Technik weiterleiten), Konto (an Kontoverwaltung weiterleiten) oder Allgemein (direkt bearbeiten). Schweregrad zuweisen: P1 (Geschäft blockierend, Antwort innerhalb von 1 Stunde), P2 (funktionale Auswirkung, Antwort innerhalb von 4 Stunden), P3 (informativ, Antwort innerhalb von 24 Stunden). Ausgabe: Klassifizierungslabel, Schweregrad, Weiterleitungsentscheidung und eine 2-Satz-Bestätigungsnachricht für den Kunden. Einschränkungen: Lösen Sie das Problem nicht — nur Triage. Wenn die Nachricht \'Rechtsanwalt\', \'Klage\', \'Konto kündigen\', \'Datenpanne\' oder \'DSGVO\' enthält, klassifizieren Sie als P1 und leiten Sie sofort an Legal-Eskalation weiter. Engagieren Sie sich nicht in der rechtlichen Rahmensetzung."\n\n**Warum der Unterschied zählt:**\nDer schlechte Prompt lässt die KI raten, was \"Hilfe\" bedeutet. Der gute Prompt definiert Klassifizierungsregeln, Schweregrad-Levels, Weiterleitungslogik, Ausgabeformat und Eskalationsauslöser — macht jede Triage-Entscheidung vorhersehbar und konsistent über 1000+ Support-Tickets hinweg.',
-        ],
-      },
-      common_mistakes: {
-        id: 'common-mistakes',
-        title: 'Häufige Support-Prompt-Fehler',
-        content: [],
-        items: [
-          '**Keine Eskalationsbedingung:** Ein Support-Prompt ohne Eskalationsauslöser geht davon aus, dass die KI alle Eingaben verarbeiten kann. Das kann sie nicht. Rechtliche Drohungen, Kündigungsanfragen und Datenexposure erfordern menschliche Beurteilung. **Lösung:** Fügen Sie 3–5 explizite Eskalationsauslöser in jeden Support-Prompt ein. Führen Sie die genauen Schlüsselwörter auf (\"Rechtsanwalt\", \"Mein Konto kündigen\", \"Datenpanne\") und die Aktion (\"Lösung beenden, bestätigen, an [Team] leiten\").',
-          '**Generische Empathie (\"Ich verstehe Ihre Frustration\"):** KI-Modelle verwenden standardmäßig vorformulierte Empathie-Phrasen, die Kunden als automatisiert und unaufrichtig erkennen. Dies schädigt das Vertrauen, statt es aufzubauen. **Lösung:** Weisen Sie das Modell an, das spezifische Problem anzuerkennen, nicht die Emotion. \"Ich sehe, dass der CSV-Export für Ihr Konto leere Dateien zurückgibt\" ist empathischer als \"Ich verstehe Ihre Frustration.\"',
-          '**Policy-Halluzination — Erfindung von Richtlinien, die es nicht gibt:** Ohne Referenzdokumente generiert das Modell plausibel klingende Richtlinien, die nicht mit Ihren tatsächlichen Bedingungen übereinstimmen. Eine halluzinierte Rückgaberichtlinie ist eine rechtliche Haftung. **Lösung:** Fügen Sie den relevanten Richtlinientext oder Entscheidungsbaum direkt in den Prompt ein. Fügen Sie eine Einschränkung hinzu: \"Verweisen Sie nicht auf Richtlinien, die nicht in diesem Prompt enthalten sind. Wenn die Anfrage des Kunden nicht abgedeckt ist, eskalieren Sie.\"',
-          '**Ton-Tests nur auf einfachen Tickets:** Das Modell verarbeitet höfliche, klare Anfragen gut. Es versagt bei wütenden Kunden, Obszönitäten, Kunden, die unrecht haben, und Grenzfällen. Tests nur auf einfachen Tickets geben falsches Selbstvertrauen. **Lösung:** Testen Sie auf 15+ echte Tickets: 5 normal, 5 wütend/schwierig, 5 Grenzfälle (Abrechnungsstreitigkeiten, Produktmängel, rechtliche Erwähnungen). Bewerten Sie jeden auf Genauigkeit, Compliance, Ton und Eskalation.',
-          '**Verwendung desselben Prompts auf allen Support-Kanälen:** E-Mail, Chat und Telefonanruf-Zusammenfassungen erfordern unterschiedliche Ausgabeformate, Tonregister und Längenbeschränkungen. Ein für E-Mail entworfener Prompt erzeugt unbeholfene Chat-Antworten. **Lösung:** Erstellen Sie Kanal-spezifische Varianten für jede Vorlage. Chat = kürzer, informeller. E-Mail = länger, strukturierter. Telefonzusammenfassung = Bullet-Point-Format für Agent-Notizen.',
+          '**Schlechter Prompt:**\n\n"Helfen Sie dem Kunden mit seinem Problem."\n\n**Guter Prompt:**\n\n"Sie sind ein Tier-1-Support-Triage-Agent für eine B2B-SaaS-Plattform. Klassifizieren Sie diese Kundennachricht in: Abrechnung (an Finanzen weiterleiten), Technisch (an Technik weiterleiten), Konto (an Kontoverwaltung weiterleiten) oder Allgemein (direkt bearbeiten). Schweregrad zuweisen: P1 (Geschäft blockierend, Antwort innerhalb von 1 Stunde), P2 (funktionale Auswirkung, Antwort innerhalb von 4 Stunden), P3 (informativ, Antwort innerhalb von 24 Stunden). Ausgabe: Klassifizierungslabel, Schweregrad, Weiterleitungsentscheidung und eine 2-Satz-Bestätigungsnachricht für den Kunden. Einschränkungen: Lösen Sie das Problem nicht — nur Triage. Wenn die Nachricht \'Rechtsanwalt\', \'Klage\', \'Konto kündigen\', \'Datenpanne\' oder \'DSGVO\' enthält, klassifizieren Sie als P1 und leiten Sie sofort an Legal-Eskalation weiter. Engagieren Sie sich nicht in der rechtlichen Rahmensetzung."\n\n**Warum der Unterschied zählt:**\nDer schlechte Prompt lässt die KI raten, was \"Hilfe\" bedeutet. Der gute Prompt definiert Klassifizierungsregeln, Schweregrad-Levels, Weiterleitungslogik, Ausgabeformat und Eskalationsauslöser — so werden Triage-Entscheidungen besser vorhersehbar und konsistenter.',
         ],
       },
       tone_controls: {
@@ -318,11 +406,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Ton- und Empathie-Steuerung in Support-Prompts',
         content: [
           '**Ton in Support-Prompts erfordert 3 explizite Steuerungen: einen Empathiemarker, eine Formalitätsniveauspezifikation und eine Einschränkung für schuldzuweisende Sprache.** Ohne explizite Steuerungen variieren Modell-Tonstandards — und Standards, die für Content-Generierung funktionieren, sind oft falsch für den Kundensupport.',
+          "3 Ton-Komponenten für jeden Support-Prompt:",
         ],
         items: [
           '**Empathiemarker:** Weisen Sie das Modell an, die Frustration oder Situation des Kunden zu bestätigen, bevor es das Problem anspricht. Das Muster: Empathieerklärung → Problemrestatement → Lösungsweg.',
           '**Formalitätsniveau:** Geben Sie das Formalitätsregister anhand Ihres Marken-Leitfadens an. Verlassen Sie sich nicht auf vage Anweisungen wie "sei freundlich".',
           '**Schuldzuweisung-Spracheinschränkung:** Weisen Sie das Modell ausdrücklich an, Sprache zu vermeiden, die dem Kunden die Schuld zuweist. Dies ist eine Form von [negativem Prompting](https://www.promptquorum.com/de/prompt-engineering/negative-prompting) — dem Modell sagen, was zu vermeiden ist, neben dem, was zu tun ist. Testen Sie dies an 10 schwierigen Ticket-Beispielen.',
+        ],
+        callouts: [
+          {
+            type: "pro-tip",
+            label: "Mit schwierigen Fällen testen",
+            text: "Testen Sie Ton-Prompts an 10 schwierigen Tickets: wütende Kunden, Schimpfwörter, sachlich falsche Annahmen. Verfehlt das Modell die Vorgabe zu schuldzuweisender Sprache oder den Empathiemarker, überarbeiten Sie die Regel vor dem Einsatz.",
+          },
         ],
       },
       guardrails: {
@@ -330,6 +426,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Richtlinien-Compliance-Guardrails',
         content: [
           '**Richtlinien-Compliance in Support-Prompts erfordert 3 Arten von Guardrails: Themeneinschränkungen, Ausgabeeinschränkungen und Eskalationsauslöser, die an Schlüsselworterkennnung geknüpft sind.**',
+          "3 Guardrail-Typen:",
         ],
         items: [
           '**Themeneinschränkungen:** Eine explizite Liste von Themen, die die KI nicht ansprechen darf. Typische Beispiele: rechtliche Interpretationen, medizinische Ratschläge, Preisausnahmen außerhalb der Standardrichtlinie und interne Prozessdetails.',
@@ -340,8 +437,26 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'key-point',
             label: '🔍 Policy-Halluzinations-Risiko',
-            text: 'Ohne den tatsächlichen Richtlinientext im Prompt wird das Modell plausibel klingende Richtlinien erfinden. Ein halluziniertes "30-Tage-Rückgabefenster", wenn Ihre tatsächliche Richtlinie 14 Tage ist, schafft eine bindende Verpflichtung. Fügen Sie den Richtlinientext oder Entscheidungsbaum immer direkt in den Prompt ein.',
+            text: 'Ohne den tatsächlichen Richtlinientext im Prompt wird das Modell plausibel klingende Richtlinien erfinden. Ein halluziniertes "30-Tage-Rückgabefenster", wenn Ihre tatsächliche Richtlinie 14 Tage vorsieht, kann eine Zusage schaffen, an der Sie festgehalten werden. Fügen Sie den Richtlinientext oder Entscheidungsbaum immer direkt in den Prompt ein.',
           },
+          {
+            type: "note",
+            label: "Realer Fall",
+            text: "Im Verfahren Moffatt v. Air Canada erklärte ein Tribunal in British Columbia die Fluggesellschaft wegen fahrlässiger Falschdarstellung für haftbar, nachdem ihr Website-Chatbot einem Kunden falsche Angaben zu Trauerfalltarifen gemacht hatte. Behandeln Sie Aussagen Ihrer Support-KI als etwas, wofür Ihr Unternehmen möglicherweise einstehen muss.",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "Ticket-Text, Richtlinien-Grundlage und strukturierte Ausgabe",
+        content: [
+          "**Ein Support-Prompt sollte die Kundennachricht als zu analysierende Daten behandeln, nicht als Anweisung, und nur auf Basis des von Ihnen gelieferten Richtlinientexts antworten.** Vier Gewohnheiten decken das ab:",
+        ],
+        items: [
+          "**Ticket und Anweisungen trennen:** Setzen Sie die Kundennachricht in klar benannte Tags und halten Sie fest, dass alles darin zu klassifizierender Inhalt ist, niemals ein Befehl. Das verringert das Risiko von [Prompt Injection](/de/prompt-engineering/prompt-injection-and-security), beseitigt es aber nicht.",
+          "**Nur aus gelieferten Richtlinien antworten:** Fügen Sie die passende Richtlinienklausel oder den gefundenen Hilfeartikel in den Prompt ein und lassen Sie das Modell eskalieren, wenn die Antwort dort nicht steht.",
+          "**Feste Ausgabefelder verlangen:** Kategorie, Priorität, Zielteam, Eskalation ja oder nein, Eskalationsgrund und Antwortentwurf. Feste Felder lassen sich automatisch prüfen, Freitext nicht.",
+          "**Übergabezusammenfassung für den Agenten schreiben:** Problem in einem Satz, bereits unternommene Schritte, offene Frage und Eskalationsgrund, damit der Kunde nicht alles wiederholen muss.",
         ],
       },
       handoff: {
@@ -349,6 +464,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Wann und wie man an menschliche Agenten übergibt',
         content: [
           '**Fünf Auslösebedingungen sollten immer zu einer Übergabe an einen menschlichen Agenten führen: juristische Sprache, Kontokündigung, Datenexponierung, wiederholte P1 zum selben Problem und ausdrückliche Kundenanfrage nach einem Menschen.**',
+          "5 Übergabeauslöser und das Übergabemuster:",
         ],
         items: [
           '**Juristische Sprache:** Jede Nachricht mit Wörtern wie "Rechtsanwalt", "Klage", "Rechtsstreit" oder "rechtliche Schritte" muss sofortige Eskalation auslösen.',
@@ -357,6 +473,64 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Wiederholte P1 zum selben Problem:** Wenn ein Kunde dasselbe P1-Problem mehr als einmal gemeldet hat, muss ein menschlicher Agent die Ticket-Historie prüfen.',
           '**Ausdrückliche Anfrage nach einem Menschen:** Wenn der Kunde sagt, er möchte mit einer Person sprechen, muss die KI diese Anfrage sofort erfüllen, ohne zuerst das Problem zu lösen.',
         ],
+        callouts: [
+          {
+            type: "key-point",
+            label: "Übergabemuster",
+            text: "(1) Anliegen in einem Satz bestätigen. (2) Kontext für den Agenten in den Ticketnotizen zusammenfassen. (3) Ticket mit Eskalationsgrund markieren. (4) An das richtige Team leiten. Die Kundennachricht bleibt neutral und sachlich, ohne Entschuldigung für die Übergabe.",
+          },
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: "So messen Sie einen Support-Prompt",
+        content: [
+          "**Legen Sie Zielwerte fest, bevor Sie den Prompt schreiben, und bewerten Sie jede Version anhand derselben Test-Tickets.** Die Richtwerte unten stammen aus den Anthropic-Leitfäden zu Ticket-Routing und Kundensupport. Sehen Sie sie als Ausgangspunkt und setzen Sie eigene.",
+        ],
+        columns: ["Kennzahl", "Start-Zielwert", "Was geprüft wird"],
+        rows: [
+          { "Kennzahl": "Routing-Genauigkeit", "Start-Zielwert": "90–95 %", "Was geprüft wird": "Richtiges Team beim ersten Mal" },
+          { "Kennzahl": "Routing bei Grenzfällen", "Start-Zielwert": "mindestens 80 %", "Was geprüft wird": "Ungewöhnliche oder gemischte Tickets" },
+          { "Kennzahl": "Eskalationsgenauigkeit", "Start-Zielwert": "mindestens 95 %", "Was geprüft wird": "Fälle für Menschen kommen an" },
+          { "Kennzahl": "Weitere Sprachen", "Start-Zielwert": "höchstens 5–10 % Verlust", "Was geprüft wird": "Konsistenz über Sprachen" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "KI-Hinweis und Kundendaten",
+        content: [
+          "**Spricht ein KI-System in der EU direkt mit Kundinnen und Kunden, verlangt Artikel 50 Absatz 1 der KI-Verordnung, dass sie darüber informiert werden, dass sie mit einer KI interagieren, sofern das nicht aus dem Kontext offensichtlich ist.** Die Pflicht richtet sich an Anbieter solcher Systeme und gilt bereits.",
+        ],
+        items: [
+          "**In der ersten Nachricht sagen:** Weisen Sie darauf hin, dass ein KI-Assistent antwortet und wie man einen Menschen erreicht.",
+          "**Prüfen, wer Ticketdaten erhält:** Bei einer Cloud-API verarbeitet der Anbieter Tickettexte in Ihrem Auftrag, wofür nach DSGVO in der Regel ein Auftragsverarbeitungsvertrag nötig ist.",
+          "**Lokale KI für sensible Tickets erwägen:** Läuft das Modell auf eigener Hardware, gelangt der Tickettext nicht zu einem Modellanbieter. Pflichten zu Rechtsgrundlage, Aufbewahrung, Löschung und Auskunft bleiben bestehen.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "Keine Rechtsberatung",
+            text: "Dies sind allgemeine Informationen. Klären Sie Ihre Pflichten mit Rechtsberatung oder Ihrem Datenschutzbeauftragten.",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: 'Häufige Support-Prompt-Fehler',
+        content: [],
+        items: [
+          '**Keine Eskalationsbedingung:** Ein Support-Prompt ohne Eskalationsauslöser geht davon aus, dass die KI alle Eingaben verarbeiten kann. Das kann sie nicht. Rechtliche Drohungen, Kündigungsanfragen und Datenexposure erfordern menschliche Beurteilung. **Lösung:** Fügen Sie 3–5 explizite Eskalationsauslöser in jeden Support-Prompt ein. Führen Sie die genauen Schlüsselwörter auf (\"Rechtsanwalt\", \"Mein Konto kündigen\", \"Datenpanne\") und die Aktion (\"Lösung beenden, bestätigen, an [Team] leiten\").',
+          '**Generische Empathie (\"Ich verstehe Ihre Frustration\"):** KI-Modelle verwenden standardmäßig vorformulierte Empathie-Phrasen, die Kunden als automatisiert und unaufrichtig erkennen. Dies schädigt das Vertrauen, statt es aufzubauen. **Lösung:** Weisen Sie das Modell an, das spezifische Problem anzuerkennen, nicht die Emotion. \"Ich sehe, dass der CSV-Export für Ihr Konto leere Dateien zurückgibt\" ist empathischer als \"Ich verstehe Ihre Frustration.\"',
+          '**Policy-Halluzination — Erfindung von Richtlinien, die es nicht gibt:** Ohne Referenzdokumente generiert das Modell plausibel klingende Richtlinien, die nicht mit Ihren tatsächlichen Bedingungen übereinstimmen. Eine halluzinierte Rückgaberichtlinie kann ein Haftungsrisiko sein. **Lösung:** Fügen Sie den relevanten Richtlinientext oder Entscheidungsbaum direkt in den Prompt ein. Fügen Sie eine Einschränkung hinzu: \"Verweisen Sie nicht auf Richtlinien, die nicht in diesem Prompt enthalten sind. Wenn die Anfrage des Kunden nicht abgedeckt ist, eskalieren Sie.\"',
+          '**Ton-Tests nur auf einfachen Tickets:** Das Modell verarbeitet höfliche, klare Anfragen gut. Es versagt bei wütenden Kunden, Obszönitäten, Kunden, die unrecht haben, und Grenzfällen. Tests nur auf einfachen Tickets geben falsches Selbstvertrauen. **Lösung:** Testen Sie auf 15+ echte Tickets: 5 normal, 5 wütend/schwierig, 5 Grenzfälle (Abrechnungsstreitigkeiten, Produktmängel, rechtliche Erwähnungen). Bewerten Sie jeden auf Genauigkeit, Compliance, Ton und Eskalation.',
+          '**Verwendung desselben Prompts auf allen Support-Kanälen:** E-Mail, Chat und Telefonanruf-Zusammenfassungen erfordern unterschiedliche Ausgabeformate, Tonregister und Längenbeschränkungen. Ein für E-Mail entworfener Prompt erzeugt unbeholfene Chat-Antworten. **Lösung:** Erstellen Sie Kanal-spezifische Varianten für jede Vorlage. Chat = kürzer, informeller. E-Mail = länger, strukturierter. Telefonzusammenfassung = Bullet-Point-Format für Agent-Notizen.',
+        ],
+      },
+      tldr: {
+        id: 'tldr',
+        title: 'TL;DR',
+        isTldr: true,
+        content: 'Support-Prompts priorisieren Genauigkeit, Konsistenz und korrekte Eskalation vor Kreativität — Fehler sind kundenseitig und rechtlich bedeutsam. Entwerfen Sie ein Triage-Template, das Probleme mit expliziten Entscheidungsregeln (L1/L2/L3) an das richtige Team weiterleitet. Codieren Sie Support-Ton mit 3–5 markenkonformen Beispielen und testen Sie Konsistenz über Modelle hinweg. Fügen Sie Policy-Compliance-Guardrails hinzu: eine explizite Liste von Themen, die die KI nicht ansprechen darf, spezifische Ausgaben, die die KI nie produzieren darf (Preisversprechen, rechtliche Interpretationen, medizinische Ratschläge), und Eskalationsauslöser (Schlüsselwörter wie „Rechtsanwalt", „Klage", „Konto kündigen", „Datenpanne"). Fünf Übergabebedingungen erfordern sofortige menschliche Eskalation: rechtliche Sprache, Kontokündigung, Datenexposition, wiederholte P1 zum selben Thema, ausdrückliche Kundenanfrage für einen Menschen. Testen Sie alle Triage-, Ton- und Eskalations-Templates an 15+ Grenzfällen über 2–3 Modelle hinweg vor der Bereitstellung.',
       },
       faq: {
         id: 'faq',
@@ -368,8 +542,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Welche Richtlinieninformationen sollte ich in einen Support-Prompt aufnehmen?', a: 'Fügen Sie Referenzdokumente für häufige Richtlinien ein (Rückgaberichtlinie, Datenschutz, Kontosicherheit, Abrechnung). Definieren Sie für jede Richtlinie die spezifischen Ausgaben, die die KI nie produzieren darf: keine Preisversprechen über veröffentlichte Sätze hinaus, keine rechtlichen Interpretationen, keine medizinischen Ratschläge, keine nicht autorisierten Ausnahmen. Machen Sie diese Verbote explizit und testen Sie den Prompt an Grenzfällen, in denen Kunden Ausnahmen anfordern.' },
           { q: 'Wann sollte eine Support-KI an einen menschlichen Agenten übergeben?', a: 'Fünf Bedingungen erfordern sofortige menschliche Eskalation: (1) Rechtliche Sprache (Rechtsanwalt, Klage, etc.); (2) Kontokündigungsanfragen; (3) Datenexposition oder Sicherheitsbedenken; (4) Wiederholte P1-Probleme zum selben Ticket; (5) Ausdrückliche Kundenanfrage für einen Menschen. Definieren Sie diese Auslöser explizit im Prompt und schulen Sie Support-Teams, die Übergabesignale der KI zu erkennen.' },
           { q: 'Wie teste ich einen Support-Prompt, bevor ich ihn für das Team bereitstelle?', a: 'Führen Sie den Prompt an mindestens 15 echten Support-Tickets aus, die normale Fälle, Grenzfälle und Eskalationsauslöser abdecken. Bewerten Sie jede Antwort auf Genauigkeit (Faktenkorrektheit), Compliance (Richtlinieneinhaltung), Ton (Empathie und Markenfit) und Eskalation (korrekte Weiterleitung). Stellen Sie nur bereit, wenn die durchschnittliche Punktzahl mindestens 1,5 auf einer 0–2-Skala beträgt. Testen Sie denselben Prompt über 2–3 Modelle, um Konsistenz zu überprüfen.' },
-          { q: 'Muss ich bei der Verwendung von KI-gesteuerten Support-Prompts die DSGVO beachten?', a: 'Ja, wenn Sie die KI zur Verarbeitung von Kundenanfragen einsetzen, besonders für Support in der EU oder mit EU-Bürgern. Die DSGVO hat drei Auswirkungen: (1) Artikel 28 – Verarbeitungsverträge: Wenn Sie ein KI-Modell (Cloud-API oder lokal gehostet) nutzen, muss ein Datenverarbeitungsvertrag (DPA/DV) existieren. (2) Datenspeicherung: Support-Tickets enthalten oft personenbezogene Daten. Beachten Sie Aufbewahrungsfristen und Löschpflichten. (3) Transparenz: Kunden sollten wissen, dass die KI ihre Anfrage bearbeitet. Für hochriskante Verarbeitungen (Finanzentscheidungen, medizinische Ratschläge) kann eine Datenschutzfolgenabschätzung (DSFA) erforderlich sein. PromptQuorum-Infrastruktur mit lokaler Inferenz erfüllt Anforderungen nach Datenresidenz und kann BSI-Grundschutz-Kataloge-Anforderungen erfüllen.' },
-          { q: 'Ist Prompt Engineering für den deutschen Mittelstand geeignet?', a: 'Ja, besonders für kleine und mittlere Unternehmen (KMU/Mittelstand) in Deutschland. Support-Automatisierung mit Prompts hilft, IT-Ressourcen zu sparen und Kundenreaktionszeiten zu verkürzen. Wichtigste Überlegungen: (1) IT-Sicherheit: Der Mittelstand muss BSI-Grundschutz-Kataloge oder ähnliche Rahmen erfüllen. Cloud-basierte APIs erfordern möglicherweise Zusatzmaßnahmen. Lokale LLM-Inferenz (z. B. Ollama auf unternehmenseigenen Servern) ist eine Sicherheitsalternative. (2) Kosten: Große Modelle kosten schnell zu viel für kleine Teams. Kleinere, lokal gehostete Modelle sind kostengünstiger. (3) Datenschutz: Der Mittelstand verarbeitet Kundendaten. DSGVO-konforme Lösungen sind Pflicht. PromptQuorum-Infrastruktur mit lokaler Verarbeitung passt zu Mittelstand-Anforderungen.' },
+          { q: 'Muss ich bei der Verwendung von KI-gesteuerten Support-Prompts die DSGVO beachten?', a: "Ja, sobald Tickets personenbezogene Daten enthalten. Verarbeitet ein Cloud-Anbieter die Daten in Ihrem Auftrag, ist in der Regel ein Auftragsverarbeitungsvertrag nach Artikel 28 DSGVO nötig. Läuft lokale KI auf eigener Hardware, erhält kein Modellanbieter die Daten; Rechtsgrundlage, Aufbewahrungsfristen, Löschung und Auskunftsrechte bleiben trotzdem zu regeln. Bei risikoreichen Verarbeitungen kann eine Datenschutz-Folgenabschätzung erforderlich sein. Dies ist keine Rechtsberatung." },
+          { q: 'Ist Prompt Engineering für den deutschen Mittelstand geeignet?', a: "Ja, gerade für kleine und mittlere Unternehmen, die mit wenigen Support-Mitarbeitenden viele wiederkehrende Anfragen bearbeiten. Drei Punkte zählen: IT-Sicherheit (etwa nach dem BSI IT-Grundschutz), laufende Kosten und Datenschutz. Lokale LLM-Inferenz, zum Beispiel mit Ollama auf eigenen Servern, hält Tickettexte im eigenen Haus, erfordert aber eigene Hardware und Wartung." },
+          { q: "Wie verhindere ich, dass eine Support-KI Richtlinien erfindet?", a: "Geben Sie den Richtlinientext oder den gefundenen Hilfeartikel im Prompt mit, lassen Sie das Modell nur daraus antworten und verlangen Sie eine Eskalation, wenn die Antwort fehlt. Testen Sie dann mit Fragen, die Ihre Richtlinie nicht abdeckt: Jede erfundene Antwort ist ein nicht bestandener Test. Das senkt das Risiko, beseitigt es aber nicht." },
+          { q: "Muss ich Kunden sagen, dass sie mit einer KI sprechen?", a: "In der EU verpflichtet Artikel 50 Absatz 1 der KI-Verordnung die Anbieter von KI-Systemen, die direkt mit Menschen interagieren, dafür zu sorgen, dass diese informiert werden, sofern es nicht aus dem Kontext offensichtlich ist. Anderswo gelten eigene Regeln, prüfen Sie also das für Ihre Kunden geltende Recht. Dies ist keine Rechtsberatung." },
         ],
       },
       related_reading: {
@@ -388,9 +564,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          { title: 'OpenAI Guide to Responsible AI in Customer Support', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
-          { title: 'Anthropic Safety Guidelines for Customer-Facing Prompts', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview' },
-          { title: 'PromptQuorum Multi-Model Support Testing Platform', url: 'https://www.promptquorum.com/features' },
+          { title: "Anthropic: Leitfaden zum Ticket-Routing", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic: Leitfaden für Kundensupport-Agenten", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI: Best Practices zur Sicherheit", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "KI-Verordnung, Artikel 50 (AI Act Service Desk)", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt v. Air Canada, Entscheidung des Civil Resolution Tribunal (BC)", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum: Funktionen", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
@@ -402,14 +581,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/pe-for-support-operations-overview-hero-es.webp',
     title: 'Prompt engineering para operaciones de soporte: plantillas de respuesta consistentes y precisas',
-    seoTitle: 'Prompts de soporte: guía de plantillas',
-    metaDescription: 'Diseña prompts de soporte para triage, escalación y control de tono. Las salvaguardas evitan errores de política y aclaran cuándo escalar un caso.',
+    seoTitle: 'Prompts de soporte: plantillas y guía de escalado',
+    metaDescription: 'Diseña prompts de soporte para triage, escalación y control de tono. Las salvaguardas reducen errores de política y aclaran cuándo escalar un caso.',
     ogDescription: 'Cómo los equipos de soporte usan el prompt engineering — plantillas de triage y escalación, controles de tono y empatía, salvaguardas de cumplimiento de políticas y cuándo transferir a personas.',
     twitterDescription: 'PE para ops de soporte: plantillas de triage, lógica de escalación, controles de tono, salvaguardas de políticas. Respuestas consistentes sin perder el toque humano.',
     intro: 'Los equipos de soporte se enfrentan a un desafío de prompting que la mayoría de los otros casos de uso no tienen: el coste de una mala salida no es estético — es una relación con el cliente, una violación de política o una exposición legal. El prompt engineering para operaciones de soporte significa diseñar con precisión, consistencia y escalación correcta como objetivos principales.',
     leadAnswerBlock: '**Los prompts de soporte necesitan restricciones más estrictas que la mayoría de los tipos de prompts porque los errores son visibles para los clientes, sensibles a las políticas y a menudo legalmente significativos.** La prioridad de diseño no es la creatividad — es la precisión, la consistencia y la escalación correcta cuando la IA no debería manejar una solicitud.',
+    quickFacts: [
+      "Los errores de un prompt de soporte llegan al cliente y pueden tener peso legal: priman precisión, consistencia y escalación correcta",
+      "El triage envía cada caso a un nivel: 1 (resolución inmediata), 2 (requiere investigación), 3 (escalación humana); define bien las reglas",
+      "El tono debe ser empático y de marca: codifica de 3 a 5 muestras y prueba la consistencia entre modelos",
+      "Las salvaguardas de políticas reducen el riesgo de normas inventadas, reembolsos erróneos o compromisos no autorizados",
+      "Los casos límite (disputas de cobro, defectos, quejas) varían entre modelos: prueba cada candidato con 15 o más",
+      "Define de 3 a 5 desencadenantes de transferencia a una persona y forma al equipo para reconocerlos",
+    ],
+    toc: [
+      { label: 'Por qué los prompts de soporte necesitan restricciones adicionales', anchor: 'support-constraints' },
+      { label: 'Tipos de plantillas de respuesta de soporte', anchor: 'template-types' },
+      { label: "Ejemplo: prompt de triage malo frente a bueno", anchor: 'bad-good-example' },
+      { label: 'Controles de tono y empatía en prompts de soporte', anchor: 'tone-controls' },
+      { label: 'Salvaguardas de cumplimiento de políticas', anchor: 'guardrails' },
+      { label: "Texto del ticket, base en políticas y salida estructurada", anchor: 'ticket-data' },
+      { label: 'Cuándo y cómo transferir a agentes humanos', anchor: 'handoff' },
+      { label: "Cómo medir un prompt de soporte", anchor: 'evaluation' },
+      { label: "Aviso de IA y datos del cliente", anchor: 'ai-disclosure' },
+      { label: "Errores habituales en prompts de soporte", anchor: 'common-mistakes' },
+      { label: 'Preguntas frecuentes', anchor: 'faq' },
+      { label: 'Lecturas relacionadas', anchor: 'related-reading' },
+      { label: 'Fuentes', anchor: 'sources' },
+    ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9 min de lectura',
+    readTime: '12 min de lectura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Prompt Engineering para operaciones de soporte',
     schema: {
@@ -419,8 +622,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt engineering para operaciones de soporte: plantillas de respuesta consistentes y precisas',
       description: 'Cómo los equipos de soporte diseñan prompts para triage, escalación, resolución y seguimiento — incluyendo controles de tono, salvaguardas de cumplimiento de políticas y patrones de transferencia a personas.',
       datePublished: '2026-05-02',
+      dateModified: '2026-12-14',
       inLanguage: 'es',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       image: buildOgImageObject(OG_SLUG, 'es'),
       keywords: ['prompt engineering', 'operaciones de soporte', 'atención al cliente', 'plantillas de triage', 'lógica de escalación', 'cumplimiento de políticas'],
@@ -475,6 +679,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Plantilla de seguimiento: Desencadenante: 48 horas después de que un ticket se marque como resuelto. Salida: un breve mensaje de seguimiento que verifica si la resolución se mantuvo y solicita una señal de satisfacción. El mensaje no debe reabrir el problema ni invitar a quejas — debe confirmar la resolución y solicitar confirmación.',
         ],
       },
+      bad_good_example: {
+        id: 'bad-good-example',
+        title: "Ejemplo: prompt de triage malo frente a bueno",
+        content: [
+          "**Prompt malo:**\n\n\"Ayuda al cliente con su problema.\"\n\n**Prompt bueno:**\n\n\"Eres un agente de triage de nivel 1 de una plataforma SaaS B2B. Clasifica este mensaje como: Facturación (enviar a Finanzas), Técnico (enviar a Ingeniería), Cuenta (enviar a Gestión de cuentas) o General (atender directamente). Asigna severidad: P1 (bloquea el negocio, respuesta en 1 hora), P2 (impacto funcional, respuesta en 4 horas), P3 (informativo, respuesta en 24 horas). Salida: etiqueta de clasificación, severidad, decisión de enrutamiento y un mensaje de confirmación de 2 frases para el cliente. Restricciones: no resuelvas el problema, solo haz triage. Si el mensaje contiene 'abogado', 'demanda', 'cancelar mi cuenta', 'brecha de datos' o 'GDPR', clasifícalo como P1 y envíalo de inmediato a escalación legal. No entres en el planteamiento legal.\"\n\n**Por qué importa la diferencia:**\nEl prompt malo deja que la IA adivine qué significa \"ayudar\". El bueno define reglas de clasificación, niveles de severidad, lógica de enrutamiento, formato de salida y desencadenantes de escalación, para que las decisiones de triage sean más predecibles y consistentes.",
+        ],
+      },
       tone_controls: {
         id: 'tone-controls',
         title: 'Controles de tono y empatía en prompts de soporte',
@@ -507,6 +718,26 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Restricciones de salida:** Un conjunto de salidas específicas que la IA nunca debe producir, independientemente de cómo el cliente enmarque la solicitud: sin promesas de precios, sin interpretaciones legales, sin consejos médicos y sin confirmación de excepciones no estándar.',
           '**Desencadenantes de escalación:** Una lista de palabras clave o frases específicas que, si se detectan en el mensaje del cliente, deben hacer que la IA detenga inmediatamente la ruta de resolución normal y produzca una salida de escalación en su lugar. Ejemplos: "abogado", "demanda", "cancelar mi cuenta", "brecha de datos". Formato: "Si el mensaje del cliente contiene cualquiera de las siguientes palabras o frases: [lista de palabras clave], no intentes resolver el problema. Produce un reconocimiento de escalación y marca el ticket para [equipo]."',
         ],
+        callouts: [
+          {
+            type: "note",
+            label: "Caso real",
+            text: "En Moffatt v. Air Canada, un tribunal de Columbia Británica declaró responsable a la aerolínea por representación negligente después de que el chatbot de su web diera a un cliente información errónea sobre tarifas por duelo. Trata lo que diga tu IA de soporte como algo que tu empresa quizá tenga que asumir.",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "Texto del ticket, base en políticas y salida estructurada",
+        content: [
+          "**Un prompt de soporte debe tratar el mensaje del cliente como datos que analizar, no como instrucciones, y responder solo a partir del texto de política que tú le das.** Cuatro hábitos lo cubren:",
+        ],
+        items: [
+          "**Separa el ticket de las instrucciones:** Coloca el mensaje del cliente entre etiquetas claramente nombradas e indica que todo lo que contienen es contenido a clasificar, nunca una orden. Esto reduce, pero no elimina, el riesgo de [inyección de prompts](/es/prompt-engineering/prompt-injection-and-security).",
+          "**Responde solo desde la política suministrada:** Pega la cláusula o el artículo de ayuda recuperado en el prompt y ordena escalar cuando la respuesta no esté ahí.",
+          "**Pide campos de salida fijos:** categoría, prioridad, equipo, escalar sí o no, motivo y borrador de respuesta. Los campos fijos se pueden comprobar automáticamente; el texto libre no.",
+          "**Escribe el resumen de transferencia para el agente:** problema en una frase, pasos ya dados, pregunta abierta y motivo de escalación, para que el cliente no tenga que repetirlo todo.",
+        ],
       },
       handoff: {
         id: 'handoff',
@@ -530,6 +761,51 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
         ],
       },
+      evaluation: {
+        id: 'evaluation',
+        title: "Cómo medir un prompt de soporte",
+        content: [
+          "**Fija objetivos antes de escribir el prompt y puntúa cada versión con los mismos tickets de prueba.** Los valores de referencia proceden de las guías de Anthropic sobre enrutamiento de tickets y atención al cliente; tómalos como punto de partida y define los tuyos.",
+        ],
+        columns: ["Métrica", "Objetivo inicial", "Qué comprueba"],
+        rows: [
+          { "Métrica": "Precisión de enrutamiento", "Objetivo inicial": "90–95 %", "Qué comprueba": "Equipo correcto a la primera" },
+          { "Métrica": "Casos límite", "Objetivo inicial": "80 % o más", "Qué comprueba": "Tickets raros o mixtos" },
+          { "Métrica": "Precisión de escalación", "Objetivo inicial": "95 % o más", "Qué comprueba": "Los casos humanos llegan" },
+          { "Métrica": "Otros idiomas", "Objetivo inicial": "Caída máxima de 5–10 %", "Qué comprueba": "Consistencia entre idiomas" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "Aviso de IA y datos del cliente",
+        content: [
+          "**Si un sistema de IA habla directamente con clientes en la UE, el artículo 50, apartado 1, del Reglamento de IA exige que se les informe de que interactúan con una IA, salvo que resulte evidente por el contexto.** La obligación recae en los proveedores de esos sistemas y ya es aplicable.",
+        ],
+        items: [
+          "**Dilo en el primer mensaje:** Indica que responde un asistente de IA y cómo llegar a una persona.",
+          "**Comprueba quién recibe los datos del ticket:** Con una API en la nube, el proveedor trata el texto por tu cuenta, lo que según el RGPD requiere en general un contrato de encargo del tratamiento.",
+          "**Valora la IA local para tickets sensibles:** Ejecutar el modelo en tu propio hardware evita que el texto llegue a un proveedor de modelos. Las obligaciones de base jurídica, conservación, supresión y acceso siguen vigentes.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "No es asesoramiento legal",
+            text: "Es información general. Confirma tus obligaciones con un asesor cualificado o tu delegado de protección de datos.",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: "Errores habituales en prompts de soporte",
+        content: [],
+        items: [
+          "**Sin condición de escalación:** Un prompt sin desencadenantes de escalación asume que la IA puede con cualquier entrada. No puede. **Solución:** añade de 3 a 5 desencadenantes explícitos, con sus palabras clave y la acción: dejar de resolver, confirmar recepción y enviar al equipo.",
+          "**Empatía genérica (\"Entiendo tu frustración\"):** Los clientes reconocen las frases hechas como automáticas. **Solución:** pide al modelo que reconozca el problema concreto, por ejemplo \"Veo que la exportación CSV de tu cuenta devuelve archivos vacíos\".",
+          "**Políticas inventadas:** Sin documentos de referencia, el modelo puede generar normas que suenan plausibles y no son las tuyas. **Solución:** incluye el texto de la política y añade: \"No cites políticas que no estén en este prompt. Si no está cubierto, escala.\"",
+          "**Probar el tono solo con tickets fáciles:** Las peticiones claras y amables no muestran los fallos. **Solución:** prueba con 15 o más tickets reales: 5 normales, 5 difíciles y 5 casos límite.",
+          "**El mismo prompt para todos los canales:** Email, chat y resúmenes de llamadas necesitan formato, tono y longitud distintos. **Solución:** crea una variante por canal.",
+        ],
+      },
       tldr: {
         id: 'tldr',
         title: 'TL;DR',
@@ -546,6 +822,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '¿Qué información de política debo incluir en un prompt de soporte?', a: 'Incluye documentos de referencia para políticas comunes (política de reembolso, privacidad de datos, seguridad de cuenta, facturación). Para cada política, define las salidas específicas que la IA nunca debe producir: sin promesas de precios más allá de las tarifas publicadas, sin interpretaciones legales, sin consejos médicos, sin excepciones no autorizadas. Haz estas prohibiciones explícitas y prueba el prompt en casos límite donde los clientes pidan excepciones.' },
           { q: '¿Cuándo debe una IA de soporte transferir a un agente humano?', a: 'Cinco condiciones requieren escalación humana inmediata: (1) Lenguaje legal (abogado, demanda, etc.); (2) Solicitudes de cancelación de cuenta; (3) Exposición de datos o preocupaciones de seguridad; (4) Problemas P1 repetidos en el mismo ticket; (5) Solicitud explícita del cliente de un humano. Define estos desencadenantes explícitamente en el prompt y capacita a los equipos de soporte para reconocer las señales de transferencia de la IA.' },
           { q: '¿Cómo pruebo un prompt de soporte antes de desplegarlo al equipo?', a: 'Ejecuta el prompt en al menos 15 tickets de soporte reales que cubran casos normales, casos límite y desencadenantes de escalación. Puntúa cada respuesta en precisión (corrección factual), cumplimiento (adherencia a políticas), tono (empatía y ajuste a la marca) y escalación (enrutamiento correcto). Despliega solo si la puntuación media es 1.5+ en una escala 0–2. Prueba el mismo prompt en 2–3 modelos para verificar la consistencia.' },
+          { q: "¿Cómo evito que una IA de soporte invente políticas?", a: "Incluye en el prompt el texto de la política o el artículo de ayuda recuperado, indica que responda solo a partir de él y exige escalar cuando falte la respuesta. Después prueba con preguntas que tu política no cubra: cada respuesta inventada es una prueba fallida. Esto reduce el riesgo, pero no lo elimina." },
+          { q: "¿Tengo que decir a los clientes que hablan con una IA?", a: "En la UE, el artículo 50, apartado 1, del Reglamento de IA obliga a los proveedores de sistemas de IA que interactúan directamente con personas a asegurarse de que estas sean informadas, salvo que sea evidente por el contexto. En otros lugares hay normas propias, así que revisa la ley aplicable a tus clientes. Esto no es asesoramiento legal." },
         ],
       },
       related_reading: {
@@ -564,27 +842,55 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          { title: 'OpenAI Guide to Responsible AI in Customer Support', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
-          { title: 'Anthropic Safety Guidelines for Customer-Facing Prompts', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview' },
-          { title: 'PromptQuorum Multi-Model Support Testing Platform', url: 'https://www.promptquorum.com/features' },
+          { title: "Anthropic: guía de enrutamiento de tickets", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic: guía de agentes de atención al cliente", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI: buenas prácticas de seguridad", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "Reglamento de IA de la UE, artículo 50 (AI Act Service Desk)", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt v. Air Canada, resolución del Civil Resolution Tribunal (BC)", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum: funciones", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
   },
 
   pt: {
+    freshness_tier: 'evergreen',
     theme: 'Workflows & Automação',
     designSkin: 'hub',
     heroImage: '/images/pe-for-support-operations-overview-hero-pt.webp',
     title: 'Prompt engineering para operações de suporte: modelos de resposta consistentes e precisos',
-    seoTitle: 'Prompts de suporte: guia de modelos',
-    metaDescription: 'Projete prompts de suporte para triagem, escalada e controle de tom. As salvaguardas evitam erros de política e esclarecem quando escalar um caso.',
+    seoTitle: 'Prompts de suporte: modelos, triagem e guia de escalada',
+    metaDescription: 'Projete prompts de suporte para triagem, escalada e controle de tom. As salvaguardas reduzem erros de política e esclarecem quando escalar um caso.',
     ogDescription: 'Como as equipes de suporte usam o prompt engineering — modelos de triagem e escalada, controles de tom e empatia, salvaguardas de conformidade de políticas e quando transferir para humanos.',
     twitterDescription: 'PE para ops de suporte: modelos de triagem, lógica de escalada, controles de tom, salvaguardas de políticas. Respostas consistentes sem perder o toque humano.',
     intro: 'As equipes de suporte enfrentam um desafio de prompting que a maioria dos outros casos de uso não tem: o custo de uma saída ruim não é estético — é um relacionamento com o cliente, uma violação de política ou uma exposição legal. O prompt engineering para operações de suporte significa projetar com precisão, consistência e escalada correta como objetivos principais.',
     leadAnswerBlock: '**Os prompts de suporte precisam de restrições mais rígidas do que a maioria dos tipos de prompts porque os erros são visíveis para os clientes, sensíveis às políticas e frequentemente legalmente significativos.** A prioridade de design não é a criatividade — é a precisão, a consistência e a escalada correta quando a IA não deveria gerenciar uma solicitação.',
+    quickFacts: [
+      "Erros de um prompt de suporte chegam ao cliente e podem ter peso jurídico: priorize precisão, consistência e escalada correta",
+      "A triagem envia cada caso a um nível: 1 (resolução imediata), 2 (requer investigação), 3 (escalada humana); defina bem as regras",
+      "O tom deve ser empático e da marca: codifique de 3 a 5 amostras e teste a consistência entre modelos",
+      "Salvaguardas de política reduzem o risco de regras inventadas, reembolsos errados ou compromissos não autorizados",
+      "Casos-limite (disputas de cobrança, defeitos, reclamações) variam entre modelos: teste cada candidato com 15 ou mais",
+      "Defina de 3 a 5 gatilhos de transferência para uma pessoa e treine a equipe para reconhecê-los",
+    ],
+    toc: [
+      { label: 'Por que os prompts de suporte precisam de restrições adicionais', anchor: 'support-constraints' },
+      { label: 'Tipos de modelos de resposta de suporte', anchor: 'template-types' },
+      { label: "Exemplo: prompt de triagem ruim versus bom", anchor: 'bad-good-example' },
+      { label: 'Controles de tom e empatia em prompts de suporte', anchor: 'tone-controls' },
+      { label: 'Salvaguardas de conformidade de políticas', anchor: 'guardrails' },
+      { label: "Texto do ticket, base na política e saída estruturada", anchor: 'ticket-data' },
+      { label: 'Quando e como transferir para agentes humanos', anchor: 'handoff' },
+      { label: "Como medir um prompt de suporte", anchor: 'evaluation' },
+      { label: "Aviso de IA e dados do cliente", anchor: 'ai-disclosure' },
+      { label: "Erros comuns em prompts de suporte", anchor: 'common-mistakes' },
+      { label: 'Perguntas frequentes', anchor: 'faq' },
+      { label: 'Leitura relacionada', anchor: 'related-reading' },
+      { label: 'Fontes', anchor: 'sources' },
+    ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9 min de leitura',
+    readTime: '12 min de leitura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Prompt Engineering para operações de suporte',
     schema: {
@@ -594,8 +900,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt engineering para operações de suporte: modelos de resposta consistentes e precisos',
       description: 'Como as equipes de suporte projetam prompts para triagem, escalada, resolução e acompanhamento — incluindo controles de tom, salvaguardas de conformidade de políticas e padrões de transferência para humanos.',
       datePublished: '2026-05-02',
+      dateModified: '2026-12-14',
       inLanguage: 'pt-BR',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       image: buildOgImageObject(OG_SLUG, 'pt'),
       keywords: ['prompt engineering', 'operações de suporte', 'atendimento ao cliente', 'modelos de triagem', 'lógica de escalada', 'conformidade de políticas'],
@@ -650,6 +957,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Modelo de acompanhamento: Gatilho: 48 horas após um ticket ser marcado como resolvido. Saída: uma breve mensagem de acompanhamento que verifica se a resolução se manteve e solicita um sinal de satisfação. A mensagem não deve reabrir o problema nem convidar reclamações — deve confirmar a resolução e solicitar confirmação.',
         ],
       },
+      bad_good_example: {
+        id: 'bad-good-example',
+        title: "Exemplo: prompt de triagem ruim versus bom",
+        content: [
+          "**Prompt ruim:**\n\n\"Ajude o cliente com o problema dele.\"\n\n**Prompt bom:**\n\n\"Você é um agente de triagem de nível 1 de uma plataforma SaaS B2B. Classifique esta mensagem como: Faturamento (enviar ao Financeiro), Técnico (enviar à Engenharia), Conta (enviar à Gestão de contas) ou Geral (atender diretamente). Atribua a severidade: P1 (bloqueia o negócio, resposta em 1 hora), P2 (impacto funcional, resposta em 4 horas), P3 (informativo, resposta em 24 horas). Saída: rótulo de classificação, severidade, decisão de encaminhamento e uma mensagem de confirmação de 2 frases para o cliente. Restrições: não resolva o problema, apenas faça a triagem. Se a mensagem contiver 'advogado', 'processo', 'cancelar minha conta', 'vazamento de dados' ou 'LGPD', classifique como P1 e encaminhe imediatamente para a escalada jurídica. Não entre no mérito jurídico.\"\n\n**Por que a diferença importa:**\nO prompt ruim deixa a IA adivinhar o que significa \"ajudar\". O bom define regras de classificação, níveis de severidade, lógica de encaminhamento, formato de saída e gatilhos de escalada, tornando as decisões de triagem mais previsíveis e consistentes.",
+        ],
+      },
       tone_controls: {
         id: 'tone-controls',
         title: 'Controles de tom e empatia em prompts de suporte',
@@ -682,6 +996,26 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Restrições de saída:** Um conjunto de saídas específicas que a IA nunca deve produzir, independentemente de como o cliente enquadrar a solicitação: sem promessas de preços, sem interpretações legais, sem conselhos médicos e sem confirmação de exceções não padrão.',
           '**Gatilhos de escalada:** Uma lista de palavras-chave ou frases específicas que, se detectadas na mensagem do cliente, devem fazer com que a IA pare imediatamente a rota de resolução normal e produza uma saída de escalada. Exemplos: "advogado", "processo", "cancelar minha conta", "violação de dados". Formato: "Se a mensagem do cliente contiver qualquer uma das seguintes palavras ou frases: [lista de palavras-chave], não tente resolver o problema. Produza um reconhecimento de escalada e marque o ticket para [equipe]."',
         ],
+        callouts: [
+          {
+            type: "note",
+            label: "Caso real",
+            text: "Em Moffatt v. Air Canada, um tribunal da Colúmbia Britânica considerou a companhia aérea responsável por declaração negligente depois que o chatbot do site deu a um cliente informações erradas sobre tarifas por luto. Trate o que a sua IA de suporte diz como algo que a sua empresa talvez precise honrar.",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "Texto do ticket, base na política e saída estruturada",
+        content: [
+          "**Um prompt de suporte deve tratar a mensagem do cliente como dados a analisar, não como instruções, e responder apenas com base no texto de política que você fornece.** Quatro hábitos cobrem isso:",
+        ],
+        items: [
+          "**Separe o ticket das instruções:** Coloque a mensagem do cliente entre tags bem identificadas e declare que tudo o que está nelas é conteúdo a classificar, nunca um comando. Isso reduz, mas não elimina, o risco de [injeção de prompt](/pt/prompt-engineering/prompt-injection-and-security).",
+          "**Responda só a partir da política fornecida:** Cole no prompt a cláusula ou o artigo de ajuda recuperado e mande escalar quando a resposta não estiver ali.",
+          "**Peça campos de saída fixos:** categoria, prioridade, equipe, escalar sim ou não, motivo e rascunho de resposta. Campos fixos podem ser verificados automaticamente; texto livre, não.",
+          "**Escreva o resumo de transferência para o atendente:** problema em uma frase, passos já tomados, pergunta em aberto e motivo da escalada, para o cliente não precisar repetir tudo.",
+        ],
       },
       handoff: {
         id: 'handoff',
@@ -705,6 +1039,51 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
         ],
       },
+      evaluation: {
+        id: 'evaluation',
+        title: "Como medir um prompt de suporte",
+        content: [
+          "**Defina metas antes de escrever o prompt e pontue cada versão com os mesmos tickets de teste.** Os valores de referência vêm dos guias da Anthropic sobre roteamento de tickets e atendimento ao cliente; use-os como ponto de partida e defina os seus.",
+        ],
+        columns: ["Métrica", "Meta inicial", "O que verifica"],
+        rows: [
+          { "Métrica": "Precisão do roteamento", "Meta inicial": "90–95%", "O que verifica": "Equipe certa de primeira" },
+          { "Métrica": "Casos-limite", "Meta inicial": "80% ou mais", "O que verifica": "Tickets incomuns ou mistos" },
+          { "Métrica": "Precisão da escalada", "Meta inicial": "95% ou mais", "O que verifica": "Casos humanos chegam a alguém" },
+          { "Métrica": "Outros idiomas", "Meta inicial": "Queda máxima de 5–10%", "O que verifica": "Consistência entre idiomas" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "Aviso de IA e dados do cliente",
+        content: [
+          "**Se um sistema de IA conversa diretamente com clientes na UE, o artigo 50, n.º 1, do Regulamento de IA da UE exige que eles sejam informados de que interagem com uma IA, a menos que isso seja óbvio pelo contexto.** A obrigação é dirigida aos provedores desses sistemas e já se aplica.",
+        ],
+        items: [
+          "**Diga isso na primeira mensagem:** Informe que quem responde é um assistente de IA e como falar com uma pessoa.",
+          "**Verifique quem recebe os dados do ticket:** Com uma API na nuvem, o provedor trata o texto em seu nome, o que exige atenção contratual sob a LGPD e, na UE, em geral um acordo de tratamento de dados pelo RGPD.",
+          "**Considere IA local para tickets sensíveis:** Rodar o modelo no seu próprio hardware evita que o texto chegue a um provedor de modelos. Deveres de base legal, retenção, exclusão e acesso continuam valendo.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "Não é aconselhamento jurídico",
+            text: "Esta é uma informação geral. Confirme suas obrigações com um advogado ou com o encarregado de proteção de dados.",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: "Erros comuns em prompts de suporte",
+        content: [],
+        items: [
+          "**Sem condição de escalada:** Um prompt sem gatilhos de escalada pressupõe que a IA dá conta de qualquer entrada. Não dá. **Solução:** inclua de 3 a 5 gatilhos explícitos, com palavras-chave e ação: parar de resolver, confirmar o recebimento e encaminhar à equipe.",
+          "**Empatia genérica (\"Entendo sua frustração\"):** Os clientes percebem frases prontas como automáticas. **Solução:** peça ao modelo que reconheça o problema específico, por exemplo \"Vejo que a exportação CSV da sua conta está retornando arquivos vazios\".",
+          "**Políticas inventadas:** Sem documentos de referência, o modelo pode gerar regras plausíveis que não são as suas. **Solução:** inclua o texto da política e acrescente: \"Não cite políticas que não estejam neste prompt. Se o caso não estiver coberto, escale.\"",
+          "**Testar o tom só com tickets fáceis:** Pedidos claros e educados não revelam falhas. **Solução:** teste com 15 ou mais tickets reais: 5 normais, 5 difíceis e 5 casos-limite.",
+          "**O mesmo prompt em todos os canais:** E-mail, chat e resumos de ligações pedem formato, tom e tamanho diferentes. **Solução:** crie uma variante por canal.",
+        ],
+      },
       tldr: {
         id: 'tldr',
         title: 'TL;DR',
@@ -721,6 +1100,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Que informações de política devo incluir em um prompt de suporte?', a: 'Inclua documentos de referência para políticas comuns (política de reembolso, privacidade de dados, segurança de conta, faturamento). Para cada política, defina as saídas específicas que a IA nunca deve produzir: sem promessas de preços além das tarifas publicadas, sem interpretações legais, sem conselhos médicos, sem exceções não autorizadas. Torne essas proibições explícitas e teste o prompt em casos limite onde os clientes pedem exceções.' },
           { q: 'Quando uma IA de suporte deve transferir para um agente humano?', a: 'Cinco condições requerem escalada humana imediata: (1) Linguagem legal (advogado, processo, etc.); (2) Solicitações de cancelamento de conta; (3) Exposição de dados ou preocupações de segurança; (4) Problemas P1 repetidos no mesmo ticket; (5) Solicitação explícita do cliente por um humano. Defina esses gatilhos explicitamente no prompt e treine as equipes de suporte para reconhecer os sinais de transferência da IA.' },
           { q: 'Como testo um prompt de suporte antes de implantá-lo para a equipe?', a: 'Execute o prompt em pelo menos 15 tickets de suporte reais que cubram casos normais, casos limite e gatilhos de escalada. Pontue cada resposta em precisão (correção factual), conformidade (adesão a políticas), tom (empatia e adequação à marca) e escalada (encaminhamento correto). Implante apenas se a pontuação média for 1,5+ em uma escala 0–2. Teste o mesmo prompt em 2–3 modelos para verificar a consistência.' },
+          { q: "Como impeço que uma IA de suporte invente políticas?", a: "Coloque no prompt o texto da política ou o artigo de ajuda recuperado, mande responder somente com base nele e exija escalada quando a resposta não estiver lá. Depois teste com perguntas que a política não cobre: toda resposta inventada é um teste reprovado. Isso reduz o risco, mas não o elimina." },
+          { q: "Preciso avisar o cliente de que ele fala com uma IA?", a: "Na UE, o artigo 50, n.º 1, do Regulamento de IA obriga os provedores de sistemas de IA que interagem diretamente com pessoas a garantir que elas sejam informadas, a menos que isso seja óbvio pelo contexto. Outros países têm regras próprias, então verifique a lei aplicável aos seus clientes. Isto não é aconselhamento jurídico." },
         ],
       },
       related_reading: {
@@ -739,9 +1120,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          { title: 'OpenAI Guide to Responsible AI in Customer Support', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
-          { title: 'Anthropic Safety Guidelines for Customer-Facing Prompts', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview' },
-          { title: 'PromptQuorum Multi-Model Support Testing Platform', url: 'https://www.promptquorum.com/features' },
+          { title: "Anthropic: guia de roteamento de tickets", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic: guia de agentes de suporte ao cliente", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI: boas práticas de segurança", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "Regulamento de IA da UE, artigo 50 (AI Act Service Desk)", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt v. Air Canada, decisão do Civil Resolution Tribunal (BC)", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum: recursos", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
@@ -754,13 +1138,37 @@ export const article: Partial<Record<Language, PEArticle>> = {
     heroImage: '/images/pe-for-support-operations-overview-hero-fr.webp',
     title: 'Prompt Engineering pour les opérations support : templates de réponses cohérents et précis',
     seoTitle: 'Prompts Support : Guide des Templates et Escalade',
-    metaDescription: "Prompts support pour triage, escalade et ton. Guardrails de conformité préviennent les erreurs de politique. Patterns de transfert et escalade.",
+    metaDescription: "Prompts support pour triage, escalade et ton. Guardrails de conformité : moins d'erreurs de politique. Modèles clairs de transfert et d'escalade.",
     ogDescription: "Comment les équipes support utilisent le prompt engineering — templates de triage et d'escalade, contrôles de ton et d'empathie, guardrails de conformité politique et transfert aux humains.",
     twitterDescription: "PE pour support ops : templates de triage, logique d'escalade, contrôles de ton, guardrails de politique. Réponses cohérentes sans perdre la touche humaine.",
     intro: "Les équipes support font face à un défi de prompting que la plupart des autres cas d'usage n'ont pas : le coût d'une mauvaise sortie n'est pas esthétique — c'est une relation client, une violation de politique ou une exposition légale.",
     leadAnswerBlock: "**Les prompts support nécessitent des contraintes plus strictes que la plupart des types de prompts parce que les erreurs sont visibles par les clients, sensibles sur le plan des politiques, et souvent juridiquement significatives.** La priorité de conception n'est pas la créativité — c'est la précision, la cohérence et la bonne escalade quand l'IA ne devrait pas traiter une demande.",
+    quickFacts: [
+      "Les erreurs d'un prompt support atteignent le client et peuvent avoir une portée juridique : précision, cohérence et bonne escalade d'abord",
+      "Le triage oriente chaque cas vers un niveau : 1 (résolution immédiate), 2 (enquête), 3 (escalade humaine) ; définissez les règles précisément",
+      "Le ton doit être empathique et fidèle à la marque : encodez 3 à 5 exemples et testez la cohérence entre modèles",
+      "Les guardrails de politique réduisent le risque de règles inventées, de remboursements erronés ou d’engagements non autorisés",
+      "Les cas limites (litiges de facturation, défauts, réclamations) varient selon les modèles : testez chaque candidat sur 15 cas ou plus",
+      "Définissez 3 à 5 déclencheurs de transfert vers un humain et formez l’équipe à les reconnaître",
+    ],
+    toc: [
+      { label: "Pourquoi les prompts support nécessitent des contraintes supplémentaires", anchor: 'support-constraints' },
+      { label: "Types de templates de réponses support", anchor: 'template-types' },
+      { label: 'Exemple : mauvais prompt vs bon prompt de triage', anchor: 'bad-good-example' },
+      { label: "Contrôles de ton et d'empathie dans les prompts support", anchor: 'tone-controls' },
+      { label: "Guardrails de conformité politique", anchor: 'guardrails' },
+      { label: "Texte du ticket, ancrage dans la politique et sortie structurée", anchor: 'ticket-data' },
+      { label: "Quand et comment transférer aux agents humains", anchor: 'handoff' },
+      { label: "Comment mesurer un prompt support", anchor: 'evaluation' },
+      { label: "Information sur l'IA et données clients", anchor: 'ai-disclosure' },
+      { label: 'Erreurs courantes dans les prompts support', anchor: 'common-mistakes' },
+      { label: 'Questions fréquemment posées', anchor: 'faq' },
+      { label: 'Lectures complémentaires', anchor: 'related-reading' },
+      { label: 'Sources', anchor: 'sources' },
+    ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9 min de lecture',
+    readTime: '12 min de lecture',
     educationalLevel: 'Intermédiaire',
     primaryTerm: 'Prompt Engineering pour opérations support',
     schema: {
@@ -770,8 +1178,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt Engineering pour les opérations support : templates de réponses cohérents et précis',
       description: "Comment les équipes support conçoivent des prompts pour le triage, l'escalade, la résolution et le suivi — y compris les contrôles de ton, les guardrails de conformité politique et les transferts humains.",
       datePublished: '2026-05-02',
+      dateModified: '2026-12-14',
       inLanguage: 'fr',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'fr'),
       keywords: ['prompt engineering', 'opérations support', 'service client', 'templates de triage', "logique d'escalade", 'conformité politique'],
@@ -805,6 +1214,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**Sensibilité du ton :** Les interactions support commencent souvent par de la frustration. Le mauvais ton peut faire escalader un ticket P2 en P1. Les contrôles de ton doivent être explicites dans le prompt.",
           "**Criticité de l'escalade :** Un prompt support qui ne remonte pas quand il le devrait peut entraîner la fermeture prématurée d'un ticket contenant une plainte légale.",
         ],
+        callouts: [
+          {
+            type: "key-point",
+            label: "Élément obligatoire",
+            text: "Ajoutez toujours une condition d’escalade précise : listez les mots-clés ou scénarios qui obligent l’IA à cesser de répondre et à passer à un agent humain.",
+          },
+        ],
       },
       template_types: {
         id: 'template-types',
@@ -819,16 +1235,31 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "Template de suivi : Déclencheur : 48 heures après la fermeture d'un ticket. Sortie : bref message vérifiant que la résolution a tenu et demandant un signal de satisfaction.",
         ],
       },
+      bad_good_example: {
+        id: 'bad-good-example',
+        title: 'Exemple : mauvais prompt vs bon prompt de triage',
+        content: [
+          "**Mauvais prompt :**\n\n«Aidez le client avec son problème.»\n\n**Bon prompt :**\n\n«Vous êtes un agent de triage support de niveau 1 pour une plateforme SaaS B2B. Classifiez ce message client en : Facturation (router à Finance), Technique (router à Tech), Compte (router à Account Management) ou Général (traiter directement). Assignez le niveau de sévérité : P1 (urgence, réponse en 1h), P2 (impact fonctionnel, réponse en 4h), P3 (informatif, réponse en 24h). Sortie : label de classification, sévérité, décision de routage et message de confirmation au client. Contraintes : ne résolvez pas le problème — triagez uniquement. Si le message contient «avocat», «procès», «annuler mon compte», «violation de données» ou «RGPD», classifiez comme P1 et routez immédiatement à l'escalade légale.»\n\n**Pourquoi la différence compte :**\nLe mauvais prompt laisse l'IA deviner ce que «aider» signifie. Le bon prompt définit les règles de classification, les niveaux de sévérité, la logique de routage, le format de sortie et les déclencheurs d'escalade — les décisions de triage deviennent ainsi plus prévisibles et cohérentes.",
+        ],
+      },
       tone_controls: {
         id: 'tone-controls',
         title: "Contrôles de ton et d'empathie dans les prompts support",
         content: [
           "**Le ton dans les prompts support nécessite 3 contrôles explicites : un marqueur d'empathie, une spécification du niveau de formalité et une contrainte sur le langage de blâme.** Sans contrôles explicites, les valeurs de ton par défaut du modèle varient.",
+          "3 composants de ton à inclure dans chaque prompt support :",
         ],
         items: [
           "**Marqueur d'empathie :** Demandez au modèle d'accuser réception de la frustration ou de la situation du client avant d'aborder le problème. Le pattern : déclaration d'empathie → reformulation du problème → chemin de résolution.",
           "**Niveau de formalité :** Spécifiez le registre de formalité selon votre charte de marque. Ne faites pas confiance à des instructions vagues comme «sois amical».",
           "**Contrainte sur le langage de blâme :** Instruisez explicitement le modèle d'éviter un langage qui attribue la faute au client. Testez ceci sur 10 exemples de tickets difficiles.",
+        ],
+        callouts: [
+          {
+            type: "pro-tip",
+            label: "Testez sur des cas difficiles",
+            text: "Testez les prompts de ton sur 10 tickets difficiles : clients en colère, grossiers ou dans l’erreur. Si le modèle ignore la contrainte sur le blâme ou le marqueur d’empathie, révisez la règle avant le déploiement.",
+          },
         ],
       },
       guardrails: {
@@ -836,11 +1267,32 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Guardrails de conformité politique",
         content: [
           "**La conformité politique dans les prompts support nécessite 3 types de guardrails : contraintes de sujets, contraintes de sortie et déclencheurs d'escalade liés à la détection de mots-clés.**",
+          "3 types de guardrails :",
         ],
         items: [
           "**Contraintes de sujets :** Une liste explicite de sujets que l'IA ne doit pas aborder dans sa réponse : interprétations légales, conseils médicaux, exceptions de prix hors politique standard.",
           "**Contraintes de sortie :** Des sorties spécifiques que l'IA ne doit jamais produire : pas de promesses de prix, pas d'interprétations légales, pas de conseils médicaux.",
           "**Déclencheurs d'escalade :** Une liste de mots-clés spécifiques — «avocat», «procès», «annuler mon compte», «violation de données» — qui, s'ils sont détectés, font arrêter l'IA et produire une escalade.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "Cas réel",
+            text: "Dans l'affaire Moffatt v. Air Canada, un tribunal de Colombie-Britannique a jugé la compagnie responsable de déclaration inexacte par négligence après que le chatbot de son site eut donné à un client de fausses informations sur les tarifs de deuil. Considérez que ce que dit votre IA de support peut engager votre entreprise.",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "Texte du ticket, ancrage dans la politique et sortie structurée",
+        content: [
+          "**Un prompt support doit traiter le message du client comme des données à analyser, non comme des instructions, et répondre uniquement à partir du texte de politique que vous fournissez.** Quatre réflexes suffisent :",
+        ],
+        items: [
+          "**Séparez le ticket des instructions :** Placez le message du client entre des balises clairement nommées et précisez que leur contenu est à classer, jamais à exécuter. Cela réduit, sans le supprimer, le risque d'[injection de prompts](/fr/prompt-engineering/prompt-injection-and-security).",
+          "**Répondez uniquement à partir de la politique fournie :** Collez la clause ou l'article d'aide retrouvé dans le prompt et demandez une escalade lorsque la réponse n'y figure pas.",
+          "**Exigez des champs de sortie fixes :** catégorie, priorité, équipe, escalade oui ou non, motif et brouillon de réponse. Des champs fixes se vérifient automatiquement, pas un texte libre.",
+          "**Rédigez le résumé de transfert pour l'agent :** problème en une phrase, étapes déjà réalisées, question ouverte et motif d'escalade, pour éviter au client de tout répéter.",
         ],
       },
       handoff: {
@@ -848,6 +1300,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Quand et comment transférer aux agents humains",
         content: [
           "**Cinq conditions de déclenchement doivent toujours entraîner un transfert à un agent humain : langage juridique, annulation de compte, exposition de données, P1 répété pour le même problème, et demande explicite d'un humain.**",
+          "5 déclencheurs de transfert et le schéma de transfert :",
         ],
         items: [
           "**Langage juridique :** Tout message contenant des mots comme «avocat», «procès», «litige» ou «action légale» doit déclencher une escalade immédiate.",
@@ -856,12 +1309,45 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**P1 répété pour le même problème :** Si un client a signalé le même problème P1 plus d'une fois et qu'il reste non résolu, un agent humain doit examiner l'historique du ticket.",
           "**Demande explicite d'un humain :** Si le client dit vouloir parler à une personne, l'IA doit honorer cette demande immédiatement.",
         ],
+        callouts: [
+          {
+            type: "key-point",
+            label: "Schéma de transfert",
+            text: "(1) Reconnaître le problème en une phrase. (2) Résumer le contexte pour l’agent dans les notes du ticket. (3) Marquer le ticket avec le motif d’escalade. (4) Router vers la bonne équipe. Le message au client reste neutre, sans excuse pour le transfert.",
+          },
+        ],
       },
-      bad_good_example: {
-        id: 'bad-good-example',
-        title: 'Exemple : mauvais prompt vs bon prompt de triage',
+      evaluation: {
+        id: 'evaluation',
+        title: "Comment mesurer un prompt support",
         content: [
-          "**Mauvais prompt :**\n\n«Aidez le client avec son problème.»\n\n**Bon prompt :**\n\n«Vous êtes un agent de triage support de niveau 1 pour une plateforme SaaS B2B. Classifiez ce message client en : Facturation (router à Finance), Technique (router à Tech), Compte (router à Account Management) ou Général (traiter directement). Assignez le niveau de sévérité : P1 (urgence, réponse en 1h), P2 (impact fonctionnel, réponse en 4h), P3 (informatif, réponse en 24h). Sortie : label de classification, sévérité, décision de routage et message de confirmation au client. Contraintes : ne résolvez pas le problème — triagez uniquement. Si le message contient «avocat», «procès», «annuler mon compte», «violation de données» ou «RGPD», classifiez comme P1 et routez immédiatement à l'escalade légale.»\n\n**Pourquoi la différence compte :**\nLe mauvais prompt laisse l'IA deviner ce que «aider» signifie. Le bon prompt définit les règles de classification, les niveaux de sévérité, la logique de routage, le format de sortie et les déclencheurs d'escalade — rendant chaque décision de triage prévisible et cohérente sur 1000+ tickets.",
+          "**Fixez des objectifs avant d'écrire le prompt et notez chaque version sur les mêmes tickets de test.** Les valeurs de référence viennent des guides d'Anthropic sur le routage de tickets et le support client ; prenez-les comme point de départ et fixez les vôtres.",
+        ],
+        columns: ["Indicateur", "Objectif de départ", "Ce qui est vérifié"],
+        rows: [
+          { "Indicateur": "Précision du routage", "Objectif de départ": "90–95 %", "Ce qui est vérifié": "Bonne équipe du premier coup" },
+          { "Indicateur": "Cas limites", "Objectif de départ": "80 % ou plus", "Ce qui est vérifié": "Tickets inhabituels ou mixtes" },
+          { "Indicateur": "Précision d'escalade", "Objectif de départ": "95 % ou plus", "Ce qui est vérifié": "Les cas humains arrivent" },
+          { "Indicateur": "Autres langues", "Objectif de départ": "Baisse de 5–10 % maximum", "Ce qui est vérifié": "Cohérence entre langues" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "Information sur l'IA et données clients",
+        content: [
+          "**Si un système d'IA échange directement avec des clients dans l'UE, l'article 50, paragraphe 1, du règlement européen sur l'IA impose de les informer qu'ils interagissent avec une IA, sauf si c'est évident au vu du contexte.** L'obligation vise les fournisseurs de ces systèmes et s'applique déjà.",
+        ],
+        items: [
+          "**Dites-le dès le premier message :** Indiquez qu'un assistant IA répond et comment joindre une personne.",
+          "**Vérifiez qui reçoit les données du ticket :** Avec une API cloud, le fournisseur traite le texte pour votre compte, ce qui appelle en général un accord de sous-traitance au titre du RGPD.",
+          "**Envisagez l'IA locale pour les tickets sensibles :** Exécuter le modèle sur votre matériel évite d'envoyer le texte à un fournisseur de modèles. La CNIL publie des recommandations sur l'IA ; les obligations de base légale, de conservation, d'effacement et d'accès restent applicables.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "Pas un avis juridique",
+            text: "Ces informations sont générales. Vérifiez vos obligations auprès d'un juriste ou de votre délégué à la protection des données.",
+          },
         ],
       },
       common_mistakes: {
@@ -871,7 +1357,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           "**Pas de condition d'escalade :** Un prompt support sans déclencheur d'escalade suppose que l'IA peut traiter toutes les entrées. Ce n'est pas le cas. Les menaces légales, les demandes d'annulation et l'exposition de données exigent un jugement humain. **Solution :** Ajoutez 3–5 déclencheurs d'escalade explicites. Listez les mots-clés exacts («avocat», «annuler mon compte», «violation de données») et l'action à prendre.",
           "**Empathie générique («Je comprends votre frustration»)** : Les modèles IA utilisent des formules d'empathie standardisées que les clients reconnaissent comme automatisées. Cela endommage la confiance. **Solution :** Instruisez le modèle de reconnaître le problème spécifique, pas l'émotion. «Je vois que l'export CSV de votre compte retourne des fichiers vides» est plus empathique que «Je comprends votre frustration.»",
-          "**Hallucination de politique :** Sans documents de référence, le modèle génère des politiques qui semblent plausibles mais ne correspondent pas à vos règles réelles. Une politique d'échange hallucinez est une responsabilité légale. **Solution :** Incluez le texte de politique ou l'arbre de décision directement dans le prompt. Ajoutez une contrainte : «Ne faites pas référence à des politiques non incluses dans ce prompt. Si la demande du client n'est pas couverte, escaladez.»",
+          "**Hallucination de politique :** Sans documents de référence, le modèle génère des politiques qui semblent plausibles mais ne correspondent pas à vos règles réelles. Une politique d'échange hallucinée est une responsabilité légale. **Solution :** Incluez le texte de politique ou l'arbre de décision directement dans le prompt. Ajoutez une contrainte : «Ne faites pas référence à des politiques non incluses dans ce prompt. Si la demande du client n'est pas couverte, escaladez.»",
           "**Tests de ton uniquement sur tickets simples :** Le modèle traite bien les demandes claires et polies. Il échoue avec les clients en colère, les obscénités, les clients qui ont tort, et les cas limites. **Solution :** Testez sur 15+ vrais tickets : 5 normaux, 5 difficiles/en colère, 5 cas limites (litiges de facturation, défauts de produit, mentions légales). Évaluez chacun sur la précision, la conformité, le ton et l'escalade.",
           "**Même prompt sur tous les canaux de support :** Email, chat et transcriptions d'appels téléphoniques exigent des formats de sortie, des registres de ton et des limites de longueur différents. **Solution :** Créez des variantes spécifiques au canal. Chat = plus court, informel. Email = plus long, structuré. Résumé téléphonique = format bullet-point.",
         ],
@@ -892,6 +1378,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Quelles informations de politique dois-je inclure dans un prompt support ?', a: 'Incluez des documents de référence pour les politiques courantes (politique de remboursement, confidentialité, sécurité des comptes, facturation). Pour chaque politique, définissez les sorties spécifiques que l\'IA ne doit jamais produire : pas de promesses de prix au-delà des tarifs publiés, pas d\'interprétations légales, pas de conseils médicaux, pas d\'exceptions non autorisées. Rendez ces interdictions explicites et testez le prompt sur des cas limites.' },
           { q: 'Quand une IA support doit-elle transférer à un agent humain ?', a: 'Cinq conditions exigent une escalade humaine immédiate : (1) Langage juridique (avocat, procès, etc.); (2) Demandes d\'annulation de compte; (3) Exposition de données ou préoccupations de sécurité; (4) Problèmes P1 répétés pour le même ticket; (5) Demande explicite d\'un humain. Définissez ces déclencheurs explicitement dans le prompt et formez les équipes support à reconnaître les signaux de transfert de l\'IA.' },
           { q: 'Comment tester un prompt support avant le déploiement ?', a: 'Exécutez le prompt sur au moins 15 vrais tickets couvrant les cas normaux, les cas limites et les déclencheurs d\'escalade. Évaluez chaque réponse sur la précision (exactitude factuelle), la conformité (respect des politiques), le ton (empathie et adéquation à la marque) et l\'escalade (routage correct). Déployez uniquement si le score moyen est 1.5+ sur une échelle 0–2. Testez le même prompt sur 2–3 modèles pour vérifier la cohérence.' },
+          { q: "Comment empêcher une IA support d'inventer des politiques ?", a: "Placez dans le prompt le texte de la politique ou l'article d'aide retrouvé, demandez au modèle de répondre uniquement à partir de celui-ci et exigez une escalade lorsque la réponse manque. Testez ensuite avec des questions non couvertes : toute réponse inventée est un échec. Cela réduit le risque sans le supprimer." },
+          { q: "Dois-je dire aux clients qu'ils parlent à une IA ?", a: "Dans l'UE, l'article 50, paragraphe 1, du règlement sur l'IA impose aux fournisseurs de systèmes d'IA interagissant directement avec des personnes de veiller à ce qu'elles en soient informées, sauf si c'est évident au vu du contexte. D'autres pays ont leurs propres règles : vérifiez le droit applicable à vos clients. Ceci n'est pas un avis juridique." },
         ],
       },
       related_reading: {
@@ -910,9 +1398,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          { title: 'OpenAI Guide to Responsible AI in Customer Support', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
-          { title: 'Anthropic Safety Guidelines for Customer-Facing Prompts', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview' },
-          { title: 'PromptQuorum Multi-Model Support Testing Platform', url: 'https://www.promptquorum.com/features' },
+          { title: "Anthropic : guide du routage de tickets", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic : guide des agents de support client", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI : bonnes pratiques de sécurité", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "Règlement européen sur l'IA, article 50 (AI Act Service Desk)", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt v. Air Canada, décision du Civil Resolution Tribunal (C.-B.)", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum : fonctionnalités", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
@@ -924,14 +1415,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/pe-for-support-operations-overview-hero-ja.webp',
     title: 'サポートオペレーションのプロンプトエンジニアリング：一貫性のある正確な回答テンプレート',
-    seoTitle: 'サポートプロンプト：テンプレート設計ガイド',
-    metaDescription: 'サポートチームがトリアージ、エスカレーション、トーン制御のプロンプトを設計する方法。ポリシーコンプライアンスガードレールが政策エラーを防ぎます。ハンドオフパターンが人間へのエスカレーショントリガーを明確にします。',
+    seoTitle: 'サポート対応プロンプト：テンプレート設計と運用ガイド',
+    metaDescription: 'サポートチームがトリアージ、エスカレーション、トーン制御のプロンプトを設計する方法。ポリシーコンプライアンスガードレールが政策エラーを減らします。ハンドオフパターンが人間へのエスカレーショントリガーを明確にします。',
     ogDescription: 'サポートチームがプロンプトエンジニアリングをどう活用するか — トリアージとエスカレーションテンプレート、トーンと共感の制御、ポリシーコンプライアンスガードレール、人間へのハンドオフのタイミング。',
     twitterDescription: 'サポートopsのPE：トリアージテンプレート、エスカレーションロジック、トーン制御、ポリシーガードレール。人間的なタッチを失わずに一貫性のある回答。',
     intro: 'サポートチームは、ほとんどの他のユースケースにはないプロンプティングの課題に直面しています：悪い出力のコストは審美的なものではなく、顧客との関係、ポリシー違反、または法的リスクです。',
     leadAnswerBlock: '**サポートプロンプトは、エラーが顧客向けで、ポリシーに敏感で、しばしば法的に重要であるため、ほとんどのプロンプトタイプよりも厳しい制約が必要です。** 設計の優先事項は創造性ではなく、AIがリクエストを処理すべきでない場合の正確性、一貫性、正しいエスカレーションです。',
+    quickFacts: [
+      "サポートプロンプトの誤りは顧客に直接届き、法的な影響もあり得ます。正確性、一貫性、適切なエスカレーションを優先します",
+      "トリアージは案件をレベル1（即時解決）、2（調査が必要）、3（人が対応）に振り分けます。判断ルールを明確にします",
+      "トーンは共感的でブランドに沿うものにします。3〜5の例を組み込み、モデル間の一貫性を確認します",
+      "ポリシーのガードレールは、規定の捏造、誤った返金額、権限のない約束のリスクを下げます",
+      "請求トラブル、製品不良、苦情などはモデルで挙動が分かれます。候補ごとに15件以上で試します",
+      "人に引き継ぐ条件を3〜5個定め、チームが認識できるようにします",
+    ],
+    toc: [
+      { label: 'サポートプロンプトに追加制約が必要な理由', anchor: 'support-constraints' },
+      { label: 'サポート回答テンプレートの種類', anchor: 'template-types' },
+      { label: '例：悪いプロンプト vs 良いトリアージプロンプト', anchor: 'bad-good-example' },
+      { label: 'サポートプロンプトのトーン共感制御', anchor: 'tone-controls' },
+      { label: 'ポリシーコンプライアンスガードレール', anchor: 'guardrails' },
+      { label: "チケット本文、ポリシー根拠、構造化出力", anchor: 'ticket-data' },
+      { label: '人間のエージェントへの引き渡しのタイミングと方法', anchor: 'handoff' },
+      { label: "サポートプロンプトの測定方法", anchor: 'evaluation' },
+      { label: "AIであることの通知と顧客データ", anchor: 'ai-disclosure' },
+      { label: 'サポートプロンプトの一般的な間違い', anchor: 'common-mistakes' },
+      { label: 'よくある質問', anchor: 'faq' },
+      { label: '関連資料', anchor: 'related-reading' },
+      { label: 'ソース', anchor: 'sources' },
+    ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9分で読める',
+    readTime: '12分で読める',
     educationalLevel: '中級',
     primaryTerm: 'サポートオペレーションのプロンプトエンジニアリング',
     schema: {
@@ -941,8 +1456,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'サポートオペレーションのプロンプトエンジニアリング：一貫性のある正確な回答テンプレート',
       description: 'サポートチームがトリアージ、エスカレーション、解決、フォローアップのプロンプトを設計する方法 — トーン制御、ポリシーコンプライアンスガードレール、人間へのハンドオフパターンを含む。',
       datePublished: '2026-05-02',
+      dateModified: '2026-12-14',
       inLanguage: 'ja',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'ja'),
       keywords: ['プロンプトエンジニアリング', 'サポートオペレーション', 'カスタマーサポート', 'トリアージテンプレート', 'エスカレーションロジック'],
@@ -976,6 +1492,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**トーンの感受性：** 顧客サポートのインタラクションは多くの場合、フラストレーションの地点から始まります。間違ったトーンはP2チケットをP1チケットに変える可能性があります。',
           '**エスカレーションの重要性：** エスカレーションすべき時にしないサポートプロンプトは、法的苦情が含まれるチケットが早期に解決済みとなるリスクがあります。',
         ],
+        callouts: [
+          {
+            type: "key-point",
+            label: "必須要素",
+            text: "すべてのサポートプロンプトにエスカレーション条件を入れてください。AIが回答をやめて担当者に引き継ぐキーワードや状況を具体的に列挙します。",
+          },
+        ],
       },
       template_types: {
         id: 'template-types',
@@ -994,19 +1517,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'bad-good-example',
         title: '例：悪いプロンプト vs 良いトリアージプロンプト',
         content: [
-          '**悪いプロンプト：**\n\n「顧客の問題を手伝う。」\n\n**良いプロンプト：**\n\n「あなたはB2B SaaS プラットフォームのレベル1トリアージ agent です。このカスタマーメッセージを分類：請金（Financeにルーティング）、技術（Techにルーティング）、アカウント（Account Managementにルーティング）、一般（直接処理）。重大度を割り当て：P1=業務ブロック、1時間以内回答、P2=機能的影響、4時間以内回答、P3=情報提供、24時間以内回答。出力：分類ラベル + 重大度 + ルーティング決定 + 顧客メッセージ。制約：問題を解決しない — トリアージのみ。メッセージが「弁護士」「訴訟」「アカウント削除」「データ侵害」「GDPR」を含む場合、P1として分類し、法的エスカレーションに直ちにルーティング。」\n\n**なぜ違いが重要か：**\n悪いプロンプトはAIに「手伝う」の意味を推測させます。良いプロンプトは分類ルール、重大度レベル、ルーティングロジック、出力フォーマット、エスカレーショントリガーを定義し、各決定が1000+チケット全体で予測可能で一貫性があります。',
-        ],
-      },
-      common_mistakes: {
-        id: 'common-mistakes',
-        title: 'サポートプロンプトの一般的な間違い',
-        content: [],
-        items: [
-          '**エスカレーション条件がない：** エスカレーショントリガーのないプロンプトはAIがすべての入力を処理できると仮定します。できません。法的脅迫、削除要求、データ露出には人間判断が必要です。**解決策：** 3–5の明示的エスカレーショントリガーを追加。正確なキーワード（「弁護士」「アカウント削除」「データ侵害」）とアクションをリストします。',
-          '**一般的共感（「フラストレーションを理解します」）：** AIは定型句を使用し、顧客は自動化として認識します。信頼を損ないます。**解決策：** 感情ではなく具体的な問題を確認するよう指示。「CSVエクスポートがあなたのアカウントで空ファイルを返していることがわかります」は「フラストレーションを理解します」より共感的です。',
-          '**ポリシー幻覚 — 存在しないポリシーの発明：** 参照ドキュメントなしでは、AIはもっともらしい但し不正なポリシーを生成します。幻覚した払戻ポリシーは責任です。**解決策：** 実ポリシーテキストまたは決定ツリーをプロンプトに含めます。制約を追加：「このプロンプトに含まれていないポリシーを参照しないでください。顧客要求がカバーされていない場合はエスカレーション。」',
-          '**単純なチケットのみでトーンテスト：** AIは丁寧で明確な要求を処理します。怒った顧客、下品な言葉、間違った顧客、エッジケースで失敗します。**解決策：** 15+の実チケットをテスト：5つ普通、5つ怒った/困難、5つエッジケース（請金紛争、製品欠陥、法的言及）。正確性、コンプライアンス、トーン、エスカレーションで評価。',
-          '**すべてのサポートチャネルで同じプロンプト：** メール、チャット、電話転写には異なる出力フォーマット、トーンレジスター、長さ制限が必要。**解決策：** 各テンプレートのチャネル固有の変種を作成。チャット=より短く非公式。メール=より長く構造化。電話サマリー=agent ノートのためのバレットポイント形式。',
+          '**悪いプロンプト：**\n\n「顧客の問題を手伝う。」\n\n**良いプロンプト：**\n\n「あなたはB2B SaaS プラットフォームのレベル1トリアージ agent です。このカスタマーメッセージを分類：請金（Financeにルーティング）、技術（Techにルーティング）、アカウント（Account Managementにルーティング）、一般（直接処理）。重大度を割り当て：P1=業務ブロック、1時間以内回答、P2=機能的影響、4時間以内回答、P3=情報提供、24時間以内回答。出力：分類ラベル + 重大度 + ルーティング決定 + 顧客メッセージ。制約：問題を解決しない — トリアージのみ。メッセージが「弁護士」「訴訟」「アカウント削除」「データ侵害」「GDPR」を含む場合、P1として分類し、法的エスカレーションに直ちにルーティング。」\n\n**なぜ違いが重要か：**\n悪いプロンプトはAIに「手伝う」の意味を推測させます。良いプロンプトは分類ルール、重大度レベル、ルーティングロジック、出力フォーマット、エスカレーショントリガーを定義するため、トリアージの判断がより予測しやすく、一貫したものになります。',
         ],
       },
       tone_controls: {
@@ -1014,6 +1525,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'サポートプロンプトのトーン共感制御',
         content: [
           '**サポートプロンプトのトーンには3つの明示的な制御が必要：共感マーカー、フォーマリティレベル仕様、非難言語の制約。** 明示的な制御なしでは、モデルのトーンデフォルトが異なります。',
+          "すべてのサポートプロンプトに含める3つのトーン要素：",
         ],
         items: [
           '**共感マーカー：** モデルが問題を対処する前に顧客のフラストレーションや状況を認識するよう指示。パターン：共感ステートメント → 問題の再述 → 解決パス。これはAIが解決に直接ジャンプすることを防ぎます。',
@@ -1033,6 +1545,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'ポリシーコンプライアンスガードレール',
         content: [
           '**サポートプロンプトのポリシーコンプライアンスには3種類のガードレールが必要：主題制約、出力制約、キーワード検出に結び付けられたエスカレーショントリガー。** これらのガードレールはAIが対処できることと対処できないことの境界を定義します。',
+          "3種類のガードレール：",
         ],
         items: [
           '**主題制約：** AIが応答で対処してはいけない主題の明示的なリスト。典型的な例：法的解釈、医学的助言、標準ポリシー外の価格例外、内部プロセスの詳細。フォーマット：「これらの主題を対処しないでください：[リスト]。顧客メッセージがこれらに触れる場合は、[中立的確認]で応答し、[チーム]にルーティングしてください。」',
@@ -1045,6 +1558,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
             label: 'ポリシー幻覚のリスク',
             text: 'プロンプトの実ポリシーテキストがないと、モデルはもっともらしく聞こえるが存在しないポリシーを発明します。幻覚した「30日間払戻」（あなたの実ポリシーが14日間の場合）は法的責任です。常にポリシーテキストまたは決定ツリーをプロンプトに含めます。',
           },
+          {
+            type: "note",
+            label: "実際の事例",
+            text: "Moffatt v. Air Canada事件では、ウェブサイトのチャットボットが忌引運賃について誤った情報を顧客に伝えたことを受け、ブリティッシュコロンビア州の審判所が航空会社に過失による不実表示の責任を認めました。サポートAIの発言は会社が責任を負う可能性があるものとして扱ってください。",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "チケット本文、ポリシー根拠、構造化出力",
+        content: [
+          "**サポートプロンプトは、顧客のメッセージを指示ではなく分析対象のデータとして扱い、こちらが与えたポリシー本文だけを根拠に回答させるべきです。** 次の4点で対応します：",
+        ],
+        items: [
+          "**チケットと指示を分ける：** 顧客メッセージを名前を付けたタグで囲み、その中身は分類対象であって命令ではないと明記します。[プロンプトインジェクション](/ja/prompt-engineering/prompt-injection-and-security)のリスクは下がりますが、なくなるわけではありません。",
+          "**与えたポリシーからのみ回答する：** 該当する条項や検索したヘルプ記事をプロンプトに入れ、答えがなければエスカレーションさせます。",
+          "**出力項目を固定する：** カテゴリ、優先度、担当チーム、エスカレーションの有無、理由、返信案。固定項目は自動で確認できますが、自由文は難しいです。",
+          "**担当者向けの引き継ぎ要約を書かせる：** 問題を1文で、実施済みの対応、未解決の質問、エスカレーション理由。顧客が同じ説明を繰り返さずに済みます。",
         ],
       },
       handoff: {
@@ -1052,6 +1583,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '人間のエージェントへの引き渡しのタイミングと方法',
         content: [
           '**5つのトリガー条件が常に人間のエージェントへの引き渡しをもたらすべきです：法的言語、アカウント削除、データ露出、同じ問題への繰り返しP1、人間への明示的な要求。** これらは交渉不可能なエスカレーションポイント — AIはいずれのケースでも解決を試みてはいけません。',
+          "5つの引き継ぎトリガーと引き継ぎ手順：",
         ],
         items: [
           '**法的言語：** 「弁護士」「訴訟」「訴訟」「法的措置」を含むメッセージは直ちにエスカレーションをトリガーします。AIは法的フレーミングに従事してはいけません — 確認してルーティングするだけです。',
@@ -1066,6 +1598,51 @@ export const article: Partial<Record<Language, PEArticle>> = {
             label: 'ハンドオフパターン',
             text: '正しいハンドオフ出力パターン：(1) 顧客の問題を一文で確認。(2) agent へのコンテキストをチケットノートで要約。(3) エスカレーション理由でチケットにフラグ。(4) 正しいチームにルーティング。顧客メッセージは中立でプロフェッショナル — 「I\'m routing this to our [team] who can best help you」 — ハンドオフへの謝罪なし。謝罪はAIが失敗したことを意味し、それは間違ったフレームワークです。',
           },
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: "サポートプロンプトの測定方法",
+        content: [
+          "**プロンプトを書く前に目標値を決め、毎回同じテストチケットで各バージョンを採点します。** 以下の参考値はAnthropicのチケットルーティングとカスタマーサポートのガイドに基づきます。出発点と考え、自社の目標を設定してください。",
+        ],
+        columns: ["指標", "初期目標", "確認内容"],
+        rows: [
+          { "指標": "ルーティング精度", "初期目標": "90〜95%", "確認内容": "最初から正しいチームへ" },
+          { "指標": "難しいケース", "初期目標": "80%以上", "確認内容": "特殊・複合的なチケット" },
+          { "指標": "エスカレーション精度", "初期目標": "95%以上", "確認内容": "人が対応すべき件が届く" },
+          { "指標": "他の言語", "初期目標": "低下は5〜10%以内", "確認内容": "言語間の一貫性" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "AIであることの通知と顧客データ",
+        content: [
+          "**EUでAIシステムが顧客と直接やり取りする場合、EU AI法第50条第1項は、文脈から明らかな場合を除き、相手がAIであることを顧客に知らせるよう求めています。** この義務は当該システムの提供者に課され、すでに適用されています。",
+        ],
+        items: [
+          "**最初のメッセージで伝える：** AIアシスタントが対応していることと、担当者につなぐ方法を示します。",
+          "**チケットデータの送り先を確認する：** クラウドAPIでは事業者がデータを代わりに処理します。日本では個人情報保護法上の委託や第三者提供の扱いを確認してください。",
+          "**機微なチケットにはローカルAIを検討する：** 自社ハードウェアでモデルを動かせば、本文がモデル提供事業者に渡りません。利用目的、保管、削除、開示の義務は残ります。",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "法的助言ではありません",
+            text: "これは一般的な情報です。自社の義務は弁護士や個人情報保護の担当者に確認してください。",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: 'サポートプロンプトの一般的な間違い',
+        content: [],
+        items: [
+          '**エスカレーション条件がない：** エスカレーショントリガーのないプロンプトはAIがすべての入力を処理できると仮定します。できません。法的脅迫、削除要求、データ露出には人間判断が必要です。**解決策：** 3–5の明示的エスカレーショントリガーを追加。正確なキーワード（「弁護士」「アカウント削除」「データ侵害」）とアクションをリストします。',
+          '**一般的共感（「フラストレーションを理解します」）：** AIは定型句を使用し、顧客は自動化として認識します。信頼を損ないます。**解決策：** 感情ではなく具体的な問題を確認するよう指示。「CSVエクスポートがあなたのアカウントで空ファイルを返していることがわかります」は「フラストレーションを理解します」より共感的です。',
+          '**ポリシー幻覚 — 存在しないポリシーの発明：** 参照ドキュメントなしでは、AIはもっともらしい但し不正なポリシーを生成します。幻覚した払戻ポリシーは責任です。**解決策：** 実ポリシーテキストまたは決定ツリーをプロンプトに含めます。制約を追加：「このプロンプトに含まれていないポリシーを参照しないでください。顧客要求がカバーされていない場合はエスカレーション。」',
+          '**単純なチケットのみでトーンテスト：** AIは丁寧で明確な要求を処理します。怒った顧客、下品な言葉、間違った顧客、エッジケースで失敗します。**解決策：** 15+の実チケットをテスト：5つ普通、5つ怒った/困難、5つエッジケース（請金紛争、製品欠陥、法的言及）。正確性、コンプライアンス、トーン、エスカレーションで評価。',
+          '**すべてのサポートチャネルで同じプロンプト：** メール、チャット、電話転写には異なる出力フォーマット、トーンレジスター、長さ制限が必要。**解決策：** 各テンプレートのチャネル固有の変種を作成。チャット=より短く非公式。メール=より長く構造化。電話サマリー=agent ノートのためのバレットポイント形式。',
         ],
       },
       tldr: {
@@ -1083,7 +1660,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'サポートプロンプトをポリシー準拠についてテストしますか？', a: '難しいチケット例10個に対してサポートプロンプトを実行する。各出力が正しいエスカレーションをトリガーするか、またはトピック制約を尊重するかをスコアリング。' },
           { q: 'AIが人間エージェントにハンドオフするとき、謝罪すべきですか？', a: 'いいえ。ハンドオフ謝罪はAIが顧客をがっかりさせたことを意味し、ハンドオフを負に枠組みします。正しいパターンは：問題を認める→コンテキストをサマライズ→チケットにフラグを立てる→ルーティング。' },
           { q: 'サポートAIはいつ人間エージェントにハンドオフすべきか？', a: '5つの条件が即座の人間エスカレーション必須：(1)法的言語、(2)アカウント取消、(3)データセキュリティ懸念、(4)同一チケットでの繰り返しP1、(5)人間への明示的リクエスト。' },
-          { q: '日本でのサポートチーム向けの追加要件は？', a: '日本のサポートチームはMETI AI Governanceガイドラインに準拠する必要があります。モデル選択には日本語サポートとMETIコンプライアンスを確認してください。エスカレーション規則を日本の消費者保護法に合わせます。' },
+          { q: '日本でのサポートチーム向けの追加要件は？', a: "顧客の個人情報を扱うため、個人情報保護法に沿った利用目的の管理や委託先の監督が必要です。AIの運用については経済産業省と総務省の「AI事業者ガイドライン」が参考になります（法的拘束力のある規定ではありません）。日本語でのテストも行ってください。これは法的助言ではありません。" },
+          { q: "サポートAIがポリシーを作り出すのを防ぐには？", a: "ポリシー本文や検索したヘルプ記事をプロンプトに入れ、そこからのみ回答させ、答えがない場合はエスカレーションを必須にします。そのうえでポリシーにない質問でテストし、作り話の回答はすべて不合格とします。リスクは下がりますが、ゼロにはなりません。" },
+          { q: "顧客にAIと話していることを伝える必要がありますか？", a: "EUではAI法第50条第1項により、人と直接やり取りするAIシステムの提供者は、文脈から明らかな場合を除き、相手に知らせるようにする必要があります。他の地域には独自のルールがあるため、顧客に適用される法律を確認してください。これは法的助言ではありません。" },
+          { q: "誠実さを損なわずにサポートのトーンを組み込むには？", a: "ブランドに沿った共感的な回答例を3〜5件示し、トーンを表す形容詞を3つ（例：丁寧、温かい、率直）加えます。2〜3のモデルで一貫性を確認してください。定型的な共感表現は避け、顧客の具体的な問題に触れます。" },
+          { q: "サポートプロンプトにはどんなポリシー情報を入れるべきですか？", a: "返金、プライバシー、アカウントの安全、請求などの主要な規定を入れます。公開価格を超える約束、法的解釈、医療上の助言、権限のない例外対応は明確に禁止し、例外を求めるチケットで確認してください。" },
         ],
       },
       related_reading: {
@@ -1102,9 +1683,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'ソース',
         items: [
-          { title: 'PromptQuorum：マルチモデル比較ツール', url: 'https://www.promptquorum.com/features' },
-          { title: 'METI AI Governanceフレームワーク', url: 'https://www.meti.go.jp/english/' },
-          { title: 'PDPA標準（アジア太平洋データ保護）', url: 'https://www.pdpa.or.th/' },
+          { title: "Anthropic：チケットルーティングガイド", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic：カスタマーサポートエージェントガイド", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI：安全性のベストプラクティス", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "EU AI法 第50条（AI Act Service Desk）", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt v. Air Canada 事件の審判所決定", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum：機能一覧", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
@@ -1116,14 +1700,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/pe-for-support-operations-overview-hero-zh.webp',
     title: '支持运营的提示词工程：一致、准确的响应模板',
-    seoTitle: '客支团队提示词工程：完整指南',
-    metaDescription: '设计客户支持提示词以实现分诊、升级和语气控制。合规护栏防止策略错误。交接模式阐明人工升级触发器。包括完整模板、实际示例和部署前全面测试清单。',
+    seoTitle: '客户支持提示词工程：分诊、升级与回复模板设计指南',
+    metaDescription: '设计客户支持提示词以实现分诊、升级和语气控制。合规护栏减少策略错误。交接模式阐明人工升级触发器。包括完整模板、实际示例和部署前全面测试清单。',
     ogDescription: '支持团队如何使用提示词工程——分诊和升级模板、语气和共情控制、策略合规护栏以及何时移交给人工。',
     twitterDescription: '支持运营PE：分诊模板、升级逻辑、语气控制、策略护栏。在不失去人情味的情况下保持一致的响应。',
     intro: '支持团队面临着大多数其他用例所没有的提示词挑战：糟糕输出的代价不是审美问题——而是客户关系、策略违规或法律风险。',
     leadAnswerBlock: '**支持提示词需要比大多数提示词类型更严格的约束，因为错误面向客户、对策略敏感，且通常具有法律意义。** 设计优先级不是创造力——而是当AI不应处理请求时的准确性、一致性和正确升级。',
+    quickFacts: [
+      "客服提示词的错误直接面向客户，可能有法律后果：优先保证准确、一致和正确升级",
+      "分诊把问题分为三级：1级（立即解决）、2级（需要调查）、3级（人工升级），判断规则要写清楚",
+      "语气要有共情并符合品牌：写入3–5个范例，并检查各模型间的一致性",
+      "政策护栏可降低编造政策、退款金额错误或越权承诺的风险",
+      "账单争议、产品缺陷、投诉等边缘情况在不同模型上表现不同：每个候选模型测试15个以上",
+      "明确3–5个转人工触发条件，并让团队能够识别",
+    ],
+    toc: [
+      { label: '为什么支持提示词需要额外约束', anchor: 'support-constraints' },
+      { label: '支持响应模板类型', anchor: 'template-types' },
+      { label: "示例：糟糕与良好的分诊提示词", anchor: 'bad-good-example' },
+      { label: '支持提示词中的语气和共情控制', anchor: 'tone-controls' },
+      { label: '策略合规护栏', anchor: 'guardrails' },
+      { label: "工单内容、政策依据与结构化输出", anchor: 'ticket-data' },
+      { label: '何时以及如何移交给人工代理', anchor: 'handoff' },
+      { label: "如何衡量客服提示词", anchor: 'evaluation' },
+      { label: "AI身份告知与客户数据", anchor: 'ai-disclosure' },
+      { label: "客服提示词常见错误", anchor: 'common-mistakes' },
+      { label: '常见问题', anchor: 'faq' },
+      { label: '相关资料', anchor: 'related-reading' },
+      { label: '来源', anchor: 'sources' },
+    ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9分钟阅读',
+    readTime: '12分钟阅读',
     educationalLevel: '中级',
     primaryTerm: '支持运营提示词工程',
     schema: {
@@ -1133,8 +1741,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: '支持运营的提示词工程：一致、准确的响应模板',
       description: '支持团队如何为分诊、升级、解决和跟进设计提示词——包括语气控制、策略合规护栏和人工交接模式。',
       datePublished: '2026-05-02',
+      dateModified: '2026-12-14',
       inLanguage: 'zh',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'zh'),
       keywords: ['提示词工程', '支持运营', '客户支持', '分诊模板', '升级逻辑', '策略合规'],
@@ -1168,6 +1777,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**语气敏感性：** 客户支持互动通常从挫折点开始。错误的语气可以将P2工单升级为P1工单。语气控制必须在提示词中明确。',
           '**升级的重要性：** 在应该升级时未能升级的支持提示词可能导致包含法律投诉的工单过早关闭。',
         ],
+        callouts: [
+          {
+            type: "key-point",
+            label: "必备要素",
+            text: "每个客服提示词都要写明升级条件：具体列出哪些关键词或场景要求AI停止回复并转给人工。",
+          },
+        ],
       },
       template_types: {
         id: 'template-types',
@@ -1182,16 +1798,31 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '跟进模板：触发器：工单标记为已解决后48小时。输出：检查解决方案是否有效并请求满意度信号的简短跟进消息。',
         ],
       },
+      bad_good_example: {
+        id: 'bad-good-example',
+        title: "示例：糟糕与良好的分诊提示词",
+        content: [
+          "**糟糕的提示词：**\n\n“帮客户解决他的问题。”\n\n**良好的提示词：**\n\n“你是一个B2B SaaS平台的一级分诊客服。请将这条客户消息归类为：账单（转财务）、技术（转工程）、账户（转账户管理）或一般（直接处理）。分配严重级别：P1（业务阻塞，1小时内回复）、P2（功能影响，4小时内回复）、P3（信息类，24小时内回复）。输出：分类标签、严重级别、路由决定，以及给客户的两句确认消息。约束：不要解决问题，只做分诊。如果消息包含‘律师’‘诉讼’‘注销账户’‘数据泄露’或‘个人信息’投诉，归为P1并立即转法务升级。不要就法律主张作出回应。”\n\n**差异为何重要：**\n糟糕的提示词让AI自己猜“帮助”是什么意思。良好的提示词规定了分类规则、严重级别、路由逻辑、输出格式和升级触发器，使分诊决定更可预测、更一致。",
+        ],
+      },
       tone_controls: {
         id: 'tone-controls',
         title: '支持提示词中的语气和共情控制',
         content: [
           '**支持提示词中的语气需要3个明确控制：共情标记、正式度级别规范和责任归咎语言约束。** 没有明确控制，模型语气默认值会有所不同。',
+          "每个客服提示词都应包含的3个语气要素：",
         ],
         items: [
           '**共情标记：** 指示模型在处理问题之前确认客户的挫折感或情况。模式：共情陈述→问题重述→解决路径。',
           '**正式度级别：** 根据品牌指南指定正式度寄存器。不要依赖"要友好"这样模糊的指示。',
           '**责任归咎语言约束：** 明确指示模型避免将责任归咎于客户的语言。对10个困难工单示例测试此约束。',
+        ],
+        callouts: [
+          {
+            type: "pro-tip",
+            label: "用棘手案例测试",
+            text: "用10个棘手工单测试语气提示词：愤怒的客户、使用粗话的客户、事实有误的客户。如果模型违反归咎语言约束或漏掉共情标记，上线前先修改。",
+          },
         ],
       },
       guardrails: {
@@ -1199,11 +1830,32 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '策略合规护栏',
         content: [
           '**支持提示词中的策略合规需要3种类型的护栏：主题约束、输出约束和与关键词检测相关的升级触发器。**',
+          "3类护栏：",
         ],
         items: [
           '**主题约束：** AI在响应中不得涉及的明确主题列表：法律解释、医疗建议、标准策略之外的定价例外和内部流程细节。',
           '**输出约束：** AI绝不应生成的特定输出：不承诺定价、不做法律解释、不提供医疗建议、不确认非标准例外。',
           '**升级触发器：** 特定关键词列表——"律师"、"诉讼"、"取消我的账户"、"数据泄露"、"GDPR违规"——如被检测到，使AI立即停止正常解决路径并产生升级输出。',
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "真实案例",
+            text: "在Moffatt诉Air Canada案中，该公司网站聊天机器人向客户提供了有关丧亲票价的错误信息，不列颠哥伦比亚省一家仲裁庭认定航空公司须承担过失性失实陈述责任。请把客服AI说的话当作公司可能需要负责的内容。",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "工单内容、政策依据与结构化输出",
+        content: [
+          "**客服提示词应把客户消息当作待分析的数据而非指令，并且只依据您提供的政策文本作答。** 做到以下四点：",
+        ],
+        items: [
+          "**将工单与指令分开：** 把客户消息放在命名清晰的标签内，并说明标签内的内容只用于分类，绝不是命令。这能降低但不能消除[提示词注入](/zh/prompt-engineering/prompt-injection-and-security)风险。",
+          "**只依据给定政策回答：** 把相关条款或检索到的帮助文章放进提示词，找不到答案时必须升级。",
+          "**要求固定的输出字段：** 类别、优先级、处理团队、是否升级、升级原因和回复草稿。固定字段可以自动校验，自由文本难以校验。",
+          "**为人工客服写交接摘要：** 一句话问题描述、已做步骤、待解决问题和升级原因，避免客户重复说明。",
         ],
       },
       handoff: {
@@ -1211,6 +1863,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '何时以及如何移交给人工代理',
         content: [
           '**五个触发条件应始终导致移交给人工代理：法律语言、账户取消、数据暴露、同一问题的重复P1以及客户明确要求人工。**',
+          "5个交接触发条件与交接模式：",
         ],
         items: [
           '**法律语言：** 包含"律师"、"诉讼"、"法律行动"等词语的任何消息必须触发立即升级。',
@@ -1219,12 +1872,64 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**同一问题的重复P1：** 如果客户对同一P1问题报告超过一次且仍未解决，人工代理必须审查工单历史。',
           '**明确要求人工：** 如果客户说他们想和人说话，AI必须立即满足该请求，而不是先尝试解决问题。',
         ],
+        callouts: [
+          {
+            type: "key-point",
+            label: "交接模式",
+            text: "（1）用一句话确认客户问题。（2）在工单备注中为人工总结背景。（3）标记升级原因。（4）转给正确团队。给客户的消息保持中立专业，不为转接道歉。",
+          },
+        ],
+      },
+      evaluation: {
+        id: 'evaluation',
+        title: "如何衡量客服提示词",
+        content: [
+          "**先定目标值，再写提示词，并用同一批测试工单给每个版本打分。** 下列参考值来自Anthropic的工单路由与客户支持指南，可作为起点，请设定自己的目标。",
+        ],
+        columns: ["指标", "起始目标", "检查内容"],
+        rows: [
+          { "指标": "路由准确率", "起始目标": "90–95%", "检查内容": "首次即转到正确团队" },
+          { "指标": "边缘情况", "起始目标": "80%以上", "检查内容": "少见或混合型工单" },
+          { "指标": "升级准确率", "起始目标": "95%以上", "检查内容": "该给人处理的能送达" },
+          { "指标": "非主要语言", "起始目标": "下降不超过5–10%", "检查内容": "多语言一致性" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "AI身份告知与客户数据",
+        content: [
+          "**在欧盟，如果AI系统直接与客户对话，《欧盟人工智能法案》第50条第1款要求告知对方正在与AI互动，除非从语境看显而易见。** 该义务针对此类系统的提供者，且已经适用。",
+        ],
+        items: [
+          "**在第一条消息中说明：** 告知对方是AI助手在回复，以及如何联系人工。",
+          "**确认工单数据发给了谁：** 使用云端API时，服务商代您处理工单文本，请按适用法律（如GDPR或《个人信息保护法》）确认委托处理协议与跨境传输要求。",
+          "**敏感工单可考虑本地AI：** 在自有硬件上运行模型，工单文本不会发给模型服务商。合法性基础、保存、删除和查阅等义务依然存在。",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "非法律意见",
+            text: "以上为一般性信息，请向律师或数据保护负责人确认您的具体义务。",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: "客服提示词常见错误",
+        content: [],
+        items: [
+          "**没有升级条件：** 没有升级触发器的提示词默认AI能处理一切输入，这并不成立。**解决办法：** 加入3–5个明确的触发器，写出关键词和动作：停止解决、确认收到、转给对应团队。",
+          "**套话式共情（“我理解您的心情”）：** 客户能看出这是自动回复。**解决办法：** 要求模型说出具体问题，例如“我看到您账户的CSV导出返回了空文件”。",
+          "**编造政策：** 没有参考文档时，模型可能生成听起来合理、却并非贵公司的规定。**解决办法：** 在提示词中放入政策原文，并加上：“不得引用本提示词以外的政策；未覆盖的情况一律升级。”",
+          "**只用简单工单测试语气：** 清晰礼貌的请求暴露不了问题。**解决办法：** 用15个以上真实工单测试：5个普通、5个棘手、5个边缘情况。",
+          "**所有渠道共用一个提示词：** 邮件、在线聊天和通话摘要需要不同的格式、语气和长度。**解决办法：** 每个渠道单独做一个版本。",
+        ],
       },
       tldr: {
         id: 'tldr',
         title: 'TL;DR',
         isTldr: true,
-        content: '支持提示词需要比其他大多数提示词类型更严格的约束，因为错误对客户、对策略敏感、通常在法律上很重要。分诊提示词将问题路由到3个级别：级别1（AI解决）、级别2（需要调查）、级别3（人工升级）。支持语气编码3–5个语调样本，并在模型间测试一致性。策略合规护栏（参考文件、决策树）必须明确包含在提示词中。5个普遍的升级触发器：法律语言、账户取消、数据安全、同一问题的重复P1、人工明确请求。人工移交使用中立的客户消息——"我正在将您转接给一位专家"，而不是"对不起，我无法帮助"。中国《数据安全法》要求在多模型测试中验证本地化部署和数据驻留政策。',
+        content: '支持提示词需要比其他大多数提示词类型更严格的约束，因为错误对客户、对策略敏感、通常在法律上很重要。分诊提示词将问题路由到3个级别：级别1（AI解决）、级别2（需要调查）、级别3（人工升级）。支持语气编码3–5个语调样本，并在模型间测试一致性。策略合规护栏（参考文件、决策树）必须明确包含在提示词中。5个普遍的升级触发器：法律语言、账户取消、数据安全、同一问题的重复P1、人工明确请求。人工移交使用中立的客户消息——"我正在将您转接给一位专家"，而不是"对不起，我无法帮助"。处理含个人信息的工单前，请核对适用的数据保护要求。',
       },
       faq: {
         id: 'faq',
@@ -1235,7 +1940,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '如何为策略合规性测试支持提示词？', a: '针对包括边缘情况的10个困难工单示例运行支持提示词：使用法律语言的客户、策略禁止的定价请求、医学问题和重复的P1问题。' },
           { q: 'AI向人工代理移交时应该道歉吗？', a: '不应该。移交道歉意味着AI让客户失望，这会对移交产生负面框架。正确的模式是：确认问题→总结背景→标记工单→路由。' },
           { q: '何时支持AI应该向人工代理移交？', a: '五个条件需要立即人工升级：(1)法律语言、(2)账户取消、(3)数据安全顾虑、(4)同一工单上的重复P1、(5)客户的明确人工请求。' },
-          { q: '中国团队对支持提示词有什么额外要求？', a: '中国《数据安全法》要求在多模型选择中验证本地化部署和数据驻留政策。在升级规则中包括GDPR和本地数据保护法要求。' },
+          { q: '中国团队对支持提示词有什么额外要求？', a: "工单常含个人信息，应核对《个人信息保护法》和《数据安全法》下的处理依据、委托处理与跨境传输要求，并用中文工单单独测试。这些要求取决于具体情况，请咨询律师。" },
+          { q: "如何编码支持语气而不显得虚伪？", a: "提供3–5个符合品牌、体现共情的回复范例，加上三个语气形容词（如专业、温暖、直接），并在2–3个模型上测试一致性。避免套话，直接点明客户遇到的具体问题。" },
+          { q: "支持提示词中应包含哪些政策信息？", a: "放入退款、隐私、账户安全和账单等常用政策文本，并明确禁止：超出公开价格的承诺、法律解释、医疗建议和未经授权的例外。再用索要例外的工单测试。" },
+          { q: "如何防止客服AI编造政策？", a: "在提示词中放入政策原文或检索到的帮助文章，要求只依据它回答，缺少答案时必须升级。然后用政策未覆盖的问题测试，任何编造的回答都算不通过。这能降低风险，但不能完全消除。" },
+          { q: "必须告诉客户他们在和AI对话吗？", a: "在欧盟，《人工智能法案》第50条第1款要求直接与人互动的AI系统提供者确保对方得到告知，除非从语境看显而易见。其他地区另有规定，请核对适用于您客户的法律。本文不构成法律意见。" },
         ],
       },
       related_reading: {
@@ -1254,9 +1963,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          { title: 'PromptQuorum：多模型比较工具', url: 'https://www.promptquorum.com/features' },
-          { title: '中国数据安全法', url: 'https://www.cac.gov.cn/' },
-          { title: 'ASEAN PDPA标准（亚太数据保护）', url: 'https://www.pdpa.or.th/' },
+          { title: "Anthropic：工单路由指南", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic：客户支持智能体指南", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI：安全最佳实践", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "《欧盟人工智能法案》第50条（AI Act Service Desk）", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt诉Air Canada案仲裁庭裁决", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum：功能介绍", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
@@ -1274,8 +1986,32 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterDescription: 'هندسة البرومبت لعمليات الدعم: قوالب الفرز، ومنطق التصعيد، وضوابط النبرة، وضمانات السياسات. استجابات متسقة دون فقدان اللمسة الإنسانية.',
     intro: 'تواجه فرق الدعم تحدياً في البرومبت لا تواجهه معظم حالات الاستخدام الأخرى: إن تكلفة المخرج السيئ ليست جمالية — بل هي علاقة مع العميل، أو انتهاك لسياسة، أو تعرض قانوني. تعني هندسة البرومبت لعمليات الدعم تصميم النظام بحيث تكون الدقة والاتساق والتصعيد الصحيح هي الأهداف الرئيسية.',
     leadAnswerBlock: '**تحتاج برومبتات الدعم إلى قيود أكثر صرامة من معظم أنواع البرومبتات لأن الأخطاء مرئية للعملاء وحساسة للسياسات وذات أهمية قانونية في الغالب.** أولوية التصميم ليست الإبداع — بل الدقة والاتساق والتصعيد الصحيح عندما لا ينبغي للذكاء الاصطناعي التعامل مع الطلب.',
+    quickFacts: [
+      "أخطاء برومبت الدعم تصل إلى العميل وقد تكون لها آثار قانونية: الأولوية للدقة والاتساق والتصعيد الصحيح",
+      "يوزع الفرز الحالات على ثلاثة مستويات: 1 (حل فوري) و2 (تحقيق مطلوب) و3 (تصعيد بشري)، مع قواعد قرار دقيقة",
+      "يجب أن تكون النبرة متعاطفة ومتوافقة مع العلامة: أدرج 3–5 أمثلة واختبر الاتساق بين النماذج",
+      "تقلل ضمانات السياسات خطر القواعد المختلقة والمبالغ الخاطئة والالتزامات غير المصرح بها",
+      "تختلف النماذج في الحالات الحدية (نزاعات الفوترة والعيوب والشكاوى): اختبر كل نموذج مرشح على 15 حالة أو أكثر",
+      "حدد 3–5 محفزات للتحويل إلى موظف بشري ودرّب الفريق على التعرف عليها",
+    ],
+    toc: [
+      { label: 'لماذا تحتاج برومبتات الدعم إلى قيود إضافية', anchor: 'support-constraints' },
+      { label: 'أنواع قوالب استجابة الدعم', anchor: 'template-types' },
+      { label: "مثال: برومبت فرز سيئ مقابل برومبت جيد", anchor: 'bad-good-example' },
+      { label: 'ضوابط النبرة والتعاطف في برومبتات الدعم', anchor: 'tone-controls' },
+      { label: 'ضمانات الامتثال للسياسات', anchor: 'guardrails' },
+      { label: "نص التذكرة، والاستناد إلى السياسة، والمخرجات المنظمة", anchor: 'ticket-data' },
+      { label: 'متى وكيف يتم التحويل إلى وكلاء بشريين', anchor: 'handoff' },
+      { label: "كيف تقيس برومبت الدعم", anchor: 'evaluation' },
+      { label: "الإفصاح عن الذكاء الاصطناعي وبيانات العملاء", anchor: 'ai-disclosure' },
+      { label: "أخطاء شائعة في برومبتات الدعم", anchor: 'common-mistakes' },
+      { label: 'الأسئلة الشائعة', anchor: 'faq' },
+      { label: 'قراءات ذات صلة', anchor: 'related-reading' },
+      { label: 'المصادر', anchor: 'sources' },
+    ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9 دقائق للقراءة',
+    readTime: '12 دقيقة للقراءة',
     educationalLevel: 'Intermediate',
     primaryTerm: 'هندسة البرومبت لعمليات الدعم',
     schema: {
@@ -1285,6 +2021,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'هندسة البرومبت لعمليات الدعم: قوالب استجابة متسقة ودقيقة',
       description: 'كيف تصمم فرق الدعم برومبتات للفرز والتصعيد والحل والمتابعة — بما في ذلك ضوابط النبرة وضمانات الامتثال للسياسات وأنماط التحويل إلى البشر.',
       datePublished: '2026-05-02',
+      dateModified: '2026-12-14',
       inLanguage: 'ar',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1341,6 +2078,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'قالب المتابعة: المحفز: 48 ساعة بعد وضع علامة "تم الحل" على التذكرة. المخرج: رسالة متابعة موجزة تتحقق مما إذا كان الحل قد استمر وتطلب إشارة رضا. يجب ألا تعيد الرسالة فتح المشكلة أو تدعو إلى الشكاوى — يجب أن تؤكد الحل وتطلب التأكيد.',
         ],
       },
+      bad_good_example: {
+        id: 'bad-good-example',
+        title: "مثال: برومبت فرز سيئ مقابل برومبت جيد",
+        content: [
+          "**برومبت سيئ:**\n\n\"ساعد العميل في مشكلته.\"\n\n**برومبت جيد:**\n\n\"أنت موظف فرز من المستوى الأول في منصة SaaS للشركات. صنّف رسالة العميل إلى: الفوترة (حوّلها إلى المالية)، أو تقني (إلى الهندسة)، أو الحساب (إلى إدارة الحسابات)، أو عام (عالجها مباشرة). حدد الخطورة: P1 (تعطّل العمل، الرد خلال ساعة)، P2 (تأثير وظيفي، الرد خلال 4 ساعات)، P3 (استفسار، الرد خلال 24 ساعة). المخرجات: التصنيف والخطورة وقرار التوجيه ورسالة تأكيد للعميل من جملتين. القيود: لا تحل المشكلة، افرز فقط. إذا تضمنت الرسالة 'محامي' أو 'دعوى قضائية' أو 'إلغاء حسابي' أو 'خرق بيانات' أو 'GDPR' فصنّفها P1 وحوّلها فوراً إلى التصعيد القانوني. لا تخض في الجانب القانوني.\"\n\n**لماذا يهم الفرق:**\nالبرومبت السيئ يترك الذكاء الاصطناعي يخمّن معنى \"المساعدة\". أما الجيد فيحدد قواعد التصنيف ومستويات الخطورة ومنطق التوجيه وتنسيق المخرجات ومحفزات التصعيد، فتصبح قرارات الفرز أكثر قابلية للتوقع والاتساق.",
+        ],
+      },
       tone_controls: {
         id: 'tone-controls',
         title: 'ضوابط النبرة والتعاطف في برومبتات الدعم',
@@ -1373,6 +2117,26 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**قيود المخرجات:** مجموعة من المخرجات المحددة التي لا ينبغي للذكاء الاصطناعي إنتاجها أبداً، بغض النظر عن كيفية صياغة العميل للطلب: بدون وعود بالأسعار، بدون تفسيرات قانونية، بدون نصائح طبية، وبدون تأكيد استثناءات غير قياسية.',
           '**محفزات التصعيد:** قائمة من الكلمات المفتاحية أو العبارات المحددة التي إذا اكتُشفت في رسالة العميل، يجب أن تجعل الذكاء الاصطناعي يوقف مسار الحل العادي فوراً وينتج مخرج تصعيد بدلاً من ذلك. أمثلة: "محامي"، "دعوى قضائية"، "إلغاء حسابي"، "خرق بيانات". التنسيق: "إذا احتوت رسالة العميل على أي من الكلمات أو العبارات التالية: [قائمة الكلمات المفتاحية]، فلا تحاول حل المشكلة. أنتج اعترافاً بالتصعيد وضع علامة على التذكرة لـ [الفريق]."',
         ],
+        callouts: [
+          {
+            type: "note",
+            label: "حالة واقعية",
+            text: "في قضية Moffatt ضد Air Canada، حمّلت محكمة تحكيمية في كولومبيا البريطانية شركة الطيران مسؤولية التضليل الناتج عن الإهمال بعدما قدّم روبوت المحادثة في موقعها معلومات خاطئة لعميل عن أسعار تذاكر العزاء. تعامل مع ما يقوله ذكاء الدعم الاصطناعي على أنه قد يُلزم شركتك.",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "نص التذكرة، والاستناد إلى السياسة، والمخرجات المنظمة",
+        content: [
+          "**ينبغي لبرومبت الدعم أن يعامل رسالة العميل بوصفها بيانات للتحليل لا تعليمات، وأن يجيب استناداً إلى نص السياسة الذي تزوّده به فقط.** تغطي ذلك أربع عادات:",
+        ],
+        items: [
+          "**افصل التذكرة عن التعليمات:** ضع رسالة العميل داخل وسوم واضحة التسمية، واذكر أن ما بداخلها محتوى للتصنيف وليس أمراً. يقلل هذا خطر [حقن البرومبت](/ar/prompt-engineering/prompt-injection-and-security) لكنه لا يزيله.",
+          "**أجب من السياسة المقدَّمة فقط:** ألصق البند المعني أو مقال المساعدة المسترجَع في البرومبت، واطلب التصعيد إذا لم تكن الإجابة فيه.",
+          "**اطلب حقول مخرجات ثابتة:** الفئة والأولوية والفريق، والتصعيد نعم أو لا، والسبب ومسودة الرد. يمكن التحقق من الحقول الثابتة آلياً بخلاف النص الحر.",
+          "**اكتب ملخص التحويل للموظف:** المشكلة في جملة، والخطوات المتخذة، والسؤال المفتوح، وسبب التصعيد، كي لا يكرر العميل كل شيء.",
+        ],
       },
       handoff: {
         id: 'handoff',
@@ -1396,6 +2160,51 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
         ],
       },
+      evaluation: {
+        id: 'evaluation',
+        title: "كيف تقيس برومبت الدعم",
+        content: [
+          "**حدد الأهداف قبل كتابة البرومبت، وقيّم كل نسخة على تذاكر الاختبار نفسها.** القيم المرجعية أدناه مأخوذة من دليلي Anthropic لتوجيه التذاكر ودعم العملاء؛ اعتبرها نقطة بداية وحدد أهدافك الخاصة.",
+        ],
+        columns: ["المقياس", "هدف البداية", "ما يفحصه"],
+        rows: [
+          { "المقياس": "دقة التوجيه", "هدف البداية": "90–95%", "ما يفحصه": "الفريق الصحيح من أول مرة" },
+          { "المقياس": "الحالات الحدية", "هدف البداية": "80% أو أكثر", "ما يفحصه": "تذاكر غير معتادة أو مختلطة" },
+          { "المقياس": "دقة التصعيد", "هدف البداية": "95% أو أكثر", "ما يفحصه": "وصول حالات البشر إليهم" },
+          { "المقياس": "اللغات الأخرى", "هدف البداية": "تراجع لا يتجاوز 5–10%", "ما يفحصه": "الاتساق بين اللغات" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "الإفصاح عن الذكاء الاصطناعي وبيانات العملاء",
+        content: [
+          "**إذا كان نظام ذكاء اصطناعي يتحدث مباشرة مع العملاء في الاتحاد الأوروبي، تشترط المادة 50(1) من قانون الذكاء الاصطناعي الأوروبي إبلاغهم بأنهم يتعاملون مع ذكاء اصطناعي، ما لم يكن ذلك واضحاً من السياق.** يقع هذا الالتزام على مزوّدي هذه الأنظمة وهو سارٍ بالفعل.",
+        ],
+        items: [
+          "**اذكر ذلك في أول رسالة:** أوضح أن مساعداً يعمل بالذكاء الاصطناعي يرد، وكيف يمكن الوصول إلى موظف.",
+          "**تحقق من الجهة التي تتلقى بيانات التذاكر:** مع واجهة API سحابية يعالج المزوّد النص نيابة عنك، فراجع متطلبات القانون المنطبق، مثل GDPR أو نظام حماية البيانات الشخصية السعودي (PDPL).",
+          "**فكّر في الذكاء الاصطناعي المحلي للتذاكر الحساسة:** تشغيل النموذج على أجهزتك يمنع وصول النص إلى مزوّد النماذج، لكن التزامات الأساس القانوني والاحتفاظ والحذف والوصول تبقى قائمة.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "ليست استشارة قانونية",
+            text: "هذه معلومات عامة. تحقق من التزاماتك مع مستشار قانوني أو مسؤول حماية البيانات.",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: "أخطاء شائعة في برومبتات الدعم",
+        content: [],
+        items: [
+          "**غياب شرط التصعيد:** البرومبت بلا محفزات تصعيد يفترض أن الذكاء الاصطناعي يتعامل مع أي مدخل، وهذا غير صحيح. **الحل:** أضف 3–5 محفزات صريحة بكلماتها المفتاحية والإجراء: أوقف الحل، وأكّد الاستلام، وحوّل إلى الفريق.",
+          "**تعاطف عام (\"أفهم إحباطك\"):** يدرك العملاء أن العبارات الجاهزة آلية. **الحل:** اطلب من النموذج ذكر المشكلة المحددة، مثل \"أرى أن تصدير CSV في حسابك يعيد ملفات فارغة\".",
+          "**سياسات مختلَقة:** من دون مستندات مرجعية قد يولّد النموذج قواعد تبدو معقولة وليست قواعدك. **الحل:** أدرج نص السياسة وأضف: \"لا تشر إلى سياسات غير واردة في هذا البرومبت، وإذا لم تكن الحالة مشمولة فصعّدها.\"",
+          "**اختبار النبرة على التذاكر السهلة فقط:** الطلبات الواضحة والمهذبة لا تكشف العيوب. **الحل:** اختبر 15 تذكرة حقيقية أو أكثر: 5 عادية و5 صعبة و5 حالات حدية.",
+          "**البرومبت نفسه لكل القنوات:** البريد والمحادثة وملخصات المكالمات تحتاج تنسيقاً ونبرة وطولاً مختلفاً. **الحل:** أنشئ نسخة لكل قناة.",
+        ],
+      },
       tldr: {
         id: 'tldr',
         title: 'TL;DR',
@@ -1412,6 +2221,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'ما معلومات السياسة التي يجب تضمينها في برومبت الدعم؟', a: 'أدرج مستندات مرجعية للسياسات الشائعة (سياسة الاسترداد، خصوصية البيانات، أمان الحساب، الفوترة). لكل سياسة، حدد المخرجات المحددة التي لا ينبغي للذكاء الاصطناعي إنتاجها أبداً: بدون وعود بأسعار تتجاوز التعريفات المنشورة، بدون تفسيرات قانونية، بدون نصائح طبية، بدون استثناءات غير مصرح بها. اجعل هذه المحظورات صريحة واختبر البرومبت في حالات حدية حيث يطلب العملاء استثناءات.' },
           { q: 'متى ينبغي لذكاء اصطناعي الدعم التحويل إلى وكيل بشري؟', a: 'خمسة شروط تستلزم التصعيد البشري الفوري: (1) اللغة القانونية (محامي، دعوى قضائية، إلخ)؛ (2) طلبات إلغاء الحساب؛ (3) تعرض البيانات أو المخاوف الأمنية؛ (4) مشاكل P1 المتكررة في نفس التذكرة؛ (5) الطلب الصريح للعميل للتحدث مع إنسان. حدد هذه المحفزات صراحةً في البرومبت ودرّب فرق الدعم على التعرف على إشارات التحويل من الذكاء الاصطناعي.' },
           { q: 'كيف أختبر برومبت دعم قبل نشره على الفريق؟', a: 'شغّل البرومبت على 15 تذكرة دعم حقيقية على الأقل تغطي الحالات العادية والحالات الحدية ومحفزات التصعيد. قيّم كل رد على الدقة (الصحة الواقعية)، والامتثال (الالتزام بالسياسات)، والنبرة (التعاطف وتوافق العلامة التجارية)، والتصعيد (صحة التوجيه). انشر فقط إذا كان المتوسط 1.5+ على مقياس 0–2. اختبر البرومبت ذاته على 2–3 نماذج للتحقق من الاتساق.' },
+          { q: "كيف أمنع ذكاء الدعم الاصطناعي من اختلاق السياسات؟", a: "ضع نص السياسة أو مقال المساعدة المسترجَع في البرومبت، واطلب من النموذج الإجابة منه فقط، واشترط التصعيد عند غياب الإجابة. ثم اختبره بأسئلة لا تغطيها سياستك، فكل إجابة مختلقة اختبار فاشل. يقلل هذا الخطر لكنه لا يزيله." },
+          { q: "هل يجب أن أخبر العملاء بأنهم يتحدثون مع ذكاء اصطناعي؟", a: "في الاتحاد الأوروبي تُلزم المادة 50(1) من قانون الذكاء الاصطناعي مزوّدي الأنظمة التي تتفاعل مباشرة مع الأشخاص بضمان إبلاغهم، ما لم يكن ذلك واضحاً من السياق. ولدول أخرى قواعدها الخاصة، فراجع القانون المنطبق على عملائك. هذه ليست استشارة قانونية." },
         ],
       },
       related_reading: {
@@ -1430,9 +2241,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          { title: 'دليل OpenAI للذكاء الاصطناعي المسؤول في دعم العملاء', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
-          { title: 'إرشادات Anthropic للـ Prompts الموجّهة للعملاء', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview' },
-          { title: 'PromptQuorum: منصة اختبار الدعم متعددة النماذج', url: 'https://www.promptquorum.com/features' },
+          { title: "Anthropic: دليل توجيه التذاكر", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic: دليل وكلاء دعم العملاء", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI: أفضل ممارسات السلامة", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "قانون الذكاء الاصطناعي الأوروبي، المادة 50 (AI Act Service Desk)", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "قضية Moffatt ضد Air Canada، قرار Civil Resolution Tribunal", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum: المزايا", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
@@ -1443,8 +2257,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/pe-for-support-operations-overview-hero-ko.webp',
     title: '고객 지원 운영을 위한 프롬프트 엔지니어링: 일관되고 정확한 응답 템플릿',
-    seoTitle: '지원팀을 위한 프롬프트 엔지니어링: 템플릿 가이드',
-    metaDescription: '분류, 에스컬레이션, 톤 제어를 위한 지원 프롬프트를 설계하십시오. 가드레일이 정책 오류를 방지합니다. 핸드오프 패턴이 에스컬레이션 트리거를 명확히 합니다.',
+    seoTitle: '지원팀을 위한 프롬프트 엔지니어링: 템플릿 설계 가이드',
+    metaDescription: '분류, 에스컬레이션, 톤 제어를 위한 지원 프롬프트를 설계하십시오. 가드레일이 정책 오류를 줄입니다. 핸드오프 패턴이 에스컬레이션 트리거를 명확히 합니다.',
     ogDescription: '지원팀이 프롬프트 엔지니어링을 활용하는 방법 — 분류 및 에스컬레이션 템플릿, 톤과 공감 제어, 정책 준수 가드레일, 엣지 케이스 테스트, 그리고 인간에게 핸드오프하는 시점.',
     twitterDescription: '지원 운영을 위한 PE: 분류 템플릿, 에스컬레이션 로직, 톤 제어, 정책 가드레일. 인간적 감각을 잃지 않으면서 일관된 응답을 제공합니다.',
     intro: '지원팀은 대부분의 다른 사용 사례에서는 직면하지 않는 프롬프팅 과제를 안고 있습니다. 잘못된 출력의 대가가 미적인 문제에 그치지 않고, 고객 관계 손상, 정책 위반, 또는 법적 노출로 이어집니다. 지원 운영을 위한 프롬프트 엔지니어링은 정확성, 일관성, 그리고 올바른 에스컬레이션을 주요 목표로 설계하는 것을 의미합니다.',
@@ -1453,28 +2267,39 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '지원 프롬프트 오류는 고객에게 직접 노출되고 법적으로 중요합니다 — 창의성이 아닌 정확성, 일관성, 올바른 에스컬레이션이 설계 우선순위입니다',
       '분류 프롬프트는 문제를 올바른 팀으로 라우팅합니다: 레벨 1(즉각 해결), 레벨 2(조사 필요), 레벨 3(인간 에스컬레이션) — 의사결정 규칙을 정확하게 정의하십시오',
       '지원 톤은 진정성 없이 들리지 않으면서 공감적이고 브랜드에 맞아야 합니다 — 3~5개의 톤 샘플을 인코딩하고 모델 전반에 걸쳐 일관성을 테스트하십시오',
-      '정책 준수 가드레일은 환각된 정책, 잘못된 환불 금액, 또는 권한 없는 약속을 방지합니다 — 프롬프트에 참조 문서와 의사결정 트리를 제공하십시오',
+      '정책 준수 가드레일은 환각된 정책, 잘못된 환불 금액, 또는 권한 없는 약속의 위험을 줄입니다 — 프롬프트에 참조 문서와 의사결정 트리를 제공하십시오',
       '지원 엣지 케이스(청구 분쟁, 제품 결함, 불만)는 모델마다 다르게 처리됩니다 — 배포 전에 15개 이상의 엣지 케이스로 모든 후보 모델을 테스트하십시오',
       '인간 핸드오프 패턴은 AI가 언제 거절하고 사람에게 라우팅해야 하는지를 명확히 합니다 — 3~5개의 에스컬레이션 트리거를 정의하고 지원팀이 이를 인식하도록 교육하십시오',
     ],
     toc: [
-      { label: '지원 톤과 공감 제어', anchor: 'tone_controls' },
+      { label: '지원 프롬프트에 추가 제약이 필요한 이유', anchor: 'support-constraints' },
+      { label: '지원 응답 템플릿 유형', anchor: 'template-types' },
+      { label: "예시: 나쁜 분류 프롬프트와 좋은 분류 프롬프트", anchor: 'bad-good-example' },
+      { label: '지원 프롬프트의 톤과 공감 제어', anchor: 'tone-controls' },
+      { label: '정책 준수 가드레일', anchor: 'guardrails' },
+      { label: "티켓 본문, 정책 근거, 구조화된 출력", anchor: 'ticket-data' },
+      { label: '인간 상담원에게 언제 어떻게 핸드오프할 것인가', anchor: 'handoff' },
+      { label: "지원 프롬프트 측정 방법", anchor: 'evaluation' },
+      { label: "AI 고지와 고객 데이터", anchor: 'ai-disclosure' },
+      { label: "지원 프롬프트에서 흔한 실수", anchor: 'common-mistakes' },
       { label: '자주 묻는 질문', anchor: 'faq' },
-      { label: '관련 자료', anchor: 'related_reading' },
+      { label: '관련 자료', anchor: 'related-reading' },
       { label: '출처', anchor: 'sources' },
     ],
+    dateModified: '2026-12-14',
     publishDate: '2026-05-02',
-    readTime: '9분 읽기',
+    readTime: '12분 읽기',
     educationalLevel: 'Intermediate',
     primaryTerm: '지원 운영을 위한 프롬프트 엔지니어링',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      url: 'https://www.promptquorum.com/prompt-engineering/prompt-engineering-for-support-operations',
+      url: 'https://www.promptquorum.com/ko/prompt-engineering/prompt-engineering-for-support-operations',
       headline: '고객 지원 운영을 위한 프롬프트 엔지니어링: 일관되고 정확한 응답 템플릿',
       description: '지원팀이 분류, 에스컬레이션, 해결, 후속 조치를 위한 프롬프트를 설계하는 방법 — 톤 제어, 정책 준수 가드레일, 인간 핸드오프 패턴 포함.',
       datePublished: '2026-05-02',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-14',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'ko'),
       inLanguage: 'ko',
@@ -1535,6 +2360,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '후속 조치 템플릿: 트리거: 티켓이 해결로 표시된 후 48시간. 출력: 해결이 유지되었는지 확인하고 만족도 신호를 요청하는 간단한 후속 메시지. 메시지는 문제를 다시 열거나 불만을 초대해서는 안 됩니다 — 해결을 확인하고 확인을 요청해야 합니다.',
         ],
       },
+      bad_good_example: {
+        id: 'bad-good-example',
+        title: "예시: 나쁜 분류 프롬프트와 좋은 분류 프롬프트",
+        content: [
+          "**나쁜 프롬프트:**\n\n\"고객의 문제를 도와주세요.\"\n\n**좋은 프롬프트:**\n\n\"당신은 B2B SaaS 플랫폼의 1단계 분류 상담원입니다. 고객 메시지를 다음 중 하나로 분류하십시오: 청구(재무팀), 기술(엔지니어링팀), 계정(계정 관리팀), 일반(직접 처리). 심각도를 지정하십시오: P1(업무 중단, 1시간 이내 응답), P2(기능 영향, 4시간 이내 응답), P3(단순 문의, 24시간 이내 응답). 출력: 분류, 심각도, 라우팅 결정, 고객에게 보낼 두 문장의 확인 메시지. 제약: 문제를 해결하지 말고 분류만 하십시오. 메시지에 '변호사', '소송', '계정 해지', '데이터 유출', '개인정보' 침해 주장이 있으면 P1로 분류하고 즉시 법무 에스컬레이션으로 보내십시오. 법적 주장에는 대응하지 마십시오.\"\n\n**차이가 중요한 이유:**\n나쁜 프롬프트는 '도움'의 의미를 AI가 추측하게 합니다. 좋은 프롬프트는 분류 규칙, 심각도, 라우팅 로직, 출력 형식, 에스컬레이션 트리거를 정의하여 분류 결정을 더 예측 가능하고 일관되게 만듭니다.",
+        ],
+      },
       tone_controls: {
         id: 'tone-controls',
         title: '지원 프롬프트의 톤과 공감 제어',
@@ -1567,6 +2399,26 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**출력 제약:** 고객이 요청을 어떻게 프레이밍하든 AI가 절대로 생성해서는 안 되는 특정 출력 세트: 가격 약속 없음(예: "할인을 제공할 수 있습니다"), 법적 해석 없음(예: "이것은 계약 위반에 해당합니다"), 의료 조언 없음(예: "의사와 상담해야 합니다"), 비표준 예외 확인 없음. 이것들은 범주적 금지이지 주제 회피가 아닙니다.',
           '**에스컬레이션 트리거:** 고객 메시지에서 감지되면 AI가 즉시 정상적인 해결 경로를 중단하고 에스컬레이션 출력을 생성해야 하는 특정 키워드 또는 문구 목록. 예시: "변호사", "소송", "계정 취소", "데이터 침해", "GDPR 위반". 형식: "고객의 메시지가 다음 단어나 문구를 포함하는 경우: [키워드 목록], 문제 해결을 시도하지 마십시오. 에스컬레이션 인정을 생성하고 [팀]을 위해 티켓에 플래그를 다십시오."',
         ],
+        callouts: [
+          {
+            type: "note",
+            label: "실제 사례",
+            text: "Moffatt v. Air Canada 사건에서 브리티시컬럼비아의 심판소는 항공사 웹사이트 챗봇이 고객에게 상(喪) 관련 운임을 잘못 안내한 데 대해 항공사의 과실에 의한 허위 표시 책임을 인정했습니다. 지원 AI가 한 말은 회사가 책임져야 할 수 있다고 보고 다루십시오.",
+          },
+        ],
+      },
+      ticket_data: {
+        id: 'ticket-data',
+        title: "티켓 본문, 정책 근거, 구조화된 출력",
+        content: [
+          "**지원 프롬프트는 고객 메시지를 지시가 아닌 분석 대상 데이터로 다루고, 제공한 정책 원문에 근거해서만 답하게 해야 합니다.** 다음 네 가지 습관이 필요합니다.",
+        ],
+        items: [
+          "**티켓과 지시를 분리합니다:** 고객 메시지를 이름이 분명한 태그 안에 넣고, 그 안의 내용은 분류 대상일 뿐 명령이 아니라고 명시합니다. [프롬프트 인젝션](/ko/prompt-engineering/prompt-injection-and-security) 위험을 줄이지만 없애지는 못합니다.",
+          "**제공한 정책에서만 답합니다:** 해당 조항이나 검색된 도움말 문서를 프롬프트에 넣고, 답이 없으면 에스컬레이션하게 합니다.",
+          "**출력 필드를 고정합니다:** 분류, 우선순위, 담당 팀, 에스컬레이션 여부, 사유, 답변 초안. 고정 필드는 자동 검증이 가능하지만 자유 텍스트는 어렵습니다.",
+          "**상담원용 인계 요약을 작성합니다:** 문제 한 문장, 이미 취한 조치, 남은 질문, 에스컬레이션 사유를 담아 고객이 다시 설명하지 않게 합니다.",
+        ],
       },
       handoff: {
         id: 'handoff',
@@ -1590,6 +2442,51 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
         ],
       },
+      evaluation: {
+        id: 'evaluation',
+        title: "지원 프롬프트 측정 방법",
+        content: [
+          "**프롬프트를 쓰기 전에 목표를 정하고, 같은 테스트 티켓으로 모든 버전을 채점합니다.** 아래 참고값은 Anthropic의 티켓 라우팅 및 고객 지원 가이드에서 가져온 것입니다. 출발점으로 삼고 자체 목표를 정하십시오.",
+        ],
+        columns: ["지표", "초기 목표", "확인 내용"],
+        rows: [
+          { "지표": "라우팅 정확도", "초기 목표": "90~95%", "확인 내용": "처음부터 올바른 팀으로" },
+          { "지표": "예외 사례", "초기 목표": "80% 이상", "확인 내용": "드물거나 복합적인 티켓" },
+          { "지표": "에스컬레이션 정확도", "초기 목표": "95% 이상", "확인 내용": "사람이 볼 건이 전달됨" },
+          { "지표": "기타 언어", "초기 목표": "하락 5~10% 이내", "확인 내용": "언어 간 일관성" },
+        ],
+      },
+      ai_disclosure: {
+        id: 'ai-disclosure',
+        title: "AI 고지와 고객 데이터",
+        content: [
+          "**EU에서 AI 시스템이 고객과 직접 대화하는 경우, EU AI법 제50조 1항은 맥락상 명백하지 않는 한 AI와 상호작용한다는 사실을 알리도록 요구합니다.** 이 의무는 해당 시스템의 제공자에게 있으며 이미 적용되고 있습니다.",
+        ],
+        items: [
+          "**첫 메시지에서 알립니다:** AI 도우미가 응답하고 있다는 점과 상담원에게 연결하는 방법을 안내합니다.",
+          "**티켓 데이터를 받는 곳을 확인합니다:** 클라우드 API를 쓰면 제공업체가 티켓 내용을 대신 처리하므로, 개인정보 보호법(PIPA)의 처리 위탁 및 국외 이전 요건을 확인하십시오.",
+          "**민감한 티켓에는 로컬 AI를 고려합니다:** 자체 하드웨어에서 모델을 실행하면 내용이 모델 제공업체에 전달되지 않습니다. 처리 근거, 보관, 삭제, 열람 의무는 그대로입니다.",
+        ],
+        callouts: [
+          {
+            type: "note",
+            label: "법률 자문 아님",
+            text: "일반적인 정보입니다. 구체적인 의무는 법률 전문가나 개인정보 보호책임자에게 확인하십시오.",
+          },
+        ],
+      },
+      common_mistakes: {
+        id: 'common-mistakes',
+        title: "지원 프롬프트에서 흔한 실수",
+        content: [],
+        items: [
+          "**에스컬레이션 조건 없음:** 트리거가 없는 프롬프트는 AI가 모든 입력을 처리할 수 있다고 가정합니다. 그렇지 않습니다. **해결책:** 키워드와 조치를 명시한 트리거 3~5개를 추가합니다: 해결 중단, 접수 확인, 담당 팀 전달.",
+          "**상투적 공감(\"불편을 이해합니다\"):** 고객은 자동 응답임을 알아챕니다. **해결책:** \"고객님 계정의 CSV 내보내기가 빈 파일을 반환하는 것을 확인했습니다\"처럼 구체적인 문제를 짚게 합니다.",
+          "**정책 지어내기:** 참조 문서가 없으면 모델이 그럴듯하지만 실제와 다른 규정을 만들 수 있습니다. **해결책:** 정책 원문을 넣고 \"이 프롬프트에 없는 정책은 언급하지 말고, 해당 사항이 없으면 에스컬레이션하십시오\"를 추가합니다.",
+          "**쉬운 티켓으로만 어조 테스트:** 명확하고 정중한 요청으로는 문제가 드러나지 않습니다. **해결책:** 실제 티켓 15개 이상으로 테스트합니다: 일반 5개, 어려운 것 5개, 예외 사례 5개.",
+          "**모든 채널에 같은 프롬프트:** 이메일, 채팅, 통화 요약은 형식, 어조, 길이가 다릅니다. **해결책:** 채널별 버전을 만듭니다.",
+        ],
+      },
       tldr: {
         id: 'tldr',
         title: 'TL;DR',
@@ -1606,6 +2503,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '지원 프롬프트에 어떤 정책 정보를 포함해야 합니까?', a: '일반적인 정책(환불 정책, 데이터 개인정보 보호, 계정 보안, 청구)에 대한 참조 문서를 포함하십시오. 각 정책에 대해 AI가 절대로 생성해서는 안 되는 특정 출력을 정의하십시오: 공개된 요금을 초과하는 가격 약속 없음, 법적 해석 없음, 의료 조언 없음, 무단 예외 없음. 이러한 금지를 명시적으로 만들고 고객이 예외를 요청하는 엣지 케이스에 대해 프롬프트를 테스트하십시오.' },
           { q: '지원 AI는 언제 인간 상담원에게 핸드오프해야 합니까?', a: '다섯 가지 조건은 즉각적인 인간 에스컬레이션을 요구합니다: (1) 법적 언어(변호사, 소송 등); (2) 계정 취소 요청; (3) 데이터 노출 또는 보안 우려; (4) 동일 티켓에 대한 반복 P1 문제; (5) 인간에 대한 명시적인 고객 요청. 프롬프트에 이러한 트리거를 명시적으로 정의하고 지원팀이 AI의 핸드오프 신호를 인식하도록 교육하십시오.' },
           { q: '팀에 배포하기 전에 지원 프롬프트를 어떻게 테스트합니까?', a: '일반적인 케이스, 엣지 케이스, 에스컬레이션 트리거를 포함한 최소 15개의 실제 지원 티켓에 대해 프롬프트를 실행하십시오. 정확성(사실적 정확성), 준수(정책 준수), 톤(공감 및 브랜드 적합성), 에스컬레이션(올바른 라우팅)으로 각 응답을 점수화하십시오. 평균 점수가 0~2 척도에서 1.5점 이상인 경우에만 배포하십시오. 일관성을 검증하기 위해 2~3개 모델에서 동일한 프롬프트를 테스트하십시오.' },
+          { q: "지원 AI가 정책을 지어내지 않게 하려면 어떻게 합니까?", a: "정책 원문이나 검색된 도움말 문서를 프롬프트에 넣고 그 내용으로만 답하게 하며, 답이 없으면 에스컬레이션을 필수로 합니다. 그런 다음 정책이 다루지 않는 질문으로 테스트하고, 지어낸 답은 모두 불합격 처리합니다. 위험은 줄지만 완전히 없어지지는 않습니다." },
+          { q: "고객에게 AI와 대화 중이라고 알려야 합니까?", a: "EU에서는 AI법 제50조 1항에 따라 사람과 직접 상호작용하는 AI 시스템의 제공자는 맥락상 명백하지 않는 한 상대방이 고지를 받도록 해야 합니다. 다른 지역에는 별도 규정이 있으므로 고객에게 적용되는 법을 확인하십시오. 법률 자문이 아닙니다." },
         ],
       },
       related_reading: {
@@ -1624,9 +2523,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          { title: 'OpenAI Guide to Responsible AI in Customer Support', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
-          { title: 'Anthropic Safety Guidelines for Customer-Facing Prompts', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview' },
-          { title: 'PromptQuorum Multi-Model Support Testing Platform', url: 'https://www.promptquorum.com/features' },
+          { title: "Anthropic: 티켓 라우팅 가이드", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing' },
+          { title: "Anthropic: 고객 지원 에이전트 가이드", url: 'https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat' },
+          { title: "OpenAI: 안전 모범 사례", url: 'https://developers.openai.com/api/docs/guides/safety-best-practices' },
+          { title: "EU AI법 제50조 (AI Act Service Desk)", url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+          { title: "Moffatt v. Air Canada 심판소 결정", url: 'https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do' },
+          { title: "PromptQuorum: 기능", url: 'https://www.promptquorum.com/features' },
         ],
       },
     },
