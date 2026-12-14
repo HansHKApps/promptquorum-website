@@ -226,6 +226,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'chattermate':                             'chattermate',
   'pocketbot':                               'pocketbot',
   'chocky':                                  'chocky',
+  'local-ai-huaxiaoman':                     'local-ai-huaxiaoman',
   'vanta-client':                            'vanta-client',
   'diffusionbear':                           'diffusionbear',
   'phosphene':                               'phosphene',

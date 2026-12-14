@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -102,6 +102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot: Private AI Chat with a One-Time Pro Purchase (Not Benchmarked)', anchor: '#pocketbot' },
       { label: 'Chocky: Offline Assistant with the Model Built In (Not Benchmarked)', anchor: '#chocky' },
       { label: 'Vanta: Your Server, On-Device Models and API Keys (Not Benchmarked)', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat: Free to Try, One-Time Unlock (Not Benchmarked)", anchor: '#local-ai-huaxiaoman' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -559,6 +560,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat: Free to Try, One-Time Unlock (Not Benchmarked)",
+        "content": "**Local AI: Offline Private Chat by Wuxi Huaxiaoman Technology is an iPhone and iPad app that, per its developer, runs open models on the device.** It was added after the main comparison, so it is not in the speed figures and was not part of our testing.",
+        "items": [
+          "**Models:** Open models such as Qwen3.5, with more to switch between; import from Hugging Face or a file.",
+          "**Features:** Per the developer, questions about photos and documents, voice calls, and optional web search.",
+          "**Requirements and price:** iOS 17 or later; best on iPhone 15 Pro and later. Free daily use; $9.99 once (US) unlocks unlimited use.",
+          "**Privacy and licence:** The developer says chats stay on the phone; the App Store label lists purchase, usage and diagnostic data. No public source code was found.",
+          "**Install path:** App Store. Version 1.0.10 is dated 9 December 2026, with no US ratings at the check."
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "The details above come from the App Store listing; the developer contacted PromptQuorum, and we have not timed this app on our test phones. Full notes: [Local AI: Offline Private Chat review](/power-local-llm/local-ai-huaxiaoman-review)."
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
@@ -766,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -859,6 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot: Private KI-Chat-App mit einmaligem Pro-Kauf (nicht gemessen)', anchor: '#pocketbot' },
       { label: 'Chocky: Offline-Assistent mit eingebautem Modell (nicht gemessen)', anchor: '#chocky' },
       { label: 'Vanta: Eigener Server, Modelle auf dem Gerät und API-Schlüssel (nicht gemessen)', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat: Gratis testen, Einmalkauf (nicht gemessen)", anchor: '#local-ai-huaxiaoman' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1316,6 +1336,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat: Gratis testen, Einmalkauf (nicht gemessen)",
+        "content": "**Local AI: Offline Private Chat von Wuxi Huaxiaoman Technology ist eine App für iPhone und iPad, die laut Anbieter offene Modelle auf dem Gerät ausführt.** Sie wurde nach dem Hauptvergleich ergänzt, steckt daher nicht in den Geschwindigkeitswerten und war nicht Teil unserer Tests.",
+        "items": [
+          "**Modelle:** Offene Modelle wie Qwen3.5 und weitere zum Wechseln; Import von Hugging Face oder aus einer Datei.",
+          "**Funktionen:** Laut Anbieter Fragen zu Fotos und Dokumenten, Sprachanrufe und optionale Websuche.",
+          "**Voraussetzungen und Preis:** iOS 17 oder neuer; am besten ab iPhone 15 Pro. Tägliche Gratisnutzung; 9,99 $ einmalig (USA) für unbegrenzte Nutzung.",
+          "**Datenschutz und Lizenz:** Laut Anbieter bleiben Chats auf dem Handy; das App-Store-Label nennt Kauf-, Nutzungs- und Diagnosedaten. Öffentlicher Quellcode wurde nicht gefunden.",
+          "**Installation:** App Store. Version 1.0.10 ist vom 9. Dezember 2026, ohne US-Bewertungen bei der Prüfung."
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "Die Angaben stammen aus dem App-Store-Eintrag; der Anbieter hat PromptQuorum kontaktiert, und wir haben diese App nicht auf unseren Test-Handys gemessen. Ausführliche Notizen: [Rezension zu Local AI: Offline Private Chat](/de/power-local-llm/local-ai-huaxiaoman-review)."
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
@@ -1531,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -1624,6 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot：買い切りProのプライベートAIチャット（未計測）', anchor: '#pocketbot' },
       { label: 'Chocky：モデル内蔵のオフラインアシスタント（未計測）', anchor: '#chocky' },
       { label: 'Vanta：自分のサーバー、端末上のモデル、APIキー（未計測）', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat：無料で試せる買い切り型（未計測）", anchor: '#local-ai-huaxiaoman' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -2081,6 +2120,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat：無料で試せる買い切り型（未計測）",
+        "content": "**Wuxi Huaxiaoman Technology の Local AI: Offline Private Chat は、開発元によるとオープンモデルを端末上で実行する iPhone・iPad アプリです。**メインの比較の後に追加したため、速度の数値には含まれず、当サイトのテスト対象でもありません。",
+        "items": [
+          "**モデル：** Qwen3.5 などのオープンモデルと切り替え用のモデル。Hugging Face やファイルから取り込めます。",
+          "**機能：** 開発元によると、写真や書類への質問、音声通話、任意の Web検索。",
+          "**要件と価格：** iOS 17 以降、iPhone 15 Pro 以降が最適。毎日無料で使え、9.99ドル（米国）の買い切りで無制限。",
+          "**プライバシーとライセンス：** 開発元によるとチャットは端末内にとどまります。App Store の表示には購入、利用状況、診断データが記載されています。公開ソースコードは見つかりませんでした。",
+          "**インストール：** App Store。バージョン1.0.10は2026年12月9日付で、確認時点で米国の評価はありませんでした。"
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "上記は App Store の掲載情報に基づいています。開発元は PromptQuorum に連絡しており、当サイトはこのアプリをテスト端末で計測していません。詳しくは[Local AI: Offline Private Chatレビュー](/ja/power-local-llm/local-ai-huaxiaoman-review)をご覧ください。"
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
@@ -2288,7 +2345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2381,6 +2438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot : chat IA privé avec achat Pro unique (non mesuré)', anchor: '#pocketbot' },
       { label: 'Chocky : assistant hors ligne avec modèle intégré (non mesuré)', anchor: '#chocky' },
       { label: 'Vanta : votre serveur, des modèles embarqués et vos clés d’API (non mesurée)', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat : essai gratuit, achat unique (non mesuré)", anchor: '#local-ai-huaxiaoman' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -2838,6 +2896,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat : essai gratuit, achat unique (non mesuré)",
+        "content": "**Local AI: Offline Private Chat de Wuxi Huaxiaoman Technology est une application iPhone et iPad qui, selon son développeur, exécute des modèles ouverts sur l’appareil.** Ajoutée après la comparaison principale, elle ne figure pas dans les mesures de vitesse et n’a pas fait partie de nos tests.",
+        "items": [
+          "**Modèles :** modèles ouverts comme Qwen3.5, avec d’autres au choix ; import depuis Hugging Face ou un fichier.",
+          "**Fonctions :** selon le développeur, questions sur photos et documents, appels vocaux et recherche web facultative.",
+          "**Configuration et prix :** iOS 17 ou ultérieur ; au mieux dès l’iPhone 15 Pro. Usage quotidien gratuit ; 9,99 $ une fois (États-Unis) pour l’illimité.",
+          "**Confidentialité et licence :** selon le développeur, les discussions restent sur le téléphone ; l’étiquette App Store mentionne données d’achat, d’usage et de diagnostic. Aucun code source public trouvé.",
+          "**Installation :** App Store. La version 1.0.10 date du 9 décembre 2026, sans note américaine lors de la vérification."
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "Ces informations viennent de la fiche App Store ; le développeur a contacté PromptQuorum, et nous n’avons pas chronométré cette application sur nos téléphones de test. Détails : [avis sur Local AI: Offline Private Chat](/fr/power-local-llm/local-ai-huaxiaoman-review)."
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
@@ -3045,7 +3121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3138,6 +3214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot：一次性购买Pro的私密AI聊天（未实测）', anchor: '#pocketbot' },
       { label: 'Chocky：内置模型的离线助手（未实测）', anchor: '#chocky' },
       { label: 'Vanta：自建服务器、设备端模型与API密钥（未实测）', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat：免费试用、一次性解锁（未测速）", anchor: '#local-ai-huaxiaoman' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -3595,6 +3672,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat：免费试用、一次性解锁（未测速）",
+        "content": "**Wuxi Huaxiaoman Technology 的 Local AI: Offline Private Chat 是一款 iPhone 和 iPad 应用，开发者称它在设备上运行开放模型。**它是在主要对比之后加入的，因此不在速度数据中，也未纳入我们的测试。",
+        "items": [
+          "**模型：**Qwen3.5 等开放模型，另有可切换的模型；可从 Hugging Face 或文件导入。",
+          "**功能：**据开发者称，支持照片和文档提问、语音通话和可选网页搜索。",
+          "**要求与价格：**iOS 17 及以上，iPhone 15 Pro 及以上最佳。每天可免费使用；美国区 9.99 美元一次性解锁无限使用。",
+          "**隐私与许可：**开发者称聊天保留在手机上；App Store 标签列有购买、使用和诊断数据。未找到公开源代码。",
+          "**安装方式：**App Store。1.0.10 版日期为 2026年12月9日，核查时美国区无评分。"
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "以上信息来自 App Store 页面；开发者联系过 PromptQuorum，我们尚未在测试手机上对该应用测速。详情见[Local AI: Offline Private Chat 评测](/zh/power-local-llm/local-ai-huaxiaoman-review)。"
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
@@ -3802,7 +3897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3895,6 +3990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot: chat de IA privado con compra Pro única (sin medir)', anchor: '#pocketbot' },
       { label: 'Chocky: asistente sin conexión con el modelo integrado (sin medir)', anchor: '#chocky' },
       { label: 'Vanta: tu servidor, modelos en el dispositivo y claves de API (sin medir)', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat: prueba gratis, compra única (sin medir)", anchor: '#local-ai-huaxiaoman' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -4352,6 +4448,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat: prueba gratis, compra única (sin medir)",
+        "content": "**Local AI: Offline Private Chat de Wuxi Huaxiaoman Technology es una app para iPhone y iPad que, según su desarrollador, ejecuta modelos abiertos en el dispositivo.** Se añadió después de la comparativa principal, así que no figura en las cifras de velocidad ni formó parte de nuestras pruebas.",
+        "items": [
+          "**Modelos:** modelos abiertos como Qwen3.5 y otros para alternar; importación desde Hugging Face o un archivo.",
+          "**Funciones:** según el desarrollador, preguntas sobre fotos y documentos, llamadas de voz y búsqueda web opcional.",
+          "**Requisitos y precio:** iOS 17 o posterior; mejor desde el iPhone 15 Pro. Uso diario gratuito; 9,99 $ una vez (EE. UU.) para uso ilimitado.",
+          "**Privacidad y licencia:** según el desarrollador, los chats se quedan en el teléfono; la etiqueta de la App Store cita datos de compra, uso y diagnóstico. No se encontró código fuente público.",
+          "**Instalación:** App Store. La versión 1.0.10 es del 9 de diciembre de 2026, sin valoraciones en EE. UU. al revisarla."
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "Los datos anteriores proceden de la ficha de la App Store; el desarrollador contactó con PromptQuorum y no hemos cronometrado esta app en nuestros teléfonos de prueba. Más detalles: [reseña de Local AI: Offline Private Chat](/es/power-local-llm/local-ai-huaxiaoman-review)."
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
@@ -4559,7 +4673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -4652,6 +4766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot: 일회성 Pro 구매형 비공개 AI 채팅(미측정)', anchor: '#pocketbot' },
       { label: 'Chocky: 모델 내장 오프라인 어시스턴트(미측정)', anchor: '#chocky' },
       { label: 'Vanta: 자체 서버, 기기 내 모델, API 키(미측정)', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat: 무료 체험, 일회성 해제 (미측정)", anchor: '#local-ai-huaxiaoman' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -5111,6 +5226,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat: 무료 체험, 일회성 해제 (미측정)",
+        "content": "**Wuxi Huaxiaoman Technology의 Local AI: Offline Private Chat은 개발사에 따르면 공개 모델을 기기에서 실행하는 iPhone·iPad 앱입니다.** 본 비교 이후에 추가되어 속도 수치에 없으며 저희 테스트 대상도 아니었습니다.",
+        "items": [
+          "**모델:** Qwen3.5 등 공개 모델과 전환 가능한 모델. Hugging Face나 파일에서 가져옵니다.",
+          "**기능:** 개발사에 따르면 사진·문서 질문, 음성 통화, 선택적 웹 검색.",
+          "**요구 사항과 가격:** iOS 17 이상, iPhone 15 Pro 이상 권장. 매일 무료 사용, 미국 기준 9.99달러 일회성 결제로 무제한.",
+          "**개인정보와 라이선스:** 개발사에 따르면 대화는 휴대전화에 남습니다. App Store 라벨에는 구매·사용·진단 데이터가 있습니다. 공개 소스 코드는 찾지 못했습니다.",
+          "**설치:** App Store. 버전 1.0.10은 2026년 12월 9일자이며 확인 시점에 미국 평점은 없었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "위 내용은 App Store 설명을 바탕으로 합니다. 개발사가 PromptQuorum에 연락했으며, 이 앱은 테스트 휴대전화에서 측정하지 않았습니다. 자세한 내용: [Local AI: Offline Private Chat 리뷰](/ko/power-local-llm/local-ai-huaxiaoman-review)."
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
@@ -5321,7 +5454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5414,6 +5547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot: chat de IA privado com compra Pro única (não medido)', anchor: '#pocketbot' },
       { label: 'Chocky: assistente offline com modelo embutido (não medido)', anchor: '#chocky' },
       { label: 'Vanta: seu servidor, modelos no aparelho e chaves de API (não medido)', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat: teste grátis, compra única (sem medição)", anchor: '#local-ai-huaxiaoman' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -5871,6 +6005,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat: teste grátis, compra única (sem medição)",
+        "content": "**O Local AI: Offline Private Chat, da Wuxi Huaxiaoman Technology, é um app para iPhone e iPad que, segundo o desenvolvedor, roda modelos abertos no aparelho.** Ele foi incluído depois da comparação principal, por isso não aparece nos números de velocidade nem fez parte dos nossos testes.",
+        "items": [
+          "**Modelos:** modelos abertos como o Qwen3.5 e outros para alternar; importação do Hugging Face ou de um arquivo.",
+          "**Recursos:** segundo o desenvolvedor, perguntas sobre fotos e documentos, chamadas de voz e busca na web opcional.",
+          "**Requisitos e preço:** iOS 17 ou mais novo; melhor a partir do iPhone 15 Pro. Uso diário grátis; US$ 9,99 uma vez (EUA) para uso ilimitado.",
+          "**Privacidade e licença:** segundo o desenvolvedor, as conversas ficam no celular; o rótulo da App Store cita dados de compra, uso e diagnóstico. Nenhum código-fonte público encontrado.",
+          "**Instalação:** App Store. A versão 1.0.10 é de 9 de dezembro de 2026, sem avaliações nos EUA na checagem."
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "As informações acima vêm da página da App Store; o desenvolvedor entrou em contato com a PromptQuorum, e não cronometramos este app nos nossos celulares de teste. Detalhes: [análise do Local AI: Offline Private Chat](/pt/power-local-llm/local-ai-huaxiaoman-review)."
+          }
+        ]
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
@@ -6078,7 +6230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -6171,6 +6323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pocketbot: دردشة ذكاء اصطناعي خاصة بشراء Pro لمرة واحدة (لم يُقَس)', anchor: '#pocketbot' },
       { label: 'Chocky: مساعد دون اتصال بنموذج مدمج (لم يُقَس)', anchor: '#chocky' },
       { label: 'Vanta: خادمك ونماذج على الجهاز ومفاتيح API (لم يُقَس)', anchor: '#vanta' },
+      { label: "Local AI: Offline Private Chat: تجربة مجانية وشراء لمرة واحدة (دون قياس)", anchor: '#local-ai-huaxiaoman' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -6627,6 +6780,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'مصدر هذه التفاصيل صفحة App Store وموقع المطوّر وسياسة الخصوصية ومستودع GitHub؛ ولم نقِس أداء Phantasm أو نختبره على هواتف الاختبار لدينا. التفاصيل الكاملة: [مراجعة Phantasm](/ar/power-local-llm/phantasm-review).',
           },
         ],
+      },
+      localAiHuaxiaoman: {
+        "id": "local-ai-huaxiaoman",
+        "title": "Local AI: Offline Private Chat: تجربة مجانية وشراء لمرة واحدة (دون قياس)",
+        "content": "**Local AI: Offline Private Chat من Wuxi Huaxiaoman Technology تطبيق لـ iPhone وiPad يشغّل وفق مطوّره نماذج مفتوحة على الجهاز.** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في أرقام السرعة ولم يكن ضمن اختباراتنا.",
+        "items": [
+          "**النماذج:** نماذج مفتوحة مثل Qwen3.5 ونماذج أخرى للتبديل، مع الاستيراد من Hugging Face أو ملف.",
+          "**الميزات:** وفق المطوّر أسئلة عن الصور والمستندات ومكالمات صوتية وبحث اختياري على الويب.",
+          "**المتطلبات والسعر:** iOS 17 أو أحدث، والأفضل من iPhone 15 Pro. استخدام يومي مجاني، و9.99 دولار لمرة واحدة (أمريكا) لاستخدام غير محدود.",
+          "**الخصوصية والترخيص:** وفق المطوّر تبقى المحادثات على الهاتف، ويذكر ملصق App Store بيانات الشراء والاستخدام والتشخيص. ولم نعثر على شيفرة عامة.",
+          "**التثبيت:** App Store. الإصدار 1.0.10 مؤرخ 9 ديسمبر 2026 دون تقييمات أمريكية وقت المراجعة."
+        ],
+        "callouts": [
+          {
+            "type": "tip",
+            "text": "المعلومات أعلاه من صفحة App Store، وقد تواصل المطوّر مع PromptQuorum، ولم نقس سرعة التطبيق على هواتف الاختبار. التفاصيل: [مراجعة Local AI: Offline Private Chat](/ar/power-local-llm/local-ai-huaxiaoman-review)."
+          }
+        ]
       },
       modelsByDevice: {
         id: 'models-by-tier',

@@ -2014,6 +2014,11 @@
     "urlSlug": "chocky-review",
     "url": "/power-local-llm/chocky-review"
   },
+  "local-ai-huaxiaoman": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-ai-huaxiaoman-review",
+    "url": "/power-local-llm/local-ai-huaxiaoman-review"
+  },
   "vanta-client": {
     "cluster": "power-local-llm",
     "urlSlug": "vanta-client-review",
