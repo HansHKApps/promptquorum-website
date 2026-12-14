@@ -355,5 +355,165 @@
         "title": "One mistake that halves CPU-only AI speed"
       }
     ]
+  },
+  "uncensored-local-llm-creative-writing-ethics": {
+    "twoMin": {"id": "upcmQ6Litic", "title": "Uncensored local LLMs for fiction: models, limits and workflow (2 min)", "description": "A two-minute summary of uncensored local LLMs for fiction, covering models, limits and workflow.", "uploadDate": "2026-12-13", "durationSeconds": 110},
+    "full": {"id": "nNb4920Qnjk", "title": "Uncensored local LLMs for fiction: the complete guide for writers", "description": "A complete guide for writers to using uncensored local LLMs for fiction.", "uploadDate": "2026-12-13", "durationSeconds": 155, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "kQeoGOGyn-8", "durationSeconds": 47, "title": "Uncensored local LLMs for fiction: what it means, which model #Shorts"},
+      {"id": "W82SC2nJdlw", "durationSeconds": 41, "title": "Uncensored local LLMs for fiction: three limits that always apply #Shorts"}
+    ]
+  },
+  "lm-studio-review": {
+    "twoMin": {"id": "IPZJro91wck", "title": "LM Studio review: free local AI app, requirements and models (2 min)", "description": "A two-minute review of the LM Studio local AI app, covering requirements and models.", "uploadDate": "2026-12-13", "durationSeconds": 121},
+    "full": {"id": "h242SQEkyGU", "title": "LM Studio review: the complete guide to the free local AI app", "description": "A complete guide to LM Studio, a free local AI app.", "uploadDate": "2026-12-13", "durationSeconds": 163, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "dq3pDIQEwr0", "durationSeconds": 45, "title": "LM Studio: which model fits your GPU #Shorts"},
+      {"id": "9XIHhjlWDoc", "durationSeconds": 45, "title": "LM Studio: run AI locally without a terminal #Shorts"}
+    ]
+  },
+  "locally-uncensored-review": {
+    "twoMin": {"id": "9m2kDYgM7LY", "title": "Locally Uncensored review: what it is, limits and phone access", "description": "A review of Locally Uncensored covering what it is, its limits and phone access.", "uploadDate": "2026-12-13", "durationSeconds": 102},
+    "full": {"id": "eVjBwPf_yPg", "title": "Locally Uncensored review: the complete guide", "description": "A complete guide to the Locally Uncensored app.", "uploadDate": "2026-12-13", "durationSeconds": 137, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "bXUTQuCZbvs", "durationSeconds": 39, "title": "Locally Uncensored: free open source local AI app #Shorts"},
+      {"id": "GUZQuM8KZT4", "durationSeconds": 38, "title": "Locally Uncensored: use your PC's AI model from your phone #Shorts"}
+    ]
+  },
+  "omlx-review": {
+    "twoMin": {"id": "TTcTGZoBbwE", "title": "oMLX review: what it is, limits and setup on Mac", "description": "A review of oMLX covering what it is, its limits and setup on Mac.", "uploadDate": "2026-12-13", "durationSeconds": 97},
+    "full": {"id": "GTQekABGxo0", "title": "oMLX review: the complete guide to the free MLX server for Mac", "description": "A complete guide to oMLX, a free MLX server for Mac.", "uploadDate": "2026-12-13", "durationSeconds": 133, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "y1FJZnGonwo", "durationSeconds": 46, "title": "oMLX: free open source AI server for Mac with SSD cache #Shorts"},
+      {"id": "qCL5cmFN11k", "durationSeconds": 42, "title": "oMLX: point your coding agent at a local model on Mac #Shorts"}
+    ]
+  },
+  "llama-cpp-explained": {
+    "twoMin": {"id": "0cIG9IzTHD4", "title": "llama.cpp explained: what it is, how to install it and your first command", "description": "An explainer on what llama.cpp is, how to install it and how to run a first command.", "uploadDate": "2026-12-13", "durationSeconds": 99},
+    "full": {"id": "yaVLDuKd64s", "title": "llama.cpp explained: the complete guide to installing and running it", "description": "A complete guide to installing and running llama.cpp.", "uploadDate": "2026-12-13", "durationSeconds": 132, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "fBB8ngsfZ5g", "durationSeconds": 41, "title": "llama.cpp: free local LLM engine, one command to start #Shorts"},
+      {"id": "-392U_YCKF0", "durationSeconds": 39, "title": "llama.cpp: built-in OpenAI-compatible server and how to pick a model file #Shorts"}
+    ]
+  },
+  "openshorts-review": {
+    "twoMin": {"id": "d74rMnMwZgU", "title": "OpenShorts review in two minutes: open-source AI clip maker", "description": "A two-minute review of OpenShorts, an open-source AI clip maker.", "uploadDate": "2026-12-13", "durationSeconds": 86},
+    "full": {"id": "7zOoD0R0tF8", "title": "OpenShorts review: the free open-source AI tool that makes shorts from long videos", "description": "A review of OpenShorts, a free open-source AI tool that makes short clips from long videos.", "uploadDate": "2026-12-13", "durationSeconds": 131, "placement": "verdict"},
+    "shorts": [
+      {"id": "QRmC7C1PY0o", "durationSeconds": 45, "title": "OpenShorts: what it does and how to try it #Shorts"},
+      {"id": "7qRVeXmlxKg", "durationSeconds": 41, "title": "OpenShorts: free open-source AI clip maker for vertical shorts #Shorts"}
+    ]
+  },
+  "best-local-llm-creative-writing": {
+    "twoMin": {"id": "UfukMjrRYzQ", "title": "Best local LLMs for creative writing in two minutes", "description": "A two-minute summary of the best local LLMs for creative writing.", "uploadDate": "2026-12-13", "durationSeconds": 88},
+    "full": {"id": "Ag70pUA69nk", "title": "Best local LLMs for creative writing: the complete guide", "description": "A complete guide to the best local LLMs for creative writing.", "uploadDate": "2026-12-13", "durationSeconds": 163, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "viHy24WOZoI", "durationSeconds": 42, "title": "Choosing a local LLM for fiction and roleplay: what matters #Shorts"},
+      {"id": "3uP6-KO7hrs", "durationSeconds": 40, "title": "Best local LLMs for creative writing: top picks explained #Shorts"}
+    ]
+  },
+  "stableswarmui-review": {
+    "twoMin": {"id": "2WROH3zebUc", "title": "StableSwarmUI review in two minutes", "description": "A two-minute review of StableSwarmUI.", "uploadDate": "2026-12-13", "durationSeconds": 96},
+    "full": {"id": "UuKqXsSzcn8", "title": "StableSwarmUI review: a local front end for AI image generation", "description": "A review of StableSwarmUI, a local front end for AI image generation.", "uploadDate": "2026-12-13", "durationSeconds": 179, "placement": "verdict"},
+    "shorts": [
+      {"id": "tU2IkQU_UeM", "durationSeconds": 42, "title": "StableSwarmUI in 30 seconds: what to know before you install #Shorts"},
+      {"id": "37GsEggku_M", "durationSeconds": 45, "title": "StableSwarmUI: a local front end for AI image generation #Shorts"}
+    ]
+  },
+  "apple-mlx-vs-nvidia-cuda-local-llm-2026": {
+    "twoMin": {"id": "VBIdHT8TYR8", "title": "Apple MLX vs NVIDIA CUDA for local LLMs in two minutes", "description": "A two-minute comparison of Apple MLX and NVIDIA CUDA for local LLMs.", "uploadDate": "2026-12-13", "durationSeconds": 94},
+    "full": {"id": "FoCeJe0KCt0", "title": "Apple MLX vs NVIDIA CUDA for local LLMs: the complete comparison", "description": "A complete comparison of Apple MLX and NVIDIA CUDA for local LLMs.", "uploadDate": "2026-12-13", "durationSeconds": 186, "placement": "verdict"},
+    "shorts": [
+      {"id": "NN-Pr4q2gLg", "durationSeconds": 51, "title": "Apple MLX vs NVIDIA CUDA for local LLMs: the short version #Shorts"},
+      {"id": "AQw0b9ntm80", "durationSeconds": 38, "title": "MLX or CUDA for local LLMs? What to check first #Shorts"}
+    ]
+  },
+  "draw-things-review": {
+    "twoMin": {"id": "lBGcMgt748o", "title": "Draw Things review in two minutes", "description": "A two-minute review of Draw Things.", "uploadDate": "2026-12-13", "durationSeconds": 84},
+    "full": {"id": "L5SjuIye_9E", "title": "Draw Things review: local AI image generation on Apple devices", "description": "A review of Draw Things, an app for local AI image generation on Apple devices.", "uploadDate": "2026-12-13", "durationSeconds": 173, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "rUoXT-_E9OQ", "durationSeconds": 34, "title": "Draw Things in 30 seconds: what to know before you try it #Shorts"},
+      {"id": "hDJGW2q7w4Q", "durationSeconds": 36, "title": "Draw Things: local AI image generation on Apple devices #Shorts"}
+    ]
+  },
+  "opencode-review": {
+    "twoMin": {"id": "pq69StOqUm8", "title": "OpenCode review in two minutes", "description": "A two-minute review of OpenCode.", "uploadDate": "2026-12-13", "durationSeconds": 78},
+    "full": {"id": "JiYHWMs4_pQ", "title": "OpenCode review: an open-source AI coding agent, step by step", "description": "A step-by-step review of OpenCode, an open-source AI coding agent.", "uploadDate": "2026-12-13", "durationSeconds": 176, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "nURdAc-ExhQ", "durationSeconds": 38, "title": "OpenCode: an open-source AI coding agent for your terminal #Shorts"},
+      {"id": "1kaAHvfXCBk", "durationSeconds": 36, "title": "OpenCode in 30 seconds: what to know before you try it #Shorts"}
+    ]
+  },
+  "best-local-models-tool-calling-2026": {
+    "twoMin": {"id": "upVMhsLIOfw", "title": "Best local models for tool calling in two minutes", "description": "A two-minute summary of the best local models for tool calling.", "uploadDate": "2026-12-13", "durationSeconds": 87},
+    "full": {"id": "CCxiekUJkXI", "title": "Best local models for tool calling: the complete guide", "description": "A complete guide to the best local models for tool calling.", "uploadDate": "2026-12-13", "durationSeconds": 153, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "jLKs-j5uWss", "durationSeconds": 39, "title": "Best local models for tool calling: what to look for #Shorts"},
+      {"id": "iX6eakfxu-g", "durationSeconds": 33, "title": "Choosing a local LLM for tool calling: what matters #Shorts"}
+    ]
+  },
+  "koboldcpp-review": {
+    "twoMin": {"id": "zz-Us7rlE8k", "title": "KoboldCpp review in two minutes", "description": "A two-minute review of KoboldCpp.", "uploadDate": "2026-12-13", "durationSeconds": 99},
+    "full": {"id": "hyMlrSp_ROU", "title": "KoboldCpp review: the local LLM app with a built-in roleplay and story editor", "description": "A review of KoboldCpp, a local LLM app with a built-in roleplay and story editor.", "uploadDate": "2026-12-13", "durationSeconds": 151, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "aa3j4rPAkgk", "durationSeconds": 38, "title": "KoboldCpp: free single-file local LLM app #Shorts"},
+      {"id": "ELt35XLP8fA", "durationSeconds": 37, "title": "KoboldCpp: what to know before you try it #Shorts"}
+    ]
+  },
+  "pocketpal-ai-review": {
+    "twoMin": {"id": "w-LwdFeSKSo", "title": "PocketPal AI review in two minutes", "description": "A two-minute review of PocketPal AI.", "uploadDate": "2026-12-13", "durationSeconds": 88},
+    "full": {"id": "yTI-Lr1T30w", "title": "PocketPal AI review: run local LLMs on your phone", "description": "A review of PocketPal AI, an app that runs local LLMs on a phone.", "uploadDate": "2026-12-13", "durationSeconds": 133, "placement": "verdict"},
+    "shorts": [
+      {"id": "wHMmkwG0nEU", "durationSeconds": 30, "title": "PocketPal AI in 30 seconds: what to know before you try it #Shorts"},
+      {"id": "AHaMhHxwcpo", "durationSeconds": 36, "title": "PocketPal AI: run a local LLM on your phone #Shorts"}
+    ]
+  },
+  "karakeep-review": {
+    "twoMin": {"id": "_KFdauLOz-w", "title": "Karakeep review in two minutes", "description": "A two-minute review of Karakeep.", "uploadDate": "2026-12-13", "durationSeconds": 81},
+    "full": {"id": "dm1dIrdXvSY", "title": "Karakeep review: a self-hosted bookmark manager with AI tagging", "description": "A review of Karakeep, a self-hosted bookmark manager with AI tagging.", "uploadDate": "2026-12-13", "durationSeconds": 118, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "TzLmUoDO2Uc", "durationSeconds": 33, "title": "Karakeep in 30 seconds: what to know before you try it #Shorts"},
+      {"id": "B6ox8y541EI", "durationSeconds": 32, "title": "Karakeep: a self-hosted AI bookmark manager #Shorts"}
+    ]
+  },
+  "open-llm-vtuber-review": {
+    "twoMin": {"id": "BFRGpo9rKzk", "title": "Open-LLM-VTuber review in two minutes", "description": "A two-minute review of Open-LLM-VTuber.", "uploadDate": "2026-12-13", "durationSeconds": 68},
+    "full": {"id": "WhcwVeyDGu4", "title": "Open-LLM-VTuber review: a local voice AI companion with a Live2D avatar", "description": "A review of Open-LLM-VTuber, a local voice AI companion with a Live2D avatar.", "uploadDate": "2026-12-13", "durationSeconds": 112, "placement": "verdict"},
+    "shorts": [
+      {"id": "W4z4WwTIdwI", "durationSeconds": 31, "title": "Open-LLM-VTuber: a local voice AI companion #Shorts"},
+      {"id": "QiUh_3PYsrk", "durationSeconds": 31, "title": "Open-LLM-VTuber in 30 seconds: what to know before you try it #Shorts"}
+    ]
+  },
+  "atomic-chat-review": {
+    "twoMin": {"id": "b2s0Ii96hBc", "title": "Atomic Chat review in two minutes", "description": "A two-minute review of Atomic Chat.", "uploadDate": "2026-12-13", "durationSeconds": 72},
+    "full": {"id": "J5RtJ_E7i_A", "title": "Atomic Chat review: a local AI chat app for running models on your own machine", "description": "A review of Atomic Chat, a local AI chat app for running models on your own computer.", "uploadDate": "2026-12-13", "durationSeconds": 106, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "nKP9f1P5nas", "durationSeconds": 34, "title": "Atomic Chat: a local AI chat app #Shorts"},
+      {"id": "bKmZTGf2DT0", "durationSeconds": 26, "title": "Atomic Chat in 30 seconds: what to know before you try it #Shorts"}
+    ]
+  },
+  "real-esrgan-ai-image-upscaler-review": {
+    "twoMin": {"id": "jss4KTATX4U", "title": "Real-ESRGAN AI image upscaler review in two minutes", "description": "A two-minute review of the Real-ESRGAN AI image upscaler.", "uploadDate": "2026-12-13", "durationSeconds": 75},
+    "full": {"id": "epDgnrhtTzA", "title": "Real-ESRGAN AI image upscaler review: free, open-source upscaling", "description": "A review of Real-ESRGAN, a free open-source AI image upscaler.", "uploadDate": "2026-12-13", "durationSeconds": 109, "placement": "commonMistakes"},
+    "shorts": [
+      {"id": "eNK9JKO8yRA", "durationSeconds": 31, "title": "Real-ESRGAN in 30 seconds: what to know before you try it #Shorts"},
+      {"id": "2t50ew-CtHY", "durationSeconds": 33, "title": "Real-ESRGAN: free AI image upscaling #Shorts"}
+    ]
+  },
+  "automatic1111-review": {
+    "twoMin": {"id": "zrmUHVuGp9M", "title": "AUTOMATIC1111 review in two minutes", "description": "A two-minute review of AUTOMATIC1111.", "uploadDate": "2026-12-13", "durationSeconds": 79},
+    "full": {"id": "rPXQorDrA_4", "title": "AUTOMATIC1111 review: the Stable Diffusion web UI, explained", "description": "An explainer and review of AUTOMATIC1111, a web interface for Stable Diffusion.", "uploadDate": "2026-12-13", "durationSeconds": 115, "placement": "verdict"},
+    "shorts": [
+      {"id": "sfggOvg3a6g", "durationSeconds": 33, "title": "AUTOMATIC1111: the classic Stable Diffusion web UI #Shorts"},
+      {"id": "r5ppfYLpFQM", "durationSeconds": 30, "title": "AUTOMATIC1111 in 30 seconds: what to know before you try it #Shorts"}
+    ]
+  },
+  "best-local-llm-ide-plugins-2026": {
+    "twoMin": {"id": "wdjkXwSkoT0", "title": "Best local LLM IDE plugins in two minutes", "description": "A two-minute summary of the best local LLM IDE plugins.", "uploadDate": "2026-12-13", "durationSeconds": 90},
+    "full": {"id": "Fab9TSuDc6k", "title": "Best local LLM IDE plugins: the complete guide", "description": "A complete guide to the best local LLM IDE plugins.", "uploadDate": "2026-12-13", "durationSeconds": 125, "placement": "finalRecommendations"},
+    "shorts": [
+      {"id": "jrUzXK0uzlw", "durationSeconds": 32, "title": "Best local LLM IDE plugins: what to look for #Shorts"},
+      {"id": "MWS_JR_NCgU", "durationSeconds": 31, "title": "Choosing a local LLM IDE plugin: what matters #Shorts"}
+    ]
   }
 }
