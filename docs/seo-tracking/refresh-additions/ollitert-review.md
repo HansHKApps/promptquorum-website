@@ -1,0 +1,439 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- OlliteRT Review: Android LLM Server on LiteRT-LM
+- OlliteRT review: the open-source Android LLM server on Google\'s LiteRT-LM. Models, RAM needs, API endpoints, APK install, security and limits.
+- Latest release needs Android 12+ on an arm64-v8a device, at least 6 GB RAM (8 GB+ recommended)
+- Supported Models and RAM Needs
+- OlliteRT is a free, open-source (Apache-2.0) Android app by developer NightMean that turns a phone into a local, OpenAI-compatible LLM inference server using Google\'s LiteRT-LM runtime.
+- ${st.en('ollitert')} GitHub stars; latest release v0.9.7-beta.1 (September 22, 2026, marked pre-release) and last code update December 14, 2026, so the project is active but not yet at 1.0
+- Inference engine: Google\'s [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) on-device runtime; the README credits [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) as the project OlliteRT was built upon
+- Scale: ${st.en('ollitert')} GitHub stars
+- OlliteRT is a young project: its repository dates from April 2026 and every release so far, including v0.9.7-beta.1, is marked pre-release. Check the [releases page](https://github.com/NightMean/OlliteRT/releases) before depending on it.
+- **OlliteRT\'s GitHub repository was created on April 6, 2026**, and it has shipped four tagged releases since, all marked pre-release.
+- v0.9.0-beta.1 (April 24, 2026): first public beta with streaming, vision and audio input, OpenAI-compatible API, Prometheus metrics and Home Assistant integration
+- v0.9.5-beta.1 (April 30, 2026): native tool calling and support for several model sources
+- v0.9.6-beta.1 (June 6, 2026): speculative decoding, NPU/TPU support and an experimental Anthropic Messages API
+- v0.9.7-beta.1 (September 22, 2026): floating server monitor, IP allow and block lists, native JSON Schema output and thinking budgets, per the release notes
+- Code changes continued after the latest release; the last commit seen was on December 14, 2026. Features that exist only in the source code are not in the released APK.
+- Which models run on OlliteRT?
+- **The project lists seven models, and Gemma 4 E2B is its recommendation for most phones.** Sizes and minimum RAM below are the project\'s figures, not PromptQuorum measurements.
+- Gemma 4 and Gemma 3n accept vision and audio input. Gemma 3 1B, Qwen 2.5 and DeepSeek-R1 are text-only. You can also import your own `.litertlm` files.
+- Which API endpoints does OlliteRT serve?
+- **The server listens on port 8000 by default and follows the OpenAI API shape, with an Anthropic Messages endpoint as well.** Point a client at `http://PHONE_IP:8000/v1`.
+- Chat completions, streaming or not
+- `/v1/audio/transcriptions`
+- Health check and Prometheus metrics
+- Read or change server settings
+- OlliteRT has a Home Assistant REST API for monitoring and controlling the server. To use the model as a conversation agent, the README notes that an add-on integration is also required, for example Extended OpenAI Conversation or Local OpenAI LLM. Requests then go to the phone on your network rather
+- This review found no listing on Google Play or F-Droid and no separate project website; the APK comes from GitHub releases. Allow installs from unknown sources in Android settings and compare the file with the published SHA256SUMS.
+- How to set up OlliteRT in four steps
+- **Setup takes an APK install, one model download and a tap on Start Server.**
+- Download it from the GitHub releases page and allow the install in Android settings.
+- Start with Gemma 4 E2B if the phone has 8 GB RAM; on 6 GB, pick a small text model.
+- Tap Start Server on the downloaded model card and note the address on the Status screen.
+- Enter `http://PHONE_IP:8000/v1` as the base URL in Open WebUI, Python or curl.
+- Is OlliteRT private and secure?
+- **Prompts are processed by the model on the phone; the project\'s privacy policy says the app has no analytics, telemetry or accounts.**
+- The app still goes online to browse and download models, check for app updates and refresh model lists.
+- Bearer token authentication is optional and off by default, so anyone on the same network can call an unprotected server.
+- The listener can be limited to one address or to the phone itself, and clients can be allowed or blocked by IP address.
+- There is no HTTPS: tokens and prompts cross your network unencrypted.
+- For continuous use, the project advises keeping the phone plugged in, on a cool hard surface, and checking it for heat or battery swelling.
+- Android only, arm64-v8a. Release v0.9.7-beta.1 needs Android 12+; the current source code adds experimental Android 10 and 11 support that is not in a release yet. No iOS, desktop or web version.
+- Are fine with a young, pre-release project and check GitHub before depending on it
+- Need a mature 1.0 release: every OlliteRT release so far is marked pre-release
+- Not a mature 1.0 release: v0.9.7-beta.1 is still marked pre-release
+- Its latest release, v0.9.7-beta.1 from September 22, 2026, is marked pre-release. Verify stability on your own phone before relying on it.
+- Not yet. All releases are marked pre-release, including v0.9.7-beta.1 from September 22, 2026. Development is active, with code updates as recent as December 14, 2026.
+- Can I reach OlliteRT from outside my home network?
+- The project says to use a VPN such as Tailscale or WireGuard, not port forwarding, because the server speaks plain HTTP only.
+- The canonical repository: README, license, documentation and privacy policy.
+- Release history and APK downloads, latest v0.9.7-beta.1.
+- OlliteRT Review: lokaler LLM-Server auf dem Android-Handy
+- OlliteRT: der quelloffene Android-LLM-Server auf Googles LiteRT-LM. Modelle, RAM-Bedarf, API-Endpunkte, APK-Installation, Sicherheit und Grenzen.
+- Das aktuelle Release braucht Android 12+ auf einem arm64-v8a-Gerät und mindestens 6 GB RAM (8 GB+ empfohlen)
+- Unterstützte Modelle und RAM-Bedarf
+- Datenschutz und Sicherheit
+- OlliteRT ist eine kostenlose, quelloffene (Apache-2.0) Android-App von Entwickler NightMean, die ein Smartphone mit Googles LiteRT-LM-Laufzeit in einen lokalen, OpenAI-kompatiblen LLM-Inferenzserver verwandelt.
+- ${st.de('ollitert')} GitHub-Stars; neuestes Release v0.9.7-beta.1 (22. September 2026, als Pre-Release markiert) und letzte Code-Änderung am 14. Dezember 2026: Das Projekt ist aktiv, aber noch nicht bei 1.0
+- Inferenz-Engine: Googles On-Device-Laufzeit [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM); laut README baut OlliteRT auf der [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) auf
+- Verbreitung: ${st.de('ollitert')} GitHub-Stars
+- OlliteRT ist ein junges Projekt: Das Repository stammt vom April 2026, und jedes bisherige Release, auch v0.9.7-beta.1, ist als Pre-Release markiert. Prüfen Sie die [Releases-Seite](https://github.com/NightMean/OlliteRT/releases), bevor Sie sich darauf verlassen.
+- **Das GitHub-Repository von OlliteRT wurde am 6. April 2026 erstellt**, seither gab es vier getaggte Releases, alle als Pre-Release markiert.
+- v0.9.0-beta.1 (24. April 2026): erste öffentliche Beta mit Streaming, Bild- und Audioeingabe, OpenAI-kompatibler API, Prometheus-Metriken und Home-Assistant-Anbindung
+- v0.9.5-beta.1 (30. April 2026): natives Tool Calling und mehrere Modellquellen
+- v0.9.6-beta.1 (6. Juni 2026): Speculative Decoding, NPU/TPU-Unterstützung und eine experimentelle Anthropic Messages API
+- v0.9.7-beta.1 (22. September 2026): schwebender Server-Monitor, IP-Erlaubnis- und Sperrlisten, native JSON-Schema-Ausgabe und Thinking-Budgets, laut Release Notes
+- Nach dem neuesten Release gingen die Code-Änderungen weiter; der zuletzt gesehene Commit stammt vom 14. Dezember 2026. Funktionen, die nur im Quellcode stehen, fehlen in der veröffentlichten APK.
+- Welche Modelle laufen auf OlliteRT?
+- **Das Projekt führt sieben Modelle auf und empfiehlt für die meisten Smartphones Gemma 4 E2B.** Größen und Mindest-RAM sind Angaben des Projekts, keine Messungen von PromptQuorum.
+- Gemma 4 und Gemma 3n verarbeiten Bild- und Audioeingaben. Gemma 3 1B, Qwen 2.5 und DeepSeek-R1 verarbeiten nur Text. Eigene `.litertlm`-Dateien lassen sich importieren.
+- Welche API-Endpunkte stellt OlliteRT bereit?
+- **Der Server lauscht standardmäßig auf Port 8000 und folgt dem Format der OpenAI-API, dazu kommt ein Endpunkt für Anthropic Messages.** Richten Sie den Client auf `http://PHONE_IP:8000/v1`.
+- Chat Completions, mit oder ohne Streaming
+- `/v1/audio/transcriptions`
+- Statusprüfung und Prometheus-Metriken
+- Servereinstellungen lesen oder ändern
+- OlliteRT bietet eine Home-Assistant-REST-API, um den Server zu überwachen und zu steuern. Um das Modell als Gesprächsagenten zu nutzen, braucht es laut README zusätzlich eine eigene Integration wie Extended OpenAI Conversation oder Local OpenAI LLM. Die Anfragen gehen dann an das Smartphone in Ihrem
+- Für diese Rezension wurde kein Eintrag bei Google Play oder F-Droid und keine eigene Projekt-Website gefunden; die APK stammt von GitHub Releases. Erlauben Sie in den Android-Einstellungen die Installation aus unbekannten Quellen und vergleichen Sie die Datei mit den veröffentlichten SHA256SUMS.
+- OlliteRT in vier Schritten einrichten
+- **Die Einrichtung besteht aus APK-Installation, einem Modell-Download und einem Tipp auf Start Server.**
+- Von der GitHub-Releases-Seite laden und die Installation in den Android-Einstellungen erlauben.
+- Mit 8 GB RAM mit Gemma 4 E2B beginnen; bei 6 GB ein kleines Textmodell wählen.
+- Auf der Karte des geladenen Modells Start Server antippen und die Adresse auf dem Status-Bildschirm notieren.
+- `http://PHONE_IP:8000/v1` als Basis-URL in Open WebUI, Python oder curl eintragen.
+- Ist OlliteRT privat und sicher?
+- **Prompts verarbeitet das Modell auf dem Smartphone; laut Datenschutzerklärung des Projekts hat die App keine Analyse-, Telemetrie- oder Kontofunktion.**
+- Online geht die App trotzdem, um Modelle zu durchsuchen und zu laden, nach App-Updates zu sehen und Modelllisten zu aktualisieren.
+- Die Bearer-Token-Authentifizierung ist optional und standardmäßig aus, daher kann jeder im selben Netzwerk einen ungeschützten Server ansprechen.
+- Der Server lässt sich auf eine Adresse oder auf das Smartphone selbst beschränken, Clients lassen sich per IP-Adresse zulassen oder sperren.
+- Es gibt kein HTTPS: Token und Prompts laufen unverschlüsselt durch Ihr Netzwerk.
+- Für den Dauerbetrieb rät das Projekt, das Smartphone am Strom und auf einer kühlen, harten Fläche zu lassen und es auf Hitze oder einen geblähten Akku zu prüfen.
+- Nur Android, arm64-v8a. Release v0.9.7-beta.1 braucht Android 12+; der aktuelle Quellcode ergänzt experimentelle Unterstützung für Android 10 und 11, die noch in keinem Release steckt. Keine iOS-, Desktop- oder Web-Version.
+- Mit einem jungen Pre-Release-Projekt leben können und vor dem Einsatz auf GitHub nachsehen
+- Ein ausgereiftes 1.0-Release brauchen: Jedes OlliteRT-Release ist bisher als Pre-Release markiert
+- Kein ausgereiftes 1.0-Release: v0.9.7-beta.1 ist weiterhin als Pre-Release markiert
+- Das neueste Release, v0.9.7-beta.1 vom 22. September 2026, ist als Pre-Release markiert. Prüfen Sie die Stabilität auf Ihrem eigenen Smartphone, bevor Sie darauf bauen.
+- Noch nicht. Alle Releases sind als Pre-Release markiert, auch v0.9.7-beta.1 vom 22. September 2026. Die Entwicklung läuft, mit Code-Änderungen bis zum 14. Dezember 2026.
+- Kann ich OlliteRT von außerhalb meines Heimnetzes erreichen?
+- Das Projekt rät zu einem VPN wie Tailscale oder WireGuard statt Portweiterleitung, weil der Server nur unverschlüsseltes HTTP spricht.
+- Das maßgebliche Repository: README, Lizenz, Dokumentation und Datenschutzerklärung.
+- Release-Historie und APK-Downloads, neueste Version v0.9.7-beta.1.
+- Avis OlliteRT : serveur LLM local sur téléphone Android
+- OlliteRT : le serveur LLM open source pour Android basé sur LiteRT-LM de Google. Modèles, RAM, points d’API, installation APK, sécurité et limites.
+- La dernière version exige Android 12+ sur un appareil arm64-v8a, avec au moins 6 Go de RAM (8 Go+ recommandés)
+- Modèles pris en charge et RAM requise
+- Confidentialité et sécurité
+- OlliteRT est une application Android gratuite et open source (Apache-2.0) du développeur NightMean, qui transforme un téléphone en serveur d’inférence LLM local compatible OpenAI grâce au runtime LiteRT-LM de Google.
+- ${st.fr('ollitert')} étoiles GitHub ; dernière version v0.9.7-beta.1 (22 septembre 2026, marquée pré-version) et dernière mise à jour du code le 14 décembre 2026 : le projet est actif mais pas encore en 1.0
+- Moteur d’inférence : le runtime embarqué [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) de Google ; le README indique qu’OlliteRT est construit à partir de [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+- Audience : ${st.fr('ollitert')} étoiles GitHub
+- OlliteRT est un jeune projet : son dépôt date d’avril 2026 et toutes les versions publiées, y compris la v0.9.7-beta.1, sont marquées pré-versions. Consultez la [page des versions](https://github.com/NightMean/OlliteRT/releases) avant d’en dépendre.
+- **Le dépôt GitHub d’OlliteRT a été créé le 6 avril 2026** et a depuis publié quatre versions étiquetées, toutes marquées pré-versions.
+- 6 avril 2026 : création du dépôt
+- v0.9.0-beta.1 (24 avril 2026) : première bêta publique avec streaming, entrée image et audio, API compatible OpenAI, métriques Prometheus et intégration Home Assistant
+- v0.9.5-beta.1 (30 avril 2026) : appel d’outils natif et plusieurs sources de modèles
+- v0.9.6-beta.1 (6 juin 2026) : décodage spéculatif, prise en charge NPU/TPU et API Anthropic Messages expérimentale
+- v0.9.7-beta.1 (22 septembre 2026) : moniteur flottant du serveur, listes d’adresses IP autorisées et bloquées, sortie JSON Schema native et budgets de réflexion, selon les notes de version
+- Le code a continué d’évoluer après la dernière version ; le dernier commit constaté date du 14 décembre 2026. Les fonctions présentes uniquement dans le code source ne figurent pas dans l’APK publié.
+- Quels modèles fonctionnent avec OlliteRT ?
+- **Le projet liste sept modèles et recommande Gemma 4 E2B pour la plupart des téléphones.** Les tailles et la RAM minimale sont les chiffres du projet, pas des mesures de PromptQuorum.
+- RAM minimale de l’appareil
+- RAM minimale de l’appareil
+- RAM minimale de l’appareil
+- RAM minimale de l’appareil
+- RAM minimale de l’appareil
+- RAM minimale de l’appareil
+- RAM minimale de l’appareil
+- RAM minimale de l’appareil
+- Gemma 4 et Gemma 3n acceptent les images et l’audio. Gemma 3 1B, Qwen 2.5 et DeepSeek-R1 traitent uniquement du texte. Vous pouvez aussi importer vos propres fichiers `.litertlm`.
+- Quels points d’API OlliteRT expose-t-il ?
+- **Le serveur écoute par défaut sur le port 8000 et suit le format de l’API OpenAI, avec en plus un point Anthropic Messages.** Pointez le client vers `http://PHONE_IP:8000/v1`.
+- Chat completions, avec ou sans streaming
+- `/v1/audio/transcriptions`
+- Contrôle d’état et métriques Prometheus
+- Lire ou modifier les réglages du serveur
+- OlliteRT propose une API REST Home Assistant pour surveiller et piloter le serveur. Pour utiliser le modèle comme agent conversationnel, le README précise qu’il faut aussi une intégration personnalisée comme Extended OpenAI Conversation ou Local OpenAI LLM. Les requêtes vont alors au téléphone sur v
+- Cet avis n’a trouvé aucune fiche sur Google Play ni F-Droid, ni de site web distinct du projet ; l’APK vient des versions GitHub. Autorisez les sources inconnues dans les réglages Android et comparez le fichier avec les SHA256SUMS publiés.
+- Configurer OlliteRT en quatre étapes
+- **La configuration demande l’installation de l’APK, le téléchargement d’un modèle et un appui sur Start Server.**
+- Téléchargez-le depuis la page des versions GitHub et autorisez l’installation dans les réglages Android.
+- Commencez par Gemma 4 E2B avec 8 Go de RAM ; avec 6 Go, choisissez un petit modèle texte.
+- Appuyez sur Start Server sur la fiche du modèle téléchargé et notez l’adresse de l’écran Status.
+- Saisissez `http://PHONE_IP:8000/v1` comme URL de base dans Open WebUI, Python ou curl.
+- OlliteRT est-il privé et sûr ?
+- **Les requêtes sont traitées par le modèle sur le téléphone ; la politique de confidentialité du projet indique que l’application n’a ni analyse d’audience, ni télémétrie, ni compte.**
+- L’application se connecte tout de même pour parcourir et télécharger des modèles, chercher des mises à jour et actualiser les listes de modèles.
+- L’authentification par jeton bearer est facultative et désactivée par défaut : toute personne du même réseau peut appeler un serveur non protégé.
+- L’écoute peut être limitée à une adresse ou au téléphone lui-même, et les clients autorisés ou bloqués par adresse IP.
+- Il n’y a pas de HTTPS : jetons et requêtes circulent en clair sur votre réseau.
+- En usage continu, le projet conseille de laisser le téléphone branché, sur une surface dure et fraîche, et de surveiller la chaleur ou un gonflement de la batterie.
+- Android uniquement, arm64-v8a. La version v0.9.7-beta.1 exige Android 12+ ; le code source actuel ajoute une prise en charge expérimentale d’Android 10 et 11 qui n’est dans aucune version publiée. Pas de version iOS, bureau ou web.
+- Vous acceptez un jeune projet en pré-version et vérifiez GitHub avant d’en dépendre
+- Vous avez besoin d’une version 1.0 mature : toutes les versions d’OlliteRT sont encore marquées pré-versions
+- Pas une version 1.0 mature : la v0.9.7-beta.1 est toujours marquée pré-version
+- Sa dernière version, la v0.9.7-beta.1 du 22 septembre 2026, est marquée pré-version. Vérifiez la stabilité sur votre propre téléphone avant de compter dessus.
+- Pas encore. Toutes les versions sont marquées pré-versions, y compris la v0.9.7-beta.1 du 22 septembre 2026. Le développement est actif, avec des mises à jour du code jusqu’au 14 décembre 2026.
+- Puis-je accéder à OlliteRT hors de mon réseau domestique ?
+- Le projet recommande un VPN comme Tailscale ou WireGuard plutôt qu’une redirection de port, car le serveur ne parle que le HTTP non chiffré.
+- Le dépôt de référence : README, licence, documentation et politique de confidentialité.
+- Historique des versions et téléchargements APK, dernière version v0.9.7-beta.1.
+- OlliteRTレビュー：AndroidのローカルLLMサーバー
+- OlliteRTはGoogleのLiteRT-LMで動くオープンソースのAndroid向けLLMサーバー。対応モデル、必要RAM、API、APK導入、セキュリティと制限を解説。
+- 最新リリースはarm64-v8a端末のAndroid 12以上と6GB以上のRAMが必要（8GB以上推奨）
+- OlliteRTは、開発者NightMeanによる無料のオープンソース（Apache-2.0）Androidアプリで、GoogleのLiteRT-LMランタイムによりスマートフォンをローカルのOpenAI互換LLM推論サーバーにします。
+- GitHubスター${st.ja('ollitert')}。最新リリースはv0.9.7-beta.1（2026年9月22日、プレリリース扱い）、最終コード更新は2026年12月14日。開発は活発ですが1.0には未到達です
+- 推論エンジン：Googleのオンデバイスランタイム[LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM)。READMEによると、OlliteRTは[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)を土台にしています
+- 規模：GitHubスター${st.ja('ollitert')}
+- OlliteRTは新しいプロジェクトです。リポジトリは2026年4月に作られ、v0.9.7-beta.1を含むこれまでの全リリースがプレリリース扱いです。依存する前に[リリースページ](https://github.com/NightMean/OlliteRT/releases)を確認してください。
+- **OlliteRTのGitHubリポジトリは2026年4月6日に作成され**、以後4回のタグ付きリリースがあり、すべてプレリリース扱いです。
+- v0.9.0-beta.1（2026年4月24日）：最初の公開ベータ。ストリーミング、画像・音声入力、OpenAI互換API、Prometheusメトリクス、Home Assistant連携
+- v0.9.5-beta.1（2026年4月30日）：ネイティブのツール呼び出しと複数のモデル配信元に対応
+- v0.9.6-beta.1（2026年6月6日）：投機的デコード、NPU/TPU対応、実験的なAnthropic Messages API
+- v0.9.7-beta.1（2026年9月22日）：リリースノートによると、フローティング式サーバーモニター、IP許可・拒否リスト、ネイティブJSON Schema出力、思考予算を追加
+- 最新リリース後もコード変更は続いており、確認できた最後のコミットは2026年12月14日です。ソースコードにしかない機能は公開済みAPKには含まれません。
+- **プロジェクトは7つのモデルを掲載し、多くの端末にはGemma 4 E2Bを勧めています。** サイズと最小RAMはプロジェクトの公表値で、PromptQuorumの測定値ではありません。
+- Gemma 4とGemma 3nは画像と音声の入力に対応します。Gemma 3 1B、Qwen 2.5、DeepSeek-R1はテキストのみです。手持ちの`.litertlm`ファイルも取り込めます。
+- **サーバーは標準でポート8000を使い、OpenAI APIの形式に加えてAnthropic Messagesにも対応します。** クライアントの接続先は`http://PHONE_IP:8000/v1`です。
+- `/v1/audio/transcriptions`
+- OlliteRTには、サーバーを監視・操作するHome Assistant用REST APIがあります。モデルを会話エージェントとして使うには、READMEによるとExtended OpenAI ConversationやLocal OpenAI LLMなどのカスタム統合も必要です。リクエストはクラウドAI事業者ではなく、ネットワーク内のスマートフォンに送られます。
+- 本レビューの確認ではGoogle PlayやF-Droidの掲載も、専用の公式サイトも見つかりませんでした。APKはGitHubリリースから入手します。Androidの設定で提供元不明アプリを許可し、公開されているSHA256SUMSとファイルを照合してください。
+- **APKを入れ、モデルを1つ取得し、Start Serverをタップすれば設定完了です。**
+- GitHubのリリースページから取得し、Androidの設定でインストールを許可します。
+- RAM 8GBならGemma 4 E2Bから、6GBなら小型のテキストモデルを選びます。
+- 取得したモデルのカードでStart Serverをタップし、Status画面のアドレスを控えます。
+- Open WebUI、Python、curlのベースURLに`http://PHONE_IP:8000/v1`を指定します。
+- **プロンプトは端末上のモデルが処理します。プロジェクトのプライバシーポリシーによると、解析、テレメトリ、アカウント機能はありません。**
+- ただしモデルの検索と取得、アプリ更新の確認、モデル一覧の更新では通信します。
+- Bearerトークン認証は任意で初期状態はオフのため、保護していないサーバーは同じネットワークの誰でも呼び出せます。
+- 待ち受けを特定のアドレスや端末内だけに限定でき、IPアドレスでクライアントを許可・拒否できます。
+- HTTPSはないため、トークンとプロンプトは暗号化されずにネットワークを流れます。
+- 常時稼働させる場合、プロジェクトは充電したまま涼しく硬い面に置き、発熱やバッテリーの膨張を確認するよう勧めています。
+- Android専用、arm64-v8a。リリースv0.9.7-beta.1はAndroid 12以上が必要です。現在のソースコードにはAndroid 10と11の実験的対応がありますが、まだリリースされていません。iOS、デスクトップ、Web版はありません。
+- プレリリース段階の新しいプロジェクトでも構わず、使う前にGitHubを確認できる
+- 成熟した1.0版が必要：OlliteRTのリリースは今のところすべてプレリリース扱いです
+- 成熟した1.0版ではない：v0.9.7-beta.1もプレリリース扱いです
+- 最新のv0.9.7-beta.1（2026年9月22日）はプレリリース扱いです。頼る前に自分の端末で安定性を確かめてください。
+- まだです。2026年9月22日のv0.9.7-beta.1を含め、全リリースがプレリリース扱いです。開発は活発で、2026年12月14日にもコードが更新されています。
+- 自宅ネットワークの外からOlliteRTに接続できますか？
+- サーバーは暗号化なしのHTTPのみのため、プロジェクトはポート開放ではなくTailscaleやWireGuardなどのVPNを勧めています。
+- 本家リポジトリ：README、ライセンス、ドキュメント、プライバシーポリシー。
+- リリース履歴とAPKダウンロード。最新はv0.9.7-beta.1。
+- OlliteRT评测：安卓手机上的本地大模型服务器
+- OlliteRT是基于谷歌LiteRT-LM的开源安卓大模型服务器。本文介绍支持的模型、内存要求、API接口、APK安装方法、安全设置与局限。
+- 最新版本需要arm64-v8a设备、Android 12及以上和至少6 GB内存（建议8 GB以上）
+- OlliteRT是开发者NightMean推出的免费开源（Apache-2.0）安卓应用，借助谷歌LiteRT-LM运行时，把手机变成兼容OpenAI的本地大模型推理服务器。
+- GitHub星标${st.zh('ollitert')}；最新版本v0.9.7-beta.1（2026年9月22日，标记为预发布），代码最后更新于2026年12月14日。项目很活跃，但尚未到1.0
+- 推理引擎：谷歌的端侧运行时[LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM)；README称OlliteRT基于[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)构建
+- 规模：GitHub星标${st.zh('ollitert')}
+- OlliteRT是一个年轻的项目：仓库创建于2026年4月，包括v0.9.7-beta.1在内的所有版本都标记为预发布。在依赖它之前请查看[发布页面](https://github.com/NightMean/OlliteRT/releases)。
+- **OlliteRT的GitHub仓库创建于2026年4月6日**，此后发布了四个带标签的版本，全部标记为预发布。
+- v0.9.0-beta.1（2026年4月24日）：首个公开测试版，支持流式输出、图像和音频输入、兼容OpenAI的API、Prometheus指标和Home Assistant集成
+- v0.9.5-beta.1（2026年4月30日）：原生工具调用和多个模型来源
+- v0.9.6-beta.1（2026年6月6日）：推测解码、NPU/TPU支持和实验性的Anthropic Messages API
+- v0.9.7-beta.1（2026年9月22日）：发布说明称新增悬浮服务器监视器、IP允许和屏蔽列表、原生JSON Schema输出和思考预算
+- 最新版本发布后代码仍在更新，查到的最后一次提交是2026年12月14日。只存在于源代码中的功能不包含在已发布的APK里。
+- **项目列出了七个模型，建议大多数手机使用Gemma 4 E2B。** 下表的大小和最低内存是项目公布的数字，并非PromptQuorum实测。
+- Gemma 4和Gemma 3n支持图像和音频输入。Gemma 3 1B、Qwen 2.5和DeepSeek-R1仅支持文本。也可以导入自己的`.litertlm`文件。
+- **服务器默认监听8000端口，采用OpenAI API格式，另有Anthropic Messages接口。** 客户端指向`http://PHONE_IP:8000/v1`即可。
+- `/v1/audio/transcriptions`
+- OlliteRT提供Home Assistant REST API，用于监控和控制服务器。README说明，若要把模型用作对话代理，还需要Extended OpenAI Conversation或Local OpenAI LLM等自定义集成。请求发给你网络中的手机，而不是云端AI服务商。
+- 本评测未发现Google Play或F-Droid上架记录，也没有独立的项目官网；APK来自GitHub发布页。请在安卓设置中允许安装未知来源应用，并用公布的SHA256SUMS核对文件。
+- **安装APK、下载一个模型、点按Start Server即可完成设置。**
+- 从GitHub发布页下载，并在安卓设置中允许安装。
+- 手机有8 GB内存就先用Gemma 4 E2B；只有6 GB则选小型文本模型。
+- 在已下载模型的卡片上点按Start Server，记下Status界面显示的地址。
+- 在Open WebUI、Python或curl中把基础URL设为`http://PHONE_IP:8000/v1`。
+- **提示词由手机上的模型处理；项目隐私政策称该应用没有分析统计、遥测或账户功能。**
+- 应用仍会联网浏览和下载模型、检查应用更新以及刷新模型列表。
+- Bearer令牌认证为可选项且默认关闭，因此同一网络中的任何人都能调用未保护的服务器。
+- 可以把监听限制到某个地址或手机本身，也能按IP地址允许或屏蔽客户端。
+- 没有HTTPS：令牌和提示词在你的网络中以明文传输。
+- 长时间运行时，项目建议让手机保持充电、放在阴凉坚硬的表面上，并留意发热或电池鼓包。
+- 仅限安卓，arm64-v8a。v0.9.7-beta.1需要Android 12及以上；当前源代码加入了对Android 10和11的实验性支持，但尚未发布。没有iOS、桌面或网页版。
+- 能接受一个处于预发布阶段的年轻项目，并在使用前查看GitHub
+- 需要成熟的1.0版本：OlliteRT目前所有版本都标记为预发布
+- 不是成熟的1.0版本：v0.9.7-beta.1仍标记为预发布
+- 最新版本v0.9.7-beta.1（2026年9月22日）标记为预发布。依赖它之前请在自己的手机上验证稳定性。
+- 还不算。包括2026年9月22日的v0.9.7-beta.1在内，所有版本都标记为预发布。开发很活跃，2026年12月14日仍有代码更新。
+- 服务器只使用未加密的HTTP，项目建议使用Tailscale或WireGuard等VPN，而不是端口转发。
+- 版本历史与APK下载，最新版本v0.9.7-beta.1。
+- Análisis de OlliteRT: servidor LLM local en Android
+- OlliteRT: el servidor LLM de código abierto para Android sobre LiteRT-LM de Google. Modelos, RAM, endpoints de API, instalación APK, seguridad y límites.
+- La última versión requiere Android 12+ en un dispositivo arm64-v8a y al menos 6 GB de RAM (se recomiendan 8 GB+)
+- Modelos compatibles y RAM necesaria
+- OlliteRT es una app de Android gratuita y de código abierto (Apache-2.0) del desarrollador NightMean que convierte un teléfono en un servidor local de inferencia LLM compatible con OpenAI mediante el runtime LiteRT-LM de Google.
+- ${st.es('ollitert')} estrellas en GitHub; última versión v0.9.7-beta.1 (22 de septiembre de 2026, marcada como preliminar) y última actualización del código el 14 de diciembre de 2026: el proyecto está activo, pero aún no llega a la 1.0
+- Motor de inferencia: el runtime en el dispositivo [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) de Google; el README señala que OlliteRT se construyó a partir de [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+- Alcance: ${st.es('ollitert')} estrellas en GitHub
+- OlliteRT es un proyecto joven: su repositorio es de abril de 2026 y todas las versiones publicadas, incluida la v0.9.7-beta.1, están marcadas como preliminares. Consulta la [página de versiones](https://github.com/NightMean/OlliteRT/releases) antes de depender de él.
+- **El repositorio de OlliteRT en GitHub se creó el 6 de abril de 2026** y desde entonces ha publicado cuatro versiones etiquetadas, todas marcadas como preliminares.
+- 6 de abril de 2026: creación del repositorio
+- v0.9.0-beta.1 (24 de abril de 2026): primera beta pública con streaming, entrada de imagen y audio, API compatible con OpenAI, métricas Prometheus e integración con Home Assistant
+- v0.9.5-beta.1 (30 de abril de 2026): llamadas a herramientas nativas y varias fuentes de modelos
+- v0.9.6-beta.1 (6 de junio de 2026): decodificación especulativa, soporte NPU/TPU y una API Anthropic Messages experimental
+- v0.9.7-beta.1 (22 de septiembre de 2026): monitor flotante del servidor, listas de IP permitidas y bloqueadas, salida JSON Schema nativa y presupuestos de razonamiento, según las notas de la versión
+- El código siguió cambiando después de la última versión; el último commit visto es del 14 de diciembre de 2026. Las funciones que solo están en el código fuente no están en el APK publicado.
+- ¿Qué modelos funcionan en OlliteRT?
+- **El proyecto enumera siete modelos y recomienda Gemma 4 E2B para la mayoría de teléfonos.** Los tamaños y la RAM mínima son cifras del proyecto, no mediciones de PromptQuorum.
+- RAM mínima del dispositivo
+- RAM mínima del dispositivo
+- RAM mínima del dispositivo
+- RAM mínima del dispositivo
+- RAM mínima del dispositivo
+- RAM mínima del dispositivo
+- RAM mínima del dispositivo
+- RAM mínima del dispositivo
+- Gemma 4 y Gemma 3n admiten imagen y audio. Gemma 3 1B, Qwen 2.5 y DeepSeek-R1 solo procesan texto. También puedes importar tus propios archivos `.litertlm`.
+- ¿Qué endpoints ofrece OlliteRT?
+- **El servidor escucha por defecto en el puerto 8000 y sigue el formato de la API de OpenAI, con además un endpoint de Anthropic Messages.** Apunta el cliente a `http://PHONE_IP:8000/v1`.
+- Chat completions, con o sin streaming
+- API Messages de Anthropic
+- `/v1/audio/transcriptions`
+- Estado y métricas Prometheus
+- Leer o cambiar los ajustes del servidor
+- OlliteRT ofrece una API REST para Home Assistant con la que se supervisa y controla el servidor. Para usar el modelo como agente de conversación, el README indica que también hace falta una integración personalizada como Extended OpenAI Conversation o Local OpenAI LLM. Las peticiones van al teléfono
+- Este análisis no encontró ficha en Google Play ni F-Droid, ni un sitio web propio del proyecto; el APK se descarga de las versiones de GitHub. Permite instalar desde orígenes desconocidos en los ajustes de Android y compara el archivo con los SHA256SUMS publicados.
+- Configura OlliteRT en cuatro pasos
+- **La configuración consiste en instalar el APK, descargar un modelo y tocar Start Server.**
+- Descárgalo desde la página de versiones de GitHub y permite la instalación en los ajustes de Android.
+- Empieza por Gemma 4 E2B si el teléfono tiene 8 GB de RAM; con 6 GB, elige un modelo de texto pequeño.
+- Toca Start Server en la tarjeta del modelo descargado y anota la dirección de la pantalla Status.
+- Introduce `http://PHONE_IP:8000/v1` como URL base en Open WebUI, Python o curl.
+- ¿Es OlliteRT privado y seguro?
+- **Los prompts los procesa el modelo en el teléfono; según la política de privacidad del proyecto, la app no tiene analítica, telemetría ni cuentas.**
+- La app sí se conecta para explorar y descargar modelos, buscar actualizaciones y refrescar las listas de modelos.
+- La autenticación con token bearer es opcional y viene desactivada, así que cualquiera en la misma red puede usar un servidor sin proteger.
+- Se puede limitar la escucha a una dirección o al propio teléfono, y permitir o bloquear clientes por dirección IP.
+- No hay HTTPS: los tokens y los prompts viajan sin cifrar por tu red.
+- Para uso continuo, el proyecto aconseja dejar el teléfono enchufado, sobre una superficie dura y fresca, y vigilar el calor o el hinchado de la batería.
+- Solo Android, arm64-v8a. La versión v0.9.7-beta.1 requiere Android 12+; el código fuente actual añade soporte experimental para Android 10 y 11 que todavía no está en ninguna versión publicada. Sin versión para iOS, escritorio o web.
+- Aceptas un proyecto joven en fase preliminar y revisas GitHub antes de depender de él
+- Necesitas una versión 1.0 madura: todas las versiones de OlliteRT siguen marcadas como preliminares
+- No es una versión 1.0 madura: la v0.9.7-beta.1 sigue marcada como preliminar
+- Su última versión, la v0.9.7-beta.1 del 22 de septiembre de 2026, está marcada como preliminar. Comprueba la estabilidad en tu propio teléfono antes de confiar en ella.
+- Todavía no. Todas las versiones están marcadas como preliminares, incluida la v0.9.7-beta.1 del 22 de septiembre de 2026. El desarrollo sigue activo, con cambios de código hasta el 14 de diciembre de 2026.
+- ¿Puedo acceder a OlliteRT fuera de mi red doméstica?
+- El proyecto recomienda una VPN como Tailscale o WireGuard en lugar de abrir puertos, porque el servidor solo habla HTTP sin cifrar.
+- El repositorio de referencia: README, licencia, documentación y política de privacidad.
+- Historial de versiones y descargas APK; la última es v0.9.7-beta.1.
+- Análise do OlliteRT: servidor LLM local no Android
+- OlliteRT: o servidor LLM de código aberto para Android com o LiteRT-LM do Google. Modelos, RAM, endpoints da API, instalação do APK, segurança e limites.
+- A versão mais recente exige Android 12+ em um aparelho arm64-v8a e pelo menos 6 GB de RAM (8 GB+ recomendados)
+- Modelos compatíveis e RAM necessária
+- O OlliteRT é um app Android gratuito e de código aberto (Apache-2.0) do desenvolvedor NightMean que transforma um celular em um servidor local de inferência de LLM compatível com OpenAI usando o runtime LiteRT-LM do Google.
+- ${st.pt('ollitert')} estrelas no GitHub; versão mais recente v0.9.7-beta.1 (22 de setembro de 2026, marcada como pré-lançamento) e última atualização do código em 14 de dezembro de 2026: o projeto está ativo, mas ainda não chegou à 1.0
+- Mecanismo de inferência: o runtime no aparelho [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) do Google; o README informa que o OlliteRT foi construído a partir do [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+- Alcance: ${st.pt('ollitert')} estrelas no GitHub
+- O OlliteRT é um projeto jovem: o repositório é de abril de 2026 e todas as versões publicadas, incluindo a v0.9.7-beta.1, estão marcadas como pré-lançamento. Consulte a [página de versões](https://github.com/NightMean/OlliteRT/releases) antes de depender dele.
+- **O repositório do OlliteRT no GitHub foi criado em 6 de abril de 2026** e desde então publicou quatro versões marcadas com tag, todas como pré-lançamento.
+- v0.9.0-beta.1 (24 de abril de 2026): primeira beta pública com streaming, entrada de imagem e áudio, API compatível com OpenAI, métricas Prometheus e integração com Home Assistant
+- v0.9.5-beta.1 (30 de abril de 2026): chamada de ferramentas nativa e várias fontes de modelos
+- v0.9.6-beta.1 (6 de junho de 2026): decodificação especulativa, suporte a NPU/TPU e uma API Anthropic Messages experimental
+- v0.9.7-beta.1 (22 de setembro de 2026): monitor flutuante do servidor, listas de IPs permitidos e bloqueados, saída JSON Schema nativa e orçamentos de raciocínio, segundo as notas da versão
+- O código continuou mudando depois da última versão; o último commit visto é de 14 de dezembro de 2026. Recursos que existem só no código-fonte não estão no APK publicado.
+- Quais modelos rodam no OlliteRT?
+- **O projeto lista sete modelos e recomenda o Gemma 4 E2B para a maioria dos celulares.** Tamanhos e RAM mínima são números do projeto, não medições do PromptQuorum.
+- Gemma 4 e Gemma 3n aceitam imagem e áudio. Gemma 3 1B, Qwen 2.5 e DeepSeek-R1 processam apenas texto. Também dá para importar seus próprios arquivos `.litertlm`.
+- Quais endpoints o OlliteRT oferece?
+- **O servidor escuta por padrão na porta 8000 e segue o formato da API da OpenAI, com um endpoint Anthropic Messages além disso.** Aponte o cliente para `http://PHONE_IP:8000/v1`.
+- Chat completions, com ou sem streaming
+- API Messages da Anthropic
+- `/v1/audio/transcriptions`
+- Verificação de status e métricas Prometheus
+- Ler ou alterar as configurações do servidor
+- O OlliteRT oferece uma API REST para o Home Assistant que monitora e controla o servidor. Para usar o modelo como agente de conversa, o README informa que também é preciso uma integração personalizada, como Extended OpenAI Conversation ou Local OpenAI LLM. As requisições vão para o celular na sua re
+- Esta análise não encontrou página no Google Play nem no F-Droid, nem um site próprio do projeto; o APK vem das versões no GitHub. Permita a instalação de fontes desconhecidas nas configurações do Android e compare o arquivo com os SHA256SUMS publicados.
+- Configure o OlliteRT em quatro passos
+- **A configuração consiste em instalar o APK, baixar um modelo e tocar em Start Server.**
+- Baixe na página de versões do GitHub e permita a instalação nas configurações do Android.
+- Comece pelo Gemma 4 E2B se o celular tiver 8 GB de RAM; com 6 GB, escolha um modelo de texto pequeno.
+- Toque em Start Server no cartão do modelo baixado e anote o endereço da tela Status.
+- Informe `http://PHONE_IP:8000/v1` como URL base no Open WebUI, Python ou curl.
+- O OlliteRT é privado e seguro?
+- **Os prompts são processados pelo modelo no celular; a política de privacidade do projeto informa que o app não tem análise de uso, telemetria nem contas.**
+- O app ainda se conecta para navegar e baixar modelos, procurar atualizações e renovar as listas de modelos.
+- A autenticação por token bearer é opcional e vem desligada, então qualquer pessoa na mesma rede pode usar um servidor desprotegido.
+- Dá para limitar a escuta a um endereço ou ao próprio celular e permitir ou bloquear clientes por endereço IP.
+- Não há HTTPS: tokens e prompts trafegam sem criptografia na sua rede.
+- Em uso contínuo, o projeto aconselha manter o celular na tomada, sobre uma superfície dura e fresca, e observar aquecimento ou estufamento da bateria.
+- Somente Android, arm64-v8a. A versão v0.9.7-beta.1 exige Android 12+; o código-fonte atual adiciona suporte experimental ao Android 10 e 11 que ainda não está em nenhuma versão publicada. Sem versão para iOS, desktop ou web.
+- Aceita um projeto jovem em pré-lançamento e confere o GitHub antes de depender dele
+- Precisa de uma versão 1.0 madura: todas as versões do OlliteRT continuam marcadas como pré-lançamento
+- Não é uma versão 1.0 madura: a v0.9.7-beta.1 ainda está marcada como pré-lançamento
+- A versão mais recente, v0.9.7-beta.1, de 22 de setembro de 2026, está marcada como pré-lançamento. Verifique a estabilidade no seu próprio celular antes de confiar nela.
+- Ainda não. Todas as versões estão marcadas como pré-lançamento, incluindo a v0.9.7-beta.1 de 22 de setembro de 2026. O desenvolvimento segue ativo, com mudanças no código até 14 de dezembro de 2026.
+- Posso acessar o OlliteRT fora da minha rede doméstica?
+- O projeto recomenda uma VPN como Tailscale ou WireGuard em vez de redirecionar portas, porque o servidor só fala HTTP sem criptografia.
+- O repositório oficial: README, licença, documentação e política de privacidade.
+- Histórico de versões e downloads do APK; a mais recente é a v0.9.7-beta.1.
+- مراجعة OlliteRT: خادم LLM محلي على هاتف أندرويد
+- OlliteRT خادم LLM مفتوح المصدر لأندرويد يعتمد على LiteRT-LM من Google: النماذج، الذاكرة المطلوبة، واجهات API، تثبيت APK، الأمان والقيود.
+- يتطلب أحدث إصدار Android 12 أو أحدث على جهاز arm64-v8a وذاكرة 6 GB على الأقل (يوصى بـ 8 GB أو أكثر)
+- النماذج المدعومة والذاكرة المطلوبة
+- OlliteRT تطبيق أندرويد مجاني مفتوح المصدر (Apache-2.0) من المطور NightMean، يحوّل الهاتف إلى خادم استدلال محلي متوافق مع OpenAI باستخدام بيئة تشغيل LiteRT-LM من Google.
+- ${st.ar('ollitert')} نجمة على GitHub؛ أحدث إصدار v0.9.7-beta.1 (22 سبتمبر 2026، مصنف كإصدار تمهيدي) وآخر تحديث للشفرة في 14 ديسمبر 2026: المشروع نشط لكنه لم يبلغ 1.0 بعد
+- محرك الاستدلال: بيئة التشغيل [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) من Google على الجهاز؛ ويذكر ملف README أن OlliteRT مبني على [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+- الانتشار: ${st.ar('ollitert')} نجمة على GitHub
+- OlliteRT مشروع حديث: أُنشئ مستودعه في أبريل 2026، وكل إصداراته حتى الآن، ومنها v0.9.7-beta.1، مصنفة كإصدارات تمهيدية. راجع [صفحة الإصدارات](https://github.com/NightMean/OlliteRT/releases) قبل الاعتماد عليه.
+- **أُنشئ مستودع OlliteRT على GitHub في 6 أبريل 2026**، ونشر منذ ذلك الحين أربعة إصدارات موسومة، كلها تمهيدية.
+- v0.9.0-beta.1 (24 أبريل 2026): أول نسخة تجريبية عامة مع البث وإدخال الصور والصوت وواجهة متوافقة مع OpenAI ومقاييس Prometheus وتكامل Home Assistant
+- v0.9.5-beta.1 (30 أبريل 2026): استدعاء أدوات أصلي ودعم عدة مصادر للنماذج
+- v0.9.6-beta.1 (6 يونيو 2026): فك ترميز تخميني ودعم NPU/TPU وواجهة Anthropic Messages تجريبية
+- v0.9.7-beta.1 (22 سبتمبر 2026): مراقب عائم للخادم وقوائم السماح والحظر لعناوين IP ومخرجات JSON Schema أصلية وميزانيات للتفكير، بحسب ملاحظات الإصدار
+- استمر تعديل الشفرة بعد أحدث إصدار، وآخر commit رُصد كان في 14 ديسمبر 2026. الميزات الموجودة في الشفرة المصدرية فقط ليست ضمن ملف APK المنشور.
+- ما النماذج التي تعمل على OlliteRT؟
+- **يسرد المشروع سبعة نماذج ويوصي بـ Gemma 4 E2B لمعظم الهواتف.** الأحجام والحد الأدنى للذاكرة أرقام يعلنها المشروع وليست قياسات من PromptQuorum.
+- يقبل Gemma 4 وGemma 3n الصور والصوت. أما Gemma 3 1B وQwen 2.5 وDeepSeek-R1 فتعالج النص فقط. ويمكنك استيراد ملفات `.litertlm` خاصة بك.
+- ما واجهات API التي يقدمها OlliteRT؟
+- **يستمع الخادم افتراضياً على المنفذ 8000 ويتبع صيغة OpenAI API، إضافة إلى واجهة Anthropic Messages.** وجّه العميل إلى `http://PHONE_IP:8000/v1`.
+- إكمال المحادثة، مع البث أو دونه
+- `/v1/audio/transcriptions`
+- فحص الحالة ومقاييس Prometheus
+- قراءة إعدادات الخادم أو تغييرها
+- يوفر OlliteRT واجهة REST خاصة بـ Home Assistant لمراقبة الخادم والتحكم فيه. ولاستخدام النموذج وكيلاً للمحادثة، يذكر ملف README أنك تحتاج أيضاً إلى تكامل مخصص مثل Extended OpenAI Conversation أو Local OpenAI LLM. عندئذ تذهب الطلبات إلى الهاتف على شبكتك لا إلى مزود ذكاء اصطناعي سحابي.
+- لم تعثر هذه المراجعة على التطبيق في Google Play أو F-Droid، ولا على موقع مستقل للمشروع؛ ملف APK متاح ضمن إصدارات GitHub. اسمح بالتثبيت من مصادر غير معروفة في إعدادات أندرويد وقارن الملف بقيم SHA256SUMS المنشورة.
+- إعداد OlliteRT في أربع خطوات
+- **يقتصر الإعداد على تثبيت APK وتنزيل نموذج واحد والنقر على Start Server.**
+- نزّله من صفحة إصدارات GitHub واسمح بالتثبيت في إعدادات أندرويد.
+- ابدأ بـ Gemma 4 E2B إذا كانت ذاكرة الهاتف 8 GB، ومع 6 GB اختر نموذجاً نصياً صغيراً.
+- انقر على Start Server في بطاقة النموذج وسجّل العنوان الظاهر في شاشة Status.
+- أدخل `http://PHONE_IP:8000/v1` عنواناً أساسياً في Open WebUI أو Python أو curl.
+- **يعالج النموذج على الهاتف الأوامر النصية؛ وتقول سياسة خصوصية المشروع إن التطبيق بلا تحليلات أو قياس عن بعد أو حسابات.**
+- ومع ذلك يتصل التطبيق بالإنترنت لتصفح النماذج وتنزيلها والتحقق من التحديثات وتحديث قوائم النماذج.
+- المصادقة برمز bearer اختيارية ومعطلة افتراضياً، لذا يستطيع أي شخص على الشبكة نفسها استخدام خادم غير محمي.
+- يمكن حصر الاستماع في عنوان واحد أو في الهاتف نفسه، والسماح للعملاء أو حظرهم حسب عنوان IP.
+- لا يوجد HTTPS: تنتقل الرموز والأوامر النصية على شبكتك دون تشفير.
+- للتشغيل المستمر ينصح المشروع بإبقاء الهاتف موصولاً بالشاحن على سطح صلب بارد ومراقبة الحرارة أو انتفاخ البطارية.
+- أندرويد فقط، arm64-v8a. يتطلب الإصدار v0.9.7-beta.1 نظام Android 12 أو أحدث؛ وتضيف الشفرة المصدرية الحالية دعماً تجريبياً لـ Android 10 و11 لم يصدر بعد. لا توجد نسخة لـ iOS أو سطح المكتب أو الويب.
+- تقبل مشروعاً حديثاً في مرحلة تمهيدية وتراجع GitHub قبل الاعتماد عليه
+- تحتاج إلى إصدار 1.0 ناضج: كل إصدارات OlliteRT حتى الآن تمهيدية
+- ليس إصدار 1.0 ناضجاً: ما زال v0.9.7-beta.1 مصنفاً كإصدار تمهيدي
+- أحدث إصدار v0.9.7-beta.1 بتاريخ 22 سبتمبر 2026 مصنف كإصدار تمهيدي. تحقق من استقراره على هاتفك قبل الاعتماد عليه.
+- ليس بعد. كل الإصدارات تمهيدية، ومنها v0.9.7-beta.1 بتاريخ 22 سبتمبر 2026. التطوير نشط، مع تحديثات للشفرة حتى 14 ديسمبر 2026.
+- هل يمكنني الوصول إلى OlliteRT من خارج شبكتي المنزلية؟
+- يوصي المشروع بشبكة VPN مثل Tailscale أو WireGuard بدلاً من إعادة توجيه المنافذ، لأن الخادم يعمل عبر HTTP غير المشفر فقط.
+- المستودع المرجعي: README والترخيص والوثائق وسياسة الخصوصية.
+- سجل الإصدارات وتنزيلات APK، وأحدثها v0.9.7-beta.1.
+- OlliteRT 리뷰: 안드로이드용 로컬 LLM 서버
+- OlliteRT는 Google LiteRT-LM 기반의 오픈소스 안드로이드 LLM 서버입니다. 지원 모델, 필요 RAM, API, APK 설치, 보안과 한계를 정리했습니다.
+- 최신 릴리스는 arm64-v8a 기기의 Android 12 이상과 RAM 6GB 이상이 필요합니다(8GB 이상 권장)
+- OlliteRT는 개발자 NightMean이 만든 무료 오픈소스(Apache-2.0) 안드로이드 앱으로, Google LiteRT-LM 런타임을 이용해 휴대폰을 OpenAI 호환 로컬 LLM 추론 서버로 바꿉니다.
+- GitHub 스타 ${st.ko('ollitert')}개. 최신 릴리스는 v0.9.7-beta.1(2026년 9월 22일, 프리릴리스)이며 마지막 코드 업데이트는 2026년 12월 14일입니다. 개발은 활발하지만 아직 1.0은 아닙니다
+- 추론 엔진: Google의 온디바이스 런타임 [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM). README에 따르면 OlliteRT는 [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)를 기반으로 만들어졌습니다
+- 규모: GitHub 스타 ${st.ko('ollitert')}개
+- OlliteRT는 신생 프로젝트입니다. 저장소는 2026년 4월에 만들어졌고 v0.9.7-beta.1을 포함한 모든 릴리스가 프리릴리스로 표시되어 있습니다. 의존하기 전에 [릴리스 페이지](https://github.com/NightMean/OlliteRT/releases)를 확인하세요.
+- **OlliteRT의 GitHub 저장소는 2026년 4월 6일에 생성되었으며**, 이후 태그 릴리스 네 개가 나왔고 모두 프리릴리스입니다.
+- v0.9.0-beta.1(2026년 4월 24일): 첫 공개 베타. 스트리밍, 이미지·음성 입력, OpenAI 호환 API, Prometheus 지표, Home Assistant 연동
+- v0.9.5-beta.1(2026년 4월 30일): 네이티브 도구 호출과 여러 모델 소스
+- v0.9.6-beta.1(2026년 6월 6일): 추측 디코딩, NPU/TPU 지원, 실험적 Anthropic Messages API
+- v0.9.7-beta.1(2026년 9월 22일): 릴리스 노트에 따르면 플로팅 서버 모니터, IP 허용·차단 목록, 네이티브 JSON Schema 출력, 사고 예산 추가
+- 최신 릴리스 이후에도 코드 변경이 이어졌으며, 확인한 마지막 커밋은 2026년 12월 14일입니다. 소스 코드에만 있는 기능은 배포된 APK에 없습니다.
+- **프로젝트는 일곱 개 모델을 안내하며 대부분의 휴대폰에는 Gemma 4 E2B를 권장합니다.** 아래 크기와 최소 RAM은 프로젝트 공개 수치이며 PromptQuorum 측정값이 아닙니다.
+- Gemma 4와 Gemma 3n은 이미지와 음성 입력을 받습니다. Gemma 3 1B, Qwen 2.5, DeepSeek-R1은 텍스트 전용입니다. 직접 가진 `.litertlm` 파일도 가져올 수 있습니다.
+- **서버는 기본적으로 8000번 포트를 사용하며 OpenAI API 형식을 따르고 Anthropic Messages도 지원합니다.** 클라이언트는 `http://PHONE_IP:8000/v1`로 연결합니다.
+- `/v1/audio/transcriptions`
+- OlliteRT는 서버를 모니터링하고 제어하는 Home Assistant용 REST API를 제공합니다. 모델을 대화 에이전트로 쓰려면 README에 따라 Extended OpenAI Conversation이나 Local OpenAI LLM 같은 커스텀 통합도 필요합니다. 요청은 클라우드 AI 업체가 아니라 네트워크 안의 휴대폰으로 갑니다.
+- 이 리뷰에서는 Google Play나 F-Droid 등록도, 별도의 프로젝트 웹사이트도 찾지 못했습니다. APK는 GitHub 릴리스에서 받습니다. 안드로이드 설정에서 출처를 알 수 없는 앱 설치를 허용하고, 공개된 SHA256SUMS와 파일을 대조하세요.
+- **APK 설치, 모델 하나 다운로드, Start Server 탭으로 설정이 끝납니다.**
+- GitHub 릴리스 페이지에서 내려받고 안드로이드 설정에서 설치를 허용합니다.
+- RAM이 8GB면 Gemma 4 E2B부터, 6GB면 작은 텍스트 모델을 고릅니다.
+- 내려받은 모델 카드에서 Start Server를 누르고 Status 화면의 주소를 확인합니다.
+- Open WebUI, Python, curl의 기본 URL에 `http://PHONE_IP:8000/v1`을 입력합니다.
+- **프롬프트는 휴대폰의 모델이 처리합니다. 프로젝트의 개인정보처리방침은 분석, 텔레메트리, 계정 기능이 없다고 밝힙니다.**
+- 다만 모델 탐색과 다운로드, 앱 업데이트 확인, 모델 목록 갱신 때는 인터넷에 접속합니다.
+- Bearer 토큰 인증은 선택 사항이며 기본값이 꺼짐이라, 보호하지 않은 서버는 같은 네트워크의 누구나 호출할 수 있습니다.
+- 수신 주소를 특정 주소나 휴대폰 자체로 제한하고, IP 주소별로 클라이언트를 허용하거나 차단할 수 있습니다.
+- HTTPS가 없어 토큰과 프롬프트가 네트워크에서 암호화 없이 전송됩니다.
+- 장시간 사용할 때 프로젝트는 충전기를 연결한 채 서늘하고 단단한 곳에 두고 발열이나 배터리 부풀음을 확인하라고 권합니다.
+- 안드로이드 전용, arm64-v8a. 릴리스 v0.9.7-beta.1은 Android 12 이상이 필요합니다. 현재 소스 코드에는 Android 10과 11 실험적 지원이 추가되었지만 아직 릴리스되지 않았습니다. iOS, 데스크톱, 웹 버전은 없습니다.
+- 프리릴리스 단계의 신생 프로젝트를 감수하고, 의존하기 전에 GitHub를 확인할 수 있다
+- 성숙한 1.0 버전이 필요하다: OlliteRT의 모든 릴리스는 아직 프리릴리스입니다
+- 성숙한 1.0 버전이 아닙니다: v0.9.7-beta.1도 프리릴리스로 표시되어 있습니다
+- 최신 릴리스 v0.9.7-beta.1(2026년 9월 22일)은 프리릴리스입니다. 의존하기 전에 본인 휴대폰에서 안정성을 확인하세요.
+- 아직 아닙니다. 2026년 9월 22일의 v0.9.7-beta.1을 포함한 모든 릴리스가 프리릴리스입니다. 개발은 활발하며 2026년 12월 14일까지 코드가 업데이트되었습니다.
+- 집 네트워크 밖에서 OlliteRT에 접속할 수 있나요?
+- 서버가 암호화되지 않은 HTTP만 지원하므로, 프로젝트는 포트 포워딩 대신 Tailscale이나 WireGuard 같은 VPN을 권장합니다.
+- 공식 저장소: README, 라이선스, 문서, 개인정보처리방침.
+- 릴리스 기록과 APK 다운로드, 최신 버전 v0.9.7-beta.1.
