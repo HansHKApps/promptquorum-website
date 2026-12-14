@@ -1220,7 +1220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Sidekickレビュー:無料のネイティブmacOSローカルAIチャットアプリ',
     seoTitle: 'Sidekickレビュー:Mac向けローカルAIアプリ',
     intro: `Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))は、無料・オープンソースのネイティブmacOSアプリで、ローカルLLMとチャットしながら自分のファイル・フォルダ・ウェブサイトから情報を取り込めます。他のソフトウェアは一切不要です。ローカル推論には[llama.cpp](https://github.com/ggml-org/llama.cpp)を採用し、Apple Silicon Mac専用に設計されており、GitHubスター数は${st_ja('sidekick', 'bare')}を超えています。このレビューでは、Sidekickが実際に何をするか、インストール方法、そしてどのような人に向いているかを解説します。`,
-    metaDescription: 'Sidekickは無料・オープンソースのMac向けローカルAIアプリ。ファイルやフォルダを使ってチャットできます。インストール方法、macOS要件、制限を解説。',
+    metaDescription: 'Sidekickは無料・オープンソースのMac向けローカルAIアプリ。ファイルやフォルダを使ってチャットできます。インストール方法、macOS要件、制限を解説します。',
     readTime: '10分で読める',
     heroImage: '/images/sidekick-review-hero-ja.webp',
     targetKeywords: [
@@ -1243,14 +1243,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'llama.cppによる内蔵ローカル推論、最新のGGUFモデルに対応',
           '自分のファイル・フォルダ・ウェブサイトを対象とした検索拡張生成(「Experts」)、インデックスはMac上で作成',
           'クラウドプロバイダー接続は任意:OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq、その他OpenAI互換API',
-          'macOS 15以降と8GB以上のRAMを備えたApple Silicon Macが必要',
+          'macOS 15以降と8GB以上のRAMを備えたApple Silicon Macが必要です',
         ],
         updatedDate: '2026-12',
       },
     },
     toc: [
       {
-        label: 'TL;DR',
+        label: '重要ポイント',
         anchor: 'tldr',
       },
       {
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       tldr: {
         id: 'tldr',
-        title: 'TL;DR — 2026年のSidekick',
+        title: '重要ポイント — 2026年のSidekick',
         isTldr: true,
         snippetBlocks: [
           {
@@ -1317,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '内蔵のllama.cppエンジンでローカルモデルを実行し、カスタマイズ可能な「Experts」を通じて自分のファイル・フォルダ・ウェブサイトに対する検索拡張生成が可能',
           'OpenAI互換のAPI接続を通じて、OpenAI、Anthropic、Google AI Studio、DeepSeek、Groqなどのクラウドプロバイダーに任意で接続可能',
           `GitHub APIによると、このレビュー時点でGitHubスター数は${st_ja('sidekick', 'bare')}超`,
-          '最新リリースは1.0.0-rc.18(2026年4月2日公開のプレリリース)。リポジトリの最後のコード変更は2026年5月24日で、2026年9月30日の更新はREADMEの修正のみ',
+          '最新リリースは1.0.0-rc.18(2026年4月2日公開のプレリリース)。リポジトリの最後のコード変更は2026年5月24日で、2026年9月30日の更新はREADMEの修正のみです',
         ],
         callouts: [
           {
@@ -1345,16 +1345,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sidekickは実際に何をするか?',
         content: '**Sidekickは自分のMac上でローカルLLMを実行し、その上に検索拡張生成、ツール利用、その他いくつかの機能を重ね、すべてを1つのネイティブアプリに組み込んでいます。**',
         items: [
-          '**ローカルファーストのチャット** — 内蔵のllama.cppエンジンでGGUFモデルを実行するため、ダウンロード済みモデルとのチャットはインターネット接続なしで使える',
-          '**「Experts」(検索拡張生成)** — ファイル、フォルダ、ウェブサイト、Apple Mailのメールを指定すると、検索して関連箇所をモデルに渡し、回答の下にクリックできる参照を表示する。リモートモデルを選んだ場合、その箇所は提供元に送られる',
-          '**リモートモデル** — 自分のAPIキーで任意のOpenAI互換エンドポイントを利用可能:OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq、Mistral、OpenRouterなど。ドキュメントはローカルのOllamaやLM Studioサーバーも挙げている',
+          '**ローカルファーストのチャット** — 内蔵のllama.cppエンジンでGGUFモデルを実行するため、ダウンロード済みモデルとのチャットはインターネット接続なしで使えます',
+          '**「Experts」(検索拡張生成)** — ファイル、フォルダ、ウェブサイト、Apple Mailのメールを指定すると、検索して関連箇所をモデルに渡し、回答の下にクリックできる参照を表示します。リモートモデルを選んだ場合、その箇所は提供元に送られます',
+          '**リモートモデル** — 自分のAPIキーで任意のOpenAI互換エンドポイントを利用できます:OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq、Mistral、OpenRouterなど。ドキュメントはローカルのOllamaやLM Studioサーバーも挙げています',
           '**関数呼び出し** — Sidekick自身のドキュメントでは、モデルが計算や動作を実行するために関数を呼び出す、逐次的なツール実行が説明されている',
           '**Deep Research** — Sidekick自身のプロジェクト説明によると、1つのクエリのために50〜80のウェブページにわたる情報を統合できる、複数ステップのリサーチエージェント',
           '**メモリー** — プロジェクト自身の機能一覧によると、別々の会話の間でもユーザーに関する情報を保持する',
           '**Canvasエディタ** — チャット形式でコードを受け取るだけでなく、ウェブサイトやコードを作成・選択的に編集できる内蔵エディタ',
-          '**画像生成** — 内蔵CoreMLモデルが画像の依頼を検出する。READMEによるとmacOS 15.2以降とApple Intelligenceが必要',
-          '**ウェブ検索** — 標準はDuckDuckGo、自分のキーがあればTavily。ウェブ検索を有効にすると入力内容が第三者に渡る可能性があるとドキュメントに記載されている',
-          '**追加ツール** — ドキュメントにはDetector、Diagrammer、Inline Writing Assistant、Slide Studioも掲載されている',
+          '**画像生成** — 内蔵CoreMLモデルが画像の依頼を検出します。READMEによるとmacOS 15.2以降とApple Intelligenceが必要です',
+          '**ウェブ検索** — 標準はDuckDuckGo、自分のキーがあればTavily。ウェブ検索を有効にすると入力内容が第三者に渡る可能性があるとドキュメントに記載されています',
+          '**追加ツール** — ドキュメントにはDetector、Diagrammer、Inline Writing Assistant、Slide Studioも掲載されています',
         ],
         note: 'このレビューは、Sidekickの具体的な性能に関する主張(リサーチ統合の質、関数呼び出しの信頼性など)を実機ベンチマークで独自に検証していません。これらはプロジェクト自身が公表している機能です。特定の主張を信頼する前に、[SidekickのGitHubリポジトリ](https://github.com/johnbean393/Sidekick)で最新の機能一覧を直接確認してください。',
       },
@@ -1365,11 +1365,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '接続なしでローカルモデルとチャットする',
-            content: 'Sidekickをインストールしてモデルをダウンロードし(設定画面がMacに合う標準モデルを選べる)、チャットを始める。ローカルモデルを使いウェブ検索をオフにすれば、入力は内蔵エンジンがMac上で処理するので、接続なしで作業できる。',
+            content: 'Sidekickをインストールしてモデルをダウンロードし(設定画面がMacに合う標準モデルを選べます)、チャットを始めます。ローカルモデルを使いウェブ検索をオフにすれば、入力は内蔵エンジンがMac上で処理するので、接続なしで作業できます。',
           },
           {
             title: 'ドキュメントフォルダに対する「Expert」を作成する',
-            content: 'PDFやメモのフォルダからExpertを作り、内容について質問する。Sidekickは関連箇所を取り出し、クリックして原文を開ける参照を表示する。ローカルモデルなら、その箇所はMac上で処理される。',
+            content: 'PDFやメモのフォルダからExpertを作り、内容について質問します。Sidekickは関連箇所を取り出し、クリックして原文を開ける参照を表示します。ローカルモデルなら、その箇所はMac上で処理されます。',
           },
           {
             title: '難しいタスク向けにクラウドAPIキーを追加する',
@@ -1428,11 +1428,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': '要件',
-            'Sidekickの記載内容': 'Apple Silicon Mac、RAM 8GB以上、macOS 15.0以降。画像生成にはmacOS 15.2とApple Intelligenceが必要。',
+            'Sidekickの記載内容': 'Apple Silicon Mac、RAM 8GB以上、macOS 15.0以降。画像生成にはmacOS 15.2とApple Intelligenceが必要です。',
           },
           {
             '項目': 'バージョンと更新',
-            'Sidekickの記載内容': '1.0.0-rc.18(プレリリース、2026年4月2日)。最後のコード変更は2026年5月24日、README修正は2026年9月30日。',
+            'Sidekickの記載内容': '1.0.0-rc.18(プレリリース、2026年4月2日)。最後のコード変更は2026年5月24日、README修正は2026年9月30日です。',
           },
         ],
         note: 'コンプライアンスや購入の判断でこの表を利用する前に、[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)で最新の要件とライセンスを直接確認してください。',
@@ -1486,7 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '誤解2:すべての機能にクラウド接続が必要だと思い込む',
-            content: 'チャットと「Experts」は内蔵のローカルエンジンで動作する。ウェブ検索、Deep Research、リモートモデルには接続が必要で、関係するサービスにデータが送られる。',
+            content: 'チャットと「Experts」は内蔵のローカルエンジンで動作します。ウェブ検索、Deep Research、リモートモデルには接続が必要で、関係するサービスにデータが送られます。',
           },
         ],
       },
@@ -1579,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://github.com/johnbean393/Sidekick/releases',
             title: 'SidekickのGitHubリリース',
-            description: 'リリース履歴。1.0.0-rc.18は.dmgファイルで配布。',
+            description: 'リリース履歴。1.0.0-rc.18は.dmgファイルで配布されています。',
           },
           {
             url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
@@ -3531,7 +3531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '아니요. 이 리뷰에서는 Intel Mac, Windows, Linux 빌드를 찾지 못했습니다 — Sidekick은 Apple Silicon(M 시리즈) Mac 전용으로 구축되었습니다.',
           },
           {
-            q: 'Sidekick은 오프라인에서 작동하나요?',
+            q: 'Sidekick은 오프라인에서 작동합니까?',
             a: '내려받은 로컬 모델을 쓰는 채팅과 파일 검색은 가능합니다. 웹 검색, Deep Research, 원격 모델, 모델 다운로드에는 인터넷이 필요합니다.',
           },
           {
@@ -3539,11 +3539,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '프로젝트 자체 문서에 따르면 Sidekick은 내장된 llama.cpp 엔진을 통해 Qwen 계열과 같은 최신 모델 계열을 포함한 GGUF 모델을 실행합니다. 현재 테스트된 모델 목록은 GitHub 저장소를 확인하십시오.',
           },
           {
-            q: 'Sidekick은 ChatGPT와 무엇이 다른가요?',
+            q: 'Sidekick은 ChatGPT와 무엇이 다릅니까?',
             a: 'ChatGPT는 호스팅 서비스이고, Sidekick은 내 컴퓨터에서 모델을 실행할 수 있는 Mac 앱입니다. 답변 품질은 Mac이 실행할 수 있는 모델에 달려 있으며, 본인의 API 키로 원격 모델을 추가할 수 있습니다.',
           },
           {
-            q: 'Sidekick은 중국어를 지원하나요?',
+            q: 'Sidekick은 중국어를 지원합니까?',
             a: '소스 코드에는 인터페이스 상당 부분의 중국어 간체(zh-Hans) 번역이 들어 있습니다. 답변 언어는 선택한 모델에 따라 다릅니다.',
           },
           {
