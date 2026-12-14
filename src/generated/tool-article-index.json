@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 202,
+    "totalCount": 203,
     "capped": true
   },
   "Atomic Chat": {
@@ -14952,6 +14952,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "mcp-vs-api-explained",
+        "title": "MCP vs. API Explained: How the Model Context Protocol Relates to Traditional APIs",
+        "url": "/local-llms/mcp-vs-api-explained",
+        "dateModified": "2026-12-14",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
@@ -15012,14 +15020,6 @@
         "slug": "big-agi-review",
         "title": "Big-AGI Review 2026: Self-Hosted Multi-Model Chat with Beam Compare",
         "url": "/local-llms/big-agi-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "framework-desktop-local-ai-workstation",
-        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/framework-desktop-local-ai-workstation",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
