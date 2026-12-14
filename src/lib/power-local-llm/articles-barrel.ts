@@ -71,6 +71,7 @@ import { article as a_chattermate_review } from './articles/chattermate-review'
 import { article as a_pocketbot_review } from './articles/pocketbot-review'
 import { article as a_chocky_review } from './articles/chocky-review'
 import { article as a_local_ai_huaxiaoman_review } from './articles/local-ai-huaxiaoman-review'
+import { article as a_locul_review } from './articles/locul-review'
 import { article as a_vanta_client_review } from './articles/vanta-client-review'
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
 import { article as a_phosphene_review } from './articles/phosphene-review'
@@ -889,6 +890,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'pocketbot-review':                              a_pocketbot_review,
   'chocky-review':                                 a_chocky_review,
   'local-ai-huaxiaoman-review': a_local_ai_huaxiaoman_review,
+  'locul-review': a_locul_review,
   'vanta-client-review':                           a_vanta_client_review,
   'diffusionbear-review':                          a_diffusionbear_review,
   'phosphene-review':                              a_phosphene_review,

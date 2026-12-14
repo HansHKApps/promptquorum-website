@@ -864,6 +864,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Chocky review (Mobile & Edge LLMs, offline assistant for iPhone, iPad and Mac with a model built in) — 2026-12-07
   'chocky-review',
   'local-ai-huaxiaoman-review',
+  // Locul review (Overview & Reference, scheduled AI bots with note memory, Mac and Windows) — 2026-12-14
+  'locul-review',
   // Vanta review (Mobile & Edge LLMs, iPhone/iPad client for own server, on-device models and own API keys) — 2026-12-12
   'vanta-client-review',
   // DiffusionBear review (Image & Video Generation, free MIT image studio for Apple silicon Macs on MLX) — 2026-12-07
