@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // llama.cpp-powered native macOS app — no fixed floor documented, requirement scales with the GGUF model the user loads, verified 2026-09-18
-  stars: 3312, // verified via GitHub API 2026-09-18
+  stars: 3327, // verified via GitHub API 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'docs'],
@@ -31,7 +31,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/johnbean393/Sidekick',
   },
   installEffort: 'installer', // see InstallEffortKey in ./types.ts
-  installEvidence: 'GitHub Releases 1.0.0-rc.18 (pre-release) ships Sidekick.1.0.0-rc.18.dmg. checked 2026-10-09',
+  installEvidence: 'GitHub Releases 1.0.0-rc.18 (pre-release) ships Sidekick.1.0.0-rc.18.dmg. checked 2026-12-14; setup guide requires macOS 15.0+',
   tagline: {
     en: 'Native macOS app to chat with a fully local LLM that can read your files, folders, and websites, powered by llama.cpp',
     de: 'Native macOS-App zum Chatten mit einem vollständig lokalen LLM, das Dateien, Ordner und Webseiten lesen kann — angetrieben von llama.cpp',
@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   reviewSlug: 'sidekick-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, citations: true, builtInEngine: true, customEndpoint: true, fileChat: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-09-30', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-09-30', // GitHub API: push 2026-09-30 (README cask-name fix, #96) is newer than release 1.0.0-rc.18 (2026-04-02); last code commit 2026-05-24. Read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/johnbean393/Sidekick',
 }

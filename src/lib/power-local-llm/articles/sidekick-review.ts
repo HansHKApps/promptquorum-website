@@ -1,30 +1,44 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { starsFor } from '@/lib/power-local-llm/app-facts'
+
+const st_en = starsFor('en')
+const st_de = starsFor('de')
+const st_fr = starsFor('fr')
+const st_ja = starsFor('ja')
+const st_zh = starsFor('zh')
+const st_es = starsFor('es')
+const st_pt = starsFor('pt')
+const st_ar = starsFor('ar')
+const st_ko = starsFor('ko')
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: 'Mac owners who want a free, native app for chatting with a local LLM over their own files, folders, and websites',
     primaryTerm: 'Sidekick',
     title: 'Sidekick Review: A Free, Native macOS Local AI Chat App',
-    seoTitle: 'Sidekick Review: Native macOS Local AI Chat App',
-    intro: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) is a free, open-source, native macOS application that chats with a local LLM and can pull in information from your own files, folders, and websites, with no other software required. It is built on [llama.cpp](https://github.com/ggml-org/llama.cpp) for local inference and is designed specifically for Apple Silicon Macs, with over 3,300 GitHub stars. This review covers what Sidekick actually does, how to install it, and who it fits.',
-    metaDescription: 'Sidekick is a free, open-source, native macOS app that chats with a local LLM over your files and folders. Here is how it installs, what it does, and who it fits.',
+    seoTitle: 'Sidekick Review: Local AI Assistant for Mac (macOS)',
+    intro: `Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) is a free, open-source, native macOS application that chats with a local LLM and can pull in information from your own files, folders, and websites, with no other software required. It is built on [llama.cpp](https://github.com/ggml-org/llama.cpp) for local inference and is designed specifically for Apple Silicon Macs, with over ${st_en('sidekick', 'bare')} GitHub stars. This review covers what Sidekick actually does, how to install it, and who it fits.`,
+    metaDescription: 'Sidekick is a free, open-source local AI assistant for Mac that chats over your files and folders. Install command, macOS requirements and limits.',
     readTime: '10 min read',
+    heroImage: '/images/sidekick-review-hero-en.webp',
     targetKeywords: [
       'Sidekick review',
       'Sidekick macOS AI app',
       'Sidekick vs Enchanted',
       'local LLM chat with files Mac',
       'native macOS local AI app',
+      'sidekick mac',
+      'local AI assistant macOS',
     ],
-    leadAnswerBlock: '**Sidekick is a free, open-source, native macOS app that lets you chat with a local LLM that can respond using information from your own files, folders, and websites, without installing any other software.** Created by developer John Bean (johnbean393) and released under the MIT license, Sidekick runs entirely on Apple Silicon Macs through a built-in [llama.cpp](https://github.com/ggml-org/llama.cpp) engine, and can also connect to cloud providers such as OpenAI, Anthropic, Google AI Studio, DeepSeek, and Groq through their APIs.',
+    leadAnswerBlock: '**Sidekick is a free, open-source, native macOS app that lets you chat with a local LLM that can respond using information from your own files, folders, and websites, without installing any other software.** Created by developer John Bean (johnbean393) and released under the MIT license, Sidekick runs local models on Apple Silicon Macs through a built-in [llama.cpp](https://github.com/ggml-org/llama.cpp) engine, and can also connect to cloud providers such as OpenAI, Anthropic, Google AI Studio, DeepSeek, and Groq through their APIs.',
     quickAnswerTop: {
       en: {
         question: 'What is Sidekick and how much does it cost?',
@@ -33,25 +47,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Free and open source (MIT license), no account or subscription required',
           'Native macOS app for Apple Silicon (M-series) Macs only — no Intel Mac, Windows, or Linux build',
           'Built-in local inference via llama.cpp, with support for modern GGUF models',
-          'Retrieval-augmented generation ("Experts") over your own files, folders, and websites, entirely on-device',
+          'Retrieval-augmented generation ("Experts") over your own files, folders, and websites, indexed on your Mac',
           'Optional cloud provider connections: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, and other OpenAI-compatible APIs',
-          'Over 3,300 GitHub stars as of this review (github.com/johnbean393/Sidekick, verified via GitHub API)',
+          'Needs an Apple Silicon Mac with macOS 15 or later and at least 8 GB of RAM',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: 'TL;DR', anchor: 'tldr' },
-      { label: 'What Is Sidekick?', anchor: 'what-is-sidekick' },
-      { label: 'What Does Sidekick Actually Do?', anchor: 'what-sidekick-does' },
-      { label: 'Usage Examples', anchor: 'usage-examples' },
-      { label: 'Download Sidekick', anchor: 'download-links' },
-      { label: 'Platform, Pricing, and Licensing', anchor: 'platform-and-licensing' },
-      { label: 'Who Should Use Sidekick?', anchor: 'who-should-use-sidekick' },
-      { label: 'What Sidekick Is Not Good For', anchor: 'not-good-for' },
-      { label: 'Common Mistakes When Evaluating Sidekick', anchor: 'common-mistakes' },
-      { label: 'Competitors and Alternatives', anchor: 'competitors' },
-      { label: 'FAQ', anchor: 'faq' },
+      {
+        label: 'TL;DR',
+        anchor: 'tldr',
+      },
+      {
+        label: 'What Is Sidekick?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'What Does Sidekick Actually Do?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: 'Usage Examples',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'Download Sidekick',
+        anchor: 'download-links',
+      },
+      {
+        label: 'Platform, Pricing, and Licensing',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'Who Should Use Sidekick?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'What Sidekick Is Not Good For',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'Common Mistakes When Evaluating Sidekick',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: 'Competitors and Alternatives',
+        anchor: 'competitors',
+      },
+      {
+        label: 'FAQ',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -59,8 +106,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR — Sidekick in 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekick is a free, open-source (MIT), native macOS app for Apple Silicon Macs that chats with a local LLM through a built-in llama.cpp engine and can answer questions using your own files, folders, and websites, with over 3,300 GitHub stars.' },
-          { type: 'plain-terms', text: 'Sidekick is a Mac app you download, install, and run without a terminal or Python setup. It downloads an AI model to your own computer and lets you point it at specific folders, files, or web pages so it can answer questions about them — no cloud account or subscription needed, though you can optionally add a cloud API key later.' },
+          {
+            type: 'one-sentence',
+            text: `Sidekick is a free, open-source (MIT), native macOS app for Apple Silicon Macs that chats with a local LLM through a built-in llama.cpp engine and can answer questions using your own files, folders, and websites, with over ${st_en('sidekick', 'bare')} GitHub stars.`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekick is a Mac app you download, install, and run without a terminal or Python setup. It downloads an AI model to your own computer and lets you point it at specific folders, files, or web pages so it can answer questions about them — no cloud account or subscription needed, though you can optionally add a cloud API key later.',
+          },
         ],
         items: [
           'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) is a free, open-source, native macOS app — not a cross-platform Electron app',
@@ -69,10 +122,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Requires an Apple Silicon (M-series) Mac — this review found no Intel Mac, Windows, or Linux build',
           'Runs local models through a built-in llama.cpp engine, with retrieval-augmented generation over your own files, folders, and websites via customizable "Experts"',
           'Can optionally connect to cloud providers — OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq — through OpenAI-compatible API connections',
-          'Over 3,300 GitHub stars as of this review, per GitHub API',
+          `Over ${st_en('sidekick', 'bare')} GitHub stars as of this review, per GitHub API`,
+          'Latest release: 1.0.0-rc.18, a pre-release published April 2, 2026. The last code change in the repository is dated May 24, 2026; the September 30, 2026 update only corrected the README',
         ],
         callouts: [
-          { type: 'note', text: 'This review is the deep-dive companion to Sidekick\'s entry in the [Local LLM Software Directory](/directory) — see that page for how Sidekick compares at a glance to dozens of other local AI tools. It is based on Sidekick\'s own GitHub repository, README, and setup guide, not hands-on benchmarking by PromptQuorum.' },
+          {
+            type: 'note',
+            text: 'This review is the deep-dive companion to Sidekick\'s entry in the [Local LLM Software Directory](/directory) — see that page for how Sidekick compares at a glance to dozens of other local AI tools. It is based on Sidekick\'s own GitHub repository, README, and setup guide, not hands-on benchmarking by PromptQuorum.',
+          },
         ],
       },
       overview: {
@@ -85,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Repository: [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           'License: MIT, confirmed via the repository\'s own LICENSE file',
           'Platform: Apple Silicon (M-series) Macs only, per the project\'s own setup guide — this review found no Intel Mac, Windows, or Linux build',
-          'Scale: over 3,300 GitHub stars as of this review, per GitHub API',
+          `Scale: over ${st_en('sidekick', 'bare')} GitHub stars as of this review, per GitHub API`,
         ],
         note: 'Disambiguation: this review covers [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick), the native macOS local-LLM chat app. "Sidekick" is a common project name; other, unrelated GitHub repositories also use it for different tools. Verify you land on johnbean393/Sidekick specifically before installing.',
       },
@@ -94,14 +151,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Does Sidekick Actually Do?',
         content: '**Sidekick runs a local LLM on your Mac and layers retrieval-augmented generation, tool use, and a few other features on top of it, all built into one native app.**',
         items: [
-          '**Local-first chat** — runs GGUF models locally through a built-in llama.cpp engine, so conversations can happen fully offline once a model is downloaded',
-          '**"Experts" (retrieval-augmented generation)** — point Sidekick at specific files, folders, or websites, and it retrieves relevant passages into its answers, entirely on-device',
-          '**Cloud provider connections** — optionally add your own API key for OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, or other OpenAI-compatible endpoints, to use cloud models alongside local ones',
+          '**Local-first chat** — runs GGUF models through a built-in llama.cpp engine, so chat with a downloaded model works without an internet connection',
+          '**"Experts" (retrieval-augmented generation)** — point Sidekick at files, folders, websites or Apple Mail messages; it searches them and passes matching passages to the model, with clickable references under the answer. With a remote model selected, those passages go to that provider',
+          '**Remote models** — any OpenAI-compatible endpoint, with your own API key: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, OpenRouter and others. The documentation also lists local Ollama and LM Studio servers as endpoints',
           '**Function calling** — Sidekick\'s own documentation describes sequential tool execution, letting the model call functions to perform calculations or actions as part of a response',
           '**Deep Research** — a multi-step research agent that Sidekick\'s own project description says can synthesize information across 50–80 webpages for a single query',
           '**Memory** — retains information about the user between separate conversations, per the project\'s own feature list',
           '**Canvas editor** — a built-in editor for creating and selectively editing websites and code, rather than only receiving code in chat form',
-          '**Image generation** — automatic detection and image generation via CoreML on macOS 15.2 and later, per the project\'s documentation',
+          '**Image generation** — a built-in CoreML model detects image prompts; per the README this needs macOS 15.2 or later and Apple Intelligence',
+          '**Web search** — DuckDuckGo by default, or Tavily with your own key. The documentation notes that your prompt may be exposed to third parties when web search is on',
+          '**Extra tools** — the documentation also lists Detector, Diagrammer, Inline Writing Assistant and Slide Studio',
         ],
         note: 'This review does not independently verify Sidekick\'s specific performance claims (research synthesis quality, function-calling reliability) through hands-on benchmarking — these are the project\'s own documented features. Check [Sidekick\'s GitHub repository](https://github.com/johnbean393/Sidekick) directly for the current feature list before relying on a specific claim.',
       },
@@ -111,12 +170,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'These are concrete workflows built from Sidekick\'s documented features above — not hypothetical use cases.',
         subsections: [
           {
-            title: 'Chat with a local model fully offline',
-            content: 'Install Sidekick, download a GGUF model sized for your Mac\'s memory (Sidekick\'s own documentation notes support for modern models like Qwen-family releases), and start chatting. Once the model is downloaded, you can disconnect from the internet entirely — the conversation runs through Sidekick\'s built-in llama.cpp engine, so nothing leaves your Mac.',
+            title: 'Chat with a local model without a connection',
+            content: 'Install Sidekick, download a model (the setup screen can pick a default for your Mac), and start chatting. With a local model and web search switched off, prompts are processed by the built-in engine on your Mac, so you can work without a connection.',
           },
           {
             title: 'Create an "Expert" over a folder of documents',
-            content: 'Point Sidekick\'s retrieval-augmented generation feature at a specific folder — for example, a set of PDFs or notes — and ask questions about their contents. Sidekick retrieves relevant passages on-device and includes them in the model\'s answer, without uploading the documents anywhere.',
+            content: 'Create an Expert over a folder, for example a set of PDFs or notes, and ask questions about its contents. Sidekick retrieves matching passages and shows references you can click to open the source. With a local model selected, the passages are processed on your Mac.',
           },
           {
             title: 'Add a cloud API key for harder tasks',
@@ -128,24 +187,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'Download Sidekick',
         content: '**Sidekick installs free via Homebrew or a direct download, and its source code is on GitHub.**',
-        columns: ['Platform', 'Download'],
-        rows: [
-          { 'Platform': 'macOS (Apple Silicon) — Homebrew', 'Download': '`brew install --cask arcadi4/tap/sidekick`' },
-          { 'Platform': 'macOS (Apple Silicon) — direct download', 'Download': '[Sidekick setup guide](https://github.com/johnbean393/Sidekick)' },
-          { 'Platform': 'GitHub repository (source code, MIT)', 'Download': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          'Platform',
+          'Download',
         ],
-        note: 'Sidekick requires an Apple Silicon (M-series) Mac with at least 8 GB of RAM, per the project\'s own setup guide; it has no Intel Mac, Windows, or Linux build. Which local models you can comfortably run is a separate, model-specific constraint — check a given GGUF model\'s size against your Mac\'s memory before downloading it. Verify the current install method on the GitHub repository before running either command, since install instructions can change between releases.',
+        rows: [
+          {
+            Platform: 'macOS (Apple Silicon) — Homebrew',
+            Download: '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            Platform: 'macOS (Apple Silicon) — direct download',
+            Download: '[Disk image (Sidekick.1.0.0-rc.18.dmg, pre-release)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [setup guide](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            Platform: 'GitHub repository (source code, MIT)',
+            Download: '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            Platform: 'Official website and documentation',
+            Download: '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: 'Sidekick needs an Apple Silicon Mac with at least 8 GB of RAM and macOS 15.0 or later, per the project\'s setup guide. The Homebrew cask named in the README sits in a third-party tap ([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb)). Every release on GitHub is marked as a pre-release. How large a model you can run depends on your Mac\'s memory.',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: 'Platform, Pricing, and Licensing',
-        columns: ['Aspect', 'What Sidekick states'],
+        columns: [
+          'Aspect',
+          'What Sidekick states',
+        ],
         rows: [
-          { 'Aspect': 'Platform', 'What Sidekick states': 'A native macOS app for Apple Silicon (M-series) Macs only, per the project\'s own setup guide — no Intel Mac, Windows, or Linux build.' },
-          { 'Aspect': 'Cost', 'What Sidekick states': 'Free and open source. Cloud provider connections are optional — you pay that provider directly if you add an API key; Sidekick itself has no paid tier.' },
-          { 'Aspect': 'Licensing', 'What Sidekick states': 'MIT license, confirmed via the repository\'s own LICENSE file.' },
-          { 'Aspect': 'Requirements', 'What Sidekick states': 'Apple Silicon Mac with at least 8 GB RAM; image generation additionally requires macOS 15.2 or later, per the project\'s documentation.' },
+          {
+            Aspect: 'Platform',
+            'What Sidekick states': 'A native macOS app for Apple Silicon (M-series) Macs only, per the project\'s own setup guide — no Intel Mac, Windows, or Linux build.',
+          },
+          {
+            Aspect: 'Cost',
+            'What Sidekick states': 'Free and open source. Cloud provider connections are optional — you pay that provider directly if you add an API key; Sidekick itself has no paid tier.',
+          },
+          {
+            Aspect: 'Licensing',
+            'What Sidekick states': 'MIT license, confirmed via the repository\'s own LICENSE file.',
+          },
+          {
+            Aspect: 'Requirements',
+            'What Sidekick states': 'Apple Silicon Mac, 8 GB RAM or more, macOS 15.0 or later; image generation needs macOS 15.2 and Apple Intelligence.',
+          },
+          {
+            Aspect: 'Version and updates',
+            'What Sidekick states': '1.0.0-rc.18 (pre-release, April 2, 2026). Last code change May 24, 2026; README correction September 30, 2026.',
+          },
         ],
         note: 'Verify current requirements and licensing directly on [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) before relying on this table for a compliance or purchasing decision.',
       },
@@ -158,7 +252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Use Sidekick if you',
             list: [
               'Own an Apple Silicon Mac and want a native app rather than a cross-platform Electron app',
-              'Want to chat with a local model over your own files, folders, or websites without uploading them anywhere',
+              'Want to chat with a local model over your own files, folders, or websites without first uploading them to a cloud service',
               'Prefer a one-step Homebrew or direct-download install over a terminal-based or Python-based setup',
               'Want the option to add a cloud provider API key later without switching apps',
               'Are interested in built-in extras like a canvas editor, function calling, or a multi-step research agent alongside basic chat',
@@ -197,16 +291,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '"Sidekick" is a common open-source project name. Verify you are looking at [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) specifically — not one of several other, unrelated "sidekick" repositories — before installing.',
           },
           {
-            title: 'Mistake 2: Assuming Sidekick runs on Intel Macs or other operating systems',
-            content: 'Sidekick is built specifically for Apple Silicon (M-series) Macs, per its own setup guide. This review found no Intel Mac, Windows, or Linux build — check the current requirements on GitHub before assuming compatibility with your hardware.',
-          },
-          {
-            title: 'Mistake 3: Assuming all features require a cloud connection',
-            content: 'Core chat and the retrieval-augmented "Experts" feature run entirely on-device through the built-in llama.cpp engine. Cloud provider connections are opt-in, for when you want a larger model than your Mac can run locally.',
-          },
-          {
-            title: 'Mistake 4: Assuming Sidekick is backed by a funded company',
-            content: 'This review found no evidence of a funding round or commercial company behind Sidekick — treat it as an independently maintained open-source project by developer John Bean, unless you find a specific, dated source stating otherwise.',
+            title: 'Mistake 2: Assuming all features require a cloud connection',
+            content: 'Core chat and "Experts" work with the built-in local engine. Web search, Deep Research and remote models need a connection and send data to the services involved.',
           },
         ],
       },
@@ -214,13 +300,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: 'Competitors and Alternatives',
         content: '**Within native, local-first Mac chat apps, Sidekick is most directly comparable to Enchanted and BoltAI, plus Msty for a cross-platform alternative and Khoj for a document-focused competitor with a similar retrieval-augmented approach.**',
-        columns: ['Tool', 'Best known for', 'Link'],
+        columns: [
+          'Tool',
+          'Best known for',
+          'Link',
+        ],
         itemHeadings: true,
         rows: [
-          { 'Tool': 'Enchanted', 'Best known for': 'Open-source native macOS and iOS chat client for local models via Ollama', 'Link': '[Enchanted Review](/power-local-llm/enchanted-review)' },
-          { 'Tool': 'BoltAI', 'Best known for': 'Native macOS AI chat app with system-wide shortcuts and multiple provider support', 'Link': '[BoltAI Review](/power-local-llm/boltai-review)' },
-          { 'Tool': 'Msty', 'Best known for': 'Cross-platform (macOS/Windows/Linux) local and cloud chat client with built-in RAG', 'Link': '[Msty Review](/power-local-llm/msty-review)' },
-          { 'Tool': 'Khoj', 'Best known for': 'Self-hosted, document-focused AI assistant with retrieval over personal files', 'Link': '[Khoj Review](/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            Tool: 'Enchanted',
+            'Best known for': 'Open-source native macOS and iOS chat client for local models via Ollama',
+            Link: '[Enchanted Review](/power-local-llm/enchanted-review)',
+          },
+          {
+            Tool: 'BoltAI',
+            'Best known for': 'Native macOS AI chat app with system-wide shortcuts and multiple provider support',
+            Link: '[BoltAI Review](/power-local-llm/boltai-review)',
+          },
+          {
+            Tool: 'Msty',
+            'Best known for': 'Cross-platform (macOS/Windows/Linux) local and cloud chat client with built-in RAG',
+            Link: '[Msty Review](/power-local-llm/msty-review)',
+          },
+          {
+            Tool: 'Khoj',
+            'Best known for': 'Self-hosted, document-focused AI assistant with retrieval over personal files',
+            Link: '[Khoj Review](/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: 'This is not an exhaustive list of local chat apps — see the [Local LLM Software Directory](/directory) for the full, regularly updated catalog, including Sidekick\'s own directory entry.',
       },
@@ -228,24 +334,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'What is Sidekick?', a: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) is a free, open-source (MIT), native macOS app that chats with a local LLM and can answer questions using your own files, folders, and websites.' },
-          { q: 'Is Sidekick free?', a: 'Yes, Sidekick itself is free and open source under the MIT license. Connecting an optional cloud provider (OpenAI, Anthropic, etc.) costs whatever that provider charges you directly; Sidekick does not add a fee on top.' },
-          { q: 'How do I install Sidekick?', a: 'Per the project\'s own documentation, run `brew install --cask arcadi4/tap/sidekick` via Homebrew, or use the direct download linked from Sidekick\'s GitHub repository. Both require an Apple Silicon Mac.' },
-          { q: 'Does Sidekick work on Intel Macs, Windows, or Linux?', a: 'No. This review found no Intel Mac, Windows, or Linux build — Sidekick is built specifically for Apple Silicon (M-series) Macs.' },
-          { q: 'Does Sidekick require an internet connection?', a: 'No, not for core chat and file/folder retrieval — once a model is downloaded, Sidekick runs entirely on-device through its built-in llama.cpp engine. An internet connection is only needed if you add an optional cloud provider API key.' },
-          { q: 'What local models does Sidekick support?', a: 'Sidekick runs GGUF models through its built-in llama.cpp engine, including modern model families such as Qwen, per the project\'s own documentation. Check the GitHub repository for the current list of tested models.' },
-          { q: 'Who created Sidekick?', a: 'Developer John Bean (GitHub handle johnbean393) created and maintains Sidekick as an independent open-source project.' },
-          { q: 'Can Sidekick answer questions about my own files?', a: 'Yes, through its "Experts" feature — retrieval-augmented generation over files, folders, or websites you point it at, processed entirely on-device.' },
-          { q: 'What is Sidekick\'s minimum hardware requirement?', a: 'An Apple Silicon (M-series) Mac with at least 8 GB of RAM, per the project\'s own setup guide. Which specific local models run comfortably depends on that model\'s own size relative to your Mac\'s memory.' },
-          { q: 'Has PromptQuorum independently tested Sidekick\'s feature claims?', a: 'This review is based on Sidekick\'s own GitHub repository, README, and setup guide, rather than hands-on benchmarking by PromptQuorum.' },
+          {
+            q: 'Is Sidekick free?',
+            a: 'Yes, Sidekick itself is free and open source under the MIT license. Connecting an optional cloud provider (OpenAI, Anthropic, etc.) costs whatever that provider charges you directly; Sidekick does not add a fee on top.',
+          },
+          {
+            q: 'How do I install Sidekick?',
+            a: 'Per the project\'s own documentation, run `brew install --cask arcadi4/tap/sidekick-ai` via Homebrew, or use the direct download linked from Sidekick\'s GitHub repository. Both require an Apple Silicon Mac.',
+          },
+          {
+            q: 'Does Sidekick work on Intel Macs, Windows, or Linux?',
+            a: 'No. This review found no Intel Mac, Windows, or Linux build — Sidekick is built specifically for Apple Silicon (M-series) Macs.',
+          },
+          {
+            q: 'Does Sidekick work offline?',
+            a: 'Yes for chat and file retrieval with a downloaded local model. Web search, Deep Research, remote models and downloading models need an internet connection.',
+          },
+          {
+            q: 'What local models does Sidekick support?',
+            a: 'Sidekick runs GGUF models through its built-in llama.cpp engine, including modern model families such as Qwen, per the project\'s own documentation. Check the GitHub repository for the current list of tested models.',
+          },
+          {
+            q: 'How is Sidekick different from ChatGPT?',
+            a: 'ChatGPT is a hosted service; Sidekick is a Mac app that can run a model on your own computer. Answer quality depends on the model your Mac can run, and you can add a remote model with your own API key.',
+          },
+          {
+            q: 'Is Sidekick available in Chinese?',
+            a: 'The source code contains a Simplified Chinese (zh-Hans) localization for much of the interface. Which languages the model answers in depends on the model you choose.',
+          },
+          {
+            q: 'Has PromptQuorum independently tested Sidekick\'s feature claims?',
+            a: 'This review is based on Sidekick\'s own GitHub repository, README, and setup guide, rather than hands-on benchmarking by PromptQuorum.',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick on GitHub', description: 'The canonical, actively maintained source code repository, MIT licensed, with over 3,300 stars.' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'Sidekick README', description: 'The project\'s own description of its features, requirements, and installation instructions.' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick on GitHub',
+            description: `The canonical source code repository, MIT licensed, with over ${st_en('sidekick', 'bare')} stars.`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'Sidekick README',
+            description: 'The project\'s own description of its features, requirements, and installation instructions.',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'Sidekick releases on GitHub',
+            description: 'Release history; 1.0.0-rc.18 ships as a .dmg file.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Sidekick getting started guide',
+            description: 'Hardware and macOS requirements and installation steps.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Sidekick web search documentation',
+            description: 'Search providers and the note on third-party exposure.',
+          },
         ],
       },
       relatedReading: {
@@ -260,30 +411,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
   },
-
   de: {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: 'Mac-Besitzer, die eine kostenlose, native App möchten, um mit einem lokalen LLM über ihre eigenen Dateien, Ordner und Websites zu chatten',
     primaryTerm: 'Sidekick',
     title: 'Sidekick Review: Eine kostenlose, native macOS-App für lokale KI-Chats',
-    seoTitle: 'Sidekick Review: Native macOS-App für lokale KI-Chats',
-    intro: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) ist eine kostenlose, quelloffene, native macOS-Anwendung, die mit einem lokalen LLM chattet und Informationen aus eigenen Dateien, Ordnern und Websites einbeziehen kann, ohne dass weitere Software nötig ist. Sie basiert auf [llama.cpp](https://github.com/ggml-org/llama.cpp) für die lokale Inferenz und ist speziell für Macs mit Apple Silicon entwickelt, mit über 3.300 GitHub-Stars. Diese Review beschreibt, was Sidekick tatsächlich leistet, wie man es installiert und für wen es geeignet ist.',
-    metaDescription: 'Sidekick ist eine kostenlose, quelloffene, native macOS-App, die mit einem lokalen LLM über Ihre Dateien und Ordner chattet. So installiert und funktioniert sie, und dafür eignet sie sich.',
+    seoTitle: 'Sidekick Review: Lokale KI-App für den Mac (macOS)',
+    intro: `Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) ist eine kostenlose, quelloffene, native macOS-Anwendung, die mit einem lokalen LLM chattet und Informationen aus eigenen Dateien, Ordnern und Websites einbeziehen kann, ohne dass weitere Software nötig ist. Sie basiert auf [llama.cpp](https://github.com/ggml-org/llama.cpp) für die lokale Inferenz und ist speziell für Macs mit Apple Silicon entwickelt, mit über ${st_de('sidekick', 'bare')} GitHub-Stars. Diese Review beschreibt, was Sidekick tatsächlich leistet, wie man es installiert und für wen es geeignet ist.`,
+    metaDescription: 'Was ist Sidekick? Eine kostenlose, quelloffene lokale KI-App für den Mac, die mit Dateien und Ordnern chattet. Installation, macOS-Anforderungen, Grenzen.',
     readTime: '10 Min. Lesezeit',
+    heroImage: '/images/sidekick-review-hero-de.webp',
     targetKeywords: [
       'Sidekick Review',
       'Sidekick macOS KI-App',
       'Sidekick vs Enchanted',
       'lokaler LLM-Chat mit Dateien Mac',
       'native macOS lokale KI-App',
+      'was ist sidekick',
+      'sidekick macos',
     ],
-    leadAnswerBlock: '**Sidekick ist eine kostenlose, quelloffene, native macOS-App, mit der Sie mit einem lokalen LLM chatten können, das mithilfe von Informationen aus eigenen Dateien, Ordnern und Websites antworten kann, ohne weitere Software zu installieren.** Entwickelt von John Bean (johnbean393) und unter der MIT-Lizenz veröffentlicht, läuft Sidekick vollständig auf Macs mit Apple Silicon über eine integrierte [llama.cpp](https://github.com/ggml-org/llama.cpp)-Engine und kann sich zusätzlich über deren APIs mit Cloud-Anbietern wie OpenAI, Anthropic, Google AI Studio, DeepSeek und Groq verbinden.',
+    leadAnswerBlock: '**Sidekick ist eine kostenlose, quelloffene, native macOS-App, mit der Sie mit einem lokalen LLM chatten können, das mithilfe von Informationen aus eigenen Dateien, Ordnern und Websites antworten kann, ohne weitere Software zu installieren.** Entwickelt von John Bean (johnbean393) und unter der MIT-Lizenz veröffentlicht, führt Sidekick lokale Modelle auf Macs mit Apple Silicon über eine integrierte [llama.cpp](https://github.com/ggml-org/llama.cpp)-Engine aus und kann sich zusätzlich über deren APIs mit Cloud-Anbietern wie OpenAI, Anthropic, Google AI Studio, DeepSeek und Groq verbinden.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Sidekick und was kostet es?',
@@ -292,25 +445,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kostenlos und quelloffen (MIT-Lizenz), kein Konto und kein Abonnement erforderlich',
           'Native macOS-App nur für Apple-Silicon-Macs (M-Serie) — keine Intel-Mac-, Windows- oder Linux-Version',
           'Integrierte lokale Inferenz über llama.cpp, mit Unterstützung für moderne GGUF-Modelle',
-          'Retrieval-Augmented Generation ("Experts") über eigene Dateien, Ordner und Websites, vollständig auf dem Gerät',
+          'Retrieval-Augmented Generation ("Experts") über eigene Dateien, Ordner und Websites, auf Ihrem Mac indexiert',
           'Optionale Cloud-Anbieter-Verbindungen: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq und weitere OpenAI-kompatible APIs',
-          'Über 3.300 GitHub-Stars zum Zeitpunkt dieser Review (github.com/johnbean393/Sidekick, verifiziert über die GitHub-API)',
+          'Benötigt einen Mac mit Apple Silicon, macOS 15 oder neuer und mindestens 8 GB RAM',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: 'Zusammenfassung', anchor: 'tldr' },
-      { label: 'Was ist Sidekick?', anchor: 'what-is-sidekick' },
-      { label: 'Was macht Sidekick tatsächlich?', anchor: 'what-sidekick-does' },
-      { label: 'Anwendungsbeispiele', anchor: 'usage-examples' },
-      { label: 'Sidekick herunterladen', anchor: 'download-links' },
-      { label: 'Plattform, Preise und Lizenzierung', anchor: 'platform-and-licensing' },
-      { label: 'Für wen eignet sich Sidekick?', anchor: 'who-should-use-sidekick' },
-      { label: 'Wofür Sidekick nicht geeignet ist', anchor: 'not-good-for' },
-      { label: 'Häufige Fehler bei der Bewertung von Sidekick', anchor: 'common-mistakes' },
-      { label: 'Wettbewerber und Alternativen', anchor: 'competitors' },
-      { label: 'FAQ', anchor: 'faq' },
+      {
+        label: 'Zusammenfassung',
+        anchor: 'tldr',
+      },
+      {
+        label: 'Was ist Sidekick?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'Was macht Sidekick tatsächlich?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: 'Anwendungsbeispiele',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'Sidekick herunterladen',
+        anchor: 'download-links',
+      },
+      {
+        label: 'Plattform, Preise und Lizenzierung',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'Für wen eignet sich Sidekick?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'Wofür Sidekick nicht geeignet ist',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'Häufige Fehler bei der Bewertung von Sidekick',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: 'Wettbewerber und Alternativen',
+        anchor: 'competitors',
+      },
+      {
+        label: 'FAQ',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -318,8 +504,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zusammenfassung — Sidekick in 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekick ist eine kostenlose, quelloffene (MIT) native macOS-App für Macs mit Apple Silicon, die über eine integrierte llama.cpp-Engine mit einem lokalen LLM chattet und Fragen mithilfe eigener Dateien, Ordner und Websites beantworten kann, mit über 3.300 GitHub-Stars.' },
-          { type: 'plain-terms', text: 'Sidekick ist eine Mac-App, die Sie herunterladen, installieren und ohne Terminal oder Python-Setup ausführen. Sie lädt ein KI-Modell auf Ihren eigenen Computer herunter und lässt Sie auf bestimmte Ordner, Dateien oder Webseiten verweisen, damit sie Fragen dazu beantworten kann — kein Cloud-Konto oder Abonnement nötig, auch wenn Sie später optional einen Cloud-API-Schlüssel hinzufügen können.' },
+          {
+            type: 'one-sentence',
+            text: `Sidekick ist eine kostenlose, quelloffene (MIT) native macOS-App für Macs mit Apple Silicon, die über eine integrierte llama.cpp-Engine mit einem lokalen LLM chattet und Fragen mithilfe eigener Dateien, Ordner und Websites beantworten kann, mit über ${st_de('sidekick', 'bare')} GitHub-Stars.`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekick ist eine Mac-App, die Sie herunterladen, installieren und ohne Terminal oder Python-Setup ausführen. Sie lädt ein KI-Modell auf Ihren eigenen Computer herunter und lässt Sie auf bestimmte Ordner, Dateien oder Webseiten verweisen, damit sie Fragen dazu beantworten kann — kein Cloud-Konto oder Abonnement nötig, auch wenn Sie später optional einen Cloud-API-Schlüssel hinzufügen können.',
+          },
         ],
         items: [
           'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) ist eine kostenlose, quelloffene, native macOS-App — keine plattformübergreifende Electron-App',
@@ -328,10 +520,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Erfordert einen Mac mit Apple Silicon (M-Serie) — diese Review fand keine Intel-Mac-, Windows- oder Linux-Version',
           'Betreibt lokale Modelle über eine integrierte llama.cpp-Engine, mit Retrieval-Augmented Generation über eigene Dateien, Ordner und Websites via anpassbarer "Experts"',
           'Kann optional über OpenAI-kompatible API-Verbindungen mit Cloud-Anbietern — OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq — verbunden werden',
-          'Über 3.300 GitHub-Stars zum Zeitpunkt dieser Review, laut GitHub-API',
+          `Über ${st_de('sidekick', 'bare')} GitHub-Stars zum Zeitpunkt dieser Review, laut GitHub-API`,
+          'Neueste Version: 1.0.0-rc.18, eine Vorabversion vom 2. April 2026. Die letzte Code-Änderung im Repository stammt vom 24. Mai 2026; das Update vom 30. September 2026 korrigierte nur die README',
         ],
         callouts: [
-          { type: 'note', text: 'Diese Review ist der ausführliche Begleitartikel zu Sidekicks Eintrag im [Local LLM Software Directory](/de/directory) — dort finden Sie einen schnellen Vergleich von Sidekick mit Dutzenden anderer lokaler KI-Tools. Sie basiert auf Sidekicks eigenem GitHub-Repository, README und Setup-Anleitung, nicht auf praktischen Benchmarks von PromptQuorum.' },
+          {
+            type: 'note',
+            text: 'Diese Review ist der ausführliche Begleitartikel zu Sidekicks Eintrag im [Local LLM Software Directory](/de/directory) — dort finden Sie einen schnellen Vergleich von Sidekick mit Dutzenden anderer lokaler KI-Tools. Sie basiert auf Sidekicks eigenem GitHub-Repository, README und Setup-Anleitung, nicht auf praktischen Benchmarks von PromptQuorum.',
+          },
         ],
       },
       overview: {
@@ -344,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Repository: [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           'Lizenz: MIT, bestätigt über die eigene LICENSE-Datei des Repositorys',
           'Plattform: nur Macs mit Apple Silicon (M-Serie), laut der eigenen Setup-Anleitung des Projekts — diese Review fand keine Intel-Mac-, Windows- oder Linux-Version',
-          'Umfang: über 3.300 GitHub-Stars zum Zeitpunkt dieser Review, laut GitHub-API',
+          `Umfang: über ${st_de('sidekick', 'bare')} GitHub-Stars zum Zeitpunkt dieser Review, laut GitHub-API`,
         ],
         note: 'Abgrenzung: Diese Review behandelt [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick), die native macOS-App für lokale LLM-Chats. "Sidekick" ist ein gängiger Projektname; auch andere, unabhängige GitHub-Repositorys verwenden ihn für andere Tools. Vergewissern Sie sich vor der Installation, dass Sie sich konkret bei johnbean393/Sidekick befinden.',
       },
@@ -353,14 +549,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was macht Sidekick tatsächlich?',
         content: '**Sidekick betreibt ein lokales LLM auf Ihrem Mac und legt darüber Retrieval-Augmented Generation, Tool-Nutzung und weitere Funktionen — alles in einer nativen App integriert.**',
         items: [
-          '**Lokal-first-Chat** — betreibt GGUF-Modelle lokal über eine integrierte llama.cpp-Engine, sodass Unterhaltungen nach dem Herunterladen eines Modells vollständig offline stattfinden können',
-          '**"Experts" (Retrieval-Augmented Generation)** — Sidekick auf bestimmte Dateien, Ordner oder Websites verweisen, und es holt relevante Passagen für seine Antworten, vollständig auf dem Gerät',
-          '**Cloud-Anbieter-Verbindungen** — optional einen eigenen API-Schlüssel für OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq oder andere OpenAI-kompatible Endpunkte hinzufügen, um Cloud-Modelle neben lokalen zu nutzen',
+          '**Lokal-first-Chat** — führt GGUF-Modelle über eine integrierte llama.cpp-Engine aus, sodass der Chat mit einem heruntergeladenen Modell ohne Internetverbindung funktioniert',
+          '**„Experts“ (Retrieval-Augmented Generation)** — verweisen Sie Sidekick auf Dateien, Ordner, Websites oder Apple-Mail-Nachrichten; die App durchsucht sie und gibt passende Passagen an das Modell weiter, mit anklickbaren Quellenangaben unter der Antwort. Ist ein externes Modell gewählt, gehen diese Passagen an dessen Anbieter',
+          '**Externe Modelle** — jeder OpenAI-kompatible Endpunkt mit eigenem API-Schlüssel: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, OpenRouter und weitere. Die Dokumentation nennt auch lokale Ollama- und LM-Studio-Server als Endpunkte',
           '**Funktionsaufrufe** — Sidekicks eigene Dokumentation beschreibt eine sequenzielle Tool-Ausführung, bei der das Modell Funktionen aufrufen kann, um Berechnungen oder Aktionen als Teil einer Antwort durchzuführen',
           '**Deep Research** — ein mehrstufiger Recherche-Agent, der laut Sidekicks eigener Projektbeschreibung Informationen aus 50–80 Webseiten für eine einzelne Anfrage zusammenführen kann',
           '**Speicher** — merkt sich Informationen über den Nutzer zwischen einzelnen Unterhaltungen, laut der eigenen Funktionsliste des Projekts',
           '**Canvas-Editor** — ein integrierter Editor zum Erstellen und gezielten Bearbeiten von Websites und Code, statt Code nur im Chat zu erhalten',
-          '**Bildgenerierung** — automatische Erkennung und Bildgenerierung über CoreML auf macOS 15.2 und neuer, laut Dokumentation des Projekts',
+          '**Bildgenerierung** — ein integriertes CoreML-Modell erkennt Bildanfragen; laut README sind dafür macOS 15.2 oder neuer und Apple Intelligence nötig',
+          '**Websuche** — standardmäßig DuckDuckGo oder Tavily mit eigenem Schlüssel. Laut Dokumentation kann Ihre Eingabe bei aktivierter Websuche Dritten zugänglich werden',
+          '**Zusatzwerkzeuge** — die Dokumentation führt außerdem Detector, Diagrammer, Inline Writing Assistant und Slide Studio auf',
         ],
         note: 'Diese Review überprüft Sidekicks konkrete Leistungsbehauptungen (Qualität der Rechercheergebnisse, Zuverlässigkeit der Funktionsaufrufe) nicht eigenständig durch praktische Benchmarks — dies sind die eigenen dokumentierten Funktionen des Projekts. Prüfen Sie [Sidekicks GitHub-Repository](https://github.com/johnbean393/Sidekick) direkt auf die aktuelle Funktionsliste, bevor Sie sich auf eine bestimmte Aussage verlassen.',
       },
@@ -370,12 +568,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Dies sind konkrete Arbeitsabläufe, die auf den oben dokumentierten Funktionen von Sidekick basieren — keine hypothetischen Anwendungsfälle.',
         subsections: [
           {
-            title: 'Vollständig offline mit einem lokalen Modell chatten',
-            content: 'Installieren Sie Sidekick, laden Sie ein GGUF-Modell herunter, das zum Arbeitsspeicher Ihres Macs passt (Sidekicks eigene Dokumentation nennt Unterstützung für moderne Modelle wie Veröffentlichungen der Qwen-Familie), und beginnen Sie zu chatten. Sobald das Modell heruntergeladen ist, können Sie die Internetverbindung vollständig trennen — die Unterhaltung läuft über Sidekicks integrierte llama.cpp-Engine, sodass nichts Ihren Mac verlässt.',
+            title: 'Ohne Verbindung mit einem lokalen Modell chatten',
+            content: 'Installieren Sie Sidekick, laden Sie ein Modell herunter (der Einrichtungsbildschirm kann ein Standardmodell für Ihren Mac wählen) und beginnen Sie zu chatten. Mit einem lokalen Modell und ausgeschalteter Websuche verarbeitet die integrierte Engine die Eingaben auf Ihrem Mac, sodass Sie ohne Verbindung arbeiten können.',
           },
           {
             title: 'Einen "Expert" über einen Ordner mit Dokumenten erstellen',
-            content: 'Richten Sie Sidekicks Retrieval-Augmented-Generation-Funktion auf einen bestimmten Ordner — zum Beispiel eine Sammlung von PDFs oder Notizen — und stellen Sie Fragen zu deren Inhalt. Sidekick ruft relevante Passagen auf dem Gerät ab und bezieht sie in die Antwort des Modells ein, ohne die Dokumente irgendwohin hochzuladen.',
+            content: 'Legen Sie einen Expert über einen Ordner an, etwa mit PDFs oder Notizen, und stellen Sie Fragen zum Inhalt. Sidekick holt passende Passagen und zeigt Quellenangaben, die sich per Klick öffnen lassen. Mit einem lokalen Modell werden die Passagen auf Ihrem Mac verarbeitet.',
           },
           {
             title: 'Für anspruchsvollere Aufgaben einen Cloud-API-Schlüssel hinzufügen',
@@ -387,24 +585,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'Sidekick herunterladen',
         content: '**Sidekick lässt sich kostenlos über Homebrew oder einen Direkt-Download installieren, der Quellcode liegt auf GitHub.**',
-        columns: ['Plattform', 'Download'],
-        rows: [
-          { 'Plattform': 'macOS (Apple Silicon) — Homebrew', 'Download': '`brew install --cask arcadi4/tap/sidekick`' },
-          { 'Plattform': 'macOS (Apple Silicon) — Direkt-Download', 'Download': '[Sidekick-Setup-Anleitung](https://github.com/johnbean393/Sidekick)' },
-          { 'Plattform': 'GitHub-Repository (Quellcode, MIT)', 'Download': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          'Plattform',
+          'Download',
         ],
-        note: 'Sidekick benötigt laut der eigenen Setup-Anleitung des Projekts einen Mac mit Apple Silicon (M-Serie) und mindestens 8 GB RAM; es gibt keine Intel-Mac-, Windows- oder Linux-Version. Welche lokalen Modelle Sie komfortabel ausführen können, hängt vom jeweiligen Modell ab — prüfen Sie die Größe eines GGUF-Modells vor dem Download gegen den Arbeitsspeicher Ihres Macs. Prüfen Sie die aktuelle Installationsmethode vor der Ausführung im GitHub-Repository, da sich die Installationsanweisungen zwischen Releases ändern können.',
+        rows: [
+          {
+            Plattform: 'macOS (Apple Silicon) — Homebrew',
+            Download: '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            Plattform: 'macOS (Apple Silicon) — Direkt-Download',
+            Download: '[Disk-Image (Sidekick.1.0.0-rc.18.dmg, Vorabversion)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [Einrichtungsanleitung](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            Plattform: 'GitHub-Repository (Quellcode, MIT)',
+            Download: '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            Plattform: 'Offizielle Website und Dokumentation',
+            Download: '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: 'Sidekick benötigt laut Einrichtungsanleitung des Projekts einen Mac mit Apple Silicon, mindestens 8 GB RAM und macOS 15.0 oder neuer. Der in der README genannte Homebrew-Cask liegt in einem Tap eines Drittanbieters ([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb)). Alle Releases auf GitHub sind als Vorabversion markiert. Wie groß ein Modell sein darf, hängt vom Arbeitsspeicher Ihres Macs ab.',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: 'Plattform, Preise und Lizenzierung',
-        columns: ['Aspekt', 'Was Sidekick angibt'],
+        columns: [
+          'Aspekt',
+          'Was Sidekick angibt',
+        ],
         rows: [
-          { 'Aspekt': 'Plattform', 'Was Sidekick angibt': 'Eine native macOS-App nur für Macs mit Apple Silicon (M-Serie), laut der eigenen Setup-Anleitung des Projekts — keine Intel-Mac-, Windows- oder Linux-Version.' },
-          { 'Aspekt': 'Kosten', 'Was Sidekick angibt': 'Kostenlos und quelloffen. Cloud-Anbieter-Verbindungen sind optional — Sie zahlen bei Hinzufügen eines API-Schlüssels direkt an den jeweiligen Anbieter; Sidekick selbst erhebt keine zusätzliche Gebühr.' },
-          { 'Aspekt': 'Lizenzierung', 'Was Sidekick angibt': 'MIT-Lizenz, bestätigt über die eigene LICENSE-Datei des Repositorys.' },
-          { 'Aspekt': 'Anforderungen', 'Was Sidekick angibt': 'Mac mit Apple Silicon und mindestens 8 GB RAM; Bildgenerierung erfordert zusätzlich macOS 15.2 oder neuer, laut Dokumentation des Projekts.' },
+          {
+            Aspekt: 'Plattform',
+            'Was Sidekick angibt': 'Eine native macOS-App nur für Macs mit Apple Silicon (M-Serie), laut der eigenen Setup-Anleitung des Projekts — keine Intel-Mac-, Windows- oder Linux-Version.',
+          },
+          {
+            Aspekt: 'Kosten',
+            'Was Sidekick angibt': 'Kostenlos und quelloffen. Cloud-Anbieter-Verbindungen sind optional — Sie zahlen bei Hinzufügen eines API-Schlüssels direkt an den jeweiligen Anbieter; Sidekick selbst erhebt keine zusätzliche Gebühr.',
+          },
+          {
+            Aspekt: 'Lizenzierung',
+            'Was Sidekick angibt': 'MIT-Lizenz, bestätigt über die eigene LICENSE-Datei des Repositorys.',
+          },
+          {
+            Aspekt: 'Anforderungen',
+            'Was Sidekick angibt': 'Mac mit Apple Silicon, mindestens 8 GB RAM, macOS 15.0 oder neuer; Bildgenerierung braucht macOS 15.2 und Apple Intelligence.',
+          },
+          {
+            Aspekt: 'Version und Updates',
+            'Was Sidekick angibt': '1.0.0-rc.18 (Vorabversion, 2. April 2026). Letzte Code-Änderung 24. Mai 2026; README-Korrektur 30. September 2026.',
+          },
         ],
         note: 'Prüfen Sie die aktuellen Anforderungen und den Lizenzstatus direkt auf [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick), bevor Sie sich für eine Compliance- oder Kaufentscheidung auf diese Tabelle verlassen.',
       },
@@ -417,7 +650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Nutzen Sie Sidekick, wenn Sie',
             list: [
               'einen Mac mit Apple Silicon besitzen und eine native App statt einer plattformübergreifenden Electron-App möchten',
-              'mit einem lokalen Modell über eigene Dateien, Ordner oder Websites chatten möchten, ohne diese irgendwohin hochzuladen',
+              'mit einem lokalen Modell über eigene Dateien, Ordner oder Websites chatten möchten, ohne diese zuerst in einen Cloud-Dienst hochzuladen',
               'eine einstufige Homebrew- oder Direkt-Download-Installation einer terminal- oder Python-basierten Einrichtung vorziehen',
               'die Option möchten, später einen Cloud-Anbieter-API-Schlüssel hinzuzufügen, ohne die App zu wechseln',
               'sich für integrierte Extras wie einen Canvas-Editor, Funktionsaufrufe oder einen mehrstufigen Recherche-Agenten neben dem einfachen Chat interessieren',
@@ -456,16 +689,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '"Sidekick" ist ein gängiger Open-Source-Projektname. Vergewissern Sie sich vor der Installation, dass Sie sich konkret bei [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) befinden — nicht bei einem der mehreren anderen, unabhängigen "sidekick"-Repositorys.',
           },
           {
-            title: 'Fehler 2: Annehmen, Sidekick laufe auf Intel-Macs oder anderen Betriebssystemen',
-            content: 'Sidekick ist laut eigener Setup-Anleitung speziell für Macs mit Apple Silicon (M-Serie) gebaut. Diese Review fand keine Intel-Mac-, Windows- oder Linux-Version — prüfen Sie die aktuellen Anforderungen auf GitHub, bevor Sie Kompatibilität mit Ihrer Hardware annehmen.',
-          },
-          {
-            title: 'Fehler 3: Annehmen, alle Funktionen benötigten eine Cloud-Verbindung',
-            content: 'Der Kern-Chat und die Retrieval-Augmented-"Experts"-Funktion laufen vollständig auf dem Gerät über die integrierte llama.cpp-Engine. Cloud-Anbieter-Verbindungen sind optional, für Fälle, in denen Sie ein größeres Modell nutzen möchten, als Ihr Mac lokal ausführen kann.',
-          },
-          {
-            title: 'Fehler 4: Annehmen, hinter Sidekick stehe ein finanziertes Unternehmen',
-            content: 'Diese Review fand keinen Beleg für eine Finanzierungsrunde oder ein kommerzielles Unternehmen hinter Sidekick — betrachten Sie es als unabhängig betreutes Open-Source-Projekt von Entwickler John Bean, sofern Sie keine konkrete, datierte Quelle finden, die etwas anderes belegt.',
+            title: 'Fehler 2: Annehmen, alle Funktionen benötigten eine Cloud-Verbindung',
+            content: 'Chat und „Experts“ funktionieren mit der integrierten lokalen Engine. Websuche, Deep Research und externe Modelle brauchen eine Verbindung und senden Daten an die beteiligten Dienste.',
           },
         ],
       },
@@ -473,13 +698,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: 'Wettbewerber und Alternativen',
         content: '**Unter nativen, lokal-first Mac-Chat-Apps ist Sidekick am direktesten mit Enchanted und BoltAI vergleichbar, dazu Msty als plattformübergreifende Alternative und Khoj als dokumentenorientierter Wettbewerber mit einem ähnlichen Retrieval-Augmented-Ansatz.**',
-        columns: ['Tool', 'Bekannt für', 'Link'],
+        columns: [
+          'Tool',
+          'Bekannt für',
+          'Link',
+        ],
         itemHeadings: true,
         rows: [
-          { 'Tool': 'Enchanted', 'Bekannt für': 'Quelloffener nativer macOS- und iOS-Chat-Client für lokale Modelle über Ollama', 'Link': '[Enchanted Review](/de/power-local-llm/enchanted-review)' },
-          { 'Tool': 'BoltAI', 'Bekannt für': 'Native macOS-KI-Chat-App mit systemweiten Shortcuts und Unterstützung mehrerer Anbieter', 'Link': '[BoltAI Review](/de/power-local-llm/boltai-review)' },
-          { 'Tool': 'Msty', 'Bekannt für': 'Plattformübergreifender (macOS/Windows/Linux) lokaler und Cloud-Chat-Client mit integriertem RAG', 'Link': '[Msty Review](/de/power-local-llm/msty-review)' },
-          { 'Tool': 'Khoj', 'Bekannt für': 'Selbst gehosteter, dokumentenorientierter KI-Assistent mit Retrieval über persönliche Dateien', 'Link': '[Khoj Review](/de/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            Tool: 'Enchanted',
+            'Bekannt für': 'Quelloffener nativer macOS- und iOS-Chat-Client für lokale Modelle über Ollama',
+            Link: '[Enchanted Review](/de/power-local-llm/enchanted-review)',
+          },
+          {
+            Tool: 'BoltAI',
+            'Bekannt für': 'Native macOS-KI-Chat-App mit systemweiten Shortcuts und Unterstützung mehrerer Anbieter',
+            Link: '[BoltAI Review](/de/power-local-llm/boltai-review)',
+          },
+          {
+            Tool: 'Msty',
+            'Bekannt für': 'Plattformübergreifender (macOS/Windows/Linux) lokaler und Cloud-Chat-Client mit integriertem RAG',
+            Link: '[Msty Review](/de/power-local-llm/msty-review)',
+          },
+          {
+            Tool: 'Khoj',
+            'Bekannt für': 'Selbst gehosteter, dokumentenorientierter KI-Assistent mit Retrieval über persönliche Dateien',
+            Link: '[Khoj Review](/de/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: 'Dies ist keine vollständige Liste lokaler Chat-Apps — siehe das [Local LLM Software Directory](/de/directory) für den vollständigen, regelmäßig aktualisierten Katalog, einschließlich Sidekicks eigenem Verzeichniseintrag.',
       },
@@ -487,24 +732,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Was ist Sidekick?', a: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) ist eine kostenlose, quelloffene (MIT), native macOS-App, die mit einem lokalen LLM chattet und Fragen mithilfe eigener Dateien, Ordner und Websites beantworten kann.' },
-          { q: 'Ist Sidekick kostenlos?', a: 'Ja, Sidekick selbst ist kostenlos und quelloffen unter der MIT-Lizenz. Die Verbindung mit einem optionalen Cloud-Anbieter (OpenAI, Anthropic usw.) kostet, was dieser Anbieter direkt berechnet; Sidekick erhebt keine zusätzliche Gebühr.' },
-          { q: 'Wie installiere ich Sidekick?', a: 'Führen Sie laut der eigenen Dokumentation des Projekts `brew install --cask arcadi4/tap/sidekick` über Homebrew aus, oder nutzen Sie den Direkt-Download aus Sidekicks GitHub-Repository. Beides erfordert einen Mac mit Apple Silicon.' },
-          { q: 'Funktioniert Sidekick auf Intel-Macs, Windows oder Linux?', a: 'Nein. Diese Review fand keine Intel-Mac-, Windows- oder Linux-Version — Sidekick ist speziell für Macs mit Apple Silicon (M-Serie) gebaut.' },
-          { q: 'Benötigt Sidekick eine Internetverbindung?', a: 'Nein, nicht für den Kern-Chat und die Datei-/Ordner-Retrieval — sobald ein Modell heruntergeladen ist, läuft Sidekick vollständig auf dem Gerät über die integrierte llama.cpp-Engine. Eine Internetverbindung wird nur benötigt, wenn Sie einen optionalen Cloud-Anbieter-API-Schlüssel hinzufügen.' },
-          { q: 'Welche lokalen Modelle unterstützt Sidekick?', a: 'Sidekick betreibt GGUF-Modelle über seine integrierte llama.cpp-Engine, einschließlich moderner Modellfamilien wie Qwen, laut der eigenen Dokumentation des Projekts. Prüfen Sie das GitHub-Repository auf die aktuelle Liste getesteter Modelle.' },
-          { q: 'Wer hat Sidekick entwickelt?', a: 'Entwickler John Bean (GitHub-Kennung johnbean393) hat Sidekick als unabhängiges Open-Source-Projekt entwickelt und betreut es.' },
-          { q: 'Kann Sidekick Fragen zu meinen eigenen Dateien beantworten?', a: 'Ja, über die "Experts"-Funktion — Retrieval-Augmented Generation über Dateien, Ordner oder Websites, auf die Sie verweisen, vollständig auf dem Gerät verarbeitet.' },
-          { q: 'Was ist die Mindest-Hardwareanforderung von Sidekick?', a: 'Ein Mac mit Apple Silicon (M-Serie) und mindestens 8 GB RAM, laut der eigenen Setup-Anleitung des Projekts. Welche konkreten lokalen Modelle komfortabel laufen, hängt von der Größe des jeweiligen Modells im Verhältnis zum Arbeitsspeicher Ihres Macs ab.' },
-          { q: 'Hat PromptQuorum Sidekicks Funktionsbehauptungen unabhängig getestet?', a: 'Diese Review basiert auf Sidekicks eigenem GitHub-Repository, README und Setup-Anleitung, nicht auf praktischen Benchmarks von PromptQuorum.' },
+          {
+            q: 'Ist Sidekick kostenlos?',
+            a: 'Ja, Sidekick selbst ist kostenlos und quelloffen unter der MIT-Lizenz. Die Verbindung mit einem optionalen Cloud-Anbieter (OpenAI, Anthropic usw.) kostet, was dieser Anbieter direkt berechnet; Sidekick erhebt keine zusätzliche Gebühr.',
+          },
+          {
+            q: 'Wie installiere ich Sidekick?',
+            a: 'Führen Sie laut der eigenen Dokumentation des Projekts `brew install --cask arcadi4/tap/sidekick-ai` über Homebrew aus, oder nutzen Sie den Direkt-Download aus Sidekicks GitHub-Repository. Beides erfordert einen Mac mit Apple Silicon.',
+          },
+          {
+            q: 'Funktioniert Sidekick auf Intel-Macs, Windows oder Linux?',
+            a: 'Nein. Diese Review fand keine Intel-Mac-, Windows- oder Linux-Version — Sidekick ist speziell für Macs mit Apple Silicon (M-Serie) gebaut.',
+          },
+          {
+            q: 'Funktioniert Sidekick offline?',
+            a: 'Ja, für Chat und Dateisuche mit einem heruntergeladenen lokalen Modell. Websuche, Deep Research, externe Modelle und Modell-Downloads brauchen eine Internetverbindung.',
+          },
+          {
+            q: 'Welche lokalen Modelle unterstützt Sidekick?',
+            a: 'Sidekick betreibt GGUF-Modelle über seine integrierte llama.cpp-Engine, einschließlich moderner Modellfamilien wie Qwen, laut der eigenen Dokumentation des Projekts. Prüfen Sie das GitHub-Repository auf die aktuelle Liste getesteter Modelle.',
+          },
+          {
+            q: 'Was unterscheidet Sidekick von ChatGPT?',
+            a: 'ChatGPT ist ein gehosteter Dienst; Sidekick ist eine Mac-App, die ein Modell auf Ihrem eigenen Rechner ausführen kann. Die Antwortqualität hängt vom Modell ab, das Ihr Mac schafft, und Sie können ein externes Modell mit eigenem API-Schlüssel ergänzen.',
+          },
+          {
+            q: 'Gibt es Sidekick auf Chinesisch?',
+            a: 'Der Quellcode enthält eine Lokalisierung in vereinfachtem Chinesisch (zh-Hans) für große Teile der Oberfläche. In welchen Sprachen das Modell antwortet, hängt vom gewählten Modell ab.',
+          },
+          {
+            q: 'Hat PromptQuorum Sidekicks Funktionsbehauptungen unabhängig getestet?',
+            a: 'Diese Review basiert auf Sidekicks eigenem GitHub-Repository, README und Setup-Anleitung, nicht auf praktischen Benchmarks von PromptQuorum.',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick auf GitHub', description: 'Das kanonische, aktiv gepflegte Quellcode-Repository, MIT-lizenziert, mit über 3.300 Stars.' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'Sidekick README', description: 'Die eigene Beschreibung des Projekts zu Funktionen, Anforderungen und Installationsanweisungen.' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick auf GitHub',
+            description: `Das kanonische Quellcode-Repository, MIT-lizenziert, mit über ${st_de('sidekick', 'bare')} Stars.`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'Sidekick README',
+            description: 'Die eigene Beschreibung des Projekts zu Funktionen, Anforderungen und Installationsanweisungen.',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'Sidekick-Releases auf GitHub',
+            description: 'Versionsverlauf; 1.0.0-rc.18 wird als .dmg-Datei ausgeliefert.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Sidekick-Einrichtungsanleitung',
+            description: 'Hardware- und macOS-Anforderungen sowie Installationsschritte.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Sidekick-Dokumentation zur Websuche',
+            description: 'Suchanbieter und der Hinweis zur Weitergabe an Dritte.',
+          },
         ],
       },
       relatedReading: {
@@ -523,25 +813,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: 'Propriétaires de Mac qui veulent une application gratuite et native pour discuter avec un LLM local à partir de leurs propres fichiers, dossiers et sites web',
     primaryTerm: 'Sidekick',
     title: 'Sidekick Review: une app de chat IA locale native et gratuite pour macOS',
-    seoTitle: 'Sidekick Review: app de chat IA locale native macOS',
-    intro: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) est une application macOS native, gratuite et open source, qui dialogue avec un LLM local et peut puiser des informations dans vos propres fichiers, dossiers et sites web, sans autre logiciel requis. Elle repose sur [llama.cpp](https://github.com/ggml-org/llama.cpp) pour l\'inférence locale et est conçue spécifiquement pour les Mac Apple Silicon, avec plus de 3 300 étoiles GitHub. Cette review couvre ce que Sidekick fait réellement, comment l\'installer, et à qui elle convient.',
-    metaDescription: 'Sidekick est une app macOS native et open source qui dialogue avec un LLM local à partir de vos fichiers et dossiers. Voici son installation, ses fonctions et à qui elle convient.',
+    seoTitle: 'Sidekick : avis sur cette IA locale pour Mac (macOS)',
+    intro: `Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) est une application macOS native, gratuite et open source, qui dialogue avec un LLM local et peut puiser des informations dans vos propres fichiers, dossiers et sites web, sans autre logiciel requis. Elle repose sur [llama.cpp](https://github.com/ggml-org/llama.cpp) pour l'inférence locale et est conçue spécifiquement pour les Mac Apple Silicon, avec plus de ${st_fr('sidekick', 'bare')} étoiles GitHub. Cette review couvre ce que Sidekick fait réellement, comment l'installer, et à qui elle convient.`,
+    metaDescription: 'Sidekick est une application d\'IA locale pour Mac, gratuite et open source, qui dialogue avec vos fichiers. Installation, macOS requis et limites.',
     readTime: '10 min de lecture',
+    heroImage: '/images/sidekick-review-hero-fr.webp',
     targetKeywords: [
       'Sidekick review',
       'Sidekick app macOS IA',
       'Sidekick vs Enchanted',
       'chat LLM local avec fichiers Mac',
       'app IA locale native macOS',
+      'sidekick mac',
+      'IA locale macOS',
     ],
-    leadAnswerBlock: '**Sidekick est une application macOS native, gratuite et open source, qui permet de dialoguer avec un LLM local capable de répondre en s\'appuyant sur vos propres fichiers, dossiers et sites web, sans installer aucun autre logiciel.** Créée par le développeur John Bean (johnbean393) et publiée sous licence MIT, Sidekick fonctionne entièrement sur les Mac Apple Silicon grâce à un moteur [llama.cpp](https://github.com/ggml-org/llama.cpp) intégré, et peut aussi se connecter à des fournisseurs cloud comme OpenAI, Anthropic, Google AI Studio, DeepSeek et Groq via leurs API.',
+    leadAnswerBlock: '**Sidekick est une application macOS native, gratuite et open source, qui permet de dialoguer avec un LLM local capable de répondre en s\'appuyant sur vos propres fichiers, dossiers et sites web, sans installer aucun autre logiciel.** Créée par le développeur John Bean (johnbean393) et publiée sous licence MIT, Sidekick exécute des modèles locaux sur les Mac Apple Silicon grâce à un moteur [llama.cpp](https://github.com/ggml-org/llama.cpp) intégré, et peut aussi se connecter à des fournisseurs cloud comme OpenAI, Anthropic, Google AI Studio, DeepSeek et Groq via leurs API.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Sidekick et combien coûte-t-il ?',
@@ -550,25 +843,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuit et open source (licence MIT), aucun compte ni abonnement requis',
           'App macOS native pour Mac Apple Silicon (série M) uniquement — aucune version Intel Mac, Windows ou Linux',
           'Inférence locale intégrée via llama.cpp, avec prise en charge des modèles GGUF modernes',
-          'Génération augmentée par récupération (« Experts ») sur vos propres fichiers, dossiers et sites web, entièrement sur l\'appareil',
+          'Génération augmentée par récupération (« Experts ») sur vos propres fichiers, dossiers et sites web, indexés sur votre Mac',
           'Connexions cloud optionnelles : OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq et autres API compatibles OpenAI',
-          'Plus de 3 300 étoiles GitHub au moment de cette review (github.com/johnbean393/Sidekick, vérifié via l\'API GitHub)',
+          'Nécessite un Mac Apple Silicon sous macOS 15 ou ultérieur avec au moins 8 Go de RAM',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: 'Points clés', anchor: 'tldr' },
-      { label: 'Qu\'est-ce que Sidekick ?', anchor: 'what-is-sidekick' },
-      { label: 'Que fait réellement Sidekick ?', anchor: 'what-sidekick-does' },
-      { label: 'Exemples d\'utilisation', anchor: 'usage-examples' },
-      { label: 'Télécharger Sidekick', anchor: 'download-links' },
-      { label: 'Plateforme, tarification et licence', anchor: 'platform-and-licensing' },
-      { label: 'À qui s\'adresse Sidekick ?', anchor: 'who-should-use-sidekick' },
-      { label: 'Pour quoi Sidekick n\'est pas adapté', anchor: 'not-good-for' },
-      { label: 'Erreurs courantes lors de l\'évaluation de Sidekick', anchor: 'common-mistakes' },
-      { label: 'Concurrents et alternatives', anchor: 'competitors' },
-      { label: 'FAQ', anchor: 'faq' },
+      {
+        label: 'Points clés',
+        anchor: 'tldr',
+      },
+      {
+        label: 'Qu\'est-ce que Sidekick ?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'Que fait réellement Sidekick ?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: 'Exemples d\'utilisation',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'Télécharger Sidekick',
+        anchor: 'download-links',
+      },
+      {
+        label: 'Plateforme, tarification et licence',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'À qui s\'adresse Sidekick ?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'Pour quoi Sidekick n\'est pas adapté',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'Erreurs courantes lors de l\'évaluation de Sidekick',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: 'Concurrents et alternatives',
+        anchor: 'competitors',
+      },
+      {
+        label: 'FAQ',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -576,8 +902,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés — Sidekick en 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekick est une application macOS native, gratuite et open source (MIT), pour Mac Apple Silicon, qui dialogue avec un LLM local via un moteur llama.cpp intégré et peut répondre aux questions en s\'appuyant sur vos propres fichiers, dossiers et sites web, avec plus de 3 300 étoiles GitHub.' },
-          { type: 'plain-terms', text: 'Sidekick est une app Mac que vous téléchargez, installez et exécutez sans terminal ni configuration Python. Elle télécharge un modèle d\'IA sur votre propre ordinateur et vous permet de le pointer vers des dossiers, fichiers ou pages web spécifiques afin qu\'il puisse répondre à des questions les concernant — aucun compte cloud ni abonnement nécessaire, même si vous pouvez ajouter plus tard une clé API cloud en option.' },
+          {
+            type: 'one-sentence',
+            text: `Sidekick est une application macOS native, gratuite et open source (MIT), pour Mac Apple Silicon, qui dialogue avec un LLM local via un moteur llama.cpp intégré et peut répondre aux questions en s'appuyant sur vos propres fichiers, dossiers et sites web, avec plus de ${st_fr('sidekick', 'bare')} étoiles GitHub.`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekick est une app Mac que vous téléchargez, installez et exécutez sans terminal ni configuration Python. Elle télécharge un modèle d\'IA sur votre propre ordinateur et vous permet de le pointer vers des dossiers, fichiers ou pages web spécifiques afin qu\'il puisse répondre à des questions les concernant — aucun compte cloud ni abonnement nécessaire, même si vous pouvez ajouter plus tard une clé API cloud en option.',
+          },
         ],
         items: [
           'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) est une application macOS native, gratuite et open source — pas une app Electron multiplateforme',
@@ -586,10 +918,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nécessite un Mac Apple Silicon (série M) — cette review n\'a trouvé aucune version Intel Mac, Windows ou Linux',
           'Exécute des modèles locaux via un moteur llama.cpp intégré, avec génération augmentée par récupération sur vos propres fichiers, dossiers et sites web via des « Experts » personnalisables',
           'Peut éventuellement se connecter à des fournisseurs cloud — OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq — via des connexions API compatibles OpenAI',
-          'Plus de 3 300 étoiles GitHub au moment de cette review, selon l\'API GitHub',
+          `Plus de ${st_fr('sidekick', 'bare')} étoiles GitHub au moment de cette review, selon l'API GitHub`,
+          'Dernière version : 1.0.0-rc.18, une préversion publiée le 2 avril 2026. La dernière modification du code dans le dépôt date du 24 mai 2026 ; la mise à jour du 30 septembre 2026 n\'a corrigé que le README',
         ],
         callouts: [
-          { type: 'note', text: 'Cette review est le complément approfondi de l\'entrée de Sidekick dans le [Local LLM Software Directory](/fr/directory) — consultez cette page pour comparer Sidekick en un coup d\'œil à des dizaines d\'autres outils d\'IA locale. Elle s\'appuie sur le dépôt GitHub, le README et le guide d\'installation de Sidekick, pas sur un benchmark pratique réalisé par PromptQuorum.' },
+          {
+            type: 'note',
+            text: 'Cette review est le complément approfondi de l\'entrée de Sidekick dans le [Local LLM Software Directory](/fr/directory) — consultez cette page pour comparer Sidekick en un coup d\'œil à des dizaines d\'autres outils d\'IA locale. Elle s\'appuie sur le dépôt GitHub, le README et le guide d\'installation de Sidekick, pas sur un benchmark pratique réalisé par PromptQuorum.',
+          },
         ],
       },
       overview: {
@@ -602,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dépôt : [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           'Licence : MIT, confirmée via le fichier LICENSE du dépôt lui-même',
           'Plateforme : Mac Apple Silicon (série M) uniquement, selon le guide d\'installation du projet — cette review n\'a trouvé aucune version Intel Mac, Windows ou Linux',
-          'Ampleur : plus de 3 300 étoiles GitHub au moment de cette review, selon l\'API GitHub',
+          `Ampleur : plus de ${st_fr('sidekick', 'bare')} étoiles GitHub au moment de cette review, selon l'API GitHub`,
         ],
         note: 'Désambiguïsation : cette review couvre [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick), l\'application de chat LLM local native pour macOS. « Sidekick » est un nom de projet courant ; d\'autres dépôts GitHub, sans rapport, utilisent aussi ce nom pour des outils différents. Vérifiez que vous êtes bien sur johnbean393/Sidekick avant d\'installer quoi que ce soit.',
       },
@@ -611,14 +947,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Que fait réellement Sidekick ?',
         content: '**Sidekick exécute un LLM local sur votre Mac et y ajoute la génération augmentée par récupération, l\'appel d\'outils et quelques autres fonctions, le tout intégré dans une seule application native.**',
         items: [
-          '**Chat local par défaut** — exécute des modèles GGUF localement via un moteur llama.cpp intégré, permettant des conversations entièrement hors ligne une fois un modèle téléchargé',
-          '**« Experts » (génération augmentée par récupération)** — pointez Sidekick vers des fichiers, dossiers ou sites web spécifiques, et il en extrait les passages pertinents pour ses réponses, entièrement sur l\'appareil',
-          '**Connexions aux fournisseurs cloud** — ajoutez éventuellement votre propre clé API pour OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, ou d\'autres endpoints compatibles OpenAI, pour utiliser des modèles cloud aux côtés des modèles locaux',
+          '**Chat local d\'abord** — exécute des modèles GGUF avec un moteur llama.cpp intégré : le chat avec un modèle téléchargé fonctionne sans connexion Internet',
+          '**« Experts » (génération augmentée par recherche)** — désignez à Sidekick des fichiers, dossiers, sites web ou messages Apple Mail ; il les parcourt et transmet les passages pertinents au modèle, avec des références cliquables sous la réponse. Avec un modèle distant, ces passages sont envoyés à son fournisseur',
+          '**Modèles distants** — tout point de terminaison compatible OpenAI, avec votre propre clé API : OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, OpenRouter et d\'autres. La documentation cite aussi des serveurs Ollama et LM Studio locaux',
           '**Appel de fonctions** — la propre documentation de Sidekick décrit une exécution séquentielle d\'outils, permettant au modèle d\'appeler des fonctions pour effectuer des calculs ou des actions dans le cadre d\'une réponse',
           '**Deep Research** — un agent de recherche multi-étapes que la propre description du projet dit capable de synthétiser des informations à partir de 50 à 80 pages web pour une seule requête',
           '**Mémoire** — conserve des informations sur l\'utilisateur entre des conversations distinctes, selon la propre liste de fonctionnalités du projet',
           '**Éditeur Canvas** — un éditeur intégré pour créer et modifier sélectivement des sites web et du code, plutôt que de ne recevoir du code que sous forme de chat',
-          '**Génération d\'images** — détection automatique et génération d\'images via CoreML sur macOS 15.2 et versions ultérieures, selon la documentation du projet',
+          '**Génération d\'images** — un modèle CoreML intégré détecte les demandes d\'images ; selon le README, il faut macOS 15.2 ou ultérieur et Apple Intelligence',
+          '**Recherche web** — DuckDuckGo par défaut, ou Tavily avec votre clé. La documentation précise que votre requête peut être exposée à des tiers quand la recherche web est active',
+          '**Outils supplémentaires** — la documentation liste aussi Detector, Diagrammer, Inline Writing Assistant et Slide Studio',
         ],
         note: 'Cette review ne vérifie pas de manière indépendante les revendications de performance spécifiques de Sidekick (qualité de la synthèse de recherche, fiabilité de l\'appel de fonctions) via un benchmark pratique — il s\'agit de fonctionnalités documentées par le projet lui-même. Consultez directement le [dépôt GitHub de Sidekick](https://github.com/johnbean393/Sidekick) pour la liste actuelle des fonctionnalités avant de vous fier à une revendication précise.',
       },
@@ -628,12 +966,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Il s\'agit de workflows concrets construits à partir des fonctionnalités documentées de Sidekick ci-dessus — pas de cas d\'usage hypothétiques.',
         subsections: [
           {
-            title: 'Discuter avec un modèle local entièrement hors ligne',
-            content: 'Installez Sidekick, téléchargez un modèle GGUF adapté à la mémoire de votre Mac (la propre documentation de Sidekick mentionne la prise en charge de modèles modernes comme les versions de la famille Qwen), et commencez à discuter. Une fois le modèle téléchargé, vous pouvez vous déconnecter entièrement d\'Internet — la conversation passe par le moteur llama.cpp intégré de Sidekick, donc rien ne quitte votre Mac.',
+            title: 'Discuter avec un modèle local sans connexion',
+            content: 'Installez Sidekick, téléchargez un modèle (l\'écran de configuration peut en choisir un adapté à votre Mac) et commencez à discuter. Avec un modèle local et la recherche web désactivée, le moteur intégré traite vos requêtes sur le Mac : vous pouvez travailler hors connexion.',
           },
           {
             title: 'Créer un « Expert » sur un dossier de documents',
-            content: 'Pointez la fonction de génération augmentée par récupération de Sidekick vers un dossier spécifique — par exemple, un ensemble de PDF ou de notes — et posez des questions sur leur contenu. Sidekick récupère les passages pertinents sur l\'appareil et les intègre dans la réponse du modèle, sans téléverser les documents où que ce soit.',
+            content: 'Créez un Expert à partir d\'un dossier, par exemple des PDF ou des notes, et posez des questions sur son contenu. Sidekick extrait les passages pertinents et affiche des références cliquables vers la source. Avec un modèle local, les passages sont traités sur votre Mac.',
           },
           {
             title: 'Ajouter une clé API cloud pour les tâches plus complexes',
@@ -645,24 +983,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'Télécharger Sidekick',
         content: '**Sidekick s\'installe gratuitement via Homebrew ou un téléchargement direct, et son code source est sur GitHub.**',
-        columns: ['Plateforme', 'Téléchargement'],
-        rows: [
-          { 'Plateforme': 'macOS (Apple Silicon) — Homebrew', 'Téléchargement': '`brew install --cask arcadi4/tap/sidekick`' },
-          { 'Plateforme': 'macOS (Apple Silicon) — téléchargement direct', 'Téléchargement': '[Guide d\'installation de Sidekick](https://github.com/johnbean393/Sidekick)' },
-          { 'Plateforme': 'Dépôt GitHub (code source, MIT)', 'Téléchargement': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          'Plateforme',
+          'Téléchargement',
         ],
-        note: 'Sidekick nécessite un Mac Apple Silicon (série M) avec au moins 8 Go de RAM, selon le guide d\'installation du projet ; il n\'existe aucune version Intel Mac, Windows ou Linux. Les modèles locaux que vous pouvez exécuter confortablement dépendent d\'une contrainte distincte, propre à chaque modèle — vérifiez la taille d\'un modèle GGUF donné par rapport à la mémoire de votre Mac avant de le télécharger. Vérifiez la méthode d\'installation actuelle sur le dépôt GitHub avant d\'exécuter l\'une ou l\'autre commande, car les instructions d\'installation peuvent changer d\'une version à l\'autre.',
+        rows: [
+          {
+            Plateforme: 'macOS (Apple Silicon) — Homebrew',
+            'Téléchargement': '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            Plateforme: 'macOS (Apple Silicon) — téléchargement direct',
+            'Téléchargement': '[Image disque (Sidekick.1.0.0-rc.18.dmg, préversion)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [guide de configuration](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            Plateforme: 'Dépôt GitHub (code source, MIT)',
+            'Téléchargement': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            Plateforme: 'Site officiel et documentation',
+            'Téléchargement': '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: 'Selon le guide du projet, Sidekick exige un Mac Apple Silicon, au moins 8 Go de RAM et macOS 15.0 ou ultérieur. Le cask Homebrew cité dans le README se trouve dans un tap tiers ([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb)). Toutes les versions sur GitHub sont marquées comme préversions. La taille de modèle possible dépend de la mémoire de votre Mac.',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: 'Plateforme, tarification et licence',
-        columns: ['Aspect', 'Ce que Sidekick indique'],
+        columns: [
+          'Aspect',
+          'Ce que Sidekick indique',
+        ],
         rows: [
-          { 'Aspect': 'Plateforme', 'Ce que Sidekick indique': 'Une application macOS native pour Mac Apple Silicon (série M) uniquement, selon le guide d\'installation du projet — aucune version Intel Mac, Windows ou Linux.' },
-          { 'Aspect': 'Coût', 'Ce que Sidekick indique': 'Gratuit et open source. Les connexions aux fournisseurs cloud sont optionnelles — vous payez ce fournisseur directement si vous ajoutez une clé API ; Sidekick lui-même n\'a aucun palier payant.' },
-          { 'Aspect': 'Licence', 'Ce que Sidekick indique': 'Licence MIT, confirmée via le fichier LICENSE du dépôt lui-même.' },
-          { 'Aspect': 'Configuration requise', 'Ce que Sidekick indique': 'Mac Apple Silicon avec au moins 8 Go de RAM ; la génération d\'images nécessite en plus macOS 15.2 ou une version ultérieure, selon la documentation du projet.' },
+          {
+            Aspect: 'Plateforme',
+            'Ce que Sidekick indique': 'Une application macOS native pour Mac Apple Silicon (série M) uniquement, selon le guide d\'installation du projet — aucune version Intel Mac, Windows ou Linux.',
+          },
+          {
+            Aspect: 'Coût',
+            'Ce que Sidekick indique': 'Gratuit et open source. Les connexions aux fournisseurs cloud sont optionnelles — vous payez ce fournisseur directement si vous ajoutez une clé API ; Sidekick lui-même n\'a aucun palier payant.',
+          },
+          {
+            Aspect: 'Licence',
+            'Ce que Sidekick indique': 'Licence MIT, confirmée via le fichier LICENSE du dépôt lui-même.',
+          },
+          {
+            Aspect: 'Configuration requise',
+            'Ce que Sidekick indique': 'Mac Apple Silicon, 8 Go de RAM ou plus, macOS 15.0 ou ultérieur ; la génération d\'images demande macOS 15.2 et Apple Intelligence.',
+          },
+          {
+            Aspect: 'Version et mises à jour',
+            'Ce que Sidekick indique': '1.0.0-rc.18 (préversion, 2 avril 2026). Dernière modification du code le 24 mai 2026 ; correction du README le 30 septembre 2026.',
+          },
         ],
         note: 'Vérifiez la configuration requise et le statut de licence actuels directement sur [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) avant de vous appuyer sur ce tableau pour une décision de conformité ou d\'achat.',
       },
@@ -675,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Utilisez Sidekick si vous',
             list: [
               'possédez un Mac Apple Silicon et voulez une app native plutôt qu\'une app Electron multiplateforme',
-              'voulez discuter avec un modèle local à partir de vos propres fichiers, dossiers ou sites web sans les téléverser où que ce soit',
+              'Voulez discuter avec un modèle local sur vos fichiers, dossiers ou sites web sans les téléverser d\'abord vers un service cloud',
               'préférez une installation en une étape via Homebrew ou téléchargement direct plutôt qu\'une configuration basée sur un terminal ou Python',
               'voulez la possibilité d\'ajouter plus tard une clé API de fournisseur cloud sans changer d\'application',
               'vous intéressez à des extras intégrés comme un éditeur canvas, l\'appel de fonctions ou un agent de recherche multi-étapes en plus du chat de base',
@@ -714,16 +1087,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '« Sidekick » est un nom de projet open source courant. Vérifiez que vous consultez bien [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) — pas l\'un des nombreux autres dépôts « sidekick » sans rapport — avant d\'installer quoi que ce soit.',
           },
           {
-            title: 'Erreur 2 : supposer que Sidekick fonctionne sur les Intel Mac ou d\'autres systèmes d\'exploitation',
-            content: 'Sidekick est conçu spécifiquement pour les Mac Apple Silicon (série M), selon son propre guide d\'installation. Cette review n\'a trouvé aucune version Intel Mac, Windows ou Linux — vérifiez la configuration requise actuelle sur GitHub avant de supposer une compatibilité avec votre matériel.',
-          },
-          {
-            title: 'Erreur 3 : supposer que toutes les fonctionnalités nécessitent une connexion cloud',
-            content: 'Le chat de base et la fonction « Experts » de génération augmentée par récupération fonctionnent entièrement sur l\'appareil via le moteur llama.cpp intégré. Les connexions aux fournisseurs cloud sont optionnelles, pour les cas où vous voulez un modèle plus puissant que ce que votre Mac peut exécuter localement.',
-          },
-          {
-            title: 'Erreur 4 : supposer que Sidekick est soutenu par une entreprise financée',
-            content: 'Cette review n\'a trouvé aucune preuve d\'un tour de financement ou d\'une entreprise commerciale derrière Sidekick — considérez-le comme un projet open source géré de façon indépendante par le développeur John Bean, à moins de trouver une source précise et datée affirmant le contraire.',
+            title: 'Erreur 2 : supposer que toutes les fonctionnalités nécessitent une connexion cloud',
+            content: 'Le chat et les « Experts » fonctionnent avec le moteur local intégré. La recherche web, Deep Research et les modèles distants exigent une connexion et envoient des données aux services concernés.',
           },
         ],
       },
@@ -731,13 +1096,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: 'Concurrents et alternatives',
         content: '**Parmi les apps de chat Mac natives et locales, Sidekick se compare le plus directement à Enchanted et BoltAI, ainsi qu\'à Msty comme alternative multiplateforme et Khoj comme concurrent axé sur les documents avec une approche similaire de génération augmentée par récupération.**',
-        columns: ['Outil', 'Réputé pour', 'Lien'],
+        columns: [
+          'Outil',
+          'Réputé pour',
+          'Lien',
+        ],
         itemHeadings: true,
         rows: [
-          { 'Outil': 'Enchanted', 'Réputé pour': 'Client de chat open source natif macOS et iOS pour modèles locaux via Ollama', 'Lien': '[Enchanted Review](/fr/power-local-llm/enchanted-review)' },
-          { 'Outil': 'BoltAI', 'Réputé pour': 'App de chat IA macOS native avec raccourcis système et prise en charge de plusieurs fournisseurs', 'Lien': '[BoltAI Review](/fr/power-local-llm/boltai-review)' },
-          { 'Outil': 'Msty', 'Réputé pour': 'Client de chat local et cloud multiplateforme (macOS/Windows/Linux) avec RAG intégré', 'Lien': '[Msty Review](/fr/power-local-llm/msty-review)' },
-          { 'Outil': 'Khoj', 'Réputé pour': 'Assistant IA auto-hébergé, axé sur les documents, avec récupération sur fichiers personnels', 'Lien': '[Khoj Review](/fr/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            Outil: 'Enchanted',
+            'Réputé pour': 'Client de chat open source natif macOS et iOS pour modèles locaux via Ollama',
+            Lien: '[Enchanted Review](/fr/power-local-llm/enchanted-review)',
+          },
+          {
+            Outil: 'BoltAI',
+            'Réputé pour': 'App de chat IA macOS native avec raccourcis système et prise en charge de plusieurs fournisseurs',
+            Lien: '[BoltAI Review](/fr/power-local-llm/boltai-review)',
+          },
+          {
+            Outil: 'Msty',
+            'Réputé pour': 'Client de chat local et cloud multiplateforme (macOS/Windows/Linux) avec RAG intégré',
+            Lien: '[Msty Review](/fr/power-local-llm/msty-review)',
+          },
+          {
+            Outil: 'Khoj',
+            'Réputé pour': 'Assistant IA auto-hébergé, axé sur les documents, avec récupération sur fichiers personnels',
+            Lien: '[Khoj Review](/fr/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: 'Ceci n\'est pas une liste exhaustive des apps de chat locales — consultez le [Local LLM Software Directory](/fr/directory) pour le catalogue complet et régulièrement mis à jour, incluant la propre entrée de Sidekick dans l\'annuaire.',
       },
@@ -745,24 +1130,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquemment posées',
         faqs: [
-          { q: 'Qu\'est-ce que Sidekick ?', a: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) est une application macOS native, gratuite et open source (MIT), qui dialogue avec un LLM local et peut répondre aux questions en s\'appuyant sur vos propres fichiers, dossiers et sites web.' },
-          { q: 'Sidekick est-il gratuit ?', a: 'Oui, Sidekick lui-même est gratuit et open source sous licence MIT. La connexion à un fournisseur cloud optionnel (OpenAI, Anthropic, etc.) coûte ce que ce fournisseur vous facture directement ; Sidekick n\'ajoute aucun frais supplémentaire.' },
-          { q: 'Comment installer Sidekick ?', a: 'Selon la propre documentation du projet, exécutez `brew install --cask arcadi4/tap/sidekick` via Homebrew, ou utilisez le téléchargement direct proposé sur le dépôt GitHub de Sidekick. Les deux méthodes nécessitent un Mac Apple Silicon.' },
-          { q: 'Sidekick fonctionne-t-il sur Intel Mac, Windows ou Linux ?', a: 'Non. Cette review n\'a trouvé aucune version Intel Mac, Windows ou Linux — Sidekick est conçu spécifiquement pour les Mac Apple Silicon (série M).' },
-          { q: 'Sidekick nécessite-t-il une connexion Internet ?', a: 'Non, pas pour le chat de base ni la récupération sur fichiers/dossiers — une fois un modèle téléchargé, Sidekick fonctionne entièrement sur l\'appareil via son moteur llama.cpp intégré. Une connexion Internet n\'est nécessaire que si vous ajoutez une clé API de fournisseur cloud optionnelle.' },
-          { q: 'Quels modèles locaux Sidekick prend-il en charge ?', a: 'Sidekick exécute des modèles GGUF via son moteur llama.cpp intégré, y compris des familles de modèles modernes comme Qwen, selon la propre documentation du projet. Consultez le dépôt GitHub pour la liste actuelle des modèles testés.' },
-          { q: 'Qui a créé Sidekick ?', a: 'Le développeur John Bean (identifiant GitHub johnbean393) a créé et maintient Sidekick en tant que projet open source indépendant.' },
-          { q: 'Sidekick peut-il répondre à des questions sur mes propres fichiers ?', a: 'Oui, via sa fonction « Experts » — génération augmentée par récupération sur des fichiers, dossiers ou sites web que vous lui indiquez, traitée entièrement sur l\'appareil.' },
-          { q: 'Quelle est la configuration matérielle minimale de Sidekick ?', a: 'Un Mac Apple Silicon (série M) avec au moins 8 Go de RAM, selon le guide d\'installation du projet. Les modèles locaux qui fonctionnent confortablement dépendent de la taille propre à chaque modèle par rapport à la mémoire de votre Mac.' },
-          { q: 'PromptQuorum a-t-il testé de manière indépendante les revendications de fonctionnalités de Sidekick ?', a: 'Cette review s\'appuie sur le dépôt GitHub, le README et le guide d\'installation de Sidekick, plutôt que sur un benchmark pratique réalisé par PromptQuorum.' },
+          {
+            q: 'Sidekick est-il gratuit ?',
+            a: 'Oui, Sidekick lui-même est gratuit et open source sous licence MIT. La connexion à un fournisseur cloud optionnel (OpenAI, Anthropic, etc.) coûte ce que ce fournisseur vous facture directement ; Sidekick n\'ajoute aucun frais supplémentaire.',
+          },
+          {
+            q: 'Comment installer Sidekick ?',
+            a: 'Selon la propre documentation du projet, exécutez `brew install --cask arcadi4/tap/sidekick-ai` via Homebrew, ou utilisez le téléchargement direct proposé sur le dépôt GitHub de Sidekick. Les deux méthodes nécessitent un Mac Apple Silicon.',
+          },
+          {
+            q: 'Sidekick fonctionne-t-il sur Intel Mac, Windows ou Linux ?',
+            a: 'Non. Cette review n\'a trouvé aucune version Intel Mac, Windows ou Linux — Sidekick est conçu spécifiquement pour les Mac Apple Silicon (série M).',
+          },
+          {
+            q: 'Sidekick fonctionne-t-il hors ligne ?',
+            a: 'Oui pour le chat et la recherche dans vos fichiers avec un modèle local téléchargé. La recherche web, Deep Research, les modèles distants et le téléchargement de modèles nécessitent Internet.',
+          },
+          {
+            q: 'Quels modèles locaux Sidekick prend-il en charge ?',
+            a: 'Sidekick exécute des modèles GGUF via son moteur llama.cpp intégré, y compris des familles de modèles modernes comme Qwen, selon la propre documentation du projet. Consultez le dépôt GitHub pour la liste actuelle des modèles testés.',
+          },
+          {
+            q: 'Quelle différence entre Sidekick et ChatGPT ?',
+            a: 'ChatGPT est un service hébergé ; Sidekick est une application Mac capable d\'exécuter un modèle sur votre ordinateur. La qualité dépend du modèle que votre Mac peut faire tourner, et vous pouvez ajouter un modèle distant avec votre clé API.',
+          },
+          {
+            q: 'Sidekick existe-t-il en chinois ?',
+            a: 'Le code source contient une localisation en chinois simplifié (zh-Hans) pour une grande partie de l\'interface. Les langues des réponses dépendent du modèle choisi.',
+          },
+          {
+            q: 'PromptQuorum a-t-il testé de manière indépendante les revendications de fonctionnalités de Sidekick ?',
+            a: 'Cette review s\'appuie sur le dépôt GitHub, le README et le guide d\'installation de Sidekick, plutôt que sur un benchmark pratique réalisé par PromptQuorum.',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick sur GitHub', description: 'Le dépôt de code source canonique et activement maintenu, sous licence MIT, avec plus de 3 300 étoiles.' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'README de Sidekick', description: 'La propre description du projet quant à ses fonctionnalités, sa configuration requise et ses instructions d\'installation.' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick sur GitHub',
+            description: `Le dépôt de code source canonique et sous licence MIT, avec plus de ${st_fr('sidekick', 'bare')} étoiles.`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'README de Sidekick',
+            description: 'La propre description du projet quant à ses fonctionnalités, sa configuration requise et ses instructions d\'installation.',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'Versions de Sidekick sur GitHub',
+            description: 'Historique des versions ; la 1.0.0-rc.18 est fournie en fichier .dmg.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Guide de démarrage de Sidekick',
+            description: 'Configuration matérielle, macOS requis et étapes d\'installation.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Documentation de la recherche web de Sidekick',
+            description: 'Moteurs disponibles et avertissement sur l\'exposition à des tiers.',
+          },
         ],
       },
       relatedReading: {
@@ -781,25 +1211,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: '自分のファイル・フォルダ・ウェブサイトを使ってローカルLLMとチャットできる、無料でネイティブなMacアプリを求めるMacユーザー',
     primaryTerm: 'Sidekick',
     title: 'Sidekickレビュー:無料のネイティブmacOSローカルAIチャットアプリ',
-    seoTitle: 'Sidekickレビュー:ネイティブmacOSローカルAIチャットアプリ',
-    intro: 'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))は、無料・オープンソースのネイティブmacOSアプリで、ローカルLLMとチャットしながら自分のファイル・フォルダ・ウェブサイトから情報を取り込めます。他のソフトウェアは一切不要です。ローカル推論には[llama.cpp](https://github.com/ggml-org/llama.cpp)を採用し、Apple Silicon Mac専用に設計されており、GitHubスター数は3,300を超えています。このレビューでは、Sidekickが実際に何をするか、インストール方法、そしてどのような人に向いているかを解説します。',
-    metaDescription: 'Sidekickは無料・オープンソースのネイティブmacOSアプリで、自分のファイルやフォルダを使ってローカルLLMとチャットできます。インストール方法、機能、向いている人を解説します。',
+    seoTitle: 'Sidekickレビュー:Mac向けローカルAIアプリ',
+    intro: `Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))は、無料・オープンソースのネイティブmacOSアプリで、ローカルLLMとチャットしながら自分のファイル・フォルダ・ウェブサイトから情報を取り込めます。他のソフトウェアは一切不要です。ローカル推論には[llama.cpp](https://github.com/ggml-org/llama.cpp)を採用し、Apple Silicon Mac専用に設計されており、GitHubスター数は${st_ja('sidekick', 'bare')}を超えています。このレビューでは、Sidekickが実際に何をするか、インストール方法、そしてどのような人に向いているかを解説します。`,
+    metaDescription: 'Sidekickは無料・オープンソースのMac向けローカルAIアプリ。ファイルやフォルダを使ってチャットできます。インストール方法、macOS要件、制限を解説。',
     readTime: '10分で読める',
+    heroImage: '/images/sidekick-review-hero-ja.webp',
     targetKeywords: [
       'Sidekick レビュー',
       'Sidekick macOS AIアプリ',
       'Sidekick Enchanted 比較',
       'ローカルLLM ファイル チャット Mac',
       'ネイティブmacOS ローカルAIアプリ',
+      'sidekick mac',
+      'Mac ローカルAI',
     ],
-    leadAnswerBlock: '**Sidekickは、無料・オープンソースのネイティブmacOSアプリで、自分のファイル・フォルダ・ウェブサイトの情報を使って応答できるローカルLLMとチャットできます。他のソフトウェアのインストールは一切不要です。** 開発者John Bean氏(GitHubハンドル johnbean393)が作成し、MITライセンスで公開されているSidekickは、内蔵の[llama.cpp](https://github.com/ggml-org/llama.cpp)エンジンを通じてApple Silicon Mac上で完全に動作するほか、OpenAI、Anthropic、Google AI Studio、DeepSeek、GroqなどのクラウドプロバイダーにAPI経由で接続することもできます。',
+    leadAnswerBlock: '**Sidekickは、無料・オープンソースのネイティブmacOSアプリで、自分のファイル・フォルダ・ウェブサイトの情報を使って応答できるローカルLLMとチャットできます。他のソフトウェアのインストールは一切不要です。** 開発者John Bean氏(GitHubハンドル johnbean393)が作成し、MITライセンスで公開されているSidekickは、内蔵の[llama.cpp](https://github.com/ggml-org/llama.cpp)エンジンを通じてApple Silicon Mac上でローカルモデルを実行するほか、OpenAI、Anthropic、Google AI Studio、DeepSeek、GroqなどのクラウドプロバイダーにAPI経由で接続することもできます。',
     quickAnswerTop: {
       ja: {
         question: 'Sidekickとは何で、料金はいくらですか?',
@@ -808,25 +1241,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '無料・オープンソース(MITライセンス)、アカウントやサブスクリプション不要',
           'Apple Silicon(M系)Mac専用のネイティブmacOSアプリ — Intel Mac、Windows、Linux版はなし',
           'llama.cppによる内蔵ローカル推論、最新のGGUFモデルに対応',
-          '自分のファイル・フォルダ・ウェブサイトを対象とした検索拡張生成(「Experts」)、すべてオンデバイスで処理',
+          '自分のファイル・フォルダ・ウェブサイトを対象とした検索拡張生成(「Experts」)、インデックスはMac上で作成',
           'クラウドプロバイダー接続は任意:OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq、その他OpenAI互換API',
-          'このレビュー時点でGitHubスター数3,300超(github.com/johnbean393/Sidekick、GitHub APIで確認済み)',
+          'macOS 15以降と8GB以上のRAMを備えたApple Silicon Macが必要',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: 'TL;DR', anchor: 'tldr' },
-      { label: 'Sidekickとは何か?', anchor: 'what-is-sidekick' },
-      { label: 'Sidekickは実際に何をするか?', anchor: 'what-sidekick-does' },
-      { label: '使用例', anchor: 'usage-examples' },
-      { label: 'Sidekickのダウンロード', anchor: 'download-links' },
-      { label: 'プラットフォーム・料金・ライセンス', anchor: 'platform-and-licensing' },
-      { label: 'Sidekickはどんな人向けか?', anchor: 'who-should-use-sidekick' },
-      { label: 'Sidekickが向いていないケース', anchor: 'not-good-for' },
-      { label: 'Sidekick評価時によくある誤解', anchor: 'common-mistakes' },
-      { label: '競合・代替ツール', anchor: 'competitors' },
-      { label: 'よくある質問', anchor: 'faq' },
+      {
+        label: 'TL;DR',
+        anchor: 'tldr',
+      },
+      {
+        label: 'Sidekickとは何か?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'Sidekickは実際に何をするか?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: '使用例',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'Sidekickのダウンロード',
+        anchor: 'download-links',
+      },
+      {
+        label: 'プラットフォーム・料金・ライセンス',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'Sidekickはどんな人向けか?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'Sidekickが向いていないケース',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'Sidekick評価時によくある誤解',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: '競合・代替ツール',
+        anchor: 'competitors',
+      },
+      {
+        label: 'よくある質問',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -834,8 +1300,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR — 2026年のSidekick',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekickは、無料・オープンソース(MIT)のネイティブmacOSアプリで、Apple Silicon Mac向けに内蔵llama.cppエンジンでローカルLLMとチャットでき、自分のファイル・フォルダ・ウェブサイトを使って質問に答えられ、GitHubスター数は3,300を超えています。' },
-          { type: 'plain-terms', text: 'Sidekickはダウンロードしてインストールすればすぐ使えるMacアプリで、ターミナルやPythonのセットアップは不要です。AIモデルを自分のパソコンにダウンロードし、特定のフォルダ・ファイル・ウェブページを指定すればその内容について質問に答えてくれます。クラウドアカウントやサブスクリプションは不要ですが、後からクラウドAPIキーを任意で追加できます。' },
+          {
+            type: 'one-sentence',
+            text: `Sidekickは、無料・オープンソース(MIT)のネイティブmacOSアプリで、Apple Silicon Mac向けに内蔵llama.cppエンジンでローカルLLMとチャットでき、自分のファイル・フォルダ・ウェブサイトを使って質問に答えられ、GitHubスター数は${st_ja('sidekick', 'bare')}を超えています。`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekickはダウンロードしてインストールすればすぐ使えるMacアプリで、ターミナルやPythonのセットアップは不要です。AIモデルを自分のパソコンにダウンロードし、特定のフォルダ・ファイル・ウェブページを指定すればその内容について質問に答えてくれます。クラウドアカウントやサブスクリプションは不要ですが、後からクラウドAPIキーを任意で追加できます。',
+          },
         ],
         items: [
           'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))は無料・オープンソースのネイティブmacOSアプリで、クロスプラットフォームのElectronアプリではない',
@@ -844,10 +1316,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Apple Silicon(M系)Macが必須 — このレビューではIntel Mac、Windows、Linux版は見つからなかった',
           '内蔵のllama.cppエンジンでローカルモデルを実行し、カスタマイズ可能な「Experts」を通じて自分のファイル・フォルダ・ウェブサイトに対する検索拡張生成が可能',
           'OpenAI互換のAPI接続を通じて、OpenAI、Anthropic、Google AI Studio、DeepSeek、Groqなどのクラウドプロバイダーに任意で接続可能',
-          'GitHub APIによると、このレビュー時点でGitHubスター数は3,300超',
+          `GitHub APIによると、このレビュー時点でGitHubスター数は${st_ja('sidekick', 'bare')}超`,
+          '最新リリースは1.0.0-rc.18(2026年4月2日公開のプレリリース)。リポジトリの最後のコード変更は2026年5月24日で、2026年9月30日の更新はREADMEの修正のみ',
         ],
         callouts: [
-          { type: 'note', text: 'このレビューは[ローカルLLMソフトウェアディレクトリ](/ja/directory)にあるSidekickの項目を掘り下げたものです。他の数十のローカルAIツールとの比較概要はそちらを参照してください。本記事はSidekick自身のGitHubリポジトリ、README、セットアップガイドに基づいており、PromptQuorumによる実機ベンチマークではありません。' },
+          {
+            type: 'note',
+            text: 'このレビューは[ローカルLLMソフトウェアディレクトリ](/ja/directory)にあるSidekickの項目を掘り下げたものです。他の数十のローカルAIツールとの比較概要はそちらを参照してください。本記事はSidekick自身のGitHubリポジトリ、README、セットアップガイドに基づいており、PromptQuorumによる実機ベンチマークではありません。',
+          },
         ],
       },
       overview: {
@@ -860,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'リポジトリ:[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           'ライセンス:リポジトリ自身のLICENSEファイルで確認済みのMIT',
           'プラットフォーム:プロジェクト自身のセットアップガイドによるとApple Silicon(M系)Mac専用 — このレビューではIntel Mac、Windows、Linux版は見つからなかった',
-          '規模:GitHub APIによると、このレビュー時点でGitHubスター数3,300超',
+          `規模:GitHub APIによると、このレビュー時点でGitHubスター数${st_ja('sidekick', 'bare')}超`,
         ],
         note: '名称の注意点:このレビューは[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)、すなわちネイティブmacOSのローカルLLMチャットアプリを対象としています。「Sidekick」はよくあるプロジェクト名で、他の無関係なGitHubリポジトリも別のツールにこの名前を使っています。インストール前に、johnbean393/Sidekickであることを必ず確認してください。',
       },
@@ -869,14 +1345,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sidekickは実際に何をするか?',
         content: '**Sidekickは自分のMac上でローカルLLMを実行し、その上に検索拡張生成、ツール利用、その他いくつかの機能を重ね、すべてを1つのネイティブアプリに組み込んでいます。**',
         items: [
-          '**ローカルファーストのチャット** — 内蔵のllama.cppエンジンを通じてGGUFモデルをローカル実行するため、モデルをダウンロードすれば会話は完全にオフラインで行える',
-          '**「Experts」(検索拡張生成)** — 特定のファイル・フォルダ・ウェブサイトをSidekickに指定すると、関連する箇所を回答に取り込む。すべてオンデバイスで処理される',
-          '**クラウドプロバイダー接続** — OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq、その他OpenAI互換エンドポイントの自分のAPIキーを任意で追加し、クラウドモデルをローカルモデルと併用できる',
+          '**ローカルファーストのチャット** — 内蔵のllama.cppエンジンでGGUFモデルを実行するため、ダウンロード済みモデルとのチャットはインターネット接続なしで使える',
+          '**「Experts」(検索拡張生成)** — ファイル、フォルダ、ウェブサイト、Apple Mailのメールを指定すると、検索して関連箇所をモデルに渡し、回答の下にクリックできる参照を表示する。リモートモデルを選んだ場合、その箇所は提供元に送られる',
+          '**リモートモデル** — 自分のAPIキーで任意のOpenAI互換エンドポイントを利用可能:OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq、Mistral、OpenRouterなど。ドキュメントはローカルのOllamaやLM Studioサーバーも挙げている',
           '**関数呼び出し** — Sidekick自身のドキュメントでは、モデルが計算や動作を実行するために関数を呼び出す、逐次的なツール実行が説明されている',
           '**Deep Research** — Sidekick自身のプロジェクト説明によると、1つのクエリのために50〜80のウェブページにわたる情報を統合できる、複数ステップのリサーチエージェント',
           '**メモリー** — プロジェクト自身の機能一覧によると、別々の会話の間でもユーザーに関する情報を保持する',
           '**Canvasエディタ** — チャット形式でコードを受け取るだけでなく、ウェブサイトやコードを作成・選択的に編集できる内蔵エディタ',
-          '**画像生成** — プロジェクトのドキュメントによると、macOS 15.2以降ではCoreMLによる自動検出と画像生成が可能',
+          '**画像生成** — 内蔵CoreMLモデルが画像の依頼を検出する。READMEによるとmacOS 15.2以降とApple Intelligenceが必要',
+          '**ウェブ検索** — 標準はDuckDuckGo、自分のキーがあればTavily。ウェブ検索を有効にすると入力内容が第三者に渡る可能性があるとドキュメントに記載されている',
+          '**追加ツール** — ドキュメントにはDetector、Diagrammer、Inline Writing Assistant、Slide Studioも掲載されている',
         ],
         note: 'このレビューは、Sidekickの具体的な性能に関する主張(リサーチ統合の質、関数呼び出しの信頼性など)を実機ベンチマークで独自に検証していません。これらはプロジェクト自身が公表している機能です。特定の主張を信頼する前に、[SidekickのGitHubリポジトリ](https://github.com/johnbean393/Sidekick)で最新の機能一覧を直接確認してください。',
       },
@@ -886,12 +1364,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'これらは、上記のSidekickの公表機能に基づく具体的なワークフローであり、仮定の使用例ではありません。',
         subsections: [
           {
-            title: '完全オフラインでローカルモデルとチャットする',
-            content: 'Sidekickをインストールし、自分のMacのメモリに合ったサイズのGGUFモデルをダウンロードします(Sidekick自身のドキュメントでは、Qwenファミリーなど最新モデルへの対応が記載されています)。モデルのダウンロード後は完全にインターネットを切断できます。会話はSidekickの内蔵llama.cppエンジンを通じて行われるため、何もMacの外に出ません。',
+            title: '接続なしでローカルモデルとチャットする',
+            content: 'Sidekickをインストールしてモデルをダウンロードし(設定画面がMacに合う標準モデルを選べる)、チャットを始める。ローカルモデルを使いウェブ検索をオフにすれば、入力は内蔵エンジンがMac上で処理するので、接続なしで作業できる。',
           },
           {
             title: 'ドキュメントフォルダに対する「Expert」を作成する',
-            content: 'Sidekickの検索拡張生成機能を、PDFやメモなどの特定のフォルダに向けて、その内容について質問します。Sidekickは関連する箇所をオンデバイスで取得し、モデルの回答に取り込みます。ドキュメントをどこにもアップロードすることはありません。',
+            content: 'PDFやメモのフォルダからExpertを作り、内容について質問する。Sidekickは関連箇所を取り出し、クリックして原文を開ける参照を表示する。ローカルモデルなら、その箇所はMac上で処理される。',
           },
           {
             title: '難しいタスク向けにクラウドAPIキーを追加する',
@@ -903,24 +1381,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'Sidekickのダウンロード',
         content: '**Sidekickは、Homebrewまたは直接ダウンロードで無料でインストールでき、ソースコードはGitHubで公開されています。**',
-        columns: ['プラットフォーム', 'ダウンロード'],
-        rows: [
-          { 'プラットフォーム': 'macOS(Apple Silicon) — Homebrew', 'ダウンロード': '`brew install --cask arcadi4/tap/sidekick`' },
-          { 'プラットフォーム': 'macOS(Apple Silicon) — 直接ダウンロード', 'ダウンロード': '[Sidekickセットアップガイド](https://github.com/johnbean393/Sidekick)' },
-          { 'プラットフォーム': 'GitHubリポジトリ(ソースコード、MIT)', 'ダウンロード': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          'プラットフォーム',
+          'ダウンロード',
         ],
-        note: 'プロジェクト自身のセットアップガイドによると、Sidekickには8GB以上のRAMを搭載したApple Silicon(M系)Macが必要で、Intel Mac、Windows、Linux版はありません。どのローカルモデルを快適に実行できるかはモデルごとに異なる別の制約です。ダウンロード前に、GGUFモデルのサイズを自分のMacのメモリと照らし合わせて確認してください。インストール手順はリリースごとに変わる可能性があるため、実行前にGitHubリポジトリで最新のインストール方法を確認してください。',
+        rows: [
+          {
+            'プラットフォーム': 'macOS(Apple Silicon) — Homebrew',
+            'ダウンロード': '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            'プラットフォーム': 'macOS(Apple Silicon) — 直接ダウンロード',
+            'ダウンロード': '[ディスクイメージ(Sidekick.1.0.0-rc.18.dmg、プレリリース)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [セットアップガイド](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            'プラットフォーム': 'GitHubリポジトリ(ソースコード、MIT)',
+            'ダウンロード': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            'プラットフォーム': '公式サイトとドキュメント',
+            'ダウンロード': '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: 'プロジェクトのセットアップガイドによると、SidekickにはApple Silicon Mac、8GB以上のRAM、macOS 15.0以降が必要です。READMEが示すHomebrewのcaskはサードパーティのtap([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb))にあります。GitHubのリリースはすべてプレリリース扱いです。実行できるモデルの大きさはMacのメモリ次第です。',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: 'プラットフォーム・料金・ライセンス',
-        columns: ['項目', 'Sidekickの記載内容'],
+        columns: [
+          '項目',
+          'Sidekickの記載内容',
+        ],
         rows: [
-          { '項目': 'プラットフォーム', 'Sidekickの記載内容': 'プロジェクト自身のセットアップガイドによると、Apple Silicon(M系)Mac専用のネイティブmacOSアプリ — Intel Mac、Windows、Linux版はなし。' },
-          { '項目': '料金', 'Sidekickの記載内容': '無料・オープンソース。クラウドプロバイダー接続は任意で、APIキーを追加した場合はそのプロバイダーに直接料金を支払う。Sidekick自体に有料プランはない。' },
-          { '項目': 'ライセンス', 'Sidekickの記載内容': 'リポジトリ自身のLICENSEファイルで確認済みのMITライセンス。' },
-          { '項目': '要件', 'Sidekickの記載内容': 'プロジェクトのドキュメントによると、8GB以上のRAMを搭載したApple Silicon Macが必要。画像生成にはさらにmacOS 15.2以降が必要。' },
+          {
+            '項目': 'プラットフォーム',
+            'Sidekickの記載内容': 'プロジェクト自身のセットアップガイドによると、Apple Silicon(M系)Mac専用のネイティブmacOSアプリ — Intel Mac、Windows、Linux版はなし。',
+          },
+          {
+            '項目': '料金',
+            'Sidekickの記載内容': '無料・オープンソース。クラウドプロバイダー接続は任意で、APIキーを追加した場合はそのプロバイダーに直接料金を支払う。Sidekick自体に有料プランはない。',
+          },
+          {
+            '項目': 'ライセンス',
+            'Sidekickの記載内容': 'リポジトリ自身のLICENSEファイルで確認済みのMITライセンス。',
+          },
+          {
+            '項目': '要件',
+            'Sidekickの記載内容': 'Apple Silicon Mac、RAM 8GB以上、macOS 15.0以降。画像生成にはmacOS 15.2とApple Intelligenceが必要。',
+          },
+          {
+            '項目': 'バージョンと更新',
+            'Sidekickの記載内容': '1.0.0-rc.18(プレリリース、2026年4月2日)。最後のコード変更は2026年5月24日、README修正は2026年9月30日。',
+          },
         ],
         note: 'コンプライアンスや購入の判断でこの表を利用する前に、[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)で最新の要件とライセンスを直接確認してください。',
       },
@@ -933,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'こんな人はSidekickを使うべき',
             list: [
               'Apple Silicon Macを所有し、クロスプラットフォームのElectronアプリではなくネイティブアプリを求めている',
-              '自分のファイル・フォルダ・ウェブサイトをどこにもアップロードせず、ローカルモデルとチャットしたい',
+              'ファイル、フォルダ、ウェブサイトをクラウドサービスに先にアップロードせず、ローカルモデルとチャットしたい人',
               'ターミナルやPythonベースのセットアップよりも、Homebrewまたは直接ダウンロードによるワンステップのインストールを好む',
               'アプリを切り替えずに、後からクラウドプロバイダーのAPIキーを追加する選択肢が欲しい',
               '基本的なチャットに加えて、Canvasエディタ、関数呼び出し、複数ステップのリサーチエージェントなどの内蔵機能に関心がある',
@@ -972,16 +1485,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '「Sidekick」はよくあるオープンソースのプロジェクト名です。インストール前に、他のいくつかの無関係な「sidekick」リポジトリではなく、[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)を見ていることを必ず確認してください。',
           },
           {
-            title: '誤解2:SidekickがIntel Macや他のOSでも動くと思い込む',
-            content: 'Sidekickは自身のセットアップガイドによると、Apple Silicon(M系)Mac専用に構築されています。このレビューではIntel Mac、Windows、Linux版は見つかりませんでした。自分のハードウェアとの互換性を前提とする前に、GitHubで現在の要件を確認してください。',
-          },
-          {
-            title: '誤解3:すべての機能にクラウド接続が必要だと思い込む',
-            content: 'コアのチャット機能と検索拡張生成の「Experts」機能は、内蔵のllama.cppエンジンを通じて完全にオンデバイスで動作します。クラウドプロバイダー接続は、自分のMacでローカルに実行できるより大きなモデルを使いたいときのための任意機能です。',
-          },
-          {
-            title: '誤解4:Sidekickが資金調達済みの企業に支えられていると思い込む',
-            content: 'このレビューでは、Sidekickを支える資金調達ラウンドや商業企業の証拠は見つかりませんでした。特定の、日付が明記された情報源がない限り、開発者John Bean氏による独立して保守されているオープンソースプロジェクトとして扱ってください。',
+            title: '誤解2:すべての機能にクラウド接続が必要だと思い込む',
+            content: 'チャットと「Experts」は内蔵のローカルエンジンで動作する。ウェブ検索、Deep Research、リモートモデルには接続が必要で、関係するサービスにデータが送られる。',
           },
         ],
       },
@@ -989,13 +1494,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: '競合・代替ツール',
         content: '**ネイティブでローカルファーストなMacチャットアプリの中では、SidekickはEnchantedやBoltAIと最も直接的に比較でき、クロスプラットフォームの代替としてMsty、類似の検索拡張アプローチを持つドキュメント特化の競合としてKhojが挙げられます。**',
-        columns: ['ツール', '主な特徴', 'リンク'],
+        columns: [
+          'ツール',
+          '主な特徴',
+          'リンク',
+        ],
         itemHeadings: true,
         rows: [
-          { 'ツール': 'Enchanted', '主な特徴': 'Ollama経由のローカルモデル向けオープンソース・ネイティブmacOS/iOSチャットクライアント', 'リンク': '[Enchantedレビュー](/ja/power-local-llm/enchanted-review)' },
-          { 'ツール': 'BoltAI', '主な特徴': 'システム全体のショートカットと複数プロバイダー対応を備えたネイティブmacOS AIチャットアプリ', 'リンク': '[BoltAIレビュー](/ja/power-local-llm/boltai-review)' },
-          { 'ツール': 'Msty', '主な特徴': '内蔵RAGを備えたクロスプラットフォーム(macOS/Windows/Linux)のローカル・クラウド両対応チャットクライアント', 'リンク': '[Mstyレビュー](/ja/power-local-llm/msty-review)' },
-          { 'ツール': 'Khoj', '主な特徴': '個人ファイルに対する検索を備えた、セルフホスト型のドキュメント特化AIアシスタント', 'リンク': '[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            'ツール': 'Enchanted',
+            '主な特徴': 'Ollama経由のローカルモデル向けオープンソース・ネイティブmacOS/iOSチャットクライアント',
+            'リンク': '[Enchantedレビュー](/ja/power-local-llm/enchanted-review)',
+          },
+          {
+            'ツール': 'BoltAI',
+            '主な特徴': 'システム全体のショートカットと複数プロバイダー対応を備えたネイティブmacOS AIチャットアプリ',
+            'リンク': '[BoltAIレビュー](/ja/power-local-llm/boltai-review)',
+          },
+          {
+            'ツール': 'Msty',
+            '主な特徴': '内蔵RAGを備えたクロスプラットフォーム(macOS/Windows/Linux)のローカル・クラウド両対応チャットクライアント',
+            'リンク': '[Mstyレビュー](/ja/power-local-llm/msty-review)',
+          },
+          {
+            'ツール': 'Khoj',
+            '主な特徴': '個人ファイルに対する検索を備えた、セルフホスト型のドキュメント特化AIアシスタント',
+            'リンク': '[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: 'これはローカルチャットアプリの網羅的なリストではありません。Sidekick自身のディレクトリ項目を含む、定期的に更新される完全なカタログは[ローカルLLMソフトウェアディレクトリ](/ja/directory)を参照してください。',
       },
@@ -1003,24 +1528,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'Sidekickとは何ですか?', a: 'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))は、無料・オープンソース(MIT)のネイティブmacOSアプリで、ローカルLLMとチャットしながら自分のファイル・フォルダ・ウェブサイトを使って質問に答えられます。' },
-          { q: 'Sidekickは無料ですか?', a: 'はい、Sidekick自体はMITライセンスの無料・オープンソースです。任意のクラウドプロバイダー(OpenAI、Anthropicなど)を接続すると、そのプロバイダーが直接請求する料金がかかりますが、Sidekickが追加で料金を上乗せすることはありません。' },
-          { q: 'Sidekickのインストール方法は?', a: 'プロジェクト自身のドキュメントによると、Homebrewで`brew install --cask arcadi4/tap/sidekick`を実行するか、SidekickのGitHubリポジトリからリンクされた直接ダウンロードを使用します。いずれもApple Silicon Macが必要です。' },
-          { q: 'SidekickはIntel Mac、Windows、Linuxで動きますか?', a: 'いいえ。このレビューではIntel Mac、Windows、Linux版は見つかりませんでした。SidekickはApple Silicon(M系)Mac専用に構築されています。' },
-          { q: 'Sidekickにインターネット接続は必要ですか?', a: 'コアのチャットとファイル・フォルダ検索には不要です。モデルをダウンロードすれば、Sidekickは内蔵のllama.cppエンジンを通じて完全にオンデバイスで動作します。インターネット接続が必要なのは、任意のクラウドプロバイダーAPIキーを追加する場合のみです。' },
-          { q: 'Sidekickはどのローカルモデルに対応していますか?', a: 'Sidekickは内蔵のllama.cppエンジンを通じてGGUFモデルを実行し、プロジェクト自身のドキュメントによるとQwenファミリーなど最新のモデルにも対応しています。テスト済みモデルの最新一覧はGitHubリポジトリを確認してください。' },
-          { q: 'Sidekickの開発者は誰ですか?', a: '開発者John Bean氏(GitHubハンドル johnbean393)が、独立したオープンソースプロジェクトとしてSidekickを作成・保守しています。' },
-          { q: 'Sidekickは自分のファイルについての質問に答えられますか?', a: 'はい、「Experts」機能を通じて可能です。指定したファイル・フォルダ・ウェブサイトに対する検索拡張生成を、すべてオンデバイスで処理します。' },
-          { q: 'Sidekickの最低ハードウェア要件は?', a: 'プロジェクト自身のセットアップガイドによると、8GB以上のRAMを搭載したApple Silicon(M系)Macです。どの具体的なローカルモデルが快適に動くかは、そのモデルのサイズと自分のMacのメモリとの関係次第です。' },
-          { q: 'PromptQuorumはSidekickの機能に関する主張を独自に検証しましたか?', a: 'このレビューはSidekick自身のGitHubリポジトリ、README、セットアップガイドに基づいており、PromptQuorumによる実機ベンチマークではありません。' },
+          {
+            q: 'Sidekickは無料ですか?',
+            a: 'はい、Sidekick自体はMITライセンスの無料・オープンソースです。任意のクラウドプロバイダー(OpenAI、Anthropicなど)を接続すると、そのプロバイダーが直接請求する料金がかかりますが、Sidekickが追加で料金を上乗せすることはありません。',
+          },
+          {
+            q: 'Sidekickのインストール方法は?',
+            a: 'プロジェクト自身のドキュメントによると、Homebrewで`brew install --cask arcadi4/tap/sidekick-ai`を実行するか、SidekickのGitHubリポジトリからリンクされた直接ダウンロードを使用します。いずれもApple Silicon Macが必要です。',
+          },
+          {
+            q: 'SidekickはIntel Mac、Windows、Linuxで動きますか?',
+            a: 'いいえ。このレビューではIntel Mac、Windows、Linux版は見つかりませんでした。SidekickはApple Silicon(M系)Mac専用に構築されています。',
+          },
+          {
+            q: 'Sidekickはオフラインで使えますか?',
+            a: 'ダウンロード済みのローカルモデルを使うチャットとファイル検索は可能です。ウェブ検索、Deep Research、リモートモデル、モデルのダウンロードにはインターネット接続が必要です。',
+          },
+          {
+            q: 'Sidekickはどのローカルモデルに対応していますか?',
+            a: 'Sidekickは内蔵のllama.cppエンジンを通じてGGUFモデルを実行し、プロジェクト自身のドキュメントによるとQwenファミリーなど最新のモデルにも対応しています。テスト済みモデルの最新一覧はGitHubリポジトリを確認してください。',
+          },
+          {
+            q: 'SidekickとChatGPTの違いは何ですか?',
+            a: 'ChatGPTはホスト型サービスで、Sidekickは自分のコンピュータでモデルを実行できるMacアプリです。回答の質はMacで動かせるモデルに左右され、自分のAPIキーでリモートモデルを追加することもできます。',
+          },
+          {
+            q: 'Sidekickは中国語に対応していますか?',
+            a: 'ソースコードには画面の大部分について簡体字中国語(zh-Hans)の翻訳が含まれています。回答の言語は選んだモデルによります。',
+          },
+          {
+            q: 'PromptQuorumはSidekickの機能に関する主張を独自に検証しましたか?',
+            a: 'このレビューはSidekick自身のGitHubリポジトリ、README、セットアップガイドに基づいており、PromptQuorumによる実機ベンチマークではありません。',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: '情報源',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick(GitHub)', description: '3,300を超えるスターを持つ、正式な、継続的に保守されているMITライセンスのソースコードリポジトリ。' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'Sidekick README', description: 'プロジェクト自身による機能・要件・インストール手順の説明。' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick(GitHub)',
+            description: `${st_ja('sidekick', 'bare')}を超えるスターを持つ、正式な、MITライセンスのソースコードリポジトリ。`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'Sidekick README',
+            description: 'プロジェクト自身による機能・要件・インストール手順の説明。',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'SidekickのGitHubリリース',
+            description: 'リリース履歴。1.0.0-rc.18は.dmgファイルで配布。',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Sidekickの導入ガイド',
+            description: 'ハードウェアとmacOSの要件、インストール手順。',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Sidekickのウェブ検索ドキュメント',
+            description: '検索プロバイダーと第三者への露出に関する注記。',
+          },
         ],
       },
       relatedReading: {
@@ -1039,25 +1609,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: '希望使用一款免费的原生应用程序,通过自己的文件、文件夹和网站与本地LLM对话的Mac用户',
     primaryTerm: 'Sidekick',
     title: 'Sidekick评测:一款免费的原生macOS本地AI聊天应用',
-    seoTitle: 'Sidekick评测:原生macOS本地AI聊天应用',
-    intro: 'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))是一款免费、开源、原生的macOS应用程序,可与本地LLM对话,并能从您自己的文件、文件夹和网站中提取信息,无需安装其他任何软件。它基于[llama.cpp](https://github.com/ggml-org/llama.cpp)构建以实现本地推理,专为Apple Silicon Mac设计,GitHub星标数超过3,300。本评测介绍Sidekick实际能做什么、如何安装,以及适合哪些人使用。',
-    metaDescription: 'Sidekick是一款免费、开源的原生macOS应用,可通过您自己的文件和文件夹与本地LLM对话。以下是它的安装方式、功能表现,以及适合哪些人使用。',
+    seoTitle: 'Sidekick是什么?Mac本地AI应用评测与安装',
+    intro: `Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))是一款免费、开源、原生的macOS应用程序,可与本地LLM对话,并能从您自己的文件、文件夹和网站中提取信息,无需安装其他任何软件。它基于[llama.cpp](https://github.com/ggml-org/llama.cpp)构建以实现本地推理,专为Apple Silicon Mac设计,GitHub星标数超过${st_zh('sidekick', 'bare')}。本评测介绍Sidekick实际能做什么、如何安装,以及适合哪些人使用。`,
+    metaDescription: 'Sidekick是什么?一款免费开源的Mac本地AI应用,可基于你的文件和文件夹对话,界面支持简体中文。本文介绍安装方法、macOS要求与局限。',
     readTime: '阅读约10分钟',
+    heroImage: '/images/sidekick-review-hero-zh.webp',
     targetKeywords: [
       'Sidekick 评测',
       'Sidekick macOS AI应用',
       'Sidekick vs Enchanted',
       'Mac本地LLM文件对话',
       '原生macOS本地AI应用',
+      'sidekick是什么',
+      'sidekick 中文',
     ],
-    leadAnswerBlock: '**Sidekick是一款免费、开源、原生的macOS应用,让您可以与本地LLM对话,该模型能够使用您自己的文件、文件夹和网站中的信息作答,无需安装任何其他软件。** 由开发者John Bean(johnbean393)创建,采用MIT许可证发布,Sidekick通过内置的[llama.cpp](https://github.com/ggml-org/llama.cpp)引擎完全运行在Apple Silicon Mac上,同时也可以通过API连接OpenAI、Anthropic、Google AI Studio、DeepSeek和Groq等云端服务商。',
+    leadAnswerBlock: '**Sidekick是一款免费、开源、原生的macOS应用,让您可以与本地LLM对话,该模型能够使用您自己的文件、文件夹和网站中的信息作答,无需安装任何其他软件。** 由开发者John Bean(johnbean393)创建,采用MIT许可证发布,Sidekick通过内置的[llama.cpp](https://github.com/ggml-org/llama.cpp)引擎在Apple Silicon Mac上运行本地模型,同时也可以通过API连接OpenAI、Anthropic、Google AI Studio、DeepSeek和Groq等云端服务商。',
     quickAnswerTop: {
       zh: {
         question: 'Sidekick是什么,它的价格是多少?',
@@ -1066,25 +1639,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '免费且开源(MIT许可证),无需账号或订阅',
           '仅支持Apple Silicon(M系列)Mac的原生macOS应用——没有Intel Mac、Windows或Linux版本',
           '通过内置的llama.cpp引擎实现本地推理,支持现代GGUF模型',
-          '针对您自己的文件、文件夹和网站的检索增强生成功能("Experts"),完全在本地设备上运行',
+          '针对您自己的文件、文件夹和网站的检索增强生成功能("Experts"),索引在你的Mac上建立',
           '可选连接云端服务商:OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq及其他兼容OpenAI的API',
-          '截至本评测时,GitHub星标数超过3,300(github.com/johnbean393/Sidekick,已通过GitHub API核实)',
+          '需要Apple Silicon Mac、macOS 15或更高版本以及至少8 GB内存',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: '核心要点', anchor: 'tldr' },
-      { label: 'Sidekick是什么?', anchor: 'what-is-sidekick' },
-      { label: 'Sidekick实际能做什么?', anchor: 'what-sidekick-does' },
-      { label: '使用示例', anchor: 'usage-examples' },
-      { label: '下载Sidekick', anchor: 'download-links' },
-      { label: '平台、价格与许可', anchor: 'platform-and-licensing' },
-      { label: 'Sidekick适合哪些人?', anchor: 'who-should-use-sidekick' },
-      { label: 'Sidekick不适合哪些场景', anchor: 'not-good-for' },
-      { label: '评估Sidekick时的常见误区', anchor: 'common-mistakes' },
-      { label: '竞品与替代方案', anchor: 'competitors' },
-      { label: 'FAQ', anchor: 'faq' },
+      {
+        label: '核心要点',
+        anchor: 'tldr',
+      },
+      {
+        label: 'Sidekick是什么?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'Sidekick实际能做什么?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: '使用示例',
+        anchor: 'usage-examples',
+      },
+      {
+        label: '下载Sidekick',
+        anchor: 'download-links',
+      },
+      {
+        label: '平台、价格与许可',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'Sidekick适合哪些人?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'Sidekick不适合哪些场景',
+        anchor: 'not-good-for',
+      },
+      {
+        label: '评估Sidekick时的常见误区',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: '竞品与替代方案',
+        anchor: 'competitors',
+      },
+      {
+        label: 'FAQ',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -1092,8 +1698,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点 — 2026年的Sidekick',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekick是一款免费、开源(MIT)的原生macOS应用,专为Apple Silicon Mac设计,通过内置的llama.cpp引擎与本地LLM对话,并能使用您自己的文件、文件夹和网站中的信息回答问题,GitHub星标数超过3,300。' },
-          { type: 'plain-terms', text: 'Sidekick是一款下载、安装后即可运行的Mac应用,无需终端或Python环境配置。它会将AI模型下载到您自己的电脑上,让您指定特定的文件夹、文件或网页,使其能够回答相关问题——不需要云端账号或订阅,不过您也可以之后选择性地添加云端API密钥。' },
+          {
+            type: 'one-sentence',
+            text: `Sidekick是一款免费、开源(MIT)的原生macOS应用,专为Apple Silicon Mac设计,通过内置的llama.cpp引擎与本地LLM对话,并能使用您自己的文件、文件夹和网站中的信息回答问题,GitHub星标数超过${st_zh('sidekick', 'bare')}。`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekick是一款下载、安装后即可运行的Mac应用,无需终端或Python环境配置。它会将AI模型下载到您自己的电脑上,让您指定特定的文件夹、文件或网页,使其能够回答相关问题——不需要云端账号或订阅,不过您也可以之后选择性地添加云端API密钥。',
+          },
         ],
         items: [
           'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))是一款免费、开源的原生macOS应用——不是跨平台的Electron应用',
@@ -1102,10 +1714,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '需要一台Apple Silicon(M系列)Mac——本评测未发现Intel Mac、Windows或Linux版本',
           '通过内置的llama.cpp引擎运行本地模型,并可通过可自定义的"Experts"功能针对您自己的文件、文件夹和网站进行检索增强生成',
           '可选择通过兼容OpenAI的API连接方式接入云端服务商——OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq',
-          '截至本评测时,根据GitHub API,GitHub星标数超过3,300',
+          `截至本评测时,根据GitHub API,GitHub星标数超过${st_zh('sidekick', 'bare')}`,
+          '最新版本为1.0.0-rc.18,是2026年4月2日发布的预发布版。仓库最后一次代码改动在2026年5月24日;2026年9月30日的更新仅修正了README',
         ],
         callouts: [
-          { type: 'note', text: '本评测是[本地LLM软件目录](/zh/directory)中Sidekick条目的深度补充——该页面提供了Sidekick与数十款其他本地AI工具的快速对比。本评测基于Sidekick自身的GitHub仓库、README和安装指南,并非PromptQuorum的实测基准测试。' },
+          {
+            type: 'note',
+            text: '本评测是[本地LLM软件目录](/zh/directory)中Sidekick条目的深度补充——该页面提供了Sidekick与数十款其他本地AI工具的快速对比。本评测基于Sidekick自身的GitHub仓库、README和安装指南,并非PromptQuorum的实测基准测试。',
+          },
         ],
       },
       overview: {
@@ -1118,7 +1734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '仓库地址:[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           '许可证:MIT,已通过仓库自身的LICENSE文件确认',
           '平台:根据项目自身的安装指南,仅支持Apple Silicon(M系列)Mac——本评测未发现Intel Mac、Windows或Linux版本',
-          '规模:截至本评测时,根据GitHub API,GitHub星标数超过3,300',
+          `规模:截至本评测时,根据GitHub API,GitHub星标数超过${st_zh('sidekick', 'bare')}`,
         ],
         note: '名称澄清:本评测介绍的是[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick),即原生macOS本地LLM聊天应用。"Sidekick"是一个常见的项目名称,其他一些无关的GitHub仓库也使用这个名字来命名不同的工具。安装前请务必确认您访问的是johnbean393/Sidekick这个特定仓库。',
       },
@@ -1127,14 +1743,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sidekick实际能做什么?',
         content: '**Sidekick在您的Mac上运行本地LLM,并在此基础上叠加了检索增强生成、工具调用等多项功能,全部内置于一款原生应用中。**',
         items: [
-          '**本地优先聊天** — 通过内置的llama.cpp引擎在本地运行GGUF模型,模型下载完成后对话可完全离线进行',
-          '**"Experts"(检索增强生成)** — 将Sidekick指向特定的文件、文件夹或网站,它会将相关内容片段提取到回答中,全部在本地设备上完成',
-          '**云端服务商连接** — 可选择添加您自己的OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq或其他兼容OpenAI的API密钥,在本地模型之外使用云端模型',
+          '**本地优先对话** — 通过内置llama.cpp引擎运行GGUF模型,已下载的模型可在没有网络连接时对话',
+          '**"Experts"(检索增强生成)** — 指定文件、文件夹、网站或Apple Mail邮件,Sidekick检索后把相关段落交给模型,并在回答下方给出可点击的引用。若选择远程模型,这些段落会发送给该服务商',
+          '**远程模型** — 用自己的API密钥连接任何兼容OpenAI的端点:OpenAI、Anthropic、Google AI Studio、DeepSeek、Groq、Mistral、OpenRouter等。文档还列出本地Ollama和LM Studio服务器',
           '**函数调用** — 根据Sidekick自身文档,支持顺序工具执行,让模型可以在回答过程中调用函数来执行计算或操作',
           '**深度研究** — 一个多步骤研究代理,根据Sidekick自身的项目介绍,单次查询可综合多达50–80个网页的信息',
           '**记忆功能** — 根据项目自身的功能列表,可在不同对话之间保留有关用户的信息',
           '**画布编辑器** — 一个内置编辑器,用于创建和有选择性地编辑网站与代码,而不仅仅是在聊天中接收代码',
-          '**图像生成** — 根据项目文档,在macOS 15.2及更高版本上,可通过CoreML自动检测并生成图像',
+          '**图像生成** — 内置CoreML模型识别图像请求;README称需要macOS 15.2或更高版本以及Apple Intelligence',
+          '**联网搜索** — 默认使用DuckDuckGo,也可用自己的密钥接入Tavily。文档提示,启用联网搜索时你的提问可能暴露给第三方',
+          '**附加工具** — 文档还列出Detector、Diagrammer、Inline Writing Assistant和Slide Studio',
         ],
         note: '本评测未通过实测基准测试独立验证Sidekick的具体性能说法(研究综合质量、函数调用可靠性)——这些均为项目方自行发布的功能说明。在依赖具体说法之前,请直接查看[Sidekick的GitHub仓库](https://github.com/johnbean393/Sidekick)获取当前的功能列表。',
       },
@@ -1144,12 +1762,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '以下是基于上述Sidekick已记录功能构建的具体工作流程——并非假设性的用例。',
         subsections: [
           {
-            title: '完全离线与本地模型对话',
-            content: '安装Sidekick,下载一个适合您Mac内存大小的GGUF模型(根据Sidekick自身文档,支持Qwen系列等现代模型),然后开始对话。模型下载完成后,您可以完全断开互联网连接——对话通过Sidekick内置的llama.cpp引擎运行,不会有任何内容离开您的Mac。',
+            title: '无网络时与本地模型对话',
+            content: '安装Sidekick,下载模型(设置界面可为你的Mac选择默认模型),即可开始对话。使用本地模型并关闭联网搜索时,提问由内置引擎在Mac上处理,因此无需联网。',
           },
           {
             title: '为一个文档文件夹创建"Expert"',
-            content: '将Sidekick的检索增强生成功能指向特定文件夹——例如一组PDF文件或笔记——然后询问其内容相关的问题。Sidekick会在本地设备上检索相关内容片段,并将其纳入模型的回答中,而不会将文档上传到任何地方。',
+            content: '用一个文件夹(例如PDF或笔记)创建Expert,然后就其内容提问。Sidekick取出相关段落并显示可点击打开原文的引用。使用本地模型时,这些段落在你的Mac上处理。',
           },
           {
             title: '为更复杂的任务添加云端API密钥',
@@ -1161,24 +1779,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: '下载Sidekick',
         content: '**Sidekick可通过Homebrew或直接下载免费安装,其源代码托管在GitHub上。**',
-        columns: ['平台', '下载方式'],
-        rows: [
-          { '平台': 'macOS(Apple Silicon)— Homebrew', '下载方式': '`brew install --cask arcadi4/tap/sidekick`' },
-          { '平台': 'macOS(Apple Silicon)— 直接下载', '下载方式': '[Sidekick安装指南](https://github.com/johnbean393/Sidekick)' },
-          { '平台': 'GitHub仓库(源代码,MIT)', '下载方式': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          '平台',
+          '下载方式',
         ],
-        note: '根据项目自身的安装指南,Sidekick需要一台至少配备8GB内存的Apple Silicon(M系列)Mac;没有Intel Mac、Windows或Linux版本。您能否流畅运行某个本地模型是一个独立的、取决于具体模型的限制——下载前请核对某个GGUF模型的大小与您Mac内存的关系。由于安装方式可能随版本更新而变化,请在运行任一命令前前往GitHub仓库确认当前的安装方法。',
+        rows: [
+          {
+            '平台': 'macOS(Apple Silicon)— Homebrew',
+            '下载方式': '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            '平台': 'macOS(Apple Silicon)— 直接下载',
+            '下载方式': '[磁盘映像(Sidekick.1.0.0-rc.18.dmg,预发布版)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [设置指南](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            '平台': 'GitHub仓库(源代码,MIT)',
+            '下载方式': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            '平台': '官方网站与文档',
+            '下载方式': '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: '根据项目的设置指南,Sidekick需要Apple Silicon Mac、至少8 GB内存和macOS 15.0或更高版本。README给出的Homebrew cask位于第三方tap([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb))。GitHub上的所有版本都标记为预发布版。可运行的模型大小取决于Mac的内存。',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: '平台、价格与许可',
-        columns: ['方面', 'Sidekick的官方说明'],
+        columns: [
+          '方面',
+          'Sidekick的官方说明',
+        ],
         rows: [
-          { '方面': '平台', 'Sidekick的官方说明': '根据项目自身的安装指南,仅为Apple Silicon(M系列)Mac提供的原生macOS应用——没有Intel Mac、Windows或Linux版本。' },
-          { '方面': '费用', 'Sidekick的官方说明': '免费且开源。云端服务商连接是可选的——如果您添加API密钥,费用直接向该服务商支付;Sidekick本身没有付费套餐。' },
-          { '方面': '许可', 'Sidekick的官方说明': 'MIT许可证,已通过仓库自身的LICENSE文件确认。' },
-          { '方面': '系统要求', 'Sidekick的官方说明': '根据项目文档,需要至少8GB内存的Apple Silicon Mac;图像生成功能另需macOS 15.2或更高版本。' },
+          {
+            '方面': '平台',
+            'Sidekick的官方说明': '根据项目自身的安装指南,仅为Apple Silicon(M系列)Mac提供的原生macOS应用——没有Intel Mac、Windows或Linux版本。',
+          },
+          {
+            '方面': '费用',
+            'Sidekick的官方说明': '免费且开源。云端服务商连接是可选的——如果您添加API密钥,费用直接向该服务商支付;Sidekick本身没有付费套餐。',
+          },
+          {
+            '方面': '许可',
+            'Sidekick的官方说明': 'MIT许可证,已通过仓库自身的LICENSE文件确认。',
+          },
+          {
+            '方面': '系统要求',
+            'Sidekick的官方说明': 'Apple Silicon Mac,内存8 GB以上,macOS 15.0或更高版本;图像生成需要macOS 15.2和Apple Intelligence。',
+          },
+          {
+            '方面': '版本与更新',
+            'Sidekick的官方说明': '1.0.0-rc.18(预发布版,2026年4月2日)。最后一次代码改动为2026年5月24日;README修正为2026年9月30日。',
+          },
         ],
         note: '在依据本表做出合规或购买决策之前,请直接在[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)上核实当前的系统要求和许可信息。',
       },
@@ -1191,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '适合您,如果您',
             list: [
               '拥有一台Apple Silicon Mac,并希望使用原生应用而不是跨平台的Electron应用',
-              '希望通过自己的文件、文件夹或网站与本地模型对话,而不将其上传到任何地方',
+              '希望用本地模型处理自己的文件、文件夹或网站,而不必先上传到云服务',
               '相比基于终端或Python的配置,更偏好一步式的Homebrew或直接下载安装',
               '希望之后可以选择添加云端服务商API密钥,而无需切换应用',
               '对内置的额外功能感兴趣,例如画布编辑器、函数调用或多步骤研究代理,而不只是基础聊天',
@@ -1230,16 +1883,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '"Sidekick"是一个常见的开源项目名称。安装前请务必确认您查看的是[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)这一特定仓库,而不是其他若干个无关的"sidekick"仓库之一。',
           },
           {
-            title: '误区二:假设Sidekick可在Intel Mac或其他操作系统上运行',
-            content: '根据其自身的安装指南,Sidekick专为Apple Silicon(M系列)Mac构建。本评测未发现Intel Mac、Windows或Linux版本——在假设与您的硬件兼容之前,请前往GitHub核实当前的系统要求。',
-          },
-          {
-            title: '误区三:假设所有功能都需要云端连接',
-            content: '核心聊天功能和检索增强的"Experts"功能完全通过内置的llama.cpp引擎在本地设备上运行。云端服务商连接是可选功能,适用于您需要比Mac本地运行能力更大的模型时。',
-          },
-          {
-            title: '误区四:假设Sidekick背后有获得融资的公司支持',
-            content: '本评测未发现Sidekick背后存在融资轮次或商业公司的证据——除非您找到具体、有日期标注的相反来源,否则应将其视为开发者John Bean独立维护的开源项目。',
+            title: '误区二:假设所有功能都需要云端连接',
+            content: '对话和"Experts"由内置本地引擎完成。联网搜索、Deep Research和远程模型需要网络,并会向相关服务发送数据。',
           },
         ],
       },
@@ -1247,13 +1892,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: '竞品与替代方案',
         content: '**在原生、本地优先的Mac聊天应用中,Sidekick与Enchanted和BoltAI最具可比性,此外Msty是一款跨平台的替代选择,Khoj则是采用类似检索增强方式的文档处理类竞品。**',
-        columns: ['工具', '主要特点', '链接'],
+        columns: [
+          '工具',
+          '主要特点',
+          '链接',
+        ],
         itemHeadings: true,
         rows: [
-          { '工具': 'Enchanted', '主要特点': '开源的原生macOS和iOS聊天客户端,通过Ollama使用本地模型', '链接': '[Enchanted评测](/zh/power-local-llm/enchanted-review)' },
-          { '工具': 'BoltAI', '主要特点': '原生macOS AI聊天应用,支持系统级快捷键和多服务商接入', '链接': '[BoltAI评测](/zh/power-local-llm/boltai-review)' },
-          { '工具': 'Msty', '主要特点': '跨平台(macOS/Windows/Linux)本地与云端聊天客户端,内置RAG功能', '链接': '[Msty评测](/zh/power-local-llm/msty-review)' },
-          { '工具': 'Khoj', '主要特点': '自托管、文档处理型AI助手,可检索个人文件', '链接': '[Khoj评测](/zh/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            '工具': 'Enchanted',
+            '主要特点': '开源的原生macOS和iOS聊天客户端,通过Ollama使用本地模型',
+            '链接': '[Enchanted评测](/zh/power-local-llm/enchanted-review)',
+          },
+          {
+            '工具': 'BoltAI',
+            '主要特点': '原生macOS AI聊天应用,支持系统级快捷键和多服务商接入',
+            '链接': '[BoltAI评测](/zh/power-local-llm/boltai-review)',
+          },
+          {
+            '工具': 'Msty',
+            '主要特点': '跨平台(macOS/Windows/Linux)本地与云端聊天客户端,内置RAG功能',
+            '链接': '[Msty评测](/zh/power-local-llm/msty-review)',
+          },
+          {
+            '工具': 'Khoj',
+            '主要特点': '自托管、文档处理型AI助手,可检索个人文件',
+            '链接': '[Khoj评测](/zh/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: '这并非本地聊天应用的完整列表——请参阅[本地LLM软件目录](/zh/directory)获取完整的、定期更新的目录,其中也包含Sidekick自己的目录条目。',
       },
@@ -1261,24 +1926,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: 'Sidekick是什么?', a: 'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))是一款免费、开源(MIT)的原生macOS应用,可与本地LLM对话,并能使用您自己的文件、文件夹和网站中的信息回答问题。' },
-          { q: 'Sidekick是免费的吗?', a: '是的,Sidekick本身采用MIT许可证,免费且开源。连接可选的云端服务商(OpenAI、Anthropic等)需要支付该服务商直接向您收取的费用;Sidekick不会额外加收费用。' },
-          { q: '如何安装Sidekick?', a: '根据项目自身文档,可以通过Homebrew运行`brew install --cask arcadi4/tap/sidekick`,或使用Sidekick GitHub仓库中提供的直接下载链接。两种方式均需要一台Apple Silicon Mac。' },
-          { q: 'Sidekick可以在Intel Mac、Windows或Linux上运行吗?', a: '不可以。本评测未发现Intel Mac、Windows或Linux版本——Sidekick专为Apple Silicon(M系列)Mac构建。' },
-          { q: 'Sidekick需要联网吗?', a: '核心聊天和文件/文件夹检索功能不需要——模型下载完成后,Sidekick通过内置的llama.cpp引擎完全在本地设备上运行。只有在添加可选的云端服务商API密钥时才需要联网。' },
-          { q: 'Sidekick支持哪些本地模型?', a: '根据项目自身文档,Sidekick通过内置的llama.cpp引擎运行GGUF模型,包括Qwen系列等现代模型家族。请查看GitHub仓库获取当前的已测试模型列表。' },
-          { q: '谁创建了Sidekick?', a: '开发者John Bean(GitHub账号johnbean393)创建并维护Sidekick,这是一个独立的开源项目。' },
-          { q: 'Sidekick可以回答关于我自己文件的问题吗?', a: '可以,通过其"Experts"功能——针对您指定的文件、文件夹或网站进行检索增强生成,全部在本地设备上处理。' },
-          { q: 'Sidekick的最低硬件要求是什么?', a: '根据项目自身的安装指南,需要一台至少配备8GB内存的Apple Silicon(M系列)Mac。具体哪些本地模型能流畅运行,取决于该模型自身的大小与您Mac内存的关系。' },
-          { q: 'PromptQuorum是否独立测试过Sidekick的功能说法?', a: '本评测基于Sidekick自身的GitHub仓库、README和安装指南,而非PromptQuorum的实测基准测试。' },
+          {
+            q: 'Sidekick是免费的吗?',
+            a: '是的,Sidekick本身采用MIT许可证,免费且开源。连接可选的云端服务商(OpenAI、Anthropic等)需要支付该服务商直接向您收取的费用;Sidekick不会额外加收费用。',
+          },
+          {
+            q: '如何安装Sidekick?',
+            a: '根据项目自身文档,可以通过Homebrew运行`brew install --cask arcadi4/tap/sidekick-ai`,或使用Sidekick GitHub仓库中提供的直接下载链接。两种方式均需要一台Apple Silicon Mac。',
+          },
+          {
+            q: 'Sidekick可以在Intel Mac、Windows或Linux上运行吗?',
+            a: '不可以。本评测未发现Intel Mac、Windows或Linux版本——Sidekick专为Apple Silicon(M系列)Mac构建。',
+          },
+          {
+            q: 'Sidekick可以离线使用吗?',
+            a: '使用已下载的本地模型时,对话和文件检索可以离线。联网搜索、Deep Research、远程模型和下载模型需要网络。',
+          },
+          {
+            q: 'Sidekick支持哪些本地模型?',
+            a: '根据项目自身文档,Sidekick通过内置的llama.cpp引擎运行GGUF模型,包括Qwen系列等现代模型家族。请查看GitHub仓库获取当前的已测试模型列表。',
+          },
+          {
+            q: 'Sidekick和ChatGPT有什么区别?',
+            a: 'ChatGPT是托管服务;Sidekick是可在自己电脑上运行模型的Mac应用。回答质量取决于你的Mac能运行的模型,也可以用自己的API密钥添加远程模型。',
+          },
+          {
+            q: 'Sidekick支持中文吗?',
+            a: '源代码包含覆盖大部分界面的简体中文(zh-Hans)本地化。模型能用哪些语言回答,取决于你选择的模型。',
+          },
+          {
+            q: 'PromptQuorum是否独立测试过Sidekick的功能说法?',
+            a: '本评测基于Sidekick自身的GitHub仓库、README和安装指南,而非PromptQuorum的实测基准测试。',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: '参考来源',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick的GitHub仓库', description: '权威、持续维护的源代码仓库,采用MIT许可证,星标数超过3,300。' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'Sidekick README', description: '项目自身对其功能、系统要求和安装说明的描述。' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick的GitHub仓库',
+            description: `权威、正式的源代码仓库,采用MIT许可证,星标数超过${st_zh('sidekick', 'bare')}。`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'Sidekick README',
+            description: '项目自身对其功能、系统要求和安装说明的描述。',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'GitHub上的Sidekick版本',
+            description: '版本历史;1.0.0-rc.18以.dmg文件发布。',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Sidekick入门指南',
+            description: '硬件与macOS要求以及安装步骤。',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Sidekick联网搜索文档',
+            description: '搜索服务商及第三方暴露提示。',
+          },
         ],
       },
       relatedReading: {
@@ -1297,25 +2007,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: 'Propietarios de Mac que quieren una app nativa y gratuita para chatear con un LLM local usando sus propios archivos, carpetas y sitios web',
     primaryTerm: 'Sidekick',
     title: 'Sidekick Review: una app nativa y gratuita de chat con IA local para macOS',
-    seoTitle: 'Sidekick Review: chat con IA local nativo en macOS',
-    intro: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) es una aplicación nativa para macOS, gratuita y de código abierto, que chatea con un LLM local y puede incorporar información de tus propios archivos, carpetas y sitios web, sin necesitar ningún otro software. Está construida sobre [llama.cpp](https://github.com/ggml-org/llama.cpp) para la inferencia local y está diseñada específicamente para Macs con Apple Silicon, con más de 3.300 estrellas en GitHub. Esta review cubre qué hace realmente Sidekick, cómo instalarlo y para quién es adecuada.',
-    metaDescription: 'Sidekick es una app nativa para macOS, gratuita y de código abierto, que chatea con un LLM local sobre tus archivos y carpetas. Así se instala, qué hace y para quién es adecuada.',
+    seoTitle: 'Sidekick: qué es y review de la IA local para Mac',
+    intro: `Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) es una aplicación nativa para macOS, gratuita y de código abierto, que chatea con un LLM local y puede incorporar información de tus propios archivos, carpetas y sitios web, sin necesitar ningún otro software. Está construida sobre [llama.cpp](https://github.com/ggml-org/llama.cpp) para la inferencia local y está diseñada específicamente para Macs con Apple Silicon, con más de ${st_es('sidekick', 'bare')} estrellas en GitHub. Esta review cubre qué hace realmente Sidekick, cómo instalarlo y para quién es adecuada.`,
+    metaDescription: 'Qué es Sidekick: una app de IA local para Mac, gratuita y de código abierto, que chatea con tus archivos. Instalación, requisitos de macOS y límites.',
     readTime: '10 min de lectura',
+    heroImage: '/images/sidekick-review-hero-es.webp',
     targetKeywords: [
       'Sidekick review',
       'Sidekick app de IA para macOS',
       'Sidekick vs Enchanted',
       'chat con LLM local y archivos Mac',
       'app nativa de IA local para macOS',
+      'que es sidekick',
+      'sidekick mac',
     ],
-    leadAnswerBlock: '**Sidekick es una app nativa para macOS, gratuita y de código abierto, que te permite chatear con un LLM local capaz de responder usando información de tus propios archivos, carpetas y sitios web, sin instalar ningún otro software.** Creada por el desarrollador John Bean (johnbean393) y publicada bajo licencia MIT, Sidekick funciona enteramente en Macs con Apple Silicon a través de un motor [llama.cpp](https://github.com/ggml-org/llama.cpp) integrado, y también puede conectarse a proveedores en la nube como OpenAI, Anthropic, Google AI Studio, DeepSeek y Groq a través de sus APIs.',
+    leadAnswerBlock: '**Sidekick es una app nativa para macOS, gratuita y de código abierto, que te permite chatear con un LLM local capaz de responder usando información de tus propios archivos, carpetas y sitios web, sin instalar ningún otro software.** Creada por el desarrollador John Bean (johnbean393) y publicada bajo licencia MIT, Sidekick ejecuta modelos locales en Macs con Apple Silicon a través de un motor [llama.cpp](https://github.com/ggml-org/llama.cpp) integrado, y también puede conectarse a proveedores en la nube como OpenAI, Anthropic, Google AI Studio, DeepSeek y Groq a través de sus APIs.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Sidekick y cuánto cuesta?',
@@ -1324,25 +2037,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuita y de código abierto (licencia MIT), sin necesidad de cuenta ni suscripción',
           'App nativa para macOS solo en Macs con Apple Silicon (serie M) — sin versión para Intel Mac, Windows ni Linux',
           'Inferencia local integrada vía llama.cpp, con soporte para modelos GGUF modernos',
-          'Generación aumentada por recuperación ("Experts") sobre tus propios archivos, carpetas y sitios web, completamente en el dispositivo',
+          'Generación aumentada por recuperación ("Experts") sobre tus propios archivos, carpetas y sitios web, indexados en tu Mac',
           'Conexiones opcionales a proveedores en la nube: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq y otras APIs compatibles con OpenAI',
-          'Más de 3.300 estrellas en GitHub al momento de esta review (github.com/johnbean393/Sidekick, verificado vía la API de GitHub)',
+          'Requiere un Mac con Apple Silicon, macOS 15 o posterior y al menos 8 GB de RAM',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: 'Puntos clave', anchor: 'tldr' },
-      { label: '¿Qué es Sidekick?', anchor: 'what-is-sidekick' },
-      { label: '¿Qué hace realmente Sidekick?', anchor: 'what-sidekick-does' },
-      { label: 'Ejemplos de uso', anchor: 'usage-examples' },
-      { label: 'Descargar Sidekick', anchor: 'download-links' },
-      { label: 'Plataforma, precios y licencia', anchor: 'platform-and-licensing' },
-      { label: '¿Para quién es Sidekick?', anchor: 'who-should-use-sidekick' },
-      { label: 'Para qué no es buena Sidekick', anchor: 'not-good-for' },
-      { label: 'Errores comunes al evaluar Sidekick', anchor: 'common-mistakes' },
-      { label: 'Competidores y alternativas', anchor: 'competitors' },
-      { label: 'FAQ', anchor: 'faq' },
+      {
+        label: 'Puntos clave',
+        anchor: 'tldr',
+      },
+      {
+        label: '¿Qué es Sidekick?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: '¿Qué hace realmente Sidekick?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: 'Ejemplos de uso',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'Descargar Sidekick',
+        anchor: 'download-links',
+      },
+      {
+        label: 'Plataforma, precios y licencia',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: '¿Para quién es Sidekick?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'Para qué no es buena Sidekick',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'Errores comunes al evaluar Sidekick',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: 'Competidores y alternativas',
+        anchor: 'competitors',
+      },
+      {
+        label: 'FAQ',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -1350,8 +2096,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Puntos clave — Sidekick en 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekick es una app nativa para macOS, gratuita y de código abierto (MIT), para Macs con Apple Silicon, que chatea con un LLM local a través de un motor llama.cpp integrado y puede responder preguntas usando tus propios archivos, carpetas y sitios web, con más de 3.300 estrellas en GitHub.' },
-          { type: 'plain-terms', text: 'Sidekick es una app de Mac que descargas, instalas y ejecutas sin necesitar terminal ni configurar Python. Descarga un modelo de IA a tu propio equipo y te permite apuntarlo a carpetas, archivos o páginas web concretas para que pueda responder preguntas sobre ellos — sin cuenta en la nube ni suscripción, aunque más adelante puedes añadir opcionalmente una clave de API en la nube.' },
+          {
+            type: 'one-sentence',
+            text: `Sidekick es una app nativa para macOS, gratuita y de código abierto (MIT), para Macs con Apple Silicon, que chatea con un LLM local a través de un motor llama.cpp integrado y puede responder preguntas usando tus propios archivos, carpetas y sitios web, con más de ${st_es('sidekick', 'bare')} estrellas en GitHub.`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekick es una app de Mac que descargas, instalas y ejecutas sin necesitar terminal ni configurar Python. Descarga un modelo de IA a tu propio equipo y te permite apuntarlo a carpetas, archivos o páginas web concretas para que pueda responder preguntas sobre ellos — sin cuenta en la nube ni suscripción, aunque más adelante puedes añadir opcionalmente una clave de API en la nube.',
+          },
         ],
         items: [
           'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) es una app nativa para macOS, gratuita y de código abierto — no una app multiplataforma basada en Electron',
@@ -1360,10 +2112,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Requiere un Mac con Apple Silicon (serie M) — esta review no encontró versión para Intel Mac, Windows ni Linux',
           'Ejecuta modelos locales a través de un motor llama.cpp integrado, con generación aumentada por recuperación sobre tus propios archivos, carpetas y sitios web mediante "Experts" personalizables',
           'Puede conectarse opcionalmente a proveedores en la nube — OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq — mediante conexiones de API compatibles con OpenAI',
-          'Más de 3.300 estrellas en GitHub al momento de esta review, según la API de GitHub',
+          `Más de ${st_es('sidekick', 'bare')} estrellas en GitHub al momento de esta review, según la API de GitHub`,
+          'Última versión: 1.0.0-rc.18, una versión preliminar publicada el 2 de abril de 2026. El último cambio de código del repositorio es del 24 de mayo de 2026; la actualización del 30 de septiembre de 2026 solo corrigió el README',
         ],
         callouts: [
-          { type: 'note', text: 'Esta review es el complemento en profundidad de la entrada de Sidekick en el [Directorio de software de LLM local](/es/directory) — consulta esa página para ver cómo se compara Sidekick de un vistazo con docenas de otras herramientas de IA local. Se basa en el propio repositorio de GitHub, README y guía de instalación de Sidekick, no en benchmarks prácticos realizados por PromptQuorum.' },
+          {
+            type: 'note',
+            text: 'Esta review es el complemento en profundidad de la entrada de Sidekick en el [Directorio de software de LLM local](/es/directory) — consulta esa página para ver cómo se compara Sidekick de un vistazo con docenas de otras herramientas de IA local. Se basa en el propio repositorio de GitHub, README y guía de instalación de Sidekick, no en benchmarks prácticos realizados por PromptQuorum.',
+          },
         ],
       },
       overview: {
@@ -1376,7 +2132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Repositorio: [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           'Licencia: MIT, confirmada vía el propio archivo LICENSE del repositorio',
           'Plataforma: solo Macs con Apple Silicon (serie M), según la propia guía de instalación del proyecto — esta review no encontró versión para Intel Mac, Windows ni Linux',
-          'Escala: más de 3.300 estrellas en GitHub al momento de esta review, según la API de GitHub',
+          `Escala: más de ${st_es('sidekick', 'bare')} estrellas en GitHub al momento de esta review, según la API de GitHub`,
         ],
         note: 'Desambiguación: esta review cubre [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick), la app de chat con LLM local nativa para macOS. "Sidekick" es un nombre de proyecto habitual; otros repositorios de GitHub no relacionados también lo usan para herramientas distintas. Verifica que estás en johnbean393/Sidekick específicamente antes de instalar.',
       },
@@ -1385,14 +2141,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué hace realmente Sidekick?',
         content: '**Sidekick ejecuta un LLM local en tu Mac y añade generación aumentada por recuperación, uso de herramientas y algunas funciones más, todo integrado en una única app nativa.**',
         items: [
-          '**Chat local por defecto** — ejecuta modelos GGUF localmente a través de un motor llama.cpp integrado, de modo que las conversaciones pueden ocurrir completamente sin conexión una vez descargado un modelo',
-          '**"Experts" (generación aumentada por recuperación)** — apunta Sidekick a archivos, carpetas o sitios web concretos, y recupera pasajes relevantes para incluirlos en sus respuestas, completamente en el dispositivo',
-          '**Conexiones a proveedores en la nube** — opcionalmente añade tu propia clave de API para OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq u otros endpoints compatibles con OpenAI, para usar modelos en la nube junto a los locales',
+          '**Chat local por defecto** — ejecuta modelos GGUF con un motor llama.cpp integrado, así que el chat con un modelo descargado funciona sin conexión a Internet',
+          '**«Experts» (generación aumentada por recuperación)** — indica a Sidekick archivos, carpetas, sitios web o correos de Apple Mail; los rastrea y pasa al modelo los fragmentos relevantes, con referencias clicables bajo la respuesta. Si eliges un modelo remoto, esos fragmentos se envían a su proveedor',
+          '**Modelos remotos** — cualquier endpoint compatible con OpenAI, con tu propia clave de API: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, OpenRouter y otros. La documentación también cita servidores locales de Ollama y LM Studio',
           '**Llamadas a funciones** — la propia documentación de Sidekick describe la ejecución secuencial de herramientas, permitiendo que el modelo llame a funciones para realizar cálculos o acciones como parte de una respuesta',
           '**Deep Research** — un agente de investigación multipaso que, según la propia descripción del proyecto, puede sintetizar información de entre 50 y 80 páginas web para una sola consulta',
           '**Memoria** — retiene información sobre el usuario entre conversaciones distintas, según la propia lista de funciones del proyecto',
           '**Editor Canvas** — un editor integrado para crear y editar de forma selectiva sitios web y código, en lugar de recibir código solo en formato de chat',
-          '**Generación de imágenes** — detección automática y generación de imágenes vía CoreML en macOS 15.2 y posteriores, según la documentación del proyecto',
+          '**Generación de imágenes** — un modelo CoreML integrado detecta las peticiones de imagen; según el README requiere macOS 15.2 o posterior y Apple Intelligence',
+          '**Búsqueda web** — DuckDuckGo por defecto, o Tavily con tu clave. La documentación advierte que tu consulta puede quedar expuesta a terceros con la búsqueda web activada',
+          '**Herramientas adicionales** — la documentación también enumera Detector, Diagrammer, Inline Writing Assistant y Slide Studio',
         ],
         note: 'Esta review no verifica de forma independiente las afirmaciones específicas de rendimiento de Sidekick (calidad de la síntesis de investigación, fiabilidad de las llamadas a funciones) mediante benchmarking práctico — son funciones documentadas por el propio proyecto. Consulta directamente el [repositorio de GitHub de Sidekick](https://github.com/johnbean393/Sidekick) para la lista de funciones actual antes de confiar en una afirmación concreta.',
       },
@@ -1402,12 +2160,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Estos son flujos de trabajo concretos construidos a partir de las funciones documentadas de Sidekick anteriores, no casos de uso hipotéticos.',
         subsections: [
           {
-            title: 'Chatear con un modelo local completamente sin conexión',
-            content: 'Instala Sidekick, descarga un modelo GGUF de tamaño adecuado a la memoria de tu Mac (la propia documentación de Sidekick menciona soporte para modelos modernos como las versiones de la familia Qwen) y empieza a chatear. Una vez descargado el modelo, puedes desconectarte de internet por completo — la conversación se ejecuta a través del motor llama.cpp integrado de Sidekick, así que nada sale de tu Mac.',
+            title: 'Chatear con un modelo local sin conexión',
+            content: 'Instala Sidekick, descarga un modelo (la pantalla de configuración puede elegir uno para tu Mac) y empieza a chatear. Con un modelo local y la búsqueda web desactivada, el motor integrado procesa las consultas en tu Mac, por lo que puedes trabajar sin conexión.',
           },
           {
             title: 'Crear un "Expert" sobre una carpeta de documentos',
-            content: 'Apunta la función de generación aumentada por recuperación de Sidekick a una carpeta concreta — por ejemplo, un conjunto de PDFs o notas — y pregunta sobre su contenido. Sidekick recupera pasajes relevantes en el dispositivo y los incluye en la respuesta del modelo, sin subir los documentos a ningún sitio.',
+            content: 'Crea un Expert sobre una carpeta, por ejemplo con PDF o notas, y pregunta por su contenido. Sidekick recupera los fragmentos relevantes y muestra referencias en las que puedes hacer clic. Con un modelo local, los fragmentos se procesan en tu Mac.',
           },
           {
             title: 'Añadir una clave de API en la nube para tareas más exigentes',
@@ -1419,24 +2177,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'Descargar Sidekick',
         content: '**Sidekick se instala gratis vía Homebrew o una descarga directa, y su código fuente está en GitHub.**',
-        columns: ['Plataforma', 'Descarga'],
-        rows: [
-          { 'Plataforma': 'macOS (Apple Silicon) — Homebrew', 'Descarga': '`brew install --cask arcadi4/tap/sidekick`' },
-          { 'Plataforma': 'macOS (Apple Silicon) — descarga directa', 'Descarga': '[Guía de instalación de Sidekick](https://github.com/johnbean393/Sidekick)' },
-          { 'Plataforma': 'Repositorio de GitHub (código fuente, MIT)', 'Descarga': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          'Plataforma',
+          'Descarga',
         ],
-        note: 'Sidekick requiere un Mac con Apple Silicon (serie M) con al menos 8 GB de RAM, según la propia guía de instalación del proyecto; no tiene versión para Intel Mac, Windows ni Linux. Qué modelos locales puedes ejecutar cómodamente es una restricción distinta y específica de cada modelo — comprueba el tamaño de un archivo GGUF concreto frente a la memoria de tu Mac antes de descargarlo. Verifica el método de instalación vigente en el repositorio de GitHub antes de ejecutar cualquiera de los dos comandos, ya que las instrucciones de instalación pueden cambiar entre versiones.',
+        rows: [
+          {
+            Plataforma: 'macOS (Apple Silicon) — Homebrew',
+            Descarga: '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            Plataforma: 'macOS (Apple Silicon) — descarga directa',
+            Descarga: '[Imagen de disco (Sidekick.1.0.0-rc.18.dmg, versión preliminar)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [guía de instalación](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            Plataforma: 'Repositorio de GitHub (código fuente, MIT)',
+            Descarga: '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            Plataforma: 'Sitio oficial y documentación',
+            Descarga: '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: 'Según la guía del proyecto, Sidekick necesita un Mac con Apple Silicon, al menos 8 GB de RAM y macOS 15.0 o posterior. El cask de Homebrew que cita el README está en un tap de terceros ([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb)). Todas las versiones de GitHub están marcadas como preliminares. El tamaño de modelo posible depende de la memoria de tu Mac.',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: 'Plataforma, precios y licencia',
-        columns: ['Aspecto', 'Lo que indica Sidekick'],
+        columns: [
+          'Aspecto',
+          'Lo que indica Sidekick',
+        ],
         rows: [
-          { 'Aspecto': 'Plataforma', 'Lo que indica Sidekick': 'Una app nativa para macOS solo en Macs con Apple Silicon (serie M), según la propia guía de instalación del proyecto — sin versión para Intel Mac, Windows ni Linux.' },
-          { 'Aspecto': 'Costo', 'Lo que indica Sidekick': 'Gratuita y de código abierto. Las conexiones a proveedores en la nube son opcionales — pagas directamente a ese proveedor si añades una clave de API; Sidekick en sí no tiene ningún nivel de pago.' },
-          { 'Aspecto': 'Licencia', 'Lo que indica Sidekick': 'Licencia MIT, confirmada vía el propio archivo LICENSE del repositorio.' },
-          { 'Aspecto': 'Requisitos', 'Lo que indica Sidekick': 'Mac con Apple Silicon con al menos 8 GB de RAM; la generación de imágenes requiere además macOS 15.2 o posterior, según la documentación del proyecto.' },
+          {
+            Aspecto: 'Plataforma',
+            'Lo que indica Sidekick': 'Una app nativa para macOS solo en Macs con Apple Silicon (serie M), según la propia guía de instalación del proyecto — sin versión para Intel Mac, Windows ni Linux.',
+          },
+          {
+            Aspecto: 'Costo',
+            'Lo que indica Sidekick': 'Gratuita y de código abierto. Las conexiones a proveedores en la nube son opcionales — pagas directamente a ese proveedor si añades una clave de API; Sidekick en sí no tiene ningún nivel de pago.',
+          },
+          {
+            Aspecto: 'Licencia',
+            'Lo que indica Sidekick': 'Licencia MIT, confirmada vía el propio archivo LICENSE del repositorio.',
+          },
+          {
+            Aspecto: 'Requisitos',
+            'Lo que indica Sidekick': 'Mac con Apple Silicon, 8 GB de RAM o más, macOS 15.0 o posterior; la generación de imágenes requiere macOS 15.2 y Apple Intelligence.',
+          },
+          {
+            Aspecto: 'Versión y actualizaciones',
+            'Lo que indica Sidekick': '1.0.0-rc.18 (preliminar, 2 de abril de 2026). Último cambio de código el 24 de mayo de 2026; corrección del README el 30 de septiembre de 2026.',
+          },
         ],
         note: 'Verifica los requisitos y la licencia vigentes directamente en [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) antes de basarte en esta tabla para una decisión de cumplimiento o de compra.',
       },
@@ -1449,7 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Usa Sidekick si',
             list: [
               'tienes un Mac con Apple Silicon y quieres una app nativa en lugar de una app multiplataforma basada en Electron',
-              'quieres chatear con un modelo local sobre tus propios archivos, carpetas o sitios web sin subirlos a ningún sitio',
+              'Quieres chatear con un modelo local sobre tus archivos, carpetas o sitios web sin subirlos antes a un servicio en la nube',
               'prefieres una instalación en un solo paso vía Homebrew o descarga directa, en lugar de una configuración basada en terminal o en Python',
               'quieres la opción de añadir más adelante una clave de API de un proveedor en la nube sin cambiar de app',
               'te interesan extras integrados como un editor canvas, llamadas a funciones o un agente de investigación multipaso junto al chat básico',
@@ -1488,16 +2281,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '"Sidekick" es un nombre de proyecto de código abierto habitual. Verifica que estás viendo específicamente [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) — no uno de varios otros repositorios "sidekick" no relacionados — antes de instalar.',
           },
           {
-            title: 'Error 2: asumir que Sidekick funciona en Intel Mac u otros sistemas operativos',
-            content: 'Sidekick está construida específicamente para Macs con Apple Silicon (serie M), según su propia guía de instalación. Esta review no encontró versión para Intel Mac, Windows ni Linux — comprueba los requisitos vigentes en GitHub antes de asumir compatibilidad con tu hardware.',
-          },
-          {
-            title: 'Error 3: asumir que todas las funciones requieren conexión a la nube',
-            content: 'El chat principal y la función de recuperación "Experts" funcionan completamente en el dispositivo a través del motor llama.cpp integrado. Las conexiones a proveedores en la nube son opcionales, para cuando quieres un modelo más grande del que tu Mac puede ejecutar localmente.',
-          },
-          {
-            title: 'Error 4: asumir que Sidekick está respaldada por una empresa con financiación',
-            content: 'Esta review no encontró evidencia de una ronda de financiación ni de una empresa comercial detrás de Sidekick — trátala como un proyecto de código abierto mantenido de forma independiente por el desarrollador John Bean, salvo que encuentres una fuente concreta y fechada que indique lo contrario.',
+            title: 'Error 2: asumir que todas las funciones requieren conexión a la nube',
+            content: 'El chat y los «Experts» funcionan con el motor local integrado. La búsqueda web, Deep Research y los modelos remotos necesitan conexión y envían datos a los servicios implicados.',
           },
         ],
       },
@@ -1505,13 +2290,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: 'Competidores y alternativas',
         content: '**Dentro de las apps de chat nativas y locales para Mac, Sidekick es más directamente comparable a Enchanted y BoltAI, además de Msty como alternativa multiplataforma y Khoj como competidor centrado en documentos con un enfoque de recuperación similar.**',
-        columns: ['Herramienta', 'Conocida por', 'Enlace'],
+        columns: [
+          'Herramienta',
+          'Conocida por',
+          'Enlace',
+        ],
         itemHeadings: true,
         rows: [
-          { 'Herramienta': 'Enchanted', 'Conocida por': 'Cliente de chat nativo y de código abierto para macOS e iOS, para modelos locales vía Ollama', 'Enlace': '[Enchanted Review](/es/power-local-llm/enchanted-review)' },
-          { 'Herramienta': 'BoltAI', 'Conocida por': 'App de chat con IA nativa para macOS con atajos en todo el sistema y soporte para múltiples proveedores', 'Enlace': '[BoltAI Review](/es/power-local-llm/boltai-review)' },
-          { 'Herramienta': 'Msty', 'Conocida por': 'Cliente de chat local y en la nube multiplataforma (macOS/Windows/Linux) con RAG integrado', 'Enlace': '[Msty Review](/es/power-local-llm/msty-review)' },
-          { 'Herramienta': 'Khoj', 'Conocida por': 'Asistente de IA autoalojado centrado en documentos, con recuperación sobre archivos personales', 'Enlace': '[Khoj Review](/es/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            Herramienta: 'Enchanted',
+            'Conocida por': 'Cliente de chat nativo y de código abierto para macOS e iOS, para modelos locales vía Ollama',
+            Enlace: '[Enchanted Review](/es/power-local-llm/enchanted-review)',
+          },
+          {
+            Herramienta: 'BoltAI',
+            'Conocida por': 'App de chat con IA nativa para macOS con atajos en todo el sistema y soporte para múltiples proveedores',
+            Enlace: '[BoltAI Review](/es/power-local-llm/boltai-review)',
+          },
+          {
+            Herramienta: 'Msty',
+            'Conocida por': 'Cliente de chat local y en la nube multiplataforma (macOS/Windows/Linux) con RAG integrado',
+            Enlace: '[Msty Review](/es/power-local-llm/msty-review)',
+          },
+          {
+            Herramienta: 'Khoj',
+            'Conocida por': 'Asistente de IA autoalojado centrado en documentos, con recuperación sobre archivos personales',
+            Enlace: '[Khoj Review](/es/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: 'Esta no es una lista exhaustiva de apps de chat locales — consulta el [Directorio de software de LLM local](/es/directory) para el catálogo completo, actualizado regularmente, que incluye la propia entrada de Sidekick en el directorio.',
       },
@@ -1519,24 +2324,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Qué es Sidekick?', a: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) es una app nativa para macOS, gratuita y de código abierto (MIT), que chatea con un LLM local y puede responder preguntas usando tus propios archivos, carpetas y sitios web.' },
-          { q: '¿Sidekick es gratuita?', a: 'Sí, Sidekick en sí es gratuita y de código abierto bajo licencia MIT. Conectar un proveedor en la nube opcional (OpenAI, Anthropic, etc.) cuesta lo que ese proveedor te cobre directamente; Sidekick no añade ninguna tarifa adicional.' },
-          { q: '¿Cómo instalo Sidekick?', a: 'Según la propia documentación del proyecto, ejecuta `brew install --cask arcadi4/tap/sidekick` vía Homebrew, o usa la descarga directa enlazada desde el repositorio de GitHub de Sidekick. Ambas opciones requieren un Mac con Apple Silicon.' },
-          { q: '¿Sidekick funciona en Intel Mac, Windows o Linux?', a: 'No. Esta review no encontró versión para Intel Mac, Windows ni Linux — Sidekick está construida específicamente para Macs con Apple Silicon (serie M).' },
-          { q: '¿Sidekick necesita conexión a internet?', a: 'No, no para el chat principal ni la recuperación sobre archivos y carpetas — una vez descargado un modelo, Sidekick funciona completamente en el dispositivo a través de su motor llama.cpp integrado. Solo se necesita conexión a internet si añades opcionalmente una clave de API de un proveedor en la nube.' },
-          { q: '¿Qué modelos locales admite Sidekick?', a: 'Sidekick ejecuta modelos GGUF a través de su motor llama.cpp integrado, incluyendo familias de modelos modernas como Qwen, según la propia documentación del proyecto. Consulta el repositorio de GitHub para la lista actual de modelos probados.' },
-          { q: '¿Quién creó Sidekick?', a: 'El desarrollador John Bean (usuario de GitHub johnbean393) creó y mantiene Sidekick como un proyecto de código abierto independiente.' },
-          { q: '¿Sidekick puede responder preguntas sobre mis propios archivos?', a: 'Sí, a través de su función "Experts" — generación aumentada por recuperación sobre archivos, carpetas o sitios web que le indiques, procesada completamente en el dispositivo.' },
-          { q: '¿Cuál es el requisito mínimo de hardware de Sidekick?', a: 'Un Mac con Apple Silicon (serie M) con al menos 8 GB de RAM, según la propia guía de instalación del proyecto. Qué modelos locales concretos funcionan cómodamente depende del tamaño de ese modelo en relación con la memoria de tu Mac.' },
-          { q: '¿PromptQuorum ha probado de forma independiente las afirmaciones de funciones de Sidekick?', a: 'Esta review se basa en el propio repositorio de GitHub, README y guía de instalación de Sidekick, en lugar de en benchmarking práctico realizado por PromptQuorum.' },
+          {
+            q: '¿Sidekick es gratuita?',
+            a: 'Sí, Sidekick en sí es gratuita y de código abierto bajo licencia MIT. Conectar un proveedor en la nube opcional (OpenAI, Anthropic, etc.) cuesta lo que ese proveedor te cobre directamente; Sidekick no añade ninguna tarifa adicional.',
+          },
+          {
+            q: '¿Cómo instalo Sidekick?',
+            a: 'Según la propia documentación del proyecto, ejecuta `brew install --cask arcadi4/tap/sidekick-ai` vía Homebrew, o usa la descarga directa enlazada desde el repositorio de GitHub de Sidekick. Ambas opciones requieren un Mac con Apple Silicon.',
+          },
+          {
+            q: '¿Sidekick funciona en Intel Mac, Windows o Linux?',
+            a: 'No. Esta review no encontró versión para Intel Mac, Windows ni Linux — Sidekick está construida específicamente para Macs con Apple Silicon (serie M).',
+          },
+          {
+            q: '¿Sidekick funciona sin conexión?',
+            a: 'Sí para el chat y la consulta de archivos con un modelo local descargado. La búsqueda web, Deep Research, los modelos remotos y la descarga de modelos necesitan Internet.',
+          },
+          {
+            q: '¿Qué modelos locales admite Sidekick?',
+            a: 'Sidekick ejecuta modelos GGUF a través de su motor llama.cpp integrado, incluyendo familias de modelos modernas como Qwen, según la propia documentación del proyecto. Consulta el repositorio de GitHub para la lista actual de modelos probados.',
+          },
+          {
+            q: '¿En qué se diferencia Sidekick de ChatGPT?',
+            a: 'ChatGPT es un servicio alojado; Sidekick es una app de Mac que puede ejecutar un modelo en tu propio equipo. La calidad depende del modelo que tu Mac pueda mover, y puedes añadir un modelo remoto con tu clave de API.',
+          },
+          {
+            q: '¿Sidekick está en chino?',
+            a: 'El código fuente incluye una localización en chino simplificado (zh-Hans) para gran parte de la interfaz. Los idiomas de las respuestas dependen del modelo que elijas.',
+          },
+          {
+            q: '¿PromptQuorum ha probado de forma independiente las afirmaciones de funciones de Sidekick?',
+            a: 'Esta review se basa en el propio repositorio de GitHub, README y guía de instalación de Sidekick, en lugar de en benchmarking práctico realizado por PromptQuorum.',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick en GitHub', description: 'El repositorio de código fuente canónico y activamente mantenido, con licencia MIT, con más de 3.300 estrellas.' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'README de Sidekick', description: 'La propia descripción del proyecto sobre sus funciones, requisitos e instrucciones de instalación.' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick en GitHub',
+            description: `El repositorio de código fuente canónico, con licencia MIT, con más de ${st_es('sidekick', 'bare')} estrellas.`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'README de Sidekick',
+            description: 'La propia descripción del proyecto sobre sus funciones, requisitos e instrucciones de instalación.',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'Versiones de Sidekick en GitHub',
+            description: 'Historial de versiones; la 1.0.0-rc.18 se distribuye como archivo .dmg.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Guía de inicio de Sidekick',
+            description: 'Requisitos de hardware y macOS y pasos de instalación.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Documentación de búsqueda web de Sidekick',
+            description: 'Proveedores de búsqueda y aviso sobre exposición a terceros.',
+          },
         ],
       },
       relatedReading: {
@@ -1555,25 +2405,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: 'Usuários de Mac que querem um app nativo e gratuito para conversar com um LLM local usando seus próprios arquivos, pastas e sites',
     primaryTerm: 'Sidekick',
     title: 'Sidekick Review: um app de IA local gratuito e nativo para macOS',
-    seoTitle: 'Sidekick Review: app de IA local nativo para macOS',
-    intro: 'O Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) é um aplicativo nativo para macOS, gratuito e de código aberto, que conversa com um LLM local e pode buscar informações nos seus próprios arquivos, pastas e sites, sem exigir nenhum outro software. Ele é construído sobre o [llama.cpp](https://github.com/ggml-org/llama.cpp) para inferência local e é projetado especificamente para Macs com Apple Silicon, com mais de 3.300 estrelas no GitHub. Esta review explica o que o Sidekick realmente faz, como instalá-lo e para quem ele é indicado.',
-    metaDescription: 'O Sidekick é um app nativo para macOS, gratuito e de código aberto, que conversa com um LLM local usando seus arquivos e pastas. Veja como instala, o que faz e para quem é indicado.',
+    seoTitle: 'Sidekick: o que é e review da IA local para o Mac',
+    intro: `O Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) é um aplicativo nativo para macOS, gratuito e de código aberto, que conversa com um LLM local e pode buscar informações nos seus próprios arquivos, pastas e sites, sem exigir nenhum outro software. Ele é construído sobre o [llama.cpp](https://github.com/ggml-org/llama.cpp) para inferência local e é projetado especificamente para Macs com Apple Silicon, com mais de ${st_pt('sidekick', 'bare')} estrelas no GitHub. Esta review explica o que o Sidekick realmente faz, como instalá-lo e para quem ele é indicado.`,
+    metaDescription: 'O que é o Sidekick: um app de IA local para Mac, gratuito e de código aberto, que conversa com seus arquivos. Instalação, requisitos do macOS e limites.',
     readTime: '10 min de leitura',
+    heroImage: '/images/sidekick-review-hero-pt.webp',
     targetKeywords: [
       'Sidekick review',
       'Sidekick app de IA macOS',
       'Sidekick vs Enchanted',
       'chat com LLM local usando arquivos Mac',
       'app de IA local nativo para macOS',
+      'sidekick o que é',
+      'sidekick mac',
     ],
-    leadAnswerBlock: '**O Sidekick é um app nativo para macOS, gratuito e de código aberto, que permite conversar com um LLM local capaz de responder usando informações dos seus próprios arquivos, pastas e sites, sem instalar nenhum outro software.** Criado pelo desenvolvedor John Bean (johnbean393) e distribuído sob a licença MIT, o Sidekick roda inteiramente em Macs com Apple Silicon por meio de um mecanismo [llama.cpp](https://github.com/ggml-org/llama.cpp) integrado, e também pode se conectar a provedores de nuvem como OpenAI, Anthropic, Google AI Studio, DeepSeek e Groq por meio de suas APIs.',
+    leadAnswerBlock: '**O Sidekick é um app nativo para macOS, gratuito e de código aberto, que permite conversar com um LLM local capaz de responder usando informações dos seus próprios arquivos, pastas e sites, sem instalar nenhum outro software.** Criado pelo desenvolvedor John Bean (johnbean393) e distribuído sob a licença MIT, o Sidekick executa modelos locais em Macs com Apple Silicon por meio de um mecanismo [llama.cpp](https://github.com/ggml-org/llama.cpp) integrado, e também pode se conectar a provedores de nuvem como OpenAI, Anthropic, Google AI Studio, DeepSeek e Groq por meio de suas APIs.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Sidekick e quanto ele custa?',
@@ -1582,25 +2435,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuito e de código aberto (licença MIT), sem necessidade de conta ou assinatura',
           'App nativo para macOS, apenas para Macs com Apple Silicon (série M) — sem build para Intel Mac, Windows ou Linux',
           'Inferência local integrada via llama.cpp, com suporte a modelos GGUF modernos',
-          'Geração aumentada por recuperação ("Experts") sobre seus próprios arquivos, pastas e sites, inteiramente no dispositivo',
+          'Geração aumentada por recuperação ("Experts") sobre seus próprios arquivos, pastas e sites, indexados no seu Mac',
           'Conexões opcionais com provedores de nuvem: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq e outras APIs compatíveis com OpenAI',
-          'Mais de 3.300 estrelas no GitHub no momento desta review (github.com/johnbean393/Sidekick, verificado via API do GitHub)',
+          'Exige um Mac com Apple Silicon, macOS 15 ou posterior e pelo menos 8 GB de RAM',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: 'Pontos principais', anchor: 'tldr' },
-      { label: 'O que é o Sidekick?', anchor: 'what-is-sidekick' },
-      { label: 'O que o Sidekick realmente faz?', anchor: 'what-sidekick-does' },
-      { label: 'Exemplos de uso', anchor: 'usage-examples' },
-      { label: 'Baixar o Sidekick', anchor: 'download-links' },
-      { label: 'Plataforma, preços e licenciamento', anchor: 'platform-and-licensing' },
-      { label: 'Para quem o Sidekick é indicado?', anchor: 'who-should-use-sidekick' },
-      { label: 'Para que o Sidekick não é indicado', anchor: 'not-good-for' },
-      { label: 'Erros comuns ao avaliar o Sidekick', anchor: 'common-mistakes' },
-      { label: 'Concorrentes e alternativas', anchor: 'competitors' },
-      { label: 'FAQ', anchor: 'faq' },
+      {
+        label: 'Pontos principais',
+        anchor: 'tldr',
+      },
+      {
+        label: 'O que é o Sidekick?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'O que o Sidekick realmente faz?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: 'Exemplos de uso',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'Baixar o Sidekick',
+        anchor: 'download-links',
+      },
+      {
+        label: 'Plataforma, preços e licenciamento',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'Para quem o Sidekick é indicado?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'Para que o Sidekick não é indicado',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'Erros comuns ao avaliar o Sidekick',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: 'Concorrentes e alternativas',
+        anchor: 'competitors',
+      },
+      {
+        label: 'FAQ',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -1608,8 +2494,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pontos principais — Sidekick em 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'O Sidekick é um app nativo para macOS, gratuito e de código aberto (MIT), para Macs com Apple Silicon, que conversa com um LLM local por meio de um mecanismo llama.cpp integrado e pode responder perguntas usando seus próprios arquivos, pastas e sites, com mais de 3.300 estrelas no GitHub.' },
-          { type: 'plain-terms', text: 'O Sidekick é um app de Mac que você baixa, instala e executa sem precisar de terminal ou configuração em Python. Ele baixa um modelo de IA para o seu próprio computador e permite apontá-lo para pastas, arquivos ou páginas da web específicas, para que ele possa responder perguntas sobre elas — sem conta na nuvem ou assinatura necessária, embora você possa opcionalmente adicionar uma chave de API de nuvem depois.' },
+          {
+            type: 'one-sentence',
+            text: `O Sidekick é um app nativo para macOS, gratuito e de código aberto (MIT), para Macs com Apple Silicon, que conversa com um LLM local por meio de um mecanismo llama.cpp integrado e pode responder perguntas usando seus próprios arquivos, pastas e sites, com mais de ${st_pt('sidekick', 'bare')} estrelas no GitHub.`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'O Sidekick é um app de Mac que você baixa, instala e executa sem precisar de terminal ou configuração em Python. Ele baixa um modelo de IA para o seu próprio computador e permite apontá-lo para pastas, arquivos ou páginas da web específicas, para que ele possa responder perguntas sobre elas — sem conta na nuvem ou assinatura necessária, embora você possa opcionalmente adicionar uma chave de API de nuvem depois.',
+          },
         ],
         items: [
           'O Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) é um app nativo para macOS, gratuito e de código aberto — não um app Electron multiplataforma',
@@ -1618,10 +2510,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Exige um Mac com Apple Silicon (série M) — esta review não encontrou build para Intel Mac, Windows ou Linux',
           'Roda modelos locais por meio de um mecanismo llama.cpp integrado, com geração aumentada por recuperação sobre seus próprios arquivos, pastas e sites via "Experts" personalizáveis',
           'Pode opcionalmente se conectar a provedores de nuvem — OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq — por meio de conexões de API compatíveis com OpenAI',
-          'Mais de 3.300 estrelas no GitHub no momento desta review, segundo a API do GitHub',
+          `Mais de ${st_pt('sidekick', 'bare')} estrelas no GitHub no momento desta review, segundo a API do GitHub`,
+          'Versão mais recente: 1.0.0-rc.18, um pré-lançamento publicado em 2 de abril de 2026. A última mudança de código no repositório é de 24 de maio de 2026; a atualização de 30 de setembro de 2026 apenas corrigiu o README',
         ],
         callouts: [
-          { type: 'note', text: 'Esta review é o complemento aprofundado da entrada do Sidekick no [Diretório de software de LLM local](/pt/directory) — veja essa página para comparar o Sidekick rapidamente com dezenas de outras ferramentas de IA local. Ela se baseia no próprio repositório GitHub, README e guia de instalação do Sidekick, não em benchmarks práticos feitos pela PromptQuorum.' },
+          {
+            type: 'note',
+            text: 'Esta review é o complemento aprofundado da entrada do Sidekick no [Diretório de software de LLM local](/pt/directory) — veja essa página para comparar o Sidekick rapidamente com dezenas de outras ferramentas de IA local. Ela se baseia no próprio repositório GitHub, README e guia de instalação do Sidekick, não em benchmarks práticos feitos pela PromptQuorum.',
+          },
         ],
       },
       overview: {
@@ -1634,7 +2530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Repositório: [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           'Licença: MIT, confirmada via o próprio arquivo LICENSE do repositório',
           'Plataforma: apenas Macs com Apple Silicon (série M), segundo o próprio guia de instalação do projeto — esta review não encontrou build para Intel Mac, Windows ou Linux',
-          'Escala: mais de 3.300 estrelas no GitHub no momento desta review, segundo a API do GitHub',
+          `Escala: mais de ${st_pt('sidekick', 'bare')} estrelas no GitHub no momento desta review, segundo a API do GitHub`,
         ],
         note: 'Desambiguação: esta review cobre [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick), o app nativo de chat com LLM local para macOS. "Sidekick" é um nome comum de projeto; outros repositórios não relacionados no GitHub também o usam para ferramentas diferentes. Verifique que você está no repositório johnbean393/Sidekick especificamente antes de instalar.',
       },
@@ -1643,14 +2539,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que o Sidekick realmente faz?',
         content: '**O Sidekick roda um LLM local no seu Mac e adiciona geração aumentada por recuperação, uso de ferramentas e alguns outros recursos por cima, tudo embutido em um único app nativo.**',
         items: [
-          '**Chat local-first** — roda modelos GGUF localmente por meio de um mecanismo llama.cpp integrado, permitindo que conversas aconteçam totalmente offline após o download de um modelo',
-          '**"Experts" (geração aumentada por recuperação)** — aponte o Sidekick para arquivos, pastas ou sites específicos, e ele recupera trechos relevantes para incluir nas respostas, inteiramente no dispositivo',
-          '**Conexões com provedores de nuvem** — adicione opcionalmente sua própria chave de API para OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq ou outros endpoints compatíveis com OpenAI, para usar modelos de nuvem junto com os locais',
+          '**Chat local em primeiro lugar** — executa modelos GGUF com um motor llama.cpp integrado, então o chat com um modelo baixado funciona sem conexão com a internet',
+          '**"Experts" (geração aumentada por recuperação)** — indique arquivos, pastas, sites ou e-mails do Apple Mail; o Sidekick pesquisa o material e passa os trechos relevantes ao modelo, com referências clicáveis abaixo da resposta. Com um modelo remoto, esses trechos são enviados ao provedor',
+          '**Modelos remotos** — qualquer endpoint compatível com OpenAI, com sua própria chave de API: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, OpenRouter e outros. A documentação também cita servidores locais do Ollama e do LM Studio',
           '**Chamada de funções** — a própria documentação do Sidekick descreve execução sequencial de ferramentas, permitindo que o modelo chame funções para realizar cálculos ou ações como parte de uma resposta',
           '**Deep Research** — um agente de pesquisa em múltiplas etapas que, segundo a própria descrição do projeto, consegue sintetizar informações de 50 a 80 páginas da web para uma única consulta',
           '**Memória** — retém informações sobre o usuário entre conversas separadas, segundo a própria lista de recursos do projeto',
           '**Editor Canvas** — um editor integrado para criar e editar seletivamente sites e código, em vez de apenas receber código no formato de chat',
-          '**Geração de imagens** — detecção automática e geração de imagens via CoreML no macOS 15.2 e versões posteriores, segundo a documentação do projeto',
+          '**Geração de imagens** — um modelo CoreML integrado detecta pedidos de imagem; segundo o README, exige macOS 15.2 ou posterior e Apple Intelligence',
+          '**Busca na web** — DuckDuckGo por padrão, ou Tavily com sua chave. A documentação avisa que seu pedido pode ficar exposto a terceiros com a busca ativada',
+          '**Ferramentas extras** — a documentação também lista Detector, Diagrammer, Inline Writing Assistant e Slide Studio',
         ],
         note: 'Esta review não verifica de forma independente as alegações de desempenho específicas do Sidekick (qualidade da síntese de pesquisa, confiabilidade da chamada de funções) por meio de benchmark prático — esses são os próprios recursos documentados pelo projeto. Consulte diretamente o [repositório GitHub do Sidekick](https://github.com/johnbean393/Sidekick) para a lista de recursos atual antes de confiar em uma alegação específica.',
       },
@@ -1660,12 +2558,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Estes são fluxos de trabalho concretos construídos a partir dos recursos documentados do Sidekick acima — não casos de uso hipotéticos.',
         subsections: [
           {
-            title: 'Conversar com um modelo local totalmente offline',
-            content: 'Instale o Sidekick, baixe um modelo GGUF de tamanho adequado à memória do seu Mac (a própria documentação do Sidekick menciona suporte a modelos modernos como os lançamentos da família Qwen) e comece a conversar. Após o download do modelo, você pode se desconectar totalmente da internet — a conversa roda pelo mecanismo llama.cpp integrado do Sidekick, então nada sai do seu Mac.',
+            title: 'Conversar com um modelo local sem conexão',
+            content: 'Instale o Sidekick, baixe um modelo (a tela de configuração pode escolher um para o seu Mac) e comece a conversar. Com um modelo local e a busca na web desligada, o motor integrado processa os pedidos no seu Mac, então dá para trabalhar sem conexão.',
           },
           {
             title: 'Criar um "Expert" sobre uma pasta de documentos',
-            content: 'Aponte o recurso de geração aumentada por recuperação do Sidekick para uma pasta específica — por exemplo, um conjunto de PDFs ou anotações — e faça perguntas sobre o conteúdo. O Sidekick recupera trechos relevantes no dispositivo e os inclui na resposta do modelo, sem enviar os documentos a lugar nenhum.',
+            content: 'Crie um Expert sobre uma pasta, por exemplo com PDFs ou anotações, e pergunte sobre o conteúdo. O Sidekick recupera os trechos relevantes e mostra referências que você pode clicar para abrir a fonte. Com um modelo local, os trechos são processados no seu Mac.',
           },
           {
             title: 'Adicionar uma chave de API de nuvem para tarefas mais difíceis',
@@ -1677,24 +2575,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'Baixar o Sidekick',
         content: '**O Sidekick se instala gratuitamente via Homebrew ou download direto, e seu código-fonte está no GitHub.**',
-        columns: ['Plataforma', 'Download'],
-        rows: [
-          { 'Plataforma': 'macOS (Apple Silicon) — Homebrew', 'Download': '`brew install --cask arcadi4/tap/sidekick`' },
-          { 'Plataforma': 'macOS (Apple Silicon) — download direto', 'Download': '[Guia de instalação do Sidekick](https://github.com/johnbean393/Sidekick)' },
-          { 'Plataforma': 'Repositório GitHub (código-fonte, MIT)', 'Download': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          'Plataforma',
+          'Download',
         ],
-        note: 'O Sidekick exige um Mac com Apple Silicon (série M) com pelo menos 8 GB de RAM, segundo o próprio guia de instalação do projeto; não há build para Intel Mac, Windows ou Linux. Quais modelos locais você consegue rodar confortavelmente é uma restrição separada, específica de cada modelo — verifique o tamanho de um determinado modelo GGUF em relação à memória do seu Mac antes de baixá-lo. Confirme o método de instalação atual no repositório GitHub antes de executar qualquer um dos comandos, já que as instruções de instalação podem mudar entre versões.',
+        rows: [
+          {
+            Plataforma: 'macOS (Apple Silicon) — Homebrew',
+            Download: '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            Plataforma: 'macOS (Apple Silicon) — download direto',
+            Download: '[Imagem de disco (Sidekick.1.0.0-rc.18.dmg, pré-lançamento)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [guia de configuração](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            Plataforma: 'Repositório GitHub (código-fonte, MIT)',
+            Download: '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            Plataforma: 'Site oficial e documentação',
+            Download: '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: 'Segundo o guia do projeto, o Sidekick precisa de um Mac com Apple Silicon, pelo menos 8 GB de RAM e macOS 15.0 ou posterior. O cask do Homebrew citado no README fica em um tap de terceiros ([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb)). Todas as versões no GitHub estão marcadas como pré-lançamento. O tamanho de modelo possível depende da memória do seu Mac.',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: 'Plataforma, preços e licenciamento',
-        columns: ['Aspecto', 'O que o Sidekick afirma'],
+        columns: [
+          'Aspecto',
+          'O que o Sidekick afirma',
+        ],
         rows: [
-          { 'Aspecto': 'Plataforma', 'O que o Sidekick afirma': 'Um app nativo para macOS, apenas para Macs com Apple Silicon (série M), segundo o próprio guia de instalação do projeto — sem build para Intel Mac, Windows ou Linux.' },
-          { 'Aspecto': 'Custo', 'O que o Sidekick afirma': 'Gratuito e de código aberto. As conexões com provedores de nuvem são opcionais — você paga diretamente a esse provedor caso adicione uma chave de API; o próprio Sidekick não tem plano pago.' },
-          { 'Aspecto': 'Licenciamento', 'O que o Sidekick afirma': 'Licença MIT, confirmada via o próprio arquivo LICENSE do repositório.' },
-          { 'Aspecto': 'Requisitos', 'O que o Sidekick afirma': 'Mac com Apple Silicon com pelo menos 8 GB de RAM; a geração de imagens exige adicionalmente macOS 15.2 ou posterior, segundo a documentação do projeto.' },
+          {
+            Aspecto: 'Plataforma',
+            'O que o Sidekick afirma': 'Um app nativo para macOS, apenas para Macs com Apple Silicon (série M), segundo o próprio guia de instalação do projeto — sem build para Intel Mac, Windows ou Linux.',
+          },
+          {
+            Aspecto: 'Custo',
+            'O que o Sidekick afirma': 'Gratuito e de código aberto. As conexões com provedores de nuvem são opcionais — você paga diretamente a esse provedor caso adicione uma chave de API; o próprio Sidekick não tem plano pago.',
+          },
+          {
+            Aspecto: 'Licenciamento',
+            'O que o Sidekick afirma': 'Licença MIT, confirmada via o próprio arquivo LICENSE do repositório.',
+          },
+          {
+            Aspecto: 'Requisitos',
+            'O que o Sidekick afirma': 'Mac com Apple Silicon, 8 GB de RAM ou mais, macOS 15.0 ou posterior; a geração de imagens exige macOS 15.2 e Apple Intelligence.',
+          },
+          {
+            Aspecto: 'Versão e atualizações',
+            'O que o Sidekick afirma': '1.0.0-rc.18 (pré-lançamento, 2 de abril de 2026). Última mudança de código em 24 de maio de 2026; correção do README em 30 de setembro de 2026.',
+          },
         ],
         note: 'Verifique os requisitos e o licenciamento atuais diretamente em [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) antes de se basear nesta tabela para uma decisão de conformidade ou de compra.',
       },
@@ -1707,7 +2640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Use o Sidekick se você',
             list: [
               'tem um Mac com Apple Silicon e quer um app nativo em vez de um app Electron multiplataforma',
-              'quer conversar com um modelo local usando seus próprios arquivos, pastas ou sites sem enviá-los a lugar nenhum',
+              'Quer conversar com um modelo local sobre seus arquivos, pastas ou sites sem antes enviá-los a um serviço em nuvem',
               'prefere uma instalação em uma etapa via Homebrew ou download direto, em vez de uma configuração baseada em terminal ou Python',
               'quer a opção de adicionar depois uma chave de API de provedor de nuvem sem trocar de app',
               'tem interesse em extras integrados como um editor canvas, chamada de funções ou um agente de pesquisa em múltiplas etapas, além do chat básico',
@@ -1746,16 +2679,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '"Sidekick" é um nome comum de projeto de código aberto. Verifique que você está olhando especificamente para [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) — e não um dos vários outros repositórios "sidekick" não relacionados — antes de instalar.',
           },
           {
-            title: 'Erro 2: assumir que o Sidekick roda em Intel Macs ou outros sistemas operacionais',
-            content: 'O Sidekick é construído especificamente para Macs com Apple Silicon (série M), segundo seu próprio guia de instalação. Esta review não encontrou build para Intel Mac, Windows ou Linux — verifique os requisitos atuais no GitHub antes de assumir compatibilidade com seu hardware.',
-          },
-          {
-            title: 'Erro 3: assumir que todos os recursos exigem uma conexão com a nuvem',
-            content: 'O chat principal e o recurso de "Experts" com geração aumentada por recuperação rodam inteiramente no dispositivo, pelo mecanismo llama.cpp integrado. As conexões com provedores de nuvem são opcionais, para quando você quer um modelo maior do que o seu Mac consegue rodar localmente.',
-          },
-          {
-            title: 'Erro 4: assumir que o Sidekick é apoiado por uma empresa financiada',
-            content: 'Esta review não encontrou evidência de uma rodada de investimento ou empresa comercial por trás do Sidekick — trate-o como um projeto de código aberto mantido de forma independente pelo desenvolvedor John Bean, a menos que você encontre uma fonte específica e datada afirmando o contrário.',
+            title: 'Erro 2: assumir que todos os recursos exigem uma conexão com a nuvem',
+            content: 'O chat e os "Experts" funcionam com o motor local integrado. Busca na web, Deep Research e modelos remotos precisam de conexão e enviam dados aos serviços envolvidos.',
           },
         ],
       },
@@ -1763,13 +2688,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: 'Concorrentes e alternativas',
         content: '**Entre os apps de chat nativos e local-first para Mac, o Sidekick é mais diretamente comparável ao Enchanted e ao BoltAI, além do Msty como alternativa multiplataforma e do Khoj como concorrente focado em documentos com uma abordagem de recuperação semelhante.**',
-        columns: ['Ferramenta', 'Mais conhecida por', 'Link'],
+        columns: [
+          'Ferramenta',
+          'Mais conhecida por',
+          'Link',
+        ],
         itemHeadings: true,
         rows: [
-          { 'Ferramenta': 'Enchanted', 'Mais conhecida por': 'Cliente de chat nativo de código aberto para macOS e iOS, para modelos locais via Ollama', 'Link': '[Enchanted Review](/pt/power-local-llm/enchanted-review)' },
-          { 'Ferramenta': 'BoltAI', 'Mais conhecida por': 'App de chat de IA nativo para macOS com atalhos em todo o sistema e suporte a múltiplos provedores', 'Link': '[BoltAI Review](/pt/power-local-llm/boltai-review)' },
-          { 'Ferramenta': 'Msty', 'Mais conhecida por': 'Cliente de chat local e em nuvem multiplataforma (macOS/Windows/Linux) com RAG integrado', 'Link': '[Msty Review](/pt/power-local-llm/msty-review)' },
-          { 'Ferramenta': 'Khoj', 'Mais conhecida por': 'Assistente de IA autohospedado e focado em documentos, com recuperação sobre arquivos pessoais', 'Link': '[Khoj Review](/pt/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            Ferramenta: 'Enchanted',
+            'Mais conhecida por': 'Cliente de chat nativo de código aberto para macOS e iOS, para modelos locais via Ollama',
+            Link: '[Enchanted Review](/pt/power-local-llm/enchanted-review)',
+          },
+          {
+            Ferramenta: 'BoltAI',
+            'Mais conhecida por': 'App de chat de IA nativo para macOS com atalhos em todo o sistema e suporte a múltiplos provedores',
+            Link: '[BoltAI Review](/pt/power-local-llm/boltai-review)',
+          },
+          {
+            Ferramenta: 'Msty',
+            'Mais conhecida por': 'Cliente de chat local e em nuvem multiplataforma (macOS/Windows/Linux) com RAG integrado',
+            Link: '[Msty Review](/pt/power-local-llm/msty-review)',
+          },
+          {
+            Ferramenta: 'Khoj',
+            'Mais conhecida por': 'Assistente de IA autohospedado e focado em documentos, com recuperação sobre arquivos pessoais',
+            Link: '[Khoj Review](/pt/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: 'Esta não é uma lista exaustiva de apps de chat local — veja o [Diretório de software de LLM local](/pt/directory) para o catálogo completo, atualizado regularmente, incluindo a própria entrada do Sidekick no diretório.',
       },
@@ -1777,24 +2722,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'O que é o Sidekick?', a: 'O Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) é um app nativo para macOS, gratuito e de código aberto (MIT), que conversa com um LLM local e pode responder perguntas usando seus próprios arquivos, pastas e sites.' },
-          { q: 'O Sidekick é gratuito?', a: 'Sim, o próprio Sidekick é gratuito e de código aberto sob a licença MIT. Conectar um provedor de nuvem opcional (OpenAI, Anthropic, etc.) custa o que esse provedor cobrar diretamente de você; o Sidekick não adiciona nenhuma taxa por cima.' },
-          { q: 'Como instalo o Sidekick?', a: 'Segundo a própria documentação do projeto, execute `brew install --cask arcadi4/tap/sidekick` via Homebrew, ou use o download direto vinculado ao repositório GitHub do Sidekick. Ambos exigem um Mac com Apple Silicon.' },
-          { q: 'O Sidekick funciona em Intel Mac, Windows ou Linux?', a: 'Não. Esta review não encontrou build para Intel Mac, Windows ou Linux — o Sidekick é construído especificamente para Macs com Apple Silicon (série M).' },
-          { q: 'O Sidekick exige conexão com a internet?', a: 'Não, não para o chat principal e a recuperação em arquivos/pastas — após o download de um modelo, o Sidekick roda inteiramente no dispositivo, pelo seu mecanismo llama.cpp integrado. Uma conexão com a internet só é necessária se você adicionar uma chave de API de provedor de nuvem opcional.' },
-          { q: 'Quais modelos locais o Sidekick suporta?', a: 'O Sidekick roda modelos GGUF por meio do seu mecanismo llama.cpp integrado, incluindo famílias de modelos modernas como a Qwen, segundo a própria documentação do projeto. Consulte o repositório GitHub para a lista atual de modelos testados.' },
-          { q: 'Quem criou o Sidekick?', a: 'O desenvolvedor John Bean (usuário johnbean393 no GitHub) criou e mantém o Sidekick como um projeto de código aberto independente.' },
-          { q: 'O Sidekick consegue responder perguntas sobre meus próprios arquivos?', a: 'Sim, por meio do recurso "Experts" — geração aumentada por recuperação sobre arquivos, pastas ou sites que você apontar, processada inteiramente no dispositivo.' },
-          { q: 'Qual é o requisito mínimo de hardware do Sidekick?', a: 'Um Mac com Apple Silicon (série M) com pelo menos 8 GB de RAM, segundo o próprio guia de instalação do projeto. Quais modelos locais específicos rodam confortavelmente depende do tamanho de cada modelo em relação à memória do seu Mac.' },
-          { q: 'A PromptQuorum testou de forma independente as alegações de recursos do Sidekick?', a: 'Esta review se baseia no próprio repositório GitHub, README e guia de instalação do Sidekick, em vez de em um benchmark prático feito pela PromptQuorum.' },
+          {
+            q: 'O Sidekick é gratuito?',
+            a: 'Sim, o próprio Sidekick é gratuito e de código aberto sob a licença MIT. Conectar um provedor de nuvem opcional (OpenAI, Anthropic, etc.) custa o que esse provedor cobrar diretamente de você; o Sidekick não adiciona nenhuma taxa por cima.',
+          },
+          {
+            q: 'Como instalo o Sidekick?',
+            a: 'Segundo a própria documentação do projeto, execute `brew install --cask arcadi4/tap/sidekick-ai` via Homebrew, ou use o download direto vinculado ao repositório GitHub do Sidekick. Ambos exigem um Mac com Apple Silicon.',
+          },
+          {
+            q: 'O Sidekick funciona em Intel Mac, Windows ou Linux?',
+            a: 'Não. Esta review não encontrou build para Intel Mac, Windows ou Linux — o Sidekick é construído especificamente para Macs com Apple Silicon (série M).',
+          },
+          {
+            q: 'O Sidekick funciona offline?',
+            a: 'Sim, para chat e consulta a arquivos com um modelo local baixado. Busca na web, Deep Research, modelos remotos e o download de modelos precisam de internet.',
+          },
+          {
+            q: 'Quais modelos locais o Sidekick suporta?',
+            a: 'O Sidekick roda modelos GGUF por meio do seu mecanismo llama.cpp integrado, incluindo famílias de modelos modernas como a Qwen, segundo a própria documentação do projeto. Consulte o repositório GitHub para a lista atual de modelos testados.',
+          },
+          {
+            q: 'Qual é a diferença entre o Sidekick e o ChatGPT?',
+            a: 'O ChatGPT é um serviço hospedado; o Sidekick é um app de Mac que pode executar um modelo no seu próprio computador. A qualidade depende do modelo que seu Mac aguenta, e você pode adicionar um modelo remoto com sua chave de API.',
+          },
+          {
+            q: 'O Sidekick está disponível em chinês?',
+            a: 'O código-fonte traz uma localização em chinês simplificado (zh-Hans) para boa parte da interface. Os idiomas das respostas dependem do modelo escolhido.',
+          },
+          {
+            q: 'A PromptQuorum testou de forma independente as alegações de recursos do Sidekick?',
+            a: 'Esta review se baseia no próprio repositório GitHub, README e guia de instalação do Sidekick, em vez de em um benchmark prático feito pela PromptQuorum.',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick no GitHub', description: 'O repositório de código-fonte canônico e ativamente mantido, licenciado sob MIT, com mais de 3.300 estrelas.' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'README do Sidekick', description: 'A própria descrição do projeto sobre seus recursos, requisitos e instruções de instalação.' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick no GitHub',
+            description: `O repositório de código-fonte canônico, licenciado sob MIT, com mais de ${st_pt('sidekick', 'bare')} estrelas.`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'README do Sidekick',
+            description: 'A própria descrição do projeto sobre seus recursos, requisitos e instruções de instalação.',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'Versões do Sidekick no GitHub',
+            description: 'Histórico de versões; a 1.0.0-rc.18 é distribuída como arquivo .dmg.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Guia de primeiros passos do Sidekick',
+            description: 'Requisitos de hardware e macOS e passos de instalação.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Documentação de busca na web do Sidekick',
+            description: 'Provedores de busca e aviso sobre exposição a terceiros.',
+          },
         ],
       },
       relatedReading: {
@@ -1813,25 +2803,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: 'مستخدمو Mac الذين يريدون تطبيقًا مجانيًا وأصليًا للمحادثة مع نموذج لغوي محلي اعتمادًا على ملفاتهم ومجلداتهم ومواقعهم الخاصة',
     primaryTerm: 'Sidekick',
     title: 'مراجعة Sidekick: تطبيق مجاني وأصلي للذكاء الاصطناعي المحلي على macOS',
-    seoTitle: 'مراجعة Sidekick: تطبيق macOS أصلي للذكاء الاصطناعي المحلي',
-    intro: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) هو تطبيق macOS أصلي، مجاني ومفتوح المصدر، يتحاور مع نموذج لغوي محلي ويمكنه سحب معلومات من ملفاتك ومجلداتك ومواقعك الخاصة، دون الحاجة إلى أي برنامج آخر. بُني على [llama.cpp](https://github.com/ggml-org/llama.cpp) للاستدلال المحلي وصُمم خصيصًا لأجهزة Mac ذات شريحة Apple Silicon، وقد تجاوز 3,300 نجمة على GitHub. تتناول هذه المراجعة ما يفعله Sidekick فعليًا، وكيفية تثبيته، ولمن يناسب.',
-    metaDescription: 'Sidekick تطبيق macOS أصلي، مجاني ومفتوح المصدر، يتحاور مع نموذج لغوي محلي اعتمادًا على ملفاتك ومجلداتك. إليك كيفية تثبيته وما يفعله ولمن يناسب.',
+    seoTitle: 'مراجعة Sidekick: تطبيق ذكاء اصطناعي محلي لـ Mac',
+    intro: `Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) هو تطبيق macOS أصلي، مجاني ومفتوح المصدر، يتحاور مع نموذج لغوي محلي ويمكنه سحب معلومات من ملفاتك ومجلداتك ومواقعك الخاصة، دون الحاجة إلى أي برنامج آخر. بُني على [llama.cpp](https://github.com/ggml-org/llama.cpp) للاستدلال المحلي وصُمم خصيصًا لأجهزة Mac ذات شريحة Apple Silicon، وقد تجاوز ${st_ar('sidekick', 'bare')} نجمة على GitHub. تتناول هذه المراجعة ما يفعله Sidekick فعليًا، وكيفية تثبيته، ولمن يناسب.`,
+    metaDescription: 'Sidekick تطبيق ذكاء اصطناعي محلي لأجهزة Mac، مجاني ومفتوح المصدر، يحاور ملفاتك ومجلداتك. طريقة التثبيت ومتطلبات macOS والقيود.',
     readTime: '10 دقائق للقراءة',
+    heroImage: '/images/sidekick-review-hero-ar.webp',
     targetKeywords: [
       'مراجعة Sidekick',
       'تطبيق Sidekick للذكاء الاصطناعي على macOS',
       'Sidekick مقابل Enchanted',
       'محادثة نموذج لغوي محلي مع الملفات على Mac',
       'تطبيق ذكاء اصطناعي محلي أصلي لـ macOS',
+      'sidekick mac',
+      'ذكاء اصطناعي محلي على Mac',
     ],
-    leadAnswerBlock: '**Sidekick تطبيق macOS أصلي، مجاني ومفتوح المصدر، يتيح لك التحاور مع نموذج لغوي محلي يمكنه الرد باستخدام معلومات من ملفاتك ومجلداتك ومواقعك الخاصة، دون تثبيت أي برنامج آخر.** طوّره المطور John Bean (johnbean393) وصدر بموجب ترخيص MIT، ويعمل Sidekick بالكامل على أجهزة Mac ذات شريحة Apple Silicon من خلال محرك [llama.cpp](https://github.com/ggml-org/llama.cpp) مدمج، ويمكنه أيضًا الاتصال بمزودي خدمات سحابية مثل OpenAI وAnthropic وGoogle AI Studio وDeepSeek وGroq عبر واجهات برمجة تطبيقاتهم.',
+    leadAnswerBlock: '**Sidekick تطبيق macOS أصلي، مجاني ومفتوح المصدر، يتيح لك التحاور مع نموذج لغوي محلي يمكنه الرد باستخدام معلومات من ملفاتك ومجلداتك ومواقعك الخاصة، دون تثبيت أي برنامج آخر.** طوّره المطور John Bean (johnbean393) وصدر بموجب ترخيص MIT، ويشغّل Sidekick النماذج المحلية على أجهزة Mac ذات شريحة Apple Silicon من خلال محرك [llama.cpp](https://github.com/ggml-org/llama.cpp) مدمج، ويمكنه أيضًا الاتصال بمزودي خدمات سحابية مثل OpenAI وAnthropic وGoogle AI Studio وDeepSeek وGroq عبر واجهات برمجة تطبيقاتهم.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Sidekick وكم يكلف؟',
@@ -1840,25 +2833,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مجاني ومفتوح المصدر (ترخيص MIT)، دون الحاجة إلى حساب أو اشتراك',
           'تطبيق macOS أصلي لأجهزة Apple Silicon (سلسلة M) فقط — لا يوجد إصدار لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux',
           'استدلال محلي مدمج عبر llama.cpp، مع دعم نماذج GGUF الحديثة',
-          'توليد معزَّز بالاسترجاع ("الخبراء" — Experts) اعتمادًا على ملفاتك ومجلداتك ومواقعك الخاصة، بالكامل على الجهاز',
+          'توليد معزَّز بالاسترجاع ("الخبراء" — Experts) اعتمادًا على ملفاتك ومجلداتك ومواقعك الخاصة، مع فهرسة على جهازك',
           'اتصالات اختيارية بمزودي خدمات سحابية: OpenAI وAnthropic وGoogle AI Studio وDeepSeek وGroq وواجهات برمجة تطبيقات أخرى متوافقة مع OpenAI',
-          'أكثر من 3,300 نجمة على GitHub وقت إعداد هذه المراجعة (github.com/johnbean393/Sidekick، تم التحقق عبر واجهة برمجة تطبيقات GitHub)',
+          'يتطلب جهاز Mac بشريحة Apple Silicon ونظام macOS 15 أو أحدث وذاكرة 8 GB على الأقل',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: 'النقاط الرئيسية', anchor: 'tldr' },
-      { label: 'ما هو Sidekick؟', anchor: 'what-is-sidekick' },
-      { label: 'ماذا يفعل Sidekick فعليًا؟', anchor: 'what-sidekick-does' },
-      { label: 'أمثلة على الاستخدام', anchor: 'usage-examples' },
-      { label: 'تنزيل Sidekick', anchor: 'download-links' },
-      { label: 'المنصة والتسعير والترخيص', anchor: 'platform-and-licensing' },
-      { label: 'لمن يناسب Sidekick؟', anchor: 'who-should-use-sidekick' },
-      { label: 'ما لا يصلح له Sidekick', anchor: 'not-good-for' },
-      { label: 'الأخطاء الشائعة عند تقييم Sidekick', anchor: 'common-mistakes' },
-      { label: 'المنافسون والبدائل', anchor: 'competitors' },
-      { label: 'الأسئلة الشائعة', anchor: 'faq' },
+      {
+        label: 'النقاط الرئيسية',
+        anchor: 'tldr',
+      },
+      {
+        label: 'ما هو Sidekick؟',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'ماذا يفعل Sidekick فعليًا؟',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: 'أمثلة على الاستخدام',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'تنزيل Sidekick',
+        anchor: 'download-links',
+      },
+      {
+        label: 'المنصة والتسعير والترخيص',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'لمن يناسب Sidekick؟',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'ما لا يصلح له Sidekick',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'الأخطاء الشائعة عند تقييم Sidekick',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: 'المنافسون والبدائل',
+        anchor: 'competitors',
+      },
+      {
+        label: 'الأسئلة الشائعة',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -1866,8 +2892,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النقاط الرئيسية — Sidekick في 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekick تطبيق macOS أصلي، مجاني ومفتوح المصدر (MIT)، لأجهزة Apple Silicon، يتحاور مع نموذج لغوي محلي عبر محرك llama.cpp مدمج ويمكنه الإجابة عن الأسئلة باستخدام ملفاتك ومجلداتك ومواقعك الخاصة، وقد تجاوز 3,300 نجمة على GitHub.' },
-          { type: 'plain-terms', text: 'Sidekick تطبيق Mac تُنزّله وتثبّته وتشغّله دون طرفية (terminal) أو إعداد Python. يُنزّل نموذج ذكاء اصطناعي إلى جهازك الخاص ويتيح لك توجيهه نحو مجلدات أو ملفات أو صفحات ويب محددة ليتمكن من الإجابة عن أسئلة حولها — دون حساب سحابي أو اشتراك، رغم أنه يمكنك اختياريًا إضافة مفتاح واجهة برمجة تطبيقات سحابية لاحقًا.' },
+          {
+            type: 'one-sentence',
+            text: `Sidekick تطبيق macOS أصلي، مجاني ومفتوح المصدر (MIT)، لأجهزة Apple Silicon، يتحاور مع نموذج لغوي محلي عبر محرك llama.cpp مدمج ويمكنه الإجابة عن الأسئلة باستخدام ملفاتك ومجلداتك ومواقعك الخاصة، وقد تجاوز ${st_ar('sidekick', 'bare')} نجمة على GitHub.`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekick تطبيق Mac تُنزّله وتثبّته وتشغّله دون طرفية (terminal) أو إعداد Python. يُنزّل نموذج ذكاء اصطناعي إلى جهازك الخاص ويتيح لك توجيهه نحو مجلدات أو ملفات أو صفحات ويب محددة ليتمكن من الإجابة عن أسئلة حولها — دون حساب سحابي أو اشتراك، رغم أنه يمكنك اختياريًا إضافة مفتاح واجهة برمجة تطبيقات سحابية لاحقًا.',
+          },
         ],
         items: [
           'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) تطبيق macOS أصلي، مجاني ومفتوح المصدر — وليس تطبيق Electron متعدد المنصات',
@@ -1876,10 +2908,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يتطلب جهاز Mac بشريحة Apple Silicon (سلسلة M) — لم تجد هذه المراجعة أي إصدار لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux',
           'يشغّل النماذج المحلية عبر محرك llama.cpp مدمج، مع توليد معزَّز بالاسترجاع اعتمادًا على ملفاتك ومجلداتك ومواقعك الخاصة من خلال ميزة "الخبراء" (Experts) القابلة للتخصيص',
           'يمكنه اختياريًا الاتصال بمزودي خدمات سحابية — OpenAI وAnthropic وGoogle AI Studio وDeepSeek وGroq — عبر اتصالات واجهة برمجة تطبيقات متوافقة مع OpenAI',
-          'أكثر من 3,300 نجمة على GitHub وقت إعداد هذه المراجعة، بحسب واجهة برمجة تطبيقات GitHub',
+          `أكثر من ${st_ar('sidekick', 'bare')} نجمة على GitHub وقت إعداد هذه المراجعة، بحسب واجهة برمجة تطبيقات GitHub`,
+          'أحدث إصدار: 1.0.0-rc.18، وهو إصدار تمهيدي نُشر في 2 أبريل 2026. آخر تغيير في الشيفرة بالمستودع بتاريخ 24 مايو 2026، أما تحديث 30 سبتمبر 2026 فقد صحّح ملف README فقط',
         ],
         callouts: [
-          { type: 'note', text: 'هذه المراجعة هي المرافق المعمّق لمدخل Sidekick في [دليل برامج LLM المحلية](/ar/directory) — راجع تلك الصفحة لمقارنة سريعة بين Sidekick وعشرات أدوات الذكاء الاصطناعي المحلية الأخرى. تستند إلى مستودع Sidekick الخاص على GitHub وملف README ودليل الإعداد، وليس إلى اختبارات أداء عملية أجرتها PromptQuorum.' },
+          {
+            type: 'note',
+            text: 'هذه المراجعة هي المرافق المعمّق لمدخل Sidekick في [دليل برامج LLM المحلية](/ar/directory) — راجع تلك الصفحة لمقارنة سريعة بين Sidekick وعشرات أدوات الذكاء الاصطناعي المحلية الأخرى. تستند إلى مستودع Sidekick الخاص على GitHub وملف README ودليل الإعداد، وليس إلى اختبارات أداء عملية أجرتها PromptQuorum.',
+          },
         ],
       },
       overview: {
@@ -1892,7 +2928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'المستودع: [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           'الترخيص: MIT، مؤكد عبر ملف LICENSE الخاص بالمستودع نفسه',
           'المنصة: أجهزة Mac ذات شريحة Apple Silicon (سلسلة M) فقط، بحسب دليل إعداد المشروع نفسه — لم تجد هذه المراجعة أي إصدار لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux',
-          'الحجم: أكثر من 3,300 نجمة على GitHub وقت إعداد هذه المراجعة، بحسب واجهة برمجة تطبيقات GitHub',
+          `الحجم: أكثر من ${st_ar('sidekick', 'bare')} نجمة على GitHub وقت إعداد هذه المراجعة، بحسب واجهة برمجة تطبيقات GitHub`,
         ],
         note: 'توضيح: تتناول هذه المراجعة [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)، تطبيق المحادثة الأصلي مع النموذج اللغوي المحلي على macOS. "Sidekick" اسم مشروع شائع؛ إذ تستخدمه مستودعات GitHub أخرى غير مرتبطة لأدوات مختلفة. تأكد من أنك تصل إلى johnbean393/Sidekick تحديدًا قبل التثبيت.',
       },
@@ -1901,14 +2937,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ماذا يفعل Sidekick فعليًا؟',
         content: '**يشغّل Sidekick نموذجًا لغويًا محليًا على جهاز Mac الخاص بك ويضيف عليه طبقات من التوليد المعزَّز بالاسترجاع واستخدام الأدوات وبضع ميزات أخرى، كلها مدمجة في تطبيق أصلي واحد.**',
         items: [
-          '**محادثة محلية أولًا** — يشغّل نماذج GGUF محليًا عبر محرك llama.cpp مدمج، بحيث يمكن أن تجري المحادثات دون اتصال بالإنترنت بالكامل بعد تنزيل نموذج',
-          '**"الخبراء" (Experts) — توليد معزَّز بالاسترجاع** — وجّه Sidekick نحو ملفات أو مجلدات أو مواقع محددة، ويسترجع المقاطع ذات الصلة ضمن إجاباته، بالكامل على الجهاز',
-          '**اتصالات بمزودي خدمات سحابية** — أضف اختياريًا مفتاح واجهة برمجة تطبيقات خاصًا بك لـ OpenAI أو Anthropic أو Google AI Studio أو DeepSeek أو Groq أو نقاط نهاية أخرى متوافقة مع OpenAI، لاستخدام نماذج سحابية جنبًا إلى جنب مع النماذج المحلية',
+          '**دردشة محلية أولًا** — يشغّل نماذج GGUF عبر محرك llama.cpp مدمج، لذا تعمل الدردشة مع نموذج منزّل دون اتصال بالإنترنت',
+          '**"Experts" (التوليد المعزز بالاسترجاع)** — حدد لـ Sidekick ملفات أو مجلدات أو مواقع أو رسائل Apple Mail، فيبحث فيها ويمرر المقاطع المناسبة إلى النموذج مع مراجع قابلة للنقر أسفل الإجابة. عند اختيار نموذج بعيد تُرسل هذه المقاطع إلى مزوّده',
+          '**النماذج البعيدة** — أي نقطة وصول متوافقة مع OpenAI بمفتاح API خاص بك: OpenAI وAnthropic وGoogle AI Studio وDeepSeek وGroq وMistral وOpenRouter وغيرها. وتذكر الوثائق أيضًا خوادم Ollama وLM Studio المحلية',
           '**استدعاء الوظائف (Function calling)** — يصف توثيق Sidekick الخاص به تنفيذًا تسلسليًا للأدوات، يتيح للنموذج استدعاء وظائف لإجراء حسابات أو أفعال كجزء من الإجابة',
           '**البحث المعمّق (Deep Research)** — وكيل بحث متعدد الخطوات يذكر وصف المشروع نفسه أنه قادر على تجميع معلومات من 50 إلى 80 صفحة ويب لاستعلام واحد',
           '**الذاكرة** — يحتفظ بمعلومات عن المستخدم بين محادثات منفصلة، بحسب قائمة ميزات المشروع نفسه',
           '**محرر Canvas** — محرر مدمج لإنشاء وتعديل انتقائي للمواقع والكود، بدلًا من تلقي الكود في صورة محادثة فقط',
-          '**توليد الصور** — كشف تلقائي وتوليد صور عبر CoreML على macOS 15.2 وما بعده، بحسب توثيق المشروع',
+          '**توليد الصور** — نموذج CoreML مدمج يتعرف على طلبات الصور، ويتطلب وفق ملف README نظام macOS 15.2 أو أحدث وApple Intelligence',
+          '**البحث في الويب** — DuckDuckGo افتراضيًا، أو Tavily بمفتاحك. تنبّه الوثائق إلى أن طلبك قد ينكشف لأطراف ثالثة عند تفعيل البحث',
+          '**أدوات إضافية** — تذكر الوثائق أيضًا Detector وDiagrammer وInline Writing Assistant وSlide Studio',
         ],
         note: 'لا تتحقق هذه المراجعة بشكل مستقل من ادعاءات الأداء المحددة لـ Sidekick (جودة تجميع البحث، موثوقية استدعاء الوظائف) عبر اختبارات أداء عملية — فهذه ميزات موثّقة من المشروع نفسه. راجع [مستودع Sidekick على GitHub](https://github.com/johnbean393/Sidekick) مباشرة للاطلاع على قائمة الميزات الحالية قبل الاعتماد على ادعاء محدد.',
       },
@@ -1918,12 +2956,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'هذه سير عمل ملموسة مبنية على ميزات Sidekick الموثّقة أعلاه — وليست حالات استخدام افتراضية.',
         subsections: [
           {
-            title: 'المحادثة مع نموذج محلي دون اتصال بالإنترنت تمامًا',
-            content: 'ثبّت Sidekick، ونزّل نموذج GGUF بحجم يناسب ذاكرة جهاز Mac لديك (يذكر توثيق Sidekick نفسه دعمه لنماذج حديثة مثل إصدارات عائلة Qwen)، وابدأ المحادثة. بعد تنزيل النموذج، يمكنك قطع الاتصال بالإنترنت تمامًا — تعمل المحادثة عبر محرك llama.cpp المدمج في Sidekick، دون أن يغادر أي شيء جهاز Mac الخاص بك.',
+            title: 'المحادثة مع نموذج محلي دون اتصال بالإنترنت',
+            content: 'ثبّت Sidekick ونزّل نموذجًا (يمكن لشاشة الإعداد اختيار نموذج مناسب لجهازك) وابدأ الدردشة. مع نموذج محلي وإيقاف البحث في الويب يعالج المحرك المدمج طلباتك على جهاز Mac، فيمكنك العمل دون اتصال.',
           },
           {
             title: 'إنشاء "خبير" (Expert) اعتمادًا على مجلد مستندات',
-            content: 'وجّه ميزة التوليد المعزَّز بالاسترجاع في Sidekick نحو مجلد محدد — مثل مجموعة ملفات PDF أو ملاحظات — واطرح أسئلة عن محتواها. يسترجع Sidekick المقاطع ذات الصلة على الجهاز ويضمّها في إجابة النموذج، دون رفع المستندات إلى أي مكان.',
+            content: 'أنشئ Expert لمجلد، مثل مجموعة ملفات PDF أو ملاحظات، واسأل عن محتواه. يسترجع Sidekick المقاطع المناسبة ويعرض مراجع تنقر عليها لفتح المصدر. مع نموذج محلي تُعالج المقاطع على جهازك.',
           },
           {
             title: 'إضافة مفتاح واجهة برمجة تطبيقات سحابية للمهام الأصعب',
@@ -1935,24 +2973,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'تنزيل Sidekick',
         content: '**يُثبَّت Sidekick مجانًا عبر Homebrew أو تنزيل مباشر، وكوده المصدري متاح على GitHub.**',
-        columns: ['المنصة', 'التنزيل'],
-        rows: [
-          { 'المنصة': 'macOS (Apple Silicon) — Homebrew', 'التنزيل': '`brew install --cask arcadi4/tap/sidekick`' },
-          { 'المنصة': 'macOS (Apple Silicon) — تنزيل مباشر', 'التنزيل': '[دليل إعداد Sidekick](https://github.com/johnbean393/Sidekick)' },
-          { 'المنصة': 'مستودع GitHub (الكود المصدري، MIT)', 'التنزيل': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          'المنصة',
+          'التنزيل',
         ],
-        note: 'يتطلب Sidekick جهاز Mac بشريحة Apple Silicon (سلسلة M) بذاكرة 8 غيغابايت على الأقل، بحسب دليل إعداد المشروع نفسه؛ ولا يوجد إصدار لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux. أي النماذج المحلية يمكنك تشغيلها بشكل مريح قيد منفصل يعتمد على النموذج نفسه — تحقق من حجم ملف GGUF المعني مقابل ذاكرة جهاز Mac لديك قبل تنزيله. تحقق من طريقة التثبيت الحالية على مستودع GitHub قبل تشغيل أي أمر، إذ يمكن أن تتغير تعليمات التثبيت بين الإصدارات.',
+        rows: [
+          {
+            'المنصة': 'macOS (Apple Silicon) — Homebrew',
+            'التنزيل': '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            'المنصة': 'macOS (Apple Silicon) — تنزيل مباشر',
+            'التنزيل': '[صورة قرص (Sidekick.1.0.0-rc.18.dmg، إصدار تمهيدي)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [دليل الإعداد](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            'المنصة': 'مستودع GitHub (الكود المصدري، MIT)',
+            'التنزيل': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            'المنصة': 'الموقع الرسمي والوثائق',
+            'التنزيل': '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: 'وفق دليل إعداد المشروع، يحتاج Sidekick إلى جهاز Mac بشريحة Apple Silicon وذاكرة 8 GB على الأقل ونظام macOS 15.0 أو أحدث. توجد حزمة Homebrew المذكورة في ملف README ضمن مستودع tap تابع لطرف ثالث ([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb)). جميع الإصدارات على GitHub مصنفة تمهيدية. ويعتمد حجم النموذج الممكن على ذاكرة جهازك.',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: 'المنصة والتسعير والترخيص',
-        columns: ['الجانب', 'ما يذكره Sidekick'],
+        columns: [
+          'الجانب',
+          'ما يذكره Sidekick',
+        ],
         rows: [
-          { 'الجانب': 'المنصة', 'ما يذكره Sidekick': 'تطبيق macOS أصلي لأجهزة Apple Silicon (سلسلة M) فقط، بحسب دليل إعداد المشروع نفسه — لا يوجد إصدار لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux.' },
-          { 'الجانب': 'التكلفة', 'ما يذكره Sidekick': 'مجاني ومفتوح المصدر. اتصالات مزودي الخدمات السحابية اختيارية — تدفع لذلك المزود مباشرة إذا أضفت مفتاح واجهة برمجة تطبيقات؛ ولا توجد باقة مدفوعة لـ Sidekick نفسه.' },
-          { 'الجانب': 'الترخيص', 'ما يذكره Sidekick': 'ترخيص MIT، مؤكد عبر ملف LICENSE الخاص بالمستودع نفسه.' },
-          { 'الجانب': 'المتطلبات', 'ما يذكره Sidekick': 'جهاز Mac بشريحة Apple Silicon بذاكرة 8 غيغابايت على الأقل؛ ويتطلب توليد الصور إضافة إلى ذلك macOS 15.2 أو أحدث، بحسب توثيق المشروع.' },
+          {
+            'الجانب': 'المنصة',
+            'ما يذكره Sidekick': 'تطبيق macOS أصلي لأجهزة Apple Silicon (سلسلة M) فقط، بحسب دليل إعداد المشروع نفسه — لا يوجد إصدار لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux.',
+          },
+          {
+            'الجانب': 'التكلفة',
+            'ما يذكره Sidekick': 'مجاني ومفتوح المصدر. اتصالات مزودي الخدمات السحابية اختيارية — تدفع لذلك المزود مباشرة إذا أضفت مفتاح واجهة برمجة تطبيقات؛ ولا توجد باقة مدفوعة لـ Sidekick نفسه.',
+          },
+          {
+            'الجانب': 'الترخيص',
+            'ما يذكره Sidekick': 'ترخيص MIT، مؤكد عبر ملف LICENSE الخاص بالمستودع نفسه.',
+          },
+          {
+            'الجانب': 'المتطلبات',
+            'ما يذكره Sidekick': 'جهاز Mac بشريحة Apple Silicon وذاكرة 8 GB أو أكثر ونظام macOS 15.0 أو أحدث؛ توليد الصور يتطلب macOS 15.2 وApple Intelligence.',
+          },
+          {
+            'الجانب': 'الإصدار والتحديثات',
+            'ما يذكره Sidekick': '1.0.0-rc.18 (تمهيدي، 2 أبريل 2026). آخر تغيير في الشيفرة 24 مايو 2026، وتصحيح README في 30 سبتمبر 2026.',
+          },
         ],
         note: 'تحقق من المتطلبات والترخيص الحاليين مباشرة على [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) قبل الاعتماد على هذا الجدول في قرار امتثال أو شراء.',
       },
@@ -1965,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'استخدم Sidekick إذا كنت',
             list: [
               'تملك جهاز Mac بشريحة Apple Silicon وتريد تطبيقًا أصليًا بدلًا من تطبيق Electron متعدد المنصات',
-              'تريد المحادثة مع نموذج محلي اعتمادًا على ملفاتك أو مجلداتك أو مواقعك الخاصة دون رفعها إلى أي مكان',
+              'تريد الدردشة مع نموذج محلي حول ملفاتك أو مجلداتك أو مواقعك دون رفعها أولًا إلى خدمة سحابية',
               'تفضّل تثبيتًا بخطوة واحدة عبر Homebrew أو تنزيلًا مباشرًا على إعداد قائم على الطرفية أو Python',
               'تريد إمكانية إضافة مفتاح واجهة برمجة تطبيقات سحابية لاحقًا دون تبديل التطبيقات',
               'مهتم بإضافات مدمجة مثل محرر Canvas، أو استدعاء الوظائف، أو وكيل بحث متعدد الخطوات إلى جانب المحادثة الأساسية',
@@ -2004,16 +3077,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '"Sidekick" اسم مشروع مفتوح المصدر شائع. تأكد من أنك تنظر تحديدًا إلى [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) — وليس أحد مستودعات "sidekick" الأخرى غير المرتبطة — قبل التثبيت.',
           },
           {
-            title: 'الخطأ 2: افتراض أن Sidekick يعمل على أجهزة Mac بمعالج Intel أو أنظمة تشغيل أخرى',
-            content: 'بُني Sidekick خصيصًا لأجهزة Mac ذات شريحة Apple Silicon (سلسلة M)، بحسب دليل إعداده نفسه. لم تجد هذه المراجعة إصدارًا لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux — تحقق من المتطلبات الحالية على GitHub قبل افتراض التوافق مع جهازك.',
-          },
-          {
-            title: 'الخطأ 3: افتراض أن كل الميزات تتطلب اتصالًا سحابيًا',
-            content: 'تعمل المحادثة الأساسية وميزة "الخبراء" (Experts) المعزَّزة بالاسترجاع بالكامل على الجهاز عبر محرك llama.cpp المدمج. اتصالات مزودي الخدمات السحابية اختيارية، لاستخدامها عندما تريد نموذجًا أكبر مما يستطيع جهاز Mac لديك تشغيله محليًا.',
-          },
-          {
-            title: 'الخطأ 4: افتراض أن Sidekick تدعمه شركة ممولة',
-            content: 'لم تجد هذه المراجعة أي دليل على جولة تمويل أو شركة تجارية خلف Sidekick — تعامل معه كمشروع مفتوح المصدر مستقل يصونه المطور John Bean، ما لم تجد مصدرًا محددًا ومؤرَّخًا يفيد بعكس ذلك.',
+            title: 'الخطأ 2: افتراض أن كل الميزات تتطلب اتصالًا سحابيًا',
+            content: 'تعمل الدردشة و"Experts" بالمحرك المحلي المدمج. أما البحث في الويب وDeep Research والنماذج البعيدة فتحتاج إلى اتصال وترسل بيانات إلى الخدمات المعنية.',
           },
         ],
       },
@@ -2021,13 +3086,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: 'المنافسون والبدائل',
         content: '**ضمن تطبيقات المحادثة الأصلية والمحلية أولًا على Mac، يُقارَن Sidekick بشكل مباشر بـ Enchanted وBoltAI، إضافة إلى Msty كبديل متعدد المنصات وKhoj كمنافس يركّز على المستندات بنهج مشابه للتوليد المعزَّز بالاسترجاع.**',
-        columns: ['الأداة', 'الأكثر شهرة بـ', 'الرابط'],
+        columns: [
+          'الأداة',
+          'الأكثر شهرة بـ',
+          'الرابط',
+        ],
         itemHeadings: true,
         rows: [
-          { 'الأداة': 'Enchanted', 'الأكثر شهرة بـ': 'عميل محادثة مفتوح المصدر وأصلي لنظامي macOS وiOS للنماذج المحلية عبر Ollama', 'الرابط': '[مراجعة Enchanted](/ar/power-local-llm/enchanted-review)' },
-          { 'الأداة': 'BoltAI', 'الأكثر شهرة بـ': 'تطبيق محادثة ذكاء اصطناعي أصلي على macOS باختصارات على مستوى النظام ودعم عدة مزودين', 'الرابط': '[مراجعة BoltAI](/ar/power-local-llm/boltai-review)' },
-          { 'الأداة': 'Msty', 'الأكثر شهرة بـ': 'عميل محادثة محلي وسحابي متعدد المنصات (macOS/Windows/Linux) بتوليد معزَّز بالاسترجاع مدمج', 'الرابط': '[مراجعة Msty](/ar/power-local-llm/msty-review)' },
-          { 'الأداة': 'Khoj', 'الأكثر شهرة بـ': 'مساعد ذكاء اصطناعي ذاتي الاستضافة يركّز على المستندات باسترجاع اعتمادًا على الملفات الشخصية', 'الرابط': '[مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            'الأداة': 'Enchanted',
+            'الأكثر شهرة بـ': 'عميل محادثة مفتوح المصدر وأصلي لنظامي macOS وiOS للنماذج المحلية عبر Ollama',
+            'الرابط': '[مراجعة Enchanted](/ar/power-local-llm/enchanted-review)',
+          },
+          {
+            'الأداة': 'BoltAI',
+            'الأكثر شهرة بـ': 'تطبيق محادثة ذكاء اصطناعي أصلي على macOS باختصارات على مستوى النظام ودعم عدة مزودين',
+            'الرابط': '[مراجعة BoltAI](/ar/power-local-llm/boltai-review)',
+          },
+          {
+            'الأداة': 'Msty',
+            'الأكثر شهرة بـ': 'عميل محادثة محلي وسحابي متعدد المنصات (macOS/Windows/Linux) بتوليد معزَّز بالاسترجاع مدمج',
+            'الرابط': '[مراجعة Msty](/ar/power-local-llm/msty-review)',
+          },
+          {
+            'الأداة': 'Khoj',
+            'الأكثر شهرة بـ': 'مساعد ذكاء اصطناعي ذاتي الاستضافة يركّز على المستندات باسترجاع اعتمادًا على الملفات الشخصية',
+            'الرابط': '[مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: 'هذه ليست قائمة شاملة لتطبيقات المحادثة المحلية — راجع [دليل برامج LLM المحلية](/ar/directory) للكتالوج الكامل المُحدَّث بانتظام، بما في ذلك مدخل Sidekick نفسه في الدليل.',
       },
@@ -2035,24 +3120,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'ما هو Sidekick؟', a: 'Sidekick ([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)) تطبيق macOS أصلي، مجاني ومفتوح المصدر (MIT)، يتحاور مع نموذج لغوي محلي ويمكنه الإجابة عن الأسئلة باستخدام ملفاتك ومجلداتك ومواقعك الخاصة.' },
-          { q: 'هل Sidekick مجاني؟', a: 'نعم، Sidekick نفسه مجاني ومفتوح المصدر بموجب ترخيص MIT. الاتصال اختياريًا بمزود خدمة سحابية (OpenAI وAnthropic وغيرهما) يكلّف ما يفرضه ذلك المزود مباشرة عليك؛ ولا يضيف Sidekick أي رسوم فوق ذلك.' },
-          { q: 'كيف أثبّت Sidekick؟', a: 'بحسب توثيق المشروع نفسه، شغّل `brew install --cask arcadi4/tap/sidekick` عبر Homebrew، أو استخدم التنزيل المباشر المرتبط من مستودع Sidekick على GitHub. يتطلب كلاهما جهاز Mac بشريحة Apple Silicon.' },
-          { q: 'هل يعمل Sidekick على أجهزة Mac بمعالج Intel، أو Windows، أو Linux؟', a: 'لا. لم تجد هذه المراجعة إصدارًا لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux — بُني Sidekick خصيصًا لأجهزة Mac ذات شريحة Apple Silicon (سلسلة M).' },
-          { q: 'هل يتطلب Sidekick اتصالًا بالإنترنت؟', a: 'لا، ليس للمحادثة الأساسية واسترجاع الملفات/المجلدات — بعد تنزيل النموذج، يعمل Sidekick بالكامل على الجهاز عبر محرك llama.cpp المدمج. لا يُحتاج إلى اتصال بالإنترنت إلا إذا أضفت مفتاح واجهة برمجة تطبيقات سحابية اختياريًا.' },
-          { q: 'ما النماذج المحلية التي يدعمها Sidekick؟', a: 'يشغّل Sidekick نماذج GGUF عبر محرك llama.cpp المدمج، بما في ذلك عائلات نماذج حديثة مثل Qwen، بحسب توثيق المشروع نفسه. تحقق من مستودع GitHub للاطلاع على قائمة النماذج المُختبَرة الحالية.' },
-          { q: 'من أنشأ Sidekick؟', a: 'أنشأ المطور John Bean (اسم مستخدمه على GitHub هو johnbean393) Sidekick ويصونه كمشروع مفتوح المصدر مستقل.' },
-          { q: 'هل يمكن لـ Sidekick الإجابة عن أسئلة حول ملفاتي الخاصة؟', a: 'نعم، من خلال ميزة "الخبراء" (Experts) — توليد معزَّز بالاسترجاع اعتمادًا على ملفات أو مجلدات أو مواقع توجّهه نحوها، تتم معالجتها بالكامل على الجهاز.' },
-          { q: 'ما الحد الأدنى لمتطلبات جهاز Sidekick؟', a: 'جهاز Mac بشريحة Apple Silicon (سلسلة M) بذاكرة 8 غيغابايت على الأقل، بحسب دليل إعداد المشروع نفسه. أي النماذج المحلية المحددة تعمل بشكل مريح يعتمد على حجم ذلك النموذج نسبةً إلى ذاكرة جهاز Mac لديك.' },
-          { q: 'هل اختبرت PromptQuorum ادعاءات ميزات Sidekick بشكل مستقل؟', a: 'تستند هذه المراجعة إلى مستودع Sidekick الخاص على GitHub وملف README ودليل الإعداد، وليس إلى اختبارات أداء عملية أجرتها PromptQuorum.' },
+          {
+            q: 'هل Sidekick مجاني؟',
+            a: 'نعم، Sidekick نفسه مجاني ومفتوح المصدر بموجب ترخيص MIT. الاتصال اختياريًا بمزود خدمة سحابية (OpenAI وAnthropic وغيرهما) يكلّف ما يفرضه ذلك المزود مباشرة عليك؛ ولا يضيف Sidekick أي رسوم فوق ذلك.',
+          },
+          {
+            q: 'كيف أثبّت Sidekick؟',
+            a: 'بحسب توثيق المشروع نفسه، شغّل `brew install --cask arcadi4/tap/sidekick-ai` عبر Homebrew، أو استخدم التنزيل المباشر المرتبط من مستودع Sidekick على GitHub. يتطلب كلاهما جهاز Mac بشريحة Apple Silicon.',
+          },
+          {
+            q: 'هل يعمل Sidekick على أجهزة Mac بمعالج Intel، أو Windows، أو Linux؟',
+            a: 'لا. لم تجد هذه المراجعة إصدارًا لأجهزة Mac بمعالج Intel، ولا لـ Windows، ولا لـ Linux — بُني Sidekick خصيصًا لأجهزة Mac ذات شريحة Apple Silicon (سلسلة M).',
+          },
+          {
+            q: 'هل يعمل Sidekick دون اتصال؟',
+            a: 'نعم للدردشة والبحث في الملفات مع نموذج محلي منزّل. أما البحث في الويب وDeep Research والنماذج البعيدة وتنزيل النماذج فتحتاج إلى الإنترنت.',
+          },
+          {
+            q: 'ما النماذج المحلية التي يدعمها Sidekick؟',
+            a: 'يشغّل Sidekick نماذج GGUF عبر محرك llama.cpp المدمج، بما في ذلك عائلات نماذج حديثة مثل Qwen، بحسب توثيق المشروع نفسه. تحقق من مستودع GitHub للاطلاع على قائمة النماذج المُختبَرة الحالية.',
+          },
+          {
+            q: 'ما الفرق بين Sidekick وChatGPT؟',
+            a: 'ChatGPT خدمة مستضافة، أما Sidekick فتطبيق Mac يمكنه تشغيل نموذج على جهازك. تعتمد جودة الإجابات على النموذج الذي يستطيع جهازك تشغيله، ويمكنك إضافة نموذج بعيد بمفتاح API خاص بك.',
+          },
+          {
+            q: 'هل يتوفر Sidekick بالصينية؟',
+            a: 'تتضمن الشيفرة المصدرية ترجمة إلى الصينية المبسطة (zh-Hans) لجزء كبير من الواجهة. أما لغات الإجابة فتعتمد على النموذج الذي تختاره.',
+          },
+          {
+            q: 'هل اختبرت PromptQuorum ادعاءات ميزات Sidekick بشكل مستقل؟',
+            a: 'تستند هذه المراجعة إلى مستودع Sidekick الخاص على GitHub وملف README ودليل الإعداد، وليس إلى اختبارات أداء عملية أجرتها PromptQuorum.',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'Sidekick على GitHub', description: 'مستودع الكود المصدري الرسمي والذي يُصان بنشاط، مرخّص بموجب MIT، بأكثر من 3,300 نجمة.' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'ملف README الخاص بـ Sidekick', description: 'وصف المشروع نفسه لميزاته ومتطلباته وتعليمات تثبيته.' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'Sidekick على GitHub',
+            description: `مستودع الكود المصدري الرسمي، مرخّص بموجب MIT، بأكثر من ${st_ar('sidekick', 'bare')} نجمة.`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'ملف README الخاص بـ Sidekick',
+            description: 'وصف المشروع نفسه لميزاته ومتطلباته وتعليمات تثبيته.',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'إصدارات Sidekick على GitHub',
+            description: 'سجل الإصدارات؛ يُوزَّع 1.0.0-rc.18 كملف .dmg.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'دليل بدء استخدام Sidekick',
+            description: 'متطلبات العتاد وmacOS وخطوات التثبيت.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'وثائق البحث في الويب في Sidekick',
+            description: 'مزودو البحث وملاحظة الانكشاف لأطراف ثالثة.',
+          },
         ],
       },
       relatedReading: {
@@ -2071,25 +3201,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-19',
+    next_refresh_due: '2027-06-14',
     publishDate: '2026-09-19',
-    dateModified: '2026-09-19',
+    dateModified: '2026-12-14',
     educationalLevel: 'Beginner',
     audience: '자신의 파일, 폴더, 웹사이트를 활용해 로컬 LLM과 채팅할 수 있는 무료 네이티브 앱을 원하는 Mac 사용자',
     primaryTerm: 'Sidekick',
     title: 'Sidekick 리뷰: 무료 네이티브 macOS 로컬 AI 채팅 앱',
-    seoTitle: 'Sidekick 리뷰: 네이티브 macOS 로컬 AI 채팅 앱',
-    intro: 'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))는 무료 오픈소스 네이티브 macOS 애플리케이션으로, 로컬 LLM과 채팅하면서 다른 소프트웨어 설치 없이 사용자 자신의 파일, 폴더, 웹사이트에서 정보를 가져올 수 있습니다. 로컬 추론을 위해 [llama.cpp](https://github.com/ggml-org/llama.cpp)를 기반으로 구축되었으며, Apple Silicon Mac 전용으로 설계되었고 GitHub 스타 3,300개 이상을 보유하고 있습니다. 이 리뷰는 Sidekick이 실제로 무엇을 하는지, 설치 방법, 그리고 누구에게 적합한지를 다룹니다.',
-    metaDescription: 'Sidekick은 파일과 폴더를 활용해 로컬 LLM과 채팅할 수 있는 무료 오픈소스 네이티브 macOS 앱입니다. 설치 방법, 기능, 적합한 대상을 설명합니다.',
+    seoTitle: 'Sidekick 리뷰: Mac용 로컬 AI 앱 살펴보기',
+    intro: `Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))는 무료 오픈소스 네이티브 macOS 애플리케이션으로, 로컬 LLM과 채팅하면서 다른 소프트웨어 설치 없이 사용자 자신의 파일, 폴더, 웹사이트에서 정보를 가져올 수 있습니다. 로컬 추론을 위해 [llama.cpp](https://github.com/ggml-org/llama.cpp)를 기반으로 구축되었으며, Apple Silicon Mac 전용으로 설계되었고 GitHub 스타 ${st_ko('sidekick', 'bare')}개 이상을 보유하고 있습니다. 이 리뷰는 Sidekick이 실제로 무엇을 하는지, 설치 방법, 그리고 누구에게 적합한지를 다룹니다.`,
+    metaDescription: 'Sidekick은 파일과 폴더를 바탕으로 대화하는 무료 오픈소스 Mac용 로컬 AI 앱입니다. 설치 방법, macOS 요구 사항과 한계를 정리했습니다.',
     readTime: '10분 읽기',
+    heroImage: '/images/sidekick-review-hero-ko.webp',
     targetKeywords: [
       'Sidekick 리뷰',
       'Sidekick macOS AI 앱',
       'Sidekick 대 Enchanted',
       '파일 기반 로컬 LLM 채팅 Mac',
       '네이티브 macOS 로컬 AI 앱',
+      'sidekick mac',
+      'Mac 로컬 AI',
     ],
-    leadAnswerBlock: '**Sidekick은 무료 오픈소스 네이티브 macOS 앱으로, 사용자 자신의 파일, 폴더, 웹사이트에서 가져온 정보를 바탕으로 응답할 수 있는 로컬 LLM과 다른 소프트웨어 설치 없이 채팅할 수 있게 해줍니다.** 개발자 John Bean(johnbean393)이 제작하고 MIT 라이선스로 배포되는 Sidekick은 내장된 [llama.cpp](https://github.com/ggml-org/llama.cpp) 엔진을 통해 Apple Silicon Mac에서 전적으로 실행되며, API를 통해 OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq와 같은 클라우드 제공업체에도 연결할 수 있습니다.',
+    leadAnswerBlock: '**Sidekick은 무료 오픈소스 네이티브 macOS 앱으로, 사용자 자신의 파일, 폴더, 웹사이트에서 가져온 정보를 바탕으로 응답할 수 있는 로컬 LLM과 다른 소프트웨어 설치 없이 채팅할 수 있게 해줍니다.** 개발자 John Bean(johnbean393)이 제작하고 MIT 라이선스로 배포되는 Sidekick은 내장된 [llama.cpp](https://github.com/ggml-org/llama.cpp) 엔진을 통해 Apple Silicon Mac에서 로컬 모델을 실행하며, API를 통해 OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq와 같은 클라우드 제공업체에도 연결할 수 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Sidekick이란 무엇이며 가격은 얼마입니까?',
@@ -2098,25 +3231,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '무료 오픈소스(MIT 라이선스), 계정이나 구독 불필요',
           'Apple Silicon(M 시리즈) Mac 전용 네이티브 macOS 앱 — Intel Mac, Windows, Linux 빌드는 없음',
           'llama.cpp를 통한 내장 로컬 추론, 최신 GGUF 모델 지원',
-          '사용자 자신의 파일, 폴더, 웹사이트에 대한 검색 증강 생성("Experts")을 전적으로 온디바이스로 수행',
+          '사용자 자신의 파일, 폴더, 웹사이트에 대한 검색 증강 생성("Experts"), 색인은 Mac에서 생성',
           '선택적 클라우드 제공업체 연결: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq 및 기타 OpenAI 호환 API',
-          '이 리뷰 작성 시점 기준 GitHub 스타 3,300개 이상(github.com/johnbean393/Sidekick, GitHub API로 확인)',
+          'macOS 15 이상과 8GB 이상의 RAM을 갖춘 Apple Silicon Mac 필요',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
-      { label: '핵심 내용', anchor: 'tldr' },
-      { label: 'Sidekick이란 무엇인가?', anchor: 'what-is-sidekick' },
-      { label: 'Sidekick은 실제로 무엇을 하는가?', anchor: 'what-sidekick-does' },
-      { label: '사용 예시', anchor: 'usage-examples' },
-      { label: 'Sidekick 다운로드', anchor: 'download-links' },
-      { label: '플랫폼, 가격, 라이선스', anchor: 'platform-and-licensing' },
-      { label: 'Sidekick은 누구에게 적합한가?', anchor: 'who-should-use-sidekick' },
-      { label: 'Sidekick이 적합하지 않은 경우', anchor: 'not-good-for' },
-      { label: 'Sidekick 평가 시 흔한 실수', anchor: 'common-mistakes' },
-      { label: '경쟁 도구 및 대안', anchor: 'competitors' },
-      { label: 'FAQ', anchor: 'faq' },
+      {
+        label: '핵심 내용',
+        anchor: 'tldr',
+      },
+      {
+        label: 'Sidekick이란 무엇인가?',
+        anchor: 'what-is-sidekick',
+      },
+      {
+        label: 'Sidekick은 실제로 무엇을 하는가?',
+        anchor: 'what-sidekick-does',
+      },
+      {
+        label: '사용 예시',
+        anchor: 'usage-examples',
+      },
+      {
+        label: 'Sidekick 다운로드',
+        anchor: 'download-links',
+      },
+      {
+        label: '플랫폼, 가격, 라이선스',
+        anchor: 'platform-and-licensing',
+      },
+      {
+        label: 'Sidekick은 누구에게 적합한가?',
+        anchor: 'who-should-use-sidekick',
+      },
+      {
+        label: 'Sidekick이 적합하지 않은 경우',
+        anchor: 'not-good-for',
+      },
+      {
+        label: 'Sidekick 평가 시 흔한 실수',
+        anchor: 'common-mistakes',
+      },
+      {
+        label: '경쟁 도구 및 대안',
+        anchor: 'competitors',
+      },
+      {
+        label: 'FAQ',
+        anchor: 'faq',
+      },
     ],
     sections: {
       tldr: {
@@ -2124,8 +3290,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '핵심 내용 — 2026년의 Sidekick',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sidekick은 무료 오픈소스(MIT) 네이티브 macOS 앱으로, Apple Silicon Mac에서 내장된 llama.cpp 엔진을 통해 로컬 LLM과 채팅하며 사용자 자신의 파일, 폴더, 웹사이트를 활용해 질문에 답할 수 있고, GitHub 스타 3,300개 이상을 보유하고 있습니다.' },
-          { type: 'plain-terms', text: 'Sidekick은 터미널이나 Python 설정 없이 다운로드, 설치, 실행할 수 있는 Mac 앱입니다. AI 모델을 사용자 자신의 컴퓨터에 다운로드하고, 특정 폴더나 파일, 웹페이지를 지정하면 그 내용에 대해 질문에 답할 수 있습니다 — 클라우드 계정이나 구독이 필요 없으며, 나중에 원한다면 클라우드 API 키를 선택적으로 추가할 수 있습니다.' },
+          {
+            type: 'one-sentence',
+            text: `Sidekick은 무료 오픈소스(MIT) 네이티브 macOS 앱으로, Apple Silicon Mac에서 내장된 llama.cpp 엔진을 통해 로컬 LLM과 채팅하며 사용자 자신의 파일, 폴더, 웹사이트를 활용해 질문에 답할 수 있고, GitHub 스타 ${st_ko('sidekick', 'bare')}개 이상을 보유하고 있습니다.`,
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sidekick은 터미널이나 Python 설정 없이 다운로드, 설치, 실행할 수 있는 Mac 앱입니다. AI 모델을 사용자 자신의 컴퓨터에 다운로드하고, 특정 폴더나 파일, 웹페이지를 지정하면 그 내용에 대해 질문에 답할 수 있습니다 — 클라우드 계정이나 구독이 필요 없으며, 나중에 원한다면 클라우드 API 키를 선택적으로 추가할 수 있습니다.',
+          },
         ],
         items: [
           'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))은 무료 오픈소스 네이티브 macOS 앱입니다 — 크로스플랫폼 Electron 앱이 아닙니다',
@@ -2134,10 +3306,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Apple Silicon(M 시리즈) Mac이 필요합니다 — 이 리뷰에서는 Intel Mac, Windows, Linux 빌드를 찾지 못했습니다',
           '내장된 llama.cpp 엔진을 통해 로컬 모델을 실행하며, 사용자 지정 가능한 "Experts"를 통해 사용자 자신의 파일, 폴더, 웹사이트에 대한 검색 증강 생성을 수행합니다',
           '선택적으로 클라우드 제공업체(OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq)에 OpenAI 호환 API 연결로 연동할 수 있습니다',
-          '이 리뷰 작성 시점 기준 GitHub API에 따르면 GitHub 스타 3,300개 이상',
+          `이 리뷰 작성 시점 기준 GitHub API에 따르면 GitHub 스타 ${st_ko('sidekick', 'bare')}개 이상`,
+          '최신 릴리스는 2026년 4월 2일에 공개된 사전 릴리스 1.0.0-rc.18입니다. 저장소의 마지막 코드 변경일은 2026년 5월 24일이며, 2026년 9월 30일 업데이트는 README 수정뿐입니다',
         ],
         callouts: [
-          { type: 'note', text: '이 리뷰는 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 있는 Sidekick 항목의 심층 보완 자료입니다. 다른 수십 개의 로컬 AI 도구와 Sidekick을 한눈에 비교하려면 해당 페이지를 참고하십시오. 이 리뷰는 Sidekick 자체의 GitHub 저장소, README, 설치 가이드에 기반한 것이며 PromptQuorum이 직접 진행한 벤치마크가 아닙니다.' },
+          {
+            type: 'note',
+            text: '이 리뷰는 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 있는 Sidekick 항목의 심층 보완 자료입니다. 다른 수십 개의 로컬 AI 도구와 Sidekick을 한눈에 비교하려면 해당 페이지를 참고하십시오. 이 리뷰는 Sidekick 자체의 GitHub 저장소, README, 설치 가이드에 기반한 것이며 PromptQuorum이 직접 진행한 벤치마크가 아닙니다.',
+          },
         ],
       },
       overview: {
@@ -2150,7 +3326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '저장소: [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
           '라이선스: 저장소 자체 LICENSE 파일로 확인된 MIT',
           '플랫폼: 프로젝트 자체 설치 가이드에 따르면 Apple Silicon(M 시리즈) Mac 전용 — 이 리뷰에서는 Intel Mac, Windows, Linux 빌드를 찾지 못했습니다',
-          '규모: 이 리뷰 작성 시점 기준 GitHub API에 따르면 GitHub 스타 3,300개 이상',
+          `규모: 이 리뷰 작성 시점 기준 GitHub API에 따르면 GitHub 스타 ${st_ko('sidekick', 'bare')}개 이상`,
         ],
         note: '구분 안내: 이 리뷰는 네이티브 macOS 로컬 LLM 채팅 앱인 [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)을 다룹니다. "Sidekick"은 흔히 쓰이는 프로젝트 이름이며, 다른 무관한 GitHub 저장소들도 이 이름을 다른 도구에 사용하고 있습니다. 설치 전에 반드시 johnbean393/Sidekick을 보고 있는지 확인하십시오.',
       },
@@ -2159,14 +3335,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sidekick은 실제로 무엇을 하는가?',
         content: '**Sidekick은 Mac에서 로컬 LLM을 실행하고, 그 위에 검색 증강 생성, 도구 사용, 그리고 몇 가지 추가 기능을 하나의 네이티브 앱 안에 통합해 제공합니다.**',
         items: [
-          '**로컬 우선 채팅** — 내장된 llama.cpp 엔진을 통해 GGUF 모델을 로컬로 실행하므로, 모델을 다운로드한 뒤에는 완전히 오프라인으로 대화할 수 있습니다',
-          '**"Experts"(검색 증강 생성)** — Sidekick을 특정 파일, 폴더, 웹사이트로 지정하면 관련 구절을 검색해 답변에 반영하며, 이는 전적으로 온디바이스로 이루어집니다',
-          '**클라우드 제공업체 연결** — 선택적으로 OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq 또는 기타 OpenAI 호환 엔드포인트용 API 키를 직접 추가해 로컬 모델과 함께 클라우드 모델을 사용할 수 있습니다',
+          '**로컬 우선 채팅** — 내장 llama.cpp 엔진으로 GGUF 모델을 실행하므로, 내려받은 모델과의 채팅은 인터넷 연결 없이 작동합니다',
+          '**"Experts"(검색 증강 생성)** — 파일, 폴더, 웹사이트, Apple Mail 메일을 지정하면 검색해 관련 구절을 모델에 전달하고, 답변 아래에 클릭 가능한 참조를 표시합니다. 원격 모델을 선택하면 해당 구절이 제공업체로 전송됩니다',
+          '**원격 모델** — 본인의 API 키로 OpenAI 호환 엔드포인트를 사용합니다: OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, OpenRouter 등. 문서에는 로컬 Ollama와 LM Studio 서버도 나와 있습니다',
           '**함수 호출** — Sidekick 자체 문서에 따르면 순차적 도구 실행을 지원하여, 모델이 응답의 일부로 계산이나 작업을 수행하는 함수를 호출할 수 있습니다',
           '**Deep Research** — 다단계 리서치 에이전트로, Sidekick 자체 프로젝트 설명에 따르면 한 번의 질의로 50~80개 웹페이지에 걸친 정보를 종합할 수 있습니다',
           '**메모리** — 프로젝트 자체 기능 목록에 따르면 별도의 대화 사이에도 사용자에 관한 정보를 유지합니다',
           '**캔버스 편집기** — 코드를 채팅 형태로만 받는 것이 아니라, 웹사이트와 코드를 생성하고 선택적으로 편집할 수 있는 내장 편집기입니다',
-          '**이미지 생성** — 프로젝트 문서에 따르면 macOS 15.2 이상에서 CoreML을 통한 자동 감지 및 이미지 생성을 지원합니다',
+          '**이미지 생성** — 내장 CoreML 모델이 이미지 요청을 감지합니다. README에 따르면 macOS 15.2 이상과 Apple Intelligence가 필요합니다',
+          '**웹 검색** — 기본은 DuckDuckGo이며, 본인 키로 Tavily를 쓸 수 있습니다. 문서는 웹 검색을 켜면 입력 내용이 제3자에게 노출될 수 있다고 안내합니다',
+          '**추가 도구** — 문서에는 Detector, Diagrammer, Inline Writing Assistant, Slide Studio도 나와 있습니다',
         ],
         note: '이 리뷰는 Sidekick의 구체적인 성능 주장(리서치 종합 품질, 함수 호출 신뢰성)을 실제 벤치마크로 독립적으로 검증하지 않습니다 — 이는 프로젝트 자체가 문서화한 기능입니다. 특정 주장을 신뢰하기 전에 [Sidekick의 GitHub 저장소](https://github.com/johnbean393/Sidekick)에서 최신 기능 목록을 직접 확인하십시오.',
       },
@@ -2176,12 +3354,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '이는 위에서 설명한 Sidekick의 문서화된 기능을 기반으로 구축된 구체적인 워크플로이며, 가상의 사용 사례가 아닙니다.',
         subsections: [
           {
-            title: '로컬 모델과 완전히 오프라인으로 채팅하기',
-            content: 'Sidekick을 설치하고 사용자 Mac의 메모리에 맞는 크기의 GGUF 모델을 다운로드한 뒤(Sidekick 자체 문서에 따르면 Qwen 계열과 같은 최신 모델을 지원합니다) 채팅을 시작합니다. 모델을 다운로드한 뒤에는 인터넷 연결을 완전히 끊을 수 있습니다 — 대화는 Sidekick의 내장된 llama.cpp 엔진을 통해 진행되므로 어떤 데이터도 Mac 밖으로 나가지 않습니다.',
+            title: '연결 없이 로컬 모델과 채팅하기',
+            content: 'Sidekick을 설치하고 모델을 내려받은 뒤(설정 화면에서 Mac에 맞는 기본 모델을 고를 수 있음) 채팅을 시작합니다. 로컬 모델을 쓰고 웹 검색을 끄면 내장 엔진이 Mac에서 입력을 처리하므로 연결 없이 작업할 수 있습니다.',
           },
           {
             title: '문서 폴더를 대상으로 "Expert" 만들기',
-            content: 'Sidekick의 검색 증강 생성 기능을 특정 폴더 — 예를 들어 PDF 모음이나 노트 — 로 지정하고 그 내용에 대해 질문합니다. Sidekick은 온디바이스에서 관련 구절을 검색해 모델의 답변에 포함시키며, 문서를 어디에도 업로드하지 않습니다.',
+            content: 'PDF나 메모가 든 폴더로 Expert를 만들고 내용을 질문합니다. Sidekick은 관련 구절을 가져와 원문을 열 수 있는 참조를 보여줍니다. 로컬 모델을 쓰면 해당 구절은 Mac에서 처리됩니다.',
           },
           {
             title: '더 어려운 작업을 위해 클라우드 API 키 추가하기',
@@ -2193,24 +3371,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'download-links',
         title: 'Sidekick 다운로드',
         content: '**Sidekick은 Homebrew 또는 직접 다운로드를 통해 무료로 설치할 수 있으며, 소스 코드는 GitHub에 공개되어 있습니다.**',
-        columns: ['플랫폼', '다운로드'],
-        rows: [
-          { '플랫폼': 'macOS(Apple Silicon) — Homebrew', '다운로드': '`brew install --cask arcadi4/tap/sidekick`' },
-          { '플랫폼': 'macOS(Apple Silicon) — 직접 다운로드', '다운로드': '[Sidekick 설치 가이드](https://github.com/johnbean393/Sidekick)' },
-          { '플랫폼': 'GitHub 저장소(소스 코드, MIT)', '다운로드': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)' },
+        columns: [
+          '플랫폼',
+          '다운로드',
         ],
-        note: '프로젝트 자체 설치 가이드에 따르면 Sidekick은 최소 8GB RAM을 갖춘 Apple Silicon(M 시리즈) Mac이 필요하며, Intel Mac, Windows, Linux 빌드는 없습니다. 어떤 로컬 모델을 무리 없이 실행할 수 있는지는 별도의 모델별 제약 사항이므로, 다운로드 전에 해당 GGUF 모델의 크기를 사용자 Mac의 메모리와 비교해 확인하십시오. 설치 방법은 릴리스마다 변경될 수 있으므로 명령어를 실행하기 전에 GitHub 저장소에서 현재 설치 방법을 확인하십시오.',
+        rows: [
+          {
+            '플랫폼': 'macOS(Apple Silicon) — Homebrew',
+            '다운로드': '`brew install --cask arcadi4/tap/sidekick-ai`',
+          },
+          {
+            '플랫폼': 'macOS(Apple Silicon) — 직접 다운로드',
+            '다운로드': '[디스크 이미지(Sidekick.1.0.0-rc.18.dmg, 사전 릴리스)](https://github.com/johnbean393/Sidekick/releases/tag/1.0.0-rc.18) / [설정 안내서](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/)',
+          },
+          {
+            '플랫폼': 'GitHub 저장소(소스 코드, MIT)',
+            '다운로드': '[github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)',
+          },
+          {
+            '플랫폼': '공식 웹사이트 및 문서',
+            '다운로드': '[johnbean393.github.io/Sidekick](https://johnbean393.github.io/Sidekick/)',
+          },
+        ],
+        note: '프로젝트 설정 안내서에 따르면 Sidekick에는 Apple Silicon Mac, 8GB 이상의 RAM, macOS 15.0 이상이 필요합니다. README에 나온 Homebrew cask는 제3자 tap([arcadi4/homebrew-tap](https://github.com/arcadi4/homebrew-tap/blob/main/Casks/sidekick-ai.rb))에 있습니다. GitHub의 모든 릴리스는 사전 릴리스로 표시되어 있습니다. 실행 가능한 모델 크기는 Mac의 메모리에 달려 있습니다.',
       },
       platformLicensing: {
         id: 'platform-and-licensing',
         itemHeadings: true,
         title: '플랫폼, 가격, 라이선스',
-        columns: ['항목', 'Sidekick의 설명'],
+        columns: [
+          '항목',
+          'Sidekick의 설명',
+        ],
         rows: [
-          { '항목': '플랫폼', 'Sidekick의 설명': '프로젝트 자체 설치 가이드에 따르면 Apple Silicon(M 시리즈) Mac 전용 네이티브 macOS 앱입니다 — Intel Mac, Windows, Linux 빌드는 없습니다.' },
-          { '항목': '비용', 'Sidekick의 설명': '무료 오픈소스입니다. 클라우드 제공업체 연결은 선택 사항이며, API 키를 추가하면 해당 제공업체에 직접 비용을 지불합니다. Sidekick 자체에는 유료 등급이 없습니다.' },
-          { '항목': '라이선스', 'Sidekick의 설명': '저장소 자체 LICENSE 파일로 확인된 MIT 라이선스입니다.' },
-          { '항목': '요구 사항', 'Sidekick의 설명': '최소 8GB RAM을 갖춘 Apple Silicon Mac이 필요합니다. 프로젝트 문서에 따르면 이미지 생성 기능은 추가로 macOS 15.2 이상이 필요합니다.' },
+          {
+            '항목': '플랫폼',
+            'Sidekick의 설명': '프로젝트 자체 설치 가이드에 따르면 Apple Silicon(M 시리즈) Mac 전용 네이티브 macOS 앱입니다 — Intel Mac, Windows, Linux 빌드는 없습니다.',
+          },
+          {
+            '항목': '비용',
+            'Sidekick의 설명': '무료 오픈소스입니다. 클라우드 제공업체 연결은 선택 사항이며, API 키를 추가하면 해당 제공업체에 직접 비용을 지불합니다. Sidekick 자체에는 유료 등급이 없습니다.',
+          },
+          {
+            '항목': '라이선스',
+            'Sidekick의 설명': '저장소 자체 LICENSE 파일로 확인된 MIT 라이선스입니다.',
+          },
+          {
+            '항목': '요구 사항',
+            'Sidekick의 설명': 'Apple Silicon Mac, RAM 8GB 이상, macOS 15.0 이상. 이미지 생성에는 macOS 15.2와 Apple Intelligence가 필요합니다.',
+          },
+          {
+            '항목': '버전 및 업데이트',
+            'Sidekick의 설명': '1.0.0-rc.18(사전 릴리스, 2026년 4월 2일). 마지막 코드 변경 2026년 5월 24일, README 수정 2026년 9월 30일.',
+          },
         ],
         note: '이 표를 컴플라이언스나 구매 결정에 활용하기 전에 [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)에서 현재 요구 사항 및 라이선스 상태를 직접 확인하십시오.',
       },
@@ -2223,7 +3436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '다음과 같은 경우 Sidekick을 사용하십시오',
             list: [
               'Apple Silicon Mac을 보유하고 있고 크로스플랫폼 Electron 앱이 아닌 네이티브 앱을 원하는 경우',
-              '자신의 파일, 폴더, 웹사이트를 어디에도 업로드하지 않고 로컬 모델과 채팅하고 싶은 경우',
+              '파일, 폴더, 웹사이트를 먼저 클라우드 서비스에 올리지 않고 로컬 모델과 대화하고 싶은 경우',
               '터미널 기반이나 Python 기반 설정보다 원스텝 Homebrew 또는 직접 다운로드 설치를 선호하는 경우',
               '앱을 바꾸지 않고도 나중에 클라우드 제공업체 API 키를 추가할 수 있는 선택권을 원하는 경우',
               '기본 채팅 기능 외에 캔버스 편집기, 함수 호출, 다단계 리서치 에이전트 같은 내장 기능에 관심이 있는 경우',
@@ -2262,16 +3475,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             content: '"Sidekick"은 흔히 쓰이는 오픈소스 프로젝트 이름입니다. 설치 전에 다른 여러 무관한 "sidekick" 저장소가 아니라 정확히 [github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)을 보고 있는지 확인하십시오.',
           },
           {
-            title: '실수 2: Sidekick이 Intel Mac이나 다른 운영체제에서 실행된다고 가정하기',
-            content: 'Sidekick은 자체 설치 가이드에 따르면 Apple Silicon(M 시리즈) Mac 전용으로 구축되었습니다. 이 리뷰에서는 Intel Mac, Windows, Linux 빌드를 찾지 못했습니다 — 사용자 하드웨어와의 호환성을 가정하기 전에 GitHub에서 현재 요구 사항을 확인하십시오.',
-          },
-          {
-            title: '실수 3: 모든 기능이 클라우드 연결을 필요로 한다고 가정하기',
-            content: '핵심 채팅 기능과 검색 증강 방식의 "Experts" 기능은 내장된 llama.cpp 엔진을 통해 전적으로 온디바이스에서 실행됩니다. 클라우드 제공업체 연결은 사용자 Mac이 로컬로 실행할 수 없는 더 큰 모델을 원할 때를 위한 선택 사항입니다.',
-          },
-          {
-            title: '실수 4: Sidekick이 투자를 받은 기업의 지원을 받는다고 가정하기',
-            content: '이 리뷰에서는 Sidekick 배후에 투자 라운드나 상업적 기업이 있다는 증거를 찾지 못했습니다 — 구체적이고 날짜가 명시된 출처를 찾지 못하는 한, 개발자 John Bean이 독립적으로 유지관리하는 오픈소스 프로젝트로 취급하십시오.',
+            title: '실수 2: 모든 기능이 클라우드 연결을 필요로 한다고 가정하기',
+            content: '채팅과 "Experts"는 내장 로컬 엔진으로 작동합니다. 웹 검색, Deep Research, 원격 모델은 연결이 필요하며 해당 서비스로 데이터를 보냅니다.',
           },
         ],
       },
@@ -2279,13 +3484,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         title: '경쟁 도구 및 대안',
         content: '**네이티브 로컬 우선 Mac 채팅 앱 중에서 Sidekick과 가장 직접적으로 비교되는 것은 Enchanted와 BoltAI이며, 크로스플랫폼 대안으로는 Msty, 유사한 검색 증강 방식을 사용하는 문서 중심 경쟁 도구로는 Khoj가 있습니다.**',
-        columns: ['도구', '주요 특징', '링크'],
+        columns: [
+          '도구',
+          '주요 특징',
+          '링크',
+        ],
         itemHeadings: true,
         rows: [
-          { '도구': 'Enchanted', '주요 특징': 'Ollama를 통해 로컬 모델을 사용하는 오픈소스 네이티브 macOS 및 iOS 채팅 클라이언트', '링크': '[Enchanted 리뷰](/ko/power-local-llm/enchanted-review)' },
-          { '도구': 'BoltAI', '주요 특징': '시스템 전역 단축키와 다양한 제공업체 지원을 갖춘 네이티브 macOS AI 채팅 앱', '링크': '[BoltAI 리뷰](/ko/power-local-llm/boltai-review)' },
-          { '도구': 'Msty', '주요 특징': '내장 RAG를 갖춘 크로스플랫폼(macOS/Windows/Linux) 로컬 및 클라우드 채팅 클라이언트', '링크': '[Msty 리뷰](/ko/power-local-llm/msty-review)' },
-          { '도구': 'Khoj', '주요 특징': '개인 파일에 대한 검색을 지원하는 자체 호스팅 문서 중심 AI 어시스턴트', '링크': '[Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review)' },
+          {
+            '도구': 'Enchanted',
+            '주요 특징': 'Ollama를 통해 로컬 모델을 사용하는 오픈소스 네이티브 macOS 및 iOS 채팅 클라이언트',
+            '링크': '[Enchanted 리뷰](/ko/power-local-llm/enchanted-review)',
+          },
+          {
+            '도구': 'BoltAI',
+            '주요 특징': '시스템 전역 단축키와 다양한 제공업체 지원을 갖춘 네이티브 macOS AI 채팅 앱',
+            '링크': '[BoltAI 리뷰](/ko/power-local-llm/boltai-review)',
+          },
+          {
+            '도구': 'Msty',
+            '주요 특징': '내장 RAG를 갖춘 크로스플랫폼(macOS/Windows/Linux) 로컬 및 클라우드 채팅 클라이언트',
+            '링크': '[Msty 리뷰](/ko/power-local-llm/msty-review)',
+          },
+          {
+            '도구': 'Khoj',
+            '주요 특징': '개인 파일에 대한 검색을 지원하는 자체 호스팅 문서 중심 AI 어시스턴트',
+            '링크': '[Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review)',
+          },
         ],
         note: '이는 로컬 채팅 앱의 총망라 목록이 아닙니다 — Sidekick 자체의 디렉터리 항목을 포함해 정기적으로 업데이트되는 전체 카탈로그는 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)를 참고하십시오.',
       },
@@ -2293,24 +3518,69 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: 'Sidekick이란 무엇입니까?', a: 'Sidekick([github.com/johnbean393/Sidekick](https://github.com/johnbean393/Sidekick))는 무료 오픈소스(MIT) 네이티브 macOS 앱으로, 로컬 LLM과 채팅하며 사용자 자신의 파일, 폴더, 웹사이트를 활용해 질문에 답할 수 있습니다.' },
-          { q: 'Sidekick은 무료입니까?', a: '예, Sidekick 자체는 MIT 라이선스로 무료이며 오픈소스입니다. 선택적 클라우드 제공업체(OpenAI, Anthropic 등)를 연결하면 해당 제공업체가 직접 청구하는 비용이 발생하며, Sidekick은 그 위에 추가 요금을 부과하지 않습니다.' },
-          { q: 'Sidekick은 어떻게 설치합니까?', a: '프로젝트 자체 문서에 따르면 Homebrew로 `brew install --cask arcadi4/tap/sidekick`을 실행하거나, Sidekick의 GitHub 저장소에 연결된 직접 다운로드를 사용하면 됩니다. 둘 다 Apple Silicon Mac이 필요합니다.' },
-          { q: 'Sidekick은 Intel Mac, Windows, Linux에서 작동합니까?', a: '아니요. 이 리뷰에서는 Intel Mac, Windows, Linux 빌드를 찾지 못했습니다 — Sidekick은 Apple Silicon(M 시리즈) Mac 전용으로 구축되었습니다.' },
-          { q: 'Sidekick을 사용하려면 인터넷 연결이 필요합니까?', a: '핵심 채팅과 파일/폴더 검색에는 필요하지 않습니다 — 모델을 다운로드한 뒤에는 Sidekick이 내장된 llama.cpp 엔진을 통해 전적으로 온디바이스에서 실행됩니다. 인터넷 연결은 선택적 클라우드 제공업체 API 키를 추가할 때만 필요합니다.' },
-          { q: 'Sidekick은 어떤 로컬 모델을 지원합니까?', a: '프로젝트 자체 문서에 따르면 Sidekick은 내장된 llama.cpp 엔진을 통해 Qwen 계열과 같은 최신 모델 계열을 포함한 GGUF 모델을 실행합니다. 현재 테스트된 모델 목록은 GitHub 저장소를 확인하십시오.' },
-          { q: 'Sidekick은 누가 만들었습니까?', a: '개발자 John Bean(GitHub 계정명 johnbean393)이 Sidekick을 독립적인 오픈소스 프로젝트로 제작하고 유지관리하고 있습니다.' },
-          { q: 'Sidekick은 제 파일에 대한 질문에 답할 수 있습니까?', a: '예, "Experts" 기능을 통해 가능합니다 — 사용자가 지정한 파일, 폴더, 웹사이트에 대한 검색 증강 생성을 전적으로 온디바이스에서 처리합니다.' },
-          { q: 'Sidekick의 최소 하드웨어 요구 사항은 무엇입니까?', a: '프로젝트 자체 설치 가이드에 따르면 최소 8GB RAM을 갖춘 Apple Silicon(M 시리즈) Mac입니다. 어떤 특정 로컬 모델이 무리 없이 실행되는지는 해당 모델 자체의 크기가 사용자 Mac의 메모리에 얼마나 맞는지에 달려 있습니다.' },
-          { q: 'PromptQuorum이 Sidekick의 기능 주장을 독립적으로 테스트했습니까?', a: '이 리뷰는 PromptQuorum이 직접 진행한 벤치마크가 아니라 Sidekick 자체의 GitHub 저장소, README, 설치 가이드에 기반합니다.' },
+          {
+            q: 'Sidekick은 무료입니까?',
+            a: '예, Sidekick 자체는 MIT 라이선스로 무료이며 오픈소스입니다. 선택적 클라우드 제공업체(OpenAI, Anthropic 등)를 연결하면 해당 제공업체가 직접 청구하는 비용이 발생하며, Sidekick은 그 위에 추가 요금을 부과하지 않습니다.',
+          },
+          {
+            q: 'Sidekick은 어떻게 설치합니까?',
+            a: '프로젝트 자체 문서에 따르면 Homebrew로 `brew install --cask arcadi4/tap/sidekick-ai`을 실행하거나, Sidekick의 GitHub 저장소에 연결된 직접 다운로드를 사용하면 됩니다. 둘 다 Apple Silicon Mac이 필요합니다.',
+          },
+          {
+            q: 'Sidekick은 Intel Mac, Windows, Linux에서 작동합니까?',
+            a: '아니요. 이 리뷰에서는 Intel Mac, Windows, Linux 빌드를 찾지 못했습니다 — Sidekick은 Apple Silicon(M 시리즈) Mac 전용으로 구축되었습니다.',
+          },
+          {
+            q: 'Sidekick은 오프라인에서 작동하나요?',
+            a: '내려받은 로컬 모델을 쓰는 채팅과 파일 검색은 가능합니다. 웹 검색, Deep Research, 원격 모델, 모델 다운로드에는 인터넷이 필요합니다.',
+          },
+          {
+            q: 'Sidekick은 어떤 로컬 모델을 지원합니까?',
+            a: '프로젝트 자체 문서에 따르면 Sidekick은 내장된 llama.cpp 엔진을 통해 Qwen 계열과 같은 최신 모델 계열을 포함한 GGUF 모델을 실행합니다. 현재 테스트된 모델 목록은 GitHub 저장소를 확인하십시오.',
+          },
+          {
+            q: 'Sidekick은 ChatGPT와 무엇이 다른가요?',
+            a: 'ChatGPT는 호스팅 서비스이고, Sidekick은 내 컴퓨터에서 모델을 실행할 수 있는 Mac 앱입니다. 답변 품질은 Mac이 실행할 수 있는 모델에 달려 있으며, 본인의 API 키로 원격 모델을 추가할 수 있습니다.',
+          },
+          {
+            q: 'Sidekick은 중국어를 지원하나요?',
+            a: '소스 코드에는 인터페이스 상당 부분의 중국어 간체(zh-Hans) 번역이 들어 있습니다. 답변 언어는 선택한 모델에 따라 다릅니다.',
+          },
+          {
+            q: 'PromptQuorum이 Sidekick의 기능 주장을 독립적으로 테스트했습니까?',
+            a: '이 리뷰는 PromptQuorum이 직접 진행한 벤치마크가 아니라 Sidekick 자체의 GitHub 저장소, README, 설치 가이드에 기반합니다.',
+          },
         ],
       },
       sources: {
         id: 'sources',
         title: '출처',
         links: [
-          { url: 'https://github.com/johnbean393/Sidekick', title: 'GitHub의 Sidekick', description: 'MIT 라이선스로 스타 3,300개 이상을 보유한 공식적이고 활발히 유지관리되는 소스 코드 저장소입니다.' },
-          { url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md', title: 'Sidekick README', description: '기능, 요구 사항, 설치 지침에 대한 프로젝트 자체의 설명입니다.' },
+          {
+            url: 'https://github.com/johnbean393/Sidekick',
+            title: 'GitHub의 Sidekick',
+            description: `MIT 라이선스로 스타 ${st_ko('sidekick', 'bare')}개 이상을 보유한 공식 소스 코드 저장소입니다.`,
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/blob/main/README.md',
+            title: 'Sidekick README',
+            description: '기능, 요구 사항, 설치 지침에 대한 프로젝트 자체의 설명입니다.',
+          },
+          {
+            url: 'https://github.com/johnbean393/Sidekick/releases',
+            title: 'GitHub의 Sidekick 릴리스',
+            description: '릴리스 이력. 1.0.0-rc.18은 .dmg 파일로 배포됩니다.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/',
+            title: 'Sidekick 시작 안내서',
+            description: '하드웨어 및 macOS 요구 사항과 설치 단계.',
+          },
+          {
+            url: 'https://johnbean393.github.io/Sidekick/Markdown/Features/webSearch/',
+            title: 'Sidekick 웹 검색 문서',
+            description: '검색 제공업체와 제3자 노출 안내.',
+          },
         ],
       },
       relatedReading: {
