@@ -1,0 +1,411 @@
+
+## 2026-12-14 (vs HEAD)
+- Tina Review: Ollama Client for iPhone with ComfyUI
+- Tina Review: Ollama Client for iPhone with ComfyUI
+- Tina review: connect your iPhone to Ollama, llama.cpp and ComfyUI, or run models on the device. Setup, pricing, iOS 26 requirement, alternatives.
+- **Tina is a freemium, closed-source Apple app that connects to models you host yourself (Ollama, llama.cpp), generates images through ComfyUI, and can also run models on the device.** Its App Store listing requires iOS 26.0 or later and marks the app as designed for iPhone. This review is based on p
+- What it connects to: Ollama, llama.cpp, ComfyUI and on-device models.
+- Your server must accept network connections before the iPhone can reach it.
+- Newer releases add MCP server integration and an SSH client.
+- The developer\'s policy says chat text and server addresses are not sent to them.
+- Version reviewed: 1.5.2, the developer\'s last update on 13 November 2026, per the [App Store listing](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571).
+- Price: free to download; Tina Pro $1.99 and a $12.99 yearly option are listed as in-app purchases (US store).
+- **Tina is distributed through the Apple App Store.** The download is 71.2 MB and the listing is rated 4+.
+- This review draws on the App Store listing, the developer\'s privacy policy and server documentation. It does not include hands-on testing, so speed, stability and answer quality are not rated here.
+- Get it from the [App Store](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571); the download is 71.2 MB.
+- Connect Tina to Ollama, llama.cpp or ComfyUI
+- **By default all three servers listen only on the computer they run on, so your iPhone cannot reach them until you change that.** These are the server-side settings from each project\'s documentation.
+- **Ollama (port 11434).** Set the environment variable OLLAMA_HOST to 0.0.0.0:11434 and restart Ollama.
+- **llama.cpp (port 8080).** Start llama-server with --host 0.0.0.0, and add --api-key to require a key.
+- **ComfyUI (port 8188).** Start it with the --listen option.
+- **In Tina.** Enter the computer\'s local network address and the port, not localhost.
+- Only do this on a network you trust. Do not forward these ports to the internet; to reach your server away from home, use a VPN.
+- **Added in October and November 2026.** The version history lists MCP server integration (1.4.0), an SSH client, a decision model playground, a background Ollama downloader and a better Hugging Face browser (1.5.0), and a larger context for on-device models (1.5.2).
+- Apple\'s listing labels Tina as designed for iPhone and not verified for macOS, so treat Mac use as untested by Apple.
+- **Tina is free to download, with Tina Pro at $1.99 and a yearly option at $12.99 listed as in-app purchases in the US store.** The version history mentions free-tier limits, including for images, but the listing publishes no numbers and does not say what Pro unlocks.
+- The developer\'s [privacy policy](https://wickwirew.github.io/site/privacypolicy), dated 16 July 2026, says the app records anonymous usage events and device details, not conversation contents, prompts or server addresses, and that conversations and settings stay on the device. If you point Tina at 
+- Free to try; Pro is $1.99 in the US store.
+- Open source Android app; ComfyUI not listed
+- [Reins](/power-local-llm/reins-review)
+- Ollama, LM Studio, OpenAI-compatible, on-device
+- Chat with tools and Shortcuts; ComfyUI not listed
+- [Comfy Portal](https://apps.apple.com/us/app/id6741044736)
+- Remote control for ComfyUI only; iOS 15 or later
+- [Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529)
+- Images, video and music; no LLM chat listed
+- It is free to download. In-app purchases are listed, and the version history shows that the free tier has limits.
+- Why can\'t my iPhone find my Ollama server?
+- Usually because Ollama is still bound to 127.0.0.1. See the connection section above, and check that both devices are on the same network or VPN.
+- Is there an iPhone app only for ComfyUI?
+- Yes. Comfy Portal and Mobile Comfy Creator are ComfyUI clients without Tina\'s Ollama and llama.cpp chat; see the comparison above.
+- The caveats are transparency and age: it is closed source, the on-device engine and Pro features are undocumented, and the main public source is the App Store listing, whose US page showed three ratings at the time of review.
+- [Ollama FAQ](https://docs.ollama.com/faq) — how to expose Ollama on the network.
+- [llama.cpp server documentation](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — --host and --api-key options.
+- [ComfyUI command-line options](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — the --listen option.
+- [Reins](https://apps.apple.com/us/app/id6739738501) — App Store listing.
+- [Comfy Portal](https://apps.apple.com/us/app/id6741044736) — App Store listing.
+- [Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529) — App Store listing.
+- Tina-Test: Ollama-Client für iPhone mit ComfyUI
+- Tina-Test: Ollama-Client für iPhone mit ComfyUI
+- Tina-Test: iPhone mit Ollama, llama.cpp und ComfyUI verbinden oder Modelle auf dem Gerät ausführen. Einrichtung, Preise, iOS-26-Voraussetzung und Alternativen.
+- **Tina ist eine nicht quelloffene Freemium-App für Apple-Plattformen, die sich mit selbst gehosteten Modellen (Ollama, llama.cpp) verbindet, Bilder über ComfyUI erzeugt und Modelle auch auf dem Gerät ausführen kann.** Der App-Store-Eintrag setzt iOS 26.0 oder neuer voraus und führt die App als für d
+- Verbindet sich mit: Ollama, llama.cpp, ComfyUI und On-Device-Modellen.
+- Ihr Server muss Netzwerkverbindungen annehmen, bevor das iPhone ihn erreicht.
+- Neuere Versionen ergänzen eine MCP-Server-Anbindung und einen SSH-Client.
+- Laut Datenschutzerklärung gehen Chattexte und Serveradressen nicht an den Entwickler.
+- Geprüfte Version: 1.5.2, letzte Aktualisierung durch den Entwickler am 13. November 2026, laut [App-Store-Eintrag](https://apps.apple.com/de/app/tina-private-local-ai/id6751924571).
+- Preis: kostenloser Download; Tina Pro für 1,99 € und eine jährliche Option für 14,99 € sind als In-App-Käufe gelistet (deutscher Store).
+- **Tina wird über den Apple App Store vertrieben.** Der Download umfasst 71,2 MB, und der Eintrag ist ab 4 Jahren eingestuft.
+- [Tina - Private Local AI im App Store](https://apps.apple.com/de/app/tina-private-local-ai/id6751924571)
+- Diese Rezension stützt sich auf den App-Store-Eintrag, die Datenschutzerklärung des Entwicklers und Serverdokumentationen. Praktische Tests auf einem Gerät sind nicht enthalten, daher werden Geschwindigkeit, Stabilität und Antwortqualität hier nicht bewertet.
+- Laden Sie die App im [App Store](https://apps.apple.com/de/app/tina-private-local-ai/id6751924571) herunter; der Download umfasst 71,2 MB.
+- Tina mit Ollama, llama.cpp oder ComfyUI verbinden
+- **Standardmäßig lauschen alle drei Server nur auf dem eigenen Rechner, das iPhone erreicht sie also erst nach einer Änderung.** Das sind die serverseitigen Einstellungen laut Dokumentation der Projekte.
+- **Ollama (Port 11434).** Umgebungsvariable OLLAMA_HOST auf 0.0.0.0:11434 setzen und Ollama neu starten.
+- **llama.cpp (Port 8080).** llama-server mit --host 0.0.0.0 starten und mit --api-key einen Schlüssel verlangen.
+- **ComfyUI (Port 8188).** Mit der Option --listen starten.
+- **In Tina.** Die lokale Netzwerkadresse des Rechners samt Port eintragen, nicht localhost.
+- Tun Sie das nur in einem vertrauenswürdigen Netz. Geben Sie diese Ports nicht ins Internet frei; für den Zugriff von unterwegs nutzen Sie ein VPN.
+- **Neu seit Oktober und November 2026.** Die Versionshistorie nennt eine MCP-Server-Anbindung (1.4.0), einen SSH-Client, einen Playground für Entscheidungsmodelle, einen Ollama-Downloader im Hintergrund und einen besseren Hugging-Face-Browser (1.5.0) sowie einen größeren Kontext für On-Device-Modelle
+- Apple kennzeichnet Tina im Eintrag als für das iPhone entwickelt und nicht für macOS verifiziert; die Nutzung auf dem Mac ist also von Apple nicht geprüft.
+- **Tina lässt sich kostenlos herunterladen; im deutschen Store sind Tina Pro für 1,99 € und eine jährliche Option für 14,99 € als In-App-Käufe gelistet.** Die Versionshistorie erwähnt Grenzen der Gratisstufe, auch bei Bildern, der Eintrag nennt aber keine Zahlen und nicht, was Pro freischaltet.
+- Die [Datenschutzerklärung](https://wickwirew.github.io/site/privacypolicy) des Entwicklers, Stand 16. Juli 2026, besagt, dass die App anonyme Nutzungsereignisse und Geräteangaben erfasst, aber keine Gesprächsinhalte, Prompts oder Serveradressen, und dass Gespräche und Einstellungen auf dem Gerät ble
+- Kostenlos zum Ausprobieren; Pro kostet im deutschen Store 1,99 €.
+- Quelloffene Android-App; ComfyUI nicht gelistet
+- [Reins](/de/power-local-llm/reins-review)
+- Freemium, geschlossen (v2)
+- Ollama, LM Studio, OpenAI-kompatibel, On-Device
+- Chat mit Tools und Kurzbefehlen; ComfyUI nicht gelistet
+- [Comfy Portal](https://apps.apple.com/de/app/id6741044736)
+- Nur Fernsteuerung für ComfyUI; ab iOS 15
+- [Mobile Comfy Creator](https://apps.apple.com/de/app/id6752901529)
+- Bilder, Video und Musik; kein LLM-Chat gelistet
+- Der Download ist kostenlos. Es sind In-App-Käufe gelistet, und die Versionshistorie zeigt, dass die Gratisstufe Grenzen hat.
+- Warum findet mein iPhone den Ollama-Server nicht?
+- Meist, weil Ollama noch an 127.0.0.1 gebunden ist. Siehe den Abschnitt zur Verbindung oben, und prüfen Sie, ob beide Geräte im selben Netz oder VPN sind.
+- Gibt es eine iPhone-App nur für ComfyUI?
+- Ja. Comfy Portal und Mobile Comfy Creator sind ComfyUI-Clients ohne den Ollama- und llama.cpp-Chat von Tina; siehe Vergleich oben.
+- Die Vorbehalte sind Transparenz und Alter: Die App ist nicht quelloffen, die On-Device-Engine und die Pro-Funktionen sind nicht dokumentiert, und die wichtigste öffentliche Quelle ist der App-Store-Eintrag, dessen US-Seite zum Zeitpunkt der Rezension drei Bewertungen zeigte.
+- [Tina - Private Local AI im App Store](https://apps.apple.com/de/app/tina-private-local-ai/id6751924571) — Version, Preis, Anforderungen, Funktionen und Datenschutzabschnitt.
+- [Ollama-FAQ](https://docs.ollama.com/faq) — Ollama im Netzwerk freigeben.
+- [Dokumentation zum llama.cpp-Server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — Optionen --host und --api-key.
+- [ComfyUI-Befehlszeilenoptionen](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — die Option --listen.
+- [Reins](https://apps.apple.com/de/app/id6739738501) — App-Store-Eintrag.
+- [Comfy Portal](https://apps.apple.com/de/app/id6741044736) — App-Store-Eintrag.
+- [Mobile Comfy Creator](https://apps.apple.com/de/app/id6752901529) — App-Store-Eintrag.
+- Avis Tina : client Ollama pour iPhone avec ComfyUI
+- Avis Tina : client Ollama pour iPhone avec ComfyUI
+- Avis Tina : reliez votre iPhone à Ollama, llama.cpp et ComfyUI, ou exécutez des modèles sur l\'appareil. Réglages, tarifs, iOS 26 requis, alternatives.
+- **Tina est une application Apple freemium à code source fermé qui se connecte aux modèles que vous hébergez (Ollama, llama.cpp), génère des images via ComfyUI et peut aussi exécuter des modèles sur l\'appareil.** Sa fiche App Store exige iOS 26.0 ou ultérieur et la présente comme conçue pour l\'iPho
+- Connexions : Ollama, llama.cpp, ComfyUI et modèles sur l\'appareil.
+- Votre serveur doit accepter les connexions réseau pour que l\'iPhone l\'atteigne.
+- Les versions récentes ajoutent l\'intégration de serveurs MCP et un client SSH.
+- Selon la politique de confidentialité, les messages et adresses de serveur ne sont pas envoyés au développeur.
+- Version examinée : 1.5.2, dernière mise à jour du développeur le 13 novembre 2026, selon la [fiche App Store](https://apps.apple.com/fr/app/tina-private-local-ai/id6751924571).
+- Prix : téléchargement gratuit ; Tina Pro à 1,99 € et une option annuelle à 14,99 € figurent en achats intégrés (boutique française).
+- **Tina est distribuée par l\'Apple App Store.** Le téléchargement pèse 71.2 Mo et la fiche est classée 4+.
+- [Tina - Private Local AI sur l\'App Store](https://apps.apple.com/fr/app/tina-private-local-ai/id6751924571)
+- Cet avis s’appuie sur la fiche App Store, la politique de confidentialité du développeur et la documentation des serveurs. Il ne comprend aucun test pratique : vitesse, stabilité et qualité des réponses ne sont pas notées ici.
+- Obtenez-la sur l\'[App Store](https://apps.apple.com/fr/app/tina-private-local-ai/id6751924571) ; le téléchargement pèse 71.2 Mo.
+- Relier Tina à Ollama, llama.cpp ou ComfyUI
+- **Par défaut, les trois serveurs n\'écoutent que sur leur propre machine : l\'iPhone ne peut les joindre qu\'après un réglage.** Voici les réglages côté serveur tirés de la documentation des projets.
+- **Ollama (port 11434).** Définissez la variable OLLAMA_HOST sur 0.0.0.0:11434 puis redémarrez Ollama.
+- **llama.cpp (port 8080).** Lancez llama-server avec --host 0.0.0.0, et ajoutez --api-key pour exiger une clé.
+- **ComfyUI (port 8188).** Lancez-le avec l\'option --listen.
+- **Dans Tina.** Saisissez l\'adresse de l\'ordinateur sur le réseau local et le port, pas localhost.
+- Ne le faites que sur un réseau de confiance. N\'ouvrez pas ces ports sur Internet ; hors de chez vous, passez par un VPN.
+- **Ajouts d\'octobre et novembre 2026.** L\'historique des versions cite l\'intégration de serveurs MCP (1.4.0), un client SSH, un espace d\'essai pour modèles de décision, un téléchargement Ollama en arrière-plan et un meilleur navigateur Hugging Face (1.5.0), puis un contexte plus grand pour les mo
+- La fiche d\'Apple présente Tina comme conçue pour l\'iPhone et non vérifiée pour macOS : l\'usage sur Mac n\'est donc pas vérifié par Apple.
+- **Tina se télécharge gratuitement ; la boutique française liste en achats intégrés Tina Pro à 1,99 € et une option annuelle à 14,99 €.** L\'historique des versions mentionne des limites de l\'offre gratuite, y compris pour les images, mais la fiche ne publie aucun chiffre et ne dit pas ce que Pro dé
+- La [politique de confidentialité](https://wickwirew.github.io/site/privacypolicy) du développeur, mise à jour le 16 juillet 2026, indique que l\'application enregistre des événements d\'usage anonymes et des données sur l\'appareil, mais ni le contenu des conversations, ni les prompts, ni les adress
+- Gratuite à essayer ; Pro coûte 1,99 € dans la boutique française.
+- Application Android open source ; ComfyUI non listé
+- [Reins](/fr/power-local-llm/reins-review)
+- Ollama, LM Studio, compatible OpenAI, sur l\'appareil
+- Chat avec outils et Raccourcis ; ComfyUI non listé
+- [Comfy Portal](https://apps.apple.com/fr/app/id6741044736)
+- Télécommande pour ComfyUI seul ; iOS 15 ou ultérieur
+- [Mobile Comfy Creator](https://apps.apple.com/fr/app/id6752901529)
+- Images, vidéo et musique ; pas de chat LLM listé
+- Elle se télécharge gratuitement. Des achats intégrés sont listés, et l\'historique des versions montre que l\'offre gratuite est limitée.
+- Pourquoi mon iPhone ne trouve-t-il pas mon serveur Ollama ?
+- Souvent parce qu\'Ollama reste lié à 127.0.0.1. Voyez la section sur la connexion ci-dessus et vérifiez que les deux appareils sont sur le même réseau ou VPN.
+- Existe-t-il une application iPhone réservée à ComfyUI ?
+- Oui. Comfy Portal et Mobile Comfy Creator sont des clients ComfyUI sans le chat Ollama et llama.cpp de Tina ; voir la comparaison ci-dessus.
+- Les réserves tiennent à la transparence et à la jeunesse du projet : le code est fermé, le moteur sur l\'appareil et les fonctionnalités Pro ne sont pas documentés, et la principale source publique est la fiche App Store, dont la page américaine affichait trois notes au moment de l\'avis.
+- [Tina - Private Local AI sur l\'App Store](https://apps.apple.com/fr/app/tina-private-local-ai/id6751924571) — version, prix, configuration requise, fonctionnalités et section confidentialité.
+- [FAQ Ollama](https://docs.ollama.com/faq) — exposer Ollama sur le réseau.
+- [Documentation du serveur llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — options --host et --api-key.
+- [Options en ligne de commande de ComfyUI](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — l\'option --listen.
+- [Reins](https://apps.apple.com/fr/app/id6739738501) — fiche App Store.
+- [Comfy Portal](https://apps.apple.com/fr/app/id6741044736) — fiche App Store.
+- [Mobile Comfy Creator](https://apps.apple.com/fr/app/id6752901529) — fiche App Store.
+- Tinaレビュー：iPhoneでOllama・ComfyUI
+- Tinaレビュー：iPhoneでOllama・ComfyUI
+- Tinaレビュー：iPhoneからOllama・llama.cpp・ComfyUIに接続する方法、端末上のモデル、料金、iOS 26の要件、代替アプリを解説します。
+- **Tinaは、自分でホストするモデル（Ollama、llama.cpp）に接続し、ComfyUIで画像を生成し、端末上でもモデルを実行できる、フリーミアムでクローズドソースのAppleプラットフォーム向けアプリです。** App Storeの掲載情報ではiOS 26.0以降が必要で、iPhone向けに設計されたアプリとされています。本レビューは公開情報に基づき、実機テストはしていません。
+- 接続先はOllama、llama.cpp、ComfyUI、端末上のモデルです。
+- iPhoneから接続するには、サーバー側でネットワーク接続を許可する必要があります。
+- 最近のバージョンでMCPサーバー連携とSSHクライアントが追加されました。
+- 開発者のポリシーでは、会話文とサーバーアドレスは開発者に送られないとされています。
+- レビュー対象は1.5.2で、開発者による最終更新は2026年11月13日です（[App Storeの掲載情報](https://apps.apple.com/jp/app/tina-private-local-ai/id6751924571)）。
+- 価格：ダウンロードは無料。アプリ内課金としてTina Proが¥300、年額プランが¥2,000で掲載されています（日本のストア）。
+- **TinaはApple App Storeで配布されています。** ダウンロードサイズは71.2 MBで、掲載情報の年齢区分は4+です。
+- [App StoreのTina - Private Local AI](https://apps.apple.com/jp/app/tina-private-local-ai/id6751924571)
+- 本レビューはApp Storeの掲載情報、開発者のプライバシーポリシー、サーバーの公式ドキュメントに基づいています。実機テストはしていないため、速度、安定性、回答品質は評価していません。
+- [App Store](https://apps.apple.com/jp/app/tina-private-local-ai/id6751924571)から入手します。ダウンロードサイズは71.2 MBです。
+- TinaをOllama・llama.cpp・ComfyUIに接続する
+- **3つのサーバーはいずれも初期設定では自分のPCからの接続しか受け付けないため、変更しないとiPhoneから届きません。** 以下は各プロジェクトの公式ドキュメントにあるサーバー側の設定です。
+- **Ollama（ポート11434）。** 環境変数OLLAMA_HOSTを0.0.0.0:11434にしてOllamaを再起動します。
+- **llama.cpp（ポート8080）。** llama-serverを--host 0.0.0.0で起動し、--api-keyでキーを必須にします。
+- **ComfyUI（ポート8188）。** --listenオプションを付けて起動します。
+- **Tina側。** localhostではなく、PCのローカルネットワーク上のアドレスとポートを入力します。
+- 信頼できるネットワークでのみ行ってください。これらのポートをインターネットに公開せず、外出先からはVPNを使ってください。
+- **2026年10月と11月の追加機能。** バージョン履歴には、MCPサーバー連携（1.4.0）、SSHクライアント、判断モデルの試用画面、Ollamaのバックグラウンドダウンロード、改善されたHugging Faceブラウザー（1.5.0）、端末上モデルのコンテキスト拡大（1.5.2）が挙げられています。
+- Appleの掲載情報では、TinaはiPhone向けの設計で、macOSでの動作は未確認とされています。
+- **Tinaはダウンロード無料で、日本のストアではアプリ内課金としてTina Proが¥300、年額プランが¥2,000で掲載されています。** バージョン履歴には画像を含む無料枠の上限への言及がありますが、掲載情報には具体的な数値もProで使える機能も書かれていません。
+- 開発者の[プライバシーポリシー](https://wickwirew.github.io/site/privacypolicy)（2026年7月16日更新）によると、アプリは匿名の利用イベントと端末情報を記録しますが、会話内容、プロンプト、サーバーアドレスは記録せず、会話と設定は端末内に保存されます。第三者のサービスに接続した場合、データはそのプロバイダーに送られ、そのポリシーが適用されます。
+- Proで何が追加されるか、¥300が買い切りかどうかは、掲載情報に説明がない。
+- オープンソースのAndroidアプリ。ComfyUIの記載なし
+- [Reins](/ja/power-local-llm/reins-review)
+- Ollama、LM Studio、OpenAI互換、端末上
+- ツールとショートカット対応のチャット。ComfyUIの記載なし
+- [Comfy Portal](https://apps.apple.com/jp/app/id6741044736)
+- ComfyUI専用のリモート操作。iOS 15以降
+- [Mobile Comfy Creator](https://apps.apple.com/jp/app/id6752901529)
+- ダウンロードは無料です。アプリ内課金があり、バージョン履歴から無料枠には上限があることがわかります。
+- iPhoneがOllamaサーバーを見つけられないのはなぜですか？
+- 多くの場合、Ollamaが127.0.0.1のままになっています。上の接続の節を確認し、両方の端末が同じネットワークかVPNにあるかも確かめてください。
+- ComfyUI専用のiPhoneアプリはありますか？
+- あります。Comfy PortalとMobile Comfy CreatorはComfyUIクライアントで、TinaのようなOllama・llama.cppのチャットはありません。上の比較表を参照してください。
+- 懸念は透明性と歴史の浅さです。クローズドソースで、オンデバイスのエンジンもProの機能も記載がなく、主な公開情報であるApp Storeの掲載情報（米国版）には、レビュー時点で評価が3件しか付いていませんでした。
+- [App StoreのTina - Private Local AI](https://apps.apple.com/jp/app/tina-private-local-ai/id6751924571) — バージョン、価格、要件、機能、プライバシーの項目。
+- [Ollama FAQ](https://docs.ollama.com/faq) — Ollamaをネットワークに公開する方法.
+- [llama.cppサーバーのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — --hostと--api-keyオプション.
+- [ComfyUIのコマンドラインオプション](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — --listenオプション.
+- [Reins](https://apps.apple.com/jp/app/id6739738501) — App Storeの掲載情報.
+- [Comfy Portal](https://apps.apple.com/jp/app/id6741044736) — App Storeの掲載情報.
+- [Mobile Comfy Creator](https://apps.apple.com/jp/app/id6752901529) — App Storeの掲載情報.
+- Tina评测：iPhone上的Ollama与ComfyUI客户端
+- Tina评测：iPhone上的Ollama与ComfyUI客户端
+- Tina评测：如何用iPhone连接Ollama、llama.cpp和ComfyUI，或在设备上运行模型。涵盖连接设置、价格、iOS 26要求以及其他替代应用。
+- **Tina是一款免费增值、闭源的Apple应用，可连接您自行托管的模型（Ollama、llama.cpp），通过ComfyUI生成图像，也能在设备上运行模型。** App Store页面要求iOS 26.0或更高版本，并标明它为iPhone设计。本评测依据公开资料，未做实际测试。
+- 可连接：Ollama、llama.cpp、ComfyUI和设备端模型。
+- 开发者的隐私政策称，对话文本和服务器地址不会发送给开发者。
+- 评测版本：1.5.2，开发者最后一次更新为2026年11月13日，见[App Store页面](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571)。
+- 价格：免费下载；Tina Pro $1.99和$12.99的年度选项列为应用内购买（美国区）。
+- **Tina通过Apple App Store发布。** 应用大小为71.2 MB，页面分级为4+。
+- 本评测依据App Store页面、开发者隐私政策和服务器文档撰写，未做实际测试，因此不对速度、稳定性和回答质量打分。
+- 可从[App Store](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571)获取；应用大小为71.2 MB。
+- 将Tina连接到Ollama、llama.cpp或ComfyUI
+- **这三种服务器默认只接受本机连接，不修改设置iPhone就无法访问。** 以下是各项目官方文档中的服务器端设置。
+- **Ollama（端口11434）。** 将环境变量OLLAMA_HOST设为0.0.0.0:11434并重启Ollama。
+- **llama.cpp（端口8080）。** 用--host 0.0.0.0启动llama-server，并用--api-key要求密钥。
+- **ComfyUI（端口8188）。** 启动时加上--listen选项。
+- **在Tina中。** 填写电脑的局域网地址和端口，而不是localhost。
+- 仅在可信网络中这样设置。不要将这些端口暴露到互联网；在外访问请使用VPN。
+- **2026年10月和11月新增。** 版本记录列出MCP服务器集成（1.4.0），SSH客户端、决策模型试验场、Ollama后台下载和改进的Hugging Face浏览器（1.5.0），以及更大的设备端模型上下文（1.5.2）。
+- Apple页面标注Tina为iPhone设计，未在macOS上验证。
+- **Tina免费下载，美国区将Tina Pro $1.99和$12.99的年度选项列为应用内购买。** 版本记录提到免费版有限额（包括图像），但页面没有公布具体数字，也没有说明Pro解锁了哪些功能。
+- 开发者的[隐私政策](https://wickwirew.github.io/site/privacypolicy)（2026年7月16日更新）称，应用记录匿名使用事件和设备信息，但不记录对话内容、提示词或服务器地址，对话和设置保存在设备上。如果您将Tina指向第三方服务，数据会发送给该服务商，并适用其政策。
+- [Reins](/zh/power-local-llm/reins-review)
+- Ollama、LM Studio、OpenAI兼容、设备端
+- [Comfy Portal](https://apps.apple.com/us/app/id6741044736)
+- [Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529)
+- 可免费下载。页面列有应用内购买，版本记录显示免费版有限额。
+- 通常是因为Ollama仍绑定在127.0.0.1。请参阅上面的连接部分，并确认两台设备在同一网络或VPN中。
+- 有。Comfy Portal和Mobile Comfy Creator是ComfyUI客户端，没有Tina的Ollama和llama.cpp聊天功能；见上面的对比。
+- 需要注意的是透明度和成熟度：它是闭源的，设备端引擎和Pro功能都没有记载，主要公开来源是App Store页面，评测时其美国区页面只有三条评分。
+- [Ollama常见问题](https://docs.ollama.com/faq) — 如何在网络上开放Ollama.
+- [llama.cpp服务器文档](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — --host和--api-key选项.
+- [ComfyUI命令行选项](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — --listen选项.
+- [Reins](https://apps.apple.com/us/app/id6739738501) — App Store页面.
+- [Comfy Portal](https://apps.apple.com/us/app/id6741044736) — App Store页面.
+- [Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529) — App Store页面.
+- Reseña de Tina: cliente de Ollama para iPhone
+- Reseña de Tina: cliente de Ollama para iPhone
+- Reseña de Tina: conecta tu iPhone a Ollama, llama.cpp y ComfyUI o ejecuta modelos en el dispositivo. Configuración, precios, requisito de iOS 26 y alternativas.
+- **Tina es una app de Apple freemium y de código cerrado que se conecta a modelos que alojas tú (Ollama, llama.cpp), genera imágenes con ComfyUI y también puede ejecutar modelos en el dispositivo.** Su ficha de la App Store exige iOS 26.0 o posterior y la indica como diseñada para iPhone. Esta reseña
+- Se conecta a: Ollama, llama.cpp, ComfyUI y modelos en el dispositivo.
+- Tu servidor debe aceptar conexiones de red para que el iPhone lo alcance.
+- Las versiones recientes añaden integración con servidores MCP y un cliente SSH.
+- Según su política de privacidad, los chats y las direcciones de servidor no se envían al desarrollador.
+- Versión reseñada: 1.5.2, última actualización del desarrollador el 13 de noviembre de 2026, según la [ficha de la App Store](https://apps.apple.com/es/app/tina-private-local-ai/id6751924571).
+- Precio: descarga gratuita; Tina Pro a 1,99 € y una opción anual de 14,99 € figuran como compras dentro de la app (tienda española).
+- **Tina se distribuye a través de la App Store de Apple.** La descarga ocupa 71.2 MB y la ficha tiene clasificación 4+.
+- [Tina - Private Local AI en la App Store](https://apps.apple.com/es/app/tina-private-local-ai/id6751924571)
+- Esta reseña se basa en la ficha de la App Store, la política de privacidad del desarrollador y la documentación de los servidores. No incluye pruebas prácticas, así que aquí no se valoran la velocidad, la estabilidad ni la calidad de las respuestas.
+- Consíguela en la [App Store](https://apps.apple.com/es/app/tina-private-local-ai/id6751924571); la descarga ocupa 71.2 MB.
+- Conectar Tina a Ollama, llama.cpp o ComfyUI
+- **Por defecto los tres servidores solo escuchan en su propio equipo, así que el iPhone no llega a ellos hasta que lo cambies.** Estos son los ajustes del servidor según la documentación de cada proyecto.
+- **Ollama (puerto 11434).** Define la variable OLLAMA_HOST como 0.0.0.0:11434 y reinicia Ollama.
+- **llama.cpp (puerto 8080).** Arranca llama-server con --host 0.0.0.0 y añade --api-key para exigir una clave.
+- **ComfyUI (puerto 8188).** Arráncalo con la opción --listen.
+- **En Tina.** Escribe la dirección del equipo en la red local y el puerto, no localhost.
+- Hazlo solo en una red de confianza. No abras estos puertos a internet; para acceder fuera de casa usa una VPN.
+- **Añadido en octubre y noviembre de 2026.** El historial de versiones cita integración con servidores MCP (1.4.0), un cliente SSH, un entorno de prueba para modelos de decisión, descarga de Ollama en segundo plano y un mejor explorador de Hugging Face (1.5.0), y más contexto para modelos en el dispo
+- La ficha de Apple indica que Tina está diseñada para iPhone y no verificada para macOS, así que Apple no ha verificado su uso en Mac.
+- **Tina se descarga gratis; la tienda española lista como compras dentro de la app Tina Pro a 1,99 € y una opción anual a 14,99 €.** El historial de versiones menciona límites del plan gratuito, también para imágenes, pero la ficha no publica cifras ni dice qué desbloquea Pro.
+- La [política de privacidad](https://wickwirew.github.io/site/privacypolicy) del desarrollador, actualizada el 16 de julio de 2026, dice que la app registra eventos de uso anónimos y datos del dispositivo, pero no el contenido de las conversaciones, los prompts ni las direcciones de servidor, y que c
+- Gratis para probar; Pro cuesta 1,99 € en la tienda española.
+- App Android de código abierto; ComfyUI no figura
+- [Reins](/es/power-local-llm/reins-review)
+- Ollama, LM Studio, compatible con OpenAI, en el dispositivo
+- Chat con herramientas y Atajos; ComfyUI no figura
+- [Comfy Portal](https://apps.apple.com/es/app/id6741044736)
+- Solo control remoto de ComfyUI; iOS 15 o posterior
+- [Mobile Comfy Creator](https://apps.apple.com/es/app/id6752901529)
+- Imágenes, vídeo y música; no figura chat con LLM
+- Se descarga gratis. Figuran compras dentro de la app y el historial de versiones muestra que el plan gratuito tiene límites.
+- ¿Por qué mi iPhone no encuentra mi servidor Ollama?
+- Normalmente porque Ollama sigue ligado a 127.0.0.1. Consulta la sección de conexión y comprueba que ambos equipos están en la misma red o VPN.
+- ¿Hay una app de iPhone solo para ComfyUI?
+- Sí. Comfy Portal y Mobile Comfy Creator son clientes de ComfyUI sin el chat de Ollama y llama.cpp de Tina; mira la comparación anterior.
+- Las salvedades son la transparencia y la madurez: es de código cerrado, el motor en el dispositivo y las funciones de Pro no están documentados, y la principal fuente pública es la ficha de la App Store, cuya página de EE. UU. mostraba tres valoraciones en el momento de la reseña.
+- [Tina - Private Local AI en la App Store](https://apps.apple.com/es/app/tina-private-local-ai/id6751924571) — versión, precio, requisitos, funciones y sección de privacidad.
+- [FAQ de Ollama](https://docs.ollama.com/faq) — cómo exponer Ollama en la red.
+- [Documentación del servidor llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — opciones --host y --api-key.
+- [Opciones de línea de comandos de ComfyUI](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — la opción --listen.
+- [Reins](https://apps.apple.com/es/app/id6739738501) — ficha de la App Store.
+- [Comfy Portal](https://apps.apple.com/es/app/id6741044736) — ficha de la App Store.
+- [Mobile Comfy Creator](https://apps.apple.com/es/app/id6752901529) — ficha de la App Store.
+- Análise do Tina: cliente Ollama para iPhone
+- Análise do Tina: cliente Ollama para iPhone
+- Análise do Tina: conecte o iPhone ao Ollama, llama.cpp e ComfyUI ou rode modelos no aparelho. Configuração, preços, exigência do iOS 26 e alternativas.
+- **O Tina é um aplicativo Apple freemium e de código fechado que se conecta a modelos hospedados por você (Ollama, llama.cpp), gera imagens pelo ComfyUI e também roda modelos no aparelho.** A ficha na App Store exige iOS 26.0 ou posterior e o apresenta como projetado para iPhone. Esta análise usa fon
+- Conecta-se a: Ollama, llama.cpp, ComfyUI e modelos no aparelho.
+- Seu servidor precisa aceitar conexões de rede para o iPhone alcançá-lo.
+- Versões recentes adicionam integração com servidores MCP e um cliente SSH.
+- Segundo a política de privacidade, conversas e endereços de servidor não são enviados ao desenvolvedor.
+- Versão analisada: 1.5.2, última atualização do desenvolvedor em 13 de novembro de 2026, conforme a [ficha da App Store](https://apps.apple.com/br/app/tina-private-local-ai/id6751924571).
+- Preço: download gratuito; o Tina Pro por R$ 12,90 e uma opção anual de R$ 79,90 aparecem como compras no aplicativo (loja brasileira).
+- **O Tina é distribuído pela Apple App Store.** O download tem 71,2 MB e a ficha tem classificação 4+.
+- [Tina - Private Local AI na App Store](https://apps.apple.com/br/app/tina-private-local-ai/id6751924571)
+- Esta análise se baseia na ficha da App Store, na política de privacidade do desenvolvedor e na documentação dos servidores. Não há testes práticos, então velocidade, estabilidade e qualidade das respostas não são avaliadas aqui.
+- Baixe-o na [App Store](https://apps.apple.com/br/app/tina-private-local-ai/id6751924571); o download tem 71,2 MB.
+- Conectar o Tina ao Ollama, llama.cpp ou ComfyUI
+- **Por padrão, os três servidores só escutam no próprio computador, então o iPhone não os alcança até você mudar isso.** Estes são os ajustes no servidor conforme a documentação de cada projeto.
+- **Ollama (porta 11434).** Defina a variável OLLAMA_HOST como 0.0.0.0:11434 e reinicie o Ollama.
+- **llama.cpp (porta 8080).** Inicie o llama-server com --host 0.0.0.0 e adicione --api-key para exigir uma chave.
+- **ComfyUI (porta 8188).** Inicie com a opção --listen.
+- **No Tina.** Informe o endereço do computador na rede local e a porta, não localhost.
+- Faça isso apenas em uma rede confiável. Não abra essas portas para a internet; fora de casa, use uma VPN.
+- **Novidades de outubro e novembro de 2026.** O histórico de versões cita integração com servidores MCP (1.4.0), um cliente SSH, um ambiente de teste para modelos de decisão, download do Ollama em segundo plano e um navegador melhor do Hugging Face (1.5.0), além de mais contexto para modelos no apare
+- A ficha da Apple indica que o Tina foi projetado para iPhone e não verificado para macOS, então o uso no Mac não foi verificado pela Apple.
+- **O Tina é gratuito para baixar; a loja brasileira lista como compras no aplicativo o Tina Pro por R$ 12,90 e uma opção anual de R$ 79,90.** O histórico de versões menciona limites do plano gratuito, inclusive para imagens, mas a ficha não publica números nem diz o que o Pro libera.
+- A [política de privacidade](https://wickwirew.github.io/site/privacypolicy) do desenvolvedor, atualizada em 16 de julho de 2026, diz que o app registra eventos de uso anônimos e dados do aparelho, mas não o conteúdo das conversas, prompts ou endereços de servidor, e que conversas e ajustes ficam no 
+- Gratuito para testar; o Pro custa R$ 12,90 na loja brasileira.
+- A ficha não explica o que o Pro acrescenta nem se os R$ 12,90 são pagamento único.
+- App Android de código aberto; ComfyUI não listado
+- [Reins](/pt/power-local-llm/reins-review)
+- Ollama, LM Studio, compatível com OpenAI, no aparelho
+- Chat com ferramentas e Atalhos; ComfyUI não listado
+- [Comfy Portal](https://apps.apple.com/br/app/id6741044736)
+- Só controle remoto do ComfyUI; iOS 15 ou posterior
+- [Mobile Comfy Creator](https://apps.apple.com/br/app/id6752901529)
+- Imagens, vídeo e música; sem chat com LLM listado
+- Ele é gratuito para baixar. Há compras no aplicativo listadas, e o histórico de versões mostra que o plano gratuito tem limites.
+- Por que meu iPhone não encontra meu servidor Ollama?
+- Geralmente porque o Ollama ainda está preso a 127.0.0.1. Veja a seção de conexão acima e confira se os dois aparelhos estão na mesma rede ou VPN.
+- Existe um app de iPhone só para ComfyUI?
+- Sim. Comfy Portal e Mobile Comfy Creator são clientes de ComfyUI sem o chat com Ollama e llama.cpp do Tina; veja a comparação acima.
+- As ressalvas são a transparência e a maturidade: o código é fechado, o motor no dispositivo e os recursos do Pro não estão documentados, e a principal fonte pública é a ficha da App Store, cuja página dos EUA exibia três avaliações no momento da análise.
+- [Tina - Private Local AI na App Store](https://apps.apple.com/br/app/tina-private-local-ai/id6751924571) — versão, preço, requisitos, recursos e seção de privacidade.
+- [FAQ do Ollama](https://docs.ollama.com/faq) — como expor o Ollama na rede.
+- [Documentação do servidor llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — opções --host e --api-key.
+- [Opções de linha de comando do ComfyUI](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — a opção --listen.
+- [Reins](https://apps.apple.com/br/app/id6739738501) — ficha da App Store.
+- [Comfy Portal](https://apps.apple.com/br/app/id6741044736) — ficha da App Store.
+- [Mobile Comfy Creator](https://apps.apple.com/br/app/id6752901529) — ficha da App Store.
+- مراجعة Tina: عميل Ollama وComfyUI على iPhone
+- مراجعة Tina: عميل Ollama وComfyUI على iPhone
+- مراجعة Tina: اربط iPhone بخوادم Ollama وllama.cpp وComfyUI أو شغّل النماذج على الجهاز. طريقة الإعداد والأسعار واشتراط iOS 26 والبدائل.
+- **Tina تطبيق Apple مجاني مع ميزات مدفوعة ومغلق المصدر، يتصل بنماذج تستضيفها بنفسك (Ollama وllama.cpp) ويولّد الصور عبر ComfyUI، ويمكنه أيضًا تشغيل النماذج على الجهاز.** تشترط صفحته على App Store نظام iOS 26.0 أو أحدث وتصفه بأنه مصمم لـ iPhone. تعتمد هذه المراجعة على مصادر عامة لا على اختبار عملي.
+- يتصل بـ: Ollama وllama.cpp وComfyUI ونماذج على الجهاز.
+- يجب أن يقبل خادمك اتصالات الشبكة حتى يصل إليه iPhone.
+- تضيف الإصدارات الأخيرة تكامل خوادم MCP وعميل SSH.
+- تقول سياسة الخصوصية إن نصوص المحادثات وعناوين الخوادم لا تُرسل إلى المطوّر.
+- الإصدار المراجَع: 1.5.2، وآخر تحديث من المطوّر في 13 نوفمبر 2026 بحسب [صفحة App Store](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571).
+- السعر: التنزيل مجاني؛ ويُدرج Tina Pro بسعر $1.99 وخيار سنوي بسعر $12.99 كمشتريات داخل التطبيق (المتجر الأمريكي).
+- **يُوزَّع Tina عبر متجر Apple App Store.** حجم التنزيل 71.2 MB، والتصنيف العمري للصفحة 4+.
+- تعتمد هذه المراجعة على صفحة App Store وسياسة خصوصية المطوّر وتوثيق الخوادم. ولا تتضمن اختبارًا عمليًا، لذا لا تُقيَّم هنا السرعة ولا الاستقرار ولا جودة الإجابات.
+- احصل عليه من [App Store](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571)؛ وحجم التنزيل 71.2 MB.
+- ربط Tina بـ Ollama أو llama.cpp أو ComfyUI
+- **تستمع الخوادم الثلاثة افتراضيًا على حاسوبها فقط، لذا لا يصل إليها iPhone قبل تغيير ذلك.** هذه إعدادات الخادم بحسب توثيق كل مشروع.
+- **Ollama (المنفذ 11434).** اضبط متغير البيئة OLLAMA_HOST على 0.0.0.0:11434 ثم أعد تشغيل Ollama.
+- **llama.cpp (المنفذ 8080).** شغّل llama-server بالخيار --host 0.0.0.0 وأضف --api-key لاشتراط مفتاح.
+- **ComfyUI (المنفذ 8188).** شغّله بالخيار --listen.
+- **في Tina.** أدخل عنوان الحاسوب في الشبكة المحلية مع المنفذ، لا localhost.
+- افعل ذلك على شبكة موثوقة فقط. لا تفتح هذه المنافذ على الإنترنت؛ وللوصول من خارج المنزل استخدم VPN.
+- **إضافات أكتوبر ونوفمبر 2026.** يذكر سجل الإصدارات تكامل خوادم MCP (1.4.0)، وعميل SSH، وساحة تجربة لنماذج القرار، وتنزيل Ollama في الخلفية، ومتصفح Hugging Face محسّن (1.5.0)، وسياقًا أكبر للنماذج على الجهاز (1.5.2).
+- تصف صفحة Apple تطبيق Tina بأنه مصمم لـ iPhone وغير متحقق منه على macOS.
+- **تنزيل Tina مجاني، ويُدرج المتجر الأمريكي Tina Pro بسعر $1.99 وخيارًا سنويًا بسعر $12.99 كمشتريات داخل التطبيق.** يذكر سجل الإصدارات حدودًا للنسخة المجانية، منها حدود للصور، لكن الصفحة لا تنشر أرقامًا ولا تذكر ما يفتحه Pro.
+- تقول [سياسة الخصوصية](https://wickwirew.github.io/site/privacypolicy) للمطوّر، المحدّثة في 16 يوليو 2026، إن التطبيق يسجل أحداث استخدام مجهولة ومعلومات عن الجهاز، لا محتوى المحادثات أو المطالبات أو عناوين الخوادم، وإن المحادثات والإعدادات تبقى على الجهاز. وإذا وجّهت Tina إلى خدمة خارجية فإن بياناتك 
+- مجاني للتجربة؛ وPro بسعر $1.99 في المتجر الأمريكي.
+- تطبيق أندرويد مفتوح المصدر؛ لا يُدرج ComfyUI
+- [Reins](/ar/power-local-llm/reins-review)
+- مجاني مع مدفوعات، مغلق (v2)
+- Ollama وLM Studio ومتوافق مع OpenAI وعلى الجهاز
+- محادثة مع أدوات واختصارات؛ لا يُدرج ComfyUI
+- [Comfy Portal](https://apps.apple.com/us/app/id6741044736)
+- تحكم عن بُعد في ComfyUI فقط؛ iOS 15 أو أحدث
+- [Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529)
+- صور وفيديو وموسيقى؛ لا تُدرج محادثة LLM
+- تنزيله مجاني. تُدرج مشتريات داخل التطبيق، ويظهر من سجل الإصدارات أن النسخة المجانية لها حدود.
+- لماذا لا يجد iPhone خادم Ollama لديّ؟
+- غالبًا لأن Ollama ما زال مرتبطًا بالعنوان 127.0.0.1. راجع قسم الربط أعلاه، وتأكد أن الجهازين على الشبكة نفسها أو على VPN.
+- هل يوجد تطبيق iPhone مخصص لـ ComfyUI فقط؟
+- نعم. Comfy Portal وMobile Comfy Creator عميلان لـ ComfyUI من دون محادثة Ollama وllama.cpp الموجودة في Tina؛ راجع المقارنة أعلاه.
+- التحفظان هما الشفافية وحداثة التطبيق: فهو مغلق المصدر، ومحرك الجهاز وميزات Pro غير موثّقة، والمصدر العلني الرئيسي هو صفحة App Store التي أظهرت نسختها الأمريكية ثلاثة تقييمات وقت المراجعة.
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) — إتاحة Ollama على الشبكة.
+- [توثيق خادم llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — الخياران --host و--api-key.
+- [خيارات سطر أوامر ComfyUI](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — الخيار --listen.
+- [Reins](https://apps.apple.com/us/app/id6739738501) — صفحة App Store.
+- [Comfy Portal](https://apps.apple.com/us/app/id6741044736) — صفحة App Store.
+- [Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529) — صفحة App Store.
+- Tina 리뷰: 아이폰용 Ollama·ComfyUI 앱
+- Tina 리뷰: 아이폰용 Ollama·ComfyUI 앱
+- Tina 리뷰: 아이폰에서 Ollama, llama.cpp, ComfyUI에 연결하거나 기기에서 모델을 실행하는 방법. 설정, 가격, iOS 26 요구 사항, 대안 앱.
+- **Tina는 직접 호스팅하는 모델(Ollama, llama.cpp)에 연결하고, ComfyUI로 이미지를 생성하며, 기기에서 모델을 실행할 수도 있는 프리미엄 방식의 비공개 소스 Apple 앱입니다.** App Store 목록은 iOS 26.0 이상을 요구하며 iPhone용으로 설계된 앱으로 표시합니다. 이 리뷰는 공개 자료를 바탕으로 하며 직접 테스트하지 않았습니다.
+- 연결 대상: Ollama, llama.cpp, ComfyUI, 기기 내 모델.
+- 아이폰이 접속하려면 서버가 네트워크 연결을 허용해야 합니다.
+- 최근 버전에는 MCP 서버 연동과 SSH 클라이언트가 추가되었습니다.
+- 개발자의 개인정보 처리방침에 따르면 대화 내용과 서버 주소는 개발자에게 전송되지 않습니다.
+- 검토한 버전은 1.5.2이며, 개발자의 마지막 업데이트는 2026년 11월 13일입니다([App Store 목록](https://apps.apple.com/kr/app/tina-private-local-ai/id6751924571)).
+- 가격: 내려받기는 무료이며, 한국 스토어에는 Tina Pro ￦3,300와 연간 옵션 ￦22,000가 앱 내 구매로 표시되어 있습니다.
+- **Tina는 Apple App Store로 배포됩니다.** 앱 용량은 71.2 MB이며 목록의 연령 등급은 4+입니다.
+- [App Store의 Tina - Private Local AI](https://apps.apple.com/kr/app/tina-private-local-ai/id6751924571)
+- 이 리뷰는 App Store 목록, 개발자의 개인정보 처리방침, 서버 문서를 바탕으로 합니다. 직접 테스트하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다.
+- [App Store](https://apps.apple.com/kr/app/tina-private-local-ai/id6751924571)에서 받으세요. 앱 용량은 71.2 MB입니다.
+- Tina를 Ollama, llama.cpp, ComfyUI에 연결하기
+- **세 서버는 기본적으로 자기 컴퓨터의 연결만 받으므로, 설정을 바꾸기 전에는 아이폰에서 접속할 수 없습니다.** 아래는 각 프로젝트 문서에 나온 서버 쪽 설정입니다.
+- **Ollama(포트 11434).** 환경 변수 OLLAMA_HOST를 0.0.0.0:11434로 설정하고 Ollama를 다시 시작합니다.
+- **llama.cpp(포트 8080).** llama-server를 --host 0.0.0.0으로 시작하고, --api-key로 키를 요구합니다.
+- **ComfyUI(포트 8188).** --listen 옵션으로 시작합니다.
+- **Tina에서.** localhost가 아니라 컴퓨터의 로컬 네트워크 주소와 포트를 입력합니다.
+- 신뢰할 수 있는 네트워크에서만 설정하세요. 이 포트를 인터넷에 공개하지 말고, 외부에서는 VPN을 사용하세요.
+- **2026년 10월과 11월에 추가된 기능.** 버전 기록에는 MCP 서버 연동(1.4.0), SSH 클라이언트, 결정 모델 실험 화면, Ollama 백그라운드 다운로드, 개선된 Hugging Face 탐색기(1.5.0), 더 커진 기기 내 모델 컨텍스트(1.5.2)가 적혀 있습니다.
+- Apple 목록은 Tina를 iPhone용으로 설계되었고 macOS에서는 확인되지 않은 앱으로 표시합니다.
+- **Tina는 내려받기가 무료이며, 한국 스토어에는 Tina Pro ￦3,300와 연간 옵션 ￦22,000가 앱 내 구매로 표시되어 있습니다.** 버전 기록에는 이미지를 포함한 무료 등급의 한도가 언급되지만, 목록에는 구체적인 수치나 Pro가 열어 주는 기능이 나와 있지 않습니다.
+- 개발자의 [개인정보 처리방침](https://wickwirew.github.io/site/privacypolicy)(2026년 7월 16일 갱신)은 앱이 익명의 사용 이벤트와 기기 정보를 기록하지만 대화 내용, 프롬프트, 서버 주소는 기록하지 않으며, 대화와 설정은 기기에 남는다고 밝힙니다. Tina를 제3자 서비스에 연결하면 데이터는 해당 업체로 전송되며 그 업체의 정책이 적용됩니다.
+- 무료로 써 볼 수 있으며, 한국 스토어 기준 Pro는 ￦3,300입니다.
+- 목록에는 Pro가 무엇을 추가하는지, ￦3,300가 일회성인지 설명되어 있지 않습니다.
+- 오픈 소스 Android 앱, ComfyUI 표시 없음
+- [Reins](/ko/power-local-llm/reins-review)
+- Ollama, LM Studio, OpenAI 호환, 기기 내
+- 도구와 단축어를 지원하는 채팅, ComfyUI 표시 없음
+- [Comfy Portal](https://apps.apple.com/kr/app/id6741044736)
+- ComfyUI 원격 조작 전용, iOS 15 이상
+- [Mobile Comfy Creator](https://apps.apple.com/kr/app/id6752901529)
+- 내려받기는 무료입니다. 앱 내 구매가 표시되어 있고, 버전 기록을 보면 무료 등급에는 한도가 있습니다.
+- 아이폰이 Ollama 서버를 찾지 못하는 이유는 무엇인가요?
+- 대부분 Ollama가 아직 127.0.0.1에만 열려 있기 때문입니다. 위의 연결 항목을 확인하고 두 기기가 같은 네트워크나 VPN에 있는지 살펴보세요.
+- 있습니다. Comfy Portal과 Mobile Comfy Creator는 ComfyUI 클라이언트이며 Tina의 Ollama·llama.cpp 채팅은 없습니다. 위 비교를 참고하세요.
+- 유의할 점은 투명성과 앱의 연륜입니다. 비공개 소스이고, 온디바이스 엔진과 Pro 기능은 문서화되어 있지 않으며, 주요 공개 출처가 App Store 목록인데 검토 시점 미국 페이지에는 평점이 세 개뿐이었습니다.
+- [App Store의 Tina - Private Local AI](https://apps.apple.com/kr/app/tina-private-local-ai/id6751924571) — 버전, 가격, 요구 사항, 기능, 개인정보 보호 항목.
+- [Ollama FAQ](https://docs.ollama.com/faq) — 네트워크에 Ollama를 공개하는 방법.
+- [llama.cpp 서버 문서](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — --host 및 --api-key 옵션.
+- [ComfyUI 명령줄 옵션](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — --listen 옵션.
+- [Reins](https://apps.apple.com/kr/app/id6739738501) — App Store 목록.
+- [Comfy Portal](https://apps.apple.com/kr/app/id6741044736) — App Store 목록.
+- [Mobile Comfy Creator](https://apps.apple.com/kr/app/id6752901529) — App Store 목록.
