@@ -15,20 +15,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-en.webp',
     title: 'MCP vs. API Explained: How the Model Context Protocol Relates to Traditional APIs',
-    seoTitle: 'MCP vs. API Explained: Protocol vs. Endpoint',
+    seoTitle: 'MCP vs. API: What Is the Difference Between Them?',
     intro:
       'The Model Context Protocol (MCP) and a traditional API answer two different questions: MCP standardizes *how* an AI application discovers and calls external tools, while an API is the actual service endpoint that does the work. This guide explains what each one is, how MCP builds on top of the same function-calling mechanism many chat completion APIs already expose, and — the decision that actually matters — when a direct API integration is simpler than running an MCP server, and when the extra layer pays for itself.',
     metaDescription:
-      'MCP standardizes how AI apps discover and call tools; an API is the endpoint doing the work. Compare setup, reusability, and when each approach makes sense.',
+      'What is the difference between MCP and an API? MCP standardizes how AI apps find and call tools; the API does the work. Compare endpoint, setup and use.',
     twitterDescription:
       'MCP is not a replacement for APIs — it is a standard layer on top of them. Here is what actually changes, and when a direct API integration is still the simpler choice.',
     audience: 'Developers building local AI agents or assistants who are deciding between a direct API integration and an MCP server',
-    readTime: '11 min read',
+    readTime: '14 min read',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol vs traditional API',
     targetKeywords: [
@@ -37,6 +37,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MCP protocol explained',
       'model context protocol vs function calling',
       'when to use MCP server',
+      'difference between MCP and API',
+      'MCP vs REST API',
+      'is an MCP server an API',
+      'MCP endpoint',
     ],
     leadAnswerBlock:
       '**MCP (Model Context Protocol) is a standardized client-server protocol for connecting AI applications to external tools and data sources; a traditional API is the underlying service or endpoint that actually performs the work.** MCP does not replace APIs — it standardizes how an AI client discovers and calls them, typically building on the same function-calling mechanism many chat completion APIs already expose.',
@@ -52,14 +56,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'One MCP server implementation can be reused by many AI clients; a bespoke API integration usually has to be rebuilt per client',
           'A single AI application talking to one fixed tool rarely needs MCP — a direct API call is simpler and has less to maintain',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Key Takeaways', anchor: '#key-takeaways' },
       { label: 'What Is the Model Context Protocol (MCP)?', anchor: '#what-is-mcp' },
+      { label: 'What Can an MCP Server Offer?', anchor: '#mcp-building-blocks' },
       { label: 'What Is a Traditional API?', anchor: '#what-is-a-traditional-api' },
+      { label: 'Is an MCP Server an API Endpoint?', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'How Do MCP and APIs Relate?', anchor: '#how-they-relate' },
+      { label: 'What Does the Same Task Look Like With an API and With MCP?', anchor: '#same-task-two-ways' },
       { label: 'When Is a Direct API Integration Simpler?', anchor: '#when-direct-api-is-simpler' },
       { label: 'When Is MCP Worth the Extra Layer?', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP vs. API: Trade-Off Comparison', anchor: '#tradeoff-comparison' },
@@ -68,6 +75,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Common Mistakes', anchor: '#common-mistakes' },
       { label: 'Related Reading', anchor: '#related-reading' },
       { label: 'Frequently Asked Questions', anchor: '#faq' },
+      { label: 'Sources', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -97,8 +105,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is the Model Context Protocol (MCP)?',
         content: [
           '**MCP is an open, standardized client-server protocol that lets an AI application discover, connect to, and call external tools, data sources, and resources in a consistent way.** Rather than an AI application hard-coding how it talks to one specific tool, an MCP server exposes its capabilities through a standard interface, and any MCP-compatible AI client can connect to that server, list what it offers, and call it — without tool-specific integration code baked into the client.',
-          'The architecture has two sides. An **MCP server** wraps a tool, data source, or system (a file system, a search index, an internal database, a piece of business software) and exposes its capabilities using structured, standardized schemas — so a client can programmatically discover what actions are available and what inputs each one expects. An **MCP client** — typically embedded inside an AI application or agent — connects to one or more servers, requests the list of available tools, and passes tool calls back and forth on behalf of the AI model.',
+          'The architecture has two sides. An **MCP server** wraps a tool, data source, or system (a file system, a search index, an internal database, a piece of business software) and exposes its capabilities using structured, standardized schemas — so a client can programmatically discover what actions are available and what inputs each one expects. An **MCP client** — typically embedded inside an AI application or agent — keeps a dedicated connection to one server (a host creates one client for each server it uses), requests the list of available tools, and passes tool calls back and forth on behalf of the AI model.',
           'The key design goal is decoupling: the person or team who builds the MCP server does not need to know which AI application will eventually use it, and the AI application does not need bespoke code for every tool it might connect to. That decoupling is what makes a single server implementation reusable across many different AI clients.',
+          'Anthropic introduced MCP and later donated it to the [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), a directed fund under the Linux Foundation. The protocol is therefore an open standard that any vendor or project can implement.',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'What Can an MCP Server Offer?',
+        content:
+          '**An MCP server can offer three things: tools (functions the model can execute), resources (context and data for the user or the model) and prompts (templated messages and workflows).** A conventional API description lists operations; MCP also defines a shared way to publish data and reusable prompts next to them.',
+        items: [
+          '**Host:** the AI application the user works in, such as a chat app or a coding assistant.',
+          '**Client:** the connector inside the host that speaks MCP to a server.',
+          '**Server:** the program or service that provides tools, resources and prompts.',
+          '**Elicitation:** the protocol also lets a server ask the user for additional information through the client.',
+          '**Message format:** MCP messages are encoded with JSON-RPC, on every transport.',
         ],
       },
       whatIsApi: {
@@ -110,6 +132,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'This works well, but the integration is typically written for one specific application talking to one specific tool. If a second, unrelated AI application wants to use the same underlying tool, its developers generally have to write their own integration code from scratch, because the function-calling schema and the surrounding glue code live inside that specific application, not in a reusable, standalone form.',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'Is an MCP Server an API Endpoint?',
+        content:
+          '**A remote MCP server is reached through a single HTTP endpoint, so technically it is an API, but one whose contract is defined by the protocol instead of by each provider.** A local MCP server does not need a network endpoint at all. The specification defines two standard transports:',
+        items: [
+          '**stdio:** the client starts the server as a subprocess and exchanges messages over standard input and output. This is the usual pattern for a server on the same machine.',
+          '**Streamable HTTP:** every message is an HTTP POST to one MCP endpoint, and the reply arrives as a JSON object or a stream for that request.',
+          '**Discovery and calls:** a client can ask a server for its versions and capabilities (`server/discover`), list its tools (`tools/list`) and call one (`tools/call`).',
+          '**Stateless requests:** each request carries its own protocol version and client capabilities. Earlier revisions used an initialization handshake and sessions, so check which revision your client and server support; see [what changed in the MCP specification](/power-local-llm/mcp-spec-changes-local-ai).',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'How Do MCP and APIs Relate to Each Other?',
@@ -117,7 +151,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP is a standardization layer on top of the API / function-calling layer — not a competing replacement for it.** An MCP server still has to call the underlying API to actually do the work; MCP simply standardizes how an AI client discovers that capability exists and how it requests it, so the same server implementation can serve any number of different AI clients without each one needing its own bespoke integration.',
           'Before protocol-level standardization like MCP existed, connecting an AI assistant to a new external tool typically meant writing integration code specific to that one assistant: its own function-calling schema, its own request/response handling, its own authentication glue. Adding a second AI assistant meant repeating most of that work, even though the underlying tool never changed.',
           'A useful analogy: think of a printer driver standard. Before a shared standard existed, every application needed its own code to talk to every printer model. Once a common protocol existed, one driver could serve many applications, and one application could work with many printers, without either side writing custom code for the other. MCP aims to do the same thing for AI applications and external tools — one server implementation serving many AI clients, and one AI client working with many tool servers.',
-          'Practically, this means MCP and function calling are not either/or. An MCP server usually implements its tool-calling behavior using the same structured, schema-based approach that direct function calling already uses — MCP adds the discovery layer and the standard client-server transport around it. For the mechanics of how a single AI application defines and calls a function directly against an API, see [the OpenAI-compatible API and function calling guide](/local-llms/local-llm-openai-compatible-api).',
+          'In practice, MCP and function calling are not either/or. The MCP server describes each tool with a name, a description and an input schema; the host application passes those definitions to the model, typically through function calling, and sends the resulting call to the server. MCP adds the discovery layer and the standard transport around that step. For the mechanics of how a single AI application defines and calls a function directly against an API, see [the OpenAI-compatible API and function calling guide](/local-llms/local-llm-openai-compatible-api).',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: 'What Does the Same Task Look Like With an API and With MCP?',
+        content:
+          '**The underlying request to the business system is the same in both cases; what differs is who writes the glue code and how the model learns that the tool exists.** Example: an assistant should look up the status of an order.',
+        items: [
+          '**Direct API, step 1:** you read the order system\'s API documentation and define a function schema inside your application.',
+          '**Direct API, step 2:** your code executes the request, handles authentication and errors, and returns the result to the model. A second application repeats this work.',
+          '**MCP, step 1:** someone wraps the order API once as a tool in an MCP server, with a name, a description and an input schema.',
+          '**MCP, step 2:** the host lists the server\'s tools and passes their definitions to the model, which picks one.',
+          '**MCP, step 3:** the host should obtain the user\'s consent before it sends the call, and the server runs the same API request and returns the result.',
         ],
       },
       whenDirectApiSimpler: {
@@ -141,7 +188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Multiple AI clients need the same tool:** if two or more different AI applications (for example, a chat assistant and a separate coding agent) both need to call the same underlying system, one MCP server can serve both, instead of writing and maintaining two separate integrations.',
           '**Building a general-purpose local AI agent:** an agent meant to work with many different tools — file access, search, a calendar, an internal system — benefits from MCP\'s standard discovery mechanism, so new tools can be added by pointing the agent at a new MCP server rather than writing bespoke handling for each one.',
-          '**Discoverability matters:** MCP lets a client query a server for what capabilities it exposes at connection time, rather than the capabilities being hard-coded into the client ahead of time — useful when the set of available tools changes or grows over time.',
+          '**Discoverability matters:** MCP lets a client query a server for its capabilities at runtime, rather than having them hard-coded into the client ahead of time — useful when the set of available tools changes or grows over time.',
           '**You want to decouple tool-building from AI-application-building:** MCP lets one team build and maintain a tool server without needing to coordinate closely with every team building an AI client that might use it.',
           '**Reusability across future AI clients:** even if only one AI client uses a tool today, standardizing it as an MCP server up front avoids a rewrite later if a second client needs the same capability.',
         ],
@@ -155,11 +202,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Factor: 'Setup complexity', 'Direct API integration': 'Lower / faster to build', 'MCP server': 'Higher — separate server to build & run' },
           { Factor: 'Reusability', 'Direct API integration': 'Tied to one app/client', 'MCP server': 'Reusable across many AI clients' },
-          { Factor: 'Discoverability', 'Direct API integration': 'Hard-coded into the client', 'MCP server': 'Clients discover tools at connect time' },
+          { Factor: 'Discoverability', 'Direct API integration': 'Hard-coded into the client', 'MCP server': 'Clients discover tools at runtime' },
           { Factor: 'Running process', 'Direct API integration': 'None needed beyond your app', 'MCP server': 'Requires a running server process' },
           { Factor: 'Latency', 'Direct API integration': 'One fewer hop, typically faster', 'MCP server': 'Extra protocol hop, usually small overhead' },
           { Factor: 'Tooling maturity', 'Direct API integration': 'Mature, widely documented', 'MCP server': 'Newer, standardization still evolving' },
           { Factor: 'Best fit', 'Direct API integration': 'One app, one client, narrow scope', 'MCP server': 'Multiple clients/agents, many tools' },
+          { 'Factor': 'Who defines the interface', 'Direct API integration': 'Each provider', 'MCP server': 'The MCP specification' },
+          { 'Factor': 'Message format', 'Direct API integration': 'REST, GraphQL, gRPC or other', 'MCP server': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -168,6 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Many local AI tools have started adding MCP client or server support, so a locally run model can connect to external tools using the same standardized protocol — but support varies by tool and setup, so check the specific tool before relying on it.** MCP support in the local AI ecosystem is not universal or uniform: some tools ship MCP client support (letting a local AI assistant connect out to MCP servers), some ship MCP server support (exposing the local tool\'s own capabilities to other MCP clients), and some ship both or neither.',
           'Because this landscape changes as individual projects add or extend support, the reliable approach is to check the specific local AI tool\'s own documentation or release notes for its MCP support, rather than assuming a given feature is present. For hands-on setup of a local AI agent connected to MCP servers, see [local AI agents with MCP](/power-local-llm/local-ai-agents-with-mcp), which covers concrete server configuration steps.',
+          'One documented example: [LM Studio describes itself as an MCP host](https://lmstudio.ai/docs/app/mcp) that supports local and remote MCP servers. Its documentation advises never to install MCP servers from untrusted sources, because some can run code, access local files and use the network connection.',
         ],
       },
       securityConsiderations: {
@@ -179,6 +229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Grant only the specific permissions a tool actually needs (read-only access where write access is not required, scoped API keys instead of broad ones).',
           'Treat an MCP server the same way you would treat any other network-accessible service: review what it can do, who can reach it, and what credentials it holds.',
           'Keep a record of which tools and servers an AI client is connected to, since an agent with many connected tools has a correspondingly larger set of actions it could take.',
+          'The MCP specification says hosts must obtain explicit user consent before invoking any tool, and should treat tool descriptions as untrusted unless they come from a trusted server. The protocol cannot enforce this itself, so check how your client implements it.',
           'This is general guidance, not a security audit of any specific implementation — review the documentation and configuration of the specific tools and servers you deploy.',
         ],
       },
@@ -200,6 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[The OpenAI-Compatible API and Function Calling Guide](/local-llms/local-llm-openai-compatible-api) — the hands-on mechanics of the `tools=[]` function-calling layer that MCP typically builds on.',
           '[Local AI Agents with MCP](/power-local-llm/local-ai-agents-with-mcp) — a hands-on walkthrough of setting up an MCP server for a local AI agent.',
+          '[What Changed in the MCP Specification](/power-local-llm/mcp-spec-changes-local-ai) — stateless requests, deprecations and what they mean for local AI setups.',
         ],
       },
       faq: {
@@ -238,6 +290,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Does an MCP server need to keep running as a separate process?',
             a: 'Typically yes — an MCP server is usually a separate process that needs to be started and kept running (or launched on demand) so AI clients can connect to it. This is one of the main pieces of extra infrastructure an MCP setup adds compared to a direct API call made from inside your own application.',
           },
+          {
+            q: 'What is the difference between MCP and a REST API?',
+            a: 'A REST API is a provider-specific set of HTTP endpoints that your code calls directly. MCP is a shared protocol through which an AI application discovers tools and calls them; the MCP server behind it often calls a REST API to do the work.',
+          },
+          {
+            q: 'Is an MCP server an API?',
+            a: 'In the general sense, yes: it accepts requests and returns responses. The difference is that the message format and the methods for discovering and calling tools are defined by the MCP specification. A remote server uses an HTTP endpoint; a local server can communicate over standard input and output without any network endpoint.',
+          },
+          {
+            q: 'Is MCP slower or more expensive than a direct API call?',
+            a: 'It can be. An MCP setup adds a protocol step, and the host passes tool names, descriptions and input schemas to the model, which takes up context and tokens. The effect grows with the number of connected tools. A fixed call made by your own code needs no model decision at all.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Model Context Protocol specification](https://modelcontextprotocol.io/specification) — roles, server features and security principles.',
+          '[Architecture overview](https://modelcontextprotocol.io/docs/learn/architecture) — hosts, clients, servers, transports and stateless requests.',
+          '[Anthropic: donating MCP to the Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[LM Studio documentation: MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -250,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/local-llms/mcp-vs-api-explained',
       inLanguage: 'en',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -276,20 +350,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-de.webp',
     title: 'MCP vs. API erklärt: Wie sich das Model Context Protocol zu klassischen APIs verhält',
-    seoTitle: 'MCP vs. API erklärt: Protokoll vs. Endpunkt',
+    seoTitle: 'MCP vs. API: Der Unterschied zwischen MCP und API',
     intro:
       'Das Model Context Protocol (MCP) und eine klassische API beantworten zwei unterschiedliche Fragen: MCP standardisiert, *wie* eine KI-Anwendung externe Tools entdeckt und aufruft, während eine API der tatsächliche Diensteendpunkt ist, der die Arbeit erledigt. Dieser Leitfaden erklärt, was beides ist, wie MCP auf demselben Function-Calling-Mechanismus aufbaut, den viele Chat-Completion-APIs bereits bieten, und — die eigentlich entscheidende Frage — wann eine direkte API-Integration einfacher ist als ein MCP-Server, und wann sich die zusätzliche Schicht auszahlt.',
     metaDescription:
-      'MCP standardisiert, wie KI-Apps Tools entdecken und aufrufen; eine API ist der Endpunkt, der die Arbeit erledigt. Vergleich von Aufwand, Wiederverwendbarkeit und Einsatzfällen.',
+      'Was unterscheidet MCP von einer API? MCP regelt, wie KI-Apps Tools entdecken und aufrufen; die API arbeitet. Dazu Endpunkt, Aufwand und Nutzen.',
     twitterDescription:
       'MCP ersetzt keine APIs — es ist eine Standardschicht darüber. Was sich wirklich ändert und wann eine direkte API-Integration weiterhin die einfachere Wahl ist.',
     audience: 'Entwickler, die lokale KI-Agenten oder Assistenten bauen und zwischen direkter API-Integration und MCP-Server entscheiden müssen',
-    readTime: '11 Min. Lesezeit',
+    readTime: '14 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol vs. klassische API',
     targetKeywords: [
@@ -298,6 +372,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MCP Protokoll erklärt',
       'model context protocol vs function calling',
       'wann MCP Server verwenden',
+      'Unterschied MCP und API',
+      'MCP API Unterschied',
+      'was ist MCP',
+      'MCP Protokoll',
+      'MCP Schnittstelle',
+      'MCP Endpunkt',
     ],
     leadAnswerBlock:
       '**MCP (Model Context Protocol) ist ein standardisiertes Client-Server-Protokoll, das KI-Anwendungen mit externen Tools und Datenquellen verbindet; eine klassische API ist der zugrunde liegende Dienst oder Endpunkt, der die eigentliche Arbeit ausführt.** MCP ersetzt APIs nicht — es standardisiert, wie ein KI-Client sie entdeckt und aufruft, typischerweise aufbauend auf demselben Function-Calling-Mechanismus, den viele Chat-Completion-APIs bereits bieten.',
@@ -313,14 +393,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Eine MCP-Server-Implementierung lässt sich von vielen KI-Clients wiederverwenden; eine maßgeschneiderte API-Integration muss meist pro Client neu gebaut werden',
           'Eine einzelne KI-Anwendung, die nur ein festes Tool anspricht, braucht selten MCP — ein direkter API-Aufruf ist einfacher und pflegeleichter',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Das Wichtigste in Kürze', anchor: '#key-takeaways' },
       { label: 'Was ist das Model Context Protocol (MCP)?', anchor: '#what-is-mcp' },
+      { label: 'Was kann ein MCP-Server bereitstellen?', anchor: '#mcp-building-blocks' },
       { label: 'Was ist eine klassische API?', anchor: '#what-is-a-traditional-api' },
+      { label: 'Ist ein MCP-Server ein API-Endpunkt?', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'Wie hängen MCP und APIs zusammen?', anchor: '#how-they-relate' },
+      { label: 'Wie sieht dieselbe Aufgabe mit API und mit MCP aus?', anchor: '#same-task-two-ways' },
       { label: 'Wann ist eine direkte API-Integration einfacher?', anchor: '#when-direct-api-is-simpler' },
       { label: 'Wann lohnt sich die zusätzliche MCP-Schicht?', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP vs. API: Abwägungsvergleich', anchor: '#tradeoff-comparison' },
@@ -329,6 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Häufige Fehler', anchor: '#common-mistakes' },
       { label: 'Weiterführende Artikel', anchor: '#related-reading' },
       { label: 'Häufig gestellte Fragen', anchor: '#faq' },
+      { label: 'Quellen', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -358,8 +442,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist das Model Context Protocol (MCP)?',
         content: [
           '**MCP ist ein offenes, standardisiertes Client-Server-Protokoll, mit dem eine KI-Anwendung externe Tools, Datenquellen und Ressourcen einheitlich entdecken, verbinden und aufrufen kann.** Statt fest im Code zu hinterlegen, wie eine KI-Anwendung mit einem bestimmten Tool spricht, stellt ein MCP-Server seine Fähigkeiten über eine standardisierte Schnittstelle bereit — jeder MCP-kompatible KI-Client kann sich mit diesem Server verbinden, dessen Angebot auflisten und aufrufen, ohne toolspezifischen Integrationscode im Client.',
-          'Die Architektur hat zwei Seiten. Ein **MCP-Server** kapselt ein Tool, eine Datenquelle oder ein System (Dateisystem, Suchindex, interne Datenbank, Geschäftssoftware) und stellt dessen Fähigkeiten über strukturierte, standardisierte Schemas bereit — sodass ein Client programmatisch erkennen kann, welche Aktionen verfügbar sind und welche Eingaben jede erwartet. Ein **MCP-Client** — meist eingebettet in eine KI-Anwendung oder einen Agenten — verbindet sich mit einem oder mehreren Servern, fragt die Liste verfügbarer Tools ab und leitet Toolaufrufe im Namen des KI-Modells hin und her.',
+          'Die Architektur hat zwei Seiten. Ein **MCP-Server** kapselt ein Tool, eine Datenquelle oder ein System (Dateisystem, Suchindex, interne Datenbank, Geschäftssoftware) und stellt dessen Fähigkeiten über strukturierte, standardisierte Schemas bereit — sodass ein Client programmatisch erkennen kann, welche Aktionen verfügbar sind und welche Eingaben jede erwartet. Ein **MCP-Client** — meist eingebettet in eine KI-Anwendung oder einen Agenten — hält eine eigene Verbindung zu genau einem Server (der Host erzeugt pro Server einen Client), fragt die Liste verfügbarer Tools ab und leitet Toolaufrufe im Namen des KI-Modells hin und her.',
           'Das zentrale Designziel ist Entkopplung: Wer den MCP-Server baut, muss nicht wissen, welche KI-Anwendung ihn später nutzt, und die KI-Anwendung braucht keinen maßgeschneiderten Code für jedes mögliche Tool. Genau diese Entkopplung macht eine einzelne Server-Implementierung über viele verschiedene KI-Clients hinweg wiederverwendbar.',
+          'Anthropic hat MCP eingeführt und später an die [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation) übergeben, einen zweckgebundenen Fonds unter dem Dach der Linux Foundation. Das Protokoll ist damit ein offener Standard, den jeder Anbieter und jedes Projekt implementieren kann.',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'Was kann ein MCP-Server bereitstellen?',
+        content:
+          '**Ein MCP-Server kann drei Dinge anbieten: Tools (Funktionen, die das Modell ausführen kann), Ressourcen (Kontext und Daten für Nutzer oder Modell) und Prompts (vorbereitete Nachrichten und Abläufe).** Eine klassische API-Beschreibung listet Operationen auf; MCP legt zusätzlich einen gemeinsamen Weg fest, daneben Daten und wiederverwendbare Prompts zu veröffentlichen.',
+        items: [
+          '**Host:** die KI-Anwendung, in der Sie arbeiten, etwa eine Chat-App oder ein Coding-Assistent.',
+          '**Client:** der Konnektor im Host, der per MCP mit einem Server spricht.',
+          '**Server:** das Programm oder der Dienst, der Tools, Ressourcen und Prompts bereitstellt.',
+          '**Elicitation:** Das Protokoll erlaubt einem Server außerdem, über den Client zusätzliche Angaben beim Nutzer anzufragen.',
+          '**Nachrichtenformat:** MCP-Nachrichten werden bei jedem Transport mit JSON-RPC kodiert.',
         ],
       },
       whatIsApi: {
@@ -371,6 +469,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Das funktioniert gut, aber die Integration wird typischerweise für genau eine Anwendung geschrieben, die mit genau einem Tool spricht. Will eine zweite, unabhängige KI-Anwendung dasselbe zugrunde liegende Tool nutzen, müssen deren Entwickler in der Regel eigenen Integrationscode von Grund auf schreiben, weil Function-Calling-Schema und umgebender Klebe-Code in der jeweiligen Anwendung stecken — nicht in wiederverwendbarer, eigenständiger Form.',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'Ist ein MCP-Server ein API-Endpunkt?',
+        content:
+          '**Ein entfernter MCP-Server ist über einen einzigen HTTP-Endpunkt erreichbar – technisch ist er also eine API, deren Vertrag jedoch das Protokoll vorgibt und nicht jeder Anbieter selbst.** Ein lokaler MCP-Server braucht gar keinen Netzwerk-Endpunkt. Die Spezifikation definiert zwei Standard-Transporte:',
+        items: [
+          '**stdio:** Der Client startet den Server als Unterprozess und tauscht Nachrichten über Standardeingabe und -ausgabe aus. Das ist das übliche Muster für einen Server auf demselben Rechner.',
+          '**Streamable HTTP:** Jede Nachricht ist ein HTTP-POST an einen MCP-Endpunkt; die Antwort kommt als JSON-Objekt oder als Stream zu dieser Anfrage.',
+          '**Erkennen und Aufrufen:** Ein Client kann Versionen und Fähigkeiten eines Servers abfragen (`server/discover`), dessen Tools auflisten (`tools/list`) und eines aufrufen (`tools/call`).',
+          '**Zustandslose Anfragen:** Jede Anfrage trägt ihre Protokollversion und die Client-Fähigkeiten selbst. Frühere Revisionen nutzten einen Initialisierungs-Handshake und Sitzungen; prüfen Sie daher, welche Revision Client und Server unterstützen – siehe [was sich in der MCP-Spezifikation geändert hat](/de/power-local-llm/mcp-spec-changes-local-ai).',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'Wie hängen MCP und APIs zusammen?',
@@ -378,7 +488,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP ist eine Standardisierungsschicht über der API-/Function-Calling-Ebene — kein konkurrierender Ersatz dafür.** Ein MCP-Server muss weiterhin die zugrunde liegende API aufrufen, um die Arbeit tatsächlich zu erledigen; MCP standardisiert lediglich, wie ein KI-Client diese Fähigkeit entdeckt und anfordert, sodass dieselbe Server-Implementierung beliebig viele verschiedene KI-Clients bedienen kann, ohne dass jeder eine eigene maßgeschneiderte Integration braucht.',
           'Vor protokollbasierter Standardisierung wie MCP bedeutete die Anbindung eines KI-Assistenten an ein neues externes Tool typischerweise, Integrationscode speziell für diesen einen Assistenten zu schreiben: eigenes Function-Calling-Schema, eigene Anfrage-/Antwortverarbeitung, eigene Authentifizierungs-Logik. Ein zweiter KI-Assistent bedeutete, den Großteil dieser Arbeit zu wiederholen — obwohl sich am zugrunde liegenden Tool nichts geändert hatte.',
           'Eine hilfreiche Analogie: ein Standard für Druckertreiber. Bevor es einen gemeinsamen Standard gab, brauchte jede Anwendung eigenen Code, um mit jedem Druckermodell zu sprechen. Mit einem gemeinsamen Protokoll konnte ein Treiber viele Anwendungen bedienen, und eine Anwendung mit vielen Druckern arbeiten — ohne dass eine Seite Code speziell für die andere schreiben musste. MCP verfolgt dasselbe Ziel für KI-Anwendungen und externe Tools: eine Server-Implementierung bedient viele KI-Clients, ein KI-Client arbeitet mit vielen Tool-Servern.',
-          'In der Praxis heißt das: MCP und Function Calling sind kein Entweder-oder. Ein MCP-Server implementiert sein Tool-Aufrufverhalten meist über denselben strukturierten, schemabasierten Ansatz, den direktes Function Calling bereits nutzt — MCP ergänzt die Entdeckungsschicht und den standardisierten Client-Server-Transport darum. Die konkrete Mechanik, wie eine einzelne KI-Anwendung eine Funktion direkt gegen eine API definiert und aufruft, zeigt [der Leitfaden zur OpenAI-kompatiblen API und Function Calling](/de/local-llms/local-llm-openai-compatible-api).',
+          'In der Praxis sind MCP und Function Calling kein Entweder-oder. Der MCP-Server beschreibt jedes Tool mit Name, Beschreibung und Eingabeschema; die Host-Anwendung übergibt diese Definitionen an das Modell, typischerweise per Function Calling, und sendet den daraus entstehenden Aufruf an den Server. MCP ergänzt um diesen Schritt herum die Entdeckungsschicht und den standardisierten Transport. Die konkrete Mechanik, wie eine einzelne KI-Anwendung eine Funktion direkt gegen eine API definiert und aufruft, zeigt [der Leitfaden zur OpenAI-kompatiblen API und Function Calling](/de/local-llms/local-llm-openai-compatible-api).',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: 'Wie sieht dieselbe Aufgabe mit API und mit MCP aus?',
+        content:
+          '**Die eigentliche Anfrage an das Fachsystem ist in beiden Fällen dieselbe; unterschiedlich ist, wer den Verbindungscode schreibt und wie das Modell von dem Tool erfährt.** Beispiel: Ein Assistent soll den Status einer Bestellung nachschlagen.',
+        items: [
+          '**Direkte API, Schritt 1:** Sie lesen die API-Dokumentation des Bestellsystems und definieren in Ihrer Anwendung ein Funktionsschema.',
+          '**Direkte API, Schritt 2:** Ihr Code führt die Anfrage aus, kümmert sich um Authentifizierung und Fehler und gibt das Ergebnis an das Modell zurück. Eine zweite Anwendung wiederholt diese Arbeit.',
+          '**MCP, Schritt 1:** Jemand verpackt die Bestell-API einmal als Tool in einem MCP-Server – mit Name, Beschreibung und Eingabeschema.',
+          '**MCP, Schritt 2:** Der Host listet die Tools des Servers auf und übergibt ihre Definitionen an das Modell, das eines auswählt.',
+          '**MCP, Schritt 3:** Der Host soll vor dem Senden des Aufrufs die Zustimmung des Nutzers einholen; der Server führt dieselbe API-Anfrage aus und liefert das Ergebnis.',
         ],
       },
       whenDirectApiSimpler: {
@@ -402,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Mehrere KI-Clients brauchen dasselbe Tool:** Benötigen zwei oder mehr verschiedene KI-Anwendungen (etwa ein Chat-Assistent und ein separater Coding-Agent) beide Zugriff auf dasselbe zugrunde liegende System, kann ein MCP-Server beide bedienen, statt zwei getrennte Integrationen zu bauen und zu pflegen.',
           '**Aufbau eines universellen lokalen KI-Agenten:** Ein Agent, der mit vielen verschiedenen Tools arbeiten soll — Dateizugriff, Suche, Kalender, internes System — profitiert von MCPs standardisiertem Entdeckungsmechanismus: Neue Tools lassen sich hinzufügen, indem der Agent auf einen neuen MCP-Server verwiesen wird, statt für jedes Tool eigene Behandlung zu programmieren.',
-          '**Auffindbarkeit ist wichtig:** MCP erlaubt einem Client, beim Verbindungsaufbau abzufragen, welche Fähigkeiten ein Server bietet, statt diese vorab fest im Client zu hinterlegen — nützlich, wenn sich die verfügbaren Tools im Zeitverlauf ändern oder wachsen.',
+          '**Auffindbarkeit ist wichtig:** MCP erlaubt einem Client, zur Laufzeit abzufragen, welche Fähigkeiten ein Server bietet, statt diese vorab fest im Client zu hinterlegen — nützlich, wenn sich die verfügbaren Tools im Zeitverlauf ändern oder wachsen.',
           '**Entkopplung von Tool-Bau und KI-Anwendungsbau:** MCP erlaubt es einem Team, einen Tool-Server zu bauen und zu pflegen, ohne sich eng mit jedem Team abstimmen zu müssen, das einen KI-Client baut, der ihn möglicherweise nutzt.',
           '**Wiederverwendbarkeit für künftige KI-Clients:** Auch wenn heute nur ein KI-Client ein Tool nutzt, vermeidet eine frühzeitige Standardisierung als MCP-Server eine spätere Neuentwicklung, falls ein zweiter Client dieselbe Fähigkeit benötigt.',
         ],
@@ -416,11 +539,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Faktor: 'Aufwand beim Aufbau', 'Direkte API-Integration': 'Geringer / schneller gebaut', 'MCP-Server': 'Höher — separater Server nötig' },
           { Faktor: 'Wiederverwendbarkeit', 'Direkte API-Integration': 'An eine App/einen Client gebunden', 'MCP-Server': 'Über viele KI-Clients wiederverwendbar' },
-          { Faktor: 'Auffindbarkeit', 'Direkte API-Integration': 'Fest im Client hinterlegt', 'MCP-Server': 'Clients entdecken Tools beim Verbinden' },
+          { Faktor: 'Auffindbarkeit', 'Direkte API-Integration': 'Fest im Client hinterlegt', 'MCP-Server': 'Clients entdecken Tools zur Laufzeit' },
           { Faktor: 'Laufender Prozess', 'Direkte API-Integration': 'Kein zusätzlicher nötig', 'MCP-Server': 'Erfordert laufenden Serverprozess' },
           { Faktor: 'Latenz', 'Direkte API-Integration': 'Ein Hop weniger, meist schneller', 'MCP-Server': 'Zusätzlicher Protokoll-Hop, meist gering' },
           { Faktor: 'Reife der Tools', 'Direkte API-Integration': 'Etabliert, gut dokumentiert', 'MCP-Server': 'Neuer, Standardisierung entwickelt sich' },
           { Faktor: 'Passt am besten für', 'Direkte API-Integration': 'Eine App, ein Client, enger Rahmen', 'MCP-Server': 'Mehrere Clients/Agenten, viele Tools' },
+          { 'Faktor': 'Wer die Schnittstelle vorgibt', 'Direkte API-Integration': 'Jeder Anbieter selbst', 'MCP-Server': 'Die MCP-Spezifikation' },
+          { 'Faktor': 'Nachrichtenformat', 'Direkte API-Integration': 'REST, GraphQL, gRPC u. a.', 'MCP-Server': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -429,6 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Viele lokale KI-Tools bieten inzwischen MCP-Client- oder Server-Unterstützung, sodass ein lokal laufendes Modell externe Tools über dasselbe standardisierte Protokoll ansprechen kann — die Unterstützung variiert jedoch je nach Tool und Setup und sollte im Einzelfall geprüft werden.** MCP-Unterstützung im lokalen KI-Ökosystem ist weder universell noch einheitlich: Manche Tools bieten MCP-Client-Unterstützung (ein lokaler KI-Assistent kann sich mit MCP-Servern verbinden), manche bieten MCP-Server-Unterstützung (die Fähigkeiten des lokalen Tools werden anderen MCP-Clients bereitgestellt), manche beides oder keines.',
           'Da sich diese Landschaft ändert, sobald einzelne Projekte Unterstützung hinzufügen oder erweitern, ist der verlässliche Weg, die aktuelle Dokumentation oder die Release Notes des konkreten lokalen KI-Tools zu prüfen, statt ein bestimmtes Feature als gegeben anzunehmen. Eine praktische Anleitung zum Einrichten eines lokalen KI-Agenten mit MCP-Servern finden Sie unter [lokale KI-Agenten mit MCP](/de/power-local-llm/local-ai-agents-with-mcp), die konkrete Schritte zur Server-Konfiguration beschreibt.',
+          'Ein dokumentiertes Beispiel: [LM Studio bezeichnet sich als MCP-Host](https://lmstudio.ai/docs/app/mcp) und unterstützt lokale und entfernte MCP-Server. Die Dokumentation rät, niemals MCP-Server aus nicht vertrauenswürdigen Quellen zu installieren, weil manche Code ausführen, auf lokale Dateien zugreifen und die Netzwerkverbindung nutzen können.',
         ],
       },
       securityConsiderations: {
@@ -440,6 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vergeben Sie nur die konkret benötigten Berechtigungen eines Tools (Nur-Lese-Zugriff, wo kein Schreibzugriff nötig ist, eingeschränkte statt breite API-Schlüssel).',
           'Behandeln Sie einen MCP-Server wie jeden anderen netzwerkzugänglichen Dienst: Prüfen Sie, was er kann, wer ihn erreichen kann und welche Zugangsdaten er besitzt.',
           'Führen Sie fest, mit welchen Tools und Servern ein KI-Client verbunden ist — ein Agent mit vielen verbundenen Tools hat entsprechend mehr mögliche Aktionen.',
+          'Laut MCP-Spezifikation müssen Hosts vor jedem Tool-Aufruf die ausdrückliche Zustimmung des Nutzers einholen und sollten Tool-Beschreibungen als nicht vertrauenswürdig behandeln, sofern sie nicht von einem vertrauenswürdigen Server stammen. Das Protokoll kann dies nicht selbst erzwingen – prüfen Sie, wie Ihr Client es umsetzt.',
           'Dies ist eine allgemeine Orientierung, kein Sicherheitsaudit einer bestimmten Implementierung — prüfen Sie Dokumentation und Konfiguration der konkret eingesetzten Tools und Server.',
         ],
       },
@@ -461,6 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Der Leitfaden zur OpenAI-kompatiblen API und Function Calling](/de/local-llms/local-llm-openai-compatible-api) — die praktische Mechanik der `tools=[]`-Function-Calling-Schicht, auf der MCP typischerweise aufbaut.',
           '[Lokale KI-Agenten mit MCP](/de/power-local-llm/local-ai-agents-with-mcp) — eine praktische Anleitung zum Aufsetzen eines MCP-Servers für einen lokalen KI-Agenten.',
+          '[Was sich in der MCP-Spezifikation geändert hat](/de/power-local-llm/mcp-spec-changes-local-ai) — zustandslose Anfragen, abgekündigte Funktionen und die Folgen für lokale KI-Setups.',
         ],
       },
       faq: {
@@ -499,6 +627,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Muss ein MCP-Server als separater Prozess dauerhaft laufen?',
             a: 'In der Regel ja — ein MCP-Server ist meist ein eigener Prozess, der gestartet und am Laufen gehalten (oder bei Bedarf gestartet) werden muss, damit sich KI-Clients mit ihm verbinden können. Das ist eines der Hauptstücke zusätzlicher Infrastruktur, die ein MCP-Setup gegenüber einem direkten API-Aufruf aus der eigenen Anwendung heraus mit sich bringt.',
           },
+          {
+            q: 'Was ist der Unterschied zwischen MCP und einer REST-API?',
+            a: 'Eine REST-API ist ein anbieterspezifischer Satz von HTTP-Endpunkten, die Ihr Code direkt aufruft. MCP ist ein gemeinsames Protokoll, über das eine KI-Anwendung Tools entdeckt und aufruft; der MCP-Server dahinter ruft für die eigentliche Arbeit oft eine REST-API auf.',
+          },
+          {
+            q: 'Ist ein MCP-Server eine API?',
+            a: 'Im allgemeinen Sinn ja: Er nimmt Anfragen entgegen und gibt Antworten zurück. Der Unterschied: Nachrichtenformat sowie die Methoden zum Entdecken und Aufrufen von Tools sind in der MCP-Spezifikation festgelegt. Ein entfernter Server nutzt einen HTTP-Endpunkt; ein lokaler Server kann ohne Netzwerk-Endpunkt über Standardeingabe und -ausgabe kommunizieren.',
+          },
+          {
+            q: 'Ist MCP langsamer oder teurer als ein direkter API-Aufruf?',
+            a: 'Das kann sein. Ein MCP-Setup fügt einen Protokollschritt hinzu, und der Host übergibt dem Modell Namen, Beschreibungen und Eingabeschemata der Tools, was Kontext und Tokens belegt. Der Effekt wächst mit der Zahl der verbundenen Tools. Ein fest programmierter Aufruf durch Ihren eigenen Code braucht gar keine Modellentscheidung.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[Spezifikation des Model Context Protocol](https://modelcontextprotocol.io/specification) — Rollen, Server-Funktionen und Sicherheitsprinzipien.',
+          '[Architekturüberblick](https://modelcontextprotocol.io/docs/learn/architecture) — Hosts, Clients, Server, Transporte und zustandslose Anfragen.',
+          '[Anthropic: Übergabe von MCP an die Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[LM-Studio-Dokumentation: MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -511,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/local-llms/mcp-vs-api-explained',
       inLanguage: 'de',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -537,20 +687,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-fr.webp',
     title: 'MCP vs. API expliqué : comment le Model Context Protocol se situe par rapport aux API classiques',
-    seoTitle: 'MCP vs. API expliqué : protocole vs. endpoint',
+    seoTitle: 'MCP vs API : quelle différence entre MCP et API ?',
     intro:
       'Le Model Context Protocol (MCP) et une API classique répondent à deux questions différentes : MCP standardise *comment* une application IA découvre et appelle des outils externes, tandis qu\'une API est le véritable endpoint de service qui effectue le travail. Ce guide explique ce qu\'est chacun, comment MCP s\'appuie sur le même mécanisme de function calling que de nombreuses API de chat exposent déjà, et — la question qui compte vraiment — quand une intégration API directe est plus simple qu\'un serveur MCP, et quand cette couche supplémentaire se justifie.',
     metaDescription:
-      'MCP standardise la découverte et l\'appel d\'outils par une IA ; une API est l\'endpoint qui fait le travail. Comparaison de l\'effort, de la réutilisabilité et des cas d\'usage.',
+      'Quelle différence entre MCP et API ? MCP standardise la découverte et l’appel d’outils par les applications d’IA ; l’API fait le travail. Comparatif.',
     twitterDescription:
       'MCP ne remplace pas les API — c\'est une couche standard au-dessus. Ce qui change réellement, et quand une intégration API directe reste le choix le plus simple.',
     audience: 'Développeurs construisant des agents ou assistants IA locaux et devant choisir entre une intégration API directe et un serveur MCP',
-    readTime: '11 min de lecture',
+    readTime: '14 min de lecture',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol vs API traditionnelle',
     targetKeywords: [
@@ -559,6 +709,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'protocole MCP expliqué',
       'model context protocol vs function calling',
       'quand utiliser un serveur MCP',
+      'différence entre MCP et API',
+      'MCP API difference',
+      'protocole API MCP',
+      'serveur MCP',
+      'endpoint MCP',
     ],
     leadAnswerBlock:
       '**MCP (Model Context Protocol) est un protocole client-serveur standardisé qui connecte des applications IA à des outils et sources de données externes ; une API traditionnelle est le service ou endpoint sous-jacent qui effectue réellement le travail.** MCP ne remplace pas les API — il standardise la manière dont un client IA les découvre et les appelle, en s\'appuyant généralement sur le même mécanisme de function calling que de nombreuses API de chat exposent déjà.',
@@ -574,14 +729,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Une seule implémentation de serveur MCP peut être réutilisée par plusieurs clients IA ; une intégration API sur mesure doit souvent être reconstruite pour chaque client',
           'Une application IA unique parlant à un seul outil fixe n\'a que rarement besoin de MCP — un appel API direct est plus simple et plus facile à maintenir',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Points clés à retenir', anchor: '#key-takeaways' },
       { label: 'Qu\'est-ce que le Model Context Protocol (MCP) ?', anchor: '#what-is-mcp' },
+      { label: 'Que peut proposer un serveur MCP ?', anchor: '#mcp-building-blocks' },
       { label: 'Qu\'est-ce qu\'une API traditionnelle ?', anchor: '#what-is-a-traditional-api' },
+      { label: 'Un serveur MCP est-il un endpoint d’API ?', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'Comment MCP et les API se rejoignent-ils ?', anchor: '#how-they-relate' },
+      { label: 'À quoi ressemble la même tâche avec une API et avec MCP ?', anchor: '#same-task-two-ways' },
       { label: 'Quand une intégration API directe est-elle plus simple ?', anchor: '#when-direct-api-is-simpler' },
       { label: 'Quand la couche MCP supplémentaire en vaut-elle la peine ?', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP vs. API : comparaison des compromis', anchor: '#tradeoff-comparison' },
@@ -590,6 +748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Erreurs courantes', anchor: '#common-mistakes' },
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
       { label: 'Questions fréquemment posées', anchor: '#faq' },
+      { label: 'Sources', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -619,8 +778,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu\'est-ce que le Model Context Protocol (MCP) ?',
         content: [
           '**MCP est un protocole client-serveur ouvert et standardisé qui permet à une application IA de découvrir, se connecter et appeler des outils, sources de données et ressources externes de manière cohérente.** Plutôt que de coder en dur la manière dont une application IA parle à un outil spécifique, un serveur MCP expose ses capacités via une interface standard, et tout client IA compatible MCP peut se connecter à ce serveur, lister ce qu\'il propose et l\'appeler — sans code d\'intégration spécifique à l\'outil intégré dans le client.',
-          'L\'architecture comporte deux volets. Un **serveur MCP** encapsule un outil, une source de données ou un système (système de fichiers, index de recherche, base de données interne, logiciel métier) et expose ses capacités via des schémas structurés et standardisés — permettant à un client de découvrir par programmation quelles actions sont disponibles et quelles entrées chacune attend. Un **client MCP** — généralement intégré dans une application ou un agent IA — se connecte à un ou plusieurs serveurs, demande la liste des outils disponibles et fait transiter les appels d\'outils pour le compte du modèle IA.',
+          'L\'architecture comporte deux volets. Un **serveur MCP** encapsule un outil, une source de données ou un système (système de fichiers, index de recherche, base de données interne, logiciel métier) et expose ses capacités via des schémas structurés et standardisés — permettant à un client de découvrir par programmation quelles actions sont disponibles et quelles entrées chacune attend. Un **client MCP** — généralement intégré dans une application ou un agent IA — maintient une connexion dédiée avec un seul serveur (l’hôte crée un client par serveur utilisé), demande la liste des outils disponibles et fait transiter les appels d\'outils pour le compte du modèle IA.',
           'L\'objectif de conception central est le découplage : la personne ou l\'équipe qui construit le serveur MCP n\'a pas besoin de savoir quelle application IA l\'utilisera, et l\'application IA n\'a pas besoin de code sur mesure pour chaque outil qu\'elle pourrait connecter. C\'est ce découplage qui rend une seule implémentation de serveur réutilisable par de nombreux clients IA différents.',
+          'Anthropic a lancé MCP puis l’a confié à l’[Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), un fonds dédié rattaché à la Linux Foundation. Le protocole est donc un standard ouvert que tout éditeur ou projet peut implémenter.',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'Que peut proposer un serveur MCP ?',
+        content:
+          '**Un serveur MCP peut proposer trois choses : des outils (fonctions que le modèle peut exécuter), des ressources (contexte et données pour l’utilisateur ou le modèle) et des prompts (messages et enchaînements prédéfinis).** Une description d’API classique énumère des opérations ; MCP définit en plus une manière commune de publier à côté d’elles des données et des prompts réutilisables.',
+        items: [
+          '**Hôte :** l’application d’IA dans laquelle vous travaillez, par exemple une application de chat ou un assistant de code.',
+          '**Client :** le connecteur intégré à l’hôte qui parle MCP avec un serveur.',
+          '**Serveur :** le programme ou le service qui fournit outils, ressources et prompts.',
+          '**Elicitation :** le protocole permet aussi à un serveur de demander des informations complémentaires à l’utilisateur par l’intermédiaire du client.',
+          '**Format des messages :** les messages MCP sont encodés en JSON-RPC, quel que soit le transport.',
         ],
       },
       whatIsApi: {
@@ -632,6 +805,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cela fonctionne bien, mais l\'intégration est typiquement écrite pour une application spécifique parlant à un outil spécifique. Si une deuxième application IA indépendante souhaite utiliser le même outil sous-jacent, ses développeurs doivent généralement écrire leur propre code d\'intégration depuis zéro, car le schéma de function calling et le code de liaison résident dans cette application spécifique, pas sous une forme réutilisable et autonome.',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'Un serveur MCP est-il un endpoint d’API ?',
+        content:
+          '**Un serveur MCP distant est accessible par un seul endpoint HTTP : techniquement, c’est donc une API, mais dont le contrat est défini par le protocole et non par chaque fournisseur.** Un serveur MCP local n’a besoin d’aucun endpoint réseau. La spécification définit deux transports standards :',
+        items: [
+          '**stdio :** le client lance le serveur comme sous-processus et échange des messages par l’entrée et la sortie standard. C’est le schéma habituel pour un serveur sur la même machine.',
+          '**Streamable HTTP :** chaque message est une requête HTTP POST vers un endpoint MCP, et la réponse arrive sous forme d’objet JSON ou de flux propre à la requête.',
+          '**Découverte et appels :** un client peut demander à un serveur ses versions et capacités (`server/discover`), lister ses outils (`tools/list`) et en appeler un (`tools/call`).',
+          '**Requêtes sans état :** chaque requête porte sa version de protocole et les capacités du client. Les révisions antérieures utilisaient une phase d’initialisation et des sessions ; vérifiez la révision prise en charge par votre client et votre serveur, voir [ce qui a changé dans la spécification MCP](/fr/power-local-llm/mcp-spec-changes-local-ai).',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'Comment MCP et les API se rejoignent-ils ?',
@@ -639,7 +824,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP est une couche de standardisation au-dessus de la couche API / function calling — pas un remplacement concurrent.** Un serveur MCP doit toujours appeler l\'API sous-jacente pour effectuer réellement le travail ; MCP standardise simplement la manière dont un client IA découvre cette capacité et la demande, de sorte que la même implémentation de serveur puisse servir un nombre quelconque de clients IA différents sans que chacun ait besoin de sa propre intégration sur mesure.',
           'Avant l\'existence d\'une standardisation au niveau protocole comme MCP, connecter un assistant IA à un nouvel outil externe signifiait généralement écrire du code d\'intégration spécifique à cet assistant : son propre schéma de function calling, sa propre gestion des requêtes/réponses, sa propre logique d\'authentification. Ajouter un deuxième assistant IA signifiait répéter la majeure partie de ce travail, alors même que l\'outil sous-jacent n\'avait pas changé.',
           'Une analogie utile : le standard des pilotes d\'imprimante. Avant qu\'un standard partagé n\'existe, chaque application avait besoin de son propre code pour parler à chaque modèle d\'imprimante. Une fois un protocole commun établi, un seul pilote pouvait servir de nombreuses applications, et une seule application pouvait fonctionner avec de nombreuses imprimantes, sans que l\'une ou l\'autre partie n\'écrive de code sur mesure pour l\'autre. MCP vise le même objectif pour les applications IA et les outils externes : une implémentation de serveur servant de nombreux clients IA, et un client IA fonctionnant avec de nombreux serveurs d\'outils.',
-          'En pratique, cela signifie que MCP et le function calling ne s\'opposent pas. Un serveur MCP implémente généralement son comportement d\'appel d\'outils en utilisant la même approche structurée et basée sur des schémas que le function calling direct utilise déjà — MCP ajoute la couche de découverte et le transport client-serveur standardisé autour. Pour la mécanique de comment une application IA unique définit et appelle directement une fonction contre une API, consultez [le guide de l\'API compatible OpenAI et du function calling](/fr/local-llms/local-llm-openai-compatible-api).',
+          'En pratique, MCP et function calling ne s’excluent pas. Le serveur MCP décrit chaque outil par un nom, une description et un schéma d’entrée ; l’application hôte transmet ces définitions au modèle, généralement par function calling, puis envoie au serveur l’appel qui en résulte. MCP ajoute autour de cette étape la couche de découverte et le transport standardisé. Pour voir comment une application d’IA définit et appelle directement une fonction face à une API, consultez [le guide de l’API compatible OpenAI et du function calling](/fr/local-llms/local-llm-openai-compatible-api).',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: 'À quoi ressemble la même tâche avec une API et avec MCP ?',
+        content:
+          '**La requête envoyée au système métier est la même dans les deux cas ; ce qui change, c’est qui écrit le code de liaison et comment le modèle apprend que l’outil existe.** Exemple : un assistant doit consulter le statut d’une commande.',
+        items: [
+          '**API directe, étape 1 :** vous lisez la documentation de l’API du système de commandes et définissez un schéma de fonction dans votre application.',
+          '**API directe, étape 2 :** votre code exécute la requête, gère l’authentification et les erreurs, puis renvoie le résultat au modèle. Une deuxième application refait ce travail.',
+          '**MCP, étape 1 :** quelqu’un encapsule une fois l’API de commandes sous forme d’outil dans un serveur MCP, avec un nom, une description et un schéma d’entrée.',
+          '**MCP, étape 2 :** l’hôte liste les outils du serveur et transmet leurs définitions au modèle, qui en choisit un.',
+          '**MCP, étape 3 :** l’hôte doit obtenir l’accord de l’utilisateur avant d’envoyer l’appel ; le serveur exécute la même requête d’API et renvoie le résultat.',
         ],
       },
       whenDirectApiSimpler: {
@@ -663,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Plusieurs clients IA ont besoin du même outil :** si deux applications IA différentes ou plus (par exemple, un assistant de chat et un agent de codage séparé) doivent toutes deux appeler le même système sous-jacent, un seul serveur MCP peut servir les deux, au lieu d\'écrire et de maintenir deux intégrations séparées.',
           '**Construction d\'un agent IA local généraliste :** un agent destiné à fonctionner avec de nombreux outils différents — accès fichiers, recherche, calendrier, système interne — bénéficie du mécanisme de découverte standard de MCP, permettant d\'ajouter de nouveaux outils en pointant l\'agent vers un nouveau serveur MCP plutôt que d\'écrire une gestion sur mesure pour chacun.',
-          '**La découvrabilité compte :** MCP permet à un client d\'interroger un serveur sur les capacités qu\'il expose au moment de la connexion, plutôt que d\'avoir ces capacités codées en dur dans le client à l\'avance — utile quand l\'ensemble des outils disponibles change ou s\'agrandit avec le temps.',
+          '**La découvrabilité compte :** MCP permet à un client d’interroger un serveur sur ses capacités à l’exécution, au lieu de les coder à l’avance dans le client — utile lorsque l’ensemble des outils disponibles change ou s’agrandit.',
           '**Découpler la construction d\'outils de la construction d\'applications IA :** MCP permet à une équipe de construire et maintenir un serveur d\'outils sans devoir se coordonner étroitement avec chaque équipe construisant un client IA susceptible de l\'utiliser.',
           '**Réutilisabilité pour de futurs clients IA :** même si un seul client IA utilise un outil aujourd\'hui, le standardiser en amont sous forme de serveur MCP évite une réécriture ultérieure si un deuxième client a besoin de la même capacité.',
         ],
@@ -677,11 +875,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Facteur: 'Complexité de mise en place', 'Intégration API directe': 'Plus faible / plus rapide', 'Serveur MCP': 'Plus élevée — serveur séparé à construire' },
           { Facteur: 'Réutilisabilité', 'Intégration API directe': 'Liée à une app/un client', 'Serveur MCP': 'Réutilisable par de nombreux clients IA' },
-          { Facteur: 'Découvrabilité', 'Intégration API directe': 'Codée en dur dans le client', 'Serveur MCP': 'Clients découvrent les outils à la connexion' },
+          { Facteur: 'Découvrabilité', 'Intégration API directe': 'Codée en dur dans le client', 'Serveur MCP': 'Outils découverts à l’exécution' },
           { Facteur: 'Processus en cours', 'Intégration API directe': 'Aucun requis au-delà de l\'app', 'Serveur MCP': 'Requiert un processus serveur actif' },
           { Facteur: 'Latence', 'Intégration API directe': 'Un saut de moins, plus rapide', 'Serveur MCP': 'Saut protocole en plus, surcharge légère' },
           { Facteur: 'Maturité des outils', 'Intégration API directe': 'Mature, bien documentée', 'Serveur MCP': 'Plus récente, standardisation en évolution' },
           { Facteur: 'Meilleur cas d\'usage', 'Intégration API directe': 'Une app, un client, périmètre étroit', 'Serveur MCP': 'Plusieurs clients/agents, nombreux outils' },
+          { 'Facteur': 'Qui définit l’interface', 'Intégration API directe': 'Chaque fournisseur', 'Serveur MCP': 'La spécification MCP' },
+          { 'Facteur': 'Format des messages', 'Intégration API directe': 'REST, GraphQL, gRPC ou autre', 'Serveur MCP': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -690,6 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**De nombreux outils IA locaux ont commencé à ajouter une prise en charge client ou serveur MCP, permettant à un modèle exécuté localement de se connecter à des outils externes via le même protocole standardisé — mais le support varie selon l\'outil et la configuration, il faut donc vérifier l\'outil précis avant de s\'y fier.** La prise en charge de MCP dans l\'écosystème IA local n\'est ni universelle ni uniforme : certains outils intègrent la prise en charge client MCP (un assistant IA local peut se connecter à des serveurs MCP), d\'autres intègrent la prise en charge serveur MCP (exposant les capacités de l\'outil local à d\'autres clients MCP), et d\'autres les deux ou aucun.',
           'Ce paysage évoluant à mesure que les projets ajoutent ou étendent leur support, l\'approche fiable consiste à vérifier la documentation ou les notes de version propres à l\'outil IA local concerné pour connaître son support MCP actuel, plutôt que de supposer qu\'une fonctionnalité donnée est présente. Pour une mise en place concrète d\'un agent IA local connecté à des serveurs MCP, consultez [les agents IA locaux avec MCP](/fr/power-local-llm/local-ai-agents-with-mcp), qui détaille les étapes de configuration du serveur.',
+          'Un exemple documenté : [LM Studio se présente comme un hôte MCP](https://lmstudio.ai/docs/app/mcp) prenant en charge des serveurs MCP locaux et distants. Sa documentation déconseille d’installer des serveurs MCP provenant de sources non fiables, car certains peuvent exécuter du code, accéder à vos fichiers et utiliser la connexion réseau.',
         ],
       },
       securityConsiderations: {
@@ -701,6 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Accordez uniquement les permissions précises dont un outil a réellement besoin (accès en lecture seule quand l\'écriture n\'est pas nécessaire, clés API restreintes plutôt que larges).',
           'Traitez un serveur MCP comme tout autre service accessible sur le réseau : examinez ce qu\'il peut faire, qui peut l\'atteindre et quelles informations d\'identification il détient.',
           'Tenez un registre des outils et serveurs auxquels un client IA est connecté, car un agent connecté à de nombreux outils dispose d\'un ensemble d\'actions possibles proportionnellement plus large.',
+          'La spécification MCP exige que les hôtes obtiennent le consentement explicite de l’utilisateur avant tout appel d’outil et recommande de considérer les descriptions d’outils comme non fiables, sauf si elles viennent d’un serveur de confiance. Le protocole ne peut pas l’imposer lui-même : vérifiez comment votre client l’applique.',
           'Ceci constitue une orientation générale, pas un audit de sécurité d\'une implémentation spécifique — examinez la documentation et la configuration des outils et serveurs précis que vous déployez.',
         ],
       },
@@ -722,6 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Le guide de l\'API compatible OpenAI et du function calling](/fr/local-llms/local-llm-openai-compatible-api) — la mécanique pratique de la couche de function calling `tools=[]` sur laquelle MCP s\'appuie généralement.',
           '[Agents IA locaux avec MCP](/fr/power-local-llm/local-ai-agents-with-mcp) — un guide pratique pour mettre en place un serveur MCP destiné à un agent IA local.',
+          '[Ce qui a changé dans la spécification MCP](/fr/power-local-llm/mcp-spec-changes-local-ai) — requêtes sans état, fonctions dépréciées et conséquences pour l’IA locale.',
         ],
       },
       faq: {
@@ -760,6 +963,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Un serveur MCP doit-il rester actif en tant que processus séparé ?',
             a: 'Généralement oui — un serveur MCP est habituellement un processus séparé qui doit être démarré et maintenu actif (ou lancé à la demande) pour que les clients IA puissent s\'y connecter. C\'est l\'une des principales infrastructures supplémentaires qu\'une configuration MCP ajoute par rapport à un appel API direct effectué depuis votre propre application.',
           },
+          {
+            q: 'Quelle est la différence entre MCP et une API REST ?',
+            a: 'Une API REST est un ensemble d’endpoints HTTP propre à un fournisseur, que votre code appelle directement. MCP est un protocole commun par lequel une application d’IA découvre des outils et les appelle ; le serveur MCP appelle souvent une API REST pour faire le travail.',
+          },
+          {
+            q: 'Un serveur MCP est-il une API ?',
+            a: 'Au sens large, oui : il reçoit des requêtes et renvoie des réponses. La différence est que le format des messages et les méthodes pour découvrir et appeler les outils sont fixés par la spécification MCP. Un serveur distant utilise un endpoint HTTP ; un serveur local peut communiquer par l’entrée et la sortie standard, sans endpoint réseau.',
+          },
+          {
+            q: 'MCP est-il plus lent ou plus coûteux qu’un appel d’API direct ?',
+            a: 'C’est possible. MCP ajoute une étape de protocole, et l’hôte transmet au modèle les noms, descriptions et schémas d’entrée des outils, ce qui occupe du contexte et des tokens. L’effet augmente avec le nombre d’outils connectés. Un appel fixe effectué par votre propre code ne demande aucune décision du modèle.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Spécification du Model Context Protocol](https://modelcontextprotocol.io/specification) — rôles, fonctions des serveurs et principes de sécurité.',
+          '[Vue d’ensemble de l’architecture](https://modelcontextprotocol.io/docs/learn/architecture) — hôtes, clients, serveurs, transports et requêtes sans état.',
+          '[Anthropic : don de MCP à l’Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[Documentation LM Studio : MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -772,7 +997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/local-llms/mcp-vs-api-explained',
       inLanguage: 'fr',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -798,20 +1023,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-ja.webp',
     title: 'MCP vs. API 解説：Model Context Protocol は従来のAPIとどう関係するか',
-    seoTitle: 'MCP vs. API 解説：プロトコルとエンドポイント',
+    seoTitle: 'MCPとAPIの違いとは？MCP vs APIをわかりやすく解説',
     intro:
       'Model Context Protocol（MCP）と従来のAPIは、異なる2つの問いに答えます。MCPはAIアプリケーションが外部ツールを*どのように*発見し呼び出すかを標準化し、APIは実際に作業を行うサービスエンドポイントそのものです。本記事では、両者が何であるか、MCPが多くのチャット補完APIがすでに提供しているfunction callingの仕組みの上にどう構築されるか、そして本当に重要な判断——MCPサーバーを運用するより直接APIを統合する方がシンプルな場合と、追加の層が見合う場合——を解説します。',
     metaDescription:
-      'MCPはAIがツールを発見・呼び出す方法を標準化し、APIは実際の作業を行うエンドポイントです。構築コスト、再利用性、使い分けを比較します。',
+      'MCPとAPIの違いは何か。MCPはAIアプリがツールを発見して呼び出す方法を標準化し、実際の処理はAPIが行います。エンドポイント、手間、使い分けを解説します。',
     twitterDescription:
       'MCPはAPIの代替ではなく、その上に乗る標準層です。実際に何が変わるのか、そして直接APIを統合する方がシンプルな場面を解説します。',
     audience: 'ローカルAIエージェントやアシスタントを構築し、直接API統合とMCPサーバーのどちらを選ぶか判断する開発者',
-    readTime: '11分で読めます',
+    readTime: '14分で読めます',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol vs 従来のAPI',
     targetKeywords: [
@@ -820,6 +1045,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MCP プロトコル 解説',
       'model context protocol vs function calling',
       'MCP サーバー いつ使う',
+      'MCP API 違い',
+      'API MCP 違い',
+      'MCP API',
+      'MCPとは',
     ],
     leadAnswerBlock:
       '**MCP（Model Context Protocol）は、AIアプリケーションを外部ツールやデータソースに接続するための標準化されたクライアント・サーバープロトコルであり、従来のAPIは実際に作業を実行するサービスまたはエンドポイントそのものです。** MCPはAPIを置き換えるものではなく、AIクライアントがそれらをどのように発見し呼び出すかを標準化するものであり、多くのチャット補完APIがすでに提供しているfunction callingの仕組みの上に構築されるのが一般的です。',
@@ -835,14 +1064,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '1つのMCPサーバー実装は多くのAIクライアントから再利用できるが、専用のAPI統合は通常クライアントごとに作り直しが必要',
           '固定された1つのツールとだけ話す単一のAIアプリケーションでは、MCPはほとんど不要 — 直接APIを呼ぶ方がシンプルで保守も少ない',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '要点まとめ', anchor: '#key-takeaways' },
       { label: 'Model Context Protocol（MCP）とは何か', anchor: '#what-is-mcp' },
+      { label: 'MCPサーバーは何を提供できるのか', anchor: '#mcp-building-blocks' },
       { label: '従来のAPIとは何か', anchor: '#what-is-a-traditional-api' },
+      { label: 'MCPサーバーはAPIエンドポイントなのか', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'MCPとAPIはどう関係するか', anchor: '#how-they-relate' },
+      { label: '同じ作業はAPIとMCPでどう変わるのか', anchor: '#same-task-two-ways' },
       { label: '直接APIを統合する方がシンプルなのはどんな時か', anchor: '#when-direct-api-is-simpler' },
       { label: 'MCPの追加層が見合うのはどんな時か', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP vs API：トレードオフ比較', anchor: '#tradeoff-comparison' },
@@ -851,6 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'よくある間違い', anchor: '#common-mistakes' },
       { label: '関連記事', anchor: '#related-reading' },
       { label: 'よくある質問', anchor: '#faq' },
+      { label: '出典', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -880,8 +1113,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Model Context Protocol（MCP）とは何か',
         content: [
           '**MCPは、AIアプリケーションが外部ツール、データソース、リソースを一貫した方法で発見し、接続し、呼び出せるようにするオープンで標準化されたクライアント・サーバープロトコルです。** AIアプリケーションが特定のツールとの通信方法をハードコードする代わりに、MCPサーバーは標準インターフェースを通じてその機能を公開し、MCP対応のAIクライアントであれば誰でもそのサーバーに接続し、提供されている機能を確認して呼び出せます——クライアント側にツール固有の統合コードを組み込む必要はありません。',
-          'このアーキテクチャには2つの側面があります。**MCPサーバー**は、ツール、データソース、システム（ファイルシステム、検索インデックス、社内データベース、業務ソフトウェアなど）をラップし、構造化された標準スキーマを使ってその機能を公開します——これにより、クライアントはどのアクションが利用可能で、それぞれがどのような入力を期待するかをプログラムで発見できます。**MCPクライアント**——通常はAIアプリケーションやエージェントに組み込まれています——は1つ以上のサーバーに接続し、利用可能なツールの一覧を要求し、AIモデルに代わってツール呼び出しをやり取りします。',
+          'このアーキテクチャには2つの側面があります。**MCPサーバー**は、ツール、データソース、システム（ファイルシステム、検索インデックス、社内データベース、業務ソフトウェアなど）をラップし、構造化された標準スキーマを使ってその機能を公開します——これにより、クライアントはどのアクションが利用可能で、それぞれがどのような入力を期待するかをプログラムで発見できます。**MCPクライアント**——通常はAIアプリケーションやエージェントに組み込まれています——は1つのサーバーとの専用接続を維持し（ホストは利用するサーバーごとにクライアントを1つ作成します）、利用可能なツールの一覧を要求し、AIモデルに代わってツール呼び出しをやり取りします。',
           '中心的な設計目標は疎結合です。MCPサーバーを構築する人やチームは、最終的にどのAIアプリケーションがそれを使うかを知る必要はなく、AIアプリケーション側も接続しうるすべてのツールに専用コードを用意する必要はありません。この疎結合こそが、1つのサーバー実装を多くの異なるAIクライアントで再利用可能にしています。',
+          'MCPはAnthropicが公開し、その後Linux Foundation傘下の基金である[Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)に寄贈されました。そのため、どのベンダーやプロジェクトでも実装できるオープンな標準です。',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'MCPサーバーは何を提供できるのか',
+        content:
+          '**MCPサーバーが提供できるのは、ツール（モデルが実行できる関数）、リソース（ユーザーやモデル向けのコンテキストとデータ）、プロンプト（定型のメッセージや手順）の3つです。** 一般的なAPI仕様は操作の一覧を示しますが、MCPはそれに加えて、データや再利用できるプロンプトを公開する共通の方法も定めています。',
+        items: [
+          '**ホスト：** ユーザーが使うAIアプリケーション。チャットアプリやコーディング支援ツールなどです。',
+          '**クライアント：** ホスト内でサーバーとMCPで通信するコネクターです。',
+          '**サーバー：** ツール、リソース、プロンプトを提供するプログラムやサービスです。',
+          '**Elicitation：** サーバーがクライアント経由でユーザーに追加情報を求めることもできます。',
+          '**メッセージ形式：** どのトランスポートでも、MCPのメッセージはJSON-RPCで表現されます。',
         ],
       },
       whatIsApi: {
@@ -893,6 +1140,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'これはうまく機能しますが、この統合は通常、特定の1つのアプリケーションが特定の1つのツールと話すために書かれます。2つ目の無関係なAIアプリケーションが同じ基盤ツールを使いたい場合、そのfunction callingスキーマや周辺の接続コードはその特定のアプリケーション内にあり、再利用可能な独立した形になっていないため、開発者は通常、統合コードをゼロから書く必要があります。',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'MCPサーバーはAPIエンドポイントなのか',
+        content:
+          '**リモートのMCPサーバーは1つのHTTPエンドポイントで接続するため、技術的にはAPIです。ただし、その取り決めは各提供元ではなくプロトコルが定めています。** ローカルのMCPサーバーにはネットワーク上のエンドポイントは不要です。仕様では2つの標準トランスポートが定義されています。',
+        items: [
+          '**stdio：** クライアントがサーバーをサブプロセスとして起動し、標準入出力でメッセージをやり取りします。同じマシン上のサーバーで一般的な方式です。',
+          '**Streamable HTTP：** すべてのメッセージを1つのMCPエンドポイントへのHTTP POSTで送り、応答はJSONオブジェクトか、そのリクエスト用のストリームで返ります。',
+          '**発見と呼び出し：** クライアントはサーバーの対応バージョンと機能を問い合わせ（`server/discover`）、ツール一覧を取得し（`tools/list`）、呼び出せます（`tools/call`）。',
+          '**ステートレスなリクエスト：** 各リクエストがプロトコルバージョンとクライアントの機能を持ちます。以前の版では初期化ハンドシェイクとセッションが使われていたため、クライアントとサーバーがどの版に対応しているか確認してください。詳しくは[MCP仕様の変更点](/ja/power-local-llm/mcp-spec-changes-local-ai)をご覧ください。',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'MCPとAPIはどう関係するか',
@@ -900,7 +1159,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCPはAPI／function callingの層の上にある標準化レイヤーであり、それに競合する代替物ではありません。** MCPサーバーは実際の作業を行うために基盤となるAPIを呼び出す必要が依然としてあります。MCPは単に、AIクライアントがその機能をどう発見し要求するかを標準化するだけであり、それによって同じサーバー実装がクライアントごとの専用統合を必要とせずに、任意の数の異なるAIクライアントに対応できるようになります。',
           'MCPのようなプロトコルレベルの標準化が存在する前は、AIアシスタントを新しい外部ツールに接続することは、通常そのアシスタント専用の統合コード——独自のfunction callingスキーマ、独自のリクエスト/レスポンス処理、独自の認証接続コード——を書くことを意味していました。2つ目のAIアシスタントを追加することは、基盤となるツール自体は変わっていないにもかかわらず、この作業のほとんどを繰り返すことを意味していました。',
           '役立つ例えとしてプリンタードライバーの標準規格があります。共通の規格が存在する前は、すべてのアプリケーションがすべてのプリンター機種と話すための専用コードを必要としていました。共通のプロトコルができると、1つのドライバーが多くのアプリケーションに対応でき、1つのアプリケーションが多くのプリンターに対応できるようになり、どちらの側も相手のために専用コードを書く必要がなくなりました。MCPはAIアプリケーションと外部ツールについて同じことを目指しています——1つのサーバー実装が多くのAIクライアントに対応し、1つのAIクライアントが多くのツールサーバーと連携できるようにすることです。',
-          '実際には、MCPとfunction callingは二者択一ではありません。MCPサーバーは通常、直接のfunction callingがすでに使っているのと同じ構造化・スキーマベースのアプローチでツール呼び出し動作を実装します——MCPはその周りに発見層と標準化されたクライアント・サーバー間の通信を追加するものです。1つのAIアプリケーションがAPIに対して直接関数を定義・呼び出す具体的な仕組みについては、[OpenAI互換APIとfunction callingガイド](/ja/local-llms/local-llm-openai-compatible-api)を参照してください。',
+          '実際には、MCPとfunction callingは二者択一ではありません。MCPサーバーは各ツールを名前・説明・入力スキーマで記述し、ホストアプリケーションがその定義を通常はfunction callingでモデルに渡して、生成された呼び出しをサーバーに送ります。MCPはこの手順の周りに発見の仕組みと標準化されたトランスポートを加えます。1つのAIアプリケーションがAPIに対して直接関数を定義して呼び出す仕組みは、[OpenAI互換APIとfunction callingガイド](/ja/local-llms/local-llm-openai-compatible-api)を参照してください。',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: '同じ作業はAPIとMCPでどう変わるのか',
+        content:
+          '**業務システムに送るリクエスト自体はどちらも同じです。違うのは、つなぎのコードを誰が書くかと、モデルがツールの存在をどう知るかです。** 例として、アシスタントが注文状況を調べる場合を考えます。',
+        items: [
+          '**直接API・手順1：** 注文システムのAPIドキュメントを読み、自分のアプリ内に関数スキーマを定義します。',
+          '**直接API・手順2：** 自分のコードがリクエストを実行し、認証とエラーを処理して、結果をモデルに返します。2つ目のアプリではこの作業を繰り返します。',
+          '**MCP・手順1：** 誰かが注文APIを、名前・説明・入力スキーマを持つツールとしてMCPサーバーに一度だけ組み込みます。',
+          '**MCP・手順2：** ホストがサーバーのツール一覧を取得してモデルに定義を渡し、モデルが1つを選びます。',
+          '**MCP・手順3：** ホストは呼び出しを送る前にユーザーの同意を得る必要があります。呼び出しを受けたサーバーが同じAPIリクエストを実行して結果を返します。',
         ],
       },
       whenDirectApiSimpler: {
@@ -924,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**複数のAIクライアントが同じツールを必要とする：** 2つ以上の異なるAIアプリケーション（例えばチャットアシスタントと別のコーディングエージェント）が両方とも同じ基盤システムを呼び出す必要がある場合、2つの別々の統合を構築・保守する代わりに、1つのMCPサーバーで両方に対応できます。',
           '**汎用ローカルAIエージェントの構築：** ファイルアクセス、検索、カレンダー、社内システムなど多くの異なるツールと連携することを目的としたエージェントは、MCPの標準的な発見機構の恩恵を受けます。新しいツールごとに専用処理を書く代わりに、エージェントを新しいMCPサーバーに向けるだけで追加できます。',
-          '**発見可能性が重要：** MCPは、クライアントが接続時にサーバーへどんな機能を公開しているか問い合わせることを可能にします。あらかじめクライアントにその機能をハードコードしておく必要はありません——利用可能なツールの集合が時間とともに変化・拡大する場合に有用です。',
+          '**発見可能性が重要：** MCPなら、クライアントは実行時にサーバーの提供機能を問い合わせられます。あらかじめクライアントに組み込む必要がなく、利用できるツールが変化・増加する場合に役立ちます。',
           '**ツール構築とAIアプリケーション構築を切り離したい：** MCPを使えば、あるチームがツールサーバーを構築・保守する際に、それを使うかもしれないAIクライアントを構築するすべてのチームと密に連携する必要がなくなります。',
           '**将来のAIクライアントに向けた再利用性：** 今日は1つのAIクライアントしかそのツールを使っていなくても、あらかじめMCPサーバーとして標準化しておけば、2つ目のクライアントが同じ機能を必要とした際の作り直しを避けられます。',
         ],
@@ -938,11 +1210,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 要因: '構築の複雑さ', '直接API統合': '低い／速く構築できる', 'MCPサーバー': '高い——独立したサーバーの構築が必要' },
           { 要因: '再利用性', '直接API統合': '1つのアプリ/クライアントに紐づく', 'MCPサーバー': '多くのAIクライアントで再利用可能' },
-          { 要因: '発見可能性', '直接API統合': 'クライアントにハードコード', 'MCPサーバー': '接続時にクライアントがツールを発見' },
+          { 要因: '発見可能性', '直接API統合': 'クライアントにハードコード', 'MCPサーバー': '実行時にツールを発見' },
           { 要因: '稼働プロセス', '直接API統合': 'アプリ以外に不要', 'MCPサーバー': '稼働中のサーバープロセスが必要' },
           { 要因: 'レイテンシ', '直接API統合': 'ホップが1つ少なく通常速い', 'MCPサーバー': 'プロトコルのホップが1つ増え、通常は小さいオーバーヘッド' },
           { 要因: 'ツールの成熟度', '直接API統合': '成熟しており文書も豊富', 'MCPサーバー': '新しく、標準化が発展中' },
           { 要因: '最適な用途', '直接API統合': '1つのアプリ、1つのクライアント、狭い範囲', 'MCPサーバー': '複数のクライアント/エージェント、多数のツール' },
+          { '要因': 'インターフェースを決める主体', '直接API統合': '各提供元', 'MCPサーバー': 'MCP仕様' },
+          { '要因': 'メッセージ形式', '直接API統合': 'REST、GraphQL、gRPCなど', 'MCPサーバー': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -951,6 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**多くのローカルAIツールがMCPクライアントまたはサーバー対応を追加し始めており、ローカルで実行されるモデルが同じ標準化されたプロトコルを使って外部ツールに接続できるようになっています——ただし対応状況はツールや設定によって異なるため、頼る前に個別のツールを確認してください。** ローカルAIエコシステムにおけるMCP対応は普遍的でも均一でもありません。あるツールはMCPクライアント対応（ローカルAIアシスタントがMCPサーバーに外部接続できる）を、別のツールはMCPサーバー対応（ローカルツール自身の機能を他のMCPクライアントに公開する）を提供し、両方に対応するツールも、どちらにも対応しないツールもあります。',
           'この状況は各プロジェクトが対応を追加・拡張するにつれて変化するため、特定の機能が存在すると想定するのではなく、使用するローカルAIツール自体のドキュメントやリリースノートで現在のMCP対応状況を確認するのが確実な方法です。MCPサーバーに接続したローカルAIエージェントの具体的なセットアップについては、サーバー構成の具体的な手順を扱う[MCPを使ったローカルAIエージェント](/ja/power-local-llm/local-ai-agents-with-mcp)を参照してください。',
+          '公式に文書化された例として、[LM StudioはMCPホストであると説明しており](https://lmstudio.ai/docs/app/mcp)、ローカルとリモートの両方のMCPサーバーに対応しています。同ドキュメントは、信頼できない入手元のMCPサーバーを決してインストールしないよう注意しています。コードの実行、ローカルファイルへのアクセス、ネットワーク接続の利用ができるものがあるためです。',
         ],
       },
       securityConsiderations: {
@@ -962,6 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ツールが実際に必要とする権限だけを付与する（書き込みが不要な場合は読み取り専用アクセス、広範なAPIキーではなくスコープを絞ったキー）。',
           'MCPサーバーは、他のネットワークアクセス可能なサービスと同様に扱う——それが何をできるか、誰がアクセスできるか、どんな認証情報を保持しているかを確認する。',
           'AIクライアントがどのツールとサーバーに接続しているかを記録しておく——接続されたツールが多いエージェントほど、実行しうるアクションの範囲も相応に広くなる。',
+          'MCP仕様では、ホストはツールを実行する前にユーザーの明示的な同意を得る必要があり、信頼できるサーバーから提供されたものでない限り、ツールの説明は信頼しないものとして扱うべきとされています。プロトコル自体はこれを強制できないため、利用するクライアントの実装を確認してください。',
           'これは一般的な指針であり、特定の実装のセキュリティ監査ではありません——実際に導入するツールとサーバーのドキュメントと設定を確認してください。',
         ],
       },
@@ -983,6 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[OpenAI互換APIとfunction callingガイド](/ja/local-llms/local-llm-openai-compatible-api) — MCPが通常その上に構築される`tools=[]`function calling層の実践的な仕組み。',
           '[MCPを使ったローカルAIエージェント](/ja/power-local-llm/local-ai-agents-with-mcp) — ローカルAIエージェント向けにMCPサーバーをセットアップする実践的な手順。',
+          '[MCP仕様の変更点](/ja/power-local-llm/mcp-spec-changes-local-ai) — ステートレス化、非推奨機能、ローカルAI環境への影響。',
         ],
       },
       faq: {
@@ -1021,6 +1298,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'MCPサーバーは独立したプロセスとして稼働し続ける必要がありますか？',
             a: '通常はそうです——MCPサーバーは通常、AIクライアントが接続できるように起動され稼働し続ける（またはオンデマンドで起動される）独立したプロセスです。これは、自分のアプリケーション内から直接APIを呼び出す場合と比べて、MCPのセットアップが追加する主なインフラの1つです。',
           },
+          {
+            q: 'MCPとREST APIの違いは何ですか？',
+            a: 'REST APIは提供元ごとに定義されたHTTPエンドポイントの集まりで、自分のコードから直接呼び出します。MCPはAIアプリがツールを発見して呼び出すための共通プロトコルで、MCPサーバーは実際の処理のためにREST APIを呼ぶことがよくあります。',
+          },
+          {
+            q: 'MCPサーバーはAPIですか？',
+            a: '広い意味ではそうです。リクエストを受けて応答を返します。違いは、メッセージ形式とツールの発見・呼び出し方法がMCP仕様で定められている点です。リモートサーバーはHTTPエンドポイントを使い、ローカルサーバーはネットワークのエンドポイントなしで標準入出力により通信できます。',
+          },
+          {
+            q: 'MCPは直接のAPI呼び出しより遅い、または高コストですか？',
+            a: 'そうなる場合があります。MCPはプロトコルの処理が1段増え、ホストはツールの名前・説明・入力スキーマをモデルに渡すため、コンテキストとトークンを消費します。接続するツールが多いほど影響は大きくなります。自分のコードによる固定の呼び出しには、モデルの判断は不要です。',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[Model Context Protocol仕様](https://modelcontextprotocol.io/specification) — 役割、サーバー機能、セキュリティ原則。',
+          '[アーキテクチャ概要](https://modelcontextprotocol.io/docs/learn/architecture) — ホスト、クライアント、サーバー、トランスポート、ステートレスなリクエスト。',
+          '[Anthropic：Agentic AI FoundationへのMCP寄贈](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[LM Studioドキュメント：MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -1033,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/local-llms/mcp-vs-api-explained',
       inLanguage: 'ja',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1059,20 +1358,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-zh.webp',
     title: 'MCP 与 API 解析：Model Context Protocol 与传统 API 的关系',
-    seoTitle: 'MCP 与 API 解析：协议与端点',
+    seoTitle: 'MCP和API的区别是什么？MCP与API对比解析',
     intro:
       'Model Context Protocol（MCP）和传统 API 回答的是两个不同的问题：MCP 标准化了 AI 应用*如何*发现并调用外部工具，而 API 是实际执行工作的服务端点本身。本文解释两者分别是什么、MCP 如何建立在许多聊天补全 API 已支持的函数调用机制之上，以及真正重要的决策——什么时候直接集成 API 比运行 MCP 服务器更简单，什么时候这层额外的抽象是值得的。',
     metaDescription:
-      'MCP 标准化了 AI 应用发现和调用工具的方式；API 是实际执行工作的端点。比较搭建成本、可复用性以及各自适用场景。',
+      'MCP和API有什么区别？MCP规范了AI应用发现和调用工具的方式，实际工作仍由API完成。本文从端点、传输方式、开发成本和适用场景进行对比，帮助你判断该用哪一个。',
     twitterDescription:
       'MCP 并非要取代 API，而是建立在其之上的标准层。真正改变了什么，以及什么时候直接集成 API 仍是更简单的选择。',
     audience: '正在构建本地 AI 智能体或助手、需要在直接 API 集成与 MCP 服务器之间做选择的开发者',
-    readTime: '11 分钟阅读',
+    readTime: '14 分钟阅读',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol 与传统 API 对比',
     targetKeywords: [
@@ -1081,6 +1380,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MCP 协议解析',
       'model context protocol vs function calling',
       '何时使用 MCP 服务器',
+      'MCP和API的区别',
+      'API和MCP的区别',
+      'MCP和API',
+      'MCP是什么',
     ],
     leadAnswerBlock:
       '**MCP（Model Context Protocol）是一种标准化的客户端-服务器协议，用于将 AI 应用连接到外部工具和数据源；传统 API 则是实际执行工作的底层服务或端点。** MCP 并不会取代 API——它标准化了 AI 客户端发现和调用 API 的方式，通常建立在许多聊天补全 API 已支持的函数调用机制之上。',
@@ -1096,14 +1399,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '一个 MCP 服务器实现可被多个 AI 客户端复用；而定制化的 API 集成通常需要针对每个客户端重新构建',
           '只与一个固定工具对接的单一 AI 应用很少需要 MCP——直接调用 API 更简单，维护成本也更低',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '核心要点', anchor: '#key-takeaways' },
       { label: '什么是 Model Context Protocol（MCP）？', anchor: '#what-is-mcp' },
+      { label: 'MCP服务器可以提供什么？', anchor: '#mcp-building-blocks' },
       { label: '什么是传统 API？', anchor: '#what-is-a-traditional-api' },
+      { label: 'MCP服务器是一个API端点吗？', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'MCP 与 API 之间是什么关系？', anchor: '#how-they-relate' },
+      { label: '同一个任务，用API和用MCP有什么不同？', anchor: '#same-task-two-ways' },
       { label: '什么时候直接集成 API 更简单？', anchor: '#when-direct-api-is-simpler' },
       { label: '什么时候值得使用 MCP 这层额外抽象？', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP 与 API：权衡对比', anchor: '#tradeoff-comparison' },
@@ -1112,6 +1418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见错误', anchor: '#common-mistakes' },
       { label: '延伸阅读', anchor: '#related-reading' },
       { label: '常见问题', anchor: '#faq' },
+      { label: '资料来源', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -1141,8 +1448,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '什么是 Model Context Protocol（MCP）？',
         content: [
           '**MCP 是一种开放的、标准化的客户端-服务器协议，让 AI 应用能够以一致的方式发现、连接并调用外部工具、数据源和资源。** AI 应用不再需要将与某个特定工具的通信方式硬编码进代码，而是由 MCP 服务器通过标准接口暴露其能力，任何兼容 MCP 的 AI 客户端都可以连接到该服务器，列出其提供的功能并进行调用——客户端内部无需嵌入针对该工具的专属集成代码。',
-          '这种架构分为两端。**MCP 服务器**封装一个工具、数据源或系统（文件系统、搜索索引、内部数据库、某个业务软件），并通过结构化的标准化模式（schema）暴露其能力——这样客户端就能以编程方式发现有哪些操作可用，以及每个操作期望什么输入。**MCP 客户端**——通常内嵌在 AI 应用或智能体中——连接到一个或多个服务器，请求可用工具列表，并代表 AI 模型往返传递工具调用。',
+          '这种架构分为两端。**MCP 服务器**封装一个工具、数据源或系统（文件系统、搜索索引、内部数据库、某个业务软件），并通过结构化的标准化模式（schema）暴露其能力——这样客户端就能以编程方式发现有哪些操作可用，以及每个操作期望什么输入。**MCP 客户端**——通常内嵌在 AI 应用或智能体中——与一个服务器保持专用连接（主机为每个使用的服务器创建一个客户端），请求可用工具列表，并代表 AI 模型往返传递工具调用。',
           '核心设计目标是解耦：构建 MCP 服务器的人或团队不需要知道最终会有哪个 AI 应用使用它，AI 应用也不需要为可能连接的每个工具编写定制代码。正是这种解耦，使得单一的服务器实现可以被许多不同的 AI 客户端复用。',
+          'MCP由Anthropic推出，后来捐赠给了Linux基金会旗下的定向基金[Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)。因此它是任何厂商或项目都可以实现的开放标准。',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'MCP服务器可以提供什么？',
+        content:
+          '**MCP服务器可以提供三类内容：工具（模型可执行的函数）、资源（供用户或模型使用的上下文和数据）以及提示词（预设的消息和流程）。** 传统的API说明只列出操作；MCP还规定了在操作之外发布数据和可复用提示词的统一方式。',
+        items: [
+          '**主机：** 你所使用的AI应用，例如聊天应用或编程助手。',
+          '**客户端：** 主机内部通过MCP与服务器通信的连接器。',
+          '**服务器：** 提供工具、资源和提示词的程序或服务。',
+          '**Elicitation：** 协议还允许服务器通过客户端向用户索取补充信息。',
+          '**消息格式：** 无论使用哪种传输方式，MCP消息都采用JSON-RPC编码。',
         ],
       },
       whatIsApi: {
@@ -1154,6 +1475,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '这种方式运行良好，但这类集成通常是为某一个特定应用对接某一个特定工具而编写的。如果另一个无关的 AI 应用也想使用同一个底层工具，其开发者通常需要从头编写自己的集成代码，因为函数调用模式和周边的胶水代码都嵌入在那个特定应用内部，而不是以可复用、独立的形式存在。',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'MCP服务器是一个API端点吗？',
+        content:
+          '**远程MCP服务器通过单一的HTTP端点访问，所以从技术上说它就是API，只是接口约定由协议规定，而不是由各家提供方自行规定。** 本地MCP服务器则完全不需要网络端点。规范定义了两种标准传输方式：',
+        items: [
+          '**stdio：** 客户端将服务器作为子进程启动，通过标准输入和输出交换消息。这是同一台机器上的服务器常用的方式。',
+          '**Streamable HTTP：** 每条消息都是发往一个MCP端点的HTTP POST请求，响应以JSON对象或该请求专属的数据流返回。',
+          '**发现与调用：** 客户端可以查询服务器支持的版本和能力（`server/discover`）、列出工具（`tools/list`）并调用工具（`tools/call`）。',
+          '**无状态请求：** 每个请求自带协议版本和客户端能力。早期版本使用初始化握手和会话，因此请确认你的客户端和服务器支持哪个版本，详见[MCP规范有哪些变化](/zh/power-local-llm/mcp-spec-changes-local-ai)。',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'MCP 与 API 之间是什么关系？',
@@ -1161,7 +1494,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP 是构建在 API／函数调用层之上的标准化层，而不是与之竞争的替代品。** MCP 服务器仍然需要调用底层 API 才能真正完成工作；MCP 只是标准化了 AI 客户端发现并请求该能力的方式，使同一个服务器实现能够服务任意数量的不同 AI 客户端，而无需每个客户端都各自定制集成。',
           '在类似 MCP 的协议级标准化出现之前，把 AI 助手接入一个新的外部工具通常意味着要为该特定助手编写专属的集成代码：自己的函数调用模式、自己的请求/响应处理、自己的身份验证胶水代码。再加入第二个 AI 助手，就意味着要重复大部分这些工作，尽管底层工具本身从未改变。',
           '一个有用的类比是打印机驱动标准。在共享标准出现之前，每个应用都需要自己的代码才能与每个打印机型号通信。有了通用协议之后，一个驱动就能服务许多应用，一个应用也能对接许多打印机，双方都无需为对方编写定制代码。MCP 对 AI 应用与外部工具追求的正是同样的目标——一个服务器实现服务众多 AI 客户端，一个 AI 客户端对接众多工具服务器。',
-          '在实践中，这意味着 MCP 和函数调用并非非此即彼。MCP 服务器通常使用与直接函数调用相同的结构化、基于模式的方式来实现其工具调用行为——MCP 增加的是发现层，以及围绕它的标准化客户端-服务器传输方式。关于单个 AI 应用如何直接针对某个 API 定义并调用函数的具体机制，请参阅[OpenAI 兼容 API 与函数调用指南](/zh/local-llms/local-llm-openai-compatible-api)。',
+          '实际上，MCP和函数调用并不是二选一。MCP服务器用名称、描述和输入结构来描述每个工具；主机应用通常通过函数调用把这些定义交给模型，再把产生的调用发给服务器。MCP在这一步之外补充了发现层和标准化的传输方式。单个AI应用如何直接面向API定义并调用函数，请参阅[OpenAI兼容API与函数调用指南](/zh/local-llms/local-llm-openai-compatible-api)。',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: '同一个任务，用API和用MCP有什么不同？',
+        content:
+          '**两种方式发给业务系统的请求是一样的；区别在于由谁编写连接代码，以及模型如何得知这个工具的存在。** 示例：让助手查询订单状态。',
+        items: [
+          '**直接调用API，第1步：** 你阅读订单系统的API文档，在自己的应用里定义函数结构。',
+          '**直接调用API，第2步：** 你的代码执行请求、处理认证和错误，并把结果返回给模型。第二个应用需要重复这些工作。',
+          '**MCP，第1步：** 有人把订单API在MCP服务器中一次性封装为工具，包含名称、描述和输入结构。',
+          '**MCP，第2步：** 主机列出服务器的工具，把定义交给模型，由模型选择其中一个。',
+          '**MCP，第3步：** 主机应在发送调用前征得用户同意，服务器执行同样的API请求并返回结果。',
         ],
       },
       whenDirectApiSimpler: {
@@ -1185,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**多个 AI 客户端需要同一个工具：** 如果两个或更多不同的 AI 应用（例如一个聊天助手和一个独立的编码智能体）都需要调用同一个底层系统，一个 MCP 服务器就可以同时服务两者，而不必构建和维护两套独立的集成。',
           '**构建通用本地 AI 智能体：** 一个旨在与许多不同工具（文件访问、搜索、日历、内部系统）协作的智能体，能从 MCP 的标准发现机制中受益——添加新工具只需让智能体指向一个新的 MCP 服务器，而不必为每个工具编写专属处理逻辑。',
-          '**可发现性很重要：** MCP 允许客户端在连接时查询服务器暴露了哪些能力，而不是提前把这些能力硬编码进客户端——当可用工具集合随时间变化或增长时，这一点很有用。',
+          '**可发现性很重要：** MCP让客户端能够在运行时查询服务器提供哪些能力，而不必事先把它们写死在客户端里——当可用工具不断变化或增加时尤其有用。',
           '**希望将工具构建与 AI 应用构建解耦：** MCP 让一个团队可以构建和维护一个工具服务器，而无需与每个可能使用它的 AI 客户端团队紧密协调。',
           '**面向未来 AI 客户端的可复用性：** 即使今天只有一个 AI 客户端使用某个工具，提前将其标准化为 MCP 服务器，也能在未来第二个客户端需要同样能力时，避免重新开发。',
         ],
@@ -1199,11 +1545,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 因素: '搭建复杂度', '直接 API 集成': '更低／更快构建', 'MCP 服务器': '更高——需要构建并运行独立服务器' },
           { 因素: '可复用性', '直接 API 集成': '绑定单一应用/客户端', 'MCP 服务器': '可被众多 AI 客户端复用' },
-          { 因素: '可发现性', '直接 API 集成': '硬编码在客户端中', 'MCP 服务器': '客户端在连接时发现工具' },
+          { 因素: '可发现性', '直接 API 集成': '硬编码在客户端中', 'MCP 服务器': '客户端在运行时发现工具' },
           { 因素: '运行中的进程', '直接 API 集成': '除应用本身外无需额外进程', 'MCP 服务器': '需要一个运行中的服务器进程' },
           { 因素: '延迟', '直接 API 集成': '少一跳，通常更快', 'MCP 服务器': '多一跳协议开销，通常较小' },
           { 因素: '工具成熟度', '直接 API 集成': '成熟，文档丰富', 'MCP 服务器': '较新，标准化仍在演进' },
           { 因素: '最适合场景', '直接 API 集成': '一个应用、一个客户端、范围狭窄', 'MCP 服务器': '多个客户端/智能体、多种工具' },
+          { '因素': '接口由谁定义', '直接 API 集成': '各提供方', 'MCP 服务器': 'MCP规范' },
+          { '因素': '消息格式', '直接 API 集成': 'REST、GraphQL、gRPC等', 'MCP 服务器': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -1212,6 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**许多本地 AI 工具已经开始加入 MCP 客户端或服务器支持，使本地运行的模型能够通过相同的标准化协议连接外部工具——但支持程度因工具和配置而异，因此在依赖之前应检查具体工具。** 本地 AI 生态系统中对 MCP 的支持既不普遍也不统一：有些工具提供 MCP 客户端支持（让本地 AI 助手能连接到外部 MCP 服务器），有些提供 MCP 服务器支持（把本地工具自身的能力暴露给其他 MCP 客户端），还有些两者都支持或都不支持。',
           '由于这一格局会随各个项目添加或扩展支持而变化，可靠的做法是查阅具体本地 AI 工具自身的文档或发布说明以了解其当前的 MCP 支持情况，而不要想当然地认为某个功能已经存在。关于将本地 AI 智能体连接到 MCP 服务器的具体搭建步骤，请参阅[配合 MCP 使用的本地 AI 智能体](/zh/power-local-llm/local-ai-agents-with-mcp)，其中介绍了具体的服务器配置步骤。',
+          '一个有官方文档的例子：[LM Studio称自己是MCP主机](https://lmstudio.ai/docs/app/mcp)，支持本地和远程MCP服务器。其文档提醒，切勿安装来源不可信的MCP服务器，因为有些服务器可以运行代码、访问本地文件并使用网络连接。',
         ],
       },
       securityConsiderations: {
@@ -1223,6 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '只授予工具实际需要的具体权限（在不需要写入权限的情况下使用只读访问，使用范围受限的 API 密钥而不是权限宽泛的密钥）。',
           '像对待任何其他可通过网络访问的服务一样对待 MCP 服务器：审查它能做什么、谁能访问它、它持有哪些凭据。',
           '记录 AI 客户端连接了哪些工具和服务器——一个连接了众多工具的智能体，相应地也拥有更大的可执行操作范围。',
+          'MCP规范要求主机在调用任何工具之前取得用户的明确同意；除非来自可信服务器，否则工具描述应视为不可信。协议本身无法强制执行这一点，请确认你的客户端是如何实现的。',
           '这些是通用性指导原则，并非针对特定实现的安全审计——请审阅你实际部署的具体工具和服务器的文档与配置。',
         ],
       },
@@ -1244,6 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[OpenAI 兼容 API 与函数调用指南](/zh/local-llms/local-llm-openai-compatible-api) — MCP 通常建立于其上的 `tools=[]` 函数调用层的实操细节。',
           '[配合 MCP 使用的本地 AI 智能体](/zh/power-local-llm/local-ai-agents-with-mcp) — 为本地 AI 智能体搭建 MCP 服务器的实操指南。',
+          '[MCP规范有哪些变化](/zh/power-local-llm/mcp-spec-changes-local-ai) — 无状态请求、弃用功能以及对本地AI环境的影响。',
         ],
       },
       faq: {
@@ -1282,6 +1633,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'MCP 服务器需要作为独立进程持续运行吗？',
             a: '通常需要——MCP 服务器通常是一个独立进程，需要启动并保持运行（或按需启动），以便 AI 客户端能够连接到它。相比在你自己的应用内部直接调用 API，这是 MCP 搭建所增加的主要额外基础设施之一。',
           },
+          {
+            q: 'MCP和REST API有什么区别？',
+            a: 'REST API是某个提供方自定义的一组HTTP端点，由你的代码直接调用。MCP是一个通用协议，AI应用通过它发现并调用工具；MCP服务器背后常常仍要调用REST API来完成实际工作。',
+          },
+          {
+            q: 'MCP服务器算API吗？',
+            a: '广义上算：它接收请求并返回响应。区别在于，消息格式以及发现和调用工具的方法由MCP规范规定。远程服务器使用HTTP端点；本地服务器可以通过标准输入和输出通信，不需要任何网络端点。',
+          },
+          {
+            q: 'MCP比直接调用API更慢或更贵吗？',
+            a: '可能会。MCP多了一步协议处理，而且主机要把工具名称、描述和输入结构交给模型，这会占用上下文和token。连接的工具越多，影响越大。由你自己的代码发起的固定调用则完全不需要模型做决定。',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '资料来源',
+        items: [
+          '[Model Context Protocol规范](https://modelcontextprotocol.io/specification) — 角色、服务器功能和安全原则。',
+          '[架构概览](https://modelcontextprotocol.io/docs/learn/architecture) — 主机、客户端、服务器、传输方式与无状态请求。',
+          '[Anthropic：将MCP捐赠给Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[LM Studio文档：MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -1294,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/local-llms/mcp-vs-api-explained',
       inLanguage: 'zh',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1320,20 +1693,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-es.webp',
     title: 'MCP vs. API explicado: cómo se relaciona el Model Context Protocol con las API tradicionales',
-    seoTitle: 'MCP vs. API explicado: protocolo vs. endpoint',
+    seoTitle: 'MCP vs API: diferencia entre MCP y API explicada',
     intro:
       'El Model Context Protocol (MCP) y una API tradicional responden a dos preguntas distintas: MCP estandariza *cómo* una aplicación de IA descubre y llama a herramientas externas, mientras que una API es el endpoint de servicio real que hace el trabajo. Esta guía explica qué es cada uno, cómo MCP se construye sobre el mismo mecanismo de function calling que ya exponen muchas API de chat completion, y — la decisión que realmente importa — cuándo una integración de API directa es más simple que ejecutar un servidor MCP, y cuándo esa capa adicional vale la pena.',
     metaDescription:
-      'MCP estandariza cómo las apps de IA descubren y llaman herramientas; una API es el endpoint que hace el trabajo. Comparamos esfuerzo, reutilización y cuándo usar cada uno.',
+      '¿Cuál es la diferencia entre MCP y API? MCP estandariza cómo las apps de IA descubren y llaman herramientas; la API hace el trabajo. Endpoint y usos.',
     twitterDescription:
       'MCP no reemplaza a las API — es una capa estándar sobre ellas. Qué cambia realmente, y cuándo una integración de API directa sigue siendo la opción más simple.',
     audience: 'Desarrolladores que construyen agentes o asistentes de IA locales y deben elegir entre una integración de API directa y un servidor MCP',
-    readTime: '11 min de lectura',
+    readTime: '14 min de lectura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol vs API tradicional',
     targetKeywords: [
@@ -1342,6 +1715,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'protocolo MCP explicado',
       'model context protocol vs function calling',
       'cuándo usar un servidor MCP',
+      'diferencia entre MCP y API',
+      'diferencia entre API y MCP',
+      'API vs MCP',
+      'MCP endpoint',
     ],
     leadAnswerBlock:
       '**MCP (Model Context Protocol) es un protocolo cliente-servidor estandarizado para conectar aplicaciones de IA con herramientas y fuentes de datos externas; una API tradicional es el servicio o endpoint subyacente que realmente realiza el trabajo.** MCP no reemplaza a las API — estandariza cómo un cliente de IA las descubre y las llama, típicamente construyéndose sobre el mismo mecanismo de function calling que ya exponen muchas API de chat completion.',
@@ -1357,14 +1734,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Una sola implementación de servidor MCP puede ser reutilizada por muchos clientes de IA; una integración de API a medida suele tener que reconstruirse por cliente',
           'Una única aplicación de IA que habla con una sola herramienta fija rara vez necesita MCP — una llamada API directa es más simple y fácil de mantener',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Puntos clave', anchor: '#key-takeaways' },
       { label: '¿Qué es el Model Context Protocol (MCP)?', anchor: '#what-is-mcp' },
+      { label: '¿Qué puede ofrecer un servidor MCP?', anchor: '#mcp-building-blocks' },
       { label: '¿Qué es una API tradicional?', anchor: '#what-is-a-traditional-api' },
+      { label: '¿Es un servidor MCP un endpoint de API?', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: '¿Cómo se relacionan MCP y las API?', anchor: '#how-they-relate' },
+      { label: '¿Cómo se ve la misma tarea con una API y con MCP?', anchor: '#same-task-two-ways' },
       { label: '¿Cuándo es más simple una integración de API directa?', anchor: '#when-direct-api-is-simpler' },
       { label: '¿Cuándo vale la pena la capa adicional de MCP?', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP vs. API: comparación de compromisos', anchor: '#tradeoff-comparison' },
@@ -1373,6 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Errores comunes', anchor: '#common-mistakes' },
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
       { label: 'Preguntas frecuentes', anchor: '#faq' },
+      { label: 'Fuentes', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -1402,8 +1783,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es el Model Context Protocol (MCP)?',
         content: [
           '**MCP es un protocolo cliente-servidor abierto y estandarizado que permite a una aplicación de IA descubrir, conectarse y llamar a herramientas, fuentes de datos y recursos externos de forma consistente.** En lugar de que una aplicación de IA codifique de forma fija cómo habla con una herramienta específica, un servidor MCP expone sus capacidades mediante una interfaz estándar, y cualquier cliente de IA compatible con MCP puede conectarse a ese servidor, listar lo que ofrece y llamarlo — sin código de integración específico de la herramienta incrustado en el cliente.',
-          'La arquitectura tiene dos lados. Un **servidor MCP** envuelve una herramienta, fuente de datos o sistema (un sistema de archivos, un índice de búsqueda, una base de datos interna, un software de negocio) y expone sus capacidades usando esquemas estructurados y estandarizados — de modo que un cliente pueda descubrir programáticamente qué acciones están disponibles y qué entradas espera cada una. Un **cliente MCP** — normalmente incrustado dentro de una aplicación o agente de IA — se conecta a uno o más servidores, solicita la lista de herramientas disponibles y transmite las llamadas a herramientas en nombre del modelo de IA.',
+          'La arquitectura tiene dos lados. Un **servidor MCP** envuelve una herramienta, fuente de datos o sistema (un sistema de archivos, un índice de búsqueda, una base de datos interna, un software de negocio) y expone sus capacidades usando esquemas estructurados y estandarizados — de modo que un cliente pueda descubrir programáticamente qué acciones están disponibles y qué entradas espera cada una. Un **cliente MCP** — normalmente incrustado dentro de una aplicación o agente de IA — mantiene una conexión dedicada con un solo servidor (el host crea un cliente por cada servidor que usa), solicita la lista de herramientas disponibles y transmite las llamadas a herramientas en nombre del modelo de IA.',
           'El objetivo de diseño central es el desacoplamiento: quien construye el servidor MCP no necesita saber qué aplicación de IA lo usará finalmente, y la aplicación de IA no necesita código a medida para cada herramienta a la que pueda conectarse. Ese desacoplamiento es lo que hace que una sola implementación de servidor sea reutilizable en muchos clientes de IA diferentes.',
+          'Anthropic presentó MCP y más tarde lo donó a la [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), un fondo dirigido bajo la Linux Foundation. Por tanto, el protocolo es un estándar abierto que cualquier proveedor o proyecto puede implementar.',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: '¿Qué puede ofrecer un servidor MCP?',
+        content:
+          '**Un servidor MCP puede ofrecer tres cosas: herramientas (funciones que el modelo puede ejecutar), recursos (contexto y datos para el usuario o el modelo) y prompts (mensajes y flujos predefinidos).** La descripción de una API convencional enumera operaciones; MCP define además una forma común de publicar junto a ellas datos y prompts reutilizables.',
+        items: [
+          '**Host:** la aplicación de IA en la que trabajas, por ejemplo una app de chat o un asistente de código.',
+          '**Cliente:** el conector dentro del host que habla MCP con un servidor.',
+          '**Servidor:** el programa o servicio que proporciona herramientas, recursos y prompts.',
+          '**Elicitation:** el protocolo también permite que un servidor pida información adicional al usuario a través del cliente.',
+          '**Formato de los mensajes:** los mensajes MCP se codifican con JSON-RPC en todos los transportes.',
         ],
       },
       whatIsApi: {
@@ -1415,6 +1810,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Esto funciona bien, pero la integración normalmente se escribe para una aplicación específica que habla con una herramienta específica. Si una segunda aplicación de IA, no relacionada, quiere usar la misma herramienta subyacente, sus desarrolladores generalmente tienen que escribir su propio código de integración desde cero, porque el esquema de function calling y el código de pegamento que lo rodea viven dentro de esa aplicación específica, no en una forma reutilizable e independiente.',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: '¿Es un servidor MCP un endpoint de API?',
+        content:
+          '**Un servidor MCP remoto se alcanza a través de un único endpoint HTTP, así que técnicamente es una API, pero con un contrato definido por el protocolo y no por cada proveedor.** Un servidor MCP local no necesita ningún endpoint de red. La especificación define dos transportes estándar:',
+        items: [
+          '**stdio:** el cliente inicia el servidor como subproceso e intercambia mensajes por la entrada y salida estándar. Es el patrón habitual para un servidor en el mismo equipo.',
+          '**Streamable HTTP:** cada mensaje es un HTTP POST a un endpoint MCP, y la respuesta llega como objeto JSON o como flujo de esa solicitud.',
+          '**Descubrimiento y llamadas:** un cliente puede pedir a un servidor sus versiones y capacidades (`server/discover`), listar sus herramientas (`tools/list`) y llamar a una (`tools/call`).',
+          '**Solicitudes sin estado:** cada solicitud lleva su versión de protocolo y las capacidades del cliente. Las revisiones anteriores usaban una fase de inicialización y sesiones, así que comprueba qué revisión admiten tu cliente y tu servidor; consulta [qué cambió en la especificación MCP](/es/power-local-llm/mcp-spec-changes-local-ai).',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: '¿Cómo se relacionan MCP y las API entre sí?',
@@ -1422,7 +1829,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP es una capa de estandarización sobre la capa de API/function calling — no un reemplazo competidor.** Un servidor MCP igualmente tiene que llamar a la API subyacente para hacer realmente el trabajo; MCP simplemente estandariza cómo un cliente de IA descubre que esa capacidad existe y cómo la solicita, de modo que la misma implementación de servidor pueda servir a cualquier número de clientes de IA diferentes sin que cada uno necesite su propia integración a medida.',
           'Antes de que existiera una estandarización a nivel de protocolo como MCP, conectar un asistente de IA a una nueva herramienta externa normalmente significaba escribir código de integración específico para ese asistente: su propio esquema de function calling, su propio manejo de solicitud/respuesta, su propio pegamento de autenticación. Añadir un segundo asistente de IA significaba repetir la mayor parte de ese trabajo, aunque la herramienta subyacente nunca cambiara.',
           'Una analogía útil: piensa en un estándar de controladores de impresora. Antes de que existiera un estándar compartido, cada aplicación necesitaba su propio código para hablar con cada modelo de impresora. Una vez que existió un protocolo común, un controlador podía servir a muchas aplicaciones, y una aplicación podía funcionar con muchas impresoras, sin que ninguna de las partes escribiera código a medida para la otra. MCP busca hacer lo mismo para las aplicaciones de IA y las herramientas externas — una implementación de servidor sirviendo a muchos clientes de IA, y un cliente de IA trabajando con muchos servidores de herramientas.',
-          'En la práctica, esto significa que MCP y function calling no son una disyuntiva. Un servidor MCP normalmente implementa su comportamiento de llamada a herramientas usando el mismo enfoque estructurado y basado en esquemas que ya usa el function calling directo — MCP añade la capa de descubrimiento y el transporte cliente-servidor estandarizado alrededor. Para conocer la mecánica de cómo una sola aplicación de IA define y llama directamente a una función contra una API, consulta [la guía de la API compatible con OpenAI y function calling](/es/local-llms/local-llm-openai-compatible-api).',
+          'En la práctica, MCP y el function calling no son excluyentes. El servidor MCP describe cada herramienta con un nombre, una descripción y un esquema de entrada; la aplicación host pasa esas definiciones al modelo, normalmente mediante function calling, y envía al servidor la llamada resultante. MCP añade alrededor de ese paso la capa de descubrimiento y el transporte estándar. Para ver cómo una sola aplicación de IA define y llama una función directamente contra una API, consulta [la guía de la API compatible con OpenAI y function calling](/es/local-llms/local-llm-openai-compatible-api).',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: '¿Cómo se ve la misma tarea con una API y con MCP?',
+        content:
+          '**La solicitud al sistema de negocio es la misma en ambos casos; cambia quién escribe el código de conexión y cómo se entera el modelo de que la herramienta existe.** Ejemplo: un asistente debe consultar el estado de un pedido.',
+        items: [
+          '**API directa, paso 1:** lees la documentación de la API del sistema de pedidos y defines un esquema de función dentro de tu aplicación.',
+          '**API directa, paso 2:** tu código ejecuta la solicitud, gestiona autenticación y errores y devuelve el resultado al modelo. Una segunda aplicación repite este trabajo.',
+          '**MCP, paso 1:** alguien envuelve una sola vez la API de pedidos como herramienta en un servidor MCP, con nombre, descripción y esquema de entrada.',
+          '**MCP, paso 2:** el host lista las herramientas del servidor y pasa sus definiciones al modelo, que elige una.',
+          '**MCP, paso 3:** el host debe obtener el consentimiento del usuario antes de enviar la llamada; el servidor ejecuta la misma solicitud a la API y devuelve el resultado.',
         ],
       },
       whenDirectApiSimpler: {
@@ -1446,7 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Varios clientes de IA necesitan la misma herramienta:** si dos o más aplicaciones de IA diferentes (por ejemplo, un asistente de chat y un agente de codificación separado) necesitan llamar al mismo sistema subyacente, un solo servidor MCP puede servir a ambas, en lugar de escribir y mantener dos integraciones separadas.',
           '**Construir un agente de IA local de propósito general:** un agente pensado para trabajar con muchas herramientas diferentes — acceso a archivos, búsqueda, un calendario, un sistema interno — se beneficia del mecanismo de descubrimiento estándar de MCP, de modo que se pueden añadir nuevas herramientas apuntando al agente hacia un nuevo servidor MCP en lugar de escribir manejo a medida para cada una.',
-          '**La capacidad de descubrimiento importa:** MCP permite que un cliente consulte a un servidor qué capacidades expone en el momento de la conexión, en lugar de que esas capacidades estén codificadas de antemano en el cliente — útil cuando el conjunto de herramientas disponibles cambia o crece con el tiempo.',
+          '**La capacidad de descubrimiento importa:** MCP permite que un cliente consulte en tiempo de ejecución qué capacidades ofrece un servidor, en lugar de fijarlas de antemano en el cliente — útil cuando el conjunto de herramientas disponibles cambia o crece.',
           '**Quieres desacoplar la construcción de herramientas de la construcción de aplicaciones de IA:** MCP permite que un equipo construya y mantenga un servidor de herramientas sin necesitar coordinarse estrechamente con cada equipo que construya un cliente de IA que pueda usarlo.',
           '**Reutilización para futuros clientes de IA:** incluso si hoy solo un cliente de IA usa una herramienta, estandarizarla como servidor MCP desde el principio evita una reescritura posterior si un segundo cliente necesita la misma capacidad.',
         ],
@@ -1460,11 +1880,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Factor: 'Complejidad de configuración', 'Integración de API directa': 'Menor / más rápida de construir', 'Servidor MCP': 'Mayor — servidor separado a construir y ejecutar' },
           { Factor: 'Reutilización', 'Integración de API directa': 'Atada a una app/cliente', 'Servidor MCP': 'Reutilizable en muchos clientes de IA' },
-          { Factor: 'Capacidad de descubrimiento', 'Integración de API directa': 'Codificada de antemano en el cliente', 'Servidor MCP': 'Los clientes descubren herramientas al conectarse' },
+          { Factor: 'Capacidad de descubrimiento', 'Integración de API directa': 'Codificada de antemano en el cliente', 'Servidor MCP': 'Se descubren en ejecución' },
           { Factor: 'Proceso en ejecución', 'Integración de API directa': 'No se necesita más allá de tu app', 'Servidor MCP': 'Requiere un proceso de servidor en ejecución' },
           { Factor: 'Latencia', 'Integración de API directa': 'Un salto menos, normalmente más rápida', 'Servidor MCP': 'Salto de protocolo extra, sobrecarga normalmente pequeña' },
           { Factor: 'Madurez de las herramientas', 'Integración de API directa': 'Madura, ampliamente documentada', 'Servidor MCP': 'Más nueva, estandarización aún en evolución' },
           { Factor: 'Mejor encaje', 'Integración de API directa': 'Una app, un cliente, alcance acotado', 'Servidor MCP': 'Varios clientes/agentes, muchas herramientas' },
+          { 'Factor': 'Quién define la interfaz', 'Integración de API directa': 'Cada proveedor', 'Servidor MCP': 'La especificación MCP' },
+          { 'Factor': 'Formato de mensajes', 'Integración de API directa': 'REST, GraphQL, gRPC u otro', 'Servidor MCP': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -1473,6 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Muchas herramientas de IA local han empezado a añadir soporte de cliente o servidor MCP, de modo que un modelo ejecutado localmente puede conectarse a herramientas externas usando el mismo protocolo estandarizado — pero el soporte varía según la herramienta y la configuración, así que conviene verificar la herramienta concreta antes de confiar en ello.** El soporte de MCP en el ecosistema de IA local no es universal ni uniforme: algunas herramientas incluyen soporte de cliente MCP (permitiendo que un asistente de IA local se conecte a servidores MCP), otras incluyen soporte de servidor MCP (exponiendo las capacidades de la propia herramienta local a otros clientes MCP), y otras incluyen ambos o ninguno.',
           'Como este panorama cambia a medida que cada proyecto añade o amplía soporte, el enfoque fiable es revisar la documentación o las notas de la versión de la herramienta de IA local concreta para conocer su soporte actual de MCP, en lugar de asumir que una función determinada está presente. Para una configuración práctica de un agente de IA local conectado a servidores MCP, consulta [agentes de IA locales con MCP](/es/power-local-llm/local-ai-agents-with-mcp), que cubre pasos concretos de configuración del servidor.',
+          'Un ejemplo documentado: [LM Studio se describe como host MCP](https://lmstudio.ai/docs/app/mcp) compatible con servidores MCP locales y remotos. Su documentación aconseja no instalar nunca servidores MCP de fuentes no fiables, porque algunos pueden ejecutar código, acceder a archivos locales y usar la conexión de red.',
         ],
       },
       securityConsiderations: {
@@ -1484,6 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Otorga solo los permisos específicos que una herramienta realmente necesita (acceso de solo lectura donde no se requiera acceso de escritura, claves API con alcance limitado en lugar de amplias).',
           'Trata a un servidor MCP igual que a cualquier otro servicio accesible por red: revisa qué puede hacer, quién puede alcanzarlo y qué credenciales posee.',
           'Mantén un registro de a qué herramientas y servidores está conectado un cliente de IA, ya que un agente con muchas herramientas conectadas tiene un conjunto correspondientemente mayor de acciones que podría realizar.',
+          'La especificación MCP indica que los hosts deben obtener el consentimiento explícito del usuario antes de invocar cualquier herramienta, y que las descripciones de herramientas deben considerarse no fiables salvo que provengan de un servidor de confianza. El protocolo no puede imponerlo por sí mismo, así que comprueba cómo lo aplica tu cliente.',
           'Esto es orientación general, no una auditoría de seguridad de ninguna implementación específica — revisa la documentación y la configuración de las herramientas y servidores concretos que despliegues.',
         ],
       },
@@ -1505,6 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[La guía de la API compatible con OpenAI y function calling](/es/local-llms/local-llm-openai-compatible-api) — la mecánica práctica de la capa de function calling `tools=[]` sobre la que normalmente se construye MCP.',
           '[Agentes de IA locales con MCP](/es/power-local-llm/local-ai-agents-with-mcp) — un recorrido práctico para configurar un servidor MCP para un agente de IA local.',
+          '[Qué cambió en la especificación MCP](/es/power-local-llm/mcp-spec-changes-local-ai) — solicitudes sin estado, funciones obsoletas y su efecto en la IA local.',
         ],
       },
       faq: {
@@ -1543,6 +1968,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Un servidor MCP necesita seguir ejecutándose como un proceso separado?',
             a: 'Normalmente sí — un servidor MCP suele ser un proceso separado que necesita iniciarse y mantenerse en ejecución (o lanzarse bajo demanda) para que los clientes de IA puedan conectarse a él. Esta es una de las principales piezas de infraestructura adicional que añade una configuración de MCP en comparación con una llamada API directa hecha desde dentro de tu propia aplicación.',
           },
+          {
+            q: '¿Cuál es la diferencia entre MCP y una API REST?',
+            a: 'Una API REST es un conjunto de endpoints HTTP propio de un proveedor que tu código llama directamente. MCP es un protocolo común con el que una aplicación de IA descubre herramientas y las llama; el servidor MCP suele llamar a una API REST para hacer el trabajo.',
+          },
+          {
+            q: '¿Un servidor MCP es una API?',
+            a: 'En sentido general, sí: recibe solicitudes y devuelve respuestas. La diferencia es que el formato de los mensajes y los métodos para descubrir y llamar herramientas los define la especificación MCP. Un servidor remoto usa un endpoint HTTP; uno local puede comunicarse por entrada y salida estándar sin ningún endpoint de red.',
+          },
+          {
+            q: '¿Resulta MCP más lento o costoso que llamar directamente a la API?',
+            a: 'Puede serlo. MCP añade un paso de protocolo, y el host pasa al modelo los nombres, descripciones y esquemas de entrada de las herramientas, lo que ocupa contexto y tokens. El efecto crece con el número de herramientas conectadas. Una llamada fija hecha por tu propio código no necesita ninguna decisión del modelo.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[Especificación del Model Context Protocol](https://modelcontextprotocol.io/specification) — roles, funciones de servidor y principios de seguridad.',
+          '[Visión general de la arquitectura](https://modelcontextprotocol.io/docs/learn/architecture) — hosts, clientes, servidores, transportes y solicitudes sin estado.',
+          '[Anthropic: donación de MCP a la Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[Documentación de LM Studio: MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -1555,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/local-llms/mcp-vs-api-explained',
       inLanguage: 'es',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1581,20 +2028,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-pt.webp',
     title: 'MCP vs. API explicado: como o Model Context Protocol se relaciona com as APIs tradicionais',
-    seoTitle: 'MCP vs. API explicado: protocolo vs. endpoint',
+    seoTitle: 'MCP vs API: qual é a diferença entre MCP e uma API?',
     intro:
       'O Model Context Protocol (MCP) e uma API tradicional respondem a duas perguntas diferentes: o MCP padroniza *como* uma aplicação de IA descobre e chama ferramentas externas, enquanto uma API é o endpoint de serviço real que faz o trabalho. Este guia explica o que cada um é, como o MCP se apoia no mesmo mecanismo de function calling que muitas APIs de chat completion já expõem e — a decisão que realmente importa — quando uma integração direta com a API é mais simples do que rodar um servidor MCP, e quando essa camada extra compensa.',
     metaDescription:
-      'O MCP padroniza como apps de IA descobrem e chamam ferramentas; uma API é o endpoint que faz o trabalho. Comparamos esforço, reutilização e quando usar cada um.',
+      'Qual é a diferença entre MCP e API? O MCP padroniza como apps de IA descobrem e chamam ferramentas; a API faz o trabalho. Endpoint, esforço e quando usar.',
     twitterDescription:
       'O MCP não substitui APIs — é uma camada padrão sobre elas. O que realmente muda, e quando uma integração direta com a API ainda é a opção mais simples.',
     audience: 'Desenvolvedores que constroem agentes ou assistentes de IA locais e precisam escolher entre uma integração direta com a API e um servidor MCP',
-    readTime: '11 min de leitura',
+    readTime: '14 min de leitura',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol vs API tradicional',
     targetKeywords: [
@@ -1603,6 +2050,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'protocolo MCP explicado',
       'model context protocol vs function calling',
       'quando usar um servidor MCP',
+      'diferença entre MCP e API',
+      'diferença MCP e API',
+      'o que é MCP',
+      'protocolo MCP',
     ],
     leadAnswerBlock:
       '**O MCP (Model Context Protocol) é um protocolo cliente-servidor padronizado para conectar aplicações de IA a ferramentas e fontes de dados externas; uma API tradicional é o serviço ou endpoint subjacente que realmente executa o trabalho.** O MCP não substitui as APIs — ele padroniza como um cliente de IA as descobre e as chama, geralmente se apoiando no mesmo mecanismo de function calling que muitas APIs de chat completion já expõem.',
@@ -1618,14 +2069,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Uma única implementação de servidor MCP pode ser reutilizada por vários clientes de IA; uma integração de API sob medida geralmente precisa ser reconstruída por cliente',
           'Uma única aplicação de IA que fala com uma ferramenta fixa raramente precisa de MCP — uma chamada de API direta é mais simples e fácil de manter',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Principais pontos', anchor: '#key-takeaways' },
       { label: 'O que é o Model Context Protocol (MCP)?', anchor: '#what-is-mcp' },
+      { label: 'O que um servidor MCP pode oferecer?', anchor: '#mcp-building-blocks' },
       { label: 'O que é uma API tradicional?', anchor: '#what-is-a-traditional-api' },
+      { label: 'Um servidor MCP é um endpoint de API?', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'Como MCP e APIs se relacionam?', anchor: '#how-they-relate' },
+      { label: 'Como fica a mesma tarefa com uma API e com MCP?', anchor: '#same-task-two-ways' },
       { label: 'Quando uma integração direta com a API é mais simples?', anchor: '#when-direct-api-is-simpler' },
       { label: 'Quando vale a pena a camada extra do MCP?', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP vs. API: comparação de trade-offs', anchor: '#tradeoff-comparison' },
@@ -1634,6 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Erros comuns', anchor: '#common-mistakes' },
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
       { label: 'Perguntas frequentes', anchor: '#faq' },
+      { label: 'Fontes', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -1663,8 +2118,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Model Context Protocol (MCP)?',
         content: [
           '**O MCP é um protocolo cliente-servidor aberto e padronizado que permite que uma aplicação de IA descubra, se conecte e chame ferramentas, fontes de dados e recursos externos de forma consistente.** Em vez de uma aplicação de IA codificar de forma fixa como fala com uma ferramenta específica, um servidor MCP expõe suas capacidades por meio de uma interface padrão, e qualquer cliente de IA compatível com MCP pode se conectar a esse servidor, listar o que ele oferece e chamá-lo — sem código de integração específico da ferramenta embutido no cliente.',
-          'A arquitetura tem dois lados. Um **servidor MCP** encapsula uma ferramenta, fonte de dados ou sistema (um sistema de arquivos, um índice de busca, um banco de dados interno, um software de negócio) e expõe suas capacidades usando esquemas estruturados e padronizados — de modo que um cliente consiga descobrir programaticamente quais ações estão disponíveis e quais entradas cada uma espera. Um **cliente MCP** — normalmente embutido dentro de uma aplicação ou agente de IA — se conecta a um ou mais servidores, solicita a lista de ferramentas disponíveis e transmite as chamadas de ferramentas em nome do modelo de IA.',
+          'A arquitetura tem dois lados. Um **servidor MCP** encapsula uma ferramenta, fonte de dados ou sistema (um sistema de arquivos, um índice de busca, um banco de dados interno, um software de negócio) e expõe suas capacidades usando esquemas estruturados e padronizados — de modo que um cliente consiga descobrir programaticamente quais ações estão disponíveis e quais entradas cada uma espera. Um **cliente MCP** — normalmente embutido dentro de uma aplicação ou agente de IA — mantém uma conexão dedicada com um único servidor (o host cria um cliente para cada servidor usado), solicita a lista de ferramentas disponíveis e transmite as chamadas de ferramentas em nome do modelo de IA.',
           'O objetivo central do design é o desacoplamento: quem constrói o servidor MCP não precisa saber qual aplicação de IA vai usá-lo no final, e a aplicação de IA não precisa de código sob medida para cada ferramenta à qual possa se conectar. Esse desacoplamento é o que torna uma única implementação de servidor reutilizável por muitos clientes de IA diferentes.',
+          'A Anthropic lançou o MCP e depois o doou à [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), um fundo dirigido sob a Linux Foundation. O protocolo é, portanto, um padrão aberto que qualquer fornecedor ou projeto pode implementar.',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'O que um servidor MCP pode oferecer?',
+        content:
+          '**Um servidor MCP pode oferecer três coisas: ferramentas (funções que o modelo pode executar), recursos (contexto e dados para o usuário ou o modelo) e prompts (mensagens e fluxos prontos).** A descrição de uma API convencional lista operações; o MCP define também uma forma comum de publicar, junto delas, dados e prompts reutilizáveis.',
+        items: [
+          '**Host:** o aplicativo de IA em que você trabalha, como um app de chat ou um assistente de código.',
+          '**Cliente:** o conector dentro do host que fala MCP com um servidor.',
+          '**Servidor:** o programa ou serviço que fornece ferramentas, recursos e prompts.',
+          '**Elicitation:** o protocolo também permite que um servidor peça informações adicionais ao usuário por meio do cliente.',
+          '**Formato das mensagens:** as mensagens MCP são codificadas em JSON-RPC em qualquer transporte.',
         ],
       },
       whatIsApi: {
@@ -1676,6 +2145,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Isso funciona bem, mas a integração normalmente é escrita para uma aplicação específica que fala com uma ferramenta específica. Se uma segunda aplicação de IA, não relacionada, quiser usar a mesma ferramenta subjacente, seus desenvolvedores geralmente têm que escrever seu próprio código de integração do zero, porque o esquema de function calling e o código de conexão ao redor vivem dentro dessa aplicação específica, não em uma forma reutilizável e independente.',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'Um servidor MCP é um endpoint de API?',
+        content:
+          '**Um servidor MCP remoto é acessado por um único endpoint HTTP, então tecnicamente é uma API, mas com um contrato definido pelo protocolo e não por cada fornecedor.** Um servidor MCP local não precisa de nenhum endpoint de rede. A especificação define dois transportes padrão:',
+        items: [
+          '**stdio:** o cliente inicia o servidor como subprocesso e troca mensagens pela entrada e saída padrão. É o padrão usual para um servidor na mesma máquina.',
+          '**Streamable HTTP:** cada mensagem é um HTTP POST para um endpoint MCP, e a resposta chega como objeto JSON ou como fluxo daquela requisição.',
+          '**Descoberta e chamadas:** um cliente pode pedir ao servidor suas versões e capacidades (`server/discover`), listar as ferramentas (`tools/list`) e chamar uma delas (`tools/call`).',
+          '**Requisições sem estado:** cada requisição leva sua versão de protocolo e as capacidades do cliente. Revisões anteriores usavam uma etapa de inicialização e sessões, então verifique qual revisão seu cliente e seu servidor suportam; veja [o que mudou na especificação MCP](/pt/power-local-llm/mcp-spec-changes-local-ai).',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'Como MCP e APIs se relacionam entre si?',
@@ -1683,7 +2164,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O MCP é uma camada de padronização sobre a camada de API/function calling — não um substituto concorrente.** Um servidor MCP ainda precisa chamar a API subjacente para realmente fazer o trabalho; o MCP apenas padroniza como um cliente de IA descobre que essa capacidade existe e como a solicita, de modo que a mesma implementação de servidor possa atender a qualquer número de clientes de IA diferentes sem que cada um precise de sua própria integração sob medida.',
           'Antes de existir uma padronização em nível de protocolo como o MCP, conectar um assistente de IA a uma nova ferramenta externa normalmente significava escrever código de integração específico para aquele assistente: seu próprio esquema de function calling, seu próprio tratamento de solicitação/resposta, sua própria conexão de autenticação. Adicionar um segundo assistente de IA significava repetir a maior parte desse trabalho, mesmo que a ferramenta subjacente nunca tivesse mudado.',
           'Uma analogia útil: pense em um padrão de drivers de impressora. Antes de existir um padrão compartilhado, cada aplicação precisava de seu próprio código para falar com cada modelo de impressora. Assim que existiu um protocolo comum, um driver podia atender muitas aplicações, e uma aplicação podia funcionar com muitas impressoras, sem que nenhum dos lados escrevesse código sob medida para o outro. O MCP busca fazer o mesmo para aplicações de IA e ferramentas externas — uma implementação de servidor atendendo muitos clientes de IA, e um cliente de IA funcionando com muitos servidores de ferramentas.',
-          'Na prática, isso significa que MCP e function calling não são uma escolha excludente. Um servidor MCP normalmente implementa seu comportamento de chamada de ferramentas usando a mesma abordagem estruturada e baseada em esquemas que o function calling direto já usa — o MCP adiciona a camada de descoberta e o transporte cliente-servidor padronizado ao redor. Para a mecânica de como uma única aplicação de IA define e chama uma função diretamente contra uma API, veja [o guia da API compatível com OpenAI e function calling](/pt/local-llms/local-llm-openai-compatible-api).',
+          'Na prática, MCP e function calling não são excludentes. O servidor MCP descreve cada ferramenta com nome, descrição e esquema de entrada; o aplicativo host passa essas definições ao modelo, normalmente por function calling, e envia ao servidor a chamada resultante. O MCP acrescenta em torno dessa etapa a camada de descoberta e o transporte padronizado. Para ver como um único aplicativo de IA define e chama uma função diretamente contra uma API, consulte [o guia da API compatível com OpenAI e function calling](/pt/local-llms/local-llm-openai-compatible-api).',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: 'Como fica a mesma tarefa com uma API e com MCP?',
+        content:
+          '**A requisição ao sistema de negócios é a mesma nos dois casos; o que muda é quem escreve o código de ligação e como o modelo fica sabendo que a ferramenta existe.** Exemplo: um assistente precisa consultar o status de um pedido.',
+        items: [
+          '**API direta, passo 1:** você lê a documentação da API do sistema de pedidos e define um esquema de função dentro do seu aplicativo.',
+          '**API direta, passo 2:** seu código executa a requisição, trata autenticação e erros e devolve o resultado ao modelo. Um segundo aplicativo repete esse trabalho.',
+          '**MCP, passo 1:** alguém empacota uma única vez a API de pedidos como ferramenta em um servidor MCP, com nome, descrição e esquema de entrada.',
+          '**MCP, passo 2:** o host lista as ferramentas do servidor e passa as definições ao modelo, que escolhe uma.',
+          '**MCP, passo 3:** o host deve obter o consentimento do usuário antes de enviar a chamada; o servidor executa a mesma requisição à API e devolve o resultado.',
         ],
       },
       whenDirectApiSimpler: {
@@ -1707,7 +2201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Vários clientes de IA precisam da mesma ferramenta:** se duas ou mais aplicações de IA diferentes (por exemplo, um assistente de chat e um agente de codificação separado) precisam chamar o mesmo sistema subjacente, um único servidor MCP pode atender a ambas, em vez de escrever e manter duas integrações separadas.',
           '**Construir um agente de IA local de propósito geral:** um agente destinado a funcionar com muitas ferramentas diferentes — acesso a arquivos, busca, um calendário, um sistema interno — se beneficia do mecanismo de descoberta padrão do MCP, de modo que novas ferramentas podem ser adicionadas apontando o agente para um novo servidor MCP, em vez de escrever tratamento sob medida para cada uma.',
-          '**A capacidade de descoberta importa:** o MCP permite que um cliente consulte um servidor sobre quais capacidades ele expõe no momento da conexão, em vez de essas capacidades estarem fixas no código do cliente com antecedência — útil quando o conjunto de ferramentas disponíveis muda ou cresce ao longo do tempo.',
+          '**A capacidade de descoberta importa:** o MCP permite que um cliente consulte em tempo de execução quais capacidades um servidor oferece, em vez de deixá-las fixas no cliente — útil quando o conjunto de ferramentas disponíveis muda ou cresce.',
           '**Você quer desacoplar a construção de ferramentas da construção de aplicações de IA:** o MCP permite que uma equipe construa e mantenha um servidor de ferramentas sem precisar se coordenar estreitamente com cada equipe que constrói um cliente de IA que possa usá-lo.',
           '**Reutilização para futuros clientes de IA:** mesmo que hoje apenas um cliente de IA use uma ferramenta, padronizá-la desde o início como um servidor MCP evita uma reescrita posterior caso um segundo cliente precise da mesma capacidade.',
         ],
@@ -1721,11 +2215,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Fator: 'Complexidade de configuração', 'Integração direta com a API': 'Menor / mais rápida de construir', 'Servidor MCP': 'Maior — servidor separado para construir e rodar' },
           { Fator: 'Reutilização', 'Integração direta com a API': 'Presa a um app/cliente', 'Servidor MCP': 'Reutilizável em muitos clientes de IA' },
-          { Fator: 'Capacidade de descoberta', 'Integração direta com a API': 'Fixa no código do cliente', 'Servidor MCP': 'Clientes descobrem ferramentas ao se conectar' },
+          { Fator: 'Capacidade de descoberta', 'Integração direta com a API': 'Fixa no código do cliente', 'Servidor MCP': 'Ferramentas descobertas em execução' },
           { Fator: 'Processo em execução', 'Integração direta com a API': 'Nenhum necessário além do seu app', 'Servidor MCP': 'Requer um processo de servidor em execução' },
           { Fator: 'Latência', 'Integração direta com a API': 'Um salto a menos, geralmente mais rápida', 'Servidor MCP': 'Salto de protocolo extra, geralmente pequeno custo' },
           { Fator: 'Maturidade das ferramentas', 'Integração direta com a API': 'Madura, amplamente documentada', 'Servidor MCP': 'Mais nova, padronização ainda em evolução' },
           { Fator: 'Melhor encaixe', 'Integração direta com a API': 'Um app, um cliente, escopo restrito', 'Servidor MCP': 'Vários clientes/agentes, muitas ferramentas' },
+          { 'Fator': 'Quem define a interface', 'Integração direta com a API': 'Cada fornecedor', 'Servidor MCP': 'A especificação MCP' },
+          { 'Fator': 'Formato das mensagens', 'Integração direta com a API': 'REST, GraphQL, gRPC ou outro', 'Servidor MCP': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -1734,6 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Muitas ferramentas de IA local começaram a adicionar suporte de cliente ou servidor MCP, permitindo que um modelo rodado localmente se conecte a ferramentas externas usando o mesmo protocolo padronizado — mas o suporte varia conforme a ferramenta e a configuração, então verifique a ferramenta específica antes de contar com isso.** O suporte ao MCP no ecossistema de IA local não é universal nem uniforme: algumas ferramentas incluem suporte de cliente MCP (permitindo que um assistente de IA local se conecte a servidores MCP), outras incluem suporte de servidor MCP (expondo as capacidades da própria ferramenta local a outros clientes MCP), e outras incluem ambos ou nenhum.',
           'Como esse cenário muda à medida que cada projeto adiciona ou amplia o suporte, a abordagem confiável é verificar a documentação ou as notas de versão da ferramenta de IA local específica para conhecer seu suporte atual ao MCP, em vez de presumir que um determinado recurso está presente. Para uma configuração prática de um agente de IA local conectado a servidores MCP, veja [agentes de IA locais com MCP](/pt/power-local-llm/local-ai-agents-with-mcp), que cobre passos concretos de configuração do servidor.',
+          'Um exemplo documentado: o [LM Studio se descreve como um host MCP](https://lmstudio.ai/docs/app/mcp) com suporte a servidores MCP locais e remotos. A documentação recomenda nunca instalar servidores MCP de fontes não confiáveis, porque alguns podem executar código, acessar arquivos locais e usar a conexão de rede.',
         ],
       },
       securityConsiderations: {
@@ -1745,6 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Conceda apenas as permissões específicas que uma ferramenta realmente precisa (acesso somente leitura onde não for necessário acesso de escrita, chaves de API com escopo limitado em vez de amplas).',
           'Trate um servidor MCP da mesma forma que qualquer outro serviço acessível pela rede: revise o que ele pode fazer, quem pode alcançá-lo e quais credenciais ele possui.',
           'Mantenha um registro de quais ferramentas e servidores um cliente de IA está conectado, já que um agente com muitas ferramentas conectadas tem um conjunto correspondentemente maior de ações que poderia realizar.',
+          'A especificação MCP determina que os hosts obtenham o consentimento explícito do usuário antes de acionar qualquer ferramenta e tratem as descrições de ferramentas como não confiáveis, a menos que venham de um servidor confiável. O protocolo não consegue impor isso sozinho, então verifique como seu cliente faz.',
           'Isso é orientação geral, não uma auditoria de segurança de nenhuma implementação específica — revise a documentação e a configuração das ferramentas e servidores específicos que você implanta.',
         ],
       },
@@ -1766,6 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[O guia da API compatível com OpenAI e function calling](/pt/local-llms/local-llm-openai-compatible-api) — a mecânica prática da camada de function calling `tools=[]` sobre a qual o MCP normalmente se apoia.',
           '[Agentes de IA locais com MCP](/pt/power-local-llm/local-ai-agents-with-mcp) — um passo a passo prático para configurar um servidor MCP para um agente de IA local.',
+          '[O que mudou na especificação MCP](/pt/power-local-llm/mcp-spec-changes-local-ai) — requisições sem estado, recursos descontinuados e o efeito na IA local.',
         ],
       },
       faq: {
@@ -1804,6 +2303,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Um servidor MCP precisa continuar rodando como um processo separado?',
             a: 'Normalmente sim — um servidor MCP costuma ser um processo separado que precisa ser iniciado e mantido em execução (ou lançado sob demanda) para que os clientes de IA possam se conectar a ele. Essa é uma das principais peças de infraestrutura extra que uma configuração de MCP adiciona em comparação com uma chamada de API direta feita de dentro da sua própria aplicação.',
           },
+          {
+            q: 'Qual é a diferença entre MCP e uma API REST?',
+            a: 'Uma API REST é um conjunto de endpoints HTTP específico de um fornecedor, que seu código chama diretamente. O MCP é um protocolo comum pelo qual um aplicativo de IA descobre ferramentas e as chama; o servidor MCP muitas vezes chama uma API REST para fazer o trabalho.',
+          },
+          {
+            q: 'Um servidor MCP é uma API?',
+            a: 'No sentido amplo, sim: ele recebe requisições e devolve respostas. A diferença é que o formato das mensagens e os métodos para descobrir e chamar ferramentas são definidos pela especificação MCP. Um servidor remoto usa um endpoint HTTP; um servidor local pode se comunicar pela entrada e saída padrão, sem endpoint de rede.',
+          },
+          {
+            q: 'O MCP é mais lento ou mais caro que uma chamada direta à API?',
+            a: 'Pode ser. O MCP acrescenta uma etapa de protocolo, e o host passa ao modelo os nomes, as descrições e os esquemas de entrada das ferramentas, o que ocupa contexto e tokens. O efeito cresce com o número de ferramentas conectadas. Uma chamada fixa feita pelo seu próprio código não exige nenhuma decisão do modelo.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[Especificação do Model Context Protocol](https://modelcontextprotocol.io/specification) — papéis, recursos de servidor e princípios de segurança.',
+          '[Visão geral da arquitetura](https://modelcontextprotocol.io/docs/learn/architecture) — hosts, clientes, servidores, transportes e requisições sem estado.',
+          '[Anthropic: doação do MCP à Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[Documentação do LM Studio: MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -1816,7 +2337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/local-llms/mcp-vs-api-explained',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1842,20 +2363,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-ar.webp',
     title: 'MCP مقابل API: كيف يرتبط Model Context Protocol بواجهات البرمجة التقليدية',
-    seoTitle: 'MCP مقابل API: بروتوكول مقابل نقطة نهاية',
+    seoTitle: 'الفرق بين MCP و API: شرح مبسط لـ MCP مقابل API',
     intro:
       'يجيب Model Context Protocol (MCP) وواجهة برمجة التطبيقات (API) التقليدية على سؤالين مختلفين: يوحّد MCP *كيفية* اكتشاف تطبيق الذكاء الاصطناعي للأدوات الخارجية واستدعائها، بينما الـ API هي نقطة نهاية الخدمة الفعلية التي تنفذ العمل. يشرح هذا الدليل ماهية كل منهما، وكيف يُبنى MCP فوق آلية استدعاء الدوال نفسها التي تعرضها بالفعل العديد من واجهات إكمال المحادثة، والقرار الذي يهم فعلاً — متى يكون التكامل المباشر مع API أبسط من تشغيل خادم MCP، ومتى تستحق هذه الطبقة الإضافية العناء.',
     metaDescription:
-      'يوحّد MCP طريقة اكتشاف تطبيقات الذكاء الاصطناعي للأدوات واستدعائها؛ وتظل الـ API نقطة النهاية التي تنفذ العمل. مقارنة بين الجهد وإعادة الاستخدام وحالات الاستخدام.',
+      'ما الفرق بين MCP و API؟ يوحّد MCP طريقة اكتشاف تطبيقات الذكاء الاصطناعي للأدوات واستدعائها، بينما تنفّذ API العمل. مقارنة الجهد والاستخدام.',
     twitterDescription:
       'لا يستبدل MCP واجهات الـ API — إنه طبقة موحَّدة فوقها. ما الذي يتغير فعلاً، ومتى يظل التكامل المباشر مع API الخيار الأبسط.',
     audience: 'مطورون يبنون وكلاء أو مساعدي ذكاء اصطناعي محليين ويحتاجون إلى الاختيار بين تكامل مباشر مع API وخادم MCP',
-    readTime: '11 دقيقة قراءة',
+    readTime: '14 دقيقة قراءة',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol مقابل API التقليدية',
     targetKeywords: [
@@ -1864,6 +2385,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'شرح بروتوكول MCP',
       'model context protocol vs function calling',
       'متى تستخدم خادم MCP',
+      'الفرق بين MCP و API',
+      'ما هو MCP',
+      'خادم MCP',
     ],
     leadAnswerBlock:
       '**MCP (Model Context Protocol) هو بروتوكول عميل-خادم موحَّد لربط تطبيقات الذكاء الاصطناعي بالأدوات ومصادر البيانات الخارجية؛ أما API التقليدية فهي الخدمة أو نقطة النهاية الأساسية التي تنفذ العمل فعلياً.** لا يحل MCP محل واجهات الـ API — بل يوحّد كيفية اكتشاف عميل الذكاء الاصطناعي لها واستدعائها، وعادةً ما يُبنى فوق آلية استدعاء الدوال نفسها التي تعرضها بالفعل العديد من واجهات إكمال المحادثة.',
@@ -1879,14 +2403,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يمكن إعادة استخدام تنفيذ واحد لخادم MCP من قبل عملاء ذكاء اصطناعي متعددين؛ أما تكامل API مخصص فعادة ما يُعاد بناؤه لكل عميل',
           'تطبيق ذكاء اصطناعي واحد يتواصل مع أداة ثابتة واحدة نادراً ما يحتاج MCP — استدعاء API مباشر أبسط وأقل صيانة',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'أهم النقاط', anchor: '#key-takeaways' },
       { label: 'ما هو Model Context Protocol (MCP)؟', anchor: '#what-is-mcp' },
+      { label: 'ماذا يمكن أن يقدّم خادم MCP؟', anchor: '#mcp-building-blocks' },
       { label: 'ما هي API التقليدية؟', anchor: '#what-is-a-traditional-api' },
+      { label: 'هل خادم MCP نقطة نهاية API؟', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'كيف يرتبط MCP بواجهات الـ API؟', anchor: '#how-they-relate' },
+      { label: 'كيف تبدو المهمة نفسها باستخدام API وباستخدام MCP؟', anchor: '#same-task-two-ways' },
       { label: 'متى يكون التكامل المباشر مع API أبسط؟', anchor: '#when-direct-api-is-simpler' },
       { label: 'متى تستحق طبقة MCP الإضافية العناء؟', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP مقابل API: مقارنة المفاضلات', anchor: '#tradeoff-comparison' },
@@ -1895,6 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'أخطاء شائعة', anchor: '#common-mistakes' },
       { label: 'قراءات ذات صلة', anchor: '#related-reading' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
+      { label: 'المصادر', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -1924,8 +2452,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Model Context Protocol (MCP)؟',
         content: [
           '**MCP هو بروتوكول عميل-خادم مفتوح وموحَّد يتيح لتطبيق الذكاء الاصطناعي اكتشاف الأدوات ومصادر البيانات والموارد الخارجية والاتصال بها واستدعاءها بطريقة متسقة.** بدلاً من كتابة كود ثابت داخل تطبيق الذكاء الاصطناعي يحدد كيفية تواصله مع أداة معينة، يعرض خادم MCP قدراته عبر واجهة موحَّدة، ويمكن لأي عميل ذكاء اصطناعي متوافق مع MCP الاتصال بهذا الخادم وسرد ما يقدمه واستدعاءه — دون كود تكامل خاص بالأداة مضمَّن داخل العميل.',
-          'تتكون البنية من طرفين. **خادم MCP** يغلّف أداة أو مصدر بيانات أو نظاماً (نظام ملفات، فهرس بحث، قاعدة بيانات داخلية، برنامج أعمال) ويعرض قدراته باستخدام مخططات منظَّمة وموحَّدة — بحيث يستطيع العميل اكتشاف الإجراءات المتاحة وما تتوقعه كل واحدة من مدخلات، برمجياً. أما **عميل MCP** — والمدمج عادة داخل تطبيق أو وكيل ذكاء اصطناعي — فيتصل بخادم واحد أو أكثر، ويطلب قائمة الأدوات المتاحة، وينقل استدعاءات الأدوات ذهاباً وإياباً نيابة عن نموذج الذكاء الاصطناعي.',
+          'تتكون البنية من طرفين. **خادم MCP** يغلّف أداة أو مصدر بيانات أو نظاماً (نظام ملفات، فهرس بحث، قاعدة بيانات داخلية، برنامج أعمال) ويعرض قدراته باستخدام مخططات منظَّمة وموحَّدة — بحيث يستطيع العميل اكتشاف الإجراءات المتاحة وما تتوقعه كل واحدة من مدخلات، برمجياً. أما **عميل MCP** — والمدمج عادة داخل تطبيق أو وكيل ذكاء اصطناعي — فيحتفظ باتصال مخصص بخادم واحد (ينشئ المضيف عميلًا لكل خادم يستخدمه)، ويطلب قائمة الأدوات المتاحة، وينقل استدعاءات الأدوات ذهاباً وإياباً نيابة عن نموذج الذكاء الاصطناعي.',
           'الهدف التصميمي المحوري هو الفصل: لا يحتاج من يبني خادم MCP إلى معرفة أي تطبيق ذكاء اصطناعي سيستخدمه في النهاية، ولا يحتاج تطبيق الذكاء الاصطناعي إلى كود مخصص لكل أداة قد يتصل بها. هذا الفصل هو ما يجعل تنفيذاً واحداً للخادم قابلاً لإعادة الاستخدام عبر عملاء ذكاء اصطناعي مختلفين كثيرين.',
+          'أطلقت Anthropic بروتوكول MCP ثم تبرعت به إلى [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)، وهي صندوق موجّه تابع لمؤسسة Linux Foundation. وبذلك فهو معيار مفتوح يمكن لأي شركة أو مشروع تطبيقه.',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'ماذا يمكن أن يقدّم خادم MCP؟',
+        content:
+          '**يمكن لخادم MCP أن يقدّم ثلاثة أشياء: أدوات (دوال يستطيع النموذج تنفيذها)، وموارد (سياق وبيانات للمستخدم أو للنموذج)، وقوالب prompts (رسائل ومسارات عمل جاهزة).** يسرد وصف API التقليدي العمليات فقط، أما MCP فيحدد أيضًا طريقة موحدة لنشر البيانات والقوالب القابلة لإعادة الاستخدام إلى جانبها.',
+        items: [
+          '**المضيف (Host):** تطبيق الذكاء الاصطناعي الذي تعمل داخله، مثل تطبيق محادثة أو مساعد برمجة.',
+          '**العميل (Client):** الموصل داخل المضيف الذي يتحدث مع الخادم عبر MCP.',
+          '**الخادم (Server):** البرنامج أو الخدمة التي توفر الأدوات والموارد والقوالب.',
+          '**Elicitation:** يتيح البروتوكول أيضًا للخادم طلب معلومات إضافية من المستخدم عن طريق العميل.',
+          '**صيغة الرسائل:** تُرمَّز رسائل MCP بصيغة JSON-RPC في جميع وسائل النقل.',
         ],
       },
       whatIsApi: {
@@ -1937,6 +2479,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'هذا يعمل بشكل جيد، لكن التكامل عادة ما يُكتب لتطبيق محدد واحد يتواصل مع أداة محددة واحدة. إذا أراد تطبيق ذكاء اصطناعي ثانٍ ومستقل استخدام الأداة الأساسية نفسها، فعلى مطوريه عادة كتابة كود التكامل الخاص بهم من الصفر، لأن مخطط استدعاء الدوال والكود الرابط المحيط به يعيشان داخل ذلك التطبيق المحدد، وليس في صورة قابلة لإعادة الاستخدام ومستقلة.',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'هل خادم MCP نقطة نهاية API؟',
+        content:
+          '**يُوصَل إلى خادم MCP البعيد عبر نقطة نهاية HTTP واحدة، فهو من الناحية التقنية API، لكن عقدها يحدده البروتوكول لا كل مزود على حدة.** أما خادم MCP المحلي فلا يحتاج إلى أي نقطة نهاية على الشبكة. تحدد المواصفة وسيلتي نقل قياسيتين:',
+        items: [
+          '**stdio:** يشغّل العميل الخادم كعملية فرعية ويتبادلان الرسائل عبر الإدخال والإخراج القياسيين. وهو النمط المعتاد لخادم على الجهاز نفسه.',
+          '**Streamable HTTP:** كل رسالة طلب HTTP POST إلى نقطة نهاية MCP واحدة، ويصل الرد ككائن JSON أو كتدفق خاص بذلك الطلب.',
+          '**الاكتشاف والاستدعاء:** يستطيع العميل سؤال الخادم عن إصداراته وقدراته (`server/discover`) وسرد أدواته (`tools/list`) واستدعاء إحداها (`tools/call`).',
+          '**طلبات عديمة الحالة:** يحمل كل طلب إصدار البروتوكول وقدرات العميل. استخدمت المراجعات السابقة خطوة تهيئة وجلسات، لذا تحقق من المراجعة التي يدعمها العميل والخادم لديك، وراجع [ما الذي تغير في مواصفة MCP](/ar/power-local-llm/mcp-spec-changes-local-ai).',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'كيف يرتبط MCP بواجهات الـ API؟',
@@ -1944,7 +2498,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP طبقة توحيد فوق طبقة API/استدعاء الدوال — وليس بديلاً منافساً لها.** لا يزال خادم MCP بحاجة إلى استدعاء الـ API الأساسية لتنفيذ العمل فعلياً؛ يقوم MCP فقط بتوحيد كيفية اكتشاف عميل الذكاء الاصطناعي لوجود هذه القدرة وكيفية طلبها، بحيث يمكن لتنفيذ الخادم نفسه خدمة أي عدد من عملاء الذكاء الاصطناعي المختلفين دون أن يحتاج كل واحد منهم إلى تكامله المخصص الخاص.',
           'قبل وجود توحيد على مستوى البروتوكول مثل MCP، كان ربط مساعد ذكاء اصطناعي بأداة خارجية جديدة يعني عادة كتابة كود تكامل خاص بذلك المساعد تحديداً: مخطط استدعاء دوال خاص به، ومعالجة طلب/استجابة خاصة به، وكود ربط مصادقة خاص به. إضافة مساعد ذكاء اصطناعي ثانٍ كانت تعني تكرار معظم هذا العمل، رغم أن الأداة الأساسية نفسها لم تتغير.',
           'من التشبيهات المفيدة معيار برامج تشغيل الطابعات. قبل وجود معيار مشترك، كان كل تطبيق يحتاج كوده الخاص للتواصل مع كل طراز طابعة. بمجرد وجود بروتوكول مشترك، أصبح بإمكان برنامج تشغيل واحد خدمة تطبيقات كثيرة، وتطبيق واحد العمل مع طابعات كثيرة، دون أن يكتب أي طرف كوداً مخصصاً للآخر. يهدف MCP إلى تحقيق الشيء نفسه لتطبيقات الذكاء الاصطناعي والأدوات الخارجية — تنفيذ خادم واحد يخدم عملاء ذكاء اصطناعي كثيرين، وعميل ذكاء اصطناعي واحد يعمل مع خوادم أدوات كثيرة.',
-          'عملياً، هذا يعني أن MCP واستدعاء الدوال ليسا خيارين متنافيين. عادة ما ينفذ خادم MCP سلوك استدعاء الأدوات باستخدام النهج المنظَّم القائم على المخططات نفسه الذي يستخدمه استدعاء الدوال المباشر بالفعل — يضيف MCP طبقة الاكتشاف والنقل الموحَّد بين العميل والخادم حولها. لمعرفة آلية كيفية تعريف تطبيق ذكاء اصطناعي واحد واستدعائه لدالة مباشرة مقابل API، راجع [دليل API المتوافقة مع OpenAI واستدعاء الدوال](/ar/local-llms/local-llm-openai-compatible-api).',
+          'عمليًا، ليس الأمر اختيارًا بين MCP واستدعاء الدوال. يصف خادم MCP كل أداة باسم ووصف ومخطط إدخال، ويمرر تطبيق المضيف هذه التعريفات إلى النموذج، عادةً عبر استدعاء الدوال، ثم يرسل الاستدعاء الناتج إلى الخادم. ويضيف MCP حول هذه الخطوة طبقة الاكتشاف ووسيلة نقل موحدة. ولمعرفة كيف يعرّف تطبيق ذكاء اصطناعي واحد دالة ويستدعيها مباشرة أمام API، راجع [دليل API المتوافقة مع OpenAI واستدعاء الدوال](/ar/local-llms/local-llm-openai-compatible-api).',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: 'كيف تبدو المهمة نفسها باستخدام API وباستخدام MCP؟',
+        content:
+          '**الطلب المرسل إلى نظام العمل هو نفسه في الحالتين، والاختلاف في من يكتب شيفرة الربط وكيف يعرف النموذج بوجود الأداة.** مثال: مساعد يجب أن يستعلم عن حالة طلب شراء.',
+        items: [
+          '**API مباشرة، الخطوة 1:** تقرأ توثيق API لنظام الطلبات وتعرّف مخطط دالة داخل تطبيقك.',
+          '**API مباشرة، الخطوة 2:** تنفّذ شيفرتك الطلب وتعالج المصادقة والأخطاء وتعيد النتيجة إلى النموذج. ويكرر التطبيق الثاني هذا العمل.',
+          '**MCP، الخطوة 1:** يغلّف أحدهم API الطلبات مرة واحدة كأداة داخل خادم MCP لها اسم ووصف ومخطط إدخال.',
+          '**MCP، الخطوة 2:** يسرد المضيف أدوات الخادم ويمرر تعريفاتها إلى النموذج فيختار إحداها.',
+          '**MCP، الخطوة 3:** ينبغي أن يحصل المضيف على موافقة المستخدم قبل إرسال الاستدعاء، فينفّذ الخادم طلب API نفسه ويعيد النتيجة.',
         ],
       },
       whenDirectApiSimpler: {
@@ -1968,7 +2535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**عدة عملاء ذكاء اصطناعي يحتاجون الأداة نفسها:** إذا كان تطبيقان مختلفان أو أكثر من تطبيقات الذكاء الاصطناعي (مثل مساعد دردشة ووكيل برمجة منفصل) يحتاجان كلاهما استدعاء النظام الأساسي نفسه، يمكن لخادم MCP واحد خدمة كليهما، بدلاً من كتابة وصيانة تكاملين منفصلين.',
           '**بناء وكيل ذكاء اصطناعي محلي عام الغرض:** الوكيل المخصص للعمل مع أدوات كثيرة مختلفة — الوصول للملفات، البحث، التقويم، نظام داخلي — يستفيد من آلية الاكتشاف الموحَّدة في MCP، بحيث يمكن إضافة أدوات جديدة بتوجيه الوكيل إلى خادم MCP جديد بدلاً من كتابة معالجة مخصصة لكل واحدة.',
-          '**قابلية الاكتشاف مهمة:** يتيح MCP للعميل الاستعلام من الخادم عن القدرات التي يعرضها وقت الاتصال، بدلاً من تثبيت تلك القدرات مسبقاً في كود العميل — مفيد عندما تتغير مجموعة الأدوات المتاحة أو تنمو بمرور الوقت.',
+          '**قابلية الاكتشاف مهمة:** يتيح MCP للعميل أن يسأل الخادم عن قدراته أثناء التشغيل بدلًا من تثبيتها مسبقًا في العميل — وهذا مفيد عندما تتغير مجموعة الأدوات المتاحة أو تتوسع.',
           '**ترغب في فصل بناء الأدوات عن بناء تطبيقات الذكاء الاصطناعي:** يتيح MCP لفريق واحد بناء خادم أدوات وصيانته دون الحاجة إلى تنسيق وثيق مع كل فريق يبني عميل ذكاء اصطناعي قد يستخدمه.',
           '**إعادة الاستخدام لعملاء ذكاء اصطناعي مستقبليين:** حتى لو كان عميل ذكاء اصطناعي واحد فقط يستخدم أداة اليوم، فإن توحيدها مسبقاً كخادم MCP يتجنب إعادة كتابتها لاحقاً إذا احتاج عميل ثانٍ القدرة نفسها.',
         ],
@@ -1982,11 +2549,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { العامل: 'تعقيد الإعداد', 'تكامل API مباشر': 'أقل / أسرع في البناء', 'خادم MCP': 'أعلى — خادم منفصل يجب بناؤه وتشغيله' },
           { العامل: 'إعادة الاستخدام', 'تكامل API مباشر': 'مرتبط بتطبيق/عميل واحد', 'خادم MCP': 'قابل لإعادة الاستخدام عبر عملاء كثيرين' },
-          { العامل: 'قابلية الاكتشاف', 'تكامل API مباشر': 'مثبتة في كود العميل', 'خادم MCP': 'العملاء يكتشفون الأدوات عند الاتصال' },
+          { العامل: 'قابلية الاكتشاف', 'تكامل API مباشر': 'مثبتة في كود العميل', 'خادم MCP': 'يكتشف العميل الأدوات أثناء التشغيل' },
           { العامل: 'عملية مستمرة', 'تكامل API مباشر': 'لا حاجة لأي شيء إضافي', 'خادم MCP': 'يتطلب عملية خادم مستمرة' },
           { العامل: 'زمن الاستجابة', 'تكامل API مباشر': 'خطوة أقل، عادة أسرع', 'خادم MCP': 'خطوة بروتوكول إضافية، عبء صغير عادة' },
           { العامل: 'نضج الأدوات', 'تكامل API مباشر': 'ناضج وموثَّق جيداً', 'خادم MCP': 'أحدث، والتوحيد ما زال يتطور' },
           { العامل: 'الأنسب لـ', 'تكامل API مباشر': 'تطبيق واحد، عميل واحد، نطاق ضيق', 'خادم MCP': 'عملاء/وكلاء متعددون، أدوات كثيرة' },
+          { 'العامل': 'من يحدد الواجهة', 'تكامل API مباشر': 'كل مزود على حدة', 'خادم MCP': 'مواصفة MCP' },
+          { 'العامل': 'صيغة الرسائل', 'تكامل API مباشر': 'REST أو GraphQL أو gRPC أو غيرها', 'خادم MCP': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -1995,6 +2564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بدأت العديد من أدوات الذكاء الاصطناعي المحلية بإضافة دعم عميل أو خادم MCP، بحيث يمكن لنموذج يعمل محلياً الاتصال بأدوات خارجية باستخدام البروتوكول الموحَّد نفسه — لكن الدعم يتفاوت حسب الأداة والإعداد، لذا تحقق من الأداة المحددة قبل الاعتماد عليها.** دعم MCP في منظومة الذكاء الاصطناعي المحلية ليس شاملاً ولا موحَّداً: بعض الأدوات تتضمن دعم عميل MCP (يتيح لمساعد ذكاء اصطناعي محلي الاتصال بخوادم MCP خارجية)، وبعضها يتضمن دعم خادم MCP (يعرض قدرات الأداة المحلية نفسها لعملاء MCP آخرين)، وبعضها يدعم كليهما أو لا يدعم أياً منهما.',
           'ولأن هذا المشهد يتغير مع إضافة كل مشروع للدعم أو توسيعه، فإن النهج الموثوق هو التحقق من وثائق أو ملاحظات إصدار الأداة المحلية المحددة للتعرف على دعمها الحالي لـ MCP، بدلاً من افتراض وجود ميزة معينة. للاطلاع على إعداد عملي لوكيل ذكاء اصطناعي محلي متصل بخوادم MCP، راجع [وكلاء الذكاء الاصطناعي المحليون باستخدام MCP](/ar/power-local-llm/local-ai-agents-with-mcp)، الذي يغطي خطوات ملموسة لإعداد الخادم.',
+          'مثال موثق: [يصف LM Studio نفسه بأنه مضيف MCP](https://lmstudio.ai/docs/app/mcp) يدعم خوادم MCP المحلية والبعيدة. وينصح توثيقه بعدم تثبيت خوادم MCP من مصادر غير موثوقة أبدًا، لأن بعضها يستطيع تشغيل الشيفرة والوصول إلى الملفات المحلية واستخدام اتصال الشبكة.',
         ],
       },
       securityConsiderations: {
@@ -2006,6 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'امنح فقط الصلاحيات المحددة التي تحتاجها الأداة فعلياً (وصول للقراءة فقط حيث لا يلزم وصول الكتابة، مفاتيح API محدودة النطاق بدلاً من واسعة).',
           'تعامل مع خادم MCP كما تتعامل مع أي خدمة أخرى يمكن الوصول إليها عبر الشبكة: راجع ما يمكنه فعله، ومن يمكنه الوصول إليه، وما هي بيانات الاعتماد التي يحتفظ بها.',
           'احتفظ بسجل للأدوات والخوادم التي يتصل بها عميل الذكاء الاصطناعي، لأن الوكيل المتصل بأدوات كثيرة لديه مجموعة أكبر بالتناسب من الإجراءات الممكنة.',
+          'تنص مواصفة MCP على أنه يجب على المضيف الحصول على موافقة صريحة من المستخدم قبل استدعاء أي أداة، وينبغي اعتبار أوصاف الأدوات غير موثوقة ما لم تأت من خادم موثوق. ولا يستطيع البروتوكول فرض ذلك بنفسه، لذا تحقق من كيفية تطبيق العميل لديك لهذا الشرط.',
           'هذا إرشاد عام وليس تدقيقاً أمنياً لأي تنفيذ محدد — راجع وثائق وإعدادات الأدوات والخوادم المحددة التي تنشرها.',
         ],
       },
@@ -2027,6 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[دليل API المتوافقة مع OpenAI واستدعاء الدوال](/ar/local-llms/local-llm-openai-compatible-api) — الآلية العملية لطبقة استدعاء الدوال `tools=[]` التي يُبنى MCP فوقها عادة.',
           '[وكلاء الذكاء الاصطناعي المحليون باستخدام MCP](/ar/power-local-llm/local-ai-agents-with-mcp) — شرح عملي لإعداد خادم MCP لوكيل ذكاء اصطناعي محلي.',
+          '[ما الذي تغير في مواصفة MCP](/ar/power-local-llm/mcp-spec-changes-local-ai) — الطلبات عديمة الحالة والميزات المهملة وأثرها على الذكاء الاصطناعي المحلي.',
         ],
       },
       faq: {
@@ -2065,6 +2637,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يحتاج خادم MCP إلى الاستمرار في العمل كعملية منفصلة؟',
             a: 'عادة نعم — خادم MCP عادة عملية منفصلة تحتاج إلى بدء التشغيل والإبقاء عليها قيد التشغيل (أو تشغيلها عند الطلب) حتى يتمكن عملاء الذكاء الاصطناعي من الاتصال بها. هذه واحدة من أهم البنى التحتية الإضافية التي يضيفها إعداد MCP مقارنة باستدعاء API مباشر من داخل تطبيقك نفسه.',
           },
+          {
+            q: 'ما الفرق بين MCP وواجهة REST API؟',
+            a: 'REST API مجموعة نقاط نهاية HTTP خاصة بمزود معين تستدعيها شيفرتك مباشرة. أما MCP فبروتوكول مشترك يكتشف به تطبيق الذكاء الاصطناعي الأدوات ويستدعيها، وكثيرًا ما يستدعي خادم MCP واجهة REST لإنجاز العمل.',
+          },
+          {
+            q: 'هل خادم MCP يُعد API؟',
+            a: 'بالمعنى العام نعم، فهو يستقبل الطلبات ويعيد الردود. والفرق أن صيغة الرسائل وطرق اكتشاف الأدوات واستدعائها محددة في مواصفة MCP. يستخدم الخادم البعيد نقطة نهاية HTTP، بينما يستطيع الخادم المحلي التواصل عبر الإدخال والإخراج القياسيين دون أي نقطة نهاية شبكية.',
+          },
+          {
+            q: 'هل MCP أبطأ أو أغلى من الاستدعاء المباشر لـ API؟',
+            a: 'قد يكون كذلك. يضيف MCP خطوة بروتوكول، ويمرر المضيف أسماء الأدوات وأوصافها ومخططات إدخالها إلى النموذج، مما يشغل جزءًا من السياق والـ tokens. ويزداد الأثر مع زيادة عدد الأدوات المتصلة. أما الاستدعاء الثابت من شيفرتك فلا يحتاج إلى أي قرار من النموذج.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[مواصفة Model Context Protocol](https://modelcontextprotocol.io/specification) — الأدوار وميزات الخادم ومبادئ الأمان.',
+          '[نظرة عامة على البنية](https://modelcontextprotocol.io/docs/learn/architecture) — المضيفون والعملاء والخوادم ووسائل النقل والطلبات عديمة الحالة.',
+          '[Anthropic: التبرع بـ MCP إلى Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[توثيق LM Studio: MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -2077,7 +2671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/local-llms/mcp-vs-api-explained',
       inLanguage: 'ar',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2103,20 +2697,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'evergreen',
     publishDate: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-14',
     designSkin: 'hub',
     theme: 'Tools & Interfaces',
     heroImage: '/images/mcp-vs-api-explained-hero-ko.webp',
     title: 'MCP vs. API 완벽 정리: Model Context Protocol과 기존 API의 관계',
-    seoTitle: 'MCP vs. API 정리: 프로토콜 vs. 엔드포인트',
+    seoTitle: 'MCP와 API 차이: MCP vs API 쉽게 정리한 가이드',
     intro:
       'Model Context Protocol(MCP)과 기존 API는 서로 다른 질문에 답합니다. MCP는 AI 애플리케이션이 외부 도구를 *어떻게* 발견하고 호출하는지를 표준화하고, API는 실제로 작업을 수행하는 서비스 엔드포인트 자체입니다. 이 글에서는 두 개념이 무엇인지, MCP가 많은 채팅 완성 API가 이미 제공하는 함수 호출 메커니즘 위에 어떻게 구축되는지, 그리고 진짜 중요한 판단 기준——MCP 서버를 운영하는 것보다 직접 API를 통합하는 것이 더 간단한 경우와 추가 계층이 그만한 가치가 있는 경우——를 설명합니다.',
     metaDescription:
-      'MCP는 AI가 도구를 발견하고 호출하는 방식을 표준화하며, API는 실제 작업을 수행하는 엔드포인트입니다. 구축 비용, 재사용성, 선택 기준을 비교합니다.',
+      'MCP와 API의 차이는 무엇일까요? MCP는 AI 앱이 도구를 찾고 호출하는 방식을 표준화하고, 실제 작업은 API가 수행합니다. 엔드포인트, 개발 부담, 사용 시점을 비교합니다.',
     twitterDescription:
       'MCP는 API를 대체하지 않습니다 — 그 위에 놓인 표준 계층입니다. 실제로 무엇이 달라지는지, 그리고 직접 API 통합이 여전히 더 간단한 선택인 경우를 설명합니다.',
     audience: '로컬 AI 에이전트나 어시스턴트를 구축하며 직접 API 통합과 MCP 서버 중 무엇을 선택할지 결정해야 하는 개발자',
-    readTime: '11분 소요',
+    readTime: '14분 소요',
     educationalLevel: 'Intermediate',
     primaryTerm: 'Model Context Protocol vs 기존 API',
     targetKeywords: [
@@ -2125,6 +2719,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'MCP 프로토콜 설명',
       'model context protocol vs function calling',
       'MCP 서버 언제 사용',
+      'API MCP 차이',
+      'MCP와 API 차이',
+      'MCP API 차이',
+      'MCP 뜻',
     ],
     leadAnswerBlock:
       '**MCP(Model Context Protocol)는 AI 애플리케이션을 외부 도구 및 데이터 소스에 연결하기 위한 표준화된 클라이언트-서버 프로토콜이며, 기존 API는 실제로 작업을 수행하는 기반 서비스 또는 엔드포인트입니다.** MCP는 API를 대체하지 않습니다 — AI 클라이언트가 API를 발견하고 호출하는 방식을 표준화하며, 보통 많은 채팅 완성 API가 이미 제공하는 함수 호출 메커니즘 위에 구축됩니다.',
@@ -2140,14 +2738,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '하나의 MCP 서버 구현은 여러 AI 클라이언트에서 재사용할 수 있지만, 맞춤형 API 통합은 보통 클라이언트마다 다시 만들어야 합니다',
           '고정된 하나의 도구와만 통신하는 단일 AI 애플리케이션은 MCP가 거의 필요 없습니다 — 직접 API 호출이 더 간단하고 유지보수도 적습니다',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '핵심 요약', anchor: '#key-takeaways' },
       { label: 'Model Context Protocol(MCP)이란 무엇인가?', anchor: '#what-is-mcp' },
+      { label: 'MCP 서버는 무엇을 제공할 수 있습니까?', anchor: '#mcp-building-blocks' },
       { label: '기존 API란 무엇인가?', anchor: '#what-is-a-traditional-api' },
+      { label: 'MCP 서버는 API 엔드포인트입니까?', anchor: '#is-an-mcp-server-an-api-endpoint' },
       { label: 'MCP와 API는 어떻게 연결되는가?', anchor: '#how-they-relate' },
+      { label: '같은 작업을 API와 MCP로 처리하면 어떻게 다릅니까?', anchor: '#same-task-two-ways' },
       { label: '직접 API 통합이 더 간단한 경우는?', anchor: '#when-direct-api-is-simpler' },
       { label: 'MCP의 추가 계층이 가치가 있는 경우는?', anchor: '#when-mcp-is-worth-it' },
       { label: 'MCP vs API: 트레이드오프 비교', anchor: '#tradeoff-comparison' },
@@ -2156,6 +2757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '흔한 실수', anchor: '#common-mistakes' },
       { label: '관련 읽을거리', anchor: '#related-reading' },
       { label: '자주 묻는 질문', anchor: '#faq' },
+      { label: '출처', anchor: '#sources' },
     ],
     sections: {
       tldr: {
@@ -2185,8 +2787,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Model Context Protocol(MCP)이란 무엇인가?',
         content: [
           '**MCP는 AI 애플리케이션이 외부 도구, 데이터 소스, 리소스를 일관된 방식으로 발견하고 연결하고 호출할 수 있게 해주는 개방적이고 표준화된 클라이언트-서버 프로토콜입니다.** AI 애플리케이션이 특정 도구와 통신하는 방식을 하드코딩하는 대신, MCP 서버는 표준 인터페이스를 통해 자신의 기능을 노출하며, MCP를 지원하는 어떤 AI 클라이언트든 해당 서버에 연결하여 제공되는 기능 목록을 확인하고 호출할 수 있습니다——클라이언트에 도구별 통합 코드를 내장할 필요가 없습니다.',
-          '이 아키텍처에는 두 측면이 있습니다. **MCP 서버**는 도구, 데이터 소스, 시스템(파일 시스템, 검색 인덱스, 내부 데이터베이스, 업무용 소프트웨어 등)을 감싸고, 구조화된 표준 스키마를 사용해 그 기능을 노출합니다——이를 통해 클라이언트는 어떤 작업이 가능하고 각 작업이 어떤 입력을 기대하는지 프로그래밍 방식으로 발견할 수 있습니다. **MCP 클라이언트**——보통 AI 애플리케이션이나 에이전트에 내장됨——는 하나 이상의 서버에 연결하여 사용 가능한 도구 목록을 요청하고, AI 모델을 대신해 도구 호출을 주고받습니다.',
+          '이 아키텍처에는 두 측면이 있습니다. **MCP 서버**는 도구, 데이터 소스, 시스템(파일 시스템, 검색 인덱스, 내부 데이터베이스, 업무용 소프트웨어 등)을 감싸고, 구조화된 표준 스키마를 사용해 그 기능을 노출합니다——이를 통해 클라이언트는 어떤 작업이 가능하고 각 작업이 어떤 입력을 기대하는지 프로그래밍 방식으로 발견할 수 있습니다. **MCP 클라이언트**——보통 AI 애플리케이션이나 에이전트에 내장됨——는 하나의 서버와 전용 연결을 유지하며(호스트는 사용하는 서버마다 클라이언트를 하나씩 만듭니다) 사용 가능한 도구 목록을 요청하고, AI 모델을 대신해 도구 호출을 주고받습니다.',
           '핵심 설계 목표는 분리(decoupling)입니다. MCP 서버를 구축하는 사람이나 팀은 결국 어떤 AI 애플리케이션이 그것을 사용할지 알 필요가 없고, AI 애플리케이션은 연결할 수 있는 모든 도구에 대해 맞춤 코드를 준비할 필요가 없습니다. 이러한 분리 덕분에 하나의 서버 구현이 여러 AI 클라이언트에서 재사용 가능해집니다.',
+          'MCP는 Anthropic이 공개했고, 이후 Linux Foundation 산하 기금인 [Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)에 기증되었습니다. 따라서 어떤 업체나 프로젝트도 구현할 수 있는 개방형 표준입니다.',
+        ],
+      },
+      buildingBlocks: {
+        id: 'mcp-building-blocks',
+        title: 'MCP 서버는 무엇을 제공할 수 있습니까?',
+        content:
+          '**MCP 서버는 도구(모델이 실행할 수 있는 함수), 리소스(사용자나 모델을 위한 컨텍스트와 데이터), 프롬프트(정해진 메시지와 작업 흐름)의 세 가지를 제공할 수 있습니다.** 일반적인 API 설명은 작업 목록을 보여 주지만, MCP는 여기에 더해 데이터와 재사용 가능한 프롬프트를 공개하는 공통 방식도 정의합니다.',
+        items: [
+          '**호스트:** 채팅 앱이나 코딩 도우미처럼 사용자가 작업하는 AI 애플리케이션입니다.',
+          '**클라이언트:** 호스트 안에서 서버와 MCP로 통신하는 커넥터입니다.',
+          '**서버:** 도구, 리소스, 프롬프트를 제공하는 프로그램 또는 서비스입니다.',
+          '**Elicitation:** 서버가 클라이언트를 통해 사용자에게 추가 정보를 요청할 수도 있습니다.',
+          '**메시지 형식:** 어떤 전송 방식이든 MCP 메시지는 JSON-RPC로 인코딩됩니다.',
         ],
       },
       whatIsApi: {
@@ -2198,6 +2814,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 방식은 잘 작동하지만, 이런 통합은 보통 특정 애플리케이션 하나가 특정 도구 하나와 통신하도록 작성됩니다. 관련 없는 두 번째 AI 애플리케이션이 같은 기반 도구를 사용하고 싶다면, 그 개발자들은 대개 처음부터 자체 통합 코드를 작성해야 합니다. 함수 호출 스키마와 그 주변의 연결 코드가 재사용 가능한 독립적 형태가 아니라 그 특정 애플리케이션 안에 존재하기 때문입니다.',
         ],
       },
+      mcpEndpoint: {
+        id: 'is-an-mcp-server-an-api-endpoint',
+        title: 'MCP 서버는 API 엔드포인트입니까?',
+        content:
+          '**원격 MCP 서버는 하나의 HTTP 엔드포인트로 접속하므로 기술적으로는 API입니다. 다만 그 규약은 제공업체마다 정하는 것이 아니라 프로토콜이 정합니다.** 로컬 MCP 서버에는 네트워크 엔드포인트가 아예 필요 없습니다. 사양은 두 가지 표준 전송 방식을 정의합니다.',
+        items: [
+          '**stdio:** 클라이언트가 서버를 하위 프로세스로 실행하고 표준 입출력으로 메시지를 주고받습니다. 같은 컴퓨터에 있는 서버에서 흔히 쓰는 방식입니다.',
+          '**Streamable HTTP:** 모든 메시지는 하나의 MCP 엔드포인트로 보내는 HTTP POST이며, 응답은 JSON 객체 또는 해당 요청의 스트림으로 돌아옵니다.',
+          '**탐색과 호출:** 클라이언트는 서버의 지원 버전과 기능을 조회하고(`server/discover`), 도구 목록을 받아(`tools/list`), 호출할 수 있습니다(`tools/call`).',
+          '**무상태 요청:** 각 요청이 프로토콜 버전과 클라이언트 기능을 직접 담습니다. 이전 버전은 초기화 핸드셰이크와 세션을 사용했으므로 클라이언트와 서버가 지원하는 버전을 확인하십시오. 자세한 내용은 [MCP 사양의 변경 사항](/ko/power-local-llm/mcp-spec-changes-local-ai)을 참고하십시오.',
+        ],
+      },
       howTheyRelate: {
         id: 'how-they-relate',
         title: 'MCP와 API는 어떻게 연결되는가?',
@@ -2205,7 +2833,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP는 API/함수 호출 계층 위에 놓인 표준화 계층이지, 경쟁하는 대체물이 아닙니다.** MCP 서버는 실제 작업을 수행하기 위해 여전히 기반 API를 호출해야 합니다. MCP는 단지 AI 클라이언트가 그 기능이 존재한다는 것을 발견하고 요청하는 방식을 표준화할 뿐이며, 이를 통해 동일한 서버 구현이 클라이언트마다 별도의 맞춤 통합 없이도 얼마든지 많은 서로 다른 AI 클라이언트를 지원할 수 있습니다.',
           'MCP 같은 프로토콜 수준의 표준화가 존재하기 전에는, AI 어시스턴트를 새로운 외부 도구에 연결하는 것이 보통 그 어시스턴트 전용의 통합 코드를 작성하는 것을 의미했습니다. 자체 함수 호출 스키마, 자체 요청/응답 처리, 자체 인증 연결 코드가 필요했습니다. 두 번째 AI 어시스턴트를 추가한다는 것은 기반 도구 자체는 전혀 바뀌지 않았음에도 이 작업 대부분을 반복해야 한다는 뜻이었습니다.',
           '유용한 비유는 프린터 드라이버 표준입니다. 공통 표준이 존재하기 전에는 모든 애플리케이션이 모든 프린터 모델과 통신하기 위해 자체 코드가 필요했습니다. 공통 프로토콜이 생기자 하나의 드라이버가 여러 애플리케이션을 지원할 수 있게 되었고, 하나의 애플리케이션이 여러 프린터와 작동할 수 있게 되었으며, 어느 쪽도 상대방을 위해 맞춤 코드를 작성할 필요가 없어졌습니다. MCP는 AI 애플리케이션과 외부 도구에 대해 같은 목표를 추구합니다——하나의 서버 구현이 여러 AI 클라이언트를 지원하고, 하나의 AI 클라이언트가 여러 도구 서버와 작동하는 것입니다.',
-          '실제로 이는 MCP와 함수 호출이 양자택일 관계가 아님을 의미합니다. MCP 서버는 보통 직접 함수 호출이 이미 사용하는 것과 동일한 구조화되고 스키마 기반의 방식으로 도구 호출 동작을 구현합니다——MCP는 그 주위에 발견 계층과 표준화된 클라이언트-서버 전송 방식을 추가합니다. 단일 AI 애플리케이션이 API에 대해 직접 함수를 정의하고 호출하는 구체적인 메커니즘은 [OpenAI 호환 API 및 함수 호출 가이드](/ko/local-llms/local-llm-openai-compatible-api)를 참고하세요.',
+          '실제로 MCP와 함수 호출은 양자택일이 아닙니다. MCP 서버는 각 도구를 이름, 설명, 입력 스키마로 기술하고, 호스트 애플리케이션은 보통 함수 호출을 통해 이 정의를 모델에 전달한 뒤 생성된 호출을 서버로 보냅니다. MCP는 이 단계 주위에 탐색 계층과 표준화된 전송 방식을 더합니다. 하나의 AI 애플리케이션이 API를 대상으로 함수를 직접 정의하고 호출하는 방식은 [OpenAI 호환 API와 함수 호출 가이드](/ko/local-llms/local-llm-openai-compatible-api)를 참고하십시오.',
+        ],
+      },
+      sameTask: {
+        id: 'same-task-two-ways',
+        title: '같은 작업을 API와 MCP로 처리하면 어떻게 다릅니까?',
+        content:
+          '**업무 시스템에 보내는 요청 자체는 두 경우가 같습니다. 달라지는 것은 연결 코드를 누가 작성하는지, 모델이 도구의 존재를 어떻게 아는지입니다.** 예를 들어 도우미가 주문 상태를 조회해야 하는 경우입니다.',
+        items: [
+          '**직접 API, 1단계:** 주문 시스템의 API 문서를 읽고 애플리케이션 안에 함수 스키마를 정의합니다.',
+          '**직접 API, 2단계:** 코드가 요청을 실행하고 인증과 오류를 처리한 뒤 결과를 모델에 돌려줍니다. 두 번째 애플리케이션은 이 작업을 반복합니다.',
+          '**MCP, 1단계:** 누군가가 주문 API를 이름, 설명, 입력 스키마를 갖춘 도구로 MCP 서버에 한 번만 감쌉니다.',
+          '**MCP, 2단계:** 호스트가 서버의 도구 목록을 받아 정의를 모델에 전달하고, 모델이 하나를 선택합니다.',
+          '**MCP, 3단계:** 호스트가 호출을 보내기 전에 사용자의 동의를 받아야 하며, 호출을 받으면 서버가 같은 API 요청을 실행하고 결과를 반환합니다.',
         ],
       },
       whenDirectApiSimpler: {
@@ -2229,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**여러 AI 클라이언트가 같은 도구를 필요로 함:** 서로 다른 AI 애플리케이션 두 개 이상(예: 채팅 어시스턴트와 별도의 코딩 에이전트)이 모두 같은 기반 시스템을 호출해야 한다면, 두 개의 별도 통합을 작성하고 유지보수하는 대신 하나의 MCP 서버가 둘 다를 지원할 수 있습니다.',
           '**범용 로컬 AI 에이전트 구축:** 파일 접근, 검색, 캘린더, 내부 시스템 등 다양한 도구와 함께 작동하도록 설계된 에이전트는 MCP의 표준 발견 메커니즘의 혜택을 받습니다. 도구마다 맞춤 처리 코드를 작성하는 대신 에이전트를 새 MCP 서버로 향하게 하는 것만으로 새로운 도구를 추가할 수 있습니다.',
-          '**발견 가능성이 중요함:** MCP는 클라이언트가 연결 시점에 서버가 어떤 기능을 노출하는지 질의할 수 있게 해주며, 그 기능을 미리 클라이언트에 하드코딩해 둘 필요가 없습니다——사용 가능한 도구 집합이 시간이 지나면서 변하거나 늘어날 때 유용합니다.',
+          '**탐색 가능성이 중요한 경우:** MCP를 사용하면 클라이언트가 실행 중에 서버가 제공하는 기능을 조회할 수 있어 클라이언트에 미리 고정해 둘 필요가 없습니다. 사용 가능한 도구가 바뀌거나 늘어나는 경우에 유용합니다.',
           '**도구 구축과 AI 애플리케이션 구축을 분리하고 싶음:** MCP를 사용하면 한 팀이 도구 서버를 구축하고 유지보수하면서, 그것을 사용할 수도 있는 모든 AI 클라이언트 구축 팀과 긴밀히 조율할 필요가 없어집니다.',
           '**향후 AI 클라이언트를 위한 재사용성:** 오늘은 하나의 AI 클라이언트만 어떤 도구를 사용하더라도, 미리 이를 MCP 서버로 표준화해두면 나중에 두 번째 클라이언트가 같은 기능을 필요로 할 때 재작업을 피할 수 있습니다.',
         ],
@@ -2243,11 +2884,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 요인: '구축 복잡도', '직접 API 통합': '낮음 / 더 빠르게 구축', 'MCP 서버': '높음 — 별도 서버를 구축·운영해야 함' },
           { 요인: '재사용성', '직접 API 통합': '단일 앱/클라이언트에 묶임', 'MCP 서버': '여러 AI 클라이언트에서 재사용 가능' },
-          { 요인: '발견 가능성', '직접 API 통합': '클라이언트에 하드코딩됨', 'MCP 서버': '클라이언트가 연결 시 도구를 발견' },
+          { 요인: '발견 가능성', '직접 API 통합': '클라이언트에 하드코딩됨', 'MCP 서버': '클라이언트가 실행 중 도구 탐색' },
           { 요인: '실행 중인 프로세스', '직접 API 통합': '앱 외에 추가로 필요 없음', 'MCP 서버': '실행 중인 서버 프로세스가 필요' },
           { 요인: '지연 시간', '직접 API 통합': '한 단계 적고 보통 더 빠름', 'MCP 서버': '프로토콜 단계가 하나 늘고 보통 오버헤드가 작음' },
           { 요인: '도구 성숙도', '직접 API 통합': '성숙하고 문서화가 잘됨', 'MCP 서버': '더 새롭고 표준화가 진행 중' },
           { 요인: '가장 적합한 상황', '직접 API 통합': '단일 앱, 단일 클라이언트, 좁은 범위', 'MCP 서버': '여러 클라이언트/에이전트, 다양한 도구' },
+          { '요인': '인터페이스를 정하는 주체', '직접 API 통합': '각 제공업체', 'MCP 서버': 'MCP 사양' },
+          { '요인': '메시지 형식', '직접 API 통합': 'REST, GraphQL, gRPC 등', 'MCP 서버': 'JSON-RPC' },
         ],
       },
       localAiMcpSupport: {
@@ -2256,6 +2899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**많은 로컬 AI 도구가 MCP 클라이언트 또는 서버 지원을 추가하기 시작하여, 로컬에서 실행되는 모델이 동일한 표준화된 프로토콜을 사용해 외부 도구에 연결할 수 있게 되었습니다——다만 지원 여부는 도구와 설정에 따라 다르므로, 이를 신뢰하기 전에 사용할 구체적인 도구를 확인해야 합니다.** 로컬 AI 생태계에서 MCP 지원은 보편적이지도 균일하지도 않습니다. 어떤 도구는 MCP 클라이언트 지원(로컬 AI 어시스턴트가 외부 MCP 서버에 연결할 수 있음)을 제공하고, 어떤 도구는 MCP 서버 지원(로컬 도구 자체의 기능을 다른 MCP 클라이언트에 노출함)을 제공하며, 둘 다 제공하거나 둘 다 제공하지 않는 도구도 있습니다.',
           '이런 상황은 각 프로젝트가 지원을 추가하거나 확장함에 따라 계속 변하기 때문에, 특정 기능이 있다고 가정하기보다는 사용할 구체적인 로컬 AI 도구 자체의 문서나 릴리스 노트에서 현재의 MCP 지원 상태를 확인하는 것이 신뢰할 수 있는 방법입니다. MCP 서버에 연결된 로컬 AI 에이전트를 실제로 구성하는 방법은 구체적인 서버 설정 단계를 다루는 [MCP를 활용한 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp)를 참고하세요.',
+          '문서화된 예로, [LM Studio는 자신을 MCP 호스트로 설명하며](https://lmstudio.ai/docs/app/mcp) 로컬과 원격 MCP 서버를 모두 지원합니다. 해당 문서는 신뢰할 수 없는 출처의 MCP 서버는 절대 설치하지 말라고 안내합니다. 일부 서버는 코드를 실행하고 로컬 파일에 접근하며 네트워크 연결을 사용할 수 있기 때문입니다.',
         ],
       },
       securityConsiderations: {
@@ -2267,6 +2911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '도구가 실제로 필요로 하는 구체적인 권한만 부여하세요(쓰기 접근이 필요 없는 경우 읽기 전용 접근, 광범위한 API 키 대신 범위가 제한된 키).',
           'MCP 서버를 네트워크로 접근 가능한 다른 모든 서비스와 똑같이 취급하세요: 무엇을 할 수 있는지, 누가 접근할 수 있는지, 어떤 자격 증명을 보유하는지 검토하세요.',
           'AI 클라이언트가 어떤 도구와 서버에 연결되어 있는지 기록해 두세요. 연결된 도구가 많은 에이전트일수록 취할 수 있는 행동의 범위도 그만큼 넓어집니다.',
+          'MCP 사양에 따르면 호스트는 도구를 실행하기 전에 사용자의 명시적 동의를 받아야 하며, 신뢰할 수 있는 서버에서 온 것이 아니라면 도구 설명을 신뢰하지 않아야 합니다. 프로토콜 자체는 이를 강제할 수 없으므로 사용하는 클라이언트의 구현 방식을 확인하십시오.',
           '이는 일반적인 지침이며 특정 구현에 대한 보안 감사가 아닙니다——실제로 배포하는 구체적인 도구와 서버의 문서와 설정을 검토하세요.',
         ],
       },
@@ -2288,6 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[OpenAI 호환 API 및 함수 호출 가이드](/ko/local-llms/local-llm-openai-compatible-api) — MCP가 보통 그 위에 구축되는 `tools=[]` 함수 호출 계층의 실전 메커니즘.',
           '[MCP를 활용한 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp) — 로컬 AI 에이전트를 위한 MCP 서버 설정을 다루는 실전 가이드.',
+          '[MCP 사양의 변경 사항](/ko/power-local-llm/mcp-spec-changes-local-ai) — 무상태 요청, 지원 중단 기능, 로컬 AI 환경에 미치는 영향.',
         ],
       },
       faq: {
@@ -2326,6 +2972,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'MCP 서버는 별도의 프로세스로 계속 실행되어야 하나요?',
             a: '보통 그렇습니다——MCP 서버는 대개 AI 클라이언트가 연결할 수 있도록 시작되고 계속 실행 상태를 유지해야 하는(또는 필요 시 구동되는) 별도의 프로세스입니다. 이는 자체 애플리케이션 내부에서 직접 API를 호출하는 것과 비교해 MCP 설정이 추가하는 주요 인프라 요소 중 하나입니다.',
           },
+          {
+            q: 'MCP와 REST API의 차이는 무엇입니까?',
+            a: 'REST API는 제공업체별 HTTP 엔드포인트 모음으로, 코드가 직접 호출합니다. MCP는 AI 애플리케이션이 도구를 찾고 호출하는 공통 프로토콜이며, MCP 서버는 실제 작업을 위해 REST API를 호출하는 경우가 많습니다.',
+          },
+          {
+            q: 'MCP 서버는 API입니까?',
+            a: '넓은 의미에서는 그렇습니다. 요청을 받아 응답을 돌려줍니다. 차이는 메시지 형식과 도구를 찾고 호출하는 방법을 MCP 사양이 정한다는 점입니다. 원격 서버는 HTTP 엔드포인트를 사용하고, 로컬 서버는 네트워크 엔드포인트 없이 표준 입출력으로 통신할 수 있습니다.',
+          },
+          {
+            q: 'MCP는 직접 API 호출보다 느리거나 비쌉니까?',
+            a: '그럴 수 있습니다. MCP는 프로토콜 단계가 하나 추가되고, 호스트가 도구의 이름, 설명, 입력 스키마를 모델에 전달하므로 컨텍스트와 토큰을 차지합니다. 연결한 도구가 많을수록 영향이 커집니다. 직접 작성한 코드의 고정된 호출에는 모델의 판단이 전혀 필요 없습니다.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[Model Context Protocol 사양](https://modelcontextprotocol.io/specification) — 역할, 서버 기능, 보안 원칙.',
+          '[아키텍처 개요](https://modelcontextprotocol.io/docs/learn/architecture) — 호스트, 클라이언트, 서버, 전송 방식, 무상태 요청.',
+          '[Anthropic: Agentic AI Foundation에 MCP 기증](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)',
+          '[LM Studio 문서: MCP](https://lmstudio.ai/docs/app/mcp)',
         ],
       },
     },
@@ -2338,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/local-llms/mcp-vs-api-explained',
       inLanguage: 'ko',
       datePublished: '2026-09-14',
-      dateModified: '2026-09-14',
+      dateModified: '2026-12-14',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
