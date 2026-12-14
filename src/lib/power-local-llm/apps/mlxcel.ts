@@ -14,16 +14,19 @@ export const app: ToolRecord = {
   slug: 'mlxcel',
   name: 'mlxcel',
   categories: ['inference-engines'],
-  interfaces: ['cli'],
+  interfaces: ['cli', 'web'], // bundled WebUI behind --webui since v0.8.0, verified 2026-12-14
+  installEffort: 'one-command',
+  installEvidence: 'README: brew install lablup/tap/mlxcel (Formula requires arm64 + macOS Sonoma); release zips for Linux; checked 2026-12-14',
+  installOn: ['mac'],
   exposesApi: true, // seeded 2026-11-01 from the former `api-servers` category (taxonomy v2: API serving is a facet, not a category)
   locality: 'local',
-  platforms: ['mac', 'linux'], // README: Apple Silicon (Metal) is the primary target, Linux/NVIDIA CUDA is a secondary target, experimental AMD ROCm; no Windows support documented, verified 2026-09-18
+  platforms: ['mac', 'linux', 'windows'], // README 2026-12-14: Apple Silicon primary, Linux CUDA secondary, ROCm on Linux+Windows (source build), Windows CUDA experimental
   worksWith: null,
   engine: 'builtin',
   license: 'Apache-2.0', // verified 2026-09-18
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // README ships an `mlxcel inspect` command specifically because requirements vary per model (0.8B to 120B tested) — no single documented floor, verified 2026-09-18
-  stars: 467, // github.com/lablup/mlxcel, verified 2026-09-18
+  stars: 514, // github.com/lablup/mlxcel, verified 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'serve', 'image'],
@@ -40,10 +43,10 @@ export const app: ToolRecord = {
     ko: 'Apple 실리콘과 NVIDIA CUDA에서 LLM, VLM, 임베딩, 오디오를 처리하는 고성능 Rust 네이티브 추론 런타임.',
   },
   reviewSlug: 'mlxcel-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v0.7.0', versionSourceUrl: 'https://github.com/lablup/mlxcel/releases/tag/v0.7.0' },
+  pqReview: { date: '2026-12-14', version: 'v0.9.0', versionSourceUrl: 'https://github.com/lablup/mlxcel/releases/tag/v0.9.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, distributed: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-12-14', // GitHub API (latest release or push, whichever is newer), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/lablup/mlxcel',
 }
