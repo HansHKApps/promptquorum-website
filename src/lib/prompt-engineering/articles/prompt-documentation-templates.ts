@@ -37,6 +37,35 @@ system prompt version, user prompt version
 Model change, failed test, or a new input type
 `;
 
+const FILLED_EXAMPLE = `# Prompt: support-ticket-summary (illustrative example)
+Purpose: summarise a support ticket in 3 bullet points
+Owner: support tooling team
+Target model: <model ID>
+Version: 1.1
+
+## Inputs
+ticket_text: plain text, required
+language: language code, optional, default "en"
+
+## Output
+3 bullets, each under 20 words: problem, what was tried, next step
+
+## Bad input
+ticket_text is empty -> reply NO_CONTENT
+Text is not a support ticket -> reply NOT_A_TICKET
+
+## Non-goals
+No reply drafting, no priority score, no guessing the cause
+
+## Version 1.1
+What changed: added the "what was tried" bullet
+Why: the person taking over needs it before escalating
+Test result: <passed> of <total> golden examples
+
+## Review trigger
+Model change, failed golden example, new ticket channel
+`;
+
 const OG_SLUG = keyToSlug('prompt-documentation-templates');
 
 export const article: Partial<Record<Language, PEArticle>> = {
@@ -69,6 +98,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Why Undocumented Prompts Break Teams', anchor: 'why_documentation' },
       { label: '6 Prompt Documentation Templates', anchor: 'six_templates' },
       { label: 'A Copyable Prompt Documentation Template', anchor: 'copy_template' },
+      { label: "A Filled-In Prompt Documentation Example", anchor: 'filled_example' },
       { label: 'Where to Store Prompt Documentation', anchor: 'storage_options' },
       { label: 'Common Documentation Mistakes', anchor: 'common_doc_mistakes' },
       { label: 'Frequently Asked Questions', anchor: 'faq' },
@@ -83,7 +113,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt Documentation Templates: 6 Reusable Formats for Teams',
       description: '6 prompt documentation templates: One-Liner Card, Version Block, Test Suite Header, Decision Log, Change Rationale, API Config Block. Under 10 minutes each.',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['prompt documentation', 'prompt templates', 'prompt management', 'prompt engineering team', 'prompt version control'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -160,6 +190,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "A Filled-In Prompt Documentation Example",
+        content: [
+          "**A filled-in record shows how much detail is enough: one line per field, and two extra blocks for bad input and non-goals.** The example below is illustrative; replace the placeholders in angle brackets with your own model ID and test counts.",
+          "The bad-input block says what the prompt should return when the input is empty or off-topic, so a tester can check it. The non-goals block lists what the prompt should not do, which helps a later editor avoid widening its job by accident.",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'Where to Store Prompt Documentation',
@@ -216,6 +256,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'What is a prompt documentation template?', a: 'A fixed set of fields you fill in for each prompt: purpose, target model, author, date, input variables, expected output, test criteria and change history. It documents a prompt; it is not the prompt itself.' },
           { q: 'Can I use these templates in PromptHub?', a: 'Yes. PromptHub keeps version history and logs changes to prompts, parameters and models when you open a merge request. Keep the fields it does not have, such as the change rationale, in your own template or the merge request discussion.' },
           { q: 'Can I use these templates for prompts that generate code documentation?', a: 'Yes. A prompt that writes docstrings or README text is documented like any other: record the input (file or function), the required output format, a few golden input and output pairs, and known failure modes such as describing behaviour the code does not have.' },
+          { q: "Should prompt documentation record non-goals and bad input?", a: "Yes, for prompts that are reused or run in production. Write one line on what the prompt returns for empty or off-topic input and one line on what it should not do. Both give a reviewer something concrete to check." },
         ],
       },
       related_reading: {
@@ -250,10 +291,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     theme: 'Team-Steuerung',
     designSkin: 'hub',
     heroImage: '/images/prompt-documentation-templates-overview-hero-de.webp',
-    title: 'Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate (2026)',
+    title: 'Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate',
     seoTitle: 'Prompt-Dokumentationsvorlagen: 6 Formate für Teams',
     intro: 'Undokumentierte Prompts scheitern lautlos, werden dupliziert und können nicht auditiert werden. Sechs wiederverwendbare Dokumentationsvorlagen decken jeden Lebenszyklus-Abschnitt ab — von einfachen Einzeilern bis zu versionierten Produktions-Prompts mit Prüfverlauf.',
-    metaDescription: '6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung und API-Block. Unter 10 Minuten.',
+    metaDescription: '6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung, API-Block. In 10 Minuten.',
     ogDescription: 'Prompts in 6 Formaten dokumentieren: von Einzeiler-Karten für schnelle Speicherungen bis zu API-Konfigurationsblöcken für die Produktion. Dokumentation direkt beim Prompt aufbewahren.',
     twitterDescription: 'Undokumentierte Prompts scheitern lautlos. 6 Vorlagen, jeweils unter 10 Minuten. Von der Einzeiler-Karte bis zum API-Konfigurationsblock.',
     publishDate: '2026-05-02',
@@ -273,6 +314,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Warum undokumentierte Prompts Teams zerstören', anchor: 'why_documentation' },
       { label: '6 Prompt-Dokumentationsvorlagen', anchor: 'six_templates' },
       { label: 'Vorlage zur Prompt-Dokumentation zum Kopieren', anchor: 'copy_template' },
+      { label: "Ausgefülltes Beispiel einer Prompt-Dokumentation", anchor: 'filled_example' },
       { label: 'Wo Prompt-Dokumentation gespeichert werden soll', anchor: 'storage_options' },
       { label: 'Häufige Dokumentationsfehler', anchor: 'common_doc_mistakes' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
@@ -284,10 +326,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '@type': 'TechArticle',
       url: 'https://www.promptquorum.com/de/prompt-engineering/prompt-documentation-templates',
       inLanguage: 'de',
-      headline: 'Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate (2026)',
+      headline: 'Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate',
       description: '6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung und API-Konfigurationsblock.',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['Prompt-Dokumentation', 'Prompt-Vorlagen', 'Prompt-Management', 'Prompt-Engineering-Team'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -364,6 +406,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "Ausgefülltes Beispiel einer Prompt-Dokumentation",
+        content: [
+          "**Ein ausgefüllter Eintrag zeigt, wie viel Detail genügt: eine Zeile pro Feld und zwei Zusatzblöcke für fehlerhafte Eingaben und Nicht-Ziele.** Das folgende Beispiel dient der Veranschaulichung; ersetzen Sie die Platzhalter in spitzen Klammern durch Ihre Modell-ID und Ihre Testzahlen.",
+          "Der Block zu fehlerhaften Eingaben legt fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgeben soll, damit es sich testen lässt. Der Block „Nicht-Ziele“ nennt, was der Prompt nicht tun soll, und hilft späteren Bearbeitern, seine Aufgabe nicht versehentlich auszuweiten.",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'Wo Prompt-Dokumentation gespeichert werden soll',
@@ -420,6 +472,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Kann ich diese Vorlagen in PromptHub verwenden?', a: 'Ja. PromptHub führt einen Versionsverlauf und protokolliert bei einem Merge-Request Änderungen an Prompt, Parametern und Modell. Felder, die dort fehlen, etwa die Änderungsbegründung, halten Sie in Ihrer Vorlage oder in der Diskussion zum Merge-Request fest.' },
           { q: 'Was ist eine Vorlage für die Prompt-Dokumentation?', a: 'Ein fester Satz von Feldern, die Sie für jeden Prompt ausfüllen: Zweck, Zielmodell, Autor, Datum, Eingabevariablen, erwartete Ausgabe, Testkriterien und Änderungsverlauf. Sie dokumentiert einen Prompt und ist nicht der Prompt selbst.' },
           { q: 'Eignen sich die Vorlagen auch für Prompts, die Code-Dokumentation erzeugen?', a: 'Ja. Ein Prompt, der Docstrings oder README-Texte schreibt, wird wie jeder andere dokumentiert: Eingabe (Datei oder Funktion), geforderte Ausgabeform, einige Golden-Examples und bekannte Fehlermuster, etwa beschriebenes Verhalten, das der Code nicht hat.' },
+          { q: "Gehören Nicht-Ziele und fehlerhafte Eingaben in die Prompt-Dokumentation?", a: "Ja, bei Prompts, die wiederverwendet werden oder produktiv laufen. Halten Sie in je einer Zeile fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgibt und was er nicht tun soll. Beides gibt Prüfern etwas Konkretes zum Kontrollieren." },
         ],
       },
       related_reading: {
@@ -478,6 +531,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Por qué los prompts sin documentar rompen los equipos', anchor: 'why_documentation' },
       { label: '6 plantillas de documentación de prompts', anchor: 'six_templates' },
       { label: 'Plantilla de documentación de prompts para copiar', anchor: 'copy_template' },
+      { label: "Ejemplo completado de documentación de un prompt", anchor: 'filled_example' },
       { label: 'Dónde almacenar la documentación de prompts', anchor: 'storage_options' },
       { label: 'Errores comunes de documentación', anchor: 'common_doc_mistakes' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
@@ -492,7 +546,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Plantillas de documentación de prompts: 6 formatos reutilizables para equipos',
       description: '6 plantillas de documentación de prompts: Tarjeta One-Liner, Bloque de Versión, Encabezado de Suite de Pruebas, Registro de Decisiones, Justificación de Cambio, Bloque de Config API.',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['documentación de prompts', 'plantillas de prompts', 'gestión de prompts', 'equipo de prompt engineering'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -569,6 +623,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "Ejemplo completado de documentación de un prompt",
+        content: [
+          "**Una ficha completada muestra cuánto detalle basta: una línea por campo y dos bloques adicionales para entradas erróneas y no objetivos.** El ejemplo siguiente es ilustrativo; sustituye los marcadores entre corchetes angulares por tu ID de modelo y tus recuentos de pruebas.",
+          "El bloque de entradas erróneas indica qué debe devolver el prompt cuando la entrada está vacía o es ajena al tema, de modo que se pueda probar. El bloque de no objetivos enumera lo que el prompt no debe hacer y ayuda a que un editor posterior no amplíe su tarea sin querer.",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'Dónde almacenar la documentación de prompts',
@@ -625,6 +689,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '¿Puedo usar estas plantillas en PromptHub?', a: 'Sí. PromptHub guarda el historial de versiones y, al abrir una merge request, registra los cambios en prompts, parámetros y modelos. Los campos que no tenga, como la justificación del cambio, anótalos en tu plantilla o en la discusión de la merge request.' },
           { q: '¿Qué es una plantilla de documentación de prompts?', a: 'Un conjunto fijo de campos que se rellena para cada prompt: propósito, modelo objetivo, autor, fecha, variables de entrada, salida esperada, criterios de prueba e historial de cambios. No es lo mismo que una plantilla de prompts: documenta el prompt, no lo sustituye.' },
           { q: '¿Sirven estas plantillas para prompts que generan documentación de código?', a: 'Sí. Un prompt que escribe docstrings o un README se documenta como cualquier otro: la entrada (archivo o función), el formato de salida exigido, algunos ejemplos golden y los modos de fallo conocidos, como describir un comportamiento que el código no tiene.' },
+          { q: "¿La documentación de un prompt debe recoger los no objetivos y las entradas erróneas?", a: "Sí, en los prompts que se reutilizan o se ejecutan en producción. Escribe una línea sobre qué devuelve el prompt ante una entrada vacía o ajena al tema y otra sobre lo que no debe hacer. Ambas dan al revisor algo concreto que comprobar." },
         ],
       },
       related_reading: {
@@ -683,6 +748,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'لماذا تُدمِّر الأوامر غير الموثقة الفرق', anchor: 'why_documentation' },
       { label: '6 قوالب لتوثيق الأوامر', anchor: 'six_templates' },
       { label: 'قالب توثيق أوامر جاهز للنسخ', anchor: 'copy_template' },
+      { label: "مثال معبأ لتوثيق أمر", anchor: 'filled_example' },
       { label: 'أين تحفظ توثيق الأوامر', anchor: 'storage_options' },
       { label: 'أخطاء التوثيق الشائعة', anchor: 'common_doc_mistakes' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
@@ -697,7 +763,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'قوالب توثيق الأوامر: 6 تنسيقات قابلة لإعادة الاستخدام للفرق',
       description: '6 قوالب لتوثيق الأوامر: بطاقة السطر الواحد، كتلة الإصدار، رأس مجموعة الاختبار، سجل القرارات، مبرر التغيير، كتلة تهيئة API.',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['توثيق الأوامر', 'قوالب الأوامر', 'إدارة الأوامر', 'فرق هندسة الأوامر'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -774,6 +840,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "مثال معبأ لتوثيق أمر",
+        content: [
+          "**يوضح السجل المعبأ مقدار التفصيل الكافي: سطر واحد لكل حقل، مع كتلتين إضافيتين للإدخال غير الصالح ولما لا يُطلب من الأمر.** المثال أدناه للتوضيح فقط؛ استبدل العناصر النائبة بين قوسي الزاوية بمعرّف النموذج وأعداد الاختبارات لديك.",
+          "تحدد كتلة الإدخال غير الصالح ما ينبغي أن يعيده الأمر عندما يكون الإدخال فارغاً أو خارج الموضوع، ليتمكن المختبِر من التحقق منه. وتسرد كتلة غير المطلوب ما لا ينبغي للأمر فعله، مما يساعد من يعدّله لاحقاً على تجنب توسيع مهمته دون قصد.",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'أين تحفظ توثيق الأوامر',
@@ -824,12 +900,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'لماذا تحتاج الأوامر إلى توثيق؟', a: 'الأوامر غير الموثقة لا يمكن مراجعتها أو تدقيقها أو إعادة إنتاجها. عندما يغير المؤلف الأمر دون ترك أي سجل، لا يستطيع الفريق تشخيص التراجعات، ولا العودة إلى إصدار معروف بأنه جيد، ولا استقطاب أعضاء جدد.' },
           { q: 'ما هو الحد الأدنى من التوثيق الذي يحتاجه الأمر؟', a: 'الحد الأدنى هو بطاقة سطر واحد: غرض الأمر (جملة واحدة)، النموذج المستهدف، تاريخ الإنشاء، والمؤلف. تستغرق دقيقتين للكتابة وتمنع أحد إخفاقات التوثيق الشائعة — الأوامر التي يكون غرضها مجهولاً بعد 6 أشهر.' },
           { q: 'أين يجب تخزين توثيق الأوامر؟', a: 'خزّن توثيق الأوامر في الموقع ذاته الذي يوجد فيه الأمر. يعمل Git للأوامر المخزنة كملفات كود. يوفر PromptHub تخزيناً منظماً مع سجل الإصدارات وطلبات الدمج للمراجعة. يعمل Notion للفرق التي تدير الأوامر كوثائق، ويحتفظ بسجل الصفحات لكنه غير مصمم لإدارة إصدارات الأوامر.' },
-          { q: 'ما مدى التفصيل الذي يجب أن يكون عليه مبرر التغيير؟', a: 'ثلاثة أسطر: ما الذي تغير (جملة واحدة)، السبب (المشكلة التي يحلها التغيير)، والاختبار الذي أكد أنه نجح. الفرق التي تتجاهل "السبب" تعود حتماً إلى النمط القديم عند مغادرة المؤلف.' },
+          { q: 'ما مدى التفصيل الذي يجب أن يكون عليه مبرر التغيير؟', a: 'ثلاثة أسطر: ما الذي تغير (جملة واحدة)، السبب (المشكلة التي يحلها التغيير)، والاختبار الذي أكد أنه نجح. الفرق التي تتجاهل "السبب" تميل إلى العودة إلى النمط القديم عند مغادرة المؤلف.' },
           { q: 'ما القالب الذي يجب أن أستخدمه لأمر جديد؟', a: 'ابدأ ببطاقة السطر الواحد. إذا ذهب الأمر إلى الإنتاج، انتقل إلى كتلة الإصدار. إذا كان لديه حالات اختبار متعددة، أضف رأس مجموعة الاختبار. إذا كان يتطلب قراراً غير واضح في التصميم، أضف سجل القرارات.' },
           { q: 'كم مرة يجب أن أحدّث توثيق الأوامر؟', a: 'حدّثه في كل مرة يتغير فيها نص الأمر. أضف زيادة في الإصدار وإدخال مبرر تغيير لكل تعديل جوهري. لا تحدّث التوثيق بأثر رجعي.' },
           { q: 'هل يمكنني استخدام هذه القوالب في PromptHub؟', a: 'نعم. يحفظ PromptHub سجل الإصدارات ويسجل تغييرات الأوامر والمعاملات والنماذج عند فتح طلب دمج. أما الحقول غير المتوفرة فيه، مثل مبرر التغيير، فاحتفظ بها في قالبك أو في نقاش طلب الدمج.' },
           { q: 'ما هو قالب توثيق الأوامر؟', a: 'مجموعة ثابتة من الحقول تملؤها لكل أمر: الغرض، النموذج المستهدف، المؤلف، التاريخ، متغيرات الإدخال، المخرجات المتوقعة، معايير الاختبار وسجل التغييرات. القالب يوثق الأمر وليس هو الأمر نفسه.' },
           { q: 'هل تصلح هذه القوالب للأوامر التي تولّد توثيق الشيفرة؟', a: 'نعم. الأمر الذي يكتب docstrings أو ملف README يوثَّق مثل غيره: الإدخال (ملف أو دالة)، صيغة المخرجات المطلوبة، بعض الأمثلة الذهبية، وأوضاع الفشل المعروفة مثل وصف سلوك لا وجود له في الشيفرة.' },
+          { q: "هل يجب أن يسجل توثيق الأمر ما ليس مطلوباً منه وكيفية التعامل مع الإدخال غير الصالح؟", a: "نعم، للأوامر المعاد استخدامها أو العاملة في الإنتاج. اكتب سطراً عما يعيده الأمر عند إدخال فارغ أو خارج الموضوع، وسطراً عما لا ينبغي له فعله. كلاهما يمنح المراجع شيئاً محدداً للتحقق منه." },
         ],
       },
       related_reading: {
@@ -866,9 +943,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/prompt-documentation-templates-overview-hero-pt.webp',
     title: 'Modelos de documentação de prompts: 6 formatos reutilizáveis para equipes',
-    seoTitle: 'Documentação de prompts: 6 modelos para equipes',
+    seoTitle: 'Documentação de prompts: 6 modelos para sua equipe',
     intro: 'Os prompts sem documentação falham silenciosamente, são duplicados e não podem ser auditados. Seis modelos de documentação reutilizáveis cobrem cada etapa do ciclo de vida de um prompt — de one-liners de uso único a prompts de produção versionados com histórico de revisões.',
-    metaDescription: '6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Menos de 10 min.',
+    metaDescription: '6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Com exemplo já preenchido.',
     ogDescription: 'Documente prompts em 6 formatos: de cartões one-liner para salvamento rápido a blocos de configuração API para produção. Armazene junto aos prompts, não separadamente.',
     twitterDescription: 'Os prompts sem documentação falham silenciosamente. 6 modelos, menos de 10 minutos cada. Do Cartão One-Liner ao Bloco de Config API.',
     publishDate: '2026-05-02',
@@ -888,6 +965,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Por que os prompts sem documentação quebram as equipes', anchor: 'why_documentation' },
       { label: '6 modelos de documentação de prompts', anchor: 'six_templates' },
       { label: 'Modelo de documentação de prompts para copiar', anchor: 'copy_template' },
+      { label: "Exemplo preenchido de documentação de prompt", anchor: 'filled_example' },
       { label: 'Onde armazenar a documentação de prompts', anchor: 'storage_options' },
       { label: 'Erros comuns de documentação', anchor: 'common_doc_mistakes' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
@@ -902,7 +980,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Modelos de documentação de prompts: 6 formatos reutilizáveis para equipes',
       description: '6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Cabeçalho de Suite de Testes, Registro de Decisões, Justificativa de Mudança, Bloco de Config API.',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['documentação de prompts', 'modelos de prompts', 'gerenciamento de prompts', 'equipe de prompt engineering'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -979,6 +1057,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "Exemplo preenchido de documentação de prompt",
+        content: [
+          "**Um registro preenchido mostra quanto detalhe basta: uma linha por campo e dois blocos extras para entradas inválidas e não objetivos.** O exemplo abaixo é ilustrativo; substitua os marcadores entre sinais de menor e maior pelo ID do seu modelo e pelas suas contagens de testes.",
+          "O bloco de entrada inválida diz o que o prompt deve retornar quando a entrada está vazia ou fora do assunto, para que isso possa ser testado. O bloco de não objetivos lista o que o prompt não deve fazer e ajuda quem editar depois a não ampliar a tarefa sem querer.",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'Onde armazenar a documentação de prompts',
@@ -1035,6 +1123,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Posso usar esses modelos no PromptHub?', a: 'Sim. O PromptHub mantém o histórico de versões e, ao abrir uma merge request, registra as mudanças em prompts, parâmetros e modelos. Campos que ele não tenha, como a justificativa da mudança, registre no seu modelo ou na discussão da merge request.' },
           { q: 'O que é um modelo de documentação de prompts?', a: 'Um conjunto fixo de campos preenchido para cada prompt: propósito, modelo alvo, autor, data, variáveis de entrada, saída esperada, critérios de teste e histórico de mudanças. Ele documenta o prompt; não é o próprio prompt.' },
           { q: 'Esses modelos servem para prompts que geram documentação de código?', a: 'Sim. Um prompt que escreve docstrings ou um README é documentado como qualquer outro: a entrada (arquivo ou função), o formato de saída exigido, alguns exemplos golden e os modos de falha conhecidos, como descrever um comportamento que o código não tem.' },
+          { q: "A documentação de prompts deve registrar não objetivos e entradas inválidas?", a: "Sim, para prompts reutilizados ou em produção. Escreva uma linha sobre o que o prompt retorna para uma entrada vazia ou fora do assunto e outra sobre o que ele não deve fazer. As duas dão ao revisor algo concreto para verificar." },
         ],
       },
       related_reading: {
@@ -1093,6 +1182,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Pourquoi les prompts non documentés font échouer les équipes', anchor: 'why_documentation' },
       { label: '6 modèles de documentation des prompts', anchor: 'six_templates' },
       { label: 'Un modèle de documentation de prompt à copier', anchor: 'copy_template' },
+      { label: "Exemple rempli de documentation d’un prompt", anchor: 'filled_example' },
       { label: 'Où stocker la documentation des prompts', anchor: 'storage_options' },
       { label: 'Erreurs courantes de documentation', anchor: 'common_doc_mistakes' },
       { label: 'Questions fréquentes', anchor: 'faq' },
@@ -1107,7 +1197,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Modèles de documentation des prompts : 6 formats réutilisables pour les équipes',
       description: '6 modèles de documentation des prompts : Fiche one-liner, Bloc de version, En-tête de suite de tests, Journal de décision, Justification de changement, Bloc de config API.',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['documentation des prompts', 'modèles de prompts', 'gestion des prompts', 'équipe prompt engineering'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -1184,6 +1274,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "Exemple rempli de documentation d’un prompt",
+        content: [
+          "**Une fiche remplie montre le niveau de détail suffisant : une ligne par champ, plus deux blocs pour les entrées incorrectes et les non-objectifs.** L’exemple ci-dessous est illustratif ; remplacez les éléments entre chevrons par l’identifiant de votre modèle et vos nombres de tests.",
+          "Le bloc sur les entrées incorrectes indique ce que le prompt doit renvoyer quand l’entrée est vide ou hors sujet, afin que cela puisse être testé. Le bloc des non-objectifs liste ce que le prompt ne doit pas faire et évite qu’une modification ultérieure élargisse sa tâche par accident.",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'Où stocker la documentation des prompts',
@@ -1240,6 +1340,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Quel niveau de détail pour une justification de changement ?', a: 'Trois lignes : ce qui a changé, pourquoi (le problème résolu) et quel test a confirmé le résultat. Sans le « pourquoi », une équipe revient souvent à l\'ancien modèle après le départ de l\'auteur.' },
           { q: 'Qu\'est-ce qu\'un modèle de documentation de prompt ?', a: 'Un ensemble fixe de champs à remplir pour chaque prompt : objectif, modèle cible, auteur, date, variables d\'entrée, sortie attendue, critères de test et historique des changements. Il documente le prompt, il n\'est pas le prompt.' },
           { q: 'Ces modèles conviennent-ils aux prompts qui génèrent de la documentation de code ?', a: 'Oui. Un prompt qui rédige des docstrings ou un README se documente comme les autres : l\'entrée (fichier ou fonction), le format de sortie exigé, quelques exemples golden et les modes d\'échec connus, comme la description d\'un comportement absent du code.' },
+          { q: "Faut-il documenter les non-objectifs et les entrées incorrectes d’un prompt ?", a: "Oui, pour les prompts réutilisés ou en production. Notez en une ligne ce que le prompt renvoie pour une entrée vide ou hors sujet, et en une autre ce qu’il ne doit pas faire. Le relecteur dispose ainsi d’éléments concrets à vérifier." },
         ],
       },
       related_reading: {
@@ -1297,6 +1398,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: '文書化されていないPromptがなぜチームを失敗させるか', anchor: 'why_documentation' },
       { label: '6つのPrompt文書化テンプレート', anchor: 'six_templates' },
       { label: 'コピーして使えるPrompt文書化テンプレート', anchor: 'copy_template' },
+      { label: "記入済みのプロンプト文書化の例", anchor: 'filled_example' },
       { label: 'Prompt文書化の保存場所', anchor: 'storage_options' },
       { label: 'よくある文書化の間違い', anchor: 'common_doc_mistakes' },
       { label: 'よくある質問', anchor: 'faq' },
@@ -1311,7 +1413,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt文書化テンプレート：チーム向け6つの再利用可能フォーマット',
       description: 'チーム向け6つのPrompt文書化テンプレート：ワンライナーカード、バージョンブロック、テストスイートヘッダー、決定ログ、変更理由、APIコンフィグブロック。',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['Prompt文書化', 'Promptテンプレート', 'Prompt管理', 'チームプロンプトエンジニアリング'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -1388,6 +1490,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "記入済みのプロンプト文書化の例",
+        content: [
+          "**記入済みの例を見ると、必要な詳しさがわかります。項目ごとに1行と、不正な入力と対象外を記す2つの追加ブロックです。** 以下はあくまで例示です。山括弧のプレースホルダーは、ご自身のモデルIDとテスト件数に置き換えてください。",
+          "不正な入力のブロックには、入力が空または無関係な場合にプロンプトが何を返すべきかを書き、テストできるようにします。対象外のブロックにはプロンプトがしないことを列挙します。後の編集者が意図せず役割を広げてしまうことを防ぎやすくなります。",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'Prompt文書化の保存場所',
@@ -1444,6 +1556,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '変更理由はどの程度詳しく書くべきですか？', a: '3行で十分です。何を変えたか、なぜか（解決する問題）、どのテストで効果を確認したか。「なぜ」を省くと、作成者の離脱後に以前の形へ戻りがちです。' },
           { q: 'Prompt文書化テンプレートとは何ですか？', a: 'Promptごとに記入する固定の項目一式です。目的、対象モデル、作成者、日付、入力変数、期待する出力、テスト基準、変更履歴を含みます。Promptを記録するもので、Promptそのものではありません。' },
           { q: 'コードの文書を生成するPromptにも使えますか？', a: '使えます。docstringやREADMEを書くPromptも同じように記録します。入力（ファイルや関数）、求める出力形式、ゴールデンサンプル数件、そしてコードにない挙動を説明するといった既知の失敗モードです。' },
+          { q: "プロンプトの文書には、対象外の事項や不正な入力の扱いも記録すべきですか？", a: "はい。再利用するプロンプトや本番で動くプロンプトでは記録します。入力が空または無関係な場合に何を返すかを1行、何をしてはいけないかを1行で書いてください。どちらもレビュー担当者が具体的に確認できる項目になります。" },
         ],
       },
       related_reading: {
@@ -1480,9 +1593,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/prompt-documentation-templates-overview-hero-zh.webp',
     title: 'Prompt文档化模板：团队可复用的6种格式',
-    seoTitle: 'Prompt文档化模板：团队适用的6种格式',
+    seoTitle: 'Prompt文档化模板：团队可复用的6种格式与示例',
     intro: '未经文档化的Prompt会悄无声息地失败、被重复创建，且无法审计。6个可复用的文档化模板覆盖了Prompt的完整生命周期——从一次性单行提示词到带有审查记录的版本化生产Prompt。',
-    metaDescription: '6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块。每个模板10分钟内完成。',
+    metaDescription: '6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块，附填写示例。每个模板10分钟内即可完成。',
     ogDescription: '以6种格式记录Prompt：从快速保存的单行卡片到生产环境的API配置块。将文档与Prompt一起存储，而不是分开存放。',
     twitterDescription: '未文档化的Prompt会悄无声息地失败。6个模板，每种不超过10分钟。从单行卡片到API配置块。',
     publishDate: '2026-05-02',
@@ -1502,6 +1615,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: '未文档化的Prompt为何让团队陷入困境', anchor: 'why_documentation' },
       { label: '6种Prompt文档化模板', anchor: 'six_templates' },
       { label: '可直接复制的Prompt文档模板', anchor: 'copy_template' },
+      { label: "填写完整的提示词文档示例", anchor: 'filled_example' },
       { label: 'Prompt文档的存储位置', anchor: 'storage_options' },
       { label: '常见文档化错误', anchor: 'common_doc_mistakes' },
       { label: '常见问题', anchor: 'faq' },
@@ -1516,7 +1630,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt文档化模板：团队可复用的6种格式',
       description: '6种Prompt文档化模板：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块。',
       datePublished: '2026-05-02',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-14',
       keywords: ['Prompt文档化', 'Prompt模板', 'Prompt管理', '团队提示词工程'],
       mentions: [
         { '@type': 'Thing', name: 'PromptHub' },
@@ -1593,6 +1707,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         codeLanguage: 'markdown',
         codeBlock: COPY_TEMPLATE,
       },
+      filled_example: {
+        id: 'filled_example',
+        title: "填写完整的提示词文档示例",
+        content: [
+          "**一份填写好的记录能说明写到什么程度就够了：每个字段一行，再加“异常输入”和“非目标”两个区块。** 下面的示例仅作说明；请把尖括号中的占位符换成你自己的模型ID和测试数量。",
+          "异常输入区块写明当输入为空或与主题无关时提示词应返回什么，便于测试。非目标区块列出提示词不应做的事，有助于后续编辑者避免无意中扩大它的职责。",
+        ],
+        codeLanguage: 'markdown',
+        codeBlock: FILLED_EXAMPLE,
+      },
       storage_options: {
         id: 'storage_options',
         title: 'Prompt文档的存储位置',
@@ -1649,6 +1773,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Prompt文档变更理由需要多详细？', a: '三行：变更了什么（一句话）、为什么（变更解决的问题）、以及哪个测试确认它有效。' },
           { q: '什么是Prompt文档化模板？', a: '为每个Prompt填写的一组固定字段：用途、目标模型、作者、日期、输入变量、预期输出、测试标准和变更历史。它用来记录Prompt，本身并不是Prompt。' },
           { q: '文档生成类的Prompt模板可以这样记录吗？', a: '可以。生成docstring或README的文档生成提示词与其他Prompt一样记录：输入（文件或函数）、要求的输出格式、几组黄金样例，以及已知失败模式，例如描述了代码并不具备的行为。' },
+          { q: "提示词文档需要记录非目标和异常输入吗？", a: "对于会重复使用或在生产环境运行的提示词，需要记录。用一行写明输入为空或无关时返回什么，再用一行写明它不应做什么。这两项都让审核者有具体内容可查。" },
         ],
       },
       related_reading: {
@@ -1685,9 +1810,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
   designSkin: 'hub',
     heroImage: '/images/prompt-documentation-templates-overview-hero-ko.webp',
   title: '프롬프트 문서화 템플릿: 팀을 위한 6가지 재사용 가능한 형식',
-  seoTitle: '프롬프트 문서화 템플릿: 팀을 위한 6가지 형식',
+  seoTitle: '프롬프트 문서화 템플릿: 팀이 바로 쓰는 6가지 형식',
   intro: '문서화되지 않은 프롬프트는 조용히 고장 나고, 중복 작성되며, 감사가 불가능합니다. 6가지 재사용 가능한 문서화 템플릿이 단일 사용 한 줄짜리부터 검토 이력이 있는 버전 관리된 프로덕션 프롬프트까지 모든 프롬프트 수명 주기 단계를 다룹니다.',
-  metaDescription: '6가지 프롬프트 문서화 템플릿: One-Liner Card, Version Block, Test Suite Header, Decision Log, Change Rationale, API Config. 각각 10분 이내.',
+  metaDescription: '프롬프트 문서화 템플릿 6가지: 한 줄 카드, 버전 블록, 테스트 헤더, 결정 로그, 변경 근거, API 설정. 복사해 쓸 수 있는 작성 예시를 함께 제공합니다.',
   ogDescription: '6가지 형식으로 프롬프트를 문서화하세요: 빠른 저장을 위한 One-Liner Card부터 프로덕션용 API Config Block까지. 별도 시스템이 아닌 프롬프트와 함께 저장하세요.',
   twitterDescription: '문서화되지 않은 프롬프트는 조용히 고장 납니다. 6가지 템플릿, 각각 10분 이내. One-Liner Card부터 API Config Block까지.',
   publishDate: '2026-05-02',
@@ -1707,6 +1832,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     { label: '문서화되지 않은 프롬프트가 팀을 망가뜨리는 이유', anchor: 'why_documentation' },
     { label: '6가지 프롬프트 문서화 템플릿', anchor: 'six_templates' },
     { label: '복사해서 쓰는 프롬프트 문서화 템플릿', anchor: 'copy_template' },
+    { label: "작성 완료된 프롬프트 문서화 예시", anchor: 'filled_example' },
     { label: '프롬프트 문서화 저장 위치', anchor: 'storage_options' },
     { label: '일반적인 문서화 실수', anchor: 'common_doc_mistakes' },
     { label: '자주 묻는 질문', anchor: 'faq' },
@@ -1721,7 +1847,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     headline: '프롬프트 문서화 템플릿: 팀을 위한 6가지 재사용 가능한 형식',
     description: '6가지 프롬프트 문서화 템플릿: One-Liner Card, Version Block, Test Suite Header, Decision Log, Change Rationale, API Config Block. 각각 10분 이내.',
     datePublished: '2026-05-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-14',
     keywords: ['프롬프트 문서화', '프롬프트 템플릿', '프롬프트 관리', '프롬프트 엔지니어링 팀', '프롬프트 버전 관리'],
     mentions: [
       { '@type': 'Thing', name: 'PromptHub' },
@@ -1763,7 +1889,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       ],
       content: [
         '**문서화되지 않은 프롬프트는 세 가지 방식으로 팀을 망가뜨립니다: 조용한 회귀(변경 기록 없음), 중복(팀이 기존 프롬프트를 찾지 못해 다시 작성), 지식 손실(작성자가 떠나면 프롬프트를 유지 관리할 수 없음).** 각 실패는 프롬프트당 5~10분의 문서화로 예방할 수 있습니다.',
-        '가장 비용이 많이 드는 실패는 조용한 회귀입니다. 팀이 하나의 문제를 수정하기 위해 프로덕션 프롬프트를 수정했다가 의도치 않게 다른 문제를 발생시키고, 비교할 기준선이 없습니다. 버전 이력과 Test Suite Header 없이는 회귀를 진단하려면 수동 비교와 추측이 필요합니다.',
+        '조용한 회귀는 가장 비용이 많이 드는 실패인 경우가 많습니다. 팀이 하나의 문제를 수정하기 위해 프로덕션 프롬프트를 수정했다가 의도치 않게 다른 문제를 발생시키고, 비교할 기준선이 없습니다. 버전 이력과 Test Suite Header 없이는 회귀를 진단하려면 수동 비교와 추측이 필요합니다.',
         '한 번 이상 사용되거나, 공유 인프라에 저장되거나, 프로덕션에 배포되는 모든 프롬프트에 문서화를 사용하세요. 단일 세션에서 사용하는 일회성 탐색 프롬프트는 건너뛰어도 됩니다.',
       ],
       callouts: [
@@ -1797,6 +1923,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
       ],
       codeLanguage: 'markdown',
       codeBlock: COPY_TEMPLATE,
+    },
+    filled_example: {
+      id: 'filled_example',
+      title: "작성 완료된 프롬프트 문서화 예시",
+      content: [
+        "**작성된 기록을 보면 어느 정도의 상세함이면 충분한지 알 수 있습니다. 필드당 한 줄, 그리고 잘못된 입력과 비목표를 위한 블록 두 개입니다.** 아래는 설명용 예시이므로 꺾쇠괄호 안의 자리표시자는 사용하는 모델 ID와 테스트 수로 바꾸어 주십시오.",
+        "잘못된 입력 블록에는 입력이 비어 있거나 주제와 무관할 때 프롬프트가 무엇을 반환해야 하는지 적어 테스트할 수 있게 합니다. 비목표 블록에는 프롬프트가 하지 말아야 할 일을 나열하며, 이후 편집자가 실수로 역할을 넓히는 것을 막는 데 도움이 됩니다.",
+      ],
+      codeLanguage: 'markdown',
+      codeBlock: FILLED_EXAMPLE,
     },
     storage_options: {
       id: 'storage_options',
@@ -1848,12 +1984,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { q: '프롬프트에 왜 문서화가 필요합니까?', a: '문서화가 없는 프롬프트는 검토, 감사, 재현이 불가능합니다. 작성자가 프롬프트를 변경하고 기록을 남기지 않으면, 팀은 회귀를 진단할 수 없고, 알려진 정상 버전으로 롤백할 수 없으며, 새 팀원을 온보딩할 수 없습니다.' },
         { q: '프롬프트에 필요한 최소한의 문서화는 무엇입니까?', a: '최소한은 One-Liner Card입니다: 프롬프트 목적(한 문장), 대상 모델, 생성 날짜, 작성자. 작성하는 데 2분이 걸리며 흔한 문서화 실패 — 6개월 후 목적을 알 수 없는 프롬프트 — 를 예방합니다.' },
         { q: '프롬프트 문서화는 어디에 저장해야 합니까?', a: '프롬프트 자체와 동일한 위치에 프롬프트 문서화를 저장하세요. Git은 코드 파일로 저장된 프롬프트에 적합합니다. PromptHub는 버전 이력과 검토용 머지 요청을 갖춘 구조화된 저장소를 제공합니다. Notion은 문서로 프롬프트를 관리하는 팀에 적합합니다. 페이지 기록은 남지만 프롬프트 버전 관리용 도구는 아닙니다.' },
-        { q: 'Change Rationale은 얼마나 상세해야 합니까?', a: '세 줄: 변경된 내용(한 문장), 이유(변경이 해결하는 문제), 어떤 테스트가 효과를 확인했는지. "why"를 건너뛰는 팀은 작성자가 떠난 후 반드시 이전 패턴으로 되돌아갑니다.' },
+        { q: 'Change Rationale은 얼마나 상세해야 합니까?', a: '세 줄: 변경된 내용(한 문장), 이유(변경이 해결하는 문제), 어떤 테스트가 효과를 확인했는지. "why"를 건너뛰는 팀은 작성자가 떠난 후 이전 패턴으로 되돌아가는 경향이 있습니다.' },
         { q: '새 프롬프트에 어떤 문서화 템플릿을 사용해야 합니까?', a: 'One-Liner Card로 시작하세요. 프롬프트가 프로덕션에 가면 Version Block으로 업그레이드하세요. 여러 테스트 케이스가 있으면 Test Suite Header를 추가하세요. 비명확한 설계 결정이 필요했다면 Decision Log를 추가하세요.' },
         { q: '프롬프트 문서화를 얼마나 자주 업데이트해야 합니까?', a: '프롬프트 텍스트가 변경될 때마다 업데이트하세요. 모든 실질적인 수정에 대해 버전 번호를 올리고 Change Rationale 항목을 추가하세요. 문서화를 소급하여 업데이트하지 마세요.' },
         { q: '프롬프트 문서화 템플릿이란 무엇입니까?', a: '프롬프트마다 채우는 고정 필드 묶음입니다. 목적, 대상 모델, 작성자, 날짜, 입력 변수, 기대 출력, 테스트 기준, 변경 이력을 담습니다. 프롬프트를 기록하는 양식이며 프롬프트 자체는 아닙니다.' },
         { q: 'PromptHub에서 이 템플릿을 사용할 수 있습니까?', a: '예. PromptHub는 버전 이력을 보관하고, 머지 요청을 열면 프롬프트, 파라미터, 모델 변경을 기록합니다. 변경 이유처럼 없는 필드는 자체 템플릿이나 머지 요청 토론에 남기세요.' },
         { q: '코드 문서를 생성하는 프롬프트에도 이 템플릿을 쓸 수 있습니까?', a: '예. docstring이나 README를 작성하는 프롬프트도 똑같이 기록합니다. 입력(파일 또는 함수), 요구하는 출력 형식, 골든 예제 몇 개, 그리고 코드에 없는 동작을 설명하는 것 같은 알려진 실패 모드를 적습니다.' },
+        { q: "프롬프트 문서에 비목표와 잘못된 입력도 기록해야 합니까?", a: "재사용하거나 프로덕션에서 실행하는 프롬프트라면 기록해야 합니다. 입력이 비어 있거나 무관할 때 무엇을 반환하는지 한 줄, 하지 말아야 할 일을 한 줄로 적으십시오. 두 가지 모두 검토자가 구체적으로 확인할 수 있는 항목이 됩니다." },
       ],
     },
     related_reading: {

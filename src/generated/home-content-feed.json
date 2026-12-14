@@ -5680,8 +5680,8 @@
   },
   {
     "lang": "de",
-    "title": "Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate (2026)",
-    "excerpt": "6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung und API-Block. Unter 10 Minuten.",
+    "title": "Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate",
+    "excerpt": "6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung, API-Block. In 10 Minuten.",
     "publishDate": "2026-05-02",
     "dateModified": "2026-05-02",
     "url": "/de/prompt-engineering/prompt-documentation-templates",
@@ -5708,7 +5708,7 @@
   {
     "lang": "zh",
     "title": "Prompt文档化模板：团队可复用的6种格式",
-    "excerpt": "6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块。每个模板10分钟内完成。",
+    "excerpt": "6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块，附填写示例。每个模板10分钟内即可完成。",
     "publishDate": "2026-05-02",
     "dateModified": "2026-05-02",
     "url": "/zh/prompt-engineering/prompt-documentation-templates",
@@ -5726,7 +5726,7 @@
   {
     "lang": "pt",
     "title": "Modelos de documentação de prompts: 6 formatos reutilizáveis para equipes",
-    "excerpt": "6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Menos de 10 min.",
+    "excerpt": "6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Com exemplo já preenchido.",
     "publishDate": "2026-05-02",
     "dateModified": "2026-05-02",
     "url": "/pt/prompt-engineering/prompt-documentation-templates",
@@ -5744,7 +5744,7 @@
   {
     "lang": "ko",
     "title": "프롬프트 문서화 템플릿: 팀을 위한 6가지 재사용 가능한 형식",
-    "excerpt": "6가지 프롬프트 문서화 템플릿: One-Liner Card, Version Block, Test Suite Header, Decision Log, Change Rationale, API Config. 각각 10분 이내.",
+    "excerpt": "프롬프트 문서화 템플릿 6가지: 한 줄 카드, 버전 블록, 테스트 헤더, 결정 로그, 변경 근거, API 설정. 복사해 쓸 수 있는 작성 예시를 함께 제공합니다.",
     "publishDate": "2026-05-02",
     "dateModified": "2026-05-02",
     "url": "/ko/prompt-engineering/prompt-documentation-templates",
