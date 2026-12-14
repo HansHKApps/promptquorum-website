@@ -10,7 +10,7 @@ export const app: ToolRecord = {
   slug: 'aiclient2api',
   name: 'AIClient2API',
   categories: ['routers-gateways'],
-  interfaces: ['cli', 'library'],
+  interfaces: ['web', 'cli', 'library'],
   exposesApi: true, // seeded 2026-11-01 from the former `api-servers` category (taxonomy v2: API serving is a facet, not a category)
   locality: 'hybrid',
   platforms: ['mac', 'win', 'linux'], // Node.js-based proxy, cross-platform — verified 2026-09-18
@@ -19,11 +19,14 @@ export const app: ToolRecord = {
   license: 'GPL-3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // a Node.js protocol-conversion proxy, not an inference engine — no GPU requirement, verified 2026-09-18
-  stars: 8795, // github.com/justlovemaki/AIClient2API, verified via GitHub API 2026-09-18
+  stars: 9053, // github.com/justlovemaki/AIClient2API, verified via GitHub API 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['serve', 'build'],
-  url: 'github.com/justlovemaki/AIClient2API',
+  url: 'aiproxy.justlikemaki.vip',
+  storeLinks: { github: 'github.com/justlovemaki/AIClient2API' },
+  installEffort: 'one-command',
+  installEvidence: 'README Docker Quick Start: single docker run of justlikemaki/aiclient-2-api; no release assets or installer (checked 2026-12-14)',
   reviewSlug: 'aiclient2api-review', // dedicated PromptQuorum review — added 2026-09-19
   tagline: {
     en: 'Self-hosted proxy that converts Gemini CLI, Codex, Grok, Kiro, and Antigravity client protocols into a single OpenAI-compatible API',
@@ -36,10 +39,10 @@ export const app: ToolRecord = {
     ar: 'وكيل وسيط مستضاف ذاتيًا يحوّل بروتوكولات عملاء Gemini CLI وCodex وGrok وKiro وAntigravity إلى واجهة برمجية واحدة متوافقة مع OpenAI',
     ko: 'Gemini CLI, Codex, Grok, Kiro, Antigravity 클라이언트 프로토콜을 하나의 OpenAI 호환 API로 변환하는 셀프호스팅 프록시',
   },
-  pqReview: { date: '2026-09-20', version: 'v3.5.0', versionSourceUrl: 'https://github.com/justlovemaki/AIClient2API/releases/tag/v3.5.0' },
+  pqReview: { date: '2026-12-14', version: 'v3.8.2', versionSourceUrl: 'https://github.com/justlovemaki/AIClient2API/releases/tag/v3.8.2' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, fallback: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
-  lastUpstreamUpdateSource: 'https://github.com/justlovemaki/AIClient2API',
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-12-12', // release v3.8.2, GitHub API read 2026-12-14
+  lastUpstreamUpdateSource: 'https://github.com/justlovemaki/AIClient2API/releases/tag/v3.8.2',
 }

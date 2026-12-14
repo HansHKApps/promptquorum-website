@@ -1,0 +1,468 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- AIClient2API (AIClient-2-API) Review: GitHub AI Proxy
+- AIClient2API, also written AIClient-2-API ([github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API)), is a free, self-hosted proxy that turns client-only AI access (Gemini CLI, Codex, Grok, Kiro, Antigravity) into one OpenAI-compatible API. Current version: v3.8.2, last u
+- . This review covers setup, the security upgrade and the risks.
+- AIClient2API (AIClient-2-API) reviewed: a free GPL-3.0 proxy from GitHub that puts Codex, Grok and Kiro behind one OpenAI-style API. Setup and risks.
+- AIClient2API is a proxy you run yourself: your apps talk to one OpenAI-style address, and it forwards each request to the provider account you configured. The proxy costs nothing.
+- Protocol conversion works in both directions between the OpenAI, Claude and Gemini formats
+- Account pools add failover when one account hits a rate limit
+- Check each provider's terms before using CLI or cookie logins this way
+- AIClient2API is a free, GPL-3.0 licensed proxy by justlovemaki that converts Gemini CLI, Codex, Grok, Kiro and Antigravity access into a single OpenAI-compatible endpoint.
+- Self-hosted proxy, not a hosted service and not a model runtime: prompts still go to the provider you connect
+- Installs with Docker or Node.js 20+; a web console on port 3000 manages accounts and health checks
+- GPL-3.0; the proxy is free, the provider accounts behind it may not be
+- Latest release v3.8.2, last upstream update 
+- Its README limits the project to learning and research use and leaves the risk to the user
+- Versions before v3.6.5 need a manual migration step before upgrading
+-  GitHub stars and more than 1,400 forks, with only a handful of open issues at review time
+- **AIClient2API releases often; the current version is v3.8.2, published on 
+- ): current release at the time of this review
+- ): release notes say log download errors were fixed and rejected API keys are no longer logged
+- ): breaking security change; user plugins need administrator approval and a local signing key
+- v3.0.0 (May 2026): added skill guides and remote help endpoints for AI agents
+- June 2026: Grok Build (Grok CLI) support added, per the project's changelog
+- March 2026: Grok protocol support added, including multimodal input, per the project's changelog
+- Several releases can appear within one week, so check the [Releases page](https://github.com/justlovemaki/AIClient2API/releases) before relying on a specific feature.
+- Providers: Gemini CLI, Antigravity, Claude (through Kiro or Antigravity), Codex, Grok, Kimi, MiniMax, OpenAI and custom OpenAI-compatible endpoints, per the project's documentation; the source code also contains a GitHub Copilot provider
+- Copy the initial admin password from the startup log (`docker logs aiclient2api`); current versions generate a random one on first start
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- This is the Docker command from the project's README for v3.8.2. Persist `.private/`, which holds the plugin signing key. Older guides that name a fixed default password are out of date.
+- A self-hosted server for Mac, Windows and Linux via Docker or Node.js 20 or later. There is no hosted version.
+- There is no graphical installer. We found no privacy policy page on the project website.
+- The README carries paid sponsor listings, several for third-party API relay services with referral links; PromptQuorum has not assessed them
+- MIT, except the enterprise folder (separate license)
+- Not presented by its author for production use: the README disclaimer says it is for learning and research, and users carry all risks
+- Mistake 5: Upgrading from v3.6.4 or earlier without migrating
+- Since v3.6.5, old user plugins are not trusted automatically. Back up `configs/` and `.private/`, add the `.private` volume in Docker, and follow the [migration guide (Chinese)](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.md) before upgrading.
+- **The closest alternative for CLI-account bridging is [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), an MIT-licensed project that exposes OpenAI, Gemini, Claude and Codex compatible endpoints; [LiteLLM](/power-local-llm/litellm-review) suits standard API keys, while [vLLM](/power-local
+- MIT-licensed CLI proxy with OAuth logins for Codex, Claude Code and Grok Build and multi-account load balancing
+- [CLIProxyAPI on GitHub](https://github.com/router-for-me/CLIProxyAPI)
+- Where do my prompts go when I use AIClient2API?
+- To the provider you configured. According to the README, the proxy runs on your side and gathers or uploads no user data, but it can record full requests and responses, so protect the log folder.
+- What is the default AIClient2API password?
+- Current versions have none: a random admin password is printed in the startup log on first start. If you miss it, delete `configs/pwd` and restart.
+- How is AIClient2API different from CLIProxyAPI?
+- Both bridge CLI accounts to standard API formats. AIClient2API is written for Node.js and GPL-3.0 licensed, and documents Kiro support; CLIProxyAPI is MIT licensed and offers a Go SDK for embedding.
+- No. It converts and forwards requests and does not run models, so a small server or desktop is enough.
+- Is it allowed to use CLI subscriptions through AIClient2API?
+- That depends on each provider's terms. CLI, OAuth and cookie logins are generally not meant for third-party proxies, so read the terms first; an account could be restricted.
+- Which port does the AIClient2API web console use?
+- Port 3000. The other published ports receive OAuth callbacks, for example 1455 for Codex and 56121 for Grok CLI.
+- The original source code repository, GPL-3.0 licensed.
+- https://github.com/router-for-me/CLIProxyAPI
+- The closest open-source alternative, MIT licensed.
+- AIClient2API (AIClient-2-API) Test: KI-Proxy auf GitHub
+- AIClient2API, auch AIClient-2-API geschrieben ([github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API)), ist ein kostenloser, selbst gehosteter Proxy, der reine Client-Zugänge (Gemini CLI, Codex, Grok, Kiro, Antigravity) zu einer OpenAI-kompatiblen API macht. Aktuelle Ve
+- . Diese Rezension behandelt Einrichtung, Sicherheits-Upgrade und Risiken.
+- AIClient2API (AIClient-2-API) im Test: kostenloser GPL-3.0-Proxy von GitHub, der Codex, Grok und Kiro hinter einer OpenAI-API bündelt. Setup und Risiken.
+- AIClient2API ist ein Proxy, den Sie selbst betreiben: Ihre Apps sprechen mit einer Adresse im OpenAI-Format, und er leitet jede Anfrage an das konfigurierte Anbieterkonto weiter. Der Proxy kostet nichts.
+- Die Protokollumwandlung funktioniert in beide Richtungen zwischen OpenAI-, Claude- und Gemini-Format
+- Konto-Pools sorgen für Failover, wenn ein Konto an sein Rate-Limit stößt
+- Prüfen Sie die Bedingungen jedes Anbieters, bevor Sie CLI- oder Cookie-Logins so nutzen
+- Zusammenfassung — AIClient2API
+- AIClient2API ist ein kostenloser, unter GPL-3.0 lizenzierter Proxy von justlovemaki, der den Zugriff über Gemini CLI, Codex, Grok, Kiro und Antigravity in einen einzigen OpenAI-kompatiblen Endpunkt umwandelt.
+- Selbst gehosteter Proxy, kein gehosteter Dienst und keine Modell-Laufzeit: Prompts gehen weiterhin an den angebundenen Anbieter
+- Installation mit Docker oder Node.js 20+; eine Web-Konsole auf Port 3000 verwaltet Konten und Health-Checks
+- GPL-3.0; der Proxy ist kostenlos, die Anbieterkonten dahinter nicht unbedingt
+- Aktuelles Release v3.8.2, letztes Upstream-Update am 
+- Laut README ist das Projekt nur für Lern- und Forschungszwecke gedacht, das Risiko trägt der Nutzer
+- Versionen vor v3.6.5 benötigen vor dem Upgrade eine manuelle Migration
+-  GitHub-Stars und über 1.400 Forks, bei nur wenigen offenen Issues zum Zeitpunkt der Rezension
+- **AIClient2API veröffentlicht häufig neue Versionen; aktuell ist v3.8.2 vom 
+- ): aktuelles Release zum Zeitpunkt dieser Rezension
+- ): Laut Release-Notes wurden Fehler beim Log-Download behoben, und abgelehnte API-Schlüssel werden nicht mehr protokolliert
+- ): inkompatible Sicherheitsänderung; eigene Plugins brauchen eine Admin-Freigabe und einen lokalen Signaturschlüssel
+- v3.0.0 (Mai 2026): Skill-Anleitungen und Remote-Hilfe-Endpunkte für KI-Agenten
+- Juni 2026: Unterstützung für Grok Build (Grok CLI) laut Changelog des Projekts
+- März 2026: Grok-Protokoll inklusive multimodaler Eingaben laut Changelog des Projekts
+- Mehrere Releases pro Woche sind möglich. Prüfen Sie die [Releases-Seite](https://github.com/justlovemaki/AIClient2API/releases), bevor Sie sich auf eine Funktion verlassen.
+- Anbieter: Gemini CLI, Antigravity, Claude (über Kiro oder Antigravity), Codex, Grok, Kimi, MiniMax, OpenAI und eigene OpenAI-kompatible Endpunkte laut Projektdokumentation; im Quellcode findet sich zusätzlich ein GitHub-Copilot-Anbieter
+- Kopieren Sie das initiale Admin-Passwort aus dem Startprotokoll (`docker logs aiclient2api`); aktuelle Versionen erzeugen beim ersten Start ein zufälliges
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- Dies ist der Docker-Befehl aus dem README zu v3.8.2. Sichern Sie `.private/` dauerhaft, dort liegt der Plugin-Signaturschlüssel. Ältere Anleitungen mit festem Standardpasswort sind überholt.
+- Selbst gehosteter Server für Mac, Windows und Linux über Docker oder Node.js 20 oder neuer. Es gibt keine gehostete Version.
+- Es gibt keinen grafischen Installer. Auf der Projekt-Website haben wir keine Datenschutzerklärung gefunden.
+- Das README enthält bezahlte Sponsoreneinträge, mehrere davon für API-Weiterleitungsdienste Dritter mit Empfehlungslinks; PromptQuorum hat diese nicht geprüft
+- MIT, ausgenommen der Enterprise-Ordner (eigene Lizenz)
+- Vom Autor nicht für den Produktivbetrieb gedacht: Laut Haftungsausschluss im README dient es Lern- und Forschungszwecken, alle Risiken trägt der Nutzer
+- Fehler 5: Upgrade von v3.6.4 oder älter ohne Migration
+- Seit v3.6.5 wird alten Nutzer-Plugins nicht automatisch vertraut. Sichern Sie `configs/` und `.private/`, ergänzen Sie in Docker das `.private`-Volume und folgen Sie vor dem Upgrade der [Migrationsanleitung (Chinesisch)](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TR
+- **Die naheliegendste Alternative für das Anbinden von CLI-Konten ist [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), ein MIT-lizenziertes Projekt mit OpenAI-, Gemini-, Claude- und Codex-kompatiblen Endpunkten; [LiteLLM](/de/power-local-llm/litellm-review) passt zu normalen API-Schlüssel
+- MIT-lizenzierter CLI-Proxy mit OAuth-Logins für Codex, Claude Code und Grok Build und Lastverteilung über mehrere Konten
+- [CLIProxyAPI auf GitHub](https://github.com/router-for-me/CLIProxyAPI)
+- Wohin gehen meine Prompts, wenn ich AIClient2API nutze?
+- An den konfigurierten Anbieter. Laut README läuft der Proxy lokal und erhebt oder überträgt keine Nutzerdaten; er kann aber Anfragen und Antworten vollständig aufzeichnen, schützen Sie also den Log-Ordner.
+- Wie lautet das Standardpasswort von AIClient2API?
+- Aktuelle Versionen haben keines: Beim ersten Start erscheint ein zufälliges Admin-Passwort im Startprotokoll. Falls verpasst, löschen Sie `configs/pwd` und starten neu.
+- Worin unterscheidet sich AIClient2API von CLIProxyAPI?
+- Beide binden CLI-Konten an Standard-API-Formate an. AIClient2API läuft mit Node.js, steht unter GPL-3.0 und dokumentiert Kiro-Unterstützung; CLIProxyAPI ist MIT-lizenziert und bietet ein Go-SDK zum Einbetten.
+- Braucht AIClient2API eine GPU?
+- Nein. Es wandelt Anfragen um und leitet sie weiter, führt aber keine Modelle aus. Ein kleiner Server oder Desktop genügt.
+- Darf man CLI-Abos über AIClient2API nutzen?
+- Das hängt von den Bedingungen des jeweiligen Anbieters ab. CLI-, OAuth- und Cookie-Logins sind in der Regel nicht für Drittanbieter-Proxys gedacht; lesen Sie vorher die Bedingungen, sonst kann ein Konto eingeschränkt werden.
+- Welchen Port nutzt die Web-Konsole von AIClient2API?
+- Port 3000. Die übrigen Ports empfangen OAuth-Rückrufe, etwa 1455 für Codex und 56121 für Grok CLI.
+- Das ursprüngliche Quellcode-Repository, GPL-3.0-lizenziert.
+- https://github.com/router-for-me/CLIProxyAPI
+- Die naheliegendste Open-Source-Alternative, MIT-lizenziert.
+- AIClient2API (AIClient-2-API): análisis del proxy de IA
+- AIClient2API, también escrito AIClient-2-API ([github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API)), es un proxy gratuito y autoalojado que convierte accesos exclusivos de cliente (Gemini CLI, Codex, Grok, Kiro, Antigravity) en una API compatible con OpenAI. Versión a
+- . Este análisis cubre instalación, actualización de seguridad y riesgos.
+- Análisis de AIClient2API (AIClient-2-API): proxy gratuito GPL-3.0 en GitHub que reúne Codex, Grok y Kiro tras una API tipo OpenAI. Instalación y riesgos.
+- AIClient2API es un proxy que ejecutas tú: tus apps hablan con una sola dirección en formato OpenAI y él reenvía cada petición a la cuenta de proveedor configurada. El proxy no cuesta nada.
+- La conversión de protocolos funciona en ambos sentidos entre los formatos OpenAI, Claude y Gemini
+- Los grupos de cuentas permiten conmutar cuando una alcanza su límite de peticiones
+- Revisa las condiciones de cada proveedor antes de usar así inicios de sesión por CLI o cookie
+- Puntos clave — AIClient2API
+- AIClient2API es un proxy gratuito con licencia GPL-3.0, creado por justlovemaki, que convierte el acceso de Gemini CLI, Codex, Grok, Kiro y Antigravity en un único endpoint compatible con OpenAI.
+- Proxy autoalojado, no un servicio en la nube ni un motor de modelos: tus prompts siguen llegando al proveedor que conectes
+- Se instala con Docker o Node.js 20+; una consola web en el puerto 3000 gestiona cuentas y comprobaciones de estado
+- GPL-3.0; el proxy es gratuito, las cuentas de proveedor que hay detrás pueden no serlo
+- Última versión v3.8.2, última actualización del proyecto el 
+- Su README limita el proyecto a aprendizaje e investigación y deja el riesgo en manos del usuario
+- Las versiones anteriores a v3.6.5 requieren una migración manual antes de actualizar
+-  estrellas y más de 1.400 forks en GitHub, con solo unas pocas incidencias abiertas en el momento del análisis
+- **AIClient2API publica versiones con frecuencia; la actual es v3.8.2, del 
+- ): versión actual en el momento de este análisis
+- ): según las notas, se corrigieron errores al descargar registros y ya no se registran las claves API rechazadas
+- ): cambio de seguridad incompatible; los plugins de usuario necesitan aprobación del administrador y una clave de firma local
+- v3.0.0 (mayo de 2026): guías de habilidades y endpoints de ayuda remota para agentes de IA
+- Junio de 2026: soporte de Grok Build (Grok CLI), según el historial del proyecto
+- Marzo de 2026: protocolo Grok con entrada multimodal, según el historial del proyecto
+- Puede haber varias versiones en una misma semana. Consulta la [página de versiones](https://github.com/justlovemaki/AIClient2API/releases) antes de depender de una función.
+- Proveedores: Gemini CLI, Antigravity, Claude (mediante Kiro o Antigravity), Codex, Grok, Kimi, MiniMax, OpenAI y endpoints propios compatibles con OpenAI, según la documentación; el código fuente incluye además un proveedor de GitHub Copilot
+- Copia la contraseña inicial de administrador del registro de arranque (`docker logs aiclient2api`); las versiones actuales generan una aleatoria en el primer inicio
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- Este es el comando Docker del README para v3.8.2. Conserva `.private/`, que guarda la clave de firma de plugins. Las guías antiguas con una contraseña fija están desfasadas.
+- Servidor autoalojado para Mac, Windows y Linux mediante Docker o Node.js 20 o posterior. No hay versión alojada.
+- Sitio web (documentación)
+- No existe instalador gráfico. No encontramos una política de privacidad en el sitio web del proyecto.
+- El README incluye patrocinios de pago, varios de servicios externos de reenvío de API con enlaces de referido; PromptQuorum no los ha evaluado
+- MIT, salvo la carpeta enterprise (licencia aparte)
+- Su autor no lo presenta para producción: el aviso del README indica que es para aprendizaje e investigación y que el usuario asume todos los riesgos
+- Error 5: Actualizar desde v3.6.4 o anterior sin migrar
+- Desde v3.6.5, los plugins de usuario antiguos no se consideran de confianza automáticamente. Haz copia de `configs/` y `.private/`, añade el volumen `.private` en Docker y sigue la [guía de migración (en chino)](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.md) a
+- **La alternativa más cercana para conectar cuentas de CLI es [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), un proyecto con licencia MIT que ofrece endpoints compatibles con OpenAI, Gemini, Claude y Codex; [LiteLLM](/es/power-local-llm/litellm-review) encaja con claves API normales, mi
+- Proxy de CLI con licencia MIT, inicio de sesión OAuth para Codex, Claude Code y Grok Build y reparto entre varias cuentas
+- [CLIProxyAPI en GitHub](https://github.com/router-for-me/CLIProxyAPI)
+- ¿Adónde van mis prompts si uso AIClient2API?
+- Al proveedor que hayas configurado. El README indica que el proxy se ejecuta en local y no recoge ni sube datos de usuario, pero puede guardar peticiones y respuestas completas, así que protege la carpeta de registros.
+- ¿Cuál es la contraseña por defecto de AIClient2API?
+- Las versiones actuales no tienen: en el primer inicio se muestra una contraseña aleatoria en el registro de arranque. Si la pierdes, borra `configs/pwd` y reinicia.
+- ¿En qué se diferencia AIClient2API de CLIProxyAPI?
+- Ambos conectan cuentas de CLI con formatos de API estándar. AIClient2API usa Node.js, tiene licencia GPL-3.0 y documenta soporte para Kiro; CLIProxyAPI tiene licencia MIT y ofrece un SDK de Go para integrarlo.
+- ¿AIClient2API necesita GPU?
+- No. Convierte y reenvía peticiones sin ejecutar modelos, así que basta un servidor pequeño o un PC.
+- ¿Está permitido usar suscripciones de CLI a través de AIClient2API?
+- Depende de las condiciones de cada proveedor. Los inicios de sesión por CLI, OAuth o cookie no suelen estar pensados para proxies de terceros; léelas antes, porque una cuenta podría quedar restringida.
+- ¿Qué puerto usa la consola web de AIClient2API?
+- El 3000. Los demás puertos publicados reciben las respuestas OAuth, por ejemplo 1455 para Codex y 56121 para Grok CLI.
+- El repositorio original del código fuente, con licencia GPL-3.0.
+- https://github.com/router-for-me/CLIProxyAPI
+- La alternativa de código abierto más cercana, con licencia MIT.
+- AIClient2API (AIClient-2-API) : avis sur le proxy IA
+- AIClient2API, aussi écrit AIClient-2-API ([github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API)), est un proxy gratuit et auto-hébergé qui transforme des accès réservés aux clients (Gemini CLI, Codex, Grok, Kiro, Antigravity) en une API compatible OpenAI. Version actue
+- . Cet avis couvre l'installation, la mise à niveau de sécurité et les risques.
+- Avis sur AIClient2API (AIClient-2-API) : proxy gratuit GPL-3.0 sur GitHub réunissant Codex, Grok et Kiro dans une API type OpenAI. Installation et risques.
+- AIClient2API est un proxy que vous faites tourner vous-même : vos applications parlent à une seule adresse au format OpenAI, et il transmet chaque requête au compte fournisseur configuré. Le proxy est gratuit.
+- La conversion de protocole fonctionne dans les deux sens entre les formats OpenAI, Claude et Gemini
+- Les pools de comptes assurent un basculement quand un compte atteint sa limite de requêtes
+- Vérifiez les conditions de chaque fournisseur avant d'utiliser ainsi des connexions CLI ou par cookie
+- Points clés — AIClient2API
+- AIClient2API est un proxy gratuit sous licence GPL-3.0, créé par justlovemaki, qui convertit les accès Gemini CLI, Codex, Grok, Kiro et Antigravity en un seul point de terminaison compatible OpenAI.
+- Proxy auto-hébergé, ni service en ligne ni moteur de modèles : vos prompts partent toujours chez le fournisseur connecté
+- Installation avec Docker ou Node.js 20+ ; une console web sur le port 3000 gère les comptes et les contrôles d'état
+- GPL-3.0 ; le proxy est gratuit, les comptes fournisseurs derrière lui ne le sont pas forcément
+- Dernière version v3.8.2, dernière mise à jour du projet le 
+- Son README réserve le projet à l'apprentissage et à la recherche et laisse le risque à l'utilisateur
+- Les versions antérieures à v3.6.5 exigent une migration manuelle avant la mise à niveau
+-  étoiles et plus de 1 400 forks sur GitHub, avec seulement quelques tickets ouverts au moment de l'avis
+- **AIClient2API publie souvent ; la version actuelle est la v3.8.2, du 
+- ) : version actuelle au moment de cet avis
+- ) : d'après les notes, des erreurs de téléchargement des journaux sont corrigées et les clés API rejetées ne sont plus journalisées
+- ) : changement de sécurité incompatible ; les plugins utilisateur nécessitent l'approbation de l'administrateur et une clé de signature locale
+- v3.0.0 (mai 2026) : guides de compétences et points d'aide à distance pour les agents IA
+- Juin 2026 : prise en charge de Grok Build (Grok CLI), selon le journal du projet
+- Mars 2026 : protocole Grok avec entrées multimodales, selon le journal du projet
+- Plusieurs versions peuvent sortir la même semaine. Consultez la [page des versions](https://github.com/justlovemaki/AIClient2API/releases) avant de compter sur une fonction.
+- Fournisseurs : Gemini CLI, Antigravity, Claude (via Kiro ou Antigravity), Codex, Grok, Kimi, MiniMax, OpenAI et points de terminaison compatibles OpenAI personnalisés, selon la documentation ; le code source contient aussi un fournisseur GitHub Copilot
+- Copiez le mot de passe administrateur initial depuis le journal de démarrage (`docker logs aiclient2api`) ; les versions actuelles en génèrent un aléatoire au premier lancement
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- Voici la commande Docker du README pour la v3.8.2. Conservez `.private/`, qui contient la clé de signature des plugins. Les anciens guides citant un mot de passe fixe sont dépassés.
+- Serveur auto-hébergé pour Mac, Windows et Linux via Docker ou Node.js 20 ou plus récent. Il n'existe pas de version hébergée.
+- Il n'y a pas d'installateur graphique. Nous n'avons pas trouvé de politique de confidentialité sur le site du projet.
+- Le README affiche des sponsors payants, dont plusieurs services tiers de relais d'API avec liens de parrainage ; PromptQuorum ne les a pas évalués
+- MIT, sauf le dossier enterprise (licence distincte)
+- Son auteur ne le destine pas à la production : l'avertissement du README le réserve à l'apprentissage et à la recherche, aux risques de l'utilisateur
+- Erreur 5 : Mettre à niveau depuis la v3.6.4 ou antérieure sans migrer
+- Depuis la v3.6.5, les anciens plugins utilisateur ne sont plus approuvés automatiquement. Sauvegardez `configs/` et `.private/`, ajoutez le volume `.private` dans Docker et suivez le [guide de migration (en chinois)](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.
+- **L'alternative la plus proche pour relier des comptes CLI est [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), un projet sous licence MIT qui expose des points de terminaison compatibles OpenAI, Gemini, Claude et Codex ; [LiteLLM](/fr/power-local-llm/litellm-review) convient aux clés AP
+- Proxy CLI sous licence MIT avec connexions OAuth pour Codex, Claude Code et Grok Build et répartition entre plusieurs comptes
+- [CLIProxyAPI sur GitHub](https://github.com/router-for-me/CLIProxyAPI)
+- Où vont mes prompts quand j'utilise AIClient2API ?
+- Chez le fournisseur configuré. Le README indique que le proxy tourne en local et ne collecte ni n'envoie de données utilisateur, mais il peut enregistrer les requêtes et réponses complètes : protégez le dossier des journaux.
+- Quel est le mot de passe par défaut d'AIClient2API ?
+- Les versions actuelles n'en ont pas : un mot de passe aléatoire s'affiche dans le journal de démarrage au premier lancement. S'il est perdu, supprimez `configs/pwd` et redémarrez.
+- Quelle différence entre AIClient2API et CLIProxyAPI ?
+- Les deux relient des comptes CLI à des formats d'API standard. AIClient2API fonctionne sous Node.js, est sous GPL-3.0 et documente la prise en charge de Kiro ; CLIProxyAPI est sous MIT et propose un SDK Go à intégrer.
+- Non. Il convertit et transmet les requêtes sans exécuter de modèle : un petit serveur ou un PC suffit.
+- A-t-on le droit d'utiliser des abonnements CLI via AIClient2API ?
+- Cela dépend des conditions de chaque fournisseur. Les connexions CLI, OAuth ou par cookie ne sont généralement pas prévues pour des proxys tiers ; lisez-les d'abord, un compte pourrait être restreint.
+- Quel port utilise la console web d'AIClient2API ?
+- Le port 3000. Les autres ports publiés reçoivent les retours OAuth, par exemple 1455 pour Codex et 56121 pour Grok CLI.
+- Le dépôt source original, sous licence GPL-3.0.
+- https://github.com/router-for-me/CLIProxyAPI
+- L'alternative open source la plus proche, sous licence MIT.
+- AIClient-2-API（AIClient2API）レビュー
+- AIClient2API（AIClient-2-APIとも表記、[github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API)）は、クライアント専用のアクセス（Gemini CLI、Codex、Grok、Kiro、Antigravity）をOpenAI互換APIに変換する、無料のセルフホスト型プロキシです。現行版はv3.8.2、上流の最終更新は
+- です。本レビューでは導入方法、セキュリティ更新、リスクを扱います。
+- AIClient2API（AIClient-2-API）をレビュー。Codex、Grok、KiroをOpenAI互換APIにまとめる無料のGPL-3.0プロキシです。GitHubでの導入方法と注意点を解説します。
+- AIClient2APIは自分で動かすプロキシです。アプリはOpenAI形式の1つのアドレスに接続し、プロキシが設定済みのプロバイダーアカウントへ各リクエストを転送します。プロキシ自体は無料です。
+- プロトコル変換はOpenAI、Claude、Geminiの形式間で双方向に動作します
+- アカウントプールにより、1つのアカウントがレート制限に達しても切り替わります
+- CLIやCookieのログインをこのように使う前に、各社の規約を確認してください
+- AIClient2APIはjustlovemakiが開発する無料のGPL-3.0プロキシで、Gemini CLI、Codex、Grok、Kiro、Antigravityのアクセスを1つのOpenAI互換エンドポイントに変換します。
+- セルフホスト型のプロキシで、クラウドサービスでもモデル実行環境でもありません。プロンプトは接続先のプロバイダーに送られます
+- DockerまたはNode.js 20以降で導入し、ポート3000のWebコンソールでアカウントとヘルスチェックを管理します
+- GPL-3.0です。プロキシは無料ですが、背後のプロバイダーアカウントは有料の場合があります
+- READMEは学習・研究目的に限るとし、リスクは利用者が負うとしています
+- v3.6.5より前の版は、更新前に手動の移行作業が必要です
+- 超、フォーク1,400超で、レビュー時点の未解決Issueはわずかです
+- **AIClient2APIは頻繁にリリースされます。現行版は
+- ）：リリースノートによると、ログのダウンロードエラーを修正し、拒否されたAPIキーを記録しないようになりました
+- ）：互換性のないセキュリティ変更。ユーザープラグインには管理者の承認とローカル署名鍵が必要です
+- v3.0.0（2026年5月）：AIエージェント向けのスキルガイドとリモートヘルプのエンドポイントを追加
+- 2026年6月：Grok Build（Grok CLI）対応を追加（プロジェクトの変更履歴より）
+- 2026年3月：マルチモーダル入力を含むGrokプロトコルに対応（変更履歴より）
+- 1週間に複数回のリリースがあることもあります。機能に依存する前に[リリースページ](https://github.com/justlovemaki/AIClient2API/releases)を確認してください。
+- 対応プロバイダー：公式ドキュメントではGemini CLI、Antigravity、Claude（KiroまたはAntigravity経由）、Codex、Grok、Kimi、MiniMax、OpenAI、独自のOpenAI互換エンドポイントです。ソースコードにはGitHub Copilot用のプロバイダーもあります
+- 起動ログ（`docker logs aiclient2api`）から初期管理者パスワードを控えます。現行版は初回起動時にランダムなパスワードを生成します
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- これはv3.8.2のREADMEにあるDockerコマンドです。プラグイン署名鍵がある`.private/`は永続化してください。固定の初期パスワードを示す古いガイドは現行版と異なります。
+- DockerまたはNode.js 20以降で、Mac・Windows・Linux上にセルフホストします。クラウド版はありません。
+- GUIインストーラーはありません。公式サイトにプライバシーポリシーは見つかりませんでした。
+- READMEには有料スポンサー欄があり、紹介リンク付きの第三者APIリレーサービスが複数含まれます。PromptQuorumはこれらを評価していません
+- MIT（enterpriseフォルダーは別ライセンス）
+- 作者は本番利用向けとしていません。READMEの免責事項では学習・研究用とされ、リスクはすべて利用者が負います
+- 誤り5：v3.6.4以前から移行作業なしで更新する
+- v3.6.5以降、以前のユーザープラグインは自動では信頼されません。`configs/`と`.private/`をバックアップし、Dockerでは`.private`ボリュームを追加して、更新前に[移行ガイド（中国語）](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.md)に従ってください。
+- **CLIアカウントの橋渡しで最も近い代替は、OpenAI・Gemini・Claude・Codex互換のエンドポイントを提供するMITライセンスの[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)です。通常のAPIキーには[LiteLLM](/ja/power-local-llm/litellm-review)が向き、[vLLM](/ja/power-local-llm/vllm-explained)、[SGLang](/ja/power-local-llm/sglang-explained)、[LocalAI](/ja/po
+- Codex、Claude Code、Grok BuildのOAuthログインと複数アカウントの負荷分散に対応するMITライセンスのCLIプロキシ
+- [CLIProxyAPI（GitHub）](https://github.com/router-for-me/CLIProxyAPI)
+- AIClient2APIを使うとプロンプトはどこに送られますか？
+- 設定したプロバイダーに送られます。READMEではローカルで動作しユーザーデータを収集・送信しないとされていますが、リクエストと応答を全文記録できるため、ログフォルダーは保護してください。
+- AIClient2APIの初期パスワードは何ですか？
+- 現行版に固定の初期パスワードはありません。初回起動時にランダムなパスワードが起動ログに表示されます。見逃した場合は`configs/pwd`を削除して再起動してください。
+- AIClient2APIとCLIProxyAPIの違いは何ですか？
+- どちらもCLIアカウントを標準API形式につなぎます。AIClient2APIはNode.js製でGPL-3.0、Kiro対応を明記しています。CLIProxyAPIはMITライセンスで、組み込み用のGo SDKがあります。
+- 不要です。リクエストを変換して転送するだけでモデルは実行しないため、小型サーバーや普通のPCで足ります。
+- CLIのサブスクリプションをAIClient2API経由で使ってもよいですか？
+- 各社の規約次第です。CLI、OAuth、Cookieのログインは通常、第三者プロキシでの利用を想定していません。アカウントが制限される可能性があるため、事前に規約を確認してください。
+- AIClient2APIのWebコンソールはどのポートですか？
+- ポート3000です。他の公開ポートはOAuthのコールバック用で、Codexは1455、Grok CLIは56121です。
+- オリジナルのソースコードリポジトリ。GPL-3.0ライセンスです。
+- https://github.com/router-for-me/CLIProxyAPI
+- 最も近いオープンソースの代替で、MITライセンスです。
+- AIClient-2-API（AIClient2API）评测
+- AIClient2API（也写作AIClient-2-API，[github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API)）是一款免费的自托管代理，可将仅限客户端使用的访问方式（Gemini CLI、Codex、Grok、Kiro、Antigravity）转换为兼容OpenAI的API。当前版本为v3.8.2，上游最近更新于
+- AIClient2API（AIClient-2-API）评测：GitHub上的免费GPL-3.0代理，将Codex、Grok、Kiro统一为兼容OpenAI的API。介绍Docker安装方法、安全升级步骤与使用风险。
+- AIClient2API是一个自行运行的代理：应用连接到一个OpenAI格式的地址，代理再把每个请求转发到您配置的服务商账户。代理本身不收费。
+- 协议转换可在OpenAI、Claude和Gemini格式之间双向进行
+- 以这种方式使用CLI或Cookie登录前，请先查看各服务商的条款
+- AIClient2API是justlovemaki开发的免费GPL-3.0代理，将Gemini CLI、Codex、Grok、Kiro和Antigravity的访问统一为一个兼容OpenAI的接口。
+- 自托管代理，既不是云服务，也不是模型运行环境：提示词仍会发送给您连接的服务商
+- 通过Docker或Node.js 20及以上版本安装，3000端口的网页控制台管理账户和健康检查
+- 采用GPL-3.0许可证；代理本身免费，背后的服务商账户未必免费
+- README将项目限定于学习和研究用途，风险由使用者自行承担
+- ）：发布说明称修复了日志下载错误，并且不再记录被拒绝的API密钥
+- ）：不兼容的安全变更；用户插件需要管理员批准和本机签名密钥
+- v3.0.0（2026年5月）：增加面向AI智能体的技能指南和远程帮助接口
+- 2026年6月：据项目更新日志，增加对Grok Build（Grok CLI）的支持
+- 2026年3月：据项目更新日志，支持Grok协议及多模态输入
+- 一周内可能发布多个版本。在依赖某项功能前，请查看[发布页面](https://github.com/justlovemaki/AIClient2API/releases)。
+- 支持的服务商：据项目文档，包括Gemini CLI、Antigravity、Claude（经由Kiro或Antigravity）、Codex、Grok、Kimi、MiniMax、OpenAI以及自定义OpenAI兼容接口；源代码中还包含GitHub Copilot服务商
+- 从启动日志（`docker logs aiclient2api`）中复制初始管理员密码；当前版本会在首次启动时随机生成
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- 这是README中适用于v3.8.2的Docker命令。请持久化存放插件签名密钥的`.private/`目录。写有固定默认密码的旧教程已经过时。
+- 通过Docker或Node.js 20及以上版本，在Mac、Windows和Linux上自托管。没有托管版本。
+- 没有图形安装程序。我们在项目网站上未找到隐私政策。
+- README中包含付费赞助商列表，其中多家是带推荐链接的第三方API中转服务；PromptQuorum未对其进行评估
+- 作者并未将其定位于生产环境：README免责声明称仅供学习和研究，所有风险由使用者承担
+- 从v3.6.5起，旧的用户插件不会被自动信任。请备份`configs/`和`.private/`，在Docker中添加`.private`卷，并在升级前按照[迁移指南](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.md)操作。
+- **在对接CLI账户方面，最接近的替代方案是采用MIT许可证的[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)，它提供兼容OpenAI、Gemini、Claude和Codex的接口；普通API密钥更适合[LiteLLM](/zh/power-local-llm/litellm-review)，而[vLLM](/zh/power-local-llm/vllm-explained)、[SGLang](/zh/power-local-llm/sglang-explained)和[LocalAI](/zh/power-local-l
+- MIT许可的CLI代理，支持Codex、Claude Code、Grok Build的OAuth登录和多账户负载均衡
+- [GitHub上的CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
+- 使用AIClient2API时，我的提示词会发送到哪里？
+- 发送到您配置的服务商。README称代理在本地运行，不收集或上传用户数据，但它可以完整记录请求和响应，因此请保护好日志目录。
+- 当前版本没有固定默认密码：首次启动时会在启动日志中输出随机密码。如果错过了，删除`configs/pwd`后重启即可。
+- AIClient2API和CLIProxyAPI有什么区别？
+- 两者都把CLI账户接入标准API格式。AIClient2API基于Node.js，采用GPL-3.0，并注明支持Kiro；CLIProxyAPI采用MIT许可证，并提供可嵌入的Go SDK。
+- 不需要。它只做请求转换和转发，不运行模型，小型服务器或普通电脑即可。
+- 通过AIClient2API使用CLI订阅是否允许？
+- 取决于各服务商的条款。CLI、OAuth和Cookie登录通常并非为第三方代理设计，账户可能受到限制，请先阅读条款。
+- AIClient2API的网页控制台使用哪个端口？
+- 3000端口。其他开放端口用于接收OAuth回调，例如Codex用1455，Grok CLI用56121。
+- https://github.com/router-for-me/CLIProxyAPI
+- AIClient2API (AIClient-2-API): análise do proxy de IA
+- O AIClient2API, também escrito AIClient-2-API ([github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API)), é um proxy gratuito e auto-hospedado que transforma acessos exclusivos de clientes (Gemini CLI, Codex, Grok, Kiro, Antigravity) em uma API compatível com OpenAI. Vers
+- . Esta análise cobre instalação, atualização de segurança e riscos.
+- Análise do AIClient2API (AIClient-2-API): proxy gratuito GPL-3.0 no GitHub que reúne Codex, Grok e Kiro em uma API estilo OpenAI. Instalação e riscos.
+- O AIClient2API é um proxy que você mesmo executa: seus apps falam com um único endereço no formato OpenAI, e ele encaminha cada requisição para a conta de provedor configurada. O proxy não custa nada.
+- A conversão de protocolo funciona nos dois sentidos entre os formatos OpenAI, Claude e Gemini
+- Pools de contas fazem failover quando uma conta atinge o limite de requisições
+- Verifique os termos de cada provedor antes de usar logins por CLI ou cookie dessa forma
+- Pontos principais — AIClient2API
+- O AIClient2API é um proxy gratuito sob licença GPL-3.0, criado por justlovemaki, que converte o acesso do Gemini CLI, Codex, Grok, Kiro e Antigravity em um único endpoint compatível com OpenAI.
+- Proxy auto-hospedado, não um serviço na nuvem nem um executor de modelos: seus prompts continuam indo para o provedor conectado
+- Instalação com Docker ou Node.js 20+; um console web na porta 3000 gerencia contas e verificações de saúde
+- GPL-3.0; o proxy é gratuito, mas as contas de provedor por trás dele podem não ser
+- Versão mais recente v3.8.2, última atualização do projeto em 
+- O README limita o projeto a aprendizado e pesquisa e deixa o risco com o usuário
+- Versões anteriores à v3.6.5 exigem uma migração manual antes de atualizar
+-  estrelas e mais de 1.400 forks no GitHub, com poucas issues abertas no momento da análise
+- **O AIClient2API lança versões com frequência; a atual é a v3.8.2, de 
+- ): versão atual no momento desta análise
+- ): segundo as notas, foram corrigidos erros no download de logs e chaves de API rejeitadas não são mais registradas
+- ): mudança de segurança incompatível; plugins de usuário precisam de aprovação do administrador e de uma chave de assinatura local
+- v3.0.0 (maio de 2026): guias de skills e endpoints de ajuda remota para agentes de IA
+- Junho de 2026: suporte ao Grok Build (Grok CLI), segundo o changelog do projeto
+- Março de 2026: protocolo Grok com entrada multimodal, segundo o changelog do projeto
+- Pode haver várias versões na mesma semana. Consulte a [página de releases](https://github.com/justlovemaki/AIClient2API/releases) antes de depender de um recurso.
+- Provedores: Gemini CLI, Antigravity, Claude (via Kiro ou Antigravity), Codex, Grok, Kimi, MiniMax, OpenAI e endpoints próprios compatíveis com OpenAI, segundo a documentação; o código-fonte também contém um provedor do GitHub Copilot
+- Copie a senha inicial de administrador do log de inicialização (`docker logs aiclient2api`); as versões atuais geram uma aleatória no primeiro início
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- Este é o comando Docker do README para a v3.8.2. Mantenha `.private/`, que guarda a chave de assinatura de plugins. Guias antigos que citam uma senha fixa estão desatualizados.
+- Servidor auto-hospedado para Mac, Windows e Linux via Docker ou Node.js 20 ou superior. Não existe versão hospedada.
+- Não há instalador gráfico. Não encontramos política de privacidade no site do projeto.
+- O README traz patrocínios pagos, vários de serviços terceiros de repasse de API com links de indicação; a PromptQuorum não os avaliou
+- MIT, exceto a pasta enterprise (licença separada)
+- O autor não o apresenta para produção: o aviso do README diz que é para aprendizado e pesquisa e que o usuário assume todos os riscos
+- Erro 5: Atualizar da v3.6.4 ou anterior sem migrar
+- Desde a v3.6.5, plugins de usuário antigos não são confiados automaticamente. Faça backup de `configs/` e `.private/`, adicione o volume `.private` no Docker e siga o [guia de migração (em chinês)](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.md) antes de atuali
+- **A alternativa mais próxima para conectar contas de CLI é o [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), um projeto sob licença MIT com endpoints compatíveis com OpenAI, Gemini, Claude e Codex; o [LiteLLM](/pt/power-local-llm/litellm-review) serve para chaves de API comuns, enquanto
+- Proxy de CLI sob licença MIT com logins OAuth para Codex, Claude Code e Grok Build e balanceamento entre várias contas
+- [CLIProxyAPI no GitHub](https://github.com/router-for-me/CLIProxyAPI)
+- Para onde vão meus prompts quando uso o AIClient2API?
+- Para o provedor configurado. O README afirma que o proxy roda localmente e não coleta nem envia dados do usuário, mas pode gravar requisições e respostas completas, portanto proteja a pasta de logs.
+- Qual é a senha padrão do AIClient2API?
+- As versões atuais não têm: uma senha aleatória aparece no log de inicialização no primeiro início. Se perder, apague `configs/pwd` e reinicie.
+- Qual a diferença entre o AIClient2API e o CLIProxyAPI?
+- Os dois conectam contas de CLI a formatos de API padrão. O AIClient2API usa Node.js, tem licença GPL-3.0 e documenta suporte ao Kiro; o CLIProxyAPI tem licença MIT e oferece um SDK em Go para incorporação.
+- O AIClient2API precisa de GPU?
+- Não. Ele converte e encaminha requisições sem executar modelos, então um servidor pequeno ou um PC basta.
+- É permitido usar assinaturas de CLI pelo AIClient2API?
+- Depende dos termos de cada provedor. Logins por CLI, OAuth ou cookie em geral não são feitos para proxies de terceiros; leia os termos antes, pois uma conta pode ser restringida.
+- Qual porta o console web do AIClient2API usa?
+- A porta 3000. As outras portas publicadas recebem os retornos OAuth, por exemplo 1455 para o Codex e 56121 para o Grok CLI.
+- O repositório original do código-fonte, sob licença GPL-3.0.
+- https://github.com/router-for-me/CLIProxyAPI
+- A alternativa de código aberto mais próxima, com licença MIT.
+- مراجعة AIClient2API (AIClient-2-API): وكيل ذكاء اصطناعي
+- AIClient2API، ويُكتب أيضًا AIClient-2-API ([github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API))، وكيل وسيط مجاني مستضاف ذاتيًا يحوّل طرق الوصول المقصورة على العملاء (Gemini CLI وCodex وGrok وKiro وAntigravity) إلى واجهة برمجية متوافقة مع OpenAI. الإصدار الحالي v3.8.2
+- . تتناول هذه المراجعة التثبيت وترقية الأمان والمخاطر.
+- مراجعة AIClient2API (AIClient-2-API): وكيل مجاني برخصة GPL-3.0 على GitHub يجمع Codex وGrok وKiro خلف واجهة متوافقة مع OpenAI. التثبيت والمخاطر.
+- AIClient2API وكيل تشغّله بنفسك: تتصل تطبيقاتك بعنوان واحد بصيغة OpenAI، فيمرّر كل طلب إلى حساب المزوّد الذي ضبطته. الوكيل نفسه لا يكلّف شيئًا.
+- يعمل تحويل البروتوكولات في الاتجاهين بين صيغ OpenAI وClaude وGemini
+- توفّر مجموعات الحسابات انتقالًا تلقائيًا عند بلوغ أحدها حد الطلبات
+- راجع شروط كل مزوّد قبل استخدام تسجيلات الدخول عبر CLI أو ملفات تعريف الارتباط بهذه الطريقة
+- النقاط الرئيسية — AIClient2API
+- AIClient2API وكيل مجاني برخصة GPL-3.0 من تطوير justlovemaki، يحوّل الوصول عبر Gemini CLI وCodex وGrok وKiro وAntigravity إلى نقطة نهاية واحدة متوافقة مع OpenAI.
+- وكيل مستضاف ذاتيًا، وليس خدمة سحابية ولا مشغّل نماذج: تظل مطالباتك تُرسل إلى المزوّد الذي تربطه
+- يُثبَّت عبر Docker أو Node.js 20 فأحدث، وتدير وحدة تحكم ويب على المنفذ 3000 الحسابات وفحوصات السلامة
+- برخصة GPL-3.0؛ الوكيل مجاني، أما حسابات المزوّدين خلفه فقد لا تكون مجانية
+- أحدث إصدار v3.8.2، وآخر تحديث للمشروع في 
+- يقصر ملف README المشروع على التعلم والبحث، ويجعل المخاطرة على المستخدم
+- الإصدارات الأقدم من v3.6.5 تحتاج إلى خطوة ترحيل يدوية قبل الترقية
+-  نجمة وأكثر من 1,400 تفرع على GitHub، مع عدد قليل من المشكلات المفتوحة وقت المراجعة
+- **يصدر AIClient2API إصدارات متكررة؛ والإصدار الحالي v3.8.2 المنشور في 
+- ): الإصدار الحالي وقت هذه المراجعة
+- ): تقول ملاحظات الإصدار إنه أصلح أخطاء تنزيل السجلات ولم تعد مفاتيح API المرفوضة تُسجَّل
+- ): تغيير أمني غير متوافق؛ تحتاج إضافات المستخدم إلى موافقة المسؤول ومفتاح توقيع محلي
+- v3.0.0 (مايو 2026): أدلة مهارات ونقاط مساعدة عن بُعد لوكلاء الذكاء الاصطناعي
+- يونيو 2026: إضافة دعم Grok Build (Grok CLI) وفق سجل تغييرات المشروع
+- مارس 2026: دعم بروتوكول Grok مع المدخلات المتعددة الوسائط وفق سجل التغييرات
+- قد تصدر عدة إصدارات في أسبوع واحد. راجع [صفحة الإصدارات](https://github.com/justlovemaki/AIClient2API/releases) قبل الاعتماد على ميزة بعينها.
+- المزوّدون: وفق توثيق المشروع Gemini CLI وAntigravity وClaude (عبر Kiro أو Antigravity) وCodex وGrok وKimi وMiniMax وOpenAI ونقاط نهاية مخصصة متوافقة مع OpenAI؛ كما تحتوي الشيفرة المصدرية على مزوّد GitHub Copilot
+- انسخ كلمة مرور المسؤول الأولية من سجل بدء التشغيل (`docker logs aiclient2api`)؛ فالإصدارات الحالية تولّد كلمة عشوائية عند أول تشغيل
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- هذا أمر Docker الوارد في README للإصدار v3.8.2. احتفظ بالمجلد `.private/` الذي يحوي مفتاح توقيع الإضافات. الأدلة القديمة التي تذكر كلمة مرور ثابتة لم تعد صحيحة.
+- خادم مستضاف ذاتيًا لأنظمة Mac وWindows وLinux عبر Docker أو Node.js 20 فأحدث. لا توجد نسخة مستضافة.
+- الموقع الإلكتروني (التوثيق)
+- لا يوجد مثبّت رسومي. لم نعثر على سياسة خصوصية في موقع المشروع.
+- يتضمن README قوائم رعاة مدفوعة، عدد منها خدمات خارجية لتمرير واجهات API مع روابط إحالة؛ ولم تقيّمها PromptQuorum
+- MIT، باستثناء مجلد enterprise (رخصة منفصلة)
+- لا يقدّمه مطوّره للاستخدام الإنتاجي: ينص إخلاء المسؤولية في README على أنه للتعلم والبحث وأن المستخدم يتحمل كل المخاطر
+- الخطأ 5: الترقية من v3.6.4 أو أقدم دون ترحيل
+- منذ v3.6.5 لم تعد إضافات المستخدم القديمة موثوقة تلقائيًا. انسخ `configs/` و`.private/` احتياطيًا، وأضف وحدة تخزين `.private` في Docker، واتبع [دليل الترحيل (بالصينية)](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.md) قبل الترقية.
+- **أقرب بديل لربط حسابات CLI هو [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)، وهو مشروع برخصة MIT يوفّر نقاط نهاية متوافقة مع OpenAI وGemini وClaude وCodex؛ ويناسب [LiteLLM](/ar/power-local-llm/litellm-review) مفاتيح API المعتادة، بينما [vLLM](/ar/power-local-llm/vllm-explained) و[SGLa
+- وكيل CLI برخصة MIT مع تسجيل دخول OAuth لكل من Codex وClaude Code وGrok Build وموازنة الحمل بين عدة حسابات
+- [CLIProxyAPI على GitHub](https://github.com/router-for-me/CLIProxyAPI)
+- إلى أين تذهب مطالباتي عند استخدام AIClient2API؟
+- إلى المزوّد الذي ضبطته. يذكر README أن الوكيل يعمل محليًا ولا يجمع بيانات المستخدم ولا يرفعها، لكنه يستطيع تسجيل الطلبات والردود كاملة، فاحمِ مجلد السجلات.
+- ما كلمة المرور الافتراضية لـ AIClient2API؟
+- لا توجد في الإصدارات الحالية: تظهر كلمة مرور عشوائية في سجل بدء التشغيل عند أول مرة. إن فاتتك فاحذف `configs/pwd` وأعد التشغيل.
+- ما الفرق بين AIClient2API وCLIProxyAPI؟
+- كلاهما يربط حسابات CLI بصيغ API قياسية. AIClient2API يعمل على Node.js برخصة GPL-3.0 ويوثّق دعم Kiro، أما CLIProxyAPI فبرخصة MIT ويوفّر حزمة Go SDK للتضمين.
+- هل يحتاج AIClient2API إلى وحدة معالجة رسومية؟
+- لا. فهو يحوّل الطلبات ويمرّرها دون تشغيل نماذج، ويكفيه خادم صغير أو حاسوب عادي.
+- هل يُسمح باستخدام اشتراكات CLI عبر AIClient2API؟
+- يعتمد ذلك على شروط كل مزوّد. فتسجيلات الدخول عبر CLI أو OAuth أو ملفات تعريف الارتباط ليست مصممة عادةً لوكلاء خارجيين، وقد يُقيَّد الحساب، فاقرأ الشروط أولًا.
+- ما المنفذ الذي تستخدمه وحدة تحكم الويب في AIClient2API؟
+- المنفذ 3000. وتستقبل المنافذ الأخرى المنشورة ردود OAuth، مثل 1455 لـ Codex و56121 لـ Grok CLI.
+- المستودع الأصلي للشيفرة المصدرية، برخصة GPL-3.0.
+- https://github.com/router-for-me/CLIProxyAPI
+- أقرب بديل مفتوح المصدر، برخصة MIT.
+- AIClient-2-API(AIClient2API) 리뷰
+- AIClient2API(AIClient-2-API로도 표기, [github.com/justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API))는 클라이언트 전용 접근(Gemini CLI, Codex, Grok, Kiro, Antigravity)을 OpenAI 호환 API로 바꾸는 무료 셀프호스팅 프록시입니다. 현재 버전은 v3.8.2이며 업스트림 최종 업데이트는 
+- 입니다. 이 리뷰에서는 설치, 보안 업그레이드, 위험 요소를 다룹니다.
+- AIClient-2-API 리뷰: Codex, Grok, Kiro를 OpenAI 호환 API로 묶는 무료 GPL-3.0 프록시입니다. GitHub 설치법과 위험 요소를 설명합니다.
+- AIClient2API는 직접 실행하는 프록시입니다. 앱은 OpenAI 형식의 주소 하나에 연결하고, 프록시는 설정한 제공업체 계정으로 각 요청을 전달합니다. 프록시 자체는 무료입니다.
+- 프로토콜 변환은 OpenAI, Claude, Gemini 형식 사이에서 양방향으로 작동합니다
+- 계정 풀은 한 계정이 요청 제한에 걸리면 다른 계정으로 전환합니다
+- CLI나 쿠키 로그인을 이렇게 사용하기 전에 각 제공업체의 약관을 확인하십시오
+- AIClient2API는 justlovemaki가 만든 무료 GPL-3.0 프록시로, Gemini CLI, Codex, Grok, Kiro, Antigravity 접근을 하나의 OpenAI 호환 엔드포인트로 변환합니다.
+- 셀프호스팅 프록시이며 클라우드 서비스도 모델 실행기도 아닙니다. 프롬프트는 연결한 제공업체로 전송됩니다
+- Docker 또는 Node.js 20 이상으로 설치하며, 3000번 포트의 웹 콘솔에서 계정과 상태 점검을 관리합니다
+- GPL-3.0입니다. 프록시는 무료지만 뒤에 연결하는 제공업체 계정은 유료일 수 있습니다
+- 최신 릴리스는 v3.8.2, 업스트림 최종 업데이트는 
+- README는 학습과 연구 목적으로 한정하며 위험은 사용자가 부담한다고 밝힙니다
+- v3.6.5 이전 버전은 업그레이드 전에 수동 마이그레이션이 필요합니다
+- 개 이상, 포크 1,400개 이상이며 리뷰 시점의 미해결 이슈는 소수입니다
+- **AIClient2API는 릴리스가 잦습니다. 현재 버전은 
+- ): 릴리스 노트에 따르면 로그 다운로드 오류를 수정했고 거부된 API 키를 더 이상 기록하지 않습니다
+- ): 호환되지 않는 보안 변경. 사용자 플러그인에는 관리자 승인과 로컬 서명 키가 필요합니다
+- v3.0.0(2026년 5월): AI 에이전트용 스킬 가이드와 원격 도움말 엔드포인트 추가
+- 2026년 6월: Grok Build(Grok CLI) 지원 추가(프로젝트 변경 기록 기준)
+- 2026년 3월: 멀티모달 입력을 포함한 Grok 프로토콜 지원(변경 기록 기준)
+- 한 주에 여러 번 릴리스되기도 합니다. 특정 기능에 의존하기 전에 [릴리스 페이지](https://github.com/justlovemaki/AIClient2API/releases)를 확인하십시오.
+- 지원 제공업체: 프로젝트 문서 기준 Gemini CLI, Antigravity, Claude(Kiro 또는 Antigravity 경유), Codex, Grok, Kimi, MiniMax, OpenAI, 사용자 정의 OpenAI 호환 엔드포인트이며, 소스 코드에는 GitHub Copilot 제공업체도 있습니다
+- 시작 로그(`docker logs aiclient2api`)에서 초기 관리자 비밀번호를 복사합니다. 현재 버전은 첫 실행 때 임의의 비밀번호를 생성합니다
+- docker run -d -p 3000:3000 -p 8086:8086 -p 1455:1455 -p 56121:56121 -p 19876-19880:19876-19880 \\\n  --restart=always \\\n  -v \"your_path/configs:/app/configs\" \\\n  -v \"your_path/plugins:/app/src/plugins-user\" \\\n  -v \"your_path/.private:/app/.private\" \\\n  --name aiclient2api justlikemaki/
+- v3.8.2 README에 있는 Docker 명령입니다. 플러그인 서명 키가 저장되는 `.private/`를 영구 보관하십시오. 고정 기본 비밀번호를 안내하는 예전 가이드는 현재와 다릅니다.
+- Docker 또는 Node.js 20 이상으로 Mac, Windows, Linux에서 직접 호스팅합니다. 호스팅 버전은 없습니다.
+- 그래픽 설치 프로그램은 없습니다. 프로젝트 웹사이트에서 개인정보 처리방침을 찾지 못했습니다.
+- README에는 유료 스폰서 목록이 있으며 추천 링크가 달린 제3자 API 중계 서비스가 여러 곳 포함됩니다. PromptQuorum은 이를 평가하지 않았습니다
+- MIT(enterprise 폴더는 별도 라이선스)
+- 개발자는 운영 환경용으로 소개하지 않습니다. README 면책 조항은 학습·연구용이며 모든 위험은 사용자가 진다고 밝힙니다
+- 실수 5: v3.6.4 이하에서 마이그레이션 없이 업그레이드
+- v3.6.5부터 기존 사용자 플러그인은 자동으로 신뢰되지 않습니다. `configs/`와 `.private/`를 백업하고 Docker에 `.private` 볼륨을 추가한 뒤, 업그레이드 전에 [마이그레이션 가이드(중국어)](https://github.com/justlovemaki/AIClient2API/blob/main/docs/UPGRADING_PLUGIN_TRUST.md)를 따르십시오.
+- **CLI 계정 연결에서 가장 가까운 대안은 OpenAI, Gemini, Claude, Codex 호환 엔드포인트를 제공하는 MIT 라이선스의 [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)입니다. 일반 API 키에는 [LiteLLM](/ko/power-local-llm/litellm-review)이 적합하고, [vLLM](/ko/power-local-llm/vllm-explained), [SGLang](/ko/power-local-llm/sglang-explained), 
+- Codex, Claude Code, Grok Build OAuth 로그인과 다중 계정 부하 분산을 지원하는 MIT 라이선스 CLI 프록시
+- [GitHub의 CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
+- AIClient2API를 사용하면 프롬프트는 어디로 가나요?
+- 설정한 제공업체로 전송됩니다. README는 프록시가 로컬에서 실행되며 사용자 데이터를 수집하거나 업로드하지 않는다고 밝히지만, 요청과 응답 전체를 기록할 수 있으므로 로그 폴더를 보호하십시오.
+- AIClient2API의 기본 비밀번호는 무엇인가요?
+- 현재 버전에는 고정 비밀번호가 없습니다. 첫 실행 때 임의의 비밀번호가 시작 로그에 출력됩니다. 놓쳤다면 `configs/pwd`를 삭제하고 다시 시작하십시오.
+- AIClient2API와 CLIProxyAPI는 어떻게 다른가요?
+- 둘 다 CLI 계정을 표준 API 형식에 연결합니다. AIClient2API는 Node.js 기반의 GPL-3.0이며 Kiro 지원을 명시하고, CLIProxyAPI는 MIT 라이선스이며 내장용 Go SDK를 제공합니다.
+- AIClient2API에 GPU가 필요한가요?
+- 필요 없습니다. 모델을 실행하지 않고 요청을 변환해 전달하므로 소형 서버나 일반 PC면 충분합니다.
+- CLI 구독을 AIClient2API로 사용해도 되나요?
+- 제공업체 약관에 따라 다릅니다. CLI, OAuth, 쿠키 로그인은 대개 제3자 프록시용이 아니어서 계정이 제한될 수 있으니 먼저 약관을 확인하십시오.
+- AIClient2API 웹 콘솔은 어느 포트를 사용하나요?
+- 3000번입니다. 나머지 공개 포트는 OAuth 콜백용이며 예를 들어 Codex는 1455, Grok CLI는 56121입니다.
+- GPL-3.0 라이선스의 원본 소스 코드 저장소.
+- https://github.com/router-for-me/CLIProxyAPI
+- 가장 가까운 오픈소스 대안으로 MIT 라이선스입니다.
