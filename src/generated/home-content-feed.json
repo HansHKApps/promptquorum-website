@@ -6160,7 +6160,7 @@
     "title": "Prompt Engineering for Content Teams: Templates, Review Flows, and Quality Checks",
     "excerpt": "Content team prompts: brand voice encoding, 5 reusable templates (blog, social, summary, SEO meta, email), editorial review workflow, quality scoring.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-14",
     "url": "/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
@@ -6169,16 +6169,16 @@
     "title": "Prompt Engineering für Content-Teams: Templates, Review-Prozesse und Qualitätschecks",
     "excerpt": "PE für Content-Teams: Brand-Voice-Encoding, 5 wiederverwendbare Templates (Blog, Social, Summary, SEO-Meta, E-Mail), Review-Workflow, Quality-Scoring.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/de/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Prompt Engineering pour les équipes contenu : templates, flux de validation et contrôles qualité",
-    "excerpt": "Prompts pour équipes contenu : voix de marque, 5 templates (blog, social, résumé, SEO meta, email), workflow de révision, scoring qualité.",
+    "excerpt": "Prompts pour équipes contenu : voix de marque, 5 templates (blog, social, résumé, SEO, email), limites des canaux, workflow de révision et scoring qualité.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/fr/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
@@ -6187,16 +6187,16 @@
     "title": "コンテンツチームのためのプロンプトエンジニアリング：テンプレート、レビューフロー、品質チェック",
     "excerpt": "コンテンツチームのプロンプトエンジニアリング：ブランドボイスのエンコード、5つの再利用可能なコンテンツテンプレート（ブログ、SNS、要約、SEOメタ、メール）、編集レビューワークフロー、品質スコアリングチェックリスト。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/ja/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "内容团队的提示词工程：模板、审核流程和质量检查",
-    "excerpt": "内容团队的提示词工程：品牌声音编码、5个可复用内容模板（博客、社交、摘要、SEO元标签、邮件）、编辑审核工作流和质量评分清单，提升内容输出。",
+    "excerpt": "内容团队的提示词工程：品牌声音编码、5个可复用模板（博客、社交、摘要、SEO元标签、邮件）、各渠道字符上限、填写示例、共享提示词库、编辑审核工作流与质量评分清单。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/zh/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
@@ -6205,7 +6205,7 @@
     "title": "Prompt engineering para equipos de contenido: plantillas, flujos de revisión y controles de calidad",
     "excerpt": "Prompts para equipos de contenido: voz de marca, 5 plantillas reutilizables (blog, social, SEO, email), flujo de revisión y puntuación de calidad.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/es/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
@@ -6214,16 +6214,16 @@
     "title": "Prompt engineering para equipes de conteúdo: modelos, fluxos de revisão e controles de qualidade",
     "excerpt": "Prompts para equipes de conteúdo: voz da marca, 5 modelos reutilizáveis (blog, social, SEO, email), fluxo de revisão e pontuação de qualidade.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/pt/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ar",
     "title": "هندسة البرومبت لفرق المحتوى: القوالب وسير مراجعة المحتوى ومعايير الجودة",
-    "excerpt": "هندسة البرومبت لفرق المحتوى: ترميز صوت العلامة التجارية في ⁨4⁩ عناصر، ⁨5⁩ قوالب قابلة للإعادة (مدونة، ⁨SEO⁩، بريد)، سير مراجعة ⁨3⁩ مراحل وتقييم الجودة.",
+    "excerpt": "هندسة البرومبت لفرق المحتوى: ترميز صوت العلامة التجارية، قوالب قابلة للإعادة للمدونة وSEO والبريد، سير مراجعة من ثلاث مراحل وتقييم الجودة.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/ar/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
@@ -6232,7 +6232,7 @@
     "title": "콘텐츠 팀을 위한 프롬프트 엔지니어링: 템플릿, 검토 흐름 및 품질 점검",
     "excerpt": "콘텐츠 팀 프롬프트: 브랜드 보이스 인코딩, 5가지 재사용 가능한 템플릿(블로그, 소셜, 요약, SEO 메타, 이메일), 편집 검토 워크플로우, 품질 점수화.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-14",
     "url": "/ko/prompt-engineering/prompt-engineering-for-content-teams",
     "cluster": "prompt-engineering"
   },
