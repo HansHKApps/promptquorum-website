@@ -20,14 +20,14 @@ export const app: ToolRecord = {
   engine: 'builtin',
   license: 'Apache-2.0', // verified 2026-09-18
   price: 'free',
-  hardware: { ramGb: 6, vramGb: null, cpuOnly: true }, // README: minimum 6 GB RAM (8 GB+ recommended, especially for multimodal models); no discrete GPU required — runs on the phone's own CPU/NPU via LiteRT-LM, verified 2026-09-18
-  stars: 351, // github.com/NightMean/OlliteRT, verified 2026-09-18
+  hardware: { ramGb: 6, vramGb: null, cpuOnly: true }, // Android 12+ for release v0.9.7-beta.1; README: minimum 6 GB RAM (8 GB+ recommended, especially for multimodal models); no discrete GPU required — runs on the phone's own CPU/NPU via LiteRT-LM, verified 2026-09-18
+  stars: 681, // github.com/NightMean/OlliteRT, verified 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'serve', 'phone'],
   url: 'github.com/NightMean/OlliteRT',
   installEffort: 'installer', // see InstallEffortKey in ./types.ts
-  installEvidence: 'README "Download & install the APK"; Releases v0.9.7-beta.1 (pre-release) ships OlliteRT-v0.9.7-beta.1-arm64-v8a.apk. checked 2026-10-09',
+  installEvidence: 'README "Download & install the APK"; Releases v0.9.7-beta.1 (pre-release, 2026-09-22) ships OlliteRT-v0.9.7-beta.1-arm64-v8a.apk. checked 2026-12-14',
   tagline: {
     en: "Turns an Android phone into a fully local, OpenAI-compatible LLM inference server using Google's LiteRT-LM runtime.",
     de: 'Verwandelt ein Android-Smartphone mithilfe von Googles LiteRT-LM-Runtime in einen vollständig lokalen, OpenAI-kompatiblen LLM-Inferenz-Server.',
@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   reviewSlug: 'ollitert-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, cpuInference: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-08', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2026-12-14', // GitHub API (latest release 2026-09-22 or latest commit, whichever is newer), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/NightMean/OlliteRT',
 }
