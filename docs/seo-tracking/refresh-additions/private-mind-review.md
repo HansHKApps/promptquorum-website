@@ -1,0 +1,542 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- Private Mind is a free, open-source chat app from [Software Mansion](https://swmansion.com), a Polish software company, that runs open-weight language models on an iPhone, iPad, or Android phone through the React Native ExecuTorch library. Beyond chat it offers document Q&A with source citations, Wh
+- Private Mind AI review: a free, MIT-licensed local AI chat app for iPhone and Android with document Q&A, read aloud, optional web search, and limits.
+- Private Mind review: Software Mansion\'s free, open-source (MIT) local AI chat app for iPhone and Android: document Q&A, vision models, read aloud, and an optional web search that goes online.
+- **Private Mind (version 1.4.3, released 8 December 2026) is a free, MIT-licensed chat app by Software Mansion that runs open-weight language models on iPhone, iPad, and Android with no account, and answers questions about your own PDF and text files with source citations.** Models are downloaded onc
+- Per its listings and repository, yes for the core features: once a model is downloaded, chat, document Q&A, and dictation run on the phone, and the app is free with no account. The exception is the optional Web toggle, which goes online; model and voice downloads also need a connection.
+- Free on [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=en) and the [App Store](https://apps.apple.com/us/app/id6746713439); source on [GitHub](https://github.com/software-mansion-labs/private-mind) under the MIT license.
+- Models of about 0.4 to 4 GB each (per the repository\'s catalog) download from Hugging Face, then run on the phone.
+- New since version 1.4.2: answers read aloud on the phone in seven languages.
+- Checked on 14 December 2026: version 1.4.3, ${st.en('private-mind')} GitHub stars.
+- Models: 15 entries in the repository\'s catalog across LFM 3, Qwen 3, LLaMA 3.2, Qwen 2.5, LFM 2.5, Gemma 4, and a Polish-language model, four of them able to read images.
+- Platforms: iPhone and iPad (iOS and iPadOS 17.0 or later), Macs with Apple M1 or later via the App Store, and 64-bit Android 13 or later through Google Play (since version 1.4.1).
+- Activity: ten releases between 12 October and 8 December 2026, so the project is under active development.
+- This review is based on the App Store and Google Play listings, the project website, and the public GitHub repository, checked on 14 December 2026. PromptQuorum has not tested or benchmarked the app.
+- A name note: PrivateMind at [privatemind.com](https://www.privatemind.com/) is a different product, a private AI cloud for financial services run with Options Technology, and has no connection to this app that the sources state.
+- [App Store](https://apps.apple.com/us/app/id6746713439) (iOS and iPadOS 17.0 or later)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=en) (64-bit, Android 13 or later; older phones stay on version 1.4.0)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [App privacy policy](https://software-mansion-labs.github.io/private-mind)
+- Current version: 1.4.3, published on the project\'s [releases page](https://github.com/software-mansion-labs/private-mind/releases) on 8 December 2026. The project states that devices with ARMv8.0 processors cannot run its models.
+- The Web toggle brings current information into a chat. Leave it off to keep a chat fully offline.
+- 1.7B text (about 1.3 GB) and 2B vision (about 2 GB)
+- Text model reasons before answering; added in 1.3.5
+- 0.6B and 1.7B (about 0.5 to 1.3 GB)
+- 1B and 3B SpinQuant (about 1.1 to 2.4 GB)
+- 0.5B, 1.5B, and 3B (about 0.4 to 2.1 GB)
+- Small to powerful options
+- Text about 2.6 to 3 GB, vision about 2.8 to 4 GB
+- Entries and sizes come from the repository\'s catalog file for current app versions, read on 14 December 2026. Each model has its own license, separate from the app\'s MIT license, per the README. You can also import your own models.
+- **Read aloud (1.4.2).** A speaker button reads answers on the phone with Reverb TTS in German, English, Spanish, French, Italian, Polish, and Portuguese; you can also make a custom voice from a few seconds of audio you have the right to use.
+- **Context size (1.4.1).** Choose Low, Medium, High, or Auto for how much a chat keeps in view; Auto starts at 4,096 tokens only on phones with 8 GB of RAM or more.
+- Feature lists differ slightly between the README, the website, and the two store descriptions (the Play text read does not mention web search or read aloud); the app\'s current build is the final authority.
+- **Core use runs on the device: the README says conversations, documents, and their embeddings stay on the phone and nothing is collected, and the App Store description says there is no telemetry and no server of the developer\'s.** The App Store privacy label reads Data Not Collected, and the app\'s
+- The Google Play Data safety section says "No data collected" and encryption in transit, but also that app activity (app interactions and other actions) may be shared with third parties for analytics. The sources do not explain how that fits with the no-telemetry statement. With Web on, the repositor
+- Results are specific to one device; the project\'s own figures in [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md) are developer-reported.
+- Goes online, and the project\'s known-issues document reports empty results on JavaScript-heavy pages and 30 to 40 seconds to the first token with web search on.
+- **The Play data-sharing entry.** The listing declares app activity shared for analytics alongside a no-telemetry description; the sources do not reconcile the two.
+- **Read-aloud voice terms.** The license and download size of the Reverb voice models were not checked.
+- **Interface languages.** The App Store lists only English; how well a model answers in other languages depends on the model you load.
+- Yes. The store listings and the README describe it as free with no account or subscription, and the source code is under the MIT license. Check the stores for any change after 14 December 2026.
+- Can Private Mind read answers aloud?
+- Yes, since version 1.4.2, on the phone itself, in German, English, Spanish, French, Italian, Polish, and Portuguese. Japanese, Chinese, Arabic, and Korean voices are not listed.
+- The repository\'s catalog lists 15 entries from seven families, between about 0.4 and 4 GB. Your own models can be imported, but the accepted formats were not stated.
+- Which iPhone or Android version does it need?
+- iOS or iPadOS 17.0 or later, or a 64-bit Android phone with Android 13 or later for current updates. Android 12 and older phones stay on version 1.4.0.
+- It brings current web information into a chat and shows the pages used. It goes online, unlike the core features, and pages that load their content with JavaScript can come back empty, according to the project.
+- The App Store lists iPhone, iPad, and Macs with Apple M1 or later. The sources show no separate native desktop build.
+- The project website says 0.5B to 1B models run on most recent phones, a 3B model wants 6 GB or more, and aiming for 8 GB covers everything, including Gemma 4 and vision models. The Play listing recommends 4 GB or more for larger models.
+- Is it the same as PrivateMind at privatemind.com?
+- No. Private Mind is the phone app from Software Mansion S.A. in Kraków; PrivateMind at privatemind.com is a separate private AI cloud service for financial firms.
+- Private Mind is an open-source option among offline mobile chat apps: free, MIT-licensed, on iPhone, iPad, Android, and Apple-silicon Macs, built by a company that maintains the library it runs on, and updated often. Document Q&A with citations, Whisper dictation, vision models, benchmarks, and read
+- [Private Mind on the App Store](https://apps.apple.com/us/app/id6746713439): price, version, platform requirements, privacy label, and description, checked 14 December 2026.
+- [Private Mind on Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=en): description, developer, download count, Data safety section, and update date, checked 14 December 2026.
+- [private-mind on GitHub](https://github.com/software-mansion-labs/private-mind): README, MIT license file, releases, model catalog, benchmarks, search code, and known-issues document.
+- [Private Mind website](https://privatemind.swmansion.com/): features, latest releases, and RAM guidance.
+- [Private Mind privacy policy](https://software-mansion-labs.github.io/private-mind): dated 1 July 2025.
+- Private Mind AI review: a free, MIT-licensed local AI chat app for iPhone and Android with document Q&A, read aloud, optional web search, and limits.
+- Private Mind ist eine kostenlose, quelloffene Chat-App des polnischen Softwareunternehmens [Software Mansion](https://swmansion.com), die Open-Weight-Sprachmodelle über die Bibliothek React Native ExecuTorch auf iPhone, iPad oder Android-Smartphone ausführt. Über den Chat hinaus bietet sie Dokumente
+- Private Mind AI im Test: kostenlose, MIT-lizenzierte lokale KI-Chat-App für iPhone und Android mit Dokumentenfragen, Vorlesen, Websuche und Grenzen.
+- Private-Mind-Rezension: die kostenlose, quelloffene (MIT) lokale KI-Chat-App von Software Mansion für iPhone und Android: Dokumenten-Q&A, Vision-Modelle, Vorlesen und eine optionale Websuche, die online geht.
+- **Private Mind (Version 1.4.3, veröffentlicht am 8. Dezember 2026) ist eine kostenlose, MIT-lizenzierte Chat-App von Software Mansion, die Open-Weight-Sprachmodelle ohne Konto auf iPhone, iPad und Android ausführt und Fragen zu Ihren eigenen PDF- und Textdateien mit Quellenangaben beantwortet.** Mod
+- Laut Store-Einträgen und Repository ja, für die Kernfunktionen: Ist ein Modell geladen, laufen Chat, Dokumenten-Q&A und Diktat auf dem Smartphone, und die App ist kostenlos und ohne Konto nutzbar. Ausnahme ist der optionale Web-Schalter, der online geht; auch Modell- und Stimmen-Downloads brauchen e
+- Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=de) und im [App Store](https://apps.apple.com/de/app/id6746713439); Quellcode auf [GitHub](https://github.com/software-mansion-labs/private-mind) unter der MIT-Lizenz.
+- Modelle von etwa 0,4 bis 4 GB (laut Katalog des Repositorys) werden von Hugging Face geladen und laufen dann auf dem Smartphone.
+- Neu seit Version 1.4.2: Antworten werden auf dem Gerät in sieben Sprachen vorgelesen.
+- Geprüft am 14. Dezember 2026: Version 1.4.3, ${st.de('private-mind')} GitHub-Sterne.
+- Modelle: 15 Einträge im Katalog des Repositorys aus LFM 3, Qwen 3, LLaMA 3.2, Qwen 2.5, LFM 2.5, Gemma 4 und einem polnischsprachigen Modell, vier davon können Bilder lesen.
+- Plattformen: iPhone und iPad (iOS und iPadOS 17.0 oder neuer), Macs mit Apple M1 oder neuer über den App Store sowie 64-Bit-Android ab Version 13 über Google Play (seit Version 1.4.1).
+- Aktivität: zehn Veröffentlichungen zwischen dem 12. Oktober und dem 8. Dezember 2026, das Projekt wird also aktiv weiterentwickelt.
+- Diese Rezension stützt sich auf die Einträge im App Store und bei Google Play, die Projektwebsite und das öffentliche GitHub-Repository, geprüft am 14. Dezember 2026. PromptQuorum hat die App weder getestet noch gebenchmarkt.
+- Zum Namen: PrivateMind unter [privatemind.com](https://www.privatemind.com/) ist ein anderes Produkt, eine private KI-Cloud für Finanzdienstleister, betrieben mit Options Technology; eine Verbindung zu dieser App nennen die Quellen nicht.
+- [App Store](https://apps.apple.com/de/app/id6746713439) (iOS und iPadOS 17.0 oder neuer)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=de) (64 Bit, Android 13 oder neuer; ältere Geräte bleiben bei Version 1.4.0)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [Datenschutzerklärung der App](https://software-mansion-labs.github.io/private-mind)
+- Aktuelle Version: 1.4.3, veröffentlicht am 8. Dezember 2026 auf der [Release-Seite](https://github.com/software-mansion-labs/private-mind/releases) des Projekts. Laut Projekt können Geräte mit ARMv8.0-Prozessoren die Modelle nicht ausführen.
+- Modelle werden bei der ersten Nutzung von Hugging Face geladen und sind laut Play-Eintrag je etwa 1 bis 3 GB groß, nutzen Sie daher WLAN. Laut README kennzeichnet die Liste in der App, welche Modelle zu Ihrem Gerät passen.
+- Der Web-Schalter holt aktuelle Informationen in einen Chat. Lassen Sie ihn aus, damit der Chat vollständig offline bleibt.
+- 1.7B Text (etwa 1,3 GB) und 2B Vision (etwa 2 GB)
+- Textmodell denkt vor der Antwort nach; seit 1.3.5
+- 0.6B und 1.7B (etwa 0,5 bis 1,3 GB)
+- 1B und 3B SpinQuant (etwa 1,1 bis 2,4 GB)
+- Als gut zum Programmieren markiert
+- 0.5B, 1.5B und 3B (etwa 0,4 bis 2,1 GB)
+- Von klein bis leistungsstark
+- 2B Text und 2B Vision, Größe je nach Plattform
+- Text etwa 2,6 bis 3 GB, Vision etwa 2,8 bis 4 GB
+- Einträge und Größen stammen aus der Katalogdatei des Repositorys für aktuelle App-Versionen, gelesen am 14. Dezember 2026. Laut README hat jedes Modell eine eigene Lizenz, unabhängig von der MIT-Lizenz der App. Eigene Modelle lassen sich importieren.
+- **Vorlesen (1.4.2).** Eine Lautsprechertaste liest Antworten auf dem Smartphone mit Reverb TTS auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Polnisch und Portugiesisch vor; aus wenigen Sekunden Audio, an dem Sie die Rechte haben, lässt sich eine eigene Stimme erstellen.
+- **Kontextgröße (1.4.1).** Wählen Sie Niedrig, Mittel, Hoch oder Auto, wie viel ein Chat im Blick behält; Auto beginnt nur auf Smartphones mit mindestens 8 GB RAM bei 4.096 Tokens.
+- Die Funktionslisten von README, Website und den beiden Store-Beschreibungen weichen leicht voneinander ab (der gelesene Play-Text erwähnt weder Websuche noch Vorlesen); maßgeblich ist der aktuelle Build der App.
+- **Die Kernnutzung läuft auf dem Gerät: Laut README bleiben Unterhaltungen, Dokumente und ihre Embeddings auf dem Smartphone und es wird nichts erhoben; laut App-Store-Beschreibung gibt es keine Telemetrie und keinen Server des Entwicklers.** Das Datenschutzlabel im App Store lautet „Keine Daten erfa
+- Der Abschnitt „Datensicherheit“ bei Google Play nennt „Keine Daten erhoben“ und Verschlüsselung bei der Übertragung, aber auch, dass App-Aktivitäten (App-Interaktionen und andere Aktionen) zu Analysezwecken an Dritte weitergegeben werden können. Wie das zur Aussage ohne Telemetrie passt, erklären di
+- Ergebnisse gelten nur für ein Gerät; die eigenen Werte des Projekts in [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md) sind Entwicklerangaben.
+- Geht online; das Dokument des Projekts zu bekannten Problemen nennt leere Ergebnisse bei JavaScript-lastigen Seiten und 30 bis 40 Sekunden bis zum ersten Token bei aktiver Websuche.
+- **Praktische Leistung.** PromptQuorum hat die App nicht ausgeführt; Tempo, Akkuverbrauch und Antwortqualität sind nicht bewertet.
+- **Der Play-Eintrag zur Datenweitergabe.** Er nennt zu Analysezwecken geteilte App-Aktivitäten neben einer Beschreibung ohne Telemetrie; die Quellen lösen das nicht auf.
+- **Bedingungen der Vorlesestimmen.** Lizenz und Downloadgröße der Reverb-Stimmmodelle wurden nicht geprüft.
+- **Sprache der Oberfläche.** Der App Store führt nur Englisch; wie gut ein Modell auf Deutsch antwortet, hängt vom geladenen Modell ab.
+- **Nichts für Nutzer sehr großer Modelle.** Der Katalog endet bei Modellen von rund 4 GB; schwerere Aufgaben gehören auf einen Computer.
+- Ja. Die Store-Einträge und das README beschreiben die App als kostenlos, ohne Konto und Abonnement, und der Quellcode steht unter der MIT-Lizenz. Prüfen Sie die Stores auf Änderungen nach dem 14. Dezember 2026.
+- Kann Private Mind Antworten vorlesen?
+- Ja, seit Version 1.4.2, direkt auf dem Smartphone, auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Polnisch und Portugiesisch. Japanische, chinesische, arabische und koreanische Stimmen sind nicht aufgeführt.
+- Der Katalog des Repositorys führt 15 Einträge aus sieben Familien mit etwa 0,4 bis 4 GB. Eigene Modelle lassen sich importieren, die akzeptierten Formate wurden aber nicht angegeben.
+- Welche iPhone- oder Android-Version ist nötig?
+- iOS oder iPadOS 17.0 oder neuer, oder für aktuelle Updates ein 64-Bit-Smartphone mit Android 13 oder neuer. Geräte mit Android 12 und älter bleiben bei Version 1.4.0.
+- Er holt aktuelle Webinformationen in einen Chat und zeigt die genutzten Seiten. Anders als die Kernfunktionen geht er online, und Seiten, die ihre Inhalte per JavaScript laden, können laut Projekt leer zurückkommen.
+- Der App Store führt iPhone, iPad und Macs mit Apple M1 oder neuer auf. Einen separaten nativen Desktop-Build zeigen die Quellen nicht.
+- Laut Projektwebsite laufen 0.5B- bis 1B-Modelle auf den meisten neueren Smartphones, ein 3B-Modell braucht 6 GB oder mehr, und mit 8 GB ist alles abgedeckt, auch Gemma 4 und Vision-Modelle. Der Play-Eintrag empfiehlt 4 GB oder mehr für größere Modelle.
+- Ist das dasselbe wie PrivateMind unter privatemind.com?
+- Nein. Private Mind ist die Smartphone-App der Software Mansion S.A. aus Krakau; PrivateMind unter privatemind.com ist ein eigener privater KI-Cloud-Dienst für Finanzunternehmen.
+- Private Mind ist eine quelloffene Option unter den mobilen Offline-Chat-Apps: kostenlos, MIT-lizenziert, für iPhone, iPad, Android und Macs mit Apple Silicon, von einem Unternehmen, das die zugrunde liegende Bibliothek pflegt, und häufig aktualisiert. Dokumentenfragen mit Quellenangaben, Whisper-Dik
+- [Private Mind im App Store](https://apps.apple.com/de/app/id6746713439): Preis, Version, Plattformanforderungen, Datenschutzlabel und Beschreibung, geprüft am 14. Dezember 2026.
+- [Private Mind bei Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=de): Beschreibung, Entwickler, Downloadzahl, Datensicherheit und Aktualisierungsdatum, geprüft am 14. Dezember 2026.
+- [private-mind auf GitHub](https://github.com/software-mansion-labs/private-mind): README, MIT-Lizenzdatei, Releases, Modellkatalog, Benchmarks, Suchcode und bekannte Probleme.
+- [Website von Private Mind](https://privatemind.swmansion.com/): Funktionen, neueste Versionen und RAM-Empfehlungen.
+- [Datenschutzerklärung von Private Mind](https://software-mansion-labs.github.io/private-mind): vom 1. Juli 2025.
+- Private Mind es una app de chat gratuita y de código abierto de [Software Mansion](https://swmansion.com), una empresa de software polaca, que ejecuta modelos de lenguaje de pesos abiertos en un iPhone, iPad o móvil Android mediante la biblioteca React Native ExecuTorch. Además del chat, ofrece preg
+- Reseña de Private Mind AI: app de IA local gratuita con licencia MIT para iPhone y Android, con preguntas sobre documentos, voz, web y límites.
+- Reseña de Private Mind: la app de chat de IA local gratuita y de código abierto (MIT) de Software Mansion para iPhone y Android: documentos, visión, lectura en voz alta y una búsqueda web opcional que se conecta a internet.
+- **Private Mind (versión 1.4.3, publicada el 8 de diciembre de 2026) es una app de chat gratuita con licencia MIT de Software Mansion que ejecuta modelos de pesos abiertos en iPhone, iPad y Android sin cuenta, y responde preguntas sobre tus propios PDF y archivos de texto con citas.** Los modelos se 
+- Según las fichas y el repositorio, sí en las funciones principales: con un modelo descargado, el chat, las preguntas sobre documentos y el dictado se ejecutan en el móvil, y la app es gratis y sin cuenta. La excepción es el interruptor Web opcional, que se conecta a internet; descargar modelos y voc
+- Gratis en [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=es) y en la [App Store](https://apps.apple.com/es/app/id6746713439); código en [GitHub](https://github.com/software-mansion-labs/private-mind) bajo licencia MIT.
+- Los modelos, de entre 0,4 y 4 GB según el catálogo del repositorio, se descargan de Hugging Face y después se ejecutan en el móvil.
+- Novedad desde la versión 1.4.2: lectura en voz alta en el dispositivo en siete idiomas.
+- Consultado el 14 de diciembre de 2026: versión 1.4.3, ${st.es('private-mind')} estrellas en GitHub.
+- Modelos: 15 entradas en el catálogo del repositorio de LFM 3, Qwen 3, LLaMA 3.2, Qwen 2.5, LFM 2.5, Gemma 4 y un modelo en polaco; cuatro de ellos leen imágenes.
+- Plataformas: iPhone y iPad (iOS y iPadOS 17.0 o posterior), Mac con Apple M1 o posterior desde la App Store y Android 13 o posterior de 64 bits en Google Play (desde la versión 1.4.1).
+- Actividad: diez versiones entre el 12 de octubre y el 8 de diciembre de 2026, así que el proyecto se desarrolla activamente.
+- Esta reseña se basa en las fichas de la App Store y Google Play, la web del proyecto y el repositorio público de GitHub, consultados el 14 de diciembre de 2026. PromptQuorum no ha probado ni medido la app.
+- Sobre el nombre: PrivateMind en [privatemind.com](https://www.privatemind.com/) es otro producto, una nube privada de IA para servicios financieros operada con Options Technology; las fuentes no indican ninguna relación con esta app.
+- [App Store](https://apps.apple.com/es/app/id6746713439) (iOS y iPadOS 17.0 o posterior)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=es) (64 bits, Android 13 o posterior; los móviles más antiguos se quedan en la versión 1.4.0)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [Política de privacidad de la app](https://software-mansion-labs.github.io/private-mind)
+- Versión actual: 1.4.3, publicada el 8 de diciembre de 2026 en la [página de versiones](https://github.com/software-mansion-labs/private-mind/releases) del proyecto. Según el proyecto, los dispositivos con procesadores ARMv8.0 no pueden ejecutar sus modelos.
+- Los modelos se descargan de Hugging Face en el primer uso y ocupan entre 1 y 3 GB cada uno según la ficha de Play, así que usa Wi-Fi. Según el README, la lista de la app marca cuáles caben en tu dispositivo.
+- El interruptor Web añade información actual a un chat. Déjalo apagado para que el chat siga sin conexión.
+- 1.7B de texto (unos 1,3 GB) y 2B con visión (unos 2 GB)
+- El de texto razona antes de responder; desde 1.3.5
+- 0.6B y 1.7B (entre 0,5 y 1,3 GB)
+- El catálogo los marca con razonamiento
+- 1B y 3B SpinQuant (entre 1,1 y 2,4 GB)
+- Marcados como buenos para programar
+- 0.5B, 1.5B y 3B (entre 0,4 y 2,1 GB)
+- De opciones pequeñas a potentes
+- 1.2B de texto y modelos de visión de 1.6B y 450M
+- 2B de texto y 2B con visión, el tamaño varía según la plataforma
+- Texto entre 2,6 y 3 GB, visión entre 2,8 y 4 GB
+- Las entradas y tamaños vienen del archivo de catálogo del repositorio para las versiones actuales, leído el 14 de diciembre de 2026. Según el README, cada modelo tiene su propia licencia, aparte de la licencia MIT de la app. También puedes importar tus modelos.
+- **Lectura en voz alta (1.4.2).** Un botón lee las respuestas en el móvil con Reverb TTS en alemán, inglés, español, francés, italiano, polaco y portugués; también puedes crear una voz propia con unos segundos de audio sobre el que tengas derechos.
+- **Tamaño de contexto (1.4.1).** Elige Bajo, Medio, Alto o Auto para definir cuánto recuerda un chat; Auto empieza en 4.096 tokens solo en móviles con 8 GB de RAM o más.
+- Las listas de funciones difieren un poco entre el README, la web y las dos descripciones de tienda (el texto de Play consultado no menciona la búsqueda web ni la lectura en voz alta); manda la versión actual de la app.
+- **El uso principal ocurre en el dispositivo: el README dice que las conversaciones, los documentos y sus embeddings se quedan en el móvil y que no se recoge nada, y la descripción de la App Store dice que no hay telemetría ni servidor del desarrollador.** La etiqueta de privacidad de la App Store in
+- La sección de seguridad de datos de Google Play indica que no se recogen datos y que hay cifrado en tránsito, pero también que la actividad en la app (interacciones y otras acciones) puede compartirse con terceros con fines analíticos. Las fuentes no explican cómo encaja eso con la ausencia de telem
+- Los resultados valen solo para un dispositivo; las cifras propias del proyecto en [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md) son datos del desarrollador.
+- Se conecta a internet, y el documento de problemas conocidos del proyecto señala resultados vacíos en páginas con mucho JavaScript y de 30 a 40 segundos hasta el primer token con la búsqueda activa.
+- **Rendimiento real.** PromptQuorum no ejecutó la app, así que no se evalúan velocidad, batería ni calidad de las respuestas.
+- **La declaración de datos compartidos en Play.** Indica actividad compartida con fines analíticos junto a una descripción sin telemetría; las fuentes no concilian ambas cosas.
+- **Condiciones de las voces.** No se comprobaron la licencia ni el tamaño de descarga de los modelos de voz Reverb.
+- **Idioma de la interfaz.** La App Store solo indica inglés; lo bien que responda un modelo en español depende del modelo cargado.
+- **No es para quien necesita modelos muy grandes.** El catálogo llega a modelos de unos 4 GB; el trabajo pesado corresponde a un ordenador.
+- Sí. Las fichas y el README la describen como gratuita, sin cuenta ni suscripción, y el código está bajo licencia MIT. Comprueba en las tiendas si algo cambió después del 14 de diciembre de 2026.
+- ¿Private Mind puede leer las respuestas en voz alta?
+- Sí, desde la versión 1.4.2 y en el propio móvil, en alemán, inglés, español, francés, italiano, polaco y portugués. No figuran voces en japonés, chino, árabe ni coreano.
+- El catálogo del repositorio recoge 15 entradas de siete familias, de unos 0,4 a 4 GB. Se pueden importar modelos propios, aunque no se indican los formatos aceptados.
+- ¿Qué versión de iPhone o Android necesita?
+- iOS o iPadOS 17.0 o posterior, o un Android de 64 bits con Android 13 o posterior para recibir actualizaciones. Los móviles con Android 12 o anterior se quedan en la versión 1.4.0.
+- Añade información actual de la web a un chat y muestra las páginas usadas. Se conecta a internet, a diferencia de las funciones principales, y según el proyecto las páginas que cargan con JavaScript pueden llegar vacías.
+- ¿Funciona en Mac o solo en móviles?
+- La App Store indica iPhone, iPad y Mac con Apple M1 o posterior. Las fuentes no muestran una versión de escritorio nativa aparte.
+- Según la web del proyecto, los modelos de 0.5B a 1B funcionan en la mayoría de móviles recientes, uno de 3B pide 6 GB o más y con 8 GB se cubre todo, incluidos Gemma 4 y los modelos de visión. La ficha de Play recomienda 4 GB o más para los modelos grandes.
+- ¿Es lo mismo que PrivateMind de privatemind.com?
+- No. Private Mind es la app móvil de Software Mansion S.A., de Cracovia; PrivateMind de privatemind.com es un servicio distinto de nube privada de IA para empresas financieras.
+- Private Mind es una opción de código abierto entre las apps de chat móvil sin conexión: gratuita, con licencia MIT, para iPhone, iPad, Android y Mac con Apple Silicon, creada por la empresa que mantiene la biblioteca en la que se basa y actualizada con frecuencia. Las preguntas sobre documentos con 
+- [Private Mind en la App Store](https://apps.apple.com/es/app/id6746713439): precio, versión, requisitos, etiqueta de privacidad y descripción, consultado el 14 de diciembre de 2026.
+- [Private Mind en Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=es): descripción, desarrollador, descargas, seguridad de datos y fecha de actualización, consultado el 14 de diciembre de 2026.
+- [private-mind en GitHub](https://github.com/software-mansion-labs/private-mind): README, licencia MIT, versiones, catálogo de modelos, pruebas, código de búsqueda y problemas conocidos.
+- [Web de Private Mind](https://privatemind.swmansion.com/): funciones, últimas versiones y orientación sobre RAM.
+- [Política de privacidad de Private Mind](https://software-mansion-labs.github.io/private-mind): del 1 de julio de 2025.
+- Private Mind est une application de chat gratuite et open source de [Software Mansion](https://swmansion.com), un éditeur polonais, qui exécute des modèles de langage à poids ouverts sur un iPhone, un iPad ou un téléphone Android grâce à la bibliothèque React Native ExecuTorch. Au-delà du chat, elle
+- Avis Private Mind AI : appli d\'IA locale gratuite sous licence MIT pour iPhone et Android, questions sur documents, lecture vocale, web et limites.
+- Avis Private Mind : l\'application de chat d\'IA locale gratuite et open source (MIT) de Software Mansion pour iPhone et Android : documents, vision, lecture à voix haute et recherche web facultative qui se connecte à Internet.
+- **Private Mind (version 1.4.3, publiée le 8 décembre 2026) est une application de chat gratuite sous licence MIT de Software Mansion qui exécute des modèles à poids ouverts sur iPhone, iPad et Android sans compte, et répond aux questions sur vos propres PDF et fichiers texte en citant les sources.**
+- D\'après les fiches et le dépôt, oui pour les fonctions principales : une fois un modèle téléchargé, le chat, les questions sur documents et la dictée s\'exécutent sur le téléphone, et l\'application est gratuite et sans compte. L\'exception est le bouton Web facultatif, qui se connecte ; le télécha
+- Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=fr) et l\'[App Store](https://apps.apple.com/fr/app/id6746713439) ; code sur [GitHub](https://github.com/software-mansion-labs/private-mind) sous licence MIT.
+- Les modèles, d\'environ 0,4 à 4 Go selon le catalogue du dépôt, sont téléchargés depuis Hugging Face puis exécutés sur le téléphone.
+- Nouveauté depuis la version 1.4.2 : lecture à voix haute sur l\'appareil en sept langues.
+- Vérifié le 14 décembre 2026 : version 1.4.3, ${st.fr('private-mind')} étoiles sur GitHub.
+- Modèles : 15 entrées dans le catalogue du dépôt (LFM 3, Qwen 3, LLaMA 3.2, Qwen 2.5, LFM 2.5, Gemma 4 et un modèle en polonais), dont quatre lisent les images.
+- Plateformes : iPhone et iPad (iOS et iPadOS 17.0 ou version ultérieure), Mac à puce Apple M1 ou ultérieure via l\'App Store, et Android 13 ou ultérieur en 64 bits via Google Play (depuis la version 1.4.1).
+- Activité : dix versions entre le 12 octobre et le 8 décembre 2026, le projet est donc activement développé.
+- Ce test s\'appuie sur les fiches App Store et Google Play, le site du projet et le dépôt GitHub public, consultés le 14 décembre 2026. PromptQuorum n\'a ni testé ni mesuré l\'application.
+- À propos du nom : PrivateMind sur [privatemind.com](https://www.privatemind.com/) est un autre produit, un cloud d\'IA privé pour les services financiers exploité avec Options Technology ; les sources n\'indiquent aucun lien avec cette application.
+- [App Store](https://apps.apple.com/fr/app/id6746713439) (iOS et iPadOS 17.0 ou version ultérieure)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=fr) (64 bits, Android 13 ou ultérieur ; les téléphones plus anciens restent en version 1.4.0)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- Politique de confidentialité
+- [Politique de confidentialité de l\'application](https://software-mansion-labs.github.io/private-mind)
+- Version actuelle : 1.4.3, publiée le 8 décembre 2026 sur la [page des versions](https://github.com/software-mansion-labs/private-mind/releases) du projet. Selon le projet, les appareils à processeur ARMv8.0 ne peuvent pas exécuter ses modèles.
+- Les modèles sont téléchargés depuis Hugging Face à la première utilisation et pèsent environ 1 à 3 Go chacun selon la fiche Play : utilisez le Wi-Fi. Selon le README, la liste dans l\'application indique ceux qui conviennent à votre appareil.
+- Le bouton Web ajoute des informations actuelles à une conversation. Laissez-le désactivé pour rester totalement hors ligne.
+- 1.7B texte (environ 1,3 Go) et 2B vision (environ 2 Go)
+- Le modèle texte raisonne avant de répondre ; depuis 1.3.5
+- 0.6B et 1.7B (environ 0,5 à 1,3 Go)
+- Signalés avec raisonnement dans le catalogue
+- 1B et 3B SpinQuant (environ 1,1 à 2,4 Go)
+- Signalés comme bons pour le code
+- 0.5B, 1.5B et 3B (environ 0,4 à 2,1 Go)
+- Du petit modèle au plus puissant
+- Les deux entrées VL acceptent les images
+- 2B texte et 2B vision, taille selon la plateforme
+- Texte environ 2,6 à 3 Go, vision environ 2,8 à 4 Go
+- Entrées et tailles proviennent du fichier catalogue du dépôt pour les versions actuelles, lu le 14 décembre 2026. Selon le README, chaque modèle a sa propre licence, distincte de la licence MIT de l\'application. Vous pouvez aussi importer vos modèles.
+- **Lecture à voix haute (1.4.2).** Un bouton lit les réponses sur le téléphone avec Reverb TTS en allemand, anglais, espagnol, français, italien, polonais et portugais ; une voix personnalisée peut être créée à partir de quelques secondes d\'audio dont vous détenez les droits.
+- **Taille du contexte (1.4.1).** Choisissez Bas, Moyen, Élevé ou Auto pour régler ce qu\'une conversation garde en mémoire ; Auto ne démarre à 4 096 tokens que sur les téléphones d\'au moins 8 Go de RAM.
+- Les listes de fonctions diffèrent un peu entre le README, le site et les deux descriptions des boutiques (le texte Play consulté ne mentionne ni recherche web ni lecture vocale) ; la version actuelle de l\'application fait foi.
+- **L\'usage principal se déroule sur l\'appareil : selon le README, les conversations, les documents et leurs embeddings restent sur le téléphone et rien n\'est collecté ; la description App Store indique qu\'il n\'y a ni télémétrie ni serveur du développeur.** L\'étiquette de confidentialité de l\'A
+- La section Sécurité des données de Google Play indique qu\'aucune donnée n\'est collectée et que les échanges sont chiffrés, mais aussi que l\'activité dans l\'application (interactions et autres actions) peut être partagée avec des tiers à des fins d\'analyse. Les sources n\'expliquent pas comment 
+- Les résultats ne valent que pour un appareil ; les chiffres du projet dans [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md) sont ceux du développeur.
+- Se connecte à Internet, et le document des problèmes connus du projet signale des résultats vides sur les pages chargées en JavaScript et 30 à 40 secondes avant le premier token avec la recherche active.
+- **Performances réelles.** PromptQuorum n\'a pas exécuté l\'application ; vitesse, batterie et qualité des réponses ne sont pas évaluées.
+- **La déclaration de partage sur Play.** Elle mentionne une activité partagée à des fins d\'analyse à côté d\'une description sans télémétrie ; les sources ne concilient pas les deux.
+- **Conditions des voix.** La licence et la taille de téléchargement des modèles vocaux Reverb n\'ont pas été vérifiées.
+- **Langue de l\'interface.** L\'App Store n\'indique que l\'anglais ; la qualité des réponses en français dépend du modèle chargé.
+- **Pas pour les très grands modèles.** Le catalogue s\'arrête à des modèles d\'environ 4 Go ; les tâches lourdes relèvent d\'un ordinateur.
+- Oui. Les fiches et le README la décrivent comme gratuite, sans compte ni abonnement, et le code est sous licence MIT. Vérifiez dans les boutiques tout changement après le 14 décembre 2026.
+- Private Mind peut-elle lire les réponses à voix haute ?
+- Oui, depuis la version 1.4.2 et sur le téléphone, en allemand, anglais, espagnol, français, italien, polonais et portugais. Aucune voix japonaise, chinoise, arabe ou coréenne n\'est listée.
+- Le catalogue du dépôt compte 15 entrées issues de sept familles, d\'environ 0,4 à 4 Go. Vos modèles peuvent être importés, mais les formats acceptés ne sont pas précisés.
+- Quelle version d\'iPhone ou d\'Android faut-il ?
+- iOS ou iPadOS 17.0 ou ultérieur, ou un Android 64 bits en version 13 ou ultérieure pour les mises à jour actuelles. Les téléphones sous Android 12 ou antérieur restent en version 1.4.0.
+- Il ajoute des informations du web à une conversation et affiche les pages utilisées. Contrairement aux fonctions principales, il se connecte, et selon le projet les pages chargées en JavaScript peuvent revenir vides.
+- L\'App Store mentionne iPhone, iPad et les Mac à puce Apple M1 ou ultérieure. Les sources ne montrent pas de version de bureau native distincte.
+- De combien de RAM ai-je besoin ?
+- Selon le site du projet, les modèles 0.5B à 1B tournent sur la plupart des téléphones récents, un 3B demande 6 Go ou plus et 8 Go couvrent tout, y compris Gemma 4 et la vision. La fiche Play recommande 4 Go ou plus pour les grands modèles.
+- Est-ce la même chose que PrivateMind sur privatemind.com ?
+- Non. Private Mind est l\'application mobile de Software Mansion S.A., à Cracovie ; PrivateMind sur privatemind.com est un service distinct de cloud d\'IA privé pour les entreprises financières.
+- Private Mind est une option open source parmi les applications de chat mobile hors ligne : gratuite, sous licence MIT, sur iPhone, iPad, Android et Mac Apple Silicon, développée par l\'entreprise qui maintient la bibliothèque sous-jacente et souvent mise à jour. Les questions sur documents avec cita
+- [Private Mind sur l\'App Store](https://apps.apple.com/fr/app/id6746713439) : prix, version, configuration requise, étiquette de confidentialité et description, consulté le 14 décembre 2026.
+- [Private Mind sur Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=fr) : description, développeur, téléchargements, sécurité des données et date de mise à jour, consulté le 14 décembre 2026.
+- [private-mind sur GitHub](https://github.com/software-mansion-labs/private-mind) : README, licence MIT, versions, catalogue, benchmarks, code de recherche et problèmes connus.
+- [Site de Private Mind](https://privatemind.swmansion.com/) : fonctions, dernières versions et conseils sur la RAM.
+- [Politique de confidentialité de Private Mind](https://software-mansion-labs.github.io/private-mind) : datée du 1er juillet 2025.
+- Private Mindは、ポーランドのソフトウェア企業[Software Mansion](https://swmansion.com)による無料のオープンソースチャットアプリで、React Native ExecuTorchを使い、iPhone、iPad、Androidスマートフォン上でオープンウェイトの言語モデルを動かします。チャットに加え、出典付きの文書Q&A、Whisperによる音声入力、画像対応モデル、内蔵ベンチマーク、回答の読み上げ、オンラインに接続する任意のWebトグルを備えます。ソースコードはMITライセンスで[GitHub](https://github.com/softw
+- Private Mind AIレビュー。iPhoneとAndroid向けの無料・MITライセンスのローカルAIチャット。文書Q&A、読み上げ、Web検索と注意点を解説。
+- Private Mindレビュー:Software MansionのiPhone・Android向け無料オープンソース(MIT)ローカルAIチャット。文書Q&A、画像対応モデル、読み上げ、オンラインに接続する任意のWeb検索。
+- **Private Mind(バージョン1.4.3、2026年12月8日公開)は、Software MansionによるMITライセンスの無料チャットアプリです。アカウント不要でiPhone、iPad、Android上のオープンウェイトモデルを動かし、自分のPDFやテキストファイルに出典付きで回答します。** モデルはHugging Faceから一度ダウンロードすれば、React Native ExecuTorchによりオフラインで動作します。任意のWebトグルはWebページを取得するため、初期状態はオフラインですが、この機能の使用中はオフラインではありません。
+- ストア掲載情報とリポジトリによれば、主要機能は「はい」です。モデルをダウンロードすれば、チャット、文書Q&A、音声入力はスマートフォン上で動き、アカウント不要で無料です。例外はオンラインに接続する任意のWebトグルで、モデルや音声のダウンロードにも通信が必要です。
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ja)と[App Store](https://apps.apple.com/jp/app/id6746713439)で無料。ソースコードは[GitHub](https://github.com/software-mansion-labs/private-mind)でMITライセンス公開。
+- モデル(リポジトリのカタログでは約0.4〜4 GB)はHugging Faceからダウンロードし、端末上で実行します。
+- バージョン1.4.2の新機能:端末上で7言語の読み上げ。
+- 2026年12月14日確認:バージョン1.4.3、GitHubスター${st.ja('private-mind')}。
+- モデル:リポジトリのカタログに15項目(LFM 3、Qwen 3、LLaMA 3.2、Qwen 2.5、LFM 2.5、Gemma 4、ポーランド語モデル)。うち4つは画像を読めます。
+- 対応環境:iPhoneとiPad(iOS・iPadOS 17.0以降)、App Store経由でApple M1以降のMac、Google PlayでAndroid 13以降の64ビット端末(バージョン1.4.1から)。
+- 開発状況:2026年10月12日から12月8日までに10回リリースされており、活発に開発されています。
+- 本レビューは2026年12月14日に確認したApp StoreとGoogle Playの掲載情報、公式サイト、公開GitHubリポジトリに基づきます。PromptQuorumはアプリのテストもベンチマークもしていません。
+- 名称の注意:[privatemind.com](https://www.privatemind.com/)のPrivateMindは別の製品で、Options Technologyと運営する金融業向けのプライベートAIクラウドです。情報源には本アプリとの関係は示されていません。
+- [App Store](https://apps.apple.com/jp/app/id6746713439)(iOS・iPadOS 17.0以降)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ja)(64ビット、Android 13以降。それより古い端末はバージョン1.4.0のまま)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [アプリのプライバシーポリシー](https://software-mansion-labs.github.io/private-mind)
+- 現行バージョン:1.4.3。2026年12月8日にプロジェクトの[リリースページ](https://github.com/software-mansion-labs/private-mind/releases)で公開されました。プロジェクトによると、ARMv8.0プロセッサの端末ではモデルを実行できません。
+- モデルは初回利用時にHugging Faceから取得され、Playの掲載情報では1つ約1〜3 GBなので、Wi-Fiを使ってください。READMEによると、アプリ内の一覧で端末に合うモデルが分かります。
+- Webトグルは最新情報をチャットに取り込みます。完全にオフラインで使うにはオフのままにします。
+- 1.7Bテキスト(約1.3 GB)と2B画像対応(約2 GB)
+- 1Bと3BのSpinQuant(約1.1〜2.4 GB)
+- 0.5B、1.5B、3B(約0.4〜2.1 GB)
+- 1.2Bテキストと、1.6B・450Mの画像対応モデル
+- テキスト約2.6〜3 GB、画像対応約2.8〜4 GB
+- 項目とサイズは、現行版向けのリポジトリのカタログファイル(2026年12月14日確認)に基づきます。READMEによると、各モデルにはアプリのMITライセンスとは別のライセンスがあります。自分のモデルも取り込めます。
+- **読み上げ(1.4.2)。** スピーカーボタンで、Reverb TTSがドイツ語、英語、スペイン語、フランス語、イタリア語、ポーランド語、ポルトガル語の回答を端末上で読み上げます。権利を持つ数秒の音声から独自の声も作れます。日本語の音声は一覧にありません。
+- **コンテキストサイズ(1.4.1)。** チャットが保持する量を低・中・高・自動から選べます。自動が4,096トークンで始まるのはRAM 8 GB以上の端末だけです。
+- README、公式サイト、2つのストア説明では機能一覧が少し異なります(確認したPlayの説明文にはWeb検索と読み上げの記載がありません)。最終的には現行版のアプリが基準です。
+- **主な利用は端末内で完結します。READMEは会話、文書、埋め込みが端末に残り何も収集しないとし、App Storeの説明文はテレメトリも開発者のサーバーもないとしています。** App Storeのプライバシー表示は「データの収集なし」で、2025年7月1日付のアプリのプライバシーポリシーは、個人情報を収集せず第三者の解析ツールも組み込まないと述べています。
+- Google Playのデータセーフティ欄は「収集されるデータはありません」と通信の暗号化を示す一方、アプリのアクティビティ(アプリの操作とその他の操作)が分析目的で第三者と共有される可能性があるとしています。テレメトリなしという説明との整合は情報源で説明されていません。Webをオンにすると、リポジトリのコードは検索語をDuckDuckGo、Brave、Mojeekのいずれかに送り、端末がページを直接読み込み、サイトのアイコンはDuckDuckGoのアイコンサービスから取得します。そのため各サービスやサイトには端末からのアクセスが見えます。プライバシーポリシーは2026年9月に追加されたWeb
+- 結果はその端末限りのものです。プロジェクトが[BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md)で公開する数値は開発元の報告です。
+- オンラインに接続します。プロジェクトの既知の問題には、JavaScript中心のページで結果が空になることや、Web検索時に最初のトークンまで30〜40秒かかることが記載されています。
+- **実機での性能。** PromptQuorumはアプリを実行していないため、速度、電池消費、回答品質は評価していません。
+- **Playのデータ共有の記載。** テレメトリなしという説明の一方で、分析目的のアクティビティ共有が申告されており、情報源では整合が取れません。
+- **読み上げ音声の条件。** Reverb音声モデルのライセンスとダウンロードサイズは確認していません。
+- **画面の言語。** App Storeの表示は英語のみです。日本語の回答品質は読み込むモデル次第です。
+- **非常に大きなモデルが必要な人には不向き。** カタログは約4 GBまでのため、重い作業はパソコン向きです。
+- はい。ストア掲載情報とREADMEはアカウントもサブスクリプションも不要の無料アプリとしており、ソースコードはMITライセンスです。2026年12月14日以降の変更はストアで確認してください。
+- Private Mindは回答を読み上げられますか?
+- はい。バージョン1.4.2から端末上で、ドイツ語、英語、スペイン語、フランス語、イタリア語、ポーランド語、ポルトガル語に対応します。日本語の音声は一覧にありません。
+- リポジトリのカタログには7系統15項目があり、約0.4〜4 GBです。独自モデルも取り込めますが、対応形式は記載されていません。
+- 必要なiPhoneやAndroidのバージョンは?
+- iOSまたはiPadOS 17.0以降、または最新の更新にはAndroid 13以降の64ビット端末が必要です。Android 12以前の端末はバージョン1.4.0のままです。
+- Webの最新情報をチャットに取り込み、参照したページを表示します。主要機能と違ってオンラインに接続します。プロジェクトによると、JavaScriptで表示するページは結果が空になることがあります。
+- App StoreにはiPhone、iPad、Apple M1以降のMacが記載されています。別のネイティブなデスクトップ版は情報源にありません。
+- 公式サイトによると、0.5B〜1Bは近年の多くの端末で動き、3Bは6 GB以上が望ましく、Gemma 4や画像対応モデルを含むすべてには8 GBが目安です。Playの掲載情報は大きめのモデルに4 GB以上を推奨しています。
+- privatemind.comのPrivateMindと同じですか?
+- いいえ。Private MindはクラクフのSoftware Mansion S.A.によるスマートフォンアプリで、privatemind.comのPrivateMindは金融企業向けの別のプライベートAIクラウドサービスです。
+- Private Mindは、オフラインで使えるモバイルチャットアプリのうちオープンソースの選択肢の一つです。無料でMITライセンス、iPhone、iPad、Android、Apple Silicon搭載Macに対応し、基盤ライブラリを保守する企業が開発し、更新も頻繁です。出典付き文書Q&A、Whisper入力、画像対応モデル、ベンチマーク、読み上げは単なるチャット以上の機能で、公開リポジトリによりプライバシーの説明は原理上検証できます。一方、モデルは約4 GBまで、任意のWebトグルはオンラインに接続し、Androidの最新更新にはAndroid 13が必要で、Playのデータ共有の記載は説明
+- [App StoreのPrivate Mind](https://apps.apple.com/jp/app/id6746713439):価格、バージョン、動作要件、プライバシー表示、説明。2026年12月14日確認。
+- [Google PlayのPrivate Mind](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ja):説明、開発者、ダウンロード数、データセーフティ、更新日。2026年12月14日確認。
+- [GitHubのprivate-mind](https://github.com/software-mansion-labs/private-mind):README、MITライセンス、リリース、モデルカタログ、ベンチマーク、検索コード、既知の問題。
+- [Private Mind公式サイト](https://privatemind.swmansion.com/):機能、最新リリース、RAMの目安。
+- [Private Mindのプライバシーポリシー](https://software-mansion-labs.github.io/private-mind):2025年7月1日付。
+- Private Mind é um app de chat gratuito e de código aberto da [Software Mansion](https://swmansion.com), uma empresa de software polonesa, que executa modelos de linguagem de pesos abertos em iPhone, iPad ou celular Android por meio da biblioteca React Native ExecuTorch. Além do chat, oferece pergunt
+- Análise do Private Mind AI: app de IA local grátis com licença MIT para iPhone e Android, com perguntas sobre documentos, voz, web e limites.
+- Análise do Private Mind: o app de chat de IA local grátis e de código aberto (MIT) da Software Mansion para iPhone e Android: documentos, visão, leitura em voz alta e busca web opcional que acessa a internet.
+- **O Private Mind (versão 1.4.3, lançada em 8 de dezembro de 2026) é um app de chat gratuito com licença MIT da Software Mansion que executa modelos de pesos abertos em iPhone, iPad e Android sem conta e responde a perguntas sobre seus próprios PDFs e arquivos de texto com citações.** Os modelos são 
+- Segundo as lojas e o repositório, sim nos recursos principais: com um modelo baixado, o chat, as perguntas sobre documentos e o ditado rodam no celular, e o app é gratuito e sem conta. A exceção é o botão Web opcional, que acessa a internet; baixar modelos e vozes também exige conexão.
+- Grátis no [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=pt-BR) e na [App Store](https://apps.apple.com/br/app/id6746713439); código no [GitHub](https://github.com/software-mansion-labs/private-mind) sob licença MIT.
+- Modelos de cerca de 0,4 a 4 GB (segundo o catálogo do repositório) são baixados do Hugging Face e depois rodam no celular.
+- Novidade desde a versão 1.4.2: leitura em voz alta no próprio aparelho em sete idiomas.
+- Consultado em 14 de dezembro de 2026: versão 1.4.3, ${st.pt('private-mind')} estrelas no GitHub.
+- Modelos: 15 entradas no catálogo do repositório, de LFM 3, Qwen 3, LLaMA 3.2, Qwen 2.5, LFM 2.5, Gemma 4 e um modelo em polonês; quatro deles leem imagens.
+- Plataformas: iPhone e iPad (iOS e iPadOS 17.0 ou mais recente), Macs com Apple M1 ou mais recente pela App Store e Android 13 ou mais recente de 64 bits pelo Google Play (desde a versão 1.4.1).
+- Atividade: dez lançamentos entre 12 de outubro e 8 de dezembro de 2026, ou seja, o projeto está em desenvolvimento ativo.
+- Esta análise se baseia nas páginas da App Store e do Google Play, no site do projeto e no repositório público no GitHub, consultados em 14 de dezembro de 2026. A PromptQuorum não testou nem mediu o app.
+- Sobre o nome: o PrivateMind em [privatemind.com](https://www.privatemind.com/) é outro produto, uma nuvem de IA privada para serviços financeiros operada com a Options Technology; as fontes não indicam nenhuma ligação com este app.
+- [App Store](https://apps.apple.com/br/app/id6746713439) (iOS e iPadOS 17.0 ou posterior)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=pt-BR) (64 bits, Android 13 ou mais recente; aparelhos antigos permanecem na versão 1.4.0)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [Política de privacidade do app](https://software-mansion-labs.github.io/private-mind)
+- Versão atual: 1.4.3, publicada em 8 de dezembro de 2026 na [página de lançamentos](https://github.com/software-mansion-labs/private-mind/releases) do projeto. Segundo o projeto, aparelhos com processadores ARMv8.0 não conseguem executar os modelos.
+- Os modelos são baixados do Hugging Face no primeiro uso e têm cerca de 1 a 3 GB cada, segundo a página do Play, então use Wi-Fi. Conforme o README, a lista no app marca quais cabem no seu aparelho.
+- O botão Web traz informações atuais para a conversa. Deixe-o desligado para o chat continuar totalmente offline.
+- 1.7B de texto (cerca de 1,3 GB) e 2B com visão (cerca de 2 GB)
+- O de texto raciocina antes de responder; desde a 1.3.5
+- 0.6B e 1.7B (cerca de 0,5 a 1,3 GB)
+- Marcados com raciocínio no catálogo
+- 1B e 3B SpinQuant (cerca de 1,1 a 2,4 GB)
+- Indicados como bons para programação
+- 0.5B, 1.5B e 3B (cerca de 0,4 a 2,1 GB)
+- Do pequeno ao mais potente
+- 1.2B de texto e modelos de visão de 1.6B e 450M
+- 2B de texto e 2B com visão, tamanho varia por plataforma
+- Texto cerca de 2,6 a 3 GB, visão cerca de 2,8 a 4 GB
+- Entradas e tamanhos vêm do arquivo de catálogo do repositório para as versões atuais, lido em 14 de dezembro de 2026. Segundo o README, cada modelo tem sua própria licença, separada da licença MIT do app. Também é possível importar seus modelos.
+- **Leitura em voz alta (1.4.2).** Um botão lê as respostas no celular com Reverb TTS em alemão, inglês, espanhol, francês, italiano, polonês e português; dá para criar uma voz própria com alguns segundos de áudio sobre o qual você tenha direitos.
+- **Tamanho do contexto (1.4.1).** Escolha Baixo, Médio, Alto ou Auto para definir quanto a conversa mantém; o Auto só começa em 4.096 tokens em celulares com 8 GB de RAM ou mais.
+- As listas de recursos diferem um pouco entre o README, o site e as duas descrições de loja (o texto do Play consultado não cita busca web nem leitura em voz alta); vale a versão atual do app.
+- **O uso principal acontece no aparelho: o README diz que conversas, documentos e embeddings ficam no celular e nada é coletado, e a descrição da App Store diz que não há telemetria nem servidor do desenvolvedor.** O rótulo de privacidade da App Store informa que nenhum dado é coletado, e a política 
+- A seção de segurança de dados do Google Play informa que nenhum dado é coletado e que há criptografia em trânsito, mas também que a atividade no app (interações e outras ações) pode ser compartilhada com terceiros para análise. As fontes não explicam como isso combina com a ausência de telemetria. C
+- Os resultados valem só para um aparelho; os números do projeto em [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md) são informados pelo desenvolvedor.
+- Acessa a internet, e o documento de problemas conhecidos do projeto relata resultados vazios em páginas com muito JavaScript e 30 a 40 segundos até o primeiro token com a busca ligada.
+- **Desempenho na prática.** A PromptQuorum não executou o app; velocidade, bateria e qualidade das respostas não foram avaliadas.
+- **A declaração de compartilhamento no Play.** Ela cita atividade compartilhada para análise ao lado de uma descrição sem telemetria; as fontes não conciliam as duas.
+- **Termos das vozes.** A licença e o tamanho de download dos modelos de voz Reverb não foram verificados.
+- **Idioma da interface.** A App Store lista apenas inglês; a qualidade das respostas em português depende do modelo carregado.
+- **Não serve para quem precisa de modelos muito grandes.** O catálogo vai até modelos de cerca de 4 GB; trabalho pesado é para o computador.
+- Sim. As lojas e o README o descrevem como grátis, sem conta nem assinatura, e o código está sob licença MIT. Confira nas lojas se algo mudou depois de 14 de dezembro de 2026.
+- O Private Mind lê as respostas em voz alta?
+- Sim, desde a versão 1.4.2 e no próprio celular, em alemão, inglês, espanhol, francês, italiano, polonês e português. Não há vozes listadas em japonês, chinês, árabe ou coreano.
+- Quais modelos ele executa?
+- O catálogo do repositório lista 15 entradas de sete famílias, de cerca de 0,4 a 4 GB. É possível importar modelos próprios, mas os formatos aceitos não foram informados.
+- Qual versão de iPhone ou Android é necessária?
+- iOS ou iPadOS 17.0 ou mais recente, ou um Android de 64 bits na versão 13 ou mais recente para receber atualizações. Aparelhos com Android 12 ou anterior ficam na versão 1.4.0.
+- Ele traz informações atuais da web para a conversa e mostra as páginas usadas. Ao contrário dos recursos principais, acessa a internet, e segundo o projeto páginas carregadas com JavaScript podem voltar vazias.
+- Funciona no Mac ou só no celular?
+- A App Store lista iPhone, iPad e Macs com Apple M1 ou mais recente. As fontes não mostram uma versão de desktop nativa separada.
+- De quanta RAM eu preciso?
+- Segundo o site do projeto, modelos de 0.5B a 1B rodam na maioria dos celulares recentes, um de 3B pede 6 GB ou mais e 8 GB cobrem tudo, incluindo Gemma 4 e visão. A página do Play recomenda 4 GB ou mais para modelos maiores.
+- É o mesmo que o PrivateMind de privatemind.com?
+- Não. O Private Mind é o app de celular da Software Mansion S.A., de Cracóvia; o PrivateMind de privatemind.com é um serviço separado de nuvem de IA privada para empresas financeiras.
+- O Private Mind é uma opção de código aberto entre os apps móveis de chat offline: gratuito, com licença MIT, para iPhone, iPad, Android e Macs com Apple Silicon, feito pela empresa que mantém a biblioteca em que se baseia e atualizado com frequência. Perguntas sobre documentos com citações, ditado W
+- [Private Mind na App Store](https://apps.apple.com/br/app/id6746713439): preço, versão, requisitos, rótulo de privacidade e descrição, consultado em 14 de dezembro de 2026.
+- [Private Mind no Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=pt-BR): descrição, desenvolvedor, downloads, segurança de dados e data de atualização, consultado em 14 de dezembro de 2026.
+- [private-mind no GitHub](https://github.com/software-mansion-labs/private-mind): README, licença MIT, lançamentos, catálogo de modelos, benchmarks, código de busca e problemas conhecidos.
+- [Site do Private Mind](https://privatemind.swmansion.com/): recursos, versões recentes e orientação sobre RAM.
+- [Política de privacidade do Private Mind](https://software-mansion-labs.github.io/private-mind): de 1º de julho de 2025.
+- Private Mind تطبيق محادثة مجاني ومفتوح المصدر من شركة البرمجيات البولندية [Software Mansion](https://swmansion.com)، يشغّل نماذج لغوية مفتوحة الأوزان على iPhone أو iPad أو هاتف Android عبر مكتبة React Native ExecuTorch. إضافة إلى المحادثة يقدّم أسئلة حول المستندات مع ذكر المصادر، وإملاءً بنموذج Whis
+- مراجعة Private Mind AI: تطبيق ذكاء اصطناعي محلي مجاني برخصة MIT على iPhone وAndroid، مع أسئلة المستندات والقراءة الصوتية والبحث والقيود.
+- مراجعة Private Mind: تطبيق الذكاء الاصطناعي المحلي المجاني ومفتوح المصدر (MIT) من Software Mansion لأجهزة iPhone وAndroid: أسئلة المستندات ونماذج الصور والقراءة الصوتية وبحث ويب اختياري يتصل بالإنترنت.
+- **Private Mind (الإصدار 1.4.3، صدر في 8 ديسمبر 2026) تطبيق محادثة مجاني برخصة MIT من Software Mansion، يشغّل نماذج مفتوحة الأوزان على iPhone وiPad وAndroid دون حساب، ويجيب عن أسئلة حول ملفات PDF والملفات النصية الخاصة بك مع ذكر المصادر.** تُنزَّل النماذج مرة واحدة من Hugging Face ثم تعمل دون اتصال ع
+- بحسب صفحات المتجرين والمستودع، نعم بالنسبة للوظائف الأساسية: بعد تنزيل نموذج تعمل المحادثة وأسئلة المستندات والإملاء على الهاتف، والتطبيق مجاني دون حساب. الاستثناء هو مفتاح Web الاختياري الذي يتصل بالإنترنت، كما يتطلب تنزيل النماذج والأصوات اتصالًا.
+- مجاني على [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ar) و[App Store](https://apps.apple.com/ae/app/id6746713439)، والشيفرة على [GitHub](https://github.com/software-mansion-labs/private-mind) برخصة MIT.
+- تُنزَّل النماذج (من نحو 0.4 إلى 4 جيجابايت بحسب كتالوج المستودع) من Hugging Face ثم تعمل على الهاتف.
+- جديد منذ الإصدار 1.4.2: قراءة الإجابات صوتيًا على الجهاز بسبع لغات.
+- فُحص في 14 ديسمبر 2026: الإصدار 1.4.3، و${st.ar('private-mind')} نجمة على GitHub.
+- النماذج: 15 مدخلًا في كتالوج المستودع من LFM 3 وQwen 3 وLLaMA 3.2 وQwen 2.5 وLFM 2.5 وGemma 4 ونموذج بالبولندية، أربعة منها تقرأ الصور.
+- المنصات: iPhone وiPad (iOS وiPadOS 17.0 أو أحدث)، وأجهزة Mac بمعالج Apple M1 أو أحدث عبر App Store، وAndroid 13 أو أحدث بمعمارية 64 بت عبر Google Play (منذ الإصدار 1.4.1).
+- النشاط: عشرة إصدارات بين 12 أكتوبر و8 ديسمبر 2026، أي أن المشروع قيد التطوير النشط.
+- تستند هذه المراجعة إلى صفحتي App Store وGoogle Play وموقع المشروع ومستودع GitHub العام، وقد فُحصت في 14 ديسمبر 2026. لم تختبر PromptQuorum التطبيق ولم تقِس أداءه.
+- تنبيه حول الاسم: PrivateMind على [privatemind.com](https://www.privatemind.com/) منتج مختلف، وهو سحابة ذكاء اصطناعي خاصة للخدمات المالية تُدار مع Options Technology، ولا تذكر المصادر أي صلة له بهذا التطبيق.
+- [App Store](https://apps.apple.com/ae/app/id6746713439) (iOS و iPadOS 17.0 أو أحدث)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ar) (64 بت، Android 13 أو أحدث؛ الهواتف الأقدم تبقى على الإصدار 1.4.0)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [سياسة خصوصية التطبيق](https://software-mansion-labs.github.io/private-mind)
+- الإصدار الحالي: 1.4.3، نُشر في 8 ديسمبر 2026 على [صفحة الإصدارات](https://github.com/software-mansion-labs/private-mind/releases) الخاصة بالمشروع. ويذكر المشروع أن الأجهزة ذات معالجات ARMv8.0 لا تستطيع تشغيل نماذجه.
+- تُنزَّل النماذج من Hugging Face عند أول استخدام، وحجم كل منها نحو 1 إلى 3 جيجابايت بحسب صفحة Play، لذا استخدم Wi-Fi. ووفق ملف README تُظهر القائمة داخل التطبيق ما يناسب جهازك.
+- يجلب مفتاح Web معلومات حديثة إلى المحادثة. اتركه مغلقًا لتبقى المحادثة دون اتصال تمامًا.
+- نص 1.7B (نحو 1.3 جيجابايت) وصور 2B (نحو 2 جيجابايت)
+- نموذج النص يستدل قبل الإجابة؛ منذ 1.3.5
+- 0.6B و1.7B (نحو 0.5 إلى 1.3 جيجابايت)
+- موسومان بالاستدلال في الكتالوج
+- 1B و3B بصيغة SpinQuant (نحو 1.1 إلى 2.4 جيجابايت)
+- موسومان بأنهما جيدان للبرمجة
+- 0.5B و1.5B و3B (نحو 0.4 إلى 2.1 جيجابايت)
+- نص 1.2B ونموذجا صور 1.6B و450M
+- نص 2B وصور 2B، والحجم يختلف حسب المنصة
+- النص نحو 2.6 إلى 3 جيجابايت، والصور 2.8 إلى 4
+- المدخلات والأحجام مأخوذة من ملف الكتالوج في المستودع الخاص بالإصدارات الحالية، وقد قُرئ في 14 ديسمبر 2026. ووفق README لكل نموذج رخصته الخاصة المستقلة عن رخصة MIT للتطبيق. ويمكنك أيضًا استيراد نماذجك.
+- **القراءة الصوتية (1.4.2).** زر السماعة يقرأ الإجابات على الهاتف باستخدام Reverb TTS بالألمانية والإنجليزية والإسبانية والفرنسية والإيطالية والبولندية والبرتغالية، ويمكن إنشاء صوت خاص من بضع ثوانٍ من تسجيل تملك حق استخدامه. العربية غير مدرجة.
+- **حجم السياق (1.4.1).** اختر منخفضًا أو متوسطًا أو عاليًا أو تلقائيًا لتحديد ما تحتفظ به المحادثة؛ ولا يبدأ الوضع التلقائي بـ4,096 رمزًا إلا على هواتف بذاكرة 8 جيجابايت أو أكثر.
+- تختلف قوائم الميزات قليلًا بين README والموقع ووصفي المتجرين (نص Play المفحوص لا يذكر بحث الويب ولا القراءة الصوتية)؛ والمرجع هو الإصدار الحالي من التطبيق.
+- **الاستخدام الأساسي يجري على الجهاز: يذكر README أن المحادثات والمستندات وتضميناتها تبقى على الهاتف ولا يُجمع شيء، ويقول وصف App Store إنه لا توجد بيانات قياس عن بعد ولا خادم للمطوّر.** ملصق الخصوصية في App Store يفيد بعدم جمع بيانات، وسياسة خصوصية التطبيق المؤرخة في 1 يوليو 2025 تقول إنه لا يجمع مع
+- يذكر قسم أمان البيانات في Google Play أنه لا تُجمع بيانات وأن النقل مشفّر، لكنه يذكر أيضًا أن نشاط التطبيق (التفاعلات وإجراءات أخرى) قد يُشارَك مع جهات خارجية لأغراض التحليل. ولا تشرح المصادر كيف يتفق ذلك مع غياب القياس عن بعد. عند تشغيل Web ترسل شيفرة المستودع عبارة البحث إلى DuckDuckGo أو Brave أو
+- النتائج خاصة بجهاز واحد؛ وأرقام المشروع في [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md) صادرة عن المطوّر.
+- يتصل بالإنترنت، ويذكر مستند المشكلات المعروفة نتائج فارغة في الصفحات المعتمدة على JavaScript و30 إلى 40 ثانية حتى أول رمز عند تشغيل البحث.
+- **إفصاح مشاركة البيانات في Play.** يذكر مشاركة نشاط التطبيق للتحليل إلى جانب وصف يقول إنه لا قياس عن بعد، ولا توفّق المصادر بينهما.
+- **شروط أصوات القراءة.** لم تُفحص رخصة نماذج أصوات Reverb ولا حجم تنزيلها.
+- **لغة الواجهة.** يذكر App Store الإنجليزية فقط؛ وجودة الإجابات بالعربية تتوقف على النموذج المحمّل.
+- **لا يناسب من يحتاج نماذج ضخمة.** يتوقف الكتالوج عند نماذج بحجم 4 جيجابايت تقريبًا، والأعمال الأثقل مكانها الحاسوب.
+- نعم. تصفه صفحات المتجرين وملف README بأنه مجاني دون حساب أو اشتراك، والشيفرة برخصة MIT. تحقّق من المتجرين من أي تغيير بعد 14 ديسمبر 2026.
+- هل يستطيع Private Mind قراءة الإجابات صوتيًا؟
+- نعم، منذ الإصدار 1.4.2 وعلى الهاتف نفسه، بالألمانية والإنجليزية والإسبانية والفرنسية والإيطالية والبولندية والبرتغالية. لا توجد أصوات مدرجة بالعربية.
+- يعرض كتالوج المستودع 15 مدخلًا من سبع عائلات بين نحو 0.4 و4 جيجابايت. ويمكن استيراد نماذجك، لكن الصيغ المقبولة غير مذكورة.
+- ما إصدار iPhone أو Android المطلوب؟
+- iOS أو iPadOS 17.0 أو أحدث، أو هاتف Android 13 أو أحدث بمعمارية 64 بت للحصول على التحديثات الحالية. تبقى هواتف Android 12 وما قبله على الإصدار 1.4.0.
+- يجلب معلومات حديثة من الويب إلى المحادثة ويعرض الصفحات المستخدمة. وهو يتصل بالإنترنت خلافًا للوظائف الأساسية، ويذكر المشروع أن الصفحات التي تحمّل محتواها بـJavaScript قد تعود فارغة.
+- يذكر App Store أجهزة iPhone وiPad وMac بمعالج Apple M1 أو أحدث. ولا تُظهر المصادر إصدار سطح مكتب أصليًا منفصلًا.
+- بحسب موقع المشروع تعمل نماذج 0.5B إلى 1B على معظم الهواتف الحديثة، ويحتاج نموذج 3B إلى 6 جيجابايت أو أكثر، و8 جيجابايت تغطي كل شيء بما في ذلك Gemma 4 ونماذج الصور. وتوصي صفحة Play بـ4 جيجابايت أو أكثر للنماذج الأكبر.
+- هل هو نفسه PrivateMind على privatemind.com؟
+- لا. Private Mind تطبيق الهاتف من Software Mansion S.A. في كراكوف، أما PrivateMind على privatemind.com فخدمة سحابية منفصلة للذكاء الاصطناعي الخاص موجهة للشركات المالية.
+- Private Mind خيار مفتوح المصدر بين تطبيقات المحادثة المحمولة التي تعمل دون اتصال: مجاني برخصة MIT، على iPhone وiPad وAndroid وأجهزة Mac بمعالجات Apple، من شركة تتولى صيانة المكتبة التي يقوم عليها، ويُحدَّث كثيرًا. أسئلة المستندات مع المصادر وإملاء Whisper ونماذج الصور واختبارات الأداء والقراءة الصوت
+- [Private Mind على App Store](https://apps.apple.com/ae/app/id6746713439): السعر والإصدار والمتطلبات وملصق الخصوصية والوصف، فُحص في 14 ديسمبر 2026.
+- [Private Mind على Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ar): الوصف والمطوّر والتنزيلات وأمان البيانات وتاريخ التحديث، فُحص في 14 ديسمبر 2026.
+- [private-mind على GitHub](https://github.com/software-mansion-labs/private-mind): ملف README ورخصة MIT والإصدارات وكتالوج النماذج واختبارات الأداء وشيفرة البحث والمشكلات المعروفة.
+- [موقع Private Mind](https://privatemind.swmansion.com/): الميزات وأحدث الإصدارات وإرشادات الذاكرة.
+- [سياسة خصوصية Private Mind](https://software-mansion-labs.github.io/private-mind): بتاريخ 1 يوليو 2025.
+- Private Mind 是波兰软件公司 [Software Mansion](https://swmansion.com) 推出的免费开源聊天应用,借助 React Native ExecuTorch 在 iPhone、iPad 或 Android 手机上运行开放权重语言模型。除聊天外,它还提供带引文的文档问答、Whisper 听写、视觉模型、内置基准测试、回答朗读,以及会联网的可选“Web”开关。源代码以 MIT 许可证发布在 [GitHub](https://github.com/software-mansion-labs/private-mind)。最新版本为 2026 年 12 月 
+- Private Mind AI 评测:适用于 iPhone 和 Android 的免费本地 AI 聊天应用,MIT 许可证,支持文档问答、朗读和可选联网搜索,并说明局限。
+- Private Mind 评测:Software Mansion 面向 iPhone 和 Android 的免费开源(MIT)本地 AI 聊天应用:文档问答、视觉模型、朗读,以及会联网的可选网页搜索。
+- **Private Mind(1.4.3 版,2026 年 12 月 8 日发布)是 Software Mansion 推出的 MIT 许可免费聊天应用,无需账号即可在 iPhone、iPad 和 Android 上运行开放权重模型,并带引文回答关于你自己 PDF 和文本文件的问题。** 模型从 Hugging Face 下载一次后,即可通过 React Native ExecuTorch 离线运行。可选的 Web 开关会抓取网页,因此应用默认离线,但使用该功能时并非离线。
+- 根据商店页面和仓库,核心功能是的:模型下载后,聊天、文档问答和听写都在手机上运行,应用免费且无需账号。例外是会联网的可选 Web 开关;下载模型和语音也需要网络。
+- 在 [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=zh-CN) 和 [App Store](https://apps.apple.com/us/app/id6746713439) 免费;源代码以 MIT 许可证发布在 [GitHub](https://github.com/software-mansion-labs/private-mind)。
+- 模型(仓库目录中约 0.4 至 4 GB)从 Hugging Face 下载后在手机上运行。
+- 1.4.2 版起新增:在设备上用七种语言朗读回答。
+- 2026 年 12 月 14 日查阅:版本 1.4.3,GitHub 星标 ${st.zh('private-mind')}。
+- 模型:仓库目录共 15 个条目,涵盖 LFM 3、Qwen 3、LLaMA 3.2、Qwen 2.5、LFM 2.5、Gemma 4 和一个波兰语模型,其中 4 个可以读图。
+- 平台:iPhone 和 iPad(iOS、iPadOS 17.0 或更高),通过 App Store 支持 Apple M1 或更新芯片的 Mac,以及通过 Google Play 支持 64 位 Android 13 或更高版本(自 1.4.1 版起)。
+- 活跃度:2026 年 10 月 12 日至 12 月 8 日共发布 10 个版本,项目仍在积极开发。
+- 本评测基于 2026 年 12 月 14 日查阅的 App Store 与 Google Play 页面、项目网站和公开 GitHub 仓库。PromptQuorum 未测试该应用,也未做基准测试。
+- 关于名称:[privatemind.com](https://www.privatemind.com/) 的 PrivateMind 是另一款产品,是与 Options Technology 共同运营、面向金融服务业的私有 AI 云;资料中未说明它与本应用有任何关系。
+- [App Store](https://apps.apple.com/us/app/id6746713439)(iOS 和 iPadOS 17.0 或更高版本)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=zh-CN)(64 位,Android 13 或更高;更旧的手机停留在 1.4.0 版)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [应用隐私政策](https://software-mansion-labs.github.io/private-mind)
+- 当前版本:1.4.3,2026 年 12 月 8 日发布于项目的[版本页面](https://github.com/software-mansion-labs/private-mind/releases)。项目说明,采用 ARMv8.0 处理器的设备无法运行其模型。
+- 模型在首次使用时从 Hugging Face 下载,Play 页面称每个约 1 至 3 GB,建议使用 Wi-Fi。README 称应用内列表会标出适合你设备的模型。
+- Web 开关可把最新信息带入聊天。如需完全离线,请保持关闭。
+- 1.7B 文本(约 1.3 GB)和 2B 视觉(约 2 GB)
+- 0.6B 和 1.7B(约 0.5 至 1.3 GB)
+- 1B 和 3B SpinQuant(约 1.1 至 2.4 GB)
+- 0.5B、1.5B 和 3B(约 0.4 至 2.1 GB)
+- 1.2B 文本,另有 1.6B 和 450M 视觉模型
+- 文本约 2.6 至 3 GB,视觉约 2.8 至 4 GB
+- 条目和大小来自仓库中供当前版本使用的模型目录文件(2026 年 12 月 14 日查阅)。README 称每个模型有各自的许可证,与应用的 MIT 许可证无关。也可以导入自己的模型。
+- **朗读(1.4.2)。** 扬声器按钮使用 Reverb TTS 在手机上朗读回答,支持德语、英语、西班牙语、法语、意大利语、波兰语和葡萄牙语;还可以用几秒钟你拥有使用权的音频创建自定义声音。列表中没有中文语音。
+- **上下文大小(1.4.1)。** 可选低、中、高或自动,决定一段聊天保留多少内容;只有 8 GB 及以上内存的手机,自动档才从 4,096 个 token 起步。
+- README、官网与两家商店的功能列表略有差异(查阅到的 Play 文字未提网页搜索和朗读);以应用当前版本为准。
+- **核心使用在设备上完成:README 称对话、文档及其嵌入向量都留在手机上,不收集任何内容;App Store 描述称没有遥测,也没有开发者的服务器。** App Store 隐私标签为“未收集数据”,日期为 2025 年 7 月 1 日的应用隐私政策称不收集个人信息,也未集成第三方分析工具。
+- Google Play 的数据安全部分标明“未收集任何数据”且传输加密,但同时称应用活动(应用互动和其他操作)可能为分析目的与第三方共享。资料未解释这与“没有遥测”的说法如何一致。开启 Web 后,仓库代码把搜索词发送给 DuckDuckGo、Brave 或 Mojeek,手机自行加载网页,网站图标来自 DuckDuckGo 的图标服务,因此这些服务和网站会看到来自你设备的请求。该隐私政策早于 2026 年 9 月加入的网页搜索。
+- 结果只代表单台设备;项目在 [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md) 中公布的数字为开发方自述。
+- 会联网;项目的已知问题文档称,依赖 JavaScript 的页面可能返回空结果,开启网页搜索时首个 token 需 30 至 40 秒。
+- **实际性能。** PromptQuorum 未运行该应用,因此未评估速度、耗电和回答质量。
+- **Play 的数据共享申报。** 在声称没有遥测的同时申报了为分析目的共享应用活动,资料未能说明两者关系。
+- **朗读语音的条款。** 未核实 Reverb 语音模型的许可证和下载大小。
+- **界面语言。** App Store 只列出英语;中文回答质量取决于所加载的模型。
+- **不适合需要超大模型的用户。** 目录中最大的模型约 4 GB,更重的任务应交给电脑。
+- 是的。商店页面和 README 称其免费、无需账号或订阅,源代码采用 MIT 许可证。2026 年 12 月 14 日之后的变化请在商店中确认。
+- 能,自 1.4.2 版起在手机上朗读,支持德语、英语、西班牙语、法语、意大利语、波兰语和葡萄牙语。列表中没有中文语音。
+- 仓库目录列出七个系列共 15 个条目,约 0.4 至 4 GB。可以导入自己的模型,但未说明支持的格式。
+- 需要什么版本的 iPhone 或 Android?
+- iOS 或 iPadOS 17.0 或更高;要获得最新更新,需要 64 位、Android 13 或更高版本的手机。Android 12 及更早的手机停留在 1.4.0 版。
+- 它把网页上的最新信息带入聊天并显示所用页面。与核心功能不同,它会联网;项目称依赖 JavaScript 加载的页面可能返回空内容。
+- App Store 列出了 iPhone、iPad 以及 Apple M1 或更新芯片的 Mac。资料中没有单独的原生桌面版。
+- 官网称 0.5B 至 1B 模型可在大多数近年手机上运行,3B 模型需要 6 GB 以上,8 GB 可覆盖包括 Gemma 4 和视觉模型在内的全部模型。Play 页面建议较大模型使用 4 GB 以上。
+- 它和 privatemind.com 的 PrivateMind 是同一个产品吗?
+- 不是。Private Mind 是克拉科夫 Software Mansion S.A. 的手机应用;privatemind.com 的 PrivateMind 是面向金融企业的另一项私有 AI 云服务。
+- Private Mind 是离线手机聊天应用中的一个开源选择:免费、MIT 许可,支持 iPhone、iPad、Android 和 Apple 芯片 Mac,由维护其底层库的公司开发,且更新频繁。带引文的文档问答、Whisper 听写、视觉模型、基准测试和朗读超出了单纯聊天,公开仓库使其隐私说法原则上可以核查。不足之处:模型目录最大约 4 GB,可选 Web 开关会联网,Android 最新更新需要 Android 13,Play 的数据共享申报也未得到解释。它适合想要免费、可审查、以离线为主的手机应用的用户;如偏好其他开源方案,可比较 [PocketPal AI](/zh/power-loc
+- [App Store 上的 Private Mind](https://apps.apple.com/us/app/id6746713439):价格、版本、系统要求、隐私标签和描述,查阅于 2026 年 12 月 14 日。
+- [Google Play 上的 Private Mind](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=zh-CN):描述、开发者、下载量、数据安全和更新日期,查阅于 2026 年 12 月 14 日。
+- [GitHub 上的 private-mind](https://github.com/software-mansion-labs/private-mind):README、MIT 许可证、版本、模型目录、基准测试、搜索代码和已知问题。
+- [Private Mind 官网](https://privatemind.swmansion.com/):功能、最新版本和内存建议。
+- [Private Mind 隐私政策](https://software-mansion-labs.github.io/private-mind):日期为 2025 年 7 月 1 日。
+- Private Mind는 폴란드 소프트웨어 기업 [Software Mansion](https://swmansion.com)이 만든 무료 오픈소스 채팅 앱으로, React Native ExecuTorch를 통해 iPhone, iPad, Android 휴대전화에서 오픈 웨이트 언어 모델을 실행합니다. 채팅 외에도 출처를 표시하는 문서 질의응답, Whisper 받아쓰기, 이미지 인식 모델, 내장 벤치마크, 답변 읽어주기, 인터넷에 연결되는 선택형 Web 토글을 제공합니다. 소스 코드는 MIT 라이선스로 [GitHub](https://gi
+- Private Mind AI 리뷰: iPhone과 Android용 무료 MIT 라이선스 로컬 AI 채팅 앱. 문서 질의응답, 읽어주기, 선택형 웹 검색과 한계를 정리합니다.
+- Private Mind 리뷰: Software Mansion의 iPhone·Android용 무료 오픈소스(MIT) 로컬 AI 채팅 앱. 문서 질의응답, 이미지 모델, 읽어주기, 인터넷에 연결되는 선택형 웹 검색.
+- **Private Mind(버전 1.4.3, 2026년 12월 8일 출시)는 Software Mansion의 MIT 라이선스 무료 채팅 앱으로, 계정 없이 iPhone, iPad, Android에서 오픈 웨이트 모델을 실행하고 내 PDF와 텍스트 파일에 대한 질문에 출처와 함께 답합니다.** 모델은 Hugging Face에서 한 번 내려받으면 React Native ExecuTorch로 오프라인에서 실행됩니다. 선택형 Web 토글은 웹페이지를 가져오므로, 앱은 기본적으로 오프라인이지만 이 기능을 쓰는 동안에는 오프라인이 아닙니다.
+- 스토어 정보와 저장소에 따르면 핵심 기능은 그렇습니다. 모델을 내려받으면 채팅, 문서 질의응답, 받아쓰기가 휴대전화에서 실행되고, 앱은 계정 없이 무료입니다. 예외는 인터넷에 연결되는 선택형 Web 토글이며, 모델과 음성 다운로드에도 연결이 필요합니다.
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ko)와 [App Store](https://apps.apple.com/kr/app/id6746713439)에서 무료이며, 소스 코드는 [GitHub](https://github.com/software-mansion-labs/private-mind)에 MIT 라이선스로 공개되어 있습니다.
+- 모델(저장소 카탈로그 기준 약 0.4~4 GB)은 Hugging Face에서 내려받아 휴대전화에서 실행합니다.
+- 버전 1.4.2부터: 기기에서 7개 언어로 답변을 읽어줍니다.
+- 2026년 12월 14일 확인: 버전 1.4.3, GitHub 스타 ${st.ko('private-mind')}개.
+- 모델: 저장소 카탈로그에 15개 항목(LFM 3, Qwen 3, LLaMA 3.2, Qwen 2.5, LFM 2.5, Gemma 4, 폴란드어 모델)이 있으며 4개는 이미지를 읽습니다.
+- 플랫폼: iPhone·iPad(iOS·iPadOS 17.0 이상), App Store를 통한 Apple M1 이상 Mac, Google Play를 통한 64비트 Android 13 이상(버전 1.4.1부터).
+- 개발 활동: 2026년 10월 12일부터 12월 8일까지 10개 버전이 출시되어 활발히 개발 중입니다.
+- 이 리뷰는 2026년 12월 14일에 확인한 App Store와 Google Play 정보, 프로젝트 웹사이트, 공개 GitHub 저장소를 바탕으로 합니다. PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.
+- 이름 주의: [privatemind.com](https://www.privatemind.com/)의 PrivateMind는 Options Technology와 함께 운영되는 금융 서비스용 프라이빗 AI 클라우드로, 별개의 제품입니다. 자료에는 이 앱과의 관계가 나와 있지 않습니다.
+- [App Store](https://apps.apple.com/kr/app/id6746713439) (iOS·iPadOS 17.0 이상)
+- [Google Play](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ko) (64비트, Android 13 이상. 이전 기기는 버전 1.4.0에 머무름)
+- [privatemind.swmansion.com](https://privatemind.swmansion.com/)
+- [앱 개인정보 처리방침](https://software-mansion-labs.github.io/private-mind)
+- 현재 버전: 1.4.3. 2026년 12월 8일 프로젝트의 [릴리스 페이지](https://github.com/software-mansion-labs/private-mind/releases)에 게시되었습니다. 프로젝트에 따르면 ARMv8.0 프로세서 기기에서는 모델을 실행할 수 없습니다.
+- 모델은 처음 사용할 때 Hugging Face에서 내려받으며 Play 정보에 따르면 각각 약 1~3 GB이므로 Wi-Fi를 사용하세요. README에 따르면 앱 목록에 기기에 맞는 모델이 표시됩니다.
+- Web 토글은 최신 정보를 채팅에 가져옵니다. 완전히 오프라인으로 쓰려면 꺼 두세요.
+- 1.7B 텍스트(약 1.3 GB)와 2B 이미지(약 2 GB)
+- 텍스트 모델은 답하기 전에 추론; 1.3.5부터
+- 1B와 3B SpinQuant(약 1.1~2.4 GB)
+- 0.5B, 1.5B, 3B(약 0.4~2.1 GB)
+- 1.2B 텍스트와 1.6B·450M 이미지 모델
+- 2B 텍스트와 2B 이미지, 플랫폼별 크기 다름
+- 텍스트 약 2.6~3 GB, 이미지 약 2.8~4 GB
+- 항목과 크기는 현재 버전용 저장소 카탈로그 파일(2026년 12월 14일 확인) 기준입니다. README에 따르면 각 모델에는 앱의 MIT 라이선스와 별개의 라이선스가 있습니다. 직접 모델을 가져올 수도 있습니다.
+- **읽어주기(1.4.2).** 스피커 버튼을 누르면 Reverb TTS가 휴대전화에서 독일어, 영어, 스페인어, 프랑스어, 이탈리아어, 폴란드어, 포르투갈어로 답변을 읽습니다. 사용 권리가 있는 몇 초 분량의 음성으로 나만의 목소리도 만들 수 있습니다. 한국어 음성은 목록에 없습니다.
+- **컨텍스트 크기(1.4.1).** 채팅이 기억하는 양을 낮음, 중간, 높음, 자동 중에서 고를 수 있습니다. 자동이 4,096 토큰으로 시작하는 것은 RAM 8 GB 이상 기기뿐입니다.
+- README, 웹사이트, 두 스토어 설명의 기능 목록은 조금 다릅니다(확인한 Play 설명에는 웹 검색과 읽어주기가 없음). 현재 앱 버전이 최종 기준입니다.
+- **핵심 사용은 기기에서 이루어집니다. README는 대화, 문서, 임베딩이 휴대전화에 남고 아무것도 수집하지 않는다고 하며, App Store 설명은 원격 측정도 개발자 서버도 없다고 합니다.** App Store 개인정보 라벨은 \'수집된 데이터 없음\'이고, 2025년 7월 1일자 앱 개인정보 처리방침은 개인정보를 수집하지 않고 제3자 분석 도구를 넣지 않았다고 밝힙니다.
+- Google Play 데이터 보안 항목은 \'수집된 데이터 없음\'과 전송 중 암호화를 표시하면서도, 앱 활동(앱 상호작용 및 기타 작업)이 분석 목적으로 제3자와 공유될 수 있다고 합니다. 이것이 원격 측정이 없다는 설명과 어떻게 맞는지는 자료에 설명이 없습니다. Web을 켜면 저장소 코드가 검색어를 DuckDuckGo, Brave 또는 Mojeek에 보내고, 휴대전화가 페이지를 직접 불러오며, 사이트 아이콘은 DuckDuckGo 아이콘 서비스에서 가져오므로 해당 서비스와 사이트는 기기의 요청을 보게 됩니다. 개인정보 처리방침은 
+- 결과는 해당 기기에만 적용됩니다. 프로젝트가 [BENCHMARKS.md](https://github.com/software-mansion-labs/private-mind/blob/main/docs/BENCHMARKS.md)에 공개한 수치는 개발사 발표입니다.
+- 인터넷에 연결됩니다. 프로젝트의 알려진 문제 문서에는 JavaScript 위주 페이지에서 빈 결과가 나오고, 웹 검색 시 첫 토큰까지 30~40초가 걸린다고 적혀 있습니다.
+- **실제 성능.** PromptQuorum은 앱을 실행하지 않았으므로 속도, 배터리 사용, 답변 품질을 평가하지 않았습니다.
+- **Play의 데이터 공유 신고.** 원격 측정이 없다는 설명과 함께 분석 목적의 앱 활동 공유가 신고되어 있으며, 자료만으로는 둘을 맞출 수 없습니다.
+- **읽어주기 음성 조건.** Reverb 음성 모델의 라이선스와 다운로드 크기는 확인하지 않았습니다.
+- **인터페이스 언어.** App Store에는 영어만 표시됩니다. 한국어 답변 품질은 불러온 모델에 달려 있습니다.
+- **매우 큰 모델이 필요하면 맞지 않습니다.** 카탈로그는 약 4 GB 모델까지이므로 무거운 작업은 컴퓨터가 낫습니다.
+- 네. 스토어 정보와 README는 계정이나 구독 없이 무료라고 설명하며 소스 코드는 MIT 라이선스입니다. 2026년 12월 14일 이후의 변경은 스토어에서 확인하세요.
+- Private Mind가 답변을 읽어줄 수 있나요?
+- 네, 버전 1.4.2부터 휴대전화에서 독일어, 영어, 스페인어, 프랑스어, 이탈리아어, 폴란드어, 포르투갈어로 읽어줍니다. 한국어 음성은 목록에 없습니다.
+- 저장소 카탈로그에는 7개 계열 15개 항목이 있으며 약 0.4~4 GB입니다. 직접 모델을 가져올 수 있지만 지원 형식은 명시되어 있지 않습니다.
+- 어떤 iPhone·Android 버전이 필요한가요?
+- iOS 또는 iPadOS 17.0 이상이 필요하며, 최신 업데이트를 받으려면 Android 13 이상의 64비트 휴대전화여야 합니다. Android 12 이하는 버전 1.4.0에 머뭅니다.
+- 웹의 최신 정보를 채팅에 가져오고 사용한 페이지를 보여줍니다. 핵심 기능과 달리 인터넷에 연결되며, 프로젝트에 따르면 JavaScript로 내용을 불러오는 페이지는 비어 돌아올 수 있습니다.
+- Mac에서도 실행되나요, 휴대전화 전용인가요?
+- App Store에는 iPhone, iPad, Apple M1 이상 Mac이 표시됩니다. 자료에 별도의 네이티브 데스크톱 버전은 없습니다.
+- 프로젝트 웹사이트에 따르면 0.5B~1B 모델은 최근 대부분의 휴대전화에서 실행되고, 3B 모델은 6 GB 이상이 필요하며, 8 GB면 Gemma 4와 이미지 모델까지 모두 가능합니다. Play 정보는 큰 모델에 4 GB 이상을 권장합니다.
+- privatemind.com의 PrivateMind와 같은 것인가요?
+- 아닙니다. Private Mind는 크라쿠프의 Software Mansion S.A.가 만든 휴대전화 앱이고, privatemind.com의 PrivateMind는 금융 기업용 별도의 프라이빗 AI 클라우드 서비스입니다.
+- Private Mind는 오프라인 모바일 채팅 앱 가운데 오픈소스 선택지 중 하나입니다. 무료이고 MIT 라이선스이며 iPhone, iPad, Android, Apple 실리콘 Mac을 지원하고, 기반 라이브러리를 관리하는 회사가 개발하며 업데이트가 잦습니다. 출처를 표시하는 문서 질의응답, Whisper 받아쓰기, 이미지 모델, 벤치마크, 읽어주기는 단순 채팅을 넘어서며, 공개 저장소가 있어 개인정보 관련 설명을 원칙적으로 확인할 수 있습니다. 반면 모델은 약 4 GB까지이고, 선택형 Web 토글은 인터넷에 연결되며, Androi
+- [App Store의 Private Mind](https://apps.apple.com/kr/app/id6746713439): 가격, 버전, 요구 사항, 개인정보 라벨, 설명. 2026년 12월 14일 확인.
+- [Google Play의 Private Mind](https://play.google.com/store/apps/details?id=com.swmansion.privatemind&hl=ko): 설명, 개발사, 다운로드 수, 데이터 보안, 업데이트 날짜. 2026년 12월 14일 확인.
+- [GitHub의 private-mind](https://github.com/software-mansion-labs/private-mind): README, MIT 라이선스, 릴리스, 모델 카탈로그, 벤치마크, 검색 코드, 알려진 문제.
+- [Private Mind 웹사이트](https://privatemind.swmansion.com/): 기능, 최신 버전, RAM 안내.
+- [Private Mind 개인정보 처리방침](https://software-mansion-labs.github.io/private-mind): 2025년 7월 1일자.
