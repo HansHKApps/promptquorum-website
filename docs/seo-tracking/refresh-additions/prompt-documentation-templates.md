@@ -324,3 +324,166 @@
 - Anthropic: Claude Sonnet 5.5 migration guide
 - https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
 - https://developers.openai.com/api/docs/models
+
+## 2026-12-14 (vs HEAD)
+- A Filled-In Prompt Documentation Example
+- A Filled-In Prompt Documentation Example
+- **A filled-in record shows how much detail is enough: one line per field, and two extra blocks for bad input and non-goals.** The example below is illustrative; replace the placeholders in angle brackets with your own model ID and test counts.
+- The bad-input block says what the prompt should return when the input is empty or off-topic, so a tester can check it. The non-goals block lists what the prompt should not do, which helps a later editor avoid widening its job by accident.
+- Should prompt documentation record non-goals and bad input?
+- Yes, for prompts that are reused or run in production. Write one line on what the prompt returns for empty or off-topic input and one line on what it should not do. Both give a reviewer something concrete to check.
+- Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate
+- Ausgefülltes Beispiel einer Prompt-Dokumentation
+- Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate
+- Ausgefülltes Beispiel einer Prompt-Dokumentation
+- **Ein ausgefüllter Eintrag zeigt, wie viel Detail genügt: eine Zeile pro Feld und zwei Zusatzblöcke für fehlerhafte Eingaben und Nicht-Ziele.** Das folgende Beispiel dient der Veranschaulichung; ersetzen Sie die Platzhalter in spitzen Klammern durch Ihre Modell-ID und Ihre Testzahlen.
+- Der Block zu fehlerhaften Eingaben legt fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgeben soll, damit es sich testen lässt. Der Block „Nicht-Ziele“ nennt, was der Prompt nicht tun soll, und hilft späteren Bearbeitern, seine Aufgabe nicht versehentlich auszuweiten.
+- Gehören Nicht-Ziele und fehlerhafte Eingaben in die Prompt-Dokumentation?
+- Ja, bei Prompts, die wiederverwendet werden oder produktiv laufen. Halten Sie in je einer Zeile fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgibt und was er nicht tun soll. Beides gibt Prüfern etwas Konkretes zum Kontrollieren.
+- Ejemplo completado de documentación de un prompt
+- Ejemplo completado de documentación de un prompt
+- **Una ficha completada muestra cuánto detalle basta: una línea por campo y dos bloques adicionales para entradas erróneas y no objetivos.** El ejemplo siguiente es ilustrativo; sustituye los marcadores entre corchetes angulares por tu ID de modelo y tus recuentos de pruebas.
+- El bloque de entradas erróneas indica qué debe devolver el prompt cuando la entrada está vacía o es ajena al tema, de modo que se pueda probar. El bloque de no objetivos enumera lo que el prompt no debe hacer y ayuda a que un editor posterior no amplíe su tarea sin querer.
+- ¿La documentación de un prompt debe recoger los no objetivos y las entradas erróneas?
+- Sí, en los prompts que se reutilizan o se ejecutan en producción. Escribe una línea sobre qué devuelve el prompt ante una entrada vacía o ajena al tema y otra sobre lo que no debe hacer. Ambas dan al revisor algo concreto que comprobar.
+- **يوضح السجل المعبأ مقدار التفصيل الكافي: سطر واحد لكل حقل، مع كتلتين إضافيتين للإدخال غير الصالح ولما لا يُطلب من الأمر.** المثال أدناه للتوضيح فقط؛ استبدل العناصر النائبة بين قوسي الزاوية بمعرّف النموذج وأعداد الاختبارات لديك.
+- تحدد كتلة الإدخال غير الصالح ما ينبغي أن يعيده الأمر عندما يكون الإدخال فارغاً أو خارج الموضوع، ليتمكن المختبِر من التحقق منه. وتسرد كتلة غير المطلوب ما لا ينبغي للأمر فعله، مما يساعد من يعدّله لاحقاً على تجنب توسيع مهمته دون قصد.
+- هل يجب أن يسجل توثيق الأمر ما ليس مطلوباً منه وكيفية التعامل مع الإدخال غير الصالح؟
+- نعم، للأوامر المعاد استخدامها أو العاملة في الإنتاج. اكتب سطراً عما يعيده الأمر عند إدخال فارغ أو خارج الموضوع، وسطراً عما لا ينبغي له فعله. كلاهما يمنح المراجع شيئاً محدداً للتحقق منه.
+- Exemplo preenchido de documentação de prompt
+- Exemplo preenchido de documentação de prompt
+- **Um registro preenchido mostra quanto detalhe basta: uma linha por campo e dois blocos extras para entradas inválidas e não objetivos.** O exemplo abaixo é ilustrativo; substitua os marcadores entre sinais de menor e maior pelo ID do seu modelo e pelas suas contagens de testes.
+- O bloco de entrada inválida diz o que o prompt deve retornar quando a entrada está vazia ou fora do assunto, para que isso possa ser testado. O bloco de não objetivos lista o que o prompt não deve fazer e ajuda quem editar depois a não ampliar a tarefa sem querer.
+- A documentação de prompts deve registrar não objetivos e entradas inválidas?
+- Sim, para prompts reutilizados ou em produção. Escreva uma linha sobre o que o prompt retorna para uma entrada vazia ou fora do assunto e outra sobre o que ele não deve fazer. As duas dão ao revisor algo concreto para verificar.
+- Exemple rempli de documentation d’un prompt
+- Exemple rempli de documentation d’un prompt
+- **Une fiche remplie montre le niveau de détail suffisant : une ligne par champ, plus deux blocs pour les entrées incorrectes et les non-objectifs.** L’exemple ci-dessous est illustratif ; remplacez les éléments entre chevrons par l’identifiant de votre modèle et vos nombres de tests.
+- Le bloc sur les entrées incorrectes indique ce que le prompt doit renvoyer quand l’entrée est vide ou hors sujet, afin que cela puisse être testé. Le bloc des non-objectifs liste ce que le prompt ne doit pas faire et évite qu’une modification ultérieure élargisse sa tâche par accident.
+- Faut-il documenter les non-objectifs et les entrées incorrectes d’un prompt ?
+- Oui, pour les prompts réutilisés ou en production. Notez en une ligne ce que le prompt renvoie pour une entrée vide ou hors sujet, et en une autre ce qu’il ne doit pas faire. Le relecteur dispose ainsi d’éléments concrets à vérifier.
+- **記入済みの例を見ると、必要な詳しさがわかります。項目ごとに1行と、不正な入力と対象外を記す2つの追加ブロックです。** 以下はあくまで例示です。山括弧のプレースホルダーは、ご自身のモデルIDとテスト件数に置き換えてください。
+- 不正な入力のブロックには、入力が空または無関係な場合にプロンプトが何を返すべきかを書き、テストできるようにします。対象外のブロックにはプロンプトがしないことを列挙します。後の編集者が意図せず役割を広げてしまうことを防ぎやすくなります。
+- プロンプトの文書には、対象外の事項や不正な入力の扱いも記録すべきですか？
+- はい。再利用するプロンプトや本番で動くプロンプトでは記録します。入力が空または無関係な場合に何を返すかを1行、何をしてはいけないかを1行で書いてください。どちらもレビュー担当者が具体的に確認できる項目になります。
+- **一份填写好的记录能说明写到什么程度就够了：每个字段一行，再加“异常输入”和“非目标”两个区块。** 下面的示例仅作说明；请把尖括号中的占位符换成你自己的模型ID和测试数量。
+- 异常输入区块写明当输入为空或与主题无关时提示词应返回什么，便于测试。非目标区块列出提示词不应做的事，有助于后续编辑者避免无意中扩大它的职责。
+- 对于会重复使用或在生产环境运行的提示词，需要记录。用一行写明输入为空或无关时返回什么，再用一行写明它不应做什么。这两项都让审核者有具体内容可查。
+- **작성된 기록을 보면 어느 정도의 상세함이면 충분한지 알 수 있습니다. 필드당 한 줄, 그리고 잘못된 입력과 비목표를 위한 블록 두 개입니다.** 아래는 설명용 예시이므로 꺾쇠괄호 안의 자리표시자는 사용하는 모델 ID와 테스트 수로 바꾸어 주십시오.
+- 잘못된 입력 블록에는 입력이 비어 있거나 주제와 무관할 때 프롬프트가 무엇을 반환해야 하는지 적어 테스트할 수 있게 합니다. 비목표 블록에는 프롬프트가 하지 말아야 할 일을 나열하며, 이후 편집자가 실수로 역할을 넓히는 것을 막는 데 도움이 됩니다.
+- 프롬프트 문서에 비목표와 잘못된 입력도 기록해야 합니까?
+- 재사용하거나 프로덕션에서 실행하는 프롬프트라면 기록해야 합니다. 입력이 비어 있거나 무관할 때 무엇을 반환하는지 한 줄, 하지 말아야 할 일을 한 줄로 적으십시오. 두 가지 모두 검토자가 구체적으로 확인할 수 있는 항목이 됩니다.
+
+## 2026-12-14 (vs HEAD)
+- A Filled-In Prompt Documentation Example
+- A Filled-In Prompt Documentation Example
+- **A filled-in record shows how much detail is enough: one line per field, and two extra blocks for bad input and non-goals.** The example below is illustrative; replace the placeholders in angle brackets with your own model ID and test counts.
+- The bad-input block says what the prompt should return when the input is empty or off-topic, so a tester can check it. The non-goals block lists what the prompt should not do, which helps a later editor avoid widening its job by accident.
+- Should prompt documentation record non-goals and bad input?
+- Yes, for prompts that are reused or run in production. Write one line on what the prompt returns for empty or off-topic input and one line on what it should not do. Both give a reviewer something concrete to check.
+- Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate
+- 6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung, API-Block. In 10 Minuten.
+- Ausgefülltes Beispiel einer Prompt-Dokumentation
+- Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate
+- Ausgefülltes Beispiel einer Prompt-Dokumentation
+- **Ein ausgefüllter Eintrag zeigt, wie viel Detail genügt: eine Zeile pro Feld und zwei Zusatzblöcke für fehlerhafte Eingaben und Nicht-Ziele.** Das folgende Beispiel dient der Veranschaulichung; ersetzen Sie die Platzhalter in spitzen Klammern durch Ihre Modell-ID und Ihre Testzahlen.
+- Der Block zu fehlerhaften Eingaben legt fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgeben soll, damit es sich testen lässt. Der Block „Nicht-Ziele“ nennt, was der Prompt nicht tun soll, und hilft späteren Bearbeitern, seine Aufgabe nicht versehentlich auszuweiten.
+- Gehören Nicht-Ziele und fehlerhafte Eingaben in die Prompt-Dokumentation?
+- Ja, bei Prompts, die wiederverwendet werden oder produktiv laufen. Halten Sie in je einer Zeile fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgibt und was er nicht tun soll. Beides gibt Prüfern etwas Konkretes zum Kontrollieren.
+- Ejemplo completado de documentación de un prompt
+- Ejemplo completado de documentación de un prompt
+- **Una ficha completada muestra cuánto detalle basta: una línea por campo y dos bloques adicionales para entradas erróneas y no objetivos.** El ejemplo siguiente es ilustrativo; sustituye los marcadores entre corchetes angulares por tu ID de modelo y tus recuentos de pruebas.
+- El bloque de entradas erróneas indica qué debe devolver el prompt cuando la entrada está vacía o es ajena al tema, de modo que se pueda probar. El bloque de no objetivos enumera lo que el prompt no debe hacer y ayuda a que un editor posterior no amplíe su tarea sin querer.
+- ¿La documentación de un prompt debe recoger los no objetivos y las entradas erróneas?
+- Sí, en los prompts que se reutilizan o se ejecutan en producción. Escribe una línea sobre qué devuelve el prompt ante una entrada vacía o ajena al tema y otra sobre lo que no debe hacer. Ambas dan al revisor algo concreto que comprobar.
+- **يوضح السجل المعبأ مقدار التفصيل الكافي: سطر واحد لكل حقل، مع كتلتين إضافيتين للإدخال غير الصالح ولما لا يُطلب من الأمر.** المثال أدناه للتوضيح فقط؛ استبدل العناصر النائبة بين قوسي الزاوية بمعرّف النموذج وأعداد الاختبارات لديك.
+- تحدد كتلة الإدخال غير الصالح ما ينبغي أن يعيده الأمر عندما يكون الإدخال فارغاً أو خارج الموضوع، ليتمكن المختبِر من التحقق منه. وتسرد كتلة غير المطلوب ما لا ينبغي للأمر فعله، مما يساعد من يعدّله لاحقاً على تجنب توسيع مهمته دون قصد.
+- هل يجب أن يسجل توثيق الأمر ما ليس مطلوباً منه وكيفية التعامل مع الإدخال غير الصالح؟
+- نعم، للأوامر المعاد استخدامها أو العاملة في الإنتاج. اكتب سطراً عما يعيده الأمر عند إدخال فارغ أو خارج الموضوع، وسطراً عما لا ينبغي له فعله. كلاهما يمنح المراجع شيئاً محدداً للتحقق منه.
+- 6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Com um exemplo completo já preenchido.
+- Exemplo preenchido de documentação de prompt
+- Exemplo preenchido de documentação de prompt
+- **Um registro preenchido mostra quanto detalhe basta: uma linha por campo e dois blocos extras para entradas inválidas e não objetivos.** O exemplo abaixo é ilustrativo; substitua os marcadores entre sinais de menor e maior pelo ID do seu modelo e pelas suas contagens de testes.
+- O bloco de entrada inválida diz o que o prompt deve retornar quando a entrada está vazia ou fora do assunto, para que isso possa ser testado. O bloco de não objetivos lista o que o prompt não deve fazer e ajuda quem editar depois a não ampliar a tarefa sem querer.
+- A documentação de prompts deve registrar não objetivos e entradas inválidas?
+- Sim, para prompts reutilizados ou em produção. Escreva uma linha sobre o que o prompt retorna para uma entrada vazia ou fora do assunto e outra sobre o que ele não deve fazer. As duas dão ao revisor algo concreto para verificar.
+- Exemple rempli de documentation d’un prompt
+- Exemple rempli de documentation d’un prompt
+- **Une fiche remplie montre le niveau de détail suffisant : une ligne par champ, plus deux blocs pour les entrées incorrectes et les non-objectifs.** L’exemple ci-dessous est illustratif ; remplacez les éléments entre chevrons par l’identifiant de votre modèle et vos nombres de tests.
+- Le bloc sur les entrées incorrectes indique ce que le prompt doit renvoyer quand l’entrée est vide ou hors sujet, afin que cela puisse être testé. Le bloc des non-objectifs liste ce que le prompt ne doit pas faire et évite qu’une modification ultérieure élargisse sa tâche par accident.
+- Faut-il documenter les non-objectifs et les entrées incorrectes d’un prompt ?
+- Oui, pour les prompts réutilisés ou en production. Notez en une ligne ce que le prompt renvoie pour une entrée vide ou hors sujet, et en une autre ce qu’il ne doit pas faire. Le relecteur dispose ainsi d’éléments concrets à vérifier.
+- **記入済みの例を見ると、必要な詳しさがわかります。項目ごとに1行と、不正な入力と対象外を記す2つの追加ブロックです。** 以下はあくまで例示です。山括弧のプレースホルダーは、ご自身のモデルIDとテスト件数に置き換えてください。
+- 不正な入力のブロックには、入力が空または無関係な場合にプロンプトが何を返すべきかを書き、テストできるようにします。対象外のブロックにはプロンプトがしないことを列挙します。後の編集者が意図せず役割を広げてしまうことを防ぎやすくなります。
+- プロンプトの文書には、対象外の事項や不正な入力の扱いも記録すべきですか？
+- はい。再利用するプロンプトや本番で動くプロンプトでは記録します。入力が空または無関係な場合に何を返すかを1行、何をしてはいけないかを1行で書いてください。どちらもレビュー担当者が具体的に確認できる項目になります。
+- Prompt文档化模板：团队可复用的6种格式与示例
+- 6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块，附填写示例。每个模板10分钟内即可完成。
+- **一份填写好的记录能说明写到什么程度就够了：每个字段一行，再加“异常输入”和“非目标”两个区块。** 下面的示例仅作说明；请把尖括号中的占位符换成你自己的模型ID和测试数量。
+- 异常输入区块写明当输入为空或与主题无关时提示词应返回什么，便于测试。非目标区块列出提示词不应做的事，有助于后续编辑者避免无意中扩大它的职责。
+- 对于会重复使用或在生产环境运行的提示词，需要记录。用一行写明输入为空或无关时返回什么，再用一行写明它不应做什么。这两项都让审核者有具体内容可查。
+- 프롬프트 문서화 템플릿: 팀이 바로 쓰는 6가지 형식
+- 프롬프트 문서화 템플릿 6가지: 한 줄 카드, 버전 블록, 테스트 헤더, 결정 로그, 변경 근거, API 설정. 복사해 쓸 수 있는 작성 예시를 함께 제공합니다.
+- **작성된 기록을 보면 어느 정도의 상세함이면 충분한지 알 수 있습니다. 필드당 한 줄, 그리고 잘못된 입력과 비목표를 위한 블록 두 개입니다.** 아래는 설명용 예시이므로 꺾쇠괄호 안의 자리표시자는 사용하는 모델 ID와 테스트 수로 바꾸어 주십시오.
+- 잘못된 입력 블록에는 입력이 비어 있거나 주제와 무관할 때 프롬프트가 무엇을 반환해야 하는지 적어 테스트할 수 있게 합니다. 비목표 블록에는 프롬프트가 하지 말아야 할 일을 나열하며, 이후 편집자가 실수로 역할을 넓히는 것을 막는 데 도움이 됩니다.
+- 프롬프트 문서에 비목표와 잘못된 입력도 기록해야 합니까?
+- 재사용하거나 프로덕션에서 실행하는 프롬프트라면 기록해야 합니다. 입력이 비어 있거나 무관할 때 무엇을 반환하는지 한 줄, 하지 말아야 할 일을 한 줄로 적으십시오. 두 가지 모두 검토자가 구체적으로 확인할 수 있는 항목이 됩니다.
+
+## 2026-12-14 (vs HEAD)
+- A Filled-In Prompt Documentation Example
+- A Filled-In Prompt Documentation Example
+- **A filled-in record shows how much detail is enough: one line per field, and two extra blocks for bad input and non-goals.** The example below is illustrative; replace the placeholders in angle brackets with your own model ID and test counts.
+- The bad-input block says what the prompt should return when the input is empty or off-topic, so a tester can check it. The non-goals block lists what the prompt should not do, which helps a later editor avoid widening its job by accident.
+- Should prompt documentation record non-goals and bad input?
+- Yes, for prompts that are reused or run in production. Write one line on what the prompt returns for empty or off-topic input and one line on what it should not do. Both give a reviewer something concrete to check.
+- Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate
+- 6 Prompt-Dokumentationsvorlagen: Einzeiler-Karte, Versionsblock, Testsuite-Header, Entscheidungsprotokoll, Änderungsbegründung, API-Block. In 10 Minuten.
+- Ausgefülltes Beispiel einer Prompt-Dokumentation
+- Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate
+- Ausgefülltes Beispiel einer Prompt-Dokumentation
+- **Ein ausgefüllter Eintrag zeigt, wie viel Detail genügt: eine Zeile pro Feld und zwei Zusatzblöcke für fehlerhafte Eingaben und Nicht-Ziele.** Das folgende Beispiel dient der Veranschaulichung; ersetzen Sie die Platzhalter in spitzen Klammern durch Ihre Modell-ID und Ihre Testzahlen.
+- Der Block zu fehlerhaften Eingaben legt fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgeben soll, damit es sich testen lässt. Der Block „Nicht-Ziele“ nennt, was der Prompt nicht tun soll, und hilft späteren Bearbeitern, seine Aufgabe nicht versehentlich auszuweiten.
+- Gehören Nicht-Ziele und fehlerhafte Eingaben in die Prompt-Dokumentation?
+- Ja, bei Prompts, die wiederverwendet werden oder produktiv laufen. Halten Sie in je einer Zeile fest, was der Prompt bei leerer oder themenfremder Eingabe zurückgibt und was er nicht tun soll. Beides gibt Prüfern etwas Konkretes zum Kontrollieren.
+- Ejemplo completado de documentación de un prompt
+- Ejemplo completado de documentación de un prompt
+- **Una ficha completada muestra cuánto detalle basta: una línea por campo y dos bloques adicionales para entradas erróneas y no objetivos.** El ejemplo siguiente es ilustrativo; sustituye los marcadores entre corchetes angulares por tu ID de modelo y tus recuentos de pruebas.
+- El bloque de entradas erróneas indica qué debe devolver el prompt cuando la entrada está vacía o es ajena al tema, de modo que se pueda probar. El bloque de no objetivos enumera lo que el prompt no debe hacer y ayuda a que un editor posterior no amplíe su tarea sin querer.
+- ¿La documentación de un prompt debe recoger los no objetivos y las entradas erróneas?
+- Sí, en los prompts que se reutilizan o se ejecutan en producción. Escribe una línea sobre qué devuelve el prompt ante una entrada vacía o ajena al tema y otra sobre lo que no debe hacer. Ambas dan al revisor algo concreto que comprobar.
+- **يوضح السجل المعبأ مقدار التفصيل الكافي: سطر واحد لكل حقل، مع كتلتين إضافيتين للإدخال غير الصالح ولما لا يُطلب من الأمر.** المثال أدناه للتوضيح فقط؛ استبدل العناصر النائبة بين قوسي الزاوية بمعرّف النموذج وأعداد الاختبارات لديك.
+- تحدد كتلة الإدخال غير الصالح ما ينبغي أن يعيده الأمر عندما يكون الإدخال فارغاً أو خارج الموضوع، ليتمكن المختبِر من التحقق منه. وتسرد كتلة غير المطلوب ما لا ينبغي للأمر فعله، مما يساعد من يعدّله لاحقاً على تجنب توسيع مهمته دون قصد.
+- ثلاثة أسطر: ما الذي تغير (جملة واحدة)، السبب (المشكلة التي يحلها التغيير)، والاختبار الذي أكد أنه نجح. الفرق التي تتجاهل "السبب" تميل إلى العودة إلى النمط القديم عند مغادرة المؤلف.
+- هل يجب أن يسجل توثيق الأمر ما ليس مطلوباً منه وكيفية التعامل مع الإدخال غير الصالح؟
+- نعم، للأوامر المعاد استخدامها أو العاملة في الإنتاج. اكتب سطراً عما يعيده الأمر عند إدخال فارغ أو خارج الموضوع، وسطراً عما لا ينبغي له فعله. كلاهما يمنح المراجع شيئاً محدداً للتحقق منه.
+- Documentação de prompts: 6 modelos para sua equipe
+- 6 modelos de documentação de prompts: Cartão One-Liner, Bloco de Versão, Suite de Testes, Registro de Decisões e Config API. Com exemplo já preenchido.
+- Exemplo preenchido de documentação de prompt
+- Exemplo preenchido de documentação de prompt
+- **Um registro preenchido mostra quanto detalhe basta: uma linha por campo e dois blocos extras para entradas inválidas e não objetivos.** O exemplo abaixo é ilustrativo; substitua os marcadores entre sinais de menor e maior pelo ID do seu modelo e pelas suas contagens de testes.
+- O bloco de entrada inválida diz o que o prompt deve retornar quando a entrada está vazia ou fora do assunto, para que isso possa ser testado. O bloco de não objetivos lista o que o prompt não deve fazer e ajuda quem editar depois a não ampliar a tarefa sem querer.
+- A documentação de prompts deve registrar não objetivos e entradas inválidas?
+- Sim, para prompts reutilizados ou em produção. Escreva uma linha sobre o que o prompt retorna para uma entrada vazia ou fora do assunto e outra sobre o que ele não deve fazer. As duas dão ao revisor algo concreto para verificar.
+- Exemple rempli de documentation d’un prompt
+- Exemple rempli de documentation d’un prompt
+- **Une fiche remplie montre le niveau de détail suffisant : une ligne par champ, plus deux blocs pour les entrées incorrectes et les non-objectifs.** L’exemple ci-dessous est illustratif ; remplacez les éléments entre chevrons par l’identifiant de votre modèle et vos nombres de tests.
+- Le bloc sur les entrées incorrectes indique ce que le prompt doit renvoyer quand l’entrée est vide ou hors sujet, afin que cela puisse être testé. Le bloc des non-objectifs liste ce que le prompt ne doit pas faire et évite qu’une modification ultérieure élargisse sa tâche par accident.
+- Faut-il documenter les non-objectifs et les entrées incorrectes d’un prompt ?
+- Oui, pour les prompts réutilisés ou en production. Notez en une ligne ce que le prompt renvoie pour une entrée vide ou hors sujet, et en une autre ce qu’il ne doit pas faire. Le relecteur dispose ainsi d’éléments concrets à vérifier.
+- **記入済みの例を見ると、必要な詳しさがわかります。項目ごとに1行と、不正な入力と対象外を記す2つの追加ブロックです。** 以下はあくまで例示です。山括弧のプレースホルダーは、ご自身のモデルIDとテスト件数に置き換えてください。
+- 不正な入力のブロックには、入力が空または無関係な場合にプロンプトが何を返すべきかを書き、テストできるようにします。対象外のブロックにはプロンプトがしないことを列挙します。後の編集者が意図せず役割を広げてしまうことを防ぎやすくなります。
+- プロンプトの文書には、対象外の事項や不正な入力の扱いも記録すべきですか？
+- はい。再利用するプロンプトや本番で動くプロンプトでは記録します。入力が空または無関係な場合に何を返すかを1行、何をしてはいけないかを1行で書いてください。どちらもレビュー担当者が具体的に確認できる項目になります。
+- Prompt文档化模板：团队可复用的6种格式与示例
+- 6种Prompt文档化模板覆盖完整生命周期：单行卡片、版本块、测试套件头、决策日志、变更理由和API配置块，附填写示例。每个模板10分钟内即可完成。
+- **一份填写好的记录能说明写到什么程度就够了：每个字段一行，再加“异常输入”和“非目标”两个区块。** 下面的示例仅作说明；请把尖括号中的占位符换成你自己的模型ID和测试数量。
+- 异常输入区块写明当输入为空或与主题无关时提示词应返回什么，便于测试。非目标区块列出提示词不应做的事，有助于后续编辑者避免无意中扩大它的职责。
+- 对于会重复使用或在生产环境运行的提示词，需要记录。用一行写明输入为空或无关时返回什么，再用一行写明它不应做什么。这两项都让审核者有具体内容可查。
+- 프롬프트 문서화 템플릿: 팀이 바로 쓰는 6가지 형식
+- 프롬프트 문서화 템플릿 6가지: 한 줄 카드, 버전 블록, 테스트 헤더, 결정 로그, 변경 근거, API 설정. 복사해 쓸 수 있는 작성 예시를 함께 제공합니다.
+- 조용한 회귀는 가장 비용이 많이 드는 실패인 경우가 많습니다. 팀이 하나의 문제를 수정하기 위해 프로덕션 프롬프트를 수정했다가 의도치 않게 다른 문제를 발생시키고, 비교할 기준선이 없습니다. 버전 이력과 Test Suite Header 없이는 회귀를 진단하려면 수동 비교와 추측이 필요합니다.
+- **작성된 기록을 보면 어느 정도의 상세함이면 충분한지 알 수 있습니다. 필드당 한 줄, 그리고 잘못된 입력과 비목표를 위한 블록 두 개입니다.** 아래는 설명용 예시이므로 꺾쇠괄호 안의 자리표시자는 사용하는 모델 ID와 테스트 수로 바꾸어 주십시오.
+- 잘못된 입력 블록에는 입력이 비어 있거나 주제와 무관할 때 프롬프트가 무엇을 반환해야 하는지 적어 테스트할 수 있게 합니다. 비목표 블록에는 프롬프트가 하지 말아야 할 일을 나열하며, 이후 편집자가 실수로 역할을 넓히는 것을 막는 데 도움이 됩니다.
+- 세 줄: 변경된 내용(한 문장), 이유(변경이 해결하는 문제), 어떤 테스트가 효과를 확인했는지. "why"를 건너뛰는 팀은 작성자가 떠난 후 이전 패턴으로 되돌아가는 경향이 있습니다.
+- 프롬프트 문서에 비목표와 잘못된 입력도 기록해야 합니까?
+- 재사용하거나 프로덕션에서 실행하는 프롬프트라면 기록해야 합니다. 입력이 비어 있거나 무관할 때 무엇을 반환하는지 한 줄, 하지 말아야 할 일을 한 줄로 적으십시오. 두 가지 모두 검토자가 구체적으로 확인할 수 있는 항목이 됩니다.

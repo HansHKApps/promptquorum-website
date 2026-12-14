@@ -134,7 +134,7 @@ export const ARTICLE_TITLES_BY_LANG: Partial<Record<Language, Record<string, str
     'Prompt-Audit & Regressionstests: Stille Fehler vor Produktion erkennen (2026)': 'prompt-audit-regression',
     'Die 5 Bausteine eines jeden Prompts': 'prompt-building-blocks',
     'Prompt Chaining: Komplexe Aufgaben in Fokussierte Schritte Zerlegen': 'prompt-chaining',
-    'Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate (2026)': 'prompt-documentation-templates',
+    'Prompt-Dokumentationsvorlagen: 6 wiederverwendbare Formate': 'prompt-documentation-templates',
     'Prompt Engineering Glossar: 100+ Essenzielle Begriffe für Entwickler & KI-Teams': 'prompt-engineering-glossary',
     'Wie sich Prompt Engineering entwickelt hat: Von GPT-3 zu Context Design': 'prompt-engineering-history',
     'Prompt Engineering vs Fine-Tuning: Wann prompen, wann trainieren': 'prompt-engineering-vs-fine-tuning',
