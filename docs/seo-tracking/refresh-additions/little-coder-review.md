@@ -1,0 +1,383 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- little-coder Review: A Coding Agent Harness for Small Local Models
+- little-coder Review: Coding Agent Harness for Small LLMs
+- little-coder is a free, open-source coding agent harness on pi for small local models. Version 1.20.0, install, benchmarks and little-coder vs pi.
+- **little-coder is a free, open-source, terminal-based coding agent built on top of [pi](https://pi.dev) and specifically tuned to get strong results out of small local language models, rather than being built around a frontier cloud model first.** Created by Itay Inbar, it ships as an npm package (`
+-  GitHub stars as of this review. The latest release is v1.20.0, and the last upstream update was on 
+-  GitHub stars and 195 forks as of this review; the repository was created April 11, 2026
+- Latest release: v1.20.0; last upstream update 
+- What Do little-coder\'s Own Benchmarks Show?
+- Repository created April 11, 2026; over 
+-  GitHub stars and 195 forks as of this review
+-  GitHub stars, 195 forks, 14 contributors, and 9 open issues as of this review
+- **little-coder\'s GitHub repository was created on April 11, 2026, and has shipped roughly 79 tagged releases since**, moving from an early single-purpose CLI to a more structured agent with plan/action model separation, research tooling, and an extension system. Version numbers below come from the 
+- v1.19.0 — August 29, 2026
+- Added `/skills` to list and pin the injected tool cards, and fixed headless runs that lost their answer during compaction, per the project\'s CHANGELOG.
+- v1.20.0 — September 2026: latest release as of this review
+- Reads your project\'s `AGENTS.md` or `CLAUDE.md` again, runs Plan Mode headless, and adds optional write access for sub-agents. Last upstream update: 
+- . If nothing newer appears by 
+- , the project crosses the three-month line this site uses to flag quiet projects.
+- This review counted 79 tags in the GitHub repository as of publication. It does not summarize every release individually — check the [official releases page](https://github.com/itayinbarr/little-coder/releases) or [CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md) in t
+- **Plan Mode** — toggle with Ctrl+Q or launch with `--plan-mode`; little-coder researches a request with read-only sub-agents, asks 1–3 clarifying questions, and writes a plan in the chat without editing files. Approving it saves the plan to `.pi/approved-plan.md`; `/implement` then opens a fresh ses
+- **Project instructions** — since v1.20.0 the nearest `AGENTS.md` (or `CLAUDE.md`) is added as project instructions, capped at 4,000 characters; `/project-context` shows which file loaded
+- **Shell permission gate** — shell commands are checked against a safe-prefix list. The README calls this a speed bump, not a sandbox: use a container or VM for a real boundary, or set `LITTLE_CODER_PERMISSION_MODE=manual` to confirm each command and edit
+- little-coder itself has no GPU or RAM minimum beyond running Node.js — the real hardware floor is set by whichever model you choose to run it against. The README\'s own reference setup (Qwen3.6-35B-A3B, quantized, with expert weights offloaded to system RAM) targets an 8GB-VRAM laptop GPU; a denser 
+- This review found no evidence of a funding round, company, or commercial backer behind little-coder — treat it as an independently maintained, community-supported open-source project built by one primary author with contributions from 14 contributors as of this review
+- What Do little-coder\'s Own Benchmarks Show?
+- **The developer reports that the same small model solves more tasks with little-coder\'s harness than with a plain setup.** The harness is the layer around the model: a write guard that pushes it to edit instead of rewriting files, a cap on thinking tokens, a parser that repairs broken tool calls, a
+- Developer-reported result
+- Developer-reported result
+- Developer-reported result
+- Developer-reported result
+- Developer-reported result
+- Developer-reported result
+- All figures come from the project\'s README and were run on older versions, not v1.20.0, on one laptop (i9-14900HX, RTX 5070 Laptop 8 GB). In the developer\'s paper, plain Aider with the same 9B model scored 19.11% on Aider Polyglot. PromptQuorum did not reproduce these runs.
+- Yes. Press Ctrl+Q or launch with `--plan-mode`. little-coder researches the request, asks clarifying questions and writes a plan without editing files; after you approve it, `/implement` starts the work in a fresh session.
+- What is the little-coder harness?
+- The harness is everything around the model: pi\'s agent loop plus little-coder\'s extensions and skill files, which limit context, check edits and repair malformed tool calls.
+- Can little-coder run offline?
+- With llama.cpp, Ollama or LM Studio, model inference stays on your machine or your own network. Web research tools and update checks still need an internet connection.
+- Is it safe to let little-coder run shell commands?
+- Treat it with care. Its permission gate blocks commands outside a safe list, but the project states that this is not a sandbox. Work in a container, a VM or manual permission mode for anything sensitive.
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- Release notes, including v1.19.0 and v1.20.0.
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- The developer\'s own write-up of the scaffold and the Aider Polyglot runs.
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- Terminal-Bench 2.0 leaderboard
+- Public leaderboard the project\'s README refers to.
+- little-coder-Test: Ein Coding-Agent-Harness für kleine lokale Modelle
+- little-coder Test: Coding-Agent-Harness für kleine LLMs
+- little-coder: kostenloser, quelloffener Coding-Agent-Harness auf pi für kleine lokale Modelle. Version 1.20.0, Installation, Benchmarks, Vergleich mit pi.
+- **little-coder ist ein kostenloser, quelloffener, terminalbasierter Coding-Agent, der auf [pi](https://pi.dev) aufbaut und gezielt darauf abgestimmt ist, mit kleinen lokalen Sprachmodellen starke Ergebnisse zu erzielen, statt zuerst um ein großes Cloud-Modell herum konzipiert zu sein.** Erstellt von
+-  GitHub-Sterne. Die neueste Version ist v1.20.0, das letzte Upstream-Update stammt vom 
+-  GitHub-Sterne und 195 Forks zum Zeitpunkt dieser Rezension; das Repository wurde am 11. April 2026 erstellt
+- Neueste Version: v1.20.0; letztes Upstream-Update am 
+- Was zeigen die eigenen Benchmarks von little-coder?
+- Repository am 11. April 2026 erstellt; über 
+-  GitHub-Sterne und 195 Forks zum Zeitpunkt dieser Rezension
+-  GitHub-Sterne, 195 Forks, 14 Mitwirkende und 9 offene Issues zum Zeitpunkt dieser Rezension
+- **Das GitHub-Repository von little-coder wurde am 11. April 2026 erstellt und hat seitdem rund 79 getaggte Releases veröffentlicht** — von einer frühen, einfach gehaltenen CLI hin zu einem strukturierteren Agenten mit getrennten Plan-/Aktionsmodellen, Recherche-Werkzeugen und einem Erweiterungssyste
+- v1.19.0 — 29. August 2026
+- Laut CHANGELOG des Projekts kam `/skills` hinzu, um die eingespielten Tool-Karten aufzulisten und anzuheften; außerdem wurde behoben, dass Headless-Läufe bei der Kontextverdichtung ihre Antwort verloren.
+- v1.20.0 — September 2026: neueste Version zum Stand dieser Rezension
+- Liest wieder die `AGENTS.md` oder `CLAUDE.md` Ihres Projekts, führt den Plan Mode auch headless aus und bietet optionalen Schreibzugriff für Sub-Agenten. Letztes Upstream-Update: 
+-  nichts Neueres, überschreitet das Projekt die Drei-Monats-Grenze, ab der diese Website ruhige Projekte markiert.
+- Diese Rezension zählte zum Zeitpunkt der Veröffentlichung 79 Tags im GitHub-Repository. Er fasst nicht jedes Release einzeln zusammen — für zeilengenaue Änderungen zwischen Versionen prüfen Sie die [offizielle Release-Seite](https://github.com/itayinbarr/little-coder/releases) oder die [CHANGELOG.md
+- **Plan Mode** — mit Strg+Q umschalten oder mit `--plan-mode` starten; little-coder recherchiert eine Anfrage mit reinen Lese-Sub-Agenten, stellt 1–3 Klärungsfragen und schreibt einen Plan in den Chat, ohne Dateien zu ändern. Nach Ihrer Freigabe wird der Plan in `.pi/approved-plan.md` gespeichert; `/
+- **Projektanweisungen** — seit v1.20.0 wird die nächstgelegene `AGENTS.md` (oder `CLAUDE.md`) als Projektanweisung ergänzt, begrenzt auf 4.000 Zeichen; `/project-context` zeigt, welche Datei geladen wurde
+- **Freigabeprüfung für Shell-Befehle** — Befehle werden mit einer Liste sicherer Präfixe abgeglichen. Die README nennt das eine Bremsschwelle, keine Sandbox: Für eine echte Grenze einen Container oder eine VM nutzen oder mit `LITTLE_CODER_PERMISSION_MODE=manual` jeden Befehl und jede Änderung bestäti
+- little-coder selbst hat außer Node.js keine GPU- oder RAM-Mindestanforderung — die tatsächliche Hardware-Untergrenze setzt das gewählte Modell. Der eigene Referenzaufbau der README (Qwen3.6-35B-A3B, quantisiert, mit ins System-RAM ausgelagerten Experten-Gewichten) zielt auf eine Laptop-GPU mit 8 GB 
+- Diese Rezension fand keine Hinweise auf eine Finanzierungsrunde, ein Unternehmen oder einen kommerziellen Geldgeber hinter little-coder — es ist als unabhängig gepflegtes, community-getragenes Open-Source-Projekt zu betrachten, das von einem Hauptautor mit Beiträgen von 14 Mitwirkenden entwickelt wi
+- Was zeigen die eigenen Benchmarks von little-coder?
+- **Laut Entwickler löst dasselbe kleine Modell mit dem Harness von little-coder mehr Aufgaben als in einem einfachen Aufbau.** Der Harness ist die Schicht um das Modell: eine Schreibsperre, die zum Bearbeiten statt zum Neuschreiben von Dateien lenkt, ein Limit für Denk-Token, ein Parser, der fehlerha
+- Alle Werte stammen aus der README des Projekts und wurden mit älteren Versionen, nicht mit v1.20.0, auf einem Laptop (i9-14900HX, RTX 5070 Laptop 8 GB) gemessen. Im Paper des Entwicklers erreichte Aider ohne Harness mit demselben 9B-Modell 19,11 % bei Aider Polyglot. PromptQuorum hat diese Läufe nic
+- Ja. Strg+Q drücken oder mit `--plan-mode` starten. little-coder recherchiert die Anfrage, stellt Klärungsfragen und schreibt einen Plan, ohne Dateien zu ändern; nach Ihrer Freigabe beginnt `/implement` die Arbeit in einer neuen Sitzung.
+- Was ist der Harness von little-coder?
+- Der Harness ist alles rund um das Modell: die Agent-Schleife von pi plus die Erweiterungen und Skill-Dateien von little-coder, die den Kontext begrenzen, Änderungen prüfen und fehlerhafte Tool-Aufrufe reparieren.
+- Läuft little-coder offline?
+- Mit llama.cpp, Ollama oder LM Studio bleibt die Modellinferenz auf Ihrem Rechner oder in Ihrem eigenen Netz. Web-Recherche und Update-Prüfungen benötigen weiterhin eine Internetverbindung.
+- Ist es sicher, little-coder Shell-Befehle ausführen zu lassen?
+- Mit Vorsicht. Die Freigabeprüfung blockiert Befehle außerhalb einer sicheren Liste, laut Projekt ist sie aber keine Sandbox. Bei sensiblen Daten in einem Container, einer VM oder im manuellen Freigabemodus arbeiten.
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- CHANGELOG von little-coder
+- Versionshinweise, darunter v1.19.0 und v1.20.0.
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- Eigener Beitrag des Entwicklers zum Gerüst und zu den Aider-Polyglot-Läufen.
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- Terminal-Bench-2.0-Rangliste
+- Öffentliche Rangliste, auf die die README des Projekts verweist.
+- little-coder : test d’un harnais d’agent de code pour petits modèles locaux
+- little-coder : test du harnais d’agent pour petits LLM
+- little-coder, harnais d’agent de code libre et gratuit sur pi pour petits modèles locaux : version 1.20.0, installation, benchmarks et comparaison avec pi.
+- **little-coder est un agent de code en ligne de commande, gratuit et open source, construit sur [pi](https://pi.dev) et spécifiquement calibré pour tirer de bons résultats de petits modèles de langage locaux, plutôt que conçu d\'abord autour d\'un modèle cloud frontière.** Créé par Itay Inbar, il es
+-  étoiles GitHub au moment de ce test. La dernière version est la v1.20.0 et la dernière mise à jour du projet date du 
+-  étoiles GitHub et 195 forks au moment de ce test ; le dépôt a été créé le 11 avril 2026
+- Dernière version : v1.20.0 ; dernière mise à jour du projet le 
+- Que montrent les benchmarks de little-coder ?
+- Dépôt créé le 11 avril 2026 ; plus de 
+-  étoiles GitHub et 195 forks au moment de ce test
+-  étoiles GitHub, 195 forks, 14 contributeurs et 9 issues ouvertes au moment de ce test
+- **Le dépôt GitHub de little-coder a été créé le 11 avril 2026 et a publié environ 79 versions taguées depuis**, passant d\'une CLI ciblée à ses débuts à un agent plus structuré, avec séparation des modèles plan/action, outils de recherche et système d\'extensions. Les numéros de version ci-dessous p
+- D’après le CHANGELOG du projet : ajout de `/skills` pour lister et épingler les fiches d’outils injectées, et correction des exécutions headless qui perdaient leur réponse pendant la compaction.
+- v1.20.0 — septembre 2026 : dernière version à la date de ce test
+- Relit le fichier `AGENTS.md` ou `CLAUDE.md` de votre projet, exécute le Plan Mode en headless et propose en option un accès en écriture aux sous-agents. Dernière mise à jour du projet : 
+- . Sans nouveauté d’ici le 
+- , le projet franchira le seuil de trois mois à partir duquel ce site signale les projets inactifs.
+- Ce test a recensé 79 tags dans le dépôt GitHub au moment de la publication. Il ne résume pas chaque version individuellement — consultez la [page officielle des versions](https://github.com/itayinbarr/little-coder/releases) ou le [CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/CH
+- **Plan Mode** — activez-le avec Ctrl+Q ou lancez avec `--plan-mode` ; little-coder étudie la demande avec des sous-agents en lecture seule, pose 1 à 3 questions et rédige un plan dans la conversation sans modifier de fichier. Une fois approuvé, le plan est enregistré dans `.pi/approved-plan.md` ; `/
+- **Instructions du projet** — depuis la v1.20.0, le fichier `AGENTS.md` (ou `CLAUDE.md`) le plus proche est ajouté comme instructions de projet, limité à 4 000 caractères ; `/project-context` indique le fichier chargé
+- **Contrôle des commandes shell** — chaque commande est comparée à une liste de préfixes sûrs. Le README parle d’un ralentisseur, pas d’un bac à sable : utilisez un conteneur ou une VM pour une vraie limite, ou `LITTLE_CODER_PERMISSION_MODE=manual` pour confirmer chaque commande et modification
+- little-coder lui-même n\'a pas de minimum de GPU ou de RAM au-delà de Node.js — le véritable plancher matériel dépend du modèle choisi. La configuration de référence documentée par le README (Qwen3.6-35B-A3B, quantisé, avec les poids d\'experts déchargés vers la RAM système) cible un GPU d\'ordinate
+- Ce test n\'a trouvé aucune preuve de levée de fonds, d\'entreprise ou de soutien commercial derrière little-coder — à considérer comme un projet open source maintenu de façon indépendante et soutenu par la communauté, développé par un auteur principal avec des contributions de 14 contributeurs au mo
+- Que montrent les benchmarks de little-coder ?
+- **Selon le développeur, un même petit modèle résout davantage de tâches avec le harnais de little-coder qu’avec une configuration simple.** Le harnais est la couche autour du modèle : une protection qui l’oriente vers la modification plutôt que la réécriture des fichiers, un plafond de tokens de réf
+- Tous les chiffres viennent du README du projet et portent sur d’anciennes versions, pas sur la v1.20.0, sur un seul portable (i9-14900HX, RTX 5070 Laptop 8 Go). Dans l’article du développeur, Aider seul avec le même modèle 9B obtenait 19.11 % sur Aider Polyglot. PromptQuorum n’a pas reproduit ces me
+- Oui. Appuyez sur Ctrl+Q ou lancez avec `--plan-mode`. little-coder étudie la demande, pose des questions et rédige un plan sans modifier de fichier ; après votre accord, `/implement` démarre le travail dans une nouvelle session.
+- Qu’est-ce que le harnais de little-coder ?
+- Le harnais désigne tout ce qui entoure le modèle : la boucle d’agent de pi et les extensions et fiches de little-coder, qui limitent le contexte, contrôlent les modifications et réparent les appels d’outils mal formés.
+- little-coder fonctionne-t-il hors ligne ?
+- Avec llama.cpp, Ollama ou LM Studio, l’inférence reste sur votre machine ou votre propre réseau. La recherche web et la vérification des mises à jour nécessitent toujours Internet.
+- Peut-on laisser little-coder exécuter des commandes shell sans risque ?
+- Avec prudence. Son contrôle bloque les commandes hors liste sûre, mais le projet précise que ce n’est pas un bac à sable. Pour des données sensibles, travaillez dans un conteneur, une VM ou en mode de confirmation manuelle.
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- CHANGELOG de little-coder
+- Notes de version, dont v1.19.0 et v1.20.0.
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- Article du développeur sur l’échafaudage et les essais Aider Polyglot.
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- Classement Terminal-Bench 2.0
+- Classement public auquel renvoie le README du projet.
+- little-coderレビュー: 小型ローカルLLM向けコーディングエージェント・ハーネス
+- little-coder評価: ローカルLLMエージェント
+- little-coderは小型ローカルLLM向けの無料OSSコーディングエージェント。piを基盤とし、v1.20.0の導入手順、開発者公表のベンチマーク、piとの違いを解説します。
+- **little-coderは、[pi](https://pi.dev)上に構築された無料・オープンソースのターミナルベースのコーディングエージェントで、フロンティアクラウドモデルを前提に設計するのではなく、小規模なローカル言語モデルから強い結果を引き出すことに特化しています。** Itay Inbar氏が作成し、npmパッケージ（`little-coder`）として配布され、デフォルトではllama.cpp経由でローカル提供されるQwen3.6-35B-A3B（Mixture-of-Experts）モデルをターゲットとしていますが、piのマルチプロバイダーシステムを通じてOllama、LM 
+- を超えています。 最新版はv1.20.0で、上流の最終更新日は
+- 超、フォーク数195。リポジトリは2026年4月11日に作成
+- little-coder自身のベンチマーク結果は?
+- リポジトリは2026年4月11日に作成。本レビュー時点でGitHubスター数
+- 超、フォーク数195、コントリビューター14名、オープンなissue9件
+- **little-coderのGitHubリポジトリは2026年4月11日に作成され、それ以降約79のタグ付きリリースを重ねてきました。** 単一目的のシンプルなCLIから、計画/実行モデルの分離、リサーチツール、拡張システムを備えたより構造化されたエージェントへと発展しています。以下のバージョン番号はプロジェクト自身のGitHubリリースに基づくものです。本レビューの公開日以降にリリースされたものについては[リリースページ](https://github.com/itayinbarr/little-coder/releases)を直接確認してください。
+- プロジェクトのCHANGELOGによると、注入されるツールカードを一覧・固定する`/skills`が追加され、ヘッドレス実行がコンテキスト圧縮中に回答を失う不具合が修正されました。
+- v1.20.0 — 2026年9月: 本レビュー時点の最新版
+- プロジェクトの`AGENTS.md`または`CLAUDE.md`を再び読み込み、Plan Modeをヘッドレスでも実行でき、サブエージェントへの書き込み権限を任意で付与できます。上流の最終更新: 
+- までに新しい更新がなければ、本サイトが更新停滞と表示する3か月の基準を超えます。
+- 本レビューでは公開時点でGitHubリポジトリ内に79のタグを確認しました。個々のリリースをすべて要約するものではありません — バージョン間の詳細な変更については、[公式リリースページ](https://github.com/itayinbarr/little-coder/releases)またはリポジトリ内の[CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md)を確認してください。
+- **Plan Mode** — Ctrl+Qで切り替えるか`--plan-mode`で起動します。読み取り専用のサブエージェントで調査し、1〜3件の確認質問をしたうえで、ファイルを編集せずにチャット内へ計画を書きます。承認すると計画は`.pi/approved-plan.md`に保存され、`/implement`で実行用モデルの新しいセッションが開き作業が始まります
+- **プロジェクト指示** — v1.20.0以降、最も近い`AGENTS.md`(なければ`CLAUDE.md`)が4,000文字を上限にプロジェクト指示として追加されます。読み込んだファイルは`/project-context`で確認できます
+- **シェル権限チェック** — コマンドは安全なプレフィックスの一覧と照合されます。READMEはこれを「減速帯」であってサンドボックスではないと説明しています。確実な境界が必要ならコンテナやVMを使うか、`LITTLE_CODER_PERMISSION_MODE=manual`で各コマンドと編集を確認してください
+- little-coder自体にはNode.js以外のGPUやRAMの最低要件はありません — 実際のハードウェアの下限は、どのモデルを実行するかによって決まります。READMEが示す参照構成（量子化されたQwen3.6-35B-A3Bで、エキスパートの重みをシステムRAMにオフロード）は8GB VRAMのノートPC GPUを想定しています。より密な、あるいはより大きなモデルにはさらに多くが必要です。 開発者のベンチマーク用ノートPCは8GBのVRAMに加えて32GBのRAMを搭載しており、READMEはモデルファイルを約22GBとしています。
+- 本レビューでは、little-coderの背後に資金調達ラウンド、企業、商業的なバッカーが存在する証拠は見つかりませんでした — 主著者1名と、本レビュー時点で14名のコントリビューターによる貢献を受けて開発されている、独立して保守されるコミュニティ主導のオープンソースプロジェクトとして扱うのが妥当です
+- little-coder自身のベンチマーク結果は?
+- **開発者によると、同じ小型モデルでもlittle-coderのハーネスを使うと単純な構成より多くの課題を解けます。** ハーネスとはモデルを取り巻く層のことで、ファイル全体の書き直しではなく編集へ誘導する書き込みガード、思考トークンの上限、壊れたツール呼び出しの修復、空応答やループの監視、ターンごとの短いスキルカードで構成されます。
+- 数値はすべてプロジェクトのREADMEによるもので、v1.20.0ではなく旧バージョンを1台のノートPC(i9-14900HX、RTX 5070 Laptop 8GB)で実行した結果です。開発者の論文では、同じ9Bモデルを使った素のAiderはAider Polyglotで19.11%でした。PromptQuorumはこれらを再現していません。
+- あります。Ctrl+Qを押すか`--plan-mode`で起動します。調査と確認質問のあと、ファイルを編集せずに計画を書きます。承認後に`/implement`を実行すると新しいセッションで作業が始まります。
+- モデルを取り巻く仕組み全体のことです。piのエージェントループにlittle-coderの拡張機能とスキルファイルを加え、コンテキストを抑え、編集を確認し、壊れたツール呼び出しを修復します。
+- little-coderはオフラインで使えますか?
+- llama.cpp、Ollama、LM Studioを使えば推論は自分のマシンや自分のネットワーク内で行われます。Web調査や更新確認にはインターネット接続が必要です。
+- little-coderにシェルコマンドを実行させても安全ですか?
+- 注意が必要です。権限チェックは安全な一覧にないコマンドを拒否しますが、プロジェクトはサンドボックスではないと明記しています。機密性の高い作業はコンテナ、VM、手動確認モードで行ってください。
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- v1.19.0とv1.20.0を含むリリースノート。
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- 開発者自身による仕組みとAider Polyglot実行の解説。
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- Terminal-Bench 2.0リーダーボード
+- プロジェクトのREADMEが参照する公開ランキング。
+- little-coder 评测:面向小型本地模型的编码智能体框架
+- little-coder评测:适合小型本地模型的编码智能体框架
+- little-coder是基于pi的免费开源编码智能体框架,面向小型本地模型。本文介绍v1.20.0版本、安装方法、开发者公布的基准测试结果,以及它与pi的区别和适用人群。
+- **little-coder是一款免费开源的终端编码代理，构建在[pi](https://pi.dev)之上，专门针对小型本地语言模型进行调优以取得良好效果，而不是首先围绕前沿云端模型设计。** 由Itay Inbar创建，以npm包（`little-coder`）形式发布，默认面向通过llama.cpp本地部署的Qwen3.6-35B-A3B混合专家模型，同时通过pi的多提供商系统支持Ollama、LM Studio以及Anthropic、OpenAI等云端提供商。该项目采用Apache 2.0许可，截至本评测时GitHub星标数已超过
+- 。 最新版本为v1.20.0,上游最后一次更新是在
+- ，分支（fork）数195；仓库创建于2026年4月11日
+- little-coder 自己的基准测试结果如何?
+- 仓库创建于2026年4月11日；截至本评测时GitHub星标数超过
+- **little-coder的GitHub仓库创建于2026年4月11日，此后发布了约79个带标签的版本**，从早期专注单一功能的CLI，逐步演变为具备计划/执行模型分离、研究工具和扩展系统的更结构化代理。以下版本号来自项目自身的GitHub发布记录；对于本评测发布日期之后发布的内容，请直接查看[发布页面](https://github.com/itayinbarr/little-coder/releases)。
+- 根据项目CHANGELOG,新增`/skills`用于列出和固定注入的工具卡片,并修复了无界面运行在上下文压缩时丢失回答的问题。
+- v1.20.0 — 2026年9月:本评测时的最新版本
+- 重新读取项目的`AGENTS.md`或`CLAUDE.md`,支持无界面运行Plan Mode,并可选择为子智能体开启写入权限。上游最后更新:
+- 仍无新版本,该项目将超过本站标记“更新停滞”的三个月界限。
+- 本评测截至发布时在GitHub仓库中统计到79个标签。它并未逐一总结每个版本——如需版本间的逐行变更，请查看仓库中的[官方发布页面](https://github.com/itayinbarr/little-coder/releases)或[CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md)。
+- **Plan Mode** — 按Ctrl+Q切换或用`--plan-mode`启动;little-coder用只读子智能体调研请求,提出1至3个澄清问题,并在对话中写出计划,不编辑任何文件。批准后计划保存到`.pi/approved-plan.md`;`/implement`随后用执行模型开启新会话并开始工作
+- **项目指令** — 自v1.20.0起,会把最近的`AGENTS.md`(或`CLAUDE.md`)作为项目指令加入,上限4,000个字符;`/project-context`显示加载了哪个文件
+- **Shell权限检查** — 命令会与安全前缀列表比对。README称它只是减速带,不是沙箱:需要真正的隔离请使用容器或虚拟机,或设置`LITTLE_CODER_PERMISSION_MODE=manual`逐条确认命令和修改
+- little-coder本身除Node.js外没有GPU或RAM的最低要求——真正的硬件门槛取决于你选择运行的模型。README自身记录的参考配置（量化后的Qwen3.6-35B-A3B，专家权重卸载到系统RAM）面向8GB显存的笔记本GPU；更密集或更大的模型需要更多资源。 开发者的测试笔记本除8GB显存外还配有32GB内存,README标明模型文件约22GB。
+- 本评测未发现little-coder背后存在融资轮次、公司或商业支持方的证据——应将其视为一个独立维护、由社区支持的开源项目，由一位主要作者开发，并获得截至本评测时14名贡献者的贡献
+- little-coder 自己的基准测试结果如何?
+- **开发者称,同一个小模型搭配little-coder的框架,能比简单配置解决更多任务。** 这个框架(harness)是包在模型外面的一层:引导模型修改而非整篇重写文件的写入保护、思考token上限、修复格式错误工具调用的解析器、对空回复或循环回复的监控,以及每轮注入的简短技能卡片。
+- 所有数字均来自项目README,是在一台笔记本(i9-14900HX,RTX 5070 Laptop 8GB)上用旧版本而非v1.20.0跑出的结果。开发者的论文显示,使用同一个9B模型的原版Aider在Aider Polyglot上为19.11%。PromptQuorum未复现这些测试。
+- 有。按Ctrl+Q或用`--plan-mode`启动。little-coder先调研并提问,写出计划但不改文件;你批准后,`/implement`在新会话中开始执行。
+- little-coder 的 harness 是什么?
+- harness指模型之外的整套机制:pi的智能体循环,加上little-coder的扩展和技能文件,用来控制上下文、检查修改并修复格式错误的工具调用。
+- 使用llama.cpp、Ollama或LM Studio时,模型推理在你自己的电脑或自有网络内完成。网页调研和更新检查仍需联网。
+- 让 little-coder 执行 Shell 命令安全吗?
+- 需要谨慎。权限检查会拦截安全列表之外的命令,但项目明确说明它不是沙箱。处理敏感内容时请使用容器、虚拟机或手动确认模式。
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- 开发者本人关于该框架和Aider Polyglot测试的文章。
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- Análisis de little-coder: un arnés de agente de código para modelos locales pequeños
+- little-coder: análisis del arnés para LLM pequeños
+- little-coder es un arnés de agente de código gratuito y abierto sobre pi para modelos locales pequeños: versión 1.20.0, instalación, benchmarks y pi.
+- **little-coder es un agente de codificación gratuito, de código abierto y basado en terminal, construido sobre [pi](https://pi.dev) y específicamente ajustado para obtener buenos resultados con modelos de lenguaje locales pequeños, en lugar de estar diseñado primero en torno a un modelo frontera en 
+-  estrellas en GitHub al momento de esta reseña. La versión más reciente es la v1.20.0 y la última actualización del proyecto fue el 
+-  estrellas en GitHub y 195 forks al momento de esta reseña; el repositorio se creó el 11 de abril de 2026
+- Última versión: v1.20.0; última actualización del proyecto el 
+- ¿Qué muestran los benchmarks de little-coder?
+- Repositorio creado el 11 de abril de 2026; más de 
+-  estrellas en GitHub y 195 forks al momento de esta reseña
+-  estrellas en GitHub, 195 forks, 14 colaboradores y 9 issues abiertos al momento de esta reseña
+- **El repositorio de GitHub de little-coder se creó el 11 de abril de 2026 y desde entonces ha publicado aproximadamente 79 versiones etiquetadas**, pasando de una CLI temprana de propósito único a un agente más estructurado con separación entre modelo de planificación y de acción, herramientas de in
+- v1.19.0 — 29 de agosto de 2026
+- Según el CHANGELOG del proyecto, añadió `/skills` para listar y fijar las fichas de herramientas inyectadas y corrigió las ejecuciones headless que perdían su respuesta durante la compactación.
+- v1.20.0 — septiembre de 2026: última versión a la fecha de este análisis
+- Vuelve a leer el `AGENTS.md` o `CLAUDE.md` de tu proyecto, ejecuta Plan Mode en modo headless y permite opcionalmente que los subagentes escriban. Última actualización del proyecto: 
+- . Si no aparece nada más reciente antes del 
+- , el proyecto superará el límite de tres meses con el que este sitio marca los proyectos inactivos.
+- Esta reseña contó 79 etiquetas en el repositorio de GitHub al momento de la publicación. No resume cada lanzamiento individualmente — revisa la [página oficial de versiones](https://github.com/itayinbarr/little-coder/releases) o el [CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/
+- **Plan Mode** — actívalo con Ctrl+Q o inicia con `--plan-mode`; little-coder investiga la petición con subagentes de solo lectura, hace de 1 a 3 preguntas y escribe un plan en el chat sin editar archivos. Al aprobarlo, el plan se guarda en `.pi/approved-plan.md`; `/implement` abre entonces una sesió
+- **Instrucciones del proyecto** — desde la v1.20.0 se añade el `AGENTS.md` (o `CLAUDE.md`) más cercano como instrucciones del proyecto, con un máximo de 4.000 caracteres; `/project-context` muestra qué archivo se cargó
+- **Control de permisos del shell** — cada comando se compara con una lista de prefijos seguros. El README lo describe como un reductor de velocidad, no un sandbox: usa un contenedor o una VM para una barrera real, o `LITTLE_CODER_PERMISSION_MODE=manual` para confirmar cada comando y edición
+- little-coder en sí no tiene un mínimo de GPU o RAM más allá de ejecutar Node.js — el piso real de hardware lo marca el modelo que elijas ejecutar. La propia configuración de referencia del README (Qwen3.6-35B-A3B, cuantizado, con los pesos de expertos descargados a la RAM del sistema) apunta a una G
+- Esta reseña no encontró evidencia de una ronda de financiación, una empresa o un patrocinador comercial detrás de little-coder — trátalo como un proyecto de código abierto mantenido de forma independiente y respaldado por la comunidad, desarrollado por un autor principal con contribuciones de 14 col
+- ¿Qué muestran los benchmarks de little-coder?
+- **Según el desarrollador, un mismo modelo pequeño resuelve más tareas con el arnés de little-coder que con una configuración simple.** El arnés es la capa que rodea al modelo: una protección de escritura que lo lleva a editar en lugar de reescribir archivos, un tope de tokens de razonamiento, un ana
+- Resultado según el desarrollador
+- Resultado según el desarrollador
+- Resultado según el desarrollador
+- Resultado según el desarrollador
+- Resultado según el desarrollador
+- Resultado según el desarrollador
+- Todas las cifras proceden del README del proyecto y corresponden a versiones anteriores, no a la v1.20.0, en un solo portátil (i9-14900HX, RTX 5070 Laptop de 8 GB). En el artículo del desarrollador, Aider sin arnés con el mismo modelo 9B logró un 19.11 % en Aider Polyglot. PromptQuorum no ha reprodu
+- Sí. Pulsa Ctrl+Q o inicia con `--plan-mode`. little-coder investiga la petición, hace preguntas y escribe un plan sin editar archivos; cuando lo apruebas, `/implement` empieza el trabajo en una sesión nueva.
+- ¿Qué es el arnés de little-coder?
+- Es todo lo que rodea al modelo: el bucle de agente de pi más las extensiones y fichas de little-coder, que limitan el contexto, revisan las ediciones y reparan llamadas a herramientas mal formadas.
+- ¿Funciona little-coder sin conexión?
+- Con llama.cpp, Ollama o LM Studio, la inferencia se queda en tu equipo o en tu propia red. La investigación web y las comprobaciones de actualización siguen necesitando internet.
+- ¿Es seguro dejar que little-coder ejecute comandos de shell?
+- Con cuidado. Su control bloquea comandos fuera de una lista segura, pero el proyecto aclara que no es un sandbox. Para trabajo sensible, usa un contenedor, una VM o el modo de confirmación manual.
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- CHANGELOG de little-coder
+- Notas de versión, incluidas v1.19.0 y v1.20.0.
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- Texto del propio desarrollador sobre el andamiaje y las pruebas Aider Polyglot.
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- Clasificación Terminal-Bench 2.0
+- Clasificación pública a la que remite el README del proyecto.
+- Análise do little-coder: um harness de agente de código para modelos locais pequenos
+- little-coder: análise do harness para LLMs pequenos
+- little-coder é um harness de agente de código gratuito e aberto sobre o pi para modelos locais pequenos: versão 1.20.0, instalação, benchmarks e pi.
+- **O little-coder é um agente de código gratuito, de código aberto e baseado em terminal, construído sobre o [pi](https://pi.dev) e especificamente ajustado para obter bons resultados com pequenos modelos de linguagem locais, em vez de ser projetado primeiro em torno de um modelo de nuvem de fronteir
+-  estrelas no GitHub no momento desta análise. A versão mais recente é a v1.20.0 e a última atualização do projeto foi em 
+-  estrelas e 195 forks no GitHub no momento desta análise; o repositório foi criado em 11 de abril de 2026
+- Versão mais recente: v1.20.0; última atualização do projeto em 
+- O que mostram os benchmarks do little-coder?
+- Repositório criado em 11 de abril de 2026; mais de 
+-  estrelas e 195 forks no GitHub no momento desta análise
+-  estrelas, 195 forks, 14 colaboradores e 9 issues abertas no GitHub no momento desta análise
+- **O repositório GitHub do little-coder foi criado em 11 de abril de 2026 e desde então lançou cerca de 79 versões marcadas**, passando de uma CLI inicial de propósito único para um agente mais estruturado, com separação entre modelo de planejamento e ação, ferramentas de pesquisa e um sistema de ext
+- v1.19.0 — 29 de agosto de 2026
+- Segundo o CHANGELOG do projeto, adicionou `/skills` para listar e fixar os cartões de ferramentas injetados e corrigiu execuções headless que perdiam a resposta durante a compactação.
+- v1.20.0 — setembro de 2026: versão mais recente na data desta análise
+- Volta a ler o `AGENTS.md` ou `CLAUDE.md` do seu projeto, executa o Plan Mode em modo headless e permite opcionalmente que subagentes escrevam. Última atualização do projeto: 
+- . Se não surgir nada mais novo até 
+- , o projeto ultrapassará o limite de três meses que este site usa para sinalizar projetos parados.
+- Esta análise contou 79 tags no repositório GitHub no momento da publicação. Ela não resume cada lançamento individualmente — consulte a [página oficial de lançamentos](https://github.com/itayinbarr/little-coder/releases) ou o [CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/CHANGE
+- **Plan Mode** — alterne com Ctrl+Q ou inicie com `--plan-mode`; o little-coder pesquisa o pedido com subagentes somente leitura, faz de 1 a 3 perguntas e escreve um plano no chat sem editar arquivos. Ao aprovar, o plano é salvo em `.pi/approved-plan.md`; `/implement` então abre uma nova sessão com o
+- **Instruções do projeto** — desde a v1.20.0, o `AGENTS.md` (ou `CLAUDE.md`) mais próximo é adicionado como instruções do projeto, limitado a 4.000 caracteres; `/project-context` mostra qual arquivo foi carregado
+- **Controle de permissões do shell** — cada comando é comparado com uma lista de prefixos seguros. O README o descreve como uma lombada, não um sandbox: use um contêiner ou uma VM para um limite real, ou `LITTLE_CODER_PERMISSION_MODE=manual` para confirmar cada comando e edição
+- O little-coder em si não tem mínimo de GPU ou RAM além de rodar Node.js — o piso real de hardware é definido pelo modelo que você escolher rodar com ele. A própria configuração de referência do README (Qwen3.6-35B-A3B, quantizado, com os pesos dos especialistas transferidos para a RAM do sistema) mi
+- Esta análise não encontrou evidências de rodada de financiamento, empresa ou patrocinador comercial por trás do little-coder — trate-o como um projeto de código aberto mantido de forma independente e apoiado pela comunidade, construído por um autor principal com contribuições de 14 colaboradores no 
+- O que mostram os benchmarks do little-coder?
+- **Segundo o desenvolvedor, o mesmo modelo pequeno resolve mais tarefas com o harness do little-coder do que em uma configuração simples.** O harness é a camada em torno do modelo: uma proteção de escrita que o leva a editar em vez de reescrever arquivos, um teto de tokens de raciocínio, um analisado
+- Resultado informado pelo dev
+- Resultado informado pelo dev
+- Resultado informado pelo dev
+- Resultado informado pelo dev
+- Resultado informado pelo dev
+- Resultado informado pelo dev
+- Todos os números vêm do README do projeto e são de versões antigas, não da v1.20.0, em um único notebook (i9-14900HX, RTX 5070 Laptop de 8 GB). No artigo do desenvolvedor, o Aider sem harness com o mesmo modelo 9B marcou 19.11% no Aider Polyglot. A PromptQuorum não reproduziu esses testes.
+- Sim. Pressione Ctrl+Q ou inicie com `--plan-mode`. O little-coder pesquisa o pedido, faz perguntas e escreve um plano sem editar arquivos; depois da sua aprovação, `/implement` começa o trabalho em uma nova sessão.
+- O que é o harness do little-coder?
+- É tudo o que envolve o modelo: o loop de agente do pi mais as extensões e os cartões do little-coder, que limitam o contexto, conferem as edições e corrigem chamadas de ferramentas malformadas.
+- O little-coder funciona offline?
+- Com llama.cpp, Ollama ou LM Studio, a inferência fica no seu computador ou na sua própria rede. A pesquisa na web e a verificação de atualizações ainda precisam de internet.
+- É seguro deixar o little-coder executar comandos de shell?
+- Com cuidado. O controle bloqueia comandos fora de uma lista segura, mas o projeto afirma que não é um sandbox. Para trabalho sensível, use um contêiner, uma VM ou o modo de confirmação manual.
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- CHANGELOG do little-coder
+- Notas de versão, incluindo v1.19.0 e v1.20.0.
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- Texto do próprio desenvolvedor sobre a estrutura e os testes Aider Polyglot.
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- Ranking Terminal-Bench 2.0
+- Ranking público citado pelo README do projeto.
+- مراجعة little-coder: إطار وكيل برمجي للنماذج المحلية الصغيرة
+- مراجعة little-coder: وكيل برمجي للنماذج المحلية الصغيرة
+- little-coder إطار وكيل برمجي مجاني ومفتوح المصدر مبني على pi للنماذج المحلية الصغيرة: الإصدار 1.20.0 والتثبيت ونتائج الاختبارات والفرق عن pi.
+- **little-coder وكيل برمجي مجاني ومفتوح المصدر يعمل عبر الطرفية، مبني على [pi](https://pi.dev) ومُهيّأ خصيصًا للحصول على نتائج قوية من نماذج لغوية محلية صغيرة، بدلًا من أن يُصمم أولًا حول نموذج سحابي متقدم.** ابتكره Itay Inbar، ويُوزَّع كحزمة npm باسم `little-coder`، ويستخدم افتراضيًا نموذج خليط خبرا
+-  نجمة على GitHub حتى وقت كتابة هذه المراجعة. أحدث إصدار هو v1.20.0، وكان آخر تحديث للمشروع في 
+-  نجمة و195 عملية تفريع (fork) على GitHub حتى وقت هذه المراجعة؛ أُنشئ المستودع في 11 أبريل 2026
+- أحدث إصدار: v1.20.0؛ آخر تحديث للمشروع في 
+- ماذا تُظهر اختبارات little-coder المعيارية؟
+- أُنشئ المستودع في 11 أبريل 2026؛ وحصل على أكثر من 
+-  نجمة و195 عملية تفريع على GitHub حتى وقت هذه المراجعة
+-  نجمة، و195 عملية تفريع، و14 مساهمًا، و9 مشكلة مفتوحة على GitHub حتى وقت هذه المراجعة
+- **أُنشئ مستودع little-coder على GitHub في 11 أبريل 2026، وأصدر منذ ذلك الحين نحو 79 إصدارًا موسومًا**، منتقلًا من أداة سطر أوامر بسيطة ذات غرض واحد إلى وكيل أكثر تنظيمًا يفصل بين نموذج التخطيط ونموذج التنفيذ، مع أدوات بحث ونظام إضافات. أرقام الإصدارات أدناه مأخوذة من إصدارات المشروع الخاصة على GitHu
+- وفق سجل التغييرات CHANGELOG للمشروع، أضيف الأمر `/skills` لعرض بطاقات الأدوات المُدرجة وتثبيتها، وأُصلحت مشكلة فقدان الإجابة أثناء ضغط السياق في التشغيل دون واجهة.
+- v1.20.0 — سبتمبر 2026: أحدث إصدار وقت هذه المراجعة
+- يقرأ من جديد ملف `AGENTS.md` أو `CLAUDE.md` الخاص بمشروعك، ويشغّل Plan Mode دون واجهة، ويتيح اختياريًا صلاحية الكتابة للوكلاء الفرعيين. آخر تحديث للمشروع: 
+- . إذا لم يصدر أي تحديث أحدث حتى 
+- ، فسيتجاوز المشروع حد الأشهر الثلاثة الذي يعلّم به هذا الموقع المشاريع المتوقفة.
+- أحصت هذه المراجعة 79 وسمًا (tags) في مستودع GitHub وقت النشر. وهي لا تلخّص كل إصدار على حدة — راجع [صفحة الإصدارات الرسمية](https://github.com/itayinbarr/little-coder/releases) أو ملف [CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md) في المستودع للاطلاع على التغييرات 
+- **Plan Mode** — بدّله بـ Ctrl+Q أو ابدأ بـ `--plan-mode`؛ يبحث little-coder في الطلب بوكلاء فرعيين للقراءة فقط، ويطرح من سؤال إلى ثلاثة، ثم يكتب خطة في المحادثة دون تعديل أي ملف. عند الموافقة تُحفظ الخطة في `.pi/approved-plan.md`؛ ثم يفتح `/implement` جلسة جديدة بنموذج التنفيذ ويبدأ العمل
+- **تعليمات المشروع** — منذ v1.20.0 يُضاف أقرب ملف `AGENTS.md` (أو `CLAUDE.md`) بوصفه تعليمات للمشروع بحد أقصى 4,000 حرف؛ ويعرض `/project-context` الملف المحمَّل
+- **بوابة صلاحيات الطرفية** — تُقارن الأوامر بقائمة بادئات آمنة. يصفها ملف README بأنها مطبّ لإبطاء الخطأ وليست sandbox: استخدم حاوية أو جهازًا افتراضيًا لعزل حقيقي، أو اضبط `LITTLE_CODER_PERMISSION_MODE=manual` لتأكيد كل أمر وتعديل
+- لا يفرض little-coder نفسه أي حد أدنى لبطاقة الرسومات أو الذاكرة سوى تشغيل Node.js — أما الحد الأدنى الفعلي للجهاز فيحدده النموذج الذي تختار تشغيله معه. الإعداد المرجعي الموثّق في README (نموذج Qwen3.6-35B-A3B مُكمَّم، مع نقل أوزان الخبراء إلى ذاكرة النظام) يستهدف بطاقة رسومات حاسوب محمول بسعة 8 جيجا
+- لم تجد هذه المراجعة أي دليل على جولة تمويل أو شركة أو جهة راعية تجارية خلف little-coder — تعامل معه بوصفه مشروعًا مفتوح المصدر مُصانًا باستقلالية وبدعم من المجتمع، طوّره مؤلف رئيسي واحد بمساهمات من 14 مساهمًا حتى وقت هذه المراجعة
+- ماذا تُظهر اختبارات little-coder المعيارية؟
+- **يقول المطوّر إن النموذج الصغير نفسه يحل مهام أكثر مع إطار little-coder مقارنةً بإعداد بسيط.** الإطار (harness) هو الطبقة المحيطة بالنموذج: حماية للكتابة تدفعه إلى التعديل بدل إعادة كتابة الملفات، وحد أعلى لرموز التفكير، ومحلّل يصلح استدعاءات الأدوات المشوّهة، ومراقب للردود الفارغة أو المتكررة، وبط
+- جميع الأرقام من ملف README للمشروع، وأُجريت بإصدارات أقدم لا بالإصدار v1.20.0 على حاسوب محمول واحد (i9-14900HX و RTX 5070 Laptop بسعة 8 GB). وفي ورقة المطوّر حقق Aider وحده بالنموذج 9B نفسه 19.11% في Aider Polyglot. لم تُعد PromptQuorum إجراء هذه الاختبارات.
+- نعم. اضغط Ctrl+Q أو ابدأ بـ `--plan-mode`. يبحث little-coder في الطلب ويطرح أسئلة ويكتب خطة دون تعديل الملفات؛ وبعد موافقتك يبدأ `/implement` العمل في جلسة جديدة.
+- ما المقصود بإطار (harness) little-coder؟
+- هو كل ما يحيط بالنموذج: حلقة الوكيل في pi مع إضافات little-coder وملفات المهارات، وهي تحد من السياق وتراجع التعديلات وتصلح استدعاءات الأدوات المشوّهة.
+- هل يعمل little-coder دون اتصال؟
+- مع llama.cpp أو Ollama أو LM Studio يبقى الاستدلال على جهازك أو داخل شبكتك. أما البحث على الويب وفحص التحديثات فيحتاجان إلى الإنترنت.
+- هل من الآمن السماح لـ little-coder بتنفيذ أوامر الطرفية؟
+- بحذر. تمنع بوابة الصلاحيات الأوامر خارج القائمة الآمنة، لكن المشروع يوضح أنها ليست sandbox. للأعمال الحساسة استخدم حاوية أو جهازًا افتراضيًا أو وضع التأكيد اليدوي.
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- ملاحظات الإصدارات، ومنها v1.19.0 و v1.20.0.
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- مقال المطوّر نفسه عن البنية واختبارات Aider Polyglot.
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- قائمة متصدري Terminal-Bench 2.0
+- القائمة العامة التي يشير إليها ملف README للمشروع.
+- little-coder 리뷰: 소형 로컬 모델용 코딩 에이전트 하네스
+- little-coder 리뷰: 소형 로컬 LLM 코딩 에이전트
+- little-coder는 pi 기반의 무료 오픈소스 코딩 에이전트 하네스로 소형 로컬 모델에 맞춰졌습니다. v1.20.0, 설치 방법, 개발자 공개 벤치마크, pi와의 차이를 다룹니다.
+- **little-coder는 [pi](https://pi.dev) 위에 구축된 무료 오픈소스 터미널 기반 코딩 에이전트로, 최상위 클라우드 모델을 우선 고려해 설계되는 대신 작은 로컬 언어 모델에서 강력한 결과를 얻도록 특별히 조정되었습니다.** Itay Inbar가 만들었으며 npm 패키지(`little-coder`)로 배포되고, 기본적으로 llama.cpp를 통해 로컬에서 서빙되는 Qwen3.6-35B-A3B 전문가 혼합 모델을 사용하며, pi의 다중 제공업체 시스템을 통해 Ollama, LM Studio, Anthropic과 
+- 개를 넘습니다. 최신 버전은 v1.20.0이며 업스트림의 마지막 업데이트는 
+- 개 이상, 포크 195개; 저장소는 2026년 4월 11일에 생성됨
+- 최신 버전: v1.20.0, 업스트림 마지막 업데이트: 
+- little-coder 자체 벤치마크는 무엇을 보여 줍니까?
+- 저장소는 2026년 4월 11일 생성; 이 리뷰 작성 시점 기준 GitHub 스타 
+- 규모: 이 리뷰 작성 시점 기준 GitHub 스타 
+- 개 이상, 포크 195개, 기여자 14명, 열린 이슈 9개
+- **little-coder의 GitHub 저장소는 2026년 4월 11일에 생성되었으며, 그 이후 약 79개의 태그 릴리스를 출시**하면서 초기의 단일 목적 CLI에서 계획/실행 모델 분리, 리서치 도구, 확장 시스템을 갖춘 더 구조화된 에이전트로 발전했습니다. 아래 버전 번호는 프로젝트 자체 GitHub 릴리스에서 가져온 것이며, 이 리뷰의 발행일 이후에 출시된 내용은 [릴리스 페이지](https://github.com/itayinbarr/little-coder/releases)를 직접 확인하세요.
+- 프로젝트 CHANGELOG에 따르면 주입되는 도구 카드를 확인하고 고정하는 `/skills`가 추가되었고, 헤드리스 실행이 컨텍스트 압축 중에 답변을 잃던 문제가 수정되었습니다.
+- v1.20.0 — 2026년 9월: 이 리뷰 시점의 최신 버전
+- 프로젝트의 `AGENTS.md` 또는 `CLAUDE.md`를 다시 읽고, Plan Mode를 헤드리스로 실행할 수 있으며, 하위 에이전트에 쓰기 권한을 선택적으로 줄 수 있습니다. 업스트림 마지막 업데이트: 
+- 까지 새 업데이트가 없으면 이 사이트가 정체 프로젝트로 표시하는 3개월 기준을 넘게 됩니다.
+- 이 리뷰는 발행 시점 기준 GitHub 저장소에서 79개의 태그를 확인했습니다. 모든 릴리스를 개별적으로 요약하지는 않으므로, 버전 간의 구체적인 변경 사항은 [공식 릴리스 페이지](https://github.com/itayinbarr/little-coder/releases)나 저장소의 [CHANGELOG.md](https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md)를 확인하세요.
+- **Plan Mode** — Ctrl+Q로 전환하거나 `--plan-mode`로 시작합니다. 읽기 전용 하위 에이전트로 요청을 조사하고 1~3개의 확인 질문을 한 뒤, 파일을 수정하지 않고 대화창에 계획을 작성합니다. 승인하면 계획이 `.pi/approved-plan.md`에 저장되고, `/implement`가 실행 모델로 새 세션을 열어 작업을 시작합니다
+- **프로젝트 지침** — v1.20.0부터 가장 가까운 `AGENTS.md`(없으면 `CLAUDE.md`)를 최대 4,000자까지 프로젝트 지침으로 추가합니다. 어떤 파일이 로드되었는지는 `/project-context`로 확인합니다
+- **셸 권한 게이트** — 명령은 안전한 접두사 목록과 대조됩니다. README는 이를 과속 방지턱일 뿐 샌드박스가 아니라고 설명합니다. 확실한 격리가 필요하면 컨테이너나 VM을 쓰거나 `LITTLE_CODER_PERMISSION_MODE=manual`로 모든 명령과 수정을 확인하시기 바랍니다
+- little-coder 자체는 Node.js 실행 외에 GPU나 RAM 최소 사양이 없습니다 — 실제 하드웨어 최소 요건은 어떤 모델을 실행하느냐에 따라 달라집니다. README 자체의 참조 설정(양자화된 Qwen3.6-35B-A3B, 전문가 가중치를 시스템 RAM으로 오프로드)은 8GB VRAM 노트북 GPU를 대상으로 하며, 더 밀도가 높거나 큰 모델은 더 많은 자원이 필요합니다. 개발자의 벤치마크 노트북에는 8 GB VRAM 외에 32 GB RAM이 있었으며, README는 모델 파일 크기를 약 22 GB로 안내합니다.
+- 이 리뷰는 little-coder 뒤에 투자 라운드, 회사, 또는 상업적 후원자가 있다는 증거를 찾지 못했습니다 — 이 리뷰 작성 시점 기준 한 명의 주요 저자가 14명의 기여자와 함께 만든, 독립적으로 유지 관리되는 커뮤니티 지원 오픈소스 프로젝트로 취급하세요
+- little-coder 자체 벤치마크는 무엇을 보여 줍니까?
+- **개발자에 따르면 같은 소형 모델이라도 little-coder의 하네스를 쓰면 단순한 구성보다 더 많은 과제를 해결합니다.** 하네스는 모델을 감싸는 계층으로, 파일 전체를 다시 쓰지 않고 수정하도록 유도하는 쓰기 보호, 사고 토큰 상한, 잘못된 도구 호출을 고치는 파서, 빈 응답이나 반복을 감시하는 기능, 턴마다 넣는 짧은 스킬 카드로 이루어집니다.
+- 모든 수치는 프로젝트 README에서 가져왔으며, v1.20.0이 아닌 이전 버전을 노트북 한 대(i9-14900HX, RTX 5070 Laptop 8 GB)에서 실행한 결과입니다. 개발자의 논문에서는 같은 9B 모델을 쓴 기본 Aider가 Aider Polyglot에서 19.11%를 기록했습니다. PromptQuorum은 이 실행을 재현하지 않았습니다.
+- 있습니다. Ctrl+Q를 누르거나 `--plan-mode`로 시작합니다. 요청을 조사하고 질문한 뒤 파일을 수정하지 않고 계획을 작성하며, 승인 후 `/implement`가 새 세션에서 작업을 시작합니다.
+- little-coder의 하네스란 무엇입니까?
+- 모델을 둘러싼 전체 장치를 말합니다. pi의 에이전트 루프에 little-coder의 확장과 스킬 파일을 더해 컨텍스트를 제한하고, 수정을 점검하며, 잘못된 도구 호출을 고칩니다.
+- little-coder는 오프라인에서 실행할 수 있습니까?
+- llama.cpp, Ollama, LM Studio를 쓰면 모델 추론은 본인의 컴퓨터나 자체 네트워크 안에서 이루어집니다. 웹 조사와 업데이트 확인에는 여전히 인터넷이 필요합니다.
+- little-coder에 셸 명령 실행을 맡겨도 안전합니까?
+- 주의가 필요합니다. 권한 게이트는 안전 목록 밖의 명령을 막지만, 프로젝트는 샌드박스가 아니라고 명시합니다. 민감한 작업은 컨테이너, VM 또는 수동 확인 모드에서 하시기 바랍니다.
+- https://github.com/itayinbarr/little-coder/blob/main/CHANGELOG.md
+- v1.19.0과 v1.20.0을 포함한 릴리스 노트.
+- https://itayinbarr.substack.com/p/honey-i-shrunk-the-coding-agent
+- Honey, I Shrunk the Coding Agent
+- 구조와 Aider Polyglot 실행에 대한 개발자 본인의 글.
+- https://www.tbench.ai/leaderboard/terminal-bench/2.0
+- 프로젝트 README가 참조하는 공개 순위표.
