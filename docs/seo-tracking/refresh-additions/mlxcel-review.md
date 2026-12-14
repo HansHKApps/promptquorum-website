@@ -1,0 +1,540 @@
+
+## 2026-12-14 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- mlxcel Review: Rust MLX Server for Apple Silicon & CUDA
+- mlxcel is Lablup\'s free Rust MLX runtime for Apple Silicon, NVIDIA CUDA and AMD ROCm. Install options, WebUI, version 0.9.0, license and limits.
+- **mlxcel is a free, open-source (Apache 2.0) Rust-native inference CLI and server from [Lablup](https://lablup.com) that runs MLX SafeTensors checkpoints without a Python interpreter in the request path.** Apple Silicon is the primary target, NVIDIA CUDA on Linux the secondary one, and the README al
+- mlxcel is a free MLX inference runtime with no paid tier. On an Apple Silicon Mac it installs with `brew install lablup/tap/mlxcel`; Linux users download a release archive or container image, and Windows users build from source.
+- Command line, API server and, since version 0.8, a bundled browser WebUI
+- OpenAI-, Anthropic- and Vertex-compatible routes plus a documented `llama-server` surface
+- Loads MLX SafeTensors checkpoints directly, with no conversion step
+- Built by the company behind the [Backend.AI](https://backend.ai) infrastructure platform
+- mlxcel is a Rust inference CLI and server that runs language, vision, embedding, image and audio models in MLX format on your own hardware.
+- You point it at a model name, it downloads the files and serves them to a terminal chat, a browser page or any client that already speaks the OpenAI or Anthropic API.
+- Free and Apache 2.0 licensed; source code at [github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)
+- Ready-made builds: Apple Silicon (macOS 14 or later) via Homebrew, Linux CUDA 13 archives and a Linux x86_64 ROCm archive
+- Windows is source build only: AMD ROCm is listed as supported, NVIDIA CUDA as experimental
+- The `--webui` flag adds a model library and local chat in the browser
+- Latest stable release v0.9.0 (${formatDisplayDate('2026-11-30', 'en')}); repository last updated ${formatDisplayDate('2026-12-14', 'en')}
+- ${st.en('mlxcel')} GitHub stars
+- **mlxcel is both a command-line tool and a server for running AI models locally through native MLX C++ bindings.** Its [README](https://github.com/lablup/mlxcel) lists LLM, vision-language, embedding, reranking, image and music generation, and audio inference.
+- Product type: a Rust CLI (`mlxcel`) and server (`mlxcel-server`) shipped as compiled binaries, with an optional browser WebUI rather than a native desktop app
+- Maintenance: latest stable release v0.9.0 on ${formatDisplayDate('2026-11-30', 'en')}, newer pre-release build v0.10.0-beta.2 on ${formatDisplayDate('2026-12-13', 'en')}, last upstream update ${formatDisplayDate('2026-12-14', 'en')}
+- **The project releases often: four version lines from 0.7 to 0.10 are dated between September and December 2026.** Dates come from the [GitHub releases page](https://github.com/lablup/mlxcel/releases).
+- v0.7.0 (${formatDisplayDate('2026-09-09', 'en')})
+- DeepSeek-V4 architecture support, wider llama-server route compatibility and half-precision fixes.
+- v0.8.0 (${formatDisplayDate('2026-11-01', 'en')})
+- Bundled WebUI, image generation, batched decode across most model families, and native Windows builds.
+- v0.9.0 (${formatDisplayDate('2026-11-30', 'en')}), the current stable release
+- Container images and a Helm chart, a redesigned WebUI, typed decision models and server-side MCP tools.
+- v0.10.0-beta.2 (${formatDisplayDate('2026-12-13', 'en')})
+- Beta build adding GLM-5 Next image and video input, a disk-backed prompt cache and history compaction.
+- Feature attributions come from the project\'s [CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md) and release notes.
+- **Continuous batching and caching** — continuous batching and prompt-prefix caching are on by default, per the README
+- **Distributed inference** — tensor and pipeline parallelism for supported model families and backends
+- **Images and music** — `generate-image` and `generate-music` commands with matching server routes
+- **Bundled WebUI** — `--webui` serves a model library, streaming chat and runtime activity from the binary
+- AMD ROCm is validated on specific GPUs only, and some kernels fall back to slower MLX graphs. Read the [installation guide](https://github.com/lablup/mlxcel/blob/main/docs/installation.md) for the current limits before relying on it.
+- **The quickest route is Homebrew on an Apple Silicon Mac; other platforms use release archives, a container image or a source build.** There is no graphical installer.
+- Prebuilt release archives (macOS, Linux)
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew (Apple Silicon, macOS 14+)
+- `brew install lablup/tap/mlxcel`
+- `cargo build --release --features rocm`
+- The Homebrew tap does not ship Linux builds. Linux CUDA archives need CUDA 13; the ROCm archive needs a ROCm 10 installation. A CUDA container image (`ghcr.io/lablup/mlxcel`) also exists, and the NVIDIA libraries inside it are under NVIDIA\'s licenses, not Apache 2.0.
+- The real cost is hardware (an Apple Silicon Mac or a supported NVIDIA or AMD GPU) and disk space for models
+- Apple Silicon; CUDA, ROCm also
+- Need a ready-made Windows download: on Windows, mlxcel is a source build
+- Prefer a native desktop chat app over a browser page served by your own process — see [Jan](/power-local-llm/jan-review) or [GPT4All](/power-local-llm/gpt4all-review)
+- Mistake 1: Expecting Homebrew to cover Linux or Intel Macs
+- The formula installs only on Apple Silicon with macOS 14 (Sonoma) or later. On Linux, download a release archive or use the container image.
+- The README reports median text decode of 99% to 100% of mlx-lm 0.31.3 on v0.7.0 (M5 Max and M1 Ultra). These are the project\'s own measurements, and individual checkpoints vary, so measure your own model.
+- Does mlxcel run on Linux and Windows?
+- Yes. Linux has CUDA and x86_64 ROCm release archives. Windows has no release archive: you build from source, with AMD ROCm listed as supported and NVIDIA CUDA as experimental. A build without a GPU feature runs on the CPU but is not a validated target.
+- On a Mac run `brew tap lablup/tap` and then `brew install lablup/tap/mlxcel`. After that, `mlxcel run Qwen3.5-0.8B-4bit` downloads a small model and opens a chat.
+- Does mlxcel have a web interface?
+- Yes. Start `mlxcel-server --webui` and open `/webui/` on the server address with the session key it prints. [Backend.AI Go](https://go.backend.ai) is a separate optional desktop companion.
+- Is mlxcel still maintained?
+- The repository was last updated on ${formatDisplayDate('2026-12-14', 'en')}. The stable release is v0.9.0 and a 0.10.0 beta is already tagged.
+- Which model types besides chat does mlxcel handle?
+- Vision-language input, embeddings, reranking, speech transcription, text-to-speech, image generation and editing, and music generation, depending on the checkpoint.
+- https://github.com/lablup/mlxcel/releases
+- Release dates, downloadable archives and release notes.
+- Source code, README and Apache 2.0 license file.
+- mlxcel Test: Rust-MLX-Server für Apple Silicon und CUDA
+- mlxcel ist Lablups kostenlose Rust-Runtime für MLX auf Apple Silicon, NVIDIA CUDA und AMD ROCm: Installation, WebUI, Version 0.9.0, Lizenz, Grenzen.
+- **mlxcel ist eine kostenlose, quelloffene (Apache 2.0) Rust-native Inferenz-CLI samt Server von [Lablup](https://lablup.com), die MLX-SafeTensors-Checkpoints ohne Python-Interpreter im Anfragepfad ausführt.** Apple Silicon ist das primäre Ziel, NVIDIA CUDA unter Linux das sekundäre, und das README n
+- mlxcel ist eine kostenlose MLX-Inferenz-Runtime ohne kostenpflichtige Stufe. Auf einem Mac mit Apple Silicon wird sie mit `brew install lablup/tap/mlxcel` installiert; Linux-Nutzer laden ein Release-Archiv oder ein Container-Image, unter Windows baut man aus dem Quellcode.
+- Kommandozeile, API-Server und seit Version 0.8 eine integrierte Browser-Oberfläche (WebUI)
+- OpenAI-, Anthropic- und Vertex-kompatible Routen sowie eine dokumentierte `llama-server`-Oberfläche
+- Lädt MLX-SafeTensors-Checkpoints direkt, ohne Konvertierungsschritt
+- Entwickelt vom Unternehmen hinter der Infrastrukturplattform [Backend.AI](https://backend.ai)
+- mlxcel ist eine Inferenz-CLI und ein Server in Rust, die Sprach-, Vision-, Embedding-, Bild- und Audiomodelle im MLX-Format auf der eigenen Hardware ausführen.
+- Sie nennen einen Modellnamen, das Programm lädt die Dateien herunter und stellt sie einem Terminal-Chat, einer Browserseite oder jedem Client bereit, der bereits die API von OpenAI oder Anthropic spricht.
+- Kostenlos und unter Apache 2.0 lizenziert; Quellcode auf [github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)
+- Fertige Builds: Apple Silicon (ab macOS 14) über Homebrew, Linux-Archive für CUDA 13 und ein Linux-x86_64-Archiv für ROCm
+- Windows nur als Quellcode-Build: AMD ROCm gilt als unterstützt, NVIDIA CUDA als experimentell
+- Das Flag `--webui` ergänzt eine Modellbibliothek und einen lokalen Chat im Browser
+- Neuestes stabiles Release v0.9.0 (${formatDisplayDate('2026-11-30', 'de')}); Repository zuletzt aktualisiert am ${formatDisplayDate('2026-12-14', 'de')}
+- ${st.de('mlxcel')} GitHub-Sterne
+- **mlxcel ist zugleich Kommandozeilen-Tool und Server, um KI-Modelle lokal über native MLX-C++-Bindings auszuführen.** Das [README](https://github.com/lablup/mlxcel) nennt Inferenz für LLMs, Vision-Language-Modelle, Embeddings, Reranking, Bild- und Musikerzeugung sowie Audio.
+- Produkttyp: eine Rust-CLI (`mlxcel`) und ein Server (`mlxcel-server`), als kompilierte Binärdateien verteilt, mit optionaler Browser-Oberfläche statt einer nativen Desktop-App
+- Pflegestand: neuestes stabiles Release v0.9.0 vom ${formatDisplayDate('2026-11-30', 'de')}, neuerer Vorabstand v0.10.0-beta.2 vom ${formatDisplayDate('2026-12-13', 'de')}, letzte Aktualisierung des Projekts am ${formatDisplayDate('2026-12-14', 'de')}
+- **Das Projekt veröffentlicht in kurzen Abständen: Vier Versionslinien von 0.7 bis 0.10 sind zwischen September und Dezember 2026 datiert.** Die Daten stammen von der [Release-Seite auf GitHub](https://github.com/lablup/mlxcel/releases).
+- v0.7.0 (${formatDisplayDate('2026-09-09', 'de')})
+- Unterstützung der DeepSeek-V4-Architektur, breitere llama-server-Routen-Kompatibilität und Korrekturen bei Half-Precision.
+- v0.8.0 (${formatDisplayDate('2026-11-01', 'de')})
+- Integrierte WebUI, Bilderzeugung, gebündeltes Decoding für die meisten Modellfamilien und native Windows-Builds.
+- v0.9.0 (${formatDisplayDate('2026-11-30', 'de')}), das aktuelle stabile Release
+- Container-Images und ein Helm-Chart, eine neu gestaltete WebUI, typisierte Entscheidungsmodelle und serverseitige MCP-Tools.
+- v0.10.0-beta.2 (${formatDisplayDate('2026-12-13', 'de')})
+- Beta-Stand mit Bild- und Videoeingabe für GLM-5 Next, festplattengestütztem Prompt-Cache und Verlaufsverdichtung.
+- Die Zuordnung der Funktionen stammt aus dem [CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md) und den Release Notes des Projekts.
+- **Continuous Batching und Caching** — Continuous Batching und Prompt-Präfix-Caching sind laut README standardmäßig aktiv
+- **Verteilte Inferenz** — Tensor- und Pipeline-Parallelität für unterstützte Modellfamilien und Backends
+- **Bilder und Musik** — die Befehle `generate-image` und `generate-music` mit passenden Server-Routen
+- **Integrierte WebUI** — `--webui` liefert Modellbibliothek, Streaming-Chat und Laufzeitübersicht direkt aus der Binärdatei
+- AMD ROCm ist nur auf bestimmten GPUs validiert, und einige Kernel weichen auf langsamere MLX-Graphen aus. Prüfen Sie vor dem Einsatz die aktuellen Grenzen in der [Installationsanleitung](https://github.com/lablup/mlxcel/blob/main/docs/installation.md).
+- **Am schnellsten geht es mit Homebrew auf einem Mac mit Apple Silicon; andere Plattformen nutzen Release-Archive, ein Container-Image oder einen Quellcode-Build.** Einen grafischen Installer gibt es nicht.
+- Fertige Release-Archive (macOS, Linux)
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew (Apple Silicon, ab macOS 14)
+- `brew install lablup/tap/mlxcel`
+- Quellcode-Build (AMD ROCm)
+- `cargo build --release --features rocm`
+- Der Homebrew-Tap liefert keine Linux-Builds. Die CUDA-Archive für Linux benötigen CUDA 13, das ROCm-Archiv eine Installation von ROCm 10. Es gibt auch ein CUDA-Container-Image (`ghcr.io/lablup/mlxcel`); die darin enthaltenen NVIDIA-Bibliotheken stehen unter den Lizenzen von NVIDIA, nicht unter Apach
+- Die eigentlichen Kosten sind die Hardware (ein Mac mit Apple Silicon oder eine unterstützte GPU von NVIDIA oder AMD) und Speicherplatz für Modelle
+- Apple Silicon; auch CUDA, ROCm
+- einen fertigen Windows-Download brauchen: Unter Windows ist mlxcel ein Quellcode-Build
+- lieber eine native Desktop-Chat-App als eine Browserseite eines selbst gestarteten Prozesses wollen — siehe [Jan](/de/power-local-llm/jan-review) oder [GPT4All](/de/power-local-llm/gpt4all-review)
+- Fehler 1: Erwarten, dass Homebrew auch Linux oder Intel-Macs abdeckt
+- Die Formel installiert nur auf Apple Silicon mit macOS 14 (Sonoma) oder neuer. Unter Linux laden Sie ein Release-Archiv oder verwenden das Container-Image.
+- Das README nennt für das Text-Decoding auf v0.7.0 im Median 99 % bis 100 % von mlx-lm 0.31.3 (M5 Max und M1 Ultra). Das sind eigene Messungen des Projekts; einzelne Checkpoints weichen ab, messen Sie also Ihr Modell selbst.
+- Läuft mlxcel unter Linux und Windows?
+- Ja. Für Linux gibt es Release-Archive für CUDA und für ROCm auf x86_64. Für Windows gibt es kein Release-Archiv: Sie bauen aus dem Quellcode, wobei AMD ROCm als unterstützt und NVIDIA CUDA als experimentell gilt. Ein Build ohne GPU-Feature läuft auf der CPU, ist aber kein validiertes Ziel.
+- Führen Sie auf dem Mac `brew tap lablup/tap` und danach `brew install lablup/tap/mlxcel` aus. Anschließend lädt `mlxcel run Qwen3.5-0.8B-4bit` ein kleines Modell und öffnet einen Chat.
+- Hat mlxcel eine Weboberfläche?
+- Ja. Starten Sie `mlxcel-server --webui` und öffnen Sie `/webui/` unter der Serveradresse mit dem ausgegebenen Sitzungsschlüssel. [Backend.AI Go](https://go.backend.ai) ist eine separate, optionale Desktop-Ergänzung.
+- Wird mlxcel noch gepflegt?
+- Das Repository wurde zuletzt am ${formatDisplayDate('2026-12-14', 'de')} aktualisiert. Das stabile Release ist v0.9.0, eine Beta zu 0.10.0 ist bereits getaggt.
+- Welche Modelltypen außer Chat verarbeitet mlxcel?
+- Je nach Checkpoint Vision-Language-Eingaben, Embeddings, Reranking, Spracherkennung, Sprachsynthese, Bilderzeugung und -bearbeitung sowie Musikerzeugung.
+- https://github.com/lablup/mlxcel/releases
+- Release-Daten, herunterladbare Archive und Release Notes.
+- Quellcode, README und Lizenzdatei (Apache 2.0).
+- Avis mlxcel : serveur MLX en Rust pour Apple et CUDA
+- mlxcel, le runtime MLX en Rust et gratuit de Lablup pour Apple Silicon, NVIDIA CUDA et AMD ROCm : installation, WebUI, version 0.9.0, licence, limites.
+- **mlxcel est une CLI et un serveur d'inférence natifs Rust, gratuits et open source (Apache 2.0), de [Lablup](https://lablup.com), qui exécutent des checkpoints MLX SafeTensors sans interpréteur Python sur le chemin des requêtes.** Apple Silicon est la cible principale, NVIDIA CUDA sous Linux la cib
+- mlxcel est un runtime d\'inférence MLX gratuit, sans offre payante. Sur un Mac Apple Silicon, il s\'installe avec `brew install lablup/tap/mlxcel` ; sous Linux, vous téléchargez une archive de version ou une image de conteneur, et sous Windows vous compilez depuis les sources.
+- Ligne de commande, serveur API et, depuis la version 0.8, une interface web intégrée (WebUI)
+- Routes compatibles OpenAI, Anthropic et Vertex, plus une surface `llama-server` documentée
+- Charge directement les checkpoints MLX SafeTensors, sans conversion
+- Développé par l\'entreprise à l\'origine de la plateforme d\'infrastructure [Backend.AI](https://backend.ai)
+- mlxcel est une CLI et un serveur d\'inférence en Rust qui exécutent des modèles de langage, de vision, d\'embeddings, d\'images et d\'audio au format MLX sur votre propre matériel.
+- Vous indiquez un nom de modèle : le programme télécharge les fichiers et les sert à un chat en terminal, à une page web ou à tout client qui parle déjà l\'API d\'OpenAI ou d\'Anthropic.
+- Gratuit et sous licence Apache 2.0 ; code source sur [github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)
+- Binaires prêts : Apple Silicon (macOS 14 ou plus) via Homebrew, archives Linux CUDA 13 et une archive Linux x86_64 ROCm
+- Windows uniquement depuis les sources : AMD ROCm est indiqué comme pris en charge, NVIDIA CUDA comme expérimental
+- L\'option `--webui` ajoute une bibliothèque de modèles et un chat local dans le navigateur
+- Dernière version stable v0.9.0 (${formatDisplayDate('2026-11-30', 'fr')}) ; dépôt mis à jour pour la dernière fois le ${formatDisplayDate('2026-12-14', 'fr')}
+- ${st.fr('mlxcel')} étoiles GitHub
+- **mlxcel est à la fois un outil en ligne de commande et un serveur pour exécuter des modèles d\'IA en local via des bindings MLX C++ natifs.** Son [README](https://github.com/lablup/mlxcel) cite l\'inférence LLM, vision-langage, embeddings, reranking, génération d\'images et de musique, et audio.
+- Type de produit : une CLI Rust (`mlxcel`) et un serveur (`mlxcel-server`) distribués sous forme de binaires compilés, avec une interface web facultative plutôt qu\'une application de bureau native
+- Maintenance : dernière version stable v0.9.0 le ${formatDisplayDate('2026-11-30', 'fr')}, préversion plus récente v0.10.0-beta.2 le ${formatDisplayDate('2026-12-13', 'fr')}, dernière mise à jour du projet le ${formatDisplayDate('2026-12-14', 'fr')}
+- **Le projet publie souvent : quatre lignes de versions, de 0.7 à 0.10, sont datées entre septembre et décembre 2026.** Les dates proviennent de la [page des versions sur GitHub](https://github.com/lablup/mlxcel/releases).
+- v0.7.0 (${formatDisplayDate('2026-09-09', 'fr')})
+- Prise en charge de l\'architecture DeepSeek-V4, compatibilité élargie avec les routes llama-server et corrections en demi-précision.
+- v0.8.0 (${formatDisplayDate('2026-11-01', 'fr')})
+- WebUI intégrée, génération d\'images, décodage par lots pour la plupart des familles de modèles et builds Windows natifs.
+- v0.9.0 (${formatDisplayDate('2026-11-30', 'fr')}), la version stable actuelle
+- Images de conteneur et chart Helm, WebUI repensée, modèles de décision typés et outils MCP côté serveur.
+- v0.10.0-beta.2 (${formatDisplayDate('2026-12-13', 'fr')})
+- Version bêta ajoutant l\'entrée image et vidéo pour GLM-5 Next, un cache de prompts sur disque et la compaction d\'historique.
+- L\'attribution des fonctions provient du [CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md) et des notes de version du projet.
+- **Batching continu et cache** — le batching continu et la mise en cache des préfixes de prompt sont activés par défaut, selon le README
+- **Inférence distribuée** — parallélisme de tenseurs et de pipeline pour les familles de modèles et backends pris en charge
+- **Images et musique** — commandes `generate-image` et `generate-music` avec les routes serveur correspondantes
+- **WebUI intégrée** — `--webui` sert depuis le binaire une bibliothèque de modèles, un chat en streaming et l\'activité du runtime
+- AMD ROCm n\'est validé que sur certains GPU, et certains noyaux se replient sur des graphes MLX plus lents. Consultez les limites actuelles dans le [guide d\'installation](https://github.com/lablup/mlxcel/blob/main/docs/installation.md) avant de vous y fier.
+- **La voie la plus rapide est Homebrew sur un Mac Apple Silicon ; les autres plateformes passent par les archives, une image de conteneur ou une compilation.** Il n\'y a pas d\'installateur graphique.
+- Archives précompilées (macOS, Linux)
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew (Apple Silicon, macOS 14+)
+- `brew install lablup/tap/mlxcel`
+- Compilation (Apple Silicon)
+- Compilation (NVIDIA CUDA)
+- `cargo build --release --features rocm`
+- Le tap Homebrew ne fournit pas de binaires Linux. Les archives CUDA pour Linux exigent CUDA 13, l\'archive ROCm une installation de ROCm 10. Une image de conteneur CUDA (`ghcr.io/lablup/mlxcel`) existe aussi ; les bibliothèques NVIDIA qu\'elle contient relèvent des licences de NVIDIA et non d\'Apach
+- Le vrai coût est le matériel (un Mac Apple Silicon ou un GPU NVIDIA ou AMD pris en charge) et l\'espace disque pour les modèles
+- Apple Silicon ; aussi CUDA, ROCm
+- Avez besoin d\'un téléchargement Windows prêt à l\'emploi : sous Windows, mlxcel se compile depuis les sources
+- Préférez une application de chat native à une page web servie par votre propre processus — voyez [Jan](/fr/power-local-llm/jan-review) ou [GPT4All](/fr/power-local-llm/gpt4all-review)
+- Erreur 1 : croire que Homebrew couvre Linux ou les Mac Intel
+- La formule ne s\'installe que sur Apple Silicon avec macOS 14 (Sonoma) ou plus récent. Sous Linux, téléchargez une archive de version ou utilisez l\'image de conteneur.
+- Le README indique, pour la v0.7.0, un décodage de texte médian de 99 % à 100 % de celui de mlx-lm 0.31.3 (M5 Max et M1 Ultra). Ce sont les mesures du projet lui-même ; les résultats varient selon le checkpoint, mesurez donc votre modèle.
+- mlxcel fonctionne-t-il sous Linux et Windows ?
+- Oui. Linux dispose d\'archives de version CUDA et ROCm x86_64. Windows n\'a pas d\'archive : il faut compiler depuis les sources, AMD ROCm étant indiqué comme pris en charge et NVIDIA CUDA comme expérimental. Une compilation sans option GPU tourne sur le CPU, mais ce n\'est pas une cible validée.
+- Sur Mac, lancez `brew tap lablup/tap` puis `brew install lablup/tap/mlxcel`. Ensuite, `mlxcel run Qwen3.5-0.8B-4bit` télécharge un petit modèle et ouvre un chat.
+- mlxcel a-t-il une interface web ?
+- Oui. Lancez `mlxcel-server --webui` puis ouvrez `/webui/` à l\'adresse du serveur avec la clé de session affichée. [Backend.AI Go](https://go.backend.ai) est un compagnon de bureau distinct et facultatif.
+- mlxcel est-il toujours maintenu ?
+- Le dépôt a été mis à jour pour la dernière fois le ${formatDisplayDate('2026-12-14', 'fr')}. La version stable est la v0.9.0 et une bêta 0.10.0 est déjà publiée.
+- Quels types de modèles mlxcel gère-t-il en plus du chat ?
+- Selon le checkpoint : entrée vision-langage, embeddings, reranking, transcription, synthèse vocale, génération et retouche d\'images, et génération de musique.
+- https://github.com/lablup/mlxcel/releases
+- Dates de publication, archives téléchargeables et notes de version.
+- Code source, README et fichier de licence Apache 2.0.
+- mlxcelレビュー：Apple SiliconとCUDA向けRust製MLXサーバー
+- mlxcelはLablupが公開する無料のRust製MLXランタイムです。Apple Silicon、NVIDIA CUDA、AMD ROCmへの対応、導入方法、WebUI、バージョン0.9.0、ライセンスと制限を解説します。
+- **mlxcelは、[Lablup](https://lablup.com)が開発する無料かつオープンソース（Apache 2.0）のRust製推論CLI兼サーバーで、リクエスト経路にPythonインタープリターを置かずにMLX SafeTensorsチェックポイントを実行します。**主な対象はApple Silicon、次がLinux上のNVIDIA CUDAで、READMEはLinuxとWindowsのAMD ROCmも挙げています。最新の安定版はv0.9.0（${formatDisplayDate('2026-11-30', 'ja')}）です。
+- mlxcelは有料プランのない無料のMLX推論ランタイムです。Apple Silicon搭載Macでは`brew install lablup/tap/mlxcel`で導入できます。Linuxではリリースのアーカイブかコンテナイメージを使い、Windowsではソースからビルドします。
+- コマンドライン、APIサーバー、そして0.8以降は組み込みのブラウザUI（WebUI）を利用できます
+- OpenAI、Anthropic、Vertex互換ルートと、文書化された`llama-server`互換の範囲を備えます
+- MLX SafeTensorsチェックポイントを変換せずに直接読み込みます
+- インフラ基盤[Backend.AI](https://backend.ai)を手がける企業が開発しています
+- mlxcelは、言語・画像認識・埋め込み・画像生成・音声のMLX形式モデルを手元のハードウェアで動かすRust製の推論CLI兼サーバーです。
+- モデル名を指定するとファイルを取得し、ターミナルのチャット、ブラウザの画面、OpenAIやAnthropicのAPIに対応した既存クライアントから使えるようにします。
+- 無料でApache 2.0ライセンス。ソースコードは[github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)にあります
+- ビルド済み配布：Apple Silicon（macOS 14以降）はHomebrew、Linuxは CUDA 13用アーカイブとx86_64のROCm用アーカイブ
+- Windowsはソースビルドのみ。AMD ROCmは対応、NVIDIA CUDAは実験的とされています
+- `--webui`を付けると、ブラウザでモデル管理とローカルチャットが使えます
+- 最新の安定版はv0.9.0（${formatDisplayDate('2026-11-30', 'ja')}）。リポジトリの最終更新日は${formatDisplayDate('2026-12-14', 'ja')}
+- GitHubスター数：${st.ja('mlxcel')}
+- **mlxcelは、ネイティブのMLX C++バインディングを通じてAIモデルをローカルで動かすコマンドラインツールであり、サーバーでもあります。**[README](https://github.com/lablup/mlxcel)はLLM、視覚言語、埋め込み、リランキング、画像・音楽生成、音声の推論を挙げています。
+- 製品形態：コンパイル済みバイナリで配布されるRust製CLI（`mlxcel`）とサーバー（`mlxcel-server`）。ネイティブのデスクトップアプリではなく、任意で使うブラウザUIがあります
+- 開発状況：最新安定版v0.9.0は${formatDisplayDate('2026-11-30', 'ja')}、より新しい先行版v0.10.0-beta.2は${formatDisplayDate('2026-12-13', 'ja')}、プロジェクトの最終更新は${formatDisplayDate('2026-12-14', 'ja')}
+- **リリースの間隔は短く、0.7から0.10までの4系列が2026年9月から12月に公開されています。**日付は[GitHubのリリースページ](https://github.com/lablup/mlxcel/releases)によります。
+- v0.7.0（${formatDisplayDate('2026-09-09', 'ja')}）
+- DeepSeek-V4アーキテクチャへの対応、llama-server互換ルートの拡充、半精度まわりの修正。
+- v0.8.0（${formatDisplayDate('2026-11-01', 'ja')}）
+- 組み込みWebUI、画像生成、多くのモデル系列でのバッチデコード、Windowsネイティブビルド。
+- v0.9.0（${formatDisplayDate('2026-11-30', 'ja')}）：現在の安定版
+- コンテナイメージとHelmチャート、刷新されたWebUI、型付き判定モデル、サーバー側MCPツール。
+- v0.10.0-beta.2（${formatDisplayDate('2026-12-13', 'ja')}）
+- GLM-5 Nextの画像・動画入力、ディスク保存のプロンプトキャッシュ、履歴圧縮を追加したベータ版。
+- 機能と版の対応は、プロジェクトの[CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md)とリリースノートによります。
+- **継続バッチ処理とキャッシュ** — READMEによると、継続バッチ処理とプロンプト接頭辞キャッシュは初期状態で有効です
+- **分散推論** — 対応するモデル系列とバックエンドで、テンソル並列とパイプライン並列を使えます
+- **画像と音楽** — `generate-image`と`generate-music`コマンドと、対応するサーバールートがあります
+- **組み込みWebUI** — `--webui`で、モデル一覧、ストリーミングチャット、実行状況をバイナリから直接提供します
+- AMD ROCmの検証は特定のGPUに限られ、一部のカーネルは低速なMLXグラフに切り替わります。利用前に[インストールガイド](https://github.com/lablup/mlxcel/blob/main/docs/installation.md)で現在の制限を確認してください。
+- **最も手軽なのはApple Silicon搭載MacでのHomebrewです。ほかの環境ではリリースアーカイブ、コンテナイメージ、ソースビルドを使います。**グラフィカルなインストーラーはありません。
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew（Apple Silicon、macOS 14以降）
+- `brew install lablup/tap/mlxcel`
+- `cargo build --release --features rocm`
+- HomebrewのtapにはLinux版がありません。Linux用CUDAアーカイブにはCUDA 13、ROCmアーカイブにはROCm 10の導入が必要です。CUDAコンテナイメージ（`ghcr.io/lablup/mlxcel`）もあり、同梱のNVIDIA製ライブラリはApache 2.0ではなくNVIDIAのライセンスが適用されます。
+- 実際にかかる費用はハードウェア（Apple Silicon搭載Mac、または対応するNVIDIA・AMDのGPU）とモデル用のディスク容量です
+- Apple Silicon。CUDAとROCmも対応
+- すぐ使えるWindows版が必要な場合。Windowsではソースからのビルドになります
+- 自分で起動したプロセスのブラウザ画面より、ネイティブのデスクトップチャットアプリを好む場合は[Jan](/ja/power-local-llm/jan-review)や[GPT4All](/ja/power-local-llm/gpt4all-review)をご覧ください
+- 誤り1：HomebrewがLinuxやIntel Macにも対応すると考える
+- このformulaは、macOS 14（Sonoma）以降のApple Siliconでのみインストールできます。Linuxではリリースアーカイブかコンテナイメージを使ってください。
+- READMEは、v0.7.0のテキストデコードの中央値がmlx-lm 0.31.3の99%から100%だったと報告しています（M5 MaxとM1 Ultra）。これはプロジェクト自身の測定で、チェックポイントごとに差があるため、使うモデルで測定してください。
+- mlxcelはLinuxやWindowsで動きますか？
+- はい。LinuxにはCUDA版とx86_64のROCm版のアーカイブがあります。Windows版の配布アーカイブはなく、ソースからビルドします。AMD ROCmは対応、NVIDIA CUDAは実験的とされています。GPU機能なしのビルドはCPUで動きますが、検証済みの対象ではありません。
+- Macで`brew tap lablup/tap`を実行し、続けて`brew install lablup/tap/mlxcel`を実行します。その後`mlxcel run Qwen3.5-0.8B-4bit`で小型モデルが取得され、チャットが始まります。
+- あります。`mlxcel-server --webui`を起動し、表示されるセッションキーを使ってサーバーの`/webui/`を開きます。[Backend.AI Go](https://go.backend.ai)は別の任意のデスクトップ用コンパニオンです。
+- リポジトリの最終更新日は${formatDisplayDate('2026-12-14', 'ja')}です。安定版はv0.9.0で、0.10.0のベータ版もすでにタグ付けされています。
+- チェックポイントに応じて、視覚言語入力、埋め込み、リランキング、文字起こし、音声合成、画像の生成と編集、音楽生成に対応します。
+- https://github.com/lablup/mlxcel/releases
+- 公開日、ダウンロード用アーカイブ、リリースノート。
+- ソースコード、README、Apache 2.0のライセンスファイル。
+- mlxcel评测：面向Apple芯片与CUDA的Rust版MLX服务器
+- mlxcel是Lablup开源的免费Rust版MLX推理运行时，支持Apple芯片、NVIDIA CUDA和AMD ROCm。本文介绍安装方式、WebUI、0.9.0版本、许可证与使用限制。
+- **mlxcel是[Lablup](https://lablup.com)推出的免费开源（Apache 2.0）Rust原生推理命令行工具和服务器，运行MLX SafeTensors检查点时请求路径中没有Python解释器。**首要目标平台是Apple芯片，其次是Linux上的NVIDIA CUDA，README还列出了Linux和Windows上的AMD ROCm。最新稳定版为v0.9.0（${formatDisplayDate('2026-11-30', 'zh')}）。
+- mlxcel是免费的MLX推理运行时，没有付费档位。在Apple芯片的Mac上用`brew install lablup/tap/mlxcel`安装；Linux用户下载发布包或容器镜像，Windows用户需从源码构建。
+- 提供命令行、API服务器，0.8起还内置浏览器界面（WebUI）
+- 兼容OpenAI、Anthropic和Vertex的接口，以及有文档说明的`llama-server`接口范围
+- 直接加载MLX SafeTensors检查点，无需转换
+- 由[Backend.AI](https://backend.ai)基础设施平台背后的公司开发
+- mlxcel是用Rust编写的推理命令行工具和服务器，可在自己的硬件上运行MLX格式的语言、视觉、嵌入、图像和音频模型。
+- 指定一个模型名称，它就会下载文件，并提供给终端聊天、浏览器页面，或任何已支持OpenAI或Anthropic API的客户端使用。
+- 免费，采用Apache 2.0许可证；源码位于[github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)
+- 现成构建：Apple芯片（macOS 14及以上）用Homebrew，Linux提供CUDA 13发布包和x86_64 ROCm发布包
+- Windows只能从源码构建：AMD ROCm标注为受支持，NVIDIA CUDA标注为实验性
+- `--webui`参数可在浏览器中提供模型库和本地聊天
+- 最新稳定版v0.9.0（${formatDisplayDate('2026-11-30', 'zh')}）；代码仓库最后更新于${formatDisplayDate('2026-12-14', 'zh')}
+- GitHub星标：${st.zh('mlxcel')}
+- **mlxcel既是命令行工具，也是服务器，通过原生MLX C++绑定在本地运行AI模型。**其[README](https://github.com/lablup/mlxcel)列出了大语言模型、视觉语言模型、嵌入、重排序、图像与音乐生成以及音频推理。
+- 产品形态：以编译好的二进制文件发布的Rust命令行工具（`mlxcel`）和服务器（`mlxcel-server`），提供可选的浏览器界面，而非原生桌面应用
+- 维护情况：最新稳定版v0.9.0发布于${formatDisplayDate('2026-11-30', 'zh')}，更新的预发布版本v0.10.0-beta.2发布于${formatDisplayDate('2026-12-13', 'zh')}，项目最后更新于${formatDisplayDate('2026-12-14', 'zh')}
+- **项目发版频繁：从0.7到0.10的四个版本线发布于2026年9月至12月。**日期来自[GitHub发布页面](https://github.com/lablup/mlxcel/releases)。
+- v0.7.0（${formatDisplayDate('2026-09-09', 'zh')}）
+- 支持DeepSeek-V4架构，扩展llama-server接口兼容性，修复半精度问题。
+- v0.8.0（${formatDisplayDate('2026-11-01', 'zh')}）
+- 内置WebUI、图像生成、多数模型系列的批量解码，以及Windows原生构建。
+- v0.9.0（${formatDisplayDate('2026-11-30', 'zh')}），当前稳定版
+- 容器镜像和Helm chart、重新设计的WebUI、类型化决策模型和服务端MCP工具。
+- v0.10.0-beta.2（${formatDisplayDate('2026-12-13', 'zh')}）
+- 测试版，新增GLM-5 Next的图像和视频输入、磁盘提示缓存和历史压缩。
+- 功能与版本的对应关系来自项目的[CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md)和发布说明。
+- **连续批处理与缓存** — 据README，连续批处理和提示前缀缓存默认开启
+- **分布式推理** — 受支持的模型系列和后端可使用张量并行与流水线并行
+- **图像与音乐** — `generate-image`和`generate-music`命令及对应的服务器接口
+- **内置WebUI** — `--webui`直接由二进制文件提供模型库、流式聊天和运行状态
+- AMD ROCm仅在特定GPU上经过验证，部分内核会退回到较慢的MLX计算图。使用前请在[安装指南](https://github.com/lablup/mlxcel/blob/main/docs/installation.md)中确认当前限制。
+- **最快的方式是在Apple芯片Mac上用Homebrew；其他平台使用发布包、容器镜像或源码构建。**没有图形安装程序。
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew（Apple芯片，macOS 14+）
+- `brew install lablup/tap/mlxcel`
+- `cargo build --release --features rocm`
+- Homebrew tap不提供Linux版本。Linux的CUDA发布包需要CUDA 13，ROCm发布包需要已安装ROCm 10。另有CUDA容器镜像（`ghcr.io/lablup/mlxcel`），其中的NVIDIA库适用NVIDIA的许可证，而非Apache 2.0。
+- 实际成本是硬件（Apple芯片Mac或受支持的NVIDIA、AMD GPU）和存放模型的磁盘空间
+- 需要现成的Windows下载包：在Windows上mlxcel需从源码构建
+- 相比由自己进程提供的浏览器页面，更想要原生桌面聊天应用——请看[Jan](/zh/power-local-llm/jan-review)或[GPT4All](/zh/power-local-llm/gpt4all-review)
+- 误区1：以为Homebrew也支持Linux或Intel Mac
+- 该formula只能在运行macOS 14（Sonoma）及以上的Apple芯片上安装。Linux请下载发布包或使用容器镜像。
+- README称，v0.7.0的文本解码速度中位数为mlx-lm 0.31.3的99%至100%（M5 Max和M1 Ultra）。这是项目自行测量的数据，不同检查点有差异，请用自己的模型实测。
+- mlxcel能在Linux和Windows上运行吗？
+- 可以。Linux有CUDA和x86_64 ROCm发布包。Windows没有发布包，需要从源码构建，其中AMD ROCm标注为受支持，NVIDIA CUDA为实验性。不带GPU特性的构建可在CPU上运行，但不是经过验证的目标。
+- 在Mac上先运行`brew tap lablup/tap`，再运行`brew install lablup/tap/mlxcel`。之后`mlxcel run Qwen3.5-0.8B-4bit`会下载一个小模型并打开聊天。
+- 有。启动`mlxcel-server --webui`，用它打印的会话密钥打开服务器地址下的`/webui/`。[Backend.AI Go](https://go.backend.ai)是另一个可选的桌面配套应用。
+- 代码仓库最后更新于${formatDisplayDate('2026-12-14', 'zh')}。稳定版为v0.9.0，0.10.0测试版已经打上标签。
+- 视检查点而定：视觉语言输入、嵌入、重排序、语音转写、语音合成、图像生成与编辑以及音乐生成。
+- https://github.com/lablup/mlxcel/releases
+- 源代码、README和Apache 2.0许可证文件。
+- Reseña de mlxcel: servidor MLX en Rust para Mac y CUDA
+- mlxcel es el runtime MLX en Rust y gratuito de Lablup para Apple Silicon, NVIDIA CUDA y AMD ROCm: instalación, WebUI, versión 0.9.0, licencia y límites.
+- **mlxcel es una CLI y un servidor de inferencia nativos en Rust, gratuitos y de código abierto (Apache 2.0), de [Lablup](https://lablup.com), que ejecutan checkpoints MLX SafeTensors sin intérprete de Python en la ruta de las peticiones.** Apple Silicon es el objetivo principal, NVIDIA CUDA en Linux
+- mlxcel es un runtime de inferencia MLX gratuito, sin plan de pago. En un Mac con Apple Silicon se instala con `brew install lablup/tap/mlxcel`; en Linux descargas un archivo de la versión o una imagen de contenedor, y en Windows lo compilas desde el código fuente.
+- Línea de comandos, servidor de API y, desde la versión 0.8, una interfaz web integrada (WebUI)
+- Rutas compatibles con OpenAI, Anthropic y Vertex, además de una superficie `llama-server` documentada
+- Carga directamente checkpoints MLX SafeTensors, sin paso de conversión
+- Creado por la empresa de la plataforma de infraestructura [Backend.AI](https://backend.ai)
+- mlxcel es una CLI y un servidor de inferencia en Rust que ejecutan modelos de lenguaje, visión, embeddings, imagen y audio en formato MLX en tu propio hardware.
+- Le indicas el nombre de un modelo, descarga los archivos y los sirve a un chat en la terminal, a una página del navegador o a cualquier cliente que ya hable la API de OpenAI o Anthropic.
+- Gratuito y con licencia Apache 2.0; código fuente en [github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)
+- Binarios listos: Apple Silicon (macOS 14 o posterior) con Homebrew, archivos Linux CUDA 13 y un archivo Linux x86_64 ROCm
+- En Windows solo desde el código fuente: AMD ROCm figura como compatible y NVIDIA CUDA como experimental
+- La opción `--webui` añade una biblioteca de modelos y un chat local en el navegador
+- Última versión estable v0.9.0 (${formatDisplayDate('2026-11-30', 'es')}); repositorio actualizado por última vez el ${formatDisplayDate('2026-12-14', 'es')}
+- ${st.es('mlxcel')} estrellas en GitHub
+- **mlxcel es a la vez una herramienta de línea de comandos y un servidor para ejecutar modelos de IA en local mediante bindings nativos de MLX C++.** Su [README](https://github.com/lablup/mlxcel) menciona inferencia de LLM, visión-lenguaje, embeddings, reranking, generación de imágenes y música, y au
+- Tipo de producto: una CLI en Rust (`mlxcel`) y un servidor (`mlxcel-server`) distribuidos como binarios compilados, con una interfaz web opcional en lugar de una app de escritorio nativa
+- Mantenimiento: última versión estable v0.9.0 el ${formatDisplayDate('2026-11-30', 'es')}, versión preliminar más reciente v0.10.0-beta.2 el ${formatDisplayDate('2026-12-13', 'es')}, última actualización del proyecto el ${formatDisplayDate('2026-12-14', 'es')}
+- **El proyecto publica con frecuencia: cuatro líneas de versiones, de la 0.7 a la 0.10, están fechadas entre septiembre y diciembre de 2026.** Las fechas proceden de la [página de versiones en GitHub](https://github.com/lablup/mlxcel/releases).
+- v0.7.0 (${formatDisplayDate('2026-09-09', 'es')})
+- Compatibilidad con la arquitectura DeepSeek-V4, más rutas de llama-server y correcciones de media precisión.
+- v0.8.0 (${formatDisplayDate('2026-11-01', 'es')})
+- WebUI integrada, generación de imágenes, decodificación por lotes en la mayoría de familias de modelos y compilaciones nativas para Windows.
+- v0.9.0 (${formatDisplayDate('2026-11-30', 'es')}), la versión estable actual
+- Imágenes de contenedor y un chart de Helm, WebUI rediseñada, modelos de decisión tipados y herramientas MCP en el servidor.
+- v0.10.0-beta.2 (${formatDisplayDate('2026-12-13', 'es')})
+- Beta que añade entrada de imagen y vídeo para GLM-5 Next, caché de prompts en disco y compactación del historial.
+- La atribución de funciones procede del [CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md) y las notas de versión del proyecto.
+- **Batching continuo y caché** — el batching continuo y la caché de prefijos de prompt están activados por defecto, según el README
+- **Inferencia distribuida** — paralelismo de tensores y de pipeline para las familias de modelos y backends compatibles
+- **Imágenes y música** — comandos `generate-image` y `generate-music` con sus rutas de servidor
+- **WebUI integrada** — `--webui` sirve desde el binario una biblioteca de modelos, chat en streaming y la actividad del runtime
+- AMD ROCm solo está validado en ciertas GPU, y algunos kernels recurren a grafos MLX más lentos. Revisa los límites actuales en la [guía de instalación](https://github.com/lablup/mlxcel/blob/main/docs/installation.md) antes de depender de él.
+- **La vía más rápida es Homebrew en un Mac con Apple Silicon; las demás plataformas usan archivos de versión, una imagen de contenedor o compilación desde el código.** No hay instalador gráfico.
+- Código fuente (Apache 2.0)
+- Archivos precompilados (macOS, Linux)
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew (Apple Silicon, macOS 14+)
+- `brew install lablup/tap/mlxcel`
+- Compilación (Apple Silicon)
+- Compilación (NVIDIA CUDA)
+- `cargo build --release --features rocm`
+- El tap de Homebrew no incluye binarios para Linux. Los archivos CUDA para Linux requieren CUDA 13 y el de ROCm una instalación de ROCm 10. También existe una imagen de contenedor CUDA (`ghcr.io/lablup/mlxcel`); las bibliotecas de NVIDIA que contiene están bajo las licencias de NVIDIA, no bajo Apache
+- El coste real es el hardware (un Mac con Apple Silicon o una GPU NVIDIA o AMD compatible) y el espacio en disco para los modelos
+- Apple Silicon; también CUDA, ROCm
+- Necesitas una descarga lista para Windows: en Windows, mlxcel se compila desde el código fuente
+- Prefieres una app de chat de escritorio nativa a una página del navegador servida por tu propio proceso — mira [Jan](/es/power-local-llm/jan-review) o [GPT4All](/es/power-local-llm/gpt4all-review)
+- Error 1: esperar que Homebrew cubra Linux o los Mac Intel
+- La fórmula solo se instala en Apple Silicon con macOS 14 (Sonoma) o posterior. En Linux, descarga un archivo de la versión o usa la imagen de contenedor.
+- El README indica, para la v0.7.0, una mediana de decodificación de texto del 99 % al 100 % de mlx-lm 0.31.3 (M5 Max y M1 Ultra). Son mediciones del propio proyecto y cada checkpoint varía, así que mide tu modelo.
+- ¿mlxcel funciona en Linux y Windows?
+- Sí. Linux tiene archivos de versión para CUDA y ROCm x86_64. Windows no tiene archivo: hay que compilar desde el código, con AMD ROCm como compatible y NVIDIA CUDA como experimental. Una compilación sin opción de GPU funciona en la CPU, pero no es un objetivo validado.
+- En un Mac ejecuta `brew tap lablup/tap` y después `brew install lablup/tap/mlxcel`. Luego, `mlxcel run Qwen3.5-0.8B-4bit` descarga un modelo pequeño y abre un chat.
+- ¿mlxcel tiene interfaz web?
+- Sí. Inicia `mlxcel-server --webui` y abre `/webui/` en la dirección del servidor con la clave de sesión que muestra. [Backend.AI Go](https://go.backend.ai) es un complemento de escritorio aparte y opcional.
+- ¿Se sigue manteniendo mlxcel?
+- El repositorio se actualizó por última vez el ${formatDisplayDate('2026-12-14', 'es')}. La versión estable es la v0.9.0 y ya hay etiquetada una beta 0.10.0.
+- ¿Qué tipos de modelos maneja mlxcel además del chat?
+- Según el checkpoint: entrada de visión-lenguaje, embeddings, reranking, transcripción, síntesis de voz, generación y edición de imágenes y generación de música.
+- https://github.com/lablup/mlxcel/releases
+- Fechas de publicación, archivos descargables y notas de versión.
+- Código fuente, README y archivo de licencia Apache 2.0.
+- Análise do mlxcel: servidor MLX em Rust para Mac e CUDA
+- mlxcel é o runtime MLX em Rust e gratuito da Lablup para Apple Silicon, NVIDIA CUDA e AMD ROCm: instalação, WebUI, versão 0.9.0, licença e limites.
+- **mlxcel é uma CLI e um servidor de inferência nativos em Rust, gratuitos e de código aberto (Apache 2.0), da [Lablup](https://lablup.com), que executam checkpoints MLX SafeTensors sem interpretador Python no caminho das requisições.** O Apple Silicon é o alvo principal, o NVIDIA CUDA no Linux o sec
+- mlxcel é um runtime de inferência MLX gratuito, sem plano pago. Em um Mac com Apple Silicon, ele é instalado com `brew install lablup/tap/mlxcel`; no Linux você baixa um arquivo da versão ou uma imagem de contêiner, e no Windows compila a partir do código-fonte.
+- Linha de comando, servidor de API e, desde a versão 0.8, uma interface web integrada (WebUI)
+- Rotas compatíveis com OpenAI, Anthropic e Vertex, além de uma superfície `llama-server` documentada
+- Carrega checkpoints MLX SafeTensors diretamente, sem etapa de conversão
+- Criado pela empresa da plataforma de infraestrutura [Backend.AI](https://backend.ai)
+- mlxcel é uma CLI e um servidor de inferência em Rust que executam modelos de linguagem, visão, embeddings, imagem e áudio no formato MLX no seu próprio hardware.
+- Você informa o nome de um modelo, ele baixa os arquivos e os disponibiliza para um chat no terminal, uma página no navegador ou qualquer cliente que já fale a API da OpenAI ou da Anthropic.
+- Gratuito e sob licença Apache 2.0; código-fonte em [github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)
+- Binários prontos: Apple Silicon (macOS 14 ou superior) via Homebrew, arquivos Linux CUDA 13 e um arquivo Linux x86_64 ROCm
+- No Windows, só pelo código-fonte: AMD ROCm consta como compatível e NVIDIA CUDA como experimental
+- A opção `--webui` adiciona uma biblioteca de modelos e um chat local no navegador
+- Versão estável mais recente v0.9.0 (${formatDisplayDate('2026-11-30', 'pt')}); repositório atualizado pela última vez em ${formatDisplayDate('2026-12-14', 'pt')}
+- ${st.pt('mlxcel')} estrelas no GitHub
+- **mlxcel é ao mesmo tempo uma ferramenta de linha de comando e um servidor para executar modelos de IA localmente por meio de bindings nativos de MLX C++.** O [README](https://github.com/lablup/mlxcel) cita inferência de LLM, visão-linguagem, embeddings, reranking, geração de imagens e música, e áud
+- Tipo de produto: uma CLI em Rust (`mlxcel`) e um servidor (`mlxcel-server`) distribuídos como binários compilados, com interface web opcional em vez de um app de desktop nativo
+- Manutenção: versão estável mais recente v0.9.0 em ${formatDisplayDate('2026-11-30', 'pt')}, pré-versão mais nova v0.10.0-beta.2 em ${formatDisplayDate('2026-12-13', 'pt')}, última atualização do projeto em ${formatDisplayDate('2026-12-14', 'pt')}
+- **O projeto publica com frequência: quatro linhas de versão, da 0.7 à 0.10, são datadas entre setembro e dezembro de 2026.** As datas vêm da [página de versões no GitHub](https://github.com/lablup/mlxcel/releases).
+- v0.7.0 (${formatDisplayDate('2026-09-09', 'pt')})
+- Suporte à arquitetura DeepSeek-V4, mais rotas compatíveis com llama-server e correções de meia precisão.
+- v0.8.0 (${formatDisplayDate('2026-11-01', 'pt')})
+- WebUI integrada, geração de imagens, decodificação em lote na maioria das famílias de modelos e builds nativos para Windows.
+- v0.9.0 (${formatDisplayDate('2026-11-30', 'pt')}), a versão estável atual
+- Imagens de contêiner e um chart Helm, WebUI redesenhada, modelos de decisão tipados e ferramentas MCP no servidor.
+- v0.10.0-beta.2 (${formatDisplayDate('2026-12-13', 'pt')})
+- Beta que adiciona entrada de imagem e vídeo ao GLM-5 Next, cache de prompts em disco e compactação de histórico.
+- A atribuição dos recursos vem do [CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md) e das notas de versão do projeto.
+- **Batching contínuo e cache** — o batching contínuo e o cache de prefixos de prompt vêm ativados por padrão, segundo o README
+- **Inferência distribuída** — paralelismo de tensores e de pipeline para as famílias de modelos e backends compatíveis
+- **Imagens e música** — comandos `generate-image` e `generate-music` com as rotas de servidor correspondentes
+- **WebUI integrada** — `--webui` serve, a partir do binário, uma biblioteca de modelos, chat em streaming e a atividade do runtime
+- O AMD ROCm é validado apenas em GPUs específicas, e alguns kernels recorrem a grafos MLX mais lentos. Veja os limites atuais no [guia de instalação](https://github.com/lablup/mlxcel/blob/main/docs/installation.md) antes de depender dele.
+- **O caminho mais rápido é o Homebrew em um Mac com Apple Silicon; as outras plataformas usam arquivos de versão, uma imagem de contêiner ou compilação.** Não há instalador gráfico.
+- Código-fonte (Apache 2.0)
+- Arquivos pré-compilados (macOS, Linux)
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew (Apple Silicon, macOS 14+)
+- `brew install lablup/tap/mlxcel`
+- Compilação (Apple Silicon)
+- `cargo build --release --features rocm`
+- O tap do Homebrew não traz binários para Linux. Os arquivos CUDA para Linux exigem CUDA 13, e o de ROCm uma instalação do ROCm 10. Também existe uma imagem de contêiner CUDA (`ghcr.io/lablup/mlxcel`); as bibliotecas da NVIDIA dentro dela seguem as licenças da NVIDIA, não a Apache 2.0.
+- O custo real é o hardware (um Mac com Apple Silicon ou uma GPU NVIDIA ou AMD compatível) e o espaço em disco para os modelos
+- Apple Silicon; também CUDA, ROCm
+- Precisa de um download pronto para Windows: no Windows, o mlxcel é compilado a partir do código-fonte
+- Prefere um app de chat de desktop nativo a uma página no navegador servida pelo seu próprio processo — veja [Jan](/pt/power-local-llm/jan-review) ou [GPT4All](/pt/power-local-llm/gpt4all-review)
+- Erro 1: esperar que o Homebrew cubra Linux ou Macs Intel
+- A fórmula só instala em Apple Silicon com macOS 14 (Sonoma) ou superior. No Linux, baixe um arquivo da versão ou use a imagem de contêiner.
+- O README informa, para a v0.7.0, mediana de decodificação de texto entre 99% e 100% do mlx-lm 0.31.3 (M5 Max e M1 Ultra). São medições do próprio projeto e cada checkpoint varia, então meça o seu modelo.
+- O mlxcel roda no Linux e no Windows?
+- Sim. O Linux tem arquivos de versão para CUDA e ROCm x86_64. O Windows não tem arquivo pronto: é preciso compilar, com AMD ROCm listado como compatível e NVIDIA CUDA como experimental. Um build sem recurso de GPU roda na CPU, mas não é um alvo validado.
+- No Mac, execute `brew tap lablup/tap` e depois `brew install lablup/tap/mlxcel`. Em seguida, `mlxcel run Qwen3.5-0.8B-4bit` baixa um modelo pequeno e abre um chat.
+- O mlxcel tem interface web?
+- Sim. Inicie `mlxcel-server --webui` e abra `/webui/` no endereço do servidor com a chave de sessão exibida. O [Backend.AI Go](https://go.backend.ai) é um complemento de desktop separado e opcional.
+- O mlxcel ainda é mantido?
+- O repositório foi atualizado pela última vez em ${formatDisplayDate('2026-12-14', 'pt')}. A versão estável é a v0.9.0 e uma beta 0.10.0 já foi marcada.
+- Que tipos de modelo o mlxcel processa além de chat?
+- Conforme o checkpoint: entrada de visão-linguagem, embeddings, reranking, transcrição, síntese de voz, geração e edição de imagens e geração de música.
+- https://github.com/lablup/mlxcel/releases
+- Datas de lançamento, arquivos para download e notas de versão.
+- Código-fonte, README e arquivo de licença Apache 2.0.
+- مراجعة mlxcel: خادم MLX بلغة Rust لأجهزة Apple وCUDA
+- mlxcel بيئة تشغيل MLX مجانية بلغة Rust من Lablup لشرائح Apple وNVIDIA CUDA وAMD ROCm: طرق التثبيت وواجهة WebUI والإصدار 0.9.0 والترخيص والقيود.
+- **mlxcel أداة سطر أوامر وخادم استدلال بلغة Rust، مجانية ومفتوحة المصدر (Apache 2.0) من [Lablup](https://lablup.com)، تشغّل نقاط تحقق MLX SafeTensors دون مفسّر Python في مسار الطلبات.** شرائح Apple هي الهدف الأساسي، ثم NVIDIA CUDA على Linux، ويذكر ملف README أيضاً AMD ROCm على Linux وWindows. أحدث إص
+- mlxcel بيئة استدلال MLX مجانية بلا خطة مدفوعة. على جهاز Mac بشريحة Apple تُثبَّت بالأمر `brew install lablup/tap/mlxcel`، ويستخدم مستخدمو Linux أرشيف الإصدار أو صورة حاوية، بينما يبني مستخدمو Windows الأداة من الشيفرة المصدرية.
+- سطر أوامر وخادم API، ومنذ الإصدار 0.8 واجهة ويب مدمجة في المتصفح (WebUI)
+- مسارات متوافقة مع OpenAI وAnthropic وVertex، إضافة إلى واجهة `llama-server` موثقة
+- تحمّل نقاط تحقق MLX SafeTensors مباشرة دون خطوة تحويل
+- من تطوير الشركة التي تقف خلف منصة البنية التحتية [Backend.AI](https://backend.ai)
+- mlxcel أداة وخادم استدلال بلغة Rust لتشغيل نماذج اللغة والرؤية والتضمين والصور والصوت بصيغة MLX على عتادك الخاص.
+- تكتب اسم النموذج، فتنزّل الأداة ملفاته وتتيحه لمحادثة في الطرفية أو صفحة في المتصفح أو أي عميل يدعم بالفعل واجهة OpenAI أو Anthropic.
+- مجانية وبترخيص Apache 2.0، والشيفرة المصدرية في [github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)
+- نسخ جاهزة: شرائح Apple (macOS 14 أو أحدث) عبر Homebrew، وأرشيفات Linux لـ CUDA 13، وأرشيف ROCm لـ Linux x86_64
+- على Windows البناء من المصدر فقط: AMD ROCm مذكور بأنه مدعوم وNVIDIA CUDA بأنه تجريبي
+- يضيف الخيار `--webui` مكتبة نماذج ومحادثة محلية في المتصفح
+- أحدث إصدار مستقر v0.9.0 (${formatDisplayDate('2026-11-30', 'ar')})، وآخر تحديث للمستودع في ${formatDisplayDate('2026-12-14', 'ar')}
+- نجوم GitHub: ${st.ar('mlxcel')}
+- **mlxcel أداة سطر أوامر وخادم معاً لتشغيل نماذج الذكاء الاصطناعي محلياً عبر روابط MLX C++ الأصلية.** يذكر ملف [README](https://github.com/lablup/mlxcel) استدلال نماذج اللغة ونماذج الرؤية واللغة والتضمين وإعادة الترتيب وتوليد الصور والموسيقى والصوت.
+- نوع المنتج: أداة CLI بلغة Rust (`mlxcel`) وخادم (`mlxcel-server`) يوزَّعان كملفات ثنائية مترجمة، مع واجهة متصفح اختيارية بدلاً من تطبيق سطح مكتب أصلي
+- حالة الصيانة: أحدث إصدار مستقر v0.9.0 في ${formatDisplayDate('2026-11-30', 'ar')}، ونسخة تمهيدية أحدث v0.10.0-beta.2 في ${formatDisplayDate('2026-12-13', 'ar')}، وآخر تحديث للمشروع في ${formatDisplayDate('2026-12-14', 'ar')}
+- **يصدر المشروع تحديثات متقاربة: أربعة خطوط إصدارات من 0.7 إلى 0.10 مؤرخة بين سبتمبر وديسمبر 2026.** التواريخ مأخوذة من [صفحة الإصدارات على GitHub](https://github.com/lablup/mlxcel/releases).
+- v0.7.0 (${formatDisplayDate('2026-09-09', 'ar')})
+- دعم بنية DeepSeek-V4، وتوسيع التوافق مع مسارات llama-server، وإصلاحات للدقة النصفية.
+- v0.8.0 (${formatDisplayDate('2026-11-01', 'ar')})
+- واجهة WebUI مدمجة، وتوليد الصور، وفك ترميز على دفعات لمعظم عائلات النماذج، ونسخ Windows أصلية.
+- v0.9.0 (${formatDisplayDate('2026-11-30', 'ar')})، الإصدار المستقر الحالي
+- صور حاويات ومخطط Helm، وواجهة WebUI بتصميم جديد، ونماذج قرار منمّطة، وأدوات MCP على الخادم.
+- v0.10.0-beta.2 (${formatDisplayDate('2026-12-13', 'ar')})
+- نسخة تجريبية تضيف إدخال الصور والفيديو لنموذج GLM-5 Next، وذاكرة مؤقتة للأوامر على القرص، وضغط سجل المحادثة.
+- نسبة الميزات إلى الإصدارات مأخوذة من [CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md) وملاحظات الإصدار الخاصة بالمشروع.
+- **المعالجة المستمرة على دفعات والتخزين المؤقت** — مفعّلتان افتراضياً مع تخزين بادئات الأوامر، وفق ملف README
+- **الاستدلال الموزع** — توازي الموترات وخطوط المعالجة لعائلات النماذج والخلفيات المدعومة
+- **الصور والموسيقى** — الأمران `generate-image` و`generate-music` مع مسارات الخادم المقابلة
+- **واجهة WebUI مدمجة** — يقدّم الخيار `--webui` مكتبة نماذج ومحادثة متدفقة ونشاط التشغيل من الملف الثنائي نفسه
+- دعم AMD ROCm مُتحقَّق منه على معالجات رسومية محددة فقط، وبعض الأنوية ترجع إلى رسوم MLX أبطأ. راجع القيود الحالية في [دليل التثبيت](https://github.com/lablup/mlxcel/blob/main/docs/installation.md) قبل الاعتماد عليه.
+- **أسرع طريقة هي Homebrew على جهاز Mac بشريحة Apple، أما المنصات الأخرى فتستخدم أرشيفات الإصدارات أو صورة حاوية أو البناء من المصدر.** لا يوجد مثبّت رسومي.
+- الشيفرة المصدرية (Apache 2.0)
+- أرشيفات جاهزة (macOS وLinux)
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew (شرائح Apple، macOS 14+)
+- `brew install lablup/tap/mlxcel`
+- البناء من المصدر (شرائح Apple)
+- البناء من المصدر (AMD ROCm)
+- `cargo build --release --features rocm`
+- لا يوفّر Homebrew tap نسخاً لنظام Linux. تتطلب أرشيفات CUDA على Linux الإصدار CUDA 13، ويتطلب أرشيف ROCm تثبيت ROCm 10. توجد أيضاً صورة حاوية CUDA (`ghcr.io/lablup/mlxcel`)، ومكتبات NVIDIA داخلها تخضع لتراخيص NVIDIA لا لترخيص Apache 2.0.
+- التكلفة الفعلية هي العتاد (جهاز Mac بشريحة Apple أو معالج رسومي مدعوم من NVIDIA أو AMD) ومساحة القرص للنماذج
+- شرائح Apple؛ وأيضاً CUDA وROCm
+- تحتاج إلى ملف جاهز لنظام Windows: على Windows تُبنى mlxcel من الشيفرة المصدرية
+- تفضّل تطبيق محادثة أصلياً لسطح المكتب على صفحة متصفح تقدّمها عملية تشغّلها بنفسك — انظر [Jan](/ar/power-local-llm/jan-review) أو [GPT4All](/ar/power-local-llm/gpt4all-review)
+- الخطأ 1: توقّع أن يشمل Homebrew أنظمة Linux أو أجهزة Mac بمعالج Intel
+- تُثبَّت الحزمة فقط على شرائح Apple بنظام macOS 14 (Sonoma) أو أحدث. على Linux نزّل أرشيف الإصدار أو استخدم صورة الحاوية.
+- يذكر ملف README أن وسيط سرعة فك ترميز النص في v0.7.0 بلغ 99% إلى 100% من mlx-lm 0.31.3 (على M5 Max وM1 Ultra). هذه قياسات المشروع نفسه وتختلف من نموذج إلى آخر، لذا قِس نموذجك.
+- هل تعمل mlxcel على Linux وWindows؟
+- نعم. تتوفر لنظام Linux أرشيفات CUDA وأرشيف ROCm لمعمارية x86_64. لا يوجد أرشيف لنظام Windows، بل تبني من المصدر، وAMD ROCm مذكور بأنه مدعوم وNVIDIA CUDA تجريبي. البناء دون ميزة GPU يعمل على المعالج المركزي لكنه ليس هدفاً مُتحقَّقاً منه.
+- على Mac نفّذ `brew tap lablup/tap` ثم `brew install lablup/tap/mlxcel`. بعدها ينزّل الأمر `mlxcel run Qwen3.5-0.8B-4bit` نموذجاً صغيراً ويفتح محادثة.
+- نعم. شغّل `mlxcel-server --webui` وافتح `/webui/` على عنوان الخادم باستخدام مفتاح الجلسة المعروض. أما [Backend.AI Go](https://go.backend.ai) فتطبيق مرافق منفصل واختياري.
+- هل ما زال مشروع mlxcel يُصان؟
+- آخر تحديث للمستودع في ${formatDisplayDate('2026-12-14', 'ar')}. الإصدار المستقر v0.9.0، ووُسمت بالفعل نسخة تجريبية من 0.10.0.
+- ما أنواع النماذج التي تعالجها mlxcel غير المحادثة؟
+- بحسب نقطة التحقق: إدخال الرؤية واللغة، والتضمين، وإعادة الترتيب، وتحويل الكلام إلى نص، وتحويل النص إلى كلام، وتوليد الصور وتحريرها، وتوليد الموسيقى.
+- https://github.com/lablup/mlxcel/releases
+- تواريخ الإصدارات والأرشيفات القابلة للتنزيل وملاحظات الإصدار.
+- الشيفرة المصدرية وملف README وملف ترخيص Apache 2.0.
+- mlxcel 리뷰: Apple Silicon·CUDA용 Rust MLX 서버
+- mlxcel은 Lablup이 공개한 무료 Rust MLX 추론 런타임입니다. Apple Silicon, NVIDIA CUDA, AMD ROCm 지원, 설치 방법, WebUI, 0.9.0 버전, 라이선스와 제한 사항을 정리합니다.
+- **mlxcel은 [Lablup](https://lablup.com)이 개발한 무료 오픈 소스(Apache 2.0) Rust 네이티브 추론 CLI 겸 서버로, 요청 경로에 Python 인터프리터 없이 MLX SafeTensors 체크포인트를 실행합니다.** 주 대상은 Apple Silicon, 그다음은 Linux의 NVIDIA CUDA이며, README는 Linux와 Windows의 AMD ROCm도 명시합니다. 최신 안정 버전은 v0.9.0(${formatDisplayDate('2026-11-30', 'ko')})입니다.
+- mlxcel은 유료 요금제가 없는 무료 MLX 추론 런타임입니다. Apple Silicon Mac에서는 `brew install lablup/tap/mlxcel`로 설치합니다. Linux에서는 릴리스 압축 파일이나 컨테이너 이미지를 사용하고, Windows에서는 소스에서 빌드합니다.
+- 명령줄, API 서버, 그리고 0.8부터는 내장 브라우저 UI(WebUI)를 제공합니다
+- OpenAI, Anthropic, Vertex 호환 경로와 문서화된 `llama-server` 호환 범위를 갖추고 있습니다
+- MLX SafeTensors 체크포인트를 변환 없이 바로 불러옵니다
+- 인프라 플랫폼 [Backend.AI](https://backend.ai)를 만드는 회사가 개발합니다
+- mlxcel은 언어, 비전, 임베딩, 이미지, 오디오의 MLX 형식 모델을 자신의 하드웨어에서 실행하는 Rust 추론 CLI 겸 서버입니다.
+- 모델 이름을 지정하면 파일을 내려받아 터미널 채팅, 브라우저 화면, 또는 OpenAI나 Anthropic API를 지원하는 기존 클라이언트에서 쓸 수 있게 해 줍니다.
+- 무료이며 Apache 2.0 라이선스입니다. 소스 코드는 [github.com/lablup/mlxcel](https://github.com/lablup/mlxcel)에 있습니다
+- 사전 빌드: Apple Silicon(macOS 14 이상)은 Homebrew, Linux는 CUDA 13용 압축 파일과 x86_64 ROCm 압축 파일
+- Windows는 소스 빌드만 가능합니다. AMD ROCm은 지원, NVIDIA CUDA는 실험적으로 표기되어 있습니다
+- `--webui` 옵션을 붙이면 브라우저에서 모델 라이브러리와 로컬 채팅을 사용할 수 있습니다
+- 최신 안정 버전 v0.9.0(${formatDisplayDate('2026-11-30', 'ko')}), 저장소 최종 업데이트 ${formatDisplayDate('2026-12-14', 'ko')}
+- GitHub 스타 ${st.ko('mlxcel')}개
+- **mlxcel은 네이티브 MLX C++ 바인딩으로 AI 모델을 로컬에서 실행하는 명령줄 도구이자 서버입니다.** [README](https://github.com/lablup/mlxcel)는 LLM, 비전-언어, 임베딩, 리랭킹, 이미지·음악 생성, 오디오 추론을 명시합니다.
+- 제품 형태: 컴파일된 바이너리로 배포되는 Rust CLI(`mlxcel`)와 서버(`mlxcel-server`)이며, 네이티브 데스크톱 앱이 아니라 선택적으로 쓰는 브라우저 UI를 제공합니다
+- 유지 관리 현황: 최신 안정 버전 v0.9.0은 ${formatDisplayDate('2026-11-30', 'ko')}, 더 새로운 사전 버전 v0.10.0-beta.2는 ${formatDisplayDate('2026-12-13', 'ko')}, 프로젝트 최종 업데이트는 ${formatDisplayDate('2026-12-14', 'ko')}입니다
+- **릴리스 주기가 짧습니다. 0.7부터 0.10까지 네 개 버전 계열이 2026년 9월에서 12월 사이에 공개되었습니다.** 날짜는 [GitHub 릴리스 페이지](https://github.com/lablup/mlxcel/releases)를 기준으로 합니다.
+- v0.7.0(${formatDisplayDate('2026-09-09', 'ko')})
+- DeepSeek-V4 아키텍처 지원, llama-server 호환 경로 확대, 반정밀도 관련 수정.
+- v0.8.0(${formatDisplayDate('2026-11-01', 'ko')})
+- 내장 WebUI, 이미지 생성, 대부분 모델 계열의 배치 디코딩, Windows 네이티브 빌드.
+- v0.9.0(${formatDisplayDate('2026-11-30', 'ko')}), 현재 안정 버전
+- 컨테이너 이미지와 Helm 차트, 새로 설계한 WebUI, 타입 지정 판정 모델, 서버 측 MCP 도구.
+- v0.10.0-beta.2(${formatDisplayDate('2026-12-13', 'ko')})
+- GLM-5 Next의 이미지·동영상 입력, 디스크 기반 프롬프트 캐시, 대화 기록 압축을 추가한 베타입니다.
+- 기능과 버전의 대응은 프로젝트의 [CHANGELOG](https://github.com/lablup/mlxcel/blob/main/CHANGELOG.md)와 릴리스 노트를 따릅니다.
+- **연속 배치와 캐싱** — README에 따르면 연속 배치와 프롬프트 접두사 캐싱이 기본으로 켜져 있습니다
+- **분산 추론** — 지원되는 모델 계열과 백엔드에서 텐서 병렬과 파이프라인 병렬을 사용할 수 있습니다
+- **이미지와 음악** — `generate-image`, `generate-music` 명령과 해당 서버 경로를 제공합니다
+- **내장 WebUI** — `--webui`로 모델 라이브러리, 스트리밍 채팅, 실행 현황을 바이너리에서 바로 제공합니다
+- AMD ROCm은 특정 GPU에서만 검증되었고 일부 커널은 더 느린 MLX 그래프로 대체됩니다. 사용 전에 [설치 가이드](https://github.com/lablup/mlxcel/blob/main/docs/installation.md)에서 현재 제한을 확인하시기 바랍니다.
+- **가장 빠른 방법은 Apple Silicon Mac에서 Homebrew를 사용하는 것이며, 다른 플랫폼은 릴리스 압축 파일, 컨테이너 이미지 또는 소스 빌드를 사용합니다.** 그래픽 설치 프로그램은 없습니다.
+- 사전 빌드 압축 파일(macOS, Linux)
+- [github.com/lablup/mlxcel/releases](https://github.com/lablup/mlxcel/releases/latest)
+- Homebrew(Apple Silicon, macOS 14+)
+- `brew install lablup/tap/mlxcel`
+- `cargo build --release --features rocm`
+- Homebrew tap은 Linux 빌드를 제공하지 않습니다. Linux용 CUDA 압축 파일은 CUDA 13이, ROCm 압축 파일은 ROCm 10 설치가 필요합니다. CUDA 컨테이너 이미지(`ghcr.io/lablup/mlxcel`)도 있으며, 그 안의 NVIDIA 라이브러리에는 Apache 2.0이 아니라 NVIDIA의 라이선스가 적용됩니다.
+- 실제 비용은 하드웨어(Apple Silicon Mac 또는 지원되는 NVIDIA·AMD GPU)와 모델을 저장할 디스크 공간입니다
+- Apple Silicon, CUDA·ROCm도 지원
+- 바로 내려받아 쓰는 Windows 버전이 필요한 경우: Windows에서는 소스에서 빌드해야 합니다
+- 직접 띄운 프로세스의 브라우저 화면보다 네이티브 데스크톱 채팅 앱을 원하는 경우 — [Jan](/ko/power-local-llm/jan-review) 또는 [GPT4All](/ko/power-local-llm/gpt4all-review)을 참고하시기 바랍니다
+- 실수 1: Homebrew가 Linux나 Intel Mac도 지원한다고 생각하기
+- 이 formula는 macOS 14(Sonoma) 이상의 Apple Silicon에서만 설치됩니다. Linux에서는 릴리스 압축 파일을 내려받거나 컨테이너 이미지를 사용하십시오.
+- README는 v0.7.0의 텍스트 디코딩 중앙값이 mlx-lm 0.31.3 대비 99~100%라고 보고합니다(M5 Max, M1 Ultra). 프로젝트 자체 측정값이며 체크포인트마다 다르므로 사용할 모델로 직접 측정하십시오.
+- mlxcel은 Linux와 Windows에서 실행됩니까?
+- 그렇습니다. Linux용으로는 CUDA와 x86_64 ROCm 릴리스 압축 파일이 있습니다. Windows용 압축 파일은 없어 소스에서 빌드해야 하며, AMD ROCm은 지원, NVIDIA CUDA는 실험적으로 표기되어 있습니다. GPU 기능 없이 빌드하면 CPU에서 동작하지만 검증된 대상은 아닙니다.
+- Mac에서 `brew tap lablup/tap`을 실행한 뒤 `brew install lablup/tap/mlxcel`을 실행합니다. 이후 `mlxcel run Qwen3.5-0.8B-4bit`을 실행하면 작은 모델을 내려받아 채팅이 열립니다.
+- 있습니다. `mlxcel-server --webui`를 실행하고, 출력되는 세션 키로 서버 주소의 `/webui/`를 엽니다. [Backend.AI Go](https://go.backend.ai)는 별도의 선택형 데스크톱 보조 앱입니다.
+- 저장소의 최종 업데이트는 ${formatDisplayDate('2026-12-14', 'ko')}입니다. 안정 버전은 v0.9.0이며 0.10.0 베타도 이미 태그되어 있습니다.
+- 체크포인트에 따라 비전-언어 입력, 임베딩, 리랭킹, 음성 전사, 음성 합성, 이미지 생성·편집, 음악 생성을 지원합니다.
+- https://github.com/lablup/mlxcel/releases
+- 릴리스 날짜, 내려받기용 압축 파일, 릴리스 노트.
+- 소스 코드, README, Apache 2.0 라이선스 파일.
