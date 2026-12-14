@@ -1,5 +1,5 @@
 
-## 2026-12-14 (vs HEAD)
+## 2026-12-14 (vs HEAD~1)
 - @/lib/power-local-llm/app-facts
 - OlliteRT Review: Android LLM Server on LiteRT-LM
 - OlliteRT review: the open-source Android LLM server on Google\'s LiteRT-LM. Models, RAM needs, API endpoints, APK install, security and limits.
@@ -91,8 +91,8 @@
 - Es gibt kein HTTPS: Token und Prompts laufen unverschlüsselt durch Ihr Netzwerk.
 - Für den Dauerbetrieb rät das Projekt, das Smartphone am Strom und auf einer kühlen, harten Fläche zu lassen und es auf Hitze oder einen geblähten Akku zu prüfen.
 - Nur Android, arm64-v8a. Release v0.9.7-beta.1 braucht Android 12+; der aktuelle Quellcode ergänzt experimentelle Unterstützung für Android 10 und 11, die noch in keinem Release steckt. Keine iOS-, Desktop- oder Web-Version.
-- Mit einem jungen Pre-Release-Projekt leben können und vor dem Einsatz auf GitHub nachsehen
-- Ein ausgereiftes 1.0-Release brauchen: Jedes OlliteRT-Release ist bisher als Pre-Release markiert
+- mit einem jungen Pre-Release-Projekt leben können und vor dem Einsatz auf GitHub nachsehen
+- ein ausgereiftes 1.0-Release brauchen – Jedes OlliteRT-Release ist bisher als Pre-Release markiert
 - Kein ausgereiftes 1.0-Release: v0.9.7-beta.1 ist weiterhin als Pre-Release markiert
 - Das neueste Release, v0.9.7-beta.1 vom 22. September 2026, ist als Pre-Release markiert. Prüfen Sie die Stabilität auf Ihrem eigenen Smartphone, bevor Sie darauf bauen.
 - Noch nicht. Alle Releases sind als Pre-Release markiert, auch v0.9.7-beta.1 vom 22. September 2026. Die Entwicklung läuft, mit Code-Änderungen bis zum 14. Dezember 2026.
@@ -150,8 +150,8 @@
 - Il n’y a pas de HTTPS : jetons et requêtes circulent en clair sur votre réseau.
 - En usage continu, le projet conseille de laisser le téléphone branché, sur une surface dure et fraîche, et de surveiller la chaleur ou un gonflement de la batterie.
 - Android uniquement, arm64-v8a. La version v0.9.7-beta.1 exige Android 12+ ; le code source actuel ajoute une prise en charge expérimentale d’Android 10 et 11 qui n’est dans aucune version publiée. Pas de version iOS, bureau ou web.
-- Vous acceptez un jeune projet en pré-version et vérifiez GitHub avant d’en dépendre
-- Vous avez besoin d’une version 1.0 mature : toutes les versions d’OlliteRT sont encore marquées pré-versions
+- acceptez un jeune projet en pré-version et vérifiez GitHub avant d’en dépendre
+- avez besoin d’une version 1.0 mature — toutes les versions d’OlliteRT sont encore marquées pré-versions
 - Pas une version 1.0 mature : la v0.9.7-beta.1 est toujours marquée pré-version
 - Sa dernière version, la v0.9.7-beta.1 du 22 septembre 2026, est marquée pré-version. Vérifiez la stabilité sur votre propre téléphone avant de compter dessus.
 - Pas encore. Toutes les versions sont marquées pré-versions, y compris la v0.9.7-beta.1 du 22 septembre 2026. Le développement est actif, avec des mises à jour du code jusqu’au 14 décembre 2026.
@@ -192,11 +192,11 @@
 - 常時稼働させる場合、プロジェクトは充電したまま涼しく硬い面に置き、発熱やバッテリーの膨張を確認するよう勧めています。
 - Android専用、arm64-v8a。リリースv0.9.7-beta.1はAndroid 12以上が必要です。現在のソースコードにはAndroid 10と11の実験的対応がありますが、まだリリースされていません。iOS、デスクトップ、Web版はありません。
 - プレリリース段階の新しいプロジェクトでも構わず、使う前にGitHubを確認できる
-- 成熟した1.0版が必要：OlliteRTのリリースは今のところすべてプレリリース扱いです
+- 成熟した1.0版が必要 — OlliteRTのリリースは今のところすべてプレリリース扱い
 - 成熟した1.0版ではない：v0.9.7-beta.1もプレリリース扱いです
 - 最新のv0.9.7-beta.1（2026年9月22日）はプレリリース扱いです。頼る前に自分の端末で安定性を確かめてください。
 - まだです。2026年9月22日のv0.9.7-beta.1を含め、全リリースがプレリリース扱いです。開発は活発で、2026年12月14日にもコードが更新されています。
-- 自宅ネットワークの外からOlliteRTに接続できますか？
+- 自宅ネットワークの外からOlliteRTに接続できますか?
 - サーバーは暗号化なしのHTTPのみのため、プロジェクトはポート開放ではなくTailscaleやWireGuardなどのVPNを勧めています。
 - 本家リポジトリ：README、ライセンス、ドキュメント、プライバシーポリシー。
 - リリース履歴とAPKダウンロード。最新はv0.9.7-beta.1。
@@ -233,7 +233,7 @@
 - 长时间运行时，项目建议让手机保持充电、放在阴凉坚硬的表面上，并留意发热或电池鼓包。
 - 仅限安卓，arm64-v8a。v0.9.7-beta.1需要Android 12及以上；当前源代码加入了对Android 10和11的实验性支持，但尚未发布。没有iOS、桌面或网页版。
 - 能接受一个处于预发布阶段的年轻项目，并在使用前查看GitHub
-- 需要成熟的1.0版本：OlliteRT目前所有版本都标记为预发布
+- 需要成熟的1.0版本——OlliteRT目前所有版本都标记为预发布
 - 不是成熟的1.0版本：v0.9.7-beta.1仍标记为预发布
 - 最新版本v0.9.7-beta.1（2026年9月22日）标记为预发布。依赖它之前请在自己的手机上验证稳定性。
 - 还不算。包括2026年9月22日的v0.9.7-beta.1在内，所有版本都标记为预发布。开发很活跃，2026年12月14日仍有代码更新。
@@ -428,12 +428,12 @@
 - HTTPS가 없어 토큰과 프롬프트가 네트워크에서 암호화 없이 전송됩니다.
 - 장시간 사용할 때 프로젝트는 충전기를 연결한 채 서늘하고 단단한 곳에 두고 발열이나 배터리 부풀음을 확인하라고 권합니다.
 - 안드로이드 전용, arm64-v8a. 릴리스 v0.9.7-beta.1은 Android 12 이상이 필요합니다. 현재 소스 코드에는 Android 10과 11 실험적 지원이 추가되었지만 아직 릴리스되지 않았습니다. iOS, 데스크톱, 웹 버전은 없습니다.
-- 프리릴리스 단계의 신생 프로젝트를 감수하고, 의존하기 전에 GitHub를 확인할 수 있다
-- 성숙한 1.0 버전이 필요하다: OlliteRT의 모든 릴리스는 아직 프리릴리스입니다
+- 프리릴리스 단계의 신생 프로젝트를 감수하고, 의존하기 전에 GitHub를 확인할 수 있는 경우
+- 성숙한 1.0 버전이 필요한 경우 — OlliteRT의 모든 릴리스는 아직 프리릴리스입니다
 - 성숙한 1.0 버전이 아닙니다: v0.9.7-beta.1도 프리릴리스로 표시되어 있습니다
 - 최신 릴리스 v0.9.7-beta.1(2026년 9월 22일)은 프리릴리스입니다. 의존하기 전에 본인 휴대폰에서 안정성을 확인하세요.
 - 아직 아닙니다. 2026년 9월 22일의 v0.9.7-beta.1을 포함한 모든 릴리스가 프리릴리스입니다. 개발은 활발하며 2026년 12월 14일까지 코드가 업데이트되었습니다.
-- 집 네트워크 밖에서 OlliteRT에 접속할 수 있나요?
+- 집 네트워크 밖에서 OlliteRT에 접속할 수 있습니까?
 - 서버가 암호화되지 않은 HTTP만 지원하므로, 프로젝트는 포트 포워딩 대신 Tailscale이나 WireGuard 같은 VPN을 권장합니다.
 - 공식 저장소: README, 라이선스, 문서, 개인정보처리방침.
 - 릴리스 기록과 APK 다운로드, 최신 버전 v0.9.7-beta.1.
