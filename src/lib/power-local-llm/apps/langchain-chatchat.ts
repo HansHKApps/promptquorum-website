@@ -16,7 +16,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 38644, // github.com/chatchat-space/Langchain-Chatchat, verified 2026-09-18
+  stars: 38727, // github.com/chatchat-space/Langchain-Chatchat, verified 2026-12-14
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['docs', 'chat'],
@@ -33,10 +33,10 @@ export const app: ToolRecord = {
     ko: 'LangChain 기반의 로컬 지식베이스 RAG·에이전트 앱으로, ChatGLM·Qwen 같은 로컬 모델이나 클라우드 API와 함께 사용 가능',
   },
   reviewSlug: 'langchain-chatchat-review', // dedicated PromptQuorum review — added 2026-09-18
-  pqReview: { date: '2026-09-20', version: 'v0.3.1', versionSourceUrl: 'https://github.com/chatchat-space/Langchain-Chatchat/releases/tag/v0.3.1' },
+  pqReview: { date: '2026-12-14', version: 'v0.3.1', versionSourceUrl: 'https://github.com/chatchat-space/Langchain-Chatchat/releases/tag/v0.3.1' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2025-11-10', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-14',
+  lastUpstreamUpdate: '2025-11-10', // GitHub API (last commit 2025-11-10; latest release v0.3.1 2024-07-12), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/chatchat-space/Langchain-Chatchat',
 }
