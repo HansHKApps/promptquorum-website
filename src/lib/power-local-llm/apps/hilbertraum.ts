@@ -26,7 +26,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0-or-later',
   price: 'free',
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true }, // per github.com/HilbertraumAI/HilbertRaum README: "Minimum RAM: 8 GB", GPU optional/CPU-only supported, verified 2026-09-25
-  stars: 80, // per GitHub repository page, verified 2026-09-25
+  stars: 164, // GitHub API (stargazers_count), read 2026-12-15
   addedDate: '2026-09-25',
   status: 'listed',
   uses: ['chat', 'docs', 'audio'],
@@ -51,13 +51,16 @@ export const app: ToolRecord = {
   // bundles its own runtime rather than documenting a connection to Ollama or a custom OpenAI-compatible
   // endpoint as a client, and MCP support is not mentioned anywhere in the README or site.
   compare: { builtInEngine: true, fileChat: true, voice: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-14', // GitHub API: latest commit 2026-12-14T10:21Z; latest release v0.1.66 2026-11-21; read 2026-12-15
+  // HQ: hilbertraum.ai imprint (Austrian ECG/MedienG notice) names HilbertRaum GmbH, Villefortgasse 11, 8010 Graz, Austria; managing director Vladimir Tosovic.
+  hqCountry: 'AT',
+  hqCountrySource: 'https://hilbertraum.ai/legal/imprint/',
   lastUpstreamUpdateSource: 'https://github.com/HilbertraumAI/HilbertRaum',
   reviewSlug: 'hilbertraum-review',
   pqReview: {
-    date: '2026-09-25',
-    version: '0.1.61',
+    date: '2026-12-15',
+    version: '0.1.66',
     versionSourceUrl: 'https://github.com/HilbertraumAI/HilbertRaum/releases',
   },
   verdict: 'Best for privacy-conscious users who want one portable, no-install app for offline chat, local document Q&A, and translation on their own hardware; limited by no dedicated mobile app and no Intel Mac build yet.',
