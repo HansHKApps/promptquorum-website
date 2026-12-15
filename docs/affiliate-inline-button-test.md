@@ -49,4 +49,4 @@ Wording rules: bare action phrases, no price claim, no "best / cheap / lowest / 
 - Umami: confirm `inline_arm`, `inline_group`, `inline_wording` show up in `eventdata_fields` for `affiliate_click` the same day as the deploy. Missing after 24 hours = tracking is broken: fix before the week-1 read.
 
 ## Deploy record
-Deploy time (UTC): FILLED AFTER DEPLOY.
+Deploy time (UTC): 2026-12-15 08:51 UTC (deploy commit eb9efb11b triggered; reading dates T+7 2026-12-22, T+14 2026-12-29, T+21 2027-01-05).
