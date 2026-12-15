@@ -16,13 +16,13 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // NVIDIA GPU inference/serving toolkit — VRAM floor depends entirely on the model and quantization loaded, verified 2026-09-18
-  stars: 8080, // github.com/InternLM/lmdeploy, verified via GitHub API 2026-09-18
+  stars: 8178, // github.com/InternLM/lmdeploy, GitHub API 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['serve', 'chat'],
   url: 'github.com/InternLM/lmdeploy',
   reviewSlug: 'lmdeploy-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v0.17.0', versionSourceUrl: 'https://github.com/InternLM/lmdeploy/releases/tag/v0.17.0' },
+  pqReview: { date: '2026-12-15', version: 'v0.18.0', versionSourceUrl: 'https://github.com/InternLM/lmdeploy/releases/tag/v0.18.0' },
   tagline: {
     en: 'Self-hosted toolkit for compressing, quantizing, and serving LLMs with a high-throughput OpenAI-compatible inference engine',
     de: 'Selbst gehostetes Toolkit zum Komprimieren, Quantisieren und Bereitstellen von LLMs mit einer durchsatzstarken, OpenAI-kompatiblen Inferenz-Engine',
@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { nvidiaGpu: true, distributed: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-15', // newest commit on main (GitHub API, read 2026-12-15); latest release v0.18.0 published 2026-09-28
   lastUpstreamUpdateSource: 'https://github.com/InternLM/lmdeploy',
 }

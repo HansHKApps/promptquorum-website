@@ -1,0 +1,138 @@
+
+## 2026-12-15 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- GitHub repository (bentoml/OpenLLM) shows roughly ${st.en('openllm', 'bare')} stars and 852 forks
+- GitHub repository shows roughly ${st.en('openllm', 'bare')} stars and 852 forks
+- Scale: roughly ${st.en('openllm', 'bare')} GitHub stars and 852 forks
+- OpenLLM itself is fully self-hostable — nothing about running the open-source server requires an account or a BentoML cloud subscription. BentoML\'s own marketing and docs push a second path, deployment to BentoCloud (BentoML\'s separately paid, managed hosting product), as the recommended route for
+- BentoML joins Modular — February 10, 2026
+- Modular announced that BentoML, the company behind OpenLLM, is joining Modular. Per that announcement, the BentoML open-source project continues under Apache 2.0 with unchanged documentation, community and contribution process.
+- README drops the BentoCloud deploy section — October 20, 2026
+- A documentation commit to the OpenLLM repository removed the "Deploy to BentoCloud" chapter from the README and replaced the Slack community link with a link to Modular\'s forum.
+- This review found a gap worth noting, a pattern also seen on other actively developed CLI tools: per GitHub\'s repository API, OpenLLM\'s most recent commit to the main branch was dated October 22, 2026 — well over a year after its most recent tagged release (v0.6.30, April 21, 2025). That suggests 
+- Do not confuse OpenLLM\'s free, open-source status with BentoCloud being free — they are two different things from the same company. OpenLLM is the free serving software; BentoCloud is BentoML\'s separately paid place to run it without managing your own GPUs. The current OpenLLM README no longer inc
+- This review found a gap between OpenLLM\'s most recent tagged release (v0.6.30, April 21, 2025) and its most recent GitHub commit to the main branch (October 22, 2026, per GitHub\'s API). Verify current release status directly on GitHub or PyPI before assuming feature parity with the latest commits.
+- [BentoML](https://www.bentoml.com), the company that also builds the BentoML model-serving framework and the BentoCloud managed-hosting product. The GitHub organization hosting OpenLLM\'s code is [bentoml](https://github.com/bentoml/OpenLLM). BentoML announced on February 10, 2026 that it is joining
+- The repository was created April 19, 2023, and per GitHub\'s API its most recent commit to the main branch was October 22, 2026, indicating ongoing development. Its most recent tagged release is v0.6.30 (April 21, 2025) — a gap this review notes, so verify current release status directly on GitHub o
+- https://www.modular.com/blog/bentoml-joins-modular
+- Modular\'s announcement (February 10, 2026) that BentoML is joining Modular, and that the BentoML open-source project continues under Apache 2.0.
+- Das GitHub-Repository (bentoml/OpenLLM) zeigt rund ${st.de('openllm', 'bare')} Sterne und 852 Forks
+- Das GitHub-Repository zeigt rund ${st.de('openllm', 'bare')} Sterne und 852 Forks
+- Größenordnung: rund ${st.de('openllm', 'bare')} GitHub-Sterne und 852 Forks
+- OpenLLM selbst ist vollständig selbst hostbar — für den Betrieb des quelloffenen Servers ist weder ein Konto noch ein BentoML-Cloud-Abonnement erforderlich. BentoMLs eigenes Marketing und die Dokumentation bewerben einen zweiten Weg, das Deployment auf BentoCloud (BentoMLs separat kostenpflichtiges,
+- BentoML wechselt zu Modular — 10. Februar 2026
+- Modular gab bekannt, dass BentoML, das Unternehmen hinter OpenLLM, zu Modular gehört. Laut dieser Ankündigung läuft das BentoML-Open-Source-Projekt unter Apache 2.0 weiter, mit unveränderter Dokumentation, Community und unverändertem Beitragsprozess.
+- README entfernt den BentoCloud-Deploy-Abschnitt — 20. Oktober 2026
+- Ein Dokumentations-Commit im OpenLLM-Repository entfernte das Kapitel „Deploy to BentoCloud“ aus der README und ersetzte den Slack-Community-Link durch einen Link zum Forum von Modular.
+- Diese Review fand eine erwähnenswerte Lücke, ein Muster, das auch bei anderen aktiv entwickelten CLI-Tools zu beobachten ist: Laut GitHub-API war OpenLLMs jüngster Commit im Hauptzweig am 22. Oktober 2026 — deutlich über ein Jahr nach dem jüngsten getaggten Release (v0.6.30, 21. April 2025). Das deu
+- Verwechseln Sie den kostenlosen, quelloffenen Status von OpenLLM nicht damit, dass BentoCloud kostenlos wäre — es handelt sich um zwei verschiedene Dinge desselben Unternehmens. OpenLLM ist die kostenlose Serving-Software; BentoCloud ist BentoMLs separat kostenpflichtiger Ort, um sie zu betreiben, o
+- Diese Review fand eine Lücke zwischen OpenLLMs jüngstem getaggtem Release (v0.6.30, 21. April 2025) und dem jüngsten GitHub-Commit im Hauptzweig (22. Oktober 2026, laut GitHub-API). Prüfen Sie den aktuellen Release-Status direkt auf GitHub oder PyPI, bevor Sie Feature-Parität mit den neuesten Commit
+- [BentoML](https://www.bentoml.com), das Unternehmen, das auch das BentoML-Model-Serving-Framework und das verwaltete Hosting-Produkt BentoCloud entwickelt. Die GitHub-Organisation, die OpenLLMs Code hostet, ist [bentoml](https://github.com/bentoml/OpenLLM). BentoML gab am 10. Februar 2026 bekannt, d
+- Das Repository wurde am 19. April 2023 erstellt, und laut GitHub-API war der jüngste Commit im Hauptzweig am 22. Oktober 2026 — ein Hinweis auf laufende Entwicklung. Das jüngste getaggte Release ist v0.6.30 (21. April 2025) — eine Lücke, die diese Review anmerkt; prüfen Sie den aktuellen Release-Sta
+- https://www.modular.com/blog/bentoml-joins-modular
+- Modulars Ankündigung (10. Februar 2026), dass BentoML zu Modular gehört und das BentoML-Open-Source-Projekt unter Apache 2.0 weiterläuft.
+- Le dépôt GitHub (bentoml/OpenLLM) affiche environ ${st.fr('openllm', 'bare')} étoiles et 852 forks
+- Le dépôt GitHub affiche environ ${st.fr('openllm', 'bare')} étoiles et 852 forks
+- Échelle : environ ${st.fr('openllm', 'bare')} étoiles GitHub et 852 forks
+- OpenLLM lui-même est entièrement auto-hébergeable — faire fonctionner le serveur open source ne nécessite ni compte ni abonnement cloud BentoML. Le marketing et la documentation de BentoML mettent en avant un second chemin, le déploiement vers BentoCloud (le produit d\'hébergement géré séparément pa
+- BentoML rejoint Modular — 10 février 2026
+- Modular a annoncé que BentoML, l\'entreprise derrière OpenLLM, rejoint Modular. Selon cette annonce, le projet open source BentoML se poursuit sous licence Apache 2.0, avec une documentation, une communauté et un processus de contribution inchangés.
+- Le README supprime la section de déploiement BentoCloud — 20 octobre 2026
+- Un commit de documentation dans le dépôt OpenLLM a retiré le chapitre « Deploy to BentoCloud » du README et remplacé le lien vers la communauté Slack par un lien vers le forum de Modular.
+- Cette review a relevé un écart notable, un schéma également observé sur d\'autres outils CLI activement développés : selon l\'API de dépôt de GitHub, le dernier commit d\'OpenLLM sur la branche principale date du 22 octobre 2026 — bien plus d\'un an après sa dernière version taguée (v0.6.30, 21 avri
+- Ne confondez pas le statut gratuit et open source d\'OpenLLM avec la gratuité de BentoCloud — ce sont deux choses différentes de la même entreprise. OpenLLM est le logiciel de serving gratuit ; BentoCloud est l\'endroit séparément payant de BentoML pour l\'exécuter sans gérer vos propres GPU. Le REA
+- Cette review a relevé un écart entre la dernière version taguée d\'OpenLLM (v0.6.30, 21 avril 2025) et son dernier commit GitHub sur la branche principale (22 octobre 2026, selon l\'API GitHub). Vérifiez le statut actuel des versions directement sur GitHub ou PyPI avant de supposer une parité de fon
+- [BentoML](https://www.bentoml.com), l\'entreprise qui développe aussi le framework de serving de modèles BentoML et le produit d\'hébergement géré BentoCloud. L\'organisation GitHub hébergeant le code d\'OpenLLM est [bentoml](https://github.com/bentoml/OpenLLM). BentoML a annoncé le 10 février 2026 
+- Le dépôt a été créé le 19 avril 2023, et selon l\'API GitHub, son dernier commit sur la branche principale date du 22 octobre 2026, ce qui indique un développement continu. Sa dernière version taguée est v0.6.30 (21 avril 2025) — un écart que cette review signale ; vérifiez le statut actuel des vers
+- https://www.modular.com/blog/bentoml-joins-modular
+- Annonce de Modular (10 février 2026) selon laquelle BentoML rejoint Modular et le projet open source BentoML se poursuit sous licence Apache 2.0.
+- GitHubリポジトリ（bentoml/OpenLLM）は約${st.ja('openllm', 'bare')}スター、852フォークを記録
+- GitHubリポジトリは約${st.ja('openllm', 'bare')}スター、852フォークを記録
+- 規模：約${st.ja('openllm', 'bare')}のGitHubスターと852のフォーク
+- OpenLLM自体は完全にセルフホスト可能です — オープンソースサーバーの運用にアカウントやBentoMLのクラウドサブスクリプションは一切必要ありません。BentoML自身のマーケティングやドキュメントは、本番規模での推奨ルートとして、BentoCloud（BentoMLの別料金のマネージドホスティング製品）へのデプロイという第二の経路を前面に押し出していますが、これはOpenLLM利用の必須条件ではなく、オプションの追加機能として捉えてください。BentoMLは2026年2月10日にModularへ合流すると発表した。Modularの発表によれば、BentoMLのオープンソースプロジェク
+- BentoMLがModularに合流 — 2026年2月10日
+- Modularは、OpenLLMを開発するBentoMLがModularに合流すると発表した。この発表によれば、BentoMLのオープンソースプロジェクトはApache 2.0のまま継続し、ドキュメント、コミュニティ、コントリビューションの手順も変わらない。
+- READMEからBentoCloudデプロイの節が削除 — 2026年10月20日
+- OpenLLMリポジトリへのドキュメント更新コミットで、READMEの「Deploy to BentoCloud」の章が削除され、Slackコミュニティへのリンクが Modularのフォーラムへのリンクに置き換えられた。
+- このレビューでは、他の活発に開発されているCLIツールでも見られるパターンとして、注目すべきギャップを見つけた。GitHubのリポジトリAPIによれば、OpenLLMのメインブランチへの直近のコミットは2026年10月22日で、最新のタグ付きリリース（v0.6.30、2025年4月21日）から1年以上経過している。これは、対応する新しいバージョンタグを伴わないコミット活動が続いていることを示唆する。最新タグが最新コードを反映していると仮定する前に、[GitHubのリリースページ](https://github.com/bentoml/OpenLLM/releases)または[PyPI](htt
+- OpenLLMの無料・オープンソースというステータスと、BentoCloudが無料であることを混同しないこと — これらは同じ企業の異なる2つのものである。OpenLLMは無料のサービングソフトウェアであり、BentoCloudは自分でGPUを管理せずに運用するための、BentoML別料金の場所である。現在のOpenLLMのREADMEには「Deploy to BentoCloud」の節がない。ただし`openllm deploy`コマンドはCLIのソースコードに残っており、そのヘルプテキストはBentoCloudへのデプロイを説明している。利用を前提に計画する前に、BentoMLの最新ドキュ
+- このレビューでは、OpenLLMの最新タグ付きリリース（v0.6.30、2025年4月21日）と、GitHub API上のメインブランチへの最新コミット（2026年10月22日）との間にギャップがあることを確認した。最新コミットとの機能的な一致を前提とする前に、GitHubまたはPyPIで現在のリリース状況を直接確認すること。
+- BentoMLモデルサービングフレームワークとマネージドホスティング製品BentoCloudも手がける[BentoML](https://www.bentoml.com)です。OpenLLMのコードをホストするGitHub組織は[bentoml](https://github.com/bentoml/OpenLLM)です。BentoMLは2026年2月10日にModularへ合流すると発表しました。
+- リポジトリは2023年4月19日に作成され、GitHub APIによればメインブランチへの直近のコミットは2026年10月22日で、継続的な開発を示唆しています。最新のタグ付きリリースはv0.6.30（2025年4月21日）であり、このレビューはそのギャップを指摘しています。GitHubまたはPyPIで現在のリリース状況を直接確認してください。
+- https://www.modular.com/blog/bentoml-joins-modular
+- BentoMLがModularに合流し、BentoMLのオープンソースプロジェクトがApache 2.0のまま継続するというModularの発表（2026年2月10日）。
+- GitHub仓库（bentoml/OpenLLM）约有${st.zh('openllm', 'bare')}颗星和852次分叉
+- GitHub仓库约有${st.zh('openllm', 'bare')}颗星和852次分叉
+- 规模：约有${st.zh('openllm', 'bare')}颗GitHub星标和852次分叉
+- OpenLLM本身完全可自托管——运行这个开源服务器不需要任何账号或BentoML云订阅。BentoML自己的营销和文档将另一条路径——部署到BentoCloud（BentoML单独付费的托管产品）——作为生产规模下的推荐做法进行推广，但请将其视为可选的附加项，而非使用OpenLLM的必要条件。据BentoML于2026年2月10日宣布，其已加入Modular；根据Modular的公告，BentoML开源项目继续采用Apache 2.0许可，OpenLLM README中的社区链接现已指向Modular论坛。
+- BentoML加入Modular —— 2026年2月10日
+- Modular宣布，OpenLLM背后的公司BentoML加入Modular。据该公告，BentoML开源项目继续采用Apache 2.0许可，文档、社区和贡献流程保持不变。
+- README删除BentoCloud部署章节 —— 2026年10月20日
+- OpenLLM仓库的一次文档提交从README中删除了“Deploy to BentoCloud”章节，并将Slack社区链接替换为指向Modular论坛的链接。
+- 本文发现了一个值得注意的差距，这在其他活跃开发的CLI工具上也很常见：根据GitHub仓库API，OpenLLM主分支最近一次提交发生在2026年10月22日——距离其最新的正式版本标签（v0.6.30，2025年4月21日）已超过一年。这说明代码提交活动仍在持续，只是没有对应发布新的版本标签；在假设最新标签就代表最新代码之前，请直接在[GitHub发布页面](https://github.com/bentoml/OpenLLM/releases)或[PyPI](https://pypi.org/project/openllm/)核实当前发布状态。
+- 不要把OpenLLM免费开源的属性与BentoCloud免费混为一谈——这是同一家公司旗下两个不同的东西。OpenLLM是免费的服务软件；BentoCloud则是BentoML另外收费、无需你自行管理GPU即可运行它的场所。当前的OpenLLM README已不再包含“Deploy to BentoCloud”章节；`openllm deploy`命令仍保留在CLI源代码中，其帮助文本描述的是部署到BentoCloud，因此在围绕它做规划之前，请先查看BentoML的最新文档。
+- 本文发现，OpenLLM最新的正式版本标签（v0.6.30，2025年4月21日）与其GitHub API显示的主分支最新一次提交（2026年10月22日）之间存在差距。在假设与最新提交功能一致之前，请直接在GitHub或PyPI上核实当前发布状态。
+- [BentoML](https://www.bentoml.com)，该公司同时开发BentoML模型服务框架和托管产品BentoCloud。托管OpenLLM代码的GitHub组织是[bentoml](https://github.com/bentoml/OpenLLM)。BentoML已于2026年2月10日宣布加入Modular。
+- 该仓库创建于2023年4月19日，据GitHub API显示主分支最近一次提交发生在2026年10月22日，表明开发仍在持续。其最新的正式版本标签是v0.6.30（2025年4月21日）——本文指出了这一差距，请直接在GitHub或PyPI上核实当前发布状态。
+- https://www.modular.com/blog/bentoml-joins-modular
+- Modular的公告（2026年2月10日）：BentoML加入Modular，BentoML开源项目继续采用Apache 2.0许可。
+- El repositorio de GitHub (bentoml/OpenLLM) muestra unas ${st.es('openllm', 'bare')} estrellas y 852 forks
+- El repositorio de GitHub muestra unas ${st.es('openllm', 'bare')} estrellas y 852 forks
+- Escala: unas ${st.es('openllm', 'bare')} estrellas en GitHub y 852 forks
+- OpenLLM en sí es totalmente autoalojable — ejecutar el servidor de código abierto no requiere cuenta ni suscripción a la nube de BentoML. El propio marketing y la documentación de BentoML impulsan una segunda ruta, el despliegue en BentoCloud (el producto de hosting gestionado de pago independiente 
+- BentoML se une a Modular — 10 de febrero de 2026
+- Modular anunció que BentoML, la empresa detrás de OpenLLM, se une a Modular. Según ese anuncio, el proyecto de código abierto BentoML continúa bajo Apache 2.0, con la misma documentación, comunidad y proceso de contribución.
+- El README elimina la sección de despliegue en BentoCloud — 20 de octubre de 2026
+- Un commit de documentación en el repositorio de OpenLLM eliminó el capítulo "Deploy to BentoCloud" del README y sustituyó el enlace a la comunidad de Slack por un enlace al foro de Modular.
+- Esta review encontró una brecha digna de mención, un patrón también observado en otras herramientas CLI en desarrollo activo: según la API de repositorios de GitHub, el commit más reciente de OpenLLM en la rama principal data del 22 de octubre de 2026 — bastante más de un año después de su versión e
+- No confundas el estatus gratuito y de código abierto de OpenLLM con que BentoCloud sea gratis — son dos cosas distintas de la misma empresa. OpenLLM es el software de serving gratuito; BentoCloud es el lugar de pago independiente de BentoML para ejecutarlo sin gestionar tus propias GPUs. El README a
+- Esta review encontró una brecha entre la versión etiquetada más reciente de OpenLLM (v0.6.30, 21 de abril de 2025) y su commit más reciente en la rama principal de GitHub (22 de octubre de 2026, según la API de GitHub). Verifica el estado actual de las versiones directamente en GitHub o PyPI antes d
+- [BentoML](https://www.bentoml.com), la empresa que también desarrolla el framework de serving de modelos BentoML y el producto de hosting gestionado BentoCloud. La organización de GitHub que aloja el código de OpenLLM es [bentoml](https://github.com/bentoml/OpenLLM). BentoML anunció el 10 de febrero
+- El repositorio se creó el 19 de abril de 2023, y según la API de GitHub su commit más reciente en la rama principal fue el 22 de octubre de 2026, lo que indica desarrollo continuo. Su versión etiquetada más reciente es v0.6.30 (21 de abril de 2025) — una brecha que esta review señala; verifica el es
+- https://www.modular.com/blog/bentoml-joins-modular
+- Anuncio de Modular (10 de febrero de 2026) de que BentoML se une a Modular y de que el proyecto de código abierto BentoML continúa bajo Apache 2.0.
+- O repositório no GitHub (bentoml/OpenLLM) mostra cerca de ${st.pt('openllm', 'bare')} estrelas e 852 forks
+- O repositório no GitHub mostra cerca de ${st.pt('openllm', 'bare')} estrelas e 852 forks
+- Escala: cerca de ${st.pt('openllm', 'bare')} estrelas no GitHub e 852 forks
+- O OpenLLM em si é totalmente auto-hospedável — rodar o servidor open source não exige conta nem assinatura de nuvem da BentoML. O próprio marketing e a documentação da BentoML promovem um segundo caminho, o deploy no BentoCloud (o produto de hospedagem gerenciada pago separadamente da BentoML), como
+- BentoML se une à Modular — 10 de fevereiro de 2026
+- A Modular anunciou que a BentoML, empresa por trás do OpenLLM, está se juntando à Modular. Segundo esse anúncio, o projeto de código aberto BentoML continua sob Apache 2.0, com a mesma documentação, comunidade e processo de contribuição.
+- README remove a seção de deploy no BentoCloud — 20 de outubro de 2026
+- Um commit de documentação no repositório do OpenLLM removeu o capítulo "Deploy to BentoCloud" do README e trocou o link da comunidade no Slack por um link para o fórum da Modular.
+- Esta review encontrou uma lacuna digna de nota, um padrão também visto em outras ferramentas de CLI ativamente desenvolvidas: segundo a API de repositórios do GitHub, o commit mais recente do OpenLLM na branch principal foi em 22 de outubro de 2026 — bem mais de um ano após sua versão com tag mais r
+- Não confunda o status gratuito e open source do OpenLLM com o BentoCloud ser gratuito — são duas coisas diferentes da mesma empresa. OpenLLM é o software de serving gratuito; BentoCloud é o lugar pago à parte da BentoML para rodá-lo sem gerenciar suas próprias GPUs. O README atual do OpenLLM não inc
+- Esta review encontrou uma lacuna entre a versão com tag mais recente do OpenLLM (v0.6.30, 21 de abril de 2025) e seu commit mais recente na branch principal do GitHub (22 de outubro de 2026, segundo a API do GitHub). Verifique o status atual das releases diretamente no GitHub ou no PyPI antes de sup
+- [BentoML](https://www.bentoml.com), a empresa que também desenvolve o framework de serving de modelos BentoML e o produto de hospedagem gerenciada BentoCloud. A organização no GitHub que hospeda o código do OpenLLM é [bentoml](https://github.com/bentoml/OpenLLM). A BentoML anunciou em 10 de fevereir
+- O repositório foi criado em 19 de abril de 2023, e segundo a API do GitHub, seu commit mais recente na branch principal foi em 22 de outubro de 2026, indicando desenvolvimento contínuo. Sua versão com tag mais recente é v0.6.30 (21 de abril de 2025) — uma lacuna que esta review aponta; verifique o s
+- https://www.modular.com/blog/bentoml-joins-modular
+- Anúncio da Modular (10 de fevereiro de 2026) de que a BentoML está se juntando à Modular e de que o projeto de código aberto BentoML continua sob Apache 2.0.
+- مستودع GitHub (bentoml/OpenLLM) يُظهر نحو ${st.ar('openllm', 'bare')} نجمة و852 تفرعًا
+- مستودع GitHub يُظهر نحو ${st.ar('openllm', 'bare')} نجمة و852 تفرعًا
+- الحجم: نحو ${st.ar('openllm', 'bare')} نجمة على GitHub و852 تفرعًا
+- OpenLLM نفسه قابل للاستضافة الذاتية بالكامل — تشغيل الخادم مفتوح المصدر لا يتطلب حسابًا ولا اشتراكًا سحابيًا من BentoML. يروّج تسويق BentoML ووثائقها لمسار ثانٍ، وهو النشر على BentoCloud (منتج الاستضافة المُدارة المدفوع بشكل منفصل من BentoML)، باعتباره المسار الموصى به لمقياس الإنتاج — اعتبِر ذلك إض
+- انضمام BentoML إلى Modular — 10 فبراير 2026
+- أعلنت Modular أن BentoML، الشركة المطورة لـ OpenLLM، تنضم إلى Modular. ووفق هذا الإعلان، يستمر مشروع BentoML مفتوح المصدر بموجب Apache 2.0 مع بقاء التوثيق والمجتمع وعملية المساهمة دون تغيير.
+- إزالة قسم نشر BentoCloud من README — 20 أكتوبر 2026
+- أزال commit توثيقي في مستودع OpenLLM فصل "Deploy to BentoCloud" من README، واستبدل رابط مجتمع Slack برابط منتدى Modular.
+- وجدت هذه المراجعة فجوة جديرة بالملاحظة، وهو نمط لوحظ أيضًا في أدوات سطر أوامر أخرى قيد التطوير النشط: وفق واجهة برمجة تطبيقات مستودعات GitHub، كان آخر التزام (commit) لـ OpenLLM في الفرع الرئيسي بتاريخ 22 أكتوبر 2026 — أي بعد أكثر من عام من أحدث إصدار موسوم له (v0.6.30، 21 أبريل 2025). يشير هذا إلى 
+- لا تخلط بين وضع OpenLLM المجاني والمفتوح المصدر وبين كون BentoCloud مجانيًا — فهما شيئان مختلفان من نفس الشركة. OpenLLM هو برنامج التقديم المجاني؛ وBentoCloud هو المكان المدفوع بشكل منفصل من BentoML لتشغيله دون إدارة وحدات معالجة الرسوميات الخاصة بك بنفسك. لم يعد README الحالي لـ OpenLLM يتضمن قسم "
+- وجدت هذه المراجعة فجوة بين أحدث إصدار موسوم لـ OpenLLM (v0.6.30، 21 أبريل 2025) وأحدث التزام (commit) له في الفرع الرئيسي على GitHub (22 أكتوبر 2026، وفق واجهة برمجة تطبيقات GitHub). تحقّق من حالة الإصدار الحالية مباشرة على GitHub أو PyPI قبل افتراض تكافؤ المزايا مع أحدث الالتزامات.
+- [BentoML](https://www.bentoml.com)، الشركة التي تطوّر أيضًا إطار عمل BentoML لتقديم النماذج ومنتج الاستضافة المُدارة BentoCloud. مؤسسة GitHub التي تستضيف كود OpenLLM هي [bentoml](https://github.com/bentoml/OpenLLM). أعلنت BentoML في 10 فبراير 2026 انضمامها إلى Modular.
+- أُنشئ المستودع في 19 أبريل 2023، ووفق واجهة برمجة تطبيقات GitHub، كان آخر التزام (commit) له في الفرع الرئيسي في 22 أكتوبر 2026، ما يشير إلى تطوير مستمر. أحدث إصدار موسوم له هو v0.6.30 (21 أبريل 2025) — وهي فجوة تشير إليها هذه المراجعة؛ تحقّق من حالة الإصدار الحالية مباشرة على GitHub أو PyPI.
+- https://www.modular.com/blog/bentoml-joins-modular
+- إعلان Modular (10 فبراير 2026) بانضمام BentoML إلى Modular واستمرار مشروع BentoML مفتوح المصدر بموجب Apache 2.0.
+- GitHub 저장소(bentoml/OpenLLM)는 약 ${st.ko('openllm', 'bare')}개의 스타와 852개의 포크를 기록
+- GitHub 저장소는 약 ${st.ko('openllm', 'bare')}개의 스타와 852개의 포크를 기록하고 있습니다
+- 규모: 약 ${st.ko('openllm', 'bare')}개의 GitHub 스타와 852개의 포크
+- OpenLLM 자체는 완전히 셀프호스팅이 가능합니다 — 오픈소스 서버를 운영하는 데 계정이나 BentoML 클라우드 구독이 전혀 필요하지 않습니다. BentoML 자체 마케팅과 문서는 프로덕션 규모에서의 권장 경로로 BentoCloud(BentoML이 별도로 유료 제공하는 매니지드 호스팅 제품) 배포라는 두 번째 경로를 강조하지만, 이는 OpenLLM 사용의 필수 조건이 아니라 선택적 부가 기능으로 여기시기 바랍니다. BentoML은 2026년 2월 10일 Modular에 합류한다고 발표했습니다. Modular의 발표에 따르면 Be
+- BentoML, Modular에 합류 — 2026년 2월 10일
+- Modular는 OpenLLM을 만드는 BentoML이 Modular에 합류한다고 발표했습니다. 이 발표에 따르면 BentoML 오픈소스 프로젝트는 Apache 2.0으로 계속되며, 문서와 커뮤니티, 기여 절차는 그대로입니다.
+- README에서 BentoCloud 배포 섹션 삭제 — 2026년 10월 20일
+- OpenLLM 저장소의 문서 커밋으로 README의 "Deploy to BentoCloud" 장이 삭제되었고, Slack 커뮤니티 링크가 Modular 포럼 링크로 교체되었습니다.
+- 이 리뷰는 다른 활발히 개발되는 CLI 도구에서도 볼 수 있는 패턴인, 주목할 만한 간극을 발견했습니다. GitHub 저장소 API에 따르면 OpenLLM의 메인 브랜치 가장 최근 커밋은 2026년 10월 22일로, 가장 최근 태그 릴리스(v0.6.30, 2025년 4월 21일)보다 1년 넘게 지난 시점입니다. 이는 대응하는 새 버전 태그 없이 커밋 활동이 계속되고 있음을 시사합니다. 최신 태그가 최신 코드를 반영한다고 가정하기 전에, [GitHub 릴리스 페이지](https://github.com/bentoml/OpenLLM/re
+- OpenLLM의 무료 오픈소스 상태와 BentoCloud가 무료라는 것을 혼동하지 마세요 — 이 둘은 같은 회사가 제공하는 서로 다른 것입니다. OpenLLM은 무료 서빙 소프트웨어이며, BentoCloud는 직접 GPU를 관리하지 않고 이를 운영할 수 있는, BentoML이 별도로 유료 제공하는 장소입니다. 현재 OpenLLM README에는 "Deploy to BentoCloud" 섹션이 더 이상 없습니다. `openllm deploy` 명령은 CLI 소스 코드에 여전히 남아 있으며 도움말 텍스트가 BentoCloud 배포를 설
+- 이 리뷰는 OpenLLM의 가장 최근 태그 릴리스(v0.6.30, 2025년 4월 21일)와 GitHub API 기준 메인 브랜치 가장 최근 커밋(2026년 10월 22일) 사이에 간극이 있음을 발견했습니다. 최신 커밋과 기능이 동일하다고 가정하기 전에 GitHub나 PyPI에서 현재 릴리스 상태를 직접 확인하세요.
+- BentoML 모델 서빙 프레임워크와 매니지드 호스팅 제품 BentoCloud도 함께 만드는 [BentoML](https://www.bentoml.com)입니다. OpenLLM의 코드를 호스팅하는 GitHub 조직은 [bentoml](https://github.com/bentoml/OpenLLM)입니다. BentoML은 2026년 2월 10일 Modular에 합류한다고 발표했습니다.
+- 저장소는 2023년 4월 19일에 생성되었으며, GitHub API에 따르면 메인 브랜치 가장 최근 커밋은 2026년 10월 22일로 지속적인 개발이 이루어지고 있음을 보여줍니다. 가장 최근 태그 릴리스는 v0.6.30(2025년 4월 21일)이며, 이 리뷰는 이 간극을 지적합니다. GitHub나 PyPI에서 현재 릴리스 상태를 직접 확인하세요.
+- https://www.modular.com/blog/bentoml-joins-modular
+- BentoML이 Modular에 합류하며 BentoML 오픈소스 프로젝트가 Apache 2.0으로 계속된다는 Modular의 발표(2026년 2월 10일)입니다.
