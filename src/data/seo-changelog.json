@@ -106442,5 +106442,50 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "78f99e97-751f-4964-9a0f-f9549b70473e",
+    "slug": "/power-local-llm/return-editor-review",
+    "date": "2026-12-15T18:26:18.032Z",
+    "fields": [
+      {
+        "field": "seoTitle (en)",
+        "old": "Return Editor Review: Local AI Contract Review",
+        "new": "Return Editor Review: Local AI Contract Review App"
+      },
+      {
+        "field": "metaDescription (de)",
+        "old": "170 chars",
+        "new": "149 chars, within budget"
+      },
+      {
+        "field": "seoTitle (es)",
+        "old": "Análisis de Return Editor: revisión de contratos con IA local",
+        "new": "Análisis de Return Editor: contratos con IA local gratis"
+      },
+      {
+        "field": "seoTitle (pt)",
+        "old": "Análise do Return Editor: revisão de contratos com IA local",
+        "new": "Análise do Return Editor: contratos com IA local grátis"
+      },
+      {
+        "field": "metaDescription (es/pt)",
+        "old": "159/158 chars",
+        "new": "150/149 chars"
+      }
+    ],
+    "reason": "Data-free meta review (GSC: 136 impressions, 1 click, no usable target queries): length-budget fixes in en/de/es/pt; body refresh to version 1.6.1",
+    "queries": [
+      "return editor review",
+      "editor review"
+    ],
+    "baseline": {
+      "position": 9.38,
+      "impressions": 136,
+      "clicks": 1,
+      "ctr": 0.007352941176470588,
+      "period": "2026-09-17..2026-12-15"
+    },
+    "deployedAt": null
   }
 ]

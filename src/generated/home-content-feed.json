@@ -41638,16 +41638,16 @@
     "title": "Return Editor Review: Local-First AI Contract Review for Mac and Windows",
     "excerpt": "Return Editor review: a desktop app for Mac and Windows with contract risk flags, cited answers and a free local AI. Privacy, pricing, limits.",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Return-Editor-Rezension: Lokale KI zur Vertragsprüfung für Mac und Windows",
-    "excerpt": "Return-Editor-Rezension: Desktop-Vertragsprüfung für Mac und Windows mit Risikomarkierungen, zitierten Antworten und kostenloser lokaler KI. Datenschutz, Preise, Grenzen.",
+    "excerpt": "Return-Editor-Rezension: Vertragsprüfung für Mac und Windows mit Risikomarkierungen, zitierten Antworten und kostenloser lokaler KI. Preise, Grenzen.",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/de/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
@@ -41656,7 +41656,7 @@
     "title": "Avis Return Editor : revue de contrats par IA locale pour Mac et Windows",
     "excerpt": "Avis Return Editor : revue de contrats sur Mac et Windows avec alertes de risque, réponses citées et IA locale gratuite. Confidentialité, prix, limites.",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/fr/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
@@ -41665,7 +41665,7 @@
     "title": "Return Editorレビュー：MacとWindowsで使えるローカルAI契約書レビュー",
     "excerpt": "Return Editorレビュー：MacとWindowsの契約書レビューアプリ。リスク表示、出典付き回答、無料のローカルAI。プライバシー、料金、制約を解説。",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/ja/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
@@ -41674,25 +41674,25 @@
     "title": "Return Editor 评测：适用于 Mac 和 Windows 的本地 AI 合同审查",
     "excerpt": "Return Editor 评测：适用于 Mac 和 Windows 的合同审查应用，含风险标记、带引用的回答和免费本地 AI。隐私、定价与局限。",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/zh/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Análisis de Return Editor: revisión de contratos con IA local para Mac y Windows",
-    "excerpt": "Análisis de Return Editor: revisión de contratos en Mac y Windows con alertas de riesgo, respuestas citadas e IA local gratuita. Privacidad, precios y límites.",
+    "excerpt": "Análisis de Return Editor: revisión de contratos en Mac y Windows con alertas de riesgo, respuestas citadas e IA local gratuita. Privacidad y precios.",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/es/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise do Return Editor: revisão de contratos com IA local para Mac e Windows",
-    "excerpt": "Análise do Return Editor: revisão de contratos no Mac e no Windows com alertas de risco, respostas citadas e IA local gratuita. Privacidade, preços e limites.",
+    "excerpt": "Análise do Return Editor: revisão de contratos no Mac e no Windows com alertas de risco, respostas citadas e IA local gratuita. Privacidade e preços.",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/pt/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
@@ -41701,7 +41701,7 @@
     "title": "مراجعة Return Editor: مراجعة العقود بالذكاء الاصطناعي المحلي لنظامي Mac وWindows",
     "excerpt": "مراجعة Return Editor: مراجعة عقود لـ Mac وWindows مع تنبيهات مخاطر وإجابات موثّقة وذكاء اصطناعي محلي مجاني. الخصوصية والأسعار والحدود.",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/ar/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
@@ -41710,7 +41710,7 @@
     "title": "Return Editor 리뷰: Mac과 Windows용 로컬 AI 계약서 검토",
     "excerpt": "Return Editor 리뷰: Mac과 Windows용 계약서 검토 앱. 위험 표시, 출처 인용 답변, 무료 로컬 AI. 개인정보, 가격, 한계를 정리했습니다.",
     "publishDate": "2026-10-10",
-    "dateModified": "2026-10-16",
+    "dateModified": "2026-12-15",
     "url": "/ko/power-local-llm/return-editor-review",
     "cluster": "power-local-llm"
   },
