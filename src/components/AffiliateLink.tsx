@@ -8,6 +8,7 @@ import { deviceForName, isDeviceButtonPage } from '@/lib/device-links'
 import { localizeProviderUrl } from '@/lib/provider-locale-urls'
 import { pictureButtonFor } from '@/lib/picture-buttons'
 import { PictureButtonsContext } from '@/components/PictureButtonsContext'
+import { inlineButtonArmFor, inlineButtonWording } from '@/lib/inline-button-test'
 import {
   AFFILIATE_LINK_MARKER,
   getAffiliateProduct,
@@ -103,6 +104,12 @@ export function AffiliateLink({
   const product = productKey ? getAffiliateProduct(productKey) : undefined
   const pictureOn = useContext(PictureButtonsContext)
   const pathname = usePathname() ?? ''
+  // In-text button test (docs/affiliate-inline-button-test.md): the arm comes from the English page path, so every template and locale agrees.
+  const test = inlineButtonArmFor(pathname)
+  const wording = inlineButtonWording(test.arm, lang)
+  // T0 shows the old purple button; the provider link itself stays identical in every arm.
+  const showPicture = pictureOn && test.group !== 'T0'
+  const testAttrs = { 'data-arm': test.inTest ? test.arm : 'none', 'data-wording': wording ?? '' }
   // Local-language page of the provider when one exists (owner rule: local versions always).
   const resolvedUrl = localizeProviderUrl(url ?? product?.url ?? '', lang, pictureOn) || undefined
   const resolvedName = productName ?? product?.label
@@ -121,7 +128,9 @@ export function AffiliateLink({
 
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     trackAffiliateClick({
-      format: e.currentTarget.classList.contains('affiliate-picture-button') ? 'picture' : 'text',
+      format: (e.currentTarget.dataset.format as 'text' | 'picture' | 'picture-text' | 'picture-small' | undefined) ?? (e.currentTarget.classList.contains('affiliate-picture-button') ? 'picture' : 'text'),
+      arm: e.currentTarget.dataset.arm,
+      wording: e.currentTarget.dataset.wording,
       placement: e.currentTarget.dataset.placement,
       url: resolvedUrl,
       productName: resolvedName,
@@ -145,6 +154,8 @@ export function AffiliateLink({
         rel={affiliateRelFor(resolvedUrl)}
         onClick={handleClick}
         data-placement={placement}
+        data-format="picture"
+        {...testAttrs}
         aria-label={resolvedName}
         className="affiliate-link group relative block aspect-video w-full min-w-0 overflow-hidden rounded-2xl no-underline"
       >
@@ -175,35 +186,54 @@ export function AffiliateLink({
     )
   }
 
-  if (variant === 'button' && pictureOn) {
+  if (variant === 'button' && showPicture) {
     // Small InVideo picture button (320x50): picture only, no label / price / tagline. Whole picture is the link.
     // Sits next to its siblings at the same level when the row is wide enough (parent is a flex-wrap row) and wraps when not.
     const pb = pictureButtonFor(resolvedName, resolvedUrl)
     if (pb) {
+      const small = test.group === 'S' && !!wording
+      const withText = test.group === 'W' && !!wording
+      const format = small ? 'picture-small' : withText ? 'picture-text' : 'picture'
       return (
-        <span className="inline-flex max-w-full">
+        <span className="inline-flex max-w-full items-start self-start">
           <a
             href={resolvedUrl}
             target="_blank"
             rel={affiliateRelFor(resolvedUrl)}
             onClick={handleClick}
             data-placement={placement}
-            aria-label={pb.alt}
-            className="affiliate-link affiliate-picture-button block w-[320px] max-w-full overflow-hidden rounded-lg no-underline"
+            data-format={format}
+            {...testAttrs}
+            aria-label={wording ? `${pb.alt}: ${wording}` : pb.alt}
+            className={`affiliate-link affiliate-picture-button relative block max-w-full overflow-hidden no-underline ${
+              small ? 'w-[200px] rounded-xl shadow-sm ring-1 ring-white/10 transition hover:brightness-110 hover:shadow-md' : 'w-[320px] rounded-lg'
+            }`}
             style={{ aspectRatio: '32 / 5' }}
           >
             <img
               src={pb.src1x}
-              srcSet={`${pb.src1x} 320w, ${pb.src2x} 640w`}
-              sizes="320px"
+              srcSet={small ? undefined : `${pb.src1x} 320w, ${pb.src2x} 640w`}
+              sizes={small ? '200px' : '320px'}
               alt={pb.alt}
-              width={640}
-              height={100}
+              width={small ? 320 : 640}
+              height={small ? 50 : 100}
               loading="lazy"
               decoding="async"
               className="block h-full w-full object-cover"
               style={BUTTON_FEATHER_STYLE}
             />
+            {wording ? (
+              // Action wording is real HTML on top of the picture (name left in the picture, action right). Physical right/left on purpose:
+              // the picture is not mirrored on RTL pages, so the pill must stay on the side without the brand name.
+              <span
+                aria-hidden="true"
+                className={`pointer-events-none absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-white/95 font-semibold leading-tight text-slate-900 shadow ${
+                  small ? 'max-w-[52%] px-1.5 py-px text-[10px] leading-[11px]' : 'max-w-[50%] px-2.5 py-0.5 text-[12px]'
+                }`}
+              >
+                {wording}
+              </span>
+            ) : null}
           </a>
         </span>
       )
@@ -219,6 +249,8 @@ export function AffiliateLink({
           rel={affiliateRelFor(resolvedUrl)}
           onClick={handleClick}
           data-placement={placement}
+          data-format="text"
+          {...testAttrs}
           className="affiliate-link inline-flex items-center gap-1.5 rounded-md bg-primary px-3 py-1.5 text-sm font-medium text-white no-underline hover:bg-primary/90"
         >
           <ShoppingBagIcon />
@@ -240,6 +272,8 @@ export function AffiliateLink({
       rel={affiliateRelFor(resolvedUrl)}
       onClick={handleClick}
       data-placement={placement}
+      data-format="text"
+      {...testAttrs}
       className="affiliate-link inline-flex items-center gap-1 font-medium text-primary hover:underline"
     >
       <ShoppingBagIcon />
