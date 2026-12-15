@@ -548,6 +548,7 @@ https://www.promptquorum.com/power-local-llm/localmind-review
 https://www.promptquorum.com/power-local-llm/localmindai-review
 https://www.promptquorum.com/power-local-llm/loci-ai-hands-on-test
 https://www.promptquorum.com/power-local-llm/loci-ai-review-offline-local-ai
+https://www.promptquorum.com/power-local-llm/locul-review
 https://www.promptquorum.com/power-local-llm/logseq-copilot-review
 https://www.promptquorum.com/power-local-llm/logseq-review
 https://www.promptquorum.com/power-local-llm/longmemory-review
