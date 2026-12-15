@@ -28,8 +28,12 @@ export interface AffiliateClickParams {
   lang: string
   /** data-placement of the clicked link (top-box, table, inline, footer); defaults to "inline". */
   placement?: string
-  /** 'picture' = small InVideo picture button, 'text' = text link or purple button. Absent in events from before 2026-12-06. */
-  format?: 'picture' | 'text'
+  /** 'picture' = 320x50 picture button, 'picture-text' = picture + action wording, 'picture-small' = small picture + wording, 'text' = text link or purple button. Absent in events from before 2026-12-06. */
+  format?: 'picture' | 'picture-text' | 'picture-small' | 'text'
+  /** In-text button test arm of the page (P0 T0 W1-W3 S1-S3), or 'none' for pages outside the test (docs/affiliate-inline-button-test.md). */
+  arm?: string
+  /** Wording shown on the clicked button (W / S arms), '' otherwise. */
+  wording?: string
 }
 
 // Bare hostnames (no leading "www.") of known retailers / vendors. Used by
@@ -161,6 +165,12 @@ export const affiliateDisclosureFor = (lang: string, pageHasMonetisedLinks: bool
   return table[lang] ?? table['en']
 }
 
+/** Added 2026-12-16 (additive): in-text button test props. inline_arm = P0/T0/W1-W3/S1-S3 or 'none' (page outside the test). */
+export const inlineTestProps = (arm?: string, wording?: string): { inline_arm: string; inline_group: string; inline_wording: string } => {
+  const a = arm || 'none'
+  return { inline_arm: a, inline_group: a === 'none' ? 'none' : a.charAt(0) === 'W' || a.charAt(0) === 'S' ? a.charAt(0) : a, inline_wording: wording ?? '' }
+}
+
 /**
  * Fire an `affiliate_click` event to Umami. Never fires for an on-page anchor or other same-site link — those
  * are navigation, not a click on a third-party product/retailer link, and `partner` must always be a real
@@ -196,6 +206,7 @@ export function trackAffiliateClick(p: AffiliateClickParams): void {
     button_format: p.format ?? 'text',
     page_format: `${typeof window !== 'undefined' ? window.location.pathname : ''}|${p.format ?? 'text'}`,
     page_tag: `${typeof window !== 'undefined' ? window.location.pathname : ''}|${isMonetisedUrl(p.url) ? 'tag' : 'notag'}`,
+    ...inlineTestProps(p.arm, p.wording),
     ...testClickProps(),
   }
 

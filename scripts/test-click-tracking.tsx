@@ -49,6 +49,27 @@ async function main() {
     assert.equal(d.page_tag, '/power-local-llm/x|tag')
   })
 
+  t('in-text button test props: arm, group and wording on the SAME affiliate_click event; button_format picture-small / picture-text', () => {
+    const s = stub('/de/power-local-llm/runpod-review')
+    trackAffiliateClick({ ...base, url: 'https://www.runpod.io/de', format: 'picture-small', arm: 'S2', wording: 'Preise ansehen' })
+    trackAffiliateClick({ ...base, url: 'https://www.runpod.io/de', format: 'picture-text', arm: 'W1', wording: 'Preis prüfen' })
+    trackAffiliateClick({ ...base, url: 'https://www.runpod.io/de', format: 'text', arm: 'T0', wording: '' })
+    const [a, b, c] = s.calls.map((x) => x.data)
+    assert.equal(s.calls.length, 3)
+    assert.deepEqual([a.button_format, a.inline_arm, a.inline_group, a.inline_wording], ['picture-small', 'S2', 'S', 'Preise ansehen'])
+    assert.deepEqual([b.button_format, b.inline_arm, b.inline_group, b.inline_wording], ['picture-text', 'W1', 'W', 'Preis prüfen'])
+    assert.deepEqual([c.button_format, c.inline_arm, c.inline_group, c.inline_wording], ['text', 'T0', 'T0', ''])
+    assert.equal(a.page_format, '/de/power-local-llm/runpod-review|picture-small') // composite value keeps working
+    assert.equal(a.placement, 'inline') // existing keys unchanged
+  })
+
+  t('page outside the test reports inline_arm none', () => {
+    const s = stub('/power-local-llm/x')
+    trackAffiliateClick({ ...base, url: 'https://www.runpod.io' })
+    assert.equal(s.calls[0].data.inline_arm, 'none')
+    assert.equal(s.calls[0].data.inline_group, 'none')
+  })
+
   t('format absent (old callers) counts as text', () => {
     const s = stub('/power-local-llm/x')
     trackAffiliateClick({ ...base, url: 'https://www.runpod.io' })
