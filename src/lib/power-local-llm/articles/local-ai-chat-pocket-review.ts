@@ -9,17 +9,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    last_full_refresh: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-en.webp',
     title: 'Local AI Chat Pocket Review: Offline LLM and Image Chat for iPhone and iPad',
-    seoTitle: 'Local AI Chat Pocket Review: Offline LLM Chat for iPhone and iPad',
+    seoTitle: 'Local AI Chat Pocket Review: iPhone Offline LLM App',
     intro:
       'Local AI Chat - pocket, which its own site calls Pocket, is an iPhone and iPad app that downloads open language models to the device, generates images, and chats with no connection. This review covers what its App Store listing, product site and privacy policy document, what is unclear, and how it compares with other iOS local-AI apps.',
     metaDescription:
-      'Local AI Chat Pocket review: iPhone and iPad app for offline on-device LLM and image chat. Pricing from $6.99 weekly, iOS 18.6 requirement, privacy policy and cloud option, limits, alternatives.',
+      'Local AI Chat Pocket review: freemium iPhone and iPad app for offline LLM and image chat. Pricing, iOS 18.6 requirement, privacy policy, limits.',
     twitterDescription:
       'Local AI Chat Pocket review: a freemium iOS/iPadOS app for offline on-device models and image generation. Pricing, requirements, privacy policy, limits, and alternatives.',
     audience:
@@ -53,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Needs iOS or iPadOS 18.6 or later; the listing also shows visionOS 2.6 or later.',
           'Closed source; the privacy policy lists anonymous telemetry and an optional, off-by-default cloud mode.',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -204,6 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Local AI Chat - pocket is free to download, with in-app purchases listed at $6.99 weekly, $14.99 monthly and $99.99 yearly.** Neither the listing nor the site says what the paid tiers unlock, so check the paywall in the app before relying on a feature.',
           'The listing says "zero data collection" and that your data never leaves the device. The privacy policy, effective February 17, 2026, is more detailed: it describes minimal anonymized telemetry, crash and performance data kept for up to 12 months, and says chats and personal content stay on the device by default.',
           'The policy also describes an optional cloud processing mode, off by default, that would send text, images and chats to the third-party provider TogetherAI. The policy does not cover subscription payments. The app is closed source and this review did not inspect network traffic, so these statements are the developer\'s own.',
+          'The policy also lists optional iCloud sync, which stores chats in your own iCloud account, and optional Health, Reminders and Calendar access; according to the policy, that data goes to the cloud provider only if cloud mode is on. It names TogetherAI as the provider in its provider and data-transfer sections but lists OpenRouter and Groq in its retention section, so check which provider applies before turning cloud mode on. The terms of use are governed by German law, with the courts of Demmin named as exclusive venue.',
         ],
       },
       tradeOffs: {
@@ -255,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[Locally AI](/power-local-llm/locally-ai-review)',
             'Platforms': 'iOS, Mac',
-            'Price and license': 'Freemium, closed source',
+            'Price and license': 'Free, closed source',
             'Model source': 'In-app model catalog',
             'Key difference': 'Also on Mac; no image generation is listed',
           },
@@ -327,6 +329,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Which models can I run?',
             a: 'The listing names Llama, Gemma, Qwen, Mistral, Phi, OpenELM and Deepseek models, mostly 4-bit builds, plus image models.',
           },
+          {
+            q: 'Does Local AI Chat Pocket send my data to the cloud?',
+            a: 'Not by default. Per the privacy policy, content stays on the device while the optional cloud mode is off; when it is on, your prompts and, if you grant access, Health, Reminders and Calendar data can go to a third-party provider. The terms of use name TogetherAI for the case where no local model is installed.',
+          },
+          {
+            q: 'Where is the developer based?',
+            a: 'The App Store lists Rica Harz as the seller. The privacy policy names Rica Harz as data controller, and the terms of use state German law and the courts of Demmin; no postal address was found.',
+          },
         ],
       },
       verdict: {
@@ -352,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Locally AI Review](/power-local-llm/locally-ai-review) — a freemium on-device app for iPhone, iPad and Mac.',
+          '[Locally AI Review](/power-local-llm/locally-ai-review) — a free on-device app for iPhone, iPad and Mac.',
           '[Private Mind Review](/power-local-llm/private-mind-review) — an open-source offline chat app for iPhone and Android.',
           '[Oscilla Review](/power-local-llm/oscilla-review) — an iOS app with a fixed catalog of on-device models.',
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — open-source on-device chat for iOS and Android.',
@@ -365,17 +375,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-de.webp',
     title: 'Local AI Chat Pocket Rezension: Offline-LLM und Bild-Chat für iPhone und iPad',
-    seoTitle: 'Local AI Chat Pocket Rezension: Offline-LLM-Chat für iPhone und iPad',
+    seoTitle: 'Local AI Chat Pocket Test: Offline-LLM-App für iPhone',
     intro:
       'Local AI Chat - pocket, auf der eigenen Website Pocket genannt, ist eine iPhone- und iPad-App, die offene Sprachmodelle auf das Gerät lädt, Bilder erzeugt und ohne Verbindung chattet. Diese Rezension beschreibt, was App-Store-Eintrag, Produktwebsite und Datenschutzerklärung dokumentieren, was unklar bleibt und wie die App im Vergleich zu anderen lokalen KI-Apps für iOS abschneidet.',
     metaDescription:
-      'Local AI Chat Pocket Rezension: iPhone- und iPad-App für Offline-LLM- und Bild-Chat auf dem Gerät. Preise ab $6.99 pro Woche, iOS-18.6-Voraussetzung, Datenschutzerklärung und Cloud-Option, Grenzen, Alternativen.',
+      'Local AI Chat Pocket im Test: iPhone- und iPad-App für Offline-LLM- und Bild-Chat. Preise, iOS-18.6-Voraussetzung, Datenschutz, Grenzen, Alternativen.',
     twitterDescription:
       'Local AI Chat Pocket Rezension: eine Freemium-App für iOS/iPadOS für Offline-Modelle auf dem Gerät und Bilderzeugung. Preise, Anforderungen, Datenschutzerklärung, Grenzen und Alternativen.',
     audience:
@@ -409,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Benötigt iOS oder iPadOS 18.6 oder neuer; der Eintrag zeigt außerdem visionOS 2.6 oder neuer.',
           'Nicht quelloffen; die Datenschutzerklärung nennt anonyme Telemetrie und einen optionalen, standardmäßig deaktivierten Cloud-Modus.',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -446,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Getestete Version: 0.5.6, wie im [App-Store-Eintrag](https://apps.apple.com/us/app/local-ai-chat-pocket/id6476791661) angezeigt.',
+          'Betrachtete Version: 0.5.6, wie im [App-Store-Eintrag](https://apps.apple.com/us/app/local-ai-chat-pocket/id6476791661) angezeigt.',
           'Preis: kostenloser Download; In-App-Käufe sind mit $6.99 pro Woche, $14.99 pro Monat und $99.99 pro Jahr gelistet.',
           'Plattform: iOS und iPadOS 18.6 oder neuer; der Eintrag zeigt außerdem visionOS 2.6 oder neuer.',
           'Besondere Funktionen: breite Modellliste, Bilderzeugung, Integration mit Kurzbefehlen, bearbeitbarer System-Prompt.',
@@ -560,6 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Local AI Chat - pocket lässt sich kostenlos herunterladen; In-App-Käufe sind mit $6.99 pro Woche, $14.99 pro Monat und $99.99 pro Jahr gelistet.** Weder der Eintrag noch die Website nennen, was die Bezahlstufen freischalten, prüfen Sie daher die Paywall in der App, bevor Sie sich auf eine Funktion verlassen.',
           'Der Eintrag spricht von „zero data collection“ (englisches Zitat aus dem Eintrag; sinngemäß: keine Datenerhebung) und sagt, Ihre Daten verließen das Gerät nie. Die Datenschutzerklärung mit Stand 17. Februar 2026 ist detaillierter: Sie beschreibt minimale anonymisierte Telemetrie, Absturz- und Leistungsdaten, die bis zu 12 Monate gespeichert werden, und sagt, Chats und persönliche Inhalte blieben standardmäßig auf dem Gerät.',
           'Die Erklärung beschreibt außerdem einen optionalen Cloud-Verarbeitungsmodus, standardmäßig deaktiviert, der Text, Bilder und Chats an den Drittanbieter TogetherAI senden würde. Die Erklärung behandelt keine Abonnementzahlungen. Die App ist nicht quelloffen, und diese Rezension hat den Netzwerkverkehr nicht untersucht, die Angaben stammen also vom Entwickler selbst.',
+          'Die Richtlinie nennt außerdem eine optionale iCloud-Synchronisierung, die Chats in Ihrem eigenen iCloud-Konto speichert, sowie optionalen Zugriff auf Health, Erinnerungen und Kalender; laut Richtlinie gehen diese Daten nur dann an den Cloud-Anbieter, wenn der Cloud-Modus aktiviert ist. Als Anbieter nennt sie in den Abschnitten zu Anbietern und Datenübermittlung TogetherAI, im Abschnitt zur Speicherdauer dagegen OpenRouter und Groq; prüfen Sie daher vor dem Aktivieren, welcher Anbieter gilt. Die Nutzungsbedingungen unterliegen deutschem Recht, als ausschließlicher Gerichtsstand ist Demmin genannt.',
         ],
       },
       tradeOffs: {
@@ -611,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[Locally AI](/de/power-local-llm/locally-ai-review)',
             'Plattformen': 'iOS, Mac',
-            'Preis und Lizenz': 'Freemium, Closed Source',
+            'Preis und Lizenz': 'Kostenlos, Closed Source',
             'Modellquelle': 'Modellkatalog in der App',
             'Wichtigster Unterschied': 'Auch für Mac; keine Bilderzeugung gelistet',
           },
@@ -683,6 +694,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Welche Modelle kann ich ausführen?',
             a: 'Der Eintrag nennt Modelle von Llama, Gemma, Qwen, Mistral, Phi, OpenELM und Deepseek, überwiegend als 4-Bit-Varianten, sowie Bildmodelle.',
           },
+          {
+            q: 'Sendet Local AI Chat Pocket meine Daten in die Cloud?',
+            a: 'Standardmäßig nicht. Laut Datenschutzerklärung bleiben Inhalte auf dem Gerät, solange der optionale Cloud-Modus ausgeschaltet ist; ist er eingeschaltet, können Ihre Eingaben und – bei erteilter Freigabe – Daten aus Health, Erinnerungen und Kalender an einen Drittanbieter gehen. Die Nutzungsbedingungen nennen TogetherAI für den Fall, dass kein lokales Modell installiert ist.',
+          },
+          {
+            q: 'Wo sitzt der Entwickler?',
+            a: 'Der App Store nennt Rica Harz als Anbieter. Die Datenschutzerklärung führt Rica Harz als Verantwortlichen auf, und die Nutzungsbedingungen nennen deutsches Recht und die Gerichte in Demmin; eine Postanschrift wurde nicht gefunden.',
+          },
         ],
       },
       verdict: {
@@ -708,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Locally-AI-Rezension](/de/power-local-llm/locally-ai-review) — eine Freemium-On-Device-App für iPhone, iPad und Mac.',
+          '[Locally-AI-Rezension](/de/power-local-llm/locally-ai-review) — eine kostenlose On-Device-App für iPhone, iPad und Mac.',
           '[Private-Mind-Rezension](/de/power-local-llm/private-mind-review) — eine quelloffene Offline-Chat-App für iPhone und Android.',
           '[Oscilla-Rezension](/de/power-local-llm/oscilla-review) — eine iOS-App mit festem Katalog von On-Device-Modellen.',
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — quelloffener On-Device-Chat für iOS und Android.',
@@ -721,17 +740,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-fr.webp',
     title: 'Avis Local AI Chat Pocket: chat LLM et images hors ligne pour iPhone et iPad',
-    seoTitle: 'Avis Local AI Chat Pocket: chat LLM hors ligne pour iPhone et iPad',
+    seoTitle: 'Avis Local AI Chat Pocket : LLM hors ligne sur iPhone',
     intro:
       'Local AI Chat - pocket, que son propre site appelle Pocket, est une application iPhone et iPad qui télécharge des modèles de langage ouverts sur l\'appareil, génère des images et permet de discuter sans connexion. Cet avis couvre ce que documentent sa fiche App Store, son site officiel et sa politique de confidentialité, ce qui reste flou, et la comparaison avec d\'autres applications d\'IA locale pour iOS.',
     metaDescription:
-      'Avis Local AI Chat Pocket : application iPhone et iPad pour chat LLM et images hors ligne sur l\'appareil. Tarifs dès $6.99 par semaine, prérequis iOS 18.6, confidentialité et mode cloud, limites, alternatives.',
+      'Avis Local AI Chat Pocket : application iPhone et iPad de chat LLM et images hors ligne. Tarifs, prérequis iOS 18.6, confidentialité, limites, options.',
     twitterDescription:
       'Avis Local AI Chat Pocket : une application iOS/iPadOS freemium pour modèles hors ligne sur l\'appareil et génération d\'images. Tarifs, configuration requise, confidentialité, limites et alternatives.',
     audience:
@@ -765,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nécessite iOS ou iPadOS 18.6 ou ultérieur ; la fiche indique aussi visionOS 2.6 ou ultérieur.',
           'Code source fermé ; la politique de confidentialité mentionne une télémétrie anonyme et un mode cloud facultatif, désactivé par défaut.',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -916,6 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Local AI Chat - pocket se télécharge gratuitement, avec des achats intégrés listés à $6.99 par semaine, $14.99 par mois et $99.99 par an.** Ni la fiche ni le site n\'indiquent ce que débloquent les offres payantes ; vérifiez donc l\'écran d\'achat dans l\'application avant de compter sur une fonctionnalité.',
           'La fiche affirme « zero data collection » (citation en anglais de la fiche : aucune collecte de données) et que vos données ne quittent jamais l\'appareil. La politique de confidentialité, en vigueur depuis le 17 février 2026, est plus détaillée : elle décrit une télémétrie anonymisée minimale, des données de plantage et de performance conservées jusqu\'à 12 mois, et indique que les conversations et contenus personnels restent par défaut sur l\'appareil.',
           'La politique décrit aussi un mode de traitement cloud facultatif, désactivé par défaut, qui enverrait textes, images et conversations au fournisseur tiers TogetherAI. La politique ne couvre pas les paiements d\'abonnement. L\'application est à code source fermé et cet avis n\'a pas inspecté le trafic réseau ; ces déclarations sont donc celles du développeur.',
+          'La politique mentionne aussi une synchronisation iCloud facultative, qui enregistre les discussions dans votre propre compte iCloud, ainsi qu\'un accès facultatif à Santé, Rappels et Calendrier ; selon elle, ces données ne sont envoyées au fournisseur cloud que si le mode cloud est activé. Elle nomme TogetherAI comme fournisseur dans ses sections sur les fournisseurs et les transferts, mais OpenRouter et Groq dans sa section sur la conservation ; vérifiez donc quel fournisseur s\'applique avant d\'activer le mode cloud. Les conditions d\'utilisation relèvent du droit allemand, avec les tribunaux de Demmin désignés comme seuls compétents.',
         ],
       },
       tradeOffs: {
@@ -967,7 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Application': '[Locally AI](/fr/power-local-llm/locally-ai-review)',
             'Plateformes': 'iOS, Mac',
-            'Prix et licence': 'Freemium, code source fermé',
+            'Prix et licence': 'Gratuit, code source fermé',
             'Source des modèles': 'Catalogue de modèles intégré',
             'Différence clé': 'Aussi sur Mac ; aucune génération d\'images listée',
           },
@@ -1039,6 +1059,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Quels modèles puis-je exécuter ?',
             a: 'La fiche cite des modèles Llama, Gemma, Qwen, Mistral, Phi, OpenELM et Deepseek, pour la plupart en versions 4 bits, ainsi que des modèles d\'images.',
           },
+          {
+            q: 'Local AI Chat Pocket envoie-t-il mes données dans le cloud ?',
+            a: 'Pas par défaut. Selon la politique de confidentialité, les contenus restent sur l\'appareil tant que le mode cloud facultatif est désactivé ; une fois activé, vos messages et, si vous l\'autorisez, des données de Santé, Rappels et Calendrier peuvent partir vers un fournisseur tiers. Les conditions d\'utilisation citent TogetherAI lorsqu\'aucun modèle local n\'est installé.',
+          },
+          {
+            q: 'Où le développeur est-il établi ?',
+            a: 'L\'App Store indique Rica Harz comme vendeur. La politique de confidentialité désigne Rica Harz comme responsable du traitement, et les conditions d\'utilisation citent le droit allemand et les tribunaux de Demmin ; aucune adresse postale n\'a été trouvée.',
+          },
         ],
       },
       verdict: {
@@ -1064,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Avis Locally AI](/fr/power-local-llm/locally-ai-review) — une application freemium sur l\'appareil pour iPhone, iPad et Mac.',
+          '[Avis Locally AI](/fr/power-local-llm/locally-ai-review) — une application gratuite sur l\'appareil pour iPhone, iPad et Mac.',
           '[Avis Private Mind](/fr/power-local-llm/private-mind-review) — une application de chat hors ligne open source pour iPhone et Android.',
           '[Avis Oscilla](/fr/power-local-llm/oscilla-review) — une application iOS avec un catalogue fixe de modèles sur l\'appareil.',
           '[Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — chat open source sur l\'appareil pour iOS et Android.',
@@ -1077,17 +1105,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-ja.webp',
     title: 'Local AI Chat Pocketレビュー:iPhoneとiPad向けのオフラインLLM・画像チャットアプリ',
-    seoTitle: 'Local AI Chat Pocketレビュー:iPhoneとiPad向けオフラインLLMチャット',
+    seoTitle: 'Local AI Chat Pocket:iPhone向け評価',
     intro:
       'Local AI Chat - pocket(公式サイトではPocketと呼ばれています)は、オープンな言語モデルを端末にダウンロードし、画像を生成し、接続なしでチャットできるiPhoneとiPad向けアプリです。本レビューでは、App Storeの掲載情報、公式サイト、プライバシーポリシーに記載されている内容、不明な点、そして他のiOS向けローカルAIアプリとの比較を扱います。',
     metaDescription:
-      'Local AI Chat Pocketレビュー:オフラインのオンデバイスLLMと画像チャットに対応するiPhoneとiPad向けアプリ。料金は週額$6.99から、iOS 18.6の要件、プライバシーポリシーとクラウドモード、制約、代替アプリを解説。',
+      'Local AI Chat Pocketレビュー:iPhoneとiPadで使うオフラインLLM・画像チャットアプリ。料金、iOS 18.6の要件、プライバシー、制約、代替アプリを解説。',
     twitterDescription:
       'Local AI Chat Pocketレビュー:オフラインのオンデバイスモデルと画像生成に対応するフリーミアムのiOS/iPadOSアプリ。料金、要件、プライバシーポリシー、制約、代替アプリを解説。',
     audience:
@@ -1121,7 +1149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'iOSまたはiPadOS 18.6以降が必要。掲載情報にはvisionOS 2.6以降も表示されている。',
           'クローズドソース。プライバシーポリシーには、匿名のテレメトリと、初期状態でオフの任意のクラウドモードが記載されている。',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -1272,6 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Local AI Chat - pocketはダウンロード無料で、アプリ内課金は週額$6.99、月額$14.99、年額$99.99と記載されています。** 掲載情報にも公式サイトにも、有料プランで何が使えるようになるかは記載がないため、機能を当てにする前にアプリ内の課金画面を確認してください。',
           '掲載情報は「zero data collection」(データ収集ゼロ)とし、データが端末の外に出ることはないと説明しています。これは英語の掲載文の引用で、日本語訳は参考訳です。2026年2月17日施行のプライバシーポリシーはより詳細で、最小限の匿名化されたテレメトリ、最長12か月保持されるクラッシュデータとパフォーマンスデータについて記し、チャットと個人のコンテンツは初期状態では端末内にとどまると述べています。',
           'ポリシーはさらに、初期状態ではオフの任意のクラウド処理モードについても記しており、これを使うとテキスト、画像、チャットが第三者プロバイダーのTogetherAIに送信されます。ポリシーはサブスクリプションの支払いについては扱っていません。アプリはクローズドソースであり、本レビューではネットワーク通信を検査していないため、これらの記述は開発者自身によるものです。',
+          'ポリシーにはほかに、チャットを自分のiCloudアカウントに保存する任意のiCloud同期と、ヘルスケア、リマインダー、カレンダーへの任意のアクセスも記載されています。ポリシーによれば、これらのデータはクラウドモードをオンにした場合にのみクラウド事業者へ送信されます。提供事業者として、事業者とデータ移転の項ではTogetherAIを挙げ、保持期間の項ではOpenRouterとGroqを挙げているため、クラウドモードを有効にする前にどの事業者が適用されるか確認してください。利用規約の準拠法はドイツ法で、専属的な管轄裁判所はDemmin(デミン)の裁判所と記載されています。',
         ],
       },
       tradeOffs: {
@@ -1323,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': '[Locally AI](/ja/power-local-llm/locally-ai-review)',
             'プラットフォーム': 'iOS、Mac',
-            '価格とライセンス': 'フリーミアム、クローズドソース',
+            '価格とライセンス': '無料、クローズドソース',
             'モデルの接続元': 'アプリ内のモデルカタログ',
             '主な違い': 'Macにも対応。画像生成の記載なし',
           },
@@ -1395,6 +1424,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'どのモデルを実行できますか?',
             a: '掲載情報には、Llama、Gemma、Qwen、Mistral、Phi、OpenELM、Deepseekのモデル(大半は4ビット版)と、画像モデルが挙げられています。',
           },
+          {
+            q: 'Local AI Chat Pocketはデータをクラウドに送りますか?',
+            a: '既定では送りません。プライバシーポリシーによれば、任意のクラウドモードがオフの間、コンテンツは端末内にとどまります。オンにすると、入力内容や、許可した場合はヘルスケア・リマインダー・カレンダーのデータが第三者の事業者に送られることがあります。利用規約には、ローカルモデルが入っていない場合にTogetherAIを使うと記載されています。',
+          },
+          {
+            q: '開発者はどこにいますか?',
+            a: 'App StoreではRica Harzが販売元です。プライバシーポリシーはRica Harzをデータ管理者とし、利用規約はドイツ法とDemmin(デミン)の裁判所を挙げています。郵送先の住所は見つかりませんでした。',
+          },
         ],
       },
       verdict: {
@@ -1420,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — iPhone、iPad、Mac向けのフリーミアムのオンデバイスアプリ。',
+          '[Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — iPhone、iPad、Mac向けの無料のオンデバイスアプリ。',
           '[Private Mindレビュー](/ja/power-local-llm/private-mind-review) — iPhoneとAndroid向けのオープンソースのオフラインチャットアプリ。',
           '[Oscillaレビュー](/ja/power-local-llm/oscilla-review) — オンデバイスモデルの固定カタログを備えたiOSアプリ。',
           '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — iOSとAndroid向けのオープンソースのオンデバイスチャット。',
@@ -1433,17 +1470,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-zh.webp',
     title: 'Local AI Chat Pocket评测：适用于iPhone和iPad的离线大模型与图像聊天',
-    seoTitle: 'Local AI Chat Pocket评测：iPhone和iPad离线大模型聊天',
+    seoTitle: 'Local AI Chat Pocket评测：iPhone离线',
     intro:
       'Local AI Chat - pocket（其官方网站称之为Pocket）是一款iPhone和iPad应用，可把开源语言模型下载到设备上，生成图像，并在无网络时聊天。本评测介绍它的App Store页面、官方网站和隐私政策记载了什么、哪些地方不明确，以及它与其他iOS本地AI应用的对比。',
     metaDescription:
-      'Local AI Chat Pocket评测：支持设备端离线大模型和图像聊天的iPhone和iPad应用。每周$6.99起的定价、iOS 18.6要求、隐私政策与云端选项、局限、替代方案。',
+      'Local AI Chat Pocket评测：支持设备端离线大模型和图像聊天的iPhone和iPad应用。定价、iOS 18.6要求、隐私政策、局限和替代方案。',
     twitterDescription:
       'Local AI Chat Pocket评测：免费增值的iOS/iPadOS应用，支持离线设备端模型和图像生成。定价、设备要求、隐私政策、局限和替代方案。',
     audience:
@@ -1477,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '需要iOS或iPadOS 18.6或更高版本；页面还显示支持visionOS 2.6或更高版本。',
           '闭源；隐私政策列出了匿名遥测数据和一个可选、默认关闭的云端模式。',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -1628,6 +1665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Local AI Chat - pocket免费下载，应用内购买列为每周$6.99、每月$14.99和每年$99.99。** 应用页面和网站都没有说明付费档位解锁了什么，因此在依赖某项功能之前，请先在应用内查看付费墙。',
           '应用页面写有“zero data collection”（零数据收集，引自英文页面），并称您的数据不会离开设备。2026年2月17日生效的隐私政策则更为详细：它提到收集最少量的匿名遥测数据，崩溃和性能数据最长保留12个月，并称聊天和个人内容默认保留在设备上。',
           '该政策还描述了一个可选的云端处理模式，默认关闭，开启后会把文本、图像和聊天发送给第三方服务商TogetherAI。该政策不涵盖订阅付款。该应用是闭源的，本评测没有检查网络流量，因此这些说法来自开发者自己。',
+          '该政策还提到可选的 iCloud 同步(把聊天保存到你自己的 iCloud 账户)以及可选的“健康”“提醒事项”“日历”访问;按政策所述,只有开启云模式时,这些数据才会发送给云服务提供商。政策在服务商和数据传输部分写的是 TogetherAI,在保存期限部分却写的是 OpenRouter 和 Groq,因此开启云模式前请先确认实际适用哪一家。使用条款适用德国法律,并指定 Demmin 的法院为专属管辖。',
         ],
       },
       tradeOffs: {
@@ -1679,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)',
             '平台': 'iOS、Mac',
-            '价格与许可证': '免费增值，闭源',
+            '价格与许可证': '免费，闭源',
             '模型来源': '应用内模型目录',
             '主要区别': '同时支持Mac；未列出图像生成',
           },
@@ -1751,6 +1789,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '我可以运行哪些模型？',
             a: '页面点名了Llama、Gemma、Qwen、Mistral、Phi、OpenELM和Deepseek模型，大多为4位量化版本，此外还有图像模型。',
           },
+          {
+            q: 'Local AI Chat Pocket 会把我的数据发送到云端吗?',
+            a: '默认不会。根据隐私政策,只要可选的云模式保持关闭,内容就留在设备上;开启后,你输入的内容以及(在你授权的情况下)“健康”“提醒事项”“日历”数据可能发送给第三方服务商。使用条款提到,没有安装本地模型时会使用 TogetherAI。',
+          },
+          {
+            q: '开发者位于哪里?',
+            a: 'App Store 将 Rica Harz 列为销售方。隐私政策把 Rica Harz 列为数据控制者,使用条款提到适用德国法律并由 Demmin 的法院管辖;没有找到邮寄地址。',
+          },
         ],
       },
       verdict: {
@@ -1776,7 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Locally AI评测](/zh/power-local-llm/locally-ai-review) — 适用于iPhone、iPad和Mac的免费增值设备端应用。',
+          '[Locally AI评测](/zh/power-local-llm/locally-ai-review) — 适用于iPhone、iPad和Mac的免费设备端应用。',
           '[Private Mind评测](/zh/power-local-llm/private-mind-review) — 适用于iPhone和Android的开源离线聊天应用。',
           '[Oscilla评测](/zh/power-local-llm/oscilla-review) — 内置固定设备端模型目录的iOS应用。',
           '[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review) — 适用于iOS和Android的开源设备端聊天应用。',
@@ -1789,17 +1835,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-es.webp',
     title: 'Reseña de Local AI Chat Pocket: chat de LLM e imágenes sin conexión para iPhone y iPad',
-    seoTitle: 'Reseña de Local AI Chat Pocket: chat LLM sin conexión para iPhone y iPad',
+    seoTitle: 'Reseña de Local AI Chat Pocket: LLM sin conexión en iPhone',
     intro:
       'Local AI Chat - pocket, a la que su propio sitio llama Pocket, es una app para iPhone y iPad que descarga modelos abiertos de lenguaje en el dispositivo, genera imágenes y chatea sin conexión. Esta reseña explica qué documentan su ficha de la App Store, su sitio oficial y su política de privacidad, qué queda poco claro y cómo se compara con otras apps de IA local para iOS.',
     metaDescription:
-      'Reseña de Local AI Chat Pocket: app para iPhone y iPad con chat de LLM e imágenes sin conexión en el dispositivo. Precios desde $6.99 semanales, requisito de iOS 18.6, política de privacidad y modo nube, límites, alternativas.',
+      'Reseña de Local AI Chat Pocket: app para iPhone y iPad de chat LLM e imágenes sin conexión. Precios, requisito de iOS 18.6, privacidad, límites.',
     twitterDescription:
       'Reseña de Local AI Chat Pocket: una app freemium de iOS/iPadOS con modelos sin conexión en el dispositivo y generación de imágenes. Precios, requisitos, política de privacidad, límites y alternativas.',
     audience:
@@ -1833,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Requiere iOS o iPadOS 18.6 o posterior; la ficha muestra además visionOS 2.6 o posterior.',
           'Código cerrado; la política de privacidad menciona telemetría anónima y un modo nube opcional, desactivado por defecto.',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -1984,6 +2030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Local AI Chat - pocket se descarga gratis, con compras dentro de la app a $6.99 semanales, $14.99 mensuales y $99.99 anuales.** Ni la ficha ni el sitio dicen qué desbloquean los niveles de pago, así que revisa el muro de pago en la app antes de depender de una función.',
           'La ficha dice «zero data collection» (cero recopilación de datos; cita de la ficha en inglés) y que tus datos nunca salen del dispositivo. La política de privacidad, vigente desde el 17 de febrero de 2026, es más detallada: describe telemetría mínima y anonimizada, datos de fallos y rendimiento conservados hasta 12 meses, y dice que los chats y el contenido personal permanecen por defecto en el dispositivo.',
           'La política describe también un modo opcional de procesamiento en la nube, desactivado por defecto, que enviaría texto, imágenes y chats al proveedor externo TogetherAI. La política no cubre los pagos de suscripción. La app es de código cerrado y esta reseña no inspeccionó el tráfico de red, así que estas afirmaciones son del propio desarrollador.',
+          'La política también menciona una sincronización opcional con iCloud, que guarda tus chats en tu propia cuenta de iCloud, y un acceso opcional a Salud, Recordatorios y Calendario; según la política, esos datos solo se envían al proveedor en la nube si activas el modo en la nube. Nombra a TogetherAI como proveedor en sus secciones de proveedores y transferencias, pero a OpenRouter y Groq en la sección de conservación; comprueba qué proveedor se aplica antes de activar el modo en la nube. Los términos de uso se rigen por la ley alemana, con los tribunales de Demmin como únicos competentes.',
         ],
       },
       tradeOffs: {
@@ -2035,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[Locally AI](/es/power-local-llm/locally-ai-review)',
             'Plataformas': 'iOS, Mac',
-            'Precio y licencia': 'Freemium, código cerrado',
+            'Precio y licencia': 'Gratis, código cerrado',
             'Origen de los modelos': 'Catálogo de modelos en la app',
             'Diferencia clave': 'También en Mac; no figura generación de imágenes',
           },
@@ -2107,6 +2154,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Qué modelos puedo ejecutar?',
             a: 'La ficha nombra modelos Llama, Gemma, Qwen, Mistral, Phi, OpenELM y Deepseek, sobre todo en versiones de 4 bits, además de modelos de imagen.',
           },
+          {
+            q: '¿Local AI Chat Pocket envía mis datos a la nube?',
+            a: 'No por defecto. Según la política de privacidad, el contenido se queda en el dispositivo mientras el modo en la nube opcional esté desactivado; si lo activas, tus mensajes y, si das permiso, datos de Salud, Recordatorios y Calendario pueden enviarse a un proveedor externo. Los términos de uso citan a TogetherAI cuando no hay ningún modelo local instalado.',
+          },
+          {
+            q: '¿Dónde está el desarrollador?',
+            a: 'La App Store indica a Rica Harz como vendedor. La política de privacidad nombra a Rica Harz como responsable del tratamiento y los términos de uso citan la ley alemana y los tribunales de Demmin; no se encontró una dirección postal.',
+          },
         ],
       },
       verdict: {
@@ -2132,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — una app freemium en el dispositivo para iPhone, iPad y Mac.',
+          '[Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — una app gratuita en el dispositivo para iPhone, iPad y Mac.',
           '[Reseña de Private Mind](/es/power-local-llm/private-mind-review) — una app de chat sin conexión de código abierto para iPhone y Android.',
           '[Reseña de Oscilla](/es/power-local-llm/oscilla-review) — una app de iOS con un catálogo fijo de modelos en el dispositivo.',
           '[Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — chat en el dispositivo de código abierto para iOS y Android.',
@@ -2145,17 +2200,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-pt.webp',
     title: 'Análise do Local AI Chat Pocket: chat offline com LLM e imagens no iPhone e iPad',
-    seoTitle: 'Análise do Local AI Chat Pocket: chat de LLM offline no iPhone e iPad',
+    seoTitle: 'Análise do Local AI Chat Pocket: LLM offline no iPhone',
     intro:
       'O Local AI Chat - pocket, que o próprio site chama de Pocket, é um aplicativo para iPhone e iPad que baixa modelos abertos de linguagem para o aparelho, gera imagens e conversa sem conexão. Esta análise cobre o que a ficha dele na App Store, o site oficial e a política de privacidade documentam, o que fica pouco claro e como ele se compara a outros aplicativos de IA local para iOS.',
     metaDescription:
-      'Análise do Local AI Chat Pocket: app para iPhone e iPad com chat de LLM e imagens offline no dispositivo. Preços a partir de $6.99 por semana, exigência do iOS 18.6, política de privacidade, modo na nuvem, limites e alternativas.',
+      'Análise do Local AI Chat Pocket: app para iPhone e iPad de chat LLM e imagens offline. Preços, exigência do iOS 18.6, privacidade, limites e alternativas.',
     twitterDescription:
       'Análise do Local AI Chat Pocket: um app iOS/iPadOS freemium com modelos offline no dispositivo e geração de imagens. Preços, requisitos, política de privacidade, limites e alternativas.',
     audience:
@@ -2189,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Exige iOS ou iPadOS 18.6 ou posterior; a ficha também mostra visionOS 2.6 ou posterior.',
           'Código fechado; a política de privacidade cita telemetria anônima e um modo opcional na nuvem, desativado por padrão.',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -2340,6 +2395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Local AI Chat - pocket é gratuito para baixar, com compras no aplicativo listadas a $6.99 por semana, $14.99 por mês e $99.99 por ano.** Nem a ficha nem o site dizem o que os planos pagos liberam, então confira a tela de assinatura no aplicativo antes de contar com algum recurso.',
           'A ficha diz "zero data collection" (nenhuma coleta de dados), citação em inglês, e que os seus dados nunca saem do aparelho. A política de privacidade, em vigor desde 17 de fevereiro de 2026, é mais detalhada: descreve telemetria anonimizada mínima e dados de falhas e desempenho guardados por até 12 meses, e diz que conversas e conteúdo pessoal ficam no aparelho por padrão.',
           'A política também descreve um modo opcional de processamento na nuvem, desativado por padrão, que enviaria texto, imagens e conversas ao provedor terceiro TogetherAI. A política não cobre os pagamentos de assinatura. O aplicativo é de código fechado e esta análise não inspecionou o tráfego de rede, então essas afirmações são do próprio desenvolvedor.',
+          'A política também cita a sincronização opcional com o iCloud, que guarda seus chats na sua própria conta do iCloud, e o acesso opcional a Saúde, Lembretes e Calendário; segundo ela, esses dados só vão para o provedor na nuvem se o modo nuvem estiver ativado. Ela nomeia a TogetherAI como provedor nas seções sobre provedores e transferências, mas a OpenRouter e a Groq na seção sobre retenção; confira qual provedor vale antes de ativar o modo nuvem. Os termos de uso são regidos pela lei alemã, com os tribunais de Demmin indicados como foro exclusivo.',
         ],
       },
       tradeOffs: {
@@ -2391,7 +2447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Aplicativo': '[Locally AI](/pt/power-local-llm/locally-ai-review)',
             'Plataformas': 'iOS, Mac',
-            'Preço e licença': 'Freemium, código fechado',
+            'Preço e licença': 'Gratuito, código fechado',
             'Fonte de modelos': 'Catálogo de modelos no app',
             'Diferença-chave': 'Também no Mac; nenhuma geração de imagens é listada',
           },
@@ -2463,6 +2519,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Quais modelos posso executar?',
             a: 'A ficha cita modelos Llama, Gemma, Qwen, Mistral, Phi, OpenELM e Deepseek, em sua maioria de 4 bits, além de modelos de imagem.',
           },
+          {
+            q: 'O Local AI Chat Pocket envia meus dados para a nuvem?',
+            a: 'Não por padrão. Segundo a política de privacidade, o conteúdo fica no dispositivo enquanto o modo nuvem opcional estiver desativado; se você o ativar, suas mensagens e, se você permitir, dados de Saúde, Lembretes e Calendário podem ir para um provedor terceiro. Os termos de uso citam a TogetherAI quando nenhum modelo local está instalado.',
+          },
+          {
+            q: 'Onde fica o desenvolvedor?',
+            a: 'A App Store lista Rica Harz como vendedor. A política de privacidade nomeia Rica Harz como controlador dos dados, e os termos de uso citam a lei alemã e os tribunais de Demmin; nenhum endereço postal foi encontrado.',
+          },
         ],
       },
       verdict: {
@@ -2488,7 +2552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — um aplicativo freemium no dispositivo para iPhone, iPad e Mac.',
+          '[Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — um aplicativo gratuito no dispositivo para iPhone, iPad e Mac.',
           '[Análise do Private Mind](/pt/power-local-llm/private-mind-review) — um app de chat offline de código aberto para iPhone e Android.',
           '[Análise do Oscilla](/pt/power-local-llm/oscilla-review) — um aplicativo iOS com um catálogo fixo de modelos no dispositivo.',
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — chat de código aberto no dispositivo para iOS e Android.',
@@ -2501,17 +2565,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-ar.webp',
     title: 'مراجعة Local AI Chat Pocket: دردشة نماذج لغوية وصور دون إنترنت للآيفون والآيباد',
-    seoTitle: 'مراجعة Local AI Chat Pocket: دردشة نماذج لغوية دون إنترنت للآيفون والآيباد',
+    seoTitle: 'مراجعة Local AI Chat Pocket: دردشة LLM دون إنترنت',
     intro:
       'Local AI Chat - pocket، ويسميه موقعه الرسمي Pocket، تطبيق للآيفون والآيباد ينزّل نماذج لغوية مفتوحة إلى الجهاز، ويولّد الصور، ويتيح الدردشة دون اتصال بالإنترنت. تتناول هذه المراجعة ما توثّقه صفحة التطبيق على App Store والموقع الرسمي وسياسة الخصوصية، وما هو غير واضح، ومقارنته بتطبيقات الذكاء الاصطناعي المحلي الأخرى على iOS.',
     metaDescription:
-      'مراجعة Local AI Chat Pocket: تطبيق للآيفون والآيباد للدردشة مع نماذج لغوية وصور على الجهاز دون إنترنت. الأسعار من $6.99 أسبوعيًا، ومتطلب iOS 18.6، وسياسة الخصوصية وخيار السحابة، والقيود والبدائل.',
+      'مراجعة Local AI Chat Pocket: تطبيق للآيفون والآيباد لدردشة النماذج اللغوية والصور دون إنترنت. الأسعار، ومتطلب iOS 18.6، والخصوصية، والقيود والبدائل.',
     twitterDescription:
       'مراجعة Local AI Chat Pocket: تطبيق iOS/iPadOS مجاني مع مشتريات داخل التطبيق لتشغيل نماذج وتوليد صور على الجهاز دون إنترنت. الأسعار والمتطلبات وسياسة الخصوصية والقيود والبدائل.',
     audience:
@@ -2545,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يتطلب iOS أو iPadOS بالإصدار 18.6 أو أحدث؛ وتُظهر الصفحة أيضًا visionOS 2.6 أو أحدث.',
           'مغلق المصدر؛ وتذكر سياسة الخصوصية بيانات قياس مجهولة ووضعًا سحابيًا اختياريًا مطفأً افتراضيًا.',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -2696,6 +2760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تنزيل Local AI Chat - pocket مجاني، وتُدرج المشتريات داخل التطبيق بسعر $6.99 أسبوعيًا و$14.99 شهريًا و$99.99 سنويًا.** لا تذكر الصفحة ولا الموقع ما تفتحه الشرائح المدفوعة، لذا افحص شاشة الدفع في التطبيق قبل الاعتماد على ميزة ما.',
           'تقول الصفحة "zero data collection" (دون أي جمع للبيانات) وإن بياناتك لا تغادر الجهاز أبدًا؛ والعبارة مقتبسة من الصفحة الإنجليزية. أما سياسة الخصوصية السارية من 17 فبراير 2026 فهي أكثر تفصيلًا: تصف بيانات قياس مجهولة في حدها الأدنى وبيانات أعطال وأداء تُحفظ حتى 12 شهرًا، وتقول إن المحادثات والمحتوى الشخصي تبقى على الجهاز افتراضيًا.',
           'وتصف السياسة أيضًا وضع معالجة سحابية اختياريًا، مطفأً افتراضيًا، يرسل النصوص والصور والمحادثات إلى مزوّد خارجي هو TogetherAI. ولا تغطي السياسة مدفوعات الاشتراك. والتطبيق مغلق المصدر ولم تفحص هذه المراجعة حركة الشبكة، لذا فإن هذه البيانات هي أقوال المطوّر نفسه.',
+          'تذكر السياسة أيضًا مزامنة اختيارية عبر iCloud تحفظ المحادثات في حسابك الخاص على iCloud، ووصولًا اختياريًا إلى الصحة والتذكيرات والتقويم؛ وبحسب السياسة لا تُرسل هذه البيانات إلى مزوّد السحابة إلا إذا فُعّل وضع السحابة. تسمّي السياسة TogetherAI مزوّدًا في قسمَي المزوّدين ونقل البيانات، لكنها تذكر OpenRouter وGroq في قسم مدة الاحتفاظ؛ لذا تحقق من المزوّد المنطبق قبل تفعيل وضع السحابة. تخضع شروط الاستخدام للقانون الألماني، وتُحدَّد محاكم Demmin جهة اختصاص حصرية.',
         ],
       },
       tradeOffs: {
@@ -2747,7 +2812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': '[Locally AI](/ar/power-local-llm/locally-ai-review)',
             'المنصات': 'iOS، ماك',
-            'السعر والترخيص': 'مجاني مع ميزات مدفوعة، مغلق المصدر',
+            'السعر والترخيص': 'مجاني، مغلق المصدر',
             'مصدر النموذج': 'كتالوج نماذج داخل التطبيق',
             'الفرق الرئيسي': 'يعمل على ماك أيضًا؛ ولا يُدرج توليد الصور',
           },
@@ -2819,6 +2884,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ما النماذج التي يمكنني تشغيلها؟',
             a: 'تذكر الصفحة نماذج Llama وGemma وQwen وMistral وPhi وOpenELM وDeepseek، معظمها بصيغة 4 بت، إضافة إلى نماذج صور.',
           },
+          {
+            q: 'هل يرسل Local AI Chat Pocket بياناتي إلى السحابة؟',
+            a: 'ليس افتراضيًا. بحسب سياسة الخصوصية يبقى المحتوى على الجهاز ما دام وضع السحابة الاختياري متوقفًا؛ وعند تفعيله قد تُرسل مدخلاتك، وبيانات الصحة والتذكيرات والتقويم إن منحت الإذن، إلى مزوّد خارجي. وتذكر شروط الاستخدام TogetherAI عند عدم تثبيت نموذج محلي.',
+          },
+          {
+            q: 'أين يقع مقر المطوّر؟',
+            a: 'يدرج App Store اسم Rica Harz بصفته البائع. وتسمّي سياسة الخصوصية Rica Harz مسؤولًا عن البيانات، وتذكر شروط الاستخدام القانون الألماني ومحاكم Demmin؛ ولم يُعثر على عنوان بريدي.',
+          },
         ],
       },
       verdict: {
@@ -2844,7 +2917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — تطبيق يعمل على الجهاز لأجهزة آيفون وآيباد وماك، مجاني مع ميزات مدفوعة.',
+          '[مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — تطبيق يعمل على الجهاز لأجهزة آيفون وآيباد وماك، مجاني.',
           '[مراجعة Private Mind](/ar/power-local-llm/private-mind-review) — تطبيق دردشة مفتوح المصدر يعمل دون إنترنت على آيفون وأندرويد.',
           '[مراجعة Oscilla](/ar/power-local-llm/oscilla-review) — تطبيق iOS بكتالوج ثابت من النماذج على الجهاز.',
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — دردشة مفتوحة المصدر على الجهاز لنظامي iOS وأندرويد.',
@@ -2857,17 +2930,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-06',
-    dateModified: '2026-10-06',
-    next_refresh_due: '2027-04-06',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-chat-pocket-review-hero-ko.webp',
     title: 'Local AI Chat Pocket 리뷰: 아이폰과 아이패드용 오프라인 LLM 및 이미지 채팅',
-    seoTitle: 'Local AI Chat Pocket 리뷰: 아이폰·아이패드 오프라인 LLM 채팅',
+    seoTitle: 'Local AI Chat Pocket 리뷰: 아이폰 오프라인 LLM',
     intro:
       'Local AI Chat - pocket(공식 사이트에서는 Pocket이라고 부릅니다)은 오픈 언어 모델을 기기에 내려받아 이미지를 생성하고, 인터넷 연결 없이 채팅할 수 있는 아이폰 및 아이패드 앱입니다. 이 리뷰는 App Store 목록, 공식 사이트, 개인정보 처리방침에 문서화된 내용, 불분명한 부분, 그리고 다른 iOS 로컬 AI 앱과의 비교를 다룹니다.',
     metaDescription:
-      'Local AI Chat Pocket 리뷰: 오프라인 온디바이스 LLM 및 이미지 채팅용 아이폰·아이패드 앱. 주간 $6.99부터 시작하는 가격, iOS 18.6 요구 사항, 개인정보 처리방침과 클라우드 옵션, 한계, 대안.',
+      'Local AI Chat Pocket 리뷰: 아이폰·아이패드용 오프라인 LLM·이미지 채팅 앱. 가격, iOS 18.6 요구 사항, 개인정보 처리방침, 한계, 대안.',
     twitterDescription:
       'Local AI Chat Pocket 리뷰: 오프라인 온디바이스 모델과 이미지 생성을 지원하는 프리미엄 iOS/iPadOS 앱. 가격, 요구 사항, 개인정보 처리방침, 한계, 대안.',
     audience:
@@ -2901,7 +2974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'iOS 또는 iPadOS 18.6 이상 필요. 목록에는 visionOS 2.6 이상도 표시됨.',
           '비공개 소스. 개인정보 처리방침에 익명 원격 측정과 기본값이 꺼짐인 선택형 클라우드 모드가 명시되어 있음.',
         ],
-        updatedDate: '2026-10-06',
+        updatedDate: '2026-12-15',
       },
     },
     toc: [
@@ -3052,6 +3125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Local AI Chat - pocket은 내려받기는 무료이며, 앱 내 구매는 주간 $6.99, 월간 $14.99, 연간 $99.99로 표시되어 있습니다.** 목록과 사이트 어디에도 유료 플랜이 무엇을 열어 주는지 나와 있지 않으므로, 기능에 의존하기 전에 앱 안의 결제 화면을 확인하세요.',
           '목록은 "zero data collection"이라고 밝히고(영어 목록의 원문 인용) 데이터가 기기를 떠나지 않는다고 설명합니다. 2026년 2월 17일부터 시행되는 개인정보 처리방침은 더 자세합니다. 최소한의 익명화된 원격 측정과 최대 12개월 보관되는 충돌 및 성능 데이터를 기술하고, 채팅과 개인 콘텐츠는 기본적으로 기기에 남는다고 밝힙니다.',
           '방침에는 텍스트, 이미지, 채팅을 제3자 제공업체인 TogetherAI로 보낼 수 있는, 기본값이 꺼짐인 선택형 클라우드 처리 모드도 기술되어 있습니다. 방침은 구독 결제는 다루지 않습니다. 앱은 비공개 소스이고 이 리뷰에서는 네트워크 트래픽을 검사하지 않았으므로, 이 내용은 개발자 본인의 설명입니다.',
+          '정책에는 채팅을 본인의 iCloud 계정에 저장하는 선택형 iCloud 동기화와, 건강·미리 알림·캘린더에 대한 선택형 접근도 나와 있습니다. 정책에 따르면 이 데이터는 클라우드 모드를 켠 경우에만 클라우드 제공업체로 전송됩니다. 정책은 제공업체·데이터 전송 항목에서는 TogetherAI를, 보관 기간 항목에서는 OpenRouter와 Groq를 거론하므로, 클라우드 모드를 켜기 전에 어느 업체가 적용되는지 확인하십시오. 이용약관은 독일법을 준거법으로 하고 Demmin 법원을 전속 관할로 정하고 있습니다.',
         ],
       },
       tradeOffs: {
@@ -3103,7 +3177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': '[Locally AI](/ko/power-local-llm/locally-ai-review)',
             '플랫폼': 'iOS, Mac',
-            '가격 및 라이선스': '프리미엄, 비공개 소스',
+            '가격 및 라이선스': '무료, 비공개 소스',
             '모델 소스': '앱 내 모델 카탈로그',
             '핵심 차이점': 'Mac에서도 사용 가능; 이미지 생성은 표시되어 있지 않음',
           },
@@ -3175,6 +3249,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '어떤 모델을 실행할 수 있나요?',
             a: '목록에는 Llama, Gemma, Qwen, Mistral, Phi, OpenELM, Deepseek 모델(대부분 4비트 빌드)과 이미지 모델이 명시되어 있습니다.',
           },
+          {
+            q: 'Local AI Chat Pocket은 내 데이터를 클라우드로 보냅니까?',
+            a: '기본값으로는 보내지 않습니다. 개인정보 처리방침에 따르면 선택형 클라우드 모드가 꺼져 있는 동안 콘텐츠는 기기에 머뭅니다. 켜면 입력한 내용과, 허용한 경우 건강·미리 알림·캘린더 데이터가 외부 제공업체로 전송될 수 있습니다. 이용약관은 로컬 모델이 설치되지 않았을 때 TogetherAI를 사용한다고 밝힙니다.',
+          },
+          {
+            q: '개발자는 어디에 있습니까?',
+            a: 'App Store는 Rica Harz를 판매자로 표시합니다. 개인정보 처리방침은 Rica Harz를 개인정보 처리 책임자로 명시하고, 이용약관은 독일법과 Demmin 법원을 거론합니다. 우편 주소는 찾지 못했습니다.',
+          },
         ],
       },
       verdict: {
@@ -3200,7 +3282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — 아이폰, 아이패드, Mac용 프리미엄 온디바이스 앱.',
+          '[Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — 아이폰, 아이패드, Mac용 무료 온디바이스 앱.',
           '[Private Mind 리뷰](/ko/power-local-llm/private-mind-review) — 아이폰과 안드로이드용 오픈소스 오프라인 채팅 앱.',
           '[Oscilla 리뷰](/ko/power-local-llm/oscilla-review) — 온디바이스 모델의 고정 카탈로그를 갖춘 iOS 앱.',
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — iOS와 안드로이드용 오픈소스 온디바이스 채팅.',
