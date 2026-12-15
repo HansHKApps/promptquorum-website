@@ -1,0 +1,126 @@
+
+## 2026-12-15 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- LMDeploy ([github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)) is a free, open-source (Apache 2.0) toolkit for compressing, quantizing, and serving large language models, developed by the MMRazor and MMDeploy teams inside the InternLM/OpenMMLab ecosystem. It installs via \`pip insta
+- LMDeploy is a free, open-source LLM inference and quantization toolkit with ${st.en('lmdeploy', 'plus')} GitHub stars. Here is how TurboMind serving, AWQ quantization, and pip install work.
+- Over ${st.en('lmdeploy', 'bare')} GitHub stars and 800+ forks as of this review; latest tagged release v0.18.0 (September 2026)
+- LMDeploy is a free, open-source (Apache 2.0) toolkit for compressing, quantizing, and serving LLMs on NVIDIA GPUs, developed by the MMRazor and MMDeploy teams in the InternLM/OpenMMLab ecosystem, installed via pip install lmdeploy, with over ${st.en('lmdeploy', 'bare')} GitHub stars.
+- Over ${st.en('lmdeploy', 'bare')} GitHub stars and 800+ forks as of this review; latest tagged release v0.18.0, published September 28, 2026
+- Scale: over ${st.en('lmdeploy', 'bare')} GitHub stars, 800+ forks, and 756 open issues as of this review
+- 2026/08 — TurboMind paper accepted to EuroSys 2027
+- LMDeploy\'s README reports that its paper "LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind" was accepted to EuroSys 2027, a systems conference.
+- Per the GitHub release notes, this release integrated DeepEPv2, added Kimi K2.6 support in the PyTorch engine and a Mooncake store KV connector, and added structural_tag response_format support for both engines.
+- v0.18.0 — September 28, 2026
+- The latest tagged GitHub release as of this review. Per its release notes, it added output of input-token log probabilities, expanded quantized GEMM kernels for NVIDIA SM90 (Hopper) GPUs in TurboMind, added DFlash support for Qwen3.5 and moved TurboMind to C++20. Check the [GitHub releases page](htt
+- Version and milestone dates above come from LMDeploy\'s own README "Latest News" section and its GitHub releases page. The most recent commit to the main branch is dated December 15, 2026; this is an actively developed project, so verify the current state directly at those sources.
+- ~${st.en('lmdeploy', 'bare')} GitHub stars
+- The canonical, actively maintained source code repository, Apache 2.0 licensed, with over ${st.en('lmdeploy', 'bare')} stars.
+- LMDeploy ([github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)) ist ein kostenloses, quelloffenes (Apache 2.0) Toolkit zum Komprimieren, Quantisieren und Servieren großer Sprachmodelle, entwickelt von den Teams MMRazor und MMDeploy innerhalb des InternLM/OpenMMLab-Ökosystems. Es wird
+- LMDeploy ist ein kostenloses, quelloffenes LLM-Inference- und Quantisierungs-Toolkit mit über ${st.de('lmdeploy', 'bare')} GitHub-Stars. So funktionieren TurboMind-Serving, AWQ-Quantisierung und pip install.
+- Über ${st.de('lmdeploy', 'bare')} GitHub-Stars und 800+ Forks zum Zeitpunkt dieser Review; neuestes getaggtes Release v0.18.0 (September 2026)
+- LMDeploy ist ein kostenloses, quelloffenes (Apache 2.0) Toolkit zum Komprimieren, Quantisieren und Servieren von LLMs auf NVIDIA-GPUs, entwickelt von den Teams MMRazor und MMDeploy im InternLM/OpenMMLab-Ökosystem, installiert über pip install lmdeploy, mit über ${st.de('lmdeploy', 'bare')} GitHub-St
+- Über ${st.de('lmdeploy', 'bare')} GitHub-Stars und 800+ Forks zum Zeitpunkt dieser Review; neuestes getaggtes Release v0.18.0, veröffentlicht am 28. September 2026
+- Umfang: über ${st.de('lmdeploy', 'bare')} GitHub-Stars, 800+ Forks und 756 offene Issues zum Zeitpunkt dieser Review
+- 2026/08 — TurboMind-Paper für EuroSys 2027 angenommen
+- Laut LMDeploys README wurde das Paper „LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind“ für EuroSys 2027, eine Systemkonferenz, angenommen.
+- Laut den GitHub-Release-Notes integrierte dieses Release DeepEPv2, ergänzte Kimi-K2.6-Unterstützung in der PyTorch-Engine sowie einen Mooncake-Store-KV-Connector und führte für beide Engines die Unterstützung des response_format structural_tag ein.
+- v0.18.0 — 28. September 2026
+- Das zum Zeitpunkt dieser Review neueste getaggte GitHub-Release. Laut den Release-Notes ergänzte es die Ausgabe von Log-Wahrscheinlichkeiten für Eingabe-Tokens, erweiterte in TurboMind quantisierte GEMM-Kernels für NVIDIA-SM90-GPUs (Hopper), fügte DFlash-Unterstützung für Qwen3.5 hinzu und stellte T
+- Versions- und Meilenstein-Daten oben stammen aus LMDeploys eigenem README-Abschnitt "Latest News" und der GitHub-Releases-Seite. Der jüngste Commit im Hauptzweig datiert auf den 15. Dezember 2026; es handelt sich um ein aktiv entwickeltes Projekt, prüfen Sie den aktuellen Stand daher direkt dort.
+- ~${st.de('lmdeploy', 'bare')} GitHub-Stars
+- Das kanonische, aktiv gepflegte Quellcode-Repository, Apache-2.0-lizenziert, mit über ${st.de('lmdeploy', 'bare')} Stars.
+- LMDeploy ([github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)) est une boîte à outils gratuite et open source (Apache 2.0) pour compresser, quantifier et servir de grands modèles de langage, développée par les équipes MMRazor et MMDeploy au sein de l'écosystème InternLM/OpenMMLab. E
+- LMDeploy est une boîte à outils gratuite et open source d'inférence et de quantification LLM avec plus de ${st.fr('lmdeploy', 'bare')} étoiles GitHub. Voici comment fonctionnent TurboMind, la quantification AWQ et pip install.
+- Plus de ${st.fr('lmdeploy', 'bare')} étoiles GitHub et 800+ forks au moment de cette review ; dernière release taguée v0.18.0 (septembre 2026)
+- LMDeploy est une boîte à outils gratuite et open source (Apache 2.0) pour compresser, quantifier et servir des LLM sur GPU NVIDIA, développée par les équipes MMRazor et MMDeploy au sein de l'écosystème InternLM/OpenMMLab, installée via pip install lmdeploy, avec plus de ${st.fr('lmdeploy', 'bare')} 
+- Plus de ${st.fr('lmdeploy', 'bare')} étoiles GitHub et 800+ forks au moment de cette review ; dernière release taguée v0.18.0, publiée le 28 septembre 2026
+- Échelle : plus de ${st.fr('lmdeploy', 'bare')} étoiles GitHub, 800+ forks et 756 issues ouvertes au moment de cette review
+- 2026/08 — Article sur TurboMind accepté à EuroSys 2027
+- Selon le README de LMDeploy, l\'article « LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind » a été accepté à EuroSys 2027, une conférence de systèmes.
+- D\'après les notes de version GitHub, cette version a intégré DeepEPv2, ajouté la prise en charge de Kimi K2.6 dans le moteur PyTorch ainsi qu\'un connecteur KV Mooncake Store, et introduit la prise en charge du response_format structural_tag pour les deux moteurs.
+- v0.18.0 — 28 septembre 2026
+- Dernière release taguée sur GitHub au moment de cette review. D\'après ses notes de version, elle a ajouté la sortie des log-probabilités des tokens d\'entrée, étendu les noyaux GEMM quantifiés pour les GPU NVIDIA SM90 (Hopper) dans TurboMind, ajouté la prise en charge de DFlash pour Qwen3.5 et fait
+- Les versions et dates de jalons ci-dessus proviennent de la section « Latest News » du README de LMDeploy et de sa page de releases GitHub. Le dernier commit sur la branche principale date du 15 décembre 2026 ; le projet est activement développé, vérifiez donc l\'état actuel directement à ces source
+- ~${st.fr('lmdeploy', 'bare')} étoiles GitHub
+- Le dépôt de code source canonique et activement maintenu, sous licence Apache 2.0, avec plus de ${st.fr('lmdeploy', 'bare')} étoiles.
+- LMDeploy（[github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)）は、大規模言語モデルの圧縮・量子化・サービングを行う無料のオープンソース（Apache 2.0）ツールキットで、InternLM/OpenMMLabエコシステム内のMMRazorおよびMMDeployチームによって開発されています。\`pip install lmdeploy\`でインストールでき、TurboMindと純Python製PyTorchエンジンという2つの推論エンジンに加え、OpenAI互換のAPIサーバーを備え、GitHubス
+- LMDeployは${st.ja('lmdeploy', 'bare')}以上のGitHubスターを持つ無料オープンソースのLLM推論・量子化ツールキットです。TurboMindサービング、AWQ量子化、pip installの仕組みを解説します。
+- 本レビュー時点でGitHubスターは${st.ja('lmdeploy', 'bare')}超、フォークは800超。最新タグ付きリリースはv0.18.0（2026年9月）
+- LMDeployは、InternLM/OpenMMLabエコシステム内のMMRazorおよびMMDeployチームが開発した、NVIDIA GPU上でLLMを圧縮・量子化・サービングするための無料のオープンソース（Apache 2.0）ツールキットで、pip install lmdeployでインストールでき、GitHubスターは${st.ja('lmdeploy', 'bare')}を超える。
+- 本レビュー時点でGitHubスターは${st.ja('lmdeploy', 'bare')}超、フォークは800超。最新タグ付きリリースはv0.18.0で、2026年9月28日公開
+- 規模: 本レビュー時点でGitHubスターは${st.ja('lmdeploy', 'bare')}超、フォークは800超、オープンなIssueは756件
+- 2026/08 — TurboMindの論文がEuroSys 2027に採択
+- LMDeployのREADMEによれば、論文「LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind」がシステム分野の会議EuroSys 2027に採択された。
+- GitHubのリリースノートによれば、このリリースでDeepEPv2を統合し、PyTorchエンジンでKimi K2.6に対応、Mooncake storeのKVコネクタを追加、両エンジンでresponse_formatのstructural_tagに対応した。
+- 本レビュー時点でのGitHub最新タグ付きリリース。リリースノートによれば、入力トークンの対数確率の出力、TurboMindにおけるNVIDIA SM90（Hopper）GPU向け量子化GEMMカーネルの拡充、Qwen3.5向けDFlashへの対応、TurboMindのC++20への移行が含まれる。それ以降のリリースは[GitHubのリリースページ](https://github.com/InternLM/lmdeploy/releases)で直接確認すること。
+- 上記のバージョンとマイルストーンの日付は、LMDeploy自身のREADMEの「Latest News」セクションとGitHubのリリースページに基づく。メインブランチの直近のコミットは2026年12月15日付で、活発に開発されているプロジェクトのため、現状はそれらで直接確認すること。
+- 約${st.ja('lmdeploy', 'bare')}のGitHubスター
+- Apache 2.0ライセンスの、正規かつ活発に保守されているソースコードリポジトリ。${st.ja('lmdeploy', 'bare')}を超えるスターを獲得。
+- LMDeploy（[github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)）是一款免费、开源（Apache 2.0）的工具包，用于压缩、量化和服务大语言模型，由 InternLM/OpenMMLab 生态系统内的 MMRazor 和 MMDeploy 团队开发。它可通过 \`pip install lmdeploy\` 安装，内置两个推理引擎——TurboMind 与纯 Python 的 PyTorch 引擎——外加一个兼容 OpenAI 的 API 服务器，GitHub 星标超过 ${st.zh('lmdeplo
+- LMDeploy 是一款免费、开源的 LLM 推理与量化工具包，GitHub 星标超过 ${st.zh('lmdeploy', 'bare')}。本文介绍 TurboMind 服务、AWQ 量化和 pip install 的实际用法。
+- 截至本评测时 GitHub 星标超过 ${st.zh('lmdeploy', 'bare')}，Fork 超过 800；最新标记发布版本为 v0.18.0（2026 年 9 月）
+- LMDeploy 是一款免费、开源（Apache 2.0）的工具包，用于在 NVIDIA GPU 上压缩、量化和服务 LLM，由 InternLM/OpenMMLab 生态系统内的 MMRazor 与 MMDeploy 团队开发，可通过 pip install lmdeploy 安装，GitHub 星标超过 ${st.zh('lmdeploy', 'bare')}。
+- 截至本评测时 GitHub 星标超过 ${st.zh('lmdeploy', 'bare')}，Fork 超过 800；最新标记发布版本为 v0.18.0，发布于 2026 年 9 月 28 日
+- 规模：截至本评测时 GitHub 星标超过 ${st.zh('lmdeploy', 'bare')}，Fork 超过 800，开放 Issue 756 个
+- 2026/08 — TurboMind论文被EuroSys 2027录用
+- 据LMDeploy的README，论文《LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind》已被系统领域会议EuroSys 2027录用。
+- 据GitHub发布说明，该版本集成了DeepEPv2，在PyTorch引擎中新增对Kimi K2.6的支持和Mooncake store KV连接器，并为两个引擎新增对response_format中structural_tag的支持。
+- v0.18.0 —— 2026 年 9 月 28 日
+- 截至本评测时最新的GitHub标记发布版本。据其发布说明，新增了输入token对数概率的输出，在TurboMind中扩充了面向NVIDIA SM90（Hopper）GPU的量化GEMM内核，新增对Qwen3.5的DFlash支持，并将TurboMind迁移到C++20。若要了解之后的更新，请直接查看[GitHub发布页面](https://github.com/InternLM/lmdeploy/releases)。
+- 以上版本和里程碑日期来自LMDeploy自身README的“Latest News”部分及其GitHub发布页面。主分支最近一次提交日期为2026 年 12 月 15 日；这是一个积极开发的项目，请直接到这些来源核实当前状态。
+- 约 ${st.zh('lmdeploy', 'bare')} GitHub 星标
+- 权威、持续维护的源代码仓库，采用 Apache 2.0 许可，星标超过 ${st.zh('lmdeploy', 'bare')}。
+- LMDeploy ([github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)) es un kit de herramientas gratuito y de código abierto (Apache 2.0) para comprimir, cuantizar y servir grandes modelos de lenguaje, desarrollado por los equipos MMRazor y MMDeploy dentro del ecosistema InternLM/OpenMMLab
+- LMDeploy es un kit de herramientas gratuito y de código abierto para inferencia y cuantización de LLM, con más de ${st.es('lmdeploy', 'bare')} estrellas en GitHub. Así funcionan el servicio TurboMind, la cuantización AWQ y pip install.
+- Más de ${st.es('lmdeploy', 'bare')} estrellas en GitHub y 800+ forks al momento de esta review; última versión etiquetada v0.18.0 (septiembre de 2026)
+- LMDeploy es un kit de herramientas gratuito y de código abierto (Apache 2.0) para comprimir, cuantizar y servir LLM en GPU NVIDIA, desarrollado por los equipos MMRazor y MMDeploy en el ecosistema InternLM/OpenMMLab, instalado con pip install lmdeploy, con más de ${st.es('lmdeploy', 'bare')} estrella
+- Más de ${st.es('lmdeploy', 'bare')} estrellas en GitHub y 800+ forks al momento de esta review; última versión etiquetada v0.18.0, publicada el 28 de septiembre de 2026
+- Escala: más de ${st.es('lmdeploy', 'bare')} estrellas en GitHub, 800+ forks y 756 issues abiertos al momento de esta review
+- 2026/08 — Artículo sobre TurboMind aceptado en EuroSys 2027
+- Según el README de LMDeploy, el artículo "LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind" fue aceptado en EuroSys 2027, una conferencia de sistemas.
+- Según las notas de versión de GitHub, esta versión integró DeepEPv2, añadió compatibilidad con Kimi K2.6 en el motor PyTorch y un conector KV de Mooncake Store, e incorporó compatibilidad con el response_format structural_tag en ambos motores.
+- v0.18.0 — 28 de septiembre de 2026
+- La última versión etiquetada en GitHub al momento de esta review. Según sus notas de versión, añadió la salida de log-probabilidades de los tokens de entrada, amplió los kernels GEMM cuantizados para GPU NVIDIA SM90 (Hopper) en TurboMind, sumó compatibilidad con DFlash para Qwen3.5 y migró TurboMind
+- Las versiones y fechas de hitos anteriores provienen de la sección "Latest News" del README de LMDeploy y de su página de releases en GitHub. El commit más reciente en la rama principal es del 15 de diciembre de 2026; es un proyecto en desarrollo activo, así que verifica el estado actual directament
+- ~${st.es('lmdeploy', 'bare')} estrellas en GitHub
+- El repositorio de código fuente canónico y activamente mantenido, con licencia Apache 2.0 y más de ${st.es('lmdeploy', 'bare')} estrellas.
+- O LMDeploy ([github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)) é um toolkit gratuito e de código aberto (Apache 2.0) para comprimir, quantizar e servir grandes modelos de linguagem, desenvolvido pelas equipes MMRazor e MMDeploy dentro do ecossistema InternLM/OpenMMLab. Ele é insta
+- O LMDeploy é um toolkit gratuito e de código aberto de inferência e quantização de LLM, com mais de ${st.pt('lmdeploy', 'bare')} estrelas no GitHub. Veja como funcionam o serviço TurboMind, a quantização AWQ e o pip install.
+- Mais de ${st.pt('lmdeploy', 'bare')} estrelas no GitHub e 800+ forks no momento desta review; última release marcada v0.18.0 (setembro de 2026)
+- O LMDeploy é um toolkit gratuito e de código aberto (Apache 2.0) para comprimir, quantizar e servir LLMs em GPUs NVIDIA, desenvolvido pelas equipes MMRazor e MMDeploy no ecossistema InternLM/OpenMMLab, instalado via pip install lmdeploy, com mais de ${st.pt('lmdeploy', 'bare')} estrelas no GitHub.
+- Mais de ${st.pt('lmdeploy', 'bare')} estrelas no GitHub e 800+ forks no momento desta review; última release marcada v0.18.0, publicada em 28 de setembro de 2026
+- Escala: mais de ${st.pt('lmdeploy', 'bare')} estrelas no GitHub, 800+ forks e 756 issues abertas no momento desta review
+- 2026/08 — Artigo sobre o TurboMind aceito no EuroSys 2027
+- Segundo o README do LMDeploy, o artigo "LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind" foi aceito no EuroSys 2027, uma conferência de sistemas.
+- De acordo com as notas de versão do GitHub, esta versão integrou o DeepEPv2, adicionou suporte ao Kimi K2.6 no motor PyTorch e um conector KV do Mooncake Store, e incluiu suporte ao response_format structural_tag nos dois motores.
+- v0.18.0 — 28 de setembro de 2026
+- A release marcada mais recente no GitHub no momento desta review. Segundo suas notas de versão, ela adicionou a saída de log-probabilidades dos tokens de entrada, ampliou os kernels GEMM quantizados para GPUs NVIDIA SM90 (Hopper) no TurboMind, incluiu suporte ao DFlash para o Qwen3.5 e migrou o Turb
+- As versões e datas de marcos acima vêm da seção "Latest News" do README do LMDeploy e da sua página de releases no GitHub. O commit mais recente na branch principal é de 15 de dezembro de 2026; é um projeto em desenvolvimento ativo, então verifique o estado atual diretamente nessas fontes.
+- ~${st.pt('lmdeploy', 'bare')} estrelas no GitHub
+- O repositório de código-fonte canônico e ativamente mantido, licenciado sob Apache 2.0, com mais de ${st.pt('lmdeploy', 'bare')} estrelas.
+- LMDeploy ([github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy)) هي مجموعة أدوات مجانية ومفتوحة المصدر (رخصة Apache 2.0) لضغط وتكميم وخدمة نماذج اللغة الكبيرة، طوّرها فريقا MMRazor وMMDeploy ضمن منظومة InternLM/OpenMMLab. تُثبَّت عبر \`pip install lmdeploy\` وتأتي بمحركَي استدلال — Tu
+- LMDeploy مجموعة أدوات مجانية ومفتوحة المصدر للاستدلال والتكميم في نماذج اللغة الكبيرة، بأكثر من ${st.ar('lmdeploy', 'bare')} نجمة على GitHub. إليك كيفية عمل خدمة TurboMind وتكميم AWQ وأمر pip install.
+- أكثر من ${st.ar('lmdeploy', 'bare')} نجمة على GitHub و800+ نسخة متفرعة وقت إعداد هذه المراجعة؛ آخر إصدار موسوم هو v0.18.0 (سبتمبر 2026)
+- LMDeploy مجموعة أدوات مجانية ومفتوحة المصدر (رخصة Apache 2.0) لضغط وتكميم وخدمة نماذج اللغة الكبيرة على معالجات NVIDIA الرسومية، طوّرها فريقا MMRazor وMMDeploy ضمن منظومة InternLM/OpenMMLab، وتُثبَّت عبر pip install lmdeploy، وتتجاوز نجومها على GitHub ${st.ar('lmdeploy', 'bare')} نجمة.
+- أكثر من ${st.ar('lmdeploy', 'bare')} نجمة على GitHub و800+ نسخة متفرعة وقت إعداد هذه المراجعة؛ آخر إصدار موسوم هو v0.18.0، صدر في 28 سبتمبر 2026
+- الحجم: أكثر من ${st.ar('lmdeploy', 'bare')} نجمة على GitHub و800+ نسخة متفرعة و756 مسألة مفتوحة وقت إعداد هذه المراجعة
+- 2026/08 — قبول ورقة TurboMind في مؤتمر EuroSys 2027
+- وفق ملف README الخاص بـ LMDeploy، قُبلت الورقة البحثية "LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind" في EuroSys 2027، وهو مؤتمر في مجال الأنظمة.
+- وفق ملاحظات الإصدار على GitHub، دمج هذا الإصدار DeepEPv2، وأضاف دعم Kimi K2.6 في محرك PyTorch وموصل KV لـ Mooncake Store، وأضاف دعم response_format من نوع structural_tag في المحركين.
+- آخر إصدار موسوم على GitHub وقت إعداد هذه المراجعة. وفق ملاحظات إصداره، أضاف إخراج اللوغاريتمات الاحتمالية لرموز الإدخال، ووسّع نوى GEMM المكمّمة لوحدات NVIDIA SM90 (Hopper) في TurboMind، وأضاف دعم DFlash لنموذج Qwen3.5، ونقل TurboMind إلى C++20. راجع [صفحة إصدارات GitHub](https://github.com/InternLM
+- تأتي الإصدارات وتواريخ المراحل أعلاه من قسم "Latest News" في README الخاص بـ LMDeploy ومن صفحة إصداراته على GitHub. أحدث commit في الفرع الرئيسي مؤرخ في 15 ديسمبر 2026؛ وهو مشروع قيد التطوير النشط، لذا تحقق من الوضع الحالي مباشرة من هذين المصدرين.
+- نحو ${st.ar('lmdeploy', 'bare')} نجمة على GitHub
+- مستودع الشيفرة المصدرية الرسمي والمُصان بنشاط، مرخّص بموجب Apache 2.0، بأكثر من ${st.ar('lmdeploy', 'bare')} نجمة.
+- LMDeploy([github.com/InternLM/lmdeploy](https://github.com/InternLM/lmdeploy))는 대형 언어 모델을 압축, 양자화, 서빙하기 위한 무료 오픈소스(Apache 2.0) 툴킷으로, InternLM/OpenMMLab 생태계 내 MMRazor 및 MMDeploy 팀이 개발했습니다. \`pip install lmdeploy\`로 설치하며 TurboMind와 순수 Python 기반 PyTorch 엔진이라는 두 가지 추론 엔진과 OpenAI 호환 API 서버를 제공하고, GitHub 
+- LMDeploy는 GitHub 스타 ${st.ko('lmdeploy', 'bare')}개 이상을 보유한 무료 오픈소스 LLM 추론·양자화 툴킷입니다. TurboMind 서빙, AWQ 양자화, pip install이 실제로 어떻게 작동하는지 소개합니다.
+- 이 리뷰 작성 시점 기준 GitHub 스타 ${st.ko('lmdeploy', 'bare')}개 이상, 포크 800개 이상; 최신 태그 릴리스는 v0.18.0(2026년 9월)
+- LMDeploy는 InternLM/OpenMMLab 생태계 내 MMRazor 및 MMDeploy 팀이 개발한, NVIDIA GPU에서 LLM을 압축, 양자화, 서빙하기 위한 무료 오픈소스(Apache 2.0) 툴킷으로, pip install lmdeploy로 설치하며 GitHub 스타 ${st.ko('lmdeploy', 'bare')}개 이상을 보유하고 있다.
+- 이 리뷰 작성 시점 기준 GitHub 스타 ${st.ko('lmdeploy', 'bare')}개 이상, 포크 800개 이상; 최신 태그 릴리스는 v0.18.0으로 2026년 9월 28일 공개됨
+- 규모: 이 리뷰 작성 시점 기준 GitHub 스타 ${st.ko('lmdeploy', 'bare')}개 이상, 포크 800개 이상, 열린 이슈 756개
+- 2026/08 — TurboMind 논문 EuroSys 2027 채택
+- LMDeploy의 README에 따르면 논문 "LMDeploy Accelerates Mixed-Precision LLM Inference with TurboMind"가 시스템 분야 학회인 EuroSys 2027에 채택되었습니다.
+- GitHub 릴리스 노트에 따르면 이 릴리스는 DeepEPv2를 통합하고, PyTorch 엔진에 Kimi K2.6 지원과 Mooncake Store KV 커넥터를 추가했으며, 두 엔진 모두에서 response_format의 structural_tag를 지원하도록 했습니다.
+- 이 리뷰 작성 시점 기준 GitHub 최신 태그 릴리스입니다. 릴리스 노트에 따르면 입력 토큰의 로그 확률 출력, TurboMind의 NVIDIA SM90(Hopper) GPU용 양자화 GEMM 커널 확대, Qwen3.5용 DFlash 지원, TurboMind의 C++20 전환이 포함되었습니다. 이후 릴리스는 [GitHub 릴리스 페이지](https://github.com/InternLM/lmdeploy/releases)에서 직접 확인하십시오.
+- 위의 버전과 이정표 날짜는 LMDeploy 자체 README의 "Latest News" 섹션과 GitHub 릴리스 페이지에서 가져왔습니다. 메인 브랜치의 가장 최근 커밋은 2026년 12월 15일자이며, 활발히 개발되는 프로젝트이므로 현재 상태는 해당 출처에서 직접 확인하십시오.
+- 약 ${st.ko('lmdeploy', 'bare')} GitHub 스타
+- Apache 2.0 라이선스가 적용된, 정식이며 활발히 유지 관리되는 소스 코드 저장소. 스타 ${st.ko('lmdeploy', 'bare')}개 이상.
