@@ -1,0 +1,47 @@
+
+## 2026-12-15 (vs HEAD)
+- Over 2,000 GitHub stars and 279 forks as of this review
+- Over 2,000 GitHub stars and 279 forks as of this review
+- Last upstream update: August 3, 2026 (latest commit on the main branch; latest release v2.0.0 on August 2, 2026) — with no update for more than three months, this page shows a maintenance warning at the top
+- Scale: over 2,000 GitHub stars, 279 forks, as of this review
+- Python 3.12+, [llama.cpp](https://github.com/ggml-org/llama.cpp) (build b9503 or newer; build b9512 or newer for the 12B model), macOS with Apple Silicon or Linux with a supported GPU
+- Über 2.000 GitHub-Stars und 279 Forks zum Zeitpunkt dieser Review
+- Über 2.000 GitHub-Stars und 279 Forks zum Zeitpunkt dieser Review
+- Letztes Upstream-Update: 3. August 2026 (jüngster Commit im Hauptzweig; jüngstes Release v2.0.0 am 2. August 2026) — da es seit mehr als drei Monaten kein Update gab, zeigt diese Seite oben einen Wartungshinweis
+- Umfang: über 2.000 GitHub-Stars, 279 Forks, zum Zeitpunkt dieser Review
+- Python 3.12+, [llama.cpp](https://github.com/ggml-org/llama.cpp) (Build b9503 oder neuer; für das 12B-Modell Build b9512 oder neuer), macOS mit Apple Silicon oder Linux mit unterstützter GPU
+- Plus de 2 000 étoiles GitHub et 279 forks au moment de cette revue
+- Plus de 2 000 étoiles GitHub et 279 forks au moment de cette revue
+- Dernière mise à jour en amont : 3 août 2026 (dernier commit de la branche principale ; dernière version v2.0.0 le 2 août 2026) — sans mise à jour depuis plus de trois mois, cette page affiche un avertissement de maintenance en haut
+- Ampleur : plus de 2 000 étoiles GitHub, 279 forks, au moment de cette revue
+- Python 3.12+, [llama.cpp](https://github.com/ggml-org/llama.cpp) (build b9503 ou plus récent ; build b9512 ou plus récent pour le modèle 12B), macOS avec Apple Silicon ou Linux avec un GPU compatible
+- 本レビュー時点でGitHubスター2,000超、フォーク279
+- 本レビュー時点でGitHubスター2,000超、フォーク279
+- アップストリームの最終更新：2026年8月3日（メインブランチの最新コミット。最新リリースはv2.0.0、2026年8月2日）— 3か月以上更新がないため、このページ上部にメンテナンス警告を表示しています
+- 規模: 本レビュー時点でGitHubスター2,000超、フォーク279
+- Python 3.12以上、[llama.cpp](https://github.com/ggml-org/llama.cpp)(ビルドb9503以降。12Bモデルはb9512以降)、Apple SiliconのmacOSまたは対応GPUを搭載したLinux
+- 截至本次评测，GitHub星标超过2,000，fork数为279
+- 截至本次评测，GitHub星标超过2,000，fork数为279
+- 上游最近更新：2026年8月3日（主分支最新提交；最新发布版本为2026年8月2日的 v2.0.0）— 已超过三个月没有更新，因此本页顶部显示维护警告
+- 规模：截至本次评测，GitHub星标超过2,000，fork数为279
+- Python 3.12+，[llama.cpp](https://github.com/ggml-org/llama.cpp)（b9503或更新版本；12B模型需b9512或更新版本），搭载Apple Silicon的macOS或配备受支持GPU的Linux
+- Más de 2.000 estrellas en GitHub y 279 forks al momento de esta reseña
+- Más de 2.000 estrellas en GitHub y 279 forks al momento de esta reseña
+- Última actualización upstream: 3 de agosto de 2026 (último commit de la rama principal; última versión v2.0.0 el 2 de agosto de 2026) — al llevar más de tres meses sin actualizaciones, esta página muestra un aviso de mantenimiento en la parte superior
+- Escala: más de 2.000 estrellas en GitHub, 279 forks, al momento de esta reseña
+- Python 3.12+, [llama.cpp](https://github.com/ggml-org/llama.cpp) (build b9503 o posterior; build b9512 o posterior para el modelo 12B), macOS con Apple Silicon o Linux con una GPU compatible
+- Mais de 2.000 estrelas no GitHub e 279 forks no momento desta análise
+- Mais de 2.000 estrelas no GitHub e 279 forks no momento desta análise
+- Última atualização upstream: 3 de agosto de 2026 (último commit da branch principal; última versão v2.0.0 em 2 de agosto de 2026) — por estar há mais de três meses sem atualização, esta página exibe um aviso de manutenção no topo
+- Escala: mais de 2.000 estrelas no GitHub, 279 forks, no momento desta análise
+- Python 3.12+, [llama.cpp](https://github.com/ggml-org/llama.cpp) (build b9503 ou mais recente; build b9512 ou mais recente para o modelo 12B), macOS com Apple Silicon ou Linux com GPU compatível
+- أكثر من 2,000 نجمة على GitHub و279 فرعاً (forks) وقت إعداد هذه المراجعة
+- أكثر من 2,000 نجمة على GitHub و279 فرعاً (forks) وقت إعداد هذه المراجعة
+- آخر تحديث من المصدر الأصلي: 3 أغسطس 2026 (أحدث commit في الفرع الرئيسي؛ وأحدث إصدار v2.0.0 في 2 أغسطس 2026) — ولأنه لم يُحدَّث منذ أكثر من ثلاثة أشهر، تعرض هذه الصفحة تحذير صيانة في أعلاها
+- الحجم: أكثر من 2,000 نجمة على GitHub، و279 فرعاً (forks)، وقت إعداد هذه المراجعة
+- Python 3.12 أو أحدث، [llama.cpp](https://github.com/ggml-org/llama.cpp) (إصدار b9503 أو أحدث؛ وإصدار b9512 أو أحدث لنموذج 12B)، macOS بمعالج Apple Silicon أو Linux بوحدة معالجة رسومية مدعومة
+- 이 리뷰 시점 기준 GitHub 스타 2,000개 이상, 포크 279개
+- 이 리뷰 시점 기준 GitHub 스타 2,000개 이상, 포크 279개
+- 업스트림 마지막 업데이트: 2026년 8월 3일(메인 브랜치 최신 커밋, 최신 릴리스는 2026년 8월 2일의 v2.0.0) — 3개월 넘게 업데이트가 없어 이 페이지 상단에 유지보수 경고를 표시합니다
+- 규모: 이 리뷰 시점 기준 GitHub 스타 2,000개 이상, 포크 279개
+- Python 3.12+, [llama.cpp](https://github.com/ggml-org/llama.cpp)(빌드 b9503 이상, 12B 모델은 빌드 b9512 이상), Apple Silicon을 탑재한 macOS 또는 지원되는 GPU를 갖춘 Linux
