@@ -366,3 +366,68 @@
 - 아니요. 이 리뷰 시점의 가장 최근 태그된 릴리스는 v0.2.0(2026년 12월 10일)이므로 API와 모델 카탈로그는 계속 바뀔 수 있습니다.
 - GitHub Releases에서 사용하는 플랫폼용 설치 프로그램(Apple Silicon의 macOS는 .dmg, Windows는 .exe, Linux는 .deb 또는 .AppImage)을 내려받거나, Docker Compose로 실행하거나, 릴리스 아카이브 또는 소스 빌드로 CLI와 서버만 설치하십시오. 빌드는 아직 코드 서명되지 않았습니다.
 - Apache 2.0 라이선스를 따르며 스타 ${ST.ko('izwi')}개 이상을 보유한, 정식이며 활발히 유지 관리되는 소스 코드 저장소.
+
+## 2026-12-15 (vs HEAD)
+- Izwi is a free, open-source (Apache 2.0) voice AI runtime on GitHub: local speech-to-text, TTS, diarization, voice cloning and an OpenAI-compatible API.
+- **Izwi is a free, open-source (Apache 2.0), local-first voice AI runtime that bundles text-to-speech, speech-to-text, speaker diarization, and voice cloning behind one OpenAI-compatible API.** It ships as a desktop app for macOS, Linux, and Windows, plus a web UI and a CLI.
+- Last upstream update: December 10, 2026 (latest commit on the main branch; latest release v0.2.0 on December 10, 2026) — no stale-project warning applies
+- Izwi: freie, quelloffene (Apache 2.0) Sprach-KI auf GitHub mit lokalem Speech-to-Text, TTS, Diarisierung, Voice-Cloning und OpenAI-kompatibler API.
+- **Izwi ist eine kostenlose, quelloffene (Apache 2.0) Lokal-first-Sprach-KI-Laufzeitumgebung, die Text-to-Speech, Speech-to-Text, Sprechertrennung und Voice-Cloning hinter einer OpenAI-kompatiblen API bündelt.** Sie gibt es als Desktop-App für macOS, Linux und Windows sowie als Web-UI und CLI.
+- Letztes Upstream-Update: 10. Dezember 2026 (jüngster Commit im Hauptzweig; jüngstes Release v0.2.0 am 10. Dezember 2026) — es gilt kein Hinweis auf ein veraltetes Projekt
+- Izwi : IA vocale open source (Apache 2.0) sur GitHub, avec reconnaissance vocale, synthèse, diarisation, clonage de voix et API compatible OpenAI.
+- **Izwi est un runtime d\'IA vocale local-first, gratuit et open source (Apache 2.0), qui réunit synthèse vocale, reconnaissance vocale, diarisation et clonage de voix derrière une seule API compatible OpenAI.** Il existe en application de bureau pour macOS, Linux et Windows, avec interface web et CL
+- Dernière mise à jour en amont : 10 décembre 2026 (dernier commit de la branche principale ; dernière version v0.2.0 le 10 décembre 2026) — aucun avertissement de projet délaissé ne s\'applique
+- Izwiレビュー2026：ローカルSTT・TTSランタイム
+- アップストリームの最終更新：2026年12月10日（メインブランチの最新コミット。最新リリースはv0.2.0、2026年12月10日）— 放置プロジェクトの警告は適用されません
+- 上游最近更新：2026年12月10日（主分支最新提交；最新发布版本为2026年12月10日的 v0.2.0）— 不适用项目停更警告
+- Izwi 2026: runtime local de voz a texto y texto a voz
+- Izwi es un runtime de IA de voz gratuito y de código abierto (Apache 2.0) en GitHub: voz a texto, TTS, diarización y clonación con API OpenAI.
+- **Izwi es un runtime de IA de voz local-first, gratuito y de código abierto (Apache 2.0), que reúne texto a voz, voz a texto, diarización y clonación de voz en una API compatible con OpenAI.** Es una app de escritorio (macOS, Linux, Windows) con interfaz web y CLI.
+- Última actualización upstream: 10 de diciembre de 2026 (último commit de la rama principal; última versión v0.2.0 el 10 de diciembre de 2026) — no se aplica ningún aviso de proyecto abandonado
+- Izwi é um runtime de IA de voz gratuito e de código aberto (Apache 2.0) no GitHub: voz para texto, TTS, diarização e clonagem com API OpenAI.
+- **O Izwi é um runtime de IA de voz local-first, gratuito e de código aberto (Apache 2.0), que reúne texto para voz, voz para texto, diarização e clonagem de voz em uma API compatível com OpenAI.** App de desktop (macOS, Linux, Windows) com interface web e CLI.
+- Última atualização upstream: 10 de dezembro de 2026 (último commit da branch principal; versão mais recente v0.2.0 em 10 de dezembro de 2026) — nenhum aviso de projeto abandonado se aplica
+- مراجعة Izwi 2026: بيئة تشغيل محلية للصوت STT وTTS
+- Izwi بيئة تشغيل صوتية مجانية ومفتوحة المصدر (Apache 2.0) على GitHub: تعرّف على الكلام وتحويل نص إلى كلام وفصل المتحدثين واستنساخ الصوت عبر OpenAI.
+- **Izwi بيئة تشغيل صوتية محلية أولًا ومجانية ومفتوحة المصدر (Apache 2.0)، تجمع تحويل النص إلى كلام والتعرف على الكلام وفصل المتحدثين واستنساخ الصوت خلف واجهة برمجية واحدة متوافقة مع OpenAI.** تتوفر كتطبيق سطح مكتب لأنظمة macOS وLinux وWindows مع واجهة ويب وCLI.
+- آخر تحديث من المصدر الأصلي: 10 ديسمبر 2026 (أحدث commit في الفرع الرئيسي؛ وأحدث إصدار v0.2.0 في 10 ديسمبر 2026) — لا ينطبق تحذير المشروع المتوقف
+- Izwi 리뷰 2026: STT 무료 로컬 음성 AI
+- 무료 STT와 TTS를 로컬에서 실행하는 오픈소스 음성 AI 런타임 Izwi. 화자 분리, 음성 복제, OpenAI 호환 API와 모델 라이선스 주의점을 설명합니다.
+- 업스트림 마지막 업데이트: 2026년 12월 10일(메인 브랜치 최신 커밋, 최신 릴리스는 2026년 12월 10일의 v0.2.0) — 방치된 프로젝트 경고는 적용되지 않습니다
+
+## 2026-12-15 (vs HEAD)
+- Izwi is a free, open-source (Apache 2.0) voice AI runtime on GitHub: local speech-to-text, TTS, diarization, voice cloning and an OpenAI-compatible API.
+- **Izwi is a free, open-source (Apache 2.0), local-first voice AI runtime that bundles text-to-speech, speech-to-text, speaker diarization, and voice cloning behind one OpenAI-compatible API.** It ships as a desktop app for macOS, Linux, and Windows, plus a web UI and a CLI.
+- Last upstream update: December 10, 2026 (latest commit on the main branch; latest release v0.2.0 on December 10, 2026) — no stale-project warning applies
+- Run `izwi list` locally to see the current catalog, since supported models change between releases. Model weights carry their own licenses, separate from Izwi\'s Apache 2.0 code — per the README, Voxtral 4B TTS is CC BY-NC 4.0 (no commercial use), Fish Audio S2 Pro uses the Fish Audio Research Licen
+- Izwi: freie, quelloffene (Apache 2.0) Sprach-KI auf GitHub mit lokalem Speech-to-Text, TTS, Diarisierung, Voice-Cloning und OpenAI-kompatibler API.
+- **Izwi ist eine kostenlose, quelloffene (Apache 2.0) Lokal-first-Sprach-KI-Laufzeitumgebung, die Text-to-Speech, Speech-to-Text, Sprechertrennung und Voice-Cloning hinter einer OpenAI-kompatiblen API bündelt.** Sie gibt es als Desktop-App für macOS, Linux und Windows sowie als Web-UI und CLI.
+- Letztes Upstream-Update: 10. Dezember 2026 (jüngster Commit im Hauptzweig; jüngstes Release v0.2.0 am 10. Dezember 2026) — es gilt kein Hinweis auf ein veraltetes Projekt
+- Führen Sie `izwi list` lokal aus, um den aktuellen Katalog zu sehen, da sich die unterstützten Modelle zwischen Releases ändern. Modellgewichte haben eigene Lizenzen, getrennt vom Apache-2.0-Code von Izwi — laut README steht Voxtral 4B TTS unter CC BY-NC 4.0 (keine kommerzielle Nutzung), Fish Audio 
+- Izwi : IA vocale open source (Apache 2.0) sur GitHub, avec reconnaissance vocale, synthèse, diarisation, clonage de voix et API compatible OpenAI.
+- **Izwi est un runtime d\'IA vocale local-first, gratuit et open source (Apache 2.0), qui réunit synthèse vocale, reconnaissance vocale, diarisation et clonage de voix derrière une seule API compatible OpenAI.** Il existe en application de bureau pour macOS, Linux et Windows, avec interface web et CL
+- Dernière mise à jour en amont : 10 décembre 2026 (dernier commit de la branche principale ; dernière version v0.2.0 le 10 décembre 2026) — aucun avertissement de projet délaissé ne s\'applique
+- Exécutez `izwi list` en local pour voir le catalogue actuel, car les modèles pris en charge changent d\'une version à l\'autre. Les poids des modèles ont leurs propres licences, distinctes du code Apache 2.0 d\'Izwi — d\'après le README, Voxtral 4B TTS est sous CC BY-NC 4.0 (usage commercial interdi
+- Izwiレビュー2026：ローカルSTT・TTSランタイム
+- アップストリームの最終更新：2026年12月10日（メインブランチの最新コミット。最新リリースはv0.2.0、2026年12月10日）— 放置プロジェクトの警告は適用されません
+- サポートされるモデルはリリースごとに変わるため、ローカルで `izwi list` を実行して最新のカタログを確認してください。モデルの重みにはIzwiのApache 2.0コードとは別の独自ライセンスがあります — READMEによれば、Voxtral 4B TTSはCC BY-NC 4.0（商用利用不可）、Fish Audio S2 ProはFish Audio Research License、LFM2.5とLFM3のモデルはLFM Open License v1.0で、Fish Audio Drama 3をホスト型の音声サービスとして提供するにはFish Audioとの別途のライセンス
+- 上游最近更新：2026年12月10日（主分支最新提交；最新发布版本为2026年12月10日的 v0.2.0）— 不适用项目停更警告
+- 请在本地运行 `izwi list` 查看当前模型目录，因为受支持的模型会随版本变化。模型权重有各自的许可证，与 Izwi 的 Apache 2.0 代码相互独立 — 据 README，Voxtral 4B TTS 采用 CC BY-NC 4.0（禁止商业使用），Fish Audio S2 Pro 采用 Fish Audio Research License，LFM2.5 和 LFM3 模型采用 LFM Open License v1.0，而若要把 Fish Audio Drama 3 作为托管语音服务对外提供，则需要 Fish Audio 另行授权。再分发或商用前，请查看 [izwiai.c
+- Izwi 2026: runtime local de voz a texto y texto a voz
+- Izwi es un runtime de IA de voz gratuito y de código abierto (Apache 2.0) en GitHub: voz a texto, TTS, diarización y clonación con API OpenAI.
+- **Izwi es un runtime de IA de voz local-first, gratuito y de código abierto (Apache 2.0), que reúne texto a voz, voz a texto, diarización y clonación de voz en una API compatible con OpenAI.** Es una app de escritorio (macOS, Linux, Windows) con interfaz web y CLI.
+- Última actualización upstream: 10 de diciembre de 2026 (último commit de la rama principal; última versión v0.2.0 el 10 de diciembre de 2026) — no se aplica ningún aviso de proyecto abandonado
+- Ejecuta `izwi list` en local para ver el catálogo actual, ya que los modelos admitidos cambian entre versiones. Los pesos de los modelos tienen sus propias licencias, distintas del código Apache 2.0 de Izwi — según el README, Voxtral 4B TTS usa CC BY-NC 4.0 (sin uso comercial), Fish Audio S2 Pro usa
+- Izwi é um runtime de IA de voz gratuito e de código aberto (Apache 2.0) no GitHub: voz para texto, TTS, diarização e clonagem com API OpenAI.
+- **O Izwi é um runtime de IA de voz local-first, gratuito e de código aberto (Apache 2.0), que reúne texto para voz, voz para texto, diarização e clonagem de voz em uma API compatível com OpenAI.** App de desktop (macOS, Linux, Windows) com interface web e CLI.
+- Última atualização upstream: 10 de dezembro de 2026 (último commit da branch principal; versão mais recente v0.2.0 em 10 de dezembro de 2026) — nenhum aviso de projeto abandonado se aplica
+- Execute `izwi list` localmente para ver o catálogo atual, pois os modelos suportados mudam entre versões. Os pesos dos modelos têm licenças próprias, separadas do código Apache 2.0 do Izwi — segundo o README, o Voxtral 4B TTS usa CC BY-NC 4.0 (sem uso comercial), o Fish Audio S2 Pro usa a Fish Audio
+- مراجعة Izwi 2026: بيئة تشغيل محلية للصوت STT وTTS
+- Izwi بيئة تشغيل صوتية مجانية ومفتوحة المصدر (Apache 2.0) على GitHub: تعرّف على الكلام وتحويل نص إلى كلام وفصل المتحدثين واستنساخ الصوت عبر OpenAI.
+- **Izwi بيئة تشغيل صوتية محلية أولًا ومجانية ومفتوحة المصدر (Apache 2.0)، تجمع تحويل النص إلى كلام والتعرف على الكلام وفصل المتحدثين واستنساخ الصوت خلف واجهة برمجية واحدة متوافقة مع OpenAI.** تتوفر كتطبيق سطح مكتب لأنظمة macOS وLinux وWindows مع واجهة ويب وCLI.
+- آخر تحديث من المصدر الأصلي: 10 ديسمبر 2026 (أحدث commit في الفرع الرئيسي؛ وأحدث إصدار v0.2.0 في 10 ديسمبر 2026) — لا ينطبق تحذير المشروع المتوقف
+- شغّل `izwi list` محليًا لرؤية الكتالوج الحالي، فالنماذج المدعومة تتغير بين الإصدارات. لأوزان النماذج تراخيصها الخاصة المنفصلة عن شيفرة Izwi بترخيص Apache 2.0 — فبحسب README، يستخدم Voxtral 4B TTS ترخيص CC BY-NC 4.0 (دون استخدام تجاري)، ويستخدم Fish Audio S2 Pro ترخيص Fish Audio Research License، وتس
+- Izwi 리뷰 2026: STT 무료 로컬 음성 AI
+- 무료 STT와 TTS를 로컬에서 실행하는 오픈소스 음성 AI 런타임 Izwi. 화자 분리, 음성 복제, OpenAI 호환 API와 모델 라이선스 주의점을 설명합니다.
+- 업스트림 마지막 업데이트: 2026년 12월 10일(메인 브랜치 최신 커밋, 최신 릴리스는 2026년 12월 10일의 v0.2.0) — 방치된 프로젝트 경고는 적용되지 않습니다
+- 지원 모델은 릴리스마다 바뀌므로 로컬에서 `izwi list`를 실행해 현재 카탈로그를 확인하십시오. 모델 가중치에는 Izwi의 Apache 2.0 코드와 별개의 자체 라이선스가 있습니다 — README에 따르면 Voxtral 4B TTS는 CC BY-NC 4.0(상업적 사용 불가), Fish Audio S2 Pro는 Fish Audio Research License, LFM2.5와 LFM3 모델은 LFM Open License v1.0을 따르며, Fish Audio Drama 3을 호스팅형 음성 서비스로 제공하려면 Fish Aud

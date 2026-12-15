@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { voiceCloning: true, realtime: true, speakerLabels: true, cpuUsable: true, apiServer: true },
   lastVerifiedDate: '2026-12-15',
-  lastUpstreamUpdate: '2026-12-11', // GitHub API: pushed_at 2026-12-11, release v0.2.0 2026-12-10, read 2026-12-15 (stale warning OFF)
+  lastUpstreamUpdate: '2026-12-10', // GitHub API read 2026-12-15: latest commit on main 2026-12-10, latest release v0.2.0 2026-12-10 (stale warning OFF)
   lastUpstreamUpdateSource: 'https://github.com/izwi-ai/izwi',
 }
