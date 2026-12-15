@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Shimmy install cargo',
       'lightweight OpenAI-compatible server',
     ],
-    leadAnswerBlock: '**Shimmy is a free, open-source, single-binary local inference server written in Rust that serves GGUF models through an OpenAI-compatible API, with no Python and no llama.cpp dependency, per its GitHub description.** Created and maintained by Michael A. Kuykendall as an independent, solo-maintained project under the Apache-2.0 license, its latest release is v2.6.7 (November 12, 2026). Since v2.6.6 the project limits its support claims to exact tested model fixtures instead of broad model families.',
+    leadAnswerBlock: '**Shimmy is a free, open-source, single-binary local inference server in Rust that serves GGUF models through an OpenAI-compatible API, with no Python or llama.cpp, per its GitHub description.** Latest release: v2.6.7 (November 12, 2026), Apache-2.0, solo-maintained.',
     quickAnswerTop: {
       en: {
         question: 'What is Shimmy and how does it differ from Ollama?',
@@ -316,7 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Shimmy installieren cargo',
       'schlanker OpenAI-kompatibler Server',
     ],
-    leadAnswerBlock: '**Shimmy ist ein kostenloser, quelloffener lokaler Inferenzserver in einer einzigen Binary, geschrieben in Rust, der GGUF-Modelle über eine OpenAI-kompatible API bereitstellt – laut GitHub-Beschreibung ohne Python und ohne llama.cpp-Abhängigkeit.** Entwickelt und gepflegt von Michael A. Kuykendall als unabhängiges, von einer Person betreutes Projekt unter der Apache-2.0-Lizenz; das aktuelle Release ist v2.6.7 (12. November 2026). Seit v2.6.6 beschränkt das Projekt seine Support-Aussagen auf exakt getestete Modell-Fixtures statt auf breite Modellfamilien.',
+    leadAnswerBlock: '**Shimmy ist ein kostenloser, quelloffener lokaler Inferenzserver in einer einzigen Binary, geschrieben in Rust, der GGUF-Modelle über eine OpenAI-kompatible API bereitstellt – laut GitHub-Beschreibung ohne Python und llama.cpp.** Aktuelles Release: v2.6.7 (12. November 2026), Apache-2.0, von einer Person gepflegt.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Shimmy und wie unterscheidet es sich von Ollama?',
@@ -603,7 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'installer Shimmy cargo',
       'serveur compatible OpenAI léger',
     ],
-    leadAnswerBlock: '**Shimmy est un serveur d\'inférence local gratuit et open source en un seul binaire, écrit en Rust, qui sert des modèles GGUF via une API compatible OpenAI, sans Python ni dépendance à llama.cpp, selon sa description GitHub.** Créé et maintenu par Michael A. Kuykendall comme projet indépendant maintenu par une seule personne, sous licence Apache-2.0, sa dernière version est la v2.6.7 (12 novembre 2026). Depuis la v2.6.6, le projet limite ses affirmations de prise en charge à des fixtures de modèles testées avec précision, et non à de larges familles de modèles.',
+    leadAnswerBlock: '**Shimmy est un serveur d\'inférence local gratuit et open source en un seul binaire, écrit en Rust, qui sert des modèles GGUF via une API compatible OpenAI, sans Python ni llama.cpp selon sa description GitHub.** Dernière version : v2.6.7 (12 novembre 2026), Apache-2.0, maintenu par une seule personne.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Shimmy et en quoi diffère-t-il d\'Ollama ?',
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Shimmy インストール cargo',
       '軽量 OpenAI互換サーバー',
     ],
-    leadAnswerBlock: '**Shimmyは、Rustで書かれた無料・オープンソースのシングルバイナリのローカル推論サーバーで、GitHubの説明によればPythonもllama.cpp依存も不要のまま、OpenAI互換APIを通じてGGUFモデルを提供します。** Michael A. Kuykendall氏が個人で保守する独立プロジェクトで、Apache-2.0ライセンスです。最新リリースはv2.6.7(2026年11月12日)。v2.6.6以降、プロジェクトは対応の主張を幅広いモデルファミリーではなく、正確に検証された特定のモデル構成に限定しています。',
+    leadAnswerBlock: '**Shimmyは、Rustで書かれた無料・オープンソースのシングルバイナリのローカル推論サーバーで、GitHubの説明によればPythonもllama.cppも使わず、OpenAI互換APIでGGUFモデルを提供します。** 最新リリースはv2.6.7(2026年11月12日)、Apache-2.0、個人で保守されています。',
     quickAnswerTop: {
       ja: {
         question: 'ShimmyとはどのようなものでOllamaとどう違いますか?',
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Shimmy 安装 cargo',
       '轻量级 OpenAI兼容服务器',
     ],
-    leadAnswerBlock: '**Shimmy是一款用Rust编写的免费开源单文件本地推理服务器,通过OpenAI兼容API提供GGUF模型服务;根据其GitHub描述,无需Python,也不依赖llama.cpp。** 由Michael A. Kuykendall个人创建并维护,采用Apache-2.0许可证,最新版本为v2.6.7(2026年11月12日)。自v2.6.6起,项目将支持范围的说法限定为经过精确测试的具体模型配置,而非宽泛的模型系列。',
+    leadAnswerBlock: '**Shimmy是一款用Rust编写的免费开源单文件本地推理服务器,通过OpenAI兼容API提供GGUF模型服务;根据其GitHub描述,不需要Python,也不依赖llama.cpp。** 最新版本:v2.6.7(2026年11月12日),Apache-2.0,由个人维护。',
     quickAnswerTop: {
       zh: {
         question: 'Shimmy是什么,它与Ollama有何不同?',
@@ -1458,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'instalar Shimmy cargo',
       'servidor ligero compatible con OpenAI',
     ],
-    leadAnswerBlock: '**Shimmy es un servidor de inferencia local gratuito y de código abierto en un solo binario, escrito en Rust, que sirve modelos GGUF mediante una API compatible con OpenAI, sin Python ni dependencia de llama.cpp, según su descripción en GitHub.** Creado y mantenido por Michael A. Kuykendall como proyecto independiente mantenido por una sola persona, con licencia Apache-2.0, su última versión es la v2.6.7 (12 de noviembre de 2026). Desde la v2.6.6, el proyecto limita sus afirmaciones de compatibilidad a fixtures de modelos probados con exactitud, no a amplias familias de modelos.',
+    leadAnswerBlock: '**Shimmy es un servidor de inferencia local gratuito y de código abierto, en un solo binario de Rust, que sirve modelos GGUF con una API compatible con OpenAI, sin Python ni llama.cpp según su descripción en GitHub.** Última versión: v2.6.7 (12 de noviembre de 2026), Apache-2.0.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Shimmy y en qué se diferencia de Ollama?',
@@ -1743,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'instalar Shimmy cargo',
       'servidor leve compatível com OpenAI',
     ],
-    leadAnswerBlock: '**O Shimmy é um servidor de inferência local gratuito e de código aberto em um único binário, escrito em Rust, que serve modelos GGUF por meio de uma API compatível com OpenAI, sem Python e sem dependência do llama.cpp, segundo sua descrição no GitHub.** Criado e mantido por Michael A. Kuykendall como projeto independente mantido por uma só pessoa, sob a licença Apache-2.0, sua versão mais recente é a v2.6.7 (12 de novembro de 2026). Desde a v2.6.6, o projeto limita suas afirmações de suporte a fixtures de modelos testados com exatidão, e não a amplas famílias de modelos.',
+    leadAnswerBlock: '**O Shimmy é um servidor de inferência local gratuito e de código aberto, em um único binário Rust, que serve modelos GGUF com uma API compatível com OpenAI, sem Python nem llama.cpp segundo o GitHub.** Versão mais recente: v2.6.7 (12 de novembro de 2026), Apache-2.0.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Shimmy e como ele difere do Ollama?',
@@ -2028,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تثبيت Shimmy cargo',
       'خادم خفيف متوافق مع OpenAI',
     ],
-    leadAnswerBlock: '**Shimmy خادم استدلال محلي مجاني ومفتوح المصدر في ملف تنفيذي واحد، مكتوب بلغة Rust، يخدم نماذج GGUF عبر واجهة برمجية متوافقة مع OpenAI، دون Python ودون اعتماد على llama.cpp، بحسب وصفه على GitHub.** أنشأه ويصونه Michael A. Kuykendall كمشروع مستقل يديره شخص واحد بترخيص Apache-2.0، وأحدث إصدار هو v2.6.7 (12 نوفمبر 2026). منذ v2.6.6 يحصر المشروع ادعاءات الدعم في تكوينات نماذج مُختبرة بدقة بدل عائلات نماذج واسعة.',
+    leadAnswerBlock: '**Shimmy خادم استدلال محلي مجاني ومفتوح المصدر في ملف تنفيذي واحد، مكتوب بلغة Rust، يخدم نماذج GGUF عبر واجهة برمجية متوافقة مع OpenAI، دون Python ودون llama.cpp بحسب وصفه على GitHub.** أحدث إصدار: v2.6.7 (12 نوفمبر 2026)، بترخيص Apache-2.0، ويصونه شخص واحد.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Shimmy وكيف يختلف عن Ollama؟',
@@ -2313,7 +2313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Shimmy 설치 cargo',
       '경량 OpenAI 호환 서버',
     ],
-    leadAnswerBlock: '**Shimmy는 Rust로 작성된 무료 오픈소스 단일 바이너리 로컬 추론 서버로, GitHub 설명에 따르면 Python이나 llama.cpp 의존성 없이 OpenAI 호환 API로 GGUF 모델을 제공합니다.** Michael A. Kuykendall이 개인으로 만들고 유지관리하는 독립 프로젝트이며 Apache-2.0 라이선스입니다. 최신 릴리스는 v2.6.7(2026년 11월 12일)입니다. v2.6.6부터 프로젝트는 지원 주장을 폭넓은 모델 계열이 아니라 정확히 테스트된 특정 모델 구성으로 한정합니다.',
+    leadAnswerBlock: '**Shimmy는 Rust로 작성된 무료 오픈소스 단일 바이너리 로컬 추론 서버로, GitHub 설명에 따르면 Python이나 llama.cpp 없이 OpenAI 호환 API로 GGUF 모델을 제공합니다.** 최신 릴리스는 v2.6.7(2026년 11월 12일), Apache-2.0, 개인이 유지관리합니다.',
     quickAnswerTop: {
       ko: {
         question: 'Shimmy란 무엇이며 Ollama와 어떻게 다릅니까?',

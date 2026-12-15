@@ -1085,3 +1085,619 @@
 - Windows에서 Shimmy를 설치하려면 어떻게 합니까?
 - 릴리스 페이지에서 `shimmy-windows-x86_64.zip`을 내려받아 SHA-256 체크섬을 확인한 뒤 압축을 풉니다. 프로젝트의 설치 안내([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md))는 `curl` 별칭 대신 PowerShell의 `Invoke-WebRequest`와 `Expand-Archive`를 사용하고, 압축을 푼 LICENSES 폴더를 실행 파일 옆에 두도록 안내합니다.
 - Apache-2.0 라이선스의 공식적이고 활발히 유지관리되는 소스 코드 저장소로, 스타 
+
+## 2026-12-15 (vs 012f34b26)
+- @/lib/power-local-llm/app-facts
+- Shimmy Review: A Single-Binary Rust Alternative to Ollama
+- Shimmy Review: Local AI Rust Inference Server on GitHub
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) is a free, open-source, single-binary inference server written in Rust, positioned as a lightweight alternative to Ollama for serving local GGUF models through an OpenAI-compatible API. According to its
+- Shimmy is a free, open-source local AI inference server in Rust on GitHub, a lightweight Ollama alternative. Install steps, safety defaults, who it fits.
+- **Shimmy is a free, open-source, single-binary local inference server in Rust that serves GGUF models through an OpenAI-compatible API, with no Python or llama.cpp, per its GitHub description.** Latest release: v2.6.7 (November 12, 2026), Apache-2.0, solo-maintained.
+- Shimmy is a free, open-source, single-binary local inference server written in Rust, serving GGUF models through an OpenAI-compatible API. Compared with Ollama, its differences are its own Rust inference engine (Airframe) instead of llama.cpp and no Python runtime, per its GitHub description; Ollama
+- Single Rust binary with no Python and no llama.cpp dependency, per the project\'s GitHub description
+- OpenAI-compatible API (chat completions, text completions, streaming, model listing), plus partial Ollama-style and Anthropic-style routes since the v2.6.2 release
+- Latest release v2.6.7 (November 12, 2026); since v2.6.6 the README limits support claims to exact tested fixtures (Qwen3-0.6B, Qwen3-1.7B and Llama 3.2 3B Q4_K_M), not whole model families
+-  GitHub stars as of this review (github.com/Michael-A-Kuykendall/shimmy, verified via GitHub API)
+- Shimmy is a free, open-source, single-binary local inference server written in Rust — a lightweight alternative to Ollama — that serves GGUF models through an OpenAI-compatible API on its own Airframe engine, with no Python and no llama.cpp dependency, per the project\'s GitHub description.
+- Instead of installing Ollama\'s larger package, Shimmy is one executable you download as a checksummed release archive or build with Cargo, point at a GGUF model file on your disk, and run. Tools that speak the OpenAI API format can talk to Shimmy for the endpoints it implements, usually without cod
+- Created and maintained by Michael A. Kuykendall as an independently maintained project — its own README states "This will never become a paid product," with no evidence of a company or funding round behind it
+- Runs on Airframe, its own pure-Rust WebGPU (WGSL) transformer engine, instead of wrapping llama.cpp
+- Serves GGUF models through an OpenAI-compatible API; since the v2.6.2 release it also has partial Ollama-style and Anthropic-style routes
+-  GitHub stars as of this review (github.com/Michael-A-Kuykendall/shimmy, verified via GitHub API)
+- **Shimmy is a command-line inference server: a single binary that loads a local GGUF model file and exposes it through an OpenAI-compatible HTTP API.** Its own [GitHub description](https://github.com/Michael-A-Kuykendall/shimmy) calls it a "Pure-Rust WebGPU inference engine — OpenAI-API compatible, 
+-  GitHub stars as of this review, per GitHub API
+- Engine: Airframe, a pure-Rust WebGPU (WGSL) transformer engine; the GitHub description states "No Python. No llama.cpp."
+- **Shimmy has shipped frequent, incremental releases**, with its own [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) documenting a steady cadence of point releases through 2026, centered on its self-published model certification pipeline and its Airframe inference e
+- v2.6.4 — August 30, 2026: Intermediate point release
+- The last point release of the August 2026 series; v2.6.5 to v2.6.7 follow below.
+- v2.6.5 — October 18, 2026: API-key requirement and exact usage counts
+- Requires `SHIMMY_API_KEY` for non-loopback binds, replaces wildcard CORS with explicit `SHIMMY_ALLOWED_ORIGINS`, returns exact token counts and truthful stop reasons, and adds Linux ARM64 binaries (Airframe 0.4.4).
+- v2.6.6 — November 7, 2026: Verified native distribution and narrowed claims
+- Ships checksummed native bundles for Linux x86-64/ARM64, Windows x86-64 and macOS ARM64 with licensing files, and limits support claims to exact tested dense fixtures (Airframe 0.4.5).
+- v2.6.7 — November 12, 2026: Latest release, qualified Apple M1 Metal path
+- Uses Airframe 0.4.6. The project reports 198/198 full-vector comparisons on Apple M1 (Virtual) Metal under macOS 15.8.2, while physical M4 and Qwen3.5 are listed as not run. Check [github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy/releases) for anything 
+- Version numbers and dates come from Shimmy\'s own [GitHub releases page](https://github.com/Michael-A-Kuykendall/shimmy/releases) and [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md); the latest release is v2.6.7 (November 12, 2026). Check those pages directly for a
+- **GGUF-native model loading** — loads GGUF model files directly, without recompiling or hardcoding per-model constants, per the project\'s own documentation
+- **Additional compatible routes** — Shimmy\'s API documentation lists an Ollama-style model listing (`GET /api/tags`) and an Anthropic-style handler (`POST /v1/messages`) alongside its OpenAI-compatible API, and states these are not full parity with either API
+- **Narrowed, self-published certification** — the v2.6.0 release described 26 model/quantization combinations across 12 families. Since v2.6.6 the [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) limits claims to exact tested fixtures (Qwen3-0.6B, Qwen3-1.7B and Llama 3.2 
+- **Security defaults (v2.6.5 and later)** — loopback binds can run without a key; non-loopback binds require `SHIMMY_API_KEY` and browser origins require `SHIMMY_ALLOWED_ORIGINS`, per the README, which advises TLS and network access controls for remote use
+- **Excluded features** — per the README, INT4/TurboShimmy KV-cache compression and experimental kernels are excluded from the validated release, and Gemma2, MoE, MLA, recurrent, state-space and multimodal executors are not enabled
+- **No llama.cpp dependency** — Shimmy runs on Airframe, its own pure-Rust WebGPU engine, rather than wrapping llama.cpp, per its GitHub description
+- This review does not independently verify Shimmy\'s numerical-correctness, startup-time or memory figures through hands-on benchmarking — these are the project\'s own published statements, and its [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) states that no universal d
+- Shimmy\'s API documentation lists a partial Ollama-style route (`GET /api/tags`) and an Anthropic-style handler (`POST /v1/messages`) and states they are not full API parity. An application that only needs OpenAI-style chat completions can often point at Shimmy\'s address instead, so you can test wh
+- Homebrew formula (per formulae.brew.sh)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- Windows x86-64 release archive
+- `shimmy-windows-x86_64.zip` on the [releases page](https://github.com/Michael-A-Kuykendall/shimmy/releases)
+- Free and open source. The project\'s own README states "This will never become a paid product." No paid tier exists.
+- Independently maintained by Michael A. Kuykendall; the README says sponsorship helps fund development and links GitHub Sponsors and Buy Me a Coffee — not a funding round or company.
+- **Shimmy positions itself as a lightweight alternative to [Ollama](https://ollama.com).** Both serve local models through similar HTTP APIs; the difference is mainly in dependency footprint and each project\'s inference engine.
+- Single binary; checksummed release archives
+- Installer with a bundled runtime
+- No Python and no llama.cpp, per its GitHub description; building from source needs a Rust toolchain
+- OpenAI-compatible (selected endpoints), plus partial Ollama- and Anthropic-style routes
+- GGUF (SafeTensors parsing not certified)
+- If avoiding llama.cpp and a Python runtime is the deciding factor, Shimmy is built for exactly that, per its own positioning. If you want the largest existing model library, community tooling, and a funded company behind long-term maintenance, Ollama\'s track record is more established — see the [Ol
+- Want a lightweight, single-binary local inference server with no Python runtime and no llama.cpp dependency, per its GitHub description
+- Want to avoid a Python runtime and a llama.cpp dependency
+- Want to try Shimmy\'s partial Ollama-style routes on a lighter-weight server before rewriting existing Ollama-targeted code
+- Need broad, battle-tested compatibility with every quantization and model architecture — Shimmy limits its support claims to exact tested fixtures, not every GGUF file that exists
+- Shimmy\'s README limits support claims to exact tested fixtures (Qwen3-0.6B, Qwen3-1.7B and Llama 3.2 3B Q4_K_M), not an open-ended catalog. It loads GGUF files directly rather than pulling from a large hosted registry the way Ollama does.
+- Unlike Ollama and many similar tools, Shimmy does not use llama.cpp. It runs on Airframe, its own pure-Rust WebGPU transformer engine.
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) is a free, open-source, single-binary inference server written entirely in Rust that serves local GGUF models through an OpenAI-compatible API.
+- Yes. Shimmy is free and open source under the Apache-2.0 license. Its own README states "This will never become a paid product," with no paid tier.
+- Shimmy\'s GitHub description calls it a pure-Rust inference engine with no Python and no llama.cpp, running on its own Airframe engine. Ollama has a larger, more established model library and is backed by a funded company; Shimmy is maintained by a single independent developer.
+- No. Shimmy runs on Airframe, its own pure-Rust WebGPU (WGSL) transformer engine, and its GitHub description states "No llama.cpp."
+- GGUF is the format Shimmy loads directly, without recompiling or hardcoding per-model constants. Per [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md), SafeTensors parsing exists but does not establish a certified SafeTensors inference path
+- Yes, for the endpoints it implements: chat completions, text completions, streaming and model listing. Since the v2.6.2 release it also has partial Ollama-style and Anthropic-style routes, which its documentation says are not full API parity.
+- Shimmy documents exact tested fixtures rather than a model-family count: Qwen3-0.6B, Qwen3-1.7B and Llama 3.2 3B Q4_K_M, checked against FP32 reference tolerances. The v2.6.0 release had described 26 combinations across 12 families; the project has since limited its claims. See [docs/SUPPORTED_MODEL
+- Is it safe to expose Shimmy on a network?
+- Per the README, loopback binds can run without a key, but non-loopback binds require `SHIMMY_API_KEY` and browser origins require `SHIMMY_ALLOWED_ORIGINS`; the project advises TLS and network access controls for remote use. PromptQuorum has not security-tested Shimmy.
+- Where can I download Shimmy?
+- The verified native archives for Linux x86-64/ARM64, Windows x86-64 and macOS ARM64, with checksums, are on the project\'s [GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) releases page; you can also run `cargo install shimmy --version 2.6.7 --locked`. Homebrew lists a `shimmy` form
+- How do I install Shimmy on Windows?
+- Download `shimmy-windows-x86_64.zip` from the releases page, verify its SHA-256 checksum and extract it. The project\'s install guide ([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md)) uses PowerShell `Invoke-WebRequest` and `Expand-Archive` i
+- The canonical, actively maintained source code repository, Apache-2.0 licensed, with 
+- Shimmy Review: Eine Rust-Alternative zu Ollama in einer einzigen Binary
+- Shimmy Review: Rust-Server für lokale KI auf GitHub
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) ist ein kostenloser, quelloffener Inferenzserver in einer einzigen Binary, geschrieben in Rust, und als schlanke Alternative zu Ollama positioniert, um lokale GGUF-Modelle über eine OpenAI-kompatible AP
+- Shimmy ist ein kostenloser, quelloffener Rust-Inferenzserver für lokale KI auf GitHub, eine schlanke Ollama-Alternative. Installation, Sicherheit, Eignung.
+- **Shimmy ist ein kostenloser, quelloffener lokaler Inferenzserver in einer einzigen Binary, geschrieben in Rust, der GGUF-Modelle über eine OpenAI-kompatible API bereitstellt – laut GitHub-Beschreibung ohne Python und llama.cpp.** Aktuelles Release: v2.6.7 (12. November 2026), Apache-2.0, von einer 
+- Shimmy ist ein kostenloser, quelloffener lokaler Inferenzserver in einer einzigen Binary, geschrieben in Rust, der GGUF-Modelle über eine OpenAI-kompatible API bereitstellt. Gegenüber Ollama unterscheidet es sich laut GitHub-Beschreibung durch die eigene Rust-Inferenz-Engine (Airframe) statt llama.c
+- Einzelne Rust-Binary ohne Python und ohne llama.cpp-Abhängigkeit, laut GitHub-Beschreibung des Projekts
+- OpenAI-kompatible API (Chat Completions, Text Completions, Streaming, Modell-Auflistung), plus teilweise Ollama-artige und Anthropic-artige Routen seit dem Release v2.6.2
+- Aktuelles Release v2.6.7 (12. November 2026); seit v2.6.6 beschränkt das README die Support-Aussagen auf exakt getestete Fixtures (Qwen3-0.6B, Qwen3-1.7B und Llama 3.2 3B Q4_K_M), nicht auf ganze Modellfamilien
+-  GitHub-Stars zum Zeitpunkt dieser Review (github.com/Michael-A-Kuykendall/shimmy, verifiziert über die GitHub-API)
+- Shimmy ist ein kostenloser, quelloffener lokaler Inferenzserver in einer einzigen Binary, geschrieben in Rust – eine schlanke Alternative zu Ollama –, der GGUF-Modelle über eine OpenAI-kompatible API auf der eigenen Airframe-Engine bereitstellt, laut GitHub-Beschreibung des Projekts ohne Python und 
+- Statt des größeren Ollama-Pakets installieren Sie bei Shimmy eine einzelne ausführbare Datei, die Sie als Release-Archiv mit Prüfsumme herunterladen oder mit Cargo bauen, auf eine GGUF-Modelldatei auf Ihrer Festplatte richten und starten. Werkzeuge, die das OpenAI-API-Format sprechen, können Shimmy 
+- Entwickelt und gepflegt von Michael A. Kuykendall als unabhängig betreutes Projekt — das eigene README erklärt "This will never become a paid product" ("Dies wird niemals ein kostenpflichtiges Produkt"), ohne Hinweise auf ein Unternehmen oder eine Finanzierungsrunde dahinter
+- Läuft auf Airframe, der projekteigenen reinen Rust-WebGPU-Transformer-Engine (WGSL), statt llama.cpp zu umwickeln
+- Stellt GGUF-Modelle über eine OpenAI-kompatible API bereit; seit dem Release v2.6.2 gibt es zusätzlich teilweise Ollama-artige und Anthropic-artige Routen
+-  GitHub-Stars zum Zeitpunkt dieser Review (github.com/Michael-A-Kuykendall/shimmy, verifiziert über die GitHub-API)
+- **Shimmy ist ein Kommandozeilen-Inferenzserver: eine einzelne Binary, die eine lokale GGUF-Modelldatei lädt und über eine OpenAI-kompatible HTTP-API bereitstellt.** Die eigene [GitHub-Beschreibung](https://github.com/Michael-A-Kuykendall/shimmy) bezeichnet es als "Pure-Rust WebGPU inference engine —
+-  GitHub-Stars zum Zeitpunkt dieser Review, laut GitHub-API
+- Engine: Airframe, eine reine Rust-WebGPU-Transformer-Engine (WGSL); die GitHub-Beschreibung nennt "No Python. No llama.cpp."
+- **Shimmy hat häufige, inkrementelle Releases veröffentlicht**, das eigene [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) dokumentiert einen stetigen Takt an Punkt-Releases im Jahr 2026, zentriert um die selbst veröffentlichte Modell-Zertifizierungs-Pipeline und di
+- v2.6.4 — 30. August 2026: Zwischen-Release
+- Das letzte Punkt-Release der August-2026-Reihe; v2.6.5 bis v2.6.7 folgen unten.
+- v2.6.5 — 18. Oktober 2026: API-Key-Pflicht und exakte Nutzungszähler
+- Verlangt `SHIMMY_API_KEY` bei Nicht-Loopback-Bindings, ersetzt Wildcard-CORS durch explizite `SHIMMY_ALLOWED_ORIGINS`, liefert exakte Token-Zahlen und korrekte Stop-Gründe und ergänzt Linux-ARM64-Binaries (Airframe 0.4.4).
+- v2.6.6 — 7. November 2026: Verifizierte native Distribution und eingeschränkte Aussagen
+- Liefert native Bundles mit Prüfsummen für Linux x86-64/ARM64, Windows x86-64 und macOS ARM64 samt Lizenzdateien und beschränkt Support-Aussagen auf exakt getestete dichte Fixtures (Airframe 0.4.5).
+- v2.6.7 — 12. November 2026: Aktuelles Release, qualifizierter Apple-M1-Metal-Pfad
+- Nutzt Airframe 0.4.6. Das Projekt meldet 198/198 Vollvektor-Vergleiche auf Apple M1 (Virtual) Metal unter macOS 15.8.2; physisches M4 und Qwen3.5 sind als nicht ausgeführt aufgeführt. Prüfen Sie [github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy/releases
+- Versionsnummern und Daten stammen von Shimmys eigener [GitHub-Releases-Seite](https://github.com/Michael-A-Kuykendall/shimmy/releases) und dem [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md); das aktuelle Release ist v2.6.7 (12. November 2026). Prüfen Sie diese Sei
+- **GGUF-natives Modell-Laden** — lädt GGUF-Modelldateien direkt, ohne Neukompilierung oder fest codierte Konstanten pro Modell, laut der eigenen Dokumentation des Projekts
+- **Zusätzliche kompatible Routen** — Shimmys API-Dokumentation nennt neben der OpenAI-kompatiblen API eine Ollama-artige Modellauflistung (`GET /api/tags`) und einen Anthropic-artigen Handler (`POST /v1/messages`) und stellt klar, dass dies keine vollständige Parität mit diesen APIs ist
+- **Eingeschränkte, selbst veröffentlichte Zertifizierung** — das Release v2.6.0 nannte 26 Modell-/Quantisierungskombinationen über 12 Familien. Seit v2.6.6 beschränkt das [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) die Aussagen auf exakt getestete Fixtures (Qwen3-0.6B
+- **Sicherheitsvorgaben (ab v2.6.5)** — Loopback-Bindings laufen ohne Schlüssel; Nicht-Loopback-Bindings verlangen `SHIMMY_API_KEY`, Browser-Origins verlangen `SHIMMY_ALLOWED_ORIGINS`, laut README, das für den Fernzugriff TLS und Netzwerk-Zugriffskontrollen empfiehlt
+- **Ausgeschlossene Funktionen** — laut README sind INT4/TurboShimmy-KV-Cache-Kompression und experimentelle Kernels vom validierten Release ausgeschlossen; Gemma2-, MoE-, MLA-, rekurrente, State-Space- und multimodale Executors sind nicht aktiviert
+- **Keine llama.cpp-Abhängigkeit** — Shimmy läuft auf Airframe, der eigenen reinen Rust-WebGPU-Engine, statt llama.cpp zu umwickeln, laut GitHub-Beschreibung
+- Diese Review verifiziert Shimmys Angaben zu numerischer Korrektheit, Startzeit und Speicherbedarf nicht durch eigene Benchmarks – es sind die veröffentlichten Aussagen des Projekts, und sein [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) stellt klar, dass keine allgemei
+- Shimmys API-Dokumentation nennt eine teilweise Ollama-artige Route (`GET /api/tags`) und einen Anthropic-artigen Handler (`POST /v1/messages`) und stellt klar, dass es keine vollständige API-Parität ist. Eine Anwendung, die nur OpenAI-artige Chat Completions braucht, kann oft stattdessen auf Shimmys
+- Homebrew-Formel (laut formulae.brew.sh)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- Windows-x86-64-Release-Archiv
+- `shimmy-windows-x86_64.zip` auf der [Releases-Seite](https://github.com/Michael-A-Kuykendall/shimmy/releases)
+- Kostenlos und quelloffen. Das eigene README des Projekts erklärt "This will never become a paid product" ("Dies wird niemals ein kostenpflichtiges Produkt"). Es gibt keine kostenpflichtige Stufe.
+- Unabhängig betreut von Michael A. Kuykendall; laut README hilft Sponsoring, die Entwicklung zu finanzieren, mit Links zu GitHub Sponsors und Buy Me a Coffee — keine Finanzierungsrunde und kein Unternehmen.
+- **Shimmy positioniert sich als schlanke Alternative zu [Ollama](https://ollama.com).** Beide stellen lokale Modelle über ähnliche HTTP-APIs bereit; der Unterschied liegt hauptsächlich im Abhängigkeits-Fußabdruck und in der jeweiligen Inferenz-Engine.
+- Einzelne Binary; Release-Archive mit Prüfsumme
+- Installer mit gebündelter Runtime
+- Kein Python und kein llama.cpp, laut GitHub-Beschreibung; für den Bau aus dem Quellcode wird eine Rust-Toolchain benötigt
+- OpenAI-kompatibel (ausgewählte Endpunkte), plus teilweise Ollama- und Anthropic-artige Routen
+- GGUF (SafeTensors-Parsing nicht zertifiziert)
+- Wenn der Verzicht auf llama.cpp und eine Python-Laufzeit den Ausschlag gibt, ist Shimmy laut eigener Positionierung genau dafür gebaut. Wenn Sie die größte vorhandene Modellbibliothek, Community-Werkzeuge und ein finanziertes Unternehmen hinter der langfristigen Wartung wünschen, ist Ollamas Erfolgs
+- einen schlanken lokalen Inferenzserver in einer einzigen Binary ohne Python-Laufzeit und ohne llama.cpp-Abhängigkeit möchten, laut GitHub-Beschreibung
+- eine Python-Laufzeitumgebung und eine llama.cpp-Abhängigkeit vermeiden möchten
+- Shimmys teilweise Ollama-artige Routen auf einem leichteren Server ausprobieren möchten, bevor Sie bestehenden, auf Ollama ausgerichteten Code umschreiben
+- breite, praxiserprobte Kompatibilität mit jeder Quantisierung und Modellarchitektur brauchen — Shimmy beschränkt seine Support-Aussagen auf exakt getestete Fixtures, nicht auf jede existierende GGUF-Datei
+- Shimmys README beschränkt die Support-Aussagen auf exakt getestete Fixtures (Qwen3-0.6B, Qwen3-1.7B und Llama 3.2 3B Q4_K_M), nicht auf einen offenen Katalog. Es lädt GGUF-Dateien direkt, statt wie Ollama aus einer großen gehosteten Registry zu laden.
+- Anders als Ollama und viele ähnliche Tools verwendet Shimmy kein llama.cpp. Es läuft auf Airframe, der eigenen reinen Rust-WebGPU-Transformer-Engine.
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) ist ein kostenloser, quelloffener Inferenzserver in einer einzigen Binary, komplett in Rust geschrieben, der lokale GGUF-Modelle über eine OpenAI-kompatible API bereitstellt.
+- Ja. Shimmy ist kostenlos und quelloffen unter der Apache-2.0-Lizenz. Das eigene README erklärt "This will never become a paid product" ("Dies wird niemals ein kostenpflichtiges Produkt"), ohne kostenpflichtige Stufe.
+- Shimmys GitHub-Beschreibung nennt es eine reine Rust-Inferenz-Engine ohne Python und ohne llama.cpp, die auf der eigenen Airframe-Engine läuft. Ollama hat eine größere, etabliertere Modellbibliothek und ein finanziertes Unternehmen im Rücken; Shimmy wird von einem einzelnen unabhängigen Entwickler g
+- Nein. Shimmy läuft auf Airframe, der eigenen reinen Rust-WebGPU-Transformer-Engine (WGSL), und die GitHub-Beschreibung nennt "No llama.cpp."
+- GGUF ist das Format, das Shimmy direkt lädt, ohne Neukompilierung oder fest codierte Konstanten pro Modell. Laut [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md) gibt es SafeTensors-Parsing, es begründet aber keinen zertifizierten SafeTens
+- Ja, für die implementierten Endpunkte: Chat Completions, Text Completions, Streaming und Modell-Auflistung. Seit dem Release v2.6.2 gibt es zusätzlich teilweise Ollama-artige und Anthropic-artige Routen, die laut Dokumentation keine vollständige API-Parität bieten.
+- Shimmy dokumentiert exakt getestete Fixtures statt einer Modellfamilien-Zahl: Qwen3-0.6B, Qwen3-1.7B und Llama 3.2 3B Q4_K_M, geprüft gegen FP32-Referenztoleranzen. Das Release v2.6.0 hatte 26 Kombinationen über 12 Familien genannt; das Projekt hat seine Aussagen seither eingeschränkt. Die aktuelle 
+- Ist es sicher, Shimmy im Netzwerk bereitzustellen?
+- Laut README können Loopback-Bindings ohne Schlüssel laufen, Nicht-Loopback-Bindings verlangen jedoch `SHIMMY_API_KEY` und Browser-Origins `SHIMMY_ALLOWED_ORIGINS`; das Projekt empfiehlt für den Fernzugriff TLS und Netzwerk-Zugriffskontrollen. PromptQuorum hat Shimmy keinem Sicherheitstest unterzogen
+- Wo kann ich Shimmy herunterladen?
+- Die verifizierten nativen Archive für Linux x86-64/ARM64, Windows x86-64 und macOS ARM64 samt Prüfsummen liegen auf der [GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases)-Releases-Seite des Projekts; alternativ funktioniert `cargo install shimmy --version 2.6.7 --locked`. Homebrew füh
+- Wie installiere ich Shimmy unter Windows?
+- Laden Sie `shimmy-windows-x86_64.zip` von der Releases-Seite herunter, prüfen Sie die SHA-256-Prüfsumme und entpacken Sie das Archiv. Die Installationsanleitung des Projekts ([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md)) nutzt PowerShell `
+- Shimmy ist ein lokaler Inferenzserver, der Modelle auf Ihrer eigenen Hardware ausführt; PromptQuorum hat den Netzwerkverkehr von Shimmy nicht geprüft, daher sollten Sie ausgehende Verbindungen selbst kontrollieren. Verarbeitungsvorgänge im Rahmen der DSGVO verbleiben grundsätzlich bei Ihnen als Betr
+- Für IT-Teams im deutschen Mittelstand, die bereits Erfahrung mit Kommandozeilen-Tools und Git-Workflows haben, kann Shimmys minimaler Ressourcenbedarf attraktiv sein, etwa für den Einsatz auf bestehender Hardware ohne dedizierte GPU-Server. Da Shimmy von einem einzelnen unabhängigen Entwickler ohne 
+- Das kanonische, aktiv gepflegte Quellcode-Repository, Apache-2.0-lizenziert, mit 
+- Shimmy Review : une alternative à Ollama en Rust, en un seul binaire
+- Shimmy Review : serveur Rust pour IA locale sur GitHub
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) est un serveur d\'inférence gratuit et open source en un seul binaire, écrit en Rust, présenté comme une alternative légère à Ollama pour servir des modèles GGUF locaux via une API compatible OpenAI. Se
+- Shimmy est un serveur d\'inférence Rust gratuit et open source pour l\'IA locale sur GitHub, alternative légère à Ollama. Installation, sécurité et usages.
+- **Shimmy est un serveur d\'inférence local gratuit et open source en un seul binaire, écrit en Rust, qui sert des modèles GGUF via une API compatible OpenAI, sans Python ni llama.cpp selon sa description GitHub.** Dernière version : v2.6.7 (12 novembre 2026), Apache-2.0, maintenu par une seule perso
+- Shimmy est un serveur d\'inférence local gratuit et open source en un seul binaire, écrit en Rust, qui sert des modèles GGUF via une API compatible OpenAI. Par rapport à Ollama, il se distingue, selon sa description GitHub, par son propre moteur d\'inférence Rust (Airframe) au lieu de llama.cpp et p
+- Un seul binaire Rust, sans Python ni dépendance à llama.cpp, selon la description GitHub du projet
+- API compatible OpenAI (chat completions, text completions, streaming, liste des modèles), plus des routes partielles de type Ollama et Anthropic depuis la version v2.6.2
+- Dernière version v2.6.7 (12 novembre 2026) ; depuis la v2.6.6, le README limite les affirmations de prise en charge à des fixtures testées avec précision (Qwen3-0.6B, Qwen3-1.7B et Llama 3.2 3B Q4_K_M), et non à des familles de modèles entières
+-  étoiles GitHub au moment de cette review (github.com/Michael-A-Kuykendall/shimmy, vérifié via l\'API GitHub)
+- Shimmy est un serveur d\'inférence local gratuit et open source en un seul binaire, écrit en Rust — une alternative légère à Ollama — qui sert des modèles GGUF via une API compatible OpenAI sur son propre moteur Airframe, sans Python ni dépendance à llama.cpp, selon la description GitHub du projet.
+- Au lieu d\'installer le paquet plus volumineux d\'Ollama, Shimmy est un seul exécutable que vous téléchargez sous forme d\'archive de version avec somme de contrôle ou compilez avec Cargo, que vous pointez vers un fichier de modèle GGUF sur votre disque, puis lancez. Les outils qui parlent le format
+- Créé et maintenu par Michael A. Kuykendall en tant que projet géré de façon indépendante — son propre README indique « This will never become a paid product » (« cela ne deviendra jamais un produit payant »), sans preuve d\'une entreprise ou d\'un tour de financement derrière
+- Fonctionne sur Airframe, son propre moteur transformer en Rust pur avec WebGPU (WGSL), au lieu d\'encapsuler llama.cpp
+- Sert des modèles GGUF via une API compatible OpenAI ; depuis la version v2.6.2, il propose aussi des routes partielles de type Ollama et Anthropic
+-  étoiles GitHub au moment de cette review (github.com/Michael-A-Kuykendall/shimmy, vérifié via l\'API GitHub)
+- **Shimmy est un serveur d\'inférence en ligne de commande : un seul binaire qui charge un fichier de modèle GGUF local et l\'expose via une API HTTP compatible OpenAI.** Sa propre [description GitHub](https://github.com/Michael-A-Kuykendall/shimmy) le présente comme "Pure-Rust WebGPU inference engin
+-  étoiles GitHub au moment de cette review, selon l\'API GitHub
+- Moteur : Airframe, un moteur transformer en Rust pur avec WebGPU (WGSL) ; la description GitHub indique "No Python. No llama.cpp."
+- **Shimmy a publié des versions fréquentes et incrémentales**, son propre [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) documentant un rythme régulier de versions correctives en 2026, centré sur son pipeline de certification de modèles auto-publié et son moteur d\
+- v2.6.4 — 30 août 2026 : version intermédiaire
+- Dernière version corrective de la série d\'août 2026 ; les versions v2.6.5 à v2.6.7 suivent ci-dessous.
+- v2.6.5 — 18 octobre 2026 : clé d\'API obligatoire et compteurs d\'usage exacts
+- Exige `SHIMMY_API_KEY` pour les liaisons hors loopback, remplace le CORS générique par des `SHIMMY_ALLOWED_ORIGINS` explicites, renvoie des nombres de tokens exacts et des motifs d\'arrêt fidèles, et ajoute des binaires Linux ARM64 (Airframe 0.4.4).
+- v2.6.6 — 7 novembre 2026 : distribution native vérifiée et affirmations restreintes
+- Fournit des bundles natifs avec sommes de contrôle pour Linux x86-64/ARM64, Windows x86-64 et macOS ARM64, avec les fichiers de licence, et limite les affirmations de prise en charge à des fixtures denses testées avec précision (Airframe 0.4.5).
+- v2.6.7 — 12 novembre 2026 : dernière version, chemin Apple M1 Metal qualifié
+- Utilise Airframe 0.4.6. Le projet signale 198/198 comparaisons en vecteur complet sur Apple M1 (Virtual) Metal sous macOS 15.8.2, tandis que le M4 physique et Qwen3.5 sont indiqués comme non exécutés. Consultez [github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall
+- Les numéros de version et les dates proviennent de la [page des versions GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) et du [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) de Shimmy ; la dernière version est la v2.6.7 (12 novembre 2026). Consult
+- **Chargement natif GGUF** — charge directement les fichiers de modèle GGUF, sans recompilation ni constantes codées en dur par modèle, selon la documentation du projet
+- **Routes compatibles supplémentaires** — la documentation d\'API de Shimmy mentionne, en plus de l\'API compatible OpenAI, une liste de modèles de type Ollama (`GET /api/tags`) et un gestionnaire de type Anthropic (`POST /v1/messages`), et précise qu\'il ne s\'agit pas d\'une parité complète avec ce
+- **Certification auto-publiée restreinte** — la version v2.6.0 décrivait 26 combinaisons modèle/quantification dans 12 familles. Depuis la v2.6.6, le [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) limite les affirmations à des fixtures testées avec précision (Qwen3-0.6B,
+- **Paramètres de sécurité (depuis la v2.6.5)** — les liaisons loopback peuvent fonctionner sans clé ; les liaisons hors loopback exigent `SHIMMY_API_KEY` et les origines de navigateur exigent `SHIMMY_ALLOWED_ORIGINS`, selon le README, qui recommande TLS et des contrôles d\'accès réseau pour un usage 
+- **Fonctionnalités exclues** — selon le README, la compression de cache KV INT4/TurboShimmy et les noyaux expérimentaux sont exclus de la version validée, et les exécuteurs Gemma2, MoE, MLA, récurrents, à espace d\'états et multimodaux ne sont pas activés
+- **Aucune dépendance à llama.cpp** — Shimmy fonctionne sur Airframe, son propre moteur WebGPU en Rust pur, au lieu d\'encapsuler llama.cpp, selon sa description GitHub
+- Cette review ne vérifie pas par des tests pratiques les chiffres de Shimmy sur l\'exactitude numérique, le temps de démarrage ou la mémoire — ce sont des déclarations publiées par le projet, et son [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) précise qu\'aucune garant
+- La documentation d\'API de Shimmy mentionne une route partielle de type Ollama (`GET /api/tags`) et un gestionnaire de type Anthropic (`POST /v1/messages`), et précise qu\'il ne s\'agit pas d\'une parité complète d\'API. Une application qui n\'a besoin que de chat completions de type OpenAI peut sou
+- Formule Homebrew (selon formulae.brew.sh)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- Archive de version Windows x86-64
+- `shimmy-windows-x86_64.zip` sur la [page des versions](https://github.com/Michael-A-Kuykendall/shimmy/releases)
+- Gratuit et open source. Le propre README du projet indique « This will never become a paid product » (« cela ne deviendra jamais un produit payant »). Aucun palier payant n\'existe.
+- Maintenu de façon indépendante par Michael A. Kuykendall ; le README indique que le parrainage aide à financer le développement et renvoie vers GitHub Sponsors et Buy Me a Coffee — ni tour de financement ni entreprise.
+- **Shimmy se présente comme une alternative légère à [Ollama](https://ollama.com).** Les deux servent des modèles locaux via des API HTTP similaires ; la différence tient surtout à l\'empreinte des dépendances et au moteur d\'inférence de chaque projet.
+- Un seul binaire ; archives de version avec somme de contrôle
+- Installateur avec runtime intégré
+- Ni Python ni llama.cpp, selon sa description GitHub ; la compilation depuis les sources nécessite une chaîne d\'outils Rust
+- Compatible OpenAI (points d\'accès choisis), plus routes partielles de type Ollama et Anthropic
+- GGUF (analyse SafeTensors non certifiée)
+- Si l\'absence de llama.cpp et de runtime Python est le critère décisif, Shimmy est conçu précisément pour cela, selon son propre positionnement. Si vous voulez la plus grande bibliothèque de modèles existante, l\'outillage communautaire et une entreprise financée derrière la maintenance à long terme
+- voulez un serveur d\'inférence local léger en un seul binaire, sans runtime Python ni dépendance à llama.cpp, selon sa description GitHub
+- voulez éviter un runtime Python et une dépendance à llama.cpp
+- voulez essayer les routes partielles de type Ollama de Shimmy sur un serveur plus léger avant de réécrire du code existant ciblant Ollama
+- avez besoin d\'une compatibilité large et éprouvée avec toutes les quantifications et architectures de modèles — Shimmy limite ses affirmations à des fixtures testées avec précision, pas à tous les fichiers GGUF existants
+- Le README de Shimmy limite les affirmations de prise en charge à des fixtures testées avec précision (Qwen3-0.6B, Qwen3-1.7B et Llama 3.2 3B Q4_K_M), et non à un catalogue ouvert. Il charge directement les fichiers GGUF au lieu de les récupérer dans un grand registre hébergé comme le fait Ollama.
+- Contrairement à Ollama et à de nombreux outils similaires, Shimmy n\'utilise pas llama.cpp. Il fonctionne sur Airframe, son propre moteur transformer en Rust pur avec WebGPU.
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) est un serveur d\'inférence gratuit et open source en un seul binaire, entièrement écrit en Rust, qui sert des modèles GGUF locaux via une API compatible OpenAI.
+- Oui. Shimmy est gratuit et open source sous licence Apache-2.0. Son propre README indique « This will never become a paid product » (« cela ne deviendra jamais un produit payant »), sans palier payant.
+- La description GitHub de Shimmy le présente comme un moteur d\'inférence en Rust pur, sans Python ni llama.cpp, fonctionnant sur son propre moteur Airframe. Ollama dispose d\'une bibliothèque de modèles plus vaste et plus établie, et d\'une entreprise financée ; Shimmy est maintenu par un seul dével
+- Non. Shimmy fonctionne sur Airframe, son propre moteur transformer en Rust pur avec WebGPU (WGSL), et sa description GitHub indique "No llama.cpp."
+- GGUF est le format que Shimmy charge directement, sans recompilation ni constantes codées en dur par modèle. Selon [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md), l\'analyse SafeTensors existe mais n\'établit pas un chemin d\'inférence S
+- Oui, pour les points d\'accès qu\'il implémente : chat completions, text completions, streaming et liste des modèles. Depuis la version v2.6.2, il propose aussi des routes partielles de type Ollama et Anthropic, qui, selon sa documentation, n\'offrent pas une parité complète d\'API.
+- Shimmy documente des fixtures testées avec précision plutôt qu\'un nombre de familles de modèles : Qwen3-0.6B, Qwen3-1.7B et Llama 3.2 3B Q4_K_M, vérifiés selon des tolérances de référence FP32. La version v2.6.0 avait décrit 26 combinaisons dans 12 familles ; le projet a depuis restreint ses affirm
+- Peut-on exposer Shimmy sur un réseau en toute sécurité ?
+- Selon le README, les liaisons loopback peuvent fonctionner sans clé, mais les liaisons hors loopback exigent `SHIMMY_API_KEY` et les origines de navigateur `SHIMMY_ALLOWED_ORIGINS` ; le projet recommande TLS et des contrôles d\'accès réseau pour un usage distant. PromptQuorum n\'a pas testé la sécur
+- Les archives natives vérifiées pour Linux x86-64/ARM64, Windows x86-64 et macOS ARM64, avec sommes de contrôle, se trouvent sur la page des versions [GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) du projet ; vous pouvez aussi lancer `cargo install shimmy --version 2.6.7 --locked`.
+- Comment installer Shimmy sous Windows ?
+- Téléchargez `shimmy-windows-x86_64.zip` depuis la page des versions, vérifiez sa somme SHA-256 et extrayez-la. Le guide d\'installation du projet ([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md)) utilise `Invoke-WebRequest` et `Expand-Archive
+- Le dépôt de code source canonique et activement maintenu, sous licence Apache-2.0, avec 
+- Shimmyレビュー:Rust製ローカルAIサーバー
+- Shimmyレビュー:Rust製ローカルAIサーバー
+- Shimmy([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy))は、Rustで書かれた無料・オープンソースのシングルバイナリ推論サーバーで、OpenAI互換APIを通じてローカルのGGUFモデルを提供する、Ollamaの軽量な代替として位置づけられています。GitHubの説明によれば、Pythonもllama.cppも不要です。このレビューでは、Shimmyの機能、プロジェクトがその後に絞り込んだ過去の主張、Ollamaやllama.cppとの違い、バージョン2.6.
+- ShimmyはGitHubで公開されている、無料・オープンソースのRust製ローカルAI推論サーバーで、軽量なOllama代替です。インストール方法、安全面の設定、向いている人を解説します。
+- **Shimmyは、Rustで書かれた無料・オープンソースのシングルバイナリのローカル推論サーバーで、GitHubの説明によればPythonもllama.cppも使わず、OpenAI互換APIでGGUFモデルを提供します。** 最新リリースはv2.6.7(2026年11月12日)、Apache-2.0、個人で保守されています。
+- Shimmyは、Rustで書かれた無料・オープンソースのシングルバイナリのローカル推論サーバーで、OpenAI互換APIを通じてGGUFモデルを提供します。Ollamaとの違いは、GitHubの説明によれば、llama.cppではなく独自のRust推論エンジン(Airframe)を使い、Pythonランタイムが不要な点です。Ollamaはモデルライブラリがはるかに大きく、資金を得た企業が支えています。
+- プロジェクトのGitHubの説明によると、Pythonもllama.cpp依存も不要な単一のRustバイナリ
+- OpenAI互換API(chat completions、text completions、ストリーミング、モデル一覧)に加え、v2.6.2以降はOllama風・Anthropic風の部分的なルートも提供
+- 最新リリースはv2.6.7(2026年11月12日)。v2.6.6以降、READMEは対応の主張を、正確に検証された構成(Qwen3-0.6B、Qwen3-1.7B、Llama 3.2 3B Q4_K_M)に限定し、モデルファミリー全体には広げていません
+- (github.com/Michael-A-Kuykendall/shimmy、GitHub API経由で確認)
+- Shimmyは、Rustで書かれた無料・オープンソースのシングルバイナリのローカル推論サーバーで、Ollamaに代わる軽量な選択肢として、独自のAirframeエンジン上でOpenAI互換APIを通じてGGUFモデルを提供します。プロジェクトのGitHubの説明によれば、Pythonもllama.cpp依存も不要です。
+- Ollamaのより大きなパッケージをインストールする代わりに、Shimmyはチェックサム付きのリリースアーカイブとしてダウンロードするか、Cargoでビルドする1つの実行ファイルです。ディスク上のGGUFモデルファイルを指定して起動します。OpenAI API形式に対応したツールは、実装されているエンドポイントについて、通常コードを変更せずにShimmyと通信できます。
+- Michael A. Kuykendall氏が独立して開発・保守しています — 自身のREADMEでは「This will never become a paid product(今後も有料製品にならない)」と述べられており、企業や資金調達の証拠は見つかりませんでした
+- llama.cppをラップするのではなく、独自の純Rust製WebGPU(WGSL)トランスフォーマーエンジンAirframe上で動作
+- OpenAI互換APIでGGUFモデルを提供。v2.6.2以降はOllama風・Anthropic風の部分的なルートも備える
+- (github.com/Michael-A-Kuykendall/shimmy、GitHub API経由で確認)
+- **Shimmyはコマンドラインの推論サーバーで、ローカルのGGUFモデルファイルを読み込み、OpenAI互換のHTTP APIとして公開する単一バイナリです。** 自身の[GitHubの説明](https://github.com/Michael-A-Kuykendall/shimmy)では次のように紹介されています:"Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary."
+- 規模: このレビュー時点でGitHub API経由で確認されたGitHubスター数
+- エンジン:Airframe(純Rust製WebGPU(WGSL)トランスフォーマーエンジン)。GitHubの説明には「No Python. No llama.cpp.」とあります
+- **Shimmyは頻繁に段階的なリリースを重ねており**、自身の[CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md)には2026年を通じて安定したポイントリリースの流れが記録されています。中心は、自己公開のモデル認証パイプラインとAirframe推論エンジンです。
+- v2.6.4 — 2026年8月30日:中間ポイントリリース
+- 2026年8月シリーズ最後のポイントリリースです。v2.6.5からv2.6.7は以下をご覧ください。
+- v2.6.5 — 2026年10月18日:APIキー必須化と正確な使用量カウント
+- ループバック以外のバインドには`SHIMMY_API_KEY`を必須とし、ワイルドカードCORSを明示的な`SHIMMY_ALLOWED_ORIGINS`に置き換え、正確なトークン数と正しい停止理由を返し、Linux ARM64バイナリを追加しました(Airframe 0.4.4)。
+- v2.6.6 — 2026年11月7日:検証済みネイティブ配布と主張の絞り込み
+- Linux x86-64/ARM64、Windows x86-64、macOS ARM64向けにチェックサム付きネイティブバンドルをライセンスファイルとともに提供し、対応の主張を正確に検証された密(dense)モデルの構成に限定しました(Airframe 0.4.5)。
+- v2.6.7 — 2026年11月12日:最新リリース、Apple M1 Metal経路を認定
+- Airframe 0.4.6を使用します。プロジェクトは、macOS 15.8.2上のApple M1(Virtual)Metalで198/198の全ベクトル比較に合格したと報告しており、物理M4とQwen3.5は未実行と記載されています。より新しいものは[github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy/releases)で確認してください。
+- バージョン番号と日付は、Shimmy自身の[GitHubリリースページ](https://github.com/Michael-A-Kuykendall/shimmy/releases)と[CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md)に基づきます。最新リリースはv2.6.7(2026年11月12日)です。Shimmyはポイントリリースが頻繁なため、より新しいものはこれらのページで直接確認してください。
+- **GGUFネイティブのモデル読み込み** — プロジェクト自身のドキュメントによれば、再コンパイルやモデルごとの定数のハードコードなしにGGUFモデルファイルを直接読み込みます
+- **追加の互換ルート** — ShimmyのAPIドキュメントには、OpenAI互換APIに加え、Ollama風のモデル一覧(`GET /api/tags`)とAnthropic風のハンドラー(`POST /v1/messages`)が記載されており、いずれも各APIとの完全な互換ではないと明記されています
+- **絞り込まれた自己公開の認証** — v2.6.0リリースは、12ファミリーにわたる26のモデル/量子化の組み合わせを挙げていました。v2.6.6以降、[README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md)は主張を正確に検証された構成(Qwen3-0.6B、Qwen3-1.7B、Llama 3.2 3B Q4_K_M)と固定のFP32許容誤差に限定しています。[docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/sh
+- **セキュリティの既定値(v2.6.5以降)** — ループバックのバインドはキーなしで動作できます。ループバック以外のバインドには`SHIMMY_API_KEY`、ブラウザのオリジンには`SHIMMY_ALLOWED_ORIGINS`が必要です(README)。READMEはリモート利用にTLSとネットワークのアクセス制御を勧めています
+- **除外されている機能** — READMEによれば、INT4/TurboShimmyのKVキャッシュ圧縮と実験的カーネルは検証済みリリースから除外されており、Gemma2、MoE、MLA、再帰型、状態空間型、マルチモーダルの実行器は有効化されていません
+- **llama.cpp依存なし** — GitHubの説明によれば、Shimmyはllama.cppをラップせず、独自の純Rust製WebGPUエンジンAirframe上で動作します
+- このレビューは、Shimmyの数値的正確性・起動時間・メモリに関する数値を独自のベンチマークで検証していません。これらはプロジェクト自身の公表内容であり、その[README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md)は、決定性・起動・マルチGPU・メモリ・速度について一般的な保証はしないと述べています。
+- ShimmyのAPIドキュメントには、部分的なOllama風ルート(`GET /api/tags`)とAnthropic風のハンドラー(`POST /v1/messages`)が記載され、完全なAPI互換ではないと明記されています。OpenAI形式のチャット補完だけが必要なアプリケーションなら、多くの場合Shimmyのアドレスを指定するだけで済むため、移行を決める前に、より軽量なバイナリが要件を満たすか試せます。
+- Homebrewフォーミュラ(formulae.brew.shによる)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- [リリースページ](https://github.com/Michael-A-Kuykendall/shimmy/releases)の`shimmy-windows-x86_64.zip`
+- 無料・オープンソース。プロジェクト自身のREADMEでは「This will never become a paid product(今後も有料製品にならない)」と述べられています。有料プランはありません。
+- Michael A. Kuykendall氏が独立して保守しています。READMEによれば、スポンサー支援は開発資金の一部となり、GitHub SponsorsとBuy Me a Coffeeへのリンクがあります。資金調達ラウンドや企業ではありません。
+- **Shimmyは[Ollama](https://ollama.com)の軽量な代替として自らを位置づけています。** 両者とも似たHTTP APIでローカルモデルを提供しますが、違いは主に依存関係のフットプリントと、それぞれの推論エンジンにあります。
+- GitHubの説明によればPythonもllama.cppも不要。ソースからのビルドにはRustツールチェーンが必要
+- OpenAI互換(一部のエンドポイント)に加え、Ollama風・Anthropic風の部分的なルート
+- llama.cppとPythonランタイムを避けることが決め手なら、Shimmyは自らの位置づけどおり、まさにそのために作られています。最大級の既存モデルライブラリ、コミュニティのツール、長期的な保守を支える資金のある企業を求めるなら、Ollamaの実績のほうが確立されています。詳しくは[Ollamaレビュー](/power-local-llm/ollama-review)をご覧ください。どちらのプロジェクトのマーケティングにも頼らず、最新のベンチマークはご自身で確認してください。
+- GitHubの説明によれば、Pythonランタイムもllama.cpp依存もない、軽量なシングルバイナリのローカル推論サーバーを求める人
+- Pythonランタイムとllama.cpp依存を避けたい
+- 既存のOllama向けコードを書き換える前に、より軽量なサーバーでShimmyの部分的なOllama風ルートを試したい
+- あらゆる量子化やモデルアーキテクチャに対する幅広く実績のある互換性が必要な場合 — Shimmyは対応の主張を、正確に検証された構成に限定しており、存在するすべてのGGUFファイルには及びません
+- ShimmyのREADMEは対応の主張を、正確に検証された構成(Qwen3-0.6B、Qwen3-1.7B、Llama 3.2 3B Q4_K_M)に限定しており、無制限のカタログではありません。Ollamaのように大規模なホスト型レジストリから取得するのではなく、GGUFファイルを直接読み込みます。
+- Ollamaや多くの類似ツールとは異なり、Shimmyはllama.cppを使いません。独自の純Rust製WebGPUトランスフォーマーエンジンAirframe上で動作します。
+- Shimmy([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy))は、完全にRustで書かれた無料・オープンソースのシングルバイナリ推論サーバーで、OpenAI互換APIを通じてローカルのGGUFモデルを提供します。
+- はい。ShimmyはApache-2.0ライセンスの下で無料・オープンソースです。自身のREADMEでは「This will never become a paid product(今後も有料製品にならない)」と述べられており、有料プランはありません。
+- ShimmyのGitHubの説明は、Pythonもllama.cppも使わない純Rust製の推論エンジンで、独自のAirframeエンジン上で動作するとしています。Ollamaはより大きく定着したモデルライブラリと資金のある企業を持ち、Shimmyは独立した個人開発者が保守しています。
+- いいえ。ShimmyはAirframe(独自の純Rust製WebGPU(WGSL)トランスフォーマーエンジン)上で動作し、GitHubの説明には「No llama.cpp.」とあります。
+- GGUFは、Shimmyが再コンパイルやモデルごとの定数の固定なしに直接読み込む形式です。[docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md)によれば、SafeTensorsの解析は存在しますが、認証されたSafeTensors推論経路を意味するものではありません。
+- はい、実装されているエンドポイント(chat completions、text completions、ストリーミング、モデル一覧)については対応しています。v2.6.2以降はOllama風・Anthropic風の部分的なルートもありますが、ドキュメントによれば完全なAPI互換ではありません。
+- Shimmyはモデルファミリー数ではなく、正確に検証された構成を文書化しています:Qwen3-0.6B、Qwen3-1.7B、Llama 3.2 3B Q4_K_M(FP32参照の許容誤差で確認)。v2.6.0では12ファミリー・26の組み合わせが挙げられていましたが、その後プロジェクトは主張を絞り込みました。最新の一覧は[docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md)を参照してください。
+- Shimmyをネットワークに公開しても安全ですか?
+- READMEによれば、ループバックのバインドはキーなしで動作できますが、ループバック以外のバインドには`SHIMMY_API_KEY`、ブラウザのオリジンには`SHIMMY_ALLOWED_ORIGINS`が必要で、リモート利用にはTLSとネットワークのアクセス制御が推奨されています。PromptQuorumはShimmyのセキュリティテストを行っていません。
+- Linux x86-64/ARM64、Windows x86-64、macOS ARM64向けの検証済みネイティブアーカイブは、チェックサムとともにプロジェクトの[GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases)のリリースページにあります。`cargo install shimmy --version 2.6.7 --locked`でもインストールできます。[formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)によれば、Homebrewには`shimm
+- WindowsにShimmyをインストールするには?
+- リリースページから`shimmy-windows-x86_64.zip`をダウンロードし、SHA-256チェックサムを確認して展開します。プロジェクトのインストールガイド([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md))は、`curl`エイリアスではなくPowerShellの`Invoke-WebRequest`と`Expand-Archive`を使い、展開したLICENSESフォルダーを実行ファイルの隣に置くよう案内しています。R
+- Apache-2.0ライセンスの、正規かつ活発に保守されているソースコードリポジトリ。スター数
+- Shimmy评测:Ollama的Rust单文件替代方案
+- Shimmy评测:GitHub上的Rust本地AI服务器
+- Shimmy([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy))是一款用Rust编写的免费开源单文件推理服务器,定位为Ollama的轻量替代品,通过OpenAI兼容API提供本地GGUF模型服务。根据其GitHub描述,它不需要Python,也不需要llama.cpp。本评测介绍Shimmy的功能、项目此后收窄了哪些早期说法、与Ollama和llama.cpp的比较、如何安装2.6.7版本,以及适合哪些人。
+- Shimmy是GitHub上免费开源的Rust本地AI推理服务器,是Ollama的轻量替代方案。本文介绍它的安装方式、安全默认设置,以及适合哪些人使用。
+- **Shimmy是一款用Rust编写的免费开源单文件本地推理服务器,通过OpenAI兼容API提供GGUF模型服务;根据其GitHub描述,不需要Python,也不依赖llama.cpp。** 最新版本:v2.6.7(2026年11月12日),Apache-2.0,由个人维护。
+- Shimmy是一款用Rust编写的免费开源单文件本地推理服务器,通过OpenAI兼容API提供GGUF模型服务。与Ollama相比,根据其GitHub描述,区别在于使用自有的Rust推理引擎(Airframe)而非llama.cpp,且无需Python运行时;Ollama的模型库大得多,背后有获得融资的公司。
+- 根据项目的GitHub描述,单个Rust二进制文件,无需Python,也不依赖llama.cpp
+- OpenAI兼容API(chat completions、text completions、流式输出、模型列表),自v2.6.2版本起还提供部分Ollama风格和Anthropic风格的路由
+- 最新版本v2.6.7(2026年11月12日);自v2.6.6起,README将支持范围的说法限定为经过精确测试的配置(Qwen3-0.6B、Qwen3-1.7B和Llama 3.2 3B Q4_K_M),而非整个模型系列
+- (github.com/Michael-A-Kuykendall/shimmy,已通过GitHub API核实)
+- Shimmy是一款用Rust编写的免费开源单文件本地推理服务器,是Ollama的轻量替代品,在自有的Airframe引擎上通过OpenAI兼容API提供GGUF模型服务;根据项目的GitHub描述,无需Python,也不依赖llama.cpp。
+- Shimmy不必安装Ollama那样更大的软件包,而是一个单独的可执行文件:下载带校验和的发布压缩包或用Cargo构建,指向磁盘上的GGUF模型文件后运行。支持OpenAI API格式的工具,对于已实现的端点通常无需修改代码即可连接Shimmy。
+- 由Michael A. Kuykendall创建并独立维护——其自身README声明"This will never become a paid product"(不会成为付费产品),没有证据显示背后有公司或融资轮次
+- 运行在Airframe上,这是其自有的纯Rust WebGPU(WGSL)Transformer引擎,而不是封装llama.cpp
+- 通过OpenAI兼容API提供GGUF模型服务;自v2.6.2版本起还有部分Ollama风格和Anthropic风格的路由
+- (github.com/Michael-A-Kuykendall/shimmy,已通过GitHub API核实)
+- **Shimmy是一款命令行推理服务器:单个二进制文件,加载本地GGUF模型文件,并通过OpenAI兼容的HTTP API对外提供服务。** 其自身的[GitHub描述](https://github.com/Michael-A-Kuykendall/shimmy)这样介绍它:"Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary."
+- 规模:截至本评测时,根据GitHub API,GitHub星标数为
+- 引擎:Airframe,一个纯Rust的WebGPU(WGSL)Transformer引擎;GitHub描述写明“No Python. No llama.cpp.”
+- **Shimmy发布频繁,每次改动循序渐进**,其自身的[CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md)记录了2026年稳定的小版本发布节奏,重点是自发布的模型认证流水线和Airframe推理引擎。
+- v2.6.4 — 2026年8月30日:中间小版本
+- 2026年8月系列的最后一个小版本;v2.6.5至v2.6.7见下文。
+- v2.6.5 — 2026年10月18日:强制API密钥与准确的用量统计
+- 非回环地址绑定需要`SHIMMY_API_KEY`,以显式的`SHIMMY_ALLOWED_ORIGINS`取代通配CORS,返回准确的token数量和真实的停止原因,并新增Linux ARM64二进制文件(Airframe 0.4.4)。
+- v2.6.6 — 2026年11月7日:经验证的原生分发与收窄的说法
+- 为Linux x86-64/ARM64、Windows x86-64和macOS ARM64提供带校验和及许可证文件的原生包,并将支持范围的说法限定为经过精确测试的稠密模型配置(Airframe 0.4.5)。
+- v2.6.7 — 2026年11月12日:最新版本,Apple M1 Metal路径获认定
+- 使用Airframe 0.4.6。项目报告称在macOS 15.8.2的Apple M1(Virtual)Metal上通过了198/198项全向量比较,而实体M4和Qwen3.5被列为未运行。请在[github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy/releases)查看是否有更新版本。
+- 版本号和日期来自Shimmy自己的[GitHub发布页面](https://github.com/Michael-A-Kuykendall/shimmy/releases)和[CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md);最新版本为v2.6.7(2026年11月12日)。Shimmy小版本发布频繁,请直接查看这些页面了解更新版本。
+- **原生GGUF模型加载** — 据项目自身文档,直接加载GGUF模型文件,无需重新编译或为每个模型硬编码常量
+- **额外的兼容路由** — Shimmy的API文档除OpenAI兼容API外,还列出了Ollama风格的模型列表(`GET /api/tags`)和Anthropic风格的处理器(`POST /v1/messages`),并说明这些并非与对应API完全等同
+- **收窄后的自发布认证** — v2.6.0版本曾列出12个系列共26种模型/量化组合。自v2.6.6起,[README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md)将说法限定为经过精确测试的配置(Qwen3-0.6B、Qwen3-1.7B和Llama 3.2 3B Q4_K_M)及固定的FP32容差;根据[docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_M
+- **安全默认设置(v2.6.5起)** — 回环地址绑定可无密钥运行;非回环地址绑定需要`SHIMMY_API_KEY`,浏览器来源需要`SHIMMY_ALLOWED_ORIGINS`(依据README),README建议远程使用时配合TLS和网络访问控制
+- **被排除的功能** — 依据README,INT4/TurboShimmy的KV缓存压缩和实验性内核被排除在已验证版本之外,Gemma2、MoE、MLA、循环、状态空间和多模态执行器均未启用
+- **不依赖llama.cpp** — 根据其GitHub描述,Shimmy运行在自有的纯Rust WebGPU引擎Airframe上,而不是封装llama.cpp
+- 本评测没有通过亲自实测来验证Shimmy在数值正确性、启动时间或内存方面的数据——这些均为项目自己的公开说法,其[README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md)也声明不对确定性、启动、多GPU、内存或速度作出普遍保证。
+- Shimmy的API文档列出了部分Ollama风格路由(`GET /api/tags`)和Anthropic风格处理器(`POST /v1/messages`),并说明并非完整的API对等。只需要OpenAI风格聊天补全的应用通常可以直接指向Shimmy的地址,这样你可以在决定迁移之前先测试这个更轻量的二进制文件是否满足需求。
+- Homebrew公式(据formulae.brew.sh)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- [发布页面](https://github.com/Michael-A-Kuykendall/shimmy/releases)上的`shimmy-windows-x86_64.zip`
+- 免费且开源。项目自身README声明"This will never become a paid product"(不会成为付费产品)。不存在付费版本。
+- 由Michael A. Kuykendall独立维护;README称赞助有助于资助开发,并链接到GitHub Sponsors和Buy Me a Coffee——并非融资轮次或公司。
+- **Shimmy将自己定位为[Ollama](https://ollama.com)的轻量替代品。** 两者都通过相似的HTTP API提供本地模型;区别主要在于依赖占用和各自的推理引擎。
+- 根据其GitHub描述,无需Python,也不需要llama.cpp;从源码构建需要Rust工具链
+- OpenAI兼容(部分端点),另有部分Ollama风格和Anthropic风格路由
+- 如果避开llama.cpp和Python运行时是决定性因素,Shimmy按其自身定位正是为此而生。如果你想要现有最大的模型库、社区工具,以及背后有获得融资的公司来保障长期维护,Ollama的业绩记录更为成熟——详见[Ollama评测](/power-local-llm/ollama-review)。请自行核实最新基准测试,而不要依赖任何一方的营销说法。
+- 想要一个轻量的单文件本地推理服务器,根据其GitHub描述,无需Python运行时,也不依赖llama.cpp
+- 想在重写现有面向Ollama的代码之前,先在更轻量的服务器上试用Shimmy的部分Ollama风格路由
+- 需要对所有量化和模型架构都有广泛且久经考验的兼容性——Shimmy将支持范围的说法限定为经过精确测试的配置,而非所有现存的GGUF文件
+- Shimmy的README将支持范围的说法限定为经过精确测试的配置(Qwen3-0.6B、Qwen3-1.7B和Llama 3.2 3B Q4_K_M),而非开放式目录。它直接加载GGUF文件,而不是像Ollama那样从大型托管注册表拉取。
+- 与Ollama和许多类似工具不同,Shimmy不使用llama.cpp。它运行在自有的纯Rust WebGPU Transformer引擎Airframe上。
+- Shimmy([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy))是一款完全用Rust编写的免费开源单文件推理服务器,通过OpenAI兼容API提供本地GGUF模型服务。
+- 是的。Shimmy在Apache-2.0许可证下免费且开源。其自身README声明"This will never become a paid product"(不会成为付费产品),不存在付费版本。
+- Shimmy的GitHub描述称其为纯Rust推理引擎,无需Python和llama.cpp,运行在自有的Airframe引擎上。Ollama的模型库更大、更成熟,背后有获得融资的公司;Shimmy由一位独立开发者维护。
+- 不。Shimmy运行在自有的纯Rust WebGPU(WGSL)Transformer引擎Airframe上,其GitHub描述写明“No llama.cpp.”
+- GGUF是Shimmy直接加载的格式,无需重新编译或为每个模型硬编码常量。根据[docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md),SafeTensors解析虽然存在,但并不意味着有经过认证的SafeTensors推理路径。
+- 是的,对于它实现的端点:chat completions、text completions、流式输出和模型列表。自v2.6.2版本起还有部分Ollama风格和Anthropic风格的路由,但据其文档,这些并非完整的API对等。
+- Shimmy记录的是经过精确测试的配置,而不是模型系列数量:Qwen3-0.6B、Qwen3-1.7B和Llama 3.2 3B Q4_K_M,并依据FP32参考容差检查。v2.6.0版本曾列出12个系列的26种组合;此后项目收窄了说法。当前列表见[docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md)。
+- 根据README,回环地址绑定可无密钥运行,但非回环地址绑定需要`SHIMMY_API_KEY`,浏览器来源需要`SHIMMY_ALLOWED_ORIGINS`;项目建议远程使用时配合TLS和网络访问控制。PromptQuorum未对Shimmy进行安全测试。
+- 适用于Linux x86-64/ARM64、Windows x86-64和macOS ARM64的经验证原生压缩包(附校验和)位于项目的[GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases)发布页面;也可以运行`cargo install shimmy --version 2.6.7 --locked`。据[formulae.brew.sh](https://formulae.brew.sh/formula/shimmy),Homebrew提供`shimmy`公式(2.6.7),并为Apple Silicon版macO
+- 从发布页面下载`shimmy-windows-x86_64.zip`,核对其SHA-256校验和后解压。项目的安装指南([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md))使用PowerShell的`Invoke-WebRequest`和`Expand-Archive`,而不是`curl`别名,并要求把解压出的LICENSES文件夹放在可执行文件旁边。根据README,推理需要可用的GPU驱动;受支持范围请查看其Windows GPU指
+- 官方且持续维护的源代码仓库,采用Apache-2.0许可证,拥有
+- Shimmy Review: una alternativa a Ollama en Rust en un solo binario
+- Shimmy Review: servidor Rust para IA local en GitHub
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) es un servidor de inferencia gratuito y de código abierto en un solo binario, escrito en Rust, presentado como una alternativa ligera a Ollama para servir modelos GGUF locales mediante una API compatibl
+- Shimmy es un servidor Rust gratuito y de código abierto para IA local en GitHub, alternativa ligera a Ollama. Instalación, seguridad y para quién es.
+- **Shimmy es un servidor de inferencia local gratuito y de código abierto, en un solo binario de Rust, que sirve modelos GGUF con una API compatible con OpenAI, sin Python ni llama.cpp según su descripción en GitHub.** Última versión: v2.6.7 (12 de noviembre de 2026), Apache-2.0.
+- Shimmy es un servidor de inferencia local gratuito y de código abierto en un solo binario, escrito en Rust, que sirve modelos GGUF mediante una API compatible con OpenAI. Frente a Ollama, según su descripción en GitHub, se diferencia por su propio motor de inferencia en Rust (Airframe) en lugar de l
+- Un solo binario de Rust, sin Python ni dependencia de llama.cpp, según la descripción de GitHub del proyecto
+- API compatible con OpenAI (chat completions, text completions, streaming, listado de modelos), además de rutas parciales al estilo Ollama y Anthropic desde la versión v2.6.2
+- Última versión v2.6.7 (12 de noviembre de 2026); desde la v2.6.6, el README limita las afirmaciones de compatibilidad a fixtures probados con exactitud (Qwen3-0.6B, Qwen3-1.7B y Llama 3.2 3B Q4_K_M), no a familias de modelos completas
+-  estrellas en GitHub al momento de esta review (github.com/Michael-A-Kuykendall/shimmy, verificado vía la API de GitHub)
+- Shimmy es un servidor de inferencia local gratuito y de código abierto en un solo binario, escrito en Rust — una alternativa ligera a Ollama — que sirve modelos GGUF mediante una API compatible con OpenAI sobre su propio motor Airframe, sin Python ni dependencia de llama.cpp, según la descripción de
+- En lugar de instalar el paquete más grande de Ollama, Shimmy es un único ejecutable que descargas como archivo de versión con suma de verificación o compilas con Cargo, apuntas a un archivo de modelo GGUF en tu disco y ejecutas. Las herramientas que hablan el formato de la API de OpenAI pueden comun
+- Creado y mantenido por Michael A. Kuykendall como un proyecto mantenido de forma independiente: su propio README declara "This will never become a paid product" (esto nunca se convertirá en un producto de pago), sin evidencia de una empresa o ronda de financiación detrás
+- Funciona sobre Airframe, su propio motor transformer en Rust puro con WebGPU (WGSL), en lugar de envolver llama.cpp
+- Sirve modelos GGUF mediante una API compatible con OpenAI; desde la versión v2.6.2 también tiene rutas parciales al estilo Ollama y Anthropic
+-  estrellas en GitHub al momento de esta review (github.com/Michael-A-Kuykendall/shimmy, verificado vía la API de GitHub)
+- **Shimmy es un servidor de inferencia de línea de comandos: un único binario que carga un archivo de modelo GGUF local y lo expone mediante una API HTTP compatible con OpenAI.** Su propia [descripción en GitHub](https://github.com/Michael-A-Kuykendall/shimmy) lo presenta como "Pure-Rust WebGPU infer
+-  estrellas en GitHub al momento de esta review, según la API de GitHub
+- Motor: Airframe, un motor transformer en Rust puro con WebGPU (WGSL); la descripción de GitHub indica "No Python. No llama.cpp."
+- **Shimmy ha publicado versiones frecuentes e incrementales**, y su propio [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) documenta un ritmo constante de versiones de mantenimiento durante 2026, centrado en su pipeline de certificación de modelos autopublicado y su
+- v2.6.4 — 30 de agosto de 2026: versión intermedia
+- Última versión de mantenimiento de la serie de agosto de 2026; las versiones v2.6.5 a v2.6.7 siguen abajo.
+- v2.6.5 — 18 de octubre de 2026: clave de API obligatoria y contadores de uso exactos
+- Exige `SHIMMY_API_KEY` para enlaces no loopback, sustituye el CORS comodín por `SHIMMY_ALLOWED_ORIGINS` explícitos, devuelve recuentos exactos de tokens y motivos de parada fieles, y añade binarios Linux ARM64 (Airframe 0.4.4).
+- v2.6.6 — 7 de noviembre de 2026: distribución nativa verificada y afirmaciones restringidas
+- Incluye paquetes nativos con sumas de verificación para Linux x86-64/ARM64, Windows x86-64 y macOS ARM64 con los archivos de licencia, y limita las afirmaciones de compatibilidad a fixtures densos probados con exactitud (Airframe 0.4.5).
+- v2.6.7 — 12 de noviembre de 2026: última versión, ruta Apple M1 Metal cualificada
+- Usa Airframe 0.4.6. El proyecto informa de 198/198 comparaciones de vector completo en Apple M1 (Virtual) Metal bajo macOS 15.8.2, mientras que el M4 físico y Qwen3.5 figuran como no ejecutados. Consulta [github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy
+- Los números de versión y las fechas provienen de la [página de versiones de GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) y del [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) de Shimmy; la última versión es la v2.6.7 (12 de noviembre de 2026). C
+- **Carga nativa de GGUF** — carga archivos de modelo GGUF directamente, sin recompilar ni fijar constantes por modelo, según la documentación del propio proyecto
+- **Rutas compatibles adicionales** — la documentación de la API de Shimmy menciona, junto a la API compatible con OpenAI, un listado de modelos al estilo Ollama (`GET /api/tags`) y un manejador al estilo Anthropic (`POST /v1/messages`), y aclara que no son paridad completa con esas API
+- **Certificación autopublicada restringida** — la versión v2.6.0 describía 26 combinaciones de modelo/cuantización en 12 familias. Desde la v2.6.6, el [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) limita las afirmaciones a fixtures probados con exactitud (Qwen3-0.6B, Qw
+- **Valores de seguridad (desde la v2.6.5)** — los enlaces loopback pueden funcionar sin clave; los enlaces no loopback exigen `SHIMMY_API_KEY` y los orígenes de navegador exigen `SHIMMY_ALLOWED_ORIGINS`, según el README, que recomienda TLS y controles de acceso de red para el uso remoto
+- **Funciones excluidas** — según el README, la compresión de caché KV INT4/TurboShimmy y los kernels experimentales quedan excluidos de la versión validada, y los ejecutores Gemma2, MoE, MLA, recurrentes, de espacio de estados y multimodales no están habilitados
+- **Sin dependencia de llama.cpp** — Shimmy funciona sobre Airframe, su propio motor WebGPU en Rust puro, en lugar de envolver llama.cpp, según su descripción en GitHub
+- Esta review no verifica de forma independiente, con pruebas propias, las cifras de Shimmy sobre exactitud numérica, tiempo de arranque o memoria — son declaraciones publicadas por el proyecto, y su [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) aclara que no se da ningu
+- La documentación de la API de Shimmy menciona una ruta parcial al estilo Ollama (`GET /api/tags`) y un manejador al estilo Anthropic (`POST /v1/messages`), y aclara que no es paridad completa de API. Una aplicación que solo necesita chat completions al estilo OpenAI suele poder apuntar a la direcció
+- Fórmula de Homebrew (según formulae.brew.sh)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- Archivo de versión para Windows x86-64
+- `shimmy-windows-x86_64.zip` en la [página de versiones](https://github.com/Michael-A-Kuykendall/shimmy/releases)
+- Gratuito y de código abierto. El propio README del proyecto declara "This will never become a paid product" (esto nunca se convertirá en un producto de pago). No existe ningún nivel de pago.
+- Mantenido de forma independiente por Michael A. Kuykendall; el README dice que el patrocinio ayuda a financiar el desarrollo y enlaza GitHub Sponsors y Buy Me a Coffee — no es una ronda de financiación ni una empresa.
+- **Shimmy se presenta como una alternativa ligera a [Ollama](https://ollama.com).** Ambos sirven modelos locales mediante API HTTP similares; la diferencia está sobre todo en la huella de dependencias y en el motor de inferencia de cada proyecto.
+- Un solo binario; archivos de versión con suma de verificación
+- Instalador con runtime incluido
+- Sin Python ni llama.cpp, según su descripción en GitHub; compilar desde el código fuente requiere una cadena de herramientas de Rust
+- Compatible con OpenAI (endpoints seleccionados), más rutas parciales al estilo Ollama y Anthropic
+- GGUF (análisis de SafeTensors no certificado)
+- Si evitar llama.cpp y un entorno Python es el factor decisivo, Shimmy está diseñado precisamente para eso, según su propio posicionamiento. Si quieres la mayor biblioteca de modelos existente, herramientas de la comunidad y una empresa financiada que respalde el mantenimiento a largo plazo, la traye
+- quieres un servidor de inferencia local ligero en un solo binario, sin entorno Python ni dependencia de llama.cpp, según su descripción en GitHub
+- quieres evitar un entorno Python y una dependencia de llama.cpp
+- quieres probar las rutas parciales al estilo Ollama de Shimmy en un servidor más ligero antes de reescribir código existente dirigido a Ollama
+- necesitas compatibilidad amplia y probada con todas las cuantizaciones y arquitecturas de modelos — Shimmy limita sus afirmaciones a fixtures probados con exactitud, no a todos los archivos GGUF que existen
+- El README de Shimmy limita las afirmaciones de compatibilidad a fixtures probados con exactitud (Qwen3-0.6B, Qwen3-1.7B y Llama 3.2 3B Q4_K_M), no a un catálogo abierto. Carga archivos GGUF directamente en lugar de descargarlos de un gran registro alojado como hace Ollama.
+- A diferencia de Ollama y de muchas herramientas similares, Shimmy no usa llama.cpp. Funciona sobre Airframe, su propio motor transformer en Rust puro con WebGPU.
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) es un servidor de inferencia gratuito y de código abierto en un solo binario, escrito íntegramente en Rust, que sirve modelos GGUF locales mediante una API compatible con OpenAI.
+- Sí. Shimmy es gratuito y de código abierto bajo la licencia Apache-2.0. Su propio README declara "This will never become a paid product" (esto nunca se convertirá en un producto de pago), sin ningún nivel de pago.
+- La descripción de GitHub de Shimmy lo presenta como un motor de inferencia en Rust puro, sin Python ni llama.cpp, que funciona sobre su propio motor Airframe. Ollama tiene una biblioteca de modelos más grande y establecida, y una empresa financiada detrás; Shimmy lo mantiene un único desarrollador i
+- No. Shimmy funciona sobre Airframe, su propio motor transformer en Rust puro con WebGPU (WGSL), y su descripción en GitHub indica "No llama.cpp."
+- GGUF es el formato que Shimmy carga directamente, sin recompilar ni fijar constantes por modelo. Según [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md), existe el análisis de SafeTensors, pero no establece una ruta de inferencia SafeTensor
+- Sí, para los endpoints que implementa: chat completions, text completions, streaming y listado de modelos. Desde la versión v2.6.2 también tiene rutas parciales al estilo Ollama y Anthropic, que según su documentación no ofrecen paridad completa de API.
+- Shimmy documenta fixtures probados con exactitud en lugar de un número de familias de modelos: Qwen3-0.6B, Qwen3-1.7B y Llama 3.2 3B Q4_K_M, comprobados con tolerancias de referencia FP32. La versión v2.6.0 había descrito 26 combinaciones en 12 familias; el proyecto ha restringido desde entonces sus
+- ¿Es seguro exponer Shimmy en una red?
+- Según el README, los enlaces loopback pueden funcionar sin clave, pero los enlaces no loopback exigen `SHIMMY_API_KEY` y los orígenes de navegador `SHIMMY_ALLOWED_ORIGINS`; el proyecto recomienda TLS y controles de acceso de red para el uso remoto. PromptQuorum no ha probado la seguridad de Shimmy.
+- ¿Dónde puedo descargar Shimmy?
+- Los archivos nativos verificados para Linux x86-64/ARM64, Windows x86-64 y macOS ARM64, con sumas de verificación, están en la página de versiones de [GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) del proyecto; también puedes ejecutar `cargo install shimmy --version 2.6.7 --locked
+- ¿Cómo instalo Shimmy en Windows?
+- Descarga `shimmy-windows-x86_64.zip` desde la página de versiones, verifica su suma SHA-256 y extráelo. La guía de instalación del proyecto ([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md)) usa `Invoke-WebRequest` y `Expand-Archive` de PowerS
+- El repositorio de código fuente canónico y activamente mantenido, con licencia Apache-2.0, con 
+- Shimmy Review: uma alternativa ao Ollama em Rust em um único binário
+- Shimmy Review: servidor Rust para IA local no GitHub
+- O Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) é um servidor de inferência gratuito e de código aberto em um único binário, escrito em Rust, apresentado como uma alternativa leve ao Ollama para servir modelos GGUF locais por meio de uma API compat
+- O Shimmy é um servidor Rust gratuito e de código aberto para IA local no GitHub, alternativa leve ao Ollama. Instalação, segurança e para quem serve.
+- **O Shimmy é um servidor de inferência local gratuito e de código aberto, em um único binário Rust, que serve modelos GGUF com uma API compatível com OpenAI, sem Python nem llama.cpp segundo o GitHub.** Versão mais recente: v2.6.7 (12 de novembro de 2026), Apache-2.0.
+- O Shimmy é um servidor de inferência local gratuito e de código aberto em um único binário, escrito em Rust, que serve modelos GGUF por meio de uma API compatível com OpenAI. Em comparação com o Ollama, segundo sua descrição no GitHub, ele se diferencia pelo próprio motor de inferência em Rust (Airf
+- Um único binário Rust, sem Python e sem dependência do llama.cpp, segundo a descrição do projeto no GitHub
+- API compatível com OpenAI (chat completions, text completions, streaming, listagem de modelos), além de rotas parciais no estilo Ollama e Anthropic desde a versão v2.6.2
+- Versão mais recente v2.6.7 (12 de novembro de 2026); desde a v2.6.6, o README limita as afirmações de suporte a fixtures testados com exatidão (Qwen3-0.6B, Qwen3-1.7B e Llama 3.2 3B Q4_K_M), e não a famílias inteiras de modelos
+-  estrelas no GitHub no momento desta review (github.com/Michael-A-Kuykendall/shimmy, verificado via API do GitHub)
+- O Shimmy é um servidor de inferência local gratuito e de código aberto em um único binário, escrito em Rust — uma alternativa leve ao Ollama — que serve modelos GGUF por meio de uma API compatível com OpenAI no próprio motor Airframe, sem Python e sem dependência do llama.cpp, segundo a descrição do
+- Em vez de instalar o pacote maior do Ollama, o Shimmy é um único executável que você baixa como arquivo de versão com checksum ou compila com o Cargo, aponta para um arquivo de modelo GGUF no seu disco e executa. Ferramentas que falam o formato da API da OpenAI podem se comunicar com o Shimmy nos en
+- Criado e mantido por Michael A. Kuykendall como um projeto mantido de forma independente — o próprio README declara "This will never become a paid product" (isto nunca se tornará um produto pago), sem evidência de uma empresa ou rodada de investimento por trás
+- Roda sobre o Airframe, seu próprio motor transformer em Rust puro com WebGPU (WGSL), em vez de envolver o llama.cpp
+- Serve modelos GGUF por meio de uma API compatível com OpenAI; desde a versão v2.6.2 também tem rotas parciais no estilo Ollama e Anthropic
+-  estrelas no GitHub no momento desta review (github.com/Michael-A-Kuykendall/shimmy, verificado via API do GitHub)
+- **O Shimmy é um servidor de inferência de linha de comando: um único binário que carrega um arquivo de modelo GGUF local e o expõe por meio de uma API HTTP compatível com OpenAI.** A própria [descrição no GitHub](https://github.com/Michael-A-Kuykendall/shimmy) o apresenta como "Pure-Rust WebGPU infe
+-  estrelas no GitHub no momento desta review, segundo a API do GitHub
+- Motor: Airframe, um motor transformer em Rust puro com WebGPU (WGSL); a descrição do GitHub afirma "No Python. No llama.cpp."
+- **O Shimmy publicou versões frequentes e incrementais**, e o próprio [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) documenta um ritmo constante de versões de correção ao longo de 2026, centrado em seu pipeline de certificação de modelos autopublicado e em seu mot
+- v2.6.4 — 30 de agosto de 2026: versão intermediária
+- Última versão de correção da série de agosto de 2026; as versões v2.6.5 a v2.6.7 vêm a seguir.
+- v2.6.5 — 18 de outubro de 2026: chave de API obrigatória e contagens de uso exatas
+- Exige `SHIMMY_API_KEY` para binds fora do loopback, substitui o CORS curinga por `SHIMMY_ALLOWED_ORIGINS` explícitos, retorna contagens exatas de tokens e motivos de parada fiéis, e adiciona binários Linux ARM64 (Airframe 0.4.4).
+- v2.6.6 — 7 de novembro de 2026: distribuição nativa verificada e afirmações restringidas
+- Entrega pacotes nativos com checksums para Linux x86-64/ARM64, Windows x86-64 e macOS ARM64 com os arquivos de licença, e limita as afirmações de suporte a fixtures densos testados com exatidão (Airframe 0.4.5).
+- v2.6.7 — 12 de novembro de 2026: versão mais recente, caminho Apple M1 Metal qualificado
+- Usa o Airframe 0.4.6. O projeto relata 198/198 comparações de vetor completo no Apple M1 (Virtual) Metal sob o macOS 15.8.2, enquanto o M4 físico e o Qwen3.5 aparecem como não executados. Consulte [github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy/releas
+- Os números de versão e as datas vêm da [página de releases do GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) e do [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) do Shimmy; a versão mais recente é a v2.6.7 (12 de novembro de 2026). Consulte essas 
+- **Carregamento nativo de GGUF** — carrega arquivos de modelo GGUF diretamente, sem recompilar nem fixar constantes por modelo, segundo a documentação do próprio projeto
+- **Rotas compatíveis adicionais** — a documentação da API do Shimmy lista, além da API compatível com OpenAI, uma listagem de modelos no estilo Ollama (`GET /api/tags`) e um handler no estilo Anthropic (`POST /v1/messages`), e esclarece que não há paridade completa com essas APIs
+- **Certificação autopublicada restringida** — a versão v2.6.0 descrevia 26 combinações de modelo/quantização em 12 famílias. Desde a v2.6.6, o [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) limita as afirmações a fixtures testados com exatidão (Qwen3-0.6B, Qwen3-1.7B e L
+- **Padrões de segurança (a partir da v2.6.5)** — binds em loopback podem rodar sem chave; binds fora do loopback exigem `SHIMMY_API_KEY` e origens de navegador exigem `SHIMMY_ALLOWED_ORIGINS`, segundo o README, que recomenda TLS e controles de acesso de rede para uso remoto
+- **Recursos excluídos** — segundo o README, a compressão de cache KV INT4/TurboShimmy e os kernels experimentais estão excluídos da versão validada, e os executores Gemma2, MoE, MLA, recorrentes, de espaço de estados e multimodais não estão habilitados
+- **Sem dependência do llama.cpp** — o Shimmy roda sobre o Airframe, seu próprio motor WebGPU em Rust puro, em vez de envolver o llama.cpp, segundo sua descrição no GitHub
+- Esta review não verifica de forma independente, com testes próprios, os números do Shimmy sobre exatidão numérica, tempo de inicialização ou memória — são declarações publicadas pelo projeto, e o [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) dele esclarece que nenhuma 
+- A documentação da API do Shimmy lista uma rota parcial no estilo Ollama (`GET /api/tags`) e um handler no estilo Anthropic (`POST /v1/messages`), e esclarece que não há paridade completa de API. Um aplicativo que só precisa de chat completions no estilo OpenAI muitas vezes consegue apontar para o en
+- Fórmula do Homebrew (segundo formulae.brew.sh)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- Arquivo de versão para Windows x86-64
+- `shimmy-windows-x86_64.zip` na [página de releases](https://github.com/Michael-A-Kuykendall/shimmy/releases)
+- Gratuito e de código aberto. O próprio README do projeto declara "This will never become a paid product" (isto nunca se tornará um produto pago). Não existe nenhum plano pago.
+- Mantido de forma independente por Michael A. Kuykendall; o README diz que o patrocínio ajuda a financiar o desenvolvimento e linka o GitHub Sponsors e o Buy Me a Coffee — não é uma rodada de financiamento nem uma empresa.
+- **O Shimmy se apresenta como uma alternativa leve ao [Ollama](https://ollama.com).** Ambos servem modelos locais por APIs HTTP semelhantes; a diferença está principalmente na pegada de dependências e no motor de inferência de cada projeto.
+- Um único binário; arquivos de versão com checksum
+- Instalador com runtime embutido
+- Sem Python e sem llama.cpp, segundo sua descrição no GitHub; compilar a partir do código-fonte exige uma toolchain Rust
+- Compatível com OpenAI (endpoints selecionados), mais rotas parciais no estilo Ollama e Anthropic
+- GGUF (análise de SafeTensors não certificada)
+- Se evitar o llama.cpp e um runtime Python é o fator decisivo, o Shimmy foi feito exatamente para isso, segundo seu próprio posicionamento. Se você quer a maior biblioteca de modelos existente, ferramentas da comunidade e uma empresa financiada por trás da manutenção de longo prazo, o histórico do Ol
+- quer um servidor de inferência local leve em um único binário, sem runtime Python e sem dependência do llama.cpp, segundo sua descrição no GitHub
+- quer evitar um runtime Python e uma dependência do llama.cpp
+- quer experimentar as rotas parciais no estilo Ollama do Shimmy em um servidor mais leve antes de reescrever código existente voltado ao Ollama
+- precisa de compatibilidade ampla e comprovada com todas as quantizações e arquiteturas de modelos — o Shimmy limita suas afirmações a fixtures testados com exatidão, não a todos os arquivos GGUF existentes
+- O README do Shimmy limita as afirmações de suporte a fixtures testados com exatidão (Qwen3-0.6B, Qwen3-1.7B e Llama 3.2 3B Q4_K_M), e não a um catálogo aberto. Ele carrega arquivos GGUF diretamente, em vez de baixá-los de um grande registro hospedado como o Ollama faz.
+- Ao contrário do Ollama e de muitas ferramentas semelhantes, o Shimmy não usa o llama.cpp. Ele roda sobre o Airframe, seu próprio motor transformer em Rust puro com WebGPU.
+- O Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) é um servidor de inferência gratuito e de código aberto em um único binário, escrito inteiramente em Rust, que serve modelos GGUF locais por meio de uma API compatível com OpenAI.
+- Sim. O Shimmy é gratuito e de código aberto sob a licença Apache-2.0. Seu próprio README declara "This will never become a paid product" (isto nunca se tornará um produto pago), sem nenhum plano pago.
+- A descrição do Shimmy no GitHub o apresenta como um motor de inferência em Rust puro, sem Python e sem llama.cpp, rodando no próprio motor Airframe. O Ollama tem uma biblioteca de modelos maior e mais consolidada, e uma empresa financiada por trás; o Shimmy é mantido por um único desenvolvedor indep
+- Não. O Shimmy roda sobre o Airframe, seu próprio motor transformer em Rust puro com WebGPU (WGSL), e sua descrição no GitHub afirma "No llama.cpp."
+- GGUF é o formato que o Shimmy carrega diretamente, sem recompilar nem fixar constantes por modelo. Segundo [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md), a análise de SafeTensors existe, mas não estabelece um caminho de inferência SafeT
+- Sim, para os endpoints que implementa: chat completions, text completions, streaming e listagem de modelos. Desde a versão v2.6.2 também tem rotas parciais no estilo Ollama e Anthropic, que, segundo a documentação, não oferecem paridade completa de API.
+- O Shimmy documenta fixtures testados com exatidão em vez de um número de famílias de modelos: Qwen3-0.6B, Qwen3-1.7B e Llama 3.2 3B Q4_K_M, verificados contra tolerâncias de referência FP32. A versão v2.6.0 havia descrito 26 combinações em 12 famílias; o projeto restringiu suas afirmações desde entã
+- É seguro expor o Shimmy em uma rede?
+- Segundo o README, binds em loopback podem rodar sem chave, mas binds fora do loopback exigem `SHIMMY_API_KEY` e origens de navegador `SHIMMY_ALLOWED_ORIGINS`; o projeto recomenda TLS e controles de acesso de rede para uso remoto. A PromptQuorum não testou a segurança do Shimmy.
+- Onde posso baixar o Shimmy?
+- Os arquivos nativos verificados para Linux x86-64/ARM64, Windows x86-64 e macOS ARM64, com checksums, estão na página de releases do [GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) do projeto; você também pode executar `cargo install shimmy --version 2.6.7 --locked`. O Homebrew lis
+- Como instalo o Shimmy no Windows?
+- Baixe `shimmy-windows-x86_64.zip` na página de releases, verifique o checksum SHA-256 e extraia o arquivo. O guia de instalação do projeto ([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md)) usa `Invoke-WebRequest` e `Expand-Archive` do PowerSh
+- O repositório de código-fonte canônico e ativamente mantido, licenciado sob Apache-2.0, com 
+- مراجعة Shimmy: بديل Ollama بلغة Rust في ملف تنفيذي واحد
+- مراجعة Shimmy: خادم Rust للذكاء المحلي على GitHub
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) خادم استدلال مجاني ومفتوح المصدر في ملف تنفيذي واحد، مكتوب بلغة Rust، ويُقدَّم بديلًا خفيفًا لـ Ollama لخدمة نماذج GGUF المحلية عبر واجهة برمجية متوافقة مع OpenAI. وبحسب وصفه على GitHub فهو لا يحتاج إلى
+- Shimmy خادم استدلال Rust مجاني ومفتوح المصدر للذكاء الاصطناعي المحلي على GitHub، بديل خفيف لـ Ollama. التثبيت والإعدادات الأمنية ولمن يناسب.
+- **Shimmy خادم استدلال محلي مجاني ومفتوح المصدر في ملف تنفيذي واحد، مكتوب بلغة Rust، يخدم نماذج GGUF عبر واجهة برمجية متوافقة مع OpenAI، دون Python ودون llama.cpp بحسب وصفه على GitHub.** أحدث إصدار: v2.6.7 (12 نوفمبر 2026)، بترخيص Apache-2.0، ويصونه شخص واحد.
+- Shimmy خادم استدلال محلي مجاني ومفتوح المصدر في ملف تنفيذي واحد، مكتوب بلغة Rust، يخدم نماذج GGUF عبر واجهة برمجية متوافقة مع OpenAI. وبالمقارنة مع Ollama، بحسب وصفه على GitHub، يتميز بمحرك استدلال خاص به بلغة Rust (Airframe) بدل llama.cpp وبعدم الحاجة إلى بيئة Python؛ أما Ollama فلديه مكتبة نماذج أ
+- ملف تنفيذي واحد بلغة Rust دون Python ودون اعتماد على llama.cpp، بحسب وصف المشروع على GitHub
+- واجهة برمجية متوافقة مع OpenAI (chat completions وtext completions والبث وقائمة النماذج)، إضافةً إلى مسارات جزئية بأسلوب Ollama وAnthropic منذ الإصدار v2.6.2
+- أحدث إصدار v2.6.7 (12 نوفمبر 2026)؛ منذ v2.6.6 يحصر ملف README ادعاءات الدعم في تكوينات مُختبرة بدقة (Qwen3-0.6B وQwen3-1.7B وLlama 3.2 3B Q4_K_M) لا في عائلات نماذج كاملة
+-  نجمة على GitHub وقت إعداد هذه المراجعة (github.com/Michael-A-Kuykendall/shimmy، تم التحقق عبر واجهة برمجة تطبيقات GitHub)
+- Shimmy خادم استدلال محلي مجاني ومفتوح المصدر في ملف تنفيذي واحد، مكتوب بلغة Rust — بديل خفيف لـ Ollama — يخدم نماذج GGUF عبر واجهة برمجية متوافقة مع OpenAI على محركه Airframe الخاص، دون Python ودون اعتماد على llama.cpp، بحسب وصف المشروع على GitHub.
+- بدلًا من تثبيت حزمة Ollama الأكبر، Shimmy ملف تنفيذي واحد تنزّله كأرشيف إصدار مع مجموع تحقق أو تبنيه باستخدام Cargo، ثم توجّهه إلى ملف نموذج GGUF على قرصك وتشغّله. يمكن للأدوات التي تتحدث بصيغة واجهة OpenAI التواصل مع Shimmy في نقاط النهاية المنفَّذة، عادةً دون تغيير الشيفرة.
+- يعمل على Airframe، محرك المحوّلات الخاص به بلغة Rust الخالصة وWebGPU ‏(WGSL)، بدل تغليف llama.cpp
+- يخدم نماذج GGUF عبر واجهة برمجية متوافقة مع OpenAI؛ ومنذ الإصدار v2.6.2 توجد أيضًا مسارات جزئية بأسلوب Ollama وAnthropic
+-  نجمة على GitHub وقت إعداد هذه المراجعة (github.com/Michael-A-Kuykendall/shimmy، تم التحقق عبر واجهة برمجة تطبيقات GitHub)
+- **Shimmy خادم استدلال بسطر الأوامر: ملف تنفيذي واحد يحمّل ملف نموذج GGUF محلي ويتيحه عبر واجهة HTTP متوافقة مع OpenAI.** ويصفه [وصفه الخاص على GitHub](https://github.com/Michael-A-Kuykendall/shimmy) بأنه "Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Pyt
+-  نجمة على GitHub وقت إعداد هذه المراجعة، بحسب واجهة برمجة تطبيقات GitHub
+- المحرك: Airframe، محرك محوّلات بلغة Rust الخالصة وWebGPU ‏(WGSL)؛ وينص وصف GitHub على "No Python. No llama.cpp."
+- **نشر Shimmy إصدارات متكررة وتدريجية**، ويوثّق [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) الخاص به وتيرة ثابتة من الإصدارات الفرعية خلال 2026، تتمحور حول مسار الاعتماد ذاتي النشر للنماذج ومحرك الاستدلال Airframe.
+- v2.6.4 — 30 أغسطس 2026: إصدار فرعي وسيط
+- آخر إصدار فرعي في سلسلة أغسطس 2026؛ وتأتي v2.6.5 إلى v2.6.7 أدناه.
+- v2.6.5 — 18 أكتوبر 2026: اشتراط مفتاح API وعدّادات استخدام دقيقة
+- يشترط `SHIMMY_API_KEY` للربط خارج الحلقة المحلية (loopback)، ويستبدل CORS العام بقيم `SHIMMY_ALLOWED_ORIGINS` صريحة، ويعيد أعداد رموز دقيقة وأسباب إيقاف صحيحة، ويضيف ملفات Linux ARM64 التنفيذية (Airframe 0.4.4).
+- v2.6.6 — 7 نوفمبر 2026: توزيع أصلي موثَّق وادعاءات محصورة
+- يوفر حزمًا أصلية مع مجاميع تحقق لـ Linux x86-64/ARM64 وWindows x86-64 وmacOS ARM64 مع ملفات التراخيص، ويحصر ادعاءات الدعم في تكوينات كثيفة مُختبرة بدقة (Airframe 0.4.5).
+- v2.6.7 — 12 نوفمبر 2026: أحدث إصدار، ومسار Apple M1 Metal مؤهَّل
+- يستخدم Airframe 0.4.6. يذكر المشروع اجتياز 198/198 مقارنة متجهية كاملة على Apple M1 (Virtual) Metal ضمن macOS 15.8.2، بينما يُدرج M4 الفعلي وQwen3.5 كغير مُنفَّذين. راجع [github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy/releases) لمعرفة ما هو أحدث.
+- أرقام الإصدارات وتواريخها من [صفحة إصدارات GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) و[CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md) الخاصين بـ Shimmy؛ وأحدث إصدار هو v2.6.7 (12 نوفمبر 2026). راجع هذه الصفحات مباشرة لمعرفة ما هو أحدث، فـ Shi
+- **تحميل GGUF أصلي** — يحمّل ملفات نماذج GGUF مباشرة دون إعادة تجميع أو ثوابت مضمَّنة لكل نموذج، بحسب وثائق المشروع نفسه
+- **مسارات متوافقة إضافية** — تذكر وثائق واجهة Shimmy، إلى جانب واجهة OpenAI المتوافقة، قائمة نماذج بأسلوب Ollama (`GET /api/tags`) ومعالجًا بأسلوب Anthropic (`POST /v1/messages`)، وتوضح أنها ليست مطابقة كاملة لتلك الواجهات
+- **اعتماد ذاتي النشر محصور** — وصف إصدار v2.6.0 ‏26 توليفة نموذج/تكميم عبر 12 عائلة. ومنذ v2.6.6 يحصر [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) الادعاءات في تكوينات مُختبرة بدقة (Qwen3-0.6B وQwen3-1.7B وLlama 3.2 3B Q4_K_M) مع تفاوتات FP32 ثابتة؛ وبحسب [docs/SUPPORT
+- **الإعدادات الأمنية الافتراضية (من v2.6.5)** — يمكن أن تعمل عمليات الربط على loopback دون مفتاح؛ أما الربط خارجه فيشترط `SHIMMY_API_KEY`، وتشترط أصول المتصفح `SHIMMY_ALLOWED_ORIGINS`، بحسب README الذي ينصح باستخدام TLS وضوابط الوصول الشبكي عند الاستخدام عن بُعد
+- **ميزات مستبعدة** — بحسب README، يُستبعد ضغط ذاكرة KV بصيغة INT4/TurboShimmy والنوى التجريبية من الإصدار المُتحقَّق منه، ولا تُفعَّل منفذات Gemma2 وMoE وMLA والتكرارية وفضاء الحالة ومتعددة الوسائط
+- **بلا اعتماد على llama.cpp** — يعمل Shimmy على Airframe، محرك WebGPU الخاص به بلغة Rust الخالصة، بدل تغليف llama.cpp، بحسب وصفه على GitHub
+- لا تتحقق هذه المراجعة بشكل مستقل، عبر اختبارات خاصة، من أرقام Shimmy المتعلقة بالدقة العددية ووقت البدء والذاكرة — فهي تصريحات منشورة من المشروع نفسه، ويوضح [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md) الخاص به أنه لا يقدّم ضمانًا عامًا للحتمية أو البدء أو تعدد وحدات 
+- تذكر وثائق واجهة Shimmy مسارًا جزئيًا بأسلوب Ollama (`GET /api/tags`) ومعالجًا بأسلوب Anthropic (`POST /v1/messages`)، وتوضح أنها ليست مطابقة كاملة للواجهة. يمكن غالبًا لتطبيق يحتاج فقط إلى chat completions بأسلوب OpenAI أن يشير إلى عنوان Shimmy، فتختبر ما إذا كان الملف الأخف يلبي احتياجاتك قبل الال
+- صيغة Homebrew (بحسب formulae.brew.sh)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- أرشيف إصدار Windows x86-64
+- `shimmy-windows-x86_64.zip` في [صفحة الإصدارات](https://github.com/Michael-A-Kuykendall/shimmy/releases)
+- مجاني ومفتوح المصدر. يذكر ملف README الخاص بالمشروع "This will never become a paid product" (لن يصبح هذا أبدًا منتجًا مدفوعًا). لا توجد باقة مدفوعة.
+- يصونه Michael A. Kuykendall باستقلالية؛ ويذكر README أن الرعاية تساعد في تمويل التطوير ويربط بـ GitHub Sponsors وBuy Me a Coffee — وليس جولة تمويل أو شركة.
+- **يقدّم Shimmy نفسه بديلًا خفيفًا لـ [Ollama](https://ollama.com).** كلاهما يخدم النماذج المحلية عبر واجهات HTTP متشابهة؛ والفرق يكمن أساسًا في حجم الاعتمادات ومحرك الاستدلال لدى كل مشروع.
+- ملف تنفيذي واحد؛ أرشيفات إصدار بمجموع تحقق
+- مثبّت مع بيئة تشغيل مضمّنة
+- بلا Python وبلا llama.cpp بحسب وصفه على GitHub؛ ويتطلب البناء من المصدر سلسلة أدوات Rust
+- متوافق مع OpenAI (نقاط نهاية مختارة)، مع مسارات جزئية بأسلوب Ollama وAnthropic
+- GGUF (تحليل SafeTensors غير معتمد)
+- إذا كان تجنّب llama.cpp وبيئة Python هو العامل الحاسم، فإن Shimmy مصمَّم لذلك تحديدًا بحسب تموضعه الخاص. وإذا أردت أكبر مكتبة نماذج قائمة وأدوات المجتمع وشركة ممولة وراء الصيانة طويلة الأمد، فسجل Ollama أكثر رسوخًا — راجع [مراجعة Ollama](/power-local-llm/ollama-review) للتفاصيل. تحقق بنفسك من المعاي
+- تريد خادم استدلال محلي خفيفًا في ملف تنفيذي واحد، دون بيئة Python ودون اعتماد على llama.cpp، بحسب وصفه على GitHub
+- تريد تجنّب بيئة Python وتجنّب الاعتماد على llama.cpp
+- تريد تجربة مسارات Shimmy الجزئية بأسلوب Ollama على خادم أخف قبل إعادة كتابة شيفرة قائمة موجّهة إلى Ollama
+- تحتاج إلى توافق واسع ومُجرَّب مع كل التكميمات وبنى النماذج — يحصر Shimmy ادعاءات الدعم في تكوينات مُختبرة بدقة لا في كل ملف GGUF موجود
+- يحصر README الخاص بـ Shimmy ادعاءات الدعم في تكوينات مُختبرة بدقة (Qwen3-0.6B وQwen3-1.7B وLlama 3.2 3B Q4_K_M) لا في كتالوج مفتوح. وهو يحمّل ملفات GGUF مباشرة بدل سحبها من سجل مستضاف كبير كما يفعل Ollama.
+- على عكس Ollama وكثير من الأدوات المشابهة، لا يستخدم Shimmy مكتبة llama.cpp. بل يعمل على Airframe، محرك المحوّلات الخاص به بلغة Rust الخالصة وWebGPU.
+- Shimmy ([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy)) خادم استدلال مجاني ومفتوح المصدر في ملف تنفيذي واحد، مكتوب بالكامل بلغة Rust، يخدم نماذج GGUF المحلية عبر واجهة برمجية متوافقة مع OpenAI.
+- نعم. Shimmy مجاني ومفتوح المصدر بموجب ترخيص Apache-2.0. يذكر ملف README الخاص به "This will never become a paid product" (لن يصبح هذا أبدًا منتجًا مدفوعًا)، دون أي باقة مدفوعة.
+- يصف وصف Shimmy على GitHub المشروع بأنه محرك استدلال بلغة Rust الخالصة دون Python ودون llama.cpp، يعمل على محركه Airframe الخاص. لدى Ollama مكتبة نماذج أكبر وأكثر رسوخًا وشركة ممولة وراءه؛ أما Shimmy فيصونه مطور مستقل واحد.
+- لا. يعمل Shimmy على Airframe، محرك المحوّلات الخاص به بلغة Rust الخالصة وWebGPU ‏(WGSL)، وينص وصفه على GitHub على "No llama.cpp."
+- GGUF هي الصيغة التي يحمّلها Shimmy مباشرة دون إعادة تجميع أو ثوابت مضمَّنة لكل نموذج. وبحسب [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md)، يوجد تحليل لصيغة SafeTensors لكنه لا يُنشئ مسار استدلال معتمدًا لها.
+- نعم، لنقاط النهاية التي ينفّذها: chat completions وtext completions والبث وقائمة النماذج. ومنذ الإصدار v2.6.2 توجد أيضًا مسارات جزئية بأسلوب Ollama وAnthropic، وتذكر وثائقه أنها ليست مطابقة كاملة للواجهة.
+- يوثّق Shimmy تكوينات مُختبرة بدقة بدل عدد عائلات النماذج: Qwen3-0.6B وQwen3-1.7B وLlama 3.2 3B Q4_K_M، مفحوصة مقابل تفاوتات مرجعية FP32. كان إصدار v2.6.0 قد وصف 26 توليفة عبر 12 عائلة؛ وقد حصر المشروع ادعاءاته منذ ذلك الحين. انظر [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shi
+- هل من الآمن إتاحة Shimmy على شبكة؟
+- بحسب README، يمكن أن تعمل عمليات الربط على loopback دون مفتاح، لكن الربط خارجه يشترط `SHIMMY_API_KEY` وأصول المتصفح تشترط `SHIMMY_ALLOWED_ORIGINS`؛ وينصح المشروع باستخدام TLS وضوابط الوصول الشبكي عند الاستخدام عن بُعد. لم تُجرِ PromptQuorum اختبارًا أمنيًا لـ Shimmy.
+- الأرشيفات الأصلية الموثَّقة لأنظمة Linux x86-64/ARM64 وWindows x86-64 وmacOS ARM64، مع مجاميع التحقق، موجودة في صفحة إصدارات المشروع على [GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases)؛ ويمكنك أيضًا تشغيل `cargo install shimmy --version 2.6.7 --locked`. وتُدرج Homebrew صيغة `shimmy
+- كيف أثبّت Shimmy على Windows؟
+- نزّل `shimmy-windows-x86_64.zip` من صفحة الإصدارات، وتحقق من مجموع SHA-256 ثم فكّ الضغط. يستخدم دليل التثبيت الخاص بالمشروع ([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md)) الأمرين `Invoke-WebRequest` و`Expand-Archive` في PowerShell بدل الاس
+- مستودع الكود المصدري الرسمي والذي يُصان بنشاط، مرخّص بموجب Apache-2.0، بـ 
+- Shimmy 리뷰: Ollama의 Rust 단일 바이너리 대안
+- Shimmy 리뷰: GitHub의 Rust 로컬 AI 서버
+- Shimmy([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy))는 Rust로 작성된 무료 오픈소스 단일 바이너리 추론 서버로, OpenAI 호환 API를 통해 로컬 GGUF 모델을 제공하는 Ollama의 가벼운 대안으로 자리매김하고 있습니다. GitHub 설명에 따르면 Python도 llama.cpp도 필요하지 않습니다. 이 리뷰에서는 Shimmy의 기능, 프로젝트가 이후 좁힌 과거 주장, Ollama·llama.cpp와의 
+- Shimmy는 GitHub에 공개된 무료 오픈소스 Rust 로컬 AI 추론 서버로, 경량 Ollama 대안입니다. 설치 방법, 보안 기본값, 적합한 대상을 설명합니다.
+- **Shimmy는 Rust로 작성된 무료 오픈소스 단일 바이너리 로컬 추론 서버로, GitHub 설명에 따르면 Python이나 llama.cpp 없이 OpenAI 호환 API로 GGUF 모델을 제공합니다.** 최신 릴리스는 v2.6.7(2026년 11월 12일), Apache-2.0, 개인이 유지관리합니다.
+- Shimmy는 Rust로 작성된 무료 오픈소스 단일 바이너리 로컬 추론 서버로, OpenAI 호환 API로 GGUF 모델을 제공합니다. Ollama와 비교하면 GitHub 설명상 llama.cpp 대신 자체 Rust 추론 엔진(Airframe)을 쓰고 Python 런타임이 필요 없다는 점이 다릅니다. Ollama는 모델 라이브러리가 훨씬 크고 자금을 지원받는 회사가 뒷받침합니다.
+- 프로젝트의 GitHub 설명에 따르면 Python과 llama.cpp 의존성이 없는 단일 Rust 바이너리
+- OpenAI 호환 API(chat completions, text completions, 스트리밍, 모델 목록)와 함께 v2.6.2 릴리스부터 부분적인 Ollama 스타일·Anthropic 스타일 경로 제공
+- 최신 릴리스 v2.6.7(2026년 11월 12일). v2.6.6부터 README는 지원 주장을 정확히 테스트된 구성(Qwen3-0.6B, Qwen3-1.7B, Llama 3.2 3B Q4_K_M)으로 한정하며 모델 계열 전체로 넓히지 않습니다
+- 개(github.com/Michael-A-Kuykendall/shimmy, GitHub API로 확인)
+- Shimmy는 Rust로 작성된 무료 오픈소스 단일 바이너리 로컬 추론 서버로, Ollama의 가벼운 대안이며 자체 Airframe 엔진 위에서 OpenAI 호환 API로 GGUF 모델을 제공합니다. 프로젝트의 GitHub 설명에 따르면 Python과 llama.cpp 의존성이 없습니다.
+- Ollama의 더 큰 패키지를 설치하는 대신, Shimmy는 체크섬이 있는 릴리스 아카이브로 내려받거나 Cargo로 빌드하는 하나의 실행 파일입니다. 디스크의 GGUF 모델 파일을 지정해 실행합니다. OpenAI API 형식을 지원하는 도구는 구현된 엔드포인트에 대해 보통 코드 변경 없이 Shimmy와 통신할 수 있습니다.
+- Michael A. Kuykendall이 독립적으로 개발 및 유지관리 — 자체 README는 "This will never become a paid product(결코 유료 제품이 되지 않을 것)"라고 명시하고 있으며, 배후에 기업이나 투자 라운드가 있다는 증거는 발견되지 않았습니다
+- llama.cpp를 감싸는 대신 자체 순수 Rust WebGPU(WGSL) 트랜스포머 엔진인 Airframe 위에서 동작
+- OpenAI 호환 API로 GGUF 모델을 제공하며, v2.6.2 릴리스부터 부분적인 Ollama 스타일·Anthropic 스타일 경로도 제공
+- 개(github.com/Michael-A-Kuykendall/shimmy, GitHub API로 확인)
+- **Shimmy는 명령줄 추론 서버입니다. 로컬 GGUF 모델 파일을 불러와 OpenAI 호환 HTTP API로 제공하는 단일 바이너리입니다.** Shimmy 자체의 [GitHub 설명](https://github.com/Michael-A-Kuykendall/shimmy)은 이렇게 소개합니다: "Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary."
+- 규모: GitHub API에 따르면 이 리뷰 작성 시점 기준 GitHub 스타 
+- 엔진: Airframe(순수 Rust WebGPU(WGSL) 트랜스포머 엔진). GitHub 설명에는 "No Python. No llama.cpp."라고 적혀 있습니다
+- **Shimmy는 잦은 점진적 릴리스를 내놓았으며**, 자체 [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md)에는 2026년 내내 꾸준한 포인트 릴리스가 기록되어 있습니다. 중심은 자체 공개 모델 인증 파이프라인과 Airframe 추론 엔진입니다.
+- v2.6.4 — 2026년 8월 30일: 중간 포인트 릴리스
+- 2026년 8월 시리즈의 마지막 포인트 릴리스입니다. v2.6.5~v2.6.7은 아래를 참고하십시오.
+- v2.6.5 — 2026년 10월 18일: API 키 필수화와 정확한 사용량 집계
+- 루프백이 아닌 바인드에는 `SHIMMY_API_KEY`를 요구하고, 와일드카드 CORS를 명시적인 `SHIMMY_ALLOWED_ORIGINS`로 바꾸며, 정확한 토큰 수와 올바른 중지 사유를 반환하고, Linux ARM64 바이너리를 추가했습니다(Airframe 0.4.4).
+- v2.6.6 — 2026년 11월 7일: 검증된 네이티브 배포와 좁혀진 주장
+- Linux x86-64/ARM64, Windows x86-64, macOS ARM64용 체크섬 포함 네이티브 번들을 라이선스 파일과 함께 제공하고, 지원 주장을 정확히 테스트된 밀집(dense) 모델 구성으로 한정했습니다(Airframe 0.4.5).
+- v2.6.7 — 2026년 11월 12일: 최신 릴리스, Apple M1 Metal 경로 인증
+- Airframe 0.4.6을 사용합니다. 프로젝트는 macOS 15.8.2의 Apple M1(Virtual) Metal에서 198/198 전체 벡터 비교를 통과했다고 보고하며, 실제 M4와 Qwen3.5는 미실행으로 표기합니다. 더 새로운 버전은 [github.com/Michael-A-Kuykendall/shimmy/releases](https://github.com/Michael-A-Kuykendall/shimmy/releases)에서 확인하십시오.
+- 버전 번호와 날짜는 Shimmy 자체의 [GitHub 릴리스 페이지](https://github.com/Michael-A-Kuykendall/shimmy/releases)와 [CHANGELOG](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/CHANGELOG.md)에 근거합니다. 최신 릴리스는 v2.6.7(2026년 11월 12일)입니다. Shimmy는 포인트 릴리스가 잦으므로 더 새로운 버전은 해당 페이지에서 직접 확인하십시오.
+- **GGUF 네이티브 모델 로딩** — 프로젝트 자체 문서에 따르면 재컴파일이나 모델별 상수 하드코딩 없이 GGUF 모델 파일을 직접 로드합니다
+- **추가 호환 경로** — Shimmy의 API 문서는 OpenAI 호환 API와 함께 Ollama 스타일 모델 목록(`GET /api/tags`)과 Anthropic 스타일 핸들러(`POST /v1/messages`)를 나열하며, 각 API와 완전히 동등하지는 않다고 명시합니다
+- **좁혀진 자체 공개 인증** — v2.6.0 릴리스는 12개 계열에 걸친 26개 모델/양자화 조합을 제시했습니다. v2.6.6부터 [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md)는 주장을 정확히 테스트된 구성(Qwen3-0.6B, Qwen3-1.7B, Llama 3.2 3B Q4_K_M)과 고정된 FP32 허용 오차로 한정합니다. [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykend
+- **보안 기본값(v2.6.5 이후)** — 루프백 바인드는 키 없이 실행할 수 있고, 루프백이 아닌 바인드에는 `SHIMMY_API_KEY`, 브라우저 출처에는 `SHIMMY_ALLOWED_ORIGINS`가 필요합니다(README). README는 원격 사용 시 TLS와 네트워크 접근 제어를 권장합니다
+- **제외된 기능** — README에 따르면 INT4/TurboShimmy KV 캐시 압축과 실험적 커널은 검증된 릴리스에서 제외되며, Gemma2, MoE, MLA, 순환형, 상태 공간형, 멀티모달 실행기는 활성화되어 있지 않습니다
+- **llama.cpp 의존성 없음** — GitHub 설명에 따르면 Shimmy는 llama.cpp를 감싸는 대신 자체 순수 Rust WebGPU 엔진인 Airframe 위에서 동작합니다
+- 이 리뷰는 Shimmy의 수치적 정확성, 시작 시간, 메모리 수치를 직접 벤치마크로 검증하지 않았습니다. 이는 프로젝트 자체의 공개 내용이며, [README](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/README.md)는 결정성, 시작, 멀티 GPU, 메모리, 속도에 대한 보편적 보장을 하지 않는다고 밝힙니다.
+- Shimmy의 API 문서는 부분적인 Ollama 스타일 경로(`GET /api/tags`)와 Anthropic 스타일 핸들러(`POST /v1/messages`)를 나열하며 완전한 API 동등성은 아니라고 명시합니다. OpenAI 스타일 채팅 완성만 필요한 애플리케이션은 대개 Shimmy의 주소를 가리키면 되므로, 이전을 결정하기 전에 더 가벼운 바이너리가 요구를 충족하는지 시험해 볼 수 있습니다.
+- Homebrew 포뮬러(formulae.brew.sh 기준)
+- `brew install shimmy` — [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)
+- [릴리스 페이지](https://github.com/Michael-A-Kuykendall/shimmy/releases)의 `shimmy-windows-x86_64.zip`
+- 무료 오픈소스. 프로젝트 자체 README는 "This will never become a paid product(결코 유료 제품이 되지 않을 것)"라고 명시하고 있습니다. 유료 등급은 없습니다.
+- Michael A. Kuykendall이 독립적으로 유지관리합니다. README는 후원이 개발 자금에 도움이 된다고 밝히며 GitHub Sponsors와 Buy Me a Coffee로 연결합니다. 투자 라운드나 회사는 아닙니다.
+- **Shimmy는 [Ollama](https://ollama.com)의 가벼운 대안으로 자리매김하고 있습니다.** 둘 다 비슷한 HTTP API로 로컬 모델을 제공하며, 차이는 주로 의존성 규모와 각 프로젝트의 추론 엔진에 있습니다.
+- GitHub 설명에 따르면 Python과 llama.cpp가 필요 없음. 소스에서 빌드하려면 Rust 툴체인 필요
+- OpenAI 호환(일부 엔드포인트), 부분적인 Ollama·Anthropic 스타일 경로 추가
+- GGUF(SafeTensors 파싱은 미인증)
+- llama.cpp와 Python 런타임을 피하는 것이 결정적 요인이라면, Shimmy는 자체 포지셔닝에 따라 바로 그 목적을 위해 만들어졌습니다. 가장 큰 기존 모델 라이브러리, 커뮤니티 도구, 장기 유지보수를 뒷받침하는 자금 지원 회사를 원한다면 Ollama의 실적이 더 확립되어 있습니다. 자세한 내용은 [Ollama 리뷰](/power-local-llm/ollama-review)를 참고하십시오. 어느 프로젝트의 마케팅에도 의존하지 말고 최신 벤치마크를 직접 확인하십시오.
+- GitHub 설명에 따르면 Python 런타임과 llama.cpp 의존성이 없는 가벼운 단일 바이너리 로컬 추론 서버를 원하는 경우
+- Python 런타임과 llama.cpp 의존성을 피하고 싶은 경우
+- 기존 Ollama 대상 코드를 고치기 전에, 더 가벼운 서버에서 Shimmy의 부분적인 Ollama 스타일 경로를 시험해 보고 싶은 경우
+- 모든 양자화와 모델 아키텍처에 대한 폭넓고 실전 검증된 호환성이 필요한 경우 — Shimmy는 지원 주장을 정확히 테스트된 구성으로 한정하며 존재하는 모든 GGUF 파일을 포함하지 않습니다
+- Shimmy의 README는 지원 주장을 정확히 테스트된 구성(Qwen3-0.6B, Qwen3-1.7B, Llama 3.2 3B Q4_K_M)으로 한정하며 개방형 카탈로그가 아닙니다. Ollama처럼 대형 호스팅 레지스트리에서 받아오지 않고 GGUF 파일을 직접 로드합니다.
+- Ollama나 여러 유사 도구와 달리 Shimmy는 llama.cpp를 사용하지 않습니다. 자체 순수 Rust WebGPU 트랜스포머 엔진인 Airframe 위에서 동작합니다.
+- Shimmy([github.com/Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy))는 완전히 Rust로 작성된 무료 오픈소스 단일 바이너리 추론 서버로, OpenAI 호환 API로 로컬 GGUF 모델을 제공합니다.
+- 예. Shimmy는 Apache-2.0 라이선스로 무료이며 오픈소스입니다. 자체 README는 "This will never become a paid product(결코 유료 제품이 되지 않을 것)"라고 명시하며, 유료 등급은 없습니다.
+- Shimmy의 GitHub 설명은 Python과 llama.cpp가 없는 순수 Rust 추론 엔진이며 자체 Airframe 엔진으로 동작한다고 소개합니다. Ollama는 더 크고 자리 잡은 모델 라이브러리와 자금을 지원받는 회사가 있으며, Shimmy는 독립 개발자 한 명이 유지관리합니다.
+- 아니요. Shimmy는 자체 순수 Rust WebGPU(WGSL) 트랜스포머 엔진인 Airframe 위에서 동작하며, GitHub 설명에는 "No llama.cpp."라고 적혀 있습니다.
+- GGUF는 Shimmy가 재컴파일이나 모델별 상수 하드코딩 없이 직접 로드하는 형식입니다. [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md)에 따르면 SafeTensors 파싱은 존재하지만 인증된 SafeTensors 추론 경로를 의미하지는 않습니다.
+- 예, 구현된 엔드포인트(chat completions, text completions, 스트리밍, 모델 목록)에 대해서는 그렇습니다. v2.6.2 릴리스부터 부분적인 Ollama 스타일·Anthropic 스타일 경로도 있지만, 문서에 따르면 완전한 API 동등성은 아닙니다.
+- Shimmy는 모델 계열 수가 아니라 정확히 테스트된 구성을 문서화합니다: Qwen3-0.6B, Qwen3-1.7B, Llama 3.2 3B Q4_K_M(FP32 참조 허용 오차로 확인). v2.6.0 릴리스는 12개 계열의 26개 조합을 제시했으나 이후 프로젝트는 주장을 좁혔습니다. 현재 목록은 [docs/SUPPORTED_MODELS.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/SUPPORTED_MODELS.md)를 참고하십시오.
+- Shimmy를 네트워크에 노출해도 안전합니까?
+- README에 따르면 루프백 바인드는 키 없이 실행할 수 있지만, 루프백이 아닌 바인드에는 `SHIMMY_API_KEY`, 브라우저 출처에는 `SHIMMY_ALLOWED_ORIGINS`가 필요하며, 원격 사용 시 TLS와 네트워크 접근 제어가 권장됩니다. PromptQuorum은 Shimmy의 보안을 테스트하지 않았습니다.
+- Shimmy는 어디에서 다운로드할 수 있습니까?
+- Linux x86-64/ARM64, Windows x86-64, macOS ARM64용 검증된 네이티브 아카이브는 체크섬과 함께 프로젝트의 [GitHub](https://github.com/Michael-A-Kuykendall/shimmy/releases) 릴리스 페이지에 있습니다. `cargo install shimmy --version 2.6.7 --locked`로도 설치할 수 있습니다. [formulae.brew.sh](https://formulae.brew.sh/formula/shimmy)에 따르면 Homebrew에는 `sh
+- Windows에서 Shimmy를 설치하려면 어떻게 합니까?
+- 릴리스 페이지에서 `shimmy-windows-x86_64.zip`을 내려받아 SHA-256 체크섬을 확인한 뒤 압축을 풉니다. 프로젝트의 설치 안내([docs/BINARY_INSTALL.md](https://github.com/Michael-A-Kuykendall/shimmy/blob/main/docs/BINARY_INSTALL.md))는 `curl` 별칭 대신 PowerShell의 `Invoke-WebRequest`와 `Expand-Archive`를 사용하고, 압축을 푼 LICENSES 폴더를 실행 파일 옆에 두도록 안내합니다.
+- Apache-2.0 라이선스의 공식적이고 활발히 유지관리되는 소스 코드 저장소로, 스타 
