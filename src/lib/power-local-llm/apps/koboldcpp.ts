@@ -39,10 +39,10 @@ export const app: ToolRecord = {
     ko: '내장 인터페이스가 포함된 llama.cpp 경량 래퍼',
   },
   reviewSlug: 'koboldcpp-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-11-14', version: 'v1.124.2', versionSourceUrl: 'https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2' },
-  // Comparison attributes: each value verified against the project's official README/site on 2026-11-02 (README re-read for v1.124.2; unchanged); a missing key = not stated there, never false.
+  pqReview: { date: '2026-12-15', version: 'v1.126.2', versionSourceUrl: 'https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2' },
+  // Comparison attributes: each value verified against the project's official README/site on 2026-11-02 (README re-read for v1.126.2 on 2026-12-15; unchanged); a missing key = not stated there, never false.
   compare: { dockerDeploy: true, mcp: true, fileChat: true, openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true, cpuInference: true },
-  lastVerifiedDate: '2026-11-02',
-  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest release v1.126.2 on 2026-12-04; last push 2026-12-12), read 2026-12-13
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-06', // GitHub API: latest release v1.126.2 on 2026-12-04; last commit on default branch concedo 2026-12-06 (bc74893e), read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/LostRuins/koboldcpp',
 }

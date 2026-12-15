@@ -106373,5 +106373,32 @@
       "period": "2026-11-18..2026-12-15"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4e23fe6c-e24c-4d52-848e-5428bd50e759",
+    "slug": "/power-local-llm/koboldcpp-review",
+    "date": "2026-12-15T18:15:24.797Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs",
+        "new": "14 FAQs (+default address/API, fake sites)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-15 (data-free for meta: GSC queries are brand/typo/exe/download, already covered, title+meta NO CHANGE). Added API/integrations section + 2 FAQs (default address, fake sites); v1.124.2 -> v1.126.2; GSC 28d: 8,934 impr, 15 clicks, pos 8.6.",
+    "queries": [
+      "koboldcpp.exe",
+      "what is koboldcpp",
+      "download koboldcpp",
+      "koboldcpp_nocuda.exe"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 8934,
+      "clicks": 15,
+      "ctr": 0.0016789791806581598,
+      "period": "28d to 2026-12-15"
+    },
+    "deployedAt": null
   }
 ]
