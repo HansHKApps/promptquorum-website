@@ -17,7 +17,9 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/Significant-Gravitas/AutoGPT README: no RAM/GPU/disk requirements stated, only that self-hosting needs Docker — depends entirely on the LLM backend the user configures; verified 2026-09-13
-  stars: 187100,
+  stars: 188523, // GitHub API read 2026-12-15
+  installEffort: 'terminal-setup', // classic/README.md: git clone, Poetry install, poetry run autogpt (Python 3.12+); no installer or release binaries for classic; read 2026-12-15
+  installEvidence: 'classic/README.md install section (poetry install, poetry run autogpt); the repository Releases page carries only Platform tags; read 2026-12-15',
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['agent'],
@@ -40,7 +42,7 @@ export const app: ToolRecord = {
   // does (currently autogpt-platform-beta-v0.8.0). Setting a version here
   // would misattribute the Platform's tag to Classic. Repo-wide stats
   // (stars/issues/push date) verified 2026-09-20 instead — see the article.
-  lastVerifiedDate: '2026-09-20',
-  lastUpstreamUpdate: '2026-11-06', // GitHub API (latest release or push, whichever is newer), read 2026-11-06
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-15', // GitHub API pushed_at 2026-12-15 (newer than latest release autogpt-platform-beta-v0.12.3, 2026-12-09), read 2026-12-15; classic/ itself last touched 2026-12-07
   lastUpstreamUpdateSource: 'https://github.com/Significant-Gravitas/AutoGPT',
 }
