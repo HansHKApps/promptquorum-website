@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -106348,6 +106348,171 @@
       "t14": "2026-12-28",
       "t28": "2027-01-11"
     }
+  },
+  {
+    "id": "1f772e54-7823-49f8-9855-1a3fa0d1cec8",
+    "slug": "/zh/power-local-llm/ai-cutoutwerk-review",
+    "date": "2026-12-15T18:04:21.833Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AI CutoutWerk评测：iPhone和Mac上的离线AI抠图应用",
+        "new": "AI CutoutWerk评测：iPhone和Mac离线AI抠图"
+      }
+    ],
+    "reason": "Data-free review (GSC: 34 impressions/90d, no usable queries): zh seoTitle shortened 36->32 chars to meet locale budget; body refreshed to v1.1.1",
+    "queries": [
+      "ai cutoutwerk review"
+    ],
+    "baseline": {
+      "position": 10.5,
+      "impressions": 34,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2ed5f4e0-be1a-4901-b565-8e520735cfc7",
+    "slug": "local-llms/open-webui-review",
+    "date": "2026-12-15T17:59:02.049Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "v0.13.3 / 0.12.x history, 22k forks",
+        "new": "v0.14.0, 0.13.x/0.14.0 features, WEBUI_SECRET_KEY + image tags, 23k forks (title/meta unchanged)"
+      }
+    ],
+    "queries": [
+      "open webui",
+      "openwebui",
+      "open web ui"
+    ],
+    "baseline": {
+      "position": 7.96,
+      "impressions": 18845,
+      "clicks": 37,
+      "ctr": 0.0019633855133987794,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8650193e-46e7-4df9-9392-a497357f4500",
+    "slug": "/power-local-llm/ollama-review",
+    "date": "2026-12-15T18:17:21.611Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ollama is a free, open-source command-line tool and API for running AI models locally via llama.cpp and MLX. Verified install steps, API details, and license for 2026.",
+        "new": "Is Ollama legit? A free, MIT-licensed command-line tool and API for running AI models locally via llama.cpp and MLX. Install steps, pricing, privacy."
+      }
+    ],
+    "queries": [
+      "ollama review",
+      "is ollama legit",
+      "is ollama safe",
+      "is ollama trusted"
+    ],
+    "baseline": {
+      "position": 12.2,
+      "impressions": 1912,
+      "clicks": 6,
+      "ctr": 0.0031380753138075313,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5e410d7e-590b-4c0c-90f8-6790c341dce4",
+    "slug": "power-local-llm/honey-llm-review",
+    "date": "2026-12-15T18:12:26.677Z",
+    "fields": [
+      {
+        "field": "seoTitle(ja,zh,ar)+metaDescription(ar)",
+        "old": "over locale budget",
+        "new": "within budget; Play re-check 2026-12-15"
+      }
+    ],
+    "queries": [
+      "honey ai chatbot",
+      "honey ai review",
+      "honey ai"
+    ],
+    "baseline": {
+      "position": 10.5,
+      "impressions": 245,
+      "clicks": 3,
+      "ctr": 0.012244897959183673,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6dbeb860-caf0-40df-b651-674286f5b364",
+    "slug": "/power-local-llm/pcai-photo-retouch-review",
+    "date": "2026-12-15T18:23:03.592Z",
+    "fields": [
+      {
+        "field": "seoTitle.ja",
+        "old": "pcAI Photo Retouchレビュー:端末内AIの写真アプリ",
+        "new": "pcAI Photo Retouchレビュー:端末内AI写真"
+      }
+    ],
+    "reason": "Full refresh 2026-12-15: listing re-verified, 3 FAQs in 9 locales, ja title to budget; GSC negligible, data-free review",
+    "queries": [
+      "alte fotos restaurieren",
+      "pcai",
+      "paiqi smart image"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "78f99e97-751f-4964-9a0f-f9549b70473e",
+    "slug": "/power-local-llm/return-editor-review",
+    "date": "2026-12-15T18:26:18.032Z",
+    "fields": [
+      {
+        "field": "seoTitle (en)",
+        "old": "Return Editor Review: Local AI Contract Review",
+        "new": "Return Editor Review: Local AI Contract Review App"
+      },
+      {
+        "field": "metaDescription (de)",
+        "old": "170 chars",
+        "new": "149 chars, within budget"
+      },
+      {
+        "field": "seoTitle (es)",
+        "old": "Análisis de Return Editor: revisión de contratos con IA local",
+        "new": "Análisis de Return Editor: contratos con IA local gratis"
+      },
+      {
+        "field": "seoTitle (pt)",
+        "old": "Análise do Return Editor: revisão de contratos com IA local",
+        "new": "Análise do Return Editor: contratos com IA local grátis"
+      },
+      {
+        "field": "metaDescription (es/pt)",
+        "old": "159/158 chars",
+        "new": "150/149 chars"
+      }
+    ],
+    "reason": "Data-free meta review (GSC: 136 impressions, 1 click, no usable target queries): length-budget fixes in en/de/es/pt; body refresh to version 1.6.1",
+    "queries": [
+      "return editor review",
+      "editor review"
+    ],
+    "baseline": {
+      "position": 9.38,
+      "impressions": 136,
+      "clicks": 1,
+      "ctr": 0.007352941176470588,
+      "period": "2026-09-17..2026-12-15"
+    },
+    "deployedAt": null
   },
   {
     "id": "2d504ee4-c93d-47aa-8c46-cc16b44dfc2d",

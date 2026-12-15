@@ -6,7 +6,7 @@
 // Added on Hans's request 2026-10-16, no maker contact. Facts verified 2026-10-16 against the App Store listings
 // (de/us/fr/es/jp/kr/br + iTunes lookup API), the privacy policy and the developer's product page
 // (apps.h53d.xyz/apps/cutoutcraft/). NOT hands-on tested — keep every privacy/offline statement attributed.
-// Last upstream update 2026-02-16 (v1.1.0) => >180 days => stale warning is ON (lead + tldr callout, all locales).
+// Refreshed 2026-12-15: last upstream update 2026-11-11 (v1.1.1, App Store version history + iTunes lookup) => 34 days => stale warning is OFF (removed from lead, tldr callout, avoid list, all locales).
 // Per-storefront IAP prices (never converted): de/fr/es EUR, us USD, jp JPY, kr KRW, br BRL; zh/ar use the US store.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -18,9 +18,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-en.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'iPhone, iPad and Mac users who want to remove image backgrounds on the device without uploading photos to a cloud service',
     primaryTerm: 'AI CutoutWerk',
@@ -39,18 +39,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**Warning: AI CutoutWerk has had no update since 16 February 2026 (version 1.1.0), so it may be unmaintained — check that it works on your device before relying on it.** It is a free-to-download Apple app by developer Wei Ai that removes image backgrounds with an on-device model and composes the cutouts into new images. The developer says nothing is uploaded; this review did not test that.',
+    leadAnswerBlock: '**AI CutoutWerk received its latest update on 11 November 2026 (version 1.1.1), according to the App Store version history.** It is a free-to-download Apple app by developer Wei Ai that removes image backgrounds with an on-device model and composes the cutouts into new images. The developer says nothing is uploaded; this review did not test that.',
     quickAnswerTop: {
       en: {
         question: 'Who makes AI CutoutWerk and what does it need to run?',
         answer: 'AI CutoutWerk is published on the App Store by Wei Ai (listed as 维 艾) and is closed source. It needs iOS or iPadOS 16.0 or later, or macOS 12.0 or later, per the [App Store listing](https://apps.apple.com/us/app/id6745748800).',
         bullets: [
-          'Latest version: 1.1.0, a 101.7 MB download',
+          'Latest version: 1.1.1 (11 November 2026), a 102.0 MB download',
           'Interface languages: English, German and Simplified Chinese',
           'Age rating: 4+',
           'User ratings: none yet on the German store',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -70,8 +70,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'AI CutoutWerk is a small, closed-source Apple app that removes image backgrounds offline and composes the cutouts, but its last update is more than six months old.' },
-          { type: 'plain-terms', text: 'You pick a photo, the app separates the subject from the background on your own device, and you can then place several cutouts on one canvas, change their style and export the result. The basic version is free.' },
+          { type: 'one-sentence', text: 'AI CutoutWerk is a small, closed-source Apple app that removes image backgrounds offline, according to its developer, and composes the cutouts; its latest update, version 1.1.1, is dated 11 November 2026.' },
+          { type: 'plain-terms', text: 'You pick a photo, the app separates the subject from the background on your own device, according to the developer, and you can then place several cutouts on one canvas, change their style and export the result. The basic version is free.' },
         ],
         items: [
         'Removes backgrounds with a local CoreML model, according to the developer — no sign-up and no upload step',
@@ -82,7 +82,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'The App Store privacy label reports "no data collected"',
       ],
         callouts: [
-          { type: 'warning', text: 'No update in more than six months. The project may be unmaintained: confirm the app still works on your iOS or macOS version, and treat the in-app purchases as a risk until you have tested the free tier.' },
+          { type: 'info', text: 'Version 1.1.1 (11 November 2026) is the latest release in the App Store version history. Releases have come irregularly, so confirm the app works on your iOS or macOS version and test the free tier before buying any in-app purchase.' },
         ],
       },
       overview: {
@@ -124,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Channel': 'App Store', 'Details': '[AI CutoutWerk on the App Store](https://apps.apple.com/us/app/id6745748800) — iPhone, iPad, Mac and Apple Vision' },
           { 'Channel': 'Website', 'Details': '[Product page by Wei Ai](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { 'Channel': 'Privacy policy', 'Details': '[Privacy policy](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { 'Channel': 'Latest version', 'Details': '1.1.0 — last update 16 February 2026' },
+          { 'Channel': 'Latest version', 'Details': '1.1.1 — last update 11 November 2026' },
         ],
         note: 'No direct-download installer or other store was found; the App Store is the only channel found for this app.',
       },
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Requirement': 'iPad', 'Detail': 'iPadOS 16.0 or later' },
           { 'Requirement': 'Mac', 'Detail': 'macOS 12.0 or later' },
           { 'Requirement': 'Apple Vision', 'Detail': 'visionOS 1.0 or later' },
-          { 'Requirement': 'Download size', 'Detail': '101.7 MB' },
+          { 'Requirement': 'Download size', 'Detail': '102.0 MB' },
           { 'Requirement': 'Languages', 'Detail': 'English, German, Simplified Chinese' },
         ],
         note: 'This review did not benchmark cutout speed or quality on any device.',
@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: 'Who Should Use AI CutoutWerk?',
-        content: '**AI CutoutWerk suits Apple users who want quick background removal and simple cutout collages without a cloud upload, and who will test the free tier before paying.** It is a poor fit if you need software that is actively maintained.',
+        content: '**AI CutoutWerk suits Apple users who want quick background removal and simple cutout collages without a cloud upload, and who will test the free tier before paying.** It is a poor fit if you need a guaranteed update schedule or source code you can audit.',
         subsections: [
           {
             title: 'Use AI CutoutWerk if',
@@ -160,10 +160,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Avoid AI CutoutWerk if',
             list: [
-              'You need an actively maintained app — see the update warning at the top of this page',
+              'You need a guaranteed update schedule — releases have been irregular (eight since 25 May 2025, with about nine months between versions 1.1.0 and 1.1.1)',
               'You use Windows or Android — no build for either was found',
               'You need source code you can audit — the app is closed source',
-              'You want independent evidence of quality — there are no user ratings yet and this review did not test the app',
+              'You want independent evidence of quality — there are very few user ratings (three on the US store, averaging 3.7 out of 5, per the listing) and this review did not test the app',
             ],
           },
         ],
@@ -199,6 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Does AI CutoutWerk upload my photos?', a: 'The privacy policy (effective 15 January 2026) says images are never uploaded and that the app uses no analytics, advertising SDKs or third-party AI services. The App Store privacy label reports no data collected.' },
           { q: 'Can AI CutoutWerk export SVG files?', a: 'Yes. SVG export of cutouts arrived in version 1.0.6 (30 October 2025) and is sold as its own one-time in-app purchase.' },
           { q: 'What changed in version 1.1.0?', a: 'The interface was updated to match the iOS and macOS 26 look, and the privacy and support pages were reworked for easier reading on the web.' },
+          { q: 'What changed in version 1.1.1?', a: 'Version 1.1.1 (11 November 2026) improved image import, cutouts and multi-layer editing, fixed preview updates and layer selection, made PNG exports more reliable with clearer messages for save failures and photo-access permissions, improved syncing of subscription and restored-purchase status, and adjusted dialogs on iPad and Mac, according to the App Store version history.' },
           { q: 'Does AI CutoutWerk run on Apple Vision?', a: 'The listing names visionOS 1.0 or later as supported; this review did not test it there.' },
           { q: 'Is there a Windows or Android version?', a: "None was found. The developer's product page lists iOS, iPadOS and macOS only." },
         ],
@@ -234,9 +235,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-de.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'iPhone-, iPad- und Mac-Nutzer, die Bildhintergründe auf dem Gerät entfernen möchten, ohne Fotos in einen Cloud-Dienst hochzuladen',
     primaryTerm: 'AI CutoutWerk',
@@ -255,18 +256,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**Warnung: AI CutoutWerk hat seit dem 16. Februar 2026 (Version 1.1.0) kein Update erhalten und wird möglicherweise nicht mehr gepflegt – prüfen Sie vor der Nutzung, ob die App auf Ihrem Gerät funktioniert.** Es ist eine kostenlos ladbare Apple-App des Entwicklers Wei Ai, die Bildhintergründe mit einem Modell auf dem Gerät entfernt und die Freisteller zu neuen Bildern zusammensetzt. Laut Entwickler wird nichts hochgeladen; dies wurde in dieser Bewertung nicht getestet.',
+    leadAnswerBlock: '**AI CutoutWerk hat laut Versionsverlauf im App Store zuletzt am 11. November 2026 ein Update erhalten (Version 1.1.1).** Es ist eine kostenlos ladbare Apple-App des Entwicklers Wei Ai, die Bildhintergründe mit einem Modell auf dem Gerät entfernt und die Freisteller zu neuen Bildern zusammensetzt. Laut Entwickler wird nichts hochgeladen; dies wurde in dieser Bewertung nicht getestet.',
     quickAnswerTop: {
       de: {
         question: 'Wer entwickelt AI CutoutWerk, und was braucht die App zum Laufen?',
         answer: 'AI CutoutWerk wird von Wei Ai (im Store als 维 艾 geführt) im App Store veröffentlicht und ist Closed Source. Laut [App-Store-Listing](https://apps.apple.com/de/app/ai-cutoutwerk/id6745748800) benötigt die App iOS oder iPadOS 16.0 bzw. macOS 12.0 oder neuer.',
         bullets: [
-          'Aktuelle Version: 1.1.0, Download-Größe 101,7 MB',
+          'Aktuelle Version: 1.1.1 (11. November 2026), Download-Größe 102,0 MB',
           'Oberflächensprachen: Englisch, Deutsch und vereinfachtes Chinesisch',
           'Altersfreigabe: 4+',
           'Nutzerbewertungen: im deutschen Store noch keine',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -286,8 +287,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zusammenfassung',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'AI CutoutWerk ist eine kleine Closed-Source-Apple-App, die Bildhintergründe offline entfernt und die Freisteller zusammensetzt – ihr letztes Update liegt aber mehr als sechs Monate zurück.' },
-          { type: 'plain-terms', text: 'Sie wählen ein Foto, die App trennt das Motiv auf Ihrem eigenen Gerät vom Hintergrund, und anschließend können Sie mehrere Freisteller auf einer Fläche platzieren, den Stil ändern und das Ergebnis exportieren. Die Grundversion ist kostenlos.' },
+          { type: 'one-sentence', text: 'AI CutoutWerk ist eine kleine Closed-Source-Apple-App, die Bildhintergründe laut Entwickler offline entfernt und die Freisteller zusammensetzt – ihr jüngstes Update, Version 1.1.1, stammt vom 11. November 2026.' },
+          { type: 'plain-terms', text: 'Sie wählen ein Foto, die App trennt das Motiv laut Entwickler auf Ihrem eigenen Gerät vom Hintergrund, und anschließend können Sie mehrere Freisteller auf einer Fläche platzieren, den Stil ändern und das Ergebnis exportieren. Die Grundversion ist kostenlos.' },
         ],
         items: [
         'Entfernt Hintergründe laut Entwickler mit einem lokalen CoreML-Modell – ohne Registrierung und ohne Upload-Schritt',
@@ -298,7 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Das Datenschutz-Label im App Store meldet „Keine Daten erfasst“',
       ],
         callouts: [
-          { type: 'warning', text: 'Seit mehr als sechs Monaten kein Update. Das Projekt wird möglicherweise nicht mehr gepflegt: Prüfen Sie, ob die App auf Ihrer iOS- oder macOS-Version läuft, und betrachten Sie In-App-Käufe als Risiko, bis Sie die kostenlose Stufe getestet haben.' },
+          { type: 'info', text: 'Version 1.1.1 (11. November 2026) ist die neueste Version im Versionsverlauf des App Stores. Die Updates erschienen unregelmäßig: Prüfen Sie, ob die App auf Ihrer iOS- oder macOS-Version läuft, und testen Sie die kostenlose Stufe, bevor Sie In-App-Käufe tätigen.' },
         ],
       },
       overview: {
@@ -340,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Kanal': 'App Store', 'Details': '[AI CutoutWerk im App Store](https://apps.apple.com/de/app/ai-cutoutwerk/id6745748800) – iPhone, iPad, Mac und Apple Vision' },
           { 'Kanal': 'Website', 'Details': '[Produktseite von Wei Ai](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { 'Kanal': 'Datenschutzerklärung', 'Details': '[Datenschutzerklärung](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { 'Kanal': 'Aktuelle Version', 'Details': '1.1.0 – letztes Update am 16. Februar 2026' },
+          { 'Kanal': 'Aktuelle Version', 'Details': '1.1.1 – letztes Update am 11. November 2026' },
         ],
         note: 'Ein Direkt-Download-Installer oder ein anderer Store wurde nicht gefunden; der App Store ist der einzige gefundene Vertriebsweg dieser App.',
       },
@@ -355,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Anforderung': 'iPad', 'Detail': 'iPadOS 16.0 oder neuer' },
           { 'Anforderung': 'Mac', 'Detail': 'macOS 12.0 oder neuer' },
           { 'Anforderung': 'Apple Vision', 'Detail': 'visionOS 1.0 oder neuer' },
-          { 'Anforderung': 'Download-Größe', 'Detail': '101,7 MB' },
+          { 'Anforderung': 'Download-Größe', 'Detail': '102,0 MB' },
           { 'Anforderung': 'Sprachen', 'Detail': 'Englisch, Deutsch, vereinfachtes Chinesisch' },
         ],
         note: 'Diese Bewertung hat weder Geschwindigkeit noch Qualität der Freisteller auf einem Gerät gemessen.',
@@ -363,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: 'Für wen ist AI CutoutWerk geeignet?',
-        content: '**AI CutoutWerk eignet sich für Apple-Nutzer, die schnell Hintergründe entfernen und einfache Freisteller-Collagen ohne Cloud-Upload erstellen möchten und die kostenlose Stufe vor dem Kauf testen.** Wer aktiv gepflegte Software braucht, ist hier falsch.',
+        content: '**AI CutoutWerk eignet sich für Apple-Nutzer, die schnell Hintergründe entfernen und einfache Freisteller-Collagen ohne Cloud-Upload erstellen möchten und die kostenlose Stufe vor dem Kauf testen.** Wer einen garantierten Update-Rhythmus oder prüfbaren Quellcode braucht, ist hier falsch.',
         subsections: [
           {
             title: 'AI CutoutWerk nutzen, wenn',
@@ -376,10 +377,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'AI CutoutWerk meiden, wenn',
             list: [
-              'Sie eine aktiv gepflegte App brauchen – siehe die Update-Warnung am Anfang dieser Seite',
+              'Sie einen garantierten Update-Rhythmus brauchen – die Updates erschienen unregelmäßig (acht seit dem 25. Mai 2025, mit rund neun Monaten zwischen Version 1.1.0 und 1.1.1)',
               'Sie Windows oder Android nutzen – für beide wurde keine Version gefunden',
               'Sie Quellcode zur Prüfung benötigen – die App ist Closed Source',
-              'Sie unabhängige Qualitätsbelege wünschen – es gibt noch keine Nutzerbewertungen, und diese Bewertung hat die App nicht getestet',
+              'Sie unabhängige Qualitätsbelege wünschen – es gibt nur sehr wenige Nutzerbewertungen (laut Listing drei im US-Store, Durchschnitt 3,7 von 5), und diese Bewertung hat die App nicht getestet',
             ],
           },
         ],
@@ -415,6 +416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Lädt AI CutoutWerk meine Fotos hoch?', a: 'Die Datenschutzerklärung (gültig ab 15. Januar 2026) besagt, dass Bilder nie hochgeladen werden und die App weder Analyse- noch Werbe-SDKs oder KI-Dienste von Drittanbietern nutzt. Das Datenschutz-Label im App Store meldet keine erfassten Daten.' },
           { q: 'Kann AI CutoutWerk SVG-Dateien exportieren?', a: 'Ja. Der SVG-Export von Freistellern kam mit Version 1.0.6 (30. Oktober 2025) und wird als eigener einmaliger In-App-Kauf angeboten.' },
           { q: 'Was hat sich in Version 1.1.0 geändert?', a: 'Die Oberfläche wurde an die Optik von iOS und macOS 26 angepasst, und die Datenschutz- und Support-Seiten wurden für die Lesbarkeit im Web überarbeitet.' },
+          { q: 'Was hat sich in Version 1.1.1 geändert?', a: 'Version 1.1.1 (11. November 2026) verbesserte laut Versionsverlauf im App Store den Bildimport, das Freistellen und die Bearbeitung mit mehreren Ebenen, behob Fehler bei der Vorschau-Aktualisierung und der Ebenenauswahl, machte PNG-Exporte zuverlässiger mit klareren Meldungen bei Speicherfehlern und fehlenden Fotozugriffsrechten, verbesserte die Synchronisierung des Abo- und Wiederherstellungsstatus und passte Dialoge auf iPad und Mac an.' },
           { q: 'Läuft AI CutoutWerk auf Apple Vision?', a: 'Das Listing nennt visionOS 1.0 oder neuer als unterstützt; diese Bewertung hat es dort nicht getestet.' },
           { q: 'Gibt es eine Windows- oder Android-Version?', a: 'Keine gefunden. Die Produktseite des Entwicklers nennt nur iOS, iPadOS und macOS.' },
         ],
@@ -450,9 +452,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-fr.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: "Utilisateurs d'iPhone, d'iPad et de Mac qui veulent supprimer l'arrière-plan des images sur l'appareil sans envoyer leurs photos vers un service cloud",
     primaryTerm: 'AI CutoutWerk',
@@ -471,18 +473,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: "**Avertissement : AI CutoutWerk n'a reçu aucune mise à jour depuis le 16 février 2026 (version 1.1.0) et n'est peut-être plus maintenue — vérifiez qu'elle fonctionne sur votre appareil avant de vous y fier.** C'est une application Apple gratuite à télécharger, du développeur Wei Ai, qui supprime l'arrière-plan des images avec un modèle exécuté sur l'appareil et assemble les découpes en nouvelles images. Selon le développeur, rien n'est envoyé en ligne ; ce test ne l'a pas vérifié.",
+    leadAnswerBlock: "**AI CutoutWerk a reçu sa dernière mise à jour le 11 novembre 2026 (version 1.1.1), d'après l'historique des versions de l'App Store.** C'est une application Apple gratuite à télécharger, du développeur Wei Ai, qui supprime l'arrière-plan des images avec un modèle exécuté sur l'appareil et assemble les découpes en nouvelles images. Selon le développeur, rien n'est envoyé en ligne ; ce test ne l'a pas vérifié.",
     quickAnswerTop: {
       fr: {
         question: 'Qui développe AI CutoutWerk et que faut-il pour la faire fonctionner ?',
         answer: "AI CutoutWerk est publiée sur l'App Store par Wei Ai (indiqué 维 艾) et son code est fermé. Selon la [fiche de l'App Store](https://apps.apple.com/fr/app/id6745748800), elle requiert iOS ou iPadOS 16.0 ou ultérieur, ou macOS 12.0 ou ultérieur.",
         bullets: [
-          'Dernière version : 1.1.0, téléchargement de 101.7 Mo',
+          'Dernière version : 1.1.1 (11 novembre 2026), téléchargement de 102.0 Mo',
           "Langues de l'interface : anglais, allemand et chinois simplifié",
           "Classification d'âge : 4+",
           "Évaluations des utilisateurs : aucune pour l'instant sur la boutique allemande",
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -502,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: "AI CutoutWerk est une petite application Apple à code fermé qui supprime l'arrière-plan des images hors ligne et assemble les découpes, mais sa dernière mise à jour date de plus de six mois." },
+          { type: 'one-sentence', text: "AI CutoutWerk est une petite application Apple à code fermé qui supprime l'arrière-plan des images hors ligne et assemble les découpes ; sa dernière mise à jour, la version 1.1.1, date du 11 novembre 2026." },
           { type: 'plain-terms', text: "Vous choisissez une photo, l'application sépare le sujet de l'arrière-plan sur votre propre appareil, puis vous pouvez placer plusieurs découpes sur un même plan de travail, changer leur style et exporter le résultat. La version de base est gratuite." },
         ],
         items: [
@@ -514,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "L'étiquette de confidentialité de l'App Store indique « Aucune donnée collectée »",
       ],
         callouts: [
-          { type: 'warning', text: "Aucune mise à jour depuis plus de six mois. Le projet est peut-être abandonné : vérifiez que l'application fonctionne sur votre version d'iOS ou de macOS, et considérez les achats intégrés comme un risque tant que vous n'avez pas testé la version gratuite." },
+          { type: 'info', text: "La version 1.1.1 (11 novembre 2026) est la plus récente de l'historique des versions de l'App Store. Les mises à jour sont irrégulières : vérifiez que l'application fonctionne sur votre version d'iOS ou de macOS et testez la version gratuite avant tout achat intégré." },
         ],
       },
       overview: {
@@ -556,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Canal': 'App Store', 'Détails': "[AI CutoutWerk sur l'App Store](https://apps.apple.com/fr/app/id6745748800) — iPhone, iPad, Mac et Apple Vision" },
           { 'Canal': 'Site web', 'Détails': '[Page produit de Wei Ai](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { 'Canal': 'Confidentialité', 'Détails': '[Politique de confidentialité](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { 'Canal': 'Dernière version', 'Détails': '1.1.0 — dernière mise à jour le 16 février 2026' },
+          { 'Canal': 'Dernière version', 'Détails': '1.1.1 — dernière mise à jour le 11 novembre 2026' },
         ],
         note: "Aucun installateur à télécharger directement ni autre boutique n'a été trouvé ; l'App Store est le seul canal de distribution trouvé pour cette application.",
       },
@@ -571,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Exigence': 'iPad', 'Détail': 'iPadOS 16.0 ou ultérieur' },
           { 'Exigence': 'Mac', 'Détail': 'macOS 12.0 ou ultérieur' },
           { 'Exigence': 'Apple Vision', 'Détail': 'visionOS 1.0 ou ultérieur' },
-          { 'Exigence': 'Taille du téléchargement', 'Détail': '101.7 Mo' },
+          { 'Exigence': 'Taille du téléchargement', 'Détail': '102.0 Mo' },
           { 'Exigence': 'Langues', 'Détail': 'Anglais, allemand, chinois simplifié' },
         ],
         note: "Ce test n'a mesuré ni la vitesse ni la qualité du détourage sur un appareil.",
@@ -579,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: "À qui s'adresse AI CutoutWerk ?",
-        content: "**AI CutoutWerk convient aux utilisateurs Apple qui veulent supprimer rapidement des arrière-plans et créer de simples collages de découpes sans envoi vers le cloud, et qui testent la version gratuite avant de payer.** Elle convient mal si vous avez besoin d'un logiciel activement maintenu.",
+        content: "**AI CutoutWerk convient aux utilisateurs Apple qui veulent supprimer rapidement des arrière-plans et créer de simples collages de découpes sans envoi vers le cloud, et qui testent la version gratuite avant de payer.** Elle convient mal si vous avez besoin d'un calendrier de mises à jour garanti ou d'un code source auditable.",
         subsections: [
           {
             title: 'Utilisez AI CutoutWerk si',
@@ -592,10 +594,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Évitez AI CutoutWerk si',
             list: [
-              "Vous avez besoin d'une application activement maintenue — voir l'avertissement de mise à jour en haut de cette page",
+              "Vous avez besoin d'un calendrier de mises à jour garanti — les versions sont irrégulières (huit depuis le 25 mai 2025, avec environ neuf mois entre les versions 1.1.0 et 1.1.1)",
               "Vous utilisez Windows ou Android — aucune version n'a été trouvée pour ces systèmes",
               "Vous avez besoin d'un code source auditable — l'application est à code fermé",
-              "Vous voulez une preuve de qualité indépendante — il n'y a pas encore d'évaluations d'utilisateurs et ce test n'a pas essayé l'application",
+              "Vous voulez une preuve de qualité indépendante — il y a très peu d'évaluations d'utilisateurs (trois sur la boutique américaine, moyenne de 3,7 sur 5, d'après la fiche) et ce test n'a pas essayé l'application",
             ],
           },
         ],
@@ -631,6 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'AI CutoutWerk envoie-t-elle mes photos en ligne ?', a: "La politique de confidentialité (en vigueur depuis le 15 janvier 2026) indique que les images ne sont jamais envoyées et que l'application n'utilise ni outils d'analyse, ni SDK publicitaires, ni services d'IA tiers. L'étiquette de confidentialité de l'App Store indique qu'aucune donnée n'est collectée." },
           { q: 'AI CutoutWerk peut-elle exporter des fichiers SVG ?', a: "Oui. L'export SVG des découpes est arrivé avec la version 1.0.6 (30 octobre 2025) et se vend comme achat intégré unique distinct." },
           { q: "Qu'est-ce qui a changé dans la version 1.1.0 ?", a: "L'interface a été adaptée à l'apparence d'iOS et de macOS 26, et les pages de confidentialité et d'assistance ont été retravaillées pour une meilleure lecture sur le web." },
+          { q: "Qu'est-ce qui a changé dans la version 1.1.1 ?", a: "D'après l'historique des versions de l'App Store, la version 1.1.1 (11 novembre 2026) a amélioré l'importation d'images, le détourage et l'édition multicalque, corrigé la mise à jour de l'aperçu et la sélection des calques, rendu les exports PNG plus fiables avec des messages plus clairs en cas d'échec d'enregistrement ou d'autorisation d'accès aux photos, amélioré la synchronisation de l'état de l'abonnement et des achats restaurés, et ajusté des boîtes de dialogue sur iPad et Mac." },
           { q: 'AI CutoutWerk fonctionne-t-elle sur Apple Vision ?', a: "La fiche indique visionOS 1.0 ou ultérieur comme pris en charge ; ce test ne l'a pas essayée sur cet appareil." },
           { q: 'Existe-t-il une version Windows ou Android ?', a: "Aucune n'a été trouvée. La page produit du développeur ne mentionne qu'iOS, iPadOS et macOS." },
         ],
@@ -666,9 +669,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-es.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Usuarios de iPhone, iPad y Mac que quieren eliminar el fondo de las imágenes en el dispositivo sin subir las fotos a un servicio en la nube',
     primaryTerm: 'AI CutoutWerk',
@@ -687,18 +690,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**Aviso: AI CutoutWerk no recibe ninguna actualización desde el 16 de febrero de 2026 (versión 1.1.0) y puede que ya no tenga mantenimiento; comprueba que funciona en tu dispositivo antes de depender de ella.** Es una app de Apple de descarga gratuita del desarrollador Wei Ai que elimina el fondo de las imágenes con un modelo en el dispositivo y combina los recortes en imágenes nuevas. Según el desarrollador no se sube nada; esta reseña no lo comprobó.',
+    leadAnswerBlock: '**AI CutoutWerk recibió su última actualización el 11 de noviembre de 2026 (versión 1.1.1), según el historial de versiones de la App Store.** Es una app de Apple de descarga gratuita del desarrollador Wei Ai que elimina el fondo de las imágenes con un modelo en el dispositivo y combina los recortes en imágenes nuevas. Según el desarrollador no se sube nada; esta reseña no lo comprobó.',
     quickAnswerTop: {
       es: {
         question: '¿Quién desarrolla AI CutoutWerk y qué necesita para funcionar?',
         answer: 'AI CutoutWerk está publicada en la App Store por Wei Ai (figura como 维 艾) y es de código cerrado. Según la [ficha de la App Store](https://apps.apple.com/es/app/id6745748800), requiere iOS o iPadOS 16.0 o posterior, o macOS 12.0 o posterior.',
         bullets: [
-          'Última versión: 1.1.0, descarga de 101.7 MB',
+          'Última versión: 1.1.1 (11 de noviembre de 2026), descarga de 102.0 MB',
           'Idiomas de la interfaz: inglés, alemán y chino simplificado',
           'Clasificación por edad: 4+',
           'Valoraciones de usuarios: todavía ninguna en la tienda alemana',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -718,7 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Puntos clave',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'AI CutoutWerk es una pequeña app de Apple de código cerrado que elimina el fondo de las imágenes sin conexión y combina los recortes, pero su última actualización tiene más de seis meses.' },
+          { type: 'one-sentence', text: 'AI CutoutWerk es una pequeña app de Apple de código cerrado que elimina el fondo de las imágenes sin conexión y combina los recortes; su última actualización, la versión 1.1.1, es del 11 de noviembre de 2026.' },
           { type: 'plain-terms', text: 'Eliges una foto, la app separa el sujeto del fondo en tu propio dispositivo y después puedes colocar varios recortes en un mismo lienzo, cambiar su estilo y exportar el resultado. La versión básica es gratuita.' },
         ],
         items: [
@@ -730,7 +733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'La etiqueta de privacidad de la App Store indica «No se recopilan datos»',
       ],
         callouts: [
-          { type: 'warning', text: 'Sin actualizaciones desde hace más de seis meses. Puede que el proyecto ya no tenga mantenimiento: comprueba que la app funciona con tu versión de iOS o macOS y considera las compras dentro de la app un riesgo hasta que hayas probado la versión gratuita.' },
+          { type: 'info', text: 'La versión 1.1.1 (11 de noviembre de 2026) es la más reciente del historial de versiones de la App Store. Las actualizaciones llegan de forma irregular: comprueba que la app funciona con tu versión de iOS o macOS y prueba la versión gratuita antes de hacer cualquier compra dentro de la app.' },
         ],
       },
       overview: {
@@ -772,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Canal': 'App Store', 'Detalles': '[AI CutoutWerk en la App Store](https://apps.apple.com/es/app/id6745748800) — iPhone, iPad, Mac y Apple Vision' },
           { 'Canal': 'Sitio web', 'Detalles': '[Página del producto de Wei Ai](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { 'Canal': 'Privacidad', 'Detalles': '[Política de privacidad](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { 'Canal': 'Última versión', 'Detalles': '1.1.0 — última actualización el 16 de febrero de 2026' },
+          { 'Canal': 'Última versión', 'Detalles': '1.1.1 — última actualización el 11 de noviembre de 2026' },
         ],
         note: 'No se encontró ningún instalador de descarga directa ni otra tienda; la App Store es el único canal de distribución encontrado para esta app.',
       },
@@ -787,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Requisito': 'iPad', 'Detalle': 'iPadOS 16.0 o posterior' },
           { 'Requisito': 'Mac', 'Detalle': 'macOS 12.0 o posterior' },
           { 'Requisito': 'Apple Vision', 'Detalle': 'visionOS 1.0 o posterior' },
-          { 'Requisito': 'Tamaño de descarga', 'Detalle': '101.7 MB' },
+          { 'Requisito': 'Tamaño de descarga', 'Detalle': '102.0 MB' },
           { 'Requisito': 'Idiomas', 'Detalle': 'Inglés, alemán, chino simplificado' },
         ],
         note: 'Esta reseña no midió la velocidad ni la calidad del recorte en ningún dispositivo.',
@@ -795,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: '¿Para quién es AI CutoutWerk?',
-        content: '**AI CutoutWerk encaja con usuarios de Apple que quieren quitar fondos rápido y hacer collages sencillos de recortes sin subir nada a la nube, y que prueban la versión gratuita antes de pagar.** No es buena opción si necesitas software con mantenimiento activo.',
+        content: '**AI CutoutWerk encaja con usuarios de Apple que quieren quitar fondos rápido y hacer collages sencillos de recortes sin subir nada a la nube, y que prueban la versión gratuita antes de pagar.** No es buena opción si necesitas un calendario de actualizaciones garantizado o código fuente que puedas auditar.',
         subsections: [
           {
             title: 'Usa AI CutoutWerk si',
@@ -808,10 +811,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Evita AI CutoutWerk si',
             list: [
-              'Necesitas una app con mantenimiento activo: consulta el aviso de actualización al principio de esta página',
+              'Necesitas un calendario de actualizaciones garantizado: las versiones han sido irregulares (ocho desde el 25 de mayo de 2025, con unos nueve meses entre las versiones 1.1.0 y 1.1.1)',
               'Usas Windows o Android: no se encontró versión para ninguno',
               'Necesitas código fuente que puedas auditar: la app es de código cerrado',
-              'Quieres evidencia independiente de calidad: todavía no hay valoraciones de usuarios y esta reseña no probó la app',
+              'Quieres evidencia independiente de calidad: hay muy pocas valoraciones de usuarios (tres en la tienda de EE. UU., con una media de 3,7 sobre 5, según la ficha) y esta reseña no probó la app',
             ],
           },
         ],
@@ -847,6 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿AI CutoutWerk sube mis fotos?', a: 'La política de privacidad (vigente desde el 15 de enero de 2026) indica que las imágenes nunca se suben y que la app no usa analítica, SDK publicitarios ni servicios de IA de terceros. La etiqueta de privacidad de la App Store indica que no se recopilan datos.' },
           { q: '¿Puede AI CutoutWerk exportar archivos SVG?', a: 'Sí. La exportación SVG de recortes llegó con la versión 1.0.6 (30 de octubre de 2025) y se vende como una compra única independiente dentro de la app.' },
           { q: '¿Qué cambió en la versión 1.1.0?', a: 'La interfaz se adaptó al aspecto de iOS y macOS 26, y las páginas de privacidad y soporte se rehicieron para que se lean mejor en la web.' },
+          { q: '¿Qué cambió en la versión 1.1.1?', a: 'Según el historial de versiones de la App Store, la versión 1.1.1 (11 de noviembre de 2026) mejoró la importación de imágenes, los recortes y la edición con varias capas, corrigió la actualización de la vista previa y la selección de capas, hizo más fiables las exportaciones PNG con mensajes más claros ante fallos al guardar y permisos de acceso a fotos, mejoró la sincronización del estado de la suscripción y de las compras restauradas, y ajustó los cuadros de diálogo en iPad y Mac.' },
           { q: '¿Funciona AI CutoutWerk en Apple Vision?', a: 'La ficha indica visionOS 1.0 o posterior como compatible; esta reseña no la probó allí.' },
           { q: '¿Existe una versión para Windows o Android?', a: 'No se encontró ninguna. La página del producto del desarrollador solo menciona iOS, iPadOS y macOS.' },
         ],
@@ -882,9 +886,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-ja.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: '写真をクラウドにアップロードせず、デバイス上で画像の背景を削除したいiPhone・iPad・Macユーザー',
     primaryTerm: 'AI CutoutWerk',
@@ -903,18 +907,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**警告：AI CutoutWerkは2026年2月16日（バージョン1.1.0）以降、更新されておらず、メンテナンスが終了している可能性があります。頼る前にお使いのデバイスで動作するかご確認ください。** 開発者Wei Aiによる無料ダウンロードのAppleアプリで、デバイス上のモデルで画像の背景を削除し、切り抜きを新しい画像に合成します。開発者はアップロードは行わないとしていますが、本レビューでは検証していません。',
+    leadAnswerBlock: '**App Storeのバージョン履歴によると、AI CutoutWerkの最新アップデートは2026年11月11日（バージョン1.1.1）です。** 開発者Wei Aiによる無料ダウンロードのAppleアプリで、デバイス上のモデルで画像の背景を削除し、切り抜きを新しい画像に合成します。開発者はアップロードは行わないとしていますが、本レビューでは検証していません。',
     quickAnswerTop: {
       ja: {
         question: 'AI CutoutWerkの開発元と動作要件は？',
         answer: 'AI CutoutWerkはWei Ai（ストア表記は维 艾）がApp Storeで公開しているクローズドソースのアプリです。[App Storeの掲載情報](https://apps.apple.com/jp/app/id6745748800)によると、iOS／iPadOS 16.0以降、またはmacOS 12.0以降が必要です。',
         bullets: [
-          '最新バージョン：1.1.0、ダウンロードサイズ101.7 MB',
+          '最新バージョン：1.1.1（2026年11月11日）、ダウンロードサイズ102.0 MB',
           'インターフェース言語：英語、ドイツ語、簡体字中国語',
           '年齢制限：4+',
           'ユーザー評価：ドイツのストアではまだありません',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -934,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '重要ポイント',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'AI CutoutWerkは、オフラインで画像の背景を削除して切り抜きを合成する小さなクローズドソースのAppleアプリですが、最後の更新から6か月以上が経っています。' },
+          { type: 'one-sentence', text: 'AI CutoutWerkは、オフラインで画像の背景を削除して切り抜きを合成する小さなクローズドソースのAppleアプリで、最新のアップデート（バージョン1.1.1）は2026年11月11日付です。' },
           { type: 'plain-terms', text: '写真を選ぶと、アプリがお使いのデバイス上で被写体と背景を分離します。その後、複数の切り抜きを1つのキャンバスに配置し、スタイルを変えて書き出せます。基本機能は無料です。' },
         ],
         items: [
@@ -946,7 +950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'App Storeのプライバシーラベルは「データの収集なし」と表示しています',
       ],
         callouts: [
-          { type: 'warning', text: '6か月以上更新されていません。メンテナンスが終了している可能性があります。お使いのiOSまたはmacOSで動作するかを確認し、無料版を試すまではアプリ内課金をリスクとして扱ってください。' },
+          { type: 'info', text: 'バージョン1.1.1（2026年11月11日）は、App Storeのバージョン履歴で最新のリリースです。更新の間隔は一定ではないため、お使いのiOSまたはmacOSで動作するかを確認し、アプリ内課金の前に無料版を試してください。' },
         ],
       },
       overview: {
@@ -988,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '入手先': 'App Store', '詳細': '[App StoreのAI CutoutWerk](https://apps.apple.com/jp/app/id6745748800)：iPhone・iPad・Mac・Apple Vision' },
           { '入手先': '公式サイト', '詳細': '[Wei Aiの製品ページ](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { '入手先': 'プライバシーポリシー', '詳細': '[プライバシーポリシー](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { '入手先': '最新バージョン', '詳細': '1.1.0：最終更新2026年2月16日' },
+          { '入手先': '最新バージョン', '詳細': '1.1.1：最終更新2026年11月11日' },
         ],
         note: '直接ダウンロードできるインストーラーや他のストアは見つかりませんでした。確認できた配布経路はApp Storeのみです。',
       },
@@ -1003,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '要件': 'iPad', '詳細': 'iPadOS 16.0以降' },
           { '要件': 'Mac', '詳細': 'macOS 12.0以降' },
           { '要件': 'Apple Vision', '詳細': 'visionOS 1.0以降' },
-          { '要件': 'ダウンロードサイズ', '詳細': '101.7 MB' },
+          { '要件': 'ダウンロードサイズ', '詳細': '102.0 MB' },
           { '要件': '対応言語', '詳細': '英語、ドイツ語、簡体字中国語' },
         ],
         note: '本レビューでは、どのデバイスでも切り抜きの速度や品質を測定していません。',
@@ -1011,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: 'AI CutoutWerkが向いている人',
-        content: '**AI CutoutWerkは、クラウドにアップロードせずに手早く背景を削除し、簡単な切り抜きコラージュを作りたいApple製品のユーザーで、購入前に無料版を試す方に向いています。** 継続的にメンテナンスされているソフトが必要な方には向きません。',
+        content: '**AI CutoutWerkは、クラウドにアップロードせずに手早く背景を削除し、簡単な切り抜きコラージュを作りたいApple製品のユーザーで、購入前に無料版を試す方に向いています。** 更新スケジュールの保証や、監査できるソースコードが必要な方には向きません。',
         subsections: [
           {
             title: 'AI CutoutWerkを使うとよい場合',
@@ -1024,10 +1028,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'AI CutoutWerkを避けたほうがよい場合',
             list: [
-              '継続的にメンテナンスされているアプリが必要な場合（このページ冒頭の更新に関する警告を参照）',
+              '更新スケジュールの保証が必要な場合（リリースの間隔は一定ではなく、2025年5月25日以降で8回、バージョン1.1.0と1.1.1の間は約9か月です）',
               'WindowsまたはAndroidを使っている場合（どちらのバージョンも見つかりませんでした）',
               '監査できるソースコードが必要な場合（クローズドソースです）',
-              '品質の独立した裏付けが欲しい場合（ユーザー評価はまだなく、本レビューでもアプリを検証していません）',
+              '品質の独立した裏付けが欲しい場合（ユーザー評価はごくわずかで（掲載情報では米国ストアで3件、平均3.7／5）、本レビューでもアプリを検証していません）',
             ],
           },
         ],
@@ -1063,6 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'AI CutoutWerkは写真をアップロードしますか？', a: 'プライバシーポリシー（2026年1月15日施行）には、画像は一切アップロードされず、解析ツール、広告SDK、第三者のAIサービスも使わないと記載されています。App Storeのプライバシーラベルは「データの収集なし」です。' },
           { q: 'AI CutoutWerkはSVGを書き出せますか？', a: 'はい。切り抜きのSVG書き出しはバージョン1.0.6（2025年10月30日）で追加され、単独の買い切りアプリ内課金として販売されています。' },
           { q: 'バージョン1.1.0では何が変わりましたか？', a: 'インターフェースがiOSおよびmacOS 26の外観に合わせて更新され、プライバシーとサポートのページがウェブで読みやすいように改善されました。' },
+          { q: 'バージョン1.1.1では何が変わりましたか？', a: 'App Storeのバージョン履歴によると、バージョン1.1.1（2026年11月11日）では、画像の読み込み、切り抜き、マルチレイヤー編集が改善され、プレビュー更新とレイヤー選択の不具合が修正されました。また、保存失敗や写真へのアクセス許可に関するメッセージが分かりやすくなってPNG書き出しの信頼性が向上し、サブスクリプションと購入復元の状態の同期が改善され、iPadとMacのダイアログも調整されています。' },
           { q: 'AI CutoutWerkはApple Visionで動作しますか？', a: '掲載情報ではvisionOS 1.0以降が対応とされていますが、本レビューでは動作を確認していません。' },
           { q: 'WindowsやAndroid版はありますか？', a: '見つかりませんでした。開発者の製品ページに記載があるのはiOS、iPadOS、macOSのみです。' },
         ],
@@ -1098,14 +1103,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-zh.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: '希望在设备上去除图片背景、不想把照片上传到云服务的iPhone、iPad和Mac用户',
     primaryTerm: 'AI CutoutWerk',
     title: 'AI CutoutWerk评测：适用于iPhone、iPad和Mac的离线AI抠图应用',
-    seoTitle: 'AI CutoutWerk评测：iPhone和Mac上的离线AI抠图应用',
+    seoTitle: 'AI CutoutWerk评测：iPhone和Mac离线AI抠图',
     intro: 'AI CutoutWerk是开发者Wei Ai（[产品页面](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)）推出的iPhone、iPad和Mac应用，使用设备端AI模型去除图片背景，再将抠出的图像合成、改变风格并导出。它通过[App Store](https://apps.apple.com/us/app/id6745748800)以免费下载加应用内购买的方式分发。本评测是该应用在[Local LLM Software Directory](https://www.promptquorum.com/zh/directory)中条目的补充，依据的是商店页面、开发者的隐私政策和产品页面，并非实际上手测试。',
     metaDescription: 'AI CutoutWerk评测：可免费下载的苹果应用，在iPhone、iPad和Mac上离线完成AI抠图与合成，并介绍应用内购买价格、隐私情况和更新状态。',
     readTime: '阅读约6分钟',
@@ -1119,18 +1124,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**警告：AI CutoutWerk自2026年2月16日（1.1.0版）以来未再更新，可能已无人维护，请先确认它能在你的设备上运行再决定是否依赖。** 这是开发者Wei Ai推出的免费下载苹果应用，使用设备端模型去除图片背景，并把抠出的图像合成为新图片。开发者称不会上传任何内容，本评测未对此进行验证。',
+    leadAnswerBlock: '**根据App Store的版本历史，AI CutoutWerk最近一次更新是在2026年11月11日（1.1.1版）。** 这是开发者Wei Ai推出的免费下载苹果应用，使用设备端模型去除图片背景，并把抠出的图像合成为新图片。开发者称不会上传任何内容，本评测未对此进行验证。',
     quickAnswerTop: {
       zh: {
         question: 'AI CutoutWerk由谁开发，运行需要什么条件？',
         answer: 'AI CutoutWerk由Wei Ai（商店中显示为维 艾）发布在App Store上，是闭源应用。根据[App Store页面](https://apps.apple.com/us/app/id6745748800)，它需要iOS或iPadOS 16.0及以上，或macOS 12.0及以上。',
         bullets: [
-          '最新版本：1.1.0，下载大小101.7 MB',
+          '最新版本：1.1.1（2026年11月11日），下载大小102.0 MB',
           '界面语言：英语、德语、简体中文',
           '年龄分级：4+',
           '用户评分：德国商店暂无',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1150,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'AI CutoutWerk是一款小型闭源苹果应用，可离线去除图片背景并合成抠图，但距离上次更新已超过六个月。' },
+          { type: 'one-sentence', text: 'AI CutoutWerk是一款小型闭源苹果应用，可离线去除图片背景并合成抠图；其最近一次更新（1.1.1版）的日期为2026年11月11日。' },
           { type: 'plain-terms', text: '你选一张照片，应用在你自己的设备上把主体与背景分开，然后可以把多个抠图放在同一画布上、更改风格并导出结果。基础版本免费。' },
         ],
         items: [
@@ -1162,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'App Store隐私标签显示“未收集数据”',
       ],
         callouts: [
-          { type: 'warning', text: '已超过六个月没有更新。该项目可能已无人维护：请确认应用能在你的iOS或macOS版本上运行，在试用免费版之前，应把应用内购买视为风险。' },
+          { type: 'info', text: '1.1.1版（2026年11月11日）是App Store版本历史中的最新版本。更新节奏并不固定：请确认应用能在你的iOS或macOS版本上运行，并在进行任何应用内购买之前先试用免费版。' },
         ],
       },
       overview: {
@@ -1204,7 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '渠道': 'App Store', '详情': '[App Store上的AI CutoutWerk](https://apps.apple.com/us/app/id6745748800)：iPhone、iPad、Mac和Apple Vision' },
           { '渠道': '官方网站', '详情': '[Wei Ai的产品页面](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { '渠道': '隐私政策', '详情': '[隐私政策](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { '渠道': '最新版本', '详情': '1.1.0：最后更新于2026年2月16日' },
+          { '渠道': '最新版本', '详情': '1.1.1：最后更新于2026年11月11日' },
         ],
         note: '未发现可直接下载的安装包或其他商店；App Store是目前发现的唯一分发渠道。',
       },
@@ -1219,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '要求': 'iPad', '详情': 'iPadOS 16.0及以上' },
           { '要求': 'Mac', '详情': 'macOS 12.0及以上' },
           { '要求': 'Apple Vision', '详情': 'visionOS 1.0及以上' },
-          { '要求': '下载大小', '详情': '101.7 MB' },
+          { '要求': '下载大小', '详情': '102.0 MB' },
           { '要求': '语言', '详情': '英语、德语、简体中文' },
         ],
         note: '本评测没有在任何设备上测量抠图的速度或质量。',
@@ -1227,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: 'AI CutoutWerk适合谁',
-        content: '**AI CutoutWerk适合想不经云端上传就快速去除背景、制作简单抠图拼贴，并且会先试用免费版再付费的苹果用户。** 如果你需要持续维护的软件，它并不合适。',
+        content: '**AI CutoutWerk适合想不经云端上传就快速去除背景、制作简单抠图拼贴，并且会先试用免费版再付费的苹果用户。** 如果你需要有保证的更新计划或可审计的源代码，它并不合适。',
         subsections: [
           {
             title: '适合使用AI CutoutWerk的情况',
@@ -1240,10 +1245,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '不建议使用AI CutoutWerk的情况',
             list: [
-              '你需要持续维护的应用——请参见本页开头的更新警告',
+              '你需要有保证的更新计划——版本发布并不规律（自2025年5月25日以来共8次，1.1.0版与1.1.1版之间相隔约九个月）',
               '你使用Windows或Android——未发现这两个平台的版本',
               '你需要可审计的源代码——该应用是闭源的',
-              '你希望获得独立的质量佐证——目前还没有用户评分，本评测也没有测试该应用',
+              '你希望获得独立的质量佐证——用户评分很少（根据商店页面，美国商店有3条，平均3.7分，满分5分），本评测也没有测试该应用',
             ],
           },
         ],
@@ -1279,6 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'AI CutoutWerk会上传我的照片吗？', a: '隐私政策（2026年1月15日生效）称图像从不上传，应用不使用分析工具、广告SDK或第三方AI服务。App Store隐私标签显示未收集数据。' },
           { q: 'AI CutoutWerk能导出SVG文件吗？', a: '可以。抠图的SVG导出随1.0.6版（2025年10月30日）推出，并作为单独的一次性应用内购买出售。' },
           { q: '1.1.0版有什么变化？', a: '界面更新为与iOS和macOS 26一致的外观，隐私和支持页面也经过改进，便于在网页上阅读。' },
+          { q: '1.1.1版有什么变化？', a: '根据App Store的版本历史，1.1.1版（2026年11月11日）改进了图片导入、抠图和多图层编辑，修复了预览刷新和图层选择的问题，让PNG导出更可靠，并对保存失败和照片访问权限给出更清晰的提示，改进了订阅与恢复购买状态的同步，还调整了iPad和Mac上的对话框。' },
           { q: 'AI CutoutWerk能在Apple Vision上运行吗？', a: '商店页面列出visionOS 1.0及以上为受支持系统；本评测没有在该设备上测试。' },
           { q: '有Windows或Android版本吗？', a: '未发现。开发者的产品页面只列出iOS、iPadOS和macOS。' },
         ],
@@ -1314,9 +1320,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-pt.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Usuários de iPhone, iPad e Mac que querem remover o fundo de imagens no próprio dispositivo sem enviar fotos para um serviço na nuvem',
     primaryTerm: 'AI CutoutWerk',
@@ -1335,18 +1341,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**Aviso: o AI CutoutWerk não recebe atualização desde 16 de fevereiro de 2026 (versão 1.1.0) e pode estar sem manutenção — confirme que ele funciona no seu dispositivo antes de depender dele.** É um app da Apple de download gratuito, do desenvolvedor Wei Ai, que remove o fundo de imagens com um modelo no dispositivo e combina os recortes em novas imagens. Segundo o desenvolvedor, nada é enviado pela internet; esta análise não testou isso.',
+    leadAnswerBlock: '**O AI CutoutWerk recebeu sua atualização mais recente em 11 de novembro de 2026 (versão 1.1.1), segundo o histórico de versões da App Store.** É um app da Apple de download gratuito, do desenvolvedor Wei Ai, que remove o fundo de imagens com um modelo no dispositivo e combina os recortes em novas imagens. Segundo o desenvolvedor, nada é enviado pela internet; esta análise não testou isso.',
     quickAnswerTop: {
       pt: {
         question: 'Quem desenvolve o AI CutoutWerk e o que ele precisa para rodar?',
         answer: 'O AI CutoutWerk é publicado na App Store por Wei Ai (listado como 维 艾) e tem código fechado. Segundo a [página da App Store](https://apps.apple.com/br/app/id6745748800), ele exige iOS ou iPadOS 16.0 ou posterior, ou macOS 12.0 ou posterior.',
         bullets: [
-          'Última versão: 1.1.0, download de 101.7 MB',
+          'Última versão: 1.1.1 (11 de novembro de 2026), download de 102.0 MB',
           'Idiomas da interface: inglês, alemão e chinês simplificado',
           'Classificação etária: 4+',
           'Avaliações de usuários: ainda nenhuma na loja alemã',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1366,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pontos principais',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'O AI CutoutWerk é um pequeno app da Apple de código fechado que remove o fundo de imagens offline e combina os recortes, mas a última atualização tem mais de seis meses.' },
+          { type: 'one-sentence', text: 'O AI CutoutWerk é um pequeno app da Apple de código fechado que remove o fundo de imagens offline e combina os recortes; sua atualização mais recente, a versão 1.1.1, é de 11 de novembro de 2026.' },
           { type: 'plain-terms', text: 'Você escolhe uma foto, o app separa o assunto do fundo no seu próprio dispositivo e depois você pode colocar vários recortes na mesma tela, mudar o estilo e exportar o resultado. A versão básica é gratuita.' },
         ],
         items: [
@@ -1378,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'O rótulo de privacidade da App Store informa "Nenhum dado coletado"',
       ],
         callouts: [
-          { type: 'warning', text: 'Sem atualização há mais de seis meses. O projeto pode estar sem manutenção: confirme que o app funciona na sua versão do iOS ou macOS e trate as compras dentro do app como um risco até testar a versão gratuita.' },
+          { type: 'info', text: 'A versão 1.1.1 (11 de novembro de 2026) é a mais recente do histórico de versões da App Store. As atualizações saem de forma irregular: confirme que o app funciona na sua versão do iOS ou macOS e teste a versão gratuita antes de fazer qualquer compra dentro do app.' },
         ],
       },
       overview: {
@@ -1420,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Canal': 'App Store', 'Detalhes': '[AI CutoutWerk na App Store](https://apps.apple.com/br/app/id6745748800) — iPhone, iPad, Mac e Apple Vision' },
           { 'Canal': 'Site', 'Detalhes': '[Página do produto de Wei Ai](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { 'Canal': 'Privacidade', 'Detalhes': '[Política de privacidade](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { 'Canal': 'Última versão', 'Detalhes': '1.1.0 — última atualização em 16 de fevereiro de 2026' },
+          { 'Canal': 'Última versão', 'Detalhes': '1.1.1 — última atualização em 11 de novembro de 2026' },
         ],
         note: 'Nenhum instalador de download direto nem outra loja foi encontrado; a App Store é o único canal de distribuição encontrado para este app.',
       },
@@ -1435,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Requisito': 'iPad', 'Detalhe': 'iPadOS 16.0 ou posterior' },
           { 'Requisito': 'Mac', 'Detalhe': 'macOS 12.0 ou posterior' },
           { 'Requisito': 'Apple Vision', 'Detalhe': 'visionOS 1.0 ou posterior' },
-          { 'Requisito': 'Tamanho do download', 'Detalhe': '101.7 MB' },
+          { 'Requisito': 'Tamanho do download', 'Detalhe': '102.0 MB' },
           { 'Requisito': 'Idiomas', 'Detalhe': 'Inglês, alemão, chinês simplificado' },
         ],
         note: 'Esta análise não mediu a velocidade nem a qualidade do recorte em nenhum dispositivo.',
@@ -1443,7 +1449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: 'Para quem é o AI CutoutWerk?',
-        content: '**O AI CutoutWerk serve para usuários Apple que querem remover fundos rapidamente e montar colagens simples de recortes sem enviar nada para a nuvem, e que testam a versão gratuita antes de pagar.** Não é uma boa escolha se você precisa de um software com manutenção ativa.',
+        content: '**O AI CutoutWerk serve para usuários Apple que querem remover fundos rapidamente e montar colagens simples de recortes sem enviar nada para a nuvem, e que testam a versão gratuita antes de pagar.** Não é uma boa escolha se você precisa de um calendário de atualizações garantido ou de código-fonte para auditar.',
         subsections: [
           {
             title: 'Use o AI CutoutWerk se',
@@ -1456,10 +1462,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Evite o AI CutoutWerk se',
             list: [
-              'Você precisa de um app com manutenção ativa — veja o aviso de atualização no início desta página',
+              'Você precisa de um calendário de atualizações garantido — as versões saíram de forma irregular (oito desde 25 de maio de 2025, com cerca de nove meses entre as versões 1.1.0 e 1.1.1)',
               'Você usa Windows ou Android — não foi encontrada versão para nenhum dos dois',
               'Você precisa de código-fonte para auditar — o app tem código fechado',
-              'Você quer evidência independente de qualidade — ainda não há avaliações de usuários e esta análise não testou o app',
+              'Você quer evidência independente de qualidade — há pouquíssimas avaliações de usuários (três na loja dos EUA, média de 3,7 de 5, segundo a página) e esta análise não testou o app',
             ],
           },
         ],
@@ -1495,6 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O AI CutoutWerk envia minhas fotos pela internet?', a: 'A política de privacidade (em vigor desde 15 de janeiro de 2026) afirma que as imagens nunca são enviadas e que o app não usa analytics, SDKs de publicidade nem serviços de IA de terceiros. O rótulo de privacidade da App Store informa que nenhum dado é coletado.' },
           { q: 'O AI CutoutWerk exporta arquivos SVG?', a: 'Sim. A exportação em SVG dos recortes chegou na versão 1.0.6 (30 de outubro de 2025) e é vendida como uma compra única separada dentro do app.' },
           { q: 'O que mudou na versão 1.1.0?', a: 'A interface foi adaptada ao visual do iOS e do macOS 26, e as páginas de privacidade e suporte foram refeitas para facilitar a leitura na web.' },
+          { q: 'O que mudou na versão 1.1.1?', a: 'Segundo o histórico de versões da App Store, a versão 1.1.1 (11 de novembro de 2026) melhorou a importação de imagens, os recortes e a edição em várias camadas, corrigiu a atualização da prévia e a seleção de camadas, tornou as exportações em PNG mais confiáveis com mensagens mais claras para falhas ao salvar e permissões de acesso às fotos, melhorou a sincronização do status da assinatura e das compras restauradas e ajustou caixas de diálogo no iPad e no Mac.' },
           { q: 'O AI CutoutWerk roda no Apple Vision?', a: 'A página da loja indica visionOS 1.0 ou posterior como compatível; esta análise não o testou lá.' },
           { q: 'Existe versão para Windows ou Android?', a: 'Nenhuma foi encontrada. A página do produto do desenvolvedor cita apenas iOS, iPadOS e macOS.' },
         ],
@@ -1530,9 +1537,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-ar.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'مستخدمو iPhone وiPad وMac الذين يريدون إزالة خلفيات الصور على الجهاز دون رفع الصور إلى خدمة سحابية',
     primaryTerm: 'AI CutoutWerk',
@@ -1551,18 +1558,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**تحذير: لم يتلقَّ AI CutoutWerk أي تحديث منذ 16 فبراير 2026 (الإصدار 1.1.0)، وقد يكون توقف الاهتمام به — تأكّد من عمله على جهازك قبل الاعتماد عليه.** هو تطبيق من Apple للتنزيل المجاني من المطوّر Wei Ai، يزيل خلفيات الصور بنموذج يعمل على الجهاز ويركّب المقتطعات في صور جديدة. يقول المطوّر إنه لا يُرفع أي شيء؛ ولم تتحقق هذه المراجعة من ذلك.',
+    leadAnswerBlock: '**تلقّى AI CutoutWerk أحدث تحديث له في 11 نوفمبر 2026 (الإصدار 1.1.1)، بحسب سجل الإصدارات في App Store.** هو تطبيق من Apple للتنزيل المجاني من المطوّر Wei Ai، يزيل خلفيات الصور بنموذج يعمل على الجهاز ويركّب المقتطعات في صور جديدة. يقول المطوّر إنه لا يُرفع أي شيء؛ ولم تتحقق هذه المراجعة من ذلك.',
     quickAnswerTop: {
       ar: {
         question: 'من يطوّر AI CutoutWerk وما الذي يحتاجه للعمل؟',
         answer: 'ينشر Wei Ai (المدرج في المتجر باسم 维 艾) تطبيق AI CutoutWerk على App Store، وهو مغلق المصدر. وفق [صفحة App Store](https://apps.apple.com/us/app/id6745748800) يتطلب iOS أو iPadOS 16.0 أو أحدث، أو macOS 12.0 أو أحدث.',
         bullets: [
-          'أحدث إصدار: 1.1.0، وحجم التنزيل 101.7 MB',
+          'أحدث إصدار: 1.1.1 (11 نوفمبر 2026)، وحجم التنزيل 102.0 MB',
           'لغات الواجهة: الإنجليزية والألمانية والصينية المبسّطة',
           'التصنيف العمري: +4',
           'تقييمات المستخدمين: لا توجد بعد في المتجر الألماني',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1582,7 +1589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النقاط الرئيسية',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'AI CutoutWerk تطبيق صغير مغلق المصدر من Apple يزيل خلفيات الصور دون اتصال ويركّب المقتطعات، لكن آخر تحديث له مضى عليه أكثر من ستة أشهر.' },
+          { type: 'one-sentence', text: 'AI CutoutWerk تطبيق صغير مغلق المصدر من Apple يزيل خلفيات الصور دون اتصال ويركّب المقتطعات؛ وآخر تحديث له، الإصدار 1.1.1، بتاريخ 11 نوفمبر 2026.' },
           { type: 'plain-terms', text: 'تختار صورة، فيفصل التطبيق العنصر عن الخلفية على جهازك، ثم يمكنك وضع عدة مقتطعات على لوحة واحدة وتغيير أنماطها وتصدير النتيجة. النسخة الأساسية مجانية.' },
         ],
         items: [
@@ -1594,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'تُظهر بطاقة الخصوصية في App Store عبارة «لا توجد بيانات مجمّعة»',
       ],
         callouts: [
-          { type: 'warning', text: 'لا تحديث منذ أكثر من ستة أشهر. قد يكون المشروع متوقف الصيانة: تأكّد من عمل التطبيق على إصدار iOS أو macOS لديك، وتعامل مع عمليات الشراء داخل التطبيق على أنها مخاطرة إلى أن تجرّب النسخة المجانية.' },
+          { type: 'info', text: 'الإصدار 1.1.1 (11 نوفمبر 2026) هو الأحدث في سجل الإصدارات في App Store. تصدر التحديثات بوتيرة غير منتظمة، لذا تأكّد من عمل التطبيق على إصدار iOS أو macOS لديك وجرّب النسخة المجانية قبل أي عملية شراء داخل التطبيق.' },
         ],
       },
       overview: {
@@ -1636,7 +1643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'القناة': 'App Store', 'التفاصيل': '[AI CutoutWerk على App Store](https://apps.apple.com/us/app/id6745748800) — iPhone وiPad وMac وApple Vision' },
           { 'القناة': 'الموقع', 'التفاصيل': '[صفحة المنتج لدى Wei Ai](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { 'القناة': 'سياسة الخصوصية', 'التفاصيل': '[سياسة الخصوصية](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { 'القناة': 'أحدث إصدار', 'التفاصيل': '1.1.0 — آخر تحديث في 16 فبراير 2026' },
+          { 'القناة': 'أحدث إصدار', 'التفاصيل': '1.1.1 — آخر تحديث في 11 نوفمبر 2026' },
         ],
         note: 'لم يُعثر على مثبّت للتنزيل المباشر ولا على متجر آخر؛ وApp Store هو قناة التوزيع الوحيدة التي عُثر عليها لهذا التطبيق.',
       },
@@ -1651,7 +1658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المتطلب': 'iPad', 'التفصيل': 'iPadOS 16.0 أو أحدث' },
           { 'المتطلب': 'Mac', 'التفصيل': 'macOS 12.0 أو أحدث' },
           { 'المتطلب': 'Apple Vision', 'التفصيل': 'visionOS 1.0 أو أحدث' },
-          { 'المتطلب': 'حجم التنزيل', 'التفصيل': '101.7 MB' },
+          { 'المتطلب': 'حجم التنزيل', 'التفصيل': '102.0 MB' },
           { 'المتطلب': 'اللغات', 'التفصيل': 'الإنجليزية والألمانية والصينية المبسّطة' },
         ],
         note: 'لم تقِس هذه المراجعة سرعة الاقتطاع ولا جودته على أي جهاز.',
@@ -1659,7 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: 'لمن يناسب AI CutoutWerk؟',
-        content: '**يناسب AI CutoutWerk مستخدمي Apple الذين يريدون إزالة الخلفيات بسرعة وصنع كولاجات مقتطعات بسيطة دون رفع شيء إلى السحابة، ويجرّبون النسخة المجانية قبل الدفع.** وهو غير مناسب إن كنت تحتاج برنامجًا يُصان بنشاط.',
+        content: '**يناسب AI CutoutWerk مستخدمي Apple الذين يريدون إزالة الخلفيات بسرعة وصنع كولاجات مقتطعات بسيطة دون رفع شيء إلى السحابة، ويجرّبون النسخة المجانية قبل الدفع.** وهو غير مناسب إن كنت تحتاج جدول تحديثات مضمونًا أو شيفرة مصدرية قابلة للتدقيق.',
         subsections: [
           {
             title: 'استخدم AI CutoutWerk إذا',
@@ -1672,10 +1679,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'تجنّب AI CutoutWerk إذا',
             list: [
-              'كنت تحتاج تطبيقًا يُصان بنشاط — راجع تحذير التحديث في أعلى هذه الصفحة',
+              'كنت تحتاج جدول تحديثات مضمونًا — صدرت الإصدارات بوتيرة غير منتظمة (ثمانية إصدارات منذ 25 مايو 2025، مع نحو تسعة أشهر بين الإصدارين 1.1.0 و1.1.1)',
               'كنت تستخدم Windows أو Android — لم يُعثر على إصدار لأي منهما',
               'كنت تحتاج شيفرة مصدرية قابلة للتدقيق — التطبيق مغلق المصدر',
-              'أردت دليلًا مستقلًا على الجودة — لا توجد تقييمات للمستخدمين بعد، ولم تختبر هذه المراجعة التطبيق',
+              'أردت دليلًا مستقلًا على الجودة — توجد تقييمات قليلة جدًا للمستخدمين (ثلاثة في المتجر الأمريكي بمتوسط 3.7 من 5، بحسب الصفحة)، ولم تختبر هذه المراجعة التطبيق',
             ],
           },
         ],
@@ -1711,6 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يرفع AI CutoutWerk صوري؟', a: 'تنص سياسة الخصوصية (سارية من 15 يناير 2026) على أن الصور لا تُرفع أبدًا، وأن التطبيق لا يستخدم أدوات تحليل ولا حزم إعلانات ولا خدمات ذكاء اصطناعي من أطراف خارجية. وتشير بطاقة الخصوصية في App Store إلى عدم تجميع أي بيانات.' },
           { q: 'هل يستطيع AI CutoutWerk تصدير ملفات SVG؟', a: 'نعم. جاء تصدير SVG للمقتطعات مع الإصدار 1.0.6 (30 أكتوبر 2025) ويُباع كعملية شراء منفصلة لمرة واحدة داخل التطبيق.' },
           { q: 'ما الذي تغيّر في الإصدار 1.1.0؟', a: 'حُدّثت الواجهة لتتوافق مع مظهر iOS وmacOS 26، وأُعيد تحسين صفحتي الخصوصية والدعم لتسهيل قراءتهما على الويب.' },
+          { q: 'ما الذي تغيّر في الإصدار 1.1.1؟', a: 'بحسب سجل الإصدارات في App Store، حسّن الإصدار 1.1.1 (11 نوفمبر 2026) استيراد الصور والاقتطاع والتحرير متعدد الطبقات، وأصلح مشكلات تحديث المعاينة واختيار الطبقات، وجعل تصدير PNG أكثر موثوقية مع رسائل أوضح عند فشل الحفظ أو غياب إذن الوصول إلى الصور، وحسّن مزامنة حالة الاشتراك والمشتريات المستعادة، وعدّل مربعات الحوار على iPad وMac.' },
           { q: 'هل يعمل AI CutoutWerk على Apple Vision؟', a: 'تذكر صفحة المتجر visionOS 1.0 أو أحدث ضمن الأنظمة المدعومة؛ ولم تختبره هذه المراجعة هناك.' },
           { q: 'هل توجد نسخة لـ Windows أو Android؟', a: 'لم يُعثر على أي منهما. تذكر صفحة المنتج لدى المطوّر iOS وiPadOS وmacOS فقط.' },
         ],
@@ -1746,9 +1754,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/ai-cutoutwerk-review-hero-ko.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-16',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: '사진을 클라우드에 올리지 않고 기기에서 이미지 배경을 제거하려는 iPhone, iPad, Mac 사용자',
     primaryTerm: 'AI CutoutWerk',
@@ -1767,18 +1775,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Vision'],
-    leadAnswerBlock: '**경고: AI CutoutWerk는 2026년 2월 16일(버전 1.1.0) 이후 업데이트가 없으며 유지보수가 중단되었을 수 있습니다. 의존하기 전에 사용 중인 기기에서 작동하는지 확인하십시오.** 개발자 Wei Ai의 무료 다운로드 Apple 앱으로, 기기 내 모델로 이미지 배경을 제거하고 잘라낸 이미지를 새 이미지로 합성합니다. 개발자는 아무것도 업로드하지 않는다고 밝히지만, 이 리뷰에서는 이를 검증하지 않았습니다.',
+    leadAnswerBlock: '**App Store 버전 기록에 따르면 AI CutoutWerk의 가장 최근 업데이트는 2026년 11월 11일(버전 1.1.1)입니다.** 개발자 Wei Ai의 무료 다운로드 Apple 앱으로, 기기 내 모델로 이미지 배경을 제거하고 잘라낸 이미지를 새 이미지로 합성합니다. 개발자는 아무것도 업로드하지 않는다고 밝히지만, 이 리뷰에서는 이를 검증하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'AI CutoutWerk는 누가 만들었고 실행에 무엇이 필요합니까?',
         answer: 'AI CutoutWerk는 Wei Ai(스토어 표기: 维 艾)가 App Store에 게시한 비공개 소스 앱입니다. [App Store 페이지](https://apps.apple.com/kr/app/id6745748800)에 따르면 iOS 또는 iPadOS 16.0 이상, 혹은 macOS 12.0 이상이 필요합니다.',
         bullets: [
-          '최신 버전: 1.1.0, 다운로드 크기 101.7 MB',
+          '최신 버전: 1.1.1(2026년 11월 11일), 다운로드 크기 102.0 MB',
           '인터페이스 언어: 영어, 독일어, 중국어 간체',
           '연령 등급: 4+',
           '사용자 평점: 독일 스토어에는 아직 없음',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1798,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '핵심 내용',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'AI CutoutWerk는 오프라인으로 이미지 배경을 제거하고 컷아웃을 합성하는 작은 비공개 소스 Apple 앱이지만, 마지막 업데이트가 6개월 넘게 지났습니다.' },
+          { type: 'one-sentence', text: 'AI CutoutWerk는 오프라인으로 이미지 배경을 제거하고 컷아웃을 합성하는 작은 비공개 소스 Apple 앱이며, 가장 최근 업데이트인 버전 1.1.1은 2026년 11월 11일자입니다.' },
           { type: 'plain-terms', text: '사진을 고르면 앱이 사용자의 기기에서 피사체와 배경을 분리하고, 이후 여러 컷아웃을 한 캔버스에 배치해 스타일을 바꾸고 결과를 내보낼 수 있습니다. 기본 기능은 무료입니다.' },
         ],
         items: [
@@ -1810,7 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'App Store 개인정보 보호 라벨에는 "수집된 데이터 없음"으로 표시됩니다',
       ],
         callouts: [
-          { type: 'warning', text: '6개월 넘게 업데이트가 없습니다. 프로젝트가 유지보수되지 않을 수 있으니 사용 중인 iOS 또는 macOS 버전에서 작동하는지 확인하고, 무료 버전을 시험해 보기 전까지는 인앱 구입을 위험 요소로 간주하십시오.' },
+          { type: 'info', text: '버전 1.1.1(2026년 11월 11일)은 App Store 버전 기록의 최신 릴리스입니다. 업데이트 간격이 일정하지 않으므로 사용 중인 iOS 또는 macOS 버전에서 작동하는지 확인하고, 인앱 구입 전에 무료 버전을 먼저 시험해 보십시오.' },
         ],
       },
       overview: {
@@ -1852,7 +1860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '경로': 'App Store', '상세': '[App Store의 AI CutoutWerk](https://apps.apple.com/kr/app/id6745748800): iPhone, iPad, Mac, Apple Vision' },
           { '경로': '웹사이트', '상세': '[Wei Ai의 제품 페이지](https://apps.h53d.xyz/apps/cutoutcraft/detail.html)' },
           { '경로': '개인정보 처리방침', '상세': '[개인정보 처리방침](https://apps.h53d.xyz/apps/cutoutcraft/policy.html)' },
-          { '경로': '최신 버전', '상세': '1.1.0: 마지막 업데이트 2026년 2월 16일' },
+          { '경로': '최신 버전', '상세': '1.1.1: 마지막 업데이트 2026년 11월 11일' },
         ],
         note: '직접 내려받는 설치 파일이나 다른 스토어는 발견되지 않았으며, 확인된 이 앱의 배포 경로는 App Store뿐입니다.',
       },
@@ -1867,7 +1875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '요건': 'iPad', '상세': 'iPadOS 16.0 이상' },
           { '요건': 'Mac', '상세': 'macOS 12.0 이상' },
           { '요건': 'Apple Vision', '상세': 'visionOS 1.0 이상' },
-          { '요건': '다운로드 크기', '상세': '101.7 MB' },
+          { '요건': '다운로드 크기', '상세': '102.0 MB' },
           { '요건': '언어', '상세': '영어, 독일어, 중국어 간체' },
         ],
         note: '이 리뷰는 어떤 기기에서도 컷아웃 속도나 품질을 측정하지 않았습니다.',
@@ -1875,7 +1883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-ai-cutoutwerk',
         title: 'AI CutoutWerk 추천 대상',
-        content: '**AI CutoutWerk는 클라우드 업로드 없이 빠르게 배경을 제거하고 간단한 컷아웃 콜라주를 만들고 싶으며, 결제 전에 무료 버전을 먼저 써 보는 Apple 사용자에게 적합합니다.** 활발히 유지보수되는 소프트웨어가 필요하다면 맞지 않습니다.',
+        content: '**AI CutoutWerk는 클라우드 업로드 없이 빠르게 배경을 제거하고 간단한 컷아웃 콜라주를 만들고 싶으며, 결제 전에 무료 버전을 먼저 써 보는 Apple 사용자에게 적합합니다.** 보장된 업데이트 일정이나 감사할 수 있는 소스 코드가 필요하다면 맞지 않습니다.',
         subsections: [
           {
             title: 'AI CutoutWerk를 사용하면 좋은 경우',
@@ -1888,10 +1896,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'AI CutoutWerk를 피하는 것이 좋은 경우',
             list: [
-              '활발히 유지보수되는 앱이 필요한 경우(이 페이지 맨 위의 업데이트 경고 참고)',
+              '보장된 업데이트 일정이 필요한 경우(릴리스 간격이 일정하지 않았으며, 2025년 5월 25일 이후 8회, 버전 1.1.0과 1.1.1 사이는 약 9개월입니다)',
               'Windows 또는 Android를 사용하는 경우(두 플랫폼용 버전은 발견되지 않았습니다)',
               '감사할 수 있는 소스 코드가 필요한 경우(비공개 소스 앱입니다)',
-              '품질에 대한 독립적인 근거가 필요한 경우(사용자 평점이 아직 없고 이 리뷰도 앱을 테스트하지 않았습니다)',
+              '품질에 대한 독립적인 근거가 필요한 경우(사용자 평점이 매우 적고(목록 기준 미국 스토어 3건, 평균 3.7/5) 이 리뷰도 앱을 테스트하지 않았습니다)',
             ],
           },
         ],
@@ -1927,6 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'AI CutoutWerk는 사진을 업로드합니까?', a: '개인정보 처리방침(2026년 1월 15일 시행)에는 이미지를 업로드하지 않으며 분석 도구, 광고 SDK, 제3자 AI 서비스를 사용하지 않는다고 적혀 있습니다. App Store 개인정보 보호 라벨은 수집된 데이터가 없다고 표시합니다.' },
           { q: 'AI CutoutWerk는 SVG 파일을 내보낼 수 있습니까?', a: '예. 컷아웃의 SVG 내보내기는 버전 1.0.6(2025년 10월 30일)에서 추가되었으며 별도의 일회성 인앱 구입으로 판매됩니다.' },
           { q: '버전 1.1.0에서 무엇이 바뀌었습니까?', a: '인터페이스가 iOS 및 macOS 26의 디자인에 맞게 갱신되었고, 개인정보 및 지원 페이지가 웹에서 읽기 쉽게 개선되었습니다.' },
+          { q: '버전 1.1.1에서 무엇이 바뀌었습니까?', a: 'App Store 버전 기록에 따르면 버전 1.1.1(2026년 11월 11일)에서는 이미지 가져오기, 컷아웃, 다중 레이어 편집이 개선되었고, 미리보기 갱신과 레이어 선택 문제가 수정되었습니다. 또한 저장 실패와 사진 접근 권한에 대한 안내가 더 명확해져 PNG 내보내기가 더 안정적으로 바뀌었고, 구독 및 구입 복원 상태 동기화가 개선되었으며, iPad와 Mac의 대화상자도 조정되었습니다.' },
           { q: 'AI CutoutWerk는 Apple Vision에서 실행됩니까?', a: '스토어 페이지는 visionOS 1.0 이상을 지원 대상으로 표시하지만, 이 리뷰에서는 해당 기기에서 테스트하지 않았습니다.' },
           { q: 'Windows나 Android 버전이 있습니까?', a: '발견되지 않았습니다. 개발자의 제품 페이지에는 iOS, iPadOS, macOS만 나와 있습니다.' },
         ],

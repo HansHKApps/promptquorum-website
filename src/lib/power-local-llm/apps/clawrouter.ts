@@ -17,9 +17,9 @@ export const app: ToolRecord = {
   worksWith: ['OpenAI API', 'Anthropic API', 'Open-weight models'],
   engine: 'external',
   license: 'MIT',
-  price: 'freemium', // 7 open-weight models free forever; credit-card or USDC top-up for paid frontier models, verified 2026-09-18
+  price: 'freemium', // 9 open-weight models free forever (README 2026-12-15); credit-card or USDC top-up for paid frontier models
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // a local Node.js routing proxy that forwards to external model providers — no inference hardware of its own, verified 2026-09-18
-  stars: 6607, // github.com/BlockRunAI/ClawRouter, verified via GitHub API 2026-09-18
+  stars: 6674, // github.com/BlockRunAI/ClawRouter, verified via GitHub API 2026-09-18
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['agent', 'serve'],
@@ -36,10 +36,10 @@ export const app: ToolRecord = {
     ko: '최상위 모델과 무료 오픈웨이트 모델 사이에서 1밀리초 미만의 로컬 라우팅 결정을 내리는 에이전트 전용 셀프호스팅 LLM 라우터',
   },
   reviewSlug: 'clawrouter-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v0.12.279', versionSourceUrl: 'https://github.com/BlockRunAI/ClawRouter/releases/tag/v0.12.279' },
+  pqReview: { date: '2026-12-15', version: 'v0.12.353', versionSourceUrl: 'https://github.com/BlockRunAI/ClawRouter/releases/tag/v0.12.353' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { fallback: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-13', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-15', // GitHub API: last push 2026-12-15, latest release v0.12.353 on 2026-12-13, read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/BlockRunAI/ClawRouter',
 }
