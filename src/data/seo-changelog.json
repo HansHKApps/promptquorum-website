@@ -106399,6 +106399,41 @@
     "deployedAt": null
   },
   {
+    "id": "749905c7-a451-466e-9477-6c74268eabe0",
+    "slug": "/power-local-llm/spiritbox-ultimate-review",
+    "date": "2026-12-15T18:22:40.003Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SpiritBox Ultimate Review: Windows Early Access R6",
+        "new": "SpiritBox Ultimate Review: Windows Early Access R7"
+      },
+      {
+        "field": "title",
+        "old": "SpiritBox Ultimate Review: Windows Early Access for LM Studio Users",
+        "new": "SpiritBox Ultimate Review: Windows Early Access Local AI App"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Windows Early Access app for LM Studio users ... Needs Docker",
+        "new": "Windows Early Access app with Guides, saved chats and spoken replies. Bundled engine, LM Studio optional"
+      }
+    ],
+    "reason": "Full refresh to 1.12.14 / R7.14-rc1 (bundled engine primary, LM Studio optional); data-free meta review, GSC too thin (21 impressions in 90 days across 9 locales)",
+    "queries": [
+      "spiritbox review",
+      "lm studio presets"
+    ],
+    "baseline": {
+      "position": 12.5,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-17..2026-12-15 (en, 90d)"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "8650193e-46e7-4df9-9392-a497357f4500",
     "slug": "/power-local-llm/ollama-review",
     "date": "2026-12-15T18:17:21.611Z",
