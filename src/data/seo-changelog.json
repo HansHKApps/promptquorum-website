@@ -106688,5 +106688,228 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "a3a8fdbe-ab2f-4a2a-a053-76552f560d54",
+    "slug": "/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:42.844Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Mode Review 2026: The Truth, Plus SpaceX Deal",
+        "new": "Does Cursor Run Local Models? Review 2026, Now Grok Build"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cursor has no official local-model feature — only a community workaround, and Tab autocomplete always stays cloud. Here is what Privacy Mode actually does, and the SpaceX acquisition, confirmed via SEC filing.",
+        "new": "Cursor, now Grok Build, has no official local-model mode: the workaround needs a public HTTPS URL and Tab stays cloud. What Privacy Mode really does."
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor local model",
+      "does cursor run locally",
+      "can cursor run local models"
+    ],
+    "baseline": {
+      "position": 27.05,
+      "impressions": 4264,
+      "clicks": 19,
+      "ctr": 0.004455909943714822,
+      "period": "90d to 2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4c11d4a7-dc73-4b10-8868-27fe3bca07ac",
+    "slug": "/de/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:42.895Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Mode Review 2026: Die Wahrheit, plus SpaceX-Deal",
+        "new": "Kann Cursor lokale Modelle? Review 2026, jetzt Grok Build"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cursor hat keine offizielle Local-Model-Funktion — nur einen Community-Workaround, und Tab-Autocomplete bleibt immer in der Cloud. So funktioniert Privacy Mode wirklich, und so lief die SpaceX-Übernahme, bestätigt durch eine SEC-Meldung.",
+        "new": "Cursor (jetzt Grok Build) hat keinen offiziellen Local Mode: Workaround braucht öffentliche HTTPS-URL, Tab bleibt Cloud. Was Privacy Mode wirklich leistet."
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor offline",
+      "local mode",
+      "cursor privacy mode"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "baeb8ed0-adda-47dc-97a3-fd7dd9b763ed",
+    "slug": "/fr/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:42.943Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Mode 2026 : la vérité, et l'accord SpaceX",
+        "new": "Cursor et modèles locaux : revue 2026, devenu Grok Build"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cursor n'a pas de fonction officielle de modèle local — seulement un contournement communautaire, et l'autocomplétion Tab reste toujours dans le cloud. Voici ce que fait réellement le Privacy Mode, et l'acquisition par SpaceX, confirmée par un dépôt SEC.",
+        "new": "Cursor, devenu Grok Build, n'a pas de mode local officiel : le contournement exige une URL HTTPS publique, Tab reste cloud. Ce que fait Privacy Mode."
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor local"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "536f7295-6e17-4511-a563-b9c7d798647d",
+    "slug": "/ja/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:42.990Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Modeレビュー：真実とSpaceX買収",
+        "new": "Cursorのローカルモデル対応｜Grok Build改称"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cursorには公式のローカルモデル機能はありません——コミュニティによる回避策のみで、Tabの自動補完は常にクラウドに残ります。Privacy Modeが実際に何をするか、そしてSEC提出書類で確認されたSpaceXによる買収について解説します。",
+        "new": "Cursor（現Grok Build）に公式のローカルモード機能はなく、回避策は公開HTTPS URLが必要で、Tab補完は常にクラウドです。Privacy Modeの実際の動作も解説します。"
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor ローカル",
+      "cursor ローカルモデル",
+      "cursor local llm"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4f9920fe-e783-43fd-9374-bdfbe88a89ba",
+    "slug": "/zh/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:43.037Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Mode 测评：真相与 SpaceX 收购案",
+        "new": "Cursor 本地模型 2026:已更名 Grok Build"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cursor 没有官方的本地模型功能——只有社区变通方案,且 Tab 自动补全始终留在云端。本文说明 Privacy Mode 实际做了什么,以及经 SEC 文件确认的 SpaceX 收购案。",
+        "new": "Cursor(现为 Grok Build)没有官方本地模式,变通方案需要公网 HTTPS 地址,Tab 补全始终在云端。本文说明 Privacy Mode 的实际作用。"
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor 本地模型",
+      "local mode"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7cbcbdee-d72a-42b2-acd1-8aa7da3c235e",
+    "slug": "/es/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:43.084Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Mode 2026: la verdad, más el acuerdo con SpaceX",
+        "new": "¿Cursor usa modelos locales? Análisis 2026 (Grok Build)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cursor no tiene una función oficial de modelo local — solo una solución alternativa de la comunidad, y el autocompletado Tab siempre se queda en la nube. Esto es lo que realmente hace Privacy Mode, y la adquisición por parte de SpaceX, confirmada mediante una presentación ante la SEC.",
+        "new": "Cursor, ahora Grok Build, no tiene modo local oficial: la solución exige una URL HTTPS pública y Tab sigue en la nube. Qué hace realmente Privacy Mode."
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor local",
+      "cursor ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4bf2e9d2-b816-48ed-b911-72ebc1a807d8",
+    "slug": "/pt/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:43.132Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Mode 2026: a verdade, mais o acordo com a SpaceX",
+        "new": "O Cursor roda modelos locais? Análise 2026 (Grok Build)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O Cursor não tem um recurso oficial de modelo local — apenas uma solução alternativa da comunidade, e o autocomplete do Tab sempre fica na nuvem. Veja o que o Privacy Mode realmente faz, e a aquisição pela SpaceX, confirmada por registro na SEC.",
+        "new": "O Cursor, agora Grok Build, não tem modo local oficial: a solução exige URL HTTPS pública e o Tab fica na nuvem. O que o Privacy Mode realmente faz."
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor local",
+      "cursor cloud vs local"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "63f25a4a-8eed-4ca2-94e4-ef5cc7bcecf2",
+    "slug": "/ar/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:43.179Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة Cursor Local Mode 2026: الحقيقة، وصفقة SpaceX",
+        "new": "هل يشغّل Cursor نماذج محلية؟ مراجعة 2026 (Grok Build)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "لا يمتلك Cursor ميزة رسمية للنماذج المحلية — فقط حل بديل من المجتمع، ويبقى الإكمال التلقائي Tab في السحابة دائمًا. إليك ما يفعله Privacy Mode فعلًا، وصفقة استحواذ SpaceX، المؤكَّدة عبر ملف SEC.",
+        "new": "لا يوفر Cursor (الآن Grok Build) وضعًا محليًا رسميًا: الحل البديل يتطلب عنوان HTTPS عامًا ويبقى Tab في السحابة. ما يفعله Privacy Mode فعلًا."
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor local"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6a10b72a-64a1-4ce3-a7c0-3a68cd11dadc",
+    "slug": "/ko/power-local-llm/cursor-local-mode-review",
+    "date": "2026-12-15T18:29:43.225Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cursor Local Mode 리뷰 2026: 진실과 SpaceX 인수",
+        "new": "Cursor 로컬 모델 지원 2026, Grok Build로 개명"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cursor에는 공식 로컬 모델 기능이 없습니다——커뮤니티의 우회 방법만 존재하며, Tab 자동완성은 항상 클라우드에 남습니다. Privacy Mode가 실제로 무엇을 하는지, 그리고 SEC 제출 서류로 확인된 SpaceX 인수 건에 대해 설명합니다.",
+        "new": "Cursor(현 Grok Build)에는 공식 로컬 모드가 없고, 우회 방법은 공개 HTTPS URL이 필요하며 Tab은 항상 클라우드입니다. Privacy Mode의 실제 역할을 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: product renamed Grok Build (2026-11-30), localhost workaround corrected, pricing/privacy docs re-verified; title/meta aligned to target queries (data-free for locales with <30 impressions)",
+    "queries": [
+      "cursor local",
+      "cursor 후기"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
