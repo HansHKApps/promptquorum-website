@@ -2024,6 +2024,11 @@
     "urlSlug": "locul-review",
     "url": "/power-local-llm/locul-review"
   },
+  "exprism": {
+    "cluster": "power-local-llm",
+    "urlSlug": "exprism-review",
+    "url": "/power-local-llm/exprism-review"
+  },
   "vanta-client": {
     "cluster": "power-local-llm",
     "urlSlug": "vanta-client-review",

@@ -176,6 +176,7 @@ import { app as app_pocketbot } from './apps/pocketbot'
 import { app as app_chocky } from './apps/chocky'
 import { app as app_local_ai_huaxiaoman } from './apps/local-ai-huaxiaoman'
 import { app as app_locul } from './apps/locul'
+import { app as app_exprism } from './apps/exprism'
 import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_phosphene } from './apps/phosphene'
@@ -865,6 +866,7 @@ export const localAiApps: ToolRecord[] = [
   app_chocky,
   app_local_ai_huaxiaoman,
   app_locul,
+  app_exprism,
   app_vanta_client,
   app_diffusionbear,
   app_phosphene,

@@ -228,6 +228,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'chocky':                                  'chocky',
   'local-ai-huaxiaoman':                     'local-ai-huaxiaoman',
   'locul':                     'locul',
+  'exprism':                   'exprism',
   'vanta-client':                            'vanta-client',
   'diffusionbear':                           'diffusionbear',
   'phosphene':                               'phosphene',
