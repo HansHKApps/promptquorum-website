@@ -14,9 +14,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Developers and privacy-conscious power users who want an on-device, real-time voice and vision AI assistant instead of a cloud voice API',
     primaryTerm: 'Parlor',
     title: 'Parlor Review: On-Device Real-Time Voice and Vision AI',
-    seoTitle: 'Parlor Review 2026: On-Device Voice AI Assistant',
+    seoTitle: 'Parlor AI Review 2026: On-Device Voice and Vision',
     intro: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) is a free, open-source, on-device real-time multimodal AI assistant that listens through a microphone, sees through a camera, and speaks back — built to run entirely on a Mac or Linux machine instead of a cloud voice API. It is a solo-developer research preview, not a polished commercial product, with over 2,000 GitHub stars. This review covers what it does, how its cascade pipeline works, its hardware requirements, and who it fits.',
-    metaDescription: 'Parlor is a free, open-source, on-device real-time voice and vision AI assistant with 2,000+ GitHub stars. Here is how its local pipeline works and who it fits.',
+    metaDescription: 'Parlor is a free, open-source on-device AI voice and vision assistant (Apache 2.0) for Mac and Linux. What Parlor AI is, how it works and its last update.',
     readTime: '10 min read',
     targetKeywords: [
       'Parlor review',
@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor is a free, open-source, on-device real-time AI assistant that holds spoken conversations and reacts to what your camera sees, running entirely on a Mac with Apple Silicon or a Linux machine with a supported GPU — not a cloud voice API.** Built by a solo developer as a research preview, it pairs a local vision-language model (Gemma 4, via llama.cpp) with local turn-detection and text-to-speech, and stays fully on-device unless you explicitly opt into an optional cloud research feature.',
+    leadAnswerBlock: '**Parlor is a free, open-source (Apache 2.0) on-device AI assistant that talks with you and reacts to what your camera sees.** It runs on a Mac with Apple Silicon or a Linux machine with a supported GPU, using Gemma 4 through llama.cpp, not a cloud voice API.',
     quickAnswerTop: {
       en: {
         question: 'What is Parlor and how much does it cost?',
@@ -173,7 +173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Are comfortable installing from source with a terminal, Python, and llama.cpp — there is no one-click installer',
               'Want your microphone and camera processed locally by default, with cloud use limited to an opt-in research feature you explicitly enable',
               'Are curious about camera-aware voice conversation (asking about what your webcam sees) rather than audio-only',
-              'Are fine with an actively developed research preview rather than a polished, versioned commercial product',
+              'Are fine with a research preview rather than a polished, versioned commercial product',
             ],
           },
           {
@@ -181,7 +181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Use Windows — Parlor has no Windows build',
               'Want a one-click installer instead of cloning a repository and running commands in a terminal',
-              'Need a stable, long-term-supported product rather than an actively changing research preview from a solo developer',
+              'Need a stable, long-term-supported product rather than a research preview from a solo developer',
               'Want a lighter desktop widget rather than a browser-based local web app — [Voxa](/power-local-llm/voxa-review) is closer to that shape',
               'Need guaranteed multi-user or production-grade reliability — this is a personal, single-user local tool',
             ],
@@ -191,7 +191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       notGoodFor: {
         id: 'not-good-for',
         title: 'What Parlor Is Not Good For',
-        content: '**Parlor is not a good fit if you need Windows support, a one-click install, or a stable production tool rather than an evolving research preview.**',
+        content: '**Parlor is not a good fit if you need Windows support, a one-click install, or a stable production tool rather than a research preview.**',
         items: [
           'Not for Windows users — only macOS with Apple Silicon or Linux with a supported GPU are supported',
           'Not a packaged, one-click app — installation requires a terminal, Python 3.12+, `uv`, and a working `llama.cpp` build',
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Mistake 1: Expecting a polished, bug-free app',
-            content: 'Parlor\'s own README explicitly calls it a "research preview" and asks users to expect rough edges. Treat it as an actively developed experiment, not a finished release.',
+            content: 'Parlor\'s own README explicitly calls it a "research preview" and asks users to expect rough edges. Treat it as an experiment, not a finished release.',
           },
           {
             title: 'Mistake 2: Assuming it runs on Windows',
@@ -245,6 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'What is Parlor?', a: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) is a free, open-source (Apache 2.0) research preview of an on-device, real-time voice-and-vision AI assistant, built by a solo developer to run entirely on a Mac or Linux machine.' },
+          { q: 'What is Parlor AI, and is it the same as other tools called Parlor?', a: 'This page covers Parlor from github.com/fikrikarim/parlor, the free, open-source (Apache 2.0) on-device voice-and-vision assistant by developer Fikri Karim. The name is shared by unrelated projects, so check the repository owner before installing anything called Parlor.' },
           { q: 'Is Parlor free?', a: 'Yes, Parlor is free and open source. It requires no subscription or account. An optional background-research feature needs your own API key for a separate cloud provider if you choose to enable it.' },
           { q: 'Does Parlor work on Windows?', a: 'No. Parlor requires macOS with Apple Silicon or Linux with a supported GPU. There is no Windows build.' },
           { q: 'Does Parlor send my voice or camera data to the cloud?', a: 'By default, no — per its README, microphone audio and camera frames are processed locally by a model running on your own machine. The only cloud path it describes is the optional background-research feature, which stays off unless you set a `REASONER_API_KEY`. PromptQuorum has not audited Parlor\'s network traffic.' },
@@ -252,6 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What AI model does Parlor use?', a: 'Gemma 4 from Google DeepMind, running locally through llama.cpp — the E4B variant by default, with smaller (E2B) and larger (12B) options available depending on your hardware.' },
           { q: 'Who created Parlor?', a: 'Developer Fikri Karim built Parlor as a solo research preview, after previously self-hosting a separate always-online voice AI project called Bule AI.' },
           { q: 'How much RAM does Parlor need?', a: 'About 6 GB of free RAM for the default E4B model configuration; the smaller E2B variant fits in about 4 GB, and the larger 12B option needs about 8 GB.' },
+          { q: 'How fast is Parlor?', a: 'Per the README\'s own benchmark on an Apple M3 Pro with the smaller e2b model, first audio arrives about 0.7 seconds after a short spoken question and about 1.3 to 1.4 seconds after a long one, on top of roughly 200 ms of silence detection. The default E4B model is about 1.8 times slower but answers better. PromptQuorum has not reproduced these figures.' },
           { q: 'Can Parlor see through my camera?', a: 'Yes. You can point a webcam at something and ask Parlor about it — camera frames are streamed to the same local model alongside your speech.' },
           { q: 'Is Parlor a finished product?', a: 'No. Its own README explicitly labels it a "research preview" and asks users to expect rough edges and bugs. It has two tagged releases so far.' },
         ],
@@ -260,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor on GitHub', description: 'The canonical, actively maintained source code repository, Apache 2.0 licensed, with over 2,000 stars.' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor on GitHub', description: 'The canonical source code repository, Apache 2.0 licensed, with over 2,000 stars; its latest commit is dated 2026-08-03.' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Bule AI initial release', description: 'The developer\'s earlier, separate self-hosted voice AI project, referenced in Parlor\'s own README as background.' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'Introducing GPT-Live', description: 'OpenAI\'s announcement of GPT-Live, which Parlor\'s README names as its point of comparison and inspiration.' },
         ],
@@ -290,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Parlor Review: On-Device-Echtzeit-Sprach- und Vision-KI',
     seoTitle: 'Parlor Review 2026: On-Device-KI-Sprachassistent',
     intro: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) ist ein kostenloser, quelloffener, on-device laufender Echtzeit-multimodaler KI-Assistent, der über ein Mikrofon zuhört, über eine Kamera sieht und zurückspricht — konzipiert für den vollständigen Betrieb auf einem Mac oder Linux-Rechner statt über eine Cloud-Sprach-API. Es handelt sich um eine Research-Preview eines Einzelentwicklers, kein ausgereiftes kommerzielles Produkt, mit über 2.000 GitHub-Stars. Diese Review beschreibt, was es tut, wie seine Cascade-Pipeline funktioniert, welche Hardware-Anforderungen bestehen und für wen es geeignet ist.',
-    metaDescription: 'Parlor ist ein kostenloser, quelloffener, on-device laufender Echtzeit-Sprach- und Vision-KI-Assistent mit über 2.000 GitHub-Stars. So funktioniert die lokale Pipeline, und dafür eignet er sich.',
+    metaDescription: 'Parlor ist ein kostenloser, quelloffener KI-Assistent für Sprache und Kamera, der lokal auf Mac und Linux läuft (Apache 2.0). So funktioniert Parlor.',
     readTime: '10 Min. Lesezeit',
     targetKeywords: [
       'Parlor Review',
@@ -299,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor ist ein kostenloser, quelloffener, on-device laufender Echtzeit-KI-Assistent, der gesprochene Unterhaltungen führt und auf das reagiert, was Ihre Kamera sieht — vollständig auf einem Mac mit Apple Silicon oder einem Linux-Rechner mit unterstützter GPU, nicht über eine Cloud-Sprach-API.** Von einem Einzelentwickler als Research-Preview gebaut, kombiniert es ein lokales Vision-Language-Modell (Gemma 4, über llama.cpp) mit lokaler Sprechpausenerkennung und Text-to-Speech und bleibt vollständig on-device, sofern Sie nicht ausdrücklich eine optionale Cloud-Recherchefunktion aktivieren.',
+    leadAnswerBlock: '**Parlor ist ein kostenloser, quelloffener (Apache 2.0) KI-Assistent auf dem Gerät, der mit Ihnen spricht und auf das reagiert, was Ihre Kamera sieht.** Er läuft auf einem Mac mit Apple Silicon oder einem Linux-Rechner mit unterstützter GPU und nutzt Gemma 4 über llama.cpp, keine Cloud-Sprach-API.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Parlor und was kostet es?',
@@ -447,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'sich wohl dabei fühlen, aus dem Quellcode mit Terminal, Python und llama.cpp zu installieren — es gibt keinen Ein-Klick-Installer',
               'möchten, dass Ihr Mikrofon und Ihre Kamera standardmäßig lokal verarbeitet werden, mit Cloud-Nutzung nur für eine optionale, ausdrücklich aktivierte Rechercheanfrage',
               'neugierig auf kamerabewusste Sprachgespräche sind (Fragen zu dem, was Ihre Webcam sieht) statt nur auf Audio',
-              'mit einer aktiv weiterentwickelten Research-Preview statt einem ausgereiften, versionierten kommerziellen Produkt zufrieden sind',
+              'mit einer Research-Preview statt einem ausgereiften, versionierten kommerziellen Produkt zufrieden sind',
             ],
           },
           {
@@ -455,7 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Windows nutzen — Parlor hat keinen Windows-Build',
               'einen Ein-Klick-Installer statt des Klonens eines Repositorys und der Ausführung von Terminalbefehlen möchten',
-              'ein stabiles, langfristig unterstütztes Produkt statt einer sich aktiv verändernden Research-Preview eines Einzelentwicklers benötigen',
+              'ein stabiles, langfristig unterstütztes Produkt statt einer Research-Preview eines Einzelentwicklers benötigen',
               'ein leichteres Desktop-Widget statt einer browserbasierten lokalen Webanwendung möchten — [Voxa](/de/power-local-llm/voxa-review) kommt dem näher',
               'garantierte Mehrbenutzer- oder Produktionstauglichkeit benötigen — dies ist ein persönliches Einzelbenutzer-Tool für den eigenen Rechner',
             ],
@@ -481,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Fehler 1: Eine ausgereifte, fehlerfreie App erwarten',
-            content: 'Parlors eigenes README bezeichnet es ausdrücklich als "Research Preview" und bittet Nutzer, raue Kanten zu erwarten. Behandeln Sie es als aktiv entwickeltes Experiment, nicht als fertiges Release.',
+            content: 'Parlors eigenes README bezeichnet es ausdrücklich als "Research Preview" und bittet Nutzer, raue Kanten zu erwarten. Behandeln Sie es als Experiment, nicht als fertiges Release.',
           },
           {
             title: 'Fehler 2: Annehmen, es laufe unter Windows',
@@ -519,6 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Was ist Parlor?', a: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) ist eine kostenlose, quelloffene (Apache 2.0) Research-Preview eines on-device laufenden Echtzeit-Sprach- und Vision-KI-Assistenten, gebaut von einem Einzelentwickler für den vollständigen Betrieb auf einem Mac oder Linux-Rechner.' },
+          { q: 'Was ist Parlor AI, und ist es dasselbe wie andere Tools namens Parlor?', a: 'Diese Seite behandelt Parlor von github.com/fikrikarim/parlor, den kostenlosen, quelloffenen (Apache 2.0) Sprach- und Vision-Assistenten auf dem Gerät des Entwicklers Fikri Karim. Der Name wird von nicht verwandten Projekten geteilt; prüfen Sie daher den Repository-Eigentümer, bevor Sie etwas namens Parlor installieren.' },
           { q: 'Ist Parlor kostenlos?', a: 'Ja, Parlor ist kostenlos und quelloffen. Es erfordert kein Abonnement und kein Konto. Eine optionale Hintergrundrecherche-Funktion benötigt einen eigenen API-Schlüssel für einen separaten Cloud-Anbieter, sofern Sie sie aktivieren möchten.' },
           { q: 'Funktioniert Parlor unter Windows?', a: 'Nein. Parlor erfordert macOS mit Apple Silicon oder Linux mit unterstützter GPU. Es gibt keinen Windows-Build.' },
           { q: 'Sendet Parlor meine Sprach- oder Kameradaten in die Cloud?', a: 'Standardmäßig nein — laut README werden Mikrofonaudio und Kamerabilder lokal von einem Modell auf Ihrem eigenen Rechner verarbeitet. Der einzige beschriebene Cloud-Weg ist die optionale Hintergrundrecherche, die ausgeschaltet bleibt, solange Sie keinen `REASONER_API_KEY` setzen. PromptQuorum hat den Netzwerkverkehr von Parlor nicht geprüft.' },
@@ -526,6 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welches KI-Modell verwendet Parlor?', a: 'Gemma 4 von Google DeepMind, lokal über llama.cpp ausgeführt — standardmäßig die E4B-Variante, mit kleineren (E2B) und größeren (12B) Optionen je nach Ihrer Hardware.' },
           { q: 'Wer hat Parlor entwickelt?', a: 'Entwickler Fikri Karim baute Parlor als Solo-Research-Preview, nachdem er zuvor ein separates, dauerhaft online laufendes Sprach-KI-Projekt namens Bule AI selbst gehostet hatte.' },
           { q: 'Wie viel RAM benötigt Parlor?', a: 'Etwa 6 GB freier RAM für die Standardkonfiguration mit dem E4B-Modell; die kleinere E2B-Variante passt in etwa 4 GB, und die größere 12B-Option benötigt etwa 8 GB.' },
+          { q: 'Wie schnell ist Parlor?', a: 'Laut dem eigenen Benchmark im README auf einem Apple M3 Pro mit dem kleineren Modell e2b kommt das erste Audio etwa 0,7 Sekunden nach einer kurzen gesprochenen Frage und etwa 1,3 bis 1,4 Sekunden nach einer langen, zusätzlich zu rund 200 ms Stilleerkennung. Das Standardmodell E4B ist etwa 1,8-mal langsamer, antwortet aber besser. PromptQuorum hat diese Werte nicht nachgemessen.' },
           { q: 'Kann Parlor durch meine Kamera sehen?', a: 'Ja. Sie können eine Webcam auf etwas richten und Parlor danach fragen — Kamerabilder werden zusammen mit Ihrer Sprache an dasselbe lokale Modell gestreamt.' },
           { q: 'Ist Parlor ein fertiges Produkt?', a: 'Nein. Das eigene README bezeichnet es ausdrücklich als "Research Preview" und bittet Nutzer, raue Kanten und Fehler zu erwarten. Bisher gibt es zwei getaggte Releases.' },
         ],
@@ -534,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor auf GitHub', description: 'Das kanonische, aktiv gepflegte Quellcode-Repository, Apache-2.0-lizenziert, mit über 2.000 Stars.' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor auf GitHub', description: 'Das kanonische Quellcode-Repository, Apache-2.0-lizenziert, mit über 2.000 Stars; der jüngste Commit stammt vom 2026-08-03.' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Erstveröffentlichung von Bule AI', description: 'Das frühere, separate selbst gehostete Sprach-KI-Projekt des Entwicklers, im eigenen README von Parlor als Hintergrund genannt.' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'Einführung von GPT-Live', description: 'OpenAIs Ankündigung von GPT-Live, das Parlors README als Vergleichspunkt und Inspiration nennt.' },
         ],
@@ -564,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Parlor : assistant IA vocal et visuel local en temps réel',
     seoTitle: 'Avis Parlor 2026 : assistant IA vocal local sur appareil',
     intro: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) est un assistant IA multimodal gratuit, open source et local, qui écoute via un microphone, voit via une caméra et répond à voix haute — conçu pour fonctionner entièrement sur un Mac ou une machine Linux plutôt que via une API vocale cloud. C\'est un aperçu de recherche développé par un développeur solo, pas un produit commercial abouti, avec plus de 2 000 étoiles GitHub. Cette revue présente ce qu\'il fait, comment fonctionne son pipeline en cascade, ses exigences matérielles, et à qui il s\'adresse.',
-    metaDescription: 'Parlor est un assistant IA vocal et visuel local en temps réel, gratuit et open source, avec plus de 2 000 étoiles GitHub. Voici comment fonctionne son pipeline local et à qui il convient.',
+    metaDescription: 'Parlor est un assistant IA vocal et visuel local, gratuit et open source (Apache 2.0), pour Mac et Linux. Comment fonctionne Parlor, pas à pas.',
     readTime: '10 min de lecture',
     targetKeywords: [
       'Parlor avis',
@@ -573,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor est un assistant IA gratuit, open source et local en temps réel qui tient des conversations parlées et réagit à ce que voit votre caméra, fonctionnant entièrement sur un Mac avec Apple Silicon ou une machine Linux avec un GPU compatible — pas une API vocale cloud.** Développé par un développeur solo comme aperçu de recherche, il associe un modèle vision-langage local (Gemma 4, via llama.cpp) à une détection de tour de parole et une synthèse vocale locales, et reste entièrement local sauf si vous activez explicitement une fonctionnalité de recherche cloud optionnelle.',
+    leadAnswerBlock: '**Parlor est un assistant IA gratuit et open source (Apache 2.0), exécuté sur l\'appareil, qui dialogue avec vous et réagit à ce que voit votre caméra.** Il tourne sur un Mac Apple Silicon ou une machine Linux avec un GPU compatible, avec Gemma 4 via llama.cpp, sans API vocale cloud.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Parlor et combien coûte-t-il ?',
@@ -721,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Êtes à l\'aise pour installer depuis les sources avec un terminal, Python et llama.cpp — il n\'existe pas d\'installateur en un clic',
               'Voulez que votre microphone et votre caméra soient traités localement par défaut, avec un usage cloud limité à une fonctionnalité de recherche optionnelle que vous activez explicitement',
               'Êtes curieux d\'une conversation vocale consciente de la caméra (interroger ce que voit votre webcam) plutôt que purement audio',
-              'Acceptez un aperçu de recherche activement développé plutôt qu\'un produit commercial abouti et versionné',
+              'Acceptez un aperçu de recherche plutôt qu\'un produit commercial abouti et versionné',
             ],
           },
           {
@@ -729,7 +733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Utilisez Windows — Parlor n\'a pas de version Windows',
               'Voulez un installateur en un clic plutôt que de cloner un dépôt et d\'exécuter des commandes dans un terminal',
-              'Avez besoin d\'un produit stable et soutenu sur le long terme plutôt que d\'un aperçu de recherche évoluant activement, conçu par un développeur solo',
+              'Avez besoin d\'un produit stable et soutenu sur le long terme plutôt que d\'un aperçu de recherche, conçu par un développeur solo',
               'Voulez un widget de bureau plus léger plutôt qu\'une application web locale dans le navigateur — [Voxa](/fr/power-local-llm/voxa-review) se rapproche davantage de cette forme',
               'Avez besoin d\'une fiabilité garantie, multi-utilisateur ou de niveau production — il s\'agit d\'un outil local personnel, mono-utilisateur',
             ],
@@ -755,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Erreur 1 : attendre une application soignée et sans bug',
-            content: 'Le propre README de Parlor le présente explicitement comme un « aperçu de recherche » et demande aux utilisateurs de s\'attendre à des imperfections. Considérez-le comme une expérience activement développée, pas comme une version finalisée.',
+            content: 'Le propre README de Parlor le présente explicitement comme un « aperçu de recherche » et demande aux utilisateurs de s\'attendre à des imperfections. Considérez-le comme une expérience, pas comme une version finalisée.',
           },
           {
             title: 'Erreur 2 : supposer qu\'il fonctionne sous Windows',
@@ -793,6 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquemment posées',
         faqs: [
           { q: 'Qu\'est-ce que Parlor ?', a: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) est un aperçu de recherche gratuit, open source (Apache 2.0) d\'un assistant IA vocal et visuel local en temps réel, créé par un développeur solo pour fonctionner entièrement sur un Mac ou une machine Linux.' },
+          { q: 'Qu\'est-ce que Parlor AI, et est-ce la même chose que d\'autres outils nommés Parlor ?', a: 'Cette page traite de Parlor de github.com/fikrikarim/parlor, l\'assistant vocal et visuel local, gratuit et open source (Apache 2.0) du développeur Fikri Karim. Ce nom est partagé par des projets sans rapport ; vérifiez donc le propriétaire du dépôt avant d\'installer quoi que ce soit nommé Parlor.' },
           { q: 'Parlor est-il gratuit ?', a: 'Oui, Parlor est gratuit et open source. Aucun abonnement ni compte n\'est requis. Une fonctionnalité optionnelle de recherche en arrière-plan nécessite votre propre clé API pour un fournisseur cloud distinct, si vous choisissez de l\'activer.' },
           { q: 'Parlor fonctionne-t-il sous Windows ?', a: 'Non. Parlor nécessite macOS avec Apple Silicon ou Linux avec un GPU compatible. Il n\'existe pas de version Windows.' },
           { q: 'Parlor envoie-t-il mes données de voix ou de caméra dans le cloud ?', a: 'Par défaut, non — d\'après son README, l\'audio du microphone et les images de la caméra sont traités localement par un modèle exécuté sur votre propre machine. Le seul chemin cloud décrit est la fonction optionnelle de recherche en arrière-plan, qui reste désactivée tant que vous ne définissez pas de `REASONER_API_KEY`. PromptQuorum n\'a pas audité le trafic réseau de Parlor.' },
@@ -800,6 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quel modèle IA Parlor utilise-t-il ?', a: 'Gemma 4 de Google DeepMind, exécuté localement via llama.cpp — la variante E4B par défaut, avec des options plus petites (E2B) et plus grandes (12B) disponibles selon votre matériel.' },
           { q: 'Qui a créé Parlor ?', a: 'Le développeur Fikri Karim a créé Parlor comme aperçu de recherche en solo, après avoir précédemment auto-hébergé un autre projet d\'IA vocale toujours en ligne nommé Bule AI.' },
           { q: 'Combien de RAM Parlor nécessite-t-il ?', a: 'Environ 6 Go de RAM libre pour la configuration par défaut du modèle E4B ; la variante E2B, plus petite, tient dans environ 4 Go, et l\'option 12B plus grande nécessite environ 8 Go.' },
+          { q: 'Quelle est la rapidité de Parlor ?', a: 'D\'après le benchmark du README lui-même, sur un Apple M3 Pro avec le plus petit modèle e2b, le premier son arrive environ 0,7 seconde après une question orale courte et 1,3 à 1,4 seconde après une longue, en plus d\'environ 200 ms de détection de silence. Le modèle E4B par défaut est environ 1,8 fois plus lent mais répond mieux. PromptQuorum n\'a pas reproduit ces chiffres.' },
           { q: 'Parlor peut-il voir à travers ma caméra ?', a: 'Oui. Vous pouvez pointer une webcam sur quelque chose et interroger Parlor à ce sujet — les images de la caméra sont diffusées vers le même modèle local, avec votre voix.' },
           { q: 'Parlor est-il un produit fini ?', a: 'Non. Son propre README le présente explicitement comme un « aperçu de recherche » et demande aux utilisateurs de s\'attendre à des imperfections et des bugs. Il compte deux versions taguées à ce jour.' },
         ],
@@ -808,7 +814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor sur GitHub', description: 'Le dépôt de code source canonique et activement maintenu, sous licence Apache 2.0, avec plus de 2 000 étoiles.' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor sur GitHub', description: 'Le dépôt de code source canonique, sous licence Apache 2.0, avec plus de 2 000 étoiles ; son dernier commit date du 2026-08-03.' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Lancement initial de Bule AI', description: 'Le précédent projet distinct d\'IA vocale auto-hébergé du développeur, cité comme contexte dans le propre README de Parlor.' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'Présentation de GPT-Live', description: 'L\'annonce de GPT-Live par OpenAI, que le README de Parlor cite comme point de comparaison et source d\'inspiration.' },
         ],
@@ -838,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Parlorレビュー: オンデバイスのリアルタイム音声・ビジョンAI',
     seoTitle: 'Parlorレビュー2026: オンデバイス音声AIアシスタント',
     intro: 'Parlor([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor))は、マイクを通して聞き取り、カメラを通して見て、声で応答する、無料でオープンソースのオンデバイス・リアルタイムのマルチモーダルAIアシスタントです。クラウド音声APIではなく、MacまたはLinuxマシン上で完全に動作するよう作られています。ソロ開発者によるリサーチプレビューであり、洗練された商用製品ではありませんが、GitHubスターは2,000を超えています。本レビューでは、その機能、カスケードパイプラインの仕組み、ハードウェア要件、そしてどのような人に向いているかを解説します。',
-    metaDescription: 'Parlorは無料でオープンソースの、GitHubスター2,000超のオンデバイス・リアルタイム音声・ビジョンAIアシスタントです。ローカルパイプラインの仕組みと向いている人を解説します。',
+    metaDescription: 'Parlorは、MacとLinuxで動作する無料のオープンソース（Apache 2.0）オンデバイス音声・ビジョンAIアシスタントです。Parlorの仕組みを解説します。',
     readTime: '10分で読める',
     targetKeywords: [
       'Parlor レビュー',
@@ -847,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlorは、Apple SiliconのMacまたは対応GPUを搭載したLinuxマシン上で完全に動作する、無料でオープンソースのオンデバイス・リアルタイムAIアシスタントです。音声で会話しながら、カメラに映るものにも反応します — クラウド音声APIではありません。** ソロ開発者がリサーチプレビューとして開発したもので、ローカルのビジョン言語モデル(llama.cpp経由のGemma 4)と、ローカルのターン検出、テキスト読み上げを組み合わせています。オプションのクラウドリサーチ機能を明示的に有効にしない限り、完全にオンデバイスで動作します。',
+    leadAnswerBlock: '**Parlorは、あなたと会話し、カメラに映るものにも反応する無料・オープンソース（Apache 2.0）のオンデバイスAIアシスタントです。** Apple SiliconのMacまたは対応GPU搭載のLinuxで動作し、クラウド音声APIではなく、llama.cpp経由のGemma 4を使います。',
     quickAnswerTop: {
       ja: {
         question: 'Parlorとは何で、料金はいくらですか?',
@@ -995,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'ターミナル、Python、llama.cppを使ったソースからのインストールに抵抗がない — ワンクリックインストーラーはない',
               'マイクとカメラの処理はデフォルトでローカルにしたく、クラウド利用は明示的に有効化するオプトインのリサーチ機能に限定したい',
               '音声のみではなく、カメラ対応の音声会話(Webカメラに映るものについて質問できる)に興味がある',
-              '洗練されたバージョン管理された商用製品ではなく、活発に開発中のリサーチプレビューでも構わない',
+              '洗練されたバージョン管理された商用製品ではなく、リサーチプレビューでも構わない',
             ],
           },
           {
@@ -1003,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Windowsを使用している — ParlorにWindows版はない',
               'リポジトリをクローンしてターミナルでコマンドを実行するのではなく、ワンクリックインストーラーを求めている',
-              'ソロ開発者による活発に変化するリサーチプレビューではなく、安定した長期サポートの製品が必要',
+              'ソロ開発者によるリサーチプレビューではなく、安定した長期サポートの製品が必要',
               'ブラウザベースのローカルWebアプリより軽量なデスクトップウィジェットを求めている — [Voxa](/ja/power-local-llm/voxa-review)の方が近い形',
               'マルチユーザーや本番環境レベルの信頼性が保証されている必要がある — これは1人のユーザーが自分のマシンで使う個人用ツール',
             ],
@@ -1029,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '誤解1: 洗練されたバグのないアプリを期待する',
-            content: 'ParlorのREADMEは明確に「リサーチプレビュー」と述べ、粗さを想定するようユーザーに求めています。完成したリリースではなく、活発に開発中の実験として扱ってください。',
+            content: 'ParlorのREADMEは明確に「リサーチプレビュー」と述べ、粗さを想定するようユーザーに求めています。完成したリリースではなく、実験として扱ってください。',
           },
           {
             title: '誤解2: Windowsで動くと思い込む',
@@ -1067,6 +1073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'Parlorとは何ですか?', a: 'Parlor([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor))は、ソロ開発者が開発した、MacまたはLinuxマシン上で完全に動作するオンデバイス・リアルタイム音声・ビジョンAIアシスタントの、無料・オープンソース(Apache 2.0)のリサーチプレビューです。' },
+          { q: 'Parlor AIとは何ですか。Parlorという名前の他のツールと同じですか？', a: 'このページが扱うのは、開発者Fikri Karimによる無料のオープンソース（Apache 2.0）のオンデバイス音声・ビジョンアシスタント、github.com/fikrikarim/parlorのParlorです。この名前は無関係なプロジェクトにも使われているため、Parlorという名前のものをインストールする前にリポジトリの所有者を確認してください。' },
           { q: 'Parlorは無料ですか?', a: 'はい、Parlorは無料でオープンソースです。サブスクリプションもアカウントも不要です。オプションのバックグラウンドリサーチ機能を有効にする場合は、別のクラウドプロバイダー向けの自前のAPIキーが必要です。' },
           { q: 'ParlorはWindowsで動作しますか?', a: 'いいえ。ParlorにはApple SiliconのmacOS、または対応GPUを搭載したLinuxが必要です。Windows版はありません。' },
           { q: 'Parlorは音声やカメラのデータをクラウドに送信しますか?', a: '既定ではいいえ — READMEによれば、マイク音声とカメラフレームは自分のマシン上で動くモデルがローカルで処理します。READMEが述べるクラウド経路は、`REASONER_API_KEY` を設定しない限りオフのままのオプションのバックグラウンドリサーチ機能のみです。PromptQuorumはParlorのネットワーク通信を監査していません。' },
@@ -1074,6 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Parlorはどのようなモデルを使用していますか?', a: 'Google DeepMindのGemma 4をllama.cpp経由でローカル実行します。デフォルトはE4Bバリアントで、ハードウェアに応じて小型(E2B)・大型(12B)のオプションも利用できます。' },
           { q: 'Parlorは誰が作りましたか?', a: '開発者Fikri Karim氏が、以前に別の常時オンライン音声AIプロジェクト「Bule AI」を自己ホストした経験を踏まえ、ソロのリサーチプレビューとしてParlorを開発しました。' },
           { q: 'ParlorはどれくらいのRAMが必要ですか?', a: 'デフォルトのE4Bモデル構成には空きRAM約6GBが必要です。小型のE2Bバリアントは約4GB、大型の12Bオプションは約8GBが必要です。' },
+          { q: 'Parlorはどのくらい速いですか？', a: 'READMEの独自ベンチマーク（Apple M3 Pro、小型のe2bモデル）によると、短い質問の後、最初の音声が出るまで約0.7秒、長い質問では約1.3〜1.4秒で、これとは別に約200ミリ秒の無音検出がかかります。既定のE4Bモデルは約1.8倍遅いものの、より良い回答を返します。PromptQuorumはこれらの数値を再現していません。' },
           { q: 'Parlorはカメラを通して見ることができますか?', a: 'はい。Webカメラを何かに向けてParlorに質問できます — カメラフレームは音声と一緒に同じローカルモデルにストリーミングされます。' },
           { q: 'Parlorは完成した製品ですか?', a: 'いいえ。自らのREADMEで明確に「リサーチプレビュー」と位置付けられており、粗さやバグを想定するようユーザーに求めています。これまでにタグ付きリリースは2回です。' },
         ],
@@ -1082,7 +1090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'GitHub上のfikrikarim/parlor', description: '正式かつ活発に維持されているソースコードリポジトリ。Apache 2.0ライセンスで、スターは2,000を超える。' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'GitHub上のfikrikarim/parlor', description: '正式なソースコードリポジトリ。Apache 2.0ライセンスで、スターは2,000を超え、最新コミットは2026-08-03付けです。' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Bule AIの初回リリース', description: '開発者による以前の別の自己ホスト型音声AIプロジェクト。ParlorのREADMEで背景として言及されている。' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'GPT-Liveの紹介', description: 'OpenAIによるGPT-Liveの発表。ParlorのREADMEが比較対象かつインスピレーション元として挙げている。' },
         ],
@@ -1110,9 +1118,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '希望使用设备端实时语音与视觉AI助手、而非云端语音API的开发者及注重隐私的高级用户',
     primaryTerm: 'Parlor',
     title: 'Parlor评测：设备端实时语音与视觉AI',
-    seoTitle: 'Parlor评测2026：设备端语音AI助手',
+    seoTitle: 'Parlor评测2026：设备端实时语音与视觉AI助手',
     intro: 'Parlor（[github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)）是一款免费、开源、设备端实时运行的多模态AI助手，通过麦克风聆听、通过摄像头观察并进行语音回应——完全运行在Mac或Linux设备上，而非依赖云端语音API。它是由个人开发者独立打造的研究预览版，而非成熟的商业产品，GitHub星标数超过2,000。本评测介绍它的功能、级联管线的工作原理、硬件要求，以及适合哪些人使用。',
-    metaDescription: 'Parlor是一款免费、开源、设备端实时运行的语音与视觉AI助手，GitHub星标数超过2,000。以下是它的本地管线如何工作，以及适合谁使用。',
+    metaDescription: 'Parlor是一款可在Mac和Linux上运行的免费开源（Apache 2.0）设备端语音与视觉AI助手。本文介绍Parlor的工作原理和适用人群。',
     readTime: '阅读约10分钟',
     targetKeywords: [
       'Parlor 评测',
@@ -1121,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor是一款免费、开源、设备端实时运行的AI助手，能够进行语音对话并对摄像头看到的内容做出反应，完全运行在搭载Apple Silicon的Mac或配备受支持GPU的Linux设备上——而非依赖云端语音API。** 它由一名独立开发者打造，作为研究预览版发布，将本地视觉语言模型（Gemma 4，通过llama.cpp运行）与本地语音轮次检测、文本转语音功能结合在一起，除非你主动启用可选的云端研究功能，否则始终完全在设备端运行。',
+    leadAnswerBlock: '**Parlor是一款免费开源（Apache 2.0）的设备端AI助手，能与你对话并对摄像头看到的内容做出反应。** 它运行在搭载Apple Silicon的Mac或配备受支持GPU的Linux设备上，通过llama.cpp运行Gemma 4，而非云端语音API。',
     quickAnswerTop: {
       zh: {
         question: 'Parlor是什么？费用是多少？',
@@ -1269,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '习惯通过终端、Python和llama.cpp从源代码安装软件——没有一键安装程序',
               '希望麦克风和摄像头默认在本地处理，云端使用仅限于你主动启用的可选研究功能',
               '对具备摄像头感知的语音对话（询问摄像头看到的内容）感兴趣，而不仅是纯音频交互',
-              '能够接受一款持续开发中的研究预览版，而非成熟的、带版本号的商业产品',
+              '能够接受一款研究预览版，而非成熟的、带版本号的商业产品',
             ],
           },
           {
@@ -1303,7 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '误区1：期望一款完善、无错误的应用',
-            content: 'Parlor自身的README明确将它称为"研究预览版"，并要求用户预期会遇到不完善之处。应将它视为一个持续开发中的实验项目，而非成品发布版。',
+            content: 'Parlor自身的README明确将它称为"研究预览版"，并要求用户预期会遇到不完善之处。应将它视为一个实验项目，而非成品发布版。',
           },
           {
             title: '误区2：假设它可以在Windows上运行',
@@ -1341,6 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: 'Parlor是什么？', a: 'Parlor（[github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)）是一款免费、开源（Apache 2.0）的研究预览版，是设备端实时运行的语音与视觉AI助手，由一名独立开发者打造，可完全运行在Mac或Linux设备上。' },
+          { q: 'Parlor AI是什么？它和其他名为Parlor的工具是同一个吗？', a: '本页介绍的是github.com/fikrikarim/parlor上的Parlor，即开发者Fikri Karim的免费开源（Apache 2.0）设备端语音与视觉助手。这个名称也被不相关的项目使用，因此在安装任何名为Parlor的软件之前，请先确认仓库所有者。' },
           { q: 'Parlor是免费的吗？', a: '是的，Parlor免费且开源。它不需要订阅或账户。如果你选择启用可选的后台研究功能，则需要自行提供另一家云服务商的API密钥。' },
           { q: 'Parlor支持Windows吗？', a: '不支持。Parlor需要搭载Apple Silicon的macOS或配备受支持GPU的Linux。没有Windows版本。' },
           { q: 'Parlor会将我的语音或摄像头数据发送到云端吗？', a: '默认不会 — 据其 README，麦克风音频和摄像头画面由运行在你自己机器上的模型在本地处理。它描述的唯一云端路径是可选的后台研究功能，除非你设置 `REASONER_API_KEY`，否则保持关闭。PromptQuorum 未审计 Parlor 的网络流量。' },
@@ -1348,6 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Parlor使用什么AI模型？', a: '来自Google DeepMind的Gemma 4，通过llama.cpp在本地运行——默认使用E4B变体，此外根据硬件情况还可选择更小的（E2B）或更大的（12B）版本。' },
           { q: 'Parlor是谁创建的？', a: '开发者Fikri Karim独立打造了Parlor这款研究预览版，此前他还自托管过另一个名为Bule AI的始终在线语音AI项目。' },
           { q: 'Parlor需要多少内存？', a: '默认的E4B模型配置大约需要6 GB可用内存；较小的E2B变体约需4 GB即可运行，更大的12B版本则约需8 GB。' },
+          { q: 'Parlor有多快？', a: '根据README自带的基准测试（Apple M3 Pro，较小的e2b模型），短问题后约0.7秒出现第一段语音，长问题约1.3至1.4秒，另外还有约200毫秒的静音检测。默认的E4B模型约慢1.8倍，但回答更好。PromptQuorum并未复现这些数据。' },
           { q: 'Parlor能通过我的摄像头"看到"东西吗？', a: '可以。你可以将摄像头对准某个物体并向Parlor提问——摄像头画面会与你的语音一起流式传输给同一个本地模型。' },
           { q: 'Parlor是成品吗？', a: '不是。其自身README明确将它标注为"研究预览版"，并要求用户预期会遇到不完善之处和错误。目前共有两个带标签的发布版本。' },
         ],
@@ -1356,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '信息来源',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'GitHub上的fikrikarim/parlor', description: '官方且持续维护的源代码仓库，采用Apache 2.0许可，星标超过2,000。' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'GitHub上的fikrikarim/parlor', description: '官方源代码仓库，采用Apache 2.0许可，星标超过2,000，最新提交日期为2026-08-03。' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Bule AI初始发布', description: '该开发者早前打造的另一个自托管语音AI项目，在Parlor自身的README中被提及作为背景信息。' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'GPT-Live发布介绍', description: 'OpenAI关于GPT-Live的官方发布介绍，Parlor的README将其列为对比对象和灵感来源。' },
         ],
@@ -1384,9 +1394,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desarrolladores y usuarios avanzados preocupados por la privacidad que quieren un asistente de IA de voz y visión en tiempo real en el dispositivo, en lugar de una API de voz en la nube',
     primaryTerm: 'Parlor',
     title: 'Parlor: asistente de IA de voz y visión en tiempo real en el dispositivo',
-    seoTitle: 'Parlor 2026: asistente de IA de voz local en el dispositivo',
+    seoTitle: '¿Qué es Parlor? Reseña 2026 de la IA de voz local',
     intro: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) es un asistente de IA multimodal gratuito, de código abierto y en tiempo real que funciona por completo en el dispositivo: escucha a través de un micrófono, ve a través de una cámara y responde hablando — diseñado para ejecutarse enteramente en una Mac o en una máquina Linux, en lugar de depender de una API de voz en la nube. Es una vista previa de investigación de un desarrollador independiente, no un producto comercial pulido, con más de 2.000 estrellas en GitHub. Esta reseña cubre qué hace, cómo funciona su pipeline en cascada, sus requisitos de hardware y para quién es adecuada.',
-    metaDescription: 'Parlor es un asistente de IA de voz y visión en tiempo real, gratuito, de código abierto y en el dispositivo, con más de 2.000 estrellas en GitHub. Así funciona su pipeline local y a quién le conviene.',
+    metaDescription: 'Qué es Parlor: asistente de IA de voz y visión en tiempo real, gratuito y de código abierto (Apache 2.0), que funciona en tu Mac o Linux. Cómo funciona.',
     readTime: '9 min de lectura',
     targetKeywords: [
       'Parlor reseña',
@@ -1395,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor es un asistente de IA gratuito, de código abierto y en tiempo real que funciona por completo en el dispositivo, capaz de mantener conversaciones habladas y reaccionar a lo que ve tu cámara, ejecutándose enteramente en una Mac con Apple Silicon o en una máquina Linux con una GPU compatible — no en una API de voz en la nube.** Creado por un desarrollador independiente como vista previa de investigación, combina un modelo local de visión y lenguaje (Gemma 4, a través de llama.cpp) con detección de turnos y texto a voz locales, y permanece completamente en el dispositivo a menos que actives explícitamente una función opcional de investigación en la nube.',
+    leadAnswerBlock: '**Parlor es un asistente de IA gratuito, de código abierto (Apache 2.0) y local, que habla contigo y reacciona a lo que ve tu cámara.** Funciona en una Mac con Apple Silicon o en Linux con GPU compatible, con Gemma 4 mediante llama.cpp.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Parlor y cuánto cuesta?',
@@ -1543,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'te sientes cómodo instalando desde el código fuente con una terminal, Python y llama.cpp — no hay instalador de un solo clic',
               'quieres que tu micrófono y tu cámara se procesen localmente por defecto, con el uso de la nube limitado a una función opcional de investigación que activas explícitamente',
               'sientes curiosidad por la conversación de voz consciente de la cámara (preguntar sobre lo que ve tu webcam) en lugar de solo audio',
-              'estás de acuerdo con una vista previa de investigación en desarrollo activo, en lugar de un producto comercial pulido y versionado',
+              'estás de acuerdo con una vista previa de investigación, en lugar de un producto comercial pulido y versionado',
             ],
           },
           {
@@ -1561,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       notGoodFor: {
         id: 'not-good-for',
         title: 'Para qué no es bueno Parlor',
-        content: '**Parlor no es una buena opción si necesitas compatibilidad con Windows, una instalación de un solo clic o una herramienta de producción estable en lugar de una vista previa de investigación en evolución.**',
+        content: '**Parlor no es una buena opción si necesitas compatibilidad con Windows, una instalación de un solo clic o una herramienta de producción estable en lugar de una vista previa de investigación.**',
         items: [
           'No para usuarios de Windows — solo se admiten macOS con Apple Silicon o Linux con una GPU compatible',
           'No es una aplicación empaquetada de un solo clic — la instalación requiere una terminal, Python 3.12+, `uv` y una compilación funcional de `llama.cpp`',
@@ -1577,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Error 1: esperar una aplicación pulida y sin errores',
-            content: 'El propio README de Parlor lo llama explícitamente una "vista previa de investigación" y pide a los usuarios que esperen imperfecciones. Trátalo como un experimento en desarrollo activo, no como una versión terminada.',
+            content: 'El propio README de Parlor lo llama explícitamente una "vista previa de investigación" y pide a los usuarios que esperen imperfecciones. Trátalo como un experimento, no como una versión terminada.',
           },
           {
             title: 'Error 2: asumir que funciona en Windows',
@@ -1615,6 +1625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Qué es Parlor?', a: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) es una vista previa de investigación gratuita y de código abierto (Apache 2.0) de un asistente de IA de voz y visión en tiempo real en el dispositivo, creado por un desarrollador independiente para ejecutarse enteramente en una Mac o en una máquina Linux.' },
+          { q: '¿Qué es Parlor AI y es lo mismo que otras herramientas llamadas Parlor?', a: 'Esta página trata de Parlor, de github.com/fikrikarim/parlor, el asistente de voz y visión en el dispositivo, gratuito y de código abierto (Apache 2.0), del desarrollador Fikri Karim. El nombre lo comparten proyectos no relacionados, así que comprueba quién es el propietario del repositorio antes de instalar algo llamado Parlor.' },
           { q: '¿Es gratis Parlor?', a: 'Sí, Parlor es gratuito y de código abierto. No requiere suscripción ni cuenta. Una función opcional de investigación en segundo plano necesita tu propia clave de API para un proveedor de nube independiente, si eliges activarla.' },
           { q: '¿Funciona Parlor en Windows?', a: 'No. Parlor requiere macOS con Apple Silicon o Linux con una GPU compatible. No existe una versión para Windows.' },
           { q: '¿Parlor envía mis datos de voz o de cámara a la nube?', a: 'Por defecto, no — según su README, el audio del micrófono y las imágenes de la cámara se procesan localmente con un modelo que se ejecuta en tu propio equipo. La única vía a la nube que describe es la función opcional de investigación en segundo plano, que permanece desactivada a menos que definas una `REASONER_API_KEY`. PromptQuorum no ha auditado el tráfico de red de Parlor.' },
@@ -1622,6 +1633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué modelo de IA usa Parlor?', a: 'Gemma 4 de Google DeepMind, ejecutándose localmente a través de llama.cpp — la variante E4B por defecto, con opciones más pequeñas (E2B) y mayores (12B) disponibles según tu hardware.' },
           { q: '¿Quién creó Parlor?', a: 'El desarrollador Fikri Karim construyó Parlor como una vista previa de investigación en solitario, después de haber autoalojado previamente un proyecto de IA de voz separado y siempre en línea llamado Bule AI.' },
           { q: '¿Cuánta RAM necesita Parlor?', a: 'Alrededor de 6 GB de RAM libre para la configuración por defecto del modelo E4B; la variante más pequeña E2B cabe en unos 4 GB, y la opción mayor de 12B necesita unos 8 GB.' },
+          { q: '¿Qué tan rápido es Parlor?', a: 'Según el benchmark del propio README en un Apple M3 Pro con el modelo más pequeño e2b, el primer audio llega unos 0,7 segundos después de una pregunta hablada corta y unos 1,3 a 1,4 segundos después de una larga, además de unos 200 ms de detección de silencio. El modelo E4B por defecto es unas 1,8 veces más lento, pero responde mejor. PromptQuorum no ha reproducido estas cifras.' },
           { q: '¿Parlor puede ver a través de mi cámara?', a: 'Sí. Puedes apuntar una webcam a algo y preguntarle a Parlor sobre ello — los fotogramas de la cámara se transmiten al mismo modelo local junto con tu voz.' },
           { q: '¿Parlor es un producto terminado?', a: 'No. Su propio README lo etiqueta explícitamente como "vista previa de investigación" y pide a los usuarios que esperen imperfecciones y errores. Tiene dos versiones etiquetadas hasta ahora.' },
         ],
@@ -1630,7 +1642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor en GitHub', description: 'El repositorio de código fuente canónico y activamente mantenido, con licencia Apache 2.0, con más de 2.000 estrellas.' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor en GitHub', description: 'El repositorio de código fuente canónico, con licencia Apache 2.0, con más de 2.000 estrellas; su último commit es del 2026-08-03.' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Lanzamiento inicial de Bule AI', description: 'El proyecto anterior y separado de IA de voz autoalojada del desarrollador, mencionado en el propio README de Parlor como antecedente.' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'Presentando GPT-Live', description: 'El anuncio de OpenAI de GPT-Live, que el README de Parlor menciona como su punto de comparación e inspiración.' },
         ],
@@ -1660,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Parlor: análise da IA de voz e visão em tempo real no dispositivo',
     seoTitle: 'Parlor 2026: assistente de IA de voz no dispositivo',
     intro: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) é um assistente de IA multimodal gratuito, de código aberto e em tempo real no dispositivo, que escuta pelo microfone, vê pela câmera e responde por voz — criado para funcionar inteiramente em um Mac ou em uma máquina Linux, em vez de uma API de voz na nuvem. É uma prévia de pesquisa de um desenvolvedor solo, não um produto comercial finalizado, com mais de 2.000 estrelas no GitHub. Esta análise cobre o que ele faz, como funciona seu pipeline em cascata, seus requisitos de hardware e para quem é indicado.',
-    metaDescription: 'Parlor é um assistente de IA de voz e visão em tempo real no dispositivo, gratuito e de código aberto, com mais de 2.000 estrelas no GitHub. Veja como funciona o pipeline local e para quem é indicado.',
+    metaDescription: 'Parlor é um assistente de IA de voz e visão no dispositivo, gratuito e de código aberto (Apache 2.0), para Mac e Linux. Veja como o Parlor funciona.',
     readTime: '10 min de leitura',
     targetKeywords: [
       'Parlor análise',
@@ -1669,7 +1681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor é um assistente de IA gratuito, de código aberto e em tempo real no dispositivo, que mantém conversas faladas e reage ao que sua câmera vê, rodando inteiramente em um Mac com Apple Silicon ou em uma máquina Linux com uma GPU compatível — não é uma API de voz na nuvem.** Criado por um desenvolvedor solo como prévia de pesquisa, ele combina um modelo local de visão e linguagem (Gemma 4, via llama.cpp) com detecção local de turno de fala e texto-para-voz, permanecendo totalmente no dispositivo, a menos que você ative explicitamente um recurso opcional de pesquisa na nuvem.',
+    leadAnswerBlock: '**O Parlor é um assistente de IA gratuito e de código aberto (Apache 2.0), executado no dispositivo, que conversa com você e reage ao que sua câmera vê.** Roda em um Mac com Apple Silicon ou em Linux com GPU compatível, com o Gemma 4 via llama.cpp.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Parlor e quanto custa?',
@@ -1817,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Se sente confortável instalando a partir do código-fonte com terminal, Python e llama.cpp — não existe instalador de um clique',
               'Quer que seu microfone e câmera sejam processados localmente por padrão, com o uso da nuvem limitado a um recurso opcional de pesquisa que você ativa explicitamente',
               'Tem curiosidade por conversas de voz com consciência de câmera (perguntar sobre o que sua webcam vê), em vez de apenas áudio',
-              'Está tranquilo com uma prévia de pesquisa em desenvolvimento ativo, em vez de um produto comercial finalizado e versionado',
+              'Está tranquilo com uma prévia de pesquisa, em vez de um produto comercial finalizado e versionado',
             ],
           },
           {
@@ -1825,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Usa Windows — o Parlor não tem versão para Windows',
               'Quer um instalador de um clique, em vez de clonar um repositório e executar comandos no terminal',
-              'Precisa de um produto estável e com suporte de longo prazo, em vez de uma prévia de pesquisa em constante mudança de um desenvolvedor solo',
+              'Precisa de um produto estável e com suporte de longo prazo, em vez de uma prévia de pesquisa de um desenvolvedor solo',
               'Quer um widget desktop mais leve, em vez de um app web local baseado em navegador — o [Voxa](/pt/power-local-llm/voxa-review) se aproxima mais desse formato',
               'Precisa de confiabilidade garantida multiusuário ou de nível de produção — esta é uma ferramenta local pessoal, para um único usuário',
             ],
@@ -1835,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       notGoodFor: {
         id: 'not-good-for',
         title: 'Para que o Parlor não é bom',
-        content: '**O Parlor não é uma boa opção se você precisa de suporte ao Windows, instalação de um clique ou uma ferramenta de produção estável, em vez de uma prévia de pesquisa em evolução.**',
+        content: '**O Parlor não é uma boa opção se você precisa de suporte ao Windows, instalação de um clique ou uma ferramenta de produção estável, em vez de uma prévia de pesquisa.**',
         items: [
           'Não é para usuários de Windows — apenas macOS com Apple Silicon ou Linux com GPU compatível são suportados',
           'Não é um app empacotado de um clique — a instalação requer terminal, Python 3.12+, `uv` e uma build funcional do `llama.cpp`',
@@ -1851,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Erro 1: esperar um app polido e sem bugs',
-            content: 'O próprio README do Parlor o chama explicitamente de "prévia de pesquisa" e pede que os usuários esperem arestas. Trate-o como um experimento em desenvolvimento ativo, não como um lançamento finalizado.',
+            content: 'O próprio README do Parlor o chama explicitamente de "prévia de pesquisa" e pede que os usuários esperem arestas. Trate-o como um experimento, não como um lançamento finalizado.',
           },
           {
             title: 'Erro 2: presumir que ele roda no Windows',
@@ -1889,6 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O que é o Parlor?', a: 'O Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) é uma prévia de pesquisa gratuita e de código aberto (Apache 2.0) de um assistente de IA de voz e visão em tempo real no dispositivo, criado por um desenvolvedor solo para rodar inteiramente em um Mac ou máquina Linux.' },
+          { q: 'O que é o Parlor AI, e é o mesmo que outras ferramentas chamadas Parlor?', a: 'Esta página trata do Parlor de github.com/fikrikarim/parlor, o assistente de voz e visão no dispositivo, gratuito e de código aberto (Apache 2.0), do desenvolvedor Fikri Karim. O nome é compartilhado por projetos não relacionados; por isso, confira o proprietário do repositório antes de instalar algo chamado Parlor.' },
           { q: 'O Parlor é gratuito?', a: 'Sim, o Parlor é gratuito e de código aberto. Não exige assinatura nem conta. Um recurso opcional de pesquisa em segundo plano precisa da sua própria chave de API para um provedor de nuvem separado, caso você opte por ativá-lo.' },
           { q: 'O Parlor funciona no Windows?', a: 'Não. O Parlor requer macOS com Apple Silicon ou Linux com GPU compatível. Não existe versão para Windows.' },
           { q: 'O Parlor envia meus dados de voz ou câmera para a nuvem?', a: 'Por padrão, não — segundo o README, o áudio do microfone e os quadros da câmera são processados localmente por um modelo rodando na sua própria máquina. O único caminho para a nuvem descrito é o recurso opcional de pesquisa em segundo plano, que permanece desativado a menos que você defina uma `REASONER_API_KEY`. A PromptQuorum não auditou o tráfego de rede do Parlor.' },
@@ -1896,6 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qual modelo de IA o Parlor usa?', a: 'O Gemma 4, da Google DeepMind, rodando localmente via llama.cpp — a variante E4B por padrão, com opções menores (E2B) e maiores (12B) disponíveis dependendo do seu hardware.' },
           { q: 'Quem criou o Parlor?', a: 'O desenvolvedor Fikri Karim criou o Parlor como uma prévia de pesquisa solo, depois de ter hospedado anteriormente um projeto separado de IA de voz sempre online chamado Bule AI.' },
           { q: 'Quanta RAM o Parlor precisa?', a: 'Cerca de 6 GB de RAM livre para a configuração padrão do modelo E4B; a variante menor E2B cabe em cerca de 4 GB, e a opção maior de 12B precisa de cerca de 8 GB.' },
+          { q: 'Qual é a velocidade do Parlor?', a: 'Segundo o benchmark do próprio README em um Apple M3 Pro com o modelo menor e2b, o primeiro áudio chega cerca de 0,7 segundo após uma pergunta falada curta e cerca de 1,3 a 1,4 segundo após uma longa, além de cerca de 200 ms de detecção de silêncio. O modelo E4B padrão é cerca de 1,8 vez mais lento, mas responde melhor. A PromptQuorum não reproduziu esses números.' },
           { q: 'O Parlor consegue ver pela minha câmera?', a: 'Sim. Você pode apontar uma webcam para algo e perguntar ao Parlor sobre isso — os quadros da câmera são transmitidos ao mesmo modelo local junto com sua fala.' },
           { q: 'O Parlor é um produto finalizado?', a: 'Não. O próprio README o rotula explicitamente como "prévia de pesquisa" e pede que os usuários esperem arestas e bugs. Ele tem dois lançamentos com tag até o momento.' },
         ],
@@ -1904,7 +1918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor no GitHub', description: 'O repositório de código-fonte canônico e mantido ativamente, licenciado sob Apache 2.0, com mais de 2.000 estrelas.' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor no GitHub', description: 'O repositório de código-fonte canônico, licenciado sob Apache 2.0, com mais de 2.000 estrelas; seu último commit é de 2026-08-03.' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Lançamento inicial do Bule AI', description: 'O projeto anterior e separado de IA de voz autogerenciada do desenvolvedor, referenciado no próprio README do Parlor como contexto.' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'Apresentando o GPT-Live', description: 'O anúncio da OpenAI sobre o GPT-Live, citado no README do Parlor como seu ponto de comparação e inspiração.' },
         ],
@@ -1932,9 +1946,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'المطورون والمستخدمون المهتمون بالخصوصية الذين يريدون مساعد صوت ورؤية بالذكاء الاصطناعي يعمل على الجهاز مباشرة وفي الوقت الفعلي، بدلاً من واجهة برمجة تطبيقات صوتية سحابية',
     primaryTerm: 'Parlor',
     title: 'مراجعة Parlor: مساعد صوت ورؤية بالذكاء الاصطناعي على الجهاز في الوقت الفعلي',
-    seoTitle: 'مراجعة Parlor 2026: مساعد صوت بالذكاء الاصطناعي على الجهاز',
+    seoTitle: 'مراجعة Parlor 2026: مساعد صوت ذكي على الجهاز',
     intro: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) هو مساعد ذكاء اصطناعي متعدد الوسائط مجاني ومفتوح المصدر، يعمل على الجهاز مباشرة وفي الوقت الفعلي — يستمع عبر الميكروفون، ويرى عبر الكاميرا، ويتحدث معك — وقد صُمِّم للعمل بالكامل على جهاز Mac أو Linux بدلاً من واجهة برمجة تطبيقات صوتية سحابية. وهو معاينة بحثية من مطوّر واحد، وليس منتجاً تجارياً مصقولاً، ويحظى بأكثر من 2,000 نجمة على GitHub. تغطي هذه المراجعة ما يفعله، وكيف يعمل خط أنابيبه المتسلسل (cascade pipeline)، ومتطلباته من العتاد، ولمن يناسب.',
-    metaDescription: 'Parlor مساعد صوت ورؤية بالذكاء الاصطناعي مجاني ومفتوح المصدر يعمل على الجهاز مباشرة، بأكثر من 2,000 نجمة على GitHub. إليك كيف يعمل خط أنابيبه المحلي ولمن يناسب.',
+    metaDescription: 'Parlor مساعد صوت ورؤية بالذكاء الاصطناعي مجاني ومفتوح المصدر (Apache 2.0) يعمل على الجهاز في Mac وLinux. تعرّف على طريقة عمل Parlor.',
     readTime: '10 دقائق للقراءة',
     targetKeywords: [
       'مراجعة Parlor',
@@ -1943,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor مقابل Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor مساعد ذكاء اصطناعي مجاني ومفتوح المصدر يعمل على الجهاز مباشرة وفي الوقت الفعلي، يجري محادثات صوتية ويتفاعل مع ما تراه كاميرتك، ويعمل بالكامل على جهاز Mac بمعالج Apple Silicon أو جهاز Linux بوحدة معالجة رسومية (GPU) مدعومة — وليس واجهة برمجة تطبيقات صوتية سحابية.** بناه مطوّر واحد كمعاينة بحثية، ويجمع بين نموذج رؤية-لغة محلي (Gemma 4، عبر llama.cpp) مع كشف انتهاء الدور والتحويل من نص إلى كلام محلياً، ويبقى بالكامل على الجهاز ما لم تفعّل صراحةً ميزة بحث سحابية اختيارية.',
+    leadAnswerBlock: '**Parlor مساعد ذكاء اصطناعي مجاني ومفتوح المصدر (Apache 2.0) يعمل على الجهاز، يتحدث معك ويتفاعل مع ما تراه كاميرتك.** يعمل على Mac بمعالج Apple Silicon أو Linux بوحدة GPU مدعومة، مستخدمًا Gemma 4 عبر llama.cpp، وليس واجهة صوتية سحابية.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Parlor وكم تكلفته؟',
@@ -2091,7 +2105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'مرتاحاً للتثبيت من الكود المصدري عبر طرفية وبايثون وllama.cpp — لا يوجد مثبّت بنقرة واحدة',
               'تريد معالجة الميكروفون والكاميرا محلياً افتراضياً، مع استخدام سحابي محدود بميزة بحث اختيارية تفعّلها صراحةً',
               'فضولياً بشأن المحادثة الصوتية الواعية بالكاميرا (السؤال عمّا تراه كاميرا الويب) بدلاً من الصوت فقط',
-              'متقبلاً لمعاينة بحثية قيد التطوير النشط بدلاً من منتج تجاري مصقول ومُرقّم بإصدارات',
+              'متقبلاً لمعاينة بحثية بدلاً من منتج تجاري مصقول ومُرقّم بإصدارات',
             ],
           },
           {
@@ -2125,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'الخطأ 1: توقّع تطبيق مصقول وخالٍ من الأخطاء',
-            content: 'يصف ملف README الخاص بـ Parlor نفسه صراحةً بأنه "معاينة بحثية" ويطلب من المستخدمين توقّع نقاط خشنة. تعامل معه كتجربة قيد التطوير النشط، وليس إصداراً نهائياً.',
+            content: 'يصف ملف README الخاص بـ Parlor نفسه صراحةً بأنه "معاينة بحثية" ويطلب من المستخدمين توقّع نقاط خشنة. تعامل معه كتجربة، وليس إصداراً نهائياً.',
           },
           {
             title: 'الخطأ 2: افتراض أنه يعمل على Windows',
@@ -2163,6 +2177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'ما هو Parlor؟', a: 'Parlor ([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor)) معاينة بحثية مجانية ومفتوحة المصدر (Apache 2.0) لمساعد صوت ورؤية بالذكاء الاصطناعي يعمل على الجهاز مباشرة وفي الوقت الفعلي، بناه مطوّر واحد ليعمل بالكامل على جهاز Mac أو Linux.' },
+          { q: 'ما هو Parlor AI، وهل هو نفسه الأدوات الأخرى التي تحمل اسم Parlor؟', a: 'تتناول هذه الصفحة Parlor من github.com/fikrikarim/parlor، مساعد الصوت والرؤية المجاني ومفتوح المصدر (Apache 2.0) الذي يعمل على الجهاز للمطوّر Fikri Karim. يشترك في الاسم مشاريع لا علاقة لها به، لذا تحقق من مالك المستودع قبل تثبيت أي شيء باسم Parlor.' },
           { q: 'هل Parlor مجاني؟', a: 'نعم، Parlor مجاني ومفتوح المصدر. لا يتطلب اشتراكاً أو حساباً. تحتاج ميزة البحث في الخلفية الاختيارية إلى مفتاح واجهة برمجة تطبيقات خاص بك لمزود سحابي منفصل إذا اخترت تفعيلها.' },
           { q: 'هل يعمل Parlor على Windows؟', a: 'لا. يتطلب Parlor macOS بمعالج Apple Silicon أو Linux بوحدة معالجة رسومية مدعومة. لا يوجد إصدار لنظام Windows.' },
           { q: 'هل يرسل Parlor بيانات صوتي أو كاميرتي إلى السحابة؟', a: 'افتراضيًا لا — بحسب README، تُعالَج بيانات الميكروفون وإطارات الكاميرا محليًا بواسطة نموذج يعمل على جهازك. والمسار السحابي الوحيد الذي يصفه هو ميزة البحث في الخلفية الاختيارية، وتظل متوقفة ما لم تضبط `REASONER_API_KEY`. لم تُجرِ PromptQuorum تدقيقًا لحركة الشبكة في Parlor.' },
@@ -2170,6 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما نموذج الذكاء الاصطناعي الذي يستخدمه Parlor؟', a: 'Gemma 4 من Google DeepMind، يعمل محلياً عبر llama.cpp — نسخة E4B افتراضياً، مع خيارات أصغر (E2B) وأكبر (12B) متاحة حسب عتادك.' },
           { q: 'من أنشأ Parlor؟', a: 'بنى المطوّر Fikri Karim مشروع Parlor كمعاينة بحثية فردية، بعد أن استضاف سابقاً بنفسه مشروعاً منفصلاً دائم الاتصال للذكاء الاصطناعي الصوتي يُدعى Bule AI.' },
           { q: 'كم ذاكرة وصول عشوائي يحتاجها Parlor؟', a: 'نحو 6 غيغابايت من ذاكرة وصول عشوائي حرة لتهيئة نموذج E4B الافتراضية؛ وتحتاج النسخة الأصغر E2B نحو 4 غيغابايت، ويحتاج خيار 12B الأكبر نحو 8 غيغابايت.' },
+          { q: 'ما مدى سرعة Parlor؟', a: 'بحسب اختبار الأداء الوارد في README نفسه على Apple M3 Pro مع النموذج الأصغر e2b، يصل أول صوت بعد نحو 0.7 ثانية من سؤال منطوق قصير، ونحو 1.3 إلى 1.4 ثانية بعد سؤال طويل، إضافة إلى نحو 200 ملّي ثانية لاكتشاف الصمت. نموذج E4B الافتراضي أبطأ بنحو 1.8 مرة لكنه يجيب بشكل أفضل. لم تُعِد PromptQuorum إنتاج هذه الأرقام.' },
           { q: 'هل يستطيع Parlor الرؤية عبر كاميرتي؟', a: 'نعم. يمكنك توجيه كاميرا ويب نحو شيء ما وسؤال Parlor عنه — تُبَث إطارات الكاميرا إلى النموذج المحلي نفسه إلى جانب كلامك.' },
           { q: 'هل Parlor منتج نهائي؟', a: 'لا. يصفه ملف README الخاص به صراحةً بأنه "معاينة بحثية" ويطلب من المستخدمين توقّع نقاط خشنة وأخطاء. له إصداران معلّمان حتى الآن.' },
         ],
@@ -2178,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor على GitHub', description: 'مستودع الكود المصدري الرسمي والمُصان بنشاط، مرخّص بموجب Apache 2.0، بأكثر من 2,000 نجمة.' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'fikrikarim/parlor على GitHub', description: 'مستودع الكود المصدري الرسمي، مرخّص بموجب Apache 2.0، بأكثر من 2,000 نجمة، وآخر commit فيه بتاريخ 2026-08-03.' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'إصدار Bule AI الأولي', description: 'مشروع المطوّر السابق والمنفصل للذكاء الاصطناعي الصوتي ذاتي الاستضافة، وارد كخلفية في ملف README الخاص بـ Parlor نفسه.' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'تقديم GPT-Live', description: 'إعلان OpenAI عن GPT-Live، الذي يذكره ملف README الخاص بـ Parlor كنقطة مقارنته وإلهامه.' },
         ],
@@ -2208,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Parlor 리뷰: 온디바이스 실시간 음성·비전 AI',
     seoTitle: 'Parlor 리뷰 2026: 온디바이스 음성 AI 어시스턴트',
     intro: 'Parlor([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor))는 마이크로 듣고 카메라로 보며 음성으로 응답하는 무료 오픈소스 온디바이스 실시간 멀티모달 AI 어시스턴트입니다 — 클라우드 음성 API 대신 Mac이나 Linux 컴퓨터에서 완전히 로컬로 실행되도록 만들어졌습니다. 1인 개발자가 만든 연구 프리뷰(research preview)이며 다듬어진 상용 제품은 아니지만, GitHub 스타 2,000개 이상을 보유하고 있습니다. 이 리뷰에서는 Parlor가 무엇을 하는지, 캐스케이드 파이프라인이 어떻게 작동하는지, 하드웨어 요구 사항은 무엇인지, 그리고 누구에게 적합한지 다룹니다.',
-    metaDescription: 'Parlor는 GitHub 스타 2,000개 이상을 보유한 무료 오픈소스 온디바이스 실시간 음성·비전 AI 어시스턴트입니다. 로컬 파이프라인이 어떻게 작동하는지, 누구에게 적합한지 설명합니다.',
+    metaDescription: 'Parlor는 Mac과 Linux에서 로컬로 실행되는 무료 오픈소스(Apache 2.0) 음성·비전 AI 어시스턴트입니다. Parlor의 작동 방식과 마지막 업데이트를 설명합니다.',
     readTime: '10분 읽기',
     targetKeywords: [
       'Parlor 리뷰',
@@ -2217,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Parlor vs Voxa',
       'fikrikarim parlor github',
     ],
-    leadAnswerBlock: '**Parlor는 음성으로 대화를 나누고 카메라가 보는 것에 반응하는 무료 오픈소스 온디바이스 실시간 AI 어시스턴트로, Apple Silicon Mac이나 지원되는 GPU를 갖춘 Linux 컴퓨터에서 완전히 로컬로 실행됩니다 — 클라우드 음성 API가 아닙니다.** 1인 개발자가 연구 프리뷰로 만들었으며, 로컬 비전-언어 모델(Gemma 4, llama.cpp 사용)을 로컬 턴 감지 및 텍스트 음성 변환과 결합하고, 선택적 클라우드 리서치 기능을 명시적으로 활성화하지 않는 한 완전히 온디바이스 상태를 유지합니다.',
+    leadAnswerBlock: '**Parlor는 사용자와 대화하고 카메라가 보는 것에 반응하는 무료 오픈소스(Apache 2.0) 온디바이스 AI 어시스턴트입니다.** Apple Silicon Mac이나 지원되는 GPU의 Linux에서 실행되며, 클라우드 음성 API가 아니라 llama.cpp를 통한 Gemma 4를 사용합니다.',
     quickAnswerTop: {
       ko: {
         question: 'Parlor란 무엇이고 비용은 얼마입니까?',
@@ -2365,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '터미널, Python, llama.cpp로 소스에서 설치하는 데 익숙하다 — 원클릭 설치 프로그램은 없다',
               '마이크와 카메라가 기본적으로 로컬에서 처리되기를 원하며, 클라우드 사용은 직접 활성화하는 옵트인 리서치 기능으로만 제한하고 싶다',
               '오디오 전용이 아니라 카메라 인식 음성 대화(웹캠이 보는 것에 대해 질문하기)에 관심이 있다',
-              '다듬어진 버전화된 상용 제품이 아니라 활발히 개발 중인 연구 프리뷰라도 괜찮다',
+              '다듬어진 버전화된 상용 제품이 아니라 연구 프리뷰라도 괜찮다',
             ],
           },
           {
@@ -2373,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Windows를 사용한다 — Parlor에는 Windows 빌드가 없다',
               '저장소를 클론하고 터미널에서 명령을 실행하는 대신 원클릭 설치 프로그램을 원한다',
-              '1인 개발자의 활발히 변화하는 연구 프리뷰가 아니라 안정적이고 장기 지원되는 제품이 필요하다',
+              '1인 개발자의 연구 프리뷰가 아니라 안정적이고 장기 지원되는 제품이 필요하다',
               '브라우저 기반 로컬 웹 앱이 아니라 더 가벼운 데스크톱 위젯을 원한다 — [Voxa](/ko/power-local-llm/voxa-review)가 그런 형태에 더 가깝다',
               '보장된 다중 사용자 또는 프로덕션급 안정성이 필요하다 — 이것은 개인용, 단일 사용자 로컬 도구다',
             ],
@@ -2399,7 +2415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '실수 1: 다듬어지고 버그 없는 앱을 기대하는 것',
-            content: 'Parlor 자체 README는 명시적으로 이를 "연구 프리뷰"라고 부르며 사용자에게 다듬어지지 않은 부분을 예상하라고 요청합니다. 완성된 릴리스가 아니라 활발히 개발 중인 실험으로 취급하십시오.',
+            content: 'Parlor 자체 README는 명시적으로 이를 "연구 프리뷰"라고 부르며 사용자에게 다듬어지지 않은 부분을 예상하라고 요청합니다. 완성된 릴리스가 아니라 실험으로 취급하십시오.',
           },
           {
             title: '실수 2: Windows에서 실행된다고 가정하는 것',
@@ -2437,6 +2453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: 'Parlor란 무엇입니까?', a: 'Parlor([github.com/fikrikarim/parlor](https://github.com/fikrikarim/parlor))는 1인 개발자가 만들어 Mac이나 Linux 컴퓨터에서 완전히 실행되도록 한, 온디바이스 실시간 음성·비전 AI 어시스턴트의 무료 오픈소스(Apache 2.0) 연구 프리뷰입니다.' },
+          { q: 'Parlor AI란 무엇이며, Parlor라는 이름의 다른 도구와 같은 것인가요?', a: '이 페이지는 개발자 Fikri Karim이 만든 무료 오픈소스(Apache 2.0) 온디바이스 음성·비전 어시스턴트, github.com/fikrikarim/parlor의 Parlor를 다룹니다. 이 이름은 관련 없는 프로젝트들도 쓰므로, Parlor라는 이름의 소프트웨어를 설치하기 전에 저장소 소유자를 확인하세요.' },
           { q: 'Parlor는 무료입니까?', a: '예, Parlor는 무료이며 오픈소스입니다. 구독이나 계정이 필요하지 않습니다. 선택적 백그라운드 리서치 기능을 활성화하려면 별도 클라우드 제공업체용 자체 API 키가 필요합니다.' },
           { q: 'Parlor는 Windows에서 작동합니까?', a: '아니요. Parlor는 Apple Silicon을 탑재한 macOS 또는 지원되는 GPU를 갖춘 Linux가 필요합니다. Windows 빌드는 없습니다.' },
           { q: 'Parlor는 제 음성이나 카메라 데이터를 클라우드로 전송합니까?', a: '기본적으로는 아닙니다 — README에 따르면 마이크 오디오와 카메라 프레임은 사용자 기기에서 실행되는 모델이 로컬로 처리합니다. 설명된 유일한 클라우드 경로는 선택 사항인 백그라운드 리서치 기능이며, `REASONER_API_KEY`를 설정하지 않으면 꺼져 있습니다. PromptQuorum은 Parlor의 네트워크 트래픽을 감사하지 않았습니다.' },
@@ -2444,6 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Parlor는 어떤 AI 모델을 사용합니까?', a: 'Google DeepMind의 Gemma 4를 llama.cpp를 통해 로컬로 실행합니다 — 기본값은 E4B 변형이며, 하드웨어에 따라 더 작은(E2B) 옵션과 더 큰(12B) 옵션도 사용할 수 있습니다.' },
           { q: 'Parlor는 누가 만들었습니까?', a: '개발자 Fikri Karim이 Parlor를 1인 연구 프리뷰로 만들었으며, 이전에는 Bule AI라는 별도의 상시 온라인 음성 AI 프로젝트를 자체 호스팅한 적이 있습니다.' },
           { q: 'Parlor는 RAM이 얼마나 필요합니까?', a: '기본 E4B 모델 구성에는 약 6GB의 여유 RAM이 필요합니다. 더 작은 E2B 변형은 약 4GB면 충분하고, 더 큰 12B 옵션은 약 8GB가 필요합니다.' },
+          { q: 'Parlor는 얼마나 빠른가요?', a: 'README 자체 벤치마크(Apple M3 Pro, 더 작은 e2b 모델)에 따르면 짧은 질문 후 첫 오디오가 약 0.7초, 긴 질문 후 약 1.3~1.4초에 나오며, 여기에 약 200ms의 무음 감지가 더해집니다. 기본 E4B 모델은 약 1.8배 느리지만 더 나은 답변을 합니다. PromptQuorum은 이 수치를 재현하지 않았습니다.' },
           { q: 'Parlor가 제 카메라를 통해 볼 수 있습니까?', a: '예. 웹캠을 어떤 대상에 비추고 Parlor에게 물어보면, 카메라 프레임이 음성과 함께 같은 로컬 모델로 스트리밍됩니다.' },
           { q: 'Parlor는 완성된 제품입니까?', a: '아니요. 자체 README에서 명시적으로 "연구 프리뷰"라고 표시하며 사용자에게 다듬어지지 않은 부분과 버그를 예상하라고 요청합니다. 지금까지 태그된 릴리스는 두 개입니다.' },
         ],
@@ -2452,7 +2470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         links: [
-          { url: 'https://github.com/fikrikarim/parlor', title: 'GitHub의 fikrikarim/parlor', description: 'Apache 2.0 라이선스를 따르며 스타 2,000개 이상을 보유한, 정식이며 활발히 유지 관리되는 소스 코드 저장소.' },
+          { url: 'https://github.com/fikrikarim/parlor', title: 'GitHub의 fikrikarim/parlor', description: 'Apache 2.0 라이선스를 따르며 스타 2,000개 이상을 보유한 정식 소스 코드 저장소로, 최신 커밋은 2026-08-03자입니다.' },
           { url: 'https://www.fikrikarim.com/bule-ai-initial-release/', title: 'Bule AI 최초 출시', description: '개발자의 이전, 별도의 자체 호스팅형 음성 AI 프로젝트로, Parlor 자체 README에서 배경으로 언급됨.' },
           { url: 'https://openai.com/index/introducing-gpt-live/', title: 'GPT-Live 소개', description: 'OpenAI의 GPT-Live 발표로, Parlor의 README에서 비교 대상이자 영감의 원천으로 언급됨.' },
         ],

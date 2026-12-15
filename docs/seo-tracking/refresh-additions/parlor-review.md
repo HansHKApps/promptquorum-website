@@ -45,3 +45,164 @@
 - 업스트림 마지막 업데이트: 2026년 8월 3일(메인 브랜치 최신 커밋, 최신 릴리스는 2026년 8월 2일의 v2.0.0) — 3개월 넘게 업데이트가 없어 이 페이지 상단에 유지보수 경고를 표시합니다
 - 규모: 이 리뷰 시점 기준 GitHub 스타 2,000개 이상, 포크 279개
 - Python 3.12+, [llama.cpp](https://github.com/ggml-org/llama.cpp)(빌드 b9503 이상, 12B 모델은 빌드 b9512 이상), Apple Silicon을 탑재한 macOS 또는 지원되는 GPU를 갖춘 Linux
+
+## 2026-12-15 (vs HEAD)
+- Parlor AI Review 2026: On-Device Voice and Vision
+- Parlor is a free, open-source on-device AI voice and vision assistant (Apache 2.0) for Mac and Linux. What Parlor AI is, how it works and its last update.
+- **Parlor is a free, open-source (Apache 2.0) on-device AI assistant that talks with you and reacts to what your camera sees.** It runs on a Mac with Apple Silicon or a Linux machine with a supported GPU, using Gemma 4 through llama.cpp, not a cloud voice API.
+- What is Parlor AI, and is it the same as other tools called Parlor?
+- This page covers Parlor from github.com/fikrikarim/parlor, the free, open-source (Apache 2.0) on-device voice-and-vision assistant by developer Fikri Karim. The name is shared by unrelated projects, so check the repository owner before installing anything called Parlor.
+- Per the README\'s own benchmark on an Apple M3 Pro with the smaller e2b model, first audio arrives about 0.7 seconds after a short spoken question and about 1.3 to 1.4 seconds after a long one, on top of roughly 200 ms of silence detection. The default E4B model is about 1.8 times slower but answers
+- The canonical source code repository, Apache 2.0 licensed, with over 2,000 stars; its latest commit is dated 2026-08-03.
+- Parlor ist ein kostenloser, quelloffener KI-Assistent für Sprache und Kamera, der lokal auf Mac und Linux läuft (Apache 2.0). So funktioniert Parlor.
+- **Parlor ist ein kostenloser, quelloffener (Apache 2.0) KI-Assistent auf dem Gerät, der mit Ihnen spricht und auf das reagiert, was Ihre Kamera sieht.** Er läuft auf einem Mac mit Apple Silicon oder einem Linux-Rechner mit unterstützter GPU und nutzt Gemma 4 über llama.cpp, keine Cloud-Sprach-API.
+- Was ist Parlor AI, und ist es dasselbe wie andere Tools namens Parlor?
+- Diese Seite behandelt Parlor von github.com/fikrikarim/parlor, den kostenlosen, quelloffenen (Apache 2.0) Sprach- und Vision-Assistenten auf dem Gerät des Entwicklers Fikri Karim. Der Name wird von nicht verwandten Projekten geteilt; prüfen Sie daher den Repository-Eigentümer, bevor Sie etwas namens
+- Laut dem eigenen Benchmark im README auf einem Apple M3 Pro mit dem kleineren Modell e2b kommt das erste Audio etwa 0,7 Sekunden nach einer kurzen gesprochenen Frage und etwa 1,3 bis 1,4 Sekunden nach einer langen, zusätzlich zu rund 200 ms Stilleerkennung. Das Standardmodell E4B ist etwa 1,8-mal la
+- Das kanonische Quellcode-Repository, Apache-2.0-lizenziert, mit über 2.000 Stars; der jüngste Commit stammt vom 2026-08-03.
+- Parlor est un assistant IA vocal et visuel local, gratuit et open source (Apache 2.0), pour Mac et Linux. Comment fonctionne Parlor, pas à pas.
+- **Parlor est un assistant IA gratuit et open source (Apache 2.0), exécuté sur l\'appareil, qui dialogue avec vous et réagit à ce que voit votre caméra.** Il tourne sur un Mac Apple Silicon ou une machine Linux avec un GPU compatible, avec Gemma 4 via llama.cpp, sans API vocale cloud.
+- Acceptez un aperçu de recherche plutôt qu\'un produit commercial abouti et versionné
+- Avez besoin d\'un produit stable et soutenu sur le long terme plutôt que d\'un aperçu de recherche, conçu par un développeur solo
+- Le propre README de Parlor le présente explicitement comme un « aperçu de recherche » et demande aux utilisateurs de s\'attendre à des imperfections. Considérez-le comme une expérience, pas comme une version finalisée.
+- Qu\'est-ce que Parlor AI, et est-ce la même chose que d\'autres outils nommés Parlor ?
+- Cette page traite de Parlor de github.com/fikrikarim/parlor, l\'assistant vocal et visuel local, gratuit et open source (Apache 2.0) du développeur Fikri Karim. Ce nom est partagé par des projets sans rapport ; vérifiez donc le propriétaire du dépôt avant d\'installer quoi que ce soit nommé Parlor.
+- Quelle est la rapidité de Parlor ?
+- D\'après le benchmark du README lui-même, sur un Apple M3 Pro avec le plus petit modèle e2b, le premier son arrive environ 0,7 seconde après une question orale courte et 1,3 à 1,4 seconde après une longue, en plus d\'environ 200 ms de détection de silence. Le modèle E4B par défaut est environ 1,8 fo
+- Le dépôt de code source canonique, sous licence Apache 2.0, avec plus de 2 000 étoiles ; son dernier commit date du 2026-08-03.
+- Parlorは、MacとLinuxで動作する無料のオープンソース（Apache 2.0）オンデバイス音声・ビジョンAIアシスタントです。Parlorの仕組みを解説します。
+- **Parlorは、あなたと会話し、カメラに映るものにも反応する無料・オープンソース（Apache 2.0）のオンデバイスAIアシスタントです。** Apple SiliconのMacまたは対応GPU搭載のLinuxで動作し、クラウド音声APIではなく、llama.cpp経由のGemma 4を使います。
+- Parlor AIとは何ですか。Parlorという名前の他のツールと同じですか？
+- このページが扱うのは、開発者Fikri Karimによる無料のオープンソース（Apache 2.0）のオンデバイス音声・ビジョンアシスタント、github.com/fikrikarim/parlorのParlorです。この名前は無関係なプロジェクトにも使われているため、Parlorという名前のものをインストールする前にリポジトリの所有者を確認してください。
+- READMEの独自ベンチマーク（Apple M3 Pro、小型のe2bモデル）によると、短い質問の後、最初の音声が出るまで約0.7秒、長い質問では約1.3〜1.4秒で、これとは別に約200ミリ秒の無音検出がかかります。既定のE4Bモデルは約1.8倍遅いものの、より良い回答を返します。PromptQuorumはこれらの数値を再現していません。
+- 正式なソースコードリポジトリ。Apache 2.0ライセンスで、スターは2,000を超え、最新コミットは2026-08-03付けです。
+- Parlor评测2026：设备端实时语音与视觉AI助手
+- Parlor是一款可在Mac和Linux上运行的免费开源（Apache 2.0）设备端语音与视觉AI助手。本文介绍Parlor的工作原理和适用人群。
+- **Parlor是一款免费开源（Apache 2.0）的设备端AI助手，能与你对话并对摄像头看到的内容做出反应。** 它运行在搭载Apple Silicon的Mac或配备受支持GPU的Linux设备上，通过llama.cpp运行Gemma 4，而非云端语音API。
+- Parlor AI是什么？它和其他名为Parlor的工具是同一个吗？
+- 本页介绍的是github.com/fikrikarim/parlor上的Parlor，即开发者Fikri Karim的免费开源（Apache 2.0）设备端语音与视觉助手。这个名称也被不相关的项目使用，因此在安装任何名为Parlor的软件之前，请先确认仓库所有者。
+- 根据README自带的基准测试（Apple M3 Pro，较小的e2b模型），短问题后约0.7秒出现第一段语音，长问题约1.3至1.4秒，另外还有约200毫秒的静音检测。默认的E4B模型约慢1.8倍，但回答更好。PromptQuorum并未复现这些数据。
+- 官方源代码仓库，采用Apache 2.0许可，星标超过2,000，最新提交日期为2026-08-03。
+- ¿Qué es Parlor? Reseña 2026 de la IA de voz local
+- Qué es Parlor: asistente de IA de voz y visión en tiempo real, gratuito y de código abierto (Apache 2.0), que funciona en tu Mac o Linux. Cómo funciona.
+- **Parlor es un asistente de IA gratuito, de código abierto (Apache 2.0) y local, que habla contigo y reacciona a lo que ve tu cámara.** Funciona en una Mac con Apple Silicon o en Linux con GPU compatible, con Gemma 4 mediante llama.cpp.
+- ¿Qué es Parlor AI y es lo mismo que otras herramientas llamadas Parlor?
+- Esta página trata de Parlor, de github.com/fikrikarim/parlor, el asistente de voz y visión en el dispositivo, gratuito y de código abierto (Apache 2.0), del desarrollador Fikri Karim. El nombre lo comparten proyectos no relacionados, así que comprueba quién es el propietario del repositorio antes de
+- ¿Qué tan rápido es Parlor?
+- Según el benchmark del propio README en un Apple M3 Pro con el modelo más pequeño e2b, el primer audio llega unos 0,7 segundos después de una pregunta hablada corta y unos 1,3 a 1,4 segundos después de una larga, además de unos 200 ms de detección de silencio. El modelo E4B por defecto es unas 1,8 v
+- El repositorio de código fuente canónico, con licencia Apache 2.0, con más de 2.000 estrellas; su último commit es del 2026-08-03.
+- Parlor é um assistente de IA de voz e visão no dispositivo, gratuito e de código aberto (Apache 2.0), para Mac e Linux. Veja como o Parlor funciona.
+- **O Parlor é um assistente de IA gratuito e de código aberto (Apache 2.0), executado no dispositivo, que conversa com você e reage ao que sua câmera vê.** Roda em um Mac com Apple Silicon ou em Linux com GPU compatível, com o Gemma 4 via llama.cpp.
+- O que é o Parlor AI, e é o mesmo que outras ferramentas chamadas Parlor?
+- Esta página trata do Parlor de github.com/fikrikarim/parlor, o assistente de voz e visão no dispositivo, gratuito e de código aberto (Apache 2.0), do desenvolvedor Fikri Karim. O nome é compartilhado por projetos não relacionados; por isso, confira o proprietário do repositório antes de instalar alg
+- Qual é a velocidade do Parlor?
+- Segundo o benchmark do próprio README em um Apple M3 Pro com o modelo menor e2b, o primeiro áudio chega cerca de 0,7 segundo após uma pergunta falada curta e cerca de 1,3 a 1,4 segundo após uma longa, além de cerca de 200 ms de detecção de silêncio. O modelo E4B padrão é cerca de 1,8 vez mais lento,
+- O repositório de código-fonte canônico, licenciado sob Apache 2.0, com mais de 2.000 estrelas; seu último commit é de 2026-08-03.
+- مراجعة Parlor 2026: مساعد صوت ذكي على الجهاز
+- Parlor مساعد صوت ورؤية بالذكاء الاصطناعي مجاني ومفتوح المصدر (Apache 2.0) يعمل على الجهاز في Mac وLinux. تعرّف على طريقة عمل Parlor.
+- **Parlor مساعد ذكاء اصطناعي مجاني ومفتوح المصدر (Apache 2.0) يعمل على الجهاز، يتحدث معك ويتفاعل مع ما تراه كاميرتك.** يعمل على Mac بمعالج Apple Silicon أو Linux بوحدة GPU مدعومة، مستخدمًا Gemma 4 عبر llama.cpp، وليس واجهة صوتية سحابية.
+- متقبلاً لمعاينة بحثية بدلاً من منتج تجاري مصقول ومُرقّم بإصدارات
+- يصف ملف README الخاص بـ Parlor نفسه صراحةً بأنه "معاينة بحثية" ويطلب من المستخدمين توقّع نقاط خشنة. تعامل معه كتجربة، وليس إصداراً نهائياً.
+- ما هو Parlor AI، وهل هو نفسه الأدوات الأخرى التي تحمل اسم Parlor؟
+- تتناول هذه الصفحة Parlor من github.com/fikrikarim/parlor، مساعد الصوت والرؤية المجاني ومفتوح المصدر (Apache 2.0) الذي يعمل على الجهاز للمطوّر Fikri Karim. يشترك في الاسم مشاريع لا علاقة لها به، لذا تحقق من مالك المستودع قبل تثبيت أي شيء باسم Parlor.
+- بحسب اختبار الأداء الوارد في README نفسه على Apple M3 Pro مع النموذج الأصغر e2b، يصل أول صوت بعد نحو 0.7 ثانية من سؤال منطوق قصير، ونحو 1.3 إلى 1.4 ثانية بعد سؤال طويل، إضافة إلى نحو 200 ملّي ثانية لاكتشاف الصمت. نموذج E4B الافتراضي أبطأ بنحو 1.8 مرة لكنه يجيب بشكل أفضل. لم تُعِد PromptQuorum إنتاج 
+- مستودع الكود المصدري الرسمي، مرخّص بموجب Apache 2.0، بأكثر من 2,000 نجمة، وآخر commit فيه بتاريخ 2026-08-03.
+- Parlor는 Mac과 Linux에서 로컬로 실행되는 무료 오픈소스(Apache 2.0) 음성·비전 AI 어시스턴트입니다. Parlor의 작동 방식과 마지막 업데이트를 설명합니다.
+- **Parlor는 사용자와 대화하고 카메라가 보는 것에 반응하는 무료 오픈소스(Apache 2.0) 온디바이스 AI 어시스턴트입니다.** Apple Silicon Mac이나 지원되는 GPU의 Linux에서 실행되며, 클라우드 음성 API가 아니라 llama.cpp를 통한 Gemma 4를 사용합니다.
+- 다듬어진 버전화된 상용 제품이 아니라 연구 프리뷰라도 괜찮다
+- 1인 개발자의 연구 프리뷰가 아니라 안정적이고 장기 지원되는 제품이 필요하다
+- Parlor 자체 README는 명시적으로 이를 "연구 프리뷰"라고 부르며 사용자에게 다듬어지지 않은 부분을 예상하라고 요청합니다. 완성된 릴리스가 아니라 실험으로 취급하십시오.
+- Parlor AI란 무엇이며, Parlor라는 이름의 다른 도구와 같은 것인가요?
+- 이 페이지는 개발자 Fikri Karim이 만든 무료 오픈소스(Apache 2.0) 온디바이스 음성·비전 어시스턴트, github.com/fikrikarim/parlor의 Parlor를 다룹니다. 이 이름은 관련 없는 프로젝트들도 쓰므로, Parlor라는 이름의 소프트웨어를 설치하기 전에 저장소 소유자를 확인하세요.
+- README 자체 벤치마크(Apple M3 Pro, 더 작은 e2b 모델)에 따르면 짧은 질문 후 첫 오디오가 약 0.7초, 긴 질문 후 약 1.3~1.4초에 나오며, 여기에 약 200ms의 무음 감지가 더해집니다. 기본 E4B 모델은 약 1.8배 느리지만 더 나은 답변을 합니다. PromptQuorum은 이 수치를 재현하지 않았습니다.
+- Apache 2.0 라이선스를 따르며 스타 2,000개 이상을 보유한 정식 소스 코드 저장소로, 최신 커밋은 2026-08-03자입니다.
+
+## 2026-12-15 (vs HEAD)
+- Parlor AI Review 2026: On-Device Voice and Vision
+- Parlor is a free, open-source on-device AI voice and vision assistant (Apache 2.0) for Mac and Linux. What Parlor AI is, how it works and its last update.
+- **Parlor is a free, open-source (Apache 2.0) on-device AI assistant that talks with you and reacts to what your camera sees.** It runs on a Mac with Apple Silicon or a Linux machine with a supported GPU, using Gemma 4 through llama.cpp, not a cloud voice API.
+- Are fine with a research preview rather than a polished, versioned commercial product
+- Need a stable, long-term-supported product rather than a research preview from a solo developer
+- **Parlor is not a good fit if you need Windows support, a one-click install, or a stable production tool rather than a research preview.**
+- Parlor\'s own README explicitly calls it a "research preview" and asks users to expect rough edges. Treat it as an experiment, not a finished release.
+- What is Parlor AI, and is it the same as other tools called Parlor?
+- This page covers Parlor from github.com/fikrikarim/parlor, the free, open-source (Apache 2.0) on-device voice-and-vision assistant by developer Fikri Karim. The name is shared by unrelated projects, so check the repository owner before installing anything called Parlor.
+- Per the README\'s own benchmark on an Apple M3 Pro with the smaller e2b model, first audio arrives about 0.7 seconds after a short spoken question and about 1.3 to 1.4 seconds after a long one, on top of roughly 200 ms of silence detection. The default E4B model is about 1.8 times slower but answers
+- The canonical source code repository, Apache 2.0 licensed, with over 2,000 stars; its latest commit is dated 2026-08-03.
+- Parlor ist ein kostenloser, quelloffener KI-Assistent für Sprache und Kamera, der lokal auf Mac und Linux läuft (Apache 2.0). So funktioniert Parlor.
+- **Parlor ist ein kostenloser, quelloffener (Apache 2.0) KI-Assistent auf dem Gerät, der mit Ihnen spricht und auf das reagiert, was Ihre Kamera sieht.** Er läuft auf einem Mac mit Apple Silicon oder einem Linux-Rechner mit unterstützter GPU und nutzt Gemma 4 über llama.cpp, keine Cloud-Sprach-API.
+- mit einer Research-Preview statt einem ausgereiften, versionierten kommerziellen Produkt zufrieden sind
+- ein stabiles, langfristig unterstütztes Produkt statt einer Research-Preview eines Einzelentwicklers benötigen
+- Parlors eigenes README bezeichnet es ausdrücklich als "Research Preview" und bittet Nutzer, raue Kanten zu erwarten. Behandeln Sie es als Experiment, nicht als fertiges Release.
+- Was ist Parlor AI, und ist es dasselbe wie andere Tools namens Parlor?
+- Diese Seite behandelt Parlor von github.com/fikrikarim/parlor, den kostenlosen, quelloffenen (Apache 2.0) Sprach- und Vision-Assistenten auf dem Gerät des Entwicklers Fikri Karim. Der Name wird von nicht verwandten Projekten geteilt; prüfen Sie daher den Repository-Eigentümer, bevor Sie etwas namens
+- Laut dem eigenen Benchmark im README auf einem Apple M3 Pro mit dem kleineren Modell e2b kommt das erste Audio etwa 0,7 Sekunden nach einer kurzen gesprochenen Frage und etwa 1,3 bis 1,4 Sekunden nach einer langen, zusätzlich zu rund 200 ms Stilleerkennung. Das Standardmodell E4B ist etwa 1,8-mal la
+- Das kanonische Quellcode-Repository, Apache-2.0-lizenziert, mit über 2.000 Stars; der jüngste Commit stammt vom 2026-08-03.
+- Parlor est un assistant IA vocal et visuel local, gratuit et open source (Apache 2.0), pour Mac et Linux. Comment fonctionne Parlor, pas à pas.
+- **Parlor est un assistant IA gratuit et open source (Apache 2.0), exécuté sur l\'appareil, qui dialogue avec vous et réagit à ce que voit votre caméra.** Il tourne sur un Mac Apple Silicon ou une machine Linux avec un GPU compatible, avec Gemma 4 via llama.cpp, sans API vocale cloud.
+- Acceptez un aperçu de recherche plutôt qu\'un produit commercial abouti et versionné
+- Avez besoin d\'un produit stable et soutenu sur le long terme plutôt que d\'un aperçu de recherche, conçu par un développeur solo
+- Le propre README de Parlor le présente explicitement comme un « aperçu de recherche » et demande aux utilisateurs de s\'attendre à des imperfections. Considérez-le comme une expérience, pas comme une version finalisée.
+- Qu\'est-ce que Parlor AI, et est-ce la même chose que d\'autres outils nommés Parlor ?
+- Cette page traite de Parlor de github.com/fikrikarim/parlor, l\'assistant vocal et visuel local, gratuit et open source (Apache 2.0) du développeur Fikri Karim. Ce nom est partagé par des projets sans rapport ; vérifiez donc le propriétaire du dépôt avant d\'installer quoi que ce soit nommé Parlor.
+- Quelle est la rapidité de Parlor ?
+- D\'après le benchmark du README lui-même, sur un Apple M3 Pro avec le plus petit modèle e2b, le premier son arrive environ 0,7 seconde après une question orale courte et 1,3 à 1,4 seconde après une longue, en plus d\'environ 200 ms de détection de silence. Le modèle E4B par défaut est environ 1,8 fo
+- Le dépôt de code source canonique, sous licence Apache 2.0, avec plus de 2 000 étoiles ; son dernier commit date du 2026-08-03.
+- Parlorは、MacとLinuxで動作する無料のオープンソース（Apache 2.0）オンデバイス音声・ビジョンAIアシスタントです。Parlorの仕組みを解説します。
+- **Parlorは、あなたと会話し、カメラに映るものにも反応する無料・オープンソース（Apache 2.0）のオンデバイスAIアシスタントです。** Apple SiliconのMacまたは対応GPU搭載のLinuxで動作し、クラウド音声APIではなく、llama.cpp経由のGemma 4を使います。
+- 洗練されたバージョン管理された商用製品ではなく、リサーチプレビューでも構わない
+- ソロ開発者によるリサーチプレビューではなく、安定した長期サポートの製品が必要
+- ParlorのREADMEは明確に「リサーチプレビュー」と述べ、粗さを想定するようユーザーに求めています。完成したリリースではなく、実験として扱ってください。
+- Parlor AIとは何ですか。Parlorという名前の他のツールと同じですか？
+- このページが扱うのは、開発者Fikri Karimによる無料のオープンソース（Apache 2.0）のオンデバイス音声・ビジョンアシスタント、github.com/fikrikarim/parlorのParlorです。この名前は無関係なプロジェクトにも使われているため、Parlorという名前のものをインストールする前にリポジトリの所有者を確認してください。
+- READMEの独自ベンチマーク（Apple M3 Pro、小型のe2bモデル）によると、短い質問の後、最初の音声が出るまで約0.7秒、長い質問では約1.3〜1.4秒で、これとは別に約200ミリ秒の無音検出がかかります。既定のE4Bモデルは約1.8倍遅いものの、より良い回答を返します。PromptQuorumはこれらの数値を再現していません。
+- 正式なソースコードリポジトリ。Apache 2.0ライセンスで、スターは2,000を超え、最新コミットは2026-08-03付けです。
+- Parlor评测2026：设备端实时语音与视觉AI助手
+- Parlor是一款可在Mac和Linux上运行的免费开源（Apache 2.0）设备端语音与视觉AI助手。本文介绍Parlor的工作原理和适用人群。
+- **Parlor是一款免费开源（Apache 2.0）的设备端AI助手，能与你对话并对摄像头看到的内容做出反应。** 它运行在搭载Apple Silicon的Mac或配备受支持GPU的Linux设备上，通过llama.cpp运行Gemma 4，而非云端语音API。
+- 能够接受一款研究预览版，而非成熟的、带版本号的商业产品
+- Parlor自身的README明确将它称为"研究预览版"，并要求用户预期会遇到不完善之处。应将它视为一个实验项目，而非成品发布版。
+- Parlor AI是什么？它和其他名为Parlor的工具是同一个吗？
+- 本页介绍的是github.com/fikrikarim/parlor上的Parlor，即开发者Fikri Karim的免费开源（Apache 2.0）设备端语音与视觉助手。这个名称也被不相关的项目使用，因此在安装任何名为Parlor的软件之前，请先确认仓库所有者。
+- 根据README自带的基准测试（Apple M3 Pro，较小的e2b模型），短问题后约0.7秒出现第一段语音，长问题约1.3至1.4秒，另外还有约200毫秒的静音检测。默认的E4B模型约慢1.8倍，但回答更好。PromptQuorum并未复现这些数据。
+- 官方源代码仓库，采用Apache 2.0许可，星标超过2,000，最新提交日期为2026-08-03。
+- ¿Qué es Parlor? Reseña 2026 de la IA de voz local
+- Qué es Parlor: asistente de IA de voz y visión en tiempo real, gratuito y de código abierto (Apache 2.0), que funciona en tu Mac o Linux. Cómo funciona.
+- **Parlor es un asistente de IA gratuito, de código abierto (Apache 2.0) y local, que habla contigo y reacciona a lo que ve tu cámara.** Funciona en una Mac con Apple Silicon o en Linux con GPU compatible, con Gemma 4 mediante llama.cpp.
+- estás de acuerdo con una vista previa de investigación, en lugar de un producto comercial pulido y versionado
+- **Parlor no es una buena opción si necesitas compatibilidad con Windows, una instalación de un solo clic o una herramienta de producción estable en lugar de una vista previa de investigación.**
+- El propio README de Parlor lo llama explícitamente una "vista previa de investigación" y pide a los usuarios que esperen imperfecciones. Trátalo como un experimento, no como una versión terminada.
+- ¿Qué es Parlor AI y es lo mismo que otras herramientas llamadas Parlor?
+- Esta página trata de Parlor, de github.com/fikrikarim/parlor, el asistente de voz y visión en el dispositivo, gratuito y de código abierto (Apache 2.0), del desarrollador Fikri Karim. El nombre lo comparten proyectos no relacionados, así que comprueba quién es el propietario del repositorio antes de
+- ¿Qué tan rápido es Parlor?
+- Según el benchmark del propio README en un Apple M3 Pro con el modelo más pequeño e2b, el primer audio llega unos 0,7 segundos después de una pregunta hablada corta y unos 1,3 a 1,4 segundos después de una larga, además de unos 200 ms de detección de silencio. El modelo E4B por defecto es unas 1,8 v
+- El repositorio de código fuente canónico, con licencia Apache 2.0, con más de 2.000 estrellas; su último commit es del 2026-08-03.
+- Parlor é um assistente de IA de voz e visão no dispositivo, gratuito e de código aberto (Apache 2.0), para Mac e Linux. Veja como o Parlor funciona.
+- **O Parlor é um assistente de IA gratuito e de código aberto (Apache 2.0), executado no dispositivo, que conversa com você e reage ao que sua câmera vê.** Roda em um Mac com Apple Silicon ou em Linux com GPU compatível, com o Gemma 4 via llama.cpp.
+- Está tranquilo com uma prévia de pesquisa, em vez de um produto comercial finalizado e versionado
+- Precisa de um produto estável e com suporte de longo prazo, em vez de uma prévia de pesquisa de um desenvolvedor solo
+- **O Parlor não é uma boa opção se você precisa de suporte ao Windows, instalação de um clique ou uma ferramenta de produção estável, em vez de uma prévia de pesquisa.**
+- O próprio README do Parlor o chama explicitamente de "prévia de pesquisa" e pede que os usuários esperem arestas. Trate-o como um experimento, não como um lançamento finalizado.
+- O que é o Parlor AI, e é o mesmo que outras ferramentas chamadas Parlor?
+- Esta página trata do Parlor de github.com/fikrikarim/parlor, o assistente de voz e visão no dispositivo, gratuito e de código aberto (Apache 2.0), do desenvolvedor Fikri Karim. O nome é compartilhado por projetos não relacionados; por isso, confira o proprietário do repositório antes de instalar alg
+- Qual é a velocidade do Parlor?
+- Segundo o benchmark do próprio README em um Apple M3 Pro com o modelo menor e2b, o primeiro áudio chega cerca de 0,7 segundo após uma pergunta falada curta e cerca de 1,3 a 1,4 segundo após uma longa, além de cerca de 200 ms de detecção de silêncio. O modelo E4B padrão é cerca de 1,8 vez mais lento,
+- O repositório de código-fonte canônico, licenciado sob Apache 2.0, com mais de 2.000 estrelas; seu último commit é de 2026-08-03.
+- مراجعة Parlor 2026: مساعد صوت ذكي على الجهاز
+- Parlor مساعد صوت ورؤية بالذكاء الاصطناعي مجاني ومفتوح المصدر (Apache 2.0) يعمل على الجهاز في Mac وLinux. تعرّف على طريقة عمل Parlor.
+- **Parlor مساعد ذكاء اصطناعي مجاني ومفتوح المصدر (Apache 2.0) يعمل على الجهاز، يتحدث معك ويتفاعل مع ما تراه كاميرتك.** يعمل على Mac بمعالج Apple Silicon أو Linux بوحدة GPU مدعومة، مستخدمًا Gemma 4 عبر llama.cpp، وليس واجهة صوتية سحابية.
+- متقبلاً لمعاينة بحثية بدلاً من منتج تجاري مصقول ومُرقّم بإصدارات
+- يصف ملف README الخاص بـ Parlor نفسه صراحةً بأنه "معاينة بحثية" ويطلب من المستخدمين توقّع نقاط خشنة. تعامل معه كتجربة، وليس إصداراً نهائياً.
+- ما هو Parlor AI، وهل هو نفسه الأدوات الأخرى التي تحمل اسم Parlor؟
+- تتناول هذه الصفحة Parlor من github.com/fikrikarim/parlor، مساعد الصوت والرؤية المجاني ومفتوح المصدر (Apache 2.0) الذي يعمل على الجهاز للمطوّر Fikri Karim. يشترك في الاسم مشاريع لا علاقة لها به، لذا تحقق من مالك المستودع قبل تثبيت أي شيء باسم Parlor.
+- بحسب اختبار الأداء الوارد في README نفسه على Apple M3 Pro مع النموذج الأصغر e2b، يصل أول صوت بعد نحو 0.7 ثانية من سؤال منطوق قصير، ونحو 1.3 إلى 1.4 ثانية بعد سؤال طويل، إضافة إلى نحو 200 ملّي ثانية لاكتشاف الصمت. نموذج E4B الافتراضي أبطأ بنحو 1.8 مرة لكنه يجيب بشكل أفضل. لم تُعِد PromptQuorum إنتاج 
+- مستودع الكود المصدري الرسمي، مرخّص بموجب Apache 2.0، بأكثر من 2,000 نجمة، وآخر commit فيه بتاريخ 2026-08-03.
+- Parlor는 Mac과 Linux에서 로컬로 실행되는 무료 오픈소스(Apache 2.0) 음성·비전 AI 어시스턴트입니다. Parlor의 작동 방식과 마지막 업데이트를 설명합니다.
+- **Parlor는 사용자와 대화하고 카메라가 보는 것에 반응하는 무료 오픈소스(Apache 2.0) 온디바이스 AI 어시스턴트입니다.** Apple Silicon Mac이나 지원되는 GPU의 Linux에서 실행되며, 클라우드 음성 API가 아니라 llama.cpp를 통한 Gemma 4를 사용합니다.
+- 다듬어진 버전화된 상용 제품이 아니라 연구 프리뷰라도 괜찮다
+- 1인 개발자의 연구 프리뷰가 아니라 안정적이고 장기 지원되는 제품이 필요하다
+- Parlor 자체 README는 명시적으로 이를 "연구 프리뷰"라고 부르며 사용자에게 다듬어지지 않은 부분을 예상하라고 요청합니다. 완성된 릴리스가 아니라 실험으로 취급하십시오.
+- Parlor AI란 무엇이며, Parlor라는 이름의 다른 도구와 같은 것인가요?
+- 이 페이지는 개발자 Fikri Karim이 만든 무료 오픈소스(Apache 2.0) 온디바이스 음성·비전 어시스턴트, github.com/fikrikarim/parlor의 Parlor를 다룹니다. 이 이름은 관련 없는 프로젝트들도 쓰므로, Parlor라는 이름의 소프트웨어를 설치하기 전에 저장소 소유자를 확인하세요.
+- README 자체 벤치마크(Apple M3 Pro, 더 작은 e2b 모델)에 따르면 짧은 질문 후 첫 오디오가 약 0.7초, 긴 질문 후 약 1.3~1.4초에 나오며, 여기에 약 200ms의 무음 감지가 더해집니다. 기본 E4B 모델은 약 1.8배 느리지만 더 나은 답변을 합니다. PromptQuorum은 이 수치를 재현하지 않았습니다.
+- Apache 2.0 라이선스를 따르며 스타 2,000개 이상을 보유한 정식 소스 코드 저장소로, 최신 커밋은 2026-08-03자입니다.
