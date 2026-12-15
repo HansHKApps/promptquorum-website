@@ -1,0 +1,654 @@
+
+## 2026-12-15 (vs origin/main)
+- Cursor (Now Grok Build) "Local Mode": Does It Really Run Local Models?
+- Does Cursor Run Local Models? Review 2026, Now Grok Build
+- Cursor is a commercial, VS Code-based AI-first code editor made by Anysphere Inc.; since November 30, 2026 SpaceX markets it as Grok Build. This review focuses on the question developers often search for — does Cursor support fully local, self-hosted models the way Ollama-first tools do — and covers
+- Cursor, now Grok Build, has no official local-model mode: the workaround needs a public HTTPS URL and Tab stays cloud. What Privacy Mode really does.
+- **Cursor has no official, supported "local mode" — its documentation lists only cloud providers (OpenAI, Anthropic, Google, Azure OpenAI, AWS Bedrock) for custom API keys, and Tab autocomplete always runs on the vendor\'s own cloud backend regardless of any configuration.** A community workaround ca
+- Does Cursor actually support local models, and what is it called now?
+- No — Cursor has no first-party local-model feature. Its official custom-API-key support only lists cloud providers, and Tab autocomplete always uses the vendor\'s own cloud backend. A community workaround exists for Chat via a custom API base URL, but it is unsupported, and a forum reply says it nee
+- A community workaround (the "Override OpenAI Base URL" setting) can work for Chat, but is unsupported, and a forum reply says localhost addresses fail because requests go through Cursor\'s servers
+- Cursor became Grok Build on November 30, 2026, per SpaceX\'s announcement; its maker Anysphere Inc. was acquired by SpaceX in an all-stock deal reported at $60 billion that closed August 14, 2026
+- Cursor, made by Anysphere Inc. and renamed Grok Build on November 30, 2026, has no official local-model feature — only cloud providers are officially supported for custom API keys, Tab autocomplete always stays on the vendor\'s cloud backend, and "Privacy Mode" stops training but not transmission to
+- If you searched for "Cursor local mode" hoping to run Cursor entirely offline with your own local AI model like Ollama, the honest answer is: officially, you can\'t. The product is built around cloud AI models, and only some features can be pointed at your own endpoint through an unsupported workaro
+- A community workaround can point Chat at your own endpoint via a custom API base URL, but it is unsupported and unofficial, a forum reply says it needs a public HTTPS address, and it does not cover Tab autocomplete
+- SpaceX renamed Cursor to Grok Build on November 30, 2026; its announcement describes the core app experience, including the IDE and third-party models, as unchanged
+- Ownership as of this review: acquired by SpaceX in August 2026 and renamed Grok Build on November 30, 2026 (see the sections below)
+- Last upstream update: December 7, 2026 ("Multiplayer Agents Everywhere you Work"), per [cursor.com/changelog](https://cursor.com/changelog)
+- **SpaceX announced on November 30, 2026 that Cursor becomes Grok Build: "Cursor becomes the Grok Build desktop app" and the existing Grok Build terminal interface becomes a companion product running Cursor\'s agent harness.** The announcement states: "The core app experience is unchanged" — covering
+- Name: the Cursor name is retired as a product name and the Cursor logo is kept, per the [announcement on grok.com](https://grok.com/news/cursor-is-now-grok-build)
+- Platforms: the [Grok Build product page](https://grok.com/product/build) lists macOS, Linux and Windows, as a desktop app and a command-line tool
+- Models: the product page lists Grok, OpenAI, Anthropic, Google and open-weight models; none of the pages read for this review mention running local models
+- Integrations: teams tagging @Cursor in Slack, GitHub, Linear or Jira are asked to switch to @Build starting December 7, 2026; existing CLI and API automations keep working
+- Documentation and pricing: the former cursor.com help, docs and pricing pages now redirect to grok.com and docs.grok.com
+- This review keeps the name Cursor in its title because it is still the name most people search for and the name used by the sources dated before November 30, 2026; every fact in it refers to the same product.
+- **No — Cursor has no first-party, officially supported local-model feature.** The current documentation states "Custom API keys only work with chat models" and lists only cloud providers: OpenAI, Anthropic, Google, Azure OpenAI, and AWS Bedrock.
+- Official position: the help documentation does not name Ollama, LM Studio, or any local or self-hosted endpoint as a supported custom-API-key provider
+- Tab autocomplete: per the documentation, "Tab completion continues using Grok Build\'s built-in models" no matter what custom API key or endpoint is configured — it never runs locally
+- Community workaround: guides and forum posts describe overriding the "Override OpenAI Base URL" setting with an OpenAI-compatible server and any non-empty placeholder API key. A forum reply states: "All BYOK requests go through Cursor’s servers to build prompts, so `localhost` or local network addre
+- Agent mode and the override: a third-party gateway guide says Agent and Edit also rely on Cursor\'s own models and can fail against a self-hosted model, and a forum guide adds that the override is global, so Cursor-managed models may also route to the custom endpoint until it is switched off
+- **Privacy Mode stops your code from being used for AI model training — it does not stop your code from being sent to the vendor\'s servers for processing.** Per the current privacy documentation: "Privacy Mode ensures your code is never used for training by Grok Build or other AI model providers."
+- Default state: individual users switch it on themselves in Settings under General; for teams it is enabled by default for all team members, and admins can enforce it
+- Zero-data-retention (ZDR) agreements back the no-retention side for many models — but the documentation states "ZDR doesn\'t apply when you use your own API keys", in which case your data follows that provider\'s own privacy policy, and some models fall outside ZDR agreements
+- If a project does not exclude secrets, for example with a `.cursorignore` file, those files can still be sent to Cursor\'s servers as part of normal operation — Privacy Mode governs training, not what gets transmitted in the first place.
+- August 14, 2026: the acquisition closed, an all-stock deal reportedly worth $60 billion; SEC EDGAR lists a Form 8-K from Space Exploration Technologies Corp. filed that day under Item 2.01 (completion of an acquisition)
+- November 30, 2026: SpaceX announced that Cursor becomes Grok Build (see the section above)
+- A standalone, VS Code-based desktop editor for macOS, Windows and Linux; since the rename also a terminal interface, web and mobile remote control, per [grok.com/product/build](https://grok.com/product/build) and the announcement.
+- Free ($0), with limited usage and no third-party models, per [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) and [grok.com/pricing](https://grok.com/pricing).
+- Plus $8/month (Grok Build\'s own models), Premium $30 (4x Plus usage, adds Cloud Agents, Automations and third-party models at API list price), Super $100 (15x) and Ultra $200 (50x), per [grok.com/pricing](https://grok.com/pricing) and [docs.grok.com](https://docs.grok.com/build/agents-window/models
+- Premium, Super or Ultra seats cost the same as the matching individual plan ($30, $100 or $200 per seat/month) with the same usage; Plus is not available for teams, per [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing).
+- Pooled usage across Grok and Grok Build, per [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing); no price is listed there.
+- Anysphere Inc. was acquired by SpaceX, closing August 14, 2026, confirmed via SEC filing; the product was renamed Grok Build on November 30, 2026.
+- December 7, 2026 ("Multiplayer Agents Everywhere you Work"), per [cursor.com/changelog](https://cursor.com/changelog).
+- Plans and prices moved to grok.com with the rename; prices exclude tax — confirm them on [grok.com/pricing](https://grok.com/pricing) before subscribing.
+- **Cursor (now Grok Build) is free to download; paid plans apply once you exceed the free tier\'s limits.**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- Mistake 4: Not knowing Cursor changed hands and name in 2026
+- Anysphere Inc. was acquired by SpaceX in a deal that closed August 14, 2026, and the product was renamed Grok Build on November 30, 2026. Older articles describing an independent company called Cursor predate this and should be read with that context.
+- Not officially. The documentation only lists cloud providers for custom API keys. A community workaround can point Chat at your own OpenAI-compatible endpoint, but it is unsupported, a forum reply says the endpoint must be reachable over public HTTPS (not localhost), and Tab autocomplete never runs 
+- Cursor\'s maker, Anysphere Inc., was acquired by SpaceX in an all-stock deal reportedly worth $60 billion, closing August 14, 2026, confirmed via an SEC Form 8-K filing. SpaceX renamed the product Grok Build on November 30, 2026.
+- Is Cursor now called Grok Build?
+- Yes. SpaceX announced on November 30, 2026 that Cursor becomes Grok Build: the Cursor desktop app is now the Grok Build desktop app, the Cursor logo is kept, and cursor.com pages now redirect to grok.com. The announcement describes the core app experience, including third-party models, as unchanged.
+- Why does localhost not work as a Cursor base URL?
+- A forum reply states that all bring-your-own-key requests go through Cursor\'s servers to build prompts, so localhost and local-network addresses cannot be reached. The workaround is to expose your local server at a public HTTPS address; because requests still pass through Cursor\'s servers, a tunne
+- A free tier exists with limited usage. Paid plans are Plus ($8/month), Premium ($30), Super ($100) and Ultra ($200), per [grok.com/pricing](https://grok.com/pricing); third-party models are billed separately on top. Pro and Pro+ are legacy plans for existing customers. Teams seats for Premium, Super
+- Yes, officially, per [docs.grok.com](https://docs.grok.com/build/agents-window/mcp) — the agent can call MCP tools, configured through a project-level `.cursor/mcp.json` file or a global `~/.cursor/mcp.json`.
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- Grok Build Changelog (formerly Cursor Changelog)
+- The vendor\'s release notes; the newest entry, "Multiplayer Agents Everywhere you Work", is dated December 7, 2026.
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build: Cursor is now Grok Build
+- SpaceX\'s announcement of November 30, 2026 describing the rename and what stays unchanged.
+- https://grok.com/product/build
+- The vendor\'s product page listing platforms (macOS, Linux, Windows) and supported model families.
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Cursor Forum: Connecting local AI server to Cursor does not work
+- A user reply in this forum thread (February 25, 2026) states that bring-your-own-key requests go through Cursor\'s servers, so localhost and local-network addresses do not work.
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- ngrok Docs: Use Cursor with the ngrok AI Gateway
+- A third-party gateway vendor\'s guide stating that Tab never reaches a custom endpoint and that Agent and Edit also rely on Cursor\'s own models.
+- Cursor (jetzt Grok Build) „Local Mode“: Läuft es wirklich mit lokalen Modellen?
+- Kann Cursor lokale Modelle? Review 2026, jetzt Grok Build
+- Cursor ist ein kommerzieller, auf VS Code basierender, KI-first Code-Editor von Anysphere Inc.; seit dem 30. November 2026 vermarktet SpaceX ihn als Grok Build. Diese Review konzentriert sich auf die Frage, die Entwickler häufig suchen — unterstützt Cursor vollständig lokale, selbst gehostete Modell
+- Cursor (jetzt Grok Build) hat keinen offiziellen Local Mode: Workaround braucht öffentliche HTTPS-URL, Tab bleibt Cloud. Was Privacy Mode wirklich leistet.
+- **Cursor hat keinen offiziellen, unterstützten „Local Mode“ — die Dokumentation nennt für benutzerdefinierte API-Schlüssel nur Cloud-Anbieter (OpenAI, Anthropic, Google, Azure OpenAI, AWS Bedrock), und Tab-Autocomplete läuft unabhängig von jeder Konfiguration immer auf dem Cloud-Backend des Anbieter
+- Unterstützt Cursor tatsächlich lokale Modelle, und wie heißt es jetzt?
+- Nein — Cursor hat keine eigene Funktion für lokale Modelle. Die offizielle Unterstützung für benutzerdefinierte API-Schlüssel listet nur Cloud-Anbieter, und Tab-Autocomplete nutzt immer das Cloud-Backend des Anbieters. Für den Chat gibt es einen Community-Workaround über eine benutzerdefinierte API-
+- Ein Community-Workaround (die Einstellung „Override OpenAI Base URL“) kann für den Chat funktionieren, wird aber nicht unterstützt; laut einer Forenantwort scheitern localhost-Adressen, weil Anfragen über die Server von Cursor laufen
+- Cursor wurde laut Ankündigung von SpaceX am 30. November 2026 zu Grok Build; der Hersteller Anysphere Inc. wurde von SpaceX in einem Aktiendeal übernommen, der auf 60 Milliarden US-Dollar beziffert wird und am 14. August 2026 abgeschlossen wurde
+- Cursor heißt jetzt Grok Build
+- Cursor von Anysphere Inc., am 30. November 2026 in Grok Build umbenannt, hat keine offizielle Funktion für lokale Modelle — für benutzerdefinierte API-Schlüssel werden offiziell nur Cloud-Anbieter unterstützt, Tab-Autocomplete bleibt immer im Cloud-Backend des Anbieters, und „Privacy Mode“ verhinder
+- Wenn Sie nach „Cursor Local Mode“ gesucht haben, in der Hoffnung, Cursor mit einem eigenen lokalen KI-Modell wie Ollama komplett offline zu betreiben, lautet die ehrliche Antwort: offiziell geht das nicht. Das Produkt ist auf Cloud-KI-Modelle ausgelegt, und nur einige Funktionen lassen sich über ein
+- Ein Community-Workaround kann den Chat über eine benutzerdefinierte API-Basis-URL auf einen eigenen Endpunkt richten, wird aber nicht unterstützt, braucht laut einer Forenantwort eine öffentliche HTTPS-Adresse und deckt Tab-Autocomplete nicht ab
+- SpaceX hat Cursor am 30. November 2026 in Grok Build umbenannt; die Ankündigung beschreibt das Kernerlebnis der App, einschließlich IDE und Drittanbieter-Modellen, als unverändert
+- Eigentümerschaft zum Zeitpunkt dieser Review: im August 2026 von SpaceX übernommen und am 30. November 2026 in Grok Build umbenannt (siehe die Abschnitte unten)
+- Letztes Upstream-Update: 7. Dezember 2026 („Multiplayer Agents Everywhere you Work“), laut [cursor.com/changelog](https://cursor.com/changelog)
+- Cursor heißt jetzt Grok Build
+- **SpaceX kündigte am 30. November 2026 an, dass Cursor zu Grok Build wird: „Cursor becomes the Grok Build desktop app“ und die bestehende Grok-Build-Terminaloberfläche wird zum Begleitprodukt, das den Agent-Harness von Cursor ausführt.** Die Ankündigung hält fest: „The core app experience is unchang
+- Name: Der Name Cursor wird als Produktname aufgegeben, das Cursor-Logo bleibt, laut der [Ankündigung auf grok.com](https://grok.com/news/cursor-is-now-grok-build)
+- Plattformen: Die [Grok-Build-Produktseite](https://grok.com/product/build) nennt macOS, Linux und Windows, als Desktop-App und als Kommandozeilen-Tool
+- Modelle: Die Produktseite nennt Grok-, OpenAI-, Anthropic-, Google- und Open-Weight-Modelle; keine der für diese Review gelesenen Seiten erwähnt den Betrieb lokaler Modelle
+- Integrationen: Teams, die @Cursor in Slack, GitHub, Linear oder Jira nutzen, sollen ab dem 7. Dezember 2026 auf @Build wechseln; bestehende CLI- und API-Automatisierungen funktionieren weiter
+- Dokumentation und Preise: Die früheren Hilfe-, Dokumentations- und Preisseiten auf cursor.com leiten jetzt auf grok.com und docs.grok.com weiter
+- Diese Review behält den Namen Cursor im Titel, weil er weiterhin der meistgesuchte Name ist und in den Quellen vor dem 30. November 2026 verwendet wird; jede Angabe darin bezieht sich auf dasselbe Produkt.
+- **Nein — Cursor hat keine eigene, offiziell unterstützte Funktion für lokale Modelle.** Die aktuelle Dokumentation nennt „Custom API keys only work with chat models“ und führt nur Cloud-Anbieter auf: OpenAI, Anthropic, Google, Azure OpenAI und AWS Bedrock.
+- Offizielle Position: Die Hilfedokumentation nennt weder Ollama noch LM Studio noch einen anderen lokalen oder selbst gehosteten Endpunkt als unterstützten Anbieter für benutzerdefinierte API-Schlüssel
+- Tab-Autocomplete: Laut Dokumentation gilt „Tab completion continues using Grok Build\'s built-in models“, egal welcher benutzerdefinierte API-Schlüssel oder Endpunkt konfiguriert ist — es läuft nie lokal
+- Community-Workaround: Anleitungen und Forenbeiträge beschreiben, die Einstellung „Override OpenAI Base URL“ mit einem OpenAI-kompatiblen Server und einem beliebigen nicht leeren Platzhalter-Schlüssel zu überschreiben. Eine Forenantwort besagt: „All BYOK requests go through Cursor’s servers to build 
+- Agent-Modus und Override: Eine Anleitung eines Gateway-Anbieters sagt, dass Agent und Edit ebenfalls auf Cursors eigene Modelle angewiesen sind und gegen ein selbst gehostetes Modell scheitern können; eine Forenanleitung ergänzt, dass der Override global gilt, sodass auch von Cursor verwaltete Model
+- **Privacy Mode verhindert, dass Ihr Code für das Training von KI-Modellen verwendet wird — er verhindert nicht, dass Ihr Code zur Verarbeitung an die Server des Anbieters gesendet wird.** Laut der aktuellen Datenschutzdokumentation: „Privacy Mode ensures your code is never used for training by Grok 
+- Standardzustand: Einzelne Nutzer schalten ihn selbst in den Einstellungen unter „General“ ein; für Teams ist er standardmäßig für alle Mitglieder aktiviert, und Admins können ihn erzwingen
+- Zero-Data-Retention-(ZDR-)Vereinbarungen stützen bei vielen Modellen die Zusage ohne Speicherung — doch die Dokumentation sagt „ZDR doesn\'t apply when you use your own API keys“; dann gilt die Datenschutzrichtlinie des jeweiligen Anbieters, und einige Modelle fallen nicht unter ZDR-Vereinbarungen
+- Wenn ein Projekt Geheimnisse nicht ausschließt, etwa über eine `.cursorignore`-Datei, können diese Dateien im Rahmen des normalen Betriebs trotzdem an Cursors Server gesendet werden — Privacy Mode regelt das Training, nicht was überhaupt übertragen wird.
+- 14. August 2026: Die Übernahme wurde abgeschlossen, ein Aktiendeal, der Berichten zufolge 60 Milliarden US-Dollar wert ist; SEC EDGAR listet für diesen Tag ein Form 8-K von Space Exploration Technologies Corp. unter Item 2.01 (Abschluss einer Übernahme)
+- 30. November 2026: SpaceX kündigte an, dass Cursor zu Grok Build wird (siehe Abschnitt oben)
+- Ein eigenständiger, auf VS Code basierender Desktop-Editor für macOS, Windows und Linux; seit der Umbenennung auch Terminal-Oberfläche, Web und mobile Fernsteuerung, laut [grok.com/product/build](https://grok.com/product/build) und der Ankündigung.
+- Kostenlos (0 $), mit begrenzter Nutzung und ohne Drittanbieter-Modelle, laut [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) und [grok.com/pricing](https://grok.com/pricing).
+- Plus 8 $/Monat (eigene Modelle von Grok Build), Premium 30 $ (4-faches Plus-Kontingent, zusätzlich Cloud Agents, Automations und Drittanbieter-Modelle zum API-Listenpreis), Super 100 $ (15-fach) und Ultra 200 $ (50-fach), laut [grok.com/pricing](https://grok.com/pricing) und [docs.grok.com](https://
+- Premium-, Super- oder Ultra-Seats kosten so viel wie der jeweilige Einzelplan (30 $, 100 $ oder 200 $ pro Seat/Monat) bei gleichem Kontingent; Plus ist für Teams nicht verfügbar, laut [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing).
+- Gemeinsames Kontingent für Grok und Grok Build, laut [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing); dort ist kein Preis aufgeführt.
+- Anysphere Inc. wurde von SpaceX übernommen, Abschluss am 14. August 2026, bestätigt durch eine SEC-Meldung; das Produkt wurde am 30. November 2026 in Grok Build umbenannt.
+- 7. Dezember 2026 („Multiplayer Agents Everywhere you Work“), laut [cursor.com/changelog](https://cursor.com/changelog).
+- Pläne und Preise sind mit der Umbenennung zu grok.com umgezogen; die Preise verstehen sich ohne Steuern — bitte vor dem Abschluss auf [grok.com/pricing](https://grok.com/pricing) prüfen.
+- **Cursor (jetzt Grok Build) ist kostenlos herunterladbar; bezahlte Pläne greifen, sobald Sie die Grenzen des kostenlosen Tarifs überschreiten.**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- Fehler 4: Nicht wissen, dass Cursor 2026 Besitzer und Namen gewechselt hat
+- Anysphere Inc. wurde von SpaceX in einem Deal übernommen, der am 14. August 2026 abgeschlossen wurde, und das Produkt wurde am 30. November 2026 in Grok Build umbenannt. Ältere Artikel, die ein unabhängiges Unternehmen namens Cursor beschreiben, stammen aus der Zeit davor und sollten mit diesem Kont
+- Nicht offiziell. Die Dokumentation nennt für benutzerdefinierte API-Schlüssel nur Cloud-Anbieter. Ein Community-Workaround kann den Chat auf einen eigenen OpenAI-kompatiblen Endpunkt richten, wird aber nicht unterstützt; laut einer Forenantwort muss der Endpunkt über öffentliches HTTPS erreichbar se
+- Cursors Hersteller Anysphere Inc. wurde von SpaceX in einem Aktiendeal übernommen, der Berichten zufolge 60 Milliarden US-Dollar wert ist; Abschluss am 14. August 2026, bestätigt durch eine SEC-Meldung (Form 8-K). SpaceX hat das Produkt am 30. November 2026 in Grok Build umbenannt.
+- Heißt Cursor jetzt Grok Build?
+- Ja. SpaceX kündigte am 30. November 2026 an, dass Cursor zu Grok Build wird: Die Cursor-Desktop-App ist jetzt die Grok-Build-Desktop-App, das Cursor-Logo bleibt, und Seiten auf cursor.com leiten jetzt auf grok.com weiter. Die Ankündigung beschreibt das Kernerlebnis der App, einschließlich Drittanbie
+- Warum funktioniert localhost nicht als Basis-URL in Cursor?
+- Eine Forenantwort besagt, dass alle Bring-your-own-Key-Anfragen über die Server von Cursor laufen, um Prompts aufzubauen; localhost- und lokale Netzwerkadressen sind daher nicht erreichbar. Der Workaround ist, den lokalen Server unter einer öffentlichen HTTPS-Adresse bereitzustellen; da die Anfragen
+- Es gibt einen kostenlosen Tarif mit begrenzter Nutzung. Bezahlte Pläne sind Plus (8 $/Monat), Premium (30 $), Super (100 $) und Ultra (200 $), laut [grok.com/pricing](https://grok.com/pricing); Drittanbieter-Modelle werden zusätzlich separat abgerechnet. Pro und Pro+ sind Legacy-Pläne für Bestandsku
+- Ja, offiziell, laut [docs.grok.com](https://docs.grok.com/build/agents-window/mcp) — der Agent kann MCP-Tools aufrufen, konfiguriert über eine projektbezogene Datei `.cursor/mcp.json` oder eine globale Datei `~/.cursor/mcp.json`.
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- Grok-Build-Changelog (früher Cursor-Changelog)
+- Die Release Notes des Anbieters; der neueste Eintrag „Multiplayer Agents Everywhere you Work“ ist auf den 7. Dezember 2026 datiert.
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build: Cursor ist jetzt Grok Build
+- Die Ankündigung von SpaceX vom 30. November 2026 zur Umbenennung und dazu, was unverändert bleibt.
+- https://grok.com/product/build
+- Die Produktseite des Anbieters mit Plattformen (macOS, Linux, Windows) und unterstützten Modellfamilien.
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Cursor-Forum: Verbindung zu lokalem KI-Server funktioniert nicht
+- Eine Nutzerantwort in diesem Forenthread (25. Februar 2026) besagt, dass Bring-your-own-Key-Anfragen über die Server von Cursor laufen, sodass localhost- und lokale Netzwerkadressen nicht funktionieren.
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- ngrok-Dokumentation: Cursor mit dem ngrok AI Gateway nutzen
+- Die Anleitung eines Drittanbieters für Gateways, laut der Tab nie einen eigenen Endpunkt erreicht und Agent sowie Edit ebenfalls auf Cursors eigene Modelle angewiesen sind.
+- Cursor (désormais Grok Build) « Local Mode » : exécute-t-il vraiment des modèles locaux ?
+- Cursor et modèles locaux : revue 2026, devenu Grok Build
+- Cursor est un éditeur de code commercial, basé sur VS Code et pensé IA-first, développé par Anysphere Inc. ; depuis le 30 novembre 2026, SpaceX le commercialise sous le nom Grok Build. Cette revue traite la question que les développeurs recherchent souvent — Cursor prend-il en charge des modèles ent
+- Cursor, devenu Grok Build, n\'a pas de mode local officiel : le contournement exige une URL HTTPS publique, Tab reste cloud. Ce que fait Privacy Mode.
+- **Cursor n\'a pas de « mode local » officiel et pris en charge — sa documentation ne cite que des fournisseurs cloud (OpenAI, Anthropic, Google, Azure OpenAI, AWS Bedrock) pour les clés API personnalisées, et l\'autocomplétion Tab s\'exécute toujours sur le backend cloud de l\'éditeur, quelle que so
+- Cursor prend-il vraiment en charge les modèles locaux, et comment s\'appelle-t-il maintenant ?
+- Non — Cursor n\'a pas de fonction de modèle local native. Sa prise en charge officielle des clés API personnalisées ne liste que des fournisseurs cloud, et l\'autocomplétion Tab utilise toujours le backend cloud de l\'éditeur. Un contournement communautaire existe pour le Chat via une URL de base d\
+- Un contournement communautaire (le réglage « Override OpenAI Base URL ») peut fonctionner pour le Chat, mais n\'est pas pris en charge ; selon une réponse sur le forum, les adresses localhost échouent car les requêtes passent par les serveurs de Cursor
+- Cursor est devenu Grok Build le 30 novembre 2026, selon l\'annonce de SpaceX ; son éditeur Anysphere Inc. a été racheté par SpaceX dans une opération entièrement en actions, estimée à 60 milliards de dollars, finalisée le 14 août 2026
+- Cursor s\'appelle désormais Grok Build
+- Cursor, développé par Anysphere Inc. et renommé Grok Build le 30 novembre 2026, n\'a pas de fonction officielle de modèle local — seuls des fournisseurs cloud sont officiellement pris en charge pour les clés API personnalisées, l\'autocomplétion Tab reste toujours sur le backend cloud de l\'éditeur,
+- Si vous avez cherché « Cursor local mode » dans l\'espoir d\'utiliser Cursor entièrement hors ligne avec votre propre modèle d\'IA local comme Ollama, la réponse honnête est : officiellement, ce n\'est pas possible. Le produit est conçu autour de modèles d\'IA cloud, et seules certaines fonctions pe
+- Un contournement communautaire peut diriger le Chat vers votre propre point d\'accès via une URL de base d\'API personnalisée, mais il n\'est pas pris en charge, exige selon une réponse sur le forum une adresse HTTPS publique, et ne couvre pas l\'autocomplétion Tab
+- SpaceX a renommé Cursor en Grok Build le 30 novembre 2026 ; son annonce décrit l\'expérience principale de l\'application, y compris l\'IDE et les modèles tiers, comme inchangée
+- Propriété à la date de cette revue : racheté par SpaceX en août 2026 et renommé Grok Build le 30 novembre 2026 (voir les sections ci-dessous)
+- Dernière mise à jour amont : 7 décembre 2026 (« Multiplayer Agents Everywhere you Work »), selon [cursor.com/changelog](https://cursor.com/changelog)
+- Cursor s\'appelle désormais Grok Build
+- **SpaceX a annoncé le 30 novembre 2026 que Cursor devient Grok Build : « Cursor becomes the Grok Build desktop app » et l\'interface terminal Grok Build existante devient un produit compagnon qui exécute le harnais d\'agent de Cursor.** L\'annonce indique : « The core app experience is unchanged » —
+- Nom : le nom Cursor est abandonné comme nom de produit et le logo Cursor est conservé, selon l\'[annonce sur grok.com](https://grok.com/news/cursor-is-now-grok-build)
+- Plateformes : la [page produit Grok Build](https://grok.com/product/build) liste macOS, Linux et Windows, sous forme d\'application de bureau et d\'outil en ligne de commande
+- Modèles : la page produit liste des modèles Grok, OpenAI, Anthropic, Google et à poids ouverts ; aucune des pages lues pour cette revue ne mentionne l\'exécution de modèles locaux
+- Intégrations : les équipes qui mentionnent @Cursor dans Slack, GitHub, Linear ou Jira doivent passer à @Build à partir du 7 décembre 2026 ; les automatisations CLI et API existantes continuent de fonctionner
+- Documentation et tarifs : les anciennes pages d\'aide, de documentation et de tarifs de cursor.com redirigent désormais vers grok.com et docs.grok.com
+- Cette revue conserve le nom Cursor dans son titre parce que c\'est encore le nom le plus recherché et celui des sources antérieures au 30 novembre 2026 ; chaque fait qu\'elle contient concerne le même produit.
+- **Non — Cursor n\'a pas de fonction de modèle local native et officiellement prise en charge.** La documentation actuelle indique « Custom API keys only work with chat models » et ne liste que des fournisseurs cloud : OpenAI, Anthropic, Google, Azure OpenAI et AWS Bedrock.
+- Position officielle : la documentation d\'aide ne cite ni Ollama, ni LM Studio, ni aucun point d\'accès local ou auto-hébergé comme fournisseur de clé API personnalisée pris en charge
+- Autocomplétion Tab : selon la documentation, « Tab completion continues using Grok Build\'s built-in models » quelle que soit la clé API ou le point d\'accès configuré — elle ne s\'exécute jamais en local
+- Contournement communautaire : des guides et des messages de forum décrivent le remplacement du réglage « Override OpenAI Base URL » par un serveur compatible OpenAI et une clé API factice non vide. Une réponse sur le forum indique : « All BYOK requests go through Cursor’s servers to build prompts, s
+- Mode Agent et remplacement : un guide d\'un fournisseur de passerelle indique qu\'Agent et Edit s\'appuient aussi sur les modèles propres à Cursor et peuvent échouer avec un modèle auto-hébergé, et un guide du forum ajoute que le remplacement est global, de sorte que les modèles gérés par Cursor peu
+- **Privacy Mode empêche que votre code serve à l\'entraînement de modèles d\'IA — il n\'empêche pas l\'envoi de votre code aux serveurs de l\'éditeur pour traitement.** Selon la documentation de confidentialité actuelle : « Privacy Mode ensures your code is never used for training by Grok Build or ot
+- État par défaut : les utilisateurs individuels l\'activent eux-mêmes dans Settings, sous General ; pour les équipes, il est activé par défaut pour tous les membres, et les administrateurs peuvent l\'imposer
+- Les accords de zéro rétention des données (ZDR) soutiennent l\'engagement de non-conservation pour de nombreux modèles — mais la documentation indique « ZDR doesn\'t apply when you use your own API keys » : vos données suivent alors la politique de confidentialité de ce fournisseur, et certains modè
+- Si un projet n\'exclut pas les secrets, par exemple via un fichier `.cursorignore`, ces fichiers peuvent quand même être envoyés aux serveurs de Cursor dans le cadre du fonctionnement normal — le Privacy Mode régit l\'entraînement, pas ce qui est transmis en premier lieu.
+- 14 août 2026 : le rachat a été finalisé, une opération entièrement en actions d\'une valeur estimée à 60 milliards de dollars ; SEC EDGAR liste ce jour-là un Form 8-K de Space Exploration Technologies Corp. au titre de l\'Item 2.01 (réalisation d\'une acquisition)
+- 30 novembre 2026 : SpaceX a annoncé que Cursor devient Grok Build (voir la section ci-dessus)
+- Un éditeur de bureau autonome basé sur VS Code pour macOS, Windows et Linux ; depuis le changement de nom, aussi une interface terminal, le web et une télécommande mobile, selon [grok.com/product/build](https://grok.com/product/build) et l\'annonce.
+- Gratuit (0 $), avec un usage limité et sans modèles tiers, selon [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) et [grok.com/pricing](https://grok.com/pricing).
+- Plus 8 $/mois (modèles propres à Grok Build), Premium 30 $ (usage 4x Plus, ajoute Cloud Agents, Automations et modèles tiers au tarif API public), Super 100 $ (15x) et Ultra 200 $ (50x), selon [grok.com/pricing](https://grok.com/pricing) et [docs.grok.com](https://docs.grok.com/build/agents-window/m
+- Les sièges Premium, Super ou Ultra coûtent autant que le forfait individuel correspondant (30 $, 100 $ ou 200 $ par siège/mois) avec le même usage ; Plus n\'est pas disponible pour les équipes, selon [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing).
+- Usage mutualisé entre Grok et Grok Build, selon [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) ; aucun prix n\'y est indiqué.
+- Anysphere Inc. a été rachetée par SpaceX, rachat finalisé le 14 août 2026, confirmé par un dépôt SEC ; le produit a été renommé Grok Build le 30 novembre 2026.
+- Dernière mise à jour amont
+- 7 décembre 2026 (« Multiplayer Agents Everywhere you Work »), selon [cursor.com/changelog](https://cursor.com/changelog).
+- Les forfaits et tarifs ont été déplacés vers grok.com avec le changement de nom ; les prix s\'entendent hors taxes — vérifiez-les sur [grok.com/pricing](https://grok.com/pricing) avant de vous abonner.
+- **Cursor (désormais Grok Build) se télécharge gratuitement ; les forfaits payants s\'appliquent dès que vous dépassez les limites de l\'offre gratuite.**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- Erreur 4 : ignorer que Cursor a changé de propriétaire et de nom en 2026
+- Anysphere Inc. a été rachetée par SpaceX dans une opération finalisée le 14 août 2026, et le produit a été renommé Grok Build le 30 novembre 2026. Les articles plus anciens qui décrivent une entreprise indépendante nommée Cursor sont antérieurs à ces changements et doivent être lus avec ce contexte.
+- Pas officiellement. La documentation ne liste que des fournisseurs cloud pour les clés API personnalisées. Un contournement communautaire peut diriger le Chat vers votre propre point d\'accès compatible OpenAI, mais il n\'est pas pris en charge ; selon une réponse sur le forum, le point d\'accès doi
+- L\'éditeur de Cursor, Anysphere Inc., a été racheté par SpaceX dans une opération entièrement en actions d\'une valeur estimée à 60 milliards de dollars, finalisée le 14 août 2026, confirmée par un dépôt SEC (Form 8-K). SpaceX a renommé le produit Grok Build le 30 novembre 2026.
+- Cursor s\'appelle-t-il maintenant Grok Build ?
+- Oui. SpaceX a annoncé le 30 novembre 2026 que Cursor devient Grok Build : l\'application de bureau Cursor est désormais l\'application de bureau Grok Build, le logo Cursor est conservé et les pages de cursor.com redirigent désormais vers grok.com. L\'annonce décrit l\'expérience principale de l\'app
+- Pourquoi localhost ne fonctionne-t-il pas comme URL de base dans Cursor ?
+- Une réponse sur le forum indique que toutes les requêtes avec votre propre clé passent par les serveurs de Cursor pour construire les prompts ; les adresses localhost et du réseau local sont donc inaccessibles. Le contournement consiste à exposer votre serveur local à une adresse HTTPS publique ; co
+- Une offre gratuite existe, avec un usage limité. Les forfaits payants sont Plus (8 $/mois), Premium (30 $), Super (100 $) et Ultra (200 $), selon [grok.com/pricing](https://grok.com/pricing) ; les modèles tiers sont facturés séparément en plus. Pro et Pro+ sont des forfaits hérités pour les clients 
+- Oui, officiellement, selon [docs.grok.com](https://docs.grok.com/build/agents-window/mcp) — l\'agent peut appeler des outils MCP, configurés via un fichier `.cursor/mcp.json` au niveau du projet ou un fichier global `~/.cursor/mcp.json`.
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- Journal des modifications de Grok Build (ex-Cursor)
+- Les notes de version de l\'éditeur ; l\'entrée la plus récente, « Multiplayer Agents Everywhere you Work », date du 7 décembre 2026.
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build : Cursor devient Grok Build
+- L\'annonce de SpaceX du 30 novembre 2026 décrivant le changement de nom et ce qui reste inchangé.
+- https://grok.com/product/build
+- La page produit de l\'éditeur listant les plateformes (macOS, Linux, Windows) et les familles de modèles prises en charge.
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Forum Cursor : la connexion à un serveur d\'IA local ne fonctionne pas
+- Une réponse d\'utilisateur dans ce fil de forum (25 février 2026) indique que les requêtes avec votre propre clé passent par les serveurs de Cursor, de sorte que localhost et les adresses du réseau local ne fonctionnent pas.
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- Documentation ngrok : utiliser Cursor avec ngrok AI Gateway
+- Le guide d\'un fournisseur tiers de passerelles indiquant que Tab n\'atteint jamais un point d\'accès personnalisé et qu\'Agent et Edit s\'appuient aussi sur les modèles propres à Cursor.
+- Cursor（現Grok Build）の「Local Mode」：本当にローカルモデルを動かせるのか？
+- Cursorのローカルモデル対応｜Grok Build改称
+- CursorはAnysphere Inc.が開発する、VS Codeベースの商用AIファーストコードエディタで、2026年11月30日からSpaceXがGrok Buildとして展開しています。このレビューでは、開発者がよく検索する疑問——CursorはOllamaファーストのツールのように完全にローカルで自己ホスト型のモデルをサポートしているのか——に焦点を当て、実際のデータプライバシー機能が何をしているかを解説します。2026年8月に完了したSpaceXによるAnysphere買収と、名称変更についても取り上げます。
+- Cursor（現Grok Build）に公式のローカルモード機能はなく、回避策は公開HTTPS URLが必要で、Tab補完は常にクラウドです。Privacy Modeの実際の動作も解説します。
+- **Cursorには公式にサポートされた「ローカルモード」はありません。ドキュメントがカスタムAPIキー用に挙げているのはクラウドプロバイダー（OpenAI、Anthropic、Google、Azure OpenAI、AWS Bedrock）だけで、Tab補完は設定にかかわらず常にベンダーのクラウドバックエンドで動作します。** コミュニティの回避策でChatをOllamaなどのOpenAI互換サーバーに向けることはできますが、フォーラムの回答によればリクエストはCursorのサーバーを経由するため、localhostアドレスは機能せず、エンドポイントは公開HTTPSで到達可能でなければなりま
+- Cursorは本当にローカルモデルをサポートしていますか？現在の名称は何ですか？
+- いいえ——Cursorには自社のローカルモデル機能がありません。公式のカスタムAPIキー対応はクラウドプロバイダーのみで、Tab補完は常にベンダーのクラウドバックエンドを使います。カスタムAPIベースURLでChatをローカルサーバーに向けるコミュニティの回避策はありますが、サポート対象外で、フォーラムの回答によればリクエストがCursorのサーバーを経由するため、公開HTTPSで到達可能なエンドポイントが必要です。SpaceXは開発元のAnysphere Inc.を買収した後、2026年11月30日にCursorをGrok Buildへ改称しました。
+- コミュニティの回避策（「Override OpenAI Base URL」設定）はChatで機能する場合がありますが、サポート対象外です。フォーラムの回答によれば、リクエストがCursorのサーバーを経由するためlocalhostアドレスは失敗します
+- SpaceXの発表によれば、Cursorは2026年11月30日にGrok Buildになりました。開発元のAnysphere Inc.は、600億ドル規模と報じられた全額株式取引でSpaceXに買収され、2026年8月14日に完了しました
+- Anysphere Inc.が開発し、2026年11月30日にGrok Buildへ改称されたCursorには公式のローカルモデル機能がなく、カスタムAPIキーで公式サポートされるのはクラウドプロバイダーのみ、Tab補完は常にベンダーのクラウドバックエンドに残り、「Privacy Mode」は学習を防ぐもののサーバーへの送信は防ぎません。Anysphereは600億ドル規模と報じられた全額株式取引で、2026年8月14日にSpaceXに買収されました。
+- 「Cursor local mode」と検索して、OllamaのようなローカルAIモデルでCursorを完全オフラインで使えることを期待したなら、正直な答えは「公式にはできません」です。製品はクラウドAIモデルを前提に作られており、サポート対象外の回避策で自分のエンドポイントに向けられる機能は一部だけで、フォーラムの回答によれば公開HTTPSアドレスが必要です。Tab補完は決してローカルになりません。別件として、SpaceX（ロケット企業です）がCursorの親会社Anysphereを買収し、製品名をGrok Buildに改めました。
+- コミュニティの回避策ではカスタムAPIベースURLでChatを自分のエンドポイントに向けられますが、サポート対象外で、フォーラムの回答によれば公開HTTPSアドレスが必要であり、Tab補完は対象外です
+- SpaceXは2026年11月30日にCursorをGrok Buildへ改称しました。発表では、IDEやサードパーティモデルを含むアプリの中核体験は変わらないとされています
+- このレビュー時点の所有権：2026年8月にSpaceXに買収され、2026年11月30日にGrok Buildへ改称（以下のセクション参照）
+- 最終アップストリーム更新：2026年12月7日（「Multiplayer Agents Everywhere you Work」）、[cursor.com/changelog](https://cursor.com/changelog)による
+- **SpaceXは2026年11月30日、CursorがGrok Buildになると発表しました。「Cursor becomes the Grok Build desktop app」とされ、既存のGrok Buildのターミナルインターフェースは、Cursorのエージェントハーネスを実行するコンパニオン製品になります。** 発表には「The core app experience is unchanged」とあり、IDE、エージェントセッション、サードパーティモデルが対象です。
+- 名称：Cursorは製品名として廃止され、Cursorのロゴは維持されます（[grok.comの発表](https://grok.com/news/cursor-is-now-grok-build)による）
+- プラットフォーム：[Grok Buildの製品ページ](https://grok.com/product/build)には、デスクトップアプリとコマンドラインツールとして、macOS、Linux、Windowsが記載されています
+- モデル：製品ページにはGrok、OpenAI、Anthropic、Google、オープンウェイトのモデルが記載されていますが、このレビューで確認したどのページにもローカルモデルの実行に関する記載はありません
+- 連携：Slack、GitHub、Linear、Jiraで@Cursorを使っているチームは、2026年12月7日から@Buildに切り替えるよう案内されています。既存のCLIやAPIの自動化は引き続き動作します
+- ドキュメントと料金：旧cursor.comのヘルプ、ドキュメント、料金ページは現在grok.comとdocs.grok.comにリダイレクトされます
+- このレビューは、今も最も検索される名称であり、2026年11月30日より前の情報源で使われている名称であるため、タイトルにCursorの名称を残しています。記載内容はすべて同じ製品に関するものです。
+- **いいえ——Cursorには、公式にサポートされた自社のローカルモデル機能はありません。** 現行ドキュメントには「Custom API keys only work with chat models」とあり、記載されているのはクラウドプロバイダー（OpenAI、Anthropic、Google、Azure OpenAI、AWS Bedrock）のみです。
+- 公式の立場：ヘルプドキュメントは、Ollama、LM Studio、その他ローカルまたは自己ホスト型エンドポイントを、サポート対象のカスタムAPIキープロバイダーとして挙げていません
+- Tab補完：ドキュメントによれば、どのカスタムAPIキーやエンドポイントを設定しても「Tab completion continues using Grok Build\'s built-in models」であり、ローカルでは決して動作しません
+- コミュニティの回避策：ガイドやフォーラム投稿では、「Override OpenAI Base URL」設定をOpenAI互換サーバーと空でない任意のダミーAPIキーで上書きする方法が紹介されています。フォーラムの回答には「All BYOK requests go through Cursor’s servers to build prompts, so `localhost` or local network addresses won’t work」とあり、ローカルのOllamaサーバーはトンネルやゲートウェイなどを使い、公開HTTPSアドレスで到達可能にする必要があります。この設定はCha
+- Agentモードと上書き設定：ゲートウェイ事業者のガイドは、AgentとEditもCursor自身のモデルに依存しており、自己ホスト型モデルでは失敗する可能性があると述べています。フォーラムのガイドは、上書きは全体に適用されるため、オフにするまでCursor管理のモデルもカスタムエンドポイントに回る可能性があると補足しています
+- **Privacy Modeは、コードがAIモデルの学習に使われることを防ぎますが、処理のためにコードがベンダーのサーバーへ送信されることは防ぎません。** 現行のプライバシードキュメントには「Privacy Mode ensures your code is never used for training by Grok Build or other AI model providers.」とあります。
+- デフォルト状態：個人ユーザーはSettingsのGeneralで自分でオンにします。チームではすべてのメンバーでデフォルトで有効になり、管理者が強制できます
+- ゼロデータ保持（ZDR）契約は多くのモデルで保持なしの裏付けとなりますが、ドキュメントには「ZDR doesn\'t apply when you use your own API keys」とあり、その場合はそのプロバイダーのプライバシーポリシーに従います。一部のモデルはZDR契約の対象外です
+- プロジェクトが`.cursorignore`ファイルなどでシークレットを除外していない場合、通常の動作の一部として、それらのファイルがCursorのサーバーへ送信される可能性があります。Privacy Modeが規定するのは学習であって、そもそも何が送信されるかではありません。
+- 2026年8月14日：買収が完了。600億ドル規模と報じられた全額株式取引です。同日付でSpace Exploration Technologies Corp.のForm 8-Kが、SEC EDGARにItem 2.01（買収の完了）として掲載されています
+- 2026年11月30日：SpaceXがCursorをGrok Buildにすると発表（上のセクション参照）
+- macOS、Windows、Linux向けのスタンドアロンのVS Codeベースのデスクトップエディタ。名称変更以降はターミナルインターフェース、Web、モバイルからのリモート操作も提供（[grok.com/product/build](https://grok.com/product/build)および発表による）。
+- 無料（0ドル）。利用量に制限があり、サードパーティモデルは利用不可（[docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing)および[grok.com/pricing](https://grok.com/pricing)による）。
+- Plusは月額8ドル（Grok Build独自のモデル）、Premiumは月額30ドル（Plusの4倍の利用量。Cloud Agents、Automations、API定価のサードパーティモデルを追加）、Superは月額100ドル（15倍）、Ultraは月額200ドル（50倍）（[grok.com/pricing](https://grok.com/pricing)および[docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing)による）。ProとPro+はレガシープランで、既存顧客向けに継続。
+- Premium、Super、Ultraのシートは対応する個人プランと同額（シート1つにつき月額30ドル、100ドル、200ドル）で、利用量も同じ。Plusはチームでは利用不可（[docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing)による）。
+- GrokとGrok Buildで利用量を共有（[docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing)による）。価格は記載なし。
+- Anysphere Inc.はSpaceXに買収され、2026年8月14日に完了。SEC提出書類で確認されている。製品は2026年11月30日にGrok Buildへ改称。
+- 2026年12月7日（「Multiplayer Agents Everywhere you Work」）、[cursor.com/changelog](https://cursor.com/changelog)による。
+- 名称変更に伴い、プランと価格はgrok.comに移りました。価格は税別です。契約前に[grok.com/pricing](https://grok.com/pricing)で確認してください。
+- **Cursor（現Grok Build）は無料でダウンロードできます。無料枠の上限を超えると有料プランが適用されます。**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- 間違い4：Cursorの所有者と名称が2026年に変わったことを知らない
+- Anysphere Inc.は2026年8月14日に完了した取引でSpaceXに買収され、製品は2026年11月30日にGrok Buildへ改称されました。独立企業としてのCursorを説明する古い記事はこれより前のものなので、その点を踏まえて読んでください。
+- 公式にはサポートしていません。ドキュメントはカスタムAPIキー用にクラウドプロバイダーのみを挙げています。コミュニティの回避策でChatを自分のOpenAI互換エンドポイントに向けることはできますが、サポート対象外です。フォーラムの回答によれば、エンドポイントは公開HTTPSで到達可能である必要があり（localhostは不可）、Tab補完は設定にかかわらずローカルでは動作しません。
+- Cursorの開発元Anysphere Inc.は、600億ドル規模と報じられた全額株式取引でSpaceXに買収され、2026年8月14日に完了しました。SEC提出書類（Form 8-K）で確認されています。SpaceXは2026年11月30日に製品をGrok Buildへ改称しました。
+- CursorはGrok Buildという名前になったのですか？
+- はい。SpaceXは2026年11月30日、CursorがGrok Buildになると発表しました。Cursorのデスクトップアプリは現在Grok Buildのデスクトップアプリで、Cursorのロゴは維持され、cursor.comのページはgrok.comにリダイレクトされます。発表では、サードパーティモデルを含むアプリの中核体験は変わらないとされています。
+- CursorのベースURLとしてlocalhostが機能しないのはなぜですか？
+- フォーラムの回答によれば、自分のキーを使うリクエストはすべてプロンプトの構築のためにCursorのサーバーを経由するため、localhostやローカルネットワークのアドレスには到達できません。回避策はローカルサーバーを公開HTTPSアドレスで公開することですが、リクエストは引き続きCursorのサーバーを経由するため、トンネルを使ってもプライベートやオフラインの構成にはなりません。
+- 利用量に制限のある無料プランがあります。有料プランは、Plus（月額8ドル）、Premium（30ドル）、Super（100ドル）、Ultra（200ドル）です（[grok.com/pricing](https://grok.com/pricing)による）。サードパーティモデルは別途請求されます。ProとPro+は既存顧客向けのレガシープランです。Premium、Super、Ultraのチームシートは対応する個人プランと同額です。
+- はい、公式にサポートしています（[docs.grok.com](https://docs.grok.com/build/agents-window/mcp)による）。エージェントはMCPツールを呼び出せ、プロジェクト単位の`.cursor/mcp.json`またはグローバルの`~/.cursor/mcp.json`で設定します。
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- ベンダーのリリースノート。最新のエントリ「Multiplayer Agents Everywhere you Work」は2026年12月7日付です。
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build：CursorはGrok Buildになりました
+- 名称変更と変わらない点を説明した、2026年11月30日付のSpaceXの発表。
+- https://grok.com/product/build
+- 対応プラットフォーム（macOS、Linux、Windows）と対応モデルファミリーを掲載したベンダーの製品ページ。
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Cursorフォーラム：ローカルAIサーバーへの接続が機能しない
+- このフォーラムスレッドのユーザー返信（2026年2月25日）は、自分のキーを使うリクエストがCursorのサーバーを経由するため、localhostやローカルネットワークのアドレスは機能しないと述べています。
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- ngrokドキュメント：ngrok AI GatewayでCursorを使う
+- Tabはカスタムエンドポイントに到達せず、AgentとEditもCursor自身のモデルに依存すると述べる、サードパーティのゲートウェイ事業者のガイド。
+- Cursor(现为 Grok Build)“Local Mode”:真的能运行本地模型吗?
+- Cursor 本地模型 2026:已更名 Grok Build
+- Cursor 是 Anysphere Inc. 开发的一款商业化、基于 VS Code 的 AI 优先代码编辑器;自 2026 年 11 月 30 日起,SpaceX 以 Grok Build 之名推广它。本测评聚焦于开发者常搜索的问题——Cursor 是否像 Ollama 优先工具那样支持完全本地、自托管的模型——并说明其隐私功能实际做了什么。文章还涉及 2026 年 8 月完成的 SpaceX 收购 Anysphere 一事,以及更名。
+- Cursor(现为 Grok Build)没有官方本地模式,变通方案需要公网 HTTPS 地址,Tab 补全始终在云端。本文说明 Privacy Mode 的实际作用。
+- **Cursor 没有官方支持的“本地模式”——其文档对自定义 API 密钥只列出云端提供商(OpenAI、Anthropic、Google、Azure OpenAI、AWS Bedrock),而 Tab 自动补全无论如何配置都始终运行在厂商自己的云端后端。** 社区变通方案可以把 Chat 指向 Ollama 等兼容 OpenAI 的服务器,但据论坛回复称,这类请求会经过 Cursor 的服务器,因此 localhost 地址无法使用,端点必须可通过公网 HTTPS 访问。自 2026 年 11 月 30 日起,SpaceX 将该产品作为 Grok Build 销售;Anysphere In
+- Cursor 是否真的支持本地模型?它现在叫什么?
+- 不支持——Cursor 没有自有的本地模型功能。其官方自定义 API 密钥支持仅列出云端提供商,Tab 自动补全始终使用厂商自己的云端后端。存在一种通过自定义 API 基础 URL 让 Chat 使用本地服务器的社区变通方案,但不受支持;据论坛回复称,由于请求会经过 Cursor 的服务器,需要可公网访问的 HTTPS 端点。SpaceX 在收购其开发商 Anysphere Inc. 后,于 2026 年 11 月 30 日将 Cursor 更名为 Grok Build。
+- 社区变通方案(“Override OpenAI Base URL”设置)可用于 Chat,但不受支持;据论坛回复称,由于请求会经过 Cursor 的服务器,localhost 地址会失败
+- 据 SpaceX 的公告,Cursor 于 2026 年 11 月 30 日成为 Grok Build;其开发商 Anysphere Inc. 已被 SpaceX 以据报道估值 600 亿美元的全股票交易收购,于 2026 年 8 月 14 日完成
+- Cursor 由 Anysphere Inc. 开发,于 2026 年 11 月 30 日更名为 Grok Build,没有官方的本地模型功能——自定义 API 密钥仅官方支持云端提供商,Tab 自动补全始终留在厂商的云端后端,“Privacy Mode”阻止训练但不阻止向其服务器的传输——Anysphere 已被 SpaceX 以据报道估值 600 亿美元的全股票交易收购,于 2026 年 8 月 14 日完成。
+- 如果你搜索“Cursor local mode”,希望用 Ollama 这样的本地 AI 模型完全离线运行 Cursor,诚实的回答是:官方不支持。该产品围绕云端 AI 模型构建,只有部分功能可以通过不受支持的变通方案指向你自己的端点,而据论坛回复称这需要公网 HTTPS 地址——自动补全永远不会本地化。另外,SpaceX(没错,就是那家火箭公司)收购了 Cursor 的母公司 Anysphere,并把产品更名为 Grok Build。
+- 社区变通方案可以通过自定义 API 基础 URL 把 Chat 指向你自己的端点,但不受支持,据论坛回复称需要公网 HTTPS 地址,且不涵盖 Tab 自动补全
+- SpaceX 于 2026 年 11 月 30 日将 Cursor 更名为 Grok Build;公告称应用的核心体验(包括 IDE 和第三方模型)保持不变
+- 本测评时的所有权:2026 年 8 月被 SpaceX 收购,2026 年 11 月 30 日更名为 Grok Build(见下文各节)
+- 最近一次上游更新:2026 年 12 月 7 日(“Multiplayer Agents Everywhere you Work”),依据 [cursor.com/changelog](https://cursor.com/changelog)
+- **SpaceX 于 2026 年 11 月 30 日宣布 Cursor 成为 Grok Build:“Cursor becomes the Grok Build desktop app”,现有的 Grok Build 终端界面则成为运行 Cursor 智能体框架的配套产品。** 公告写道:“The core app experience is unchanged”,涵盖 IDE、智能体会话和第三方模型。
+- 名称:Cursor 不再作为产品名称使用,Cursor 标志保留,依据 [grok.com 上的公告](https://grok.com/news/cursor-is-now-grok-build)
+- 平台:[Grok Build 产品页](https://grok.com/product/build)列出 macOS、Linux 和 Windows,提供桌面应用和命令行工具
+- 模型:产品页列出 Grok、OpenAI、Anthropic、Google 和开放权重模型;本测评查阅的页面均未提及运行本地模型
+- 集成:在 Slack、GitHub、Linear 或 Jira 中使用 @Cursor 的团队,被要求自 2026 年 12 月 7 日起改用 @Build;现有的 CLI 和 API 自动化继续可用
+- 文档与定价:原 cursor.com 的帮助、文档和定价页面现已重定向到 grok.com 和 docs.grok.com
+- 本测评标题仍保留 Cursor 之名,因为它仍是最多人搜索的名称,也是 2026 年 11 月 30 日之前各来源使用的名称;文中所有事实均指同一款产品。
+- **不支持——Cursor 没有官方支持的自有本地模型功能。** 当前文档写明“Custom API keys only work with chat models”,且只列出云端提供商:OpenAI、Anthropic、Google、Azure OpenAI 和 AWS Bedrock。
+- 官方立场:帮助文档没有把 Ollama、LM Studio 或任何本地/自托管端点列为受支持的自定义 API 密钥提供商
+- Tab 自动补全:据文档,无论配置了什么自定义 API 密钥或端点,“Tab completion continues using Grok Build\'s built-in models”——它从不在本地运行
+- 社区变通方案:指南和论坛帖子描述了用兼容 OpenAI 的服务器和任意非空占位 API 密钥覆盖“Override OpenAI Base URL”设置。一条论坛回复写道:“All BYOK requests go through Cursor’s servers to build prompts, so `localhost` or local network addresses won’t work”——因此本地 Ollama 服务器必须通过隧道或网关等方式暴露在可公网访问的 HTTPS 地址上。据报道该设置可用于 Chat
+- Agent 模式与覆盖设置:一家网关服务商的指南称,Agent 和 Edit 同样依赖 Cursor 自己的模型,面对自托管模型可能失败;论坛指南补充说该覆盖是全局的,因此在关闭之前,Cursor 托管的模型也可能被路由到自定义端点
+- **Privacy Mode 阻止你的代码被用于 AI 模型训练——但不阻止你的代码被发送到厂商服务器进行处理。** 当前隐私文档写道:“Privacy Mode ensures your code is never used for training by Grok Build or other AI model providers.”
+- 默认状态:个人用户需自行在 Settings 的 General 中开启;团队版默认对所有成员启用,管理员可以强制开启
+- 零数据保留(ZDR)协议为许多模型的不保留承诺提供支撑——但文档写明“ZDR doesn\'t apply when you use your own API keys”,此时你的数据适用该提供商自己的隐私政策,且部分模型不在 ZDR 协议范围内
+- 如果项目没有通过 `.cursorignore` 文件等方式排除机密信息,这些文件作为正常操作的一部分仍可能被发送到 Cursor 的服务器——Privacy Mode 规范的是训练,而不是最初被传输了什么内容。
+- 2026 年 8 月 14 日:收购完成,据报道为估值 600 亿美元的全股票交易;SEC EDGAR 在当天列出了 Space Exploration Technologies Corp. 的 Form 8-K,事项为 Item 2.01(完成收购)
+- 2026 年 11 月 30 日:SpaceX 宣布 Cursor 成为 Grok Build(见上一节)
+- 适用于 macOS、Windows 和 Linux 的独立 VS Code 系桌面编辑器;更名后还提供终端界面、网页版和移动端远程控制,依据 [grok.com/product/build](https://grok.com/product/build) 和公告。
+- 免费(0 美元),使用量有限,不含第三方模型,依据 [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) 和 [grok.com/pricing](https://grok.com/pricing)。
+- Plus 每月 8 美元(Grok Build 自有模型),Premium 每月 30 美元(Plus 的 4 倍用量,增加 Cloud Agents、Automations 以及按 API 标价计费的第三方模型),Super 每月 100 美元(15 倍),Ultra 每月 200 美元(50 倍),依据 [grok.com/pricing](https://grok.com/pricing) 和 [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing)。Pro 和 Pro+ 为遗留套餐,继续面
+- Premium、Super 或 Ultra 席位与对应的个人套餐同价(每席位每月 30 美元、100 美元或 200 美元),用量相同;团队版不提供 Plus,依据 [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing)。
+- Grok 与 Grok Build 共享用量,依据 [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing);该页未列出价格。
+- Anysphere Inc. 已被 SpaceX 收购,于 2026 年 8 月 14 日完成交割,经 SEC 文件确认;产品于 2026 年 11 月 30 日更名为 Grok Build。
+- 2026 年 12 月 7 日(“Multiplayer Agents Everywhere you Work”),依据 [cursor.com/changelog](https://cursor.com/changelog)。
+- 随着更名,套餐与价格已迁至 grok.com;价格不含税——订阅前请在 [grok.com/pricing](https://grok.com/pricing) 核实。
+- **Cursor(现为 Grok Build)可免费下载;超出免费版额度后适用付费套餐。**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- 错误 4:不知道 Cursor 在 2026 年易主并更名
+- Anysphere Inc. 已被 SpaceX 收购,交易于 2026 年 8 月 14 日完成,产品于 2026 年 11 月 30 日更名为 Grok Build。把 Cursor 描述为独立公司的旧文章写于此前,应结合这一背景阅读。
+- 官方不支持。文档对自定义 API 密钥只列出云端提供商。社区变通方案可以把 Chat 指向你自己的兼容 OpenAI 的端点,但不受支持;据论坛回复称,端点必须可通过公网 HTTPS 访问(不能是 localhost),且无论如何配置,Tab 自动补全都不会在本地运行。
+- Cursor 的开发商 Anysphere Inc. 已被 SpaceX 以据报道估值 600 亿美元的全股票交易收购,于 2026 年 8 月 14 日完成,经 SEC Form 8-K 文件确认。SpaceX 于 2026 年 11 月 30 日将产品更名为 Grok Build。
+- 是的。SpaceX 于 2026 年 11 月 30 日宣布 Cursor 成为 Grok Build:Cursor 桌面应用现在就是 Grok Build 桌面应用,Cursor 标志保留,cursor.com 的页面现已重定向到 grok.com。公告称应用的核心体验(包括第三方模型)保持不变。
+- 为什么 localhost 不能作为 Cursor 的基础 URL?
+- 一条论坛回复称,所有使用自带密钥的请求都会经过 Cursor 的服务器来构建提示词,因此无法访问 localhost 和局域网地址。变通办法是把本地服务器暴露在公网 HTTPS 地址上;由于请求仍然经过 Cursor 的服务器,隧道并不会让这种配置变得私密或离线。
+- 提供使用量有限的免费版。付费套餐为 Plus(每月 8 美元)、Premium(30 美元)、Super(100 美元)和 Ultra(200 美元),依据 [grok.com/pricing](https://grok.com/pricing);第三方模型另行计费。Pro 和 Pro+ 为面向现有客户的遗留套餐。团队版 Premium、Super 和 Ultra 席位与对应的个人套餐同价。
+- 支持,官方文档为 [docs.grok.com](https://docs.grok.com/build/agents-window/mcp)——智能体可调用 MCP 工具,通过项目级 `.cursor/mcp.json` 或全局 `~/.cursor/mcp.json` 文件配置。
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- Grok Build 更新日志(原 Cursor)
+- 厂商的发布说明;最新条目“Multiplayer Agents Everywhere you Work”的日期为 2026 年 12 月 7 日。
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build:Cursor 现为 Grok Build
+- SpaceX 于 2026 年 11 月 30 日发布的公告,说明更名以及哪些保持不变。
+- https://grok.com/product/build
+- 厂商产品页,列出支持的平台(macOS、Linux、Windows)和模型系列。
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Cursor 论坛:连接本地 AI 服务器不起作用
+- 该论坛帖中的一条用户回复(2026 年 2 月 25 日)称,使用自带密钥的请求会经过 Cursor 的服务器,因此 localhost 和局域网地址无法使用。
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- ngrok 文档:通过 ngrok AI Gateway 使用 Cursor
+- 第三方网关服务商的指南,称 Tab 永远不会访问自定义端点,Agent 和 Edit 同样依赖 Cursor 自己的模型。
+- Cursor (ahora Grok Build) «Local Mode»: ¿realmente ejecuta modelos locales?
+- ¿Cursor usa modelos locales? Análisis 2026 (Grok Build)
+- Cursor es un editor de código comercial, basado en VS Code y con enfoque IA-first, desarrollado por Anysphere Inc.; desde el 30 de noviembre de 2026 SpaceX lo comercializa como Grok Build. Este análisis se centra en la pregunta que los desarrolladores suelen buscar —si Cursor admite modelos totalmen
+- Cursor, ahora Grok Build, no tiene modo local oficial: la solución exige una URL HTTPS pública y Tab sigue en la nube. Qué hace realmente Privacy Mode.
+- **Cursor no tiene un «modo local» oficial y compatible: su documentación solo enumera proveedores en la nube (OpenAI, Anthropic, Google, Azure OpenAI, AWS Bedrock) para claves API personalizadas, y el autocompletado Tab siempre se ejecuta en el backend en la nube del proveedor, sin importar la confi
+- ¿Cursor admite realmente modelos locales y cómo se llama ahora?
+- No — Cursor no tiene una función propia de modelos locales. Su compatibilidad oficial con claves API personalizadas solo enumera proveedores en la nube, y el autocompletado Tab siempre usa el backend en la nube del proveedor. Existe una solución de la comunidad para el Chat mediante una URL base de 
+- Una solución de la comunidad (el ajuste «Override OpenAI Base URL») puede funcionar para el Chat, pero no es compatible oficialmente; según una respuesta en el foro, las direcciones localhost fallan porque las solicitudes pasan por los servidores de Cursor
+- Cursor pasó a llamarse Grok Build el 30 de noviembre de 2026, según el anuncio de SpaceX; su desarrollador Anysphere Inc. fue adquirido por SpaceX en una operación íntegramente en acciones, cifrada en 60.000 millones de dólares, cerrada el 14 de agosto de 2026
+- Cursor ahora se llama Grok Build
+- Cursor, de Anysphere Inc. y renombrado Grok Build el 30 de noviembre de 2026, no tiene función oficial de modelo local — para claves API personalizadas solo se admiten oficialmente proveedores en la nube, el autocompletado Tab siempre queda en el backend en la nube del proveedor y «Privacy Mode» imp
+- Si buscaste «Cursor local mode» con la esperanza de usar Cursor totalmente sin conexión con tu propio modelo de IA local como Ollama, la respuesta honesta es: oficialmente, no se puede. El producto está construido en torno a modelos de IA en la nube, y solo algunas funciones pueden apuntar a tu prop
+- Una solución de la comunidad puede apuntar el Chat a tu propio endpoint mediante una URL base de API personalizada, pero no es compatible oficialmente, según una respuesta en el foro necesita una dirección HTTPS pública y no cubre el autocompletado Tab
+- SpaceX renombró Cursor como Grok Build el 30 de noviembre de 2026; su anuncio describe la experiencia principal de la aplicación, incluidos el IDE y los modelos de terceros, como sin cambios
+- Propiedad en el momento de este análisis: adquirido por SpaceX en agosto de 2026 y renombrado Grok Build el 30 de noviembre de 2026 (véanse las secciones siguientes)
+- Última actualización upstream: 7 de diciembre de 2026 («Multiplayer Agents Everywhere you Work»), según [cursor.com/changelog](https://cursor.com/changelog)
+- Cursor ahora se llama Grok Build
+- **SpaceX anunció el 30 de noviembre de 2026 que Cursor pasa a ser Grok Build: «Cursor becomes the Grok Build desktop app» y la interfaz de terminal existente de Grok Build se convierte en un producto complementario que ejecuta el arnés de agentes de Cursor.** El anuncio afirma: «The core app experie
+- Nombre: el nombre Cursor se retira como nombre de producto y se mantiene el logotipo de Cursor, según el [anuncio en grok.com](https://grok.com/news/cursor-is-now-grok-build)
+- Plataformas: la [página de producto de Grok Build](https://grok.com/product/build) enumera macOS, Linux y Windows, como aplicación de escritorio y herramienta de línea de comandos
+- Modelos: la página de producto enumera modelos de Grok, OpenAI, Anthropic, Google y de pesos abiertos; ninguna de las páginas leídas para este análisis menciona la ejecución de modelos locales
+- Integraciones: los equipos que mencionan @Cursor en Slack, GitHub, Linear o Jira deben cambiar a @Build a partir del 7 de diciembre de 2026; las automatizaciones de CLI y API existentes siguen funcionando
+- Documentación y precios: las antiguas páginas de ayuda, documentación y precios de cursor.com ahora redirigen a grok.com y docs.grok.com
+- Este análisis mantiene el nombre Cursor en su título porque sigue siendo el nombre más buscado y el que usan las fuentes anteriores al 30 de noviembre de 2026; todos sus datos se refieren al mismo producto.
+- **No — Cursor no tiene una función de modelos locales propia y oficialmente compatible.** La documentación actual indica «Custom API keys only work with chat models» y solo enumera proveedores en la nube: OpenAI, Anthropic, Google, Azure OpenAI y AWS Bedrock.
+- Postura oficial: la documentación de ayuda no menciona Ollama, LM Studio ni ningún endpoint local o autoalojado como proveedor compatible de claves API personalizadas
+- Autocompletado Tab: según la documentación, «Tab completion continues using Grok Build\'s built-in models» sin importar qué clave API o endpoint se configure; nunca se ejecuta en local
+- Solución de la comunidad: guías y mensajes de foro describen sustituir el ajuste «Override OpenAI Base URL» por un servidor compatible con OpenAI y cualquier clave API de relleno no vacía. Una respuesta en el foro afirma: «All BYOK requests go through Cursor’s servers to build prompts, so `localhost
+- Modo Agent y la sustitución: una guía de un proveedor de pasarelas indica que Agent y Edit también dependen de los modelos propios de Cursor y pueden fallar con un modelo autoalojado, y una guía del foro añade que la sustitución es global, de modo que los modelos gestionados por Cursor también puede
+- **Privacy Mode impide que tu código se use para entrenar modelos de IA; no impide que tu código se envíe a los servidores del proveedor para su procesamiento.** Según la documentación de privacidad actual: «Privacy Mode ensures your code is never used for training by Grok Build or other AI model pro
+- Estado por defecto: los usuarios individuales lo activan ellos mismos en Settings, en General; para equipos está activado por defecto para todos los miembros, y los administradores pueden imponerlo
+- Los acuerdos de retención cero de datos (ZDR) respaldan la ausencia de retención en muchos modelos, pero la documentación indica «ZDR doesn\'t apply when you use your own API keys»; entonces tus datos se rigen por la política de privacidad de ese proveedor, y algunos modelos quedan fuera de los acue
+- Si un proyecto no excluye los secretos, por ejemplo mediante un archivo `.cursorignore`, esos archivos aún pueden enviarse a los servidores de Cursor como parte del funcionamiento normal — Privacy Mode rige el entrenamiento, no lo que se transmite en primer lugar.
+- 14 de agosto de 2026: se cerró la adquisición, una operación íntegramente en acciones cifrada en 60.000 millones de dólares; SEC EDGAR lista ese día un Form 8-K de Space Exploration Technologies Corp. bajo el Item 2.01 (finalización de una adquisición)
+- 30 de noviembre de 2026: SpaceX anunció que Cursor pasa a ser Grok Build (véase la sección anterior)
+- Un editor de escritorio independiente basado en VS Code para macOS, Windows y Linux; desde el cambio de nombre también interfaz de terminal, web y control remoto móvil, según [grok.com/product/build](https://grok.com/product/build) y el anuncio.
+- Gratis (0 $), con uso limitado y sin modelos de terceros, según [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) y [grok.com/pricing](https://grok.com/pricing).
+- Plus 8 $/mes (modelos propios de Grok Build), Premium 30 $ (4x el uso de Plus, añade Cloud Agents, Automations y modelos de terceros al precio de lista de la API), Super 100 $ (15x) y Ultra 200 $ (50x), según [grok.com/pricing](https://grok.com/pricing) y [docs.grok.com](https://docs.grok.com/build/
+- Los puestos Premium, Super o Ultra cuestan lo mismo que el plan individual equivalente (30 $, 100 $ o 200 $ por puesto/mes) con el mismo uso; Plus no está disponible para equipos, según [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing).
+- Uso compartido entre Grok y Grok Build, según [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing); allí no se indica precio.
+- Anysphere Inc. fue adquirida por SpaceX, cerrada el 14 de agosto de 2026, confirmado mediante una presentación ante la SEC; el producto se renombró Grok Build el 30 de noviembre de 2026.
+- Última actualización upstream
+- 7 de diciembre de 2026 («Multiplayer Agents Everywhere you Work»), según [cursor.com/changelog](https://cursor.com/changelog).
+- Los planes y precios pasaron a grok.com con el cambio de nombre; los precios no incluyen impuestos — compruébalos en [grok.com/pricing](https://grok.com/pricing) antes de suscribirte.
+- **Cursor (ahora Grok Build) se descarga gratis; los planes de pago se aplican cuando superas los límites del nivel gratuito.**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- Error 4: No saber que Cursor cambió de propietario y de nombre en 2026
+- Anysphere Inc. fue adquirida por SpaceX en una operación cerrada el 14 de agosto de 2026, y el producto se renombró Grok Build el 30 de noviembre de 2026. Los artículos anteriores que describen una empresa independiente llamada Cursor son previos a estos cambios y deben leerse con ese contexto.
+- No oficialmente. La documentación solo enumera proveedores en la nube para claves API personalizadas. Una solución de la comunidad puede apuntar el Chat a tu propio endpoint compatible con OpenAI, pero no es compatible oficialmente; según una respuesta en el foro, el endpoint debe ser accesible por 
+- El desarrollador de Cursor, Anysphere Inc., fue adquirido por SpaceX en una operación íntegramente en acciones, cifrada en 60.000 millones de dólares, cerrada el 14 de agosto de 2026 y confirmada mediante un Form 8-K ante la SEC. SpaceX renombró el producto Grok Build el 30 de noviembre de 2026.
+- ¿Cursor ahora se llama Grok Build?
+- Sí. SpaceX anunció el 30 de noviembre de 2026 que Cursor pasa a ser Grok Build: la aplicación de escritorio de Cursor es ahora la aplicación de escritorio de Grok Build, se mantiene el logotipo de Cursor y las páginas de cursor.com ahora redirigen a grok.com. El anuncio describe la experiencia princ
+- ¿Por qué localhost no funciona como URL base en Cursor?
+- Una respuesta en el foro indica que todas las solicitudes con tu propia clave pasan por los servidores de Cursor para construir los prompts, por lo que las direcciones localhost y de red local no son accesibles. La solución es exponer tu servidor local en una dirección HTTPS pública; como las solici
+- Existe un nivel gratuito con uso limitado. Los planes de pago son Plus (8 $/mes), Premium (30 $), Super (100 $) y Ultra (200 $), según [grok.com/pricing](https://grok.com/pricing); los modelos de terceros se facturan aparte. Pro y Pro+ son planes heredados para clientes existentes. Los puestos de eq
+- Sí, oficialmente, según [docs.grok.com](https://docs.grok.com/build/agents-window/mcp): el agente puede llamar a herramientas MCP, configuradas mediante un archivo `.cursor/mcp.json` del proyecto o uno global `~/.cursor/mcp.json`.
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- Registro de cambios de Grok Build (antes Cursor)
+- Las notas de versión del proveedor; la entrada más reciente, «Multiplayer Agents Everywhere you Work», es del 7 de diciembre de 2026.
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build: Cursor ahora es Grok Build
+- El anuncio de SpaceX del 30 de noviembre de 2026 sobre el cambio de nombre y lo que permanece sin cambios.
+- https://grok.com/product/build
+- Página de producto de Grok Build
+- La página de producto del proveedor con las plataformas (macOS, Linux, Windows) y las familias de modelos compatibles.
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Foro de Cursor: conectar un servidor de IA local no funciona
+- Una respuesta de un usuario en este hilo del foro (25 de febrero de 2026) indica que las solicitudes con tu propia clave pasan por los servidores de Cursor, por lo que localhost y las direcciones de red local no funcionan.
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- Documentación de ngrok: usar Cursor con ngrok AI Gateway
+- La guía de un proveedor de pasarelas de terceros que indica que Tab nunca llega a un endpoint personalizado y que Agent y Edit también dependen de los modelos propios de Cursor.
+- Cursor (agora Grok Build) «Local Mode»: ele realmente roda modelos locais?
+- O Cursor roda modelos locais? Análise 2026 (Grok Build)
+- O Cursor é um editor de código comercial, baseado no VS Code e com foco em IA, feito pela Anysphere Inc.; desde 30 de novembro de 2026 a SpaceX o comercializa como Grok Build. Esta análise foca na pergunta que os desenvolvedores costumam pesquisar — o Cursor suporta modelos totalmente locais e auto-
+- O Cursor, agora Grok Build, não tem modo local oficial: a solução exige URL HTTPS pública e o Tab fica na nuvem. O que o Privacy Mode realmente faz.
+- **O Cursor não tem um «modo local» oficial e suportado — sua documentação lista apenas provedores de nuvem (OpenAI, Anthropic, Google, Azure OpenAI, AWS Bedrock) para chaves de API personalizadas, e o autocomplete do Tab sempre roda no backend em nuvem do fornecedor, independentemente da configuraçã
+- O Cursor realmente suporta modelos locais e como ele se chama agora?
+- Não — o Cursor não tem um recurso próprio de modelos locais. O suporte oficial a chaves de API personalizadas lista apenas provedores de nuvem, e o autocomplete do Tab sempre usa o backend em nuvem do fornecedor. Existe uma solução da comunidade para o Chat por meio de uma URL base de API personaliz
+- Uma solução da comunidade (a configuração «Override OpenAI Base URL») pode funcionar para o Chat, mas não é suportada; segundo uma resposta em fórum, endereços localhost falham porque as requisições passam pelos servidores do Cursor
+- O Cursor virou Grok Build em 30 de novembro de 2026, segundo o anúncio da SpaceX; sua desenvolvedora Anysphere Inc. foi adquirida pela SpaceX em um negócio inteiramente em ações, estimado em US$ 60 bilhões, concluído em 14 de agosto de 2026
+- O Cursor agora se chama Grok Build
+- O Cursor, da Anysphere Inc. e renomeado Grok Build em 30 de novembro de 2026, não tem recurso oficial de modelo local — para chaves de API personalizadas, só provedores de nuvem são oficialmente suportados, o autocomplete do Tab sempre fica no backend em nuvem do fornecedor, e o «Privacy Mode» imped
+- Se você pesquisou «Cursor local mode» esperando usar o Cursor totalmente offline com seu próprio modelo de IA local, como o Ollama, a resposta honesta é: oficialmente, não dá. O produto é construído em torno de modelos de IA em nuvem, e só alguns recursos podem ser apontados para o seu próprio endpo
+- Uma solução da comunidade pode apontar o Chat para o seu próprio endpoint por meio de uma URL base de API personalizada, mas não é suportada, segundo uma resposta em fórum precisa de um endereço HTTPS público e não cobre o autocomplete do Tab
+- A SpaceX renomeou o Cursor para Grok Build em 30 de novembro de 2026; o anúncio descreve a experiência principal do aplicativo, incluindo o IDE e os modelos de terceiros, como inalterada
+- Estrutura societária no momento desta análise: adquirido pela SpaceX em agosto de 2026 e renomeado Grok Build em 30 de novembro de 2026 (veja as seções abaixo)
+- Última atualização upstream: 7 de dezembro de 2026 («Multiplayer Agents Everywhere you Work»), segundo [cursor.com/changelog](https://cursor.com/changelog)
+- O Cursor agora se chama Grok Build
+- **A SpaceX anunciou em 30 de novembro de 2026 que o Cursor passa a ser Grok Build: «Cursor becomes the Grok Build desktop app» e a interface de terminal existente do Grok Build vira um produto complementar que executa o harness de agentes do Cursor.** O anúncio afirma: «The core app experience is un
+- Nome: o nome Cursor deixa de ser usado como nome de produto e o logotipo do Cursor é mantido, segundo o [anúncio no grok.com](https://grok.com/news/cursor-is-now-grok-build)
+- Plataformas: a [página de produto do Grok Build](https://grok.com/product/build) lista macOS, Linux e Windows, como aplicativo de desktop e ferramenta de linha de comando
+- Modelos: a página de produto lista modelos da Grok, OpenAI, Anthropic, Google e de pesos abertos; nenhuma das páginas lidas para esta análise menciona a execução de modelos locais
+- Integrações: equipes que mencionam @Cursor no Slack, GitHub, Linear ou Jira devem passar a usar @Build a partir de 7 de dezembro de 2026; as automações de CLI e API existentes continuam funcionando
+- Documentação e preços: as antigas páginas de ajuda, documentação e preços do cursor.com agora redirecionam para grok.com e docs.grok.com
+- Esta análise mantém o nome Cursor no título porque ele ainda é o nome mais pesquisado e o usado pelas fontes anteriores a 30 de novembro de 2026; todos os fatos aqui se referem ao mesmo produto.
+- **Não — o Cursor não tem um recurso de modelos locais próprio e oficialmente suportado.** A documentação atual afirma «Custom API keys only work with chat models» e lista apenas provedores de nuvem: OpenAI, Anthropic, Google, Azure OpenAI e AWS Bedrock.
+- Posição oficial: a documentação de ajuda não cita Ollama, LM Studio nem qualquer endpoint local ou auto-hospedado como provedor suportado de chaves de API personalizadas
+- Autocomplete do Tab: segundo a documentação, «Tab completion continues using Grok Build\'s built-in models» não importa qual chave de API ou endpoint esteja configurado — ele nunca roda localmente
+- Solução da comunidade: guias e posts de fórum descrevem substituir a configuração «Override OpenAI Base URL» por um servidor compatível com OpenAI e qualquer chave de API de preenchimento não vazia. Uma resposta em fórum afirma: «All BYOK requests go through Cursor’s servers to build prompts, so `lo
+- Modo Agent e a substituição: um guia de um fornecedor de gateway diz que Agent e Edit também dependem dos modelos próprios do Cursor e podem falhar com um modelo auto-hospedado, e um guia do fórum acrescenta que a substituição é global, de modo que os modelos gerenciados pelo Cursor também podem ser
+- **O Privacy Mode impede que seu código seja usado para treinar modelos de IA — ele não impede que seu código seja enviado aos servidores do fornecedor para processamento.** Segundo a documentação de privacidade atual: «Privacy Mode ensures your code is never used for training by Grok Build or other 
+- Estado padrão: usuários individuais o ativam por conta própria em Settings, em General; para equipes ele vem ativado por padrão para todos os membros, e os administradores podem impor
+- Acordos de retenção zero de dados (ZDR) sustentam a ausência de retenção em muitos modelos — mas a documentação afirma «ZDR doesn\'t apply when you use your own API keys»; nesse caso seus dados seguem a política de privacidade desse provedor, e alguns modelos ficam fora dos acordos ZDR
+- Se um projeto não excluir os segredos, por exemplo por meio de um arquivo `.cursorignore`, esses arquivos ainda podem ser enviados aos servidores do Cursor como parte da operação normal — o Privacy Mode rege o treinamento, não o que é transmitido em primeiro lugar.
+- 14 de agosto de 2026: a aquisição foi concluída, um negócio inteiramente em ações estimado em US$ 60 bilhões; a SEC EDGAR lista nesse dia um Form 8-K da Space Exploration Technologies Corp. no Item 2.01 (conclusão de uma aquisição)
+- 30 de novembro de 2026: a SpaceX anunciou que o Cursor passa a ser Grok Build (veja a seção acima)
+- Um editor de desktop independente baseado no VS Code para macOS, Windows e Linux; desde a mudança de nome, também interface de terminal, web e controle remoto pelo celular, segundo [grok.com/product/build](https://grok.com/product/build) e o anúncio.
+- Gratuito (US$ 0), com uso limitado e sem modelos de terceiros, segundo [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) e [grok.com/pricing](https://grok.com/pricing).
+- Plus US$ 8/mês (modelos próprios do Grok Build), Premium US$ 30 (4x o uso do Plus, inclui Cloud Agents, Automations e modelos de terceiros ao preço de tabela da API), Super US$ 100 (15x) e Ultra US$ 200 (50x), segundo [grok.com/pricing](https://grok.com/pricing) e [docs.grok.com](https://docs.grok.c
+- Assentos Premium, Super ou Ultra custam o mesmo que o plano individual correspondente (US$ 30, US$ 100 ou US$ 200 por assento/mês) com o mesmo uso; o Plus não está disponível para equipes, segundo [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing).
+- Uso compartilhado entre Grok e Grok Build, segundo [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing); lá não há preço listado.
+- A Anysphere Inc. foi adquirida pela SpaceX, com fechamento em 14 de agosto de 2026, confirmado por registro na SEC; o produto foi renomeado Grok Build em 30 de novembro de 2026.
+- Última atualização upstream
+- 7 de dezembro de 2026 («Multiplayer Agents Everywhere you Work»), segundo [cursor.com/changelog](https://cursor.com/changelog).
+- Planos e preços migraram para o grok.com com a mudança de nome; os preços não incluem impostos — confirme-os em [grok.com/pricing](https://grok.com/pricing) antes de assinar.
+- **O Cursor (agora Grok Build) é gratuito para baixar; os planos pagos valem quando você ultrapassa os limites do nível gratuito.**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- Erro 4: Não saber que o Cursor mudou de dono e de nome em 2026
+- A Anysphere Inc. foi adquirida pela SpaceX em um negócio concluído em 14 de agosto de 2026, e o produto foi renomeado Grok Build em 30 de novembro de 2026. Artigos mais antigos que descrevem uma empresa independente chamada Cursor são anteriores a isso e devem ser lidos com esse contexto.
+- Não oficialmente. A documentação lista apenas provedores de nuvem para chaves de API personalizadas. Uma solução da comunidade pode apontar o Chat para o seu próprio endpoint compatível com OpenAI, mas não é suportada; segundo uma resposta em fórum, o endpoint precisa ser acessível por HTTPS público
+- A desenvolvedora do Cursor, a Anysphere Inc., foi adquirida pela SpaceX em um negócio inteiramente em ações, estimado em US$ 60 bilhões, concluído em 14 de agosto de 2026 e confirmado por um Form 8-K na SEC. A SpaceX renomeou o produto Grok Build em 30 de novembro de 2026.
+- O Cursor agora se chama Grok Build?
+- Sim. A SpaceX anunciou em 30 de novembro de 2026 que o Cursor passa a ser Grok Build: o aplicativo de desktop do Cursor agora é o aplicativo de desktop do Grok Build, o logotipo do Cursor é mantido e as páginas do cursor.com agora redirecionam para grok.com. O anúncio descreve a experiência principa
+- Por que localhost não funciona como URL base no Cursor?
+- Uma resposta em fórum afirma que todas as requisições com sua própria chave passam pelos servidores do Cursor para montar os prompts; por isso, endereços localhost e de rede local não são alcançáveis. A solução é expor seu servidor local em um endereço HTTPS público; como as requisições continuam pa
+- Existe um nível gratuito com uso limitado. Os planos pagos são Plus (US$ 8/mês), Premium (US$ 30), Super (US$ 100) e Ultra (US$ 200), segundo [grok.com/pricing](https://grok.com/pricing); modelos de terceiros são cobrados à parte. Pro e Pro+ são planos legados para clientes existentes. Os assentos d
+- Sim, oficialmente, segundo [docs.grok.com](https://docs.grok.com/build/agents-window/mcp) — o agente pode chamar ferramentas MCP, configuradas por um arquivo `.cursor/mcp.json` do projeto ou um global `~/.cursor/mcp.json`.
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- Changelog do Grok Build (antigo Cursor)
+- As notas de versão do fornecedor; a entrada mais recente, «Multiplayer Agents Everywhere you Work», é de 7 de dezembro de 2026.
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build: o Cursor agora é Grok Build
+- O anúncio da SpaceX de 30 de novembro de 2026 sobre a mudança de nome e o que permanece inalterado.
+- https://grok.com/product/build
+- Página de produto do Grok Build
+- A página de produto do fornecedor com as plataformas (macOS, Linux, Windows) e as famílias de modelos suportadas.
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Fórum do Cursor: conectar um servidor de IA local não funciona
+- Uma resposta de usuário neste tópico do fórum (25 de fevereiro de 2026) afirma que as requisições com sua própria chave passam pelos servidores do Cursor, então localhost e endereços de rede local não funcionam.
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- Documentação do ngrok: usar o Cursor com o ngrok AI Gateway
+- O guia de um fornecedor terceiro de gateways, que afirma que o Tab nunca chega a um endpoint personalizado e que Agent e Edit também dependem dos modelos próprios do Cursor.
+- Cursor (الآن Grok Build) "Local Mode": هل يشغّل النماذج المحلية فعلًا؟
+- هل يشغّل Cursor نماذج محلية؟ مراجعة 2026 (Grok Build)
+- Cursor هو محرر أكواد تجاري قائم على VS Code وموجّه أولًا نحو الذكاء الاصطناعي، من تطوير Anysphere Inc.؛ وتسوّقه SpaceX منذ 30 نوفمبر 2026 باسم Grok Build. تركّز هذه المراجعة على السؤال الذي يبحث عنه المطورون كثيرًا — هل يدعم Cursor نماذج محلية بالكامل ومُستضافة ذاتيًا كما تفعل الأدوات التي تعتمد على
+- لا يوفر Cursor (الآن Grok Build) وضعًا محليًا رسميًا: الحل البديل يتطلب عنوان HTTPS عامًا ويبقى Tab في السحابة. ما يفعله Privacy Mode فعلًا.
+- **لا يوجد في Cursor «وضع محلي» رسمي ومدعوم — فتوثيقه يذكر لمفاتيح API المخصصة مزودي السحابة فقط (OpenAI وAnthropic وGoogle وAzure OpenAI وAWS Bedrock)، ويعمل الإكمال التلقائي Tab دائمًا على البنية السحابية للمطوّر بغض النظر عن أي إعداد.** يمكن لحل بديل من المجتمع توجيه الدردشة إلى خادم متوافق مع Ope
+- هل يدعم Cursor فعلًا النماذج المحلية، وماذا يُسمّى الآن؟
+- لا — لا يمتلك Cursor ميزة خاصة به للنماذج المحلية. دعمه الرسمي لمفاتيح API المخصصة يذكر مزودي السحابة فقط، ويستخدم الإكمال التلقائي Tab دائمًا البنية السحابية للمطوّر. يوجد حل بديل من المجتمع للدردشة عبر عنوان API أساسي مخصص، لكنه غير مدعوم؛ ووفق رد في أحد المنتديات يتطلب نقطة نهاية HTTPS متاحة للعم
+- يمكن لحل بديل من المجتمع (إعداد «Override OpenAI Base URL») أن يعمل مع الدردشة، لكنه غير مدعوم؛ ووفق رد في أحد المنتديات تفشل عناوين localhost لأن الطلبات تمر عبر خوادم Cursor
+- أصبح Cursor باسم Grok Build في 30 نوفمبر 2026 وفق إعلان SpaceX؛ وقد استحوذت SpaceX على مطوّره Anysphere Inc. في صفقة بالأسهم بالكامل قيل إن قيمتها 60 مليار دولار، اكتملت في 14 أغسطس 2026
+- Cursor أصبح الآن Grok Build
+- لا يمتلك Cursor، من تطوير Anysphere Inc. والذي أُعيدت تسميته Grok Build في 30 نوفمبر 2026، ميزة رسمية للنماذج المحلية — يُدعم رسميًا مزودو السحابة فقط لمفاتيح API المخصصة، ويبقى الإكمال التلقائي Tab دائمًا على البنية السحابية للمطوّر، ويمنع «Privacy Mode» التدريب لكنه لا يمنع الإرسال إلى خوادمه — وق
+- إذا بحثت عن «Cursor local mode» أملًا في تشغيل Cursor دون اتصال بالكامل بنموذج ذكاء اصطناعي محلي خاص بك مثل Ollama، فالجواب الصريح: رسميًا لا يمكنك ذلك. المنتج مبني حول نماذج ذكاء اصطناعي سحابية، ولا يمكن توجيه سوى بعض الميزات إلى نقطة نهاية خاصة بك عبر حل غير مدعوم يتطلب، وفق رد في أحد المنتديات، ع
+- يمكن لحل بديل من المجتمع توجيه الدردشة إلى نقطة نهاية خاصة بك عبر عنوان API أساسي مخصص، لكنه غير مدعوم، ويتطلب وفق رد في أحد المنتديات عنوان HTTPS عامًا، ولا يشمل الإكمال التلقائي Tab
+- أعادت SpaceX تسمية Cursor إلى Grok Build في 30 نوفمبر 2026؛ ويصف إعلانها التجربة الأساسية للتطبيق، بما في ذلك بيئة التطوير والنماذج الخارجية، بأنها لم تتغير
+- الملكية وقت هذه المراجعة: استحوذت عليه SpaceX في أغسطس 2026 وأُعيدت تسميته Grok Build في 30 نوفمبر 2026 (انظر الأقسام أدناه)
+- آخر تحديث من المصدر: 7 ديسمبر 2026 («Multiplayer Agents Everywhere you Work»)، وفق [cursor.com/changelog](https://cursor.com/changelog)
+- Cursor أصبح الآن Grok Build
+- **أعلنت SpaceX في 30 نوفمبر 2026 أن Cursor يصبح Grok Build: «Cursor becomes the Grok Build desktop app»، وتتحول واجهة الطرفية الحالية لـ Grok Build إلى منتج مرافق يشغّل أداة الوكلاء الخاصة بـ Cursor.** ويذكر الإعلان: «The core app experience is unchanged» — بما يشمل بيئة التطوير وجلسات الوكلاء والنم
+- الاسم: لم يعد اسم Cursor مستخدمًا كاسم للمنتج ويبقى شعار Cursor، وفق [الإعلان على grok.com](https://grok.com/news/cursor-is-now-grok-build)
+- المنصات: تذكر [صفحة منتج Grok Build](https://grok.com/product/build) أنظمة macOS وLinux وWindows، كتطبيق سطح مكتب وأداة سطر أوامر
+- النماذج: تذكر صفحة المنتج نماذج Grok وOpenAI وAnthropic وGoogle ونماذج مفتوحة الأوزان؛ ولا تذكر أي من الصفحات التي قُرئت لهذه المراجعة تشغيل نماذج محلية
+- التكاملات: يُطلب من الفرق التي تشير إلى @Cursor في Slack وGitHub وLinear وJira التحول إلى @Build بدءًا من 7 ديسمبر 2026؛ وتستمر أتمتة CLI وAPI الحالية بالعمل
+- التوثيق والأسعار: صفحات المساعدة والتوثيق والأسعار السابقة على cursor.com تُعيد التوجيه الآن إلى grok.com وdocs.grok.com
+- تُبقي هذه المراجعة اسم Cursor في عنوانها لأنه ما زال الاسم الأكثر بحثًا والاسم الذي تستخدمه المصادر السابقة لـ 30 نوفمبر 2026؛ وكل وقائعها تخص المنتج نفسه.
+- **لا — لا يمتلك Cursor ميزة خاصة به ومدعومة رسميًا للنماذج المحلية.** ينص التوثيق الحالي على «Custom API keys only work with chat models» ويذكر مزودي السحابة فقط: OpenAI وAnthropic وGoogle وAzure OpenAI وAWS Bedrock.
+- الموقف الرسمي: لا يذكر توثيق المساعدة Ollama أو LM Studio أو أي نقطة نهاية محلية أو مُستضافة ذاتيًا كمزود مدعوم لمفاتيح API المخصصة
+- الإكمال التلقائي Tab: وفق التوثيق، «Tab completion continues using Grok Build\'s built-in models» أيًّا كان مفتاح API المخصص أو نقطة النهاية المضبوطة — فهو لا يعمل محليًا أبدًا
+- الحل البديل من المجتمع: تصف الأدلة ومنشورات المنتديات استبدال إعداد «Override OpenAI Base URL» بخادم متوافق مع OpenAI ومفتاح API بديل أيًّا كان شرط ألا يكون فارغًا. ويذكر رد في أحد المنتديات: «All BYOK requests go through Cursor’s servers to build prompts, so `localhost` or local network addresses w
+- وضع Agent والاستبدال: يقول دليل صادر عن مزود بوابة إن Agent وEdit يعتمدان أيضًا على نماذج Cursor الخاصة وقد يفشلان مع نموذج مُستضاف ذاتيًا، ويضيف دليل في المنتدى أن الاستبدال عام، ولذلك قد تُوجَّه النماذج التي يديرها Cursor إلى نقطة النهاية المخصصة حتى يُطفأ
+- **يمنع Privacy Mode استخدام شيفرتك في تدريب نماذج الذكاء الاصطناعي — لكنه لا يمنع إرسال شيفرتك إلى خوادم المطوّر للمعالجة.** ينص توثيق الخصوصية الحالي: «Privacy Mode ensures your code is never used for training by Grok Build or other AI model providers.»
+- الحالة الافتراضية: يفعّله المستخدمون الأفراد بأنفسهم من Settings ضمن General؛ وللفرق يكون مفعّلًا افتراضيًا لجميع الأعضاء، ويمكن للمسؤولين فرضه
+- تدعم اتفاقيات عدم الاحتفاظ بالبيانات (ZDR) وعد عدم الاحتفاظ في كثير من النماذج — لكن التوثيق ينص على «ZDR doesn\'t apply when you use your own API keys»، وعندها تخضع بياناتك لسياسة خصوصية ذلك المزود، وبعض النماذج خارج اتفاقيات ZDR
+- إذا لم يستبعد المشروع الأسرار، مثلًا عبر ملف `.cursorignore`، فقد تُرسَل هذه الملفات مع ذلك إلى خوادم Cursor كجزء من التشغيل العادي — إذ ينظّم Privacy Mode التدريب، وليس ما يُنقل في المقام الأول.
+- 14 أغسطس 2026: اكتمل الاستحواذ، وهي صفقة بالأسهم بالكامل قيل إن قيمتها 60 مليار دولار؛ وتسرد SEC EDGAR في ذلك اليوم نموذج Form 8-K لشركة Space Exploration Technologies Corp. تحت البند Item 2.01 (إتمام استحواذ)
+- 30 نوفمبر 2026: أعلنت SpaceX أن Cursor يصبح Grok Build (انظر القسم أعلاه)
+- محرر سطح مكتب مستقل قائم على VS Code لأنظمة macOS وWindows وLinux؛ ومنذ تغيير الاسم تتوفر أيضًا واجهة طرفية وإصدار ويب وتحكم عن بُعد من الجوال، وفق [grok.com/product/build](https://grok.com/product/build) والإعلان.
+- مجاني (0 دولار)، باستخدام محدود ودون نماذج خارجية، وفق [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) و[grok.com/pricing](https://grok.com/pricing).
+- Plus بـ 8 دولارات شهريًا (نماذج Grok Build الخاصة)، وPremium بـ 30 دولارًا (أربعة أضعاف استخدام Plus، وتضيف Cloud Agents وAutomations ونماذج خارجية بسعر القائمة لواجهة API)، وSuper بـ 100 دولار (15 ضعفًا)، وUltra بـ 200 دولار (50 ضعفًا)، وفق [grok.com/pricing](https://grok.com/pricing) و[docs.grok.c
+- تكلف مقاعد Premium أو Super أو Ultra مثل الخطة الفردية المقابلة (30 أو 100 أو 200 دولار لكل مقعد شهريًا) وبالاستخدام نفسه؛ وخطة Plus غير متاحة للفرق، وفق [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing).
+- استخدام مشترك بين Grok وGrok Build، وفق [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing)؛ ولا يُذكر سعر هناك.
+- تم الاستحواذ على Anysphere Inc. من قبل SpaceX، وأُغلقت الصفقة في 14 أغسطس 2026، وهو ما تم تأكيده عبر ملف لدى SEC؛ وأُعيدت تسمية المنتج Grok Build في 30 نوفمبر 2026.
+- 7 ديسمبر 2026 («Multiplayer Agents Everywhere you Work»)، وفق [cursor.com/changelog](https://cursor.com/changelog).
+- انتقلت الخطط والأسعار إلى grok.com مع تغيير الاسم؛ والأسعار لا تشمل الضرائب — تأكد منها على [grok.com/pricing](https://grok.com/pricing) قبل الاشتراك.
+- **تنزيل Cursor (الآن Grok Build) مجاني؛ وتنطبق الخطط المدفوعة عند تجاوز حدود الطبقة المجانية.**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- الخطأ 4: عدم معرفة أن Cursor تغيّرت ملكيته واسمه في 2026
+- استحوذت SpaceX على Anysphere Inc. في صفقة اكتملت في 14 أغسطس 2026، وأُعيدت تسمية المنتج Grok Build في 30 نوفمبر 2026. المقالات الأقدم التي تصف شركة مستقلة اسمها Cursor سابقة لذلك ويجب قراءتها بهذا السياق.
+- ليس رسميًا. يذكر التوثيق مزودي السحابة فقط لمفاتيح API المخصصة. يمكن لحل بديل من المجتمع توجيه الدردشة إلى نقطة نهاية خاصة بك متوافقة مع OpenAI، لكنه غير مدعوم؛ ووفق رد في أحد المنتديات يجب أن تكون نقطة النهاية متاحة عبر HTTPS عام (وليس localhost)، ولا يعمل الإكمال التلقائي Tab محليًا أبدًا مهما كان
+- استحوذت SpaceX على Anysphere Inc.، مطوّر Cursor، في صفقة بالأسهم بالكامل قيل إن قيمتها 60 مليار دولار، واكتملت في 14 أغسطس 2026، وتأكدت عبر ملف Form 8-K لدى SEC. وأعادت SpaceX تسمية المنتج Grok Build في 30 نوفمبر 2026.
+- هل يُسمّى Cursor الآن Grok Build؟
+- نعم. أعلنت SpaceX في 30 نوفمبر 2026 أن Cursor يصبح Grok Build: تطبيق Cursor لسطح المكتب هو الآن تطبيق Grok Build لسطح المكتب، ويبقى شعار Cursor، وتعيد صفحات cursor.com التوجيه الآن إلى grok.com. ويصف الإعلان التجربة الأساسية للتطبيق، بما في ذلك النماذج الخارجية، بأنها لم تتغير.
+- لماذا لا يعمل localhost كعنوان أساسي في Cursor؟
+- يذكر رد في أحد المنتديات أن جميع الطلبات التي تستخدم مفتاحك الخاص تمر عبر خوادم Cursor لبناء الموجّهات، ولذلك لا يمكن الوصول إلى عناوين localhost والشبكة المحلية. الحل البديل هو كشف خادمك المحلي على عنوان HTTPS عام؛ ولأن الطلبات ما زالت تمر عبر خوادم Cursor، فإن النفق لا يجعل الإعداد خاصًا أو دون ات
+- توجد طبقة مجانية باستخدام محدود. الخطط المدفوعة هي Plus (8 دولارات شهريًا) وPremium (30 دولارًا) وSuper (100 دولار) وUltra (200 دولار)، وفق [grok.com/pricing](https://grok.com/pricing)؛ وتُحتسب النماذج الخارجية بشكل منفصل. خطتا Pro وPro+ قديمتان للعملاء الحاليين. وتكلف مقاعد الفرق Premium وSuper وUl
+- نعم، رسميًا، وفق [docs.grok.com](https://docs.grok.com/build/agents-window/mcp) — يستطيع الوكيل استدعاء أدوات MCP، ويُضبط عبر ملف `.cursor/mcp.json` على مستوى المشروع أو ملف عام `~/.cursor/mcp.json`.
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- سجل تغييرات Grok Build (Cursor سابقًا)
+- ملاحظات الإصدار الصادرة عن المطوّر؛ أحدث إدخال، «Multiplayer Agents Everywhere you Work»، مؤرخ في 7 ديسمبر 2026.
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build: Cursor أصبح الآن Grok Build
+- إعلان SpaceX بتاريخ 30 نوفمبر 2026 الذي يصف تغيير الاسم وما يبقى دون تغيير.
+- https://grok.com/product/build
+- صفحة منتج المطوّر التي تذكر المنصات (macOS وLinux وWindows) وعائلات النماذج المدعومة.
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- منتدى Cursor: الاتصال بخادم ذكاء اصطناعي محلي لا يعمل
+- يذكر رد مستخدم في موضوع المنتدى هذا (25 فبراير 2026) أن الطلبات التي تستخدم مفتاحك الخاص تمر عبر خوادم Cursor، لذا لا تعمل عناوين localhost والشبكة المحلية.
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- توثيق ngrok: استخدام Cursor مع ngrok AI Gateway
+- دليل من مزود بوابات خارجي يذكر أن Tab لا يصل أبدًا إلى نقطة نهاية مخصصة وأن Agent وEdit يعتمدان أيضًا على نماذج Cursor الخاصة.
+- Cursor(현 Grok Build) "Local Mode": 정말 로컬 모델을 실행합니까?
+- Cursor 로컬 모델 지원 2026, Grok Build로 개명
+- Cursor는 Anysphere Inc.가 개발한 VS Code 기반의 상용 AI-first 코드 에디터이며, 2026년 11월 30일부터 SpaceX가 Grok Build라는 이름으로 판매합니다. 이 리뷰는 개발자들이 자주 검색하는 질문——Cursor가 Ollama 중심 도구들처럼 완전한 로컬, 자체 호스팅 모델을 지원하는지——에 초점을 맞추고, 실제 데이터 프라이버시 기능이 무엇을 하는지 설명합니다. 2026년 8월에 마무리된 SpaceX의 Anysphere 인수와 이름 변경도 다룹니다.
+- Cursor(현 Grok Build)에는 공식 로컬 모드가 없고, 우회 방법은 공개 HTTPS URL이 필요하며 Tab은 항상 클라우드입니다. Privacy Mode의 실제 역할을 설명합니다.
+- **Cursor에는 공식적으로 지원되는 "로컬 모드"가 없습니다. 문서는 사용자 지정 API 키에 클라우드 제공업체(OpenAI, Anthropic, Google, Azure OpenAI, AWS Bedrock)만 나열하며, Tab 자동완성은 설정과 관계없이 항상 벤더의 클라우드 백엔드에서 실행됩니다.** 커뮤니티 우회 방법으로 Chat을 Ollama 같은 OpenAI 호환 서버로 지정할 수 있지만, 포럼 답변에 따르면 요청이 Cursor 서버를 거치므로 localhost 주소는 작동하지 않고 엔드포인트는 공개 HTTPS로 접근할 
+- Cursor는 실제로 로컬 모델을 지원합니까, 그리고 지금은 무엇이라고 불립니까?
+- 아닙니다——Cursor에는 자체 로컬 모델 기능이 없습니다. 공식 사용자 지정 API 키 지원은 클라우드 제공업체만 나열하며, Tab 자동완성은 항상 벤더의 클라우드 백엔드를 사용합니다. 사용자 지정 API 기본 URL로 Chat을 로컬 서버에 지정하는 커뮤니티 우회 방법이 있지만 지원되지 않으며, 포럼 답변에 따르면 요청이 Cursor 서버를 거치기 때문에 공개적으로 접근 가능한 HTTPS 엔드포인트가 필요합니다. SpaceX는 개발사 Anysphere Inc.를 인수한 뒤 2026년 11월 30일 Cursor를 Grok Buil
+- 커뮤니티 우회 방법("Override OpenAI Base URL" 설정)은 Chat에서 작동할 수 있지만 지원되지 않으며, 포럼 답변에 따르면 요청이 Cursor 서버를 거치므로 localhost 주소는 실패합니다
+- SpaceX의 발표에 따르면 Cursor는 2026년 11월 30일 Grok Build가 되었습니다. 개발사 Anysphere Inc.는 600억 달러 규모로 보도된 전액 주식 거래로 SpaceX에 인수되었고, 2026년 8월 14일에 종결되었습니다
+- Anysphere Inc.가 개발하고 2026년 11월 30일 Grok Build로 개명된 Cursor에는 공식 로컬 모델 기능이 없으며, 사용자 지정 API 키는 클라우드 제공업체만 공식 지원하고, Tab 자동완성은 항상 벤더의 클라우드 백엔드에 남으며, "Privacy Mode"는 학습은 막지만 서버로의 전송은 막지 않습니다. Anysphere는 600억 달러 규모로 보도된 전액 주식 거래로 2026년 8월 14일 SpaceX에 인수되었습니다.
+- "Cursor local mode"를 검색하며 Ollama 같은 로컬 AI 모델로 Cursor를 완전히 오프라인으로 쓰기를 기대했다면, 솔직한 답은 "공식적으로는 불가능합니다"입니다. 이 제품은 클라우드 AI 모델을 중심으로 만들어졌고, 지원되지 않는 우회 방법으로 자신의 엔드포인트를 지정할 수 있는 기능은 일부뿐이며, 포럼 답변에 따르면 공개 HTTPS 주소가 필요합니다. 자동완성은 어떤 경우에도 로컬로 전환되지 않습니다. 별개로, SpaceX(네, 로켓 회사입니다)가 Cursor의 모회사 Anysphere를 인수하고 제품명을 G
+- 커뮤니티 우회 방법으로 사용자 지정 API 기본 URL을 통해 Chat을 자신의 엔드포인트로 지정할 수 있지만, 지원되지 않고, 포럼 답변에 따르면 공개 HTTPS 주소가 필요하며, Tab 자동완성은 포함되지 않습니다
+- SpaceX는 2026년 11월 30일 Cursor를 Grok Build로 개명했으며, 발표에서는 IDE와 서드파티 모델을 포함한 앱의 핵심 경험이 그대로라고 설명합니다
+- 이 리뷰 시점의 소유권: 2026년 8월 SpaceX에 인수되었고 2026년 11월 30일 Grok Build로 개명됨(아래 섹션 참조)
+- 최근 업스트림 업데이트: 2026년 12월 7일("Multiplayer Agents Everywhere you Work"), [cursor.com/changelog](https://cursor.com/changelog) 기준
+- **SpaceX는 2026년 11월 30일 Cursor가 Grok Build가 된다고 발표했습니다. "Cursor becomes the Grok Build desktop app"이며, 기존 Grok Build 터미널 인터페이스는 Cursor의 에이전트 하네스를 실행하는 동반 제품이 됩니다.** 발표문은 "The core app experience is unchanged"라고 밝히며, 이는 IDE, 에이전트 세션, 서드파티 모델을 포함합니다.
+- 이름: Cursor는 제품명으로 더 이상 쓰이지 않고 Cursor 로고는 유지됩니다([grok.com 발표](https://grok.com/news/cursor-is-now-grok-build) 기준)
+- 플랫폼: [Grok Build 제품 페이지](https://grok.com/product/build)는 데스크톱 앱과 명령줄 도구로 macOS, Linux, Windows를 나열합니다
+- 모델: 제품 페이지는 Grok, OpenAI, Anthropic, Google, 오픈 웨이트 모델을 나열하며, 이 리뷰에서 확인한 어떤 페이지도 로컬 모델 실행을 언급하지 않습니다
+- 통합: Slack, GitHub, Linear, Jira에서 @Cursor를 쓰는 팀은 2026년 12월 7일부터 @Build로 전환하도록 안내받았으며, 기존 CLI 및 API 자동화는 계속 작동합니다
+- 문서와 가격: 이전 cursor.com의 도움말, 문서, 가격 페이지는 이제 grok.com과 docs.grok.com으로 리디렉션됩니다
+- 이 리뷰는 여전히 가장 많이 검색되는 이름이고 2026년 11월 30일 이전 출처들이 쓰는 이름이므로 제목에 Cursor라는 이름을 유지합니다. 본문의 모든 사실은 같은 제품을 가리킵니다.
+- **아닙니다——Cursor에는 공식적으로 지원되는 자체 로컬 모델 기능이 없습니다.** 현재 문서에는 "Custom API keys only work with chat models"라고 되어 있으며, 클라우드 제공업체(OpenAI, Anthropic, Google, Azure OpenAI, AWS Bedrock)만 나열합니다.
+- 공식 입장: 도움말 문서는 Ollama, LM Studio, 그 밖의 어떤 로컬 또는 자체 호스팅 엔드포인트도 지원되는 사용자 지정 API 키 제공업체로 명시하지 않습니다
+- Tab 자동완성: 문서에 따르면 어떤 사용자 지정 API 키나 엔드포인트를 설정해도 "Tab completion continues using Grok Build\'s built-in models"이며, 로컬에서는 실행되지 않습니다
+- 커뮤니티 우회 방법: 가이드와 포럼 글은 "Override OpenAI Base URL" 설정을 OpenAI 호환 서버와 비어 있지 않은 임의의 자리표시자 API 키로 덮어쓰는 방법을 설명합니다. 한 포럼 답변은 "All BYOK requests go through Cursor’s servers to build prompts, so `localhost` or local network addresses won’t work"라고 밝히므로, 로컬 Ollama 서버는 터널이나 게이트웨이 등을 통해 공개적으로 접근 가능한 HTTPS 주소로 
+- Agent 모드와 덮어쓰기: 한 게이트웨이 업체의 가이드는 Agent와 Edit도 Cursor 자체 모델에 의존하며 자체 호스팅 모델에서는 실패할 수 있다고 말합니다. 포럼 가이드는 덮어쓰기가 전역 적용이라 끄기 전까지 Cursor 관리 모델도 사용자 지정 엔드포인트로 라우팅될 수 있다고 덧붙입니다
+- **Privacy Mode는 코드가 AI 모델 학습에 쓰이는 것을 막지만, 처리를 위해 코드가 벤더의 서버로 전송되는 것은 막지 않습니다.** 현재 개인정보 문서에는 "Privacy Mode ensures your code is never used for training by Grok Build or other AI model providers."라고 되어 있습니다.
+- 기본 상태: 개인 사용자는 Settings의 General에서 직접 켭니다. 팀에서는 모든 멤버에게 기본적으로 활성화되며 관리자가 강제할 수 있습니다
+- 제로 데이터 보존(ZDR) 계약은 많은 모델에서 비보존 약속을 뒷받침하지만, 문서에는 "ZDR doesn\'t apply when you use your own API keys"라고 되어 있어 이 경우 데이터는 해당 제공업체의 개인정보 처리방침을 따르며, 일부 모델은 ZDR 계약 대상이 아닙니다
+- 프로젝트가 `.cursorignore` 파일 등으로 비밀 정보를 제외하지 않으면, 그러한 파일은 정상적인 작동의 일부로서 여전히 Cursor 서버로 전송될 수 있습니다. Privacy Mode가 규정하는 것은 학습이지, 애초에 무엇이 전송되는지가 아닙니다.
+- 2026년 8월 14일: 인수가 종결되었습니다. 600억 달러 규모로 보도된 전액 주식 거래이며, SEC EDGAR는 같은 날 Space Exploration Technologies Corp.의 Form 8-K를 Item 2.01(인수 완료)로 나열합니다
+- 2026년 11월 30일: SpaceX가 Cursor가 Grok Build가 된다고 발표(위 섹션 참조)
+- macOS, Windows, Linux용 독립형 VS Code 기반 데스크톱 에디터. 개명 이후 터미널 인터페이스, 웹, 모바일 원격 제어도 제공([grok.com/product/build](https://grok.com/product/build) 및 발표 기준).
+- 무료(0달러), 사용량 제한이 있고 서드파티 모델은 사용할 수 없음([docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) 및 [grok.com/pricing](https://grok.com/pricing) 기준).
+- Plus는 월 8달러(Grok Build 자체 모델), Premium은 월 30달러(Plus의 4배 사용량, Cloud Agents, Automations, API 정가의 서드파티 모델 추가), Super는 월 100달러(15배), Ultra는 월 200달러(50배)([grok.com/pricing](https://grok.com/pricing) 및 [docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) 기준). Pro와 Pro+는 기존 고객을 위해
+- Premium, Super, Ultra 시트는 해당 개인 요금제와 같은 가격(시트당 월 30달러, 100달러, 200달러)에 사용량도 동일하며, 팀에서는 Plus를 이용할 수 없음([docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) 기준).
+- Grok과 Grok Build 간 사용량 공유([docs.grok.com](https://docs.grok.com/build/agents-window/models-and-pricing) 기준). 가격은 명시되어 있지 않음.
+- Anysphere Inc.는 SpaceX에 인수되었으며, 2026년 8월 14일에 종결되었고 SEC 제출 서류로 확인됨. 제품은 2026년 11월 30일 Grok Build로 개명됨.
+- 2026년 12월 7일("Multiplayer Agents Everywhere you Work"), [cursor.com/changelog](https://cursor.com/changelog) 기준.
+- 개명과 함께 요금제와 가격이 grok.com으로 옮겨졌습니다. 가격은 세금 별도이므로 구독 전에 [grok.com/pricing](https://grok.com/pricing)에서 확인하십시오.
+- **Cursor(현 Grok Build)는 무료로 다운로드할 수 있으며, 무료 등급의 한도를 넘으면 유료 요금제가 적용됩니다.**
+- [grok.com/product/build](https://grok.com/product/build)
+- [grok.com/pricing](https://grok.com/pricing)
+- [docs.grok.com privacy](https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy)
+- 실수 4: Cursor의 소유자와 이름이 2026년에 바뀐 사실을 모르는 것
+- Anysphere Inc.는 2026년 8월 14일 종결된 거래로 SpaceX에 인수되었고, 제품은 2026년 11월 30일 Grok Build로 개명되었습니다. 독립 회사 Cursor를 설명하는 오래된 글은 이전에 작성된 것이므로 이 맥락을 감안해 읽어야 합니다.
+- 공식적으로는 지원하지 않습니다. 문서는 사용자 지정 API 키에 클라우드 제공업체만 나열합니다. 커뮤니티 우회 방법으로 Chat을 자신의 OpenAI 호환 엔드포인트로 지정할 수 있지만 지원되지 않으며, 포럼 답변에 따르면 엔드포인트는 공개 HTTPS로 접근할 수 있어야 하고(localhost 불가), Tab 자동완성은 설정과 관계없이 로컬에서 실행되지 않습니다.
+- Cursor의 개발사 Anysphere Inc.는 600억 달러 규모로 보도된 전액 주식 거래로 SpaceX에 인수되었고, 2026년 8월 14일에 종결되었으며 SEC Form 8-K 제출 서류로 확인됩니다. SpaceX는 2026년 11월 30일 제품을 Grok Build로 개명했습니다.
+- Cursor는 이제 Grok Build라고 불립니까?
+- 예. SpaceX는 2026년 11월 30일 Cursor가 Grok Build가 된다고 발표했습니다. Cursor 데스크톱 앱은 이제 Grok Build 데스크톱 앱이며, Cursor 로고는 유지되고, cursor.com 페이지는 grok.com으로 리디렉션됩니다. 발표에서는 서드파티 모델을 포함한 앱의 핵심 경험이 그대로라고 설명합니다.
+- localhost가 Cursor의 기본 URL로 작동하지 않는 이유는 무엇입니까?
+- 한 포럼 답변에 따르면 자신의 키를 쓰는 모든 요청은 프롬프트를 구성하기 위해 Cursor 서버를 거치므로 localhost와 로컬 네트워크 주소에는 접근할 수 없습니다. 우회 방법은 로컬 서버를 공개 HTTPS 주소로 노출하는 것인데, 요청이 여전히 Cursor 서버를 거치므로 터널을 써도 구성이 비공개나 오프라인이 되지는 않습니다.
+- 사용량이 제한된 무료 등급이 있습니다. 유료 요금제는 Plus(월 8달러), Premium(30달러), Super(100달러), Ultra(200달러)입니다([grok.com/pricing](https://grok.com/pricing) 기준). 서드파티 모델은 별도로 청구됩니다. Pro와 Pro+는 기존 고객용 레거시 요금제입니다. Premium, Super, Ultra 팀 시트는 해당 개인 요금제와 같은 가격입니다.
+- 예, 공식적으로 지원합니다([docs.grok.com](https://docs.grok.com/build/agents-window/mcp) 기준). 에이전트는 MCP 도구를 호출할 수 있으며, 프로젝트 수준의 `.cursor/mcp.json` 또는 전역 `~/.cursor/mcp.json` 파일로 설정합니다.
+- https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+- https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy
+- https://cursor.com/changelog
+- Grok Build 변경 내역(구 Cursor)
+- 벤더의 릴리스 노트입니다. 가장 최근 항목 "Multiplayer Agents Everywhere you Work"는 2026년 12월 7일자입니다.
+- https://grok.com/news/cursor-is-now-grok-build
+- Grok Build: Cursor는 이제 Grok Build
+- 이름 변경과 달라지지 않는 점을 설명한 2026년 11월 30일자 SpaceX 발표입니다.
+- https://grok.com/product/build
+- 지원 플랫폼(macOS, Linux, Windows)과 지원 모델 계열을 나열한 벤더의 제품 페이지입니다.
+- https://forum.cursor.com/t/connecting-local-ai-server-to-cursor-does-not-work/152940
+- Cursor 포럼: 로컬 AI 서버 연결이 작동하지 않음
+- 이 포럼 스레드의 사용자 답변(2026년 2월 25일)은 자신의 키를 쓰는 요청이 Cursor 서버를 거치므로 localhost와 로컬 네트워크 주소는 작동하지 않는다고 밝힙니다.
+- https://ngrok.com/docs/ai-gateway/agents/cursor
+- ngrok 문서: ngrok AI Gateway로 Cursor 사용하기
+- Tab은 사용자 지정 엔드포인트에 도달하지 않으며 Agent와 Edit도 Cursor 자체 모델에 의존한다고 밝히는, 서드파티 게이트웨이 업체의 가이드입니다.
