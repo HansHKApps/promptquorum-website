@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AI agent memory engine',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory is a free, open-source, self-hosted memory engine that gives AI agents and LLM applications durable, temporal, governed memory across sessions, rather than working as a plain vector database or RAG pipeline.** Built by CaviraOSS ([github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)) and licensed Apache 2.0, it stores what was true at specific points in time, tracks how facts change, and exposes that memory to tools like Claude Desktop, GitHub Copilot, Codex, and n8n through a TypeScript library, a Python HTTP client, a CLI, a REST API, and MCP.',
+    leadAnswerBlock: '**LongMemory is a free, open-source, self-hosted memory runtime that gives AI agents durable, temporal memory across sessions, rather than working as a plain vector database or RAG pipeline.** Built by CaviraOSS under Apache 2.0; latest release V2.1.3 (December 10, 2026).',
     quickAnswerTop: {
       en: {
         question: 'What is LongMemory and how much does it cost?',
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'KI-Agent-Memory-Engine',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory ist eine kostenlose, quelloffene, selbst gehostete Memory-Engine, die KI-Agenten und LLM-Anwendungen dauerhaftes, zeitbewusstes, governance-fähiges Gedächtnis über Sitzungen hinweg gibt, statt als einfache Vektordatenbank oder RAG-Pipeline zu arbeiten.** Entwickelt von CaviraOSS ([github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)) und unter Apache 2.0 lizenziert, speichert es, was zu bestimmten Zeitpunkten wahr war, verfolgt, wie sich Fakten ändern, und macht dieses Gedächtnis Tools wie Claude Desktop, GitHub Copilot, Codex und n8n über eine TypeScript-Bibliothek, einen Python-HTTP-Client, eine CLI, eine REST-API und MCP zugänglich.',
+    leadAnswerBlock: '**LongMemory ist eine kostenlose, quelloffene, selbst gehostete Memory-Runtime, die KI-Agenten dauerhaftes, zeitbewusstes Gedächtnis über Sitzungen gibt – keine einfache Vektordatenbank und keine RAG-Pipeline.** Von CaviraOSS unter Apache 2.0; aktuelles Release V2.1.3 (10. Dezember 2026).',
     quickAnswerTop: {
       de: {
         question: 'Was ist LongMemory und was kostet es?',
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'moteur de mémoire agent IA',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory est un moteur de mémoire gratuit, open source et auto-hébergé qui donne aux agents IA et aux applications LLM une mémoire durable, temporelle et gouvernée entre les sessions, plutôt que de fonctionner comme une simple base de données vectorielle ou un pipeline RAG.** Développé par CaviraOSS ([github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)) et sous licence Apache 2.0, il stocke ce qui était vrai à des moments précis, suit l\'évolution des faits, et expose cette mémoire à des outils comme Claude Desktop, GitHub Copilot, Codex et n8n via une bibliothèque TypeScript, un client HTTP Python, une CLI, une API REST et MCP.',
+    leadAnswerBlock: '**LongMemory est un runtime de mémoire gratuit, open source et auto-hébergé qui donne aux agents IA une mémoire durable et temporelle d\'une session à l\'autre, et non une simple base vectorielle ou un pipeline RAG.** Développé par CaviraOSS sous Apache 2.0 ; dernière version V2.1.3 (10 décembre 2026).',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que LongMemory et combien ça coûte ?',
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AIエージェント メモリーエンジン',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemoryは無料・オープンソースの自己ホスト型メモリーエンジンで、単純なベクトルデータベースやRAGパイプラインとして動作するのではなく、AIエージェントやLLMアプリケーションにセッションをまたいだ永続的・時間認識型・ガバナンス対応の記憶を与えます。** CaviraOSS（[github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)）が開発し、Apache 2.0でライセンスされており、特定の時点で何が真実だったかを保存し、事実がどう変化したかを追跡し、その記憶をTypeScriptライブラリ、Python HTTPクライアント、CLI、REST API、MCPを通じてClaude Desktop、GitHub Copilot、Codex、n8nなどのツールに公開します。',
+    leadAnswerBlock: '**LongMemoryは、AIエージェントにセッションをまたぐ永続的で時間認識型のメモリーを与える、無料・オープンソースの自己ホスト型メモリーランタイムで、単なるベクトルデータベースやRAGパイプラインではありません。** CaviraOSS製、Apache 2.0、最新リリースはV2.1.3(2026年12月10日)。',
     quickAnswerTop: {
       ja: {
         question: 'LongMemoryとは何ですか、費用はいくらですか？',
@@ -1215,7 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AI智能体记忆引擎',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory是一款免费、开源、自托管的记忆引擎，为AI智能体和LLM应用提供跨会话的持久、时间感知、可治理记忆，而不是作为普通向量数据库或RAG管线运作。** 由CaviraOSS（[github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)）开发，采用Apache 2.0许可，它存储在特定时间点为真的信息，跟踪事实如何变化，并通过TypeScript库、Python HTTP客户端、CLI、REST API和MCP，将这一记忆能力开放给Claude Desktop、GitHub Copilot、Codex、n8n等工具。',
+    leadAnswerBlock: '**LongMemory是一款免费、开源、自托管的记忆运行时,为AI智能体提供跨会话的持久、时间感知记忆,而不是单纯的向量数据库或RAG流水线。** 由CaviraOSS以Apache 2.0发布,最新版本V2.1.3(2026年12月10日)。',
     quickAnswerTop: {
       zh: {
         question: 'LongMemory是什么，收费多少？',
@@ -1511,7 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'motor de memoria para agentes IA',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory es un motor de memoria gratuito, de código abierto y autoalojado que da a los agentes de IA y aplicaciones LLM memoria duradera, temporal y gobernada entre sesiones, en lugar de funcionar como una base de datos vectorial simple o un pipeline RAG.** Desarrollado por CaviraOSS ([github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)) y con licencia Apache 2.0, almacena lo que era cierto en momentos específicos, rastrea cómo cambian los hechos, y expone esa memoria a herramientas como Claude Desktop, GitHub Copilot, Codex y n8n a través de una librería TypeScript, un cliente HTTP de Python, una CLI, una API REST y MCP.',
+    leadAnswerBlock: '**LongMemory es un runtime de memoria gratuito, de código abierto y autoalojado que da a los agentes de IA memoria duradera y temporal entre sesiones, no una simple base de datos vectorial ni un pipeline RAG.** Creado por CaviraOSS con Apache 2.0; última versión V2.1.3 (10 de diciembre de 2026).',
     quickAnswerTop: {
       es: {
         question: '¿Qué es LongMemory y cuánto cuesta?',
@@ -1807,7 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'motor de memória para agentes IA',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory é um motor de memória gratuito, de código aberto e self-hosted que dá a agentes de IA e aplicações LLM memória duradoura, temporal e governada entre sessões, em vez de funcionar como um banco de dados vetorial simples ou um pipeline RAG.** Desenvolvido pela CaviraOSS ([github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)) e licenciado sob Apache 2.0, ele armazena o que era verdadeiro em momentos específicos, rastreia como os fatos mudam, e expõe essa memória a ferramentas como Claude Desktop, GitHub Copilot, Codex e n8n por meio de uma biblioteca TypeScript, um cliente HTTP em Python, uma CLI, uma API REST e MCP.',
+    leadAnswerBlock: '**O LongMemory é um runtime de memória gratuito, de código aberto e self-hosted que dá aos agentes de IA memória durável e temporal entre sessões, não um simples banco vetorial nem um pipeline RAG.** Criado pela CaviraOSS sob Apache 2.0; versão mais recente V2.1.3 (10 de dezembro de 2026).',
     quickAnswerTop: {
       pt: {
         question: 'O que é o LongMemory e quanto custa?',
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'محرك ذاكرة لوكلاء الذكاء الاصطناعي',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory هو محرك ذاكرة مجاني ومفتوح المصدر وذاتي الاستضافة يمنح وكلاء الذكاء الاصطناعي وتطبيقات النماذج اللغوية الكبيرة ذاكرة دائمة وزمنية وخاضعة للحوكمة عبر الجلسات، بدلاً من العمل كقاعدة بيانات متجهات بسيطة أو خط أنابيب RAG.** طورته CaviraOSS ([github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)) وهو مرخّص بموجب Apache 2.0، ويخزّن ما كان صحيحًا في نقاط زمنية محددة، ويتتبع كيفية تغيّر الحقائق، ويتيح هذه الذاكرة لأدوات مثل Claude Desktop وGitHub Copilot وCodex وn8n من خلال مكتبة TypeScript، وعميل HTTP بلغة Python، وواجهة سطر أوامر (CLI)، وواجهة REST API، وMCP.',
+    leadAnswerBlock: '**LongMemory بيئة ذاكرة مجانية ومفتوحة المصدر وذاتية الاستضافة تمنح وكلاء الذكاء الاصطناعي ذاكرة دائمة وزمنية عبر الجلسات، وليست مجرد قاعدة بيانات متجهية أو خط RAG.** من تطوير CaviraOSS بترخيص Apache 2.0؛ أحدث إصدار V2.1.3 (10 ديسمبر 2026).',
     quickAnswerTop: {
       ar: {
         question: 'ما هو LongMemory وكم تكلفته؟',
@@ -2399,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AI 에이전트 메모리 엔진',
       'longmemory-sdk install',
     ],
-    leadAnswerBlock: '**LongMemory는 무료 오픈소스 셀프 호스팅 메모리 엔진으로, 단순한 벡터 데이터베이스나 RAG 파이프라인처럼 작동하는 대신 AI 에이전트와 LLM 애플리케이션에 세션 간 지속적이고 시간에 따른 변화를 반영하며 거버넌스가 적용된 메모리를 제공합니다.** CaviraOSS([github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory))가 개발했고 Apache 2.0 라이선스가 적용되며, 특정 시점에 무엇이 사실이었는지를 저장하고 사실이 어떻게 변화했는지를 추적하며, TypeScript 라이브러리, Python HTTP 클라이언트, CLI, REST API, MCP를 통해 Claude Desktop, GitHub Copilot, Codex, n8n 같은 도구에 이 메모리를 제공합니다.',
+    leadAnswerBlock: '**LongMemory는 AI 에이전트에게 세션 간 지속적이고 시간 인식적인 메모리를 제공하는 무료 오픈소스 셀프 호스팅 메모리 런타임으로, 단순한 벡터 데이터베이스나 RAG 파이프라인이 아닙니다.** CaviraOSS가 Apache 2.0으로 공개했으며 최신 릴리스는 V2.1.3(2026년 12월 10일)입니다.',
     quickAnswerTop: {
       ko: {
         question: 'LongMemory란 무엇이며 비용은 얼마입니까?',

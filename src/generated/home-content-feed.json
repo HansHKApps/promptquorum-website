@@ -60428,7 +60428,7 @@
   {
     "lang": "en",
     "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
-    "excerpt": "LongMemory is a free, open-source, self-hosted memory engine (formerly OpenMemory) with 4,000+ GitHub stars. Here is how its temporal memory model works and who it fits.",
+    "excerpt": "LongMemory (CaviraOSS) is a free, open-source, self-hosted memory runtime for AI agents with temporal recall. See install steps, MCP support and fit.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/power-local-llm/longmemory-review",
@@ -60437,7 +60437,7 @@
   {
     "lang": "de",
     "title": "LongMemory Review: Eine zeitbewusste Memory-Engine für KI-Agenten",
-    "excerpt": "LongMemory ist eine kostenlose, quelloffene, selbst gehostete Memory-Engine (früher OpenMemory) mit über 4.000 GitHub-Stars. So funktioniert das zeitbewusste Memory-Modell, und dafür eignet es sich.",
+    "excerpt": "LongMemory von CaviraOSS: kostenlose, quelloffene, selbst gehostete Memory-Runtime für KI-Agenten mit zeitbewusstem Abruf. Installation, MCP, Eignung.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/de/power-local-llm/longmemory-review",
@@ -60446,7 +60446,7 @@
   {
     "lang": "fr",
     "title": "LongMemory Review : Un moteur de mémoire temporelle pour agents IA",
-    "excerpt": "LongMemory est un moteur de mémoire gratuit, open source et auto-hébergé (anciennement OpenMemory) avec plus de 4 000 étoiles GitHub. Voici comment fonctionne son modèle de mémoire temporelle et à qui il convient.",
+    "excerpt": "LongMemory (CaviraOSS) : runtime de mémoire gratuit, open source et auto-hébergé pour agents IA, avec rappel temporel. Installation, MCP, public visé.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/fr/power-local-llm/longmemory-review",
@@ -60455,7 +60455,7 @@
   {
     "lang": "ja",
     "title": "LongMemory レビュー：AIエージェント向け時間認識メモリーエンジン",
-    "excerpt": "LongMemoryは無料・オープンソースの自己ホスト型メモリーエンジン（旧OpenMemory）で、GitHubスターは4,000超。その時間認識メモリーモデルの仕組みと、向いている人を解説します。",
+    "excerpt": "LongMemoryは無料・オープンソースの自己ホスト型メモリーエンジン（旧OpenMemory）です。時間認識メモリーモデルの仕組み、インストール方法、向いている人を解説します。",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/ja/power-local-llm/longmemory-review",
@@ -60464,7 +60464,7 @@
   {
     "lang": "zh",
     "title": "LongMemory 评测：面向AI智能体的时间感知记忆引擎",
-    "excerpt": "LongMemory是一款免费、开源、自托管的记忆引擎（前身为OpenMemory），GitHub星标超过4,000。本文介绍其时间感知记忆模型的工作方式及适用人群。",
+    "excerpt": "LongMemory是一款免费、开源、自托管的AI智能体记忆引擎(前身为OpenMemory)。本文介绍其时间感知记忆模型的工作方式、安装方法及适用人群。",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/zh/power-local-llm/longmemory-review",
@@ -60473,7 +60473,7 @@
   {
     "lang": "es",
     "title": "LongMemory Review: Un motor de memoria temporal para agentes de IA",
-    "excerpt": "LongMemory es un motor de memoria gratuito, de código abierto y autoalojado (antes OpenMemory) con más de 4.000 estrellas en GitHub. Así funciona su modelo de memoria temporal y a quién le conviene.",
+    "excerpt": "LongMemory (CaviraOSS): runtime de memoria gratuito, open source y autoalojado para agentes de IA, con recuperación temporal. Instalación, MCP y uso ideal.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/es/power-local-llm/longmemory-review",
@@ -60482,7 +60482,7 @@
   {
     "lang": "pt",
     "title": "LongMemory Review: Um motor de memória temporal para agentes de IA",
-    "excerpt": "LongMemory é um motor de memória gratuito, de código aberto e self-hosted (antes OpenMemory) com mais de 4.000 estrelas no GitHub. Veja como funciona seu modelo de memória temporal e para quem ele é indicado.",
+    "excerpt": "LongMemory (CaviraOSS): runtime de memória gratuito, open source e self-hosted para agentes de IA, com recuperação temporal. Instalação, MCP e público.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/pt/power-local-llm/longmemory-review",
@@ -60491,7 +60491,7 @@
   {
     "lang": "ar",
     "title": "مراجعة LongMemory: محرك ذاكرة زمنية لوكلاء الذكاء الاصطناعي",
-    "excerpt": "LongMemory محرك ذاكرة مجاني ومفتوح المصدر وذاتي الاستضافة (كان يُعرف سابقًا باسم OpenMemory) حصل على أكثر من 4,000 نجمة على GitHub. إليك كيف يعمل نموذج الذاكرة الزمنية الخاص به ولمن يناسب.",
+    "excerpt": "LongMemory محرك ذاكرة مجاني ومفتوح المصدر وذاتي الاستضافة لوكلاء الذكاء الاصطناعي (سابقًا OpenMemory). التثبيت ونموذج الذاكرة الزمنية ولمن يناسب.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/ar/power-local-llm/longmemory-review",
@@ -60500,7 +60500,7 @@
   {
     "lang": "ko",
     "title": "LongMemory 리뷰: AI 에이전트를 위한 시간 인식 메모리 엔진",
-    "excerpt": "LongMemory는 GitHub 스타 4,000개 이상을 받은 무료 오픈소스 셀프 호스팅 메모리 엔진(이전 이름 OpenMemory)입니다. 시간 인식 메모리 모델의 작동 방식과 적합한 사용자를 소개합니다.",
+    "excerpt": "LongMemory는 무료 오픈소스 셀프 호스팅 AI 에이전트 메모리 엔진(이전 이름 OpenMemory)입니다. 시간 인식 메모리 모델, 설치 방법, 적합한 대상을 설명합니다.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/ko/power-local-llm/longmemory-review",

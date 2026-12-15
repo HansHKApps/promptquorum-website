@@ -481,3 +481,267 @@
 - 예, SQLite 저장소를 사용할 때입니다. README에 따르면 같은 데이터베이스를 다시 열면 노드, 엔터티, 엣지, 시간 이력, 수명 주기 상태가 복원되므로 에이전트는 이후 세션에서 이전 사실을 회상할 수 있습니다. 인메모리 모드는 데이터베이스가 필요 없지만 프로세스가 끝나면 유지되지 않습니다.
 - Apache 2.0 라이선스가 적용되고 스타 
 - 개 이상을 보유한, 활발히 유지 관리되는 공식 소스 코드 저장소입니다.
+
+## 2026-12-15 (vs 012f34b26)
+- @/lib/power-local-llm/app-facts
+- LongMemory Review 2026: Open-Source Agent Memory Runtime
+- LongMemory (CaviraOSS) is a free, open-source, self-hosted memory runtime for AI agents with temporal recall. See install steps, MCP support and fit.
+- **LongMemory is a free, open-source, self-hosted memory runtime that gives AI agents durable, temporal memory across sessions, rather than working as a plain vector database or RAG pipeline.** Built by CaviraOSS under Apache 2.0; latest release V2.1.3 (December 10, 2026).
+- Integrates with Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify, and Flowise through MCP and plugin packs, per its README integration catalog
+-  GitHub stars; latest release V2.1.3 (December 10, 2026)
+- LongMemory is a free, open-source (Apache 2.0), self-hosted memory engine built by CaviraOSS — formerly published as OpenMemory — that gives AI agents and LLM applications durable, temporal, governed memory across sessions, with over 
+- Integrates with Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify, and Flowise, per its README integration catalog, plus a Model Context Protocol (MCP) server
+-  GitHub stars; latest release V2.1.3 (December 10, 2026)
+-  GitHub stars as of this review, with roughly 450 commits on its main branch
+- Storage-layer additions for self-hosted deployments, per the project\'s changelog. The README documents SQLite as the durable store and an in-memory mode; it does not document a pluggable vector-database backend.
+- Simplified the API surface with a zero-config `Memory()` class and a rewritten benchmark suite, per the project\'s own release notes — the last milestone before the 2.x series.
+- v2.0.1 — November 28, 2026: First 2.x release with MCP and Docker fixes
+- The release notes list MCP protocol and PostgreSQL parameter fixes, temporal-graph support in the MCP tools, Docker reliability fixes, MiniMax as an additional chat and embedding provider, and compatibility with MCP SDK 1.27 and later.
+- V2.1.3 — December 10, 2026: Latest release, recall bounds and security advisories
+- Fixes lost MCP saves, oversized recalls and slow writes on large stores, bounds the recall result when `k` is omitted, and, per the release notes, addresses five advisories listed on the project\'s GitHub security page.
+- This timeline reflects the project\'s public release notes as CaviraOSS published them, including entries dated while the project was still branded OpenMemory. The latest release is V2.1.3 (December 10, 2026); check the [GitHub releases page](https://github.com/CaviraOSS/LongMemory/releases) directl
+- Start the memory engine with `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest`, then point any of LongMemory\'s client libraries, its REST API, or the MCP server at that instance. This keeps the memory store on your own infrastructure rather than at a third-party memory-as-a-service prov
+- Positioned as local-first and self-hosted, with SQLite-backed persistence via its "Hydrograph" substrate; the README documents SQLite and in-memory stores and no pluggable vector-database backend.
+- Per its README integration catalog: Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify, and Flowise, plus any Model Context Protocol (MCP) compatible client through its MCP server.
+- How should I secure a self-hosted LongMemory server?
+- Per the README, the Docker example sets `LONGMEMORY_API_KEY`, MCP runs over stdio by default with no network exposure unless you enable `--mcp-http`, and the integrations are described as secret-free. The V2.1.3 release notes state that five advisories were addressed; review the project\'s [security
+- Is LongMemory an open-source memory runtime for AI agents?
+- Yes. LongMemory is a free, open-source (Apache 2.0) memory runtime for AI agents. It stores memory in SQLite, recalls it across sessions with strict, historical, associative and world-grounded modes, and is reachable through a TypeScript library, CLI, HTTP API, Python HTTP client and MCP server. Pro
+- Where is the LongMemory GitHub repository, and is there a Python SDK?
+- The source is at [github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory). For Python, `pip install longmemory-sdk` installs a zero-dependency HTTP client that talks to a self-hosted LongMemory server (default `http://127.0.0.1:7331`); per the README, the memory engine itself stays
+- Does LongMemory give AI agents persistent memory across sessions?
+- Yes, with the SQLite store. Per the README, reopening the same database restores nodes, entities, edges, temporal history and lifecycle state, so an agent can recall earlier facts in later sessions. The in-memory mode needs no database but does not persist after the process ends.
+- The canonical, actively maintained source code repository, Apache 2.0 licensed, with over 
+- LongMemory Review 2026: Memory-Runtime für KI-Agenten
+- LongMemory von CaviraOSS: kostenlose, quelloffene, selbst gehostete Memory-Runtime für KI-Agenten mit zeitbewusstem Abruf. Installation, MCP, Eignung.
+- **LongMemory ist eine kostenlose, quelloffene, selbst gehostete Memory-Runtime, die KI-Agenten dauerhaftes, zeitbewusstes Gedächtnis über Sitzungen gibt – keine einfache Vektordatenbank und keine RAG-Pipeline.** Von CaviraOSS unter Apache 2.0; aktuelles Release V2.1.3 (10. Dezember 2026).
+- Integriert sich über MCP und Plugin-Pakete mit Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify und Flowise, laut dem Integrationskatalog im README
+-  GitHub-Stars; aktuelles Release V2.1.3 (10. Dezember 2026)
+- LongMemory ist eine kostenlose, quelloffene (Apache 2.0), selbst gehostete Memory-Engine von CaviraOSS — früher als OpenMemory veröffentlicht —, die KI-Agenten und LLM-Anwendungen dauerhaftes, zeitbewusstes, governance-fähiges Gedächtnis über Sitzungen hinweg gibt, mit über 
+- Integriert sich mit Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify und Flowise, laut dem Integrationskatalog im README, plus einen Model-Context-Protocol-(MCP-)Server
+-  GitHub-Stars; aktuelles Release V2.1.3 (10. Dezember 2026)
+-  GitHub-Stars zum Zeitpunkt dieser Review, mit rund 450 Commits im Main-Branch
+- Laut Changelog des Projekts Ergänzungen an der Speicherschicht für Self-Hosting-Deployments. Das README dokumentiert SQLite als dauerhaften Speicher und einen In-Memory-Modus; ein austauschbares Vektordatenbank-Backend ist dort nicht dokumentiert.
+- Beta v1.3.0 — Memory()-Klasse ohne Konfiguration
+- Vereinfachte die API-Oberfläche mit einer konfigurationsfreien `Memory()`-Klasse und einer neu geschriebenen Benchmark-Suite, laut den Release Notes des Projekts — der letzte Meilenstein vor der 2.x-Reihe.
+- v2.0.1 — 28. November 2026: Erstes 2.x-Release mit MCP- und Docker-Fixes
+- Die Release Notes nennen Korrekturen am MCP-Protokoll und an PostgreSQL-Parametern, Temporal-Graph-Unterstützung in den MCP-Tools, Docker-Zuverlässigkeits-Fixes, MiniMax als zusätzlichen Chat- und Embedding-Anbieter sowie Kompatibilität mit MCP SDK 1.27 und neuer.
+- V2.1.3 — 10. Dezember 2026: Aktuelles Release, begrenzte Abrufe und Sicherheitshinweise
+- Behebt verlorene MCP-Speicherungen, überdimensionierte Abrufe und langsame Schreibvorgänge bei großen Speichern, begrenzt das Abrufergebnis, wenn `k` fehlt, und behebt laut Release Notes fünf auf der GitHub-Sicherheitsseite des Projekts gelistete Advisories.
+- Diese Zeitleiste gibt die öffentlichen Release Notes wieder, wie CaviraOSS sie veröffentlicht hat, einschließlich Einträgen aus der Zeit, als das Projekt noch als OpenMemory firmierte. Das aktuelle Release ist V2.1.3 (10. Dezember 2026); prüfen Sie die [GitHub releases page](https://github.com/Cavir
+- Starten Sie die Memory-Engine mit `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest` und richten Sie dann eine der Client-Bibliotheken von LongMemory, seine REST-API oder den MCP-Server auf diese Instanz aus. So bleibt der Gedächtnisspeicher auf Ihrer eigenen Infrastruktur, statt bei eine
+- Positioniert als local-first und selbst gehostet, mit SQLite-basierter Persistenz über das "Hydrograph"-Substrat; das README dokumentiert SQLite- und In-Memory-Speicher, aber kein austauschbares Vektordatenbank-Backend.
+- Laut Integrationskatalog im README: Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify und Flowise sowie jeder MCP-kompatible Client über den MCP-Server.
+- Wie sichere ich einen selbst gehosteten LongMemory-Server ab?
+- Laut README setzt das Docker-Beispiel `LONGMEMORY_API_KEY`, MCP läuft standardmäßig über stdio ohne Netzwerkfreigabe, solange Sie `--mcp-http` nicht aktivieren, und die Integrationen gelten als secret-frei. Die Release Notes zu V2.1.3 nennen fünf behobene Advisories; prüfen Sie die [security advisor
+- Ist LongMemory eine Open-Source-Memory-Runtime für KI-Agenten?
+- Ja. LongMemory ist eine kostenlose, quelloffene (Apache 2.0) Memory-Runtime für KI-Agenten. Sie speichert Erinnerungen in SQLite, ruft sie sitzungsübergreifend mit den Modi strict, historical, associative und world-grounded ab und ist über TypeScript-Bibliothek, CLI, HTTP-API, Python-HTTP-Client und
+- Wo liegt das LongMemory-GitHub-Repository, und gibt es ein Python-SDK?
+- Der Quellcode liegt unter [github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory). Für Python installiert `pip install longmemory-sdk` einen HTTP-Client ohne Abhängigkeiten, der mit einem selbst gehosteten LongMemory-Server spricht (Standard `http://127.0.0.1:7331`); laut README b
+- Gibt LongMemory KI-Agenten ein dauerhaftes Gedächtnis über Sitzungen hinweg?
+- Ja, mit dem SQLite-Speicher. Laut README stellt das erneute Öffnen derselben Datenbank Knoten, Entitäten, Kanten, zeitliche Historie und Lebenszyklus-Status wieder her, sodass ein Agent frühere Fakten in späteren Sitzungen abrufen kann. Der In-Memory-Modus braucht keine Datenbank, bleibt aber nach P
+- Das kanonische, aktiv gepflegte Quellcode-Repository, unter Apache 2.0 lizenziert, mit über 
+- LongMemory Review 2026 : runtime mémoire pour agents IA
+- LongMemory (CaviraOSS) : runtime de mémoire gratuit, open source et auto-hébergé pour agents IA, avec rappel temporel. Installation, MCP, public visé.
+- **LongMemory est un runtime de mémoire gratuit, open source et auto-hébergé qui donne aux agents IA une mémoire durable et temporelle d\'une session à l\'autre, et non une simple base vectorielle ou un pipeline RAG.** Développé par CaviraOSS sous Apache 2.0 ; dernière version V2.1.3 (10 décembre 202
+- S\'intègre via MCP et des packs de plugins avec Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify et Flowise, selon le catalogue d\'intégrations du README
+-  étoiles GitHub ; dernière version V2.1.3 (10 décembre 2026)
+- LongMemory est un moteur de mémoire gratuit, open source (Apache 2.0) et auto-hébergé développé par CaviraOSS — anciennement publié sous le nom OpenMemory — qui donne aux agents IA et applications LLM une mémoire durable, temporelle et gouvernée entre les sessions, avec plus de 
+- S\'intègre avec Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify et Flowise, selon le catalogue d\'intégrations du README, plus un serveur Model Context Protocol (MCP)
+-  étoiles GitHub ; dernière version V2.1.3 (10 décembre 2026)
+- Ampleur du dépôt : plus de 
+-  étoiles GitHub au moment de cette review, avec environ 450 commits sur sa branche principale
+- Ajouts à la couche de stockage pour les déploiements auto-hébergés, selon le changelog du projet. Le README documente SQLite comme stockage durable et un mode en mémoire ; il ne documente pas de backend de base de données vectorielle interchangeable.
+- A simplifié la surface d\'API avec une classe `Memory()` sans configuration et une suite de benchmarks réécrite, selon les notes de version du projet — le dernier jalon avant la série 2.x.
+- v2.0.1 — 28 novembre 2026 : première version 2.x avec correctifs MCP et Docker
+- Les notes de version mentionnent des correctifs du protocole MCP et des paramètres PostgreSQL, la prise en charge du graphe temporel dans les outils MCP, des correctifs de fiabilité Docker, MiniMax comme fournisseur supplémentaire de chat et d\'embeddings, et la compatibilité avec MCP SDK 1.27 et ul
+- V2.1.3 — 10 décembre 2026 : dernière version, rappels bornés et avis de sécurité
+- Corrige des sauvegardes MCP perdues, des rappels surdimensionnés et des écritures lentes sur de grands stores, borne le résultat du rappel lorsque `k` est omis et, selon les notes de version, traite cinq avis répertoriés sur la page de sécurité GitHub du projet.
+- Cette chronologie reprend les notes de version publiques telles que CaviraOSS les a publiées, y compris des entrées datées de l\'époque où le projet s\'appelait encore OpenMemory. La dernière version est V2.1.3 (10 décembre 2026) ; consultez directement la [GitHub releases page](https://github.com/C
+- Démarrez le moteur de mémoire avec `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest`, puis pointez n\'importe laquelle des bibliothèques client de LongMemory, son API REST ou le serveur MCP vers cette instance. Cela garde le stockage de la mémoire sur votre propre infrastructure plutôt q
+- Positionné comme local-first et auto-hébergé, avec une persistance basée sur SQLite via son substrat « Hydrograph » ; le README documente les stockages SQLite et en mémoire, sans backend de base de données vectorielle interchangeable.
+- Selon le catalogue d\'intégrations du README : Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify et Flowise, ainsi que tout client compatible Model Context Protocol (MCP) via son serveur MCP.
+- Comment sécuriser un serveur LongMemory auto-hébergé ?
+- Selon le README, l\'exemple Docker définit `LONGMEMORY_API_KEY`, MCP fonctionne par défaut via stdio sans exposition réseau sauf si vous activez `--mcp-http`, et les intégrations sont décrites comme sans secret. Les notes de version V2.1.3 indiquent que cinq avis ont été traités ; consultez les [sec
+- LongMemory est-il un runtime de mémoire open source pour agents IA ?
+- Oui. LongMemory est un runtime de mémoire gratuit et open source (Apache 2.0) pour agents IA. Il stocke la mémoire dans SQLite, la restitue d\'une session à l\'autre avec les modes strict, historical, associative et world-grounded, et s\'utilise via une bibliothèque TypeScript, une CLI, une API HTTP
+- Où se trouve le dépôt GitHub de LongMemory, et existe-t-il un SDK Python ?
+- Le code source est sur [github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory). Pour Python, `pip install longmemory-sdk` installe un client HTTP sans dépendance qui dialogue avec un serveur LongMemory auto-hébergé (par défaut `http://127.0.0.1:7331`) ; selon le README, le moteur 
+- LongMemory donne-t-il aux agents IA une mémoire persistante entre les sessions ?
+- Oui, avec le stockage SQLite. Selon le README, rouvrir la même base restaure les nœuds, entités, arêtes, l\'historique temporel et l\'état de cycle de vie, de sorte qu\'un agent peut retrouver des faits antérieurs lors de sessions ultérieures. Le mode en mémoire n\'exige aucune base mais ne persiste
+- Le dépôt de code source canonique et activement maintenu, sous licence Apache 2.0, avec plus de 
+- LongMemoryレビュー2026:AIメモリー基盤
+- LongMemoryは無料・オープンソースの自己ホスト型メモリーエンジン（旧OpenMemory）です。時間認識メモリーモデルの仕組み、インストール方法、向いている人を解説します。
+- **LongMemoryは、AIエージェントにセッションをまたぐ永続的で時間認識型のメモリーを与える、無料・オープンソースの自己ホスト型メモリーランタイムで、単なるベクトルデータベースやRAGパイプラインではありません。** CaviraOSS製、Apache 2.0、最新リリースはV2.1.3(2026年12月10日)。
+- READMEの統合カタログによれば、MCPとプラグインパックを通じてClaude Code、Codex、Gemini CLI、OpenCode、GitHub Copilot、Cursor、Windsurf、Cline、Continue、n8n、Dify、Flowiseと連携します
+-  GitHubスター、最新リリースはV2.1.3(2026年12月10日)
+- LongMemoryはCaviraOSSが開発した無料・オープンソース（Apache 2.0）の自己ホスト型メモリーエンジンで — 以前はOpenMemoryとして公開されていました — AIエージェントやLLMアプリケーションにセッションをまたいだ永続的・時間認識型・ガバナンス対応の記憶を与え、GitHubスターは
+- READMEの統合カタログによれば、Claude Code、Codex、Gemini CLI、OpenCode、GitHub Copilot、Cursor、Windsurf、Cline、Continue、n8n、Dify、Flowiseと連携し、Model Context Protocol(MCP)サーバーも備えます
+-  GitHubスター、最新リリースはV2.1.3(2026年12月10日)
+- リポジトリ規模：このレビュー時点でGitHubスター
+- プロジェクトのチェンジログによれば、セルフホスト展開向けのストレージ層の追加。READMEは、永続ストアとしてSQLiteを、またインメモリーモードを記載しており、プラガブルなベクトルデータベースのバックエンドは記載していない。
+- Beta v1.3.0 — 設定不要のMemory()クラス
+- プロジェクト自身のリリースノートによれば、設定不要の`Memory()`クラスと書き直したベンチマークスイートでAPIを簡素化しました。2.xシリーズ前の最後のマイルストーンです。
+- v2.0.1 — 2026年11月28日:MCPとDockerの修正を含む最初の2.xリリース
+- リリースノートには、MCPプロトコルとPostgreSQLパラメータの修正、MCPツールでの時間グラフ対応、Dockerの信頼性改善、チャット・埋め込みプロバイダーとしてのMiniMax追加、MCP SDK 1.27以降への対応が記載されています。
+- V2.1.3 — 2026年12月10日:最新リリース、想起の上限設定とセキュリティアドバイザリ
+- 大規模ストアでのMCP保存の欠落、過大な想起、書き込みの遅さを修正し、`k`を省略した際の想起結果に上限を設け、リリースノートによればプロジェクトのGitHubセキュリティページに載る5件のアドバイザリに対処しています。
+- このタイムラインは、CaviraOSSが公開したリリースノートに基づきます。プロジェクトがまだOpenMemoryと呼ばれていた時期の項目も含みます。最新リリースはV2.1.3(2026年12月10日)です。より新しいものは[GitHub releases page](https://github.com/CaviraOSS/LongMemory/releases)で直接確認してください。上記の日付はプロジェクト自身の記録であり、独自に再検証した事実ではありません。
+- `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest` でメモリーエンジンを起動し、LongMemoryのクライアントライブラリ、REST API、またはMCPサーバーのいずれかをそのインスタンスに向けます。これにより、メモリーストアはサードパーティのメモリー・アズ・ア・サービス提供元ではなく自社のインフラに置かれます。ただし、埋め込みのために送信されるテキストは、設定した埋め込みプロバイダーに送られます。
+- ローカルファーストかつ自己ホスト型と位置づけられ、「Hydrograph」基盤によるSQLiteベースの永続化を行う。READMEにはSQLiteとインメモリーのストアが記載され、プラガブルなベクトルデータベースのバックエンドは記載されていない。
+- READMEの統合カタログによれば、Claude Code、Codex、Gemini CLI、OpenCode、GitHub Copilot、Cursor、Windsurf、Cline、Continue、n8n、Dify、Flowiseに加え、MCPサーバーを通じてModel Context Protocol(MCP)対応のあらゆるクライアントと連携できます。
+- セルフホストのLongMemoryサーバーはどう保護すればよいですか?
+- READMEによれば、Dockerの例では`LONGMEMORY_API_KEY`を設定し、MCPは既定でstdio経由で動作し`--mcp-http`を有効にしない限りネットワークに公開されず、各統合はシークレット不要と説明されています。V2.1.3のリリースノートには5件のアドバイザリに対処したとあります。プロジェクトの[security advisories](https://github.com/CaviraOSS/LongMemory/security/advisories)を確認し、サーバーを最新に保ってください。PromptQuorumはLongMemoryのセキュリティテストを
+- LongMemoryはAIエージェント向けのオープンソースのメモリーランタイムですか?
+- はい。LongMemoryは、AIエージェント向けの無料・オープンソース(Apache 2.0)のメモリーランタイムです。メモリーをSQLiteに保存し、strict、historical、associative、world-groundedの各モードでセッションをまたいで想起し、TypeScriptライブラリ、CLI、HTTP API、Python HTTPクライアント、MCPサーバーから利用できます。PromptQuorumは想起性能のベンチマークを行っていません。
+- LongMemoryのGitHubリポジトリはどこで、Python SDKはありますか?
+- ソースコードは[github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)にあります。Pythonでは`pip install longmemory-sdk`で、セルフホストのLongMemoryサーバー(既定は`http://127.0.0.1:7331`)と通信する依存なしのHTTPクライアントをインストールできます。READMEによれば、メモリーエンジン本体はTypeScriptのサービス側に残ります。
+- LongMemoryはAIエージェントにセッションをまたぐ永続メモリーを与えますか?
+- はい、SQLiteストアを使う場合です。READMEによれば、同じデータベースを開き直すとノード、エンティティ、エッジ、時間的な履歴、ライフサイクル状態が復元され、エージェントは後のセッションで以前の事実を想起できます。インメモリーモードはデータベース不要ですが、プロセス終了後は保持されません。
+- Apache 2.0ライセンスの、正規かつ活発に保守されているソースコードリポジトリ。スター数
+- LongMemory评测2026:AI智能体记忆运行时
+- LongMemory是一款免费、开源、自托管的AI智能体记忆引擎(前身为OpenMemory)。本文介绍其时间感知记忆模型的工作方式、安装方法及适用人群。
+- **LongMemory是一款免费、开源、自托管的记忆运行时,为AI智能体提供跨会话的持久、时间感知记忆,而不是单纯的向量数据库或RAG流水线。** 由CaviraOSS以Apache 2.0发布,最新版本V2.1.3(2026年12月10日)。
+- 根据README的集成目录,通过MCP和插件包与Claude Code、Codex、Gemini CLI、OpenCode、GitHub Copilot、Cursor、Windsurf、Cline、Continue、n8n、Dify和Flowise集成
+-  GitHub星标;最新版本V2.1.3(2026年12月10日)
+- LongMemory是CaviraOSS开发的一款免费、开源（Apache 2.0）、自托管记忆引擎——此前以OpenMemory名义发布——为AI智能体和LLM应用提供跨会话的持久、时间感知、可治理记忆，GitHub星标超过
+- 根据README的集成目录,与Claude Code、Codex、Gemini CLI、OpenCode、GitHub Copilot、Cursor、Windsurf、Cline、Continue、n8n、Dify和Flowise集成,并提供Model Context Protocol(MCP)服务器
+-  GitHub星标;最新版本V2.1.3(2026年12月10日)
+- 据项目更新日志,为自托管部署增加了存储层方面的改进。README记载SQLite为持久化存储并提供内存模式,未记载可插拔的向量数据库后端。
+- Beta v1.3.0 — 零配置Memory()类
+- 根据项目自身的发布说明,通过零配置的`Memory()`类和重写的基准测试套件简化了API——这是2.x系列之前的最后一个里程碑。
+- v2.0.1 — 2026年11月28日:首个2.x版本,含MCP和Docker修复
+- 发布说明列出了MCP协议和PostgreSQL参数的修复、MCP工具中的时间图谱支持、Docker可靠性修复、新增MiniMax作为聊天和嵌入提供商,以及对MCP SDK 1.27及更高版本的兼容。
+- V2.1.3 — 2026年12月10日:最新版本,召回限制与安全公告
+- 修复了大型存储上MCP保存丢失、召回结果过大和写入缓慢的问题,在省略`k`时限制召回结果,并且根据发布说明,处理了项目GitHub安全页面列出的五项公告。
+- 本时间线反映CaviraOSS发布的公开发布说明,包括项目仍以OpenMemory命名时的条目。最新版本为V2.1.3(2026年12月10日);如需更新的版本,请直接查看[GitHub releases page](https://github.com/CaviraOSS/LongMemory/releases)。上述日期是项目自身的记录,并非独立重新核实的事实。
+- 使用`docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest`启动记忆引擎，然后将LongMemory的任一客户端库、其REST API或MCP服务器指向该实例。这样记忆存储就留在您自己的基础设施上,而不是第三方的记忆即服务提供商那里;为生成嵌入而发送的文本仍会发往您配置的嵌入提供商。
+- 定位为本地优先并自托管,通过其"Hydrograph"底层实现SQLite支撑的持久化;README记载了SQLite和内存存储,未记载可插拔的向量数据库后端。
+- 根据README的集成目录:Claude Code、Codex、Gemini CLI、OpenCode、GitHub Copilot、Cursor、Windsurf、Cline、Continue、n8n、Dify和Flowise,以及任何通过其MCP服务器连接的Model Context Protocol(MCP)兼容客户端。
+- 根据README,Docker示例设置了`LONGMEMORY_API_KEY`,MCP默认通过stdio运行,除非启用`--mcp-http`否则不暴露网络,各集成被描述为无需密钥。V2.1.3的发布说明称已处理五项公告;请查看项目的[security advisories](https://github.com/CaviraOSS/LongMemory/security/advisories)并保持服务器更新。PromptQuorum未对LongMemory进行安全测试。
+- LongMemory是面向AI智能体的开源记忆运行时吗?
+- 是的。LongMemory是面向AI智能体的免费开源(Apache 2.0)记忆运行时。它把记忆存入SQLite,以strict、historical、associative和world-grounded模式跨会话召回,并可通过TypeScript库、CLI、HTTP API、Python HTTP客户端和MCP服务器使用。PromptQuorum没有对其召回效果做基准测试。
+- LongMemory的GitHub仓库在哪里,有Python SDK吗?
+- 源代码位于[github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)。在Python中,`pip install longmemory-sdk`会安装一个零依赖的HTTP客户端,用于连接自托管的LongMemory服务器(默认`http://127.0.0.1:7331`);根据README,记忆引擎本身仍在TypeScript服务中。
+- LongMemory能让AI智能体跨会话拥有持久记忆吗?
+- 可以,使用SQLite存储时。根据README,重新打开同一数据库会恢复节点、实体、边、时间历史和生命周期状态,因此智能体可以在之后的会话中回忆之前的事实。内存模式无需数据库,但进程结束后不会保留。
+- 权威、持续维护的源代码仓库，采用Apache 2.0许可，星标超过
+- LongMemory Review 2026: runtime de memoria para agentes IA
+- LongMemory (CaviraOSS): runtime de memoria gratuito, open source y autoalojado para agentes de IA, con recuperación temporal. Instalación, MCP y uso ideal.
+- **LongMemory es un runtime de memoria gratuito, de código abierto y autoalojado que da a los agentes de IA memoria duradera y temporal entre sesiones, no una simple base de datos vectorial ni un pipeline RAG.** Creado por CaviraOSS con Apache 2.0; última versión V2.1.3 (10 de diciembre de 2026).
+- Se integra mediante MCP y paquetes de plugins con Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify y Flowise, según el catálogo de integraciones del README
+-  estrellas en GitHub; última versión V2.1.3 (10 de diciembre de 2026)
+- LongMemory es un motor de memoria gratuito, de código abierto (Apache 2.0) y autoalojado creado por CaviraOSS — antes publicado como OpenMemory — que da a agentes de IA y aplicaciones LLM memoria duradera, temporal y gobernada entre sesiones, con más de 
+- Se integra con Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify y Flowise, según el catálogo de integraciones del README, además de un servidor Model Context Protocol (MCP)
+-  estrellas en GitHub; última versión V2.1.3 (10 de diciembre de 2026)
+- Escala del repositorio: más de 
+-  estrellas en GitHub al momento de esta review, con aproximadamente 450 commits en su rama principal
+- Según el registro de cambios del proyecto, mejoras en la capa de almacenamiento para despliegues autoalojados. El README documenta SQLite como almacén duradero y un modo en memoria; no documenta un backend de base de datos vectorial intercambiable.
+- Simplificó la superficie de la API con una clase `Memory()` sin configuración y un conjunto de benchmarks reescrito, según las notas de versión del proyecto — el último hito antes de la serie 2.x.
+- v2.0.1 — 28 de noviembre de 2026: primera versión 2.x con correcciones de MCP y Docker
+- Las notas de versión mencionan correcciones del protocolo MCP y de parámetros de PostgreSQL, compatibilidad con el grafo temporal en las herramientas MCP, mejoras de fiabilidad de Docker, MiniMax como proveedor adicional de chat y embeddings, y compatibilidad con MCP SDK 1.27 y posteriores.
+- V2.1.3 — 10 de diciembre de 2026: última versión, recuperaciones acotadas y avisos de seguridad
+- Corrige guardados MCP perdidos, recuperaciones de tamaño excesivo y escrituras lentas en almacenes grandes, acota el resultado de la recuperación cuando se omite `k` y, según las notas de versión, atiende cinco avisos listados en la página de seguridad de GitHub del proyecto.
+- Esta cronología refleja las notas de versión públicas tal como las publicó CaviraOSS, incluidas entradas de cuando el proyecto aún se llamaba OpenMemory. La última versión es V2.1.3 (10 de diciembre de 2026); consulta directamente la [GitHub releases page](https://github.com/CaviraOSS/LongMemory/rel
+- Inicia el motor de memoria con `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest`, y luego apunta cualquiera de las librerías cliente de LongMemory, su API REST, o el servidor MCP a esa instancia. Esto mantiene el almacén de memoria en tu propia infraestructura en lugar de en un proveedor
+- Posicionado como local-first y autoalojado, con persistencia respaldada por SQLite a través de su sustrato "Hydrograph"; el README documenta almacenes SQLite y en memoria, sin backend de base de datos vectorial intercambiable.
+- Según el catálogo de integraciones del README: Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify y Flowise, además de cualquier cliente compatible con Model Context Protocol (MCP) mediante su servidor MCP.
+- ¿Cómo protejo un servidor LongMemory autoalojado?
+- Según el README, el ejemplo de Docker define `LONGMEMORY_API_KEY`, MCP funciona por stdio de forma predeterminada sin exposición a la red salvo que actives `--mcp-http`, y las integraciones se describen como libres de secretos. Las notas de la versión V2.1.3 indican que se atendieron cinco avisos; r
+- ¿Es LongMemory un runtime de memoria open source para agentes de IA?
+- Sí. LongMemory es un runtime de memoria gratuito y de código abierto (Apache 2.0) para agentes de IA. Guarda la memoria en SQLite, la recupera entre sesiones con los modos strict, historical, associative y world-grounded, y se usa mediante biblioteca TypeScript, CLI, API HTTP, cliente HTTP de Python
+- ¿Dónde está el repositorio de GitHub de LongMemory y hay un SDK de Python?
+- El código fuente está en [github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory). Para Python, `pip install longmemory-sdk` instala un cliente HTTP sin dependencias que se comunica con un servidor LongMemory autoalojado (por defecto `http://127.0.0.1:7331`); según el README, el mo
+- ¿LongMemory da a los agentes de IA memoria persistente entre sesiones?
+- Sí, con el almacén SQLite. Según el README, reabrir la misma base de datos restaura nodos, entidades, aristas, historial temporal y estado del ciclo de vida, de modo que un agente puede recordar hechos anteriores en sesiones posteriores. El modo en memoria no necesita base de datos, pero no persiste
+- El repositorio de código fuente canónico y activamente mantenido, con licencia Apache 2.0, con más de 
+- LongMemory Review 2026: runtime de memória para agentes IA
+- LongMemory (CaviraOSS): runtime de memória gratuito, open source e self-hosted para agentes de IA, com recuperação temporal. Instalação, MCP e público.
+- **O LongMemory é um runtime de memória gratuito, de código aberto e self-hosted que dá aos agentes de IA memória durável e temporal entre sessões, não um simples banco vetorial nem um pipeline RAG.** Criado pela CaviraOSS sob Apache 2.0; versão mais recente V2.1.3 (10 de dezembro de 2026).
+- Integra-se via MCP e pacotes de plugins com Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify e Flowise, segundo o catálogo de integrações do README
+-  estrelas no GitHub; versão mais recente V2.1.3 (10 de dezembro de 2026)
+- LongMemory é um motor de memória gratuito, de código aberto (Apache 2.0) e self-hosted criado pela CaviraOSS — publicado anteriormente como OpenMemory — que dá a agentes de IA e aplicações LLM memória duradoura, temporal e governada entre sessões, com mais de 
+- Integra-se com Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify e Flowise, segundo o catálogo de integrações do README, além de um servidor Model Context Protocol (MCP)
+-  estrelas no GitHub; versão mais recente V2.1.3 (10 de dezembro de 2026)
+- Escala do repositório: mais de 
+-  estrelas no GitHub no momento desta review, com cerca de 450 commits em sua branch principal
+- Segundo o changelog do projeto, melhorias na camada de armazenamento para implantações self-hosted. O README documenta o SQLite como armazenamento durável e um modo em memória; não documenta um backend de banco de dados vetorial plugável.
+- Beta v1.3.0 — classe Memory() sem configuração
+- Simplificou a superfície da API com uma classe `Memory()` sem configuração e uma suíte de benchmarks reescrita, segundo as notas de versão do projeto — o último marco antes da série 2.x.
+- v2.0.1 — 28 de novembro de 2026: primeira versão 2.x com correções de MCP e Docker
+- As notas de versão citam correções do protocolo MCP e de parâmetros do PostgreSQL, suporte a grafo temporal nas ferramentas MCP, correções de confiabilidade do Docker, MiniMax como provedor adicional de chat e embeddings, e compatibilidade com o MCP SDK 1.27 e posteriores.
+- V2.1.3 — 10 de dezembro de 2026: versão mais recente, recuperações limitadas e avisos de segurança
+- Corrige gravações MCP perdidas, recuperações grandes demais e escritas lentas em armazenamentos grandes, limita o resultado da recuperação quando `k` é omitido e, segundo as notas de versão, trata cinco avisos listados na página de segurança do GitHub do projeto.
+- Esta linha do tempo reflete as notas de versão públicas como a CaviraOSS as publicou, incluindo entradas datadas de quando o projeto ainda se chamava OpenMemory. A versão mais recente é a V2.1.3 (10 de dezembro de 2026); consulte diretamente a [GitHub releases page](https://github.com/CaviraOSS/Long
+- Inicie o motor de memória com `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest`, e então aponte qualquer uma das bibliotecas cliente do LongMemory, sua API REST, ou o servidor MCP para essa instância. Isso mantém o armazenamento de memória na sua própria infraestrutura, em vez de em um p
+- Posicionado como local-first e self-hosted, com persistência apoiada por SQLite via seu substrato "Hydrograph"; o README documenta armazenamentos SQLite e em memória, sem backend de banco de dados vetorial plugável.
+- Segundo o catálogo de integrações do README: Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify e Flowise, além de qualquer cliente compatível com Model Context Protocol (MCP) por meio do servidor MCP.
+- Como proteger um servidor LongMemory hospedado por conta própria?
+- Segundo o README, o exemplo de Docker define `LONGMEMORY_API_KEY`, o MCP roda por stdio por padrão sem exposição à rede, a menos que você ative `--mcp-http`, e as integrações são descritas como livres de segredos. As notas da versão V2.1.3 informam que cinco avisos foram tratados; consulte os [secur
+- O LongMemory é um runtime de memória open source para agentes de IA?
+- Sim. O LongMemory é um runtime de memória gratuito e de código aberto (Apache 2.0) para agentes de IA. Ele guarda a memória em SQLite, a recupera entre sessões com os modos strict, historical, associative e world-grounded e é acessível por biblioteca TypeScript, CLI, API HTTP, cliente HTTP Python e 
+- Onde fica o repositório do LongMemory no GitHub e existe um SDK Python?
+- O código-fonte está em [github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory). Para Python, `pip install longmemory-sdk` instala um cliente HTTP sem dependências que conversa com um servidor LongMemory auto-hospedado (padrão `http://127.0.0.1:7331`); segundo o README, o motor de 
+- O LongMemory dá memória persistente aos agentes de IA entre sessões?
+- Sim, com o armazenamento SQLite. Segundo o README, reabrir o mesmo banco restaura nós, entidades, arestas, histórico temporal e estado do ciclo de vida, de modo que um agente pode lembrar fatos anteriores em sessões posteriores. O modo em memória não precisa de banco de dados, mas não persiste após 
+- O repositório de código-fonte canônico e ativamente mantido, licenciado sob Apache 2.0, com mais de 
+- مراجعة LongMemory 2026: ذاكرة مفتوحة المصدر للوكلاء
+- LongMemory محرك ذاكرة مجاني ومفتوح المصدر وذاتي الاستضافة لوكلاء الذكاء الاصطناعي (سابقًا OpenMemory). التثبيت ونموذج الذاكرة الزمنية ولمن يناسب.
+- **LongMemory بيئة ذاكرة مجانية ومفتوحة المصدر وذاتية الاستضافة تمنح وكلاء الذكاء الاصطناعي ذاكرة دائمة وزمنية عبر الجلسات، وليست مجرد قاعدة بيانات متجهية أو خط RAG.** من تطوير CaviraOSS بترخيص Apache 2.0؛ أحدث إصدار V2.1.3 (10 ديسمبر 2026).
+- يتكامل عبر MCP وحزم الإضافات مع Claude Code وCodex وGemini CLI وOpenCode وGitHub Copilot وCursor وWindsurf وCline وContinue وn8n وDify وFlowise، بحسب كتالوج التكاملات في README
+-  نجمة على GitHub؛ أحدث إصدار V2.1.3 (10 ديسمبر 2026)
+- LongMemory محرك ذاكرة مجاني ومفتوح المصدر (Apache 2.0) وذاتي الاستضافة طورته CaviraOSS — وكان يُنشر سابقًا باسم OpenMemory — يمنح وكلاء الذكاء الاصطناعي وتطبيقات النماذج اللغوية الكبيرة ذاكرة دائمة وزمنية وخاضعة للحوكمة عبر الجلسات، بأكثر من 
+- يتكامل مع Claude Code وCodex وGemini CLI وOpenCode وGitHub Copilot وCursor وWindsurf وCline وContinue وn8n وDify وFlowise، بحسب كتالوج التكاملات في README، إضافةً إلى خادم Model Context Protocol (MCP)
+-  نجمة على GitHub؛ أحدث إصدار V2.1.3 (10 ديسمبر 2026)
+-  نجمة على GitHub حتى وقت كتابة هذه المراجعة، وبنحو 450 التزامًا (commits) في فرعه الرئيسي
+- وفق سجل تغييرات المشروع، إضافات إلى طبقة التخزين لعمليات النشر ذاتية الاستضافة. يوثّق README قاعدة SQLite كمخزن دائم ووضع الذاكرة الداخلية، ولا يوثّق خلفية قاعدة بيانات متجهية قابلة للتوصيل.
+- Beta v1.3.0 — فئة Memory() دون إعداد
+- بسّط واجهة البرمجة بفئة `Memory()` لا تحتاج إلى إعداد ومجموعة معايير أُعيدت كتابتها، بحسب ملاحظات إصدار المشروع — وهو آخر محطة قبل سلسلة 2.x.
+- v2.0.1 — 28 نوفمبر 2026: أول إصدار 2.x مع إصلاحات MCP وDocker
+- تذكر ملاحظات الإصدار إصلاحات لبروتوكول MCP ومعاملات PostgreSQL، ودعم الرسم البياني الزمني في أدوات MCP، وإصلاحات موثوقية Docker، وإضافة MiniMax كمزوّد إضافي للمحادثة والتضمين، والتوافق مع MCP SDK 1.27 وما بعده.
+- V2.1.3 — 10 ديسمبر 2026: أحدث إصدار، استرجاع محدود وتنبيهات أمنية
+- يصلح عمليات حفظ MCP المفقودة والاسترجاعات المفرطة الحجم والكتابة البطيئة على المخازن الكبيرة، ويحدّ نتيجة الاسترجاع عند إغفال `k`، ويعالج بحسب ملاحظات الإصدار خمسة تنبيهات مدرجة في صفحة الأمان على GitHub الخاصة بالمشروع.
+- يعكس هذا الجدول الزمني ملاحظات الإصدار العامة كما نشرتها CaviraOSS، بما في ذلك مدخلات تعود إلى حين كان المشروع لا يزال باسم OpenMemory. أحدث إصدار هو V2.1.3 (10 ديسمبر 2026)؛ راجع [GitHub releases page](https://github.com/CaviraOSS/LongMemory/releases) مباشرة لمعرفة ما هو أحدث، واعتبر التواريخ أعلاه
+- ابدأ محرك الذاكرة بالأمر `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest`، ثم وجّه أيًا من مكتبات عميل LongMemory، أو واجهة REST API الخاصة به، أو خادم MCP إلى هذا المثيل (instance). يُبقي هذا مخزن الذاكرة على بنيتك التحتية بدل أن يكون لدى مزوّد ذاكرة كخدمة تابع لجهة خارجية؛ أما النص ال
+- يُوضع بوصفه محليًا أولًا وذاتي الاستضافة، مع استمرارية مدعومة بـ SQLite عبر ركيزة "Hydrograph"؛ ويوثّق README مخزنَي SQLite والذاكرة الداخلية دون خلفية قاعدة بيانات متجهية قابلة للتوصيل.
+- بحسب كتالوج التكاملات في README: Claude Code وCodex وGemini CLI وOpenCode وGitHub Copilot وCursor وWindsurf وCline وContinue وn8n وDify وFlowise، إضافةً إلى أي عميل متوافق مع Model Context Protocol (MCP) عبر خادم MCP الخاص به.
+- كيف أؤمّن خادم LongMemory المستضاف ذاتيًا؟
+- بحسب README، يضبط مثال Docker المتغير `LONGMEMORY_API_KEY`، ويعمل MCP عبر stdio افتراضيًا دون تعريض للشبكة ما لم تفعّل `--mcp-http`، وتوصف التكاملات بأنها بلا أسرار. وتذكر ملاحظات الإصدار V2.1.3 معالجة خمسة تنبيهات؛ راجع [security advisories](https://github.com/CaviraOSS/LongMemory/security/advisori
+- هل LongMemory بيئة ذاكرة مفتوحة المصدر لوكلاء الذكاء الاصطناعي؟
+- نعم. LongMemory بيئة ذاكرة مجانية ومفتوحة المصدر (Apache 2.0) لوكلاء الذكاء الاصطناعي. تحفظ الذاكرة في SQLite وتسترجعها بين الجلسات بأوضاع strict وhistorical وassociative وworld-grounded، ويمكن الوصول إليها عبر مكتبة TypeScript وواجهة سطر الأوامر وواجهة HTTP وعميل HTTP بلغة Python وخادم MCP. لم تُجر
+- أين مستودع LongMemory على GitHub، وهل توجد حزمة SDK لـ Python؟
+- الشيفرة المصدرية على [github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory). في Python يثبّت الأمر `pip install longmemory-sdk` عميل HTTP بلا اعتماديات يتحدث مع خادم LongMemory مستضاف ذاتيًا (الافتراضي `http://127.0.0.1:7331`)؛ وبحسب README يبقى محرك الذاكرة نفسه في خدمة TypeScri
+- هل يمنح LongMemory وكلاء الذكاء الاصطناعي ذاكرة دائمة عبر الجلسات؟
+- نعم، عند استخدام مخزن SQLite. بحسب README، تعيد إعادة فتح قاعدة البيانات نفسها العقد والكيانات والحواف والتاريخ الزمني وحالة دورة الحياة، فيستطيع الوكيل تذكّر حقائق سابقة في جلسات لاحقة. أما وضع الذاكرة الداخلية فلا يحتاج إلى قاعدة بيانات لكنه لا يحتفظ بالبيانات بعد انتهاء العملية.
+- المستودع الأساسي والمُصان بفعالية للشيفرة المصدرية، مرخّص بموجب Apache 2.0، وبه أكثر من 
+- LongMemory 리뷰 2026: AI 에이전트 메모리 런타임
+- LongMemory는 무료 오픈소스 셀프 호스팅 AI 에이전트 메모리 엔진(이전 이름 OpenMemory)입니다. 시간 인식 메모리 모델, 설치 방법, 적합한 대상을 설명합니다.
+- **LongMemory는 AI 에이전트에게 세션 간 지속적이고 시간 인식적인 메모리를 제공하는 무료 오픈소스 셀프 호스팅 메모리 런타임으로, 단순한 벡터 데이터베이스나 RAG 파이프라인이 아닙니다.** CaviraOSS가 Apache 2.0으로 공개했으며 최신 릴리스는 V2.1.3(2026년 12월 10일)입니다.
+- README의 통합 카탈로그에 따르면 MCP와 플러그인 팩을 통해 Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify, Flowise와 통합됩니다
+-  GitHub 스타, 최신 릴리스 V2.1.3(2026년 12월 10일)
+- LongMemory는 CaviraOSS가 개발한 무료 오픈소스(Apache 2.0) 셀프 호스팅 메모리 엔진으로 — 이전에는 OpenMemory라는 이름으로 배포되었으며 — AI 에이전트와 LLM 애플리케이션에 세션 간 지속적이고 시간에 따른 변화를 반영하며 거버넌스가 적용된 메모리를 제공하고, GitHub 스타 
+- README의 통합 카탈로그에 따르면 Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify, Flowise와 통합되며 Model Context Protocol(MCP) 서버도 제공합니다
+-  GitHub 스타, 최신 릴리스 V2.1.3(2026년 12월 10일)
+- 저장소 규모: 이 리뷰 작성 시점 기준 GitHub 스타 
+- 개 이상, 메인 브랜치 커밋 수는 약 450개입니다
+- 프로젝트 변경 이력에 따르면 셀프 호스팅 배포를 위한 스토리지 계층 개선이 이루어졌습니다. README는 SQLite를 영속 저장소로, 그리고 인메모리 모드를 기재하며, 플러그형 벡터 데이터베이스 백엔드는 기재하지 않습니다.
+- Beta v1.3.0 — 설정이 필요 없는 Memory() 클래스
+- 프로젝트 자체 릴리스 노트에 따르면 설정이 필요 없는 `Memory()` 클래스와 새로 작성한 벤치마크 스위트로 API를 단순화했습니다. 2.x 시리즈 이전의 마지막 이정표입니다.
+- v2.0.1 — 2026년 11월 28일: MCP·Docker 수정이 포함된 첫 2.x 릴리스
+- 릴리스 노트에는 MCP 프로토콜과 PostgreSQL 매개변수 수정, MCP 도구의 시간 그래프 지원, Docker 안정성 개선, 채팅·임베딩 제공자로 MiniMax 추가, MCP SDK 1.27 이상 호환이 기재되어 있습니다.
+- V2.1.3 — 2026년 12월 10일: 최신 릴리스, 회상 한도와 보안 권고
+- 대규모 저장소에서의 MCP 저장 누락, 과도한 회상, 느린 쓰기를 수정하고 `k`를 생략했을 때 회상 결과에 한도를 두며, 릴리스 노트에 따르면 프로젝트의 GitHub 보안 페이지에 나열된 권고 5건을 처리했습니다.
+- 이 타임라인은 CaviraOSS가 공개한 릴리스 노트를 반영하며, 프로젝트가 아직 OpenMemory로 불리던 시기의 항목도 포함합니다. 최신 릴리스는 V2.1.3(2026년 12월 10일)입니다. 더 새로운 버전은 [GitHub releases page](https://github.com/CaviraOSS/LongMemory/releases)에서 직접 확인하십시오. 위 날짜는 프로젝트 자체의 기록이며 독립적으로 재검증한 사실이 아닙니다.
+- `docker run -p 7331:7331 ghcr.io/caviraoss/longmemory:latest` 명령으로 메모리 엔진을 시작한 후, LongMemory의 클라이언트 라이브러리, REST API, 또는 MCP 서버를 이 인스턴스로 지정합니다. 이렇게 하면 메모리 저장소를 서드파티 메모리 서비스가 아니라 자체 인프라에 둘 수 있습니다. 다만 임베딩을 위해 전송되는 텍스트는 설정한 임베딩 제공자에게 계속 전달됩니다.
+- 로컬 우선(local-first) 및 셀프 호스팅으로 포지셔닝되며, "Hydrograph" 기반 구조를 통한 SQLite 기반 영속성을 제공합니다. README에는 SQLite와 인메모리 저장소가 기재되어 있고 플러그형 벡터 데이터베이스 백엔드는 기재되어 있지 않습니다.
+- README의 통합 카탈로그에 따르면 Claude Code, Codex, Gemini CLI, OpenCode, GitHub Copilot, Cursor, Windsurf, Cline, Continue, n8n, Dify, Flowise와 통합되며, MCP 서버를 통해 Model Context Protocol(MCP) 호환 클라이언트라면 무엇이든 연결할 수 있습니다.
+- 자체 호스팅 LongMemory 서버는 어떻게 보호해야 합니까?
+- README에 따르면 Docker 예시는 `LONGMEMORY_API_KEY`를 설정하고, MCP는 기본적으로 stdio로 동작하며 `--mcp-http`를 켜지 않는 한 네트워크에 노출되지 않고, 통합은 시크릿이 필요 없다고 설명됩니다. V2.1.3 릴리스 노트는 권고 5건을 처리했다고 밝힙니다. 프로젝트의 [security advisories](https://github.com/CaviraOSS/LongMemory/security/advisories)를 확인하고 서버를 최신으로 유지하십시오. PromptQuorum은 LongMe
+- LongMemory는 AI 에이전트용 오픈소스 메모리 런타임입니까?
+- 예. LongMemory는 AI 에이전트를 위한 무료 오픈소스(Apache 2.0) 메모리 런타임입니다. 메모리를 SQLite에 저장하고 strict, historical, associative, world-grounded 모드로 세션 간에 회상하며, TypeScript 라이브러리, CLI, HTTP API, Python HTTP 클라이언트, MCP 서버로 사용할 수 있습니다. PromptQuorum은 회상 성능을 벤치마크하지 않았습니다.
+- LongMemory의 GitHub 저장소는 어디이며 Python SDK가 있습니까?
+- 소스 코드는 [github.com/CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory)에 있습니다. Python에서는 `pip install longmemory-sdk`로 셀프 호스팅한 LongMemory 서버(기본 `http://127.0.0.1:7331`)와 통신하는 의존성 없는 HTTP 클라이언트를 설치합니다. README에 따르면 메모리 엔진 자체는 TypeScript 서비스에 남습니다.
+- LongMemory는 AI 에이전트에게 세션 간 지속 메모리를 제공합니까?
+- 예, SQLite 저장소를 사용할 때입니다. README에 따르면 같은 데이터베이스를 다시 열면 노드, 엔터티, 엣지, 시간 이력, 수명 주기 상태가 복원되므로 에이전트는 이후 세션에서 이전 사실을 회상할 수 있습니다. 인메모리 모드는 데이터베이스가 필요 없지만 프로세스가 끝나면 유지되지 않습니다.
+- Apache 2.0 라이선스가 적용되고 스타 
+- 개 이상을 보유한, 활발히 유지 관리되는 공식 소스 코드 저장소입니다.
