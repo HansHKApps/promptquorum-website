@@ -6,14 +6,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    last_full_refresh: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -28,9 +29,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'What Running a Local LLM Costs in Electricity — and Can Balcony Solar Offset It? (2026)',
     seoTitle: 'Local LLM Electricity Cost vs. Balcony Solar (2026)',
     intro:
-      'A GPU running a local LLM for a few hours a day costs real, calculable money — about $6.60/month in the US for a moderate 4-hour daily habit, or roughly $60/month if you run a power-hungry card 24/7. An 800W balcony solar system can comfortably cover the moderate case on a sunny summer day, but it cannot offset a heavy always-on rig, especially in winter. This guide walks through the exact math for common local-LLM hardware, compares US and German electricity costs, and sizes the balcony battery you would actually need — with the honest caveats about when solar genuinely helps and when it does not.',
+      'A GPU running a local LLM for a few hours a day costs real, calculable money — about $6.54/month in the US for a moderate 4-hour daily habit, or roughly $59/month if you run a power-hungry card 24/7. An 800W balcony solar system can comfortably cover the moderate case on a sunny summer day, but it cannot offset a heavy always-on rig, especially in winter. This guide walks through the exact math for common local-LLM hardware, compares US and German electricity costs, and sizes the balcony battery you would actually need — with the honest caveats about when solar genuinely helps and when it does not.',
     metaDescription:
-      'Local LLM electricity cost calculated: RTX 4090/3090/4070 and Mac mini M6 power draw, US ($0.184/kWh) and Germany (~€0.32/kWh) monthly cost, and whether an 800W balcony solar system can offset it.',
+      'Local LLM electricity cost: RTX 4090/3090/4070 and Mac mini M6 power draw, US (18.2¢/kWh) and Germany (37.3 ct/kWh) monthly cost, and balcony solar offset.',
     twitterDescription:
       'What a local LLM actually costs in electricity — RTX 4090/3090/4070 and Mac mini M6 power draw, US vs. Germany monthly cost, and whether 800W balcony solar can realistically offset it.',
     readTime: '10 min read',
@@ -45,12 +46,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local ai power consumption calculator',
     ],
     leadAnswerBlock:
-      '**A GPU idling and running a local LLM a few hours a day costs about $6.60/month in the US (1.2 kWh/day at 18.4¢/kWh) — a heavy 24/7 rig on an RTX 4090-class card costs roughly $60/month instead.** An 800W balcony solar system produces about 3–4.5 kWh on a sunny summer day but only about 0.5–1.5 kWh/day in winter, so it comfortably covers the moderate-use case in summer but cannot meaningfully offset a heavy always-on rig, in any season. Size your battery to your GPU\'s actual draw, not to the solar system\'s nameplate wattage.',
+      '**A GPU idling and running a local LLM a few hours a day costs about $6.54/month in the US (1.2 kWh/day at 18.2¢/kWh) — a heavy 24/7 rig on an RTX 4090-class card costs roughly $59/month instead.** An 800W balcony solar system produces about 3–4.5 kWh on a sunny summer day but only about 0.5–1.5 kWh/day in winter, so it comfortably covers the moderate-use case in summer but cannot meaningfully offset a heavy always-on rig, in any season. Size your battery to your GPU\'s actual draw, not to the solar system\'s nameplate wattage.',
     quickAnswerTop: {
       en: {
         question: 'How much does it cost in electricity to run a local LLM?',
         answer:
-          'A GPU running at 300W for 4 hours a day costs about $6.60/month in the US (1.2 kWh/day at 18.4¢/kWh) or roughly €11–15/month in Germany (1.2 kWh/day at 25–40 cents/kWh, depending on tariff). A GPU running 24/7 at 450W costs closer to $60/month in the US. An 800W balcony solar system can offset the moderate case in summer but not the heavy 24/7 case in any season.',
+          'A GPU running at 300W for 4 hours a day costs about $6.54/month in the US (1.2 kWh/day at 18.2¢/kWh) or roughly €13.40/month in Germany (1.2 kWh/day at 37.3 cents/kWh, depending on tariff). A GPU running 24/7 at 450W costs closer to $59/month in the US. An 800W balcony solar system can offset the moderate case in summer but not the heavy 24/7 case in any season.',
         bullets: [
           'RTX 4090: ~20–33W idle, up to 450W (TBP) under load',
           'RTX 3090: ~18–26W idle, ~350W under load',
@@ -58,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac mini M6: under 5W idle, up to ~55–74W during LLM inference',
           '800W balcony solar: ~3–4.5 kWh/day in summer, ~0.5–1.5 kWh/day in winter (Germany-sourced figures)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -73,7 +74,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Sources', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'A local LLM rig costs about $6.60/month in electricity for moderate 4-hour daily use, or roughly $60/month run 24/7 — an 800W balcony solar system can offset the moderate case in summer but not the heavy 24/7 case in any season.' },
+      { type: 'one-sentence', content: 'A local LLM rig costs about $6.54/month in electricity for moderate 4-hour daily use, or roughly $59/month run 24/7 — an 800W balcony solar system can offset the moderate case in summer but not the heavy 24/7 case in any season.' },
       { type: 'plain-terms', content: 'kWh (kilowatt-hour) is the unit your electricity bill is priced in — a 300-watt GPU running for 1 hour uses 0.3 kWh. Multiply watts by hours, divide by 1,000, then multiply by your electricity price per kWh to get the cost. Balcony solar output is measured the same way, so the two numbers can be compared directly.' },
     ],
     sections: {
@@ -82,9 +83,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Key Takeaways',
         isTldr: true,
         items: [
-          'A GPU running 4 hours/day at 300W costs about $6.60/month in the US (18.4¢/kWh) or roughly €11–15/month in Germany, depending on tariff',
-          'A GPU running 24/7 at 450W (RTX 4090-class) costs closer to $60/month in the US — nearly 10x the moderate-use case',
-          'Apple Silicon (Mac mini M6: under 5W idle, ~55–74W inference peak) costs a small fraction of a discrete-GPU rig to run',
+          'A GPU running 4 hours/day at 300W costs about $6.54/month in the US (18.2¢/kWh) or roughly €13.40/month in Germany, depending on tariff',
+          'A GPU running 24/7 at 450W (RTX 4090-class) costs closer to $59/month in the US — about 9x the moderate-use case',
+          'Apple Silicon (Mac mini M6: under 5W idle, ~55–74W stress-test peak) costs a small fraction of a discrete-GPU rig to run',
           'An 800W balcony solar system produces ~3–4.5 kWh on a sunny summer day but only ~0.5–1.5 kWh/day in winter — a roughly 3–7x seasonal swing',
           'Size your battery to your GPU\'s actual daily draw, not to the solar system\'s 800W nameplate rating — the two numbers are not comparable',
           'France\'s plug-in solar inverter limit is 800W, the same as Germany\'s — there is no separate, stricter French cap for this class of system',
@@ -101,28 +102,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Hardware': 'RTX 3090', 'Idle': '~18–26W', 'Load / Inference': '~350W' },
           { 'Hardware': 'RTX 4070', 'Idle': '10W', 'Load / Inference': '186W avg. (200W rated TDP)' },
           { 'Hardware': 'Mac mini M6', 'Idle': 'Under 5W', 'Load / Inference': 'Up to ~55–74W' },
-          { 'Hardware': 'MacBook Pro M4 Max', 'Idle': 'Low single digits', 'Load / Inference': '~40–80W inference; ~110W system peak' },
+          { 'Hardware': 'MacBook Pro M5 Max (14-inch)', 'Idle': 'Low single digits', 'Load / Inference': '~42W sustained; 96W peak for 1–2 s (stress test)' },
         ],
         items: [
           'RTX 4090: NVIDIA rates Total Board Power at 450W; independent measurements show idle draw between 18W (aggressive power-limited configs) and 33W (Founders Edition), and load can reach 400–600W depending on workload.',
           'RTX 3090: idle sits around 18–26W depending on display configuration; full load under gaming or inference workloads runs about 350W, with some measurements up to 365W.',
           'RTX 4070: NVIDIA\'s own published figures — 10W idle, 16W video playback, 186W average gaming draw — against a 200W rated TDP. Real-world peaks have measured up to 253W.',
           'Mac mini M4 (prior generation): independently measured at under 5W idle and up to ~65W during LLM inference (one measurement recorded a 50W peak specifically). A cluster of five Mac Minis running inference drew roughly 200W combined. The current Mac mini M6 measures similarly low at idle and up to ~55–74W under sustained load, per Notebookcheck\'s review.',
-          'MacBook Pro M4 Max: LLM inference specifically draws roughly 40–80W; the full system (including the display) peaks around 110W under the most demanding combined workload — Apple Silicon\'s 30–70W typical inference range is well under a discrete desktop GPU\'s 300W+.',
+          'MacBook Pro M5 Max (14-inch): Notebookcheck\'s March 2026 review measured about 96W peak and roughly 42W sustained in a CPU+GPU stress test in High Power mode, with the peak limits reached for only one or two seconds; LLM inference draw depends on the workload and was not measured there, but the sustained figures sit well under a discrete desktop GPU\'s 300W+.',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: 'What Does That Cost Per Month?',
         content:
-          '**The formula is the same everywhere: kWh = watts ÷ 1,000 × hours, then cost = kWh × your price per kWh.** US residential electricity averaged about 18.4¢/kWh in mid-2026 (EIA); German household electricity is far less uniform — new-customer tariffs run about 25–27 cents/kWh while the default "basic supply" (Grundversorgung) rate can run as high as 40 cents/kWh, with the household average landing around 31–32 cents/kWh.',
+          '**The formula is the same everywhere: kWh = watts ÷ 1,000 × hours, then cost = kWh × your price per kWh.** US residential electricity averaged 18.2¢/kWh in September 2026 (EIA, Electric Power Monthly Table 5.6.A); in Germany, BDEW reports an average household price of 37.3 cents/kWh for 2026 so far (October 2026 analysis, 3,500 kWh/year, new-customer and basic-supply tariffs weighted 78/22), and your own tariff can be lower or higher.',
         columns: ['Usage pattern', 'kWh/day', 'US cost/mo', 'Germany cost/mo'],
         rows: [
-          { 'Usage pattern': '300W, 4 hrs/day (moderate)', 'kWh/day': '1.2 kWh', 'US cost/mo': '~$6.60', 'Germany cost/mo': '~€11–15' },
-          { 'Usage pattern': '65W, 4 hrs/day (Mac mini M6)', 'kWh/day': '0.26 kWh', 'US cost/mo': '~$1.44', 'Germany cost/mo': '~€2.50–3.20' },
-          { 'Usage pattern': '450W, 24 hrs/day (heavy 24/7)', 'kWh/day': '10.8 kWh', 'US cost/mo': '~$59.60', 'Germany cost/mo': '~€100–130' },
+          { 'Usage pattern': '300W, 4 hrs/day (moderate)', 'kWh/day': '1.2 kWh', 'US cost/mo': '~$6.54', 'Germany cost/mo': '~€13.40' },
+          { 'Usage pattern': '65W, 4 hrs/day (Mac mini M6)', 'kWh/day': '0.26 kWh', 'US cost/mo': '~$1.42', 'Germany cost/mo': '~€2.90' },
+          { 'Usage pattern': '450W, 24 hrs/day (heavy 24/7)', 'kWh/day': '10.8 kWh', 'US cost/mo': '~$58.87', 'Germany cost/mo': '~€121' },
         ],
-        note: 'US figure uses the EIA-reported 18.4¢/kWh residential average (mid-2026); Germany figures use a 25–40 cent/kWh range reflecting real tariff spread, not a single rate — check your own bill for your actual rate before treating either number as exact.',
+        note: 'US figures use the EIA-reported 18.2¢/kWh residential average for September 2026; Germany figures use BDEW\'s 37.3 cents/kWh average for 2026 so far (October 2026) — check your own bill for your actual rate before treating either number as exact.',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -132,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Compare that to the moderate-use case above: 1.2 kWh/day of GPU draw. In summer, an 800W system\'s 3–4.5 kWh/day output covers that with real surplus left over for other household use. In winter, 0.5–1.5 kWh/day of solar output falls short of or barely matches 1.2 kWh/day of demand — the system stops being a meaningful offset for roughly a third of the year in most of Germany.',
           'For the heavy 24/7 case — 10.8 kWh/day — even summer\'s best-case 4.5 kWh/day covers well under half the load, and winter output covers a small fraction of it. Solar can meaningfully reduce the bill for a moderate, daytime-scheduled local-LLM habit. It does not turn a heavy always-on rig into a "green AI" setup, in any season.',
         ],
-        note: 'Skip pairing solar with a local-LLM rig if your usage is heavy and always-on — even the best-case summer output from the legal 800W plug-in limit covers well under half that load, and nothing close to it in winter. Solar is a genuine, meaningful offset for moderate, daytime-scheduled use; it is not a way to make 24/7 heavy inference "green."',
+        note: 'Skip pairing solar with a local-LLM rig if your usage is heavy and always-on — even the best-case summer output from the legal 800W plug-in limit covers well under half that load, and nothing close to it in winter. Solar is a genuine, meaningful offset for moderate, daytime-scheduled use; it is not a way to make 24/7 heavy inference "green." As a cross-check, the European Commission\'s PVGIS tool gives monthly averages of about 3.1–3.5 kWh/day (May–August) and 1.1–1.4 kWh/day (November–January) for 0.8 kWp of south-facing panels at 35° in Stuttgart; more panel wattage behind the 800W inverter raises those figures. This guide is general information, not legal or electrical advice: check the plug-in rules that apply where you live and have a qualified electrician confirm any installation.',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -144,8 +145,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Battery': 'BLUETTI AC180', 'Capacity': '1.15 kWh (1,152Wh)', 'Price': '$499' },
           { 'Battery': 'BLUETTI AC180P', 'Capacity': '1.44 kWh (1,440Wh)', 'Price': '$649' },
           { 'Battery': 'Zendure SolarFlow Hub 2000', 'Capacity': '1.92 kWh base, expandable to 7.68 kWh (4 modules)', 'Price': 'Hub from €399; complete kits from €1,259' },
-          { 'Battery': 'Jackery HomePower 2000 Ultra', 'Capacity': '2–8 kWh expandable', 'Price': '€1,268 (base unit)' },
-          { 'Battery': 'EcoFlow STREAM Ultra', 'Capacity': 'Modular/expandable (check current configuration)', 'Price': '$1,279 (list $1,899); 10-yr warranty, 6,000 cycles at 70% retention' },
+          { 'Battery': 'Jackery HomePower 2000 Ultra', 'Capacity': '2–8 kWh expandable', 'Price': '€669 (base unit)' },
+          { 'Battery': 'EcoFlow STREAM Ultra', 'Capacity': 'Modular/expandable (check current configuration)', 'Price': '$1,499 (list $1,599); 10-yr warranty, 6,000 cycles at 70% retention' },
         ],
         affiliateLinks: [
           { label: 'Check BLUETTI AC180 price →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -154,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Check Jackery HomePower 2000 Ultra price →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'Check EcoFlow STREAM Ultra price →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: 'Product links, no current affiliate relationship — plain links to the vendor\'s own product pages. Anker SOLIX and ALLPOWERS batteries are not included in this table: we could not verify current capacity and pricing to the two-source standard used for the units above, so we\'re not publishing placeholder numbers for them.',
+        note: 'Product links, no current affiliate relationship — plain links to the vendor\'s own product pages. Anker SOLIX and ALLPOWERS batteries are not included in this table: we could not verify current capacity and pricing to the two-source standard used for the units above, so we\'re not publishing placeholder numbers for them. Prices checked on the vendors\' product pages on December 15, 2026: the BLUETTI AC180 and EcoFlow STREAM Ultra listings showed stock limits (out of stock or pre-order) and the Jackery base unit showed as sold out. EcoFlow lists the STREAM Ultra at 1.92 kWh per unit, expandable to 11.52 kWh. The Zendure price was not re-verified because prices differ by country and bundle.',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -184,7 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'How much does it cost in electricity to run a local LLM?',
-            a: 'For moderate use (a GPU at 300W running 4 hours a day), about $6.60/month in the US at 18.4¢/kWh, or roughly €11–15/month in Germany depending on tariff. For heavy 24/7 use on a 450W card, expect closer to $60/month in the US.',
+            a: 'For moderate use (a GPU at 300W running 4 hours a day), about $6.54/month in the US at 18.2¢/kWh, or roughly €13.40/month in Germany depending on tariff. For heavy 24/7 use on a 450W card, expect closer to $59/month in the US.',
           },
           {
             q: 'Does GPU idle power matter for the electricity bill?',
@@ -204,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is a Mac mini M6 cheaper to run than an RTX 4090 for local AI?',
-            a: 'Substantially. The Mac mini M6 draws under 5W idle and up to ~55–74W during inference, versus the RTX 4090\'s 20–33W idle and up to 450W under load — at 4 hours/day of use, the Mac Mini costs roughly $1.44/month in the US against the RTX 4090\'s ~$6.60/month, and the gap widens sharply under heavier, longer-running workloads.',
+            a: 'Substantially. The Mac mini M6 draws under 5W idle and up to ~55–74W under sustained load, versus the RTX 4090\'s 20–33W idle and up to 450W under load — at 4 hours/day of use, the Mac Mini costs roughly $1.42/month in the US against the RTX 4090\'s ~$6.54/month, and the gap widens sharply under heavier, longer-running workloads.',
           },
           {
             q: 'Does France have a different balcony solar wattage limit than Germany?',
@@ -220,11 +221,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: 'US residential electricity rate data, including the ~18.4¢/kWh national average used in this guide.' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: 'German household electricity price data across new-customer tariffs, average, and Grundversorgung rates.' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: 'Average residential retail price of electricity: 18.17¢/kWh for September 2026 (released November 24, 2026).' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: 'Average household electricity price in Germany for 2026 so far: 37.3 ct/kWh (3,500 kWh/year basis).' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'TechPowerUp\'s reporting of NVIDIA\'s own RTX 4070 power figures (idle, video playback, average gaming draw).' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'Independent measurement of Mac mini M4 idle and inference power draw, and multi-unit cluster power use.' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: 'German-market data on 800W balcony solar system daily output across seasons.' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: 'Measured 2.1–2.4W idle and 36.6W average / 74.3W maximum stress-test power at the wall.' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'CPU+GPU stress test: 96W peak and about 42W sustained in High Power mode.' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: 'Monthly solar yield for 0.8 kWp, 35° south-facing, Stuttgart: about 3.1–3.5 kWh/day (May–August) and 1.1–1.4 kWh/day (November–January).' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — Official Product Page', description: 'Official capacity and pricing for the Hub 2000 and its expansion batteries.' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — Official Product Page', description: 'Official capacity, price, and expansion specs for the HomePower 2000 Ultra.' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — Official Product Page', description: 'Official capacity and pricing for the AC180 portable power station.' },
@@ -247,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'What Running a Local LLM Costs in Electricity — and Can Balcony Solar Offset It? (2026)',
       'description': 'Local LLM electricity cost calculated: RTX 4090/3090/4070 and Mac mini M6 power draw, US and Germany monthly cost, and whether an 800W balcony solar system can offset it.',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -269,14 +272,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -290,9 +293,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Was ein lokales LLM an Strom kostet — und ob ein Balkonkraftwerk das ausgleichen kann (2026)',
     seoTitle: 'Lokales LLM: Stromkosten vs. Balkonkraftwerk (2026)',
     intro:
-      'Eine GPU, die ein lokales LLM ein paar Stunden am Tag betreibt, kostet echtes, berechenbares Geld — etwa 6,60 $/Monat in den USA bei einer moderaten 4-Stunden-Gewohnheit, oder rund 60 $/Monat, wenn eine stromhungrige Karte rund um die Uhr läuft. Ein 800-Watt-Balkonkraftwerk kann den moderaten Fall an einem sonnigen Sommertag problemlos decken, gleicht aber keine schwere Dauerlast aus, besonders im Winter. Dieser Ratgeber rechnet die genauen Zahlen für gängige lokale-LLM-Hardware durch, vergleicht US- und deutsche Stromkosten und dimensioniert die Batterie, die Sie tatsächlich bräuchten — mit den ehrlichen Einschränkungen, wann Solar wirklich hilft und wann nicht.',
+      'Eine GPU, die ein lokales LLM ein paar Stunden am Tag betreibt, kostet echtes, berechenbares Geld — etwa 6,54 $/Monat in den USA bei einer moderaten 4-Stunden-Gewohnheit, oder rund 59 $/Monat, wenn eine stromhungrige Karte rund um die Uhr läuft. Ein 800-Watt-Balkonkraftwerk kann den moderaten Fall an einem sonnigen Sommertag problemlos decken, gleicht aber keine schwere Dauerlast aus, besonders im Winter. Dieser Ratgeber rechnet die genauen Zahlen für gängige lokale-LLM-Hardware durch, vergleicht US- und deutsche Stromkosten und dimensioniert die Batterie, die Sie tatsächlich bräuchten — mit den ehrlichen Einschränkungen, wann Solar wirklich hilft und wann nicht.',
     metaDescription:
-      'Stromkosten für lokale LLMs berechnet: RTX 4090/3090/4070 und Mac mini M6 Verbrauch, US- (0,184 $/kWh) und deutsche (~0,32 €/kWh) Monatskosten, und ob ein 800-W-Balkonkraftwerk das ausgleichen kann.',
+      'Stromkosten lokaler LLMs: Verbrauch von RTX 4090/3090/4070 und Mac mini M6, Monatskosten USA (18,2 ¢/kWh), Deutschland (37,3 ct/kWh), Balkonkraftwerk.',
     twitterDescription:
       'Was ein lokales LLM wirklich an Strom kostet — RTX 4090/3090/4070 und Mac mini M6 Verbrauch, US- vs. deutsche Monatskosten, und ob ein 800-W-Balkonkraftwerk das realistisch ausgleichen kann.',
     readTime: '10 Min. Lesezeit',
@@ -307,12 +310,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lokale ki stromverbrauch rechner',
     ],
     leadAnswerBlock:
-      '**Eine GPU, die im Leerlauf steht und ein paar Stunden am Tag ein lokales LLM betreibt, kostet in den USA etwa 6,60 $/Monat (1,2 kWh/Tag bei 18,4 Cent/kWh) — eine schwere 24/7-Anlage mit einer Karte der RTX-4090-Klasse kostet stattdessen rund 60 $/Monat.** Ein 800-Watt-Balkonkraftwerk erzeugt an einem sonnigen Sommertag etwa 3–4,5 kWh, im Winter aber nur etwa 0,5–1,5 kWh/Tag — es deckt den moderaten Nutzungsfall im Sommer komfortabel, kann eine schwere Dauerlast aber in keiner Jahreszeit sinnvoll ausgleichen. Dimensionieren Sie die Batterie nach dem tatsächlichen Verbrauch Ihrer GPU, nicht nach der Nennleistung der Solaranlage.',
+      '**Eine GPU, die im Leerlauf steht und ein paar Stunden am Tag ein lokales LLM betreibt, kostet in den USA etwa 6,54 $/Monat (1,2 kWh/Tag bei 18,2 Cent/kWh) — eine schwere 24/7-Anlage mit einer Karte der RTX-4090-Klasse kostet stattdessen rund 59 $/Monat.** Ein 800-Watt-Balkonkraftwerk erzeugt an einem sonnigen Sommertag etwa 3–4,5 kWh, im Winter aber nur etwa 0,5–1,5 kWh/Tag — es deckt den moderaten Nutzungsfall im Sommer komfortabel, kann eine schwere Dauerlast aber in keiner Jahreszeit sinnvoll ausgleichen. Dimensionieren Sie die Batterie nach dem tatsächlichen Verbrauch Ihrer GPU, nicht nach der Nennleistung der Solaranlage.',
     quickAnswerTop: {
       de: {
         question: 'Wie viel kostet es an Strom, ein lokales LLM zu betreiben?',
         answer:
-          'Eine GPU, die mit 300 Watt 4 Stunden am Tag läuft, kostet in den USA etwa 6,60 $/Monat (1,2 kWh/Tag bei 18,4 Cent/kWh) oder je nach Tarif rund 11–15 €/Monat in Deutschland (1,2 kWh/Tag bei 25–40 Cent/kWh). Eine GPU, die rund um die Uhr mit 450 Watt läuft, kostet in den USA eher 60 $/Monat. Ein 800-Watt-Balkonkraftwerk kann den moderaten Fall im Sommer ausgleichen, den schweren 24/7-Fall aber in keiner Jahreszeit.',
+          'Eine GPU, die mit 300 Watt 4 Stunden am Tag läuft, kostet in den USA etwa 6,54 $/Monat (1,2 kWh/Tag bei 18,2 Cent/kWh) oder je nach Tarif rund 13,40 €/Monat in Deutschland (1,2 kWh/Tag bei 37,3 Cent/kWh). Eine GPU, die rund um die Uhr mit 450 Watt läuft, kostet in den USA eher 59 $/Monat. Ein 800-Watt-Balkonkraftwerk kann den moderaten Fall im Sommer ausgleichen, den schweren 24/7-Fall aber in keiner Jahreszeit.',
         bullets: [
           'RTX 4090: ca. 20–33 W Leerlauf, bis zu 450 W (TBP) unter Last',
           'RTX 3090: ca. 18–26 W Leerlauf, ca. 350 W unter Last',
@@ -320,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac mini M6: unter 5 W Leerlauf, bis zu ca. 55–74 W bei LLM-Inferenz',
           '800-W-Balkonkraftwerk: ca. 3–4,5 kWh/Tag im Sommer, ca. 0,5–1,5 kWh/Tag im Winter (deutsche Datenbasis)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -335,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Quellen', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Eine lokale LLM-Anlage kostet bei moderater 4-Stunden-Nutzung pro Tag etwa 6,60 $/Monat an Strom, im 24/7-Betrieb eher 60 $/Monat — ein 800-Watt-Balkonkraftwerk kann den moderaten Fall im Sommer ausgleichen, den schweren 24/7-Fall aber in keiner Jahreszeit.' },
+      { type: 'one-sentence', content: 'Eine lokale LLM-Anlage kostet bei moderater 4-Stunden-Nutzung pro Tag etwa 6,54 $/Monat an Strom, im 24/7-Betrieb eher 59 $/Monat — ein 800-Watt-Balkonkraftwerk kann den moderaten Fall im Sommer ausgleichen, den schweren 24/7-Fall aber in keiner Jahreszeit.' },
       { type: 'plain-terms', content: 'kWh (Kilowattstunde) ist die Einheit, in der Ihre Stromrechnung berechnet wird — eine 300-Watt-GPU, die 1 Stunde läuft, verbraucht 0,3 kWh. Watt mal Stunden geteilt durch 1.000, dann mit Ihrem Strompreis pro kWh multiplizieren, ergibt die Kosten. Der Ertrag eines Balkonkraftwerks wird genauso gemessen, sodass beide Zahlen direkt vergleichbar sind.' },
     ],
     sections: {
@@ -344,9 +347,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zusammenfassung',
         isTldr: true,
         items: [
-          'Eine GPU, die 4 Stunden/Tag mit 300 W läuft, kostet in den USA etwa 6,60 $/Monat (18,4 Cent/kWh) oder je nach Tarif rund 11–15 €/Monat in Deutschland',
-          'Eine GPU, die rund um die Uhr mit 450 W läuft (RTX-4090-Klasse), kostet in den USA eher 60 $/Monat — fast das Zehnfache des moderaten Nutzungsfalls',
-          'Apple Silicon (Mac mini M6: unter 5 W Leerlauf, ca. 55–74 W Inferenz-Spitze) kostet nur einen kleinen Bruchteil einer diskreten-GPU-Anlage im Betrieb',
+          'Eine GPU, die 4 Stunden/Tag mit 300 W läuft, kostet in den USA etwa 6,54 $/Monat (18,2 Cent/kWh) oder je nach Tarif rund 13,40 €/Monat in Deutschland',
+          'Eine GPU, die rund um die Uhr mit 450 W läuft (RTX-4090-Klasse), kostet in den USA eher 59 $/Monat — das Neunfache des moderaten Nutzungsfalls',
+          'Apple Silicon (Mac mini M6: unter 5 W Leerlauf, ca. 55–74 W Stresstest-Spitze) kostet nur einen kleinen Bruchteil einer diskreten-GPU-Anlage im Betrieb',
           'Ein 800-W-Balkonkraftwerk erzeugt an einem sonnigen Sommertag ca. 3–4,5 kWh, im Winter aber nur ca. 0,5–1,5 kWh/Tag — ein saisonaler Unterschied um den Faktor 3–7',
           'Dimensionieren Sie die Batterie nach dem tatsächlichen Tagesverbrauch Ihrer GPU, nicht nach der 800-Watt-Nennleistung der Solaranlage — beide Zahlen sind nicht direkt vergleichbar',
           'Frankreichs Grenzwert für Steckersolar-Wechselrichter liegt bei 800 W, genau wie in Deutschland — es gibt keinen separaten, strengeren französischen Grenzwert für diese Geräteklasse',
@@ -363,28 +366,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Hardware': 'RTX 3090', 'Leerlauf': 'ca. 18–26 W', 'Last / Inferenz': 'ca. 350 W' },
           { 'Hardware': 'RTX 4070', 'Leerlauf': '10 W', 'Last / Inferenz': '186 W Ø (200 W TDP-Angabe)' },
           { 'Hardware': 'Mac mini M6', 'Leerlauf': 'Unter 5 W', 'Last / Inferenz': 'Bis zu ca. 55–74 W' },
-          { 'Hardware': 'MacBook Pro M4 Max', 'Leerlauf': 'Niedriger einstelliger Bereich', 'Last / Inferenz': 'ca. 40–80 W Inferenz; ca. 110 W Systemspitze' },
+          { 'Hardware': 'MacBook Pro M5 Max (14-inch)', 'Leerlauf': 'Niedriger einstelliger Bereich', 'Last / Inferenz': 'ca. 42 W dauerhaft; 96 W Spitze für 1–2 s (Stresstest)' },
         ],
         items: [
           'RTX 4090: NVIDIA gibt eine Total Board Power von 450 W an; unabhängige Messungen zeigen einen Leerlaufverbrauch zwischen 18 W (aggressiv leistungsbegrenzte Konfigurationen) und 33 W (Founders Edition), Last kann je nach Workload 400–600 W erreichen.',
           'RTX 3090: Leerlauf liegt je nach Display-Konfiguration bei etwa 18–26 W; Volllast unter Gaming- oder Inferenz-Workloads liegt bei etwa 350 W, manche Messungen bis 365 W.',
           'RTX 4070: NVIDIAs eigene veröffentlichte Zahlen — 10 W Leerlauf, 16 W Videowiedergabe, 186 W durchschnittlicher Gaming-Verbrauch — gegenüber einer TDP-Angabe von 200 W. Reale Spitzenwerte wurden bis zu 253 W gemessen.',
           'Mac mini M4 (Vorgängergeneration): unabhängig gemessen mit unter 5 W im Leerlauf und bis zu ca. 65 W bei LLM-Inferenz (eine Messung ergab konkret eine Spitze von 50 W). Ein Cluster aus fünf Mac Minis unter Inferenzlast zog zusammen etwa 200 W. Der aktuelle Mac mini M6 misst laut Notebookcheck-Test ähnlich niedrig im Leerlauf und bis zu ca. 55–74 W unter anhaltender Last.',
-          'MacBook Pro M4 Max: LLM-Inferenz allein zieht etwa 40–80 W; das Gesamtsystem (inklusive Display) erreicht unter der anspruchsvollsten kombinierten Last eine Spitze von rund 110 W — Apple Silicons typischer Inferenzbereich von 30–70 W liegt deutlich unter den 300+ W einer diskreten Desktop-GPU.',
+          'MacBook Pro M5 Max (14 Zoll): Notebookchecks Test vom März 2026 maß in einem CPU+GPU-Stresstest im Modus „Hohe Leistung“ rund 96 W Spitze und etwa 42 W dauerhaft, wobei die Spitzenlimits nur für ein bis zwei Sekunden erreicht wurden; die Leistungsaufnahme bei LLM-Inferenz hängt von der Last ab und wurde dort nicht gemessen, die Dauerwerte liegen aber deutlich unter den 300+ W einer diskreten Desktop-GPU.',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: 'Was kostet das pro Monat?',
         content:
-          '**Die Formel ist überall dieselbe: kWh = Watt ÷ 1.000 × Stunden, dann Kosten = kWh × Ihr Preis pro kWh.** Der US-Haushaltsstrompreis lag Mitte 2026 im Schnitt bei etwa 18,4 Cent/kWh (EIA); deutsche Haushaltsstrompreise sind deutlich uneinheitlicher — Neukundentarife liegen bei etwa 25–27 Cent/kWh, während die Grundversorgung bis zu 40 Cent/kWh kosten kann, mit einem Haushaltsdurchschnitt von etwa 31–32 Cent/kWh.',
+          '**Die Formel ist überall dieselbe: kWh = Watt ÷ 1.000 × Stunden, dann Kosten = kWh × Ihr Preis pro kWh.** Der US-Haushaltsstrompreis lag im September 2026 im Schnitt bei 18,2 Cent/kWh (EIA, Electric Power Monthly Tabelle 5.6.A); in Deutschland nennt der BDEW für 2026 bisher einen durchschnittlichen Haushaltspreis von 37,3 Cent/kWh (Analyse vom Oktober 2026, 3.500 kWh/Jahr, Neukunden- und Grundversorgungstarife im Verhältnis 78/22 gewichtet); Ihr eigener Tarif kann niedriger oder höher liegen.',
         columns: ['Nutzungsmuster', 'kWh/Tag', 'US-Kosten/Mon.', 'DE-Kosten/Mon.'],
         rows: [
-          { 'Nutzungsmuster': '300 W, 4 Std./Tag (moderat)', 'kWh/Tag': '1,2 kWh', 'US-Kosten/Mon.': 'ca. 6,60 $', 'DE-Kosten/Mon.': 'ca. 11–15 €' },
-          { 'Nutzungsmuster': '65 W, 4 Std./Tag (Mac mini M6)', 'kWh/Tag': '0,26 kWh', 'US-Kosten/Mon.': 'ca. 1,44 $', 'DE-Kosten/Mon.': 'ca. 2,50–3,20 €' },
-          { 'Nutzungsmuster': '450 W, 24 Std./Tag (schwer, dauerhaft)', 'kWh/Tag': '10,8 kWh', 'US-Kosten/Mon.': 'ca. 59,60 $', 'DE-Kosten/Mon.': 'ca. 100–130 €' },
+          { 'Nutzungsmuster': '300 W, 4 Std./Tag (moderat)', 'kWh/Tag': '1,2 kWh', 'US-Kosten/Mon.': 'ca. 6,54 $', 'DE-Kosten/Mon.': 'ca. 13,40 €' },
+          { 'Nutzungsmuster': '65 W, 4 Std./Tag (Mac mini M6)', 'kWh/Tag': '0,26 kWh', 'US-Kosten/Mon.': 'ca. 1,42 $', 'DE-Kosten/Mon.': 'ca. 2,90 €' },
+          { 'Nutzungsmuster': '450 W, 24 Std./Tag (schwer, dauerhaft)', 'kWh/Tag': '10,8 kWh', 'US-Kosten/Mon.': 'ca. 58,87 $', 'DE-Kosten/Mon.': 'ca. 121 €' },
         ],
-        note: 'Die US-Angabe nutzt den von der EIA gemeldeten Haushaltsdurchschnitt von 18,4 Cent/kWh (Mitte 2026); die Deutschland-Angaben nutzen eine Spanne von 25–40 Cent/kWh, die die reale Tarifstreuung abbildet, keinen Einzelwert — prüfen Sie Ihre eigene Rechnung, bevor Sie eine der beiden Zahlen als exakt behandeln.',
+        note: 'Die US-Angaben nutzen den von der EIA gemeldeten Haushaltsdurchschnitt von 18,2 Cent/kWh für September 2026; die Deutschland-Angaben nutzen den BDEW-Durchschnitt von 37,3 Cent/kWh für 2026 bisher (Oktober 2026) — prüfen Sie Ihre eigene Rechnung, bevor Sie eine der beiden Zahlen als exakt behandeln.',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -394,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vergleichen Sie das mit dem moderaten Nutzungsfall oben: 1,2 kWh/Tag GPU-Verbrauch. Im Sommer deckt der Ertrag von 3–4,5 kWh/Tag eines 800-W-Systems das mit echtem Überschuss für andere Haushaltsverbraucher. Im Winter unterschreitet oder erreicht ein Solarertrag von 0,5–1,5 kWh/Tag den Bedarf von 1,2 kWh/Tag nur knapp — die Anlage hört für etwa ein Drittel des Jahres in weiten Teilen Deutschlands auf, ein sinnvoller Ausgleich zu sein.',
           'Für den schweren 24/7-Fall — 10,8 kWh/Tag — deckt selbst der beste Sommerwert von 4,5 kWh/Tag deutlich weniger als die Hälfte der Last, und der Winterertrag deckt nur einen kleinen Bruchteil davon. Solar kann die Kosten für eine moderate, tagsüber geplante lokale-LLM-Gewohnheit spürbar senken. Es macht aus einer schweren Dauerlast-Anlage keine „grüne KI" — in keiner Jahreszeit.',
         ],
-        note: 'Verzichten Sie auf die Kombination von Solar mit einer lokalen LLM-Anlage, wenn Ihre Nutzung schwer und dauerhaft ist — selbst der beste Sommerertrag des gesetzlich begrenzten 800-Watt-Steckersolarsystems deckt deutlich weniger als die Hälfte dieser Last, im Winter fast nichts davon. Solar ist ein echter, spürbarer Ausgleich für moderate, tagsüber geplante Nutzung — es ist kein Weg, 24/7-Dauerlast „grün" zu machen.',
+        note: 'Verzichten Sie auf die Kombination von Solar mit einer lokalen LLM-Anlage, wenn Ihre Nutzung schwer und dauerhaft ist — selbst der beste Sommerertrag des gesetzlich begrenzten 800-Watt-Steckersolarsystems deckt deutlich weniger als die Hälfte dieser Last, im Winter fast nichts davon. Solar ist ein echter, spürbarer Ausgleich für moderate, tagsüber geplante Nutzung — es ist kein Weg, 24/7-Dauerlast „grün" zu machen. Als Gegenprobe liefert das PVGIS-Tool der Europäischen Kommission für 0,8 kWp südausgerichtete Module bei 35° in Stuttgart Monatsmittel von etwa 3,1–3,5 kWh/Tag (Mai–August) und 1,1–1,4 kWh/Tag (November–Januar); mehr Modulleistung hinter dem 800-W-Wechselrichter erhöht diese Werte. Dieser Ratgeber ist eine allgemeine Information und keine Rechts- oder Elektroberatung: Prüfen Sie die an Ihrem Wohnort geltenden Regeln für Steckersolargeräte und lassen Sie jede Installation von einer Elektrofachkraft bestätigen.',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -406,8 +409,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Batterie': 'BLUETTI AC180', 'Kapazität': '1,15 kWh (1.152 Wh)', 'Preis': '499 $' },
           { 'Batterie': 'BLUETTI AC180P', 'Kapazität': '1,44 kWh (1.440 Wh)', 'Preis': '649 $' },
           { 'Batterie': 'Zendure SolarFlow Hub 2000', 'Kapazität': '1,92 kWh Basis, erweiterbar auf 7,68 kWh (4 Module)', 'Preis': 'Hub ab 399 €; Komplettsets ab 1.259 €' },
-          { 'Batterie': 'Jackery HomePower 2000 Ultra', 'Kapazität': '2–8 kWh erweiterbar', 'Preis': '1.268 € (Basisgerät)' },
-          { 'Batterie': 'EcoFlow STREAM Ultra', 'Kapazität': 'Modular/erweiterbar (aktuelle Konfiguration prüfen)', 'Preis': '1.279 $ (Liste 1.899 $); 10 Jahre Garantie, 6.000 Zyklen bei 70 % Restkapazität' },
+          { 'Batterie': 'Jackery HomePower 2000 Ultra', 'Kapazität': '2–8 kWh erweiterbar', 'Preis': '669 € (Basisgerät)' },
+          { 'Batterie': 'EcoFlow STREAM Ultra', 'Kapazität': 'Modular/erweiterbar (aktuelle Konfiguration prüfen)', 'Preis': '1.499 $ (Liste 1.599 $); 10 Jahre Garantie, 6.000 Zyklen bei 70 % Restkapazität' },
         ],
         affiliateLinks: [
           { label: 'BLUETTI AC180 Preis prüfen →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -416,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Jackery HomePower 2000 Ultra Preis prüfen →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'EcoFlow STREAM Ultra Preis prüfen →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: 'Produktlinks, aktuell keine Affiliate-Beziehung — reine Links zu den Produktseiten der Hersteller. Anker SOLIX und ALLPOWERS sind in dieser Tabelle nicht enthalten: Wir konnten aktuelle Kapazität und Preise nicht auf demselben Zwei-Quellen-Niveau wie oben verifizieren und veröffentlichen daher keine Platzhalterzahlen dafür.',
+        note: 'Produktlinks, aktuell keine Affiliate-Beziehung — reine Links zu den Produktseiten der Hersteller. Anker SOLIX und ALLPOWERS sind in dieser Tabelle nicht enthalten: Wir konnten aktuelle Kapazität und Preise nicht auf demselben Zwei-Quellen-Niveau wie oben verifizieren und veröffentlichen daher keine Platzhalterzahlen dafür. Preise am 15. Dezember 2026 auf den Produktseiten der Hersteller geprüft: Die Angebote für BLUETTI AC180 und EcoFlow STREAM Ultra zeigten Lieferengpässe (nicht lieferbar bzw. Vorbestellung), die Jackery-Basiseinheit war als ausverkauft markiert. EcoFlow nennt für die STREAM Ultra 1,92 kWh pro Einheit, erweiterbar auf 11,52 kWh. Der Zendure-Preis wurde nicht erneut geprüft, da die Preise je nach Land und Bundle abweichen.',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -446,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Wie viel kostet es an Strom, ein lokales LLM zu betreiben?',
-            a: 'Bei moderater Nutzung (eine GPU mit 300 W, 4 Stunden am Tag) etwa 6,60 $/Monat in den USA bei 18,4 Cent/kWh, oder je nach Tarif rund 11–15 €/Monat in Deutschland. Bei schwerer 24/7-Nutzung auf einer 450-W-Karte eher 60 $/Monat in den USA.',
+            a: 'Bei moderater Nutzung (eine GPU mit 300 W, 4 Stunden am Tag) etwa 6,54 $/Monat in den USA bei 18,2 Cent/kWh, oder je nach Tarif rund 13,40 €/Monat in Deutschland. Bei schwerer 24/7-Nutzung auf einer 450-W-Karte eher 59 $/Monat in den USA.',
           },
           {
             q: 'Spielt der Leerlaufverbrauch der GPU bei der Stromrechnung eine Rolle?',
@@ -466,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist ein Mac mini M6 günstiger im Betrieb als eine RTX 4090 für lokale KI?',
-            a: 'Deutlich. Der Mac mini M6 zieht unter 5 W im Leerlauf und bis zu ca. 55–74 W bei Inferenz, gegenüber 20–33 W Leerlauf und bis zu 450 W unter Last bei der RTX 4090 — bei 4 Stunden Nutzung pro Tag kostet der Mac Mini in den USA etwa 1,44 $/Monat gegenüber ca. 6,60 $/Monat bei der RTX 4090, und der Abstand wächst bei schwereren, länger laufenden Workloads deutlich.',
+            a: 'Deutlich. Der Mac mini M6 zieht unter 5 W im Leerlauf und bis zu ca. 55–74 W unter Dauerlast, gegenüber 20–33 W Leerlauf und bis zu 450 W unter Last bei der RTX 4090 — bei 4 Stunden Nutzung pro Tag kostet der Mac Mini in den USA etwa 1,42 $/Monat gegenüber ca. 6,54 $/Monat bei der RTX 4090, und der Abstand wächst bei schwereren, länger laufenden Workloads deutlich.',
           },
           {
             q: 'Hat Frankreich einen anderen Leistungsgrenzwert für Balkonkraftwerke als Deutschland?',
@@ -482,11 +485,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: 'US-Strompreisdaten nach Bundesstaat, inklusive des in diesem Ratgeber genutzten Durchschnitts von ca. 18,4 Cent/kWh.' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: 'Deutsche Haushaltsstrompreisdaten über Neukundentarife, Durchschnitt und Grundversorgungstarife hinweg.' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: 'Durchschnittlicher Haushaltsstrompreis in den USA: 18,17 Cent/kWh für September 2026 (veröffentlicht am 24. November 2026).' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: 'Durchschnittlicher Haushaltsstrompreis in Deutschland für 2026 bisher: 37,3 ct/kWh (Basis 3.500 kWh/Jahr).' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'Berichterstattung von TechPowerUp über NVIDIAs eigene RTX-4070-Verbrauchswerte (Leerlauf, Videowiedergabe, durchschnittlicher Gaming-Verbrauch).' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'Unabhängige Messung von Leerlauf- und Inferenzverbrauch des Mac mini M4 sowie Stromverbrauch im Mehrgeräte-Cluster.' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: 'Deutsche Marktdaten zum Tagesertrag eines 800-W-Balkonkraftwerks über die Jahreszeiten hinweg.' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: 'Gemessen: 2,1–2,4 W im Leerlauf sowie 36,6 W im Mittel und 74,3 W maximal im Stresstest an der Steckdose.' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'CPU+GPU-Stresstest: 96 W Spitze und etwa 42 W dauerhaft im Modus „Hohe Leistung“.' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: 'Monatlicher Solarertrag für 0,8 kWp, 35° nach Süden, Stuttgart: etwa 3,1–3,5 kWh/Tag (Mai–August) und 1,1–1,4 kWh/Tag (November–Januar).' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — Offizielle Produktseite', description: 'Offizielle Kapazitäts- und Preisangaben für den Hub 2000 und seine Erweiterungsbatterien.' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — Offizielle Produktseite', description: 'Offizielle Kapazitäts-, Preis- und Erweiterungsangaben für das HomePower 2000 Ultra.' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — Offizielle Produktseite', description: 'Offizielle Kapazitäts- und Preisangaben für die Powerstation AC180.' },
@@ -509,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Was ein lokales LLM an Strom kostet — und ob ein Balkonkraftwerk das ausgleichen kann (2026)',
       'description': 'Stromkosten für lokale LLMs berechnet: RTX 4090/3090/4070 und Mac mini M6 Verbrauch, US- und deutsche Monatskosten, und ob ein 800-W-Balkonkraftwerk das ausgleichen kann.',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -531,14 +536,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -552,9 +557,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Ce que coûte un LLM local en électricité — et si le solaire de balcon peut compenser (2026)',
     seoTitle: 'LLM local : coût électrique vs. solaire de balcon (2026)',
     intro:
-      'Un GPU qui fait tourner un LLM local quelques heures par jour coûte de l\'argent réel et calculable — environ 6,60 $/mois aux États-Unis pour une utilisation modérée de 4 heures par jour, ou près de 60 $/mois si une carte gourmande tourne 24h/24. Un système solaire de balcon de 800 W peut largement couvrir le cas modéré par une journée d\'été ensoleillée, mais ne compense pas une installation lourde et permanente, surtout en hiver. Ce guide détaille le calcul exact pour le matériel courant de LLM local, compare les coûts électriques américains et allemands, et dimensionne la batterie dont vous auriez réellement besoin — avec les réserves honnêtes sur les cas où le solaire aide vraiment et ceux où il n\'aide pas.',
+      'Un GPU qui fait tourner un LLM local quelques heures par jour coûte de l\'argent réel et calculable — environ 6,54 $/mois aux États-Unis pour une utilisation modérée de 4 heures par jour, ou près de 59 $/mois si une carte gourmande tourne 24h/24. Un système solaire de balcon de 800 W peut largement couvrir le cas modéré par une journée d\'été ensoleillée, mais ne compense pas une installation lourde et permanente, surtout en hiver. Ce guide détaille le calcul exact pour le matériel courant de LLM local, compare les coûts électriques américains et allemands, et dimensionne la batterie dont vous auriez réellement besoin — avec les réserves honnêtes sur les cas où le solaire aide vraiment et ceux où il n\'aide pas.',
     metaDescription:
-      'Coût électrique d\'un LLM local calculé : consommation RTX 4090/3090/4070 et Mac mini M6, coût mensuel aux États-Unis (0,184 $/kWh) et en Allemagne (~0,32 €/kWh), et si un solaire de balcon 800 W peut compenser.',
+      'Coût électrique d\'un LLM local : RTX 4090/3090/4070 et Mac mini M6, coût mensuel États-Unis (18,2 ¢/kWh) et Allemagne (37,3 ct/kWh), solaire de balcon.',
     twitterDescription:
       'Ce que coûte réellement un LLM local en électricité — consommation RTX 4090/3090/4070 et Mac mini M6, coût mensuel États-Unis vs. Allemagne, et si le solaire de balcon 800 W peut réalistement compenser.',
     readTime: '10 min de lecture',
@@ -569,20 +574,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'calculateur consommation electrique ia locale',
     ],
     leadAnswerBlock:
-      '**Un GPU au repos qui fait tourner un LLM local quelques heures par jour coûte environ 6,60 $/mois aux États-Unis (1,2 kWh/jour à 18,4 ¢/kWh) — une installation lourde tournant 24h/24 sur une carte de classe RTX 4090 coûte plutôt environ 60 $/mois.** Un système solaire de balcon de 800 W produit environ 3 à 4,5 kWh par une journée d\'été ensoleillée, mais seulement environ 0,5 à 1,5 kWh/jour en hiver — il couvre largement le cas d\'usage modéré en été, mais ne peut compenser de façon significative une installation lourde en permanence, quelle que soit la saison. Dimensionnez votre batterie selon la consommation réelle de votre GPU, pas selon la puissance nominale du système solaire.',
+      '**Un GPU au repos qui fait tourner un LLM local quelques heures par jour coûte environ 6,54 $/mois aux États-Unis (1,2 kWh/jour à 18,2 ¢/kWh) — une installation lourde tournant 24h/24 sur une carte de classe RTX 4090 coûte plutôt environ 59 $/mois.** Un système solaire de balcon de 800 W produit environ 3 à 4,5 kWh par une journée d\'été ensoleillée, mais seulement environ 0,5 à 1,5 kWh/jour en hiver — il couvre largement le cas d\'usage modéré en été, mais ne peut compenser de façon significative une installation lourde en permanence, quelle que soit la saison. Dimensionnez votre batterie selon la consommation réelle de votre GPU, pas selon la puissance nominale du système solaire.',
     quickAnswerTop: {
       fr: {
         question: 'Combien coûte en électricité l\'exécution d\'un LLM local ?',
         answer:
-          'Un GPU fonctionnant à 300 W pendant 4 heures par jour coûte environ 6,60 $/mois aux États-Unis (1,2 kWh/jour à 18,4 ¢/kWh) ou environ 11 à 15 €/mois en Allemagne (1,2 kWh/jour à 25–40 centimes/kWh selon le tarif). Un GPU tournant 24h/24 à 450 W coûte plutôt environ 60 $/mois aux États-Unis. Un système solaire de balcon de 800 W peut compenser le cas modéré en été, mais pas le cas lourd 24h/24, quelle que soit la saison.',
+          'Un GPU fonctionnant à 300 W pendant 4 heures par jour coûte environ 6,54 $/mois aux États-Unis (1,2 kWh/jour à 18,2 ¢/kWh) ou environ 11 à 15 €/mois en Allemagne (1,2 kWh/jour à 37,3 centimes/kWh selon le tarif). Un GPU tournant 24h/24 à 450 W coûte plutôt environ 59 $/mois aux États-Unis. Un système solaire de balcon de 800 W peut compenser le cas modéré en été, mais pas le cas lourd 24h/24, quelle que soit la saison.',
         bullets: [
           'RTX 4090 : ~20–33 W au repos, jusqu\'à 450 W (TBP) en charge',
           'RTX 3090 : ~18–26 W au repos, ~350 W en charge',
           'RTX 4070 : 10 W au repos, 186 W en moyenne en jeu, 200 W de TDP nominal',
-          'Mac mini M6 : moins de 5 W au repos, jusqu\'à ~55–74 W pendant l\'inférence LLM',
+          'Mac mini M6 : moins de 5 W au repos, jusqu\'à ~55–74 W en charge soutenue LLM',
           'Solaire de balcon 800 W : ~3–4,5 kWh/jour en été, ~0,5–1,5 kWh/jour en hiver (données issues d\'Allemagne)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -597,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Sources', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Une installation de LLM local coûte environ 6,60 $/mois en électricité pour un usage modéré de 4 heures par jour, ou près de 60 $/mois en 24h/24 — un système solaire de balcon de 800 W peut compenser le cas modéré en été, mais pas le cas lourd 24h/24, quelle que soit la saison.' },
+      { type: 'one-sentence', content: 'Une installation de LLM local coûte environ 6,54 $/mois en électricité pour un usage modéré de 4 heures par jour, ou près de 59 $/mois en 24h/24 — un système solaire de balcon de 800 W peut compenser le cas modéré en été, mais pas le cas lourd 24h/24, quelle que soit la saison.' },
       { type: 'plain-terms', content: 'Le kWh (kilowattheure) est l\'unité utilisée pour votre facture d\'électricité — un GPU de 300 watts fonctionnant 1 heure consomme 0,3 kWh. Multipliez les watts par les heures, divisez par 1 000, puis multipliez par votre prix par kWh pour obtenir le coût. La production du solaire de balcon se mesure de la même façon, ce qui permet de comparer directement les deux chiffres.' },
     ],
     sections: {
@@ -606,9 +611,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés',
         isTldr: true,
         items: [
-          'Un GPU fonctionnant 4 h/jour à 300 W coûte environ 6,60 $/mois aux États-Unis (18,4 ¢/kWh) ou environ 11–15 €/mois en Allemagne selon le tarif',
-          'Un GPU tournant 24h/24 à 450 W (classe RTX 4090) coûte plutôt environ 60 $/mois aux États-Unis — près de 10 fois le cas d\'usage modéré',
-          'Le silicium Apple (Mac mini M6 : moins de 5 W au repos, ~55–74 W en pic d\'inférence) coûte une petite fraction d\'une installation à GPU dédié',
+          'Un GPU fonctionnant 4 h/jour à 300 W coûte environ 6,54 $/mois aux États-Unis (18,2 ¢/kWh) ou environ 13,40 €/mois en Allemagne selon le tarif',
+          'Un GPU tournant 24h/24 à 450 W (classe RTX 4090) coûte plutôt environ 59 $/mois aux États-Unis — environ 9 fois le cas d\'usage modéré',
+          'Le silicium Apple (Mac mini M6 : moins de 5 W au repos, ~55–74 W en pic lors d\'un test de charge) coûte une petite fraction d\'une installation à GPU dédié',
           'Un système solaire de balcon de 800 W produit ~3–4,5 kWh par une journée d\'été ensoleillée, mais seulement ~0,5–1,5 kWh/jour en hiver — un écart saisonnier d\'un facteur 3 à 7',
           'Dimensionnez votre batterie selon la consommation quotidienne réelle de votre GPU, pas selon la puissance nominale de 800 W du système solaire — les deux chiffres ne sont pas comparables',
           'La limite française pour les onduleurs solaires enfichables est de 800 W, la même qu\'en Allemagne — il n\'existe pas de limite française séparée et plus stricte pour cette catégorie de système',
@@ -625,28 +630,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Matériel': 'RTX 3090', 'Repos': '~18–26 W', 'Charge / Inférence': '~350 W' },
           { 'Matériel': 'RTX 4070', 'Repos': '10 W', 'Charge / Inférence': '186 W en moy. (TDP nominal 200 W)' },
           { 'Matériel': 'Mac mini M6', 'Repos': 'Moins de 5 W', 'Charge / Inférence': 'Jusqu\'à ~55–74 W' },
-          { 'Matériel': 'MacBook Pro M4 Max', 'Repos': 'Chiffre unique bas', 'Charge / Inférence': '~40–80 W en inférence ; ~110 W en pic système' },
+          { 'Matériel': 'MacBook Pro M5 Max (14-inch)', 'Repos': 'Chiffre unique bas', 'Charge / Inférence': '~42 W en continu ; pic de 96 W pendant 1 à 2 s (test de charge)' },
         ],
         items: [
           'RTX 4090 : NVIDIA indique une puissance carte totale (TBP) de 450 W ; des mesures indépendantes montrent une consommation au repos entre 18 W (configurations à limitation de puissance agressive) et 33 W (Founders Edition), la charge pouvant atteindre 400–600 W selon la charge de travail.',
           'RTX 3090 : le repos se situe autour de 18–26 W selon la configuration d\'affichage ; la pleine charge en jeu ou en inférence tourne autour de 350 W, certaines mesures atteignant 365 W.',
           'RTX 4070 : chiffres publiés par NVIDIA lui-même — 10 W au repos, 16 W en lecture vidéo, 186 W en moyenne en jeu — contre un TDP nominal de 200 W. Des pics réels ont été mesurés jusqu\'à 253 W.',
-          'Mac mini M4 (génération précédente) : mesuré indépendamment à moins de 5 W au repos et jusqu\'à ~65 W pendant l\'inférence LLM (une mesure a spécifiquement relevé un pic de 50 W). Un cluster de cinq Mac Mini en pleine inférence a consommé environ 200 W au total. Le Mac mini M6 actuel mesure, selon le test de Notebookcheck, un repos tout aussi bas et jusqu\'à ~55–74 W en charge soutenue.',
-          'MacBook Pro M4 Max : l\'inférence LLM à elle seule consomme environ 40–80 W ; le système complet (écran compris) plafonne autour de 110 W sous la charge combinée la plus exigeante — la plage d\'inférence typique de 30–70 W du silicium Apple reste bien en dessous des 300 W et plus d\'un GPU de bureau dédié.',
+          'Mac mini M4 (génération précédente) : mesuré indépendamment à moins de 5 W au repos et jusqu\'à ~65 W en charge soutenue LLM (une mesure a spécifiquement relevé un pic de 50 W). Un cluster de cinq Mac Mini en pleine inférence a consommé environ 200 W au total. Le Mac mini M6 actuel mesure, selon le test de Notebookcheck, un repos tout aussi bas et jusqu\'à ~55–74 W en charge soutenue.',
+          'MacBook Pro M5 Max (14 pouces) : le test de Notebookcheck de mars 2026 a mesuré environ 96 W en pic et environ 42 W en continu lors d\'un test de charge CPU+GPU en mode Haute puissance, les limites de pic n\'étant atteintes que pendant une ou deux secondes ; la consommation en inférence LLM dépend de la charge et n\'y a pas été mesurée, mais les valeurs soutenues restent bien en dessous des 300 W et plus d\'un GPU de bureau dédié.',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: 'Combien ça coûte par mois ?',
         content:
-          '**La formule est la même partout : kWh = watts ÷ 1 000 × heures, puis coût = kWh × votre prix par kWh.** L\'électricité résidentielle américaine s\'établissait en moyenne à environ 18,4 ¢/kWh mi-2026 (EIA) ; l\'électricité résidentielle allemande est bien moins uniforme — les tarifs nouveaux clients tournent autour de 25–27 centimes/kWh tandis que le tarif de secours par défaut (Grundversorgung) peut atteindre 40 centimes/kWh, la moyenne des ménages se situant autour de 31–32 centimes/kWh.',
+          '**La formule est la même partout : kWh = watts ÷ 1 000 × heures, puis coût = kWh × votre prix par kWh.** En septembre 2026, l\'électricité résidentielle américaine coûtait en moyenne 18,2 ¢/kWh (EIA, Electric Power Monthly, tableau 5.6.A) ; en Allemagne, le BDEW indique un prix moyen pour les ménages de 37,3 centimes/kWh sur 2026 jusqu\'ici (analyse d\'octobre 2026, 3 500 kWh/an, tarifs nouveaux clients et fourniture de base pondérés 78/22), et votre propre tarif peut être plus bas ou plus haut.',
         columns: ['Profil d\'usage', 'kWh/jour', 'Coût US/mois', 'Coût DE/mois'],
         rows: [
-          { 'Profil d\'usage': '300 W, 4 h/jour (modéré)', 'kWh/jour': '1,2 kWh', 'Coût US/mois': '~6,60 $', 'Coût DE/mois': '~11–15 €' },
-          { 'Profil d\'usage': '65 W, 4 h/jour (Mac mini M6)', 'kWh/jour': '0,26 kWh', 'Coût US/mois': '~1,44 $', 'Coût DE/mois': '~2,50–3,20 €' },
-          { 'Profil d\'usage': '450 W, 24 h/jour (lourd, permanent)', 'kWh/jour': '10,8 kWh', 'Coût US/mois': '~59,60 $', 'Coût DE/mois': '~100–130 €' },
+          { 'Profil d\'usage': '300 W, 4 h/jour (modéré)', 'kWh/jour': '1,2 kWh', 'Coût US/mois': '~6,54 $', 'Coût DE/mois': '~13,40 €' },
+          { 'Profil d\'usage': '65 W, 4 h/jour (Mac mini M6)', 'kWh/jour': '0,26 kWh', 'Coût US/mois': '~1,42 $', 'Coût DE/mois': '~2,90 €' },
+          { 'Profil d\'usage': '450 W, 24 h/jour (lourd, permanent)', 'kWh/jour': '10,8 kWh', 'Coût US/mois': '~58,87 $', 'Coût DE/mois': '~121 €' },
         ],
-        note: 'Le chiffre US utilise la moyenne résidentielle de 18,4 ¢/kWh rapportée par l\'EIA (mi-2026) ; les chiffres allemands utilisent une fourchette de 25–40 centimes/kWh reflétant la dispersion réelle des tarifs, pas un taux unique — vérifiez votre propre facture avant de considérer l\'un ou l\'autre chiffre comme exact.',
+        note: 'Les chiffres américains utilisent la moyenne résidentielle de l\'EIA de 18,2 ¢/kWh pour septembre 2026 ; les chiffres allemands utilisent la moyenne du BDEW de 37,3 centimes/kWh sur 2026 jusqu\'ici (octobre 2026) — vérifiez votre propre facture avant de considérer l\'un ou l\'autre chiffre comme exact.',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -656,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Comparez cela au cas d\'usage modéré ci-dessus : 1,2 kWh/jour de consommation GPU. En été, les 3 à 4,5 kWh/jour produits par un système de 800 W couvrent cela avec un vrai surplus pour d\'autres usages du foyer. En hiver, une production solaire de 0,5 à 1,5 kWh/jour est inférieure ou tout juste égale à une demande de 1,2 kWh/jour — le système cesse d\'être une compensation significative pendant environ un tiers de l\'année dans la majeure partie de l\'Allemagne.',
           'Pour le cas lourd 24h/24 — 10,8 kWh/jour — même le meilleur cas d\'été à 4,5 kWh/jour couvre bien moins de la moitié de la charge, et la production hivernale n\'en couvre qu\'une petite fraction. Le solaire peut réduire sensiblement la facture d\'un usage modéré de LLM local programmé en journée. Il ne transforme pas une installation lourde en permanence en une configuration « IA verte », quelle que soit la saison.',
         ],
-        note: 'Évitez d\'associer le solaire à une installation de LLM local si votre usage est lourd et permanent — même la meilleure production estivale de la limite légale de 800 W enfichable couvre bien moins de la moitié de cette charge, et presque rien en hiver. Le solaire est une compensation réelle et significative pour un usage modéré programmé en journée ; ce n\'est pas un moyen de rendre « verte » une inférence lourde 24h/24.',
+        note: 'Évitez d\'associer le solaire à une installation de LLM local si votre usage est lourd et permanent — même la meilleure production estivale de la limite légale de 800 W enfichable couvre bien moins de la moitié de cette charge, et presque rien en hiver. Le solaire est une compensation réelle et significative pour un usage modéré programmé en journée ; ce n\'est pas un moyen de rendre « verte » une inférence lourde 24h/24. À titre de recoupement, l\'outil PVGIS de la Commission européenne donne des moyennes mensuelles d\'environ 3,1–3,5 kWh/jour (mai–août) et 1,1–1,4 kWh/jour (novembre–janvier) pour 0,8 kWc de panneaux orientés plein sud à 35° à Stuttgart ; une puissance de panneaux supérieure derrière l\'onduleur de 800 W relève ces valeurs. Ce guide est une information générale et ne constitue pas un conseil juridique ou électrique : vérifiez les règles applicables chez vous au solaire enfichable et faites valider toute installation par un électricien qualifié.',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -668,8 +673,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Batterie': 'BLUETTI AC180', 'Capacité': '1,15 kWh (1 152 Wh)', 'Prix': '499 $' },
           { 'Batterie': 'BLUETTI AC180P', 'Capacité': '1,44 kWh (1 440 Wh)', 'Prix': '649 $' },
           { 'Batterie': 'Zendure SolarFlow Hub 2000', 'Capacité': '1,92 kWh de base, extensible à 7,68 kWh (4 modules)', 'Prix': 'Hub à partir de 399 € ; kits complets à partir de 1 259 €' },
-          { 'Batterie': 'Jackery HomePower 2000 Ultra', 'Capacité': '2–8 kWh extensible', 'Prix': '1 268 € (unité de base)' },
-          { 'Batterie': 'EcoFlow STREAM Ultra', 'Capacité': 'Modulaire/extensible (vérifier la configuration actuelle)', 'Prix': '1 279 $ (liste 1 899 $) ; garantie 10 ans, 6 000 cycles à 70 % de capacité retenue' },
+          { 'Batterie': 'Jackery HomePower 2000 Ultra', 'Capacité': '2–8 kWh extensible', 'Prix': '669 € (unité de base)' },
+          { 'Batterie': 'EcoFlow STREAM Ultra', 'Capacité': 'Modulaire/extensible (vérifier la configuration actuelle)', 'Prix': '1 499 $ (liste 1 599 $) ; garantie 10 ans, 6 000 cycles à 70 % de capacité retenue' },
         ],
         affiliateLinks: [
           { label: 'Vérifier le prix du BLUETTI AC180 →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -678,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Vérifier le prix du Jackery HomePower 2000 Ultra →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'Vérifier le prix de l\'EcoFlow STREAM Ultra →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: 'Liens produits, aucune relation d\'affiliation actuelle — liens simples vers les pages produit des fabricants. Anker SOLIX et ALLPOWERS ne figurent pas dans ce tableau : nous n\'avons pas pu vérifier la capacité et le prix actuels au même niveau à deux sources que ci-dessus, nous ne publions donc pas de chiffres provisoires pour ces marques.',
+        note: 'Liens produits, aucune relation d\'affiliation actuelle — liens simples vers les pages produit des fabricants. Anker SOLIX et ALLPOWERS ne figurent pas dans ce tableau : nous n\'avons pas pu vérifier la capacité et le prix actuels au même niveau à deux sources que ci-dessus, nous ne publions donc pas de chiffres provisoires pour ces marques. Prix vérifiés sur les pages produit des fabricants le 15 décembre 2026 : les fiches BLUETTI AC180 et EcoFlow STREAM Ultra affichaient des limites de stock (rupture ou précommande) et l\'unité de base Jackery apparaissait comme épuisée. EcoFlow indique 1,92 kWh par unité pour la STREAM Ultra, extensible à 11,52 kWh. Le prix Zendure n\'a pas été revérifié car il varie selon le pays et le pack.',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -708,7 +713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Combien coûte en électricité l\'exécution d\'un LLM local ?',
-            a: 'Pour un usage modéré (un GPU à 300 W fonctionnant 4 heures par jour), environ 6,60 $/mois aux États-Unis à 18,4 ¢/kWh, ou environ 11 à 15 €/mois en Allemagne selon le tarif. Pour un usage lourd 24h/24 sur une carte de 450 W, attendez-vous plutôt à environ 60 $/mois aux États-Unis.',
+            a: 'Pour un usage modéré (un GPU à 300 W fonctionnant 4 heures par jour), environ 6,54 $/mois aux États-Unis à 18,2 ¢/kWh, ou environ 11 à 15 €/mois en Allemagne selon le tarif. Pour un usage lourd 24h/24 sur une carte de 450 W, attendez-vous plutôt à environ 59 $/mois aux États-Unis.',
           },
           {
             q: 'La consommation au repos du GPU compte-t-elle dans la facture d\'électricité ?',
@@ -728,7 +733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Un Mac mini M6 est-il moins coûteux à faire tourner qu\'une RTX 4090 pour l\'IA locale ?',
-            a: 'Nettement. Le Mac mini M6 consomme moins de 5 W au repos et jusqu\'à ~55–74 W pendant l\'inférence, contre 20–33 W au repos et jusqu\'à 450 W en charge pour la RTX 4090 — pour 4 heures d\'usage par jour, le Mac Mini coûte environ 1,44 $/mois aux États-Unis contre ~6,60 $/mois pour la RTX 4090, et l\'écart se creuse nettement pour des charges de travail plus lourdes et plus longues.',
+            a: 'Nettement. Le Mac mini M6 consomme moins de 5 W au repos et jusqu\'à ~55–74 W en charge soutenue, contre 20–33 W au repos et jusqu\'à 450 W en charge pour la RTX 4090 — pour 4 heures d\'usage par jour, le Mac Mini coûte environ 1,42 $/mois aux États-Unis contre ~6,54 $/mois pour la RTX 4090, et l\'écart se creuse nettement pour des charges de travail plus lourdes et plus longues.',
           },
           {
             q: 'La France a-t-elle une limite de puissance différente de l\'Allemagne pour le solaire de balcon ?',
@@ -744,11 +749,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: 'Données de prix de l\'électricité résidentielle américaine par État, incluant la moyenne nationale d\'environ 18,4 ¢/kWh utilisée dans ce guide.' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: 'Données de prix de l\'électricité résidentielle allemande selon les tarifs nouveaux clients, la moyenne et les tarifs de secours (Grundversorgung).' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: 'Prix moyen de l\'électricité résidentielle aux États-Unis : 18,17 ¢/kWh pour septembre 2026 (publié le 24 novembre 2026).' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: 'Prix moyen de l\'électricité pour les ménages en Allemagne sur 2026 jusqu\'ici : 37,3 ct/kWh (base 3 500 kWh/an).' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'Rapport de TechPowerUp sur les chiffres de consommation officiels de NVIDIA pour la RTX 4070 (repos, lecture vidéo, moyenne en jeu).' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'Mesure indépendante de la consommation au repos et en inférence du Mac mini M4, et de la consommation d\'un cluster multi-unités.' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: 'Données du marché allemand sur la production quotidienne d\'un système solaire de balcon de 800 W selon les saisons.' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: 'Mesures : 2,1–2,4 W au repos, ainsi que 36,6 W en moyenne et 74,3 W au maximum lors du test de charge, à la prise.' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'Test de charge CPU+GPU : pic de 96 W et environ 42 W en continu en mode Haute puissance.' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: 'Production solaire mensuelle pour 0,8 kWc, 35° plein sud, Stuttgart : environ 3,1–3,5 kWh/jour (mai–août) et 1,1–1,4 kWh/jour (novembre–janvier).' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — Page produit officielle', description: 'Capacité et prix officiels du Hub 2000 et de ses batteries d\'extension.' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — Page produit officielle', description: 'Capacité, prix et spécifications d\'extension officiels du HomePower 2000 Ultra.' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — Page produit officielle', description: 'Capacité et prix officiels de la station d\'alimentation portable AC180.' },
@@ -771,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Ce que coûte un LLM local en électricité — et si le solaire de balcon peut compenser (2026)',
       'description': 'Coût électrique d\'un LLM local calculé : consommation RTX 4090/3090/4070 et Mac mini M6, coût mensuel aux États-Unis et en Allemagne, et si un solaire de balcon 800 W peut compenser.',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -793,14 +800,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -814,9 +821,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ローカルLLMの電気代はいくらか — ベランダ太陽光で相殺できるか（2026年）',
     seoTitle: 'ローカルLLMの電気代とベランダ太陽光（2026年）',
     intro:
-      'ローカルLLMを1日数時間動かすGPUは、実際に計算できる金額のコストがかかります — 米国では1日4時間の中程度の利用で月額約$6.60、電力を大量に消費するカードを24時間365日動かせば月額約$60になります。800Wのベランダ太陽光システムは晴れた夏の日であれば中程度の利用ケースを十分にカバーできますが、特に冬には常時稼働する重い構成を相殺できません。本ガイドでは、一般的なローカルLLM用ハードウェアの正確な計算を示し、米国とドイツの電気代を比較し、実際に必要となるバッテリーサイズを算出します — 太陽光が本当に役立つ場合と役立たない場合について、正直な留保も添えて。',
+      'ローカルLLMを1日数時間動かすGPUは、実際に計算できる金額のコストがかかります — 米国では1日4時間の中程度の利用で月額約$6.54、電力を大量に消費するカードを24時間365日動かせば月額約$59になります。800Wのベランダ太陽光システムは晴れた夏の日であれば中程度の利用ケースを十分にカバーできますが、特に冬には常時稼働する重い構成を相殺できません。本ガイドでは、一般的なローカルLLM用ハードウェアの正確な計算を示し、米国とドイツの電気代を比較し、実際に必要となるバッテリーサイズを算出します — 太陽光が本当に役立つ場合と役立たない場合について、正直な留保も添えて。',
     metaDescription:
-      'ローカルLLMの電気代を計算: RTX 4090/3090/4070とMac mini M6の消費電力、米国（$0.184/kWh）とドイツ（約€0.32/kWh）の月額コスト、800Wベランダ太陽光で相殺できるか。',
+      'ローカルLLMの電気代：RTX 4090/3090/4070とMac mini M6の消費電力、米国（18.2¢/kWh）とドイツ（37.3セント/kWh）の月額コストと、800Wベランダ太陽光での相殺を解説。',
     twitterDescription:
       'ローカルLLMの実際の電気代 — RTX 4090/3090/4070とMac mini M6の消費電力、米国とドイツの月額コスト比較、800Wベランダ太陽光で現実的に相殺できるかを解説。',
     readTime: '10分で読める',
@@ -831,20 +838,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ローカル ai 消費電力 計算',
     ],
     leadAnswerBlock:
-      '**アイドル状態のGPUが1日数時間ローカルLLMを動かす場合、米国では月額約$6.60（1日1.2kWh、18.4セント/kWh）かかります — RTX 4090クラスのカードで24時間365日稼働させる重い構成では、代わりに月額約$60になります。** 800Wのベランダ太陽光システムは晴れた夏の日には約3〜4.5kWhを発電しますが、冬には1日わずか約0.5〜1.5kWhしか発電しません — 夏の中程度利用ケースは十分にカバーできますが、どの季節でも常時稼働する重い構成を意味のある形で相殺することはできません。バッテリーは太陽光システムの定格出力ではなく、GPUの実際の消費電力に合わせてサイズを決めてください。',
+      '**アイドル状態のGPUが1日数時間ローカルLLMを動かす場合、米国では月額約$6.54（1日1.2kWh、18.2セント/kWh）かかります — RTX 4090クラスのカードで24時間365日稼働させる重い構成では、代わりに月額約$59になります。** 800Wのベランダ太陽光システムは晴れた夏の日には約3〜4.5kWhを発電しますが、冬には1日わずか約0.5〜1.5kWhしか発電しません — 夏の中程度利用ケースは十分にカバーできますが、どの季節でも常時稼働する重い構成を意味のある形で相殺することはできません。バッテリーは太陽光システムの定格出力ではなく、GPUの実際の消費電力に合わせてサイズを決めてください。',
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMを動かすと電気代はいくらかかりますか？',
         answer:
-          '300WのGPUを1日4時間動かすと、米国では18.4セント/kWhで月額約$6.60、ドイツでは料金プランによって1日1.2kWh・25〜40セント/kWh換算で月額約€11〜15かかります。450Wのカードを24時間365日動かす場合は、米国で月額約$60に近くなります。800Wのベランダ太陽光システムは夏の中程度利用ケースなら相殺できますが、どの季節でも24時間稼働の重い利用ケースは相殺できません。',
+          '300WのGPUを1日4時間動かすと、米国では18.2セント/kWhで月額約$6.54、ドイツでは料金プランによって1日1.2kWh・37.3セント/kWh換算で月額約€13.40かかります。450Wのカードを24時間365日動かす場合は、米国で月額約$59に近くなります。800Wのベランダ太陽光システムは夏の中程度利用ケースなら相殺できますが、どの季節でも24時間稼働の重い利用ケースは相殺できません。',
         bullets: [
           'RTX 4090: アイドル時約20〜33W、負荷時最大450W（TBP）',
           'RTX 3090: アイドル時約18〜26W、負荷時約350W',
           'RTX 4070: アイドル時10W、平均ゲーミング時186W、定格TDP 200W',
-          'Mac mini M6: アイドル時5W未満、LLM推論時最大約55–74W',
+          'Mac mini M6: アイドル時5W未満、LLM高負荷持続時最大約55–74W',
           '800Wベランダ太陽光: 夏は1日約3〜4.5kWh、冬は1日約0.5〜1.5kWh（ドイツのデータに基づく）',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -859,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '出典', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'ローカルLLM環境は1日4時間の中程度利用で電気代が月額約$6.60、24時間稼働なら月額約$60かかる — 800Wのベランダ太陽光システムは夏の中程度利用ケースなら相殺できるが、どの季節でも24時間稼働の重い利用ケースは相殺できない。' },
+      { type: 'one-sentence', content: 'ローカルLLM環境は1日4時間の中程度利用で電気代が月額約$6.54、24時間稼働なら月額約$59かかる — 800Wのベランダ太陽光システムは夏の中程度利用ケースなら相殺できるが、どの季節でも24時間稼働の重い利用ケースは相殺できない。' },
       { type: 'plain-terms', content: 'kWh（キロワット時）は電気料金の単位です — 300ワットのGPUを1時間動かすと0.3kWhを消費します。ワット数×時間を1,000で割り、1kWhあたりの電気料金を掛けるとコストになります。ベランダ太陽光の発電量も同じ単位で測定されるため、両者を直接比較できます。' },
     ],
     sections: {
@@ -868,9 +875,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '重要ポイント',
         isTldr: true,
         items: [
-          '300Wで1日4時間稼働するGPUは、米国で月額約$6.60（18.4セント/kWh）、ドイツでは料金プランによって月額約€11〜15かかる',
-          '450Wで24時間365日稼働するGPU（RTX 4090クラス）は、米国で月額約$60に近くなる — 中程度利用ケースのほぼ10倍',
-          'Apple Silicon（Mac mini M6：アイドル時5W未満、推論ピーク約55–74W）は、単体GPU構成のごく一部のコストで運用できる',
+          '300Wで1日4時間稼働するGPUは、米国で月額約$6.54（18.2セント/kWh）、ドイツでは料金プランによって月額約€13.40かかる',
+          '450Wで24時間365日稼働するGPU（RTX 4090クラス）は、米国で月額約$59に近くなる — 中程度利用ケースの約9倍',
+          'Apple Silicon（Mac mini M6：アイドル時5W未満、ストレステストのピーク約55–74W）は、単体GPU構成のごく一部のコストで運用できる',
           '800Wのベランダ太陽光システムは晴れた夏の日には1日約3〜4.5kWh発電するが、冬は1日約0.5〜1.5kWhにとどまる — 季節による差はおよそ3〜7倍',
           'バッテリーは太陽光システムの800W定格出力ではなく、GPUの実際の1日あたり消費電力に合わせてサイズを決めること — この2つの数値は直接比較できない',
           'フランスのプラグイン太陽光インバーターの上限はドイツと同じ800Wであり、この機器クラスについてフランス独自のより厳しい上限は存在しない',
@@ -887,28 +894,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ハードウェア': 'RTX 3090', 'アイドル': '約18〜26W', '負荷 / 推論': '約350W' },
           { 'ハードウェア': 'RTX 4070', 'アイドル': '10W', '負荷 / 推論': '平均186W（定格TDP 200W）' },
           { 'ハードウェア': 'Mac mini M6', 'アイドル': '5W未満', '負荷 / 推論': '最大約55–74W' },
-          { 'ハードウェア': 'MacBook Pro M4 Max', 'アイドル': '一桁台前半', '負荷 / 推論': '推論時約40〜80W、システムピーク約110W' },
+          { 'ハードウェア': 'MacBook Pro M5 Max (14-inch)', 'アイドル': '一桁台前半', '負荷 / 推論': '持続時約42W、ピーク96W（1〜2秒、ストレステスト）' },
         ],
         items: [
           'RTX 4090: NVIDIAはTotal Board Powerを450Wと公表。独立した測定では、アイドル時消費電力は18W（積極的な電力制限構成）から33W（Founders Edition）の範囲で、負荷時はワークロードに応じて400〜600Wに達することがある。',
           'RTX 3090: アイドル時はディスプレイ構成によって約18〜26W。ゲーミングまたは推論ワークロードでのフル負荷は約350W、一部の測定では365Wまで達する。',
           'RTX 4070: NVIDIA自身が公表した数値 — アイドル時10W、動画再生時16W、平均ゲーミング時186W — に対し、定格TDPは200W。実測ピークは253Wまで確認されている。',
           'Mac mini M4(前世代): 独立した測定でアイドル時5W未満、LLM推論時最大約65W(ある測定ではピーク50Wを具体的に記録)。5台のMac Miniクラスタが推論を全力実行すると、合計で約200Wを消費した。Notebookcheckのレビューによれば、現行のMac mini M6もアイドル時は同程度に低く、持続負荷時は最大約55〜74Wである。',
-          'MacBook Pro M4 Max: LLM推論単体では約40〜80Wを消費。ディスプレイを含むシステム全体は、最も負荷の高い複合ワークロード時に約110Wでピークに達する — Apple Siliconの典型的な推論時消費電力30〜70Wは、単体デスクトップGPUの300W超を大きく下回る。',
+          'MacBook Pro M5 Max（14インチ）：Notebookcheckの2026年3月のレビューでは、高電力モードのCPU+GPUストレステストでピーク約96W、持続時は約42Wでした。ピークの上限に達するのは1～2秒だけです。LLM推論時の消費電力は負荷によって異なり、そこでは測定されていませんが、持続時の数値は単体デスクトップGPUの300W超を大きく下回ります。',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: '月あたりのコストはいくらか',
         content:
-          '**計算式はどこでも同じです：kWh = ワット数 ÷ 1,000 × 時間、コスト = kWh × 1kWhあたりの電気料金。** 米国の家庭用電気料金は2026年半ば時点で平均約18.4セント/kWh（EIA）。ドイツの家庭用電気料金ははるかに不均一で、新規契約向け料金プランはおよそ25〜27セント/kWhである一方、標準供給（Grundversorgung）料金は40セント/kWhに達することもあり、家庭平均はおよそ31〜32セント/kWhとなっています。',
+          '**計算式はどこでも同じです：kWh = ワット数 ÷ 1,000 × 時間、コスト = kWh × 1kWhあたりの電気料金。** 米国の家庭用電力は2026年9月に平均18.2¢/kWhでした（EIA、Electric Power Monthly表5.6.A）。ドイツではBDEWが、2026年のこれまでの家庭向け平均価格を37.3セント/kWhと報告しています（2026年10月の分析、年間3,500kWh、新規契約と基礎供給の料金を78/22で加重）。ご自身の料金はこれより低くも高くもなり得ます。',
         columns: ['利用パターン', '1日あたりkWh', '米国月額', 'ドイツ月額'],
         rows: [
-          { '利用パターン': '300W・1日4時間（中程度）', '1日あたりkWh': '1.2kWh', '米国月額': '約$6.60', 'ドイツ月額': '約€11〜15' },
-          { '利用パターン': '65W・1日4時間（Mac mini M6）', '1日あたりkWh': '0.26kWh', '米国月額': '約$1.44', 'ドイツ月額': '約€2.50〜3.20' },
-          { '利用パターン': '450W・1日24時間（重い常時稼働）', '1日あたりkWh': '10.8kWh', '米国月額': '約$59.60', 'ドイツ月額': '約€100〜130' },
+          { '利用パターン': '300W・1日4時間（中程度）', '1日あたりkWh': '1.2kWh', '米国月額': '約$6.54', 'ドイツ月額': '約€13.40' },
+          { '利用パターン': '65W・1日4時間（Mac mini M6）', '1日あたりkWh': '0.26kWh', '米国月額': '約$1.42', 'ドイツ月額': '約€2.90' },
+          { '利用パターン': '450W・1日24時間（重い常時稼働）', '1日あたりkWh': '10.8kWh', '米国月額': '約$58.87', 'ドイツ月額': '約€121' },
         ],
-        note: '米国の数値はEIAが報告する家庭用平均18.4セント/kWh（2026年半ば）を使用。ドイツの数値は実際の料金プランのばらつきを反映した25〜40セント/kWhの幅を使用しており、単一の料率ではありません — いずれの数値も正確な値として扱う前に、ご自身の請求書で確認してください。',
+        note: '米国の数値はEIAが報告した2026年9月の家庭用平均18.2¢/kWhを、ドイツの数値はBDEWの2026年これまでの平均37.3セント/kWh（2026年10月）を使っています。いずれの数値も、正確なものとして扱う前にご自身の請求書で実際の料金を確認してください。',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -918,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '上記の中程度利用ケースと比較してみましょう：GPUの消費電力は1日1.2kWhです。夏には、800Wシステムの1日3〜4.5kWhの発電量がこれをカバーし、他の家庭用途に回せる実際の余剰も残ります。冬には、1日0.5〜1.5kWhの太陽光発電量が1日1.2kWhの需要を下回るか、わずかに一致する程度で — ドイツの大部分では、年間のおよそ3分の1の期間、このシステムは意味のある相殺手段ではなくなります。',
           '1日10.8kWhの重い24時間稼働ケースでは、最良の夏の発電量である1日4.5kWhでも負荷の半分を大きく下回り、冬の発電量はごく一部しかカバーできません。太陽光は、日中にスケジュールした中程度のローカルLLM利用の電気代を実際に大きく削減できます。しかし、どの季節であっても、常時稼働する重い構成を「グリーンAI」にすることはできません。',
         ],
-        note: '利用が重く常時稼働である場合は、太陽光とローカルLLM環境の組み合わせを避けてください — 法的上限である800Wのプラグイン太陽光システムの最良の夏の発電量でさえ、その負荷の半分を大きく下回り、冬にはほぼ何もカバーできません。太陽光は日中にスケジュールした中程度利用に対する実際の意味ある相殺手段ですが、24時間稼働の重い推論を「グリーン」にする方法ではありません。',
+        note: '利用が重く常時稼働である場合は、太陽光とローカルLLM環境の組み合わせを避けてください — 法的上限である800Wのプラグイン太陽光システムの最良の夏の発電量でさえ、その負荷の半分を大きく下回り、冬にはほぼ何もカバーできません。太陽光は日中にスケジュールした中程度利用に対する実際の意味ある相殺手段ですが、24時間稼働の重い推論を「グリーン」にする方法ではありません。 裏付けとして、欧州委員会のPVGISツールでは、シュトゥットガルトで南向き35°の0.8kWpのパネルの月平均が、5〜8月は約3.1〜3.5kWh/日、11〜1月は約1.1〜1.4kWh/日です。800Wインバーターの後ろのパネル容量を増やすと、これらの値は大きくなります。 このガイドは一般的な情報であり、法律または電気工事に関する助言ではありません。お住まいの地域で適用されるプラグイン式太陽光のルールを確認し、設置は有資格の電気技術者に確認してもらってください。',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -930,8 +937,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'バッテリー': 'BLUETTI AC180', '容量': '1.15kWh（1,152Wh）', '価格': '$499' },
           { 'バッテリー': 'BLUETTI AC180P', '容量': '1.44kWh（1,440Wh）', '価格': '$649' },
           { 'バッテリー': 'Zendure SolarFlow Hub 2000', '容量': '基本1.92kWh、拡張で最大7.68kWh（4モジュール）', '価格': 'Hub単体は€399から、完全セットは€1,259から' },
-          { 'バッテリー': 'Jackery HomePower 2000 Ultra', '容量': '2〜8kWh拡張可能', '価格': '€1,268（基本ユニット）' },
-          { 'バッテリー': 'EcoFlow STREAM Ultra', '容量': 'モジュール式/拡張可能（現行構成を要確認）', '価格': '$1,279（定価$1,899）、10年保証、70%容量維持で6,000サイクル' },
+          { 'バッテリー': 'Jackery HomePower 2000 Ultra', '容量': '2〜8kWh拡張可能', '価格': '€669（基本ユニット）' },
+          { 'バッテリー': 'EcoFlow STREAM Ultra', '容量': 'モジュール式/拡張可能（現行構成を要確認）', '価格': '$1,499（定価$1,599）、10年保証、70%容量維持で6,000サイクル' },
         ],
         affiliateLinks: [
           { label: 'BLUETTI AC180の価格を確認 →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -940,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Jackery HomePower 2000 Ultraの価格を確認 →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'EcoFlow STREAM Ultraの価格を確認 →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: '商品リンクであり、現時点でアフィリエイト関係はありません — メーカー公式の製品ページへの単純なリンクです。Anker SOLIXとALLPOWERSはこの表には含まれていません。上記と同じ二重ソース基準で現行の容量・価格を検証できなかったため、これらについては仮の数値を掲載していません。',
+        note: '商品リンクであり、現時点でアフィリエイト関係はありません — メーカー公式の製品ページへの単純なリンクです。Anker SOLIXとALLPOWERSはこの表には含まれていません。上記と同じ二重ソース基準で現行の容量・価格を検証できなかったため、これらについては仮の数値を掲載していません。 価格は2026年12月15日に各メーカーの製品ページで確認しました。BLUETTI AC180とEcoFlow STREAM Ultraは在庫制限（在庫切れまたは予約受付）の表示があり、Jackeryの基本ユニットは売り切れ表示でした。EcoFlowはSTREAM Ultraを1ユニット1.92kWh、最大11.52kWhまで拡張可能としています。Zendureの価格は、国やバンドルで異なるため再確認していません。',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -970,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ローカルLLMを動かすと電気代はいくらかかりますか？',
-            a: '中程度の利用（300WのGPUを1日4時間稼働）では、米国で18.4セント/kWhとして月額約$6.60、ドイツでは料金プランによって月額約€11〜15です。450Wのカードで24時間365日の重い利用の場合、米国では月額約$60に近くなります。',
+            a: '中程度の利用（300WのGPUを1日4時間稼働）では、米国で18.2セント/kWhとして月額約$6.54、ドイツでは料金プランによって月額約€13.40です。450Wのカードで24時間365日の重い利用の場合、米国では月額約$59に近くなります。',
           },
           {
             q: 'GPUのアイドル時消費電力は電気代に影響しますか？',
@@ -990,7 +997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルAIにおいて、Mac mini M6はRTX 4090より運用コストが安いですか？',
-            a: 'かなり安くなります。Mac mini M6はアイドル時5W未満、推論時最大約55–74Wであるのに対し、RTX 4090はアイドル時20〜33W、負荷時最大450Wです — 1日4時間の利用で、Mac Miniは米国で月額約$1.44、RTX 4090は約$6.60かかり、より重く長時間のワークロードではこの差はさらに大きく広がります。',
+            a: 'かなり安くなります。Mac mini M6はアイドル時5W未満、高負荷持続時最大約55–74Wであるのに対し、RTX 4090はアイドル時20〜33W、負荷時最大450Wです — 1日4時間の利用で、Mac Miniは米国で月額約$1.42、RTX 4090は約$6.54かかり、より重く長時間のワークロードではこの差はさらに大きく広がります。',
           },
           {
             q: 'フランスのベランダ太陽光の出力上限はドイツと異なりますか？',
@@ -1006,11 +1013,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: '本ガイドで使用した約18.4セント/kWhの全国平均を含む、米国の州別家庭用電気料金データ。' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: '新規契約向け料金、平均、標準供給（Grundversorgung）料金にわたるドイツの家庭用電気料金データ。' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: '米国の家庭用電力の平均小売価格：2026年9月は18.17¢/kWh（2026年11月24日公開）。' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: 'ドイツの家庭用電力の平均価格（2026年のこれまで）：37.3 ct/kWh（年間3,500kWh基準）。' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'NVIDIA自身が公表したRTX 4070の消費電力データ（アイドル、動画再生、平均ゲーミング時）についてのTechPowerUpの報道。' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'Mac mini M4のアイドル時・推論時消費電力、および複数台クラスタの消費電力の独立測定。' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: '800Wベランダ太陽光システムの季節別1日あたり発電量に関するドイツ市場データ。' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: '測定値：アイドル2.1〜2.4W、ストレステストで壁側の平均36.6W・最大74.3W。' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'CPU+GPUストレステスト：高電力モードでピーク96W、持続時約42W。' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: 'シュトゥットガルト、南向き35°、0.8kWpの月間発電量：5〜8月は約3.1〜3.5kWh/日、11〜1月は約1.1〜1.4kWh/日。' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — 公式製品ページ', description: 'Hub 2000とその拡張バッテリーの公式容量・価格情報。' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — 公式製品ページ', description: 'HomePower 2000 Ultraの公式容量・価格・拡張仕様。' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — 公式製品ページ', description: 'ポータブル電源AC180の公式容量・価格情報。' },
@@ -1033,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'ローカルLLMの電気代はいくらか — ベランダ太陽光で相殺できるか（2026年）',
       'description': 'ローカルLLMの電気代を計算: RTX 4090/3090/4070とMac mini M6の消費電力、米国とドイツの月額コスト、800Wベランダ太陽光で相殺できるか。',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1060,14 +1069,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -1079,11 +1088,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-electricity-cost-balcony-solar-2026-hero-zh.webp',
     affiliateDisclosure: true,
     title: '运行本地LLM的电费是多少——阳台光伏能否抵消（2026版）',
-    seoTitle: '本地LLM电费对比阳台光伏（2026版）',
+    seoTitle: '本地LLM电费与阳台光伏：光伏能抵消多少(2026版)',
     intro:
-      '一块每天运行本地LLM几个小时的GPU,会产生真实、可计算的电费——在美国,每天4小时的中等使用量约为每月$6.60,如果让耗电大户的显卡24小时不间断运行,则约为每月$60。一套800W的阳台光伏系统在晴朗的夏日可以轻松覆盖中等使用场景,但无法抵消长期满载运行的重度负载,尤其是在冬季。本指南给出常见本地LLM硬件的精确计算,对比美国和德国的电费,并测算你实际需要的电池容量——同时诚实说明太阳能在什么情况下真正有用、什么情况下没用。',
+      '一块每天运行本地LLM几个小时的GPU,会产生真实、可计算的电费——在美国,每天4小时的中等使用量约为每月$6.54,如果让耗电大户的显卡24小时不间断运行,则约为每月$59。一套800W的阳台光伏系统在晴朗的夏日可以轻松覆盖中等使用场景,但无法抵消长期满载运行的重度负载,尤其是在冬季。本指南给出常见本地LLM硬件的精确计算,对比美国和德国的电费,并测算你实际需要的电池容量——同时诚实说明太阳能在什么情况下真正有用、什么情况下没用。',
     metaDescription:
-      '本地LLM电费计算:RTX 4090/3090/4070和Mac mini M6的功耗、美国($0.184/kWh)和德国(约€0.32/kWh)的月度电费,以及800W阳台光伏系统能否抵消这笔费用。',
+      '本地LLM电费:RTX 4090/3090/4070和Mac mini M6的功耗、美国(18.2¢/kWh)和德国(37.3欧分/kWh)的月度电费,以及800W阳台光伏系统能否抵消这笔费用。',
     twitterDescription:
       '本地LLM实际电费是多少——RTX 4090/3090/4070和Mac mini M6功耗、美国与德国月度电费对比,以及800W阳台光伏能否切实抵消这笔支出。',
     readTime: '阅读约10分钟',
@@ -1098,20 +1107,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地ai耗电计算',
     ],
     leadAnswerBlock:
-      '**一块处于空闲状态、每天运行本地LLM几个小时的GPU,在美国每月电费约为$6.60(每天1.2kWh,电价18.4美分/kWh)——如果让RTX 4090级别的显卡24小时不间断满载运行,月费用则接近$60。** 一套800W的阳台光伏系统在晴朗的夏日大约能发电3–4.5kWh,但冬季每天仅能发电约0.5–1.5kWh——夏季可以充分覆盖中等使用场景,但无论哪个季节都无法有意义地抵消长期满载运行的重度负载。请按GPU的实际耗电量而非光伏系统的额定功率来选择电池容量。',
+      '**一块处于空闲状态、每天运行本地LLM几个小时的GPU,在美国每月电费约为$6.54(每天1.2kWh,电价18.2美分/kWh)——如果让RTX 4090级别的显卡24小时不间断满载运行,月费用则接近$59。** 一套800W的阳台光伏系统在晴朗的夏日大约能发电3–4.5kWh,但冬季每天仅能发电约0.5–1.5kWh——夏季可以充分覆盖中等使用场景,但无论哪个季节都无法有意义地抵消长期满载运行的重度负载。请按GPU的实际耗电量而非光伏系统的额定功率来选择电池容量。',
     quickAnswerTop: {
       zh: {
         question: '运行本地LLM的电费是多少？',
         answer:
-          '一块300W的GPU每天运行4小时,在美国按18.4美分/kWh计算,每月电费约为$6.60;在德国,按每天1.2kWh、25–40欧分/kWh的电价区间计算,月费用约为€11–15(具体取决于电价方案)。一块450W的显卡24小时不间断运行,在美国月费用则接近$60。一套800W的阳台光伏系统可以抵消夏季中等使用场景,但无论哪个季节都无法抵消24小时重度使用场景。',
+          '一块300W的GPU每天运行4小时,在美国按18.2美分/kWh计算,每月电费约为$6.54;在德国,按每天1.2kWh、37.3欧分/kWh的电价区间计算,月费用约为€13.40(具体取决于电价方案)。一块450W的显卡24小时不间断运行,在美国月费用则接近$59。一套800W的阳台光伏系统可以抵消夏季中等使用场景,但无论哪个季节都无法抵消24小时重度使用场景。',
         bullets: [
           'RTX 4090:空闲约20–33W,满载最高450W(TBP)',
           'RTX 3090:空闲约18–26W,满载约350W',
           'RTX 4070:空闲10W,游戏平均功耗186W,额定TDP 200W',
-          'Mac mini M6:空闲低于5W,LLM推理时最高约55–74W',
+          'Mac mini M6:空闲低于5W,LLM持续高负载时最高约55–74W',
           '800W阳台光伏:夏季每天约3–4.5kWh,冬季每天约0.5–1.5kWh(基于德国数据)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1126,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '资料来源', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: '一套本地LLM设备在每天4小时的中等使用量下,电费约为每月$6.60;若24小时运行,则约为每月$60——800W阳台光伏系统可以抵消夏季中等使用场景,但无论哪个季节都无法抵消24小时重度使用场景。' },
+      { type: 'one-sentence', content: '一套本地LLM设备在每天4小时的中等使用量下,电费约为每月$6.54;若24小时运行,则约为每月$59——800W阳台光伏系统可以抵消夏季中等使用场景,但无论哪个季节都无法抵消24小时重度使用场景。' },
       { type: 'plain-terms', content: 'kWh(千瓦时)是你电费账单的计价单位——一块300瓦的GPU运行1小时消耗0.3kWh。用瓦数乘以小时数,除以1,000,再乘以你的每千瓦时电价,即可得出费用。阳台光伏的发电量也用同样的单位衡量,因此这两个数字可以直接比较。' },
     ],
     sections: {
@@ -1135,9 +1144,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点',
         isTldr: true,
         items: [
-          '一块300W的GPU每天运行4小时,在美国电费约为每月$6.60(18.4美分/kWh),在德国根据电价方案约为每月€11–15',
-          '一块450W的GPU(RTX 4090级别)24小时不间断运行,在美国月费用接近$60——几乎是中等使用场景的10倍',
-          'Apple Silicon(Mac mini M6:空闲低于5W,推理峰值约55–74W)的运行成本仅为独立GPU设备的一小部分',
+          '一块300W的GPU每天运行4小时,在美国电费约为每月$6.54(18.2美分/kWh),在德国根据电价方案约为每月€13.40',
+          '一块450W的GPU(RTX 4090级别)24小时不间断运行,在美国月费用接近$59——约为中等使用场景的9倍',
+          'Apple Silicon(Mac mini M6:空闲低于5W,压力测试峰值约55–74W)的运行成本仅为独立GPU设备的一小部分',
           '一套800W阳台光伏系统在晴朗的夏日每天可发电约3–4.5kWh,但冬季每天仅约0.5–1.5kWh——季节性差异约为3–7倍',
           '请按GPU每天的实际耗电量来选择电池容量,而不是按光伏系统800W的额定功率——这两个数字不可直接比较',
           '法国插电式光伏逆变器的功率上限为800W,与德国相同——并不存在针对这类系统的独立、更严格的法国限值',
@@ -1154,28 +1163,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '硬件': 'RTX 3090', '空闲': '约18–26W', '满载 / 推理': '约350W' },
           { '硬件': 'RTX 4070', '空闲': '10W', '满载 / 推理': '平均186W(额定TDP 200W)' },
           { '硬件': 'Mac mini M6', '空闲': '低于5W', '满载 / 推理': '最高约55–74W' },
-          { '硬件': 'MacBook Pro M4 Max', '空闲': '个位数低端', '满载 / 推理': '推理约40–80W;系统峰值约110W' },
+          { '硬件': 'MacBook Pro M5 Max (14-inch)', '空闲': '个位数低端', '满载 / 推理': '持续约42W；峰值96W，持续1–2秒（压力测试）' },
         ],
         items: [
           'RTX 4090:NVIDIA标称整卡功耗(TBP)为450W;独立测量显示空闲功耗在18W(激进限功率配置)到33W(Founders Edition)之间,满载功耗根据工作负载可达400–600W。',
           'RTX 3090:空闲功耗根据显示器配置约为18–26W;游戏或推理工作负载下的满载功耗约为350W,部分测量结果高达365W。',
           'RTX 4070:NVIDIA官方公布的数据——空闲10W、视频播放16W、游戏平均186W——对应额定TDP为200W。实际测试峰值曾达253W。',
           'Mac mini M4(上一代):独立测试显示空闲功耗低于5W,LLM推理时最高约65W(其中一项测量具体记录了50W的峰值)。五台Mac Mini组成的集群在全力推理时合计功耗约200W。根据Notebookcheck的评测,现款Mac mini M6空闲功耗同样很低,持续满载时最高约55–74W。',
-          'MacBook Pro M4 Max:LLM推理本身消耗约40–80W;包含显示屏在内的整机系统,在最苛刻的综合负载下峰值约为110W——Apple Silicon典型的30–70W推理功耗范围,远低于独立桌面GPU的300W以上。',
+          'MacBook Pro M5 Max（14英寸）：Notebookcheck在2026年3月的评测中，在高性能模式下的CPU+GPU压力测试里测得峰值约96W、持续约42W，峰值上限只维持一两秒；LLM推理功耗取决于负载，该评测未测量，但持续数值远低于独立桌面GPU的300W以上。',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: '每月电费是多少？',
         content:
-          '**计算公式到处通用:kWh = 瓦数 ÷ 1,000 × 小时数,费用 = kWh × 你的每千瓦时电价。** 2026年年中,美国居民电价平均约为18.4美分/kWh(EIA数据);德国的居民电价则远不统一——新用户电价方案约为每千瓦时25–27欧分,而默认的"基本供应"(Grundversorgung)电价可高达每千瓦时40欧分,家庭平均电价约为每千瓦时31–32欧分。',
+          '**计算公式到处通用:kWh = 瓦数 ÷ 1,000 × 小时数,费用 = kWh × 你的每千瓦时电价。** 2026年9月美国居民用电平均为18.2¢/kWh（EIA，Electric Power Monthly表5.6.A）；在德国，BDEW报告2026年迄今的平均家庭电价为37.3欧分/kWh（2026年10月分析，按年用电3,500kWh，新客户套餐与基础供电套餐按78/22加权），你自己的电价可能更低或更高。',
         columns: ['使用模式', '每天kWh', '美国月费用', '德国月费用'],
         rows: [
-          { '使用模式': '300W,每天4小时(中等)', '每天kWh': '1.2kWh', '美国月费用': '约$6.60', '德国月费用': '约€11–15' },
-          { '使用模式': '65W,每天4小时(Mac mini M6)', '每天kWh': '0.26kWh', '美国月费用': '约$1.44', '德国月费用': '约€2.50–3.20' },
-          { '使用模式': '450W,每天24小时(重度、常开)', '每天kWh': '10.8kWh', '美国月费用': '约$59.60', '德国月费用': '约€100–130' },
+          { '使用模式': '300W,每天4小时(中等)', '每天kWh': '1.2kWh', '美国月费用': '约$6.54', '德国月费用': '约€13.40' },
+          { '使用模式': '65W,每天4小时(Mac mini M6)', '每天kWh': '0.26kWh', '美国月费用': '约$1.42', '德国月费用': '约€2.90' },
+          { '使用模式': '450W,每天24小时(重度、常开)', '每天kWh': '10.8kWh', '美国月费用': '约$58.87', '德国月费用': '约€121' },
         ],
-        note: '美国数据采用EIA报告的18.4美分/kWh居民平均电价(2026年年中);德国数据采用反映真实电价差异的25–40欧分/kWh区间,而非单一费率——在将其中任一数字当作精确值使用前,请核对你自己的账单。',
+        note: '美国数据采用EIA报告的2026年9月居民平均电价18.2¢/kWh；德国数据采用BDEW 2026年迄今的平均电价37.3欧分/kWh（2026年10月）——在把任何一个数字当作精确值之前，请核对你自己的账单。',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -1185,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '将其与上文的中等使用场景比较:GPU每天耗电1.2kWh。夏季,800W系统每天3–4.5kWh的发电量足以覆盖这一需求,还有真正的余量可用于其他家庭用电。冬季,每天0.5–1.5kWh的光伏发电量低于或勉强等于每天1.2kWh的需求——在德国大部分地区,这套系统在一年中约三分之一的时间里不再是有意义的抵消手段。',
           '对于每天10.8kWh的重度24小时使用场景,即便是夏季最佳的每天4.5kWh发电量,也远远覆盖不到负荷的一半,冬季发电量则只能覆盖其中很小一部分。太阳能可以显著降低日间安排的中等本地LLM使用的电费,但无论哪个季节,都无法把长期满载运行的重度设备变成"绿色AI"。',
         ],
-        note: '如果你的使用是重度且常开的,请不要将太阳能与本地LLM设备搭配使用——即便是法定800W插电式系统在夏季的最佳发电量,也远远覆盖不到这类负荷的一半,冬季更是几乎覆盖不了。太阳能对日间安排的中等使用是真实、有意义的抵消手段;但它并不能让24小时的重度推理变得"环保"。',
+        note: '如果你的使用是重度且常开的,请不要将太阳能与本地LLM设备搭配使用——即便是法定800W插电式系统在夏季的最佳发电量,也远远覆盖不到这类负荷的一半,冬季更是几乎覆盖不了。太阳能对日间安排的中等使用是真实、有意义的抵消手段;但它并不能让24小时的重度推理变得"环保"。 作为交叉验证，欧盟委员会的PVGIS工具给出的月均值为：在斯图加特，0.8kWp朝南、35°倾角的组件，5–8月约3.1–3.5kWh/天，11月–1月约1.1–1.4kWh/天；800W逆变器后面的组件功率越大，这些数值越高。 本指南仅为一般信息,不构成法律或电气方面的建议:请核实你所在地适用的插电式光伏规定,并请有资质的电工确认任何安装。',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -1197,8 +1206,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '电池': 'BLUETTI AC180', '容量': '1.15kWh(1,152Wh)', '价格': '$499' },
           { '电池': 'BLUETTI AC180P', '容量': '1.44kWh(1,440Wh)', '价格': '$649' },
           { '电池': 'Zendure SolarFlow Hub 2000', '容量': '基础1.92kWh,最高可扩展至7.68kWh(4个模块)', '价格': 'Hub单机€399起;完整套装€1,259起' },
-          { '电池': 'Jackery HomePower 2000 Ultra', '容量': '2–8kWh可扩展', '价格': '€1,268(基础机型)' },
-          { '电池': 'EcoFlow STREAM Ultra', '容量': '模块化/可扩展(请核实当前配置)', '价格': '$1,279(标价$1,899);10年质保,70%容量保持率下6,000次循环' },
+          { '电池': 'Jackery HomePower 2000 Ultra', '容量': '2–8kWh可扩展', '价格': '€669(基础机型)' },
+          { '电池': 'EcoFlow STREAM Ultra', '容量': '模块化/可扩展(请核实当前配置)', '价格': '$1,499(标价$1,599);10年质保,70%容量保持率下6,000次循环' },
         ],
         affiliateLinks: [
           { label: '查看BLUETTI AC180价格 →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -1207,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: '查看Jackery HomePower 2000 Ultra价格 →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: '查看EcoFlow STREAM Ultra价格 →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: '产品链接,目前没有任何联盟营销关系——仅为指向厂商官方产品页面的普通链接。本表未包含Anker SOLIX和ALLPOWERS:我们无法以上述相同的双来源标准核实其当前容量和价格,因此不会为它们发布占位数据。',
+        note: '产品链接,目前没有任何联盟营销关系——仅为指向厂商官方产品页面的普通链接。本表未包含Anker SOLIX和ALLPOWERS:我们无法以上述相同的双来源标准核实其当前容量和价格,因此不会为它们发布占位数据。 价格于2026年12月15日在各厂商产品页核对：BLUETTI AC180和EcoFlow STREAM Ultra页面显示库存受限（缺货或预订），Jackery基础单元显示已售罄。EcoFlow标注STREAM Ultra每台1.92kWh，可扩展至11.52kWh。Zendure价格未重新核实，因为各国和各套装价格不同。',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -1237,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '运行本地LLM的电费是多少？',
-            a: '对于中等使用量(一块300W的GPU每天运行4小时),按18.4美分/kWh计算,在美国每月电费约为$6.60;在德国根据电价方案不同,约为每月€11–15。若在一块450W的显卡上进行重度24小时使用,美国月费用则接近$60。',
+            a: '对于中等使用量(一块300W的GPU每天运行4小时),按18.2美分/kWh计算,在美国每月电费约为$6.54;在德国根据电价方案不同,约为每月€13.40。若在一块450W的显卡上进行重度24小时使用,美国月费用则接近$59。',
           },
           {
             q: 'GPU的空闲功耗对电费有影响吗？',
@@ -1257,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '在本地AI方面,Mac mini M6比RTX 4090运行成本更低吗？',
-            a: '明显更低。Mac mini M6空闲功耗低于5W,推理时最高约55–74W;而RTX 4090空闲功耗为20–33W,满载最高450W——按每天使用4小时计算,在美国Mac Mini的月费用约为$1.44,而RTX 4090约为$6.60,在更重、更长时间的工作负载下这一差距会进一步明显拉大。',
+            a: '明显更低。Mac mini M6空闲功耗低于5W,持续高负载时最高约55–74W;而RTX 4090空闲功耗为20–33W,满载最高450W——按每天使用4小时计算,在美国Mac Mini的月费用约为$1.44,而RTX 4090约为$6.54,在更重、更长时间的工作负载下这一差距会进一步明显拉大。',
           },
           {
             q: '法国的阳台光伏功率上限与德国不同吗？',
@@ -1273,11 +1282,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '资料来源',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: '美国各州居民电价数据,包括本指南使用的约18.4美分/kWh全国平均值。' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: '涵盖新用户电价、平均电价和基本供应(Grundversorgung)电价的德国居民电价数据。' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: '美国居民平均零售电价：2026年9月为18.17¢/kWh（2026年11月24日发布）。' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: '德国2026年迄今的平均家庭电价：37.3 ct/kWh（年用电3,500kWh口径）。' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'TechPowerUp对NVIDIA官方公布的RTX 4070功耗数据(空闲、视频播放、游戏平均值)的报道。' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: '对Mac mini M4空闲和推理功耗、以及多台设备集群功耗的独立测量。' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: '关于800W阳台光伏系统各季节每日发电量的德国市场数据。' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: '实测：空闲2.1–2.4W，压力测试下墙插侧平均36.6W、最大74.3W。' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'CPU+GPU压力测试：高性能模式下峰值96W、持续约42W。' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: '斯图加特0.8kWp、朝南35°的月发电量：5–8月约3.1–3.5kWh/天，11月–1月约1.1–1.4kWh/天。' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000——官方产品页面', description: 'Hub 2000及其扩展电池的官方容量与价格信息。' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra——官方产品页面', description: 'HomePower 2000 Ultra的官方容量、价格及扩展规格。' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180——官方产品页面', description: '便携电源AC180的官方容量与价格信息。' },
@@ -1300,7 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': '运行本地LLM的电费是多少——阳台光伏能否抵消（2026版）',
       'description': '本地LLM电费计算:RTX 4090/3090/4070和Mac mini M6的功耗、美国和德国的月度电费,以及800W阳台光伏系统能否抵消这笔费用。',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1327,14 +1338,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -1348,9 +1359,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Cuánto cuesta en electricidad un LLM local — y si el solar de balcón puede compensarlo (2026)',
     seoTitle: 'Coste eléctrico de un LLM local vs. solar de balcón (2026)',
     intro:
-      'Una GPU que ejecuta un LLM local unas horas al día cuesta dinero real y calculable — unos $6.60/mes en EE. UU. para un uso moderado de 4 horas diarias, o cerca de $60/mes si una tarjeta muy exigente funciona 24 horas al día. Un sistema solar de balcón de 800 W puede cubrir cómodamente el caso moderado en un día soleado de verano, pero no compensa un equipo pesado y siempre encendido, sobre todo en invierno. Esta guía repasa el cálculo exacto para el hardware habitual de LLM local, compara el coste eléctrico entre EE. UU. y Alemania, y dimensiona la batería que realmente necesitarías — con las salvedades honestas sobre cuándo el solar ayuda de verdad y cuándo no.',
+      'Una GPU que ejecuta un LLM local unas horas al día cuesta dinero real y calculable — unos $6,54/mes en EE. UU. para un uso moderado de 4 horas diarias, o cerca de $59/mes si una tarjeta muy exigente funciona 24 horas al día. Un sistema solar de balcón de 800 W puede cubrir cómodamente el caso moderado en un día soleado de verano, pero no compensa un equipo pesado y siempre encendido, sobre todo en invierno. Esta guía repasa el cálculo exacto para el hardware habitual de LLM local, compara el coste eléctrico entre EE. UU. y Alemania, y dimensiona la batería que realmente necesitarías — con las salvedades honestas sobre cuándo el solar ayuda de verdad y cuándo no.',
     metaDescription:
-      'Coste eléctrico de un LLM local calculado: consumo de RTX 4090/3090/4070 y Mac mini M6, coste mensual en EE. UU. (0,184 $/kWh) y Alemania (~0,32 €/kWh), y si un solar de balcón de 800 W puede compensarlo.',
+      'Coste eléctrico de un LLM local: RTX 4090/3090/4070 y Mac mini M6, coste mensual en EE. UU. (18,2 ¢/kWh) y Alemania (37,3 ct/kWh), y solar de balcón.',
     twitterDescription:
       'Lo que realmente cuesta en electricidad un LLM local — consumo de RTX 4090/3090/4070 y Mac mini M6, coste mensual EE. UU. vs. Alemania, y si el solar de balcón de 800 W puede compensarlo de forma realista.',
     readTime: '10 min de lectura',
@@ -1365,20 +1376,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'calculadora consumo electrico ia local',
     ],
     leadAnswerBlock:
-      '**Una GPU en reposo que ejecuta un LLM local unas horas al día cuesta unos $6.60/mes en EE. UU. (1,2 kWh/día a 18,4 ¢/kWh) — un equipo pesado funcionando 24/7 con una tarjeta de clase RTX 4090 cuesta en cambio unos $60/mes.** Un sistema solar de balcón de 800 W produce entre 3 y 4,5 kWh en un día soleado de verano, pero solo entre 0,5 y 1,5 kWh/día en invierno — cubre cómodamente el caso de uso moderado en verano, pero no puede compensar de forma significativa un equipo pesado siempre encendido, en ninguna estación. Dimensiona tu batería según el consumo real de tu GPU, no según la potencia nominal del sistema solar.',
+      '**Una GPU en reposo que ejecuta un LLM local unas horas al día cuesta unos $6,54/mes en EE. UU. (1,2 kWh/día a 18,2 ¢/kWh) — un equipo pesado funcionando 24/7 con una tarjeta de clase RTX 4090 cuesta en cambio unos $59/mes.** Un sistema solar de balcón de 800 W produce entre 3 y 4,5 kWh en un día soleado de verano, pero solo entre 0,5 y 1,5 kWh/día en invierno — cubre cómodamente el caso de uso moderado en verano, pero no puede compensar de forma significativa un equipo pesado siempre encendido, en ninguna estación. Dimensiona tu batería según el consumo real de tu GPU, no según la potencia nominal del sistema solar.',
     quickAnswerTop: {
       es: {
         question: '¿Cuánto cuesta en electricidad ejecutar un LLM local?',
         answer:
-          'Una GPU que funciona a 300 W durante 4 horas al día cuesta unos $6.60/mes en EE. UU. (1,2 kWh/día a 18,4 ¢/kWh) o entre €11 y 15/mes en Alemania (1,2 kWh/día a 25–40 céntimos/kWh, según la tarifa). Una GPU funcionando 24/7 a 450 W cuesta más cerca de $60/mes en EE. UU. Un sistema solar de balcón de 800 W puede compensar el caso moderado en verano, pero no el caso pesado 24/7 en ninguna estación.',
+          'Una GPU que funciona a 300 W durante 4 horas al día cuesta unos $6,54/mes en EE. UU. (1,2 kWh/día a 18,2 ¢/kWh) o entre €11 y 15/mes en Alemania (1,2 kWh/día a 37,3 céntimos/kWh, según la tarifa). Una GPU funcionando 24/7 a 450 W cuesta más cerca de $59/mes en EE. UU. Un sistema solar de balcón de 800 W puede compensar el caso moderado en verano, pero no el caso pesado 24/7 en ninguna estación.',
         bullets: [
           'RTX 4090: ~20–33 W en reposo, hasta 450 W (TBP) en carga',
           'RTX 3090: ~18–26 W en reposo, ~350 W en carga',
           'RTX 4070: 10 W en reposo, 186 W de media en juego, 200 W de TDP nominal',
-          'Mac mini M6: menos de 5 W en reposo, hasta ~55–74 W durante la inferencia LLM',
+          'Mac mini M6: menos de 5 W en reposo, hasta ~55–74 W bajo carga sostenida LLM',
           'Solar de balcón 800 W: ~3–4,5 kWh/día en verano, ~0,5–1,5 kWh/día en invierno (datos de Alemania)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1393,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Fuentes', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Un equipo de LLM local cuesta unos $6.60/mes en electricidad con un uso moderado de 4 horas diarias, o cerca de $60/mes en uso 24/7 — un sistema solar de balcón de 800 W puede compensar el caso moderado en verano, pero no el caso pesado 24/7 en ninguna estación.' },
+      { type: 'one-sentence', content: 'Un equipo de LLM local cuesta unos $6,54/mes en electricidad con un uso moderado de 4 horas diarias, o cerca de $59/mes en uso 24/7 — un sistema solar de balcón de 800 W puede compensar el caso moderado en verano, pero no el caso pesado 24/7 en ninguna estación.' },
       { type: 'plain-terms', content: 'El kWh (kilovatio-hora) es la unidad en la que se factura tu electricidad — una GPU de 300 vatios funcionando 1 hora consume 0,3 kWh. Multiplica vatios por horas, divide entre 1.000 y multiplica por tu precio por kWh para obtener el coste. La producción del solar de balcón se mide de la misma forma, así que ambas cifras se pueden comparar directamente.' },
     ],
     sections: {
@@ -1402,9 +1413,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Puntos clave',
         isTldr: true,
         items: [
-          'Una GPU funcionando 4 h/día a 300 W cuesta unos $6.60/mes en EE. UU. (18,4 ¢/kWh) o entre €11 y 15/mes en Alemania según la tarifa',
-          'Una GPU funcionando 24/7 a 450 W (clase RTX 4090) cuesta más cerca de $60/mes en EE. UU. — casi 10 veces el caso de uso moderado',
-          'Apple Silicon (Mac mini M6: menos de 5 W en reposo, ~55–74 W de pico en inferencia) cuesta una pequeña fracción de un equipo con GPU dedicada',
+          'Una GPU funcionando 4 h/día a 300 W cuesta unos $6,54/mes en EE. UU. (18,2 ¢/kWh) o entre €11 y 15/mes en Alemania según la tarifa',
+          'Una GPU funcionando 24/7 a 450 W (clase RTX 4090) cuesta más cerca de $59/mes en EE. UU. — unas 9 veces el caso de uso moderado',
+          'Apple Silicon (Mac mini M6: menos de 5 W en reposo, ~55–74 W de pico en prueba de estrés) cuesta una pequeña fracción de un equipo con GPU dedicada',
           'Un sistema solar de balcón de 800 W produce ~3–4,5 kWh en un día soleado de verano, pero solo ~0,5–1,5 kWh/día en invierno — una variación estacional de un factor de 3 a 7',
           'Dimensiona tu batería según el consumo diario real de tu GPU, no según la potencia nominal de 800 W del sistema solar — ambas cifras no son comparables',
           'El límite francés para inversores solares enchufables es de 800 W, igual que en Alemania — no existe un límite francés independiente y más estricto para esta clase de sistema',
@@ -1421,28 +1432,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Hardware': 'RTX 3090', 'Reposo': '~18–26 W', 'Carga / Inferencia': '~350 W' },
           { 'Hardware': 'RTX 4070', 'Reposo': '10 W', 'Carga / Inferencia': '186 W de media (TDP nominal 200 W)' },
           { 'Hardware': 'Mac mini M6', 'Reposo': 'Menos de 5 W', 'Carga / Inferencia': 'Hasta ~55–74 W' },
-          { 'Hardware': 'MacBook Pro M4 Max', 'Reposo': 'Dígito único bajo', 'Carga / Inferencia': '~40–80 W en inferencia; ~110 W de pico de sistema' },
+          { 'Hardware': 'MacBook Pro M5 Max (14-inch)', 'Reposo': 'Dígito único bajo', 'Carga / Inferencia': '~42 W sostenidos; pico de 96 W durante 1–2 s (prueba de estrés)' },
         ],
         items: [
           'RTX 4090: NVIDIA indica una Total Board Power de 450 W; las mediciones independientes muestran un consumo en reposo de entre 18 W (configuraciones con límite de potencia agresivo) y 33 W (Founders Edition), y la carga puede llegar a 400–600 W según la carga de trabajo.',
           'RTX 3090: el reposo se sitúa en torno a 18–26 W según la configuración de pantalla; la carga completa en juegos o inferencia ronda los 350 W, con algunas mediciones de hasta 365 W.',
           'RTX 4070: cifras publicadas por la propia NVIDIA — 10 W en reposo, 16 W en reproducción de vídeo, 186 W de media en juego — frente a un TDP nominal de 200 W. Los picos reales medidos han llegado a 253 W.',
-          'Mac mini M4 (generación anterior): medido de forma independiente con menos de 5 W en reposo y hasta ~65 W durante la inferencia LLM (una medición registró específicamente un pico de 50 W). Un clúster de cinco Mac Mini en inferencia a máximo rendimiento consumió unos 200 W en conjunto. El Mac mini M6 actual mide, según la review de Notebookcheck, un reposo igual de bajo y hasta ~55–74 W bajo carga sostenida.',
-          'MacBook Pro M4 Max: la inferencia LLM por sí sola consume unos 40–80 W; el sistema completo (incluida la pantalla) alcanza un pico de unos 110 W bajo la carga combinada más exigente — el rango típico de inferencia de Apple Silicon (30–70 W) queda muy por debajo de los 300 W o más de una GPU de escritorio dedicada.',
+          'Mac mini M4 (generación anterior): medido de forma independiente con menos de 5 W en reposo y hasta ~65 W bajo carga sostenida LLM (una medición registró específicamente un pico de 50 W). Un clúster de cinco Mac Mini en inferencia a máximo rendimiento consumió unos 200 W en conjunto. El Mac mini M6 actual mide, según la review de Notebookcheck, un reposo igual de bajo y hasta ~55–74 W bajo carga sostenida.',
+          'MacBook Pro M5 Max (14 pulgadas): la reseña de Notebookcheck de marzo de 2026 midió unos 96 W de pico y unos 42 W sostenidos en una prueba de estrés de CPU+GPU en modo de alto rendimiento, y los límites de pico solo se alcanzan durante uno o dos segundos; el consumo en inferencia de LLM depende de la carga y allí no se midió, pero las cifras sostenidas quedan muy por debajo de los 300 W o más de una GPU de escritorio dedicada.',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: '¿Cuánto cuesta eso al mes?',
         content:
-          '**La fórmula es la misma en todas partes: kWh = vatios ÷ 1.000 × horas, luego coste = kWh × tu precio por kWh.** La electricidad residencial en EE. UU. promedió unos 18,4 ¢/kWh a mediados de 2026 (EIA); la electricidad residencial en Alemania es mucho menos uniforme — las tarifas para clientes nuevos rondan los 25–27 céntimos/kWh, mientras que la tarifa por defecto ("suministro básico" o Grundversorgung) puede llegar a 40 céntimos/kWh, con una media de los hogares de entre 31 y 32 céntimos/kWh.',
+          '**La fórmula es la misma en todas partes: kWh = vatios ÷ 1.000 × horas, luego coste = kWh × tu precio por kWh.** La electricidad residencial en EE. UU. promedió 18,2 ¢/kWh en septiembre de 2026 (EIA, Electric Power Monthly, tabla 5.6.A); en Alemania, el BDEW informa un precio medio para hogares de 37,3 céntimos/kWh en lo que va de 2026 (análisis de octubre de 2026, 3.500 kWh/año, tarifas de nuevos clientes y de suministro básico ponderadas 78/22), y tu propia tarifa puede ser más baja o más alta.',
         columns: ['Patrón de uso', 'kWh/día', 'Coste EE. UU./mes', 'Coste Alemania/mes'],
         rows: [
-          { 'Patrón de uso': '300 W, 4 h/día (moderado)', 'kWh/día': '1,2 kWh', 'Coste EE. UU./mes': '~$6.60', 'Coste Alemania/mes': '~€11–15' },
-          { 'Patrón de uso': '65 W, 4 h/día (Mac mini M6)', 'kWh/día': '0,26 kWh', 'Coste EE. UU./mes': '~$1.44', 'Coste Alemania/mes': '~€2,50–3,20' },
-          { 'Patrón de uso': '450 W, 24 h/día (pesado, continuo)', 'kWh/día': '10,8 kWh', 'Coste EE. UU./mes': '~$59.60', 'Coste Alemania/mes': '~€100–130' },
+          { 'Patrón de uso': '300 W, 4 h/día (moderado)', 'kWh/día': '1,2 kWh', 'Coste EE. UU./mes': '~$6,54', 'Coste Alemania/mes': '~€13,40' },
+          { 'Patrón de uso': '65 W, 4 h/día (Mac mini M6)', 'kWh/día': '0,26 kWh', 'Coste EE. UU./mes': '~$1,42', 'Coste Alemania/mes': '~€2,90' },
+          { 'Patrón de uso': '450 W, 24 h/día (pesado, continuo)', 'kWh/día': '10,8 kWh', 'Coste EE. UU./mes': '~$58,87', 'Coste Alemania/mes': '~€121' },
         ],
-        note: 'La cifra de EE. UU. usa la media residencial de 18,4 ¢/kWh reportada por la EIA (mediados de 2026); las cifras de Alemania usan un rango de 25–40 céntimos/kWh que refleja la dispersión real de tarifas, no una tarifa única — revisa tu propia factura antes de tratar cualquiera de las dos cifras como exacta.',
+        note: 'Las cifras de EE. UU. usan el promedio residencial de la EIA de 18,2 ¢/kWh para septiembre de 2026; las de Alemania usan el promedio del BDEW de 37,3 céntimos/kWh en lo que va de 2026 (octubre de 2026) — revisa tu propia factura antes de tratar cualquiera de las dos cifras como exacta.',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -1452,7 +1463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Compáralo con el caso de uso moderado de arriba: 1,2 kWh/día de consumo de la GPU. En verano, la producción de 3 a 4,5 kWh/día de un sistema de 800 W cubre eso con un excedente real para otros usos del hogar. En invierno, una producción solar de 0,5 a 1,5 kWh/día se queda corta o apenas iguala una demanda de 1,2 kWh/día — el sistema deja de ser una compensación significativa durante aproximadamente un tercio del año en la mayor parte de Alemania.',
           'Para el caso pesado 24/7 — 10,8 kWh/día —, incluso el mejor caso de verano con 4,5 kWh/día cubre bien menos de la mitad de la carga, y la producción de invierno cubre solo una pequeña fracción de ella. El solar puede reducir de forma significativa la factura de un uso moderado y programado durante el día de un LLM local. No convierte un equipo pesado siempre encendido en una configuración de "IA verde", en ninguna estación.',
         ],
-        note: 'Evita combinar el solar con un equipo de LLM local si tu uso es pesado y siempre encendido — incluso la mejor producción de verano del límite legal de 800 W enchufable cubre bien menos de la mitad de esa carga, y casi nada en invierno. El solar es una compensación real y significativa para un uso moderado programado durante el día; no es una forma de hacer "verde" la inferencia pesada 24/7.',
+        note: 'Evita combinar el solar con un equipo de LLM local si tu uso es pesado y siempre encendido — incluso la mejor producción de verano del límite legal de 800 W enchufable cubre bien menos de la mitad de esa carga, y casi nada en invierno. El solar es una compensación real y significativa para un uso moderado programado durante el día; no es una forma de hacer "verde" la inferencia pesada 24/7. Como contraste, la herramienta PVGIS de la Comisión Europea da promedios mensuales de unos 3,1–3,5 kWh/día (mayo–agosto) y 1,1–1,4 kWh/día (noviembre–enero) para 0,8 kWp de paneles orientados al sur con 35° en Stuttgart; más potencia de paneles tras el inversor de 800 W eleva esas cifras. Esta guía es información general y no constituye asesoramiento legal ni eléctrico: comprueba las normas de solar enchufable que se aplican donde vives y pide a un electricista cualificado que confirme cualquier instalación.',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -1464,8 +1475,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Batería': 'BLUETTI AC180', 'Capacidad': '1,15 kWh (1.152 Wh)', 'Precio': '$499' },
           { 'Batería': 'BLUETTI AC180P', 'Capacidad': '1,44 kWh (1.440 Wh)', 'Precio': '$649' },
           { 'Batería': 'Zendure SolarFlow Hub 2000', 'Capacidad': '1,92 kWh base, ampliable a 7,68 kWh (4 módulos)', 'Precio': 'Hub desde €399; kits completos desde €1.259' },
-          { 'Batería': 'Jackery HomePower 2000 Ultra', 'Capacidad': '2–8 kWh ampliable', 'Precio': '€1.268 (unidad base)' },
-          { 'Batería': 'EcoFlow STREAM Ultra', 'Capacidad': 'Modular/ampliable (verifica la configuración actual)', 'Precio': '$1,279 (precio de lista $1,899); garantía de 10 años, 6.000 ciclos al 70 % de capacidad' },
+          { 'Batería': 'Jackery HomePower 2000 Ultra', 'Capacidad': '2–8 kWh ampliable', 'Precio': '€669 (unidad base)' },
+          { 'Batería': 'EcoFlow STREAM Ultra', 'Capacidad': 'Modular/ampliable (verifica la configuración actual)', 'Precio': '$1,499 (precio de lista $1,599); garantía de 10 años, 6.000 ciclos al 70 % de capacidad' },
         ],
         affiliateLinks: [
           { label: 'Ver precio del BLUETTI AC180 →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -1474,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Ver precio del Jackery HomePower 2000 Ultra →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'Ver precio del EcoFlow STREAM Ultra →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: 'Enlaces de producto, sin relación de afiliación actual — enlaces simples a las páginas de producto de los propios fabricantes. Anker SOLIX y ALLPOWERS no aparecen en esta tabla: no pudimos verificar su capacidad y precio actuales con el mismo estándar de dos fuentes que las unidades anteriores, así que no publicamos cifras provisionales para ellas. Los precios en tu país pueden variar según impuestos locales.',
+        note: 'Enlaces de producto, sin relación de afiliación actual — enlaces simples a las páginas de producto de los propios fabricantes. Anker SOLIX y ALLPOWERS no aparecen en esta tabla: no pudimos verificar su capacidad y precio actuales con el mismo estándar de dos fuentes que las unidades anteriores, así que no publicamos cifras provisionales para ellas. Los precios en tu país pueden variar según impuestos locales. Precios comprobados en las páginas de producto de los fabricantes el 15 de diciembre de 2026: las fichas de BLUETTI AC180 y EcoFlow STREAM Ultra mostraban limitaciones de stock (agotado o preventa) y la unidad base de Jackery figuraba como agotada. EcoFlow indica 1,92 kWh por unidad para la STREAM Ultra, ampliable hasta 11,52 kWh. El precio de Zendure no se volvió a verificar porque varía según el país y el paquete.',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -1504,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuánto cuesta en electricidad ejecutar un LLM local?',
-            a: 'Para un uso moderado (una GPU a 300 W funcionando 4 horas al día), unos $6.60/mes en EE. UU. a 18,4 ¢/kWh, o entre €11 y 15/mes en Alemania según la tarifa. Para un uso pesado 24/7 en una tarjeta de 450 W, espera algo más cercano a $60/mes en EE. UU.',
+            a: 'Para un uso moderado (una GPU a 300 W funcionando 4 horas al día), unos $6,54/mes en EE. UU. a 18,2 ¢/kWh, o entre €11 y 15/mes en Alemania según la tarifa. Para un uso pesado 24/7 en una tarjeta de 450 W, espera algo más cercano a $59/mes en EE. UU.',
           },
           {
             q: '¿Importa el consumo en reposo de la GPU para la factura eléctrica?',
@@ -1524,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es más barato de usar un Mac mini M6 que una RTX 4090 para IA local?',
-            a: 'Sustancialmente. El Mac mini M6 consume menos de 5 W en reposo y hasta ~55–74 W durante la inferencia, frente a los 20–33 W en reposo y hasta 450 W en carga de la RTX 4090 — con 4 horas de uso al día, el Mac Mini cuesta unos $1.44/mes en EE. UU. frente a los ~$6.60/mes de la RTX 4090, y la diferencia se amplía notablemente con cargas de trabajo más pesadas y prolongadas.',
+            a: 'Sustancialmente. El Mac mini M6 consume menos de 5 W en reposo y hasta ~55–74 W bajo carga sostenida, frente a los 20–33 W en reposo y hasta 450 W en carga de la RTX 4090 — con 4 horas de uso al día, el Mac Mini cuesta unos $1,42/mes en EE. UU. frente a los ~$6,54/mes de la RTX 4090, y la diferencia se amplía notablemente con cargas de trabajo más pesadas y prolongadas.',
           },
           {
             q: '¿Tiene Francia un límite de potencia distinto al de Alemania para el solar de balcón?',
@@ -1540,11 +1551,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: 'Datos de precios de electricidad residencial en EE. UU. por estado, incluida la media nacional de ~18,4 ¢/kWh usada en esta guía.' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: 'Datos de precios de electricidad residencial en Alemania por tarifas para clientes nuevos, media y tarifas de suministro básico (Grundversorgung).' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: 'Precio medio minorista de la electricidad residencial en EE. UU.: 18,17 ¢/kWh en septiembre de 2026 (publicado el 24 de noviembre de 2026).' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: 'Precio medio de la electricidad para hogares en Alemania en lo que va de 2026: 37,3 ct/kWh (base de 3.500 kWh/año).' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'Cobertura de TechPowerUp sobre las propias cifras de consumo de NVIDIA para la RTX 4070 (reposo, reproducción de vídeo, media en juego).' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'Medición independiente del consumo en reposo e inferencia del Mac mini M4, y del consumo de un clúster de varias unidades.' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: 'Datos del mercado alemán sobre la producción diaria de un sistema solar de balcón de 800 W a lo largo de las estaciones.' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: 'Medido: 2,1–2,4 W en reposo, y 36,6 W de media y 74,3 W de máximo en la prueba de estrés en la toma de corriente.' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'Prueba de estrés CPU+GPU: pico de 96 W y unos 42 W sostenidos en modo de alto rendimiento.' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: 'Producción solar mensual para 0,8 kWp, 35° al sur, Stuttgart: unos 3,1–3,5 kWh/día (mayo–agosto) y 1,1–1,4 kWh/día (noviembre–enero).' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — Página oficial del producto', description: 'Capacidad y precio oficiales del Hub 2000 y sus baterías de expansión.' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — Página oficial del producto', description: 'Capacidad, precio y especificaciones de expansión oficiales del HomePower 2000 Ultra.' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — Página oficial del producto', description: 'Capacidad y precio oficiales de la estación de energía portátil AC180.' },
@@ -1567,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Cuánto cuesta en electricidad un LLM local — y si el solar de balcón puede compensarlo (2026)',
       'description': 'Coste eléctrico de un LLM local calculado: consumo de RTX 4090/3090/4070 y Mac mini M6, coste mensual en EE. UU. y Alemania, y si un solar de balcón de 800 W puede compensarlo.',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1589,14 +1602,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -1610,9 +1623,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Quanto custa em energia rodar um LLM local — e a energia solar de varanda consegue compensar (2026)',
     seoTitle: 'Custo de energia de LLM local vs. solar de varanda (2026)',
     intro:
-      'Uma GPU que roda um LLM local algumas horas por dia custa dinheiro real e calculável — cerca de $6,60/mês nos EUA para um uso moderado de 4 horas diárias, ou perto de $60/mês se uma placa que consome muita energia rodar 24 horas por dia. Um sistema solar de varanda de 800 W consegue cobrir com folga o caso moderado em um dia ensolarado de verão, mas não compensa um equipamento pesado e sempre ligado, especialmente no inverno. Este guia detalha o cálculo exato para o hardware comum de LLM local, compara o custo de energia entre EUA e Alemanha, e dimensiona a bateria que você realmente precisaria — com as ressalvas honestas sobre quando a energia solar realmente ajuda e quando não ajuda.',
+      'Uma GPU que roda um LLM local algumas horas por dia custa dinheiro real e calculável — cerca de $6,54/mês nos EUA para um uso moderado de 4 horas diárias, ou perto de $59/mês se uma placa que consome muita energia rodar 24 horas por dia. Um sistema solar de varanda de 800 W consegue cobrir com folga o caso moderado em um dia ensolarado de verão, mas não compensa um equipamento pesado e sempre ligado, especialmente no inverno. Este guia detalha o cálculo exato para o hardware comum de LLM local, compara o custo de energia entre EUA e Alemanha, e dimensiona a bateria que você realmente precisaria — com as ressalvas honestas sobre quando a energia solar realmente ajuda e quando não ajuda.',
     metaDescription:
-      'Custo de energia de um LLM local calculado: consumo de RTX 4090/3090/4070 e Mac mini M6, custo mensal nos EUA ($0,184/kWh) e na Alemanha (~€0,32/kWh), e se um solar de varanda de 800 W consegue compensar.',
+      'Custo de energia de um LLM local: RTX 4090/3090/4070 e Mac mini M6, custo mensal nos EUA (18,2 ¢/kWh) e na Alemanha (37,3 ct/kWh), e solar de varanda.',
     twitterDescription:
       'O que um LLM local realmente custa em energia — consumo de RTX 4090/3090/4070 e Mac mini M6, custo mensal EUA vs. Alemanha, e se o solar de varanda de 800 W consegue compensar de forma realista.',
     readTime: '10 min de leitura',
@@ -1627,20 +1640,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'calculadora consumo eletrico ia local',
     ],
     leadAnswerBlock:
-      '**Uma GPU em repouso que roda um LLM local algumas horas por dia custa cerca de $6,60/mês nos EUA (1,2 kWh/dia a 18,4¢/kWh) — um equipamento pesado rodando 24/7 com uma placa de classe RTX 4090 custa, em vez disso, cerca de $60/mês.** Um sistema solar de varanda de 800 W produz entre 3 e 4,5 kWh em um dia ensolarado de verão, mas apenas entre 0,5 e 1,5 kWh/dia no inverno — cobre com folga o caso de uso moderado no verão, mas não consegue compensar de forma significativa um equipamento pesado sempre ligado, em nenhuma estação. Dimensione sua bateria pelo consumo real da sua GPU, não pela potência nominal do sistema solar.',
+      '**Uma GPU em repouso que roda um LLM local algumas horas por dia custa cerca de $6,54/mês nos EUA (1,2 kWh/dia a 18,2¢/kWh) — um equipamento pesado rodando 24/7 com uma placa de classe RTX 4090 custa, em vez disso, cerca de $59/mês.** Um sistema solar de varanda de 800 W produz entre 3 e 4,5 kWh em um dia ensolarado de verão, mas apenas entre 0,5 e 1,5 kWh/dia no inverno — cobre com folga o caso de uso moderado no verão, mas não consegue compensar de forma significativa um equipamento pesado sempre ligado, em nenhuma estação. Dimensione sua bateria pelo consumo real da sua GPU, não pela potência nominal do sistema solar.',
     quickAnswerTop: {
       pt: {
         question: 'Quanto custa em energia rodar um LLM local?',
         answer:
-          'Uma GPU que funciona a 300 W por 4 horas ao dia custa cerca de $6,60/mês nos EUA (1,2 kWh/dia a 18,4¢/kWh) ou entre €11 e 15/mês na Alemanha (1,2 kWh/dia a 25–40 centavos/kWh, dependendo da tarifa). Uma GPU rodando 24/7 a 450 W custa mais perto de $60/mês nos EUA. Um sistema solar de varanda de 800 W consegue compensar o caso moderado no verão, mas não o caso pesado 24/7 em nenhuma estação.',
+          'Uma GPU que funciona a 300 W por 4 horas ao dia custa cerca de $6,54/mês nos EUA (1,2 kWh/dia a 18,2¢/kWh) ou entre €11 e 15/mês na Alemanha (1,2 kWh/dia a 37,3 centavos/kWh, dependendo da tarifa). Uma GPU rodando 24/7 a 450 W custa mais perto de $59/mês nos EUA. Um sistema solar de varanda de 800 W consegue compensar o caso moderado no verão, mas não o caso pesado 24/7 em nenhuma estação.',
         bullets: [
           'RTX 4090: ~20–33 W em repouso, até 450 W (TBP) em carga',
           'RTX 3090: ~18–26 W em repouso, ~350 W em carga',
           'RTX 4070: 10 W em repouso, 186 W de média em jogos, 200 W de TDP nominal',
-          'Mac mini M6: menos de 5 W em repouso, até ~55–74 W durante a inferência de LLM',
+          'Mac mini M6: menos de 5 W em repouso, até ~55–74 W sob carga contínua de LLM',
           'Solar de varanda 800 W: ~3–4,5 kWh/dia no verão, ~0,5–1,5 kWh/dia no inverno (dados da Alemanha)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1655,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Fontes', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Um equipamento de LLM local custa cerca de $6,60/mês em energia para uso moderado de 4 horas diárias, ou perto de $60/mês em uso 24/7 — um solar de varanda de 800 W consegue compensar o caso moderado no verão, mas não o caso pesado 24/7 em nenhuma estação.' },
+      { type: 'one-sentence', content: 'Um equipamento de LLM local custa cerca de $6,54/mês em energia para uso moderado de 4 horas diárias, ou perto de $59/mês em uso 24/7 — um solar de varanda de 800 W consegue compensar o caso moderado no verão, mas não o caso pesado 24/7 em nenhuma estação.' },
       { type: 'plain-terms', content: 'kWh (quilowatt-hora) é a unidade em que sua conta de energia é cobrada — uma GPU de 300 watts rodando por 1 hora consome 0,3 kWh. Multiplique watts por horas, divida por 1.000 e multiplique pelo seu preço por kWh para obter o custo. A produção do solar de varanda é medida da mesma forma, então os dois números podem ser comparados diretamente.' },
     ],
     sections: {
@@ -1664,9 +1677,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pontos principais',
         isTldr: true,
         items: [
-          'Uma GPU rodando 4 horas/dia a 300 W custa cerca de $6,60/mês nos EUA (18,4¢/kWh) ou entre €11 e 15/mês na Alemanha, dependendo da tarifa',
-          'Uma GPU rodando 24/7 a 450 W (classe RTX 4090) custa mais perto de $60/mês nos EUA — quase 10 vezes o caso de uso moderado',
-          'Apple Silicon (Mac mini M6: menos de 5 W em repouso, ~55–74 W de pico de inferência) custa uma pequena fração de um equipamento com GPU dedicada',
+          'Uma GPU rodando 4 horas/dia a 300 W custa cerca de $6,54/mês nos EUA (18,2¢/kWh) ou entre €11 e 15/mês na Alemanha, dependendo da tarifa',
+          'Uma GPU rodando 24/7 a 450 W (classe RTX 4090) custa mais perto de $59/mês nos EUA — cerca de 9 vezes o caso de uso moderado',
+          'Apple Silicon (Mac mini M6: menos de 5 W em repouso, ~55–74 W de pico em teste de estresse) custa uma pequena fração de um equipamento com GPU dedicada',
           'Um sistema solar de varanda de 800 W produz ~3–4,5 kWh em um dia ensolarado de verão, mas apenas ~0,5–1,5 kWh/dia no inverno — uma variação sazonal de fator 3 a 7',
           'Dimensione sua bateria pelo consumo diário real da sua GPU, não pela potência nominal de 800 W do sistema solar — os dois números não são comparáveis',
           'O limite francês para inversores solares plug-in é de 800 W, igual ao da Alemanha — não existe um limite francês separado e mais rígido para essa classe de sistema',
@@ -1683,28 +1696,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Hardware': 'RTX 3090', 'Repouso': '~18–26 W', 'Carga / Inferência': '~350 W' },
           { 'Hardware': 'RTX 4070', 'Repouso': '10 W', 'Carga / Inferência': '186 W médio (TDP nominal 200 W)' },
           { 'Hardware': 'Mac mini M6', 'Repouso': 'Menos de 5 W', 'Carga / Inferência': 'Até ~55–74 W' },
-          { 'Hardware': 'MacBook Pro M4 Max', 'Repouso': 'Dígito único baixo', 'Carga / Inferência': '~40–80 W em inferência; ~110 W de pico do sistema' },
+          { 'Hardware': 'MacBook Pro M5 Max (14-inch)', 'Repouso': 'Dígito único baixo', 'Carga / Inferência': '~42 W sustentados; pico de 96 W por 1–2 s (teste de estresse)' },
         ],
         items: [
           'RTX 4090: a NVIDIA indica uma Total Board Power de 450 W; medições independentes mostram consumo em repouso entre 18 W (configurações com limite de potência agressivo) e 33 W (Founders Edition), e a carga pode chegar a 400–600 W dependendo da carga de trabalho.',
           'RTX 3090: o repouso fica em torno de 18–26 W dependendo da configuração de tela; a carga total em jogos ou inferência gira em torno de 350 W, com algumas medições chegando a 365 W.',
           'RTX 4070: números publicados pela própria NVIDIA — 10 W em repouso, 16 W em reprodução de vídeo, 186 W de média em jogos — contra um TDP nominal de 200 W. Picos reais medidos chegaram a 253 W.',
-          'Mac mini M4 (geração anterior): medido de forma independente com menos de 5 W em repouso e até ~65 W durante a inferência de LLM (uma medição registrou especificamente um pico de 50 W). Um cluster de cinco Mac Minis em inferência a todo vapor consumiu cerca de 200 W no total. O Mac mini M6 atual mede, segundo a análise da Notebookcheck, um repouso igualmente baixo e até ~55–74 W sob carga sustentada.',
-          'MacBook Pro M4 Max: a inferência de LLM sozinha consome cerca de 40–80 W; o sistema completo (incluindo a tela) atinge um pico de cerca de 110 W sob a carga combinada mais exigente — a faixa típica de inferência do Apple Silicon (30–70 W) fica bem abaixo dos 300 W ou mais de uma GPU de mesa dedicada.',
+          'Mac mini M4 (geração anterior): medido de forma independente com menos de 5 W em repouso e até ~65 W sob carga contínua de LLM (uma medição registrou especificamente um pico de 50 W). Um cluster de cinco Mac Minis em inferência a todo vapor consumiu cerca de 200 W no total. O Mac mini M6 atual mede, segundo a análise da Notebookcheck, um repouso igualmente baixo e até ~55–74 W sob carga sustentada.',
+          'MacBook Pro M5 Max (14 polegadas): a análise do Notebookcheck de março de 2026 mediu cerca de 96 W de pico e cerca de 42 W sustentados em um teste de estresse de CPU+GPU no modo de alta potência, e os limites de pico só são atingidos por um ou dois segundos; o consumo em inferência de LLM depende da carga e não foi medido ali, mas os valores sustentados ficam bem abaixo dos 300 W ou mais de uma GPU dedicada de desktop.',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: 'Quanto isso custa por mês?',
         content:
-          '**A fórmula é a mesma em qualquer lugar: kWh = watts ÷ 1.000 × horas, depois custo = kWh × seu preço por kWh.** A eletricidade residencial dos EUA teve média de cerca de 18,4¢/kWh em meados de 2026 (EIA); a eletricidade residencial alemã é muito menos uniforme — as tarifas para novos clientes ficam em torno de 25–27 centavos/kWh, enquanto a tarifa padrão de "fornecimento básico" (Grundversorgung) pode chegar a 40 centavos/kWh, com a média domiciliar em torno de 31–32 centavos/kWh.',
+          '**A fórmula é a mesma em qualquer lugar: kWh = watts ÷ 1.000 × horas, depois custo = kWh × seu preço por kWh.** A eletricidade residencial nos EUA teve média de 18,2 ¢/kWh em setembro de 2026 (EIA, Electric Power Monthly, tabela 5.6.A); na Alemanha, o BDEW informa um preço médio para residências de 37,3 centavos de euro/kWh em 2026 até agora (análise de outubro de 2026, 3.500 kWh/ano, tarifas de novos clientes e de fornecimento básico ponderadas 78/22), e a sua própria tarifa pode ser menor ou maior.',
         columns: ['Padrão de uso', 'kWh/dia', 'Custo EUA/mês', 'Custo Alemanha/mês'],
         rows: [
-          { 'Padrão de uso': '300 W, 4 h/dia (moderado)', 'kWh/dia': '1,2 kWh', 'Custo EUA/mês': '~$6,60', 'Custo Alemanha/mês': '~€11–15' },
-          { 'Padrão de uso': '65 W, 4 h/dia (Mac mini M6)', 'kWh/dia': '0,26 kWh', 'Custo EUA/mês': '~$1,44', 'Custo Alemanha/mês': '~€2,50–3,20' },
-          { 'Padrão de uso': '450 W, 24 h/dia (pesado, contínuo)', 'kWh/dia': '10,8 kWh', 'Custo EUA/mês': '~$59,60', 'Custo Alemanha/mês': '~€100–130' },
+          { 'Padrão de uso': '300 W, 4 h/dia (moderado)', 'kWh/dia': '1,2 kWh', 'Custo EUA/mês': '~$6,54', 'Custo Alemanha/mês': '~€13,40' },
+          { 'Padrão de uso': '65 W, 4 h/dia (Mac mini M6)', 'kWh/dia': '0,26 kWh', 'Custo EUA/mês': '~$1,42', 'Custo Alemanha/mês': '~€2,90' },
+          { 'Padrão de uso': '450 W, 24 h/dia (pesado, contínuo)', 'kWh/dia': '10,8 kWh', 'Custo EUA/mês': '~$58,87', 'Custo Alemanha/mês': '~€121' },
         ],
-        note: 'O número dos EUA usa a média residencial de 18,4¢/kWh reportada pela EIA (meados de 2026); os números da Alemanha usam uma faixa de 25–40 centavos/kWh que reflete a dispersão real das tarifas, não uma taxa única — confira sua própria conta antes de tratar qualquer um dos números como exato.',
+        note: 'Os valores dos EUA usam a média residencial da EIA de 18,2 ¢/kWh para setembro de 2026; os da Alemanha usam a média do BDEW de 37,3 centavos/kWh em 2026 até agora (outubro de 2026) — confira a sua própria conta antes de tratar qualquer um dos números como exato.',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -1714,7 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Compare isso com o caso de uso moderado acima: 1,2 kWh/dia de consumo da GPU. No verão, a produção de 3 a 4,5 kWh/dia de um sistema de 800 W cobre isso com excedente real para outros usos domésticos. No inverno, uma produção solar de 0,5 a 1,5 kWh/dia fica abaixo ou mal se iguala a uma demanda de 1,2 kWh/dia — o sistema deixa de ser uma compensação significativa por cerca de um terço do ano na maior parte da Alemanha.',
           'Para o caso pesado 24/7 — 10,8 kWh/dia —, mesmo o melhor cenário de verão com 4,5 kWh/dia cobre bem menos da metade da carga, e a produção de inverno cobre apenas uma pequena fração dela. O solar pode reduzir de forma significativa a conta de um uso moderado e programado durante o dia de um LLM local. Ele não transforma um equipamento pesado sempre ligado em uma configuração de "IA verde", em nenhuma estação.',
         ],
-        note: 'Evite combinar solar com um equipamento de LLM local se o seu uso for pesado e sempre ligado — mesmo a melhor produção de verão do limite legal de 800 W plug-in cobre bem menos da metade dessa carga, e quase nada no inverno. O solar é uma compensação real e significativa para uso moderado programado durante o dia; não é uma forma de tornar "verde" a inferência pesada 24/7.',
+        note: 'Evite combinar solar com um equipamento de LLM local se o seu uso for pesado e sempre ligado — mesmo a melhor produção de verão do limite legal de 800 W plug-in cobre bem menos da metade dessa carga, e quase nada no inverno. O solar é uma compensação real e significativa para uso moderado programado durante o dia; não é uma forma de tornar "verde" a inferência pesada 24/7. Como conferência, a ferramenta PVGIS da Comissão Europeia indica médias mensais de cerca de 3,1–3,5 kWh/dia (maio–agosto) e 1,1–1,4 kWh/dia (novembro–janeiro) para 0,8 kWp de painéis voltados ao sul a 35° em Stuttgart; mais potência de painéis atrás do inversor de 800 W eleva esses valores. Este guia é informação geral e não constitui aconselhamento jurídico ou elétrico: confira as regras de solar plug-in que valem onde você mora e peça a um eletricista qualificado que confirme qualquer instalação.',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -1726,8 +1739,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Bateria': 'BLUETTI AC180', 'Capacidade': '1,15 kWh (1.152 Wh)', 'Preço': '$499' },
           { 'Bateria': 'BLUETTI AC180P', 'Capacidade': '1,44 kWh (1.440 Wh)', 'Preço': '$649' },
           { 'Bateria': 'Zendure SolarFlow Hub 2000', 'Capacidade': '1,92 kWh base, expansível a 7,68 kWh (4 módulos)', 'Preço': 'Hub a partir de €399; kits completos a partir de €1.259' },
-          { 'Bateria': 'Jackery HomePower 2000 Ultra', 'Capacidade': '2–8 kWh expansível', 'Preço': '€1.268 (unidade base)' },
-          { 'Bateria': 'EcoFlow STREAM Ultra', 'Capacidade': 'Modular/expansível (verifique a configuração atual)', 'Preço': '$1.279 (preço de tabela $1.899); garantia de 10 anos, 6.000 ciclos com 70% de retenção de capacidade' },
+          { 'Bateria': 'Jackery HomePower 2000 Ultra', 'Capacidade': '2–8 kWh expansível', 'Preço': '€669 (unidade base)' },
+          { 'Bateria': 'EcoFlow STREAM Ultra', 'Capacidade': 'Modular/expansível (verifique a configuração atual)', 'Preço': '$1.499 (preço de tabela $1.599); garantia de 10 anos, 6.000 ciclos com 70% de retenção de capacidade' },
         ],
         affiliateLinks: [
           { label: 'Ver preço do BLUETTI AC180 →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -1736,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Ver preço do Jackery HomePower 2000 Ultra →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'Ver preço do EcoFlow STREAM Ultra →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: 'Links de produto, sem relação de afiliação atual — links simples para as páginas de produto dos próprios fabricantes. Anker SOLIX e ALLPOWERS não aparecem nesta tabela: não conseguimos verificar a capacidade e o preço atuais no mesmo padrão de duas fontes usado acima, então não publicamos números provisórios para eles. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+        note: 'Links de produto, sem relação de afiliação atual — links simples para as páginas de produto dos próprios fabricantes. Anker SOLIX e ALLPOWERS não aparecem nesta tabela: não conseguimos verificar a capacidade e o preço atuais no mesmo padrão de duas fontes usado acima, então não publicamos números provisórios para eles. Os preços no Brasil podem variar bastante devido a impostos de importação. Preços conferidos nas páginas de produto dos fabricantes em 15 de dezembro de 2026: as páginas do BLUETTI AC180 e do EcoFlow STREAM Ultra mostravam limites de estoque (esgotado ou pré-venda) e a unidade base da Jackery aparecia como esgotada. A EcoFlow informa 1,92 kWh por unidade no STREAM Ultra, expansível até 11,52 kWh. O preço da Zendure não foi reverificado porque varia por país e pacote.',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -1766,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quanto custa em energia rodar um LLM local?',
-            a: 'Para uso moderado (uma GPU a 300 W rodando 4 horas ao dia), cerca de $6,60/mês nos EUA a 18,4¢/kWh, ou entre €11 e 15/mês na Alemanha dependendo da tarifa. Para uso pesado 24/7 em uma placa de 450 W, espere algo mais perto de $60/mês nos EUA.',
+            a: 'Para uso moderado (uma GPU a 300 W rodando 4 horas ao dia), cerca de $6,54/mês nos EUA a 18,2¢/kWh, ou entre €11 e 15/mês na Alemanha dependendo da tarifa. Para uso pesado 24/7 em uma placa de 450 W, espere algo mais perto de $59/mês nos EUA.',
           },
           {
             q: 'O consumo em repouso da GPU importa para a conta de energia?',
@@ -1786,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Um Mac mini M6 é mais barato de rodar do que uma RTX 4090 para IA local?',
-            a: 'Substancialmente. O Mac mini M6 consome menos de 5 W em repouso e até ~55–74 W durante a inferência, contra 20–33 W em repouso e até 450 W em carga da RTX 4090 — com 4 horas de uso ao dia, o Mac Mini custa cerca de $1,44/mês nos EUA contra ~$6,60/mês da RTX 4090, e a diferença aumenta bastante em cargas de trabalho mais pesadas e prolongadas.',
+            a: 'Substancialmente. O Mac mini M6 consome menos de 5 W em repouso e até ~55–74 W sob carga contínua, contra 20–33 W em repouso e até 450 W em carga da RTX 4090 — com 4 horas de uso ao dia, o Mac Mini custa cerca de $1,42/mês nos EUA contra ~$6,54/mês da RTX 4090, e a diferença aumenta bastante em cargas de trabalho mais pesadas e prolongadas.',
           },
           {
             q: 'A França tem um limite de potência diferente da Alemanha para solar de varanda?',
@@ -1802,11 +1815,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: 'Dados de preços de eletricidade residencial nos EUA por estado, incluindo a média nacional de ~18,4¢/kWh usada neste guia.' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: 'Dados de preços de eletricidade residencial alemã por tarifas para novos clientes, média e tarifas de fornecimento básico (Grundversorgung).' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: 'Preço médio de varejo da eletricidade residencial nos EUA: 18,17 ¢/kWh em setembro de 2026 (divulgado em 24 de novembro de 2026).' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: 'Preço médio da eletricidade residencial na Alemanha em 2026 até agora: 37,3 ct/kWh (base de 3.500 kWh/ano).' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'Cobertura da TechPowerUp sobre os próprios números de consumo da NVIDIA para a RTX 4070 (repouso, reprodução de vídeo, média em jogos).' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'Medição independente do consumo em repouso e inferência do Mac mini M4, e do consumo de um cluster de várias unidades.' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: 'Dados do mercado alemão sobre a produção diária de um sistema solar de varanda de 800 W ao longo das estações.' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: 'Medido: 2,1–2,4 W em repouso e 36,6 W de média e 74,3 W de máximo no teste de estresse na tomada.' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'Teste de estresse CPU+GPU: pico de 96 W e cerca de 42 W sustentados no modo de alta potência.' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: 'Produção solar mensal para 0,8 kWp, 35° ao sul, Stuttgart: cerca de 3,1–3,5 kWh/dia (maio–agosto) e 1,1–1,4 kWh/dia (novembro–janeiro).' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — Página oficial do produto', description: 'Capacidade e preço oficiais do Hub 2000 e suas baterias de expansão.' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — Página oficial do produto', description: 'Capacidade, preço e especificações de expansão oficiais do HomePower 2000 Ultra.' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — Página oficial do produto', description: 'Capacidade e preço oficiais da estação de energia portátil AC180.' },
@@ -1829,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Quanto custa em energia rodar um LLM local — e a energia solar de varanda consegue compensar (2026)',
       'description': 'Custo de energia de um LLM local calculado: consumo de RTX 4090/3090/4070 e Mac mini M6, custo mensal nos EUA e na Alemanha, e se um solar de varanda de 800 W consegue compensar.',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1851,14 +1866,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -1872,9 +1887,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'كم تكلف الكهرباء لتشغيل LLM محلي — وهل تستطيع الطاقة الشمسية للشرفة تعويض ذلك (2026)',
     seoTitle: 'تكلفة كهرباء LLM المحلي مقابل الطاقة الشمسية للشرفة',
     intro:
-      'بطاقة GPU تشغّل نموذج LLM محلي لبضع ساعات يوميًا تكلّف مالًا حقيقيًا وقابلًا للحساب — نحو 6.60 دولار شهريًا في الولايات المتحدة عند استخدام معتدل لأربع ساعات يوميًا، أو نحو 60 دولارًا شهريًا إذا عملت بطاقة كثيفة الاستهلاك على مدار الساعة. يمكن لنظام طاقة شمسية للشرفة بقدرة 800 واط أن يغطي بسهولة الحالة المعتدلة في يوم صيفي مشمس، لكنه لا يعوّض جهازًا ثقيلًا يعمل باستمرار، خصوصًا في الشتاء. يستعرض هذا الدليل الحساب الدقيق للأجهزة الشائعة لـLLM المحلي، ويقارن تكلفة الكهرباء بين الولايات المتحدة وألمانيا، ويحدد حجم البطارية التي تحتاجها فعليًا — مع التحفظات الصادقة حول متى تساعد الطاقة الشمسية فعلًا ومتى لا تساعد.',
+      'بطاقة GPU تشغّل نموذج LLM محلي لبضع ساعات يوميًا تكلّف مالًا حقيقيًا وقابلًا للحساب — نحو 6.54 دولار شهريًا في الولايات المتحدة عند استخدام معتدل لأربع ساعات يوميًا، أو نحو 59 دولارًا شهريًا إذا عملت بطاقة كثيفة الاستهلاك على مدار الساعة. يمكن لنظام طاقة شمسية للشرفة بقدرة 800 واط أن يغطي بسهولة الحالة المعتدلة في يوم صيفي مشمس، لكنه لا يعوّض جهازًا ثقيلًا يعمل باستمرار، خصوصًا في الشتاء. يستعرض هذا الدليل الحساب الدقيق للأجهزة الشائعة لـLLM المحلي، ويقارن تكلفة الكهرباء بين الولايات المتحدة وألمانيا، ويحدد حجم البطارية التي تحتاجها فعليًا — مع التحفظات الصادقة حول متى تساعد الطاقة الشمسية فعلًا ومتى لا تساعد.',
     metaDescription:
-      'تكلفة كهرباء LLM المحلي محسوبة: استهلاك RTX 4090/3090/4070 وMac mini M6، والتكلفة الشهرية في الولايات المتحدة ($0.184/kWh) وألمانيا (~0.32 يورو/kWh)، وهل يستطيع نظام شمسي للشرفة بقدرة 800 واط تعويض ذلك.',
+      'تكلفة كهرباء LLM المحلي: استهلاك RTX 4090 وMac mini M6، والتكلفة الشهرية في أمريكا (18.2 سنتًا/kWh) وألمانيا (37.3 سنتًا/kWh)، وتعويض الطاقة الشمسية.',
     twitterDescription:
       'ما تكلفه فعليًا الكهرباء لتشغيل LLM محلي — استهلاك RTX 4090/3090/4070 وMac mini M6، مقارنة التكلفة الشهرية بين الولايات المتحدة وألمانيا، وهل يمكن لنظام شمسي للشرفة بقدرة 800 واط تعويض ذلك واقعيًا.',
     readTime: '10 دقائق للقراءة',
@@ -1889,12 +1904,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'حاسبة استهلاك الكهرباء للذكاء الاصطناعي المحلي',
     ],
     leadAnswerBlock:
-      '**بطاقة GPU في وضع الخمول تشغّل نموذج LLM محلي لبضع ساعات يوميًا تكلّف نحو 6.60 دولار شهريًا في الولايات المتحدة (1.2 كيلوواط ساعة يوميًا بسعر 18.4 سنت/كيلوواط ساعة) — أما جهاز ثقيل يعمل على مدار الساعة ببطاقة من فئة RTX 4090 فيكلّف بدلًا من ذلك نحو 60 دولارًا شهريًا.** ينتج نظام طاقة شمسية للشرفة بقدرة 800 واط بين 3 و4.5 كيلوواط ساعة في يوم صيفي مشمس، لكن فقط بين 0.5 و1.5 كيلوواط ساعة يوميًا في الشتاء — يغطي بسهولة حالة الاستخدام المعتدلة في الصيف، لكنه لا يستطيع تعويض جهاز ثقيل يعمل باستمرار بشكل ذي معنى، في أي فصل. حدد حجم بطاريتك بناءً على استهلاك بطاقة GPU الفعلي، وليس بناءً على القدرة الاسمية لنظام الطاقة الشمسية.',
+      '**بطاقة GPU في وضع الخمول تشغّل نموذج LLM محلي لبضع ساعات يوميًا تكلّف نحو 6.54 دولار شهريًا في الولايات المتحدة (1.2 كيلوواط ساعة يوميًا بسعر 18.2 سنت/كيلوواط ساعة) — أما جهاز ثقيل يعمل على مدار الساعة ببطاقة من فئة RTX 4090 فيكلّف بدلًا من ذلك نحو 59 دولارًا شهريًا.** ينتج نظام طاقة شمسية للشرفة بقدرة 800 واط بين 3 و4.5 كيلوواط ساعة في يوم صيفي مشمس، لكن فقط بين 0.5 و1.5 كيلوواط ساعة يوميًا في الشتاء — يغطي بسهولة حالة الاستخدام المعتدلة في الصيف، لكنه لا يستطيع تعويض جهاز ثقيل يعمل باستمرار بشكل ذي معنى، في أي فصل. حدد حجم بطاريتك بناءً على استهلاك بطاقة GPU الفعلي، وليس بناءً على القدرة الاسمية لنظام الطاقة الشمسية.',
     quickAnswerTop: {
       ar: {
         question: 'كم تكلف الكهرباء لتشغيل LLM محلي؟',
         answer:
-          'بطاقة GPU تعمل بقدرة 300 واط لمدة 4 ساعات يوميًا تكلّف نحو 6.60 دولار شهريًا في الولايات المتحدة (1.2 كيلوواط ساعة يوميًا بسعر 18.4 سنت/كيلوواط ساعة) أو نحو 11 إلى 15 يورو شهريًا في ألمانيا (1.2 كيلوواط ساعة يوميًا بسعر 25–40 سنتًا/كيلوواط ساعة حسب التعرفة). بطاقة GPU تعمل على مدار الساعة بقدرة 450 واط تكلّف ما يقارب 60 دولارًا شهريًا في الولايات المتحدة. يمكن لنظام طاقة شمسية للشرفة بقدرة 800 واط تعويض الحالة المعتدلة في الصيف، لكن ليس الحالة الثقيلة التي تعمل على مدار الساعة في أي فصل.',
+          'بطاقة GPU تعمل بقدرة 300 واط لمدة 4 ساعات يوميًا تكلّف نحو 6.54 دولار شهريًا في الولايات المتحدة (1.2 كيلوواط ساعة يوميًا بسعر 18.2 سنت/كيلوواط ساعة) أو نحو 11 إلى 15 يورو شهريًا في ألمانيا (1.2 كيلوواط ساعة يوميًا بسعر 37.3 سنتًا/كيلوواط ساعة حسب التعرفة). بطاقة GPU تعمل على مدار الساعة بقدرة 450 واط تكلّف ما يقارب 59 دولارًا شهريًا في الولايات المتحدة. يمكن لنظام طاقة شمسية للشرفة بقدرة 800 واط تعويض الحالة المعتدلة في الصيف، لكن ليس الحالة الثقيلة التي تعمل على مدار الساعة في أي فصل.',
         bullets: [
           'RTX 4090: نحو 20–33 واط في وضع الخمول، حتى 450 واط (TBP) تحت الحمل',
           'RTX 3090: نحو 18–26 واط في وضع الخمول، نحو 350 واط تحت الحمل',
@@ -1902,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac mini M6: أقل من 5 واط في وضع الخمول، حتى نحو 55–74 واط أثناء استدلال LLM',
           'طاقة شمسية للشرفة بقدرة 800 واط: نحو 3–4.5 كيلوواط ساعة يوميًا في الصيف، نحو 0.5–1.5 كيلوواط ساعة يوميًا في الشتاء (بيانات مصدرها ألمانيا)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1917,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'المصادر', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'يكلّف جهاز LLM المحلي نحو 6.60 دولار شهريًا من الكهرباء عند استخدام معتدل لأربع ساعات يوميًا، أو نحو 60 دولارًا شهريًا عند التشغيل على مدار الساعة — يستطيع نظام طاقة شمسية للشرفة بقدرة 800 واط تعويض الحالة المعتدلة في الصيف، لكن ليس الحالة الثقيلة التي تعمل على مدار الساعة في أي فصل.' },
+      { type: 'one-sentence', content: 'يكلّف جهاز LLM المحلي نحو 6.54 دولار شهريًا من الكهرباء عند استخدام معتدل لأربع ساعات يوميًا، أو نحو 59 دولارًا شهريًا عند التشغيل على مدار الساعة — يستطيع نظام طاقة شمسية للشرفة بقدرة 800 واط تعويض الحالة المعتدلة في الصيف، لكن ليس الحالة الثقيلة التي تعمل على مدار الساعة في أي فصل.' },
       { type: 'plain-terms', content: 'كيلوواط الساعة (kWh) هي الوحدة التي تُحتسب بها فاتورة الكهرباء — بطاقة GPU بقدرة 300 واط تعمل لمدة ساعة واحدة تستهلك 0.3 كيلوواط ساعة. اضرب الواط في الساعات، ثم اقسم على 1000، ثم اضرب في سعر الكيلوواط ساعة لديك للحصول على التكلفة. يُقاس إنتاج الطاقة الشمسية للشرفة بنفس الطريقة، لذا يمكن مقارنة الرقمين مباشرة.' },
     ],
     sections: {
@@ -1926,9 +1941,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النقاط الرئيسية',
         isTldr: true,
         items: [
-          'بطاقة GPU تعمل 4 ساعات/يوم بقدرة 300 واط تكلّف نحو 6.60 دولار شهريًا في الولايات المتحدة (18.4 سنت/كيلوواط ساعة) أو نحو 11–15 يورو شهريًا في ألمانيا حسب التعرفة',
-          'بطاقة GPU تعمل على مدار الساعة بقدرة 450 واط (فئة RTX 4090) تكلّف ما يقارب 60 دولارًا شهريًا في الولايات المتحدة — أي ما يقارب 10 أضعاف حالة الاستخدام المعتدلة',
-          'رقائق Apple Silicon (Mac mini M6: أقل من 5 واط في وضع الخمول، ذروة استدلال نحو 55–74 واط) تكلّف جزءًا صغيرًا فقط من تكلفة جهاز ببطاقة رسومات منفصلة',
+          'بطاقة GPU تعمل 4 ساعات/يوم بقدرة 300 واط تكلّف نحو 6.54 دولار شهريًا في الولايات المتحدة (18.2 سنت/كيلوواط ساعة) أو نحو 13.40 يورو شهريًا في ألمانيا حسب التعرفة',
+          'بطاقة GPU تعمل على مدار الساعة بقدرة 450 واط (فئة RTX 4090) تكلّف ما يقارب 59 دولارًا شهريًا في الولايات المتحدة — أي ما يقارب 9 أضعاف حالة الاستخدام المعتدلة',
+          'رقائق Apple Silicon (Mac mini M6: أقل من 5 واط في وضع الخمول، ذروة اختبار الإجهاد نحو 55–74 واط) تكلّف جزءًا صغيرًا فقط من تكلفة جهاز ببطاقة رسومات منفصلة',
           'ينتج نظام طاقة شمسية للشرفة بقدرة 800 واط نحو 3–4.5 كيلوواط ساعة في يوم صيفي مشمس، لكن فقط نحو 0.5–1.5 كيلوواط ساعة يوميًا في الشتاء — فرق موسمي بمعامل يتراوح بين 3 و7',
           'حدد حجم بطاريتك بناءً على استهلاك بطاقة GPU اليومي الفعلي، وليس بناءً على القدرة الاسمية البالغة 800 واط لنظام الطاقة الشمسية — الرقمان غير قابلين للمقارنة المباشرة',
           'الحد الأقصى الفرنسي لعاكسات الطاقة الشمسية القابلة للتوصيل هو 800 واط، تمامًا كما في ألمانيا — لا يوجد حد فرنسي منفصل وأكثر صرامة لهذه الفئة من الأنظمة',
@@ -1945,28 +1960,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الجهاز': 'RTX 3090', 'وضع الخمول': 'نحو 18–26 واط', 'الحمل / الاستدلال': 'نحو 350 واط' },
           { 'الجهاز': 'RTX 4070', 'وضع الخمول': '10 واط', 'الحمل / الاستدلال': '186 واط بالمتوسط (TDP اسمي 200 واط)' },
           { 'الجهاز': 'Mac mini M6', 'وضع الخمول': 'أقل من 5 واط', 'الحمل / الاستدلال': 'حتى نحو 55–74 واط' },
-          { 'الجهاز': 'MacBook Pro M4 Max', 'وضع الخمول': 'رقم أحادي منخفض', 'الحمل / الاستدلال': 'نحو 40–80 واط أثناء الاستدلال؛ نحو 110 واط كذروة للنظام' },
+          { 'الجهاز': 'MacBook Pro M5 Max (14-inch)', 'وضع الخمول': 'رقم أحادي منخفض', 'الحمل / الاستدلال': 'نحو 42 واط مستمرة؛ ذروة 96 واط لمدة 1–2 ث (اختبار إجهاد)' },
         ],
         items: [
           'RTX 4090: تذكر NVIDIA قدرة إجمالية للوحة (TBP) تبلغ 450 واط؛ تُظهر القياسات المستقلة استهلاكًا في وضع الخمول يتراوح بين 18 واط (إعدادات ذات تحديد قدرة صارم) و33 واط (Founders Edition)، وقد يصل الحمل إلى 400–600 واط حسب عبء العمل.',
           'RTX 3090: يتراوح وضع الخمول بين نحو 18–26 واط حسب إعداد الشاشة؛ يصل الحمل الكامل تحت الألعاب أو الاستدلال إلى نحو 350 واط، مع بعض القياسات حتى 365 واط.',
           'RTX 4070: أرقام نشرتها NVIDIA نفسها — 10 واط في وضع الخمول، 16 واط عند تشغيل الفيديو، ومتوسط 186 واط أثناء الألعاب — مقابل قدرة تصميمية حرارية اسمية 200 واط. سُجّلت ذروات فعلية وصلت إلى 253 واط.',
-          'Mac mini M4 (الجيل السابق): قِيس بشكل مستقل بأقل من 5 واط في وضع الخمول وحتى نحو 65 واط أثناء استدلال LLM (سجّل أحد القياسات تحديدًا ذروة 50 واط). استهلكت مجموعة من خمسة أجهزة Mac Mini أثناء الاستدلال الكامل نحو 200 واط مجتمعة. ووفقًا لمراجعة Notebookcheck، يسجّل Mac mini M6 الحالي استهلاكًا منخفضًا بالمثل في وضع الخمول، وحتى نحو 55–74 واط تحت الحمل المستمر.',
-          'MacBook Pro M4 Max: يستهلك استدلال LLM وحده نحو 40–80 واط؛ يصل النظام الكامل (بما في ذلك الشاشة) إلى ذروة نحو 110 واط تحت أكثر الأحمال المركبة تطلبًا — نطاق الاستدلال النموذجي لرقائق Apple Silicon (30–70 واط) أقل بكثير من 300 واط أو أكثر لبطاقة رسومات منفصلة لسطح المكتب.',
+          'Mac mini M4 (الجيل السابق): قِيس بشكل مستقل بأقل من 5 واط في وضع الخمول وحتى نحو 65 واط أثناء استدلال LLM (سجّل أحد القياسات تحديدًا ذروة 50 واط). استهلكت مجموعة من خمسة أجهزة Mac Mini تحت حمل مستمر الكامل نحو 200 واط مجتمعة. ووفقًا لمراجعة Notebookcheck، يسجّل Mac mini M6 الحالي استهلاكًا منخفضًا بالمثل في وضع الخمول، وحتى نحو 55–74 واط تحت الحمل المستمر.',
+          'MacBook Pro M5 Max (14 بوصة): قاس اختبار Notebookcheck في مارس 2026 ذروة نحو 96 واط ونحو 42 واط بشكل مستمر في اختبار إجهاد CPU+GPU بوضع الأداء العالي، مع بلوغ حدود الذروة لثانية أو ثانيتين فقط؛ ويعتمد استهلاك استدلال LLM على الحمل ولم يُقَس هناك، لكن القيم المستمرة أقل بكثير من 300 واط فأكثر لبطاقة رسوميات منفصلة لسطح المكتب.',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: 'كم تكلف ذلك شهريًا؟',
         content:
-          '**المعادلة واحدة في كل مكان: كيلوواط ساعة = واط ÷ 1000 × ساعات، ثم التكلفة = كيلوواط ساعة × سعرك لكل كيلوواط ساعة.** بلغ متوسط تكلفة الكهرباء السكنية في الولايات المتحدة نحو 18.4 سنت/كيلوواط ساعة في منتصف 2026 (وفق إدارة معلومات الطاقة الأمريكية EIA)؛ أما الكهرباء السكنية في ألمانيا فهي أقل توحيدًا بكثير — تتراوح تعرفات العملاء الجدد بين 25–27 سنتًا/كيلوواط ساعة، بينما قد تصل تعرفة "التوريد الأساسي" الافتراضية (Grundversorgung) إلى 40 سنتًا/كيلوواط ساعة، مع متوسط أسري يبلغ نحو 31–32 سنتًا/كيلوواط ساعة.',
+          '**المعادلة واحدة في كل مكان: كيلوواط ساعة = واط ÷ 1000 × ساعات، ثم التكلفة = كيلوواط ساعة × سعرك لكل كيلوواط ساعة.** بلغ متوسط سعر الكهرباء السكنية في الولايات المتحدة 18.2 سنتًا/kWh في سبتمبر 2026 (EIA، جدول Electric Power Monthly رقم 5.6.A)؛ وفي ألمانيا يُبلغ BDEW عن متوسط سعر للأسر قدره 37.3 سنتًا يوروًا/kWh لعام 2026 حتى الآن (تحليل أكتوبر 2026، 3,500 kWh سنويًا، مع ترجيح تعرفة العملاء الجدد والتزويد الأساسي بنسبة 78/22)، وقد تكون تعرفتك أقل أو أعلى.',
         columns: ['نمط الاستخدام', 'كيلوواط ساعة/يوم', 'تكلفة أمريكا/شهر', 'تكلفة ألمانيا/شهر'],
         rows: [
-          { 'نمط الاستخدام': '300 واط، 4 ساعات/يوم (معتدل)', 'كيلوواط ساعة/يوم': '1.2 كيلوواط ساعة', 'تكلفة أمريكا/شهر': 'نحو 6.60 دولار', 'تكلفة ألمانيا/شهر': 'نحو 11–15 يورو' },
-          { 'نمط الاستخدام': '65 واط، 4 ساعات/يوم (Mac mini M6)', 'كيلوواط ساعة/يوم': '0.26 كيلوواط ساعة', 'تكلفة أمريكا/شهر': 'نحو 1.44 دولار', 'تكلفة ألمانيا/شهر': 'نحو 2.50–3.20 يورو' },
-          { 'نمط الاستخدام': '450 واط، 24 ساعة/يوم (ثقيل ومستمر)', 'كيلوواط ساعة/يوم': '10.8 كيلوواط ساعة', 'تكلفة أمريكا/شهر': 'نحو 59.60 دولار', 'تكلفة ألمانيا/شهر': 'نحو 100–130 يورو' },
+          { 'نمط الاستخدام': '300 واط، 4 ساعات/يوم (معتدل)', 'كيلوواط ساعة/يوم': '1.2 كيلوواط ساعة', 'تكلفة أمريكا/شهر': 'نحو 6.54 دولار', 'تكلفة ألمانيا/شهر': 'نحو 13.40 يورو' },
+          { 'نمط الاستخدام': '65 واط، 4 ساعات/يوم (Mac mini M6)', 'كيلوواط ساعة/يوم': '0.26 كيلوواط ساعة', 'تكلفة أمريكا/شهر': 'نحو 1.42 دولار', 'تكلفة ألمانيا/شهر': 'نحو 2.90 يورو' },
+          { 'نمط الاستخدام': '450 واط، 24 ساعة/يوم (ثقيل ومستمر)', 'كيلوواط ساعة/يوم': '10.8 كيلوواط ساعة', 'تكلفة أمريكا/شهر': 'نحو 58.87 دولار', 'تكلفة ألمانيا/شهر': 'نحو 121 يورو' },
         ],
-        note: 'يستخدم الرقم الأمريكي متوسط 18.4 سنت/كيلوواط ساعة السكني الذي أفادت به EIA (منتصف 2026)؛ تستخدم أرقام ألمانيا نطاقًا بين 25–40 سنتًا/كيلوواط ساعة يعكس التفاوت الفعلي بين التعرفات، وليس سعرًا واحدًا — راجع فاتورتك الخاصة قبل التعامل مع أي من الرقمين على أنه دقيق.',
+        note: 'تستخدم الأرقام الأمريكية متوسط الكهرباء السكنية الذي أعلنته EIA وهو 18.2 سنتًا/kWh لشهر سبتمبر 2026؛ وتستخدم الأرقام الألمانية متوسط BDEW البالغ 37.3 سنتًا يوروًا/kWh لعام 2026 حتى الآن (أكتوبر 2026) — راجع فاتورتك الخاصة قبل اعتبار أي من الرقمين دقيقًا.',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -1976,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'قارن ذلك بحالة الاستخدام المعتدلة أعلاه: استهلاك 1.2 كيلوواط ساعة يوميًا لبطاقة GPU. في الصيف، يغطي إنتاج نظام 800 واط البالغ 3–4.5 كيلوواط ساعة يوميًا ذلك مع فائض حقيقي لاستخدامات منزلية أخرى. في الشتاء، ينخفض إنتاج الطاقة الشمسية البالغ 0.5–1.5 كيلوواط ساعة يوميًا عن الطلب البالغ 1.2 كيلوواط ساعة يوميًا أو يكاد يعادله فقط — يتوقف النظام عن كونه تعويضًا ذا معنى لنحو ثلث العام في معظم أنحاء ألمانيا.',
           'بالنسبة للحالة الثقيلة التي تعمل على مدار الساعة — 10.8 كيلوواط ساعة يوميًا — حتى أفضل حالة صيفية بإنتاج 4.5 كيلوواط ساعة يوميًا تغطي أقل بكثير من نصف الحمل، بينما لا يغطي إنتاج الشتاء سوى جزء صغير منه. يمكن للطاقة الشمسية أن تقلّل بشكل ملموس فاتورة استخدام معتدل لـLLM محلي مجدول نهارًا. لكنها لا تحوّل جهازًا ثقيلًا يعمل باستمرار إلى إعداد "ذكاء اصطناعي أخضر"، في أي فصل.',
         ],
-        note: 'تجنّب الجمع بين الطاقة الشمسية وجهاز LLM محلي إذا كان استخدامك ثقيلًا ومستمرًا — حتى أفضل إنتاج صيفي من نظام قابل للتوصيل بقدرة 800 واط محدد قانونيًا يغطي أقل بكثير من نصف ذلك الحمل، وشبه لا شيء في الشتاء. الطاقة الشمسية تعويض حقيقي وذو معنى للاستخدام المعتدل المجدول نهارًا؛ وليست وسيلة لجعل الاستدلال الثقيل على مدار الساعة "أخضر".',
+        note: 'تجنّب الجمع بين الطاقة الشمسية وجهاز LLM محلي إذا كان استخدامك ثقيلًا ومستمرًا — حتى أفضل إنتاج صيفي من نظام قابل للتوصيل بقدرة 800 واط محدد قانونيًا يغطي أقل بكثير من نصف ذلك الحمل، وشبه لا شيء في الشتاء. الطاقة الشمسية تعويض حقيقي وذو معنى للاستخدام المعتدل المجدول نهارًا؛ وليست وسيلة لجعل الاستدلال الثقيل على مدار الساعة "أخضر". وكفحص مقابل، تعطي أداة PVGIS التابعة للمفوضية الأوروبية متوسطات شهرية تبلغ نحو 3.1–3.5 kWh/يوم (مايو–أغسطس) ونحو 1.1–1.4 kWh/يوم (نوفمبر–يناير) لألواح بقدرة 0.8 kWp موجهة جنوبًا بزاوية 35° في شتوتغارت؛ وزيادة قدرة الألواح خلف العاكس 800 واط ترفع هذه القيم. هذا الدليل معلومات عامة وليس استشارة قانونية أو كهربائية: تحقق من قواعد الطاقة الشمسية القابلة للتوصيل المطبقة في مكان إقامتك واطلب من كهربائي مؤهل تأكيد أي تركيب.',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -1988,8 +2003,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البطارية': 'BLUETTI AC180', 'السعة': '1.15 كيلوواط ساعة (1,152 واط ساعة)', 'السعر': '499 دولار' },
           { 'البطارية': 'BLUETTI AC180P', 'السعة': '1.44 كيلوواط ساعة (1,440 واط ساعة)', 'السعر': '649 دولار' },
           { 'البطارية': 'Zendure SolarFlow Hub 2000', 'السعة': '1.92 كيلوواط ساعة أساسية، قابلة للتوسعة حتى 7.68 كيلوواط ساعة (4 وحدات)', 'السعر': 'الوحدة الأساسية من 399 يورو؛ الأطقم الكاملة من 1,259 يورو' },
-          { 'البطارية': 'Jackery HomePower 2000 Ultra', 'السعة': '2–8 كيلوواط ساعة قابلة للتوسعة', 'السعر': '1,268 يورو (الوحدة الأساسية)' },
-          { 'البطارية': 'EcoFlow STREAM Ultra', 'السعة': 'معيارية/قابلة للتوسعة (تحقق من الإعداد الحالي)', 'السعر': '1,279 دولار (السعر المدرج 1,899 دولار)؛ ضمان 10 سنوات، 6,000 دورة عند احتفاظ بـ70% من السعة' },
+          { 'البطارية': 'Jackery HomePower 2000 Ultra', 'السعة': '2–8 كيلوواط ساعة قابلة للتوسعة', 'السعر': '669 يورو (الوحدة الأساسية)' },
+          { 'البطارية': 'EcoFlow STREAM Ultra', 'السعة': 'معيارية/قابلة للتوسعة (تحقق من الإعداد الحالي)', 'السعر': '1,499 دولار (السعر المدرج 1,599 دولار)؛ ضمان 10 سنوات، 6,000 دورة عند احتفاظ بـ70% من السعة' },
         ],
         affiliateLinks: [
           { label: 'تحقق من سعر BLUETTI AC180 ←', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -1998,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'تحقق من سعر Jackery HomePower 2000 Ultra ←', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'تحقق من سعر EcoFlow STREAM Ultra ←', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: 'روابط منتجات، ولا توجد علاقة تسويق بالعمولة حاليًا — روابط بسيطة إلى صفحات المنتج الرسمية للشركات المصنّعة. لا يظهر Anker SOLIX وALLPOWERS في هذا الجدول: لم نتمكن من التحقق من السعة والسعر الحاليين بنفس معيار المصدرين المذكور أعلاه، لذا لا ننشر أرقامًا مؤقتة لهما.',
+        note: 'روابط منتجات، ولا توجد علاقة تسويق بالعمولة حاليًا — روابط بسيطة إلى صفحات المنتج الرسمية للشركات المصنّعة. لا يظهر Anker SOLIX وALLPOWERS في هذا الجدول: لم نتمكن من التحقق من السعة والسعر الحاليين بنفس معيار المصدرين المذكور أعلاه، لذا لا ننشر أرقامًا مؤقتة لهما. جرى التحقق من الأسعار في صفحات منتجات الشركات في 15 ديسمبر 2026: أظهرت قوائم BLUETTI AC180 وEcoFlow STREAM Ultra قيودًا على المخزون (نفاد أو طلب مسبق) وظهرت وحدة Jackery الأساسية على أنها نفدت. تذكر EcoFlow أن STREAM Ultra بسعة 1.92 kWh للوحدة وقابلة للتوسعة حتى 11.52 kWh. ولم يُعَد التحقق من سعر Zendure لأنه يختلف بحسب البلد والحزمة.',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -2028,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'كم تكلف الكهرباء لتشغيل LLM محلي؟',
-            a: 'بالنسبة للاستخدام المعتدل (بطاقة GPU بقدرة 300 واط تعمل 4 ساعات يوميًا)، نحو 6.60 دولار شهريًا في الولايات المتحدة بسعر 18.4 سنت/كيلوواط ساعة، أو نحو 11 إلى 15 يورو شهريًا في ألمانيا حسب التعرفة. أما للاستخدام الثقيل على مدار الساعة ببطاقة 450 واط، فتوقع ما يقارب 60 دولارًا شهريًا في الولايات المتحدة.',
+            a: 'بالنسبة للاستخدام المعتدل (بطاقة GPU بقدرة 300 واط تعمل 4 ساعات يوميًا)، نحو 6.54 دولار شهريًا في الولايات المتحدة بسعر 18.2 سنت/كيلوواط ساعة، أو نحو 11 إلى 15 يورو شهريًا في ألمانيا حسب التعرفة. أما للاستخدام الثقيل على مدار الساعة ببطاقة 450 واط، فتوقع ما يقارب 59 دولارًا شهريًا في الولايات المتحدة.',
           },
           {
             q: 'هل يؤثر استهلاك بطاقة GPU في وضع الخمول على فاتورة الكهرباء؟',
@@ -2048,7 +2063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يُعد Mac mini M6 أرخص تشغيلًا من RTX 4090 للذكاء الاصطناعي المحلي؟',
-            a: 'بشكل كبير. يستهلك Mac mini M6 أقل من 5 واط في وضع الخمول وحتى نحو 55–74 واط أثناء الاستدلال، مقابل 20–33 واط في وضع الخمول وحتى 450 واط تحت الحمل لبطاقة RTX 4090 — عند استخدام 4 ساعات يوميًا، يكلّف Mac Mini نحو 1.44 دولار شهريًا في الولايات المتحدة مقابل نحو 6.60 دولار شهريًا لـRTX 4090، وتتسع الفجوة بشكل كبير مع أعباء العمل الأثقل والأطول.',
+            a: 'بشكل كبير. يستهلك Mac mini M6 أقل من 5 واط في وضع الخمول وحتى نحو 55–74 واط تحت حمل مستمر، مقابل 20–33 واط في وضع الخمول وحتى 450 واط تحت الحمل لبطاقة RTX 4090 — عند استخدام 4 ساعات يوميًا، يكلّف Mac Mini نحو 1.42 دولار شهريًا في الولايات المتحدة مقابل نحو 6.54 دولار شهريًا لـRTX 4090، وتتسع الفجوة بشكل كبير مع أعباء العمل الأثقل والأطول.',
           },
           {
             q: 'هل تختلف فرنسا عن ألمانيا في حد قدرة الطاقة الشمسية للشرفة؟',
@@ -2064,11 +2079,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: 'بيانات أسعار الكهرباء السكنية في الولايات المتحدة حسب الولاية، بما في ذلك المتوسط الوطني البالغ نحو 18.4 سنت/كيلوواط ساعة المستخدم في هذا الدليل.' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: 'بيانات أسعار الكهرباء السكنية الألمانية عبر تعرفات العملاء الجدد والمتوسط وتعرفات التوريد الأساسي (Grundversorgung).' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: 'متوسط سعر التجزئة للكهرباء السكنية في الولايات المتحدة: 18.17 سنتًا/kWh لسبتمبر 2026 (نُشر في 24 نوفمبر 2026).' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: 'متوسط سعر الكهرباء للأسر في ألمانيا لعام 2026 حتى الآن: 37.3 ct/kWh (على أساس 3,500 kWh سنويًا).' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'تغطية TechPowerUp لأرقام استهلاك NVIDIA الرسمية لبطاقة RTX 4070 (وضع الخمول، تشغيل الفيديو، متوسط الألعاب).' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'قياس مستقل لاستهلاك Mac mini M4 في وضع الخمول والاستدلال، واستهلاك مجموعة من عدة أجهزة.' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: 'بيانات السوق الألمانية حول الإنتاج اليومي لنظام طاقة شمسية للشرفة بقدرة 800 واط عبر الفصول.' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: 'قياسات: 2.1–2.4 واط في وضع الخمول، ومتوسط 36.6 واط وحد أقصى 74.3 واط في اختبار الإجهاد عند المقبس.' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'اختبار إجهاد CPU+GPU: ذروة 96 واط ونحو 42 واط مستمرة في وضع الأداء العالي.' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: 'الإنتاج الشمسي الشهري لقدرة 0.8 kWp بزاوية 35° جنوبًا في شتوتغارت: نحو 3.1–3.5 kWh/يوم (مايو–أغسطس) ونحو 1.1–1.4 kWh/يوم (نوفمبر–يناير).' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — الصفحة الرسمية للمنتج', description: 'السعة والسعر الرسميان لـHub 2000 وبطاريات التوسعة الخاصة به.' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — الصفحة الرسمية للمنتج', description: 'السعة والسعر ومواصفات التوسعة الرسمية لـHomePower 2000 Ultra.' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — الصفحة الرسمية للمنتج', description: 'السعة والسعر الرسميان لمحطة الطاقة المحمولة AC180.' },
@@ -2091,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'كم تكلف الكهرباء لتشغيل LLM محلي — وهل تستطيع الطاقة الشمسية للشرفة تعويض ذلك (2026)',
       'description': 'تكلفة كهرباء LLM المحلي محسوبة: استهلاك RTX 4090/3090/4070 وMac mini M6، والتكلفة الشهرية في الولايات المتحدة وألمانيا، وهل يستطيع نظام شمسي للشرفة بقدرة 800 واط تعويض ذلك.',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -2112,14 +2129,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-01',
-    dateModified: '2026-09-25',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     current_hardware_mentioned: [
       'RTX 4090',
       'RTX 3090',
       'RTX 4070',
       'Mac mini M6',
-      'MacBook Pro M4 Max',
+      'MacBook Pro M5 Max',
       'EcoFlow STREAM Ultra',
       'Jackery HomePower 2000 Ultra',
       'Zendure SolarFlow Hub 2000',
@@ -2133,9 +2150,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '로컬 LLM의 전기 요금은 얼마이며, 발코니 태양광으로 상쇄할 수 있을까 (2026)',
     seoTitle: '로컬 LLM 전기 요금 대 발코니 태양광 (2026)',
     intro:
-      '로컬 LLM을 하루 몇 시간 구동하는 GPU는 실제로 계산 가능한 비용이 듭니다 — 미국에서 하루 4시간의 적당한 사용 습관이라면 월 약 $6.60, 전력을 많이 소모하는 카드를 24시간 내내 돌린다면 월 약 $60에 달합니다. 800W 발코니 태양광 시스템은 화창한 여름날에는 적당한 사용 사례를 충분히 감당할 수 있지만, 특히 겨울에는 상시 가동되는 무거운 구성을 상쇄하지 못합니다. 이 가이드는 흔히 쓰이는 로컬 LLM 하드웨어의 정확한 계산을 살펴보고, 미국과 독일의 전기 요금을 비교하며, 실제로 필요한 발코니 배터리 용량을 산정합니다 — 태양광이 정말 도움이 되는 경우와 그렇지 않은 경우에 대한 솔직한 단서와 함께.',
+      '로컬 LLM을 하루 몇 시간 구동하는 GPU는 실제로 계산 가능한 비용이 듭니다 — 미국에서 하루 4시간의 적당한 사용 습관이라면 월 약 $6.54, 전력을 많이 소모하는 카드를 24시간 내내 돌린다면 월 약 $59에 달합니다. 800W 발코니 태양광 시스템은 화창한 여름날에는 적당한 사용 사례를 충분히 감당할 수 있지만, 특히 겨울에는 상시 가동되는 무거운 구성을 상쇄하지 못합니다. 이 가이드는 흔히 쓰이는 로컬 LLM 하드웨어의 정확한 계산을 살펴보고, 미국과 독일의 전기 요금을 비교하며, 실제로 필요한 발코니 배터리 용량을 산정합니다 — 태양광이 정말 도움이 되는 경우와 그렇지 않은 경우에 대한 솔직한 단서와 함께.',
     metaDescription:
-      '로컬 LLM 전기 요금 계산: RTX 4090/3090/4070과 Mac mini M6의 전력 소비, 미국($0.184/kWh)과 독일(약 €0.32/kWh)의 월 비용, 800W 발코니 태양광 시스템으로 상쇄할 수 있는지 여부.',
+      '로컬 LLM 전기 요금: RTX 4090·3090·4070과 Mac mini M6 전력 소비, 미국(18.2¢/kWh)·독일(37.3센트/kWh) 월 비용, 발코니 태양광 상쇄 여부.',
     twitterDescription:
       '로컬 LLM이 실제로 드는 전기 요금 — RTX 4090/3090/4070과 Mac mini M6의 전력 소비, 미국 대 독일 월 비용 비교, 800W 발코니 태양광으로 현실적으로 상쇄할 수 있는지 정리.',
     readTime: '10분 읽기',
@@ -2150,20 +2167,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 ai 전력 소비 계산기',
     ],
     leadAnswerBlock:
-      '**대기 상태의 GPU가 하루 몇 시간 로컬 LLM을 구동하면 미국에서 월 약 $6.60가 듭니다(하루 1.2kWh, 18.4센트/kWh 기준) — RTX 4090급 카드로 24시간 내내 가동되는 무거운 구성이라면 대신 월 약 $60가 듭니다.** 800W 발코니 태양광 시스템은 화창한 여름날에는 약 3~4.5kWh를 생산하지만, 겨울에는 하루 약 0.5~1.5kWh에 그칩니다 — 여름철 적당한 사용 사례는 충분히 감당하지만, 어떤 계절이든 상시 가동되는 무거운 구성을 의미 있게 상쇄하지는 못합니다. 배터리는 태양광 시스템의 정격 출력이 아니라 GPU의 실제 소비 전력에 맞춰 크기를 정하십시오.',
+      '**대기 상태의 GPU가 하루 몇 시간 로컬 LLM을 구동하면 미국에서 월 약 $6.54가 듭니다(하루 1.2kWh, 18.2센트/kWh 기준) — RTX 4090급 카드로 24시간 내내 가동되는 무거운 구성이라면 대신 월 약 $59가 듭니다.** 800W 발코니 태양광 시스템은 화창한 여름날에는 약 3~4.5kWh를 생산하지만, 겨울에는 하루 약 0.5~1.5kWh에 그칩니다 — 여름철 적당한 사용 사례는 충분히 감당하지만, 어떤 계절이든 상시 가동되는 무거운 구성을 의미 있게 상쇄하지는 못합니다. 배터리는 태양광 시스템의 정격 출력이 아니라 GPU의 실제 소비 전력에 맞춰 크기를 정하십시오.',
     quickAnswerTop: {
       ko: {
         question: '로컬 LLM을 구동하면 전기 요금이 얼마나 나옵니까?',
         answer:
-          '300W GPU를 하루 4시간 가동하면 미국에서 18.4센트/kWh 기준 월 약 $6.60, 독일에서는 요금제에 따라 하루 1.2kWh·25~40센트/kWh 기준 월 약 €11~15가 듭니다. 450W 카드를 24시간 내내 가동하면 미국에서는 월 약 $60에 가까워집니다. 800W 발코니 태양광 시스템은 여름철 적당한 사용 사례는 상쇄할 수 있지만, 어떤 계절이든 24시간 가동되는 무거운 사용 사례는 상쇄할 수 없습니다.',
+          '300W GPU를 하루 4시간 가동하면 미국에서 18.2센트/kWh 기준 월 약 $6.54, 독일에서는 요금제에 따라 하루 1.2kWh·37.3센트/kWh 기준 월 약 €13.40가 듭니다. 450W 카드를 24시간 내내 가동하면 미국에서는 월 약 $59에 가까워집니다. 800W 발코니 태양광 시스템은 여름철 적당한 사용 사례는 상쇄할 수 있지만, 어떤 계절이든 24시간 가동되는 무거운 사용 사례는 상쇄할 수 없습니다.',
         bullets: [
           'RTX 4090: 대기 시 약 20~33W, 부하 시 최대 450W(TBP)',
           'RTX 3090: 대기 시 약 18~26W, 부하 시 약 350W',
           'RTX 4070: 대기 시 10W, 평균 게이밍 소비 186W, 정격 TDP 200W',
-          'Mac mini M6: 대기 시 5W 미만, LLM 추론 시 최대 약 55–74W',
+          'Mac mini M6: 대기 시 5W 미만, LLM 지속 부하 시 최대 약 55–74W',
           '800W 발코니 태양광: 여름철 하루 약 3~4.5kWh, 겨울철 하루 약 0.5~1.5kWh(독일 데이터 기준)',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2178,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '출처', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: '로컬 LLM 환경은 하루 4시간의 적당한 사용 습관에서 전기 요금이 월 약 $6.60, 24시간 가동 시 월 약 $60가 듭니다 — 800W 발코니 태양광 시스템은 여름철 적당한 사용 사례는 상쇄할 수 있지만, 어떤 계절이든 24시간 가동되는 무거운 사용 사례는 상쇄할 수 없습니다.' },
+      { type: 'one-sentence', content: '로컬 LLM 환경은 하루 4시간의 적당한 사용 습관에서 전기 요금이 월 약 $6.54, 24시간 가동 시 월 약 $59가 듭니다 — 800W 발코니 태양광 시스템은 여름철 적당한 사용 사례는 상쇄할 수 있지만, 어떤 계절이든 24시간 가동되는 무거운 사용 사례는 상쇄할 수 없습니다.' },
       { type: 'plain-terms', content: 'kWh(킬로와트시)는 전기 요금이 부과되는 단위입니다 — 300와트 GPU를 1시간 가동하면 0.3kWh를 소비합니다. 와트 수에 시간을 곱한 뒤 1,000으로 나누고, 여기에 kWh당 전기 요금을 곱하면 비용이 나옵니다. 발코니 태양광 발전량도 같은 단위로 측정되므로 두 수치를 직접 비교할 수 있습니다.' },
     ],
     sections: {
@@ -2187,9 +2204,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '핵심 내용',
         isTldr: true,
         items: [
-          '300W로 하루 4시간 가동되는 GPU는 미국에서 월 약 $6.60(18.4센트/kWh), 독일에서는 요금제에 따라 월 약 €11~15가 듭니다',
-          '450W로 24시간 내내 가동되는 GPU(RTX 4090급)는 미국에서 월 약 $60에 가까워집니다 — 적당한 사용 사례의 거의 10배입니다',
-          'Apple Silicon(Mac mini M6: 대기 시 5W 미만, 추론 피크 약 55–74W)은 독립 GPU 구성 대비 극히 일부의 비용으로 운영됩니다',
+          '300W로 하루 4시간 가동되는 GPU는 미국에서 월 약 $6.54(18.2센트/kWh), 독일에서는 요금제에 따라 월 약 €13.40가 듭니다',
+          '450W로 24시간 내내 가동되는 GPU(RTX 4090급)는 미국에서 월 약 $59에 가까워집니다 — 적당한 사용 사례의 약 9배입니다',
+          'Apple Silicon(Mac mini M6: 대기 시 5W 미만, 스트레스 테스트 피크 약 55–74W)은 독립 GPU 구성 대비 극히 일부의 비용으로 운영됩니다',
           '800W 발코니 태양광 시스템은 화창한 여름날 하루 약 3~4.5kWh를 생산하지만, 겨울에는 하루 약 0.5~1.5kWh에 그칩니다 — 계절 차이가 약 3~7배에 달합니다',
           '배터리는 태양광 시스템의 800W 정격 출력이 아니라 GPU의 실제 일일 소비 전력에 맞춰 크기를 정해야 합니다 — 두 수치는 직접 비교할 수 없습니다',
           '프랑스의 플러그인 태양광 인버터 상한선은 독일과 동일한 800W입니다 — 이 기기 등급에 대해 프랑스만의 별도로 더 엄격한 상한선은 존재하지 않습니다',
@@ -2206,28 +2223,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '하드웨어': 'RTX 3090', '대기': '약 18~26W', '부하 / 추론': '약 350W' },
           { '하드웨어': 'RTX 4070', '대기': '10W', '부하 / 추론': '평균 186W(정격 TDP 200W)' },
           { '하드웨어': 'Mac mini M6', '대기': '5W 미만', '부하 / 추론': '최대 약 55–74W' },
-          { '하드웨어': 'MacBook Pro M4 Max', '대기': '한 자릿수 초반', '부하 / 추론': '추론 시 약 40~80W, 시스템 피크 약 110W' },
+          { '하드웨어': 'MacBook Pro M5 Max (14-inch)', '대기': '한 자릿수 초반', '부하 / 추론': '지속 약 42W, 피크 96W(1~2초, 스트레스 테스트)' },
         ],
         items: [
           'RTX 4090: NVIDIA는 전체 보드 전력(TBP)을 450W로 명시합니다. 독립 측정에 따르면 대기 시 소비 전력은 18W(적극적인 전력 제한 구성)에서 33W(Founders Edition) 사이이며, 부하는 워크로드에 따라 400~600W에 이를 수 있습니다.',
           'RTX 3090: 대기 시 전력은 디스플레이 구성에 따라 약 18~26W입니다. 게이밍이나 추론 워크로드에서 전체 부하는 약 350W이며, 일부 측정에서는 365W까지 나타났습니다.',
           'RTX 4070: NVIDIA가 자체 공개한 수치 — 대기 시 10W, 동영상 재생 시 16W, 평균 게이밍 소비 186W — 대비 정격 TDP는 200W입니다. 실측 피크는 253W까지 기록되었습니다.',
-          'Mac mini M4(이전 세대): 독립적으로 측정한 결과 대기 시 5W 미만, LLM 추론 시 최대 약 65W였습니다(한 측정에서는 구체적으로 50W 피크를 기록). 5대의 Mac Mini로 구성된 클러스터가 전력을 다해 추론할 때 합계 약 200W를 소비했습니다. Notebookcheck 리뷰에 따르면 현재의 Mac mini M6도 대기 시 비슷하게 낮은 소비 전력을 보이며, 지속 부하 시 최대 약 55~74W입니다.',
-          'MacBook Pro M4 Max: LLM 추론 자체는 약 40~80W를 소비합니다. 디스플레이를 포함한 전체 시스템은 가장 부하가 큰 복합 작업에서 약 110W의 피크에 도달합니다 — Apple Silicon의 일반적인 추론 소비 전력 범위인 30~70W는 단독 데스크톱 GPU의 300W 이상보다 훨씬 낮습니다.',
+          'Mac mini M4(이전 세대): 독립적으로 측정한 결과 대기 시 5W 미만, LLM 지속 부하 시 최대 약 65W였습니다(한 측정에서는 구체적으로 50W 피크를 기록). 5대의 Mac Mini로 구성된 클러스터가 전력을 다해 추론할 때 합계 약 200W를 소비했습니다. Notebookcheck 리뷰에 따르면 현재의 Mac mini M6도 대기 시 비슷하게 낮은 소비 전력을 보이며, 지속 부하 시 최대 약 55~74W입니다.',
+          'MacBook Pro M5 Max(14인치): Notebookcheck의 2026년 3월 리뷰는 고성능 모드의 CPU+GPU 스트레스 테스트에서 피크 약 96W, 지속 약 42W를 측정했으며, 피크 한계는 1~2초 동안만 도달합니다. LLM 추론 시 소비 전력은 작업 부하에 따라 달라 그곳에서는 측정되지 않았지만, 지속 수치는 독립형 데스크톱 GPU의 300W 이상보다 훨씬 낮습니다.',
         ],
       },
       monthlyCost: {
         id: 'monthly-cost',
         title: '월 비용은 얼마인가',
         content:
-          '**계산식은 어디서나 동일합니다: kWh = 와트 ÷ 1,000 × 시간, 그다음 비용 = kWh × kWh당 요금.** 미국 가정용 전기 요금은 2026년 중반 기준 평균 약 18.4센트/kWh였습니다(EIA). 독일 가정용 전기 요금은 훨씬 균일하지 않습니다 — 신규 고객 요금제는 kWh당 약 25~27센트인 반면, 기본 공급(Grundversorgung) 기본 요금은 kWh당 40센트에 이를 수 있으며, 가구 평균은 kWh당 약 31~32센트입니다.',
+          '**계산식은 어디서나 동일합니다: kWh = 와트 ÷ 1,000 × 시간, 그다음 비용 = kWh × kWh당 요금.** 2026년 9월 미국 가정용 전기요금은 평균 18.2¢/kWh였습니다(EIA, Electric Power Monthly 표 5.6.A). 독일에서는 BDEW가 2026년 현재까지 가구 평균 가격을 37.3센트/kWh로 보고합니다(2026년 10월 분석, 연 3,500kWh 기준, 신규 고객 요금과 기본 공급 요금을 78/22로 가중). 실제 요금은 이보다 낮거나 높을 수 있습니다.',
         columns: ['사용 패턴', 'kWh/일', '미국 월 비용', '독일 월 비용'],
         rows: [
-          { '사용 패턴': '300W, 하루 4시간(적당)', 'kWh/일': '1.2kWh', '미국 월 비용': '약 $6.60', '독일 월 비용': '약 €11~15' },
-          { '사용 패턴': '65W, 하루 4시간(Mac mini M6)', 'kWh/일': '0.26kWh', '미국 월 비용': '약 $1.44', '독일 월 비용': '약 €2.50~3.20' },
-          { '사용 패턴': '450W, 하루 24시간(무거움, 상시)', 'kWh/일': '10.8kWh', '미국 월 비용': '약 $59.60', '독일 월 비용': '약 €100~130' },
+          { '사용 패턴': '300W, 하루 4시간(적당)', 'kWh/일': '1.2kWh', '미국 월 비용': '약 $6.54', '독일 월 비용': '약 €13.40' },
+          { '사용 패턴': '65W, 하루 4시간(Mac mini M6)', 'kWh/일': '0.26kWh', '미국 월 비용': '약 $1.42', '독일 월 비용': '약 €2.90' },
+          { '사용 패턴': '450W, 하루 24시간(무거움, 상시)', 'kWh/일': '10.8kWh', '미국 월 비용': '약 $58.87', '독일 월 비용': '약 €121' },
         ],
-        note: '미국 수치는 EIA가 보고한 가정용 평균 18.4센트/kWh(2026년 중반)를 사용합니다. 독일 수치는 실제 요금제 편차를 반영한 25~40센트/kWh 범위를 사용한 것이며 단일 요율이 아닙니다 — 두 수치 중 어느 쪽이든 정확한 값으로 다루기 전에 본인의 청구서를 확인하십시오.',
+        note: '미국 수치는 EIA가 보고한 2026년 9월 가정용 평균 18.2¢/kWh를, 독일 수치는 BDEW의 2026년 현재까지 평균 37.3센트/kWh(2026년 10월)를 사용합니다 — 어느 숫자도 정확한 값으로 취급하기 전에 본인의 청구서에서 실제 요금을 확인하세요.',
       },
       solarOffset: {
         id: 'solar-offset',
@@ -2237,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이를 위의 적당한 사용 사례와 비교해 보십시오: GPU 소비 전력은 하루 1.2kWh입니다. 여름에는 800W 시스템의 하루 3~4.5kWh 발전량이 이를 충당하고도 다른 가정용 전력을 위한 실질적인 여유분이 남습니다. 겨울에는 하루 0.5~1.5kWh의 태양광 발전량이 하루 1.2kWh의 수요에 못 미치거나 겨우 맞먹는 수준입니다 — 독일 대부분 지역에서 이 시스템은 연중 약 3분의 1 동안 의미 있는 상쇄 수단이 되지 못합니다.',
           '하루 10.8kWh인 무거운 24시간 사용 사례의 경우, 여름철 최상의 발전량인 하루 4.5kWh조차 부하의 절반에 크게 못 미치며, 겨울철 발전량은 그중 극히 일부만 감당합니다. 태양광은 낮 시간에 일정을 맞춘 적당한 로컬 LLM 사용의 전기 요금을 의미 있게 줄일 수 있습니다. 하지만 어떤 계절이든, 상시 가동되는 무거운 구성을 "그린 AI"로 바꾸지는 못합니다.',
         ],
-        note: '사용량이 무겁고 상시 가동이라면 태양광을 로컬 LLM 환경과 함께 사용하지 마십시오 — 법적 상한선인 800W 플러그인 시스템의 최상의 여름철 발전량조차 그 부하의 절반에 크게 못 미치며, 겨울에는 거의 아무것도 감당하지 못합니다. 태양광은 낮 시간에 일정을 맞춘 적당한 사용에 대해서는 실질적이고 의미 있는 상쇄 수단이지만, 24시간 무거운 추론을 "친환경"으로 만드는 방법은 아닙니다.',
+        note: '사용량이 무겁고 상시 가동이라면 태양광을 로컬 LLM 환경과 함께 사용하지 마십시오 — 법적 상한선인 800W 플러그인 시스템의 최상의 여름철 발전량조차 그 부하의 절반에 크게 못 미치며, 겨울에는 거의 아무것도 감당하지 못합니다. 태양광은 낮 시간에 일정을 맞춘 적당한 사용에 대해서는 실질적이고 의미 있는 상쇄 수단이지만, 24시간 무거운 추론을 "친환경"으로 만드는 방법은 아닙니다. 교차 확인으로, 유럽연합 집행위원회의 PVGIS 도구는 슈투트가르트에서 남향 35° 0.8kWp 패널의 월평균을 5~8월 약 3.1~3.5kWh/일, 11~1월 약 1.1~1.4kWh/일로 제시합니다. 800W 인버터 뒤의 패널 용량이 커지면 이 수치가 올라갑니다. 이 가이드는 일반 정보이며 법률 또는 전기 관련 조언이 아닙니다. 거주 지역에 적용되는 플러그인 태양광 규정을 확인하고, 설치는 자격을 갖춘 전기 기술자에게 확인받으세요.',
       },
       batterySizing: {
         id: 'battery-sizing',
@@ -2249,8 +2266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '배터리': 'BLUETTI AC180', '용량': '1.15kWh(1,152Wh)', '가격': '$499' },
           { '배터리': 'BLUETTI AC180P', '용량': '1.44kWh(1,440Wh)', '가격': '$649' },
           { '배터리': 'Zendure SolarFlow Hub 2000', '용량': '기본 1.92kWh, 최대 7.68kWh까지 확장 가능(모듈 4개)', '가격': '허브 단독 €399부터, 완전한 세트는 €1,259부터' },
-          { '배터리': 'Jackery HomePower 2000 Ultra', '용량': '2~8kWh 확장 가능', '가격': '€1,268(기본 유닛)' },
-          { '배터리': 'EcoFlow STREAM Ultra', '용량': '모듈형/확장 가능(현재 구성 확인 필요)', '가격': '$1,279(정가 $1,899), 10년 보증, 70% 용량 유지 기준 6,000회 충방전' },
+          { '배터리': 'Jackery HomePower 2000 Ultra', '용량': '2~8kWh 확장 가능', '가격': '€669(기본 유닛)' },
+          { '배터리': 'EcoFlow STREAM Ultra', '용량': '모듈형/확장 가능(현재 구성 확인 필요)', '가격': '$1,499(정가 $1,599), 10년 보증, 70% 용량 유지 기준 6,000회 충방전' },
         ],
         affiliateLinks: [
           { label: 'BLUETTI AC180 가격 확인 →', url: 'https://www.bluettipower.com/products/ac180', productName: 'BLUETTI AC180', productCategory: 'Balcony solar battery' },
@@ -2259,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Jackery HomePower 2000 Ultra 가격 확인 →', url: 'https://eu.jackery.com/products/homepower-2000-ultra', productName: 'Jackery HomePower 2000 Ultra', productCategory: 'Balcony solar battery' },
           { label: 'EcoFlow STREAM Ultra 가격 확인 →', url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar battery' },
         ],
-        note: '제품 링크이며 현재 제휴 관계는 없습니다 — 제조사 공식 제품 페이지로 연결되는 단순 링크입니다. Anker SOLIX와 ALLPOWERS는 이 표에 포함하지 않았습니다. 위와 동일한 이중 출처 기준으로 현재 용량과 가격을 검증할 수 없었으므로 임시 수치를 게시하지 않습니다.',
+        note: '제품 링크이며 현재 제휴 관계는 없습니다 — 제조사 공식 제품 페이지로 연결되는 단순 링크입니다. Anker SOLIX와 ALLPOWERS는 이 표에 포함하지 않았습니다. 위와 동일한 이중 출처 기준으로 현재 용량과 가격을 검증할 수 없었으므로 임시 수치를 게시하지 않습니다. 가격은 2026년 12월 15일 각 제조사 제품 페이지에서 확인했습니다. BLUETTI AC180과 EcoFlow STREAM Ultra 목록은 재고 제한(품절 또는 예약 주문)을 표시했고, Jackery 기본 유닛은 품절로 표시되었습니다. EcoFlow는 STREAM Ultra를 유닛당 1.92kWh, 최대 11.52kWh까지 확장 가능하다고 안내합니다. Zendure 가격은 국가와 번들에 따라 달라 다시 확인하지 않았습니다.',
       },
       whoShouldDoThis: {
         id: 'who-should-do-this',
@@ -2289,7 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '로컬 LLM을 구동하면 전기 요금이 얼마나 나옵니까?',
-            a: '적당한 사용(300W GPU를 하루 4시간 가동)의 경우, 미국에서 18.4센트/kWh 기준 월 약 $6.60, 독일에서는 요금제에 따라 월 약 €11~15입니다. 450W 카드로 24시간 무거운 사용을 할 경우, 미국에서는 월 $60에 더 가까워집니다.',
+            a: '적당한 사용(300W GPU를 하루 4시간 가동)의 경우, 미국에서 18.2센트/kWh 기준 월 약 $6.54, 독일에서는 요금제에 따라 월 약 €13.40입니다. 450W 카드로 24시간 무거운 사용을 할 경우, 미국에서는 월 $59에 더 가까워집니다.',
           },
           {
             q: 'GPU의 대기 전력이 전기 요금에 영향을 줍니까?',
@@ -2309,7 +2326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 AI 용도로는 Mac mini M6가 RTX 4090보다 운영 비용이 저렴합니까?',
-            a: '상당히 저렴합니다. Mac mini M6는 대기 시 5W 미만, 추론 시 최대 약 55–74W를 소비하는 반면, RTX 4090은 대기 시 20~33W, 부하 시 최대 450W를 소비합니다 — 하루 4시간 사용 기준으로 Mac Mini는 미국에서 월 약 $1.44, RTX 4090은 약 $6.60가 들며, 더 무겁고 더 오래 지속되는 워크로드에서는 이 격차가 크게 벌어집니다.',
+            a: '상당히 저렴합니다. Mac mini M6는 대기 시 5W 미만, 지속 부하 시 최대 약 55–74W를 소비하는 반면, RTX 4090은 대기 시 20~33W, 부하 시 최대 450W를 소비합니다 — 하루 4시간 사용 기준으로 Mac Mini는 미국에서 월 약 $1.44, RTX 4090은 약 $6.54가 들며, 더 무겁고 더 오래 지속되는 워크로드에서는 이 격차가 크게 벌어집니다.',
           },
           {
             q: '프랑스는 발코니 태양광의 출력 상한선이 독일과 다릅니까?',
@@ -2325,11 +2342,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         links: [
-          { url: 'https://www.chooseenergy.com/electricity-rates-by-state/', title: 'Electricity Rates by State (2026)', description: '이 가이드에서 사용한 약 18.4센트/kWh 전국 평균을 포함한 미국 주별 가정용 전기 요금 데이터.' },
-          { url: 'https://www.stromauskunft.de/strompreise/', title: 'Aktuelle Strompreise (Stromauskunft.de)', description: '신규 고객 요금제, 평균, 기본 공급(Grundversorgung) 요금에 걸친 독일 가정용 전기 요금 데이터.' },
+          { url: 'https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a', title: 'EIA Electric Power Monthly, Table 5.6.A', description: '미국 가정용 전기 평균 소매 가격: 2026년 9월 18.17¢/kWh(2026년 11월 24일 발표).' },
+          { url: 'https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf', title: 'BDEW Strompreisanalyse Oktober 2026', description: '독일 가구 평균 전기요금(2026년 현재까지): 37.3 ct/kWh(연 3,500kWh 기준).' },
           { url: 'https://www.techpowerup.com/306765/nvidia-geforce-rtx-4070-has-an-average-gaming-power-draw-of-186-w', title: 'NVIDIA GeForce RTX 4070 Power Draw', description: 'NVIDIA가 자체 공개한 RTX 4070의 소비 전력 수치(대기, 동영상 재생, 평균 게이밍)에 대한 TechPowerUp의 보도.' },
           { url: 'https://www.xda-developers.com/run-local-llms-one-worlds-priciest-energy-markets/', title: 'Running Local LLMs in a High-Cost Energy Market', description: 'Mac mini M4의 대기 및 추론 소비 전력, 다중 유닛 클러스터 소비 전력에 대한 독립적인 측정.' },
-          { url: 'https://de.bluettipower.eu/blogs/solarstrom/balkonkraftwerk-800w-ertrag-pro-tag', title: 'Balkonkraftwerk 800W Ertrag pro Tag', description: '계절별 800W 발코니 태양광 시스템의 하루 발전량에 관한 독일 시장 데이터.' },
+          { url: 'https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html', title: 'Notebookcheck: Apple Mac mini 2026 (M6) review', description: '측정값: 대기 2.1~2.4W, 스트레스 테스트 시 콘센트 기준 평균 36.6W, 최대 74.3W.' },
+          { url: 'https://www.notebookcheck.net/M5-Max-with-inconsistent-performance-and-throttling-issues-Apple-MacBook-Pro-14-Review.1246064.0.html', title: 'Notebookcheck: MacBook Pro 14 (M5 Max) review', description: 'CPU+GPU 스트레스 테스트: 고성능 모드에서 피크 96W, 지속 약 42W.' },
+          { url: 'https://re.jrc.ec.europa.eu/pvg_tools/en/', title: 'PVGIS (European Commission JRC)', description: '슈투트가르트, 남향 35°, 0.8kWp의 월간 발전량: 5~8월 약 3.1~3.5kWh/일, 11~1월 약 1.1~1.4kWh/일.' },
           { url: 'https://eu.zendure.com/products/solarflow-hub2000-balcony-power-plant', title: 'Zendure SolarFlow Hub 2000 — 공식 제품 페이지', description: 'Hub 2000과 그 확장 배터리의 공식 용량 및 가격 정보.' },
           { url: 'https://eu.jackery.com/products/homepower-2000-ultra', title: 'Jackery HomePower 2000 Ultra — 공식 제품 페이지', description: 'HomePower 2000 Ultra의 공식 용량, 가격, 확장 사양.' },
           { url: 'https://www.bluettipower.com/products/ac180', title: 'BLUETTI AC180 — 공식 제품 페이지', description: '휴대용 전원 AC180의 공식 용량 및 가격 정보.' },
@@ -2352,7 +2371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': '로컬 LLM의 전기 요금은 얼마이며, 발코니 태양광으로 상쇄할 수 있을까 (2026)',
       'description': '로컬 LLM 전기 요금 계산: RTX 4090/3090/4070과 Mac mini M6의 전력 소비, 미국과 독일의 월 비용, 800W 발코니 태양광 시스템으로 상쇄할 수 있는지 여부.',
       'datePublished': '2026-09-01',
-      'dateModified': '2026-09-25',
+      'dateModified': '2026-12-15',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',

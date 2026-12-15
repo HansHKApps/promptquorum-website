@@ -19,7 +19,9 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // verified 2026-09-18
   price: 'free',
   hardware: { ramGb: null, vramGb: 3, cpuOnly: true }, // README: as little as 3 GB VRAM on budget GPUs (Tesla P4, GTX 1060), 6 GB recommended for full ASR+TTS together; CPU-only mode is supported but not optimized, verified 2026-09-18
-  stars: 510, // github.com/toverainc/willow-inference-server, verified 2026-09-18
+  stars: 513, // github.com/toverainc/willow-inference-server, GitHub API read 2026-12-15
+  installEffort: 'terminal-setup', // README: clone, ./deps/ubuntu.sh, ./utils.sh install / gen-cert / run (builds Docker images locally; prebuilt containers only planned for 1.0), no Releases assets, read 2026-12-15
+  installEvidence: 'README install section (./deps/ubuntu.sh, ./utils.sh install, gen-cert, run); repository has no tagged releases or binaries; read 2026-12-15',
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['audio', 'phone'],
@@ -38,7 +40,7 @@ export const app: ToolRecord = {
   reviewSlug: 'willow-inference-server-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { voiceCloning: true, streaming: true, realtime: true, apiServer: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-02-12', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-02-12', // GitHub API pushed_at + commits list (no tagged releases), re-read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/toverainc/willow-inference-server',
 }

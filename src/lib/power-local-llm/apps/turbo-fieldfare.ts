@@ -19,13 +19,13 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: 2, vramGb: null, cpuOnly: false }, // documented target: Gemma 4 26B-A4B inference in ~2 GB unified memory on any M-series MacBook, verified 2026-09-18
-  stars: 6768, // github.com/drumih/turbo-fieldfare, verified via GitHub API 2026-09-18
+  stars: 7502, // github.com/drumih/turbo-fieldfare, verified via GitHub API 2026-09-18
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'serve'],
   url: 'github.com/drumih/turbo-fieldfare',
   installEffort: 'terminal-setup', // see InstallEffortKey in ./types.ts
-  installEvidence: 'README: "On the first run, Swift Package Manager downloads and builds the Swift packages"; Releases 0.9.1 ships no binary assets. checked 2026-10-09',
+  installEvidence: 'README: "On the first run, Swift Package Manager downloads and builds the Swift packages"; Releases 0.9.2 to 0.10.1 are source-only with no binary assets (Scripts/build_app.sh builds a double-clickable app locally). checked 2026-12-15',
   reviewSlug: 'turbo-fieldfare-review', // dedicated PromptQuorum review — added 2026-09-19
   tagline: {
     en: 'Native Swift and Metal runtime that runs Gemma 4 26B-A4B locally in about 2 GB of RAM on any M-series MacBook',
@@ -40,7 +40,8 @@ export const app: ToolRecord = {
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { appleSilicon: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  pqReview: { date: '2026-12-15', version: '0.10.1', versionSourceUrl: 'https://github.com/drumih/turbo-fieldfare/releases/tag/0.10.1' },
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-11-24', // GitHub API: release 0.10.1 and last push both 2026-11-24, read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/drumih/turbo-fieldfare',
 }

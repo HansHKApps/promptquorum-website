@@ -798,7 +798,7 @@
       "images": []
     },
     "open-webui-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -8231,7 +8231,7 @@
       "images": []
     },
     "autogpt-local-review-2026": {
-      "dateModified": "2026-09-20",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8375,7 +8375,7 @@
       "images": []
     },
     "openclaw-review": {
-      "dateModified": "2026-09-20",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -15220,7 +15220,7 @@
       "images": []
     },
     "willow-inference-server-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
