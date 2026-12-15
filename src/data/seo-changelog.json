@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -106512,6 +106512,181 @@
       "ctr": 0.007352941176470588,
       "period": "2026-09-17..2026-12-15"
     },
+    "deployedAt": null
+  },
+  {
+    "id": "2d504ee4-c93d-47aa-8c46-cc16b44dfc2d",
+    "slug": "/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:38.770Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "FriedrichAI Review: Offline Windows AI on Steam",
+        "new": "FriedrichAI Review: Offline Windows AI Assistant on Steam"
+      },
+      {
+        "field": "metaDescription",
+        "old": "FriedrichAI review: a paid offline AI assistant for Windows sold on Steam, with local memory, image/video/audio packs, no account. Hardware, privacy, limits.",
+        "new": "FriedrichAI review: paid offline AI assistant for Windows on Steam, with local memory, image/video/audio packs, no account. Hardware, privacy, limits."
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai",
+      "friedrichai: offline ai",
+      "friedrich ai"
+    ],
+    "baseline": {
+      "position": 7.06,
+      "impressions": 145,
+      "clicks": 4,
+      "ctr": 0.027586206896551724,
+      "period": "28d to 2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1bfd88da-93a0-4d33-903b-f1a24cd7e441",
+    "slug": "/de/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:38.894Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "FriedrichAI-Rezension: ein kostenpflichtiger Offline-KI-Assistent für Windows auf Steam mit lokalem Gedächtnis, Bild-/Video-/Audiopaketen, ohne Konto. Hardware, Datenschutz, Grenzen.",
+        "new": "FriedrichAI-Rezension: Offline-KI-Assistent für Windows auf Steam mit lokalem Gedächtnis, Medienpaketen, ohne Konto. Hardware, Datenschutz, Grenzen."
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0bfffa3e-5e5e-4145-a8bc-2628a31f89bc",
+    "slug": "/es/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:39.027Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Análisis de FriedrichAI: asistente de IA offline de pago para Windows en Steam, con memoria local, paquetes de imagen/vídeo/audio y sin cuenta. Hardware y privacidad.",
+        "new": "Análisis de FriedrichAI: asistente de IA offline para Windows en Steam, memoria local, paquetes de imagen/vídeo/audio, sin cuenta. Hardware y privacidad."
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "56595a05-94e2-4cbc-abdb-0b33dacef3d5",
+    "slug": "/fr/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:39.155Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Avis FriedrichAI : assistant IA hors ligne payant pour Windows, vendu sur Steam, avec mémoire locale, packs image/vidéo/audio, sans compte. Matériel, confidentialité, limites.",
+        "new": "Avis FriedrichAI : assistant IA hors ligne pour Windows sur Steam, mémoire locale, packs image/vidéo/audio, sans compte. Matériel et confidentialité."
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "13015b97-4753-458f-88f8-22161249f64a",
+    "slug": "/ja/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:39.281Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "FriedrichAIレビュー:SteamのオフラインWindows向けAI",
+        "new": "FriedrichAIレビュー:Steam版オフラインAI"
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "9f7f4c5e-1c32-4520-be63-ee64ece40a4f",
+    "slug": "/pt/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:39.408Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Análise do FriedrichAI: assistente de IA offline para Windows vendido na Steam, com memória local, pacotes de imagem/vídeo/áudio e sem conta. Hardware, privacidade e limites.",
+        "new": "Análise do FriedrichAI: assistente de IA offline para Windows na Steam, memória local, pacotes de imagem/vídeo/áudio, sem conta. Hardware e privacidade."
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b19b6ad8-6929-4087-a70c-30148bbc6d6f",
+    "slug": "/ar/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:39.539Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "مراجعة FriedrichAI: ذكاء اصطناعي لويندوز دون اتصال على Steam",
+        "new": "مراجعة FriedrichAI: ذكاء اصطناعي لويندوز دون اتصال"
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "faf4c4b3-b5b1-454a-966c-06a43a4e430e",
+    "slug": "/zh/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:39.665Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "FriedrichAI 评测:Steam 上的离线 Windows AI",
+        "new": "FriedrichAI 评测:Steam 离线 AI 助手"
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5f769212-7316-4136-9bd9-7938b3da0b41",
+    "slug": "/ko/power-local-llm/friedrichai-review",
+    "date": "2026-12-15T18:08:39.792Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "FriedrichAI 리뷰: 로컬 메모리와 이미지·영상·오디오 팩을 갖추고 계정 없이 쓰는, Steam에서 판매하는 유료 오프라인 Windows AI 어시스턴트입니다. 하드웨어, 개인정보, 한계를 정리했습니다.",
+        "new": "FriedrichAI 리뷰: 로컬 메모리와 이미지·영상·오디오 팩을 갖춘 Steam의 유료 오프라인 Windows AI 어시스턴트. 하드웨어, 개인정보, 한계를 정리했습니다."
+      }
+    ],
+    "reason": "Data-free meta review (GSC: brand queries only, no target query with 50+ impressions): bring seoTitle/metaDescription inside locale budgets during the 2026-12-15 full refresh.",
+    "queries": [
+      "friedrichai"
+    ],
+    "baseline": null,
     "deployedAt": null
   }
 ]
