@@ -19,7 +19,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // a ~5 MB Rust/WebGPU inference server for GGUF/SafeTensors models — footprint depends entirely on the loaded model, verified 2026-09-18
-  stars: 5890, // github.com/Michael-A-Kuykendall/shimmy, verified via GitHub API 2026-09-18
+  stars: 6054, // github.com/Michael-A-Kuykendall/shimmy, verified via GitHub API 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'serve'],
@@ -36,9 +36,10 @@ export const app: ToolRecord = {
     ko: 'Python이나 llama.cpp 없이 로컬 GGUF·SafeTensors 모델을 제공하는, 순수 Rust로 작성된 단일 바이너리 OpenAI 호환 추론 서버',
   },
   reviewSlug: 'shimmy-review', // dedicated PromptQuorum review — added 2026-09-19
+  pqReview: { date: '2026-12-15', version: 'v2.6.7', versionSourceUrl: 'https://github.com/Michael-A-Kuykendall/shimmy/releases/tag/v2.6.7' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-11-12', // GitHub latest release, read 2026-12-12
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-11-12', // GitHub latest release v2.6.7 (push 2026-11-12), read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/Michael-A-Kuykendall/shimmy/releases',
 }
