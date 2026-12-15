@@ -7,15 +7,15 @@ export const app: ToolRecord = {
   slug: 'intentkit',
   name: 'IntentKit',
   categories: ['multi-agent-orchestration', 'agent-frameworks', 'autonomous-agents'],
-  interfaces: ['cli', 'library'],
+  interfaces: ['web', 'cli'], // v4: Go server with single-user web UI and HTTP API; pip library retired in 4.0.0, checked 2026-12-15
   locality: 'hybrid', // self-hosted (Docker/Python), but the agent cluster itself is built as a cloud-facing service — verified 2026-09-18
-  platforms: ['mac', 'win', 'linux'], // ships with Docker + docker-compose plus a Python library install path, verified 2026-09-18
-  worksWith: ['OpenAI API', 'Anthropic API', 'Twitter/X', 'Telegram'],
+  platforms: ['mac', 'win', 'linux'], // v4: Docker Compose deployment (pip distribution retired in 4.0.0), checked 2026-12-15
+  worksWith: ['OpenRouter', 'Telegram', 'Slack', 'WeChat', 'Lark'], // README 2026-12-15: model provider key (example OPENROUTER_API_KEY); channels Telegram, WeChat, Slack, Lark
   engine: 'external',
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // an agent-orchestration cluster that calls out to configured LLM providers rather than running inference itself, verified 2026-09-18
-  stars: 6511, // github.com/crestalnetwork/intentkit, verified via GitHub API 2026-09-18
+  stars: 6510, // github.com/crestalnetwork/intentkit, verified via GitHub API 2026-09-18
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['agent', 'build'],
@@ -32,11 +32,13 @@ export const app: ToolRecord = {
     ko: '내장 API 엔드포인트를 갖춘 셀프호스팅 오픈소스 에이전트 클러스터로, 협업하는 AI 에이전트 팀을 구축하고 운영',
   },
   mcpSupport: true, // repo's GitHub navigation lists an MCP Registry for integrating external tools — verified 2026-09-18
+  installEffort: 'terminal-setup', // see InstallEffortKey in ./types.ts
+  installEvidence: 'README (checked 2026-12-15): cp .env.example .env, set a model provider key, then docker compose up -d --build --wait on PostgreSQL, Redis and S3-compatible storage; no installer binary',
   reviewSlug: 'intentkit-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v2.6.3', versionSourceUrl: 'https://github.com/crestalnetwork/intentkit/releases/tag/v2.6.3' },
+  pqReview: { date: '2026-12-15', version: 'v4.0.12', versionSourceUrl: 'https://github.com/crestalnetwork/intentkit/releases/tag/v4.0.12' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { multiAgent: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-09-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-14', // GitHub API: release v4.0.12 and last push both 2026-12-14, read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/crestalnetwork/intentkit',
 }

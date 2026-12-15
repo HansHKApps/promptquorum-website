@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://exprism.app/en/about/exprism/', // "French desktop application"; publisher Maxime Berthet, country France (owner confirmed FR 2026-12-15)
   mcpSupport: false,
   compare: { noteApp: 'Built-in notes (plain files)', localLlm: true }, // verified 2026-12-15: exprism.app/en/features/local-ai/
-  verdict: 'A one-person creator workspace with local AI that works offline; closed source, Early Access and no update listed since September.',
+  verdict: 'A one-person creator workspace with local AI that works offline; closed source, Early Access, last update September 2026.',
   reviewSlug: 'exprism-review',
   pqReview: {
     date: '2026-12-15',
@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://exprism.app/en/changelog/',
   },
   lastVerifiedDate: '2026-12-15',
+  staleWarningSnoozeUntil: '2027-03-15', // owner 2026-12-15: founder says it is alive and will update; no stale banner until then
   lastUpstreamUpdate: '2026-09-01',
   lastUpstreamUpdateSource: 'https://exprism.app/en/changelog/',
 }

@@ -2,7 +2,7 @@
 // Slug: local-ai-geetmark-review
 // Companion to: pocketpal-ai-review, off-grid-ai-review, tokforge-review, private-mind-review,
 // best-local-llm-apps-android-2026
-// Sources: the Google Play listing and the developer's website, checked 2026-10-09 — no hands-on testing.
+// Sources: the Google Play listing and the developer's website, checked 2026-12-15 — no hands-on testing.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -11,17 +11,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    last_full_refresh: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-en.webp',
     title: 'Local AI: Offline Chat & Image Review: Free Android App with Stable Diffusion and Prompt Toolkits',
-    seoTitle: 'Local AI: Offline Chat & Image Review (Android)',
+    seoTitle: 'Local AI: Offline Chat & Image Review for Android',
     intro:
-      'Local AI: Offline Chat & Image is a free Android app published on Google Play by [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) that runs language models and Stable Diffusion image generation on the phone, plus 15 built-in prompt toolkits for writing, coding, study and business tasks. It carries a "Contains ads" label, the source code is not published, and no license is stated. This review is based on the Google Play listing and the developer\'s website at [localai.appsgm.com](https://localai.appsgm.com/), checked on 9 October 2026; PromptQuorum has not tested the app hands-on. It is unrelated to the open-source LocalAI server project.',
+      'Local AI: Offline Chat & Image is a free Android app published on Google Play by [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) that runs language models and Stable Diffusion image generation on the phone, plus 15 built-in prompt toolkits for writing, coding, study and business tasks. It carries a "Contains ads" label, the source code is not published, and no license is stated. This review is based on the Google Play listing and the developer\'s website at [localai.appsgm.com](https://localai.appsgm.com/), read on 15 December 2026; PromptQuorum has not tested the app hands-on. It is unrelated to the open-source LocalAI server project.',
     metaDescription:
-      'Local AI: Offline Chat & Image review: a free Android app with 20+ offline models, Stable Diffusion images and 15 prompt toolkits. Ads, privacy and limits.',
+      'Local AI: Offline Chat & Image review: free Android app with 20+ offline models, Stable Diffusion images and 15 prompt toolkits. Ads, privacy, limits.',
     twitterDescription:
       'Local AI: Offline Chat & Image review: free Android app for offline chat and Stable Diffusion images with 15 prompt toolkits. Contains ads, closed source, license not stated.',
     audience:
@@ -42,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
     leadAnswerBlock:
-      '**Local AI: Offline Chat & Image by GeetMark is a free Android app that runs language models and Stable Diffusion on the device and adds 15 prompt toolkits, with no account or API key.** Its Google Play listing declares that no data is collected or shared, but it also carries a "Contains ads" label. The source code is not published and the license is not stated; the Play listing data gives the version as 26.10.11 as of 9 October 2026.',
+      '**Local AI: Offline Chat & Image by GeetMark is a free Android app that runs language models and Stable Diffusion on the device and adds 15 prompt toolkits, with no account or API key.** Its Google Play listing declares that no data is collected or shared, but it also carries a "Contains ads" label. The source code is not published and the license is not stated; the Play listing data gives the version as 26.10.11 on 15 December 2026.',
     quickAnswerTop: {
       en: {
         question: 'Is Local AI: Offline Chat & Image free and does it run offline?',
@@ -52,9 +53,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Free on [Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai); there is no iPhone version, and no desktop version is listed for this app on Google Play (the developer\'s website separately advertises a Windows, macOS and Linux app whose download could not be verified).',
           'Chat with 20+ language models from 1B to 22B parameters, or generate images with Stable Diffusion (text-to-image, image-to-image, inpainting).',
           'Extras: 15 prompt toolkits ("Labs") such as Study, Code, Writing and Interview, plus LoRA support and an image upscaler.',
-          'As checked on 9 October 2026: 5K+ Google Play downloads, released on 4 April 2026 and last updated on 30 September 2026.',
+          'Read on 15 December 2026: 10K+ Google Play downloads, released on 4 April 2026 and with its latest update on 30 September 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -94,12 +95,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Price and license: free with ads; no license text and no public source repository were found.',
           'Scope: 20+ chat models (1B to 22B parameters), Stable Diffusion with LoRA and .safetensors support, a local model manager, embeddings and an upscaler.',
           'Hardware: the listing recommends 4 GB+ of RAM, 2 to 15 GB of storage and a Snapdragon 8 Gen 1 or newer for best speed, with CPU and GPU fallback.',
-          'Signals as checked on 9 October 2026: version 26.10.11, 5K+ downloads, Android 8.0 or newer, rated for all ages (USK).',
+          'Signals read on 15 December 2026: version 26.10.11, 10K+ downloads, Android 8.0 or newer, rated for all ages (USK).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the Google Play listing and the developer\'s website, checked on 9 October 2026. Capabilities are the developer\'s own description, and PromptQuorum has not tested or benchmarked the app.',
+            text: 'This review is based on the Google Play listing and the developer\'s website, read on 15 December 2026. Capabilities are the developer\'s own description, and PromptQuorum has not tested or benchmarked the app.',
           },
         ],
       },
@@ -136,7 +137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': 'Not published',
           },
         ],
-        note: 'Version as verified on 9 October 2026: 26.10.11, read from the Play listing\'s app data; the last Play update was on 30 September 2026.',
+        note: 'Version read on 15 December 2026: 26.10.11, read from the Play listing\'s app data; the last Play update was on 30 September 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -192,6 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The Google Play Data safety section declares "No data collected" and "No data shared with third parties", and the description calls the app "fully offline — no cloud, no tracking".** The same listing carries a "Contains ads" label.',
           'The developer\'s [Android privacy policy](https://localai.appsgm.com/policy/android) is written for a product it calls "Local AI Hub Android" and lists optional crash reports and basic device information, and it says models are downloaded from sources such as Hugging Face and Civitai. These statements are the developer\'s declarations, not audit results, and because the source is not published none of them can be checked against code.',
+          'The same policy page, which is written for "Local AI Hub Android", also lists the permissions requested: storage, internet (optional, for model downloads), camera (for inpainting and upscaling) and notifications. Its terms grant a personal, non-commercial license to use the app, say you own the content it generates and make you responsible for each downloaded model\'s own license.',
         ],
         callouts: [
           {
@@ -267,8 +269,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Off Grid AI](/power-local-llm/off-grid-ai-review)',
-            'Platforms': 'Android, iOS, Mac, Windows',
-            'Price / license': 'Freemium / MIT',
+            'Platforms': 'Android, iOS, Mac, Windows, Linux',
+            'Price / license': 'Freemium / MIT (mobile), AGPL-3.0 (desktop)',
             'Key difference': 'Offline chat with vision, voice and document chat',
           },
           {
@@ -314,20 +316,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How does it compare with PocketPal AI?',
             a: 'PocketPal AI is a free MIT-licensed chat client on iOS and Android, while this app is closed source with ads and adds Stable Diffusion images and prompt toolkits on Android only.',
           },
+          {
+            q: 'How is it rated on Google Play?',
+            a: 'On 15 December 2026, Google Play shows an average of 2.5 stars from 84 ratings. These are users\' opinions in the store, not PromptQuorum findings.',
+          },
+          {
+            q: 'Can I use it for commercial work?',
+            a: 'The terms on the developer\'s policy page, written for "Local AI Hub Android", grant a personal, non-commercial license to use the app and say you own what it generates, while you must follow each downloaded model\'s own license. Read the terms and the model licenses before commercial use; this is not legal advice.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Local AI: Offline Chat & Image offers offline chat, Stable Diffusion image generation and 15 prompt toolkits in one free Android app, with a Data safety section that declares no data collected. Against that, the app carries ads, the source is not published and no license is stated, the model list, engine and version are not shown, the install base is small at 5K+, and nothing here has been tested hands-on. It suits Android users who want a free all-in-one offline app and accept those terms; readers who want auditable code can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
+          'Local AI: Offline Chat & Image offers offline chat, Stable Diffusion image generation and 15 prompt toolkits in one free Android app, with a Data safety section that declares no data collected. Against that, the app carries ads, the source is not published and no license is stated, the model list, engine and version are not shown, the install base is small at 10K+, and nothing here has been tested hands-on. It suits Android users who want a free all-in-one offline app and accept those terms; readers who want auditable code can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Local AI: Offline Chat & Image on Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — description, Data safety section, ads label, download count and dates, checked 9 October 2026.',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — the developer\'s website, its [Android privacy policy](https://localai.appsgm.com/policy/android), and its apps and download pages, checked 9 October 2026.',
+          '[Local AI: Offline Chat & Image on Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — description, Data safety section, ads label, download count and dates, read 15 December 2026.',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — the developer\'s website, its [Android privacy policy](https://localai.appsgm.com/policy/android), and its apps and download pages, read 15 December 2026.',
         ],
       },
       relatedReading: {
@@ -351,8 +361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-ai-geetmark-review',
       inLanguage: 'en',
       datePublished: '2026-10-09',
-      dateModified: '2026-10-09',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-15',
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -378,15 +387,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-de.webp',
     title: 'Local AI: Offline Chat & Image im Test: kostenlose Android-App mit Stable Diffusion und Prompt-Toolkits',
     seoTitle: 'Local AI: Offline Chat & Image im Test (Android)',
-    intro: 'Local AI: Offline Chat & Image ist eine kostenlose Android-App, die bei Google Play von [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) veröffentlicht wird. Sie führt Sprachmodelle und Stable-Diffusion-Bildgenerierung auf dem Smartphone aus und bringt 15 integrierte Prompt-Toolkits für Schreib-, Programmier-, Lern- und Business-Aufgaben mit. Der Eintrag trägt den Hinweis „Enthält Werbung“, der Quellcode ist nicht veröffentlicht, und eine Lizenz wird nicht genannt. Dieser Test beruht auf dem Google-Play-Eintrag und der Website des Entwicklers unter [localai.appsgm.com](https://localai.appsgm.com/), geprüft am 9. Oktober 2026; PromptQuorum hat die App nicht selbst getestet. Mit dem quelloffenen LocalAI-Serverprojekt hat sie nichts zu tun.',
-    metaDescription: 'Local AI: Offline Chat & Image im Test: kostenlose Android-App mit über 20 Offline-Modellen, Stable-Diffusion-Bildern und 15 Prompt-Toolkits. Werbung, Datenschutz, Grenzen.',
+    intro: 'Local AI: Offline Chat & Image ist eine kostenlose Android-App, die bei Google Play von [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) veröffentlicht wird. Sie führt Sprachmodelle und Stable-Diffusion-Bildgenerierung auf dem Smartphone aus und bringt 15 integrierte Prompt-Toolkits für Schreib-, Programmier-, Lern- und Business-Aufgaben mit. Der Eintrag trägt den Hinweis „Enthält Werbung“, der Quellcode ist nicht veröffentlicht, und eine Lizenz wird nicht genannt. Dieser Test beruht auf dem Google-Play-Eintrag und der Website des Entwicklers unter [localai.appsgm.com](https://localai.appsgm.com/), geprüft am 15. Dezember 2026; PromptQuorum hat die App nicht selbst getestet. Mit dem quelloffenen LocalAI-Serverprojekt hat sie nichts zu tun.',
+    metaDescription: 'Local AI: Offline Chat & Image im Test: kostenlose Android-App mit 20+ Offline-Modellen, Stable-Diffusion-Bildern, 15 Prompt-Toolkits. Werbung, Datenschutz',
     twitterDescription: 'Local AI: Offline Chat & Image im Test: kostenlose Android-App für Offline-Chat und Stable-Diffusion-Bilder mit 15 Prompt-Toolkits. Enthält Werbung, Closed Source, Lizenz nicht angegeben.',
     audience: 'Android-Nutzer, die eine kostenlose Offline-Chat- und Bild-App mit fertigen Prompt-Toolkits suchen und wissen müssen, was die Quellen bestätigen, was der Entwickler nur behauptet und was sich nicht überprüfen ließ.',
     readTime: '8 Min. Lesezeit',
@@ -404,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**Local AI: Offline Chat & Image von GeetMark ist eine kostenlose Android-App, die Sprachmodelle und Stable Diffusion auf dem Gerät ausführt und 15 Prompt-Toolkits ergänzt, ohne Konto und ohne API-Schlüssel.** Der Google-Play-Eintrag erklärt, dass keine Daten erhoben oder weitergegeben werden, trägt aber zugleich den Hinweis „Enthält Werbung“. Der Quellcode ist nicht veröffentlicht und die Lizenz nicht angegeben; die Versionsnummer lautet laut Play-Eintragsdaten 26.10.11 (Stand 9. Oktober 2026).',
+    leadAnswerBlock: '**Local AI: Offline Chat & Image von GeetMark ist eine kostenlose Android-App, die Sprachmodelle und Stable Diffusion auf dem Gerät ausführt und 15 Prompt-Toolkits ergänzt, ohne Konto und ohne API-Schlüssel.** Der Google-Play-Eintrag erklärt, dass keine Daten erhoben oder weitergegeben werden, trägt aber zugleich den Hinweis „Enthält Werbung“. Der Quellcode ist nicht veröffentlicht und die Lizenz nicht angegeben; die Versionsnummer lautet laut Play-Eintragsdaten 26.10.11 (Stand 15. Dezember 2026).',
     quickAnswerTop: {
       de: {
         question: 'Ist Local AI: Offline Chat & Image kostenlos, und läuft es offline?',
@@ -413,9 +422,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai); eine iPhone-Version gibt es nicht, und für diese App ist bei Google Play keine Desktop-Version aufgeführt (die Website des Entwicklers bewirbt separat eine App für Windows, macOS und Linux, deren Download sich nicht überprüfen ließ).',
           'Chat mit über 20 Sprachmodellen von 1 bis 22 Milliarden Parametern oder Bildgenerierung mit Stable Diffusion (Text-zu-Bild, Bild-zu-Bild, Inpainting).',
           'Extras: 15 Prompt-Toolkits („Labs“) wie Study, Code, Writing und Interview sowie LoRA-Unterstützung und ein Bild-Upscaler.',
-          'Geprüft am 9. Oktober 2026: über 5.000 Downloads bei Google Play, veröffentlicht am 4. April 2026 und zuletzt aktualisiert am 30. September 2026.',
+          'Geprüft am 15. Dezember 2026: über 10.000 Downloads bei Google Play, veröffentlicht am 4. April 2026 und zuletzt aktualisiert am 30. September 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -500,12 +509,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preis und Lizenz: kostenlos mit Werbung; weder ein Lizenztext noch ein öffentliches Quellcode-Repository wurden gefunden.',
           'Umfang: über 20 Chat-Modelle (1 bis 22 Milliarden Parameter), Stable Diffusion mit LoRA- und .safetensors-Unterstützung, ein lokaler Modell-Manager, Embeddings und ein Upscaler.',
           'Hardware: Der Eintrag empfiehlt mindestens 4 GB RAM, 2 bis 15 GB Speicherplatz und für die beste Geschwindigkeit einen Snapdragon 8 Gen 1 oder neuer, mit CPU- und GPU-Ausweichpfad.',
-          'Angaben, geprüft am 9. Oktober 2026: Version 26.10.11, über 5.000 Downloads, Android 8.0 oder neuer, für alle Altersstufen freigegeben (USK).',
+          'Angaben, geprüft am 15. Dezember 2026: Version 26.10.11, über 10.000 Downloads, Android 8.0 oder neuer, für alle Altersstufen freigegeben (USK).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Dieser Test beruht auf dem Google-Play-Eintrag und der Website des Entwicklers, geprüft am 9. Oktober 2026. Die Funktionen sind die Selbstbeschreibung des Entwicklers; PromptQuorum hat die App weder getestet noch Benchmarks durchgeführt.',
+            text: 'Dieser Test beruht auf dem Google-Play-Eintrag und der Website des Entwicklers, geprüft am 15. Dezember 2026. Die Funktionen sind die Selbstbeschreibung des Entwicklers; PromptQuorum hat die App weder getestet noch Benchmarks durchgeführt.',
           },
         ],
       },
@@ -542,7 +551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: 'Nicht veröffentlicht',
           },
         ],
-        note: 'Version, geprüft am 9. Oktober 2026: 26.10.11, aus den App-Daten des Play-Eintrags; die letzte Play-Aktualisierung war am 30. September 2026.',
+        note: 'Version, geprüft am 15. Dezember 2026: 26.10.11, aus den App-Daten des Play-Eintrags; die letzte Play-Aktualisierung war am 30. September 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -598,6 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Der Abschnitt „Datensicherheit“ bei Google Play erklärt „Keine Daten erhoben“ und „Keine Daten an Dritte weitergegeben“, und die Beschreibung nennt die App „vollständig offline – keine Cloud, kein Tracking“.** Derselbe Eintrag trägt den Hinweis „Enthält Werbung“.',
           'Die [Datenschutzerklärung für Android](https://localai.appsgm.com/policy/android) des Entwicklers ist für ein Produkt namens „Local AI Hub Android“ verfasst, nennt optionale Absturzberichte und grundlegende Geräteinformationen und erklärt, dass Modelle aus Quellen wie Hugging Face und Civitai heruntergeladen werden. Das sind Selbstauskünfte des Entwicklers und keine Prüfergebnisse; da der Quellcode nicht veröffentlicht ist, lässt sich nichts davon am Code überprüfen.',
+          'Dieselbe Richtlinienseite, die für „Local AI Hub Android“ geschrieben ist, nennt außerdem die angeforderten Berechtigungen: Speicher, Internet (optional, für Modell-Downloads), Kamera (für Inpainting und Upscaling) und Benachrichtigungen. Ihre Bedingungen räumen eine persönliche, nicht kommerzielle Lizenz zur Nutzung der App ein, nennen Sie als Eigentümer der erzeugten Inhalte und machen Sie für die Lizenz jedes heruntergeladenen Modells verantwortlich.',
         ],
         callouts: [
           {
@@ -673,8 +683,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Off Grid AI](/de/power-local-llm/off-grid-ai-review)',
-            Plattformen: 'Android, iOS, Mac, Windows',
-            'Preis / Lizenz': 'Freemium / MIT',
+            Plattformen: 'Android, iOS, Mac, Windows, Linux',
+            'Preis / Lizenz': 'Freemium / MIT (mobil), AGPL-3.0 (Desktop)',
             Hauptunterschied: 'Offline-Chat mit Bildverständnis, Sprache und Dokumenten-Chat',
           },
           {
@@ -720,19 +730,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie schneidet sie im Vergleich zu PocketPal AI ab?',
             a: 'PocketPal AI ist ein kostenloser, MIT-lizenzierter Chat-Client für iOS und Android, während diese App Closed Source ist, Werbung enthält und nur für Android Stable-Diffusion-Bilder und Prompt-Toolkits ergänzt.',
           },
+          {
+            q: 'Wie wird die App bei Google Play bewertet?',
+            a: 'Am 15. Dezember 2026 zeigt Google Play durchschnittlich 2,5 Sterne aus 84 Bewertungen. Das sind Meinungen von Nutzern im Store, keine Ergebnisse von PromptQuorum.',
+          },
+          {
+            q: 'Darf ich die App für kommerzielle Zwecke nutzen?',
+            a: 'Die Bedingungen auf der Richtlinienseite des Entwicklers (geschrieben für „Local AI Hub Android“) räumen eine persönliche, nicht kommerzielle Lizenz zur Nutzung der App ein und nennen Sie als Eigentümer der erzeugten Inhalte; zugleich müssen Sie die Lizenz jedes heruntergeladenen Modells einhalten. Lesen Sie vor kommerzieller Nutzung die Bedingungen und die Modelllizenzen; das ist keine Rechtsberatung.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
-        content: 'Local AI: Offline Chat & Image bietet Offline-Chat, Stable-Diffusion-Bildgenerierung und 15 Prompt-Toolkits in einer kostenlosen Android-App, mit einem Abschnitt „Datensicherheit“, der keine erhobenen Daten angibt. Dem stehen Werbung, ein nicht veröffentlichter Quellcode ohne genannte Lizenz, nicht ausgewiesene Modellliste und Engine, eine kleine Nutzerbasis von über 5.000 Downloads und fehlende praktische Tests gegenüber. Sie eignet sich für Android-Nutzer, die eine kostenlose Offline-App für alles wollen und diese Bedingungen akzeptieren; wer prüfbaren Code möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
+        content: 'Local AI: Offline Chat & Image bietet Offline-Chat, Stable-Diffusion-Bildgenerierung und 15 Prompt-Toolkits in einer kostenlosen Android-App, mit einem Abschnitt „Datensicherheit“, der keine erhobenen Daten angibt. Dem stehen Werbung, ein nicht veröffentlichter Quellcode ohne genannte Lizenz, nicht ausgewiesene Modellliste und Engine, eine kleine Nutzerbasis von über 10.000 Downloads und fehlende praktische Tests gegenüber. Sie eignet sich für Android-Nutzer, die eine kostenlose Offline-App für alles wollen und diese Bedingungen akzeptieren; wer prüfbaren Code möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Local AI: Offline Chat & Image bei Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — Beschreibung, Abschnitt „Datensicherheit“, Werbehinweis, Download-Zahl und Daten, geprüft am 9. Oktober 2026.',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — die Website des Entwicklers mit der [Datenschutzerklärung für Android](https://localai.appsgm.com/policy/android) sowie den Seiten zu Apps und Downloads, geprüft am 9. Oktober 2026.',
+          '[Local AI: Offline Chat & Image bei Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — Beschreibung, Abschnitt „Datensicherheit“, Werbehinweis, Download-Zahl und Daten, geprüft am 15. Dezember 2026.',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — die Website des Entwicklers mit der [Datenschutzerklärung für Android](https://localai.appsgm.com/policy/android) sowie den Seiten zu Apps und Downloads, geprüft am 15. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -751,15 +769,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-es.webp',
     title: 'Análisis de Local AI: Offline Chat & Image: app gratuita para Android con Stable Diffusion y kits de prompts',
     seoTitle: 'Análisis de Local AI: Offline Chat & Image (Android)',
-    intro: 'Local AI: Offline Chat & Image es una app gratuita para Android publicada en Google Play por [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) que ejecuta modelos de lenguaje y generación de imágenes con Stable Diffusion en el teléfono, además de 15 kits de prompts integrados para tareas de escritura, programación, estudio y negocios. Su ficha lleva la etiqueta «Contiene anuncios», el código fuente no está publicado y no se indica ninguna licencia. Este análisis se basa en la ficha de Google Play y en el sitio web del desarrollador, [localai.appsgm.com](https://localai.appsgm.com/), consultados el 9 de octubre de 2026; PromptQuorum no ha probado la app en la práctica. No tiene relación con el proyecto de servidor de código abierto LocalAI.',
-    metaDescription: 'Análisis de Local AI: Offline Chat & Image: app gratuita para Android con más de 20 modelos offline, imágenes Stable Diffusion y 15 kits de prompts. Anuncios, privacidad y límites.',
+    intro: 'Local AI: Offline Chat & Image es una app gratuita para Android publicada en Google Play por [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) que ejecuta modelos de lenguaje y generación de imágenes con Stable Diffusion en el teléfono, además de 15 kits de prompts integrados para tareas de escritura, programación, estudio y negocios. Su ficha lleva la etiqueta «Contiene anuncios», el código fuente no está publicado y no se indica ninguna licencia. Este análisis se basa en la ficha de Google Play y en el sitio web del desarrollador, [localai.appsgm.com](https://localai.appsgm.com/), consultados el 15 de diciembre de 2026; PromptQuorum no ha probado la app en la práctica. No tiene relación con el proyecto de servidor de código abierto LocalAI.',
+    metaDescription: 'Análisis de Local AI: Offline Chat & Image: app gratuita para Android con 20+ modelos offline, imágenes Stable Diffusion, 15 kits de prompts. Anuncios.',
     twitterDescription: 'Análisis de Local AI: Offline Chat & Image: app gratuita para Android de chat offline e imágenes Stable Diffusion con 15 kits de prompts. Con anuncios, código cerrado, licencia sin indicar.',
     audience: 'Usuarios de Android que quieren una app gratuita de chat e imágenes offline con kits de prompts listos para usar, y que necesitan saber qué confirman las fuentes, qué es solo una afirmación del desarrollador y qué no se pudo verificar.',
     readTime: '8 min de lectura',
@@ -777,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**Local AI: Offline Chat & Image, de GeetMark, es una app gratuita para Android que ejecuta modelos de lenguaje y Stable Diffusion en el dispositivo y añade 15 kits de prompts, sin cuenta ni claves de API.** Su ficha de Google Play declara que no se recopilan ni se comparten datos, pero también lleva la etiqueta «Contiene anuncios». El código fuente no está publicado y la licencia no se indica; los datos de la ficha de Play dan la versión 26.10.11 a fecha del 9 de octubre de 2026.',
+    leadAnswerBlock: '**Local AI: Offline Chat & Image, de GeetMark, es una app gratuita para Android que ejecuta modelos de lenguaje y Stable Diffusion en el dispositivo y añade 15 kits de prompts, sin cuenta ni claves de API.** Su ficha de Google Play declara que no se recopilan ni se comparten datos, pero también lleva la etiqueta «Contiene anuncios». El código fuente no está publicado y la licencia no se indica; los datos de la ficha de Play dan la versión 26.10.11 a fecha del 15 de diciembre de 2026.',
     quickAnswerTop: {
       es: {
         question: '¿Local AI: Offline Chat & Image es gratis y funciona sin conexión?',
@@ -786,9 +804,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratis en [Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai); no hay versión para iPhone y en Google Play no figura ninguna versión de escritorio de esta app (el sitio web del desarrollador anuncia aparte una app para Windows, macOS y Linux cuya descarga no se pudo verificar).',
           'Chat con más de 20 modelos de lenguaje de entre 1B y 22B parámetros, o generación de imágenes con Stable Diffusion (texto a imagen, imagen a imagen, inpainting).',
           'Extras: 15 kits de prompts («Labs») como Study, Code, Writing e Interview, además de compatibilidad con LoRA y un escalador de imágenes.',
-          'Según lo comprobado el 9 de octubre de 2026: más de 5000 descargas en Google Play, lanzada el 4 de abril de 2026 y actualizada por última vez el 30 de septiembre de 2026.',
+          'Según lo comprobado el 15 de diciembre de 2026: más de 10 000 descargas en Google Play, lanzada el 4 de abril de 2026 y actualizada por última vez el 30 de septiembre de 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -873,12 +891,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Precio y licencia: gratis con anuncios; no se encontró ningún texto de licencia ni repositorio público de código fuente.',
           'Alcance: más de 20 modelos de chat (de 1B a 22B parámetros), Stable Diffusion con compatibilidad con LoRA y .safetensors, un gestor local de modelos, embeddings y un escalador de imágenes.',
           'Hardware: la ficha recomienda 4 GB o más de RAM, entre 2 y 15 GB de almacenamiento y un Snapdragon 8 Gen 1 o superior para la mejor velocidad, con alternativa en CPU y GPU.',
-          'Datos comprobados el 9 de octubre de 2026: versión 26.10.11, más de 5000 descargas, Android 8.0 o superior, apta para todas las edades (USK).',
+          'Datos comprobados el 15 de diciembre de 2026: versión 26.10.11, más de 10 000 descargas, Android 8.0 o superior, apta para todas las edades (USK).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Este análisis se basa en la ficha de Google Play y en el sitio web del desarrollador, consultados el 9 de octubre de 2026. Las capacidades son la descripción del propio desarrollador, y PromptQuorum no ha probado ni medido el rendimiento de la app.',
+            text: 'Este análisis se basa en la ficha de Google Play y en el sitio web del desarrollador, consultados el 15 de diciembre de 2026. Las capacidades son la descripción del propio desarrollador, y PromptQuorum no ha probado ni medido el rendimiento de la app.',
           },
         ],
       },
@@ -915,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde conseguirla': 'No publicado',
           },
         ],
-        note: 'Versión verificada el 9 de octubre de 2026: 26.10.11, tomada de los datos de la ficha de Play; la última actualización en Play fue el 30 de septiembre de 2026.',
+        note: 'Versión verificada el 15 de diciembre de 2026: 26.10.11, tomada de los datos de la ficha de Play; la última actualización en Play fue el 30 de septiembre de 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -971,6 +989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**La sección «Seguridad de los datos» de Google Play declara «No se recopilan datos» y «No se comparten datos con terceros», y la descripción llama a la app «totalmente offline: sin nube, sin seguimiento».** La misma ficha lleva la etiqueta «Contiene anuncios».',
           'La [política de privacidad para Android](https://localai.appsgm.com/policy/android) del desarrollador está redactada para un producto que llama «Local AI Hub Android», menciona informes de fallos opcionales e información básica del dispositivo, y dice que los modelos se descargan de fuentes como Hugging Face y Civitai. Son declaraciones del desarrollador, no resultados de una auditoría, y como el código fuente no está publicado, nada de esto puede contrastarse con el código.',
+          'La misma página de política, redactada para «Local AI Hub Android», enumera además los permisos solicitados: almacenamiento, internet (opcional, para descargar modelos), cámara (para inpainting y escalado) y notificaciones. Sus términos conceden una licencia personal y no comercial para usar la app, indican que eres dueño del contenido que genera y te hacen responsable de la licencia de cada modelo descargado.',
         ],
         callouts: [
           {
@@ -1046,8 +1065,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Off Grid AI](/es/power-local-llm/off-grid-ai-review)',
-            Plataformas: 'Android, iOS, Mac, Windows',
-            'Precio / licencia': 'Freemium / MIT',
+            Plataformas: 'Android, iOS, Mac, Windows, Linux',
+            'Precio / licencia': 'Freemium / MIT (móvil), AGPL-3.0 (escritorio)',
             'Diferencia clave': 'Chat offline con visión, voz y chat con documentos',
           },
           {
@@ -1093,19 +1112,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cómo se compara con PocketPal AI?',
             a: 'PocketPal AI es un cliente de chat gratuito con licencia MIT para iOS y Android, mientras que esta app es de código cerrado, con anuncios, y añade imágenes Stable Diffusion y kits de prompts solo en Android.',
           },
+          {
+            q: '¿Cómo está valorada en Google Play?',
+            a: 'El 15 de diciembre de 2026, Google Play muestra una media de 2.5 estrellas con 84 valoraciones. Son opiniones de usuarios en la tienda, no resultados de PromptQuorum.',
+          },
+          {
+            q: '¿Puedo usarla para trabajo comercial?',
+            a: 'Los términos de la página de política del desarrollador, redactada para «Local AI Hub Android», conceden una licencia personal y no comercial para usar la app y dicen que eres dueño de lo que genera, y debes cumplir la licencia de cada modelo descargado. Lee los términos y las licencias de los modelos antes de un uso comercial; no es asesoramiento jurídico.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'Local AI: Offline Chat & Image ofrece chat offline, generación de imágenes con Stable Diffusion y 15 kits de prompts en una app gratuita para Android, con una sección de seguridad de los datos que declara que no se recopilan datos. En contra, la app incluye anuncios, el código fuente no está publicado y no se indica licencia, no se muestran la lista de modelos ni el motor, la base de instalaciones es pequeña (más de 5000 descargas) y nada de esto se ha probado en la práctica. Encaja con usuarios de Android que quieren una app offline gratuita que lo haga todo y aceptan esas condiciones; quien quiera código auditable puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
+        content: 'Local AI: Offline Chat & Image ofrece chat offline, generación de imágenes con Stable Diffusion y 15 kits de prompts en una app gratuita para Android, con una sección de seguridad de los datos que declara que no se recopilan datos. En contra, la app incluye anuncios, el código fuente no está publicado y no se indica licencia, no se muestran la lista de modelos ni el motor, la base de instalaciones es pequeña (más de 10 000 descargas) y nada de esto se ha probado en la práctica. Encaja con usuarios de Android que quieren una app offline gratuita que lo haga todo y aceptan esas condiciones; quien quiera código auditable puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Local AI: Offline Chat & Image en Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — descripción, sección de seguridad de los datos, etiqueta de anuncios, número de descargas y fechas, consultados el 9 de octubre de 2026.',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — el sitio web del desarrollador, su [política de privacidad para Android](https://localai.appsgm.com/policy/android) y sus páginas de apps y descargas, consultados el 9 de octubre de 2026.',
+          '[Local AI: Offline Chat & Image en Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — descripción, sección de seguridad de los datos, etiqueta de anuncios, número de descargas y fechas, consultados el 15 de diciembre de 2026.',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — el sitio web del desarrollador, su [política de privacidad para Android](https://localai.appsgm.com/policy/android) y sus páginas de apps y descargas, consultados el 15 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -1124,15 +1151,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-fr.webp',
     title: 'Test de Local AI: Offline Chat & Image : application Android gratuite avec Stable Diffusion et kits de prompts',
     seoTitle: 'Test de Local AI: Offline Chat & Image (Android)',
-    intro: 'Local AI: Offline Chat & Image est une application Android gratuite publiée sur Google Play par [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) ; elle exécute des modèles de langage et la génération d\'images Stable Diffusion sur le téléphone, avec 15 kits de prompts intégrés pour l\'écriture, la programmation, les études et les tâches professionnelles. La fiche porte la mention « Contient des annonces », le code source n\'est pas publié et aucune licence n\'est indiquée. Ce test s\'appuie sur la fiche Google Play et sur le site du développeur, [localai.appsgm.com](https://localai.appsgm.com/), consultés le 9 octobre 2026 ; PromptQuorum n\'a pas testé l\'application en conditions réelles. Elle n\'a aucun lien avec le projet de serveur open source LocalAI.',
-    metaDescription: 'Test de Local AI: Offline Chat & Image : application Android gratuite avec plus de 20 modèles hors ligne, images Stable Diffusion et 15 kits de prompts. Publicités, confidentialité, limites.',
+    intro: 'Local AI: Offline Chat & Image est une application Android gratuite publiée sur Google Play par [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) ; elle exécute des modèles de langage et la génération d\'images Stable Diffusion sur le téléphone, avec 15 kits de prompts intégrés pour l\'écriture, la programmation, les études et les tâches professionnelles. La fiche porte la mention « Contient des annonces », le code source n\'est pas publié et aucune licence n\'est indiquée. Ce test s\'appuie sur la fiche Google Play et sur le site du développeur, [localai.appsgm.com](https://localai.appsgm.com/), consultés le 15 décembre 2026 ; PromptQuorum n\'a pas testé l\'application en conditions réelles. Elle n\'a aucun lien avec le projet de serveur open source LocalAI.',
+    metaDescription: 'Test de Local AI: Offline Chat & Image : application Android gratuite, 20+ modèles hors ligne, images Stable Diffusion, 15 kits de prompts. Publicités.',
     twitterDescription: 'Test de Local AI: Offline Chat & Image : application Android gratuite de chat hors ligne et d\'images Stable Diffusion avec 15 kits de prompts. Avec publicités, code fermé, licence non indiquée.',
     audience: 'Utilisateurs Android qui veulent une application gratuite de chat et d\'images hors ligne avec des kits de prompts prêts à l\'emploi, et qui doivent savoir ce que les sources confirment, ce que le développeur affirme seulement et ce qui n\'a pas pu être vérifié.',
     readTime: '8 min de lecture',
@@ -1150,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**Local AI: Offline Chat & Image de GeetMark est une application Android gratuite qui exécute des modèles de langage et Stable Diffusion sur l\'appareil et ajoute 15 kits de prompts, sans compte ni clé d\'API.** Sa fiche Google Play déclare qu\'aucune donnée n\'est collectée ni partagée, mais elle porte aussi la mention « Contient des annonces ». Le code source n\'est pas publié et la licence n\'est pas indiquée ; les données de la fiche Play donnent la version 26.10.11 au 9 octobre 2026.',
+    leadAnswerBlock: '**Local AI: Offline Chat & Image de GeetMark est une application Android gratuite qui exécute des modèles de langage et Stable Diffusion sur l\'appareil et ajoute 15 kits de prompts, sans compte ni clé d\'API.** Sa fiche Google Play déclare qu\'aucune donnée n\'est collectée ni partagée, mais elle porte aussi la mention « Contient des annonces ». Le code source n\'est pas publié et la licence n\'est pas indiquée ; les données de la fiche Play donnent la version 26.10.11 au 15 décembre 2026.',
     quickAnswerTop: {
       fr: {
         question: 'Local AI: Offline Chat & Image est-elle gratuite et fonctionne-t-elle hors ligne ?',
@@ -1159,9 +1186,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) ; il n\'existe pas de version iPhone et aucune version pour ordinateur de cette application n\'est répertoriée sur Google Play (le site web du développeur annonce séparément une application Windows, macOS et Linux dont le téléchargement n\'a pas pu être vérifié).',
           'Chat avec plus de 20 modèles de langage de 1 à 22 milliards de paramètres, ou génération d\'images avec Stable Diffusion (texte vers image, image vers image, inpainting).',
           'En plus : 15 kits de prompts (« Labs ») comme Study, Code, Writing et Interview, la prise en charge de LoRA et un agrandisseur d\'images.',
-          'Vérifié le 9 octobre 2026 : plus de 5 000 téléchargements sur Google Play, publiée le 4 avril 2026 et mise à jour pour la dernière fois le 30 septembre 2026.',
+          'Vérifié le 15 décembre 2026 : plus de 10 000 téléchargements sur Google Play, publiée le 4 avril 2026 et mise à jour pour la dernière fois le 30 septembre 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1246,12 +1273,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Prix et licence : gratuite avec publicités ; aucun texte de licence ni dépôt public de code source n\'a été trouvé.',
           'Périmètre : plus de 20 modèles de chat (de 1 à 22 milliards de paramètres), Stable Diffusion avec prise en charge de LoRA et .safetensors, un gestionnaire local de modèles, des embeddings et un agrandisseur d\'images.',
           'Matériel : la fiche recommande au moins 4 Go de RAM, 2 à 15 Go de stockage et un Snapdragon 8 Gen 1 ou plus récent pour la meilleure vitesse, avec repli sur le CPU et le GPU.',
-          'Indications vérifiées le 9 octobre 2026 : version 26.10.11, plus de 5 000 téléchargements, Android 8.0 ou plus récent, tous publics (USK).',
+          'Indications vérifiées le 15 décembre 2026 : version 26.10.11, plus de 10 000 téléchargements, Android 8.0 ou plus récent, tous publics (USK).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s\'appuie sur la fiche Google Play et sur le site du développeur, consultés le 9 octobre 2026. Les capacités sont celles décrites par le développeur, et PromptQuorum n\'a ni testé ni mesuré les performances de l\'application.',
+            text: 'Ce test s\'appuie sur la fiche Google Play et sur le site du développeur, consultés le 15 décembre 2026. Les capacités sont celles décrites par le développeur, et PromptQuorum n\'a ni testé ni mesuré les performances de l\'application.',
           },
         ],
       },
@@ -1288,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': 'Non publié',
           },
         ],
-        note: 'Version vérifiée le 9 octobre 2026 : 26.10.11, lue dans les données de la fiche Play ; la dernière mise à jour sur Play date du 30 septembre 2026.',
+        note: 'Version vérifiée le 15 décembre 2026 : 26.10.11, lue dans les données de la fiche Play ; la dernière mise à jour sur Play date du 30 septembre 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1344,6 +1371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**La section « Sécurité des données » de Google Play déclare « Aucune donnée collectée » et « Aucune donnée partagée avec des tiers », et la description présente l\'application comme « entièrement hors ligne : pas de cloud, pas de suivi ».** La même fiche porte la mention « Contient des annonces ».',
           'La [politique de confidentialité Android](https://localai.appsgm.com/policy/android) du développeur est rédigée pour un produit qu\'elle appelle « Local AI Hub Android » ; elle mentionne des rapports de plantage facultatifs et des informations de base sur l\'appareil, et précise que les modèles sont téléchargés depuis des sources comme Hugging Face et Civitai. Ce sont des déclarations du développeur, non des résultats d\'audit, et comme le code source n\'est pas publié, aucune d\'elles ne peut être vérifiée dans le code.',
+          'La même page de politique, rédigée pour « Local AI Hub Android », énumère aussi les autorisations demandées : stockage, internet (facultatif, pour télécharger des modèles), appareil photo (pour l\'inpainting et l\'agrandissement) et notifications. Ses conditions accordent une licence personnelle et non commerciale pour utiliser l\'application, indiquent que vous possédez les contenus générés et vous rendent responsable de la licence de chaque modèle téléchargé.',
         ],
         callouts: [
           {
@@ -1419,8 +1447,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Application: '[Off Grid AI](/fr/power-local-llm/off-grid-ai-review)',
-            Plateformes: 'Android, iOS, Mac, Windows',
-            'Prix / licence': 'Freemium / MIT',
+            Plateformes: 'Android, iOS, Mac, Windows, Linux',
+            'Prix / licence': 'Freemium / MIT (mobile), AGPL-3.0 (bureau)',
             'Différence clé': 'Chat hors ligne avec vision, voix et chat avec des documents',
           },
           {
@@ -1466,19 +1494,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Comment se compare-t-elle à PocketPal AI ?',
             a: 'PocketPal AI est un client de chat gratuit sous licence MIT sur iOS et Android, tandis que cette application est à code fermé, avec publicités, et ajoute des images Stable Diffusion et des kits de prompts sur Android uniquement.',
           },
+          {
+            q: 'Quelle note l\'application a-t-elle sur Google Play ?',
+            a: 'Au 15 décembre 2026, Google Play affiche une moyenne de 2.5 étoiles sur 84 avis. Ce sont des opinions d\'utilisateurs sur la boutique, pas des constats de PromptQuorum.',
+          },
+          {
+            q: 'Puis-je l\'utiliser pour un travail commercial ?',
+            a: 'Les conditions de la page de politique du développeur, rédigée pour « Local AI Hub Android », accordent une licence personnelle et non commerciale pour utiliser l\'application et indiquent que vous possédez ce qu\'elle génère, tout en exigeant le respect de la licence de chaque modèle téléchargé. Lisez les conditions et les licences des modèles avant tout usage commercial ; ceci n\'est pas un conseil juridique.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'Local AI: Offline Chat & Image propose le chat hors ligne, la génération d\'images Stable Diffusion et 15 kits de prompts dans une application Android gratuite, avec une section sur la sécurité des données qui déclare qu\'aucune donnée n\'est collectée. En face, l\'application affiche des publicités, son code source n\'est pas publié et aucune licence n\'est indiquée, la liste de modèles et le moteur ne sont pas communiqués, la base d\'installations est modeste (plus de 5 000 téléchargements) et rien n\'a été testé en conditions réelles. Elle convient aux utilisateurs Android qui veulent une application hors ligne gratuite tout-en-un et acceptent ces conditions ; ceux qui veulent un code auditable peuvent comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
+        content: 'Local AI: Offline Chat & Image propose le chat hors ligne, la génération d\'images Stable Diffusion et 15 kits de prompts dans une application Android gratuite, avec une section sur la sécurité des données qui déclare qu\'aucune donnée n\'est collectée. En face, l\'application affiche des publicités, son code source n\'est pas publié et aucune licence n\'est indiquée, la liste de modèles et le moteur ne sont pas communiqués, la base d\'installations est modeste (plus de 10 000 téléchargements) et rien n\'a été testé en conditions réelles. Elle convient aux utilisateurs Android qui veulent une application hors ligne gratuite tout-en-un et acceptent ces conditions ; ceux qui veulent un code auditable peuvent comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Local AI: Offline Chat & Image sur Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — description, section sur la sécurité des données, mention des annonces, nombre de téléchargements et dates, consultés le 9 octobre 2026.',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — le site du développeur, sa [politique de confidentialité Android](https://localai.appsgm.com/policy/android) et ses pages d\'applications et de téléchargement, consultés le 9 octobre 2026.',
+          '[Local AI: Offline Chat & Image sur Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — description, section sur la sécurité des données, mention des annonces, nombre de téléchargements et dates, consultés le 15 décembre 2026.',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — le site du développeur, sa [politique de confidentialité Android](https://localai.appsgm.com/policy/android) et ses pages d\'applications et de téléchargement, consultés le 15 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1497,15 +1533,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-ja.webp',
     title: 'Local AI: Offline Chat & Image レビュー:Stable Diffusionとプロンプトツールキットを備えた無料Androidアプリ',
-    seoTitle: 'Local AI: Offline Chat & Image レビュー(Android)',
-    intro: 'Local AI: Offline Chat & Imageは、[GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai)がGoogle Playで公開している無料のAndroidアプリで、言語モデルとStable Diffusionによる画像生成をスマートフォン上で実行し、文章作成・プログラミング・学習・ビジネス向けの15種類のプロンプトツールキットを内蔵しています。ストアには「広告を含む」の表示があり、ソースコードは公開されておらず、ライセンスも明記されていません。このレビューは、2026年10月9日に確認したGoogle Playの掲載情報と開発者のウェブサイト[localai.appsgm.com](https://localai.appsgm.com/)に基づいており、PromptQuorumは実機でのテストを行っていません。オープンソースのLocalAIサーバープロジェクトとは無関係です。',
-    metaDescription: 'Local AI: Offline Chat & Imageのレビュー:20以上のオフラインモデル、Stable Diffusion画像生成、15種類のプロンプトツールキットを備えた無料Androidアプリ。広告、プライバシー、制限事項。',
+    seoTitle: 'Local AI: Offline Chat & Image',
+    intro: 'Local AI: Offline Chat & Imageは、[GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai)がGoogle Playで公開している無料のAndroidアプリで、言語モデルとStable Diffusionによる画像生成をスマートフォン上で実行し、文章作成・プログラミング・学習・ビジネス向けの15種類のプロンプトツールキットを内蔵しています。ストアには「広告を含む」の表示があり、ソースコードは公開されておらず、ライセンスも明記されていません。このレビューは、2026年12月15日に確認したGoogle Playの掲載情報と開発者のウェブサイト[localai.appsgm.com](https://localai.appsgm.com/)に基づいており、PromptQuorumは実機でのテストを行っていません。オープンソースのLocalAIサーバープロジェクトとは無関係です。',
+    metaDescription: 'Local AI: Offline Chat & Imageのレビュー:20以上のオフラインモデルとStable Diffusion画像生成、15種のツールキットを備えた無料Androidアプリ。広告と制限を解説。',
     twitterDescription: 'Local AI: Offline Chat & Imageのレビュー:オフラインチャットとStable Diffusion画像生成、15種類のプロンプトツールキットを備えた無料Androidアプリ。広告あり、クローズドソース、ライセンス未記載。',
     audience: 'すぐ使えるプロンプトツールキット付きの無料オフラインチャット・画像アプリを探していて、情報源が確認していること、開発者が主張しているだけのこと、確認できなかったことを知りたいAndroidユーザー向け。',
     readTime: '読了目安8分',
@@ -1523,7 +1559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**GeetMarkのLocal AI: Offline Chat & Imageは、言語モデルとStable Diffusionを端末上で実行し、15種類のプロンプトツールキットを加えた無料のAndroidアプリで、アカウントもAPIキーも不要です。** Google Playの掲載情報ではデータの収集・共有はないと宣言されていますが、「広告を含む」の表示もあります。ソースコードは公開されておらずライセンスも明記されていません。Playの掲載データでは、2026年10月9日時点のバージョンは26.10.11です。',
+    leadAnswerBlock: '**GeetMarkのLocal AI: Offline Chat & Imageは、言語モデルとStable Diffusionを端末上で実行し、15種類のプロンプトツールキットを加えた無料のAndroidアプリで、アカウントもAPIキーも不要です。** Google Playの掲載情報ではデータの収集・共有はないと宣言されていますが、「広告を含む」の表示もあります。ソースコードは公開されておらずライセンスも明記されていません。Playの掲載データでは、2026年12月15日時点のバージョンは26.10.11です。',
     quickAnswerTop: {
       ja: {
         question: 'Local AI: Offline Chat & Imageは無料で、オフラインで動作しますか?',
@@ -1532,9 +1568,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai)で無料。iPhone版はなく、Google Playにはこのアプリのデスクトップ版も掲載されていません(開発者のウェブサイトは別にWindows・macOS・Linux向けアプリを案内していますが、そのダウンロードは確認できませんでした)。',
           '1Bから22Bパラメータまでの20以上の言語モデルとのチャット、またはStable Diffusionによる画像生成(テキストから画像、画像から画像、インペインティング)。',
           '追加機能:Study、Code、Writing、Interviewなどの15種類のプロンプトツールキット(「Labs」)、LoRA対応、画像アップスケーラー。',
-          '2026年10月9日時点の確認:Google Playで5,000回以上ダウンロード、2026年4月4日公開、2026年9月30日に最終更新。',
+          '2026年12月15日時点の確認:Google Playで10,000回以上ダウンロード、2026年4月4日公開、2026年9月30日に最終更新。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1619,12 +1655,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '価格とライセンス:広告付きで無料。ライセンス文書も公開ソースリポジトリも見つかりませんでした。',
           '範囲:20以上のチャットモデル(1Bから22Bパラメータ)、LoRAと.safetensorsに対応したStable Diffusion、ローカルモデルマネージャー、エンベディング、アップスケーラー。',
           'ハードウェア:掲載情報はRAM 4GB以上、ストレージ2〜15GB、最高速度にはSnapdragon 8 Gen 1以降を推奨し、CPUとGPUへのフォールバックにも対応します。',
-          '2026年10月9日時点の確認項目:バージョン26.10.11、5,000回以上のダウンロード、Android 8.0以降、全年齢対象(USK)。',
+          '2026年12月15日時点の確認項目:バージョン26.10.11、10,000回以上のダウンロード、Android 8.0以降、全年齢対象(USK)。',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、2026年10月9日に確認したGoogle Playの掲載情報と開発者のウェブサイトに基づいています。機能は開発者自身の説明であり、PromptQuorumはアプリのテストやベンチマークを行っていません。',
+            text: 'このレビューは、2026年12月15日に確認したGoogle Playの掲載情報と開発者のウェブサイトに基づいています。機能は開発者自身の説明であり、PromptQuorumはアプリのテストやベンチマークを行っていません。',
           },
         ],
       },
@@ -1661,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '非公開',
           },
         ],
-        note: '2026年10月9日に確認したバージョン:26.10.11(Play掲載ページの埋め込みデータから取得)。Playでの最終更新は2026年9月30日です。',
+        note: '2026年12月15日に確認したバージョン:26.10.11(Play掲載ページの埋め込みデータから取得)。Playでの最終更新は2026年9月30日です。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1715,6 +1751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Google Playの「データセーフティ」では「収集されるデータはありません」「第三者と共有されるデータはありません」と宣言され、説明文ではアプリを「完全オフライン。クラウドなし、トラッキングなし」としています。** 同じ掲載ページには「広告を含む」の表示もあります。',
           '開発者の[Android向けプライバシーポリシー](https://localai.appsgm.com/policy/android)は「Local AI Hub Android」という製品向けに書かれており、任意のクラッシュレポートと基本的な端末情報に触れ、モデルはHugging FaceやCivitaiなどからダウンロードされると説明しています。これらは開発者の申告であり監査結果ではなく、ソースコードが公開されていないため、コードとの照合はできません。',
+          '同じポリシーのページ(「Local AI Hub Android」向けに書かれています)には、要求される権限も記載されています。ストレージ、インターネット(モデルのダウンロード用・任意)、カメラ(インペインティングとアップスケール用)、通知です。その規約は、アプリを個人の非商用目的で使うライセンスを付与し、生成したコンテンツは利用者のものとし、ダウンロードした各モデルのライセンスを守る責任を利用者に課しています。',
         ],
         callouts: [
           {
@@ -1790,8 +1827,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[Off Grid AI](/ja/power-local-llm/off-grid-ai-review)',
-            '対応プラットフォーム': 'Android、iOS、Mac、Windows',
-            '価格/ライセンス': 'フリーミアム / MIT',
+            '対応プラットフォーム': 'Android、iOS、Mac、Windows、Linux',
+            '価格/ライセンス': 'フリーミアム / MIT(モバイル)、AGPL-3.0(デスクトップ)',
             '主な違い': 'ビジョン、音声、ドキュメントチャットを備えたオフラインチャット',
           },
           {
@@ -1837,19 +1874,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'PocketPal AIと比べてどうですか?',
             a: 'PocketPal AIはiOSとAndroid向けの無料でMITライセンスのチャットクライアントです。一方、このアプリはクローズドソースで広告があり、Stable Diffusion画像とプロンプトツールキットをAndroidのみで追加しています。',
           },
+          {
+            q: 'Google Playでの評価はどれくらいですか?',
+            a: '2026年12月15日時点で、Google Playの平均評価は星2.5(84件の評価)です。これはストア上のユーザーの意見であり、PromptQuorumの検証結果ではありません。',
+          },
+          {
+            q: '商用で使えますか?',
+            a: '開発者のポリシーページ(「Local AI Hub Android」向け)にある規約は、アプリを個人の非商用目的で使うライセンスを付与し、生成物は利用者のものとしていますが、ダウンロードした各モデルのライセンスも守る必要があります。商用で使う前に規約と各モデルのライセンスを確認してください。法的助言ではありません。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '総評',
-        content: 'Local AI: Offline Chat & Imageは、オフラインチャット、Stable Diffusionの画像生成、15種類のプロンプトツールキットを1つの無料Androidアプリにまとめ、データセーフティでは収集データなしと申告しています。一方で、広告があり、ソースコードは非公開でライセンスも明記されず、モデル一覧とエンジンも示されず、インストール数は5,000回以上と少なく、実機での検証もありません。無料で何でもできるオフラインアプリを求め、これらの条件を受け入れるAndroidユーザーに向いています。検証可能なコードを求める方は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)と比べてみてください。',
+        content: 'Local AI: Offline Chat & Imageは、オフラインチャット、Stable Diffusionの画像生成、15種類のプロンプトツールキットを1つの無料Androidアプリにまとめ、データセーフティでは収集データなしと申告しています。一方で、広告があり、ソースコードは非公開でライセンスも明記されず、モデル一覧とエンジンも示されず、インストール数は10,000回以上と少なく、実機での検証もありません。無料で何でもできるオフラインアプリを求め、これらの条件を受け入れるAndroidユーザーに向いています。検証可能なコードを求める方は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)と比べてみてください。',
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Google PlayのLocal AI: Offline Chat & Image](https://play.google.com/store/apps/details?id=com.geetmark.localai) — 説明、データセーフティ、広告表示、ダウンロード数、日付。2026年10月9日確認。',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — 開発者のウェブサイト、[Android向けプライバシーポリシー](https://localai.appsgm.com/policy/android)、アプリとダウンロードのページ。2026年10月9日確認。',
+          '[Google PlayのLocal AI: Offline Chat & Image](https://play.google.com/store/apps/details?id=com.geetmark.localai) — 説明、データセーフティ、広告表示、ダウンロード数、日付。2026年12月15日確認。',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — 開発者のウェブサイト、[Android向けプライバシーポリシー](https://localai.appsgm.com/policy/android)、アプリとダウンロードのページ。2026年12月15日確認。',
         ],
       },
       relatedReading: {
@@ -1868,15 +1913,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-pt.webp',
     title: 'Análise do Local AI: Offline Chat & Image: app gratuito para Android com Stable Diffusion e kits de prompts',
     seoTitle: 'Análise do Local AI: Offline Chat & Image (Android)',
-    intro: 'O Local AI: Offline Chat & Image é um app gratuito para Android publicado no Google Play pela [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) que executa modelos de linguagem e geração de imagens com Stable Diffusion no celular, além de 15 kits de prompts integrados para tarefas de escrita, programação, estudo e negócios. A página do app traz o rótulo "Contém anúncios", o código-fonte não é publicado e nenhuma licença é informada. Esta análise se baseia na página do Google Play e no site do desenvolvedor, [localai.appsgm.com](https://localai.appsgm.com/), consultados em 9 de outubro de 2026; a PromptQuorum não testou o app na prática. Ele não tem relação com o projeto de servidor de código aberto LocalAI.',
-    metaDescription: 'Análise do Local AI: Offline Chat & Image: app gratuito para Android com mais de 20 modelos offline, imagens Stable Diffusion e 15 kits de prompts. Anúncios, privacidade e limites.',
+    intro: 'O Local AI: Offline Chat & Image é um app gratuito para Android publicado no Google Play pela [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) que executa modelos de linguagem e geração de imagens com Stable Diffusion no celular, além de 15 kits de prompts integrados para tarefas de escrita, programação, estudo e negócios. A página do app traz o rótulo "Contém anúncios", o código-fonte não é publicado e nenhuma licença é informada. Esta análise se baseia na página do Google Play e no site do desenvolvedor, [localai.appsgm.com](https://localai.appsgm.com/), consultados em 15 de dezembro de 2026; a PromptQuorum não testou o app na prática. Ele não tem relação com o projeto de servidor de código aberto LocalAI.',
+    metaDescription: 'Análise do Local AI: Offline Chat & Image: app gratuito para Android com 20+ modelos offline, imagens Stable Diffusion, 15 kits de prompts. Anúncios.',
     twitterDescription: 'Análise do Local AI: Offline Chat & Image: app gratuito para Android de chat offline e imagens Stable Diffusion com 15 kits de prompts. Com anúncios, código fechado, licença não informada.',
     audience: 'Usuários de Android que querem um app gratuito de chat e imagens offline com kits de prompts prontos e que precisam saber o que as fontes confirmam, o que o desenvolvedor apenas afirma e o que não foi possível verificar.',
     readTime: '8 min de leitura',
@@ -1894,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**O Local AI: Offline Chat & Image, da GeetMark, é um app gratuito para Android que executa modelos de linguagem e Stable Diffusion no dispositivo e acrescenta 15 kits de prompts, sem conta e sem chave de API.** A página dele no Google Play declara que nenhum dado é coletado ou compartilhado, mas também traz o rótulo "Contém anúncios". O código-fonte não é publicado e a licença não é informada; os dados da página do Play indicam a versão 26.10.11 em 9 de outubro de 2026.',
+    leadAnswerBlock: '**O Local AI: Offline Chat & Image, da GeetMark, é um app gratuito para Android que executa modelos de linguagem e Stable Diffusion no dispositivo e acrescenta 15 kits de prompts, sem conta e sem chave de API.** A página dele no Google Play declara que nenhum dado é coletado ou compartilhado, mas também traz o rótulo "Contém anúncios". O código-fonte não é publicado e a licença não é informada; os dados da página do Play indicam a versão 26.10.11 em 15 de dezembro de 2026.',
     quickAnswerTop: {
       pt: {
         question: 'O Local AI: Offline Chat & Image é gratuito e funciona offline?',
@@ -1903,9 +1948,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuito no [Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai); não há versão para iPhone e nenhuma versão para desktop deste app consta no Google Play (o site do desenvolvedor anuncia separadamente um app para Windows, macOS e Linux cujo download não pôde ser verificado).',
           'Chat com mais de 20 modelos de linguagem de 1B a 22B parâmetros, ou geração de imagens com Stable Diffusion (texto para imagem, imagem para imagem, inpainting).',
           'Extras: 15 kits de prompts ("Labs") como Study, Code, Writing e Interview, além de suporte a LoRA e um ampliador de imagens.',
-          'Verificado em 9 de outubro de 2026: mais de 5 mil downloads no Google Play, lançado em 4 de abril de 2026 e atualizado pela última vez em 30 de setembro de 2026.',
+          'Verificado em 15 de dezembro de 2026: mais de 10 mil downloads no Google Play, lançado em 4 de abril de 2026 e atualizado pela última vez em 30 de setembro de 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1990,12 +2035,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preço e licença: gratuito com anúncios; nenhum texto de licença nem repositório público de código-fonte foi encontrado.',
           'Escopo: mais de 20 modelos de chat (de 1B a 22B parâmetros), Stable Diffusion com suporte a LoRA e .safetensors, um gerenciador local de modelos, embeddings e um ampliador de imagens.',
           'Hardware: a página recomenda 4 GB ou mais de RAM, de 2 a 15 GB de armazenamento e um Snapdragon 8 Gen 1 ou mais recente para a melhor velocidade, com alternativa em CPU e GPU.',
-          'Indicadores verificados em 9 de outubro de 2026: versão 26.10.11, mais de 5 mil downloads, Android 8.0 ou superior, classificação livre (USK).',
+          'Indicadores verificados em 15 de dezembro de 2026: versão 26.10.11, mais de 10 mil downloads, Android 8.0 ou superior, classificação livre (USK).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia na página do Google Play e no site do desenvolvedor, consultados em 9 de outubro de 2026. Os recursos são a descrição do próprio desenvolvedor, e a PromptQuorum não testou nem mediu o desempenho do app.',
+            text: 'Esta análise se baseia na página do Google Play e no site do desenvolvedor, consultados em 15 de dezembro de 2026. Os recursos são a descrição do próprio desenvolvedor, e a PromptQuorum não testou nem mediu o desempenho do app.',
           },
         ],
       },
@@ -2032,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': 'Não publicado',
           },
         ],
-        note: 'Versão verificada em 9 de outubro de 2026: 26.10.11, lida nos dados da página do Play; a última atualização no Play foi em 30 de setembro de 2026.',
+        note: 'Versão verificada em 15 de dezembro de 2026: 26.10.11, lida nos dados da página do Play; a última atualização no Play foi em 30 de setembro de 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2088,6 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**A seção "Segurança dos dados" do Google Play declara "Nenhum dado coletado" e "Nenhum dado compartilhado com terceiros", e a descrição chama o app de "totalmente offline: sem nuvem, sem rastreamento".** A mesma página traz o rótulo "Contém anúncios".',
           'A [política de privacidade para Android](https://localai.appsgm.com/policy/android) do desenvolvedor foi escrita para um produto que chama de "Local AI Hub Android", menciona relatórios de falhas opcionais e informações básicas do dispositivo e diz que os modelos são baixados de fontes como Hugging Face e Civitai. São declarações do desenvolvedor, não resultados de auditoria, e, como o código-fonte não é publicado, nada disso pode ser conferido no código.',
+          'A mesma página de política, escrita para o “Local AI Hub Android”, também lista as permissões solicitadas: armazenamento, internet (opcional, para baixar modelos), câmera (para inpainting e ampliação) e notificações. Os termos dela concedem uma licença pessoal e não comercial para usar o app, dizem que você é dono do conteúdo gerado e tornam você responsável pela licença de cada modelo baixado.',
         ],
         callouts: [
           {
@@ -2163,8 +2209,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Off Grid AI](/pt/power-local-llm/off-grid-ai-review)',
-            Plataformas: 'Android, iOS, Mac, Windows',
-            'Preço / licença': 'Freemium / MIT',
+            Plataformas: 'Android, iOS, Mac, Windows, Linux',
+            'Preço / licença': 'Freemium / MIT (mobile), AGPL-3.0 (desktop)',
             'Diferença principal': 'Chat offline com visão, voz e chat com documentos',
           },
           {
@@ -2210,19 +2256,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Como se compara ao PocketPal AI?',
             a: 'O PocketPal AI é um cliente de chat gratuito com licença MIT para iOS e Android, enquanto este app é de código fechado, com anúncios, e acrescenta imagens Stable Diffusion e kits de prompts apenas no Android.',
           },
+          {
+            q: 'Qual é a avaliação no Google Play?',
+            a: 'Em 15 de dezembro de 2026, o Google Play mostra média de 2.5 estrelas em 84 avaliações. São opiniões de usuários na loja, não resultados da PromptQuorum.',
+          },
+          {
+            q: 'Posso usá-lo em trabalho comercial?',
+            a: 'Os termos da página de política do desenvolvedor, escrita para o “Local AI Hub Android”, concedem uma licença pessoal e não comercial para usar o app e dizem que você é dono do que ele gera, mas você precisa cumprir a licença de cada modelo baixado. Leia os termos e as licenças dos modelos antes de um uso comercial; isto não é aconselhamento jurídico.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
-        content: 'O Local AI: Offline Chat & Image oferece chat offline, geração de imagens com Stable Diffusion e 15 kits de prompts em um app gratuito para Android, com uma seção de segurança dos dados que declara nenhum dado coletado. Em contrapartida, o app tem anúncios, o código-fonte não é publicado e não há licença informada, a lista de modelos e o mecanismo não são divulgados, a base de instalações é pequena (mais de 5 mil downloads) e nada disso foi testado na prática. Serve a usuários de Android que querem um app offline gratuito para tudo e aceitam essas condições; quem quiser código auditável pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review).',
+        content: 'O Local AI: Offline Chat & Image oferece chat offline, geração de imagens com Stable Diffusion e 15 kits de prompts em um app gratuito para Android, com uma seção de segurança dos dados que declara nenhum dado coletado. Em contrapartida, o app tem anúncios, o código-fonte não é publicado e não há licença informada, a lista de modelos e o mecanismo não são divulgados, a base de instalações é pequena (mais de 10 mil downloads) e nada disso foi testado na prática. Serve a usuários de Android que querem um app offline gratuito para tudo e aceitam essas condições; quem quiser código auditável pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Local AI: Offline Chat & Image no Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — descrição, seção de segurança dos dados, rótulo de anúncios, número de downloads e datas, consultados em 9 de outubro de 2026.',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — o site do desenvolvedor, sua [política de privacidade para Android](https://localai.appsgm.com/policy/android) e suas páginas de apps e downloads, consultados em 9 de outubro de 2026.',
+          '[Local AI: Offline Chat & Image no Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — descrição, seção de segurança dos dados, rótulo de anúncios, número de downloads e datas, consultados em 15 de dezembro de 2026.',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — o site do desenvolvedor, sua [política de privacidade para Android](https://localai.appsgm.com/policy/android) e suas páginas de apps e downloads, consultados em 15 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -2241,15 +2295,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-ar.webp',
     title: 'مراجعة Local AI: Offline Chat & Image: تطبيق Android مجاني مع Stable Diffusion وحزم أدوات للمطالبات',
     seoTitle: 'مراجعة Local AI: Offline Chat & Image (Android)',
-    intro: 'Local AI: Offline Chat & Image تطبيق Android مجاني ينشره [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) على Google Play، ويشغّل نماذج اللغة وتوليد الصور عبر Stable Diffusion على الهاتف، إضافةً إلى 15 حزمة أدوات مدمجة للمطالبات في الكتابة والبرمجة والدراسة والأعمال. تحمل صفحة التطبيق وسم «يحتوي على إعلانات»، والشيفرة المصدرية غير منشورة، ولا يُذكر ترخيص. تستند هذه المراجعة إلى صفحة Google Play وموقع المطوّر [localai.appsgm.com](https://localai.appsgm.com/)، وقد جرى الاطلاع عليهما في 9 أكتوبر 2026؛ ولم تختبر PromptQuorum التطبيق عمليًا. لا علاقة له بمشروع خادم LocalAI مفتوح المصدر.',
-    metaDescription: 'مراجعة Local AI: Offline Chat & Image: تطبيق Android مجاني بأكثر من 20 نموذجًا دون اتصال وصور Stable Diffusion و15 حزمة مطالبات. الإعلانات والخصوصية والحدود.',
+    intro: 'Local AI: Offline Chat & Image تطبيق Android مجاني ينشره [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) على Google Play، ويشغّل نماذج اللغة وتوليد الصور عبر Stable Diffusion على الهاتف، إضافةً إلى 15 حزمة أدوات مدمجة للمطالبات في الكتابة والبرمجة والدراسة والأعمال. تحمل صفحة التطبيق وسم «يحتوي على إعلانات»، والشيفرة المصدرية غير منشورة، ولا يُذكر ترخيص. تستند هذه المراجعة إلى صفحة Google Play وموقع المطوّر [localai.appsgm.com](https://localai.appsgm.com/)، وقد جرى الاطلاع عليهما في 15 ديسمبر 2026؛ ولم تختبر PromptQuorum التطبيق عمليًا. لا علاقة له بمشروع خادم LocalAI مفتوح المصدر.',
+    metaDescription: 'مراجعة Local AI: Offline Chat & Image: تطبيق Android مجاني بأكثر من 20 نموذجًا دون اتصال وصور Stable Diffusion و15 حزمة. الإعلانات والخصوصية.',
     twitterDescription: 'مراجعة Local AI: Offline Chat & Image: تطبيق Android مجاني للدردشة دون اتصال وصور Stable Diffusion مع 15 حزمة مطالبات. يحتوي على إعلانات، مغلق المصدر، والترخيص غير مذكور.',
     audience: 'مستخدمو Android الذين يريدون تطبيقًا مجانيًا للدردشة والصور دون اتصال مع حزم مطالبات جاهزة، ويحتاجون إلى معرفة ما تؤكده المصادر وما يدّعيه المطوّر فقط وما تعذّر التحقق منه.',
     readTime: 'قراءة في 8 دقائق',
@@ -2267,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**Local AI: Offline Chat & Image من GeetMark تطبيق Android مجاني يشغّل نماذج اللغة وStable Diffusion على الجهاز ويضيف 15 حزمة مطالبات، دون حساب ودون مفتاح API.** تعلن صفحته على Google Play أنه لا تُجمع بيانات ولا تُشارك، لكنها تحمل أيضًا وسم «يحتوي على إعلانات». الشيفرة المصدرية غير منشورة والترخيص غير مذكور؛ وتشير بيانات صفحة Play إلى الإصدار 26.10.11 حتى 9 أكتوبر 2026.',
+    leadAnswerBlock: '**Local AI: Offline Chat & Image من GeetMark تطبيق Android مجاني يشغّل نماذج اللغة وStable Diffusion على الجهاز ويضيف 15 حزمة مطالبات، دون حساب ودون مفتاح API.** تعلن صفحته على Google Play أنه لا تُجمع بيانات ولا تُشارك، لكنها تحمل أيضًا وسم «يحتوي على إعلانات». الشيفرة المصدرية غير منشورة والترخيص غير مذكور؛ وتشير بيانات صفحة Play إلى الإصدار 26.10.11 حتى 15 ديسمبر 2026.',
     quickAnswerTop: {
       ar: {
         question: 'هل Local AI: Offline Chat & Image مجاني ويعمل دون اتصال؟',
@@ -2276,9 +2330,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مجاني على [Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai)؛ ولا توجد نسخة لـ iPhone، ولا نسخة لسطح المكتب مدرجة لهذا التطبيق على Google Play (ويعلن موقع المطوّر بشكل منفصل عن تطبيق لأنظمة Windows وmacOS وLinux تعذّر التحقق من تنزيله).',
           'دردشة مع أكثر من 20 نموذج لغة من 1B إلى 22B معامل، أو توليد صور عبر Stable Diffusion (نص إلى صورة، صورة إلى صورة، الإكمال الداخلي Inpainting).',
           'إضافات: 15 حزمة مطالبات («Labs») مثل Study وCode وWriting وInterview، ودعم LoRA، ومكبّر للصور.',
-          'وفق الاطلاع في 9 أكتوبر 2026: أكثر من 5000 تنزيل على Google Play، وصدر في 4 أبريل 2026، وآخر تحديث في 30 سبتمبر 2026.',
+          'وفق الاطلاع في 15 ديسمبر 2026: أكثر من 10000 تنزيل على Google Play، وصدر في 4 أبريل 2026، وآخر تحديث في 30 سبتمبر 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2363,12 +2417,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'السعر والترخيص: مجاني مع إعلانات؛ ولم يُعثر على نص ترخيص ولا على مستودع عام للشيفرة المصدرية.',
           'النطاق: أكثر من 20 نموذج دردشة (من 1B إلى 22B معامل)، وStable Diffusion مع دعم LoRA وملفات .safetensors، ومدير نماذج محلي، وتضمينات (embeddings)، ومكبّر للصور.',
           'العتاد: توصي الصفحة بذاكرة RAM لا تقل عن 4 GB ومساحة تخزين من 2 إلى 15 GB ومعالج Snapdragon 8 Gen 1 أو أحدث لأفضل سرعة، مع بديل على CPU وGPU.',
-          'مؤشرات جرى التحقق منها في 9 أكتوبر 2026: الإصدار 26.10.11، وأكثر من 5000 تنزيل، وAndroid 8.0 أو أحدث، ومناسب لجميع الأعمار (USK).',
+          'مؤشرات جرى التحقق منها في 15 ديسمبر 2026: الإصدار 26.10.11، وأكثر من 10000 تنزيل، وAndroid 8.0 أو أحدث، ومناسب لجميع الأعمار (USK).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحة Google Play وموقع المطوّر، وقد جرى الاطلاع عليهما في 9 أكتوبر 2026. القدرات المذكورة هي وصف المطوّر نفسه، ولم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
+            text: 'تستند هذه المراجعة إلى صفحة Google Play وموقع المطوّر، وقد جرى الاطلاع عليهما في 15 ديسمبر 2026. القدرات المذكورة هي وصف المطوّر نفسه، ولم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
           },
         ],
       },
@@ -2405,7 +2459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'أين تجده': 'غير منشورة',
           },
         ],
-        note: 'الإصدار الذي جرى التحقق منه في 9 أكتوبر 2026: 26.10.11، من بيانات صفحة Play المضمّنة؛ وكان آخر تحديث على Play في 30 سبتمبر 2026.',
+        note: 'الإصدار الذي جرى التحقق منه في 15 ديسمبر 2026: 26.10.11، من بيانات صفحة Play المضمّنة؛ وكان آخر تحديث على Play في 30 سبتمبر 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2461,6 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يعلن قسم «أمان البيانات» في Google Play «لم يتم جمع أي بيانات» و«لا تتم مشاركة بيانات مع أطراف ثالثة»، ويصف النص التطبيق بأنه «يعمل دون اتصال بالكامل: بلا سحابة وبلا تتبّع».** وتحمل الصفحة نفسها وسم «يحتوي على إعلانات».',
           'كُتبت [سياسة الخصوصية لنظام Android](https://localai.appsgm.com/policy/android) الخاصة بالمطوّر لمنتج تسميه «Local AI Hub Android»، وتذكر تقارير أعطال اختيارية ومعلومات أساسية عن الجهاز، وتقول إن النماذج تُنزَّل من مصادر مثل Hugging Face وCivitai. هذه إفادات من المطوّر وليست نتائج تدقيق، ولأن الشيفرة المصدرية غير منشورة لا يمكن مطابقة أي منها بالشيفرة.',
+          'تسرد صفحة السياسة نفسها، المكتوبة لمنتج «Local AI Hub Android»، الأذونات المطلوبة أيضًا: التخزين والإنترنت (اختياري، لتنزيل النماذج) والكاميرا (للتعديل الموضعي inpainting وتكبير الصور) والإشعارات. وتمنح شروطها ترخيصًا شخصيًا غير تجاري لاستخدام التطبيق، وتنص على أنك مالك المحتوى الذي يولّده، وتحمّلك مسؤولية ترخيص كل نموذج تنزّله.',
         ],
         callouts: [
           {
@@ -2536,8 +2591,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Off Grid AI](/ar/power-local-llm/off-grid-ai-review)',
-            'المنصات': 'Android وiOS وMac وWindows',
-            'السعر / الترخيص': 'Freemium / MIT',
+            'المنصات': 'Android وiOS وMac وWindows وLinux',
+            'السعر / الترخيص': 'Freemium / MIT (الجوال)، AGPL-3.0 (سطح المكتب)',
             'الفرق الرئيسي': 'دردشة دون اتصال مع الرؤية والصوت والدردشة مع المستندات',
           },
           {
@@ -2583,19 +2638,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف يقارن بـ PocketPal AI؟',
             a: 'PocketPal AI عميل دردشة مجاني بترخيص MIT على iOS وAndroid، أما هذا التطبيق فمغلق المصدر ويحتوي على إعلانات ويضيف صور Stable Diffusion وحزم المطالبات على Android فقط.',
           },
+          {
+            q: 'ما تقييم التطبيق على Google Play؟',
+            a: 'في 15 ديسمبر 2026 يعرض Google Play متوسط 2.5 نجمة من 84 تقييمًا. هذه آراء مستخدمين في المتجر وليست نتائج من PromptQuorum.',
+          },
+          {
+            q: 'هل يمكنني استخدامه في عمل تجاري؟',
+            a: 'تمنح الشروط الواردة في صفحة سياسة المطوّر، المكتوبة لمنتج «Local AI Hub Android»، ترخيصًا شخصيًا غير تجاري لاستخدام التطبيق وتنص على أنك مالك ما يولّده، مع وجوب الالتزام بترخيص كل نموذج تنزّله. اقرأ الشروط وتراخيص النماذج قبل أي استخدام تجاري؛ وهذا ليس استشارة قانونية.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: 'يقدّم Local AI: Offline Chat & Image دردشة دون اتصال وتوليد صور عبر Stable Diffusion و15 حزمة مطالبات في تطبيق Android مجاني، مع قسم أمان بيانات يعلن عدم جمع بيانات. في المقابل يحتوي التطبيق على إعلانات، وشيفرته غير منشورة والترخيص غير مذكور، وقائمة النماذج والمحرك غير معلنة، وقاعدة المستخدمين صغيرة (أكثر من 5000 تنزيل)، ولم يُختبر شيء من ذلك عمليًا. يناسب مستخدمي Android الذين يريدون تطبيقًا مجانيًا شاملًا يعمل دون اتصال ويقبلون هذه الشروط؛ ومن يريد شيفرة قابلة للتدقيق يمكنه المقارنة مع [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
+        content: 'يقدّم Local AI: Offline Chat & Image دردشة دون اتصال وتوليد صور عبر Stable Diffusion و15 حزمة مطالبات في تطبيق Android مجاني، مع قسم أمان بيانات يعلن عدم جمع بيانات. في المقابل يحتوي التطبيق على إعلانات، وشيفرته غير منشورة والترخيص غير مذكور، وقائمة النماذج والمحرك غير معلنة، وقاعدة المستخدمين صغيرة (أكثر من 10000 تنزيل)، ولم يُختبر شيء من ذلك عمليًا. يناسب مستخدمي Android الذين يريدون تطبيقًا مجانيًا شاملًا يعمل دون اتصال ويقبلون هذه الشروط؛ ومن يريد شيفرة قابلة للتدقيق يمكنه المقارنة مع [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Local AI: Offline Chat & Image على Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — الوصف وقسم أمان البيانات ووسم الإعلانات وعدد التنزيلات والتواريخ، جرى الاطلاع عليها في 9 أكتوبر 2026.',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — موقع المطوّر و[سياسة الخصوصية لنظام Android](https://localai.appsgm.com/policy/android) وصفحات التطبيقات والتنزيل، جرى الاطلاع عليها في 9 أكتوبر 2026.',
+          '[Local AI: Offline Chat & Image على Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) — الوصف وقسم أمان البيانات ووسم الإعلانات وعدد التنزيلات والتواريخ، جرى الاطلاع عليها في 15 ديسمبر 2026.',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — موقع المطوّر و[سياسة الخصوصية لنظام Android](https://localai.appsgm.com/policy/android) وصفحات التطبيقات والتنزيل، جرى الاطلاع عليها في 15 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -2614,14 +2677,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-zh.webp',
     title: 'Local AI: Offline Chat & Image 评测:支持 Stable Diffusion 与提示词工具包的免费 Android 应用',
-    seoTitle: 'Local AI: Offline Chat & Image 评测(Android)',
-    intro: 'Local AI: Offline Chat & Image 是由 [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) 在 Google Play 上发布的免费 Android 应用,可在手机上运行语言模型和 Stable Diffusion 图像生成,并内置 15 个面向写作、编程、学习和商务任务的提示词工具包。应用页面带有“包含广告”标签,源代码未公开,也未注明许可证。本评测基于 2026 年 10 月 9 日查阅的 Google Play 页面和开发者网站 [localai.appsgm.com](https://localai.appsgm.com/);PromptQuorum 未对该应用进行实际测试。它与开源的 LocalAI 服务器项目无关。',
+    seoTitle: 'Local AI: Offline Chat & Image',
+    intro: 'Local AI: Offline Chat & Image 是由 [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai) 在 Google Play 上发布的免费 Android 应用,可在手机上运行语言模型和 Stable Diffusion 图像生成,并内置 15 个面向写作、编程、学习和商务任务的提示词工具包。应用页面带有“包含广告”标签,源代码未公开,也未注明许可证。本评测基于 2026 年 12 月 15 日查阅的 Google Play 页面和开发者网站 [localai.appsgm.com](https://localai.appsgm.com/);PromptQuorum 未对该应用进行实际测试。它与开源的 LocalAI 服务器项目无关。',
     metaDescription: 'Local AI: Offline Chat & Image 评测:免费 Android 应用,含 20 多个离线模型、Stable Diffusion 图像生成和 15 个提示词工具包。广告、隐私与局限。',
     twitterDescription: 'Local AI: Offline Chat & Image 评测:免费 Android 应用,支持离线聊天和 Stable Diffusion 图像,含 15 个提示词工具包。含广告,闭源,未注明许可证。',
     audience: '想要一款带现成提示词工具包的免费离线聊天与图像应用,并需要了解哪些内容有来源佐证、哪些只是开发者的说法、哪些无法核实的 Android 用户。',
@@ -2640,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**GeetMark 的 Local AI: Offline Chat & Image 是一款免费 Android 应用,在设备上运行语言模型和 Stable Diffusion,并附带 15 个提示词工具包,无需账号或 API 密钥。** 它的 Google Play 页面声明不收集也不共享数据,但同时带有“包含广告”标签。源代码未公开,许可证未注明;Play 页面数据显示截至 2026 年 10 月 9 日的版本为 26.10.11。',
+    leadAnswerBlock: '**GeetMark 的 Local AI: Offline Chat & Image 是一款免费 Android 应用,在设备上运行语言模型和 Stable Diffusion,并附带 15 个提示词工具包,无需账号或 API 密钥。** 它的 Google Play 页面声明不收集也不共享数据,但同时带有“包含广告”标签。源代码未公开,许可证未注明;Play 页面数据显示截至 2026 年 12 月 15 日的版本为 26.10.11。',
     quickAnswerTop: {
       zh: {
         question: 'Local AI: Offline Chat & Image 免费吗?能完全离线运行吗?',
@@ -2649,9 +2712,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可在 [Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai) 免费获取;该应用没有 iPhone 版本,Google Play 上也未列出其桌面版本(开发者网站另行介绍了适用于 Windows、macOS 和 Linux 的应用,但其下载无法验证)。',
           '可与 20 多个参数规模从 1B 到 22B 的语言模型聊天,也可用 Stable Diffusion 生成图像(文生图、图生图、局部重绘)。',
           '附加功能:15 个提示词工具包(“Labs”),如 Study、Code、Writing 和 Interview,另有 LoRA 支持和图像放大器。',
-          '截至 2026 年 10 月 9 日核实:Google Play 下载量 5000+,2026 年 4 月 4 日发布,2026 年 9 月 30 日最近一次更新。',
+          '截至 2026 年 12 月 15 日核实:Google Play 下载量 10000+,2026 年 4 月 4 日发布,2026 年 9 月 30 日最近一次更新。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2736,12 +2799,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '价格与许可证:免费但含广告;未找到许可证文本,也未找到公开的源代码仓库。',
           '范围:20 多个聊天模型(1B 到 22B 参数)、支持 LoRA 和 .safetensors 的 Stable Diffusion、本地模型管理器、嵌入(embeddings)和图像放大器。',
           '硬件:页面建议 4 GB 以上内存、2 到 15 GB 存储空间,并建议使用骁龙 8 Gen 1 或更新的处理器以获得最佳速度,同时可回退到 CPU 和 GPU。',
-          '截至 2026 年 10 月 9 日核实的信息:版本 26.10.11,下载量 5000+,需要 Android 8.0 或更高版本,适合所有年龄(USK)。',
+          '截至 2026 年 12 月 15 日核实的信息:版本 26.10.11,下载量 10000+,需要 Android 8.0 或更高版本,适合所有年龄(USK)。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 2026 年 10 月 9 日查阅的 Google Play 页面和开发者网站。各项能力均为开发者自述,PromptQuorum 未对该应用进行测试或基准评测。',
+            text: '本评测基于 2026 年 12 月 15 日查阅的 Google Play 页面和开发者网站。各项能力均为开发者自述,PromptQuorum 未对该应用进行测试或基准评测。',
           },
         ],
       },
@@ -2778,7 +2841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取渠道': '未公开',
           },
         ],
-        note: '2026 年 10 月 9 日核实的版本:26.10.11,读取自 Play 页面的内嵌数据;Play 上的最近一次更新为 2026 年 9 月 30 日。',
+        note: '2026 年 12 月 15 日核实的版本:26.10.11,读取自 Play 页面的内嵌数据;Play 上的最近一次更新为 2026 年 9 月 30 日。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2830,6 +2893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Google Play 的“数据安全”部分声明“未收集任何数据”和“未与第三方共享数据”,描述中称该应用“完全离线:无云端、无跟踪”。** 同一页面也带有“包含广告”标签。',
           '开发者的 [Android 隐私政策](https://localai.appsgm.com/policy/android) 是为一款名为“Local AI Hub Android”的产品撰写的,其中提到可选的崩溃报告和基本设备信息,并说明模型从 Hugging Face 和 Civitai 等来源下载。这些是开发者的声明,而非审计结果;由于源代码未公开,其中任何一项都无法对照代码核实。',
+          '同一政策页面(针对“Local AI Hub Android”撰写)还列出了所请求的权限:存储、网络(可选,用于下载模型)、相机(用于局部重绘和放大)和通知。其条款授予个人、非商业用途的使用许可,说明你拥有它生成的内容,并要求你自行遵守每个已下载模型的许可。',
         ],
         callouts: [
           {
@@ -2905,8 +2969,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[Off Grid AI](/zh/power-local-llm/off-grid-ai-review)',
-            '平台': 'Android、iOS、Mac、Windows',
-            '价格 / 许可证': '免费增值 / MIT',
+            '平台': 'Android、iOS、Mac、Windows、Linux',
+            '价格 / 许可证': '免费增值 / MIT(移动端)、AGPL-3.0(桌面端)',
             '主要区别': '支持视觉、语音和文档聊天的离线聊天',
           },
           {
@@ -2952,19 +3016,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '和 PocketPal AI 相比如何?',
             a: 'PocketPal AI 是适用于 iOS 和 Android 的免费 MIT 许可聊天客户端;而本应用是闭源且含广告,仅在 Android 上额外提供 Stable Diffusion 图像和提示词工具包。',
           },
+          {
+            q: 'Google Play 上的评分如何?',
+            a: '截至 2026 年 12 月 15 日,Google Play 显示平均 2.5 星,共 84 条评分。这是商店中用户的看法,不是 PromptQuorum 的结论。',
+          },
+          {
+            q: '可以用于商业工作吗?',
+            a: '开发者政策页面(针对“Local AI Hub Android”撰写)中的条款授予个人、非商业用途的使用许可,并说明你拥有它生成的内容,同时你必须遵守每个已下载模型自己的许可。商业使用前请先阅读条款和模型许可;这不构成法律建议。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
-        content: 'Local AI: Offline Chat & Image 在一款免费 Android 应用中提供离线聊天、Stable Diffusion 图像生成和 15 个提示词工具包,其数据安全部分声明未收集数据。另一方面,应用含广告,源代码未公开且未注明许可证,模型清单和引擎未披露,安装量较小(5000+ 下载),并且这里没有任何实际测试。它适合想要一款免费、功能齐全的离线应用并接受这些条件的 Android 用户;想要可审计代码的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
+        content: 'Local AI: Offline Chat & Image 在一款免费 Android 应用中提供离线聊天、Stable Diffusion 图像生成和 15 个提示词工具包,其数据安全部分声明未收集数据。另一方面,应用含广告,源代码未公开且未注明许可证,模型清单和引擎未披露,安装量较小(10000+ 下载),并且这里没有任何实际测试。它适合想要一款免费、功能齐全的离线应用并接受这些条件的 Android 用户;想要可审计代码的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[Google Play 上的 Local AI: Offline Chat & Image](https://play.google.com/store/apps/details?id=com.geetmark.localai) — 描述、数据安全部分、广告标签、下载量和日期,2026 年 10 月 9 日查阅。',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — 开发者网站、其 [Android 隐私政策](https://localai.appsgm.com/policy/android)以及应用和下载页面,2026 年 10 月 9 日查阅。',
+          '[Google Play 上的 Local AI: Offline Chat & Image](https://play.google.com/store/apps/details?id=com.geetmark.localai) — 描述、数据安全部分、广告标签、下载量和日期,2026 年 12 月 15 日查阅。',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — 开发者网站、其 [Android 隐私政策](https://localai.appsgm.com/policy/android)以及应用和下载页面,2026 年 12 月 15 日查阅。',
         ],
       },
       relatedReading: {
@@ -2983,15 +3055,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/local-ai-geetmark-review-hero-ko.webp',
     title: 'Local AI: Offline Chat & Image 리뷰: Stable Diffusion과 프롬프트 툴킷을 갖춘 무료 Android 앱',
-    seoTitle: 'Local AI: Offline Chat & Image 리뷰 (Android)',
-    intro: 'Local AI: Offline Chat & Image는 [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai)가 Google Play에 게시한 무료 Android 앱으로, 언어 모델과 Stable Diffusion 이미지 생성을 휴대폰에서 실행하며 글쓰기·코딩·학습·비즈니스용 프롬프트 툴킷 15종을 내장합니다. 스토어 페이지에는 “광고 포함” 표시가 있고, 소스 코드는 공개되어 있지 않으며, 라이선스도 명시되어 있지 않습니다. 이 리뷰는 2026년 10월 9일에 확인한 Google Play 페이지와 개발자 웹사이트 [localai.appsgm.com](https://localai.appsgm.com/)을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다. 오픈소스 LocalAI 서버 프로젝트와는 무관합니다.',
-    metaDescription: 'Local AI: Offline Chat & Image 리뷰: 오프라인 모델 20종 이상, Stable Diffusion 이미지, 프롬프트 툴킷 15종을 갖춘 무료 Android 앱. 광고, 개인정보, 한계.',
+    seoTitle: 'Local AI: Offline Chat & Image 리뷰',
+    intro: 'Local AI: Offline Chat & Image는 [GeetMark](https://play.google.com/store/apps/details?id=com.geetmark.localai)가 Google Play에 게시한 무료 Android 앱으로, 언어 모델과 Stable Diffusion 이미지 생성을 휴대폰에서 실행하며 글쓰기·코딩·학습·비즈니스용 프롬프트 툴킷 15종을 내장합니다. 스토어 페이지에는 “광고 포함” 표시가 있고, 소스 코드는 공개되어 있지 않으며, 라이선스도 명시되어 있지 않습니다. 이 리뷰는 2026년 12월 15일에 확인한 Google Play 페이지와 개발자 웹사이트 [localai.appsgm.com](https://localai.appsgm.com/)을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다. 오픈소스 LocalAI 서버 프로젝트와는 무관합니다.',
+    metaDescription: 'Local AI: Offline Chat & Image 리뷰: 오프라인 모델 20종 이상, Stable Diffusion 이미지, 프롬프트 툴킷 15종을 갖춘 무료 Android 앱. 광고와 한계.',
     twitterDescription: 'Local AI: Offline Chat & Image 리뷰: 오프라인 채팅과 Stable Diffusion 이미지, 프롬프트 툴킷 15종을 갖춘 무료 Android 앱. 광고 포함, 비공개 소스, 라이선스 미명시.',
     audience: '바로 쓸 수 있는 프롬프트 툴킷이 있는 무료 오프라인 채팅·이미지 앱을 찾으면서, 출처가 확인해 준 내용과 개발자의 주장일 뿐인 내용, 확인하지 못한 내용을 알고 싶은 Android 사용자를 위한 글입니다.',
     readTime: '8분 읽기',
@@ -3009,7 +3081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Stable Diffusion', 'LoRA', 'Hugging Face models'],
     current_hardware_mentioned: ['Android', 'Snapdragon 8 Gen 1', 'Snapdragon NPU'],
-    leadAnswerBlock: '**GeetMark의 Local AI: Offline Chat & Image는 언어 모델과 Stable Diffusion을 기기에서 실행하고 프롬프트 툴킷 15종을 더한 무료 Android 앱으로, 계정도 API 키도 필요 없습니다.** Google Play 페이지는 데이터를 수집하거나 공유하지 않는다고 밝히지만 “광고 포함” 표시도 함께 있습니다. 소스 코드는 공개되지 않았고 라이선스도 명시되지 않았으며, Play 페이지 데이터에는 2026년 10월 9일 기준 버전이 26.10.11로 나와 있습니다.',
+    leadAnswerBlock: '**GeetMark의 Local AI: Offline Chat & Image는 언어 모델과 Stable Diffusion을 기기에서 실행하고 프롬프트 툴킷 15종을 더한 무료 Android 앱으로, 계정도 API 키도 필요 없습니다.** Google Play 페이지는 데이터를 수집하거나 공유하지 않는다고 밝히지만 “광고 포함” 표시도 함께 있습니다. 소스 코드는 공개되지 않았고 라이선스도 명시되지 않았으며, Play 페이지 데이터에는 2026년 12월 15일 기준 버전이 26.10.11로 나와 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Local AI: Offline Chat & Image는 무료이고 오프라인으로 작동하나요?',
@@ -3018,9 +3090,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play](https://play.google.com/store/apps/details?id=com.geetmark.localai)에서 무료입니다. iPhone 버전은 없으며, Google Play에는 이 앱의 데스크톱 버전도 올라와 있지 않습니다(개발자 웹사이트는 별도로 Windows, macOS, Linux용 앱을 소개하지만 그 다운로드는 확인할 수 없었습니다).',
           '1B~22B 파라미터의 언어 모델 20종 이상과 채팅하거나 Stable Diffusion으로 이미지를 생성합니다(텍스트→이미지, 이미지→이미지, 인페인팅).',
           '추가 기능: Study, Code, Writing, Interview 등 프롬프트 툴킷(“Labs”) 15종, LoRA 지원, 이미지 업스케일러.',
-          '2026년 10월 9일 확인: Google Play 다운로드 5천 회 이상, 2026년 4월 4일 출시, 2026년 9월 30일 마지막 업데이트.',
+          '2026년 12월 15일 확인: Google Play 다운로드 1만 회 이상, 2026년 4월 4일 출시, 2026년 9월 30일 마지막 업데이트.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3105,12 +3177,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '가격과 라이선스: 광고가 있는 무료 앱이며, 라이선스 문서도 공개 소스 저장소도 찾지 못했습니다.',
           '범위: 채팅 모델 20종 이상(1B~22B 파라미터), LoRA와 .safetensors를 지원하는 Stable Diffusion, 로컬 모델 관리자, 임베딩, 업스케일러.',
           '하드웨어: 페이지는 RAM 4GB 이상, 저장공간 2~15GB, 최고 속도를 위한 Snapdragon 8 Gen 1 이상을 권장하며 CPU와 GPU로의 대체 실행도 지원합니다.',
-          '2026년 10월 9일 확인 정보: 버전 26.10.11, 다운로드 5천 회 이상, Android 8.0 이상, 전체 이용가(USK).',
+          '2026년 12월 15일 확인 정보: 버전 26.10.11, 다운로드 1만 회 이상, Android 8.0 이상, 전체 이용가(USK).',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 9일에 확인한 Google Play 페이지와 개발자 웹사이트를 바탕으로 합니다. 기능은 개발자 자신의 설명이며, PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 2026년 12월 15일에 확인한 Google Play 페이지와 개발자 웹사이트를 바탕으로 합니다. 기능은 개발자 자신의 설명이며, PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
           },
         ],
       },
@@ -3147,7 +3219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '공개되지 않음',
           },
         ],
-        note: '2026년 10월 9일에 확인한 버전: 26.10.11(Play 페이지에 내장된 데이터에서 확인). Play에서의 마지막 업데이트는 2026년 9월 30일입니다.',
+        note: '2026년 12월 15일에 확인한 버전: 26.10.11(Play 페이지에 내장된 데이터에서 확인). Play에서의 마지막 업데이트는 2026년 9월 30일입니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3203,6 +3275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Google Play의 “데이터 보안” 항목은 “수집된 데이터 없음”과 “서드 파티와 공유되는 데이터 없음”을 선언하고, 설명은 이 앱을 “완전한 오프라인: 클라우드 없음, 추적 없음”이라고 소개합니다.** 같은 페이지에 “광고 포함” 표시도 있습니다.',
           '개발자의 [Android 개인정보 처리방침](https://localai.appsgm.com/policy/android)은 “Local AI Hub Android”라는 제품을 기준으로 작성되어 있으며, 선택적 비정상 종료 보고서와 기본 기기 정보를 언급하고 모델을 Hugging Face와 Civitai 같은 출처에서 내려받는다고 설명합니다. 이는 개발자의 선언일 뿐 감사 결과가 아니며, 소스 코드가 공개되지 않아 어느 것도 코드로 확인할 수 없습니다.',
+          '“Local AI Hub Android”용으로 작성된 같은 정책 페이지에는 요청 권한도 나와 있습니다. 저장소, 인터넷(모델 다운로드용, 선택), 카메라(인페인팅과 업스케일용), 알림입니다. 해당 약관은 앱을 개인적·비상업적으로 사용할 수 있는 라이선스를 부여하고, 생성한 콘텐츠는 이용자의 소유라고 밝히며, 내려받은 각 모델의 라이선스를 준수할 책임을 이용자에게 지웁니다.',
         ],
         callouts: [
           {
@@ -3278,8 +3351,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[Off Grid AI](/ko/power-local-llm/off-grid-ai-review)',
-            '플랫폼': 'Android, iOS, Mac, Windows',
-            '가격 / 라이선스': '프리미엄 / MIT',
+            '플랫폼': 'Android, iOS, Mac, Windows, Linux',
+            '가격 / 라이선스': '프리미엄 / MIT(모바일), AGPL-3.0(데스크톱)',
             '주요 차이점': '비전, 음성, 문서 채팅을 지원하는 오프라인 채팅',
           },
           {
@@ -3325,19 +3398,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'PocketPal AI와 비교하면 어떤가요?',
             a: 'PocketPal AI는 iOS와 Android용 무료 MIT 라이선스 채팅 클라이언트이고, 이 앱은 비공개 소스에 광고가 있으며 Android에서만 Stable Diffusion 이미지와 프롬프트 툴킷을 더합니다.',
           },
+          {
+            q: 'Google Play 평점은 어떻습니까?',
+            a: '2026년 12월 15일 기준 Google Play는 평균 2.5점(84건의 평점)을 표시합니다. 이는 스토어 이용자의 의견이며 PromptQuorum의 확인 결과가 아닙니다.',
+          },
+          {
+            q: '상업적 작업에 사용할 수 있습니까?',
+            a: '개발자 정책 페이지(“Local AI Hub Android”용)의 약관은 앱을 개인적·비상업적으로 사용할 수 있는 라이선스를 부여하고 생성물은 이용자의 소유라고 밝히지만, 내려받은 각 모델의 라이선스도 준수해야 합니다. 상업적으로 사용하기 전에 약관과 모델 라이선스를 확인하십시오. 법률 자문이 아닙니다.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '총평',
-        content: 'Local AI: Offline Chat & Image는 오프라인 채팅, Stable Diffusion 이미지 생성, 프롬프트 툴킷 15종을 하나의 무료 Android 앱에 담았고, 데이터 보안 항목은 수집 데이터가 없다고 밝힙니다. 반면 광고가 있고, 소스 코드는 공개되지 않았으며 라이선스도 명시되지 않았고, 모델 목록과 엔진이 공개되지 않았으며, 설치 규모는 다운로드 5천 회 이상으로 작고, 직접 테스트한 내용은 없습니다. 이런 조건을 받아들이면서 모든 것을 해 주는 무료 오프라인 앱을 원하는 Android 사용자에게 맞고, 검증 가능한 코드를 원한다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)와 비교해 볼 수 있습니다.',
+        content: 'Local AI: Offline Chat & Image는 오프라인 채팅, Stable Diffusion 이미지 생성, 프롬프트 툴킷 15종을 하나의 무료 Android 앱에 담았고, 데이터 보안 항목은 수집 데이터가 없다고 밝힙니다. 반면 광고가 있고, 소스 코드는 공개되지 않았으며 라이선스도 명시되지 않았고, 모델 목록과 엔진이 공개되지 않았으며, 설치 규모는 다운로드 1만 회 이상으로 작고, 직접 테스트한 내용은 없습니다. 이런 조건을 받아들이면서 모든 것을 해 주는 무료 오프라인 앱을 원하는 Android 사용자에게 맞고, 검증 가능한 코드를 원한다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)와 비교해 볼 수 있습니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 Local AI: Offline Chat & Image](https://play.google.com/store/apps/details?id=com.geetmark.localai) — 설명, 데이터 보안 항목, 광고 표시, 다운로드 수와 날짜. 2026년 10월 9일 확인.',
-          '[localai.appsgm.com](https://localai.appsgm.com/) — 개발자 웹사이트와 [Android 개인정보 처리방침](https://localai.appsgm.com/policy/android), 앱 및 다운로드 페이지. 2026년 10월 9일 확인.',
+          '[Google Play의 Local AI: Offline Chat & Image](https://play.google.com/store/apps/details?id=com.geetmark.localai) — 설명, 데이터 보안 항목, 광고 표시, 다운로드 수와 날짜. 2026년 12월 15일 확인.',
+          '[localai.appsgm.com](https://localai.appsgm.com/) — 개발자 웹사이트와 [Android 개인정보 처리방침](https://localai.appsgm.com/policy/android), 앱 및 다운로드 페이지. 2026년 12월 15일 확인.',
         ],
       },
       relatedReading: {
