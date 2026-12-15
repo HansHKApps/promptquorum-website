@@ -6,6 +6,7 @@
 // / "No data shared with third parties") and the privacy policy it links (github.com/Ron-Bee/privacy.html, file "privacy policy",
 // "Last updated: February 2026": nothing collected, stored or transmitted; network only for optional model/app downloads;
 // it does not mention documents, the Vault or purchases).
+// Re-checked 2026-12-15 on the Play listing: version 3.5.0, updated 2026-10-01, US $6.99, JP JPY 1,220, SA SAR 29.99 confirmed; DE/ES/FR/BR/KR figures below are from 2026-10-16 and were not re-read.
 // Per-storefront Play in-app purchase price (checked 2026-10-16, one price shown per storefront): US $6.99, DE EUR 6,99,
 // ES/FR EUR 7,49, JP JPY 1,220, BR R$ 9,99, KR KRW 12,000, SA SAR 29.99; the Chinese storefront showed no price. The title is
 // "Honey LLM - Offline AI" in every storefront checked; the privacy policy calls the app "HoneyLLM Offline AI".
@@ -54,12 +55,12 @@ export const app: ToolRecord = {
   // downloaded in-app; localLlm/multiFormat/citations = on-device document Q&A over PDF, DOCX, TXT and Markdown with
   // "supporting page or section references". importModels, voice and visionInput stay unset: none is described.
   compare: { offline: true, modelDownloads: true, localLlm: true, multiFormat: true, citations: true },
-  lastVerifiedDate: '2026-10-16',
-  lastUpstreamUpdate: '2026-10-01', // Google Play updated-on, read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-10-01', // Google Play updated-on, re-read 2026-12-15 (still 1 Oct 2026, v3.5.0, 75 days: not stale)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ronbee.honeyllm',
   reviewSlug: 'honey-llm-review',
   pqReview: {
-    date: '2026-10-16',
+    date: '2026-12-15',
     version: '3.5.0',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.ronbee.honeyllm',
   },

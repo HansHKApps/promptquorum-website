@@ -19,12 +19,13 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'freemium', // hosted Plano-family models free to use; self-host locally or pay for hosted API keys, verified 2026-09-18
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // an Envoy-based proxy/data-plane, not an inference engine itself — no GPU requirement, verified 2026-09-18
-  stars: 7056, // github.com/katanemo/plano, verified via GitHub API 2026-09-18
+  stars: 7148, // github.com/katanemo/plano, GitHub API 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['agent', 'serve'],
   url: 'github.com/katanemo/plano',
   reviewSlug: 'plano-review', // dedicated PromptQuorum review — added 2026-09-19
+  pqReview: { date: '2026-12-15', version: '0.4.40', versionSourceUrl: 'https://github.com/katanemo/plano/releases/tag/0.4.40' },
   tagline: {
     en: 'Self-hosted, Envoy-based AI proxy and data plane for agentic apps with smart LLM routing, observability, and guardrails',
     de: 'Selbst gehosteter, auf Envoy basierender KI-Proxy und Data Plane für agentenbasierte Anwendungen mit intelligentem LLM-Routing, Observability und Guardrails',
@@ -38,7 +39,7 @@ export const app: ToolRecord = {
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { tracing: true, openTelemetry: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-07', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-13', // newest commit on main (GitHub API, read 2026-12-15); latest release 0.4.40 published 2026-11-30
   lastUpstreamUpdateSource: 'https://github.com/katanemo/plano',
 }

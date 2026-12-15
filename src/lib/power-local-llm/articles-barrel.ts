@@ -565,6 +565,7 @@ import { article as a_next_ai_draw_io_review } from './articles/next-ai-draw-io-
 import { article as a_oriveo_review } from './articles/oriveo-review'
 import { article as a_open_paper_review } from './articles/open-paper-review'
 import { article as a_sentient_os_review } from './articles/sentient-os-review'
+import { article as a_remynd_review } from './articles/remynd-review'
 import { article as a_rowboat_review } from './articles/rowboat-review'
 import { article as a_pyvideotrans_review } from './articles/pyvideotrans-review'
 
@@ -1171,6 +1172,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'oriveo-review':                                       a_oriveo_review,
   'open-paper-review':                                   a_open_paper_review,
   'sentient-os-review':                                  a_sentient_os_review,
+  'remynd-review':                                       a_remynd_review,
   'rowboat-review':                                      a_rowboat_review,
   'pyvideotrans-review':                                 a_pyvideotrans_review,
 }

@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 12535, // github.com/bentoml/OpenLLM, verified 2026-09-18
+  stars: 12631, // github.com/bentoml/OpenLLM, GitHub API 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['serve', 'build'],
@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   reviewSlug: 'openllm-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-12', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-10-22', // newest commit on main (GitHub API, read 2026-12-15); latest release v0.6.30 is from 2025-04-21
   lastUpstreamUpdateSource: 'https://github.com/bentoml/OpenLLM',
 }

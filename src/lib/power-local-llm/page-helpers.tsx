@@ -1282,6 +1282,7 @@ const HUB_THEMES: Array<{
       'presenton-review',
       'genoffice-review',
       'screenpipe-review',
+      'remynd-review',
       'reactive-resume-review',
       'labelme-review',
       'next-ai-draw-io-review',

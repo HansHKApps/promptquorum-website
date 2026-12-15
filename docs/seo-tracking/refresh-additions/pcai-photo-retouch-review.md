@@ -1,0 +1,79 @@
+
+## 2026-12-15 (vs HEAD)
+- pcAI Photo Retouch is a photo-editing app for iPhone, iPad, Mac and Apple Vision that restores old photos and applies sketch, oil-painting and Van Gogh "Starry Night" styles, using an AI model that its developer says runs entirely on the device. It is published on the App Store by [维 艾 (Wei Ai)](htt
+- Version 1.1.0 (state of the listing on 15 December 2026).
+- Version as verified on 15 December 2026: 1.1.0, last updated on 20 February 2026; the download is 34.9 MB and the app is free to install.
+- Is pcAI Photo Retouch still being updated?
+- According to the App Store listing, no: when checked on 15 December 2026, the latest version was still 1.1.0 from 20 February 2026, almost ten months earlier. Earlier releases were 1.0.0 (27 August 2025), 1.0.1 (3 September 2025) and 1.0.2 (4 November 2025). Check the version history before relying 
+- Which in-app purchase unlocks which feature?
+- The sources do not say. The listing names Pro Light, Pro Infinity and Starry Night Style as in-app purchases and separately mentions subscription features for sharing and multi-size export; the Japanese listing says "Subscriptions auto-renew" without marking any of the three purchases as a subscript
+- How can I check the offline claim myself?
+- The developer states that the app works without an internet connection. You can switch on airplane mode before opening a photo and see whether restoration still runs. PromptQuorum has not done this test, and it would only show that processing works offline, not what the app does with data while conn
+- pcAI Photo Retouch ist eine Foto-App für iPhone, iPad, Mac und Apple Vision, die alte Fotos restauriert und Stile wie Skizze, Ölgemälde und Van Goghs „Sternennacht“ anwendet, mit einem KI-Modell, das laut Entwickler vollständig auf dem Gerät läuft. Herausgeber im App Store ist [维 艾 (Wei Ai)](https:/
+- Version 1.1.0 (Stand des Eintrags am 15. Dezember 2026).
+- Geprüfte Version am 15. Dezember 2026: 1.1.0, zuletzt am 20. Februar 2026 aktualisiert; der Download ist 34,9 MB groß, die App ist kostenlos installierbar.
+- Wird pcAI Photo Retouch noch aktualisiert?
+- Nach dem App-Store-Eintrag nicht: Bei der Prüfung am 15. Dezember 2026 war weiterhin Version 1.1.0 vom 20. Februar 2026 die neueste, also fast zehn Monate alt. Davor erschienen 1.0.0 (27. August 2025), 1.0.1 (3. September 2025) und 1.0.2 (4. November 2025). Prüfen Sie den Versionsverlauf, bevor Sie 
+- Welcher In-App-Kauf schaltet welche Funktion frei?
+- Das geht aus den Quellen nicht hervor. Der Eintrag nennt Pro Light, Pro Infinity und Starry Night Style als In-App-Käufe und erwähnt getrennt Abo-Funktionen für das Teilen und den Export in mehreren Größen; der japanische Eintrag schreibt „Subscriptions auto-renew“, ohne einen der drei Käufe als Abo
+- Wie lässt sich die Offline-Angabe selbst prüfen?
+- Der Entwickler gibt an, dass die App ohne Internetverbindung arbeitet. Sie können den Flugmodus einschalten, bevor Sie ein Foto öffnen, und sehen, ob die Wiederherstellung weiterläuft. PromptQuorum hat diesen Test nicht durchgeführt; er würde zudem nur zeigen, dass die Verarbeitung offline funktioni
+- pcAI Photo Retouch es una app de edición de fotos para iPhone, iPad, Mac y Apple Vision que restaura fotos antiguas y aplica estilos de boceto, óleo y «La noche estrellada» de Van Gogh, con un modelo de IA que según su desarrollador se ejecuta por completo en el dispositivo. La publica en la App Sto
+- Versión 1.1.0 (estado de la ficha el 15 de diciembre de 2026).
+- Versión verificada el 15 de diciembre de 2026: 1.1.0, actualizada por última vez el 20 de febrero de 2026; la descarga ocupa 34.9 MB y la app es gratuita de instalar.
+- ¿Se sigue actualizando pcAI Photo Retouch?
+- Según la ficha de la App Store, no: al comprobarla el 15 de diciembre de 2026, la versión más reciente seguía siendo la 1.1.0 del 20 de febrero de 2026, de hace casi diez meses. Antes salieron la 1.0.0 (27 de agosto de 2025), la 1.0.1 (3 de septiembre de 2025) y la 1.0.2 (4 de noviembre de 2025). Re
+- ¿Qué compra integrada desbloquea cada función?
+- Las fuentes no lo indican. La ficha nombra Pro Light, Pro Infinity y Starry Night Style como compras integradas y menciona por separado funciones de suscripción para compartir y exportar en varios tamaños; la ficha japonesa dice «Subscriptions auto-renew» sin marcar ninguna de las tres compras como 
+- ¿Cómo puedo comprobar por mi cuenta que funciona sin conexión?
+- El desarrollador afirma que la app funciona sin conexión a internet. Puedes activar el modo avión antes de abrir una foto y ver si la restauración sigue funcionando. PromptQuorum no ha hecho esta prueba, y además solo demostraría que el procesamiento funciona sin conexión, no qué hace la app con los
+- pcAI Photo Retouch est une application de retouche photo pour iPhone, iPad, Mac et Apple Vision qui restaure les vieilles photos et applique des styles croquis, peinture à l\'huile et « La Nuit étoilée » de Van Gogh, avec un modèle d\'IA qui, selon son développeur, s\'exécute entièrement sur l\'appa
+- Version 1.1.0 (état de la fiche au 15 décembre 2026).
+- Version vérifiée le 15 décembre 2026 : 1.1.0, mise à jour pour la dernière fois le 20 février 2026 ; le téléchargement pèse 34.9 Mo et l\'application est gratuite à installer.
+- pcAI Photo Retouch est-elle encore mise à jour ?
+- D\'après la fiche App Store, non : lors de la vérification du 15 décembre 2026, la dernière version restait la 1.1.0 du 20 février 2026, soit près de dix mois plus tôt. Les versions précédentes sont la 1.0.0 (27 août 2025), la 1.0.1 (3 septembre 2025) et la 1.0.2 (4 novembre 2025). Consultez l\'hist
+- Quel achat intégré débloque quelle fonction ?
+- Les sources ne le disent pas. La fiche nomme Pro Light, Pro Infinity et Starry Night Style comme achats intégrés et mentionne séparément des fonctions d\'abonnement pour le partage et l\'export en plusieurs tailles ; la fiche japonaise indique « Subscriptions auto-renew » sans désigner l\'un des tro
+- Comment vérifier soi-même l\'affirmation du fonctionnement hors ligne ?
+- Le développeur indique que l\'application fonctionne sans connexion internet. Vous pouvez activer le mode avion avant d\'ouvrir une photo et voir si la restauration fonctionne encore. PromptQuorum n\'a pas réalisé ce test ; il montrerait seulement que le traitement fonctionne hors ligne, pas ce que 
+- pcAI Photo Retouchは、iPhone、iPad、Mac、Apple Vision向けの写真編集アプリです。古い写真を修復し、スケッチ、油絵、ゴッホ「星月夜」風のスタイルを適用します。開発元によると、AIモデルは完全に端末内で動作します。App Storeでの公開元は[维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)です。このレビューはApp Storeの掲載内容と開発元自身のページに基づいており、確認日は2026年12月15日です。PromptQuorumはアプリを実際には試していませ
+- バージョン1.1.0(2026年12月15日時点の掲載内容)。
+- 2026年12月15日に確認したバージョン:1.1.0、最終更新は2026年2月20日。ダウンロードサイズは34.9 MBで、インストールは無料です。
+- pcAI Photo Retouchは今も更新されていますか?
+- App Storeの掲載情報によると、更新されていません。2026年12月15日の確認時点でも最新版は2026年2月20日のバージョン1.1.0で、約10か月前のものです。それ以前は1.0.0(2025年8月27日)、1.0.1(2025年9月3日)、1.0.2(2025年11月4日)でした。ご利用の前にバージョン履歴をご確認ください。
+- 情報源からは分かりません。掲載情報ではPro Light、Pro Infinity、Starry Night Styleがアプリ内課金として挙げられ、共有や複数サイズでの書き出しはサブスクリプション機能として別に説明されています。日本のストアの説明には「Subscriptions auto-renew」とありますが、3つの課金のどれがサブスクリプションかは示されていません。購入前に[サポートページ](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html)から開発元にご確認ください。
+- オフラインで動作するという説明を自分で確かめるには?
+- 開発元は、インターネット接続なしで動作すると説明しています。写真を開く前に機内モードをオンにして、修復が動くかを確認できます。PromptQuorumはこの確認を行っていません。また、この方法で分かるのはオフラインでも処理が動くことだけで、接続中にアプリがデータをどう扱うかは分かりません。
+- O pcAI Photo Retouch é um app de edição de fotos para iPhone, iPad, Mac e Apple Vision que restaura fotos antigas e aplica estilos de esboço, pintura a óleo e «A Noite Estrelada» de Van Gogh, usando um modelo de IA que, segundo o desenvolvedor, roda inteiramente no aparelho. Ele é publicado na App S
+- Versão 1.1.0 (estado da página em 15 de dezembro de 2026).
+- Versão verificada em 15 de dezembro de 2026: 1.1.0, atualizada pela última vez em 20 de fevereiro de 2026; o download tem 34.9 MB e o app é gratuito para instalar.
+- O pcAI Photo Retouch ainda recebe atualizações?
+- Segundo a página da App Store, não: na verificação de 15 de dezembro de 2026, a versão mais recente continuava sendo a 1.1.0, de 20 de fevereiro de 2026, quase dez meses antes. As anteriores foram a 1.0.0 (27 de agosto de 2025), a 1.0.1 (3 de setembro de 2025) e a 1.0.2 (4 de novembro de 2025). Conf
+- Qual compra no app libera qual recurso?
+- As fontes não informam. A página cita Pro Light, Pro Infinity e Starry Night Style como compras no app e menciona separadamente recursos de assinatura para compartilhar e exportar em vários tamanhos; a página japonesa diz “Subscriptions auto-renew” sem indicar qual das três compras é uma assinatura.
+- Como posso conferir por conta própria que funciona offline?
+- O desenvolvedor afirma que o app funciona sem conexão com a internet. Você pode ativar o modo avião antes de abrir uma foto e ver se a restauração ainda roda. O PromptQuorum não fez esse teste, e ele só mostraria que o processamento funciona offline, não o que o app faz com os dados quando há conexã
+- pcAI Photo Retouch تطبيق لتحرير الصور على iPhone وiPad وMac وApple Vision، يرمّم الصور القديمة ويطبّق أنماط الرسم بالقلم والزيت و«الليلة المرصعة بالنجوم» لفان غوغ، بنموذج ذكاء اصطناعي يقول مطوّره إنه يعمل بالكامل على الجهاز. ينشره في App Store الناشر [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-ph
+- الإصدار 1.1.0 (حالة الصفحة في 15 ديسمبر 2026).
+- الإصدار الذي جرى التحقق منه في 15 ديسمبر 2026: 1.1.0، وآخر تحديث له في 20 فبراير 2026؛ حجم التنزيل 34.9 MB والتثبيت مجاني.
+- هل لا يزال pcAI Photo Retouch يتلقى تحديثات؟
+- بحسب صفحة App Store، لا: عند التحقق في 15 ديسمبر 2026 ظل أحدث إصدار هو 1.1.0 الصادر في 20 فبراير 2026، أي قبل نحو عشرة أشهر. وسبقته الإصدارات 1.0.0 (27 أغسطس 2025) و1.0.1 (3 سبتمبر 2025) و1.0.2 (4 نوفمبر 2025). راجع سجل الإصدارات قبل الاعتماد على التطبيق.
+- أي عملية شراء داخل التطبيق تفتح أي ميزة؟
+- لا تذكر المصادر ذلك. تسرد الصفحة Pro Light وPro Infinity وStarry Night Style كمشتريات داخل التطبيق، وتذكر على نحو منفصل ميزات اشتراك للمشاركة والتصدير بأحجام متعددة؛ وتكتب الصفحة اليابانية «Subscriptions auto-renew» دون أن تحدد أيًّا من المشتريات الثلاث اشتراكًا. اسأل المطوّر عبر [صفحة الدعم](https:
+- كيف أتحقق بنفسي من أن التطبيق يعمل دون اتصال؟
+- يذكر المطوّر أن التطبيق يعمل دون اتصال بالإنترنت. يمكنك تفعيل وضع الطيران قبل فتح صورة ومعرفة هل لا يزال الترميم يعمل. لم يجرِ PromptQuorum هذا الاختبار، وهو لن يبيّن إلا أن المعالجة تعمل دون اتصال، لا ما يفعله التطبيق بالبيانات عند وجود اتصال.
+- pcAI Photo Retouch是一款面向iPhone、iPad、Mac和Apple Vision的照片编辑应用,可修复老照片并应用素描、油画和梵高《星月夜》风格,开发者称其AI模型完全在设备上运行。它由[维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)在App Store发布。本评测基于App Store页面和开发者自己的网页,核查日期为2026年12月15日;PromptQuorum没有实际测试这款应用。
+- 版本1.1.0(2026年12月15日的页面状态)。
+- 2026年12月15日核实的版本:1.1.0,最近一次更新为2026年2月20日;下载大小为34.9 MB,安装免费。
+- 根据App Store页面,没有。2026年12月15日核查时,最新版本仍是2026年2月20日发布的1.1.0,距今将近十个月。此前的版本为1.0.0(2025年8月27日)、1.0.1(2025年9月3日)和1.0.2(2025年11月4日)。在依赖该应用之前,请先查看版本历史。
+- 现有来源没有说明。页面将Pro Light、Pro Infinity和Starry Night Style列为应用内购买,并另外提到用于分享和多尺寸导出的订阅功能;日本商店的页面写有“Subscriptions auto-renew”,但没有标明三项购买中哪一项是订阅。购买前请通过[支持页面](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html)向开发者咨询。
+- 开发者称该应用无需联网即可使用。你可以在打开照片前先开启飞行模式,看修复功能是否仍能运行。PromptQuorum没有做过这项测试;而且它只能说明处理可以离线进行,无法说明联网时应用如何处理数据。
+- pcAI Photo Retouch는 iPhone, iPad, Mac, Apple Vision용 사진 편집 앱으로, 오래된 사진을 복원하고 스케치, 유화, 반 고흐의 「별이 빛나는 밤」 스타일을 적용합니다. 개발자는 AI 모델이 전적으로 기기에서 실행된다고 밝힙니다. App Store 게시자는 [维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)입니다. 이 리뷰는 App Store 등록 정보와 개발자의 자체 페이지를 바탕으로 하며 확인일은 2026년 12월 
+- 버전 1.1.0(2026년 12월 15일 기준 등록 정보).
+- 2026년 12월 15일에 확인한 버전: 1.1.0, 마지막 업데이트는 2026년 2월 20일입니다. 다운로드 크기는 34.9 MB이며 설치는 무료입니다.
+- pcAI Photo Retouch는 지금도 업데이트되고 있습니까?
+- App Store 등록 정보에 따르면 그렇지 않습니다. 2026년 12월 15일 확인 시점에도 최신 버전은 2026년 2월 20일의 1.1.0이었으며, 약 10개월 전입니다. 이전 버전은 1.0.0(2025년 8월 27일), 1.0.1(2025년 9월 3일), 1.0.2(2025년 11월 4일)였습니다. 앱을 이용하기 전에 버전 기록을 확인하시기 바랍니다.
+- 어떤 인앱 구매로 어떤 기능을 쓸 수 있습니까?
+- 출처에는 나와 있지 않습니다. 등록 정보에는 Pro Light, Pro Infinity, Starry Night Style이 인앱 구매로 나열되어 있고, 공유와 여러 크기 내보내기는 구독 기능으로 따로 언급됩니다. 일본 스토어 설명에는 "Subscriptions auto-renew"라고 되어 있으나 세 가지 구매 중 어느 것이 구독인지는 표시되어 있지 않습니다. 구매 전에 [지원 페이지](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html)를 통해 개발자에게 문의하시기 바랍니다.
+- 오프라인 작동이라는 설명을 직접 확인하려면 어떻게 합니까?
+- 개발자는 앱이 인터넷 연결 없이 작동한다고 밝힙니다. 사진을 열기 전에 비행기 모드를 켜고 복원이 여전히 실행되는지 확인할 수 있습니다. PromptQuorum은 이 테스트를 하지 않았으며, 이 방법으로는 처리가 오프라인에서 작동한다는 것만 알 수 있고 연결된 상태에서 앱이 데이터를 어떻게 다루는지는 알 수 없습니다.

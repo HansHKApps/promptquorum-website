@@ -798,7 +798,7 @@
       "images": []
     },
     "open-webui-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -5441,7 +5441,7 @@
       ]
     },
     "local-llm-electricity-cost-balcony-solar-2026": {
-      "dateModified": "2026-09-25",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-01",
       "hasSections": true,
@@ -6204,7 +6204,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 447 listed projects."
+          "title": "The 14 categories of the directory, covering 448 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -8231,7 +8231,7 @@
       "images": []
     },
     "autogpt-local-review-2026": {
-      "dateModified": "2026-09-20",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8375,7 +8375,7 @@
       "images": []
     },
     "openclaw-review": {
-      "dateModified": "2026-09-20",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -8663,7 +8663,7 @@
       "images": []
     },
     "hilbertraum-review": {
-      "dateModified": "2026-09-25",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-25",
       "hasSections": true,
@@ -9820,7 +9820,7 @@
       "images": []
     },
     "ollama-review": {
-      "dateModified": "2026-11-13",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -10486,7 +10486,7 @@
       "images": []
     },
     "local-ai-geetmark-review": {
-      "dateModified": "2026-10-09",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-10-09",
       "hasSections": true,
@@ -10522,7 +10522,7 @@
       "images": []
     },
     "pcai-photo-retouch-review": {
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-10-16",
       "hasSections": true,
@@ -10540,7 +10540,7 @@
       "images": []
     },
     "honey-llm-review": {
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-10-16",
       "hasSections": true,
@@ -10648,7 +10648,7 @@
       "images": []
     },
     "oscilla-review": {
-      "dateModified": "2026-10-04",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-10-04",
       "hasSections": true,
@@ -10684,7 +10684,7 @@
       "images": []
     },
     "return-editor-review": {
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-10-10",
       "hasSections": true,
@@ -10720,7 +10720,7 @@
       "images": []
     },
     "local-ai-chat-pocket-review": {
-      "dateModified": "2026-10-06",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-10-06",
       "hasSections": true,
@@ -14518,7 +14518,7 @@
       "images": []
     },
     "openllm-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14608,7 +14608,7 @@
       "images": []
     },
     "lmdeploy-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14644,7 +14644,7 @@
       "images": []
     },
     "plano-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14662,7 +14662,7 @@
       "images": []
     },
     "turbo-fieldfare-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14680,7 +14680,7 @@
       "images": []
     },
     "clawrouter-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14716,7 +14716,7 @@
       "images": []
     },
     "intentkit-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -14914,7 +14914,7 @@
       "images": []
     },
     "farfalle-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15112,7 +15112,7 @@
       "images": []
     },
     "parlor-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15130,7 +15130,7 @@
       "images": []
     },
     "izwi-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15220,7 +15220,7 @@
       "images": []
     },
     "willow-inference-server-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15310,7 +15310,7 @@
       "images": []
     },
     "ai-cutoutwerk-review": {
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-15",
       "lastFactChecked": null,
       "publishDate": "2026-10-16",
       "hasSections": true,
@@ -15763,6 +15763,24 @@
       "dateModified": "2026-12-03",
       "lastFactChecked": null,
       "publishDate": "2026-12-03",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "remynd-review": {
+      "dateModified": "2026-12-15",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-15",
       "hasSections": true,
       "langs": [
         "en",

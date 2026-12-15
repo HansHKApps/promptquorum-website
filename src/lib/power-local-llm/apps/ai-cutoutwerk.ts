@@ -1,4 +1,5 @@
 // Local AI App Directory — AI CutoutWerk / AI CutoutCraft (layer: image editing)
+// Refreshed 2026-12-15: version 1.1.1 (11 Nov 2026), prices unchanged in us/de/fr/es/jp/kr/br; stale warning off (34 days).
 // Added 2026-10-16 on Hans's request (no maker contact). Facts verified on 2026-10-16 against the App Store
 // listings (de/us/jp/kr/br/fr/es storefronts + iTunes lookup API), the privacy policy at
 // apps.h53d.xyz/apps/cutoutcraft/policy.html and the developer's product page. The app is listed as
@@ -29,7 +30,7 @@ export const app: ToolRecord = {
     web: 'https://apps.h53d.xyz/apps/cutoutcraft/detail.html',
   },
   installEffort: 'installer',
-  installEvidence: 'Free App Store download (iPhone/iPad/Mac/Apple Vision), version 1.1.0, 101.7 MB — App Store listing checked 2026-10-16',
+  installEvidence: 'Free App Store download (iPhone/iPad/Mac/Apple Vision), version 1.1.1, 102.0 MB — App Store listing checked 2026-12-15',
   tagline: {
     en: 'Offline AI background remover and cutout composer for iPhone, iPad and Mac',
     de: 'Offline-KI-Freisteller und Collage-Editor für iPhone, iPad und Mac',
@@ -42,13 +43,13 @@ export const app: ToolRecord = {
     ko: 'iPhone, iPad, Mac용 오프라인 AI 배경 제거 및 컷아웃 합성 앱',
   },
   reviewSlug: 'ai-cutoutwerk-review', // dedicated PromptQuorum review
-  verdict: 'A small Apple app that removes image backgrounds on-device and composes the cutouts — but it has had no update since 16 February 2026, so check that it still works on your OS before paying.',
+  verdict: 'A small Apple app that removes image backgrounds on-device (per the developer) and composes the cutouts; last updated 11 November 2026 (version 1.1.1), with irregular releases, so try the free tier on your OS before paying.',
   pqReview: {
-    date: '2026-10-16',
-    version: '1.1.0',
+    date: '2026-12-15',
+    version: '1.1.1',
     versionSourceUrl: 'https://apps.apple.com/de/app/ai-cutoutwerk/id6745748800',
   },
-  lastVerifiedDate: '2026-10-16',
-  lastUpstreamUpdate: '2026-02-16', // iTunes lookup API currentVersionReleaseDate + App Store version history (1.1.0), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-11-11', // iTunes lookup API currentVersionReleaseDate (2026-11-11T23:27:34Z) + App Store version history (1.1.1, 11 Nov), read 2026-12-15
   lastUpstreamUpdateSource: 'https://apps.apple.com/de/app/ai-cutoutwerk/id6745748800',
 }

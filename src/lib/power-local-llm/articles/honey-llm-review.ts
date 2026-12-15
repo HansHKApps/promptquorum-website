@@ -13,14 +13,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-en.webp',
     title: 'Honey LLM Review: Offline AI Chat and Document Q&A for Android',
     seoTitle: 'Honey LLM Review: Offline AI Chat and Docs (Android)',
-    intro: 'Honey LLM - Offline AI is an Android app published on Google Play under the developer name [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) that chats with an AI model stored on the phone and answers questions about PDF, DOCX, TXT and Markdown files. It has been on Google Play since March 2026 and is at version 3.5.0. This review is based on the Google Play listing and the app\'s privacy policy, checked on 16 October 2026; PromptQuorum has not tested the app hands-on.',
+    intro: 'Honey LLM - Offline AI is an Android app published on Google Play under the developer name [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) that chats with an AI model stored on the phone and answers questions about PDF, DOCX, TXT and Markdown files. It has been on Google Play since March 2026 and is at version 3.5.0. This review is based on the Google Play listing and the app\'s privacy policy, checked on 16 October 2026 (Google Play listing re-checked on 15 December 2026); PromptQuorum has not tested the app hands-on.',
     metaDescription: 'Honey LLM review: an Android app for offline AI chat and document Q&A with a free demo and a one-time unlock. Source not published, claims not yet tested.',
     twitterDescription: 'Honey LLM review: Android app for offline AI chat and questions about your own files. Free demo, one-time unlock, source not published.',
     audience: 'Android users who want an offline AI chat and document Q&A app and need to know what the sources confirm, what only the developer claims, and what the unlock costs.',
@@ -50,9 +50,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Beginner mode checks the phone and recommends a compatible model; Advanced mode lets you choose the model and tune response behavior.',
           'Answers questions about your own documents and shows supporting page or section references.',
           'Android only, through [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm); no iPhone, desktop or web version is listed.',
-          'Version 3.5.0, last updated on 1 October 2026 (state of the listing on 16 October 2026).',
+          'Version 3.5.0, last updated on 1 October 2026 (state of the listing on 15 December 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': 'Not published',
           },
         ],
-        note: 'No dedicated product website was found: the Play listing links only the privacy policy, and the developer\'s GitHub profile lists no site or repository for the app. Version as verified on 16 October 2026: 3.5.0, last updated on 1 October 2026.',
+        note: 'No dedicated product website was found: the Play listing links only the privacy policy, and the developer\'s GitHub profile lists no site or repository for the app. Version as verified on 15 December 2026: 3.5.0, last updated on 1 October 2026.',
       },
       features: {
         id: 'key-features',
@@ -246,7 +246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'How much does the unlock cost in other countries?',
-            a: 'On 16 October 2026 Google Play listed one in-app purchase price per storefront: $6.99 (US), 6,99 € (Germany), 7,49 € (Spain and France), ¥1,220 (Japan), R$ 9,99 (Brazil), ₩12,000 (South Korea) and 29.99 SAR (Saudi Arabia); the Chinese storefront showed no price. Prices can change at any time.',
+            a: 'On 15 December 2026 Google Play listed the in-app purchase at $6.99 on the US storefront, ¥1,220 on the Japanese storefront and 29.99 SAR on the Saudi Arabian storefront. Other storefronts show their own local price, and prices can change at any time.',
           },
           {
             q: 'Can it read scanned PDFs?',
@@ -271,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Honey LLM - Offline AI on Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — description, release notes, version, Data safety section and price, checked 16 October 2026.',
+          '[Honey LLM - Offline AI on Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — description, release notes, version, Data safety section and price, checked 15 December 2026.',
           '[Privacy policy](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — data-handling statements, last updated February 2026, hosted on the developer\'s GitHub account.',
           '[Ron-Bee on GitHub](https://github.com/Ron-Bee) — the developer\'s public profile, checked 16 October 2026; it lists no product website or repository for this app.',
         ],
@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/honey-llm-review',
       inLanguage: 'en',
       datePublished: '2026-10-16',
-      dateModified: '2026-10-16',
+      dateModified: '2026-12-15',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -363,14 +363,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-de.webp',
     title: 'Honey LLM im Test: Offline-KI-Chat und Dokumentenfragen für Android',
     seoTitle: 'Honey LLM im Test: Offline-KI-Chat und Dokumente (Android)',
-    intro: 'Honey LLM - Offline AI ist eine Android-App, die bei Google Play unter dem Entwicklernamen [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) veröffentlicht wird. Sie chattet mit einem KI-Modell, das auf dem Smartphone gespeichert ist, und beantwortet Fragen zu PDF-, DOCX-, TXT- und Markdown-Dateien. Sie ist seit März 2026 bei Google Play und liegt in Version 3.5.0 vor. Dieser Test beruht auf dem Google-Play-Eintrag und der Datenschutzerklärung der App, geprüft am 16. Oktober 2026; PromptQuorum hat die App nicht selbst ausprobiert.',
+    intro: 'Honey LLM - Offline AI ist eine Android-App, die bei Google Play unter dem Entwicklernamen [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) veröffentlicht wird. Sie chattet mit einem KI-Modell, das auf dem Smartphone gespeichert ist, und beantwortet Fragen zu PDF-, DOCX-, TXT- und Markdown-Dateien. Sie ist seit März 2026 bei Google Play und liegt in Version 3.5.0 vor. Dieser Test beruht auf dem Google-Play-Eintrag und der Datenschutzerklärung der App, geprüft am 16. Oktober 2026 (Google-Play-Eintrag erneut geprüft am 15. Dezember 2026); PromptQuorum hat die App nicht selbst ausprobiert.',
     metaDescription: 'Honey LLM im Test: Android-App für Offline-KI-Chat und Dokumentenfragen, kostenlose Demo und einmalige Freischaltung. Quellcode nicht veröffentlicht.',
     twitterDescription: 'Honey LLM im Test: Android-App für Offline-KI-Chat und Fragen zu PDF-, DOCX-, TXT- und Markdown-Dateien. Kostenlose Demo, einmalige Freischaltung, Quellcode nicht veröffentlicht.',
     audience: 'Android-Nutzer, die eine Offline-KI-App für Chat und Dokumentenfragen suchen und wissen möchten, was die Quellen bestätigen, was nur der Entwickler behauptet und was die Freischaltung kostet.',
@@ -400,9 +400,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der Einsteigermodus prüft das Smartphone und empfiehlt ein passendes Modell; im erweiterten Modus wählen Sie das Modell selbst und passen das Antwortverhalten an.',
           'Beantwortet Fragen zu PDF-, DOCX-, TXT- und Markdown-Dateien und zeigt Verweise auf die zugrunde liegenden Seiten oder Abschnitte.',
           'Nur für Android über [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm); eine Version für iPhone, Desktop oder Web ist nicht aufgeführt.',
-          'Version 3.5.0, zuletzt am 1. Oktober 2026 aktualisiert (Stand des Eintrags am 16. Oktober 2026).',
+          'Version 3.5.0, zuletzt am 1. Oktober 2026 aktualisiert (Stand des Eintrags am 15. Dezember 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -519,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: 'Nicht veröffentlicht',
           },
         ],
-        note: 'Eine eigene Produktwebsite wurde nicht gefunden: Der Play-Eintrag verlinkt nur die Datenschutzerklärung, und das GitHub-Profil des Entwicklers nennt weder eine Website noch ein Repository zur App. Geprüfte Version am 16. Oktober 2026: 3.5.0, zuletzt am 1. Oktober 2026 aktualisiert.',
+        note: 'Eine eigene Produktwebsite wurde nicht gefunden: Der Play-Eintrag verlinkt nur die Datenschutzerklärung, und das GitHub-Profil des Entwicklers nennt weder eine Website noch ein Repository zur App. Geprüfte Version am 15. Dezember 2026: 3.5.0, zuletzt am 1. Oktober 2026 aktualisiert.',
       },
       features: {
         id: 'key-features',
@@ -596,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Was kostet die Freischaltung in anderen Ländern?',
-            a: 'Am 16. Oktober 2026 nannte Google Play pro Store einen In-App-Kaufpreis: $6.99 (USA), 6,99 € (Deutschland), 7,49 € (Spanien und Frankreich), ¥1,220 (Japan), R$ 9,99 (Brasilien), ₩12,000 (Südkorea) und 29.99 SAR (Saudi-Arabien); der chinesische Store zeigte keinen Preis. Preise können sich jederzeit ändern.',
+            a: 'Am 15. Dezember 2026 nannte Google Play für den In-App-Kauf $6.99 im US-Store, ¥1,220 im japanischen Store und 29.99 SAR im saudi-arabischen Store. Andere Stores zeigen einen eigenen lokalen Preis; Preise können sich jederzeit ändern.',
           },
           {
             q: 'Kann die App gescannte PDFs lesen?',
@@ -621,7 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Honey LLM - Offline AI bei Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — Beschreibung, Versionshinweise, Version, Abschnitt „Datensicherheit“ und Preis, geprüft am 16. Oktober 2026.',
+          '[Honey LLM - Offline AI bei Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — Beschreibung, Versionshinweise, Version, Abschnitt „Datensicherheit“ und Preis, geprüft am 15. Dezember 2026.',
           '[Datenschutzerklärung](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — Aussagen zum Umgang mit Daten, zuletzt im Februar 2026 aktualisiert, auf dem GitHub-Konto des Entwicklers gehostet.',
           '[Ron-Bee auf GitHub](https://github.com/Ron-Bee) — öffentliches Profil des Entwicklers, geprüft am 16. Oktober 2026; es nennt weder eine Produktwebsite noch ein Repository für diese App.',
         ],
@@ -641,14 +641,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-es.webp',
     title: 'Reseña de Honey LLM: chat de IA sin conexión y preguntas sobre documentos en Android',
     seoTitle: 'Reseña de Honey LLM: chat de IA offline y documentos',
-    intro: 'Honey LLM - Offline AI es una app de Android publicada en Google Play bajo el nombre de desarrollador [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) que conversa con un modelo de IA almacenado en el teléfono y responde preguntas sobre archivos PDF, DOCX, TXT y Markdown. Está en Google Play desde marzo de 2026 y se encuentra en la versión 3.5.0. Esta reseña se basa en la ficha de Google Play y en la política de privacidad de la app, consultadas el 16 de octubre de 2026; PromptQuorum no ha probado la app personalmente.',
+    intro: 'Honey LLM - Offline AI es una app de Android publicada en Google Play bajo el nombre de desarrollador [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) que conversa con un modelo de IA almacenado en el teléfono y responde preguntas sobre archivos PDF, DOCX, TXT y Markdown. Está en Google Play desde marzo de 2026 y se encuentra en la versión 3.5.0. Esta reseña se basa en la ficha de Google Play y en la política de privacidad de la app, consultadas el 16 de octubre de 2026 (ficha de Google Play revisada de nuevo el 15 de diciembre de 2026); PromptQuorum no ha probado la app personalmente.',
     metaDescription: 'Reseña de Honey LLM: app de Android de chat de IA sin conexión y preguntas sobre documentos, con demo gratuita y desbloqueo único. Código no publicado.',
     twitterDescription: 'Reseña de Honey LLM: app de Android para chat de IA sin conexión y preguntas sobre tus archivos PDF, DOCX, TXT y Markdown. Demo gratuita, desbloqueo único, código no publicado.',
     audience: 'Usuarios de Android que buscan una app de chat de IA sin conexión y preguntas sobre documentos, y quieren saber qué confirman las fuentes, qué afirma solo el desarrollador y cuánto cuesta el desbloqueo.',
@@ -678,9 +678,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El modo Principiante revisa el teléfono y recomienda un modelo compatible; el modo Avanzado te deja elegir el modelo y ajustar el comportamiento de las respuestas.',
           'Responde preguntas sobre archivos PDF, DOCX, TXT y Markdown y muestra referencias a la página o sección que las respalda.',
           'Solo para Android, a través de [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm); no figura ninguna versión para iPhone, escritorio o web.',
-          'Versión 3.5.0, actualizada por última vez el 1 de octubre de 2026 (estado de la ficha el 16 de octubre de 2026).',
+          'Versión 3.5.0, actualizada por última vez el 1 de octubre de 2026 (estado de la ficha el 15 de diciembre de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde conseguirla': 'No publicado',
           },
         ],
-        note: 'No se encontró un sitio web propio del producto: la ficha de Play enlaza solo la política de privacidad, y el perfil de GitHub del desarrollador no indica ningún sitio ni repositorio de la app. Versión verificada el 16 de octubre de 2026: 3.5.0, actualizada por última vez el 1 de octubre de 2026.',
+        note: 'No se encontró un sitio web propio del producto: la ficha de Play enlaza solo la política de privacidad, y el perfil de GitHub del desarrollador no indica ningún sitio ni repositorio de la app. Versión verificada el 15 de diciembre de 2026: 3.5.0, actualizada por última vez el 1 de octubre de 2026.',
       },
       features: {
         id: 'key-features',
@@ -874,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuánto cuesta el desbloqueo en otros países?',
-            a: 'El 16 de octubre de 2026, Google Play mostraba un precio de compra integrada por tienda: $6.99 (EE. UU.), 6,99 € (Alemania), 7,49 € (España y Francia), ¥1,220 (Japón), R$ 9,99 (Brasil), ₩12,000 (Corea del Sur) y 29.99 SAR (Arabia Saudí); la tienda de China no mostraba precio. Los precios pueden cambiar en cualquier momento.',
+            a: 'El 15 de diciembre de 2026, Google Play mostraba la compra integrada a $6.99 en la tienda de EE. UU., ¥1,220 en la de Japón y 29.99 SAR en la de Arabia Saudí. Las demás tiendas muestran su propio precio local, y los precios pueden cambiar en cualquier momento.',
           },
           {
             q: '¿Puede leer PDF escaneados?',
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Honey LLM - Offline AI en Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — descripción, notas de la versión, versión, sección Seguridad de los datos y precio, consultados el 16 de octubre de 2026.',
+          '[Honey LLM - Offline AI en Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — descripción, notas de la versión, versión, sección Seguridad de los datos y precio, consultados el 15 de diciembre de 2026.',
           '[Política de privacidad](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — declaraciones sobre el tratamiento de datos, actualizada por última vez en febrero de 2026, alojada en la cuenta de GitHub del desarrollador.',
           '[Ron-Bee en GitHub](https://github.com/Ron-Bee) — perfil público del desarrollador, consultado el 16 de octubre de 2026; no indica ningún sitio web del producto ni repositorio de esta app.',
         ],
@@ -919,14 +919,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-fr.webp',
     title: 'Test de Honey LLM : chat IA hors ligne et questions sur vos documents sur Android',
     seoTitle: 'Test de Honey LLM : chat IA hors ligne et documents',
-    intro: 'Honey LLM - Offline AI est une application Android publiée sur Google Play sous le nom de développeur [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm), qui dialogue avec un modèle d\'IA stocké sur le téléphone et répond aux questions sur des fichiers PDF, DOCX, TXT et Markdown. Elle est sur Google Play depuis mars 2026 et en est à la version 3.5.0. Ce test s\'appuie sur la fiche Google Play et la politique de confidentialité de l\'application, consultées le 16 octobre 2026 ; PromptQuorum n\'a pas testé l\'application en conditions réelles.',
+    intro: 'Honey LLM - Offline AI est une application Android publiée sur Google Play sous le nom de développeur [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm), qui dialogue avec un modèle d\'IA stocké sur le téléphone et répond aux questions sur des fichiers PDF, DOCX, TXT et Markdown. Elle est sur Google Play depuis mars 2026 et en est à la version 3.5.0. Ce test s\'appuie sur la fiche Google Play et la politique de confidentialité de l\'application, consultées le 16 octobre 2026 (fiche Google Play revérifiée le 15 décembre 2026) ; PromptQuorum n\'a pas testé l\'application en conditions réelles.',
     metaDescription: 'Test de Honey LLM : application Android de chat IA hors ligne et de questions sur documents, démo gratuite et déblocage unique. Code non publié.',
     twitterDescription: 'Test de Honey LLM : application Android de chat IA hors ligne et de questions sur vos fichiers PDF, DOCX, TXT et Markdown. Démo gratuite, déblocage unique, code non publié.',
     audience: 'Utilisateurs Android qui cherchent une application de chat IA hors ligne et de questions sur documents, et veulent savoir ce que les sources confirment, ce que le développeur affirme seulement et ce que coûte le déblocage.',
@@ -956,9 +956,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le mode Débutant analyse le téléphone et recommande un modèle compatible ; le mode Avancé permet de choisir le modèle et d\'ajuster le comportement des réponses.',
           'Répond aux questions sur des fichiers PDF, DOCX, TXT et Markdown et affiche les références de page ou de section correspondantes.',
           'Uniquement sur Android, via [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) ; aucune version pour iPhone, ordinateur ou web n\'est indiquée.',
-          'Version 3.5.0, mise à jour pour la dernière fois le 1er octobre 2026 (état de la fiche au 16 octobre 2026).',
+          'Version 3.5.0, mise à jour pour la dernière fois le 1er octobre 2026 (état de la fiche au 15 décembre 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1075,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où l\'obtenir': 'Non publié',
           },
         ],
-        note: 'Aucun site web dédié au produit n\'a été trouvé : la fiche Play ne renvoie que vers la politique de confidentialité, et le profil GitHub du développeur n\'indique ni site ni dépôt pour l\'application. Version vérifiée le 16 octobre 2026 : 3.5.0, mise à jour pour la dernière fois le 1er octobre 2026.',
+        note: 'Aucun site web dédié au produit n\'a été trouvé : la fiche Play ne renvoie que vers la politique de confidentialité, et le profil GitHub du développeur n\'indique ni site ni dépôt pour l\'application. Version vérifiée le 15 décembre 2026 : 3.5.0, mise à jour pour la dernière fois le 1er octobre 2026.',
       },
       features: {
         id: 'key-features',
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Combien coûte le déblocage dans d\'autres pays ?',
-            a: 'Le 16 octobre 2026, Google Play affichait un prix d\'achat intégré par boutique : $6.99 (États-Unis), 6,99 € (Allemagne), 7,49 € (Espagne et France), ¥1,220 (Japon), R$ 9,99 (Brésil), ₩12,000 (Corée du Sud) et 29.99 SAR (Arabie saoudite) ; la boutique chinoise n\'affichait aucun prix. Les prix peuvent changer à tout moment.',
+            a: 'Le 15 décembre 2026, Google Play affichait l\'achat intégré à $6.99 sur la boutique américaine, ¥1,220 sur la boutique japonaise et 29.99 SAR sur la boutique saoudienne. Les autres boutiques affichent leur propre prix local, et les prix peuvent changer à tout moment.',
           },
           {
             q: 'Peut-elle lire des PDF numérisés ?',
@@ -1177,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Honey LLM - Offline AI sur Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — description, notes de version, version, section Sécurité des données et prix, consultés le 16 octobre 2026.',
+          '[Honey LLM - Offline AI sur Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — description, notes de version, version, section Sécurité des données et prix, consultés le 15 décembre 2026.',
           '[Politique de confidentialité](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — déclarations sur le traitement des données, mise à jour pour la dernière fois en février 2026, hébergée sur le compte GitHub du développeur.',
           '[Ron-Bee sur GitHub](https://github.com/Ron-Bee) — profil public du développeur, consulté le 16 octobre 2026 ; il n\'indique ni site web du produit ni dépôt pour cette application.',
         ],
@@ -1197,14 +1197,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-ja.webp',
     title: 'Honey LLM レビュー：Android向けオフラインAIチャットと文書Q&A',
-    seoTitle: 'Honey LLM レビュー：オフラインAIチャット（Android）',
-    intro: 'Honey LLM - Offline AI は、開発者名[Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)でGoogle Playに公開されているAndroidアプリです。スマートフォンに保存したAIモデルとチャットし、PDF・DOCX・TXT・Markdownファイルについての質問に答えます。2026年3月からGoogle Playで配信され、現在のバージョンは3.5.0です。このレビューはGoogle Playの掲載情報とアプリのプライバシーポリシー（2026年10月16日確認）に基づいており、PromptQuorumは実機での検証を行っていません。',
+    seoTitle: 'Honey LLM レビュー：オフラインAIチャット',
+    intro: 'Honey LLM - Offline AI は、開発者名[Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)でGoogle Playに公開されているAndroidアプリです。スマートフォンに保存したAIモデルとチャットし、PDF・DOCX・TXT・Markdownファイルについての質問に答えます。2026年3月からGoogle Playで配信され、現在のバージョンは3.5.0です。このレビューはGoogle Playの掲載情報とアプリのプライバシーポリシー（2026年10月16日（Google Playの掲載内容は2026年12月15日に再確認）確認）に基づいており、PromptQuorumは実機での検証を行っていません。',
     metaDescription: 'Honey LLM レビュー：オフラインAIチャットと文書Q&Aを備えたAndroidアプリ。無料デモと買い切りの解除方式。ソース非公開で、動作は未検証です。',
     twitterDescription: 'Honey LLM レビュー：オフラインAIチャットと、PDF・DOCX・TXT・Markdownファイルへの質問に対応するAndroidアプリ。無料デモ、買い切り解除、ソース非公開。',
     audience: 'オフラインのAIチャットと文書Q&Aアプリを探していて、情報源が裏付けている点、開発者の主張にとどまる点、解除に必要な費用を知りたいAndroidユーザー。',
@@ -1234,9 +1234,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ビギナーモードは端末を調べて対応モデルを提案し、アドバンストモードではモデルを選び、応答の挙動を調整できます。',
           'PDF・DOCX・TXT・Markdownファイルについての質問に答え、根拠となるページやセクションの参照を表示します。',
           'Android専用で、[Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)から入手します。iPhone、デスクトップ、Web版は掲載されていません。',
-          'バージョン3.5.0、2026年10月1日更新（2026年10月16日時点の掲載内容）。',
+          'バージョン3.5.0、2026年10月1日更新（2026年12月15日時点の掲載内容）。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1353,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '非公開',
           },
         ],
-        note: '製品専用のサイトは見つかりませんでした。Playの掲載情報がリンクしているのはプライバシーポリシーのみで、開発者のGitHubプロフィールにもこのアプリのサイトやリポジトリはありません。2026年10月16日に確認したバージョン：3.5.0（2026年10月1日更新）。',
+        note: '製品専用のサイトは見つかりませんでした。Playの掲載情報がリンクしているのはプライバシーポリシーのみで、開発者のGitHubプロフィールにもこのアプリのサイトやリポジトリはありません。2026年12月15日に確認したバージョン：3.5.0（2026年10月1日更新）。',
       },
       features: {
         id: 'key-features',
@@ -1430,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '他の国での解除料金はいくらですか？',
-            a: '2026年10月16日時点で、Google Playはストアごとに1つのアプリ内課金価格を表示していました。米国$6.99、ドイツ6,99 €、スペインとフランス7,49 €、日本¥1,220、ブラジルR$ 9,99、韓国₩12,000、サウジアラビア29.99 SAR。中国のストアには価格が表示されていませんでした。価格はいつでも変わる可能性があります。',
+            a: '2026年12月15日時点で、Google Playはアプリ内課金を米国ストアで$6.99、日本ストアで¥1,220、サウジアラビアストアで29.99 SARと表示していました。その他のストアはそれぞれ現地価格を表示しており、価格はいつでも変わる可能性があります。',
           },
           {
             q: 'スキャンしたPDFは読めますか？',
@@ -1455,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Google Playの Honey LLM - Offline AI](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — 説明文、リリースノート、バージョン、データセーフティ、価格（2026年10月16日確認）。',
+          '[Google Playの Honey LLM - Offline AI](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — 説明文、リリースノート、バージョン、データセーフティ、価格（2026年12月15日確認）。',
           '[プライバシーポリシー](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — データの扱いに関する記述（2026年2月更新）。開発者のGitHubアカウントで公開されています。',
           '[GitHubのRon-Bee](https://github.com/Ron-Bee) — 開発者の公開プロフィール（2026年10月16日確認）。このアプリの製品サイトやリポジトリは掲載されていません。',
         ],
@@ -1475,14 +1475,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-pt.webp',
     title: 'Análise do Honey LLM: chat de IA offline e perguntas sobre documentos no Android',
     seoTitle: 'Análise do Honey LLM: chat de IA offline e documentos',
-    intro: 'O Honey LLM - Offline AI é um app para Android publicado no Google Play sob o nome de desenvolvedor [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm), que conversa com um modelo de IA armazenado no celular e responde perguntas sobre arquivos PDF, DOCX, TXT e Markdown. Ele está no Google Play desde março de 2026 e na versão 3.5.0. Esta análise se baseia na página do Google Play e na política de privacidade do app, consultadas em 16 de outubro de 2026; a PromptQuorum não testou o app na prática.',
+    intro: 'O Honey LLM - Offline AI é um app para Android publicado no Google Play sob o nome de desenvolvedor [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm), que conversa com um modelo de IA armazenado no celular e responde perguntas sobre arquivos PDF, DOCX, TXT e Markdown. Ele está no Google Play desde março de 2026 e na versão 3.5.0. Esta análise se baseia na página do Google Play e na política de privacidade do app, consultadas em 16 de outubro de 2026 (página do Google Play verificada de novo em 15 de dezembro de 2026); a PromptQuorum não testou o app na prática.',
     metaDescription: 'Análise do Honey LLM: app Android de chat de IA offline e perguntas sobre documentos, com demo grátis e desbloqueio único. Código não publicado.',
     twitterDescription: 'Análise do Honey LLM: app Android de chat de IA offline e perguntas sobre seus arquivos PDF, DOCX, TXT e Markdown. Demo grátis, desbloqueio único, código não publicado.',
     audience: 'Usuários de Android que procuram um app de chat de IA offline e perguntas sobre documentos e querem saber o que as fontes confirmam, o que só o desenvolvedor afirma e quanto custa o desbloqueio.',
@@ -1512,9 +1512,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O modo Iniciante analisa o celular e recomenda um modelo compatível; o modo Avançado permite escolher o modelo e ajustar o comportamento das respostas.',
           'Responde perguntas sobre arquivos PDF, DOCX, TXT e Markdown e mostra referências à página ou seção que as sustenta.',
           'Somente para Android, pelo [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm); não há versão listada para iPhone, desktop ou web.',
-          'Versão 3.5.0, atualizada pela última vez em 1º de outubro de 2026 (estado da página em 16 de outubro de 2026).',
+          'Versão 3.5.0, atualizada pela última vez em 1º de outubro de 2026 (estado da página em 15 de dezembro de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1631,7 +1631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': 'Não publicado',
           },
         ],
-        note: 'Não foi encontrado um site próprio do produto: a página do Play linka apenas a política de privacidade, e o perfil do desenvolvedor no GitHub não lista site nem repositório do app. Versão verificada em 16 de outubro de 2026: 3.5.0, atualizada pela última vez em 1º de outubro de 2026.',
+        note: 'Não foi encontrado um site próprio do produto: a página do Play linka apenas a política de privacidade, e o perfil do desenvolvedor no GitHub não lista site nem repositório do app. Versão verificada em 15 de dezembro de 2026: 3.5.0, atualizada pela última vez em 1º de outubro de 2026.',
       },
       features: {
         id: 'key-features',
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quanto custa o desbloqueio em outros países?',
-            a: 'Em 16 de outubro de 2026, o Google Play mostrava um preço de compra no app por loja: $6.99 (EUA), 6,99 € (Alemanha), 7,49 € (Espanha e França), ¥1,220 (Japão), R$ 9,99 (Brasil), ₩12,000 (Coreia do Sul) e 29.99 SAR (Arábia Saudita); a loja da China não mostrava preço. Os preços podem mudar a qualquer momento.',
+            a: 'Em 15 de dezembro de 2026, o Google Play mostrava a compra no app por $6.99 na loja dos EUA, ¥1,220 na loja do Japão e 29.99 SAR na loja da Arábia Saudita. As demais lojas mostram o próprio preço local, e os preços podem mudar a qualquer momento.',
           },
           {
             q: 'Ele consegue ler PDFs escaneados?',
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Honey LLM - Offline AI no Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — descrição, notas da versão, versão, seção Segurança dos dados e preço, consultados em 16 de outubro de 2026.',
+          '[Honey LLM - Offline AI no Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — descrição, notas da versão, versão, seção Segurança dos dados e preço, consultados em 15 de dezembro de 2026.',
           '[Política de privacidade](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — declarações sobre o tratamento de dados, atualizada pela última vez em fevereiro de 2026, hospedada na conta do desenvolvedor no GitHub.',
           '[Ron-Bee no GitHub](https://github.com/Ron-Bee) — perfil público do desenvolvedor, consultado em 16 de outubro de 2026; não lista site do produto nem repositório deste app.',
         ],
@@ -1753,15 +1753,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-ar.webp',
     title: 'مراجعة Honey LLM: دردشة ذكاء اصطناعي دون إنترنت وأسئلة عن المستندات على Android',
-    seoTitle: 'مراجعة Honey LLM: دردشة ذكاء اصطناعي ومستندات دون إنترنت',
-    intro: 'Honey LLM - Offline AI تطبيق لنظام Android منشور على Google Play باسم المطوّر [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)، يدردش مع نموذج ذكاء اصطناعي مخزَّن على الهاتف ويجيب عن الأسئلة حول ملفات PDF وDOCX وTXT وMarkdown. التطبيق متاح على Google Play منذ مارس 2026 ويعمل بالإصدار 3.5.0. تستند هذه المراجعة إلى صفحة التطبيق على Google Play وسياسة الخصوصية الخاصة به، اللتين جرى الاطلاع عليهما في 16 أكتوبر 2026؛ ولم تختبر PromptQuorum التطبيق عمليًا.',
-    metaDescription: 'مراجعة Honey LLM: تطبيق Android للدردشة بالذكاء الاصطناعي دون إنترنت والأسئلة عن المستندات، مع نسخة مجانية وفتح لمرة واحدة. شيفرته غير منشورة ولم يُختبر.',
+    seoTitle: 'مراجعة Honey LLM: دردشة ومستندات دون إنترنت',
+    intro: 'Honey LLM - Offline AI تطبيق لنظام Android منشور على Google Play باسم المطوّر [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)، يدردش مع نموذج ذكاء اصطناعي مخزَّن على الهاتف ويجيب عن الأسئلة حول ملفات PDF وDOCX وTXT وMarkdown. التطبيق متاح على Google Play منذ مارس 2026 ويعمل بالإصدار 3.5.0. تستند هذه المراجعة إلى صفحة التطبيق على Google Play وسياسة الخصوصية الخاصة به، اللتين جرى الاطلاع عليهما في 16 أكتوبر 2026 (وأُعيد التحقق من صفحة Google Play في 15 ديسمبر 2026)؛ ولم تختبر PromptQuorum التطبيق عمليًا.',
+    metaDescription: 'مراجعة Honey LLM: تطبيق Android للدردشة بالذكاء الاصطناعي دون إنترنت والأسئلة عن المستندات، مع نسخة مجانية وفتح لمرة واحدة. الشيفرة غير منشورة.',
     twitterDescription: 'مراجعة Honey LLM: تطبيق Android للدردشة بالذكاء الاصطناعي دون إنترنت وللأسئلة عن ملفات PDF وDOCX وTXT وMarkdown. نسخة تجريبية مجانية، وفتح لمرة واحدة، والشيفرة غير منشورة.',
     audience: 'مستخدمو Android الباحثون عن تطبيق دردشة ذكاء اصطناعي وأسئلة عن المستندات دون إنترنت، ويريدون معرفة ما تؤكده المصادر وما يدّعيه المطوّر فقط وكم يكلّف فتح التطبيق.',
     readTime: '5 دقائق للقراءة',
@@ -1790,9 +1790,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يفحص وضع المبتدئ الهاتف ويوصي بنموذج متوافق، بينما يتيح الوضع المتقدم اختيار النموذج وضبط سلوك الإجابات.',
           'يجيب عن الأسئلة حول ملفات PDF وDOCX وTXT وMarkdown ويعرض مراجع الصفحة أو القسم التي تدعم الإجابة.',
           'لنظام Android فقط، عبر [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)؛ ولا يُذكر إصدار لـ iPhone أو سطح المكتب أو الويب.',
-          'الإصدار 3.5.0، آخر تحديث في 1 أكتوبر 2026 (حالة الصفحة في 16 أكتوبر 2026).',
+          'الإصدار 3.5.0، آخر تحديث في 1 أكتوبر 2026 (حالة الصفحة في 15 ديسمبر 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1909,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': 'غير منشورة',
           },
         ],
-        note: 'لم يُعثر على موقع مخصص للمنتج: صفحة Play تربط بسياسة الخصوصية فقط، ولا يذكر ملف المطوّر على GitHub موقعًا أو مستودعًا لهذا التطبيق. الإصدار الذي جرى التحقق منه في 16 أكتوبر 2026: 3.5.0، وآخر تحديث في 1 أكتوبر 2026.',
+        note: 'لم يُعثر على موقع مخصص للمنتج: صفحة Play تربط بسياسة الخصوصية فقط، ولا يذكر ملف المطوّر على GitHub موقعًا أو مستودعًا لهذا التطبيق. الإصدار الذي جرى التحقق منه في 15 ديسمبر 2026: 3.5.0، وآخر تحديث في 1 أكتوبر 2026.',
       },
       features: {
         id: 'key-features',
@@ -1986,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'كم تبلغ تكلفة الفتح في دول أخرى؟',
-            a: 'في 16 أكتوبر 2026 عرض Google Play سعرًا واحدًا للشراء داخل التطبيق في كل متجر: 6.99 دولارًا (الولايات المتحدة)، و6,99 € (ألمانيا)، و7,49 € (إسبانيا وفرنسا)، و¥1,220 (اليابان)، وR$ 9,99 (البرازيل)، و₩12,000 (كوريا الجنوبية)، و29.99 SAR (السعودية)؛ ولم يعرض المتجر الصيني سعرًا. وقد تتغير الأسعار في أي وقت.',
+            a: 'في 15 ديسمبر 2026 عرض Google Play سعر الشراء داخل التطبيق 6.99 دولارًا في المتجر الأمريكي، و¥1,220 في المتجر الياباني، و29.99 SAR في المتجر السعودي. تعرض المتاجر الأخرى سعرها المحلي الخاص، وقد تتغير الأسعار في أي وقت.',
           },
           {
             q: 'هل يستطيع قراءة ملفات PDF الممسوحة ضوئيًا؟',
@@ -2011,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Honey LLM - Offline AI على Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — الوصف وملاحظات الإصدار والإصدار وقسم أمان البيانات والسعر، جرى الاطلاع عليها في 16 أكتوبر 2026.',
+          '[Honey LLM - Offline AI على Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — الوصف وملاحظات الإصدار والإصدار وقسم أمان البيانات والسعر، جرى الاطلاع عليها في 15 ديسمبر 2026.',
           '[سياسة الخصوصية](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — تصريحات التعامل مع البيانات، محدّثة آخر مرة في فبراير 2026، ومستضافة في حساب المطوّر على GitHub.',
           '[Ron-Bee على GitHub](https://github.com/Ron-Bee) — الملف العام للمطوّر، جرى الاطلاع عليه في 16 أكتوبر 2026؛ ولا يذكر موقعًا للمنتج ولا مستودعًا لهذا التطبيق.',
         ],
@@ -2031,14 +2031,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-zh.webp',
     title: 'Honey LLM 评测：Android 上的离线 AI 聊天与文档问答',
-    seoTitle: 'Honey LLM 评测：Android 离线 AI 聊天与文档问答',
-    intro: 'Honey LLM - Offline AI 是一款以开发者名 [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) 发布在 Google Play 的 Android 应用，用存储在手机上的 AI 模型聊天，并回答关于 PDF、DOCX、TXT 和 Markdown 文件的问题。它自 2026 年 3 月起在 Google Play 上架，当前版本为 3.5.0。本评测依据 Google Play 页面和应用的隐私政策（2026 年 10 月 16 日查阅），PromptQuorum 未对该应用进行实际测试。',
+    seoTitle: 'Honey LLM 评测：离线 AI 聊天与文档问答',
+    intro: 'Honey LLM - Offline AI 是一款以开发者名 [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) 发布在 Google Play 的 Android 应用，用存储在手机上的 AI 模型聊天，并回答关于 PDF、DOCX、TXT 和 Markdown 文件的问题。它自 2026 年 3 月起在 Google Play 上架，当前版本为 3.5.0。本评测依据 Google Play 页面和应用的隐私政策（2026 年 10 月 16 日（Google Play 页面于 2026 年 12 月 15 日复核）查阅），PromptQuorum 未对该应用进行实际测试。',
     metaDescription: 'Honey LLM 评测：支持离线 AI 聊天和文档问答的 Android 应用，提供免费试用和一次性解锁。源码未公开，功能尚未经过 PromptQuorum 实测。',
     twitterDescription: 'Honey LLM 评测：Android 离线 AI 聊天，可就 PDF、DOCX、TXT 和 Markdown 文件提问。免费试用、一次性解锁，源码未公开。',
     audience: '想找离线 AI 聊天和文档问答应用的 Android 用户，希望了解来源能证实什么、哪些只是开发者的说法，以及解锁需要多少钱。',
@@ -2068,9 +2068,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '新手模式会检测手机并推荐兼容的模型；高级模式可自选模型并调整回答行为。',
           '可回答关于 PDF、DOCX、TXT 和 Markdown 文件的问题，并显示支持答案的页码或章节引用。',
           '仅限 Android，通过 [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) 获取；未列出 iPhone、桌面或网页版本。',
-          '版本 3.5.0，最近更新于 2026 年 10 月 1 日（2026 年 10 月 16 日页面状态）。',
+          '版本 3.5.0，最近更新于 2026 年 10 月 1 日（2026 年 12 月 15 日页面状态）。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2187,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取渠道': '未公开',
           },
         ],
-        note: '未找到产品专属官网：Play 页面只链接了隐私政策，开发者的 GitHub 主页也没有列出该应用的网站或仓库。2026 年 10 月 16 日核实的版本：3.5.0，最近更新于 2026 年 10 月 1 日。',
+        note: '未找到产品专属官网：Play 页面只链接了隐私政策，开发者的 GitHub 主页也没有列出该应用的网站或仓库。2026 年 12 月 15 日核实的版本：3.5.0，最近更新于 2026 年 10 月 1 日。',
       },
       features: {
         id: 'key-features',
@@ -2264,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '在其他国家解锁要多少钱？',
-            a: '2026 年 10 月 16 日，Google Play 各商店各显示一个应用内购买价格：美国 $6.99、德国 6,99 €、西班牙和法国 7,49 €、日本 ¥1,220、巴西 R$ 9,99、韩国 ₩12,000、沙特阿拉伯 29.99 SAR；中国商店未显示价格。价格随时可能变化。',
+            a: '2026 年 12 月 15 日，Google Play 在美国商店将应用内购买显示为 $6.99，日本商店 ¥1,220，沙特阿拉伯商店 29.99 SAR。其他商店显示各自的本地价格，价格随时可能变化。',
           },
           {
             q: '能读取扫描版 PDF 吗？',
@@ -2289,7 +2289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Google Play 上的 Honey LLM - Offline AI](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — 说明文字、更新说明、版本、数据安全部分和价格，2026 年 10 月 16 日查阅。',
+          '[Google Play 上的 Honey LLM - Offline AI](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — 说明文字、更新说明、版本、数据安全部分和价格，2026 年 12 月 15 日查阅。',
           '[隐私政策](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — 数据处理声明，最近更新于 2026 年 2 月，托管在开发者的 GitHub 账号下。',
           '[GitHub 上的 Ron-Bee](https://github.com/Ron-Bee) — 开发者的公开主页，2026 年 10 月 16 日查阅；其中没有列出该应用的产品官网或仓库。',
         ],
@@ -2309,14 +2309,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/honey-llm-review-hero-ko.webp',
     title: 'Honey LLM 리뷰: Android용 오프라인 AI 채팅과 문서 질의응답',
     seoTitle: 'Honey LLM 리뷰: Android 오프라인 AI 채팅',
-    intro: 'Honey LLM - Offline AI는 개발자명 [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)로 Google Play에 게시된 Android 앱으로, 휴대폰에 저장된 AI 모델과 채팅하고 PDF, DOCX, TXT, Markdown 파일에 대한 질문에 답합니다. 2026년 3월부터 Google Play에 올라와 있으며 현재 버전은 3.5.0입니다. 이 리뷰는 Google Play 등록 정보와 앱의 개인정보처리방침(2026년 10월 16일 확인)을 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
+    intro: 'Honey LLM - Offline AI는 개발자명 [Ron.Bee](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)로 Google Play에 게시된 Android 앱으로, 휴대폰에 저장된 AI 모델과 채팅하고 PDF, DOCX, TXT, Markdown 파일에 대한 질문에 답합니다. 2026년 3월부터 Google Play에 올라와 있으며 현재 버전은 3.5.0입니다. 이 리뷰는 Google Play 등록 정보와 앱의 개인정보처리방침(2026년 10월 16일(Google Play 등록 정보는 2026년 12월 15일 재확인) 확인)을 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
     metaDescription: 'Honey LLM 리뷰: 오프라인 AI 채팅과 문서 질의응답을 제공하는 Android 앱. 무료 체험과 1회 결제 해제 방식이며 소스는 비공개이고 미검증입니다.',
     twitterDescription: 'Honey LLM 리뷰: 오프라인 AI 채팅과 PDF·DOCX·TXT·Markdown 파일 질의응답을 제공하는 Android 앱. 무료 체험, 1회 결제 해제, 소스 비공개.',
     audience: '오프라인 AI 채팅과 문서 질의응답 앱을 찾으며, 출처가 확인해 주는 내용, 개발자의 주장에 그치는 내용, 해제 비용을 알고 싶은 Android 사용자.',
@@ -2346,9 +2346,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '초보자 모드는 휴대폰을 점검해 호환 모델을 추천하고, 고급 모드에서는 모델을 직접 고르고 응답 동작을 조정할 수 있습니다.',
           'PDF, DOCX, TXT, Markdown 파일에 대한 질문에 답하고 근거가 되는 페이지 또는 섹션 참조를 보여 줍니다.',
           'Android 전용이며 [Google Play](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm)에서 받습니다. iPhone, 데스크톱, 웹 버전은 나와 있지 않습니다.',
-          '버전 3.5.0, 2026년 10월 1일 마지막 업데이트(2026년 10월 16일 기준 등록 정보).',
+          '버전 3.5.0, 2026년 10월 1일 마지막 업데이트(2026년 12월 15일 기준 등록 정보).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '구하는 곳': '비공개',
           },
         ],
-        note: '제품 전용 웹사이트는 찾지 못했습니다. Play 등록 정보는 개인정보처리방침만 링크하고, 개발자의 GitHub 프로필에도 이 앱의 사이트나 저장소가 없습니다. 2026년 10월 16일 확인한 버전: 3.5.0, 2026년 10월 1일 마지막 업데이트.',
+        note: '제품 전용 웹사이트는 찾지 못했습니다. Play 등록 정보는 개인정보처리방침만 링크하고, 개발자의 GitHub 프로필에도 이 앱의 사이트나 저장소가 없습니다. 2026년 12월 15일 확인한 버전: 3.5.0, 2026년 10월 1일 마지막 업데이트.',
       },
       features: {
         id: 'key-features',
@@ -2542,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '다른 나라에서는 해제 비용이 얼마인가요?',
-            a: '2026년 10월 16일 기준 Google Play는 스토어마다 인앱 결제 가격 하나를 표시했습니다. 미국 $6.99, 독일 6,99 €, 스페인·프랑스 7,49 €, 일본 ¥1,220, 브라질 R$ 9,99, 한국 ₩12,000, 사우디아라비아 29.99 SAR이며, 중국 스토어에는 가격이 표시되지 않았습니다. 가격은 언제든 바뀔 수 있습니다.',
+            a: '2026년 12월 15일 기준 Google Play는 인앱 결제를 미국 스토어 $6.99, 일본 스토어 ¥1,220, 사우디아라비아 스토어 29.99 SAR로 표시했습니다. 다른 스토어는 각자의 현지 가격을 표시하며, 가격은 언제든 바뀔 수 있습니다.',
           },
           {
             q: '스캔한 PDF도 읽을 수 있나요?',
@@ -2567,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 Honey LLM - Offline AI](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — 설명문, 릴리스 노트, 버전, 데이터 보안 섹션, 가격(2026년 10월 16일 확인).',
+          '[Google Play의 Honey LLM - Offline AI](https://play.google.com/store/apps/details?id=com.ronbee.honeyllm) — 설명문, 릴리스 노트, 버전, 데이터 보안 섹션, 가격(2026년 12월 15일 확인).',
           '[개인정보처리방침](https://github.com/Ron-Bee/privacy.html/blob/Hive/privacy%20policy) — 데이터 처리에 관한 설명(2026년 2월 마지막 업데이트), 개발자의 GitHub 계정에 게시되어 있습니다.',
           '[GitHub의 Ron-Bee](https://github.com/Ron-Bee) — 개발자의 공개 프로필(2026년 10월 16일 확인). 이 앱의 제품 웹사이트나 저장소는 나와 있지 않습니다.',
         ],
