@@ -106422,5 +106422,25 @@
       "period": "2026-11-18..2026-12-15"
     },
     "deployedAt": null
+  },
+  {
+    "id": "6dbeb860-caf0-40df-b651-674286f5b364",
+    "slug": "/power-local-llm/pcai-photo-retouch-review",
+    "date": "2026-12-15T18:23:03.592Z",
+    "fields": [
+      {
+        "field": "seoTitle.ja",
+        "old": "pcAI Photo Retouchレビュー:端末内AIの写真アプリ",
+        "new": "pcAI Photo Retouchレビュー:端末内AI写真"
+      }
+    ],
+    "reason": "Full refresh 2026-12-15: listing re-verified, 3 FAQs in 9 locales, ja title to budget; GSC negligible, data-free review",
+    "queries": [
+      "alte fotos restaurieren",
+      "pcai",
+      "paiqi smart image"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
