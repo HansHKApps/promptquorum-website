@@ -106487,5 +106487,47 @@
       "period": "2026-09-17..2026-12-15"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8e4a1d9e-729b-4b77-bdb3-4d8facf4c069",
+    "slug": "/power-local-llm/enclave-ai-review",
+    "date": "2026-12-15T18:36:41.812Z",
+    "fields": [
+      {
+        "field": "seoTitle (en)",
+        "old": "Enclave AI Review: On-Device AI Assistant",
+        "new": "Enclave AI Review: Local AI App for iPhone, iPad, Mac"
+      },
+      {
+        "field": "metaDescription (en)",
+        "old": "163 chars (over budget)",
+        "new": "Enclave AI runs open-source models offline on iPhone, iPad and Mac with no account. Free Local plan, optional Pro cloud models, privacy and device limits."
+      },
+      {
+        "field": "seoTitle/metaDescription (de,fr,es,ja,zh,pt,ar,ko)",
+        "old": "over/under length budgets in 12 fields",
+        "new": "all within locale budgets"
+      },
+      {
+        "field": "faqs (all 9)",
+        "old": "8 FAQs",
+        "new": "10 FAQs (Is it free? Android?)"
+      }
+    ],
+    "reason": "Full refresh to v1.79.0 (GSC EN 28d: 833 impressions, 2 clicks, pos 7.98; queries are brand-name head queries, so Step 0.5 competitor check not applicable). EN meta aligned to brand queries; all 9 locales fixed to meta length budgets (data-free review for non-EN, no locale had 3+ target queries); 2 FAQs added (free, Android)",
+    "queries": [
+      "enclave ai",
+      "enclave app",
+      "enclave local ai assistant",
+      "enclave ios"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 833,
+      "clicks": 2,
+      "ctr": 0.0024009603841536613,
+      "period": "28d to 2026-12-15"
+    },
+    "deployedAt": null
   }
 ]
