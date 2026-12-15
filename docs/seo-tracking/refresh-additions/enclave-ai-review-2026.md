@@ -1,0 +1,208 @@
+
+## 2026-12-15 (vs 66dc183a1)
+- Enclave AI Review: Local AI App for iPhone, iPad, Mac
+- Enclave AI runs open-source models offline on iPhone, iPad and Mac with no account. Free Local plan, optional Pro cloud models, privacy and device limits.
+- Enclave AI is an app for iPhone, iPad, Mac, and Apple Vision from independent developer Piotr Gorzelany that downloads and runs open-source AI models on your device. Local chat works offline without an account; an optional Pro subscription adds cloud models routed through the developer\'s servers. T
+- Enclave AI (version 1.79.0) is an Apple-only app from independent developer Piotr Gorzelany that runs open-source AI models on-device, offline and without an account, and offers cloud models only through an optional Pro subscription.
+- Enclave AI downloads an AI model onto your iPhone, iPad, or Mac and runs it there, so chats with local models need no internet and no sign-up. If you subscribe to Pro, you can also pick cloud models from providers such as Anthropic, OpenAI, or Google — those requests leave your device. According to 
+- Version 1.78.0 added Apple Health workout chats with a local model, and version 1.79.0 added voice and language switching mid-conversation
+- **Enclave AI is an app for iPhone, iPad, and Mac that runs open-source AI models directly on your device instead of routing your conversation through a cloud server.** You pick a model from a library of hundreds of open-source options, download it to your device, and chat with it using the device\'s
+- 1.79.0, last updated 24 November 2026
+- The App Store title differs by storefront (US: "Enclave - Local AI Assistant"; Germany: "Enclave – Lokaler KI-Assistent"); it is the same app. Version and update date as verified on 15 December 2026 from the App Store listing.
+- Built-in tools: a calculator tool, with tool activity and remaining context shown in chats; version 1.78.0 removed the date tool that version 1.77.0 added
+- Apple Health: version 1.78.0 (16 November 2026) added discussing selected Apple Health workouts with a local model; the privacy policy, effective 29 September 2026, does not mention Apple Health data, so read what the app asks for before connecting health data
+- Models and voices: version 1.78.0 made LFM3 1.7B QAD the default local model and added a thinking on/off toggle and voice previews; version 1.79.0 (24 November 2026) lets you switch voices and languages within one conversation
+- The homepage and App Store listing describe local conversations as staying on the device, while the privacy policy is more detailed and discloses analytics and subscription data — rely on the policy. This review makes no GDPR or other legal-compliance claim; read the policy directly if that matters 
+- Local plan: $0 per month for local models, on-device voice chat, custom assistants, chat with PDF and text files, Shortcuts and Siri, per the developer\'s pricing page
+- Pro: $9.99 per month (US store), billed by Apple and cancellable in the App Store; adds cloud models from providers such as Anthropic, OpenAI, Google, and xAI (per the App Store listing) plus $9.99 of monthly cloud credits that do not roll over
+- Prices are those shown on the US storefront on 15 December 2026 and vary by country; check your own App Store before buying.
+- The download is free, and the developer\'s pricing page lists the Local plan at $0 per month. Pro costs $9.99 per month (US store) and adds cloud models; the App Store listing also shows other in-app purchases.
+- Is there an Enclave AI app for Android?
+- No. The App Store listing covers iPhone, iPad, Mac, and Apple Vision, and no Android or Windows version is offered.
+- No. The pricing page lists local models, voice chat, custom assistants, and document chat in the Local plan at $0 per month; only cloud models need Pro. The page states that local models keep working when Pro credits run out.
+- The App Store listing names cloud models from Anthropic, OpenAI, Google, xAI, and others; the pricing page does not list individual models, so check the app before subscribing.
+- Local plan, Pro subscription, cloud credits, and usage terms.
+- Version 1.79.0, system requirements, in-app purchases, and the privacy label.
+- Enclave AI Review: Lokale KI-App für iPhone, iPad, Mac
+- Enclave AI führt Open-Source-Modelle offline auf iPhone, iPad und Mac aus, ohne Konto. Gratis-Tarif, optionale Cloud-Modelle mit Pro, Datenschutz.
+- Enclave AI ist eine App für iPhone, iPad, Mac und Apple Vision vom unabhängigen Entwickler Piotr Gorzelany, die Open-Source-KI-Modelle auf Ihrem Gerät herunterlädt und ausführt. Der lokale Chat funktioniert offline und ohne Konto; ein optionales Pro-Abo ergänzt Cloud-Modelle, die über die Server des
+- Enclave AI (Version 1.79.0) ist eine reine Apple-App des unabhängigen Entwicklers Piotr Gorzelany, die Open-Source-KI-Modelle auf dem Gerät ausführt, offline und ohne Konto, und Cloud-Modelle nur über ein optionales Pro-Abo anbietet.
+- Enclave AI lädt ein KI-Modell auf Ihr iPhone, iPad oder Ihren Mac und führt es dort aus, sodass Chats mit lokalen Modellen weder Internet noch Anmeldung brauchen. Mit Pro können Sie zusätzlich Cloud-Modelle von Anbietern wie Anthropic, OpenAI oder Google wählen — diese Anfragen verlassen Ihr Gerät. 
+- Version 1.78.0 ergänzte Apple-Health-Workout-Chats mit einem lokalen Modell, Version 1.79.0 den Wechsel von Stimme und Sprache mitten im Gespräch
+- **Enclave AI ist eine App für iPhone, iPad und Mac, die Open-Source-KI-Modelle direkt auf dem eigenen Gerät ausführt, statt die Unterhaltung über einen Cloud-Server zu leiten.** Sie wählen ein Modell aus einer Bibliothek mit Hunderten Open-Source-Optionen, laden es auf Ihr Gerät herunter und chatten
+- 1.79.0, zuletzt aktualisiert am 24. November 2026
+- Der App-Store-Titel unterscheidet sich je nach Store (USA: „Enclave - Local AI Assistant“; Deutschland: „Enclave – Lokaler KI-Assistent“); es ist dieselbe App. Version und Aktualisierungsdatum wurden am 15. Dezember 2026 im App-Store-Eintrag geprüft.
+- Integrierte Werkzeuge: ein Rechner-Werkzeug, mit sichtbarer Werkzeugaktivität und verbleibendem Kontext im Chat; Version 1.78.0 entfernte das in Version 1.77.0 ergänzte Datumswerkzeug
+- Apple Health: Version 1.78.0 (16. November 2026) ergänzte Gespräche über ausgewählte Apple-Health-Workouts mit einem lokalen Modell; die Datenschutzerklärung (gültig ab 29. September 2026) erwähnt Apple-Health-Daten nicht, lesen Sie also nach, was die App abfragt, bevor Sie Gesundheitsdaten verbinde
+- Modelle und Stimmen: Version 1.78.0 machte LFM3 1.7B QAD zum Standard-Lokalmodell und ergänzte einen Denkmodus-Schalter sowie Stimmvorschauen; Version 1.79.0 (24. November 2026) erlaubt den Wechsel von Stimmen und Sprachen innerhalb einer Unterhaltung
+- Die Startseite und der App-Store-Eintrag beschreiben lokale Unterhaltungen als auf dem Gerät verbleibend, während die Datenschutzerklärung ausführlicher ist und Analyse- und Abodaten nennt — verlassen Sie sich auf die Erklärung. Diese Besprechung trifft keine Aussage zur DSGVO- oder sonstigen Rechts
+- Lokaler Tarif: 0 $ pro Monat für lokale Modelle, Sprach-Chat auf dem Gerät, eigene Assistenten, Chat mit PDF- und Textdateien, Kurzbefehle und Siri, laut Preisseite des Entwicklers
+- Pro: 9,99 € pro Monat (deutscher Store), von Apple abgerechnet und im App Store kündbar; ergänzt Cloud-Modelle von Anbietern wie Anthropic, OpenAI, Google und xAI (laut App-Store-Eintrag) sowie monatliche Cloud-Guthaben im Wert von 9,99 $, die nicht übertragen werden
+- Die Preise entsprechen dem deutschen Store am 15. Dezember 2026 und unterscheiden sich je nach Land; prüfen Sie Ihren eigenen App Store vor dem Kauf.
+- Ist Enclave AI kostenlos?
+- Der Download ist kostenlos, und die Preisseite des Entwicklers nennt für den Lokalen Tarif 0 $ pro Monat. Pro kostet 9,99 € pro Monat (deutscher Store) und ergänzt Cloud-Modelle; der App-Store-Eintrag zeigt außerdem weitere In-App-Käufe.
+- Gibt es Enclave AI für Android?
+- Nein. Der App-Store-Eintrag deckt iPhone, iPad, Mac und Apple Vision ab; eine Android- oder Windows-Version wird nicht angeboten.
+- Nein. Die Preisseite nennt lokale Modelle, Sprach-Chat, eigene Assistenten und Dokument-Chat im Lokalen Tarif für 0 $ pro Monat; nur Cloud-Modelle brauchen Pro. Laut Seite funktionieren lokale Modelle weiter, wenn das Pro-Guthaben aufgebraucht ist.
+- Der App-Store-Eintrag nennt Cloud-Modelle von Anthropic, OpenAI, Google, xAI und weiteren Anbietern; die Preisseite führt keine einzelnen Modelle auf, prüfen Sie also die App vor dem Abschluss.
+- Lokaler Tarif, Pro-Abo, Cloud-Guthaben und Nutzungsbedingungen (englisch).
+- Version 1.79.0, Systemanforderungen, In-App-Käufe und Datenschutzlabel.
+- Enclave AI Review: IA locale pour iPhone, iPad et Mac
+- Enclave AI exécute des modèles open source hors ligne sur iPhone, iPad et Mac, sans compte. Offre gratuite, modèles cloud Pro optionnels, confidentialité.
+- Enclave AI est une application pour iPhone, iPad, Mac et Apple Vision, du développeur indépendant Piotr Gorzelany, qui télécharge et exécute des modèles d\'IA open source sur votre appareil. Le chat local fonctionne hors ligne et sans compte ; un abonnement Pro optionnel ajoute des modèles cloud ach
+- Enclave AI (version 1.79.0) est une application réservée à Apple, du développeur indépendant Piotr Gorzelany, qui exécute des modèles d\'IA open source sur l\'appareil, hors ligne et sans compte, et ne propose des modèles cloud que via un abonnement Pro optionnel.
+- Enclave AI télécharge un modèle d\'IA sur votre iPhone, iPad ou Mac et l\'exécute sur place : les chats avec des modèles locaux n\'exigent ni internet ni inscription. Avec Pro, vous pouvez aussi choisir des modèles cloud de fournisseurs comme Anthropic, OpenAI ou Google — ces requêtes quittent votre
+- La version 1.78.0 a ajouté les discussions sur des entraînements Apple Santé avec un modèle local, la version 1.79.0 le changement de voix et de langue en cours de conversation
+- **Enclave AI est une application pour iPhone, iPad et Mac qui exécute des modèles d\'IA open source directement sur votre appareil, au lieu de faire transiter la conversation par un serveur cloud.** Vous choisissez un modèle parmi une bibliothèque de centaines d\'options open source, vous le télécha
+- 1.79.0, dernière mise à jour le 24 novembre 2026
+- Le titre App Store varie selon la boutique (États-Unis : « Enclave - Local AI Assistant » ; France : « Enclave - Assistant IA Local ») ; il s\'agit de la même application. Version et date de mise à jour vérifiées le 15 décembre 2026 sur la fiche App Store.
+- Outils intégrés : un outil de calcul, avec l\'activité des outils et le contexte restant visibles dans les chats ; la version 1.78.0 a retiré l\'outil de date ajouté en 1.77.0
+- Apple Santé : la version 1.78.0 (16 novembre 2026) a ajouté la discussion de séances d\'entraînement Apple Santé sélectionnées avec un modèle local ; la politique de confidentialité (en vigueur depuis le 29 septembre 2026) ne mentionne pas les données Apple Santé, lisez donc ce que l\'application de
+- Modèles et voix : la version 1.78.0 a fait de LFM3 1.7B QAD le modèle local par défaut et ajouté un interrupteur de réflexion et des aperçus de voix ; la version 1.79.0 (24 novembre 2026) permet de changer de voix et de langue au sein d\'une même conversation
+- La page d\'accueil et la fiche App Store décrivent les conversations locales comme restant sur l\'appareil, alors que la politique de confidentialité, plus détaillée, mentionne les analyses et les données d\'abonnement — fiez-vous à la politique. Ce test n\'affirme aucune conformité au RGPD ni à une
+- Offre Local : 0 $ par mois pour les modèles locaux, le chat vocal sur l\'appareil, les assistants personnalisés, le chat avec des PDF et des fichiers texte, Raccourcis et Siri, selon la page de tarifs du développeur
+- Pro : 9,99 € par mois (App Store France), facturé par Apple et résiliable dans l\'App Store ; ajoute des modèles cloud de fournisseurs comme Anthropic, OpenAI, Google et xAI (selon la fiche App Store), ainsi que 9,99 $ de crédits cloud mensuels non reportables
+- Les prix sont ceux affichés sur l\'App Store France le 15 décembre 2026 et varient selon le pays ; vérifiez votre propre App Store avant d\'acheter.
+- Enclave AI est-elle gratuite ?
+- Le téléchargement est gratuit, et la page de tarifs du développeur indique 0 $ par mois pour l\'offre Local. Pro coûte 9,99 € par mois (App Store France) et ajoute des modèles cloud ; la fiche App Store montre aussi d\'autres achats intégrés.
+- Existe-t-il une version Android d\'Enclave AI ?
+- Non. La fiche App Store couvre iPhone, iPad, Mac et Apple Vision, et aucune version Android ou Windows n\'est proposée.
+- Non. La page de tarifs indique des modèles locaux, le chat vocal, les assistants personnalisés et le chat avec documents dans l\'offre Local à 0 $ par mois ; seuls les modèles cloud exigent Pro. Selon la page, les modèles locaux continuent de fonctionner quand les crédits Pro sont épuisés.
+- La fiche App Store cite des modèles cloud d\'Anthropic, OpenAI, Google, xAI et d\'autres ; la page de tarifs ne liste pas de modèles individuels, vérifiez donc l\'application avant de vous abonner.
+- Offre Local, abonnement Pro, crédits cloud et conditions d\'utilisation (en anglais).
+- Version 1.79.0, configuration requise, achats intégrés et étiquette de confidentialité.
+- Enclave AI Review: IA local para iPhone, iPad y Mac
+- Enclave AI ejecuta modelos de código abierto sin conexión en iPhone, iPad y Mac, sin cuenta. Plan gratis, modelos en la nube Pro opcionales y privacidad.
+- Enclave AI es una app para iPhone, iPad, Mac y Apple Vision del desarrollador independiente Piotr Gorzelany que descarga y ejecuta modelos de IA de código abierto en tu dispositivo. El chat local funciona sin conexión y sin cuenta; una suscripción Pro opcional añade modelos en la nube enrutados por 
+- Enclave AI (versión 1.79.0) es una app solo para Apple del desarrollador independiente Piotr Gorzelany que ejecuta modelos de IA de código abierto en el dispositivo, sin conexión y sin cuenta, y ofrece modelos en la nube únicamente mediante una suscripción Pro opcional.
+- Enclave AI descarga un modelo de IA en tu iPhone, iPad o Mac y lo ejecuta allí, así que los chats con modelos locales no necesitan internet ni registro. Si te suscribes a Pro, también puedes elegir modelos en la nube de proveedores como Anthropic, OpenAI o Google — esas solicitudes salen de tu dispo
+- La versión 1.78.0 añadió charlas sobre entrenamientos de Apple Salud con un modelo local y la 1.79.0, el cambio de voz e idioma durante la conversación
+- **Enclave AI es una app para iPhone, iPad y Mac que ejecuta modelos de IA de código abierto directamente en tu dispositivo, en lugar de enrutar la conversación a través de un servidor en la nube.** Eliges un modelo de una biblioteca con cientos de opciones de código abierto, lo descargas a tu dispos
+- 1.79.0, última actualización el 24 de noviembre de 2026
+- El título en App Store varía según la tienda (EE. UU.: «Enclave - Local AI Assistant»; España: «Enclave-Asistente de IA Local»); es la misma app. Versión y fecha de actualización verificadas el 15 de diciembre de 2026 en la ficha de App Store.
+- Herramientas integradas: una herramienta de calculadora, con la actividad de las herramientas y el contexto restante visibles en los chats; la versión 1.78.0 eliminó la herramienta de fecha añadida en la 1.77.0
+- Apple Salud: la versión 1.78.0 (16 de noviembre de 2026) añadió la posibilidad de comentar entrenamientos seleccionados de Apple Salud con un modelo local; la política de privacidad (vigente desde el 29 de septiembre de 2026) no menciona los datos de Apple Salud, así que lee qué solicita la app ante
+- Modelos y voces: la versión 1.78.0 convirtió LFM3 1.7B QAD en el modelo local predeterminado y añadió un interruptor de razonamiento y vistas previas de voz; la versión 1.79.0 (24 de noviembre de 2026) permite cambiar de voz y de idioma dentro de la misma conversación
+- La página de inicio y la ficha de App Store describen las conversaciones locales como si permanecieran en el dispositivo, mientras que la política de privacidad, más detallada, menciona analíticas y datos de suscripción — confía en la política. Esta reseña no afirma cumplimiento del RGPD ni de otra 
+- Plan Local: 0 $ al mes para modelos locales, chat de voz en el dispositivo, asistentes personalizados, chat con PDF y archivos de texto, Atajos y Siri, según la página de precios del desarrollador
+- Pro: 9,99 € al mes (App Store de España), cobrado por Apple y cancelable en la App Store; añade modelos en la nube de proveedores como Anthropic, OpenAI, Google y xAI (según la ficha de App Store) y 9,99 $ de créditos mensuales en la nube que no se acumulan
+- Los precios son los mostrados en el App Store de España el 15 de diciembre de 2026 y varían según el país; comprueba tu propio App Store antes de comprar.
+- La descarga es gratuita y la página de precios del desarrollador indica 0 $ al mes para el plan Local. Pro cuesta 9,99 € al mes (App Store de España) y añade modelos en la nube; la ficha de App Store muestra además otras compras dentro de la app.
+- ¿Hay una versión de Enclave AI para Android?
+- No. La ficha de App Store cubre iPhone, iPad, Mac y Apple Vision, y no se ofrece ninguna versión para Android ni Windows.
+- No. La página de precios indica modelos locales, chat de voz, asistentes personalizados y chat con documentos en el plan Local por 0 $ al mes; solo los modelos en la nube requieren Pro. Según la página, los modelos locales siguen funcionando cuando se agotan los créditos de Pro.
+- La ficha de App Store cita modelos en la nube de Anthropic, OpenAI, Google, xAI y otros; la página de precios no lista modelos concretos, así que comprueba la app antes de suscribirte.
+- Plan Local, suscripción Pro, créditos en la nube y condiciones de uso (en inglés).
+- Versión 1.79.0, requisitos del sistema, compras dentro de la app y etiqueta de privacidad.
+- Enclave AIレビュー：Apple向けローカルAI
+- Enclave AIはiPhone・iPad・Macでオープンソースモデルをオフライン実行。アカウント不要。無料のLocalプラン、任意のProクラウドモデル、プライバシーを解説。
+- Enclave AIは、独立開発者Piotr Gorzelanyによる、iPhone・iPad・Mac・Apple Vision向けのアプリで、オープンソースのAIモデルをダウンロードしてデバイス上で実行します。ローカルチャットはアカウント不要でオフラインでも動作し、任意のProサブスクリプションで開発者のサーバー経由のクラウドモデルが追加されます。本レビューはバージョン1.79.0を対象としています。
+- Enclave AI（バージョン1.79.0）は、独立開発者Piotr Gorzelanyによるアップル専用アプリで、オープンソースのAIモデルをデバイス上でオフライン・アカウント不要で実行し、クラウドモデルは任意のProサブスクリプションでのみ提供します。
+- Enclave AIはAIモデルをiPhone・iPad・Macにダウンロードしてその場で実行するため、ローカルモデルとのチャットにはインターネットも登録も不要です。Proに加入すると、Anthropic・OpenAI・Googleなどが提供するクラウドモデルも選べますが、そのリクエストはデバイスの外に出ます。プライバシーポリシーによると、アプリは分析とクラッシュレポートも実行します。
+- バージョン1.78.0でApple Healthのワークアウトをローカルモデルと話せるようになり、バージョン1.79.0で会話中の音声・言語の切り替えが追加された
+- **Enclave AIは、会話をクラウドサーバー経由でやり取りする代わりに、オープンソースAIモデルを端末上で直接実行するiPhone・iPad・Mac向けアプリです。** 数百のオープンソースオプションからライブラリでモデルを選び、端末にダウンロードし、インターネット依存のバックエンドではなく端末自体のハードウェア を使ってチャットします。
+- App Storeのタイトルはストアごとに異なります（米国：「Enclave - Local AI Assistant」、日本：「Enclave - ローカルAIアシスタント」）が、同じアプリです。バージョンと更新日は2026年12月15日にApp Storeの掲載情報で確認しました。
+- 組み込みツール：電卓ツール。ツールの動作と残りコンテキストがチャット内に表示される。バージョン1.77.0で追加された日付ツールはバージョン1.78.0で削除された
+- Apple Health：バージョン1.78.0（2026年11月16日）で、選択したApple Healthのワークアウトをローカルモデルと話し合えるようになった。プライバシーポリシー（2026年9月29日施行）にはApple Healthデータの記載がないため、健康データを連携する前にアプリが求める内容を確認してください
+- モデルと音声：バージョン1.78.0でLFM3 1.7B QADが既定のローカルモデルになり、思考のオン／オフ切り替えと音声プレビューが追加された。バージョン1.79.0（2026年11月24日）では、同じ会話の中で音声と言語を切り替えられる
+- トップページとApp Storeの掲載情報はローカルの会話が端末内にとどまると説明していますが、より詳しいプライバシーポリシーには分析とサブスクリプションのデータが記載されています — ポリシーを基準にしてください。本レビューはGDPRなどの法令順守を主張しません。必要な場合はポリシー自体をお読みください。
+- Localプラン：月額0ドル。ローカルモデル、デバイス上の音声チャット、カスタムアシスタント、PDFやテキストファイルとのチャット、ショートカットとSiriが含まれる（開発者の料金ページによる）
+- Pro：月額¥1,500（日本のApp Store）、Apple経由で請求されApp Storeで解約可能。Anthropic・OpenAI・Google・xAIなどのクラウドモデル（App Storeの掲載情報による）と、繰り越されない月額9.99ドル分のクラウドクレジットが追加される
+- 価格は2026年12月15日に日本のApp Storeで表示されたもので、国によって異なります。購入前にご自身のApp Storeを確認してください。
+- ダウンロードは無料で、開発者の料金ページではLocalプランが月額0ドルと記載されています。Proは月額¥1,500（日本のApp Store）でクラウドモデルが追加されます。App Storeの掲載情報には、ほかのアプリ内課金も表示されています。
+- Enclave AIにAndroid版はありますか？
+- いいえ。App Storeの掲載情報はiPhone・iPad・Mac・Apple Visionが対象で、Android版やWindows版は提供されていません。
+- いいえ。料金ページでは、ローカルモデル、音声チャット、カスタムアシスタント、書類チャットが月額0ドルのLocalプランに含まれており、Proが必要なのはクラウドモデルだけです。ページによると、Proのクレジットがなくなってもローカルモデルは引き続き使えます。
+- App Storeの掲載情報には、Anthropic、OpenAI、Google、xAIなどのクラウドモデルが挙げられています。料金ページには個別のモデルは載っていないため、加入前にアプリで確認してください。
+- Localプラン、Proサブスクリプション、クラウドクレジット、利用条件（英語）。
+- バージョン1.79.0、動作環境、アプリ内課金、プライバシーラベル。
+- Enclave AI评测：iPhone和Mac本地AI应用
+- Enclave AI可在iPhone、iPad和Mac上离线运行开源模型，无需账号。本文介绍免费Local方案、可选的Pro云端模型、隐私披露和设备要求。
+- Enclave AI 是独立开发者 Piotr Gorzelany 开发的 iPhone、iPad、Mac 和 Apple Vision 应用，可下载并在设备上运行开源 AI 模型。本地聊天无需账号即可离线使用；可选的 Pro 订阅增加经由开发者服务器转发的云端模型。本评测涵盖 1.79.0 版本。
+- Enclave AI（1.79.0 版）是独立开发者 Piotr Gorzelany 开发的苹果专属应用，可在设备上离线、无需账号地运行开源 AI 模型，仅通过可选的 Pro 订阅提供云端模型。
+- Enclave AI 会把 AI 模型下载到你的 iPhone、iPad 或 Mac 上并在本地运行，因此与本地模型聊天既不需要联网也不需要注册。订阅 Pro 后还可选择 Anthropic、OpenAI 或 Google 等提供方的云端模型——这些请求会离开你的设备。根据其隐私政策，应用还会运行数据分析和崩溃报告。
+- 1.78.0 版新增与本地模型讨论 Apple 健康锻炼记录，1.79.0 版新增对话中切换语音和语言
+- **Enclave AI是一款面向iPhone、iPad和Mac的应用，它直接在你的设备上运行开源AI模型，而不是通过云服务器转发对话。** 你从数百个开源选项组成的模型库中选择一个，下载到设备上，然后使用设备自身的硬件与它对话，而不依赖需要联网的后端。
+- App Store 的标题因商店而异（美国：“Enclave - Local AI Assistant”；德国：“Enclave – Lokaler KI-Assistent”），但是同一款应用。版本和更新日期已于 2026年12月15日对照 App Store 页面核实。
+- 内置工具：计算器工具，工具活动和剩余上下文会显示在聊天中；1.78.0 版移除了 1.77.0 版新增的日期工具
+- Apple 健康：1.78.0 版（2026年11月16日）新增与本地模型讨论所选 Apple 健康锻炼记录的功能；隐私政策（2026年9月29日生效）未提及 Apple 健康数据，因此在关联健康数据之前，请先查看应用请求的权限
+- 模型与语音：1.78.0 版将 LFM3 1.7B QAD 设为默认本地模型，并新增思考开关和语音试听；1.79.0 版（2026年11月24日）支持在同一对话中切换语音和语言
+- 官网首页和 App Store 页面称本地对话保留在设备上，而更详细的隐私政策披露了分析和订阅数据——请以政策为准。本评测不对 GDPR 或其他法律合规作任何声明；如这对你很重要，请直接阅读该政策。
+- Local 方案：每月 $0，包含本地模型、设备端语音聊天、自定义助手、PDF 和文本文件聊天、快捷指令和 Siri（据开发者定价页面）
+- Pro：每月 $9.99（美国商店），由 Apple 扣费，可在 App Store 取消；增加 Anthropic、OpenAI、Google 和 xAI 等提供方的云端模型（据 App Store 页面），以及每月 $9.99 的云端额度（不累计结转）
+- 价格为 2026年12月15日美国商店所示，各国有所不同；购买前请查看你所在地区的 App Store。
+- 下载免费，开发者的定价页面标明 Local 方案每月 $0。Pro 为每月 $9.99（美国商店），可增加云端模型；App Store 页面还列出其他应用内购买。
+- 没有。App Store 页面涵盖 iPhone、iPad、Mac 和 Apple Vision，不提供 Android 或 Windows 版本。
+- 不需要。定价页面显示，本地模型、语音聊天、自定义助手和文档聊天包含在每月 $0 的 Local 方案中；只有云端模型需要 Pro。页面称，Pro 额度用完后本地模型仍可继续使用。
+- App Store 页面列出来自 Anthropic、OpenAI、Google、xAI 等的云端模型；定价页面未列出具体模型，订阅前请在应用中确认。
+- Local 方案、Pro 订阅、云端额度和使用条款（英文）。
+- 1.79.0 版、系统要求、应用内购买和隐私标签。
+- Enclave AI Review: IA local para iPhone, iPad e Mac
+- Enclave AI executa modelos de código aberto offline no iPhone, iPad e Mac, sem conta. Plano Local grátis, modelos na nuvem Pro opcionais e privacidade.
+- O Enclave AI é um app para iPhone, iPad, Mac e Apple Vision do desenvolvedor independente Piotr Gorzelany que baixa e executa modelos de IA de código aberto no seu dispositivo. O chat local funciona offline e sem conta; uma assinatura Pro opcional adiciona modelos na nuvem roteados pelos servidores 
+- O Enclave AI (versão 1.79.0) é um app exclusivo para Apple do desenvolvedor independente Piotr Gorzelany que executa modelos de IA de código aberto no dispositivo, offline e sem conta, e oferece modelos na nuvem apenas por meio de uma assinatura Pro opcional.
+- O Enclave AI baixa um modelo de IA no seu iPhone, iPad ou Mac e o executa ali, então os chats com modelos locais não precisam de internet nem de cadastro. Se você assinar o Pro, também pode escolher modelos na nuvem de provedores como Anthropic, OpenAI ou Google — essas solicitações saem do seu disp
+- A versão 1.78.0 adicionou conversas sobre treinos do Apple Saúde com um modelo local, e a 1.79.0, a troca de voz e idioma durante a conversa
+- **Enclave AI é um aplicativo para iPhone, iPad e Mac que executa modelos de IA de código aberto diretamente no seu dispositivo, em vez de encaminhar a conversa por um servidor na nuvem.** Você escolhe um modelo em uma biblioteca com centenas de opções de código aberto, baixa para o seu dispositivo, 
+- 1.79.0, última atualização em 24 de novembro de 2026
+- O título na App Store varia conforme a loja (EUA: "Enclave - Local AI Assistant"; Brasil: "Enclave-Assistente de IA Local"); é o mesmo app. Versão e data de atualização verificadas em 15 de dezembro de 2026 na listagem da App Store.
+- Ferramentas integradas: uma ferramenta de calculadora, com a atividade das ferramentas e o contexto restante visíveis nos chats; a versão 1.78.0 removeu a ferramenta de data adicionada na 1.77.0
+- Apple Saúde: a versão 1.78.0 (16 de novembro de 2026) adicionou a conversa sobre treinos selecionados do Apple Saúde com um modelo local; a política de privacidade (em vigor desde 29 de setembro de 2026) não menciona dados do Apple Saúde, então leia o que o app solicita antes de conectar dados de sa
+- Modelos e vozes: a versão 1.78.0 tornou o LFM3 1.7B QAD o modelo local padrão e adicionou um botão de raciocínio e prévias de voz; a versão 1.79.0 (24 de novembro de 2026) permite trocar de voz e de idioma na mesma conversa
+- A página inicial e a listagem da App Store descrevem as conversas locais como mantidas no dispositivo, enquanto a política de privacidade, mais detalhada, informa análises e dados de assinatura — confie na política. Esta análise não afirma conformidade com a LGPD, o GDPR ou outra lei; leia a polític
+- Plano Local: US$ 0 por mês para modelos locais, chat de voz no dispositivo, assistentes personalizados, chat com PDFs e arquivos de texto, Atalhos e Siri, segundo a página de preços do desenvolvedor
+- Pro: R$ 59,90 por mês (loja brasileira), cobrado pela Apple e cancelável na App Store; adiciona modelos na nuvem de provedores como Anthropic, OpenAI, Google e xAI (segundo a listagem da App Store) e US$ 9,99 de créditos mensais na nuvem que não acumulam
+- Os preços são os exibidos na loja brasileira em 15 de dezembro de 2026 e variam por país; confira a sua própria App Store antes de comprar.
+- O download é gratuito, e a página de preços do desenvolvedor indica US$ 0 por mês para o plano Local. O Pro custa R$ 59,90 por mês (loja brasileira) e adiciona modelos na nuvem; a listagem da App Store mostra ainda outras compras no app.
+- Existe o Enclave AI para Android?
+- Não. A listagem da App Store cobre iPhone, iPad, Mac e Apple Vision, e não há versão para Android nem para Windows.
+- Não. A página de preços lista modelos locais, chat de voz, assistentes personalizados e chat com documentos no plano Local por US$ 0 por mês; só os modelos na nuvem exigem o Pro. Segundo a página, os modelos locais continuam funcionando quando os créditos do Pro acabam.
+- A listagem da App Store cita modelos na nuvem de Anthropic, OpenAI, Google, xAI e outros; a página de preços não lista modelos individuais, então confira o app antes de assinar.
+- Plano Local, assinatura Pro, créditos na nuvem e condições de uso (em inglês).
+- Versão 1.79.0, requisitos do sistema, compras no app e rótulo de privacidade.
+- مراجعة Enclave AI: ذكاء اصطناعي محلي لـ iPhone وMac
+- يشغّل Enclave AI نماذج مفتوحة المصدر دون اتصال على iPhone وiPad وMac ودون حساب. خطة Local مجانية ونماذج سحابية اختيارية مع Pro وتفاصيل الخصوصية.
+- Enclave AI تطبيق لأجهزة iPhone وiPad وMac وApple Vision من المطوّر المستقل Piotr Gorzelany، ينزّل نماذج ذكاء اصطناعي مفتوحة المصدر ويشغّلها على جهازك. تعمل الدردشة المحلية دون اتصال ودون حساب، ويضيف اشتراك Pro الاختياري نماذج سحابية تمرّ عبر خوادم المطوّر. تغطي هذه المراجعة الإصدار 1.79.0.
+- Enclave AI (الإصدار 1.79.0) تطبيق مخصّص لأجهزة Apple من المطوّر المستقل Piotr Gorzelany، يشغّل نماذج ذكاء اصطناعي مفتوحة المصدر على الجهاز دون اتصال ودون حساب، ولا يقدّم النماذج السحابية إلا عبر اشتراك Pro اختياري.
+- ينزّل Enclave AI نموذج ذكاء اصطناعي إلى iPhone أو iPad أو Mac ويشغّله هناك، فلا تحتاج الدردشة مع النماذج المحلية إلى إنترنت ولا إلى تسجيل. وإذا اشتركت في Pro يمكنك اختيار نماذج سحابية من مزوّدين مثل Anthropic وOpenAI وGoogle — وهذه الطلبات تغادر جهازك. وبحسب سياسة الخصوصية، يشغّل التطبيق أيضًا التحل
+- أضاف الإصدار 1.78.0 مناقشة تمارين Apple Health مع نموذج محلي، وأضاف الإصدار 1.79.0 تبديل الصوت واللغة أثناء المحادثة
+- **Enclave AI تطبيق لأجهزة iPhone وiPad وMac يشغّل نماذج ذكاء اصطناعي مفتوحة المصدر مباشرة على جهازك، بدلاً من توجيه المحادثة عبر خادم سحابي.** تختار نموذجًا من مكتبة تضم مئات الخيارات مفتوحة المصدر، وتنزّله إلى جهازك، وتتحدث معه باستخدام عتاد الجهاز نفسه بدلاً من خلفية تعتمد على الإنترنت.
+- 1.79.0، آخر تحديث في 24 نوفمبر 2026
+- يختلف عنوان التطبيق في App Store بحسب المتجر (الولايات المتحدة: "Enclave - Local AI Assistant"؛ ألمانيا: "Enclave – Lokaler KI-Assistent")، لكنه التطبيق نفسه. جرى التحقق من الإصدار وتاريخ التحديث في 15 ديسمبر 2026 من صفحة App Store.
+- أدوات مدمجة: أداة حاسبة، ويظهر نشاط الأدوات والسياق المتبقي داخل المحادثات؛ وأزال الإصدار 1.78.0 أداة التاريخ التي أضافها الإصدار 1.77.0
+- Apple Health: أضاف الإصدار 1.78.0 (16 نوفمبر 2026) مناقشة تمارين مختارة من Apple Health مع نموذج محلي؛ ولا تذكر سياسة الخصوصية (سارية من 29 سبتمبر 2026) بيانات Apple Health، فاقرأ ما يطلبه التطبيق قبل ربط البيانات الصحية
+- النماذج والأصوات: جعل الإصدار 1.78.0 النموذج LFM3 1.7B QAD النموذج المحلي الافتراضي وأضاف مفتاح تشغيل/إيقاف التفكير ومعاينة الأصوات؛ ويتيح الإصدار 1.79.0 (24 نوفمبر 2026) تبديل الأصوات واللغات ضمن المحادثة نفسها
+- تصف الصفحة الرئيسية وصفحة App Store المحادثات المحلية بأنها تبقى على الجهاز، بينما تفصّل سياسة الخصوصية الأمر وتذكر التحليلات وبيانات الاشتراك — فاعتمد على السياسة. لا تدّعي هذه المراجعة الامتثال لـGDPR أو لأي قانون آخر؛ اقرأ السياسة بنفسك إن كان ذلك مهمًا لك.
+- خطة Local: 0 دولار شهريًا للنماذج المحلية والدردشة الصوتية على الجهاز والمساعدين المخصّصين والدردشة مع ملفات PDF والنصوص وShortcuts وSiri، بحسب صفحة أسعار المطوّر
+- Pro: 9.99 دولار شهريًا (المتجر الأمريكي)، تتولى Apple الفوترة ويمكن الإلغاء من App Store؛ يضيف نماذج سحابية من مزوّدين مثل Anthropic وOpenAI وGoogle وxAI (بحسب صفحة App Store) ورصيدًا سحابيًا شهريًا بقيمة 9.99 دولار لا يُرحَّل
+- الأسعار هي المعروضة في المتجر الأمريكي في 15 ديسمبر 2026 وتختلف من بلد إلى آخر؛ تحقق من App Store الخاص بك قبل الشراء.
+- التنزيل مجاني، وتذكر صفحة أسعار المطوّر أن خطة Local بسعر 0 دولار شهريًا. أما Pro فسعره 9.99 دولار شهريًا (المتجر الأمريكي) ويضيف نماذج سحابية؛ كما تعرض صفحة App Store مشتريات أخرى داخل التطبيق.
+- هل يتوفر Enclave AI لنظام Android؟
+- لا. تغطي صفحة App Store أجهزة iPhone وiPad وMac وApple Vision، ولا تتوفر نسخة لنظام Android أو Windows.
+- لا. تذكر صفحة الأسعار النماذج المحلية والدردشة الصوتية والمساعدين المخصّصين والدردشة مع المستندات ضمن خطة Local بسعر 0 دولار شهريًا؛ والنماذج السحابية وحدها تتطلب Pro. وتذكر الصفحة أن النماذج المحلية تواصل العمل عند نفاد رصيد Pro.
+- تذكر صفحة App Store نماذج سحابية من Anthropic وOpenAI وGoogle وxAI وغيرها؛ ولا تسرد صفحة الأسعار نماذج بعينها، فتحقق من التطبيق قبل الاشتراك.
+- خطة Local واشتراك Pro والرصيد السحابي وشروط الاستخدام (بالإنجليزية).
+- الإصدار 1.79.0 ومتطلبات النظام والمشتريات داخل التطبيق وملصق الخصوصية.
+- Enclave AI 리뷰: iPhone·Mac 로컬 AI 앱
+- Enclave AI는 iPhone, iPad, Mac에서 오픈소스 모델을 오프라인으로 실행하며 계정이 필요 없습니다. 무료 요금제, Pro 클라우드 모델, 개인정보 처리를 정리했습니다.
+- Enclave AI는 독립 개발자 Piotr Gorzelany가 만든 iPhone, iPad, Mac, Apple Vision용 앱으로, 오픈소스 AI 모델을 내려받아 기기에서 실행합니다. 로컬 채팅은 계정 없이 오프라인으로 작동하며, 선택 사항인 Pro 구독은 개발자 서버를 거치는 클라우드 모델을 추가합니다. 이 리뷰는 버전 1.79.0을 다룹니다.
+- Enclave AI(버전 1.79.0)는 독립 개발자 Piotr Gorzelany의 Apple 전용 앱으로, 오픈소스 AI 모델을 기기에서 오프라인·계정 없이 실행하며 클라우드 모델은 선택 사항인 Pro 구독으로만 제공합니다.
+- Enclave AI는 AI 모델을 iPhone, iPad, Mac에 내려받아 그 자리에서 실행하므로, 로컬 모델과의 채팅에는 인터넷도 가입도 필요 없습니다. Pro에 가입하면 Anthropic, OpenAI, Google 같은 제공업체의 클라우드 모델도 고를 수 있으며, 그 요청은 기기 밖으로 나갑니다. 개인정보 처리방침에 따르면 앱은 분석과 충돌 보고도 실행합니다.
+- 버전 1.78.0에서 Apple 건강 운동 기록을 로컬 모델과 논의할 수 있게 되었고, 버전 1.79.0에서 대화 중 음성·언어 전환이 추가됨
+- **Enclave AI는 대화를 클라우드 서버를 통해 전달하는 대신 오픈소스 AI 모델을 기기에서 직접 실행하는 iPhone, iPad, Mac용 앱입니다.** 수백 개의 오픈소스 옵션으로 구성된 라이브러리에서 모델을 선택해 기기에 다운로드하고, 인터넷에 의존하는 백엔드 대신 기기 자체의 하드웨어를 사용해 대화합니다.
+- 1.79.0, 마지막 업데이트 2026년 11월 24일
+- App Store 제목은 스토어마다 다르지만(미국: "Enclave - Local AI Assistant", 한국: "Enclave - 로컬 AI 어시스턴트") 같은 앱입니다. 버전과 업데이트 날짜는 2026년 12월 15일에 App Store 페이지에서 확인했습니다.
+- 내장 도구: 계산기 도구이며 도구 동작과 남은 컨텍스트가 채팅에 표시됨. 버전 1.78.0에서 버전 1.77.0이 추가한 날짜 도구가 제거됨
+- Apple 건강: 버전 1.78.0(2026년 11월 16일)에서 선택한 Apple 건강 운동 기록을 로컬 모델과 논의할 수 있게 되었습니다. 개인정보 처리방침(2026년 9월 29일 시행)에는 Apple 건강 데이터가 언급되어 있지 않으므로, 건강 데이터를 연결하기 전에 앱이 요청하는 내용을 확인하세요
+- 모델과 음성: 버전 1.78.0에서 LFM3 1.7B QAD가 기본 로컬 모델이 되었고 사고 켜기/끄기 전환과 음성 미리 듣기가 추가되었습니다. 버전 1.79.0(2026년 11월 24일)에서는 같은 대화 안에서 음성과 언어를 전환할 수 있습니다
+- 홈페이지와 App Store 페이지는 로컬 대화가 기기에 남는다고 설명하지만, 더 자세한 개인정보 처리방침에는 분석 및 구독 데이터가 명시되어 있습니다 — 처리방침을 기준으로 하세요. 이 리뷰는 GDPR 등 법적 준수 여부를 주장하지 않으며, 중요하다면 처리방침을 직접 읽어 보세요.
+- Local 요금제: 월 $0, 로컬 모델, 기기 내 음성 채팅, 맞춤형 어시스턴트, PDF·텍스트 파일 채팅, 단축어와 Siri 포함(개발자의 요금 페이지 기준)
+- Pro: 월 ₩14,000(한국 스토어), Apple이 결제하며 App Store에서 해지 가능. Anthropic, OpenAI, Google, xAI 등 제공업체의 클라우드 모델(App Store 페이지 기준)과 이월되지 않는 월 9.99달러 상당의 클라우드 크레딧이 추가됨
+- 가격은 2026년 12월 15일 한국 스토어에 표시된 값이며 국가마다 다릅니다. 구매 전에 본인의 App Store를 확인하세요.
+- 다운로드는 무료이며, 개발자의 요금 페이지에는 Local 요금제가 월 $0로 나와 있습니다. Pro는 월 ₩14,000(한국 스토어)이며 클라우드 모델이 추가됩니다. App Store 페이지에는 다른 앱 내 구입도 표시됩니다.
+- Enclave AI의 Android 버전이 있나요?
+- 아니요. App Store 페이지는 iPhone, iPad, Mac, Apple Vision을 대상으로 하며 Android나 Windows 버전은 제공되지 않습니다.
+- 아니요. 요금 페이지에는 로컬 모델, 음성 채팅, 맞춤형 어시스턴트, 문서 채팅이 월 $0의 Local 요금제에 포함되어 있으며, 클라우드 모델만 Pro가 필요합니다. 페이지에 따르면 Pro 크레딧이 소진되어도 로컬 모델은 계속 작동합니다.
+- App Store 페이지에는 Anthropic, OpenAI, Google, xAI 등의 클라우드 모델이 나와 있습니다. 요금 페이지에는 개별 모델이 나와 있지 않으므로 가입 전에 앱에서 확인하세요.
+- Local 요금제, Pro 구독, 클라우드 크레딧, 이용 조건(영어).
+- 버전 1.79.0, 시스템 요구 사항, 앱 내 구입, 개인정보 라벨.

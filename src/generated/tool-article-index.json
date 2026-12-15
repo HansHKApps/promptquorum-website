@@ -6870,7 +6870,7 @@
         "slug": "enclave-ai-review-2026",
         "title": "Enclave AI Review: On-Device AI for iPhone, iPad, Mac",
         "url": "/power-local-llm/enclave-ai-review",
-        "dateModified": "2026-10-17",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
@@ -14993,6 +14993,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enclave-ai-review-2026",
+        "title": "Enclave AI Review: On-Device AI for iPhone, iPad, Mac",
+        "url": "/power-local-llm/enclave-ai-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "exprism-review",
         "title": "Exprism Review: Creator Workspace with Local AI for Mac and Windows",
         "url": "/power-local-llm/exprism-review",
@@ -15022,17 +15030,9 @@
         "url": "/power-local-llm/lmdeploy-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-geetmark-review",
-        "title": "Local AI: Offline Chat & Image Review: Free Android App with Stable Diffusion and Prompt Toolkits",
-        "url": "/power-local-llm/local-ai-geetmark-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 312,
+    "totalCount": 313,
     "capped": true
   },
   "Qdrant": {
