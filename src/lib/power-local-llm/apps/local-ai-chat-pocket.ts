@@ -39,13 +39,15 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'local-ai-chat-pocket-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: {
-    date: '2026-10-06', // 0.5.6 = version shown on the App Store listing on that date (released 2026-05-27)
+    date: '2026-12-15', // 0.5.6 re-verified 2026-12-15 via iTunes lookup; 0.5.6 = version shown on the App Store listing on that date (released 2026-05-27)
     version: '0.5.6',
     versionSourceUrl: 'https://apps.apple.com/us/app/local-ai-chat-pocket/id6476791661',
   },
   // Comparison attributes: each value taken from the App Store listing / product site on 2026-10-06; a missing key = not stated there, never false.
   compare: { offline: true },
-  lastVerifiedDate: '2026-10-17',
-  lastUpstreamUpdate: '2026-05-27', // App Store version history: 0.5.6 released 2026-05-27, re-read via iTunes lookup 2026-10-17 (>90 days: quiet warning applies)
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-05-27', // App Store version history: 0.5.6 released 2026-05-27, re-read via iTunes lookup 2026-12-15 (still 0.5.6; >180 days: dead tier applies)
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/local-ai-chat-pocket/id6476791661',
+  hqCountry: 'DE', // terms of use section 11: governed by the laws of Germany, courts of Demmin (read 2026-12-15); privacy policy names Rica Harz as controller, no address
+  hqCountrySource: 'https://oneai.framer.website/terms',
 }

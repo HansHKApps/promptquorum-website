@@ -48,12 +48,12 @@ export const app: ToolRecord = {
   // modelDownloads = in-app local LLM manager with background model downloads. Image-model import (.safetensors/LoRA) is for
   // Stable Diffusion, not chat models, so importModels stays unset; voice / vision input are not mentioned.
   compare: { offline: true, modelDownloads: true },
-  lastVerifiedDate: '2026-10-09',
-  lastUpstreamUpdate: '2026-09-30', // Google Play updated-on, read 2026-10-16
+  lastVerifiedDate: '2026-12-15', // Play listing re-read 2026-12-15: 10K+ downloads, 2.5 stars from 84 ratings, updated 2026-09-30, Data safety and ads label unchanged
+  lastUpstreamUpdate: '2026-09-30', // Google Play updated-on, re-read 2026-12-15 (76 days: not stale)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.geetmark.localai',
   reviewSlug: 'local-ai-geetmark-review',
   pqReview: {
-    date: '2026-10-09',
+    date: '2026-12-15',
     version: '26.10.11',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.geetmark.localai',
   },
