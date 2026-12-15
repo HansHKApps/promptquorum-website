@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // requires an Nvidia GPU, Ampere generation or above, CUDA 11.8+ — exact VRAM floor depends entirely on the base model + number of concurrently loaded adapters, verified 2026-09-18
-  stars: 3832, // verified via GitHub API 2026-09-18
+  stars: 3837, // Internet Archive snapshot of github.com/predibase/lorax 2026-10-11; the live repository returned 404 on 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['serve', 'build'],
@@ -37,15 +37,12 @@ export const app: ToolRecord = {
     ko: '어댑터당 비용 없이 단일 GPU에서 수천 개의 파인튜닝된 LoRA 어댑터를 서빙하는 셀프호스팅 추론 서버',
   },
   reviewSlug: 'lorax-review', // dedicated PromptQuorum review — added 2026-09-19
-  // NOT github.com/predibase/lorax's GitHub API "latest release" (that returns
-  // the stale, manually-pinned lorax-0.4.0 from Jan 2024) — GitHub lets a
-  // maintainer manually override which release is flagged "Latest" independent
-  // of chronological/semver order. Verified the real latest via the full
-  // /releases page: v0.12.1 (Nov 2026). See check-app-versions.mjs's docstring.
-  pqReview: { date: '2026-09-20', version: 'v0.12.1', versionSourceUrl: 'https://github.com/predibase/lorax/releases/tag/v0.12.1' },
+  // Re-checked 2026-12-15: github.com/predibase/lorax returns 404 (web, API, git), so no newer release can be confirmed.
+  // Last release PromptQuorum could confirm: v0.12.0 (2024-11-06). The earlier v0.12.1 note is not verifiable and was dropped.
+  pqReview: { date: '2026-12-15', version: 'v0.12.0', versionSourceUrl: 'https://github.com/predibase/lorax/releases/tag/v0.12.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, distributed: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-05-28', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-05-28', // GitHub API (latest release or push), read 2026-10-16; repository unreachable on 2026-12-15, no newer date verifiable
   lastUpstreamUpdateSource: 'https://github.com/predibase/lorax',
 }

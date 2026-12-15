@@ -23,20 +23,20 @@ export const app: ToolRecord = {
   uses: ['code'],
   url: 'cursor.com',
   tagline: {
-    en: 'AI-first code editor with local model support',
-    de: 'KI-first Code-Editor mit Unterstützung lokaler Modelle',
-    fr: 'Éditeur de code centré IA avec support de modèles locaux',
-    ja: 'ローカルモデル対応のAIファーストコードエディター',
-    zh: '支持本地模型的AI优先代码编辑器',
-    es: 'Editor de código centrado en IA con soporte para modelos locales',
-    pt: 'Editor de código focado em IA com suporte para modelos locais',
-    ar: 'محرر كود يركز على الذكاء الاصطناعي مع دعم النماذج المحلية',
-    ko: '로컬 모델 지원을 갖춘 AI 중심 코드 편집기',
+    en: 'AI-first code editor, now Grok Build (cloud models)',
+    de: 'KI-first Code-Editor, jetzt Grok Build (Cloud-Modelle)',
+    fr: 'Éditeur de code centré IA, devenu Grok Build (modèles cloud)',
+    ja: 'AIファーストのコードエディター（現Grok Build、クラウドモデル）',
+    zh: 'AI 优先代码编辑器,现为 Grok Build(云端模型)',
+    es: 'Editor de código centrado en IA, ahora Grok Build (modelos en la nube)',
+    pt: 'Editor de código focado em IA, agora Grok Build (modelos na nuvem)',
+    ar: 'محرر كود يركز على الذكاء الاصطناعي، أصبح Grok Build (نماذج سحابية)',
+    ko: 'AI 중심 코드 편집기, 현 Grok Build(클라우드 모델)',
   },
   reviewSlug: 'cursor-local-mode-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { mcp: true, agentMode: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-07', // official changelog latest entry, read 2026-12-15
+  lastUpstreamUpdate: '2026-12-07', // official changelog (cursor.com/changelog, entry "Multiplayer Agents Everywhere you Work"), read 2026-12-15
   lastUpstreamUpdateSource: 'https://cursor.com/changelog',
 }

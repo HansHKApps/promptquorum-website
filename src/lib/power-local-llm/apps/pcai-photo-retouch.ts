@@ -8,6 +8,7 @@
 // pages at apps.h53d.xyz (detail, support, policy; the github.io support/policy URLs linked from the App Store now only show a
 // "moved" notice pointing there), and the developer's privacy policy ("does not collect, store, or transmit any personal data",
 // "never upload your images", no advertising/analytics SDKs or third-party AI services).
+// Re-checked 2026-12-15 (US + JP App Store listings, developer detail/support/policy pages): still v1.1.0 from 20 Feb 2026 (1.0.0 27.08.2025, 1.0.1 03.09.2025, 1.0.2 04.11.2025), same US/JP prices, policy still effective 2026-02-20; 'stale/dead' warning stays on.
 // Per-storefront in-app purchase prices (Pro Light / Pro Infinity / Starry Night Style): US $0.99 / $3.99 / $1.99, DE+ES+FR EUR
 // 0,99 / 3,99 / 1,99, JP JPY 150 / 600 / 300, BR R$ 6,90 / 24,90 / 12,90, KR KRW 1,100 / 5,500 / 3,300; the Chinese storefront
 // returned 404 (app not offered there). The listing mentions subscription features but does not map them to the three purchases.
@@ -52,12 +53,12 @@ export const app: ToolRecord = {
     ar: 'تطبيق لتنقيح الصور على iPhone وiPad وMac، مجاني التثبيت، يرمّم الصور القديمة ويطبّق أنماطًا فنية بذكاء اصطناعي على الجهاز؛ دون تحديث منذ فبراير 2026',
     ko: '기기 내 AI로 오래된 사진을 복원하고 아트 스타일을 적용하는, 무료로 설치할 수 있는 iPhone·iPad·Mac 사진 보정 앱. 2026년 2월 이후 업데이트 없음',
   },
-  lastVerifiedDate: '2026-10-16',
+  lastVerifiedDate: '2026-12-15',
   lastUpstreamUpdate: '2026-02-20', // App Store version history (v1.1.0 "20 Feb."), year from the version list and the policy date, read 2026-10-16
   lastUpstreamUpdateSource: 'https://apps.apple.com/de/app/lokale-ki-foto-retusche-pcai/id6751140211',
   reviewSlug: 'pcai-photo-retouch-review',
   pqReview: {
-    date: '2026-10-16',
+    date: '2026-12-15',
     version: '1.1.0',
     versionSourceUrl: 'https://apps.apple.com/de/app/lokale-ki-foto-retusche-pcai/id6751140211',
   },
