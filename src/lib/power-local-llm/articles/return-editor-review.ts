@@ -1,7 +1,7 @@
 // Return Editor Review: Local-First AI Contract Review for Mac and Windows
 // Slug: return-editor-review
 // Companion to: anythingllm-review, privategpt-review, hilbertraum-review, sidekick-review
-// Sources: returneditor.ai (home, download, changelog, docs, privacy, security) checked 2026-10-10, plus a listing
+// Sources: returneditor.ai (home, download, changelog, docs, privacy, security) checked 2026-10-10 and again 2026-12-15 (version 1.6.1), plus a listing
 // submission by the developer, who disclosed building the app — no hands-on testing.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -11,14 +11,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-en.webp',
     title: 'Return Editor Review: Local-First AI Contract Review for Mac and Windows',
-    seoTitle: 'Return Editor Review: Local AI Contract Review',
-    intro: 'Return Editor is a desktop document editor for Mac and Windows that reviews contracts with AI: it flags risky clauses, answers questions with citations to the clause they come from, and proposes rewrites that you accept or reject. Its Free plan runs a bundled local model with no account, and a paid Pro plan adds optional cloud AI. The app is closed source. The developer submitted it to the directory and disclosed that they build it; PromptQuorum checked the details against [returneditor.ai](https://returneditor.ai/) and its changelog on 10 October 2026 and has not tested the app hands-on.',
+    seoTitle: 'Return Editor Review: Local AI Contract Review App',
+    intro: 'Return Editor is a desktop document editor for Mac and Windows that reviews contracts with AI: it flags risky clauses, answers questions with citations to the clause they come from, and proposes rewrites that you accept or reject. Its Free plan runs a bundled local model with no account, and a paid Pro plan adds optional cloud AI. The app is closed source. The developer submitted it to the directory and disclosed that they build it; PromptQuorum checked the details against [returneditor.ai](https://returneditor.ai/) and its changelog on 15 December 2026 and has not tested the app hands-on. The latest release, version 1.6.1, is dated 3 November 2026.',
     metaDescription: 'Return Editor review: a desktop app for Mac and Windows with contract risk flags, cited answers and a free local AI. Privacy, pricing, limits.',
     twitterDescription: 'Return Editor review: desktop AI that flags risky contract clauses and answers with citations; the free plan runs a local model on your computer.',
     audience: 'People who review contracts and other long documents on a Mac or Windows PC and want to know what stays on their own computer and what the sources do not confirm.',
@@ -40,13 +40,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor (version 1.4.1 as of 10 October 2026) is a closed-source desktop app for Mac and Windows that reviews contracts with AI, and its free plan does so with a local model that, according to the developer, keeps documents on your computer.** It marks risky clauses, answers questions with clause citations, and drafts fixes that you approve one by one. Cloud AI is a paid, opt-in extra, and most claims here come from the product\'s own pages.',
+    leadAnswerBlock: '**Return Editor (version 1.6.1, released 3 November 2026, as checked on 15 December 2026) is a closed-source desktop app for Mac and Windows that reviews contracts with AI, and its free plan does so with a local model that, according to the developer, keeps documents on your computer.** It marks risky clauses, answers questions with clause citations, checks contracts against your own playbook and drafts fixes that you approve one by one. Cloud AI is a paid, opt-in extra, and most claims here come from the product\'s own pages.',
     quickAnswerTop: {
       en: {
         question: 'Do my documents leave my computer when I use Return Editor?',
@@ -56,7 +57,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Imports PDF, Word, OpenDocument, RTF and HTML files and converts them to Markdown for editing.',
           'Closed source, with a public changelog but no public repository.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -138,14 +139,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Developer: a sole proprietorship registered in Kraków, Poland, according to its privacy policy; the person who submitted the listing is the developer.',
-          'Workflow: Analyze flags clauses, Ask answers with citations, Fix proposes rewrites, and Returns runs saved checks; built-in ones are Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items and Translate.',
+          'Workflow: Analyze flags clauses, Ask answers with citations, Fix proposes rewrites, Playbook Check tests a contract against your own playbook, and Returns runs saved checks; built-in ones are Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items and Translate.',
           'Local engine: a bundled llama.cpp server that runs downloadable models; the default model is a 5.3 GB download and 16 GB of memory is recommended.',
           'Plans: Free (local, no account) and Pro (adds cloud AI); a firm-oriented Counsel tier is announced but waitlist-only.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on returneditor.ai pages checked 10 October 2026, plus a listing submission from the developer. PromptQuorum has not tested the app or the accuracy of its risk flags, and AI output is not legal advice.',
+            text: 'This review is based on returneditor.ai pages checked 15 December 2026, plus a listing submission from the developer. PromptQuorum has not tested the app or the accuracy of its risk flags, and AI output is not legal advice.',
           },
         ],
       },
@@ -174,7 +175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'Windows',
-            'Where to get it': '[Download page](https://returneditor.ai/download/): signed installer, no admin rights',
+            'Where to get it': '[Download page](https://returneditor.ai/download/): Microsoft Store or signed .exe, no admin rights',
           },
           {
             Item: 'Linux',
@@ -201,7 +202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': 'Not published',
           },
         ],
-        note: 'Version as verified on 10 October 2026: 1.4.1, from the [changelog](https://returneditor.ai/changelog/). Windows SmartScreen may show a "Windows protected your PC" warning for the newly signed installer; the download page says to choose More info, then Run anyway.',
+        note: 'Latest version as checked on 15 December 2026: 1.6.1, dated 3 November 2026, from the [download page](https://returneditor.ai/download/) and [changelog](https://returneditor.ai/changelog/). Windows SmartScreen may show a "Windows protected your PC" warning for the signed installer because its certificate is still new; the download page says to continue only if the publisher shown is Michał Jantos.',
       },
       pricing: {
         id: 'plans-pricing',
@@ -231,7 +232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'What it adds': 'Waitlist; audit log, lockdown mode',
           },
         ],
-        note: 'Prices as listed on [returneditor.ai](https://returneditor.ai/) at the time of checking; they may change, and the Counsel tier is announced, not released.',
+        note: 'Prices as listed on [returneditor.ai](https://returneditor.ai/) on 15 December 2026; they may change, and the Counsel tier is announced, not released.',
       },
       features: {
         id: 'key-features',
@@ -245,6 +246,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix.** Proposes inline rewrites that you accept or reject; nothing changes until you choose.',
           '**Returns.** Saved, reusable checks that you run on any document. According to the developer, the built-in Returns are Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items and Translate; you can edit their prompts or create your own, such as a key-date extraction. The documentation describes chaining several model passes.',
           '**Editor.** Variables and formulas inside documents, Mermaid charts, and export to PDF and HTML with charts and images carried over since version 1.3.6.',
+          '**Playbook Check.** Checks a contract against your own playbook, a plain Markdown file of preferred, acceptable and unacceptable positions, and backs each verdict with a quote from the text; clauses the contract leaves out are listed separately. According to the developer, the check runs locally with the bundled Qwen3.5 35B-A3B model, which passed the developer\'s own tests and needs 32 GB of memory, or in the cloud on Pro. PromptQuorum did not test it.',
+          '**Missing clauses.** According to the changelog, since version 1.5.0 Risk Assessment lists clauses the document lacks altogether under "Not found in the document" instead of attaching them to an unrelated passage.',
+          '**Document Templates.** Since version 1.6.0, one library for reusable documents and playbooks: new documents start from a template, and placeholders can be filled from a CSV table to produce one document per row.',
         ],
       },
       localVsCloud: {
@@ -252,10 +256,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local vs. Cloud AI',
         content: [
           '**In the Free plan the AI is a bundled llama.cpp engine that runs models on your own machine and works offline once a model is downloaded.** The home page lists Qwen3.5 9B, Granite 4.1 8B, GPT-OSS 20B and Bielik 11B v3, a Polish-specialist model.',
-          'Cloud AI is a Pro option: requests go through the maker\'s proxy, hosted by Hetzner in Germany, to Anthropic, which according to the privacy policy keeps them for up to 7 days and does not train on them.',
+          'Cloud AI is a Pro option: requests go through the maker\'s proxy, hosted by Hetzner in Germany, to Anthropic. According to the privacy policy, the proxy does not store content and keeps server logs for up to 7 days, while Anthropic deletes requests within 30 days by default and does not train on them.',
         ],
         items: [
           '**Hardware.** The default model is a 5.3 GB download; the site recommends 16 GB of memory.',
+          '**Playbook Check.** According to the developer, running it locally needs the bundled Qwen3.5 35B-A3B model and a computer with 32 GB of memory; the Playbook Check window shows when the selected model has not passed or has not been tested.',
           '**Idle behavior.** The local model unloads after 30 minutes without a question by default; the changelog says this can be changed in settings.',
           '**Images.** The local model cannot read images yet, while cloud AI can read images in chat and in documents.',
           '**Telemetry.** The privacy policy says the desktop app has no client-side telemetry; the free app contacts the maker\'s server only for update checks (which can be disabled), crash reports you consent to, and support requests you send.',
@@ -314,6 +319,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Benefit: 'Cloud option',
             'What it means in real use': 'A stronger model and image reading on Pro.',
             'Limitation / caveat': 'Content leaves your machine for Anthropic.',
+          },
+          {
+            Benefit: 'Playbook Check',
+            'What it means in real use': 'Checks contracts against your own positions.',
+            'Limitation / caveat': 'Local run needs 32 GB of memory; not tested here.',
           },
         ],
       },
@@ -397,22 +407,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How often is it updated?',
-            a: 'The changelog shows frequent releases: Windows support arrived in 1.3.4, and the latest release, 1.4.1, is dated 9 October 2026.',
+            a: 'The changelog shows frequent releases: Windows support arrived in 1.3.4, and the latest release, 1.6.1, is dated 3 November 2026, which was the newest entry when checked on 15 December 2026.',
+          },
+          {
+            q: 'Does Playbook Check run on local AI?',
+            a: 'According to the developer, yes, with the bundled Qwen3.5 35B-A3B model, which passed the developer\'s own tests and needs a computer with 32 GB of memory. On a smaller computer, the check runs in the cloud with Pro. PromptQuorum has not tested it.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'Return Editor combines three things that are usually separate: clause-level contract review, cited document Q&A and a free on-device model, in one Mac and Windows app. Against that, it is closed source, young (Windows support dates from version 1.3.4), cloud AI sends content to Anthropic, and nothing here has been tested hands-on, including the quality of its risk flags. It suits people who want a private first pass over their own contracts; readers who need auditable code can compare [AnythingLLM](/power-local-llm/anythingllm-review) or [PrivateGPT](/power-local-llm/privategpt-review).',
+        content: 'Return Editor combines three things that are usually separate: clause-level contract review, cited document Q&A and a free on-device model, in one Mac and Windows app. Since version 1.5.0 it also checks contracts against your own playbook (Playbook Check), and the latest release, 1.6.1, is dated 3 November 2026. Against that, it is closed source, young (Windows support dates from version 1.3.4), cloud AI sends content to Anthropic, and nothing here has been tested hands-on, including the quality of its risk flags. It suits people who want a private first pass over their own contracts; readers who need auditable code can compare [AnythingLLM](/power-local-llm/anythingllm-review) or [PrivateGPT](/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Return Editor](https://returneditor.ai/) — features, plans and local and cloud modes, checked 10 October 2026.',
+          '[Return Editor](https://returneditor.ai/) — features, plans and local and cloud modes, checked 15 December 2026.',
           '[Download page](https://returneditor.ai/download/) — platforms, installers, version and signing notes.',
-          '[Changelog](https://returneditor.ai/changelog/) — version 1.4.1, release dates and recent features.',
+          '[Changelog](https://returneditor.ai/changelog/) — version 1.6.1, release dates and recent features.',
           '[Privacy policy](https://returneditor.ai/privacy/) and [security page](https://returneditor.ai/security/) — data flows, retention and hosting.',
           '[Documentation](https://returneditor.ai/docs/) — editor and AI feature overview.',
           'Listing submission from the developer, received by email, who disclosed building the app.',
@@ -437,7 +451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/return-editor-review',
       inLanguage: 'en',
       datePublished: '2026-10-10',
-      dateModified: '2026-10-16',
+      dateModified: '2026-12-15',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -505,15 +519,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-de.webp',
     title: 'Return-Editor-Rezension: Lokale KI zur Vertragsprüfung für Mac und Windows',
     seoTitle: 'Return-Editor-Rezension: Lokale KI-Vertragsprüfung',
-    intro: 'Return Editor ist ein Desktop-Dokumenteditor für Mac und Windows, der Verträge mit KI prüft: Er markiert riskante Klauseln, beantwortet Fragen mit Verweis auf die zugrunde liegende Klausel und schlägt Umformulierungen vor, die Sie annehmen oder ablehnen. Der Free-Tarif nutzt ein mitgeliefertes lokales Modell ohne Konto, ein kostenpflichtiger Pro-Tarif ergänzt optionale Cloud-KI. Die App ist Closed Source. Der Entwickler hat sie für das Verzeichnis eingereicht und offengelegt, dass er sie selbst entwickelt; PromptQuorum hat die Angaben am 10. Oktober 2026 mit [returneditor.ai](https://returneditor.ai/) und dem Changelog abgeglichen und die App nicht praktisch getestet.',
-    metaDescription: 'Return-Editor-Rezension: Desktop-Vertragsprüfung für Mac und Windows mit Risikomarkierungen, zitierten Antworten und kostenloser lokaler KI. Datenschutz, Preise, Grenzen.',
+    intro: 'Return Editor ist ein Desktop-Dokumenteditor für Mac und Windows, der Verträge mit KI prüft: Er markiert riskante Klauseln, beantwortet Fragen mit Verweis auf die zugrunde liegende Klausel und schlägt Umformulierungen vor, die Sie annehmen oder ablehnen. Der Free-Tarif nutzt ein mitgeliefertes lokales Modell ohne Konto, ein kostenpflichtiger Pro-Tarif ergänzt optionale Cloud-KI. Die App ist Closed Source. Der Entwickler hat sie für das Verzeichnis eingereicht und offengelegt, dass er sie selbst entwickelt; PromptQuorum hat die Angaben am 15. Dezember 2026 mit [returneditor.ai](https://returneditor.ai/) und dem Changelog abgeglichen und die App nicht praktisch getestet. Das neueste Release, Version 1.6.1, ist auf den 3. November 2026 datiert.',
+    metaDescription: 'Return-Editor-Rezension: Vertragsprüfung für Mac und Windows mit Risikomarkierungen, zitierten Antworten und kostenloser lokaler KI. Preise, Grenzen.',
     twitterDescription: 'Return-Editor-Rezension: eine Closed-Source-Desktop-App, die riskante Vertragsklauseln markiert und mit Zitaten antwortet; der Free-Tarif nutzt lokale KI auf Ihrem Rechner.',
     audience: 'Menschen, die Verträge und andere lange Dokumente auf Mac oder Windows prüfen und wissen wollen, was auf dem eigenen Rechner bleibt und was die Quellen nicht bestätigen.',
     readTime: '7 Min. Lesezeit',
@@ -534,13 +548,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor (Version 1.4.1, Stand 10. Oktober 2026) ist eine Closed-Source-Desktop-App für Mac und Windows, die Verträge mit KI prüft; der kostenlose Tarif nutzt dafür ein lokales Modell, das laut Entwickler Dokumente auf Ihrem Rechner hält.** Die App markiert riskante Klauseln, beantwortet Fragen mit Klauselverweisen und entwirft Korrekturen, die Sie einzeln freigeben. Cloud-KI ist ein kostenpflichtiges, optionales Extra, und die meisten Angaben stammen von den eigenen Seiten des Produkts.',
+    leadAnswerBlock: '**Return Editor (Version 1.6.1, veröffentlicht am 3. November 2026, Stand 15. Dezember 2026) ist eine Closed-Source-Desktop-App für Mac und Windows, die Verträge mit KI prüft; der kostenlose Tarif nutzt dafür ein lokales Modell, das laut Entwickler Dokumente auf Ihrem Rechner hält.** Die App markiert riskante Klauseln, beantwortet Fragen mit Klauselverweisen, prüft Verträge gegen Ihr eigenes Playbook und entwirft Korrekturen, die Sie einzeln freigeben. Cloud-KI ist ein kostenpflichtiges, optionales Extra, und die meisten Angaben stammen von den eigenen Seiten des Produkts.',
     quickAnswerTop: {
       de: {
         question: 'Verlassen meine Dokumente meinen Rechner, wenn ich Return Editor nutze?',
@@ -550,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Importiert PDF-, Word-, OpenDocument-, RTF- und HTML-Dateien und wandelt sie zur Bearbeitung in Markdown um.',
           'Closed Source, mit öffentlichem Changelog, aber ohne öffentliches Repository.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -632,14 +647,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Entwickler: laut Datenschutzerklärung ein in Krakau (Polen) eingetragenes Einzelunternehmen; die Person, die den Eintrag eingereicht hat, ist der Entwickler.',
-          'Ablauf: Analyze markiert Klauseln, Ask antwortet mit Zitaten, Fix schlägt Umformulierungen vor, und Returns führt gespeicherte Prüfungen aus; integriert sind Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items und Translate.',
+          'Ablauf: Analyze markiert Klauseln, Ask antwortet mit Zitaten, Fix schlägt Umformulierungen vor, Playbook Check prüft einen Vertrag gegen Ihr eigenes Playbook, und Returns führt gespeicherte Prüfungen aus; integriert sind Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items und Translate.',
           'Lokale Engine: ein mitgelieferter llama.cpp-Server für herunterladbare Modelle; das Standardmodell ist ein Download von 5,3 GB, empfohlen werden 16 GB Arbeitsspeicher.',
           'Tarife: Free (lokal, ohne Konto) und Pro (ergänzt Cloud-KI); eine auf Kanzleien ausgerichtete Stufe Counsel ist angekündigt, aber nur per Warteliste verfügbar.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf Seiten von returneditor.ai, geprüft am 10. Oktober 2026, sowie eine Einreichung des Entwicklers. PromptQuorum hat weder die App noch die Genauigkeit ihrer Risikomarkierungen getestet; KI-Ausgaben sind keine Rechtsberatung.',
+            text: 'Diese Rezension stützt sich auf Seiten von returneditor.ai, geprüft am 15. Dezember 2026, sowie eine Einreichung des Entwicklers. PromptQuorum hat weder die App noch die Genauigkeit ihrer Risikomarkierungen getestet; KI-Ausgaben sind keine Rechtsberatung.',
           },
         ],
       },
@@ -668,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Angebot: 'Windows',
-            Bezugsquelle: '[Download-Seite](https://returneditor.ai/download/): signiertes Installationsprogramm, ohne Adminrechte',
+            Bezugsquelle: '[Download-Seite](https://returneditor.ai/download/): Microsoft Store oder signierte .exe, ohne Adminrechte',
           },
           {
             Angebot: 'Linux',
@@ -695,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: 'Nicht veröffentlicht',
           },
         ],
-        note: 'Version, geprüft am 10. Oktober 2026: 1.4.1, laut [Changelog](https://returneditor.ai/changelog/). Windows SmartScreen kann beim neu signierten Installationsprogramm die Warnung „Der Computer wurde durch Windows geschützt“ anzeigen; die Download-Seite empfiehlt, „Weitere Informationen“ und dann „Trotzdem ausführen“ zu wählen.',
+        note: 'Neueste Version, geprüft am 15. Dezember 2026: 1.6.1, datiert auf den 3. November 2026, laut [Download-Seite](https://returneditor.ai/download/) und [Changelog](https://returneditor.ai/changelog/). Windows SmartScreen kann beim signierten Installationsprogramm die Warnung „Der Computer wurde durch Windows geschützt“ anzeigen, weil das Zertifikat noch neu ist; die Download-Seite empfiehlt, nur fortzufahren, wenn als Herausgeber Michał Jantos angezeigt wird.',
       },
       pricing: {
         id: 'plans-pricing',
@@ -725,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Was er ergänzt': 'Warteliste; Audit-Log, Lockdown-Modus',
           },
         ],
-        note: 'Preise laut [returneditor.ai](https://returneditor.ai/) am 10. Oktober 2026; sie können sich ändern. Die Stufe Counsel ist angekündigt, nicht veröffentlicht.',
+        note: 'Preise laut [returneditor.ai](https://returneditor.ai/) am 15. Dezember 2026; sie können sich ändern. Die Stufe Counsel ist angekündigt, nicht veröffentlicht.',
       },
       features: {
         id: 'key-features',
@@ -739,6 +754,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix.** Schlägt Umformulierungen im Text vor, die Sie annehmen oder ablehnen; nichts ändert sich ohne Ihre Entscheidung.',
           '**Returns.** Gespeicherte, wiederverwendbare Prüfungen, die Sie auf jedes Dokument anwenden. Laut Entwickler sind Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items und Translate integriert; Sie können deren Prompts bearbeiten oder eigene Returns anlegen, etwa eine Extraktion von Schlüsseldaten. Die Dokumentation beschreibt das Verketten mehrerer Modelldurchläufe.',
           '**Editor.** Variablen und Formeln in Dokumenten, Mermaid-Diagramme sowie Export als PDF und HTML mit übernommenen Diagrammen und Bildern seit Version 1.3.6.',
+          '**Playbook Check.** Prüft einen Vertrag gegen Ihr eigenes Playbook, eine schlichte Markdown-Datei mit bevorzugten, akzeptablen und inakzeptablen Positionen, und belegt jedes Urteil mit einem Zitat aus dem Text; Klauseln, die dem Vertrag fehlen, werden gesondert aufgelistet. Laut Entwickler läuft die Prüfung lokal mit dem mitgelieferten Modell Qwen3.5 35B-A3B, das die eigenen Tests des Entwicklers bestanden hat und 32 GB Arbeitsspeicher braucht, oder mit Pro in der Cloud. PromptQuorum hat sie nicht getestet.',
+          '**Fehlende Klauseln.** Laut Changelog listet Risk Assessment seit Version 1.5.0 Klauseln, die dem Dokument ganz fehlen, unter „Not found in the document“ auf, statt sie an eine unpassende Stelle zu heften.',
+          '**Document Templates.** Seit Version 1.6.0 gibt es eine Bibliothek für wiederverwendbare Dokumente und Playbooks: Neue Dokumente starten aus einer Vorlage, und Platzhalter lassen sich aus einer CSV-Tabelle füllen, sodass pro Zeile ein Dokument entsteht.',
         ],
       },
       localVsCloud: {
@@ -746,10 +764,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lokale vs. Cloud-KI',
         content: [
           '**Im Free-Tarif ist die KI eine mitgelieferte llama.cpp-Engine, die Modelle auf Ihrem eigenen Rechner ausführt und nach dem Modell-Download offline funktioniert.** Die Startseite nennt Qwen3.5 9B, Granite 4.1 8B, GPT-OSS 20B und Bielik 11B v3, ein auf Polnisch spezialisiertes Modell.',
-          'Cloud-KI ist eine Pro-Option: Anfragen laufen über den Proxy des Herstellers, gehostet bei Hetzner in Deutschland, zu Anthropic, das sie laut Datenschutzerklärung bis zu 7 Tage speichert und nicht zum Training verwendet.',
+          'Cloud-KI ist eine Pro-Option: Anfragen laufen über den Proxy des Herstellers, gehostet bei Hetzner in Deutschland, zu Anthropic. Laut Datenschutzerklärung speichert der Proxy keine Inhalte und bewahrt Server-Logs bis zu 7 Tage auf, während Anthropic Anfragen standardmäßig innerhalb von 30 Tagen löscht und nicht zum Training verwendet.',
         ],
         items: [
           '**Hardware.** Das Standardmodell ist ein Download von 5,3 GB; die Website empfiehlt 16 GB Arbeitsspeicher.',
+          '**Playbook Check.** Laut Entwickler braucht die lokale Ausführung das mitgelieferte Modell Qwen3.5 35B-A3B und einen Rechner mit 32 GB Arbeitsspeicher; das Fenster von Playbook Check zeigt an, wenn das gewählte Modell die Tests nicht bestanden hat oder nicht getestet wurde.',
           '**Leerlauf.** Das lokale Modell wird standardmäßig nach 30 Minuten ohne Frage entladen; laut Changelog lässt sich das in den Einstellungen ändern.',
           '**Bilder.** Das lokale Modell kann noch keine Bilder lesen, die Cloud-KI dagegen im Chat und in Dokumenten.',
           '**Telemetrie.** Laut Datenschutzerklärung hat die Desktop-App keine clientseitige Telemetrie; die kostenlose App kontaktiert den Server des Herstellers nur für Update-Prüfungen (abschaltbar), Absturzberichte, denen Sie zustimmen, und Support-Anfragen, die Sie senden.',
@@ -808,6 +827,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Vorteil: 'Cloud-Option',
             'Bedeutung in der Praxis': 'Stärkeres Modell und Bilderkennung mit Pro.',
             'Einschränkung / Hinweis': 'Inhalte verlassen Ihren Rechner Richtung Anthropic.',
+          },
+          {
+            Vorteil: 'Playbook Check',
+            'Bedeutung in der Praxis': 'Prüft Verträge gegen Ihre eigenen Positionen.',
+            'Einschränkung / Hinweis': 'Lokal 32 GB Arbeitsspeicher nötig; hier nicht getestet.',
           },
         ],
       },
@@ -891,22 +915,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie oft wird sie aktualisiert?',
-            a: 'Der Changelog zeigt häufige Releases: Windows-Unterstützung kam mit 1.3.4, und das neueste Release 1.4.1 trägt das Datum 9. Oktober 2026.',
+            a: 'Der Changelog zeigt häufige Releases: Windows-Unterstützung kam mit 1.3.4, und das neueste Release 1.6.1 trägt das Datum 3. November 2026; es war der aktuellste Eintrag bei der Prüfung am 15. Dezember 2026.',
+          },
+          {
+            q: 'Läuft Playbook Check mit lokaler KI?',
+            a: 'Laut Entwickler ja, mit dem mitgelieferten Modell Qwen3.5 35B-A3B, das die eigenen Tests des Entwicklers bestanden hat und einen Rechner mit 32 GB Arbeitsspeicher braucht. Auf einem kleineren Rechner läuft die Prüfung mit Pro in der Cloud. PromptQuorum hat sie nicht getestet.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
-        content: 'Return Editor verbindet drei Dinge, die sonst meist getrennt sind: Vertragsprüfung auf Klauselebene, Dokumenten-Q&A mit Zitaten und ein kostenloses Modell auf dem Gerät, in einer App für Mac und Windows. Dagegen stehen Closed Source, ein junges Produkt (Windows-Unterstützung seit Version 1.3.4), Cloud-KI, die Inhalte an Anthropic sendet, und die Tatsache, dass hier nichts praktisch getestet wurde, auch nicht die Qualität der Risikomarkierungen. Sie eignet sich für Menschen, die eine private erste Durchsicht eigener Verträge wollen; wer überprüfbaren Code braucht, kann [AnythingLLM](/de/power-local-llm/anythingllm-review) oder [PrivateGPT](/de/power-local-llm/privategpt-review) vergleichen.',
+        content: 'Return Editor verbindet drei Dinge, die sonst meist getrennt sind: Vertragsprüfung auf Klauselebene, Dokumenten-Q&A mit Zitaten und ein kostenloses Modell auf dem Gerät, in einer App für Mac und Windows. Seit Version 1.5.0 prüft die App Verträge auch gegen Ihr eigenes Playbook (Playbook Check); das neueste Release 1.6.1 ist auf den 3. November 2026 datiert. Dagegen stehen Closed Source, ein junges Produkt (Windows-Unterstützung seit Version 1.3.4), Cloud-KI, die Inhalte an Anthropic sendet, und die Tatsache, dass hier nichts praktisch getestet wurde, auch nicht die Qualität der Risikomarkierungen. Sie eignet sich für Menschen, die eine private erste Durchsicht eigener Verträge wollen; wer überprüfbaren Code braucht, kann [AnythingLLM](/de/power-local-llm/anythingllm-review) oder [PrivateGPT](/de/power-local-llm/privategpt-review) vergleichen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Return Editor](https://returneditor.ai/) — Funktionen, Tarife sowie lokaler und Cloud-Modus, geprüft am 10. Oktober 2026.',
+          '[Return Editor](https://returneditor.ai/) — Funktionen, Tarife sowie lokaler und Cloud-Modus, geprüft am 15. Dezember 2026.',
           '[Download-Seite](https://returneditor.ai/download/) — Plattformen, Installationsprogramme, Version und Hinweise zur Signierung.',
-          '[Changelog](https://returneditor.ai/changelog/) — Version 1.4.1, Release-Daten und aktuelle Funktionen.',
+          '[Changelog](https://returneditor.ai/changelog/) — Version 1.6.1, Release-Daten und aktuelle Funktionen.',
           '[Datenschutzerklärung](https://returneditor.ai/privacy/) und [Sicherheitsseite](https://returneditor.ai/security/) — Datenflüsse, Aufbewahrung und Hosting.',
           '[Dokumentation](https://returneditor.ai/docs/) — Überblick über Editor- und KI-Funktionen.',
           'Einreichung des Entwicklers per E-Mail, der offengelegt hat, die App selbst zu entwickeln.',
@@ -927,15 +955,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-es.webp',
     title: 'Análisis de Return Editor: revisión de contratos con IA local para Mac y Windows',
-    seoTitle: 'Análisis de Return Editor: revisión de contratos con IA local',
-    intro: 'Return Editor es un editor de documentos de escritorio para Mac y Windows que revisa contratos con IA: señala cláusulas de riesgo, responde preguntas citando la cláusula de la que proceden y propone reescrituras que usted acepta o rechaza. Su plan Free ejecuta un modelo local incluido, sin cuenta, y el plan de pago Pro añade IA en la nube opcional. La aplicación es de código cerrado. Su desarrollador la envió al directorio y declaró que la desarrolla; PromptQuorum comprobó los datos en [returneditor.ai](https://returneditor.ai/) y su registro de cambios el 10 de octubre de 2026 y no ha probado la aplicación en la práctica.',
-    metaDescription: 'Análisis de Return Editor: revisión de contratos en Mac y Windows con alertas de riesgo, respuestas citadas e IA local gratuita. Privacidad, precios y límites.',
+    seoTitle: 'Análisis de Return Editor: contratos con IA local gratis',
+    intro: 'Return Editor es un editor de documentos de escritorio para Mac y Windows que revisa contratos con IA: señala cláusulas de riesgo, responde preguntas citando la cláusula de la que proceden y propone reescrituras que usted acepta o rechaza. Su plan Free ejecuta un modelo local incluido, sin cuenta, y el plan de pago Pro añade IA en la nube opcional. La aplicación es de código cerrado. Su desarrollador la envió al directorio y declaró que la desarrolla; PromptQuorum comprobó los datos en [returneditor.ai](https://returneditor.ai/) y su registro de cambios el 15 de diciembre de 2026 y no ha probado la aplicación en la práctica. La última versión, la 1.6.1, es del 3 de noviembre de 2026.',
+    metaDescription: 'Análisis de Return Editor: revisión de contratos en Mac y Windows con alertas de riesgo, respuestas citadas e IA local gratuita. Privacidad y precios.',
     twitterDescription: 'Análisis de Return Editor: una app de escritorio de código cerrado que señala cláusulas de riesgo y responde con citas, con un plan gratuito que ejecuta IA local en su equipo.',
     audience: 'Personas que revisan contratos y otros documentos largos en Mac o Windows y quieren saber qué se queda en su equipo y qué no confirman las fuentes.',
     readTime: '7 min de lectura',
@@ -956,13 +984,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor (versión 1.4.1 a 10 de octubre de 2026) es una aplicación de escritorio de código cerrado para Mac y Windows que revisa contratos con IA, y su plan gratuito lo hace con un modelo local que, según el desarrollador, mantiene los documentos en su equipo.** Marca cláusulas de riesgo, responde preguntas con citas de cláusulas y redacta correcciones que usted aprueba una a una. La IA en la nube es un extra de pago y opcional, y la mayoría de las afirmaciones proceden de las propias páginas del producto.',
+    leadAnswerBlock: '**Return Editor (versión 1.6.1, publicada el 3 de noviembre de 2026; comprobada el 15 de diciembre de 2026) es una aplicación de escritorio de código cerrado para Mac y Windows que revisa contratos con IA, y su plan gratuito lo hace con un modelo local que, según el desarrollador, mantiene los documentos en su equipo.** Marca cláusulas de riesgo, responde preguntas con citas de cláusulas, comprueba contratos con su propio playbook y redacta correcciones que usted aprueba una a una. La IA en la nube es un extra de pago y opcional, y la mayoría de las afirmaciones proceden de las propias páginas del producto.',
     quickAnswerTop: {
       es: {
         question: '¿Salen mis documentos de mi equipo cuando uso Return Editor?',
@@ -972,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Importa archivos PDF, Word, OpenDocument, RTF y HTML y los convierte a Markdown para editarlos.',
           'Código cerrado, con registro de cambios público pero sin repositorio público.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1054,14 +1083,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Desarrollador: según su política de privacidad, un empresario individual registrado en Cracovia (Polonia); quien envió la ficha es el desarrollador.',
-          'Flujo: Analyze marca cláusulas, Ask responde con citas, Fix propone reescrituras y Returns ejecuta comprobaciones guardadas; las integradas son Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items y Translate.',
+          'Flujo: Analyze marca cláusulas, Ask responde con citas, Fix propone reescrituras, Playbook Check comprueba un contrato con su propio playbook y Returns ejecuta comprobaciones guardadas; las integradas son Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items y Translate.',
           'Motor local: un servidor llama.cpp incluido que ejecuta modelos descargables; el modelo por defecto es una descarga de 5,3 GB y se recomiendan 16 GB de memoria.',
           'Planes: Free (local, sin cuenta) y Pro (añade IA en la nube); un nivel Counsel pensado para despachos está anunciado, pero solo con lista de espera.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Este análisis se basa en páginas de returneditor.ai consultadas el 10 de octubre de 2026 y en un envío del desarrollador. PromptQuorum no ha probado la aplicación ni la precisión de sus alertas de riesgo, y la salida de una IA no es asesoramiento jurídico.',
+            text: 'Este análisis se basa en páginas de returneditor.ai consultadas el 15 de diciembre de 2026 y en un envío del desarrollador. PromptQuorum no ha probado la aplicación ni la precisión de sus alertas de riesgo, y la salida de una IA no es asesoramiento jurídico.',
           },
         ],
       },
@@ -1090,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Elemento: 'Windows',
-            'Dónde obtenerla': '[Página de descarga](https://returneditor.ai/download/): instalador firmado, sin admin',
+            'Dónde obtenerla': '[Página de descarga](https://returneditor.ai/download/): Microsoft Store o .exe firmado, sin admin',
           },
           {
             Elemento: 'Linux',
@@ -1117,7 +1146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerla': 'No publicado',
           },
         ],
-        note: 'Versión verificada el 10 de octubre de 2026: 1.4.1, según el [changelog](https://returneditor.ai/changelog/). Windows SmartScreen puede mostrar el aviso «Windows protegió su PC» para el instalador recién firmado; la página de descarga indica elegir «Más información» y después «Ejecutar de todas formas».',
+        note: 'Última versión comprobada el 15 de diciembre de 2026: 1.6.1, con fecha del 3 de noviembre de 2026, según la [página de descarga](https://returneditor.ai/download/) y el [changelog](https://returneditor.ai/changelog/). Windows SmartScreen puede mostrar el aviso «Windows protegió su PC» para el instalador firmado, porque su certificado aún es nuevo; la página de descarga indica continuar solo si el editor que aparece es Michał Jantos.',
       },
       pricing: {
         id: 'plans-pricing',
@@ -1147,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Qué añade': 'Lista de espera; registro de auditoría, modo bloqueo',
           },
         ],
-        note: 'Precios según [returneditor.ai](https://returneditor.ai/) el 10 de octubre de 2026; pueden cambiar. El nivel Counsel está anunciado, no lanzado.',
+        note: 'Precios según [returneditor.ai](https://returneditor.ai/) el 15 de diciembre de 2026; pueden cambiar. El nivel Counsel está anunciado, no lanzado.',
       },
       features: {
         id: 'key-features',
@@ -1161,6 +1190,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix.** Propone reescrituras en el texto que usted acepta o rechaza; nada cambia hasta que usted lo decide.',
           '**Returns.** Comprobaciones guardadas y reutilizables que se aplican a cualquier documento. Según el desarrollador, las integradas son Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items y Translate; se pueden editar sus prompts o crear Returns propios, por ejemplo una extracción de fechas clave. La documentación describe el encadenado de varias pasadas del modelo.',
           '**Editor.** Variables y fórmulas dentro de los documentos, gráficos Mermaid y exportación a PDF y HTML con gráficos e imágenes conservados desde la versión 1.3.6.',
+          '**Playbook Check.** Comprueba un contrato con su propio playbook, un archivo Markdown sencillo con posiciones preferidas, aceptables e inaceptables, y respalda cada veredicto con una cita del texto; las cláusulas que le faltan al contrato se listan aparte. Según el desarrollador, la comprobación se ejecuta en local con el modelo incluido Qwen3.5 35B-A3B, que superó las pruebas del propio desarrollador y requiere 32 GB de memoria, o en la nube con Pro. PromptQuorum no la ha probado.',
+          '**Cláusulas ausentes.** Según el changelog, desde la versión 1.5.0 Risk Assessment lista las cláusulas que faltan por completo en el documento bajo «Not found in the document», en lugar de asignarlas a un pasaje que no guarda relación.',
+          '**Document Templates.** Desde la versión 1.6.0, una biblioteca única para documentos reutilizables y playbooks: los documentos nuevos parten de una plantilla y los marcadores de posición se pueden rellenar desde una tabla CSV para generar un documento por fila.',
         ],
       },
       localVsCloud: {
@@ -1168,10 +1200,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'IA local o en la nube',
         content: [
           '**En el plan Free la IA es un motor llama.cpp incluido que ejecuta modelos en su propio equipo y funciona sin conexión una vez descargado un modelo.** La página de inicio menciona Qwen3.5 9B, Granite 4.1 8B, GPT-OSS 20B y Bielik 11B v3, un modelo especializado en polaco.',
-          'La IA en la nube es una opción de Pro: las solicitudes pasan por el proxy del desarrollador, alojado por Hetzner en Alemania, hasta Anthropic, que según la política de privacidad las conserva hasta 7 días y no las usa para entrenar.',
+          'La IA en la nube es una opción de Pro: las solicitudes pasan por el proxy del desarrollador, alojado por Hetzner en Alemania, hasta Anthropic. Según la política de privacidad, el proxy no almacena contenido y conserva registros del servidor hasta 7 días, mientras que Anthropic elimina las solicitudes en un plazo de 30 días por defecto y no las usa para entrenar.',
         ],
         items: [
           '**Hardware.** El modelo por defecto es una descarga de 5,3 GB; el sitio recomienda 16 GB de memoria.',
+          '**Playbook Check.** Según el desarrollador, ejecutarlo en local requiere el modelo incluido Qwen3.5 35B-A3B y un equipo con 32 GB de memoria; la ventana de Playbook Check indica cuándo el modelo seleccionado no ha superado las pruebas o no se ha probado.',
           '**Inactividad.** El modelo local se descarga de memoria tras 30 minutos sin preguntas por defecto; el changelog indica que se puede cambiar en los ajustes.',
           '**Imágenes.** El modelo local aún no puede leer imágenes, mientras que la IA en la nube sí las lee en el chat y en los documentos.',
           '**Telemetría.** La política de privacidad afirma que la aplicación de escritorio no tiene telemetría en el cliente; la aplicación gratuita solo contacta con el servidor del desarrollador para comprobar actualizaciones (se pueden desactivar), informes de fallos que usted acepta y solicitudes de soporte que usted envía.',
@@ -1230,6 +1263,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Ventaja: 'Opción en la nube',
             'En el uso real': 'Un modelo más potente y lectura de imágenes con Pro.',
             'Limitación / salvedad': 'El contenido sale de su equipo hacia Anthropic.',
+          },
+          {
+            Ventaja: 'Playbook Check',
+            'En el uso real': 'Comprueba contratos con sus propias posiciones.',
+            'Limitación / salvedad': 'En local requiere 32 GB; no probado aquí.',
           },
         ],
       },
@@ -1313,22 +1351,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Con qué frecuencia se actualiza?',
-            a: 'El changelog muestra versiones frecuentes: el soporte para Windows llegó con la 1.3.4 y la última versión, la 1.4.1, es del 9 de octubre de 2026.',
+            a: 'El changelog muestra versiones frecuentes: el soporte para Windows llegó con la 1.3.4 y la última versión, la 1.6.1, es del 3 de noviembre de 2026, la entrada más reciente al comprobarlo el 15 de diciembre de 2026.',
+          },
+          {
+            q: '¿Playbook Check funciona con IA local?',
+            a: 'Según el desarrollador, sí, con el modelo incluido Qwen3.5 35B-A3B, que superó las pruebas del propio desarrollador y requiere un equipo con 32 GB de memoria. En un equipo más pequeño, la comprobación se ejecuta en la nube con Pro. PromptQuorum no la ha probado.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'Return Editor reúne tres cosas que suelen estar separadas: revisión de contratos por cláusula, preguntas y respuestas citadas sobre documentos y un modelo gratuito en el dispositivo, en una sola aplicación para Mac y Windows. En contra, es de código cerrado, es joven (Windows desde la versión 1.3.4), la IA en la nube envía contenido a Anthropic y aquí no se ha probado nada en la práctica, tampoco la calidad de sus alertas de riesgo. Encaja con quien quiere una primera lectura privada de sus propios contratos; quien necesite código auditable puede comparar [AnythingLLM](/es/power-local-llm/anythingllm-review) o [PrivateGPT](/es/power-local-llm/privategpt-review).',
+        content: 'Return Editor reúne tres cosas que suelen estar separadas: revisión de contratos por cláusula, preguntas y respuestas citadas sobre documentos y un modelo gratuito en el dispositivo, en una sola aplicación para Mac y Windows. Desde la versión 1.5.0 también comprueba contratos con su propio playbook (Playbook Check), y la última versión, la 1.6.1, es del 3 de noviembre de 2026. En contra, es de código cerrado, es joven (Windows desde la versión 1.3.4), la IA en la nube envía contenido a Anthropic y aquí no se ha probado nada en la práctica, tampoco la calidad de sus alertas de riesgo. Encaja con quien quiere una primera lectura privada de sus propios contratos; quien necesite código auditable puede comparar [AnythingLLM](/es/power-local-llm/anythingllm-review) o [PrivateGPT](/es/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Return Editor](https://returneditor.ai/) — funciones, planes y modos local y en la nube, consultados el 10 de octubre de 2026.',
+          '[Return Editor](https://returneditor.ai/) — funciones, planes y modos local y en la nube, consultados el 15 de diciembre de 2026.',
           '[Página de descarga](https://returneditor.ai/download/) — plataformas, instaladores, versión y notas sobre la firma.',
-          '[Changelog](https://returneditor.ai/changelog/) — versión 1.4.1, fechas de publicación y funciones recientes.',
+          '[Changelog](https://returneditor.ai/changelog/) — versión 1.6.1, fechas de publicación y funciones recientes.',
           '[Política de privacidad](https://returneditor.ai/privacy/) y [página de seguridad](https://returneditor.ai/security/) — flujos de datos, retención y alojamiento.',
           '[Documentación](https://returneditor.ai/docs/) — resumen de las funciones del editor y de la IA.',
           'Envío del desarrollador recibido por correo, que declaró desarrollar la aplicación.',
@@ -1349,14 +1391,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-fr.webp',
     title: 'Avis Return Editor : revue de contrats par IA locale pour Mac et Windows',
     seoTitle: 'Avis Return Editor : revue de contrats par IA locale',
-    intro: 'Return Editor est un éditeur de documents de bureau pour Mac et Windows qui révise les contrats avec l\'IA : il signale les clauses risquées, répond aux questions en citant la clause concernée et propose des reformulations que vous acceptez ou refusez. Son offre Free utilise un modèle local intégré, sans compte, et l\'offre payante Pro ajoute une IA cloud optionnelle. L\'application est propriétaire. Son développeur l\'a soumise à l\'annuaire en précisant qu\'il la conçoit ; PromptQuorum a vérifié les informations sur [returneditor.ai](https://returneditor.ai/) et son journal des modifications le 10 octobre 2026 et n\'a pas testé l\'application en pratique.',
+    intro: 'Return Editor est un éditeur de documents de bureau pour Mac et Windows qui révise les contrats avec l\'IA : il signale les clauses risquées, répond aux questions en citant la clause concernée et propose des reformulations que vous acceptez ou refusez. Son offre Free utilise un modèle local intégré, sans compte, et l\'offre payante Pro ajoute une IA cloud optionnelle. L\'application est propriétaire. Son développeur l\'a soumise à l\'annuaire en précisant qu\'il la conçoit ; PromptQuorum a vérifié les informations sur [returneditor.ai](https://returneditor.ai/) et son journal des modifications le 15 décembre 2026 et n\'a pas testé l\'application en pratique. La dernière version, la 1.6.1, date du 3 novembre 2026.',
     metaDescription: 'Avis Return Editor : revue de contrats sur Mac et Windows avec alertes de risque, réponses citées et IA locale gratuite. Confidentialité, prix, limites.',
     twitterDescription: 'Avis Return Editor : une application de bureau propriétaire qui signale les clauses risquées et répond avec des citations, avec une offre gratuite à IA locale sur votre ordinateur.',
     audience: 'Les personnes qui relisent des contrats et de longs documents sur Mac ou Windows et veulent savoir ce qui reste sur leur ordinateur et ce que les sources ne confirment pas.',
@@ -1378,13 +1420,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor (version 1.4.1 au 10 octobre 2026) est une application de bureau propriétaire pour Mac et Windows qui révise les contrats avec l\'IA ; son offre gratuite le fait avec un modèle local qui, selon l\'éditeur, garde les documents sur votre ordinateur.** Elle signale les clauses risquées, répond aux questions avec des citations de clauses et rédige des corrections que vous validez une par une. L\'IA cloud est un supplément payant et optionnel, et la plupart des affirmations ici proviennent des pages du produit.',
+    leadAnswerBlock: '**Return Editor (version 1.6.1, publiée le 3 novembre 2026, vérifiée le 15 décembre 2026) est une application de bureau propriétaire pour Mac et Windows qui révise les contrats avec l\'IA ; son offre gratuite le fait avec un modèle local qui, selon l\'éditeur, garde les documents sur votre ordinateur.** Elle signale les clauses risquées, répond aux questions avec des citations de clauses, vérifie les contrats au regard de votre propre playbook et rédige des corrections que vous validez une par une. L\'IA cloud est un supplément payant et optionnel, et la plupart des affirmations ici proviennent des pages du produit.',
     quickAnswerTop: {
       fr: {
         question: 'Mes documents quittent-ils mon ordinateur quand j\'utilise Return Editor ?',
@@ -1394,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Importe des fichiers PDF, Word, OpenDocument, RTF et HTML et les convertit en Markdown pour l\'édition.',
           'Propriétaire, avec un journal des modifications public mais sans dépôt public.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1476,14 +1519,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Éditeur : une entreprise individuelle immatriculée à Cracovie (Pologne) d\'après sa politique de confidentialité ; la personne qui a soumis la fiche est le développeur.',
-          'Fonctionnement : Analyze signale les clauses, Ask répond avec des citations, Fix propose des reformulations et Returns exécute des vérifications enregistrées ; les vérifications intégrées sont Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items et Translate.',
+          'Fonctionnement : Analyze signale les clauses, Ask répond avec des citations, Fix propose des reformulations, Playbook Check vérifie un contrat au regard de votre propre playbook et Returns exécute des vérifications enregistrées ; les vérifications intégrées sont Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items et Translate.',
           'Moteur local : un serveur llama.cpp intégré qui exécute des modèles téléchargeables ; le modèle par défaut pèse 5,3 Go et 16 Go de mémoire sont recommandés.',
           'Offres : Free (local, sans compte) et Pro (ajoute l\'IA cloud) ; une offre Counsel destinée aux cabinets est annoncée mais disponible uniquement sur liste d\'attente.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis repose sur des pages de returneditor.ai consultées le 10 octobre 2026 et sur une soumission du développeur. PromptQuorum n\'a testé ni l\'application ni la fiabilité de ses alertes de risque, et une sortie d\'IA ne constitue pas un conseil juridique.',
+            text: 'Cet avis repose sur des pages de returneditor.ai consultées le 15 décembre 2026 et sur une soumission du développeur. PromptQuorum n\'a testé ni l\'application ni la fiabilité de ses alertes de risque, et une sortie d\'IA ne constitue pas un conseil juridique.',
           },
         ],
       },
@@ -1512,7 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Élément': 'Windows',
-            'Où l\'obtenir': '[Page de téléchargement](https://returneditor.ai/download/) : installeur signé, sans droits admin',
+            'Où l\'obtenir': '[Page de téléchargement](https://returneditor.ai/download/) : Microsoft Store ou .exe signé, sans droits admin',
           },
           {
             'Élément': 'Linux',
@@ -1539,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où l\'obtenir': 'Non publié',
           },
         ],
-        note: 'Version vérifiée le 10 octobre 2026 : 1.4.1, d\'après le [changelog](https://returneditor.ai/changelog/). Windows SmartScreen peut afficher l\'avertissement « Windows a protégé votre ordinateur » pour l\'installeur récemment signé ; la page de téléchargement indique de choisir « Informations complémentaires », puis « Exécuter quand même ».',
+        note: 'Dernière version vérifiée le 15 décembre 2026 : 1.6.1, datée du 3 novembre 2026, d\'après la [page de téléchargement](https://returneditor.ai/download/) et le [changelog](https://returneditor.ai/changelog/). Windows SmartScreen peut afficher l\'avertissement « Windows a protégé votre ordinateur » pour l\'installeur signé, car son certificat est encore récent ; la page de téléchargement recommande de ne continuer que si l\'éditeur affiché est Michał Jantos.',
       },
       pricing: {
         id: 'plans-pricing',
@@ -1569,7 +1612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ce qu\'elle ajoute': 'Liste d\'attente ; journal d\'audit, mode verrouillé',
           },
         ],
-        note: 'Prix affichés sur [returneditor.ai](https://returneditor.ai/) le 10 octobre 2026, susceptibles de changer ; l\'offre Counsel est annoncée, pas publiée.',
+        note: 'Prix affichés sur [returneditor.ai](https://returneditor.ai/) le 15 décembre 2026, susceptibles de changer ; l\'offre Counsel est annoncée, pas publiée.',
       },
       features: {
         id: 'key-features',
@@ -1583,6 +1626,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix.** Propose des réécritures dans le texte que vous acceptez ou refusez ; rien ne change sans votre décision.',
           '**Returns.** Des vérifications enregistrées et réutilisables, à appliquer à n\'importe quel document. Selon le développeur, les Returns intégrés sont Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items et Translate ; on peut modifier leurs prompts ou créer les siens, par exemple une extraction des dates clés. La documentation décrit l\'enchaînement de plusieurs passes de modèle.',
           '**Éditeur.** Variables et formules dans les documents, diagrammes Mermaid, et export PDF et HTML avec graphiques et images conservés depuis la version 1.3.6.',
+          '**Playbook Check.** Vérifie un contrat au regard de votre propre playbook, un simple fichier Markdown de positions préférées, acceptables et inacceptables, et appuie chaque verdict sur une citation du texte ; les clauses absentes du contrat sont listées à part. Selon le développeur, la vérification s\'exécute en local avec le modèle intégré Qwen3.5 35B-A3B, qui a réussi les tests du développeur lui-même et exige 32 Go de mémoire, ou dans le cloud avec Pro. PromptQuorum ne l\'a pas testée.',
+          '**Clauses absentes.** D\'après le changelog, depuis la version 1.5.0, Risk Assessment liste les clauses totalement absentes du document sous « Not found in the document » au lieu de les rattacher à un passage sans rapport.',
+          '**Document Templates.** Depuis la version 1.6.0, une bibliothèque unique pour les documents réutilisables et les playbooks : les nouveaux documents partent d\'un modèle et les champs à remplir peuvent être alimentés par un tableau CSV pour produire un document par ligne.',
         ],
       },
       localVsCloud: {
@@ -1590,10 +1636,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'IA locale ou IA cloud',
         content: [
           '**Avec l\'offre Free, l\'IA est un moteur llama.cpp intégré qui exécute des modèles sur votre propre machine et fonctionne hors ligne une fois un modèle téléchargé.** La page d\'accueil cite Qwen3.5 9B, Granite 4.1 8B, GPT-OSS 20B et Bielik 11B v3, un modèle spécialisé en polonais.',
-          'L\'IA cloud est une option Pro : les requêtes passent par le proxy de l\'éditeur, hébergé par Hetzner en Allemagne, puis par Anthropic, qui les conserve jusqu\'à 7 jours selon la politique de confidentialité et ne les utilise pas pour l\'entraînement.',
+          'L\'IA cloud est une option Pro : les requêtes passent par le proxy de l\'éditeur, hébergé par Hetzner en Allemagne, puis par Anthropic. Selon la politique de confidentialité, le proxy ne stocke aucun contenu et conserve les journaux du serveur jusqu\'à 7 jours, tandis qu\'Anthropic supprime les requêtes sous 30 jours par défaut et ne les utilise pas pour l\'entraînement.',
         ],
         items: [
           '**Matériel.** Le modèle par défaut est un téléchargement de 5,3 Go ; le site recommande 16 Go de mémoire.',
+          '**Playbook Check.** Selon le développeur, l\'exécution locale exige le modèle intégré Qwen3.5 35B-A3B et un ordinateur doté de 32 Go de mémoire ; la fenêtre de Playbook Check indique quand le modèle sélectionné n\'a pas réussi les tests ou n\'a pas été testé.',
           '**Inactivité.** Le modèle local est déchargé après 30 minutes sans question par défaut ; le changelog indique que cela se règle dans les paramètres.',
           '**Images.** Le modèle local ne sait pas encore lire les images, alors que l\'IA cloud les lit dans le chat et dans les documents.',
           '**Télémétrie.** La politique de confidentialité indique que l\'application de bureau n\'a aucune télémétrie côté client ; l\'application gratuite ne contacte le serveur de l\'éditeur que pour les vérifications de mise à jour (désactivables), les rapports de plantage que vous acceptez et les demandes d\'assistance que vous envoyez.',
@@ -1652,6 +1699,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Avantage: 'Option cloud',
             'En pratique': 'Modèle plus puissant et lecture d\'images avec Pro.',
             'Limite / réserve': 'Le contenu quitte votre machine vers Anthropic.',
+          },
+          {
+            Avantage: 'Playbook Check',
+            'En pratique': 'Vérifie les contrats selon vos propres positions.',
+            'Limite / réserve': 'En local, 32 Go requis ; non testé ici.',
           },
         ],
       },
@@ -1735,22 +1787,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'À quelle fréquence est-il mis à jour ?',
-            a: 'Le changelog montre des versions fréquentes : la prise en charge de Windows est arrivée avec la 1.3.4, et la dernière version, la 1.4.1, date du 9 octobre 2026.',
+            a: 'Le changelog montre des versions fréquentes : la prise en charge de Windows est arrivée avec la 1.3.4, et la dernière version, la 1.6.1, date du 3 novembre 2026, l\'entrée la plus récente lors de la vérification du 15 décembre 2026.',
+          },
+          {
+            q: 'Playbook Check fonctionne-t-il avec l\'IA locale ?',
+            a: 'Selon le développeur, oui, avec le modèle intégré Qwen3.5 35B-A3B, qui a réussi les tests du développeur lui-même et exige un ordinateur doté de 32 Go de mémoire. Sur un ordinateur plus modeste, la vérification s\'exécute dans le cloud avec Pro. PromptQuorum ne l\'a pas testée.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'Return Editor réunit trois choses d\'ordinaire séparées : une revue de contrats par clause, des questions-réponses citées sur les documents et un modèle gratuit sur l\'appareil, dans une seule application Mac et Windows. En face, le code est fermé, le produit est jeune (Windows depuis la version 1.3.4), l\'IA cloud envoie le contenu à Anthropic et rien n\'a été testé ici en pratique, y compris la qualité des alertes de risque. Il convient à ceux qui veulent une première lecture privée de leurs propres contrats ; ceux qui exigent un code auditable peuvent comparer [AnythingLLM](/fr/power-local-llm/anythingllm-review) ou [PrivateGPT](/fr/power-local-llm/privategpt-review).',
+        content: 'Return Editor réunit trois choses d\'ordinaire séparées : une revue de contrats par clause, des questions-réponses citées sur les documents et un modèle gratuit sur l\'appareil, dans une seule application Mac et Windows. Depuis la version 1.5.0, il vérifie aussi les contrats au regard de votre propre playbook (Playbook Check), et la dernière version, la 1.6.1, date du 3 novembre 2026. En face, le code est fermé, le produit est jeune (Windows depuis la version 1.3.4), l\'IA cloud envoie le contenu à Anthropic et rien n\'a été testé ici en pratique, y compris la qualité des alertes de risque. Il convient à ceux qui veulent une première lecture privée de leurs propres contrats ; ceux qui exigent un code auditable peuvent comparer [AnythingLLM](/fr/power-local-llm/anythingllm-review) ou [PrivateGPT](/fr/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Return Editor](https://returneditor.ai/) — fonctions, offres et modes local et cloud, consultés le 10 octobre 2026.',
+          '[Return Editor](https://returneditor.ai/) — fonctions, offres et modes local et cloud, consultés le 15 décembre 2026.',
           '[Page de téléchargement](https://returneditor.ai/download/) — plateformes, installeurs, version et notes sur la signature.',
-          '[Changelog](https://returneditor.ai/changelog/) — version 1.4.1, dates de publication et fonctions récentes.',
+          '[Changelog](https://returneditor.ai/changelog/) — version 1.6.1, dates de publication et fonctions récentes.',
           '[Politique de confidentialité](https://returneditor.ai/privacy/) et [page sécurité](https://returneditor.ai/security/) — flux de données, conservation et hébergement.',
           '[Documentation](https://returneditor.ai/docs/) — présentation des fonctions de l\'éditeur et de l\'IA.',
           'Soumission du développeur reçue par e-mail, qui a précisé concevoir l\'application.',
@@ -1771,14 +1827,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-ja.webp',
     title: 'Return Editorレビュー：MacとWindowsで使えるローカルAI契約書レビュー',
     seoTitle: 'Return Editorレビュー：ローカルAIの契約書レビュー',
-    intro: 'Return Editorは、MacとWindows向けのデスクトップ文書エディタで、AIで契約書をレビューします。リスクのある条項に印を付け、根拠となる条項を示して質問に答え、承認または却下できる書き換え案を提示します。Freeプランは同梱のローカルモデルをアカウント不要で実行し、有料のProプランではクラウドAIを任意で追加できます。アプリはクローズドソースです。開発者自身がディレクトリに掲載を申請し、自ら開発していることを明示しています。PromptQuorumは2026年10月10日に[returneditor.ai](https://returneditor.ai/)と変更履歴で内容を確認しましたが、アプリの実機テストは行っていません。',
+    intro: 'Return Editorは、MacとWindows向けのデスクトップ文書エディタで、AIで契約書をレビューします。リスクのある条項に印を付け、根拠となる条項を示して質問に答え、承認または却下できる書き換え案を提示します。Freeプランは同梱のローカルモデルをアカウント不要で実行し、有料のProプランではクラウドAIを任意で追加できます。アプリはクローズドソースです。開発者自身がディレクトリに掲載を申請し、自ら開発していることを明示しています。PromptQuorumは2026年12月15日に[returneditor.ai](https://returneditor.ai/)と変更履歴で内容を確認しましたが、アプリの実機テストは行っていません。最新リリースはバージョン1.6.1で、2026年11月3日付けです。',
     metaDescription: 'Return Editorレビュー：MacとWindowsの契約書レビューアプリ。リスク表示、出典付き回答、無料のローカルAI。プライバシー、料金、制約を解説。',
     twitterDescription: 'Return Editorレビュー：リスクのある契約条項に印を付け、出典付きで回答するクローズドソースのデスクトップアプリ。Freeプランはお使いのPC上でローカルAIを実行します。',
     audience: 'MacまたはWindowsで契約書や長い文書をレビューし、何が自分のPCに残り、何が情報源で確認できていないのかを知りたい方。',
@@ -1800,13 +1856,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor（2026年10月10日時点でバージョン1.4.1）は、AIで契約書をレビューするMac・Windows向けのクローズドソースのデスクトップアプリで、無料プランでは開発元によれば文書をPC内に留めるローカルモデルで動作します。** リスクのある条項に印を付け、条項を引用して質問に答え、1件ずつ承認できる修正案を作成します。クラウドAIは有料のオプションで、ここでの記述の多くは製品自身のページに基づいています。',
+    leadAnswerBlock: '**Return Editor（バージョン1.6.1、2026年11月3日リリース、2026年12月15日確認）は、AIで契約書をレビューするMac・Windows向けのクローズドソースのデスクトップアプリで、無料プランでは開発元によれば文書をPC内に留めるローカルモデルで動作します。** リスクのある条項に印を付け、条項を引用して質問に答え、ご自身のPlaybookに照らして契約書をチェックし、1件ずつ承認できる修正案を作成します。クラウドAIは有料のオプションで、ここでの記述の多くは製品自身のページに基づいています。',
     quickAnswerTop: {
       ja: {
         question: 'Return Editorを使うと、文書はPCの外に出ますか？',
@@ -1816,7 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'PDF、Word、OpenDocument、RTF、HTMLを取り込み、編集用にMarkdownへ変換します。',
           'クローズドソースで、変更履歴は公開されていますが公開リポジトリはありません。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1898,14 +1955,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '開発元：プライバシーポリシーによれば、ポーランドのクラクフに登録された個人事業です。掲載を申請した人物が開発者です。',
-          'ワークフロー：Analyzeが条項に印を付け、Askが引用付きで回答し、Fixが書き換えを提案し、Returnsが保存済みチェックを実行します。標準搭載はRisk Assessment、Plain-Language Notes、Summarize、Extract Key Points、Action Items、Translateです。',
+          'ワークフロー：Analyzeが条項に印を付け、Askが引用付きで回答し、Fixが書き換えを提案し、Playbook Checkが契約書をご自身のPlaybookに照らして確認し、Returnsが保存済みチェックを実行します。標準搭載はRisk Assessment、Plain-Language Notes、Summarize、Extract Key Points、Action Items、Translateです。',
           'ローカルエンジン：同梱のllama.cppサーバーがダウンロードしたモデルを実行します。既定モデルは5.3GBで、メモリは16GBが推奨されています。',
           'プラン：Free（ローカル、アカウント不要）とPro（クラウドAIを追加）。法律事務所向けのCounselは発表済みですが、順番待ちリストのみです。',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、2026年10月10日に確認したreturneditor.aiのページと、開発者からの掲載申請に基づきます。PromptQuorumはアプリもリスク表示の精度もテストしておらず、AIの出力は法的助言ではありません。',
+            text: 'このレビューは、2026年12月15日に確認したreturneditor.aiのページと、開発者からの掲載申請に基づきます。PromptQuorumはアプリもリスク表示の精度もテストしておらず、AIの出力は法的助言ではありません。',
           },
         ],
       },
@@ -1934,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'Windows',
-            '入手先': '[ダウンロードページ](https://returneditor.ai/download/)：署名済みインストーラー、管理者権限不要',
+            '入手先': '[ダウンロードページ](https://returneditor.ai/download/)：Microsoft Storeまたは署名済み.exe、管理者権限不要',
           },
           {
             '項目': 'Linux',
@@ -1961,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '非公開',
           },
         ],
-        note: '2026年10月10日に確認したバージョンは、[変更履歴](https://returneditor.ai/changelog/)による1.4.1です。新しく署名されたインストーラーでは、Windows SmartScreenが「Windows によって PC が保護されました」と表示する場合があります。ダウンロードページでは「詳細情報」から「実行」を選ぶよう案内されています。',
+        note: '2026年12月15日に確認した最新バージョンは1.6.1（2026年11月3日付け）で、[ダウンロードページ](https://returneditor.ai/download/)と[変更履歴](https://returneditor.ai/changelog/)に基づきます。署名証明書がまだ新しいため、署名済みインストーラーでWindows SmartScreenが「WindowsによってPCが保護されました」という警告を表示することがあります。ダウンロードページは、表示される発行元がMichał Jantosの場合にのみ続行するよう案内しています。',
       },
       pricing: {
         id: 'plans-pricing',
@@ -1991,7 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '追加される内容': '順番待ち。監査ログ、ロックダウンモード',
           },
         ],
-        note: '料金は2026年10月10日時点の[returneditor.ai](https://returneditor.ai/)の表示によるもので、変更される場合があります。Counselは発表済みですが未提供です。',
+        note: '料金は2026年12月15日時点の[returneditor.ai](https://returneditor.ai/)の表示によるもので、変更される場合があります。Counselは発表済みですが未提供です。',
       },
       features: {
         id: 'key-features',
@@ -2005,6 +2062,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix。** 文中に書き換え案を提示し、承認または却下できます。選ぶまで何も変更されません。',
           '**Returns。** 保存して再利用でき、任意の文書に実行できるチェックです。開発者によると、標準搭載はRisk Assessment、Plain-Language Notes、Summarize、Extract Key Points、Action Items、Translateで、プロンプトの編集や、重要日付の抽出など独自のReturnsの作成もできます。ドキュメントには複数回のモデル処理を連結する仕組みが説明されています。',
           '**エディタ。** 文書内の変数と数式、Mermaid図、バージョン1.3.6以降はグラフや画像を保持したPDF・HTMLエクスポートに対応します。',
+          '**Playbook Check。** ご自身のPlaybook（優先・許容・不可の立場をまとめた単純なMarkdownファイル）に照らして契約書を確認し、各判定を本文からの引用で裏付けます。契約書に欠けている条項は別に一覧表示されます。開発者によれば、このチェックは同梱のQwen3.5 35B-A3Bモデルでローカル実行でき（開発者自身のテストに合格したモデルで、32GBのメモリが必要）、Proではクラウドでも実行できます。PromptQuorumはテストしていません。',
+          '**不足条項。** 変更履歴によれば、バージョン1.5.0以降、Risk Assessmentは文書に全く存在しない条項を、無関係な箇所に結び付けず「Not found in the document」の下に一覧表示します。',
+          '**Document Templates。** バージョン1.6.0以降、再利用する文書とPlaybookを1つのライブラリにまとめられます。新しい文書はテンプレートから作成でき、プレースホルダーはCSV表から埋めて、1行につき1文書を生成できます。',
         ],
       },
       localVsCloud: {
@@ -2012,10 +2072,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ローカルAIとクラウドAI',
         content: [
           '**Freeプランでは、同梱のllama.cppエンジンがお使いのPC上でモデルを実行し、モデルをダウンロードした後はオフラインで動作します。** ホームページにはQwen3.5 9B、Granite 4.1 8B、GPT-OSS 20B、ポーランド語に特化したBielik 11B v3が挙げられています。',
-          'クラウドAIはProのオプションです。リクエストはドイツのHetznerでホストされる開発元のプロキシを経由してAnthropicに送られ、プライバシーポリシーによれば最長7日間保持され、学習には使われません。',
+          'クラウドAIはProのオプションです。リクエストはドイツのHetznerでホストされる開発元のプロキシを経由してAnthropicに送られます。プライバシーポリシーによれば、プロキシは内容を保存せずサーバーログを最長7日間保持し、Anthropicは既定でリクエストを30日以内に削除し、学習には使いません。',
         ],
         items: [
           '**ハードウェア。** 既定モデルのダウンロードは5.3GBで、サイトはメモリ16GBを推奨しています。',
+          '**Playbook Check。** 開発者によれば、ローカルで実行するには同梱のQwen3.5 35B-A3Bモデルと32GBのメモリを備えたPCが必要です。選択したモデルがテストに合格していない場合や未テストの場合は、Playbook Checkのウィンドウに表示されます。',
           '**アイドル時の動作。** ローカルモデルは、既定では質問がないまま30分経つとメモリから解放されます。変更履歴によれば、設定で変更できます。',
           '**画像。** ローカルモデルはまだ画像を読めませんが、クラウドAIはチャットと文書内の画像を読めます。',
           '**テレメトリ。** プライバシーポリシーによれば、デスクトップアプリにクライアント側のテレメトリはありません。無料アプリが開発元サーバーに接続するのは、更新確認（無効化可）、同意したクラッシュレポート、ユーザーが送信するサポート依頼の場合のみです。',
@@ -2074,6 +2135,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '利点': 'クラウドの選択肢',
             '実際の使用での意味': 'Proでより強力なモデルと画像の読み取り。',
             '制約・注意点': '内容がPCからAnthropicへ送信される。',
+          },
+          {
+            '利点': 'Playbook Check',
+            '実際の使用での意味': '契約書を自分の立場に照らして確認できる。',
+            '制約・注意点': 'ローカル実行は32GBのメモリが必要。ここでは未テスト。',
           },
         ],
       },
@@ -2157,22 +2223,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '更新の頻度は？',
-            a: '変更履歴では頻繁にリリースされています。Windows対応は1.3.4で加わり、最新の1.4.1は2026年10月9日付けです。',
+            a: '変更履歴では頻繁にリリースされています。Windows対応は1.3.4で加わり、最新の1.6.1は2026年11月3日付けで、2026年12月15日の確認時点で最新の項目でした。',
+          },
+          {
+            q: 'Playbook Checkはローカルのまま使えますか？',
+            a: '開発者によれば、同梱のQwen3.5 35B-A3Bモデルで実行できます。このモデルは開発者自身のテストに合格しており、32GBのメモリを備えたPCが必要です。メモリが少ないPCでは、Proのクラウドでチェックを実行します。PromptQuorumはテストしていません。',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
-        content: 'Return Editorは、条項単位の契約書レビュー、出典付きの文書Q&A、無料のオンデバイスモデルという、通常は別々の3つを、MacとWindows向けの1つのアプリにまとめています。一方で、クローズドソースであり、製品が新しく（Windows対応はバージョン1.3.4から）、クラウドAIでは内容がAnthropicへ送られ、ここではリスク表示の品質を含め実機テストを行っていません。自分の契約書を非公開のまま最初に確認したい人に向きます。監査可能なコードが必要な場合は、[AnythingLLM](/ja/power-local-llm/anythingllm-review)や[PrivateGPT](/ja/power-local-llm/privategpt-review)と比較してください。',
+        content: 'Return Editorは、条項単位の契約書レビュー、出典付きの文書Q&A、無料のオンデバイスモデルという、通常は別々の3つを、MacとWindows向けの1つのアプリにまとめています。バージョン1.5.0以降は、契約書をご自身のPlaybookに照らして確認するPlaybook Checkも備え、最新のリリース1.6.1は2026年11月3日付けです。一方で、クローズドソースであり、製品が新しく（Windows対応はバージョン1.3.4から）、クラウドAIでは内容がAnthropicへ送られ、ここではリスク表示の品質を含め実機テストを行っていません。自分の契約書を非公開のまま最初に確認したい人に向きます。監査可能なコードが必要な場合は、[AnythingLLM](/ja/power-local-llm/anythingllm-review)や[PrivateGPT](/ja/power-local-llm/privategpt-review)と比較してください。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[Return Editor](https://returneditor.ai/) — 機能、プラン、ローカル・クラウドのモード。2026年10月10日確認。',
+          '[Return Editor](https://returneditor.ai/) — 機能、プラン、ローカル・クラウドのモード。2026年12月15日確認。',
           '[ダウンロードページ](https://returneditor.ai/download/) — 対応プラットフォーム、インストーラー、バージョン、署名に関する注記。',
-          '[変更履歴](https://returneditor.ai/changelog/) — バージョン1.4.1、リリース日、最近の機能。',
+          '[変更履歴](https://returneditor.ai/changelog/) — バージョン1.6.1、リリース日、最近の機能。',
           '[プライバシーポリシー](https://returneditor.ai/privacy/)と[セキュリティページ](https://returneditor.ai/security/) — データの流れ、保持期間、ホスティング。',
           '[ドキュメント](https://returneditor.ai/docs/) — エディタとAI機能の概要。',
           '開発者からメールで届いた掲載申請（開発者本人であることを明示）。',
@@ -2193,15 +2263,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-pt.webp',
     title: 'Análise do Return Editor: revisão de contratos com IA local para Mac e Windows',
-    seoTitle: 'Análise do Return Editor: revisão de contratos com IA local',
-    intro: 'O Return Editor é um editor de documentos para desktop, para Mac e Windows, que revisa contratos com IA: sinaliza cláusulas de risco, responde a perguntas citando a cláusula de origem e propõe reescritas que você aceita ou rejeita. O plano Free executa um modelo local incluído, sem conta, e o plano pago Pro adiciona IA na nuvem opcional. O aplicativo é de código fechado. O desenvolvedor o enviou ao diretório e declarou que o desenvolve; o PromptQuorum conferiu os dados em [returneditor.ai](https://returneditor.ai/) e no registro de alterações em 10 de outubro de 2026 e não testou o aplicativo na prática.',
-    metaDescription: 'Análise do Return Editor: revisão de contratos no Mac e no Windows com alertas de risco, respostas citadas e IA local gratuita. Privacidade, preços e limites.',
+    seoTitle: 'Análise do Return Editor: contratos com IA local grátis',
+    intro: 'O Return Editor é um editor de documentos para desktop, para Mac e Windows, que revisa contratos com IA: sinaliza cláusulas de risco, responde a perguntas citando a cláusula de origem e propõe reescritas que você aceita ou rejeita. O plano Free executa um modelo local incluído, sem conta, e o plano pago Pro adiciona IA na nuvem opcional. O aplicativo é de código fechado. O desenvolvedor o enviou ao diretório e declarou que o desenvolve; o PromptQuorum conferiu os dados em [returneditor.ai](https://returneditor.ai/) e no registro de alterações em 15 de dezembro de 2026 e não testou o aplicativo na prática. A versão mais recente, a 1.6.1, é de 3 de novembro de 2026.',
+    metaDescription: 'Análise do Return Editor: revisão de contratos no Mac e no Windows com alertas de risco, respostas citadas e IA local gratuita. Privacidade e preços.',
     twitterDescription: 'Análise do Return Editor: um app de desktop de código fechado que sinaliza cláusulas de risco e responde com citações, com um plano gratuito que executa IA local no seu computador.',
     audience: 'Pessoas que revisam contratos e outros documentos longos no Mac ou no Windows e querem saber o que fica no próprio computador e o que as fontes não confirmam.',
     readTime: '7 min de leitura',
@@ -2222,13 +2292,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**O Return Editor (versão 1.4.1 em 10 de outubro de 2026) é um aplicativo de desktop de código fechado para Mac e Windows que revisa contratos com IA, e o plano gratuito faz isso com um modelo local que, segundo o desenvolvedor, mantém os documentos no seu computador.** Ele marca cláusulas de risco, responde a perguntas com citações de cláusulas e redige correções que você aprova uma a uma. A IA na nuvem é um extra pago e opcional, e a maior parte das afirmações aqui vem das próprias páginas do produto.',
+    leadAnswerBlock: '**O Return Editor (versão 1.6.1, lançada em 3 de novembro de 2026; conferida em 15 de dezembro de 2026) é um aplicativo de desktop de código fechado para Mac e Windows que revisa contratos com IA, e o plano gratuito faz isso com um modelo local que, segundo o desenvolvedor, mantém os documentos no seu computador.** Ele marca cláusulas de risco, responde a perguntas com citações de cláusulas, confere contratos com o seu próprio playbook e redige correções que você aprova uma a uma. A IA na nuvem é um extra pago e opcional, e a maior parte das afirmações aqui vem das próprias páginas do produto.',
     quickAnswerTop: {
       pt: {
         question: 'Meus documentos saem do meu computador quando uso o Return Editor?',
@@ -2238,7 +2309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Importa arquivos PDF, Word, OpenDocument, RTF e HTML e os converte em Markdown para edição.',
           'Código fechado, com registro de alterações público, mas sem repositório público.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2320,14 +2391,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Desenvolvedor: segundo a política de privacidade, uma empresa individual registrada em Cracóvia (Polônia); quem enviou o cadastro é o desenvolvedor.',
-          'Fluxo: Analyze marca cláusulas, Ask responde com citações, Fix propõe reescritas e Returns executa verificações salvas; as integradas são Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items e Translate.',
+          'Fluxo: Analyze marca cláusulas, Ask responde com citações, Fix propõe reescritas, Playbook Check confere um contrato com o seu próprio playbook e Returns executa verificações salvas; as integradas são Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items e Translate.',
           'Motor local: um servidor llama.cpp incluído que executa modelos baixáveis; o modelo padrão é um download de 5,3 GB e 16 GB de memória são recomendados.',
           'Planos: Free (local, sem conta) e Pro (adiciona IA na nuvem); um nível Counsel voltado a escritórios foi anunciado, mas só com lista de espera.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia em páginas do returneditor.ai consultadas em 10 de outubro de 2026 e em um envio do desenvolvedor. O PromptQuorum não testou o aplicativo nem a precisão dos alertas de risco, e a saída de uma IA não é aconselhamento jurídico.',
+            text: 'Esta análise se baseia em páginas do returneditor.ai consultadas em 15 de dezembro de 2026 e em um envio do desenvolvedor. O PromptQuorum não testou o aplicativo nem a precisão dos alertas de risco, e a saída de uma IA não é aconselhamento jurídico.',
           },
         ],
       },
@@ -2356,7 +2427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'Windows',
-            'Onde obter': '[Página de download](https://returneditor.ai/download/): instalador assinado, sem admin',
+            'Onde obter': '[Página de download](https://returneditor.ai/download/): Microsoft Store ou .exe assinado, sem admin',
           },
           {
             Item: 'Linux',
@@ -2383,7 +2454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': 'Não publicado',
           },
         ],
-        note: 'Versão verificada em 10 de outubro de 2026: 1.4.1, segundo o [changelog](https://returneditor.ai/changelog/). O Windows SmartScreen pode exibir o aviso «O Windows protegeu seu PC» para o instalador recém-assinado; a página de download orienta escolher «Mais informações» e depois «Executar assim mesmo».',
+        note: 'Versão mais recente verificada em 15 de dezembro de 2026: 1.6.1, de 3 de novembro de 2026, segundo a [página de download](https://returneditor.ai/download/) e o [changelog](https://returneditor.ai/changelog/). O Windows SmartScreen pode exibir o aviso «O Windows protegeu seu PC» para o instalador assinado, porque o certificado ainda é novo; a página de download orienta continuar apenas se o editor exibido for Michał Jantos.',
       },
       pricing: {
         id: 'plans-pricing',
@@ -2413,7 +2484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'O que adiciona': 'Lista de espera; log de auditoria, modo de bloqueio',
           },
         ],
-        note: 'Preços conforme [returneditor.ai](https://returneditor.ai/) em 10 de outubro de 2026; podem mudar. O nível Counsel foi anunciado, não lançado.',
+        note: 'Preços conforme [returneditor.ai](https://returneditor.ai/) em 15 de dezembro de 2026; podem mudar. O nível Counsel foi anunciado, não lançado.',
       },
       features: {
         id: 'key-features',
@@ -2427,6 +2498,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix.** Propõe reescritas no texto que você aceita ou rejeita; nada muda até que você decida.',
           '**Returns.** Verificações salvas e reutilizáveis que você aplica a qualquer documento. Segundo o desenvolvedor, as integradas são Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items e Translate; é possível editar os prompts delas ou criar Returns próprios, como uma extração de datas-chave. A documentação descreve o encadeamento de várias passagens do modelo.',
           '**Editor.** Variáveis e fórmulas nos documentos, diagramas Mermaid e exportação para PDF e HTML com gráficos e imagens preservados desde a versão 1.3.6.',
+          '**Playbook Check.** Confere um contrato com o seu próprio playbook, um arquivo Markdown simples com posições preferidas, aceitáveis e inaceitáveis, e sustenta cada veredicto com uma citação do texto; as cláusulas que faltam no contrato são listadas à parte. Segundo o desenvolvedor, a verificação roda localmente com o modelo incluído Qwen3.5 35B-A3B, que passou nos testes do próprio desenvolvedor e exige 32 GB de memória, ou na nuvem com o Pro. O PromptQuorum não a testou.',
+          '**Cláusulas ausentes.** Segundo o changelog, desde a versão 1.5.0 o Risk Assessment lista as cláusulas que faltam por completo no documento em «Not found in the document», em vez de associá-las a um trecho sem relação.',
+          '**Document Templates.** Desde a versão 1.6.0, uma biblioteca única para documentos reutilizáveis e playbooks: novos documentos partem de um modelo, e os campos de preenchimento podem ser alimentados por uma tabela CSV para gerar um documento por linha.',
         ],
       },
       localVsCloud: {
@@ -2434,10 +2508,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'IA local ou na nuvem',
         content: [
           '**No plano Free a IA é um motor llama.cpp incluído que executa modelos na sua própria máquina e funciona offline depois que um modelo é baixado.** A página inicial cita Qwen3.5 9B, Granite 4.1 8B, GPT-OSS 20B e Bielik 11B v3, um modelo especializado em polonês.',
-          'A IA na nuvem é uma opção do Pro: as solicitações passam pelo proxy do desenvolvedor, hospedado pela Hetzner na Alemanha, até a Anthropic, que, segundo a política de privacidade, as retém por até 7 dias e não as usa para treinamento.',
+          'A IA na nuvem é uma opção do Pro: as solicitações passam pelo proxy do desenvolvedor, hospedado pela Hetzner na Alemanha, até a Anthropic. Segundo a política de privacidade, o proxy não armazena conteúdo e mantém logs do servidor por até 7 dias, enquanto a Anthropic exclui as solicitações em até 30 dias por padrão e não as usa para treinamento.',
         ],
         items: [
           '**Hardware.** O modelo padrão é um download de 5,3 GB; o site recomenda 16 GB de memória.',
+          '**Playbook Check.** Segundo o desenvolvedor, rodar localmente exige o modelo incluído Qwen3.5 35B-A3B e um computador com 32 GB de memória; a janela do Playbook Check informa quando o modelo selecionado não passou nos testes ou não foi testado.',
           '**Inatividade.** O modelo local é descarregado após 30 minutos sem perguntas por padrão; o changelog diz que isso pode ser alterado nas configurações.',
           '**Imagens.** O modelo local ainda não lê imagens, enquanto a IA na nuvem lê imagens no chat e nos documentos.',
           '**Telemetria.** A política de privacidade afirma que o app de desktop não tem telemetria no cliente; o app gratuito só contata o servidor do desenvolvedor para verificar atualizações (que podem ser desativadas), relatórios de falha que você autoriza e pedidos de suporte que você envia.',
@@ -2496,6 +2571,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Benefício': 'Opção na nuvem',
             'Na prática': 'Modelo mais forte e leitura de imagens no Pro.',
             'Limitação / ressalva': 'O conteúdo sai da sua máquina para a Anthropic.',
+          },
+          {
+            'Benefício': 'Playbook Check',
+            'Na prática': 'Confere contratos com as suas próprias posições.',
+            'Limitação / ressalva': 'Local exige 32 GB de memória; não testado aqui.',
           },
         ],
       },
@@ -2579,22 +2659,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Com que frequência é atualizado?',
-            a: 'O changelog mostra lançamentos frequentes: o suporte ao Windows chegou na 1.3.4 e a versão mais recente, a 1.4.1, é de 9 de outubro de 2026.',
+            a: 'O changelog mostra lançamentos frequentes: o suporte ao Windows chegou na 1.3.4 e a versão mais recente, a 1.6.1, é de 3 de novembro de 2026, a entrada mais recente na verificação de 15 de dezembro de 2026.',
+          },
+          {
+            q: 'O Playbook Check roda com IA local?',
+            a: 'Segundo o desenvolvedor, sim, com o modelo incluído Qwen3.5 35B-A3B, que passou nos testes do próprio desenvolvedor e exige um computador com 32 GB de memória. Em um computador menor, a verificação roda na nuvem com o Pro. O PromptQuorum não a testou.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
-        content: 'O Return Editor reúne três coisas que costumam vir separadas: revisão de contratos por cláusula, perguntas e respostas citadas sobre documentos e um modelo gratuito no dispositivo, em um único app para Mac e Windows. Em contrapartida, o código é fechado, o produto é jovem (Windows desde a versão 1.3.4), a IA na nuvem envia conteúdo à Anthropic e nada aqui foi testado na prática, inclusive a qualidade dos alertas de risco. Serve a quem quer uma primeira leitura privada dos próprios contratos; quem precisa de código auditável pode comparar [AnythingLLM](/pt/power-local-llm/anythingllm-review) ou [PrivateGPT](/pt/power-local-llm/privategpt-review).',
+        content: 'O Return Editor reúne três coisas que costumam vir separadas: revisão de contratos por cláusula, perguntas e respostas citadas sobre documentos e um modelo gratuito no dispositivo, em um único app para Mac e Windows. Desde a versão 1.5.0, ele também confere contratos com o seu próprio playbook (Playbook Check), e a versão mais recente, a 1.6.1, é de 3 de novembro de 2026. Em contrapartida, o código é fechado, o produto é jovem (Windows desde a versão 1.3.4), a IA na nuvem envia conteúdo à Anthropic e nada aqui foi testado na prática, inclusive a qualidade dos alertas de risco. Serve a quem quer uma primeira leitura privada dos próprios contratos; quem precisa de código auditável pode comparar [AnythingLLM](/pt/power-local-llm/anythingllm-review) ou [PrivateGPT](/pt/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Return Editor](https://returneditor.ai/) — recursos, planos e modos local e na nuvem, consultados em 10 de outubro de 2026.',
+          '[Return Editor](https://returneditor.ai/) — recursos, planos e modos local e na nuvem, consultados em 15 de dezembro de 2026.',
           '[Página de download](https://returneditor.ai/download/) — plataformas, instaladores, versão e notas sobre assinatura.',
-          '[Changelog](https://returneditor.ai/changelog/) — versão 1.4.1, datas de lançamento e recursos recentes.',
+          '[Changelog](https://returneditor.ai/changelog/) — versão 1.6.1, datas de lançamento e recursos recentes.',
           '[Política de privacidade](https://returneditor.ai/privacy/) e [página de segurança](https://returneditor.ai/security/) — fluxos de dados, retenção e hospedagem.',
           '[Documentação](https://returneditor.ai/docs/) — visão geral dos recursos do editor e da IA.',
           'Envio do desenvolvedor recebido por e-mail, que declarou desenvolver o aplicativo.',
@@ -2615,14 +2699,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-ar.webp',
     title: 'مراجعة Return Editor: مراجعة العقود بالذكاء الاصطناعي المحلي لنظامي Mac وWindows',
     seoTitle: 'مراجعة Return Editor: مراجعة العقود بذكاء اصطناعي محلي',
-    intro: 'Return Editor محرر مستندات لسطح المكتب يعمل على Mac وWindows ويراجع العقود بالذكاء الاصطناعي: يضع علامات على البنود الخطرة، ويجيب عن الأسئلة مع الإشارة إلى البند الذي استند إليه، ويقترح صياغات بديلة تقبلها أو ترفضها. تشغّل الخطة المجانية Free نموذجًا محليًا مرفقًا دون حساب، وتضيف الخطة المدفوعة Pro ذكاءً اصطناعيًا سحابيًا اختياريًا. التطبيق مغلق المصدر. قدّمه مطوّره إلى الدليل وأفصح عن أنه هو من يطوّره؛ وقد طابق PromptQuorum التفاصيل مع موقع [returneditor.ai](https://returneditor.ai/) وسجل التغييرات في 10 أكتوبر 2026 ولم يجرّب التطبيق عمليًا.',
+    intro: 'Return Editor محرر مستندات لسطح المكتب يعمل على Mac وWindows ويراجع العقود بالذكاء الاصطناعي: يضع علامات على البنود الخطرة، ويجيب عن الأسئلة مع الإشارة إلى البند الذي استند إليه، ويقترح صياغات بديلة تقبلها أو ترفضها. تشغّل الخطة المجانية Free نموذجًا محليًا مرفقًا دون حساب، وتضيف الخطة المدفوعة Pro ذكاءً اصطناعيًا سحابيًا اختياريًا. التطبيق مغلق المصدر. قدّمه مطوّره إلى الدليل وأفصح عن أنه هو من يطوّره؛ وقد طابق PromptQuorum التفاصيل مع موقع [returneditor.ai](https://returneditor.ai/) وسجل التغييرات في 15 ديسمبر 2026 ولم يجرّب التطبيق عمليًا. وأحدث إصدار هو 1.6.1 المؤرخ في 3 نوفمبر 2026.',
     metaDescription: 'مراجعة Return Editor: مراجعة عقود لـ Mac وWindows مع تنبيهات مخاطر وإجابات موثّقة وذكاء اصطناعي محلي مجاني. الخصوصية والأسعار والحدود.',
     twitterDescription: 'مراجعة Return Editor: تطبيق سطح مكتب مغلق المصدر يضع علامات على البنود الخطرة ويجيب باستشهادات، وخطته المجانية تشغّل ذكاءً اصطناعيًا محليًا على جهازك.',
     audience: 'من يراجعون العقود والمستندات الطويلة على Mac أو Windows ويريدون معرفة ما يبقى على جهازهم وما لا تؤكده المصادر.',
@@ -2644,13 +2728,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor (الإصدار 1.4.1 حتى 10 أكتوبر 2026) تطبيق سطح مكتب مغلق المصدر لنظامي Mac وWindows يراجع العقود بالذكاء الاصطناعي، وتؤدي خطته المجانية ذلك بنموذج محلي يُبقي المستندات، بحسب المطوّر، على جهازك.** يضع علامات على البنود الخطرة، ويجيب عن الأسئلة مع استشهادات بالبنود، ويصوغ تصحيحات توافق عليها واحدًا واحدًا. الذكاء الاصطناعي السحابي إضافة مدفوعة واختيارية، ومعظم الادعاءات هنا مصدرها صفحات المنتج نفسه.',
+    leadAnswerBlock: '**Return Editor (الإصدار 1.6.1، صدر في 3 نوفمبر 2026، وجرى التحقق منه في 15 ديسمبر 2026) تطبيق سطح مكتب مغلق المصدر لنظامي Mac وWindows يراجع العقود بالذكاء الاصطناعي، وتؤدي خطته المجانية ذلك بنموذج محلي يُبقي المستندات، بحسب المطوّر، على جهازك.** يضع علامات على البنود الخطرة، ويجيب عن الأسئلة مع استشهادات بالبنود، ويفحص العقود وفق Playbook الخاص بك، ويصوغ تصحيحات توافق عليها واحدًا واحدًا. الذكاء الاصطناعي السحابي إضافة مدفوعة واختيارية، ومعظم الادعاءات هنا مصدرها صفحات المنتج نفسه.',
     quickAnswerTop: {
       ar: {
         question: 'هل تغادر مستنداتي جهازي عند استخدام Return Editor؟',
@@ -2660,7 +2745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يستورد ملفات PDF وWord وOpenDocument وRTF وHTML ويحوّلها إلى Markdown للتحرير.',
           'مغلق المصدر، مع سجل تغييرات عام لكن دون مستودع عام.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2742,14 +2827,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'المطوّر: وفق سياسة الخصوصية مؤسسة فردية مسجلة في كراكوف ببولندا؛ ومن قدّم الإدراج هو المطوّر نفسه.',
-          'سير العمل: Analyze يعلّم البنود، وAsk يجيب باستشهادات، وFix يقترح صياغات بديلة، وReturns يشغّل فحوصًا محفوظة؛ والمدمجة منها Risk Assessment وPlain-Language Notes وSummarize وExtract Key Points وAction Items وTranslate.',
+          'سير العمل: Analyze يعلّم البنود، وAsk يجيب باستشهادات، وFix يقترح صياغات بديلة، وPlaybook Check يفحص العقد وفق Playbook الخاص بك، وReturns يشغّل فحوصًا محفوظة؛ والمدمجة منها Risk Assessment وPlain-Language Notes وSummarize وExtract Key Points وAction Items وTranslate.',
           'المحرك المحلي: خادم llama.cpp مرفق يشغّل نماذج قابلة للتنزيل؛ النموذج الافتراضي حجمه 5.3 جيجابايت ويُوصى بذاكرة 16 جيجابايت.',
           'الخطط: Free (محلية، دون حساب) وPro (تضيف الذكاء الاصطناعي السحابي)؛ وأُعلن عن مستوى Counsel الموجّه لمكاتب المحاماة لكنه متاح عبر قائمة انتظار فقط.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحات من returneditor.ai جرى الاطلاع عليها في 10 أكتوبر 2026 وإلى إدراج قدّمه المطوّر. لم يختبر PromptQuorum التطبيق ولا دقة تنبيهات المخاطر فيه، ومخرجات الذكاء الاصطناعي ليست استشارة قانونية.',
+            text: 'تستند هذه المراجعة إلى صفحات من returneditor.ai جرى الاطلاع عليها في 15 ديسمبر 2026 وإلى إدراج قدّمه المطوّر. لم يختبر PromptQuorum التطبيق ولا دقة تنبيهات المخاطر فيه، ومخرجات الذكاء الاصطناعي ليست استشارة قانونية.',
           },
         ],
       },
@@ -2778,7 +2863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'العنصر': 'Windows',
-            'مكان الحصول عليه': '[صفحة التنزيل](https://returneditor.ai/download/): مثبّت موقّع، دون صلاحيات مسؤول',
+            'مكان الحصول عليه': '[صفحة التنزيل](https://returneditor.ai/download/): Microsoft Store أو ملف .exe موقّع، دون صلاحيات مسؤول',
           },
           {
             'العنصر': 'Linux',
@@ -2805,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': 'غير منشورة',
           },
         ],
-        note: 'الإصدار الذي جرى التحقق منه في 10 أكتوبر 2026: 1.4.1، وفق [سجل التغييرات](https://returneditor.ai/changelog/). قد يعرض Windows SmartScreen تحذير «Windows protected your PC» للمثبّت الموقّع حديثًا؛ وتنصح صفحة التنزيل باختيار More info ثم Run anyway.',
+        note: 'أحدث إصدار جرى التحقق منه في 15 ديسمبر 2026: 1.6.1، بتاريخ 3 نوفمبر 2026، وفق [صفحة التنزيل](https://returneditor.ai/download/) و[سجل التغييرات](https://returneditor.ai/changelog/). قد يعرض Windows SmartScreen تحذير «Windows protected your PC» للمثبّت الموقّع لأن شهادته ما زالت حديثة؛ وتنصح صفحة التنزيل بالمتابعة فقط إذا كان الناشر المعروض Michał Jantos.',
       },
       pricing: {
         id: 'plans-pricing',
@@ -2835,7 +2920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ما تضيفه': 'قائمة انتظار؛ سجل تدقيق، وضع إغلاق',
           },
         ],
-        note: 'الأسعار كما وردت في [returneditor.ai](https://returneditor.ai/) بتاريخ 10 أكتوبر 2026 وقد تتغير؛ أما مستوى Counsel فمُعلن عنه ولم يُطلق.',
+        note: 'الأسعار كما وردت في [returneditor.ai](https://returneditor.ai/) بتاريخ 15 ديسمبر 2026 وقد تتغير؛ أما مستوى Counsel فمُعلن عنه ولم يُطلق.',
       },
       features: {
         id: 'key-features',
@@ -2849,6 +2934,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix.** يقترح إعادة صياغة داخل النص تقبلها أو ترفضها؛ ولا يتغير شيء حتى تقرّر أنت.',
           '**Returns.** فحوص محفوظة قابلة لإعادة الاستخدام تطبّقها على أي مستند. وبحسب المطوّر فإن المدمجة منها هي Risk Assessment وPlain-Language Notes وSummarize وExtract Key Points وAction Items وTranslate؛ ويمكنك تعديل مطالباتها أو إنشاء Returns خاصة بك، مثل استخراج التواريخ الأساسية. وتصف الوثائق ربط عدة مرّات تشغيل للنموذج معًا.',
           '**المحرر.** متغيرات ومعادلات داخل المستندات ومخططات Mermaid وتصدير إلى PDF وHTML مع الاحتفاظ بالمخططات والصور منذ الإصدار 1.3.6.',
+          '**Playbook Check.** يفحص العقد وفق Playbook الخاص بك، وهو ملف Markdown بسيط يضم المواقف المفضّلة والمقبولة وغير المقبولة، ويدعم كل حكم باقتباس من النص؛ أما البنود الناقصة من العقد فتُعرض في قائمة مستقلة. بحسب المطوّر، يعمل الفحص محليًا بنموذج Qwen3.5 35B-A3B المرفق، الذي اجتاز اختبارات المطوّر نفسه ويحتاج إلى ذاكرة بسعة 32 جيجابايت، أو سحابيًا في خطة Pro. ولم يجرّبه PromptQuorum.',
+          '**البنود الناقصة.** بحسب سجل التغييرات، يعرض Risk Assessment منذ الإصدار 1.5.0 البنود الغائبة تمامًا عن المستند ضمن «Not found in the document» بدل ربطها بمقطع لا علاقة له بها.',
+          '**Document Templates.** منذ الإصدار 1.6.0 توجد مكتبة واحدة للمستندات القابلة لإعادة الاستخدام وملفات Playbook: تبدأ المستندات الجديدة من قالب، ويمكن ملء العناصر النائبة من جدول CSV لإنتاج مستند لكل صف.',
         ],
       },
       localVsCloud: {
@@ -2856,10 +2944,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الذكاء الاصطناعي المحلي مقابل السحابي',
         content: [
           '**في الخطة المجانية يكون الذكاء الاصطناعي محرك llama.cpp مرفقًا يشغّل النماذج على جهازك ويعمل دون اتصال بعد تنزيل النموذج.** تذكر الصفحة الرئيسية النماذج Qwen3.5 9B وGranite 4.1 8B وGPT-OSS 20B وBielik 11B v3، وهو نموذج متخصص في اللغة البولندية.',
-          'الذكاء الاصطناعي السحابي خيار في Pro: تمرّ الطلبات عبر وكيل المطوّر المستضاف لدى Hetzner في ألمانيا إلى Anthropic، التي تحتفظ بها وفق سياسة الخصوصية حتى 7 أيام ولا تستخدمها في التدريب.',
+          'الذكاء الاصطناعي السحابي خيار في Pro: تمرّ الطلبات عبر وكيل المطوّر المستضاف لدى Hetzner في ألمانيا إلى Anthropic. وبحسب سياسة الخصوصية، لا يخزّن الوكيل المحتوى ويحتفظ بسجلات الخادم حتى 7 أيام، بينما تحذف Anthropic الطلبات خلال 30 يومًا افتراضيًا ولا تستخدمها في التدريب.',
         ],
         items: [
           '**العتاد.** النموذج الافتراضي حجم تنزيله 5.3 جيجابايت؛ ويوصي الموقع بذاكرة 16 جيجابايت.',
+          '**Playbook Check.** بحسب المطوّر، يتطلب التشغيل المحلي نموذج Qwen3.5 35B-A3B المرفق وحاسوبًا بذاكرة 32 جيجابايت؛ وتُظهر نافذة Playbook Check متى لم يجتز النموذج المحدد الاختبارات أو لم يُختبر.',
           '**الخمول.** يُفرَّغ النموذج المحلي من الذاكرة بعد 30 دقيقة دون أسئلة افتراضيًا؛ ويذكر سجل التغييرات أن ذلك قابل للتعديل من الإعدادات.',
           '**الصور.** لا يستطيع النموذج المحلي قراءة الصور بعد، بينما يقرؤها الذكاء الاصطناعي السحابي في المحادثة وفي المستندات.',
           '**القياس عن بُعد.** تنص سياسة الخصوصية على أن تطبيق سطح المكتب بلا قياس عن بُعد من جهة العميل؛ ولا يتصل التطبيق المجاني بخادم المطوّر إلا لفحص التحديثات (ويمكن تعطيله) وتقارير الأعطال التي توافق عليها وطلبات الدعم التي ترسلها.',
@@ -2918,6 +3007,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الميزة': 'خيار سحابي',
             'المعنى في الاستخدام': 'نموذج أقوى وقراءة صور مع Pro.',
             'القيد / التحفّظ': 'يغادر المحتوى جهازك إلى Anthropic.',
+          },
+          {
+            'الميزة': 'Playbook Check',
+            'المعنى في الاستخدام': 'يفحص العقود وفق مواقفك الخاصة.',
+            'القيد / التحفّظ': 'التشغيل المحلي يحتاج 32 جيجابايت؛ لم يُختبر هنا.',
           },
         ],
       },
@@ -3001,22 +3095,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم مرة يُحدَّث؟',
-            a: 'يُظهر سجل التغييرات إصدارات متكررة: وصل دعم Windows في 1.3.4، وأحدث إصدار 1.4.1 مؤرخ في 9 أكتوبر 2026.',
+            a: 'يُظهر سجل التغييرات إصدارات متكررة: وصل دعم Windows في 1.3.4، وأحدث إصدار 1.6.1 مؤرخ في 3 نوفمبر 2026، وكان أحدث إدخال عند التحقق في 15 ديسمبر 2026.',
+          },
+          {
+            q: 'هل يعمل Playbook Check بالذكاء الاصطناعي المحلي؟',
+            a: 'بحسب المطوّر، نعم، بنموذج Qwen3.5 35B-A3B المرفق الذي اجتاز اختبارات المطوّر نفسه ويحتاج إلى حاسوب بذاكرة 32 جيجابايت. وعلى حاسوب أصغر يعمل الفحص سحابيًا في خطة Pro. ولم يجرّبه PromptQuorum.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: 'يجمع Return Editor ثلاثة أمور تأتي عادةً منفصلة: مراجعة العقود على مستوى البنود، وأسئلة وأجوبة موثّقة عن المستندات، ونموذجًا مجانيًا على الجهاز، في تطبيق واحد لـ Mac وWindows. في المقابل هو مغلق المصدر، ومنتج حديث (Windows منذ الإصدار 1.3.4)، والذكاء السحابي يرسل المحتوى إلى Anthropic، ولم يُختبر شيء هنا عمليًا، بما في ذلك جودة تنبيهات المخاطر. يناسب من يريد مراجعة أولى خاصة لعقوده؛ ومن يحتاج شيفرة قابلة للتدقيق يمكنه المقارنة مع [AnythingLLM](/ar/power-local-llm/anythingllm-review) أو [PrivateGPT](/ar/power-local-llm/privategpt-review).',
+        content: 'يجمع Return Editor ثلاثة أمور تأتي عادةً منفصلة: مراجعة العقود على مستوى البنود، وأسئلة وأجوبة موثّقة عن المستندات، ونموذجًا مجانيًا على الجهاز، في تطبيق واحد لـ Mac وWindows. ومنذ الإصدار 1.5.0 يفحص التطبيق العقود أيضًا وفق Playbook الخاص بك (Playbook Check)، وأحدث إصدار 1.6.1 مؤرخ في 3 نوفمبر 2026. في المقابل هو مغلق المصدر، ومنتج حديث (Windows منذ الإصدار 1.3.4)، والذكاء السحابي يرسل المحتوى إلى Anthropic، ولم يُختبر شيء هنا عمليًا، بما في ذلك جودة تنبيهات المخاطر. يناسب من يريد مراجعة أولى خاصة لعقوده؛ ومن يحتاج شيفرة قابلة للتدقيق يمكنه المقارنة مع [AnythingLLM](/ar/power-local-llm/anythingllm-review) أو [PrivateGPT](/ar/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Return Editor](https://returneditor.ai/) — الميزات والخطط والوضعان المحلي والسحابي، اطُّلع عليها في 10 أكتوبر 2026.',
+          '[Return Editor](https://returneditor.ai/) — الميزات والخطط والوضعان المحلي والسحابي، اطُّلع عليها في 15 ديسمبر 2026.',
           '[صفحة التنزيل](https://returneditor.ai/download/) — المنصات والمثبّتات والإصدار وملاحظات التوقيع.',
-          '[سجل التغييرات](https://returneditor.ai/changelog/) — الإصدار 1.4.1 وتواريخ الإصدارات والميزات الحديثة.',
+          '[سجل التغييرات](https://returneditor.ai/changelog/) — الإصدار 1.6.1 وتواريخ الإصدارات والميزات الحديثة.',
           '[سياسة الخصوصية](https://returneditor.ai/privacy/) و[صفحة الأمان](https://returneditor.ai/security/) — تدفقات البيانات والاحتفاظ بها والاستضافة.',
           '[الوثائق](https://returneditor.ai/docs/) — نظرة عامة على ميزات المحرر والذكاء الاصطناعي.',
           'إدراج قدّمه المطوّر عبر البريد الإلكتروني وأفصح فيه عن أنه يطوّر التطبيق.',
@@ -3037,14 +3135,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-zh.webp',
     title: 'Return Editor 评测：适用于 Mac 和 Windows 的本地 AI 合同审查',
     seoTitle: 'Return Editor 评测：本地 AI 合同审查',
-    intro: 'Return Editor 是一款面向 Mac 和 Windows 的桌面文档编辑器，用 AI 审查合同：标出有风险的条款，回答问题时引用对应条款，并提出可由你接受或拒绝的改写建议。Free 方案在无需账号的情况下运行内置的本地模型，付费的 Pro 方案可选择启用云端 AI。该应用为闭源软件。开发者自行向目录提交了收录申请，并说明自己就是开发者；PromptQuorum 于 2026 年 10 月 10 日对照 [returneditor.ai](https://returneditor.ai/) 及其更新日志核实了信息，但没有实际测试该应用。',
+    intro: 'Return Editor 是一款面向 Mac 和 Windows 的桌面文档编辑器，用 AI 审查合同：标出有风险的条款，回答问题时引用对应条款，并提出可由你接受或拒绝的改写建议。Free 方案在无需账号的情况下运行内置的本地模型，付费的 Pro 方案可选择启用云端 AI。该应用为闭源软件。开发者自行向目录提交了收录申请，并说明自己就是开发者；PromptQuorum 于 2026 年 12 月 15 日对照 [returneditor.ai](https://returneditor.ai/) 及其更新日志核实了信息，但没有实际测试该应用。最新版本 1.6.1 的日期为 2026 年 11 月 3 日。',
     metaDescription: 'Return Editor 评测：适用于 Mac 和 Windows 的合同审查应用，含风险标记、带引用的回答和免费本地 AI。隐私、定价与局限。',
     twitterDescription: 'Return Editor 评测：一款闭源桌面应用，标出有风险的合同条款并带引用回答，免费方案在你的电脑上运行本地 AI。',
     audience: '在 Mac 或 Windows 上审阅合同和其他长文档，并想了解哪些内容留在自己电脑上、哪些信息来源未能确认的用户。',
@@ -3066,13 +3164,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor（截至 2026 年 10 月 10 日为 1.4.1 版）是一款用 AI 审查合同的 Mac 和 Windows 闭源桌面应用，其免费方案使用本地模型，据开发者称文档不会离开你的电脑。** 它标出有风险的条款，回答问题时引用条款，并起草你逐条批准的修改。云端 AI 是付费的可选项，这里的大多数说法来自产品自身的页面。',
+    leadAnswerBlock: '**Return Editor（1.6.1 版，2026 年 11 月 3 日发布，2026 年 12 月 15 日核实）是一款用 AI 审查合同的 Mac 和 Windows 闭源桌面应用，其免费方案使用本地模型，据开发者称文档不会离开你的电脑。** 它标出有风险的条款，回答问题时引用条款，按你自己的 Playbook 检查合同，并起草你逐条批准的修改。云端 AI 是付费的可选项，这里的大多数说法来自产品自身的页面。',
     quickAnswerTop: {
       zh: {
         question: '使用 Return Editor 时，我的文档会离开我的电脑吗？',
@@ -3082,7 +3181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可导入 PDF、Word、OpenDocument、RTF 和 HTML 文件，并转换为 Markdown 进行编辑。',
           '闭源，有公开的更新日志，但没有公开代码仓库。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3164,14 +3263,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '开发方：据其隐私政策，是在波兰克拉科夫注册的个体经营者；提交收录申请的人即为开发者。',
-          '工作流：Analyze 标记条款，Ask 带引用回答，Fix 提出改写建议，Returns 运行已保存的检查；内置的有 Risk Assessment、Plain-Language Notes、Summarize、Extract Key Points、Action Items 和 Translate。',
+          '工作流：Analyze 标记条款，Ask 带引用回答，Fix 提出改写建议，Playbook Check 按你自己的 Playbook 检查合同，Returns 运行已保存的检查；内置的有 Risk Assessment、Plain-Language Notes、Summarize、Extract Key Points、Action Items 和 Translate。',
           '本地引擎：内置 llama.cpp 服务器，运行可下载的模型；默认模型需下载 5.3 GB，推荐 16 GB 内存。',
           '方案：Free（本地、无需账号）和 Pro（增加云端 AI）；面向律所的 Counsel 层级已宣布，但目前仅提供候补名单。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 2026 年 10 月 10 日查阅的 returneditor.ai 页面以及开发者提交的收录申请。PromptQuorum 没有测试该应用或其风险标记的准确性，AI 输出不构成法律意见。',
+            text: '本评测基于 2026 年 12 月 15 日查阅的 returneditor.ai 页面以及开发者提交的收录申请。PromptQuorum 没有测试该应用或其风险标记的准确性，AI 输出不构成法律意见。',
           },
         ],
       },
@@ -3200,7 +3299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '项目': 'Windows',
-            '获取途径': '[下载页面](https://returneditor.ai/download/)：已签名安装程序，无需管理员权限',
+            '获取途径': '[下载页面](https://returneditor.ai/download/)：Microsoft Store 或已签名的 .exe，无需管理员权限',
           },
           {
             '项目': 'Linux',
@@ -3227,7 +3326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取途径': '未公开',
           },
         ],
-        note: '2026 年 10 月 10 日核实的版本：1.4.1，来自[更新日志](https://returneditor.ai/changelog/)。新签名的安装程序可能触发 Windows SmartScreen 的“Windows 已保护你的电脑”提示；下载页面建议依次选择“更多信息”和“仍要运行”。',
+        note: '2026 年 12 月 15 日核实的最新版本：1.6.1，日期为 2026 年 11 月 3 日，来自[下载页面](https://returneditor.ai/download/)和[更新日志](https://returneditor.ai/changelog/)。由于签名证书较新，Windows SmartScreen 可能对已签名的安装程序弹出“Windows 已保护你的电脑”提示；下载页面建议仅在显示的发布者为 Michał Jantos 时继续。',
       },
       pricing: {
         id: 'plans-pricing',
@@ -3257,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '新增内容': '候补名单；审计日志、锁定模式',
           },
         ],
-        note: '价格为 2026 年 10 月 10 日 [returneditor.ai](https://returneditor.ai/) 上的标注，可能调整；Counsel 层级已宣布，尚未发布。',
+        note: '价格为 2026 年 12 月 15 日 [returneditor.ai](https://returneditor.ai/) 上的标注，可能调整；Counsel 层级已宣布，尚未发布。',
       },
       features: {
         id: 'key-features',
@@ -3271,6 +3370,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix。** 在原文中提出改写建议，由你接受或拒绝；在你做出选择之前不会有任何改动。',
           '**Returns。** 可保存并重复使用的检查，可对任意文档运行。据开发者介绍，内置的有 Risk Assessment、Plain-Language Notes、Summarize、Extract Key Points、Action Items 和 Translate；可以编辑它们的提示词，也可以创建自己的 Returns，例如提取关键日期。文档介绍了把多轮模型处理串联起来的做法。',
           '**编辑器。** 文档内的变量和公式、Mermaid 图表，自 1.3.6 版起导出 PDF 和 HTML 时保留图表与图片。',
+          '**Playbook Check。** 按你自己的 Playbook（一个列出首选、可接受和不可接受立场的纯 Markdown 文件）检查合同，并为每项判断附上原文引用；合同中缺失的条款会单独列出。据开发者称，该检查可用内置的 Qwen3.5 35B-A3B 模型在本地运行（该模型通过了开发者自己的测试，需要 32 GB 内存），在 Pro 中也可在云端运行。PromptQuorum 未对其进行测试。',
+          '**缺失条款。** 据更新日志，自 1.5.0 版起，Risk Assessment 会把文档中完全缺失的条款列在“Not found in the document”下，而不是挂到不相关的段落上。',
+          '**Document Templates。** 自 1.6.0 版起，可汇集可重复使用的文档和 Playbook 的统一模板库：新文档可从模板创建，占位符可由 CSV 表格填充，每行生成一份文档。',
         ],
       },
       localVsCloud: {
@@ -3278,10 +3380,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '本地 AI 与云端 AI',
         content: [
           '**在 Free 方案中，AI 是内置的 llama.cpp 引擎，在你自己的电脑上运行模型，下载模型后可离线工作。** 首页列出了 Qwen3.5 9B、Granite 4.1 8B、GPT-OSS 20B，以及专精波兰语的 Bielik 11B v3。',
-          '云端 AI 是 Pro 的选项：请求经托管于德国 Hetzner 的开发者代理转发给 Anthropic，据隐私政策，Anthropic 最多保留 7 天，且不用于训练。',
+          '云端 AI 是 Pro 的选项：请求经托管于德国 Hetzner 的开发者代理转发给 Anthropic。据隐私政策，代理不存储内容，服务器日志最多保留 7 天；Anthropic 默认在 30 天内删除请求，且不用于训练。',
         ],
         items: [
           '**硬件。** 默认模型需下载 5.3 GB；网站推荐 16 GB 内存。',
+          '**Playbook Check。** 据开发者称，本地运行需要内置的 Qwen3.5 35B-A3B 模型和 32 GB 内存的电脑；所选模型未通过测试或尚未测试时，Playbook Check 窗口会提示。',
           '**空闲行为。** 本地模型默认在 30 分钟无提问后卸载；更新日志称可在设置中更改。',
           '**图像。** 本地模型目前还不能读取图像，云端 AI 则可在聊天和文档中读取图像。',
           '**遥测。** 隐私政策称桌面应用没有客户端遥测；免费应用仅在检查更新（可关闭）、你同意的崩溃报告以及你发送的支持请求时才会联系开发者的服务器。',
@@ -3340,6 +3443,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '优点': '云端选项',
             '实际使用中的含义': 'Pro 提供更强的模型和图像读取。',
             '局限 / 注意事项': '内容会从你的电脑发送给 Anthropic。',
+          },
+          {
+            '优点': 'Playbook Check',
+            '实际使用中的含义': '按你自己的立场检查合同。',
+            '局限 / 注意事项': '本地运行需 32 GB 内存；此处未测试。',
           },
         ],
       },
@@ -3423,22 +3531,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '更新频率如何？',
-            a: '更新日志显示发布频繁：Windows 支持在 1.3.4 中加入，最新版本 1.4.1 的日期为 2026 年 10 月 9 日。',
+            a: '更新日志显示发布频繁：Windows 支持在 1.3.4 中加入，最新版本 1.6.1 的日期为 2026 年 11 月 3 日，是 2026 年 12 月 15 日核实时的最新条目。',
+          },
+          {
+            q: 'Playbook Check 能用本地 AI 运行吗？',
+            a: '据开发者称可以，使用内置的 Qwen3.5 35B-A3B 模型，该模型通过了开发者自己的测试，需要 32 GB 内存的电脑。内存较小的电脑可通过 Pro 在云端运行该检查。PromptQuorum 未对其进行测试。',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
-        content: 'Return Editor 把通常分开的三件事放进同一个 Mac 和 Windows 应用：逐条款合同审查、带引用的文档问答，以及免费的本地模型。另一方面，它是闭源的，产品还很年轻（Windows 支持始于 1.3.4 版），云端 AI 会把内容发送给 Anthropic，而且这里没有做任何实际测试，包括风险标记的质量。它适合想对自己的合同做私密初审的人；需要可审计代码的读者可以对比 [AnythingLLM](/zh/power-local-llm/anythingllm-review) 或 [PrivateGPT](/zh/power-local-llm/privategpt-review)。',
+        content: 'Return Editor 把通常分开的三件事放进同一个 Mac 和 Windows 应用：逐条款合同审查、带引用的文档问答，以及免费的本地模型。自 1.5.0 版起，它还能按你自己的 Playbook 检查合同（Playbook Check），最新版本 1.6.1 的日期为 2026 年 11 月 3 日。另一方面，它是闭源的，产品还很年轻（Windows 支持始于 1.3.4 版），云端 AI 会把内容发送给 Anthropic，而且这里没有做任何实际测试，包括风险标记的质量。它适合想对自己的合同做私密初审的人；需要可审计代码的读者可以对比 [AnythingLLM](/zh/power-local-llm/anythingllm-review) 或 [PrivateGPT](/zh/power-local-llm/privategpt-review)。',
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Return Editor](https://returneditor.ai/) — 功能、方案以及本地和云端模式，2026 年 10 月 10 日查阅。',
+          '[Return Editor](https://returneditor.ai/) — 功能、方案以及本地和云端模式，2026 年 12 月 15 日查阅。',
           '[下载页面](https://returneditor.ai/download/) — 平台、安装程序、版本及签名说明。',
-          '[更新日志](https://returneditor.ai/changelog/) — 1.4.1 版本、发布日期和近期功能。',
+          '[更新日志](https://returneditor.ai/changelog/) — 1.6.1 版本、发布日期和近期功能。',
           '[隐私政策](https://returneditor.ai/privacy/)和[安全页面](https://returneditor.ai/security/) — 数据流向、保留期限和托管。',
           '[文档](https://returneditor.ai/docs/) — 编辑器和 AI 功能概览。',
           '开发者通过电子邮件提交的收录申请，其中说明自己是该应用的开发者。',
@@ -3459,14 +3571,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-10',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-10',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/return-editor-review-hero-ko.webp',
     title: 'Return Editor 리뷰: Mac과 Windows용 로컬 AI 계약서 검토',
     seoTitle: 'Return Editor 리뷰: 로컬 AI 계약서 검토',
-    intro: 'Return Editor는 Mac과 Windows용 데스크톱 문서 편집기로, AI로 계약서를 검토합니다. 위험한 조항에 표시를 하고, 근거가 된 조항을 인용해 질문에 답하며, 수락하거나 거부할 수 있는 수정안을 제안합니다. Free 요금제는 계정 없이 내장 로컬 모델을 실행하고, 유료 Pro 요금제는 선택적으로 클라우드 AI를 추가합니다. 앱은 비공개 소스입니다. 개발자가 직접 디렉터리에 등록을 요청했고 본인이 개발자임을 밝혔습니다. PromptQuorum은 2026년 10월 10일에 [returneditor.ai](https://returneditor.ai/)와 변경 내역으로 내용을 확인했으며, 앱을 직접 사용해 테스트하지는 않았습니다.',
+    intro: 'Return Editor는 Mac과 Windows용 데스크톱 문서 편집기로, AI로 계약서를 검토합니다. 위험한 조항에 표시를 하고, 근거가 된 조항을 인용해 질문에 답하며, 수락하거나 거부할 수 있는 수정안을 제안합니다. Free 요금제는 계정 없이 내장 로컬 모델을 실행하고, 유료 Pro 요금제는 선택적으로 클라우드 AI를 추가합니다. 앱은 비공개 소스입니다. 개발자가 직접 디렉터리에 등록을 요청했고 본인이 개발자임을 밝혔습니다. PromptQuorum은 2026년 12월 15일에 [returneditor.ai](https://returneditor.ai/)와 변경 내역으로 내용을 확인했으며, 앱을 직접 사용해 테스트하지는 않았습니다. 최신 릴리스는 2026년 11월 3일자 버전 1.6.1입니다.',
     metaDescription: 'Return Editor 리뷰: Mac과 Windows용 계약서 검토 앱. 위험 표시, 출처 인용 답변, 무료 로컬 AI. 개인정보, 가격, 한계를 정리했습니다.',
     twitterDescription: 'Return Editor 리뷰: 위험한 계약 조항을 표시하고 출처를 인용해 답하는 비공개 소스 데스크톱 앱. Free 요금제는 내 컴퓨터에서 로컬 AI를 실행합니다.',
     audience: 'Mac이나 Windows에서 계약서와 긴 문서를 검토하며, 무엇이 내 컴퓨터에 남고 무엇을 출처로 확인하지 못했는지 알고 싶은 사용자.',
@@ -3488,13 +3600,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Granite 4.1 8B',
       'GPT-OSS 20B',
       'Bielik 11B v3',
+      'Qwen3.5 35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple Silicon',
       'macOS 14',
       'Windows 10/11',
     ],
-    leadAnswerBlock: '**Return Editor(2026년 10월 10일 기준 버전 1.4.1)는 AI로 계약서를 검토하는 Mac·Windows용 비공개 소스 데스크톱 앱이며, 무료 요금제에서는 개발사에 따르면 문서를 내 컴퓨터에 두는 로컬 모델로 작동합니다.** 위험한 조항을 표시하고, 조항을 인용해 질문에 답하며, 하나씩 승인할 수 있는 수정안을 작성합니다. 클라우드 AI는 유료 선택 기능이며, 여기 적힌 내용 대부분은 제품 자체 페이지에서 나온 것입니다.',
+    leadAnswerBlock: '**Return Editor(버전 1.6.1, 2026년 11월 3일 릴리스, 2026년 12월 15일 확인)는 AI로 계약서를 검토하는 Mac·Windows용 비공개 소스 데스크톱 앱이며, 무료 요금제에서는 개발사에 따르면 문서를 내 컴퓨터에 두는 로컬 모델로 작동합니다.** 위험한 조항을 표시하고, 조항을 인용해 질문에 답하며, 자신의 Playbook에 맞춰 계약서를 점검하고, 하나씩 승인할 수 있는 수정안을 작성합니다. 클라우드 AI는 유료 선택 기능이며, 여기 적힌 내용 대부분은 제품 자체 페이지에서 나온 것입니다.',
     quickAnswerTop: {
       ko: {
         question: 'Return Editor를 쓰면 내 문서가 컴퓨터 밖으로 나가나요?',
@@ -3504,7 +3617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'PDF, Word, OpenDocument, RTF, HTML 파일을 가져와 편집용 Markdown으로 변환합니다.',
           '비공개 소스이며, 변경 내역은 공개되어 있지만 공개 저장소는 없습니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3586,14 +3699,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '개발사: 개인정보 처리방침에 따르면 폴란드 크라쿠프에 등록된 개인 사업자이며, 등록을 요청한 사람이 개발자입니다.',
-          '작업 흐름: Analyze가 조항을 표시하고, Ask가 인용과 함께 답하고, Fix가 수정안을 제안하고, Returns가 저장된 점검을 실행합니다. 기본 제공 항목은 Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items, Translate입니다.',
+          '작업 흐름: Analyze가 조항을 표시하고, Ask가 인용과 함께 답하고, Fix가 수정안을 제안하고, Playbook Check가 자신의 Playbook에 맞춰 계약서를 점검하고, Returns가 저장된 점검을 실행합니다. 기본 제공 항목은 Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items, Translate입니다.',
           '로컬 엔진: 내장 llama.cpp 서버가 내려받은 모델을 실행하며, 기본 모델은 5.3GB이고 메모리 16GB가 권장됩니다.',
           '요금제: Free(로컬, 계정 불필요)와 Pro(클라우드 AI 추가). 법률 사무소를 겨냥한 Counsel은 발표만 되었고 대기자 명단으로만 받습니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 10일에 확인한 returneditor.ai 페이지와 개발자의 등록 요청에 근거합니다. PromptQuorum은 앱과 위험 표시의 정확도를 테스트하지 않았으며, AI 출력은 법률 자문이 아닙니다.',
+            text: '이 리뷰는 2026년 12월 15일에 확인한 returneditor.ai 페이지와 개발자의 등록 요청에 근거합니다. PromptQuorum은 앱과 위험 표시의 정확도를 테스트하지 않았으며, AI 출력은 법률 자문이 아닙니다.',
           },
         ],
       },
@@ -3622,7 +3735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '항목': 'Windows',
-            '받는 곳': '[다운로드 페이지](https://returneditor.ai/download/): 서명된 설치 프로그램, 관리자 권한 불필요',
+            '받는 곳': '[다운로드 페이지](https://returneditor.ai/download/): Microsoft Store 또는 서명된 .exe, 관리자 권한 불필요',
           },
           {
             '항목': 'Linux',
@@ -3649,7 +3762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '공개되지 않음',
           },
         ],
-        note: '2026년 10월 10일에 확인한 버전은 [변경 내역](https://returneditor.ai/changelog/)에 따른 1.4.1입니다. 새로 서명된 설치 프로그램에서는 Windows SmartScreen이 \'Windows의 PC 보호\' 경고를 표시할 수 있으며, 다운로드 페이지는 \'추가 정보\' 후 \'실행\'을 선택하도록 안내합니다.',
+        note: '2026년 12월 15일에 확인한 최신 버전은 1.6.1(2026년 11월 3일자)이며, [다운로드 페이지](https://returneditor.ai/download/)와 [변경 내역](https://returneditor.ai/changelog/)에 따른 것입니다. 서명 인증서가 아직 새것이어서 서명된 설치 프로그램에서 Windows SmartScreen이 \'Windows의 PC 보호\' 경고를 표시할 수 있으며, 다운로드 페이지는 표시된 게시자가 Michał Jantos일 때만 계속하도록 안내합니다.',
       },
       pricing: {
         id: 'plans-pricing',
@@ -3679,7 +3792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '추가되는 기능': '대기자 명단, 감사 로그, 잠금 모드',
           },
         ],
-        note: '가격은 2026년 10월 10일 [returneditor.ai](https://returneditor.ai/) 표시 기준이며 바뀔 수 있습니다. Counsel은 발표만 되었고 출시되지 않았습니다.',
+        note: '가격은 2026년 12월 15일 [returneditor.ai](https://returneditor.ai/) 표시 기준이며 바뀔 수 있습니다. Counsel은 발표만 되었고 출시되지 않았습니다.',
       },
       features: {
         id: 'key-features',
@@ -3693,6 +3806,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fix.** 본문에 수정안을 제안하며, 수락하거나 거부할 수 있습니다. 선택하기 전에는 아무것도 바뀌지 않습니다.',
           '**Returns.** 저장해 두고 어떤 문서에도 실행할 수 있는 점검입니다. 개발자에 따르면 기본 제공 항목은 Risk Assessment, Plain-Language Notes, Summarize, Extract Key Points, Action Items, Translate이며, 프롬프트를 수정하거나 핵심 날짜 추출 같은 자체 Returns를 만들 수 있습니다. 문서에는 여러 모델 처리 단계를 이어 붙이는 방식이 설명되어 있습니다.',
           '**편집기.** 문서 안의 변수와 수식, Mermaid 차트를 지원하며, 버전 1.3.6부터 차트와 이미지를 유지한 채 PDF와 HTML로 내보냅니다.',
+          '**Playbook Check.** 자신의 Playbook(선호, 수용 가능, 수용 불가 입장을 적은 일반 Markdown 파일)에 맞춰 계약서를 점검하고, 각 판정을 본문 인용으로 뒷받침합니다. 계약서에 없는 조항은 따로 나열됩니다. 개발사에 따르면 이 점검은 개발사 자체 테스트를 통과한 내장 Qwen3.5 35B-A3B 모델로 로컬에서 실행할 수 있으며 32GB 메모리가 필요하고, Pro에서는 클라우드에서도 실행할 수 있습니다. PromptQuorum은 이를 테스트하지 않았습니다.',
+          '**누락된 조항.** 변경 내역에 따르면 버전 1.5.0부터 Risk Assessment는 문서에 아예 없는 조항을 관련 없는 구절에 붙이지 않고 "Not found in the document" 아래에 나열합니다.',
+          '**Document Templates.** 버전 1.6.0부터 재사용 문서와 Playbook을 한곳에 모은 라이브러리가 있습니다. 새 문서는 템플릿에서 시작하고, 자리표시자는 CSV 표로 채워 행마다 문서 하나를 만들 수 있습니다.',
         ],
       },
       localVsCloud: {
@@ -3700,10 +3816,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '로컬 AI와 클라우드 AI',
         content: [
           '**Free 요금제의 AI는 내장 llama.cpp 엔진으로, 내 컴퓨터에서 모델을 실행하며 모델을 내려받은 뒤에는 오프라인에서 작동합니다.** 홈페이지에는 Qwen3.5 9B, Granite 4.1 8B, GPT-OSS 20B, 폴란드어에 특화된 Bielik 11B v3가 나와 있습니다.',
-          '클라우드 AI는 Pro 옵션입니다. 요청은 독일 Hetzner에서 호스팅되는 개발사 프록시를 거쳐 Anthropic으로 전달되며, 개인정보 처리방침에 따르면 최대 7일간 보관되고 학습에는 사용되지 않습니다.',
+          '클라우드 AI는 Pro 옵션입니다. 요청은 독일 Hetzner에서 호스팅되는 개발사 프록시를 거쳐 Anthropic으로 전달됩니다. 개인정보 처리방침에 따르면 프록시는 콘텐츠를 저장하지 않고 서버 로그를 최대 7일간 보관하며, Anthropic은 기본적으로 30일 이내에 요청을 삭제하고 학습에는 사용하지 않습니다.',
         ],
         items: [
           '**하드웨어.** 기본 모델은 5.3GB를 내려받아야 하며, 사이트는 메모리 16GB를 권장합니다.',
+          '**Playbook Check.** 개발사에 따르면 로컬 실행에는 내장 Qwen3.5 35B-A3B 모델과 32GB 메모리를 갖춘 컴퓨터가 필요하며, 선택한 모델이 테스트를 통과하지 못했거나 테스트되지 않았다면 Playbook Check 창에 표시됩니다.',
           '**유휴 동작.** 로컬 모델은 기본적으로 30분간 질문이 없으면 메모리에서 내려가며, 변경 내역에 따르면 설정에서 바꿀 수 있습니다.',
           '**이미지.** 로컬 모델은 아직 이미지를 읽지 못하지만, 클라우드 AI는 채팅과 문서 속 이미지를 읽을 수 있습니다.',
           '**텔레메트리.** 개인정보 처리방침에 따르면 데스크톱 앱에는 클라이언트 측 텔레메트리가 없으며, 무료 앱은 업데이트 확인(끌 수 있음), 동의한 충돌 보고서, 사용자가 보낸 지원 요청에 한해서만 개발사 서버와 통신합니다.',
@@ -3762,6 +3879,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '이점': '클라우드 옵션',
             '실제 사용에서의 의미': 'Pro에서 더 강력한 모델과 이미지 읽기.',
             '한계 / 유의사항': '내용이 내 컴퓨터에서 Anthropic으로 전송됨.',
+          },
+          {
+            '이점': 'Playbook Check',
+            '실제 사용에서의 의미': '자신의 입장에 맞춰 계약서를 점검합니다.',
+            '한계 / 유의사항': '로컬 실행에는 32GB 메모리가 필요하며 여기서는 테스트하지 않았습니다.',
           },
         ],
       },
@@ -3845,22 +3967,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '업데이트는 얼마나 자주 되나요?',
-            a: '변경 내역에는 릴리스가 잦게 올라와 있습니다. Windows 지원은 1.3.4에서 추가되었고, 최신 릴리스 1.4.1은 2026년 10월 9일자입니다.',
+            a: '변경 내역에는 릴리스가 잦게 올라와 있습니다. Windows 지원은 1.3.4에서 추가되었고, 최신 릴리스 1.6.1은 2026년 11월 3일자로 2026년 12월 15일 확인 시점의 가장 최근 항목이었습니다.',
+          },
+          {
+            q: 'Playbook Check는 로컬 AI로 실행되나요?',
+            a: '개발사에 따르면 개발사 자체 테스트를 통과한 내장 Qwen3.5 35B-A3B 모델로 실행할 수 있으며, 32GB 메모리를 갖춘 컴퓨터가 필요합니다. 메모리가 더 작은 컴퓨터에서는 Pro로 클라우드에서 점검을 실행합니다. PromptQuorum은 이를 테스트하지 않았습니다.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
-        content: 'Return Editor는 보통 따로 떨어져 있는 세 가지, 즉 조항 단위 계약서 검토, 출처가 달린 문서 Q&A, 무료 온디바이스 모델을 Mac과 Windows용 앱 하나에 담았습니다. 반면 비공개 소스이고, 제품이 젊으며(Windows 지원은 버전 1.3.4부터), 클라우드 AI는 내용을 Anthropic으로 보내고, 위험 표시의 품질을 포함해 여기서는 어떤 것도 직접 테스트하지 않았습니다. 자신의 계약서를 비공개로 먼저 훑어보고 싶은 사람에게 맞고, 감사 가능한 코드가 필요하다면 [AnythingLLM](/ko/power-local-llm/anythingllm-review)이나 [PrivateGPT](/ko/power-local-llm/privategpt-review)와 비교해 보세요.',
+        content: 'Return Editor는 보통 따로 떨어져 있는 세 가지, 즉 조항 단위 계약서 검토, 출처가 달린 문서 Q&A, 무료 온디바이스 모델을 Mac과 Windows용 앱 하나에 담았습니다. 버전 1.5.0부터는 자신의 Playbook에 맞춰 계약서를 점검하는 Playbook Check도 제공하며, 최신 릴리스 1.6.1은 2026년 11월 3일자입니다. 반면 비공개 소스이고, 제품이 젊으며(Windows 지원은 버전 1.3.4부터), 클라우드 AI는 내용을 Anthropic으로 보내고, 위험 표시의 품질을 포함해 여기서는 어떤 것도 직접 테스트하지 않았습니다. 자신의 계약서를 비공개로 먼저 훑어보고 싶은 사람에게 맞고, 감사 가능한 코드가 필요하다면 [AnythingLLM](/ko/power-local-llm/anythingllm-review)이나 [PrivateGPT](/ko/power-local-llm/privategpt-review)와 비교해 보세요.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Return Editor](https://returneditor.ai/) — 기능, 요금제, 로컬·클라우드 모드. 2026년 10월 10일 확인.',
+          '[Return Editor](https://returneditor.ai/) — 기능, 요금제, 로컬·클라우드 모드. 2026년 12월 15일 확인.',
           '[다운로드 페이지](https://returneditor.ai/download/) — 플랫폼, 설치 프로그램, 버전, 서명 관련 안내.',
-          '[변경 내역](https://returneditor.ai/changelog/) — 버전 1.4.1, 릴리스 날짜, 최근 기능.',
+          '[변경 내역](https://returneditor.ai/changelog/) — 버전 1.6.1, 릴리스 날짜, 최근 기능.',
           '[개인정보 처리방침](https://returneditor.ai/privacy/)과 [보안 페이지](https://returneditor.ai/security/) — 데이터 흐름, 보관 기간, 호스팅.',
           '[문서](https://returneditor.ai/docs/) — 편집기와 AI 기능 개요.',
           '개발자가 이메일로 보낸 등록 요청(앱을 직접 개발한다고 밝힘).',

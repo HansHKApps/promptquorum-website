@@ -22,7 +22,7 @@ export const app: ToolRecord = {
   engine: 'builtin', // bundles its own runtime; optional web search may need the user's own provider key
   license: 'Proprietary (closed source)', // Steam legal notice: © Randolph Smith, all rights reserved; third-party libraries under their own licenses
   price: 'paid', // $9.99 USD one-time on Steam; no subscription; the base-app demo and all three media packs are free
-  hardware: { ramGb: 16, vramGb: 10, cpuOnly: true, variesByModel: true }, // Steam: 16 GB RAM / 20 GB disk minimum, CPU fallback for chat; RTX GPU with 10 GB+ VRAM recommended (12-16 GB+ for video)
+  hardware: { ramGb: 32, vramGb: 10, cpuOnly: true, variesByModel: true }, // Steam (2026-12-15): minimum 8-core CPU, 32 GB RAM, 32 GB disk, RTX 3080 with 10 GB+ VRAM recommended; recommended 64 GB RAM + RTX 3090 24 GB; 12-16 GB+ VRAM for video. CPU inference runtime named in the 2026-12-06 update notes
   stars: null,
   addedDate: '2026-10-09',
   status: 'listed',
@@ -46,13 +46,13 @@ export const app: ToolRecord = {
   // builtInEngine = bundled runtime; fileChat = imports local text/Markdown files; voice = local text-to-speech and speech-to-text.
   // ollama / customEndpoint / mcp stay unset: not documented (MCP is in development per the maker only).
   compare: { builtInEngine: true, fileChat: true, voice: true },
-  lastVerifiedDate: '2026-10-09',
-  lastUpstreamUpdate: '2026-10-12', // Steam update announcement, read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-06', // Steam news post "FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support" (Steam news API), read 2026-12-15; not stale
   lastUpstreamUpdateSource: 'https://store.steampowered.com/news/app/4111530',
   founderReviewedDate: '2026-10-09', // Randolph Smith supplied his own comment and offered a technical review 2026-10-09; drives the amber Founder-reviewed banner + star
   reviewSlug: 'friedrichai-review',
   pqReview: {
-    date: '2026-10-09',
+    date: '2026-12-15',
     version: '1.0',
     versionSourceUrl: 'https://store.steampowered.com/news/app/4111530',
   },

@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // n8n community node package ships MIT separately per n8n's own package rules, but the core LongMemory engine is Apache-2.0, verified 2026-09-18
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // a persistent memory/retrieval store, not an inference engine — it calls out to OpenAI-compatible, Gemini, Bedrock, Ollama, or local HTTP embedding providers rather than running its own model, verified 2026-09-18
-  stars: 4502, // verified via GitHub API 2026-09-18
+  stars: 4631, // verified via GitHub API 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['agent', 'docs', 'build'],
@@ -37,12 +37,12 @@ export const app: ToolRecord = {
     ko: 'Claude Desktop, Copilot, Codex 등 여러 AI 도구에 세션 간 장기 기억을 부여하는 셀프호스팅 영구 메모리 저장소',
   },
   reviewSlug: 'longmemory-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v1.2.3', versionSourceUrl: 'https://github.com/CaviraOSS/LongMemory/releases/tag/v1.2.3' },
+  pqReview: { date: '2026-12-15', version: 'V2.1.3', versionSourceUrl: 'https://github.com/CaviraOSS/LongMemory/releases/tag/V2.1.3' },
   // Comparison attributes: each value verified against the project's official README on 2026-09-25; a missing key = not stated there, never false.
   // visualBuilder false — README's only UIs are a Next.js dashboard and a VS Code extension, neither is a drag-and-drop builder.
   // multiVector false — README describes SQLite-backed local-first storage plus a proprietary "Hydrograph" substrate, no pluggable vector-store backends documented.
   compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-09-20', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-12', // GitHub API (last push 2026-12-12; latest release V2.1.3 on 2026-12-10), read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/CaviraOSS/LongMemory',
 }
