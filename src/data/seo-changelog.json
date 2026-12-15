@@ -106348,5 +106348,30 @@
       "t14": "2026-12-28",
       "t28": "2027-01-11"
     }
+  },
+  {
+    "id": "2ed5f4e0-be1a-4901-b565-8e520735cfc7",
+    "slug": "local-llms/open-webui-review",
+    "date": "2026-12-15T17:59:02.049Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "v0.13.3 / 0.12.x history, 22k forks",
+        "new": "v0.14.0, 0.13.x/0.14.0 features, WEBUI_SECRET_KEY + image tags, 23k forks (title/meta unchanged)"
+      }
+    ],
+    "queries": [
+      "open webui",
+      "openwebui",
+      "open web ui"
+    ],
+    "baseline": {
+      "position": 7.96,
+      "impressions": 18845,
+      "clicks": 37,
+      "ctr": 0.0019633855133987794,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
   }
 ]
