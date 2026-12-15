@@ -38155,7 +38155,7 @@
     "title": "KoboldCpp Review: One File, No Install, Built for Roleplay",
     "excerpt": "KoboldCpp (also Kobold CPP, koboldcpp.exe) is a free one-file local LLM app. Download links, system requirements and which GGUF models fit 4-48 GB VRAM.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38164,7 +38164,7 @@
     "title": "KoboldCpp-Rezension: Eine Datei, keine Installation, für Rollenspiel gebaut",
     "excerpt": "KoboldCpp (auch Kobold CPP, koboldcpp.exe): kostenlose Ein-Datei-App für lokale LLMs. Download-Links, Systemanforderungen, passende GGUF-Modelle je VRAM.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/de/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38173,7 +38173,7 @@
     "title": "KoboldCpp: un seul fichier, aucune installation, pensé pour le jeu de rôle",
     "excerpt": "KoboldCpp (ou Kobold CPP, koboldcpp.exe) : appli LLM locale gratuite en un fichier. Téléchargement, prérequis et modèles GGUF adaptés à votre VRAM.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/fr/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38182,7 +38182,7 @@
     "title": "KoboldCpp レビュー：単一ファイル、インストール不要、ロールプレイ特化",
     "excerpt": "KoboldCpp(koboldcpp.exe)はllama.cpp系の無料・単一ファイルLLMアプリです。ダウンロード先、動作要件、VRAM容量別に動かせるGGUFモデルの目安を解説します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/ja/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38191,7 +38191,7 @@
     "title": "KoboldCpp 评测:单文件、免安装,专为角色扮演打造",
     "excerpt": "KoboldCpp（koboldcpp.exe）是免费的单文件本地LLM应用。介绍下载方式、系统要求，以及不同显存容量可运行的GGUF模型大小。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/zh/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38200,7 +38200,7 @@
     "title": "KoboldCpp: un solo archivo, sin instalación, pensado para el rol",
     "excerpt": "KoboldCpp (o Kobold CPP, koboldcpp.exe): app de LLM local gratuita de un archivo. Enlaces de descarga, requisitos y qué modelos GGUF caben según tu VRAM.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/es/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38209,7 +38209,7 @@
     "title": "KoboldCpp: um arquivo só, sem instalação, feito para roleplay",
     "excerpt": "KoboldCpp (ou Kobold CPP, koboldcpp.exe): app de LLM local gratuito de arquivo único. Links de download, requisitos e quais modelos GGUF cabem na sua VRAM.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/pt/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38218,7 +38218,7 @@
     "title": "مراجعة KoboldCpp: ملف واحد، بلا تثبيت، مصمم للعب الأدوار",
     "excerpt": "KoboldCpp (وkoboldcpp.exe): تطبيق مجاني بملف واحد لتشغيل نماذج LLM محليًا. روابط التحميل ومتطلبات التشغيل والنماذج المناسبة لكل حجم VRAM.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/ar/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -38227,7 +38227,7 @@
     "title": "KoboldCpp 리뷰: 파일 하나, 설치 불필요, 롤플레이 특화",
     "excerpt": "KoboldCpp(koboldcpp.exe)는 무료 단일 파일 로컬 LLM 앱입니다. 다운로드 링크, 시스템 요구 사양, VRAM 용량별로 맞는 GGUF 모델 크기를 안내합니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-15",
     "url": "/ko/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },

@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -106910,6 +106910,33 @@
       "cursor 후기"
     ],
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7b3be401-23db-428e-a6ef-33831a8b47dd",
+    "slug": "/power-local-llm/koboldcpp-review",
+    "date": "2026-12-15T18:42:18.802Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs",
+        "new": "14 FAQs (+default address/API, fake sites)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-15 (data-free for meta: GSC queries are brand/typo/exe/download, already covered, title+meta NO CHANGE). Added API/integrations section + 2 FAQs (default address, fake sites); v1.124.2 -> v1.126.2; GSC 28d: 8,934 impr, 15 clicks, pos 8.6.",
+    "queries": [
+      "koboldcpp.exe",
+      "what is koboldcpp",
+      "download koboldcpp",
+      "koboldcpp_nocuda.exe"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 8934,
+      "clicks": 15,
+      "ctr": 0.0016789791806581598,
+      "period": "28d to 2026-12-15"
+    },
     "deployedAt": null
   }
 ]

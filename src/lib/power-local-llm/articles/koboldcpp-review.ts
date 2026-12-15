@@ -7,9 +7,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-en.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Roleplay and story-writing users who want a zero-install local LLM app with a bundled editor, and anyone comparing single-file inference engines to Ollama, LM Studio, or raw llama.cpp',
     primaryTerm: 'KoboldCpp',
@@ -30,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Is KoboldCpp still maintained, and what does it actually add over llama.cpp?',
-        answer: 'Yes — KoboldCpp ships frequent releases (latest: v1.124.2, released 31 October 2026; last upstream update: 13 November 2026) from its GitHub repository. It adds a bundled KoboldAI Lite web UI with story-editing and roleplay tools, a single-file zero-install distribution, and built-in image generation and speech-to-text, none of which bare llama.cpp provides on its own.',
+        answer: 'Yes — KoboldCpp ships frequent releases (latest: v1.126.2, released 4 December 2026; last upstream update: 6 December 2026) from its GitHub repository. It adds a bundled KoboldAI Lite web UI with story-editing and roleplay tools, a single-file zero-install distribution, and built-in image generation and speech-to-text, none of which bare llama.cpp provides on its own.',
         bullets: [
           'Single executable file — no installer, no Python, no Docker',
           'License: AGPL 3.0 (copyleft); built on llama.cpp (MIT) underneath',
@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GPU backends: CUDA, Vulkan (recommended for AMD), rolling ROCm build for Linux, CPU-only',
           'Also includes Stable Diffusion image generation and Whisper speech-to-text',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -49,6 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite: The Bundled Interface', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'How to Download and Run KoboldCpp', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'GPU and Hardware Support', anchor: 'koboldcpp-hardware-support' },
+      { label: 'How Do Other Apps Connect to KoboldCpp?', anchor: 'koboldcpp-api-integrations' },
       { label: 'Which Models Fit Your VRAM in KoboldCpp?', anchor: 'koboldcpp-models-per-vram' },
       { label: 'Who Should Use KoboldCpp', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp vs. Alternatives', anchor: 'koboldcpp-vs-alternatives' },
@@ -73,6 +74,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'KoboldAI Lite, the bundled web interface, is built for story writing and roleplay: editable output, memory/world-info fields, and multiple chat/adventure modes',
           'GPU acceleration via CUDA (NVIDIA) or Vulkan (cross-vendor, recommended path for AMD); a rolling ROCm build exists for Linux; CPU-only also fully supported',
           'Also bundles Stable Diffusion image generation and Whisper speech-to-text in the same executable',
+          'Per its README, also covers video, text-to-speech and music generation, MCP server support and an integrated agent, each with its own compatible model files',
         ],
         callouts: [
           { type: 'note', text: 'The KoboldCpp README says to trust only the official release binaries on its GitHub Releases page. A file with the same name hosted elsewhere cannot be verified as the genuine build.' },
@@ -95,7 +97,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': 'Source code', 'Where to get it': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { 'Platform': 'Website', 'Where to get it': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'Windows needs only a double-click on the .exe; Linux and macOS files must be made executable (chmod +x) and started from a terminal, and macOS may block the first launch. The website points to the same GitHub Releases page for downloads. No privacy-policy page was found on koboldcpp.net on 2 November 2026.',
+        note: 'Windows needs only a double-click on the .exe; Linux and macOS files must be made executable (chmod +x) and started from a terminal, and macOS may block the first launch. The website points to the same GitHub Releases page for downloads. No privacy-policy page was found on koboldcpp.net on 15 December 2026.',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -116,7 +118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**KoboldCpp is a free, single-file program that runs GGUF-format language models locally, built on top of the llama.cpp inference engine and maintained by a pseudonymous developer known as LostRuins.** It descends from the original KoboldAI project's interface conventions, adapted to run on llama.cpp's backend instead of a Python-based inference stack.",
           'The project is hosted at [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) and released under the GNU Affero General Public License version 3 (AGPL 3.0) — a copyleft license, distinct from the permissive MIT license llama.cpp itself uses underneath. Releases ship frequently.',
-          'The latest release is [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2), published on 31 October 2026, and the repository\'s last upstream update was on 13 November 2026. The v1.124 series adds a subset of text-to-speech models and YuE2 music generation integrated from audio.cpp. Earlier releases, including v1.123.1 (13 October 2026), are listed on the [Releases page](https://github.com/LostRuins/koboldcpp/releases). The name is often typed as Kobold CPP, kobold.cpp or koboldccp — all of these refer to the same project.',
+          'The latest release is [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), published on 4 December 2026, and the repository\'s last upstream update was on 6 December 2026. According to the release notes, v1.126.2 adds upstream support for new text models, a full backup and restore function for the web interface, and a security rule that MCP configuration files can only be loaded from disk, not from a remote URL. Earlier releases, including v1.125.1 (215 December 2026) and v1.124.2 (31 October 2026), are listed on the [Releases page](https://github.com/LostRuins/koboldcpp/releases). The name is often typed as Kobold CPP, kobold.cpp or koboldccp — all of these refer to the same project.',
         ],
         items: [
           'Distributed as one executable per platform — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -167,6 +169,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Older hardware — the oldpc build targets CUDA 11 and AVX1-only CPUs for machines that cannot run the modern default build',
           'CPU-only — the nocuda build runs with no GPU at all, at reduced speed relative to GPU-accelerated inference',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: 'How Do Other Apps Connect to KoboldCpp?',
+        content: '**KoboldCpp serves its own KoboldAI API plus OpenAI-compatible endpoints on port 5001 by default, so other apps can use it as a local backend.** The README lists these addresses and APIs.',
+        items: [
+          'KoboldAI Lite web UI and default API base: `http://localhost:5001`',
+          'OpenAI-compatible API: `http://localhost:5001/v1`',
+          'Interactive API documentation: `http://localhost:5001/api`',
+          'Further APIs the README lists: KoboldAI, OpenAI, Anthropic, Ollama, AUTOMATIC1111, ComfyUI and XTTS',
+          'Beyond text, the README describes image, video, speech and music generation, tool calling, MCP server support and an integrated KoboldCpp Agent; each non-text feature needs its own compatible model file',
+        ],
+        note: 'Source: the [KoboldCpp README](https://github.com/LostRuins/koboldcpp). A custom `--port` changes the address, and the other app must be set to a compatible API type. PromptQuorum has not tested these integrations.',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -268,6 +283,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Is KoboldCpp good for production or multi-user serving?', a: 'No, that is not its design goal. KoboldCpp is built for single-user local use with a rich writing interface; for multi-user, high-concurrency production serving, vLLM or NVIDIA TensorRT-LLM are the appropriate tools.' },
           { q: 'How is KoboldCpp different from Ollama?', a: 'Both run on top of llama.cpp, but Ollama focuses on a minimal CLI and model registry with no bundled UI, while KoboldCpp ships a full browser-based writing and roleplay interface (KoboldAI Lite) inside the same single executable.' },
           { q: 'Is KoboldCpp safe to download?', a: 'KoboldCpp\'s source code is public under AGPL 3.0, and the project names the GitHub Releases page as its official download location; its website also warns about fake sites. PromptQuorum has not audited the code or scanned the binaries, so download only from the project\'s official locations (GitHub Releases, or the links in its release notes) and treat any other source as unverified.' },
+          { q: 'What address does KoboldCpp use, and how do other apps connect to it?', a: 'According to the README, the KoboldAI Lite web UI and the default API are at `http://localhost:5001`, and the OpenAI-compatible API is at `http://localhost:5001/v1`. In the other app, choose an OpenAI-compatible (or another supported) API type and point it at that address; a custom `--port` changes it.' },
+          { q: 'Are there fake KoboldCpp websites?', a: 'Yes, according to the project. The KoboldCpp README warns that look-alike sites on other domains (it names two) are malicious and not affiliated with the project, and says to trust only the release binaries on [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest) and the official website [koboldcpp.net](https://koboldcpp.net).' },
         ],
       },
       sources: {
@@ -276,7 +293,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'LostRuins/koboldcpp on GitHub', description: 'The source repository, AGPL 3.0 license file, and README with feature list and build variants.' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: 'The download location the project names as official, with per-platform and per-GPU-backend build variants; the release notes also link a rolling ROCm build.' },
-          { url: 'https://koboldcpp.net', title: 'KoboldCpp website', description: 'The official project website; it points to GitHub Releases for downloads and has a "staying safe" page. No privacy-policy page was found on 2 November 2026.' },
+          { url: 'https://koboldcpp.net', title: 'KoboldCpp website', description: 'The official project website; it points to GitHub Releases for downloads and has a "staying safe" page. No privacy-policy page was found on 15 December 2026.' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: staying safe', description: 'The project\'s own guide on trusting only official downloads; the README links it from its phishing warning.' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'KoboldCpp Wiki', description: 'Official documentation covering setup, GPU backend selection, and KoboldAI Lite usage.' },
         ],
       },
@@ -296,9 +314,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-de.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Rollenspiel- und Story-Schreiber, die eine installationsfreie lokale LLM-App mit integriertem Editor suchen, sowie alle, die Single-File-Inferenz-Engines mit Ollama, LM Studio oder rohem llama.cpp vergleichen',
     primaryTerm: 'KoboldCpp',
@@ -319,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Wird KoboldCpp noch gepflegt, und was bringt es gegenüber llama.cpp zusätzlich?',
-        answer: 'Ja — KoboldCpp veröffentlicht regelmäßig Releases (aktuell v1.124.2, veröffentlicht am 31. Oktober 2026; letztes Upstream-Update: 13. November 2026) im GitHub-Repository. Es bringt eine gebündelte KoboldAI-Lite-Weboberfläche mit Story- und Rollenspiel-Editier-Tools, eine installationsfreie Single-File-Distribution sowie eingebaute Bildgenerierung und Sprache-zu-Text mit — nichts davon bietet reines llama.cpp von sich aus.',
+        answer: 'Ja — KoboldCpp veröffentlicht regelmäßig Releases (aktuell v1.126.2, veröffentlicht am 4. Dezember 2026; letztes Upstream-Update: 6. Dezember 2026) im GitHub-Repository. Es bringt eine gebündelte KoboldAI-Lite-Weboberfläche mit Story- und Rollenspiel-Editier-Tools, eine installationsfreie Single-File-Distribution sowie eingebaute Bildgenerierung und Sprache-zu-Text mit — nichts davon bietet reines llama.cpp von sich aus.',
         bullets: [
           'Einzelne ausführbare Datei — kein Installer, kein Python, kein Docker',
           'Lizenz: AGPL 3.0 (Copyleft); baut im Hintergrund auf llama.cpp (MIT) auf',
@@ -327,7 +345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GPU-Backends: CUDA, Vulkan (empfohlen für AMD), rollierender ROCm-Build für Linux, reiner CPU-Betrieb',
           'Enthält zudem Stable-Diffusion-Bildgenerierung und Whisper-Sprache-zu-Text',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -338,6 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite: Die integrierte Oberfläche', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'KoboldCpp herunterladen und starten', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'GPU- und Hardware-Unterstützung', anchor: 'koboldcpp-hardware-support' },
+      { label: 'Wie verbinden sich andere Apps mit KoboldCpp?', anchor: 'koboldcpp-api-integrations' },
       { label: 'Welche Modelle passen in Ihren VRAM bei KoboldCpp?', anchor: 'koboldcpp-models-per-vram' },
       { label: 'Für wen eignet sich KoboldCpp?', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp vs. Alternativen', anchor: 'koboldcpp-vs-alternatives' },
@@ -362,6 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'KoboldAI Lite, die integrierte Weboberfläche, ist für Story-Schreiben und Rollenspiel gebaut: editierbare Ausgabe, Memory-/World-Info-Felder und mehrere Chat-/Adventure-Modi',
           'GPU-Beschleunigung über CUDA (NVIDIA) oder Vulkan (herstellerübergreifend, empfohlener Weg für AMD); ein rollierender ROCm-Build existiert für Linux; reiner CPU-Betrieb ebenfalls vollständig unterstützt',
           'Enthält zudem Stable-Diffusion-Bildgenerierung und Whisper-Sprache-zu-Text in derselben ausführbaren Datei',
+          'Laut README außerdem Video-, Text-to-Speech- und Musikgenerierung, MCP-Server-Unterstützung und ein integrierter Agent, jeweils mit eigenen kompatiblen Modelldateien',
         ],
         callouts: [
           { type: 'note', text: 'Laut KoboldCpp-README sind nur die offiziellen Release-Binaries auf der GitHub-Releases-Seite vertrauenswürdig. Eine gleichnamige Datei auf einer anderen Seite lässt sich nicht als echter Build verifizieren.' },
@@ -384,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': 'Quellcode', 'Bezugsquelle': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { 'Plattform': 'Website', 'Bezugsquelle': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'Unter Windows genügt ein Doppelklick auf die .exe; Linux- und macOS-Dateien müssen ausführbar gemacht (chmod +x) und im Terminal gestartet werden, und macOS blockiert den ersten Start unter Umständen. Die Website verweist für Downloads auf dieselbe GitHub-Releases-Seite. Auf koboldcpp.net wurde am 2. November 2026 keine Datenschutzerklärung gefunden.',
+        note: 'Unter Windows genügt ein Doppelklick auf die .exe; Linux- und macOS-Dateien müssen ausführbar gemacht (chmod +x) und im Terminal gestartet werden, und macOS blockiert den ersten Start unter Umständen. Die Website verweist für Downloads auf dieselbe GitHub-Releases-Seite. Auf koboldcpp.net wurde am 15. Dezember 2026 keine Datenschutzerklärung gefunden.',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -405,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp ist ein kostenloses Ein-Datei-Programm, das GGUF-Sprachmodelle lokal ausführt, aufgebaut auf der llama.cpp-Inferenz-Engine und gepflegt von einem pseudonymen Entwickler namens LostRuins.** Es stammt von den Oberflächen-Konventionen des ursprünglichen KoboldAI-Projekts ab, angepasst für den Betrieb auf llama.cpps Backend statt eines Python-basierten Inferenz-Stacks.',
           'Das Projekt liegt unter [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) und steht unter der GNU Affero General Public License Version 3 (AGPL 3.0) — einer Copyleft-Lizenz, die sich von der freizügigen MIT-Lizenz unterscheidet, die llama.cpp selbst im Hintergrund verwendet. Releases erscheinen häufig.',
-          'Die aktuelle Version ist [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2) vom 31. Oktober 2026; das letzte Upstream-Update des Repositorys erfolgte am 13. November 2026. Die Serie v1.124 ergänzt eine Auswahl an Text-to-Speech-Modellen und die YuE2-Musikgenerierung, die aus audio.cpp übernommen wurden. Frühere Releases, darunter v1.123.1 (13. Oktober 2026), stehen auf der [Releases-Seite](https://github.com/LostRuins/koboldcpp/releases). Der Name wird oft als Kobold CPP, kobold.cpp oder koboldccp geschrieben — gemeint ist stets dasselbe Projekt.',
+          'Die aktuelle Version ist [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2) vom 4. Dezember 2026; das letzte Upstream-Update des Repositorys erfolgte am 6. Dezember 2026. Laut Release Notes ergänzt v1.126.2 Upstream-Unterstützung für neue Textmodelle, eine vollständige Sicherung und Wiederherstellung der Weboberfläche sowie eine Sicherheitsregel, nach der MCP-Konfigurationsdateien nur von der Festplatte, nicht von einer entfernten URL geladen werden. Frühere Releases, darunter v1.125.1 (215. Dezember 2026) und v1.124.2 (31. Oktober 2026), stehen auf der [Releases-Seite](https://github.com/LostRuins/koboldcpp/releases). Der Name wird oft als Kobold CPP, kobold.cpp oder koboldccp geschrieben — gemeint ist stets dasselbe Projekt.',
         ],
         items: [
           'Als eine ausführbare Datei je Plattform verteilt — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -456,6 +476,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ältere Hardware — der oldpc-Build richtet sich an CUDA 11 und reine AVX1-CPUs für Rechner, die den modernen Standard-Build nicht ausführen können',
           'Nur CPU — der nocuda-Build läuft komplett ohne GPU, mit reduzierter Geschwindigkeit gegenüber GPU-beschleunigter Inferenz',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: 'Wie verbinden sich andere Apps mit KoboldCpp?',
+        content: '**KoboldCpp stellt standardmäßig auf Port 5001 eine eigene KoboldAI-API und OpenAI-kompatible Endpunkte bereit, sodass andere Apps es als lokales Backend nutzen können.** Das README nennt diese Adressen und Schnittstellen.',
+        items: [
+          'KoboldAI-Lite-Weboberfläche und Standard-API-Basis: `http://localhost:5001`',
+          'OpenAI-kompatible API: `http://localhost:5001/v1`',
+          'Interaktive API-Dokumentation: `http://localhost:5001/api`',
+          'Weitere im README genannte APIs: KoboldAI, OpenAI, Anthropic, Ollama, AUTOMATIC1111, ComfyUI und XTTS',
+          'Über Text hinaus beschreibt das README Bild-, Video-, Sprach- und Musikgenerierung, Tool Calling, MCP-Server-Unterstützung und einen integrierten KoboldCpp Agent; jede Funktion außer Text braucht eine eigene kompatible Modelldatei',
+        ],
+        note: 'Quelle: das [KoboldCpp-README](https://github.com/LostRuins/koboldcpp). Ein eigener `--port` ändert die Adresse; in der anderen App muss ein kompatibler API-Typ eingestellt sein. PromptQuorum hat diese Integrationen nicht getestet.',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -557,6 +590,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Eignet sich KoboldCpp für Produktion oder Multi-User-Betrieb?', a: 'Nein, das ist nicht das Designziel. KoboldCpp ist für Einzelnutzer-Betrieb mit reichhaltiger Schreiboberfläche gebaut; für Multi-User-Produktions-Serving mit hoher Nebenläufigkeit sind vLLM oder NVIDIA TensorRT-LLM die passenden Werkzeuge.' },
           { q: 'Worin unterscheidet sich KoboldCpp von Ollama?', a: 'Beide bauen auf llama.cpp auf, aber Ollama setzt auf eine minimale CLI und Modell-Registry ohne integrierte Oberfläche, während KoboldCpp eine vollständige browserbasierte Schreib- und Rollenspiel-Oberfläche (KoboldAI Lite) in derselben ausführbaren Datei mitbringt.' },
           { q: 'Ist der Download von KoboldCpp sicher?', a: 'Der Quellcode von KoboldCpp ist unter AGPL 3.0 öffentlich, und das Projekt nennt die GitHub-Releases-Seite als offizielle Download-Quelle; auch die Website warnt vor gefälschten Seiten. PromptQuorum hat weder den Code geprüft noch die Binärdateien gescannt — laden Sie daher nur von den offiziellen Quellen des Projekts herunter (GitHub Releases oder die in den Release Notes verlinkten Links) und behandeln Sie jede andere Quelle als nicht verifiziert.' },
+          { q: 'Welche Adresse nutzt KoboldCpp, und wie verbinden sich andere Apps?', a: 'Laut README liegen die KoboldAI-Lite-Weboberfläche und die Standard-API unter `http://localhost:5001`, die OpenAI-kompatible API unter `http://localhost:5001/v1`. Wählen Sie in der anderen App einen OpenAI-kompatiblen (oder anderen unterstützten) API-Typ und tragen Sie diese Adresse ein; ein eigener `--port` ändert sie.' },
+          { q: 'Gibt es gefälschte KoboldCpp-Websites?', a: 'Ja, laut Projekt. Das KoboldCpp-README warnt vor Look-alike-Seiten auf anderen Domains (es nennt zwei), die bösartig seien und nicht zum Projekt gehörten, und empfiehlt, nur den Release-Binaries auf [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest) und der offiziellen Website [koboldcpp.net](https://koboldcpp.net) zu vertrauen.' },
         ],
       },
       sources: {
@@ -565,7 +600,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'LostRuins/koboldcpp auf GitHub', description: 'Das Quellcode-Repository, die AGPL-3.0-Lizenzdatei und das README mit Funktionsliste und Build-Varianten.' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: 'Die vom Projekt als offiziell genannte Download-Quelle, mit Build-Varianten je Plattform und GPU-Backend; die Release Notes verlinken zusätzlich einen rollierenden ROCm-Build.' },
-          { url: 'https://koboldcpp.net', title: 'KoboldCpp-Website', description: 'Die offizielle Projekt-Website; sie verweist für Downloads auf GitHub Releases und hat eine „Staying safe“-Seite. Am 2. November 2026 wurde keine Datenschutzerklärung gefunden.' },
+          { url: 'https://koboldcpp.net', title: 'KoboldCpp-Website', description: 'Die offizielle Projekt-Website; sie verweist für Downloads auf GitHub Releases und hat eine „Staying safe“-Seite. Am 15. Dezember 2026 wurde keine Datenschutzerklärung gefunden.' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: Staying safe', description: 'Der projekteigene Leitfaden dazu, nur offiziellen Downloads zu vertrauen; das README verlinkt ihn in seiner Phishing-Warnung.' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'KoboldCpp Wiki', description: 'Offizielle Dokumentation zu Einrichtung, GPU-Backend-Auswahl und Nutzung von KoboldAI Lite.' },
         ],
       },
@@ -585,9 +621,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-fr.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Utilisateurs de jeu de rôle et d\'écriture narrative cherchant une application LLM locale sans installation avec éditeur intégré, et toute personne comparant les moteurs d\'inférence monofichiers à Ollama, LM Studio ou llama.cpp brut',
     primaryTerm: 'KoboldCpp',
@@ -608,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'KoboldCpp est-il toujours maintenu, et qu\'apporte-t-il vraiment de plus que llama.cpp ?',
-        answer: 'Oui — KoboldCpp publie des versions fréquentes (dernière : v1.124.2, publiée le 31 octobre 2026 ; dernière mise à jour du projet : 13 novembre 2026) sur son dépôt GitHub. Il ajoute une interface web KoboldAI Lite intégrée avec des outils d\'écriture et de jeu de rôle, une distribution monofichier sans installation, ainsi que la génération d\'images et la transcription vocale intégrées — rien de tout cela n\'existe dans llama.cpp seul.',
+        answer: 'Oui — KoboldCpp publie des versions fréquentes (dernière : v1.126.2, publiée le 4 décembre 2026 ; dernière mise à jour du projet : 6 décembre 2026) sur son dépôt GitHub. Il ajoute une interface web KoboldAI Lite intégrée avec des outils d\'écriture et de jeu de rôle, une distribution monofichier sans installation, ainsi que la génération d\'images et la transcription vocale intégrées — rien de tout cela n\'existe dans llama.cpp seul.',
         bullets: [
           'Un seul exécutable — pas d\'installateur, pas de Python, pas de Docker',
           'Licence : AGPL 3.0 (copyleft) ; construit sur llama.cpp (MIT) en arrière-plan',
@@ -616,7 +652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Backends GPU : CUDA, Vulkan (recommandé pour AMD), build ROCm évolutif pour Linux, fonctionnement CPU seul',
           'Inclut aussi la génération d\'images Stable Diffusion et la transcription vocale Whisper',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -627,6 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite : l\'interface intégrée', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'Télécharger et lancer KoboldCpp', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'Support GPU et matériel', anchor: 'koboldcpp-hardware-support' },
+      { label: 'Comment les autres applications se connectent-elles à KoboldCpp ?', anchor: 'koboldcpp-api-integrations' },
       { label: 'Quels modèles tiennent dans votre VRAM avec KoboldCpp ?', anchor: 'koboldcpp-models-per-vram' },
       { label: 'À qui s\'adresse KoboldCpp ?', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp face aux alternatives', anchor: 'koboldcpp-vs-alternatives' },
@@ -651,6 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'KoboldAI Lite, l\'interface web intégrée, est pensée pour l\'écriture narrative et le jeu de rôle : sortie éditable, champs mémoire/world-info et plusieurs modes chat/aventure',
           'Accélération GPU via CUDA (NVIDIA) ou Vulkan (multi-fournisseurs, voie recommandée pour AMD) ; un build ROCm évolutif existe pour Linux ; le fonctionnement CPU seul est aussi pleinement pris en charge',
           'Intègre aussi la génération d\'images Stable Diffusion et la transcription vocale Whisper dans le même exécutable',
+          'D\'après son README, couvre aussi la génération de vidéo, la synthèse vocale et la musique, la prise en charge de serveurs MCP et un agent intégré, chacun avec ses propres fichiers de modèle compatibles',
         ],
         callouts: [
           { type: 'note', text: 'Le README de KoboldCpp indique de ne faire confiance qu\'aux binaires officiels de la page GitHub Releases. Un fichier portant le même nom hébergé ailleurs ne peut pas être vérifié comme le build authentique.' },
@@ -673,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': 'Code source', 'Où le trouver': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { 'Plateforme': 'Site web', 'Où le trouver': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'Sous Windows, un double-clic sur le .exe suffit ; les fichiers Linux et macOS doivent être rendus exécutables (chmod +x) et lancés depuis un terminal, et macOS peut bloquer le premier lancement. Le site web renvoie vers la même page Releases GitHub pour les téléchargements. Aucune page de politique de confidentialité n\'a été trouvée sur koboldcpp.net le 2 novembre 2026.',
+        note: 'Sous Windows, un double-clic sur le .exe suffit ; les fichiers Linux et macOS doivent être rendus exécutables (chmod +x) et lancés depuis un terminal, et macOS peut bloquer le premier lancement. Le site web renvoie vers la même page Releases GitHub pour les téléchargements. Aucune page de politique de confidentialité n\'a été trouvée sur koboldcpp.net le 15 décembre 2026.',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -694,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp est un programme gratuit en un seul fichier qui fait tourner localement des modèles de langage au format GGUF, construit sur le moteur d\'inférence llama.cpp et maintenu par un développeur pseudonyme connu sous le nom de LostRuins.** Il hérite des conventions d\'interface du projet KoboldAI original, adaptées pour fonctionner sur le backend de llama.cpp plutôt que sur une pile d\'inférence Python.',
           'Le projet est hébergé sur [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) et publié sous licence GNU Affero General Public License version 3 (AGPL 3.0) — une licence copyleft, distincte de la licence MIT permissive utilisée par llama.cpp lui-même en arrière-plan. Les versions sortent fréquemment.',
-          'La dernière version est la [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2), publiée le 31 octobre 2026 ; la dernière mise à jour du dépôt date du 13 novembre 2026. La série v1.124 ajoute une sélection de modèles de synthèse vocale et la génération musicale YuE2, intégrées depuis audio.cpp. Les versions précédentes, dont la v1.123.1 (13 octobre 2026), figurent sur la [page Releases](https://github.com/LostRuins/koboldcpp/releases). Le nom est souvent écrit Kobold CPP, kobold.cpp ou koboldccp — il s\'agit toujours du même projet.',
+          'La dernière version est la [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), publiée le 4 décembre 2026 ; la dernière mise à jour du dépôt date du 6 décembre 2026. D\'après les notes de version, la v1.126.2 ajoute la prise en charge amont de nouveaux modèles de texte, une sauvegarde et une restauration complètes de l\'interface web, ainsi qu\'une règle de sécurité : les fichiers de configuration MCP ne peuvent être chargés que depuis le disque, pas depuis une URL distante. Les versions précédentes, dont la v1.125.1 (215 décembre 2026) et la v1.124.2 (31 octobre 2026), figurent sur la [page Releases](https://github.com/LostRuins/koboldcpp/releases). Le nom est souvent écrit Kobold CPP, kobold.cpp ou koboldccp — il s\'agit toujours du même projet.',
         ],
         items: [
           'Distribué comme un exécutable par plateforme — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -745,6 +783,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Matériel ancien — le build oldpc cible CUDA 11 et les CPU AVX1 uniquement, pour les machines incapables d\'exécuter le build standard moderne',
           'CPU seul — le build nocuda fonctionne sans aucun GPU, à vitesse réduite par rapport à l\'inférence accélérée par GPU',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: 'Comment les autres applications se connectent-elles à KoboldCpp ?',
+        content: '**Par défaut, KoboldCpp expose sur le port 5001 sa propre API KoboldAI ainsi que des points d\'accès compatibles OpenAI ; d\'autres applications peuvent donc l\'utiliser comme backend local.** Le README indique ces adresses et ces API.',
+        items: [
+          'Interface web KoboldAI Lite et base de l\'API par défaut : `http://localhost:5001`',
+          'API compatible OpenAI : `http://localhost:5001/v1`',
+          'Documentation interactive de l\'API : `http://localhost:5001/api`',
+          'Autres API citées dans le README : KoboldAI, OpenAI, Anthropic, Ollama, AUTOMATIC1111, ComfyUI et XTTS',
+          'Au-delà du texte, le README décrit la génération d\'images, de vidéo, de voix et de musique, l\'appel d\'outils, la prise en charge de serveurs MCP et un agent KoboldCpp intégré ; chaque fonction hors texte exige son propre fichier de modèle compatible',
+        ],
+        note: 'Source : le [README de KoboldCpp](https://github.com/LostRuins/koboldcpp). Un `--port` personnalisé change l\'adresse, et l\'autre application doit être réglée sur un type d\'API compatible. PromptQuorum n\'a pas testé ces intégrations.',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -846,6 +897,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'KoboldCpp convient-il à la production ou au multi-utilisateurs ?', a: 'Non, ce n\'est pas son objectif de conception. KoboldCpp est construit pour un usage local mono-utilisateur avec une interface d\'écriture riche ; pour un service de production multi-utilisateurs à forte concurrence, vLLM ou NVIDIA TensorRT-LLM sont les outils appropriés.' },
           { q: 'Quelle est la différence entre KoboldCpp et Ollama ?', a: 'Les deux reposent sur llama.cpp, mais Ollama mise sur une CLI minimale et un registre de modèles sans interface intégrée, tandis que KoboldCpp embarque une interface complète d\'écriture et de jeu de rôle dans le navigateur (KoboldAI Lite) au sein du même exécutable unique.' },
           { q: 'Télécharger KoboldCpp est-il sûr ?', a: 'Le code source de KoboldCpp est public sous licence AGPL 3.0, et le projet désigne la page Releases de GitHub comme source de téléchargement officielle ; son site web met aussi en garde contre les faux sites. PromptQuorum n\'a ni audité le code ni analysé les binaires : téléchargez uniquement depuis les sources officielles du projet (GitHub Releases ou les liens de ses notes de version) et considérez toute autre source comme non vérifiée.' },
+          { q: 'Quelle adresse KoboldCpp utilise-t-il et comment d\'autres applications s\'y connectent-elles ?', a: 'D\'après le README, l\'interface web KoboldAI Lite et l\'API par défaut se trouvent à `http://localhost:5001`, l\'API compatible OpenAI à `http://localhost:5001/v1`. Dans l\'autre application, choisissez un type d\'API compatible OpenAI (ou un autre type pris en charge) et indiquez cette adresse ; un `--port` personnalisé la modifie.' },
+          { q: 'Existe-t-il de faux sites KoboldCpp ?', a: 'Oui, selon le projet. Le README de KoboldCpp met en garde contre des sites imitateurs sur d\'autres domaines (il en nomme deux), qualifiés de malveillants et sans lien avec le projet, et recommande de ne faire confiance qu\'aux binaires de [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest) et au site officiel [koboldcpp.net](https://koboldcpp.net).' },
         ],
       },
       sources: {
@@ -854,7 +907,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'LostRuins/koboldcpp sur GitHub', description: 'Le dépôt source, le fichier de licence AGPL 3.0 et le README avec la liste des fonctionnalités et les variantes de build.' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: 'La source de téléchargement que le projet désigne comme officielle, avec des variantes de build par plateforme et par backend GPU ; les notes de version renvoient aussi vers un build ROCm en rolling release.' },
-          { url: 'https://koboldcpp.net', title: 'Site web de KoboldCpp', description: 'Le site officiel du projet ; il renvoie vers GitHub Releases pour les téléchargements et propose une page « staying safe ». Aucune page de politique de confidentialité n\'a été trouvée le 2 novembre 2026.' },
+          { url: 'https://koboldcpp.net', title: 'Site web de KoboldCpp', description: 'Le site officiel du projet ; il renvoie vers GitHub Releases pour les téléchargements et propose une page « staying safe ». Aucune page de politique de confidentialité n\'a été trouvée le 15 décembre 2026.' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp : staying safe', description: 'Le guide du projet pour ne se fier qu\'aux téléchargements officiels ; le README le cite dans son avertissement contre le phishing.' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'Wiki KoboldCpp', description: 'Documentation officielle sur la configuration, le choix du backend GPU et l\'utilisation de KoboldAI Lite.' },
         ],
       },
@@ -874,9 +928,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-es.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Usuarios de rol y escritura narrativa que buscan una app de LLM local sin instalación con editor integrado, y cualquiera que compare motores de inferencia de un solo archivo con Ollama, LM Studio o llama.cpp puro',
     primaryTerm: 'KoboldCpp',
@@ -897,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Sigue manteniéndose KoboldCpp, y qué aporta realmente frente a llama.cpp?',
-        answer: 'Sí — KoboldCpp publica versiones con frecuencia (última: v1.124.2, publicada el 31 de octubre de 2026; última actualización del proyecto: 13 de noviembre de 2026) en su repositorio de GitHub. Añade una interfaz web KoboldAI Lite integrada con herramientas de escritura y rol, distribución de un solo archivo sin instalación, y generación de imágenes y transcripción de voz incorporadas, nada de lo cual ofrece llama.cpp por sí solo.',
+        answer: 'Sí — KoboldCpp publica versiones con frecuencia (última: v1.126.2, publicada el 4 de diciembre de 2026; última actualización del proyecto: 6 de diciembre de 2026) en su repositorio de GitHub. Añade una interfaz web KoboldAI Lite integrada con herramientas de escritura y rol, distribución de un solo archivo sin instalación, y generación de imágenes y transcripción de voz incorporadas, nada de lo cual ofrece llama.cpp por sí solo.',
         bullets: [
           'Un solo ejecutable — sin instalador, sin Python, sin Docker',
           'Licencia: AGPL 3.0 (copyleft); construido sobre llama.cpp (MIT) por debajo',
@@ -905,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Backends de GPU: CUDA, Vulkan (recomendado para AMD), build ROCm continuo para Linux, funcionamiento solo con CPU',
           'También incluye generación de imágenes con Stable Diffusion y transcripción de voz con Whisper',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -916,6 +970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite: la interfaz integrada', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'Cómo descargar y ejecutar KoboldCpp', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'Soporte de GPU y hardware', anchor: 'koboldcpp-hardware-support' },
+      { label: '¿Cómo se conectan otras aplicaciones a KoboldCpp?', anchor: 'koboldcpp-api-integrations' },
       { label: '¿Qué modelos caben en tu VRAM con KoboldCpp?', anchor: 'koboldcpp-models-per-vram' },
       { label: '¿Para quién es KoboldCpp?', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp frente a alternativas', anchor: 'koboldcpp-vs-alternatives' },
@@ -940,6 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'KoboldAI Lite, la interfaz web integrada, está pensada para escritura narrativa y rol: salida editable, campos de memoria/world-info y varios modos de chat/aventura',
           'Aceleración por GPU vía CUDA (NVIDIA) o Vulkan (multiplataforma, vía recomendada para AMD); existe un build ROCm continuo para Linux; el funcionamiento solo con CPU también está totalmente soportado',
           'Incluye además generación de imágenes con Stable Diffusion y transcripción de voz con Whisper en el mismo ejecutable',
+          'Según su README, también cubre generación de vídeo, texto a voz y música, compatibilidad con servidores MCP y un agente integrado, cada uno con sus propios archivos de modelo compatibles',
         ],
         callouts: [
           { type: 'note', text: 'El README de KoboldCpp indica confiar solo en los binarios oficiales de la página de GitHub Releases. Un archivo con el mismo nombre alojado en otro sitio no se puede verificar como el build auténtico.' },
@@ -962,7 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Código fuente', 'Dónde conseguirlo': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { 'Plataforma': 'Sitio web', 'Dónde conseguirlo': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'En Windows basta con hacer doble clic en el .exe; los archivos de Linux y macOS hay que hacerlos ejecutables (chmod +x) y abrirlos desde una terminal, y macOS puede bloquear el primer arranque. El sitio web remite a la misma página de Releases de GitHub para las descargas. No se encontró ninguna página de política de privacidad en koboldcpp.net el 2 de noviembre de 2026.',
+        note: 'En Windows basta con hacer doble clic en el .exe; los archivos de Linux y macOS hay que hacerlos ejecutables (chmod +x) y abrirlos desde una terminal, y macOS puede bloquear el primer arranque. El sitio web remite a la misma página de Releases de GitHub para las descargas. No se encontró ninguna página de política de privacidad en koboldcpp.net el 15 de diciembre de 2026.',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -983,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp es un programa gratuito de un solo archivo que ejecuta modelos de lenguaje en formato GGUF localmente, construido sobre el motor de inferencia llama.cpp y mantenido por un desarrollador seudónimo conocido como LostRuins.** Hereda las convenciones de interfaz del proyecto original KoboldAI, adaptadas para funcionar sobre el backend de llama.cpp en lugar de una pila de inferencia basada en Python.',
           'El proyecto se aloja en [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) y se publica bajo la GNU Affero General Public License versión 3 (AGPL 3.0), una licencia copyleft, distinta de la licencia MIT permisiva que usa llama.cpp por debajo. Las versiones se publican con frecuencia.',
-          'La versión más reciente es la [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2), publicada el 31 de octubre de 2026; la última actualización del repositorio fue el 13 de noviembre de 2026. La serie v1.124 añade una selección de modelos de texto a voz y la generación de música con YuE2, integradas desde audio.cpp. Las anteriores, incluida la v1.123.1 (13 de octubre de 2026), están en la [página de Releases](https://github.com/LostRuins/koboldcpp/releases). El nombre suele escribirse Kobold CPP, kobold.cpp o koboldccp: todos se refieren al mismo proyecto.',
+          'La versión más reciente es la [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), publicada el 4 de diciembre de 2026; la última actualización del repositorio fue el 6 de diciembre de 2026. Según las notas de la versión, la v1.126.2 añade compatibilidad (desde upstream) con nuevos modelos de texto, copia de seguridad y restauración completas de la interfaz web y una regla de seguridad: los archivos de configuración MCP solo se pueden cargar desde el disco, no desde una URL remota. Las anteriores, incluidas la v1.125.1 (215 de diciembre de 2026) y la v1.124.2 (31 de octubre de 2026), están en la [página de Releases](https://github.com/LostRuins/koboldcpp/releases). El nombre suele escribirse Kobold CPP, kobold.cpp o koboldccp: todos se refieren al mismo proyecto.',
         ],
         items: [
           'Se distribuye como un ejecutable por plataforma — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -1034,6 +1090,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hardware antiguo — el build oldpc apunta a CUDA 11 y CPU solo con AVX1, para equipos que no pueden ejecutar el build estándar moderno',
           'Solo CPU — el build nocuda funciona sin ninguna GPU, a velocidad reducida frente a la inferencia acelerada por GPU',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: '¿Cómo se conectan otras aplicaciones a KoboldCpp?',
+        content: '**KoboldCpp ofrece por defecto en el puerto 5001 su propia API de KoboldAI y endpoints compatibles con OpenAI, así que otras aplicaciones pueden usarlo como backend local.** El README indica estas direcciones y APIs.',
+        items: [
+          'Interfaz web KoboldAI Lite y base de la API por defecto: `http://localhost:5001`',
+          'API compatible con OpenAI: `http://localhost:5001/v1`',
+          'Documentación interactiva de la API: `http://localhost:5001/api`',
+          'Otras APIs que cita el README: KoboldAI, OpenAI, Anthropic, Ollama, AUTOMATIC1111, ComfyUI y XTTS',
+          'Además del texto, el README describe generación de imágenes, vídeo, voz y música, llamadas a herramientas, compatibilidad con servidores MCP y un agente KoboldCpp integrado; cada función que no sea texto necesita su propio archivo de modelo compatible',
+        ],
+        note: 'Fuente: el [README de KoboldCpp](https://github.com/LostRuins/koboldcpp). Un `--port` personalizado cambia la dirección, y la otra aplicación debe estar configurada con un tipo de API compatible. PromptQuorum no ha probado estas integraciones.',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -1135,6 +1204,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Sirve KoboldCpp para producción o uso multiusuario?', a: 'No, ese no es su objetivo de diseño. KoboldCpp está construido para uso local de un solo usuario con una interfaz de escritura rica; para servicio de producción multiusuario de alta concurrencia, vLLM o NVIDIA TensorRT-LLM son las herramientas adecuadas.' },
           { q: '¿En qué se diferencia KoboldCpp de Ollama?', a: 'Ambos se apoyan en llama.cpp, pero Ollama apuesta por una CLI mínima y un registro de modelos sin interfaz integrada, mientras que KoboldCpp trae una interfaz completa de escritura y rol en el navegador (KoboldAI Lite) dentro del mismo ejecutable único.' },
           { q: '¿Es seguro descargar KoboldCpp?', a: 'El código fuente de KoboldCpp es público bajo AGPL 3.0, y el proyecto señala la página de Releases de GitHub como fuente oficial de descarga; su sitio web también advierte sobre sitios falsos. PromptQuorum no ha auditado el código ni analizado los binarios, así que descarga solo desde las fuentes oficiales del proyecto (GitHub Releases o los enlaces de sus notas de versión) y considera cualquier otra fuente como no verificada.' },
+          { q: '¿Qué dirección usa KoboldCpp y cómo se conectan otras aplicaciones?', a: 'Según el README, la interfaz web KoboldAI Lite y la API por defecto están en `http://localhost:5001` y la API compatible con OpenAI en `http://localhost:5001/v1`. En la otra aplicación, elige un tipo de API compatible con OpenAI (u otro compatible) y apunta a esa dirección; un `--port` personalizado la cambia.' },
+          { q: '¿Existen sitios web falsos de KoboldCpp?', a: 'Sí, según el propio proyecto. El README de KoboldCpp advierte de sitios imitadores en otros dominios (nombra dos) que califica de maliciosos y ajenos al proyecto, e indica que solo te fíes de los binarios de [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest) y del sitio oficial [koboldcpp.net](https://koboldcpp.net).' },
         ],
       },
       sources: {
@@ -1143,7 +1214,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'LostRuins/koboldcpp en GitHub', description: 'El repositorio de código fuente, el archivo de licencia AGPL 3.0 y el README con la lista de funciones y variantes de build.' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: 'La fuente de descarga que el proyecto señala como oficial, con variantes de build por plataforma y backend de GPU; las notas de versión enlazan además un build ROCm continuo.' },
-          { url: 'https://koboldcpp.net', title: 'Sitio web de KoboldCpp', description: 'El sitio web oficial del proyecto; remite a GitHub Releases para las descargas y tiene una página «staying safe». El 2 de noviembre de 2026 no se encontró ninguna página de política de privacidad.' },
+          { url: 'https://koboldcpp.net', title: 'Sitio web de KoboldCpp', description: 'El sitio web oficial del proyecto; remite a GitHub Releases para las descargas y tiene una página «staying safe». El 15 de diciembre de 2026 no se encontró ninguna página de política de privacidad.' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: staying safe', description: 'La guía del propio proyecto para fiarse solo de las descargas oficiales; el README la enlaza en su aviso contra el phishing.' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'Wiki de KoboldCpp', description: 'Documentación oficial sobre configuración, elección de backend de GPU y uso de KoboldAI Lite.' },
         ],
       },
@@ -1163,9 +1235,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-ja.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'インストール不要でエディタ内蔵のローカルLLMアプリを求めるロールプレイ・小説執筆ユーザー、およびOllama、LM Studio、素のllama.cppと単一ファイル型推論エンジンを比較したい人',
     primaryTerm: 'KoboldCpp',
@@ -1186,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'KoboldCppは今も保守されているか、llama.cppに対して具体的に何が優れているか？',
-        answer: 'はい。KoboldCppはGitHubリポジトリで頻繁にリリースを重ねています（最新はv1.124.2、2026年10月31日公開、プロジェクトの最終更新は2026年11月13日）。ストーリー編集・ロールプレイ用ツールを備えたKoboldAI Lite Web UI、インストール不要の単一ファイル配布、画像生成と音声認識の内蔵機能を追加しており、これらは素のllama.cppには存在しません。',
+        answer: 'はい。KoboldCppはGitHubリポジトリで頻繁にリリースを重ねています（最新はv1.126.2、2026年12月4日公開、プロジェクトの最終更新は2026年12月6日）。ストーリー編集・ロールプレイ用ツールを備えたKoboldAI Lite Web UI、インストール不要の単一ファイル配布、画像生成と音声認識の内蔵機能を追加しており、これらは素のllama.cppには存在しません。',
         bullets: [
           '実行ファイル1つ — インストーラー、Python、Dockerいずれも不要',
           'ライセンス：AGPL 3.0（コピーレフト）。内部ではllama.cpp（MIT）を利用',
@@ -1194,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GPUバックエンド：CUDA、Vulkan（AMD推奨）、Linux向けローリングROCmビルド、CPUのみでの動作',
           'Stable Diffusionによる画像生成とWhisperによる音声認識も内蔵',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1205,6 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite：内蔵インターフェース', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'KoboldCppのダウンロードと起動方法', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'GPU・ハードウェア対応', anchor: 'koboldcpp-hardware-support' },
+      { label: 'KoboldCppには他のアプリからどう接続しますか？', anchor: 'koboldcpp-api-integrations' },
       { label: 'KoboldCppでVRAM別にどのモデルが動く？', anchor: 'koboldcpp-models-per-vram' },
       { label: 'KoboldCppはどんな人向けか', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCppと代替ツールの比較', anchor: 'koboldcpp-vs-alternatives' },
@@ -1229,6 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '内蔵Web UIのKoboldAI Liteは小説執筆・ロールプレイ向け：編集可能な出力、Memory/World Infoフィールド、複数のチャット/アドベンチャーモード',
           'CUDA（NVIDIA）またはVulkan（ベンダー横断、AMD推奨）によるGPUアクセラレーション。Linux向けローリングROCmビルドも存在し、CPUのみでの動作も完全にサポート',
           'Stable Diffusionによる画像生成とWhisperによる音声認識も同じ実行ファイルに内蔵',
+          'READMEによると、動画生成、音声合成、音楽生成、MCPサーバー対応、統合エージェントにも対応します（それぞれ対応モデルファイルが必要）',
         ],
         callouts: [
           { type: 'note', text: 'KoboldCppのREADMEは、GitHub Releasesページにある公式リリースのバイナリのみを信頼するよう案内している。他サイトにある同名ファイルは、正規ビルドかどうか検証できない。' },
@@ -1251,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': 'ソースコード', '入手先': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { 'プラットフォーム': '公式サイト', '入手先': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'Windowsは.exeをダブルクリックするだけで起動できます。LinuxとmacOSのファイルは実行権限の付与(chmod +x)とターミナルからの起動が必要で、macOSでは初回起動がブロックされることがあります。公式サイトのダウンロードも同じGitHub Releasesページへ案内しています。2026年11月2日時点で、koboldcpp.netにプライバシーポリシーのページは見つかりませんでした。',
+        note: 'Windowsは.exeをダブルクリックするだけで起動できます。LinuxとmacOSのファイルは実行権限の付与(chmod +x)とターミナルからの起動が必要で、macOSでは初回起動がブロックされることがあります。公式サイトのダウンロードも同じGitHub Releasesページへ案内しています。2026年12月15日時点で、koboldcpp.netにプライバシーポリシーのページは見つかりませんでした。',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -1272,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCppは、llama.cpp推論エンジンを基盤に構築され、LostRuinsという匿名の開発者が保守する、GGUF形式の言語モデルをローカルで実行する無料の単一ファイルプログラムである。** 元のKoboldAIプロジェクトのUI設計思想を受け継ぎつつ、Pythonベースの推論スタックではなくllama.cppのバックエンド上で動作するよう改変されている。',
           'プロジェクトは[github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp)でホストされ、GNU Affero General Public License version 3（AGPL 3.0）というコピーレフトライセンスで公開されている。これはllama.cpp自体が内部で使用している寛容なMITライセンスとは異なる。リリースは頻繁に行われている。',
-          '最新版は[v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2)（2026年10月31日公開）で、リポジトリの最終更新は2026年11月13日です。v1.124系ではaudio.cppから取り込んだ音声合成モデルの一部とYuE2による音楽生成が加わりました。v1.123.1（2026年10月13日）など過去のリリースは[Releasesページ](https://github.com/LostRuins/koboldcpp/releases)で確認できます。名前は「Kobold CPP」「kobold.cpp」「koboldccp」と表記されることもありますが、いずれも同じプロジェクトです。',
+          '最新版は[v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2)（2026年12月4日公開）で、リポジトリの最終更新は2026年12月6日です。リリースノートによると、v1.126.2ではアップストリーム経由の新しいテキストモデルへの対応、Web UIの完全なバックアップと復元、そしてMCP設定ファイルをリモートURLからは読み込めずディスクからのみ読み込めるというセキュリティ上の変更が加わりました。v1.125.1（2026年11月22日）やv1.124.2（2026年10月31日）など過去のリリースは[Releasesページ](https://github.com/LostRuins/koboldcpp/releases)で確認できます。名前は「Kobold CPP」「kobold.cpp」「koboldccp」と表記されることもありますが、いずれも同じプロジェクトです。',
         ],
         items: [
           'プラットフォームごとに実行ファイル1つとして配布 — koboldcpp.exe（Windows）、koboldcpp-linux-x64（Linux）、koboldcpp-mac-arm64（macOS Apple Silicon）',
@@ -1323,6 +1397,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '旧型ハードウェア — oldpcビルドはCUDA 11とAVX1のみのCPUを対象とし、最新の標準ビルドを実行できないマシン向け',
           'CPUのみ — nocudaビルドはGPUなしで動作するが、GPUアクセラレーション時より速度は低下する',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: 'KoboldCppには他のアプリからどう接続しますか？',
+        content: '**KoboldCppは既定でポート5001にKoboldAI独自のAPIとOpenAI互換エンドポイントを公開するため、他のアプリからローカルのバックエンドとして使えます。** READMEには次のアドレスとAPIが記載されています。',
+        items: [
+          'KoboldAI Lite Web UIと既定のAPIベース：`http://localhost:5001`',
+          'OpenAI互換API：`http://localhost:5001/v1`',
+          'インタラクティブなAPIドキュメント：`http://localhost:5001/api`',
+          'READMEに記載のその他のAPI：KoboldAI、OpenAI、Anthropic、Ollama、AUTOMATIC1111、ComfyUI、XTTS',
+          'READMEではテキスト以外にも、画像・動画・音声・音楽の生成、ツール呼び出し、MCPサーバー対応、統合されたKoboldCpp Agentが紹介されています。テキスト以外の機能にはそれぞれ対応するモデルファイルが必要です',
+        ],
+        note: '出典：[KoboldCpp README](https://github.com/LostRuins/koboldcpp)。`--port`を指定するとアドレスが変わります。接続側のアプリでは互換性のあるAPIタイプを選ぶ必要があります。PromptQuorumはこれらの連携をテストしていません。',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -1424,6 +1511,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'KoboldCppは本番運用やマルチユーザー用途に向いているか？', a: 'いいえ、それは設計上の目的ではない。KoboldCppは豊富な執筆用インターフェースを備えた単一ユーザーのローカル利用向けに構築されている。高並行性のマルチユーザー本番配信には、vLLMやNVIDIA TensorRT-LLMが適切なツールである。' },
           { q: 'KoboldCppはOllamaと何が違うか？', a: 'どちらもllama.cppを基盤にしているが、Ollamaは内蔵UIを持たない最小限のCLIとモデルレジストリを重視するのに対し、KoboldCppは同じ単一実行ファイル内にブラウザ完結の執筆・ロールプレイ用インターフェース（KoboldAI Lite）を備えている。' },
           { q: 'KoboldCppのダウンロードは安全ですか？', a: 'KoboldCppのソースコードはAGPL 3.0で公開されており、プロジェクトは公式のダウンロード元としてGitHub Releasesページを挙げ、公式サイトでも偽サイトへの注意を呼びかけています。PromptQuorumはコードの監査もバイナリのスキャンも行っていません。ダウンロードはプロジェクトの公式な入手先(GitHub Releases、またはそのリリースノートに載るリンク)からのみ行い、それ以外の入手先は未検証として扱ってください。' },
+          { q: 'KoboldCppはどのアドレスを使い、他のアプリはどう接続しますか？', a: 'READMEによると、KoboldAI Lite Web UIと既定のAPIは`http://localhost:5001`、OpenAI互換APIは`http://localhost:5001/v1`です。接続側のアプリでOpenAI互換（または他の対応）APIタイプを選び、このアドレスを指定してください。`--port`を指定するとアドレスが変わります。' },
+          { q: 'KoboldCppの偽サイトはありますか？', a: 'プロジェクトによれば、あります。KoboldCppのREADMEは、別ドメインの紛らわしいサイト（2つ名指ししています）は悪意あるもので、プロジェクトとは無関係だと警告し、[GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest)のリリースバイナリと公式サイト[koboldcpp.net](https://koboldcpp.net)のみを信頼するよう案内しています。' },
         ],
       },
       sources: {
@@ -1432,7 +1521,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'GitHub上のLostRuins/koboldcpp', description: 'ソースコードリポジトリ、AGPL 3.0ライセンスファイル、機能一覧とビルドバリアントを記載したREADME。' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: 'プロジェクトが公式として示すダウンロード元。プラットフォーム別・GPUバックエンド別のビルドバリアントがあり、リリースノートにはローリング版ROCmビルドへのリンクもある。' },
-          { url: 'https://koboldcpp.net', title: 'KoboldCpp公式サイト', description: 'プロジェクトの公式サイト。ダウンロードはGitHub Releasesへ誘導しており、「staying safe」ページもある。2026年11月2日時点でプライバシーポリシーのページは見つからなかった。' },
+          { url: 'https://koboldcpp.net', title: 'KoboldCpp公式サイト', description: 'プロジェクトの公式サイト。ダウンロードはGitHub Releasesへ誘導しており、「staying safe」ページもある。2026年12月15日時点でプライバシーポリシーのページは見つからなかった。' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: staying safe', description: '公式ダウンロードのみを信頼するためのプロジェクト公式ガイド。READMEのフィッシング警告からリンクされています。' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'KoboldCpp Wiki', description: 'セットアップ、GPUバックエンドの選び方、KoboldAI Liteの使い方に関する公式ドキュメント。' },
         ],
       },
@@ -1452,9 +1542,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-zh.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: '希望获得零安装、内置编辑器的本地 LLM 应用的角色扮演与故事写作用户,以及正在比较 Ollama、LM Studio 或原生 llama.cpp 等单文件推理引擎的人',
     primaryTerm: 'KoboldCpp',
@@ -1475,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'KoboldCpp 是否仍在维护?相比 llama.cpp 它实际增加了什么?',
-        answer: '是的——KoboldCpp 在其 GitHub 仓库上频繁发布新版本(最新版 v1.124.2,2026 年 10 月 31 日发布;项目最近更新:2026 年 11 月 13 日)。它增加了内置 KoboldAI Lite 网页界面(含故事编辑和角色扮演工具)、免安装单文件分发,以及内置的图像生成和语音转文字功能,这些都是原生 llama.cpp 所不具备的。',
+        answer: '是的——KoboldCpp 在其 GitHub 仓库上频繁发布新版本(最新版 v1.126.2,2026 年 12 月 4 日发布;项目最近更新:2026 年 12 月 6 日)。它增加了内置 KoboldAI Lite 网页界面(含故事编辑和角色扮演工具)、免安装单文件分发,以及内置的图像生成和语音转文字功能,这些都是原生 llama.cpp 所不具备的。',
         bullets: [
           '单一可执行文件——无需安装程序、Python 或 Docker',
           '许可证:AGPL 3.0(著佐权/copyleft);底层基于 llama.cpp(MIT)',
@@ -1483,7 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GPU 后端:CUDA、Vulkan(AMD 推荐)、Linux 滚动更新的 ROCm 构建版、纯 CPU 运行',
           '还包含 Stable Diffusion 图像生成和 Whisper 语音转文字',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1494,6 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite:内置界面', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: '如何下载并运行 KoboldCpp', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'GPU 与硬件支持', anchor: 'koboldcpp-hardware-support' },
+      { label: '其他应用如何连接 KoboldCpp？', anchor: 'koboldcpp-api-integrations' },
       { label: '在 KoboldCpp 中，不同显存能运行哪些模型？', anchor: 'koboldcpp-models-per-vram' },
       { label: '谁适合使用 KoboldCpp', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp 与替代方案对比', anchor: 'koboldcpp-vs-alternatives' },
@@ -1518,6 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '内置网页界面 KoboldAI Lite 专为故事写作和角色扮演设计:可编辑输出、Memory/World Info 字段,以及多种聊天/冒险模式',
           '通过 CUDA(NVIDIA)或 Vulkan(跨厂商,AMD 推荐路径)实现 GPU 加速;Linux 上还有滚动更新的 ROCm 构建版;纯 CPU 运行同样完全支持',
           '同一可执行文件中还内置了 Stable Diffusion 图像生成和 Whisper 语音转文字',
+          '据其 README，还支持视频生成、文本转语音和音乐生成、MCP 服务器支持及内置智能体，各自需要兼容的模型文件',
         ],
         callouts: [
           { type: 'note', text: 'KoboldCpp 的 README 要求只信任 GitHub Releases 页面上的官方发布二进制文件。其他网站上同名文件无法验证是否为正版构建。' },
@@ -1540,7 +1632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '源代码', '获取方式': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { '平台': '官方网站', '获取方式': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'Windows 上双击 .exe 即可运行;Linux 和 macOS 的文件需要先赋予可执行权限(chmod +x)并在终端中启动,macOS 还可能拦截首次启动。官网的下载入口同样指向 GitHub Releases 页面。2026 年 11 月 2 日检查时,koboldcpp.net 上没有找到隐私政策页面。',
+        note: 'Windows 上双击 .exe 即可运行;Linux 和 macOS 的文件需要先赋予可执行权限(chmod +x)并在终端中启动,macOS 还可能拦截首次启动。官网的下载入口同样指向 GitHub Releases 页面。2026 年 12 月 15 日检查时,koboldcpp.net 上没有找到隐私政策页面。',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -1561,7 +1653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp 是一款免费的单文件程序,基于 llama.cpp 推理引擎构建,在本地运行 GGUF 格式的语言模型,由化名为 LostRuins 的开发者维护。** 它继承了原始 KoboldAI 项目的界面设计理念,并改为运行在 llama.cpp 后端之上,而非基于 Python 的推理栈。',
           '该项目托管在 [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp),以 GNU Affero 通用公共许可证第 3 版(AGPL 3.0)发布——这是一种著佐权许可证,不同于 llama.cpp 自身底层使用的宽松 MIT 许可证。版本更新频繁。',
-          '最新版本为 [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2)(2026 年 10 月 31 日发布),仓库最近一次更新在 2026 年 11 月 13 日。v1.124 系列加入了从 audio.cpp 集成的部分文本转语音模型和 YuE2 音乐生成。包括 v1.123.1(2026 年 10 月 13 日)在内的历史版本见 [Releases 页面](https://github.com/LostRuins/koboldcpp/releases)。该名称常被写作 Kobold CPP、kobold.cpp 或 koboldccp,指的都是同一个项目。',
+          '最新版本为 [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2)（2026 年 12 月 4 日发布），仓库最近一次更新在 2026 年 12 月 6 日。据发布说明，v1.126.2 增加了来自上游的新文本模型支持、网页界面的完整备份与恢复，以及一项安全规则：MCP 配置文件只能从本地磁盘加载，不能从远程 URL 加载。包括 v1.125.1（2026 年 11 月 22 日）和 v1.124.2（2026 年 10 月 31 日）在内的历史版本见 [Releases 页面](https://github.com/LostRuins/koboldcpp/releases)。该名称常被写作 Kobold CPP、kobold.cpp 或 koboldccp,指的都是同一个项目。',
         ],
         items: [
           '按平台分发为单一可执行文件——koboldcpp.exe(Windows)、koboldcpp-linux-x64(Linux)、koboldcpp-mac-arm64(macOS Apple Silicon)',
@@ -1612,6 +1704,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '旧硬件——oldpc 构建版面向仅支持 CUDA 11 和 AVX1 的 CPU,适用于无法运行现代默认构建版的机器',
           '纯 CPU——nocuda 构建版可在完全没有 GPU 的情况下运行,速度低于 GPU 加速推理',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: '其他应用如何连接 KoboldCpp？',
+        content: '**KoboldCpp 默认在 5001 端口提供自己的 KoboldAI API 以及与 OpenAI 兼容的端点，因此其他应用可以把它当作本地后端使用。** README 列出了下面这些地址和 API。',
+        items: [
+          'KoboldAI Lite 网页界面与默认 API 基础地址：`http://localhost:5001`',
+          'OpenAI 兼容 API：`http://localhost:5001/v1`',
+          '交互式 API 文档：`http://localhost:5001/api`',
+          'README 列出的其他 API：KoboldAI、OpenAI、Anthropic、Ollama、AUTOMATIC1111、ComfyUI 和 XTTS',
+          '除文本外，README 还介绍了图像、视频、语音和音乐生成、工具调用、MCP 服务器支持以及内置的 KoboldCpp Agent；文本以外的每项功能都需要各自兼容的模型文件',
+        ],
+        note: '来源：[KoboldCpp README](https://github.com/LostRuins/koboldcpp)。自定义 `--port` 会改变地址，另一端的应用需要选择兼容的 API 类型。PromptQuorum 尚未测试这些集成。',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -1713,6 +1818,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'KoboldCpp 适合生产环境或多用户场景吗?', a: '不适合,这不是它的设计目标。KoboldCpp 是为拥有丰富写作界面的单用户本地使用而构建的;对于高并发的多用户生产级服务,vLLM 或 NVIDIA TensorRT-LLM 才是合适的工具。' },
           { q: 'KoboldCpp 与 Ollama 有什么区别?', a: '两者都基于 llama.cpp,但 Ollama 专注于没有内置界面的极简命令行工具和模型注册表,而 KoboldCpp 在同一个单一可执行文件中内置了完整的浏览器端写作与角色扮演界面(KoboldAI Lite)。' },
           { q: '下载 KoboldCpp 安全吗?', a: 'KoboldCpp 的源代码以 AGPL 3.0 公开,项目把 GitHub Releases 页面列为官方下载来源,其官网也提醒用户提防假冒网站。PromptQuorum 没有审计过代码,也没有扫描过二进制文件,因此请只从项目的官方来源(GitHub Releases,或其发布说明中列出的链接)下载,并将其他来源视为未经验证。' },
+          { q: 'KoboldCpp 使用什么地址，其他应用如何连接？', a: '根据 README，KoboldAI Lite 网页界面和默认 API 位于 `http://localhost:5001`，OpenAI 兼容 API 位于 `http://localhost:5001/v1`。在另一个应用中选择 OpenAI 兼容（或其他受支持）的 API 类型并指向该地址即可；自定义 `--port` 会改变地址。' },
+          { q: '有冒充 KoboldCpp 的虚假网站吗？', a: '据项目方称，有。KoboldCpp 的 README 警告，其他域名上有仿冒网站（文中点名了两个），属于恶意站点，与项目无关，并建议只信任 [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest) 上的发布文件和官方网站 [koboldcpp.net](https://koboldcpp.net)。' },
         ],
       },
       sources: {
@@ -1721,7 +1828,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'GitHub 上的 LostRuins/koboldcpp', description: '源代码仓库、AGPL 3.0 许可证文件,以及记录功能列表和构建版本的 README。' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: '项目指明的官方下载来源,提供按平台和 GPU 后端划分的构建版本;发布说明还链接了滚动更新的 ROCm 构建。' },
-          { url: 'https://koboldcpp.net', title: 'KoboldCpp 官网', description: '项目官网;下载链接指向 GitHub Releases,并设有“staying safe”页面。2026 年 11 月 2 日未发现隐私政策页面。' },
+          { url: 'https://koboldcpp.net', title: 'KoboldCpp 官网', description: '项目官网;下载链接指向 GitHub Releases,并设有“staying safe”页面。2026 年 12 月 15 日未发现隐私政策页面。' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: staying safe', description: '项目自己的指南，说明只应信任官方下载；README 在其钓鱼警告中链接了该页面。' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'KoboldCpp Wiki', description: '涵盖安装配置、GPU 后端选择和 KoboldAI Lite 使用方法的官方文档。' },
         ],
       },
@@ -1741,9 +1849,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-pt.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Usuários de roleplay e escrita de histórias que querem um app de LLM local sem instalação e com editor embutido, e qualquer pessoa comparando motores de inferência de arquivo único com Ollama, LM Studio ou llama.cpp puro',
     primaryTerm: 'KoboldCpp',
@@ -1764,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'O KoboldCpp ainda é mantido, e o que ele realmente acrescenta em relação ao llama.cpp?',
-        answer: 'Sim — o KoboldCpp lança versões com frequência (mais recente: v1.124.2, publicada em 31 de outubro de 2026; última atualização do projeto: 13 de novembro de 2026) no seu repositório GitHub. Ele adiciona uma interface web KoboldAI Lite embutida com ferramentas de escrita e roleplay, distribuição em arquivo único sem instalação, além de geração de imagens e transcrição de voz integradas — nada disso o llama.cpp puro oferece sozinho.',
+        answer: 'Sim — o KoboldCpp lança versões com frequência (mais recente: v1.126.2, publicada em 4 de dezembro de 2026; última atualização do projeto: 6 de dezembro de 2026) no seu repositório GitHub. Ele adiciona uma interface web KoboldAI Lite embutida com ferramentas de escrita e roleplay, distribuição em arquivo único sem instalação, além de geração de imagens e transcrição de voz integradas — nada disso o llama.cpp puro oferece sozinho.',
         bullets: [
           'Um único executável — sem instalador, sem Python, sem Docker',
           'Licença: AGPL 3.0 (copyleft); construído sobre o llama.cpp (MIT) por baixo',
@@ -1772,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Backends de GPU: CUDA, Vulkan (recomendado para AMD), build ROCm contínuo para Linux, funcionamento só com CPU',
           'Também inclui geração de imagens com Stable Diffusion e transcrição de voz com Whisper',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1783,6 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite: a interface embutida', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'Como baixar e rodar o KoboldCpp', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'Suporte a GPU e hardware', anchor: 'koboldcpp-hardware-support' },
+      { label: 'Como outros aplicativos se conectam ao KoboldCpp?', anchor: 'koboldcpp-api-integrations' },
       { label: 'Quais modelos cabem na sua VRAM com o KoboldCpp?', anchor: 'koboldcpp-models-per-vram' },
       { label: 'Para quem é o KoboldCpp?', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp vs. alternativas', anchor: 'koboldcpp-vs-alternatives' },
@@ -1807,6 +1916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O KoboldAI Lite, a interface web embutida, é feito para escrita de histórias e roleplay: saída editável, campos de memória/world-info e vários modos de chat/aventura',
           'Aceleração por GPU via CUDA (NVIDIA) ou Vulkan (multiplataforma, caminho recomendado para AMD); existe um build ROCm contínuo para Linux; o funcionamento só com CPU também é totalmente suportado',
           'Também inclui geração de imagens com Stable Diffusion e transcrição de voz com Whisper no mesmo executável',
+          'Segundo o README, também cobre geração de vídeo, texto para fala e música, suporte a servidores MCP e um agente integrado, cada um com seus próprios arquivos de modelo compatíveis',
         ],
         callouts: [
           { type: 'note', text: 'O README do KoboldCpp orienta a confiar apenas nos binários oficiais da página de GitHub Releases. Um arquivo com o mesmo nome hospedado em outro site não pode ser verificado como o build genuíno.' },
@@ -1829,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Código-fonte', 'Onde obter': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { 'Plataforma': 'Site', 'Onde obter': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'No Windows basta dar um duplo clique no .exe; os arquivos de Linux e macOS precisam ser tornados executáveis (chmod +x) e iniciados pelo terminal, e o macOS pode bloquear a primeira abertura. O site remete à mesma página de Releases do GitHub para os downloads. Nenhuma página de política de privacidade foi encontrada em koboldcpp.net em 2 de novembro de 2026.',
+        note: 'No Windows basta dar um duplo clique no .exe; os arquivos de Linux e macOS precisam ser tornados executáveis (chmod +x) e iniciados pelo terminal, e o macOS pode bloquear a primeira abertura. O site remete à mesma página de Releases do GitHub para os downloads. Nenhuma página de política de privacidade foi encontrada em koboldcpp.net em 15 de dezembro de 2026.',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -1850,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O KoboldCpp é um programa gratuito de arquivo único que roda modelos de linguagem em formato GGUF localmente, construído sobre o motor de inferência llama.cpp e mantido por um desenvolvedor pseudônimo conhecido como LostRuins.** Ele herda as convenções de interface do projeto KoboldAI original, adaptadas para rodar sobre o backend do llama.cpp em vez de uma stack de inferência baseada em Python.',
           'O projeto está hospedado em [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) e é publicado sob a GNU Affero General Public License versão 3 (AGPL 3.0) — uma licença copyleft, diferente da licença MIT permissiva que o próprio llama.cpp usa por baixo. As versões saem com frequência.',
-          'A versão mais recente é a [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2), publicada em 31 de outubro de 2026; a última atualização do repositório foi em 13 de novembro de 2026. A série v1.124 adiciona uma seleção de modelos de texto para fala e a geração de música com YuE2, integradas do audio.cpp. As anteriores, incluindo a v1.123.1 (13 de outubro de 2026), estão na [página de Releases](https://github.com/LostRuins/koboldcpp/releases). O nome costuma ser escrito Kobold CPP, kobold.cpp ou koboldccp — todos se referem ao mesmo projeto.',
+          'A versão mais recente é a [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), publicada em 4 de dezembro de 2026; a última atualização do repositório foi em 6 de dezembro de 2026. Segundo as notas da versão, a v1.126.2 adiciona suporte (vindo do upstream) a novos modelos de texto, backup e restauração completos da interface web e uma regra de segurança: arquivos de configuração MCP só podem ser carregados do disco, não de uma URL remota. As anteriores, incluindo a v1.125.1 (215 de dezembro de 2026) e a v1.124.2 (31 de outubro de 2026), estão na [página de Releases](https://github.com/LostRuins/koboldcpp/releases). O nome costuma ser escrito Kobold CPP, kobold.cpp ou koboldccp — todos se referem ao mesmo projeto.',
         ],
         items: [
           'Distribuído como um executável por plataforma — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -1901,6 +2011,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hardware antigo — o build oldpc é voltado para CUDA 11 e CPUs só com AVX1, para máquinas que não conseguem rodar o build padrão moderno',
           'Só CPU — o build nocuda roda sem nenhuma GPU, com velocidade reduzida em relação à inferência acelerada por GPU',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: 'Como outros aplicativos se conectam ao KoboldCpp?',
+        content: '**Por padrão, o KoboldCpp oferece na porta 5001 sua própria API KoboldAI e endpoints compatíveis com a OpenAI, então outros aplicativos podem usá-lo como backend local.** O README lista estes endereços e APIs.',
+        items: [
+          'Interface web KoboldAI Lite e base da API padrão: `http://localhost:5001`',
+          'API compatível com a OpenAI: `http://localhost:5001/v1`',
+          'Documentação interativa da API: `http://localhost:5001/api`',
+          'Outras APIs citadas no README: KoboldAI, OpenAI, Anthropic, Ollama, AUTOMATIC1111, ComfyUI e XTTS',
+          'Além de texto, o README descreve geração de imagens, vídeo, voz e música, chamada de ferramentas, suporte a servidores MCP e um agente KoboldCpp integrado; cada recurso que não seja texto exige seu próprio arquivo de modelo compatível',
+        ],
+        note: 'Fonte: o [README do KoboldCpp](https://github.com/LostRuins/koboldcpp). Um `--port` personalizado muda o endereço, e o outro aplicativo precisa estar configurado com um tipo de API compatível. A PromptQuorum não testou essas integrações.',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -2002,6 +2125,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O KoboldCpp serve para produção ou uso multiusuário?', a: 'Não, esse não é o objetivo de design dele. O KoboldCpp é construído para uso local de um único usuário com uma interface de escrita rica; para serviço de produção multiusuário de alta concorrência, vLLM ou NVIDIA TensorRT-LLM são as ferramentas adequadas.' },
           { q: 'Qual a diferença entre o KoboldCpp e o Ollama?', a: 'Ambos rodam sobre o llama.cpp, mas o Ollama aposta em uma CLI mínima e um registro de modelos sem interface embutida, enquanto o KoboldCpp traz uma interface completa de escrita e roleplay no navegador (KoboldAI Lite) dentro do mesmo executável único.' },
           { q: 'É seguro baixar o KoboldCpp?', a: 'O código-fonte do KoboldCpp é público sob a AGPL 3.0, e o projeto indica a página de Releases do GitHub como fonte oficial de download; o site dele também alerta sobre sites falsos. A PromptQuorum não auditou o código nem escaneou os binários, então baixe apenas das fontes oficiais do projeto (GitHub Releases ou os links das suas notas de versão) e trate qualquer outra fonte como não verificada.' },
+          { q: 'Qual endereço o KoboldCpp usa e como outros aplicativos se conectam a ele?', a: 'Segundo o README, a interface web KoboldAI Lite e a API padrão ficam em `http://localhost:5001`, e a API compatível com a OpenAI em `http://localhost:5001/v1`. No outro aplicativo, escolha um tipo de API compatível com a OpenAI (ou outro suportado) e aponte para esse endereço; um `--port` personalizado o altera.' },
+          { q: 'Existem sites falsos do KoboldCpp?', a: 'Sim, segundo o projeto. O README do KoboldCpp alerta sobre sites imitadores em outros domínios (cita dois), descritos como maliciosos e sem ligação com o projeto, e diz para confiar apenas nos binários do [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest) e no site oficial [koboldcpp.net](https://koboldcpp.net).' },
         ],
       },
       sources: {
@@ -2010,7 +2135,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'LostRuins/koboldcpp no GitHub', description: 'O repositório de código-fonte, o arquivo de licença AGPL 3.0 e o README com lista de funcionalidades e variantes de build.' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: 'A fonte de download que o projeto indica como oficial, com variantes de build por plataforma e backend de GPU; as notas de versão também linkam um build ROCm contínuo.' },
-          { url: 'https://koboldcpp.net', title: 'Site do KoboldCpp', description: 'O site oficial do projeto; ele remete ao GitHub Releases para downloads e tem uma página "staying safe". Em 2 de novembro de 2026 nenhuma página de política de privacidade foi encontrada.' },
+          { url: 'https://koboldcpp.net', title: 'Site do KoboldCpp', description: 'O site oficial do projeto; ele remete ao GitHub Releases para downloads e tem uma página "staying safe". Em 15 de dezembro de 2026 nenhuma página de política de privacidade foi encontrada.' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: staying safe', description: 'O guia do próprio projeto para confiar apenas em downloads oficiais; o README o linka em seu alerta contra phishing.' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'Wiki do KoboldCpp', description: 'Documentação oficial sobre configuração, escolha de backend de GPU e uso do KoboldAI Lite.' },
         ],
       },
@@ -2030,9 +2156,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-ar.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'مستخدمو لعب الأدوار وكتابة القصص الباحثون عن تطبيق نماذج لغوية محلي بلا تثبيت مع محرر مدمج، وأي شخص يقارن محركات الاستدلال ذات الملف الواحد مع Ollama أو LM Studio أو llama.cpp الأصلي',
     primaryTerm: 'KoboldCpp',
@@ -2053,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل ما زال KoboldCpp يُصان، وماذا يضيف فعليًا مقارنة بـ llama.cpp؟',
-        answer: 'نعم — يصدر KoboldCpp إصدارات متكررة (الأحدث: v1.124.2، صدر في 31 أكتوبر 2026؛ آخر تحديث للمشروع: 13 نوفمبر 2026) على مستودعه في GitHub. يضيف واجهة ويب KoboldAI Lite مدمجة بأدوات تحرير قصصي ولعب أدوار، وتوزيعًا بملف واحد بلا تثبيت، وتوليد صور ونسخ صوتي مدمجَين — لا شيء من هذا يوفره llama.cpp الأصلي وحده.',
+        answer: 'نعم — يصدر KoboldCpp إصدارات متكررة (الأحدث: v1.126.2، صدر في 4 ديسمبر 2026؛ آخر تحديث للمشروع: 6 ديسمبر 2026) على مستودعه في GitHub. يضيف واجهة ويب KoboldAI Lite مدمجة بأدوات تحرير قصصي ولعب أدوار، وتوزيعًا بملف واحد بلا تثبيت، وتوليد صور ونسخ صوتي مدمجَين — لا شيء من هذا يوفره llama.cpp الأصلي وحده.',
         bullets: [
           'ملف تنفيذي واحد — بلا مثبّت وبلا Python وبلا Docker',
           'الرخصة: AGPL 3.0 (نسخة متروكة/copyleft)؛ مبني في الخلفية على llama.cpp (رخصة MIT)',
@@ -2061,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'خلفيات المعالج الرسومي: CUDA، وVulkan (موصى به لـ AMD)، ونسخة ROCm متجددة لينكس، والعمل بالمعالج المركزي فقط',
           'يتضمن أيضًا توليد صور بتقنية Stable Diffusion ونسخًا صوتيًا بتقنية Whisper',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2072,6 +2198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite: الواجهة المدمجة', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'كيفية تحميل وتشغيل KoboldCpp', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'دعم المعالج الرسومي والعتاد', anchor: 'koboldcpp-hardware-support' },
+      { label: 'كيف تتصل التطبيقات الأخرى بـ KoboldCpp؟', anchor: 'koboldcpp-api-integrations' },
       { label: 'ما النماذج التي تتسع في VRAM مع KoboldCpp؟', anchor: 'koboldcpp-models-per-vram' },
       { label: 'لمن يناسب KoboldCpp؟', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp مقابل البدائل', anchor: 'koboldcpp-vs-alternatives' },
@@ -2096,6 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'KoboldAI Lite، الواجهة المدمجة على الويب، مصممة لكتابة القصص ولعب الأدوار: مخرجات قابلة للتحرير، حقول Memory وWorld Info، وعدة أوضاع محادثة/مغامرة',
           'تسريع المعالج الرسومي عبر CUDA (إنفيديا) أو Vulkan (متعدد الموردين، الطريق الموصى به لـ AMD)؛ توجد نسخة ROCm متجددة للينكس؛ العمل بالمعالج المركزي فقط مدعوم بالكامل أيضًا',
           'يتضمن أيضًا توليد صور بتقنية Stable Diffusion ونسخًا صوتيًا بتقنية Whisper في الملف التنفيذي نفسه',
+          'وفق README، يغطي أيضًا توليد الفيديو وتحويل النص إلى كلام وتوليد الموسيقى ودعم خوادم MCP ووكيلًا مدمجًا، ولكلٍّ منها ملفات نماذج متوافقة خاصة به',
         ],
         callouts: [
           { type: 'note', text: 'يوصي README الخاص بـ KoboldCpp بالوثوق فقط بالملفات التنفيذية الرسمية في صفحة GitHub Releases. أي ملف يحمل الاسم نفسه على موقع آخر لا يمكن التحقق من كونه النسخة الأصلية.' },
@@ -2118,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'الشيفرة المصدرية', 'مصدر التحميل': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { 'المنصة': 'الموقع الرسمي', 'مصدر التحميل': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'في Windows يكفي النقر المزدوج على ملف .exe؛ أما ملفات Linux وmacOS فيجب جعلها قابلة للتنفيذ (chmod +x) وتشغيلها من الطرفية، وقد يحظر macOS التشغيل الأول. يحيل الموقع الرسمي إلى صفحة Releases نفسها على GitHub للتحميل. لم يُعثر على صفحة سياسة خصوصية في koboldcpp.net بتاريخ 2 نوفمبر 2026.',
+        note: 'في Windows يكفي النقر المزدوج على ملف .exe؛ أما ملفات Linux وmacOS فيجب جعلها قابلة للتنفيذ (chmod +x) وتشغيلها من الطرفية، وقد يحظر macOS التشغيل الأول. يحيل الموقع الرسمي إلى صفحة Releases نفسها على GitHub للتحميل. لم يُعثر على صفحة سياسة خصوصية في koboldcpp.net بتاريخ 15 ديسمبر 2026.',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -2139,7 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp برنامج مجاني بملف واحد يشغّل نماذج لغوية بصيغة GGUF محليًا، مبني على محرك استدلال llama.cpp ويصونه مطور مجهول الهوية يُعرف باسم LostRuins.** يرث اصطلاحات واجهة مشروع KoboldAI الأصلي، مع تكييفها للعمل فوق خلفية llama.cpp بدلاً من مكدس استدلال قائم على Python.',
           'يستضاف المشروع على [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) ويُنشر بموجب رخصة GNU Affero العمومية العامة الإصدار 3 (AGPL 3.0) — وهي رخصة نسخة متروكة، تختلف عن رخصة MIT المتساهلة التي يستخدمها llama.cpp نفسه في الخلفية. تصدر الإصدارات بشكل متكرر.',
-          'أحدث إصدار هو [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2) الصادر في 31 أكتوبر 2026؛ وكان آخر تحديث للمستودع في 13 نوفمبر 2026. تضيف سلسلة v1.124 مجموعة من نماذج تحويل النص إلى كلام وتوليد الموسيقى YuE2 المدمجة من audio.cpp. وتجد الإصدارات السابقة، ومنها v1.123.1 (13 أكتوبر 2026)، في [صفحة Releases](https://github.com/LostRuins/koboldcpp/releases). يُكتب الاسم أحيانًا Kobold CPP أو kobold.cpp أو koboldccp، وكلها تشير إلى المشروع نفسه.',
+          'أحدث إصدار هو [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2) الصادر في 4 ديسمبر 2026؛ وكان آخر تحديث للمستودع في 6 ديسمبر 2026. وبحسب ملاحظات الإصدار، يضيف v1.126.2 دعمًا قادمًا من المصدر الأصلي لنماذج نصية جديدة، ونسخًا احتياطيًا واستعادة كاملين لواجهة الويب، وقاعدة أمان تقضي بأن ملفات إعداد MCP لا تُحمَّل إلا من القرص لا من رابط بعيد. وتجد الإصدارات السابقة، ومنها v1.125.1 (215 ديسمبر 2026) وv1.124.2 (31 أكتوبر 2026)، في [صفحة Releases](https://github.com/LostRuins/koboldcpp/releases). يُكتب الاسم أحيانًا Kobold CPP أو kobold.cpp أو koboldccp، وكلها تشير إلى المشروع نفسه.',
         ],
         items: [
           'يُوزَّع كملف تنفيذي واحد لكل منصة — koboldcpp.exe (ويندوز)، koboldcpp-linux-x64 (لينكس)، koboldcpp-mac-arm64 (ماك أو إس Apple Silicon)',
@@ -2190,6 +2318,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'العتاد القديم — نسخة oldpc موجهة لـ CUDA 11 والمعالجات المركزية التي تدعم AVX1 فقط، للأجهزة غير القادرة على تشغيل النسخة الحديثة القياسية',
           'المعالج المركزي فقط — تعمل نسخة nocuda دون أي معالج رسومي، بسرعة أقل مقارنة بالاستدلال المسرَّع بالمعالج الرسومي',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: 'كيف تتصل التطبيقات الأخرى بـ KoboldCpp؟',
+        content: '**يوفّر KoboldCpp افتراضيًا على المنفذ 5001 واجهة KoboldAI API الخاصة به ونقاط نهاية متوافقة مع OpenAI، لذا يمكن لتطبيقات أخرى استخدامه كخلفية محلية.** يسرد ملف README هذه العناوين وواجهات API.',
+        items: [
+          'واجهة KoboldAI Lite على الويب وأساس API الافتراضي: `http://localhost:5001`',
+          'واجهة API المتوافقة مع OpenAI: `http://localhost:5001/v1`',
+          'وثائق API التفاعلية: `http://localhost:5001/api`',
+          'واجهات API أخرى يذكرها README: KoboldAI وOpenAI وAnthropic وOllama وAUTOMATIC1111 وComfyUI وXTTS',
+          'إلى جانب النص، يصف README توليد الصور والفيديو والكلام والموسيقى، واستدعاء الأدوات، ودعم خوادم MCP، ووكيل KoboldCpp Agent مدمجًا؛ وتحتاج كل ميزة غير نصية إلى ملف نموذج متوافق خاص بها',
+        ],
+        note: 'المصدر: [KoboldCpp README](https://github.com/LostRuins/koboldcpp). يغيّر الخيار المخصص `--port` العنوان، ويجب ضبط التطبيق الآخر على نوع API متوافق. لم تختبر PromptQuorum هذه التكاملات.',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -2291,6 +2432,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يصلح KoboldCpp للإنتاج أو الاستخدام متعدد المستخدمين؟', a: 'لا، فهذا ليس هدف تصميمه. صُمم KoboldCpp للاستخدام المحلي بمستخدم واحد مع واجهة كتابة غنية؛ أما لخدمة إنتاجية متعددة المستخدمين وعالية التزامن، فإن vLLM أو NVIDIA TensorRT-LLM هما الأداتان المناسبتان.' },
           { q: 'ما الفرق بين KoboldCpp وOllama؟', a: 'كلاهما يعتمد على llama.cpp، لكن Ollama يراهن على واجهة أوامر بسيطة وسجل نماذج بلا واجهة مدمجة، بينما يضم KoboldCpp واجهة كاملة للكتابة ولعب الأدوار داخل المتصفح (KoboldAI Lite) ضمن الملف التنفيذي الواحد نفسه.' },
           { q: 'هل تحميل KoboldCpp آمن؟', a: 'الشيفرة المصدرية لـ KoboldCpp متاحة علنًا بموجب AGPL 3.0، ويحدد المشروع صفحة Releases على GitHub مصدرًا رسميًا للتحميل، كما يحذّر موقعه من المواقع المزيفة. لم تُدقق PromptQuorum الشيفرة ولم تفحص الملفات التنفيذية، لذا حمّل من المصادر الرسمية للمشروع فقط (GitHub Releases أو الروابط الواردة في ملاحظات الإصدار) وعامل أي مصدر آخر على أنه غير موثّق.' },
+          { q: 'ما العنوان الذي يستخدمه KoboldCpp وكيف تتصل به التطبيقات الأخرى؟', a: 'وفق README، تقع واجهة KoboldAI Lite وAPI الافتراضي على `http://localhost:5001`، وAPI المتوافق مع OpenAI على `http://localhost:5001/v1`. في التطبيق الآخر اختر نوع API متوافقًا مع OpenAI (أو نوعًا مدعومًا آخر) ووجّهه إلى هذا العنوان؛ ويغيّره الخيار المخصص `--port`.' },
+          { q: 'هل توجد مواقع مزيفة لـ KoboldCpp؟', a: 'نعم، بحسب المشروع. يحذّر README الخاص بـ KoboldCpp من مواقع منتحلة على نطاقات أخرى (يذكر اثنين) ويصفها بأنها خبيثة وغير تابعة للمشروع، ويوصي بالوثوق فقط بالملفات التنفيذية الرسمية على [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest) وبالموقع الرسمي [koboldcpp.net](https://koboldcpp.net).' },
         ],
       },
       sources: {
@@ -2299,7 +2442,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'LostRuins/koboldcpp على GitHub', description: 'مستودع الشيفرة المصدرية، وملف رخصة AGPL 3.0، وملف README الذي يضم قائمة الميزات ونسخ البناء.' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'إصدارات KoboldCpp على GitHub', description: 'مصدر التحميل الذي يحدده المشروع بوصفه رسميًا، مع نسخ بناء لكل منصة وخلفية معالج رسومي؛ وتربط ملاحظات الإصدار أيضًا بنسخة ROCm متجددة.' },
-          { url: 'https://koboldcpp.net', title: 'موقع KoboldCpp', description: 'الموقع الرسمي للمشروع؛ يوجّه إلى GitHub Releases للتحميل وفيه صفحة "staying safe". لم يُعثر على صفحة سياسة خصوصية في 2 نوفمبر 2026.' },
+          { url: 'https://koboldcpp.net', title: 'موقع KoboldCpp', description: 'الموقع الرسمي للمشروع؛ يوجّه إلى GitHub Releases للتحميل وفيه صفحة "staying safe". لم يُعثر على صفحة سياسة خصوصية في 15 ديسمبر 2026.' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: staying safe', description: 'دليل المشروع نفسه للوثوق بالتنزيلات الرسمية فقط؛ ويرتبط به README في تحذيره من التصيّد.' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'ويكي KoboldCpp', description: 'وثائق رسمية عن الإعداد واختيار خلفية المعالج الرسومي واستخدام KoboldAI Lite.' },
         ],
       },
@@ -2319,9 +2463,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-ko.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-06',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: '설치 없이 편집기가 내장된 로컬 LLM 앱을 찾는 롤플레이 및 소설 창작 사용자, 그리고 Ollama, LM Studio, 순정 llama.cpp와 단일 파일형 추론 엔진을 비교하려는 사람',
     primaryTerm: 'KoboldCpp',
@@ -2342,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'KoboldCpp는 여전히 유지 관리되고 있으며, llama.cpp 대비 실제로 무엇을 추가로 제공합니까?',
-        answer: '그렇습니다. KoboldCpp는 GitHub 저장소에서 자주 새 버전을 출시합니다(최신 v1.124.2, 2026년 10월 31일 출시, 마지막 업스트림 업데이트 2026년 11월 13일). 스토리 편집·롤플레이 도구를 갖춘 내장 KoboldAI Lite 웹 UI, 설치가 필요 없는 단일 파일 배포, 그리고 내장된 이미지 생성과 음성 인식 기능을 추가로 제공하며, 이는 순정 llama.cpp만으로는 제공되지 않습니다.',
+        answer: '그렇습니다. KoboldCpp는 GitHub 저장소에서 자주 새 버전을 출시합니다(최신 v1.126.2, 2026년 12월 4일 출시, 마지막 업스트림 업데이트 2026년 12월 6일). 스토리 편집·롤플레이 도구를 갖춘 내장 KoboldAI Lite 웹 UI, 설치가 필요 없는 단일 파일 배포, 그리고 내장된 이미지 생성과 음성 인식 기능을 추가로 제공하며, 이는 순정 llama.cpp만으로는 제공되지 않습니다.',
         bullets: [
           '실행 파일 하나 — 설치 프로그램, Python, Docker 모두 불필요',
           '라이선스: AGPL 3.0(카피레프트); 내부적으로 llama.cpp(MIT)를 기반으로 함',
@@ -2350,7 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GPU 백엔드: CUDA, Vulkan(AMD 권장), 리눅스용 롤링 ROCm 빌드, CPU 전용 구동',
           'Stable Diffusion 이미지 생성과 Whisper 음성 인식도 포함',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2361,6 +2505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'KoboldAI Lite: 내장 인터페이스', anchor: 'koboldcpp-koboldai-lite-interface' },
       { label: 'KoboldCpp 다운로드 및 실행 방법', anchor: 'how-to-download-run-koboldcpp' },
       { label: 'GPU 및 하드웨어 지원', anchor: 'koboldcpp-hardware-support' },
+      { label: 'KoboldCpp에 다른 앱은 어떻게 연결합니까?', anchor: 'koboldcpp-api-integrations' },
       { label: 'KoboldCpp에서 VRAM별로 어떤 모델이 들어가나요?', anchor: 'koboldcpp-models-per-vram' },
       { label: 'KoboldCpp는 누구에게 적합한가', anchor: 'who-should-use-koboldcpp' },
       { label: 'KoboldCpp와 대안 비교', anchor: 'koboldcpp-vs-alternatives' },
@@ -2385,6 +2530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '내장 웹 UI인 KoboldAI Lite는 소설 창작과 롤플레이용으로 설계됨: 편집 가능한 출력, Memory/World Info 필드, 여러 채팅/어드벤처 모드',
           'CUDA(NVIDIA) 또는 Vulkan(벤더 공통, AMD 권장 경로)을 통한 GPU 가속; 리눅스용 롤링 ROCm 빌드도 존재; CPU 전용 구동도 완전히 지원',
           '같은 실행 파일에 Stable Diffusion 이미지 생성과 Whisper 음성 인식도 내장',
+          'README에 따르면 비디오 생성, 음성 합성, 음악 생성, MCP 서버 지원, 내장 에이전트도 제공하며, 각각 호환되는 모델 파일이 필요합니다',
         ],
         callouts: [
           { type: 'note', text: 'KoboldCpp README는 GitHub Releases 페이지의 공식 릴리스 바이너리만 신뢰하도록 안내한다. 다른 사이트에 같은 이름으로 올라온 파일은 정품 빌드인지 확인할 수 없다.' },
@@ -2407,7 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '소스 코드', '받는 곳': '[GitHub](https://github.com/LostRuins/koboldcpp) (AGPL 3.0)' },
           { '플랫폼': '공식 웹사이트', '받는 곳': '[koboldcpp.net](https://koboldcpp.net)' },
         ],
-        note: 'Windows에서는 .exe를 더블클릭하면 실행됩니다. Linux와 macOS 파일은 실행 권한을 부여(chmod +x)한 뒤 터미널에서 시작해야 하며, macOS는 첫 실행을 차단할 수 있습니다. 공식 웹사이트의 다운로드도 같은 GitHub Releases 페이지로 연결됩니다. 2026년 11월 2일 기준 koboldcpp.net에서 개인정보 처리방침 페이지는 찾지 못했습니다.',
+        note: 'Windows에서는 .exe를 더블클릭하면 실행됩니다. Linux와 macOS 파일은 실행 권한을 부여(chmod +x)한 뒤 터미널에서 시작해야 하며, macOS는 첫 실행을 차단할 수 있습니다. 공식 웹사이트의 다운로드도 같은 GitHub Releases 페이지로 연결됩니다. 2026년 12월 15일 기준 koboldcpp.net에서 개인정보 처리방침 페이지는 찾지 못했습니다.',
       },
       systemRequirements: {
         id: 'koboldcpp-system-requirements',
@@ -2428,7 +2574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp는 llama.cpp 추론 엔진을 기반으로 구축되어 GGUF 형식의 언어 모델을 로컬에서 실행하는 무료 단일 파일 프로그램이며, LostRuins라는 익명 개발자가 유지 관리한다.** 원조 KoboldAI 프로젝트의 인터페이스 관례를 계승하되, Python 기반 추론 스택이 아닌 llama.cpp 백엔드 위에서 동작하도록 개조되었다.',
           '이 프로젝트는 [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp)에서 호스팅되며 GNU Affero General Public License 버전 3(AGPL 3.0) — 즉 카피레프트 라이선스로 공개된다. 이는 llama.cpp 자체가 내부에서 사용하는 관대한 MIT 라이선스와는 다르다. 버전은 자주 출시된다.',
-          '최신 버전은 [v1.124.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.124.2)(2026년 10월 31일 출시)이며, 저장소의 마지막 업데이트는 2026년 11월 13일입니다. v1.124 시리즈에는 audio.cpp에서 통합된 일부 텍스트 음성 변환 모델과 YuE2 음악 생성이 추가되었습니다. v1.123.1(2026년 10월 13일) 등 이전 릴리스는 [Releases 페이지](https://github.com/LostRuins/koboldcpp/releases)에서 볼 수 있습니다. 이름은 Kobold CPP, kobold.cpp, koboldccp 등으로도 표기되지만 모두 같은 프로젝트를 가리킵니다.',
+          '최신 버전은 [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2)(2026년 12월 4일 출시)이며, 저장소의 마지막 업데이트는 2026년 12월 6일입니다. 릴리스 노트에 따르면 v1.126.2에는 업스트림에서 가져온 새 텍스트 모델 지원, 웹 UI의 전체 백업 및 복원, 그리고 MCP 설정 파일을 원격 URL이 아닌 디스크에서만 불러올 수 있게 하는 보안 규칙이 추가되었습니다. v1.125.1(2026년 11월 22일), v1.124.2(2026년 10월 31일) 등 이전 릴리스는 [Releases 페이지](https://github.com/LostRuins/koboldcpp/releases)에서 볼 수 있습니다. 이름은 Kobold CPP, kobold.cpp, koboldccp 등으로도 표기되지만 모두 같은 프로젝트를 가리킵니다.',
         ],
         items: [
           '플랫폼별로 실행 파일 하나로 배포 — koboldcpp.exe(Windows), koboldcpp-linux-x64(Linux), koboldcpp-mac-arm64(macOS Apple Silicon)',
@@ -2479,6 +2625,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '구형 하드웨어 — oldpc 빌드는 최신 표준 빌드를 실행할 수 없는 기기를 위해 CUDA 11 및 AVX1 전용 CPU를 대상으로 함',
           'CPU 전용 — nocuda 빌드는 GPU 없이도 동작하지만, GPU 가속 추론 대비 속도는 낮음',
         ],
+      },
+      apiIntegrations: {
+        id: 'koboldcpp-api-integrations',
+        title: 'KoboldCpp에 다른 앱은 어떻게 연결합니까?',
+        content: '**KoboldCpp는 기본적으로 5001번 포트에서 자체 KoboldAI API와 OpenAI 호환 엔드포인트를 제공하므로, 다른 앱이 로컬 백엔드로 사용할 수 있습니다.** README에 다음 주소와 API가 나와 있습니다.',
+        items: [
+          'KoboldAI Lite 웹 UI 및 기본 API 주소: `http://localhost:5001`',
+          'OpenAI 호환 API: `http://localhost:5001/v1`',
+          '대화형 API 문서: `http://localhost:5001/api`',
+          'README에 나열된 그 외 API: KoboldAI, OpenAI, Anthropic, Ollama, AUTOMATIC1111, ComfyUI, XTTS',
+          'README는 텍스트 외에도 이미지·비디오·음성·음악 생성, 도구 호출, MCP 서버 지원, 내장 KoboldCpp Agent를 설명합니다. 텍스트 외 기능은 각각 호환되는 모델 파일이 필요합니다',
+        ],
+        note: '출처: [KoboldCpp README](https://github.com/LostRuins/koboldcpp). `--port`를 지정하면 주소가 바뀌며, 연결하는 앱은 호환되는 API 유형으로 설정해야 합니다. PromptQuorum은 이러한 연동을 테스트하지 않았습니다.',
       },
       modelsPerVram: {
         id: 'koboldcpp-models-per-vram',
@@ -2580,6 +2739,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'KoboldCpp는 프로덕션이나 멀티유저 용도에 적합한가?', a: '아니다, 그것은 설계 목표가 아니다. KoboldCpp는 풍부한 창작 인터페이스를 갖춘 단일 사용자 로컬 사용을 위해 구축되었다. 고동시성 멀티유저 프로덕션 서빙에는 vLLM이나 NVIDIA TensorRT-LLM이 적절한 도구다.' },
           { q: 'KoboldCpp와 Ollama의 차이는 무엇인가?', a: '둘 다 llama.cpp를 기반으로 하지만, Ollama는 내장 UI 없이 최소한의 CLI와 모델 레지스트리에 집중하는 반면, KoboldCpp는 동일한 단일 실행 파일 안에 브라우저 완결형 창작·롤플레이 인터페이스(KoboldAI Lite)를 내장하고 있다.' },
           { q: 'KoboldCpp를 내려받아도 안전한가요?', a: 'KoboldCpp의 소스 코드는 AGPL 3.0으로 공개되어 있고, 프로젝트는 공식 다운로드 위치로 GitHub Releases 페이지를 제시하며 공식 웹사이트에서도 가짜 사이트를 경고합니다. PromptQuorum은 코드를 감사하거나 바이너리를 검사하지 않았으므로, 프로젝트의 공식 출처(GitHub Releases 또는 릴리스 노트에 실린 링크)에서만 내려받고 그 밖의 출처는 검증되지 않은 것으로 취급하십시오.' },
+          { q: 'KoboldCpp는 어떤 주소를 사용하며 다른 앱은 어떻게 연결합니까?', a: 'README에 따르면 KoboldAI Lite 웹 UI와 기본 API는 `http://localhost:5001`, OpenAI 호환 API는 `http://localhost:5001/v1`에 있습니다. 다른 앱에서 OpenAI 호환(또는 다른 지원) API 유형을 선택하고 이 주소를 지정하십시오. `--port`를 지정하면 주소가 바뀝니다.' },
+          { q: 'KoboldCpp를 사칭하는 가짜 웹사이트가 있습니까?', a: '프로젝트에 따르면 있습니다. KoboldCpp README는 다른 도메인의 유사 사이트(두 곳을 명시)가 악성이며 프로젝트와 무관하다고 경고하고, [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases/latest)의 릴리스 바이너리와 공식 웹사이트 [koboldcpp.net](https://koboldcpp.net)만 신뢰하라고 안내합니다.' },
         ],
       },
       sources: {
@@ -2588,7 +2749,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://github.com/LostRuins/koboldcpp', title: 'GitHub의 LostRuins/koboldcpp', description: '소스 코드 저장소, AGPL 3.0 라이선스 파일, 기능 목록과 빌드 변형을 담은 README.' },
           { url: 'https://github.com/LostRuins/koboldcpp/releases', title: 'KoboldCpp GitHub Releases', description: '프로젝트가 공식 다운로드 출처로 제시하는 위치로, 플랫폼별·GPU 백엔드별 빌드 변형을 제공하며 릴리스 노트에는 롤링 ROCm 빌드 링크도 있다.' },
-          { url: 'https://koboldcpp.net', title: 'KoboldCpp 웹사이트', description: 'KoboldCpp 프로젝트 공식 웹사이트. 다운로드는 GitHub Releases로 안내하며 "staying safe" 페이지가 있다. 2026년 11월 2일 기준 개인정보 처리방침 페이지는 찾지 못했다.' },
+          { url: 'https://koboldcpp.net', title: 'KoboldCpp 웹사이트', description: 'KoboldCpp 프로젝트 공식 웹사이트. 다운로드는 GitHub Releases로 안내하며 "staying safe" 페이지가 있다. 2026년 12월 15일 기준 개인정보 처리방침 페이지는 찾지 못했다.' },
+          { url: 'https://koboldcpp.net/docs/install/staying-safe/', title: 'KoboldCpp: staying safe', description: '공식 다운로드만 신뢰하도록 안내하는 프로젝트 자체 가이드로, README의 피싱 경고에서 링크합니다.' },
           { url: 'https://github.com/LostRuins/koboldcpp/wiki', title: 'KoboldCpp 위키', description: '설정, GPU 백엔드 선택, KoboldAI Lite 사용법에 관한 공식 문서.' },
         ],
       },
