@@ -1,0 +1,208 @@
+
+## 2026-12-15 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- Farfalle ([github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)) is a free, open-source, self-hosted AI search engine styled after Perplexity, with ${ST.en('farfalle')} GitHub stars as of this review. It answers questions by combining a search provider (SearXNG, Tavily, Serper, or B
+- Farfalle is a free, open-source, self-hosted AI search engine (Perplexity-style) with ${ST.en('farfalle')} GitHub stars. Here is how it installs, works with local LLMs, and who it fits.
+- ${ST.en('farfalle')} GitHub stars as of this review (2026-12-15)
+- Free and open source under Apache 2.0, verified 2026-12-15
+- ${ST.en('farfalle')} GitHub stars as of this review (2026-12-15)
+- Product type: a self-hosted web app (with an underlying API) — not a hosted SaaS product
+- Scale: ${ST.en('farfalle')} GitHub stars as of this review (2026-12-15)
+- Last upstream update: September 27, 2024 (latest commit on the main branch, per the GitHub repository, which has no tagged releases) — see the maintenance warning at the top of this page
+- Roadmap: the repository README marks Ollama support, Docker deployment, SearXNG, a pre-built Docker image, custom LLMs via LiteLLM, chat history and expert search as done, and lists chatting with local files as the one open item — verify the current status on the repository before relying on it
+- Use Farfalle as your browser\'s default search engine
+- The README documents how to add Farfalle as a custom search engine in your browser (using `http://localhost:3000/?q=%s` as the search URL), so every address-bar search returns a cited AI answer from your own instance.
+- Want a zero-setup, fully hosted product — Farfalle is a self-hosted project
+- Need to chat with your own local files today — the repository README lists that as its one open roadmap item
+- **Farfalle is not a good fit if you want a zero-setup hosted product, a chat over your own local files, a project with recent updates, or deep multi-step research reports.**
+- Not a local-file-chat tool yet — the README lists "Chat with local files" as the one open roadmap item
+- Mistake 2: Expecting to chat with your own files out of the box
+- The README marks chat history and expert search as done but still lists "Chat with local files" as open — check the current README before assuming it is available.
+- Mistake 3: Trusting the demo link in the README
+- The README still lists `farfalle.dev` as a live demo, but when PromptQuorum checked on 2026-12-15 that address redirected to an unrelated website. Do not enter API keys or other data there; to try Farfalle, self-host it from the repository instead.
+- Is Farfalle still maintained?
+- The latest commit on the main branch of the GitHub repository is dated September 27, 2024, and the repository has no tagged releases, so it has had no update for more than a year. It may be unmaintained — check the repository for recent activity before relying on it.
+- Chat history: yes, the README roadmap marks it as done, together with expert search. Chatting with local files is the one roadmap item still open, so it is not available yet. Check the current README for updated status.
+- The canonical source-code repository, Apache 2.0 licensed, with ${ST.en('farfalle')} stars as of this review.
+- Farfalle ([github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)) محرك بحث بالذكاء الاصطناعي مجاني ومفتوح المصدر وذاتي الاستضافة، مصمم على غرار Perplexity، وحصل على ${ST.ar('farfalle')} نجمة على GitHub حتى وقت إعداد هذه المراجعة. يجيب عن الأسئلة من خلال الجمع بين مزوّد بحث (SearXNG أ
+- Farfalle محرك بحث بالذكاء الاصطناعي مجاني ومفتوح المصدر وذاتي الاستضافة (على غرار Perplexity) حصل على أكثر من ${ST.ar('farfalle')} نجمة على GitHub. إليك كيفية تثبيته وعمله مع نماذج LLM المحلية ولمن يناسب.
+- ${ST.ar('farfalle')} نجمة على GitHub حتى تاريخ هذه المراجعة (2026-12-15)
+- مجاني ومفتوح المصدر بموجب ترخيص Apache 2.0، تم التحقق بتاريخ 2026-12-15
+- ${ST.ar('farfalle')} نجمة على GitHub حتى تاريخ هذه المراجعة (2026-12-15)
+- نوع المنتج: تطبيق ويب مستضاف ذاتيًا (مع واجهة برمجية أساسية) — وليس منتج SaaS مستضافًا
+- الحجم: ${ST.ar('farfalle')} نجمة على GitHub حتى تاريخ هذه المراجعة (2026-12-15)
+- آخر تحديث من المصدر الأصلي: 27 سبتمبر 2024 (أحدث commit في الفرع الرئيسي بحسب مستودع GitHub الذي لا يحتوي على إصدارات موسومة) — راجع تحذير الصيانة في أعلى هذه الصفحة
+- خارطة الطريق: يضع README المستودع علامة «منجز» على دعم Ollama ونشر Docker وSearXNG وصورة Docker جاهزة والنماذج اللغوية المخصصة عبر LiteLLM وسجل الدردشة والبحث الخبير، ويدرج الدردشة مع الملفات المحلية بوصفها البند المفتوح الوحيد — تحقق من الحالة الحالية في المستودع قبل الاعتماد عليها
+- استخدام Farfalle كمحرك البحث الافتراضي في متصفحك
+- يشرح README كيفية إضافة Farfalle كمحرك بحث مخصص في متصفحك (باستخدام `http://localhost:3000/?q=%s` كعنوان للبحث)، فيعيد كل بحث من شريط العنوان إجابة ذكاء اصطناعي موثقة بالمصادر من نسختك الخاصة.
+- تريد منتجًا مستضافًا بالكامل دون أي إعداد — Farfalle مشروع مستضاف ذاتيًا
+- تحتاج اليوم إلى الدردشة مع ملفاتك المحلية — يدرج README المستودع ذلك بوصفه البند المفتوح الوحيد في خارطة الطريق
+- **Farfalle ليس خيارًا مناسبًا إذا كنت تريد منتجًا مستضافًا دون إعداد، أو دردشة مع ملفاتك المحلية، أو مشروعًا بتحديثات حديثة، أو تقارير بحث معمقة متعددة الخطوات.**
+- ليس بعد أداة للدردشة مع الملفات المحلية — يدرج README بند «Chat with local files» بوصفه البند المفتوح الوحيد في خارطة الطريق
+- الخطأ 2: توقع الدردشة مع ملفاتك الخاصة فور التثبيت
+- يضع README علامة «منجز» على سجل الدردشة والبحث الخبير، لكنه يُبقي «Chat with local files» مفتوحًا — راجع README الحالي قبل افتراض توفره.
+- الخطأ 3: الوثوق برابط العرض التجريبي في README
+- لا يزال README يذكر `farfalle.dev` كعرض تجريبي مباشر، لكن عندما تحققت PromptQuorum في 2026-12-15 كان هذا العنوان يعيد التوجيه إلى موقع غير ذي صلة. لا تُدخل هناك مفاتيح API أو أي بيانات أخرى؛ ولتجربة Farfalle استضِفه بنفسك من المستودع.
+- هل لا يزال Farfalle قيد الصيانة؟
+- أحدث commit في الفرع الرئيسي لمستودع GitHub مؤرخ في 27 سبتمبر 2024، ولا يحتوي المستودع على إصدارات موسومة، أي أنه بلا تحديث منذ أكثر من عام. قد يكون المشروع غير مُصان — تحقق من النشاط الحديث في المستودع قبل الاعتماد عليه.
+- هل يدعم Farfalle سجل الدردشة أو البحث في ملفاتي المحلية؟
+- سجل الدردشة: نعم، تضع خارطة طريق README عليه علامة «منجز» مع البحث الخبير. الدردشة مع الملفات المحلية هي البند الوحيد الذي لا يزال مفتوحًا في خارطة الطريق، لذا فهي غير متاحة بعد. راجع README الحالي لمعرفة الحالة المحدثة.
+- المستودع المرجعي للشيفرة المصدرية، مرخّص بموجب Apache 2.0، ويضم ${ST.ar('farfalle')} نجمة حتى تاريخ هذه المراجعة.
+- Farfalle ([github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)) ist eine kostenlose, quelloffene, selbst gehostete KI-Suchmaschine im Stil von Perplexity, mit ${ST.de('farfalle')} GitHub-Stars zum Zeitpunkt dieser Rezension. Sie beantwortet Fragen, indem sie einen Suchanbieter (Sea
+- Farfalle ist eine kostenlose, quelloffene, selbst gehostete KI-Suchmaschine (im Stil von Perplexity) mit über ${ST.de('farfalle')} GitHub-Stars. Hier erfahren Sie, wie die Installation funktioniert, wie sie mit lokalen LLMs arbeitet und für wen sie sich eignet.
+- ${ST.de('farfalle')} GitHub-Stars zum Zeitpunkt dieser Rezension (18.09.2026)
+- ${ST.de('farfalle')} GitHub-Stars zum Zeitpunkt dieser Rezension (18.09.2026)
+- Produkttyp: eine selbst gehostete Webanwendung (mit zugrunde liegender API) — kein gehostetes SaaS-Produkt
+- Umfang: ${ST.de('farfalle')} GitHub-Stars zum Zeitpunkt dieser Rezension (18.09.2026)
+- Letztes Upstream-Update: 27. September 2024 (jüngster Commit im Hauptzweig laut GitHub-Repository, das keine getaggten Releases hat) — siehe den Wartungshinweis oben auf dieser Seite
+- Roadmap: Das README des Repositorys markiert Ollama-Unterstützung, Docker-Bereitstellung, SearXNG, ein vorgefertigtes Docker-Image, eigene LLMs über LiteLLM, Chatverlauf und Expertensuche als erledigt und führt das Chatten mit lokalen Dateien als einzigen offenen Punkt auf — prüfen Sie den aktuellen
+- Farfalle als Standardsuchmaschine Ihres Browsers nutzen
+- Das README beschreibt, wie Sie Farfalle als benutzerdefinierte Suchmaschine in Ihrem Browser hinterlegen (mit `http://localhost:3000/?q=%s` als Such-URL), sodass jede Suche in der Adressleiste eine zitierte KI-Antwort aus Ihrer eigenen Instanz liefert.
+- ein Produkt ohne jede Einrichtung, vollständig gehostet, möchten — Farfalle ist ein selbst gehostetes Projekt
+- schon heute mit Ihren eigenen lokalen Dateien chatten möchten — das README des Repositorys führt das als einzigen offenen Roadmap-Punkt auf
+- **Farfalle ist keine gute Wahl, wenn Sie ein Produkt ohne jede Einrichtung, einen Chat über Ihre eigenen lokalen Dateien, ein Projekt mit aktuellen Updates oder tiefe, mehrstufige Recherche-Berichte möchten.**
+- Noch kein Tool zum Chatten mit lokalen Dateien — das README führt „Chat with local files“ als einzigen offenen Roadmap-Punkt auf
+- Fehler 2: Chat mit eigenen Dateien sofort einsatzbereit erwarten
+- Das README markiert Chatverlauf und Expertensuche als erledigt, führt „Chat with local files“ aber weiterhin als offen auf — prüfen Sie das aktuelle README, bevor Sie von der Verfügbarkeit ausgehen.
+- Fehler 3: Dem Demo-Link im README vertrauen
+- Das README nennt `farfalle.dev` weiterhin als Live-Demo, doch bei der Prüfung durch PromptQuorum am 2026-12-15 leitete diese Adresse auf eine fremde, nicht zugehörige Website weiter. Geben Sie dort keine API-Schlüssel oder sonstigen Daten ein; wenn Sie Farfalle ausprobieren möchten, hosten Sie es st
+- Wird Farfalle noch gepflegt?
+- Der jüngste Commit im Hauptzweig des GitHub-Repositorys stammt vom 27. September 2024, und das Repository hat keine getaggten Releases — es gab also seit mehr als einem Jahr kein Update. Das Projekt wird möglicherweise nicht mehr gepflegt; prüfen Sie die Aktivität im Repository, bevor Sie sich darau
+- Chatverlauf: ja, die Roadmap im README markiert ihn zusammen mit der Expertensuche als erledigt. Das Chatten mit lokalen Dateien ist der einzige noch offene Roadmap-Punkt und daher noch nicht verfügbar. Prüfen Sie das aktuelle README auf Statusänderungen.
+- Das kanonische Quellcode-Repository, Apache-2.0-lizenziert, mit ${ST.de('farfalle')} Stars zum Zeitpunkt dieser Rezension.
+- Farfalle ([github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)) es un motor de búsqueda de IA gratuito, de código abierto y autoalojado, con un estilo similar a Perplexity, con ${ST.es('farfalle')} estrellas en GitHub al momento de esta reseña. Responde preguntas combinando un prov
+- Farfalle es un motor de búsqueda de IA autoalojado, gratuito y de código abierto (estilo Perplexity) con más de ${ST.es('farfalle')} estrellas en GitHub. Así se instala, funciona con LLMs locales y para quién es adecuado.
+- ${ST.es('farfalle')} estrellas en GitHub al momento de esta reseña (2026-12-15)
+- Gratuito y de código abierto bajo Apache 2.0, verificado el 2026-12-15
+- ${ST.es('farfalle')} estrellas en GitHub al momento de esta reseña (2026-12-15)
+- Tipo de producto: una aplicación web autoalojada (con una API subyacente) — no un producto SaaS alojado
+- Escala: ${ST.es('farfalle')} estrellas en GitHub al momento de esta reseña (2026-12-15)
+- Última actualización upstream: 27 de septiembre de 2024 (último commit de la rama principal según el repositorio de GitHub, que no tiene versiones etiquetadas) — consulta el aviso de mantenimiento al inicio de esta página
+- Roadmap: el README del repositorio marca como hechos el soporte de Ollama, el despliegue con Docker, SearXNG, una imagen de Docker precompilada, los LLM personalizados mediante LiteLLM, el historial de chat y la búsqueda experta, y lista el chat con archivos locales como único punto abierto — verifi
+- Usa Farfalle como buscador predeterminado de tu navegador
+- El README explica cómo añadir Farfalle como buscador personalizado en tu navegador (con `http://localhost:3000/?q=%s` como URL de búsqueda), de modo que cada búsqueda desde la barra de direcciones devuelva una respuesta de IA con fuentes citadas desde tu propia instancia.
+- Quieres un producto alojado sin ninguna configuración — Farfalle es un proyecto autoalojado
+- Necesitas chatear hoy con tus propios archivos locales — el README del repositorio lo lista como su único punto abierto de la roadmap
+- **Farfalle no es una buena opción si quieres un producto alojado sin configuración, un chat sobre tus propios archivos locales, un proyecto con actualizaciones recientes o informes de investigación profundos de varios pasos.**
+- Todavía no es una herramienta de chat con archivos locales — el README lista «Chat with local files» como único punto abierto de la roadmap
+- Error 2: esperar chatear con tus propios archivos desde el primer momento
+- El README marca el historial de chat y la búsqueda experta como hechos, pero «Chat with local files» sigue abierto — revisa el README actual antes de asumir que está disponible.
+- Error 3: fiarse del enlace de demo del README
+- El README sigue citando `farfalle.dev` como demo en vivo, pero cuando PromptQuorum lo comprobó el 2026-12-15, esa dirección redirigía a un sitio web sin relación. No introduzcas allí claves de API ni otros datos; para probar Farfalle, autoalójalo desde el repositorio.
+- ¿Sigue Farfalle manteniéndose?
+- El último commit de la rama principal del repositorio de GitHub es del 27 de septiembre de 2024 y el repositorio no tiene versiones etiquetadas, así que lleva más de un año sin actualizaciones. Puede que ya no se mantenga — revisa la actividad reciente del repositorio antes de confiar en él.
+- ¿Farfalle admite historial de chat o la búsqueda en mis archivos locales?
+- Historial de chat: sí, la roadmap del README lo marca como hecho, junto con la búsqueda experta. El chat con archivos locales es el único punto de la roadmap todavía abierto, por lo que aún no está disponible. Consulta el README actual para ver el estado actualizado.
+- El repositorio de código fuente canónico, con licencia Apache 2.0, con ${ST.es('farfalle')} estrellas al momento de esta reseña.
+- Farfalle ([github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)) est un moteur de recherche IA gratuit, open source et auto-hébergé, dans le style de Perplexity, avec ${ST.fr('farfalle')} étoiles GitHub au moment de cet avis. Il répond aux questions en combinant un fournisseur de re
+- Farfalle est un moteur de recherche IA gratuit, open source et auto-hébergé (façon Perplexity), avec plus de ${ST.fr('farfalle')} étoiles GitHub. Installation, LLM locaux et public cible.
+- ${ST.fr('farfalle')} étoiles GitHub au moment de cet avis (18/09/2026)
+- ${ST.fr('farfalle')} étoiles GitHub au moment de cet avis (18/09/2026)
+- Type de produit : une application web auto-hébergée (avec une API sous-jacente) — pas un produit SaaS hébergé
+- Échelle : ${ST.fr('farfalle')} étoiles GitHub au moment de cet avis (18/09/2026)
+- Dernière mise à jour en amont : 27 septembre 2024 (dernier commit de la branche principale selon le dépôt GitHub, qui n\'a pas de version étiquetée) — voir l\'avertissement de maintenance en haut de cette page
+- Roadmap : le README du dépôt marque comme réalisés la prise en charge d\'Ollama, le déploiement Docker, SearXNG, une image Docker préconstruite, les LLM personnalisés via LiteLLM, l\'historique de chat et la recherche experte, et indique le chat avec des fichiers locaux comme seul point encore ouver
+- Utiliser Farfalle comme moteur de recherche par défaut de votre navigateur
+- Le README explique comment ajouter Farfalle comme moteur de recherche personnalisé dans votre navigateur (avec `http://localhost:3000/?q=%s` comme URL de recherche), de sorte que chaque recherche depuis la barre d\'adresse renvoie une réponse IA avec sources, issue de votre propre instance.
+- Vous voulez un produit hébergé sans aucune installation — Farfalle est un projet auto-hébergé
+- Vous voulez dès aujourd\'hui discuter avec vos propres fichiers locaux — le README du dépôt l\'indique comme seul point ouvert de sa roadmap
+- **Farfalle ne convient pas si vous voulez un produit hébergé sans installation, un chat sur vos propres fichiers locaux, un projet mis à jour récemment ou des rapports de recherche approfondis en plusieurs étapes.**
+- Pas encore un outil de chat avec des fichiers locaux — le README indique « Chat with local files » comme seul point ouvert de sa roadmap
+- Erreur 2 : s\'attendre à discuter avec ses propres fichiers dès l\'installation
+- Le README marque l\'historique de chat et la recherche experte comme réalisés, mais « Chat with local files » reste ouvert — consultez le README actuel avant de supposer que c\'est disponible.
+- Erreur 3 : se fier au lien de démo du README
+- Le README cite toujours `farfalle.dev` comme démo en ligne, mais lors de la vérification de PromptQuorum le 2026-12-15, cette adresse redirigeait vers un site web sans rapport. N\'y saisissez ni clés API ni autres données ; pour essayer Farfalle, auto-hébergez-le plutôt depuis le dépôt.
+- Farfalle est-il encore maintenu ?
+- Le dernier commit de la branche principale du dépôt GitHub date du 27 septembre 2024 et le dépôt n\'a aucune version étiquetée : il n\'a donc reçu aucune mise à jour depuis plus d\'un an. Il se peut qu\'il ne soit plus maintenu — vérifiez l\'activité récente du dépôt avant de vous y fier.
+- Farfalle gère-t-il l\'historique de chat ou la recherche dans mes fichiers locaux ?
+- Historique de chat : oui, la roadmap du README le marque comme réalisé, avec la recherche experte. Le chat avec des fichiers locaux est le seul point de la roadmap encore ouvert ; il n\'est donc pas disponible. Consultez le README actuel pour l\'état à jour.
+- Le dépôt de code source canonique, sous licence Apache 2.0, avec ${ST.fr('farfalle')} étoiles au moment de cet avis.
+- Farfalle（[github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)）は、Perplexityを模した無料・オープンソースのセルフホスト型AI検索エンジンです。本レビュー時点でGitHubスター数は${ST.ja('farfalle')}。検索プロバイダー（SearXNG、Tavily、Serper、Bing）と、クラウドモデルまたはOllama経由で動かす完全ローカルモデルのいずれかを組み合わせて質問に回答します。本レビューでは、Farfalleが実際に何をするか、インストール方法、そして誰に向いている
+- Farfalleは、${ST.ja('farfalle')}以上のGitHubスターを持つ無料・オープンソースのセルフホスト型AI検索エンジン（Perplexityスタイル）です。インストール方法、ローカルLLMとの連携、そして向いている人を解説します。
+- 本レビュー時点（2026-12-15）でGitHubスター${ST.ja('farfalle')}
+- Apache 2.0の下で無料・オープンソース（2026-12-15確認）
+- 本レビュー時点（2026-12-15）でGitHubスター${ST.ja('farfalle')}
+- 製品タイプ：セルフホスト型のWebアプリ（基盤となるAPI付き）— ホスト型SaaS製品ではありません
+- 規模：本レビュー時点（2026-12-15）でGitHubスター${ST.ja('farfalle')}
+- アップストリームの最終更新：2024年9月27日（GitHubリポジトリのメインブランチの最新コミット。タグ付きリリースはありません）— このページ上部のメンテナンス警告もご覧ください
+- ロードマップ：リポジトリのREADMEでは、Ollama対応、Docker展開、SearXNG、ビルド済みDockerイメージ、LiteLLM経由のカスタムLLM、チャット履歴、エキスパート検索が完了済みとされ、ローカルファイルとのチャットが唯一の未完了項目として挙げられています — 頼る前にリポジトリで最新の状況を確認してください
+- Farfalleをブラウザの既定の検索エンジンにする
+- READMEには、Farfalleをブラウザのカスタム検索エンジンとして追加する手順（検索URLに `http://localhost:3000/?q=%s` を使用）が記載されており、アドレスバーでの検索のたびに、自分のインスタンスから出典付きのAI回答が返ります。
+- 設定不要のフルホスト型製品を求めている — Farfalleはセルフホスト型のプロジェクトです
+- 今すぐ自分のローカルファイルとチャットしたい — リポジトリのREADMEでは、これが唯一の未完了のロードマップ項目とされています
+- **設定不要のホスト型製品、自分のローカルファイルに対するチャット、最近更新されているプロジェクト、または多段階の本格的なリサーチレポートが必要な場合、Farfalleは適していません。**
+- ローカルファイルとのチャットにはまだ対応していません — READMEでは「Chat with local files」が唯一の未完了のロードマップ項目とされています
+- 間違い2：自分のファイルとのチャットが最初から使えると期待する
+- READMEではチャット履歴とエキスパート検索は完了済みですが、「Chat with local files」は未完了のままです — 利用できると決めつける前に、最新のREADMEを確認してください。
+- READMEは今も `farfalle.dev` をライブデモとして挙げていますが、PromptQuorumが2026-12-15に確認した時点では、このアドレスは無関係のWebサイトへリダイレクトされていました。そこにAPIキーなどのデータを入力しないでください。Farfalleを試すには、リポジトリから自分でセルフホストしてください。
+- Farfalleは今もメンテナンスされていますか？
+- GitHubリポジトリのメインブランチの最新コミットは2024年9月27日付で、タグ付きリリースもないため、1年以上更新がありません。メンテナンスが止まっている可能性があります — 頼る前に、リポジトリの最近の動きを確認してください。
+- Farfalleはチャット履歴やローカルファイルの検索に対応していますか？
+- チャット履歴：はい。READMEのロードマップではエキスパート検索とともに完了済みとされています。ローカルファイルとのチャットは唯一残っているロードマップ項目で、まだ利用できません。最新の状況はREADMEで確認してください。
+- 本レビュー時点でスター${ST.ja('farfalle')}を持つ、Apache 2.0ライセンスの正規のソースコードリポジトリです。
+- O Farfalle ([github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)) é um mecanismo de busca de IA gratuito, de código aberto e autogerenciado, no estilo Perplexity, com ${ST.pt('farfalle')} estrelas no GitHub até esta análise. Ele responde perguntas combinando um provedor de busca (S
+- O Farfalle é um mecanismo de busca de IA gratuito, de código aberto e autogerenciado (estilo Perplexity), com mais de ${ST.pt('farfalle')} estrelas no GitHub. Veja como instalar, como funciona com LLMs locais e para quem é indicado.
+- ${ST.pt('farfalle')} estrelas no GitHub até esta análise (18/09/2026)
+- ${ST.pt('farfalle')} estrelas no GitHub até esta análise (18/09/2026)
+- Tipo de produto: um aplicativo web auto-hospedado (com uma API subjacente) — não um produto SaaS hospedado
+- Escala: ${ST.pt('farfalle')} estrelas no GitHub até esta análise (18/09/2026)
+- Última atualização upstream: 27 de setembro de 2024 (último commit da branch principal segundo o repositório do GitHub, que não tem releases com tag) — veja o aviso de manutenção no topo desta página
+- Roadmap: o README do repositório marca como concluídos o suporte ao Ollama, a implantação com Docker, o SearXNG, uma imagem Docker pré-construída, LLMs personalizados via LiteLLM, o histórico de chat e a busca especializada, e lista o chat com arquivos locais como o único item em aberto — verifique 
+- Use o Farfalle como mecanismo de busca padrão do seu navegador
+- O README explica como adicionar o Farfalle como mecanismo de busca personalizado no seu navegador (usando `http://localhost:3000/?q=%s` como URL de busca), de modo que cada busca na barra de endereços retorne uma resposta de IA com fontes citadas da sua própria instância.
+- Você quer um produto hospedado sem nenhuma configuração — o Farfalle é um projeto auto-hospedado
+- Você precisa conversar hoje com seus próprios arquivos locais — o README do repositório lista isso como o único item em aberto do roadmap
+- **O Farfalle não é uma boa escolha se você quer um produto hospedado sem configuração, um chat sobre seus próprios arquivos locais, um projeto com atualizações recentes ou relatórios de pesquisa profundos em várias etapas.**
+- Ainda não é uma ferramenta de chat com arquivos locais — o README lista "Chat with local files" como o único item em aberto do roadmap
+- Erro 2: esperar conversar com seus próprios arquivos logo de início
+- O README marca o histórico de chat e a busca especializada como concluídos, mas ainda lista "Chat with local files" como em aberto — consulte o README atual antes de presumir que está disponível.
+- Erro 3: confiar no link de demonstração do README
+- O README ainda cita `farfalle.dev` como demonstração ao vivo, mas quando a PromptQuorum verificou em 2026-12-15, esse endereço redirecionava para um site sem relação com o projeto. Não insira chaves de API nem outros dados ali; para experimentar o Farfalle, hospede-o você mesmo a partir do repositór
+- O Farfalle ainda é mantido?
+- O último commit da branch principal do repositório do GitHub é de 27 de setembro de 2024 e o repositório não tem releases com tag, ou seja, está há mais de um ano sem atualização. Ele pode estar sem manutenção — verifique a atividade recente do repositório antes de confiar nele.
+- O Farfalle oferece histórico de chat ou busca nos meus arquivos locais?
+- Histórico de chat: sim, o roadmap do README o marca como concluído, junto com a busca especializada. O chat com arquivos locais é o único item do roadmap ainda em aberto, portanto ainda não está disponível. Consulte o README atual para ver o status atualizado.
+- O repositório de código-fonte canônico, licenciado sob Apache 2.0, com ${ST.pt('farfalle')} estrelas até esta análise.
+- Farfalle（[github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle)）是一款免费开源、自托管的 AI 搜索引擎，风格仿照 Perplexity，截至本评测已获得 ${ST.zh('farfalle')} 个 GitHub 星标。它通过结合搜索提供方（SearXNG、Tavily、Serper 或 Bing）和 LLM 来回答问题，该 LLM 既可以是云端模型，也可以是通过 Ollama 运行的完全本地模型。本评测介绍 Farfalle 实际能做什么、如何安装，以及适合哪些用户。
+- Farfalle 是一款免费开源、自托管的 AI 搜索引擎（类 Perplexity），已获得 ${ST.zh('farfalle')} 个 GitHub 星标。了解它的安装方式、如何配合本地 LLM 使用，以及适用人群。
+- 截至本评测（2026-12-15），已获得 ${ST.zh('farfalle')} 个 GitHub 星标
+- 采用 Apache 2.0 免费开源许可，2026-12-15 核实
+- 截至本评测（2026-12-15），已获得 ${ST.zh('farfalle')} 个 GitHub 星标
+- 产品类型：自托管的Web应用（带底层API）— 不是托管式SaaS产品
+- 规模：截至本评测（2026-12-15），已获得 ${ST.zh('farfalle')} 个 GitHub 星标
+- 上游最近更新：2024年9月27日（据GitHub仓库，主分支的最新提交；仓库没有带标签的发布版本）— 请参阅本页顶部的维护警告
+- 路线图：仓库README将Ollama支持、Docker部署、SearXNG、预构建Docker镜像、通过LiteLLM使用自定义LLM、聊天记录和专家搜索标记为已完成，并将与本地文件聊天列为唯一未完成的项目 — 依赖前请在仓库核实最新状态
+- README说明了如何把Farfalle添加为浏览器的自定义搜索引擎（搜索URL使用 `http://localhost:3000/?q=%s`），这样每次在地址栏搜索，都会从您自己的实例返回带引用来源的AI回答。
+- 想要无需任何设置的完全托管产品 — Farfalle是自托管项目
+- 现在就需要与自己的本地文件聊天 — 仓库README将其列为唯一未完成的路线图项目
+- **如果您想要无需设置的托管产品、针对自己本地文件的聊天、近期仍有更新的项目，或深入的多步骤研究报告，Farfalle并不合适。**
+- 暂不支持与本地文件聊天 — README将“Chat with local files”列为唯一未完成的路线图项目
+- README将聊天记录和专家搜索标记为已完成，但“Chat with local files”仍未完成 — 在假定其可用之前，请查看最新的README。
+- README仍将 `farfalle.dev` 列为在线演示，但PromptQuorum在2026-12-15核查时，该地址已重定向到一个无关网站。请勿在那里输入API密钥或其他数据；想试用Farfalle，请从仓库自行托管。
+- GitHub仓库主分支的最新提交日期为2024年9月27日，且仓库没有带标签的发布版本，也就是说已超过一年没有更新。它可能已无人维护 — 依赖前请先查看仓库的近期活动。
+- Farfalle支持聊天记录或搜索我自己的本地文件吗？
+- 聊天记录：支持，README路线图将其与专家搜索一并标记为已完成。与本地文件聊天是路线图中唯一尚未完成的项目，因此暂不可用。请查看最新README了解状态。
+- 权威的源代码仓库，采用 Apache 2.0 许可，截至本评测已获得 ${ST.zh('farfalle')} 个星标。
+- Farfalle([github.com/rashadphz/farfalle](https://github.com/rashadphz/farfalle))는 Perplexity 스타일을 따른 무료 오픈소스 자체 호스팅 AI 검색 엔진으로, 이번 리뷰 기준 GitHub 스타 ${ST.ko('farfalle')}개를 기록하고 있습니다. 검색 제공업체(SearXNG, Tavily, Serper, Bing)와 LLM을 결합하여 질문에 답하며, 이때 LLM은 클라우드 모델일 수도 있고 Ollama를 통해 실행되는 완전한 로컬 모델일 수도 있습니다. 이
+- Farfalle는 GitHub 스타 ${ST.ko('farfalle')}개 이상을 보유한 무료 오픈소스 자체 호스팅 AI 검색 엔진(Perplexity 스타일)입니다. 설치 방법, 로컬 LLM과의 연동, 적합한 사용자를 확인하십시오.
+- 이번 리뷰 기준(2026-12-15) GitHub 스타 ${ST.ko('farfalle')}개
+- Apache 2.0 라이선스의 무료 오픈소스, 2026-12-15 확인
+- 이번 리뷰 기준(2026-12-15) GitHub 스타 ${ST.ko('farfalle')}개
+- 제품 유형: 셀프 호스팅 웹 앱(내부 API 포함) — 호스팅형 SaaS 제품이 아닙니다
+- 규모: 이번 리뷰 기준(2026-12-15) GitHub 스타 ${ST.ko('farfalle')}개
+- 업스트림 마지막 업데이트: 2024년 9월 27일(GitHub 저장소 메인 브랜치의 최신 커밋 기준이며 태그된 릴리스는 없습니다) — 이 페이지 상단의 유지보수 경고를 참고하세요
+- 로드맵: 저장소 README는 Ollama 지원, Docker 배포, SearXNG, 사전 빌드된 Docker 이미지, LiteLLM을 통한 커스텀 LLM, 채팅 기록, 전문가 검색을 완료로 표시하고, 로컬 파일과의 채팅을 유일한 미완료 항목으로 명시합니다 — 의존하기 전에 저장소에서 최신 상태를 확인하세요
+- Farfalle을 브라우저 기본 검색 엔진으로 사용하기
+- README에는 Farfalle을 브라우저의 사용자 지정 검색 엔진으로 추가하는 방법(검색 URL로 `http://localhost:3000/?q=%s` 사용)이 나와 있어, 주소창에서 검색할 때마다 직접 운영하는 인스턴스에서 출처가 인용된 AI 답변을 받을 수 있습니다.
+- 설정이 전혀 필요 없는 완전 호스팅 제품을 원하는 경우 — Farfalle은 셀프 호스팅 프로젝트입니다
+- 지금 바로 내 로컬 파일과 채팅해야 하는 경우 — 저장소 README는 이를 유일한 미완료 로드맵 항목으로 명시합니다
+- **설정이 필요 없는 호스팅 제품, 내 로컬 파일 대상 채팅, 최근 업데이트가 있는 프로젝트, 또는 여러 단계의 심층 리서치 보고서를 원한다면 Farfalle은 적합하지 않습니다.**
+- 로컬 파일과의 채팅은 아직 지원하지 않습니다 — README는 “Chat with local files”를 유일한 미완료 로드맵 항목으로 명시합니다
+- 실수 2: 내 파일과의 채팅이 처음부터 된다고 기대하기
+- README는 채팅 기록과 전문가 검색을 완료로 표시하지만 “Chat with local files”는 여전히 미완료로 둡니다 — 사용 가능하다고 가정하기 전에 최신 README를 확인하세요.
+- 실수 3: README의 데모 링크를 그대로 믿기
+- README는 여전히 `farfalle.dev`를 라이브 데모로 안내하지만, PromptQuorum이 2026-12-15에 확인했을 때 이 주소는 관련 없는 다른 웹사이트로 리디렉션되었습니다. 그곳에 API 키나 다른 데이터를 입력하지 마세요. Farfalle을 써 보려면 저장소에서 직접 셀프 호스팅하세요.
+- GitHub 저장소 메인 브랜치의 최신 커밋은 2024년 9월 27일자이고 태그된 릴리스도 없어, 1년 넘게 업데이트가 없습니다. 유지보수가 중단되었을 수 있으니 의존하기 전에 저장소의 최근 활동을 확인하세요.
+- Farfalle은 채팅 기록이나 내 로컬 파일 검색을 지원하나요?
+- 채팅 기록: 예, README 로드맵은 전문가 검색과 함께 완료로 표시합니다. 로컬 파일과의 채팅은 로드맵에서 유일하게 남은 항목이라 아직 사용할 수 없습니다. 최신 상태는 README에서 확인하세요.
+- 이번 리뷰 기준 스타 ${ST.ko('farfalle')}개를 보유한 정식 소스 코드 저장소이며, Apache 2.0 라이선스입니다.

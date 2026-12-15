@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // Next.js/FastAPI search app that calls out to Ollama or a cloud LLM for synthesis — no in-process inference of its own, hardware floor depends on whichever local model is connected, verified 2026-09-18
-  stars: 3541, // verified via GitHub API 2026-09-18
+  stars: 3542, // verified via GitHub API 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'docs'],
@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   reviewSlug: 'farfalle-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, webSearch: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2024-09-27', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2024-09-27', // GitHub API: latest commit on main + pushed_at 2024-09-27, no releases; re-read 2026-12-15 (stale warning ON)
   lastUpstreamUpdateSource: 'https://github.com/rashadphz/farfalle',
 }
