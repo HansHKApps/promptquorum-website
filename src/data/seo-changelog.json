@@ -106973,5 +106973,28 @@
       "period": "28d to 2026-12-15"
     },
     "deployedAt": null
+  },
+  {
+    "id": "458a96ff-6076-43a4-a89d-97e10d88241b",
+    "slug": "/power-local-llm/best-ai-coding-tools-comparison-2026",
+    "date": "2026-12-15T18:47:46.341Z",
+    "fields": [
+      {
+        "field": "title+meta+body",
+        "old": "Best AI Coding Tools Compared 2026: Cursor vs Continue.dev",
+        "new": "Best AI Coding Tools Compared 2026: Cline, Cursor, Copilot"
+      }
+    ],
+    "queries": [
+      "ai coding agent 2026, best llm for autocomplete, continue.dev alternative, use local llm with cursor"
+    ],
+    "baseline": {
+      "position": 12.85,
+      "impressions": 497,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
   }
 ]
