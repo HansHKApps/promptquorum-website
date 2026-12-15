@@ -106399,6 +106399,32 @@
     "deployedAt": null
   },
   {
+    "id": "8650193e-46e7-4df9-9392-a497357f4500",
+    "slug": "/power-local-llm/ollama-review",
+    "date": "2026-12-15T18:17:21.611Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ollama is a free, open-source command-line tool and API for running AI models locally via llama.cpp and MLX. Verified install steps, API details, and license for 2026.",
+        "new": "Is Ollama legit? A free, MIT-licensed command-line tool and API for running AI models locally via llama.cpp and MLX. Install steps, pricing, privacy."
+      }
+    ],
+    "queries": [
+      "ollama review",
+      "is ollama legit",
+      "is ollama safe",
+      "is ollama trusted"
+    ],
+    "baseline": {
+      "position": 12.2,
+      "impressions": 1912,
+      "clicks": 6,
+      "ctr": 0.0031380753138075313,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "5e410d7e-590b-4c0c-90f8-6790c341dce4",
     "slug": "power-local-llm/honey-llm-review",
     "date": "2026-12-15T18:12:26.677Z",
