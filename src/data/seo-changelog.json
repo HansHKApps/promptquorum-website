@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -106945,6 +106945,29 @@
       "cursor 후기"
     ],
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "538abc44-2056-4d4b-967b-0fc703ed0141",
+    "slug": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
+    "date": "2026-12-15T18:44:54.470Z",
+    "fields": [
+      {
+        "field": "title,metaDescription,body",
+        "old": "Cursor/Windsurf names, Cascade, Cline MIT, old prices",
+        "new": "Grok Build/Devin Desktop renames, verified prices, Apache-2.0, Bodega One Code beta pricing"
+      }
+    ],
+    "queries": [
+      "windsurf mit cursor verglichen; cline propre; windsurf alternative; cline vs windsurf pricing"
+    ],
+    "baseline": {
+      "position": 7,
+      "impressions": 330,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-17..2026-12-15 (90d)"
+    },
     "deployedAt": null
   },
   {
