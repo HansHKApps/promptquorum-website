@@ -64,7 +64,7 @@ const ALLOWED = [
   'GeForce RTX', 'Radeon RX', 'DGX Spark', 'Framework Desktop', 'At the Edge', 'Ask Hans',
   'Gemini Flash', 'Gemini Pro', 'Claude Opus', 'Claude Sonnet', 'Claude Haiku',
   'PromptQuorum', 'Ollama', 'llama.cpp', 'vLLM', 'On-Device AI', 'On-Premises', 'Roo Code',
-  'Alibaba Cloud', 'Tencent Cloud', 'faster-whisper', 'whisper.cpp', 'Jarvis for Mac', 'ACDSee Ultimate',
+  'Alibaba Cloud', 'Tencent Cloud', 'Grok Build', 'faster-whisper', 'whisper.cpp', 'Jarvis for Mac', 'ACDSee Ultimate',
 ]
 
 /** App names from the directory tiles are product names too (many contain ordinary English words). */

@@ -2,7 +2,10 @@
 // Added 2026-10-16 following maker outreach (Ryan Lucas, SpiritBox, Alberta, Canada).
 // Scope is deliberately anchored to the current R6 Early Access offer at the developer's request: the download is NOT described as a
 // qualified multi-service AI workstation, proven GPU orchestration or a ready-to-use RAG/automation bundle.
-// Verified on 2026-10-16 against: spiritbox.ca/ultimate.html (R6 Windows Early Access, $199 USD one-time, Gumroad checkout, Docker Desktop
+// Re-verified 2026-12-15 (R7.14-rc1): spiritbox.ca/ultimate.html, /requirements.html, /release-status.html (v1.12.14 / R7.14-rc1, SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip,
+// 82,739,959 bytes, no release date given), /lm-studio-ultimate-checklist.html, /products.html (Basic $0+ pay-what-you-want, Pro $49, Ultimate $199), Gumroad listing ($199 USD). The bundled spiritbox-llm engine is
+// now primary and LM Studio is optional. No page gives a dated release, so lastUpstreamUpdate stays unset (unknown, not 'no updates').
+// Earlier verification on 2026-10-16 (R6) against: spiritbox.ca/ultimate.html (R6 Windows Early Access, $199 USD one-time, Gumroad checkout, Docker Desktop
 // with WSL2/Linux containers + a working LM Studio model/server required, models separate), spiritbox.ca/lm-studio-ultimate-checklist.html,
 // spiritbox.ca/release-status.html ("SpiritBox Ultimate v1.12 R6", SpiritBox_Ultimate_v1.12_R6_Windows.zip, 82,534,488 bytes; 519 payload hashes
 // verified; streaming fix passed offline tests only; fresh R6 real-model run and clean-PC install UNVERIFIED), spiritbox.ca/requirements.html
@@ -19,13 +22,13 @@ export const app: ToolRecord = {
   name: 'SpiritBox Ultimate',
   categories: ['general-chat-clients'],
   interfaces: ['desktop'],
-  locality: 'local', // core inference runs through the user's own LM Studio; optional integrations may contact third parties per the privacy page
-  platforms: ['win'], // Windows 10/11 only per spiritbox.ca/requirements.html (macOS and Linux not qualified for Ultimate R6)
-  worksWith: ['LM Studio', 'Docker Desktop', 'WSL2'],
-  engine: 'external', // needs an already-working LM Studio model and server; models are separate downloads
+  locality: 'local', // core inference runs on the bundled engine or the user's own LM Studio; optional integrations may contact third parties per the privacy page
+  platforms: ['win'], // Windows 10/11 only per spiritbox.ca/requirements.html (macOS and Linux not qualified for Ultimate R7.14-rc1)
+  worksWith: ['LM Studio', 'Docker Desktop', 'WSL2'], // LM Studio optional since R7
+  engine: 'both', // R7.14-rc1: bundled spiritbox-llm engine is primary, LM Studio is optional; models are separate downloads
   license: 'Proprietary (commercial licence)', // buyer policies: use of the delivered edition under its included licence; no licence text on the offer page
   price: 'paid', // $199 USD one-time via Gumroad (Early Access); the separate Basic edition is free
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // release "does not establish a general RAM or VRAM minimum"; fit depends on the LM Studio model
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // release "does not establish a general RAM or VRAM minimum"; fit depends on the chosen model
   stars: null,
   addedDate: '2026-10-16',
   status: 'listed',
@@ -36,30 +39,31 @@ export const app: ToolRecord = {
   },
   installEffort: 'terminal-setup',
   installEvidence:
-    'Checked 2026-10-16: spiritbox.ca/ultimate.html and the buyer checklist describe a zip archive (SpiritBox_Ultimate_v1.12_R6_Windows.zip, Gumroad) to extract into a new empty folder and set up via Windows setup scripts and LMSTUDIO_FIRST.md; prerequisites are Docker Desktop with WSL2/Linux containers and a working LM Studio server. No installer wizard or releases page is described.',
+    'Checked 2026-12-15: spiritbox.ca/ultimate.html, the setup checklist and requirements describe a zip archive (SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip, 82,739,959 bytes, Gumroad) to extract into a new empty folder and set up via QUICK_START.md (Minimal profile) or, for the optional LM Studio route, LMSTUDIO_FIRST.md; prerequisite is Docker Desktop with Compose, WSL2 and Linux containers. No installer wizard or releases page is described.',
   tagline: {
-      en: 'Windows Early Access app for LM Studio users, combining Guide-based chats, saved chats and spoken replies; needs Docker Desktop',
-      de: 'Windows-App im Early Access für LM-Studio-Nutzer: Guide-basierte Chats, gespeicherte Chats und gesprochene Antworten; braucht Docker Desktop',
-      fr: 'Application Windows en accès anticipé pour utilisateurs de LM Studio : conversations par Guides, discussions enregistrées et réponses parlées ; exige Docker Desktop',
-      ja: 'LM Studioユーザー向けのWindows先行アクセスアプリ。Guide会話、保存チャット、音声返答をまとめて提供。Docker Desktop必須',
-      zh: '面向 LM Studio 用户的 Windows 抢先体验应用,整合 Guide 对话、已保存聊天和语音回复;需要 Docker Desktop',
-      es: 'App en Early Access para Windows y usuarios de LM Studio: chats con Guides, chats guardados y respuestas habladas; requiere Docker Desktop',
-      pt: 'App em Early Access para Windows e usuários do LM Studio: chats com Guides, chats salvos e respostas faladas; exige Docker Desktop',
-      ar: 'تطبيق وصول مبكر لويندوز لمستخدمي LM Studio يجمع محادثات Guides والمحادثات المحفوظة والردود المنطوقة؛ يتطلب Docker Desktop',
-      ko: 'LM Studio 사용자를 위한 Windows 얼리 액세스 앱. Guide 대화, 저장된 채팅, 음성 답변을 제공하며 Docker Desktop이 필요합니다',
+      en: 'Windows Early Access app combining Guide-based chats, saved chats and spoken replies on a bundled engine; LM Studio optional, Docker Desktop required',
+      de: 'Windows-App im Early Access mit Guide-basierten Chats, gespeicherten Chats und gesprochenen Antworten auf eigener Engine; LM Studio optional, braucht Docker Desktop',
+      fr: 'Application Windows en accès anticipé : conversations par Guides, discussions enregistrées et réponses parlées sur moteur intégré ; LM Studio facultatif, Docker Desktop requis',
+      ja: 'Guide会話、保存チャット、音声返答を同梱エンジンでまとめて提供するWindows先行アクセスアプリ。LM Studioは任意、Docker Desktop必須',
+      zh: 'Windows 抢先体验应用，基于内置引擎整合 Guide 对话、已保存聊天和语音回复；LM Studio 可选，需要 Docker Desktop',
+      es: 'App en Early Access para Windows: chats con Guides, chats guardados y respuestas habladas con motor incluido; LM Studio opcional, requiere Docker Desktop',
+      pt: 'App em Early Access para Windows: chats com Guides, chats salvos e respostas faladas com mecanismo incluído; LM Studio opcional, exige Docker Desktop',
+      ar: 'تطبيق وصول مبكر لويندوز يجمع محادثات Guides والمحادثات المحفوظة والردود المنطوقة على محرك مضمّن؛ LM Studio اختياري ويتطلب Docker Desktop',
+      ko: '번들 엔진 기반으로 Guide 대화, 저장된 채팅, 음성 답변을 제공하는 Windows 얼리 액세스 앱. LM Studio는 선택, Docker Desktop 필요',
   },
-  // Comparison attributes taken from spiritbox.ca on 2026-10-16; a missing key = not stated, never false.
-  // voice = spoken replies are part of the R6 offer. builtInEngine / ollama / customEndpoint / mcp / fileChat stay unset: not verified for R6.
-  compare: { voice: true },
-  lastVerifiedDate: '2026-10-16',
+  // Comparison attributes taken from spiritbox.ca on 2026-12-15; a missing key = not stated, never false.
+  // voice = spoken replies are part of the offer; builtInEngine = requirements page: 'The bundled spiritbox-llm engine is primary. LM Studio is optional.'
+  // ollama / customEndpoint / mcp / fileChat stay unset: not verified for R7.14-rc1.
+  compare: { voice: true, builtInEngine: true },
+  lastVerifiedDate: '2026-12-15',
   reviewSlug: 'spiritbox-ultimate-review',
   pqReview: {
-    date: '2026-10-16',
-    version: 'v1.12 R6',
+    date: '2026-12-15',
+    version: '1.12.14 / R7.14-rc1',
     versionSourceUrl: 'https://spiritbox.ca/release-status.html',
   },
   verdict:
-    'Best for technical Windows users who already run LM Studio and want to trial Guide-based chats, saved chats and spoken replies together; limited by the Docker and WSL2 prerequisites, Windows-only support, and R6 testing gaps (no fresh real-model run or clean-PC install yet).',
+    'Best for technical Windows users who want to trial Guide-based chats, saved chats and spoken replies on a bundled local engine, optionally with LM Studio; limited by the Docker and WSL2 prerequisites, Windows-only support, and R7.14-rc1 testing gaps (no paid-checkout test, clean Docker install or new voice generation covered).',
   founder: {
     who: {
       en: 'Ryan Lucas, developer of SpiritBox',

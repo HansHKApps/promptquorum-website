@@ -1,0 +1,529 @@
+
+## 2026-12-15 (vs HEAD)
+- SpiritBox Ultimate Review: Windows Early Access Local AI App
+- SpiritBox Ultimate Review: Windows Early Access R7
+- SpiritBox Ultimate is a separate Windows application that combines Guide-based conversations, saved chats and spoken replies for people who run local AI. This review covers the current offer, SpiritBox Ultimate 1.12.14 / R7.14-rc1, a Windows Early Access package that needs Docker Desktop with WSL2; 
+- SpiritBox Ultimate review: Windows Early Access app with Guides, saved chats and spoken replies. Bundled engine, LM Studio optional; testing limits listed.
+- SpiritBox Ultimate R7 review: a Windows Early Access app with Guides, saved chats and spoken replies. Bundled engine, optional LM Studio; Docker required.
+- Technical Windows users who want to know exactly what the SpiritBox Ultimate R7 offer covers, what it requires, and what has not been verified.
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1 is a Windows Early Access application that combines Guide-based conversations, saved chats and spoken replies, with a bundled spiritbox-llm engine as the primary chat backend and LM Studio as an optional one.** It is aimed at technical Windows users who are c
+- No, not as the current download. The developer\'s requirements page calls it a "Limited core release", and full-workstation features and other hardware configurations remain unqualified.
+- Windows 10 or 11 only; macOS, Linux, CPU-only, AMD GPU and Intel GPU customer support are not included.
+- What the Package Includes and Excludes
+- SpiritBox Ultimate is a separate Windows application, currently in Early Access, that ships its own chat engine and can optionally connect to LM Studio.
+- You download the application and supply the models; SpiritBox Ultimate provides the interface, the bundled spiritbox-llm engine and the Docker-based setup around them, and its developer says plainly which parts have not been tested yet.
+- Prerequisites: Docker Desktop with WSL2 and Linux containers; an LM Studio model and server is optional.
+- Package: a Windows zip with the application, setup scripts and guides (QUICK_START.md, UPDATING.md, LMSTUDIO_FIRST.md); models are separate.
+- This review is based on the developer\'s Ultimate offer, setup checklist, requirements, release-evidence, privacy and policy pages, plus a comment from the developer. PromptQuorum has not installed or tested SpiritBox Ultimate.
+- **SpiritBox Ultimate is a separate Windows application that adds Guide-based conversations, saved chats and spoken replies in one interface; its bundled spiritbox-llm engine is the primary backend, and an LM Studio model and server you already operate is optional.**
+- In SpiritBox, a Guide is a reusable set of conversation instructions, as described on the developer\'s [Ultimate offer page](https://spiritbox.ca/ultimate.html). The developer\'s [edition comparison](https://spiritbox.ca/products.html) positions Basic as free local chat with custom guides, Pro as na
+- **SpiritBox Ultimate R7 is a Windows download sold once for $199 USD through Gumroad.**
+- [Setup checklist](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [R7 release evidence](https://spiritbox.ca/release-status.html)
+- Version: SpiritBox Ultimate 1.12.14 / R7.14-rc1 (Windows Early Access, 82,739,959-byte zip), from the developer\'s release-evidence page, which gives no release date. Setup means extracting a zip archive and following the included scripts and guides; the sources describe no installer wizard, and a d
+- **R7 needs Windows 10 or 11 and Docker Desktop with Compose, WSL2 and Linux containers; the bundled spiritbox-llm engine is primary, LM Studio is optional, and macOS and Linux are not qualified.**
+- Hardware is not fixed. The release does not establish a general RAM or VRAM minimum; fit depends on the chosen model, context length and other running workloads, and CPU-only, AMD GPU and Intel GPU customer support are not included. Models are separate downloads. The internet is needed for initial d
+- The steps below follow the developer\'s checklist and updating notes; PromptQuorum has not run them.
+- The documented route needs WSL2 and Linux containers; see [Docker\'s Windows instructions](https://docs.docker.com/desktop/setup/install/windows-install/).
+- For an existing installation, the offer page says to read UPDATING.md, extract the new release into a new folder, never run a second installation against the same container names, back up your data and not delete Docker volumes.
+- Start with the Minimal profile and QUICK_START.md
+- New installations follow the package\'s QUICK_START.md, which begins with the Minimal profile.
+- Optional: confirm the model works in LM Studio chat
+- For the LM Studio route, start its server from the Developer tab and record the model identifier and server address; see [LM Studio\'s server documentation](https://lmstudio.ai/docs/developer/core/server). A working chat does not prove that SpiritBox can reach the server.
+- Optional: follow LMSTUDIO_FIRST.md
+- The package\'s own guide covers the connection steps for the LM Studio route.
+- What the Package Includes and Excludes
+- **The R7 download is a Windows zip covering Guide-based conversations, saved chats, local Piper spoken replies and the bundled spiritbox-llm engine, together with setup scripts and guides.**
+- **Models.** Not included; model files are supplied separately and should suit your hardware.
+- **Workflow bundles.** ComfyUI and n8n need separate setup and are not provided as a tested bundle; full retrieval or graph features, VoiceLab training and live Telegram or n8n workflows also need separate configuration.
+- **Optional services.** F5 needs separate setup, personal voices and reference files are excluded, and video is unqualified.
+- **Descriptions to avoid.** At the developer\'s request, this review does not describe the download as a qualified multi-service AI workstation, a proven GPU-orchestration system or a ready-to-use RAG or automation bundle; the release evidence does not support those descriptions.
+- **The developer\'s release evidence for R7.14-rc1 lists a paid checkout, a clean Docker installation, new voice generation and a live automation service as not covered, and PromptQuorum has not tested it either.**
+- **Verified (developer-reported).** The release-evidence page says the Gumroad seller download matched the release checksum, and an isolated Windows update from 1.12.12, with rollback, restored all 600 original files.
+- **Browser checks (developer-reported).** Offline browser checks confirmed saved voice replay after reload, a clear error for missing audio and successful replay once the file was restored; Proposal, Checklist and Repurpose now keep a pending request visible after reload.
+- **Earlier checklists (developer-reported).** The developer\'s edition comparison says the bundled Qwen3-14B checklist passed on R7.6 and that the optional LM Studio GPT-OSS 20B summary and restart persistence passed on R7.7.
+- **Not covered.** A paid checkout, a clean Docker installation, new voice generation and a live automation service.
+- **Unqualified.** Full-workstation features, the optional Full integrations, video, document recall, ComfyUI, and CPU-only, AMD GPU, Intel GPU, macOS and Linux setups.
+- **Not stated.** The sources give no release dates and do not mention code signing or SmartScreen behaviour.
+- Ryan Lucas, the developer of SpiritBox, supplied the following comment for this review in October 2026, when the current offer was the R6 release. It is presented as the developer\'s own words, not as PromptQuorum\'s independent editorial assessment:
+- **Technical Windows users who are comfortable with Docker, with or without an existing LM Studio setup.**
+- Model runner and local server; optional backend for Ultimate
+- Yes. The developer\'s edition comparison lists Basic at $0+ (pay what you want) and Pro at $49 USD one-time; Pro adds opt-in Piper spoken replies and needs LM Studio plus a two-service Docker stack. Neither is covered by this review.
+- Compare the SHA-256 checksum of SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip (82,739,959 bytes) with the value on the release-evidence page before opening the archive.
+- SpiritBox Ultimate R7 is a narrowly scoped, openly caveated Early Access offer for technical Windows users who want to trial a bundled local engine with Guides, saved chats and spoken replies, optionally alongside LM Studio. Weigh that against the Docker and WSL2 prerequisites, the items the release
+- [SpiritBox Ultimate offer](https://spiritbox.ca/ultimate.html) — R7 price, version, scope and testing limits.
+- [Ultimate setup checklist](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — steps, requirements and verification status.
+- [R7 release evidence](https://spiritbox.ca/release-status.html) — version label, archive, checksum, and verified and unverified items.
+- [Requirements](https://spiritbox.ca/requirements.html) — operating system, container, engine and hardware notes per edition.
+- [Privacy](https://spiritbox.ca/privacy.html) and [buyer policies](https://spiritbox.ca/buyer-policies.html) — data flow, refund, licence and support terms.
+- [SpiritBox editions](https://spiritbox.ca/products.html) — edition comparison, prices and developer-reported checklist results.
+- [SpiritBox Ultimate on Gumroad](https://spiritadmin5.gumroad.com/l/yseqxo) — checkout price in USD.
+- [LM Studio Review](/power-local-llm/lm-studio-review) — the optional model runner and local server SpiritBox Ultimate can connect to.
+- SpiritBox Ultimate Review: Windows Early Access Local AI App
+- SpiritBox Ultimate review: a Windows Early Access application with Guide-based conversations, saved chats and spoken replies. Requirements, privacy, and what the release evidence does not confirm.
+- Technical Windows users evaluating the SpiritBox Ultimate R7 Early Access offer
+- SpiritBox-Ultimate-Rezension: Windows Early Access für lokale KI
+- SpiritBox-Ultimate-Rezension: Early Access R7 (Windows)
+- SpiritBox Ultimate ist eine eigenständige Windows-Anwendung, die Guide-basierte Unterhaltungen, gespeicherte Chats und gesprochene Antworten für Menschen bündelt, die lokale KI betreiben. Diese Rezension bezieht sich auf das aktuelle Angebot, SpiritBox Ultimate 1.12.14 / R7.14-rc1, ein Early-Access-
+- SpiritBox-Ultimate-Rezension: Early-Access-App für Windows mit Guides, gespeicherten Chats, Sprachausgabe. Eigene Engine, LM Studio optional; Testgrenzen.
+- SpiritBox-Ultimate-R7-Rezension: eine Windows-App im Early Access mit Guides, gespeicherten Chats und gesprochenen Antworten. Eigene Engine, LM Studio optional; Docker nötig.
+- Technisch versierte Windows-Nutzer, die genau wissen möchten, was das Angebot SpiritBox Ultimate R7 umfasst, was es voraussetzt und was nicht überprüft wurde.
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1 ist eine Windows-Anwendung im Early Access, die Guide-basierte Unterhaltungen, gespeicherte Chats und gesprochene Antworten bündelt; die mitgelieferte Engine spiritbox-llm ist das primäre Chat-Backend, LM Studio ein optionales.** Sie richtet sich an technisch
+- Nein, nicht in Form des aktuellen Downloads. Die Anforderungsseite des Entwicklers nennt ihn eine „Limited core release“; Funktionen einer vollständigen Workstation und andere Hardware-Konfigurationen bleiben unqualifiziert.
+- Nur Windows 10 oder 11; Support für macOS, Linux, reine CPU-Nutzung sowie AMD- und Intel-GPUs ist nicht enthalten.
+- Was das Paket enthält und was nicht
+- SpiritBox Ultimate ist eine eigenständige Windows-Anwendung im Early Access, die eine eigene Chat-Engine mitbringt und sich optional mit LM Studio verbinden lässt.
+- Sie laden die Anwendung herunter und stellen die Modelle selbst bereit; SpiritBox Ultimate liefert die Oberfläche, die mitgelieferte Engine spiritbox-llm und die Docker-basierte Einrichtung, und der Entwickler sagt offen, welche Teile noch nicht getestet wurden.
+- Voraussetzungen: Docker Desktop mit WSL2 und Linux-Containern; ein LM-Studio-Modell samt Server ist optional.
+- Paket: ein Windows-ZIP mit der Anwendung, Einrichtungsskripten und Anleitungen (QUICK_START.md, UPDATING.md, LMSTUDIO_FIRST.md); Modelle sind separat.
+- Diese Rezension stützt sich auf die Angebotsseite zu Ultimate, die Einrichtungs-Checkliste, die Anforderungen, die Release-Nachweise sowie die Datenschutz- und Richtlinienseiten des Entwicklers und auf einen Kommentar des Entwicklers. PromptQuorum hat SpiritBox Ultimate weder installiert noch getest
+- **SpiritBox Ultimate ist eine eigenständige Windows-Anwendung, die Guide-basierte Unterhaltungen, gespeicherte Chats und gesprochene Antworten in einer Oberfläche vereint; die mitgelieferte Engine spiritbox-llm ist das primäre Backend, ein bereits betriebenes LM-Studio-Modell samt Server ist optiona
+- Ein Guide ist in SpiritBox ein wiederverwendbarer Satz von Gesprächsanweisungen, wie auf der [Angebotsseite zu Ultimate](https://spiritbox.ca/ultimate.html) beschrieben. Der [Editionsvergleich](https://spiritbox.ca/products.html) des Entwicklers beschreibt Basic als kostenlosen lokalen Chat mit eige
+- **SpiritBox Ultimate R7 ist ein Windows-Download, der einmalig für 199 $ USD über Gumroad verkauft wird.**
+- [Einrichtungs-Checkliste](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [R7-Release-Nachweise](https://spiritbox.ca/release-status.html)
+- Version: SpiritBox Ultimate 1.12.14 / R7.14-rc1 (Windows Early Access, ZIP mit 82.739.959 Byte), laut der Release-Nachweis-Seite des Entwicklers, die kein Veröffentlichungsdatum nennt. Die Einrichtung besteht darin, ein ZIP-Archiv zu entpacken und den mitgelieferten Skripten und Anleitungen zu folge
+- **R7 benötigt Windows 10 oder 11 sowie Docker Desktop mit Compose, WSL2 und Linux-Containern; die mitgelieferte Engine spiritbox-llm ist primär, LM Studio optional, und macOS sowie Linux sind nicht qualifiziert.**
+- Die Hardware ist nicht festgelegt. Die Version legt kein allgemeines RAM- oder VRAM-Minimum fest; was passt, hängt vom gewählten Modell, der Kontextlänge und anderen laufenden Lasten ab, und Support für reine CPU-Nutzung sowie AMD- und Intel-GPUs ist nicht enthalten. Modelle sind separate Downloads.
+- Die folgenden Schritte folgen der Checkliste und den Update-Hinweisen des Entwicklers; PromptQuorum hat sie nicht ausgeführt.
+- Der dokumentierte Weg benötigt WSL2 und Linux-Container; siehe die [Windows-Anleitung von Docker](https://docs.docker.com/desktop/setup/install/windows-install/).
+- Für eine bestehende Installation nennt die Angebotsseite: UPDATING.md lesen, die neue Version in einen neuen Ordner entpacken, keine zweite Installation mit denselben Container-Namen starten, Daten sichern und keine Docker-Volumes löschen.
+- Mit dem Minimal-Profil und QUICK_START.md beginnen
+- Neue Installationen folgen der Datei QUICK_START.md des Pakets, die mit dem Minimal-Profil beginnt.
+- Optional: prüfen, ob das Modell im LM-Studio-Chat funktioniert
+- Für den LM-Studio-Weg starten Sie dessen Server im Reiter „Developer“ und notieren Modellkennung und Serveradresse; siehe die [Server-Dokumentation von LM Studio](https://lmstudio.ai/docs/developer/core/server). Ein funktionierender Chat beweist nicht, dass SpiritBox den Server erreicht.
+- Optional: LMSTUDIO_FIRST.md befolgen
+- Die Anleitung des Pakets beschreibt die Verbindungsschritte für den LM-Studio-Weg.
+- Was das Paket enthält und was nicht
+- **Der R7-Download ist ein Windows-ZIP mit Guide-basierten Unterhaltungen, gespeicherten Chats, lokalen gesprochenen Antworten über Piper und der mitgelieferten Engine spiritbox-llm, dazu Einrichtungsskripte und Anleitungen.**
+- **Modelle.** Nicht enthalten; die Modelldateien werden separat bereitgestellt und sollten zu Ihrer Hardware passen.
+- **Workflow-Bündel.** ComfyUI und n8n erfordern eine eigene Einrichtung und werden nicht als getestetes Bündel geliefert; auch vollständige Retrieval- oder Graph-Funktionen, VoiceLab-Training und Live-Workflows mit Telegram oder n8n müssen separat konfiguriert werden.
+- **Optionale Dienste.** F5 erfordert eine eigene Einrichtung, persönliche Stimmen und Referenzdateien sind ausgeschlossen, und Video ist nicht qualifiziert.
+- **Zu vermeidende Beschreibungen.** Auf Wunsch des Entwicklers beschreibt diese Rezension den Download nicht als qualifizierte Multi-Service-KI-Workstation, als bewährtes GPU-Orchestrierungssystem oder als sofort einsatzbereites RAG- oder Automatisierungspaket; die Release-Nachweise stützen diese Bes
+- **Laut den Release-Nachweisen des Entwicklers zu R7.14-rc1 sind ein bezahlter Checkout, eine saubere Docker-Installation, neu erzeugte Sprachausgabe und ein Live-Automatisierungsdienst nicht abgedeckt; auch PromptQuorum hat die Software nicht getestet.**
+- **Geprüft (laut Entwickler).** Die Release-Nachweis-Seite gibt an, dass der Gumroad-Download des Verkäufers zur Release-Prüfsumme passte und ein isoliertes Windows-Update von 1.12.12 mit Rollback alle 600 Originaldateien wiederherstellte.
+- **Browser-Prüfungen (laut Entwickler).** Offline-Browserprüfungen bestätigten die gespeicherte Sprachwiedergabe nach dem Neuladen, eine klare Fehlermeldung bei fehlendem Audio und die erfolgreiche Wiedergabe nach Wiederherstellen der Datei; Proposal, Checklist und Repurpose zeigen eine ausstehende A
+- **Frühere Checklisten (laut Entwickler).** Der Editionsvergleich des Entwicklers nennt die Checkliste mit dem mitgelieferten Qwen3-14B als bestanden auf R7.6 und die optionale LM-Studio-Zusammenfassung mit GPT-OSS 20B samt Neustart-Persistenz als bestanden auf R7.7.
+- **Nicht abgedeckt.** Ein bezahlter Checkout, eine saubere Docker-Installation, neu erzeugte Sprachausgabe und ein Live-Automatisierungsdienst.
+- **Nicht qualifiziert.** Funktionen einer vollständigen Workstation, die optionalen Full-Integrationen, Video, Dokumentenabruf, ComfyUI sowie Setups mit reiner CPU, AMD-GPU, Intel-GPU, macOS und Linux.
+- **Nicht angegeben.** Die Quellen nennen keine Veröffentlichungsdaten und erwähnen weder Code-Signierung noch das Verhalten von SmartScreen.
+- Ryan Lucas, der Entwickler von SpiritBox, hat den folgenden Kommentar für diese Rezension im Oktober 2026 geliefert, als das aktuelle Angebot noch die Version R6 war. Er wird als Aussage des Entwicklers wiedergegeben, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum:
+- **Technisch versierte Windows-Nutzer, die mit Docker vertraut sind, mit oder ohne bestehende LM-Studio-Einrichtung.**
+- Modell-Runner und lokaler Server; optionales Backend für Ultimate
+- Ja. Laut Editionsvergleich des Entwicklers kostet Basic ab 0 $ (Preis frei wählbar) und Pro einmalig 49 $ USD; Pro ergänzt optionale gesprochene Antworten mit Piper und braucht LM Studio sowie einen Docker-Stack mit zwei Diensten. Keine von beiden ist Gegenstand dieser Rezension.
+- Vergleichen Sie vor dem Öffnen des Archivs die SHA-256-Prüfsumme von SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip (82.739.959 Byte) mit dem Wert auf der Release-Nachweis-Seite.
+- SpiritBox Ultimate R7 ist ein eng gefasstes, offen mit Einschränkungen versehenes Early-Access-Angebot für technisch versierte Windows-Nutzer, die eine mitgelieferte lokale Engine mit Guides, gespeicherten Chats und gesprochenen Antworten ausprobieren möchten, wahlweise zusammen mit LM Studio. Wägen
+- [SpiritBox Ultimate – Angebot](https://spiritbox.ca/ultimate.html) — Preis, Version, Umfang und Testgrenzen von R7.
+- [Ultimate-Einrichtungs-Checkliste](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — Schritte, Anforderungen und Prüfstatus.
+- [R7-Release-Nachweise](https://spiritbox.ca/release-status.html) — Versionsbezeichnung, Archiv, Prüfsumme sowie geprüfte und ungeprüfte Punkte.
+- [Anforderungen](https://spiritbox.ca/requirements.html) — Hinweise zu Betriebssystem, Containern, Engine und Hardware je Edition.
+- [Datenschutz](https://spiritbox.ca/privacy.html) und [Käuferrichtlinien](https://spiritbox.ca/buyer-policies.html) — Datenfluss, Rückerstattung, Lizenz und Support.
+- [SpiritBox-Editionen](https://spiritbox.ca/products.html) — Editionsvergleich, Preise und vom Entwickler berichtete Checklisten-Ergebnisse.
+- [SpiritBox Ultimate auf Gumroad](https://spiritadmin5.gumroad.com/l/yseqxo) — Kaufpreis in USD.
+- [LM-Studio-Rezension](/de/power-local-llm/lm-studio-review) — der optionale Modell-Runner und lokale Server, mit dem sich SpiritBox Ultimate verbinden kann.
+- Análisis de SpiritBox Ultimate: app de IA local en Early Access para Windows
+- Análisis de SpiritBox Ultimate: Early Access R7 en Windows
+- SpiritBox Ultimate es una aplicación independiente para Windows que reúne conversaciones basadas en Guides, chats guardados y respuestas habladas para quienes ejecutan IA local. Este análisis se centra en la oferta actual, SpiritBox Ultimate 1.12.14 / R7.14-rc1, un paquete en Early Access para Windo
+- Análisis de SpiritBox Ultimate: app Early Access para Windows con Guides, chats guardados y voz. Motor propio, LM Studio opcional; límites de pruebas.
+- Análisis de SpiritBox Ultimate R7: app en Early Access para Windows con Guides, chats guardados y respuestas habladas. Motor propio, LM Studio opcional; requiere Docker.
+- Usuarios técnicos de Windows que quieren saber exactamente qué cubre la oferta SpiritBox Ultimate R7, qué requiere y qué no se ha verificado.
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1 es una aplicación en Early Access para Windows que combina conversaciones basadas en Guides, chats guardados y respuestas habladas, con el motor incluido spiritbox-llm como backend de chat principal y LM Studio como opción.** Está dirigida a usuarios técnicos
+- No, no tal como se ofrece hoy. La página de requisitos del desarrollador la llama «Limited core release», y las funciones de una estación de trabajo completa y otras configuraciones de hardware siguen sin cualificar.
+- Solo Windows 10 u 11; no se incluye soporte para macOS, Linux, solo CPU, GPU AMD ni GPU Intel.
+- Qué incluye y qué excluye el paquete
+- SpiritBox Ultimate es una aplicación independiente para Windows, ahora en Early Access, que trae su propio motor de chat y puede conectarse de forma opcional a LM Studio.
+- Descargas la aplicación y aportas los modelos; SpiritBox Ultimate ofrece la interfaz, el motor incluido spiritbox-llm y la configuración basada en Docker, y su desarrollador dice con claridad qué partes aún no se han probado.
+- Requisitos: Docker Desktop con WSL2 y contenedores Linux; un modelo y servidor de LM Studio es opcional.
+- Paquete: un zip para Windows con la aplicación, scripts de instalación y guías (QUICK_START.md, UPDATING.md, LMSTUDIO_FIRST.md); los modelos van aparte.
+- Este análisis se basa en la página de la oferta Ultimate, la lista de comprobación de configuración, los requisitos, las pruebas de la versión y las páginas de privacidad y políticas del desarrollador, además de un comentario del desarrollador. PromptQuorum no ha instalado ni probado SpiritBox Ultim
+- **SpiritBox Ultimate es una aplicación independiente para Windows que reúne conversaciones basadas en Guides, chats guardados y respuestas habladas en una sola interfaz; su motor incluido spiritbox-llm es el backend principal, y un modelo y servidor de LM Studio que ya uses es opcional.**
+- En SpiritBox, un Guide es un conjunto reutilizable de instrucciones de conversación, como se describe en la [página de la oferta Ultimate](https://spiritbox.ca/ultimate.html). La [comparación de ediciones](https://spiritbox.ca/products.html) del desarrollador presenta Basic como chat local gratuito 
+- **SpiritBox Ultimate R7 es una descarga para Windows que se vende una sola vez por $199 USD a través de Gumroad.**
+- [Lista de comprobación de configuración](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [Pruebas de la versión R7](https://spiritbox.ca/release-status.html)
+- Versión: SpiritBox Ultimate 1.12.14 / R7.14-rc1 (Early Access para Windows, zip de 82.739.959 bytes), según la página de pruebas de la versión del desarrollador, que no indica fecha de lanzamiento. La instalación consiste en extraer un archivo zip y seguir los scripts y guías incluidos; las fuentes 
+- **R7 requiere Windows 10 u 11 y Docker Desktop con Compose, WSL2 y contenedores Linux; el motor incluido spiritbox-llm es el principal, LM Studio es opcional, y macOS y Linux no están cualificados.**
+- El hardware no está fijado. La versión no establece un mínimo general de RAM o VRAM; lo que sirve depende del modelo elegido, la longitud de contexto y otras cargas en ejecución, y no se incluye soporte para solo CPU, GPU AMD ni GPU Intel. Los modelos se descargan aparte. Hace falta internet para la
+- Los pasos siguientes siguen la lista de comprobación y las notas de actualización del desarrollador; PromptQuorum no los ha ejecutado.
+- La ruta documentada requiere WSL2 y contenedores Linux; consulta las [instrucciones de Docker para Windows](https://docs.docker.com/desktop/setup/install/windows-install/).
+- Para una instalación existente, la página de la oferta indica leer UPDATING.md, extraer la versión nueva en una carpeta nueva, no ejecutar una segunda instalación con los mismos nombres de contenedor, hacer copia de tus datos y no borrar los volúmenes de Docker.
+- Empieza con el perfil Minimal y QUICK_START.md
+- Las instalaciones nuevas siguen el QUICK_START.md del paquete, que empieza con el perfil Minimal.
+- Opcional: comprueba que el modelo funciona en el chat de LM Studio
+- Para la ruta con LM Studio, inicia su servidor desde la pestaña Developer y anota el identificador del modelo y la dirección del servidor; consulta la [documentación del servidor de LM Studio](https://lmstudio.ai/docs/developer/core/server). Que el chat funcione no demuestra que SpiritBox pueda lleg
+- Opcional: sigue LMSTUDIO_FIRST.md
+- La guía del propio paquete cubre los pasos de conexión para la ruta con LM Studio.
+- Qué incluye y qué excluye el paquete
+- **La descarga R7 es un zip para Windows con conversaciones basadas en Guides, chats guardados, respuestas habladas locales con Piper y el motor incluido spiritbox-llm, junto con scripts de instalación y guías.**
+- **Modelos.** No incluidos; los archivos de modelo se suministran aparte y deben ajustarse a tu hardware.
+- **Paquetes de flujos de trabajo.** ComfyUI y n8n requieren configuración aparte y no se entregan como un paquete probado; las funciones completas de recuperación o grafo, el entrenamiento de VoiceLab y los flujos en vivo con Telegram o n8n también requieren configuración aparte.
+- **Servicios opcionales.** F5 requiere configuración aparte, se excluyen las voces personales y los archivos de referencia, y el vídeo no está cualificado.
+- **Descripciones que se evitan.** A petición del desarrollador, este análisis no describe la descarga como una estación de trabajo de IA multiservicio cualificada, un sistema probado de orquestación de GPU ni un paquete RAG o de automatización listo para usar; las pruebas de la versión no respaldan e
+- **Las pruebas de la versión R7.14-rc1 del desarrollador indican que un pago real, una instalación limpia de Docker, la generación de voz nueva y un servicio de automatización en vivo no están cubiertos, y PromptQuorum tampoco lo ha probado.**
+- **Verificado (según el desarrollador).** La página de pruebas de la versión indica que la descarga del vendedor en Gumroad coincidió con la suma de comprobación de la versión y que una actualización aislada en Windows desde la 1.12.12, con reversión, restauró los 600 archivos originales.
+- **Comprobaciones en el navegador (según el desarrollador).** Las comprobaciones sin conexión confirmaron la reproducción de voz guardada tras recargar, un error claro cuando falta el audio y la reproducción correcta una vez restaurado el archivo; Proposal, Checklist y Repurpose ahora mantienen visib
+- **Listas de comprobación anteriores (según el desarrollador).** La comparación de ediciones del desarrollador indica que la lista con el Qwen3-14B incluido se superó en R7.6 y que el resumen opcional con GPT-OSS 20B en LM Studio y la persistencia tras reiniciar se superaron en R7.7.
+- **No cubierto.** Un pago real, una instalación limpia de Docker, la generación de voz nueva y un servicio de automatización en vivo.
+- **Sin cualificar.** Las funciones de estación de trabajo completa, las integraciones Full opcionales, el vídeo, la recuperación de documentos, ComfyUI y las configuraciones con solo CPU, GPU AMD, GPU Intel, macOS y Linux.
+- **No indicado.** Las fuentes no dan fechas de lanzamiento ni mencionan la firma de código ni el comportamiento de SmartScreen.
+- Ryan Lucas, desarrollador de SpiritBox, aportó el siguiente comentario para este análisis en octubre de 2026, cuando la oferta vigente era la versión R6. Se presenta como palabras del propio desarrollador, no como valoración editorial independiente de PromptQuorum:
+- **Usuarios técnicos de Windows que se manejan con Docker, con o sin una configuración previa de LM Studio.**
+- Ejecutor de modelos y servidor local; backend opcional de Ultimate
+- Sí. Según la comparación de ediciones del desarrollador, Basic cuesta desde $0 (el precio lo eliges tú) y Pro $49 USD de pago único; Pro añade respuestas habladas opcionales con Piper y necesita LM Studio y una pila de Docker de dos servicios. Ninguna de las dos se trata en este análisis.
+- Compara la suma de comprobación SHA-256 de SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip (82.739.959 bytes) con el valor de la página de pruebas de la versión antes de abrir el archivo.
+- SpiritBox Ultimate R7 es una oferta en Early Access de alcance acotado y con reservas declaradas abiertamente, pensada para usuarios técnicos de Windows que quieran probar un motor local incluido con Guides, chats guardados y respuestas habladas, de forma opcional junto a LM Studio. Sopesa eso frent
+- [Oferta de SpiritBox Ultimate](https://spiritbox.ca/ultimate.html) — precio, versión, alcance y límites de pruebas de R7.
+- [Lista de comprobación de configuración de Ultimate](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — pasos, requisitos y estado de verificación.
+- [Pruebas de la versión R7](https://spiritbox.ca/release-status.html) — etiqueta de versión, archivo, suma de comprobación y puntos verificados y sin verificar.
+- [Requisitos](https://spiritbox.ca/requirements.html) — notas de sistema operativo, contenedores, motor y hardware por edición.
+- [Privacidad](https://spiritbox.ca/privacy.html) y [políticas del comprador](https://spiritbox.ca/buyer-policies.html) — flujo de datos, reembolso, licencia y soporte.
+- [Ediciones de SpiritBox](https://spiritbox.ca/products.html) — comparación de ediciones, precios y resultados de listas de comprobación informados por el desarrollador.
+- [SpiritBox Ultimate en Gumroad](https://spiritadmin5.gumroad.com/l/yseqxo) — precio de pago en USD.
+- [Análisis de LM Studio](/es/power-local-llm/lm-studio-review) — el ejecutor de modelos y servidor local opcional al que SpiritBox Ultimate puede conectarse.
+- Avis SpiritBox Ultimate : application d\'IA locale en accès anticipé sous Windows
+- Avis SpiritBox Ultimate : accès anticipé R7 sous Windows
+- SpiritBox Ultimate est une application Windows autonome qui réunit des conversations par Guides, des discussions enregistrées et des réponses parlées pour les personnes qui font tourner une IA locale. Cet avis porte sur l\'offre actuelle, SpiritBox Ultimate 1.12.14 / R7.14-rc1, un paquet en accès an
+- Avis SpiritBox Ultimate : app Windows en accès anticipé avec Guides, discussions enregistrées et voix. Moteur intégré, LM Studio facultatif ; limites.
+- Avis SpiritBox Ultimate R7 : application Windows en accès anticipé avec Guides, discussions enregistrées et réponses parlées. Moteur intégré, LM Studio facultatif ; Docker requis.
+- Utilisateurs Windows techniques qui veulent savoir précisément ce que couvre l\'offre SpiritBox Ultimate R7, ce qu\'elle exige et ce qui n\'a pas été vérifié.
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1 est une application Windows en accès anticipé qui réunit conversations par Guides, discussions enregistrées et réponses parlées, avec le moteur intégré spiritbox-llm comme backend de chat principal et LM Studio en option.** Elle s\'adresse aux utilisateurs Wi
+- Non, pas dans sa forme de téléchargement actuelle. La page des prérequis du développeur la qualifie de « Limited core release », et les fonctions d\'une station de travail complète ainsi que d\'autres configurations matérielles restent non qualifiées.
+- Windows 10 ou 11 uniquement ; le support de macOS, Linux, du CPU seul, des GPU AMD et des GPU Intel n\'est pas inclus.
+- Ce que le paquet inclut et exclut
+- SpiritBox Ultimate est une application Windows autonome, actuellement en accès anticipé, qui embarque son propre moteur de chat et peut se connecter en option à LM Studio.
+- Vous téléchargez l\'application et fournissez les modèles ; SpiritBox Ultimate apporte l\'interface, le moteur intégré spiritbox-llm et la mise en place fondée sur Docker, et son développeur dit clairement quelles parties n\'ont pas encore été testées.
+- Prérequis : Docker Desktop avec WSL2 et conteneurs Linux ; un modèle et un serveur LM Studio sont facultatifs.
+- Paquet : un zip Windows avec l\'application, des scripts d\'installation et des guides (QUICK_START.md, UPDATING.md, LMSTUDIO_FIRST.md) ; les modèles sont séparés.
+- Cet avis repose sur la page de l\'offre Ultimate, la liste de contrôle de mise en place, les prérequis, les preuves de version ainsi que les pages de confidentialité et de conditions du développeur, et sur un commentaire du développeur. PromptQuorum n\'a ni installé ni testé SpiritBox Ultimate.
+- **SpiritBox Ultimate est une application Windows autonome qui réunit conversations par Guides, discussions enregistrées et réponses parlées dans une seule interface ; son moteur intégré spiritbox-llm est le backend principal, et un modèle et un serveur LM Studio que vous utilisez déjà sont facultati
+- Dans SpiritBox, un Guide est un ensemble réutilisable d\'instructions de conversation, comme le décrit la [page de l\'offre Ultimate](https://spiritbox.ca/ultimate.html). La [comparaison des éditions](https://spiritbox.ca/products.html) du développeur présente Basic comme un chat local gratuit avec 
+- **SpiritBox Ultimate R7 est un téléchargement Windows vendu en une seule fois $199 USD via Gumroad.**
+- [Liste de contrôle de mise en place](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [Preuves de version R7](https://spiritbox.ca/release-status.html)
+- Version : SpiritBox Ultimate 1.12.14 / R7.14-rc1 (accès anticipé Windows, zip de 82 739 959 octets), d\'après la page de preuves de version du développeur, qui n\'indique pas de date de publication. La mise en place consiste à extraire une archive zip et à suivre les scripts et guides inclus ; les s
+- **R7 exige Windows 10 ou 11 et Docker Desktop avec Compose, WSL2 et conteneurs Linux ; le moteur intégré spiritbox-llm est principal, LM Studio est facultatif, et macOS et Linux ne sont pas qualifiés.**
+- Le matériel n\'est pas fixé. La version n\'établit pas de minimum général de RAM ou de VRAM ; ce qui convient dépend du modèle choisi, de la longueur de contexte et des autres charges en cours, et le support du CPU seul, des GPU AMD et des GPU Intel n\'est pas inclus. Les modèles se téléchargent sép
+- Les étapes ci-dessous suivent la liste de contrôle et les notes de mise à jour du développeur ; PromptQuorum ne les a pas exécutées.
+- La voie documentée exige WSL2 et des conteneurs Linux ; voir les [instructions Docker pour Windows](https://docs.docker.com/desktop/setup/install/windows-install/).
+- Pour une installation existante, la page de l\'offre indique de lire UPDATING.md, d\'extraire la nouvelle version dans un nouveau dossier, de ne jamais lancer une seconde installation avec les mêmes noms de conteneurs, de sauvegarder vos données et de ne pas supprimer les volumes Docker.
+- Commencez par le profil Minimal et QUICK_START.md
+- Les nouvelles installations suivent le fichier QUICK_START.md du paquet, qui commence par le profil Minimal.
+- Facultatif : vérifiez que le modèle fonctionne dans le chat de LM Studio
+- Pour la voie LM Studio, démarrez son serveur depuis l\'onglet Developer et notez l\'identifiant du modèle et l\'adresse du serveur ; voir la [documentation du serveur LM Studio](https://lmstudio.ai/docs/developer/core/server). Un chat qui fonctionne ne prouve pas que SpiritBox peut joindre le serveu
+- Facultatif : suivez LMSTUDIO_FIRST.md
+- Le guide du paquet décrit les étapes de connexion pour la voie LM Studio.
+- Ce que le paquet inclut et exclut
+- **Le téléchargement R7 est un zip Windows couvrant les conversations par Guides, les discussions enregistrées, les réponses parlées locales avec Piper et le moteur intégré spiritbox-llm, avec des scripts d\'installation et des guides.**
+- **Modèles.** Non inclus ; les fichiers de modèle sont fournis séparément et doivent convenir à votre matériel.
+- **Ensembles de workflows.** ComfyUI et n8n demandent une mise en place séparée et ne sont pas fournis comme ensemble testé ; les fonctions complètes de recherche ou de graphe, l\'entraînement VoiceLab et les workflows en direct avec Telegram ou n8n demandent aussi une configuration séparée.
+- **Services facultatifs.** F5 demande une mise en place séparée, les voix personnelles et les fichiers de référence sont exclus, et la vidéo n\'est pas qualifiée.
+- **Descriptions à éviter.** À la demande du développeur, cet avis ne décrit pas le téléchargement comme une station de travail d\'IA multiservice qualifiée, un système éprouvé d\'orchestration de GPU ni un ensemble RAG ou d\'automatisation prêt à l\'emploi ; les preuves de version n\'étayent pas ces 
+- **Les preuves de version R7.14-rc1 du développeur indiquent qu\'un paiement réel, une installation Docker propre, la génération de voix nouvelle et un service d\'automatisation en direct ne sont pas couverts, et PromptQuorum ne l\'a pas testé non plus.**
+- **Vérifié (selon le développeur).** La page de preuves de version indique que le téléchargement du vendeur sur Gumroad correspondait à la somme de contrôle de la version et qu\'une mise à jour isolée sous Windows depuis la 1.12.12, avec retour arrière, a restauré les 600 fichiers d\'origine.
+- **Contrôles dans le navigateur (selon le développeur).** Des contrôles hors ligne ont confirmé la relecture vocale enregistrée après rechargement, une erreur claire en l\'absence d\'audio et une relecture réussie une fois le fichier restauré ; Proposal, Checklist et Repurpose gardent désormais une d
+- **Listes de contrôle antérieures (selon le développeur).** La comparaison des éditions du développeur indique que la liste avec le Qwen3-14B intégré a été réussie sur R7.6 et que le résumé facultatif avec GPT-OSS 20B dans LM Studio et la persistance après redémarrage l\'ont été sur R7.7.
+- **Non couvert.** Un paiement réel, une installation Docker propre, la génération de voix nouvelle et un service d\'automatisation en direct.
+- **Non qualifié.** Les fonctions de station de travail complète, les intégrations Full facultatives, la vidéo, le rappel de documents, ComfyUI et les configurations avec CPU seul, GPU AMD, GPU Intel, macOS et Linux.
+- **Non précisé.** Les sources ne donnent pas de dates de publication et ne mentionnent ni la signature du code ni le comportement de SmartScreen.
+- Ryan Lucas, développeur de SpiritBox, a fourni le commentaire suivant pour cet avis en octobre 2026, lorsque l\'offre en cours était la version R6. Il est présenté comme les propres mots du développeur, et non comme une évaluation éditoriale indépendante de PromptQuorum :
+- **Les utilisateurs Windows techniques à l\'aise avec Docker, avec ou sans configuration LM Studio existante.**
+- Exécuteur de modèles et serveur local ; backend facultatif d\'Ultimate
+- Oui. D\'après la comparaison des éditions du développeur, Basic coûte à partir de $0 (prix libre) et Pro $49 USD en achat unique ; Pro ajoute des réponses parlées facultatives avec Piper et exige LM Studio ainsi qu\'une pile Docker de deux services. Aucune des deux n\'est couverte par cet avis.
+- Comparez la somme de contrôle SHA-256 de SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip (82 739 959 octets) avec la valeur de la page de preuves de version avant d\'ouvrir l\'archive.
+- SpiritBox Ultimate R7 est une offre en accès anticipé au périmètre étroit et aux réserves clairement exposées, destinée aux utilisateurs Windows techniques qui veulent essayer un moteur local intégré avec Guides, discussions enregistrées et réponses parlées, éventuellement avec LM Studio. Pesez cela
+- [Offre SpiritBox Ultimate](https://spiritbox.ca/ultimate.html) — prix, version, périmètre et limites de test de R7.
+- [Liste de contrôle de mise en place d\'Ultimate](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — étapes, prérequis et état de vérification.
+- [Preuves de version R7](https://spiritbox.ca/release-status.html) — libellé de version, archive, somme de contrôle et points vérifiés ou non.
+- [Prérequis](https://spiritbox.ca/requirements.html) — notes sur le système, les conteneurs, le moteur et le matériel par édition.
+- [Confidentialité](https://spiritbox.ca/privacy.html) et [conditions d\'achat](https://spiritbox.ca/buyer-policies.html) — flux de données, remboursement, licence et support.
+- [Éditions SpiritBox](https://spiritbox.ca/products.html) — comparaison des éditions, prix et résultats de listes de contrôle rapportés par le développeur.
+- [SpiritBox Ultimate sur Gumroad](https://spiritadmin5.gumroad.com/l/yseqxo) — prix de paiement en USD.
+- [Avis LM Studio](/fr/power-local-llm/lm-studio-review) — l\'exécuteur de modèles et serveur local facultatif auquel SpiritBox Ultimate peut se connecter.
+- SpiritBox Ultimateレビュー：Windows先行アクセス版のローカルAIアプリ
+- SpiritBox Ultimateレビュー：R7先行版
+- SpiritBox Ultimateは、ローカルAIを動かす人のために、Guideを軸にした会話、保存したチャット、音声での返答をまとめた独立したWindowsアプリです。本レビューは現在のオファーであるSpiritBox Ultimate 1.12.14 / R7.14-rc1（Docker DesktopとWSL2が必要な、Windows向けの先行アクセス（Early Access）パッケージ）を対象とします。同梱のspiritbox-llmエンジンが主なチャットバックエンドで、LM Studioは任意です。開発者の[Ultimateオファーページ](https://spiritbox.c
+- SpiritBox Ultimateレビュー：Guide、保存チャット、音声返答を備えたWindows先行アクセスアプリ。同梱エンジンを搭載、LM Studioは任意。テストの限界を明記。
+- SpiritBox Ultimate R7レビュー：Guide、保存チャット、音声返答を備えたWindows先行アクセスアプリ。同梱エンジン搭載、LM Studioは任意、Docker必須。
+- SpiritBox Ultimate R7のオファーが何を含み、何を必要とし、何が未検証なのかを正確に知りたい、技術に明るいWindowsユーザー。
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1は、Guideを軸にした会話、保存したチャット、音声での返答をまとめたWindows先行アクセスのアプリで、同梱のspiritbox-llmエンジンが主なチャットバックエンド、LM Studioは任意のバックエンドです。** Dockerに慣れた技術志向のWindowsユーザー向けで、開発者のリリース証跡では、有料チェックアウト、クリーンなDockerインストール、新たな音声生成は対象外とされています。
+- いいえ、現在のダウンロードはそうではありません。開発者の要件ページはこれを「Limited core release」と呼んでおり、フルワークステーション機能やその他のハードウェア構成は未検証のままです。
+- Windows 10または11のみ対応で、macOS、Linux、CPUのみ、AMD GPU、Intel GPUのカスタマーサポートは含まれません。
+- SpiritBox Ultimateは、現在先行アクセス中の独立したWindowsアプリで、独自のチャットエンジンを同梱し、LM Studioにも任意で接続できます。
+- アプリをダウンロードし、モデルは自分で用意します。SpiritBox Ultimateはインターフェース、同梱のspiritbox-llmエンジン、Dockerベースのセットアップを提供し、まだ検証されていない部分は開発者自身が明示しています。
+- 前提条件：WSL2とLinuxコンテナ対応のDocker Desktop。LM Studioのモデルとサーバーは任意です。
+- パッケージ：アプリ、セットアップスクリプト、ガイド（QUICK_START.md、UPDATING.md、LMSTUDIO_FIRST.md）を収めたWindows用zip。モデルは別途です。
+- 本レビューは、開発者のUltimateオファーページ、セットアップチェックリスト、要件、リリース証跡、プライバシーおよびポリシーのページと、開発者からのコメントに基づいています。PromptQuorumはSpiritBox Ultimateをインストールも検証もしていません。
+- **SpiritBox Ultimateは、Guideを軸にした会話、保存したチャット、音声での返答をひとつのインターフェースにまとめた独立したWindowsアプリで、同梱のspiritbox-llmエンジンが主なバックエンドです。すでに運用中のLM Studioのモデルとサーバーは任意で使えます。**
+- SpiritBoxにおけるGuideとは、再利用できる会話指示のまとまりで、開発者の[Ultimateオファーページ](https://spiritbox.ca/ultimate.html)で説明されています。開発者の[エディション比較](https://spiritbox.ca/products.html)では、Basicを独自guide付きの無料ローカルチャット、Proを自然な音声と焦点を絞った会話、Ultimateを拡張的なローカルAIワークステーションと位置づけています。本レビューの対象はUltimateのみです。
+- **SpiritBox Ultimate R7は、Gumroadで$199 USDの買い切りで販売されるWindows向けダウンロードです。**
+- [セットアップチェックリスト](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [R7リリース証跡](https://spiritbox.ca/release-status.html)
+- バージョン：SpiritBox Ultimate 1.12.14 / R7.14-rc1（Windows先行アクセス、82,739,959バイトのzip）。開発者のリリース証跡ページによりますが、同ページに公開日の記載はありません。セットアップはzipアーカイブを展開し、同梱のスクリプトとガイドに従う方式で、情報源にインストーラーの記載はなく、開発者レベルの環境（Docker Desktop、WSL2）が必要です。先行アクセス期間中のメールサポートはベストエフォートで、返信時間、稼働、インストール成功の保証はありません。
+- **R7にはWindows 10または11と、Compose、WSL2、Linuxコンテナ対応のDocker Desktopが必要です。同梱のspiritbox-llmエンジンが主で、LM Studioは任意、macOSとLinuxは検証対象外です。**
+- ハードウェアは固定されていません。このリリースは一般的なRAMやVRAMの最低要件を定めておらず、適合は選んだモデル、コンテキスト長、同時に動く他の負荷によって変わります。CPUのみ、AMD GPU、Intel GPUのカスタマーサポートは含まれません。モデルは別途ダウンロードです。初回のダウンロードと任意の連携にはインターネットが必要ですが、ローカルでの基本的な利用にSpiritBoxのクラウドアカウントは不要です。
+- 以下の手順は開発者のチェックリストと更新手順に沿ったもので、PromptQuorumは実行していません。
+- 文書化された手順にはWSL2とLinuxコンテナが必要です。[DockerのWindows向け手順](https://docs.docker.com/desktop/setup/install/windows-install/)を参照してください。
+- 既存のインストールがある場合、オファーページはUPDATING.mdを読み、新しいリリースを新しいフォルダーに展開し、同じコンテナ名で2つ目のインストールを動かさず、データをバックアップし、Dockerボリュームを削除しないよう案内しています。
+- MinimalプロファイルとQUICK_START.mdから始める
+- 新規インストールはパッケージ付属のQUICK_START.mdに従います。これはMinimalプロファイルから始まります。
+- 任意：LM Studioのチャットでモデルが動くか確認する
+- LM Studio経由で使う場合は、Developerタブからサーバーを起動し、モデル識別子とサーバーアドレスを控えます。[LM Studioのサーバードキュメント](https://lmstudio.ai/docs/developer/core/server)を参照してください。チャットが動いても、SpiritBoxがサーバーに到達できる証明にはなりません。
+- パッケージ付属のガイドに、LM Studio経由で使う場合の接続手順が載っています。
+- **R7のダウンロードは、Guideを軸にした会話、保存したチャット、Piperによるローカルの音声返答、同梱のspiritbox-llmエンジンを収めたWindows用zipで、セットアップスクリプトとガイドが付属します。**
+- **モデル。** 含まれません。モデルファイルは別途提供され、お使いのハードウェアに合ったものを選びます。
+- **ワークフローバンドル。** ComfyUIとn8nは別途セットアップが必要で、検証済みのバンドルとしては提供されません。完全な検索やグラフ機能、VoiceLabのトレーニング、Telegramやn8nのライブワークフローにも別途設定が必要です。
+- **任意のサービス。** F5は別途セットアップが必要で、個人の音声と参照ファイルは対象外、動画は未検証です。
+- **避けている表現。** 開発者の依頼により、本レビューはこのダウンロードを、検証済みのマルチサービスAIワークステーション、実績のあるGPUオーケストレーションシステム、すぐ使えるRAGや自動化バンドルとは表現しません。リリース証跡はこれらの表現を裏付けていないためです。
+- **開発者によるR7.14-rc1のリリース証跡では、有料チェックアウト、クリーンなDockerインストール、新たな音声生成、ライブの自動化サービスは対象外とされており、PromptQuorumも検証していません。**
+- **確認済み（開発者の申告）。** リリース証跡ページによると、Gumroadの販売者ダウンロードはリリースのチェックサムと一致し、1.12.12からの分離されたWindows更新（ロールバック付き）で元の600ファイルすべてが復元されました。
+- **ブラウザー確認（開発者の申告）。** オフラインのブラウザー確認で、再読み込み後の保存済み音声の再生、音声がない場合の明確なエラー、ファイル復元後の再生成功が確認されました。Proposal、Checklist、Repurposeは、再読み込み後も保留中のリクエストを表示し続けるようになりました。
+- **以前のチェックリスト（開発者の申告）。** 開発者のエディション比較によると、同梱Qwen3-14Bのチェックリストは R7.6で、任意のLM Studio（GPT-OSS 20B）での要約と再起動後の保持は R7.7で合格しています。
+- **対象外。** 有料チェックアウト、クリーンなDockerインストール、新たな音声生成、ライブの自動化サービス。
+- **未検証。** フルワークステーション機能、任意のFull連携、動画、ドキュメントの呼び出し、ComfyUI、そしてCPUのみ・AMD GPU・Intel GPU・macOS・Linuxの構成。
+- **記載なし。** 情報源には公開日の記載がなく、コード署名やSmartScreenの挙動への言及もありません。
+- SpiritBoxの開発者Ryan Lucas氏が、現行オファーがR6だった2026年10月に、本レビューのために次のコメントを寄せてくれました。開発者自身の言葉として掲載するもので、PromptQuorumの独立した編集上の評価ではありません。
+- **Dockerに慣れた技術志向のWindowsユーザー（LM Studio環境の有無は問いません）。**
+- モデル実行とローカルサーバー。Ultimateの任意バックエンド
+- はい。開発者のエディション比較では、Basicは$0〜（支払額は自由）、Proは$49 USDの買い切りです。ProはPiperによる任意の音声返答を追加し、LM Studioと2サービスのDockerスタックが必要です。どちらも本レビューの対象外です。
+- アーカイブを開く前に、SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip（82,739,959バイト）のSHA-256チェックサムを、リリース証跡ページの値と照合してください。
+- SpiritBox Ultimate R7は、同梱のローカルエンジンでGuide、保存チャット、音声返答を試したい技術志向のWindowsユーザー向けの、範囲を絞り、注意点を率直に示した先行アクセスのオファーで、LM Studioと併用することもできます。DockerとWSL2という前提条件、リリース証跡が対象外としている項目、そして本サイトでの実機検証がないことを踏まえて判断してください。保存チャットとプロンプトのプリセットだけで足りる方は[LM Studio](/ja/power-local-llm/lm-studio-review)のままで十分で、パッケージ化されたオフラインアシスタント
+- [SpiritBox Ultimateのオファー](https://spiritbox.ca/ultimate.html) — R7の価格、バージョン、範囲、テストの限界。
+- [Ultimateセットアップチェックリスト](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — 手順、要件、検証状況。
+- [R7リリース証跡](https://spiritbox.ca/release-status.html) — バージョン表記、アーカイブ、チェックサム、検証済み・未検証の項目。
+- [要件](https://spiritbox.ca/requirements.html) — エディションごとのOS、コンテナ、エンジン、ハードウェアの注記。
+- [プライバシー](https://spiritbox.ca/privacy.html)と[購入者ポリシー](https://spiritbox.ca/buyer-policies.html) — データの流れ、返金、ライセンス、サポート条件。
+- [SpiritBoxのエディション](https://spiritbox.ca/products.html) — エディション比較、価格、開発者申告のチェックリスト結果。
+- [GumroadのSpiritBox Ultimate](https://spiritadmin5.gumroad.com/l/yseqxo) — USDでのチェックアウト価格。
+- [LM Studioレビュー](/ja/power-local-llm/lm-studio-review) — SpiritBox Ultimateが任意で接続できるモデル実行環境兼ローカルサーバー。
+- Análise do SpiritBox Ultimate: app de IA local em Early Access para Windows
+- Análise do SpiritBox Ultimate: Early Access R7 no Windows
+- O SpiritBox Ultimate é um aplicativo independente para Windows que reúne conversas baseadas em Guides, chats salvos e respostas faladas para quem executa IA local. Esta análise trata da oferta atual, o SpiritBox Ultimate 1.12.14 / R7.14-rc1, um pacote em Early Access para Windows que exige Docker De
+- Análise do SpiritBox Ultimate: app Early Access para Windows com Guides, chats salvos e voz. Mecanismo próprio, LM Studio opcional; limites de teste.
+- Análise do SpiritBox Ultimate R7: app em Early Access para Windows com Guides, chats salvos e respostas faladas. Mecanismo próprio, LM Studio opcional; exige Docker.
+- Usuários técnicos de Windows que querem saber exatamente o que a oferta SpiritBox Ultimate R7 cobre, o que ela exige e o que não foi verificado.
+- **O SpiritBox Ultimate 1.12.14 / R7.14-rc1 é um aplicativo em Early Access para Windows que combina conversas baseadas em Guides, chats salvos e respostas faladas, com o mecanismo incluído spiritbox-llm como backend de chat principal e o LM Studio como opção.** Ele é voltado a usuários técnicos de W
+- Não, não como o download atual. A página de requisitos do desenvolvedor o chama de "Limited core release", e os recursos de uma estação de trabalho completa e outras configurações de hardware continuam sem qualificação.
+- Somente Windows 10 ou 11; o suporte a macOS, Linux, somente CPU, GPU AMD e GPU Intel não está incluído.
+- O que o pacote inclui e exclui
+- O SpiritBox Ultimate é um aplicativo independente para Windows, atualmente em Early Access, que traz seu próprio mecanismo de chat e pode se conectar opcionalmente ao LM Studio.
+- Você baixa o aplicativo e fornece os modelos; o SpiritBox Ultimate oferece a interface, o mecanismo incluído spiritbox-llm e a configuração baseada em Docker, e o desenvolvedor diz com clareza quais partes ainda não foram testadas.
+- Pré-requisitos: Docker Desktop com WSL2 e contêineres Linux; um modelo e servidor do LM Studio é opcional.
+- Pacote: um zip para Windows com o aplicativo, scripts de instalação e guias (QUICK_START.md, UPDATING.md, LMSTUDIO_FIRST.md); os modelos são separados.
+- Esta análise se baseia na página da oferta Ultimate, na lista de verificação de configuração, nos requisitos, nas evidências da versão e nas páginas de privacidade e de políticas do desenvolvedor, além de um comentário do desenvolvedor. A PromptQuorum não instalou nem testou o SpiritBox Ultimate.
+- **O SpiritBox Ultimate é um aplicativo independente para Windows que reúne conversas baseadas em Guides, chats salvos e respostas faladas em uma só interface; o mecanismo incluído spiritbox-llm é o backend principal, e um modelo e servidor do LM Studio que você já use é opcional.**
+- No SpiritBox, um Guide é um conjunto reutilizável de instruções de conversa, conforme descrito na [página da oferta Ultimate](https://spiritbox.ca/ultimate.html). A [comparação de edições](https://spiritbox.ca/products.html) do desenvolvedor apresenta o Basic como chat local gratuito com guides pers
+- **O SpiritBox Ultimate R7 é um download para Windows vendido uma única vez por $199 USD pelo Gumroad.**
+- [Lista de verificação de configuração](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [Evidências da versão R7](https://spiritbox.ca/release-status.html)
+- Versão: SpiritBox Ultimate 1.12.14 / R7.14-rc1 (Early Access para Windows, zip de 82.739.959 bytes), conforme a página de evidências da versão do desenvolvedor, que não informa data de lançamento. A configuração consiste em extrair um arquivo zip e seguir os scripts e guias incluídos; as fontes não 
+- **O R7 exige Windows 10 ou 11 e Docker Desktop com Compose, WSL2 e contêineres Linux; o mecanismo incluído spiritbox-llm é o principal, o LM Studio é opcional, e macOS e Linux não são qualificados.**
+- O hardware não é fixo. A versão não estabelece um mínimo geral de RAM ou VRAM; o que serve depende do modelo escolhido, do tamanho do contexto e de outras cargas em execução, e o suporte a somente CPU, GPU AMD e GPU Intel não está incluído. Os modelos são downloads separados. A internet é necessária
+- As etapas abaixo seguem a lista de verificação e as notas de atualização do desenvolvedor; a PromptQuorum não as executou.
+- O caminho documentado exige WSL2 e contêineres Linux; veja as [instruções do Docker para Windows](https://docs.docker.com/desktop/setup/install/windows-install/).
+- Para uma instalação existente, a página da oferta diz para ler o UPDATING.md, extrair a nova versão em uma pasta nova, nunca executar uma segunda instalação com os mesmos nomes de contêiner, fazer backup dos dados e não excluir os volumes do Docker.
+- Comece com o perfil Minimal e o QUICK_START.md
+- As novas instalações seguem o QUICK_START.md do pacote, que começa com o perfil Minimal.
+- Opcional: confirme que o modelo funciona no chat do LM Studio
+- Para o caminho com o LM Studio, inicie o servidor dele pela aba Developer e anote o identificador do modelo e o endereço do servidor; veja a [documentação do servidor do LM Studio](https://lmstudio.ai/docs/developer/core/server). Um chat funcionando não prova que o SpiritBox consegue alcançar o serv
+- Opcional: siga o LMSTUDIO_FIRST.md
+- O guia do próprio pacote cobre as etapas de conexão para o caminho com o LM Studio.
+- O que o pacote inclui e exclui
+- **O download R7 é um zip para Windows que cobre conversas baseadas em Guides, chats salvos, respostas faladas locais com Piper e o mecanismo incluído spiritbox-llm, com scripts de instalação e guias.**
+- **Modelos.** Não incluídos; os arquivos de modelo são fornecidos separadamente e devem se adequar ao seu hardware.
+- **Pacotes de fluxo de trabalho.** ComfyUI e n8n exigem configuração separada e não são fornecidos como um pacote testado; recursos completos de recuperação ou grafo, o treinamento do VoiceLab e fluxos ao vivo com Telegram ou n8n também exigem configuração separada.
+- **Serviços opcionais.** O F5 exige configuração separada, vozes pessoais e arquivos de referência ficam de fora, e o vídeo não é qualificado.
+- **Descrições a evitar.** A pedido do desenvolvedor, esta análise não descreve o download como uma estação de trabalho de IA multisserviço qualificada, um sistema comprovado de orquestração de GPU nem um pacote de RAG ou automação pronto para uso; as evidências da versão não sustentam essas descriçõe
+- **As evidências da versão R7.14-rc1 do desenvolvedor indicam que um checkout pago, uma instalação limpa do Docker, a geração de voz nova e um serviço de automação ao vivo não estão cobertos, e a PromptQuorum também não o testou.**
+- **Verificado (segundo o desenvolvedor).** A página de evidências da versão diz que o download do vendedor no Gumroad correspondeu ao checksum da versão e que uma atualização isolada no Windows a partir da 1.12.12, com reversão, restaurou os 600 arquivos originais.
+- **Verificações no navegador (segundo o desenvolvedor).** Verificações offline confirmaram a reprodução de voz salva após recarregar, um erro claro quando falta o áudio e a reprodução bem-sucedida depois que o arquivo foi restaurado; Proposal, Checklist e Repurpose agora mantêm visível uma solicitaçã
+- **Listas de verificação anteriores (segundo o desenvolvedor).** A comparação de edições do desenvolvedor diz que a lista com o Qwen3-14B incluído passou no R7.6 e que o resumo opcional com o GPT-OSS 20B no LM Studio e a persistência após reiniciar passaram no R7.7.
+- **Não coberto.** Um checkout pago, uma instalação limpa do Docker, a geração de voz nova e um serviço de automação ao vivo.
+- **Sem qualificação.** Recursos de estação de trabalho completa, as integrações Full opcionais, vídeo, recuperação de documentos, ComfyUI e configurações com somente CPU, GPU AMD, GPU Intel, macOS e Linux.
+- **Não informado.** As fontes não trazem datas de lançamento nem mencionam assinatura de código ou o comportamento do SmartScreen.
+- Ryan Lucas, desenvolvedor do SpiritBox, forneceu o comentário a seguir para esta análise em outubro de 2026, quando a oferta vigente era a versão R6. Ele é apresentado como palavras do próprio desenvolvedor, e não como avaliação editorial independente da PromptQuorum:
+- **Usuários técnicos de Windows que se sentem à vontade com Docker, com ou sem uma configuração prévia do LM Studio.**
+- Executor de modelos e servidor local; backend opcional do Ultimate
+- Sim. Segundo a comparação de edições do desenvolvedor, o Basic custa a partir de $0 (você escolhe o valor) e o Pro $49 USD em pagamento único; o Pro adiciona respostas faladas opcionais com Piper e exige o LM Studio mais uma pilha Docker de dois serviços. Nenhuma das duas é tratada nesta análise.
+- Compare o checksum SHA-256 do SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip (82.739.959 bytes) com o valor da página de evidências da versão antes de abrir o arquivo.
+- O SpiritBox Ultimate R7 é uma oferta em Early Access de escopo restrito e com ressalvas declaradas abertamente, para usuários técnicos de Windows que querem testar um mecanismo local incluído com Guides, chats salvos e respostas faladas, opcionalmente junto com o LM Studio. Pese isso contra os pré-r
+- [Oferta do SpiritBox Ultimate](https://spiritbox.ca/ultimate.html) — preço, versão, escopo e limites de teste do R7.
+- [Lista de verificação de configuração do Ultimate](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — etapas, requisitos e status de verificação.
+- [Evidências da versão R7](https://spiritbox.ca/release-status.html) — rótulo da versão, arquivo, checksum e itens verificados e não verificados.
+- [Requisitos](https://spiritbox.ca/requirements.html) — notas de sistema operacional, contêineres, mecanismo e hardware por edição.
+- [Privacidade](https://spiritbox.ca/privacy.html) e [políticas do comprador](https://spiritbox.ca/buyer-policies.html) — fluxo de dados, reembolso, licença e suporte.
+- [Edições do SpiritBox](https://spiritbox.ca/products.html) — comparação de edições, preços e resultados de listas de verificação informados pelo desenvolvedor.
+- [SpiritBox Ultimate no Gumroad](https://spiritadmin5.gumroad.com/l/yseqxo) — preço de checkout em USD.
+- [Análise do LM Studio](/pt/power-local-llm/lm-studio-review) — o executor de modelos e servidor local opcional ao qual o SpiritBox Ultimate pode se conectar.
+- مراجعة SpiritBox Ultimate: تطبيق ذكاء اصطناعي محلي بوصول مبكر لويندوز
+- مراجعة SpiritBox Ultimate: وصول مبكر R7 لويندوز
+- SpiritBox Ultimate تطبيق ويندوز مستقل يجمع المحادثات القائمة على Guides والمحادثات المحفوظة والردود المنطوقة لمن يشغّلون الذكاء الاصطناعي المحلي. تتناول هذه المراجعة العرض الحالي، SpiritBox Ultimate 1.12.14 / R7.14-rc1، وهو حزمة وصول مبكر (Early Access) لويندوز تتطلب Docker Desktop مع WSL2؛ ويُعد مح
+- مراجعة SpiritBox Ultimate: تطبيق وصول مبكر لويندوز مع Guides ومحادثات محفوظة وردود منطوقة. محرك مضمّن وLM Studio اختياري، مع بيان حدود الاختبار.
+- مراجعة SpiritBox Ultimate R7: تطبيق وصول مبكر لويندوز مع Guides ومحادثات محفوظة وردود منطوقة. محرك مضمّن وLM Studio اختياري؛ ويتطلب Docker.
+- مستخدمو ويندوز التقنيون الذين يريدون معرفة ما يشمله عرض SpiritBox Ultimate R7 بدقة وما يتطلبه وما لم يجرِ التحقق منه.
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1 تطبيق وصول مبكر لويندوز يجمع المحادثات القائمة على Guides والمحادثات المحفوظة والردود المنطوقة، ويعتمد على محرك spiritbox-llm المضمّن كواجهة خلفية أساسية للمحادثة وعلى LM Studio كخيار اختياري.** وهو موجّه لمستخدمي ويندوز التقنيين المرتاحين للعمل مع Docker، وت
+- لا، ليس بصيغة التنزيل الحالية. فصفحة المتطلبات لدى المطوّر تصفه بأنه "Limited core release"، وتبقى ميزات محطة العمل الكاملة وتكوينات العتاد الأخرى غير مؤهَّلة.
+- يعمل على ويندوز 10 أو 11 فقط؛ ولا يشمل الدعم macOS أو Linux أو المعالج وحده أو وحدات AMD GPU أو Intel GPU.
+- ما تتضمنه الحزمة وما تستثنيه
+- SpiritBox Ultimate تطبيق ويندوز مستقل في مرحلة الوصول المبكر، يأتي بمحرك محادثة خاص به ويمكنه الاتصال اختياريًا بـ LM Studio.
+- تنزّل التطبيق وتوفّر النماذج بنفسك؛ ويقدّم SpiritBox Ultimate الواجهة ومحرك spiritbox-llm المضمّن والإعداد المعتمد على Docker، ويذكر مطوّره بوضوح الأجزاء التي لم تُختبر بعد.
+- المتطلبات: Docker Desktop مع WSL2 وحاويات Linux؛ أما نموذج LM Studio وخادمه فاختياريان.
+- الحزمة: أرشيف zip لويندوز يضم التطبيق ونصوص الإعداد والأدلة (QUICK_START.md وUPDATING.md وLMSTUDIO_FIRST.md)؛ والنماذج منفصلة.
+- تستند هذه المراجعة إلى صفحة عرض Ultimate وقائمة التحقق للإعداد والمتطلبات وأدلة الإصدار وصفحات الخصوصية والسياسات لدى المطوّر، إضافةً إلى تعليق من المطوّر. لم تقم PromptQuorum بتثبيت SpiritBox Ultimate أو اختباره.
+- **SpiritBox Ultimate تطبيق ويندوز مستقل يضيف المحادثات القائمة على Guides والمحادثات المحفوظة والردود المنطوقة في واجهة واحدة؛ ومحرك spiritbox-llm المضمّن هو الواجهة الخلفية الأساسية، أما نموذج LM Studio وخادمه اللذان تشغّلهما بالفعل فاختياريان.**
+- الـ Guide في SpiritBox مجموعة قابلة لإعادة الاستخدام من تعليمات المحادثة، كما تصفها [صفحة عرض Ultimate](https://spiritbox.ca/ultimate.html) لدى المطوّر. وتصف [مقارنة الإصدارات](https://spiritbox.ca/products.html) لدى المطوّر Basic بأنه محادثة محلية مجانية مع guides مخصصة، وPro بأنه صوت طبيعي ومحادثا
+- **SpiritBox Ultimate R7 تنزيل لويندوز يُباع مرة واحدة بسعر $199 USD عبر Gumroad.**
+- [قائمة تحقق الإعداد](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [أدلة إصدار R7](https://spiritbox.ca/release-status.html)
+- الإصدار: SpiritBox Ultimate 1.12.14 / R7.14-rc1 (وصول مبكر لويندوز، أرشيف zip بحجم 82,739,959 بايت)، بحسب صفحة أدلة الإصدار لدى المطوّر التي لا تذكر تاريخ الإصدار. يتم الإعداد بفك أرشيف zip واتباع النصوص والأدلة المرفقة؛ ولا تصف المصادر معالج تثبيت، كما يلزم توفر بيئة بمستوى المطوّرين (Docker Deskto
+- **يتطلب R7 ويندوز 10 أو 11 وDocker Desktop مع Compose وWSL2 وحاويات Linux؛ ومحرك spiritbox-llm المضمّن هو الأساس وLM Studio اختياري، أما macOS وLinux فغير مؤهَّلين.**
+- العتاد غير محدد. فالإصدار لا يضع حدًا أدنى عامًا لذاكرة RAM أو VRAM؛ والملاءمة تتوقف على النموذج المختار وطول السياق والأحمال الأخرى قيد التشغيل، ولا يشمل الدعم المعالج وحده أو وحدات AMD GPU أو Intel GPU. والنماذج تُنزَّل بشكل منفصل. يلزم الإنترنت للتنزيلات الأولى والتكاملات الاختيارية، لكن الاستخدا
+- تتبع الخطوات أدناه قائمة التحقق وملاحظات التحديث لدى المطوّر؛ ولم تنفّذها PromptQuorum.
+- يتطلب المسار الموثَّق WSL2 وحاويات Linux؛ راجع [تعليمات Docker لويندوز](https://docs.docker.com/desktop/setup/install/windows-install/).
+- لتثبيت قائم، تنص صفحة العرض على قراءة UPDATING.md وفك الإصدار الجديد في مجلد جديد وعدم تشغيل تثبيت ثانٍ بأسماء الحاويات نفسها وأخذ نسخة احتياطية من بياناتك وعدم حذف وحدات تخزين Docker.
+- ابدأ بملف التعريف Minimal وQUICK_START.md
+- تتبع التثبيتات الجديدة ملف QUICK_START.md المرفق بالحزمة، الذي يبدأ بملف التعريف Minimal.
+- اختياري: تأكد من أن النموذج يعمل في دردشة LM Studio
+- لمسار LM Studio، شغّل خادمه من تبويب Developer ثم دوّن معرّف النموذج وعنوان الخادم؛ راجع [وثائق خادم LM Studio](https://lmstudio.ai/docs/developer/core/server). ونجاح الدردشة لا يثبت أن SpiritBox يستطيع الوصول إلى الخادم.
+- اختياري: اتبع LMSTUDIO_FIRST.md
+- يغطي دليل الحزمة نفسه خطوات الاتصال لمسار LM Studio.
+- ما تتضمنه الحزمة وما تستثنيه
+- **تنزيل R7 أرشيف zip لويندوز يغطي المحادثات القائمة على Guides والمحادثات المحفوظة والردود المنطوقة محليًا عبر Piper ومحرك spiritbox-llm المضمّن، مع نصوص الإعداد والأدلة.**
+- **النماذج.** غير مضمّنة؛ تُوفَّر ملفات النماذج بشكل منفصل ويجب أن تناسب عتادك.
+- **حزم سير العمل.** يتطلب ComfyUI وn8n إعدادًا منفصلًا ولا يُقدَّمان كحزمة مختبَرة؛ كما تتطلب ميزات الاسترجاع أو الرسم البياني الكاملة وتدريب VoiceLab وسير عمل Telegram أو n8n المباشر تهيئة منفصلة.
+- **الخدمات الاختيارية.** يتطلب F5 إعدادًا منفصلًا، وتُستثنى الأصوات الشخصية وملفات المرجع، والفيديو غير مؤهَّل.
+- **أوصاف يُتجنَّب استخدامها.** بناءً على طلب المطوّر، لا تصف هذه المراجعة التنزيل بأنه محطة عمل ذكاء اصطناعي متعددة الخدمات مؤهَّلة، أو نظام مثبت لتنسيق وحدات GPU، أو حزمة RAG أو أتمتة جاهزة للاستخدام؛ فأدلة الإصدار لا تدعم هذه الأوصاف.
+- **تذكر أدلة إصدار R7.14-rc1 لدى المطوّر أن الدفع الفعلي وتثبيت Docker على جهاز نظيف وتوليد صوت جديد وخدمة أتمتة مباشرة غير مشمولة، ولم تختبره PromptQuorum أيضًا.**
+- **تم التحقق (بحسب المطوّر).** تذكر صفحة أدلة الإصدار أن تنزيل البائع من Gumroad طابق المجموع الاختباري للإصدار، وأن تحديثًا معزولًا على ويندوز من 1.12.12 مع التراجع استعاد جميع الملفات الأصلية البالغ عددها 600 ملف.
+- **فحوص المتصفح (بحسب المطوّر).** أكدت فحوص المتصفح دون اتصال إعادة تشغيل الصوت المحفوظ بعد إعادة التحميل، وظهور خطأ واضح عند غياب الصوت، ونجاح إعادة التشغيل بعد استعادة الملف؛ وأصبحت Proposal وChecklist وRepurpose تُبقي الطلب المعلّق ظاهرًا بعد إعادة التحميل.
+- **قوائم تحقق سابقة (بحسب المطوّر).** تذكر مقارنة الإصدارات لدى المطوّر أن قائمة التحقق مع Qwen3-14B المضمّن نجحت في R7.6، وأن الملخص الاختياري مع GPT-OSS 20B في LM Studio واستمرارية البيانات بعد إعادة التشغيل نجحا في R7.7.
+- **غير مشمول.** الدفع الفعلي وتثبيت Docker على جهاز نظيف وتوليد صوت جديد وخدمة أتمتة مباشرة.
+- **غير مؤهَّل.** ميزات محطة العمل الكاملة وتكاملات Full الاختيارية والفيديو واسترجاع المستندات وComfyUI، وتكوينات المعالج وحده وAMD GPU وIntel GPU وmacOS وLinux.
+- **غير مذكور.** لا تذكر المصادر تواريخ الإصدار ولا تتطرق إلى توقيع الشيفرة أو سلوك SmartScreen.
+- قدّم Ryan Lucas، مطوّر SpiritBox، التعليق التالي لهذه المراجعة في أكتوبر 2026، حين كان العرض الحالي هو الإصدار R6. يُعرض بوصفه كلام المطوّر نفسه، لا تقييمًا تحريريًا مستقلًا من PromptQuorum:
+- **مستخدمو ويندوز التقنيون المرتاحون للعمل مع Docker، سواء لديهم إعداد LM Studio أم لا.**
+- مشغّل نماذج وخادم محلي؛ واجهة خلفية اختيارية لـ Ultimate
+- نعم. بحسب مقارنة الإصدارات لدى المطوّر، يبدأ سعر Basic من $0 (والمبلغ تختاره أنت) ويبلغ سعر Pro $49 USD دفعة واحدة؛ ويضيف Pro ردودًا منطوقة اختيارية عبر Piper ويحتاج إلى LM Studio إضافةً إلى حزمة Docker من خدمتين. ولا تتناول هذه المراجعة أيًّا منهما.
+- قارن المجموع الاختباري SHA-256 للملف SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip (82,739,959 بايت) بالقيمة المنشورة في صفحة أدلة الإصدار قبل فتح الأرشيف.
+- SpiritBox Ultimate R7 عرض وصول مبكر محدود النطاق ومصرَّح بتحفظاته بوضوح، موجّه لمستخدمي ويندوز التقنيين الذين يريدون تجربة محرك محلي مضمّن مع Guides ومحادثات محفوظة وردود منطوقة، اختياريًا إلى جانب LM Studio. ووازن ذلك مع متطلبات Docker وWSL2 والبنود التي لا تغطيها أدلة الإصدار وغياب الاختبار العملي
+- [عرض SpiritBox Ultimate](https://spiritbox.ca/ultimate.html) — سعر R7 والإصدار والنطاق وحدود الاختبار.
+- [قائمة إعداد Ultimate](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — الخطوات والمتطلبات وحالة التحقق.
+- [أدلة إصدار R7](https://spiritbox.ca/release-status.html) — تسمية الإصدار والأرشيف والمجموع الاختباري والبنود التي جرى التحقق منها وتلك التي لم يجرِ.
+- [المتطلبات](https://spiritbox.ca/requirements.html) — ملاحظات نظام التشغيل والحاويات والمحرك والعتاد لكل إصدار.
+- [الخصوصية](https://spiritbox.ca/privacy.html) و[سياسات المشتري](https://spiritbox.ca/buyer-policies.html) — تدفق البيانات والاسترداد والترخيص وشروط الدعم.
+- [إصدارات SpiritBox](https://spiritbox.ca/products.html) — مقارنة الإصدارات والأسعار ونتائج قوائم التحقق التي أبلغ عنها المطوّر.
+- [SpiritBox Ultimate على Gumroad](https://spiritadmin5.gumroad.com/l/yseqxo) — سعر الدفع بالدولار الأمريكي.
+- [مراجعة LM Studio](/ar/power-local-llm/lm-studio-review) — مشغّل النماذج والخادم المحلي الاختياري الذي يمكن لـ SpiritBox Ultimate الاتصال به.
+- SpiritBox Ultimate 评测：Windows 抢先体验版本地 AI 应用
+- SpiritBox Ultimate 评测：R7 抢先体验版
+- SpiritBox Ultimate 是一款独立的 Windows 应用，为运行本地 AI 的人整合 Guide 对话、已保存聊天和语音回复。本评测针对当前版本 SpiritBox Ultimate 1.12.14 / R7.14-rc1，这是一个需要 Docker Desktop 和 WSL2 的 Windows 抢先体验（Early Access）包；其内置的 spiritbox-llm 引擎是主要聊天后端，LM Studio 为可选。内容依据开发者的 [Ultimate 产品页](https://spiritbox.ca/ultimate.html)、[系统要求](https://spi
+- SpiritBox Ultimate 评测：Windows 抢先体验应用，含 Guide 对话、已保存聊天和语音回复。内置引擎，LM Studio 可选，并列出测试局限。
+- SpiritBox Ultimate R7 评测：Windows 抢先体验应用，含 Guide 对话、已保存聊天和语音回复。内置引擎，LM Studio 可选，需要 Docker。
+- 想准确了解 SpiritBox Ultimate R7 涵盖什么、需要什么以及哪些内容尚未验证的 Windows 技术用户。
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1 是一款 Windows 抢先体验应用，整合 Guide 对话、已保存聊天和语音回复，以内置的 spiritbox-llm 引擎为主要聊天后端，LM Studio 为可选后端。** 它面向熟悉 Docker 的 Windows 技术用户；开发者的发布证据称，付费结账、全新 Docker 安装和新的语音生成均未覆盖。
+- 不是，就当前下载包而言不是。开发者的系统要求页称其为“Limited core release”，完整工作站功能和其他硬件配置仍未经验证。
+- 仅支持 Windows 10 或 11；不含对 macOS、Linux、纯 CPU、AMD GPU 和 Intel GPU 的客户支持。
+- SpiritBox Ultimate 是一款独立的 Windows 应用，目前处于抢先体验阶段，自带聊天引擎，并可选择连接 LM Studio。
+- 你下载应用并自备模型；SpiritBox Ultimate 提供界面、内置的 spiritbox-llm 引擎和基于 Docker 的部署，开发者也明确说明了哪些部分尚未测试。
+- 前提条件：带 WSL2 和 Linux 容器的 Docker Desktop；LM Studio 模型和服务器为可选。
+- 安装包：一个 Windows zip，含应用、安装脚本和指南（QUICK_START.md、UPDATING.md、LMSTUDIO_FIRST.md）；模型另行获取。
+- 本评测依据开发者的 Ultimate 产品页、设置清单、系统要求、发布证据、隐私与政策页面，以及开发者的一则留言。PromptQuorum 没有安装或测试过 SpiritBox Ultimate。
+- **SpiritBox Ultimate 是一款独立的 Windows 应用，在同一界面中提供 Guide 对话、已保存聊天和语音回复；其内置的 spiritbox-llm 引擎是主要后端，你已在运行的 LM Studio 模型和服务器为可选。**
+- 在 SpiritBox 中，Guide 是一组可重复使用的对话指令，详见开发者的 [Ultimate 产品页](https://spiritbox.ca/ultimate.html)。开发者的[版本对比页](https://spiritbox.ca/products.html)把 Basic 定位为带自定义 guide 的免费本地聊天，Pro 为自然语音与专注对话，Ultimate 为功能更广的本地 AI 工作站；本评测只涵盖 Ultimate。
+- **SpiritBox Ultimate R7 是通过 Gumroad 一次性购买的 Windows 下载包，售价 $199 USD。**
+- [设置清单](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [R7 发布证据](https://spiritbox.ca/release-status.html)
+- 版本：SpiritBox Ultimate 1.12.14 / R7.14-rc1（Windows 抢先体验，zip 大小 82,739,959 字节），依据开发者的发布证据页面，该页面未给出发布日期。设置方式是解压 zip 压缩包并按随附脚本和指南操作；资料中没有安装向导的描述，并且需要开发者级环境（Docker Desktop、WSL2）。抢先体验期间的邮件支持尽力而为，不保证响应时间、可用性或安装成功。
+- **R7 需要 Windows 10 或 11，以及带 Compose、WSL2 和 Linux 容器的 Docker Desktop；内置的 spiritbox-llm 引擎为主，LM Studio 为可选，macOS 和 Linux 未经验证。**
+- 硬件要求并不固定。该版本没有设定通用的 RAM 或 VRAM 下限；是否适用取决于所选模型、上下文长度和其他运行中的负载，且不含对纯 CPU、AMD GPU 和 Intel GPU 的客户支持。模型需另行下载。首次下载和可选集成需要联网，但核心本地使用不需要 SpiritBox 云账户。
+- 以下步骤依据开发者的清单和更新说明；PromptQuorum 没有执行过。
+- 文档中的路线需要 WSL2 和 Linux 容器；参见 [Docker 的 Windows 安装说明](https://docs.docker.com/desktop/setup/install/windows-install/)。
+- 对于已有安装，产品页说明：阅读 UPDATING.md，把新版本解压到新文件夹，不要用相同容器名再运行第二个安装，备份数据，且不要删除 Docker 卷。
+- 从 Minimal 配置档和 QUICK_START.md 开始
+- 新安装按安装包自带的 QUICK_START.md 操作，它从 Minimal 配置档开始。
+- 可选：确认模型能在 LM Studio 聊天中正常工作
+- 若走 LM Studio 路线，请从 Developer 标签页启动其服务器，并记下模型标识符和服务器地址；参见 [LM Studio 服务器文档](https://lmstudio.ai/docs/developer/core/server)。聊天能用并不能证明 SpiritBox 能连上服务器。
+- 可选：按 LMSTUDIO_FIRST.md 操作
+- 安装包自带的指南涵盖了 LM Studio 路线的连接步骤。
+- **R7 下载包是一个 Windows zip，涵盖 Guide 对话、已保存聊天、基于 Piper 的本地语音回复和内置的 spiritbox-llm 引擎，另附安装脚本和指南。**
+- **模型。** 不包含；模型文件另行提供，应与你的硬件相匹配。
+- **工作流套件。** ComfyUI 和 n8n 需要单独设置，并非作为经过测试的套件提供；完整的检索或图谱功能、VoiceLab 训练以及 Telegram 或 n8n 实时工作流同样需要单独配置。
+- **可选服务。** F5 需要单独设置，个人声音和参考文件不在范围内，视频未经验证。
+- **应避免的描述。** 应开发者要求，本评测不把该下载包描述为经过验证的多服务 AI 工作站、已证实的 GPU 编排系统或开箱即用的 RAG 或自动化套件；发布证据并不支持这些说法。
+- **开发者对 R7.14-rc1 的发布证据称，付费结账、全新 Docker 安装、新的语音生成和实时自动化服务均未覆盖，PromptQuorum 也没有测试过它。**
+- **已验证（开发者自述）。** 发布证据页面称，从 Gumroad 卖家处下载的文件与发布校验和一致，并且从 1.12.12 的隔离 Windows 更新（含回滚）恢复了全部 600 个原始文件。
+- **浏览器检查（开发者自述）。** 离线浏览器检查确认了刷新后已保存语音的回放、音频缺失时的明确报错，以及文件恢复后回放成功；Proposal、Checklist 和 Repurpose 现在刷新后仍会显示待处理的请求。
+- **更早的清单（开发者自述）。** 开发者的版本对比页称，内置 Qwen3-14B 的清单在 R7.6 通过，可选的 LM Studio GPT-OSS 20B 摘要和重启持久性在 R7.7 通过。
+- **未覆盖。** 付费结账、全新 Docker 安装、新的语音生成和实时自动化服务。
+- **未经验证。** 完整工作站功能、可选的 Full 集成、视频、文档召回、ComfyUI，以及纯 CPU、AMD GPU、Intel GPU、macOS 和 Linux 配置。
+- **未说明。** 资料中没有给出发布日期，也没有提到代码签名或 SmartScreen 的行为。
+- SpiritBox 的开发者 Ryan Lucas 于 2026 年 10 月（当时的当前版本为 R6）为本评测提供了以下留言。内容作为开发者本人的原话呈现，并非 PromptQuorum 的独立编辑评价：
+- **熟悉 Docker 的 Windows 技术用户，无论是否已有 LM Studio 环境。**
+- 模型运行器和本地服务器；Ultimate 的可选后端
+- 有。据开发者的版本对比页，Basic 起价 $0（自定价格），Pro 为 $49 USD 一次性购买；Pro 增加可选的 Piper 语音回复，需要 LM Studio 和一个两服务的 Docker 组合。本评测不涵盖这两个版本。
+- 打开压缩包之前，请把 SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip（82,739,959 字节）的 SHA-256 校验和与发布证据页面上的值进行比对。
+- SpiritBox Ultimate R7 是一个范围有限、局限说明坦率的抢先体验产品，适合想试用内置本地引擎，以及 Guide、已保存聊天和语音回复的 Windows 技术用户，也可搭配 LM Studio。请把它与 Docker 和 WSL2 的前提条件、发布证据未覆盖的内容以及本站没有实机测试这一点一并权衡。只需要已保存聊天和提示词预设的读者可以继续使用 [LM Studio](/zh/power-local-llm/lm-studio-review)，想要打包好的离线助手的读者可以比较 [FriedrichAI](/zh/power-local-llm/friedrichai-revi
+- [SpiritBox Ultimate 产品页](https://spiritbox.ca/ultimate.html) — R7 的价格、版本、范围和测试局限。
+- [Ultimate 设置清单](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — 步骤、要求和验证状态。
+- [R7 发布证据](https://spiritbox.ca/release-status.html) — 版本标签、压缩包、校验和，以及已验证与未验证的项目。
+- [系统要求](https://spiritbox.ca/requirements.html) — 各版本的操作系统、容器、引擎和硬件说明。
+- [隐私](https://spiritbox.ca/privacy.html)和[购买政策](https://spiritbox.ca/buyer-policies.html) — 数据流向、退款、许可和支持条款。
+- [SpiritBox 版本介绍](https://spiritbox.ca/products.html) — 版本对比、价格和开发者自述的清单结果。
+- [Gumroad 上的 SpiritBox Ultimate](https://spiritadmin5.gumroad.com/l/yseqxo) — 以美元计的结账价格。
+- [LM Studio 评测](/zh/power-local-llm/lm-studio-review) — SpiritBox Ultimate 可选连接的模型运行器和本地服务器。
+- SpiritBox Ultimate 리뷰: Windows 얼리 액세스 로컬 AI 앱
+- SpiritBox Ultimate 리뷰: R7 얼리 액세스
+- SpiritBox Ultimate는 로컬 AI를 운영하는 사람들을 위해 Guide 기반 대화, 저장된 채팅, 음성 답변을 하나로 묶은 별도의 Windows 애플리케이션입니다. 이 리뷰는 현재 제공 중인 SpiritBox Ultimate 1.12.14 / R7.14-rc1, 즉 Docker Desktop과 WSL2가 필요한 Windows 얼리 액세스(Early Access) 패키지를 다룹니다. 번들된 spiritbox-llm 엔진이 기본 채팅 백엔드이고 LM Studio는 선택 사항입니다. 개발자의 [Ultimate 제품 페이지](h
+- SpiritBox Ultimate 리뷰: Guide, 저장된 채팅, 음성 답변을 갖춘 Windows 얼리 액세스 앱. 번들 엔진 탑재, LM Studio는 선택, 테스트 한계를 정리했습니다.
+- SpiritBox Ultimate R7 리뷰: Guide, 저장된 채팅, 음성 답변을 갖춘 Windows 얼리 액세스 앱. 번들 엔진 탑재, LM Studio는 선택이며 Docker가 필요합니다.
+- SpiritBox Ultimate R7 제공 내용이 무엇을 포함하고, 무엇을 요구하며, 무엇이 검증되지 않았는지 정확히 알고 싶은 기술 성향의 Windows 사용자.
+- **SpiritBox Ultimate 1.12.14 / R7.14-rc1은 Guide 기반 대화, 저장된 채팅, 음성 답변을 결합한 Windows 얼리 액세스 애플리케이션으로, 번들된 spiritbox-llm 엔진이 기본 채팅 백엔드이고 LM Studio는 선택 백엔드입니다.** Docker에 익숙한 기술 성향의 Windows 사용자를 대상으로 하며, 개발자의 릴리스 증거는 유료 결제 과정, 깨끗한 Docker 설치, 새 음성 생성을 검증 범위 밖으로 명시합니다.
+- 아니요, 현재 다운로드는 그렇지 않습니다. 개발자의 요구 사항 페이지는 이를 “Limited core release”라고 부르며, 전체 워크스테이션 기능과 그 밖의 하드웨어 구성은 검증되지 않은 상태로 남아 있습니다.
+- Windows 10 또는 11만 지원하며 macOS, Linux, CPU 전용, AMD GPU, Intel GPU에 대한 고객 지원은 포함되지 않습니다.
+- SpiritBox Ultimate는 현재 얼리 액세스 중인 별도의 Windows 애플리케이션으로, 자체 채팅 엔진을 포함하며 LM Studio에는 선택적으로 연결할 수 있습니다.
+- 애플리케이션을 내려받고 모델은 직접 준비합니다. SpiritBox Ultimate는 인터페이스, 번들된 spiritbox-llm 엔진, Docker 기반 설정을 제공하며, 아직 테스트되지 않은 부분은 개발자가 직접 분명히 밝힙니다.
+- 사전 요구 사항: WSL2와 Linux 컨테이너를 갖춘 Docker Desktop. LM Studio 모델과 서버는 선택 사항입니다.
+- 패키지: 애플리케이션, 설치 스크립트, 안내서(QUICK_START.md, UPDATING.md, LMSTUDIO_FIRST.md)를 담은 Windows용 zip. 모델은 별도입니다.
+- 이 리뷰는 개발자의 Ultimate 제품 페이지, 설정 체크리스트, 요구 사항, 릴리스 증거, 개인정보 및 정책 페이지와 개발자의 코멘트를 근거로 합니다. PromptQuorum은 SpiritBox Ultimate를 설치하거나 테스트하지 않았습니다.
+- **SpiritBox Ultimate는 Guide 기반 대화, 저장된 채팅, 음성 답변을 하나의 인터페이스에 더하는 별도의 Windows 애플리케이션으로, 번들된 spiritbox-llm 엔진이 기본 백엔드이며 이미 운영 중인 LM Studio 모델과 서버는 선택 사항입니다.**
+- SpiritBox에서 Guide는 재사용할 수 있는 대화 지침 묶음으로, 개발자의 [Ultimate 제품 페이지](https://spiritbox.ca/ultimate.html)에 설명되어 있습니다. 개발자의 [에디션 비교](https://spiritbox.ca/products.html)는 Basic을 맞춤 guide가 있는 무료 로컬 채팅, Pro를 자연스러운 음성과 집중 대화, Ultimate를 확장된 로컬 AI 워크스테이션으로 소개합니다. 이 리뷰는 Ultimate만 다룹니다.
+- **SpiritBox Ultimate R7은 Gumroad에서 $199 USD에 한 번 결제하는 Windows 다운로드입니다.**
+- [설정 체크리스트](https://spiritbox.ca/lm-studio-ultimate-checklist.html)
+- [R7 릴리스 증거](https://spiritbox.ca/release-status.html)
+- 버전: SpiritBox Ultimate 1.12.14 / R7.14-rc1(Windows 얼리 액세스, 82,739,959바이트 zip), 개발자의 릴리스 증거 페이지 기준이며 이 페이지에는 출시일이 적혀 있지 않습니다. 설정은 zip 압축 파일을 풀고 포함된 스크립트와 안내를 따르는 방식이며, 출처에는 설치 마법사에 대한 설명이 없고 개발자 수준의 환경(Docker Desktop, WSL2)이 필요합니다. 얼리 액세스 기간의 이메일 지원은 최선 노력 방식이며 응답 시간, 가동 시간, 설치 성공은 보장되지 않습니다.
+- **R7에는 Windows 10 또는 11과 Compose, WSL2, Linux 컨테이너를 갖춘 Docker Desktop이 필요합니다. 번들된 spiritbox-llm 엔진이 기본이고 LM Studio는 선택 사항이며, macOS와 Linux는 검증되지 않았습니다.**
+- 하드웨어는 고정되어 있지 않습니다. 이 릴리스는 일반적인 RAM 또는 VRAM 최소 사양을 정하지 않았으며, 적합 여부는 선택한 모델, 컨텍스트 길이, 함께 실행되는 다른 작업에 따라 달라집니다. CPU 전용, AMD GPU, Intel GPU에 대한 고객 지원은 포함되지 않습니다. 모델은 별도로 내려받습니다. 최초 다운로드와 선택적 연동에는 인터넷이 필요하지만, 로컬 핵심 사용에는 SpiritBox 클라우드 계정이 필요하지 않습니다.
+- 아래 단계는 개발자의 체크리스트와 업데이트 안내를 따른 것이며, PromptQuorum은 실행해 보지 않았습니다.
+- 문서화된 경로에는 WSL2와 Linux 컨테이너가 필요합니다. [Docker의 Windows 설치 안내](https://docs.docker.com/desktop/setup/install/windows-install/)를 참고하십시오.
+- 기존 설치가 있다면 제품 페이지는 UPDATING.md를 읽고, 새 릴리스를 새 폴더에 풀고, 같은 컨테이너 이름으로 두 번째 설치를 실행하지 말고, 데이터를 백업하고, Docker 볼륨을 삭제하지 말라고 안내합니다.
+- Minimal 프로필과 QUICK_START.md로 시작합니다
+- 새 설치는 패키지에 포함된 QUICK_START.md를 따르며, 이 문서는 Minimal 프로필로 시작합니다.
+- 선택: LM Studio 채팅에서 모델이 작동하는지 확인합니다
+- LM Studio 경로를 쓰려면 Developer 탭에서 서버를 시작하고 모델 식별자와 서버 주소를 기록합니다. [LM Studio 서버 문서](https://lmstudio.ai/docs/developer/core/server)를 참고하십시오. 채팅이 작동하더라도 SpiritBox가 서버에 접속할 수 있다는 증거는 아닙니다.
+- 선택: LMSTUDIO_FIRST.md를 따릅니다
+- 패키지에 포함된 안내서에 LM Studio 경로의 연결 단계가 담겨 있습니다.
+- **R7 다운로드는 Guide 기반 대화, 저장된 채팅, Piper 기반 로컬 음성 답변, 번들된 spiritbox-llm 엔진을 담은 Windows용 zip이며, 설치 스크립트와 안내서가 함께 들어 있습니다.**
+- **모델.** 포함되지 않습니다. 모델 파일은 별도로 제공되며 사용 중인 하드웨어에 맞춰 선택해야 합니다.
+- **워크플로 번들.** ComfyUI와 n8n은 별도 설정이 필요하며 테스트된 번들로 제공되지 않습니다. 전체 검색 또는 그래프 기능, VoiceLab 학습, Telegram 또는 n8n 실시간 워크플로도 별도 구성이 필요합니다.
+- **선택 서비스.** F5는 별도 설정이 필요하고, 개인 음성과 참조 파일은 제외되며, 동영상은 검증되지 않았습니다.
+- **피하는 표현.** 개발자의 요청에 따라 이 리뷰는 해당 다운로드를 검증된 멀티 서비스 AI 워크스테이션, 입증된 GPU 오케스트레이션 시스템, 바로 쓸 수 있는 RAG 또는 자동화 번들로 설명하지 않습니다. 릴리스 증거가 이러한 설명을 뒷받침하지 않기 때문입니다.
+- **개발자의 R7.14-rc1 릴리스 증거는 유료 결제 과정, 깨끗한 Docker 설치, 새 음성 생성, 실시간 자동화 서비스를 검증 범위 밖으로 명시하며, PromptQuorum도 테스트하지 않았습니다.**
+- **확인됨(개발자 보고).** 릴리스 증거 페이지에 따르면 Gumroad 판매자 다운로드가 릴리스 체크섬과 일치했고, 1.12.12에서의 격리된 Windows 업데이트(롤백 포함)로 원본 파일 600개가 모두 복원되었습니다.
+- **브라우저 확인(개발자 보고).** 오프라인 브라우저 확인에서 새로 고침 후 저장된 음성 재생, 오디오가 없을 때의 명확한 오류, 파일 복원 후의 재생 성공이 확인되었습니다. Proposal, Checklist, Repurpose는 이제 새로 고침 후에도 대기 중인 요청을 계속 보여 줍니다.
+- **이전 체크리스트(개발자 보고).** 개발자의 에디션 비교에 따르면 번들 Qwen3-14B 체크리스트는 R7.6에서, 선택 사항인 LM Studio GPT-OSS 20B 요약과 재시작 후 유지는 R7.7에서 통과했습니다.
+- **범위 밖.** 유료 결제 과정, 깨끗한 Docker 설치, 새 음성 생성, 실시간 자동화 서비스.
+- **검증되지 않음.** 전체 워크스테이션 기능, 선택 사항인 Full 연동, 동영상, 문서 불러오기, ComfyUI, 그리고 CPU 전용·AMD GPU·Intel GPU·macOS·Linux 구성.
+- **명시되지 않음.** 출처에는 출시일이 없으며 코드 서명이나 SmartScreen 동작에 대한 언급도 없습니다.
+- SpiritBox 개발자 Ryan Lucas가 현재 제공 버전이 R6이던 2026년 10월에 이 리뷰를 위해 다음 코멘트를 보내 왔습니다. 개발자 본인의 말로 소개하는 것이며 PromptQuorum의 독립적인 편집 평가가 아닙니다.
+- **Docker에 익숙한 기술 성향의 Windows 사용자(기존 LM Studio 환경 유무와 관계없음).**
+- 모델 실행기와 로컬 서버, Ultimate의 선택 백엔드
+- 네. 개발자의 에디션 비교에 따르면 Basic은 $0부터(금액 자유), Pro는 $49 USD 일회성입니다. Pro는 선택적 Piper 음성 답변을 추가하며 LM Studio와 두 서비스로 이루어진 Docker 스택이 필요합니다. 두 에디션 모두 이 리뷰의 대상이 아닙니다.
+- 아카이브를 열기 전에 SpiritBox_Ultimate_v1.12.14_R7.14-rc1_Windows.zip(82,739,959바이트)의 SHA-256 체크섬을 릴리스 증거 페이지의 값과 비교하십시오.
+- SpiritBox Ultimate R7은 번들된 로컬 엔진으로 Guide, 저장된 채팅, 음성 답변을 써 보려는 기술 성향의 Windows 사용자를 위한, 범위를 좁히고 한계를 솔직하게 밝힌 얼리 액세스 제품이며 LM Studio와 함께 쓸 수도 있습니다. Docker와 WSL2라는 사전 요구 사항, 릴리스 증거가 다루지 않는 항목, 이 사이트의 직접 테스트가 없다는 점을 함께 따져 보십시오. 저장된 채팅과 프롬프트 프리셋만 필요하다면 [LM Studio](/ko/power-local-llm/lm-studio-review)를 그대로
+- [SpiritBox Ultimate 제품 페이지](https://spiritbox.ca/ultimate.html) — R7의 가격, 버전, 범위, 테스트 한계.
+- [Ultimate 설정 체크리스트](https://spiritbox.ca/lm-studio-ultimate-checklist.html) — 단계, 요구 사항, 검증 현황.
+- [R7 릴리스 증거](https://spiritbox.ca/release-status.html) — 버전 표기, 아카이브, 체크섬, 검증된 항목과 검증되지 않은 항목.
+- [요구 사항](https://spiritbox.ca/requirements.html) — 에디션별 운영 체제, 컨테이너, 엔진, 하드웨어 참고 사항.
+- [개인정보](https://spiritbox.ca/privacy.html) 및 [구매자 정책](https://spiritbox.ca/buyer-policies.html) — 데이터 흐름, 환불, 라이선스, 지원 조건.
+- [SpiritBox 에디션](https://spiritbox.ca/products.html) — 에디션 비교, 가격, 개발자가 보고한 체크리스트 결과.
+- [Gumroad의 SpiritBox Ultimate](https://spiritadmin5.gumroad.com/l/yseqxo) — USD 결제 가격.
+- [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review) — SpiritBox Ultimate가 선택적으로 연결할 수 있는 모델 실행기이자 로컬 서버.
