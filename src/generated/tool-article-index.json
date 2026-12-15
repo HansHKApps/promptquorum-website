@@ -129,6 +129,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "return-editor-review",
+        "title": "Return Editor Review: Local-First AI Contract Review for Mac and Windows",
+        "url": "/power-local-llm/return-editor-review",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -156,14 +164,6 @@
         "slug": "sidekick-review",
         "title": "Sidekick Review: A Free, Native macOS Local AI Chat App",
         "url": "/power-local-llm/sidekick-review",
-        "dateModified": "2026-12-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tina-review",
-        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
-        "url": "/power-local-llm/tina-review",
         "dateModified": "2026-12-14",
         "tier": "about"
       }
@@ -3665,17 +3665,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-embedding-models-local-rag-2026",
-        "title": "Best Local Embedding Models for RAG in 2026 (Tested on Real Documents)",
-        "url": "/power-local-llm/best-embedding-models-local-rag-2026",
-        "dateModified": "2026-12-13",
+        "slug": "return-editor-review",
+        "title": "Return Editor Review: Local-First AI Contract Review for Mac and Windows",
+        "url": "/power-local-llm/return-editor-review",
+        "dateModified": "2026-12-15",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "enterprise-chatbot-deployment-helpdesk-hr-bots",
-        "title": "Enterprise Chatbot Deployment with Local LLMs: Internal Helpdesk & HR Bots (2026)",
-        "url": "/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
+        "slug": "best-embedding-models-local-rag-2026",
+        "title": "Best Local Embedding Models for RAG in 2026 (Tested on Real Documents)",
+        "url": "/power-local-llm/best-embedding-models-local-rag-2026",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -7717,18 +7717,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-images-video-compared",
-        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
-        "url": "/power-local-llm/local-llm-images-video-compared",
-        "dateModified": "2026-11-20",
+        "slug": "pcai-photo-retouch-review",
+        "title": "pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac",
+        "url": "/power-local-llm/pcai-photo-retouch-review",
+        "dateModified": "2026-12-15",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pcai-photo-retouch-review",
-        "title": "pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac",
-        "url": "/power-local-llm/pcai-photo-retouch-review",
-        "dateModified": "2026-10-16",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -9659,18 +9659,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-knowledge-retrieval-compared",
-        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
-        "dateModified": "2026-11-20",
+        "slug": "honey-llm-review",
+        "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
+        "url": "/power-local-llm/honey-llm-review",
+        "dateModified": "2026-12-15",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "honey-llm-review",
-        "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
-        "url": "/power-local-llm/honey-llm-review",
-        "dateModified": "2026-10-16",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -15712,7 +15712,7 @@
         "slug": "ai-cutoutwerk-review",
         "title": "AI CutoutWerk Review: Offline AI Background Remover for iPhone, iPad and Mac",
         "url": "/power-local-llm/ai-cutoutwerk-review",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
@@ -15801,6 +15801,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "honey-llm-review",
+        "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
+        "url": "/power-local-llm/honey-llm-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-geetmark-review",
         "title": "Local AI: Offline Chat & Image Review: Free Android App with Stable Diffusion and Prompt Toolkits",
         "url": "/power-local-llm/local-ai-geetmark-review",
@@ -15828,14 +15836,6 @@
         "slug": "caelum-review",
         "title": "Caelum Review: Free Offline AI Chat App for Android",
         "url": "/power-local-llm/caelum-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "compactifai-app-review",
-        "title": "CompactifAI APP Review: Free Chat App with Offline and Cloud Models",
-        "url": "/power-local-llm/compactifai-app-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -16160,7 +16160,7 @@
         "slug": "return-editor-review",
         "title": "Return Editor Review: Local-First AI Contract Review for Mac and Windows",
         "url": "/power-local-llm/return-editor-review",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
@@ -18408,7 +18408,7 @@
         "slug": "pcai-photo-retouch-review",
         "title": "pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac",
         "url": "/power-local-llm/pcai-photo-retouch-review",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
@@ -18430,7 +18430,7 @@
         "slug": "honey-llm-review",
         "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
         "url": "/power-local-llm/honey-llm-review",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
