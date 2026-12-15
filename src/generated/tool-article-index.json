@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cursor-local-mode-review",
+        "title": "Cursor (Now Grok Build) \"Local Mode\": Does It Really Run Local Models?",
+        "url": "/power-local-llm/cursor-local-mode-review",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "farfalle-review",
         "title": "Farfalle Review: A Self-Hosted, Open-Source AI Search Engine",
         "url": "/power-local-llm/farfalle-review",
@@ -70,14 +78,6 @@
         "slug": "little-coder-review",
         "title": "little-coder Review: A Coding Agent Harness for Small Local Models",
         "url": "/power-local-llm/little-coder-review",
-        "dateModified": "2026-12-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tina-review",
-        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
-        "url": "/power-local-llm/tina-review",
         "dateModified": "2026-12-14",
         "tier": "about"
       }
@@ -3191,6 +3191,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cursor-local-mode-review",
+        "title": "Cursor (Now Grok Build) \"Local Mode\": Does It Really Run Local Models?",
+        "url": "/power-local-llm/cursor-local-mode-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "github-copilot-cli-review",
         "title": "GitHub Copilot CLI Review: Cloud-Backed by Default, Local via BYOK",
         "url": "/power-local-llm/github-copilot-cli-review",
@@ -3235,14 +3243,6 @@
         "title": "Sourcegraph Cody Review: Now Enterprise-Only, After Spinning Off Amp",
         "url": "/power-local-llm/sourcegraph-cody-review",
         "dateModified": "2026-11-21",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "libredb-studio-review",
-        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
-        "url": "/power-local-llm/libredb-studio-review",
-        "dateModified": "2026-10-23",
         "tier": "mentioned"
       }
     ],
@@ -14969,6 +14969,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cursor-local-mode-review",
+        "title": "Cursor (Now Grok Build) \"Local Mode\": Does It Really Run Local Models?",
+        "url": "/power-local-llm/cursor-local-mode-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "exprism-review",
         "title": "Exprism Review: Creator Workspace with Local AI for Mac and Windows",
         "url": "/power-local-llm/exprism-review",
@@ -15012,14 +15020,6 @@
         "slug": "ollama-review",
         "title": "Ollama Review: The One-Command Local LLM Runtime",
         "url": "/power-local-llm/ollama-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openclaw-review",
-        "title": "OpenClaw Review: Renamed Twice, Now Run by a Nonprofit",
-        "url": "/power-local-llm/openclaw-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
