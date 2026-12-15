@@ -1260,6 +1260,7 @@ const HUB_THEMES: Array<{
       'siyuan-review',
       'logseq-review',
       'hillnote-review',
+      'exprism-review',
       'solomd-review',
       'trilium-notes-review',
       'memex-review',

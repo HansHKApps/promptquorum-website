@@ -445,6 +445,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'chocky-review':                          'chocky-review',
   'local-ai-huaxiaoman-review': 'local-ai-huaxiaoman-review',
   'locul-review': 'locul-review',
+  'exprism-review': 'exprism-review',
   'vanta-client-review':                    'vanta-client-review',
   'diffusionbear-review':                   'diffusionbear-review',
   'phosphene-review':                       'phosphene-review',
