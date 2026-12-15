@@ -11,6 +11,12 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { starsFor } from '@/lib/power-local-llm/app-facts'
+
+const st = {
+  en: starsFor('en'), de: starsFor('de'), fr: starsFor('fr'), ja: starsFor('ja'), zh: starsFor('zh'),
+  es: starsFor('es'), pt: starsFor('pt'), ar: starsFor('ar'), ko: starsFor('ko'),
+}
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -18,16 +24,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-en.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
+    last_full_refresh: '2026-12-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'People who want a free, no-install desktop app for offline chat and asking questions about their own documents, without sending data to the cloud',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaum Review: A Portable, Offline AI Workspace for Chat and Your Own Documents',
-    seoTitle: 'HilbertRaum Review: Offline AI Workspace',
+    seoTitle: 'HilbertRaum Review: Portable Offline AI Workspace',
     intro: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), source code at [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) is a free, open-source desktop application for chatting with AI models and asking questions about your own documents, entirely on your own computer. It ships as a portable package you can run from a USB drive or external disk with no installer, bundles its own local inference engine ([llama.cpp](https://github.com/ggml-org/llama.cpp) and [whisper.cpp](https://github.com/ggml-org/whisper.cpp) as sidecars) rather than depending on a separate backend, and includes a hardware-detection step that suggests which model size fits the machine it is running on. This review covers what HilbertRaum actually does, how to download and run it, its pricing and license, and where it fits next to other local-first chat apps.',
-    metaDescription: 'HilbertRaum is a free, open-source, portable AI workspace for offline chat and document Q&A that runs from a USB drive with no installation. Verified version, license, and platforms for 2026.',
+    metaDescription: 'HilbertRaum is a free, open-source, portable AI workspace for offline chat and document Q&A from a USB drive. Version 0.1.66, license, platforms.',
     readTime: '10 min read',
     targetKeywords: [
       'HilbertRaum review',
@@ -36,20 +43,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'offline document Q&A app',
       'USB local AI workspace',
     ],
-    leadAnswerBlock: '**HilbertRaum is a free, open-source desktop application (hilbertraum.ai, source at [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) that runs AI chat and document question-answering entirely on your own computer, with no installer required and no data sent to the cloud.** Its [GitHub LICENSE file](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) is GPL-3.0-or-later, and there is no pricing page on hilbertraum.ai. HilbertRaum runs on Windows, macOS (Apple Silicon), and Linux; can be installed to a USB drive or external disk as an encrypted, portable workspace; and includes a hardware-detection step that recommends a model size based on the RAM and VRAM it finds on the machine.',
+    leadAnswerBlock: '**HilbertRaum is a free, open-source desktop application (hilbertraum.ai, source at [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) that runs AI chat and document question-answering on your own computer, offline once the engine and a model are downloaded, with no installer required.** Its [GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) is GPL-3.0-or-later and the software has no paid tier; the maker separately announces a paid hardware product, the HilbertRaum AI Kit, with a waitlist and no published price. HilbertRaum runs on Windows, macOS (Apple Silicon), and Linux; can be installed to a USB drive or external disk as an encrypted, portable workspace; and recommends a model size based on the RAM and VRAM it finds. This review covers version 0.1.66.',
     quickAnswerTop: {
       en: {
         question: 'What is HilbertRaum and how much does it cost?',
-        answer: 'HilbertRaum is a free, open-source desktop app that runs AI chat and document Q&A offline on your own computer, with no cloud dependency and no installer required. It has no paid tier — hilbertraum.ai has no pricing page, and its GitHub license (GPL-3.0-or-later) applies to the whole application.',
+        answer: 'HilbertRaum is a free, open-source desktop app that runs AI chat and document Q&A on your own computer, offline once the engine and a model are downloaded, with no installer required. The software has no paid tier: its GitHub license (GPL-3.0-or-later) applies to the whole application, and only the separately announced HilbertRaum AI Kit hardware is expected to be priced, with no price published yet.',
         bullets: [
           'Free and open-source, no account required — see HilbertRaum Pricing and License below for the exact license',
           'Runs on Windows, macOS (Apple Silicon), and Linux',
           'Portable: the app, models, and encrypted workspace can all live on a USB drive or external disk, with no traditional installation',
           'Chats with local models and answers questions about your own PDFs, Word files, and text documents with citations',
           'Detects your hardware (RAM/VRAM) and recommends a model size that fits it',
-          'GitHub repository ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) shows roughly 80 stars as of September 2026',
+          'GitHub repository ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) shows ' + st.en('hilbertraum') + ' stars; latest release v0.1.66 (November 21, 2026), last repository update December 14, 2026',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -71,8 +78,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR — HilbertRaum in 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaum is a free, open-source, portable desktop app that runs AI chat and document Q&A entirely offline, with no installer and no cloud dependency.' },
-          { type: 'plain-terms', text: 'Instead of installing software and sending your questions to a company\'s servers, HilbertRaum lets you copy one app onto a USB drive, plug it into a computer, and start chatting or asking questions about your own PDFs — nothing leaves the machine, and nothing has to be "installed" in the usual sense.' },
+          { type: 'one-sentence', text: 'HilbertRaum is a free, open-source, portable desktop app that runs AI chat and document Q&A on your own computer, offline once the engine and a model are downloaded, with no installer.' },
+          { type: 'plain-terms', text: 'Instead of installing software and sending your questions to a company\'s servers, HilbertRaum lets you copy one app onto a USB drive, plug it into a computer, and start chatting or asking questions about your own PDFs; per its README the app has no cloud fallback or telemetry, and nothing has to be "installed" in the usual sense.' },
         ],
         items: [
           'Free and open-source, no paid tier and no account required — see HilbertRaum Pricing and License below for the exact license',
@@ -82,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Detects the RAM and VRAM available on the machine it is running on and recommends a model size that fits, from roughly 8 GB RAM upward',
           'Also includes optional offline Wikipedia archives (Kiwix/ZIM format), image understanding, dictation (speech-to-text via Whisper), OCR for scanned documents, and document translation across 51 languages',
           'Available on Windows, macOS (Apple Silicon), and Linux',
-          'Developed by HilbertraumAI, per the GitHub organization hosting the code',
+          'Developed by HilbertraumAI on GitHub; the website [imprint](https://hilbertraum.ai/legal/imprint/) names HilbertRaum GmbH, Graz, Austria, as the service provider',
         ],
       },
       overview: {
@@ -96,7 +103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Chat models supported: curated open-weight models from the Qwen, Gemma, Ministral, and Granite families, downloaded separately from the app (model weights are not bundled with the software)',
           'Developer: HilbertraumAI, the GitHub organization hosting the project\'s source code, releases, and issue tracker at [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)',
         ],
-        note: 'HilbertRaum is a young project — its GitHub repository shows roughly 80 stars and 5 forks as of this review\'s publish date. That is a smaller community than more established local chat apps like Jan or GPT4All, so check the [GitHub issue tracker](https://github.com/HilbertraumAI/HilbertRaum/issues) directly for anything that matters to your specific use case before relying on it.',
+        note: 'HilbertRaum is a young project — its GitHub repository shows ' + st.en('hilbertraum') + ' stars, a smaller community than more established local chat apps like Jan or GPT4All. The README says the app is feature-complete and that manual release testing and signed installers are still pending, so check the [GitHub issue tracker](https://github.com/HilbertraumAI/HilbertRaum/issues) directly for anything that matters to your specific use case before relying on it.',
       },
       features: {
         id: 'key-features',
@@ -105,7 +112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Portable, no-install mode** — download the portable build from GitHub, copy it to a USB drive or external disk, and run it there: pick a model directly in the app, and HilbertRaum downloads the matching engine and model files itself once you confirm. A separate one-command setup script (`prepare-drive.ps1` on Windows, `prepare-drive.sh` on macOS/Linux) is also available for pre-loading a drive with an encrypted workspace and a chosen model in advance, but that script is an optional shortcut for preparing a stick ahead of time, not the normal way to use HilbertRaum',
           '**Document Q&A with citations** — import PDFs, Word files, or plain text, and ask questions against them; answers use hybrid search and a reranking model (BGE v2 M3), and can be converted into reviewable records with frozen source snippets for verification',
-          '**Hardware-detection model suggestions** — HilbertRaum benchmarks the RAM and VRAM it finds and recommends a chat model sized for that machine, from roughly 8 GB RAM (a small Qwen model) up to 32 GB+ (a larger quantized model) rather than leaving the user to guess',
+          '**Hardware-detection model suggestions** — HilbertRaum benchmarks the RAM and VRAM it finds and recommends a chat model sized for that machine; per the README, a computer without a usable graphics card gets Qwen3 4B Instruct 2507 at 8–11 GB RAM and Gemma 4 26B-A4B from 24 GB, while a 24 GB graphics card gets Gemma 4 31B. The README calls these best-fit recommendations, not hard minimums',
           '**Offline Wikipedia (Knowledge Packs)** — optional Kiwix-format (ZIM) Wikipedia archives, in roughly 100 languages per the project\'s documentation, that can be queried alongside your own documents without an internet connection',
           '**Multimodal support** — image understanding via a bundled vision model, dictation (speech-to-text via Whisper), and OCR for scanned documents',
           '**Document translation** — built-in translation across 51 languages via an opt-in translation model (TranslateGemma)',
@@ -145,12 +152,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': 'macOS (Apple Silicon)', 'Download': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip` (arm64)' },
           { 'Platform': 'Linux', 'Download': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: 'The macOS build in the current release assets is Apple Silicon (arm64) only — this review found no Intel Mac (x86_64) build. You can also build HilbertRaum from source (`git clone`, then `npm ci` and `npm run dev`, per the README; Node.js 22.12 or later is required for building, not for running the prebuilt app). As with any local-model tool, actual usability depends on which chat model you download afterward — HilbertRaum itself has an 8 GB RAM floor, but a given model\'s memory requirement is a separate, model-specific constraint.',
+        note: 'The macOS build in the current release assets is Apple Silicon (arm64) only — this review found no Intel Mac (x86_64) build. You can also build HilbertRaum from source (`git clone`, then `npm ci` and `npm run dev`, per the README; Node.js 22.12 or later is required for building, not for running the prebuilt app). As with any local-model tool, actual usability depends on which chat model you download afterward — HilbertRaum itself has an 8 GB RAM floor, but a given model\'s memory requirement is a separate, model-specific constraint. The prebuilt Windows and macOS builds are unsigned for now, according to the README: Windows SmartScreen may show "Windows protected your PC" (More info, then Run anyway), and macOS may need "Open Anyway" under Privacy & Security.',
       },
       pricing: {
         id: 'pricing-license',
         title: 'HilbertRaum Pricing and License',
-        content: '**HilbertRaum has no paid tier.** [hilbertraum.ai](https://hilbertraum.ai) does not have a pricing page, and the application\'s [GitHub LICENSE file](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) is GPL-3.0-or-later, applying to the whole application rather than a subset of "free" features.',
+        content: '**The HilbertRaum software has no paid tier.** The application\'s [GitHub LICENSE file](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) is GPL-3.0-or-later and applies to the whole application rather than a subset of "free" features. [hilbertraum.ai](https://hilbertraum.ai) separately presents the HilbertRaum AI Kit, a USB drive with the app and essential models; its page says the price at launch is shown to waitlist members first.',
         items: [
           'No subscription, no paid tier, and no usage limits imposed by HilbertRaum itself',
           'No account or sign-up required to use the app',
@@ -159,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Chat model weights are downloaded separately and are not covered by HilbertRaum\'s own license — the README states they are primarily Apache-2.0 licensed, but verify the specific model\'s license before any commercial use',
           '"HilbertRaum" and its logo are stated as trademarks in the README, with a note that forks must use separate branding',
         ],
-        note: 'This review found no evidence of a paid tier, subscription, or enterprise pricing anywhere on hilbertraum.ai or in the GitHub repository as of the verification date above. If that changes in a future release, treat the official [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) page and [hilbertraum.ai](https://hilbertraum.ai) as the authoritative source, not this review. HilbertRaum\'s maker is also preparing a separate, ready-to-use USB stick with vetted models pre-installed, for people who would rather not set anything up themselves; it runs the same free, open-source app and would be priced separately from the software itself. A waitlist for that stick is open at [hilbertraum.ai](https://hilbertraum.ai), but as of this review it is not yet available for purchase.',
+        note: 'This review found no paid tier, subscription or enterprise pricing for the software on hilbertraum.ai or in the GitHub repository. The only product with a price is the separate HilbertRaum AI Kit: per the README it is a preconfigured drive with tested hardware and preloaded models, runs the same free, open-source app, and is still in preparation, with a waitlist at [hilbertraum.ai](https://hilbertraum.ai). The imprint states that nothing is sold through the website at present and that any pricing shown is a non-binding announcement. If that changes, treat the official [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) page and [hilbertraum.ai](https://hilbertraum.ai) as the authoritative source, not this review.',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -238,17 +245,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'What is HilbertRaum?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), source at [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) is a free, open-source, portable desktop app that runs AI chat and document question-answering entirely offline on your own computer.' },
-          { q: 'Is HilbertRaum free?', a: 'Yes. hilbertraum.ai has no pricing page, and the [GitHub LICENSE file](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) applies to the whole application with no paid tier found by this review.' },
+          { q: 'What is HilbertRaum?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), source at [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) is a free, open-source, portable desktop app that runs AI chat and document question-answering on your own computer, offline once the engine and a model are downloaded.' },
+          { q: 'Is HilbertRaum free?', a: 'Yes. The [GitHub LICENSE file](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) applies to the whole application and this review found no paid tier for the software; the separately announced HilbertRaum AI Kit hardware is the only priced product.' },
           { q: 'What license does HilbertRaum use?', a: 'GPL-3.0-or-later, a copyleft license distinct from permissive licenses like MIT or Apache 2.0 — see HilbertRaum Pricing and License above for what that means for the bundled components and downloaded models.' },
           { q: 'Does HilbertRaum really run from a USB drive with no installation?', a: 'Yes, per the official README — see Key Features above for exactly what the portable setup script places on the drive.' },
           { q: 'Can HilbertRaum answer questions about my own documents?', a: 'Yes. HilbertRaum can import PDFs, Word files, and plain text, then answer questions about them using hybrid search and reranking, with citations back to the specific source passages.' },
           { q: 'Does HilbertRaum need a GPU?', a: 'No. A GPU is optional. HilbertRaum\'s README documents CPU-only operation as fully supported, with a stated minimum of 8 GB RAM; a GPU speeds up inference but is not required.' },
           { q: 'What platforms does HilbertRaum support?', a: 'Windows, macOS (Apple Silicon only — no Intel Mac build was found in the current release assets), and Linux, per the [official GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) page.' },
-          { q: 'Does HilbertRaum send any data to the cloud?', a: 'No, by design. The project\'s README describes an offline guard that blocks cloud fallback, web search integration, and telemetry, and logs any connection attempt while the application runs disconnected.' },
+          { q: 'Does HilbertRaum send any data to the cloud?', a: 'Per the project\'s README, no: it describes an offline guard that blocks cloud fallback, web search integration, and telemetry, and logs any connection attempt while the application runs disconnected. The app does download the engine and models, but only after you confirm each one.' },
           { q: 'What is the offline Wikipedia (Knowledge Packs) feature?', a: 'HilbertRaum can optionally load Kiwix-format (ZIM) Wikipedia archives, available in roughly 100 languages per the project\'s documentation, and query them alongside your own documents without an internet connection.' },
-          { q: 'What is HilbertRaum\'s current version?', a: 'Version 0.1.61, per the [official GitHub Releases page](https://github.com/HilbertraumAI/HilbertRaum/releases), verified 2026-09-25. Check that page directly for anything shipped after this review\'s publish date.' },
-          { q: 'Is there a ready-made HilbertRaum USB stick I can just buy?', a: 'Not yet, as of this review. The maker is preparing a separate, ready-to-use stick with vetted models pre-installed for people who would rather not set anything up themselves — see HilbertRaum Pricing and License above for the waitlist link. The free download remains the same open-source app either way.' },
+          { q: 'What is HilbertRaum\'s current version?', a: 'Version 0.1.66, released November 21, 2026, per the [official GitHub Releases page](https://github.com/HilbertraumAI/HilbertRaum/releases), verified December 15, 2026; the repository was last updated on December 14, 2026. Check that page directly for anything shipped later.' },
+          { q: 'Is there a ready-made HilbertRaum USB stick I can just buy?', a: 'Not yet, as of this review. The maker announces the HilbertRaum AI Kit, a preconfigured USB drive with tested hardware and preloaded models, and a waitlist is open at [hilbertraum.ai](https://hilbertraum.ai); the price is shown to waitlist members at launch. The free download remains the same open-source app either way.' },
         ],
       },
       sources: {
@@ -278,16 +285,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-de.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Menschen, die eine kostenlose Desktop-App ohne Installation für Offline-Chat und Fragen zu eigenen Dokumenten suchen, ohne Daten an die Cloud zu senden',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaum Review: Ein portabler, offline laufender KI-Arbeitsbereich für Chat und eigene Dokumente',
-    seoTitle: 'HilbertRaum Review: Offline-KI-Arbeitsbereich',
+    seoTitle: 'HilbertRaum Review: portabler Offline-KI-Arbeitsbereich',
     intro: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), Quellcode unter [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) ist eine kostenlose, quelloffene Desktop-Anwendung zum Chatten mit KI-Modellen und zum Stellen von Fragen zu eigenen Dokumenten – vollständig auf dem eigenen Rechner. Sie wird als portables Paket ausgeliefert, das Sie ohne Installationsprogramm von einem USB-Stick oder einer externen Festplatte ausführen können, bringt ihre eigene lokale Inferenz-Engine mit ([llama.cpp](https://github.com/ggml-org/llama.cpp) und [whisper.cpp](https://github.com/ggml-org/whisper.cpp) als Sidecars) statt von einem separaten Backend abzuhängen, und enthält eine Hardware-Erkennung, die vorschlägt, welche Modellgröße zum jeweiligen Rechner passt. Diese Review behandelt, was HilbertRaum tatsächlich kann, wie Sie es herunterladen und ausführen, Preise und Lizenz, und wo es sich im Vergleich zu anderen lokal-first Chat-Apps einordnet.',
-    metaDescription: 'HilbertRaum ist ein kostenloser, quelloffener, portabler KI-Arbeitsbereich für Offline-Chat und Dokumenten-Fragen, der ohne Installation von einem USB-Stick läuft. Geprüfte Version, Lizenz und Plattformen für 2026.',
+    metaDescription: 'HilbertRaum: kostenloser, quelloffener, portabler KI-Arbeitsbereich für Offline-Chat und Dokumenten-Fragen vom USB-Stick. Version 0.1.66, Lizenz.',
     readTime: '10 Min. Lesezeit',
     targetKeywords: [
       'HilbertRaum Review',
@@ -296,20 +303,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Offline-Dokumenten-Q&A-App',
       'USB lokaler KI-Arbeitsbereich',
     ],
-    leadAnswerBlock: '**HilbertRaum ist eine kostenlose, quelloffene Desktop-Anwendung (hilbertraum.ai, Quellcode unter [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)), die KI-Chat und Dokumenten-Fragebeantwortung vollständig auf Ihrem eigenen Rechner ausführt – ohne Installationsprogramm und ohne Datenübertragung an die Cloud.** Die [GitHub-LICENSE-Datei](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) ist GPL-3.0-or-later, und hilbertraum.ai hat keine Preisseite. HilbertRaum läuft unter Windows, macOS (Apple Silicon) und Linux, lässt sich als verschlüsselter, portabler Arbeitsbereich auf einen USB-Stick oder eine externe Festplatte installieren, und enthält eine Hardware-Erkennung, die anhand des gefundenen RAM und VRAM eine passende Modellgröße empfiehlt.',
+    leadAnswerBlock: '**HilbertRaum ist eine kostenlose, quelloffene Desktop-Anwendung (hilbertraum.ai, Quellcode unter [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)), die KI-Chat und Dokumenten-Fragebeantwortung auf Ihrem eigenen Rechner ausführt, offline, sobald Engine und ein Modell heruntergeladen sind, ohne Installationsprogramm.** Die [GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) ist GPL-3.0-or-later, und die Software hat keine kostenpflichtige Stufe; der Hersteller kündigt separat ein kostenpflichtiges Hardwareprodukt an, das HilbertRaum AI Kit, mit Warteliste und ohne veröffentlichten Preis. HilbertRaum läuft unter Windows, macOS (Apple Silicon) und Linux, lässt sich als verschlüsselter, portabler Arbeitsbereich auf einem USB-Stick oder externen Laufwerk betreiben und empfiehlt anhand von RAM und VRAM eine passende Modellgröße. Diese Review behandelt Version 0.1.66.',
     quickAnswerTop: {
       de: {
         question: 'Was ist HilbertRaum und wie viel kostet es?',
-        answer: 'HilbertRaum ist eine kostenlose, quelloffene Desktop-App, die KI-Chat und Dokumenten-Fragen offline auf Ihrem eigenen Rechner ausführt, ohne Cloud-Abhängigkeit und ohne Installationsprogramm. Es gibt keine kostenpflichtige Stufe – hilbertraum.ai hat keine Preisseite, und die GitHub-Lizenz (GPL-3.0-or-later) gilt für die gesamte Anwendung.',
+        answer: 'HilbertRaum ist eine kostenlose, quelloffene Desktop-App, die KI-Chat und Dokumenten-Fragen auf Ihrem eigenen Rechner ausführt, offline, sobald Engine und ein Modell heruntergeladen sind, ohne Installationsprogramm. Die Software hat keine kostenpflichtige Stufe: Die GitHub-Lizenz (GPL-3.0-or-later) gilt für die gesamte Anwendung, und nur die separat angekündigte Hardware HilbertRaum AI Kit soll einen Preis haben, der noch nicht veröffentlicht ist.',
         bullets: [
           'Kostenlos und quelloffen unter GPL-3.0-or-later, kein Konto erforderlich',
           'Läuft unter Windows, macOS (Apple Silicon) und Linux',
           'Portabel: App, Modelle und verschlüsselter Arbeitsbereich können vollständig auf einem USB-Stick oder einer externen Festplatte liegen, ohne klassische Installation',
           'Chattet mit lokalen Modellen und beantwortet Fragen zu eigenen PDFs, Word-Dateien und Textdokumenten mit Quellenangaben',
           'Erkennt Ihre Hardware (RAM/VRAM) und empfiehlt eine dazu passende Modellgröße',
-          'Das GitHub-Repository ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) zeigt Stand September 2026 rund 80 Sterne',
+          'Das GitHub-Repository ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) zeigt ' + st.de('hilbertraum') + ' Sterne; aktuelle Version v0.1.66 (21. November 2026), letzte Repository-Aktualisierung am 14. Dezember 2026',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -331,8 +338,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zusammenfassung — HilbertRaum in 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaum ist eine kostenlose, quelloffene, portable Desktop-App, die KI-Chat und Dokumenten-Fragen vollständig offline ausführt, ohne Installationsprogramm und ohne Cloud-Abhängigkeit.' },
-          { type: 'plain-terms', text: 'Statt Software zu installieren und Ihre Fragen an die Server eines Unternehmens zu senden, lässt HilbertRaum Sie eine App auf einen USB-Stick kopieren, an einen Rechner anschließen und sofort chatten oder Fragen zu Ihren eigenen PDFs stellen – nichts verlässt den Rechner, und nichts muss im üblichen Sinn "installiert" werden.' },
+          { type: 'one-sentence', text: 'HilbertRaum ist eine kostenlose, quelloffene, portable Desktop-App, die KI-Chat und Dokumenten-Fragen auf Ihrem eigenen Rechner ausführt, offline, sobald Engine und ein Modell heruntergeladen sind, ohne Installationsprogramm.' },
+          { type: 'plain-terms', text: 'Statt Software zu installieren und Ihre Fragen an die Server eines Unternehmens zu schicken, kopieren Sie mit HilbertRaum eine App auf einen USB-Stick, stecken ihn in einen Rechner und chatten oder stellen Fragen zu Ihren eigenen PDFs; laut README hat die App keinen Cloud-Fallback und keine Telemetrie, und nichts muss im üblichen Sinn „installiert“ werden.' },
         ],
         items: [
           'HilbertRaum ist kostenlos und quelloffen; die [offizielle GitHub-LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) ist GPL-3.0-or-later, und hilbertraum.ai hat keine Preisseite',
@@ -342,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Erkennt das verfügbare RAM und VRAM des Rechners und empfiehlt eine passende Modellgröße, ab etwa 8 GB RAM aufwärts',
           'Enthält außerdem optionale Offline-Wikipedia-Archive (Kiwix/ZIM-Format), Bildverständnis, Diktat (Spracheingabe über Whisper), OCR für gescannte Dokumente sowie Dokumentenübersetzung in 51 Sprachen',
           'Verfügbar für Windows, macOS (Apple Silicon) und Linux',
-          'Entwickelt von HilbertraumAI, laut der GitHub-Organisation, die den Code hostet',
+          'Entwickelt von HilbertraumAI auf GitHub; das [Impressum](https://hilbertraum.ai/legal/impressum/) der Website nennt die HilbertRaum GmbH in Graz, Österreich, als Diensteanbieter',
         ],
       },
       overview: {
@@ -356,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Unterstützte Chat-Modelle: kuratierte offene Modelle aus den Familien Qwen, Gemma, Ministral und Granite, separat von der App heruntergeladen (die Modellgewichte sind nicht in der Software enthalten)',
           'Entwickler: HilbertraumAI, die GitHub-Organisation, die Quellcode, Releases und Issue-Tracker des Projekts unter [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum) hostet',
         ],
-        note: 'HilbertRaum ist ein junges Projekt — das GitHub-Repository zeigt zum Veröffentlichungsdatum dieser Review rund 80 Sterne und 5 Forks. Das ist eine kleinere Community als bei etablierteren lokalen Chat-Apps wie Jan oder GPT4All — prüfen Sie den [GitHub-Issue-Tracker](https://github.com/HilbertraumAI/HilbertRaum/issues) direkt für alles, was für Ihren konkreten Anwendungsfall relevant ist, bevor Sie sich darauf verlassen.',
+        note: 'HilbertRaum ist ein junges Projekt — das GitHub-Repository zeigt ' + st.de('hilbertraum') + ' Sterne, eine kleinere Community als bei etablierteren lokalen Chat-Apps wie Jan oder GPT4All. Laut README ist die App funktionsvollständig, manuelle Release-Tests und signierte Installationsprogramme stehen noch aus; prüfen Sie daher den [GitHub-Issue-Tracker](https://github.com/HilbertraumAI/HilbertRaum/issues) direkt auf alles, was für Ihren Anwendungsfall wichtig ist, bevor Sie sich darauf verlassen.',
       },
       features: {
         id: 'key-features',
@@ -365,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Portabler Modus ohne Installation** — Portable Version von GitHub herunterladen, auf einen USB-Stick oder eine externe Festplatte kopieren und von dort starten: Modell direkt in der App auswählen, Engine und Modell lädt HilbertRaum nach Bestätigung selbst nach. Ein separates Ein-Befehl-Setup-Skript (`prepare-drive.ps1` unter Windows, `prepare-drive.sh` unter macOS/Linux) steht zusätzlich bereit, um einen Stick vorab mit einem verschlüsselten Arbeitsbereich und einem ausgewählten Modell zu bespielen – das Skript ist eine optionale Abkürzung zum Vorbereiten eines Sticks, nicht der normale Weg, HilbertRaum zu nutzen',
           '**Dokumenten-Q&A mit Quellenangaben** — importieren Sie PDFs, Word-Dateien oder reinen Text und stellen Sie Fragen dazu; Antworten nutzen Hybrid-Suche und ein Reranking-Modell (BGE v2 M3) und lassen sich zur Überprüfung in nachvollziehbare Aufzeichnungen mit eingefrorenen Quellenausschnitten umwandeln',
-          '**Hardware-Erkennung mit Modellvorschlägen** — HilbertRaum benchmarkt das gefundene RAM und VRAM und empfiehlt ein passendes Chat-Modell, von etwa 8 GB RAM (ein kleines Qwen-Modell) bis 32 GB+ (ein größeres quantisiertes Modell), statt die Nutzer raten zu lassen',
+          '**Hardware-Erkennung mit Modellvorschlägen** — HilbertRaum benchmarkt das gefundene RAM und VRAM und empfiehlt ein passendes Chat-Modell; laut README erhält ein Rechner ohne nutzbare Grafikkarte bei 8–11 GB RAM Qwen3 4B Instruct 2507 und ab 24 GB RAM Gemma 4 26B-A4B, eine Grafikkarte mit 24 GB Gemma 4 31B. Das README nennt dies Best-Fit-Empfehlungen, keine harten Mindestanforderungen',
           '**Offline-Wikipedia (Knowledge Packs)** — optionale Wikipedia-Archive im Kiwix-Format (ZIM), laut Projektdokumentation in rund 100 Sprachen, die ohne Internetverbindung neben eigenen Dokumenten abgefragt werden können',
           '**Multimodale Unterstützung** — Bildverständnis über ein mitgeliefertes Vision-Modell, Diktat (Spracheingabe über Whisper) und OCR für gescannte Dokumente',
           '**Dokumentenübersetzung** — integrierte Übersetzung in 51 Sprachen über ein optionales Übersetzungsmodell (TranslateGemma)',
@@ -405,12 +412,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': 'macOS (Apple Silicon)', 'Download': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip` (arm64)' },
           { 'Plattform': 'Linux', 'Download': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: 'Der macOS-Build in den aktuellen Release-Assets ist ausschließlich Apple Silicon (arm64) — diese Review fand keinen Intel-Mac-Build (x86_64). Sie können HilbertRaum auch aus dem Quellcode bauen (`git clone`, dann `npm ci` und `npm run dev`, laut README; für das Bauen wird Node.js 22.12 oder neuer benötigt, nicht für den Betrieb der fertigen App). Wie bei jedem lokalen Modell-Tool hängt die tatsächliche Nutzbarkeit vom anschließend heruntergeladenen Chat-Modell ab — HilbertRaum selbst hat eine Untergrenze von 8 GB RAM, aber der Speicherbedarf eines bestimmten Modells ist eine separate, modellspezifische Einschränkung.',
+        note: 'Der macOS-Build in den aktuellen Release-Assets ist ausschließlich Apple Silicon (arm64) — diese Review fand keinen Intel-Mac-Build (x86_64). Sie können HilbertRaum auch aus dem Quellcode bauen (`git clone`, dann `npm ci` und `npm run dev`, laut README; für das Bauen wird Node.js 22.12 oder neuer benötigt, nicht für den Betrieb der fertigen App). Wie bei jedem lokalen Modell-Tool hängt die tatsächliche Nutzbarkeit vom anschließend heruntergeladenen Chat-Modell ab — HilbertRaum selbst hat eine Untergrenze von 8 GB RAM, aber der Speicherbedarf eines bestimmten Modells ist eine separate, modellspezifische Einschränkung. Die vorgefertigten Windows- und macOS-Builds sind laut README derzeit nicht signiert: Windows SmartScreen zeigt ggf. „Der Computer wurde durch Windows geschützt“ (Weitere Informationen, dann Trotzdem ausführen), und macOS verlangt ggf. „Trotzdem öffnen“ unter Datenschutz & Sicherheit.',
       },
       pricing: {
         id: 'pricing-license',
         title: 'HilbertRaum Preise und Lizenz',
-        content: '**HilbertRaum hat keine kostenpflichtige Stufe.** [hilbertraum.ai](https://hilbertraum.ai) hat keine Preisseite, und die [GitHub-LICENSE-Datei](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) der Anwendung ist GPL-3.0-or-later und gilt für die gesamte Anwendung, nicht nur für eine Teilmenge "kostenloser" Funktionen.',
+        content: '**Die HilbertRaum-Software hat keine kostenpflichtige Stufe.** Die [LICENSE-Datei auf GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) nennt GPL-3.0-or-later und gilt für die gesamte Anwendung, nicht nur für eine Teilmenge „kostenloser“ Funktionen. [hilbertraum.ai](https://hilbertraum.ai) stellt separat das HilbertRaum AI Kit vor, einen USB-Stick mit App und wichtigen Modellen; laut der Seite erfahren Wartelistenmitglieder den Preis zum Start zuerst.',
         items: [
           'Kein Abonnement, keine kostenpflichtige Stufe und keine von HilbertRaum selbst auferlegten Nutzungsgrenzen',
           'Kein Konto oder Anmeldung zur Nutzung der App erforderlich',
@@ -419,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Gewichte der Chat-Modelle werden separat heruntergeladen und sind nicht von HilbertRaums eigener Lizenz erfasst — laut README sind sie vorwiegend Apache-2.0-lizenziert, prüfen Sie aber vor jeder kommerziellen Nutzung die Lizenz des konkreten Modells',
           '"HilbertRaum" und sein Logo werden im README als Marken bezeichnet, mit dem Hinweis, dass Forks ein eigenes Branding verwenden müssen',
         ],
-        note: 'Diese Review fand zum genannten Prüfdatum keine Hinweise auf eine kostenpflichtige Stufe, ein Abonnement oder Enterprise-Preise auf hilbertraum.ai oder im GitHub-Repository. Sollte sich dies in einer zukünftigen Version ändern, betrachten Sie die offizielle Seite [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) und [hilbertraum.ai](https://hilbertraum.ai) als maßgebliche Quelle, nicht diese Review. Der Hersteller von HilbertRaum bereitet außerdem einen separaten, fertig eingerichteten USB-Stick mit vorinstallierten, geprüften Modellen vor – für alle, die nichts selbst einrichten möchten. Er soll dieselbe kostenlose Open-Source-App nutzen und getrennt von der Software bepreist werden. Eine Warteliste steht unter [hilbertraum.ai](https://hilbertraum.ai) bereit, ist zum Zeitpunkt dieser Review aber noch nicht käuflich erhältlich.',
+        note: 'Diese Review fand auf hilbertraum.ai und im GitHub-Repository keine kostenpflichtige Stufe, kein Abonnement und keine Enterprise-Preise für die Software. Das einzige Produkt mit Preis ist das separate HilbertRaum AI Kit: laut README ein vorkonfiguriertes Laufwerk mit getesteter Hardware und vorinstallierten Modellen, das dieselbe kostenlose, quelloffene App ausführt und noch in Vorbereitung ist, mit Warteliste auf [hilbertraum.ai](https://hilbertraum.ai). Das Impressum gibt an, dass über die Website derzeit nichts verkauft wird und gezeigte Preise unverbindliche Ankündigungen sind. Sollte sich das ändern, gelten die offizielle [GitHub-Releases-Seite](https://github.com/HilbertraumAI/HilbertRaum/releases) und [hilbertraum.ai](https://hilbertraum.ai) als maßgebliche Quelle, nicht diese Review.',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -450,7 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Warten Sie ab oder schauen Sie sich anderweitig um, wenn',
             list: [
-              'Sie einen Chat-Client mit großer, etablierter Nutzerbasis und Plugin-Ökosystem möchten — das GitHub-Repository von HilbertRaum zeigt zum Zeitpunkt dieser Review rund 80 Sterne, ein Bruchteil etablierterer Tools wie Jan oder GPT4All',
+              'Sie einen Chat-Client mit großer, etablierter Nutzerbasis und Plugin-Ökosystem möchten — das GitHub-Repository von HilbertRaum zeigt zum Zeitpunkt dieser Review ' + st.de('hilbertraum') + ' Sterne, ein Bruchteil etablierterer Tools wie Jan oder GPT4All',
               'Sie eingebaute Cloud-Modell-Anbindungen (zum Beispiel Ihren eigenen OpenAI- oder Anthropic-API-Schlüssel) in derselben App benötigen — diese Review fand dazu keine Dokumentation; HilbertRaums Offline-Schutz ist ausdrücklich darauf ausgelegt, Cloud-Fallback zu blockieren',
               'Sie einen Intel-Mac-Build benötigen — die aktuelle Version liefert nur einen macOS-Build für Apple Silicon (arm64)',
               'Sie eine dedizierte mobile App benötigen — HilbertRaum ist ausschließlich eine Desktop-Anwendung für Windows, macOS und Linux',
@@ -486,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Fehler 3: Erwartung einer großen bestehenden Community oder langen Erfolgsbilanz',
-            content: 'Das GitHub-Repository von HilbertRaum zeigt zum Veröffentlichungsdatum dieser Review rund 80 Sterne und 5 Forks — ein junges Projekt im Vergleich zu etablierteren Tools dieser Kategorie wie Jan oder GPT4All. Das bedeutet nicht, dass die Software nicht funktioniert, aber es bedeutet weniger Dokumentation von Dritten, weniger Community-Support-Threads und eine kürzere zu bewertende Erfolgsbilanz.',
+            content: 'Das GitHub-Repository von HilbertRaum zeigt zum Zeitpunkt dieser Review ' + st.de('hilbertraum') + ' Sterne und 14 Forks — ein junges Projekt im Vergleich zu etablierteren Tools dieser Kategorie wie Jan oder GPT4All. Das bedeutet nicht, dass die Software nicht funktioniert, aber es bedeutet weniger Dokumentation von Dritten, weniger Community-Support-Threads und eine kürzere zu bewertende Erfolgsbilanz.',
           },
           {
             title: 'Fehler 4: Annahme, HilbertRaum könne wie Jan an Cloud-Modelle angebunden werden',
@@ -498,17 +505,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Was ist HilbertRaum?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), Quellcode unter [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) ist eine kostenlose, quelloffene, portable Desktop-App, die KI-Chat und Dokumenten-Fragebeantwortung vollständig offline auf dem eigenen Rechner ausführt.' },
-          { q: 'Ist HilbertRaum kostenlos?', a: 'Ja. hilbertraum.ai hat keine Preisseite, und die [GitHub-LICENSE-Datei](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) gilt für die gesamte Anwendung, ohne von dieser Review gefundene kostenpflichtige Stufe.' },
+          { q: 'Was ist HilbertRaum?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), Quellcode unter [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) ist eine kostenlose, quelloffene, portable Desktop-App, die KI-Chat und Dokumenten-Fragebeantwortung auf Ihrem eigenen Rechner ausführt, offline, sobald Engine und ein Modell heruntergeladen sind.' },
+          { q: 'Ist HilbertRaum kostenlos?', a: 'Ja. Die [LICENSE-Datei auf GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) gilt für die gesamte Anwendung, und diese Review fand keine kostenpflichtige Stufe für die Software; das separat angekündigte HilbertRaum AI Kit ist das einzige Produkt mit Preis.' },
           { q: 'Welche Lizenz verwendet HilbertRaum?', a: 'GPL-3.0-or-later, laut der [offiziellen LICENSE-Datei](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE). Dies ist eine Copyleft-Lizenz, im Unterschied zu permissiven Lizenzen wie MIT oder Apache 2.0 — lesen Sie den vollständigen Text, falls Ihre Organisation spezifische Anforderungen an die Weiterverbreitung GPL-lizenzierter Software hat.' },
           { q: 'Läuft HilbertRaum wirklich ohne Installation von einem USB-Stick?', a: 'Ja, laut offiziellem README. Das Ausführen des projekteigenen `prepare-drive`-Setup-Skripts gegen einen USB-Stick oder eine externe Festplatte legt App, ein Modell und einen AES-256-GCM-verschlüsselten Arbeitsbereich auf diesem Laufwerk ab, das anschließend zwischen unterstützten Rechnern bewegt werden kann, ohne auf jedem einen separaten Installationsschritt.' },
           { q: 'Kann HilbertRaum Fragen zu meinen eigenen Dokumenten beantworten?', a: 'Ja. HilbertRaum kann PDFs, Word-Dateien und reinen Text importieren und Fragen dazu mithilfe von Hybrid-Suche und Reranking beantworten, mit Quellenangaben zu den konkreten Passagen.' },
           { q: 'Benötigt HilbertRaum eine GPU?', a: 'Nein. Eine GPU ist optional. HilbertRaums README dokumentiert den reinen CPU-Betrieb als vollständig unterstützt, mit einer angegebenen Mindestanforderung von 8 GB RAM; eine GPU beschleunigt die Inferenz, ist aber nicht erforderlich.' },
           { q: 'Welche Plattformen unterstützt HilbertRaum?', a: 'Windows, macOS (nur Apple Silicon — in den aktuellen Release-Assets wurde kein Intel-Mac-Build gefunden) und Linux, laut der [offiziellen GitHub-Releases](https://github.com/HilbertraumAI/HilbertRaum/releases)-Seite.' },
-          { q: 'Sendet HilbertRaum Daten an die Cloud?', a: 'Nein, per Design. Das README des Projekts beschreibt einen Offline-Schutz, der Cloud-Fallback, Websuche-Integration und Telemetrie blockiert und jeden Verbindungsversuch protokolliert, während die Anwendung getrennt läuft.' },
+          { q: 'Sendet HilbertRaum Daten an die Cloud?', a: 'Laut README des Projekts nein: Es beschreibt eine Offline-Sperre, die Cloud-Fallback, Websuche-Integration und Telemetrie blockiert und jeden Verbindungsversuch protokolliert, während die Anwendung getrennt läuft. Die App lädt allerdings Engine und Modelle herunter, aber erst, nachdem Sie jedes einzelne bestätigt haben.' },
           { q: 'Was ist die Offline-Wikipedia-Funktion (Knowledge Packs)?', a: 'HilbertRaum kann optional Wikipedia-Archive im Kiwix-Format (ZIM) laden, laut Projektdokumentation in rund 100 Sprachen verfügbar, und diese ohne Internetverbindung neben eigenen Dokumenten abfragen.' },
-          { q: 'Welche Version hat HilbertRaum aktuell?', a: 'Version 0.1.61, laut der [offiziellen GitHub-Releases-Seite](https://github.com/HilbertraumAI/HilbertRaum/releases), geprüft am 25.09.2026. Prüfen Sie diese Seite direkt für alles, was nach dem Veröffentlichungsdatum dieser Review erschienen ist.' },
-          { q: 'Gibt es einen fertig eingerichteten HilbertRaum-USB-Stick zu kaufen?', a: 'Noch nicht, Stand dieser Review. Der Hersteller bereitet einen separaten, fertig eingerichteten Stick mit vorinstallierten, geprüften Modellen vor, für alle, die nichts selbst einrichten möchten – siehe HilbertRaum Preise und Lizenz oben für den Link zur Warteliste. Der kostenlose Download bleibt in jedem Fall dieselbe Open-Source-App.' },
+          { q: 'Welche Version hat HilbertRaum aktuell?', a: 'Version 0.1.66, veröffentlicht am 21. November 2026, laut der [offiziellen GitHub-Releases-Seite](https://github.com/HilbertraumAI/HilbertRaum/releases), geprüft am 15. Dezember 2026; das Repository wurde zuletzt am 14. Dezember 2026 aktualisiert. Prüfen Sie diese Seite direkt auf später Veröffentlichtes.' },
+          { q: 'Gibt es einen fertig eingerichteten HilbertRaum-USB-Stick zu kaufen?', a: 'Noch nicht, Stand dieser Review. Der Hersteller kündigt das HilbertRaum AI Kit an, einen vorkonfigurierten USB-Stick mit getesteter Hardware und vorinstallierten Modellen; auf [hilbertraum.ai](https://hilbertraum.ai) ist eine Warteliste offen, und der Preis wird Wartelistenmitgliedern zum Start gezeigt. Der kostenlose Download bleibt in beiden Fällen dieselbe quelloffene App.' },
         ],
       },
       sources: {
@@ -538,16 +545,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-fr.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Les personnes qui souhaitent une application de bureau gratuite, sans installation, pour discuter hors ligne et interroger leurs propres documents, sans envoyer de données vers le cloud',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaum Review: un espace de travail IA portable et hors ligne pour le chat et vos documents',
     seoTitle: 'HilbertRaum Review: espace de travail IA hors ligne',
     intro: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), code source sur [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) est une application de bureau gratuite et open source pour discuter avec des modèles d\'IA et interroger vos propres documents, entièrement sur votre ordinateur. Elle est distribuée sous forme de package portable exécutable depuis une clé USB ou un disque externe sans installateur, embarque son propre moteur d\'inférence local ([llama.cpp](https://github.com/ggml-org/llama.cpp) et [whisper.cpp](https://github.com/ggml-org/whisper.cpp) en sidecars) plutôt que de dépendre d\'un backend séparé, et inclut une détection matérielle qui suggère la taille de modèle adaptée à la machine utilisée. Cette revue couvre ce que fait réellement HilbertRaum, comment le télécharger et l\'exécuter, ses tarifs et sa licence, et sa place face aux autres applications de chat local.',
-    metaDescription: 'HilbertRaum est un espace de travail IA gratuit, open source et portable pour le chat hors ligne et les questions sur vos documents, exécutable depuis une clé USB sans installation. Version, licence et plateformes vérifiées pour 2026.',
+    metaDescription: 'HilbertRaum : espace de travail IA gratuit, open source et portable pour chat hors ligne et questions sur documents, depuis une clé USB. Version 0.1.66.',
     readTime: '10 min de lecture',
     targetKeywords: [
       'HilbertRaum avis',
@@ -556,20 +563,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'application de questions-réponses sur documents hors ligne',
       'espace de travail IA local USB',
     ],
-    leadAnswerBlock: '**HilbertRaum est une application de bureau gratuite et open source (hilbertraum.ai, code source sur [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) qui exécute le chat IA et les questions-réponses sur documents entièrement sur votre ordinateur, sans installateur requis et sans envoi de données vers le cloud.** Son [fichier LICENSE GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) est GPL-3.0-or-later, et hilbertraum.ai n\'a pas de page tarifaire. HilbertRaum fonctionne sous Windows, macOS (Apple Silicon) et Linux ; peut être installé sur une clé USB ou un disque externe comme espace de travail portable chiffré ; et inclut une détection matérielle qui recommande une taille de modèle selon la RAM et la VRAM détectées.',
+    leadAnswerBlock: '**HilbertRaum est une application de bureau gratuite et open source (hilbertraum.ai, code source sur [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) qui exécute chat IA et questions-réponses sur documents sur votre propre ordinateur, hors ligne une fois le moteur et un modèle téléchargés, sans installateur.** Sa [GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) est GPL-3.0-or-later et le logiciel n’a aucune offre payante ; l’éditeur annonce séparément un produit matériel payant, le HilbertRaum AI Kit, avec liste d’attente et sans prix publié. HilbertRaum fonctionne sous Windows, macOS (Apple Silicon) et Linux, peut s’installer sur une clé USB ou un disque externe comme espace de travail chiffré et portable, et recommande une taille de modèle d’après la RAM et la VRAM détectées. Ce test porte sur la version 0.1.66.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que HilbertRaum et combien coûte-t-il ?',
-        answer: 'HilbertRaum est une application de bureau gratuite et open source qui exécute le chat IA et les questions-réponses sur documents hors ligne sur votre ordinateur, sans dépendance au cloud et sans installateur. Il n\'y a aucune offre payante — hilbertraum.ai n\'a pas de page tarifaire, et sa licence GitHub (GPL-3.0-or-later) s\'applique à l\'ensemble de l\'application.',
+        answer: 'HilbertRaum est une application de bureau gratuite et open source qui exécute chat IA et questions-réponses sur documents sur votre propre ordinateur, hors ligne une fois le moteur et un modèle téléchargés, sans installateur. Le logiciel n’a aucune offre payante : sa licence GitHub (GPL-3.0-or-later) couvre toute l’application, et seul le matériel HilbertRaum AI Kit, annoncé séparément, devrait avoir un prix, non publié à ce jour.',
         bullets: [
           'Gratuit et open source sous GPL-3.0-or-later, aucun compte requis',
           'Fonctionne sous Windows, macOS (Apple Silicon) et Linux',
           'Portable : l\'application, les modèles et l\'espace de travail chiffré peuvent résider sur une clé USB ou un disque externe, sans installation classique',
           'Discute avec des modèles locaux et répond aux questions sur vos PDF, fichiers Word et documents texte, avec citations',
           'Détecte votre matériel (RAM/VRAM) et recommande une taille de modèle adaptée',
-          'Le dépôt GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) affiche environ 80 étoiles en septembre 2026',
+          'Le dépôt GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) affiche ' + st.fr('hilbertraum') + ' étoiles ; dernière version v0.1.66 (21 novembre 2026), dernière mise à jour du dépôt le 14 décembre 2026',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -591,8 +598,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés — HilbertRaum en 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaum est une application de bureau gratuite, open source et portable qui exécute le chat IA et les questions-réponses sur documents entièrement hors ligne, sans installateur et sans dépendance au cloud.' },
-          { type: 'plain-terms', text: 'Plutôt que d\'installer un logiciel et d\'envoyer vos questions vers les serveurs d\'une entreprise, HilbertRaum permet de copier une application sur une clé USB, de la brancher sur un ordinateur et de discuter ou d\'interroger vos propres PDF immédiatement — rien ne quitte la machine, et rien n\'a besoin d\'être « installé » au sens habituel.' },
+          { type: 'one-sentence', text: 'HilbertRaum est une application de bureau gratuite, open source et portable qui exécute chat IA et questions sur documents sur votre propre ordinateur, hors ligne une fois le moteur et un modèle téléchargés, sans installateur.' },
+          { type: 'plain-terms', text: 'Au lieu d’installer un logiciel et d’envoyer vos questions aux serveurs d’une entreprise, HilbertRaum vous permet de copier une app sur une clé USB, de la brancher à un ordinateur et de discuter ou de poser des questions sur vos propres PDF ; selon son README, l’app n’a ni repli vers le cloud ni télémétrie, et rien n’a besoin d’être « installé » au sens habituel.' },
         ],
         items: [
           'HilbertRaum est gratuit et open source ; la [LICENSE GitHub officielle](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) est GPL-3.0-or-later, et hilbertraum.ai n\'a pas de page tarifaire',
@@ -602,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Détecte la RAM et la VRAM disponibles sur la machine et recommande une taille de modèle adaptée, à partir d\'environ 8 Go de RAM',
           'Inclut aussi des archives Wikipédia hors ligne optionnelles (format Kiwix/ZIM), la compréhension d\'images, la dictée (reconnaissance vocale via Whisper), l\'OCR pour documents scannés, et la traduction de documents dans 51 langues',
           'Disponible sous Windows, macOS (Apple Silicon) et Linux',
-          'Développé par HilbertraumAI, selon l\'organisation GitHub hébergeant le code',
+          'Développé par HilbertraumAI sur GitHub ; les [mentions légales](https://hilbertraum.ai/legal/imprint/) du site désignent HilbertRaum GmbH, Graz, Autriche, comme prestataire',
         ],
       },
       overview: {
@@ -616,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modèles de chat pris en charge : des modèles ouverts sélectionnés des familles Qwen, Gemma, Ministral et Granite, téléchargés séparément de l\'application (les poids des modèles ne sont pas fournis avec le logiciel)',
           'Développeur : HilbertraumAI, l\'organisation GitHub hébergeant le code source, les versions et le suivi des tickets du projet sur [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)',
         ],
-        note: 'HilbertRaum est un jeune projet — son dépôt GitHub affiche environ 80 étoiles et 5 forks à la date de publication de cette revue. C\'est une communauté plus restreinte que des applications de chat local plus établies comme Jan ou GPT4All — vérifiez directement le [suivi des tickets GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) pour tout point important à votre cas d\'usage avant de vous y fier.',
+        note: 'HilbertRaum est un jeune projet — son dépôt GitHub affiche ' + st.fr('hilbertraum') + ' étoiles, une communauté plus petite que celle d’apps de chat locales plus établies comme Jan ou GPT4All. Selon le README, l’app est complète sur le plan fonctionnel, mais les tests de version manuels et les installateurs signés restent à faire ; consultez donc directement le [suivi des tickets GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) pour tout ce qui compte dans votre cas d’usage avant de vous y fier.',
       },
       features: {
         id: 'key-features',
@@ -625,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Mode portable sans installation** — téléchargez la version portable depuis GitHub, copiez-la sur une clé USB ou un disque externe, et lancez-la depuis là : choisissez un modèle directement dans l\'application, et HilbertRaum télécharge lui-même le moteur et les fichiers du modèle correspondants après confirmation. Un script de configuration en une commande distinct (`prepare-drive.ps1` sous Windows, `prepare-drive.sh` sous macOS/Linux) est également disponible pour préparer une clé à l\'avance avec un espace de travail chiffré et un modèle choisi, mais ce script est un raccourci optionnel, pas la méthode normale d\'utilisation de HilbertRaum',
           '**Questions-réponses sur documents avec citations** — importez des PDF, fichiers Word ou texte brut, puis interrogez-les ; les réponses utilisent une recherche hybride et un modèle de reranking (BGE v2 M3), et peuvent être converties en enregistrements vérifiables avec extraits sources figés',
-          '**Suggestions de modèle par détection matérielle** — HilbertRaum évalue la RAM et la VRAM détectées et recommande un modèle de chat adapté à cette machine, d\'environ 8 Go de RAM (un petit modèle Qwen) jusqu\'à 32 Go et plus (un modèle quantifié plus grand), plutôt que de laisser l\'utilisateur deviner',
+          '**Suggestions de modèle selon le matériel** — HilbertRaum évalue la RAM et la VRAM détectées et recommande un modèle de chat adapté ; selon le README, un ordinateur sans carte graphique exploitable obtient Qwen3 4B Instruct 2507 pour 8 à 11 Go de RAM et Gemma 4 26B-A4B à partir de 24 Go, et une carte graphique de 24 Go obtient Gemma 4 31B. Le README parle de recommandations de meilleure adéquation, pas de minimums stricts',
           '**Wikipédia hors ligne (Knowledge Packs)** — archives Wikipédia optionnelles au format Kiwix (ZIM), en environ 100 langues selon la documentation du projet, interrogeables aux côtés de vos propres documents sans connexion internet',
           '**Prise en charge multimodale** — compréhension d\'images via un modèle de vision embarqué, dictée (reconnaissance vocale via Whisper), et OCR pour documents scannés',
           '**Traduction de documents** — traduction intégrée dans 51 langues via un modèle de traduction optionnel (TranslateGemma)',
@@ -665,12 +672,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': 'macOS (Apple Silicon)', 'Téléchargement': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip` (arm64)' },
           { 'Plateforme': 'Linux', 'Téléchargement': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: 'Le build macOS des ressources de version actuelles est exclusivement Apple Silicon (arm64) — cette revue n\'a trouvé aucun build Intel Mac (x86_64). Vous pouvez aussi compiler HilbertRaum depuis le code source (`git clone`, puis `npm ci` et `npm run dev`, selon le README ; Node.js 22.12 ou supérieur est requis pour la compilation, pas pour l\'exécution de l\'application prête à l\'emploi). Comme pour tout outil à modèle local, l\'utilité réelle dépend du modèle de chat téléchargé ensuite — HilbertRaum lui-même a un plancher de 8 Go de RAM, mais les besoins mémoire d\'un modèle donné sont une contrainte distincte, propre à ce modèle.',
+        note: 'Le build macOS des ressources de version actuelles est exclusivement Apple Silicon (arm64) — cette revue n\'a trouvé aucun build Intel Mac (x86_64). Vous pouvez aussi compiler HilbertRaum depuis le code source (`git clone`, puis `npm ci` et `npm run dev`, selon le README ; Node.js 22.12 ou supérieur est requis pour la compilation, pas pour l\'exécution de l\'application prête à l\'emploi). Comme pour tout outil à modèle local, l\'utilité réelle dépend du modèle de chat téléchargé ensuite — HilbertRaum lui-même a un plancher de 8 Go de RAM, mais les besoins mémoire d\'un modèle donné sont une contrainte distincte, propre à ce modèle. Selon le README, les versions Windows et macOS précompilées ne sont pas signées pour l’instant : Windows SmartScreen peut afficher « Windows a protégé votre ordinateur » (Informations complémentaires, puis Exécuter quand même), et macOS peut exiger « Ouvrir quand même » dans Confidentialité et sécurité.',
       },
       pricing: {
         id: 'pricing-license',
         title: 'Tarifs et licence de HilbertRaum',
-        content: '**HilbertRaum n\'a aucune offre payante.** [hilbertraum.ai](https://hilbertraum.ai) n\'a pas de page tarifaire, et le [fichier LICENSE GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) de l\'application est GPL-3.0-or-later, s\'appliquant à l\'ensemble de l\'application plutôt qu\'à un sous-ensemble de fonctionnalités « gratuites ».',
+        content: '**Le logiciel HilbertRaum n’a aucune offre payante.** Le [fichier LICENSE sur GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) indique GPL-3.0-or-later et s’applique à toute l’application, pas à un sous-ensemble de fonctions « gratuites ». [hilbertraum.ai](https://hilbertraum.ai) présente séparément le HilbertRaum AI Kit, une clé USB avec l’app et des modèles essentiels ; selon la page, le prix de lancement est dévoilé d’abord aux membres de la liste d’attente.',
         items: [
           'Aucun abonnement, aucune offre payante, et aucune limite d\'usage imposée par HilbertRaum lui-même',
           'Aucun compte ni inscription requis pour utiliser l\'application',
@@ -679,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les poids des modèles de chat sont téléchargés séparément et ne sont pas couverts par la licence propre de HilbertRaum — le README indique qu\'ils sont principalement sous licence Apache-2.0, mais vérifiez la licence du modèle spécifique avant tout usage commercial',
           '« HilbertRaum » et son logo sont indiqués comme des marques dans le README, avec une note précisant que les forks doivent utiliser une image de marque distincte',
         ],
-        note: 'Cette revue n\'a trouvé aucune preuve d\'offre payante, d\'abonnement ou de tarification entreprise sur hilbertraum.ai ou dans le dépôt GitHub à la date de vérification ci-dessus. Si cela change dans une future version, considérez la page officielle [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) et [hilbertraum.ai](https://hilbertraum.ai) comme la source faisant foi, pas cette revue. Le créateur de HilbertRaum prépare également une clé USB prête à l\'emploi, vendue séparément, avec des modèles vérifiés préinstallés, pour celles et ceux qui préfèrent ne rien configurer eux-mêmes ; elle utilise la même application gratuite et open source, avec un tarif distinct du logiciel. Une liste d\'attente est ouverte sur [hilbertraum.ai](https://hilbertraum.ai), mais au moment de cette revue, elle n\'est pas encore disponible à l\'achat.',
+        note: 'Ce test n’a trouvé sur hilbertraum.ai ni dans le dépôt GitHub aucune offre payante, aucun abonnement ni tarif entreprise pour le logiciel. Le seul produit avec un prix est le HilbertRaum AI Kit, distinct : selon le README, un lecteur préconfiguré avec du matériel testé et des modèles préinstallés, qui exécute la même app gratuite et open source et reste en préparation, avec une liste d’attente sur [hilbertraum.ai](https://hilbertraum.ai). Les mentions légales indiquent que rien n’est vendu via le site pour le moment et que tout prix affiché est une annonce non contractuelle. Si cela change, la page officielle [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) et [hilbertraum.ai](https://hilbertraum.ai) font foi, pas ce test.',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -710,7 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Attendez, ou explorez d\'autres options, si',
             list: [
-              'Vous voulez un client de chat avec une large communauté établie et un écosystème de plugins — le dépôt GitHub de HilbertRaum affiche environ 80 étoiles à la date de cette revue, une fraction d\'outils plus établis comme Jan ou GPT4All',
+              'Vous voulez un client de chat avec une large communauté établie et un écosystème de plugins — le dépôt GitHub de HilbertRaum affiche ' + st.fr('hilbertraum') + ' étoiles à la date de cette revue, une fraction d\'outils plus établis comme Jan ou GPT4All',
               'Vous avez besoin de connexions intégrées à des modèles cloud (par exemple votre propre clé API OpenAI ou Anthropic) dans la même application — cette revue n\'a trouvé aucune documentation à ce sujet ; le blocage hors ligne de HilbertRaum est explicitement conçu pour empêcher tout repli vers le cloud',
               'Vous avez besoin d\'un build Intel Mac — la version actuelle ne propose qu\'un build macOS Apple Silicon (arm64)',
               'Vous avez besoin d\'une application mobile dédiée — HilbertRaum est une application de bureau exclusivement pour Windows, macOS et Linux',
@@ -746,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erreur 3 : s\'attendre à une large communauté existante ou à un long historique',
-            content: 'Le dépôt GitHub de HilbertRaum affiche environ 80 étoiles et 5 forks à la date de publication de cette revue — un projet jeune comparé à des outils plus établis de cette catégorie, comme Jan ou GPT4All. Cela ne signifie pas que le logiciel ne fonctionne pas, mais cela implique moins de documentation tierce, moins de fils de discussion communautaires, et un historique plus court à évaluer.',
+            content: 'Le dépôt GitHub de HilbertRaum affiche ' + st.fr('hilbertraum') + ' étoiles et 14 forks à la date de cette revue — un projet jeune comparé à des outils plus établis de cette catégorie, comme Jan ou GPT4All. Cela ne signifie pas que le logiciel ne fonctionne pas, mais cela implique moins de documentation tierce, moins de fils de discussion communautaires, et un historique plus court à évaluer.',
           },
           {
             title: 'Erreur 4 : penser que HilbertRaum peut se connecter à des modèles cloud comme Jan',
@@ -758,17 +765,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Qu\'est-ce que HilbertRaum ?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), code source sur [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) est une application de bureau gratuite, open source et portable, qui exécute le chat IA et les questions-réponses sur documents entièrement hors ligne sur votre ordinateur.' },
-          { q: 'HilbertRaum est-il gratuit ?', a: 'Oui. hilbertraum.ai n\'a pas de page tarifaire, et le [fichier LICENSE GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) s\'applique à l\'ensemble de l\'application, sans offre payante trouvée par cette revue.' },
+          { q: 'Qu\'est-ce que HilbertRaum ?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), code source sur [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) est une application de bureau gratuite, open source et portable qui exécute chat IA et questions-réponses sur documents sur votre propre ordinateur, hors ligne une fois le moteur et un modèle téléchargés.' },
+          { q: 'HilbertRaum est-il gratuit ?', a: 'Oui. Le [fichier LICENSE sur GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) couvre toute l’application et ce test n’a trouvé aucune offre payante pour le logiciel ; le HilbertRaum AI Kit, annoncé séparément, est le seul produit avec un prix.' },
           { q: 'Quelle licence utilise HilbertRaum ?', a: 'GPL-3.0-or-later, selon le [fichier LICENSE officiel](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE). Il s\'agit d\'une licence copyleft, distincte des licences permissives comme MIT ou Apache 2.0 — lisez le texte intégral si votre organisation a des exigences spécifiques sur la redistribution de logiciels sous licence GPL.' },
           { q: 'HilbertRaum fonctionne-t-il vraiment depuis une clé USB sans installation ?', a: 'Oui, selon le README officiel. L\'exécution du script de configuration `prepare-drive` du projet sur une clé USB ou un disque externe y place l\'application, un modèle et un espace de travail chiffré en AES-256-GCM, qui peut ensuite être déplacé entre machines compatibles sans étape d\'installation séparée sur chacune.' },
           { q: 'HilbertRaum peut-il répondre à des questions sur mes propres documents ?', a: 'Oui. HilbertRaum peut importer des PDF, fichiers Word et texte brut, puis répondre à des questions les concernant via recherche hybride et reranking, avec des citations vers les passages sources précis.' },
           { q: 'HilbertRaum a-t-il besoin d\'une GPU ?', a: 'Non. Une GPU est optionnelle. Le README de HilbertRaum documente le fonctionnement CPU uniquement comme entièrement pris en charge, avec un minimum indiqué de 8 Go de RAM ; une GPU accélère l\'inférence mais n\'est pas requise.' },
           { q: 'Quelles plateformes HilbertRaum prend-il en charge ?', a: 'Windows, macOS (Apple Silicon uniquement — aucun build Intel Mac trouvé dans les ressources de version actuelles) et Linux, selon la page [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) officielle.' },
-          { q: 'HilbertRaum envoie-t-il des données vers le cloud ?', a: 'Non, par conception. Le README du projet décrit un blocage hors ligne qui empêche le repli vers le cloud, l\'intégration de recherche web et la télémétrie, et journalise toute tentative de connexion pendant que l\'application fonctionne déconnectée.' },
+          { q: 'HilbertRaum envoie-t-il des données vers le cloud ?', a: 'Selon le README du projet, non : il décrit une garde hors ligne qui bloque le repli vers le cloud, l’intégration de recherche web et la télémétrie, et journalise toute tentative de connexion lorsque l’application fonctionne déconnectée. L’app télécharge toutefois le moteur et les modèles, mais seulement après votre confirmation pour chacun.' },
           { q: 'Qu\'est-ce que la fonction Wikipédia hors ligne (Knowledge Packs) ?', a: 'HilbertRaum peut charger de manière optionnelle des archives Wikipédia au format Kiwix (ZIM), disponibles en environ 100 langues selon la documentation du projet, et les interroger aux côtés de vos propres documents sans connexion internet.' },
-          { q: 'Quelle est la version actuelle de HilbertRaum ?', a: 'Version 0.1.61, selon la [page GitHub Releases officielle](https://github.com/HilbertraumAI/HilbertRaum/releases), vérifiée le 25/09/2026. Consultez cette page directement pour tout ce qui a été publié après la date de publication de cette revue.' },
-          { q: 'Existe-t-il une clé USB HilbertRaum prête à l\'emploi que je peux simplement acheter ?', a: 'Pas encore, à la date de cette revue. Le créateur prépare une clé prête à l\'emploi, vendue séparément, avec des modèles vérifiés préinstallés, pour celles et ceux qui préfèrent ne rien configurer eux-mêmes — voir Tarifs et licence de HilbertRaum ci-dessus pour le lien vers la liste d\'attente. Le téléchargement gratuit reste dans tous les cas la même application open source.' },
+          { q: 'Quelle est la version actuelle de HilbertRaum ?', a: 'Version 0.1.66, publiée le 21 novembre 2026, selon la [page GitHub Releases officielle](https://github.com/HilbertraumAI/HilbertRaum/releases), vérifiée le 15 décembre 2026 ; le dépôt a été mis à jour pour la dernière fois le 14 décembre 2026. Consultez directement cette page pour toute publication ultérieure.' },
+          { q: 'Existe-t-il une clé USB HilbertRaum prête à l\'emploi que je peux simplement acheter ?', a: 'Pas encore, à la date de ce test. L’éditeur annonce le HilbertRaum AI Kit, une clé USB préconfigurée avec du matériel testé et des modèles préinstallés ; une liste d’attente est ouverte sur [hilbertraum.ai](https://hilbertraum.ai) et le prix est dévoilé aux inscrits au lancement. Le téléchargement gratuit reste la même app open source dans les deux cas.' },
         ],
       },
       sources: {
@@ -798,16 +805,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-es.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Personas que quieren una app de escritorio gratuita y sin instalación para chatear offline y hacer preguntas sobre sus propios documentos, sin enviar datos a la nube',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaum Review: un espacio de trabajo de IA portátil y offline para chatear y consultar tus documentos',
     seoTitle: 'HilbertRaum Review: espacio de trabajo de IA offline',
     intro: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), código fuente en [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) es una aplicación de escritorio gratuita y de código abierto para chatear con modelos de IA y hacer preguntas sobre tus propios documentos, todo en tu propio equipo. Se distribuye como un paquete portátil que puedes ejecutar desde una memoria USB o un disco externo sin instalador, incluye su propio motor de inferencia local ([llama.cpp](https://github.com/ggml-org/llama.cpp) y [whisper.cpp](https://github.com/ggml-org/whisper.cpp) como sidecars) en lugar de depender de un backend separado, e incluye una detección de hardware que sugiere el tamaño de modelo adecuado para la máquina en la que se ejecuta. Esta revisión cubre qué hace realmente HilbertRaum, cómo descargarlo y ejecutarlo, sus precios y licencia, y cómo se compara con otras apps de chat local.',
-    metaDescription: 'HilbertRaum es un espacio de trabajo de IA gratuito, de código abierto y portátil para chat offline y preguntas sobre documentos, que corre desde una memoria USB sin instalación. Versión, licencia y plataformas verificadas para 2026.',
+    metaDescription: 'HilbertRaum: espacio de IA gratuito, de código abierto y portátil para chat sin conexión y preguntas sobre documentos desde un USB. Versión 0.1.66.',
     readTime: '10 min de lectura',
     targetKeywords: [
       'HilbertRaum reseña',
@@ -816,20 +823,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app de preguntas sobre documentos offline',
       'espacio de trabajo de IA local en USB',
     ],
-    leadAnswerBlock: '**HilbertRaum es una aplicación de escritorio gratuita y de código abierto (hilbertraum.ai, código fuente en [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) que ejecuta chat con IA y preguntas y respuestas sobre documentos completamente en tu propio equipo, sin instalador requerido y sin enviar datos a la nube.** Su [archivo LICENSE en GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) es GPL-3.0-or-later, y hilbertraum.ai no tiene página de precios. HilbertRaum funciona en Windows, macOS (Apple Silicon) y Linux; se puede instalar en una memoria USB o un disco externo como espacio de trabajo portátil cifrado; e incluye una detección de hardware que recomienda un tamaño de modelo según la RAM y VRAM detectadas.',
+    leadAnswerBlock: '**HilbertRaum es una aplicación de escritorio gratuita y de código abierto (hilbertraum.ai, código en [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) que ejecuta chat de IA y preguntas sobre documentos en tu propio equipo, sin conexión una vez descargados el motor y un modelo, sin instalador.** Su [GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) es GPL-3.0-or-later y el software no tiene nivel de pago; el fabricante anuncia aparte un producto de hardware de pago, el HilbertRaum AI Kit, con lista de espera y sin precio publicado. HilbertRaum funciona en Windows, macOS (Apple Silicon) y Linux, puede instalarse en un USB o disco externo como espacio de trabajo cifrado y portátil, y recomienda un tamaño de modelo según la RAM y la VRAM detectadas. Esta reseña cubre la versión 0.1.66.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es HilbertRaum y cuánto cuesta?',
-        answer: 'HilbertRaum es una app de escritorio gratuita y de código abierto que ejecuta chat con IA y preguntas sobre documentos offline en tu propio equipo, sin dependencia de la nube y sin instalador. No tiene ningún nivel de pago — hilbertraum.ai no tiene página de precios, y su licencia de GitHub (GPL-3.0-or-later) se aplica a toda la aplicación.',
+        answer: 'HilbertRaum es una aplicación de escritorio gratuita y de código abierto que ejecuta chat de IA y preguntas sobre documentos en tu propio equipo, sin conexión una vez descargados el motor y un modelo, sin instalador. El software no tiene nivel de pago: su licencia de GitHub (GPL-3.0-or-later) cubre toda la aplicación, y solo el hardware HilbertRaum AI Kit, anunciado aparte, tendrá precio, aún no publicado.',
         bullets: [
           'Gratuita y de código abierto bajo GPL-3.0-or-later, sin cuenta requerida',
           'Funciona en Windows, macOS (Apple Silicon) y Linux',
           'Portátil: la app, los modelos y el espacio de trabajo cifrado pueden vivir enteramente en una memoria USB o disco externo, sin instalación tradicional',
           'Chatea con modelos locales y responde preguntas sobre tus propios PDF, archivos Word y documentos de texto con citas',
           'Detecta tu hardware (RAM/VRAM) y recomienda un tamaño de modelo adecuado',
-          'El repositorio de GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) muestra alrededor de 80 estrellas a septiembre de 2026',
+          'El repositorio de GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) muestra ' + st.es('hilbertraum') + ' estrellas; última versión v0.1.66 (21 de noviembre de 2026), última actualización del repositorio el 14 de diciembre de 2026',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -851,8 +858,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Puntos clave — HilbertRaum en 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaum es una app de escritorio gratuita, de código abierto y portátil que ejecuta chat con IA y preguntas sobre documentos completamente offline, sin instalador y sin dependencia de la nube.' },
-          { type: 'plain-terms', text: 'En lugar de instalar software y enviar tus preguntas a los servidores de una empresa, HilbertRaum te permite copiar una app en una memoria USB, conectarla a un equipo y empezar a chatear o preguntar sobre tus propios PDF al instante — nada sale del equipo, y nada necesita "instalarse" en el sentido habitual.' },
+          { type: 'one-sentence', text: 'HilbertRaum es una aplicación de escritorio gratuita, de código abierto y portátil que ejecuta chat de IA y preguntas sobre documentos en tu propio equipo, sin conexión una vez descargados el motor y un modelo, sin instalador.' },
+          { type: 'plain-terms', text: 'En lugar de instalar software y enviar tus preguntas a los servidores de una empresa, HilbertRaum te deja copiar una app en un USB, conectarlo a un equipo y empezar a chatear o a preguntar sobre tus propios PDF; según su README, la app no tiene respaldo en la nube ni telemetría, y nada tiene que «instalarse» en el sentido habitual.' },
         ],
         items: [
           'HilbertRaum es gratuita y de código abierto; la [LICENSE oficial de GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) es GPL-3.0-or-later, y hilbertraum.ai no tiene página de precios',
@@ -862,7 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Detecta la RAM y VRAM disponibles en el equipo y recomienda un tamaño de modelo adecuado, desde aproximadamente 8 GB de RAM en adelante',
           'También incluye archivos de Wikipedia offline opcionales (formato Kiwix/ZIM), comprensión de imágenes, dictado (voz a texto mediante Whisper), OCR para documentos escaneados, y traducción de documentos en 51 idiomas',
           'Disponible en Windows, macOS (Apple Silicon) y Linux',
-          'Desarrollado por HilbertraumAI, según la organización de GitHub que aloja el código',
+          'Desarrollado por HilbertraumAI en GitHub; el [aviso legal](https://hilbertraum.ai/legal/imprint/) del sitio nombra a HilbertRaum GmbH, Graz, Austria, como proveedor del servicio',
         ],
       },
       overview: {
@@ -876,7 +883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modelos de chat compatibles: modelos abiertos seleccionados de las familias Qwen, Gemma, Ministral y Granite, descargados por separado desde la app (los pesos del modelo no se incluyen con el software)',
           'Desarrollador: HilbertraumAI, la organización de GitHub que aloja el código fuente, las versiones y el seguimiento de incidencias del proyecto en [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)',
         ],
-        note: 'HilbertRaum es un proyecto joven — su repositorio de GitHub muestra alrededor de 80 estrellas y 5 forks a la fecha de publicación de esta reseña. Es una comunidad más pequeña que la de apps de chat local más establecidas como Jan o GPT4All — revisa directamente el [seguimiento de incidencias en GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) para cualquier aspecto importante para tu caso de uso antes de confiar en ella.',
+        note: 'HilbertRaum es un proyecto joven — su repositorio de GitHub muestra ' + st.es('hilbertraum') + ' estrellas, una comunidad menor que la de apps de chat locales más establecidas como Jan o GPT4All. Según el README, la app está completa en funciones, pero faltan pruebas manuales de versión e instaladores firmados; revisa directamente el [rastreador de incidencias de GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) para lo que importe en tu caso antes de depender de ella.',
       },
       features: {
         id: 'key-features',
@@ -885,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modo portátil sin instalación** — descarga la versión portátil desde GitHub, cópiala en una memoria USB o disco externo, y ejecútala desde ahí: elige un modelo directamente en la app, y HilbertRaum descarga por sí mismo el motor y los archivos del modelo correspondientes tras confirmar. También hay disponible un script de configuración de un solo comando (`prepare-drive.ps1` en Windows, `prepare-drive.sh` en macOS/Linux) para preparar una memoria de antemano con un espacio de trabajo cifrado y un modelo elegido, pero ese script es un atajo opcional, no la forma habitual de usar HilbertRaum',
           '**Preguntas y respuestas sobre documentos con citas** — importa PDF, archivos Word o texto plano, y hazles preguntas; las respuestas usan búsqueda híbrida y un modelo de reranking (BGE v2 M3), y pueden convertirse en registros revisables con fragmentos de origen congelados para verificación',
-          '**Sugerencias de modelo por detección de hardware** — HilbertRaum evalúa la RAM y VRAM detectadas y recomienda un modelo de chat con el tamaño adecuado, desde unos 8 GB de RAM (un modelo Qwen pequeño) hasta 32 GB o más (un modelo cuantizado más grande), en lugar de dejar que el usuario adivine',
+          '**Sugerencias de modelo según el hardware** — HilbertRaum evalúa la RAM y la VRAM detectadas y recomienda un modelo de chat adecuado; según el README, un equipo sin tarjeta gráfica utilizable recibe Qwen3 4B Instruct 2507 con 8–11 GB de RAM y Gemma 4 26B-A4B desde 24 GB, y una tarjeta gráfica de 24 GB recibe Gemma 4 31B. El README las llama recomendaciones de mejor ajuste, no mínimos estrictos',
           '**Wikipedia offline (Knowledge Packs)** — archivos opcionales de Wikipedia en formato Kiwix (ZIM), en aproximadamente 100 idiomas según la documentación del proyecto, consultables junto a tus propios documentos sin conexión a internet',
           '**Soporte multimodal** — comprensión de imágenes mediante un modelo de visión integrado, dictado (voz a texto mediante Whisper), y OCR para documentos escaneados',
           '**Traducción de documentos** — traducción integrada en 51 idiomas mediante un modelo de traducción opcional (TranslateGemma)',
@@ -925,12 +932,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'macOS (Apple Silicon)', 'Descarga': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip` (arm64)' },
           { 'Plataforma': 'Linux', 'Descarga': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: 'La compilación de macOS en los recursos de la versión actual es exclusivamente para Apple Silicon (arm64) — esta reseña no encontró ninguna compilación para Intel Mac (x86_64). También puedes compilar HilbertRaum desde el código fuente (`git clone`, luego `npm ci` y `npm run dev`, según el README; se requiere Node.js 22.12 o superior para compilar, no para ejecutar la app ya compilada). Como con cualquier herramienta de modelos locales, la utilidad real depende del modelo de chat que descargues después — HilbertRaum en sí tiene un mínimo de 8 GB de RAM, pero el requisito de memoria de un modelo concreto es una restricción aparte, específica de ese modelo.',
+        note: 'La compilación de macOS en los recursos de la versión actual es exclusivamente para Apple Silicon (arm64) — esta reseña no encontró ninguna compilación para Intel Mac (x86_64). También puedes compilar HilbertRaum desde el código fuente (`git clone`, luego `npm ci` y `npm run dev`, según el README; se requiere Node.js 22.12 o superior para compilar, no para ejecutar la app ya compilada). Como con cualquier herramienta de modelos locales, la utilidad real depende del modelo de chat que descargues después — HilbertRaum en sí tiene un mínimo de 8 GB de RAM, pero el requisito de memoria de un modelo concreto es una restricción aparte, específica de ese modelo. Según el README, las compilaciones precompiladas de Windows y macOS no están firmadas por ahora: Windows SmartScreen puede mostrar «Windows protegió su PC» (Más información y Ejecutar de todas formas), y macOS puede requerir «Abrir igualmente» en Privacidad y seguridad.',
       },
       pricing: {
         id: 'pricing-license',
         title: 'Precios y licencia de HilbertRaum',
-        content: '**HilbertRaum no tiene ningún nivel de pago.** [hilbertraum.ai](https://hilbertraum.ai) no tiene página de precios, y el [archivo LICENSE de GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) de la aplicación es GPL-3.0-or-later, aplicándose a toda la aplicación y no a un subconjunto de funciones "gratuitas".',
+        content: '**El software HilbertRaum no tiene nivel de pago.** El [archivo LICENSE de GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) es GPL-3.0-or-later y se aplica a toda la aplicación, no a un subconjunto de funciones «gratuitas». [hilbertraum.ai](https://hilbertraum.ai) presenta aparte el HilbertRaum AI Kit, un USB con la app y modelos esenciales; según su página, el precio de lanzamiento se muestra primero a los miembros de la lista de espera.',
         items: [
           'Sin suscripción, sin nivel de pago, y sin límites de uso impuestos por HilbertRaum',
           'No se requiere cuenta ni registro para usar la app',
@@ -939,7 +946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los pesos de los modelos de chat se descargan por separado y no están cubiertos por la licencia propia de HilbertRaum — el README indica que son principalmente de licencia Apache-2.0, pero verifica la licencia del modelo específico antes de cualquier uso comercial',
           '"HilbertRaum" y su logotipo se indican como marcas en el README, con una nota de que los forks deben usar una marca distinta',
         ],
-        note: 'Esta reseña no encontró evidencia de ningún nivel de pago, suscripción o precios empresariales en hilbertraum.ai ni en el repositorio de GitHub a la fecha de verificación indicada arriba. Si esto cambia en una versión futura, considera la página oficial de [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) y [hilbertraum.ai](https://hilbertraum.ai) como la fuente autorizada, no esta reseña. El creador de HilbertRaum también está preparando una memoria USB lista para usar, vendida por separado, con modelos verificados preinstalados, para quienes prefieran no configurar nada por su cuenta; funciona con la misma app gratuita y de código abierto, con un precio independiente del software. Hay una lista de espera abierta en [hilbertraum.ai](https://hilbertraum.ai), aunque al momento de esta reseña todavía no está a la venta.',
+        note: 'Esta reseña no encontró en hilbertraum.ai ni en el repositorio de GitHub ningún nivel de pago, suscripción ni precio empresarial para el software. El único producto con precio es el HilbertRaum AI Kit, aparte: según el README, una unidad preconfigurada con hardware probado y modelos preinstalados, que ejecuta la misma app gratuita y de código abierto y sigue en preparación, con lista de espera en [hilbertraum.ai](https://hilbertraum.ai). El aviso legal indica que por ahora no se vende nada a través del sitio y que cualquier precio mostrado es un anuncio no vinculante. Si eso cambia, la página oficial de [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) y [hilbertraum.ai](https://hilbertraum.ai) son la fuente de referencia, no esta reseña.',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -970,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Espera, o busca otra opción, si',
             list: [
-              'Quieres un cliente de chat con una comunidad de usuarios grande y establecida y un ecosistema de plugins — el repositorio de GitHub de HilbertRaum muestra alrededor de 80 estrellas a la fecha de esta reseña, una fracción de herramientas más establecidas como Jan o GPT4All',
+              'Quieres un cliente de chat con una comunidad de usuarios grande y establecida y un ecosistema de plugins — el repositorio de GitHub de HilbertRaum muestra ' + st.es('hilbertraum') + ' estrellas a la fecha de esta reseña, una fracción de herramientas más establecidas como Jan o GPT4All',
               'Necesitas conexiones integradas a modelos en la nube (por ejemplo, tu propia clave de API de OpenAI o Anthropic) en la misma app — esta reseña no encontró documentación de esa función; el bloqueo offline de HilbertRaum está diseñado explícitamente para impedir el respaldo en la nube',
               'Necesitas una compilación para Intel Mac — la versión actual solo incluye una compilación de macOS para Apple Silicon (arm64)',
               'Necesitas una app móvil dedicada — HilbertRaum es una aplicación de escritorio exclusivamente para Windows, macOS y Linux',
@@ -1006,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Error 3: esperar una gran comunidad existente o un largo historial',
-            content: 'El repositorio de GitHub de HilbertRaum muestra alrededor de 80 estrellas y 5 forks a la fecha de publicación de esta reseña — un proyecto joven comparado con herramientas más establecidas de esta categoría, como Jan o GPT4All. Eso no significa que el software no funcione, pero sí implica menos documentación de terceros, menos hilos de soporte comunitario, y un historial más corto para evaluar.',
+            content: 'El repositorio de GitHub de HilbertRaum muestra ' + st.es('hilbertraum') + ' estrellas y 14 forks a la fecha de esta reseña — un proyecto joven comparado con herramientas más establecidas de esta categoría, como Jan o GPT4All. Eso no significa que el software no funcione, pero sí implica menos documentación de terceros, menos hilos de soporte comunitario, y un historial más corto para evaluar.',
           },
           {
             title: 'Error 4: suponer que HilbertRaum puede conectarse a modelos en la nube como hace Jan',
@@ -1018,17 +1025,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Qué es HilbertRaum?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), código fuente en [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) es una app de escritorio gratuita, de código abierto y portátil, que ejecuta chat con IA y preguntas y respuestas sobre documentos completamente offline en tu propio equipo.' },
-          { q: '¿Es gratuito HilbertRaum?', a: 'Sí. hilbertraum.ai no tiene página de precios, y el [archivo LICENSE de GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) se aplica a toda la aplicación, sin ningún nivel de pago encontrado por esta reseña.' },
+          { q: '¿Qué es HilbertRaum?', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), código en [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) es una aplicación de escritorio gratuita, de código abierto y portátil que ejecuta chat de IA y preguntas sobre documentos en tu propio equipo, sin conexión una vez descargados el motor y un modelo.' },
+          { q: '¿Es gratuito HilbertRaum?', a: 'Sí. El [archivo LICENSE de GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) se aplica a toda la aplicación y esta reseña no encontró nivel de pago para el software; el HilbertRaum AI Kit, anunciado aparte, es el único producto con precio.' },
           { q: '¿Qué licencia usa HilbertRaum?', a: 'GPL-3.0-or-later, según el [archivo LICENSE oficial](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE). Es una licencia copyleft, distinta de licencias permisivas como MIT o Apache 2.0 — lee el texto completo si tu organización tiene requisitos específicos sobre redistribuir software con licencia GPL.' },
           { q: '¿HilbertRaum realmente funciona desde una memoria USB sin instalación?', a: 'Sí, según el README oficial. Ejecutar el script de configuración `prepare-drive` del proyecto sobre una memoria USB o disco externo coloca allí la app, un modelo y un espacio de trabajo cifrado con AES-256-GCM, que luego puede moverse entre equipos compatibles sin un paso de instalación separado en cada uno.' },
           { q: '¿Puede HilbertRaum responder preguntas sobre mis propios documentos?', a: 'Sí. HilbertRaum puede importar PDF, archivos Word y texto plano, y luego responder preguntas sobre ellos usando búsqueda híbrida y reranking, con citas a los pasajes fuente concretos.' },
           { q: '¿HilbertRaum necesita una GPU?', a: 'No. Una GPU es opcional. El README de HilbertRaum documenta el funcionamiento solo con CPU como totalmente compatible, con un mínimo indicado de 8 GB de RAM; una GPU acelera la inferencia pero no es necesaria.' },
           { q: '¿Qué plataformas admite HilbertRaum?', a: 'Windows, macOS (solo Apple Silicon — no se encontró ninguna compilación para Intel Mac en los recursos de la versión actual) y Linux, según la página oficial de [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases).' },
-          { q: '¿HilbertRaum envía algún dato a la nube?', a: 'No, por diseño. El README del proyecto describe un bloqueo offline que impide el respaldo en la nube, la integración de búsqueda web y la telemetría, y registra cualquier intento de conexión mientras la aplicación funciona desconectada.' },
+          { q: '¿HilbertRaum envía algún dato a la nube?', a: 'Según el README del proyecto, no: describe una protección sin conexión que bloquea el respaldo en la nube, la integración de búsqueda web y la telemetría, y registra cualquier intento de conexión mientras la aplicación funciona desconectada. La app sí descarga el motor y los modelos, pero solo después de que confirmes cada uno.' },
           { q: '¿Qué es la función de Wikipedia offline (Knowledge Packs)?', a: 'HilbertRaum puede cargar opcionalmente archivos de Wikipedia en formato Kiwix (ZIM), disponibles en aproximadamente 100 idiomas según la documentación del proyecto, y consultarlos junto a tus propios documentos sin conexión a internet.' },
-          { q: '¿Cuál es la versión actual de HilbertRaum?', a: 'Versión 0.1.61, según la [página oficial de GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases), verificada el 25-09-2026. Consulta esa página directamente para cualquier novedad posterior a la fecha de publicación de esta reseña.' },
-          { q: '¿Existe una memoria USB de HilbertRaum ya lista que pueda comprar?', a: 'Todavía no, a la fecha de esta reseña. El creador está preparando una memoria lista para usar, vendida por separado, con modelos verificados preinstalados, para quienes prefieran no configurar nada por su cuenta — ver Precios y licencia de HilbertRaum arriba para el enlace a la lista de espera. La descarga gratuita sigue siendo la misma app de código abierto en cualquier caso.' },
+          { q: '¿Cuál es la versión actual de HilbertRaum?', a: 'Versión 0.1.66, publicada el 21 de noviembre de 2026, según la [página oficial de GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases), verificada el 15 de diciembre de 2026; el repositorio se actualizó por última vez el 14 de diciembre de 2026. Consulta esa página directamente para lo publicado después.' },
+          { q: '¿Existe una memoria USB de HilbertRaum ya lista que pueda comprar?', a: 'Todavía no, a la fecha de esta reseña. El fabricante anuncia el HilbertRaum AI Kit, un USB preconfigurado con hardware probado y modelos preinstalados; hay una lista de espera abierta en [hilbertraum.ai](https://hilbertraum.ai) y el precio se muestra a sus miembros en el lanzamiento. La descarga gratuita sigue siendo la misma app de código abierto en ambos casos.' },
         ],
       },
       sources: {
@@ -1058,16 +1065,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-pt.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'Pessoas que querem um app de desktop gratuito e sem instalação para chat offline e perguntas sobre os próprios documentos, sem enviar dados para a nuvem',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaum Review: um espaço de trabalho de IA portátil e offline para chat e seus próprios documentos',
     seoTitle: 'HilbertRaum Review: espaço de trabalho de IA offline',
     intro: 'O HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), código-fonte em [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) é um aplicativo de desktop gratuito e de código aberto para conversar com modelos de IA e fazer perguntas sobre seus próprios documentos, totalmente no seu computador. Ele é distribuído como um pacote portátil executável a partir de um pendrive USB ou disco externo, sem instalador, traz seu próprio motor de inferência local ([llama.cpp](https://github.com/ggml-org/llama.cpp) e [whisper.cpp](https://github.com/ggml-org/whisper.cpp) como sidecars) em vez de depender de um backend separado, e inclui uma detecção de hardware que sugere o tamanho de modelo adequado para a máquina em que está sendo executado. Esta análise cobre o que o HilbertRaum realmente faz, como baixá-lo e executá-lo, seus preços e licença, e como ele se compara a outros apps de chat local.',
-    metaDescription: 'O HilbertRaum é um espaço de trabalho de IA gratuito, de código aberto e portátil para chat offline e perguntas sobre documentos, que roda de um pendrive USB sem instalação. Versão, licença e plataformas verificadas para 2026.',
+    metaDescription: 'HilbertRaum: espaço de IA gratuito, de código aberto e portátil para chat offline e perguntas sobre documentos, em um pendrive. Versão 0.1.66, licença.',
     readTime: '10 min de leitura',
     targetKeywords: [
       'HilbertRaum análise',
@@ -1076,20 +1083,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app de perguntas sobre documentos offline',
       'espaço de trabalho de IA local em USB',
     ],
-    leadAnswerBlock: '**O HilbertRaum é um aplicativo de desktop gratuito e de código aberto (hilbertraum.ai, código-fonte em [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) que executa chat com IA e perguntas e respostas sobre documentos totalmente no seu computador, sem instalador necessário e sem envio de dados para a nuvem.** O [arquivo LICENSE no GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) é GPL-3.0-or-later, e o hilbertraum.ai não tem página de preços. O HilbertRaum roda em Windows, macOS (Apple Silicon) e Linux; pode ser instalado em um pendrive USB ou disco externo como um espaço de trabalho portátil criptografado; e inclui uma detecção de hardware que recomenda um tamanho de modelo com base na RAM e VRAM encontradas.',
+    leadAnswerBlock: '**O HilbertRaum é um aplicativo de desktop gratuito e de código aberto (hilbertraum.ai, código em [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) que executa chat de IA e perguntas sobre documentos no seu próprio computador, offline depois de baixados o mecanismo e um modelo, sem instalador.** Sua [GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) é GPL-3.0-or-later e o software não tem plano pago; o fabricante anuncia à parte um produto de hardware pago, o HilbertRaum AI Kit, com lista de espera e sem preço publicado. O HilbertRaum roda no Windows, macOS (Apple Silicon) e Linux, pode ser instalado em um pendrive ou disco externo como espaço de trabalho criptografado e portátil, e recomenda um tamanho de modelo com base na RAM e na VRAM detectadas. Esta análise cobre a versão 0.1.66.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o HilbertRaum e quanto custa?',
-        answer: 'O HilbertRaum é um app de desktop gratuito e de código aberto que executa chat com IA e perguntas sobre documentos offline no seu computador, sem dependência da nuvem e sem instalador. Não há nenhum nível pago — o hilbertraum.ai não tem página de preços, e sua licença no GitHub (GPL-3.0-or-later) se aplica a todo o aplicativo.',
+        answer: 'O HilbertRaum é um aplicativo de desktop gratuito e de código aberto que executa chat de IA e perguntas sobre documentos no seu próprio computador, offline depois de baixados o mecanismo e um modelo, sem instalador. O software não tem plano pago: sua licença no GitHub (GPL-3.0-or-later) cobre todo o aplicativo, e só o hardware HilbertRaum AI Kit, anunciado à parte, deve ter preço, ainda não publicado.',
         bullets: [
           'Gratuito e de código aberto sob GPL-3.0-or-later, sem necessidade de conta',
           'Roda em Windows, macOS (Apple Silicon) e Linux',
           'Portátil: o app, os modelos e o espaço de trabalho criptografado podem ficar inteiramente em um pendrive USB ou disco externo, sem instalação tradicional',
           'Conversa com modelos locais e responde perguntas sobre seus próprios PDFs, arquivos Word e documentos de texto com citações',
           'Detecta seu hardware (RAM/VRAM) e recomenda um tamanho de modelo adequado',
-          'O repositório no GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) mostra cerca de 80 estrelas em setembro de 2026',
+          'O repositório no GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) mostra ' + st.pt('hilbertraum') + ' estrelas; versão mais recente v0.1.66 (21 de novembro de 2026), última atualização do repositório em 14 de dezembro de 2026',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1111,8 +1118,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pontos principais — HilbertRaum em 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'O HilbertRaum é um app de desktop gratuito, de código aberto e portátil que executa chat com IA e perguntas sobre documentos totalmente offline, sem instalador e sem dependência da nuvem.' },
-          { type: 'plain-terms', text: 'Em vez de instalar software e enviar suas perguntas para os servidores de uma empresa, o HilbertRaum permite copiar um app para um pendrive USB, conectá-lo a um computador e começar a conversar ou perguntar sobre seus próprios PDFs na hora — nada sai da máquina, e nada precisa ser "instalado" no sentido usual.' },
+          { type: 'one-sentence', text: 'O HilbertRaum é um aplicativo de desktop gratuito, de código aberto e portátil que executa chat de IA e perguntas sobre documentos no seu próprio computador, offline depois de baixados o mecanismo e um modelo, sem instalador.' },
+          { type: 'plain-terms', text: 'Em vez de instalar software e enviar suas perguntas aos servidores de uma empresa, o HilbertRaum permite copiar um app para um pendrive, conectá-lo a um computador e começar a conversar ou perguntar sobre seus próprios PDFs; segundo o README, o app não tem fallback para a nuvem nem telemetria, e nada precisa ser «instalado» no sentido usual.' },
         ],
         items: [
           'O HilbertRaum é gratuito e de código aberto; a [LICENSE oficial no GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) é GPL-3.0-or-later, e o hilbertraum.ai não tem página de preços',
@@ -1122,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Detecta a RAM e a VRAM disponíveis na máquina e recomenda um tamanho de modelo adequado, a partir de cerca de 8 GB de RAM',
           'Também inclui arquivos opcionais da Wikipédia offline (formato Kiwix/ZIM), compreensão de imagens, ditado (voz para texto via Whisper), OCR para documentos escaneados, e tradução de documentos em 51 idiomas',
           'Disponível para Windows, macOS (Apple Silicon) e Linux',
-          'Desenvolvido pela HilbertraumAI, conforme a organização no GitHub que hospeda o código',
+          'Desenvolvido pela HilbertraumAI no GitHub; o [aviso legal](https://hilbertraum.ai/legal/imprint/) do site cita a HilbertRaum GmbH, Graz, Áustria, como prestadora do serviço',
         ],
       },
       overview: {
@@ -1136,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modelos de chat suportados: modelos abertos selecionados das famílias Qwen, Gemma, Ministral e Granite, baixados separadamente pelo app (os pesos dos modelos não vêm junto com o software)',
           'Desenvolvedor: HilbertraumAI, a organização no GitHub que hospeda o código-fonte, os releases e o rastreamento de issues do projeto em [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)',
         ],
-        note: 'O HilbertRaum é um projeto jovem — seu repositório no GitHub mostra cerca de 80 estrelas e 5 forks na data de publicação desta análise. É uma comunidade menor do que a de apps de chat local mais estabelecidos, como Jan ou GPT4All — confira diretamente o [rastreamento de issues no GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) para qualquer ponto importante ao seu caso de uso antes de confiar nele.',
+        note: 'O HilbertRaum é um projeto jovem — seu repositório no GitHub mostra ' + st.pt('hilbertraum') + ' estrelas, uma comunidade menor que a de apps de chat locais mais estabelecidos como Jan ou GPT4All. Segundo o README, o app está completo em funções, mas ainda faltam testes manuais de versão e instaladores assinados; consulte diretamente o [rastreador de issues do GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) para o que importar no seu caso antes de depender dele.',
       },
       features: {
         id: 'key-features',
@@ -1145,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modo portátil sem instalação** — baixe a versão portátil do GitHub, copie-a para um pendrive USB ou disco externo, e execute a partir dali: escolha um modelo diretamente no app, e o HilbertRaum baixa sozinho o mecanismo e os arquivos do modelo correspondentes após a confirmação. Também há um script de configuração de um único comando (`prepare-drive.ps1` no Windows, `prepare-drive.sh` no macOS/Linux) para preparar um pendrive com antecedência, com um espaço de trabalho criptografado e um modelo escolhido, mas esse script é um atalho opcional, não a forma normal de usar o HilbertRaum',
           '**Perguntas e respostas sobre documentos com citações** — importe PDFs, arquivos Word ou texto simples, e faça perguntas sobre eles; as respostas usam busca híbrida e um modelo de reranking (BGE v2 M3), e podem ser convertidas em registros revisáveis com trechos de origem congelados para verificação',
-          '**Sugestões de modelo por detecção de hardware** — o HilbertRaum avalia a RAM e a VRAM detectadas e recomenda um modelo de chat do tamanho certo, de cerca de 8 GB de RAM (um modelo Qwen pequeno) até 32 GB ou mais (um modelo quantizado maior), em vez de deixar o usuário adivinhar',
+          '**Sugestões de modelo conforme o hardware** — o HilbertRaum avalia a RAM e a VRAM detectadas e recomenda um modelo de chat adequado; segundo o README, um computador sem placa de vídeo utilizável recebe Qwen3 4B Instruct 2507 com 8–11 GB de RAM e Gemma 4 26B-A4B a partir de 24 GB, e uma placa de vídeo de 24 GB recebe Gemma 4 31B. O README as chama de recomendações de melhor ajuste, não mínimos rígidos',
           '**Wikipédia offline (Knowledge Packs)** — arquivos opcionais da Wikipédia em formato Kiwix (ZIM), em cerca de 100 idiomas segundo a documentação do projeto, consultáveis junto com seus próprios documentos sem conexão à internet',
           '**Suporte multimodal** — compreensão de imagens via um modelo de visão embutido, ditado (voz para texto via Whisper), e OCR para documentos escaneados',
           '**Tradução de documentos** — tradução integrada em 51 idiomas via um modelo de tradução opcional (TranslateGemma)',
@@ -1185,12 +1192,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'macOS (Apple Silicon)', 'Download': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip` (arm64)' },
           { 'Plataforma': 'Linux', 'Download': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: 'O build de macOS nos assets da versão atual é exclusivamente para Apple Silicon (arm64) — esta análise não encontrou nenhum build para Intel Mac (x86_64). Você também pode compilar o HilbertRaum a partir do código-fonte (`git clone`, depois `npm ci` e `npm run dev`, segundo o README; é necessário Node.js 22.12 ou superior para compilar, não para executar o app já pronto). Como em qualquer ferramenta de modelo local, a usabilidade real depende de qual modelo de chat você baixa depois — o HilbertRaum em si tem um piso de 8 GB de RAM, mas o requisito de memória de um modelo específico é uma restrição separada, própria daquele modelo.',
+        note: 'O build de macOS nos assets da versão atual é exclusivamente para Apple Silicon (arm64) — esta análise não encontrou nenhum build para Intel Mac (x86_64). Você também pode compilar o HilbertRaum a partir do código-fonte (`git clone`, depois `npm ci` e `npm run dev`, segundo o README; é necessário Node.js 22.12 ou superior para compilar, não para executar o app já pronto). Como em qualquer ferramenta de modelo local, a usabilidade real depende de qual modelo de chat você baixa depois — o HilbertRaum em si tem um piso de 8 GB de RAM, mas o requisito de memória de um modelo específico é uma restrição separada, própria daquele modelo. Segundo o README, as compilações prontas para Windows e macOS não são assinadas por enquanto: o Windows SmartScreen pode mostrar «O Windows protegeu seu PC» (Mais informações, depois Executar assim mesmo), e o macOS pode exigir «Abrir Mesmo Assim» em Privacidade e Segurança.',
       },
       pricing: {
         id: 'pricing-license',
         title: 'Preços e licença do HilbertRaum',
-        content: '**O HilbertRaum não tem nenhum nível pago.** O [hilbertraum.ai](https://hilbertraum.ai) não tem página de preços, e o [arquivo LICENSE no GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) do aplicativo é GPL-3.0-or-later, aplicando-se a todo o aplicativo, não a um subconjunto de recursos "gratuitos".',
+        content: '**O software HilbertRaum não tem plano pago.** O [arquivo LICENSE no GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) é GPL-3.0-or-later e se aplica a todo o aplicativo, não a um subconjunto de recursos «gratuitos». O [hilbertraum.ai](https://hilbertraum.ai) apresenta à parte o HilbertRaum AI Kit, um pendrive com o app e modelos essenciais; segundo a página, o preço de lançamento é mostrado primeiro aos membros da lista de espera.',
         items: [
           'Sem assinatura, sem nível pago, e sem limites de uso impostos pelo próprio HilbertRaum',
           'Não é preciso criar conta nem se cadastrar para usar o app',
@@ -1199,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os pesos dos modelos de chat são baixados separadamente e não são cobertos pela própria licença do HilbertRaum — o README indica que são majoritariamente licenciados sob Apache-2.0, mas verifique a licença do modelo específico antes de qualquer uso comercial',
           '"HilbertRaum" e seu logotipo são indicados como marcas registradas no README, com uma observação de que forks devem usar uma identidade visual separada',
         ],
-        note: 'Esta análise não encontrou evidências de nenhum nível pago, assinatura ou preços empresariais no hilbertraum.ai nem no repositório do GitHub até a data de verificação acima. Se isso mudar em uma versão futura, considere a página oficial de [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) e o [hilbertraum.ai](https://hilbertraum.ai) como a fonte oficial, não esta análise. O criador do HilbertRaum também está preparando um pendrive USB pronto para uso, vendido separadamente, com modelos verificados pré-instalados, para quem preferir não configurar nada por conta própria; ele roda o mesmo app gratuito e de código aberto, com preço independente do software. Há uma lista de espera aberta em [hilbertraum.ai](https://hilbertraum.ai), embora no momento desta análise ainda não esteja disponível para compra.',
+        note: 'Esta análise não encontrou no hilbertraum.ai nem no repositório do GitHub nenhum plano pago, assinatura ou preço corporativo para o software. O único produto com preço é o HilbertRaum AI Kit, à parte: segundo o README, uma unidade pré-configurada com hardware testado e modelos pré-instalados, que executa o mesmo app gratuito e de código aberto e ainda está em preparação, com lista de espera no [hilbertraum.ai](https://hilbertraum.ai). O aviso legal afirma que nada é vendido pelo site no momento e que qualquer preço exibido é um anúncio não vinculante. Se isso mudar, a página oficial de [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) e o [hilbertraum.ai](https://hilbertraum.ai) são a fonte de referência, não esta análise.',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -1230,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Espere, ou procure outra opção, se',
             list: [
-              'Você quer um cliente de chat com uma comunidade de usuários grande e estabelecida e um ecossistema de plugins — o repositório do HilbertRaum no GitHub mostra cerca de 80 estrelas até a data desta análise, uma fração de ferramentas mais estabelecidas como Jan ou GPT4All',
+              'Você quer um cliente de chat com uma comunidade de usuários grande e estabelecida e um ecossistema de plugins — o repositório do HilbertRaum no GitHub mostra ' + st.pt('hilbertraum') + ' estrelas até a data desta análise, uma fração de ferramentas mais estabelecidas como Jan ou GPT4All',
               'Você precisa de conexões integradas a modelos na nuvem (por exemplo, sua própria chave de API da OpenAI ou Anthropic) no mesmo app — esta análise não encontrou documentação desse recurso; o bloqueio offline do HilbertRaum foi projetado explicitamente para impedir o fallback para a nuvem',
               'Você precisa de um build para Intel Mac — a versão atual só traz um build de macOS para Apple Silicon (arm64)',
               'Você precisa de um app móvel dedicado — o HilbertRaum é um aplicativo de desktop exclusivamente para Windows, macOS e Linux',
@@ -1266,7 +1273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erro 3: esperar uma grande comunidade já existente ou um longo histórico',
-            content: 'O repositório do HilbertRaum no GitHub mostra cerca de 80 estrelas e 5 forks na data de publicação desta análise — um projeto jovem em comparação com ferramentas mais estabelecidas dessa categoria, como Jan ou GPT4All. Isso não significa que o software não funcione, mas significa menos documentação de terceiros, menos fóruns de suporte da comunidade, e um histórico mais curto para avaliar.',
+            content: 'O repositório do HilbertRaum no GitHub mostra ' + st.pt('hilbertraum') + ' estrelas e 14 forks na data desta análise — um projeto jovem em comparação com ferramentas mais estabelecidas dessa categoria, como Jan ou GPT4All. Isso não significa que o software não funcione, mas significa menos documentação de terceiros, menos fóruns de suporte da comunidade, e um histórico mais curto para avaliar.',
           },
           {
             title: 'Erro 4: supor que o HilbertRaum pode se conectar a modelos na nuvem como o Jan faz',
@@ -1278,17 +1285,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'O que é o HilbertRaum?', a: 'O HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), código-fonte em [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) é um app de desktop gratuito, de código aberto e portátil, que executa chat com IA e perguntas e respostas sobre documentos totalmente offline no seu computador.' },
-          { q: 'O HilbertRaum é gratuito?', a: 'Sim. O hilbertraum.ai não tem página de preços, e o [arquivo LICENSE no GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) se aplica a todo o aplicativo, sem nenhum nível pago encontrado por esta análise.' },
+          { q: 'O que é o HilbertRaum?', a: 'O HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai), código em [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) é um aplicativo de desktop gratuito, de código aberto e portátil que executa chat de IA e perguntas sobre documentos no seu próprio computador, offline depois de baixados o mecanismo e um modelo.' },
+          { q: 'O HilbertRaum é gratuito?', a: 'Sim. O [arquivo LICENSE no GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) se aplica a todo o aplicativo e esta análise não encontrou plano pago para o software; o HilbertRaum AI Kit, anunciado à parte, é o único produto com preço.' },
           { q: 'Qual licença o HilbertRaum usa?', a: 'GPL-3.0-or-later, segundo o [arquivo LICENSE oficial](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE). É uma licença copyleft, distinta de licenças permissivas como MIT ou Apache 2.0 — leia o texto completo se sua organização tiver requisitos específicos sobre redistribuir software licenciado sob GPL.' },
           { q: 'O HilbertRaum realmente roda de um pendrive USB sem instalação?', a: 'Sim, segundo o README oficial. Executar o script de configuração `prepare-drive` do projeto sobre um pendrive USB ou disco externo coloca ali o app, um modelo e um espaço de trabalho criptografado com AES-256-GCM, que depois pode ser movido entre máquinas compatíveis sem uma etapa de instalação separada em cada uma.' },
           { q: 'O HilbertRaum consegue responder perguntas sobre meus próprios documentos?', a: 'Sim. O HilbertRaum pode importar PDFs, arquivos Word e texto simples, e depois responder perguntas sobre eles usando busca híbrida e reranking, com citações aos trechos-fonte específicos.' },
           { q: 'O HilbertRaum precisa de GPU?', a: 'Não. Uma GPU é opcional. O README do HilbertRaum documenta a operação apenas com CPU como totalmente suportada, com um mínimo indicado de 8 GB de RAM; uma GPU acelera a inferência, mas não é necessária.' },
           { q: 'Quais plataformas o HilbertRaum suporta?', a: 'Windows, macOS (apenas Apple Silicon — nenhum build para Intel Mac foi encontrado nos assets da versão atual) e Linux, segundo a página oficial de [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases).' },
-          { q: 'O HilbertRaum envia algum dado para a nuvem?', a: 'Não, por design. O README do projeto descreve um bloqueio offline que impede o fallback para a nuvem, a integração de busca na web e a telemetria, e registra qualquer tentativa de conexão enquanto o aplicativo roda desconectado.' },
+          { q: 'O HilbertRaum envia algum dado para a nuvem?', a: 'Segundo o README do projeto, não: ele descreve uma trava offline que bloqueia o fallback para a nuvem, a integração de busca na web e a telemetria, e registra qualquer tentativa de conexão enquanto o aplicativo roda desconectado. O app baixa o mecanismo e os modelos, mas só depois que você confirma cada um.' },
           { q: 'O que é o recurso de Wikipédia offline (Knowledge Packs)?', a: 'O HilbertRaum pode carregar opcionalmente arquivos da Wikipédia em formato Kiwix (ZIM), disponíveis em cerca de 100 idiomas segundo a documentação do projeto, e consultá-los junto com seus próprios documentos sem conexão à internet.' },
-          { q: 'Qual é a versão atual do HilbertRaum?', a: 'Versão 0.1.61, segundo a [página oficial de GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases), verificada em 25/09/2026. Consulte essa página diretamente para qualquer novidade lançada após a data de publicação desta análise.' },
-          { q: 'Existe um pendrive HilbertRaum já pronto que eu possa simplesmente comprar?', a: 'Ainda não, até a data desta análise. O criador está preparando um pendrive pronto para uso, vendido separadamente, com modelos verificados pré-instalados, para quem preferir não configurar nada por conta própria — veja Preços e licença do HilbertRaum acima para o link da lista de espera. O download gratuito continua sendo o mesmo app de código aberto de qualquer forma.' },
+          { q: 'Qual é a versão atual do HilbertRaum?', a: 'Versão 0.1.66, lançada em 21 de novembro de 2026, segundo a [página oficial de GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases), verificada em 15 de dezembro de 2026; o repositório foi atualizado pela última vez em 14 de dezembro de 2026. Consulte essa página diretamente para o que foi lançado depois.' },
+          { q: 'Existe um pendrive HilbertRaum já pronto que eu possa simplesmente comprar?', a: 'Ainda não, na data desta análise. O fabricante anuncia o HilbertRaum AI Kit, um pendrive pré-configurado com hardware testado e modelos pré-instalados; há uma lista de espera aberta no [hilbertraum.ai](https://hilbertraum.ai) e o preço é mostrado aos inscritos no lançamento. O download gratuito continua sendo o mesmo app de código aberto nos dois casos.' },
         ],
       },
       sources: {
@@ -1318,16 +1325,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-ja.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'クラウドにデータを送らず、オフラインでチャットしたり自分の文書について質問したりできる、無料でインストール不要のデスクトップアプリを探している人',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaumレビュー:チャットと自分の文書のためのポータブルなオフラインAIワークスペース',
     seoTitle: 'HilbertRaumレビュー:オフラインAIワークスペース',
     intro: 'HilbertRaum([hilbertraum.ai](https://hilbertraum.ai)、ソースコードは[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))は、AIモデルとチャットしたり自分の文書について質問したりできる、無料でオープンソースのデスクトップアプリケーションです。完全に自分のコンピューター上で動作します。インストーラー不要でUSBドライブや外付けディスクから実行できるポータブルなパッケージとして配布され、別途バックエンドに依存するのではなく独自のローカル推論エンジン([llama.cpp](https://github.com/ggml-org/llama.cpp)と[whisper.cpp](https://github.com/ggml-org/whisper.cpp)をサイドカーとして)を内蔵し、実行しているマシンに適したモデルサイズを提案するハードウェア検出機能も備えています。このレビューでは、HilbertRaumが実際に何をするのか、ダウンロードと実行方法、価格とライセンス、他のローカルファーストなチャットアプリとの位置づけを取り上げます。',
-    metaDescription: 'HilbertRaumは、オフラインのチャットと文書に関する質問応答のための、無料・オープンソース・ポータブルなAIワークスペースです。インストール不要でUSBドライブから動作します。2026年版の検証済みバージョン、ライセンス、対応プラットフォームを掲載。',
+    metaDescription: 'HilbertRaumは、USBメモリから使える無料・オープンソースのポータブルAIワークスペースで、オフラインのチャットと文書Q&Aに対応。バージョン0.1.66、ライセンス、AI Kit。',
     readTime: '10分で読める',
     targetKeywords: [
       'HilbertRaum レビュー',
@@ -1336,20 +1343,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'オフライン 文書Q&Aアプリ',
       'USB ローカルAIワークスペース',
     ],
-    leadAnswerBlock: '**HilbertRaumは、AIチャットと文書の質問応答を完全に自分のコンピューター上で実行する、無料・オープンソースのデスクトップアプリケーション(hilbertraum.ai、ソースコードは[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))です。インストーラーは不要で、クラウドへのデータ送信もありません。**[GitHubのLICENSEファイル](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)はGPL-3.0-or-laterで、hilbertraum.aiに料金ページはありません。HilbertRaumはWindows、macOS(Apple Silicon)、Linuxで動作し、USBドライブや外付けディスクに暗号化されたポータブルなワークスペースとしてインストールでき、検出したRAMとVRAMに基づいて適したモデルサイズを推奨するハードウェア検出機能を備えています。',
+    leadAnswerBlock: '**HilbertRaumは無料・オープンソースのデスクトップアプリ（hilbertraum.ai、ソースコードは[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)）で、AIチャットと文書への質問応答を、エンジンとモデルをダウンロードした後はオフラインで、お使いのコンピューター上で実行します。インストーラーは不要です。** [GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)はGPL-3.0-or-laterで、ソフトウェアに有料プランはありません。開発元は別途、有料のハードウェア製品「HilbertRaum AI Kit」を告知しており、ウェイトリストはありますが価格は公表されていません。HilbertRaumはWindows、macOS（Appleシリコン）、Linuxで動作し、暗号化されたポータブルなワークスペースとしてUSBメモリや外付けドライブに置けます。検出したRAMとVRAMに基づいて適切なモデルサイズを提案します。このレビューはバージョン0.1.66が対象です。',
     quickAnswerTop: {
       ja: {
         question: 'HilbertRaumとは何ですか、費用はいくらですか?',
-        answer: 'HilbertRaumは、クラウド依存もインストーラーも不要で、自分のコンピューター上でオフラインにAIチャットと文書Q&Aを実行できる、無料・オープンソースのデスクトップアプリです。有料プランはありません——hilbertraum.aiに料金ページはなく、GitHubのライセンス(GPL-3.0-or-later)がアプリケーション全体に適用されます。',
+        answer: 'HilbertRaumは無料・オープンソースのデスクトップアプリで、AIチャットと文書Q&Aを、エンジンとモデルをダウンロードした後はオフラインで、お使いのコンピューター上で実行します。インストーラーは不要です。ソフトウェアに有料プランはなく、GitHubのライセンス（GPL-3.0-or-later）がアプリ全体に適用されます。価格が付く予定なのは、別途告知されたハードウェア「HilbertRaum AI Kit」のみで、価格は未公表です。',
         bullets: [
           'GPL-3.0-or-laterのもとで無料・オープンソース、アカウント不要',
           'Windows、macOS(Apple Silicon)、Linuxで動作',
           'ポータブル:アプリ、モデル、暗号化されたワークスペースをすべてUSBドライブや外付けディスクに置け、従来型のインストールは不要',
           '自分のPDF、Wordファイル、テキスト文書について、ローカルモデルとチャットしながら出典付きで質問に回答',
           'ハードウェア(RAM/VRAM)を検出し、適したモデルサイズを推奨',
-          'GitHubリポジトリ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))は2026年9月時点で約80スターを表示',
+          'GitHubリポジトリ（[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)）は' + st.ja('hilbertraum') + 'スターを表示。最新リリースはv0.1.66（2026年11月21日）、リポジトリの最終更新は2026年12月14日',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1371,8 +1378,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '重要ポイント — 2026年のHilbertRaum',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaumは、インストーラー不要・クラウド依存なしで、AIチャットと文書Q&Aを完全にオフラインで実行できる、無料・オープンソース・ポータブルなデスクトップアプリです。' },
-          { type: 'plain-terms', text: 'ソフトウェアをインストールして質問を企業のサーバーに送る代わりに、HilbertRaumではアプリをUSBドライブにコピーし、コンピューターに差し込むだけで、すぐにチャットしたり自分のPDFについて質問したりできます——何もマシンの外に出ず、通常の意味での「インストール」も必要ありません。' },
+          { type: 'one-sentence', text: 'HilbertRaumは無料・オープンソースのポータブルなデスクトップアプリで、AIチャットと文書Q&Aを、エンジンとモデルをダウンロードした後はオフラインで、お使いのコンピューター上で実行します。インストーラーは不要です。' },
+          { type: 'plain-terms', text: 'ソフトをインストールして質問を企業のサーバーに送る代わりに、HilbertRaumではアプリを1つUSBメモリにコピーしてコンピューターに挿し、チャットや自分のPDFへの質問をすぐ始められます。READMEによれば、アプリにはクラウドへのフォールバックもテレメトリもなく、通常の意味での「インストール」も不要です。' },
         ],
         items: [
           'HilbertRaumは無料・オープンソースです。[公式GitHubのLICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)はGPL-3.0-or-laterで、hilbertraum.aiに料金ページはありません',
@@ -1382,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'マシンで検出したRAMとVRAMに応じて、約8GB RAM以上から適したモデルサイズを推奨',
           'オフラインWikipediaアーカイブ(Kiwix/ZIM形式)、画像理解、口述筆記(Whisperによる音声認識)、スキャン文書向けOCR、51言語対応の文書翻訳もオプションで利用可能',
           'Windows、macOS(Apple Silicon)、Linuxで利用可能',
-          'HilbertraumAIが開発。コードをホストするGitHub組織による情報に基づく',
+          'GitHub上でHilbertraumAIが開発。ウェブサイトの[特定商取引・運営者情報（Imprint）](https://hilbertraum.ai/legal/imprint/)は、サービス提供者としてオーストリア・グラーツのHilbertRaum GmbHを挙げています',
         ],
       },
       overview: {
@@ -1396,7 +1403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'サポートするチャットモデル:Qwen、Gemma、Ministral、Granite各ファミリーから厳選されたオープンウェイトモデルを、アプリとは別にダウンロード(モデル重みはソフトウェアに同梱されません)',
           '開発元:HilbertraumAI。プロジェクトのソースコード、リリース、Issue管理を[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)でホストするGitHub組織です',
         ],
-        note: 'HilbertRaumは若いプロジェクトです——GitHubリポジトリは、このレビューの公開日時点で約80スター、5フォークを示しています。JanやGPT4Allのようなより確立されたローカルチャットアプリと比べるとコミュニティは小さく、自分のユースケースに関わる事項は[GitHubのIssueトラッカー](https://github.com/HilbertraumAI/HilbertRaum/issues)で直接確認してから利用することをおすすめします。',
+        note: 'HilbertRaumは若いプロジェクトです——GitHubリポジトリは' + st.ja('hilbertraum') + 'スターを表示しており、JanやGPT4Allのようなより確立されたローカルチャットアプリより小さなコミュニティです。READMEによればアプリは機能面では完成しており、手動のリリーステストと署名付きインストーラーが残っています。頼る前に、ご自身の用途に関わる点は[GitHubのIssueトラッカー](https://github.com/HilbertraumAI/HilbertRaum/issues)で直接確認してください。',
       },
       features: {
         id: 'key-features',
@@ -1405,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ポータブル・インストール不要モード** — GitHubからポータブル版をダウンロードし、USBドライブや外付けディスクにコピーして、そこから起動します。アプリ内で直接モデルを選択すると、確認後にHilbertRaumが対応するエンジンとモデルファイルを自動でダウンロードします。ドライブを事前に暗号化されたワークスペースと選択したモデルであらかじめ準備しておくための、1コマンドのセットアップスクリプト(Windowsでは`prepare-drive.ps1`、macOS/Linuxでは`prepare-drive.sh`)も別途用意されていますが、これはあくまで事前準備用のオプションのショートカットであり、通常の使い方ではありません',
           '**出典付き文書Q&A** — PDF、Wordファイル、プレーンテキストをインポートして質問できます。回答にはハイブリッド検索とリランキングモデル(BGE v2 M3)が使われ、検証用に凍結された出典抜粋付きのレビュー可能な記録に変換することもできます',
-          '**ハードウェア検出によるモデル提案** — HilbertRaumは検出したRAMとVRAMをベンチマークし、約8GB RAM(小型のQwenモデル)から32GB以上(より大きな量子化モデル)まで、そのマシンに合ったチャットモデルを推奨します。ユーザーに推測させることはありません',
+          '**ハードウェア検出によるモデル提案** — HilbertRaumは検出したRAMとVRAMをベンチマークし、そのマシンに合ったチャットモデルを提案します。READMEによれば、使えるグラフィックスカードのないPCでは、RAM 8〜11GBでQwen3 4B Instruct 2507、24GB以上でGemma 4 26B-A4B、24GBのグラフィックスカードならGemma 4 31Bが提案されます。READMEはこれを最適な目安であり、厳密な最小要件ではないとしています',
           '**オフラインWikipedia(Knowledge Packs)** — プロジェクトのドキュメントによれば約100言語対応のKiwix形式(ZIM)のWikipediaアーカイブをオプションで読み込み、インターネット接続なしで自分の文書と並べて検索できます',
           '**マルチモーダル対応** — 内蔵のビジョンモデルによる画像理解、Whisperによる口述筆記(音声認識)、スキャン文書向けOCR',
           '**文書翻訳** — オプションの翻訳モデル(TranslateGemma)による、51言語対応の統合翻訳機能',
@@ -1445,12 +1452,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': 'macOS(Apple Silicon)', 'ダウンロード': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip`(arm64)' },
           { 'プラットフォーム': 'Linux', 'ダウンロード': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: '現在のリリース資産にあるmacOSビルドはApple Silicon(arm64)専用です——このレビューではIntel Mac(x86_64)向けビルドは見つかりませんでした。ソースコードからHilbertRaumをビルドすることもできます(READMEによれば`git clone`の後に`npm ci`と`npm run dev`。ビルドにはNode.js 22.12以上が必要で、完成済みアプリの実行には不要です)。他のローカルモデルツールと同様、実際の使い勝手はその後ダウンロードするチャットモデルに左右されます——HilbertRaum自体は8GB RAMが下限ですが、個々のモデルのメモリ要件はそのモデル固有の別の制約です。',
+        note: '現在のリリース資産にあるmacOSビルドはApple Silicon(arm64)専用です——このレビューではIntel Mac(x86_64)向けビルドは見つかりませんでした。ソースコードからHilbertRaumをビルドすることもできます(READMEによれば`git clone`の後に`npm ci`と`npm run dev`。ビルドにはNode.js 22.12以上が必要で、完成済みアプリの実行には不要です)。他のローカルモデルツールと同様、実際の使い勝手はその後ダウンロードするチャットモデルに左右されます——HilbertRaum自体は8GB RAMが下限ですが、個々のモデルのメモリ要件はそのモデル固有の別の制約です。 READMEによれば、ビルド済みのWindows版とmacOS版は現時点で署名されていません。Windows SmartScreenに「Windowsによって保護されました」と表示されることがあり（詳細情報、実行の順）、macOSでは「プライバシーとセキュリティ」で「このまま開く」が必要になることがあります。',
       },
       pricing: {
         id: 'pricing-license',
         title: 'HilbertRaumの料金とライセンス',
-        content: '**HilbertRaumに有料プランはありません。**[hilbertraum.ai](https://hilbertraum.ai)に料金ページはなく、アプリケーションの[GitHubのLICENSEファイル](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)はGPL-3.0-or-laterで、一部の「無料」機能ではなくアプリケーション全体に適用されます。',
+        content: '**HilbertRaumのソフトウェアに有料プランはありません。** アプリの[GitHubのLICENSEファイル](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)はGPL-3.0-or-laterで、「無料」機能の一部ではなくアプリ全体に適用されます。[hilbertraum.ai](https://hilbertraum.ai)は別途、アプリと主要モデルを収めたUSBメモリ「HilbertRaum AI Kit」を紹介しており、同ページによれば発売時の価格はウェイトリストの登録者に先に案内されます。',
         items: [
           'サブスクリプションなし、有料プランなし、HilbertRaum自体が課す利用制限もなし',
           'アプリの利用にアカウントや登録は不要',
@@ -1459,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'チャットモデルの重みは別途ダウンロードされ、HilbertRaum自体のライセンスの対象外です——READMEでは主にApache-2.0ライセンスとされていますが、商用利用前には個々のモデルのライセンスを必ず確認してください',
           'READMEには「HilbertRaum」とそのロゴが商標である旨が記載されており、フォークは別のブランディングを使用する必要があるとの注記があります',
         ],
-        note: 'このレビューでは、上記の検証日時点でhilbertraum.aiまたはGitHubリポジトリのいずれにも、有料プラン、サブスクリプション、エンタープライズ料金の証拠は見つかりませんでした。今後のリリースでこれが変わる場合は、このレビューではなく、公式の[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases)ページと[hilbertraum.ai](https://hilbertraum.ai)を正式な情報源として参照してください。HilbertRaumの開発者は、自分で設定したくない人向けに、検証済みモデルがあらかじめインストールされた、そのまま使えるUSBスティックも別売りで準備しています。使用するアプリ自体は同じ無料・オープンソース版で、価格はソフトウェアとは別に設定されます。ウェイトリストは[hilbertraum.ai](https://hilbertraum.ai)で受け付けていますが、このレビューの時点ではまだ購入できません。',
+        note: 'このレビューでは、hilbertraum.aiにもGitHubリポジトリにも、ソフトウェアの有料プラン、サブスクリプション、法人向け価格は見つかりませんでした。価格が付く唯一の製品は別売の「HilbertRaum AI Kit」で、READMEによれば、テスト済みハードウェアとプリロード済みモデルを備えた設定済みドライブです。同じ無料のオープンソースアプリが動き、現在準備中で、ウェイトリストが[hilbertraum.ai](https://hilbertraum.ai)にあります。Imprintには、現時点でウェブサイトでは何も販売しておらず、表示される価格は拘束力のない告知だと記載されています。変更があった場合は、公式の[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases)ページと[hilbertraum.ai](https://hilbertraum.ai)を正とし、このレビューは参照しないでください。',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -1490,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'こんな場合は様子見か、他を検討しましょう',
             list: [
-              '大規模で確立されたユーザーコミュニティとプラグインエコシステムを持つチャットクライアントが欲しい——HilbertRaumのGitHubリポジトリは、このレビュー時点で約80スターと、JanやGPT4Allのようなより確立されたツールのごく一部にとどまります',
+              '大規模で確立されたユーザーコミュニティとプラグインエコシステムを持つチャットクライアントが欲しい——HilbertRaumのGitHubリポジトリは、このレビュー時点で' + st.ja('hilbertraum') + 'スターと、JanやGPT4Allのようなより確立されたツールのごく一部にとどまります',
               '同じアプリ内での(自分のOpenAIやAnthropicのAPIキーなど)クラウドモデルへの組み込み接続が必要——このレビューではその機能の記載を確認できませんでした。HilbertRaumのオフライン保護は、クラウドフォールバックを明示的にブロックするよう設計されています',
               'Intel Mac向けビルドが必要——現在のリリースはApple Silicon(arm64)向けのmacOSビルドのみです',
               '専用のモバイルアプリが必要——HilbertRaumはWindows、macOS、Linux向けのデスクトップアプリケーションのみです',
@@ -1526,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '間違い3:大規模な既存コミュニティや長い実績を期待する',
-            content: 'HilbertRaumのGitHubリポジトリは、このレビューの公開日時点で約80スター、5フォークを示しています。JanやGPT4Allのようなこのカテゴリーのより確立されたツールと比べると若いプロジェクトです。これはソフトウェアが機能しないという意味ではありませんが、サードパーティのドキュメントが少なく、コミュニティのトラブルシューティングスレッドも少なく、評価できる実績期間も短いことを意味します。',
+            content: 'HilbertRaumのGitHubリポジトリは、このレビュー時点で' + st.ja('hilbertraum') + 'スター、14フォークを示しています。JanやGPT4Allのようなこのカテゴリーのより確立されたツールと比べると若いプロジェクトです。これはソフトウェアが機能しないという意味ではありませんが、サードパーティのドキュメントが少なく、コミュニティのトラブルシューティングスレッドも少なく、評価できる実績期間も短いことを意味します。',
           },
           {
             title: '間違い4:HilbertRaumもJanのようにクラウドモデルに接続できると思い込む',
@@ -1538,17 +1545,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'HilbertRaumとは何ですか?', a: 'HilbertRaum([hilbertraum.ai](https://hilbertraum.ai)、ソースコードは[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))は、自分のコンピューター上でAIチャットと文書の質問応答を完全にオフラインで実行する、無料・オープンソース・ポータブルなデスクトップアプリです。' },
-          { q: 'HilbertRaumは無料ですか?', a: 'はい。hilbertraum.aiに料金ページはなく、[GitHubのLICENSEファイル](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)(GPL-3.0-or-later)がアプリケーション全体に適用され、このレビューでは有料プランは確認できませんでした。' },
+          { q: 'HilbertRaumとは何ですか?', a: 'HilbertRaum（[hilbertraum.ai](https://hilbertraum.ai)、ソースコードは[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)）は無料・オープンソースのポータブルなデスクトップアプリで、AIチャットと文書への質問応答を、エンジンとモデルをダウンロードした後はオフラインで、お使いのコンピューター上で実行します。' },
+          { q: 'HilbertRaumは無料ですか?', a: 'はい。[GitHubのLICENSEファイル](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)（GPL-3.0-or-later）がアプリ全体に適用され、このレビューではソフトウェアの有料プランは見つかりませんでした。価格が付くのは、別途告知されたハードウェア「HilbertRaum AI Kit」のみです。' },
           { q: 'HilbertRaumはどのライセンスを使っていますか?', a: '[公式のLICENSEファイル](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)によればGPL-3.0-or-laterです。これはコピーレフトライセンスで、MITやApache 2.0のような許諾型ライセンスとは異なります。GPLライセンスソフトウェアの再配布に関して組織固有の要件がある場合は、全文を確認してください。' },
           { q: 'HilbertRaumは本当にインストール不要でUSBドライブから動作しますか?', a: 'はい、公式READMEによればその通りです。プロジェクト独自の`prepare-drive`セットアップスクリプトをUSBドライブや外付けディスクに対して実行すると、そのドライブにアプリ、モデル、AES-256-GCMで暗号化されたワークスペースが配置され、その後は各マシンで別途インストール手順を踏むことなく、対応マシン間で持ち運べます。' },
           { q: 'HilbertRaumは自分の文書について質問に答えられますか?', a: 'はい。HilbertRaumはPDF、Wordファイル、プレーンテキストをインポートし、ハイブリッド検索とリランキングを使ってそれらについての質問に回答でき、具体的な出典箇所への引用も付きます。' },
           { q: 'HilbertRaumにGPUは必要ですか?', a: 'いいえ。GPUはオプションです。HilbertRaumのREADMEは、CPUのみでの動作が完全にサポートされていると明記しており、必要最低限として8GB RAMを挙げています。GPUは推論を高速化しますが必須ではありません。' },
           { q: 'HilbertRaumはどのプラットフォームに対応していますか?', a: '公式の[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases)ページによれば、Windows、macOS(Apple Silicon専用——現在のリリース資産にIntel Mac向けビルドは見つかりませんでした)、Linuxです。' },
-          { q: 'HilbertRaumはクラウドに何らかのデータを送信しますか?', a: 'いいえ、設計上送信しません。プロジェクトのREADMEでは、クラウドフォールバック、Web検索統合、テレメトリーをブロックし、アプリケーションが切断状態で動作している間の接続試行をログに記録するオフライン保護機能が説明されています。' },
+          { q: 'HilbertRaumはクラウドに何らかのデータを送信しますか?', a: 'プロジェクトのREADMEによれば、いいえ。クラウドへのフォールバック、Web検索連携、テレメトリをブロックするオフラインガードがあり、切断状態で動作中の接続試行はすべて記録されると説明されています。ただし、アプリはエンジンとモデルをダウンロードしますが、それぞれ確認した後にのみ行います。' },
           { q: 'オフラインWikipedia機能(Knowledge Packs)とは何ですか?', a: 'HilbertRaumは、プロジェクトのドキュメントによれば約100言語で利用可能なKiwix形式(ZIM)のWikipediaアーカイブをオプションで読み込み、インターネット接続なしで自分の文書と並べて検索できます。' },
-          { q: 'HilbertRaumの現在のバージョンは何ですか?', a: '[公式GitHub Releasesページ](https://github.com/HilbertraumAI/HilbertRaum/releases)によれば、バージョン0.1.61(2026年9月25日確認)です。このレビューの公開日以降にリリースされた内容については、そのページを直接確認してください。' },
-          { q: 'そのまま使える完成済みのHilbertRaum USBスティックを購入できますか?', a: 'このレビューの時点では、まだ購入できません。開発者は、自分で設定したくない人向けに、検証済みモデルがあらかじめインストールされた、そのまま使えるスティックを別売りで準備しています——ウェイトリストのリンクは上記のHilbertRaumの料金とライセンスを参照してください。無料ダウンロード版はいずれの場合も同じオープンソースアプリです。' },
+          { q: 'HilbertRaumの現在のバージョンは何ですか?', a: 'バージョン0.1.66（2026年11月21日リリース）です。[公式GitHub Releasesページ](https://github.com/HilbertraumAI/HilbertRaum/releases)に基づき、2026年12月15日に確認しました。リポジトリの最終更新は2026年12月14日です。それ以降の更新はこのページで直接ご確認ください。' },
+          { q: 'そのまま使える完成済みのHilbertRaum USBスティックを購入できますか?', a: 'このレビュー時点ではまだありません。開発元は、テスト済みハードウェアとプリロード済みモデルを備えた設定済みUSBドライブ「HilbertRaum AI Kit」を告知しており、[hilbertraum.ai](https://hilbertraum.ai)でウェイトリストを受け付けています。価格は発売時に登録者へ案内されます。無料ダウンロードは、どちらの場合も同じオープンソースアプリです。' },
         ],
       },
       sources: {
@@ -1578,16 +1585,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-zh.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: '希望有一款免费、无需安装的桌面应用,可以离线聊天并对自己的文档提问,且不把数据发送到云端的用户',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaum评测:面向聊天与文档问答的可移动离线AI工作空间',
-    seoTitle: 'HilbertRaum评测:离线AI工作空间',
+    seoTitle: 'HilbertRaum评测:便携离线AI工作空间与文档问答',
     intro: 'HilbertRaum([hilbertraum.ai](https://hilbertraum.ai),源代码见[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))是一款免费、开源的桌面应用,用于与AI模型聊天并对自己的文档提问,完全在你自己的电脑上运行。它以可移动包的形式发布,无需安装程序即可从U盘或外接硬盘运行,内置自己的本地推理引擎([llama.cpp](https://github.com/ggml-org/llama.cpp)和[whisper.cpp](https://github.com/ggml-org/whisper.cpp)作为sidecar进程),而不依赖单独的后端,并包含硬件检测功能,可为运行所在的机器推荐合适的模型大小。本评测介绍HilbertRaum实际能做什么、如何下载和运行、其定价与许可证,以及它与其他本地优先聊天应用相比处于什么位置。',
-    metaDescription: 'HilbertRaum是一款免费、开源、可移动的AI工作空间,用于离线聊天和文档问答,无需安装即可从U盘运行。本文提供2026年验证过的版本、许可证和平台信息。',
+    metaDescription: 'HilbertRaum是免费、开源、可便携的AI工作空间，支持离线聊天和带引用的文档问答，可直接从U盘运行，无需安装程序。已核实版本0.1.66、许可证与支持平台。',
     readTime: '阅读约10分钟',
     targetKeywords: [
       'HilbertRaum评测',
@@ -1596,20 +1603,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '离线文档问答应用',
       'USB本地AI工作空间',
     ],
-    leadAnswerBlock: '**HilbertRaum是一款免费、开源的桌面应用(hilbertraum.ai,源代码见[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)),完全在你自己的电脑上运行AI聊天和文档问答,无需安装程序,也不会把数据发送到云端。**其[GitHub LICENSE文件](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)为GPL-3.0-or-later,hilbertraum.ai没有定价页面。HilbertRaum可在Windows、macOS(Apple Silicon)和Linux上运行,可作为加密的可移动工作空间安装到U盘或外接硬盘,并包含硬件检测功能,根据检测到的RAM和VRAM推荐合适的模型大小。',
+    leadAnswerBlock: '**HilbertRaum是一款免费、开源的桌面应用（hilbertraum.ai，源代码见[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)），在你自己的电脑上运行AI聊天和文档问答，下载引擎和模型后即可离线使用，无需安装程序。** 其[GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)为GPL-3.0-or-later，软件没有付费版；开发方另行宣布了一款付费硬件产品HilbertRaum AI Kit，设有候补名单，尚未公布价格。HilbertRaum可在Windows、macOS（Apple芯片）和Linux上运行，可作为加密的便携工作空间安装到U盘或外置硬盘，并根据检测到的内存和显存推荐合适的模型规模。本评测针对版本0.1.66。',
     quickAnswerTop: {
       zh: {
         question: 'HilbertRaum是什么,多少钱?',
-        answer: 'HilbertRaum是一款免费、开源的桌面应用,可在你自己的电脑上离线运行AI聊天和文档问答,不依赖云端,也无需安装程序。它没有任何付费层级——hilbertraum.ai没有定价页面,其GitHub许可证(GPL-3.0-or-later)适用于整个应用程序。',
+        answer: 'HilbertRaum是一款免费、开源的桌面应用，在你自己的电脑上运行AI聊天和文档问答，下载引擎和模型后即可离线使用，无需安装程序。软件没有付费版：其GitHub许可证（GPL-3.0-or-later）适用于整个应用，只有另行宣布的HilbertRaum AI Kit硬件预计会定价，价格尚未公布。',
         bullets: [
           '基于GPL-3.0-or-later免费开源,无需账号',
           '可在Windows、macOS(Apple Silicon)和Linux上运行',
           '可移动:应用、模型和加密工作空间可以完全放在U盘或外接硬盘上,无需传统安装',
           '与本地模型聊天,并对自己的PDF、Word文件和文本文档提问,答案附带引用来源',
           '检测你的硬件(RAM/VRAM),推荐合适的模型大小',
-          'GitHub仓库([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))截至2026年9月显示约80颗星',
+          'GitHub仓库（[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)）显示' + st.zh('hilbertraum') + '颗星；最新版本v0.1.66（2026年11月21日），仓库最近更新于2026年12月14日',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1631,8 +1638,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点 — 2026年的HilbertRaum',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaum是一款免费、开源、可移动的桌面应用,可完全离线运行AI聊天和文档问答,无需安装程序,也不依赖云端。' },
-          { type: 'plain-terms', text: '你无需安装软件并把问题发送到某家公司的服务器,只需把HilbertRaum应用复制到U盘,插入任意电脑,即可立即开始聊天或询问自己的PDF——没有任何内容离开这台机器,也无需通常意义上的“安装”。' },
+          { type: 'one-sentence', text: 'HilbertRaum是一款免费、开源、可便携的桌面应用，在你自己的电脑上运行AI聊天和文档问答，下载引擎和模型后即可离线使用，无需安装程序。' },
+          { type: 'plain-terms', text: '无需安装软件并把问题发送到某家公司的服务器：用HilbertRaum，你可以把一个应用复制到U盘，插入电脑，直接开始聊天或就自己的PDF提问；据其README，应用没有云端回退，也没有遥测，且无需通常意义上的“安装”。' },
         ],
         items: [
           'HilbertRaum免费且开源;[官方GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)为GPL-3.0-or-later,hilbertraum.ai没有定价页面',
@@ -1642,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '检测机器上可用的RAM和VRAM,推荐合适的模型大小,大致从8GB RAM起步',
           '还提供可选的离线维基百科档案(Kiwix/ZIM格式)、图像理解、听写(通过Whisper实现语音转文字)、扫描文档OCR,以及支持51种语言的文档翻译',
           '适用于Windows、macOS(Apple Silicon)和Linux',
-          '由HilbertraumAI开发,依据托管代码的GitHub组织信息',
+          '由HilbertraumAI在GitHub上开发；网站的[版权声明（Imprint）](https://hilbertraum.ai/legal/imprint/)将奥地利格拉茨的HilbertRaum GmbH列为服务提供方',
         ],
       },
       overview: {
@@ -1656,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '支持的聊天模型:来自Qwen、Gemma、Ministral和Granite系列的精选开放权重模型,由应用单独下载(模型权重不随软件一起提供)',
           '开发者:HilbertraumAI,即在[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)托管该项目源代码、发布版本和issue追踪的GitHub组织',
         ],
-        note: 'HilbertRaum是一个年轻的项目——截至本评测发布之日,其GitHub仓库显示约80颗星、5个fork。相比Jan或GPT4All等更成熟的本地聊天应用,其社区规模更小——在依赖它之前,建议直接查看[GitHub issue追踪器](https://github.com/HilbertraumAI/HilbertRaum/issues),确认与你使用场景相关的任何事项。',
+        note: 'HilbertRaum是一个年轻的项目——其GitHub仓库显示' + st.zh('hilbertraum') + '颗星，社区规模小于Jan或GPT4All等更成熟的本地聊天应用。据README，应用功能已完整，但人工发布测试和签名安装程序仍待完成；在依赖它之前，请直接查看[GitHub问题跟踪器](https://github.com/HilbertraumAI/HilbertRaum/issues)中与你的用例相关的内容。',
       },
       features: {
         id: 'key-features',
@@ -1665,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**可移动、无需安装模式** — 从GitHub下载便携版,复制到U盘或外接硬盘,然后从那里启动:直接在应用内选择一个模型,确认后HilbertRaum会自行下载对应的引擎和模型文件。另外还提供一条命令的安装脚本(Windows上为`prepare-drive.ps1`,macOS/Linux上为`prepare-drive.sh`),可提前用加密工作空间和所选模型预装U盘,但该脚本只是提前准备U盘的可选捷径,并非使用HilbertRaum的常规方式',
           '**带引用来源的文档问答** — 导入PDF、Word文件或纯文本并对其提问;答案使用混合检索和重排序模型(BGE v2 M3),并可转换为带有冻结原文片段的可核查记录,便于验证',
-          '**基于硬件检测的模型建议** — HilbertRaum会对检测到的RAM和VRAM进行基准测试,推荐适合该机器的聊天模型,从约8GB RAM(小型Qwen模型)到32GB以上(更大的量化模型),而不是让用户自己猜测',
+          '**根据硬件推荐模型** — HilbertRaum会对检测到的内存和显存进行基准测试，并推荐适合该机器的聊天模型；据README，没有可用显卡的电脑在8–11 GB内存时得到Qwen3 4B Instruct 2507，24 GB起得到Gemma 4 26B-A4B，而24 GB显卡得到Gemma 4 31B。README称这些是最佳匹配建议，而非硬性最低要求',
           '**离线维基百科(Knowledge Packs)** — 可选加载Kiwix格式(ZIM)的维基百科档案,据项目文档介绍覆盖约100种语言,可在无网络连接的情况下与你自己的文档一起检索',
           '**多模态支持** — 通过内置视觉模型实现图像理解、通过Whisper实现听写(语音转文字),以及针对扫描文档的OCR',
           '**文档翻译** — 通过可选的翻译模型(TranslateGemma)实现的内置翻译功能,支持51种语言',
@@ -1705,12 +1712,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': 'macOS(Apple Silicon)', '下载': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip`(arm64)' },
           { '平台': 'Linux', '下载': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: '当前版本资产中的macOS构建仅支持Apple Silicon(arm64)——本评测未发现Intel Mac(x86_64)构建。你也可以从源代码构建HilbertRaum(据README介绍,先`git clone`,然后执行`npm ci`和`npm run dev`;构建需要Node.js 22.12或更高版本,运行已构建好的应用则不需要)。与任何本地模型工具一样,实际可用性取决于你之后下载的聊天模型——HilbertRaum本身的最低要求是8GB RAM,但具体某个模型的内存需求是与该模型相关的独立约束。',
+        note: '当前版本资产中的macOS构建仅支持Apple Silicon(arm64)——本评测未发现Intel Mac(x86_64)构建。你也可以从源代码构建HilbertRaum(据README介绍,先`git clone`,然后执行`npm ci`和`npm run dev`;构建需要Node.js 22.12或更高版本,运行已构建好的应用则不需要)。与任何本地模型工具一样,实际可用性取决于你之后下载的聊天模型——HilbertRaum本身的最低要求是8GB RAM,但具体某个模型的内存需求是与该模型相关的独立约束。 据README，预构建的Windows和macOS版本目前未签名：Windows SmartScreen可能显示“Windows已保护你的电脑”（更多信息，然后仍要运行），macOS可能需要在“隐私与安全性”中选择“仍要打开”。',
       },
       pricing: {
         id: 'pricing-license',
         title: 'HilbertRaum的定价与许可证',
-        content: '**HilbertRaum没有任何付费层级。**[hilbertraum.ai](https://hilbertraum.ai)没有定价页面,应用的[GitHub LICENSE文件](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)为GPL-3.0-or-later,适用于整个应用程序,而非仅适用于部分“免费”功能。',
+        content: '**HilbertRaum软件没有付费版。** 应用的[GitHub LICENSE文件](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)为GPL-3.0-or-later，适用于整个应用，而非仅限“免费”功能的一部分。[hilbertraum.ai](https://hilbertraum.ai)另行介绍了HilbertRaum AI Kit，这是一个装有应用和核心模型的U盘；据该页面，发售价格会先告知候补名单成员。',
         items: [
           '没有订阅、没有付费层级,也没有HilbertRaum自身施加的使用限制',
           '使用该应用无需账号或注册',
@@ -1719,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '聊天模型的权重单独下载,不受HilbertRaum自身许可证约束——README表示这些权重主要采用Apache-2.0许可证,但在任何商业使用前,请核实具体模型的许可证',
           'README中说明“HilbertRaum”及其徽标为商标,并注明分支项目(fork)必须使用独立的品牌标识',
         ],
-        note: '截至上述核实日期,本评测在hilbertraum.ai或GitHub仓库中均未发现任何付费层级、订阅或企业定价的证据。如果未来版本有所变化,请以官方[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases)页面和[hilbertraum.ai](https://hilbertraum.ai)为准,而非本评测。HilbertRaum的开发者还在准备一款单独销售的即插即用USB闪存盘,预装了经过验证的模型,面向不想自行设置的用户;它运行的是同一款免费开源应用,价格与软件本身分开计算。可在[hilbertraum.ai](https://hilbertraum.ai)加入等候名单,不过截至本评测发布,该产品尚未开售。',
+        note: '本评测在hilbertraum.ai和GitHub仓库中均未发现该软件的付费版、订阅或企业定价。唯一有价格的产品是另行销售的HilbertRaum AI Kit：据README，它是预先配置、带有经过测试的硬件和预装模型的驱动器，运行同一款免费开源应用，目前仍在筹备中，候补名单在[hilbertraum.ai](https://hilbertraum.ai)。版权声明（Imprint）称网站目前不销售任何商品，所示价格仅为不具约束力的预告。如有变化，请以官方[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases)页面和[hilbertraum.ai](https://hilbertraum.ai)为准，而非本评测。',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -1750,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '在以下情况下应再观望,或考虑其他选择',
             list: [
-              '你想要拥有庞大、成熟用户社区和插件生态系统的聊天客户端——截至本评测发布时,HilbertRaum的GitHub仓库约有80颗星,仅是Jan或GPT4All等更成熟工具的一小部分',
+              '你想要拥有庞大、成熟用户社区和插件生态系统的聊天客户端——截至本评测发布时,HilbertRaum的GitHub仓库' + st.zh('hilbertraum') + '颗星,仅是Jan或GPT4All等更成熟工具的一小部分',
               '你需要在同一应用中内置云端模型连接(例如自己的OpenAI或Anthropic API密钥)——本评测未发现相关功能的文档;HilbertRaum的离线保护机制正是专为阻止云端回退而设计',
               '你需要Intel Mac构建版本——当前版本仅提供Apple Silicon(arm64)的macOS构建',
               '你需要专用的移动应用——HilbertRaum仅是面向Windows、macOS和Linux的桌面应用',
@@ -1786,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '误区3:期望有庞大的现有社区或长期的业绩记录',
-            content: '截至本评测发布之日,HilbertRaum的GitHub仓库约有80颗星和5个fork——相比Jan或GPT4All等该类别中更成熟的工具,这是一个年轻的项目。这并不意味着该软件不好用,但确实意味着第三方文档更少、社区排障讨论更少,可供评估的业绩记录也更短。',
+            content: '截至本评测更新时,HilbertRaum的GitHub仓库' + st.zh('hilbertraum') + '颗星和14个fork——相比Jan或GPT4All等该类别中更成熟的工具,这是一个年轻的项目。这并不意味着该软件不好用,但确实意味着第三方文档更少、社区排障讨论更少,可供评估的业绩记录也更短。',
           },
           {
             title: '误区4:认为HilbertRaum能像Jan一样连接云端模型',
@@ -1798,17 +1805,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: 'HilbertRaum是什么?', a: 'HilbertRaum([hilbertraum.ai](https://hilbertraum.ai),源代码见[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))是一款免费、开源、可移动的桌面应用,能在你自己的电脑上完全离线运行AI聊天和文档问答。' },
-          { q: 'HilbertRaum免费吗?', a: '是的。hilbertraum.ai没有定价页面,[GitHub LICENSE文件](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)(GPL-3.0-or-later)适用于整个应用程序,本评测未发现任何付费层级。' },
+          { q: 'HilbertRaum是什么?', a: 'HilbertRaum（[hilbertraum.ai](https://hilbertraum.ai)，源代码见[github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)）是一款免费、开源、可便携的桌面应用，在你自己的电脑上运行AI聊天和文档问答，下载引擎和模型后即可离线使用。' },
+          { q: 'HilbertRaum免费吗?', a: '是。[GitHub LICENSE文件](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)（GPL-3.0-or-later）适用于整个应用，本评测未发现该软件的付费版；另行宣布的HilbertRaum AI Kit硬件是唯一有价格的产品。' },
           { q: 'HilbertRaum使用什么许可证?', a: '据[官方LICENSE文件](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE),为GPL-3.0-or-later。这是一种著佐权(copyleft)许可证,与MIT或Apache 2.0等宽松许可证不同——如果你的组织对再分发GPL许可软件有特定要求,请阅读完整文本。' },
           { q: 'HilbertRaum真的能无需安装、直接从U盘运行吗?', a: '是的,据官方README介绍。针对U盘或外接硬盘运行项目自带的`prepare-drive`安装脚本,会在该驱动器上放置应用、一个模型和一个采用AES-256-GCM加密的工作空间,之后可以在受支持的机器之间移动,而无需在每台机器上单独进行安装。' },
           { q: 'HilbertRaum能回答关于我自己文档的问题吗?', a: '可以。HilbertRaum可以导入PDF、Word文件和纯文本,然后使用混合检索和重排序回答关于这些内容的问题,并附带指向具体出处段落的引用。' },
           { q: 'HilbertRaum需要GPU吗?', a: '不需要。GPU是可选的。HilbertRaum的README将纯CPU运行记录为完全受支持,并列出最低8GB RAM的要求;GPU可以加速推理,但不是必需的。' },
           { q: 'HilbertRaum支持哪些平台?', a: '据官方[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases)页面,支持Windows、macOS(仅Apple Silicon——当前版本资产中未发现Intel Mac构建)和Linux。' },
-          { q: 'HilbertRaum会向云端发送任何数据吗?', a: '不会,这是设计使然。项目的README描述了一套离线保护机制,阻止云端回退、网络搜索集成和遥测,并在应用离线运行期间记录任何连接尝试。' },
+          { q: 'HilbertRaum会向云端发送任何数据吗?', a: '据项目README，不会：它描述了一个离线防护机制，会阻止云端回退、网页搜索集成和遥测，并在应用断网运行时记录任何连接尝试。不过应用确实会下载引擎和模型，但每一项都要在你确认之后才会下载。' },
           { q: '离线维基百科(Knowledge Packs)功能是什么?', a: 'HilbertRaum可以选择性地加载Kiwix格式(ZIM)的维基百科档案,据项目文档介绍覆盖约100种语言,并可在无网络连接的情况下与你自己的文档一起检索。' },
-          { q: 'HilbertRaum目前的版本是多少?', a: '据[官方GitHub Releases页面](https://github.com/HilbertraumAI/HilbertRaum/releases),版本为0.1.61,已于2026年9月25日核实。本评测发布日期之后发布的任何内容,请直接查看该页面。' },
-          { q: '有没有可以直接购买的即插即用HilbertRaum U盘?', a: '截至本评测,尚未推出。开发者正在准备一款单独销售的即插即用U盘,预装了经过验证的模型,面向不想自行设置的用户——等候名单链接见上文的HilbertRaum的定价与许可证部分。无论如何,免费下载版都是同一款开源应用。' },
+          { q: 'HilbertRaum目前的版本是多少?', a: '版本0.1.66，发布于2026年11月21日，据[官方GitHub Releases页面](https://github.com/HilbertraumAI/HilbertRaum/releases)，已于2026年12月15日核实；仓库最近更新于2026年12月14日。此后发布的内容请直接查看该页面。' },
+          { q: '有没有可以直接购买的即插即用HilbertRaum U盘?', a: '截至本评测尚未推出。开发方宣布了HilbertRaum AI Kit，这是一个预先配置、带有经过测试的硬件和预装模型的U盘，候补名单已在[hilbertraum.ai](https://hilbertraum.ai)开放，发售时会向名单成员展示价格。无论哪种方式，免费下载的都是同一款开源应用。' },
         ],
       },
       sources: {
@@ -1838,16 +1845,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-ar.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: 'الأشخاص الذين يريدون تطبيق سطح مكتب مجانيًا وبدون تثبيت للدردشة بدون اتصال وطرح أسئلة حول مستنداتهم الخاصة، دون إرسال البيانات إلى السحابة',
     primaryTerm: 'HilbertRaum',
     title: 'مراجعة HilbertRaum: مساحة عمل ذكاء اصطناعي محمولة تعمل دون اتصال للدردشة ومستنداتك',
     seoTitle: 'مراجعة HilbertRaum: مساحة عمل ذكاء اصطناعي دون اتصال',
     intro: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai)، والكود المصدري على [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) هو تطبيق سطح مكتب مجاني ومفتوح المصدر للدردشة مع نماذج الذكاء الاصطناعي وطرح أسئلة حول مستنداتك الخاصة، ويعمل بالكامل على جهازك الخاص. يُوزَّع كحزمة محمولة يمكن تشغيلها من محرك أقراص USB أو قرص خارجي دون الحاجة إلى مثبِّت، ويتضمن محرك استدلال محلي خاصًا به ([llama.cpp](https://github.com/ggml-org/llama.cpp) و[whisper.cpp](https://github.com/ggml-org/whisper.cpp) كعمليات مصاحبة) بدلًا من الاعتماد على خادم خلفي منفصل، كما يتضمن خطوة اكتشاف للأجهزة تقترح حجم النموذج المناسب للجهاز الذي يعمل عليه. تتناول هذه المراجعة ما يقدمه HilbertRaum فعليًا، وكيفية تنزيله وتشغيله، وأسعاره وترخيصه، وموقعه مقارنة بتطبيقات الدردشة المحلية الأخرى.',
-    metaDescription: 'HilbertRaum هو مساحة عمل ذكاء اصطناعي مجانية ومفتوحة المصدر ومحمولة للدردشة دون اتصال وطرح الأسئلة حول المستندات، تعمل من محرك أقراص USB دون تثبيت. الإصدار والترخيص والمنصات موثّقة لعام 2026.',
+    metaDescription: 'HilbertRaum مساحة عمل ذكاء اصطناعي مجانية ومفتوحة المصدر ومحمولة للدردشة دون اتصال والأسئلة عن المستندات من USB. الإصدار 0.1.66 والترخيص وAI Kit.',
     readTime: '10 دقائق للقراءة',
     targetKeywords: [
       'مراجعة HilbertRaum',
@@ -1856,20 +1863,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تطبيق أسئلة وأجوبة للمستندات دون اتصال',
       'مساحة عمل ذكاء اصطناعي محلية على USB',
     ],
-    leadAnswerBlock: '**HilbertRaum هو تطبيق سطح مكتب مجاني ومفتوح المصدر (hilbertraum.ai، والكود المصدري على [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) يُشغِّل الدردشة مع الذكاء الاصطناعي والإجابة عن أسئلة المستندات بالكامل على جهازك الخاص، دون الحاجة إلى مثبِّت ودون إرسال أي بيانات إلى السحابة.** [ملف LICENSE على GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) هو GPL-3.0-or-later، ولا توجد صفحة أسعار على hilbertraum.ai. يعمل HilbertRaum على Windows وmacOS (Apple Silicon) وLinux، ويمكن تثبيته على محرك أقراص USB أو قرص خارجي كمساحة عمل محمولة ومشفَّرة، ويتضمن خطوة اكتشاف للأجهزة توصي بحجم نموذج مناسب بناءً على ذاكرة RAM وVRAM المكتشفة.',
+    leadAnswerBlock: '**HilbertRaum تطبيق سطح مكتب مجاني ومفتوح المصدر (hilbertraum.ai، والشيفرة على [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) يشغّل دردشة الذكاء الاصطناعي والإجابة عن أسئلة المستندات على حاسوبك، دون اتصال بعد تنزيل المحرك ونموذج، ودون مثبّت.** ترخيصه ([GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)) هو GPL-3.0-or-later، ولا يوجد للبرنامج مستوى مدفوع؛ وتعلن الجهة المطوّرة بشكل منفصل عن منتج عتادي مدفوع هو HilbertRaum AI Kit مع قائمة انتظار ودون سعر معلن. يعمل HilbertRaum على Windows وmacOS (Apple Silicon) وLinux، ويمكن تثبيته على USB أو قرص خارجي كمساحة عمل مشفّرة ومحمولة، ويوصي بحجم نموذج بحسب الذاكرة RAM وVRAM المكتشفة. تغطي هذه المراجعة الإصدار 0.1.66.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو HilbertRaum وكم تكلفته؟',
-        answer: 'HilbertRaum هو تطبيق سطح مكتب مجاني ومفتوح المصدر يُشغِّل الدردشة مع الذكاء الاصطناعي وأسئلة المستندات دون اتصال على جهازك الخاص، دون اعتماد على السحابة ودون الحاجة إلى مثبِّت. لا توجد أي خطة مدفوعة — لا توجد صفحة أسعار على hilbertraum.ai، وترخيص GitHub الخاص به (GPL-3.0-or-later) ينطبق على التطبيق بأكمله.',
+        answer: 'HilbertRaum تطبيق سطح مكتب مجاني ومفتوح المصدر يشغّل دردشة الذكاء الاصطناعي وأسئلة المستندات على حاسوبك، دون اتصال بعد تنزيل المحرك ونموذج، ودون مثبّت. لا يوجد للبرنامج مستوى مدفوع: يسري ترخيصه على GitHub (GPL-3.0-or-later) على التطبيق كله، ومن المتوقع أن يُسعَّر فقط عتاد HilbertRaum AI Kit المعلَن بشكل منفصل، وسعره غير معلن بعد.',
         bullets: [
           'مجاني ومفتوح المصدر بموجب GPL-3.0-or-later، دون الحاجة إلى حساب',
           'يعمل على Windows وmacOS (Apple Silicon) وLinux',
           'محمول: يمكن أن يقيم التطبيق والنماذج ومساحة العمل المشفَّرة بالكامل على محرك أقراص USB أو قرص خارجي، دون تثبيت تقليدي',
           'يتحدث مع النماذج المحلية ويجيب عن أسئلة حول ملفات PDF وWord والنصوص الخاصة بك مع ذكر المصادر',
           'يكتشف عتادك (RAM/VRAM) ويوصي بحجم نموذج مناسب',
-          'يُظهر مستودع GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) نحو 80 نجمة حتى سبتمبر 2026',
+          'يعرض مستودع GitHub ([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) ' + st.ar('hilbertraum') + ' نجمة؛ آخر إصدار v0.1.66 (21 نوفمبر 2026)، وآخر تحديث للمستودع في 14 ديسمبر 2026',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1891,8 +1898,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النقاط الرئيسية — HilbertRaum في 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaum هو تطبيق سطح مكتب مجاني ومفتوح المصدر ومحمول يُشغِّل الدردشة مع الذكاء الاصطناعي وأسئلة المستندات بالكامل دون اتصال، دون مثبِّت ودون اعتماد على السحابة.' },
-          { type: 'plain-terms', text: 'بدلًا من تثبيت برنامج وإرسال أسئلتك إلى خوادم شركة ما، يتيح لك HilbertRaum نسخ تطبيق إلى محرك أقراص USB، وتوصيله بجهاز حاسوب، والبدء فورًا في الدردشة أو طرح أسئلة حول ملفات PDF الخاصة بك — لا يغادر أي شيء الجهاز، ولا حاجة "لتثبيت" أي شيء بالمعنى المعتاد.' },
+          { type: 'one-sentence', text: 'HilbertRaum تطبيق سطح مكتب مجاني ومفتوح المصدر ومحمول يشغّل دردشة الذكاء الاصطناعي وأسئلة المستندات على حاسوبك، دون اتصال بعد تنزيل المحرك ونموذج، ودون مثبّت.' },
+          { type: 'plain-terms', text: 'بدلًا من تثبيت برنامج وإرسال أسئلتك إلى خوادم شركة، يتيح لك HilbertRaum نسخ تطبيق واحد إلى USB وتوصيله بحاسوب والبدء بالدردشة أو طرح أسئلة عن ملفات PDF الخاصة بك؛ وبحسب README لا يملك التطبيق رجوعًا احتياطيًا إلى السحابة ولا قياسًا عن بُعد، ولا حاجة إلى «تثبيت» بالمعنى المعتاد.' },
         ],
         items: [
           'HilbertRaum مجاني ومفتوح المصدر؛ [ملف LICENSE الرسمي على GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) هو GPL-3.0-or-later، ولا توجد صفحة أسعار على hilbertraum.ai',
@@ -1902,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يكتشف ذاكرة RAM وVRAM المتوفرة على الجهاز ويوصي بحجم نموذج مناسب، بدءًا من نحو 8 جيجابايت من RAM فما فوق',
           'يتضمن أيضًا أرشيفات ويكيبيديا اختيارية دون اتصال (بصيغة Kiwix/ZIM)، وفهم الصور، والإملاء (تحويل الكلام إلى نص عبر Whisper)، والتعرف الضوئي على الحروف (OCR) للمستندات الممسوحة ضوئيًا، وترجمة المستندات بـ51 لغة',
           'متوفر لأنظمة Windows وmacOS (Apple Silicon) وLinux',
-          'طوَّرته HilbertraumAI، وفق منظمة GitHub التي تستضيف الكود',
+          'طوّرته HilbertraumAI على GitHub؛ ويذكر [بيان الهوية القانونية (Imprint)](https://hilbertraum.ai/legal/imprint/) للموقع شركة HilbertRaum GmbH في غراتس بالنمسا كمزوّد للخدمة',
         ],
       },
       overview: {
@@ -1916,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'نماذج الدردشة المدعومة: نماذج مفتوحة الأوزان مختارة من عائلات Qwen وGemma وMinistral وGranite، تُنزَّل بشكل منفصل عن التطبيق (لا تأتي أوزان النماذج مضمَّنة مع البرنامج)',
           'المطوِّر: HilbertraumAI، منظمة GitHub التي تستضيف الكود المصدري للمشروع والإصدارات وتتبُّع المشكلات على [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)',
         ],
-        note: 'HilbertRaum مشروع فتيّ — يُظهر مستودعه على GitHub نحو 80 نجمة و5 عمليات fork حتى تاريخ نشر هذه المراجعة. هذا مجتمع أصغر من تطبيقات دردشة محلية أكثر رسوخًا مثل Jan أو GPT4All — راجع [متتبع المشكلات على GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) مباشرةً لأي أمر مهم لحالة استخدامك قبل الاعتماد عليه.',
+        note: 'HilbertRaum مشروع فتيّ — يعرض مستودعه على GitHub ' + st.ar('hilbertraum') + ' نجمة، أي مجتمع أصغر من تطبيقات الدردشة المحلية الأكثر رسوخًا مثل Jan أو GPT4All. بحسب README التطبيق مكتمل الميزات، ولا تزال اختبارات الإصدار اليدوية والمثبّتات الموقّعة قيد الإنجاز؛ لذا راجع [متتبع المشكلات على GitHub](https://github.com/HilbertraumAI/HilbertRaum/issues) مباشرة لكل ما يهم حالتك قبل الاعتماد عليه.',
       },
       features: {
         id: 'key-features',
@@ -1925,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**وضع محمول دون تثبيت** — نزّل النسخة المحمولة من GitHub، وانسخها إلى محرك أقراص USB أو قرص خارجي، وشغّلها من هناك: اختر نموذجًا مباشرة داخل التطبيق، وسيقوم HilbertRaum بتنزيل المحرك وملفات النموذج المطابقة بنفسه بعد التأكيد. يتوفر أيضًا نص برمجي منفصل للإعداد بأمر واحد (`prepare-drive.ps1` على Windows، و`prepare-drive.sh` على macOS/Linux) لتجهيز محرك مسبقًا بمساحة عمل مشفَّرة ونموذج مُختار، لكن هذا النص البرمجي مجرد اختصار اختياري للتجهيز المسبق، وليس الطريقة المعتادة لاستخدام HilbertRaum',
           '**أسئلة وأجوبة على المستندات مع ذكر المصادر** — استورد ملفات PDF أو Word أو نصًا عاديًا واطرح أسئلة حولها؛ تستخدم الإجابات بحثًا هجينًا ونموذج إعادة ترتيب (BGE v2 M3)، ويمكن تحويلها إلى سجلات قابلة للمراجعة مع مقاطع مصدرية مجمَّدة للتحقق',
-          '**اقتراحات نماذج عبر اكتشاف الأجهزة** — يقيس HilbertRaum ذاكرة RAM وVRAM المكتشفة ويوصي بنموذج دردشة مناسب الحجم لذلك الجهاز، من نحو 8 جيجابايت RAM (نموذج Qwen صغير) وحتى 32 جيجابايت فأكثر (نموذج مُكمَّم أكبر)، بدلًا من ترك المستخدم يخمِّن',
+          '**اقتراحات النماذج بحسب العتاد** — يقيس HilbertRaum الذاكرة RAM وVRAM المكتشفة ويوصي بنموذج دردشة مناسب؛ وبحسب README يحصل الحاسوب بلا بطاقة رسوميات صالحة على Qwen3 4B Instruct 2507 عند 8–11 GB من RAM وعلى Gemma 4 26B-A4B من 24 GB، وتحصل بطاقة رسوميات بسعة 24 GB على Gemma 4 31B. ويصفها README بأنها توصيات أفضل ملاءمة لا حدود دنيا صارمة',
           '**ويكيبيديا دون اتصال (Knowledge Packs)** — أرشيفات ويكيبيديا اختيارية بصيغة Kiwix (ZIM)، متوفرة بنحو 100 لغة وفق توثيق المشروع، ويمكن الاستعلام عنها إلى جانب مستنداتك الخاصة دون اتصال بالإنترنت',
           '**دعم متعدد الوسائط** — فهم الصور عبر نموذج رؤية مدمج، والإملاء (تحويل الكلام إلى نص عبر Whisper)، وتعرف ضوئي على الحروف (OCR) للمستندات الممسوحة ضوئيًا',
           '**ترجمة المستندات** — ترجمة مدمجة تغطي 51 لغة عبر نموذج ترجمة اختياري (TranslateGemma)',
@@ -1965,12 +1972,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'macOS (Apple Silicon)', 'التنزيل': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip` (arm64)' },
           { 'المنصة': 'Linux', 'التنزيل': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: 'نسخة macOS في أصول الإصدار الحالية مخصصة لـ Apple Silicon (arm64) فقط — لم تجد هذه المراجعة أي نسخة لأجهزة Intel Mac (x86_64). يمكنك أيضًا بناء HilbertRaum من الكود المصدري (`git clone`، ثم `npm ci` و`npm run dev`، وفق ملف README؛ يلزم Node.js 22.12 أو أحدث للبناء، وليس لتشغيل التطبيق الجاهز). وكما هو الحال مع أي أداة نماذج محلية، تعتمد قابلية الاستخدام الفعلية على نموذج الدردشة الذي تُنزِّله لاحقًا — يتطلب HilbertRaum نفسه حدًا أدنى قدره 8 جيجابايت RAM، لكن متطلبات ذاكرة نموذج معين هي قيد منفصل خاص بذلك النموذج.',
+        note: 'نسخة macOS في أصول الإصدار الحالية مخصصة لـ Apple Silicon (arm64) فقط — لم تجد هذه المراجعة أي نسخة لأجهزة Intel Mac (x86_64). يمكنك أيضًا بناء HilbertRaum من الكود المصدري (`git clone`، ثم `npm ci` و`npm run dev`، وفق ملف README؛ يلزم Node.js 22.12 أو أحدث للبناء، وليس لتشغيل التطبيق الجاهز). وكما هو الحال مع أي أداة نماذج محلية، تعتمد قابلية الاستخدام الفعلية على نموذج الدردشة الذي تُنزِّله لاحقًا — يتطلب HilbertRaum نفسه حدًا أدنى قدره 8 جيجابايت RAM، لكن متطلبات ذاكرة نموذج معين هي قيد منفصل خاص بذلك النموذج. بحسب README فإن إصدارات Windows وmacOS الجاهزة غير موقّعة حاليًا: قد يعرض Windows SmartScreen رسالة «Windows protected your PC» (More info ثم Run anyway)، وقد يتطلب macOS خيار «Open Anyway» ضمن Privacy & Security.',
       },
       pricing: {
         id: 'pricing-license',
         title: 'أسعار وترخيص HilbertRaum',
-        content: '**لا توجد لدى HilbertRaum أي خطة مدفوعة.** لا توجد صفحة أسعار على [hilbertraum.ai](https://hilbertraum.ai)، و[ملف LICENSE على GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) الخاص بالتطبيق هو GPL-3.0-or-later، وينطبق على التطبيق بأكمله وليس على مجموعة فرعية من الميزات "المجانية".',
+        content: '**برنامج HilbertRaum ليس له مستوى مدفوع.** ملف [LICENSE على GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) هو GPL-3.0-or-later ويسري على التطبيق كله لا على جزء من الميزات «المجانية». ويعرض [hilbertraum.ai](https://hilbertraum.ai) بشكل منفصل HilbertRaum AI Kit، وهو USB يضم التطبيق والنماذج الأساسية؛ وبحسب صفحته يُعرض سعر الإطلاق أولًا على أعضاء قائمة الانتظار.',
         items: [
           'لا اشتراك، ولا خطة مدفوعة، ولا حدود استخدام يفرضها HilbertRaum نفسه',
           'لا حاجة إلى حساب أو تسجيل لاستخدام التطبيق',
@@ -1979,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تُنزَّل أوزان نماذج الدردشة بشكل منفصل ولا يغطيها ترخيص HilbertRaum نفسه — يذكر ملف README أنها مرخَّصة بشكل أساسي بموجب Apache-2.0، لكن تحقق من ترخيص النموذج المحدد قبل أي استخدام تجاري',
           'يذكر ملف README أن "HilbertRaum" وشعاره علامتان تجاريتان، مع ملاحظة أن الفروع (forks) يجب أن تستخدم هوية بصرية منفصلة',
         ],
-        note: 'لم تجد هذه المراجعة أي دليل على وجود خطة مدفوعة أو اشتراك أو أسعار للمؤسسات على hilbertraum.ai أو في مستودع GitHub حتى تاريخ التحقق أعلاه. إذا تغيَّر ذلك في إصدار مستقبلي، اعتبر صفحة [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) الرسمية وموقع [hilbertraum.ai](https://hilbertraum.ai) المصدر الموثوق، لا هذه المراجعة. يُعِدّ صانع HilbertRaum أيضًا عصا USB جاهزة للاستخدام تُباع بشكل منفصل، مع نماذج تم التحقق منها مثبَّتة مسبقًا، لمن يفضّل عدم إعداد أي شيء بنفسه؛ وتعمل بنفس التطبيق المجاني ومفتوح المصدر، بسعر منفصل عن البرنامج نفسه. قائمة الانتظار متاحة على [hilbertraum.ai](https://hilbertraum.ai)، لكنها حتى وقت كتابة هذه المراجعة غير متاحة للشراء بعد.',
+        note: 'لم تجد هذه المراجعة على hilbertraum.ai ولا في مستودع GitHub أي مستوى مدفوع أو اشتراك أو تسعير للمؤسسات للبرنامج. المنتج الوحيد ذو السعر هو HilbertRaum AI Kit المنفصل: بحسب README هو قرص مهيّأ مسبقًا بعتاد مختبَر ونماذج مثبّتة مسبقًا، يشغّل التطبيق المجاني المفتوح المصدر نفسه وما زال قيد الإعداد، مع قائمة انتظار على [hilbertraum.ai](https://hilbertraum.ai). ويذكر بيان الهوية القانونية (Imprint) أنه لا يُباع شيء عبر الموقع حاليًا وأن أي سعر معروض هو إعلان غير ملزم. وإذا تغير ذلك فصفحة [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) الرسمية و[hilbertraum.ai](https://hilbertraum.ai) هما المرجع، لا هذه المراجعة.',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -2010,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'انتظر، أو ابحث عن خيار آخر، إذا',
             list: [
-              'كنت تريد عميل دردشة بقاعدة مستخدمين كبيرة وراسخة ونظام إضافات — يُظهر مستودع HilbertRaum على GitHub نحو 80 نجمة حتى تاريخ هذه المراجعة، وهو جزء صغير من أدوات أكثر رسوخًا مثل Jan أو GPT4All',
+              'كنت تريد عميل دردشة بقاعدة مستخدمين كبيرة وراسخة ونظام إضافات — يُظهر مستودع HilbertRaum على GitHub ' + st.ar('hilbertraum') + ' نجمة حتى تاريخ هذه المراجعة، وهو جزء صغير من أدوات أكثر رسوخًا مثل Jan أو GPT4All',
               'كنت بحاجة إلى اتصالات مدمجة بنماذج سحابية (مثل مفتاح واجهة برمجة تطبيقات OpenAI أو Anthropic الخاص بك) في نفس التطبيق — لم تجد هذه المراجعة أي توثيق لهذه الميزة؛ حماية HilbertRaum لوضع عدم الاتصال مصمَّمة صراحةً لمنع الرجوع إلى السحابة',
               'كنت بحاجة إلى نسخة لأجهزة Intel Mac — يقدِّم الإصدار الحالي نسخة macOS لـ Apple Silicon (arm64) فقط',
               'كنت بحاجة إلى تطبيق جوال مخصص — HilbertRaum هو تطبيق سطح مكتب فقط لأنظمة Windows وmacOS وLinux',
@@ -2046,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'الخطأ 3: توقُّع مجتمع كبير قائم أو سجل حافل طويل',
-            content: 'يُظهر مستودع HilbertRaum على GitHub نحو 80 نجمة و5 عمليات fork حتى تاريخ نشر هذه المراجعة — وهو مشروع فتيّ مقارنة بأدوات أكثر رسوخًا في هذه الفئة، مثل Jan أو GPT4All. هذا لا يعني أن البرنامج لا يعمل، لكنه يعني توثيقًا أقل من جهات خارجية، ومناقشات دعم مجتمعية أقل، وسجل حافل أقصر لتقييمه.',
+            content: 'يُظهر مستودع HilbertRaum على GitHub ' + st.ar('hilbertraum') + ' نجمة و14 عمليات fork حتى تاريخ هذه المراجعة — وهو مشروع فتيّ مقارنة بأدوات أكثر رسوخًا في هذه الفئة، مثل Jan أو GPT4All. هذا لا يعني أن البرنامج لا يعمل، لكنه يعني توثيقًا أقل من جهات خارجية، ومناقشات دعم مجتمعية أقل، وسجل حافل أقصر لتقييمه.',
           },
           {
             title: 'الخطأ 4: افتراض أن HilbertRaum يمكنه الاتصال بنماذج سحابية مثلما يفعل Jan',
@@ -2058,17 +2065,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'ما هو HilbertRaum؟', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai)، والكود المصدري على [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) هو تطبيق سطح مكتب مجاني ومفتوح المصدر ومحمول، يُشغِّل الدردشة مع الذكاء الاصطناعي وأسئلة وأجوبة المستندات بالكامل دون اتصال على جهازك الخاص.' },
-          { q: 'هل HilbertRaum مجاني؟', a: 'نعم. لا توجد صفحة أسعار على hilbertraum.ai، و[ملف LICENSE على GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) ينطبق على التطبيق بأكمله، ولم تجد هذه المراجعة أي خطة مدفوعة.' },
+          { q: 'ما هو HilbertRaum؟', a: 'HilbertRaum ([hilbertraum.ai](https://hilbertraum.ai)، والشيفرة على [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)) تطبيق سطح مكتب مجاني ومفتوح المصدر ومحمول يشغّل دردشة الذكاء الاصطناعي والإجابة عن أسئلة المستندات على حاسوبك، دون اتصال بعد تنزيل المحرك ونموذج.' },
+          { q: 'هل HilbertRaum مجاني؟', a: 'نعم. يسري ملف [LICENSE على GitHub](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE) (GPL-3.0-or-later) على التطبيق كله ولم تجد هذه المراجعة مستوى مدفوعًا للبرنامج؛ وعتاد HilbertRaum AI Kit المعلَن بشكل منفصل هو المنتج الوحيد ذو السعر.' },
           { q: 'ما الترخيص الذي يستخدمه HilbertRaum؟', a: 'GPL-3.0-or-later، وفق [ملف LICENSE الرسمي](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE). هذا ترخيص من نوع copyleft، يختلف عن التراخيص المتساهلة مثل MIT أو Apache 2.0 — اقرأ النص الكامل إذا كان لدى مؤسستك متطلبات محددة بشأن إعادة توزيع برمجيات مرخَّصة بموجب GPL.' },
           { q: 'هل يعمل HilbertRaum فعلًا من محرك أقراص USB دون تثبيت؟', a: 'نعم، وفق ملف README الرسمي. يؤدي تشغيل النص البرمجي `prepare-drive` الخاص بالمشروع على محرك أقراص USB أو قرص خارجي إلى وضع التطبيق ونموذج ومساحة عمل مشفَّرة بتقنية AES-256-GCM على ذلك المحرك، والذي يمكن بعد ذلك نقله بين الأجهزة المدعومة دون خطوة تثبيت منفصلة على كل جهاز.' },
           { q: 'هل يستطيع HilbertRaum الإجابة عن أسئلة حول مستنداتي الخاصة؟', a: 'نعم. يمكن لـ HilbertRaum استيراد ملفات PDF وWord والنصوص العادية، ثم الإجابة عن الأسئلة المتعلقة بها باستخدام بحث هجين وإعادة ترتيب، مع اقتباسات تعود إلى المقاطع المصدرية المحددة.' },
           { q: 'هل يحتاج HilbertRaum إلى وحدة معالجة رسومات (GPU)؟', a: 'لا. وحدة معالجة الرسومات (GPU) اختيارية. يوثِّق ملف README الخاص بـ HilbertRaum التشغيل باستخدام المعالج المركزي (CPU) فقط باعتباره مدعومًا بالكامل، مع حد أدنى معلَن قدره 8 جيجابايت RAM؛ وتُسرِّع وحدة GPU الاستدلال لكنها ليست مطلوبة.' },
           { q: 'ما المنصات التي يدعمها HilbertRaum؟', a: 'وفق صفحة [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) الرسمية: Windows، وmacOS (لـ Apple Silicon فقط — لم يُعثَر على نسخة لأجهزة Intel Mac في أصول الإصدار الحالية)، وLinux.' },
-          { q: 'هل يرسل HilbertRaum أي بيانات إلى السحابة؟', a: 'لا، بحكم التصميم. يصف ملف README الخاص بالمشروع حماية لوضع عدم الاتصال تمنع الرجوع إلى السحابة وتكامل البحث على الويب وجمع بيانات القياس عن بُعد، وتسجِّل أي محاولة اتصال أثناء عمل التطبيق دون اتصال.' },
+          { q: 'هل يرسل HilbertRaum أي بيانات إلى السحابة؟', a: 'بحسب README المشروع، لا: فهو يصف حاجز عدم اتصال يمنع الرجوع الاحتياطي إلى السحابة وتكامل البحث على الويب والقياس عن بُعد، ويسجّل أي محاولة اتصال أثناء عمل التطبيق دون شبكة. ومع ذلك ينزّل التطبيق المحرك والنماذج، لكن بعد أن تؤكد كل واحد منها فقط.' },
           { q: 'ما هي ميزة ويكيبيديا دون اتصال (Knowledge Packs)؟', a: 'يمكن لـ HilbertRaum تحميل أرشيفات ويكيبيديا اختياريًا بصيغة Kiwix (ZIM)، متوفرة بنحو 100 لغة وفق توثيق المشروع، والاستعلام عنها إلى جانب مستنداتك الخاصة دون اتصال بالإنترنت.' },
-          { q: 'ما هو إصدار HilbertRaum الحالي؟', a: 'الإصدار 0.1.61، وفق [صفحة GitHub Releases الرسمية](https://github.com/HilbertraumAI/HilbertRaum/releases)، وتم التحقق منه في 25-09-2026. راجع تلك الصفحة مباشرةً لأي شيء صدر بعد تاريخ نشر هذه المراجعة.' },
-          { q: 'هل توجد عصا USB جاهزة من HilbertRaum يمكنني شراؤها مباشرة؟', a: 'ليس بعد، حتى تاريخ هذه المراجعة. يُعِدّ الصانع عصا جاهزة للاستخدام تُباع بشكل منفصل، مع نماذج تم التحقق منها مثبَّتة مسبقًا، لمن يفضّل عدم إعداد أي شيء بنفسه — راجع أسعار وترخيص HilbertRaum أعلاه للحصول على رابط قائمة الانتظار. يبقى التنزيل المجاني في كل الأحوال هو نفس التطبيق مفتوح المصدر.' },
+          { q: 'ما هو إصدار HilbertRaum الحالي؟', a: 'الإصدار 0.1.66، صدر في 21 نوفمبر 2026، بحسب [صفحة GitHub Releases الرسمية](https://github.com/HilbertraumAI/HilbertRaum/releases)، وتم التحقق منه في 15 ديسمبر 2026؛ وقد حُدّث المستودع آخر مرة في 14 ديسمبر 2026. راجع تلك الصفحة مباشرة لما صدر بعد ذلك.' },
+          { q: 'هل توجد عصا USB جاهزة من HilbertRaum يمكنني شراؤها مباشرة؟', a: 'ليس بعد، حتى تاريخ هذه المراجعة. تعلن الجهة المطوّرة عن HilbertRaum AI Kit، وهو USB مهيّأ مسبقًا بعتاد مختبَر ونماذج مثبّتة مسبقًا، وتوجد قائمة انتظار مفتوحة على [hilbertraum.ai](https://hilbertraum.ai) ويُعرض السعر على أعضائها عند الإطلاق. ويبقى التنزيل المجاني هو التطبيق المفتوح المصدر نفسه في الحالتين.' },
         ],
       },
       sources: {
@@ -2098,16 +2105,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/hilbertraum-review-hero-ko.webp',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-25',
+    next_refresh_due: '2027-06-15',
     publishDate: '2026-09-25',
-    dateModified: '2026-09-25',
+    dateModified: '2026-12-15',
     educationalLevel: 'Beginner',
     audience: '데이터를 클라우드로 보내지 않고 오프라인으로 채팅하고 자신의 문서에 대해 질문할 수 있는, 무료이며 설치가 필요 없는 데스크톱 앱을 찾는 사람들',
     primaryTerm: 'HilbertRaum',
     title: 'HilbertRaum 리뷰: 채팅과 내 문서를 위한 휴대용 오프라인 AI 작업 공간',
     seoTitle: 'HilbertRaum 리뷰: 오프라인 AI 작업 공간',
     intro: 'HilbertRaum([hilbertraum.ai](https://hilbertraum.ai), 소스 코드는 [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))은 AI 모델과 채팅하고 자신의 문서에 대해 질문할 수 있는 무료 오픈소스 데스크톱 애플리케이션으로, 완전히 자신의 컴퓨터에서 실행됩니다. 설치 프로그램 없이 USB 드라이브나 외장 디스크에서 바로 실행할 수 있는 휴대용 패키지로 배포되며, 별도의 백엔드에 의존하는 대신 자체 로컬 추론 엔진([llama.cpp](https://github.com/ggml-org/llama.cpp)와 [whisper.cpp](https://github.com/ggml-org/whisper.cpp)를 사이드카로 사용)을 내장하고 있고, 실행 중인 기기에 맞는 모델 크기를 제안하는 하드웨어 감지 기능도 포함되어 있습니다. 이 리뷰는 HilbertRaum이 실제로 무엇을 하는지, 다운로드하고 실행하는 방법, 가격과 라이선스, 그리고 다른 로컬 우선 채팅 앱과 비교했을 때 어떤 위치에 있는지를 다룹니다.',
-    metaDescription: 'HilbertRaum은 오프라인 채팅과 문서 질의응답을 위한 무료 오픈소스 휴대용 AI 작업 공간으로, 설치 없이 USB 드라이브에서 실행됩니다. 2026년 기준 검증된 버전, 라이선스, 지원 플랫폼을 담았습니다.',
+    metaDescription: 'HilbertRaum은 USB로 실행하는 무료 오픈소스 휴대용 AI 작업 공간으로 오프라인 채팅과 문서 질의응답을 지원합니다. 버전 0.1.66, 라이선스, AI Kit.',
     readTime: '10분 읽기',
     targetKeywords: [
       'HilbertRaum 리뷰',
@@ -2116,20 +2123,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '오프라인 문서 질의응답 앱',
       'USB 로컬 AI 작업 공간',
     ],
-    leadAnswerBlock: '**HilbertRaum은 AI 채팅과 문서 질의응답을 완전히 자신의 컴퓨터에서 실행하는 무료 오픈소스 데스크톱 애플리케이션(hilbertraum.ai, 소스 코드는 [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))이며, 설치 프로그램이 필요 없고 클라우드로 데이터를 전송하지 않습니다.** [GitHub LICENSE 파일](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)은 GPL-3.0-or-later이며, hilbertraum.ai에는 가격 페이지가 없습니다. HilbertRaum은 Windows, macOS(Apple Silicon), Linux에서 실행되며, USB 드라이브나 외장 디스크에 암호화된 휴대용 작업 공간으로 설치할 수 있고, 감지된 RAM과 VRAM에 따라 적합한 모델 크기를 추천하는 하드웨어 감지 기능을 포함합니다.',
+    leadAnswerBlock: '**HilbertRaum은 무료 오픈소스 데스크톱 애플리케이션(hilbertraum.ai, 소스는 [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))으로, 엔진과 모델을 내려받은 뒤에는 오프라인으로 내 컴퓨터에서 AI 채팅과 문서 질의응답을 실행하며 설치 프로그램이 필요 없습니다.** [GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)는 GPL-3.0-or-later이며 소프트웨어에는 유료 등급이 없습니다. 개발사는 별도로 유료 하드웨어 제품 HilbertRaum AI Kit를 예고했으며 대기 명단이 있고 가격은 공개되지 않았습니다. HilbertRaum은 Windows, macOS(애플 실리콘), Linux에서 실행되고, 암호화된 휴대용 작업 공간으로 USB나 외장 드라이브에 설치할 수 있으며, 감지한 RAM과 VRAM에 따라 적합한 모델 크기를 추천합니다. 이 리뷰는 버전 0.1.66을 다룹니다.',
     quickAnswerTop: {
       ko: {
         question: 'HilbertRaum은 무엇이며 비용은 얼마입니까?',
-        answer: 'HilbertRaum은 클라우드 의존성 없이, 설치 프로그램 없이 자신의 컴퓨터에서 AI 채팅과 문서 질의응답을 오프라인으로 실행하는 무료 오픈소스 데스크톱 앱입니다. 유료 등급은 없습니다 — hilbertraum.ai에는 가격 페이지가 없으며, GitHub 라이선스(GPL-3.0-or-later)가 애플리케이션 전체에 적용됩니다.',
+        answer: 'HilbertRaum은 엔진과 모델을 내려받은 뒤에는 오프라인으로 내 컴퓨터에서 AI 채팅과 문서 질의응답을 실행하는 무료 오픈소스 데스크톱 앱이며, 설치 프로그램이 필요 없습니다. 소프트웨어에는 유료 등급이 없습니다. GitHub 라이선스(GPL-3.0-or-later)가 앱 전체에 적용되며, 가격이 붙을 것으로 예상되는 것은 별도로 예고된 HilbertRaum AI Kit 하드웨어뿐이고 가격은 아직 공개되지 않았습니다.',
         bullets: [
           'GPL-3.0-or-later 라이선스로 무료 오픈소스이며 계정이 필요 없음',
           'Windows, macOS(Apple Silicon), Linux에서 실행됨',
           '휴대용: 앱, 모델, 암호화된 작업 공간이 모두 USB 드라이브나 외장 디스크에 있을 수 있으며 전통적인 설치가 필요 없음',
           '로컬 모델과 채팅하며 자신의 PDF, Word 파일, 텍스트 문서에 대해 출처를 인용해 질문에 답변함',
           '하드웨어(RAM/VRAM)를 감지하여 적합한 모델 크기를 추천함',
-          'GitHub 저장소([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))는 2026년 9월 기준 약 80개의 스타를 보유',
+          'GitHub 저장소([github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))는 스타 ' + st.ko('hilbertraum') + '개를 보유하며, 최신 릴리스는 v0.1.66(2026년 11월 21일), 저장소 마지막 업데이트는 2026년 12월 14일입니다',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2151,8 +2158,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '핵심 내용 — 2026년의 HilbertRaum',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'HilbertRaum은 설치 프로그램 없이, 클라우드 의존성 없이 AI 채팅과 문서 질의응답을 완전히 오프라인으로 실행하는 무료 오픈소스 휴대용 데스크톱 앱입니다.' },
-          { type: 'plain-terms', text: '소프트웨어를 설치하고 질문을 기업 서버로 보내는 대신, HilbertRaum은 앱을 USB 드라이브에 복사해 컴퓨터에 꽂기만 하면 바로 채팅하거나 자신의 PDF에 대해 질문할 수 있게 해줍니다 — 어떤 것도 기기를 벗어나지 않으며, 일반적인 의미의 "설치"도 필요 없습니다.' },
+          { type: 'one-sentence', text: 'HilbertRaum은 엔진과 모델을 내려받은 뒤에는 오프라인으로 내 컴퓨터에서 AI 채팅과 문서 질의응답을 실행하는 무료 오픈소스 휴대용 데스크톱 앱이며, 설치 프로그램이 필요 없습니다.' },
+          { type: 'plain-terms', text: '소프트웨어를 설치하고 질문을 회사 서버로 보내는 대신, HilbertRaum에서는 앱 하나를 USB 드라이브에 복사해 컴퓨터에 꽂고 바로 채팅하거나 내 PDF에 대해 질문할 수 있습니다. README에 따르면 앱에는 클라우드 대체 경로도 텔레메트리도 없으며, 일반적인 의미의 "설치"도 필요하지 않습니다.' },
         ],
         items: [
           'HilbertRaum은 무료이며 오픈소스입니다. [공식 GitHub LICENSE](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)는 GPL-3.0-or-later이며, hilbertraum.ai에는 가격 페이지가 없습니다',
@@ -2162,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '기기에서 사용 가능한 RAM과 VRAM을 감지하여 약 8GB RAM 이상부터 적합한 모델 크기를 추천합니다',
           '선택적인 오프라인 위키백과 아카이브(Kiwix/ZIM 형식), 이미지 이해, 받아쓰기(Whisper 기반 음성 인식), 스캔 문서용 OCR, 51개 언어에 걸친 문서 번역도 제공합니다',
           'Windows, macOS(Apple Silicon), Linux에서 사용 가능합니다',
-          '코드를 호스팅하는 GitHub 조직에 따르면 HilbertraumAI가 개발했습니다',
+          'GitHub에서 HilbertraumAI가 개발하며, 웹사이트의 [법적 고지(Imprint)](https://hilbertraum.ai/legal/imprint/)는 서비스 제공자로 오스트리아 그라츠의 HilbertRaum GmbH를 명시합니다',
         ],
       },
       overview: {
@@ -2176,7 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '지원하는 채팅 모델: Qwen, Gemma, Ministral, Granite 계열에서 선별된 오픈 웨이트 모델을 앱과 별도로 다운로드합니다(모델 가중치는 소프트웨어에 포함되어 있지 않음)',
           '개발사: HilbertraumAI — [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum)에서 프로젝트의 소스 코드, 릴리스, 이슈 트래커를 호스팅하는 GitHub 조직입니다',
         ],
-        note: 'HilbertRaum은 신생 프로젝트입니다 — GitHub 저장소는 이 리뷰의 게시일 기준 약 80개의 스타와 5개의 포크를 보여줍니다. 이는 Jan이나 GPT4All 같은 더 자리 잡은 로컬 채팅 앱보다 작은 커뮤니티입니다 — 신뢰하기 전에 본인의 사용 사례와 관련된 중요한 사항은 [GitHub 이슈 트래커](https://github.com/HilbertraumAI/HilbertRaum/issues)에서 직접 확인하세요.',
+        note: 'HilbertRaum은 신생 프로젝트입니다 — GitHub 저장소는 스타 ' + st.ko('hilbertraum') + '개를 보유하며, 이는 Jan이나 GPT4All 같은 더 자리 잡은 로컬 채팅 앱보다 작은 커뮤니티입니다. README에 따르면 앱은 기능 면에서 완성되었고 수동 릴리스 테스트와 서명된 설치 프로그램이 남아 있으므로, 의존하기 전에 본인 용도에 중요한 사항은 [GitHub 이슈 트래커](https://github.com/HilbertraumAI/HilbertRaum/issues)에서 직접 확인하세요.',
       },
       features: {
         id: 'key-features',
@@ -2185,7 +2192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**설치 불필요 휴대 모드** — GitHub에서 포터블 버전을 다운로드해 USB 드라이브나 외장 디스크에 복사한 뒤 그곳에서 실행합니다. 앱에서 직접 모델을 선택하면 확인 후 HilbertRaum이 해당 엔진과 모델 파일을 직접 다운로드합니다. 드라이브를 암호화된 작업 공간과 선택한 모델로 미리 준비해 두기 위한 별도의 명령어 하나짜리 설정 스크립트(Windows에서는 `prepare-drive.ps1`, macOS/Linux에서는 `prepare-drive.sh`)도 제공되지만, 이 스크립트는 사전 준비를 위한 선택적 지름길일 뿐 HilbertRaum을 사용하는 일반적인 방법은 아닙니다',
           '**출처가 인용된 문서 질의응답** — PDF, Word 파일 또는 일반 텍스트를 가져와 질문할 수 있습니다. 답변은 하이브리드 검색과 재순위화 모델(BGE v2 M3)을 사용하며, 검증을 위해 고정된 출처 발췌문이 포함된 검토 가능한 기록으로 변환할 수 있습니다',
-          '**하드웨어 감지 기반 모델 추천** — HilbertRaum은 감지된 RAM과 VRAM을 벤치마크하여 사용자가 직접 추측하지 않도록, 약 8GB RAM(소형 Qwen 모델)부터 32GB 이상(더 큰 양자화 모델)까지 해당 기기에 맞는 채팅 모델을 추천합니다',
+          '**하드웨어 감지 기반 모델 제안** — HilbertRaum은 감지한 RAM과 VRAM을 벤치마크하여 그 기기에 맞는 채팅 모델을 추천합니다. README에 따르면 사용 가능한 그래픽 카드가 없는 컴퓨터는 RAM 8–11GB에서 Qwen3 4B Instruct 2507, 24GB부터 Gemma 4 26B-A4B를 받고, 24GB 그래픽 카드는 Gemma 4 31B를 받습니다. README는 이를 엄격한 최소 사양이 아닌 최적 추천이라고 설명합니다',
           '**오프라인 위키백과(Knowledge Packs)** — 프로젝트 문서에 따르면 약 100개 언어로 제공되는 Kiwix 형식(ZIM)의 선택적 위키백과 아카이브를 인터넷 연결 없이 자신의 문서와 함께 조회할 수 있습니다',
           '**멀티모달 지원** — 내장된 비전 모델을 통한 이미지 이해, Whisper를 통한 받아쓰기(음성 인식), 스캔 문서용 OCR',
           '**문서 번역** — 선택적인 번역 모델(TranslateGemma)을 통해 51개 언어에 걸친 내장 번역 기능',
@@ -2225,12 +2232,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': 'macOS(Apple Silicon)', '다운로드': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.app.zip`(arm64)' },
           { '플랫폼': 'Linux', '다운로드': '[GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) — `.AppImage`' },
         ],
-        note: '현재 릴리스 자산의 macOS 빌드는 Apple Silicon(arm64) 전용입니다 — 이 리뷰에서는 Intel Mac(x86_64)용 빌드를 찾지 못했습니다. 소스 코드에서 HilbertRaum을 직접 빌드할 수도 있습니다(README에 따르면 `git clone` 후 `npm ci`와 `npm run dev`; 빌드에는 Node.js 22.12 이상이 필요하며, 이미 빌드된 앱을 실행하는 데는 필요하지 않습니다). 다른 로컬 모델 도구와 마찬가지로 실제 사용성은 이후 다운로드하는 채팅 모델에 따라 달라집니다 — HilbertRaum 자체는 8GB RAM이 최소 요구 사항이지만, 특정 모델의 메모리 요구 사항은 그 모델 고유의 별도 제약입니다.',
+        note: '현재 릴리스 자산의 macOS 빌드는 Apple Silicon(arm64) 전용입니다 — 이 리뷰에서는 Intel Mac(x86_64)용 빌드를 찾지 못했습니다. 소스 코드에서 HilbertRaum을 직접 빌드할 수도 있습니다(README에 따르면 `git clone` 후 `npm ci`와 `npm run dev`; 빌드에는 Node.js 22.12 이상이 필요하며, 이미 빌드된 앱을 실행하는 데는 필요하지 않습니다). 다른 로컬 모델 도구와 마찬가지로 실제 사용성은 이후 다운로드하는 채팅 모델에 따라 달라집니다 — HilbertRaum 자체는 8GB RAM이 최소 요구 사항이지만, 특정 모델의 메모리 요구 사항은 그 모델 고유의 별도 제약입니다. README에 따르면 미리 빌드된 Windows 및 macOS 버전은 현재 서명되어 있지 않습니다. Windows SmartScreen에 "Windows의 PC 보호" 메시지가 표시될 수 있고(추가 정보, 실행), macOS에서는 개인정보 보호 및 보안에서 "그래도 열기"가 필요할 수 있습니다.',
       },
       pricing: {
         id: 'pricing-license',
         title: 'HilbertRaum 가격 및 라이선스',
-        content: '**HilbertRaum에는 유료 등급이 없습니다.** [hilbertraum.ai](https://hilbertraum.ai)에는 가격 페이지가 없으며, 애플리케이션의 [GitHub LICENSE 파일](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)은 GPL-3.0-or-later로, 일부 "무료" 기능이 아니라 애플리케이션 전체에 적용됩니다.',
+        content: '**HilbertRaum 소프트웨어에는 유료 등급이 없습니다.** 앱의 [GitHub LICENSE 파일](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)은 GPL-3.0-or-later이며 "무료" 기능의 일부가 아니라 앱 전체에 적용됩니다. [hilbertraum.ai](https://hilbertraum.ai)는 앱과 핵심 모델이 담긴 USB인 HilbertRaum AI Kit를 별도로 소개하며, 해당 페이지에 따르면 출시 가격은 대기 명단 회원에게 먼저 안내됩니다.',
         items: [
           '구독 없음, 유료 등급 없음, HilbertRaum 자체가 부과하는 사용 제한 없음',
           '앱을 사용하는 데 계정이나 가입이 필요 없음',
@@ -2239,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '채팅 모델 가중치는 별도로 다운로드되며 HilbertRaum 자체 라이선스의 적용을 받지 않습니다 — README는 이들이 주로 Apache-2.0 라이선스라고 밝히고 있지만, 상업적으로 사용하기 전에는 반드시 해당 모델의 라이선스를 확인하세요',
           'README에는 "HilbertRaum"과 그 로고가 상표라고 명시되어 있으며, 포크는 별도의 브랜딩을 사용해야 한다는 안내가 있습니다',
         ],
-        note: '이 리뷰는 위에 명시된 확인 날짜 기준으로 hilbertraum.ai나 GitHub 저장소 어디에서도 유료 등급, 구독, 또는 엔터프라이즈 가격 정책의 증거를 찾지 못했습니다. 향후 릴리스에서 이것이 바뀐다면, 이 리뷰가 아니라 공식 [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) 페이지와 [hilbertraum.ai](https://hilbertraum.ai)를 신뢰할 수 있는 출처로 삼으세요. HilbertRaum 제작자는 직접 설정하고 싶지 않은 사용자를 위해, 검증된 모델이 미리 설치된 별매 USB 스틱도 준비하고 있습니다. 동일한 무료 오픈소스 앱을 사용하며, 가격은 소프트웨어와 별도로 책정됩니다. 대기자 명단은 [hilbertraum.ai](https://hilbertraum.ai)에서 신청할 수 있지만, 이 리뷰 시점에는 아직 구매할 수 없습니다.',
+        note: '이 리뷰는 hilbertraum.ai와 GitHub 저장소 어디에서도 소프트웨어의 유료 등급, 구독, 기업용 가격을 찾지 못했습니다. 가격이 있는 유일한 제품은 별도의 HilbertRaum AI Kit이며, README에 따르면 테스트된 하드웨어와 사전 설치된 모델이 담긴 사전 구성 드라이브로, 같은 무료 오픈소스 앱을 실행하고 아직 준비 중이며 대기 명단이 [hilbertraum.ai](https://hilbertraum.ai)에 있습니다. 법적 고지(Imprint)는 현재 웹사이트를 통해 판매되는 것은 없으며 표시된 가격은 구속력 없는 예고라고 밝힙니다. 변경되면 이 리뷰가 아니라 공식 [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) 페이지와 [hilbertraum.ai](https://hilbertraum.ai)를 기준으로 삼으세요.',
       },
       fromTheMaker: {
         id: 'from-the-maker',
@@ -2270,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '다음의 경우에는 기다리거나 다른 대안을 찾으세요',
             list: [
-              '크고 자리 잡은 사용자 커뮤니티와 플러그인 생태계를 갖춘 채팅 클라이언트를 원하는 경우 — HilbertRaum의 GitHub 저장소는 이 리뷰 시점 기준 약 80개의 스타를 보유하며, 이는 Jan이나 GPT4All 같은 더 자리 잡은 도구들의 일부에 불과합니다',
+              '크고 자리 잡은 사용자 커뮤니티와 플러그인 생태계를 갖춘 채팅 클라이언트를 원하는 경우 — HilbertRaum의 GitHub 저장소는 이 리뷰 시점 기준 ' + st.ko('hilbertraum') + '개의 스타를 보유하며, 이는 Jan이나 GPT4All 같은 더 자리 잡은 도구들의 일부에 불과합니다',
               '같은 앱 안에서 클라우드 모델과의 내장 연결(예: 본인의 OpenAI 또는 Anthropic API 키)이 필요한 경우 — 이 리뷰에서는 해당 기능에 대한 문서를 찾지 못했습니다. HilbertRaum의 오프라인 보호 기능은 클라우드 폴백을 명시적으로 차단하도록 설계되어 있습니다',
               'Intel Mac 빌드가 필요한 경우 — 현재 릴리스는 Apple Silicon(arm64)용 macOS 빌드만 제공합니다',
               '전용 모바일 앱이 필요한 경우 — HilbertRaum은 Windows, macOS, Linux 전용 데스크톱 애플리케이션입니다',
@@ -2306,7 +2313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '오해 3: 크고 기존에 형성된 커뮤니티나 오랜 실적을 기대하는 것',
-            content: 'HilbertRaum의 GitHub 저장소는 이 리뷰의 게시일 기준 약 80개의 스타와 5개의 포크를 보여주며, 이는 Jan이나 GPT4All 같은 이 카테고리의 더 자리 잡은 도구와 비교하면 신생 프로젝트입니다. 이것이 소프트웨어가 작동하지 않는다는 의미는 아니지만, 서드파티 문서가 적고, 커뮤니티의 문제 해결 스레드도 적으며, 평가할 수 있는 실적 기간도 더 짧다는 것을 의미합니다.',
+            content: 'HilbertRaum의 GitHub 저장소는 이 리뷰 시점 기준 ' + st.ko('hilbertraum') + '개의 스타와 14개의 포크를 보여주며, 이는 Jan이나 GPT4All 같은 이 카테고리의 더 자리 잡은 도구와 비교하면 신생 프로젝트입니다. 이것이 소프트웨어가 작동하지 않는다는 의미는 아니지만, 서드파티 문서가 적고, 커뮤니티의 문제 해결 스레드도 적으며, 평가할 수 있는 실적 기간도 더 짧다는 것을 의미합니다.',
           },
           {
             title: '오해 4: HilbertRaum도 Jan처럼 클라우드 모델에 연결할 수 있다고 생각하는 것',
@@ -2318,17 +2325,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: 'HilbertRaum이란 무엇입니까?', a: 'HilbertRaum([hilbertraum.ai](https://hilbertraum.ai), 소스 코드는 [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))은 자신의 컴퓨터에서 AI 채팅과 문서 질의응답을 완전히 오프라인으로 실행하는 무료 오픈소스 휴대용 데스크톱 앱입니다.' },
-          { q: 'HilbertRaum은 무료입니까?', a: '네. hilbertraum.ai에는 가격 페이지가 없으며, [GitHub LICENSE 파일](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)(GPL-3.0-or-later)이 애플리케이션 전체에 적용되고, 이 리뷰에서는 유료 등급을 찾지 못했습니다.' },
+          { q: 'HilbertRaum이란 무엇입니까?', a: 'HilbertRaum([hilbertraum.ai](https://hilbertraum.ai), 소스는 [github.com/HilbertraumAI/HilbertRaum](https://github.com/HilbertraumAI/HilbertRaum))은 엔진과 모델을 내려받은 뒤에는 오프라인으로 내 컴퓨터에서 AI 채팅과 문서 질의응답을 실행하는 무료 오픈소스 휴대용 데스크톱 앱입니다.' },
+          { q: 'HilbertRaum은 무료입니까?', a: '예. [GitHub LICENSE 파일](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)(GPL-3.0-or-later)이 앱 전체에 적용되며, 이 리뷰는 소프트웨어의 유료 등급을 찾지 못했습니다. 가격이 있는 유일한 제품은 별도로 예고된 HilbertRaum AI Kit 하드웨어입니다.' },
           { q: 'HilbertRaum은 어떤 라이선스를 사용합니까?', a: '[공식 LICENSE 파일](https://github.com/HilbertraumAI/HilbertRaum/blob/master/LICENSE)에 따르면 GPL-3.0-or-later입니다. 이는 카피레프트 라이선스로, MIT나 Apache 2.0 같은 허용적 라이선스와는 다릅니다 — GPL 라이선스 소프트웨어의 재배포에 대해 조직 차원의 특정 요구 사항이 있다면 전체 텍스트를 읽어 보세요.' },
           { q: 'HilbertRaum은 정말로 설치 없이 USB 드라이브에서 실행됩니까?', a: '네, 공식 README에 따르면 그렇습니다. USB 드라이브나 외장 디스크에 프로젝트의 `prepare-drive` 설정 스크립트를 실행하면 해당 드라이브에 앱, 모델, AES-256-GCM으로 암호화된 작업 공간이 배치되며, 이후 각 기기에서 별도의 설치 단계 없이 지원되는 기기 간에 이동할 수 있습니다.' },
           { q: 'HilbertRaum은 제 문서에 대한 질문에 답할 수 있습니까?', a: '네. HilbertRaum은 PDF, Word 파일, 일반 텍스트를 가져와 하이브리드 검색과 재순위화를 사용해 관련 질문에 답변할 수 있으며, 구체적인 출처 구절에 대한 인용도 함께 제공됩니다.' },
           { q: 'HilbertRaum에는 GPU가 필요합니까?', a: '아니요. GPU는 선택 사항입니다. HilbertRaum의 README는 CPU만으로 작동하는 것을 완전히 지원되는 방식으로 문서화하고 있으며, 명시된 최소 요구 사항은 8GB RAM입니다. GPU는 추론 속도를 높여 주지만 필요하지는 않습니다.' },
           { q: 'HilbertRaum은 어떤 플랫폼을 지원합니까?', a: '공식 [GitHub Releases](https://github.com/HilbertraumAI/HilbertRaum/releases) 페이지에 따르면 Windows, macOS(Apple Silicon 전용 — 현재 릴리스 자산에서는 Intel Mac 빌드를 찾지 못함), Linux입니다.' },
-          { q: 'HilbertRaum은 클라우드로 데이터를 전송합니까?', a: '아니요, 설계상 그렇지 않습니다. 프로젝트의 README는 클라우드 폴백, 웹 검색 통합, 원격 측정을 차단하고 애플리케이션이 연결이 끊긴 상태로 실행되는 동안 모든 연결 시도를 기록하는 오프라인 보호 기능을 설명합니다.' },
+          { q: 'HilbertRaum은 클라우드로 데이터를 전송합니까?', a: '프로젝트 README에 따르면 아니요. 클라우드 대체 경로, 웹 검색 연동, 텔레메트리를 차단하고 연결이 끊긴 상태에서 실행될 때의 모든 연결 시도를 기록하는 오프라인 가드를 설명합니다. 다만 앱은 엔진과 모델을 내려받으며, 각각 사용자가 확인한 뒤에만 내려받습니다.' },
           { q: '오프라인 위키백과(Knowledge Packs) 기능은 무엇입니까?', a: 'HilbertRaum은 프로젝트 문서에 따르면 약 100개 언어로 제공되는 Kiwix 형식(ZIM)의 위키백과 아카이브를 선택적으로 불러와, 인터넷 연결 없이 자신의 문서와 함께 조회할 수 있습니다.' },
-          { q: 'HilbertRaum의 현재 버전은 무엇입니까?', a: '[공식 GitHub Releases 페이지](https://github.com/HilbertraumAI/HilbertRaum/releases)에 따르면 버전 0.1.61이며, 2026년 9월 25일에 확인되었습니다. 이 리뷰의 게시일 이후에 출시된 내용은 해당 페이지에서 직접 확인하세요.' },
-          { q: '바로 쓸 수 있게 완성된 HilbertRaum USB 스틱을 구매할 수 있나요?', a: '이 리뷰 기준으로는 아직 불가능합니다. 제작자는 직접 설정하고 싶지 않은 사용자를 위해, 검증된 모델이 미리 설치된 별매 USB 스틱을 준비하고 있습니다 — 대기자 명단 링크는 위의 HilbertRaum 가격 및 라이선스를 참고하세요. 무료 다운로드 버전은 어느 경우든 동일한 오픈소스 앱입니다.' },
+          { q: 'HilbertRaum의 현재 버전은 무엇입니까?', a: '버전 0.1.66(2026년 11월 21일 릴리스)이며, [공식 GitHub Releases 페이지](https://github.com/HilbertraumAI/HilbertRaum/releases)에 따라 2026년 12월 15일에 확인했습니다. 저장소는 2026년 12월 14일에 마지막으로 업데이트되었습니다. 이후 릴리스는 해당 페이지에서 직접 확인하세요.' },
+          { q: '바로 쓸 수 있게 완성된 HilbertRaum USB 스틱을 구매할 수 있나요?', a: '이 리뷰 시점에는 아직 없습니다. 개발사는 테스트된 하드웨어와 사전 설치된 모델이 담긴 사전 구성 USB 드라이브 HilbertRaum AI Kit를 예고했으며, [hilbertraum.ai](https://hilbertraum.ai)에 대기 명단이 열려 있고 출시 때 명단 회원에게 가격이 안내됩니다. 무료 다운로드는 어느 경우든 같은 오픈소스 앱입니다.' },
         ],
       },
       sources: {

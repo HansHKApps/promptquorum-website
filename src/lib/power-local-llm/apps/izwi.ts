@@ -17,18 +17,18 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'], // macOS (Metal-accelerated on Apple Silicon, CPU fallback), Linux and Windows builds are CPU-only by default, CUDA via Docker/source — verified 2026-09-18
   worksWith: ['Whisper', 'Qwen3-TTS', 'Kokoro', 'Parakeet'],
   engine: 'builtin',
-  license: 'MIT',
+  license: 'Apache-2.0', // README + LICENSE + GitHub API read 2026-12-15 (was recorded as MIT)
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // supports many interchangeable TTS/ASR model families (Qwen3-TTS, Kokoro, Whisper, Parakeet, etc.) with Metal acceleration on Apple Silicon and CPU-only Linux/Windows builds by default — no single documented hardware floor, verified 2026-09-18
-  stars: 383, // github.com/izwi-ai/izwi, verified via GitHub API 2026-09-18
+  stars: 515, // github.com/izwi-ai/izwi, verified via GitHub API 2026-12-15
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['audio'],
   url: 'github.com/izwi-ai/izwi',
   installEffort: 'installer', // see InstallEffortKey in ./types.ts
-  installEvidence: 'GitHub Releases v0.1.0-beta-17 (pre-release) ships Izwi_0.1.0-beta-17_aarch64.dmg, _x64-setup.exe, _amd64.AppImage and _amd64.deb. checked 2026-10-09',
+  installEvidence: 'GitHub Releases v0.2.0 ships Izwi_0.2.0_aarch64.dmg, _x64-setup.exe, _amd64.AppImage and _amd64.deb (unsigned builds per README). checked 2026-12-15',
   reviewSlug: 'izwi-review', // dedicated PromptQuorum review — added 2026-09-19
-  pqReview: { date: '2026-09-20', version: 'v0.1.0-beta-17', versionSourceUrl: 'https://github.com/izwi-ai/izwi/releases/tag/v0.1.0-beta-17' },
+  pqReview: { date: '2026-12-15', version: 'v0.2.0', versionSourceUrl: 'https://github.com/izwi-ai/izwi/releases/tag/v0.2.0' },
   tagline: {
     en: 'Local-first voice AI runtime for transcription, speaker diarization, text-to-speech, and voice cloning with an OpenAI-compatible API',
     de: 'Lokal-first Voice-AI-Laufzeitumgebung für Transkription, Sprecher-Diarisierung, Text-zu-Sprache und Stimmenklonung mit OpenAI-kompatibler API',
@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { voiceCloning: true, realtime: true, speakerLabels: true, cpuUsable: true, apiServer: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-11', // GitHub API: pushed_at 2026-12-11, release v0.2.0 2026-12-10, read 2026-12-15 (stale warning OFF)
   lastUpstreamUpdateSource: 'https://github.com/izwi-ai/izwi',
 }

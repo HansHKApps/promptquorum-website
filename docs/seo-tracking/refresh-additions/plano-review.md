@@ -1,0 +1,134 @@
+
+## 2026-12-15 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- Plano ([github.com/katanemo/plano](https://github.com/katanemo/plano)) is a free, open-source, Apache-2.0-licensed AI-native proxy server and data plane, built on [Envoy](https://envoyproxy.io) by Envoy's own core contributors, and developed by Katanemo. It centralizes the "hidden middleware" that a
+- Plano is a free, open-source, Envoy-based AI proxy with ${st.en('plano', 'plus')} GitHub stars. Here is how its LLM routing, observability, and guardrails work, and who it fits.
+- Over ${st.en('plano', 'bare')} GitHub stars and 500+ forks as of this review
+- Plano is a free, open-source (Apache 2.0), Envoy-based AI-native proxy server and data plane, developed by Katanemo, with over ${st.en('plano', 'bare')} GitHub stars, that adds LLM routing, agent orchestration, observability, and guardrails to agentic applications outside your application code.
+- Over ${st.en('plano', 'bare')} GitHub stars and 500+ forks as of this review
+- Scale: over ${st.en('plano', 'bare')} GitHub stars, 500+ forks, and 162 open issues as of this review
+- v0.4.36 — August 19, 2026
+- Per the release notes, this release removed 60 seconds of garbage-collection slack from the session cache TTL.
+- v0.4.37 — September 28, 2026
+- Per the release notes, this release refreshed the provider model lists (filtering out non-text models) and made agentic-signals analysis incremental, with constant-time loop detection.
+- v0.4.38 — October 24, 2026
+- Per the release notes, this release updated the bundled Envoy to v1.37.8 to address a Brotli decompressor CVE and fixed extraction of intermediate agent text. v0.4.39 followed on the same day with a lint fix.
+- v0.4.40 — November 30, 2026: Most recent tagged release as of this review
+- Per the release notes, this release moved user-prompt logging to debug level and hardened the internal LLM egress listener so that it requires a provider hint. Check the [releases page](https://github.com/katanemo/plano/releases) directly for anything newer.
+- Version numbers and dates above come from Plano's [GitHub releases page](https://github.com/katanemo/plano/releases) and repository metadata — check that page directly for anything shipped after this review's publish date. Plano's GitHub repository shows roughly ${st.en('plano', 'bare')} stars and 5
+- The canonical, actively maintained source code repository, Apache 2.0 licensed, with over ${st.en('plano', 'bare')} stars.
+- Plano ([github.com/katanemo/plano](https://github.com/katanemo/plano)) ist ein kostenloser, quelloffener, Apache-2.0-lizenzierter KI-nativer Proxy-Server und Data Plane, aufgebaut auf [Envoy](https://envoyproxy.io) von Envoys eigenen Kern-Contributors und entwickelt von Katanemo. Er zentralisiert di
+- Plano ist ein kostenloser, quelloffener, Envoy-basierter KI-Proxy mit über ${st.de('plano', 'bare')} GitHub-Stars. So funktionieren LLM-Routing, Observability und Guardrails, und dafür eignet es sich.
+- Über ${st.de('plano', 'bare')} GitHub-Stars und 500+ Forks zum Zeitpunkt dieser Review
+- Plano ist ein kostenloser, quelloffener (Apache 2.0), Envoy-basierter KI-nativer Proxy-Server und Data Plane, entwickelt von Katanemo, mit über ${st.de('plano', 'bare')} GitHub-Stars, der agentenbasierten Anwendungen LLM-Routing, Agent-Orchestrierung, Observability und Guardrails außerhalb des Anwen
+- Über ${st.de('plano', 'bare')} GitHub-Stars und 500+ Forks zum Zeitpunkt dieser Review
+- Umfang: über ${st.de('plano', 'bare')} GitHub-Stars, 500+ Forks und 162 offene Issues zum Zeitpunkt dieser Review
+- v0.4.36 — 19. August 2026
+- Laut den Release-Notes entfernte dieses Release 60 Sekunden Garbage-Collection-Puffer aus der TTL des Session-Caches.
+- v0.4.37 — 28. September 2026
+- Laut den Release-Notes aktualisierte dieses Release die Modelllisten der Anbieter (nicht-textbasierte Modelle werden herausgefiltert) und machte die Analyse der Agentic Signals inkrementell, mit Schleifenerkennung in konstanter Zeit.
+- v0.4.38 — 24. Oktober 2026
+- Laut den Release-Notes aktualisierte dieses Release das mitgelieferte Envoy auf v1.37.8, um eine CVE im Brotli-Dekompressor zu beheben, und korrigierte die Extraktion von Zwischentext der Agenten. v0.4.39 folgte am selben Tag mit einem Lint-Fix.
+- v0.4.40 — 30. November 2026: aktuellstes getaggtes Release zum Zeitpunkt dieser Review
+- Laut den Release-Notes verlegte dieses Release das Logging von Nutzer-Prompts auf Debug-Ebene und härtete den internen LLM-Egress-Listener, sodass er einen Provider-Hinweis verlangt. Prüfen Sie die [Releases-Seite](https://github.com/katanemo/plano/releases) direkt für alles, was danach erschienen i
+- Versionsnummern und Daten stammen von Planos [GitHub-Releases-Seite](https://github.com/katanemo/plano/releases) und den Repository-Metadaten — prüfen Sie diese Seite direkt für alles, was nach dem Veröffentlichungsdatum dieser Review erschienen ist. Planos GitHub-Repository zeigt rund ${st.de('plan
+- Das kanonische, aktiv gepflegte Quellcode-Repository, Apache-2.0-lizenziert, mit über ${st.de('plano', 'bare')} Stars.
+- Plano ([github.com/katanemo/plano](https://github.com/katanemo/plano)) est un serveur proxy et plan de données IA-natif, gratuit, open source et sous licence Apache 2.0, construit sur [Envoy](https://envoyproxy.io) par les contributeurs principaux d'Envoy eux-mêmes, et développé par Katanemo. Il cen
+- Plano est un proxy IA gratuit, open source, basé sur Envoy, avec plus de ${st.fr('plano', 'bare')} étoiles GitHub. Voici comment fonctionnent son routage LLM, son observabilité et ses garde-fous, et à qui il convient.
+- Plus de ${st.fr('plano', 'bare')} étoiles GitHub et 500+ forks au moment de cette revue
+- Plano est un serveur proxy et plan de données IA-natif, gratuit, open source (Apache 2.0), basé sur Envoy, développé par Katanemo, avec plus de ${st.fr('plano', 'bare')} étoiles GitHub, qui ajoute le routage LLM, l'orchestration d'agents, l'observabilité et des garde-fous aux applications agentiques
+- Plus de ${st.fr('plano', 'bare')} étoiles GitHub et 500+ forks au moment de cette revue
+- Ampleur : plus de ${st.fr('plano', 'bare')} étoiles GitHub, 500+ forks et 162 issues ouvertes au moment de cette revue
+- D\'après les notes de version, cette version a retiré 60 secondes de marge de ramasse-miettes du TTL du cache de session.
+- v0.4.37 — 28 septembre 2026
+- D\'après les notes de version, cette version a actualisé les listes de modèles des fournisseurs (en filtrant les modèles non textuels) et rendu l\'analyse des signaux agentiques incrémentale, avec une détection de boucles en temps constant.
+- v0.4.38 — 24 octobre 2026
+- D\'après les notes de version, cette version a mis à jour l\'Envoy embarqué en v1.37.8 pour corriger une CVE du décompresseur Brotli et corrigé l\'extraction du texte intermédiaire des agents. La v0.4.39 a suivi le même jour avec un correctif de lint.
+- v0.4.40 — 30 novembre 2026 : version taguée la plus récente au moment de cette revue
+- D\'après les notes de version, cette version a déplacé la journalisation des prompts utilisateur au niveau debug et durci l\'écouteur de sortie LLM interne, qui exige désormais une indication de fournisseur. Consultez directement la [page des releases](https://github.com/katanemo/plano/releases) pou
+- Les numéros de version et les dates proviennent de la [page des releases GitHub](https://github.com/katanemo/plano/releases) et des métadonnées du dépôt de Plano — consultez directement cette page pour tout ce qui a été publié après la date de publication de cette revue. Le dépôt GitHub de Plano aff
+- Le dépôt de code source canonique et activement maintenu, sous licence Apache 2.0, avec plus de ${st.fr('plano', 'bare')} étoiles.
+- Plano（[github.com/katanemo/plano](https://github.com/katanemo/plano)）は、Envoy自身のコアコントリビューターによって[Envoy](https://envoyproxy.io)上に構築され、Katanemoが開発した、無料・オープンソース・Apache 2.0ライセンスのAIネイティブなプロキシサーバー兼データプレーンです。エージェント型アプリケーションが本来コードベースごとに再実装する「隠れたミドルウェア」——エージェントのルーティングとオーケストレーション、LLMモデルのルーティング、可観測性シグナルとトレース、安全性
+- PlanoはGitHubスター${st.ja('plano', 'bare')}以上を持つ、無料・オープンソースのEnvoyベースAIプロキシです。LLMルーティング、可観測性、ガードレールの仕組みと、誰に向いているかを解説します。
+- このレビュー時点でGitHubスター${st.ja('plano', 'bare')}以上、フォーク500以上
+- Planoは、Katanemoが開発した、GitHubスター${st.ja('plano', 'bare')}以上を持つ無料・オープンソース（Apache 2.0）のEnvoyベースAIネイティブプロキシサーバー兼データプレーンで、アプリケーションコードの外側でエージェント型アプリケーションにLLMルーティング、エージェントオーケストレーション、可観測性、ガードレールを追加します。
+- このレビュー時点でGitHubスター${st.ja('plano', 'bare')}以上、フォーク500以上
+- 規模: このレビュー時点でGitHubスター${st.ja('plano', 'bare')}以上、フォーク500以上、オープンイシュー162件
+- リリースノートによれば、このリリースではセッションキャッシュのTTLから60秒分のGC余裕が取り除かれました。
+- リリースノートによれば、このリリースでプロバイダーのモデル一覧が更新され（テキスト以外のモデルは除外）、エージェントシグナルの分析が増分処理になり、ループ検出が定数時間になりました。
+- リリースノートによれば、このリリースでは同梱のEnvoyをv1.37.8に更新してBrotliデコンプレッサーのCVEに対処し、エージェントの中間テキストの抽出を修正しました。同日にv0.4.39がlint修正として続きました。
+- v0.4.40 — 2026年11月30日: このレビュー時点で最新のタグ付きリリース
+- リリースノートによれば、このリリースではユーザープロンプトのログをデバッグレベルに移し、内部のLLMエグレスリスナーがプロバイダーのヒントを必須とするよう強化しました。これ以降に出たものについては、[リリースページ](https://github.com/katanemo/plano/releases)を直接確認してください。
+- バージョン番号と日付はPlanoの[GitHubリリースページ](https://github.com/katanemo/plano/releases)とリポジトリのメタデータに基づきます。このレビューの公開日以降に出たものについては、そのページを直接確認してください。PlanoのGitHubリポジトリはスター約${st.ja('plano', 'bare')}、フォーク約510を示しています。
+- Apache 2.0ライセンスの、正式で活発に保守されているソースコードリポジトリ。スターは${st.ja('plano', 'bare')}以上。
+- Plano（[github.com/katanemo/plano](https://github.com/katanemo/plano)）是一款免费、开源、Apache 2.0许可的AI原生代理服务器和数据平面，由Envoy自身的核心贡献者基于[Envoy](https://envoyproxy.io)构建，由Katanemo开发。它将智能体应用原本需要在每个代码库中重复实现的"隐藏中间件"——智能体路由与编排、LLM模型路由、可观测性信号与追踪、以及用于安全和内容审核的护栏过滤器——集中到一处，GitHub星标已超过${st.zh('plano', 'bare')}。本评测介绍Plano实际
+- Plano是一款免费开源、基于Envoy的AI代理，GitHub星标超过${st.zh('plano', 'bare')}。本文介绍其LLM路由、可观测性和护栏的工作原理，以及适合哪些人使用。
+- 截至本评测时，GitHub星标超过${st.zh('plano', 'bare')}，fork超过500
+- Plano是一款免费、开源（Apache 2.0）、基于Envoy的AI原生代理服务器和数据平面，由Katanemo开发，GitHub星标超过${st.zh('plano', 'bare')}，能在应用代码之外为智能体应用增加LLM路由、智能体编排、可观测性和护栏。
+- 截至本评测时，GitHub星标超过${st.zh('plano', 'bare')}，fork超过500
+- 规模：截至本评测时，GitHub星标超过${st.zh('plano', 'bare')}，fork超过500，开放问题162个
+- 据发布说明，该版本从会话缓存TTL中移除了60秒的垃圾回收余量。
+- 据发布说明，该版本更新了各提供商的模型列表（过滤掉非文本模型），并将智能体信号分析改为增量方式，循环检测达到常数时间。
+- 据发布说明，该版本将内置的Envoy更新到v1.37.8，以修复Brotli解压器的一个CVE，并修复了智能体中间文本的提取。同一天发布的v0.4.39是一次lint修复。
+- v0.4.40 — 2026年11月30日：截至本评测的最新标记版本
+- 据发布说明，该版本将用户提示词日志调整到调试级别，并加固了内部LLM出口监听器，使其要求提供商提示。对于之后发布的内容，请直接查看[发布页面](https://github.com/katanemo/plano/releases)。
+- 版本号和日期来自Plano的[GitHub发布页面](https://github.com/katanemo/plano/releases)及仓库元数据——对于本评测发布日期之后发布的内容，请直接查看该页面。Plano的GitHub仓库显示约${st.zh('plano', 'bare')}个星标和510个fork。
+- Apache 2.0许可、权威且积极维护的源代码仓库，星标超过${st.zh('plano', 'bare')}。
+- Plano ([github.com/katanemo/plano](https://github.com/katanemo/plano)) es un servidor proxy y plano de datos nativo de IA, gratuito, de código abierto y con licencia Apache 2.0, construido sobre [Envoy](https://envoyproxy.io) por los propios colaboradores principales de Envoy, y desarrollado por Kat
+- Plano es un proxy de IA gratuito, de código abierto y basado en Envoy, con más de ${st.es('plano', 'bare')} estrellas en GitHub. Así funcionan su enrutamiento de LLM, observabilidad y barreras de protección, y a quién le conviene.
+- Más de ${st.es('plano', 'bare')} estrellas en GitHub y 500+ forks al momento de esta reseña
+- Plano es un servidor proxy y plano de datos nativo de IA, gratuito y de código abierto (Apache 2.0), basado en Envoy, desarrollado por Katanemo, con más de ${st.es('plano', 'bare')} estrellas en GitHub, que añade enrutamiento de LLM, orquestación de agentes, observabilidad y barreras de protección a
+- Más de ${st.es('plano', 'bare')} estrellas en GitHub y 500+ forks al momento de esta reseña
+- Escala: más de ${st.es('plano', 'bare')} estrellas en GitHub, 500+ forks y 162 issues abiertas al momento de esta reseña
+- v0.4.36 — 19 de agosto de 2026
+- Según las notas de versión, esta versión eliminó 60 segundos de margen de recolección de basura del TTL de la caché de sesión.
+- v0.4.37 — 28 de septiembre de 2026
+- Según las notas de versión, esta versión actualizó las listas de modelos de los proveedores (filtrando los modelos no textuales) e hizo incremental el análisis de señales agénticas, con detección de bucles en tiempo constante.
+- v0.4.38 — 24 de octubre de 2026
+- Según las notas de versión, esta versión actualizó el Envoy incluido a la v1.37.8 para corregir una CVE del descompresor Brotli y arregló la extracción del texto intermedio de los agentes. La v0.4.39 siguió el mismo día con una corrección de lint.
+- v0.4.40 — 30 de noviembre de 2026: la versión etiquetada más reciente al momento de esta reseña
+- Según las notas de versión, esta versión movió el registro de los prompts de usuario al nivel debug y reforzó el listener de salida LLM interno para que exija una pista de proveedor. Consulta directamente la [página de releases](https://github.com/katanemo/plano/releases) para cualquier versión post
+- Los números de versión y las fechas provienen de la [página de releases de GitHub](https://github.com/katanemo/plano/releases) de Plano y de los metadatos del repositorio; consulta esa página directamente para todo lo publicado después de la fecha de esta reseña. El repositorio de GitHub de Plano mu
+- El repositorio de código fuente canónico y activamente mantenido, con licencia Apache 2.0, con más de ${st.es('plano', 'bare')} estrellas.
+- Plano ([github.com/katanemo/plano](https://github.com/katanemo/plano)) é um servidor proxy e data plane nativo de IA, gratuito, de código aberto e licenciado sob Apache 2.0, construído sobre o [Envoy](https://envoyproxy.io) pelos próprios contribuidores principais do Envoy, e desenvolvido pela Katan
+- O Plano é um proxy de IA gratuito, de código aberto e baseado em Envoy, com mais de ${st.pt('plano', 'bare')} estrelas no GitHub. Veja como funcionam seu roteamento de LLM, observabilidade e guardrails, e para quem ele é indicado.
+- Mais de ${st.pt('plano', 'bare')} estrelas no GitHub e 500+ forks no momento desta análise
+- O Plano é um servidor proxy e data plane nativo de IA, gratuito e de código aberto (Apache 2.0), baseado em Envoy, desenvolvido pela Katanemo, com mais de ${st.pt('plano', 'bare')} estrelas no GitHub, que adiciona roteamento de LLM, orquestração de agentes, observabilidade e guardrails a aplicações 
+- Mais de ${st.pt('plano', 'bare')} estrelas no GitHub e 500+ forks no momento desta análise
+- Escala: mais de ${st.pt('plano', 'bare')} estrelas no GitHub, 500+ forks e 162 issues abertas no momento desta análise
+- v0.4.36 — 19 de agosto de 2026
+- Segundo as notas de versão, esta versão removeu 60 segundos de folga de coleta de lixo do TTL do cache de sessão.
+- v0.4.37 — 28 de setembro de 2026
+- Segundo as notas de versão, esta versão atualizou as listas de modelos dos provedores (filtrando modelos que não são de texto) e tornou incremental a análise de sinais agênticos, com detecção de loops em tempo constante.
+- v0.4.38 — 24 de outubro de 2026
+- Segundo as notas de versão, esta versão atualizou o Envoy incluído para a v1.37.8 para corrigir uma CVE do descompressor Brotli e corrigiu a extração do texto intermediário dos agentes. A v0.4.39 veio no mesmo dia com uma correção de lint.
+- v0.4.40 — 30 de novembro de 2026: versão com tag mais recente no momento desta análise
+- Segundo as notas de versão, esta versão moveu o registro dos prompts de usuário para o nível debug e reforçou o listener de saída de LLM interno para que exija uma indicação de provedor. Confira diretamente a [página de releases](https://github.com/katanemo/plano/releases) para versões mais novas.
+- Os números de versão e as datas vêm da [página de releases do GitHub](https://github.com/katanemo/plano/releases) do Plano e dos metadados do repositório — confira essa página diretamente para o que foi publicado após a data desta análise. O repositório do Plano no GitHub mostra cerca de ${st.pt('pl
+- O repositório de código-fonte canônico e ativamente mantido, licenciado sob Apache 2.0, com mais de ${st.pt('plano', 'bare')} estrelas.
+- Plano ([github.com/katanemo/plano](https://github.com/katanemo/plano)) هو خادم وكيل (proxy) ومستوى بيانات (data plane) أصلي للذكاء الاصطناعي، مجاني ومفتوح المصدر ومرخّص بموجب Apache 2.0، مبني على [Envoy](https://envoyproxy.io) بواسطة المساهمين الأساسيين في Envoy أنفسهم، وطورته شركة Katanemo. يقوم بت
+- Plano وكيل ذكاء اصطناعي مجاني ومفتوح المصدر قائم على Envoy بأكثر من ${st.ar('plano', 'bare')} نجمة على GitHub. إليك كيف يعمل توجيه LLM والمراقبة والحماية فيه، ومن يناسبه.
+- أكثر من ${st.ar('plano', 'bare')} نجمة على GitHub وأكثر من 500 fork حتى وقت كتابة هذه المراجعة
+- Plano خادم وكيل ومستوى بيانات أصلي للذكاء الاصطناعي، مجاني ومفتوح المصدر (Apache 2.0)، قائم على Envoy، طورته Katanemo، بأكثر من ${st.ar('plano', 'bare')} نجمة على GitHub، يضيف توجيه LLM وتنسيق الوكلاء والمراقبة والحماية للتطبيقات الوكيلية خارج شيفرة التطبيق.
+- أكثر من ${st.ar('plano', 'bare')} نجمة على GitHub وأكثر من 500 fork حتى وقت كتابة هذه المراجعة
+- الحجم: أكثر من ${st.ar('plano', 'bare')} نجمة على GitHub، وأكثر من 500 fork، و162 مشكلة (issue) مفتوحة حتى وقت كتابة هذه المراجعة
+- وفق ملاحظات الإصدار، أزال هذا الإصدار 60 ثانية من هامش جمع القمامة من مدة صلاحية (TTL) ذاكرة الجلسات المؤقتة.
+- وفق ملاحظات الإصدار، حدّث هذا الإصدار قوائم نماذج المزوّدين (مع استبعاد النماذج غير النصية) وجعل تحليل الإشارات الوكيلية تزايديًا مع اكتشاف الحلقات في زمن ثابت.
+- وفق ملاحظات الإصدار، حدّث هذا الإصدار Envoy المضمّن إلى v1.37.8 لمعالجة ثغرة CVE في مفكّك الضغط Brotli، وأصلح استخراج النص الوسيط للوكلاء. وتبعه v0.4.39 في اليوم نفسه بإصلاح lint.
+- v0.4.40 — 30 نوفمبر 2026: أحدث إصدار موسوم حتى وقت كتابة هذه المراجعة
+- وفق ملاحظات الإصدار، نقل هذا الإصدار تسجيل مطالبات المستخدمين إلى مستوى debug وشدّد حماية مستمع الخروج الداخلي لنماذج LLM بحيث يتطلب تلميح مزوّد. راجع [صفحة الإصدارات](https://github.com/katanemo/plano/releases) مباشرة لأي إصدار أحدث.
+- تأتي أرقام الإصدارات والتواريخ من [صفحة إصدارات GitHub](https://github.com/katanemo/plano/releases) الخاصة بـ Plano ومن بيانات المستودع الوصفية — راجع تلك الصفحة مباشرة لأي شيء صدر بعد تاريخ نشر هذه المراجعة. يُظهر مستودع Plano على GitHub نحو ${st.ar('plano', 'bare')} نجمة و510 fork.
+- مستودع الشفرة المصدرية الرسمي والمُصان بشكل نشط، مرخّص بموجب Apache 2.0، بأكثر من ${st.ar('plano', 'bare')} نجمة.
+- Plano([github.com/katanemo/plano](https://github.com/katanemo/plano))는 Envoy 자체 핵심 컨트리뷰터들이 [Envoy](https://envoyproxy.io) 위에 구축하고 Katanemo가 개발한, 무료·오픈소스·Apache 2.0 라이선스의 AI 네이티브 프록시 서버 겸 데이터 플레인입니다. 에이전트형 애플리케이션이 원래 코드베이스마다 다시 구현해야 했던 "숨겨진 미들웨어"——에이전트 라우팅 및 오케스트레이션, LLM 모델 라우팅, 관측 가능성 신호 및 트레이스, 안전성
+- Plano는 GitHub 스타 ${st.ko('plano', 'bare')}개 이상을 보유한 무료 오픈소스 Envoy 기반 AI 프록시입니다. LLM 라우팅, 관측 가능성, 가드레일이 어떻게 작동하는지, 누구에게 적합한지 설명합니다.
+- 이 리뷰 시점 기준 GitHub 스타 ${st.ko('plano', 'bare')}개 이상, 포크 500개 이상
+- Plano는 Katanemo가 개발한, GitHub 스타 ${st.ko('plano', 'bare')}개 이상을 보유한 무료 오픈소스(Apache 2.0) Envoy 기반 AI 네이티브 프록시 서버 겸 데이터 플레인으로, 애플리케이션 코드 바깥에서 에이전트형 애플리케이션에 LLM 라우팅, 에이전트 오케스트레이션, 관측 가능성, 가드레일을 추가합니다.
+- 이 리뷰 시점 기준 GitHub 스타 ${st.ko('plano', 'bare')}개 이상, 포크 500개 이상
+- 규모: 이 리뷰 시점 기준 GitHub 스타 ${st.ko('plano', 'bare')}개 이상, 포크 500개 이상, 오픈 이슈 162건
+- 릴리스 노트에 따르면 이 릴리스는 세션 캐시 TTL에서 60초의 가비지 컬렉션 여유분을 제거했습니다.
+- 릴리스 노트에 따르면 이 릴리스는 제공업체 모델 목록을 갱신하고(텍스트가 아닌 모델은 제외), 에이전트 시그널 분석을 증분 방식으로 바꾸어 루프 감지를 상수 시간으로 처리하도록 했습니다.
+- 릴리스 노트에 따르면 이 릴리스는 번들된 Envoy를 v1.37.8로 올려 Brotli 압축 해제기의 CVE를 해결하고, 에이전트 중간 텍스트 추출을 수정했습니다. 같은 날 v0.4.39가 lint 수정으로 이어졌습니다.
+- v0.4.40 — 2026년 11월 30일: 이 리뷰 시점 기준 최신 태그 릴리스
+- 릴리스 노트에 따르면 이 릴리스는 사용자 프롬프트 로그를 디버그 수준으로 옮기고, 내부 LLM 이그레스 리스너가 제공업체 힌트를 요구하도록 강화했습니다. 이후 나온 내용은 [릴리스 페이지](https://github.com/katanemo/plano/releases)에서 직접 확인하십시오.
+- 버전 번호와 날짜는 Plano의 [GitHub 릴리스 페이지](https://github.com/katanemo/plano/releases)와 저장소 메타데이터에서 가져왔습니다. 이 리뷰의 게시일 이후에 나온 내용은 해당 페이지에서 직접 확인하십시오. Plano의 GitHub 저장소는 약 ${st.ko('plano', 'bare')}개의 스타와 510개의 포크를 보여줍니다.
+- Apache 2.0 라이선스의, 정식이며 활발히 유지관리되는 소스 코드 저장소로 스타는 ${st.ko('plano', 'bare')}개 이상입니다.

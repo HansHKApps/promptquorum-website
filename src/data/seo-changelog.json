@@ -106350,9 +106350,34 @@
     }
   },
   {
-    "id": "23c97bf8-f483-45da-a0b3-23bda30327f6",
+    "id": "2ed5f4e0-be1a-4901-b565-8e520735cfc7",
+    "slug": "local-llms/open-webui-review",
+    "date": "2026-12-15T17:59:02.049Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "v0.13.3 / 0.12.x history, 22k forks",
+        "new": "v0.14.0, 0.13.x/0.14.0 features, WEBUI_SECRET_KEY + image tags, 23k forks (title/meta unchanged)"
+      }
+    ],
+    "queries": [
+      "open webui",
+      "openwebui",
+      "open web ui"
+    ],
+    "baseline": {
+      "position": 7.96,
+      "impressions": 18845,
+      "clicks": 37,
+      "ctr": 0.0019633855133987794,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5e410d7e-590b-4c0c-90f8-6790c341dce4",
     "slug": "power-local-llm/honey-llm-review",
-    "date": "2026-12-15T18:03:35.452Z",
+    "date": "2026-12-15T18:12:26.677Z",
     "fields": [
       {
         "field": "seoTitle(ja,zh,ar)+metaDescription(ar)",
