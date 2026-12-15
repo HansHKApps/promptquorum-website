@@ -106348,5 +106348,29 @@
       "t14": "2026-12-28",
       "t28": "2027-01-11"
     }
+  },
+  {
+    "id": "1f772e54-7823-49f8-9855-1a3fa0d1cec8",
+    "slug": "/zh/power-local-llm/ai-cutoutwerk-review",
+    "date": "2026-12-15T18:04:21.833Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AI CutoutWerk评测：iPhone和Mac上的离线AI抠图应用",
+        "new": "AI CutoutWerk评测：iPhone和Mac离线AI抠图"
+      }
+    ],
+    "reason": "Data-free review (GSC: 34 impressions/90d, no usable queries): zh seoTitle shortened 36->32 chars to meet locale budget; body refreshed to v1.1.1",
+    "queries": [
+      "ai cutoutwerk review"
+    ],
+    "baseline": {
+      "position": 10.5,
+      "impressions": 34,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-15"
+    },
+    "deployedAt": null
   }
 ]
