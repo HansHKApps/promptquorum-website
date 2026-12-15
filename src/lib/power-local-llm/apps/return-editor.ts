@@ -6,6 +6,7 @@
 // ($39/month or $390/year, 500 cloud actions per month) routes requests through an EU proxy to Anthropic; no Linux build yet.
 // The submission email's "Free = fully local, no account" and "Pro = $39/month" claims match the site. Model names
 // (Qwen3.5 9B, Granite 4.1 8B, GPT-OSS 20B, Bielik 11B v3) come from the home page. No public source repository.
+// 2026-12-15: re-verified against returneditor.ai (home, /download/, /changelog/, /security/, /privacy/ v2.9.0): latest release 1.6.1 dated 2026-11-03; Windows also via Microsoft Store; Pro still $39/month or $390/year; Counsel still waitlist-only; HQ per privacy policy §12 is Kraków, Poland (hqCountry not set: backfill rule).
 // 2026-10-16: the developer (Michał) reviewed the feature post for accuracy and sent a maker comment; added `founder` + `founderReviewedDate`.
 
 import type { ToolRecord } from './types'
@@ -32,7 +33,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence:
-    'returneditor.ai/download/ checked 2026-10-10: notarized .dmg for Apple Silicon (macOS 14+) and a signed per-user Windows 10/11 installer needing no admin rights; no terminal step.',
+    'returneditor.ai/download/ checked 2026-12-15: notarized .dmg for Apple Silicon (macOS 14+), a Microsoft Store listing and a signed per-user Windows 10/11 .exe installer needing no admin rights; no terminal step.',
   tagline: {
     en: 'Desktop document editor for contract review: clause-level risk flags, cited answers and local semantic search, with a bundled local AI',
     de: 'Desktop-Dokumenteditor für die Vertragsprüfung: Risikomarkierungen je Klausel, Antworten mit Quellenangabe und lokale semantische Suche, mit mitgelieferter lokaler KI',
@@ -48,8 +49,8 @@ export const app: ToolRecord = {
   // localLlm = bundled local engine; multiFormat = PDF, DOCX, ODT, RTF and HTML import; citations = answers cite clauses.
   // dockerDeploy / apiServer stay unset: neither is documented.
   compare: { localLlm: true, multiFormat: true, citations: true, desktopApp: true },
-  lastVerifiedDate: '2026-10-10',
-  lastUpstreamUpdate: '2026-10-09', // official changelog, read 2026-10-16
+  lastVerifiedDate: '2026-12-15',
+  lastUpstreamUpdate: '2026-11-03', // official changelog (version 1.6.1), read 2026-12-15
   lastUpstreamUpdateSource: 'https://returneditor.ai/changelog/',
   founderReviewedDate: '2026-10-16', // Michał supplied his own comment 2026-10-16; drives the amber Founder-reviewed banner + star on tile, drawer and review
   founder: {
@@ -156,8 +157,8 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'return-editor-review',
   pqReview: {
-    date: '2026-10-10',
-    version: '1.4.1',
+    date: '2026-12-15',
+    version: '1.6.1',
     versionSourceUrl: 'https://returneditor.ai/changelog/',
   },
   verdict:
