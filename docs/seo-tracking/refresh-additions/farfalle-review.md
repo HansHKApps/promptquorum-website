@@ -206,3 +206,139 @@
 - Farfalle은 채팅 기록이나 내 로컬 파일 검색을 지원하나요?
 - 채팅 기록: 예, README 로드맵은 전문가 검색과 함께 완료로 표시합니다. 로컬 파일과의 채팅은 로드맵에서 유일하게 남은 항목이라 아직 사용할 수 없습니다. 최신 상태는 README에서 확인하세요.
 - 이번 리뷰 기준 스타 ${ST.ko('farfalle')}개를 보유한 정식 소스 코드 저장소이며, Apache 2.0 라이선스입니다.
+
+## 2026-12-15 (vs HEAD)
+- Farfalle is a free, open-source AI search engine on GitHub (Apache 2.0) to self-host with local LLMs. Install steps and what its 2024 last update means.
+- Agentic search: the README describes an agent that plans and executes the search rather than a single fixed retrieval step, and its roadmap marks "Expert Search" as done
+- Cloud deployment: besides Docker Compose, the README offers Deploy to Render (backend) and Deploy with Vercel (frontend) buttons for running your own instance online
+- Self-hosted AI search engine with a generative UI, chat history in PostgreSQL, user accounts, and file upload; Apache 2.0, latest release v1.11.0 on 2026-11-28 per its GitHub repository
+- Is the Farfalle GitHub repository still maintained?
+- How is Farfalle different from Morphic?
+- Both are open-source (Apache 2.0) AI search engines you can self-host. Per their READMEs, Morphic adds a generative UI, chat history in PostgreSQL, user accounts and file upload, and its repository had a release on 2026-11-28, while Farfalle\'s latest commit is dated 2024-09-27. Farfalle is the smal
+- Farfalle محرك بحث ذكاء اصطناعي مجاني ومفتوح المصدر على GitHub (Apache 2.0) للاستضافة الذاتية مع LLM محلية. التثبيت ومعنى آخر تحديث له في 2024.
+- البحث الوكيلي: يصف README وكيلًا يخطط البحث وينفذه بدلًا من خطوة استرجاع ثابتة واحدة، وتضع خارطة طريقه علامة «منجز» على «Expert Search»
+- النشر السحابي: إلى جانب Docker Compose، يوفر README أزرار Deploy to Render (للواجهة الخلفية) وDeploy with Vercel (للواجهة الأمامية) لتشغيل نسختك الخاصة عبر الإنترنت
+- محرك بحث ذكاء اصطناعي ذاتي الاستضافة بواجهة توليدية وسجل دردشة في PostgreSQL وحسابات مستخدمين ورفع ملفات؛ Apache 2.0، وأحدث إصدار v1.11.0 في 2026-11-28 بحسب مستودعه على GitHub
+- لا توجد مراجعة من PromptQuorum
+- هل لا يزال مستودع Farfalle على GitHub قيد الصيانة؟
+- بماذا يختلف Farfalle عن Morphic؟
+- كلاهما محرك بحث ذكاء اصطناعي مفتوح المصدر (Apache 2.0) يمكن استضافته ذاتيًا. وبحسب README الخاص بكل منهما، يضيف Morphic واجهة توليدية وسجل دردشة في PostgreSQL وحسابات مستخدمين ورفع ملفات، وصدر لمستودعه إصدار في 2026-11-28، بينما يعود آخر commit في Farfalle إلى 2024-09-27. Farfalle هو المشروع الأصغر 
+- Farfalle: freie, quelloffene KI-Suchmaschine auf GitHub (Apache 2.0) zum Selbsthosten mit lokalen LLMs. Installation und was das Update von 2024 bedeutet.
+- Agentische Suche: Das README beschreibt einen Agenten, der die Suche plant und ausführt, statt eines einzelnen festen Abrufschritts, und markiert „Expert Search“ in seiner Roadmap als erledigt
+- Cloud-Bereitstellung: Neben Docker Compose bietet das README Schaltflächen für Deploy to Render (Backend) und Deploy with Vercel (Frontend), um eine eigene Instanz online zu betreiben
+- Selbst gehostete KI-Suchmaschine mit generativer Oberfläche, Chatverlauf in PostgreSQL, Benutzerkonten und Datei-Upload; Apache 2.0, jüngstes Release v1.11.0 am 2026-11-28 laut GitHub-Repository
+- Keine PromptQuorum-Rezension
+- Wird das Farfalle-GitHub-Repository noch gepflegt?
+- Wie unterscheidet sich Farfalle von Morphic?
+- Beide sind quelloffene (Apache 2.0) KI-Suchmaschinen zum Selbsthosten. Laut ihren READMEs bietet Morphic eine generative Oberfläche, Chatverlauf in PostgreSQL, Benutzerkonten und Datei-Upload, und sein Repository hatte am 2026-11-28 ein Release, während Farfalles jüngster Commit vom 2024-09-27 stamm
+- Farfalle: buscador IA de código abierto en GitHub (Apache 2.0), autoalojable con LLMs locales. Instalación y qué implica su última actualización de 2024.
+- Búsqueda agéntica: el README describe un agente que planifica y ejecuta la búsqueda en lugar de un único paso de recuperación fijo, y su roadmap marca «Expert Search» como hecho
+- Despliegue en la nube: además de Docker Compose, el README ofrece botones Deploy to Render (backend) y Deploy with Vercel (frontend) para ejecutar tu propia instancia en línea
+- Motor de búsqueda de IA autoalojado con interfaz generativa, historial de chat en PostgreSQL, cuentas de usuario y carga de archivos; Apache 2.0, última versión v1.11.0 el 2026-11-28 según su repositorio de GitHub
+- Sin reseña de PromptQuorum
+- ¿Sigue manteniéndose el repositorio de GitHub de Farfalle?
+- ¿En qué se diferencia Farfalle de Morphic?
+- Ambos son motores de búsqueda de IA de código abierto (Apache 2.0) que puedes autoalojar. Según sus README, Morphic añade una interfaz generativa, historial de chat en PostgreSQL, cuentas de usuario y carga de archivos, y su repositorio tuvo una versión el 2026-11-28, mientras que el último commit d
+- Farfalle : moteur de recherche IA open source sur GitHub (Apache 2.0), auto-hébergeable avec LLM locaux. Installation et sens de la mise à jour de 2024.
+- Recherche agentique : le README décrit un agent qui planifie et exécute la recherche plutôt qu\'une simple étape de récupération fixe, et sa roadmap marque « Expert Search » comme réalisé
+- Déploiement cloud : en plus de Docker Compose, le README propose des boutons Deploy to Render (backend) et Deploy with Vercel (frontend) pour exécuter votre propre instance en ligne
+- Moteur de recherche IA auto-hébergé avec interface générative, historique de chat dans PostgreSQL, comptes utilisateurs et envoi de fichiers ; Apache 2.0, dernière version v1.11.0 le 2026-11-28 d\'après son dépôt GitHub
+- Le dépôt GitHub de Farfalle est-il encore maintenu ?
+- En quoi Farfalle diffère-t-il de Morphic ?
+- Les deux sont des moteurs de recherche IA open source (Apache 2.0) que vous pouvez auto-héberger. D\'après leurs README, Morphic ajoute une interface générative, un historique de chat dans PostgreSQL, des comptes utilisateurs et l\'envoi de fichiers, et son dépôt a publié une version le 2026-11-28, 
+- FarfalleはGitHubで公開されている無料のオープンソースAI検索エンジン（Apache 2.0）。ローカルLLMでセルフホスト可能。導入手順と、最終更新が2024年である意味を解説します。
+- エージェント型検索：READMEは、固定の単一取得ステップではなく検索を計画・実行するエージェントを説明しており、ロードマップでは「Expert Search」が完了済みとされています
+- クラウド展開：Docker Composeに加え、READMEには自分のインスタンスをオンラインで動かすためのDeploy to Render（バックエンド）とDeploy with Vercel（フロントエンド）のボタンがあります
+- 生成UI、PostgreSQLのチャット履歴、ユーザーアカウント、ファイルアップロードを備えたセルフホスト型AI検索エンジン。Apache 2.0、GitHubリポジトリによれば最新リリースは2026-11-28のv1.11.0
+- FarfalleのGitHubリポジトリは今もメンテナンスされていますか？
+- FarfalleとMorphicはどう違いますか？
+- どちらもセルフホストできるオープンソース（Apache 2.0）のAI検索エンジンです。各READMEによれば、Morphicは生成UI、PostgreSQLのチャット履歴、ユーザーアカウント、ファイルアップロードを備え、リポジトリには2026-11-28のリリースがあります。一方Farfalleの最新コミットは2024-09-27付けです。Farfalleは検索と回答に絞った、より小さなプロジェクトです。PromptQuorumはMorphicをレビューしていません。
+- Farfalle: buscador de IA de código aberto no GitHub (Apache 2.0), auto-hospedável com LLMs locais. Instalação e o que a última atualização de 2024 indica.
+- Busca agêntica: o README descreve um agente que planeja e executa a busca em vez de uma única etapa fixa de recuperação, e seu roadmap marca «Expert Search» como concluído
+- Implantação na nuvem: além do Docker Compose, o README oferece botões Deploy to Render (backend) e Deploy with Vercel (frontend) para rodar sua própria instância online
+- Mecanismo de busca de IA auto-hospedado com interface generativa, histórico de chat em PostgreSQL, contas de usuário e upload de arquivos; Apache 2.0, versão mais recente v1.11.0 em 2026-11-28 segundo seu repositório do GitHub
+- Sem análise da PromptQuorum
+- O repositório do Farfalle no GitHub ainda é mantido?
+- Como o Farfalle difere do Morphic?
+- Ambos são mecanismos de busca de IA de código aberto (Apache 2.0) que você pode auto-hospedar. Segundo seus READMEs, o Morphic acrescenta uma interface generativa, histórico de chat em PostgreSQL, contas de usuário e upload de arquivos, e seu repositório teve uma versão em 2026-11-28, enquanto o últ
+- Farfalle 是 GitHub 上免费开源的 AI 搜索引擎（Apache 2.0），可搭配本地 LLM 自托管。介绍安装方法，以及其最后更新停留在 2024 年意味着什么。
+- 智能体搜索：README 描述了一个会规划并执行搜索的智能体，而不是单一固定的检索步骤，其路线图也将“Expert Search”标记为已完成
+- 云端部署：除 Docker Compose 外，README 还提供 Deploy to Render（后端）和 Deploy with Vercel（前端）按钮，用于在线运行你自己的实例
+- 自托管 AI 搜索引擎，带生成式界面、存于 PostgreSQL 的聊天记录、用户账户和文件上传；Apache 2.0，据其 GitHub 仓库，最新发布为 2026-11-28 的 v1.11.0
+- Farfalle 的 GitHub 仓库还在维护吗？
+- 两者都是可自托管的开源（Apache 2.0）AI 搜索引擎。据各自的 README，Morphic 增加了生成式界面、存于 PostgreSQL 的聊天记录、用户账户和文件上传，其仓库在 2026-11-28 有过发布；而 Farfalle 的最新提交日期为 2024-09-27。Farfalle 是更小、仅做搜索与回答的项目。PromptQuorum 未评测 Morphic。
+- Farfalle은 GitHub의 무료 오픈소스 AI 검색 엔진(Apache 2.0)으로 로컬 LLM과 자체 호스팅할 수 있습니다. 설치 방법과 2024년이 마지막 업데이트인 의미.
+- 에이전트형 검색: README는 고정된 단일 검색 단계가 아니라 검색을 계획하고 실행하는 에이전트를 설명하며, 로드맵에서 “Expert Search”를 완료로 표시합니다
+- 클라우드 배포: Docker Compose 외에도 README는 자신의 인스턴스를 온라인으로 운영할 수 있는 Deploy to Render(백엔드)와 Deploy with Vercel(프런트엔드) 버튼을 제공합니다
+- 생성형 UI, PostgreSQL 채팅 기록, 사용자 계정, 파일 업로드를 갖춘 자체 호스팅 AI 검색 엔진; Apache 2.0, GitHub 저장소에 따르면 최신 릴리스는 2026-11-28의 v1.11.0
+- Farfalle의 GitHub 저장소는 아직 유지보수되고 있나요?
+- Farfalle은 Morphic과 어떻게 다른가요?
+- 둘 다 자체 호스팅할 수 있는 오픈소스(Apache 2.0) AI 검색 엔진입니다. 각 README에 따르면 Morphic은 생성형 UI, PostgreSQL 채팅 기록, 사용자 계정, 파일 업로드를 추가로 제공하고 저장소에는 2026-11-28 릴리스가 있는 반면, Farfalle의 최신 커밋은 2024-09-27자입니다. Farfalle은 검색과 답변에만 집중한 더 작은 프로젝트입니다. PromptQuorum은 Morphic을 리뷰하지 않았습니다.
+
+## 2026-12-15 (vs HEAD)
+- Farfalle is a free, open-source AI search engine on GitHub (Apache 2.0) to self-host with local LLMs. Install steps and what its 2024 last update means.
+- Agentic search: the README describes an agent that plans and executes the search rather than a single fixed retrieval step, and its roadmap marks "Expert Search" as done
+- Cloud deployment: besides Docker Compose, the README offers Deploy to Render (backend) and Deploy with Vercel (frontend) buttons for running your own instance online
+- Self-hosted AI search engine with a generative UI, chat history in PostgreSQL, user accounts, and file upload; Apache 2.0, latest release v1.11.0 on 2026-11-28 per its GitHub repository
+- Is the Farfalle GitHub repository still maintained?
+- How is Farfalle different from Morphic?
+- Both are open-source (Apache 2.0) AI search engines you can self-host. Per their READMEs, Morphic adds a generative UI, chat history in PostgreSQL, user accounts and file upload, and its repository had a release on 2026-11-28, while Farfalle\'s latest commit is dated 2024-09-27. Farfalle is the smal
+- Farfalle محرك بحث ذكاء اصطناعي مجاني ومفتوح المصدر على GitHub (Apache 2.0) للاستضافة الذاتية مع LLM محلية. التثبيت ومعنى آخر تحديث له في 2024.
+- البحث الوكيلي: يصف README وكيلًا يخطط البحث وينفذه بدلًا من خطوة استرجاع ثابتة واحدة، وتضع خارطة طريقه علامة «منجز» على «Expert Search»
+- النشر السحابي: إلى جانب Docker Compose، يوفر README أزرار Deploy to Render (للواجهة الخلفية) وDeploy with Vercel (للواجهة الأمامية) لتشغيل نسختك الخاصة عبر الإنترنت
+- محرك بحث ذكاء اصطناعي ذاتي الاستضافة بواجهة توليدية وسجل دردشة في PostgreSQL وحسابات مستخدمين ورفع ملفات؛ Apache 2.0، وأحدث إصدار v1.11.0 في 2026-11-28 بحسب مستودعه على GitHub
+- لا توجد مراجعة من PromptQuorum
+- هل لا يزال مستودع Farfalle على GitHub قيد الصيانة؟
+- بماذا يختلف Farfalle عن Morphic؟
+- كلاهما محرك بحث ذكاء اصطناعي مفتوح المصدر (Apache 2.0) يمكن استضافته ذاتيًا. وبحسب README الخاص بكل منهما، يضيف Morphic واجهة توليدية وسجل دردشة في PostgreSQL وحسابات مستخدمين ورفع ملفات، وصدر لمستودعه إصدار في 2026-11-28، بينما يعود آخر commit في Farfalle إلى 2024-09-27. Farfalle هو المشروع الأصغر.
+- Farfalle: freie, quelloffene KI-Suchmaschine auf GitHub (Apache 2.0) zum Selbsthosten mit lokalen LLMs. Installation und was das Update von 2024 bedeutet.
+- Agentische Suche: Das README beschreibt einen Agenten, der die Suche plant und ausführt, statt eines einzelnen festen Abrufschritts, und markiert „Expert Search“ in seiner Roadmap als erledigt
+- Cloud-Bereitstellung: Neben Docker Compose bietet das README Schaltflächen für Deploy to Render (Backend) und Deploy with Vercel (Frontend), um eine eigene Instanz online zu betreiben
+- Selbst gehostete KI-Suchmaschine mit generativer Oberfläche, Chatverlauf in PostgreSQL, Benutzerkonten und Datei-Upload; Apache 2.0, jüngstes Release v1.11.0 am 2026-11-28 laut GitHub-Repository
+- Keine PromptQuorum-Rezension
+- Wird das Farfalle-GitHub-Repository noch gepflegt?
+- Wie unterscheidet sich Farfalle von Morphic?
+- Beide sind quelloffene (Apache 2.0) KI-Suchmaschinen zum Selbsthosten. Laut ihren READMEs bietet Morphic eine generative Oberfläche, Chatverlauf in PostgreSQL, Benutzerkonten und Datei-Upload, und sein Repository hatte am 2026-11-28 ein Release, während Farfalles jüngster Commit vom 2024-09-27 stamm
+- Farfalle: buscador IA de código abierto en GitHub (Apache 2.0), autoalojable con LLMs locales. Instalación y qué implica su última actualización de 2024.
+- Búsqueda agéntica: el README describe un agente que planifica y ejecuta la búsqueda en lugar de un único paso de recuperación fijo, y su roadmap marca «Expert Search» como hecho
+- Despliegue en la nube: además de Docker Compose, el README ofrece botones Deploy to Render (backend) y Deploy with Vercel (frontend) para ejecutar tu propia instancia en línea
+- Motor de búsqueda de IA autoalojado con interfaz generativa, historial de chat en PostgreSQL, cuentas de usuario y carga de archivos; Apache 2.0, última versión v1.11.0 el 2026-11-28 según su repositorio de GitHub
+- Sin reseña de PromptQuorum
+- ¿Sigue manteniéndose el repositorio de GitHub de Farfalle?
+- ¿En qué se diferencia Farfalle de Morphic?
+- Ambos son motores de búsqueda de IA de código abierto (Apache 2.0) que puedes autoalojar. Según sus README, Morphic añade una interfaz generativa, historial de chat en PostgreSQL, cuentas de usuario y carga de archivos, y su repositorio tuvo una versión el 2026-11-28, mientras que el último commit d
+- Farfalle : moteur de recherche IA open source sur GitHub (Apache 2.0), auto-hébergeable avec LLM locaux. Installation et sens de la mise à jour de 2024.
+- Recherche agentique : le README décrit un agent qui planifie et exécute la recherche plutôt qu\'une simple étape de récupération fixe, et sa roadmap marque « Expert Search » comme réalisé
+- Déploiement cloud : en plus de Docker Compose, le README propose des boutons Deploy to Render (backend) et Deploy with Vercel (frontend) pour exécuter votre propre instance en ligne
+- Moteur de recherche IA auto-hébergé avec interface générative, historique de chat dans PostgreSQL, comptes utilisateurs et envoi de fichiers ; Apache 2.0, dernière version v1.11.0 le 2026-11-28 d\'après son dépôt GitHub
+- Le dépôt GitHub de Farfalle est-il encore maintenu ?
+- En quoi Farfalle diffère-t-il de Morphic ?
+- Les deux sont des moteurs de recherche IA open source (Apache 2.0) que vous pouvez auto-héberger. D\'après leurs README, Morphic ajoute une interface générative, un historique de chat dans PostgreSQL, des comptes utilisateurs et l\'envoi de fichiers, et son dépôt a publié une version le 2026-11-28, 
+- FarfalleはGitHubで公開されている無料のオープンソースAI検索エンジン（Apache 2.0）。ローカルLLMでセルフホスト可能。導入手順と、最終更新が2024年である意味を解説します。
+- エージェント型検索：READMEは、固定の単一取得ステップではなく検索を計画・実行するエージェントを説明しており、ロードマップでは「Expert Search」が完了済みとされています
+- クラウド展開：Docker Composeに加え、READMEには自分のインスタンスをオンラインで動かすためのDeploy to Render（バックエンド）とDeploy with Vercel（フロントエンド）のボタンがあります
+- 生成UI、PostgreSQLのチャット履歴、ユーザーアカウント、ファイルアップロードを備えたセルフホスト型AI検索エンジン。Apache 2.0、GitHubリポジトリによれば最新リリースは2026-11-28のv1.11.0
+- FarfalleのGitHubリポジトリは今もメンテナンスされていますか？
+- FarfalleとMorphicはどう違いますか？
+- どちらもセルフホストできるオープンソース（Apache 2.0）のAI検索エンジンです。各READMEによれば、Morphicは生成UI、PostgreSQLのチャット履歴、ユーザーアカウント、ファイルアップロードを備え、リポジトリには2026-11-28のリリースがあります。一方Farfalleの最新コミットは2024-09-27付けです。Farfalleはより小さなプロジェクトです。PromptQuorumはMorphicをレビューしていません。
+- Farfalle: buscador de IA de código aberto no GitHub (Apache 2.0), auto-hospedável com LLMs locais. Instalação e o que a última atualização de 2024 indica.
+- Busca agêntica: o README descreve um agente que planeja e executa a busca em vez de uma única etapa fixa de recuperação, e seu roadmap marca «Expert Search» como concluído
+- Implantação na nuvem: além do Docker Compose, o README oferece botões Deploy to Render (backend) e Deploy with Vercel (frontend) para rodar sua própria instância online
+- Mecanismo de busca de IA auto-hospedado com interface generativa, histórico de chat em PostgreSQL, contas de usuário e upload de arquivos; Apache 2.0, versão mais recente v1.11.0 em 2026-11-28 segundo seu repositório do GitHub
+- Sem análise da PromptQuorum
+- O repositório do Farfalle no GitHub ainda é mantido?
+- Como o Farfalle difere do Morphic?
+- Ambos são mecanismos de busca de IA de código aberto (Apache 2.0) que você pode auto-hospedar. Segundo seus READMEs, o Morphic acrescenta uma interface generativa, histórico de chat em PostgreSQL, contas de usuário e upload de arquivos, e seu repositório teve uma versão em 2026-11-28, enquanto o últ
+- Farfalle 是 GitHub 上免费开源的 AI 搜索引擎（Apache 2.0），可搭配本地 LLM 自托管。介绍安装方法，以及其最后更新停留在 2024 年意味着什么。
+- 智能体搜索：README 描述了一个会规划并执行搜索的智能体，而不是单一固定的检索步骤，其路线图也将“Expert Search”标记为已完成
+- 云端部署：除 Docker Compose 外，README 还提供 Deploy to Render（后端）和 Deploy with Vercel（前端）按钮，用于在线运行你自己的实例
+- 自托管 AI 搜索引擎，带生成式界面、存于 PostgreSQL 的聊天记录、用户账户和文件上传；Apache 2.0，据其 GitHub 仓库，最新发布为 2026-11-28 的 v1.11.0
+- Farfalle 的 GitHub 仓库还在维护吗？
+- 两者都是可自托管的开源（Apache 2.0）AI 搜索引擎。据各自的 README，Morphic 增加了生成式界面、存于 PostgreSQL 的聊天记录、用户账户和文件上传，其仓库在 2026-11-28 有过发布；而 Farfalle 的最新提交日期为 2024-09-27。Farfalle 是规模更小的项目。PromptQuorum 未评测 Morphic。
+- Farfalle은 GitHub의 무료 오픈소스 AI 검색 엔진(Apache 2.0)으로 로컬 LLM과 자체 호스팅할 수 있습니다. 설치 방법과 2024년이 마지막 업데이트인 의미.
+- 에이전트형 검색: README는 고정된 단일 검색 단계가 아니라 검색을 계획하고 실행하는 에이전트를 설명하며, 로드맵에서 “Expert Search”를 완료로 표시합니다
+- 클라우드 배포: Docker Compose 외에도 README는 자신의 인스턴스를 온라인으로 운영할 수 있는 Deploy to Render(백엔드)와 Deploy with Vercel(프런트엔드) 버튼을 제공합니다
+- 생성형 UI, PostgreSQL 채팅 기록, 사용자 계정, 파일 업로드를 갖춘 자체 호스팅 AI 검색 엔진; Apache 2.0, GitHub 저장소에 따르면 최신 릴리스는 2026-11-28의 v1.11.0
+- Farfalle의 GitHub 저장소는 아직 유지보수되고 있나요?
+- Farfalle은 Morphic과 어떻게 다른가요?
+- 둘 다 자체 호스팅할 수 있는 오픈소스(Apache 2.0) AI 검색 엔진입니다. 각 README에 따르면 Morphic은 생성형 UI, PostgreSQL 채팅 기록, 사용자 계정, 파일 업로드를 추가로 제공하고 저장소에는 2026-11-28 릴리스가 있는 반면, Farfalle의 최신 커밋은 2024-09-27자입니다. Farfalle은 더 작은 프로젝트입니다. PromptQuorum은 Morphic을 리뷰하지 않았습니다.
