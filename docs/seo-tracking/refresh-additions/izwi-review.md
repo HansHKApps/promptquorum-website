@@ -1,0 +1,368 @@
+
+## 2026-12-15 (vs HEAD)
+- @/lib/power-local-llm/app-facts
+- **Izwi is a free, open-source, local-first voice AI runtime that combines text-to-speech, speech-to-text, speaker diarization, and voice cloning behind one OpenAI-compatible API, so you can run it as a drop-in local replacement for several separate cloud voice services at once.** It ships as a deskt
+- Izwi is a free, open-source (Apache 2.0 license) local voice AI runtime that runs text-to-speech, speech-to-text, and voice cloning models on your own machine and exposes them through an OpenAI-compatible API. It has no subscription or per-request cost — you only need hardware capable of running you
+- Free and open source (Apache 2.0 license), available as a desktop app, web UI, and CLI
+- Izwi is a free, open-source (Apache 2.0), local-first voice AI runtime — desktop app, web UI, and CLI — that bundles text-to-speech, speech-to-text, speaker diarization, and voice cloning behind one OpenAI-compatible API, with ${ST.en('izwi')} GitHub stars.
+- Apache 2.0 licensed, confirmed via the GitHub repository\'s LICENSE file
+- Over ${ST.en('izwi')} GitHub stars and 50 forks as of this review
+- Last upstream update: December 11, 2026 (latest commit on the main branch; latest release v0.2.0 on December 10, 2026) — no stale-project warning applies
+- Latest release: v0.2.0 (December 10, 2026), published on GitHub as a regular release rather than a pre-release; the project is still pre-1.0
+- License: Apache 2.0, confirmed via the repository\'s LICENSE file
+- Scale: over ${ST.en('izwi')} GitHub stars, 50 forks, as of this review
+- Voice assistant: talk to a local assistant through either a Standard engine that chains speech recognition, a chat model, and text-to-speech, or a Compact engine that uses one speech-to-speech model (LFM3 Audio); it can use tools from MCP servers, hand a conversation between agents, and keep memory 
+- Dictation (desktop app): hold a global shortcut in any app, speak, and Izwi types what you said at the cursor
+- Self-hosting: Docker Compose for CPU and NVIDIA CUDA with a production overlay, an `izwi-gateway` with per-tenant API keys and quotas, Prometheus metrics, and PostgreSQL storage; an API key is required whenever the server listens beyond localhost
+- OpenAI-compatible API at `http://localhost:8080/v1`: models, chat completions with tool calling, audio speech, transcriptions and translations, realtime speech-to-speech sessions (`/v1/realtime`), phone-call media streams, and files and batch endpoints, plus a preview of the Responses API shape, so 
+- Kokoro 82M, Qwen3-TTS, Chatterbox, Maya, Ming, VibeVoice, Voxtral 4B TTS, Fish Audio S2 Pro and Drama 3, and others
+- Parakeet TDT, Whisper Large v3 Turbo, Qwen3-ASR, Cohere Transcribe, Nemotron 3.5 ASR, Granite Speech, Voxtral Mini Realtime, VibeVoice ASR, and others
+- Streaming Sortformer and Nemotron 3 Diarization (diarization), Qwen3-ForcedAligner (timestamp alignment)
+- Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, and others; LFM2.5 Audio and LFM3 Audio cover speech-to-speech voice chat
+- Run `izwi list` locally to see the current catalog, since supported models change between releases. Model weights carry their own licenses, separate from Izwi\'s Apache 2.0 code — per the README, Voxtral 4B TTS is CC BY-NC 4.0 (no commercial use), Fish Audio S2 Pro uses the Fish Audio Research Licen
+- Desktop app for macOS (Apple Silicon only, no Intel build), Linux (x86_64), and Windows (x64); also a web UI and CLI/server built on the same local engine.
+- Apache 2.0, confirmed via the GitHub repository\'s LICENSE file.
+- macOS Apple Silicon builds use Metal on macOS 15+ and the CPU on older versions; the desktop app needs macOS 13.3 or later. Linux and Windows release builds run on the CPU; NVIDIA CUDA is available through the Docker CUDA image (driver 580+, Ampere or newer GPU) or a source build.
+- Version 0.2.0 (released December 10, 2026), still pre-1.0. The release builds are not code-signed yet, so macOS and Windows may show a security prompt on first launch.
+- GitHub Releases (macOS .dmg, Windows .exe, Linux .deb and .AppImage)
+- GitHub repository (source code, Apache 2.0)
+- On Debian-based Linux, install the downloaded package with `sudo apt install ./Izwi_*_amd64.deb`. The builds are not code-signed yet: on macOS use System Settings > Privacy & Security > Open Anyway, on Windows choose More info > Run anyway. CUDA acceleration needs the Docker CUDA image or a source b
+- **Izwi replaces a common two-tool local voice stack — Whisper.cpp for transcription plus Piper for text-to-speech — with one runtime and one API, at the cost of being a younger, pre-1.0 project.**
+- Pre-1.0 (latest release: v0.2.0, December 2026); created January 2026
+- Can tolerate pre-1.0 software — the project is at v0.2.0 and has not yet tagged a 1.0 release
+- Need a stable, versioned 1.0 product rather than an actively evolving pre-1.0 project
+- **Izwi is not a good fit if you need out-of-the-box GPU acceleration on Linux/Windows or a long-established, 1.0 product.**
+- Not a 1.0 release — the most recent tagged version is v0.2.0, so expect the API and feature set to keep changing
+- Not code-signed yet — per the README, the release builds are unsigned, so macOS and Windows show a security prompt on first launch
+- Mistake 3: Treating it as a finished 1.0 product
+- Izwi has not tagged a 1.0 release — the most recent tag is v0.2.0. Expect ongoing changes to the API surface and supported model catalog.
+- Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) is a free, open-source (Apache 2.0), local-first voice AI runtime that bundles text-to-speech, speech-to-text, diarization, and voice cloning behind one OpenAI-compatible API.
+- Yes, Izwi is free and open source (Apache 2.0 license). No account, subscription, or API key is required for local inference; some downloaded model weights may carry their own separate license terms.
+- Yes, Izwi has a Windows installer (.exe), alongside macOS (.dmg, Apple Silicon only) and Linux (.deb and .AppImage) builds. Windows and Linux release builds run on the CPU; GPU acceleration is available through Metal on Apple Silicon Macs and through NVIDIA CUDA via Docker or a source build.
+- No. As of this review, the most recent tagged release is v0.2.0 (December 10, 2026), so expect the API and model catalog to keep changing.
+- Download the installer for your platform from GitHub Releases (.dmg for macOS on Apple Silicon, .exe for Windows, .deb or .AppImage for Linux), start it with Docker Compose, or install just the CLI and server from the release archives or a source build. The builds are not code-signed yet.
+- The canonical, actively maintained source code repository, Apache 2.0 licensed, with over ${ST.en('izwi')} stars.
+- **Izwi ist eine kostenlose, quelloffene, lokal-first laufende Sprach-KI-Laufzeitumgebung, die Text-to-Speech, Speech-to-Text, Sprecherdiarisierung und Voice-Cloning hinter einer einzigen OpenAI-kompatiblen API kombiniert, sodass Sie sie als direkten lokalen Ersatz für mehrere separate Cloud-Sprachdi
+- Izwi ist eine kostenlose, quelloffene (Apache 2.0-Lizenz) lokale Sprach-KI-Laufzeitumgebung, die Text-to-Speech-, Speech-to-Text- und Voice-Cloning-Modelle auf Ihrem eigenen Rechner ausführt und sie über eine OpenAI-kompatible API bereitstellt. Es gibt kein Abonnement und keine Kosten pro Anfrage — 
+- Kostenlos und quelloffen (Apache 2.0-Lizenz), verfügbar als Desktop-App, Web-UI und CLI
+- Izwi ist eine kostenlose, quelloffene (Apache 2.0), lokal-first laufende Sprach-KI-Laufzeitumgebung — Desktop-App, Web-UI und CLI —, die Text-to-Speech, Speech-to-Text, Sprecherdiarisierung und Voice-Cloning hinter einer einzigen OpenAI-kompatiblen API bündelt, mit über ${ST.de('izwi')} GitHub-Stars
+- Apache 2.0-lizenziert, bestätigt über die LICENSE-Datei des GitHub-Repositorys
+- Über ${ST.de('izwi')} GitHub-Stars und 50 Forks zum Zeitpunkt dieser Review
+- Letztes Upstream-Update: 11. Dezember 2026 (jüngster Commit im Hauptzweig; jüngstes Release v0.2.0 am 10. Dezember 2026) — es gilt kein Hinweis auf ein veraltetes Projekt
+- Neuestes Release: v0.2.0 (10. Dezember 2026), auf GitHub als reguläres Release statt als Pre-Release veröffentlicht; das Projekt ist weiterhin vor 1.0
+- Lizenz: Apache 2.0, bestätigt über die LICENSE-Datei des Repositorys
+- Umfang: über ${ST.de('izwi')} GitHub-Stars, 50 Forks, zum Zeitpunkt dieser Review
+- Sprachassistent: Sprechen Sie mit einem lokalen Assistenten, entweder über eine Standard-Engine, die Spracherkennung, ein Chat-Modell und Text-to-Speech verkettet, oder eine Compact-Engine mit einem einzigen Speech-to-Speech-Modell (LFM3 Audio); er kann Tools von MCP-Servern nutzen, Gespräche zwisch
+- Diktat (Desktop-App): Halten Sie in einer beliebigen App ein globales Tastenkürzel gedrückt, sprechen Sie, und Izwi tippt das Gesagte an der Cursorposition
+- Selbsthosting: Docker Compose für CPU und NVIDIA CUDA mit Produktions-Overlay, ein `izwi-gateway` mit API-Schlüsseln und Kontingenten pro Mandant, Prometheus-Metriken und PostgreSQL-Speicher; ein API-Schlüssel ist erforderlich, sobald der Server außerhalb von localhost lauscht
+- OpenAI-kompatible API unter `http://localhost:8080/v1`: Modelle, Chat Completions mit Tool-Aufrufen, Audio-Sprachausgabe, Transkriptionen und Übersetzungen, Realtime-Speech-to-Speech-Sitzungen (`/v1/realtime`), Medienströme für Telefonanrufe sowie Datei- und Batch-Endpunkte, dazu eine Vorschau auf d
+- Kokoro 82M, Qwen3-TTS, Chatterbox, Maya, Ming, VibeVoice, Voxtral 4B TTS, Fish Audio S2 Pro und Drama 3 sowie weitere
+- Parakeet TDT, Whisper Large v3 Turbo, Qwen3-ASR, Cohere Transcribe, Nemotron 3.5 ASR, Granite Speech, Voxtral Mini Realtime, VibeVoice ASR sowie weitere
+- Streaming Sortformer und Nemotron 3 Diarization (Diarisierung), Qwen3-ForcedAligner (Zeitstempel-Ausrichtung)
+- Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini sowie weitere; LFM2.5 Audio und LFM3 Audio decken Speech-to-Speech-Sprachchat ab
+- Führen Sie `izwi list` lokal aus, um den aktuellen Katalog zu sehen, da sich die unterstützten Modelle zwischen Releases ändern. Modellgewichte haben eigene Lizenzen, getrennt vom Apache-2.0-Code von Izwi — laut README steht Voxtral 4B TTS unter CC BY-NC 4.0 (keine kommerzielle Nutzung), Fish Audio 
+- Desktop-App für macOS (nur Apple Silicon, kein Intel-Build), Linux (x86_64) und Windows (x64); außerdem Web-UI und CLI/Server auf derselben lokalen Engine.
+- Apache 2.0, bestätigt über die LICENSE-Datei des GitHub-Repositorys.
+- macOS-Builds für Apple Silicon nutzen Metal ab macOS 15 und sonst die CPU; die Desktop-App benötigt macOS 13.3 oder neuer. Release-Builds für Linux und Windows laufen auf der CPU; NVIDIA CUDA ist über das Docker-CUDA-Image (Treiber 580+, GPU ab Ampere) oder einen Source-Build verfügbar.
+- Version 0.2.0 (veröffentlicht am 10. Dezember 2026), weiterhin vor 1.0. Die Release-Builds sind noch nicht codesigniert, daher können macOS und Windows beim ersten Start eine Sicherheitsabfrage zeigen.
+- GitHub Releases (macOS .dmg, Windows .exe, Linux .deb und .AppImage)
+- GitHub-Repository (Quellcode, Apache 2.0)
+- Unter Debian-basiertem Linux installieren Sie das heruntergeladene Paket mit `sudo apt install ./Izwi_*_amd64.deb`. Die Builds sind noch nicht codesigniert: Unter macOS nutzen Sie Systemeinstellungen > Datenschutz & Sicherheit > Dennoch öffnen, unter Windows „Weitere Informationen“ > „Trotzdem ausfü
+- **Izwi ersetzt einen gängigen lokalen Zwei-Tool-Sprach-Stack — Whisper.cpp für Transkription plus Piper für Text-to-Speech — durch eine Laufzeitumgebung und eine API, auf Kosten eines jüngeren Projekts vor 1.0.**
+- Vor 1.0 (neuestes Release: v0.2.0, Dezember 2026); gegründet im Januar 2026
+- Software vor 1.0 tolerieren können — das Projekt steht bei v0.2.0 und hat noch kein 1.0-Release getaggt
+- ein stabiles, versioniertes 1.0-Produkt statt eines sich aktiv entwickelnden Projekts vor 1.0 benötigen
+- **Izwi ist keine gute Wahl, wenn Sie GPU-Beschleunigung unter Linux/Windows von Haus aus oder ein lange etabliertes 1.0-Produkt benötigen.**
+- Kein 1.0-Release — die jüngste getaggte Version ist v0.2.0, rechnen Sie also mit weiteren Änderungen an API und Funktionsumfang
+- Noch nicht codesigniert — laut README sind die Release-Builds unsigniert, daher zeigen macOS und Windows beim ersten Start eine Sicherheitsabfrage
+- Fehler 3: Es als fertiges 1.0-Produkt behandeln
+- Izwi hat noch kein 1.0-Release getaggt — das jüngste Tag ist v0.2.0. Rechnen Sie mit laufenden Änderungen an der API-Oberfläche und am Katalog unterstützter Modelle.
+- Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) ist eine kostenlose, quelloffene (Apache 2.0), lokal-first laufende Sprach-KI-Laufzeitumgebung, die Text-to-Speech, Speech-to-Text, Diarisierung und Voice-Cloning hinter einer OpenAI-kompatiblen API bündelt.
+- Ja, Izwi ist kostenlos und quelloffen (Apache 2.0-Lizenz). Für lokale Inferenz ist kein Konto, Abonnement oder API-Schlüssel erforderlich; manche heruntergeladenen Modellgewichte können eigene separate Lizenzbedingungen haben.
+- Ja, Izwi hat einen Windows-Installer (.exe) neben den Builds für macOS (.dmg, nur Apple Silicon) und Linux (.deb und .AppImage). Release-Builds für Windows und Linux laufen auf der CPU; GPU-Beschleunigung gibt es über Metal auf Apple-Silicon-Macs sowie über NVIDIA CUDA per Docker oder Source-Build.
+- Nein. Zum Zeitpunkt dieser Review ist das jüngste getaggte Release v0.2.0 (10. Dezember 2026); rechnen Sie also damit, dass sich API und Modellkatalog weiter ändern.
+- Laden Sie den Installer für Ihre Plattform von GitHub Releases herunter (.dmg für macOS auf Apple Silicon, .exe für Windows, .deb oder .AppImage für Linux), starten Sie es mit Docker Compose oder installieren Sie nur CLI und Server aus den Release-Archiven oder per Source-Build. Die Builds sind noch
+- Das kanonische, aktiv gepflegte Quellcode-Repository, Apache 2.0-lizenziert, mit über ${ST.de('izwi')} Stars.
+- **Izwi est un runtime d\'IA vocale gratuit, open source et local qui combine synthèse vocale, reconnaissance vocale, diarisation des locuteurs et clonage de voix derrière une seule API compatible OpenAI, ce qui permet de l\'utiliser comme remplacement local direct de plusieurs services vocaux cloud 
+- Izwi est un runtime d\'IA vocale local, gratuit et open source (licence Apache 2.0), qui exécute des modèles de synthèse vocale, de reconnaissance vocale et de clonage de voix sur votre propre machine et les expose via une API compatible OpenAI. Il n\'y a ni abonnement ni coût par requête — il vous 
+- Gratuit et open source (licence Apache 2.0), disponible en application de bureau, interface web et CLI
+- Izwi est un runtime d'IA vocale local, gratuit et open source (Apache 2.0) — application de bureau, interface web et CLI — qui regroupe synthèse vocale, reconnaissance vocale, diarisation des locuteurs et clonage de voix derrière une seule API compatible OpenAI, avec plus de ${ST.fr('izwi')} étoiles
+- Sous licence Apache 2.0, confirmée via le fichier LICENSE du dépôt GitHub
+- Plus de ${ST.fr('izwi')} étoiles GitHub et 50 forks au moment de cette revue
+- Dernière mise à jour en amont : 11 décembre 2026 (dernier commit de la branche principale ; dernière version v0.2.0 le 10 décembre 2026) — aucun avertissement de projet délaissé ne s\'applique
+- Dernière version : v0.2.0 (10 décembre 2026), publiée sur GitHub comme version normale et non comme pré-version ; le projet reste avant la 1.0
+- Licence : Apache 2.0, confirmée via le fichier LICENSE du dépôt
+- Ampleur : plus de ${ST.fr('izwi')} étoiles GitHub, 50 forks, au moment de cette revue
+- Assistant vocal : parlez à un assistant local via un moteur Standard qui enchaîne reconnaissance vocale, modèle de chat et synthèse vocale, ou un moteur Compact qui utilise un seul modèle parole-à-parole (LFM3 Audio) ; il peut utiliser des outils de serveurs MCP, transmettre une conversation entre a
+- Dictée (application de bureau) : maintenez un raccourci global dans n\'importe quelle application, parlez, et Izwi saisit ce que vous avez dit à l\'emplacement du curseur
+- Auto-hébergement : Docker Compose pour CPU et NVIDIA CUDA avec une surcouche de production, un `izwi-gateway` avec clés API et quotas par locataire, des métriques Prometheus et un stockage PostgreSQL ; une clé API est requise dès que le serveur écoute au-delà de localhost
+- API compatible OpenAI sur `http://localhost:8080/v1` : modèles, chat completions avec appel d\'outils, synthèse vocale, transcriptions et traductions, sessions parole-à-parole en temps réel (`/v1/realtime`), flux média d\'appels téléphoniques, et points d\'accès fichiers et batch, plus un aperçu de 
+- Kokoro 82M, Qwen3-TTS, Chatterbox, Maya, Ming, VibeVoice, Voxtral 4B TTS, Fish Audio S2 Pro et Drama 3, et d\'autres
+- Parakeet TDT, Whisper Large v3 Turbo, Qwen3-ASR, Cohere Transcribe, Nemotron 3.5 ASR, Granite Speech, Voxtral Mini Realtime, VibeVoice ASR, et d\'autres
+- Streaming Sortformer et Nemotron 3 Diarization (diarisation), Qwen3-ForcedAligner (alignement des horodatages)
+- Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, et d\'autres ; LFM2.5 Audio et LFM3 Audio couvrent le chat vocal parole-à-parole
+- Exécutez `izwi list` en local pour voir le catalogue actuel, car les modèles pris en charge changent d\'une version à l\'autre. Les poids des modèles ont leurs propres licences, distinctes du code Apache 2.0 d\'Izwi — d\'après le README, Voxtral 4B TTS est sous CC BY-NC 4.0 (usage commercial interdi
+- Application de bureau pour macOS (Apple Silicon uniquement, pas de version Intel), Linux (x86_64) et Windows (x64) ; également une interface web et une CLI/serveur sur le même moteur local.
+- Apache 2.0, confirmée via le fichier LICENSE du dépôt GitHub.
+- Les versions macOS Apple Silicon utilisent Metal à partir de macOS 15 et le CPU avant ; l\'application de bureau exige macOS 13.3 ou plus récent. Les versions Linux et Windows tournent sur le CPU ; NVIDIA CUDA est disponible via l\'image Docker CUDA (pilote 580+, GPU Ampere ou plus récent) ou une co
+- Version 0.2.0 (publiée le 10 décembre 2026), toujours avant la 1.0. Les versions ne sont pas encore signées numériquement, si bien que macOS et Windows peuvent afficher une alerte de sécurité au premier lancement.
+- GitHub Releases (macOS .dmg, Windows .exe, Linux .deb et .AppImage)
+- Dépôt GitHub (code source, Apache 2.0)
+- Sous Linux de type Debian, installez le paquet téléchargé avec `sudo apt install ./Izwi_*_amd64.deb`. Les versions ne sont pas encore signées : sous macOS, utilisez Réglages Système > Confidentialité et sécurité > Ouvrir quand même ; sous Windows, choisissez Informations complémentaires > Exécuter q
+- **Izwi remplace une pile vocale locale courante à deux outils — Whisper.cpp pour la transcription plus Piper pour la synthèse vocale — par un seul runtime et une seule API, au prix d\'être un projet plus jeune, encore avant la 1.0.**
+- Avant la 1.0 (dernière version : v0.2.0, décembre 2026) ; créé en janvier 2026
+- Vous pouvez tolérer un logiciel avant la 1.0 — le projet en est à v0.2.0 et n\'a pas encore publié de version 1.0
+- Vous avez besoin d\'un produit 1.0 stable et versionné plutôt que d\'un projet en évolution active avant la 1.0
+- **Izwi ne convient pas si vous avez besoin d\'une accélération GPU prête à l\'emploi sur Linux/Windows, ou d\'un produit 1.0 établi de longue date.**
+- Pas une version 1.0 — la dernière version étiquetée est v0.2.0 ; attendez-vous à ce que l\'API et les fonctionnalités continuent d\'évoluer
+- Pas encore signé numériquement — d\'après le README, les versions ne sont pas signées, si bien que macOS et Windows affichent une alerte de sécurité au premier lancement
+- Erreur 3 : le traiter comme un produit 1.0 abouti
+- Izwi n\'a pas publié de version 1.0 — la dernière étiquette est v0.2.0. Attendez-vous à des changements continus de l\'API et du catalogue de modèles pris en charge.
+- Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) est un runtime d\'IA vocale gratuit, open source (Apache 2.0) et local, qui regroupe synthèse vocale, reconnaissance vocale, diarisation et clonage de voix derrière une seule API compatible OpenAI.
+- Oui, Izwi est gratuit et open source (licence Apache 2.0). Aucun compte, abonnement ou clé API n\'est requis pour l\'inférence locale ; certains poids de modèles téléchargés peuvent avoir leurs propres conditions de licence distinctes.
+- Oui, Izwi propose un installateur Windows (.exe), en plus des versions macOS (.dmg, Apple Silicon uniquement) et Linux (.deb et .AppImage). Les versions Windows et Linux tournent sur le CPU ; l\'accélération GPU est disponible via Metal sur les Mac Apple Silicon et via NVIDIA CUDA avec Docker ou une
+- Non. Au moment de cet avis, la dernière version étiquetée est v0.2.0 (10 décembre 2026) ; attendez-vous donc à ce que l\'API et le catalogue de modèles continuent de changer.
+- Téléchargez l\'installateur de votre plateforme sur GitHub Releases (.dmg pour macOS sur Apple Silicon, .exe pour Windows, .deb ou .AppImage pour Linux), démarrez-le avec Docker Compose, ou installez seulement la CLI et le serveur depuis les archives de version ou une compilation depuis les sources.
+- Le dépôt de code source canonique et activement maintenu, sous licence Apache 2.0, avec plus de ${ST.fr('izwi')} étoiles.
+- **Izwiは、テキスト読み上げ、音声認識、話者ダイアライゼーション、音声クローンを1つのOpenAI互換APIの背後に統合した、無料・オープンソースのローカルファースト音声AIランタイムです。これにより、複数の個別クラウド音声サービスをまとめてローカルに置き換えるドロップイン代替として使えます。** macOS・Linux・Windows向けのデスクトップアプリに加え、Web UIとCLIも提供されており、Apache 2.0ライセンスで、ローカル推論にアカウントもAPIキーも不要です。
+- Izwiは、テキスト読み上げ、音声認識、音声クローンのモデルを自分のマシン上で実行し、OpenAI互換APIとして公開する、無料・オープンソース(Apache 2.0ライセンス)のローカル音声AIランタイムです。サブスクリプションもリクエストごとの料金も発生しません — 選んだモデルを実行できるハードウェアだけが必要です。
+- 無料・オープンソース(Apache 2.0ライセンス)。デスクトップアプリ、Web UI、CLIとして利用可能
+- Izwiは、テキスト読み上げ、音声認識、話者ダイアライゼーション、音声クローンを1つのOpenAI互換APIの背後にまとめた、無料・オープンソース(Apache 2.0)のローカルファースト音声AIランタイムで、デスクトップアプリ・Web UI・CLIとして提供され、GitHubスターは${ST.ja('izwi')}を超えます。
+- Apache 2.0ライセンス。GitHubリポジトリのLICENSEファイルで確認済み
+- 本レビュー時点でGitHubスター${ST.ja('izwi')}超、フォーク50
+- アップストリームの最終更新：2026年12月11日（メインブランチの最新コミット。最新リリースはv0.2.0、2026年12月10日）— 放置プロジェクトの警告は適用されません
+- 最新リリース：v0.2.0（2026年12月10日）。GitHubではプレリリースではなく通常のリリースとして公開されています。プロジェクトはまだ1.0前です
+- ライセンス: Apache 2.0。リポジトリのLICENSEファイルで確認済み
+- 規模: 本レビュー時点でGitHubスター${ST.ja('izwi')}超、フォーク50
+- 音声アシスタント：音声認識・チャットモデル・音声合成を連結するStandardエンジン、または単一のスピーチ・トゥ・スピーチモデル（LFM3 Audio）を使うCompactエンジンのどちらかで、ローカルのアシスタントと会話できます。MCPサーバーのツールを使い、エージェント間で会話を引き継ぎ、好みを記憶させることも可能です
+- ディクテーション（デスクトップアプリ）：任意のアプリでグローバルショートカットを押し続けて話すと、Izwiが話した内容をカーソル位置に入力します
+- セルフホスティング：CPUおよびNVIDIA CUDA向けのDocker Compose（本番用オーバーレイ付き）、テナントごとのAPIキーとクォータを備えた `izwi-gateway`、Prometheusメトリクス、PostgreSQLストレージ。サーバーがlocalhost以外で待ち受ける場合はAPIキーが必須です
+- `http://localhost:8080/v1` のOpenAI互換API：モデル、ツール呼び出し付きChat Completions、音声合成、文字起こしと翻訳、リアルタイムのスピーチ・トゥ・スピーチセッション（`/v1/realtime`）、電話通話のメディアストリーム、ファイルとバッチのエンドポイント、さらにResponses API形式のプレビュー。OpenAI API向けの既存クライアントコードを、最小限の変更でローカルのIzwiサーバーに向けられることが多いです
+- Kokoro 82M、Qwen3-TTS、Chatterbox、Maya、Ming、VibeVoice、Voxtral 4B TTS、Fish Audio S2 ProおよびDrama 3ほか
+- Parakeet TDT、Whisper Large v3 Turbo、Qwen3-ASR、Cohere Transcribe、Nemotron 3.5 ASR、Granite Speech、Voxtral Mini Realtime、VibeVoice ASRほか
+- Streaming SortformerとNemotron 3 Diarization（話者分離）、Qwen3-ForcedAligner（タイムスタンプのアライメント）
+- Qwen3.5、Qwen3.6、Qwen3.8、Qwen4、LFM2.5、LFM3、Inkling 2 Miniほか。LFM2.5 AudioとLFM3 Audioがスピーチ・トゥ・スピーチの音声チャットに対応
+- サポートされるモデルはリリースごとに変わるため、ローカルで `izwi list` を実行して最新のカタログを確認してください。モデルの重みにはIzwiのApache 2.0コードとは別の独自ライセンスがあります — READMEによれば、Voxtral 4B TTSはCC BY-NC 4.0（商用利用不可）、Fish Audio S2 ProはFish Audio Research License、LFM2.5とLFM3のモデルはLFM Open License v1.0で、Fish Audio Drama 3をホスト型の音声サービスとして提供するにはFish Audioとの別途のライセンス
+- macOS（Apple Siliconのみ、Intel版なし）、Linux（x86_64）、Windows（x64）向けのデスクトップアプリ。同じローカルエンジン上で動くWeb UIとCLI/サーバーもあります。
+- Apache 2.0。GitHubリポジトリのLICENSEファイルで確認済み。
+- Apple SiliconのmacOS版はmacOS 15以降でMetal、それ以前のバージョンではCPUを使用し、デスクトップアプリにはmacOS 13.3以降が必要です。LinuxとWindowsのリリース版はCPUで動作し、NVIDIA CUDAはDocker CUDAイメージ（ドライバー580以降、Ampere世代以降のGPU）またはソースビルドで利用できます。
+- バージョン0.2.0（2026年12月10日リリース）、まだ1.0前です。リリースビルドはまだコード署名されていないため、初回起動時にmacOSやWindowsがセキュリティの確認を表示することがあります。
+- GitHub Releases（macOS .dmg、Windows .exe、Linux .debおよび.AppImage）
+- GitHubリポジトリ(ソースコード、Apache 2.0)
+- DebianベースのLinuxでは、ダウンロードしたパッケージを `sudo apt install ./Izwi_*_amd64.deb` でインストールします。ビルドはまだコード署名されていません。macOSではシステム設定 > プライバシーとセキュリティ > このまま開く、Windowsでは「詳細情報」>「実行」を選びます。CUDAアクセラレーションにはDocker CUDAイメージまたはソースビルドが必要です。
+- **Izwiは、文字起こし用のWhisper.cppとテキスト読み上げ用のPiperという一般的な2ツール構成のローカル音声スタックを、1つのランタイムと1つのAPIに置き換えます。ただしその代償として、まだ若く1.0前のプロジェクトであるという点があります。**
+- 1.0前（最新リリース：v0.2.0、2026年12月）、2026年1月作成
+- 1.0前のソフトウェアを許容できる — プロジェクトはv0.2.0で、1.0リリースはまだタグ付けされていません
+- 活発に変化している1.0前のプロジェクトではなく、安定したバージョン管理済みの1.0製品が必要
+- **LinuxやWindowsで最初からGPUアクセラレーションが必要な場合、または長く確立された1.0以降の製品が必要な場合、Izwiは適していません。**
+- 1.0リリースではありません — 最新のタグ付きバージョンはv0.2.0で、APIや機能はこの先も変わる可能性があります
+- まだコード署名されていません — READMEによれば、リリースビルドは未署名のため、初回起動時にmacOSとWindowsがセキュリティの確認を表示します
+- Izwiは1.0リリースをタグ付けしていません — 最新のタグはv0.2.0です。APIの仕様やサポートするモデルのカタログは今後も変わる可能性があります。
+- Izwi([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi))は、テキスト読み上げ、音声認識、ダイアライゼーション、音声クローンを1つのOpenAI互換APIの背後にまとめた、無料・オープンソース(Apache 2.0)のローカルファースト音声AIランタイムです。
+- はい、Izwiは無料・オープンソース(Apache 2.0ライセンス)です。ローカル推論にアカウント、サブスクリプション、APIキーは不要です。ダウンロードする一部のモデル重みには独自の別ライセンス条件が付く場合があります。
+- はい。IzwiにはWindows用インストーラー（.exe）があり、macOS（.dmg、Apple Siliconのみ）とLinux（.debおよび.AppImage）のビルドも提供されています。WindowsとLinuxのリリース版はCPUで動作し、GPUアクセラレーションはApple SiliconのMacではMetal、DockerまたはソースビルドではNVIDIA CUDAで利用できます。
+- いいえ。本レビュー時点の最新タグ付きリリースはv0.2.0（2026年12月10日）で、APIとモデルカタログは今後も変わる可能性があります。
+- お使いのプラットフォーム用インストーラーをGitHub Releasesからダウンロードするか（Apple SiliconのmacOSは.dmg、Windowsは.exe、Linuxは.debまたは.AppImage）、Docker Composeで起動するか、リリースのアーカイブまたはソースビルドからCLIとサーバーだけをインストールします。ビルドはまだコード署名されていません。
+- 正式かつ活発に維持されているソースコードリポジトリ。Apache 2.0ライセンスで、スターは${ST.ja('izwi')}を超える。
+- **Izwi是一款免费、开源、以本地优先为设计理念的语音AI运行时，将文本转语音、语音转文本、说话人分离和声音克隆整合在一个兼容OpenAI的API之下，因此你可以用它作为多个独立云端语音服务的本地直接替代方案。** 它提供适用于macOS、Linux和Windows的桌面应用，以及Web界面和CLI，采用Apache 2.0许可，本地推理无需账户或API密钥。
+- Izwi是一款免费、开源（Apache 2.0许可）的本地语音AI运行时，可在你自己的设备上运行文本转语音、语音转文本和声音克隆模型，并通过兼容OpenAI的API对外提供。它没有订阅费或按请求计费——你只需要能够运行所选模型的硬件。
+- 免费且开源（Apache 2.0许可），提供桌面应用、Web界面和CLI三种形式
+- Izwi是一款免费、开源（Apache 2.0）、以本地优先为设计理念的语音AI运行时——提供桌面应用、Web界面和CLI——将文本转语音、语音转文本、说话人分离和声音克隆整合在一个兼容OpenAI的API之下，GitHub星标数超过${ST.zh('izwi')}。
+- 采用Apache 2.0许可，通过GitHub仓库的LICENSE文件确认
+- 截至本次评测，GitHub星标超过${ST.zh('izwi')}，fork数为50
+- 上游最近更新：2026年12月11日（主分支最新提交；最新发布版本为2026年12月10日的 v0.2.0）— 不适用项目停更警告
+- 最新发布：v0.2.0（2026年12月10日），在GitHub上以正式版而非预发布版发布；项目仍处于1.0之前
+- 许可：Apache 2.0，通过仓库的LICENSE文件确认
+- 规模：截至本次评测，GitHub星标超过${ST.zh('izwi')}，fork数为50
+- 语音助手：可通过 Standard 引擎（串联语音识别、聊天模型和文字转语音）或 Compact 引擎（使用单一语音到语音模型 LFM3 Audio）与本地助手对话；它可以使用 MCP 服务器的工具、在智能体之间交接对话，并记住你的偏好
+- 听写（桌面应用）：在任意应用中按住全局快捷键并说话，Izwi 会把你说的内容输入到光标处
+- 自托管：提供适用于 CPU 和 NVIDIA CUDA 的 Docker Compose（含生产环境叠加配置）、带有按租户 API 密钥和配额的 `izwi-gateway`、Prometheus 指标以及 PostgreSQL 存储；只要服务器监听 localhost 以外的地址，就必须使用 API 密钥
+- 位于 `http://localhost:8080/v1` 的兼容 OpenAI 的 API：模型、支持工具调用的聊天补全、语音合成、转录与翻译、实时语音到语音会话（`/v1/realtime`）、电话通话媒体流、文件与批处理端点，以及 Responses API 形式的预览，因此为 OpenAI API 编写的现有客户端代码通常只需少量改动即可指向本地 Izwi 服务器
+- Kokoro 82M、Qwen3-TTS、Chatterbox、Maya、Ming、VibeVoice、Voxtral 4B TTS、Fish Audio S2 Pro 与 Drama 3 等
+- Parakeet TDT、Whisper Large v3 Turbo、Qwen3-ASR、Cohere Transcribe、Nemotron 3.5 ASR、Granite Speech、Voxtral Mini Realtime、VibeVoice ASR 等
+- Streaming Sortformer 与 Nemotron 3 Diarization（说话人分离）、Qwen3-ForcedAligner（时间戳对齐）
+- Qwen3.5、Qwen3.6、Qwen3.8、Qwen4、LFM2.5、LFM3、Inkling 2 Mini 等；LFM2.5 Audio 和 LFM3 Audio 支持语音到语音的语音聊天
+- 请在本地运行 `izwi list` 查看当前模型目录，因为受支持的模型会随版本变化。模型权重有各自的许可证，与 Izwi 的 Apache 2.0 代码相互独立 — 据 README，Voxtral 4B TTS 采用 CC BY-NC 4.0（禁止商业使用），Fish Audio S2 Pro 采用 Fish Audio Research License，LFM2.5 和 LFM3 模型采用 LFM Open License v1.0，而若要把 Fish Audio Drama 3 作为托管语音服务对外提供，则需要 Fish Audio 另行授权。再分发或商用前，请查看 [izwiai.c
+- 适用于 macOS（仅 Apple Silicon，无 Intel 版本）、Linux（x86_64）和 Windows（x64）的桌面应用；同时提供基于同一本地引擎的 Web UI 与 CLI/服务器。
+- Apache 2.0，通过GitHub仓库的LICENSE文件确认。
+- Apple Silicon 的 macOS 版本在 macOS 15 及以上使用 Metal，更早版本使用 CPU；桌面应用需要 macOS 13.3 或更高版本。Linux 和 Windows 的发布版本在 CPU 上运行；NVIDIA CUDA 可通过 Docker CUDA 镜像（驱动 580 及以上、Ampere 或更新的 GPU）或源码构建使用。
+- 版本 0.2.0（2026年12月10日发布），仍处于 1.0 之前。发布版本尚未经过代码签名，因此 macOS 和 Windows 首次启动时可能会显示安全提示。
+- GitHub Releases（macOS .dmg、Windows .exe、Linux .deb 与 .AppImage）
+- 在基于 Debian 的 Linux 上，使用 `sudo apt install ./Izwi_*_amd64.deb` 安装下载的软件包。构建尚未经过代码签名：在 macOS 上请使用“系统设置”>“隐私与安全性”>“仍要打开”，在 Windows 上请选择“更多信息”>“仍要运行”。CUDA 加速需要 Docker CUDA 镜像或源码构建。
+- **Izwi用一个运行时和一个API，取代了常见的双工具本地语音方案——用Whisper.cpp做转录、用Piper做文本转语音——代价是它是一个更年轻、仍处于1.0之前阶段的项目。**
+- 1.0 之前（最新发布：v0.2.0，2026年12月）；创建于2026年1月
+- 可以接受 1.0 之前的软件 — 项目目前为 v0.2.0，尚未打出 1.0 标签
+- 需要稳定、有版本管理的 1.0 产品，而不是仍在积极演进的 1.0 之前的项目
+- **如果你需要在Linux/Windows上开箱即用的GPU加速，或需要一款历史悠久、已发布1.0的产品，Izwi并不适合你。**
+- 并非 1.0 版本 — 最新标记的版本是 v0.2.0，API 和功能集仍可能继续变化
+- 尚未代码签名 — 据 README，发布版本未签名，因此 macOS 和 Windows 首次启动时会显示安全提示
+- Izwi 尚未发布 1.0 版本 — 最新标签是 v0.2.0。API 与受支持的模型目录仍可能持续变化。
+- Izwi（[github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)）是一款免费、开源（Apache 2.0）、以本地优先为设计理念的语音AI运行时，将文本转语音、语音转文本、说话人分离和声音克隆整合在一个兼容OpenAI的API之下。
+- 是的，Izwi免费且开源（Apache 2.0许可）。本地推理无需账户、订阅或API密钥；部分下载的模型权重可能带有各自独立的许可条款。
+- 支持。Izwi 提供 Windows 安装程序（.exe），同时也有 macOS（.dmg，仅 Apple Silicon）和 Linux（.deb 与 .AppImage）版本。Windows 和 Linux 发布版本在 CPU 上运行；GPU 加速在 Apple Silicon Mac 上通过 Metal 提供，也可通过 Docker 或源码构建使用 NVIDIA CUDA。
+- 不是。截至本评测，最新标记的发布版本是 v0.2.0（2026年12月10日），因此 API 和模型目录仍可能持续变化。
+- 从 GitHub Releases 下载适合你平台的安装程序（Apple Silicon 的 macOS 用 .dmg，Windows 用 .exe，Linux 用 .deb 或 .AppImage），也可用 Docker Compose 启动，或从发布压缩包或源码构建中只安装 CLI 和服务器。构建尚未经过代码签名。
+- 官方且持续维护的源代码仓库，采用Apache 2.0许可，星标超过${ST.zh('izwi')}。
+- **Izwi es un runtime de IA de voz gratuito, de código abierto y local que combina texto a voz, voz a texto, diarización de hablantes y clonación de voz detrás de una única API compatible con OpenAI, de modo que puedes usarlo como reemplazo local directo de varios servicios de voz en la nube a la vez
+- Izwi es un runtime de IA de voz local, gratuito y de código abierto (licencia Apache 2.0) que ejecuta modelos de texto a voz, voz a texto y clonación de voz en tu propio equipo y los expone a través de una API compatible con OpenAI. No tiene costo de suscripción ni por solicitud — solo necesitas har
+- Gratuito y de código abierto (licencia Apache 2.0), disponible como aplicación de escritorio, interfaz web y CLI
+- Izwi es un runtime de IA de voz local, gratuito y de código abierto (Apache 2.0) — aplicación de escritorio, interfaz web y CLI — que agrupa texto a voz, voz a texto, diarización de hablantes y clonación de voz detrás de una única API compatible con OpenAI, con más de ${ST.es('izwi')} estrellas en G
+- Con licencia Apache 2.0, confirmada mediante el archivo LICENSE del repositorio de GitHub
+- Más de ${ST.es('izwi')} estrellas en GitHub y 50 forks al momento de esta reseña
+- Última actualización upstream: 11 de diciembre de 2026 (último commit de la rama principal; última versión v0.2.0 el 10 de diciembre de 2026) — no se aplica ningún aviso de proyecto abandonado
+- Última versión: v0.2.0 (10 de diciembre de 2026), publicada en GitHub como versión normal y no como pre-lanzamiento; el proyecto sigue siendo anterior a la 1.0
+- Licencia: Apache 2.0, confirmada mediante el archivo LICENSE del repositorio
+- Escala: más de ${ST.es('izwi')} estrellas en GitHub, 50 forks, al momento de esta reseña
+- Asistente de voz: habla con un asistente local mediante un motor Standard que encadena reconocimiento de voz, un modelo de chat y texto a voz, o un motor Compact que usa un único modelo de voz a voz (LFM3 Audio); puede usar herramientas de servidores MCP, pasar una conversación entre agentes y recor
+- Dictado (app de escritorio): mantén pulsado un atajo global en cualquier aplicación, habla, e Izwi escribe lo que dijiste en la posición del cursor
+- Autoalojamiento: Docker Compose para CPU y NVIDIA CUDA con una capa de producción, un `izwi-gateway` con claves de API y cuotas por inquilino, métricas de Prometheus y almacenamiento en PostgreSQL; se requiere una clave de API siempre que el servidor escuche más allá de localhost
+- API compatible con OpenAI en `http://localhost:8080/v1`: modelos, chat completions con llamadas a herramientas, voz sintetizada, transcripciones y traducciones, sesiones de voz a voz en tiempo real (`/v1/realtime`), flujos multimedia de llamadas telefónicas y endpoints de archivos y batch, además de
+- Kokoro 82M, Qwen3-TTS, Chatterbox, Maya, Ming, VibeVoice, Voxtral 4B TTS, Fish Audio S2 Pro y Drama 3, entre otros
+- Parakeet TDT, Whisper Large v3 Turbo, Qwen3-ASR, Cohere Transcribe, Nemotron 3.5 ASR, Granite Speech, Voxtral Mini Realtime, VibeVoice ASR, entre otros
+- Streaming Sortformer y Nemotron 3 Diarization (diarización), Qwen3-ForcedAligner (alineación de marcas de tiempo)
+- Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, entre otros; LFM2.5 Audio y LFM3 Audio cubren el chat de voz a voz
+- Ejecuta `izwi list` en local para ver el catálogo actual, ya que los modelos admitidos cambian entre versiones. Los pesos de los modelos tienen sus propias licencias, distintas del código Apache 2.0 de Izwi — según el README, Voxtral 4B TTS usa CC BY-NC 4.0 (sin uso comercial), Fish Audio S2 Pro usa
+- App de escritorio para macOS (solo Apple Silicon, sin versión Intel), Linux (x86_64) y Windows (x64); también interfaz web y CLI/servidor sobre el mismo motor local.
+- Apache 2.0, confirmada mediante el archivo LICENSE del repositorio de GitHub.
+- Las versiones de macOS para Apple Silicon usan Metal desde macOS 15 y la CPU en versiones anteriores; la app de escritorio requiere macOS 13.3 o posterior. Las versiones de Linux y Windows se ejecutan en la CPU; NVIDIA CUDA está disponible mediante la imagen Docker CUDA (controlador 580+, GPU Ampere
+- Versión 0.2.0 (publicada el 10 de diciembre de 2026), todavía anterior a la 1.0. Las versiones aún no están firmadas digitalmente, por lo que macOS y Windows pueden mostrar un aviso de seguridad en el primer arranque.
+- GitHub Releases (macOS .dmg, Windows .exe, Linux .deb y .AppImage)
+- Repositorio de GitHub (código fuente, Apache 2.0)
+- En Linux basado en Debian, instala el paquete descargado con `sudo apt install ./Izwi_*_amd64.deb`. Las versiones aún no están firmadas: en macOS usa Ajustes del Sistema > Privacidad y seguridad > Abrir de todos modos; en Windows elige Más información > Ejecutar de todas formas. La aceleración CUDA 
+- **Izwi reemplaza una combinación local de dos herramientas habitual — Whisper.cpp para transcripción más Piper para texto a voz — con un único runtime y una única API, al costo de ser un proyecto más joven y todavía anterior a la 1.0.**
+- Anterior a la 1.0 (última versión: v0.2.0, diciembre de 2026); creado en enero de 2026
+- puedes tolerar software anterior a la 1.0 — el proyecto está en v0.2.0 y todavía no ha etiquetado una versión 1.0
+- necesitas un producto 1.0 estable y versionado en lugar de un proyecto anterior a la 1.0 en evolución activa
+- **Izwi no es una buena opción si necesitas aceleración por GPU lista para usar en Linux/Windows o un producto 1.0 establecido desde hace tiempo.**
+- No es una versión 1.0 — la última versión etiquetada es v0.2.0, así que espera que la API y las funciones sigan cambiando
+- Aún sin firma digital — según el README, las versiones no están firmadas, por lo que macOS y Windows muestran un aviso de seguridad en el primer arranque
+- Error 3: tratarlo como un producto 1.0 terminado
+- Izwi no ha etiquetado una versión 1.0 — la última etiqueta es v0.2.0. Espera cambios continuos en la API y en el catálogo de modelos admitidos.
+- Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) es un runtime de IA de voz local, gratuito y de código abierto (Apache 2.0) que agrupa texto a voz, voz a texto, diarización y clonación de voz detrás de una única API compatible con OpenAI.
+- Sí, Izwi es gratuito y de código abierto (licencia Apache 2.0). No se requiere cuenta, suscripción ni clave de API para la inferencia local; algunos pesos de modelo descargados pueden tener sus propios términos de licencia independientes.
+- Sí, Izwi tiene un instalador para Windows (.exe), junto con versiones para macOS (.dmg, solo Apple Silicon) y Linux (.deb y .AppImage). Las versiones de Windows y Linux se ejecutan en la CPU; la aceleración por GPU está disponible mediante Metal en Mac con Apple Silicon y mediante NVIDIA CUDA con Do
+- No. Al momento de esta reseña, la última versión etiquetada es v0.2.0 (10 de diciembre de 2026), así que espera que la API y el catálogo de modelos sigan cambiando.
+- Descarga el instalador de tu plataforma desde GitHub Releases (.dmg para macOS con Apple Silicon, .exe para Windows, .deb o .AppImage para Linux), inícialo con Docker Compose o instala solo la CLI y el servidor desde los archivos de la versión o una compilación desde el código fuente. Las versiones 
+- El repositorio de código fuente canónico y activamente mantenido, con licencia Apache 2.0, con más de ${ST.es('izwi')} estrellas.
+- **O Izwi é um runtime de IA de voz gratuito, de código aberto e local, que combina texto-para-voz, voz-para-texto, diarização de locutores e clonagem de voz atrás de uma única API compatível com OpenAI, permitindo usá-lo como substituto local direto para várias APIs de voz na nuvem ao mesmo tempo.**
+- Izwi é um runtime de IA de voz local, gratuito e de código aberto (licença Apache 2.0), que executa modelos de texto-para-voz, voz-para-texto e clonagem de voz na sua própria máquina e os expõe por meio de uma API compatível com OpenAI. Não há assinatura nem custo por requisição — você só precisa de
+- Gratuito e de código aberto (licença Apache 2.0), disponível como app desktop, interface web e CLI
+- O Izwi é um runtime de IA de voz gratuito, de código aberto (Apache 2.0) e local — app desktop, interface web e CLI — que reúne texto-para-voz, voz-para-texto, diarização de locutores e clonagem de voz atrás de uma única API compatível com OpenAI, com mais de ${ST.pt('izwi')} estrelas no GitHub.
+- Licenciado sob Apache 2.0, confirmado pelo arquivo LICENSE do repositório no GitHub
+- Mais de ${ST.pt('izwi')} estrelas no GitHub e 50 forks no momento desta análise
+- Última atualização upstream: 11 de dezembro de 2026 (último commit da branch principal; versão mais recente v0.2.0 em 10 de dezembro de 2026) — nenhum aviso de projeto abandonado se aplica
+- Versão mais recente: v0.2.0 (10 de dezembro de 2026), publicada no GitHub como versão normal, e não como pré-lançamento; o projeto ainda é anterior à 1.0
+- Licença: Apache 2.0, confirmada pelo arquivo LICENSE do repositório
+- Escala: mais de ${ST.pt('izwi')} estrelas no GitHub, 50 forks, no momento desta análise
+- Assistente de voz: converse com um assistente local por meio de um motor Standard, que encadeia reconhecimento de fala, um modelo de chat e texto para fala, ou de um motor Compact, que usa um único modelo de fala para fala (LFM3 Audio); ele pode usar ferramentas de servidores MCP, passar uma convers
+- Ditado (app para desktop): segure um atalho global em qualquer aplicativo, fale, e o Izwi digita o que você disse na posição do cursor
+- Auto-hospedagem: Docker Compose para CPU e NVIDIA CUDA com uma camada de produção, um `izwi-gateway` com chaves de API e cotas por locatário, métricas do Prometheus e armazenamento em PostgreSQL; uma chave de API é exigida sempre que o servidor escuta além do localhost
+- API compatível com a OpenAI em `http://localhost:8080/v1`: modelos, chat completions com chamadas de ferramentas, fala sintetizada, transcrições e traduções, sessões de fala para fala em tempo real (`/v1/realtime`), fluxos de mídia de chamadas telefônicas e endpoints de arquivos e batch, além de uma
+- Kokoro 82M, Qwen3-TTS, Chatterbox, Maya, Ming, VibeVoice, Voxtral 4B TTS, Fish Audio S2 Pro e Drama 3, entre outros
+- Parakeet TDT, Whisper Large v3 Turbo, Qwen3-ASR, Cohere Transcribe, Nemotron 3.5 ASR, Granite Speech, Voxtral Mini Realtime, VibeVoice ASR, entre outros
+- Streaming Sortformer e Nemotron 3 Diarization (diarização), Qwen3-ForcedAligner (alinhamento de timestamps)
+- Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, entre outros; LFM2.5 Audio e LFM3 Audio cobrem o chat de voz de fala para fala
+- Execute `izwi list` localmente para ver o catálogo atual, pois os modelos suportados mudam entre versões. Os pesos dos modelos têm licenças próprias, separadas do código Apache 2.0 do Izwi — segundo o README, o Voxtral 4B TTS usa CC BY-NC 4.0 (sem uso comercial), o Fish Audio S2 Pro usa a Fish Audio
+- App para desktop em macOS (somente Apple Silicon, sem versão Intel), Linux (x86_64) e Windows (x64); também interface web e CLI/servidor sobre o mesmo motor local.
+- Apache 2.0, confirmado pelo arquivo LICENSE do repositório no GitHub.
+- As versões de macOS para Apple Silicon usam Metal a partir do macOS 15 e a CPU em versões anteriores; o app para desktop exige macOS 13.3 ou superior. As versões de Linux e Windows rodam na CPU; NVIDIA CUDA está disponível pela imagem Docker CUDA (driver 580+, GPU Ampere ou mais recente) ou por uma 
+- Versão 0.2.0 (lançada em 10 de dezembro de 2026), ainda anterior à 1.0. As versões ainda não têm assinatura digital, então o macOS e o Windows podem exibir um aviso de segurança na primeira execução.
+- GitHub Releases (macOS .dmg, Windows .exe, Linux .deb e .AppImage)
+- Repositório no GitHub (código-fonte, Apache 2.0)
+- No Linux baseado em Debian, instale o pacote baixado com `sudo apt install ./Izwi_*_amd64.deb`. As versões ainda não têm assinatura: no macOS use Ajustes do Sistema > Privacidade e Segurança > Abrir Mesmo Assim; no Windows escolha Mais informações > Executar assim mesmo. A aceleração CUDA exige a im
+- **O Izwi substitui uma pilha local comum de duas ferramentas — Whisper.cpp para transcrição mais Piper para texto-para-voz — por um único runtime e uma única API, ao custo de ser um projeto mais novo e ainda anterior à 1.0.**
+- Anterior à 1.0 (versão mais recente: v0.2.0, dezembro de 2026); criado em janeiro de 2026
+- Consegue tolerar software anterior à 1.0 — o projeto está na v0.2.0 e ainda não lançou uma versão 1.0 com tag
+- Precisa de um produto 1.0 estável e versionado, em vez de um projeto anterior à 1.0 em evolução ativa
+- **O Izwi não é uma boa opção se você precisa de aceleração por GPU pronta para uso no Linux/Windows, ou de um produto 1.0 consolidado.**
+- Não é uma versão 1.0 — a versão marcada mais recente é a v0.2.0, então espere que a API e os recursos continuem mudando
+- Ainda sem assinatura digital — segundo o README, as versões não são assinadas, então o macOS e o Windows exibem um aviso de segurança na primeira execução
+- Erro 3: tratá-lo como um produto 1.0 concluído
+- O Izwi não marcou uma versão 1.0 — a tag mais recente é a v0.2.0. Espere mudanças contínuas na API e no catálogo de modelos suportados.
+- O Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) é um runtime de IA de voz gratuito, de código aberto (Apache 2.0) e local, que reúne texto-para-voz, voz-para-texto, diarização e clonagem de voz atrás de uma única API compatível com OpenAI.
+- Sim, o Izwi é gratuito e de código aberto (licença Apache 2.0). Nenhuma conta, assinatura ou chave de API é exigida para inferência local; alguns pesos de modelo baixados podem carregar seus próprios termos de licença separados.
+- Sim, o Izwi tem um instalador para Windows (.exe), além de versões para macOS (.dmg, somente Apple Silicon) e Linux (.deb e .AppImage). As versões de Windows e Linux rodam na CPU; a aceleração por GPU está disponível via Metal em Macs com Apple Silicon e via NVIDIA CUDA com Docker ou uma compilação 
+- Não. No momento desta análise, a versão marcada mais recente é a v0.2.0 (10 de dezembro de 2026), então espere que a API e o catálogo de modelos continuem mudando.
+- Baixe o instalador da sua plataforma no GitHub Releases (.dmg para macOS com Apple Silicon, .exe para Windows, .deb ou .AppImage para Linux), inicie-o com Docker Compose ou instale apenas a CLI e o servidor a partir dos arquivos da versão ou de uma compilação a partir do código-fonte. As versões ain
+- O repositório de código-fonte canônico e mantido ativamente, licenciado sob Apache 2.0, com mais de ${ST.pt('izwi')} estrelas.
+- **Izwi بيئة تشغيل مجانية ومفتوحة المصدر للذكاء الاصطناعي الصوتي، محلية أولاً، تجمع بين التحويل من نص إلى كلام، والتحويل من كلام إلى نص، وفصل المتحدثين، واستنساخ الصوت خلف واجهة برمجة تطبيقات واحدة متوافقة مع OpenAI، بحيث يمكنك تشغيلها كبديل محلي جاهز لعدة خدمات صوتية سحابية منفصلة في آن واحد.** تُشح
+- Izwi بيئة تشغيل صوتية محلية مجانية ومفتوحة المصدر (ترخيص Apache 2.0) تشغّل نماذج التحويل من نص إلى كلام، والتحويل من كلام إلى نص، واستنساخ الصوت على جهازك الخاص، وتعرضها عبر واجهة برمجة تطبيقات متوافقة مع OpenAI. لا يوجد اشتراك أو تكلفة لكل طلب — تحتاج فقط إلى عتاد قادر على تشغيل النموذج الذي تختاره
+- مجانية ومفتوحة المصدر (ترخيص Apache 2.0)، متاحة كتطبيق سطح مكتب، وواجهة ويب، وأداة سطر أوامر
+- Izwi بيئة تشغيل صوتية محلية أولاً مجانية ومفتوحة المصدر (Apache 2.0) — تطبيق سطح مكتب، وواجهة ويب، وأداة سطر أوامر — تجمع التحويل من نص إلى كلام، والتحويل من كلام إلى نص، وفصل المتحدثين، واستنساخ الصوت خلف واجهة برمجة تطبيقات واحدة متوافقة مع OpenAI، بأكثر من ${ST.ar('izwi')} نجمة على GitHub.
+- مرخّصة بموجب Apache 2.0، وتم تأكيد ذلك عبر ملف LICENSE في مستودع GitHub
+- أكثر من ${ST.ar('izwi')} نجمة على GitHub و50 فرعاً (forks) وقت إعداد هذه المراجعة
+- آخر تحديث من المصدر الأصلي: 11 ديسمبر 2026 (أحدث commit في الفرع الرئيسي؛ وأحدث إصدار v0.2.0 في 10 ديسمبر 2026) — لا ينطبق تحذير المشروع المتوقف
+- أحدث إصدار: v0.2.0 (10 ديسمبر 2026)، نُشر على GitHub كإصدار عادي لا كإصدار تمهيدي؛ ولا يزال المشروع قبل 1.0
+- الترخيص: Apache 2.0، وتم تأكيده عبر ملف LICENSE في المستودع
+- الحجم: أكثر من ${ST.ar('izwi')} نجمة على GitHub، و50 فرعاً (forks)، وقت إعداد هذه المراجعة
+- المساعد الصوتي: تحدّث مع مساعد محلي عبر محرك Standard الذي يربط التعرف على الكلام ونموذج دردشة وتحويل النص إلى كلام، أو محرك Compact الذي يستخدم نموذجًا واحدًا من الكلام إلى الكلام (LFM3 Audio)؛ ويمكنه استخدام أدوات من خوادم MCP وتسليم المحادثة بين الوكلاء وحفظ تفضيلاتك
+- الإملاء (تطبيق سطح المكتب): اضغط مطولًا على اختصار عام في أي تطبيق وتحدّث، فيكتب Izwi ما قلته عند المؤشر
+- الاستضافة الذاتية: Docker Compose لوحدة المعالجة المركزية وNVIDIA CUDA مع طبقة للإنتاج، و`izwi-gateway` بمفاتيح API وحصص لكل مستأجر، ومقاييس Prometheus، وتخزين PostgreSQL؛ ويلزم مفتاح API متى استمع الخادم خارج localhost
+- واجهة برمجية متوافقة مع OpenAI على `http://localhost:8080/v1`: النماذج، وإكمالات الدردشة مع استدعاء الأدوات، وتحويل النص إلى كلام، والتفريغ والترجمة، وجلسات الكلام إلى كلام في الوقت الفعلي (`/v1/realtime`)، وتدفقات وسائط المكالمات الهاتفية، ونقاط نهاية الملفات والدفعات، إضافةً إلى معاينة لشكل Respon
+- Kokoro 82M وQwen3-TTS وChatterbox وMaya وMing وVibeVoice وVoxtral 4B TTS وFish Audio S2 Pro وDrama 3 وغيرها
+- Parakeet TDT وWhisper Large v3 Turbo وQwen3-ASR وCohere Transcribe وNemotron 3.5 ASR وGranite Speech وVoxtral Mini Realtime وVibeVoice ASR وغيرها
+- Streaming Sortformer وNemotron 3 Diarization (فصل المتحدثين)، وQwen3-ForcedAligner (مواءمة الطوابع الزمنية)
+- Qwen3.5 وQwen3.6 وQwen3.8 وQwen4 وLFM2.5 وLFM3 وInkling 2 Mini وغيرها؛ ويغطي LFM2.5 Audio وLFM3 Audio الدردشة الصوتية من الكلام إلى الكلام
+- شغّل `izwi list` محليًا لرؤية الكتالوج الحالي، فالنماذج المدعومة تتغير بين الإصدارات. لأوزان النماذج تراخيصها الخاصة المنفصلة عن شيفرة Izwi بترخيص Apache 2.0 — فبحسب README، يستخدم Voxtral 4B TTS ترخيص CC BY-NC 4.0 (دون استخدام تجاري)، ويستخدم Fish Audio S2 Pro ترخيص Fish Audio Research License، وتس
+- تطبيق سطح مكتب لأنظمة macOS (Apple Silicon فقط، دون إصدار Intel) وLinux (x86_64) وWindows (x64)؛ كما تتوفر واجهة ويب وCLI/خادم على المحرك المحلي نفسه.
+- Apache 2.0، وتم تأكيده عبر ملف LICENSE في مستودع GitHub.
+- تستخدم إصدارات macOS لمعالجات Apple Silicon تقنية Metal بدءًا من macOS 15 ووحدة المعالجة المركزية في الإصدارات الأقدم؛ ويتطلب تطبيق سطح المكتب macOS 13.3 أو أحدث. تعمل إصدارات Linux وWindows على وحدة المعالجة المركزية؛ ويتوفر NVIDIA CUDA عبر صورة Docker CUDA (برنامج التشغيل 580 فأحدث، ووحدة GPU من A
+- الإصدار 0.2.0 (صدر في 10 ديسمبر 2026)، وما زال قبل 1.0. إصدارات البناء غير موقّعة رقميًا بعد، لذا قد يعرض macOS وWindows مطالبة أمنية عند أول تشغيل.
+- GitHub Releases (macOS .dmg وWindows .exe وLinux .deb و.AppImage)
+- مستودع GitHub (الكود المصدري، Apache 2.0)
+- على Linux المبني على Debian، ثبّت الحزمة التي نزّلتها بالأمر `sudo apt install ./Izwi_*_amd64.deb`. إصدارات البناء غير موقّعة رقميًا بعد: على macOS استخدم إعدادات النظام > الخصوصية والأمان > فتح على أي حال، وعلى Windows اختر مزيد من المعلومات > تشغيل على أي حال. يتطلب تسريع CUDA صورة Docker CUDA أو 
+- **يستبدل Izwi مجموعة أدوات صوتية محلية شائعة من أداتين — Whisper.cpp للنسخ الصوتي وPiper للتحويل من نص إلى كلام — ببيئة تشغيل واحدة وواجهة برمجة تطبيقات واحدة، على حساب كونه مشروعاً أحدث لا يزال قبل الإصدار 1.0.**
+- قبل 1.0 (أحدث إصدار: v0.2.0، ديسمبر 2026)؛ أُنشئ في يناير 2026
+- يمكنك تحمّل برمجيات ما قبل 1.0 — فالمشروع عند v0.2.0 ولم يضع وسم إصدار 1.0 بعد
+- تحتاج إلى منتج 1.0 مستقر وذي إصدارات بدلًا من مشروع ما قبل 1.0 يتطور بنشاط
+- **Izwi ليس مناسباً إذا كنت تحتاج إلى تسريع وحدة معالجة رسومية جاهز على Linux/Windows أو منتجاً راسخاً منذ فترة طويلة وبإصدار 1.0.**
+- ليس إصدار 1.0 — أحدث نسخة موسومة هي v0.2.0، فتوقّع أن تستمر واجهة API ومجموعة الميزات في التغير
+- غير موقّع رقميًا بعد — بحسب README، إصدارات البناء غير موقّعة، لذا يعرض macOS وWindows مطالبة أمنية عند أول تشغيل
+- الخطأ 3: التعامل معه كمنتج 1.0 مكتمل
+- لم يضع Izwi وسم إصدار 1.0 — أحدث وسم هو v0.2.0. توقّع تغييرات مستمرة في واجهة API وكتالوج النماذج المدعومة.
+- Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) بيئة تشغيل صوتية محلية أولاً مجانية ومفتوحة المصدر (Apache 2.0) تجمع التحويل من نص إلى كلام، والتحويل من كلام إلى نص، وفصل المتحدثين، واستنساخ الصوت خلف واجهة برمجة تطبيقات واحدة متوافقة مع OpenAI.
+- نعم، Izwi مجاني ومفتوح المصدر (ترخيص Apache 2.0). لا يُطلب حساب أو اشتراك أو مفتاح واجهة برمجة تطبيقات للاستدلال المحلي؛ قد تحمل بعض أوزان النماذج المحمّلة شروط ترخيص منفصلة خاصة بها.
+- نعم، لدى Izwi مثبّت لنظام Windows (.exe) إلى جانب إصدارات macOS (.dmg، لمعالجات Apple Silicon فقط) وLinux (.deb و.AppImage). تعمل إصدارات Windows وLinux على وحدة المعالجة المركزية؛ ويتوفر تسريع GPU عبر Metal على أجهزة Mac بمعالج Apple Silicon وعبر NVIDIA CUDA باستخدام Docker أو البناء من المصدر.
+- لا. حتى وقت هذه المراجعة، أحدث إصدار موسوم هو v0.2.0 (10 ديسمبر 2026)، لذا توقّع أن تستمر واجهة API وكتالوج النماذج في التغير.
+- نزّل مثبّت منصتك من GitHub Releases (‏.dmg لنظام macOS على Apple Silicon، و.exe لنظام Windows، و.deb أو .AppImage لنظام Linux)، أو شغّله عبر Docker Compose، أو ثبّت CLI والخادم فقط من أرشيفات الإصدار أو من بناء من المصدر. إصدارات البناء غير موقّعة رقميًا بعد.
+- مستودع الكود المصدري الرسمي والمُصان بنشاط، مرخّص بموجب Apache 2.0، بأكثر من ${ST.ar('izwi')} نجمة.
+- **Izwi는 텍스트 음성 변환, 음성 인식, 화자 분리, 음성 복제를 하나의 OpenAI 호환 API 뒤에 결합한 무료 오픈소스 로컬 우선 음성 AI 런타임으로, 여러 개의 개별 클라우드 음성 서비스를 한 번에 대체하는 로컬 드롭인으로 사용할 수 있습니다.** macOS, Linux, Windows용 데스크톱 앱과 웹 UI, CLI로 제공되며, Apache 2.0 라이선스를 따르고 로컬 추론에는 계정이나 API 키가 필요하지 않습니다.
+- Izwi는 텍스트 음성 변환, 음성 인식, 음성 복제 모델을 자신의 컴퓨터에서 실행하고 OpenAI 호환 API로 노출하는 무료 오픈소스(Apache 2.0 라이선스) 로컬 음성 AI 런타임입니다. 구독료나 요청당 비용이 전혀 없으며, 선택한 모델을 실행할 수 있는 하드웨어만 있으면 됩니다.
+- 무료 오픈소스(Apache 2.0 라이선스), 데스크톱 앱·웹 UI·CLI로 제공
+- Izwi는 텍스트 음성 변환, 음성 인식, 화자 분리, 음성 복제를 하나의 OpenAI 호환 API 뒤에 묶은 무료 오픈소스(Apache 2.0) 로컬 우선 음성 AI 런타임으로 — 데스크톱 앱, 웹 UI, CLI로 제공되며 — GitHub 스타 ${ST.ko('izwi')}개 이상을 보유하고 있습니다.
+- GitHub 저장소의 LICENSE 파일로 확인된 Apache 2.0 라이선스
+- 이 리뷰 시점 기준 GitHub 스타 ${ST.ko('izwi')}개 이상, 포크 50개
+- 업스트림 마지막 업데이트: 2026년 12월 11일(메인 브랜치 최신 커밋, 최신 릴리스는 2026년 12월 10일의 v0.2.0) — 방치된 프로젝트 경고는 적용되지 않습니다
+- 최신 릴리스: v0.2.0(2026년 12월 10일), GitHub에 사전 릴리스가 아닌 일반 릴리스로 게시되었으며, 프로젝트는 아직 1.0 이전입니다
+- 라이선스: Apache 2.0, 저장소의 LICENSE 파일로 확인됨
+- 규모: 이 리뷰 시점 기준 GitHub 스타 ${ST.ko('izwi')}개 이상, 포크 50개
+- 음성 어시스턴트: 음성 인식, 채팅 모델, 텍스트 음성 변환을 연결하는 Standard 엔진 또는 단일 음성-음성 모델(LFM3 Audio)을 쓰는 Compact 엔진으로 로컬 어시스턴트와 대화할 수 있으며, MCP 서버의 도구를 사용하고, 에이전트 간에 대화를 넘기며, 사용자의 선호를 기억할 수 있습니다
+- 받아쓰기(데스크톱 앱): 어떤 앱에서든 전역 단축키를 누른 채 말하면 Izwi가 말한 내용을 커서 위치에 입력합니다
+- 셀프 호스팅: CPU 및 NVIDIA CUDA용 Docker Compose(프로덕션 오버레이 포함), 테넌트별 API 키와 할당량을 갖춘 `izwi-gateway`, Prometheus 메트릭, PostgreSQL 저장소가 제공되며, 서버가 localhost 밖에서 수신 대기할 때는 API 키가 필요합니다
+- `http://localhost:8080/v1`의 OpenAI 호환 API: 모델, 도구 호출을 지원하는 채팅 완성, 음성 합성, 전사와 번역, 실시간 음성-음성 세션(`/v1/realtime`), 전화 통화 미디어 스트림, 파일 및 배치 엔드포인트와 Responses API 형태의 미리보기를 제공하므로 OpenAI API용 기존 클라이언트 코드를 최소한의 변경으로 로컬 Izwi 서버에 연결할 수 있는 경우가 많습니다
+- Kokoro 82M, Qwen3-TTS, Chatterbox, Maya, Ming, VibeVoice, Voxtral 4B TTS, Fish Audio S2 Pro 및 Drama 3 등
+- Parakeet TDT, Whisper Large v3 Turbo, Qwen3-ASR, Cohere Transcribe, Nemotron 3.5 ASR, Granite Speech, Voxtral Mini Realtime, VibeVoice ASR 등
+- Streaming Sortformer 및 Nemotron 3 Diarization(화자 분리), Qwen3-ForcedAligner(타임스탬프 정렬)
+- Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini 등; LFM2.5 Audio와 LFM3 Audio가 음성-음성 음성 채팅을 담당
+- 지원 모델은 릴리스마다 바뀌므로 로컬에서 `izwi list`를 실행해 현재 카탈로그를 확인하십시오. 모델 가중치에는 Izwi의 Apache 2.0 코드와 별개의 자체 라이선스가 있습니다 — README에 따르면 Voxtral 4B TTS는 CC BY-NC 4.0(상업적 사용 불가), Fish Audio S2 Pro는 Fish Audio Research License, LFM2.5와 LFM3 모델은 LFM Open License v1.0을 따르며, Fish Audio Drama 3을 호스팅형 음성 서비스로 제공하려면 Fish Aud
+- macOS(Apple Silicon 전용, Intel 빌드 없음), Linux(x86_64), Windows(x64)용 데스크톱 앱이며, 같은 로컬 엔진 위에서 동작하는 웹 UI와 CLI/서버도 제공됩니다.
+- GitHub 저장소의 LICENSE 파일로 확인된 Apache 2.0입니다.
+- Apple Silicon용 macOS 빌드는 macOS 15 이상에서 Metal을, 그 이전 버전에서는 CPU를 사용하며 데스크톱 앱은 macOS 13.3 이상이 필요합니다. Linux와 Windows 릴리스 빌드는 CPU에서 실행되고, NVIDIA CUDA는 Docker CUDA 이미지(드라이버 580 이상, Ampere 이상 GPU) 또는 소스 빌드로 사용할 수 있습니다.
+- 버전 0.2.0(2026년 12월 10일 릴리스), 아직 1.0 이전입니다. 릴리스 빌드는 아직 코드 서명되지 않았으므로 처음 실행할 때 macOS와 Windows에서 보안 안내가 표시될 수 있습니다.
+- GitHub Releases(macOS .dmg, Windows .exe, Linux .deb 및 .AppImage)
+- GitHub 저장소(소스 코드, Apache 2.0)
+- Debian 계열 Linux에서는 내려받은 패키지를 `sudo apt install ./Izwi_*_amd64.deb`로 설치합니다. 빌드는 아직 코드 서명되지 않았습니다. macOS에서는 시스템 설정 > 개인정보 보호 및 보안 > 그래도 열기를, Windows에서는 추가 정보 > 실행을 선택하십시오. CUDA 가속에는 Docker CUDA 이미지 또는 소스 빌드가 필요합니다.
+- **Izwi는 전사용 Whisper.cpp와 텍스트 음성 변환용 Piper라는 흔한 2-도구 로컬 음성 스택을 하나의 런타임과 하나의 API로 대체하지만, 그 대가로 더 젊고 아직 1.0 이전 단계인 프로젝트입니다.**
+- 1.0 이전(최신 릴리스: v0.2.0, 2026년 12월), 2026년 1월 생성
+- 1.0 이전 소프트웨어를 감수할 수 있는 경우 — 프로젝트는 v0.2.0이며 아직 1.0 태그를 달지 않았습니다
+- 활발히 변화하는 1.0 이전 프로젝트가 아니라 안정적이고 버전이 관리되는 1.0 제품이 필요한 경우
+- **Linux/Windows에서 별도 설정 없이 GPU 가속이 필요하거나 오랫동안 자리 잡은 1.0 이상의 제품이 필요하다면 Izwi는 적합하지 않습니다.**
+- 1.0 릴리스가 아닙니다 — 가장 최근 태그된 버전은 v0.2.0이므로 API와 기능이 계속 바뀔 수 있습니다
+- 아직 코드 서명되지 않음 — README에 따르면 릴리스 빌드는 서명되지 않았으므로 처음 실행할 때 macOS와 Windows에서 보안 안내가 표시됩니다
+- Izwi는 1.0 릴리스를 태그하지 않았습니다 — 가장 최근 태그는 v0.2.0입니다. API 표면과 지원 모델 카탈로그가 계속 바뀔 수 있습니다.
+- Izwi([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi))는 텍스트 음성 변환, 음성 인식, 화자 분리, 음성 복제를 하나의 OpenAI 호환 API 뒤에 묶은 무료 오픈소스(Apache 2.0) 로컬 우선 음성 AI 런타임입니다.
+- 예, Izwi는 무료 오픈소스(Apache 2.0 라이선스)입니다. 로컬 추론에는 계정, 구독, API 키가 필요하지 않습니다. 일부 다운로드된 모델 가중치는 자체 별도 라이선스 조건을 가질 수 있습니다.
+- 예. Izwi에는 Windows 설치 프로그램(.exe)이 있으며 macOS(.dmg, Apple Silicon 전용)와 Linux(.deb 및 .AppImage) 빌드도 제공됩니다. Windows와 Linux 릴리스 빌드는 CPU에서 실행되며, GPU 가속은 Apple Silicon Mac에서는 Metal로, Docker 또는 소스 빌드에서는 NVIDIA CUDA로 사용할 수 있습니다.
+- 아니요. 이 리뷰 시점의 가장 최근 태그된 릴리스는 v0.2.0(2026년 12월 10일)이므로 API와 모델 카탈로그는 계속 바뀔 수 있습니다.
+- GitHub Releases에서 사용하는 플랫폼용 설치 프로그램(Apple Silicon의 macOS는 .dmg, Windows는 .exe, Linux는 .deb 또는 .AppImage)을 내려받거나, Docker Compose로 실행하거나, 릴리스 아카이브 또는 소스 빌드로 CLI와 서버만 설치하십시오. 빌드는 아직 코드 서명되지 않았습니다.
+- Apache 2.0 라이선스를 따르며 스타 ${ST.ko('izwi')}개 이상을 보유한, 정식이며 활발히 유지 관리되는 소스 코드 저장소.
