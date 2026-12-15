@@ -106397,5 +106397,30 @@
       "period": "2026-11-18..2026-12-15"
     },
     "deployedAt": null
+  },
+  {
+    "id": "5e410d7e-590b-4c0c-90f8-6790c341dce4",
+    "slug": "power-local-llm/honey-llm-review",
+    "date": "2026-12-15T18:12:26.677Z",
+    "fields": [
+      {
+        "field": "seoTitle(ja,zh,ar)+metaDescription(ar)",
+        "old": "over locale budget",
+        "new": "within budget; Play re-check 2026-12-15"
+      }
+    ],
+    "queries": [
+      "honey ai chatbot",
+      "honey ai review",
+      "honey ai"
+    ],
+    "baseline": {
+      "position": 10.5,
+      "impressions": 245,
+      "clicks": 3,
+      "ctr": 0.012244897959183673,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
   }
 ]
