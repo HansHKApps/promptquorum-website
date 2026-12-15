@@ -106371,7 +106371,11 @@
       "ctr": 0,
       "period": "90d to 2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "2ed5f4e0-be1a-4901-b565-8e520735cfc7",
@@ -106396,7 +106400,11 @@
       "ctr": 0.0019633855133987794,
       "period": "2026-11-18..2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "749905c7-a451-466e-9477-6c74268eabe0",
@@ -106431,7 +106439,11 @@
       "ctr": 0,
       "period": "2026-09-17..2026-12-15 (en, 90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "8650193e-46e7-4df9-9392-a497357f4500",
@@ -106457,7 +106469,11 @@
       "ctr": 0.0031380753138075313,
       "period": "2026-11-18..2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "5e410d7e-590b-4c0c-90f8-6790c341dce4",
@@ -106482,7 +106498,11 @@
       "ctr": 0.012244897959183673,
       "period": "2026-11-18..2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "6dbeb860-caf0-40df-b651-674286f5b364",
@@ -106502,7 +106522,11 @@
       "paiqi smart image"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "78f99e97-751f-4964-9a0f-f9549b70473e",
@@ -106547,7 +106571,11 @@
       "ctr": 0.007352941176470588,
       "period": "2026-09-17..2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "2d504ee4-c93d-47aa-8c46-cc16b44dfc2d",
@@ -106578,7 +106606,11 @@
       "ctr": 0.027586206896551724,
       "period": "28d to 2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "1bfd88da-93a0-4d33-903b-f1a24cd7e441",
@@ -106596,7 +106628,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "0bfffa3e-5e5e-4145-a8bc-2628a31f89bc",
@@ -106614,7 +106650,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "56595a05-94e2-4cbc-abdb-0b33dacef3d5",
@@ -106632,7 +106672,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "13015b97-4753-458f-88f8-22161249f64a",
@@ -106650,7 +106694,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "9f7f4c5e-1c32-4520-be63-ee64ece40a4f",
@@ -106668,7 +106716,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "b19b6ad8-6929-4087-a70c-30148bbc6d6f",
@@ -106686,7 +106738,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "faf4c4b3-b5b1-454a-966c-06a43a4e430e",
@@ -106704,7 +106760,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "5f769212-7316-4136-9bd9-7938b3da0b41",
@@ -106722,7 +106782,11 @@
       "friedrichai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "a3a8fdbe-ab2f-4a2a-a053-76552f560d54",
@@ -106753,7 +106817,11 @@
       "ctr": 0.004455909943714822,
       "period": "90d to 2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "4c11d4a7-dc73-4b10-8868-27fe3bca07ac",
@@ -106778,7 +106846,11 @@
       "cursor privacy mode"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "baeb8ed0-adda-47dc-97a3-fd7dd9b763ed",
@@ -106801,7 +106873,11 @@
       "cursor local"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "536f7295-6e17-4511-a563-b9c7d798647d",
@@ -106826,7 +106902,11 @@
       "cursor local llm"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "4f9920fe-e783-43fd-9374-bdfbe88a89ba",
@@ -106850,7 +106930,11 @@
       "local mode"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "7cbcbdee-d72a-42b2-acd1-8aa7da3c235e",
@@ -106874,7 +106958,11 @@
       "cursor ollama"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "4bf2e9d2-b816-48ed-b911-72ebc1a807d8",
@@ -106898,7 +106986,11 @@
       "cursor cloud vs local"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "63f25a4a-8eed-4ca2-94e4-ef5cc7bcecf2",
@@ -106921,7 +107013,11 @@
       "cursor local"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "6a10b72a-64a1-4ce3-a7c0-3a68cd11dadc",
@@ -106945,7 +107041,11 @@
       "cursor 후기"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "538abc44-2056-4d4b-967b-0fc703ed0141",
@@ -106968,7 +107068,11 @@
       "ctr": 0,
       "period": "2026-09-17..2026-12-15 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "7b3be401-23db-428e-a6ef-33831a8b47dd",
@@ -106995,7 +107099,11 @@
       "ctr": 0.0016789791806581598,
       "period": "28d to 2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "458a96ff-6076-43a4-a89d-97e10d88241b",
@@ -107018,7 +107126,11 @@
       "ctr": 0,
       "period": "2026-11-18..2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   },
   {
     "id": "8e4a1d9e-729b-4b77-bdb3-4d8facf4c069",
@@ -107060,6 +107172,10 @@
       "ctr": 0.0024009603841536613,
       "period": "28d to 2026-12-15"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-15",
+    "measure": {
+      "t14": "2026-12-29",
+      "t28": "2027-01-12"
+    }
   }
 ]
