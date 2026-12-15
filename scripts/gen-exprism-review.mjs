@@ -16,7 +16,7 @@ const D = {
     audience: 'Creators on Mac or Windows who want notes, transcription and video editing in one app and want to know what stays on the computer.',
     readTime: '5 min read',
     keywords: ['exprism review', 'exprism app', 'exprism ai', 'local ai creator workspace', 'local transcription mac windows', 'offline ai video editing'],
-    lead: '**No update has been listed since 1 September 2026, so check that the project is still maintained before relying on it.** Exprism is a creator workspace for Mac and Windows that joins notes, transcription, video editing and publishing, with AI that runs locally through an engine such as Ollama. It is a hybrid tool: an external AI service is an explicit opt-in, and publishing needs the internet. This review covers version 0.1.39 of 1 September 2026 and was not hands-on tested.',
+    lead: '**The latest version listed is 0.1.39, last updated 1 September 2026.** Exprism is a creator workspace for Mac and Windows that joins notes, transcription, video editing and publishing, with AI that runs locally through an engine such as Ollama. It is a hybrid tool: an external AI service is an explicit opt-in, and publishing needs the internet. This review covers version 0.1.39 of 1 September 2026 and was not hands-on tested.',
     qa: {
       q: 'Is Exprism worth trying if you want AI that stays on your computer?',
       a: 'It is worth a look if you want one creator app and accept an Early Access product from one developer. The company says summaries, sorting and transcription run offline and that it does not send your notes, media or transcriptions.',
@@ -124,7 +124,7 @@ const D = {
     audience: 'Creator auf Mac oder Windows, die Notizen, Transkription und Videoschnitt in einer App wünschen und wissen wollen, was auf dem Rechner bleibt.',
     readTime: '5 Min. Lesezeit',
     keywords: ['exprism test', 'exprism app', 'exprism ki', 'lokale ki creator workspace', 'lokale transkription mac windows', 'offline ki videoschnitt'],
-    lead: '**Seit dem 1. September 2026 ist kein Update aufgeführt; prüfen Sie daher, ob das Projekt noch gepflegt wird, bevor Sie sich darauf verlassen.** Exprism ist ein Creator-Workspace für Mac und Windows, der Notizen, Transkription, Videoschnitt und Veröffentlichung verbindet, mit KI, die lokal über eine Engine wie Ollama läuft. Es ist ein Hybrid-Werkzeug: Ein externer KI-Dienst ist eine ausdrückliche Wahl, und das Veröffentlichen braucht das Internet. Die Rezension behandelt Version 0.1.39 vom 1. September 2026; die App wurde nicht selbst getestet.',
+    lead: '**Die neueste aufgeführte Version ist 0.1.39, zuletzt aktualisiert am 1. September 2026.** Exprism ist ein Creator-Workspace für Mac und Windows, der Notizen, Transkription, Videoschnitt und Veröffentlichung verbindet, mit KI, die lokal über eine Engine wie Ollama läuft. Es ist ein Hybrid-Werkzeug: Ein externer KI-Dienst ist eine ausdrückliche Wahl, und das Veröffentlichen braucht das Internet. Die Rezension behandelt Version 0.1.39 vom 1. September 2026; die App wurde nicht selbst getestet.',
     qa: {
       q: 'Lohnt sich Exprism, wenn die KI auf Ihrem Rechner bleiben soll?',
       a: 'Ein Blick lohnt sich, wenn Sie eine Creator-App möchten und ein Early-Access-Produkt eines einzelnen Entwicklers akzeptieren. Laut Anbieter laufen Zusammenfassungen, Sortierung und Transkription offline, und Notizen, Medien und Transkripte werden nicht gesendet.',
@@ -232,7 +232,7 @@ const D = {
     audience: 'Créateurs sur Mac ou Windows qui veulent notes, transcription et montage vidéo dans une seule application et savoir ce qui reste sur l’ordinateur.',
     readTime: '5 min de lecture',
     keywords: ['avis exprism', 'application exprism', 'exprism ia', 'espace de création ia locale', 'transcription locale mac windows', 'montage vidéo ia hors ligne'],
-    lead: '**Aucune mise à jour n’est listée depuis le 1er septembre 2026 : vérifiez que le projet est toujours maintenu avant de vous y fier.** Exprism est un espace de création pour Mac et Windows qui réunit notes, transcription, montage vidéo et publication, avec une IA qui tourne en local via un moteur comme Ollama. C’est un outil hybride : un service d’IA externe est un choix explicite, et la publication demande Internet. Cet avis couvre la version 0.1.39 du 1er septembre 2026 ; l’application n’a pas été testée.',
+    lead: '**La dernière version listée est la 0.1.39, mise à jour le 1er septembre 2026.** Exprism est un espace de création pour Mac et Windows qui réunit notes, transcription, montage vidéo et publication, avec une IA qui tourne en local via un moteur comme Ollama. C’est un outil hybride : un service d’IA externe est un choix explicite, et la publication demande Internet. Cet avis couvre la version 0.1.39 du 1er septembre 2026 ; l’application n’a pas été testée.',
     qa: {
       q: 'Exprism vaut-il le coup si vous voulez une IA qui reste sur votre ordinateur ?',
       a: 'Il mérite un coup d’œil si vous voulez une application de création et acceptez un produit en accès anticipé d’un seul développeur. Selon l’éditeur, résumés, tri et transcription fonctionnent hors ligne et il n’envoie ni vos notes, ni vos médias, ni vos transcriptions.',
@@ -340,7 +340,7 @@ const D = {
     audience: 'Creadores en Mac o Windows que quieren notas, transcripción y edición de vídeo en una sola app y saber qué se queda en el equipo.',
     readTime: '5 min de lectura',
     keywords: ['reseña exprism', 'app exprism', 'exprism ia', 'espacio creadores ia local', 'transcripción local mac windows', 'edición de vídeo ia sin conexión'],
-    lead: '**No consta ninguna actualización desde el 1 de septiembre de 2026; comprueba si el proyecto sigue mantenido antes de depender de él.** Exprism es un espacio para creadores en Mac y Windows que une notas, transcripción, edición de vídeo y publicación, con una IA que se ejecuta en local mediante un motor como Ollama. Es una herramienta híbrida: un servicio de IA externo es una opción explícita y publicar requiere internet. Esta reseña cubre la versión 0.1.39 del 1 de septiembre de 2026 y no se probó en la práctica.',
+    lead: '**La última versión listada es la 0.1.39, actualizada el 1 de septiembre de 2026.** Exprism es un espacio para creadores en Mac y Windows que une notas, transcripción, edición de vídeo y publicación, con una IA que se ejecuta en local mediante un motor como Ollama. Es una herramienta híbrida: un servicio de IA externo es una opción explícita y publicar requiere internet. Esta reseña cubre la versión 0.1.39 del 1 de septiembre de 2026 y no se probó en la práctica.',
     qa: {
       q: '¿Merece la pena probar Exprism si quieres que la IA se quede en tu equipo?',
       a: 'Merece un vistazo si quieres una app para creadores y aceptas un producto en acceso anticipado de un solo desarrollador. Según la empresa, los resúmenes, la clasificación y la transcripción funcionan sin conexión y no envía tus notas, medios ni transcripciones.',
@@ -448,7 +448,7 @@ const D = {
     audience: 'Criadores no Mac ou no Windows que querem notas, transcrição e edição de vídeo em um só aplicativo e saber o que fica no computador.',
     readTime: '5 min de leitura',
     keywords: ['análise exprism', 'app exprism', 'exprism ia', 'espaço criadores ia local', 'transcrição local mac windows', 'edição de vídeo ia offline'],
-    lead: '**Nenhuma atualização consta desde 1º de setembro de 2026; confira se o projeto ainda é mantido antes de depender dele.** O Exprism é um espaço para criadores no Mac e no Windows que une notas, transcrição, edição de vídeo e publicação, com IA que roda localmente por um mecanismo como o Ollama. É uma ferramenta híbrida: um serviço de IA externo é uma escolha explícita, e publicar exige internet. Esta análise cobre a versão 0.1.39 de 1º de setembro de 2026 e não foi testada na prática.',
+    lead: '**A versão mais recente listada é a 0.1.39, atualizada em 1º de setembro de 2026.** O Exprism é um espaço para criadores no Mac e no Windows que une notas, transcrição, edição de vídeo e publicação, com IA que roda localmente por um mecanismo como o Ollama. É uma ferramenta híbrida: um serviço de IA externo é uma escolha explícita, e publicar exige internet. Esta análise cobre a versão 0.1.39 de 1º de setembro de 2026 e não foi testada na prática.',
     qa: {
       q: 'Vale testar o Exprism se você quer que a IA fique no seu computador?',
       a: 'Vale uma olhada se você quer um aplicativo para criadores e aceita um produto em acesso antecipado de um único desenvolvedor. Segundo a empresa, resumos, organização e transcrição funcionam offline e ela não envia suas notas, mídias nem transcrições.',
@@ -556,7 +556,7 @@ const D = {
     audience: 'MacまたはWindowsで、ノート・文字起こし・動画編集を一つのアプリで使いたく、何が手元に残るのかを知りたいクリエイター。',
     readTime: '5分で読める',
     keywords: ['exprism レビュー', 'exprism アプリ', 'exprism ai', 'ローカルai クリエイター', 'ローカル 文字起こし mac windows', 'オフライン ai 動画編集'],
-    lead: '**2026年9月1日以降の更新は確認できません。頼る前に、プロジェクトが今も保守されているかをご確認ください。** Exprismは、ノート、文字起こし、動画編集、公開をまとめたMac・Windows向けのクリエイター用ワークスペースで、AIはOllamaなどのエンジンでローカル実行されます。ハイブリッド型のツールで、外部AIサービスは明示的に選ぶ場合のみ、公開にはインターネットが必要です。このレビューは2026年9月1日のバージョン0.1.39が対象で、実機での検証は行っていません。',
+    lead: '**掲載されている最新バージョンは0.1.39で、最終更新は2026年9月1日です。** Exprismは、ノート、文字起こし、動画編集、公開をまとめたMac・Windows向けのクリエイター用ワークスペースで、AIはOllamaなどのエンジンでローカル実行されます。ハイブリッド型のツールで、外部AIサービスは明示的に選ぶ場合のみ、公開にはインターネットが必要です。このレビューは2026年9月1日のバージョン0.1.39が対象で、実機での検証は行っていません。',
     qa: {
       q: 'AIを手元のパソコンに留めたい場合、Exprismは試す価値がありますか？',
       a: 'クリエイター向けアプリを探していて、個人開発の早期アクセス製品を許容できるなら、見る価値があります。提供元によると、要約、整理、文字起こしはオフラインで動き、ノート、メディア、文字起こしは送信されません。',
@@ -664,7 +664,7 @@ const D = {
     audience: '使用 Mac 或 Windows、想在一个应用里完成笔记、转写和视频剪辑，并想知道哪些数据留在本机的创作者。',
     readTime: '5 分钟阅读',
     keywords: ['exprism 评测', 'exprism 应用', 'exprism ai', '本地 ai 创作者工作台', '本地转写 mac windows', '离线 ai 视频剪辑'],
-    lead: '**自 2026 年 9 月 1 日起未见更新记录，使用前请先确认项目是否仍在维护。** Exprism 是面向 Mac 和 Windows 的创作者工作台，整合笔记、转写、视频剪辑和发布，AI 通过 Ollama 等引擎在本地运行。它是混合型工具：外部 AI 服务需要你主动选择，发布则需要联网。本评测针对 2026 年 9 月 1 日的 0.1.39 版本，未经实测。',
+    lead: '**目前列出的最新版本为 0.1.39，最近更新于 2026 年 9 月 1 日。** Exprism 是面向 Mac 和 Windows 的创作者工作台，整合笔记、转写、视频剪辑和发布，AI 通过 Ollama 等引擎在本地运行。它是混合型工具：外部 AI 服务需要你主动选择，发布则需要联网。本评测针对 2026 年 9 月 1 日的 0.1.39 版本，未经实测。',
     qa: {
       q: '如果希望 AI 留在自己电脑上，Exprism 值得试吗？',
       a: '如果你想要一款创作者应用，并能接受单人开发的抢先体验版，值得一看。厂商称摘要、整理和转写可离线运行，且不会发送你的笔记、媒体或转写内容。',
@@ -772,7 +772,7 @@ const D = {
     audience: 'مبدعون على Mac أو Windows يريدون الملاحظات والتفريغ النصي وتحرير الفيديو في تطبيق واحد ويريدون معرفة ما يبقى على الحاسوب.',
     readTime: '5 دقائق للقراءة',
     keywords: ['مراجعة exprism', 'تطبيق exprism', 'exprism ai', 'ذكاء اصطناعي محلي للمبدعين', 'تفريغ نصي محلي mac windows', 'تحرير فيديو بالذكاء الاصطناعي دون اتصال'],
-    lead: '**لا يُعرض أي تحديث منذ 1 سبتمبر 2026، فتحقق من أن المشروع ما زال قيد الصيانة قبل الاعتماد عليه.** Exprism مساحة عمل للمبدعين على Mac وWindows تجمع الملاحظات والتفريغ النصي وتحرير الفيديو والنشر، بذكاء اصطناعي يعمل محليًا عبر محرك مثل Ollama. وهو أداة هجينة: خدمة الذكاء الاصطناعي الخارجية خيار صريح، والنشر يتطلب الإنترنت. تغطي المراجعة الإصدار 0.1.39 بتاريخ 1 سبتمبر 2026 ولم يُختبر عمليًا.',
+    lead: '**أحدث إصدار مدرج هو 0.1.39، وآخر تحديث له في 1 سبتمبر 2026.** Exprism مساحة عمل للمبدعين على Mac وWindows تجمع الملاحظات والتفريغ النصي وتحرير الفيديو والنشر، بذكاء اصطناعي يعمل محليًا عبر محرك مثل Ollama. وهو أداة هجينة: خدمة الذكاء الاصطناعي الخارجية خيار صريح، والنشر يتطلب الإنترنت. تغطي المراجعة الإصدار 0.1.39 بتاريخ 1 سبتمبر 2026 ولم يُختبر عمليًا.',
     qa: {
       q: 'هل يستحق Exprism التجربة إن أردت بقاء الذكاء الاصطناعي على حاسوبك؟',
       a: 'يستحق النظر إن أردت تطبيقًا للمبدعين وقبلت منتجًا في الوصول المبكر من مطوّر واحد. تقول الشركة إن التلخيص والفرز والتفريغ النصي تعمل دون اتصال، وإنها لا ترسل ملاحظاتك ولا وسائطك ولا تفريغاتك.',
@@ -880,7 +880,7 @@ const D = {
     audience: 'Mac 또는 Windows에서 노트, 전사, 영상 편집을 한 앱으로 쓰고 싶고 컴퓨터에 무엇이 남는지 알고 싶은 크리에이터.',
     readTime: '5분 읽기',
     keywords: ['exprism 리뷰', 'exprism 앱', 'exprism ai', '로컬 ai 크리에이터 워크스페이스', '로컬 전사 mac windows', '오프라인 ai 영상 편집'],
-    lead: '**2026년 9월 1일 이후 업데이트가 표시되지 않으므로, 의존하기 전에 프로젝트가 계속 관리되는지 확인하십시오.** Exprism은 노트, 전사, 영상 편집, 게시를 묶은 Mac·Windows용 크리에이터 워크스페이스이며, AI는 Ollama 같은 엔진으로 로컬에서 실행됩니다. 하이브리드 도구로, 외부 AI 서비스는 직접 선택해야 하고 게시에는 인터넷이 필요합니다. 이 리뷰는 2026년 9월 1일의 0.1.39 버전을 다루며 직접 테스트하지 않았습니다.',
+    lead: '**현재 표시된 최신 버전은 0.1.39이며, 마지막 업데이트는 2026년 9월 1일입니다.** Exprism은 노트, 전사, 영상 편집, 게시를 묶은 Mac·Windows용 크리에이터 워크스페이스이며, AI는 Ollama 같은 엔진으로 로컬에서 실행됩니다. 하이브리드 도구로, 외부 AI 서비스는 직접 선택해야 하고 게시에는 인터넷이 필요합니다. 이 리뷰는 2026년 9월 1일의 0.1.39 버전을 다루며 직접 테스트하지 않았습니다.',
     qa: {
       q: 'AI를 내 컴퓨터에 두고 싶다면 Exprism을 써볼 만합니까?',
       a: '크리에이터용 앱을 찾고 1인 개발의 얼리 액세스 제품을 받아들일 수 있다면 살펴볼 만합니다. 회사에 따르면 요약, 정리, 전사는 오프라인에서 동작하며 노트, 미디어, 전사본은 전송하지 않습니다.',
@@ -1051,7 +1051,7 @@ function block(lang, L) {
 const header = `// Exprism review (Maxime Berthet, France), creator workspace for Mac and Windows: notes, transcription, video editing, publishing; local AI via an engine such as Ollama
 // Slug: exprism-review
 // Facts read 2026-12-15: exprism.app/en/ (home), /en/features/local-ai/, /en/about/exprism/, /en/changelog/, /mentions-legales.html. Not hands-on tested, no network capture.
-// Generated by scripts/gen-exprism-review.mjs. Stale warning (no update since 2026-09-01, >90 days) is in the lead block, TL;DR and quick answer of every locale.
+// Generated by scripts/gen-exprism-review.mjs. Owner 2026-12-15: no stale warning in the text; the lead states the last update date neutrally.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
