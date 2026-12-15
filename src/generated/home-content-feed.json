@@ -60509,7 +60509,7 @@
   {
     "lang": "en",
     "title": "LoRAX Review: Serving Thousands of LoRA Adapters on One GPU",
-    "excerpt": "LoRAX is a free, open-source multi-LoRA inference server with 3,000+ GitHub stars. Here is how it serves many fine-tuned adapters on one GPU, and who it fits.",
+    "excerpt": "LoRAX serves many LoRA adapters on one GPU as a self-hosted Apache 2.0 server. Its GitHub repo was unreachable at our last check. Status and fit inside.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/power-local-llm/lorax-review",
@@ -60518,7 +60518,7 @@
   {
     "lang": "de",
     "title": "LoRAX Review: Tausende LoRA-Adapter auf einer GPU bereitstellen",
-    "excerpt": "LoRAX ist ein kostenloser, quelloffener Multi-LoRA-Inferenzserver mit über 3.000 GitHub-Stars. So stellt er viele fein abgestimmte Adapter auf einer GPU bereit, und dafür eignet er sich.",
+    "excerpt": "LoRAX stellt viele LoRA-Adapter auf einer GPU bereit (selbst gehostet, Apache 2.0). Das GitHub-Repository war zuletzt nicht erreichbar. Status und Eignung.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/de/power-local-llm/lorax-review",
@@ -60527,7 +60527,7 @@
   {
     "lang": "fr",
     "title": "Avis LoRAX : servir des milliers d'adaptateurs LoRA sur un seul GPU",
-    "excerpt": "LoRAX est un serveur d'inférence multi-LoRA gratuit et open source avec plus de 3 000 étoiles GitHub. Voici comment il sert de nombreux adaptateurs affinés sur un seul GPU, et à qui il convient.",
+    "excerpt": "LoRAX sert de nombreux adaptateurs LoRA sur un seul GPU (auto-hébergé, Apache 2.0). Son dépôt GitHub était injoignable à notre dernier test. État et usage.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/fr/power-local-llm/lorax-review",
@@ -60536,7 +60536,7 @@
   {
     "lang": "ja",
     "title": "LoRAXレビュー：1つのGPUで数千のLoRAアダプターを配信",
-    "excerpt": "LoRAXはGitHubスター3,000以上を持つ無料・オープンソースのマルチLoRA推論サーバーです。1つのGPUで多数のファインチューニング済みアダプターを配信する仕組みと、適した用途を解説します。",
+    "excerpt": "LoRAXは1枚のGPUで多数のLoRAアダプターを配信するセルフホスト型サーバー(Apache 2.0)です。GitHubリポジトリは最終確認時に到達不能でした。状況と適合を解説します。",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/ja/power-local-llm/lorax-review",
@@ -60545,7 +60545,7 @@
   {
     "lang": "zh",
     "title": "LoRAX评测：在一块GPU上提供数千个LoRA适配器服务",
-    "excerpt": "LoRAX是一款免费开源的多LoRA推理服务器,GitHub星标超过3,000。了解它如何在一块GPU上提供多个微调适配器的服务,以及适合谁使用。",
+    "excerpt": "LoRAX可在一块GPU上服务多个LoRA适配器(自托管,Apache 2.0)。其GitHub仓库在最近一次检查时无法访问。本文介绍项目状态与适用人群。",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/zh/power-local-llm/lorax-review",
@@ -60554,7 +60554,7 @@
   {
     "lang": "es",
     "title": "Análisis de LoRAX: servir miles de adaptadores LoRA en una sola GPU",
-    "excerpt": "LoRAX es un servidor de inferencia multi-LoRA gratuito y de código abierto con más de 3.000 estrellas en GitHub. Así sirve muchos adaptadores afinados en una sola GPU, y a quién le conviene.",
+    "excerpt": "LoRAX sirve muchos adaptadores LoRA en una sola GPU (autoalojado, Apache 2.0). Su repo de GitHub no era accesible en la última revisión. Estado y uso.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/es/power-local-llm/lorax-review",
@@ -60563,7 +60563,7 @@
   {
     "lang": "pt",
     "title": "Análise do LoRAX: servindo milhares de adaptadores LoRA em uma única GPU",
-    "excerpt": "O LoRAX é um servidor de inferência multi-LoRA gratuito e de código aberto com mais de 3.000 estrelas no GitHub. Veja como ele serve muitos adaptadores ajustados em uma única GPU, e para quem é indicado.",
+    "excerpt": "O LoRAX serve muitos adaptadores LoRA em uma só GPU (self-hosted, Apache 2.0). O repositório no GitHub estava inacessível na última checagem. Status e uso.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/pt/power-local-llm/lorax-review",
@@ -60572,7 +60572,7 @@
   {
     "lang": "ar",
     "title": "مراجعة LoRAX: تقديم آلاف محولات LoRA على GPU واحد",
-    "excerpt": "LoRAX خادم استدلال مجاني ومفتوح المصدر لتعدد LoRA، بأكثر من 3,000 نجمة على GitHub. إليك كيف يقدم خدمة العديد من المحولات المُدرَّبة بدقة على GPU واحد، ولمن يناسب.",
+    "excerpt": "يخدم LoRAX عدة محولات LoRA على وحدة GPU واحدة (استضافة ذاتية، Apache 2.0). كان مستودع GitHub غير متاح عند آخر فحص لنا. إليك الحالة ولمن يناسب.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/ar/power-local-llm/lorax-review",
@@ -60581,7 +60581,7 @@
   {
     "lang": "ko",
     "title": "LoRAX 리뷰: 하나의 GPU로 수천 개의 LoRA 어댑터 서비스하기",
-    "excerpt": "LoRAX는 GitHub 스타 3,000개 이상을 보유한 무료 오픈소스 멀티 LoRA 추론 서버입니다. 하나의 GPU에서 다수의 미세조정된 어댑터를 서비스하는 방식과 적합한 사용자를 알아보세요.",
+    "excerpt": "LoRAX는 GPU 한 대에서 여러 LoRA 어댑터를 서비스하는 셀프호스팅 서버(Apache 2.0)입니다. 마지막 확인 시 GitHub 저장소에 접근할 수 없었습니다. 상태와 적합성을 설명합니다.",
     "publishDate": "2026-09-19",
     "dateModified": "2026-12-15",
     "url": "/ko/power-local-llm/lorax-review",

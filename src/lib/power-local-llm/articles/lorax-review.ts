@@ -20,9 +20,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'ML engineers and developers who need to serve many fine-tuned LoRA adapters in production without running a separate GPU per adapter',
     primaryTerm: 'LoRAX',
     title: 'LoRAX Review: Serving Thousands of LoRA Adapters on One GPU',
-    seoTitle: 'LoRAX Review 2026: Multi-LoRA Inference Server',
+    seoTitle: 'LoRAX Review 2026: Multi-LoRA Server and Repo Status',
     intro: 'LoRAX ("LoRA eXchange," [github.com/predibase/lorax](https://github.com/predibase/lorax)) is a free, open-source, self-hosted inference server built specifically to serve many fine-tuned LoRA adapters on top of a single shared base model, without needing one GPU per adapter. It was created by Predibase, an ML platform company founded in 2021 that was acquired by data-security vendor Rubrik in 2025. This review covers what LoRAX actually does, how it differs from a general-purpose inference engine, how to install it, and who it fits.',
-    metaDescription: 'LoRAX is a free, open-source multi-LoRA inference server with ' + st.en('lorax','bare') + '+ GitHub stars. Here is how it serves many fine-tuned adapters on one GPU, and who it fits.',
+    metaDescription: 'LoRAX serves many LoRA adapters on one GPU as a self-hosted Apache 2.0 server. Its GitHub repo was unreachable at our last check. Status and fit inside.',
     readTime: '10 min read',
     targetKeywords: [
       'LoRAX review',
@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'serve multiple LoRA adapters one GPU',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAX is a free, open-source, self-hosted inference server that serves many fine-tuned LoRA adapters on top of a single shared base model, on one GPU, instead of requiring a dedicated GPU per fine-tuned model.** Built by Predibase (acquired by Rubrik in 2025) and licensed Apache 2.0, it is forked from Hugging Face\'s text-generation-inference and adds dynamic adapter loading, heterogeneous continuous batching across adapters, and an OpenAI-compatible API, so a single deployment can serve, per its own positioning, thousands of adapters "for the price of one."',
+    leadAnswerBlock: '**LoRAX is a free, open-source, self-hosted inference server that serves many fine-tuned LoRA adapters from one shared base model on a single GPU.** Built by Predibase under Apache 2.0; its GitHub repository was unreachable on December 15, 2026, so check its status first.',
     quickAnswerTop: {
       en: {
         question: 'What is LoRAX and how much does it cost?',
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Creator: [Predibase](https://www.predibase.com), founded in 2021 by Google and Uber alumni as an ML platform company',
           'Corporate status: Rubrik, a data-security company, announced its agreement to acquire Predibase on June 25, 2025, and Predibase\'s commercial platform is positioned under Rubrik; see the repository status item below for the current availability of the open-source repository',
           'Foundation: forked from Hugging Face\'s [text-generation-inference](https://github.com/huggingface/text-generation-inference) (from v0.9.4), then extended specifically for dynamic multi-adapter serving',
-          'License: Apache 2.0, confirmed via the GitHub repository',
+          'License: Apache 2.0, per the GitHub repository when it was last readable',
           'Scale: over ' + st.en('lorax','bare') + ' GitHub stars and 324+ forks as of this review',
           'Repository status: on December 15, 2026 the repository [github.com/predibase/lorax](https://github.com/predibase/lorax) returned "not found" on the web, the GitHub API and git, while an [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) snapshot of October 11, 2026 shows it public and not archived, with 3,837 stars, 328 forks and 901 commits; the project site [loraexchange.ai](https://loraexchange.ai) still links to it. PromptQuorum does not know why it is unavailable (removal, a switch to private or a move are all possible)',
         ],
@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: 'Project History and Version Milestones',
-        content: '**LoRAX has shipped continuously since its early 2024 releases, adding broader model support, quantization options, and serving features with each version.** Version numbers and dates below come from the project\'s own GitHub release notes; check the [releases page](https://github.com/predibase/lorax/releases) directly for anything shipped after this review\'s publish date.',
+        content: '**LoRAX shipped regular releases from early 2024 up to the latest one this review could confirm, adding broader model support, quantization options, and serving features with each version.** Version numbers and dates below come from the project\'s own GitHub release notes; check the [releases page](https://github.com/predibase/lorax/releases) directly for anything shipped after this review\'s publish date.',
         numberedItems: [
           { title: 'v0.6.0 — January 10, 2024: OpenAI-compatible API', whyItMatters: 'Added OpenAI-compatible completions and chat-completions endpoints, letting existing OpenAI-client code point at a self-hosted LoRAX server.' },
           { title: 'v0.7.0 — February 1, 2024: Multi-adapter merging, EETQ/HQQ quantization', whyItMatters: 'Enabled merging multiple LoRA adapters per request using linear, TIES, and DARE methods, and added two more quantization formats.' },
@@ -159,10 +159,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Aspect': 'Platform', 'What LoRAX states': 'Self-hosted, Linux only; requires an NVIDIA GPU, Ampere generation or newer, with CUDA 11.8+.' },
           { 'Aspect': 'Cost', 'What LoRAX states': 'Free and open source, described as free for commercial use. You pay only for your own GPU infrastructure — there is no separate paid LoRAX tier.' },
-          { 'Aspect': 'Licensing', 'What LoRAX states': 'Apache 2.0, confirmed via the GitHub repository.' },
+          { 'Aspect': 'Licensing', 'What LoRAX states': 'Apache 2.0, per the GitHub repository when it was last readable.' },
           { 'Aspect': 'Install method', 'What LoRAX states': 'Docker image (`ghcr.io/predibase/lorax:main`), plus documented Kubernetes and SkyPilot deployment paths; the Python client installs separately via pip.' },
         ],
-        note: 'Predibase (LoRAX\'s creator, now positioned under Rubrik after its 2025 acquisition) also sells a separate managed commercial platform built on related technology — verify current commercial pricing directly with Predibase/Rubrik if a managed offering, rather than self-hosting, is what you need.',
+        note: 'Predibase (LoRAX\'s creator, now positioned under Rubrik after its 2025 acquisition) has also offered a separate managed commercial platform built on related technology — verify its current availability and commercial pricing directly with Predibase/Rubrik if a managed offering, rather than self-hosting, is what you need.',
       },
       downloadLinks: {
         id: 'download-links',
@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Mistake 3: Assuming Predibase\'s ownership and roadmap are unchanged',
-            content: 'Rubrik, a data-security company, announced its agreement to acquire Predibase on June 25, 2025. Verify Predibase\'s current commercial status and roadmap directly with Rubrik/Predibase rather than assuming pre-acquisition terms still apply — this review covers the open-source LoRAX server itself, which remains published on GitHub.',
+            content: 'Rubrik, a data-security company, announced its agreement to acquire Predibase on June 25, 2025. Verify Predibase\'s current commercial status and roadmap directly with Rubrik/Predibase rather than assuming pre-acquisition terms still apply — this review covers the open-source LoRAX server itself, whose GitHub repository was not publicly reachable on December 15, 2026 (see the repository status above).',
           },
           {
             title: 'Mistake 4: Treating LoRAX as a general-purpose inference engine',
@@ -281,6 +281,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What quantization formats does LoRAX support?', a: 'fp16, plus quantization via bitsandbytes, GPT-Q, AWQ, EETQ, or HQQ, and FP8 KV-cache support added in later releases, per its release notes.' },
           { q: 'Has PromptQuorum independently tested LoRAX\'s performance claims?', a: 'This review is based on LoRAX\'s own GitHub repository, README, and release notes, not hands-on benchmarking by PromptQuorum. Verify current throughput and latency figures directly against the project\'s own documentation before a production sizing decision.' },
           { q: 'Is LoRAX still maintained and available?', a: 'Unclear. The last upstream update this review could confirm is May 28, 2026, and the GitHub repository was not publicly reachable on December 15, 2026, although an [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) snapshot from October 11, 2026 shows it public. Existing installs may keep working, but verify the repository, the Docker image and the `lorax-client` package (version 0.6.3, September 18, 2024 on PyPI) before building on LoRAX.' },
+          { q: 'Which framework serves hundreds of LoRA adapters from one base model?', a: 'LoRAX is built for this job: per its own positioning it serves hundreds of fine-tuned adapters from one shared base model, using dynamic adapter loading and heterogeneous continuous batching on a single GPU. Because its GitHub repository was unreachable on December 15, 2026, also compare the alternatives listed on this page before you choose.' },
+          { q: 'Does LoRAX support multi-LoRA serving in production?', a: 'LoRAX is a self-hosted server designed for multi-LoRA serving, with Docker and Kubernetes deployment paths and an OpenAI-compatible API. This review did not benchmark it. Predibase, its creator, also offered a managed platform built on the same technology; verify its current availability with Rubrik or Predibase.' },
+          { q: 'Does LoRAX run on Linux, and does it need a GPU?', a: 'LoRAX runs on Linux only and needs an NVIDIA GPU of the Ampere generation or newer with CUDA 11.8+. There is no CPU-only mode and no native macOS or Windows server deployment.' },
         ],
       },
       sources: {
@@ -317,9 +320,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'ML-Ingenieure und Entwickler, die viele fein abgestimmte LoRA-Adapter in Produktion bereitstellen müssen, ohne pro Adapter eine eigene GPU zu betreiben',
     primaryTerm: 'LoRAX',
     title: 'LoRAX Review: Tausende LoRA-Adapter auf einer GPU bereitstellen',
-    seoTitle: 'LoRAX Review 2026: Multi-LoRA-Inferenzserver',
+    seoTitle: 'LoRAX Review 2026: Multi-LoRA-Server und Repo-Status',
     intro: 'LoRAX ("LoRA eXchange", [github.com/predibase/lorax](https://github.com/predibase/lorax)) ist ein kostenloser, quelloffener, selbst gehosteter Inferenzserver, der speziell dafür entwickelt wurde, viele fein abgestimmte LoRA-Adapter auf einem gemeinsam genutzten Basismodell bereitzustellen, ohne dass pro Adapter eine eigene GPU nötig ist. Er wurde von Predibase entwickelt, einem 2021 gegründeten ML-Plattform-Unternehmen, das 2025 vom Datensicherheitsanbieter Rubrik übernommen wurde. Diese Review beschreibt, was LoRAX tatsächlich tut, wie es sich von einer allgemeinen Inferenz-Engine unterscheidet, wie es installiert wird und für wen es geeignet ist.',
-    metaDescription: 'LoRAX ist ein kostenloser, quelloffener Multi-LoRA-Inferenzserver mit über ' + st.de('lorax','bare') + ' GitHub-Stars. So stellt er viele fein abgestimmte Adapter auf einer GPU bereit, und dafür eignet er sich.',
+    metaDescription: 'LoRAX stellt viele LoRA-Adapter auf einer GPU bereit (selbst gehostet, Apache 2.0). Das GitHub-Repository war zuletzt nicht erreichbar. Status und Eignung.',
     readTime: '10 Min. Lesezeit',
     targetKeywords: [
       'LoRAX Review',
@@ -328,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'mehrere LoRA-Adapter auf einer GPU bereitstellen',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAX ist ein kostenloser, quelloffener, selbst gehosteter Inferenzserver, der viele fein abgestimmte LoRA-Adapter auf einem gemeinsam genutzten Basismodell auf einer GPU bereitstellt, statt für jedes fein abgestimmte Modell eine eigene GPU zu benötigen.** Entwickelt von Predibase (2025 von Rubrik übernommen) und unter Apache 2.0 lizenziert, ist es ein Fork von Hugging Faces text-generation-inference und ergänzt dynamisches Adapter-Laden, heterogenes kontinuierliches Batching über Adapter hinweg sowie eine OpenAI-kompatible API, sodass eine einzige Bereitstellung laut eigener Positionierung Tausende Adapter "zum Preis von einem" bedienen kann.',
+    leadAnswerBlock: '**LoRAX ist ein kostenloser, quelloffener, selbst gehosteter Inferenzserver, der viele fein abgestimmte LoRA-Adapter auf einem gemeinsamen Basismodell und einer GPU bereitstellt.** Entwickelt von Predibase unter Apache 2.0; das GitHub-Repository war am 15. Dezember 2026 nicht erreichbar, prüfen Sie den Status zuerst.',
     quickAnswerTop: {
       de: {
         question: 'Was ist LoRAX und was kostet es?',
@@ -392,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Entwickler: [Predibase](https://www.predibase.com), 2021 von Google- und Uber-Alumni als ML-Plattform-Unternehmen gegründet',
           'Unternehmensstatus: Rubrik, ein Datensicherheitsunternehmen, kündigte am 25. Juni 2025 an, Predibase zu übernehmen, und Predibases kommerzielle Plattform ist unter Rubrik positioniert; zur aktuellen Verfügbarkeit des Open-Source-Repositorys siehe den Eintrag zum Repository-Status unten',
           'Grundlage: Fork von Hugging Faces [text-generation-inference](https://github.com/huggingface/text-generation-inference) (ab v0.9.4), anschließend speziell für dynamisches Multi-Adapter-Serving erweitert',
-          'Lizenz: Apache 2.0, bestätigt über das GitHub-Repository',
+          'Lizenz: Apache 2.0, laut GitHub-Repository, als es zuletzt lesbar war',
           'Umfang: über ' + st.de('lorax','bare') + ' GitHub-Stars und 324+ Forks zum Zeitpunkt dieser Review',
           'Repository-Status: Am 15. Dezember 2026 meldete das Repository [github.com/predibase/lorax](https://github.com/predibase/lorax) im Web, in der GitHub-API und in Git „nicht gefunden“, während ein [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax)-Snapshot vom 11. Oktober 2026 es als öffentlich und nicht archiviert zeigt, mit 3.837 Stars, 328 Forks und 901 Commits; die Projektseite [loraexchange.ai](https://loraexchange.ai) verlinkt weiterhin darauf. PromptQuorum weiß nicht, warum es nicht verfügbar ist (Entfernung, Umstellung auf privat oder Umzug sind möglich)',
         ],
@@ -401,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: 'Projektgeschichte und Versionsmeilensteine',
-        content: '**LoRAX wird seit seinen ersten Releases Anfang 2024 kontinuierlich weiterentwickelt und hat mit jeder Version breitere Modellunterstützung, Quantisierungsoptionen und Serving-Funktionen ergänzt.** Versionsnummern und Daten unten stammen aus den eigenen GitHub-Release-Notes des Projekts; prüfen Sie die [Releases-Seite](https://github.com/predibase/lorax/releases) direkt für alles, was nach dem Veröffentlichungsdatum dieser Review erschienen ist.',
+        content: '**LoRAX hat seit Anfang 2024 bis zum letzten Release, das diese Review bestätigen konnte, regelmäßig Versionen veröffentlicht und mit jeder breitere Modellunterstützung, Quantisierungsoptionen und Serving-Funktionen ergänzt.** Versionsnummern und Daten unten stammen aus den eigenen GitHub-Release-Notes des Projekts; prüfen Sie die [Releases-Seite](https://github.com/predibase/lorax/releases) direkt für alles, was nach dem Veröffentlichungsdatum dieser Review erschienen ist.',
         numberedItems: [
           { title: 'v0.6.0 — 10. Januar 2024: OpenAI-kompatible API', whyItMatters: 'Ergänzte OpenAI-kompatible Completions- und Chat-Completions-Endpunkte, sodass bestehender OpenAI-Client-Code auf einen selbst gehosteten LoRAX-Server verweisen kann.' },
           { title: 'v0.7.0 — 1. Februar 2024: Multi-Adapter-Merging, EETQ/HQQ-Quantisierung', whyItMatters: 'Ermöglichte das Zusammenführen mehrerer LoRA-Adapter pro Anfrage über lineare, TIES- und DARE-Methoden und ergänzte zwei weitere Quantisierungsformate.' },
@@ -456,10 +459,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Aspekt': 'Plattform', 'Was LoRAX angibt': 'Selbst gehostet, nur Linux; benötigt eine NVIDIA-GPU, Ampere-Generation oder neuer, mit CUDA 11.8+.' },
           { 'Aspekt': 'Kosten', 'Was LoRAX angibt': 'Kostenlos und quelloffen, laut Projekt kostenlos für kommerzielle Nutzung. Sie zahlen nur für Ihre eigene GPU-Infrastruktur — es gibt keine separate kostenpflichtige LoRAX-Stufe.' },
-          { 'Aspekt': 'Lizenzierung', 'Was LoRAX angibt': 'Apache 2.0, bestätigt über das GitHub-Repository.' },
+          { 'Aspekt': 'Lizenzierung', 'Was LoRAX angibt': 'Apache 2.0, laut GitHub-Repository, als es zuletzt lesbar war.' },
           { 'Aspekt': 'Installationsmethode', 'Was LoRAX angibt': 'Docker-Image (`ghcr.io/predibase/lorax:main`), plus dokumentierte Kubernetes- und SkyPilot-Bereitstellungswege; der Python-Client wird separat via pip installiert.' },
         ],
-        note: 'Predibase (Entwickler von LoRAX, mittlerweile nach der Übernahme 2025 unter Rubrik positioniert) verkauft zusätzlich eine separate, verwaltete kommerzielle Plattform auf verwandter Technologie — prüfen Sie aktuelle kommerzielle Preise direkt bei Predibase/Rubrik, falls Sie ein verwaltetes Angebot statt Self-Hosting benötigen.',
+        note: 'Predibase (Entwickler von LoRAX, mittlerweile nach der Übernahme 2025 unter Rubrik positioniert) bot zusätzlich eine separate, verwaltete kommerzielle Plattform auf verwandter Technologie an — prüfen Sie Verfügbarkeit und aktuelle kommerzielle Preise direkt bei Predibase/Rubrik, falls Sie ein verwaltetes Angebot statt Self-Hosting benötigen.',
       },
       downloadLinks: {
         id: 'download-links',
@@ -542,7 +545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Fehler 3: Annehmen, Predibases Eigentümerschaft und Roadmap seien unverändert',
-            content: 'Rubrik, ein Datensicherheitsunternehmen, kündigte am 25. Juni 2025 die Vereinbarung zur Übernahme von Predibase an. Prüfen Sie Predibases aktuellen kommerziellen Status und Roadmap direkt bei Rubrik/Predibase, statt anzunehmen, dass Bedingungen von vor der Übernahme weiterhin gelten — diese Review behandelt den quelloffenen LoRAX-Server selbst, der weiterhin auf GitHub veröffentlicht wird.',
+            content: 'Rubrik, ein Datensicherheitsunternehmen, kündigte am 25. Juni 2025 die Vereinbarung zur Übernahme von Predibase an. Prüfen Sie Predibases aktuellen kommerziellen Status und Roadmap direkt bei Rubrik/Predibase, statt anzunehmen, dass Bedingungen von vor der Übernahme weiterhin gelten — diese Review behandelt den quelloffenen LoRAX-Server selbst, dessen GitHub-Repository am 15. Dezember 2026 nicht öffentlich erreichbar war (siehe Repository-Status oben).',
           },
           {
             title: 'Fehler 4: LoRAX als allgemeine Inferenz-Engine behandeln',
@@ -578,6 +581,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welche Quantisierungsformate unterstützt LoRAX?', a: 'fp16, plus Quantisierung via bitsandbytes, GPT-Q, AWQ, EETQ oder HQQ, sowie FP8-KV-Cache-Unterstützung, die in späteren Releases ergänzt wurde, laut Release Notes.' },
           { q: 'Hat PromptQuorum LoRAXs Leistungsangaben unabhängig getestet?', a: 'Diese Review basiert auf LoRAXs eigenem GitHub-Repository, README und Release Notes, nicht auf praktischem Benchmarking durch PromptQuorum. Prüfen Sie aktuelle Durchsatz- und Latenzwerte direkt in der eigenen Dokumentation des Projekts, bevor Sie eine Produktions-Dimensionierungsentscheidung treffen.' },
           { q: 'Wird LoRAX noch gepflegt und ist es verfügbar?', a: 'Unklar. Das letzte Upstream-Update, das diese Review bestätigen konnte, ist der 28. Mai 2026, und das GitHub-Repository war am 15. Dezember 2026 nicht öffentlich erreichbar, obwohl ein [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax)-Snapshot vom 11. Oktober 2026 es als öffentlich zeigt. Bestehende Installationen laufen möglicherweise weiter, prüfen Sie aber Repository, Docker-Image und das Paket `lorax-client` (Version 0.6.3, 18. September 2024 auf PyPI), bevor Sie auf LoRAX aufbauen.' },
+          { q: 'Welches Framework stellt Hunderte LoRA-Adapter auf einem Basismodell bereit?', a: 'LoRAX ist genau dafür gebaut: Laut eigener Darstellung stellt es Hunderte fein abgestimmte Adapter auf einem gemeinsamen Basismodell bereit, mit dynamischem Laden von Adaptern und heterogenem Continuous Batching auf einer einzelnen GPU. Da das GitHub-Repository am 15. Dezember 2026 nicht erreichbar war, vergleichen Sie vor der Wahl auch die auf dieser Seite genannten Alternativen.' },
+          { q: 'Unterstützt LoRAX Multi-LoRA-Serving in der Produktion?', a: 'LoRAX ist ein selbst gehosteter Server für Multi-LoRA-Serving mit Docker- und Kubernetes-Bereitstellung sowie einer OpenAI-kompatiblen API. Diese Review hat ihn nicht per Benchmark getestet. Predibase, der Ersteller, bot außerdem eine verwaltete Plattform auf derselben Technik an; prüfen Sie deren aktuelle Verfügbarkeit bei Rubrik oder Predibase.' },
+          { q: 'Läuft LoRAX unter Linux und braucht es eine GPU?', a: 'LoRAX läuft nur unter Linux und braucht eine NVIDIA-GPU der Ampere-Generation oder neuer mit CUDA 11.8+. Es gibt keinen reinen CPU-Modus und keine native Server-Bereitstellung unter macOS oder Windows.' },
         ],
       },
       sources: {
@@ -614,9 +620,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Ingénieurs ML et développeurs qui doivent servir de nombreux adaptateurs LoRA affinés en production sans faire tourner un GPU dédié par adaptateur',
     primaryTerm: 'LoRAX',
     title: 'Avis LoRAX : servir des milliers d\'adaptateurs LoRA sur un seul GPU',
-    seoTitle: 'Avis LoRAX 2026 : serveur d\'inférence multi-LoRA',
+    seoTitle: 'Avis LoRAX 2026 : serveur multi-LoRA et état du dépôt',
     intro: 'LoRAX (« LoRA eXchange », [github.com/predibase/lorax](https://github.com/predibase/lorax)) est un serveur d\'inférence gratuit, open source et auto-hébergé conçu spécifiquement pour servir de nombreux adaptateurs LoRA affinés au-dessus d\'un modèle de base partagé, sans nécessiter un GPU par adaptateur. Il a été créé par Predibase, une entreprise de plateforme ML fondée en 2021 et rachetée en 2025 par l\'éditeur de sécurité des données Rubrik. Cet avis présente ce que fait réellement LoRAX, en quoi il diffère d\'un moteur d\'inférence généraliste, comment l\'installer, et à qui il convient.',
-    metaDescription: 'LoRAX est un serveur d\'inférence multi-LoRA gratuit et open source avec plus de ' + st.fr('lorax','bare') + ' étoiles GitHub. Voici comment il sert de nombreux adaptateurs affinés sur un seul GPU, et à qui il convient.',
+    metaDescription: 'LoRAX sert de nombreux adaptateurs LoRA sur un seul GPU (auto-hébergé, Apache 2.0). Son dépôt GitHub était injoignable à notre dernier test. État et usage.',
     readTime: '10 min de lecture',
     targetKeywords: [
       'Avis LoRAX',
@@ -625,7 +631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'servir plusieurs adaptateurs LoRA sur un GPU',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAX est un serveur d\'inférence gratuit, open source et auto-hébergé qui sert de nombreux adaptateurs LoRA affinés au-dessus d\'un modèle de base partagé, sur un seul GPU, au lieu de nécessiter un GPU dédié par modèle affiné.** Développé par Predibase (racheté par Rubrik en 2025) et sous licence Apache 2.0, il s\'agit d\'un fork de text-generation-inference de Hugging Face, auquel s\'ajoutent un chargement dynamique des adaptateurs, un traitement par lots continu et hétérogène entre adaptateurs, ainsi qu\'une API compatible OpenAI, permettant à un seul déploiement de servir, selon son propre positionnement, des milliers d\'adaptateurs « pour le prix d\'un seul ».',
+    leadAnswerBlock: '**LoRAX est un serveur d\'inférence gratuit, open source et auto-hébergé qui sert de nombreux adaptateurs LoRA affinés depuis un modèle de base partagé, sur un seul GPU.** Créé par Predibase sous Apache 2.0 ; son dépôt GitHub était injoignable le 15 décembre 2026, vérifiez donc son état d\'abord.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que LoRAX et combien coûte-t-il ?',
@@ -689,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Créateur : [Predibase](https://www.predibase.com), fondé en 2021 par d\'anciens de Google et Uber en tant qu\'entreprise de plateforme ML',
           'Statut de l\'entreprise : Rubrik, une société de sécurité des données, a annoncé le 25 juin 2025 son accord pour acquérir Predibase, et la plateforme commerciale de Predibase est positionnée sous Rubrik ; voir l\'élément sur l\'état du dépôt ci-dessous pour la disponibilité actuelle du dépôt open source',
           'Fondation : fork de [text-generation-inference](https://github.com/huggingface/text-generation-inference) de Hugging Face (à partir de la v0.9.4), puis étendu spécifiquement pour le service dynamique multi-adaptateurs',
-          'Licence : Apache 2.0, confirmée via le dépôt GitHub',
+          'Licence : Apache 2.0, d\'après le dépôt GitHub lorsqu\'il était encore lisible',
           'Ampleur : plus de ' + st.fr('lorax','bare') + ' étoiles GitHub et 324+ forks au moment de cet avis',
           'État du dépôt : le 15 décembre 2026, le dépôt [github.com/predibase/lorax](https://github.com/predibase/lorax) renvoyait « introuvable » sur le web, l\'API GitHub et git, alors qu\'un instantané [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) du 11 octobre 2026 le montre public et non archivé, avec 3 837 étoiles, 328 forks et 901 commits ; le site du projet [loraexchange.ai](https://loraexchange.ai) y renvoie toujours. PromptQuorum ignore pourquoi il est indisponible (suppression, passage en privé ou déménagement sont possibles)',
         ],
@@ -698,7 +704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: 'Historique du projet et jalons de versions',
-        content: '**LoRAX est développé en continu depuis ses premières versions début 2024, ajoutant à chaque version une prise en charge de modèles plus large, des options de quantification et des fonctionnalités de service.** Les numéros de version et les dates ci-dessous proviennent des notes de version GitHub propres au projet ; consultez la [page des releases](https://github.com/predibase/lorax/releases) directement pour tout ce qui a été publié après la date de publication de cet avis.',
+        content: '**LoRAX a publié des versions régulières depuis début 2024 jusqu\'à la dernière que cet avis a pu confirmer, ajoutant à chaque version une prise en charge de modèles plus large, des options de quantification et des fonctionnalités de service.** Les numéros de version et les dates ci-dessous proviennent des notes de version GitHub propres au projet ; consultez la [page des releases](https://github.com/predibase/lorax/releases) directement pour tout ce qui a été publié après la date de publication de cet avis.',
         numberedItems: [
           { title: 'v0.6.0 — 10 janvier 2024 : API compatible OpenAI', whyItMatters: 'Ajout des points de terminaison completions et chat-completions compatibles OpenAI, permettant au code client OpenAI existant de pointer vers un serveur LoRAX auto-hébergé.' },
           { title: 'v0.7.0 — 1er février 2024 : fusion multi-adaptateurs, quantification EETQ/HQQ', whyItMatters: 'Permet de fusionner plusieurs adaptateurs LoRA par requête via des méthodes linéaires, TIES et DARE, et ajoute deux formats de quantification supplémentaires.' },
@@ -753,10 +759,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Aspect': 'Plateforme', 'Ce qu\'indique LoRAX': 'Auto-hébergé, Linux uniquement ; nécessite un GPU NVIDIA, génération Ampere ou plus récente, avec CUDA 11.8+.' },
           { 'Aspect': 'Coût', 'Ce qu\'indique LoRAX': 'Gratuit et open source, décrit comme gratuit pour un usage commercial. Vous ne payez que votre propre infrastructure GPU — il n\'existe pas de niveau LoRAX payant séparé.' },
-          { 'Aspect': 'Licence', 'Ce qu\'indique LoRAX': 'Apache 2.0, confirmée via le dépôt GitHub.' },
+          { 'Aspect': 'Licence', 'Ce qu\'indique LoRAX': 'Apache 2.0, d\'après le dépôt GitHub lorsqu\'il était encore lisible.' },
           { 'Aspect': 'Méthode d\'installation', 'Ce qu\'indique LoRAX': 'Image Docker (`ghcr.io/predibase/lorax:main`), plus des chemins de déploiement Kubernetes et SkyPilot documentés ; le client Python s\'installe séparément via pip.' },
         ],
-        note: 'Predibase (créateur de LoRAX, désormais positionné sous Rubrik après son rachat en 2025) vend aussi séparément une plateforme commerciale gérée bâtie sur une technologie proche — vérifiez les tarifs commerciaux actuels directement auprès de Predibase/Rubrik si une offre gérée, plutôt que l\'auto-hébergement, répond à votre besoin.',
+        note: 'Predibase (créateur de LoRAX, désormais positionné sous Rubrik après son rachat en 2025) a aussi proposé séparément une plateforme commerciale gérée bâtie sur une technologie proche — vérifiez sa disponibilité et les tarifs commerciaux actuels directement auprès de Predibase/Rubrik si une offre gérée, plutôt que l\'auto-hébergement, répond à votre besoin.',
       },
       downloadLinks: {
         id: 'download-links',
@@ -839,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erreur 3 : présumer que la propriété et la feuille de route de Predibase sont inchangées',
-            content: 'Rubrik, une entreprise de sécurité des données, a annoncé son accord de rachat de Predibase le 25 juin 2025. Vérifiez le statut commercial et la feuille de route actuels de Predibase directement auprès de Rubrik/Predibase plutôt que de présumer que les conditions d\'avant le rachat s\'appliquent encore — cet avis porte sur le serveur LoRAX open source lui-même, qui reste publié sur GitHub.',
+            content: 'Rubrik, une entreprise de sécurité des données, a annoncé son accord de rachat de Predibase le 25 juin 2025. Vérifiez le statut commercial et la feuille de route actuels de Predibase directement auprès de Rubrik/Predibase plutôt que de présumer que les conditions d\'avant le rachat s\'appliquent encore — cet avis porte sur le serveur LoRAX open source lui-même, dont le dépôt GitHub n\'était pas accessible publiquement le 15 décembre 2026 (voir l\'état du dépôt ci-dessus).',
           },
           {
             title: 'Erreur 4 : traiter LoRAX comme un moteur d\'inférence généraliste',
@@ -875,6 +881,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quels formats de quantification LoRAX prend-il en charge ?', a: 'fp16, plus la quantification via bitsandbytes, GPT-Q, AWQ, EETQ ou HQQ, ainsi que la prise en charge du cache KV FP8 ajoutée dans les versions ultérieures, selon ses notes de version.' },
           { q: 'PromptQuorum a-t-il testé de façon indépendante les affirmations de performance de LoRAX ?', a: 'Cet avis s\'appuie sur le dépôt GitHub, le README et les notes de version propres à LoRAX, pas sur un benchmarking pratique réalisé par PromptQuorum. Vérifiez les chiffres actuels de débit et de latence directement dans la documentation propre au projet avant une décision de dimensionnement en production.' },
           { q: 'LoRAX est-il encore maintenu et disponible ?', a: 'Incertain. La dernière mise à jour en amont que cette review a pu confirmer date du 28 mai 2026, et le dépôt GitHub n\'était pas accessible publiquement le 15 décembre 2026, bien qu\'un instantané [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) du 11 octobre 2026 le montre public. Les installations existantes peuvent continuer à fonctionner, mais vérifiez le dépôt, l\'image Docker et le paquet `lorax-client` (version 0.6.3, 18 septembre 2024 sur PyPI) avant de bâtir sur LoRAX.' },
+          { q: 'Quel framework sert des centaines d\'adaptateurs LoRA depuis un seul modèle de base ?', a: 'LoRAX est conçu pour cela : selon son propre positionnement, il sert des centaines d\'adaptateurs affinés à partir d\'un modèle de base partagé, grâce au chargement dynamique d\'adaptateurs et au batching continu hétérogène sur un seul GPU. Son dépôt GitHub étant injoignable le 15 décembre 2026, comparez aussi les alternatives listées sur cette page avant de choisir.' },
+          { q: 'LoRAX prend-il en charge le service multi-LoRA en production ?', a: 'LoRAX est un serveur auto-hébergé conçu pour le service multi-LoRA, avec des déploiements Docker et Kubernetes et une API compatible OpenAI. Cette review ne l\'a pas testé par benchmark. Predibase, son créateur, proposait aussi une plateforme gérée fondée sur la même technologie ; vérifiez sa disponibilité actuelle auprès de Rubrik ou de Predibase.' },
+          { q: 'LoRAX fonctionne-t-il sous Linux et faut-il un GPU ?', a: 'LoRAX fonctionne uniquement sous Linux et exige un GPU NVIDIA de génération Ampere ou plus récente avec CUDA 11.8+. Il n\'existe ni mode CPU seul ni déploiement serveur natif sous macOS ou Windows.' },
         ],
       },
       sources: {
@@ -911,9 +920,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '1つのGPUで多数のファインチューニング済みLoRAアダプターを本番運用したいMLエンジニアや開発者。アダプターごとに専用GPUを用意したくない方向け',
     primaryTerm: 'LoRAX',
     title: 'LoRAXレビュー：1つのGPUで数千のLoRAアダプターを配信',
-    seoTitle: 'LoRAXレビュー2026：マルチLoRA推論サーバー',
+    seoTitle: 'LoRAXレビュー2026:マルチLoRA推論と公開状況',
     intro: 'LoRAX（「LoRA eXchange」、[github.com/predibase/lorax](https://github.com/predibase/lorax)）は、アダプターごとにGPUを用意することなく、1つの共有ベースモデル上で多数のファインチューニング済みLoRAアダプターを配信するために特化して作られた、無料・オープンソースのセルフホスト型推論サーバーです。2021年設立のMLプラットフォーム企業Predibaseによって開発され、2025年にデータセキュリティ企業Rubrikに買収されました。このレビューでは、LoRAXが実際に何をするか、汎用の推論エンジンとの違い、インストール方法、そしてどのような人に向いているかを解説します。',
-    metaDescription: 'LoRAXはGitHubスター' + st.ja('lorax','bare') + '以上を持つ無料・オープンソースのマルチLoRA推論サーバーです。1つのGPUで多数のファインチューニング済みアダプターを配信する仕組みと、適した用途を解説します。',
+    metaDescription: 'LoRAXは1枚のGPUで多数のLoRAアダプターを配信するセルフホスト型サーバー(Apache 2.0)です。GitHubリポジトリは最終確認時に到達不能でした。状況と適合を解説します。',
     readTime: '10分で読める',
     targetKeywords: [
       'LoRAX レビュー',
@@ -922,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '1つのGPUで複数のLoRAアダプターを配信',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAXは、ファインチューニング済みモデルごとに専用GPUを必要とする代わりに、1つの共有ベースモデル上で多数のファインチューニング済みLoRAアダプターを1つのGPUで配信する、無料・オープンソースのセルフホスト型推論サーバーです。** Predibase（2025年にRubrikに買収）が開発し、Apache 2.0ライセンスで提供されるこのツールは、Hugging Faceのtext-generation-inferenceのフォークであり、動的なアダプター読み込み、アダプター間の異種連続バッチ処理、OpenAI互換APIを追加しています。これにより、公式の位置づけによれば、1つのデプロイで「1つ分の価格で」数千のアダプターを配信できます。',
+    leadAnswerBlock: '**LoRAXは、共有ベースモデル1つから多数のファインチューニング済みLoRAアダプターを1枚のGPUで配信する、無料・オープンソースのセルフホスト型推論サーバーです。** Predibaseが開発しApache 2.0で提供されますが、GitHubリポジトリは2026年12月15日に到達できなかったため、先に状況を確認してください。',
     quickAnswerTop: {
       ja: {
         question: 'LoRAXとは何で、費用はいくらですか？',
@@ -986,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '開発元：[Predibase](https://www.predibase.com)。GoogleとUberの出身者が2021年にMLプラットフォーム企業として設立',
           '企業の状況:データセキュリティ企業のRubrikは2025年6月25日にPredibaseの買収で合意したと発表し、Predibaseの商用プラットフォームはRubrikの下に位置づけられています。オープンソースのリポジトリの現在の利用可否は、以下のリポジトリの状況の項目を参照してください',
           '基盤：Hugging Faceの[text-generation-inference](https://github.com/huggingface/text-generation-inference)（v0.9.4以降）をフォークし、その後動的なマルチアダプター配信のために特化して拡張された',
-          'ライセンス：Apache 2.0。GitHubリポジトリで確認済み',
+          'ライセンス：Apache 2.0(最後に閲覧できた時点のGitHubリポジトリによる)',
           '規模：このレビュー時点でGitHubスター' + st.ja('lorax','bare') + '以上、フォーク324以上',
           'リポジトリの状況:2026年12月15日時点で、リポジトリ[github.com/predibase/lorax](https://github.com/predibase/lorax)はWeb、GitHub API、gitのいずれでも「not found」を返しました。一方、2026年10月11日の[Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax)のスナップショットでは、公開かつ非アーカイブで、スター3,837、フォーク328、コミット901でした。プロジェクトサイト[loraexchange.ai](https://loraexchange.ai)は今もそこへリンクしています。利用できない理由(削除、非公開化、移転のいずれもあり得ます)はPromptQuorumには分かりません',
         ],
@@ -995,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: 'プロジェクトの歴史とバージョンの節目',
-        content: '**LoRAXは2024年初頭の初期リリース以降、継続的に開発が続けられており、バージョンごとに幅広いモデル対応、量子化オプション、配信機能を追加してきました。** 以下のバージョン番号と日付はプロジェクト自身のGitHubリリースノートに基づいています。このレビューの公開日以降に出たものについては、[リリースページ](https://github.com/predibase/lorax/releases)を直接確認してください。',
+        content: '**LoRAXは2024年初頭からこのレビューが確認できた最新リリースまで定期的にリリースを重ね、バージョンごとに幅広いモデル対応、量子化オプション、配信機能を追加してきました。** 以下のバージョン番号と日付はプロジェクト自身のGitHubリリースノートに基づいています。このレビューの公開日以降に出たものについては、[リリースページ](https://github.com/predibase/lorax/releases)を直接確認してください。',
         numberedItems: [
           { title: 'v0.6.0 — 2024年1月10日：OpenAI互換API', whyItMatters: 'OpenAI互換のcompletionsおよびchat-completionsエンドポイントを追加し、既存のOpenAIクライアントコードをセルフホスト型のLoRAXサーバーに向けられるようにした。' },
           { title: 'v0.7.0 — 2024年2月1日：マルチアダプターのマージ、EETQ/HQQ量子化', whyItMatters: 'linear、TIES、DAREの各手法を使い、リクエストごとに複数のLoRAアダプターをマージできるようにし、量子化フォーマットを2つ追加した。' },
@@ -1041,10 +1050,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': 'プラットフォーム', 'LoRAXの提示内容': 'セルフホスト型、Linuxのみ。NVIDIA GPU（Ampere世代以降）とCUDA 11.8以上が必要。' },
           { '項目': '費用', 'LoRAXの提示内容': '無料・オープンソースで、商用利用も無料と説明されている。支払うのは自身のGPUインフラのみ — 別途有料のLoRAXプランは存在しない。' },
-          { '項目': 'ライセンス', 'LoRAXの提示内容': 'Apache 2.0。GitHubリポジトリで確認済み。' },
+          { '項目': 'ライセンス', 'LoRAXの提示内容': 'Apache 2.0(最後に閲覧できた時点のGitHubリポジトリによる)。' },
           { '項目': 'インストール方法', 'LoRAXの提示内容': 'Dockerイメージ（`ghcr.io/predibase/lorax:main`）に加え、KubernetesおよびSkyPilotによるデプロイ手順も文書化されている。Pythonクライアントはpipで別途インストール。' },
         ],
-        note: 'Predibase（LoRAXの開発元。2025年の買収後は現在Rubrikの傘下に位置づけられている）は、関連技術を基にした別のマネージド商用プラットフォームも販売しています。セルフホストではなくマネージド提供が必要な場合は、現在の商用料金をPredibase/Rubrikに直接確認してください。',
+        note: 'Predibase（LoRAXの開発元。2025年の買収後は現在Rubrikの傘下に位置づけられている）は、関連技術を基にした別のマネージド商用プラットフォームも提供していました。セルフホストではなくマネージド提供が必要な場合は、現在の提供状況と商用料金をPredibase/Rubrikに直接確認してください。',
       },
       downloadLinks: {
         id: 'download-links',
@@ -1113,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: '誤解1：LoRAXがLoRAアダプターを訓練してくれると期待する', content: 'LoRAXは推論サーバーであり、訓練ツールではありません。PEFT、Ludwig、または他の訓練パイプラインですでにファインチューニングされたアダプターを配信します。アダプターをまだ作成する必要がある場合は、専用のファインチューニングツールと組み合わせてください。' },
           { title: '誤解2：LoRAXがCPUや非NVIDIAハードウェアで動作すると思い込む', content: 'LoRAXはLinux上でNVIDIA GPU（Ampere世代以降）とCUDA 11.8以上を必要とします。CPU専用モードや、macOS/Windowsネイティブのサーバーデプロイはありません。' },
-          { title: '誤解3：Predibaseの所有形態とロードマップが変わっていないと思い込む', content: 'データセキュリティ企業Rubrikは2025年6月25日にPredibase買収の合意を発表しました。買収前の条件が引き続き適用されると思い込むのではなく、Predibaseの現在の商用ステータスとロードマップをRubrik/Predibaseに直接確認してください。このレビューが扱うのは、引き続きGitHub上で公開されているオープンソースのLoRAXサーバー自体です。' },
+          { title: '誤解3：Predibaseの所有形態とロードマップが変わっていないと思い込む', content: 'データセキュリティ企業Rubrikは2025年6月25日にPredibase買収の合意を発表しました。買収前の条件が引き続き適用されると思い込むのではなく、Predibaseの現在の商用ステータスとロードマップをRubrik/Predibaseに直接確認してください。このレビューが扱うのはオープンソースのLoRAXサーバー自体ですが、そのGitHubリポジトリは2026年12月15日に一般公開されていませんでした(上記のリポジトリ状況を参照)。' },
           { title: '誤解4：LoRAXを汎用推論エンジンとして扱う', content: 'LoRAXは1つの共有ベースモデル上で多数のLoRAアダプターを配信するために特化して作られています。ワークロードがアダプター切り替えの必要がない少数の異なる完全なモデルである場合は、汎用推論エンジンの方がアーキテクチャ的に適している場合があります。' },
         ],
       },
@@ -1145,6 +1154,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'LoRAXはどの量子化フォーマットに対応していますか？', a: 'リリースノートによれば、fp16に加え、bitsandbytes、GPT-Q、AWQ、EETQ、HQQによる量子化、そして後のリリースで追加されたFP8 KVキャッシュ対応です。' },
           { q: 'PromptQuorumはLoRAXの性能に関する主張を独自にテストしましたか？', a: 'このレビューはLoRAX自身のGitHubリポジトリ、README、リリースノートに基づいており、PromptQuorumによる実機ベンチマークによるものではありません。本番環境のサイジング判断の前に、最新のスループットとレイテンシの数値はプロジェクト自身のドキュメントで直接確認してください。' },
           { q: 'LoRAXは今も保守され、利用できますか?', a: '不明です。このレビューが確認できた最後のアップストリーム更新は2026年5月28日で、GitHubリポジトリは2026年12月15日時点で一般にアクセスできませんでしたが、2026年10月11日の[Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax)のスナップショットでは公開されていました。既存のインストールは動き続ける可能性がありますが、LoRAXの上に構築する前に、リポジトリ、Dockerイメージ、`lorax-client`パッケージ(PyPIでバージョン0.6.3、2024年9月18日)を確認してください。' },
+          { q: '1つのベースモデルから数百のLoRAアダプターを配信できるフレームワークは?', a: 'LoRAXはこの用途のために作られています。プロジェクト自身の位置づけでは、動的なアダプター読み込みと異種連続バッチ処理により、1枚のGPU上の共有ベースモデルから数百のファインチューニング済みアダプターを配信します。GitHubリポジトリは2026年12月15日に到達できなかったため、選ぶ前にこのページの代替ツールも比較してください。' },
+          { q: 'LoRAXは本番でのマルチLoRA配信に対応していますか?', a: 'LoRAXはマルチLoRA配信向けのセルフホスト型サーバーで、DockerとKubernetesでの展開、OpenAI互換APIを備えます。このレビューではベンチマークを行っていません。開発元のPredibaseは同じ技術によるマネージドプラットフォームも提供していたため、現在の提供状況はRubrikまたはPredibaseで確認してください。' },
+          { q: 'LoRAXはLinuxで動作し、GPUは必要ですか?', a: 'LoRAXはLinuxのみに対応し、CUDA 11.8以上とAmpere世代以降のNVIDIA GPUが必要です。CPUのみのモードはなく、macOSやWindowsでのネイティブなサーバー展開もありません。' },
         ],
       },
       sources: {
@@ -1181,9 +1193,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '需要在一块GPU上为生产环境提供数千个微调LoRA适配器服务、又不想每个适配器都配一块独立GPU的机器学习工程师和开发者',
     primaryTerm: 'LoRAX',
     title: 'LoRAX评测：在一块GPU上提供数千个LoRA适配器服务',
-    seoTitle: 'LoRAX评测2026：多LoRA推理服务器',
+    seoTitle: 'LoRAX评测2026:多LoRA服务器与仓库状态',
     intro: 'LoRAX("LoRA eXchange"，[github.com/predibase/lorax](https://github.com/predibase/lorax))是一款免费、开源、可自托管的推理服务器,专门用于在一个共享基础模型之上提供多个微调LoRA适配器的服务,无需为每个适配器配备一块独立GPU。它由Predibase开发,这是一家成立于2021年的机器学习平台公司,已于2025年被数据安全厂商Rubrik收购。本评测介绍LoRAX的实际功能、它与通用推理引擎的区别、安装方法,以及适合哪些用户。',
-    metaDescription: 'LoRAX是一款免费开源的多LoRA推理服务器,GitHub星标超过' + st.zh('lorax','bare') + '。了解它如何在一块GPU上提供多个微调适配器的服务,以及适合谁使用。',
+    metaDescription: 'LoRAX可在一块GPU上服务多个LoRA适配器(自托管,Apache 2.0)。其GitHub仓库在最近一次检查时无法访问。本文介绍项目状态与适用人群。',
     readTime: '10分钟阅读',
     targetKeywords: [
       'LoRAX 评测',
@@ -1192,7 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '在一块GPU上提供多个LoRA适配器服务',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAX是一款免费、开源、可自托管的推理服务器,它在一个共享基础模型之上、用一块GPU提供多个微调LoRA适配器的服务,而不需要为每个微调模型配备一块独立GPU。** 它由Predibase开发(2025年被Rubrik收购),采用Apache 2.0许可,是Hugging Face的text-generation-inference的一个分支,并增加了动态适配器加载、跨适配器的异构连续批处理,以及OpenAI兼容API,按其官方定位,一次部署即可"以一块GPU的价格"提供数千个适配器的服务。',
+    leadAnswerBlock: '**LoRAX是一款免费、开源、可自托管的推理服务器,可在一块GPU上基于一个共享基础模型服务多个微调LoRA适配器。** 由Predibase开发,采用Apache 2.0许可;其GitHub仓库在2026年12月15日无法访问,请先确认项目状态。',
     quickAnswerTop: {
       zh: {
         question: 'LoRAX是什么,费用是多少?',
@@ -1256,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '开发方:[Predibase](https://www.predibase.com),由Google和Uber校友于2021年创立的机器学习平台公司',
           '公司状况:数据安全公司Rubrik于2025年6月25日宣布同意收购Predibase,Predibase的商业平台定位于Rubrik旗下;开源仓库目前是否可用,请参见下方的仓库状态条目',
           '基础:是Hugging Face的[text-generation-inference](https://github.com/huggingface/text-generation-inference)(自v0.9.4起)的分支,随后专门为动态多适配器服务进行了扩展',
-          '许可:Apache 2.0,已通过GitHub仓库确认',
+          '许可:Apache 2.0(依据最后可读取时的GitHub仓库)',
           '规模:截至本评测撰写时,GitHub星标超过' + st.zh('lorax','bare') + ',fork超过324',
           '仓库状态:2026年12月15日,仓库[github.com/predibase/lorax](https://github.com/predibase/lorax)在网页、GitHub API和git上均返回“not found”,而[Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax)在2026年10月11日的快照显示它是公开且未归档的,有3,837个星标、328个fork和901次提交;项目网站[loraexchange.ai](https://loraexchange.ai)仍链接到它。PromptQuorum不知道其不可用的原因(可能已删除、改为私有或迁移)',
         ],
@@ -1265,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: '项目历史与版本里程碑',
-        content: '**LoRAX自2024年初发布以来持续更新,每个版本都增加了更广泛的模型支持、量化选项和服务功能。** 以下版本号和日期均来自项目自己的GitHub发布说明;本评测发布日期之后的任何更新,请直接查看[发布页面](https://github.com/predibase/lorax/releases)。',
+        content: '**LoRAX自2024年初起至本评测能确认的最新版本一直定期发布,每个版本都增加了更广泛的模型支持、量化选项和服务功能。** 以下版本号和日期均来自项目自己的GitHub发布说明;本评测发布日期之后的任何更新,请直接查看[发布页面](https://github.com/predibase/lorax/releases)。',
         numberedItems: [
           { title: 'v0.6.0——2024年1月10日:OpenAI兼容API', whyItMatters: '增加了OpenAI兼容的completions和chat-completions端点,使现有OpenAI客户端代码能够指向自托管的LoRAX服务器。' },
           { title: 'v0.7.0——2024年2月1日:多适配器合并,EETQ/HQQ量化', whyItMatters: '支持通过linear、TIES和DARE方法按请求合并多个LoRA适配器,并新增两种量化格式。' },
@@ -1311,10 +1323,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '方面': '平台', 'LoRAX的官方说明': '自托管,仅支持Linux;需要一块NVIDIA GPU,Ampere架构或更新,配合CUDA 11.8+。' },
           { '方面': '费用', 'LoRAX的官方说明': '免费开源,项目方称可免费用于商业用途。你只需为自己的GPU基础设施付费——没有单独的付费LoRAX层级。' },
-          { '方面': '许可', 'LoRAX的官方说明': 'Apache 2.0,已通过GitHub仓库确认。' },
+          { '方面': '许可', 'LoRAX的官方说明': 'Apache 2.0(依据最后可读取时的GitHub仓库)。' },
           { '方面': '安装方式', 'LoRAX的官方说明': 'Docker镜像(`ghcr.io/predibase/lorax:main`),另有已文档化的Kubernetes和SkyPilot部署路径;Python客户端通过pip单独安装。' },
         ],
-        note: 'Predibase(LoRAX的开发方,2025年被收购后现已归入Rubrik旗下)还另外销售一款基于相关技术构建的独立托管商业平台——如果你需要的是托管服务而非自托管,请直接向Predibase/Rubrik核实当前的商业定价。',
+        note: 'Predibase(LoRAX的开发方,2025年被收购后现已归入Rubrik旗下)还曾另外提供一款基于相关技术构建的独立托管商业平台——如果你需要的是托管服务而非自托管,请直接向Predibase/Rubrik核实其当前是否可用及商业定价。',
       },
       downloadLinks: {
         id: 'download-links',
@@ -1383,7 +1395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: '误区1:期望LoRAX能训练LoRA适配器', content: 'LoRAX是一款推理服务器,不是训练工具。它服务的是已经通过PEFT、Ludwig或其他训练流水线微调好的适配器——如果你还需要生成适配器,请搭配专门的微调工具使用。' },
           { title: '误区2:假设LoRAX能在CPU或非NVIDIA硬件上运行', content: 'LoRAX在Linux上需要一块NVIDIA GPU,Ampere架构或更新,配合CUDA 11.8+。没有纯CPU模式,也没有macOS/Windows原生服务器部署。' },
-          { title: '误区3:假设Predibase的所有权和路线图没有变化', content: '数据安全公司Rubrik于2025年6月25日宣布已达成收购Predibase的协议。请直接向Rubrik/Predibase核实Predibase当前的商业状态和路线图,而不要假设收购前的条款仍然适用——本评测涵盖的是仍在GitHub上发布的开源LoRAX服务器本身。' },
+          { title: '误区3:假设Predibase的所有权和路线图没有变化', content: '数据安全公司Rubrik于2025年6月25日宣布已达成收购Predibase的协议。请直接向Rubrik/Predibase核实Predibase当前的商业状态和路线图,而不要假设收购前的条款仍然适用——本评测涵盖的是开源LoRAX服务器本身,但其GitHub仓库在2026年12月15日无法公开访问(见上文仓库状态)。' },
           { title: '误区4:把LoRAX当作通用推理引擎', content: 'LoRAX是专门为在一个共享基础模型上服务多个LoRA适配器而设计的。如果你的工作负载是少数几个不同的完整模型、且没有适配器切换需求,通用推理引擎在架构上可能更合适。' },
         ],
       },
@@ -1415,6 +1427,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'LoRAX支持哪些量化格式?', a: '按其发布说明:fp16,以及通过bitsandbytes、GPT-Q、AWQ、EETQ或HQQ进行的量化,还有在后续版本中加入的FP8 KV缓存支持。' },
           { q: 'PromptQuorum是否独立测试过LoRAX的性能宣称?', a: '本评测基于LoRAX自己的GitHub仓库、README和发布说明撰写,并非PromptQuorum的实机基准测试。在做生产环境容量规划决策前,请直接在项目自身文档中核实当前的吞吐量和延迟数据。' },
           { q: 'LoRAX是否仍在维护且可用?', a: '不确定。本评测能确认的最后一次上游更新是2026年5月28日,GitHub仓库在2026年12月15日无法公开访问,但[Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax)在2026年10月11日的快照显示它是公开的。已有的安装可能继续工作,但在基于LoRAX构建之前,请核实仓库、Docker镜像和`lorax-client`包(PyPI上版本0.6.3,2024年9月18日)。' },
+          { q: '哪个框架能用一个基础模型服务数百个LoRA适配器?', a: 'LoRAX正是为此设计:按项目自身的定位,它借助动态适配器加载和异构连续批处理,在单块GPU上用一个共享基础模型服务数百个微调适配器。由于其GitHub仓库在2026年12月15日无法访问,选择前请同时比较本页列出的替代方案。' },
+          { q: 'LoRAX支持生产环境中的多LoRA服务吗?', a: 'LoRAX是为多LoRA服务设计的自托管服务器,提供Docker和Kubernetes部署方式以及兼容OpenAI的API。本评测没有对其做基准测试。其开发方Predibase还提供过基于同一技术的托管平台,请向Rubrik或Predibase确认其当前是否可用。' },
+          { q: 'LoRAX能在Linux上运行吗?需要GPU吗?', a: 'LoRAX仅支持Linux,需要Ampere架构或更新的NVIDIA GPU以及CUDA 11.8+。它没有纯CPU模式,也没有macOS或Windows上的原生服务器部署。' },
         ],
       },
       sources: {
@@ -1451,9 +1466,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Ingenieros de ML y desarrolladores que necesitan servir muchos adaptadores LoRA afinados en producción sin ejecutar una GPU dedicada por adaptador',
     primaryTerm: 'LoRAX',
     title: 'Análisis de LoRAX: servir miles de adaptadores LoRA en una sola GPU',
-    seoTitle: 'Análisis de LoRAX 2026: servidor de inferencia multi-LoRA',
+    seoTitle: 'Análisis de LoRAX 2026: servidor multi-LoRA y estado',
     intro: 'LoRAX ("LoRA eXchange", [github.com/predibase/lorax](https://github.com/predibase/lorax)) es un servidor de inferencia gratuito, de código abierto y autoalojado, creado específicamente para servir muchos adaptadores LoRA afinados sobre un único modelo base compartido, sin necesitar una GPU por adaptador. Fue creado por Predibase, una empresa de plataformas de ML fundada en 2021 que fue adquirida en 2025 por el proveedor de seguridad de datos Rubrik. Este análisis cubre lo que realmente hace LoRAX, en qué se diferencia de un motor de inferencia de propósito general, cómo instalarlo y a quién le conviene.',
-    metaDescription: 'LoRAX es un servidor de inferencia multi-LoRA gratuito y de código abierto con más de ' + st.es('lorax','bare') + ' estrellas en GitHub. Así sirve muchos adaptadores afinados en una sola GPU, y a quién le conviene.',
+    metaDescription: 'LoRAX sirve muchos adaptadores LoRA en una sola GPU (autoalojado, Apache 2.0). Su repo de GitHub no era accesible en la última revisión. Estado y uso.',
     readTime: '10 min de lectura',
     targetKeywords: [
       'Análisis de LoRAX',
@@ -1462,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'servir varios adaptadores LoRA en una GPU',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAX es un servidor de inferencia gratuito, de código abierto y autoalojado que sirve muchos adaptadores LoRA afinados sobre un único modelo base compartido, en una sola GPU, en lugar de requerir una GPU dedicada por modelo afinado.** Creado por Predibase (adquirida por Rubrik en 2025) y con licencia Apache 2.0, es un fork de text-generation-inference de Hugging Face que añade carga dinámica de adaptadores, procesamiento por lotes continuo y heterogéneo entre adaptadores, y una API compatible con OpenAI, de modo que un único despliegue puede servir, según su propio posicionamiento, miles de adaptadores "al precio de uno".',
+    leadAnswerBlock: '**LoRAX es un servidor de inferencia gratuito, de código abierto y autoalojado que sirve muchos adaptadores LoRA afinados desde un modelo base compartido en una GPU.** Creado por Predibase con licencia Apache 2.0; su repositorio de GitHub no era accesible el 15 de diciembre de 2026; verifica su estado.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es LoRAX y cuánto cuesta?',
@@ -1526,7 +1541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Creador: [Predibase](https://www.predibase.com), fundada en 2021 por exempleados de Google y Uber como empresa de plataformas de ML',
           'Estado corporativo: Rubrik, una empresa de seguridad de datos, anunció el 25 de junio de 2025 su acuerdo para adquirir Predibase, y la plataforma comercial de Predibase se posiciona bajo Rubrik; consulta el elemento sobre el estado del repositorio más abajo para conocer la disponibilidad actual del repositorio de código abierto',
           'Base: fork de [text-generation-inference](https://github.com/huggingface/text-generation-inference) de Hugging Face (a partir de la v0.9.4), luego ampliado específicamente para servir múltiples adaptadores de forma dinámica',
-          'Licencia: Apache 2.0, confirmada a través del repositorio de GitHub',
+          'Licencia: Apache 2.0, según el repositorio de GitHub cuando aún era legible',
           'Escala: más de ' + st.es('lorax','bare') + ' estrellas en GitHub y más de 324 forks al momento de este análisis',
           'Estado del repositorio: el 15 de diciembre de 2026 el repositorio [github.com/predibase/lorax](https://github.com/predibase/lorax) devolvía «no encontrado» en la web, la API de GitHub y git, mientras que una captura de [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) del 11 de octubre de 2026 lo muestra público y no archivado, con 3.837 estrellas, 328 forks y 901 commits; el sitio del proyecto [loraexchange.ai](https://loraexchange.ai) sigue enlazándolo. PromptQuorum no sabe por qué no está disponible (eliminación, paso a privado o traslado son posibles)',
         ],
@@ -1535,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: 'Historia del proyecto e hitos de versiones',
-        content: '**LoRAX se ha desarrollado de forma continua desde sus primeras versiones de principios de 2024, añadiendo con cada versión un soporte de modelos más amplio, opciones de cuantización y funciones de servicio.** Los números de versión y fechas de abajo provienen de las propias notas de versión de GitHub del proyecto; consulta la [página de lanzamientos](https://github.com/predibase/lorax/releases) directamente para cualquier novedad posterior a la fecha de publicación de este análisis.',
+        content: '**LoRAX publicó versiones periódicas desde principios de 2024 hasta la última que esta review pudo confirmar, añadiendo con cada versión un soporte de modelos más amplio, opciones de cuantización y funciones de servicio.** Los números de versión y fechas de abajo provienen de las propias notas de versión de GitHub del proyecto; consulta la [página de lanzamientos](https://github.com/predibase/lorax/releases) directamente para cualquier novedad posterior a la fecha de publicación de este análisis.',
         numberedItems: [
           { title: 'v0.6.0 — 10 de enero de 2024: API compatible con OpenAI', whyItMatters: 'Añadió endpoints de completions y chat-completions compatibles con OpenAI, permitiendo que el código cliente de OpenAI existente apunte a un servidor LoRAX autoalojado.' },
           { title: 'v0.7.0 — 1 de febrero de 2024: fusión de múltiples adaptadores, cuantización EETQ/HQQ', whyItMatters: 'Permitió fusionar varios adaptadores LoRA por solicitud usando métodos lineales, TIES y DARE, y añadió dos formatos de cuantización adicionales.' },
@@ -1581,10 +1596,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Aspecto': 'Plataforma', 'Lo que indica LoRAX': 'Autoalojado, solo Linux; requiere una GPU NVIDIA, generación Ampere o posterior, con CUDA 11.8+.' },
           { 'Aspecto': 'Coste', 'Lo que indica LoRAX': 'Gratuito y de código abierto, descrito como gratuito para uso comercial. Solo pagas por tu propia infraestructura de GPU — no existe un nivel de pago independiente de LoRAX.' },
-          { 'Aspecto': 'Licencia', 'Lo que indica LoRAX': 'Apache 2.0, confirmada a través del repositorio de GitHub.' },
+          { 'Aspecto': 'Licencia', 'Lo que indica LoRAX': 'Apache 2.0, según el repositorio de GitHub cuando aún era legible.' },
           { 'Aspecto': 'Método de instalación', 'Lo que indica LoRAX': 'Imagen Docker (`ghcr.io/predibase/lorax:main`), además de rutas de despliegue documentadas para Kubernetes y SkyPilot; el cliente de Python se instala por separado vía pip.' },
         ],
-        note: 'Predibase (creador de LoRAX, ahora bajo Rubrik tras su adquisición en 2025) también vende por separado una plataforma comercial gestionada construida sobre tecnología relacionada — verifica los precios comerciales actuales directamente con Predibase/Rubrik si lo que necesitas es una oferta gestionada, en lugar de autoalojamiento.',
+        note: 'Predibase (creador de LoRAX, ahora bajo Rubrik tras su adquisición en 2025) también ofreció por separado una plataforma comercial gestionada construida sobre tecnología relacionada — verifica su disponibilidad y los precios comerciales actuales directamente con Predibase/Rubrik si lo que necesitas es una oferta gestionada, en lugar de autoalojamiento.',
       },
       downloadLinks: {
         id: 'download-links',
@@ -1653,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'Error 1: esperar que LoRAX entrene adaptadores LoRA', content: 'LoRAX es un servidor de inferencia, no una herramienta de entrenamiento. Sirve adaptadores ya afinados vía PEFT, Ludwig u otro pipeline de entrenamiento — combínalo con una herramienta de fine-tuning dedicada si aún necesitas producir los adaptadores.' },
           { title: 'Error 2: asumir que LoRAX funciona en CPU o hardware que no sea NVIDIA', content: 'LoRAX requiere una GPU NVIDIA, generación Ampere o posterior, con CUDA 11.8+, en Linux. No hay modo solo CPU ni despliegue nativo del servidor en macOS/Windows.' },
-          { title: 'Error 3: asumir que la propiedad y hoja de ruta de Predibase no han cambiado', content: 'Rubrik, una empresa de seguridad de datos, anunció su acuerdo para adquirir Predibase el 25 de junio de 2025. Verifica el estado comercial y la hoja de ruta actuales de Predibase directamente con Rubrik/Predibase en lugar de asumir que las condiciones previas a la adquisición siguen vigentes — este análisis cubre el servidor LoRAX de código abierto en sí, que sigue publicándose en GitHub.' },
+          { title: 'Error 3: asumir que la propiedad y hoja de ruta de Predibase no han cambiado', content: 'Rubrik, una empresa de seguridad de datos, anunció su acuerdo para adquirir Predibase el 25 de junio de 2025. Verifica el estado comercial y la hoja de ruta actuales de Predibase directamente con Rubrik/Predibase en lugar de asumir que las condiciones previas a la adquisición siguen vigentes — este análisis cubre el servidor LoRAX de código abierto en sí, cuyo repositorio de GitHub no era accesible públicamente el 15 de diciembre de 2026 (consulta el estado del repositorio arriba).' },
           { title: 'Error 4: tratar LoRAX como un motor de inferencia de propósito general', content: 'LoRAX está diseñado específicamente para servir muchos adaptadores LoRA sobre un único modelo base compartido. Si tu carga de trabajo consiste en un número reducido de modelos completos distintos sin necesidad de intercambiar adaptadores, un motor de inferencia de propósito general puede encajar mejor a nivel arquitectónico.' },
         ],
       },
@@ -1685,6 +1700,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué formatos de cuantización admite LoRAX?', a: 'fp16, más cuantización vía bitsandbytes, GPT-Q, AWQ, EETQ o HQQ, y soporte de caché KV en FP8 añadido en versiones posteriores, según sus notas de versión.' },
           { q: '¿Ha probado PromptQuorum de forma independiente las afirmaciones de rendimiento de LoRAX?', a: 'Este análisis se basa en el propio repositorio de GitHub, el README y las notas de versión de LoRAX, no en pruebas prácticas realizadas por PromptQuorum. Verifica las cifras actuales de rendimiento y latencia directamente en la documentación propia del proyecto antes de tomar una decisión de dimensionamiento en producción.' },
           { q: '¿Se sigue manteniendo LoRAX y está disponible?', a: 'No está claro. La última actualización upstream que esta review pudo confirmar es del 28 de mayo de 2026, y el repositorio de GitHub no era accesible públicamente el 15 de diciembre de 2026, aunque una captura de [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) del 11 de octubre de 2026 lo muestra público. Las instalaciones existentes pueden seguir funcionando, pero verifica el repositorio, la imagen de Docker y el paquete `lorax-client` (versión 0.6.3, 18 de septiembre de 2024 en PyPI) antes de construir sobre LoRAX.' },
+          { q: '¿Qué framework sirve cientos de adaptadores LoRA desde un modelo base?', a: 'LoRAX está diseñado para esto: según su propio posicionamiento, sirve cientos de adaptadores afinados desde un modelo base compartido, con carga dinámica de adaptadores y batching continuo heterogéneo en una sola GPU. Como su repositorio de GitHub no era accesible el 15 de diciembre de 2026, compara también las alternativas de esta página antes de elegir.' },
+          { q: '¿LoRAX admite servicio multi-LoRA en producción?', a: 'LoRAX es un servidor autoalojado pensado para servir multi-LoRA, con despliegue en Docker y Kubernetes y una API compatible con OpenAI. Esta review no lo evaluó con benchmarks. Predibase, su creador, también ofrecía una plataforma gestionada basada en la misma tecnología; verifica su disponibilidad actual con Rubrik o Predibase.' },
+          { q: '¿LoRAX funciona en Linux y necesita una GPU?', a: 'LoRAX solo funciona en Linux y requiere una GPU NVIDIA de generación Ampere o posterior con CUDA 11.8+. No hay modo solo CPU ni despliegue nativo de servidor en macOS o Windows.' },
         ],
       },
       sources: {
@@ -1721,9 +1739,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Engenheiros de ML e desenvolvedores que precisam servir muitos adaptadores LoRA ajustados em produção sem rodar uma GPU dedicada por adaptador',
     primaryTerm: 'LoRAX',
     title: 'Análise do LoRAX: servindo milhares de adaptadores LoRA em uma única GPU',
-    seoTitle: 'Análise do LoRAX 2026: servidor de inferência multi-LoRA',
+    seoTitle: 'Análise do LoRAX 2026: servidor multi-LoRA e status',
     intro: 'O LoRAX ("LoRA eXchange", [github.com/predibase/lorax](https://github.com/predibase/lorax)) é um servidor de inferência gratuito, de código aberto e autogerenciado, criado especificamente para servir muitos adaptadores LoRA ajustados sobre um único modelo base compartilhado, sem exigir uma GPU por adaptador. Foi criado pela Predibase, uma empresa de plataforma de ML fundada em 2021 e adquirida em 2025 pela fornecedora de segurança de dados Rubrik. Esta análise mostra o que o LoRAX realmente faz, em que se diferencia de um motor de inferência genérico, como instalá-lo e para quem ele é indicado.',
-    metaDescription: 'O LoRAX é um servidor de inferência multi-LoRA gratuito e de código aberto com mais de ' + st.pt('lorax','bare') + ' estrelas no GitHub. Veja como ele serve muitos adaptadores ajustados em uma única GPU, e para quem é indicado.',
+    metaDescription: 'O LoRAX serve muitos adaptadores LoRA em uma só GPU (self-hosted, Apache 2.0). O repositório no GitHub estava inacessível na última checagem. Status e uso.',
     readTime: '10 min de leitura',
     targetKeywords: [
       'Análise do LoRAX',
@@ -1732,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'servir vários adaptadores LoRA em uma GPU',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**O LoRAX é um servidor de inferência gratuito, de código aberto e autogerenciado que serve muitos adaptadores LoRA ajustados sobre um único modelo base compartilhado, em uma única GPU, em vez de exigir uma GPU dedicada por modelo ajustado.** Desenvolvido pela Predibase (adquirida pela Rubrik em 2025) e licenciado sob Apache 2.0, é um fork do text-generation-inference da Hugging Face e adiciona carregamento dinâmico de adaptadores, processamento em lote contínuo e heterogêneo entre adaptadores, além de uma API compatível com OpenAI, permitindo que uma única implantação sirva, segundo seu próprio posicionamento, milhares de adaptadores "pelo preço de um".',
+    leadAnswerBlock: '**O LoRAX é um servidor de inferência gratuito, de código aberto e self-hosted que serve muitos adaptadores LoRA ajustados de um modelo base compartilhado em uma GPU.** Criado pela Predibase sob Apache 2.0; o repositório no GitHub estava inacessível em 15 de dezembro de 2026; verifique o status.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o LoRAX e quanto custa?',
@@ -1796,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Criadora: [Predibase](https://www.predibase.com), fundada em 2021 por ex-funcionários do Google e da Uber como empresa de plataforma de ML',
           'Situação corporativa: a Rubrik, empresa de segurança de dados, anunciou em 25 de junho de 2025 o acordo para adquirir a Predibase, e a plataforma comercial da Predibase está posicionada sob a Rubrik; veja o item sobre o status do repositório abaixo para a disponibilidade atual do repositório de código aberto',
           'Fundação: fork do [text-generation-inference](https://github.com/huggingface/text-generation-inference) da Hugging Face (a partir da v0.9.4), depois estendido especificamente para servir múltiplos adaptadores de forma dinâmica',
-          'Licença: Apache 2.0, confirmada pelo repositório GitHub',
+          'Licença: Apache 2.0, segundo o repositório GitHub quando ainda era legível',
           'Escala: mais de ' + st.pt('lorax','bare') + ' estrelas no GitHub e mais de 324 forks no momento desta análise',
           'Status do repositório: em 15 de dezembro de 2026 o repositório [github.com/predibase/lorax](https://github.com/predibase/lorax) retornava “não encontrado” na web, na API do GitHub e no git, enquanto um snapshot do [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) de 11 de outubro de 2026 o mostra público e não arquivado, com 3.837 estrelas, 328 forks e 901 commits; o site do projeto [loraexchange.ai](https://loraexchange.ai) ainda o referencia. A PromptQuorum não sabe por que ele está indisponível (remoção, mudança para privado ou migração são possíveis)',
         ],
@@ -1805,7 +1823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: 'Histórico do projeto e marcos de versão',
-        content: '**O LoRAX tem sido desenvolvido continuamente desde seus primeiros lançamentos no início de 2024, adicionando a cada versão suporte mais amplo a modelos, opções de quantização e recursos de serviço.** Os números de versão e datas abaixo vêm das próprias notas de versão do projeto no GitHub; consulte a [página de lançamentos](https://github.com/predibase/lorax/releases) diretamente para qualquer coisa lançada após a data de publicação desta análise.',
+        content: '**O LoRAX publicou versões regulares desde o início de 2024 até a última que esta review conseguiu confirmar, adicionando a cada versão suporte mais amplo a modelos, opções de quantização e recursos de serviço.** Os números de versão e datas abaixo vêm das próprias notas de versão do projeto no GitHub; consulte a [página de lançamentos](https://github.com/predibase/lorax/releases) diretamente para qualquer coisa lançada após a data de publicação desta análise.',
         numberedItems: [
           { title: 'v0.6.0 — 10 de janeiro de 2024: API compatível com OpenAI', whyItMatters: 'Adicionou endpoints de completions e chat-completions compatíveis com OpenAI, permitindo que código cliente OpenAI existente aponte para um servidor LoRAX autogerenciado.' },
           { title: 'v0.7.0 — 1º de fevereiro de 2024: fusão de múltiplos adaptadores, quantização EETQ/HQQ', whyItMatters: 'Permitiu fundir vários adaptadores LoRA por requisição usando métodos linear, TIES e DARE, e adicionou dois formatos de quantização a mais.' },
@@ -1851,10 +1869,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Aspecto': 'Plataforma', 'O que o LoRAX informa': 'Autogerenciado, somente Linux; requer uma GPU NVIDIA, geração Ampere ou mais recente, com CUDA 11.8+.' },
           { 'Aspecto': 'Custo', 'O que o LoRAX informa': 'Gratuito e de código aberto, descrito como gratuito para uso comercial. Você paga apenas pela sua própria infraestrutura de GPU — não existe um nível pago separado do LoRAX.' },
-          { 'Aspecto': 'Licenciamento', 'O que o LoRAX informa': 'Apache 2.0, confirmada pelo repositório GitHub.' },
+          { 'Aspecto': 'Licenciamento', 'O que o LoRAX informa': 'Apache 2.0, segundo o repositório GitHub quando ainda era legível.' },
           { 'Aspecto': 'Método de instalação', 'O que o LoRAX informa': 'Imagem Docker (`ghcr.io/predibase/lorax:main`), além de caminhos de implantação documentados para Kubernetes e SkyPilot; o cliente Python é instalado separadamente via pip.' },
         ],
-        note: 'A Predibase (criadora do LoRAX, agora posicionada sob a Rubrik após sua aquisição em 2025) também vende separadamente uma plataforma comercial gerenciada construída sobre tecnologia relacionada — verifique os preços comerciais atuais diretamente com a Predibase/Rubrik se uma oferta gerenciada, em vez de autogerenciamento, for o que você precisa.',
+        note: 'A Predibase (criadora do LoRAX, agora posicionada sob a Rubrik após sua aquisição em 2025) também ofereceu separadamente uma plataforma comercial gerenciada construída sobre tecnologia relacionada — verifique a disponibilidade e os preços comerciais atuais diretamente com a Predibase/Rubrik se uma oferta gerenciada, em vez de autogerenciamento, for o que você precisa.',
       },
       downloadLinks: {
         id: 'download-links',
@@ -1923,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'Erro 1: esperar que o LoRAX treine adaptadores LoRA', content: 'O LoRAX é um servidor de inferência, não uma ferramenta de treinamento. Ele serve adaptadores já ajustados via PEFT, Ludwig ou outro pipeline de treinamento — combine-o com uma ferramenta de fine-tuning dedicada se ainda precisar produzir os adaptadores.' },
           { title: 'Erro 2: presumir que o LoRAX roda em CPU ou hardware não NVIDIA', content: 'O LoRAX requer uma GPU NVIDIA, geração Ampere ou mais recente, com CUDA 11.8+, no Linux. Não há modo somente CPU nem implantação nativa do servidor em macOS/Windows.' },
-          { title: 'Erro 3: presumir que a propriedade e o roadmap da Predibase permanecem inalterados', content: 'A Rubrik, uma empresa de segurança de dados, anunciou o acordo para adquirir a Predibase em 25 de junho de 2025. Verifique o status comercial e o roadmap atuais da Predibase diretamente com a Rubrik/Predibase, em vez de presumir que as condições anteriores à aquisição ainda se aplicam — esta análise cobre o servidor LoRAX de código aberto em si, que continua publicado no GitHub.' },
+          { title: 'Erro 3: presumir que a propriedade e o roadmap da Predibase permanecem inalterados', content: 'A Rubrik, uma empresa de segurança de dados, anunciou o acordo para adquirir a Predibase em 25 de junho de 2025. Verifique o status comercial e o roadmap atuais da Predibase diretamente com a Rubrik/Predibase, em vez de presumir que as condições anteriores à aquisição ainda se aplicam — esta análise cobre o servidor LoRAX de código aberto em si, cujo repositório no GitHub não estava acessível publicamente em 15 de dezembro de 2026 (veja o status do repositório acima).' },
           { title: 'Erro 4: tratar o LoRAX como um motor de inferência genérico', content: 'O LoRAX foi criado especificamente para servir muitos adaptadores LoRA sobre um único modelo base compartilhado. Se sua carga de trabalho é um pequeno número de modelos completos distintos sem necessidade de troca de adaptadores, um motor de inferência genérico pode ser uma escolha arquitetural melhor.' },
         ],
       },
@@ -1955,6 +1973,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quais formatos de quantização o LoRAX suporta?', a: 'fp16, além de quantização via bitsandbytes, GPT-Q, AWQ, EETQ ou HQQ, e suporte a cache KV em FP8 adicionado em versões posteriores, segundo suas notas de versão.' },
           { q: 'A PromptQuorum testou de forma independente as alegações de desempenho do LoRAX?', a: 'Esta análise se baseia no próprio repositório GitHub, README e notas de versão do LoRAX, não em benchmarking prático realizado pela PromptQuorum. Verifique os números atuais de throughput e latência diretamente na documentação própria do projeto antes de uma decisão de dimensionamento em produção.' },
           { q: 'O LoRAX ainda é mantido e está disponível?', a: 'Não está claro. A última atualização upstream que esta review conseguiu confirmar é de 28 de maio de 2026, e o repositório do GitHub não estava acessível publicamente em 15 de dezembro de 2026, embora um snapshot do [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) de 11 de outubro de 2026 o mostre público. Instalações existentes podem continuar funcionando, mas verifique o repositório, a imagem Docker e o pacote `lorax-client` (versão 0.6.3, 18 de setembro de 2024 no PyPI) antes de construir sobre o LoRAX.' },
+          { q: 'Qual framework serve centenas de adaptadores LoRA a partir de um modelo base?', a: 'O LoRAX foi feito para isso: segundo seu próprio posicionamento, ele serve centenas de adaptadores ajustados a partir de um modelo base compartilhado, com carregamento dinâmico de adaptadores e batching contínuo heterogêneo em uma única GPU. Como o repositório no GitHub estava inacessível em 15 de dezembro de 2026, compare também as alternativas listadas nesta página antes de escolher.' },
+          { q: 'O LoRAX oferece suporte a serviço multi-LoRA em produção?', a: 'O LoRAX é um servidor self-hosted pensado para servir multi-LoRA, com implantação via Docker e Kubernetes e uma API compatível com a OpenAI. Esta review não o avaliou com benchmarks. A Predibase, sua criadora, também oferecia uma plataforma gerenciada baseada na mesma tecnologia; verifique a disponibilidade atual com a Rubrik ou a Predibase.' },
+          { q: 'O LoRAX roda no Linux e precisa de GPU?', a: 'O LoRAX roda apenas no Linux e exige uma GPU NVIDIA da geração Ampere ou mais nova com CUDA 11.8+. Não há modo somente CPU nem implantação nativa de servidor no macOS ou Windows.' },
         ],
       },
       sources: {
@@ -1991,9 +2012,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مهندسو تعلم الآلة والمطورون الذين يحتاجون إلى تقديم خدمة العديد من محولات LoRA المُدرَّبة بدقة في بيئة الإنتاج دون تشغيل GPU مخصص لكل محول',
     primaryTerm: 'LoRAX',
     title: 'مراجعة LoRAX: تقديم آلاف محولات LoRA على GPU واحد',
-    seoTitle: 'مراجعة LoRAX 2026: خادم استدلال متعدد LoRA',
+    seoTitle: 'مراجعة LoRAX 2026: خادم متعدد LoRA وحالة المستودع',
     intro: 'LoRAX ("LoRA eXchange"، [github.com/predibase/lorax](https://github.com/predibase/lorax)) هو خادم استدلال مجاني ومفتوح المصدر وقابل للاستضافة الذاتية، صُمِّم خصيصاً لتقديم خدمة العديد من محولات LoRA المُدرَّبة بدقة فوق نموذج أساسي مشترك واحد، دون الحاجة إلى GPU منفصل لكل محول. أنشأته Predibase، وهي شركة منصات تعلم آلة تأسست عام 2021 واستحوذت عليها في 2025 شركة أمن البيانات Rubrik. تتناول هذه المراجعة ما تفعله LoRAX فعلياً، وكيف تختلف عن محرك استدلال عام الغرض، وكيفية تثبيتها، ومن يناسبها استخدامها.',
-    metaDescription: 'LoRAX خادم استدلال مجاني ومفتوح المصدر لتعدد LoRA، بأكثر من ' + st.ar('lorax','bare') + ' نجمة على GitHub. إليك كيف يقدم خدمة العديد من المحولات المُدرَّبة بدقة على GPU واحد، ولمن يناسب.',
+    metaDescription: 'يخدم LoRAX عدة محولات LoRA على وحدة GPU واحدة (استضافة ذاتية، Apache 2.0). كان مستودع GitHub غير متاح عند آخر فحص لنا. إليك الحالة ولمن يناسب.',
     readTime: '10 دقائق قراءة',
     targetKeywords: [
       'مراجعة LoRAX',
@@ -2002,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تقديم خدمة عدة محولات LoRA على GPU واحد',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAX خادم استدلال مجاني ومفتوح المصدر وقابل للاستضافة الذاتية، يقدم خدمة العديد من محولات LoRA المُدرَّبة بدقة فوق نموذج أساسي مشترك واحد، على GPU واحد، بدلاً من الحاجة إلى GPU مخصص لكل نموذج مُدرَّب بدقة.** طوَّرته Predibase (استحوذت عليها Rubrik في 2025) وهو مرخَّص بموجب Apache 2.0، وهو نسخة متفرعة من text-generation-inference من Hugging Face، ويضيف تحميلاً ديناميكياً للمحولات، ومعالجة دفعية مستمرة وغير متجانسة عبر المحولات، وواجهة برمجة تطبيقات متوافقة مع OpenAI، بحيث يمكن لنشر واحد، وفقاً لموقعه الخاص، تقديم آلاف المحولات "بسعر واحد".',
+    leadAnswerBlock: '**LoRAX خادم استدلال مجاني ومفتوح المصدر وذاتي الاستضافة يخدم محولات LoRA المضبوطة العديدة من نموذج أساسي مشترك على وحدة GPU واحدة.** طورته Predibase بترخيص Apache 2.0؛ كان مستودع GitHub غير متاح في 15 ديسمبر 2026، فتحقق من حالته أولًا.',
     quickAnswerTop: {
       ar: {
         question: 'ما هي LoRAX وكم تكلفتها؟',
@@ -2066,7 +2087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الجهة المطوِّرة: [Predibase](https://www.predibase.com)، تأسست عام 2021 على يد خريجي Google وUber كشركة منصات تعلم آلة',
           'الوضع المؤسسي: أعلنت Rubrik، وهي شركة أمن بيانات، في 25 يونيو 2025 اتفاقها على الاستحواذ على Predibase، وتُوضع منصة Predibase التجارية تحت Rubrik؛ انظر بند حالة المستودع أدناه لمعرفة مدى توفر المستودع مفتوح المصدر حاليًا',
           'الأساس: نسخة متفرعة من [text-generation-inference](https://github.com/huggingface/text-generation-inference) من Hugging Face (اعتباراً من الإصدار v0.9.4)، ثم توسَّعت لاحقاً خصيصاً لتقديم خدمة عدة محولات بشكل ديناميكي',
-          'الترخيص: Apache 2.0، مؤكَّد عبر مستودع GitHub',
+          'الترخيص: Apache 2.0، بحسب مستودع GitHub عندما كان قابلًا للقراءة',
           'الحجم: أكثر من ' + st.ar('lorax','bare') + ' نجمة على GitHub وأكثر من 324 نسخة متفرعة (forks) وقت إعداد هذه المراجعة',
           'حالة المستودع: في 15 ديسمبر 2026 أعاد المستودع [github.com/predibase/lorax](https://github.com/predibase/lorax) «غير موجود» على الويب وGitHub API وgit، بينما تُظهر لقطة [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) بتاريخ 11 أكتوبر 2026 أنه عام وغير مؤرشف، مع 3,837 نجمة و328 تفرعًا و901 إيداعًا؛ ولا يزال موقع المشروع [loraexchange.ai](https://loraexchange.ai) يشير إليه. لا تعرف PromptQuorum سبب عدم توفره (الحذف أو التحويل إلى خاص أو النقل كلها محتملة)',
         ],
@@ -2075,7 +2096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: 'تاريخ المشروع ومحطات الإصدارات',
-        content: '**تطوَّرت LoRAX بشكل مستمر منذ إصداراتها الأولى في مطلع 2024، مضيفة مع كل إصدار دعماً أوسع للنماذج وخيارات تكميم وميزات تقديم خدمة جديدة.** أرقام الإصدارات والتواريخ أدناه مأخوذة من ملاحظات إصدار المشروع الخاصة على GitHub؛ راجع [صفحة الإصدارات](https://github.com/predibase/lorax/releases) مباشرةً للاطلاع على أي شيء صدر بعد تاريخ نشر هذه المراجعة.',
+        content: '**أصدرت LoRAX نسخًا منتظمة منذ مطلع 2024 حتى آخر نسخة استطاعت هذه المراجعة تأكيدها، مضيفة مع كل إصدار دعماً أوسع للنماذج وخيارات تكميم وميزات تقديم خدمة جديدة.** أرقام الإصدارات والتواريخ أدناه مأخوذة من ملاحظات إصدار المشروع الخاصة على GitHub؛ راجع [صفحة الإصدارات](https://github.com/predibase/lorax/releases) مباشرةً للاطلاع على أي شيء صدر بعد تاريخ نشر هذه المراجعة.',
         numberedItems: [
           { title: 'v0.6.0 — 10 يناير 2024: واجهة برمجة تطبيقات متوافقة مع OpenAI', whyItMatters: 'أضاف نقاط نهاية completions وchat-completions المتوافقة مع OpenAI، مما يتيح لكود عميل OpenAI الحالي الاتصال بخادم LoRAX قابل للاستضافة الذاتية.' },
           { title: 'v0.7.0 — 1 فبراير 2024: دمج عدة محولات، تكميم EETQ/HQQ', whyItMatters: 'أتاح دمج عدة محولات LoRA لكل طلب باستخدام طرق linear وTIES وDARE، وأضاف تنسيقَي تكميم إضافيَين.' },
@@ -2124,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الجانب': 'الترخيص', 'ما تذكره LoRAX': 'Apache 2.0، مؤكَّد عبر مستودع GitHub.' },
           { 'الجانب': 'طريقة التثبيت', 'ما تذكره LoRAX': 'صورة Docker (`ghcr.io/predibase/lorax:main`)، إضافة إلى مسارات نشر موثَّقة عبر Kubernetes وSkyPilot؛ يُثبَّت عميل Python بشكل منفصل عبر pip.' },
         ],
-        note: 'تبيع Predibase (الجهة المطوِّرة لـ LoRAX، والتي أصبحت الآن تحت مظلة Rubrik بعد استحواذها في 2025) أيضاً منصة تجارية مُدارة منفصلة مبنية على تقنية ذات صلة — تحقق من الأسعار التجارية الحالية مباشرةً لدى Predibase/Rubrik إذا كنت بحاجة إلى عرض مُدار بدلاً من الاستضافة الذاتية.',
+        note: 'قدمت Predibase (الجهة المطوِّرة لـ LoRAX، والتي أصبحت الآن تحت مظلة Rubrik بعد استحواذها في 2025) أيضاً منصة تجارية مُدارة منفصلة مبنية على تقنية ذات صلة — تحقق من توفرها الحالي وأسعارها التجارية مباشرةً لدى Predibase/Rubrik إذا كنت بحاجة إلى عرض مُدار بدلاً من الاستضافة الذاتية.',
       },
       downloadLinks: {
         id: 'download-links',
@@ -2193,7 +2214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'الخطأ 1: توقع أن تُدرِّب LoRAX محولات LoRA', content: 'LoRAX هي خادم استدلال، وليست أداة تدريب. تقدم خدمة المحولات التي تم تدريبها بدقة بالفعل عبر PEFT أو Ludwig أو خط أنابيب تدريب آخر — اجمعها مع أداة ضبط دقيق مخصصة إذا كنت لا تزال بحاجة إلى إنتاج المحولات.' },
           { title: 'الخطأ 2: افتراض أن LoRAX تعمل على CPU أو أجهزة غير NVIDIA', content: 'تتطلب LoRAX GPU من NVIDIA، جيل Ampere أو أحدث، مع CUDA 11.8 أو أعلى، على Linux. لا يوجد وضع CPU فقط ولا نشر أصلي للخادم على macOS/Windows.' },
-          { title: 'الخطأ 3: افتراض أن ملكية Predibase وخارطة طريقها لم تتغير', content: 'أعلنت Rubrik، وهي شركة أمن بيانات، عن اتفاقها للاستحواذ على Predibase في 25 يونيو 2025. تحقق من الوضع التجاري وخارطة الطريق الحاليَين لـ Predibase مباشرةً لدى Rubrik/Predibase بدلاً من افتراض استمرار شروط ما قبل الاستحواذ — تتناول هذه المراجعة خادم LoRAX مفتوح المصدر نفسه، الذي لا يزال منشوراً على GitHub.' },
+          { title: 'الخطأ 3: افتراض أن ملكية Predibase وخارطة طريقها لم تتغير', content: 'أعلنت Rubrik، وهي شركة أمن بيانات، عن اتفاقها للاستحواذ على Predibase في 25 يونيو 2025. تحقق من الوضع التجاري وخارطة الطريق الحاليَين لـ Predibase مباشرةً لدى Rubrik/Predibase بدلاً من افتراض استمرار شروط ما قبل الاستحواذ — تتناول هذه المراجعة خادم LoRAX مفتوح المصدر نفسه، الذي لم يكن مستودعه على GitHub متاحًا للعموم في 15 ديسمبر 2026 (راجع حالة المستودع أعلاه).' },
           { title: 'الخطأ 4: التعامل مع LoRAX كمحرك استدلال عام الغرض', content: 'صُمِّمت LoRAX خصيصاً لتقديم خدمة العديد من محولات LoRA على نموذج أساسي مشترك واحد. إذا كان عبء العمل لديك عدداً صغيراً من النماذج الكاملة المختلفة دون الحاجة إلى تبديل المحولات، فقد يكون محرك استدلال عام الغرض أنسب من الناحية المعمارية.' },
         ],
       },
@@ -2225,6 +2246,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما تنسيقات التكميم التي تدعمها LoRAX؟', a: 'fp16، إضافة إلى التكميم عبر bitsandbytes أو GPT-Q أو AWQ أو EETQ أو HQQ، ودعم ذاكرة تخزين مؤقت KV بصيغة FP8 المُضاف في إصدارات لاحقة، وفقاً لملاحظات الإصدار.' },
           { q: 'هل اختبرت PromptQuorum بشكل مستقل ادعاءات أداء LoRAX؟', a: 'تستند هذه المراجعة إلى مستودع LoRAX الخاص على GitHub وملف README وملاحظات الإصدار، وليس إلى اختبار أداء عملي أجرته PromptQuorum. تحقق من أرقام الإنتاجية وزمن الاستجابة الحالية مباشرةً في وثائق المشروع نفسه قبل اتخاذ أي قرار متعلق بسعة بيئة الإنتاج.' },
           { q: 'هل لا يزال LoRAX مصانًا ومتاحًا؟', a: 'غير واضح. آخر تحديث أصلي استطاعت هذه المراجعة تأكيده هو 28 مايو 2026، ولم يكن مستودع GitHub متاحًا للعموم في 15 ديسمبر 2026، مع أن لقطة [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) بتاريخ 11 أكتوبر 2026 تُظهره عامًا. قد تستمر التثبيتات القائمة في العمل، لكن تحقق من المستودع وصورة Docker وحزمة `lorax-client` (الإصدار 0.6.3 بتاريخ 18 سبتمبر 2024 على PyPI) قبل البناء على LoRAX.' },
+          { q: 'أي إطار عمل يخدم مئات محولات LoRA من نموذج أساسي واحد؟', a: 'صُمم LoRAX لهذه المهمة: بحسب توصيفه الذاتي يخدم مئات المحولات المضبوطة من نموذج أساسي مشترك، عبر تحميل ديناميكي للمحولات ودفعات متواصلة غير متجانسة على وحدة GPU واحدة. ولأن مستودع GitHub لم يكن متاحًا في 15 ديسمبر 2026، قارن أيضًا البدائل المذكورة في هذه الصفحة قبل الاختيار.' },
+          { q: 'هل يدعم LoRAX خدمة متعددة LoRA في الإنتاج؟', a: 'LoRAX خادم ذاتي الاستضافة مصمم لخدمة محولات LoRA المتعددة، مع نشر عبر Docker وKubernetes وواجهة متوافقة مع OpenAI. لم تُجرِ هذه المراجعة اختبارات أداء عليه. وكانت Predibase، الجهة المنشئة، تقدم أيضًا منصة مُدارة مبنية على التقنية نفسها؛ تحقق من توفرها الحالي لدى Rubrik أو Predibase.' },
+          { q: 'هل يعمل LoRAX على Linux وهل يحتاج إلى GPU؟', a: 'يعمل LoRAX على Linux فقط ويحتاج إلى وحدة NVIDIA GPU من جيل Ampere أو أحدث مع CUDA 11.8+. لا يوجد وضع يعتمد على المعالج فقط ولا نشر أصلي للخادم على macOS أو Windows.' },
         ],
       },
       sources: {
@@ -2261,9 +2285,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '어댑터마다 별도의 GPU를 두지 않고 한 대의 GPU에서 다수의 미세조정된 LoRA 어댑터를 프로덕션 환경에서 서비스해야 하는 ML 엔지니어와 개발자',
     primaryTerm: 'LoRAX',
     title: 'LoRAX 리뷰: 하나의 GPU로 수천 개의 LoRA 어댑터 서비스하기',
-    seoTitle: 'LoRAX 리뷰 2026: 멀티 LoRA 추론 서버',
+    seoTitle: 'LoRAX 리뷰 2026: 멀티 LoRA 서버와 저장소 상태',
     intro: 'LoRAX("LoRA eXchange", [github.com/predibase/lorax](https://github.com/predibase/lorax))는 어댑터마다 GPU를 따로 두지 않고도 하나의 공유 기본 모델 위에서 다수의 미세조정된 LoRA 어댑터를 서비스하기 위해 특별히 제작된 무료 오픈소스 셀프호스팅 추론 서버입니다. 2021년에 설립된 ML 플랫폼 기업 Predibase가 개발했으며, 2025년에 데이터 보안 기업 Rubrik에 인수되었습니다. 이 리뷰는 LoRAX가 실제로 무엇을 하는지, 범용 추론 엔진과 어떻게 다른지, 설치 방법, 그리고 어떤 사용자에게 적합한지 다룹니다.',
-    metaDescription: 'LoRAX는 GitHub 스타 ' + st.ko('lorax','bare') + '개 이상을 보유한 무료 오픈소스 멀티 LoRA 추론 서버입니다. 하나의 GPU에서 다수의 미세조정된 어댑터를 서비스하는 방식과 적합한 사용자를 알아보세요.',
+    metaDescription: 'LoRAX는 GPU 한 대에서 여러 LoRA 어댑터를 서비스하는 셀프호스팅 서버(Apache 2.0)입니다. 마지막 확인 시 GitHub 저장소에 접근할 수 없었습니다. 상태와 적합성을 설명합니다.',
     readTime: '10분 읽기',
     targetKeywords: [
       'LoRAX 리뷰',
@@ -2272,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '하나의 GPU에서 여러 LoRA 어댑터 서비스하기',
       'lorax-client pip install',
     ],
-    leadAnswerBlock: '**LoRAX는 미세조정된 모델마다 전용 GPU를 요구하는 대신, 하나의 공유 기본 모델 위에서 다수의 미세조정된 LoRA 어댑터를 하나의 GPU로 서비스하는 무료 오픈소스 셀프호스팅 추론 서버입니다.** Predibase가 개발했으며(2025년 Rubrik에 인수됨) Apache 2.0 라이선스로 제공되는 이 서버는 Hugging Face의 text-generation-inference의 포크로, 동적 어댑터 로딩, 어댑터 간 이질적 연속 배치 처리, OpenAI 호환 API를 추가하여, 자체 설명에 따르면 하나의 배포로 "하나 가격에" 수천 개의 어댑터를 서비스할 수 있습니다.',
+    leadAnswerBlock: '**LoRAX는 공유 기본 모델 하나로 여러 미세조정 LoRA 어댑터를 GPU 한 대에서 서비스하는 무료 오픈소스 셀프호스팅 추론 서버입니다.** Predibase가 Apache 2.0으로 개발했으며, GitHub 저장소는 2026년 12월 15일에 접근할 수 없었으므로 먼저 상태를 확인하세요.',
     quickAnswerTop: {
       ko: {
         question: 'LoRAX는 무엇이고 비용은 얼마인가요?',
@@ -2336,7 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '개발사: [Predibase](https://www.predibase.com), Google과 Uber 출신들이 2021년에 ML 플랫폼 기업으로 설립',
           '기업 상태: 데이터 보안 기업 Rubrik은 2025년 6월 25일 Predibase 인수 계약을 발표했으며, Predibase의 상용 플랫폼은 Rubrik 아래에 위치합니다. 오픈소스 저장소의 현재 이용 가능 여부는 아래 저장소 상태 항목을 참고하십시오',
           '기반: Hugging Face의 [text-generation-inference](https://github.com/huggingface/text-generation-inference)(v0.9.4 기준)의 포크로, 이후 동적 멀티 어댑터 서비스를 위해 특별히 확장되었습니다',
-          '라이선스: Apache 2.0, GitHub 저장소를 통해 확인됨',
+          '라이선스: Apache 2.0(마지막으로 열람할 수 있었을 때의 GitHub 저장소 기준)',
           '규모: 이 리뷰 작성 시점 기준 GitHub 스타 ' + st.ko('lorax','bare') + '개 이상, 포크 324개 이상',
           '저장소 상태: 2026년 12월 15일에 저장소 [github.com/predibase/lorax](https://github.com/predibase/lorax)는 웹, GitHub API, git에서 모두 "not found"를 반환했으나, 2026년 10월 11일의 [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) 스냅샷에서는 공개 상태이며 보관(archived)되지 않았고 스타 3,837개, 포크 328개, 커밋 901개였습니다. 프로젝트 사이트 [loraexchange.ai](https://loraexchange.ai)는 여전히 이 저장소를 링크합니다. 사용할 수 없는 이유(삭제, 비공개 전환, 이전 모두 가능)는 PromptQuorum도 알지 못합니다',
         ],
@@ -2345,7 +2369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       history: {
         id: 'lorax-history',
         title: '프로젝트 역사와 버전 이정표',
-        content: '**LoRAX는 2024년 초의 초기 릴리스 이후 지속적으로 개발되어 왔으며, 버전마다 더 폭넓은 모델 지원, 양자화 옵션, 서비스 기능을 추가해왔습니다.** 아래 버전 번호와 날짜는 프로젝트 자체의 GitHub 릴리스 노트에서 가져온 것입니다. 이 리뷰의 발행일 이후 출시된 내용은 [릴리스 페이지](https://github.com/predibase/lorax/releases)에서 직접 확인하세요.',
+        content: '**LoRAX는 2024년 초부터 이 리뷰가 확인할 수 있었던 최신 릴리스까지 정기적으로 릴리스했으며, 버전마다 더 폭넓은 모델 지원, 양자화 옵션, 서비스 기능을 추가해왔습니다.** 아래 버전 번호와 날짜는 프로젝트 자체의 GitHub 릴리스 노트에서 가져온 것입니다. 이 리뷰의 발행일 이후 출시된 내용은 [릴리스 페이지](https://github.com/predibase/lorax/releases)에서 직접 확인하세요.',
         numberedItems: [
           { title: 'v0.6.0 — 2024년 1월 10일: OpenAI 호환 API', whyItMatters: 'OpenAI 호환 completions 및 chat-completions 엔드포인트를 추가하여, 기존 OpenAI 클라이언트 코드가 셀프호스팅 LoRAX 서버를 가리킬 수 있게 했습니다.' },
           { title: 'v0.7.0 — 2024년 2월 1일: 멀티 어댑터 병합, EETQ/HQQ 양자화', whyItMatters: 'linear, TIES, DARE 방식을 사용해 요청마다 여러 LoRA 어댑터를 병합할 수 있게 했으며, 양자화 형식 2가지를 추가했습니다.' },
@@ -2394,7 +2418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '라이선스', 'LoRAX의 설명': 'Apache 2.0, GitHub 저장소를 통해 확인됨.' },
           { '항목': '설치 방법', 'LoRAX의 설명': 'Docker 이미지(`ghcr.io/predibase/lorax:main`), 그리고 문서화된 Kubernetes 및 SkyPilot 배포 경로; Python 클라이언트는 pip로 별도 설치합니다.' },
         ],
-        note: 'Predibase(LoRAX 개발사, 2025년 인수 이후 현재 Rubrik 산하에 위치)는 관련 기술을 기반으로 한 별도의 관리형 상용 플랫폼도 판매합니다 — 셀프호스팅이 아닌 관리형 서비스가 필요하다면 현재 상용 가격을 Predibase/Rubrik에 직접 확인하세요.',
+        note: 'Predibase(LoRAX 개발사, 2025년 인수 이후 현재 Rubrik 산하에 위치)는 관련 기술을 기반으로 한 별도의 관리형 상용 플랫폼도 제공했습니다 — 셀프호스팅이 아닌 관리형 서비스가 필요하다면 현재 제공 여부와 상용 가격을 Predibase/Rubrik에 직접 확인하세요.',
       },
       downloadLinks: {
         id: 'download-links',
@@ -2463,7 +2487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: '오해 1: LoRAX가 LoRA 어댑터를 훈련해줄 것이라 기대함', content: 'LoRAX는 추론 서버이며 훈련 도구가 아닙니다. PEFT, Ludwig, 또는 다른 훈련 파이프라인을 통해 이미 미세조정된 어댑터를 서비스합니다 — 여전히 어댑터를 만들어야 한다면 전용 미세조정 도구와 함께 사용하세요.' },
           { title: '오해 2: LoRAX가 CPU나 비NVIDIA 하드웨어에서 실행될 것이라 가정함', content: 'LoRAX는 Linux에서 NVIDIA GPU(Ampere 세대 이상)와 CUDA 11.8 이상을 필요로 합니다. CPU 전용 모드나 macOS/Windows 네이티브 서버 배포는 없습니다.' },
-          { title: '오해 3: Predibase의 소유권과 로드맵이 변하지 않았다고 가정함', content: '데이터 보안 기업 Rubrik은 2025년 6월 25일 Predibase 인수 계약을 발표했습니다. 인수 이전 조건이 여전히 적용된다고 가정하지 말고, Predibase의 현재 상용 상태와 로드맵을 Rubrik/Predibase에 직접 확인하세요 — 이 리뷰는 여전히 GitHub에 공개되어 있는 오픈소스 LoRAX 서버 자체를 다룹니다.' },
+          { title: '오해 3: Predibase의 소유권과 로드맵이 변하지 않았다고 가정함', content: '데이터 보안 기업 Rubrik은 2025년 6월 25일 Predibase 인수 계약을 발표했습니다. 인수 이전 조건이 여전히 적용된다고 가정하지 말고, Predibase의 현재 상용 상태와 로드맵을 Rubrik/Predibase에 직접 확인하세요 — 이 리뷰는 오픈소스 LoRAX 서버 자체를 다루지만, 그 GitHub 저장소는 2026년 12월 15일에 공개적으로 접근할 수 없었습니다(위의 저장소 상태 참조).' },
           { title: '오해 4: LoRAX를 범용 추론 엔진으로 취급함', content: 'LoRAX는 하나의 공유 기본 모델 위에서 다수의 LoRA 어댑터를 서비스하기 위해 특별히 설계되었습니다. 작업 부하가 어댑터 전환 필요 없이 소수의 서로 다른 완전한 모델을 다루는 것이라면, 범용 추론 엔진이 아키텍처적으로 더 적합할 수 있습니다.' },
         ],
       },
@@ -2495,6 +2519,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'LoRAX는 어떤 양자화 형식을 지원하나요?', a: 'fp16, 그리고 bitsandbytes, GPT-Q, AWQ, EETQ, HQQ를 통한 양자화, 그리고 릴리스 노트에 따르면 이후 버전에서 추가된 FP8 KV 캐시 지원입니다.' },
           { q: 'PromptQuorum이 LoRAX의 성능 주장을 독자적으로 테스트했나요?', a: '이 리뷰는 LoRAX 자체의 GitHub 저장소, README, 릴리스 노트를 기반으로 하며, PromptQuorum의 실사용 벤치마킹에 기반하지 않습니다. 프로덕션 용량 산정을 결정하기 전에 프로젝트 자체 문서에서 현재 처리량과 지연 시간 수치를 직접 확인하세요.' },
           { q: 'LoRAX는 여전히 유지관리되고 이용 가능합니까?', a: '불분명합니다. 이 리뷰가 확인할 수 있었던 마지막 업스트림 업데이트는 2026년 5월 28일이고, GitHub 저장소는 2026년 12월 15일에 공개적으로 접근할 수 없었지만 2026년 10월 11일의 [Internet Archive](https://web.archive.org/web/20261011151750/https://github.com/predibase/lorax) 스냅샷에서는 공개 상태였습니다. 기존 설치는 계속 동작할 수 있으나, LoRAX 위에 구축하기 전에 저장소, Docker 이미지, `lorax-client` 패키지(PyPI 버전 0.6.3, 2024년 9월 18일)를 확인하십시오.' },
+          { q: '하나의 기본 모델로 수백 개의 LoRA 어댑터를 서비스하는 프레임워크는?', a: 'LoRAX는 이 용도로 만들어졌습니다. 프로젝트 자체 설명에 따르면 동적 어댑터 로딩과 이기종 연속 배칭으로 GPU 한 대에서 공유 기본 모델 하나로 수백 개의 파인튜닝 어댑터를 서비스합니다. GitHub 저장소가 2026년 12월 15일에 접근 불가였으므로 선택 전에 이 페이지의 대안도 함께 비교하세요.' },
+          { q: 'LoRAX는 프로덕션에서 멀티 LoRA 서빙을 지원합니까?', a: 'LoRAX는 멀티 LoRA 서빙을 위해 설계된 셀프호스팅 서버로, Docker와 Kubernetes 배포 경로와 OpenAI 호환 API를 제공합니다. 이 리뷰는 벤치마크를 하지 않았습니다. 개발사 Predibase는 같은 기술 기반의 관리형 플랫폼도 제공했으므로 현재 제공 여부는 Rubrik 또는 Predibase에 확인하세요.' },
+          { q: 'LoRAX는 Linux에서 실행되며 GPU가 필요합니까?', a: 'LoRAX는 Linux에서만 실행되며 Ampere 세대 이상의 NVIDIA GPU와 CUDA 11.8+가 필요합니다. CPU 전용 모드와 macOS·Windows 네이티브 서버 배포는 없습니다.' },
         ],
       },
       sources: {
