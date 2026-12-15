@@ -1,7 +1,7 @@
 // FriedrichAI Review: Offline Windows AI Assistant Sold on Steam
 // Slug: friedrichai-review
 // Companion to: jan-review, gpt4all-review, lm-studio-review, hilbertraum-review
-// Sources: the Steam store page, the Steam news feed and the Steam DLC pages for FriedrichAI, checked 2026-10-09,
+// Sources: the Steam store page, the Steam news feed and the Steam DLC pages for FriedrichAI, checked 2026-12-15,
 // plus a maker comment from Randolph Smith (2026-10-09) — no hands-on testing.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -11,17 +11,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-en.webp',
     title: 'FriedrichAI Review: Offline Windows AI Assistant Sold on Steam',
-    seoTitle: 'FriedrichAI Review: Offline Windows AI on Steam',
+    seoTitle: 'FriedrichAI Review: Offline Windows AI Assistant on Steam',
     intro:
-      'FriedrichAI is a Windows desktop app by the solo developer Randolph Smith that runs a language model on your own PC and adds persistent local memory, saved chats, a project board, local text-to-speech and speech-to-text, and optional image, video, and audio generation packs. It is sold on [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) rather than through GitHub or an app store, and version 1.0 left Early Access on 18 September 2026. The source code is not published. This review is based on the Steam store page, its news feed and the DLC pages, checked on 9 October 2026, plus a comment from the developer; PromptQuorum has not tested the app hands-on.',
+      'FriedrichAI is a Windows desktop app by the solo developer Randolph Smith that runs a language model on your own PC and adds persistent local memory, saved chats, a project board, local text-to-speech and speech-to-text, and optional image, video, and audio generation packs. It is sold on [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) rather than through GitHub or an app store, and version 1.0 left Early Access on 18 September 2026. The source code is not published. This review is based on the Steam store page, its news feed and the DLC pages, checked on 15 December 2026, plus a comment from the developer; PromptQuorum has not tested the app hands-on.',
     metaDescription:
-      'FriedrichAI review: a paid offline AI assistant for Windows sold on Steam, with local memory, image/video/audio packs, no account. Hardware, privacy, limits.',
+      'FriedrichAI review: paid offline AI assistant for Windows on Steam, with local memory, image/video/audio packs, no account. Hardware, privacy, limits.',
     twitterDescription:
       'FriedrichAI review: an offline Windows AI assistant you buy once on Steam, with local memory and optional image, video, and audio packs. Closed source, Windows only.',
     audience:
@@ -40,9 +40,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'friedrichai vs lm studio',
     ],
     current_models_mentioned: ['Qwen', 'GGUF models'],
-    current_hardware_mentioned: ['Windows 10/11', 'NVIDIA RTX', 'AMD Radeon', 'Ryzen 7 5700X'],
+    current_hardware_mentioned: ['Windows 10/11', 'NVIDIA RTX', 'AMD Radeon', 'RTX 3090'],
     leadAnswerBlock:
-      '**FriedrichAI (version 1.0 as of 9 October 2026) is a Windows-only AI assistant that you buy once on Steam and that runs a local model with no account, no subscription, and no required API key.** It targets people who would rather install an app than assemble a local-AI stack, and it adds optional image, video, and audio packs. The code is closed, the review base on Steam is still very small, and the best-supported media path is NVIDIA.',
+      '**FriedrichAI (version 1.0 as of 15 December 2026) is a Windows-only AI assistant that you buy once on Steam and that runs a local model with no account, no subscription, and no required API key.** The code is closed and the best-supported media path is NVIDIA.',
     quickAnswerTop: {
       en: {
         question: 'Does FriedrichAI work without an internet connection?',
@@ -53,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Windows 10/11 only, with a CPU fallback for chat and an NVIDIA GPU recommended.',
           'Version 1.0 was announced on 18 September 2026 after Early Access that began on 30 April 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -94,12 +94,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Developer: Randolph Smith, listed as both developer and publisher on Steam; a self-described software-QA professional rather than an AI researcher.',
           'Price and license: $9.99 USD one-time on Steam, no subscription; proprietary, with no public source repository found.',
           'Scope: local chat, memory, saved-chat search, a Todo/Doing/Blocked/Done project board, Model Manager for GGUF models, and optional web search.',
-          'Signals as checked on 9 October 2026: 13 of 14 Steam user reviews positive, full release on 18 September 2026, latest patch on 6 October 2026.',
+          'Signals as checked on 15 December 2026: 88% of 18 Steam user reviews positive, full release on 18 September 2026, latest developer update post on 6 December 2026.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the Steam store page, its news feed, and the DLC pages, checked on 9 October 2026, plus a comment from the developer. PromptQuorum has not tested or benchmarked the app.',
+            text: 'This review is based on the Steam store page, its news feed, and the DLC pages, checked on 15 December 2026, plus a comment from the developer. PromptQuorum has not tested or benchmarked the app.',
           },
         ],
       },
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': 'Not published',
           },
         ],
-        note: 'Version as verified on 9 October 2026: 1.0, from the Steam news post "FriedrichAI 1.0 Is Here". No dedicated product website or privacy-policy page was found; the Steam page is the official listing.',
+        note: 'Version as verified on 15 December 2026: 1.0 (Steam lists no later version number). Last upstream update: 6 December 2026, per the developer\'s Steam news post "FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support"; no stale warning applies. No dedicated product website or privacy-policy page was found; the Steam page is the official listing.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -197,7 +197,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Project tools.** A Project Board (Todo, Doing, Blocked, Done), Project Chronicle for preserving project context, and import of local text and Markdown files.',
           '**Models.** A bundled default model, plus a Model Manager that scans for and switches between user-supplied GGUF models. The Steam page says the app uses Qwen models under the Apache License 2.0.',
           '**Voice.** Local text-to-speech that can be disabled, and local speech-to-text through a microphone button, added in an August 2026 update.',
-          '**Optional media.** Image generation (with variations), text-to-video, and audio and music generation as separate free packs.',
+          '**Optional media.** Image generation (with variations), a Video Studio (text-to-video, image-to-video, morphing, clip extension) and an Audio Studio (local speech generation, editing and mixing), as separate free packs.',
+          '**Updates since 1.0.** Per the developer\'s Steam news posts: better isolation between conversations, a "Structured Brain" now on by default, and support for compatible Qwen4 GGUF models and multi-file GGUF models (6 December 2026); the default model is unchanged.',
           '**Interface.** Eight interface languages: English, Ukrainian, German, French, Spanish, Brazilian Portuguese, Korean, and Japanese.',
         ],
         note: 'The Steam page lists full audio support only for English, so speech features in the other seven languages should be checked in the demo.',
@@ -206,8 +207,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: 'Hardware Requirements',
         content: [
-          '**Steam lists Windows 10/11, 16 GB of RAM and 20 GB of storage as the minimum, with an NVIDIA GPU recommended and a CPU fallback for chat.** The recommended setup is a Ryzen 7 5700X-class processor, 32 GB of RAM, and an NVIDIA RTX card with 10 GB or more of VRAM.',
-          'Media generation is much heavier than chat: the page recommends 12 GB or more of VRAM for video and 16 GB or more for longer clips, and calls video, image-to-video, and morph workflows experimental. NVIDIA is the best-supported media path; AMD support is a separate Radeon-compatible build in beta, and a September 2026 patch added older Intel processors. The page also warns Norton users to update their antivirus first, because older definitions may flag parts of the app.',
+          '**Steam lists Windows 10/11 (64-bit), a modern 8-core CPU, 32 GB of RAM and 32 GB of storage as the minimum, with an NVIDIA RTX 3080-class GPU with 10 GB or more of VRAM recommended.** The recommended setup is 64 GB of RAM and an NVIDIA RTX 3090 (24 GB) or better. Per Steam, base chat runs locally after installation and performance depends on hardware; the 6 December 2026 update notes mention CPU inference runtimes and hybrid GPU/CPU model allocation.',
+          'Media generation is much heavier than chat: the page recommends 12 GB or more of VRAM for video and 16 GB or more for longer clips, and calls video, image-to-video, and morph workflows experimental. NVIDIA is the best-supported media path; AMD support is a separate Radeon-compatible build in beta, and a September 2026 patch added older Intel processors.',
         ],
       },
       privacy: {
@@ -269,7 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefit': 'Full 1.0 release',
             'What it means in real use': 'Out of Early Access since 18 September 2026.',
-            'Limitation / caveat': 'Only 14 public Steam reviews so far.',
+            'Limitation / caveat': 'Only 18 public Steam reviews so far.',
           },
         ],
       },
@@ -360,14 +361,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'FriedrichAI is a notable attempt to ship local AI as a bought-once Windows application, with local memory, voice, project tools, and optional media packs in one install. Against that, the code is closed, the Steam review base is only 14 reviews, the best media path is NVIDIA-only, and nothing here has been tested hands-on. It suits Windows users who want a packaged offline assistant and accept those terms; readers who want auditable code can compare [Jan](/power-local-llm/jan-review) or [GPT4All](/power-local-llm/gpt4all-review).',
+          'FriedrichAI is a notable attempt to ship local AI as a bought-once Windows application, with local memory, voice, project tools, and optional media packs in one install. Against that, the code is closed, the Steam review base is only 18 reviews, the best media path is NVIDIA-only, and nothing here has been tested hands-on. It suits Windows users who want a packaged offline assistant and accept those terms; readers who want auditable code can compare [Jan](/power-local-llm/jan-review) or [GPT4All](/power-local-llm/gpt4all-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[FriedrichAI: Offline AI on Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — price, requirements, features, languages, demo, and reviews, checked 9 October 2026.',
-          '[Steam news for FriedrichAI](https://store.steampowered.com/news/app/4111530) — the "FriedrichAI 1.0 Is Here" post and later patch notes, checked 9 October 2026.',
+          '[FriedrichAI: Offline AI on Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — price, requirements, features, languages, demo, and reviews, checked 15 December 2026.',
+          '[Steam news for FriedrichAI](https://store.steampowered.com/news/app/4111530) — the "FriedrichAI 1.0 Is Here" post and later patch notes, checked 15 December 2026.',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/), [Video Generation](https://store.steampowered.com/app/4765280/), and [Audio Generation](https://store.steampowered.com/app/4765290/) — the free media packs.',
           '[FriedrichAI on itch.io](https://rdub77.itch.io/friedrichai) — the developer\'s secondary listing.',
         ],
@@ -392,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/friedrichai-review',
       inLanguage: 'en',
       datePublished: '2026-10-09',
-      dateModified: '2026-10-09',
+      dateModified: '2026-12-15',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -419,15 +420,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-de.webp',
     title: 'FriedrichAI-Rezension: Offline-KI-Assistent für Windows, verkauft auf Steam',
     seoTitle: 'FriedrichAI-Rezension: Offline-KI für Windows auf Steam',
-    intro: 'FriedrichAI ist eine Windows-Desktop-App des Einzelentwicklers Randolph Smith, die ein Sprachmodell auf Ihrem eigenen PC ausführt und dauerhaftes lokales Gedächtnis, gespeicherte Chats, ein Projektboard, lokale Sprachausgabe und Spracherkennung sowie optionale Pakete für Bild-, Video- und Audiogenerierung ergänzt. Verkauft wird sie auf [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) statt über GitHub oder einen App-Store, und Version 1.0 hat den Early Access am 18. September 2026 verlassen. Der Quellcode ist nicht veröffentlicht. Diese Rezension stützt sich auf die Steam-Store-Seite, deren Neuigkeiten-Feed und die DLC-Seiten, geprüft am 9. Oktober 2026, sowie einen Kommentar des Entwicklers; PromptQuorum hat die App nicht praktisch getestet.',
-    metaDescription: 'FriedrichAI-Rezension: ein kostenpflichtiger Offline-KI-Assistent für Windows auf Steam mit lokalem Gedächtnis, Bild-/Video-/Audiopaketen, ohne Konto. Hardware, Datenschutz, Grenzen.',
+    intro: 'FriedrichAI ist eine Windows-Desktop-App des Einzelentwicklers Randolph Smith, die ein Sprachmodell auf Ihrem eigenen PC ausführt und dauerhaftes lokales Gedächtnis, gespeicherte Chats, ein Projektboard, lokale Sprachausgabe und Spracherkennung sowie optionale Pakete für Bild-, Video- und Audiogenerierung ergänzt. Verkauft wird sie auf [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) statt über GitHub oder einen App-Store, und Version 1.0 hat den Early Access am 18. September 2026 verlassen. Der Quellcode ist nicht veröffentlicht. Diese Rezension stützt sich auf die Steam-Store-Seite, deren Neuigkeiten-Feed und die DLC-Seiten, geprüft am 15. Dezember 2026, sowie einen Kommentar des Entwicklers; PromptQuorum hat die App nicht praktisch getestet.',
+    metaDescription: 'FriedrichAI-Rezension: Offline-KI-Assistent für Windows auf Steam mit lokalem Gedächtnis, Medienpaketen, ohne Konto. Hardware, Datenschutz, Grenzen.',
     twitterDescription: 'FriedrichAI-Rezension: ein Offline-KI-Assistent für Windows, der auf Steam einmalig gekauft wird, mit lokalem Gedächtnis und optionalen Bild-, Video- und Audiopaketen. Closed Source, nur Windows.',
     audience: 'Windows-Nutzer, die einen einmalig gekauften Offline-KI-Assistenten ohne Python- oder Kommandozeilen-Setup suchen und wissen müssen, was die Quellen bestätigen und was sich nicht überprüfen ließ.',
     readTime: '9 Min. Lesezeit',
@@ -451,9 +452,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**FriedrichAI (Version 1.0, Stand 9. Oktober 2026) ist ein reiner Windows-KI-Assistent, den Sie einmalig auf Steam kaufen und der ein lokales Modell ohne Konto, ohne Abo und ohne erforderlichen API-Schlüssel ausführt.** Er richtet sich an Menschen, die lieber eine App installieren, als einen lokalen KI-Stack zusammenzubauen, und ergänzt optionale Bild-, Video- und Audiopakete. Der Code ist geschlossen, die Zahl der Steam-Bewertungen ist noch sehr klein, und der am besten unterstützte Medienpfad ist NVIDIA.',
+    leadAnswerBlock: '**FriedrichAI (Version 1.0, Stand 15. Dezember 2026) ist ein reiner Windows-KI-Assistent, den Sie einmalig auf Steam kaufen und der ein lokales Modell ohne Konto, ohne Abo und ohne erforderlichen API-Schlüssel ausführt.** Der Code ist geschlossen, und der am besten unterstützte Medienpfad ist NVIDIA.',
     quickAnswerTop: {
       de: {
         question: 'Funktioniert FriedrichAI ohne Internetverbindung?',
@@ -463,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nur Windows 10/11, mit CPU-Fallback für den Chat und empfohlener NVIDIA-Grafikkarte.',
           'Version 1.0 wurde am 18. September 2026 angekündigt, nach einem Early Access, der am 30. April 2026 begann.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -555,12 +556,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Entwickler: Randolph Smith, auf Steam sowohl als Entwickler als auch als Publisher geführt; nach eigener Darstellung ein Profi für Software-Qualitätssicherung und kein KI-Forscher.',
           'Preis und Lizenz: einmalig 9,99 $ USD auf Steam, ohne Abo; proprietär, ein öffentliches Quellcode-Repository wurde nicht gefunden.',
           'Umfang: lokaler Chat, Gedächtnis, Suche in gespeicherten Chats, ein Projektboard (Todo/Doing/Blocked/Done), der Model Manager für GGUF-Modelle und optionale Websuche.',
-          'Signale, Stand der Prüfung am 9. Oktober 2026: 13 von 14 Steam-Nutzerbewertungen positiv, Vollversion am 18. September 2026, letzter Patch am 6. Oktober 2026.',
+          'Signale, Stand der Prüfung am 15. Dezember 2026: 88 % von 18 Steam-Nutzerbewertungen positiv, Vollversion am 18. September 2026, letzter Update-Beitrag des Entwicklers am 6. Dezember 2026.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die Steam-Store-Seite, deren Neuigkeiten-Feed und die DLC-Seiten, geprüft am 9. Oktober 2026, sowie einen Kommentar des Entwicklers. PromptQuorum hat die App weder getestet noch einem Benchmark unterzogen.',
+            text: 'Diese Rezension stützt sich auf die Steam-Store-Seite, deren Neuigkeiten-Feed und die DLC-Seiten, geprüft am 15. Dezember 2026, sowie einen Kommentar des Entwicklers. PromptQuorum hat die App weder getestet noch einem Benchmark unterzogen.',
           },
         ],
       },
@@ -627,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: 'Nicht veröffentlicht',
           },
         ],
-        note: 'Version, geprüft am 9. Oktober 2026: 1.0, laut Steam-Neuigkeitenbeitrag „FriedrichAI 1.0 Is Here“. Es wurden weder eine eigene Produkt-Website noch eine Datenschutzerklärung gefunden; die Steam-Seite ist der offizielle Eintrag.',
+        note: 'Version, geprüft am 15. Dezember 2026: 1.0 (Steam nennt keine spätere Versionsnummer). Letztes Update des Projekts: 6. Dezember 2026, laut Steam-Neuigkeitenbeitrag des Entwicklers „FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support“; eine Warnung wegen fehlender Pflege besteht nicht. Es wurden weder eine eigene Produkt-Website noch eine Datenschutzerklärung gefunden; die Steam-Seite ist der offizielle Eintrag.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -661,7 +662,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Projektwerkzeuge.** Ein Project Board (Todo, Doing, Blocked, Done), Project Chronicle zum Bewahren des Projektkontexts und der Import lokaler Text- und Markdown-Dateien.',
           '**Modelle.** Ein mitgeliefertes Standardmodell sowie ein Model Manager, der vom Nutzer bereitgestellte GGUF-Modelle sucht und zwischen ihnen wechselt. Laut Steam-Seite nutzt die App Qwen-Modelle unter der Apache License 2.0.',
           '**Sprache.** Lokale Sprachausgabe, die sich deaktivieren lässt, und lokale Spracherkennung über eine Mikrofon-Schaltfläche, in einem Update vom August 2026 hinzugefügt.',
-          '**Optionale Medien.** Bildgenerierung (mit Varianten), Text-zu-Video sowie Audio- und Musikgenerierung als separate kostenlose Pakete.',
+          '**Optionale Medien.** Bildgenerierung (mit Varianten), ein Video Studio (Text-zu-Video, Bild-zu-Video, Morphing, Clip-Verlängerung) und ein Audio Studio (lokale Sprachgenerierung, Bearbeiten und Mischen) als separate kostenlose Pakete.',
+          '**Updates seit 1.0.** Laut den Steam-Beiträgen des Entwicklers: bessere Trennung zwischen Unterhaltungen, ein standardmäßig aktiviertes „Structured Brain“ sowie Unterstützung für kompatible Qwen4-GGUF-Modelle und GGUF-Modelle aus mehreren Dateien (6. Dezember 2026); das Standardmodell bleibt unverändert.',
           '**Oberfläche.** Acht Oberflächensprachen: Englisch, Ukrainisch, Deutsch, Französisch, Spanisch, brasilianisches Portugiesisch, Koreanisch und Japanisch.',
         ],
         note: 'Die Steam-Seite nennt volle Audio-Unterstützung nur für Englisch; die Sprachfunktionen in den anderen sieben Sprachen sollten daher in der Demo geprüft werden.',
@@ -670,8 +672,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: 'Hardware-Anforderungen',
         content: [
-          '**Steam nennt als Minimum Windows 10/11, 16 GB RAM und 20 GB Speicherplatz, mit empfohlener NVIDIA-Grafikkarte und einem CPU-Fallback für den Chat.** Das empfohlene Setup ist ein Prozessor der Klasse Ryzen 7 5700X, 32 GB RAM und eine NVIDIA-RTX-Karte mit 10 GB oder mehr VRAM.',
-          'Die Mediengenerierung ist deutlich anspruchsvoller als der Chat: Die Seite empfiehlt 12 GB oder mehr VRAM für Video und 16 GB oder mehr für längere Clips und bezeichnet Video-, Bild-zu-Video- und Morph-Workflows als experimentell. NVIDIA ist der am besten unterstützte Medienpfad; die AMD-Unterstützung ist ein separater, Radeon-kompatibler Build in der Beta, und ein Patch vom September 2026 brachte Unterstützung für ältere Intel-Prozessoren. Die Seite warnt außerdem Norton-Nutzer, zuerst ihr Antivirenprogramm zu aktualisieren, da ältere Definitionen Teile der App melden könnten.',
+          '**Steam nennt als Minimum Windows 10/11 (64 Bit), eine moderne 8-Kern-CPU, 32 GB RAM und 32 GB Speicherplatz, empfohlen wird eine NVIDIA-RTX-3080-Grafikkarte mit 10 GB oder mehr VRAM.** Das empfohlene Setup sind 64 GB RAM und eine NVIDIA RTX 3090 (24 GB) oder besser. Laut Steam läuft der Basis-Chat nach der Installation lokal und die Leistung hängt von der Hardware ab; die Update-Notizen vom 6. Dezember 2026 erwähnen CPU-Laufzeitumgebungen und eine hybride Modellzuweisung auf GPU und CPU.',
+          'Die Mediengenerierung ist deutlich anspruchsvoller als der Chat: Die Seite empfiehlt 12 GB oder mehr VRAM für Video und 16 GB oder mehr für längere Clips und bezeichnet Video-, Bild-zu-Video- und Morph-Workflows als experimentell. NVIDIA ist der am besten unterstützte Medienpfad; die AMD-Unterstützung ist ein separater, Radeon-kompatibler Build in der Beta, und ein Patch vom September 2026 brachte Unterstützung für ältere Intel-Prozessoren.',
         ],
       },
       privacy: {
@@ -737,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Vorteil: 'Vollständige Version 1.0',
             'Bedeutung in der Praxis': 'Seit dem 18. September 2026 nicht mehr im Early Access.',
-            'Einschränkung / Hinweis': 'Bisher nur 14 öffentliche Steam-Bewertungen.',
+            'Einschränkung / Hinweis': 'Bisher nur 18 öffentliche Steam-Bewertungen.',
           },
         ],
       },
@@ -832,14 +834,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Fazit',
-        content: 'FriedrichAI ist ein bemerkenswerter Versuch, lokale KI als einmalig gekaufte Windows-Anwendung auszuliefern, mit lokalem Gedächtnis, Sprache, Projektwerkzeugen und optionalen Medienpaketen in einer Installation. Dem stehen gegenüber: Der Code ist geschlossen, die Steam-Bewertungsbasis umfasst nur 14 Bewertungen, der beste Medienpfad ist NVIDIA-exklusiv, und nichts davon wurde praktisch getestet. Die App eignet sich für Windows-Nutzer, die einen fertig verpackten Offline-Assistenten wollen und diese Bedingungen akzeptieren; wer prüfbaren Code möchte, kann [Jan](/de/power-local-llm/jan-review) oder [GPT4All](/de/power-local-llm/gpt4all-review) vergleichen.',
+        content: 'FriedrichAI ist ein bemerkenswerter Versuch, lokale KI als einmalig gekaufte Windows-Anwendung auszuliefern, mit lokalem Gedächtnis, Sprache, Projektwerkzeugen und optionalen Medienpaketen in einer Installation. Dem stehen gegenüber: Der Code ist geschlossen, die Steam-Bewertungsbasis umfasst nur 18 Bewertungen, der beste Medienpfad ist NVIDIA-exklusiv, und nichts davon wurde praktisch getestet. Die App eignet sich für Windows-Nutzer, die einen fertig verpackten Offline-Assistenten wollen und diese Bedingungen akzeptieren; wer prüfbaren Code möchte, kann [Jan](/de/power-local-llm/jan-review) oder [GPT4All](/de/power-local-llm/gpt4all-review) vergleichen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[FriedrichAI: Offline AI auf Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — Preis, Anforderungen, Funktionen, Sprachen, Demo und Bewertungen, geprüft am 9. Oktober 2026.',
-          '[Steam-Neuigkeiten zu FriedrichAI](https://store.steampowered.com/news/app/4111530) — der Beitrag „FriedrichAI 1.0 Is Here“ und spätere Patch-Notizen, geprüft am 9. Oktober 2026.',
+          '[FriedrichAI: Offline AI auf Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — Preis, Anforderungen, Funktionen, Sprachen, Demo und Bewertungen, geprüft am 15. Dezember 2026.',
+          '[Steam-Neuigkeiten zu FriedrichAI](https://store.steampowered.com/news/app/4111530) — der Beitrag „FriedrichAI 1.0 Is Here“ und spätere Patch-Notizen, geprüft am 15. Dezember 2026.',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/), [Video Generation](https://store.steampowered.com/app/4765280/) und [Audio Generation](https://store.steampowered.com/app/4765290/) — die kostenlosen Medienpakete.',
           '[FriedrichAI auf itch.io](https://rdub77.itch.io/friedrichai) — der zweite Eintrag des Entwicklers.',
         ],
@@ -859,15 +861,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-es.webp',
     title: 'Análisis de FriedrichAI: asistente de IA offline para Windows que se vende en Steam',
     seoTitle: 'Análisis de FriedrichAI: IA offline para Windows en Steam',
-    intro: 'FriedrichAI es una app de escritorio para Windows del desarrollador independiente Randolph Smith que ejecuta un modelo de lenguaje en tu propio PC y añade memoria local persistente, conversaciones guardadas, un tablero de proyectos, texto a voz y voz a texto locales, y paquetes opcionales de generación de imágenes, vídeo y audio. Se vende en [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) en lugar de GitHub o una tienda de apps, y la versión 1.0 salió del acceso anticipado el 18 de septiembre de 2026. El código fuente no está publicado. Este análisis se basa en la página de Steam, su feed de noticias y las páginas de DLC, consultados el 9 de octubre de 2026, además de un comentario del desarrollador; PromptQuorum no ha probado la app de forma práctica.',
-    metaDescription: 'Análisis de FriedrichAI: asistente de IA offline de pago para Windows en Steam, con memoria local, paquetes de imagen/vídeo/audio y sin cuenta. Hardware y privacidad.',
+    intro: 'FriedrichAI es una app de escritorio para Windows del desarrollador independiente Randolph Smith que ejecuta un modelo de lenguaje en tu propio PC y añade memoria local persistente, conversaciones guardadas, un tablero de proyectos, texto a voz y voz a texto locales, y paquetes opcionales de generación de imágenes, vídeo y audio. Se vende en [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) en lugar de GitHub o una tienda de apps, y la versión 1.0 salió del acceso anticipado el 18 de septiembre de 2026. El código fuente no está publicado. Este análisis se basa en la página de Steam, su feed de noticias y las páginas de DLC, consultados el 15 de diciembre de 2026, además de un comentario del desarrollador; PromptQuorum no ha probado la app de forma práctica.',
+    metaDescription: 'Análisis de FriedrichAI: asistente de IA offline para Windows en Steam, memoria local, paquetes de imagen/vídeo/audio, sin cuenta. Hardware y privacidad.',
     twitterDescription: 'Análisis de FriedrichAI: un asistente de IA offline para Windows que se compra una vez en Steam, con memoria local y paquetes opcionales de imagen, vídeo y audio. Código cerrado, solo Windows.',
     audience: 'Usuarios de Windows que quieren un asistente de IA offline de pago único, sin instalación de Python ni línea de comandos, y que necesitan saber qué confirman las fuentes y qué no se pudo verificar.',
     readTime: '9 min de lectura',
@@ -891,9 +893,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**FriedrichAI (versión 1.0 a fecha del 9 de octubre de 2026) es un asistente de IA solo para Windows que se compra una vez en Steam y ejecuta un modelo local sin cuenta, sin suscripción y sin clave de API obligatoria.** Está pensado para quienes prefieren instalar una app antes que montar un entorno de IA local, y añade paquetes opcionales de imagen, vídeo y audio. El código es cerrado, la base de reseñas en Steam sigue siendo muy pequeña y la vía multimedia mejor compatible es NVIDIA.',
+    leadAnswerBlock: '**FriedrichAI (versión 1.0) es un asistente de IA solo para Windows que se compra una vez en Steam y ejecuta un modelo local sin cuenta, sin suscripción y sin clave de API obligatoria.** El código es cerrado y la vía multimedia mejor compatible es NVIDIA.',
     quickAnswerTop: {
       es: {
         question: '¿FriedrichAI funciona sin conexión a internet?',
@@ -903,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Solo Windows 10/11, con CPU como alternativa para el chat y una GPU NVIDIA recomendada.',
           'La versión 1.0 se anunció el 18 de septiembre de 2026, tras un acceso anticipado que comenzó el 30 de abril de 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -995,12 +997,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Desarrollador: Randolph Smith, que figura como desarrollador y editor en Steam; se describe a sí mismo como profesional del control de calidad de software, no como investigador de IA.',
           'Precio y licencia: $9.99 USD de pago único en Steam, sin suscripción; propietaria, sin repositorio de código público conocido.',
           'Alcance: chat local, memoria, búsqueda en conversaciones guardadas, un tablero de proyectos Todo/Doing/Blocked/Done, Model Manager para modelos GGUF y búsqueda web opcional.',
-          'Indicadores según la consulta del 9 de octubre de 2026: 13 de 14 reseñas de usuarios de Steam positivas, versión completa el 18 de septiembre de 2026 y último parche el 6 de octubre de 2026.',
+          'Indicadores según la consulta del 15 de diciembre de 2026: 88 % de 18 reseñas de usuarios de Steam positivas, versión completa el 18 de septiembre de 2026 y última publicación de actualización del desarrollador el 6 de diciembre de 2026.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Este análisis se basa en la página de Steam, su feed de noticias y las páginas de DLC, consultados el 9 de octubre de 2026, además de un comentario del desarrollador. PromptQuorum no ha probado ni evaluado con pruebas comparativas la app.',
+            text: 'Este análisis se basa en la página de Steam, su feed de noticias y las páginas de DLC, consultados el 15 de diciembre de 2026, además de un comentario del desarrollador. PromptQuorum no ha probado ni evaluado con pruebas comparativas la app.',
           },
         ],
       },
@@ -1067,7 +1069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerla': 'No publicado',
           },
         ],
-        note: 'Versión verificada el 9 de octubre de 2026: 1.0, según la publicación de noticias de Steam «FriedrichAI 1.0 Is Here». No se encontró un sitio web de producto propio ni una página de política de privacidad; la página de Steam es la ficha oficial.',
+        note: 'Versión verificada el 15 de diciembre de 2026: 1.0 (Steam no indica un número de versión posterior). Última actualización del proyecto: 6 de diciembre de 2026, según la publicación de noticias de Steam del desarrollador «FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support»; no se aplica ninguna advertencia de falta de mantenimiento. No se encontró un sitio web propio del producto ni una página de política de privacidad; la página de Steam es la ficha oficial.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1101,7 +1103,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Herramientas de proyecto.** Un Project Board (Todo, Doing, Blocked, Done), Project Chronicle para conservar el contexto del proyecto e importación de archivos locales de texto y Markdown.',
           '**Modelos.** Un modelo predeterminado incluido, además de un Model Manager que busca y cambia entre modelos GGUF aportados por el usuario. La página de Steam dice que la app usa modelos Qwen con licencia Apache License 2.0.',
           '**Voz.** Texto a voz local que se puede desactivar y voz a texto local mediante un botón de micrófono, añadido en una actualización de agosto de 2026.',
-          '**Multimedia opcional.** Generación de imágenes (con variaciones), texto a vídeo y generación de audio y música como paquetes gratuitos independientes.',
+          '**Multimedia opcional.** Generación de imágenes (con variaciones), un Video Studio (texto a vídeo, imagen a vídeo, morphing y extensión de clips) y un Audio Studio (generación de voz local, edición y mezcla), como paquetes gratuitos independientes.',
+          '**Actualizaciones desde la 1.0.** Según las publicaciones del desarrollador en Steam: mejor aislamiento entre conversaciones, un «Structured Brain» activado por defecto y compatibilidad con modelos Qwen4 GGUF compatibles y GGUF de varios archivos (6 de diciembre de 2026); el modelo predeterminado no cambia.',
           '**Interfaz.** Ocho idiomas de interfaz: inglés, ucraniano, alemán, francés, español, portugués de Brasil, coreano y japonés.',
         ],
         note: 'La página de Steam indica compatibilidad completa de audio solo para el inglés, así que conviene comprobar en la demo las funciones de voz en los otros siete idiomas.',
@@ -1110,8 +1113,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: 'Requisitos de hardware',
         content: [
-          '**Steam indica como mínimo Windows 10/11, 16 GB de RAM y 20 GB de almacenamiento, con una GPU NVIDIA recomendada y la CPU como alternativa para el chat.** La configuración recomendada es un procesador de clase Ryzen 7 5700X, 32 GB de RAM y una tarjeta NVIDIA RTX con 10 GB o más de VRAM.',
-          'La generación multimedia es mucho más exigente que el chat: la página recomienda 12 GB o más de VRAM para vídeo y 16 GB o más para clips más largos, y califica de experimentales los flujos de vídeo, imagen a vídeo y morph. NVIDIA es la vía multimedia mejor compatible; la compatibilidad con AMD es una compilación aparte compatible con Radeon en beta, y un parche de septiembre de 2026 añadió procesadores Intel más antiguos. La página también advierte a los usuarios de Norton que actualicen primero el antivirus, porque las definiciones antiguas pueden marcar partes de la app.',
+          '**Steam indica como mínimo Windows 10/11 (64 bits), una CPU moderna de 8 núcleos, 32 GB de RAM y 32 GB de almacenamiento, con una GPU NVIDIA RTX 3080 con 10 GB o más de VRAM como recomendación.** La configuración recomendada es de 64 GB de RAM y una NVIDIA RTX 3090 (24 GB) o superior. Según Steam, el chat base se ejecuta en local tras la instalación y el rendimiento depende del hardware; las notas de la actualización del 6 de diciembre de 2026 mencionan entornos de ejecución para CPU y la asignación híbrida de modelos entre GPU y CPU.',
+          'La generación multimedia es mucho más exigente que el chat: la página recomienda 12 GB o más de VRAM para vídeo y 16 GB o más para clips más largos, y califica de experimentales los flujos de vídeo, imagen a vídeo y morph. NVIDIA es la vía multimedia mejor compatible; la compatibilidad con AMD es una compilación aparte compatible con Radeon en beta, y un parche de septiembre de 2026 añadió procesadores Intel más antiguos.',
         ],
       },
       privacy: {
@@ -1177,7 +1180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Ventaja: 'Versión 1.0 completa',
             'En el uso real': 'Fuera del acceso anticipado desde el 18 de septiembre de 2026.',
-            'Limitación / salvedad': 'Solo 14 reseñas públicas en Steam por ahora.',
+            'Limitación / salvedad': 'Solo 18 reseñas públicas en Steam por ahora.',
           },
         ],
       },
@@ -1272,14 +1275,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'FriedrichAI es un intento notable de ofrecer la IA local como una aplicación de Windows de pago único, con memoria local, voz, herramientas de proyecto y paquetes multimedia opcionales en una sola instalación. En contra, el código es cerrado, la base de reseñas de Steam es de solo 14 reseñas, la mejor vía multimedia es exclusiva de NVIDIA y nada de esto se ha probado de forma práctica. Encaja con quienes usan Windows y quieren un asistente offline ya empaquetado y aceptan esas condiciones; quienes quieran código auditable pueden comparar [Jan](/es/power-local-llm/jan-review) o [GPT4All](/es/power-local-llm/gpt4all-review).',
+        content: 'FriedrichAI es un intento notable de ofrecer la IA local como una aplicación de Windows de pago único, con memoria local, voz, herramientas de proyecto y paquetes multimedia opcionales en una sola instalación. En contra, el código es cerrado, la base de reseñas de Steam es de solo 18 reseñas, la mejor vía multimedia es exclusiva de NVIDIA y nada de esto se ha probado de forma práctica. Encaja con quienes usan Windows y quieren un asistente offline ya empaquetado y aceptan esas condiciones; quienes quieran código auditable pueden comparar [Jan](/es/power-local-llm/jan-review) o [GPT4All](/es/power-local-llm/gpt4all-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[FriedrichAI: Offline AI en Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — precio, requisitos, funciones, idiomas, demo y reseñas, consultados el 9 de octubre de 2026.',
-          '[Noticias de Steam sobre FriedrichAI](https://store.steampowered.com/news/app/4111530) — la publicación «FriedrichAI 1.0 Is Here» y las notas de parches posteriores, consultadas el 9 de octubre de 2026.',
+          '[FriedrichAI: Offline AI en Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — precio, requisitos, funciones, idiomas, demo y reseñas, consultados el 15 de diciembre de 2026.',
+          '[Noticias de Steam sobre FriedrichAI](https://store.steampowered.com/news/app/4111530) — la publicación «FriedrichAI 1.0 Is Here» y las notas de parches posteriores, consultadas el 15 de diciembre de 2026.',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/), [Video Generation](https://store.steampowered.com/app/4765280/) y [Audio Generation](https://store.steampowered.com/app/4765290/) — los paquetes multimedia gratuitos.',
           '[FriedrichAI en itch.io](https://rdub77.itch.io/friedrichai) — la ficha secundaria del desarrollador.',
         ],
@@ -1299,15 +1302,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-fr.webp',
     title: 'Avis FriedrichAI : assistant IA hors ligne pour Windows, vendu sur Steam',
     seoTitle: 'Avis FriedrichAI : IA hors ligne pour Windows sur Steam',
-    intro: 'FriedrichAI est une application de bureau Windows du développeur indépendant Randolph Smith, qui exécute un modèle de langage sur votre propre PC et y ajoute une mémoire locale persistante, des conversations enregistrées, un tableau de projet, la synthèse et la reconnaissance vocales en local, ainsi que des packs facultatifs de génération d\'images, de vidéo et d\'audio. Elle est vendue sur [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) plutôt que via GitHub ou une boutique d\'applications, et la version 1.0 est sortie de l\'accès anticipé le 18 septembre 2026. Le code source n\'est pas publié. Cet avis se fonde sur la page Steam, son fil d\'actualités et les pages de DLC, consultés le 9 octobre 2026, ainsi que sur un commentaire du développeur ; PromptQuorum n\'a pas testé l\'application en pratique.',
-    metaDescription: 'Avis FriedrichAI : assistant IA hors ligne payant pour Windows, vendu sur Steam, avec mémoire locale, packs image/vidéo/audio, sans compte. Matériel, confidentialité, limites.',
+    intro: 'FriedrichAI est une application de bureau Windows du développeur indépendant Randolph Smith, qui exécute un modèle de langage sur votre propre PC et y ajoute une mémoire locale persistante, des conversations enregistrées, un tableau de projet, la synthèse et la reconnaissance vocales en local, ainsi que des packs facultatifs de génération d\'images, de vidéo et d\'audio. Elle est vendue sur [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) plutôt que via GitHub ou une boutique d\'applications, et la version 1.0 est sortie de l\'accès anticipé le 18 septembre 2026. Le code source n\'est pas publié. Cet avis se fonde sur la page Steam, son fil d\'actualités et les pages de DLC, consultés le 15 décembre 2026, ainsi que sur un commentaire du développeur ; PromptQuorum n\'a pas testé l\'application en pratique.',
+    metaDescription: 'Avis FriedrichAI : assistant IA hors ligne pour Windows sur Steam, mémoire locale, packs image/vidéo/audio, sans compte. Matériel et confidentialité.',
     twitterDescription: 'Avis FriedrichAI : un assistant IA hors ligne pour Windows, acheté une seule fois sur Steam, avec mémoire locale et packs facultatifs d\'images, de vidéo et d\'audio. Code fermé, Windows uniquement.',
     audience: 'Utilisateurs de Windows qui veulent un assistant IA hors ligne, acheté une fois, sans configuration Python ni ligne de commande, et qui ont besoin de savoir ce que les sources confirment et ce qui n\'a pas pu être vérifié.',
     readTime: '9 min de lecture',
@@ -1331,9 +1334,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**FriedrichAI (version 1.0 au 9 octobre 2026) est un assistant IA réservé à Windows, que l\'on achète une seule fois sur Steam et qui exécute un modèle local, sans compte, sans abonnement et sans clé API obligatoire.** Elle s\'adresse à ceux qui préfèrent installer une application plutôt que monter eux-mêmes une pile d\'IA locale, et ajoute des packs facultatifs d\'images, de vidéo et d\'audio. Le code est fermé, la base d\'avis sur Steam reste très réduite, et la voie multimédia la mieux prise en charge est celle de NVIDIA.',
+    leadAnswerBlock: '**FriedrichAI (version 1.0) est un assistant IA réservé à Windows, que l\'on achète une seule fois sur Steam et qui exécute un modèle local, sans compte, sans abonnement et sans clé API obligatoire.** Le code est fermé et la voie multimédia la mieux prise en charge est celle de NVIDIA.',
     quickAnswerTop: {
       fr: {
         question: 'FriedrichAI fonctionne-t-elle sans connexion Internet ?',
@@ -1343,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Windows 10/11 uniquement, avec un repli sur le CPU pour le chat et un GPU NVIDIA recommandé.',
           'La version 1.0 a été annoncée le 18 septembre 2026, après un accès anticipé commencé le 30 avril 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1435,12 +1438,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Développeur : Randolph Smith, indiqué à la fois comme développeur et éditeur sur Steam ; il se décrit comme un professionnel de l\'assurance qualité logicielle plutôt que comme un chercheur en IA.',
           'Prix et licence : $9.99 USD en achat unique sur Steam, sans abonnement ; propriétaire, aucun dépôt de code public n\'a été trouvé.',
           'Périmètre : chat local, mémoire, recherche dans les conversations enregistrées, tableau de projet À faire/En cours/Bloqué/Terminé, Model Manager pour les modèles GGUF et recherche web facultative.',
-          'Indicateurs au 9 octobre 2026 : 13 avis d\'utilisateurs Steam positifs sur 14, version complète le 18 septembre 2026, dernier correctif le 6 octobre 2026.',
+          'Indicateurs au 15 décembre 2026 : 88 % de 18 avis d\'utilisateurs Steam positifs, version complète le 18 septembre 2026, dernière annonce de mise à jour du développeur le 6 décembre 2026.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis se fonde sur la page Steam, son fil d\'actualités et les pages de DLC, consultés le 9 octobre 2026, ainsi que sur un commentaire du développeur. PromptQuorum n\'a ni testé ni évalué par benchmark l\'application.',
+            text: 'Cet avis se fonde sur la page Steam, son fil d\'actualités et les pages de DLC, consultés le 15 décembre 2026, ainsi que sur un commentaire du développeur. PromptQuorum n\'a ni testé ni évalué par benchmark l\'application.',
           },
         ],
       },
@@ -1507,7 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où l\'obtenir': 'Non publié',
           },
         ],
-        note: 'Version vérifiée le 9 octobre 2026 : 1.0, d\'après l\'article d\'actualités Steam « FriedrichAI 1.0 Is Here ». Aucun site produit dédié ni page de politique de confidentialité n\'a été trouvé ; la page Steam est la fiche officielle.',
+        note: 'Version vérifiée le 15 décembre 2026 : 1.0 (Steam n\'indique pas de numéro de version plus récent). Dernière mise à jour du projet : 6 décembre 2026, d\'après l\'annonce Steam du développeur « FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support » ; aucun avertissement d\'absence de maintenance ne s\'applique. Aucun site web dédié au produit ni page de politique de confidentialité n\'a été trouvé ; la page Steam est la fiche officielle.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1541,7 +1544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Outils de projet.** Un Project Board (À faire, En cours, Bloqué, Terminé), Project Chronicle pour conserver le contexte du projet, et l\'import de fichiers texte et Markdown locaux.',
           '**Modèles.** Un modèle par défaut fourni, ainsi qu\'un Model Manager qui détecte les modèles GGUF fournis par l\'utilisateur et permet de passer de l\'un à l\'autre. La page Steam indique que l\'application utilise des modèles Qwen sous licence Apache 2.0.',
           '**Voix.** Synthèse vocale locale que l\'on peut désactiver, et reconnaissance vocale locale via un bouton de microphone, ajoutée lors d\'une mise à jour d\'août 2026.',
-          '**Multimédia facultatif.** Génération d\'images (avec variations), texte vers vidéo, et génération d\'audio et de musique sous forme de packs gratuits distincts.',
+          '**Multimédia facultatif.** Génération d\'images (avec variations), un Video Studio (texte vers vidéo, image vers vidéo, morphing, prolongation de clips) et un Audio Studio (génération vocale locale, édition et mixage), sous forme de packs gratuits distincts.',
+          '**Mises à jour depuis la 1.0.** D\'après les annonces Steam du développeur : meilleure isolation entre les conversations, un « Structured Brain » activé par défaut et la prise en charge des modèles Qwen4 GGUF compatibles et des GGUF en plusieurs fichiers (6 décembre 2026) ; le modèle par défaut reste inchangé.',
           '**Interface.** Huit langues d\'interface : anglais, ukrainien, allemand, français, espagnol, portugais brésilien, coréen et japonais.',
         ],
         note: 'La page Steam n\'indique une prise en charge audio complète que pour l\'anglais ; les fonctions vocales dans les sept autres langues sont donc à vérifier dans la démo.',
@@ -1550,8 +1554,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: 'Configuration requise',
         content: [
-          '**Steam indique comme minimum Windows 10/11, 16 GB de RAM et 20 GB d\'espace de stockage, avec un GPU NVIDIA recommandé et un repli sur le CPU pour le chat.** La configuration recommandée est un processeur de classe Ryzen 7 5700X, 32 GB de RAM et une carte NVIDIA RTX avec 10 GB ou plus de VRAM.',
-          'La génération multimédia est bien plus lourde que le chat : la page recommande 12 GB ou plus de VRAM pour la vidéo et 16 GB ou plus pour des clips plus longs, et qualifie d\'expérimentaux les flux de travail vidéo, image vers vidéo et morphing. NVIDIA est la voie multimédia la mieux prise en charge ; la prise en charge d\'AMD passe par une version distincte compatible Radeon, en bêta, et un correctif de septembre 2026 a ajouté les anciens processeurs Intel. La page avertit aussi les utilisateurs de Norton de mettre d\'abord à jour leur antivirus, car d\'anciennes définitions peuvent signaler certaines parties de l\'application.',
+          '**Steam indique comme minimum Windows 10/11 (64 bits), un processeur moderne à 8 cœurs, 32 GB de RAM et 32 GB d\'espace de stockage, avec une carte NVIDIA RTX 3080 disposant de 10 GB ou plus de VRAM en recommandation.** La configuration recommandée est de 64 GB de RAM et une NVIDIA RTX 3090 (24 GB) ou mieux. Selon Steam, le chat de base fonctionne en local après l\'installation et les performances dépendent du matériel ; les notes de la mise à jour du 6 décembre 2026 mentionnent des environnements d\'exécution pour CPU et une répartition hybride des modèles entre GPU et CPU.',
+          'La génération multimédia est bien plus lourde que le chat : la page recommande 12 GB ou plus de VRAM pour la vidéo et 16 GB ou plus pour des clips plus longs, et qualifie d\'expérimentaux les flux de travail vidéo, image vers vidéo et morphing. NVIDIA est la voie multimédia la mieux prise en charge ; la prise en charge d\'AMD passe par une version distincte compatible Radeon, en bêta, et un correctif de septembre 2026 a ajouté les anciens processeurs Intel.',
         ],
       },
       privacy: {
@@ -1617,7 +1621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Avantage: 'Version 1.0 complète',
             'En pratique': 'Sortie de l\'accès anticipé depuis le 18 septembre 2026.',
-            'Limite / réserve': 'Seulement 14 avis publics sur Steam à ce jour.',
+            'Limite / réserve': 'Seulement 18 avis publics sur Steam à ce jour.',
           },
         ],
       },
@@ -1712,14 +1716,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'FriedrichAI est une tentative notable de proposer l\'IA locale sous forme d\'application Windows achetée une seule fois, avec mémoire locale, voix, outils de projet et packs multimédias facultatifs dans une seule installation. En face, le code est fermé, la base d\'avis Steam ne compte que 14 avis, la meilleure voie multimédia est réservée à NVIDIA, et rien ici n\'a été testé en pratique. Elle convient aux utilisateurs de Windows qui veulent un assistant hors ligne tout prêt et acceptent ces conditions ; ceux qui veulent un code vérifiable peuvent comparer [Jan](/fr/power-local-llm/jan-review) ou [GPT4All](/fr/power-local-llm/gpt4all-review).',
+        content: 'FriedrichAI est une tentative notable de proposer l\'IA locale sous forme d\'application Windows achetée une seule fois, avec mémoire locale, voix, outils de projet et packs multimédias facultatifs dans une seule installation. En face, le code est fermé, la base d\'avis Steam ne compte que 18 avis, la meilleure voie multimédia est réservée à NVIDIA, et rien ici n\'a été testé en pratique. Elle convient aux utilisateurs de Windows qui veulent un assistant hors ligne tout prêt et acceptent ces conditions ; ceux qui veulent un code vérifiable peuvent comparer [Jan](/fr/power-local-llm/jan-review) ou [GPT4All](/fr/power-local-llm/gpt4all-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[FriedrichAI: Offline AI sur Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — prix, configuration requise, fonctions, langues, démo et avis, consultés le 9 octobre 2026.',
-          '[Actualités Steam de FriedrichAI](https://store.steampowered.com/news/app/4111530) — l\'article « FriedrichAI 1.0 Is Here » et les notes de correctifs suivantes, consultés le 9 octobre 2026.',
+          '[FriedrichAI: Offline AI sur Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — prix, configuration requise, fonctions, langues, démo et avis, consultés le 15 décembre 2026.',
+          '[Actualités Steam de FriedrichAI](https://store.steampowered.com/news/app/4111530) — l\'article « FriedrichAI 1.0 Is Here » et les notes de correctifs suivantes, consultés le 15 décembre 2026.',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/), [Video Generation](https://store.steampowered.com/app/4765280/) et [Audio Generation](https://store.steampowered.com/app/4765290/) — les packs multimédias gratuits.',
           '[FriedrichAI sur itch.io](https://rdub77.itch.io/friedrichai) — la fiche secondaire du développeur.',
         ],
@@ -1739,14 +1743,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-ja.webp',
     title: 'FriedrichAIレビュー:Steamで販売されるオフラインのWindows向けAIアシスタント',
-    seoTitle: 'FriedrichAIレビュー:SteamのオフラインWindows向けAI',
-    intro: 'FriedrichAIは、個人開発者のRandolph Smith氏によるWindowsデスクトップアプリで、お使いのPC上で言語モデルを動かし、永続的なローカルメモリ、保存されたチャット、プロジェクトボード、ローカルの音声読み上げと音声入力、そしてオプションの画像・動画・音声生成パックを加えています。GitHubやアプリストアではなく[Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI)で販売されており、バージョン1.0は2026年9月18日にアーリーアクセスを終了しました。ソースコードは公開されていません。本レビューは、2026年10月9日に確認したSteamのストアページ、ニュースフィード、DLCページと、開発者のコメントに基づいており、PromptQuorumはアプリを実際には試していません。',
+    seoTitle: 'FriedrichAIレビュー:Steam版オフラインAI',
+    intro: 'FriedrichAIは、個人開発者のRandolph Smith氏によるWindowsデスクトップアプリで、お使いのPC上で言語モデルを動かし、永続的なローカルメモリ、保存されたチャット、プロジェクトボード、ローカルの音声読み上げと音声入力、そしてオプションの画像・動画・音声生成パックを加えています。GitHubやアプリストアではなく[Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI)で販売されており、バージョン1.0は2026年9月18日にアーリーアクセスを終了しました。ソースコードは公開されていません。本レビューは、2026年12月15日に確認したSteamのストアページ、ニュースフィード、DLCページと、開発者のコメントに基づいており、PromptQuorumはアプリを実際には試していません。',
     metaDescription: 'FriedrichAIレビュー:Steamで販売される、Windows向けの有料オフラインAIアシスタント。ローカルメモリ、画像・動画・音声パック、アカウント不要。ハードウェア、プライバシー、制約を解説します。',
     twitterDescription: 'FriedrichAIレビュー:Steamで一度購入すれば使える、ローカルメモリとオプションの画像・動画・音声パックを備えたオフラインのWindows向けAIアシスタント。クローズドソースで、Windows専用。',
     audience: 'PythonやコマンドラインのセットアップなしでWindowsで使える、買い切りのオフラインAIアシスタントを求める方で、情報源が何を確認しているのか、確認できなかった点は何かを知りたい方向け。',
@@ -1771,9 +1775,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**FriedrichAI(2026年10月9日時点のバージョン1.0)は、Steamで一度購入すれば使えるWindows専用のAIアシスタントで、ローカルモデルを動かし、アカウントもサブスクリプションもAPIキーも必須ではありません。** ローカルAIの環境を自分で組み上げるより、アプリをインストールしたい人向けで、オプションの画像・動画・音声パックも加わります。コードはクローズドで、Steamのレビュー数はまだごくわずかであり、メディア生成で最も対応が進んでいるのはNVIDIAの経路です。',
+    leadAnswerBlock: '**FriedrichAI(2026年12月15日時点のバージョン1.0)は、Steamで一度購入すれば使えるWindows専用のAIアシスタントで、ローカルモデルを動かし、アカウントもサブスクリプションもAPIキーも必須ではありません。** ローカルAIの環境を自分で組み上げるより、アプリをインストールしたい人向けで、オプションの画像・動画・音声パックも加わります。コードはクローズドで、Steamのレビュー数はまだごくわずかであり、メディア生成で最も対応が進んでいるのはNVIDIAの経路です。',
     quickAnswerTop: {
       ja: {
         question: 'FriedrichAIはインターネット接続なしで動きますか?',
@@ -1783,7 +1787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Windows 10/11専用で、チャットにはCPUへのフォールバックがあり、NVIDIAのGPUが推奨されています。',
           'バージョン1.0は、2026年4月30日に始まったアーリーアクセスを経て、2026年9月18日に発表されました。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1875,12 +1879,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '開発者:Randolph Smith氏。Steamでは開発元と販売元の両方に表記されており、AIの研究者ではなく、ソフトウェアQAの専門家だと自称している。',
           '料金とライセンス:Steamで買い切りの$9.99 USDで、サブスクリプションなし。プロプライエタリで、公開ソースリポジトリは見つからなかった。',
           '機能の範囲:ローカルチャット、メモリ、保存したチャットの検索、Todo/Doing/Blocked/Doneのプロジェクトボード、GGUFモデル用のModel Manager、オプションのWeb検索。',
-          '2026年10月9日の確認時点の指標:Steamのユーザーレビュー14件のうち13件が好評、2026年9月18日に正式リリース、最新パッチは2026年10月6日。',
+          '2026年12月15日の確認時点の指標:Steamのユーザーレビュー18件のうち88%が好評、2026年9月18日に正式リリース、開発者による最新のアップデート投稿は2026年12月6日。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、2026年10月9日に確認したSteamのストアページ、ニュースフィード、DLCページと、開発者のコメントに基づいています。PromptQuorumはアプリのテストやベンチマークを行っていません。',
+            text: '本レビューは、2026年12月15日に確認したSteamのストアページ、ニュースフィード、DLCページと、開発者のコメントに基づいています。PromptQuorumはアプリのテストやベンチマークを行っていません。',
           },
         ],
       },
@@ -1947,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '非公開',
           },
         ],
-        note: '2026年10月9日に確認したバージョン:1.0(Steamのニュース投稿「FriedrichAI 1.0 Is Here」による)。専用の製品ウェブサイトもプライバシーポリシーのページも見つからず、Steamのページが公式の掲載です。',
+        note: '2026年12月15日に確認したバージョン:1.0(Steamには、これより新しいバージョン番号の記載なし)。プロジェクトの最終アップデート:2026年12月6日(開発者のSteamニュース投稿「FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support」による)。メンテナンス停止の警告は該当しません。専用の製品ウェブサイトもプライバシーポリシーのページも見つからず、Steamのページが公式の掲載です。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1981,7 +1985,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**プロジェクトツール。** プロジェクトボード(Todo、Doing、Blocked、Done)、プロジェクトの文脈を保つProject Chronicle、ローカルのテキストおよびMarkdownファイルの取り込み。',
           '**モデル。** 標準で同梱されるモデルに加え、ユーザーが用意したGGUFモデルを検索して切り替えるModel Manager。Steamのページによれば、アプリはApache License 2.0のQwenモデルを使用している。',
           '**音声。** 無効にもできるローカルの音声読み上げと、2026年8月のアップデートで追加された、マイクボタンによるローカルの音声入力。',
-          '**オプションのメディア。** 画像生成(バリエーション付き)、テキストからの動画生成、音声・音楽の生成が、別々の無料パックとして提供されている。',
+          '**オプションのメディア。** 画像生成(バリエーション付き)、Video Studio(テキストから動画、画像から動画、モーフィング、クリップの延長)、Audio Studio(ローカルの音声生成、編集とミックス)が、別々の無料パックとして提供されている。',
+          '**1.0以降のアップデート。** 開発者のSteam投稿によると、会話間の分離の改善、既定で有効になった「Structured Brain」、互換性のあるQwen4 GGUFモデルと複数ファイルのGGUFモデルへの対応(2026年12月6日)があり、既定のモデルは変わりません。',
           '**インターフェース。** 英語、ウクライナ語、ドイツ語、フランス語、スペイン語、ブラジルポルトガル語、韓国語、日本語の8つの表示言語。',
         ],
         note: 'Steamのページが音声を全面的に対応と記載しているのは英語のみのため、他の7言語での音声機能はデモで確認してください。',
@@ -1990,8 +1995,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: 'ハードウェア要件',
         content: [
-          '**Steamは最小要件としてWindows 10/11、16 GBのRAM、20 GBのストレージを挙げ、NVIDIAのGPUを推奨し、チャットにはCPUへのフォールバックがあります。** 推奨構成は、Ryzen 7 5700Xクラスのプロセッサ、32 GBのRAM、10 GB以上のVRAMを持つNVIDIA RTXカードです。',
-          'メディア生成はチャットよりずっと負荷が高く、ページは動画に12 GB以上、より長いクリップには16 GB以上のVRAMを推奨し、動画、画像から動画、モーフのワークフローは実験的だと説明しています。最も対応が進んでいるメディアの経路はNVIDIAで、AMDの対応はRadeon互換のベータ版ビルドが別にあり、2026年9月のパッチで古いIntelプロセッサへの対応が追加されました。ページはNortonのユーザーにも、古い定義ファイルがアプリの一部を検出する可能性があるため、先にアンチウイルスを更新するよう注意を促しています。',
+          '**Steamは最小要件としてWindows 10/11(64ビット)、最新の8コアCPU、32 GBのRAM、32 GBのストレージを挙げ、10 GB以上のVRAMを持つNVIDIA RTX 3080クラスのGPUを推奨しています。** 推奨構成は、64 GBのRAMとNVIDIA RTX 3090(24 GB)以上です。Steamによると、基本のチャットはインストール後にローカルで動作し、性能はハードウェアに依存します。2026年12月6日のアップデート内容には、CPU向けランタイムと、GPUとCPUにまたがるハイブリッドなモデル割り当てが記載されています。',
+          'メディア生成はチャットよりずっと負荷が高く、ページは動画に12 GB以上、より長いクリップには16 GB以上のVRAMを推奨し、動画、画像から動画、モーフのワークフローは実験的だと説明しています。最も対応が進んでいるメディアの経路はNVIDIAで、AMDの対応はRadeon互換のベータ版ビルドが別にあり、2026年9月のパッチで古いIntelプロセッサへの対応が追加されました。',
         ],
       },
       privacy: {
@@ -2057,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '利点': '正式版の1.0リリース',
             '実際の使用での意味': '2026年9月18日にアーリーアクセスを終了。',
-            '制約・注意点': 'Steamの公開レビューはこれまで14件のみ。',
+            '制約・注意点': 'Steamの公開レビューはこれまで18件のみ。',
           },
         ],
       },
@@ -2152,14 +2157,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '結論',
-        content: 'FriedrichAIは、ローカルのメモリ、音声、プロジェクトツール、オプションのメディアパックを1回のインストールにまとめ、ローカルAIを買い切りのWindowsアプリとして届けようとする注目すべき試みです。その一方で、コードはクローズドで、Steamのレビューはわずか14件、最も対応が進んだメディアの経路はNVIDIAのみで、ここで述べた内容は実機でテストされていません。パッケージ化されたオフラインのアシスタントを求め、これらの条件を受け入れられるWindowsユーザーに向いています。検証可能なコードを求める読者は、[Jan](/ja/power-local-llm/jan-review)や[GPT4All](/ja/power-local-llm/gpt4all-review)と比較できます。',
+        content: 'FriedrichAIは、ローカルのメモリ、音声、プロジェクトツール、オプションのメディアパックを1回のインストールにまとめ、ローカルAIを買い切りのWindowsアプリとして届けようとする注目すべき試みです。その一方で、コードはクローズドで、Steamのレビューはわずか18件、最も対応が進んだメディアの経路はNVIDIAのみで、ここで述べた内容は実機でテストされていません。パッケージ化されたオフラインのアシスタントを求め、これらの条件を受け入れられるWindowsユーザーに向いています。検証可能なコードを求める読者は、[Jan](/ja/power-local-llm/jan-review)や[GPT4All](/ja/power-local-llm/gpt4all-review)と比較できます。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[SteamのFriedrichAI: Offline AI](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — 価格、要件、機能、言語、デモ、レビュー。2026年10月9日確認。',
-          '[FriedrichAIのSteamニュース](https://store.steampowered.com/news/app/4111530) — 「FriedrichAI 1.0 Is Here」の投稿とその後のパッチノート。2026年10月9日確認。',
+          '[SteamのFriedrichAI: Offline AI](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — 価格、要件、機能、言語、デモ、レビュー。2026年12月15日確認。',
+          '[FriedrichAIのSteamニュース](https://store.steampowered.com/news/app/4111530) — 「FriedrichAI 1.0 Is Here」の投稿とその後のパッチノート。2026年12月15日確認。',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/)、[Video Generation](https://store.steampowered.com/app/4765280/)、[Audio Generation](https://store.steampowered.com/app/4765290/) — 無料のメディアパック。',
           '[itch.ioのFriedrichAI](https://rdub77.itch.io/friedrichai) — 開発者によるもう1つの掲載。',
         ],
@@ -2179,15 +2184,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-pt.webp',
     title: 'FriedrichAI: Análise do Assistente de IA Offline para Windows Vendido na Steam',
     seoTitle: 'FriedrichAI Análise: IA Offline para Windows na Steam',
-    intro: 'O FriedrichAI é um app de desktop para Windows, criado pelo desenvolvedor solo Randolph Smith, que roda um modelo de linguagem no seu próprio PC e acrescenta memória local persistente, conversas salvas, um quadro de projetos, síntese e reconhecimento de voz locais e pacotes opcionais de geração de imagem, vídeo e áudio. Ele é vendido na [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI), e não pelo GitHub nem por uma loja de apps, e a versão 1.0 saiu do Acesso Antecipado em 18 de setembro de 2026. O código-fonte não é publicado. Esta análise se baseia na página da loja na Steam, no seu feed de notícias e nas páginas de DLC, consultados em 9 de outubro de 2026, além de um comentário do desenvolvedor; a PromptQuorum não testou o app na prática.',
-    metaDescription: 'Análise do FriedrichAI: assistente de IA offline para Windows vendido na Steam, com memória local, pacotes de imagem/vídeo/áudio e sem conta. Hardware, privacidade e limites.',
+    intro: 'O FriedrichAI é um app de desktop para Windows, criado pelo desenvolvedor solo Randolph Smith, que roda um modelo de linguagem no seu próprio PC e acrescenta memória local persistente, conversas salvas, um quadro de projetos, síntese e reconhecimento de voz locais e pacotes opcionais de geração de imagem, vídeo e áudio. Ele é vendido na [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI), e não pelo GitHub nem por uma loja de apps, e a versão 1.0 saiu do Acesso Antecipado em 18 de setembro de 2026. O código-fonte não é publicado. Esta análise se baseia na página da loja na Steam, no seu feed de notícias e nas páginas de DLC, consultados em 15 de dezembro de 2026, além de um comentário do desenvolvedor; a PromptQuorum não testou o app na prática.',
+    metaDescription: 'Análise do FriedrichAI: assistente de IA offline para Windows na Steam, memória local, pacotes de imagem/vídeo/áudio, sem conta. Hardware e privacidade.',
     twitterDescription: 'Análise do FriedrichAI: um assistente de IA offline para Windows que você compra uma vez na Steam, com memória local e pacotes opcionais de imagem, vídeo e áudio. Código fechado, só para Windows.',
     audience: 'Usuários de Windows que querem um assistente de IA offline, comprado uma única vez e sem configuração com Python ou linha de comando, e que precisam saber o que as fontes confirmam e o que não pôde ser verificado.',
     readTime: '9 min de leitura',
@@ -2211,9 +2216,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**O FriedrichAI (versão 1.0 em 9 de outubro de 2026) é um assistente de IA exclusivo para Windows, que você compra uma vez na Steam e que roda um modelo local, sem conta, sem assinatura e sem exigir chave de API.** Ele é voltado a quem prefere instalar um app a montar uma pilha de IA local por conta própria, e acrescenta pacotes opcionais de imagem, vídeo e áudio. O código é fechado, a base de avaliações na Steam ainda é muito pequena e o caminho de mídia mais bem suportado é o da NVIDIA.',
+    leadAnswerBlock: '**O FriedrichAI (versão 1.0) é um assistente de IA exclusivo para Windows, que você compra uma vez na Steam e que roda um modelo local, sem conta, sem assinatura e sem exigir chave de API.** O código é fechado e a mídia mais bem suportada é a da NVIDIA.',
     quickAnswerTop: {
       pt: {
         question: 'O FriedrichAI funciona sem conexão com a internet?',
@@ -2223,7 +2228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Somente Windows 10/11, com alternativa por CPU para o chat e GPU NVIDIA recomendada.',
           'A versão 1.0 foi anunciada em 18 de setembro de 2026, após um Acesso Antecipado iniciado em 30 de abril de 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2315,12 +2320,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Desenvolvedor: Randolph Smith, listado na Steam como desenvolvedor e publicador; ele se descreve como profissional de QA de software, e não como pesquisador de IA.',
           'Preço e licença: $9.99 USD, pagamento único na Steam, sem assinatura; proprietário, sem repositório de código público encontrado.',
           'Escopo: chat local, memória, busca nas conversas salvas, um quadro de projetos Todo/Doing/Blocked/Done, Model Manager para modelos GGUF e busca na web opcional.',
-          'Sinais conforme consultados em 9 de outubro de 2026: 13 de 14 avaliações de usuários na Steam positivas, lançamento completo em 18 de setembro de 2026, último patch em 6 de outubro de 2026.',
+          'Sinais conforme consultados em 15 de dezembro de 2026: 88% de 18 avaliações de usuários da Steam positivas, versão completa em 18 de setembro de 2026, última publicação de atualização do desenvolvedor em 6 de dezembro de 2026.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia na página da loja na Steam, no seu feed de notícias e nas páginas de DLC, consultados em 9 de outubro de 2026, além de um comentário do desenvolvedor. A PromptQuorum não testou nem fez benchmarks do app.',
+            text: 'Esta análise se baseia na página da loja na Steam, no seu feed de notícias e nas páginas de DLC, consultados em 15 de dezembro de 2026, além de um comentário do desenvolvedor. A PromptQuorum não testou nem fez benchmarks do app.',
           },
         ],
       },
@@ -2387,7 +2392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': 'Não publicado',
           },
         ],
-        note: 'Versão conforme verificada em 9 de outubro de 2026: 1.0, a partir do post de notícias da Steam "FriedrichAI 1.0 Is Here". Nenhum site de produto próprio nem página de política de privacidade foi encontrado; a página da Steam é a listagem oficial.',
+        note: 'Versão conforme verificada em 15 de dezembro de 2026: 1.0 (a Steam não informa um número de versão posterior). Última atualização do projeto: 6 de dezembro de 2026, conforme a publicação de notícias da Steam do desenvolvedor "FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support"; nenhum aviso de falta de manutenção se aplica. Não foram encontrados um site próprio do produto nem uma página de política de privacidade; a página da Steam é a listagem oficial.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2421,7 +2426,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ferramentas de projeto.** Um Project Board (Todo, Doing, Blocked, Done), o Project Chronicle para preservar o contexto do projeto e importação de arquivos locais de texto e Markdown.',
           '**Modelos.** Um modelo padrão incluso e um Model Manager que procura e alterna entre modelos GGUF fornecidos pelo usuário. A página da Steam diz que o app usa modelos Qwen sob a Apache License 2.0.',
           '**Voz.** Síntese de voz local que pode ser desativada e reconhecimento de voz local por um botão de microfone, adicionado em uma atualização de agosto de 2026.',
-          '**Mídia opcional.** Geração de imagens (com variações), texto para vídeo e geração de áudio e música como pacotes gratuitos separados.',
+          '**Mídia opcional.** Geração de imagens (com variações), um Video Studio (texto para vídeo, imagem para vídeo, morphing e extensão de clipes) e um Audio Studio (geração de voz local, edição e mixagem), como pacotes gratuitos separados.',
+          '**Atualizações desde a 1.0.** Segundo as publicações do desenvolvedor na Steam: melhor isolamento entre conversas, um "Structured Brain" ativado por padrão e suporte a modelos Qwen4 GGUF compatíveis e GGUF de vários arquivos (6 de dezembro de 2026); o modelo padrão não muda.',
           '**Interface.** Oito idiomas de interface: inglês, ucraniano, alemão, francês, espanhol, português do Brasil, coreano e japonês.',
         ],
         note: 'A página da Steam lista suporte completo de áudio apenas para o inglês, então os recursos de voz nos outros sete idiomas devem ser conferidos na demo.',
@@ -2430,8 +2436,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: 'Requisitos de hardware',
         content: [
-          '**A Steam lista Windows 10/11, 16 GB de RAM e 20 GB de armazenamento como o mínimo, com GPU NVIDIA recomendada e alternativa por CPU para o chat.** A configuração recomendada é um processador da classe Ryzen 7 5700X, 32 GB de RAM e uma placa NVIDIA RTX com 10 GB ou mais de VRAM.',
-          'A geração de mídia é bem mais pesada do que o chat: a página recomenda 12 GB ou mais de VRAM para vídeo e 16 GB ou mais para clipes mais longos, e classifica os fluxos de vídeo, imagem para vídeo e morph como experimentais. A NVIDIA é o caminho de mídia mais bem suportado; o suporte à AMD é uma build separada, compatível com Radeon, em beta, e um patch de setembro de 2026 acrescentou processadores Intel mais antigos. A página também avisa os usuários do Norton para atualizar o antivírus antes, porque definições antigas podem sinalizar partes do app.',
+          '**A Steam lista Windows 10/11 (64 bits), uma CPU moderna de 8 núcleos, 32 GB de RAM e 32 GB de armazenamento como mínimo, com uma placa NVIDIA RTX 3080 com 10 GB ou mais de VRAM como recomendação.** A configuração recomendada é de 64 GB de RAM e uma NVIDIA RTX 3090 (24 GB) ou melhor. Segundo a Steam, o chat básico roda localmente após a instalação e o desempenho depende do hardware; as notas da atualização de 6 de dezembro de 2026 mencionam runtimes para CPU e alocação híbrida de modelos entre GPU e CPU.',
+          'A geração de mídia é bem mais pesada do que o chat: a página recomenda 12 GB ou mais de VRAM para vídeo e 16 GB ou mais para clipes mais longos, e classifica os fluxos de vídeo, imagem para vídeo e morph como experimentais. A NVIDIA é o caminho de mídia mais bem suportado; o suporte à AMD é uma build separada, compatível com Radeon, em beta, e um patch de setembro de 2026 acrescentou processadores Intel mais antigos.',
         ],
       },
       privacy: {
@@ -2497,7 +2503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefício': 'Versão 1.0 completa',
             'Na prática': 'Fora do Acesso Antecipado desde 18 de setembro de 2026.',
-            'Limitação / ressalva': 'Apenas 14 avaliações públicas na Steam até agora.',
+            'Limitação / ressalva': 'Apenas 18 avaliações públicas na Steam até agora.',
           },
         ],
       },
@@ -2592,14 +2598,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredito',
-        content: 'O FriedrichAI é uma tentativa notável de entregar IA local como um aplicativo de Windows de compra única, com memória local, voz, ferramentas de projeto e pacotes opcionais de mídia em uma só instalação. Em contrapartida, o código é fechado, a base de avaliações na Steam tem apenas 14 avaliações, o melhor caminho de mídia é exclusivo da NVIDIA e nada aqui foi testado na prática. Ele serve a usuários de Windows que querem um assistente offline já empacotado e aceitam esses termos; quem quer código auditável pode comparar o [Jan](/pt/power-local-llm/jan-review) ou o [GPT4All](/pt/power-local-llm/gpt4all-review).',
+        content: 'O FriedrichAI é uma tentativa notável de entregar IA local como um aplicativo de Windows de compra única, com memória local, voz, ferramentas de projeto e pacotes opcionais de mídia em uma só instalação. Em contrapartida, o código é fechado, a base de avaliações na Steam tem apenas 18 avaliações, o melhor caminho de mídia é exclusivo da NVIDIA e nada aqui foi testado na prática. Ele serve a usuários de Windows que querem um assistente offline já empacotado e aceitam esses termos; quem quer código auditável pode comparar o [Jan](/pt/power-local-llm/jan-review) ou o [GPT4All](/pt/power-local-llm/gpt4all-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[FriedrichAI: Offline AI na Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — preço, requisitos, recursos, idiomas, demo e avaliações, consultados em 9 de outubro de 2026.',
-          '[Notícias da Steam sobre o FriedrichAI](https://store.steampowered.com/news/app/4111530) — o post "FriedrichAI 1.0 Is Here" e as notas de patch posteriores, consultados em 9 de outubro de 2026.',
+          '[FriedrichAI: Offline AI na Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — preço, requisitos, recursos, idiomas, demo e avaliações, consultados em 15 de dezembro de 2026.',
+          '[Notícias da Steam sobre o FriedrichAI](https://store.steampowered.com/news/app/4111530) — o post "FriedrichAI 1.0 Is Here" e as notas de patch posteriores, consultados em 15 de dezembro de 2026.',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/), [Video Generation](https://store.steampowered.com/app/4765280/) e [Audio Generation](https://store.steampowered.com/app/4765290/) — os pacotes de mídia gratuitos.',
           '[FriedrichAI no itch.io](https://rdub77.itch.io/friedrichai) — a listagem secundária do desenvolvedor.',
         ],
@@ -2619,14 +2625,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-ar.webp',
     title: 'مراجعة FriedrichAI: مساعد ذكاء اصطناعي لويندوز يعمل دون اتصال ويُباع على Steam',
-    seoTitle: 'مراجعة FriedrichAI: ذكاء اصطناعي لويندوز دون اتصال على Steam',
-    intro: 'FriedrichAI تطبيق سطح مكتب لويندوز من المطوّر المنفرد Randolph Smith، يشغّل نموذجاً لغوياً على حاسوبك الشخصي ويضيف ذاكرة محلية دائمة، ومحادثات محفوظة، ولوحة مشاريع، وتحويل النص إلى كلام والكلام إلى نص محلياً، وحزماً اختيارية لتوليد الصور والفيديو والصوت. يُباع عبر [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) لا عبر GitHub ولا عبر متجر تطبيقات، وقد خرج الإصدار 1.0 من مرحلة الوصول المبكر في 18 سبتمبر 2026. والكود المصدري غير منشور. تستند هذه المراجعة إلى صفحة المتجر على Steam وموجز أخبارها وصفحات المحتوى الإضافي (DLC)، جرى التحقق منها في 9 أكتوبر 2026، إضافة إلى تعليق من المطوّر؛ ولم تختبر PromptQuorum التطبيق عملياً.',
+    seoTitle: 'مراجعة FriedrichAI: ذكاء اصطناعي لويندوز دون اتصال',
+    intro: 'FriedrichAI تطبيق سطح مكتب لويندوز من المطوّر المنفرد Randolph Smith، يشغّل نموذجاً لغوياً على حاسوبك الشخصي ويضيف ذاكرة محلية دائمة، ومحادثات محفوظة، ولوحة مشاريع، وتحويل النص إلى كلام والكلام إلى نص محلياً، وحزماً اختيارية لتوليد الصور والفيديو والصوت. يُباع عبر [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) لا عبر GitHub ولا عبر متجر تطبيقات، وقد خرج الإصدار 1.0 من مرحلة الوصول المبكر في 18 سبتمبر 2026. والكود المصدري غير منشور. تستند هذه المراجعة إلى صفحة المتجر على Steam وموجز أخبارها وصفحات المحتوى الإضافي (DLC)، جرى التحقق منها في 15 ديسمبر 2026، إضافة إلى تعليق من المطوّر؛ ولم تختبر PromptQuorum التطبيق عملياً.',
     metaDescription: 'مراجعة FriedrichAI: مساعد ذكاء اصطناعي مدفوع لويندوز دون اتصال يُباع على Steam بذاكرة محلية وحزم صور وفيديو وصوت ودون حساب. العتاد والخصوصية والقيود.',
     twitterDescription: 'مراجعة FriedrichAI: مساعد ذكاء اصطناعي لويندوز دون اتصال تشتريه مرة واحدة على Steam، بذاكرة محلية وحزم اختيارية للصور والفيديو والصوت. مغلق المصدر ولويندوز فقط.',
     audience: 'مستخدمو ويندوز الذين يريدون مساعد ذكاء اصطناعي يُشترى مرة واحدة ويعمل دون اتصال وبلا إعداد عبر Python أو سطر الأوامر، ويحتاجون إلى معرفة ما تؤكده المصادر وما تعذّر التحقق منه.',
@@ -2651,9 +2657,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**FriedrichAI (الإصدار 1.0 اعتباراً من 9 أكتوبر 2026) مساعد ذكاء اصطناعي لويندوز فقط، تشتريه مرة واحدة على Steam ويشغّل نموذجاً محلياً دون حساب ودون اشتراك ودون مفتاح API إلزامي.** وهو موجّه إلى من يفضّلون تثبيت تطبيق جاهز على تجميع منظومة ذكاء اصطناعي محلية بأنفسهم، ويضيف حزماً اختيارية للصور والفيديو والصوت. الكود مغلق، وقاعدة المراجعات على Steam لا تزال صغيرة جداً، وأفضل مسار مدعوم للوسائط هو مسار NVIDIA.',
+    leadAnswerBlock: '**FriedrichAI (الإصدار 1.0 اعتباراً من 15 ديسمبر 2026) مساعد ذكاء اصطناعي لويندوز فقط، تشتريه مرة واحدة على Steam ويشغّل نموذجاً محلياً دون حساب ودون اشتراك ودون مفتاح API إلزامي.** الكود مغلق، وأفضل مسار مدعوم للوسائط هو مسار NVIDIA.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل FriedrichAI دون اتصال بالإنترنت؟',
@@ -2663,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لويندوز 10/11 فقط، مع الاعتماد على المعالج المركزي كحل بديل للدردشة، ويوصى ببطاقة NVIDIA.',
           'أُعلن الإصدار 1.0 في 18 سبتمبر 2026 بعد مرحلة وصول مبكر بدأت في 30 أبريل 2026.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2755,12 +2761,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'المطوّر: Randolph Smith، مدرج بوصفه المطوّر والناشر على Steam؛ ويصف نفسه بأنه محترف في ضمان جودة البرمجيات لا باحث في الذكاء الاصطناعي.',
           'السعر والترخيص: $9.99 USD لمرة واحدة على Steam دون اشتراك؛ الترخيص مملوك (proprietary) ولم يُعثر على مستودع كود مصدري عام.',
           'النطاق: دردشة محلية، وذاكرة، وبحث في المحادثات المحفوظة، ولوحة مشاريع (Todo/Doing/Blocked/Done)، ومدير نماذج (Model Manager) لنماذج GGUF، وبحث اختياري على الويب.',
-          'المؤشرات بحسب ما جرى التحقق منه في 9 أكتوبر 2026: 13 من 14 مراجعة مستخدمين على Steam إيجابية، والإصدار الكامل في 18 سبتمبر 2026، وآخر تحديث في 6 أكتوبر 2026.',
+          'المؤشرات بحسب ما جرى التحقق منه في 15 ديسمبر 2026: 88% من 18 مراجعة لمستخدمي Steam إيجابية، والإصدار الكامل في 18 سبتمبر 2026، وآخر منشور تحديث من المطوّر في 6 ديسمبر 2026.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحة المتجر على Steam وموجز أخبارها وصفحات المحتوى الإضافي (DLC)، جرى التحقق منها في 9 أكتوبر 2026، إضافة إلى تعليق من المطوّر. لم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
+            text: 'تستند هذه المراجعة إلى صفحة المتجر على Steam وموجز أخبارها وصفحات المحتوى الإضافي (DLC)، جرى التحقق منها في 15 ديسمبر 2026، إضافة إلى تعليق من المطوّر. لم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
           },
         ],
       },
@@ -2827,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': 'غير منشور',
           },
         ],
-        note: 'الإصدار بحسب ما جرى التحقق منه في 9 أكتوبر 2026: 1.0، من منشور أخبار Steam بعنوان "FriedrichAI 1.0 Is Here". لم يُعثر على موقع منتج مخصص ولا على صفحة سياسة خصوصية؛ وصفحة Steam هي الإدراج الرسمي.',
+        note: 'الإصدار بحسب ما جرى التحقق منه في 15 ديسمبر 2026: 1.0 (لا تذكر Steam رقم إصدار أحدث). آخر تحديث للمشروع: 6 ديسمبر 2026، بحسب منشور أخبار Steam للمطوّر "FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support"؛ ولا ينطبق تحذير انقطاع الصيانة. لم يُعثر على موقع منتج مخصص ولا على صفحة سياسة خصوصية؛ وصفحة Steam هي الإدراج الرسمي.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2861,7 +2867,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**أدوات المشاريع.** لوحة مشاريع (Project Board) بأعمدة Todo وDoing وBlocked وDone، وProject Chronicle للحفاظ على سياق المشروع، واستيراد ملفات النصوص وMarkdown المحلية.',
           '**النماذج.** نموذج افتراضي مضمَّن، إضافة إلى مدير نماذج (Model Manager) يفحص نماذج GGUF التي يوفّرها المستخدم ويبدّل بينها. وتذكر صفحة Steam أن التطبيق يستخدم نماذج Qwen بترخيص Apache License 2.0.',
           '**الصوت.** تحويل النص إلى كلام محلي يمكن تعطيله، وتحويل الكلام إلى نص محلي عبر زر الميكروفون، أُضيف في تحديث أغسطس 2026.',
-          '**الوسائط الاختيارية.** توليد الصور (مع الاختلافات)، وتحويل النص إلى فيديو، وتوليد الصوت والموسيقى، في حزم مجانية منفصلة.',
+          '**الوسائط الاختيارية.** توليد الصور (مع الاختلافات)، وVideo Studio (نص إلى فيديو، وصورة إلى فيديو، والتحويل التدريجي، وتمديد المقاطع)، وAudio Studio (توليد صوت محلي، والتحرير والمزج)، في حزم مجانية منفصلة.',
+          '**التحديثات منذ 1.0.** بحسب منشورات المطوّر على Steam: عزل أفضل بين المحادثات، و«Structured Brain» مفعّل افتراضياً، ودعم نماذج Qwen4 GGUF المتوافقة ونماذج GGUF متعددة الملفات (6 ديسمبر 2026)؛ ويبقى النموذج الافتراضي كما هو.',
           '**الواجهة.** ثماني لغات للواجهة: الإنجليزية والأوكرانية والألمانية والفرنسية والإسبانية والبرتغالية البرازيلية والكورية واليابانية.',
         ],
         note: 'تدرج صفحة Steam دعماً صوتياً كاملاً للإنجليزية فقط، لذا ينبغي التحقق من الميزات الصوتية في اللغات السبع الأخرى عبر النسخة التجريبية.',
@@ -2870,8 +2877,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: 'متطلبات العتاد',
         content: [
-          '**تذكر Steam حداً أدنى هو ويندوز 10/11 و16 GB من الذاكرة RAM و20 GB من التخزين، مع التوصية ببطاقة NVIDIA واستخدام المعالج المركزي بديلاً للدردشة.** أما الإعداد الموصى به فمعالج بمستوى Ryzen 7 5700X و32 GB من الذاكرة RAM وبطاقة NVIDIA RTX بذاكرة VRAM لا تقل عن 10 GB.',
-          'توليد الوسائط أثقل بكثير من الدردشة: توصي الصفحة بـ12 GB أو أكثر من VRAM للفيديو و16 GB أو أكثر للمقاطع الأطول، وتصف مسارات الفيديو وتحويل الصورة إلى فيديو والتحويل التدريجي (morph) بأنها تجريبية. ومسار NVIDIA هو الأفضل دعماً للوسائط؛ أما دعم AMD فعبارة عن إصدار منفصل متوافق مع Radeon في مرحلة تجريبية (beta)، وأضاف تحديث في سبتمبر 2026 دعم معالجات Intel الأقدم. وتحذّر الصفحة أيضاً مستخدمي Norton من تحديث برنامج مكافحة الفيروسات أولاً، لأن التعريفات الأقدم قد تُبلغ عن أجزاء من التطبيق.',
+          '**تذكر Steam حداً أدنى هو ويندوز 10/11 (64 بت) ومعالج حديث بثمانية أنوية و32 GB من الذاكرة RAM و32 GB من التخزين، مع التوصية ببطاقة NVIDIA RTX 3080 بذاكرة VRAM لا تقل عن 10 GB.** أما الإعداد الموصى به فهو 64 GB من الذاكرة RAM وبطاقة NVIDIA RTX 3090 (24 GB) أو أفضل. وبحسب Steam، تعمل الدردشة الأساسية محلياً بعد التثبيت ويعتمد الأداء على العتاد؛ وتذكر ملاحظات تحديث 6 ديسمبر 2026 بيئات تشغيل للمعالج CPU وتوزيعاً هجيناً للنماذج بين GPU وCPU.',
+          'توليد الوسائط أثقل بكثير من الدردشة: توصي الصفحة بـ12 GB أو أكثر من VRAM للفيديو و16 GB أو أكثر للمقاطع الأطول، وتصف مسارات الفيديو وتحويل الصورة إلى فيديو والتحويل التدريجي (morph) بأنها تجريبية. ومسار NVIDIA هو الأفضل دعماً للوسائط؛ أما دعم AMD فعبارة عن إصدار منفصل متوافق مع Radeon في مرحلة تجريبية (beta)، وأضاف تحديث في سبتمبر 2026 دعم معالجات Intel الأقدم.',
         ],
       },
       privacy: {
@@ -2937,7 +2944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'إصدار 1.0 الكامل',
             'المعنى في الاستخدام': 'خرج من الوصول المبكر في 18 سبتمبر 2026.',
-            'القيد / التحفّظ': '14 مراجعة علنية فقط على Steam حتى الآن.',
+            'القيد / التحفّظ': '18 مراجعة علنية فقط على Steam حتى الآن.',
           },
         ],
       },
@@ -3032,14 +3039,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: 'FriedrichAI محاولة جديرة بالاهتمام لتقديم الذكاء الاصطناعي المحلي كتطبيق ويندوز يُشترى مرة واحدة، مع ذاكرة محلية وصوت وأدوات مشاريع وحزم وسائط اختيارية في تثبيت واحد. في المقابل، الكود مغلق، وقاعدة المراجعات على Steam لا تتجاوز 14 مراجعة، وأفضل مسار للوسائط يقتصر على NVIDIA، ولم يُختبر شيء مما هنا عملياً. وهو يناسب مستخدمي ويندوز الذين يريدون مساعداً جاهزاً يعمل دون اتصال ويقبلون هذه الشروط؛ أما من يريدون كوداً قابلاً للتدقيق فيمكنهم مقارنته بـ[Jan](/ar/power-local-llm/jan-review) أو [GPT4All](/ar/power-local-llm/gpt4all-review).',
+        content: 'FriedrichAI محاولة جديرة بالاهتمام لتقديم الذكاء الاصطناعي المحلي كتطبيق ويندوز يُشترى مرة واحدة، مع ذاكرة محلية وصوت وأدوات مشاريع وحزم وسائط اختيارية في تثبيت واحد. في المقابل، الكود مغلق، وقاعدة المراجعات على Steam لا تتجاوز 18 مراجعة، وأفضل مسار للوسائط يقتصر على NVIDIA، ولم يُختبر شيء مما هنا عملياً. وهو يناسب مستخدمي ويندوز الذين يريدون مساعداً جاهزاً يعمل دون اتصال ويقبلون هذه الشروط؛ أما من يريدون كوداً قابلاً للتدقيق فيمكنهم مقارنته بـ[Jan](/ar/power-local-llm/jan-review) أو [GPT4All](/ar/power-local-llm/gpt4all-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[FriedrichAI: Offline AI على Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — السعر والمتطلبات والميزات واللغات والنسخة التجريبية والمراجعات، جرى التحقق منها في 9 أكتوبر 2026.',
-          '[أخبار FriedrichAI على Steam](https://store.steampowered.com/news/app/4111530) — منشور "FriedrichAI 1.0 Is Here" وملاحظات التحديثات اللاحقة، جرى التحقق منها في 9 أكتوبر 2026.',
+          '[FriedrichAI: Offline AI على Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — السعر والمتطلبات والميزات واللغات والنسخة التجريبية والمراجعات، جرى التحقق منها في 15 ديسمبر 2026.',
+          '[أخبار FriedrichAI على Steam](https://store.steampowered.com/news/app/4111530) — منشور "FriedrichAI 1.0 Is Here" وملاحظات التحديثات اللاحقة، جرى التحقق منها في 15 ديسمبر 2026.',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/) و[Video Generation](https://store.steampowered.com/app/4765280/) و[Audio Generation](https://store.steampowered.com/app/4765290/) — حزم الوسائط المجانية.',
           '[FriedrichAI على itch.io](https://rdub77.itch.io/friedrichai) — الإدراج الثانوي للمطوّر.',
         ],
@@ -3059,14 +3066,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-zh.webp',
     title: 'FriedrichAI 评测:在 Steam 上销售的离线 Windows AI 助手',
-    seoTitle: 'FriedrichAI 评测:Steam 上的离线 Windows AI',
-    intro: 'FriedrichAI 是独立开发者 Randolph Smith 开发的 Windows 桌面应用,在你自己的电脑上运行语言模型,并提供持久的本地记忆、已保存的对话、项目看板、本地文字转语音和语音转文字,以及可选的图像、视频和音频生成包。它通过 [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) 销售,而不是通过 GitHub 或应用商店,版本 1.0 已于 2026 年 9 月 18 日结束抢先体验。源代码未公开。本评测基于 Steam 商店页面、其新闻动态和 DLC 页面(核实于 2026 年 10 月 9 日)以及开发者的一段留言;PromptQuorum 没有对该应用进行实测。',
+    seoTitle: 'FriedrichAI 评测:Steam 离线 AI 助手',
+    intro: 'FriedrichAI 是独立开发者 Randolph Smith 开发的 Windows 桌面应用,在你自己的电脑上运行语言模型,并提供持久的本地记忆、已保存的对话、项目看板、本地文字转语音和语音转文字,以及可选的图像、视频和音频生成包。它通过 [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) 销售,而不是通过 GitHub 或应用商店,版本 1.0 已于 2026 年 9 月 18 日结束抢先体验。源代码未公开。本评测基于 Steam 商店页面、其新闻动态和 DLC 页面(核实于 2026 年 12 月 15 日)以及开发者的一段留言;PromptQuorum 没有对该应用进行实测。',
     metaDescription: 'FriedrichAI 评测:一款在 Steam 上销售的付费 Windows 离线 AI 助手,含本地记忆、图像/视频/音频包,无需账号。涵盖硬件、隐私与局限。',
     twitterDescription: 'FriedrichAI 评测:一款在 Steam 上一次性购买的 Windows 离线 AI 助手,含本地记忆及可选的图像、视频和音频包。闭源,仅支持 Windows。',
     audience: '希望一次性购买、无需 Python 或命令行设置的离线 AI 助手的 Windows 用户,并且需要了解来源确认了什么、哪些内容无法验证。',
@@ -3091,9 +3098,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**FriedrichAI(截至 2026 年 10 月 9 日为版本 1.0)是一款仅支持 Windows 的 AI 助手,在 Steam 上一次性购买,运行本地模型,无需账号、订阅或 API 密钥。** 它面向宁愿安装一个应用、也不想自己搭建本地 AI 环境的用户,并提供可选的图像、视频和音频包。代码为闭源,Steam 上的评价基数仍然很小,支持最完善的媒体生成路径是 NVIDIA。',
+    leadAnswerBlock: '**FriedrichAI(截至 2026 年 12 月 15 日为版本 1.0)是一款仅支持 Windows 的 AI 助手,在 Steam 上一次性购买,运行本地模型,无需账号、订阅或 API 密钥。** 它面向宁愿安装一个应用、也不想自己搭建本地 AI 环境的用户,并提供可选的图像、视频和音频包。代码为闭源,Steam 上的评价基数仍然很小,支持最完善的媒体生成路径是 NVIDIA。',
     quickAnswerTop: {
       zh: {
         question: 'FriedrichAI 能在没有网络连接的情况下使用吗?',
@@ -3103,7 +3110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '仅支持 Windows 10/11,聊天可回退到 CPU 运行,推荐使用 NVIDIA GPU。',
           '版本 1.0 于 2026 年 9 月 18 日发布公告,此前的抢先体验始于 2026 年 4 月 30 日。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3195,12 +3202,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '开发者:Randolph Smith,在 Steam 上同时列为开发者和发行商;自称是软件 QA 从业者,而非 AI 研究人员。',
           '价格与许可证:Steam 上一次性购买 $9.99 USD,无订阅;专有软件,未找到公开的源代码仓库。',
           '范围:本地聊天、记忆、已保存对话搜索、Todo/Doing/Blocked/Done 项目看板、用于 GGUF 模型的 Model Manager,以及可选的网页搜索。',
-          '据 2026 年 10 月 9 日核实的信号:14 条 Steam 用户评价中有 13 条为好评,2026 年 9 月 18 日正式发布,最新补丁发布于 2026 年 10 月 6 日。',
+          '据 2026 年 12 月 15 日核实的信号:18 条 Steam 用户评价中 88% 为好评,2026 年 9 月 18 日正式发布,开发者最新的更新帖发布于 2026 年 12 月 6 日。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 Steam 商店页面、其新闻动态和 DLC 页面(核实于 2026 年 10 月 9 日)以及开发者的一段留言。PromptQuorum 没有对该应用进行实测或基准测试。',
+            text: '本评测基于 Steam 商店页面、其新闻动态和 DLC 页面(核实于 2026 年 12 月 15 日)以及开发者的一段留言。PromptQuorum 没有对该应用进行实测或基准测试。',
           },
         ],
       },
@@ -3267,7 +3274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取途径': '未公开',
           },
         ],
-        note: '据 2026 年 10 月 9 日核实的版本:1.0,来自 Steam 新闻帖“FriedrichAI 1.0 Is Here”。未找到专门的产品网站或隐私政策页面;Steam 页面是官方上架页面。',
+        note: '据 2026 年 12 月 15 日核实的版本:1.0(Steam 未列出更新的版本号)。项目最近一次更新:2026 年 12 月 6 日,来自开发者的 Steam 新闻帖“FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support”;不适用停止维护警告。未找到专门的产品网站或隐私政策页面;Steam 页面是官方上架页面。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3301,7 +3308,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**项目工具。** 项目看板(Todo、Doing、Blocked、Done)、用于保存项目上下文的 Project Chronicle,以及本地文本和 Markdown 文件的导入。',
           '**模型。** 自带一个默认模型,另有 Model Manager,可扫描并切换用户自行提供的 GGUF 模型。Steam 页面称该应用使用 Apache License 2.0 许可的 Qwen 模型。',
           '**语音。** 可关闭的本地文字转语音,以及通过麦克风按钮实现的本地语音转文字,后者在 2026 年 8 月的一次更新中加入。',
-          '**可选媒体。** 图像生成(含变体)、文生视频,以及音频和音乐生成,均为单独的免费包。',
+          '**可选媒体。** 图像生成(含变体)、Video Studio(文生视频、图生视频、变形、片段延长)以及 Audio Studio(本地语音生成、编辑与混音),均为单独的免费包。',
+          '**1.0 之后的更新。** 据开发者的 Steam 帖子:对话之间的隔离更好,“Structured Brain”默认开启,并支持兼容的 Qwen4 GGUF 模型和多文件 GGUF 模型(2026 年 12 月 6 日);默认模型保持不变。',
           '**界面。** 八种界面语言:英语、乌克兰语、德语、法语、西班牙语、巴西葡萄牙语、韩语和日语。',
         ],
         note: 'Steam 页面仅列出英语的完整音频支持,因此其他七种语言的语音功能应在演示版中自行确认。',
@@ -3310,8 +3318,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: '硬件要求',
         content: [
-          '**Steam 列出的最低要求是 Windows 10/11、16 GB 内存和 20 GB 存储空间,推荐使用 NVIDIA GPU,聊天可回退到 CPU。** 推荐配置为 Ryzen 7 5700X 级别的处理器、32 GB 内存,以及显存 10 GB 或更多的 NVIDIA RTX 显卡。',
-          '媒体生成比聊天重得多:页面建议视频使用 12 GB 或更多显存,较长的片段使用 16 GB 或更多,并将视频、图生视频和 morph 工作流称为实验性功能。NVIDIA 是支持最完善的媒体路径;AMD 支持是一个单独的、处于测试阶段的 Radeon 兼容版本,2026 年 9 月的一次补丁增加了对较旧 Intel 处理器的支持。页面还提醒 Norton 用户先更新杀毒软件,因为较旧的病毒库可能会误报应用的部分内容。',
+          '**Steam 列出的最低要求是 Windows 10/11(64 位)、现代 8 核 CPU、32 GB 内存和 32 GB 存储空间,并推荐显存 10 GB 或更多的 NVIDIA RTX 3080 显卡。** 推荐配置为 64 GB 内存和 NVIDIA RTX 3090(24 GB)或更好的显卡。据 Steam 说明,基础聊天在安装后于本地运行,性能取决于硬件;2026 年 12 月 6 日的更新说明提到了 CPU 推理运行时以及 GPU 与 CPU 之间的混合模型分配。',
+          '媒体生成比聊天重得多:页面建议视频使用 12 GB 或更多显存,较长的片段使用 16 GB 或更多,并将视频、图生视频和 morph 工作流称为实验性功能。NVIDIA 是支持最完善的媒体路径;AMD 支持是一个单独的、处于测试阶段的 Radeon 兼容版本,2026 年 9 月的一次补丁增加了对较旧 Intel 处理器的支持。',
         ],
       },
       privacy: {
@@ -3377,7 +3385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优点': '完整的 1.0 版本',
             '实际使用中的含义': '自 2026 年 9 月 18 日起结束抢先体验。',
-            '局限 / 注意事项': '目前 Steam 上仅有 14 条公开评价。',
+            '局限 / 注意事项': '目前 Steam 上仅有 18 条公开评价。',
           },
         ],
       },
@@ -3472,14 +3480,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '结论',
-        content: 'FriedrichAI 是把本地 AI 做成一次性购买的 Windows 应用的一次值得关注的尝试,一次安装即包含本地记忆、语音、项目工具和可选的媒体包。另一方面,代码为闭源,Steam 评价基数仅有 14 条,最佳媒体路径仅限 NVIDIA,这里的一切也都没有经过实测。它适合希望使用打包好的离线助手并接受这些条件的 Windows 用户;希望使用可审计代码的读者可以对比 [Jan](/zh/power-local-llm/jan-review) 或 [GPT4All](/zh/power-local-llm/gpt4all-review)。',
+        content: 'FriedrichAI 是把本地 AI 做成一次性购买的 Windows 应用的一次值得关注的尝试,一次安装即包含本地记忆、语音、项目工具和可选的媒体包。另一方面,代码为闭源,Steam 评价基数仅有 18 条,最佳媒体路径仅限 NVIDIA,这里的一切也都没有经过实测。它适合希望使用打包好的离线助手并接受这些条件的 Windows 用户;希望使用可审计代码的读者可以对比 [Jan](/zh/power-local-llm/jan-review) 或 [GPT4All](/zh/power-local-llm/gpt4all-review)。',
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Steam 上的 FriedrichAI: Offline AI](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — 价格、系统要求、功能、语言、演示版和评价,核实于 2026 年 10 月 9 日。',
-          '[FriedrichAI 的 Steam 新闻](https://store.steampowered.com/news/app/4111530) — “FriedrichAI 1.0 Is Here”帖子及后续补丁说明,核实于 2026 年 10 月 9 日。',
+          '[Steam 上的 FriedrichAI: Offline AI](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — 价格、系统要求、功能、语言、演示版和评价,核实于 2026 年 12 月 15 日。',
+          '[FriedrichAI 的 Steam 新闻](https://store.steampowered.com/news/app/4111530) — “FriedrichAI 1.0 Is Here”帖子及后续补丁说明,核实于 2026 年 12 月 15 日。',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/)、[Video Generation](https://store.steampowered.com/app/4765280/) 和 [Audio Generation](https://store.steampowered.com/app/4765290/) — 免费媒体包。',
           '[itch.io 上的 FriedrichAI](https://rdub77.itch.io/friedrichai) — 开发者的次要上架页面。',
         ],
@@ -3499,15 +3507,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-09',
-    dateModified: '2026-10-09',
-    next_refresh_due: '2027-04-09',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/friedrichai-review-hero-ko.webp',
     title: 'FriedrichAI 리뷰: Steam에서 판매하는 오프라인 Windows AI 어시스턴트',
     seoTitle: 'FriedrichAI 리뷰: Steam의 오프라인 Windows AI',
-    intro: 'FriedrichAI는 1인 개발자 Randolph Smith가 만든 Windows 데스크톱 앱으로, 내 PC에서 언어 모델을 실행하고 지속되는 로컬 메모리, 저장된 대화, 프로젝트 보드, 로컬 텍스트 음성 변환과 음성 텍스트 변환, 그리고 선택형 이미지·영상·오디오 생성 팩을 더했습니다. GitHub나 앱 스토어가 아니라 [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI)에서 판매되며, 버전 1.0은 2026년 9월 18일에 앞서 해보기(Early Access)를 마쳤습니다. 소스 코드는 공개되어 있지 않습니다. 이 리뷰는 2026년 10월 9일에 확인한 Steam 스토어 페이지, 뉴스 피드, DLC 페이지와 개발자의 코멘트를 근거로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
-    metaDescription: 'FriedrichAI 리뷰: 로컬 메모리와 이미지·영상·오디오 팩을 갖추고 계정 없이 쓰는, Steam에서 판매하는 유료 오프라인 Windows AI 어시스턴트입니다. 하드웨어, 개인정보, 한계를 정리했습니다.',
+    intro: 'FriedrichAI는 1인 개발자 Randolph Smith가 만든 Windows 데스크톱 앱으로, 내 PC에서 언어 모델을 실행하고 지속되는 로컬 메모리, 저장된 대화, 프로젝트 보드, 로컬 텍스트 음성 변환과 음성 텍스트 변환, 그리고 선택형 이미지·영상·오디오 생성 팩을 더했습니다. GitHub나 앱 스토어가 아니라 [Steam](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI)에서 판매되며, 버전 1.0은 2026년 9월 18일에 앞서 해보기(Early Access)를 마쳤습니다. 소스 코드는 공개되어 있지 않습니다. 이 리뷰는 2026년 12월 15일에 확인한 Steam 스토어 페이지, 뉴스 피드, DLC 페이지와 개발자의 코멘트를 근거로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
+    metaDescription: 'FriedrichAI 리뷰: 로컬 메모리와 이미지·영상·오디오 팩을 갖춘 Steam의 유료 오프라인 Windows AI 어시스턴트. 하드웨어, 개인정보, 한계를 정리했습니다.',
     twitterDescription: 'FriedrichAI 리뷰: Steam에서 한 번 구매하는 오프라인 Windows AI 어시스턴트. 로컬 메모리와 선택형 이미지·영상·오디오 팩을 갖췄습니다. 클로즈드 소스이며 Windows 전용입니다.',
     audience: 'Python이나 명령줄 설정 없이 한 번 구매해 쓰는 오프라인 AI 어시스턴트를 원하고, 출처가 무엇을 확인해 주는지와 무엇을 확인하지 못했는지 알아야 하는 Windows 이용자.',
     readTime: '9분 읽기',
@@ -3531,9 +3539,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows 10/11',
       'NVIDIA RTX',
       'AMD Radeon',
-      'Ryzen 7 5700X',
+      'RTX 3090',
     ],
-    leadAnswerBlock: '**FriedrichAI(2026년 10월 9일 기준 버전 1.0)는 Steam에서 한 번 구매하면 계정, 구독, 필수 API 키 없이 로컬 모델을 실행하는 Windows 전용 AI 어시스턴트입니다.** 로컬 AI 환경을 직접 조립하기보다 앱을 설치하고 싶은 사람을 겨냥하며, 선택형 이미지·영상·오디오 팩을 더했습니다. 코드는 공개되어 있지 않고, Steam의 리뷰 수는 아직 매우 적으며, 미디어 생성은 NVIDIA 경로가 가장 잘 지원됩니다.',
+    leadAnswerBlock: '**FriedrichAI(2026년 12월 15일 기준 버전 1.0)는 Steam에서 한 번 구매하면 계정, 구독, 필수 API 키 없이 로컬 모델을 실행하는 Windows 전용 AI 어시스턴트입니다.** 로컬 AI 환경을 직접 조립하기보다 앱을 설치하고 싶은 사람을 겨냥하며, 선택형 이미지·영상·오디오 팩을 더했습니다. 코드는 공개되어 있지 않고, Steam의 리뷰 수는 아직 매우 적으며, 미디어 생성은 NVIDIA 경로가 가장 잘 지원됩니다.',
     quickAnswerTop: {
       ko: {
         question: 'FriedrichAI는 인터넷 연결 없이도 작동합니까?',
@@ -3543,7 +3551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Windows 10/11 전용이며, 채팅은 CPU 대체 실행이 가능하고 NVIDIA GPU를 권장함.',
           '2026년 4월 30일에 시작한 앞서 해보기를 거쳐 2026년 9월 18일에 버전 1.0이 발표됨.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3635,12 +3643,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '개발자: Randolph Smith로, Steam에는 개발자이자 퍼블리셔로 표기되어 있으며 스스로를 AI 연구자가 아니라 소프트웨어 QA 전문가라고 소개함.',
           '가격과 라이선스: Steam에서 구독 없이 한 번 $9.99 USD이며, 독점 라이선스이고 공개 소스 저장소는 찾지 못함.',
           '범위: 로컬 채팅, 메모리, 저장된 대화 검색, Todo/Doing/Blocked/Done 프로젝트 보드, GGUF 모델용 Model Manager, 선택형 웹 검색.',
-          '2026년 10월 9일 확인 기준 지표: Steam 사용자 리뷰 14개 중 13개 긍정, 2026년 9월 18일 정식 출시, 최신 패치는 2026년 10월 6일.',
+          '2026년 12월 15일 확인 기준 지표: Steam 사용자 리뷰 18개 중 88% 긍정, 2026년 9월 18일 정식 출시, 개발자의 최신 업데이트 게시물은 2026년 12월 6일.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 9일에 확인한 Steam 스토어 페이지, 뉴스 피드, DLC 페이지와 개발자의 코멘트를 근거로 합니다. PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 2026년 12월 15일에 확인한 Steam 스토어 페이지, 뉴스 피드, DLC 페이지와 개발자의 코멘트를 근거로 합니다. PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
           },
         ],
       },
@@ -3707,7 +3715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '공개되지 않음',
           },
         ],
-        note: '2026년 10월 9일에 확인한 버전: 1.0 (Steam 뉴스 게시물 "FriedrichAI 1.0 Is Here" 기준). 전용 제품 웹사이트나 개인정보 처리방침 페이지는 찾지 못했으며, Steam 페이지가 공식 게재 정보입니다.',
+        note: '2026년 12월 15일에 확인한 버전: 1.0 (Steam에는 더 새로운 버전 번호가 표시되지 않음). 프로젝트의 마지막 업데이트: 2026년 12월 6일 (개발자의 Steam 뉴스 게시물 "FriedrichAI Update — Smarter Memory, Structured Brain & Qwen4 Support" 기준). 유지보수 중단 경고는 해당하지 않습니다. 전용 제품 웹사이트나 개인정보 처리방침 페이지는 찾지 못했으며, Steam 페이지가 공식 게재 정보입니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3741,7 +3749,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**프로젝트 도구.** Project Board(Todo, Doing, Blocked, Done), 프로젝트 맥락을 보존하는 Project Chronicle, 로컬 텍스트와 Markdown 파일 가져오기.',
           '**모델.** 기본 내장 모델과 함께, 이용자가 제공한 GGUF 모델을 검색하고 전환하는 Model Manager. Steam 페이지는 이 앱이 Apache License 2.0의 Qwen 모델을 쓴다고 밝힙니다.',
           '**음성.** 끌 수 있는 로컬 텍스트 음성 변환과, 2026년 8월 업데이트에서 추가된 마이크 버튼을 통한 로컬 음성 텍스트 변환.',
-          '**선택형 미디어.** 별도의 무료 팩으로 제공되는 이미지 생성(변형 포함), 텍스트 투 비디오, 오디오 및 음악 생성.',
+          '**선택형 미디어.** 별도의 무료 팩으로 제공되는 이미지 생성(변형 포함), Video Studio(텍스트 투 비디오, 이미지 투 비디오, 모핑, 클립 연장), Audio Studio(로컬 음성 생성, 편집 및 믹싱).',
+          '**1.0 이후 업데이트.** 개발자의 Steam 게시물에 따르면 대화 간 분리 개선, 기본으로 켜진 "Structured Brain", 호환되는 Qwen4 GGUF 모델과 다중 파일 GGUF 모델 지원(2026년 12월 6일)이 있으며 기본 모델은 바뀌지 않습니다.',
           '**인터페이스.** 영어, 우크라이나어, 독일어, 프랑스어, 스페인어, 브라질 포르투갈어, 한국어, 일본어의 8개 인터페이스 언어.',
         ],
         note: 'Steam 페이지는 전체 오디오 지원을 영어에만 표시하므로, 나머지 7개 언어의 음성 기능은 데모에서 확인하는 것이 좋습니다.',
@@ -3750,8 +3759,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-requirements',
         title: '하드웨어 요구 사항',
         content: [
-          '**Steam은 최소 사양으로 Windows 10/11, RAM 16 GB, 저장 공간 20 GB를 표시하며, NVIDIA GPU를 권장하고 채팅은 CPU로 대체 실행할 수 있다고 합니다.** 권장 구성은 Ryzen 7 5700X급 프로세서, RAM 32 GB, VRAM 10 GB 이상의 NVIDIA RTX 카드입니다.',
-          '미디어 생성은 채팅보다 훨씬 무겁습니다. 페이지는 영상에 VRAM 12 GB 이상, 더 긴 클립에 16 GB 이상을 권하며, 영상, 이미지 투 비디오, 모프 워크플로는 실험적이라고 밝힙니다. 미디어 생성은 NVIDIA 경로가 가장 잘 지원되고, AMD 지원은 별도의 Radeon 호환 빌드가 베타이며, 2026년 9월 패치에서 구형 Intel 프로세서가 추가되었습니다. 또한 구형 바이러스 정의가 앱의 일부를 오탐할 수 있으므로 Norton 이용자는 먼저 백신을 업데이트하라고 경고합니다.',
+          '**Steam은 최소 사양으로 Windows 10/11(64비트), 최신 8코어 CPU, RAM 32 GB, 저장 공간 32 GB를 표시하며, VRAM 10 GB 이상의 NVIDIA RTX 3080 GPU를 권장합니다.** 권장 구성은 RAM 64 GB와 NVIDIA RTX 3090(24 GB) 이상입니다. Steam에 따르면 기본 채팅은 설치 후 로컬에서 실행되고 성능은 하드웨어에 따라 달라지며, 2026년 12월 6일 업데이트 노트에는 CPU 추론 런타임과 GPU·CPU 하이브리드 모델 할당이 언급되어 있습니다.',
+          '미디어 생성은 채팅보다 훨씬 무겁습니다. 페이지는 영상에 VRAM 12 GB 이상, 더 긴 클립에 16 GB 이상을 권하며, 영상, 이미지 투 비디오, 모프 워크플로는 실험적이라고 밝힙니다. 미디어 생성은 NVIDIA 경로가 가장 잘 지원되고, AMD 지원은 별도의 Radeon 호환 빌드가 베타이며, 2026년 9월 패치에서 구형 Intel 프로세서가 추가되었습니다.',
         ],
       },
       privacy: {
@@ -3817,7 +3826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '이점': '정식 1.0 출시',
             '실제 사용에서의 의미': '2026년 9월 18일부터 앞서 해보기를 벗어남.',
-            '한계 / 유의사항': '지금까지 공개된 Steam 리뷰는 14개뿐임.',
+            '한계 / 유의사항': '지금까지 공개된 Steam 리뷰는 18개뿐임.',
           },
         ],
       },
@@ -3912,14 +3921,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '결론',
-        content: 'FriedrichAI는 로컬 메모리, 음성, 프로젝트 도구, 선택형 미디어 팩을 하나의 설치에 담아 로컬 AI를 한 번 구매하는 Windows 애플리케이션으로 내놓은 주목할 만한 시도입니다. 반면 코드는 공개되어 있지 않고, Steam 리뷰는 14개뿐이며, 가장 좋은 미디어 경로는 NVIDIA 전용이고, 여기서는 아무것도 직접 테스트하지 않았습니다. 패키지로 된 오프라인 어시스턴트를 원하고 이런 조건을 받아들이는 Windows 이용자에게 적합하며, 감사할 수 있는 코드를 원한다면 [Jan](/ko/power-local-llm/jan-review)이나 [GPT4All](/ko/power-local-llm/gpt4all-review)과 비교해 볼 수 있습니다.',
+        content: 'FriedrichAI는 로컬 메모리, 음성, 프로젝트 도구, 선택형 미디어 팩을 하나의 설치에 담아 로컬 AI를 한 번 구매하는 Windows 애플리케이션으로 내놓은 주목할 만한 시도입니다. 반면 코드는 공개되어 있지 않고, Steam 리뷰는 18개뿐이며, 가장 좋은 미디어 경로는 NVIDIA 전용이고, 여기서는 아무것도 직접 테스트하지 않았습니다. 패키지로 된 오프라인 어시스턴트를 원하고 이런 조건을 받아들이는 Windows 이용자에게 적합하며, 감사할 수 있는 코드를 원한다면 [Jan](/ko/power-local-llm/jan-review)이나 [GPT4All](/ko/power-local-llm/gpt4all-review)과 비교해 볼 수 있습니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Steam의 FriedrichAI: Offline AI](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — 가격, 요구 사항, 기능, 언어, 데모, 리뷰. 2026년 10월 9일 확인.',
-          '[FriedrichAI의 Steam 뉴스](https://store.steampowered.com/news/app/4111530) — "FriedrichAI 1.0 Is Here" 게시물과 이후 패치 노트. 2026년 10월 9일 확인.',
+          '[Steam의 FriedrichAI: Offline AI](https://store.steampowered.com/app/4111530/_FriedrichAI_Offline_AI) — 가격, 요구 사항, 기능, 언어, 데모, 리뷰. 2026년 12월 15일 확인.',
+          '[FriedrichAI의 Steam 뉴스](https://store.steampowered.com/news/app/4111530) — "FriedrichAI 1.0 Is Here" 게시물과 이후 패치 노트. 2026년 12월 15일 확인.',
           '[FriedrichAI Text To Image Pack](https://store.steampowered.com/app/4702720/), [Video Generation](https://store.steampowered.com/app/4765280/), [Audio Generation](https://store.steampowered.com/app/4765290/) — 무료 미디어 팩.',
           '[itch.io의 FriedrichAI](https://rdub77.itch.io/friedrichai) — 개발자의 보조 게재 페이지.',
         ],
