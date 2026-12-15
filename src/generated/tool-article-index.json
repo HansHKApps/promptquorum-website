@@ -14952,6 +14952,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "remynd-review",
+        "title": "ReMynd Review: Local-First Screen and Call Memory for Mac and Windows",
+        "url": "/power-local-llm/remynd-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "mcp-vs-api-explained",
         "title": "MCP vs. API Explained: How the Model Context Protocol Relates to Traditional APIs",
@@ -15006,17 +15014,9 @@
         "url": "/power-local-llm/little-coder-review",
         "dateModified": "2026-12-14",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "locul-review",
-        "title": "Locul Review: Scheduled AI Bots on Mac and Windows",
-        "url": "/power-local-llm/locul-review",
-        "dateModified": "2026-12-14",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 310,
+    "totalCount": 311,
     "capped": true
   },
   "Qdrant": {
@@ -18603,6 +18603,20 @@
         "title": "Sentient OS Review: Local-First Mac AI With Your Choice of Model",
         "url": "/power-local-llm/sentient-os-review",
         "dateModified": "2026-12-03",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "ReMynd": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "remynd-review",
+        "title": "ReMynd Review: Local-First Screen and Call Memory for Mac and Windows",
+        "url": "/power-local-llm/remynd-review",
+        "dateModified": "2026-12-15",
         "tier": "about"
       }
     ],

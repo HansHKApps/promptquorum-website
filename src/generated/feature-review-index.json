@@ -2209,6 +2209,11 @@
     "urlSlug": "sentient-os-review",
     "url": "/power-local-llm/sentient-os-review"
   },
+  "remynd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "remynd-review",
+    "url": "/power-local-llm/remynd-review"
+  },
   "rowboat": {
     "cluster": "power-local-llm",
     "urlSlug": "rowboat-review",
