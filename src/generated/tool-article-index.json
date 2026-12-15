@@ -7717,18 +7717,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-images-video-compared",
-        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
-        "url": "/power-local-llm/local-llm-images-video-compared",
-        "dateModified": "2026-11-20",
+        "slug": "pcai-photo-retouch-review",
+        "title": "pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac",
+        "url": "/power-local-llm/pcai-photo-retouch-review",
+        "dateModified": "2026-12-15",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pcai-photo-retouch-review",
-        "title": "pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac",
-        "url": "/power-local-llm/pcai-photo-retouch-review",
-        "dateModified": "2026-10-16",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -18408,7 +18408,7 @@
         "slug": "pcai-photo-retouch-review",
         "title": "pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac",
         "url": "/power-local-llm/pcai-photo-retouch-review",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {

@@ -1,7 +1,7 @@
 // pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac
 // Slug: pcai-photo-retouch-review
 // Companion to: real-esrgan-ai-image-upscaler-review, draw-things-review, diffusionbee-review, best-local-llm-apps-iphone-2026
-// Sources: the App Store listing (de/us/jp/br/kr/es/fr storefronts) and the developer's pages at apps.h53d.xyz, checked 2026-10-16 — no hands-on testing.
+// Sources: the App Store listing (de/us/jp/br/kr/es/fr storefronts) and the developer's pages at apps.h53d.xyz, checked 2026-10-16 and re-checked 2026-12-15 (US/JP listing) — no hands-on testing.
 // Last upstream update 2026-02-20 (v1.1.0): the stale-app warning callout in the TL;DR is intentional (owner rule 2026-10-16) — keep it until a newer release is verified.
 // Per-storefront IAP prices (Pro Light / Pro Infinity / Starry Night Style): US $0.99/$3.99/$1.99, DE+ES+FR EUR 0,99/3,99/1,99, JP ¥150/¥600/¥300, BR R$ 6,90/24,90/12,90, KR ₩1,100/5,500/3,300; ZH and AR use the US prices (the Chinese storefront returned 404).
 
@@ -12,14 +12,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-en.webp',
     title: 'pcAI Photo Retouch Review: Offline Photo Restoration and Art Styles on iPhone and Mac',
     seoTitle: 'pcAI Photo Retouch Review: On-Device AI Photo App',
-    intro: 'pcAI Photo Retouch is a photo-editing app for iPhone, iPad, Mac and Apple Vision that restores old photos and applies sketch, oil-painting and Van Gogh "Starry Night" styles, using an AI model that its developer says runs entirely on the device. It is published on the App Store by [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). This review is based on the App Store listing and the developer\'s own pages, checked on 16 October 2026; PromptQuorum has not tested the app hands-on.',
+    intro: 'pcAI Photo Retouch is a photo-editing app for iPhone, iPad, Mac and Apple Vision that restores old photos and applies sketch, oil-painting and Van Gogh "Starry Night" styles, using an AI model that its developer says runs entirely on the device. It is published on the App Store by [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). This review is based on the App Store listing and the developer\'s own pages, checked on 15 December 2026; PromptQuorum has not tested the app hands-on.',
     metaDescription: 'pcAI Photo Retouch review: free-to-install iPhone and Mac app that restores old photos with on-device AI. No update since February 2026, untested.',
     twitterDescription: 'pcAI Photo Retouch review: iPhone and Mac photo restoration and art styles with on-device AI. Free to install, in-app purchases, no update since February 2026, not yet tested.',
     audience: 'iPhone, iPad and Mac owners who are curious about an offline photo-restoration app and want to know what the sources confirm, what the developer only claims, and how recently the app was updated.',
@@ -47,9 +47,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sharpens and brightens photos, and applies sketch, oil-painting and "Starry Night" styles.',
           'Apple devices only, distributed through the App Store.',
           'The App Store privacy label says no data is collected; Apple notes that it has not verified this.',
-          'Version 1.1.0 (state of the listing on 16 October 2026).',
+          'Version 1.1.0 (state of the listing on 15 December 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': 'Not published',
           },
         ],
-        note: 'Version as verified on 16 October 2026: 1.1.0, last updated on 20 February 2026; the download is 34.9 MB and the app is free to install.',
+        note: 'Version as verified on 15 December 2026: 1.1.0, last updated on 20 February 2026; the download is 34.9 MB and the app is free to install.',
       },
       features: {
         id: 'key-features',
@@ -254,6 +254,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How does it compare with Real-ESRGAN?',
             a: 'Real-ESRGAN is an open-source upscaler you run on a computer, whereas pcAI Photo Retouch is a closed-source iPhone and Mac app that also applies art styles; the sources do not allow a quality comparison.',
           },
+          {
+            q: 'Is pcAI Photo Retouch still being updated?',
+            a: 'According to the App Store listing, no: at the time of this review, the latest version was still 1.1.0 from 20 February 2026, almost ten months earlier. Earlier releases were 1.0.0 (27 August 2025), 1.0.1 (3 September 2025) and 1.0.2 (4 November 2025). Check the version history before relying on the app.',
+          },
+          {
+            q: 'Which in-app purchase unlocks which feature?',
+            a: 'The sources do not say. The listing names Pro Light, Pro Infinity and Starry Night Style as in-app purchases and separately mentions subscription features for sharing and multi-size export; the Japanese listing says "Subscriptions auto-renew" without marking any of the three purchases as a subscription. Ask the developer through the [support page](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html) before buying.',
+          },
+          {
+            q: 'How can I check the offline claim myself?',
+            a: 'The developer states that the app works without an internet connection. You can switch on airplane mode before opening a photo and see whether restoration still runs. PromptQuorum has not done this test, and it would only show that processing works offline, not what the app does with data while connected.',
+          },
         ],
       },
       verdict: {
@@ -290,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/pcai-photo-retouch-review',
       inLanguage: 'en',
       datePublished: '2026-10-16',
-      dateModified: '2026-10-16',
+      dateModified: '2026-12-15',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -358,14 +370,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-de.webp',
     title: 'pcAI Photo Retouch im Test: Foto-Restaurierung und Kunststile offline auf iPhone und Mac',
     seoTitle: 'pcAI Photo Retouch im Test: Foto-App mit KI auf dem Gerät',
-    intro: 'pcAI Photo Retouch ist eine Foto-App für iPhone, iPad, Mac und Apple Vision, die alte Fotos restauriert und Stile wie Skizze, Ölgemälde und Van Goghs „Sternennacht“ anwendet, mit einem KI-Modell, das laut Entwickler vollständig auf dem Gerät läuft. Herausgeber im App Store ist [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Dieser Test beruht auf dem App-Store-Eintrag und den eigenen Seiten des Entwicklers, geprüft am 16. Oktober 2026; PromptQuorum hat die App nicht selbst getestet.',
+    intro: 'pcAI Photo Retouch ist eine Foto-App für iPhone, iPad, Mac und Apple Vision, die alte Fotos restauriert und Stile wie Skizze, Ölgemälde und Van Goghs „Sternennacht“ anwendet, mit einem KI-Modell, das laut Entwickler vollständig auf dem Gerät läuft. Herausgeber im App Store ist [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Dieser Test beruht auf dem App-Store-Eintrag und den eigenen Seiten des Entwicklers, geprüft am 15. Dezember 2026; PromptQuorum hat die App nicht selbst getestet.',
     metaDescription: 'pcAI Photo Retouch im Test: kostenlose iPhone- und Mac-App, die alte Fotos mit KI auf dem Gerät restauriert. Seit Februar 2026 ohne Update, ungetestet.',
     twitterDescription: 'pcAI Photo Retouch im Test: Foto-Restaurierung und Kunststile für iPhone und Mac mit KI auf dem Gerät. Kostenlos installierbar, In-App-Käufe, seit Februar 2026 ohne Update, noch nicht getestet.',
     audience: 'Besitzer von iPhone, iPad und Mac, die sich für eine Offline-App zur Foto-Restaurierung interessieren und wissen möchten, was die Quellen bestätigen, was der Entwickler nur behauptet und wie aktuell die App ist.',
@@ -393,9 +405,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Schärft und hellt Fotos auf und wendet Stile wie Skizze, Ölgemälde und „Sternennacht“ an.',
           'Nur für Apple-Geräte, erhältlich über den App Store.',
           'Das Datenschutzlabel im App Store erklärt, dass keine Daten erhoben werden; Apple weist darauf hin, dass es diese Angabe nicht geprüft hat.',
-          'Version 1.1.0 (Stand des Eintrags am 16. Oktober 2026).',
+          'Version 1.1.0 (Stand des Eintrags am 15. Dezember 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -517,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: 'Nicht veröffentlicht',
           },
         ],
-        note: 'Geprüfte Version am 16. Oktober 2026: 1.1.0, zuletzt am 20. Februar 2026 aktualisiert; der Download ist 34,9 MB groß, die App ist kostenlos installierbar.',
+        note: 'Geprüfte Version am 15. Dezember 2026: 1.1.0, zuletzt am 20. Februar 2026 aktualisiert; der Download ist 34,9 MB groß, die App ist kostenlos installierbar.',
       },
       features: {
         id: 'key-features',
@@ -600,6 +612,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie schneidet sie im Vergleich zu Real-ESRGAN ab?',
             a: 'Real-ESRGAN ist ein quelloffener Upscaler für den Computer, während pcAI Photo Retouch eine App für iPhone und Mac ohne offenen Quellcode ist, die zusätzlich Kunststile anwendet; einen Qualitätsvergleich erlauben die Quellen nicht.',
           },
+          {
+            q: 'Wird pcAI Photo Retouch noch aktualisiert?',
+            a: 'Nach dem App-Store-Eintrag nicht: Bei der Prüfung am 15. Dezember 2026 war weiterhin Version 1.1.0 vom 20. Februar 2026 die neueste, also fast zehn Monate alt. Davor erschienen 1.0.0 (27. August 2025), 1.0.1 (3. September 2025) und 1.0.2 (4. November 2025). Prüfen Sie den Versionsverlauf, bevor Sie sich auf die App verlassen.',
+          },
+          {
+            q: 'Welcher In-App-Kauf schaltet welche Funktion frei?',
+            a: 'Das geht aus den Quellen nicht hervor. Der Eintrag nennt Pro Light, Pro Infinity und Starry Night Style als In-App-Käufe und erwähnt getrennt Abo-Funktionen für das Teilen und den Export in mehreren Größen; der japanische Eintrag schreibt „Subscriptions auto-renew“, ohne einen der drei Käufe als Abo zu kennzeichnen. Fragen Sie vor dem Kauf den Entwickler über die [Support-Seite](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html).',
+          },
+          {
+            q: 'Wie lässt sich die Offline-Angabe selbst prüfen?',
+            a: 'Der Entwickler gibt an, dass die App ohne Internetverbindung arbeitet. Sie können den Flugmodus einschalten, bevor Sie ein Foto öffnen, und sehen, ob die Wiederherstellung weiterläuft. PromptQuorum hat diesen Test nicht durchgeführt; er würde zudem nur zeigen, dass die Verarbeitung offline funktioniert, nicht was die App mit Daten macht, solange eine Verbindung besteht.',
+          },
         ],
       },
       verdict: {
@@ -632,14 +656,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-es.webp',
     title: 'Análisis de pcAI Photo Retouch: restauración de fotos y estilos artísticos sin conexión en iPhone y Mac',
     seoTitle: 'Análisis de pcAI Photo Retouch: app de fotos con IA local',
-    intro: 'pcAI Photo Retouch es una app de edición de fotos para iPhone, iPad, Mac y Apple Vision que restaura fotos antiguas y aplica estilos de boceto, óleo y «La noche estrellada» de Van Gogh, con un modelo de IA que según su desarrollador se ejecuta por completo en el dispositivo. La publica en la App Store [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Este análisis se basa en la ficha de la App Store y en las páginas del propio desarrollador, consultadas el 16 de octubre de 2026; PromptQuorum no ha probado la app.',
+    intro: 'pcAI Photo Retouch es una app de edición de fotos para iPhone, iPad, Mac y Apple Vision que restaura fotos antiguas y aplica estilos de boceto, óleo y «La noche estrellada» de Van Gogh, con un modelo de IA que según su desarrollador se ejecuta por completo en el dispositivo. La publica en la App Store [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Este análisis se basa en la ficha de la App Store y en las páginas del propio desarrollador, consultadas el 15 de diciembre de 2026; PromptQuorum no ha probado la app.',
     metaDescription: 'Análisis de pcAI Photo Retouch: app para iPhone y Mac que restaura fotos antiguas con IA local. Sin actualizaciones desde febrero de 2026, sin probar.',
     twitterDescription: 'Análisis de pcAI Photo Retouch: restauración de fotos y estilos artísticos en iPhone y Mac con IA en el dispositivo. Gratuita de instalar, compras integradas, sin actualizaciones desde febrero de 2026, sin probar.',
     audience: 'Usuarios de iPhone, iPad y Mac interesados en una app de restauración de fotos sin conexión que quieren saber qué confirman las fuentes, qué solo afirma el desarrollador y cuándo se actualizó por última vez.',
@@ -667,9 +691,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Enfoca e ilumina fotos y aplica estilos de boceto, óleo y «La noche estrellada».',
           'Solo para dispositivos Apple, a través de la App Store.',
           'La etiqueta de privacidad de la App Store indica que no se recopilan datos; Apple señala que no ha verificado esa información.',
-          'Versión 1.1.0 (estado de la ficha el 16 de octubre de 2026).',
+          'Versión 1.1.0 (estado de la ficha el 15 de diciembre de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -791,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde conseguirla': 'No publicado',
           },
         ],
-        note: 'Versión verificada el 16 de octubre de 2026: 1.1.0, actualizada por última vez el 20 de febrero de 2026; la descarga ocupa 34.9 MB y la app es gratuita de instalar.',
+        note: 'Versión verificada el 15 de diciembre de 2026: 1.1.0, actualizada por última vez el 20 de febrero de 2026; la descarga ocupa 34.9 MB y la app es gratuita de instalar.',
       },
       features: {
         id: 'key-features',
@@ -874,6 +898,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cómo se compara con Real-ESRGAN?',
             a: 'Real-ESRGAN es un escalador de código abierto que se ejecuta en un ordenador, mientras que pcAI Photo Retouch es una app de código cerrado para iPhone y Mac que además aplica estilos artísticos; las fuentes no permiten comparar la calidad.',
           },
+          {
+            q: '¿Se sigue actualizando pcAI Photo Retouch?',
+            a: 'Según la ficha de la App Store, no: al comprobarla el 15 de diciembre de 2026, la versión más reciente seguía siendo la 1.1.0 del 20 de febrero de 2026, de hace casi diez meses. Antes salieron la 1.0.0 (27 de agosto de 2025), la 1.0.1 (3 de septiembre de 2025) y la 1.0.2 (4 de noviembre de 2025). Revisa el historial de versiones antes de depender de la app.',
+          },
+          {
+            q: '¿Qué compra integrada desbloquea cada función?',
+            a: 'Las fuentes no lo indican. La ficha nombra Pro Light, Pro Infinity y Starry Night Style como compras integradas y menciona por separado funciones de suscripción para compartir y exportar en varios tamaños; la ficha japonesa dice «Subscriptions auto-renew» sin marcar ninguna de las tres compras como suscripción. Pregunta al desarrollador a través de la [página de soporte](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html) antes de comprar.',
+          },
+          {
+            q: '¿Cómo puedo comprobar por mi cuenta que funciona sin conexión?',
+            a: 'El desarrollador afirma que la app funciona sin conexión a internet. Puedes activar el modo avión antes de abrir una foto y ver si la restauración sigue funcionando. PromptQuorum no ha hecho esta prueba, y además solo demostraría que el procesamiento funciona sin conexión, no qué hace la app con los datos cuando hay conexión.',
+          },
         ],
       },
       verdict: {
@@ -906,14 +942,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-fr.webp',
     title: 'Test de pcAI Photo Retouch : restauration de photos et styles artistiques hors ligne sur iPhone et Mac',
     seoTitle: 'Test de pcAI Photo Retouch : appli photo avec IA locale',
-    intro: 'pcAI Photo Retouch est une application de retouche photo pour iPhone, iPad, Mac et Apple Vision qui restaure les vieilles photos et applique des styles croquis, peinture à l\'huile et « La Nuit étoilée » de Van Gogh, avec un modèle d\'IA qui, selon son développeur, s\'exécute entièrement sur l\'appareil. Elle est publiée sur l\'App Store par [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Ce test repose sur la fiche de l\'App Store et sur les pages du développeur, consultées le 16 octobre 2026 ; PromptQuorum n\'a pas testé l\'application.',
+    intro: 'pcAI Photo Retouch est une application de retouche photo pour iPhone, iPad, Mac et Apple Vision qui restaure les vieilles photos et applique des styles croquis, peinture à l\'huile et « La Nuit étoilée » de Van Gogh, avec un modèle d\'IA qui, selon son développeur, s\'exécute entièrement sur l\'appareil. Elle est publiée sur l\'App Store par [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Ce test repose sur la fiche de l\'App Store et sur les pages du développeur, consultées le 15 décembre 2026 ; PromptQuorum n\'a pas testé l\'application.',
     metaDescription: 'Test de pcAI Photo Retouch : appli iPhone et Mac qui restaure les vieilles photos avec une IA locale. Sans mise à jour depuis février 2026, non testée.',
     twitterDescription: 'Test de pcAI Photo Retouch : restauration de photos et styles artistiques sur iPhone et Mac avec une IA sur l\'appareil. Gratuite à installer, achats intégrés, sans mise à jour depuis février 2026, non testée.',
     audience: 'Utilisateurs d\'iPhone, d\'iPad et de Mac curieux d\'une appli de restauration de photos hors ligne, qui veulent savoir ce que confirment les sources, ce que le développeur affirme seulement et depuis quand l\'appli n\'a pas été mise à jour.',
@@ -941,9 +977,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Accentue et éclaircit les photos et applique des styles croquis, peinture à l\'huile et « La Nuit étoilée ».',
           'Appareils Apple uniquement, via l\'App Store.',
           'L\'étiquette de confidentialité de l\'App Store indique qu\'aucune donnée n\'est collectée ; Apple précise ne pas avoir vérifié cette information.',
-          'Version 1.1.0 (état de la fiche au 16 octobre 2026).',
+          'Version 1.1.0 (état de la fiche au 15 décembre 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1065,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': 'Non publié',
           },
         ],
-        note: 'Version vérifiée le 16 octobre 2026 : 1.1.0, mise à jour pour la dernière fois le 20 février 2026 ; le téléchargement pèse 34.9 Mo et l\'application est gratuite à installer.',
+        note: 'Version vérifiée le 15 décembre 2026 : 1.1.0, mise à jour pour la dernière fois le 20 février 2026 ; le téléchargement pèse 34.9 Mo et l\'application est gratuite à installer.',
       },
       features: {
         id: 'key-features',
@@ -1148,6 +1184,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Comment se compare-t-elle à Real-ESRGAN ?',
             a: 'Real-ESRGAN est un outil d\'agrandissement open source exécuté sur ordinateur, tandis que pcAI Photo Retouch est une application iPhone et Mac à code fermé qui applique en plus des styles artistiques ; les sources ne permettent pas de comparer la qualité.',
           },
+          {
+            q: 'pcAI Photo Retouch est-elle encore mise à jour ?',
+            a: 'D\'après la fiche App Store, non : lors de la vérification du 15 décembre 2026, la dernière version restait la 1.1.0 du 20 février 2026, soit près de dix mois plus tôt. Les versions précédentes sont la 1.0.0 (27 août 2025), la 1.0.1 (3 septembre 2025) et la 1.0.2 (4 novembre 2025). Consultez l\'historique des versions avant de vous fier à l\'application.',
+          },
+          {
+            q: 'Quel achat intégré débloque quelle fonction ?',
+            a: 'Les sources ne le disent pas. La fiche nomme Pro Light, Pro Infinity et Starry Night Style comme achats intégrés et mentionne séparément des fonctions d\'abonnement pour le partage et l\'export en plusieurs tailles ; la fiche japonaise indique « Subscriptions auto-renew » sans désigner l\'un des trois achats comme un abonnement. Interrogez le développeur via la [page d\'assistance](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html) avant d\'acheter.',
+          },
+          {
+            q: 'Comment vérifier soi-même l\'affirmation du fonctionnement hors ligne ?',
+            a: 'Le développeur indique que l\'application fonctionne sans connexion internet. Vous pouvez activer le mode avion avant d\'ouvrir une photo et voir si la restauration fonctionne encore. PromptQuorum n\'a pas réalisé ce test ; il montrerait seulement que le traitement fonctionne hors ligne, pas ce que l\'application fait des données lorsqu\'elle est connectée.',
+          },
         ],
       },
       verdict: {
@@ -1180,14 +1228,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-ja.webp',
     title: 'pcAI Photo Retouchレビュー:iPhoneとMacでオフライン写真修復とアートスタイル',
-    seoTitle: 'pcAI Photo Retouchレビュー:端末内AIの写真アプリ',
-    intro: 'pcAI Photo Retouchは、iPhone、iPad、Mac、Apple Vision向けの写真編集アプリです。古い写真を修復し、スケッチ、油絵、ゴッホ「星月夜」風のスタイルを適用します。開発元によると、AIモデルは完全に端末内で動作します。App Storeでの公開元は[维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)です。このレビューはApp Storeの掲載内容と開発元自身のページに基づいており、確認日は2026年10月16日です。PromptQuorumはアプリを実際には試していません。',
+    seoTitle: 'pcAI Photo Retouchレビュー:端末内AI写真',
+    intro: 'pcAI Photo Retouchは、iPhone、iPad、Mac、Apple Vision向けの写真編集アプリです。古い写真を修復し、スケッチ、油絵、ゴッホ「星月夜」風のスタイルを適用します。開発元によると、AIモデルは完全に端末内で動作します。App Storeでの公開元は[维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)です。このレビューはApp Storeの掲載内容と開発元自身のページに基づいており、確認日は2026年12月15日です。PromptQuorumはアプリを実際には試していません。',
     metaDescription: 'pcAI Photo Retouchのレビュー。端末内AIで古い写真を修復する、無料でインストールできるiPhone・Mac向けアプリ。2026年2月以降は更新なし、未検証。',
     twitterDescription: 'pcAI Photo Retouchのレビュー。端末内AIによるiPhone・Macの写真修復とアートスタイル。無料インストール、アプリ内課金あり、2026年2月以降は更新なし、未検証。',
     audience: 'オフラインで使える写真修復アプリに関心があるiPhone・iPad・Macユーザーで、情報源が確認していること、開発元が主張しているだけのこと、最終更新がいつかを知りたい方。',
@@ -1215,9 +1263,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '写真をシャープにして明るくし、スケッチ・油絵・「星月夜」風のスタイルを適用できます。',
           'Apple製デバイス専用で、App Storeで配布されています。',
           'App Storeのプライバシー表示は「データ収集なし」ですが、Appleはこの情報を確認していないと注記しています。',
-          'バージョン1.1.0(2026年10月16日時点の掲載内容)。',
+          'バージョン1.1.0(2026年12月15日時点の掲載内容)。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1337,7 +1385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '非公開',
           },
         ],
-        note: '2026年10月16日に確認したバージョン:1.1.0、最終更新は2026年2月20日。ダウンロードサイズは34.9 MBで、インストールは無料です。',
+        note: '2026年12月15日に確認したバージョン:1.1.0、最終更新は2026年2月20日。ダウンロードサイズは34.9 MBで、インストールは無料です。',
       },
       features: {
         id: 'key-features',
@@ -1418,6 +1466,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Real-ESRGANとはどう違いますか?',
             a: 'Real-ESRGANはパソコンで動かすオープンソースのアップスケーラーです。pcAI Photo Retouchはクローズドソースのアプリで、iPhoneとMacで動作し、アートスタイルも適用できます。品質の比較は、情報源からはできません。',
           },
+          {
+            q: 'pcAI Photo Retouchは今も更新されていますか?',
+            a: 'App Storeの掲載情報によると、更新されていません。2026年12月15日の確認時点でも最新版は2026年2月20日のバージョン1.1.0で、約10か月前のものです。それ以前は1.0.0(2025年8月27日)、1.0.1(2025年9月3日)、1.0.2(2025年11月4日)でした。ご利用の前にバージョン履歴をご確認ください。',
+          },
+          {
+            q: 'どのアプリ内課金でどの機能が使えますか?',
+            a: '情報源からは分かりません。掲載情報ではPro Light、Pro Infinity、Starry Night Styleがアプリ内課金として挙げられ、共有や複数サイズでの書き出しはサブスクリプション機能として別に説明されています。日本のストアの説明には「Subscriptions auto-renew」とありますが、3つの課金のどれがサブスクリプションかは示されていません。購入前に[サポートページ](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html)から開発元にご確認ください。',
+          },
+          {
+            q: 'オフラインで動作するという説明を自分で確かめるには?',
+            a: '開発元は、インターネット接続なしで動作すると説明しています。写真を開く前に機内モードをオンにして、修復が動くかを確認できます。PromptQuorumはこの確認を行っていません。また、この方法で分かるのはオフラインでも処理が動くことだけで、接続中にアプリがデータをどう扱うかは分かりません。',
+          },
         ],
       },
       verdict: {
@@ -1450,14 +1510,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-pt.webp',
     title: 'Análise do pcAI Photo Retouch: restauração de fotos e estilos artísticos offline no iPhone e no Mac',
     seoTitle: 'Análise do pcAI Photo Retouch: app de fotos com IA local',
-    intro: 'O pcAI Photo Retouch é um app de edição de fotos para iPhone, iPad, Mac e Apple Vision que restaura fotos antigas e aplica estilos de esboço, pintura a óleo e «A Noite Estrelada» de Van Gogh, usando um modelo de IA que, segundo o desenvolvedor, roda inteiramente no aparelho. Ele é publicado na App Store por [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Esta análise se baseia na página da App Store e nas páginas do próprio desenvolvedor, consultadas em 16 de outubro de 2026; a PromptQuorum não testou o app.',
+    intro: 'O pcAI Photo Retouch é um app de edição de fotos para iPhone, iPad, Mac e Apple Vision que restaura fotos antigas e aplica estilos de esboço, pintura a óleo e «A Noite Estrelada» de Van Gogh, usando um modelo de IA que, segundo o desenvolvedor, roda inteiramente no aparelho. Ele é publicado na App Store por [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). Esta análise se baseia na página da App Store e nas páginas do próprio desenvolvedor, consultadas em 15 de dezembro de 2026; a PromptQuorum não testou o app.',
     metaDescription: 'Análise do pcAI Photo Retouch: app para iPhone e Mac que restaura fotos antigas com IA no aparelho. Sem atualização desde fevereiro de 2026, não testado.',
     twitterDescription: 'Análise do pcAI Photo Retouch: restauração de fotos e estilos artísticos no iPhone e no Mac com IA no aparelho. Gratuito para instalar, compras no app, sem atualização desde fevereiro de 2026, não testado.',
     audience: 'Donos de iPhone, iPad e Mac curiosos sobre um app de restauração de fotos offline, que querem saber o que as fontes confirmam, o que o desenvolvedor apenas afirma e há quanto tempo o app não é atualizado.',
@@ -1485,9 +1545,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aumenta a nitidez e o brilho das fotos e aplica estilos de esboço, pintura a óleo e «A Noite Estrelada».',
           'Somente em dispositivos Apple, pela App Store.',
           'O rótulo de privacidade da App Store informa que nenhum dado é coletado; a Apple observa que não verificou essa informação.',
-          'Versão 1.1.0 (estado da página em 16 de outubro de 2026).',
+          'Versão 1.1.0 (estado da página em 15 de dezembro de 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1609,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': 'Não publicado',
           },
         ],
-        note: 'Versão verificada em 16 de outubro de 2026: 1.1.0, atualizada pela última vez em 20 de fevereiro de 2026; o download tem 34.9 MB e o app é gratuito para instalar.',
+        note: 'Versão verificada em 15 de dezembro de 2026: 1.1.0, atualizada pela última vez em 20 de fevereiro de 2026; o download tem 34.9 MB e o app é gratuito para instalar.',
       },
       features: {
         id: 'key-features',
@@ -1692,6 +1752,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Como ele se compara ao Real-ESRGAN?',
             a: 'O Real-ESRGAN é um ampliador de código aberto executado em um computador, enquanto o pcAI Photo Retouch é um app de código fechado para iPhone e Mac que também aplica estilos artísticos; as fontes não permitem comparar a qualidade.',
           },
+          {
+            q: 'O pcAI Photo Retouch ainda recebe atualizações?',
+            a: 'Segundo a página da App Store, não: na verificação de 15 de dezembro de 2026, a versão mais recente continuava sendo a 1.1.0, de 20 de fevereiro de 2026, quase dez meses antes. As anteriores foram a 1.0.0 (27 de agosto de 2025), a 1.0.1 (3 de setembro de 2025) e a 1.0.2 (4 de novembro de 2025). Confira o histórico de versões antes de depender do app.',
+          },
+          {
+            q: 'Qual compra no app libera qual recurso?',
+            a: 'As fontes não informam. A página cita Pro Light, Pro Infinity e Starry Night Style como compras no app e menciona separadamente recursos de assinatura para compartilhar e exportar em vários tamanhos; a página japonesa diz “Subscriptions auto-renew” sem indicar qual das três compras é uma assinatura. Pergunte ao desenvolvedor pela [página de suporte](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html) antes de comprar.',
+          },
+          {
+            q: 'Como posso conferir por conta própria que funciona offline?',
+            a: 'O desenvolvedor afirma que o app funciona sem conexão com a internet. Você pode ativar o modo avião antes de abrir uma foto e ver se a restauração ainda roda. O PromptQuorum não fez esse teste, e ele só mostraria que o processamento funciona offline, não o que o app faz com os dados quando há conexão.',
+          },
         ],
       },
       verdict: {
@@ -1724,14 +1796,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-ar.webp',
     title: 'مراجعة pcAI Photo Retouch: ترميم الصور وأنماط فنية دون اتصال على iPhone وMac',
     seoTitle: 'مراجعة pcAI Photo Retouch: تطبيق صور بذكاء على الجهاز',
-    intro: 'pcAI Photo Retouch تطبيق لتحرير الصور على iPhone وiPad وMac وApple Vision، يرمّم الصور القديمة ويطبّق أنماط الرسم بالقلم والزيت و«الليلة المرصعة بالنجوم» لفان غوغ، بنموذج ذكاء اصطناعي يقول مطوّره إنه يعمل بالكامل على الجهاز. ينشره في App Store الناشر [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). تستند هذه المراجعة إلى صفحة التطبيق في App Store وإلى صفحات المطوّر نفسه، وقد جرى التحقق منها في 16 أكتوبر 2026؛ ولم تجرّب PromptQuorum التطبيق عمليًا.',
+    intro: 'pcAI Photo Retouch تطبيق لتحرير الصور على iPhone وiPad وMac وApple Vision، يرمّم الصور القديمة ويطبّق أنماط الرسم بالقلم والزيت و«الليلة المرصعة بالنجوم» لفان غوغ، بنموذج ذكاء اصطناعي يقول مطوّره إنه يعمل بالكامل على الجهاز. ينشره في App Store الناشر [维 艾 (Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html). تستند هذه المراجعة إلى صفحة التطبيق في App Store وإلى صفحات المطوّر نفسه، وقد جرى التحقق منها في 15 ديسمبر 2026؛ ولم تجرّب PromptQuorum التطبيق عمليًا.',
     metaDescription: 'مراجعة pcAI Photo Retouch: تطبيق iPhone وMac مجاني التثبيت يرمّم الصور القديمة بذكاء اصطناعي على الجهاز. لا تحديث منذ فبراير 2026 وغير مُختبَر.',
     twitterDescription: 'مراجعة pcAI Photo Retouch: ترميم الصور وأنماط فنية على iPhone وMac بذكاء اصطناعي على الجهاز. مجاني التثبيت مع مشتريات داخل التطبيق، دون تحديث منذ فبراير 2026 وغير مُختبَر بعد.',
     audience: 'مستخدمو iPhone وiPad وMac المهتمون بتطبيق ترميم صور يعمل دون اتصال، ويريدون معرفة ما تؤكده المصادر وما يكتفي المطوّر بادعائه ومدى حداثة آخر تحديث للتطبيق.',
@@ -1759,9 +1831,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يزيد حدّة الصور وسطوعها ويطبّق أنماط الرسم بالقلم والزيت و«الليلة المرصعة بالنجوم».',
           'لأجهزة Apple فقط، ويُوزَّع عبر App Store.',
           'تشير بطاقة الخصوصية في App Store إلى أنه لا تُجمع أي بيانات، وتنبّه Apple إلى أنها لم تتحقق من ذلك.',
-          'الإصدار 1.1.0 (حالة الصفحة في 16 أكتوبر 2026).',
+          'الإصدار 1.1.0 (حالة الصفحة في 15 ديسمبر 2026).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1883,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': 'غير منشورة',
           },
         ],
-        note: 'الإصدار الذي جرى التحقق منه في 16 أكتوبر 2026: 1.1.0، وآخر تحديث له في 20 فبراير 2026؛ حجم التنزيل 34.9 MB والتثبيت مجاني.',
+        note: 'الإصدار الذي جرى التحقق منه في 15 ديسمبر 2026: 1.1.0، وآخر تحديث له في 20 فبراير 2026؛ حجم التنزيل 34.9 MB والتثبيت مجاني.',
       },
       features: {
         id: 'key-features',
@@ -1966,6 +2038,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف يقارن بـ Real-ESRGAN؟',
             a: 'Real-ESRGAN أداة مفتوحة المصدر لتكبير الصور تعمل على الحاسوب، أما pcAI Photo Retouch فتطبيق مغلق المصدر لأجهزة iPhone وMac ويطبّق كذلك أنماطًا فنية؛ ولا تتيح المصادر مقارنة الجودة.',
           },
+          {
+            q: 'هل لا يزال pcAI Photo Retouch يتلقى تحديثات؟',
+            a: 'بحسب صفحة App Store، لا: عند التحقق في 15 ديسمبر 2026 ظل أحدث إصدار هو 1.1.0 الصادر في 20 فبراير 2026، أي قبل نحو عشرة أشهر. وسبقته الإصدارات 1.0.0 (27 أغسطس 2025) و1.0.1 (3 سبتمبر 2025) و1.0.2 (4 نوفمبر 2025). راجع سجل الإصدارات قبل الاعتماد على التطبيق.',
+          },
+          {
+            q: 'أي عملية شراء داخل التطبيق تفتح أي ميزة؟',
+            a: 'لا تذكر المصادر ذلك. تسرد الصفحة Pro Light وPro Infinity وStarry Night Style كمشتريات داخل التطبيق، وتذكر على نحو منفصل ميزات اشتراك للمشاركة والتصدير بأحجام متعددة؛ وتكتب الصفحة اليابانية «Subscriptions auto-renew» دون أن تحدد أيًّا من المشتريات الثلاث اشتراكًا. اسأل المطوّر عبر [صفحة الدعم](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html) قبل الشراء.',
+          },
+          {
+            q: 'كيف أتحقق بنفسي من أن التطبيق يعمل دون اتصال؟',
+            a: 'يذكر المطوّر أن التطبيق يعمل دون اتصال بالإنترنت. يمكنك تفعيل وضع الطيران قبل فتح صورة ومعرفة هل لا يزال الترميم يعمل. لم يجرِ PromptQuorum هذا الاختبار، وهو لن يبيّن إلا أن المعالجة تعمل دون اتصال، لا ما يفعله التطبيق بالبيانات عند وجود اتصال.',
+          },
         ],
       },
       verdict: {
@@ -1998,14 +2082,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-zh.webp',
     title: 'pcAI Photo Retouch评测:iPhone和Mac上的离线照片修复与艺术风格',
     seoTitle: 'pcAI Photo Retouch评测:设备端AI照片应用',
-    intro: 'pcAI Photo Retouch是一款面向iPhone、iPad、Mac和Apple Vision的照片编辑应用,可修复老照片并应用素描、油画和梵高《星月夜》风格,开发者称其AI模型完全在设备上运行。它由[维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)在App Store发布。本评测基于App Store页面和开发者自己的网页,核查日期为2026年10月16日;PromptQuorum没有实际测试这款应用。',
+    intro: 'pcAI Photo Retouch是一款面向iPhone、iPad、Mac和Apple Vision的照片编辑应用,可修复老照片并应用素描、油画和梵高《星月夜》风格,开发者称其AI模型完全在设备上运行。它由[维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)在App Store发布。本评测基于App Store页面和开发者自己的网页,核查日期为2026年12月15日;PromptQuorum没有实际测试这款应用。',
     metaDescription: 'pcAI Photo Retouch评测:可免费安装的iPhone和Mac应用,用设备端AI修复老照片并应用艺术风格。2026年2月起未更新,尚未经过实际测试。',
     twitterDescription: 'pcAI Photo Retouch评测:iPhone和Mac上基于设备端AI的照片修复与艺术风格。免费安装、含应用内购买,2026年2月起未更新,尚未测试。',
     audience: '对离线照片修复应用感兴趣的iPhone、iPad和Mac用户,想了解信息来源确认了什么、开发者只是声称了什么,以及应用最近一次更新是什么时候。',
@@ -2033,9 +2117,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可锐化并提亮照片,并应用素描、油画和《星月夜》风格。',
           '仅限苹果设备,通过App Store获取。',
           'App Store隐私标签显示不收集数据;苹果注明未核实这一信息。',
-          '版本1.1.0(2026年10月16日的页面状态)。',
+          '版本1.1.0(2026年12月15日的页面状态)。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2155,7 +2239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取途径': '未公开',
           },
         ],
-        note: '2026年10月16日核实的版本:1.1.0,最近一次更新为2026年2月20日;下载大小为34.9 MB,安装免费。',
+        note: '2026年12月15日核实的版本:1.1.0,最近一次更新为2026年2月20日;下载大小为34.9 MB,安装免费。',
       },
       features: {
         id: 'key-features',
@@ -2236,6 +2320,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '它和Real-ESRGAN相比如何?',
             a: 'Real-ESRGAN是在电脑上运行的开源放大工具,而pcAI Photo Retouch是面向iPhone和Mac的闭源应用,还能应用艺术风格;根据现有来源无法比较两者的画质。',
           },
+          {
+            q: 'pcAI Photo Retouch还在更新吗?',
+            a: '根据App Store页面,没有。2026年12月15日核查时,最新版本仍是2026年2月20日发布的1.1.0,距今将近十个月。此前的版本为1.0.0(2025年8月27日)、1.0.1(2025年9月3日)和1.0.2(2025年11月4日)。在依赖该应用之前,请先查看版本历史。',
+          },
+          {
+            q: '哪项应用内购买对应哪些功能?',
+            a: '现有来源没有说明。页面将Pro Light、Pro Infinity和Starry Night Style列为应用内购买,并另外提到用于分享和多尺寸导出的订阅功能;日本商店的页面写有“Subscriptions auto-renew”,但没有标明三项购买中哪一项是订阅。购买前请通过[支持页面](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html)向开发者咨询。',
+          },
+          {
+            q: '如何自己验证“离线可用”的说法?',
+            a: '开发者称该应用无需联网即可使用。你可以在打开照片前先开启飞行模式,看修复功能是否仍能运行。PromptQuorum没有做过这项测试;而且它只能说明处理可以离线进行,无法说明联网时应用如何处理数据。',
+          },
         ],
       },
       verdict: {
@@ -2268,14 +2364,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-16',
-    dateModified: '2026-10-16',
-    next_refresh_due: '2027-04-16',
+    dateModified: '2026-12-15',
+    next_refresh_due: '2027-06-15',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/pcai-photo-retouch-review-hero-ko.webp',
     title: 'pcAI Photo Retouch 리뷰: iPhone·Mac의 오프라인 사진 복원과 아트 스타일',
     seoTitle: 'pcAI Photo Retouch 리뷰: 기기 내 AI 사진 앱',
-    intro: 'pcAI Photo Retouch는 iPhone, iPad, Mac, Apple Vision용 사진 편집 앱으로, 오래된 사진을 복원하고 스케치, 유화, 반 고흐의 「별이 빛나는 밤」 스타일을 적용합니다. 개발자는 AI 모델이 전적으로 기기에서 실행된다고 밝힙니다. App Store 게시자는 [维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)입니다. 이 리뷰는 App Store 등록 정보와 개발자의 자체 페이지를 바탕으로 하며 확인일은 2026년 10월 16일입니다. PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
+    intro: 'pcAI Photo Retouch는 iPhone, iPad, Mac, Apple Vision용 사진 편집 앱으로, 오래된 사진을 복원하고 스케치, 유화, 반 고흐의 「별이 빛나는 밤」 스타일을 적용합니다. 개발자는 AI 모델이 전적으로 기기에서 실행된다고 밝힙니다. App Store 게시자는 [维 艾(Wei Ai)](https://apps.h53d.xyz/apps/pcai-photo-retouch/detail.html)입니다. 이 리뷰는 App Store 등록 정보와 개발자의 자체 페이지를 바탕으로 하며 확인일은 2026년 12월 15일입니다. PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
     metaDescription: 'pcAI Photo Retouch 리뷰. 기기 내 AI로 오래된 사진을 복원하는 무료 설치 iPhone·Mac 앱. 2026년 2월 이후 업데이트 없음, 미검증.',
     twitterDescription: 'pcAI Photo Retouch 리뷰. 기기 내 AI로 iPhone·Mac에서 사진 복원과 아트 스타일을 제공합니다. 무료 설치, 인앱 구매, 2026년 2월 이후 업데이트 없음, 미검증.',
     audience: '오프라인 사진 복원 앱에 관심이 있는 iPhone, iPad, Mac 사용자 중 출처가 확인한 내용, 개발자가 주장만 하는 내용, 앱이 마지막으로 업데이트된 시점을 알고 싶은 분.',
@@ -2303,9 +2399,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '사진을 선명하게 하고 밝게 하며, 스케치·유화·「별이 빛나는 밤」 스타일을 적용합니다.',
           'Apple 기기 전용이며 App Store로 배포됩니다.',
           'App Store 개인정보 라벨에는 수집하는 데이터가 없다고 표시되어 있으며, Apple은 이 정보를 확인하지 않았다고 밝힙니다.',
-          '버전 1.1.0(2026년 10월 16일 기준 등록 정보).',
+          '버전 1.1.0(2026년 12월 15일 기준 등록 정보).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2425,7 +2521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '공개되지 않음',
           },
         ],
-        note: '2026년 10월 16일에 확인한 버전: 1.1.0, 마지막 업데이트는 2026년 2월 20일입니다. 다운로드 크기는 34.9 MB이며 설치는 무료입니다.',
+        note: '2026년 12월 15일에 확인한 버전: 1.1.0, 마지막 업데이트는 2026년 2월 20일입니다. 다운로드 크기는 34.9 MB이며 설치는 무료입니다.',
       },
       features: {
         id: 'key-features',
@@ -2505,6 +2601,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Real-ESRGAN과는 어떻게 다릅니까?',
             a: 'Real-ESRGAN은 컴퓨터에서 실행하는 오픈소스 업스케일러이고, pcAI Photo Retouch는 아트 스타일도 적용하는 iPhone·Mac용 클로즈드 소스 앱입니다. 출처만으로는 품질을 비교할 수 없습니다.',
+          },
+          {
+            q: 'pcAI Photo Retouch는 지금도 업데이트되고 있습니까?',
+            a: 'App Store 등록 정보에 따르면 그렇지 않습니다. 2026년 12월 15일 확인 시점에도 최신 버전은 2026년 2월 20일의 1.1.0이었으며, 약 10개월 전입니다. 이전 버전은 1.0.0(2025년 8월 27일), 1.0.1(2025년 9월 3일), 1.0.2(2025년 11월 4일)였습니다. 앱을 이용하기 전에 버전 기록을 확인하시기 바랍니다.',
+          },
+          {
+            q: '어떤 인앱 구매로 어떤 기능을 쓸 수 있습니까?',
+            a: '출처에는 나와 있지 않습니다. 등록 정보에는 Pro Light, Pro Infinity, Starry Night Style이 인앱 구매로 나열되어 있고, 공유와 여러 크기 내보내기는 구독 기능으로 따로 언급됩니다. 일본 스토어 설명에는 "Subscriptions auto-renew"라고 되어 있으나 세 가지 구매 중 어느 것이 구독인지는 표시되어 있지 않습니다. 구매 전에 [지원 페이지](https://apps.h53d.xyz/apps/pcai-photo-retouch/support.html)를 통해 개발자에게 문의하시기 바랍니다.',
+          },
+          {
+            q: '오프라인 작동이라는 설명을 직접 확인하려면 어떻게 합니까?',
+            a: '개발자는 앱이 인터넷 연결 없이 작동한다고 밝힙니다. 사진을 열기 전에 비행기 모드를 켜고 복원이 여전히 실행되는지 확인할 수 있습니다. PromptQuorum은 이 테스트를 하지 않았으며, 이 방법으로는 처리가 오프라인에서 작동한다는 것만 알 수 있고 연결된 상태에서 앱이 데이터를 어떻게 다루는지는 알 수 없습니다.',
           },
         ],
       },
