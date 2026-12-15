@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, mcp: true, vscode: true, jetbrains: true, agentMode: true, multiAgent: true, toolCalling: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-26', // GitHub release v4.1.28, read 2026-12-12
+  lastUpstreamUpdate: '2026-12-13', // GitHub main commit 2026-12-13 (latest release v4.1.28 on 2026-11-26), read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/cline/cline',
 }

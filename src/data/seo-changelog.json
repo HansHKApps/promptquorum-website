@@ -106399,6 +106399,41 @@
     "deployedAt": null
   },
   {
+    "id": "749905c7-a451-466e-9477-6c74268eabe0",
+    "slug": "/power-local-llm/spiritbox-ultimate-review",
+    "date": "2026-12-15T18:22:40.003Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SpiritBox Ultimate Review: Windows Early Access R6",
+        "new": "SpiritBox Ultimate Review: Windows Early Access R7"
+      },
+      {
+        "field": "title",
+        "old": "SpiritBox Ultimate Review: Windows Early Access for LM Studio Users",
+        "new": "SpiritBox Ultimate Review: Windows Early Access Local AI App"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Windows Early Access app for LM Studio users ... Needs Docker",
+        "new": "Windows Early Access app with Guides, saved chats and spoken replies. Bundled engine, LM Studio optional"
+      }
+    ],
+    "reason": "Full refresh to 1.12.14 / R7.14-rc1 (bundled engine primary, LM Studio optional); data-free meta review, GSC too thin (21 impressions in 90 days across 9 locales)",
+    "queries": [
+      "spiritbox review",
+      "lm studio presets"
+    ],
+    "baseline": {
+      "position": 12.5,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-17..2026-12-15 (en, 90d)"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "8650193e-46e7-4df9-9392-a497357f4500",
     "slug": "/power-local-llm/ollama-review",
     "date": "2026-12-15T18:17:21.611Z",
@@ -106932,6 +106967,98 @@
       "clicks": 0,
       "ctr": 0,
       "period": "2026-09-17..2026-12-15 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7b3be401-23db-428e-a6ef-33831a8b47dd",
+    "slug": "/power-local-llm/koboldcpp-review",
+    "date": "2026-12-15T18:42:18.802Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs",
+        "new": "14 FAQs (+default address/API, fake sites)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-15 (data-free for meta: GSC queries are brand/typo/exe/download, already covered, title+meta NO CHANGE). Added API/integrations section + 2 FAQs (default address, fake sites); v1.124.2 -> v1.126.2; GSC 28d: 8,934 impr, 15 clicks, pos 8.6.",
+    "queries": [
+      "koboldcpp.exe",
+      "what is koboldcpp",
+      "download koboldcpp",
+      "koboldcpp_nocuda.exe"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 8934,
+      "clicks": 15,
+      "ctr": 0.0016789791806581598,
+      "period": "28d to 2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "458a96ff-6076-43a4-a89d-97e10d88241b",
+    "slug": "/power-local-llm/best-ai-coding-tools-comparison-2026",
+    "date": "2026-12-15T18:47:46.341Z",
+    "fields": [
+      {
+        "field": "title+meta+body",
+        "old": "Best AI Coding Tools Compared 2026: Cursor vs Continue.dev",
+        "new": "Best AI Coding Tools Compared 2026: Cline, Cursor, Copilot"
+      }
+    ],
+    "queries": [
+      "ai coding agent 2026, best llm for autocomplete, continue.dev alternative, use local llm with cursor"
+    ],
+    "baseline": {
+      "position": 12.85,
+      "impressions": 497,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-18..2026-12-15"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8e4a1d9e-729b-4b77-bdb3-4d8facf4c069",
+    "slug": "/power-local-llm/enclave-ai-review",
+    "date": "2026-12-15T18:36:41.812Z",
+    "fields": [
+      {
+        "field": "seoTitle (en)",
+        "old": "Enclave AI Review: On-Device AI Assistant",
+        "new": "Enclave AI Review: Local AI App for iPhone, iPad, Mac"
+      },
+      {
+        "field": "metaDescription (en)",
+        "old": "163 chars (over budget)",
+        "new": "Enclave AI runs open-source models offline on iPhone, iPad and Mac with no account. Free Local plan, optional Pro cloud models, privacy and device limits."
+      },
+      {
+        "field": "seoTitle/metaDescription (de,fr,es,ja,zh,pt,ar,ko)",
+        "old": "over/under length budgets in 12 fields",
+        "new": "all within locale budgets"
+      },
+      {
+        "field": "faqs (all 9)",
+        "old": "8 FAQs",
+        "new": "10 FAQs (Is it free? Android?)"
+      }
+    ],
+    "reason": "Full refresh to v1.79.0 (GSC EN 28d: 833 impressions, 2 clicks, pos 7.98; queries are brand-name head queries, so Step 0.5 competitor check not applicable). EN meta aligned to brand queries; all 9 locales fixed to meta length budgets (data-free review for non-EN, no locale had 3+ target queries); 2 FAQs added (free, Android)",
+    "queries": [
+      "enclave ai",
+      "enclave app",
+      "enclave local ai assistant",
+      "enclave ios"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 833,
+      "clicks": 2,
+      "ctr": 0.0024009603841536613,
+      "period": "28d to 2026-12-15"
     },
     "deployedAt": null
   }
