@@ -43,6 +43,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "shimmy-review",
+        "title": "Shimmy Review: A Single-Binary Rust Alternative to Ollama",
+        "url": "/power-local-llm/shimmy-review",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "turbo-fieldfare-review",
         "title": "TurboFieldfare Review: Running Gemma 4 26B-A4B in 2 GB of RAM",
         "url": "/power-local-llm/turbo-fieldfare-review",
@@ -70,14 +78,6 @@
         "slug": "little-coder-review",
         "title": "little-coder Review: A Coding Agent Harness for Small Local Models",
         "url": "/power-local-llm/little-coder-review",
-        "dateModified": "2026-12-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tina-review",
-        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
-        "url": "/power-local-llm/tina-review",
         "dateModified": "2026-12-14",
         "tier": "about"
       }
@@ -137,6 +137,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "shimmy-review",
+        "title": "Shimmy Review: A Single-Binary Rust Alternative to Ollama",
+        "url": "/power-local-llm/shimmy-review",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -156,14 +164,6 @@
         "slug": "mlxcel-review",
         "title": "mlxcel Review: Rust-Native MLX Inference Runtime",
         "url": "/power-local-llm/mlxcel-review",
-        "dateModified": "2026-12-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sidekick-review",
-        "title": "Sidekick Review: A Free, Native macOS Local AI Chat App",
-        "url": "/power-local-llm/sidekick-review",
         "dateModified": "2026-12-14",
         "tier": "about"
       }
@@ -3075,6 +3075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "longmemory-review",
+        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
+        "url": "/power-local-llm/longmemory-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "codegpt-review",
         "title": "CodeGPT Review: The 2.5M-Install VS Code AI Agent Extension",
         "url": "/power-local-llm/codegpt-review",
@@ -3112,17 +3120,9 @@
         "url": "/power-local-llm/cline-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pearai-review",
-        "title": "PearAI Review: The Free VS Code Fork With a Rocky Start",
-        "url": "/power-local-llm/pearai-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3891,14 +3891,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "flowise-ai-visual-workflow-builder-review",
-        "title": "Flowise Review: Visual LangChain Workflow Builder Is Discontinued",
-        "url": "/power-local-llm/flowise-ai-visual-workflow-builder-review",
-        "dateModified": "2026-12-13",
+        "slug": "longmemory-review",
+        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
+        "url": "/power-local-llm/longmemory-review",
+        "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Flowise": {
@@ -3961,6 +3961,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "longmemory-review",
+        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
+        "url": "/power-local-llm/longmemory-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "n8n-review",
         "title": "n8n Review: AI Workflow Automation With Local Ollama Support",
         "url": "/power-local-llm/n8n-review",
@@ -3976,7 +3984,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "Langflow": {
@@ -9416,6 +9424,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "longmemory-review",
+        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
+        "url": "/power-local-llm/longmemory-review",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-agent-framework-2026",
         "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
@@ -9461,14 +9477,6 @@
         "title": "Self-Hosted AI Starter Kit Review: n8n + Ollama + Qdrant in One Compose File",
         "url": "/power-local-llm/self-hosted-ai-starter-kit-review",
         "dateModified": "2026-11-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "longmemory-review",
-        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
-        "url": "/power-local-llm/longmemory-review",
-        "dateModified": "2026-09-19",
         "tier": "about"
       },
       {
@@ -13414,7 +13422,7 @@
         "slug": "lorax-review",
         "title": "LoRAX Review: Serving Thousands of LoRA Adapters on One GPU",
         "url": "/power-local-llm/lorax-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
     ],
@@ -14353,6 +14361,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lorax-review",
+        "title": "LoRAX Review: Serving Thousands of LoRA Adapters on One GPU",
+        "url": "/power-local-llm/lorax-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "shimmy-review",
+        "title": "Shimmy Review: A Single-Binary Rust Alternative to Ollama",
+        "url": "/power-local-llm/shimmy-review",
+        "dateModified": "2026-12-15",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "turbo-fieldfare-review",
         "title": "TurboFieldfare Review: Running Gemma 4 26B-A4B in 2 GB of RAM",
         "url": "/power-local-llm/turbo-fieldfare-review",
@@ -14365,22 +14389,6 @@
         "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
         "url": "/power-local-llm/dynamo-review",
         "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lorax-review",
-        "title": "LoRAX Review: Serving Thousands of LoRA Adapters on One GPU",
-        "url": "/power-local-llm/lorax-review",
-        "dateModified": "2026-09-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "shimmy-review",
-        "title": "Shimmy Review: A 5MB Rust Alternative to Ollama",
-        "url": "/power-local-llm/shimmy-review",
-        "dateModified": "2026-09-19",
         "tier": "mentioned"
       }
     ],
@@ -14432,7 +14440,7 @@
         "slug": "longmemory-review",
         "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
         "url": "/power-local-llm/longmemory-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
@@ -14454,7 +14462,7 @@
         "slug": "lorax-review",
         "title": "LoRAX Review: Serving Thousands of LoRA Adapters on One GPU",
         "url": "/power-local-llm/lorax-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
@@ -15226,9 +15234,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "shimmy-review",
-        "title": "Shimmy Review: A 5MB Rust Alternative to Ollama",
+        "title": "Shimmy Review: A Single-Binary Rust Alternative to Ollama",
         "url": "/power-local-llm/shimmy-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-15",
         "tier": "about"
       },
       {
