@@ -30,6 +30,34 @@ export function localeAndCluster(pathname: string): { locale: string; cluster: s
   return { locale: isLocale ? first : 'en', cluster: cluster || 'home' }
 }
 
+/** Round of the in-text button test; the report never mixes rounds. */
+export const INLINE_ROUND = 'r1'
+
+export interface InlineClickInfo {
+  /** 'device-card' = DeviceCard (any arm), 'button' = AffiliateLink */
+  element: 'device-card' | 'button'
+  /** true only when the clicked label actually named the shop */
+  shopShown?: boolean
+  /** host the click leads to */
+  shop: string
+  /** routing result: brand | contract | own | related | language | global | fixed (no country routing) | pending (country not loaded yet) */
+  shopRouteStep: string
+  visitorCountry?: string | null
+}
+/**
+ * Added 2026-12-16 (additive) on affiliate_click. Umami cannot join two properties, so pages in the test also send ONE composite value
+ * inline_combo = round|path|arm|element|shop_label|country|shop, which the report splits by locale, country, shop and element.
+ * Test clicks (?pqtest=1) send no inline_combo, so they never enter the report.
+ */
+export function inlineClickProps(info: InlineClickInfo, arm: string, path: string): Record<string, string> {
+  const shopLabel = info.shopShown ? 'on' : 'off'
+  const visitor = info.visitorCountry ?? 'unknown'
+  return {
+    inline_round: INLINE_ROUND, element: info.element, shop_label: shopLabel, shop: info.shop, shop_route_step: info.shopRouteStep, visitor_country: visitor,
+    ...(arm !== 'none' && !testClickProps().is_test ? { inline_combo: [INLINE_ROUND, path, arm, info.element, shopLabel, visitor, info.shop].join('|') } : {}),
+  }
+}
+
 /**
  * Test-click flag (Hans's own clicks, order 2026-12-06). Open any page once with ?pqtest=1 (stored in localStorage for this
  * browser) and every affiliate_click / aff_banner_click / askhans_link_click carries is_test = true, so the tile can separate or

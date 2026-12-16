@@ -1,4 +1,4 @@
-# In-text affiliate button test (designed 2026-12-15, built 2026-12-16)
+# In-text affiliate button test (designed and first shipped 2026-12-15; round 1 from 2026-12-16)
 
 Owner: Hans. Covers the inline buttons that fire `affiliate_click`. NOT the banner text/position test (`docs/affiliate-banner-text-position-test.md`, `aff_banner_*` events).
 
@@ -15,7 +15,7 @@ Umami: affiliate clicks fell from 258 (30 Nov to 6 Dec) to 107 (7 to 13 Dec); in
 
 The provider link is identical in every arm (local-language homepage, same rel). Only the look changes. Brands without a picture keep the purple button in every arm (their `button_format` stays `text`): read `button_format` next to the arm.
 
-**W3:** the owner's "Get a great offer" FAILED the risk gate on 2026-12-16 (EN+DE read: it promises an offer that does not exist on a plain provider homepage; DE "Tolles Angebot sichern" adds urgency; ZH "优惠" implies a discount). Fallback in use: "See your offer" in all 9 locales (`W3_FALLBACK = true` in `src/lib/inline-button-test.ts`). Residual note: "your offer" still implies something personal (MEDIUM); a plainer replacement would be "See current offers".
+**W3:** the owner's "Get a great offer" FAILED the risk gate on 2026-12-15 (EN+DE read: it promises an offer that does not exist on a plain provider homepage; DE "Tolles Angebot sichern" adds urgency; ZH "优惠" implies a discount). Fallback in use: "See your offer" in all 9 locales (`W3_FALLBACK = true` in `src/lib/inline-button-test.ts`). Residual note: "your offer" still implies something personal (MEDIUM); a plainer replacement would be "See current offers".
 
 Wording rules: bare action phrases, no price claim, no "best / cheap / lowest / only / guaranteed". Registers follow `docs/geo-translation.md` (DE Sie, FR vous, ES tu, PT voce, JA desu/masu label form, KO hapsyoche). The non-EN lines have NOT had a native-quality review (still open from the banner test).
 
@@ -48,5 +48,15 @@ Wording rules: bare action phrases, no price claim, no "best / cheap / lowest / 
 - Mac: `~/Key Folder HOS/tools/umami-access/inline_arms.py` writes `data/inline_arms_latest.txt` from the twice-daily pull.
 - Umami: confirm `inline_arm`, `inline_group`, `inline_wording` show up in `eventdata_fields` for `affiliate_click` the same day as the deploy. Missing after 24 hours = tracking is broken: fix before the week-1 read.
 
+## Round 1 (2026-12-16): device cards in the test, shop name, market splits
+- **Gap fixed:** on the device pages a device link rendered the 21:9 `DeviceCard` in every arm and sent no arm. `DeviceCard` now follows the page arm: P0 unchanged; T0 purple text button with the device name; W card + action pill bottom right (below the name, so long names are never covered); S 200 px small button (topic picture strip, name, wording). The `/go/<device>` link and rel are identical in every arm.
+- **Shop name:** half of the W and S pages (`npm run assign:inline-shop-label`, seed 20261217, `scripts/data/inline-shop-label.json`; validator + tests `npm run test:inline-shop-label`). Stratified by cluster x traffic tier and also balanced inside W, inside S and inside device pages (the plain cluster x tier split put shop-on mostly on W). The shop is only known for routed links, so it shows on **device cards only**; buttons are fixed provider links and keep the normal wording (`shop_label: off`). Name = routing table merchant; on a maker's own site the brand, or the host when it does not contain the brand.
+- **Per-locale shop forms** in `src/lib/inline-button-test.ts`. S1 ("Shop here") uses "Shop at {shop}"; W3 uses "View at {shop}" (risk gate 2026-12-16: "See your offer at Amazon.de" promises a personal offer at a named shop).
+- **Events** (`affiliate_click`, every earlier property kept): `inline_round` = r1, `element` (device-card | button), `shop_label`, `shop` (host the click leads to), `shop_route_step` (brand | contract | own | related | language | global | fixed | pending), `visitor_country`, and `inline_combo` = round|path|arm|element|shop_label|country|shop (pages in the test only; not sent for ?pqtest=1 clicks). The country comes from `/api/go-meta?country=1`, one request per page load.
+- **Report** counts only `inline_combo` clicks of one round (`--round`, default r1). Desktop = Umami `desktop` + `laptop` (the earlier filter missed laptops). `--launch` takes a full UTC timestamp.
+- **Program:** round 1 to 2027-01-07 (first look 12-24, direction only); round 2 pictures 01-07 to 01-28; round 3 wording 01-28 to 02-18; round 4 combination 02-18 to 03-11. Advance rule: an arm advances if its 95% range is above the baseline's range; if ranges overlap the top two advance and the report says "direction, not proof"; an arm clearly below the baseline is switched off at once.
+- **Known limit, seen in the screenshots:** on the 320x50 and 200 px picture buttons the W / S pill can cover the end of a long brand name in the picture (seen: Cherry Servers, ElevenLabs, Mindfactory, Amazon). Present since 2026-12-15, unchanged.
+
 ## Deploy record
-Deploy time (UTC): 2026-12-15 08:51 UTC (deploy commit eb9efb11b triggered; reading dates T+7 2026-12-22, T+14 2026-12-29, T+21 2027-01-05).
+- First version: 2026-12-15 08:51 UTC (deploy commit eb9efb11b, confirmed in Vercel). Device cards were not in the test, so that period is not part of round 1.
+- **Round 1 start:** see below (time from Vercel).

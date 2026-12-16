@@ -1,4 +1,5 @@
 import { INLINE_BUTTON_TEST_ARMS, type InlineButtonArm } from '@/lib/inline-button-test-arms.generated'
+import { INLINE_SHOP_LABEL } from '@/lib/inline-shop-label.generated'
 
 /**
  * In-text affiliate button test (docs/affiliate-inline-button-test.md, designed 2026-12-15).
@@ -53,7 +54,7 @@ const W3_FALLBACK_LINES: Record<string, string> = {
   en: 'See your offer', de: 'Ihr Angebot ansehen', fr: 'Voir votre offre', es: 'Mira tu oferta', pt: 'Veja sua oferta',
   ja: 'オファーを見る', zh: '查看您的报价', ar: 'اطّلع على عرضك', ko: '제안 확인',
 }
-/** Risk gate 2026-12-16 (EN+DE read): W3 'Get a great offer' fails (REVIEW, HIGH) -> the fallback lines are live. See docs/affiliate-inline-button-test.md. */
+/** Risk gate 2026-12-15 (EN+DE read): W3 'Get a great offer' fails (REVIEW, HIGH) -> the fallback lines are live. See docs/affiliate-inline-button-test.md. */
 export const W3_FALLBACK = true
 
 /** Wording for a W or S arm in the page language; undefined for P0 / T0. */
@@ -65,3 +66,30 @@ export function inlineButtonWording(arm: InlineButtonArm, lang: string): string 
 
 export const INLINE_WORDING_TABLE = WORDING
 export const INLINE_W3_FALLBACK_TABLE = W3_FALLBACK_LINES
+
+/** Shop name in the wording: on half of the W and S pages (seed 20261217, scripts/assign-inline-shop-label.mjs). P0 / T0 and pages outside the test: never. */
+export const shopLabelOn = (pathname: string): boolean => INLINE_SHOP_LABEL[englishPath(pathname)] === 'on'
+
+type ShopForm = (wording: string, shop: string) => string
+const SHOP_FORM: Record<string, ShopForm> = {
+  en: (w, s) => `${w} at ${s}`, de: (w, s) => `${w} bei ${s}`, fr: (w, s) => `${w} chez ${s}`, es: (w, s) => `${w} en ${s}`,
+  pt: (w, s) => `${w} em ${s}`, ja: (w, s) => `${s}で${w}`, zh: (w, s) => `在${s}${w}`, ar: (w, s) => `${w} لدى ${s}`, ko: (w, s) => `${s}에서 ${w}`,
+}
+/** S1 says "here" ("Shop here"), which cannot be combined with a shop name, so it has its own line. */
+const S1_SHOP: Record<string, (s: string) => string> = {
+  en: (s) => `Shop at ${s}`, de: (s) => `Shoppen bei ${s}`, fr: (s) => `Acheter chez ${s}`, es: (s) => `Compra en ${s}`,
+  pt: (s) => `Compre em ${s}`, ja: (s) => `${s}で購入`, zh: (s) => `在${s}选购`, ar: (s) => `تسوّق من ${s}`, ko: (s) => `${s}에서 쇼핑`,
+}
+/** Risk gate 2026-12-16: "See your offer at Amazon.de" attributes a personal offer to a named shop (HIGH), so W3 with a shop is the neutral "View at {shop}". */
+const W3_SHOP: Record<string, (s: string) => string> = {
+  en: (s) => `View at ${s}`, de: (s) => `Bei ${s} ansehen`, fr: (s) => `Voir chez ${s}`, es: (s) => `Ver en ${s}`,
+  pt: (s) => `Ver em ${s}`, ja: (s) => `${s}で見る`, zh: (s) => `在${s}查看`, ar: (s) => `شاهد لدى ${s}`, ko: (s) => `${s}에서 보기`,
+}
+/** Wording of a W / S arm with the shop name; without a shop, the normal wording. */
+export function inlineButtonShopWording(arm: InlineButtonArm, lang: string, shop: string | null): string | undefined {
+  const w = inlineButtonWording(arm, lang)
+  if (!w || !shop) return w
+  if (arm === 'S1') return (S1_SHOP[lang] ?? S1_SHOP.en)(shop)
+  if (arm === 'W3' && W3_FALLBACK) return (W3_SHOP[lang] ?? W3_SHOP.en)(shop)
+  return (SHOP_FORM[lang] ?? SHOP_FORM.en)(w, shop)
+}

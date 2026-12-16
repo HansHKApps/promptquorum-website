@@ -67,6 +67,8 @@
     "test:click-tracking": "npx -y tsx@4.21.0 scripts/test-click-tracking.tsx",
     "assign:inline-button-test": "node scripts/assign-inline-button-test.mjs",
     "test:inline-button-test": "node scripts/validate-inline-button-test.mjs && npx -y tsx@4.21.0 scripts/test-inline-button-test.tsx",
+    "assign:inline-shop-label": "node scripts/assign-inline-shop-label.mjs",
+    "test:inline-shop-label": "node scripts/validate-inline-shop-label.mjs && npx -y tsx@4.21.0 scripts/test-inline-shop-label.tsx",
     "inline-button:report": "node scripts/inline-button-report.mjs",
     "test:inline-button-report": "node scripts/test-inline-button-report.mjs",
     "test:academy": "npx -y tsx@4.21.0 scripts/test-academy.tsx",

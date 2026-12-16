@@ -17,7 +17,7 @@
 // rel + disclosure follow from it. Today no link on the site carries a code, so
 // the live output is unchanged.
 
-import { localeAndCluster, testClickProps } from '@/lib/tracking/umami-events'
+import { inlineClickProps, localeAndCluster, testClickProps } from '@/lib/tracking/umami-events'
 import signals from '@/lib/tracking/monetised-link-signals.json'
 
 export interface AffiliateClickParams {
@@ -34,6 +34,8 @@ export interface AffiliateClickParams {
   arm?: string
   /** Wording shown on the clicked button (W / S arms), '' otherwise. */
   wording?: string
+  /** Visitor country of the click, when loaded (in-text button test). */
+  visitorCountry?: string | null
 }
 
 // Bare hostnames (no leading "www.") of known retailers / vendors. Used by
@@ -207,6 +209,11 @@ export function trackAffiliateClick(p: AffiliateClickParams): void {
     page_format: `${typeof window !== 'undefined' ? window.location.pathname : ''}|${p.format ?? 'text'}`,
     page_tag: `${typeof window !== 'undefined' ? window.location.pathname : ''}|${isMonetisedUrl(p.url) ? 'tag' : 'notag'}`,
     ...inlineTestProps(p.arm, p.wording),
+    // In-text links are fixed provider URLs: no country routing, so the label never names a shop.
+    ...inlineClickProps(
+      { element: 'button', shop: affiliateDestinationDomain(p.url), shopRouteStep: 'fixed', visitorCountry: p.visitorCountry },
+      p.arm || 'none', typeof window !== 'undefined' ? window.location.pathname : '',
+    ),
     ...testClickProps(),
   }
 

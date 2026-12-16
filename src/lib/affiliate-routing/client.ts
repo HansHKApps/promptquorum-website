@@ -54,6 +54,23 @@ export function useRouteMeta(offer: string | undefined, lang: string, src: Click
   return meta
 }
 
+let country: Promise<string> | null = null
+
+/** Visitor country code from the Vercel header (/api/go-meta?country=1), 'unknown' when absent. ONE request per page load, shared by all buttons. */
+export function useVisitorCountry(enabled = true): string | null {
+  const [value, setValue] = useState<string | null>(null)
+  useEffect(() => {
+    if (!enabled) return
+    let live = true
+    country ??= fetch('/api/go-meta?country=1', { cache: 'no-store' })
+      .then((r) => (r.ok ? (r.json() as Promise<{ visitor_country: string }>) : Promise.reject(new Error(String(r.status)))))
+      .then((j) => j.visitor_country)
+    country.then((c) => { if (live) setValue(c) }).catch(() => { country = null })
+    return () => { live = false }
+  }, [enabled])
+  return value
+}
+
 /** Properties added to the existing click events. Counting rule: only has_tag = true is an affiliate click. */
 /** ONE property that holds the whole combination, so Umami can count it with a single event-data/values request:
  *  country|offer|route_step|destination_host|tag|notag. Umami cannot return several properties together. */

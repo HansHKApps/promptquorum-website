@@ -62,3 +62,31 @@ export function analyse({ pages, views, clicks, opts, special = SPECIAL }) {
   }
   return out
 }
+
+// ── Round 1 splits (2026-12-16): element, shop label, locale, visitor country, shop. ────────────────────────────
+export const THIN = 20
+export const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'ja', 'zh', 'ko', 'ar']
+export const localeOf = (p) => LOCALE_PREFIX.exec(String(p))?.[1] ?? 'en'
+
+/** { "round|path|arm|element|shop_label|country|shop": n } -> click rows of ONE round; rounds are never mixed. */
+export function parseCombos(values, round) {
+  return Object.entries(values ?? {}).flatMap(([k, n]) => {
+    const [r, path, arm, element, shopLabel, country, shop] = k.split('|')
+    return r === round && shop != null ? [{ path, page: englishPath(path), locale: localeOf(path), arm, element, shopLabel, country, shop, n: Number(n) || 0 }] : []
+  })
+}
+export function countByPage(clickRows, keep = () => true) {
+  const out = {}
+  for (const c of clickRows) if (keep(c)) out[c.page] = (out[c.page] ?? 0) + c.n
+  return out
+}
+/** { path: views } -> views per English page, restricted to one locale when given. */
+export function viewsByPage(pageviews, pages, locale) {
+  return foldToPages(Object.fromEntries(Object.entries(pageviews ?? {}).filter(([p]) => !locale || localeOf(p) === locale)), pages)
+}
+/** One summary per group (P0 is the reference) for any subset of pages, views and clicks. */
+export function byGroup({ pages, views, clicks, opts, keepPage = () => true }) {
+  const rows = buildRows(pages, views, clicks).filter(keepPage)
+  const p0 = rows.filter((r) => r.group === 'P0')
+  return Object.fromEntries(GROUPS.map((g) => [g, summarise(rows.filter((r) => r.group === g), g === 'P0' ? null : p0, opts)]))
+}

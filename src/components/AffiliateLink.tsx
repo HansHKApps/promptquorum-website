@@ -8,6 +8,8 @@ import { deviceForName, isDeviceButtonPage } from '@/lib/device-links'
 import { localizeProviderUrl } from '@/lib/provider-locale-urls'
 import { pictureButtonFor } from '@/lib/picture-buttons'
 import { PictureButtonsContext } from '@/components/PictureButtonsContext'
+import { ButtonMarker, PURPLE_BUTTON_CLASS, ShoppingBagIcon, SMALL_BUTTON_CLASS } from '@/components/InlineButtonParts'
+import { useVisitorCountry } from '@/lib/affiliate-routing/client'
 import { inlineButtonArmFor, inlineButtonWording } from '@/lib/inline-button-test'
 import {
   AFFILIATE_LINK_MARKER,
@@ -38,25 +40,6 @@ interface AffiliateLinkProps {
   /** Where the link sits, for analytics: top-box, table, inline, footer. Default "inline". */
   placement?: string
 }
-
-const ShoppingBagIcon = () => (
-  <svg
-    width="13"
-    height="13"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-    className="shrink-0"
-  >
-    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
-    <path d="M3 6h18" />
-    <path d="M16 10a4 4 0 0 1-8 0" />
-  </svg>
-)
 
 const CARD_FEATHER =
   'linear-gradient(to right, transparent 0, #000 3.5%, #000 96.5%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 22%, #000 78%, transparent 100%)'
@@ -107,6 +90,7 @@ export function AffiliateLink({
   // In-text button test (docs/affiliate-inline-button-test.md): the arm comes from the English page path, so every template and locale agrees.
   const test = inlineButtonArmFor(pathname)
   const wording = inlineButtonWording(test.arm, lang)
+  const visitorCountry = useVisitorCountry(test.inTest)
   // T0 shows the old purple button; the provider link itself stays identical in every arm.
   const showPicture = pictureOn && test.group !== 'T0'
   const testAttrs = { 'data-arm': test.inTest ? test.arm : 'none', 'data-wording': wording ?? '' }
@@ -130,6 +114,7 @@ export function AffiliateLink({
     trackAffiliateClick({
       format: (e.currentTarget.dataset.format as 'text' | 'picture' | 'picture-text' | 'picture-small' | undefined) ?? (e.currentTarget.classList.contains('affiliate-picture-button') ? 'picture' : 'text'),
       arm: e.currentTarget.dataset.arm,
+      visitorCountry,
       wording: e.currentTarget.dataset.wording,
       placement: e.currentTarget.dataset.placement,
       url: resolvedUrl,
@@ -206,7 +191,7 @@ export function AffiliateLink({
             {...testAttrs}
             aria-label={wording ? `${pb.alt}: ${wording}` : pb.alt}
             className={`affiliate-link affiliate-picture-button relative block max-w-full overflow-hidden no-underline ${
-              small ? 'w-[200px] rounded-xl shadow-sm ring-1 ring-white/10 transition hover:brightness-110 hover:shadow-md' : 'w-[320px] rounded-lg'
+              small ? `w-[200px] ${SMALL_BUTTON_CLASS}` : 'w-[320px] rounded-lg'
             }`}
             style={{ aspectRatio: '32 / 5' }}
           >
@@ -251,16 +236,12 @@ export function AffiliateLink({
           data-placement={placement}
           data-format="text"
           {...testAttrs}
-          className="affiliate-link inline-flex items-center gap-1.5 rounded-md bg-primary px-3 py-1.5 text-sm font-medium text-white no-underline hover:bg-primary/90"
+          className={PURPLE_BUTTON_CLASS}
         >
           <ShoppingBagIcon />
           {text}
         </a>
-        {showMarker && (
-          <span className="text-[10px] uppercase tracking-wide text-text-secondary">
-            {marker}
-          </span>
-        )}
+        {showMarker && <ButtonMarker text={marker} />}
       </span>
     )
   }

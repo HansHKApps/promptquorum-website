@@ -6,7 +6,7 @@ name: In-text affiliate button test report (weekly)
 #
 # One-time setup (a person must do this; Claude cannot create repo secrets or variables):
 #   1. Secret UMAMI_API_KEY (the same one the banner report uses). Optional: UMAMI_WEBSITE_ID, UMAMI_API_URL.
-#   2. Repository VARIABLE INLINE_BUTTON_LAUNCH = the UTC day the test went live (YYYY-MM-DD).
+#   2. Repository VARIABLE INLINE_BUTTON_LAUNCH = when round 1 went live, UTC (YYYY-MM-DDTHH:MM:SSZ; a plain YYYY-MM-DD also works).
 # Until INLINE_BUTTON_LAUNCH is set the job does nothing. Without the key it FAILS on purpose.
 # Read dates: T+7, T+14, T+21 after launch.
 
@@ -35,7 +35,7 @@ jobs:
           if [ -z "$LAUNCH" ]; then
             echo "INLINE_BUTTON_LAUNCH is not set: the test is not launched yet, nothing to report."
             echo "skip=true" >> "$GITHUB_OUTPUT"
-          elif [ "$(date -u +%F)" \> "$(date -u -d "$LAUNCH + 49 days" +%F)" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+          elif [ "$(date -u +%F)" \> "$(date -u -d "${LAUNCH:0:10} + 49 days" +%F)" ] && [ "${{ github.event_name }}" = "schedule" ]; then
             echo "Test window is over; no more weekly reports."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi

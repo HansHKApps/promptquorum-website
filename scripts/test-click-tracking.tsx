@@ -114,6 +114,78 @@ async function main() {
     assert.ok(!('is_test' in s.calls[3].data))
   })
 
+  // Render each in-text test arm for one device link and one non-device link, click it, check the props of the ONE event.
+  const React = await import('react')
+  const { renderToStaticMarkup } = await import('react-dom/server')
+  const { PathnameContext } = await import('next/dist/shared/lib/hooks-client-context.shared-runtime')
+  const { AffiliateLink } = await import('../src/components/AffiliateLink')
+  const { DeviceCard } = await import('../src/components/DeviceCard')
+  const { PictureButtonsContext } = await import('../src/components/PictureButtonsContext')
+  const { INLINE_BUTTON_TEST_ARMS } = await import('../src/lib/inline-button-test-arms.generated')
+  const { isDeviceButtonPage, DEVICE_BUTTON_PAGES } = await import('../src/lib/device-links')
+  const { pictureButtonFor } = await import('../src/lib/picture-buttons')
+
+  // Calls the component inside a render (hooks work), then walks the returned elements to the <a>.
+  const linkOf = (path: string, type: any, props: any): any => {
+    let found: any
+    const walk = (el: any) => {
+      if (found || !el || typeof el !== 'object') return
+      if (Array.isArray(el)) return el.forEach(walk)
+      if (el.type === 'a') return void (found = el.props)
+      if (el.type === DeviceCard) return walk(DeviceCard(el.props))
+      walk(el.props?.children)
+    }
+    const Probe = () => { walk(type(props)); return null }
+    renderToStaticMarkup(React.createElement(PathnameContext.Provider, { value: path },
+      React.createElement(PictureButtonsContext.Provider, { value: true }, React.createElement(Probe))))
+    return found
+  }
+  const press = (path: string, a: any) => {
+    const s = stub(path)
+    const dataset = Object.fromEntries(Object.entries(a).filter(([k]) => k.startsWith('data-')).map(([k, v]) => [k.slice(5), v]))
+    a.onClick({ currentTarget: { dataset, classList: { contains: (c: string) => String(a.className).includes(c) } } })
+    assert.equal(s.calls.length, 1)
+    return s.calls[0].data
+  }
+  const pageFor = (arm: string, device: boolean) => Object.keys(INLINE_BUTTON_TEST_ARMS).find((p) => INLINE_BUTTON_TEST_ARMS[p] === arm && isDeviceButtonPage(p) === device)
+  const product = { productName: 'RunPod', productCategory: 'cloud-gpu', url: 'https://www.runpod.io', lang: 'de', variant: 'button' as const }
+  const deviceLink = { productName: 'Beelink SER8', productCategory: 'mini-pc', url: 'https://www.amazon.com/s?k=x', lang: 'de', variant: 'button' as const }
+  const FORMAT: Record<string, string> = { P0: 'picture', T0: 'text', W: 'picture-text', S: 'picture-small' }
+  assert.ok(pictureButtonFor('RunPod', product.url), 'the non-device sample needs a brand picture')
+
+  for (const arm of ['P0', 'T0', 'W1', 'W2', 'W3', 'S1', 'S2', 'S3']) {
+    const group = arm.replace(/\d$/, '') === 'P' ? 'P0' : arm === 'T0' ? 'T0' : arm === 'P0' ? 'P0' : arm[0]
+    for (const device of [true, false]) {
+      t(`${arm} ${device ? 'device card' : 'button'}: event props`, () => {
+        const page = pageFor(arm, device)
+        assert.ok(page, `no ${device ? 'device' : 'non-device'} page in arm ${arm}`)
+        const a = linkOf(`/de${page}`, AffiliateLink, device ? deviceLink : product)
+        if (device) {
+          assert.match(a.href, /^\/go\/[a-z0-9-]+\?lang=de&page=/) // same link in every arm
+          assert.equal(a.rel, 'nofollow sponsored noopener')
+        } else assert.match(a.href, /runpod\.io/)
+        const d = press(`/de${page}`, a)
+        assert.deepEqual([d.inline_arm, d.inline_group, d.inline_round, d.element, d.shop_label, d.button_format],
+          [arm, group, 'r1', device ? 'device-card' : 'button', 'off', FORMAT[group]])
+        assert.equal(d.inline_wording !== '', group === 'W' || group === 'S')
+        assert.equal(d.language, 'de')
+        assert.equal(d.route_step, device ? 'device' : 'fixed')
+        for (const k of ['destination_domain', 'product_category', 'product_name', 'price_range', 'source_page', 'partner', 'product', 'placement', 'page', 'has_tag', 'program', 'page_format', 'page_tag', 'locale', 'cluster', 'shop', 'shop_route_step', 'visitor_country'])
+          assert.ok(k in d, `missing ${k}`)
+        assert.equal(d.inline_combo.split('|').slice(0, 4).join('|'), `r1|/de${page}|${arm}|${d.element}`)
+      })
+    }
+  }
+  t('device card outside the test is the 21:9 card with inline_arm none and no inline_combo', () => {
+    const path = DEVICE_BUTTON_PAGES.find((p) => !(p in INLINE_BUTTON_TEST_ARMS))!
+    assert.ok(path)
+    const a = linkOf(path, AffiliateLink, deviceLink)
+    assert.equal(a.style.aspectRatio, '21 / 9')
+    const d = press(path, a)
+    assert.equal(d.inline_arm, 'none')
+    assert.ok(!('inline_combo' in d))
+  })
+
   if (failed) { console.log(`\n${failed} FAILED`); process.exit(1) }
   console.log('\nAll click-tracking tests passed')
 }
