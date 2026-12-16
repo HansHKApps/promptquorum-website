@@ -11,7 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -70,6 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio: Setup Guide', anchor: '#lm-studio' },
       { label: 'Jan: Setup Guide', anchor: '#jan' },
       { label: 'GPT4All: Setup Guide', anchor: '#gpt4all' },
+      { label: 'Also on Windows, paid: GreenCube', anchor: '#greencube' },
       { label: 'Install Free Local AI on Linux', anchor: '#install-linux' },
       { label: 'Which Model Should I Download First?', anchor: '#first-model' },
       { label: 'Hardware Requirements', anchor: '#hardware' },
@@ -201,6 +202,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-en.svg',
         imageCaption: 'Which app to install: LM Studio for model choice and a developer API, Jan for open source, GPT4All for a plain chat window.',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'Also on Windows, paid: GreenCube',
+        content: '**GreenCube is a paid Windows app that, according to its maker, matches the model to your PC and sets itself up.** It costs €19.99 (US$19.99) once, needs Windows 10 or 11 with 8 GB of RAM or more, and asks you to sign in once to download the model. The latest version is 0.1.54 (11 December 2026). PromptQuorum has not installed or tested it.',
+        items: [
+          '**What it does:** per the maker, chat, code, image generation (12 GB of RAM or more) and reading files. It works offline after the first download unless you use online features.',
+          '**Models you already have:** since version 0.1.54 you can use your own .gguf file, or one downloaded with LM Studio, Ollama, Jan or GPT4All ([maker\'s changelog](https://blog.greencube.app/blog/changelog/0-1-54)).',
+          '**The trade-off:** it is closed source, Windows only and still a 0.x version, while LM Studio, Jan and GPT4All are free. [GreenCube review](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -419,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'en',
       image: buildOgImageObject(OG_SLUG, 'en'),
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -477,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -536,6 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio: Installationsleitfaden', anchor: '#lm-studio' },
       { label: 'Jan: Installationsleitfaden', anchor: '#jan' },
       { label: 'GPT4All: Installationsleitfaden', anchor: '#gpt4all' },
+      { label: 'Auch für Windows, kostenpflichtig: GreenCube', anchor: '#greencube' },
       { label: 'Kostenlose lokale KI unter Linux installieren', anchor: '#install-linux' },
       { label: 'Welches Modell soll ich zuerst herunterladen?', anchor: '#first-model' },
       { label: 'Hardware-Anforderungen', anchor: '#hardware' },
@@ -667,6 +679,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-de.svg',
         imageCaption: 'Welche App installieren: LM Studio für Modellwahl und Entwickler-API, Jan für Open Source, GPT4All für ein schlichtes Chatfenster.',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'Auch für Windows, kostenpflichtig: GreenCube',
+        content: '**GreenCube ist eine kostenpflichtige Windows-App, die laut Hersteller das Modell passend zum PC wählt und sich selbst einrichtet.** Sie kostet einmalig 19,99 € (19,99 US-Dollar), braucht Windows 10 oder 11 mit mindestens 8 GB RAM und verlangt eine einmalige Anmeldung, um das Modell herunterzuladen. Aktuell ist Version 0.1.54 (11. Dezember 2026). PromptQuorum hat die App weder installiert noch getestet.',
+        items: [
+          '**Was sie kann:** laut Hersteller Chat, Code, Bilderzeugung (ab 12 GB RAM) und das Lesen von Dateien. Nach dem ersten Download läuft sie offline, solange Sie keine Online-Funktionen nutzen.',
+          '**Vorhandene Modelle:** Seit Version 0.1.54 können Sie eine eigene .gguf-Datei verwenden oder ein Modell, das Sie mit LM Studio, Ollama, Jan oder GPT4All geladen haben ([Changelog des Herstellers](https://blog.greencube.app/blog/changelog/0-1-54)).',
+          '**Der Haken:** Die App ist Closed Source, läuft nur unter Windows und ist noch eine 0.x-Version, während LM Studio, Jan und GPT4All kostenlos sind. [GreenCube-Review](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -904,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
       },
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       educationalLevel: 'Beginner',
       about: [
         {
@@ -978,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -1037,6 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio : Guide d\'installation', anchor: '#lm-studio' },
       { label: 'Jan : Guide d\'installation', anchor: '#jan' },
       { label: 'GPT4All : Guide d\'installation', anchor: '#gpt4all' },
+      { label: 'Aussi sous Windows, payant : GreenCube', anchor: '#greencube' },
       { label: 'Installer une IA locale gratuite sous Linux', anchor: '#install-linux' },
       { label: 'Quel modèle dois-je télécharger en premier ?', anchor: '#first-model' },
       { label: 'Exigences matérielles', anchor: '#hardware' },
@@ -1168,6 +1191,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-fr.svg',
         imageCaption: 'Quelle application installer : LM Studio pour le choix de modèles et l\'API, Jan pour l\'open source, GPT4All pour une fenêtre de chat simple.',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'Aussi sous Windows, payant : GreenCube',
+        content: '**GreenCube est une application Windows payante qui, selon son éditeur, adapte le modèle à votre PC et se configure seule.** Elle coûte 19,99 € (19,99 $ US) en une fois, demande Windows 10 ou 11 avec au moins 8 Go de RAM et une connexion à un compte, une seule fois, pour télécharger le modèle. La dernière version est la 0.1.54 (11 décembre 2026). PromptQuorum ne l\'a ni installée ni testée.',
+        items: [
+          '**Ce qu\'elle fait :** selon l\'éditeur, discussion, code, génération d\'images (à partir de 12 Go de RAM) et lecture de fichiers. Après le premier téléchargement, elle fonctionne hors ligne tant que vous n\'utilisez pas les fonctions en ligne.',
+          '**Vos modèles existants :** depuis la version 0.1.54, vous pouvez utiliser votre propre fichier .gguf ou un modèle téléchargé avec LM Studio, Ollama, Jan ou GPT4All ([journal des versions de l\'éditeur](https://blog.greencube.app/blog/changelog/0-1-54)).',
+          '**La contrepartie :** code fermé, Windows uniquement et encore une version 0.x, alors que LM Studio, Jan et GPT4All sont gratuits. [Avis sur GreenCube](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -1395,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
       },
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
       about: [
@@ -1465,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -1524,6 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio : セットアップガイド', anchor: '#lm-studio' },
       { label: 'Jan : セットアップガイド', anchor: '#jan' },
       { label: 'GPT4All : セットアップガイド', anchor: '#gpt4all' },
+      { label: 'Windows向けの有料の選択肢：GreenCube', anchor: '#greencube' },
       { label: 'Linuxで無料のローカルAIをインストールする', anchor: '#install-linux' },
       { label: '最初にダウンロードすべきモデルは？', anchor: '#first-model' },
       { label: 'ハードウェア要件', anchor: '#hardware' },
@@ -1655,6 +1689,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-ja.svg',
         imageCaption: 'どれを入れるか：モデル選びと開発用APIならLM Studio、オープンソースならJan、シンプルな画面ならGPT4All。',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'Windows向けの有料の選択肢：GreenCube',
+        content: '**GreenCubeは有料のWindowsアプリで、開発元によるとPCに合ったモデルを選び、自動でセットアップします。** 価格は買い切りで19.99ユーロ（19.99米ドル）、Windows 10または11とRAM 8GB以上が必要で、モデルのダウンロードには最初に一度サインインします。最新版は0.1.54（2026年12月11日）です。PromptQuorumはインストールもテストもしていません。',
+        items: [
+          '**できること：** 開発元によると、チャット、コード、画像生成（RAM 12GB以上）、ファイルの読み取りができます。初回ダウンロード後は、オンライン機能を使わない限りオフラインで動作します。',
+          '**手元のモデルも利用可能：** バージョン0.1.54から、自分の.ggufファイルや、LM Studio、Ollama、Jan、GPT4Allでダウンロードしたモデルを使えます（[開発元の変更履歴](https://blog.greencube.app/blog/changelog/0-1-54)）。',
+          '**注意点：** ソースは非公開でWindows専用、まだ0.x版です。LM Studio、Jan、GPT4Allは無料です。[GreenCubeのレビュー](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -1882,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
       },
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       educationalLevel: 'Beginner',
       about: [
         {
@@ -1956,7 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -2015,6 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio : 设置指南', anchor: '#lm-studio' },
       { label: 'Jan : 设置指南', anchor: '#jan' },
       { label: 'GPT4All : 设置指南', anchor: '#gpt4all' },
+      { label: 'Windows 上的付费选择：GreenCube', anchor: '#greencube' },
       { label: '在Linux上安装免费的本地AI', anchor: '#install-linux' },
       { label: '首先应该下载哪个模型？', anchor: '#first-model' },
       { label: '硬件要求', anchor: '#hardware' },
@@ -2146,6 +2191,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-zh.svg',
         imageCaption: '该装哪个：挑选模型和开发API用LM Studio，开源用Jan，简单聊天窗口用GPT4All。',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'Windows 上的付费选择：GreenCube',
+        content: '**GreenCube 是一款付费 Windows 应用，据开发者称，它会根据你的电脑匹配模型并自动完成设置。** 价格为一次性 19.99 欧元（19.99 美元），需要 Windows 10 或 11 和至少 8 GB 内存，下载模型前需登录一次。最新版本为 0.1.54（2026 年 12 月 11 日）。PromptQuorum 未安装或测试过它。',
+        items: [
+          '**功能：** 据开发者称，支持聊天、编程、图像生成（需 12 GB 及以上内存）和读取文件。首次下载后，只要不使用联网功能即可离线运行。',
+          '**沿用已有模型：** 从 0.1.54 版起，可以使用自己的 .gguf 文件，或用 LM Studio、Ollama、Jan、GPT4All 下载过的模型（[开发者更新日志](https://blog.greencube.app/blog/changelog/0-1-54)）。',
+          '**取舍：** 它是闭源软件、仅支持 Windows，且仍是 0.x 版本，而 LM Studio、Jan 和 GPT4All 是免费的。[GreenCube 评测](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -2373,7 +2428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
       },
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       educationalLevel: 'Beginner',
       about: [
         {
@@ -2447,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -2506,6 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio: guía de configuración', anchor: '#lm-studio' },
       { label: 'Jan: guía de configuración', anchor: '#jan' },
       { label: 'GPT4All: guía de configuración', anchor: '#gpt4all' },
+      { label: 'También en Windows, de pago: GreenCube', anchor: '#greencube' },
       { label: 'Instalar IA local gratis en Linux', anchor: '#install-linux' },
       { label: '¿Qué modelo debo descargar primero?', anchor: '#first-model' },
       { label: 'Requisitos de hardware', anchor: '#hardware' },
@@ -2637,6 +2693,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-es.svg',
         imageCaption: 'Qué app instalar: LM Studio para elegir modelos y usar la API, Jan por el código abierto, GPT4All para un chat sencillo.',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'También en Windows, de pago: GreenCube',
+        content: '**GreenCube es una aplicación de pago para Windows que, según su desarrollador, ajusta el modelo a tu PC y se configura sola.** Cuesta 19,99 € (19,99 US$) en un único pago, necesita Windows 10 u 11 con 8 GB de RAM o más y pide iniciar sesión una vez para descargar el modelo. La última versión es la 0.1.54 (11 de diciembre de 2026). PromptQuorum no la ha instalado ni probado.',
+        items: [
+          '**Qué hace:** según el desarrollador, chat, código, generación de imágenes (con 12 GB de RAM o más) y lectura de archivos. Tras la primera descarga funciona sin conexión, salvo que uses funciones en línea.',
+          '**Modelos que ya tienes:** desde la versión 0.1.54 puedes usar tu propio archivo .gguf o un modelo descargado con LM Studio, Ollama, Jan o GPT4All ([registro de cambios del desarrollador](https://blog.greencube.app/blog/changelog/0-1-54)).',
+          '**La contrapartida:** es de código cerrado, solo para Windows y todavía una versión 0.x, mientras que LM Studio, Jan y GPT4All son gratuitos. [Análisis de GreenCube](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -2855,7 +2921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'es',
       image: buildOgImageObject(OG_SLUG, 'es'),
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -2913,7 +2979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -2972,6 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio: guia de configuração', anchor: '#lm-studio' },
       { label: 'Jan: guia de configuração', anchor: '#jan' },
       { label: 'GPT4All: guia de configuração', anchor: '#gpt4all' },
+      { label: 'Também no Windows, pago: GreenCube', anchor: '#greencube' },
       { label: 'Instalar IA local gratuita no Linux', anchor: '#install-linux' },
       { label: 'Qual modelo devo baixar primeiro?', anchor: '#first-model' },
       { label: 'Requisitos de hardware', anchor: '#hardware' },
@@ -3103,6 +3170,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-pt.svg',
         imageCaption: 'Qual app instalar: LM Studio para escolher modelos e usar a API, Jan pelo código aberto, GPT4All para um chat simples.',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'Também no Windows, pago: GreenCube',
+        content: '**O GreenCube é um aplicativo pago para Windows que, segundo o desenvolvedor, ajusta o modelo ao seu PC e se configura sozinho.** Custa € 19,99 (US$ 19,99) em pagamento único, exige Windows 10 ou 11 com 8 GB de RAM ou mais e pede um login, uma única vez, para baixar o modelo. A versão mais recente é a 0.1.54 (11 de dezembro de 2026). A PromptQuorum não o instalou nem testou.',
+        items: [
+          '**O que faz:** segundo o desenvolvedor, chat, código, geração de imagens (com 12 GB de RAM ou mais) e leitura de arquivos. Depois do primeiro download funciona offline, a menos que você use recursos online.',
+          '**Modelos que você já tem:** desde a versão 0.1.54 é possível usar seu próprio arquivo .gguf ou um modelo baixado com LM Studio, Ollama, Jan ou GPT4All ([changelog do desenvolvedor](https://blog.greencube.app/blog/changelog/0-1-54)).',
+          '**A contrapartida:** é de código fechado, só para Windows e ainda uma versão 0.x, enquanto LM Studio, Jan e GPT4All são gratuitos. [Análise do GreenCube](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -3321,7 +3398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'pt-BR',
       image: buildOgImageObject(OG_SLUG, 'pt'),
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -3379,7 +3456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -3438,6 +3515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio: دليل الإعداد', anchor: '#lm-studio' },
       { label: 'Jan: دليل الإعداد', anchor: '#jan' },
       { label: 'GPT4All: دليل الإعداد', anchor: '#gpt4all' },
+      { label: 'على Windows أيضًا، مدفوع: GreenCube', anchor: '#greencube' },
       { label: 'تثبيت ذكاء اصطناعي محلي مجاني على Linux', anchor: '#install-linux' },
       { label: 'أيّ نموذج أنزّل أولاً؟', anchor: '#first-model' },
       { label: 'متطلبات الأجهزة', anchor: '#hardware' },
@@ -3569,6 +3647,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-ar.svg',
         imageCaption: 'أي تطبيق تثبّت: LM Studio لاختيار النماذج وAPI، وJan للمصدر المفتوح، وGPT4All لنافذة محادثة بسيطة.',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'على Windows أيضًا، مدفوع: GreenCube',
+        content: '**GreenCube تطبيق مدفوع لنظام Windows، ويقول مطوّره إنه يطابق النموذج مع جهازك ويُعِدّ نفسه تلقائيًا.** سعره 19.99 يورو (19.99 دولارًا أمريكيًا) تُدفع مرة واحدة، ويحتاج إلى Windows 10 أو 11 مع ذاكرة 8 جيجابايت أو أكثر، ويطلب تسجيل الدخول مرة واحدة لتنزيل النموذج. أحدث إصدار هو 0.1.54 (11 ديسمبر 2026). لم تقم PromptQuorum بتثبيته أو اختباره.',
+        items: [
+          '**ما يقدمه:** بحسب المطوّر: الدردشة والبرمجة وتوليد الصور (بذاكرة 12 جيجابايت أو أكثر) وقراءة الملفات. بعد التنزيل الأول يعمل دون اتصال ما لم تستخدم الميزات المتصلة بالإنترنت.',
+          '**نماذجك الحالية:** منذ الإصدار 0.1.54 يمكنك استخدام ملف ‎.gguf خاص بك أو نموذج نزّلته عبر LM Studio أو Ollama أو Jan أو GPT4All ([سجل تغييرات المطوّر](https://blog.greencube.app/blog/changelog/0-1-54)).',
+          '**المقابل:** مغلق المصدر، ويعمل على Windows فقط، ولا يزال إصدار 0.x، بينما LM Studio وJan وGPT4All مجانية. [مراجعة GreenCube](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -3787,7 +3875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ar',
       image: buildOgImageObject(OG_SLUG, 'ar'),
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -3845,7 +3933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
@@ -3904,6 +3992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'LM Studio: 설정 가이드', anchor: '#lm-studio' },
       { label: 'Jan: 설정 가이드', anchor: '#jan' },
       { label: 'GPT4All: 설정 가이드', anchor: '#gpt4all' },
+      { label: 'Windows용 유료 선택지: GreenCube', anchor: '#greencube' },
       { label: 'Linux에 무료 로컬 AI 설치하기', anchor: '#install-linux' },
       { label: '처음 다운로드할 모델은?', anchor: '#first-model' },
       { label: '하드웨어 요구 사항', anchor: '#hardware' },
@@ -4035,6 +4124,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/easiest-local-ai-app-which-app-ko.svg',
         imageCaption: '어떤 앱을 설치할까: 모델 선택과 API는 LM Studio, 오픈 소스는 Jan, 단순한 채팅 창은 GPT4All.',
+      },
+      greencube: {
+        id: 'greencube',
+        title: 'Windows용 유료 선택지: GreenCube',
+        content: '**GreenCube는 유료 Windows 앱으로, 개발사에 따르면 PC에 맞는 모델을 고르고 스스로 설정합니다.** 가격은 한 번만 내는 19.99유로(19.99달러)이며, Windows 10 또는 11과 8GB 이상의 RAM이 필요하고, 모델을 내려받으려면 한 번 로그인해야 합니다. 최신 버전은 0.1.54(2026년 12월 11일)입니다. PromptQuorum은 설치하거나 테스트하지 않았습니다.',
+        items: [
+          '**기능:** 개발사에 따르면 채팅, 코딩, 이미지 생성(RAM 12GB 이상), 파일 읽기를 지원합니다. 첫 다운로드 후에는 온라인 기능을 쓰지 않는 한 오프라인으로 동작합니다.',
+          '**이미 가진 모델 사용:** 0.1.54 버전부터 직접 가진 .gguf 파일이나 LM Studio, Ollama, Jan, GPT4All로 내려받은 모델을 쓸 수 있습니다([개발사 변경 기록](https://blog.greencube.app/blog/changelog/0-1-54)).',
+          '**감수할 점:** 비공개 소스이고 Windows 전용이며 아직 0.x 버전입니다. 반면 LM Studio, Jan, GPT4All은 무료입니다. [GreenCube 리뷰](/power-local-llm/greencube-review)',
+        ],
       },
       installLinux: {
         id: 'install-linux',
@@ -4253,7 +4352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ko',
       image: buildOgImageObject(OG_SLUG, 'ko'),
       datePublished: '2026-05-07',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-16',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
