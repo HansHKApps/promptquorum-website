@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -158,6 +158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan** (v0.8.8, 28 Oct 2026): Free open-source desktop chat app; its README lists macOS 13.6 or later. [Review](/power-local-llm/jan-review)',
           '**Msty** (Msty Studio 3.0.2, 8 Dec 2026): Closed-source chat client with a free tier; it can use local models and cloud providers. [Review](/power-local-llm/msty-review)',
           '**AnythingLLM** (v1.21.0, 11 Dec 2026): MIT-licensed app with built-in document chat and a bundled vector store. [Review](/power-local-llm/anythingllm-review)',
+          '**GreenCube** (0.1.54, 11 Dec 2026): Paid Windows-only app (€19.99 once, closed source) that, per the maker, picks a model to fit the PC; pick it if you do not want to choose one. Not tested by PromptQuorum. [Review](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -322,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -470,6 +471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan** (v0.8.8, 28 Okt. 2026): Kostenlose Open-Source-Desktop-Chat-App; laut README ab macOS 13.6. [Review](/de/power-local-llm/jan-review)',
           '**Msty** (Msty Studio 3.0.2, 8 Dez. 2026): Chat-Client als Closed Source mit kostenloser Stufe; nutzt lokale Modelle und Cloud-Anbieter. [Review](/de/power-local-llm/msty-review)',
           '**AnythingLLM** (v1.21.0, 11 Dez. 2026): MIT-lizenzierte App mit eingebautem Dokumenten-Chat und mitgeliefertem Vektorspeicher. [Review](/de/power-local-llm/anythingllm-review)',
+          '**GreenCube** (0.1.54, 11. Dez. 2026): Kostenpflichtige App nur für Windows (einmalig 19,99 €, Closed Source), die laut Hersteller ein zum PC passendes Modell wählt; sinnvoll, wenn Sie nicht selbst wählen möchten. Von PromptQuorum nicht getestet. [Review](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -634,7 +636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -781,6 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan**（v0.8.8、2026年10月28日）：無料のオープンソースのデスクトップチャットアプリ。READMEではmacOS 13.6以降とされています。 [レビュー](/ja/power-local-llm/jan-review)',
           '**Msty**（Msty Studio 3.0.2、2026年12月8日）：無料枠のあるクローズドソースのチャットクライアント。ローカルモデルとクラウドプロバイダーの両方を使えます。 [レビュー](/ja/power-local-llm/msty-review)',
           '**AnythingLLM**（v1.21.0、2026年12月11日）：MITライセンスで、文書チャットとベクトルストアを内蔵しています。 [レビュー](/ja/power-local-llm/anythingllm-review)',
+          '**GreenCube**（0.1.54、2026年12月11日）：Windows専用の有料アプリ（買い切り19.99ユーロ、ソース非公開）。開発元によるとPCに合うモデルを自動で選びます。自分でモデルを選びたくない人向けです。PromptQuorumは未テストです。[レビュー](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -945,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -1093,6 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan** (v0.8.8, 28 oct. 2026) : App de chat de bureau open source gratuite ; son README indique macOS 13.6 ou plus récent. [Test](/fr/power-local-llm/jan-review)',
           '**Msty** (Msty Studio 3.0.2, 8 déc. 2026) : Client de chat à code fermé avec offre gratuite ; il peut utiliser des modèles locaux et des fournisseurs cloud. [Test](/fr/power-local-llm/msty-review)',
           '**AnythingLLM** (v1.21.0, 11 déc. 2026) : App sous licence MIT avec chat de documents intégré et base vectorielle incluse. [Test](/fr/power-local-llm/anythingllm-review)',
+          '**GreenCube** (0.1.54, 11 déc. 2026) : application payante pour Windows uniquement (19,99 € une fois, code fermé) qui, selon l\'éditeur, choisit un modèle adapté au PC ; à retenir si vous ne voulez pas choisir vous-même. Non testée par PromptQuorum. [Avis](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -1257,7 +1261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -1404,6 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan**（v0.8.8，2026年10月28日）：免费的开源桌面聊天应用；其README列出macOS 13.6或更高版本。 [评测](/zh/power-local-llm/jan-review)',
           '**Msty**（Msty Studio 3.0.2，2026年12月8日）：带免费版的闭源聊天客户端；可同时使用本地模型和云服务商。 [评测](/zh/power-local-llm/msty-review)',
           '**AnythingLLM**（v1.21.0，2026年12月11日）：MIT许可证，内置文档聊天和向量库。 [评测](/zh/power-local-llm/anythingllm-review)',
+          '**GreenCube**（0.1.54，2026 年 12 月 11 日）：仅限 Windows 的付费应用（一次性 19.99 欧元，闭源），据开发者称会挑选适合电脑的模型；不想自己选模型时可以考虑。PromptQuorum 未测试。[评测](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -1568,7 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -1715,6 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan** (v0.8.8, 28 oct 2026): App de chat de escritorio gratuita y de código abierto; su README indica macOS 13.6 o posterior. [Reseña](/es/power-local-llm/jan-review)',
           '**Msty** (Msty Studio 3.0.2, 8 dic 2026): Cliente de chat de código cerrado con nivel gratuito; puede usar modelos locales y proveedores en la nube. [Reseña](/es/power-local-llm/msty-review)',
           '**AnythingLLM** (v1.21.0, 11 dic 2026): App con licencia MIT con chat de documentos integrado y almacén de vectores incluido. [Reseña](/es/power-local-llm/anythingllm-review)',
+          '**GreenCube** (0.1.54, 11 dic 2026): aplicación de pago solo para Windows (19,99 € una vez, código cerrado) que, según el desarrollador, elige un modelo adecuado para el PC; conviene si no quieres elegirlo tú. No probada por PromptQuorum. [Análisis](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -1879,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -2026,6 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan**(v0.8.8, 2026년 10월 28일): 무료 오픈소스 데스크톱 채팅 앱. README에는 macOS 13.6 이상으로 표기되어 있습니다. [리뷰](/ko/power-local-llm/jan-review)',
           '**Msty**(Msty Studio 3.0.2, 2026년 12월 8일): 무료 요금제가 있는 비공개 소스 채팅 클라이언트. 로컬 모델과 클라우드 공급자를 모두 쓸 수 있습니다. [리뷰](/ko/power-local-llm/msty-review)',
           '**AnythingLLM**(v1.21.0, 2026년 12월 11일): MIT 라이선스이며 문서 채팅과 벡터 저장소가 내장되어 있습니다. [리뷰](/ko/power-local-llm/anythingllm-review)',
+          '**GreenCube**(0.1.54, 2026년 12월 11일): Windows 전용 유료 앱(19.99유로 1회 결제, 비공개 소스). 개발사에 따르면 PC에 맞는 모델을 고릅니다. 직접 고르고 싶지 않을 때 선택하세요. PromptQuorum은 테스트하지 않았습니다. [리뷰](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -2190,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -2336,6 +2343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan** (v0.8.8, 28 out. 2026): App de chat de desktop gratuito e de código aberto; o README indica macOS 13.6 ou posterior. [Análise](/pt/power-local-llm/jan-review)',
           '**Msty** (Msty Studio 3.0.2, 8 dez. 2026): Cliente de chat de código fechado com nível gratuito; pode usar modelos locais e provedores na nuvem. [Análise](/pt/power-local-llm/msty-review)',
           '**AnythingLLM** (v1.21.0, 11 dez. 2026): App com licença MIT com chat de documentos integrado e armazenamento de vetores incluso. [Análise](/pt/power-local-llm/anythingllm-review)',
+          '**GreenCube** (0.1.54, 11 dez 2026): aplicativo pago só para Windows (€ 19,99 uma vez, código fechado) que, segundo o desenvolvedor, escolhe um modelo adequado ao PC; vale se você não quer escolher. Não testado pela PromptQuorum. [Análise](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
@@ -2500,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-16',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-04-30',
     theme: 'Easiest Desktop Apps',
@@ -2647,6 +2655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jan** (v0.8.8، 28 أكتوبر 2026): تطبيق دردشة مجاني مفتوح المصدر لسطح المكتب؛ ويذكر README نظام macOS 13.6 أو أحدث. [مراجعة](/ar/power-local-llm/jan-review)',
           '**Msty** (Msty Studio 3.0.2، 8 ديسمبر 2026): عميل دردشة مغلق المصدر بفئة مجانية؛ يستخدم النماذج المحلية والمزوّدين السحابيين. [مراجعة](/ar/power-local-llm/msty-review)',
           '**AnythingLLM** (v1.21.0، 11 ديسمبر 2026): بترخيص MIT مع دردشة مستندات مدمجة ومخزن متجهات مرفق. [مراجعة](/ar/power-local-llm/anythingllm-review)',
+          '**GreenCube** (0.1.54، 11 ديسمبر 2026): تطبيق مدفوع لنظام Windows فقط (19.99 يورو مرة واحدة، مغلق المصدر) يقول مطوّره إنه يختار نموذجًا يناسب الجهاز؛ اختره إن كنت لا تريد الاختيار بنفسك. لم تختبره PromptQuorum. [المراجعة](/power-local-llm/greencube-review)',
         ],
       },
       ollamaAlt: {
