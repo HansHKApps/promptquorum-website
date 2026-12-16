@@ -2,7 +2,7 @@
 // Added 2026-12-16. Facts from rakugo.chat (home, /guide/*, /privacy, /terms, /guides/sillytavern-iphone), read 2026-12-16; no hands-on testing.
 // Run by PlusDocs Inc. rakugo.app is an unrelated Japanese-learning product.
 // hybrid: replies come from hosted models or a BYOK provider, or a user's own OpenAI-format server (https://, or http:// on the same device).
-// hqCountry unset: privacy policy and terms name no country (the maker's email gave a US address) — owner to decide.
+// hqCountry US: owner's decision 2026-12-16, based on the Delaware address in the maker's email; privacy policy and terms name no country.
 // No version number or dated release is published, so pqReview and lastUpstreamUpdate stay unset.
 
 import type { ToolRecord } from './types'
@@ -24,6 +24,8 @@ export const app: ToolRecord = {
   status: 'listed',
   uses: ['chat', 'phone'],
   url: 'rakugo.chat',
+  hqCountry: 'US',
+  hqCountrySource: 'https://rakugo.chat/terms', // names the operator (PlusDocs Inc.) only; country is the owner's decision, see header
   storeLinks: { web: 'https://rakugo.chat' },
   installEffort: 'hosted',
   installEvidence: 'rakugo.chat/guide/what-is-rakugo: "runs in your web browser ... There is nothing to install." checked 2026-12-16',
