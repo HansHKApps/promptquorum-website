@@ -43,6 +43,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
+        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
+        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "farfalle-review",
         "title": "Farfalle Review: A Self-Hosted, Open-Source AI Search Engine",
         "url": "/power-local-llm/farfalle-review",
@@ -70,14 +78,6 @@
         "slug": "shimmy-review",
         "title": "Shimmy Review: A Single-Binary Rust Alternative to Ollama",
         "url": "/power-local-llm/shimmy-review",
-        "dateModified": "2026-12-15",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "turbo-fieldfare-review",
-        "title": "TurboFieldfare Review: Running Gemma 4 26B-A4B in 2 GB of RAM",
-        "url": "/power-local-llm/turbo-fieldfare-review",
         "dateModified": "2026-12-15",
         "tier": "about"
       }
@@ -885,6 +885,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
+        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
+        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ollama-review",
         "title": "Ollama Review: The One-Command Local LLM Runtime",
         "url": "/power-local-llm/ollama-review",
@@ -936,14 +944,6 @@
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-on-laptop",
-        "title": "Local LLM on a Laptop: What Runs on 8GB, 16GB & Apple Silicon (2026)",
-        "url": "/local-llms/local-llm-on-laptop",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -2920,6 +2920,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
+        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
+        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "local-llm-openai-compatible-api",
         "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
@@ -2972,14 +2980,6 @@
         "slug": "best-local-coding-models-2026",
         "title": "Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral",
         "url": "/power-local-llm/best-local-coding-models-2026",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "deepseek-vs-qwen-coding-local-2026",
-        "title": "DeepSeek V4 vs Qwen3.8 for Local Coding 2026",
-        "url": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -3050,6 +3050,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
+        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
+        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -3063,14 +3071,6 @@
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
-        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
-        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
-        "dateModified": "2026-10-17",
         "tier": "about"
       },
       {
@@ -3389,6 +3389,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
+        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
+        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
+        "dateModified": "2026-12-15",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -3400,14 +3408,6 @@
         "slug": "best-local-llm-ide-plugins-2026",
         "title": "Best IDE Plugins for Local LLMs in 2026 (VS Code, JetBrains & LM Studio)",
         "url": "/power-local-llm/best-local-llm-ide-plugins-2026",
-        "dateModified": "2026-10-17",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
-        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
-        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
         "dateModified": "2026-10-17",
         "tier": "about"
       }
@@ -14960,6 +14960,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "exprism-review",
+        "title": "Exprism Review: Creator Workspace with Local AI for Mac and Windows",
+        "url": "/power-local-llm/exprism-review",
+        "dateModified": "2026-12-16",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "open-webui-review",
         "title": "Open WebUI in 2026: The Self-Hosted ChatGPT Interface for Ollama and Any AI Model",
@@ -14993,17 +15001,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "enclave-ai-review-2026",
-        "title": "Enclave AI Review: On-Device AI for iPhone, iPad, Mac",
-        "url": "/power-local-llm/enclave-ai-review",
+        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
+        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
+        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "exprism-review",
-        "title": "Exprism Review: Creator Workspace with Local AI for Mac and Windows",
-        "url": "/power-local-llm/exprism-review",
+        "slug": "enclave-ai-review-2026",
+        "title": "Enclave AI Review: On-Device AI for iPhone, iPad, Mac",
+        "url": "/power-local-llm/enclave-ai-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
       },
@@ -15020,14 +15028,6 @@
         "slug": "intentkit-review",
         "title": "IntentKit Review: Self-Hosted Agent Cluster With Built-In APIs",
         "url": "/power-local-llm/intentkit-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lmdeploy-review",
-        "title": "LMDeploy Review: High-Throughput LLM Serving and Quantization",
-        "url": "/power-local-llm/lmdeploy-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
@@ -17458,7 +17458,7 @@
         "slug": "exprism-review",
         "title": "Exprism Review: Creator Workspace with Local AI for Mac and Windows",
         "url": "/power-local-llm/exprism-review",
-        "dateModified": "2026-12-15",
+        "dateModified": "2026-12-16",
         "tier": "about"
       },
       {
