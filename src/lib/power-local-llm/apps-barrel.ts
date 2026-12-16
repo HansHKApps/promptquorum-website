@@ -241,6 +241,7 @@ import { app as app_babyagi } from './apps/babyagi'
 import { app as app_metagpt } from './apps/metagpt'
 import { app as app_agnai } from './apps/agnai'
 import { app as app_risuai } from './apps/risuai'
+import { app as app_rakugo } from './apps/rakugo'
 import { app as app_second_me } from './apps/second-me'
 
 // Section A + B additions from apps-to-add.md — approved 2026-09-05
@@ -602,6 +603,7 @@ export const localAiApps: ToolRecord[] = [
   app_metagpt,
   app_agnai,
   app_risuai,
+  app_rakugo,
   app_second_me,
   app_goose,
   app_zed,

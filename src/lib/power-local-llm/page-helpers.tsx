@@ -1135,7 +1135,7 @@ const HUB_THEMES: Array<{
       'metagpt-agnai-risuai-explained',
       'backyard-ai-review-local-roleplay',
       'agnai-review',
-      'risuai-review',
+      'risuai-review', 'rakugo-review',
       'rin-chat-review',
       'swerve-ai-review',
       'hiwaifu-review',
