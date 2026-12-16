@@ -515,6 +515,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'agnai-review':                            'agnai-review',
   'metagpt-review':                          'metagpt-review',
   'risuai-review':                           'risuai-review',
+  'rakugo-review':                           'rakugo-review',
   // Zed review — 2026-09-12
   'zed-review':                              'zed-review',
   // GitHub Copilot CLI review — 2026-09-12

@@ -141,6 +141,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'metagpt':                                 'metagpt',
   'agnai':                                   'agnai',
   'risuai':                                  'risuai',
+  'rakugo':                                  'rakugo',
   'second-me':                               'second-me',
 
   // Section A + B additions from apps-to-add.md — approved 2026-09-05

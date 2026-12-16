@@ -699,6 +699,11 @@
     "urlSlug": "risuai-review",
     "url": "/power-local-llm/risuai-review"
   },
+  "rakugo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rakugo-review",
+    "url": "/power-local-llm/rakugo-review"
+  },
   "second-me": {
     "cluster": "power-local-llm",
     "urlSlug": "second-me-review",
