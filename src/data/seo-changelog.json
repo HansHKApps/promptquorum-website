@@ -107177,5 +107177,24 @@
       "t14": "2026-12-29",
       "t28": "2027-01-12"
     }
+  },
+  {
+    "id": "e89f7527-748a-4f68-8c2e-282b84fd7dd5",
+    "slug": "/power-local-llm",
+    "date": "2026-12-16T21:02:57.297Z",
+    "fields": [
+      {
+        "field": "affiliateButtons",
+        "old": "device cards outside the test",
+        "new": "device cards follow the page arm; shop name on half of W/S pages"
+      }
+    ],
+    "reason": "Not an SEO change: in-text affiliate button test round 1 live (arms P0/T0/W/S + shop name) on 126 pages; docs/affiliate-inline-button-test.md. First look 2026-12-24, read 2027-01-07.",
+    "baseline": null,
+    "deployedAt": "2026-12-16",
+    "measure": {
+      "t14": "2026-12-30",
+      "t28": "2027-01-13"
+    }
   }
 ]
