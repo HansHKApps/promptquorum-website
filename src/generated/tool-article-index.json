@@ -17453,6 +17453,20 @@
     "totalCount": 3,
     "capped": false
   },
+  "NoSignal AI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "nosignal-ai-review",
+        "title": "NoSignal AI Review: Offline AI Chatbot on a USB Stick",
+        "url": "/power-local-llm/nosignal-ai-review",
+        "dateModified": "2026-12-17",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Local AI: Offline Private Chat (Huaxiaoman)": {
     "articles": [
       {
