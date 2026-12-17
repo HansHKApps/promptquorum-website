@@ -1,4 +1,4 @@
-// Power Local LLM — DigitalOcean vs. AWS vs. CoreWeave vs. RunPod: Best Cloud for AI
+// Power Local LLM — DigitalOcean vs. AWS vs. CoreWeave vs. Runpod: Best Cloud for AI
 // Companies (2026)
 // Slug: digitalocean-vs-aws-cloud-for-ai-companies (unchanged from the original
 // 5-provider version published 2026-09-05 — same day, same URL, restructured per
@@ -9,16 +9,16 @@
 // encyclopedia of 8 equals):
 //   - DigitalOcean = primary recommendation (small/growing AI teams)
 //   - AWS = primary hyperscaler comparison (enterprise)
-//   - CoreWeave, RunPod, Lambda = specialist GPU-cloud competitors
+//   - CoreWeave, Runpod, Lambda = specialist GPU-cloud competitors
 //   - Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure = enterprise
 //     alternatives, each for one specific reason (TPUs, Azure OpenAI Service,
 //     cheapest raw economics)
 //
-// This revision folds in and RETIRES cloud-gpu-rental-guide-2026.ts (RunPod vs
+// This revision folds in and RETIRES cloud-gpu-rental-guide-2026.ts (Runpod vs
 // Lambda vs Vast.ai) — that page 301-redirects here (see next.config.ts) rather
-// than duplicating RunPod/Lambda coverage across two pages. Vast.ai is mentioned
-// once as the marketplace-style alternative to RunPod but does not get its own
-// section — RunPod is the marketplace-adjacent pick in this 8-provider set.
+// than duplicating Runpod/Lambda coverage across two pages. Vast.ai is mentioned
+// once as the marketplace-style alternative to Runpod but does not get its own
+// section — Runpod is the marketplace-adjacent pick in this 8-provider set.
 //
 // Mode A (affiliate-writing SKILL.md): "best for X" per provider, not a forced
 // "best overall" — the 8 providers serve different jobs.
@@ -26,7 +26,7 @@
 // Outbound links carry no affiliate tags — PromptQuorum has not joined any of
 // these programs. Plain URLs only, consistent with best-web-hosting-2026.ts.
 //
-// Pricing re-verified from vendor pages/APIs on 2026-11-06; DigitalOcean, AWS (p5.48xlarge $55.04/hr) re-read 2026-11-07, unchanged; Lambda and RunPod prices re-read directly 2026-11-22 — see Sources section — GPU
+// Pricing re-verified from vendor pages/APIs on 2026-11-06; DigitalOcean, AWS (p5.48xlarge $55.04/hr) re-read 2026-11-07, unchanged; Lambda and Runpod prices re-read directly 2026-11-22 — see Sources section — GPU
 // cloud pricing changes fast; next_refresh_due below reflects that.
 
 import type { Language } from '@/lib/blog/blogContent'

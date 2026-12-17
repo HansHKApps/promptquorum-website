@@ -2,7 +2,7 @@
 // Slug: qwen-local-deployment-complete-guide-2026
 // Covers: Advanced Qwen deployment — multi-GPU, Docker API server, production config.
 // DOES NOT OVERLAP WITH: run-qwen-locally-guide-2026 (basic Ollama setup only)
-// Affiliate: Minisforum mini PCs, AOOSTAR OCuLink mini PCs, RunPod/Vast.ai
+// Affiliate: Minisforum mini PCs, AOOSTAR OCuLink mini PCs, Runpod/Vast.ai
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
