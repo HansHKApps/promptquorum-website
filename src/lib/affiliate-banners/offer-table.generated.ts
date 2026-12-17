@@ -395,7 +395,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
    "zh": "云 GPU"
   },
   "offer": "cloud-gpu",
-  "topics": "cloud GPU pricing, RunPod, Vast.ai, GPU hosting",
+  "topics": "cloud GPU pricing, Runpod, Vast.ai, GPU hosting",
   "page": "/prompt-bites/cloud-gpu-cost-per-hour",
   "picture": "cloud-gpu"
  },
