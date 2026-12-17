@@ -174,6 +174,7 @@ import { app as app_readanydoc } from './apps/readanydoc'
 import { app as app_chattermate } from './apps/chattermate'
 import { app as app_pocketbot } from './apps/pocketbot'
 import { app as app_chocky } from './apps/chocky'
+import { app as app_nosignal_ai } from './apps/nosignal-ai'
 import { app as app_local_ai_huaxiaoman } from './apps/local-ai-huaxiaoman'
 import { app as app_locul } from './apps/locul'
 import { app as app_exprism } from './apps/exprism'
@@ -868,6 +869,7 @@ export const localAiApps: ToolRecord[] = [
   app_chattermate,
   app_pocketbot,
   app_chocky,
+  app_nosignal_ai,
   app_local_ai_huaxiaoman,
   app_locul,
   app_exprism,

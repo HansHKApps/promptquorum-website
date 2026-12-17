@@ -2019,6 +2019,11 @@
     "urlSlug": "chocky-review",
     "url": "/power-local-llm/chocky-review"
   },
+  "nosignal-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nosignal-ai-review",
+    "url": "/power-local-llm/nosignal-ai-review"
+  },
   "local-ai-huaxiaoman": {
     "cluster": "power-local-llm",
     "urlSlug": "local-ai-huaxiaoman-review",

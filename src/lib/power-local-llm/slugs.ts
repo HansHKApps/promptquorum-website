@@ -443,6 +443,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'chattermate-review':                      'chattermate-review',
   'pocketbot-review':                       'pocketbot-review',
   'chocky-review':                          'chocky-review',
+  'nosignal-ai-review':                          'nosignal-ai-review',
   'local-ai-huaxiaoman-review': 'local-ai-huaxiaoman-review',
   'locul-review': 'locul-review',
   'exprism-review': 'exprism-review',

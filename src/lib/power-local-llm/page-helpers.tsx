@@ -915,7 +915,7 @@ const HUB_THEMES: Array<{
       'rapr-ai-review',
       'voxa-review',
       'locally-ai-review',
-      'hilbertraum-review',
+      'hilbertraum-review', 'nosignal-ai-review',
       'friedrichai-review',
       'spiritbox-ultimate-review',
       'arynwood-mcp-review',
