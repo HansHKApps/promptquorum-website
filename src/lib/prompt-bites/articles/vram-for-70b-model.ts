@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'A Llama 3.3 70B model at Q4_K_M is a 43 GB download; context needs memory on top, so plan about 48 GB',
           'Two common local options: two 24 GB GPUs, or a Mac with 64 GB or more of unified memory',
-          'For light use, renting costs less than buying: RunPod listed 48 GB GPUs from $0.33 an hour (28 November 2026)',
+          'For light use, renting costs less than buying: Runpod listed 48 GB GPUs from $0.33 an hour (28 November 2026)',
         ],
       },
       body1: {
@@ -113,7 +113,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'When Cloud Makes More Sense Than Local',
         content: [
-          'On 28 November 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a> listed the 48 GB RTX A6000 at $0.33 an hour on Community Cloud and $0.69 on Secure Cloud, and the 48 GB A40 at $0.35 and $0.59. Two used RTX 3090s cost $3,000–3,450 for the cards alone (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM price tracker</a>, dated 23 November 2026). That equals about 4,300–10,500 hours of A6000 rental at $0.69–0.33 an hour. The comparison ignores the rest of the PC, electricity, storage fees, resale value and speed differences. See <a href="/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">the single-card buy-vs-rent breakdown</a> for the same question on one RTX 3090.',
+          'On 28 November 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> listed the 48 GB RTX A6000 at $0.33 an hour on Community Cloud and $0.69 on Secure Cloud, and the 48 GB A40 at $0.35 and $0.59. Two used RTX 3090s cost $3,000–3,450 for the cards alone (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM price tracker</a>, dated 23 November 2026). That equals about 4,300–10,500 hours of A6000 rental at $0.69–0.33 an hour. The comparison ignores the rest of the PC, electricity, storage fees, resale value and speed differences. See <a href="/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">the single-card buy-vs-rent breakdown</a> for the same question on one RTX 3090.',
           'At 5 hours a week, even 4,300 hours takes more than 16 years, so for light use renting costs less than buying two cards. Local 70B makes sense when data must stay on your own hardware, or when use is heavy and sustained. For smaller models that fit on consumer GPUs, see <a href="/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">the VRAM tier guide</a>.',
           'For a full breakdown of 70B deployment strategies, see <a href="/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">how to run 70B models with 24 GB VRAM</a>.',
         ],
@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B in Q4_K_M ist ein 43-GB-Download; der Kontext braucht zusätzlichen Speicher, planen Sie daher etwa 48 GB ein',
           'Zwei gängige lokale Wege: zwei 24-GB-GPUs oder ein Mac mit mindestens 64 GB Unified Memory',
-          'Bei geringer Nutzung ist Mieten günstiger als Kaufen: RunPod listete 48-GB-GPUs ab 0,33 USD pro Stunde (28. November 2026)',
+          'Bei geringer Nutzung ist Mieten günstiger als Kaufen: Runpod listete 48-GB-GPUs ab 0,33 USD pro Stunde (28. November 2026)',
         ],
       },
       body1: {
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Wann Cloud sinnvoller ist als lokale Hardware',
         content: [
-          'Am 28. November 2026 listete <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a> die RTX A6000 mit 48 GB für 0,33 USD pro Stunde in der Community Cloud und 0,69 USD in der Secure Cloud, die A40 mit 48 GB für 0,35 und 0,59 USD. Zwei gebrauchte RTX 3090 kosten allein als Karten 3.000–3.450 USD (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">Preistracker von InsiderLLM</a>, Stand 23. November 2026). Das entspricht etwa 4.300–10.500 Mietstunden der A6000 bei 0,69–0,33 USD pro Stunde. Der Vergleich lässt den übrigen PC, Strom, Speichergebühren, Wiederverkaufswert und Tempounterschiede außen vor. Dieselbe Frage für eine einzelne RTX 3090 beantwortet <a href="/de/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">die Kaufen-oder-Mieten-Rechnung</a>.',
+          'Am 28. November 2026 listete <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> die RTX A6000 mit 48 GB für 0,33 USD pro Stunde in der Community Cloud und 0,69 USD in der Secure Cloud, die A40 mit 48 GB für 0,35 und 0,59 USD. Zwei gebrauchte RTX 3090 kosten allein als Karten 3.000–3.450 USD (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">Preistracker von InsiderLLM</a>, Stand 23. November 2026). Das entspricht etwa 4.300–10.500 Mietstunden der A6000 bei 0,69–0,33 USD pro Stunde. Der Vergleich lässt den übrigen PC, Strom, Speichergebühren, Wiederverkaufswert und Tempounterschiede außen vor. Dieselbe Frage für eine einzelne RTX 3090 beantwortet <a href="/de/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">die Kaufen-oder-Mieten-Rechnung</a>.',
           'Bei 5 Stunden pro Woche dauern selbst 4.300 Stunden mehr als 16 Jahre; bei geringer Nutzung ist Mieten daher günstiger als der Kauf von zwei Karten. Lokales 70B lohnt sich, wenn Daten auf der eigenen Hardware bleiben müssen oder die Nutzung intensiv und dauerhaft ist. Für kleinere Modelle, die auf Consumer-GPUs passen, siehe <a href="/de/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">den VRAM-Tier-Leitfaden</a>.',
           'Für eine vollständige Aufschlüsselung der 70B-Deployment-Strategien, siehe <a href="/de/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">wie man 70B-Modelle mit 24 GB VRAM betreibt</a>.',
         ],
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B en Q4_K_M pèse 43 Go ; le contexte demande de la mémoire en plus, prévoyez donc environ 48 Go',
           'Deux solutions locales courantes : deux GPU de 24 Go, ou un Mac avec au moins 64 Go de mémoire unifiée',
-          'Pour un usage léger, louer coûte moins qu\'acheter : RunPod affichait des GPU de 48 Go à partir de 0,33 $ de l\'heure (28 novembre 2026)',
+          'Pour un usage léger, louer coûte moins qu\'acheter : Runpod affichait des GPU de 48 Go à partir de 0,33 $ de l\'heure (28 novembre 2026)',
         ],
       },
       body1: {
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Quand le cloud est plus judicieux que le local',
         content: [
-          'Le 28 novembre 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a> affichait la RTX A6000 48 Go à 0,33 $ de l\'heure en Community Cloud et 0,69 $ en Secure Cloud, et l\'A40 48 Go à 0,35 $ et 0,59 $. Deux RTX 3090 d\'occasion coûtent 3 000–3 450 $ pour les seules cartes (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">suivi des prix d\'InsiderLLM</a>, daté du 23 novembre 2026). Cela équivaut à environ 4 300–10 500 heures de location d\'une A6000 à 0,69–0,33 $ de l\'heure. La comparaison ignore le reste du PC, l\'électricité, le stockage, la revente et les écarts de vitesse. Pour une seule RTX 3090, voir <a href="/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">le calcul acheter ou louer</a>.',
+          'Le 28 novembre 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> affichait la RTX A6000 48 Go à 0,33 $ de l\'heure en Community Cloud et 0,69 $ en Secure Cloud, et l\'A40 48 Go à 0,35 $ et 0,59 $. Deux RTX 3090 d\'occasion coûtent 3 000–3 450 $ pour les seules cartes (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">suivi des prix d\'InsiderLLM</a>, daté du 23 novembre 2026). Cela équivaut à environ 4 300–10 500 heures de location d\'une A6000 à 0,69–0,33 $ de l\'heure. La comparaison ignore le reste du PC, l\'électricité, le stockage, la revente et les écarts de vitesse. Pour une seule RTX 3090, voir <a href="/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">le calcul acheter ou louer</a>.',
           'À 5 heures par semaine, même 4 300 heures demandent plus de 16 ans : pour un usage léger, louer coûte moins qu\'acheter deux cartes. Un 70B local se justifie quand les données doivent rester sur votre matériel ou quand l\'usage est intensif et durable. Pour des modèles plus petits adaptés aux GPU grand public, consultez <a href="/fr/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">le guide des niveaux de VRAM</a>.',
           'Pour une analyse complète des stratégies de déploiement 70B, consultez <a href="/fr/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">comment faire tourner des modèles 70B avec 24 Go de VRAM</a>.',
         ],
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70BのQ4_K_M版は43GBのダウンロードです。コンテキストには追加のメモリが必要なため、約48GBを目安にしてください',
           'ローカルの代表的な方法は、24GB GPU 2枚か、64GB以上のユニファイドメモリを持つMacです',
-          '利用が少ないなら購入よりレンタルが安くなります。RunPodは48GB GPUを1時間$0.33から掲載していました（2026年11月28日）',
+          '利用が少ないなら購入よりレンタルが安くなります。Runpodは48GB GPUを1時間$0.33から掲載していました（2026年11月28日）',
         ],
       },
       body1: {
@@ -348,7 +348,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'クラウドの方がローカルより合理的な場合',
         content: [
-          '2026年11月28日時点で、<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a>は48GBのRTX A6000をCommunity Cloudで1時間$0.33、Secure Cloudで$0.69、48GBのA40をそれぞれ$0.35と$0.59で掲載していました。中古RTX 3090 2枚はカードだけで$3,000–3,450です（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLMの価格トラッカー</a>、2026年11月23日付）。これは1時間$0.69–0.33のA6000レンタル約4,300–10,500時間分に当たります。この比較は、PCの他の部品、電気代、ストレージ料金、売却価格、速度差を考慮していません。RTX 3090 1枚の場合は<a href="/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">購入とレンタルの比較</a>をご覧ください。',
+          '2026年11月28日時点で、<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>は48GBのRTX A6000をCommunity Cloudで1時間$0.33、Secure Cloudで$0.69、48GBのA40をそれぞれ$0.35と$0.59で掲載していました。中古RTX 3090 2枚はカードだけで$3,000–3,450です（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLMの価格トラッカー</a>、2026年11月23日付）。これは1時間$0.69–0.33のA6000レンタル約4,300–10,500時間分に当たります。この比較は、PCの他の部品、電気代、ストレージ料金、売却価格、速度差を考慮していません。RTX 3090 1枚の場合は<a href="/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">購入とレンタルの比較</a>をご覧ください。',
           '週5時間の利用では、4,300時間でも16年以上かかります。利用が少ないなら、カード2枚を買うよりレンタルが安くなります。データを自分のハードウェアに留める必要がある場合や、継続的に多く使う場合は、ローカルの70Bに意味があります。コンシューマー向けGPUに収まる小さなモデルは<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM階層ガイド</a>をご覧ください。',
           '70Bの導入方法の詳しい解説は<a href="/ja/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">24GB VRAMで70Bモデルを動かす方法</a>をご覧ください。',
         ],
@@ -405,7 +405,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B的Q4_K_M版本下载体积为43GB；上下文需要额外内存，建议按约48GB规划',
           '常见的两种本地方案：两张24GB显卡，或统一内存64GB及以上的Mac',
-          '使用量少时租用比购买便宜：RunPod列出的48GB GPU为每小时$0.33起（2026年11月28日）',
+          '使用量少时租用比购买便宜：Runpod列出的48GB GPU为每小时$0.33起（2026年11月28日）',
         ],
       },
       body1: {
@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: '何时云端比本地更合理',
         content: [
-          '2026年11月28日，<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a>列出48GB的RTX A6000在Community Cloud每小时$0.33、Secure Cloud $0.69，48GB的A40分别为$0.35和$0.59。两张二手RTX 3090仅显卡就要$3,000–3,450（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM价格追踪页</a>，数据日期2026年11月23日），相当于按每小时$0.69–0.33租用A6000约4,300–10,500小时。该比较未计入主机其他部件、电费、存储费、转售价值和速度差异。单张RTX 3090的同类问题见<a href="/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">单卡买还是租的分析</a>。',
+          '2026年11月28日，<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>列出48GB的RTX A6000在Community Cloud每小时$0.33、Secure Cloud $0.69，48GB的A40分别为$0.35和$0.59。两张二手RTX 3090仅显卡就要$3,000–3,450（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM价格追踪页</a>，数据日期2026年11月23日），相当于按每小时$0.69–0.33租用A6000约4,300–10,500小时。该比较未计入主机其他部件、电费、存储费、转售价值和速度差异。单张RTX 3090的同类问题见<a href="/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">单卡买还是租的分析</a>。',
           '按每周5小时计算，即使4,300小时也需要16年以上，因此使用量少时租用比买两张卡便宜。当数据必须留在自有硬件上，或使用量大且持续时，本地70B才更有意义。适合消费级GPU的较小模型请参阅<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">显存层级指南</a>。',
           '70B部署策略的完整分析，请参阅<a href="/zh/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">如何用24 GB显存运行70B模型</a>。',
         ],
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'O Llama 3.3 70B em Q4_K_M é um download de 43 GB; o contexto precisa de memória adicional, então planeje cerca de 48 GB',
           'Duas opções locais comuns: duas GPUs de 24 GB ou um Mac com 64 GB ou mais de memória unificada',
-          'Para uso leve, alugar custa menos que comprar: a RunPod listava GPUs de 48 GB a partir de $0,33 por hora (28 de novembro de 2026)',
+          'Para uso leve, alugar custa menos que comprar: a Runpod listava GPUs de 48 GB a partir de $0,33 por hora (28 de novembro de 2026)',
         ],
       },
       body1: {
@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Quando a nuvem faz mais sentido que o local',
         content: [
-          'Em 28 de novembro de 2026, a <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a> listava a RTX A6000 de 48 GB por $0,33 por hora no Community Cloud e $0,69 no Secure Cloud, e a A40 de 48 GB por $0,35 e $0,59. Duas RTX 3090 usadas custam $3.000–3.450 só em placas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">monitor de preços do InsiderLLM</a>, datado de 23 de novembro de 2026). Isso equivale a cerca de 4.300–10.500 horas de aluguel da A6000 a $0,69–0,33 por hora. A comparação ignora o restante do PC, energia, armazenamento, revenda e diferenças de velocidade. Para uma única RTX 3090, veja <a href="/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">a conta de comprar ou alugar</a>.',
+          'Em 28 de novembro de 2026, a <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> listava a RTX A6000 de 48 GB por $0,33 por hora no Community Cloud e $0,69 no Secure Cloud, e a A40 de 48 GB por $0,35 e $0,59. Duas RTX 3090 usadas custam $3.000–3.450 só em placas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">monitor de preços do InsiderLLM</a>, datado de 23 de novembro de 2026). Isso equivale a cerca de 4.300–10.500 horas de aluguel da A6000 a $0,69–0,33 por hora. A comparação ignora o restante do PC, energia, armazenamento, revenda e diferenças de velocidade. Para uma única RTX 3090, veja <a href="/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">a conta de comprar ou alugar</a>.',
           'Com 5 horas por semana, mesmo 4.300 horas levam mais de 16 anos, então para uso leve alugar custa menos que comprar duas placas. Um 70B local faz sentido quando os dados precisam ficar no seu hardware ou o uso é intenso e contínuo. Para modelos menores que cabem em GPUs de consumo, veja <a href="/pt/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">o guia de níveis de VRAM</a>.',
           'Para uma análise completa das estratégias de implantação 70B, veja <a href="/pt/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">como executar modelos 70B com 24 GB de VRAM</a>.',
         ],
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B en Q4_K_M es una descarga de 43 GB; el contexto necesita memoria adicional, así que cuenta con unos 48 GB',
           'Dos opciones locales habituales: dos GPU de 24 GB o un Mac con 64 GB o más de memoria unificada',
-          'Para un uso ligero, alquilar sale más barato que comprar: RunPod listaba GPU de 48 GB desde $0,33 por hora (28 de noviembre de 2026)',
+          'Para un uso ligero, alquilar sale más barato que comprar: Runpod listaba GPU de 48 GB desde $0,33 por hora (28 de noviembre de 2026)',
         ],
       },
       body1: {
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Cuándo la nube tiene más sentido que lo local',
         content: [
-          'El 28 de noviembre de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a> listaba la RTX A6000 de 48 GB a $0,33 por hora en Community Cloud y $0,69 en Secure Cloud, y la A40 de 48 GB a $0,35 y $0,59. Dos RTX 3090 usadas cuestan $3.000–3.450 solo en tarjetas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">seguimiento de precios de InsiderLLM</a>, con fecha 23 de noviembre de 2026). Eso equivale a unas 4.300–10.500 horas de alquiler de la A6000 a $0,69–0,33 por hora. La comparación no incluye el resto del PC, la electricidad, el almacenamiento, la reventa ni las diferencias de velocidad. Para una sola RTX 3090, consulta <a href="/es/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">el cálculo de comprar o alquilar</a>.',
+          'El 28 de noviembre de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> listaba la RTX A6000 de 48 GB a $0,33 por hora en Community Cloud y $0,69 en Secure Cloud, y la A40 de 48 GB a $0,35 y $0,59. Dos RTX 3090 usadas cuestan $3.000–3.450 solo en tarjetas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">seguimiento de precios de InsiderLLM</a>, con fecha 23 de noviembre de 2026). Eso equivale a unas 4.300–10.500 horas de alquiler de la A6000 a $0,69–0,33 por hora. La comparación no incluye el resto del PC, la electricidad, el almacenamiento, la reventa ni las diferencias de velocidad. Para una sola RTX 3090, consulta <a href="/es/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">el cálculo de comprar o alquilar</a>.',
           'A 5 horas por semana, incluso 4.300 horas suponen más de 16 años, así que para un uso ligero alquilar sale más barato que comprar dos tarjetas. Un 70B local tiene sentido cuando los datos deben quedarse en tu hardware o el uso es intenso y sostenido. Para modelos más pequeños que caben en GPU de consumo, consulta <a href="/es/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">la guía de niveles de VRAM</a>.',
           'Para un desglose completo de estrategias de despliegue 70B, consulta <a href="/es/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">cómo ejecutar modelos 70B con 24 GB de VRAM</a>.',
         ],
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B بصيغة Q4_K_M تنزيل بحجم 43 جيجابايت؛ ويحتاج السياق إلى ذاكرة إضافية، فخطّط لنحو 48 جيجابايت',
           'خياران محليان شائعان: بطاقتان بسعة 24 جيجابايت، أو Mac بذاكرة موحدة 64 جيجابايت فأكثر',
-          'في الاستخدام الخفيف يكون الاستئجار أرخص من الشراء: أدرجت RunPod بطاقات بسعة 48 جيجابايت ابتداءً من $0.33 في الساعة (28 نوفمبر 2026)',
+          'في الاستخدام الخفيف يكون الاستئجار أرخص من الشراء: أدرجت Runpod بطاقات بسعة 48 جيجابايت ابتداءً من $0.33 في الساعة (28 نوفمبر 2026)',
         ],
       },
       body1: {
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'متى تكون السحابة أجدى من المحلي',
         content: [
-          'في 28 نوفمبر 2026 أدرجت <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a> بطاقة RTX A6000 بسعة 48 جيجابايت بسعر $0.33 في الساعة على Community Cloud و$0.69 على Secure Cloud، وبطاقة A40 بسعة 48 بسعر $0.35 و$0.59. وتكلّف بطاقتا RTX 3090 المستعملتان $3,000–3,450 للبطاقتين وحدهما (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">متتبّع الأسعار لدى InsiderLLM</a>، بتاريخ 23 نوفمبر 2026). ويعادل ذلك نحو 4,300–10,500 ساعة من استئجار A6000 بسعر $0.69–0.33 في الساعة. ولا تشمل المقارنة بقية الحاسوب ولا الكهرباء ولا رسوم التخزين ولا قيمة إعادة البيع ولا فروق السرعة. وللسؤال نفسه عن بطاقة واحدة، راجع <a href="/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">حساب الشراء مقابل الاستئجار</a>.',
+          'في 28 نوفمبر 2026 أدرجت <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> بطاقة RTX A6000 بسعة 48 جيجابايت بسعر $0.33 في الساعة على Community Cloud و$0.69 على Secure Cloud، وبطاقة A40 بسعة 48 بسعر $0.35 و$0.59. وتكلّف بطاقتا RTX 3090 المستعملتان $3,000–3,450 للبطاقتين وحدهما (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">متتبّع الأسعار لدى InsiderLLM</a>، بتاريخ 23 نوفمبر 2026). ويعادل ذلك نحو 4,300–10,500 ساعة من استئجار A6000 بسعر $0.69–0.33 في الساعة. ولا تشمل المقارنة بقية الحاسوب ولا الكهرباء ولا رسوم التخزين ولا قيمة إعادة البيع ولا فروق السرعة. وللسؤال نفسه عن بطاقة واحدة، راجع <a href="/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">حساب الشراء مقابل الاستئجار</a>.',
           'بمعدل 5 ساعات أسبوعيًا، تستغرق حتى 4,300 ساعة أكثر من 16 عامًا، لذا يكون الاستئجار في الاستخدام الخفيف أرخص من شراء بطاقتين. ويكون تشغيل 70B محليًا منطقيًا حين يجب أن تبقى البيانات على عتادك، أو حين يكون الاستخدام كثيفًا ومستمرًا. وللنماذج الأصغر التي تتسع لها بطاقات المستهلك، راجع <a href="/ar/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">دليل مستويات VRAM</a>.',
           'للاطلاع على تفصيل كامل لاستراتيجيات تشغيل 70B، راجع <a href="/ar/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">كيفية تشغيل نماذج 70B على 24 GB VRAM</a>.',
         ],
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B의 Q4_K_M 다운로드는 43GB입니다. 컨텍스트에는 메모리가 추가로 필요하므로 약 48GB를 기준으로 하십시오',
           '대표적인 로컬 방법은 24GB GPU 2장 또는 64GB 이상 통합 메모리의 Mac입니다',
-          '사용량이 적으면 구매보다 대여가 저렴합니다. RunPod에는 48GB GPU가 시간당 $0.33부터 등록되어 있었습니다(2026년 11월 28일)',
+          '사용량이 적으면 구매보다 대여가 저렴합니다. Runpod에는 48GB GPU가 시간당 $0.33부터 등록되어 있었습니다(2026년 11월 28일)',
         ],
       },
       body1: {
@@ -786,7 +786,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: '클라우드가 로컬보다 유리한 경우',
         content: [
-          '2026년 11월 28일 <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod</a>에는 48GB RTX A6000이 Community Cloud 시간당 $0.33, Secure Cloud $0.69로, 48GB A40이 각각 $0.35와 $0.59로 등록되어 있었습니다. 중고 RTX 3090 2장은 카드만 $3,000–3,450입니다(<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM 가격 추적 페이지</a>, 2026년 11월 23일 기준). 이는 시간당 $0.69–0.33의 A6000 대여 약 4,300–10,500시간에 해당합니다. 이 비교에는 PC의 나머지 부품, 전기료, 저장 요금, 재판매 가치, 속도 차이가 빠져 있습니다. RTX 3090 한 장의 경우는 <a href="/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">구매와 대여 비교 분석</a>을 참고하십시오.',
+          '2026년 11월 28일 <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>에는 48GB RTX A6000이 Community Cloud 시간당 $0.33, Secure Cloud $0.69로, 48GB A40이 각각 $0.35와 $0.59로 등록되어 있었습니다. 중고 RTX 3090 2장은 카드만 $3,000–3,450입니다(<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM 가격 추적 페이지</a>, 2026년 11월 23일 기준). 이는 시간당 $0.69–0.33의 A6000 대여 약 4,300–10,500시간에 해당합니다. 이 비교에는 PC의 나머지 부품, 전기료, 저장 요금, 재판매 가치, 속도 차이가 빠져 있습니다. RTX 3090 한 장의 경우는 <a href="/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">구매와 대여 비교 분석</a>을 참고하십시오.',
           '주 5시간 사용이라면 4,300시간도 16년 이상 걸리므로, 사용량이 적을 때는 카드 2장을 사는 것보다 대여가 저렴합니다. 데이터가 자체 하드웨어에 남아야 하거나 사용량이 많고 지속적이라면 로컬 70B가 의미가 있습니다. 소비자용 GPU에 들어가는 더 작은 모델은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM 등급 가이드</a>를 참고하십시오.',
           '70B 배포 전략의 전체 분석은 <a href="/ko/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">24GB VRAM으로 70B 모델을 실행하는 방법</a>을 참고하십시오.',
         ],

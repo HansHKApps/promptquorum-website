@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'AutoDL A100 80 GB (¥5.98/hr) is cheaper than Alibaba Cloud PAI (¥8–12/hr) and Tencent Cloud TI (¥7.5–10/hr) for the same card. Prices re-verified against the AutoDL price page and independent GPU-rental pricing trackers in November 2026; the H100 rate above rose from ¥11.98/hr to ¥12.98/hr since the last check, in line with a wider China GPU-rental price increase — Alibaba Cloud raised several compute offerings 5–34% (effective April 2026) and Tencent Cloud raised AI-compute list prices 5% (effective May 2026), and market H100 rental rates are reported up 20–30% since October 2025. Rates still change with supply and promotions — confirm the live rate at [autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price) before booking. AutoDL remains the lowest-cost option in this comparison. → [Check current AutoDL GPU prices](https://www.autodl.com)',
         items: [
           '**Billing model:** Per-second billing, pay-as-you-go. No monthly commitment; stop the instance to stop charges. A ¥10 free credit for new accounts covers ~1.5 hours of A100 80 GB testing.',
-          '**AutoDL vs similar compute platforms:** For Chinese workloads, Featurize and Hengyuan Cloud (恒源云) offer comparable per-minute billing and community images; 智星云 (Zhixingyun) sometimes undercuts AutoDL on RTX 4090 and A100 80 GB. For international access with card payment, Vast.ai (marketplace, usually the lowest hourly price) and RunPod (more predictable, pre-built templates) are the closest equivalents.',
+          '**AutoDL vs similar compute platforms:** For Chinese workloads, Featurize and Hengyuan Cloud (恒源云) offer comparable per-minute billing and community images; 智星云 (Zhixingyun) sometimes undercuts AutoDL on RTX 4090 and A100 80 GB. For international access with card payment, Vast.ai (marketplace, usually the lowest hourly price) and Runpod (more predictable, pre-built templates) are the closest equivalents.',
           '**When AutoDL wins:** development, burst fine-tuning, and cost-sensitive batch inference where occasional spot preemption is acceptable. For guaranteed availability with an SLA, use Alibaba Cloud PAI or Tencent Cloud TI on-demand instances instead.',
         ],
         affiliateLinks: [
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '0': 'AutoDL (Ollama)', '1': 'A100 80 GB', '2': '16–20 tok/s', '3': '~180ms', '4': 'Standard Ollama stack, no optimization' },
           { '0': 'AutoDL (vLLM)', '1': 'A100 80 GB', '2': '19–24 tok/s', '3': '~150ms', '4': 'vLLM with AWQ quantization' },
           { '0': 'Tencent Cloud TI (vLLM)', '1': 'A100 80 GB', '2': '17–22 tok/s', '3': '~160ms', '4': 'Standard vLLM stack' },
-          { '0': 'RunPod (Western, A100 80 GB)', '1': 'A100 80 GB', '2': '15–18 tok/s', '3': '~200ms', '4': 'Higher latency from cross-Pacific routing' },
+          { '0': 'Runpod (Western, A100 80 GB)', '1': 'A100 80 GB', '2': '15–18 tok/s', '3': '~200ms', '4': 'Higher latency from cross-Pacific routing' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-en.webp',
         imageCaption: 'Qwen Inference Speed by Provider -- Qwen2.5-72B on A100 80GB',
@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'China-resident data storage for China-facing products: any of the three — not a PIPL/GDPR compliance guarantee by itself (see the Compliance section)',
           ],
           cloudIf: [
-            'International team with no China presence: Use RunPod, Vast.ai, or Lambda Labs — easier payment and English-only console',
+            'International team with no China presence: Use Runpod, Vast.ai, or Lambda Labs — easier payment and English-only console',
             'Baidu search integration or ERNIE model: Baidu AI Cloud Qianfan — native ERNIE runtime',
             'Long-running training jobs with GPU SLA: Alibaba Cloud PAI or Tencent Cloud TI (both have enterprise SLAs)',
           ],
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'El A100 80 GB de AutoDL (¥5,98/h) es más barato que Alibaba Cloud PAI (¥8–12/h) y Tencent Cloud TI (¥7,5–10/h) para la misma tarjeta. Precios revisados frente a la página de precios de AutoDL y rastreadores independientes en noviembre de 2026; la tarifa de H100 subió de ¥11,98/h a ¥12,98/h desde la última revisión, en línea con una subida general de precios de alquiler de GPU en China — Alibaba Cloud encareció varias ofertas de cómputo un 5–34% (desde abril de 2026) y Tencent Cloud subió un 5% los precios de cómputo de IA (desde mayo de 2026), y el alquiler de H100 en el mercado chino habría subido un 20–30% desde octubre de 2025. Las tarifas siguen cambiando según la oferta y las promociones — confirma la tarifa en vivo en [autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price) antes de reservar. AutoDL sigue siendo la opción más económica de esta comparativa. → [Consulta precios de AutoDL](https://www.autodl.com)',
         items: [
           '**Modelo de facturación:** facturación por segundo, pago por uso. Sin compromiso mensual; detén la instancia para dejar de pagar. Un crédito gratuito de ¥10 para cuentas nuevas cubre ~1,5 horas de pruebas con A100 80 GB.',
-          '**AutoDL frente a plataformas de cómputo similares:** para cargas de trabajo chinas, Featurize y Hengyuan Cloud (恒源云) ofrecen facturación por minuto comparable e imágenes de comunidad; 智星云 (Zhixingyun) a veces está por debajo de AutoDL en RTX 4090 y A100 80 GB. Para acceso internacional con pago con tarjeta, Vast.ai (mercado, normalmente el precio por hora más bajo) y RunPod (más predecible, plantillas prediseñadas) son los equivalentes más cercanos.',
+          '**AutoDL frente a plataformas de cómputo similares:** para cargas de trabajo chinas, Featurize y Hengyuan Cloud (恒源云) ofrecen facturación por minuto comparable e imágenes de comunidad; 智星云 (Zhixingyun) a veces está por debajo de AutoDL en RTX 4090 y A100 80 GB. Para acceso internacional con pago con tarjeta, Vast.ai (mercado, normalmente el precio por hora más bajo) y Runpod (más predecible, plantillas prediseñadas) son los equivalentes más cercanos.',
           '**Cuándo gana AutoDL:** desarrollo, ajuste fino en ráfaga e inferencia por lotes sensible al coste donde la interrupción ocasional de spot es aceptable. Para disponibilidad garantizada con SLA, usa en su lugar instancias bajo demanda de Alibaba Cloud PAI o Tencent Cloud TI.',
         ],
         affiliateLinks: [
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'AutoDL (Ollama)', 'GPU': 'A100 80 GB', 'Velocidad Qwen2.5-72B (tok/s)': '16–20 tok/s', 'Latencia (primer token)': '~180ms', 'Notas': 'Stack Ollama estándar, sin optimización' },
           { 'Plataforma': 'AutoDL (vLLM)', 'GPU': 'A100 80 GB', 'Velocidad Qwen2.5-72B (tok/s)': '19–24 tok/s', 'Latencia (primer token)': '~150ms', 'Notas': 'vLLM con cuantización AWQ' },
           { 'Plataforma': 'Tencent Cloud TI (vLLM)', 'GPU': 'A100 80 GB', 'Velocidad Qwen2.5-72B (tok/s)': '17–22 tok/s', 'Latencia (primer token)': '~160ms', 'Notas': 'Stack vLLM estándar' },
-          { 'Plataforma': 'RunPod (occidental, A100 80 GB)', 'GPU': 'A100 80 GB', 'Velocidad Qwen2.5-72B (tok/s)': '15–18 tok/s', 'Latencia (primer token)': '~200ms', 'Notas': 'Mayor latencia por enrutamiento transpacífico' },
+          { 'Plataforma': 'Runpod (occidental, A100 80 GB)', 'GPU': 'A100 80 GB', 'Velocidad Qwen2.5-72B (tok/s)': '15–18 tok/s', 'Latencia (primer token)': '~200ms', 'Notas': 'Mayor latencia por enrutamiento transpacífico' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-es.webp',
         imageCaption: 'Velocidad de Inferencia Qwen por Proveedor -- Qwen2.5-72B en A100 80GB',
@@ -729,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Inferencia compatible con PIPL para productos orientados a China: cualquiera de los tres — todos almacenan datos en China',
           ],
           cloudIf: [
-            'Equipo internacional sin presencia en China: usa RunPod, Vast.ai o Lambda Labs — pago más sencillo y consola solo en inglés',
+            'Equipo internacional sin presencia en China: usa Runpod, Vast.ai o Lambda Labs — pago más sencillo y consola solo en inglés',
             'Integración con búsqueda de Baidu o modelo ERNIE: Baidu AI Cloud Qianfan — runtime nativo para ERNIE',
             'Trabajos de entrenamiento de larga duración con SLA de GPU: Alibaba Cloud PAI o Tencent Cloud TI (ambos tienen SLA empresariales)',
           ],
@@ -1026,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'A100 80 GB لدى AutoDL (¥5.98/ساعة) أرخص من Alibaba Cloud PAI (¥8–12/ساعة) وTencent Cloud TI (¥7.5–10/ساعة) للبطاقة نفسها. تمت إعادة التحقق من الأسعار مقابل صفحة أسعار AutoDL ومتتبعات مستقلة في نوفمبر 2026؛ ارتفع سعر H100 أعلاه من ¥11.98 إلى ¥12.98 للساعة منذ آخر تحقق، تماشيًا مع ارتفاع عام في أسعار تأجير وحدات GPU في الصين — رفعت Alibaba Cloud أسعار عدة خدمات حوسبة بنسبة 5–34% (من أبريل 2026) ورفعت Tencent Cloud أسعار حوسبة الذكاء الاصطناعي بنسبة 5% (من مايو 2026)، وتفيد تقارير السوق بارتفاع أسعار تأجير H100 بنسبة 20–30% منذ أكتوبر 2025. تظل الأسعار تتغيّر مع العرض والعروض الترويجية — تأكد من السعر الحي على [autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price) قبل الحجز. يبقى AutoDL الخيار الأقل تكلفة في هذه المقارنة. ← [تحقّق من أسعار AutoDL](https://www.autodl.com)',
         items: [
           '**نموذج الفوترة:** فوترة بالثانية، دفع حسب الاستخدام. لا التزام شهري؛ أوقف النسخة لإيقاف الرسوم. رصيد مجاني بقيمة ¥10 للحسابات الجديدة يغطي نحو 1.5 ساعة اختبار A100 80 GB.',
-          '**AutoDL مقابل منصات الحوسبة المماثلة:** للأحمال الصينية، يقدّم Featurize وHengyuan Cloud (恒源云) فوترة بالدقيقة مماثلة وصور مجتمعية؛ وأحيانًا يقلّ 智星云 (Zhixingyun) عن AutoDL في RTX 4090 وA100 80 GB. وللوصول الدولي بالدفع بالبطاقة، يُعد Vast.ai (سوق، عادةً أقل سعر بالساعة) وRunPod (أكثر قابلية للتنبؤ، قوالب جاهزة) أقرب المكافئات.',
+          '**AutoDL مقابل منصات الحوسبة المماثلة:** للأحمال الصينية، يقدّم Featurize وHengyuan Cloud (恒源云) فوترة بالدقيقة مماثلة وصور مجتمعية؛ وأحيانًا يقلّ 智星云 (Zhixingyun) عن AutoDL في RTX 4090 وA100 80 GB. وللوصول الدولي بالدفع بالبطاقة، يُعد Vast.ai (سوق، عادةً أقل سعر بالساعة) وRunpod (أكثر قابلية للتنبؤ، قوالب جاهزة) أقرب المكافئات.',
           '**متى يفوز AutoDL:** التطوير والضبط الدقيق الاندفاعي والاستدلال الدُفعي الحساس للتكلفة حيث يكون قطع spot العرضي مقبولًا. للتوافر المضمون مع SLA، استخدم بدلًا من ذلك نسخ عند الطلب من Alibaba Cloud PAI أو Tencent Cloud TI.',
         ],
         affiliateLinks: [
@@ -1079,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'AutoDL (Ollama)', 'GPU': 'A100 80 GB', 'سرعة Qwen2.5-72B (tok/s)': '16–20 tok/s', 'زمن الاستجابة (أول token)': 'نحو 180ms', 'ملاحظات': 'حزمة Ollama قياسية، دون تحسين' },
           { 'المنصة': 'AutoDL (vLLM)', 'GPU': 'A100 80 GB', 'سرعة Qwen2.5-72B (tok/s)': '19–24 tok/s', 'زمن الاستجابة (أول token)': 'نحو 150ms', 'ملاحظات': 'vLLM بتكميم AWQ' },
           { 'المنصة': 'Tencent Cloud TI (vLLM)', 'GPU': 'A100 80 GB', 'سرعة Qwen2.5-72B (tok/s)': '17–22 tok/s', 'زمن الاستجابة (أول token)': 'نحو 160ms', 'ملاحظات': 'حزمة vLLM قياسية' },
-          { 'المنصة': 'RunPod (غربي، A100 80 GB)', 'GPU': 'A100 80 GB', 'سرعة Qwen2.5-72B (tok/s)': '15–18 tok/s', 'زمن الاستجابة (أول token)': 'نحو 200ms', 'ملاحظات': 'زمن استجابة أعلى بسبب التوجيه عبر المحيط الهادئ' },
+          { 'المنصة': 'Runpod (غربي، A100 80 GB)', 'GPU': 'A100 80 GB', 'سرعة Qwen2.5-72B (tok/s)': '15–18 tok/s', 'زمن الاستجابة (أول token)': 'نحو 200ms', 'ملاحظات': 'زمن استجابة أعلى بسبب التوجيه عبر المحيط الهادئ' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-ar.webp',
         imageCaption: 'سرعة استدلال Qwen حسب المزوّد -- Qwen2.5-72B على A100 80GB',
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'تخزين البيانات داخل الصين لمنتجات موجَّهة نحو الصين: أي من الثلاثة — هذا ليس ضمانًا للامتثال لـ PIPL أو GDPR بمفرده (انظر قسم الامتثال)',
           ],
           cloudIf: [
-            'فريق دولي دون حضور في الصين: استخدم RunPod أو Vast.ai أو Lambda Labs — دفع أبسط ولوحة تحكم بالإنجليزية فقط',
+            'فريق دولي دون حضور في الصين: استخدم Runpod أو Vast.ai أو Lambda Labs — دفع أبسط ولوحة تحكم بالإنجليزية فقط',
             'تكامل مع بحث Baidu أو نموذج ERNIE: Baidu AI Cloud Qianfan — بيئة أصلية لـ ERNIE',
             'وظائف تدريب طويلة الأمد مع SLA لـ GPU: Alibaba Cloud PAI أو Tencent Cloud TI (كلاهما يملك SLA مؤسسي)',
           ],
@@ -1455,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'O A100 80 GB do AutoDL (¥5,98/h) é mais barato que o Alibaba Cloud PAI (¥8–12/h) e o Tencent Cloud TI (¥7,5–10/h) para a mesma placa. Preços reverificados em relação à página de preços da AutoDL e a rastreadores independentes em novembro de 2026; a tarifa da H100 acima subiu de ¥11,98/h para ¥12,98/h desde a última verificação, alinhada a um aumento mais amplo nos preços de aluguel de GPU na China — a Alibaba Cloud reajustou várias ofertas de computação em 5–34% (a partir de abril de 2026) e a Tencent Cloud reajustou os preços de computação de IA em 5% (a partir de maio de 2026), com o aluguel de H100 no mercado chinês reportado em alta de 20–30% desde outubro de 2025. As tarifas continuam mudando conforme oferta e promoções — confirme a tarifa ao vivo em [autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price) antes de reservar. O AutoDL continua sendo a opção mais econômica deste comparativo. → [Ver preços do AutoDL](https://www.autodl.com)',
         items: [
           '**Modelo de cobrança:** cobrança por segundo, pagamento por uso. Sem compromisso mensal; pare a instância para parar de pagar. Um crédito gratuito de ¥10 para novas contas cobre ~1,5 hora de testes com A100 80 GB.',
-          '**AutoDL frente a plataformas de computação similares:** para cargas de trabalho chinesas, Featurize e Hengyuan Cloud (恒源云) oferecem cobrança por minuto comparável e imagens de comunidade; o 智星云 (Zhixingyun) às vezes fica abaixo do AutoDL em RTX 4090 e A100 80 GB. Para acesso internacional com pagamento por cartão, Vast.ai (marketplace, normalmente o menor preço por hora) e RunPod (mais previsível, templates prontos) são os equivalentes mais próximos.',
+          '**AutoDL frente a plataformas de computação similares:** para cargas de trabalho chinesas, Featurize e Hengyuan Cloud (恒源云) oferecem cobrança por minuto comparável e imagens de comunidade; o 智星云 (Zhixingyun) às vezes fica abaixo do AutoDL em RTX 4090 e A100 80 GB. Para acesso internacional com pagamento por cartão, Vast.ai (marketplace, normalmente o menor preço por hora) e Runpod (mais previsível, templates prontos) são os equivalentes mais próximos.',
           '**Quando o AutoDL vence:** desenvolvimento, fine-tuning em rajada e inferência em lote sensível a custo em que a interrupção ocasional de spot é aceitável. Para disponibilidade garantida com SLA, use em vez disso instâncias sob demanda do Alibaba Cloud PAI ou do Tencent Cloud TI.',
         ],
         affiliateLinks: [
@@ -1508,7 +1508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'AutoDL (Ollama)', 'GPU': 'A100 80 GB', 'Velocidade Qwen2.5-72B (tok/s)': '16–20 tok/s', 'Latência (primeiro token)': '~180ms', 'Notas': 'Stack Ollama padrão, sem otimização' },
           { 'Plataforma': 'AutoDL (vLLM)', 'GPU': 'A100 80 GB', 'Velocidade Qwen2.5-72B (tok/s)': '19–24 tok/s', 'Latência (primeiro token)': '~150ms', 'Notas': 'vLLM com quantização AWQ' },
           { 'Plataforma': 'Tencent Cloud TI (vLLM)', 'GPU': 'A100 80 GB', 'Velocidade Qwen2.5-72B (tok/s)': '17–22 tok/s', 'Latência (primeiro token)': '~160ms', 'Notas': 'Stack vLLM padrão' },
-          { 'Plataforma': 'RunPod (ocidental, A100 80 GB)', 'GPU': 'A100 80 GB', 'Velocidade Qwen2.5-72B (tok/s)': '15–18 tok/s', 'Latência (primeiro token)': '~200ms', 'Notas': 'Maior latência por roteamento transpacífico' },
+          { 'Plataforma': 'Runpod (ocidental, A100 80 GB)', 'GPU': 'A100 80 GB', 'Velocidade Qwen2.5-72B (tok/s)': '15–18 tok/s', 'Latência (primeiro token)': '~200ms', 'Notas': 'Maior latência por roteamento transpacífico' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-pt.webp',
         imageCaption: 'Velocidade de Inferência do Qwen por Provedor -- Qwen2.5-72B em A100 80GB',
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Inferência compatível com a PIPL para produtos voltados à China: qualquer um dos três — todos armazenam dados na China',
           ],
           cloudIf: [
-            'Equipe internacional sem presença na China: use RunPod, Vast.ai ou Lambda Labs — pagamento mais simples e console apenas em inglês',
+            'Equipe internacional sem presença na China: use Runpod, Vast.ai ou Lambda Labs — pagamento mais simples e console apenas em inglês',
             'Integração com a busca do Baidu ou o modelo ERNIE: Baidu AI Cloud Qianfan — runtime nativo para o ERNIE',
             'Trabalhos de treinamento de longa duração com SLA de GPU: Alibaba Cloud PAI ou Tencent Cloud TI (ambos têm SLAs empresariais)',
           ],
@@ -1844,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'Die A100 80 GB von AutoDL (¥5,98/Std.) ist günstiger als Alibaba Cloud PAI (¥8–12/Std.) und Tencent Cloud TI (¥7,5–10/Std.) für dieselbe Karte. Preise im November 2026 erneut mit der AutoDL-Preisseite und unabhängigen GPU-Preis-Trackern abgeglichen; der H100-Satz oben stieg seit der letzten Prüfung von ¥11,98/Std. auf ¥12,98/Std. — passend zu einer breiteren Preiserhöhung bei GPU-Mieten in China: Alibaba Cloud verteuerte mehrere Compute-Angebote um 5–34 % (ab April 2026), Tencent Cloud erhöhte die KI-Compute-Listenpreise um 5 % (ab Mai 2026), und H100-Mietraten am chinesischen Markt sollen seit Oktober 2025 um 20–30 % gestiegen sein. Die Sätze ändern sich weiterhin mit Angebot und Aktionen — bestätigen Sie den aktuellen Satz auf [autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price) vor der Buchung.',
         items: [
           '**Abrechnungsmodell:** Sekundengenaue Abrechnung, Pay-as-you-go. Keine monatliche Bindung; stoppen Sie die Instanz, um die Abrechnung zu beenden. Ein ¥10-Startguthaben für neue Konten deckt ~1,5 Stunden A100-80-GB-Tests.',
-          '**AutoDL im Vergleich zu ähnlichen Compute-Plattformen:** Für China-Workloads bieten Featurize und Hengyuan Cloud (恒源云, "Hengyuan Cloud") vergleichbare Minutenabrechnung und Community-Images; 智星云 (Zhixingyun) unterbietet AutoDL bei RTX 4090 und A100 80 GB gelegentlich. Für internationalen Zugang mit Kartenzahlung sind Vast.ai (Marktplatz, meist niedrigster Stundenpreis) und RunPod (planbarer, vorgefertigte Templates) die nächsten Entsprechungen.',
+          '**AutoDL im Vergleich zu ähnlichen Compute-Plattformen:** Für China-Workloads bieten Featurize und Hengyuan Cloud (恒源云, "Hengyuan Cloud") vergleichbare Minutenabrechnung und Community-Images; 智星云 (Zhixingyun) unterbietet AutoDL bei RTX 4090 und A100 80 GB gelegentlich. Für internationalen Zugang mit Kartenzahlung sind Vast.ai (Marktplatz, meist niedrigster Stundenpreis) und Runpod (planbarer, vorgefertigte Templates) die nächsten Entsprechungen.',
           '**Wann AutoDL gewinnt:** Entwicklung, Burst-Fine-Tuning und kostensensible Batch-Inferenz, bei der gelegentliche Spot-Unterbrechungen akzeptabel sind. Für garantierte Verfügbarkeit mit SLA nutzen Sie stattdessen On-Demand-Instanzen von Alibaba Cloud PAI oder Tencent Cloud TI.',
         ],
         affiliateLinks: [
@@ -1939,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'WeChat-Mini-Programm oder WeCom-KI: Tencent Cloud TI — native WeChat-API-Integration',
           ],
           cloudIf: [
-            'Internationales Team ohne China-Präsenz: RunPod, Vast.ai oder Lambda Labs — einfachere Zahlung, englischsprachige Konsole',
+            'Internationales Team ohne China-Präsenz: Runpod, Vast.ai oder Lambda Labs — einfachere Zahlung, englischsprachige Konsole',
             'Lang laufende Trainingsjobs mit GPU-SLA: Alibaba Cloud PAI oder Tencent Cloud TI',
           ],
           quick: [
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'L\'A100 80 Go d\'AutoDL (¥5,98/h) est moins chère qu\'Alibaba Cloud PAI (¥8–12/h) et Tencent Cloud TI (¥7,5–10/h) pour la même carte. Prix revérifiés par rapport à la page tarifaire d\'AutoDL et à des outils de suivi indépendants en novembre 2026 ; le tarif H100 ci-dessus est passé de ¥11,98/h à ¥12,98/h depuis la dernière vérification, conformément à une hausse plus large des prix de location de GPU en Chine — Alibaba Cloud a relevé plusieurs offres de calcul de 5 à 34 % (à compter d\'avril 2026) et Tencent Cloud a augmenté de 5 % les prix catalogue du calcul IA (à compter de mai 2026), la location de H100 sur le marché chinois étant signalée en hausse de 20 à 30 % depuis octobre 2025. Les tarifs évoluent toujours selon l\'offre et les promotions — confirmez le tarif en direct sur [autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price) avant de réserver.',
         items: [
           '**Modèle de facturation :** facturation à la seconde, paiement à l\'usage. Aucun engagement mensuel ; arrêtez l\'instance pour arrêter la facturation. Un crédit gratuit de ¥10 pour les nouveaux comptes couvre ~1,5 heure de tests A100 80 Go.',
-          '**AutoDL face aux plateformes de calcul similaires :** pour les charges de travail chinoises, Featurize et Hengyuan Cloud (恒源云) offrent une facturation à la minute comparable et des images communautaires ; 智星云 (Zhixingyun) passe parfois sous AutoDL sur RTX 4090 et A100 80 Go. Pour un accès international avec paiement par carte, Vast.ai (place de marché, généralement le tarif horaire le plus bas) et RunPod (plus prévisible, modèles préconstruits) sont les équivalents les plus proches.',
+          '**AutoDL face aux plateformes de calcul similaires :** pour les charges de travail chinoises, Featurize et Hengyuan Cloud (恒源云) offrent une facturation à la minute comparable et des images communautaires ; 智星云 (Zhixingyun) passe parfois sous AutoDL sur RTX 4090 et A100 80 Go. Pour un accès international avec paiement par carte, Vast.ai (place de marché, généralement le tarif horaire le plus bas) et Runpod (plus prévisible, modèles préconstruits) sont les équivalents les plus proches.',
           '**Quand AutoDL l\'emporte :** développement, fine-tuning burst et inférence par lots sensible aux coûts où une préemption spot occasionnelle est acceptable. Pour une disponibilité garantie avec SLA, utilisez plutôt les instances à la demande d\'Alibaba Cloud PAI ou Tencent Cloud TI.',
         ],
         affiliateLinks: [
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Intégration Mini Programme WeChat ou IA WeCom : Tencent Cloud TI — intégration native API WeChat',
           ],
           cloudIf: [
-            'Équipe internationale sans présence en Chine : RunPod, Vast.ai ou Lambda Labs — paiement plus simple, console anglaise uniquement',
+            'Équipe internationale sans présence en Chine : Runpod, Vast.ai ou Lambda Labs — paiement plus simple, console anglaise uniquement',
             'Travaux d\'entraînement longue durée avec SLA GPU : Alibaba Cloud PAI ou Tencent Cloud TI',
           ],
           quick: [
@@ -2462,7 +2462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'AutoDLのA100 80GB（¥5.98/時間）は、同じカードでAlibaba Cloud PAI（¥8〜12/時間）やテンセントクラウドTI（¥7.5〜10/時間）より安価です。2026年11月にAutoDLの価格ページおよび独立した価格トラッカーと再照合しました。上記のH100料金は前回確認時の¥11.98/時間から¥12.98/時間に上昇しており、中国全体のGPUレンタル価格上昇と一致します——Alibaba Cloudは複数のコンピューティング料金を5〜34%引き上げ（2026年4月から適用）、Tencent Cloudは AIコンピューティングの定価を5%引き上げ（2026年5月から適用）、市場全体のH100レンタル価格も2025年10月以降20〜30%上昇したと報告されています。料金は依然として供給とキャンペーンで変動するため、予約前に[autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price)で最新料金をご確認ください。',
         items: [
           '**課金モデル：** 秒単位課金、従量制。月額契約なし；インスタンスを停止すれば課金も停止します。新規アカウントの¥10無料クレジットでA100 80GBを約1.5時間テストできます。',
-          '**AutoDLと類似コンピュートプラットフォームの比較：** 中国向けワークロードでは、Featurizeと恒源云（Hengyuan Cloud）が同等の分単位課金とコミュニティイメージを提供し、智星云（Zhixingyun）はRTX 4090やA100 80GBでAutoDLを下回ることがあります。カード決済での国際アクセスには、Vast.ai（マーケットプレイス、通常最安の時間単価）とRunPod（予測しやすく、事前構築済みテンプレート）が最も近い相当サービスです。',
+          '**AutoDLと類似コンピュートプラットフォームの比較：** 中国向けワークロードでは、Featurizeと恒源云（Hengyuan Cloud）が同等の分単位課金とコミュニティイメージを提供し、智星云（Zhixingyun）はRTX 4090やA100 80GBでAutoDLを下回ることがあります。カード決済での国際アクセスには、Vast.ai（マーケットプレイス、通常最安の時間単価）とRunpod（予測しやすく、事前構築済みテンプレート）が最も近い相当サービスです。',
           '**AutoDLが有利な場面：** 開発、バーストのファインチューニング、スポットの一時的な中断が許容できるコスト重視のバッチ推論。SLA付きの保証された可用性が必要な場合は、代わりにAlibaba Cloud PAIまたはテンセントクラウドTIのオンデマンドインスタンスを利用してください。',
         ],
         affiliateLinks: [
@@ -2557,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'WeChatミニプログラムやWeCom AI統合：テンセントクラウドTI——ネイティブなWeChat API統合',
           ],
           cloudIf: [
-            '中国に拠点のない国際チーム：RunPod、Vast.ai、Lambda Labsを利用——支払いが簡単で英語のみのコンソール',
+            '中国に拠点のない国際チーム：Runpod、Vast.ai、Lambda Labsを利用——支払いが簡単で英語のみのコンソール',
             'GPU SLA付きの長時間トレーニング：Alibaba Cloud PAIまたはテンセントクラウドTI',
           ],
           quick: [
@@ -2782,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'AutoDL的A100 80GB（¥5.98/时）同款卡比阿里云PAI（¥8-12/时）和腾讯云TI（¥7.5-10/时）更便宜。价格已于2026年11月与AutoDL价格页及独立比价工具重新核对；上述H100费率自上次核实后已从¥11.98/时上调至¥12.98/时，与中国GPU租赁价格整体上涨趋势一致——阿里云将多项算力产品涨价5%-34%（自2026年4月起），腾讯云将AI算力标准价上调5%（自2026年5月起），据报道中国市场H100租赁价格自2025年10月以来已上涨20%-30%。费率仍随供给和促销变化——预订前请在[autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price)确认实时费率。',
         items: [
           '**计费模式：** 按秒计费、用多少付多少。无月度承诺；停止实例即停止计费。新账户¥10免费额度约可测试A100 80GB 1.5小时。',
-          '**AutoDL与同类算力平台对比：** 面向中国业务时，Featurize与恒源云提供相当的按分钟计费和社区镜像；智星云在RTX 4090和A100 80GB上有时低于AutoDL。面向国际、支持刷卡支付时，Vast.ai（市场模式，通常小时价最低）和RunPod（更可预测、预置模板）是最接近的替代。',
+          '**AutoDL与同类算力平台对比：** 面向中国业务时，Featurize与恒源云提供相当的按分钟计费和社区镜像；智星云在RTX 4090和A100 80GB上有时低于AutoDL。面向国际、支持刷卡支付时，Vast.ai（市场模式，通常小时价最低）和Runpod（更可预测、预置模板）是最接近的替代。',
           '**AutoDL何时占优：** 开发、爆发式微调，以及可接受偶尔现货抢占的成本敏感型批处理推理。如需带SLA的保证可用性，请改用阿里云PAI或腾讯云TI的按需实例。',
         ],
         affiliateLinks: [
@@ -2880,7 +2880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '微信小程序或企业微信AI集成：腾讯云TI——微信API原生集成',
           ],
           cloudIf: [
-            '无中国业务的国际团队：使用RunPod、Vast.ai或Lambda Labs——支付更简单，仅提供英文控制台',
+            '无中国业务的国际团队：使用Runpod、Vast.ai或Lambda Labs——支付更简单，仅提供英文控制台',
             '带GPU SLA的长时间训练任务：阿里云PAI或腾讯云TI',
           ],
           quick: [
@@ -3167,7 +3167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note: 'AutoDL A100 80 GB(¥5.98/시간)는 동일 카드 기준 Alibaba Cloud PAI(¥8–12/시간)와 Tencent Cloud TI(¥7.5–10/시간)보다 저렴합니다. 가격은 2026년 11월에 AutoDL 가격 페이지 및 독립 가격 추적 사이트와 다시 대조했습니다. 위 H100 요금은 지난 확인 시점의 ¥11.98/시간에서 ¥12.98/시간으로 올랐으며, 이는 중국 전반의 GPU 대여 가격 상승과 일치합니다 — Alibaba Cloud는 여러 컴퓨팅 상품 가격을 5–34% 인상했고(2026년 4월부터 적용), Tencent Cloud는 AI 컴퓨팅 정가를 5% 인상했습니다(2026년 5월부터 적용). 시장 전반의 H100 대여 가격도 2025년 10월 이후 20–30% 올랐다고 보고됩니다. 요금은 여전히 공급과 프로모션에 따라 변동되므로 예약 전 [autodl.com/docs/latest_price](https://www.autodl.com/docs/latest_price)에서 실시간 요금을 확인하십시오. AutoDL은 여전히 이 비교에서 가장 저렴한 옵션입니다. → [AutoDL 가격 확인하기](https://www.autodl.com)',
         items: [
           '**과금 모델:** 초 단위 과금, 사용한 만큼 지불. 월간 약정 없음. 인스턴스를 중지하면 과금도 중지됩니다. 신규 계정 ¥10 무료 크레딧으로 A100 80 GB를 약 1.5시간 테스트할 수 있습니다.',
-          '**AutoDL과 유사 컴퓨트 플랫폼 비교:** 중국 워크로드의 경우 Featurize와 Hengyuan Cloud(恒源云)가 유사한 분 단위 과금과 커뮤니티 이미지를 제공하며, 智星云(Zhixingyun)은 RTX 4090과 A100 80 GB에서 때때로 AutoDL보다 저렴합니다. 카드 결제가 가능한 국제 접근에는 Vast.ai(마켓플레이스, 보통 시간당 최저가)와 RunPod(더 예측 가능하고 사전 구축 템플릿 제공)가 가장 가까운 대안입니다.',
+          '**AutoDL과 유사 컴퓨트 플랫폼 비교:** 중국 워크로드의 경우 Featurize와 Hengyuan Cloud(恒源云)가 유사한 분 단위 과금과 커뮤니티 이미지를 제공하며, 智星云(Zhixingyun)은 RTX 4090과 A100 80 GB에서 때때로 AutoDL보다 저렴합니다. 카드 결제가 가능한 국제 접근에는 Vast.ai(마켓플레이스, 보통 시간당 최저가)와 Runpod(더 예측 가능하고 사전 구축 템플릿 제공)가 가장 가까운 대안입니다.',
           '**AutoDL이 유리한 경우:** 개발, 버스트 파인튜닝, 간헐적 스팟 선점이 허용되는 비용 민감형 배치 추론. SLA가 있는 보장된 가용성이 필요하면 대신 Alibaba Cloud PAI 또는 Tencent Cloud TI 온디맨드 인스턴스를 사용하십시오.',
         ],
         affiliateLinks: [
@@ -3220,7 +3220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '0': 'AutoDL (Ollama)', '1': 'A100 80 GB', '2': '16–20 tok/s', '3': '~180ms', '4': '표준 Ollama 스택, 최적화 없음' },
           { '0': 'AutoDL (vLLM)', '1': 'A100 80 GB', '2': '19–24 tok/s', '3': '~150ms', '4': 'AWQ 양자화 적용 vLLM' },
           { '0': 'Tencent Cloud TI (vLLM)', '1': 'A100 80 GB', '2': '17–22 tok/s', '3': '~160ms', '4': '표준 vLLM 스택' },
-          { '0': 'RunPod (서양, A100 80 GB)', '1': 'A100 80 GB', '2': '15–18 tok/s', '3': '~200ms', '4': '태평양 횡단 라우팅으로 지연 증가' },
+          { '0': 'Runpod (서양, A100 80 GB)', '1': 'A100 80 GB', '2': '15–18 tok/s', '3': '~200ms', '4': '태평양 횡단 라우팅으로 지연 증가' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-ko.webp',
         imageCaption: '제공업체별 Qwen 추론 속도 -- A100 80GB에서 Qwen2.5-72B',
@@ -3285,7 +3285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '중국 대상 제품을 위한 중국 내 데이터 저장: 세 공급자 모두 — 이것만으로 PIPL/GDPR 준수가 보장되지는 않습니다(컴플라이언스 섹션 참고)',
           ],
           cloudIf: [
-            '중국 거점 없는 해외 팀: RunPod, Vast.ai, Lambda Labs 사용 — 결제 및 영문 콘솔이 더 간편',
+            '중국 거점 없는 해외 팀: Runpod, Vast.ai, Lambda Labs 사용 — 결제 및 영문 콘솔이 더 간편',
             'Baidu 검색 연동 또는 ERNIE 모델: Baidu AI Cloud Qianfan — 네이티브 ERNIE 런타임',
             '기업 SLA가 있는 장기 학습 작업: Alibaba Cloud PAI 또는 Tencent Cloud TI (둘 다 기업 SLA 보유)',
           ],

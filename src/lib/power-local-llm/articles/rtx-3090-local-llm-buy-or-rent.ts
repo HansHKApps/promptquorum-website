@@ -69,7 +69,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24 GB VRAM, 936 GB/s bandwidth, 350 W — unchanged since 2020, still one of the lowest-priced ways to get 24 GB on a CUDA-capable NVIDIA card',
           'Used price $1,500–$1,725 (InsiderLLM tracker, 2026-11-23); up from roughly $600–$800 in March (XDA Developers, 2026-03-15) because of the memory shortage',
-          'Cloud rental $0.16/hr (lowest in-stock on-demand listing) to $0.50/hr (RunPod Secure); RunPod Community $0.22/hr; median $0.21/hr across on-demand configs of the providers listed on GetDeploying',
+          'Cloud rental $0.16/hr (lowest in-stock on-demand listing) to $0.50/hr (Runpod Secure); Runpod Community $0.22/hr; median $0.21/hr across on-demand configs of the providers listed on GetDeploying',
           'Break-even against a $0.21/hr median rental at 2 hours a day is roughly 16 years — at 8 hours a day it is about 4',
           'Buy for privacy, latency, always-on agents and constant fine-tuning; rent for bursts and experiments',
         ],
@@ -124,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Key Takeaways',
         numberedItems: [
           'A used RTX 3090 costs $1,500–$1,725 (InsiderLLM tracker, 2026-11-23) and gives you 24 GB of VRAM — still one of the lowest-priced ways to get that much video memory on a CUDA-capable NVIDIA card.',
-          'Renting the identical GPU costs from $0.16/hour at the lowest in-stock on-demand listing and $0.22/hour on RunPod Community, with a median of $0.21/GPU/hour across on-demand configs of the providers listed on GetDeploying; Vast.ai marketplace rates vary by host.',
+          'Renting the identical GPU costs from $0.16/hour at the lowest in-stock on-demand listing and $0.22/hour on Runpod Community, with a median of $0.21/GPU/hour across on-demand configs of the providers listed on GetDeploying; Vast.ai marketplace rates vary by host.',
           'Once you subtract about $0.08/hour in electricity, buying only wins after roughly 11,500 GPU-hours against a median rental — about 4 years at eight hours a day.',
           'The card got more expensive during 2026, not cheaper: it was roughly $600–$800 in March (XDA Developers, 2026-03-15). That moves the break-even further away.',
           'Buy for privacy, offline work, always-on agents and constant fine-tuning. Rent for bursts, experiments and anything you would otherwise leave idle.',
@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Memory bandwidth: 936 GB/s, which is what actually sets token generation speed on a memory-bound workload.',
           'Power: 350 W card TDP; budget roughly 450 W at the wall for the whole system under inference load.',
           'Used price: $1,500–$1,725 typical per the InsiderLLM tracker (2026-11-23; median $1,650 across 225 US eBay sold listings, 2026-11-13 to 2026-11-23) — up from roughly $600–$800 in March (XDA Developers, 2026-03-15).',
-          'Cloud rental: $0.16/hour (lowest in-stock on-demand listing) to $0.50/hour (RunPod Secure); median $0.21/GPU/hour across on-demand configs of the providers listed on GetDeploying.',
+          'Cloud rental: $0.16/hour (lowest in-stock on-demand listing) to $0.50/hour (Runpod Secure); median $0.21/GPU/hour across on-demand configs of the providers listed on GetDeploying.',
           'Electricity: at a recent US residential average of $0.18/kWh, running it costs about $0.08/hour.',
         ],
       },
@@ -299,14 +299,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Renting an RTX 3090: What It Costs and Where',
         highlight: true,
         content: [
-          '**GetDeploying lists the RTX 3090 from $0.16 per hour at the lowest in-stock on-demand listing, with a median of about $0.21 per GPU-hour across on-demand configs of its listed providers; RunPod Community lists $0.22 per hour and RunPod Secure $0.50.** Vast.ai is a marketplace of privately owned GPUs and does not appear in that table, so its rates and host quality vary by listing — see Vast.ai\'s own pricing page. RunPod lists fixed tiers — see [RunPod\'s own Community vs Secure Cloud description](https://www.runpod.io/gpu-models/rtx-3090) for how each tier is operated.',
+          '**GetDeploying lists the RTX 3090 from $0.16 per hour at the lowest in-stock on-demand listing, with a median of about $0.21 per GPU-hour across on-demand configs of its listed providers; Runpod Community lists $0.22 per hour and Runpod Secure $0.50.** Vast.ai is a marketplace of privately owned GPUs and does not appear in that table, so its rates and host quality vary by listing — see Vast.ai\'s own pricing page. Runpod lists fixed tiers — see [Runpod\'s own Community vs Secure Cloud description](https://www.runpod.io/gpu-models/rtx-3090) for how each tier is operated.',
           'For a first try, the cheap tier is a reasonable choice — a failed instance on an experiment costs you only the restart. For anything on a deadline, compare each provider\'s own uptime and support terms before paying more.',
         ],
         columns: ['Provider', 'Price/hour', 'Best for'],
         rows: [
           { Provider: 'Lowest in-stock on-demand listing', 'Price/hour': '$0.16', 'Best for': 'Lowest rate verified in stock on GetDeploying; host quality and terms vary' },
-          { Provider: 'RunPod Community', 'Price/hour': '$0.22', 'Best for': 'Fixed tier, slightly above the multi-provider median' },
-          { Provider: 'RunPod Secure', 'Price/hour': '$0.50', 'Best for': 'Secure Cloud tier; see RunPod\'s support terms' },
+          { Provider: 'Runpod Community', 'Price/hour': '$0.22', 'Best for': 'Fixed tier, slightly above the multi-provider median' },
+          { Provider: 'Runpod Secure', 'Price/hour': '$0.50', 'Best for': 'Secure Cloud tier; see Runpod\'s support terms' },
           { Provider: 'Median of the providers listed on GetDeploying', 'Price/hour': '$0.21', 'Best for': 'The figure to use for your own break-even math' },
         ],
         items: [
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RunPod rates re-checked on its model page; the lowest in-stock listing and the multi-provider median come from the GetDeploying table (checked 2026-11-28) and may have moved. Vast.ai marketplace rates vary by host; see Vast.ai\'s own pricing page. Cloud GPU rates move weekly — check current pricing before committing.',
+            text: 'Runpod rates re-checked on its model page; the lowest in-stock listing and the multi-provider median come from the GetDeploying table (checked 2026-11-28) and may have moved. Vast.ai marketplace rates vary by host; see Vast.ai\'s own pricing page. Cloud GPU rates move weekly — check current pricing before committing.',
           },
         ],
         affiliateLinks: [
@@ -331,10 +331,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'RunPod RTX 3090 GPU rental',
+            productName: 'Runpod RTX 3090 GPU rental',
             productCategory: 'cloud-gpu',
             priceRange: 'From $0.22/hr',
-            label: 'See RTX 3090 pricing on RunPod',
+            label: 'See RTX 3090 pricing on Runpod',
           },
         ],
       },
@@ -471,7 +471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RTX 3090 price tracker — new and used price history, Best Value GPU.](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[RTX 3090 cloud pricing across providers, GetDeploying (checked 2026-11-28).](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[RTX 3090 GPU rental pricing, RunPod.](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[RTX 3090 GPU rental pricing, Runpod.](https://www.runpod.io/gpu-models/rtx-3090)',
           '[A used RTX 3090 is still the best GPU for local AI, XDA Developers.](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — average residential electricity price, US Energy Information Administration.](https://www.eia.gov/electricity/monthly/)',
           '[NVIDIA GPU prices rising — price tracker, InsiderLLM (RTX 3090 figure dated 2026-11-23; RTX 4090 figure from sold listings, October 2026).](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24 GB VRAM, 936 GB/s Bandbreite, 350 W — unverändert seit 2020, immer noch einer der günstigsten Wege zu 24 GB auf einer CUDA-fähigen NVIDIA-Karte',
           'Gebrauchtpreis 1.500–1.725 $ (InsiderLLM-Tracker, 2026-11-23); gestiegen von etwa 600–800 $ im März (XDA Developers, 2026-03-15) wegen der Speicherknappheit',
-          'Cloud-Miete 0,16 $/h (niedrigstes lieferbares On-Demand-Angebot) bis 0,50 $/h (RunPod Secure); RunPod Community 0,22 $/h; Median 0,21 $/h über On-Demand-Konfigurationen der bei GetDeploying gelisteten Anbieter',
+          'Cloud-Miete 0,16 $/h (niedrigstes lieferbares On-Demand-Angebot) bis 0,50 $/h (Runpod Secure); Runpod Community 0,22 $/h; Median 0,21 $/h über On-Demand-Konfigurationen der bei GetDeploying gelisteten Anbieter',
           'Break-even gegen eine Median-Miete von 0,21 $/h bei 2 Stunden täglich liegt bei rund 16 Jahren — bei 8 Stunden täglich bei etwa 4',
           'Kaufen für Datenschutz, Latenz, dauerhaft laufende Agenten und ständiges Fine-Tuning; mieten für Spitzenlast und Experimente',
         ],
@@ -594,7 +594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zusammenfassung',
         numberedItems: [
           'Eine gebrauchte RTX 3090 kostet 1.500–1.725 $ (InsiderLLM-Tracker, 2026-11-23) und liefert 24 GB VRAM — immer noch einer der günstigsten Wege zu 24 GB auf einer CUDA-fähigen NVIDIA-Karte.',
-          'Dieselbe GPU zu mieten kostet ab 0,16 $/Stunde beim niedrigsten lieferbaren On-Demand-Angebot und 0,22 $/Stunde bei RunPod Community, mit einem Median von 0,21 $/GPU/Stunde über On-Demand-Konfigurationen der bei GetDeploying gelisteten Anbieter; die Marktplatzpreise von Vast.ai variieren je nach Host.',
+          'Dieselbe GPU zu mieten kostet ab 0,16 $/Stunde beim niedrigsten lieferbaren On-Demand-Angebot und 0,22 $/Stunde bei Runpod Community, mit einem Median von 0,21 $/GPU/Stunde über On-Demand-Konfigurationen der bei GetDeploying gelisteten Anbieter; die Marktplatzpreise von Vast.ai variieren je nach Host.',
           'Nach Abzug von etwa 0,08 $/Stunde Stromkosten gewinnt der Kauf erst nach rund 11.500 GPU-Stunden gegenüber einer Median-Miete — etwa 4 Jahre bei acht Stunden täglich.',
           'Die Karte wurde 2026 teurer, nicht billiger: im März kostete sie etwa 600–800 $ (XDA Developers, 2026-03-15). Das verschiebt den Break-even weiter nach hinten.',
           'Kaufen für Datenschutz, Offline-Arbeit, dauerhaft laufende Agenten und ständiges Fine-Tuning. Mieten für Spitzenlast, Experimente und alles, was sonst ungenutzt bliebe.',
@@ -648,7 +648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Speicherbandbreite: 936 GB/s — das bestimmt bei speicherbandbreitenlimitierten Aufgaben tatsächlich die Token-Generierungsgeschwindigkeit.',
           'Leistung: 350 W TDP der Karte; rechnen Sie mit rund 450 W am Netzteil für das ganze System unter Inferenzlast.',
           'Gebrauchtpreis: typisch 1.500–1.725 $ laut InsiderLLM-Tracker (2026-11-23; Median 1.650 $ aus 225 verkauften Angeboten auf eBay US, 2026-11-13 bis 2026-11-23) — gestiegen von etwa 600–800 $ im März (XDA Developers, 2026-03-15).',
-          'Cloud-Miete: 0,16 $/Stunde (niedrigstes lieferbares On-Demand-Angebot) bis 0,50 $/Stunde (RunPod Secure); Median 0,21 $/GPU/Stunde über On-Demand-Konfigurationen der bei GetDeploying gelisteten Anbieter.',
+          'Cloud-Miete: 0,16 $/Stunde (niedrigstes lieferbares On-Demand-Angebot) bis 0,50 $/Stunde (Runpod Secure); Median 0,21 $/GPU/Stunde über On-Demand-Konfigurationen der bei GetDeploying gelisteten Anbieter.',
           'Strom: beim jüngsten US-Wohnstrom-Durchschnitt von 0,18 $/kWh kostet der Betrieb etwa 0,08 $ pro Stunde.',
         ],
       },
@@ -769,14 +769,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Eine RTX 3090 mieten: Was es kostet und wo',
         highlight: true,
         content: [
-          '**GetDeploying listet die RTX 3090 ab 0,16 $ pro Stunde beim niedrigsten lieferbaren On-Demand-Angebot, mit einem Median von rund 0,21 $ pro GPU-Stunde über On-Demand-Konfigurationen der gelisteten Anbieter; RunPod Community listet 0,22 $ pro Stunde, RunPod Secure 0,50 $.** Vast.ai ist ein Marktplatz privat betriebener GPUs und taucht in dieser Tabelle nicht auf, daher variieren Preise und Host-Qualität je Angebot — siehe die eigene Preisseite von Vast.ai. RunPod listet feste Tarifstufen — wie die Stufen betrieben werden, beschreibt [RunPod selbst (Community vs. Secure Cloud)](https://www.runpod.io/gpu-models/rtx-3090).',
+          '**GetDeploying listet die RTX 3090 ab 0,16 $ pro Stunde beim niedrigsten lieferbaren On-Demand-Angebot, mit einem Median von rund 0,21 $ pro GPU-Stunde über On-Demand-Konfigurationen der gelisteten Anbieter; Runpod Community listet 0,22 $ pro Stunde, Runpod Secure 0,50 $.** Vast.ai ist ein Marktplatz privat betriebener GPUs und taucht in dieser Tabelle nicht auf, daher variieren Preise und Host-Qualität je Angebot — siehe die eigene Preisseite von Vast.ai. Runpod listet feste Tarifstufen — wie die Stufen betrieben werden, beschreibt [Runpod selbst (Community vs. Secure Cloud)](https://www.runpod.io/gpu-models/rtx-3090).',
           'Für einen ersten Versuch ist der günstige Tarif eine vernünftige Wahl — eine fehlgeschlagene Instanz bei einem Experiment kostet nur den Neustart. Bei allem mit Deadline vergleichen Sie vor einem Aufpreis die Verfügbarkeits- und Support-Bedingungen des jeweiligen Anbieters.',
         ],
         columns: ['Anbieter', 'Preis/Stunde', 'Am besten für'],
         rows: [
           { Anbieter: 'Niedrigstes lieferbares On-Demand-Angebot', 'Preis/Stunde': '0,16 $', 'Am besten für': 'Niedrigster auf GetDeploying als lieferbar bestätigter Preis; Host-Qualität und Bedingungen variieren' },
-          { Anbieter: 'RunPod Community', 'Preis/Stunde': '0,22 $', 'Am besten für': 'Feste Tarifstufe, leicht über dem Anbieter-Median' },
-          { Anbieter: 'RunPod Secure', 'Preis/Stunde': '0,50 $', 'Am besten für': 'Secure-Cloud-Stufe; siehe Support-Bedingungen von RunPod' },
+          { Anbieter: 'Runpod Community', 'Preis/Stunde': '0,22 $', 'Am besten für': 'Feste Tarifstufe, leicht über dem Anbieter-Median' },
+          { Anbieter: 'Runpod Secure', 'Preis/Stunde': '0,50 $', 'Am besten für': 'Secure-Cloud-Stufe; siehe Support-Bedingungen von Runpod' },
           { Anbieter: 'Median der bei GetDeploying gelisteten Anbieter', 'Preis/Stunde': '0,21 $', 'Am besten für': 'Die Zahl für Ihre eigene Break-even-Rechnung' },
         ],
         items: [
@@ -788,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RunPod-Preise wurden auf der eigenen Modellseite erneut geprüft; das niedrigste lieferbare Angebot und der Multi-Anbieter-Median stammen aus der GetDeploying-Tabelle (geprüft am 2026-11-28) und können sich geändert haben. Die Marktplatzpreise von Vast.ai variieren je nach Host; siehe die eigene Preisseite von Vast.ai. Cloud-GPU-Preise ändern sich wöchentlich — prüfen Sie aktuelle Preise, bevor Sie sich festlegen.',
+            text: 'Runpod-Preise wurden auf der eigenen Modellseite erneut geprüft; das niedrigste lieferbare Angebot und der Multi-Anbieter-Median stammen aus der GetDeploying-Tabelle (geprüft am 2026-11-28) und können sich geändert haben. Die Marktplatzpreise von Vast.ai variieren je nach Host; siehe die eigene Preisseite von Vast.ai. Cloud-GPU-Preise ändern sich wöchentlich — prüfen Sie aktuelle Preise, bevor Sie sich festlegen.',
           },
         ],
         affiliateLinks: [
@@ -801,10 +801,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'RunPod RTX 3090 GPU-Miete',
+            productName: 'Runpod RTX 3090 GPU-Miete',
             productCategory: 'cloud-gpu',
             priceRange: 'Ab 0,22 $/h',
-            label: 'RTX-3090-Preise bei RunPod ansehen',
+            label: 'RTX-3090-Preise bei Runpod ansehen',
           },
         ],
       },
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RTX-3090-Preistracker — Preisverlauf neu und gebraucht, Best Value GPU.](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[RTX-3090-Cloud-Preise bei mehreren Anbietern, GetDeploying (geprüft am 2026-11-28).](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[RTX-3090-GPU-Mietpreise, RunPod.](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[RTX-3090-GPU-Mietpreise, Runpod.](https://www.runpod.io/gpu-models/rtx-3090)',
           '[Eine gebrauchte RTX 3090 ist noch immer die beste GPU für lokale KI, XDA Developers.](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — durchschnittlicher Strompreis für Privathaushalte, US Energy Information Administration.](https://www.eia.gov/electricity/monthly/)',
           '[Preise für NVIDIA-GPUs steigen — Preis-Tracker, InsiderLLM (RTX-3090-Wert mit Stand 2026-11-23; RTX-4090-Wert aus verkauften Angeboten, Oktober 2026).](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24 Go de VRAM, bande passante de 936 Go/s, 350 W — inchangés depuis 2020, toujours l\'un des moyens les moins coûteux d\'obtenir 24 Go sur une carte NVIDIA compatible CUDA',
           'Prix d\'occasion 1 500–1 725 $ (suivi InsiderLLM, 2026-11-23) ; en hausse depuis environ 600–800 $ en mars (XDA Developers, 2026-03-15) à cause de la pénurie de mémoire',
-          'Location cloud 0,16 $/h (tarif à la demande le plus bas en stock) à 0,50 $/h (RunPod Secure) ; RunPod Community 0,22 $/h ; médiane 0,21 $/h sur les configurations à la demande des fournisseurs listés sur GetDeploying',
+          'Location cloud 0,16 $/h (tarif à la demande le plus bas en stock) à 0,50 $/h (Runpod Secure) ; Runpod Community 0,22 $/h ; médiane 0,21 $/h sur les configurations à la demande des fournisseurs listés sur GetDeploying',
           'Le seuil de rentabilité face à une location médiane à 0,21 $/h à raison de 2 h/jour est d\'environ 16 ans — à 8 h/jour, environ 4',
           'Achetez pour la confidentialité, la latence, les agents actifs en permanence et le fine-tuning régulier ; louez pour les pics d\'usage et les expérimentations',
         ],
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés',
         numberedItems: [
           'Une RTX 3090 d\'occasion coûte 1 500–1 725 $ (suivi InsiderLLM, 2026-11-23) et offre 24 Go de VRAM — toujours l\'un des moyens les moins coûteux d\'obtenir 24 Go sur une carte NVIDIA compatible CUDA.',
-          'Louer le même GPU coûte à partir de 0,16 $/h au tarif à la demande le plus bas en stock et 0,22 $/h sur RunPod Community, avec une médiane de 0,21 $/h par GPU sur les configurations à la demande des fournisseurs listés sur GetDeploying ; les tarifs de la place de marché Vast.ai varient selon l\'hôte.',
+          'Louer le même GPU coûte à partir de 0,16 $/h au tarif à la demande le plus bas en stock et 0,22 $/h sur Runpod Community, avec une médiane de 0,21 $/h par GPU sur les configurations à la demande des fournisseurs listés sur GetDeploying ; les tarifs de la place de marché Vast.ai varient selon l\'hôte.',
           'Après déduction d\'environ 0,08 $/h d\'électricité, l\'achat ne l\'emporte qu\'après environ 11 500 heures GPU face à une location médiane — environ 4 ans à raison de huit heures par jour.',
           'La carte est devenue plus chère en 2026, pas moins chère : elle coûtait environ 600–800 $ en mars (XDA Developers, 2026-03-15). Cela éloigne le seuil de rentabilité.',
           'Achetez pour la confidentialité, le travail hors ligne, les agents actifs en permanence et le fine-tuning régulier. Louez pour les pics d\'usage, les expérimentations et tout ce qui resterait inutilisé.',
@@ -1118,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Bande passante mémoire : 936 Go/s, ce qui détermine en réalité la vitesse de génération de tokens sur une charge limitée par la mémoire.',
           'Puissance : TDP de 350 W pour la carte ; prévoyez environ 450 W à la prise pour l\'ensemble du système en charge d\'inférence.',
           'Prix d\'occasion : typiquement 1 500–1 725 $ selon le suivi InsiderLLM (2026-11-23 ; médiane de 1 650 $ sur 225 annonces vendues sur eBay US, du 2026-11-13 au 2026-11-23) — en hausse depuis environ 600–800 $ en mars (XDA Developers, 2026-03-15).',
-          'Location cloud : 0,16 $/heure (tarif à la demande le plus bas en stock) à 0,50 $/heure (RunPod Secure) ; médiane 0,21 $/heure par GPU sur les configurations à la demande des fournisseurs listés sur GetDeploying.',
+          'Location cloud : 0,16 $/heure (tarif à la demande le plus bas en stock) à 0,50 $/heure (Runpod Secure) ; médiane 0,21 $/heure par GPU sur les configurations à la demande des fournisseurs listés sur GetDeploying.',
           'Électricité : à une moyenne résidentielle US récente de 0,18 $/kWh, l\'exploitation coûte environ 0,08 $ de l\'heure.',
         ],
       },
@@ -1239,14 +1239,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Louer une RTX 3090 : ce que ça coûte et où',
         highlight: true,
         content: [
-          '**GetDeploying liste la RTX 3090 à partir de 0,16 $ de l\'heure au tarif à la demande le plus bas en stock, avec une médiane d\'environ 0,21 $ par heure GPU sur les configurations à la demande des fournisseurs listés ; RunPod Community affiche 0,22 $ de l\'heure et RunPod Secure 0,50 $.** Vast.ai est une place de marché de GPU appartenant à des particuliers et n\'apparaît pas dans ce tableau : ses tarifs et la qualité de l\'hôte varient selon l\'annonce — voir la page de tarifs de Vast.ai elle-même. RunPod propose des niveaux fixes — voir [la description de RunPod sur Community Cloud et Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) pour le fonctionnement de chaque niveau.',
+          '**GetDeploying liste la RTX 3090 à partir de 0,16 $ de l\'heure au tarif à la demande le plus bas en stock, avec une médiane d\'environ 0,21 $ par heure GPU sur les configurations à la demande des fournisseurs listés ; Runpod Community affiche 0,22 $ de l\'heure et Runpod Secure 0,50 $.** Vast.ai est une place de marché de GPU appartenant à des particuliers et n\'apparaît pas dans ce tableau : ses tarifs et la qualité de l\'hôte varient selon l\'annonce — voir la page de tarifs de Vast.ai elle-même. Runpod propose des niveaux fixes — voir [la description de Runpod sur Community Cloud et Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) pour le fonctionnement de chaque niveau.',
           'Pour un premier essai, l\'offre bon marché est un choix raisonnable — une instance qui échoue sur une expérimentation ne coûte que le redémarrage. Pour tout ce qui a une échéance, comparez les conditions de disponibilité et de support de chaque fournisseur avant de payer plus.',
         ],
         columns: ['Fournisseur', 'Prix/heure', 'Idéal pour'],
         rows: [
           { Fournisseur: 'Tarif à la demande le plus bas en stock', 'Prix/heure': '0,16 $', 'Idéal pour': 'Tarif le plus bas confirmé en stock sur GetDeploying ; conditions et qualité d\'hôte variables' },
-          { Fournisseur: 'RunPod Community', 'Prix/heure': '0,22 $', 'Idéal pour': 'Niveau fixe, légèrement au-dessus de la médiane multi-fournisseurs' },
-          { Fournisseur: 'RunPod Secure', 'Prix/heure': '0,50 $', 'Idéal pour': 'Niveau Secure Cloud ; voir les conditions de support de RunPod' },
+          { Fournisseur: 'Runpod Community', 'Prix/heure': '0,22 $', 'Idéal pour': 'Niveau fixe, légèrement au-dessus de la médiane multi-fournisseurs' },
+          { Fournisseur: 'Runpod Secure', 'Prix/heure': '0,50 $', 'Idéal pour': 'Niveau Secure Cloud ; voir les conditions de support de Runpod' },
           { Fournisseur: 'Médiane des fournisseurs listés sur GetDeploying', 'Prix/heure': '0,21 $', 'Idéal pour': 'Le chiffre à utiliser pour votre propre calcul de rentabilité' },
         ],
         items: [
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Les tarifs RunPod ont été revérifiés sur sa page produit ; le tarif le plus bas en stock et la médiane multi-fournisseurs proviennent du tableau GetDeploying (consulté le 2026-11-28) et ont pu évoluer. Les tarifs de Vast.ai varient selon l\'hôte ; voir la page de tarifs de Vast.ai elle-même. Les tarifs GPU cloud changent chaque semaine — vérifiez les prix actuels avant de vous engager.',
+            text: 'Les tarifs Runpod ont été revérifiés sur sa page produit ; le tarif le plus bas en stock et la médiane multi-fournisseurs proviennent du tableau GetDeploying (consulté le 2026-11-28) et ont pu évoluer. Les tarifs de Vast.ai varient selon l\'hôte ; voir la page de tarifs de Vast.ai elle-même. Les tarifs GPU cloud changent chaque semaine — vérifiez les prix actuels avant de vous engager.',
           },
         ],
         affiliateLinks: [
@@ -1271,10 +1271,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'Location GPU RTX 3090 RunPod',
+            productName: 'Location GPU RTX 3090 Runpod',
             productCategory: 'cloud-gpu',
             priceRange: 'À partir de 0,22 $/h',
-            label: 'Voir les prix RTX 3090 sur RunPod',
+            label: 'Voir les prix RTX 3090 sur Runpod',
           },
         ],
       },
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Suivi des prix de la RTX 3090 — historique des prix neuf et occasion, Best Value GPU.](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[Prix cloud de la RTX 3090 chez plusieurs fournisseurs, GetDeploying (consulté le 2026-11-28).](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[Tarifs de location GPU RTX 3090, RunPod.](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[Tarifs de location GPU RTX 3090, Runpod.](https://www.runpod.io/gpu-models/rtx-3090)',
           '[Une RTX 3090 d\'occasion reste le meilleur GPU pour l\'IA locale, XDA Developers.](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — prix moyen de l\'électricité résidentielle, US Energy Information Administration.](https://www.eia.gov/electricity/monthly/)',
           '[Prix des GPU NVIDIA en hausse — suivi des prix, InsiderLLM (chiffre de la RTX 3090 daté du 2026-11-23 ; chiffre de la RTX 4090 issu des ventes conclues d\'octobre 2026).](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -1479,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24 GB de VRAM, 936 GB/s de ancho de banda, 350 W — sin cambios desde 2020, sigue siendo una de las formas más baratas de conseguir 24 GB en una tarjeta NVIDIA compatible con CUDA',
           'Precio usada 1.500–1.725 $ (rastreador de InsiderLLM, 2026-11-23); en aumento desde unos 600–800 $ en marzo (XDA Developers, 2026-03-15) por la escasez de memoria',
-          'Alquiler en la nube de 0,16 $/h (tarifa bajo demanda más baja con stock) a 0,50 $/h (RunPod Secure); RunPod Community 0,22 $/h; mediana de 0,21 $/h en las configuraciones bajo demanda de los proveedores listados en GetDeploying',
+          'Alquiler en la nube de 0,16 $/h (tarifa bajo demanda más baja con stock) a 0,50 $/h (Runpod Secure); Runpod Community 0,22 $/h; mediana de 0,21 $/h en las configuraciones bajo demanda de los proveedores listados en GetDeploying',
           'El punto de equilibrio frente a un alquiler mediano de 0,21 $/h con 2 horas al día es de unos 16 años — con 8 horas al día, unos 4',
           'Compra para privacidad, latencia, agentes activos permanentemente y ajuste fino constante; alquila para picos de uso y experimentos',
         ],
@@ -1534,7 +1534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Puntos clave',
         numberedItems: [
           'Una RTX 3090 usada cuesta 1.500–1.725 $ (rastreador de InsiderLLM, 2026-11-23) y ofrece 24 GB de VRAM — sigue siendo una de las formas más baratas de conseguir 24 GB en una tarjeta NVIDIA compatible con CUDA.',
-          'Alquilar la misma GPU cuesta desde 0,16 $/hora en la tarifa bajo demanda más baja con stock y 0,22 $/hora en RunPod Community, con una mediana de 0,21 $/hora por GPU en las configuraciones bajo demanda de los proveedores listados en GetDeploying; las tarifas del marketplace de Vast.ai varían según el host.',
+          'Alquilar la misma GPU cuesta desde 0,16 $/hora en la tarifa bajo demanda más baja con stock y 0,22 $/hora en Runpod Community, con una mediana de 0,21 $/hora por GPU en las configuraciones bajo demanda de los proveedores listados en GetDeploying; las tarifas del marketplace de Vast.ai varían según el host.',
           'Tras restar unos 0,08 $/hora de electricidad, comprar solo gana después de unas 11.500 horas de GPU frente a un alquiler mediano — unos 4 años con ocho horas al día.',
           'La tarjeta se encareció en 2026, no se abarató: costaba unos 600–800 $ en marzo (XDA Developers, 2026-03-15). Eso aleja el punto de equilibrio.',
           'Compra para privacidad, trabajo sin conexión, agentes activos permanentemente y ajuste fino constante. Alquila para picos de uso, experimentos y todo lo que de otro modo quedaría inactivo.',
@@ -1588,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ancho de banda de memoria: 936 GB/s, lo que realmente determina la velocidad de generación de tokens en una carga limitada por memoria.',
           'Potencia: TDP de 350 W de la tarjeta; calcula unos 450 W en el enchufe para todo el sistema bajo carga de inferencia.',
           'Precio usada: típicamente 1.500–1.725 $ según el rastreador de InsiderLLM (2026-11-23; mediana de 1.650 $ en 225 anuncios vendidos en eBay EE. UU., del 2026-11-13 al 2026-11-23) — en aumento desde unos 600–800 $ en marzo (XDA Developers, 2026-03-15).',
-          'Alquiler en la nube: 0,16 $/hora (tarifa bajo demanda más baja con stock) a 0,50 $/hora (RunPod Secure); mediana de 0,21 $/hora por GPU en las configuraciones bajo demanda de los proveedores listados en GetDeploying.',
+          'Alquiler en la nube: 0,16 $/hora (tarifa bajo demanda más baja con stock) a 0,50 $/hora (Runpod Secure); mediana de 0,21 $/hora por GPU en las configuraciones bajo demanda de los proveedores listados en GetDeploying.',
           'Electricidad: con una media residencial reciente de EE. UU. de 0,18 $/kWh, operarla cuesta unos 0,08 $ por hora.',
         ],
       },
@@ -1709,14 +1709,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alquilar una RTX 3090: qué cuesta y dónde',
         highlight: true,
         content: [
-          '**GetDeploying lista la RTX 3090 desde 0,16 $ por hora en la tarifa bajo demanda más baja con stock, con una mediana de unos 0,21 $ por hora de GPU en las configuraciones bajo demanda de los proveedores listados; RunPod Community lista 0,22 $ por hora y RunPod Secure 0,50 $.** Vast.ai es un marketplace de GPU de propiedad privada y no aparece en esa tabla, así que sus tarifas y la calidad del host varían según el anuncio — consulta la página de precios de la propia Vast.ai. RunPod lista niveles fijos — consulta [la descripción de RunPod sobre Community Cloud y Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) para ver cómo se opera cada nivel.',
+          '**GetDeploying lista la RTX 3090 desde 0,16 $ por hora en la tarifa bajo demanda más baja con stock, con una mediana de unos 0,21 $ por hora de GPU en las configuraciones bajo demanda de los proveedores listados; Runpod Community lista 0,22 $ por hora y Runpod Secure 0,50 $.** Vast.ai es un marketplace de GPU de propiedad privada y no aparece en esa tabla, así que sus tarifas y la calidad del host varían según el anuncio — consulta la página de precios de la propia Vast.ai. Runpod lista niveles fijos — consulta [la descripción de Runpod sobre Community Cloud y Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) para ver cómo se opera cada nivel.',
           'Para una primera prueba, el nivel barato es una opción razonable — una instancia fallida en un experimento solo cuesta el reinicio. Para cualquier cosa con plazo, compara las condiciones de disponibilidad y soporte de cada proveedor antes de pagar más.',
         ],
         columns: ['Proveedor', 'Precio/hora', 'Mejor para'],
         rows: [
           { Proveedor: 'Tarifa bajo demanda más baja con stock', 'Precio/hora': '0,16 $', 'Mejor para': 'Tarifa más baja confirmada con stock en GetDeploying; la calidad del host y las condiciones varían' },
-          { Proveedor: 'RunPod Community', 'Precio/hora': '0,22 $', 'Mejor para': 'Nivel fijo, algo por encima de la mediana multiproveedor' },
-          { Proveedor: 'RunPod Secure', 'Precio/hora': '0,50 $', 'Mejor para': 'Nivel Secure Cloud; consulta las condiciones de soporte de RunPod' },
+          { Proveedor: 'Runpod Community', 'Precio/hora': '0,22 $', 'Mejor para': 'Nivel fijo, algo por encima de la mediana multiproveedor' },
+          { Proveedor: 'Runpod Secure', 'Precio/hora': '0,50 $', 'Mejor para': 'Nivel Secure Cloud; consulta las condiciones de soporte de Runpod' },
           { Proveedor: 'Mediana de los proveedores listados en GetDeploying', 'Precio/hora': '0,21 $', 'Mejor para': 'La cifra a usar en tu propio cálculo de punto de equilibrio' },
         ],
         items: [
@@ -1728,7 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Las tarifas de RunPod se volvieron a comprobar en su página de modelo; la tarifa más baja con stock y la mediana multiproveedor proceden de la tabla de GetDeploying (consultada el 2026-11-28) y pueden haber cambiado. Las tarifas de Vast.ai varían según el host; consulta la página de precios de la propia Vast.ai. Las tarifas de GPU en la nube cambian semanalmente — comprueba los precios actuales antes de comprometerte.',
+            text: 'Las tarifas de Runpod se volvieron a comprobar en su página de modelo; la tarifa más baja con stock y la mediana multiproveedor proceden de la tabla de GetDeploying (consultada el 2026-11-28) y pueden haber cambiado. Las tarifas de Vast.ai varían según el host; consulta la página de precios de la propia Vast.ai. Las tarifas de GPU en la nube cambian semanalmente — comprueba los precios actuales antes de comprometerte.',
           },
         ],
         affiliateLinks: [
@@ -1741,10 +1741,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'Alquiler de GPU RTX 3090 en RunPod',
+            productName: 'Alquiler de GPU RTX 3090 en Runpod',
             productCategory: 'cloud-gpu',
             priceRange: 'Desde 0,22 $/h',
-            label: 'Ver precios de RTX 3090 en RunPod',
+            label: 'Ver precios de RTX 3090 en Runpod',
           },
         ],
       },
@@ -1881,7 +1881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rastreador de precios de la RTX 3090 — historial de precios nueva y usada, Best Value GPU.](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[Precios en la nube de la RTX 3090 entre varios proveedores, GetDeploying (consultado el 2026-11-28).](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[Precios de alquiler de GPU RTX 3090, RunPod.](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[Precios de alquiler de GPU RTX 3090, Runpod.](https://www.runpod.io/gpu-models/rtx-3090)',
           '[Una RTX 3090 usada sigue siendo la mejor GPU para IA local, XDA Developers.](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — precio medio de electricidad residencial, US Energy Information Administration.](https://www.eia.gov/electricity/monthly/)',
           '[Los precios de las GPU NVIDIA suben — rastreador de precios, InsiderLLM (dato de la RTX 3090 con fecha 2026-11-23; dato de la RTX 4090 de ventas completadas de octubre de 2026).](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -1949,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24 GB de VRAM, 936 GB/s de largura de banda, 350 W — sem mudanças desde 2020, ainda uma das formas mais baratas de ter 24 GB em uma placa NVIDIA compatível com CUDA',
           'Preço usada US$ 1.500–1.725 (rastreador da InsiderLLM, 2026-11-23); subiu de cerca de US$ 600–800 em março (XDA Developers, 2026-03-15) por causa da escassez de memória',
-          'Aluguel na nuvem de US$ 0,16/h (menor tarifa sob demanda em estoque) a US$ 0,50/h (RunPod Secure); RunPod Community US$ 0,22/h; mediana de US$ 0,21/h nas configurações sob demanda dos provedores listados na GetDeploying',
+          'Aluguel na nuvem de US$ 0,16/h (menor tarifa sob demanda em estoque) a US$ 0,50/h (Runpod Secure); Runpod Community US$ 0,22/h; mediana de US$ 0,21/h nas configurações sob demanda dos provedores listados na GetDeploying',
           'O ponto de equilíbrio contra um aluguel mediano de US$ 0,21/h com 2 horas por dia é de cerca de 16 anos — com 8 horas por dia, cerca de 4',
           'Compre para privacidade, latência, agentes sempre ativos e ajuste fino constante; alugue para picos de uso e experimentos',
         ],
@@ -2004,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pontos principais',
         numberedItems: [
           'Uma RTX 3090 usada custa US$ 1.500–1.725 (rastreador da InsiderLLM, 2026-11-23) e oferece 24 GB de VRAM — ainda uma das formas mais baratas de ter 24 GB em uma placa NVIDIA compatível com CUDA.',
-          'Alugar a mesma GPU custa a partir de US$ 0,16/hora na menor tarifa sob demanda em estoque e US$ 0,22/hora na RunPod Community, com mediana de US$ 0,21/hora por GPU nas configurações sob demanda dos provedores listados na GetDeploying; as tarifas do marketplace da Vast.ai variam conforme o host.',
+          'Alugar a mesma GPU custa a partir de US$ 0,16/hora na menor tarifa sob demanda em estoque e US$ 0,22/hora na Runpod Community, com mediana de US$ 0,21/hora por GPU nas configurações sob demanda dos provedores listados na GetDeploying; as tarifas do marketplace da Vast.ai variam conforme o host.',
           'Depois de descontar cerca de US$ 0,08/hora de energia elétrica, comprar só vence após cerca de 11.500 horas de GPU contra um aluguel mediano — cerca de 4 anos com oito horas por dia.',
           'A placa ficou mais cara em 2026, não mais barata: custava cerca de US$ 600–800 em março (XDA Developers, 2026-03-15). Isso afasta o ponto de equilíbrio.',
           'Compre para privacidade, trabalho offline, agentes sempre ativos e ajuste fino constante. Alugue para picos de uso, experimentos e qualquer coisa que ficaria ociosa.',
@@ -2058,7 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Largura de banda de memória: 936 GB/s, o que realmente define a velocidade de geração de tokens numa carga limitada por memória.',
           'Potência: TDP de 350 W da placa; conte com cerca de 450 W na tomada para o sistema todo sob carga de inferência.',
           'Preço usada: tipicamente US$ 1.500–1.725 segundo o rastreador da InsiderLLM (2026-11-23; mediana de US$ 1.650 em 225 anúncios vendidos no eBay dos EUA, de 2026-11-13 a 2026-11-23) — subiu de cerca de US$ 600–800 em março (XDA Developers, 2026-03-15).',
-          'Aluguel na nuvem: US$ 0,16/hora (menor tarifa sob demanda em estoque) a US$ 0,50/hora (RunPod Secure); mediana de US$ 0,21/hora por GPU nas configurações sob demanda dos provedores listados na GetDeploying.',
+          'Aluguel na nuvem: US$ 0,16/hora (menor tarifa sob demanda em estoque) a US$ 0,50/hora (Runpod Secure); mediana de US$ 0,21/hora por GPU nas configurações sob demanda dos provedores listados na GetDeploying.',
           'Eletricidade: em uma média residencial recente dos EUA de US$ 0,18/kWh, rodá-la custa cerca de US$ 0,08 por hora.',
         ],
       },
@@ -2179,14 +2179,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alugando uma RTX 3090: quanto custa e onde',
         highlight: true,
         content: [
-          '**A GetDeploying lista a RTX 3090 a partir de US$ 0,16 por hora na menor tarifa sob demanda em estoque, com mediana de cerca de US$ 0,21 por hora de GPU nas configurações sob demanda dos provedores listados; a RunPod Community lista US$ 0,22 por hora e a RunPod Secure US$ 0,50.** A Vast.ai é um marketplace de GPUs de propriedade privada e não aparece nessa tabela, então as tarifas e a qualidade do host variam conforme o anúncio — veja a página de preços da própria Vast.ai. A RunPod lista níveis fixos — veja [a descrição da própria RunPod sobre Community Cloud e Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) para entender como cada nível é operado.',
+          '**A GetDeploying lista a RTX 3090 a partir de US$ 0,16 por hora na menor tarifa sob demanda em estoque, com mediana de cerca de US$ 0,21 por hora de GPU nas configurações sob demanda dos provedores listados; a Runpod Community lista US$ 0,22 por hora e a Runpod Secure US$ 0,50.** A Vast.ai é um marketplace de GPUs de propriedade privada e não aparece nessa tabela, então as tarifas e a qualidade do host variam conforme o anúncio — veja a página de preços da própria Vast.ai. A Runpod lista níveis fixos — veja [a descrição da própria Runpod sobre Community Cloud e Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) para entender como cada nível é operado.',
           'Para uma primeira tentativa, o plano barato é uma escolha razoável — uma instância que falha num experimento custa apenas o reinício. Para qualquer coisa com prazo, compare os termos de disponibilidade e suporte de cada provedor antes de pagar mais.',
         ],
         columns: ['Provedor', 'Preço/hora', 'Melhor para'],
         rows: [
           { Provedor: 'Menor tarifa sob demanda em estoque', 'Preço/hora': 'US$ 0,16', 'Melhor para': 'Menor tarifa confirmada em estoque na GetDeploying; qualidade do host e termos variam' },
-          { Provedor: 'RunPod Community', 'Preço/hora': 'US$ 0,22', 'Melhor para': 'Nível fixo, um pouco acima da mediana multiprovedor' },
-          { Provedor: 'RunPod Secure', 'Preço/hora': 'US$ 0,50', 'Melhor para': 'Nível Secure Cloud; veja os termos de suporte da RunPod' },
+          { Provedor: 'Runpod Community', 'Preço/hora': 'US$ 0,22', 'Melhor para': 'Nível fixo, um pouco acima da mediana multiprovedor' },
+          { Provedor: 'Runpod Secure', 'Preço/hora': 'US$ 0,50', 'Melhor para': 'Nível Secure Cloud; veja os termos de suporte da Runpod' },
           { Provedor: 'Mediana dos provedores listados na GetDeploying', 'Preço/hora': 'US$ 0,21', 'Melhor para': 'O número a usar no seu próprio cálculo de ponto de equilíbrio' },
         ],
         items: [
@@ -2198,7 +2198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'As tarifas da RunPod foram reverificadas na página de modelo dela; a menor tarifa em estoque e a mediana multiprovedor vêm da tabela da GetDeploying (consultada em 2026-11-28) e podem ter mudado. As tarifas da Vast.ai variam conforme o host; veja a página de preços da própria Vast.ai. Tarifas de GPU na nuvem mudam semanalmente — verifique os preços atuais antes de se comprometer.',
+            text: 'As tarifas da Runpod foram reverificadas na página de modelo dela; a menor tarifa em estoque e a mediana multiprovedor vêm da tabela da GetDeploying (consultada em 2026-11-28) e podem ter mudado. As tarifas da Vast.ai variam conforme o host; veja a página de preços da própria Vast.ai. Tarifas de GPU na nuvem mudam semanalmente — verifique os preços atuais antes de se comprometer.',
           },
         ],
         affiliateLinks: [
@@ -2211,10 +2211,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'Aluguel de GPU RTX 3090 na RunPod',
+            productName: 'Aluguel de GPU RTX 3090 na Runpod',
             productCategory: 'cloud-gpu',
             priceRange: 'A partir de US$ 0,22/h',
-            label: 'Ver preços da RTX 3090 na RunPod',
+            label: 'Ver preços da RTX 3090 na Runpod',
           },
         ],
       },
@@ -2351,7 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rastreador de preços da RTX 3090 — histórico de preços novo e usado, Best Value GPU.](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[Preços na nuvem da RTX 3090 entre vários provedores, GetDeploying (consultado em 2026-11-28).](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[Preços de aluguel de GPU RTX 3090, RunPod.](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[Preços de aluguel de GPU RTX 3090, Runpod.](https://www.runpod.io/gpu-models/rtx-3090)',
           '[Uma RTX 3090 usada ainda é a melhor GPU para IA local, XDA Developers.](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — preço médio de eletricidade residencial, US Energy Information Administration.](https://www.eia.gov/electricity/monthly/)',
           '[Preços das GPUs NVIDIA em alta — rastreador de preços, InsiderLLM (dado da RTX 3090 de 2026-11-23; dado da RTX 4090 de vendas concluídas em outubro de 2026).](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -2419,7 +2419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24 GB من VRAM، وعرض نطاق ترددي 936 GB/s، واستهلاك 350 W — دون تغيير منذ 2020، وما زالت إحدى أرخص الطرق للحصول على 24 GB على بطاقة NVIDIA تدعم CUDA',
           'السعر المستعمل 1,500–1,725 $ (متتبّع InsiderLLM، 2026-11-23)؛ ارتفع من نحو 600–800 $ في مارس (XDA Developers، 2026-03-15) بسبب نقص الذاكرة',
-          'استئجار سحابي من 0.16 $/ساعة (أدنى عرض بالطلب متوفر في المخزون) إلى 0.50 $/ساعة (RunPod Secure)؛ RunPod Community بسعر 0.22 $/ساعة؛ الوسيط 0.21 $/ساعة عبر الإعدادات بالطلب لدى المزوّدين المدرجين في GetDeploying',
+          'استئجار سحابي من 0.16 $/ساعة (أدنى عرض بالطلب متوفر في المخزون) إلى 0.50 $/ساعة (Runpod Secure)؛ Runpod Community بسعر 0.22 $/ساعة؛ الوسيط 0.21 $/ساعة عبر الإعدادات بالطلب لدى المزوّدين المدرجين في GetDeploying',
           'نقطة التعادل مقابل استئجار بالسعر الوسيط 0.21 $/ساعة عند ساعتين يوميًا تبلغ نحو 16 عامًا — وعند 8 ساعات يوميًا نحو 4 أعوام',
           'اشترِ من أجل الخصوصية، وزمن الاستجابة، والوكلاء الدائمي التشغيل، والضبط الدقيق المستمر؛ استأجر من أجل الاستخدام المتقطع والتجارب',
         ],
@@ -2473,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النقاط الرئيسية',
         numberedItems: [
           'تكلف بطاقة RTX 3090 المستعملة 1,500–1,725 $ (متتبّع InsiderLLM، 2026-11-23) وتوفر 24 GB من VRAM — ما زالت إحدى أرخص الطرق للحصول على 24 GB على بطاقة NVIDIA تدعم CUDA.',
-          'استئجار نفس الـ GPU يكلف من 0.16 $/ساعة في أدنى عرض بالطلب متوفر في المخزون و0.22 $/ساعة على RunPod Community، بوسيط قدره 0.21 $/ساعة لكل GPU عبر الإعدادات بالطلب لدى المزوّدين المدرجين في GetDeploying؛ وتتفاوت أسعار سوق Vast.ai بحسب المضيف.',
+          'استئجار نفس الـ GPU يكلف من 0.16 $/ساعة في أدنى عرض بالطلب متوفر في المخزون و0.22 $/ساعة على Runpod Community، بوسيط قدره 0.21 $/ساعة لكل GPU عبر الإعدادات بالطلب لدى المزوّدين المدرجين في GetDeploying؛ وتتفاوت أسعار سوق Vast.ai بحسب المضيف.',
           'بعد خصم نحو 0.08 $/ساعة تكلفة كهرباء، لا يتفوق الشراء إلا بعد نحو 11,500 ساعة GPU مقارنةً باستئجار بالسعر الوسيط — أي نحو 4 أعوام عند ثماني ساعات يوميًا.',
           'أصبحت البطاقة أغلى في 2026 وليس أرخص: كانت نحو 600–800 $ في مارس (XDA Developers، 2026-03-15). هذا يدفع نقطة التعادل بعيدًا.',
           'اشترِ من أجل الخصوصية، والعمل دون اتصال، والوكلاء الدائمي التشغيل، والضبط الدقيق المستمر. استأجر من أجل الاستخدام المتقطع والتجارب وأي شيء سيبقى خاملًا لولا ذلك.',
@@ -2527,7 +2527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'عرض النطاق الترددي للذاكرة: 936 GB/s، وهو ما يحدد فعليًا سرعة توليد الرموز في أعباء محدودة بالذاكرة.',
           'الطاقة: قدرة تصميمية 350 W للبطاقة؛ احسب نحو 450 W من المقبس للنظام كاملًا تحت حمل الاستدلال.',
           'السعر المستعمل: عادةً 1,500–1,725 $ وفق متتبّع InsiderLLM (2026-11-23؛ الوسيط 1,650 $ من 225 عرضًا مباعًا على eBay الأمريكي، من 2026-11-13 إلى 2026-11-23) — ارتفع من نحو 600–800 $ في مارس (XDA Developers، 2026-03-15).',
-          'الاستئجار السحابي: 0.16 $/ساعة (أدنى عرض بالطلب متوفر في المخزون) إلى 0.50 $/ساعة (RunPod Secure)؛ الوسيط 0.21 $/ساعة لكل GPU عبر الإعدادات بالطلب لدى المزوّدين المدرجين في GetDeploying.',
+          'الاستئجار السحابي: 0.16 $/ساعة (أدنى عرض بالطلب متوفر في المخزون) إلى 0.50 $/ساعة (Runpod Secure)؛ الوسيط 0.21 $/ساعة لكل GPU عبر الإعدادات بالطلب لدى المزوّدين المدرجين في GetDeploying.',
           'الكهرباء: عند متوسط حديث للاستخدام السكني الأمريكي يبلغ 0.18 $/kWh، يكلف التشغيل نحو 0.08 $ في الساعة.',
         ],
       },
@@ -2648,14 +2648,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'استئجار RTX 3090: التكلفة والمكان',
         highlight: true,
         content: [
-          '**يُدرج GetDeploying بطاقة RTX 3090 بدءًا من 0.16 $ في الساعة في أدنى عرض بالطلب متوفر في المخزون، بوسيط يبلغ نحو 0.21 $ لكل ساعة GPU عبر الإعدادات بالطلب لدى المزوّدين المدرجين؛ وتُدرج RunPod Community سعر 0.22 $ في الساعة وRunPod Secure سعر 0.50 $.** Vast.ai سوق لـ GPU مملوكة بشكل خاص ولا يظهر في هذا الجدول، لذا تتفاوت أسعاره وجودة المضيف من إدراج إلى آخر — راجع صفحة الأسعار الخاصة بـ Vast.ai. أما RunPod فتُدرج مستويات ثابتة — راجع [وصف RunPod نفسها لـ Community Cloud وSecure Cloud](https://www.runpod.io/gpu-models/rtx-3090) لمعرفة كيفية تشغيل كل مستوى.',
+          '**يُدرج GetDeploying بطاقة RTX 3090 بدءًا من 0.16 $ في الساعة في أدنى عرض بالطلب متوفر في المخزون، بوسيط يبلغ نحو 0.21 $ لكل ساعة GPU عبر الإعدادات بالطلب لدى المزوّدين المدرجين؛ وتُدرج Runpod Community سعر 0.22 $ في الساعة وRunpod Secure سعر 0.50 $.** Vast.ai سوق لـ GPU مملوكة بشكل خاص ولا يظهر في هذا الجدول، لذا تتفاوت أسعاره وجودة المضيف من إدراج إلى آخر — راجع صفحة الأسعار الخاصة بـ Vast.ai. أما Runpod فتُدرج مستويات ثابتة — راجع [وصف Runpod نفسها لـ Community Cloud وSecure Cloud](https://www.runpod.io/gpu-models/rtx-3090) لمعرفة كيفية تشغيل كل مستوى.',
           'للمحاولة الأولى، المستوى الرخيص خيار معقول — نسخة فاشلة في تجربة ما تكلف فقط إعادة التشغيل. لأي عمل له موعد نهائي، قارن شروط التوافر والدعم لدى كل مزوّد قبل دفع المزيد.',
         ],
         columns: ['المزوّد', 'السعر/الساعة', 'الأفضل لـ'],
         rows: [
           { المزوّد: 'أدنى عرض بالطلب متوفر في المخزون', 'السعر/الساعة': '0.16 $', 'الأفضل لـ': 'أدنى سعر تأكد توفره في GetDeploying؛ جودة المضيف والشروط متفاوتة' },
-          { المزوّد: 'RunPod Community', 'السعر/الساعة': '0.22 $', 'الأفضل لـ': 'مستوى ثابت، أعلى قليلًا من الوسيط متعدد المزوّدين' },
-          { المزوّد: 'RunPod Secure', 'السعر/الساعة': '0.50 $', 'الأفضل لـ': 'مستوى Secure Cloud؛ راجع شروط الدعم لدى RunPod' },
+          { المزوّد: 'Runpod Community', 'السعر/الساعة': '0.22 $', 'الأفضل لـ': 'مستوى ثابت، أعلى قليلًا من الوسيط متعدد المزوّدين' },
+          { المزوّد: 'Runpod Secure', 'السعر/الساعة': '0.50 $', 'الأفضل لـ': 'مستوى Secure Cloud؛ راجع شروط الدعم لدى Runpod' },
           { المزوّد: 'وسيط المزوّدين المدرجين في GetDeploying', 'السعر/الساعة': '0.21 $', 'الأفضل لـ': 'الرقم الذي تستخدمه في حساب نقطة التعادل الخاص بك' },
         ],
         items: [
@@ -2667,7 +2667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'أُعيد التحقق من أسعار RunPod على صفحة الموديل الخاصة بها؛ أما أدنى عرض متوفر والوسيط متعدد المزوّدين فمصدرهما جدول GetDeploying (رُوجع في 2026-11-28) وقد يكونان تغيّرا. تتفاوت أسعار Vast.ai بحسب المضيف؛ راجع صفحة الأسعار الخاصة بـ Vast.ai. تتغير أسعار GPU السحابي أسبوعيًا — تحقق من الأسعار الحالية قبل الالتزام.',
+            text: 'أُعيد التحقق من أسعار Runpod على صفحة الموديل الخاصة بها؛ أما أدنى عرض متوفر والوسيط متعدد المزوّدين فمصدرهما جدول GetDeploying (رُوجع في 2026-11-28) وقد يكونان تغيّرا. تتفاوت أسعار Vast.ai بحسب المضيف؛ راجع صفحة الأسعار الخاصة بـ Vast.ai. تتغير أسعار GPU السحابي أسبوعيًا — تحقق من الأسعار الحالية قبل الالتزام.',
           },
         ],
         affiliateLinks: [
@@ -2680,10 +2680,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'استئجار GPU RTX 3090 عبر RunPod',
+            productName: 'استئجار GPU RTX 3090 عبر Runpod',
             productCategory: 'cloud-gpu',
             priceRange: 'ابتداءً من 0.22 $/ساعة',
-            label: 'اطّلع على أسعار RTX 3090 على RunPod',
+            label: 'اطّلع على أسعار RTX 3090 على Runpod',
           },
         ],
       },
@@ -2820,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[متتبع أسعار RTX 3090 — سجل الأسعار الجديدة والمستعملة، Best Value GPU.](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[أسعار RTX 3090 السحابية عبر عدة مزوّدين، GetDeploying (رُوجع في 2026-11-28).](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[أسعار استئجار GPU RTX 3090، RunPod.](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[أسعار استئجار GPU RTX 3090، Runpod.](https://www.runpod.io/gpu-models/rtx-3090)',
           '[ما تزال RTX 3090 المستعملة أفضل GPU للذكاء الاصطناعي المحلي، XDA Developers.](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — متوسط سعر الكهرباء السكنية، US Energy Information Administration.](https://www.eia.gov/electricity/monthly/)',
           '[ارتفاع أسعار بطاقات NVIDIA GPU — متتبّع الأسعار، InsiderLLM (رقم RTX 3090 مؤرّخ في 2026-11-23؛ ورقم RTX 4090 من مبيعات منفَّذة في أكتوبر 2026).](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -2888,7 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24GB VRAM、936GB/sの帯域幅、350W — 2020年から変わらず、依然としてCUDA対応のNVIDIAカードで24GBを手に入れる最も安価な方法のひとつ',
           '中古価格は1,500〜1,725ドル（InsiderLLMトラッカー、2026-11-23）。メモリ不足の影響で2026年3月の約600〜800ドル（XDA Developers、2026-03-15）から上昇',
-          'クラウドレンタルは1時間0.16ドル（在庫ありのオンデマンド掲載で最も低い料金）〜0.50ドル（RunPod Secure）。RunPod Communityは1時間0.22ドル。GetDeployingに掲載されたプロバイダーのオンデマンド構成の中央値は1 GPU時間あたり0.21ドル',
+          'クラウドレンタルは1時間0.16ドル（在庫ありのオンデマンド掲載で最も低い料金）〜0.50ドル（Runpod Secure）。Runpod Communityは1時間0.22ドル。GetDeployingに掲載されたプロバイダーのオンデマンド構成の中央値は1 GPU時間あたり0.21ドル',
           '1時間0.21ドルの中央値レンタルに対する損益分岐点は、1日2時間利用で約16年、1日8時間利用で約4年',
           'プライバシー、レイテンシ、常時稼働エージェント、継続的なファインチューニングには購入を。突発的な利用や実験にはレンタルを',
         ],
@@ -2942,7 +2942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '重要ポイント',
         numberedItems: [
           '中古のRTX 3090は1,500〜1,725ドル（InsiderLLMトラッカー、2026-11-23）で24GBのVRAMを提供 — これだけのビデオメモリを手に入れる、CUDA対応のNVIDIAカードとして最も安価な方法のひとつであることは変わりません。',
-          '同じGPUのレンタルは、在庫ありのオンデマンド掲載で最も低い料金が1時間0.16ドル、RunPod Communityが1時間0.22ドル。GetDeployingに掲載されたプロバイダーのオンデマンド構成の中央値は1 GPU時間あたり0.21ドルです。Vast.aiのマーケットプレイス料金はホストによって異なります。',
+          '同じGPUのレンタルは、在庫ありのオンデマンド掲載で最も低い料金が1時間0.16ドル、Runpod Communityが1時間0.22ドル。GetDeployingに掲載されたプロバイダーのオンデマンド構成の中央値は1 GPU時間あたり0.21ドルです。Vast.aiのマーケットプレイス料金はホストによって異なります。',
           '電気代（約1時間0.08ドル）を差し引くと、中央値のレンタルに対して購入が有利になるのは約11,500 GPU時間後 — 1日8時間利用で約4年です。',
           'このカードは2026年に値下がりではなく値上がりしました。3月は約600〜800ドルでした（XDA Developers、2026-03-15）。これは損益分岐点を遠ざけます。',
           'プライバシー、オフライン作業、常時稼働エージェント、継続的なファインチューニングには購入を。突発的な利用、実験、そうしなければ遊ばせておくだけの用途にはレンタルを。',
@@ -2996,7 +2996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'メモリ帯域幅: 936GB/s。メモリ律速のワークロードではトークン生成速度を実質的に決める数値。',
           '消費電力: カード単体のTDPは350W。推論負荷時はシステム全体でコンセント側約450Wを見込む。',
           '中古価格: 一般的に1,500〜1,725ドル（InsiderLLMトラッカー、2026-11-23。2026-11-13〜2026-11-23の米国eBay成約225件の中央値は1,650ドル） — 2026年3月の約600〜800ドル（XDA Developers、2026-03-15）から上昇。',
-          'クラウドレンタル: 1時間0.16ドル（在庫ありのオンデマンド掲載で最も低い料金）〜1時間0.50ドル（RunPod Secure）。GetDeployingに掲載されたプロバイダーのオンデマンド構成の中央値は1 GPU時間あたり0.21ドル。',
+          'クラウドレンタル: 1時間0.16ドル（在庫ありのオンデマンド掲載で最も低い料金）〜1時間0.50ドル（Runpod Secure）。GetDeployingに掲載されたプロバイダーのオンデマンド構成の中央値は1 GPU時間あたり0.21ドル。',
           '電気代: 最近の米国住宅用平均0.18ドル/kWhでは、稼働コストは1時間約0.08ドル。',
         ],
       },
@@ -3117,14 +3117,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX 3090をレンタルする：費用とどこで',
         highlight: true,
         content: [
-          '**GetDeployingはRTX 3090を、在庫ありのオンデマンド掲載で最も低い料金で1時間0.16ドルから掲載しており、オンデマンド構成の中央値は1 GPU時間あたり約0.21ドルです。RunPod Communityは1時間0.22ドル、RunPod Secureは0.50ドルを掲載しています。** Vast.aiは個人所有GPUのマーケットプレイスでこの表には載っていないため、料金とホストの品質は掲載ごとに異なります。Vast.ai自身の料金ページをご覧ください。RunPodは固定のティアを掲載しています。各ティアの運用方法は[RunPod自身によるCommunity CloudとSecure Cloudの説明](https://www.runpod.io/gpu-models/rtx-3090)をご覧ください。',
+          '**GetDeployingはRTX 3090を、在庫ありのオンデマンド掲載で最も低い料金で1時間0.16ドルから掲載しており、オンデマンド構成の中央値は1 GPU時間あたり約0.21ドルです。Runpod Communityは1時間0.22ドル、Runpod Secureは0.50ドルを掲載しています。** Vast.aiは個人所有GPUのマーケットプレイスでこの表には載っていないため、料金とホストの品質は掲載ごとに異なります。Vast.ai自身の料金ページをご覧ください。Runpodは固定のティアを掲載しています。各ティアの運用方法は[Runpod自身によるCommunity CloudとSecure Cloudの説明](https://www.runpod.io/gpu-models/rtx-3090)をご覧ください。',
           '最初の試みなら安い階層で妥当な選択です。実験でインスタンスが失敗しても再起動のコストしかかかりません。締め切りがある作業では、より高い料金を払う前に、各プロバイダー自身の稼働率とサポートの条件を比較してください。',
         ],
         columns: ['プロバイダー', '価格/時間', '向いている用途'],
         rows: [
           { プロバイダー: '在庫ありの最低オンデマンド掲載', '価格/時間': '0.16ドル', '向いている用途': 'GetDeployingで在庫ありを確認できた最低料金。ホストの品質と条件はさまざま' },
-          { プロバイダー: 'RunPod Community', '価格/時間': '0.22ドル', '向いている用途': '固定ティア。複数プロバイダーの中央値をやや上回る' },
-          { プロバイダー: 'RunPod Secure', '価格/時間': '0.50ドル', '向いている用途': 'Secure Cloudティア。RunPodのサポート条件を参照' },
+          { プロバイダー: 'Runpod Community', '価格/時間': '0.22ドル', '向いている用途': '固定ティア。複数プロバイダーの中央値をやや上回る' },
+          { プロバイダー: 'Runpod Secure', '価格/時間': '0.50ドル', '向いている用途': 'Secure Cloudティア。Runpodのサポート条件を参照' },
           { プロバイダー: 'GetDeployingに掲載されたプロバイダーの中央値', '価格/時間': '0.21ドル', '向いている用途': '自分の損益分岐点計算に使うべき数値' },
         ],
         items: [
@@ -3136,7 +3136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RunPodの料金は同社のモデルページで再確認しました。在庫ありの最低料金と複数プロバイダーの中央値はGetDeployingの表に基づくもの（2026-11-28に確認）で、変動している可能性があります。Vast.aiの料金はホストによって異なります。Vast.ai自身の料金ページをご覧ください。クラウドGPUの料金は週単位で変動するため、確定前に最新価格を確認してください。',
+            text: 'Runpodの料金は同社のモデルページで再確認しました。在庫ありの最低料金と複数プロバイダーの中央値はGetDeployingの表に基づくもの（2026-11-28に確認）で、変動している可能性があります。Vast.aiの料金はホストによって異なります。Vast.ai自身の料金ページをご覧ください。クラウドGPUの料金は週単位で変動するため、確定前に最新価格を確認してください。',
           },
         ],
         affiliateLinks: [
@@ -3149,10 +3149,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'RunPodのRTX 3090 GPUレンタル',
+            productName: 'RunpodのRTX 3090 GPUレンタル',
             productCategory: 'cloud-gpu',
             priceRange: '0.22ドル/時〜',
-            label: 'RunPodでRTX 3090の価格を見る',
+            label: 'RunpodでRTX 3090の価格を見る',
           },
         ],
       },
@@ -3289,7 +3289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RTX 3090価格トラッカー — 新品・中古の価格推移、Best Value GPU。](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[複数社のRTX 3090クラウド価格、GetDeploying（2026-11-28に確認）。](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[RTX 3090 GPUレンタル価格、RunPod。](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[RTX 3090 GPUレンタル価格、Runpod。](https://www.runpod.io/gpu-models/rtx-3090)',
           '[中古RTX 3090は依然としてローカルAI向け最良のGPU、XDA Developers。](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — 住宅用電気料金の平均、US Energy Information Administration。](https://www.eia.gov/electricity/monthly/)',
           '[NVIDIA GPU価格の上昇 — 価格トラッカー、InsiderLLM（RTX 3090は2026-11-23時点、RTX 4090は2026年10月の成約価格）。](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -3357,7 +3357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24GB VRAM、936GB/s带宽、350W——自2020年以来未变，仍是在支持CUDA的NVIDIA显卡上获得24GB的最低价方式之一',
           '二手价格1,500–1,725美元（InsiderLLM追踪数据,2026-11-23）；受内存短缺影响，从3月的约600–800美元（XDA Developers,2026-03-15）上涨',
-          '云端租用价格从0.16美元/小时（有库存的按需挂牌中的最低价）到0.50美元/小时（RunPod Secure）；RunPod Community为0.22美元/小时；GetDeploying所列供应商按需配置的中位数为0.21美元/小时',
+          '云端租用价格从0.16美元/小时（有库存的按需挂牌中的最低价）到0.50美元/小时（Runpod Secure）；Runpod Community为0.22美元/小时；GetDeploying所列供应商按需配置的中位数为0.21美元/小时',
           '相对0.21美元/小时的中位数租用，每天2小时使用的回本时间约16年——每天8小时约4年',
           '为隐私、延迟、常驻代理和持续微调而购买；为突发需求和实验而租用',
         ],
@@ -3411,7 +3411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点',
         numberedItems: [
           '一块二手RTX 3090售价1,500–1,725美元（InsiderLLM追踪数据，2026-11-23），提供24GB VRAM——仍是在支持CUDA的NVIDIA显卡上获得这么多显存的最低价方式之一。',
-          '租用同款GPU，有库存的按需挂牌中的最低价为每小时0.16美元起，RunPod Community为每小时0.22美元，GetDeploying所列供应商按需配置的中位数为每GPU小时0.21美元；Vast.ai的市场价格因主机而异。',
+          '租用同款GPU，有库存的按需挂牌中的最低价为每小时0.16美元起，Runpod Community为每小时0.22美元，GetDeploying所列供应商按需配置的中位数为每GPU小时0.21美元；Vast.ai的市场价格因主机而异。',
           '扣除约每小时0.08美元的电费后，购买要在约11,500个GPU小时之后才能相对中位数租金胜出——按每天8小时计算约需4年。',
           '这张卡在2026年变贵了，而不是变便宜：3月售价约600–800美元（XDA Developers,2026-03-15）。这使回本点更远。',
           '为隐私、离线工作、常驻代理和持续微调而购买；为突发需求、实验以及原本会闲置不用的场景而租用。',
@@ -3465,7 +3465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '显存带宽：936GB/s,在受显存带宽限制的负载中,这实际决定了token生成速度。',
           '功耗：显卡本身TDP为350W；推理负载下,整机墙上功耗预算约450W。',
           '二手价格：通常1,500–1,725美元（InsiderLLM追踪数据,2026-11-23；2026-11-13至2026-11-23的eBay美国站225条成交记录中位数为1,650美元）——较3月的约600–800美元（XDA Developers,2026-03-15）上涨。',
-          '云端租用：从每小时0.16美元（有库存的按需挂牌中的最低价）到每小时0.50美元（RunPod Secure）；GetDeploying所列供应商按需配置的中位数为每GPU小时0.21美元。',
+          '云端租用：从每小时0.16美元（有库存的按需挂牌中的最低价）到每小时0.50美元（Runpod Secure）；GetDeploying所列供应商按需配置的中位数为每GPU小时0.21美元。',
           '电费：按近期美国住宅电价均值0.18美元/kWh计算,运行成本约每小时0.08美元。',
         ],
       },
@@ -3586,14 +3586,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '租用RTX 3090：费用与渠道',
         highlight: true,
         content: [
-          '**GetDeploying列出的RTX 3090租金，有库存的按需挂牌中的最低价为每小时0.16美元起，所列供应商按需配置的中位数约为每GPU小时0.21美元；RunPod Community列出每小时0.22美元，RunPod Secure列出0.50美元。** Vast.ai是私人拥有GPU的市场，未出现在该表中，因此价格和主机质量因挂牌而异——请参见Vast.ai自己的定价页面。RunPod以固定层级提供——各层级的运营方式请参见[RunPod自己对Community Cloud和Secure Cloud的说明](https://www.runpod.io/gpu-models/rtx-3090)。',
+          '**GetDeploying列出的RTX 3090租金，有库存的按需挂牌中的最低价为每小时0.16美元起，所列供应商按需配置的中位数约为每GPU小时0.21美元；Runpod Community列出每小时0.22美元，Runpod Secure列出0.50美元。** Vast.ai是私人拥有GPU的市场，未出现在该表中，因此价格和主机质量因挂牌而异——请参见Vast.ai自己的定价页面。Runpod以固定层级提供——各层级的运营方式请参见[Runpod自己对Community Cloud和Secure Cloud的说明](https://www.runpod.io/gpu-models/rtx-3090)。',
           '对于第一次尝试,便宜的层级是合理的选择——一次实验中失败的实例,损失的只是重启的时间。对于有截止日期的任务,在多付钱之前,请先比较各服务商自己公布的可用性和支持条款。',
         ],
         columns: ['供应商', '价格/小时', '最适合'],
         rows: [
           { 供应商: '有库存的最低按需挂牌', '价格/小时': '0.16美元', '最适合': '在GetDeploying上确认有库存的最低费率；主机质量和条款各异' },
-          { 供应商: 'RunPod Community', '价格/小时': '0.22美元', '最适合': '固定层级，略高于多供应商中位数' },
-          { 供应商: 'RunPod Secure', '价格/小时': '0.50美元', '最适合': 'Secure Cloud层级；参见RunPod的支持条款' },
+          { 供应商: 'Runpod Community', '价格/小时': '0.22美元', '最适合': '固定层级，略高于多供应商中位数' },
+          { 供应商: 'Runpod Secure', '价格/小时': '0.50美元', '最适合': 'Secure Cloud层级；参见Runpod的支持条款' },
           { 供应商: 'GetDeploying所列供应商中位数', '价格/小时': '0.21美元', '最适合': '用于你自己回本计算的数字' },
         ],
         items: [
@@ -3605,7 +3605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RunPod的价格已在其机型页面重新核实；有库存的最低价和多供应商中位数来自GetDeploying表格（核实日期2026-11-28），可能已有变动。Vast.ai的价格因主机而异，请参见Vast.ai自己的定价页面。云端GPU价格每周都会变动——确定之前请核实当前价格。',
+            text: 'Runpod的价格已在其机型页面重新核实；有库存的最低价和多供应商中位数来自GetDeploying表格（核实日期2026-11-28），可能已有变动。Vast.ai的价格因主机而异，请参见Vast.ai自己的定价页面。云端GPU价格每周都会变动——确定之前请核实当前价格。',
           },
         ],
         affiliateLinks: [
@@ -3618,10 +3618,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'RunPod上的RTX 3090 GPU租用',
+            productName: 'Runpod上的RTX 3090 GPU租用',
             productCategory: 'cloud-gpu',
             priceRange: '起价0.22美元/小时',
-            label: '在RunPod查看RTX 3090价格',
+            label: '在Runpod查看RTX 3090价格',
           },
         ],
       },
@@ -3758,7 +3758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RTX 3090价格追踪——新品与二手价格历史,Best Value GPU。](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[多家供应商的RTX 3090云端价格,GetDeploying（核实日期2026-11-28）。](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[RTX 3090 GPU租用价格,RunPod。](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[RTX 3090 GPU租用价格,Runpod。](https://www.runpod.io/gpu-models/rtx-3090)',
           '[二手RTX 3090仍是本地AI最佳GPU,XDA Developers。](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly——住宅平均电价,US Energy Information Administration。](https://www.eia.gov/electricity/monthly/)',
           '[NVIDIA GPU价格上涨——价格追踪,InsiderLLM(RTX 3090数据日期2026-11-23；RTX 4090数据为2026年10月成交价)。](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',
@@ -3826,7 +3826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '24GB VRAM, 936GB/s 대역폭, 350W — 2020년 이후 변화 없이 여전히 CUDA를 지원하는 NVIDIA 카드로 24GB를 확보하는 가장 저렴한 방법 중 하나',
           '중고 가격 1,500–1,725달러 (InsiderLLM 트래커, 2026-11-23); 메모리 부족으로 3월 약 600–800달러(XDA Developers, 2026-03-15)에서 상승',
-          '클라우드 대여는 시간당 0.16달러(재고가 있는 온디맨드 게시 중 가장 낮은 요금)부터 0.50달러(RunPod Secure)까지; RunPod Community는 시간당 0.22달러; GetDeploying에 게시된 공급업체의 온디맨드 구성 중앙값은 GPU 시간당 0.21달러',
+          '클라우드 대여는 시간당 0.16달러(재고가 있는 온디맨드 게시 중 가장 낮은 요금)부터 0.50달러(Runpod Secure)까지; Runpod Community는 시간당 0.22달러; GetDeploying에 게시된 공급업체의 온디맨드 구성 중앙값은 GPU 시간당 0.21달러',
           '시간당 0.21달러 중앙값 대여 대비 하루 2시간 사용 시 손익분기점은 약 16년, 하루 8시간이면 약 4년',
           '개인정보 보호, 지연 시간, 상시 실행 에이전트, 지속적인 파인튜닝을 위해서는 구매하고, 일시적 사용과 실험을 위해서는 대여하십시오',
         ],
@@ -3880,7 +3880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '핵심 내용',
         numberedItems: [
           '중고 RTX 3090은 1,500–1,725달러(InsiderLLM 트래커, 2026-11-23)에 24GB VRAM을 제공합니다 — CUDA를 지원하는 NVIDIA 카드로 이만큼의 비디오 메모리를 확보하는 가장 저렴한 방법 중 하나라는 점은 변하지 않았습니다.',
-          '같은 GPU를 대여하면 재고가 있는 온디맨드 게시 중 가장 낮은 요금이 시간당 0.16달러, RunPod Community가 시간당 0.22달러이며, GetDeploying에 게시된 공급업체의 온디맨드 구성 중앙값은 GPU 시간당 0.21달러입니다. Vast.ai 마켓플레이스 요금은 호스트에 따라 다릅니다.',
+          '같은 GPU를 대여하면 재고가 있는 온디맨드 게시 중 가장 낮은 요금이 시간당 0.16달러, Runpod Community가 시간당 0.22달러이며, GetDeploying에 게시된 공급업체의 온디맨드 구성 중앙값은 GPU 시간당 0.21달러입니다. Vast.ai 마켓플레이스 요금은 호스트에 따라 다릅니다.',
           '시간당 약 0.08달러의 전기료를 제외하면, 구매는 중앙값 대여 대비 약 11,500 GPU 시간이 지나야 앞서기 시작합니다 — 하루 8시간 기준 약 4년입니다.',
           '이 카드는 2026년에 더 저렴해진 것이 아니라 더 비싸졌습니다: 3월에는 약 600–800달러였습니다(XDA Developers, 2026-03-15). 이는 손익분기점을 더 멀리 밀어냅니다.',
           '개인정보 보호, 오프라인 작업, 상시 실행 에이전트, 지속적인 파인튜닝을 위해서는 구매하고, 일시적 사용, 실험, 그리고 그렇지 않으면 방치될 용도를 위해서는 대여하십시오.',
@@ -3934,7 +3934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '메모리 대역폭: 936GB/s로, 메모리 대역폭에 제약받는 워크로드에서 토큰 생성 속도를 실질적으로 결정합니다.',
           '전력: 카드 자체 TDP는 350W; 추론 부하 시 시스템 전체 콘센트 기준 약 450W를 예상하십시오.',
           '중고 가격: 일반적으로 1,500–1,725달러 (InsiderLLM 트래커, 2026-11-23; 2026-11-13부터 2026-11-23까지 미국 eBay 판매 완료 225건의 중앙값 1,650달러) — 3월 약 600–800달러(XDA Developers, 2026-03-15)에서 상승.',
-          '클라우드 대여: 시간당 0.16달러(재고가 있는 온디맨드 게시 중 가장 낮은 요금)부터 시간당 0.50달러(RunPod Secure)까지; GetDeploying에 게시된 공급업체의 온디맨드 구성 중앙값은 GPU 시간당 0.21달러.',
+          '클라우드 대여: 시간당 0.16달러(재고가 있는 온디맨드 게시 중 가장 낮은 요금)부터 시간당 0.50달러(Runpod Secure)까지; GetDeploying에 게시된 공급업체의 온디맨드 구성 중앙값은 GPU 시간당 0.21달러.',
           '전기료: 최근 미국 주거용 평균 0.18달러/kWh 기준, 운영 비용은 시간당 약 0.08달러.',
         ],
       },
@@ -4055,14 +4055,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX 3090 대여하기: 비용과 장소',
         highlight: true,
         content: [
-          '**GetDeploying은 RTX 3090을 재고가 있는 온디맨드 게시 중 가장 낮은 요금인 시간당 0.16달러부터 게시하며, 온디맨드 구성의 중앙값은 GPU 시간당 약 0.21달러입니다. RunPod Community는 시간당 0.22달러, RunPod Secure는 0.50달러를 게시합니다.** Vast.ai는 개인 소유 GPU의 마켓플레이스로 이 표에 나타나지 않으므로 요금과 호스트 품질은 게시물마다 다릅니다. Vast.ai의 자체 요금 페이지를 참고하십시오. RunPod는 고정된 등급을 게시합니다. 각 등급의 운영 방식은 [RunPod가 직접 설명한 Community Cloud와 Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090)를 참고하십시오.',
+          '**GetDeploying은 RTX 3090을 재고가 있는 온디맨드 게시 중 가장 낮은 요금인 시간당 0.16달러부터 게시하며, 온디맨드 구성의 중앙값은 GPU 시간당 약 0.21달러입니다. Runpod Community는 시간당 0.22달러, Runpod Secure는 0.50달러를 게시합니다.** Vast.ai는 개인 소유 GPU의 마켓플레이스로 이 표에 나타나지 않으므로 요금과 호스트 품질은 게시물마다 다릅니다. Vast.ai의 자체 요금 페이지를 참고하십시오. Runpod는 고정된 등급을 게시합니다. 각 등급의 운영 방식은 [Runpod가 직접 설명한 Community Cloud와 Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090)를 참고하십시오.',
           '처음 시도해보는 것이라면 저렴한 등급도 합리적인 선택입니다 — 실험에서 인스턴스가 실패해도 재시작 비용밖에 들지 않습니다. 마감이 있는 작업이라면 더 비싼 요금을 지불하기 전에 각 공급업체가 직접 안내하는 가동 시간과 지원 조건을 비교하십시오.',
         ],
         columns: ['공급업체', '가격/시간', '적합한 용도'],
         rows: [
           { 공급업체: '재고 있는 최저 온디맨드 게시', '가격/시간': '0.16달러', '적합한 용도': 'GetDeploying에서 재고가 확인된 최저 요금; 호스트 품질과 조건은 제각각' },
-          { 공급업체: 'RunPod Community', '가격/시간': '0.22달러', '적합한 용도': '고정 등급, 다중 공급업체 중앙값보다 약간 높음' },
-          { 공급업체: 'RunPod Secure', '가격/시간': '0.50달러', '적합한 용도': 'Secure Cloud 등급; RunPod의 지원 조건 참고' },
+          { 공급업체: 'Runpod Community', '가격/시간': '0.22달러', '적합한 용도': '고정 등급, 다중 공급업체 중앙값보다 약간 높음' },
+          { 공급업체: 'Runpod Secure', '가격/시간': '0.50달러', '적합한 용도': 'Secure Cloud 등급; Runpod의 지원 조건 참고' },
           { 공급업체: 'GetDeploying 게시 공급업체 중앙값', '가격/시간': '0.21달러', '적합한 용도': '본인의 손익분기점 계산에 사용할 수치' },
         ],
         items: [
@@ -4074,7 +4074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RunPod 요금은 자사 모델 페이지에서 다시 확인했습니다. 재고가 있는 최저 요금과 다중 공급업체 중앙값은 GetDeploying 표에서 가져온 것(2026-11-28 확인)으로 이후 변동되었을 수 있습니다. Vast.ai 요금은 호스트에 따라 다르므로 Vast.ai의 자체 요금 페이지를 참고하십시오. 클라우드 GPU 요금은 매주 변동하므로 결정하기 전에 현재 가격을 확인하십시오.',
+            text: 'Runpod 요금은 자사 모델 페이지에서 다시 확인했습니다. 재고가 있는 최저 요금과 다중 공급업체 중앙값은 GetDeploying 표에서 가져온 것(2026-11-28 확인)으로 이후 변동되었을 수 있습니다. Vast.ai 요금은 호스트에 따라 다르므로 Vast.ai의 자체 요금 페이지를 참고하십시오. 클라우드 GPU 요금은 매주 변동하므로 결정하기 전에 현재 가격을 확인하십시오.',
           },
         ],
         affiliateLinks: [
@@ -4087,10 +4087,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             url: 'https://www.runpod.io/gpu-models/rtx-3090',
-            productName: 'RunPod의 RTX 3090 GPU 대여',
+            productName: 'Runpod의 RTX 3090 GPU 대여',
             productCategory: 'cloud-gpu',
             priceRange: '시간당 0.22달러부터',
-            label: 'RunPod에서 RTX 3090 가격 보기',
+            label: 'Runpod에서 RTX 3090 가격 보기',
           },
         ],
       },
@@ -4227,7 +4227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RTX 3090 가격 추적기 — 신품 및 중고 가격 이력, Best Value GPU.](https://bestvaluegpu.com/history/new-and-used-rtx-3090-price-history-and-specs/)',
           '[여러 공급업체의 RTX 3090 클라우드 가격, GetDeploying(2026-11-28 확인).](https://getdeploying.com/gpus/nvidia-rtx-3090)',
-          '[RTX 3090 GPU 대여 가격, RunPod.](https://www.runpod.io/gpu-models/rtx-3090)',
+          '[RTX 3090 GPU 대여 가격, Runpod.](https://www.runpod.io/gpu-models/rtx-3090)',
           '[중고 RTX 3090은 여전히 로컬 AI를 위한 최고의 GPU다, XDA Developers.](https://www.xda-developers.com/used-rtx-3090-still-best-for-local-ai-in-value/)',
           '[Electric Power Monthly — 주거용 평균 전기 요금, US Energy Information Administration.](https://www.eia.gov/electricity/monthly/)',
           '[NVIDIA GPU 가격 상승 — 가격 트래커, InsiderLLM(RTX 3090은 2026-11-23 기준, RTX 4090은 2026년 10월 판매 완료가).](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)',

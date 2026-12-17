@@ -125,10 +125,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: 'Rent a high-RAM cloud instance on RunPod for large model merges',
+            label: 'Rent a high-RAM cloud instance on Runpod for large model merges',
           },
           {
             url: 'https://www.amazon.com/s?k=64gb+ddr5+ram+kit',
@@ -297,10 +297,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: 'Bei RunPod eine RAM-starke Cloud-Instanz für große Modell-Merges mieten',
+            label: 'Bei Runpod eine RAM-starke Cloud-Instanz für große Modell-Merges mieten',
           },
           {
             url: 'https://www.amazon.de/s?k=64gb+ddr5+ram+kit',
@@ -469,10 +469,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: 'Louer une instance cloud à forte RAM sur RunPod pour les fusions de modèles importantes',
+            label: 'Louer une instance cloud à forte RAM sur Runpod pour les fusions de modèles importantes',
           },
           {
             url: 'https://www.amazon.fr/s?k=kit+RAM+64Go+DDR5',
@@ -641,10 +641,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: '大規模なモデルマージ向けにRunPodで高RAMクラウドインスタンスをレンタルする',
+            label: '大規模なモデルマージ向けにRunpodで高RAMクラウドインスタンスをレンタルする',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=64GB+DDR5+RAM+キット',
@@ -813,10 +813,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: '在RunPod上为大型模型合并租用高内存云实例',
+            label: '在Runpod上为大型模型合并租用高内存云实例',
           },
           {
             url: 'https://www.amazon.com/s?k=64gb+ddr5+ram+kit',
@@ -985,10 +985,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: 'Alquilar una instancia en la nube con mucha RAM en RunPod para fusiones de modelos grandes',
+            label: 'Alquilar una instancia en la nube con mucha RAM en Runpod para fusiones de modelos grandes',
           },
           {
             url: 'https://www.amazon.com/s?k=64gb+ddr5+ram+kit',
@@ -1157,10 +1157,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: 'Alugar uma instância na nuvem com RAM alta no RunPod para fusões de modelos grandes',
+            label: 'Alugar uma instância na nuvem com RAM alta no Runpod para fusões de modelos grandes',
           },
           {
             url: 'https://www.amazon.com/s?k=64gb+ddr5+ram+kit',
@@ -1329,10 +1329,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: 'استئجار مثيل سحابي بذاكرة كبيرة على RunPod لعمليات دمج النماذج الكبيرة',
+            label: 'استئجار مثيل سحابي بذاكرة كبيرة على Runpod لعمليات دمج النماذج الكبيرة',
           },
           {
             url: 'https://www.amazon.com/s?k=64gb+ddr5+ram+kit',
@@ -1501,10 +1501,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/deploy',
-            productName: 'RunPod On-Demand Cloud GPU/CPU Instances',
+            productName: 'Runpod On-Demand Cloud GPU/CPU Instances',
             productCategory: 'cloud-compute',
             priceRange: '$0.20-1/hr',
-            label: '대규모 모델 병합을 위해 RunPod에서 고용량 RAM 클라우드 인스턴스 대여하기',
+            label: '대규모 모델 병합을 위해 Runpod에서 고용량 RAM 클라우드 인스턴스 대여하기',
           },
           {
             url: 'https://www.amazon.com/s?k=64gb+ddr5+ram+kit',

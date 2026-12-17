@@ -427,7 +427,7 @@ const SPECS = {
   "local-llm-cost-calculator-build-vs-rent-2026-overview": {
     "en": {
       "title": "Local LLM Cost Calculator: Build vs Rent 2026",
-      "subtitle": "Build vs rent LLM cost comparison 2026. Full TCO calculator for a local GPU workstation vs RunPod/La",
+      "subtitle": "Build vs rent LLM cost comparison 2026. Full TCO calculator for a local GPU workstation vs Runpod/La",
       "footer": "PromptQuorum Guide"
     },
     "de": {
@@ -437,22 +437,22 @@ const SPECS = {
     },
     "fr": {
       "title": "Calculateur de coût LLM : construire vs louer 2026",
-      "subtitle": "Comparatif TCO complet : workstation GPU locale vs location cloud GPU (RunPod, Lambda Labs) pour LLM",
+      "subtitle": "Comparatif TCO complet : workstation GPU locale vs location cloud GPU (Runpod, Lambda Labs) pour LLM",
       "footer": "Guide PromptQuorum"
     },
     "ja": {
       "title": "LLMコスト計算：ローカル構築 vs クラウドレンタル 2026年版",
-      "subtitle": "ローカルGPUワークステーション vs RunPod/Lambda Labs完全TCO比較 2026年。損益分岐点は累計約1,800GPU時間。電気代を含む詳細計算付き。",
+      "subtitle": "ローカルGPUワークステーション vs Runpod/Lambda Labs完全TCO比較 2026年。損益分岐点は累計約1,800GPU時間。電気代を含む詳細計算付き。",
       "footer": "PromptQuorumガイド"
     },
     "zh": {
       "title": "本地LLM成本计算器：自建 vs 云租GPU 2026",
-      "subtitle": "2026年自建GPU工作站与云GPU租赁（RunPod/Lambda Labs）完整生命周期成本（TCO）对比分析：损益平衡点约1,800 GPU小时，含电费、折旧与维护成本计算器，帮您精确判断自建还",
+      "subtitle": "2026年自建GPU工作站与云GPU租赁（Runpod/Lambda Labs）完整生命周期成本（TCO）对比分析：损益平衡点约1,800 GPU小时，含电费、折旧与维护成本计算器，帮您精确判断自建还",
       "footer": "PromptQuorum 指南"
     },
     "es": {
       "title": "Calculadora de Costos LLM Local: Construir vs Rentar 2026",
-      "subtitle": "TCO completo 2026: workstation GPU local vs alquiler cloud (RunPod, Lambda Labs). Punto de equilibri",
+      "subtitle": "TCO completo 2026: workstation GPU local vs alquiler cloud (Runpod, Lambda Labs). Punto de equilibri",
       "footer": "Guía de PromptQuorum"
     },
     "pt": {
@@ -462,12 +462,12 @@ const SPECS = {
     },
     "ar": {
       "title": "حاسبة تكلفة ⁨LLM⁩ المحلي: البناء مقابل الاستئجار ⁨2026⁩",
-      "subtitle": "⁨RTX 4090⁩ بـ ⁨1800⁩ دولار تسترد تكلفتها في ⁨12⁩–⁨18⁩ شهرًا مقابل ⁨RunPod⁩. دون ⁨50⁩ ساعة/شهر السحاب",
+      "subtitle": "⁨RTX 4090⁩ بـ ⁨1800⁩ دولار تسترد تكلفتها في ⁨12⁩–⁨18⁩ شهرًا مقابل ⁨Runpod⁩. دون ⁨50⁩ ساعة/شهر السحاب",
       "footer": "دليل PromptQuorum"
     },
     "ko": {
       "title": "로컬 LLM 비용 계산기: 자체 구축 vs 클라우드 렌탈 2026",
-      "subtitle": "로컬 LLM 구축 대 클라우드 렌탈 비용 비교 2026. 로컬 GPU 워크스테이션 vs RunPod/Lambda Labs 클라우드의 총소유비용(TCO) 계산기 — 손익분기점은 약 ",
+      "subtitle": "로컬 LLM 구축 대 클라우드 렌탈 비용 비교 2026. 로컬 GPU 워크스테이션 vs Runpod/Lambda Labs 클라우드의 총소유비용(TCO) 계산기 — 손익분기점은 약 ",
       "footer": "PromptQuorum 가이드"
     }
   }

@@ -3,11 +3,11 @@ import type { Language } from '@/lib/blog/blogContent'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs for LLM Inference 2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs for LLM Inference 2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-en.webp",
-    "seoTitle": "RunPod vs Vast.ai vs Lambda Labs: GPU Pricing 2026",
-    "metaDescription": "RunPod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, RTX 5090, A100 and H100 hourly prices, billing and regions compared, read 22 November 2026.",
-    "intro": "Renting a cloud GPU needs no upfront purchase and bills by the second or minute. This guide compares RunPod, Vast.ai and Lambda Labs for LLM inference on price, billing, regions and published security statements, using list prices and offers read on 22 November 2026. For the full provider hub, see the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), the [RunPod review](/power-local-llm/runpod-review) and the [Vast.ai review](/power-local-llm/vast-ai-review).",
+    "seoTitle": "Runpod vs Vast.ai vs Lambda Labs: GPU Pricing 2026",
+    "metaDescription": "Runpod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, RTX 5090, A100 and H100 hourly prices, billing and regions compared, read 22 November 2026.",
+    "intro": "Renting a cloud GPU needs no upfront purchase and bills by the second or minute. This guide compares Runpod, Vast.ai and Lambda Labs for LLM inference on price, billing, regions and published security statements, using list prices and offers read on 22 November 2026. For the full provider hub, see the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), the [Runpod review](/power-local-llm/runpod-review) and the [Vast.ai review](/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -25,13 +25,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "L40S"
     ],
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "An RTX 4090 costs $0.34–0.89/hr at RunPod and as little as $0.26/hr interruptible at Vast.ai; Lambda lists only data-center GPUs, from $1.99/hr (22 November 2026).",
+    "leadAnswerBlock": "An RTX 4090 costs $0.34–0.89/hr at Runpod and as little as $0.26/hr interruptible at Vast.ai; Lambda lists only data-center GPUs, from $1.99/hr (22 November 2026).",
     "quickAnswerTop": {
       "en": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs: which cloud GPU rental fits LLM inference?",
-        "answer": "RunPod lists consumer and data-center GPUs in Community and Secure tiers, Vast.ai is a marketplace with interruptible offers, and Lambda lists data-center GPUs only.",
+        "question": "Runpod vs Vast.ai vs Lambda Labs: which cloud GPU rental fits LLM inference?",
+        "answer": "Runpod lists consumer and data-center GPUs in Community and Secure tiers, Vast.ai is a marketplace with interruptible offers, and Lambda lists data-center GPUs only.",
         "bullets": [
-          "RunPod: RTX 4090 $0.34–0.89/hr, billed per second",
+          "Runpod: RTX 4090 $0.34–0.89/hr, billed per second",
           "Vast.ai: RTX 4090 $0.26–0.60/hr interruptible, billed per second",
           "Lambda: H100 $3.79–4.89/hr, billed per minute, no RTX 4090 or RTX 5090"
         ]
@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "On 22 November 2026, RunPod listed an RTX 4090 at $0.34–0.89/hr and an H100 at $1.99–4.39/hr, interruptible RTX 4090 offers on Vast.ai ran $0.26–0.60/hr, and Lambda listed H100 GPUs at $3.79–4.89/hr."
+            "text": "On 22 November 2026, Runpod listed an RTX 4090 at $0.34–0.89/hr and an H100 at $1.99–4.39/hr, interruptible RTX 4090 offers on Vast.ai ran $0.26–0.60/hr, and Lambda listed H100 GPUs at $3.79–4.89/hr."
           },
           {
             "type": "plain-terms",
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod: RTX 4090 $0.34–0.89/hr",
+          "Runpod: RTX 4090 $0.34–0.89/hr",
           "Vast.ai: RTX 4090 $0.26–0.60/hr interruptible, $0.38–2.34/hr on-demand",
           "Lambda: H100 $3.79–4.89/hr and no consumer GPUs",
           "Prices and offers were read on 22 November 2026 and change without notice"
@@ -64,7 +64,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "The right provider depends on your price tolerance, your tolerance for interruptions and the GPU class you need.",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "Community Cloud RTX 4090 from $0.34/hr and Secure Cloud (T3/T4 data centers) at $0.89/hr; one price list covers consumer and data-center GPUs."
           },
           {
@@ -80,7 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "Quick Comparison Table",
-        "content": "List prices per GPU-hour, read on 22 November 2026. RunPod shows Community to Secure Cloud prices. Vast.ai shows the on-demand range of single-GPU offers, with the interruptible range in brackets. Lambda shows single-GPU and 8-GPU HGX prices and lists no RTX 4090 or RTX 5090. Marketplace offers change by the minute.",
+        "content": "List prices per GPU-hour, read on 22 November 2026. Runpod shows Community to Secure Cloud prices. Vast.ai shows the on-demand range of single-GPU offers, with the interruptible range in brackets. Lambda shows single-GPU and 8-GPU HGX prices and lists no RTX 4090 or RTX 5090. Marketplace offers change by the minute.",
         "columns": [
           "Provider",
           "RTX 4090",
@@ -91,7 +91,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Provider": "[RunPod](https://www.runpod.io/pricing)",
+            "Provider": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "$0.34–0.89/hr",
             "RTX 5090": "$0.69–1.39/hr",
             "A100 80 GB": "$1.19–2.19/hr",
@@ -133,33 +133,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Match your main constraint to a provider.",
         "items": [
           "Lowest price and you can handle interruptions: Vast.ai interruptible offers",
-          "One price list with consumer and data-center GPUs: RunPod",
+          "One price list with consumer and data-center GPUs: Runpod",
           "Data-center GPUs billed per minute, up to 8 GPUs per instance: Lambda",
-          "No interruptions allowed: RunPod Secure Cloud, Vast.ai on-demand or Lambda",
-          "Instance in the EU: RunPod (choose a region), Lambda europe-central-1 (Germany) or the providers in the EU guide",
-          "Unsure: start with an RTX 4090 on RunPod Community Cloud and measure your own tokens per second"
+          "No interruptions allowed: Runpod Secure Cloud, Vast.ai on-demand or Lambda",
+          "Instance in the EU: Runpod (choose a region), Lambda europe-central-1 (Germany) or the providers in the EU guide",
+          "Unsure: start with an RTX 4090 on Runpod Community Cloud and measure your own tokens per second"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod: Consumer and Data-Center GPUs in One List",
-        "content": "RunPod offers Pods in two tiers: Community Cloud (peer-to-peer hosts, with no specific uptime warranty in the terms) and Secure Cloud (T3/T4 data centers).",
+        "title": "Runpod: Consumer and Data-Center GPUs in One List",
+        "content": "Runpod offers Pods in two tiers: Community Cloud (peer-to-peer hosts, with no specific uptime warranty in the terms) and Secure Cloud (T3/T4 data centers).",
         "items": [
           "RTX 4090 24 GB: $0.34/hr Community, $0.89/hr Secure",
           "RTX 5090 32 GB: $0.69/hr Community, $1.39/hr Secure",
           "A100 80 GB: PCIe $1.19–2.09/hr, SXM $1.39–2.19/hr",
           "H100 80 GB: PCIe $1.99–2.89/hr, SXM $2.69–4.39/hr",
           "Billing per second; the pricing page lists 31 global regions",
-          "Published statements (RunPod compliance page): ISO/IEC 27001:2022 certification, SOC 2 Type II and SOC 3 examinations, HIPAA and GDPR programs"
+          "Published statements (Runpod compliance page): ISO/IEC 27001:2022 certification, SOC 2 Type II and SOC 3 examinations, HIPAA and GDPR programs"
         ],
         "faqs": [
           {
-            "q": "What is the difference between RunPod Community Cloud and Secure Cloud?",
-            "a": "Community Cloud connects individual compute providers through a peer-to-peer system, and RunPod's terms state no specific uptime warranty for it. Secure Cloud runs in T3/T4 data centers and costs more, for example $0.89/hr instead of $0.34/hr for an RTX 4090."
+            "q": "What is the difference between Runpod Community Cloud and Secure Cloud?",
+            "a": "Community Cloud connects individual compute providers through a peer-to-peer system, and Runpod's terms state no specific uptime warranty for it. Secure Cloud runs in T3/T4 data centers and costs more, for example $0.89/hr instead of $0.34/hr for an RTX 4090."
           },
           {
-            "q": "Does RunPod offer an uptime SLA?",
-            "a": "The pricing page lists SLA-backed uptime for Reserved Clusters only, and shows none for Pods. Ask RunPod for the terms before you rely on one."
+            "q": "Does Runpod offer an uptime SLA?",
+            "a": "The pricing page lists SLA-backed uptime for Reserved Clusters only, and shows none for Pods. Ask Runpod for the terms before you rely on one."
           }
         ]
       },
@@ -202,7 +202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Does Lambda offer an RTX 4090 or RTX 5090?",
-            "a": "No. The Lambda pricing page lists data-center GPUs only. For consumer cards, use RunPod or Vast.ai."
+            "a": "No. The Lambda pricing page lists data-center GPUs only. For consumer cards, use Runpod or Vast.ai."
           },
           {
             "q": "How does Lambda handle refunds?",
@@ -215,8 +215,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "EU Data Location and GDPR: What to Check",
         "content": "GDPR duties rest with whoever decides why and how personal data is processed, not with the GPU provider alone. A region list and security statements help, but they do not make a workload compliant.",
         "items": [
-          "Check where the instance runs: RunPod lists 31 regions, Lambda has europe-central-1 (Germany), and Vast.ai hosts differ per offer",
-          "Read the provider's privacy policy and terms: RunPod and Lambda both publish notices for users in the EEA and UK",
+          "Check where the instance runs: Runpod lists 31 regions, Lambda has europe-central-1 (Germany), and Vast.ai hosts differ per offer",
+          "Read the provider's privacy policy and terms: Runpod and Lambda both publish notices for users in the EEA and UK",
           "Ask the provider in writing for a data processing agreement and its transfer mechanism if data leaves the EU",
           "Keep personal data off hosts you cannot vet, such as peer-to-peer or interruptible offers",
           "Record your provider choice in your own records of processing"
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "Quick Start: Rent Your First GPU",
-        "content": "These steps apply to RunPod, Vast.ai and Lambda with small differences.",
+        "content": "These steps apply to Runpod, Vast.ai and Lambda with small differences.",
         "numberedItems": [
           "Create an account and add a payment method or credit",
           "Pick a GPU and region, and check its VRAM against your model size",
@@ -261,10 +261,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) -- break-even hours and cost per token",
           "[Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- plug in your own hours, electricity and hardware price",
           "[How Much Does a Cloud GPU Cost Per Hour in 2026?](/prompt-bites/cloud-gpu-cost-per-hour) -- hourly rates by GPU card",
-          "[Best Cloud GPU for LLM Fine-Tuning Under $1/Hour (2026)](/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- RunPod, Vast.ai and Lambda options for LoRA fine-tuning",
+          "[Best Cloud GPU for LLM Fine-Tuning Under $1/Hour (2026)](/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- Runpod, Vast.ai and Lambda options for LoRA fine-tuning",
           "[EU GDPR Cloud GPU 2026: Hetzner vs Scaleway vs OVHcloud](/local-llms/eu-cloud-gpu-gdpr-2026) -- EU-based GPU cloud providers",
           "[GPU vs ChatGPT Plus 2026: When Buying a GPU Pays Back the Subscription](/local-llms/gpu-vs-ai-subscription-roi) -- when buying a GPU pays back a subscription",
-          "Provider hub: [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), [RunPod review](/power-local-llm/runpod-review) and [Vast.ai review](/power-local-llm/vast-ai-review)"
+          "Provider hub: [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), [Runpod review](/power-local-llm/runpod-review) and [Vast.ai review](/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -274,15 +274,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Which cloud GPU rental is cheapest for LLM inference?",
-            "a": "On 22 November 2026, interruptible Vast.ai offers had the lowest RTX 4090 prices of the three ($0.26–0.60/hr) against $0.34–0.89/hr on RunPod, and Lambda lists no RTX 4090. Interruptible offers can be reclaimed, so price alone does not decide."
+            "a": "On 22 November 2026, interruptible Vast.ai offers had the lowest RTX 4090 prices of the three ($0.26–0.60/hr) against $0.34–0.89/hr on Runpod, and Lambda lists no RTX 4090. Interruptible offers can be reclaimed, so price alone does not decide."
           },
           {
             "q": "Is the RTX 5090 available for rent?",
-            "a": "Yes. RunPod lists it at $0.69/hr Community and $1.39/hr Secure, and Vast.ai had 44 on-demand single-GPU offers on 22 November 2026. Lambda lists no RTX 5090. Stock changes quickly."
+            "a": "Yes. Runpod lists it at $0.69/hr Community and $1.39/hr Secure, and Vast.ai had 44 on-demand single-GPU offers on 22 November 2026. Lambda lists no RTX 5090. Stock changes quickly."
           },
           {
             "q": "How does billing differ?",
-            "a": "RunPod and Vast.ai bill by the second, and Lambda bills in one-minute increments. Lambda documents that instances bill while running, even if the GPU is idle."
+            "a": "Runpod and Vast.ai bill by the second, and Lambda bills in one-minute increments. Lambda documents that instances bill while running, even if the GPU is idle."
           },
           {
             "q": "Does Lambda have EU regions?",
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Do these providers publish security attestations?",
-            "a": "RunPod's compliance page states ISO/IEC 27001:2022 certification, SOC 2 Type II and SOC 3 examinations, and HIPAA and GDPR programs. Lambda's trust page states a SOC 2 Type II attestation and ISO 27001, 27017, 27701 and 22301 certifications. Vast.ai hosts vary, so check each listing. These statements describe the provider, not the compliance of your workload."
+            "a": "Runpod's compliance page states ISO/IEC 27001:2022 certification, SOC 2 Type II and SOC 3 examinations, and HIPAA and GDPR programs. Lambda's trust page states a SOC 2 Type II attestation and ISO 27001, 27017, 27701 and 22301 certifications. Vast.ai hosts vary, so check each listing. These statements describe the provider, not the compliance of your workload."
           },
           {
             "q": "Do the prices also apply to image generation such as Stable Diffusion?",
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Should I rent or buy a GPU?",
-            "a": "Rent for bursts and testing, and consider buying for steady daily use. For the example inputs in the [cost guide](/local-llms/local-llm-vs-cloud-gpu-cost), an RTX 4090 breaks even after about 2,400 hours against RunPod Secure Cloud and about 7,200 hours against Community Cloud."
+            "a": "Rent for bursts and testing, and consider buying for steady daily use. For the example inputs in the [cost guide](/local-llms/local-llm-vs-cloud-gpu-cost), an RTX 4090 breaks even after about 2,400 hours against Runpod Secure Cloud and about 7,200 hours against Community Cloud."
           }
         ]
       },
@@ -310,9 +310,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[RunPod pricing](https://www.runpod.io/pricing), read 22 November 2026",
-          "[RunPod compliance](https://www.runpod.io/compliance) and [terms of service](https://www.runpod.io/legal/terms-of-service), read 22 November 2026",
-          "[RunPod docs: Pod types](https://docs.runpod.io/pods/overview), read 22 November 2026",
+          "[Runpod pricing](https://www.runpod.io/pricing), read 22 November 2026",
+          "[Runpod compliance](https://www.runpod.io/compliance) and [terms of service](https://www.runpod.io/legal/terms-of-service), read 22 November 2026",
+          "[Runpod docs: Pod types](https://docs.runpod.io/pods/overview), read 22 November 2026",
           "[Lambda pricing](https://lambda.com/pricing), read 22 November 2026",
           "[Lambda docs: On-Demand Cloud regions](https://docs.lambda.ai/public-cloud/on-demand/) and [billing](https://docs.lambda.ai/public-cloud/billing/), read 22 November 2026",
           "[Lambda trust page](https://lambda.com/trust), read 22 November 2026",
@@ -322,11 +322,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   de: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs für LLM-Inferenz 2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs für LLM-Inferenz 2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-de.webp",
-    "seoTitle": "RunPod vs Vast.ai vs Lambda Labs: GPU-Preise 2026",
-    "metaDescription": "RunPod, Vast.ai und Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, 5090, A100 und H100, Abrechnung und Regionen, Stand 22. November 2026.",
-    "intro": "Eine Cloud-GPU zu mieten erfordert keinen Kauf und wird sekunden- oder minutengenau abgerechnet. Dieser Leitfaden vergleicht RunPod, Vast.ai und Lambda Labs für LLM-Inferenz nach Preis, Abrechnung, Regionen und veröffentlichten Sicherheitsangaben, auf Basis der am 22. November 2026 gelesenen Listenpreise und Angebote. Den vollständigen Anbieter-Überblick finden Sie unter [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers), in der [RunPod-Bewertung](/de/power-local-llm/runpod-review) und in der [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review).",
+    "seoTitle": "Runpod vs Vast.ai vs Lambda Labs: GPU-Preise 2026",
+    "metaDescription": "Runpod, Vast.ai und Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, 5090, A100 und H100, Abrechnung und Regionen, Stand 22. November 2026.",
+    "intro": "Eine Cloud-GPU zu mieten erfordert keinen Kauf und wird sekunden- oder minutengenau abgerechnet. Dieser Leitfaden vergleicht Runpod, Vast.ai und Lambda Labs für LLM-Inferenz nach Preis, Abrechnung, Regionen und veröffentlichten Sicherheitsangaben, auf Basis der am 22. November 2026 gelesenen Listenpreise und Angebote. Den vollständigen Anbieter-Überblick finden Sie unter [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers), in der [Runpod-Bewertung](/de/power-local-llm/runpod-review) und in der [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -337,13 +337,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "Eine RTX 4090 kostet bei RunPod 0,34–0,89 $/Std. und bei Vast.ai unterbrechbar ab 0,26 $/Std.; Lambda listet nur Rechenzentrums-GPUs ab 1,99 $/Std. (22. November 2026).",
+    "leadAnswerBlock": "Eine RTX 4090 kostet bei Runpod 0,34–0,89 $/Std. und bei Vast.ai unterbrechbar ab 0,26 $/Std.; Lambda listet nur Rechenzentrums-GPUs ab 1,99 $/Std. (22. November 2026).",
     "quickAnswerTop": {
       "de": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs: Welche Cloud-GPU-Vermietung passt zu LLM-Inferenz?",
-        "answer": "RunPod listet Consumer- und Rechenzentrums-GPUs in den Stufen Community und Secure, Vast.ai ist ein Marktplatz mit unterbrechbaren Angeboten, und Lambda listet nur Rechenzentrums-GPUs.",
+        "question": "Runpod vs Vast.ai vs Lambda Labs: Welche Cloud-GPU-Vermietung passt zu LLM-Inferenz?",
+        "answer": "Runpod listet Consumer- und Rechenzentrums-GPUs in den Stufen Community und Secure, Vast.ai ist ein Marktplatz mit unterbrechbaren Angeboten, und Lambda listet nur Rechenzentrums-GPUs.",
         "bullets": [
-          "RunPod: RTX 4090 0,34–0,89 $/Stunde, sekundengenau abgerechnet",
+          "Runpod: RTX 4090 0,34–0,89 $/Stunde, sekundengenau abgerechnet",
           "Vast.ai: RTX 4090 unterbrechbar 0,26–0,60 $/Stunde, sekundengenau abgerechnet",
           "Lambda: H100 3,79–4,89 $/Stunde, minutengenau abgerechnet, keine RTX 4090 oder RTX 5090"
         ]
@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Am 22. November 2026 listete RunPod eine RTX 4090 mit 0,34–0,89 $/Stunde und eine H100 mit 1,99–4,39 $/Stunde, unterbrechbare RTX-4090-Angebote bei Vast.ai lagen bei 0,26–0,60 $/Stunde, und Lambda listete H100-GPUs mit 3,79–4,89 $/Stunde."
+            "text": "Am 22. November 2026 listete Runpod eine RTX 4090 mit 0,34–0,89 $/Stunde und eine H100 mit 1,99–4,39 $/Stunde, unterbrechbare RTX-4090-Angebote bei Vast.ai lagen bei 0,26–0,60 $/Stunde, und Lambda listete H100-GPUs mit 3,79–4,89 $/Stunde."
           },
           {
             "type": "plain-terms",
@@ -364,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod: RTX 4090 0,34–0,89 $/Stunde",
+          "Runpod: RTX 4090 0,34–0,89 $/Stunde",
           "Vast.ai: RTX 4090 unterbrechbar 0,26–0,60 $/Stunde, On-Demand 0,38–2,34 $/Stunde",
           "Lambda: H100 3,79–4,89 $/Stunde, keine Consumer-GPUs",
           "Preise und Angebote vom 22. November 2026; sie ändern sich ohne Vorankündigung"
@@ -376,7 +376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Der passende Anbieter hängt von Ihrer Preissensibilität, Ihrer Toleranz für Unterbrechungen und der benötigten GPU-Klasse ab.",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "RTX 4090 in der Community Cloud ab 0,34 $/Stunde und in der Secure Cloud (T3/T4-Rechenzentren) für 0,89 $/Stunde; eine Preisliste deckt Consumer- und Rechenzentrums-GPUs ab."
           },
           {
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "Schneller Vergleich",
-        "content": "Listenpreise pro GPU-Stunde, gelesen am 22. November 2026. RunPod zeigt die Preise von der Community bis zur Secure Cloud. Vast.ai zeigt die On-Demand-Spanne einzelner GPU-Angebote, die unterbrechbare Spanne steht in Klammern. Lambda zeigt Preise für einzelne GPUs und 8-GPU-HGX und listet keine RTX 4090 oder RTX 5090. Marktplatzangebote ändern sich minütlich.",
+        "content": "Listenpreise pro GPU-Stunde, gelesen am 22. November 2026. Runpod zeigt die Preise von der Community bis zur Secure Cloud. Vast.ai zeigt die On-Demand-Spanne einzelner GPU-Angebote, die unterbrechbare Spanne steht in Klammern. Lambda zeigt Preise für einzelne GPUs und 8-GPU-HGX und listet keine RTX 4090 oder RTX 5090. Marktplatzangebote ändern sich minütlich.",
         "columns": [
           "Anbieter",
           "RTX 4090",
@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Anbieter": "[RunPod](https://www.runpod.io/pricing)",
+            "Anbieter": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "0,34–0,89 $/Std.",
             "RTX 5090": "0,69–1,39 $/Std.",
             "A100 80 GB": "1,19–2,19 $/Std.",
@@ -445,33 +445,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Ordnen Sie Ihre wichtigste Anforderung einem Anbieter zu.",
         "items": [
           "Niedrigster Preis und Unterbrechungen sind kein Problem: unterbrechbare Angebote bei Vast.ai",
-          "Eine Preisliste mit Consumer- und Rechenzentrums-GPUs: RunPod",
+          "Eine Preisliste mit Consumer- und Rechenzentrums-GPUs: Runpod",
           "Rechenzentrums-GPUs mit minutengenauer Abrechnung, bis zu 8 GPUs pro Instanz: Lambda",
-          "Keine Unterbrechungen erlaubt: RunPod Secure Cloud, Vast.ai On-Demand oder Lambda",
-          "Instanz in der EU: RunPod (Region wählen), Lambda europe-central-1 (Deutschland) oder die Anbieter im EU-Leitfaden",
-          "Unsicher: Beginnen Sie mit einer RTX 4090 in der RunPod Community Cloud und messen Sie Ihre eigenen Tokens pro Sekunde"
+          "Keine Unterbrechungen erlaubt: Runpod Secure Cloud, Vast.ai On-Demand oder Lambda",
+          "Instanz in der EU: Runpod (Region wählen), Lambda europe-central-1 (Deutschland) oder die Anbieter im EU-Leitfaden",
+          "Unsicher: Beginnen Sie mit einer RTX 4090 in der Runpod Community Cloud und messen Sie Ihre eigenen Tokens pro Sekunde"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod: Consumer- und Rechenzentrums-GPUs in einer Liste",
-        "content": "RunPod bietet Pods in zwei Stufen: Community Cloud (Peer-to-Peer-Hosts, in den Bedingungen ohne ausdrückliche Verfügbarkeitszusage) und Secure Cloud (T3/T4-Rechenzentren).",
+        "title": "Runpod: Consumer- und Rechenzentrums-GPUs in einer Liste",
+        "content": "Runpod bietet Pods in zwei Stufen: Community Cloud (Peer-to-Peer-Hosts, in den Bedingungen ohne ausdrückliche Verfügbarkeitszusage) und Secure Cloud (T3/T4-Rechenzentren).",
         "items": [
           "RTX 4090 24 GB: 0,34 $/Stunde Community, 0,89 $/Stunde Secure",
           "RTX 5090 32 GB: 0,69 $/Stunde Community, 1,39 $/Stunde Secure",
           "A100 80 GB: PCIe 1,19–2,09 $/Stunde, SXM 1,39–2,19 $/Stunde",
           "H100 80 GB: PCIe 1,99–2,89 $/Stunde, SXM 2,69–4,39 $/Stunde",
           "Abrechnung pro Sekunde; die Preisseite nennt 31 globale Regionen",
-          "Veröffentlichte Angaben (RunPod-Compliance-Seite): Zertifizierung nach ISO/IEC 27001:2022, SOC-2-Type-II- und SOC-3-Prüfungen, HIPAA- und DSGVO-Programme"
+          "Veröffentlichte Angaben (Runpod-Compliance-Seite): Zertifizierung nach ISO/IEC 27001:2022, SOC-2-Type-II- und SOC-3-Prüfungen, HIPAA- und DSGVO-Programme"
         ],
         "faqs": [
           {
-            "q": "Was ist der Unterschied zwischen RunPod Community Cloud und Secure Cloud?",
-            "a": "Die Community Cloud verbindet einzelne Compute-Anbieter über ein Peer-to-Peer-System, und die Bedingungen von RunPod enthalten dafür keine ausdrückliche Verfügbarkeitszusage. Die Secure Cloud läuft in T3/T4-Rechenzentren und kostet mehr, zum Beispiel 0,89 $/Stunde statt 0,34 $/Stunde für eine RTX 4090."
+            "q": "Was ist der Unterschied zwischen Runpod Community Cloud und Secure Cloud?",
+            "a": "Die Community Cloud verbindet einzelne Compute-Anbieter über ein Peer-to-Peer-System, und die Bedingungen von Runpod enthalten dafür keine ausdrückliche Verfügbarkeitszusage. Die Secure Cloud läuft in T3/T4-Rechenzentren und kostet mehr, zum Beispiel 0,89 $/Stunde statt 0,34 $/Stunde für eine RTX 4090."
           },
           {
-            "q": "Bietet RunPod ein Uptime-SLA?",
-            "a": "Die Preisseite nennt ein SLA-gestütztes Uptime-Versprechen nur für Reserved Clusters und keines für Pods. Fragen Sie RunPod nach den Bedingungen, bevor Sie sich auf eines verlassen."
+            "q": "Bietet Runpod ein Uptime-SLA?",
+            "a": "Die Preisseite nennt ein SLA-gestütztes Uptime-Versprechen nur für Reserved Clusters und keines für Pods. Fragen Sie Runpod nach den Bedingungen, bevor Sie sich auf eines verlassen."
           }
         ]
       },
@@ -514,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Bietet Lambda eine RTX 4090 oder RTX 5090 an?",
-            "a": "Nein. Die Preisseite von Lambda listet nur Rechenzentrums-GPUs. Für Consumer-Karten nutzen Sie RunPod oder Vast.ai."
+            "a": "Nein. Die Preisseite von Lambda listet nur Rechenzentrums-GPUs. Für Consumer-Karten nutzen Sie Runpod oder Vast.ai."
           },
           {
             "q": "Wie handhabt Lambda Erstattungen?",
@@ -527,8 +527,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "EU-Datenstandort und DSGVO: Was Sie prüfen sollten",
         "content": "DSGVO-Pflichten liegen bei dem, der über Zweck und Mittel der Verarbeitung personenbezogener Daten entscheidet, nicht allein beim GPU-Anbieter. Eine Regionenliste und Sicherheitsangaben helfen, machen einen Workload aber nicht konform.",
         "items": [
-          "Prüfen Sie, wo die Instanz läuft: RunPod nennt 31 Regionen, Lambda hat europe-central-1 (Deutschland), und die Hosts bei Vast.ai unterscheiden sich je Angebot",
-          "Lesen Sie Datenschutzerklärung und Bedingungen des Anbieters: RunPod und Lambda veröffentlichen beide Hinweise für Nutzer im EWR und im Vereinigten Königreich",
+          "Prüfen Sie, wo die Instanz läuft: Runpod nennt 31 Regionen, Lambda hat europe-central-1 (Deutschland), und die Hosts bei Vast.ai unterscheiden sich je Angebot",
+          "Lesen Sie Datenschutzerklärung und Bedingungen des Anbieters: Runpod und Lambda veröffentlichen beide Hinweise für Nutzer im EWR und im Vereinigten Königreich",
           "Fragen Sie den Anbieter schriftlich nach einem Auftragsverarbeitungsvertrag und nach dem Übermittlungsmechanismus, falls Daten die EU verlassen",
           "Halten Sie personenbezogene Daten von Hosts fern, die Sie nicht prüfen können, etwa Peer-to-Peer- oder unterbrechbaren Angeboten",
           "Halten Sie Ihre Anbieterwahl in Ihrem eigenen Verzeichnis von Verarbeitungstätigkeiten fest"
@@ -553,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "Schnellstart: Ihre erste GPU mieten",
-        "content": "Diese Schritte gelten mit kleinen Unterschieden für RunPod, Vast.ai und Lambda.",
+        "content": "Diese Schritte gelten mit kleinen Unterschieden für Runpod, Vast.ai und Lambda.",
         "numberedItems": [
           "Konto anlegen und Zahlungsmittel oder Guthaben hinzufügen",
           "GPU und Region wählen und den VRAM mit der Größe Ihres Modells abgleichen",
@@ -573,10 +573,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lokale LLMs vs. Cloud-GPU: Was ist günstiger?](/de/local-llms/local-llm-vs-cloud-gpu-cost) -- Break-even-Stunden und Kosten pro Token",
           "[Lokale KI vs. Cloud-KI: Kostenrechner (Kaufen vs. Mieten) 2026](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- setzen Sie Ihre eigenen Stunden, Stromkosten und Hardwarepreise ein",
           "[Wie viel kostet eine Cloud-GPU pro Stunde 2026?](/de/prompt-bites/cloud-gpu-cost-per-hour) -- Stundenpreise je GPU-Karte",
-          "[Günstigste Cloud-GPU für LLM-Fine-Tuning unter 1 $/Stunde (2026)](/de/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- Optionen bei RunPod, Vast.ai und Lambda für LoRA-Fine-Tuning",
+          "[Günstigste Cloud-GPU für LLM-Fine-Tuning unter 1 $/Stunde (2026)](/de/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- Optionen bei Runpod, Vast.ai und Lambda für LoRA-Fine-Tuning",
           "[EU-Cloud-GPU mit DSGVO 2026: Hetzner vs Scaleway vs OVHcloud](/de/local-llms/eu-cloud-gpu-gdpr-2026) -- GPU-Cloud-Anbieter mit Sitz in der EU",
           "[GPU vs. ChatGPT Plus 2026: Wann sich der GPU-Kauf gegenüber dem Abo lohnt](/de/local-llms/gpu-vs-ai-subscription-roi) -- wann sich der GPU-Kauf gegenüber einem Abo lohnt",
-          "Anbieter-Überblick: [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers), [RunPod-Bewertung](/de/power-local-llm/runpod-review) und [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review)"
+          "Anbieter-Überblick: [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers), [Runpod-Bewertung](/de/power-local-llm/runpod-review) und [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -586,15 +586,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Welche Cloud-GPU-Vermietung ist für LLM-Inferenz am günstigsten?",
-            "a": "Am 22. November 2026 hatten unterbrechbare Vast.ai-Angebote die niedrigsten RTX-4090-Preise der drei (0,26–0,60 $/Stunde) gegenüber 0,34–0,89 $/Stunde bei RunPod, und Lambda listet keine RTX 4090. Unterbrechbare Angebote können zurückgefordert werden, der Preis allein entscheidet also nicht."
+            "a": "Am 22. November 2026 hatten unterbrechbare Vast.ai-Angebote die niedrigsten RTX-4090-Preise der drei (0,26–0,60 $/Stunde) gegenüber 0,34–0,89 $/Stunde bei Runpod, und Lambda listet keine RTX 4090. Unterbrechbare Angebote können zurückgefordert werden, der Preis allein entscheidet also nicht."
           },
           {
             "q": "Ist die RTX 5090 zur Miete verfügbar?",
-            "a": "Ja. RunPod listet sie mit 0,69 $/Stunde Community und 1,39 $/Stunde Secure, und Vast.ai hatte am 22. November 2026 44 On-Demand-Angebote für einzelne GPUs. Lambda listet keine RTX 5090. Der Bestand ändert sich schnell."
+            "a": "Ja. Runpod listet sie mit 0,69 $/Stunde Community und 1,39 $/Stunde Secure, und Vast.ai hatte am 22. November 2026 44 On-Demand-Angebote für einzelne GPUs. Lambda listet keine RTX 5090. Der Bestand ändert sich schnell."
           },
           {
             "q": "Wie unterscheidet sich die Abrechnung?",
-            "a": "RunPod und Vast.ai rechnen sekundengenau ab, Lambda in Ein-Minuten-Schritten. Lambda dokumentiert, dass Instanzen berechnet werden, solange sie laufen, auch wenn die GPU im Leerlauf ist."
+            "a": "Runpod und Vast.ai rechnen sekundengenau ab, Lambda in Ein-Minuten-Schritten. Lambda dokumentiert, dass Instanzen berechnet werden, solange sie laufen, auch wenn die GPU im Leerlauf ist."
           },
           {
             "q": "Hat Lambda EU-Regionen?",
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Veröffentlichen diese Anbieter Sicherheitsattestierungen?",
-            "a": "Die Compliance-Seite von RunPod nennt eine Zertifizierung nach ISO/IEC 27001:2022, SOC-2-Type-II- und SOC-3-Prüfungen sowie HIPAA- und DSGVO-Programme. Die Trust-Seite von Lambda nennt eine SOC-2-Type-II-Attestierung und Zertifizierungen nach ISO 27001, 27017, 27701 und 22301. Bei Vast.ai unterscheiden sich die Hosts, prüfen Sie daher jedes Listing. Diese Angaben beschreiben den Anbieter, nicht die Konformität Ihres Workloads."
+            "a": "Die Compliance-Seite von Runpod nennt eine Zertifizierung nach ISO/IEC 27001:2022, SOC-2-Type-II- und SOC-3-Prüfungen sowie HIPAA- und DSGVO-Programme. Die Trust-Seite von Lambda nennt eine SOC-2-Type-II-Attestierung und Zertifizierungen nach ISO 27001, 27017, 27701 und 22301. Bei Vast.ai unterscheiden sich die Hosts, prüfen Sie daher jedes Listing. Diese Angaben beschreiben den Anbieter, nicht die Konformität Ihres Workloads."
           },
           {
             "q": "Gelten die Preise auch für Bildgenerierung wie Stable Diffusion?",
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Sollte ich eine GPU mieten oder kaufen?",
-            "a": "Mieten Sie für Lastspitzen und Tests und erwägen Sie den Kauf bei dauerhafter täglicher Nutzung. Bei den Beispielwerten im [Kostenleitfaden](/de/local-llms/local-llm-vs-cloud-gpu-cost) amortisiert sich eine RTX 4090 nach etwa 2.400 Stunden gegenüber RunPod Secure Cloud und nach etwa 7.200 Stunden gegenüber der Community Cloud."
+            "a": "Mieten Sie für Lastspitzen und Tests und erwägen Sie den Kauf bei dauerhafter täglicher Nutzung. Bei den Beispielwerten im [Kostenleitfaden](/de/local-llms/local-llm-vs-cloud-gpu-cost) amortisiert sich eine RTX 4090 nach etwa 2.400 Stunden gegenüber Runpod Secure Cloud und nach etwa 7.200 Stunden gegenüber der Community Cloud."
           }
         ]
       },
@@ -622,9 +622,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[RunPod-Preise](https://www.runpod.io/pricing), gelesen am 22. November 2026",
-          "[RunPod Compliance](https://www.runpod.io/compliance) und [Nutzungsbedingungen](https://www.runpod.io/legal/terms-of-service), gelesen am 22. November 2026",
-          "[RunPod-Dokumentation: Pod-Typen](https://docs.runpod.io/pods/overview), gelesen am 22. November 2026",
+          "[Runpod-Preise](https://www.runpod.io/pricing), gelesen am 22. November 2026",
+          "[Runpod Compliance](https://www.runpod.io/compliance) und [Nutzungsbedingungen](https://www.runpod.io/legal/terms-of-service), gelesen am 22. November 2026",
+          "[Runpod-Dokumentation: Pod-Typen](https://docs.runpod.io/pods/overview), gelesen am 22. November 2026",
           "[Lambda-Preise](https://lambda.com/pricing), gelesen am 22. November 2026",
           "[Lambda-Dokumentation: On-Demand-Cloud-Regionen](https://docs.lambda.ai/public-cloud/on-demand/) und [Abrechnung](https://docs.lambda.ai/public-cloud/billing/), gelesen am 22. November 2026",
           "[Lambda-Trust-Seite](https://lambda.com/trust), gelesen am 22. November 2026",
@@ -634,11 +634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   fr: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs pour l'inférence LLM 2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs pour l'inférence LLM 2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-fr.webp",
-    "seoTitle": "RunPod vs Vast.ai vs Lambda Labs : prix GPU 2026",
-    "metaDescription": "RunPod, Vast.ai et Lambda Labs pour l'inférence LLM : prix horaires RTX 4090, 5090, A100 et H100, facturation et régions, relevés le 22 novembre 2026.",
-    "intro": "Louer un GPU cloud n'exige aucun achat et se facture à la seconde ou à la minute. Ce guide compare RunPod, Vast.ai et Lambda Labs pour l'inférence LLM selon le prix, la facturation, les régions et les déclarations de sécurité publiées, à partir des prix catalogue et des offres relevés le 22 novembre 2026. Pour le panorama complet des fournisseurs, consultez les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), l'[avis sur RunPod](/fr/power-local-llm/runpod-review) et l'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).",
+    "seoTitle": "Runpod vs Vast.ai vs Lambda Labs : prix GPU 2026",
+    "metaDescription": "Runpod, Vast.ai et Lambda Labs pour l'inférence LLM : prix horaires RTX 4090, 5090, A100 et H100, facturation et régions, relevés le 22 novembre 2026.",
+    "intro": "Louer un GPU cloud n'exige aucun achat et se facture à la seconde ou à la minute. Ce guide compare Runpod, Vast.ai et Lambda Labs pour l'inférence LLM selon le prix, la facturation, les régions et les déclarations de sécurité publiées, à partir des prix catalogue et des offres relevés le 22 novembre 2026. Pour le panorama complet des fournisseurs, consultez les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), l'[avis sur Runpod](/fr/power-local-llm/runpod-review) et l'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -649,13 +649,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "Une RTX 4090 coûte 0,34–0,89 $/h chez RunPod et dès 0,26 $/h interruptible chez Vast.ai ; Lambda liste seulement des GPU de centre de données (22 novembre 2026).",
+    "leadAnswerBlock": "Une RTX 4090 coûte 0,34–0,89 $/h chez Runpod et dès 0,26 $/h interruptible chez Vast.ai ; Lambda liste seulement des GPU de centre de données (22 novembre 2026).",
     "quickAnswerTop": {
       "fr": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs : quelle location de GPU cloud convient à l'inférence LLM ?",
-        "answer": "RunPod liste des GPU grand public et de centre de données en niveaux Community et Secure, Vast.ai est une place de marché avec des offres interruptibles, et Lambda ne liste que des GPU de centre de données.",
+        "question": "Runpod vs Vast.ai vs Lambda Labs : quelle location de GPU cloud convient à l'inférence LLM ?",
+        "answer": "Runpod liste des GPU grand public et de centre de données en niveaux Community et Secure, Vast.ai est une place de marché avec des offres interruptibles, et Lambda ne liste que des GPU de centre de données.",
         "bullets": [
-          "RunPod : RTX 4090 0,34–0,89 $/h, facturée à la seconde",
+          "Runpod : RTX 4090 0,34–0,89 $/h, facturée à la seconde",
           "Vast.ai : RTX 4090 interruptible 0,26–0,60 $/h, facturée à la seconde",
           "Lambda : H100 3,79–4,89 $/h, facturée à la minute, ni RTX 4090 ni RTX 5090"
         ]
@@ -668,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Le 22 novembre 2026, RunPod listait une RTX 4090 à 0,34–0,89 $/h et une H100 à 1,99–4,39 $/h, les offres RTX 4090 interruptibles de Vast.ai allaient de 0,26 à 0,60 $/h, et Lambda listait des H100 à 3,79–4,89 $/h."
+            "text": "Le 22 novembre 2026, Runpod listait une RTX 4090 à 0,34–0,89 $/h et une H100 à 1,99–4,39 $/h, les offres RTX 4090 interruptibles de Vast.ai allaient de 0,26 à 0,60 $/h, et Lambda listait des H100 à 3,79–4,89 $/h."
           },
           {
             "type": "plain-terms",
@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod : RTX 4090 0,34–0,89 $/h",
+          "Runpod : RTX 4090 0,34–0,89 $/h",
           "Vast.ai : RTX 4090 interruptible 0,26–0,60 $/h, à la demande 0,38–2,34 $/h",
           "Lambda : H100 3,79–4,89 $/h, aucun GPU grand public",
           "Prix et offres relevés le 22 novembre 2026 ; ils changent sans préavis"
@@ -688,7 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Le bon fournisseur dépend de votre sensibilité au prix, de votre tolérance aux interruptions et de la classe de GPU dont vous avez besoin.",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "RTX 4090 dès 0,34 $/h en Community Cloud et 0,89 $/h en Secure Cloud (centres de données T3/T4) ; une seule grille de prix couvre les GPU grand public et de centre de données."
           },
           {
@@ -704,7 +704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "Tableau comparatif rapide",
-        "content": "Prix catalogue par GPU-heure, relevés le 22 novembre 2026. RunPod indique les prix de la Community à la Secure Cloud. Vast.ai indique la fourchette à la demande des offres à un seul GPU, la fourchette interruptible figurant entre crochets. Lambda indique les prix à un GPU et en HGX à 8 GPU et ne liste ni RTX 4090 ni RTX 5090. Les offres de la place de marché changent à la minute.",
+        "content": "Prix catalogue par GPU-heure, relevés le 22 novembre 2026. Runpod indique les prix de la Community à la Secure Cloud. Vast.ai indique la fourchette à la demande des offres à un seul GPU, la fourchette interruptible figurant entre crochets. Lambda indique les prix à un GPU et en HGX à 8 GPU et ne liste ni RTX 4090 ni RTX 5090. Les offres de la place de marché changent à la minute.",
         "columns": [
           "Fournisseur",
           "RTX 4090",
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Fournisseur": "[RunPod](https://www.runpod.io/pricing)",
+            "Fournisseur": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "0,34–0,89 $/h",
             "RTX 5090": "0,69–1,39 $/h",
             "A100 80 GB": "1,19–2,19 $/h",
@@ -757,33 +757,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Associez votre contrainte principale à un fournisseur.",
         "items": [
           "Prix le plus bas et interruptions acceptables : offres interruptibles de Vast.ai",
-          "Une seule grille de prix avec GPU grand public et de centre de données : RunPod",
+          "Une seule grille de prix avec GPU grand public et de centre de données : Runpod",
           "GPU de centre de données facturés à la minute, jusqu'à 8 GPU par instance : Lambda",
-          "Aucune interruption admise : RunPod Secure Cloud, Vast.ai à la demande ou Lambda",
-          "Instance dans l'UE : RunPod (choisir une région), Lambda europe-central-1 (Allemagne) ou les fournisseurs du guide UE",
-          "Incertain : commencez avec une RTX 4090 en Community Cloud RunPod et mesurez vos propres tokens par seconde"
+          "Aucune interruption admise : Runpod Secure Cloud, Vast.ai à la demande ou Lambda",
+          "Instance dans l'UE : Runpod (choisir une région), Lambda europe-central-1 (Allemagne) ou les fournisseurs du guide UE",
+          "Incertain : commencez avec une RTX 4090 en Community Cloud Runpod et mesurez vos propres tokens par seconde"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod : GPU grand public et de centre de données dans une même grille",
-        "content": "RunPod propose des Pods en deux niveaux : Community Cloud (hôtes en pair à pair, sans garantie de disponibilité précise dans les conditions) et Secure Cloud (centres de données T3/T4).",
+        "title": "Runpod : GPU grand public et de centre de données dans une même grille",
+        "content": "Runpod propose des Pods en deux niveaux : Community Cloud (hôtes en pair à pair, sans garantie de disponibilité précise dans les conditions) et Secure Cloud (centres de données T3/T4).",
         "items": [
           "RTX 4090 24 GB : 0,34 $/h Community, 0,89 $/h Secure",
           "RTX 5090 32 GB : 0,69 $/h Community, 1,39 $/h Secure",
           "A100 80 GB : PCIe 1,19–2,09 $/h, SXM 1,39–2,19 $/h",
           "H100 80 GB : PCIe 1,99–2,89 $/h, SXM 2,69–4,39 $/h",
           "Facturation à la seconde ; la page de tarifs indique 31 régions dans le monde",
-          "Déclarations publiées (page conformité de RunPod) : certification ISO/IEC 27001:2022, examens SOC 2 Type II et SOC 3, programmes HIPAA et RGPD"
+          "Déclarations publiées (page conformité de Runpod) : certification ISO/IEC 27001:2022, examens SOC 2 Type II et SOC 3, programmes HIPAA et RGPD"
         ],
         "faqs": [
           {
-            "q": "Quelle est la différence entre RunPod Community Cloud et Secure Cloud ?",
-            "a": "La Community Cloud met en relation des fournisseurs de calcul individuels via un système pair à pair, et les conditions de RunPod n'y associent aucune garantie de disponibilité précise. La Secure Cloud tourne dans des centres de données T3/T4 et coûte plus cher, par exemple 0,89 $/h au lieu de 0,34 $/h pour une RTX 4090."
+            "q": "Quelle est la différence entre Runpod Community Cloud et Secure Cloud ?",
+            "a": "La Community Cloud met en relation des fournisseurs de calcul individuels via un système pair à pair, et les conditions de Runpod n'y associent aucune garantie de disponibilité précise. La Secure Cloud tourne dans des centres de données T3/T4 et coûte plus cher, par exemple 0,89 $/h au lieu de 0,34 $/h pour une RTX 4090."
           },
           {
-            "q": "RunPod propose-t-il un SLA de disponibilité ?",
-            "a": "La page de tarifs mentionne une disponibilité adossée à un SLA uniquement pour les Reserved Clusters, et aucune pour les Pods. Demandez les conditions à RunPod avant de vous y fier."
+            "q": "Runpod propose-t-il un SLA de disponibilité ?",
+            "a": "La page de tarifs mentionne une disponibilité adossée à un SLA uniquement pour les Reserved Clusters, et aucune pour les Pods. Demandez les conditions à Runpod avant de vous y fier."
           }
         ]
       },
@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Lambda propose-t-il une RTX 4090 ou une RTX 5090 ?",
-            "a": "Non. La page de tarifs de Lambda ne liste que des GPU de centre de données. Pour des cartes grand public, utilisez RunPod ou Vast.ai."
+            "a": "Non. La page de tarifs de Lambda ne liste que des GPU de centre de données. Pour des cartes grand public, utilisez Runpod ou Vast.ai."
           },
           {
             "q": "Comment Lambda traite-t-il les remboursements ?",
@@ -839,8 +839,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Emplacement des données dans l'UE et RGPD : points à vérifier",
         "content": "Les obligations du RGPD incombent à celui qui décide des finalités et des moyens du traitement de données personnelles, pas au seul fournisseur de GPU. Une liste de régions et des déclarations de sécurité aident, mais ne rendent pas une charge de travail conforme.",
         "items": [
-          "Vérifiez où tourne l'instance : RunPod indique 31 régions, Lambda a europe-central-1 (Allemagne), et les hôtes de Vast.ai diffèrent selon l'offre",
-          "Lisez la politique de confidentialité et les conditions du fournisseur : RunPod et Lambda publient chacun des avis pour les utilisateurs de l'EEE et du Royaume-Uni",
+          "Vérifiez où tourne l'instance : Runpod indique 31 régions, Lambda a europe-central-1 (Allemagne), et les hôtes de Vast.ai diffèrent selon l'offre",
+          "Lisez la politique de confidentialité et les conditions du fournisseur : Runpod et Lambda publient chacun des avis pour les utilisateurs de l'EEE et du Royaume-Uni",
           "Demandez par écrit au fournisseur un accord de sous-traitance et son mécanisme de transfert si des données quittent l'UE",
           "Gardez les données personnelles hors des hôtes que vous ne pouvez pas évaluer, comme les offres en pair à pair ou interruptibles",
           "Consignez votre choix de fournisseur dans votre propre registre des traitements"
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "Démarrage rapide : louer votre premier GPU",
-        "content": "Ces étapes valent pour RunPod, Vast.ai et Lambda, avec de petites différences.",
+        "content": "Ces étapes valent pour Runpod, Vast.ai et Lambda, avec de petites différences.",
         "numberedItems": [
           "Créez un compte et ajoutez un moyen de paiement ou du crédit",
           "Choisissez un GPU et une région, et comparez sa VRAM à la taille de votre modèle",
@@ -885,10 +885,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM local vs GPU cloud : qu'est-ce qui coûte le moins ?](/fr/local-llms/local-llm-vs-cloud-gpu-cost) -- heures de rentabilité et coût par token",
           "[IA locale vs IA cloud : calculateur de coût (construire vs louer) 2026](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- renseignez vos propres heures, votre tarif d'électricité et le prix du matériel",
           "[Combien coûte un GPU cloud par heure en 2026 ?](/fr/prompt-bites/cloud-gpu-cost-per-hour) -- tarifs horaires par carte GPU",
-          "[Meilleur GPU cloud pour fine-tuner un LLM à moins de 1 $/heure (2026)](/fr/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- options RunPod, Vast.ai et Lambda pour le fine-tuning LoRA",
+          "[Meilleur GPU cloud pour fine-tuner un LLM à moins de 1 $/heure (2026)](/fr/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- options Runpod, Vast.ai et Lambda pour le fine-tuning LoRA",
           "[GPU Cloud RGPD UE 2026 : Hetzner vs Scaleway vs OVHcloud](/fr/local-llms/eu-cloud-gpu-gdpr-2026) -- fournisseurs de GPU cloud établis dans l'UE",
           "[GPU vs ChatGPT Plus 2026 : quand l'achat d'un GPU rentabilise l'abonnement](/fr/local-llms/gpu-vs-ai-subscription-roi) -- quand l'achat d'un GPU rentabilise un abonnement",
-          "Panorama des fournisseurs : [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), [avis sur RunPod](/fr/power-local-llm/runpod-review) et [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review)"
+          "Panorama des fournisseurs : [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), [avis sur Runpod](/fr/power-local-llm/runpod-review) et [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -898,15 +898,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Quelle location de GPU cloud est la moins chère pour l'inférence LLM ?",
-            "a": "Le 22 novembre 2026, les offres interruptibles de Vast.ai avaient les prix de RTX 4090 les plus bas des trois (0,26–0,60 $/h) contre 0,34–0,89 $/h chez RunPod, et Lambda ne liste aucune RTX 4090. Les offres interruptibles peuvent être reprises, le prix seul ne décide donc pas."
+            "a": "Le 22 novembre 2026, les offres interruptibles de Vast.ai avaient les prix de RTX 4090 les plus bas des trois (0,26–0,60 $/h) contre 0,34–0,89 $/h chez Runpod, et Lambda ne liste aucune RTX 4090. Les offres interruptibles peuvent être reprises, le prix seul ne décide donc pas."
           },
           {
             "q": "La RTX 5090 est-elle disponible à la location ?",
-            "a": "Oui. RunPod la liste à 0,69 $/h en Community et 1,39 $/h en Secure, et Vast.ai comptait 44 offres à la demande à un seul GPU le 22 novembre 2026. Lambda ne liste aucune RTX 5090. Les stocks changent vite."
+            "a": "Oui. Runpod la liste à 0,69 $/h en Community et 1,39 $/h en Secure, et Vast.ai comptait 44 offres à la demande à un seul GPU le 22 novembre 2026. Lambda ne liste aucune RTX 5090. Les stocks changent vite."
           },
           {
             "q": "En quoi la facturation diffère-t-elle ?",
-            "a": "RunPod et Vast.ai facturent à la seconde, et Lambda par tranches d'une minute. Lambda documente que les instances sont facturées tant qu'elles tournent, même si le GPU est au repos."
+            "a": "Runpod et Vast.ai facturent à la seconde, et Lambda par tranches d'une minute. Lambda documente que les instances sont facturées tant qu'elles tournent, même si le GPU est au repos."
           },
           {
             "q": "Lambda a-t-il des régions dans l'UE ?",
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ces fournisseurs publient-ils des attestations de sécurité ?",
-            "a": "La page conformité de RunPod indique une certification ISO/IEC 27001:2022, des examens SOC 2 Type II et SOC 3, ainsi que des programmes HIPAA et RGPD. La page de confiance de Lambda indique une attestation SOC 2 Type II et des certifications ISO 27001, 27017, 27701 et 22301. Chez Vast.ai les hôtes varient, vérifiez donc chaque annonce. Ces déclarations décrivent le fournisseur, pas la conformité de votre charge de travail."
+            "a": "La page conformité de Runpod indique une certification ISO/IEC 27001:2022, des examens SOC 2 Type II et SOC 3, ainsi que des programmes HIPAA et RGPD. La page de confiance de Lambda indique une attestation SOC 2 Type II et des certifications ISO 27001, 27017, 27701 et 22301. Chez Vast.ai les hôtes varient, vérifiez donc chaque annonce. Ces déclarations décrivent le fournisseur, pas la conformité de votre charge de travail."
           },
           {
             "q": "Les prix valent-ils aussi pour la génération d'images comme Stable Diffusion ?",
@@ -926,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Dois-je louer ou acheter un GPU ?",
-            "a": "Louez pour les pics et les tests, et envisagez l'achat pour un usage quotidien régulier. Avec les valeurs d'exemple du [guide des coûts](/fr/local-llms/local-llm-vs-cloud-gpu-cost), une RTX 4090 est rentabilisée après environ 2 400 heures face à RunPod Secure Cloud et environ 7 200 heures face à la Community Cloud."
+            "a": "Louez pour les pics et les tests, et envisagez l'achat pour un usage quotidien régulier. Avec les valeurs d'exemple du [guide des coûts](/fr/local-llms/local-llm-vs-cloud-gpu-cost), une RTX 4090 est rentabilisée après environ 2 400 heures face à Runpod Secure Cloud et environ 7 200 heures face à la Community Cloud."
           }
         ]
       },
@@ -934,9 +934,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Tarifs RunPod](https://www.runpod.io/pricing), relevés le 22 novembre 2026",
-          "[Conformité RunPod](https://www.runpod.io/compliance) et [conditions d'utilisation](https://www.runpod.io/legal/terms-of-service), relevées le 22 novembre 2026",
-          "[Documentation RunPod : types de Pods](https://docs.runpod.io/pods/overview), relevée le 22 novembre 2026",
+          "[Tarifs Runpod](https://www.runpod.io/pricing), relevés le 22 novembre 2026",
+          "[Conformité Runpod](https://www.runpod.io/compliance) et [conditions d'utilisation](https://www.runpod.io/legal/terms-of-service), relevées le 22 novembre 2026",
+          "[Documentation Runpod : types de Pods](https://docs.runpod.io/pods/overview), relevée le 22 novembre 2026",
           "[Tarifs Lambda](https://lambda.com/pricing), relevés le 22 novembre 2026",
           "[Documentation Lambda : régions On-Demand Cloud](https://docs.lambda.ai/public-cloud/on-demand/) et [facturation](https://docs.lambda.ai/public-cloud/billing/), relevées le 22 novembre 2026",
           "[Page de confiance Lambda](https://lambda.com/trust), relevée le 22 novembre 2026",
@@ -946,11 +946,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   es: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs para inferencia LLM 2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs para inferencia LLM 2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-es.webp",
-    "seoTitle": "RunPod vs Vast.ai vs Lambda Labs: precios de GPU 2026",
-    "metaDescription": "RunPod, Vast.ai y Lambda Labs para inferencia LLM: precios por hora de RTX 4090, 5090, A100 y H100, facturación y regiones, al 22 de noviembre de 2026.",
-    "intro": "Alquilar una GPU en la nube no exige comprar nada y se factura por segundo o por minuto. Esta guía compara RunPod, Vast.ai y Lambda Labs para inferencia LLM según precio, facturación, regiones y declaraciones de seguridad publicadas, con precios de lista y ofertas consultados el 22 de noviembre de 2026. Para ver el centro completo de proveedores, consulta los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), la [reseña de RunPod](/es/power-local-llm/runpod-review) y la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).",
+    "seoTitle": "Runpod vs Vast.ai vs Lambda Labs: precios de GPU 2026",
+    "metaDescription": "Runpod, Vast.ai y Lambda Labs para inferencia LLM: precios por hora de RTX 4090, 5090, A100 y H100, facturación y regiones, al 22 de noviembre de 2026.",
+    "intro": "Alquilar una GPU en la nube no exige comprar nada y se factura por segundo o por minuto. Esta guía compara Runpod, Vast.ai y Lambda Labs para inferencia LLM según precio, facturación, regiones y declaraciones de seguridad publicadas, con precios de lista y ofertas consultados el 22 de noviembre de 2026. Para ver el centro completo de proveedores, consulta los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), la [reseña de Runpod](/es/power-local-llm/runpod-review) y la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -961,13 +961,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "Una RTX 4090 cuesta 0,34–0,89 $/h en RunPod y desde 0,26 $/h interrumpible en Vast.ai; Lambda solo lista GPU de centro de datos (22 de noviembre de 2026).",
+    "leadAnswerBlock": "Una RTX 4090 cuesta 0,34–0,89 $/h en Runpod y desde 0,26 $/h interrumpible en Vast.ai; Lambda solo lista GPU de centro de datos (22 de noviembre de 2026).",
     "quickAnswerTop": {
       "es": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs: ¿qué alquiler de GPU en la nube encaja con la inferencia LLM?",
-        "answer": "RunPod lista GPU de consumo y de centro de datos en los niveles Community y Secure, Vast.ai es un mercado con ofertas interrumpibles, y Lambda solo lista GPU de centro de datos.",
+        "question": "Runpod vs Vast.ai vs Lambda Labs: ¿qué alquiler de GPU en la nube encaja con la inferencia LLM?",
+        "answer": "Runpod lista GPU de consumo y de centro de datos en los niveles Community y Secure, Vast.ai es un mercado con ofertas interrumpibles, y Lambda solo lista GPU de centro de datos.",
         "bullets": [
-          "RunPod: RTX 4090 0,34–0,89 $/hora, facturada por segundo",
+          "Runpod: RTX 4090 0,34–0,89 $/hora, facturada por segundo",
           "Vast.ai: RTX 4090 interrumpible 0,26–0,60 $/hora, facturada por segundo",
           "Lambda: H100 3,79–4,89 $/hora, facturada por minuto, sin RTX 4090 ni RTX 5090"
         ]
@@ -980,7 +980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "El 22 de noviembre de 2026, RunPod listaba una RTX 4090 a 0,34–0,89 $/hora y una H100 a 1,99–4,39 $/hora, las ofertas interrumpibles de RTX 4090 en Vast.ai iban de 0,26 a 0,60 $/hora, y Lambda listaba H100 a 3,79–4,89 $/hora."
+            "text": "El 22 de noviembre de 2026, Runpod listaba una RTX 4090 a 0,34–0,89 $/hora y una H100 a 1,99–4,39 $/hora, las ofertas interrumpibles de RTX 4090 en Vast.ai iban de 0,26 a 0,60 $/hora, y Lambda listaba H100 a 3,79–4,89 $/hora."
           },
           {
             "type": "plain-terms",
@@ -988,7 +988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod: RTX 4090 0,34–0,89 $/hora",
+          "Runpod: RTX 4090 0,34–0,89 $/hora",
           "Vast.ai: RTX 4090 interrumpible 0,26–0,60 $/hora, bajo demanda 0,38–2,34 $/hora",
           "Lambda: H100 3,79–4,89 $/hora, sin GPU de consumo",
           "Precios y ofertas consultados el 22 de noviembre de 2026; cambian sin previo aviso"
@@ -1000,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "El proveedor adecuado depende de cuánto te importe el precio, de tu tolerancia a las interrupciones y de la clase de GPU que necesites.",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "RTX 4090 desde 0,34 $/hora en Community Cloud y 0,89 $/hora en Secure Cloud (centros de datos T3/T4); una sola lista de precios cubre GPU de consumo y de centro de datos."
           },
           {
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "Tabla comparativa rápida",
-        "content": "Precios de lista por hora de GPU, consultados el 22 de noviembre de 2026. RunPod muestra los precios de Community a Secure Cloud. Vast.ai muestra el rango bajo demanda de las ofertas de una sola GPU, con el rango interrumpible entre corchetes. Lambda muestra precios de una GPU y de HGX de 8 GPU y no lista RTX 4090 ni RTX 5090. Las ofertas del mercado cambian cada minuto.",
+        "content": "Precios de lista por hora de GPU, consultados el 22 de noviembre de 2026. Runpod muestra los precios de Community a Secure Cloud. Vast.ai muestra el rango bajo demanda de las ofertas de una sola GPU, con el rango interrumpible entre corchetes. Lambda muestra precios de una GPU y de HGX de 8 GPU y no lista RTX 4090 ni RTX 5090. Las ofertas del mercado cambian cada minuto.",
         "columns": [
           "Proveedor",
           "RTX 4090",
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Proveedor": "[RunPod](https://www.runpod.io/pricing)",
+            "Proveedor": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "$0,34–0,89/h",
             "RTX 5090": "$0,69–1,39/h",
             "A100 80 GB": "$1,19–2,19/h",
@@ -1069,33 +1069,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Asocia tu restricción principal con un proveedor.",
         "items": [
           "Precio más bajo y toleras interrupciones: ofertas interrumpibles de Vast.ai",
-          "Una sola lista de precios con GPU de consumo y de centro de datos: RunPod",
+          "Una sola lista de precios con GPU de consumo y de centro de datos: Runpod",
           "GPU de centro de datos facturadas por minuto, hasta 8 GPU por instancia: Lambda",
-          "No se admiten interrupciones: RunPod Secure Cloud, Vast.ai bajo demanda o Lambda",
-          "Instancia en la UE: RunPod (elige una región), Lambda europe-central-1 (Alemania) o los proveedores de la guía de la UE",
-          "Si dudas: empieza con una RTX 4090 en RunPod Community Cloud y mide tus propios tokens por segundo"
+          "No se admiten interrupciones: Runpod Secure Cloud, Vast.ai bajo demanda o Lambda",
+          "Instancia en la UE: Runpod (elige una región), Lambda europe-central-1 (Alemania) o los proveedores de la guía de la UE",
+          "Si dudas: empieza con una RTX 4090 en Runpod Community Cloud y mide tus propios tokens por segundo"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod: GPU de consumo y de centro de datos en una lista",
-        "content": "RunPod ofrece Pods en dos niveles: Community Cloud (hosts entre pares, sin garantía de disponibilidad específica en las condiciones) y Secure Cloud (centros de datos T3/T4).",
+        "title": "Runpod: GPU de consumo y de centro de datos en una lista",
+        "content": "Runpod ofrece Pods en dos niveles: Community Cloud (hosts entre pares, sin garantía de disponibilidad específica en las condiciones) y Secure Cloud (centros de datos T3/T4).",
         "items": [
           "RTX 4090 24 GB: 0,34 $/hora Community, 0,89 $/hora Secure",
           "RTX 5090 32 GB: 0,69 $/hora Community, 1,39 $/hora Secure",
           "A100 80 GB: PCIe 1,19–2,09 $/hora, SXM 1,39–2,19 $/hora",
           "H100 80 GB: PCIe 1,99–2,89 $/hora, SXM 2,69–4,39 $/hora",
           "Facturación por segundo; la página de precios indica 31 regiones globales",
-          "Declaraciones publicadas (página de cumplimiento de RunPod): certificación ISO/IEC 27001:2022, exámenes SOC 2 Type II y SOC 3, programas HIPAA y RGPD"
+          "Declaraciones publicadas (página de cumplimiento de Runpod): certificación ISO/IEC 27001:2022, exámenes SOC 2 Type II y SOC 3, programas HIPAA y RGPD"
         ],
         "faqs": [
           {
-            "q": "¿Cuál es la diferencia entre RunPod Community Cloud y Secure Cloud?",
-            "a": "Community Cloud conecta a proveedores de cómputo individuales mediante un sistema entre pares, y las condiciones de RunPod no incluyen para ella una garantía de disponibilidad específica. Secure Cloud funciona en centros de datos T3/T4 y cuesta más, por ejemplo 0,89 $/hora en lugar de 0,34 $/hora para una RTX 4090."
+            "q": "¿Cuál es la diferencia entre Runpod Community Cloud y Secure Cloud?",
+            "a": "Community Cloud conecta a proveedores de cómputo individuales mediante un sistema entre pares, y las condiciones de Runpod no incluyen para ella una garantía de disponibilidad específica. Secure Cloud funciona en centros de datos T3/T4 y cuesta más, por ejemplo 0,89 $/hora en lugar de 0,34 $/hora para una RTX 4090."
           },
           {
-            "q": "¿Ofrece RunPod un SLA de disponibilidad?",
-            "a": "La página de precios menciona disponibilidad respaldada por SLA solo para los Reserved Clusters, y ninguna para los Pods. Pide las condiciones a RunPod antes de confiar en una."
+            "q": "¿Ofrece Runpod un SLA de disponibilidad?",
+            "a": "La página de precios menciona disponibilidad respaldada por SLA solo para los Reserved Clusters, y ninguna para los Pods. Pide las condiciones a Runpod antes de confiar en una."
           }
         ]
       },
@@ -1138,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Ofrece Lambda una RTX 4090 o una RTX 5090?",
-            "a": "No. La página de precios de Lambda lista solo GPU de centro de datos. Para tarjetas de consumo, usa RunPod o Vast.ai."
+            "a": "No. La página de precios de Lambda lista solo GPU de centro de datos. Para tarjetas de consumo, usa Runpod o Vast.ai."
           },
           {
             "q": "¿Cómo gestiona Lambda los reembolsos?",
@@ -1151,8 +1151,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ubicación de los datos en la UE y RGPD: qué revisar",
         "content": "Las obligaciones del RGPD recaen en quien decide por qué y cómo se tratan los datos personales, no solo en el proveedor de GPU. Una lista de regiones y declaraciones de seguridad ayudan, pero no hacen que una carga de trabajo cumpla la norma.",
         "items": [
-          "Comprueba dónde funciona la instancia: RunPod indica 31 regiones, Lambda tiene europe-central-1 (Alemania), y los hosts de Vast.ai difieren según la oferta",
-          "Lee la política de privacidad y las condiciones del proveedor: RunPod y Lambda publican avisos para usuarios del EEE y del Reino Unido",
+          "Comprueba dónde funciona la instancia: Runpod indica 31 regiones, Lambda tiene europe-central-1 (Alemania), y los hosts de Vast.ai difieren según la oferta",
+          "Lee la política de privacidad y las condiciones del proveedor: Runpod y Lambda publican avisos para usuarios del EEE y del Reino Unido",
           "Pide por escrito al proveedor un acuerdo de encargo de tratamiento y su mecanismo de transferencia si los datos salen de la UE",
           "Mantén los datos personales fuera de hosts que no puedas evaluar, como las ofertas entre pares o interrumpibles",
           "Documenta tu elección de proveedor en tu propio registro de actividades de tratamiento"
@@ -1177,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "Inicio rápido: alquila tu primera GPU",
-        "content": "Estos pasos sirven para RunPod, Vast.ai y Lambda, con pequeñas diferencias.",
+        "content": "Estos pasos sirven para Runpod, Vast.ai y Lambda, con pequeñas diferencias.",
         "numberedItems": [
           "Crea una cuenta y añade un método de pago o crédito",
           "Elige una GPU y una región, y compara su VRAM con el tamaño de tu modelo",
@@ -1197,10 +1197,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM local vs GPU en la nube: ¿qué sale más barato?](/es/local-llms/local-llm-vs-cloud-gpu-cost) -- horas de equilibrio y costo por token",
           "[IA Local vs IA en la Nube: Calculadora de Costos (Comprar vs Rentar) 2026](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- introduce tus propias horas, tu tarifa eléctrica y el precio del hardware",
           "[¿Cuánto cuesta un GPU en la nube por hora en 2026?](/es/prompt-bites/cloud-gpu-cost-per-hour) -- tarifas por hora según la tarjeta",
-          "[Mejor GPU cloud para fine-tuning de LLMs por menos de $1/hora (2026)](/es/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- opciones de RunPod, Vast.ai y Lambda para fine-tuning con LoRA",
+          "[Mejor GPU cloud para fine-tuning de LLMs por menos de $1/hora (2026)](/es/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- opciones de Runpod, Vast.ai y Lambda para fine-tuning con LoRA",
           "[GPU Cloud RGPD UE 2026: Hetzner vs Scaleway vs OVHcloud](/es/local-llms/eu-cloud-gpu-gdpr-2026) -- proveedores de GPU cloud con sede en la UE",
           "[GPU vs ChatGPT Plus 2026: cuándo comprar una GPU compensa la suscripción](/es/local-llms/gpu-vs-ai-subscription-roi) -- cuándo comprar una GPU compensa una suscripción",
-          "Centro de proveedores: [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), [reseña de RunPod](/es/power-local-llm/runpod-review) y [reseña de Vast.ai](/es/power-local-llm/vast-ai-review)"
+          "Centro de proveedores: [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), [reseña de Runpod](/es/power-local-llm/runpod-review) y [reseña de Vast.ai](/es/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -1210,15 +1210,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Qué alquiler de GPU en la nube es el más barato para inferencia LLM?",
-            "a": "El 22 de noviembre de 2026, las ofertas interrumpibles de Vast.ai tuvieron los precios de RTX 4090 más bajos de los tres (0,26–0,60 $/hora) frente a 0,34–0,89 $/hora en RunPod, y Lambda no lista ninguna RTX 4090. Las ofertas interrumpibles pueden recuperarse, así que el precio por sí solo no decide."
+            "a": "El 22 de noviembre de 2026, las ofertas interrumpibles de Vast.ai tuvieron los precios de RTX 4090 más bajos de los tres (0,26–0,60 $/hora) frente a 0,34–0,89 $/hora en Runpod, y Lambda no lista ninguna RTX 4090. Las ofertas interrumpibles pueden recuperarse, así que el precio por sí solo no decide."
           },
           {
             "q": "¿Está disponible la RTX 5090 para alquilar?",
-            "a": "Sí. RunPod la lista a 0,69 $/hora en Community y 1,39 $/hora en Secure, y Vast.ai tenía 44 ofertas bajo demanda de una sola GPU el 22 de noviembre de 2026. Lambda no lista ninguna RTX 5090. El stock cambia rápido."
+            "a": "Sí. Runpod la lista a 0,69 $/hora en Community y 1,39 $/hora en Secure, y Vast.ai tenía 44 ofertas bajo demanda de una sola GPU el 22 de noviembre de 2026. Lambda no lista ninguna RTX 5090. El stock cambia rápido."
           },
           {
             "q": "¿En qué se diferencia la facturación?",
-            "a": "RunPod y Vast.ai facturan por segundo, y Lambda en incrementos de un minuto. Lambda documenta que las instancias se facturan mientras funcionan, aunque la GPU esté en reposo."
+            "a": "Runpod y Vast.ai facturan por segundo, y Lambda en incrementos de un minuto. Lambda documenta que las instancias se facturan mientras funcionan, aunque la GPU esté en reposo."
           },
           {
             "q": "¿Tiene Lambda regiones en la UE?",
@@ -1230,7 +1230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Publican estos proveedores atestaciones de seguridad?",
-            "a": "La página de cumplimiento de RunPod indica certificación ISO/IEC 27001:2022, exámenes SOC 2 Type II y SOC 3, y programas HIPAA y RGPD. La página de confianza de Lambda indica una atestación SOC 2 Type II y certificaciones ISO 27001, 27017, 27701 y 22301. En Vast.ai los hosts varían, así que revisa cada anuncio. Estas declaraciones describen al proveedor, no el cumplimiento de tu carga de trabajo."
+            "a": "La página de cumplimiento de Runpod indica certificación ISO/IEC 27001:2022, exámenes SOC 2 Type II y SOC 3, y programas HIPAA y RGPD. La página de confianza de Lambda indica una atestación SOC 2 Type II y certificaciones ISO 27001, 27017, 27701 y 22301. En Vast.ai los hosts varían, así que revisa cada anuncio. Estas declaraciones describen al proveedor, no el cumplimiento de tu carga de trabajo."
           },
           {
             "q": "¿Los precios también valen para generación de imágenes como Stable Diffusion?",
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Debo alquilar o comprar una GPU?",
-            "a": "Alquila para picos y pruebas, y considera comprar para uso diario constante. Con los valores de ejemplo de la [guía de costos](/es/local-llms/local-llm-vs-cloud-gpu-cost), una RTX 4090 se amortiza tras unas 2.400 horas frente a RunPod Secure Cloud y unas 7.200 horas frente a Community Cloud."
+            "a": "Alquila para picos y pruebas, y considera comprar para uso diario constante. Con los valores de ejemplo de la [guía de costos](/es/local-llms/local-llm-vs-cloud-gpu-cost), una RTX 4090 se amortiza tras unas 2.400 horas frente a Runpod Secure Cloud y unas 7.200 horas frente a Community Cloud."
           }
         ]
       },
@@ -1246,9 +1246,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Precios de RunPod](https://www.runpod.io/pricing), consultados el 22 de noviembre de 2026",
-          "[Cumplimiento de RunPod](https://www.runpod.io/compliance) y [condiciones del servicio](https://www.runpod.io/legal/terms-of-service), consultados el 22 de noviembre de 2026",
-          "[Documentación de RunPod: tipos de Pod](https://docs.runpod.io/pods/overview), consultada el 22 de noviembre de 2026",
+          "[Precios de Runpod](https://www.runpod.io/pricing), consultados el 22 de noviembre de 2026",
+          "[Cumplimiento de Runpod](https://www.runpod.io/compliance) y [condiciones del servicio](https://www.runpod.io/legal/terms-of-service), consultados el 22 de noviembre de 2026",
+          "[Documentación de Runpod: tipos de Pod](https://docs.runpod.io/pods/overview), consultada el 22 de noviembre de 2026",
           "[Precios de Lambda](https://lambda.com/pricing), consultados el 22 de noviembre de 2026",
           "[Documentación de Lambda: regiones de On-Demand Cloud](https://docs.lambda.ai/public-cloud/on-demand/) y [facturación](https://docs.lambda.ai/public-cloud/billing/), consultadas el 22 de noviembre de 2026",
           "[Página de confianza de Lambda](https://lambda.com/trust), consultada el 22 de noviembre de 2026",
@@ -1258,11 +1258,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   pt: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs para inferência de LLM 2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs para inferência de LLM 2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-pt.webp",
-    "seoTitle": "RunPod vs Vast.ai vs Lambda Labs: preços de GPU 2026",
-    "metaDescription": "RunPod, Vast.ai e Lambda Labs para inferência de LLM: preços por hora de RTX 4090, 5090, A100 e H100, cobrança e regiões, em 22 de novembro de 2026.",
-    "intro": "Alugar uma GPU na nuvem não exige compra e é cobrado por segundo ou por minuto. Este guia compara RunPod, Vast.ai e Lambda Labs para inferência de LLM por preço, cobrança, regiões e declarações de segurança publicadas, com preços de tabela e ofertas lidos em 22 de novembro de 2026. Para ver o hub completo de provedores, consulte os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), a [análise do RunPod](/pt/power-local-llm/runpod-review) e a [análise do Vast.ai](/pt/power-local-llm/vast-ai-review).",
+    "seoTitle": "Runpod vs Vast.ai vs Lambda Labs: preços de GPU 2026",
+    "metaDescription": "Runpod, Vast.ai e Lambda Labs para inferência de LLM: preços por hora de RTX 4090, 5090, A100 e H100, cobrança e regiões, em 22 de novembro de 2026.",
+    "intro": "Alugar uma GPU na nuvem não exige compra e é cobrado por segundo ou por minuto. Este guia compara Runpod, Vast.ai e Lambda Labs para inferência de LLM por preço, cobrança, regiões e declarações de segurança publicadas, com preços de tabela e ofertas lidos em 22 de novembro de 2026. Para ver o hub completo de provedores, consulte os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), a [análise do Runpod](/pt/power-local-llm/runpod-review) e a [análise do Vast.ai](/pt/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -1273,13 +1273,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "Uma RTX 4090 custa US$ 0,34–0,89/h na RunPod e desde US$ 0,26/h interrompível na Vast.ai; a Lambda lista só GPUs de data center (22 de novembro de 2026).",
+    "leadAnswerBlock": "Uma RTX 4090 custa US$ 0,34–0,89/h na Runpod e desde US$ 0,26/h interrompível na Vast.ai; a Lambda lista só GPUs de data center (22 de novembro de 2026).",
     "quickAnswerTop": {
       "pt": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs: qual aluguel de GPU na nuvem serve para inferência de LLM?",
-        "answer": "A RunPod lista GPUs de consumo e de data center nos níveis Community e Secure, a Vast.ai é um marketplace com ofertas interrompíveis, e a Lambda lista só GPUs de data center.",
+        "question": "Runpod vs Vast.ai vs Lambda Labs: qual aluguel de GPU na nuvem serve para inferência de LLM?",
+        "answer": "A Runpod lista GPUs de consumo e de data center nos níveis Community e Secure, a Vast.ai é um marketplace com ofertas interrompíveis, e a Lambda lista só GPUs de data center.",
         "bullets": [
-          "RunPod: RTX 4090 US$ 0,34–0,89/hora, cobrada por segundo",
+          "Runpod: RTX 4090 US$ 0,34–0,89/hora, cobrada por segundo",
           "Vast.ai: RTX 4090 interrompível US$ 0,26–0,60/hora, cobrada por segundo",
           "Lambda: H100 US$ 3,79–4,89/hora, cobrada por minuto, sem RTX 4090 nem RTX 5090"
         ]
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Em 22 de novembro de 2026, a RunPod listava uma RTX 4090 a US$ 0,34–0,89/hora e uma H100 a US$ 1,99–4,39/hora, as ofertas interrompíveis de RTX 4090 na Vast.ai iam de US$ 0,26 a US$ 0,60/hora, e a Lambda listava H100 a US$ 3,79–4,89/hora."
+            "text": "Em 22 de novembro de 2026, a Runpod listava uma RTX 4090 a US$ 0,34–0,89/hora e uma H100 a US$ 1,99–4,39/hora, as ofertas interrompíveis de RTX 4090 na Vast.ai iam de US$ 0,26 a US$ 0,60/hora, e a Lambda listava H100 a US$ 3,79–4,89/hora."
           },
           {
             "type": "plain-terms",
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod: RTX 4090 US$ 0,34–0,89/hora",
+          "Runpod: RTX 4090 US$ 0,34–0,89/hora",
           "Vast.ai: RTX 4090 interrompível US$ 0,26–0,60/hora, sob demanda US$ 0,38–2,34/hora",
           "Lambda: H100 US$ 3,79–4,89/hora, sem GPUs de consumo",
           "Preços e ofertas lidos em 22 de novembro de 2026; mudam sem aviso"
@@ -1312,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "O provedor certo depende da sua sensibilidade a preço, da sua tolerância a interrupções e da classe de GPU de que você precisa.",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "RTX 4090 a partir de US$ 0,34/hora na Community Cloud e US$ 0,89/hora na Secure Cloud (data centers T3/T4); uma única tabela de preços cobre GPUs de consumo e de data center."
           },
           {
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "Tabela comparativa rápida",
-        "content": "Preços de tabela por hora de GPU, lidos em 22 de novembro de 2026, em dólares dos EUA; impostos e câmbio alteram o valor pago no Brasil. A RunPod mostra os preços da Community até a Secure Cloud. A Vast.ai mostra a faixa sob demanda das ofertas de uma só GPU, com a faixa interrompível entre colchetes. A Lambda mostra preços de uma GPU e de HGX com 8 GPUs e não lista RTX 4090 nem RTX 5090. As ofertas do marketplace mudam a cada minuto.",
+        "content": "Preços de tabela por hora de GPU, lidos em 22 de novembro de 2026, em dólares dos EUA; impostos e câmbio alteram o valor pago no Brasil. A Runpod mostra os preços da Community até a Secure Cloud. A Vast.ai mostra a faixa sob demanda das ofertas de uma só GPU, com a faixa interrompível entre colchetes. A Lambda mostra preços de uma GPU e de HGX com 8 GPUs e não lista RTX 4090 nem RTX 5090. As ofertas do marketplace mudam a cada minuto.",
         "columns": [
           "Provedor",
           "RTX 4090",
@@ -1339,7 +1339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Provedor": "[RunPod](https://www.runpod.io/pricing)",
+            "Provedor": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "$0,34–0,89/h",
             "RTX 5090": "$0,69–1,39/h",
             "A100 80 GB": "$1,19–2,19/h",
@@ -1381,33 +1381,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Associe sua principal restrição a um provedor.",
         "items": [
           "Menor preço e você tolera interrupções: ofertas interrompíveis da Vast.ai",
-          "Uma única tabela de preços com GPUs de consumo e de data center: RunPod",
+          "Uma única tabela de preços com GPUs de consumo e de data center: Runpod",
           "GPUs de data center cobradas por minuto, até 8 GPUs por instância: Lambda",
-          "Interrupções não são aceitáveis: RunPod Secure Cloud, Vast.ai sob demanda ou Lambda",
-          "Instância na UE: RunPod (escolha uma região), Lambda europe-central-1 (Alemanha) ou os provedores do guia da UE",
-          "Na dúvida: comece com uma RTX 4090 na RunPod Community Cloud e meça seus próprios tokens por segundo"
+          "Interrupções não são aceitáveis: Runpod Secure Cloud, Vast.ai sob demanda ou Lambda",
+          "Instância na UE: Runpod (escolha uma região), Lambda europe-central-1 (Alemanha) ou os provedores do guia da UE",
+          "Na dúvida: comece com uma RTX 4090 na Runpod Community Cloud e meça seus próprios tokens por segundo"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod: GPUs de consumo e de data center em uma tabela",
-        "content": "A RunPod oferece Pods em dois níveis: Community Cloud (hosts peer-to-peer, sem garantia de disponibilidade específica nos termos) e Secure Cloud (data centers T3/T4).",
+        "title": "Runpod: GPUs de consumo e de data center em uma tabela",
+        "content": "A Runpod oferece Pods em dois níveis: Community Cloud (hosts peer-to-peer, sem garantia de disponibilidade específica nos termos) e Secure Cloud (data centers T3/T4).",
         "items": [
           "RTX 4090 24 GB: US$ 0,34/hora Community, US$ 0,89/hora Secure",
           "RTX 5090 32 GB: US$ 0,69/hora Community, US$ 1,39/hora Secure",
           "A100 80 GB: PCIe US$ 1,19–2,09/hora, SXM US$ 1,39–2,19/hora",
           "H100 80 GB: PCIe US$ 1,99–2,89/hora, SXM US$ 2,69–4,39/hora",
           "Cobrança por segundo; a página de preços lista 31 regiões globais",
-          "Declarações publicadas (página de conformidade da RunPod): certificação ISO/IEC 27001:2022, exames SOC 2 Type II e SOC 3, programas de HIPAA e GDPR"
+          "Declarações publicadas (página de conformidade da Runpod): certificação ISO/IEC 27001:2022, exames SOC 2 Type II e SOC 3, programas de HIPAA e GDPR"
         ],
         "faqs": [
           {
-            "q": "Qual é a diferença entre a RunPod Community Cloud e a Secure Cloud?",
-            "a": "A Community Cloud conecta provedores de computação individuais por um sistema peer-to-peer, e os termos da RunPod não trazem para ela uma garantia de disponibilidade específica. A Secure Cloud roda em data centers T3/T4 e custa mais, por exemplo US$ 0,89/hora em vez de US$ 0,34/hora para uma RTX 4090."
+            "q": "Qual é a diferença entre a Runpod Community Cloud e a Secure Cloud?",
+            "a": "A Community Cloud conecta provedores de computação individuais por um sistema peer-to-peer, e os termos da Runpod não trazem para ela uma garantia de disponibilidade específica. A Secure Cloud roda em data centers T3/T4 e custa mais, por exemplo US$ 0,89/hora em vez de US$ 0,34/hora para uma RTX 4090."
           },
           {
-            "q": "A RunPod oferece SLA de disponibilidade?",
-            "a": "A página de preços cita disponibilidade com SLA apenas para os Reserved Clusters e nenhuma para os Pods. Peça os termos à RunPod antes de contar com um."
+            "q": "A Runpod oferece SLA de disponibilidade?",
+            "a": "A página de preços cita disponibilidade com SLA apenas para os Reserved Clusters e nenhuma para os Pods. Peça os termos à Runpod antes de contar com um."
           }
         ]
       },
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "A Lambda oferece RTX 4090 ou RTX 5090?",
-            "a": "Não. A página de preços da Lambda lista só GPUs de data center. Para placas de consumo, use RunPod ou Vast.ai."
+            "a": "Não. A página de preços da Lambda lista só GPUs de data center. Para placas de consumo, use Runpod ou Vast.ai."
           },
           {
             "q": "Como a Lambda trata reembolsos?",
@@ -1463,8 +1463,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Local dos dados na UE e LGPD/GDPR: o que verificar",
         "content": "As obrigações de proteção de dados recaem sobre quem decide por que e como os dados pessoais são tratados, não apenas sobre o provedor de GPU. Uma lista de regiões e declarações de segurança ajudam, mas não tornam uma carga de trabalho conforme.",
         "items": [
-          "Verifique onde a instância roda: a RunPod lista 31 regiões, a Lambda tem europe-central-1 (Alemanha), e os hosts da Vast.ai diferem por oferta",
-          "Leia a política de privacidade e os termos do provedor: RunPod e Lambda publicam avisos para usuários do EEE e do Reino Unido",
+          "Verifique onde a instância roda: a Runpod lista 31 regiões, a Lambda tem europe-central-1 (Alemanha), e os hosts da Vast.ai diferem por oferta",
+          "Leia a política de privacidade e os termos do provedor: Runpod e Lambda publicam avisos para usuários do EEE e do Reino Unido",
           "Peça ao provedor, por escrito, um contrato de tratamento de dados e o mecanismo de transferência caso dados saiam da UE",
           "Mantenha dados pessoais longe de hosts que você não consegue avaliar, como ofertas peer-to-peer ou interrompíveis",
           "Registre a escolha do provedor no seu próprio registro de operações de tratamento"
@@ -1489,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "Início rápido: alugue sua primeira GPU",
-        "content": "Estes passos valem para RunPod, Vast.ai e Lambda, com pequenas diferenças.",
+        "content": "Estes passos valem para Runpod, Vast.ai e Lambda, com pequenas diferenças.",
         "numberedItems": [
           "Crie uma conta e adicione uma forma de pagamento ou crédito",
           "Escolha uma GPU e uma região e compare a VRAM com o tamanho do seu modelo",
@@ -1509,10 +1509,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM local vs GPU na nuvem: o que sai mais barato?](/pt/local-llms/local-llm-vs-cloud-gpu-cost) -- horas de equilíbrio e custo por token",
           "[IA Local vs IA na Nuvem: Calculadora de Custo (Montar vs Alugar) 2026](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- informe suas próprias horas, tarifa de energia e preço do hardware",
           "[Quanto custa uma GPU na nuvem por hora em 2026?](/pt/prompt-bites/cloud-gpu-cost-per-hour) -- preços por hora por placa",
-          "[Melhor GPU cloud para fine-tuning de LLMs por menos de $1/hora (2026)](/pt/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- opções de RunPod, Vast.ai e Lambda para fine-tuning com LoRA",
+          "[Melhor GPU cloud para fine-tuning de LLMs por menos de $1/hora (2026)](/pt/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- opções de Runpod, Vast.ai e Lambda para fine-tuning com LoRA",
           "[GPU Cloud com Conformidade 2026: Hetzner vs Scaleway vs OVHcloud](/pt/local-llms/eu-cloud-gpu-gdpr-2026) -- provedores de GPU na nuvem com sede na UE",
           "[GPU vs ChatGPT Plus 2026: quando comprar uma GPU compensa a assinatura](/pt/local-llms/gpu-vs-ai-subscription-roi) -- quando comprar uma GPU compensa uma assinatura",
-          "Hub de provedores: [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), [análise do RunPod](/pt/power-local-llm/runpod-review) e [análise do Vast.ai](/pt/power-local-llm/vast-ai-review)"
+          "Hub de provedores: [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), [análise do Runpod](/pt/power-local-llm/runpod-review) e [análise do Vast.ai](/pt/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -1522,15 +1522,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Qual aluguel de GPU na nuvem é o mais barato para inferência de LLM?",
-            "a": "Em 22 de novembro de 2026, as ofertas interrompíveis da Vast.ai tiveram os menores preços de RTX 4090 entre os três (US$ 0,26–0,60/hora) contra US$ 0,34–0,89/hora na RunPod, e a Lambda não lista RTX 4090. Ofertas interrompíveis podem ser retomadas, então o preço sozinho não decide."
+            "a": "Em 22 de novembro de 2026, as ofertas interrompíveis da Vast.ai tiveram os menores preços de RTX 4090 entre os três (US$ 0,26–0,60/hora) contra US$ 0,34–0,89/hora na Runpod, e a Lambda não lista RTX 4090. Ofertas interrompíveis podem ser retomadas, então o preço sozinho não decide."
           },
           {
             "q": "A RTX 5090 está disponível para alugar?",
-            "a": "Sim. A RunPod a lista a US$ 0,69/hora na Community e US$ 1,39/hora na Secure, e a Vast.ai tinha 44 ofertas sob demanda de uma só GPU em 22 de novembro de 2026. A Lambda não lista RTX 5090. O estoque muda rápido."
+            "a": "Sim. A Runpod a lista a US$ 0,69/hora na Community e US$ 1,39/hora na Secure, e a Vast.ai tinha 44 ofertas sob demanda de uma só GPU em 22 de novembro de 2026. A Lambda não lista RTX 5090. O estoque muda rápido."
           },
           {
             "q": "Como a cobrança difere?",
-            "a": "RunPod e Vast.ai cobram por segundo, e a Lambda em incrementos de um minuto. A Lambda documenta que as instâncias são cobradas enquanto rodam, mesmo que a GPU esteja ociosa."
+            "a": "Runpod e Vast.ai cobram por segundo, e a Lambda em incrementos de um minuto. A Lambda documenta que as instâncias são cobradas enquanto rodam, mesmo que a GPU esteja ociosa."
           },
           {
             "q": "A Lambda tem regiões na UE?",
@@ -1542,7 +1542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Esses provedores publicam atestações de segurança?",
-            "a": "A página de conformidade da RunPod cita certificação ISO/IEC 27001:2022, exames SOC 2 Type II e SOC 3, e programas de HIPAA e GDPR. A página de confiança da Lambda cita atestação SOC 2 Type II e certificações ISO 27001, 27017, 27701 e 22301. Na Vast.ai os hosts variam, então confira cada anúncio. Essas declarações descrevem o provedor, não a conformidade da sua carga de trabalho."
+            "a": "A página de conformidade da Runpod cita certificação ISO/IEC 27001:2022, exames SOC 2 Type II e SOC 3, e programas de HIPAA e GDPR. A página de confiança da Lambda cita atestação SOC 2 Type II e certificações ISO 27001, 27017, 27701 e 22301. Na Vast.ai os hosts variam, então confira cada anúncio. Essas declarações descrevem o provedor, não a conformidade da sua carga de trabalho."
           },
           {
             "q": "Os preços valem também para geração de imagens como Stable Diffusion?",
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Devo alugar ou comprar uma GPU?",
-            "a": "Alugue para picos e testes e considere comprar para uso diário constante. Com os valores de exemplo do [guia de custos](/pt/local-llms/local-llm-vs-cloud-gpu-cost), uma RTX 4090 se paga após cerca de 2.400 horas contra a RunPod Secure Cloud e cerca de 7.200 horas contra a Community Cloud."
+            "a": "Alugue para picos e testes e considere comprar para uso diário constante. Com os valores de exemplo do [guia de custos](/pt/local-llms/local-llm-vs-cloud-gpu-cost), uma RTX 4090 se paga após cerca de 2.400 horas contra a Runpod Secure Cloud e cerca de 7.200 horas contra a Community Cloud."
           }
         ]
       },
@@ -1558,9 +1558,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Preços da RunPod](https://www.runpod.io/pricing), lidos em 22 de novembro de 2026",
-          "[Conformidade da RunPod](https://www.runpod.io/compliance) e [termos de serviço](https://www.runpod.io/legal/terms-of-service), lidos em 22 de novembro de 2026",
-          "[Documentação da RunPod: tipos de Pod](https://docs.runpod.io/pods/overview), lida em 22 de novembro de 2026",
+          "[Preços da Runpod](https://www.runpod.io/pricing), lidos em 22 de novembro de 2026",
+          "[Conformidade da Runpod](https://www.runpod.io/compliance) e [termos de serviço](https://www.runpod.io/legal/terms-of-service), lidos em 22 de novembro de 2026",
+          "[Documentação da Runpod: tipos de Pod](https://docs.runpod.io/pods/overview), lida em 22 de novembro de 2026",
           "[Preços da Lambda](https://lambda.com/pricing), lidos em 22 de novembro de 2026",
           "[Documentação da Lambda: regiões do On-Demand Cloud](https://docs.lambda.ai/public-cloud/on-demand/) e [cobrança](https://docs.lambda.ai/public-cloud/billing/), lidas em 22 de novembro de 2026",
           "[Página de confiança da Lambda](https://lambda.com/trust), lida em 22 de novembro de 2026",
@@ -1570,11 +1570,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   ja: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs：LLM推論向けGPUレンタル比較2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs：LLM推論向けGPUレンタル比較2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-ja.webp",
-    "seoTitle": "GPU料金比較：RunPod・Vast.ai・Lambda",
-    "metaDescription": "RunPod・Vast.ai・Lambda LabsのGPUレンタル料金を比較。RTX 4090・5090・A100・H100の時間単価、課金方式、リージョンを2026年11月22日時点で確認しました。",
-    "intro": "クラウドGPUのレンタルは購入が不要で、秒単位または分単位で課金されます。このガイドでは、2026年11月22日に確認した定価とオファーをもとに、RunPod、Vast.ai、Lambda LabsをLLM推論向けに、料金・課金方式・リージョン・公開されているセキュリティ関連の記載で比較します。プロバイダーの全体像は、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)、[RunPodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)をご覧ください。",
+    "seoTitle": "GPU料金比較：Runpod・Vast.ai・Lambda",
+    "metaDescription": "Runpod・Vast.ai・Lambda LabsのGPUレンタル料金を比較。RTX 4090・5090・A100・H100の時間単価、課金方式、リージョンを2026年11月22日時点で確認しました。",
+    "intro": "クラウドGPUのレンタルは購入が不要で、秒単位または分単位で課金されます。このガイドでは、2026年11月22日に確認した定価とオファーをもとに、Runpod、Vast.ai、Lambda LabsをLLM推論向けに、料金・課金方式・リージョン・公開されているセキュリティ関連の記載で比較します。プロバイダーの全体像は、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)、[Runpodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)をご覧ください。",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -1585,13 +1585,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "RTX 4090はRunPodで$0.34–0.89/時間、Vast.aiの中断可能オファーで$0.26/時間から。Lambdaはデータセンター向けGPUのみです（2026年11月22日）。",
+    "leadAnswerBlock": "RTX 4090はRunpodで$0.34–0.89/時間、Vast.aiの中断可能オファーで$0.26/時間から。Lambdaはデータセンター向けGPUのみです（2026年11月22日）。",
     "quickAnswerTop": {
       "ja": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs：LLM推論に合うクラウドGPUレンタルはどれですか？",
-        "answer": "RunPodはコンシューマー向けとデータセンター向けのGPUをCommunityとSecureの2階層で提供し、Vast.aiは中断可能オファーのあるマーケットプレイスで、Lambdaはデータセンター向けGPUのみを掲載しています。",
+        "question": "Runpod vs Vast.ai vs Lambda Labs：LLM推論に合うクラウドGPUレンタルはどれですか？",
+        "answer": "Runpodはコンシューマー向けとデータセンター向けのGPUをCommunityとSecureの2階層で提供し、Vast.aiは中断可能オファーのあるマーケットプレイスで、Lambdaはデータセンター向けGPUのみを掲載しています。",
         "bullets": [
-          "RunPod：RTX 4090は$0.34–0.89/時間、秒単位課金",
+          "Runpod：RTX 4090は$0.34–0.89/時間、秒単位課金",
           "Vast.ai：RTX 4090は中断可能で$0.26–0.60/時間、秒単位課金",
           "Lambda：H100は$3.79–4.89/時間、分単位課金、RTX 4090とRTX 5090は非掲載"
         ]
@@ -1604,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "2026年11月22日時点で、RunPodはRTX 4090を$0.34–0.89/時間、H100を$1.99–4.39/時間で掲載し、Vast.aiの中断可能なRTX 4090オファーは$0.26–0.60/時間、LambdaはH100を$3.79–4.89/時間で掲載していました。"
+            "text": "2026年11月22日時点で、RunpodはRTX 4090を$0.34–0.89/時間、H100を$1.99–4.39/時間で掲載し、Vast.aiの中断可能なRTX 4090オファーは$0.26–0.60/時間、LambdaはH100を$3.79–4.89/時間で掲載していました。"
           },
           {
             "type": "plain-terms",
@@ -1612,7 +1612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod：RTX 4090は$0.34–0.89/時間",
+          "Runpod：RTX 4090は$0.34–0.89/時間",
           "Vast.ai：RTX 4090は中断可能で$0.26–0.60/時間、オンデマンドで$0.38–2.34/時間",
           "Lambda：H100は$3.79–4.89/時間、コンシューマー向けGPUはなし",
           "料金とオファーは2026年11月22日に確認したもので、予告なく変わります"
@@ -1624,7 +1624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "適したプロバイダーは、価格への許容度、中断への許容度、必要なGPUクラスによって決まります。",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "RTX 4090はCommunity Cloudで$0.34/時間から、Secure Cloud（T3/T4データセンター）で$0.89/時間です。1つの料金表でコンシューマー向けとデータセンター向けのGPUを扱います。"
           },
           {
@@ -1640,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "クイック比較表",
-        "content": "2026年11月22日に確認したGPU1時間あたりの定価です。RunPodはCommunityからSecure Cloudまでの価格、Vast.aiは単一GPUオファーのオンデマンド範囲（括弧内は中断可能の範囲）、Lambdaは単一GPUと8GPU HGXの価格を示します。LambdaにRTX 4090とRTX 5090の掲載はありません。マーケットプレイスのオファーは分単位で変わります。",
+        "content": "2026年11月22日に確認したGPU1時間あたりの定価です。RunpodはCommunityからSecure Cloudまでの価格、Vast.aiは単一GPUオファーのオンデマンド範囲（括弧内は中断可能の範囲）、Lambdaは単一GPUと8GPU HGXの価格を示します。LambdaにRTX 4090とRTX 5090の掲載はありません。マーケットプレイスのオファーは分単位で変わります。",
         "columns": [
           "プロバイダー",
           "RTX 4090",
@@ -1651,7 +1651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "プロバイダー": "[RunPod](https://www.runpod.io/pricing)",
+            "プロバイダー": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "$0.34–0.89/h",
             "RTX 5090": "$0.69–1.39/h",
             "A100 80 GB": "$1.19–2.19/h",
@@ -1693,33 +1693,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "最も重視する条件に合うプロバイダーを選びます。",
         "items": [
           "最安を優先し中断を許容できる：Vast.aiの中断可能オファー",
-          "コンシューマー向けとデータセンター向けGPUを1つの料金表で：RunPod",
+          "コンシューマー向けとデータセンター向けGPUを1つの料金表で：Runpod",
           "分単位課金のデータセンター向けGPU、1インスタンス最大8GPU：Lambda",
-          "中断が許されない：RunPod Secure Cloud、Vast.aiオンデマンド、またはLambda",
-          "EU内のインスタンス：RunPod（リージョンを選択）、Lambda europe-central-1（ドイツ）、またはEUガイドのプロバイダー",
-          "迷う場合：RunPod Community CloudのRTX 4090から始め、自分でトークン毎秒を測定します"
+          "中断が許されない：Runpod Secure Cloud、Vast.aiオンデマンド、またはLambda",
+          "EU内のインスタンス：Runpod（リージョンを選択）、Lambda europe-central-1（ドイツ）、またはEUガイドのプロバイダー",
+          "迷う場合：Runpod Community CloudのRTX 4090から始め、自分でトークン毎秒を測定します"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod：コンシューマー向けとデータセンター向けGPUを1つの表で",
-        "content": "RunPodのPodは2階層です。Community Cloud（ピアツーピアのホスト、利用規約に具体的な稼働率保証なし）とSecure Cloud（T3/T4データセンター）です。",
+        "title": "Runpod：コンシューマー向けとデータセンター向けGPUを1つの表で",
+        "content": "RunpodのPodは2階層です。Community Cloud（ピアツーピアのホスト、利用規約に具体的な稼働率保証なし）とSecure Cloud（T3/T4データセンター）です。",
         "items": [
           "RTX 4090 24 GB：Communityが$0.34/時間、Secureが$0.89/時間",
           "RTX 5090 32 GB：Communityが$0.69/時間、Secureが$1.39/時間",
           "A100 80 GB：PCIeが$1.19–2.09/時間、SXMが$1.39–2.19/時間",
           "H100 80 GB：PCIeが$1.99–2.89/時間、SXMが$2.69–4.39/時間",
           "秒単位課金。料金ページには世界31リージョンが記載されています",
-          "公開されている記載（RunPodのコンプライアンスページ）：ISO/IEC 27001:2022認証、SOC 2 Type IIとSOC 3の審査、HIPAAとGDPRのプログラム"
+          "公開されている記載（Runpodのコンプライアンスページ）：ISO/IEC 27001:2022認証、SOC 2 Type IIとSOC 3の審査、HIPAAとGDPRのプログラム"
         ],
         "faqs": [
           {
-            "q": "RunPodのCommunity CloudとSecure Cloudの違いは何ですか？",
-            "a": "Community Cloudは個々の計算提供者をピアツーピアの仕組みで結び、RunPodの利用規約には具体的な稼働率保証がありません。Secure CloudはT3/T4データセンターで動き、料金は高めで、たとえばRTX 4090では$0.34/時間に対して$0.89/時間です。"
+            "q": "RunpodのCommunity CloudとSecure Cloudの違いは何ですか？",
+            "a": "Community Cloudは個々の計算提供者をピアツーピアの仕組みで結び、Runpodの利用規約には具体的な稼働率保証がありません。Secure CloudはT3/T4データセンターで動き、料金は高めで、たとえばRTX 4090では$0.34/時間に対して$0.89/時間です。"
           },
           {
-            "q": "RunPodは稼働率のSLAを提供していますか？",
-            "a": "料金ページでSLAに裏付けられた稼働率が示されているのはReserved Clustersのみで、Podには記載がありません。頼る前にRunPodへ条件を確認してください。"
+            "q": "Runpodは稼働率のSLAを提供していますか？",
+            "a": "料金ページでSLAに裏付けられた稼働率が示されているのはReserved Clustersのみで、Podには記載がありません。頼る前にRunpodへ条件を確認してください。"
           }
         ]
       },
@@ -1762,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "LambdaはRTX 4090やRTX 5090を提供していますか？",
-            "a": "いいえ。Lambdaの料金ページにはデータセンター向けGPUのみが載っています。コンシューマー向けカードにはRunPodまたはVast.aiを使ってください。"
+            "a": "いいえ。Lambdaの料金ページにはデータセンター向けGPUのみが載っています。コンシューマー向けカードにはRunpodまたはVast.aiを使ってください。"
           },
           {
             "q": "Lambdaの返金はどうなっていますか？",
@@ -1775,8 +1775,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "EU内のデータ所在地とGDPR：確認すべき点",
         "content": "GDPR上の義務は、個人データの処理の目的と手段を決める者にあり、GPUプロバイダーだけにあるわけではありません。リージョン一覧やセキュリティ関連の記載は判断材料になりますが、ワークロードを適合させるものではありません。",
         "items": [
-          "インスタンスの稼働場所を確認します：RunPodは31リージョンを掲載し、Lambdaにはeurope-central-1（ドイツ）があり、Vast.aiのホストはオファーごとに異なります",
-          "プロバイダーのプライバシーポリシーと利用規約を読みます：RunPodとLambdaはどちらもEEAと英国の利用者向けの通知を公開しています",
+          "インスタンスの稼働場所を確認します：Runpodは31リージョンを掲載し、Lambdaにはeurope-central-1（ドイツ）があり、Vast.aiのホストはオファーごとに異なります",
+          "プロバイダーのプライバシーポリシーと利用規約を読みます：RunpodとLambdaはどちらもEEAと英国の利用者向けの通知を公開しています",
           "データがEU外に出る場合に備え、データ処理契約と移転の仕組みを書面でプロバイダーに問い合わせます",
           "個人データは、ピアツーピアや中断可能オファーなど、確認できないホストに置かないでください",
           "プロバイダーの選定を自社の処理活動の記録に残します"
@@ -1801,7 +1801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "クイックスタート：最初のGPUをレンタルする",
-        "content": "この手順は、細かな違いはありますが、RunPod、Vast.ai、Lambdaに共通です。",
+        "content": "この手順は、細かな違いはありますが、Runpod、Vast.ai、Lambdaに共通です。",
         "numberedItems": [
           "アカウントを作成し、支払い方法またはクレジットを追加します",
           "GPUとリージョンを選び、VRAMがモデルのサイズに足りるか確認します",
@@ -1821,10 +1821,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ローカルLLMとクラウドGPU：どちらが安いか](/ja/local-llms/local-llm-vs-cloud-gpu-cost) -- 損益分岐の時間と1トークンあたりの費用",
           "[ローカルAI vs クラウドAI：コスト計算機（購入 vs レンタル）2026年版](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 自分の利用時間・電気料金・ハードウェア価格を入力して計算できます",
           "[2026年、クラウドGPUの時間料金はいくら？](/ja/prompt-bites/cloud-gpu-cost-per-hour) -- カード別の時間単価",
-          "[LLMファインチューニングに最安クラウドGPU（時間1ドル以下、2026年）](/ja/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- LoRAファインチューニング向けのRunPod・Vast.ai・Lambdaの選択肢",
+          "[LLMファインチューニングに最安クラウドGPU（時間1ドル以下、2026年）](/ja/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- LoRAファインチューニング向けのRunpod・Vast.ai・Lambdaの選択肢",
           "[EU GDPR準拠クラウドGPU 2026：Hetzner・Scaleway・OVHcloud比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026) -- EUに拠点を置くGPUクラウドプロバイダー",
           "[GPU vs ChatGPT Plus 2026: GPU購入でサブスク代は回収できるか](/ja/local-llms/gpu-vs-ai-subscription-roi) -- GPU購入でサブスク代を回収できる時期",
-          "プロバイダー総合ガイド：[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)、[RunPodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)"
+          "プロバイダー総合ガイド：[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)、[Runpodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -1834,15 +1834,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "LLM推論に最も安いクラウドGPUレンタルはどれですか？",
-            "a": "2026年11月22日時点では、3社のうち中断可能なVast.aiのオファーが最も安いRTX 4090価格（$0.26–0.60/時間）で、RunPodは$0.34–0.89/時間、LambdaにはRTX 4090の掲載がありません。中断可能オファーは回収されることがあるため、価格だけでは決まりません。"
+            "a": "2026年11月22日時点では、3社のうち中断可能なVast.aiのオファーが最も安いRTX 4090価格（$0.26–0.60/時間）で、Runpodは$0.34–0.89/時間、LambdaにはRTX 4090の掲載がありません。中断可能オファーは回収されることがあるため、価格だけでは決まりません。"
           },
           {
             "q": "RTX 5090はレンタルできますか？",
-            "a": "はい。RunPodはCommunityで$0.69/時間、Secureで$1.39/時間で掲載しており、Vast.aiには2026年11月22日時点で単一GPUのオンデマンドオファーが44件ありました。LambdaにRTX 5090の掲載はありません。在庫は短時間で変わります。"
+            "a": "はい。RunpodはCommunityで$0.69/時間、Secureで$1.39/時間で掲載しており、Vast.aiには2026年11月22日時点で単一GPUのオンデマンドオファーが44件ありました。LambdaにRTX 5090の掲載はありません。在庫は短時間で変わります。"
           },
           {
             "q": "課金方式はどう違いますか？",
-            "a": "RunPodとVast.aiは秒単位、Lambdaは1分刻みで課金します。Lambdaは、GPUがアイドルでもインスタンスの稼働中は課金されると明記しています。"
+            "a": "RunpodとVast.aiは秒単位、Lambdaは1分刻みで課金します。Lambdaは、GPUがアイドルでもインスタンスの稼働中は課金されると明記しています。"
           },
           {
             "q": "LambdaにはEUのリージョンがありますか？",
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "これらのプロバイダーはセキュリティ関連の認証を公開していますか？",
-            "a": "RunPodのコンプライアンスページには、ISO/IEC 27001:2022認証、SOC 2 Type IIとSOC 3の審査、HIPAAとGDPRのプログラムが記載されています。Lambdaのトラストページには、SOC 2 Type II認証とISO 27001・27017・27701・22301の認証が記載されています。Vast.aiはホストごとに異なるため、各掲載を確認してください。これらの記載はプロバイダーについてのもので、ご自身のワークロードの適合を示すものではありません。"
+            "a": "Runpodのコンプライアンスページには、ISO/IEC 27001:2022認証、SOC 2 Type IIとSOC 3の審査、HIPAAとGDPRのプログラムが記載されています。Lambdaのトラストページには、SOC 2 Type II認証とISO 27001・27017・27701・22301の認証が記載されています。Vast.aiはホストごとに異なるため、各掲載を確認してください。これらの記載はプロバイダーについてのもので、ご自身のワークロードの適合を示すものではありません。"
           },
           {
             "q": "料金はStable Diffusionなどの画像生成にも当てはまりますか？",
@@ -1862,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "GPUはレンタルと購入のどちらがよいですか？",
-            "a": "ピークやテストにはレンタル、毎日安定して使う場合は購入を検討してください。[コストガイド](/ja/local-llms/local-llm-vs-cloud-gpu-cost)の例の前提では、RTX 4090はRunPod Secure Cloudとの比較で約2,400時間、Community Cloudとの比較で約7,200時間で元が取れます。"
+            "a": "ピークやテストにはレンタル、毎日安定して使う場合は購入を検討してください。[コストガイド](/ja/local-llms/local-llm-vs-cloud-gpu-cost)の例の前提では、RTX 4090はRunpod Secure Cloudとの比較で約2,400時間、Community Cloudとの比較で約7,200時間で元が取れます。"
           }
         ]
       },
@@ -1870,9 +1870,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[RunPodの料金](https://www.runpod.io/pricing)（2026年11月22日確認）",
-          "[RunPodのコンプライアンス](https://www.runpod.io/compliance)と[利用規約](https://www.runpod.io/legal/terms-of-service)（2026年11月22日確認）",
-          "[RunPodドキュメント：Podの種類](https://docs.runpod.io/pods/overview)（2026年11月22日確認）",
+          "[Runpodの料金](https://www.runpod.io/pricing)（2026年11月22日確認）",
+          "[Runpodのコンプライアンス](https://www.runpod.io/compliance)と[利用規約](https://www.runpod.io/legal/terms-of-service)（2026年11月22日確認）",
+          "[Runpodドキュメント：Podの種類](https://docs.runpod.io/pods/overview)（2026年11月22日確認）",
           "[Lambdaの料金](https://lambda.com/pricing)（2026年11月22日確認）",
           "[Lambdaドキュメント：On-Demand Cloudのリージョン](https://docs.lambda.ai/public-cloud/on-demand/)と[課金](https://docs.lambda.ai/public-cloud/billing/)（2026年11月22日確認）",
           "[Lambdaのトラストページ](https://lambda.com/trust)（2026年11月22日確認）",
@@ -1882,11 +1882,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   zh: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs：LLM推理云GPU租赁对比2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs：LLM推理云GPU租赁对比2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-zh.webp",
-    "seoTitle": "RunPod、Vast.ai、Lambda GPU租赁价格对比",
-    "metaDescription": "对比RunPod、Vast.ai和Lambda Labs用于LLM推理的GPU租赁价格：RTX 4090、5090、A100、H100每小时价格、计费方式与区域，数据读取于2026年11月22日。",
-    "intro": "租用云GPU无需购买硬件，按秒或按分钟计费。本指南基于2026年11月22日读取的标价和报价，从价格、计费方式、区域和已公开的安全声明几个方面，对比RunPod、Vast.ai和Lambda Labs用于LLM推理的情况。完整的提供商总览请见[最佳云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)，以及[RunPod评测](/zh/power-local-llm/runpod-review)和[Vast.ai评测](/zh/power-local-llm/vast-ai-review)。",
+    "seoTitle": "Runpod、Vast.ai、Lambda GPU租赁价格对比",
+    "metaDescription": "对比Runpod、Vast.ai和Lambda Labs用于LLM推理的GPU租赁价格：RTX 4090、5090、A100、H100每小时价格、计费方式与区域，数据读取于2026年11月22日。",
+    "intro": "租用云GPU无需购买硬件，按秒或按分钟计费。本指南基于2026年11月22日读取的标价和报价，从价格、计费方式、区域和已公开的安全声明几个方面，对比Runpod、Vast.ai和Lambda Labs用于LLM推理的情况。完整的提供商总览请见[最佳云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)，以及[Runpod评测](/zh/power-local-llm/runpod-review)和[Vast.ai评测](/zh/power-local-llm/vast-ai-review)。",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -1897,13 +1897,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "RTX 4090在RunPod为$0.34–0.89/小时，在Vast.ai可中断实例低至$0.26/小时；Lambda只列数据中心GPU（2026年11月22日）。",
+    "leadAnswerBlock": "RTX 4090在Runpod为$0.34–0.89/小时，在Vast.ai可中断实例低至$0.26/小时；Lambda只列数据中心GPU（2026年11月22日）。",
     "quickAnswerTop": {
       "zh": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs：哪个云GPU租赁适合LLM推理？",
-        "answer": "RunPod在Community和Secure两档中同时列出消费级与数据中心GPU，Vast.ai是带可中断报价的市场，Lambda只列数据中心GPU。",
+        "question": "Runpod vs Vast.ai vs Lambda Labs：哪个云GPU租赁适合LLM推理？",
+        "answer": "Runpod在Community和Secure两档中同时列出消费级与数据中心GPU，Vast.ai是带可中断报价的市场，Lambda只列数据中心GPU。",
         "bullets": [
-          "RunPod：RTX 4090为$0.34–0.89/小时，按秒计费",
+          "Runpod：RTX 4090为$0.34–0.89/小时，按秒计费",
           "Vast.ai：RTX 4090可中断为$0.26–0.60/小时，按秒计费",
           "Lambda：H100为$3.79–4.89/小时，按分钟计费，不提供RTX 4090和RTX 5090"
         ]
@@ -1916,7 +1916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "2026年11月22日，RunPod列出的RTX 4090为$0.34–0.89/小时、H100为$1.99–4.39/小时，Vast.ai可中断的RTX 4090报价为$0.26–0.60/小时，Lambda列出的H100为$3.79–4.89/小时。"
+            "text": "2026年11月22日，Runpod列出的RTX 4090为$0.34–0.89/小时、H100为$1.99–4.39/小时，Vast.ai可中断的RTX 4090报价为$0.26–0.60/小时，Lambda列出的H100为$3.79–4.89/小时。"
           },
           {
             "type": "plain-terms",
@@ -1924,7 +1924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod：RTX 4090为$0.34–0.89/小时",
+          "Runpod：RTX 4090为$0.34–0.89/小时",
           "Vast.ai：RTX 4090可中断为$0.26–0.60/小时，按需为$0.38–2.34/小时",
           "Lambda：H100为$3.79–4.89/小时，不提供消费级GPU",
           "价格和报价读取于2026年11月22日，可能随时变化"
@@ -1936,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "合适的服务商取决于你对价格的敏感度、对中断的容忍度以及所需的GPU级别。",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "RTX 4090在Community Cloud起价$0.34/小时，在Secure Cloud（T3/T4数据中心）为$0.89/小时；一份价目表同时涵盖消费级和数据中心GPU。"
           },
           {
@@ -1952,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "快速对比表",
-        "content": "每GPU小时的标价，读取于2026年11月22日。RunPod显示从Community到Secure Cloud的价格；Vast.ai显示单GPU报价的按需范围，方括号内为可中断范围；Lambda显示单GPU和8-GPU HGX的价格，且不提供RTX 4090和RTX 5090。市场报价每分钟都在变化。",
+        "content": "每GPU小时的标价，读取于2026年11月22日。Runpod显示从Community到Secure Cloud的价格；Vast.ai显示单GPU报价的按需范围，方括号内为可中断范围；Lambda显示单GPU和8-GPU HGX的价格，且不提供RTX 4090和RTX 5090。市场报价每分钟都在变化。",
         "columns": [
           "服务商",
           "RTX 4090",
@@ -1963,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "服务商": "[RunPod](https://www.runpod.io/pricing)",
+            "服务商": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "$0.34–0.89/h",
             "RTX 5090": "$0.69–1.39/h",
             "A100 80 GB": "$1.19–2.19/h",
@@ -2005,33 +2005,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "把你最看重的条件对应到一个服务商。",
         "items": [
           "价格最低且能接受中断：Vast.ai的可中断报价",
-          "一份价目表同时涵盖消费级和数据中心GPU：RunPod",
+          "一份价目表同时涵盖消费级和数据中心GPU：Runpod",
           "按分钟计费的数据中心GPU，单实例最多8块GPU：Lambda",
-          "不允许中断：RunPod Secure Cloud、Vast.ai按需或Lambda",
-          "实例位于欧盟：RunPod（选择区域）、Lambda europe-central-1（德国）或欧盟指南中的服务商",
-          "拿不准：先在RunPod Community Cloud上用RTX 4090，并测出自己的每秒token数"
+          "不允许中断：Runpod Secure Cloud、Vast.ai按需或Lambda",
+          "实例位于欧盟：Runpod（选择区域）、Lambda europe-central-1（德国）或欧盟指南中的服务商",
+          "拿不准：先在Runpod Community Cloud上用RTX 4090，并测出自己的每秒token数"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod：一份价目表涵盖消费级与数据中心GPU",
-        "content": "RunPod的Pod分两档：Community Cloud（点对点主机，条款中没有具体的可用性保证）和Secure Cloud（T3/T4数据中心）。",
+        "title": "Runpod：一份价目表涵盖消费级与数据中心GPU",
+        "content": "Runpod的Pod分两档：Community Cloud（点对点主机，条款中没有具体的可用性保证）和Secure Cloud（T3/T4数据中心）。",
         "items": [
           "RTX 4090 24 GB：Community为$0.34/小时，Secure为$0.89/小时",
           "RTX 5090 32 GB：Community为$0.69/小时，Secure为$1.39/小时",
           "A100 80 GB：PCIe为$1.19–2.09/小时，SXM为$1.39–2.19/小时",
           "H100 80 GB：PCIe为$1.99–2.89/小时，SXM为$2.69–4.39/小时",
           "按秒计费；价格页列出31个全球区域",
-          "已公开的声明（RunPod合规页面）：ISO/IEC 27001:2022认证、SOC 2 Type II和SOC 3审查、HIPAA和GDPR计划"
+          "已公开的声明（Runpod合规页面）：ISO/IEC 27001:2022认证、SOC 2 Type II和SOC 3审查、HIPAA和GDPR计划"
         ],
         "faqs": [
           {
-            "q": "RunPod的Community Cloud和Secure Cloud有什么区别？",
-            "a": "Community Cloud通过点对点系统连接个人算力提供方，RunPod的条款没有为它给出具体的可用性保证。Secure Cloud运行在T3/T4数据中心，价格更高，例如RTX 4090为$0.89/小时，而不是$0.34/小时。"
+            "q": "Runpod的Community Cloud和Secure Cloud有什么区别？",
+            "a": "Community Cloud通过点对点系统连接个人算力提供方，Runpod的条款没有为它给出具体的可用性保证。Secure Cloud运行在T3/T4数据中心，价格更高，例如RTX 4090为$0.89/小时，而不是$0.34/小时。"
           },
           {
-            "q": "RunPod提供可用性SLA吗？",
-            "a": "价格页只为Reserved Clusters列出有SLA支撑的可用性，Pod没有。依赖SLA之前，请先向RunPod确认条款。"
+            "q": "Runpod提供可用性SLA吗？",
+            "a": "价格页只为Reserved Clusters列出有SLA支撑的可用性，Pod没有。依赖SLA之前，请先向Runpod确认条款。"
           }
         ]
       },
@@ -2074,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Lambda提供RTX 4090或RTX 5090吗？",
-            "a": "不提供。Lambda的价格页只列数据中心GPU。需要消费级显卡请使用RunPod或Vast.ai。"
+            "a": "不提供。Lambda的价格页只列数据中心GPU。需要消费级显卡请使用Runpod或Vast.ai。"
           },
           {
             "q": "Lambda如何处理退款？",
@@ -2087,8 +2087,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "欧盟数据位置与GDPR：需要核对什么",
         "content": "GDPR义务由决定个人数据处理目的和方式的一方承担，而不只是GPU服务商。区域列表和安全声明有参考价值，但不会使一个工作负载自动合规。",
         "items": [
-          "核对实例运行的位置：RunPod列出31个区域，Lambda有europe-central-1（德国），Vast.ai的主机因报价而异",
-          "阅读服务商的隐私政策和条款：RunPod和Lambda都为欧洲经济区和英国用户发布了通知",
+          "核对实例运行的位置：Runpod列出31个区域，Lambda有europe-central-1（德国），Vast.ai的主机因报价而异",
+          "阅读服务商的隐私政策和条款：Runpod和Lambda都为欧洲经济区和英国用户发布了通知",
           "书面向服务商索取数据处理协议，以及数据离开欧盟时采用的传输机制",
           "不要把个人数据放在你无法核实的主机上，例如点对点或可中断报价",
           "把你对服务商的选择记录在自己的处理活动记录中"
@@ -2113,7 +2113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "快速开始：租用你的第一块GPU",
-        "content": "这些步骤适用于RunPod、Vast.ai和Lambda，细节略有差异。",
+        "content": "这些步骤适用于Runpod、Vast.ai和Lambda，细节略有差异。",
         "numberedItems": [
           "创建账户并添加支付方式或充值",
           "选择GPU和区域，并核对显存是否满足模型大小",
@@ -2133,10 +2133,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[本地LLM与云GPU：哪个更便宜？](/zh/local-llms/local-llm-vs-cloud-gpu-cost) -- 盈亏平衡小时数与每token成本",
           "[本地AI vs 云端AI：成本计算器（自建 vs 租用）2026](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 代入你自己的使用时长、电费和硬件价格",
           "[2026年云GPU每小时多少钱？](/zh/prompt-bites/cloud-gpu-cost-per-hour) -- 按显卡型号的每小时价格",
-          "[2026年最便宜LLM微调云GPU（每小时不到1美元）](/zh/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- 适用于LoRA微调的RunPod、Vast.ai和Lambda方案",
+          "[2026年最便宜LLM微调云GPU（每小时不到1美元）](/zh/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- 适用于LoRA微调的Runpod、Vast.ai和Lambda方案",
           "[2026欧盟GDPR合规云GPU指南：Hetzner、Scaleway、OVHcloud对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026) -- 欧盟本地的GPU云服务商",
           "[GPU vs ChatGPT Plus 2026:买GPU何时能收回订阅成本](/zh/local-llms/gpu-vs-ai-subscription-roi) -- 购买GPU何时能收回订阅成本",
-          "提供商总览：[最佳云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)、[RunPod评测](/zh/power-local-llm/runpod-review)和[Vast.ai评测](/zh/power-local-llm/vast-ai-review)"
+          "提供商总览：[最佳云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)、[Runpod评测](/zh/power-local-llm/runpod-review)和[Vast.ai评测](/zh/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -2146,15 +2146,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "哪个云GPU租赁对LLM推理最便宜？",
-            "a": "2026年11月22日，三者中Vast.ai的可中断报价RTX 4090价格最低（$0.26–0.60/小时），RunPod为$0.34–0.89/小时，Lambda没有列出RTX 4090。可中断报价可能被收回，所以不能只看价格。"
+            "a": "2026年11月22日，三者中Vast.ai的可中断报价RTX 4090价格最低（$0.26–0.60/小时），Runpod为$0.34–0.89/小时，Lambda没有列出RTX 4090。可中断报价可能被收回，所以不能只看价格。"
           },
           {
             "q": "RTX 5090可以租用吗？",
-            "a": "可以。RunPod列出的价格为Community $0.69/小时、Secure $1.39/小时，Vast.ai在2026年11月22日有44条单GPU按需报价。Lambda没有列出RTX 5090。库存变化很快。"
+            "a": "可以。Runpod列出的价格为Community $0.69/小时、Secure $1.39/小时，Vast.ai在2026年11月22日有44条单GPU按需报价。Lambda没有列出RTX 5090。库存变化很快。"
           },
           {
             "q": "计费方式有什么不同？",
-            "a": "RunPod和Vast.ai按秒计费，Lambda按1分钟为单位计费。Lambda说明，实例运行期间即计费，即使GPU处于空闲。"
+            "a": "Runpod和Vast.ai按秒计费，Lambda按1分钟为单位计费。Lambda说明，实例运行期间即计费，即使GPU处于空闲。"
           },
           {
             "q": "Lambda有欧盟区域吗？",
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "这些服务商公开了安全认证吗？",
-            "a": "RunPod的合规页面列出ISO/IEC 27001:2022认证、SOC 2 Type II和SOC 3审查，以及HIPAA和GDPR计划。Lambda的信任页面列出SOC 2 Type II认证以及ISO 27001、27017、27701和22301认证。Vast.ai的主机各不相同，请逐条查看。这些声明描述的是服务商，不代表你的工作负载合规。"
+            "a": "Runpod的合规页面列出ISO/IEC 27001:2022认证、SOC 2 Type II和SOC 3审查，以及HIPAA和GDPR计划。Lambda的信任页面列出SOC 2 Type II认证以及ISO 27001、27017、27701和22301认证。Vast.ai的主机各不相同，请逐条查看。这些声明描述的是服务商，不代表你的工作负载合规。"
           },
           {
             "q": "这些价格也适用于Stable Diffusion等图像生成吗？",
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "我该租GPU还是买GPU？",
-            "a": "高峰和测试阶段可以租用，每天稳定使用时可以考虑购买。按[成本指南](/zh/local-llms/local-llm-vs-cloud-gpu-cost)中的示例输入，RTX 4090相对RunPod Secure Cloud约2,400小时回本，相对Community Cloud约7,200小时回本。"
+            "a": "高峰和测试阶段可以租用，每天稳定使用时可以考虑购买。按[成本指南](/zh/local-llms/local-llm-vs-cloud-gpu-cost)中的示例输入，RTX 4090相对Runpod Secure Cloud约2,400小时回本，相对Community Cloud约7,200小时回本。"
           }
         ]
       },
@@ -2182,9 +2182,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "来源",
         "items": [
-          "[RunPod价格](https://www.runpod.io/pricing)，读取于2026年11月22日",
-          "[RunPod合规](https://www.runpod.io/compliance)和[服务条款](https://www.runpod.io/legal/terms-of-service)，读取于2026年11月22日",
-          "[RunPod文档：Pod类型](https://docs.runpod.io/pods/overview)，读取于2026年11月22日",
+          "[Runpod价格](https://www.runpod.io/pricing)，读取于2026年11月22日",
+          "[Runpod合规](https://www.runpod.io/compliance)和[服务条款](https://www.runpod.io/legal/terms-of-service)，读取于2026年11月22日",
+          "[Runpod文档：Pod类型](https://docs.runpod.io/pods/overview)，读取于2026年11月22日",
           "[Lambda价格](https://lambda.com/pricing)，读取于2026年11月22日",
           "[Lambda文档：On-Demand Cloud区域](https://docs.lambda.ai/public-cloud/on-demand/)和[计费](https://docs.lambda.ai/public-cloud/billing/)，读取于2026年11月22日",
           "[Lambda信任页面](https://lambda.com/trust)，读取于2026年11月22日",
@@ -2194,11 +2194,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   ar: {
-    "title": "مقارنة ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩ 2026",
+    "title": "مقارنة ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩ 2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-ar.webp",
-    "seoTitle": "أسعار ⁨GPU⁩ السحابية: ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda⁩",
-    "metaDescription": "مقارنة ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩: أسعار الساعة لبطاقات ⁨RTX 4090⁩ و⁨A100⁩ و⁨H100⁩ والفوترة والمناطق، 22 نوفمبر 2026.",
-    "intro": "استئجار ⁨GPU⁩ سحابية لا يتطلب شراءً ويُحاسَب بالثانية أو بالدقيقة. يقارن هذا الدليل ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩ من حيث السعر والفوترة والمناطق وبيانات الأمان المنشورة، اعتماداً على أسعار القوائم والعروض المقروءة في 22 نوفمبر 2026. للاطلاع على المركز الكامل للمزودين، راجع [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) و[مراجعة RunPod](/ar/power-local-llm/runpod-review) و[مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).",
+    "seoTitle": "أسعار ⁨GPU⁩ السحابية: ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda⁩",
+    "metaDescription": "مقارنة ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩: أسعار الساعة لبطاقات ⁨RTX 4090⁩ و⁨A100⁩ و⁨H100⁩ والفوترة والمناطق، 22 نوفمبر 2026.",
+    "intro": "استئجار ⁨GPU⁩ سحابية لا يتطلب شراءً ويُحاسَب بالثانية أو بالدقيقة. يقارن هذا الدليل ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩ من حيث السعر والفوترة والمناطق وبيانات الأمان المنشورة، اعتماداً على أسعار القوائم والعروض المقروءة في 22 نوفمبر 2026. للاطلاع على المركز الكامل للمزودين، راجع [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) و[مراجعة Runpod](/ar/power-local-llm/runpod-review) و[مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -2209,13 +2209,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "تكلّف ⁨RTX 4090⁩ ما بين ⁨$0.34⁩ و⁨$0.89⁩ في الساعة لدى ⁨RunPod⁩، وتبدأ من ⁨$0.26⁩ لدى ⁨Vast.ai⁩ بعروض قابلة للمقاطعة؛ أما ⁨Lambda⁩ فتدرج ⁨GPU⁩ مراكز البيانات فقط (22 نوفمبر 2026).",
+    "leadAnswerBlock": "تكلّف ⁨RTX 4090⁩ ما بين ⁨$0.34⁩ و⁨$0.89⁩ في الساعة لدى ⁨Runpod⁩، وتبدأ من ⁨$0.26⁩ لدى ⁨Vast.ai⁩ بعروض قابلة للمقاطعة؛ أما ⁨Lambda⁩ فتدرج ⁨GPU⁩ مراكز البيانات فقط (22 نوفمبر 2026).",
     "quickAnswerTop": {
       "ar": {
-        "question": "⁨RunPod⁩ مقابل ⁨Vast.ai⁩ مقابل ⁨Lambda Labs⁩: أي استئجار ⁨GPU⁩ سحابية يناسب استدلال ⁨LLM⁩؟",
-        "answer": "تدرج ⁨RunPod⁩ ⁨GPU⁩ للمستهلكين ولمراكز البيانات في مستويين ⁨Community⁩ و⁨Secure⁩، و⁨Vast.ai⁩ سوق بعروض قابلة للمقاطعة، و⁨Lambda⁩ تدرج ⁨GPU⁩ مراكز البيانات فقط.",
+        "question": "⁨Runpod⁩ مقابل ⁨Vast.ai⁩ مقابل ⁨Lambda Labs⁩: أي استئجار ⁨GPU⁩ سحابية يناسب استدلال ⁨LLM⁩؟",
+        "answer": "تدرج ⁨Runpod⁩ ⁨GPU⁩ للمستهلكين ولمراكز البيانات في مستويين ⁨Community⁩ و⁨Secure⁩، و⁨Vast.ai⁩ سوق بعروض قابلة للمقاطعة، و⁨Lambda⁩ تدرج ⁨GPU⁩ مراكز البيانات فقط.",
         "bullets": [
-          "⁨RunPod⁩: ⁨RTX 4090⁩ بسعر ⁨$0.34–0.89⁩ في الساعة، بالفوترة بالثانية",
+          "⁨Runpod⁩: ⁨RTX 4090⁩ بسعر ⁨$0.34–0.89⁩ في الساعة، بالفوترة بالثانية",
           "⁨Vast.ai⁩: ⁨RTX 4090⁩ قابلة للمقاطعة بسعر ⁨$0.26–0.60⁩ في الساعة، بالفوترة بالثانية",
           "⁨Lambda⁩: ⁨H100⁩ بسعر ⁨$3.79–4.89⁩ في الساعة، بالفوترة بالدقيقة، دون ⁨RTX 4090⁩ أو ⁨RTX 5090⁩"
         ]
@@ -2228,7 +2228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "في 22 نوفمبر 2026 أدرجت ⁨RunPod⁩ بطاقة ⁨RTX 4090⁩ بسعر ⁨$0.34–0.89⁩ في الساعة و⁨H100⁩ بسعر ⁨$1.99–4.39⁩، وتراوحت عروض ⁨RTX 4090⁩ القابلة للمقاطعة لدى ⁨Vast.ai⁩ بين ⁨$0.26⁩ و⁨$0.60⁩، وأدرجت ⁨Lambda⁩ بطاقات ⁨H100⁩ بسعر ⁨$3.79–4.89⁩ في الساعة."
+            "text": "في 22 نوفمبر 2026 أدرجت ⁨Runpod⁩ بطاقة ⁨RTX 4090⁩ بسعر ⁨$0.34–0.89⁩ في الساعة و⁨H100⁩ بسعر ⁨$1.99–4.39⁩، وتراوحت عروض ⁨RTX 4090⁩ القابلة للمقاطعة لدى ⁨Vast.ai⁩ بين ⁨$0.26⁩ و⁨$0.60⁩، وأدرجت ⁨Lambda⁩ بطاقات ⁨H100⁩ بسعر ⁨$3.79–4.89⁩ في الساعة."
           },
           {
             "type": "plain-terms",
@@ -2236,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "⁨RunPod⁩: ⁨RTX 4090⁩ بسعر ⁨$0.34–0.89⁩ في الساعة",
+          "⁨Runpod⁩: ⁨RTX 4090⁩ بسعر ⁨$0.34–0.89⁩ في الساعة",
           "⁨Vast.ai⁩: ⁨RTX 4090⁩ قابلة للمقاطعة ⁨$0.26–0.60⁩ وعند الطلب ⁨$0.38–2.34⁩ في الساعة",
           "⁨Lambda⁩: ⁨H100⁩ بسعر ⁨$3.79–4.89⁩ في الساعة ولا بطاقات للمستهلكين",
           "الأسعار والعروض مقروءة في 22 نوفمبر 2026 وتتغير دون إشعار"
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "يعتمد المزوّد المناسب على حساسيتك للسعر وتحمّلك للمقاطعة وفئة ⁨GPU⁩ التي تحتاجها.",
         "callouts": [
           {
-            "type": "⁨RunPod⁩",
+            "type": "⁨Runpod⁩",
             "text": "⁨RTX 4090⁩ من ⁨$0.34⁩ في الساعة في ⁨Community Cloud⁩ و⁨$0.89⁩ في ⁨Secure Cloud⁩ (مراكز بيانات ⁨T3/T4⁩)؛ قائمة أسعار واحدة تشمل ⁨GPU⁩ المستهلكين ومراكز البيانات."
           },
           {
@@ -2264,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "جدول مقارنة سريع",
-        "content": "أسعار القوائم لكل ساعة ⁨GPU⁩، مقروءة في 22 نوفمبر 2026. تعرض ⁨RunPod⁩ الأسعار من ⁨Community⁩ إلى ⁨Secure Cloud⁩. وتعرض ⁨Vast.ai⁩ نطاق عروض ⁨GPU⁩ الواحدة عند الطلب، ونطاق القابل للمقاطعة بين قوسين مربعين. وتعرض ⁨Lambda⁩ أسعار ⁨GPU⁩ الواحدة و⁨HGX⁩ بثماني ⁨GPU⁩ ولا تدرج ⁨RTX 4090⁩ أو ⁨RTX 5090⁩. تتغير عروض السوق كل دقيقة.",
+        "content": "أسعار القوائم لكل ساعة ⁨GPU⁩، مقروءة في 22 نوفمبر 2026. تعرض ⁨Runpod⁩ الأسعار من ⁨Community⁩ إلى ⁨Secure Cloud⁩. وتعرض ⁨Vast.ai⁩ نطاق عروض ⁨GPU⁩ الواحدة عند الطلب، ونطاق القابل للمقاطعة بين قوسين مربعين. وتعرض ⁨Lambda⁩ أسعار ⁨GPU⁩ الواحدة و⁨HGX⁩ بثماني ⁨GPU⁩ ولا تدرج ⁨RTX 4090⁩ أو ⁨RTX 5090⁩. تتغير عروض السوق كل دقيقة.",
         "columns": [
           "المزوّد",
           "⁨RTX 4090⁩",
@@ -2275,7 +2275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "المزوّد": "[RunPod](https://www.runpod.io/pricing)",
+            "المزوّد": "[Runpod](https://www.runpod.io/pricing)",
             "⁨RTX 4090⁩": "⁨$0.34–0.89⁩/ساعة",
             "⁨RTX 5090⁩": "⁨$0.69–1.39⁩/ساعة",
             "⁨A100 80 GB⁩": "⁨$1.19–2.19⁩/ساعة",
@@ -2317,33 +2317,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "طابق قيدك الأهم مع مزوّد.",
         "items": [
           "أقل سعر ويمكنك تحمّل المقاطعة: عروض ⁨Vast.ai⁩ القابلة للمقاطعة",
-          "قائمة أسعار واحدة تجمع ⁨GPU⁩ المستهلكين ومراكز البيانات: ⁨RunPod⁩",
+          "قائمة أسعار واحدة تجمع ⁨GPU⁩ المستهلكين ومراكز البيانات: ⁨Runpod⁩",
           "⁨GPU⁩ مراكز بيانات بالفوترة بالدقيقة حتى 8 ⁨GPU⁩ للمثيل: ⁨Lambda⁩",
-          "لا مقاطعة مقبولة: ⁨RunPod Secure Cloud⁩ أو ⁨Vast.ai⁩ عند الطلب أو ⁨Lambda⁩",
-          "مثيل داخل الاتحاد الأوروبي: ⁨RunPod⁩ (اختر منطقة) أو ⁨Lambda⁩ في ⁨europe-central-1⁩ (ألمانيا) أو مزوّدو دليل الاتحاد الأوروبي",
-          "إن لم تكن متأكداً: ابدأ بـ⁨RTX 4090⁩ على ⁨RunPod Community Cloud⁩ وقِس عدد ⁨token⁩ في الثانية بنفسك"
+          "لا مقاطعة مقبولة: ⁨Runpod Secure Cloud⁩ أو ⁨Vast.ai⁩ عند الطلب أو ⁨Lambda⁩",
+          "مثيل داخل الاتحاد الأوروبي: ⁨Runpod⁩ (اختر منطقة) أو ⁨Lambda⁩ في ⁨europe-central-1⁩ (ألمانيا) أو مزوّدو دليل الاتحاد الأوروبي",
+          "إن لم تكن متأكداً: ابدأ بـ⁨RTX 4090⁩ على ⁨Runpod Community Cloud⁩ وقِس عدد ⁨token⁩ في الثانية بنفسك"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "⁨RunPod⁩: ⁨GPU⁩ للمستهلكين ومراكز البيانات في قائمة واحدة",
-        "content": "تقدّم ⁨RunPod⁩ ⁨Pod⁩ في مستويين: ⁨Community Cloud⁩ (مضيفون من نظير إلى نظير، دون ضمان توافر محدد في الشروط) و⁨Secure Cloud⁩ (مراكز بيانات ⁨T3/T4⁩).",
+        "title": "⁨Runpod⁩: ⁨GPU⁩ للمستهلكين ومراكز البيانات في قائمة واحدة",
+        "content": "تقدّم ⁨Runpod⁩ ⁨Pod⁩ في مستويين: ⁨Community Cloud⁩ (مضيفون من نظير إلى نظير، دون ضمان توافر محدد في الشروط) و⁨Secure Cloud⁩ (مراكز بيانات ⁨T3/T4⁩).",
         "items": [
           "⁨RTX 4090 24 GB⁩: ⁨$0.34⁩ في الساعة ⁨Community⁩ و⁨$0.89⁩ ⁨Secure⁩",
           "⁨RTX 5090 32 GB⁩: ⁨$0.69⁩ في الساعة ⁨Community⁩ و⁨$1.39⁩ ⁨Secure⁩",
           "⁨A100 80 GB⁩: ⁨PCIe⁩ من ⁨$1.19⁩ إلى ⁨$2.09⁩ في الساعة، و⁨SXM⁩ من ⁨$1.39⁩ إلى ⁨$2.19⁩",
           "⁨H100 80 GB⁩: ⁨PCIe⁩ من ⁨$1.99⁩ إلى ⁨$2.89⁩ في الساعة، و⁨SXM⁩ من ⁨$2.69⁩ إلى ⁨$4.39⁩",
           "الفوترة بالثانية؛ وتذكر صفحة الأسعار 31 منطقة عالمية",
-          "بيانات منشورة (صفحة الامتثال لدى ⁨RunPod⁩): شهادة ⁨ISO/IEC 27001:2022⁩ وفحوص ⁨SOC 2 Type II⁩ و⁨SOC 3⁩ وبرنامجا ⁨HIPAA⁩ و⁨GDPR⁩"
+          "بيانات منشورة (صفحة الامتثال لدى ⁨Runpod⁩): شهادة ⁨ISO/IEC 27001:2022⁩ وفحوص ⁨SOC 2 Type II⁩ و⁨SOC 3⁩ وبرنامجا ⁨HIPAA⁩ و⁨GDPR⁩"
         ],
         "faqs": [
           {
-            "q": "ما الفرق بين ⁨RunPod Community Cloud⁩ و⁨Secure Cloud⁩؟",
-            "a": "تربط ⁨Community Cloud⁩ مزوّدي حوسبة أفراداً عبر نظام من نظير إلى نظير، ولا تتضمن شروط ⁨RunPod⁩ ضماناً محدداً للتوافر لها. تعمل ⁨Secure Cloud⁩ في مراكز بيانات ⁨T3/T4⁩ وتكلّف أكثر، مثلاً ⁨$0.89⁩ في الساعة بدلاً من ⁨$0.34⁩ لبطاقة ⁨RTX 4090⁩."
+            "q": "ما الفرق بين ⁨Runpod Community Cloud⁩ و⁨Secure Cloud⁩؟",
+            "a": "تربط ⁨Community Cloud⁩ مزوّدي حوسبة أفراداً عبر نظام من نظير إلى نظير، ولا تتضمن شروط ⁨Runpod⁩ ضماناً محدداً للتوافر لها. تعمل ⁨Secure Cloud⁩ في مراكز بيانات ⁨T3/T4⁩ وتكلّف أكثر، مثلاً ⁨$0.89⁩ في الساعة بدلاً من ⁨$0.34⁩ لبطاقة ⁨RTX 4090⁩."
           },
           {
-            "q": "هل تقدّم ⁨RunPod⁩ اتفاقية مستوى خدمة للتوافر؟",
-            "a": "تذكر صفحة الأسعار توافراً مدعوماً باتفاقية مستوى خدمة لـ⁨Reserved Clusters⁩ فقط، ولا تذكر شيئاً لـ⁨Pod⁩. اطلب الشروط من ⁨RunPod⁩ قبل أن تعتمد على اتفاقية."
+            "q": "هل تقدّم ⁨Runpod⁩ اتفاقية مستوى خدمة للتوافر؟",
+            "a": "تذكر صفحة الأسعار توافراً مدعوماً باتفاقية مستوى خدمة لـ⁨Reserved Clusters⁩ فقط، ولا تذكر شيئاً لـ⁨Pod⁩. اطلب الشروط من ⁨Runpod⁩ قبل أن تعتمد على اتفاقية."
           }
         ]
       },
@@ -2386,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل تقدّم ⁨Lambda⁩ ⁨RTX 4090⁩ أو ⁨RTX 5090⁩؟",
-            "a": "لا. تدرج صفحة أسعار ⁨Lambda⁩ ⁨GPU⁩ مراكز البيانات فقط. لبطاقات المستهلكين استخدم ⁨RunPod⁩ أو ⁨Vast.ai⁩."
+            "a": "لا. تدرج صفحة أسعار ⁨Lambda⁩ ⁨GPU⁩ مراكز البيانات فقط. لبطاقات المستهلكين استخدم ⁨Runpod⁩ أو ⁨Vast.ai⁩."
           },
           {
             "q": "كيف تتعامل ⁨Lambda⁩ مع الاسترداد؟",
@@ -2399,8 +2399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "موقع البيانات في الاتحاد الأوروبي و⁨GDPR⁩: ما الذي تتحقق منه",
         "content": "التزامات ⁨GDPR⁩ تقع على من يقرر لماذا وكيف تُعالَج البيانات الشخصية، لا على مزوّد ⁨GPU⁩ وحده. تساعد قائمة المناطق وبيانات الأمان، لكنها لا تجعل حمل العمل ممتثلاً.",
         "items": [
-          "تحقق من مكان تشغيل المثيل: تذكر ⁨RunPod⁩ 31 منطقة، ولدى ⁨Lambda⁩ ⁨europe-central-1⁩ (ألمانيا)، ويختلف مضيفو ⁨Vast.ai⁩ من عرض إلى آخر",
-          "اقرأ سياسة الخصوصية والشروط لدى المزوّد: تنشر ⁨RunPod⁩ و⁨Lambda⁩ كلتاهما إشعارات لمستخدمي المنطقة الاقتصادية الأوروبية والمملكة المتحدة",
+          "تحقق من مكان تشغيل المثيل: تذكر ⁨Runpod⁩ 31 منطقة، ولدى ⁨Lambda⁩ ⁨europe-central-1⁩ (ألمانيا)، ويختلف مضيفو ⁨Vast.ai⁩ من عرض إلى آخر",
+          "اقرأ سياسة الخصوصية والشروط لدى المزوّد: تنشر ⁨Runpod⁩ و⁨Lambda⁩ كلتاهما إشعارات لمستخدمي المنطقة الاقتصادية الأوروبية والمملكة المتحدة",
           "اطلب من المزوّد كتابياً اتفاقية معالجة بيانات وآلية النقل إذا غادرت البيانات الاتحاد الأوروبي",
           "أبقِ البيانات الشخصية بعيداً عن مضيفين لا يمكنك التحقق منهم، مثل العروض من نظير إلى نظير أو القابلة للمقاطعة",
           "دوّن اختيارك للمزوّد في سجل أنشطة المعالجة لديك"
@@ -2425,7 +2425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "بداية سريعة: استأجر أول ⁨GPU⁩",
-        "content": "تنطبق هذه الخطوات على ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda⁩ مع فروق صغيرة.",
+        "content": "تنطبق هذه الخطوات على ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda⁩ مع فروق صغيرة.",
         "numberedItems": [
           "أنشئ حساباً وأضف وسيلة دفع أو رصيداً",
           "اختر ⁨GPU⁩ ومنطقة، وقارن ذاكرة ⁨VRAM⁩ بحجم نموذجك",
@@ -2445,10 +2445,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟](/ar/local-llms/local-llm-vs-cloud-gpu-cost) -- ساعات التعادل والتكلفة لكل ⁨token⁩",
           "[الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة (شراء مقابل استئجار) 2026](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- أدخل ساعات استخدامك وتعرفة الكهرباء وسعر العتاد",
           "[كم تكلّف وحدة ⁨GPU⁩ السحابية في الساعة عام ⁨2026⁩؟](/ar/prompt-bites/cloud-gpu-cost-per-hour) -- أسعار الساعة حسب البطاقة",
-          "[أفضل معالج رسومات سحابي للضبط الدقيق للنماذج اللغوية الكبيرة بأقل من دولار/ساعة (⁨2026⁩)](/ar/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- خيارات ⁨RunPod⁩ و⁨Vast.ai⁩ و⁨Lambda⁩ للضبط الدقيق بـ⁨LoRA⁩",
+          "[أفضل معالج رسومات سحابي للضبط الدقيق للنماذج اللغوية الكبيرة بأقل من دولار/ساعة (⁨2026⁩)](/ar/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- خيارات ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda⁩ للضبط الدقيق بـ⁨LoRA⁩",
           "[⁨GPU⁩ سحابية ممتثلة لـ ⁨GDPR⁩ في الاتحاد الأوروبي ⁨2026⁩: ⁨Hetzner⁩ مقابل ⁨Scaleway⁩ مقابل ⁨OVHcloud⁩](/ar/local-llms/eu-cloud-gpu-gdpr-2026) -- مزوّدو ⁨GPU⁩ السحابية المقيمون في الاتحاد الأوروبي",
           "[GPU مقابل ChatGPT Plus 2026: متى يغطي شراء GPU تكلفة الاشتراك](/ar/local-llms/gpu-vs-ai-subscription-roi) -- متى يغطي شراء ⁨GPU⁩ تكلفة اشتراك",
-          "مركز المزودين: [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، [مراجعة RunPod](/ar/power-local-llm/runpod-review)، [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)"
+          "مركز المزودين: [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، [مراجعة Runpod](/ar/power-local-llm/runpod-review)، [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -2458,15 +2458,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "أي استئجار ⁨GPU⁩ سحابية هو الأرخص لاستدلال ⁨LLM⁩؟",
-            "a": "في 22 نوفمبر 2026 كانت عروض ⁨Vast.ai⁩ القابلة للمقاطعة الأرخص لبطاقة ⁨RTX 4090⁩ بين الثلاثة (⁨$0.26–0.60⁩ في الساعة) مقابل ⁨$0.34–0.89⁩ لدى ⁨RunPod⁩، ولا تدرج ⁨Lambda⁩ بطاقة ⁨RTX 4090⁩. يمكن استرداد العروض القابلة للمقاطعة، لذا لا يحسم السعر وحده."
+            "a": "في 22 نوفمبر 2026 كانت عروض ⁨Vast.ai⁩ القابلة للمقاطعة الأرخص لبطاقة ⁨RTX 4090⁩ بين الثلاثة (⁨$0.26–0.60⁩ في الساعة) مقابل ⁨$0.34–0.89⁩ لدى ⁨Runpod⁩، ولا تدرج ⁨Lambda⁩ بطاقة ⁨RTX 4090⁩. يمكن استرداد العروض القابلة للمقاطعة، لذا لا يحسم السعر وحده."
           },
           {
             "q": "هل ⁨RTX 5090⁩ متاحة للاستئجار؟",
-            "a": "نعم. تدرجها ⁨RunPod⁩ بسعر ⁨$0.69⁩ في الساعة ⁨Community⁩ و⁨$1.39⁩ ⁨Secure⁩، وكان لدى ⁨Vast.ai⁩ 44 عرضاً عند الطلب لـ⁨GPU⁩ واحدة في 22 نوفمبر 2026. ولا تدرج ⁨Lambda⁩ ⁨RTX 5090⁩. يتغير المخزون بسرعة."
+            "a": "نعم. تدرجها ⁨Runpod⁩ بسعر ⁨$0.69⁩ في الساعة ⁨Community⁩ و⁨$1.39⁩ ⁨Secure⁩، وكان لدى ⁨Vast.ai⁩ 44 عرضاً عند الطلب لـ⁨GPU⁩ واحدة في 22 نوفمبر 2026. ولا تدرج ⁨Lambda⁩ ⁨RTX 5090⁩. يتغير المخزون بسرعة."
           },
           {
             "q": "كيف تختلف الفوترة؟",
-            "a": "تحاسب ⁨RunPod⁩ و⁨Vast.ai⁩ بالثانية، وتحاسب ⁨Lambda⁩ بزيادات مدتها دقيقة واحدة. وتوثّق ⁨Lambda⁩ أن المثيلات تُحتسب ما دامت تعمل، حتى لو كانت ⁨GPU⁩ خاملة."
+            "a": "تحاسب ⁨Runpod⁩ و⁨Vast.ai⁩ بالثانية، وتحاسب ⁨Lambda⁩ بزيادات مدتها دقيقة واحدة. وتوثّق ⁨Lambda⁩ أن المثيلات تُحتسب ما دامت تعمل، حتى لو كانت ⁨GPU⁩ خاملة."
           },
           {
             "q": "هل لدى ⁨Lambda⁩ مناطق في الاتحاد الأوروبي؟",
@@ -2478,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل ينشر هؤلاء المزوّدون شهادات أمان؟",
-            "a": "تذكر صفحة الامتثال لدى ⁨RunPod⁩ شهادة ⁨ISO/IEC 27001:2022⁩ وفحوص ⁨SOC 2 Type II⁩ و⁨SOC 3⁩ وبرنامجي ⁨HIPAA⁩ و⁨GDPR⁩. وتذكر صفحة الثقة لدى ⁨Lambda⁩ شهادة ⁨SOC 2 Type II⁩ وشهادات ⁨ISO 27001⁩ و⁨27017⁩ و⁨27701⁩ و⁨22301⁩. ويختلف المضيفون لدى ⁨Vast.ai⁩، فراجع كل إدراج. تصف هذه البيانات المزوّد، لا امتثال حمل العمل لديك."
+            "a": "تذكر صفحة الامتثال لدى ⁨Runpod⁩ شهادة ⁨ISO/IEC 27001:2022⁩ وفحوص ⁨SOC 2 Type II⁩ و⁨SOC 3⁩ وبرنامجي ⁨HIPAA⁩ و⁨GDPR⁩. وتذكر صفحة الثقة لدى ⁨Lambda⁩ شهادة ⁨SOC 2 Type II⁩ وشهادات ⁨ISO 27001⁩ و⁨27017⁩ و⁨27701⁩ و⁨22301⁩. ويختلف المضيفون لدى ⁨Vast.ai⁩، فراجع كل إدراج. تصف هذه البيانات المزوّد، لا امتثال حمل العمل لديك."
           },
           {
             "q": "هل تنطبق الأسعار أيضاً على توليد الصور مثل ⁨Stable Diffusion⁩؟",
@@ -2486,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل أستأجر ⁨GPU⁩ أم أشتريها؟",
-            "a": "استأجر للذروات والاختبارات، وفكّر في الشراء للاستخدام اليومي المنتظم. وفق القيم النموذجية في [دليل التكلفة](/ar/local-llms/local-llm-vs-cloud-gpu-cost) تسترد ⁨RTX 4090⁩ تكلفتها بعد نحو 2,400 ساعة مقابل ⁨RunPod Secure Cloud⁩ ونحو 7,200 ساعة مقابل ⁨Community Cloud⁩."
+            "a": "استأجر للذروات والاختبارات، وفكّر في الشراء للاستخدام اليومي المنتظم. وفق القيم النموذجية في [دليل التكلفة](/ar/local-llms/local-llm-vs-cloud-gpu-cost) تسترد ⁨RTX 4090⁩ تكلفتها بعد نحو 2,400 ساعة مقابل ⁨Runpod Secure Cloud⁩ ونحو 7,200 ساعة مقابل ⁨Community Cloud⁩."
           }
         ]
       },
@@ -2494,9 +2494,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[أسعار ⁨RunPod⁩](https://www.runpod.io/pricing)، مقروءة في 22 نوفمبر 2026",
-          "[امتثال ⁨RunPod⁩](https://www.runpod.io/compliance) و[شروط الخدمة](https://www.runpod.io/legal/terms-of-service)، مقروءة في 22 نوفمبر 2026",
-          "[وثائق ⁨RunPod⁩: أنواع ⁨Pod⁩](https://docs.runpod.io/pods/overview)، مقروءة في 22 نوفمبر 2026",
+          "[أسعار ⁨Runpod⁩](https://www.runpod.io/pricing)، مقروءة في 22 نوفمبر 2026",
+          "[امتثال ⁨Runpod⁩](https://www.runpod.io/compliance) و[شروط الخدمة](https://www.runpod.io/legal/terms-of-service)، مقروءة في 22 نوفمبر 2026",
+          "[وثائق ⁨Runpod⁩: أنواع ⁨Pod⁩](https://docs.runpod.io/pods/overview)، مقروءة في 22 نوفمبر 2026",
           "[أسعار ⁨Lambda⁩](https://lambda.com/pricing)، مقروءة في 22 نوفمبر 2026",
           "[وثائق ⁨Lambda⁩: مناطق ⁨On-Demand Cloud⁩](https://docs.lambda.ai/public-cloud/on-demand/) و[الفوترة](https://docs.lambda.ai/public-cloud/billing/)، مقروءة في 22 نوفمبر 2026",
           "[صفحة الثقة لدى ⁨Lambda⁩](https://lambda.com/trust)، مقروءة في 22 نوفمبر 2026",
@@ -2506,11 +2506,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   ko: {
-    "title": "RunPod vs Vast.ai vs Lambda Labs: LLM 추론용 GPU 렌탈 비교 2026",
+    "title": "Runpod vs Vast.ai vs Lambda Labs: LLM 추론용 GPU 렌탈 비교 2026",
     "heroImage": "/images/cloud-gpu-rental-comparison-2026-overview-hero-ko.webp",
-    "seoTitle": "RunPod 가격 비교: Vast.ai·Lambda GPU 요금",
-    "metaDescription": "RunPod, Vast.ai, Lambda Labs의 LLM 추론용 GPU 렌탈 가격 비교. RTX 4090·5090·A100·H100 시간당 요금과 과금, 리전(2026년 11월 22일 기준).",
-    "intro": "클라우드 GPU 렌탈은 구매가 필요 없고 초 단위 또는 분 단위로 과금됩니다. 이 가이드는 2026년 11월 22일에 확인한 정가와 오퍼를 바탕으로 RunPod, Vast.ai, Lambda Labs를 LLM 추론 기준으로 가격, 과금 방식, 리전, 공개된 보안 관련 기재 사항으로 비교합니다. 전체 제공업체 허브는 [추천 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers), [RunPod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)에서 확인하실 수 있습니다.",
+    "seoTitle": "Runpod 가격 비교: Vast.ai·Lambda GPU 요금",
+    "metaDescription": "Runpod, Vast.ai, Lambda Labs의 LLM 추론용 GPU 렌탈 가격 비교. RTX 4090·5090·A100·H100 시간당 요금과 과금, 리전(2026년 11월 22일 기준).",
+    "intro": "클라우드 GPU 렌탈은 구매가 필요 없고 초 단위 또는 분 단위로 과금됩니다. 이 가이드는 2026년 11월 22일에 확인한 정가와 오퍼를 바탕으로 Runpod, Vast.ai, Lambda Labs를 LLM 추론 기준으로 가격, 과금 방식, 리전, 공개된 보안 관련 기재 사항으로 비교합니다. 전체 제공업체 허브는 [추천 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers), [Runpod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)에서 확인하실 수 있습니다.",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-13",
     "designSkin": "hub",
@@ -2521,13 +2521,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-11-22",
     "educationalLevel": "Beginner",
-    "leadAnswerBlock": "RTX 4090은 RunPod에서 $0.34–0.89/시간, Vast.ai 중단 가능 오퍼에서는 $0.26/시간부터입니다. Lambda는 데이터센터 GPU만 제공합니다(2026년 11월 22일).",
+    "leadAnswerBlock": "RTX 4090은 Runpod에서 $0.34–0.89/시간, Vast.ai 중단 가능 오퍼에서는 $0.26/시간부터입니다. Lambda는 데이터센터 GPU만 제공합니다(2026년 11월 22일).",
     "quickAnswerTop": {
       "ko": {
-        "question": "RunPod vs Vast.ai vs Lambda Labs: LLM 추론에는 어떤 클라우드 GPU 렌탈이 맞습니까?",
-        "answer": "RunPod는 소비자용과 데이터센터용 GPU를 Community와 Secure 두 단계로 제공하고, Vast.ai는 중단 가능 오퍼가 있는 마켓플레이스이며, Lambda는 데이터센터 GPU만 제공합니다.",
+        "question": "Runpod vs Vast.ai vs Lambda Labs: LLM 추론에는 어떤 클라우드 GPU 렌탈이 맞습니까?",
+        "answer": "Runpod는 소비자용과 데이터센터용 GPU를 Community와 Secure 두 단계로 제공하고, Vast.ai는 중단 가능 오퍼가 있는 마켓플레이스이며, Lambda는 데이터센터 GPU만 제공합니다.",
         "bullets": [
-          "RunPod: RTX 4090 $0.34–0.89/시간, 초 단위 과금",
+          "Runpod: RTX 4090 $0.34–0.89/시간, 초 단위 과금",
           "Vast.ai: RTX 4090 중단 가능 $0.26–0.60/시간, 초 단위 과금",
           "Lambda: H100 $3.79–4.89/시간, 분 단위 과금, RTX 4090과 RTX 5090은 없음"
         ]
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "2026년 11월 22일 기준으로 RunPod는 RTX 4090을 $0.34–0.89/시간, H100을 $1.99–4.39/시간에 올렸고, Vast.ai의 중단 가능 RTX 4090 오퍼는 $0.26–0.60/시간, Lambda는 H100을 $3.79–4.89/시간에 올렸습니다."
+            "text": "2026년 11월 22일 기준으로 Runpod는 RTX 4090을 $0.34–0.89/시간, H100을 $1.99–4.39/시간에 올렸고, Vast.ai의 중단 가능 RTX 4090 오퍼는 $0.26–0.60/시간, Lambda는 H100을 $3.79–4.89/시간에 올렸습니다."
           },
           {
             "type": "plain-terms",
@@ -2548,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "RunPod: RTX 4090 $0.34–0.89/시간",
+          "Runpod: RTX 4090 $0.34–0.89/시간",
           "Vast.ai: RTX 4090 중단 가능 $0.26–0.60/시간, 온디맨드 $0.38–2.34/시간",
           "Lambda: H100 $3.79–4.89/시간, 소비자용 GPU는 없음",
           "가격과 오퍼는 2026년 11월 22일에 확인한 것이며 예고 없이 바뀝니다"
@@ -2560,7 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "적합한 제공업체는 가격에 대한 민감도, 중단에 대한 허용도, 필요한 GPU 등급에 따라 달라집니다.",
         "callouts": [
           {
-            "type": "RunPod",
+            "type": "Runpod",
             "text": "RTX 4090은 Community Cloud에서 $0.34/시간부터, Secure Cloud(T3/T4 데이터센터)에서 $0.89/시간입니다. 하나의 가격표에 소비자용과 데이터센터용 GPU가 함께 있습니다."
           },
           {
@@ -2576,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "comparisonTableSection": {
         "id": "comparison-table-main",
         "title": "빠른 비교표",
-        "content": "2026년 11월 22일에 확인한 GPU 시간당 정가입니다. RunPod는 Community에서 Secure Cloud까지의 가격을, Vast.ai는 단일 GPU 오퍼의 온디맨드 범위(대괄호 안은 중단 가능 범위)를, Lambda는 단일 GPU와 8-GPU HGX 가격을 보여 줍니다. Lambda에는 RTX 4090과 RTX 5090이 없습니다. 마켓플레이스 오퍼는 분 단위로 바뀝니다.",
+        "content": "2026년 11월 22일에 확인한 GPU 시간당 정가입니다. Runpod는 Community에서 Secure Cloud까지의 가격을, Vast.ai는 단일 GPU 오퍼의 온디맨드 범위(대괄호 안은 중단 가능 범위)를, Lambda는 단일 GPU와 8-GPU HGX 가격을 보여 줍니다. Lambda에는 RTX 4090과 RTX 5090이 없습니다. 마켓플레이스 오퍼는 분 단위로 바뀝니다.",
         "columns": [
           "제공업체",
           "RTX 4090",
@@ -2587,7 +2587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "제공업체": "[RunPod](https://www.runpod.io/pricing)",
+            "제공업체": "[Runpod](https://www.runpod.io/pricing)",
             "RTX 4090": "$0.34–0.89/시간",
             "RTX 5090": "$0.69–1.39/시간",
             "A100 80 GB": "$1.19–2.19/시간",
@@ -2629,33 +2629,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "가장 중요한 조건에 맞는 제공업체를 고르십시오.",
         "items": [
           "최저 가격이 우선이고 중단을 감수할 수 있음: Vast.ai 중단 가능 오퍼",
-          "소비자용과 데이터센터용 GPU를 하나의 가격표로: RunPod",
+          "소비자용과 데이터센터용 GPU를 하나의 가격표로: Runpod",
           "분 단위 과금의 데이터센터 GPU, 인스턴스당 최대 8 GPU: Lambda",
-          "중단이 허용되지 않음: RunPod Secure Cloud, Vast.ai 온디맨드 또는 Lambda",
-          "EU 내 인스턴스: RunPod(리전 선택), Lambda europe-central-1(독일) 또는 EU 가이드의 제공업체",
-          "확신이 없다면: RunPod Community Cloud의 RTX 4090으로 시작해 직접 초당 token 수를 측정하십시오"
+          "중단이 허용되지 않음: Runpod Secure Cloud, Vast.ai 온디맨드 또는 Lambda",
+          "EU 내 인스턴스: Runpod(리전 선택), Lambda europe-central-1(독일) 또는 EU 가이드의 제공업체",
+          "확신이 없다면: Runpod Community Cloud의 RTX 4090으로 시작해 직접 초당 token 수를 측정하십시오"
         ]
       },
       "runpodDetailed": {
         "id": "runpod-provider",
-        "title": "RunPod: 소비자용과 데이터센터용 GPU를 하나의 표로",
-        "content": "RunPod의 Pod은 두 단계입니다. Community Cloud(피어 투 피어 호스트, 약관에 구체적인 가동률 보증 없음)와 Secure Cloud(T3/T4 데이터센터)입니다.",
+        "title": "Runpod: 소비자용과 데이터센터용 GPU를 하나의 표로",
+        "content": "Runpod의 Pod은 두 단계입니다. Community Cloud(피어 투 피어 호스트, 약관에 구체적인 가동률 보증 없음)와 Secure Cloud(T3/T4 데이터센터)입니다.",
         "items": [
           "RTX 4090 24 GB: Community $0.34/시간, Secure $0.89/시간",
           "RTX 5090 32 GB: Community $0.69/시간, Secure $1.39/시간",
           "A100 80 GB: PCIe $1.19–2.09/시간, SXM $1.39–2.19/시간",
           "H100 80 GB: PCIe $1.99–2.89/시간, SXM $2.69–4.39/시간",
           "초 단위 과금이며, 가격 페이지에 전 세계 31개 리전이 나와 있습니다",
-          "공개된 기재 사항(RunPod 컴플라이언스 페이지): ISO/IEC 27001:2022 인증, SOC 2 Type II와 SOC 3 심사, HIPAA와 GDPR 프로그램"
+          "공개된 기재 사항(Runpod 컴플라이언스 페이지): ISO/IEC 27001:2022 인증, SOC 2 Type II와 SOC 3 심사, HIPAA와 GDPR 프로그램"
         ],
         "faqs": [
           {
-            "q": "RunPod의 Community Cloud와 Secure Cloud는 무엇이 다릅니까?",
-            "a": "Community Cloud는 개별 컴퓨팅 제공자를 피어 투 피어 방식으로 연결하며, RunPod 약관에는 이에 대한 구체적인 가동률 보증이 없습니다. Secure Cloud는 T3/T4 데이터센터에서 실행되고 더 비쌉니다. 예를 들어 RTX 4090은 $0.34/시간 대신 $0.89/시간입니다."
+            "q": "Runpod의 Community Cloud와 Secure Cloud는 무엇이 다릅니까?",
+            "a": "Community Cloud는 개별 컴퓨팅 제공자를 피어 투 피어 방식으로 연결하며, Runpod 약관에는 이에 대한 구체적인 가동률 보증이 없습니다. Secure Cloud는 T3/T4 데이터센터에서 실행되고 더 비쌉니다. 예를 들어 RTX 4090은 $0.34/시간 대신 $0.89/시간입니다."
           },
           {
-            "q": "RunPod는 가동률 SLA를 제공합니까?",
-            "a": "가격 페이지에서 SLA로 뒷받침되는 가동률은 Reserved Clusters에만 나와 있고, Pod에는 없습니다. 의존하기 전에 RunPod에 조건을 확인하십시오."
+            "q": "Runpod는 가동률 SLA를 제공합니까?",
+            "a": "가격 페이지에서 SLA로 뒷받침되는 가동률은 Reserved Clusters에만 나와 있고, Pod에는 없습니다. 의존하기 전에 Runpod에 조건을 확인하십시오."
           }
         ]
       },
@@ -2698,7 +2698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Lambda는 RTX 4090이나 RTX 5090을 제공합니까?",
-            "a": "아니요. Lambda 가격 페이지에는 데이터센터 GPU만 나와 있습니다. 소비자용 카드는 RunPod나 Vast.ai를 이용하십시오."
+            "a": "아니요. Lambda 가격 페이지에는 데이터센터 GPU만 나와 있습니다. 소비자용 카드는 Runpod나 Vast.ai를 이용하십시오."
           },
           {
             "q": "Lambda는 환불을 어떻게 처리합니까?",
@@ -2711,8 +2711,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "EU 데이터 위치와 GDPR: 확인할 사항",
         "content": "GDPR 의무는 개인정보 처리의 목적과 수단을 결정하는 쪽에 있으며, GPU 제공업체에만 있는 것이 아닙니다. 리전 목록과 보안 관련 기재 사항은 도움이 되지만 워크로드를 적합하게 만들어 주지는 않습니다.",
         "items": [
-          "인스턴스가 실행되는 위치를 확인하십시오. RunPod는 31개 리전을 제시하고, Lambda에는 europe-central-1(독일)이 있으며, Vast.ai의 호스트는 오퍼마다 다릅니다",
-          "제공업체의 개인정보 처리방침과 약관을 읽으십시오. RunPod와 Lambda 모두 EEA와 영국 이용자를 위한 고지를 게시합니다",
+          "인스턴스가 실행되는 위치를 확인하십시오. Runpod는 31개 리전을 제시하고, Lambda에는 europe-central-1(독일)이 있으며, Vast.ai의 호스트는 오퍼마다 다릅니다",
+          "제공업체의 개인정보 처리방침과 약관을 읽으십시오. Runpod와 Lambda 모두 EEA와 영국 이용자를 위한 고지를 게시합니다",
           "데이터가 EU 밖으로 나갈 경우를 대비해 개인정보 처리 계약과 이전 수단을 제공업체에 서면으로 요청하십시오",
           "피어 투 피어나 중단 가능 오퍼처럼 검증할 수 없는 호스트에는 개인정보를 두지 마십시오",
           "제공업체 선택을 자체 처리 활동 기록에 남기십시오"
@@ -2737,7 +2737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "quickstart": {
         "id": "quickstart-guide",
         "title": "빠른 시작: 첫 GPU 빌리기",
-        "content": "이 단계는 세부 차이는 있지만 RunPod, Vast.ai, Lambda에 공통으로 적용됩니다.",
+        "content": "이 단계는 세부 차이는 있지만 Runpod, Vast.ai, Lambda에 공통으로 적용됩니다.",
         "numberedItems": [
           "계정을 만들고 결제 수단이나 크레딧을 추가합니다",
           "GPU와 리전을 고르고 VRAM이 모델 크기에 맞는지 확인합니다",
@@ -2757,10 +2757,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가](/ko/local-llms/local-llm-vs-cloud-gpu-cost) -- 손익분기 시간과 token당 비용",
           "[로컬 AI vs 클라우드 AI: 비용 계산기(구매 vs 렌탈) 2026](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 본인의 사용 시간, 전기 요금, 하드웨어 가격을 넣어 계산합니다",
           "[2026년 클라우드 GPU 시간당 비용은 얼마입니까?](/ko/prompt-bites/cloud-gpu-cost-per-hour) -- 카드별 시간당 요금",
-          "[LLM 파인튜닝을 위한 최저가 클라우드 GPU — 시간당 $1 미만 (2026)](/ko/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- LoRA 파인튜닝을 위한 RunPod·Vast.ai·Lambda 선택지",
+          "[LLM 파인튜닝을 위한 최저가 클라우드 GPU — 시간당 $1 미만 (2026)](/ko/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- LoRA 파인튜닝을 위한 Runpod·Vast.ai·Lambda 선택지",
           "[EU GDPR 클라우드 GPU 2026: Hetzner vs Scaleway vs OVHcloud](/ko/local-llms/eu-cloud-gpu-gdpr-2026) -- EU에 기반을 둔 GPU 클라우드 제공업체",
           "[GPU vs ChatGPT Plus 2026: GPU 구매로 구독료를 회수하는 시점](/ko/local-llms/gpu-vs-ai-subscription-roi) -- GPU 구매로 구독료를 회수하는 시점",
-          "제공업체 허브: [추천 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers), [RunPod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)"
+          "제공업체 허브: [추천 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers), [Runpod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)"
         ]
       },
       "faq": {
@@ -2770,15 +2770,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "LLM 추론에는 어떤 클라우드 GPU 렌탈이 가장 저렴합니까?",
-            "a": "2026년 11월 22일 기준으로 세 곳 중 중단 가능한 Vast.ai 오퍼의 RTX 4090 가격이 가장 낮았고($0.26–0.60/시간), RunPod는 $0.34–0.89/시간이며 Lambda에는 RTX 4090이 없습니다. 중단 가능 오퍼는 회수될 수 있으므로 가격만으로 정할 수는 없습니다."
+            "a": "2026년 11월 22일 기준으로 세 곳 중 중단 가능한 Vast.ai 오퍼의 RTX 4090 가격이 가장 낮았고($0.26–0.60/시간), Runpod는 $0.34–0.89/시간이며 Lambda에는 RTX 4090이 없습니다. 중단 가능 오퍼는 회수될 수 있으므로 가격만으로 정할 수는 없습니다."
           },
           {
             "q": "RTX 5090은 빌릴 수 있습니까?",
-            "a": "네. RunPod는 Community $0.69/시간, Secure $1.39/시간에 올렸고, Vast.ai에는 2026년 11월 22일 기준 단일 GPU 온디맨드 오퍼가 44건 있었습니다. Lambda에는 RTX 5090이 없습니다. 재고는 빠르게 바뀝니다."
+            "a": "네. Runpod는 Community $0.69/시간, Secure $1.39/시간에 올렸고, Vast.ai에는 2026년 11월 22일 기준 단일 GPU 온디맨드 오퍼가 44건 있었습니다. Lambda에는 RTX 5090이 없습니다. 재고는 빠르게 바뀝니다."
           },
           {
             "q": "과금 방식은 어떻게 다릅니까?",
-            "a": "RunPod와 Vast.ai는 초 단위, Lambda는 1분 단위로 과금합니다. Lambda는 GPU가 유휴 상태여도 인스턴스가 실행되는 동안은 과금된다고 문서화합니다."
+            "a": "Runpod와 Vast.ai는 초 단위, Lambda는 1분 단위로 과금합니다. Lambda는 GPU가 유휴 상태여도 인스턴스가 실행되는 동안은 과금된다고 문서화합니다."
           },
           {
             "q": "Lambda에는 EU 리전이 있습니까?",
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "이 제공업체들은 보안 인증을 공개합니까?",
-            "a": "RunPod 컴플라이언스 페이지에는 ISO/IEC 27001:2022 인증, SOC 2 Type II와 SOC 3 심사, HIPAA와 GDPR 프로그램이 나와 있습니다. Lambda 트러스트 페이지에는 SOC 2 Type II 인증과 ISO 27001, 27017, 27701, 22301 인증이 나와 있습니다. Vast.ai는 호스트마다 다르므로 각 목록을 확인하십시오. 이 기재 사항은 제공업체에 관한 것이며 본인 워크로드의 적합성을 의미하지 않습니다."
+            "a": "Runpod 컴플라이언스 페이지에는 ISO/IEC 27001:2022 인증, SOC 2 Type II와 SOC 3 심사, HIPAA와 GDPR 프로그램이 나와 있습니다. Lambda 트러스트 페이지에는 SOC 2 Type II 인증과 ISO 27001, 27017, 27701, 22301 인증이 나와 있습니다. Vast.ai는 호스트마다 다르므로 각 목록을 확인하십시오. 이 기재 사항은 제공업체에 관한 것이며 본인 워크로드의 적합성을 의미하지 않습니다."
           },
           {
             "q": "이 가격은 Stable Diffusion 같은 이미지 생성에도 적용됩니까?",
@@ -2798,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "GPU는 빌리는 것이 좋습니까, 사는 것이 좋습니까?",
-            "a": "피크와 테스트에는 렌탈을, 매일 꾸준히 쓴다면 구매를 고려하십시오. [비용 가이드](/ko/local-llms/local-llm-vs-cloud-gpu-cost)의 예시 입력 기준으로 RTX 4090은 RunPod Secure Cloud 대비 약 2,400시간, Community Cloud 대비 약 7,200시간이면 본전이 됩니다."
+            "a": "피크와 테스트에는 렌탈을, 매일 꾸준히 쓴다면 구매를 고려하십시오. [비용 가이드](/ko/local-llms/local-llm-vs-cloud-gpu-cost)의 예시 입력 기준으로 RTX 4090은 Runpod Secure Cloud 대비 약 2,400시간, Community Cloud 대비 약 7,200시간이면 본전이 됩니다."
           }
         ]
       },
@@ -2806,9 +2806,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[RunPod 가격](https://www.runpod.io/pricing), 2026년 11월 22일 확인",
-          "[RunPod 컴플라이언스](https://www.runpod.io/compliance)와 [이용약관](https://www.runpod.io/legal/terms-of-service), 2026년 11월 22일 확인",
-          "[RunPod 문서: Pod 유형](https://docs.runpod.io/pods/overview), 2026년 11월 22일 확인",
+          "[Runpod 가격](https://www.runpod.io/pricing), 2026년 11월 22일 확인",
+          "[Runpod 컴플라이언스](https://www.runpod.io/compliance)와 [이용약관](https://www.runpod.io/legal/terms-of-service), 2026년 11월 22일 확인",
+          "[Runpod 문서: Pod 유형](https://docs.runpod.io/pods/overview), 2026년 11월 22일 확인",
           "[Lambda 가격](https://lambda.com/pricing), 2026년 11월 22일 확인",
           "[Lambda 문서: On-Demand Cloud 리전](https://docs.lambda.ai/public-cloud/on-demand/)과 [과금](https://docs.lambda.ai/public-cloud/billing/), 2026년 11월 22일 확인",
           "[Lambda 트러스트 페이지](https://lambda.com/trust), 2026년 11월 22일 확인",

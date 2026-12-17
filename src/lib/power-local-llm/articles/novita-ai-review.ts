@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Skip Novita AI if:**',
           'You must pay in cryptocurrency (the billing FAQ says it is not supported)',
           'You need a refund-friendly prepaid model (the FAQ says refunds are generally not available)',
-          'You need the cheapest raw GPU hour: compare a marketplace in our [RunPod review](/power-local-llm/runpod-review) first',
+          'You need the cheapest raw GPU hour: compare a marketplace in our [Runpod review](/power-local-llm/runpod-review) first',
           'You need guaranteed data-residency or retention terms that you have verified in writing',
         ],
         affiliateLinks: [
@@ -270,12 +270,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternatives to Consider',
         content: '**The right alternative depends on whether you want an API, a rented pod or your own hardware.**',
         items: [
-          '**Rented pods with published rates →** [RunPod review](/power-local-llm/runpod-review).',
+          '**Rented pods with published rates →** [Runpod review](/power-local-llm/runpod-review).',
           '**Peer-to-peer GPU marketplace →** [Vast.ai review](/power-local-llm/vast-ai-review).',
           '**Other hosted APIs →** [Together AI](https://www.together.ai/) and [Fireworks](https://fireworks.ai/); see also [best LLM API gateways](/local-llms/best-llm-api-gateway-2026) to route between providers.',
           '**API versus local →** [local LLMs vs cloud APIs](/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning on rented GPUs →** [best LLM fine-tuning frameworks](/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Run it yourself first →** [how to install Ollama](/local-llms/how-to-install-ollama), and weigh the [build versus rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026), or compare [RunPod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Run it yourself first →** [how to install Ollama](/local-llms/how-to-install-ollama), and weigh the [build versus rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026), or compare [Runpod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -312,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Best Cloud GPU Providers (2026)](/power-local-llm/best-cloud-gpu-providers): the hub this review belongs to',
-          '[RunPod Review (2026)](/power-local-llm/runpod-review): rented pods and serverless',
+          '[Runpod Review (2026)](/power-local-llm/runpod-review): rented pods and serverless',
           '[Vast.ai Review (2026)](/power-local-llm/vast-ai-review): GPU marketplace',
           '[Cloud GPU Cost per Hour](/prompt-bites/cloud-gpu-cost-per-hour): compare hourly rates',
           '[Local LLMs vs Cloud APIs](/local-llms/local-llms-vs-cloud-apis): when an API wins',
@@ -433,7 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Novita AI überspringen, wenn:**',
           'Sie in Kryptowährung zahlen müssen (laut Abrechnungs-FAQ nicht unterstützt)',
           'Sie ein erstattungsfreundliches Prepaid-Modell brauchen (laut FAQ sind Erstattungen grundsätzlich nicht verfügbar)',
-          'Sie die günstigste reine GPU-Stunde brauchen: Vergleichen Sie zuerst einen Marktplatz in unserer [RunPod-Review](/de/power-local-llm/runpod-review)',
+          'Sie die günstigste reine GPU-Stunde brauchen: Vergleichen Sie zuerst einen Marktplatz in unserer [Runpod-Review](/de/power-local-llm/runpod-review)',
           'Sie garantierte Bedingungen zu Datenresidenz oder Aufbewahrung brauchen, die Sie schriftlich geprüft haben',
         ],
         affiliateLinks: [
@@ -613,12 +613,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativen',
         content: '**Die richtige Alternative hängt davon ab, ob Sie eine API, einen gemieteten Pod oder eigene Hardware wollen.**',
         items: [
-          '**Gemietete Pods mit veröffentlichten Preisen →** [RunPod-Review](/de/power-local-llm/runpod-review).',
+          '**Gemietete Pods mit veröffentlichten Preisen →** [Runpod-Review](/de/power-local-llm/runpod-review).',
           '**Peer-to-Peer-GPU-Marktplatz →** [Vast.ai-Review](/de/power-local-llm/vast-ai-review).',
           '**Andere gehostete APIs →** [Together AI](https://www.together.ai/) und [Fireworks](https://fireworks.ai/); siehe auch [beste LLM-API-Gateways](/de/local-llms/best-llm-api-gateway-2026), um zwischen Anbietern zu routen.',
           '**API oder lokal →** [lokale LLMs vs. Cloud-APIs](/de/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-Tuning auf gemieteten GPUs →** [beste LLM-Fine-Tuning-Frameworks](/de/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Erst selbst betreiben →** [Ollama installieren](/de/local-llms/how-to-install-ollama), und wägen Sie den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ab oder vergleichen Sie die [Preise von RunPod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Erst selbst betreiben →** [Ollama installieren](/de/local-llms/how-to-install-ollama), und wägen Sie den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ab oder vergleichen Sie die [Preise von Runpod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -655,7 +655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Beste Cloud-GPU-Anbieter (2026)](/de/power-local-llm/best-cloud-gpu-providers): der Überblick, zu dem diese Rezension gehört',
-          '[RunPod Review (2026)](/de/power-local-llm/runpod-review): gemietete Pods und Serverless',
+          '[Runpod Review (2026)](/de/power-local-llm/runpod-review): gemietete Pods und Serverless',
           '[Vast.ai Review (2026)](/de/power-local-llm/vast-ai-review): GPU-Marktplatz',
           '[Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour): Stundenpreise vergleichen',
           '[Lokale LLMs vs. Cloud-APIs](/de/local-llms/local-llms-vs-cloud-apis): wann eine API gewinnt',
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Évitez Novita AI si :**',
           'Vous devez payer en cryptomonnaie (la FAQ de facturation indique que ce n\'est pas pris en charge)',
           'Vous avez besoin d\'un prépaiement remboursable (la FAQ indique que les remboursements sont généralement indisponibles)',
-          'Vous cherchez l\'heure de GPU brute la moins chère : comparez d\'abord une place de marché dans notre [test de RunPod](/fr/power-local-llm/runpod-review)',
+          'Vous cherchez l\'heure de GPU brute la moins chère : comparez d\'abord une place de marché dans notre [test de Runpod](/fr/power-local-llm/runpod-review)',
           'Vous avez besoin de garanties de résidence ou de conservation des données que vous avez vérifiées par écrit',
         ],
         affiliateLinks: [
@@ -956,12 +956,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternatives à considérer',
         content: '**La bonne alternative dépend de ce que vous voulez : une API, un pod loué ou votre propre matériel.**',
         items: [
-          '**Pods loués avec tarifs publiés →** [test de RunPod](/fr/power-local-llm/runpod-review).',
+          '**Pods loués avec tarifs publiés →** [test de Runpod](/fr/power-local-llm/runpod-review).',
           '**Place de marché de GPU en pair à pair →** [test de Vast.ai](/fr/power-local-llm/vast-ai-review).',
           '**Autres API hébergées →** [Together AI](https://www.together.ai/) et [Fireworks](https://fireworks.ai/) ; voir aussi les [meilleures passerelles d\'API LLM](/fr/local-llms/best-llm-api-gateway-2026) pour router entre fournisseurs.',
           '**API ou local →** [LLM locaux ou API cloud](/fr/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning sur GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Commencer par l\'exécuter vous-même →** [installer Ollama](/fr/local-llms/how-to-install-ollama), et pesez le [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou comparez les [tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Commencer par l\'exécuter vous-même →** [installer Ollama](/fr/local-llms/how-to-install-ollama), et pesez le [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou comparez les [tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pour aller plus loin',
         items: [
           '[Meilleurs fournisseurs de GPU cloud (2026)](/fr/power-local-llm/best-cloud-gpu-providers) : la vue d\'ensemble dont fait partie ce test',
-          '[Test de RunPod (2026)](/fr/power-local-llm/runpod-review) : pods loués et Serverless',
+          '[Test de Runpod (2026)](/fr/power-local-llm/runpod-review) : pods loués et Serverless',
           '[Test de Vast.ai (2026)](/fr/power-local-llm/vast-ai-review) : place de marché de GPU',
           '[Coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour) : comparer les tarifs horaires',
           '[LLM locaux ou API cloud](/fr/local-llms/local-llms-vs-cloud-apis) : quand l\'API l\'emporte',
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Evita Novita AI si:**',
           'Necesitas pagar en criptomonedas (la FAQ de facturación dice que no se admiten)',
           'Necesitas un modelo prepago con reembolso (la FAQ dice que los reembolsos generalmente no están disponibles)',
-          'Necesitas la hora de GPU más barata: compara antes un marketplace en nuestro [análisis de RunPod](/es/power-local-llm/runpod-review)',
+          'Necesitas la hora de GPU más barata: compara antes un marketplace en nuestro [análisis de Runpod](/es/power-local-llm/runpod-review)',
           'Necesitas condiciones garantizadas de residencia o retención de datos que hayas verificado por escrito',
         ],
         affiliateLinks: [
@@ -1299,12 +1299,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativas a considerar',
         content: '**La alternativa adecuada depende de si quieres una API, un pod alquilado o hardware propio.**',
         items: [
-          '**Pods alquilados con tarifas publicadas →** [análisis de RunPod](/es/power-local-llm/runpod-review).',
+          '**Pods alquilados con tarifas publicadas →** [análisis de Runpod](/es/power-local-llm/runpod-review).',
           '**Marketplace de GPUs entre pares →** [análisis de Vast.ai](/es/power-local-llm/vast-ai-review).',
           '**Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API para LLMs](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.',
           '**API frente a local →** [LLMs locales vs APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLMs](/es/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Pruébalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y sopesa la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026), o compara los [precios de RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Pruébalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y sopesa la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026), o compara los [precios de Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Mejores proveedores de GPU en la nube (2026)](/es/power-local-llm/best-cloud-gpu-providers): la guía a la que pertenece este análisis',
-          '[Análisis de RunPod (2026)](/es/power-local-llm/runpod-review): pods alquilados y Serverless',
+          '[Análisis de Runpod (2026)](/es/power-local-llm/runpod-review): pods alquilados y Serverless',
           '[Análisis de Vast.ai (2026)](/es/power-local-llm/vast-ai-review): marketplace de GPUs',
           '[Coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour): compara tarifas por hora',
           '[LLMs locales vs APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis): cuándo gana una API',
@@ -1462,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Novita AIを見送る場合：**',
           '暗号資産で支払う必要がある（課金FAQでは非対応と記載）',
           '返金しやすいプリペイド方式が必要（FAQでは返金は原則不可と記載）',
-          'GPU1時間あたりの最安値が必要。まず[RunPodレビュー](/ja/power-local-llm/runpod-review)でマーケットプレイス型を比較してください',
+          'GPU1時間あたりの最安値が必要。まず[Runpodレビュー](/ja/power-local-llm/runpod-review)でマーケットプレイス型を比較してください',
           'データの保管場所や保持期間について、書面で確認済みの保証が必要',
         ],
         affiliateLinks: [
@@ -1642,12 +1642,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '検討したい代替サービス',
         content: '**適した代替サービスは、APIが欲しいのか、Podを借りたいのか、自前のハードウェアを使いたいのかによって変わります。**',
         items: [
-          '**料金が公開されているPod型のレンタル →** [RunPodレビュー](/ja/power-local-llm/runpod-review)。',
+          '**料金が公開されているPod型のレンタル →** [Runpodレビュー](/ja/power-local-llm/runpod-review)。',
           '**ピアツーピア型のGPUマーケットプレイス →** [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。',
           '**他のホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間で振り分ける方法は[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)もご覧ください。',
           '**APIとローカルの比較 →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。',
           '**レンタルGPUでのファインチューニング →** [おすすめのLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。',
-          '**まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。あわせて[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で検討するか、[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。',
+          '**まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。あわせて[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で検討するか、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。',
         ],
       },
       methodology: {
@@ -1684,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[おすすめクラウドGPUプロバイダー（2026）](/ja/power-local-llm/best-cloud-gpu-providers)：このレビューが属する比較記事',
-          '[RunPodレビュー（2026）](/ja/power-local-llm/runpod-review)：Pod型のレンタルとServerless',
+          '[Runpodレビュー（2026）](/ja/power-local-llm/runpod-review)：Pod型のレンタルとServerless',
           '[Vast.aiレビュー（2026）](/ja/power-local-llm/vast-ai-review)：GPUマーケットプレイス',
           '[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)：時間単価を比較',
           '[ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)：APIが有利なとき',
@@ -1805,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**建议跳过 Novita AI 的情形：**',
           '你必须用加密货币付款（计费常见问题称不支持）',
           '你需要对退款友好的预付模式（常见问题称一般不可退款）',
-          '你需要最便宜的纯 GPU 小时价：请先在我们的 [RunPod 评测](/zh/power-local-llm/runpod-review)中比较市场型方案',
+          '你需要最便宜的纯 GPU 小时价：请先在我们的 [Runpod 评测](/zh/power-local-llm/runpod-review)中比较市场型方案',
           '你需要已书面核实的数据驻留或数据保留条款保证',
         ],
         affiliateLinks: [
@@ -1985,12 +1985,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '可考虑的替代方案',
         content: '**合适的替代方案取决于你想要 API、租用 Pod，还是自有硬件。**',
         items: [
-          '**费率公开的租用 Pod →** [RunPod 评测](/zh/power-local-llm/runpod-review)。',
+          '**费率公开的租用 Pod →** [Runpod 评测](/zh/power-local-llm/runpod-review)。',
           '**点对点 GPU 市场 →** [Vast.ai 评测](/zh/power-local-llm/vast-ai-review)。',
           '**其他托管 API →** [Together AI](https://www.together.ai/) 和 [Fireworks](https://fireworks.ai/)；另见[最佳 LLM API 网关](/zh/local-llms/best-llm-api-gateway-2026)，用于在服务商之间路由。',
           '**API 还是本地 →** [本地 LLM 与云 API](/zh/local-llms/local-llms-vs-cloud-apis)。',
           '**在租用的 GPU 上微调 →** [最佳 LLM 微调框架](/zh/local-llms/best-llm-fine-tuning-framework-2026)。',
-          '**先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [RunPod 与 Vast.ai 价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
+          '**先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
         ],
       },
       methodology: {
@@ -2027,7 +2027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[最佳云 GPU 服务商（2026）](/zh/power-local-llm/best-cloud-gpu-providers)：本评测所属的总览',
-          '[RunPod 评测（2026）](/zh/power-local-llm/runpod-review)：租用 Pod 与 Serverless',
+          '[Runpod 评测（2026）](/zh/power-local-llm/runpod-review)：租用 Pod 与 Serverless',
           '[Vast.ai 评测（2026）](/zh/power-local-llm/vast-ai-review)：GPU 市场',
           '[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)：对比每小时费率',
           '[本地 LLM 与云 API](/zh/local-llms/local-llms-vs-cloud-apis)：API 何时更合适',
@@ -2148,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Novita AI를 건너뛰어야 하는 경우:**',
           '암호화폐로 결제해야 합니다(과금 FAQ에 지원하지 않는다고 나와 있습니다)',
           '환불이 가능한 선불 방식이 필요합니다(FAQ에 환불은 일반적으로 불가하다고 나와 있습니다)',
-          '가장 저렴한 GPU 시간당 요금이 필요합니다. 먼저 [RunPod 리뷰](/ko/power-local-llm/runpod-review)에서 마켓플레이스와 비교하십시오',
+          '가장 저렴한 GPU 시간당 요금이 필요합니다. 먼저 [Runpod 리뷰](/ko/power-local-llm/runpod-review)에서 마켓플레이스와 비교하십시오',
           '서면으로 직접 확인한 데이터 거주지나 보관 조건이 필요합니다',
         ],
         affiliateLinks: [
@@ -2328,12 +2328,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '고려할 대안',
         content: '**API, 대여 Pod, 직접 소유한 하드웨어 중 무엇을 원하느냐에 따라 적합한 대안이 달라집니다.**',
         items: [
-          '**요금이 공개된 대여 Pod →** [RunPod 리뷰](/ko/power-local-llm/runpod-review).',
+          '**요금이 공개된 대여 Pod →** [Runpod 리뷰](/ko/power-local-llm/runpod-review).',
           '**피어 투 피어 GPU 마켓플레이스 →** [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).',
           '**다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 제공업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참고하십시오.',
           '**API 대 로컬 →** [로컬 LLM vs 클라우드 API](/ko/local-llms/local-llms-vs-cloud-apis).',
           '**대여 GPU로 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama), [구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 비교하거나 [RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 확인하십시오.',
+          '**먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama), [구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 비교하거나 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 확인하십시오.',
         ],
       },
       methodology: {
@@ -2370,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '함께 읽으면 좋은 글',
         items: [
           '[최고의 클라우드 GPU 제공업체 (2026)](/ko/power-local-llm/best-cloud-gpu-providers): 이 리뷰가 속한 종합 비교',
-          '[RunPod 리뷰 (2026)](/ko/power-local-llm/runpod-review): 대여 Pod와 Serverless',
+          '[Runpod 리뷰 (2026)](/ko/power-local-llm/runpod-review): 대여 Pod와 Serverless',
           '[Vast.ai 리뷰 (2026)](/ko/power-local-llm/vast-ai-review): GPU 마켓플레이스',
           '[클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour): 시간당 요금 비교',
           '[로컬 LLM vs 클라우드 API](/ko/local-llms/local-llms-vs-cloud-apis): API가 유리한 경우',
@@ -2491,7 +2491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Evite a Novita AI se:**',
           'Você precisa pagar em criptomoedas (o FAQ de cobrança diz que não são aceitas)',
           'Você precisa de um modelo pré-pago com reembolso (o FAQ diz que reembolsos geralmente não estão disponíveis)',
-          'Você precisa da hora de GPU bruta mais barata: compare antes um marketplace na nossa [análise da RunPod](/pt/power-local-llm/runpod-review)',
+          'Você precisa da hora de GPU bruta mais barata: compare antes um marketplace na nossa [análise da Runpod](/pt/power-local-llm/runpod-review)',
           'Você precisa de termos de residência ou retenção de dados garantidos que tenha verificado por escrito',
         ],
         affiliateLinks: [
@@ -2671,12 +2671,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativas a Considerar',
         content: '**A alternativa certa depende de você querer uma API, um Pod alugado ou hardware próprio.**',
         items: [
-          '**Pods alugados com tarifas publicadas →** [análise da RunPod](/pt/power-local-llm/runpod-review).',
+          '**Pods alugados com tarifas publicadas →** [análise da Runpod](/pt/power-local-llm/runpod-review).',
           '**Marketplace de GPU peer-to-peer →** [análise da Vast.ai](/pt/power-local-llm/vast-ai-review).',
           '**Outras APIs hospedadas →** [Together AI](https://www.together.ai/) e [Fireworks](https://fireworks.ai/); veja também os [melhores gateways de API de LLM](/pt/local-llms/best-llm-api-gateway-2026) para rotear entre provedores.',
           '**API versus local →** [LLMs locais vs APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning em GPUs alugadas →** [melhores frameworks de fine-tuning de LLM](/pt/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Rode você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e pese a [calculadora de custo comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou compare os [preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Rode você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e pese a [calculadora de custo comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou compare os [preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -2713,7 +2713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura Relacionada',
         items: [
           '[Melhores Provedores de GPU na Nuvem (2026)](/pt/power-local-llm/best-cloud-gpu-providers): o guia ao qual esta análise pertence',
-          '[Análise da RunPod (2026)](/pt/power-local-llm/runpod-review): Pods alugados e serverless',
+          '[Análise da Runpod (2026)](/pt/power-local-llm/runpod-review): Pods alugados e serverless',
           '[Análise da Vast.ai (2026)](/pt/power-local-llm/vast-ai-review): marketplace de GPU',
           '[Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour): compare tarifas por hora',
           '[LLMs Locais vs APIs na Nuvem](/pt/local-llms/local-llms-vs-cloud-apis): quando uma API vence',
@@ -2834,7 +2834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تخطَّ Novita AI إذا:**',
           'كان عليك الدفع بالعملات المشفرة (تذكر الأسئلة الشائعة للفوترة أنها غير مدعومة)',
           'كنت تحتاج نموذج رصيد مدفوع مسبقًا يتيح الاسترداد (تذكر الأسئلة الشائعة أن الاسترداد غير متاح بصورة عامة)',
-          'كنت تحتاج أرخص ساعة GPU خام: قارن أولًا سوقًا في [مراجعة RunPod](/ar/power-local-llm/runpod-review)',
+          'كنت تحتاج أرخص ساعة GPU خام: قارن أولًا سوقًا في [مراجعة Runpod](/ar/power-local-llm/runpod-review)',
           'كنت تحتاج شروطًا مضمونة لإقامة البيانات أو الاحتفاظ بها وتحققت منها كتابيًا',
         ],
         affiliateLinks: [
@@ -3014,12 +3014,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'بدائل تستحق النظر',
         content: '**البديل المناسب يعتمد على ما إذا كنت تريد واجهة API أو Pod مؤجَّرة أو عتادك الخاص.**',
         items: [
-          '**Pods مؤجَّرة بأسعار منشورة →** [مراجعة RunPod](/ar/power-local-llm/runpod-review).',
+          '**Pods مؤجَّرة بأسعار منشورة →** [مراجعة Runpod](/ar/power-local-llm/runpod-review).',
           '**سوق GPU من نظير إلى نظير →** [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).',
           '**واجهات API مستضافة أخرى →** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وراجع أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.',
           '**API مقابل المحلي →** [النماذج المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).',
           '**الضبط الدقيق على GPU مؤجَّرة →** [أفضل أطر الضبط الدقيق لنماذج LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**شغّله بنفسك أولًا →** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وزِن [حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026)، أو قارن [أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
+          '**شغّله بنفسك أولًا →** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وزِن [حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026)، أو قارن [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -3056,7 +3056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[أفضل مزودي GPU السحابية (2026)](/ar/power-local-llm/best-cloud-gpu-providers): المحور الذي تنتمي إليه هذه المراجعة',
-          '[مراجعة RunPod (2026)](/ar/power-local-llm/runpod-review): Pods مؤجَّرة وServerless',
+          '[مراجعة Runpod (2026)](/ar/power-local-llm/runpod-review): Pods مؤجَّرة وServerless',
           '[مراجعة Vast.ai (2026)](/ar/power-local-llm/vast-ai-review): سوق GPU',
           '[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour): قارن الأسعار بالساعة',
           '[النماذج المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis): متى تتفوق واجهة API',

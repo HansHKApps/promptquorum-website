@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-en.webp',
     title: 'How Much Does a Cloud GPU Cost Per Hour in 2026?',
     seoTitle: 'Cloud GPU Cost Per Hour 2026: RTX 4090, A100, H100',
-    metaDescription: 'Cloud GPU cost per hour: RTX 4090 from $0.34, A100 80 GB $1.19-3.19, H100 $1.99-4.89. The cheapest cloud GPUs by the hour, with RunPod and Lambda rates.',
+    metaDescription: 'Cloud GPU cost per hour: RTX 4090 from $0.34, A100 80 GB $1.19-3.19, H100 $1.99-4.89. The cheapest cloud GPUs by the hour, with Runpod and Lambda rates.',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: ['runpod-vs-vastai-pricing', 'best-gpu-under-600-local-llm'],
     is_living_page: false,
     leadAnswerBlock:
-      'A cloud GPU costs $0.34-0.89/hr (RTX 4090), $1.19-3.19/hr (A100 80 GB) or $1.99-4.89/hr (H100 80 GB) at RunPod and Lambda; cheapest checked is the RTX A5000.',
+      'A cloud GPU costs $0.34-0.89/hr (RTX 4090), $1.19-3.19/hr (A100 80 GB) or $1.99-4.89/hr (H100 80 GB) at Runpod and Lambda; cheapest checked is the RTX A5000.',
     toc: [
       { label: 'Best Pick by Workload', anchor: '#best-pick' },
       { label: 'Cloud GPU Hourly Rates by Card', anchor: '#comparison' },
@@ -36,10 +36,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'How much does a cloud GPU cost per hour in 2026?',
-        answer: 'RTX 4090: $0.34-0.89/hr. A100 80 GB: $1.19-3.19/hr. H100 80 GB: $1.99-4.89/hr. Cheapest among the RunPod and Lambda listings checked: RTX A5000 from $0.16/hr.',
+        answer: 'RTX 4090: $0.34-0.89/hr. A100 80 GB: $1.19-3.19/hr. H100 80 GB: $1.99-4.89/hr. Cheapest among the Runpod and Lambda listings checked: RTX A5000 from $0.16/hr.',
         bullets: [
-          'RunPod lists the RTX 4090 at $0.34/hr on Community Cloud and $0.89/hr on Secure Cloud.',
-          'Lambda charges $3.79/hr for an H100 PCIe and $4.59-4.89/hr for an H100 SXM; RunPod lists an H100 PCIe from $1.99/hr.',
+          'Runpod lists the RTX 4090 at $0.34/hr on Community Cloud and $0.89/hr on Secure Cloud.',
+          'Lambda charges $3.79/hr for an H100 PCIe and $4.59-4.89/hr for an H100 SXM; Runpod lists an H100 PCIe from $1.99/hr.',
           'Vast.ai is a marketplace: prices differ by host and interruptible rentals cost less, so read the live grid.',
         ],
         updatedDate: '2026-11',
@@ -50,10 +50,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090: $0.34-0.89/hr on RunPod',
-          'A100 80 GB costs $1.19-3.19/hr across RunPod and Lambda and is the workhorse for 70B inference and most fine-tuning',
+          'RTX 4090: $0.34-0.89/hr on Runpod',
+          'A100 80 GB costs $1.19-3.19/hr across Runpod and Lambda and is the workhorse for 70B inference and most fine-tuning',
           'H100 80 GB costs $1.99-4.89/hr and is only worth it for large-scale training or latency-critical serving',
-          'Among the RunPod and Lambda listings checked, the cheapest cloud GPUs per hour are older 24 GB cards from $0.16/hr — rates change often, so check the provider page before booking',
+          'Among the Runpod and Lambda listings checked, the cheapest cloud GPUs per hour are older 24 GB cards from $0.16/hr — rates change often, so check the provider page before booking',
         ],
       },
       bestPick: {
@@ -61,15 +61,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Best Pick: Match the Card to the Workload',
         content: [
           '<strong>The cheapest viable cloud GPU is the one that fits your model with the smallest VRAM headroom.</strong> Renting an H100 at up to $4.89/hr to run a 13B model wastes 60+ GB of VRAM you are paying for.',
-          'For 7B-13B inference: an RTX 4090 24 GB at $0.34-0.89/hr on RunPod, or a marketplace host on Vast.ai. The 24 GB of VRAM is plenty, and consumer-card pools undercut managed clouds.',
+          'For 7B-13B inference: an RTX 4090 24 GB at $0.34-0.89/hr on Runpod, or a marketplace host on Vast.ai. The 24 GB of VRAM is plenty, and consumer-card pools undercut managed clouds.',
           'For 70B inference or mid-scale fine-tuning: an A100 80 GB at $1.19-3.19/hr. The 80 GB of VRAM fits a 70B model at Q4 with context room. For frontier-model training or production serving with strict latency targets: an H100 80 GB at $1.99-4.89/hr — only worth it when sustained throughput is the constraint.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod cloud GPUs',
+            productName: 'Runpod cloud GPUs',
             productCategory: 'cloud-gpu',
-            label: 'Check current RunPod GPU rates',
+            label: 'Check current Runpod GPU rates',
           },
           {
             url: 'https://www.vast.ai',
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Cloud GPU Hourly Rates by Card',
         content: [
-          '<strong>Ranges below combine RunPod (Community and Secure Cloud) and Lambda on-demand list prices.</strong> The low end is RunPod Community Cloud; the high end is the highest on-demand list price from either provider. Vast.ai marketplace rates vary by host and are not included.',
+          '<strong>Ranges below combine Runpod (Community and Secure Cloud) and Lambda on-demand list prices.</strong> The low end is Runpod Community Cloud; the high end is the highest on-demand list price from either provider. Vast.ai marketplace rates vary by host and are not included.',
         ],
         columns: ['GPU', 'VRAM', 'Hourly rate', 'Best for'],
         rows: [
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: 'Cheapest Cloud GPUs by the Hour',
         content: [
-          '<strong>Among the RunPod and Lambda listings checked, the cheapest cloud GPUs per hour are older 24 GB and 48 GB cards, starting at $0.16/hr.</strong> RunPod lists these Community and Secure Cloud rates; they suit small-model inference and testing, not large training runs.',
+          '<strong>Among the Runpod and Lambda listings checked, the cheapest cloud GPUs per hour are older 24 GB and 48 GB cards, starting at $0.16/hr.</strong> Runpod lists these Community and Secure Cloud rates; they suit small-model inference and testing, not large training runs.',
         ],
         columns: ['GPU', 'VRAM', 'Hourly rate', 'Best for'],
         rows: [
@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Summary',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Cloud GPUs cost about $0.34-0.89/hr for an RTX 4090, $1.19-3.19/hr for an A100 80 GB and $1.99-4.89/hr for an H100 80 GB.' },
-          { type: 'plain-terms', text: 'Renting a GPU in the cloud is billed by the hour, and the price depends on the card, the provider and whether the rental can be interrupted. Among RunPod and Lambda listings, smaller 24 GB cards are cheapest and handle small and mid-size models; A100 and H100 cards cost more and suit large models and training.' },
+          { type: 'plain-terms', text: 'Renting a GPU in the cloud is billed by the hour, and the price depends on the card, the provider and whether the rental can be interrupted. Among Runpod and Lambda listings, smaller 24 GB cards are cheapest and handle small and mid-size models; A100 and H100 cards cost more and suit large models and training.' },
         ],
       },
       faq: {
@@ -170,11 +170,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'How much does hourly GPU rental cost?',
-            a: 'Hourly GPU rental costs $0.16-0.89/hr for 24 GB consumer cards, $1.19-3.19/hr for an A100 80 GB and $1.99-4.89/hr for an H100 80 GB across RunPod and Lambda. Marketplace rates on Vast.ai vary by host.',
+            a: 'Hourly GPU rental costs $0.16-0.89/hr for 24 GB consumer cards, $1.19-3.19/hr for an A100 80 GB and $1.99-4.89/hr for an H100 80 GB across Runpod and Lambda. Marketplace rates on Vast.ai vary by host.',
           },
           {
             q: 'What is the cheapest GPU to rent by the hour?',
-            a: 'Among the RunPod listings checked, the RTX A5000 is cheapest at $0.16/hr on Community Cloud, followed by the RTX 3090 at $0.22/hr. Both have 24 GB of VRAM and suit small-model inference rather than training.',
+            a: 'Among the Runpod listings checked, the RTX A5000 is cheapest at $0.16/hr on Community Cloud, followed by the RTX 3090 at $0.22/hr. Both have 24 GB of VRAM and suit small-model inference rather than training.',
           },
           {
             q: 'When is renting a cloud GPU cheaper than buying one?',
@@ -190,7 +190,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'How do I find the cheapest GPU for my workload right now?',
-            a: 'Check at least two providers before booking — RunPod (managed) and Vast.ai (marketplace) cover both ends of the spectrum. Filter by required VRAM, then sort by price.',
+            a: 'Check at least two providers before booking — Runpod (managed) and Vast.ai (marketplace) cover both ends of the spectrum. Filter by required VRAM, then sort by price.',
           },
         ],
       },
@@ -198,7 +198,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Related Reading',
         items: [
-          '[RunPod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) — managed vs marketplace tradeoffs',
+          '[Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) — managed vs marketplace tradeoffs',
           '[Best GPU Under $600 for Local LLMs](/prompt-bites/best-gpu-under-600-local-llm) — buy vs rent decision context',
           '[Best GPU Buying Guide for Local LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — full hardware-buying overview',
           '[Local LLM vs Cloud GPU Cost](/local-llms/local-llm-vs-cloud-gpu-cost) — break-even hours and cost per token',
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-de.webp',
     title: 'Wie viel kostet eine Cloud-GPU pro Stunde 2026?',
     seoTitle: 'Cloud-GPU-Kosten pro Stunde 2026: RTX 4090, A100, H100',
-    metaDescription: 'Cloud-GPU-Kosten pro Stunde: RTX 4090 ab 0,34 $, A100 80 GB 1,19-3,19 $, H100 1,99-4,89 $. Günstigste Cloud-GPUs pro Stunde bei RunPod und Lambda.',
+    metaDescription: 'Cloud-GPU-Kosten pro Stunde: RTX 4090 ab 0,34 $, A100 80 GB 1,19-3,19 $, H100 1,99-4,89 $. Günstigste Cloud-GPUs pro Stunde bei Runpod und Lambda.',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4 Min. Lesezeit',
     leadAnswerBlock:
-      'Cloud-GPUs bei RunPod und Lambda: RTX 4090 0,34-0,89 $/h, A100 80 GB 1,19-3,19 $/h, H100 80 GB 1,99-4,89 $/h. Am günstigsten geprüft: RTX A5000 ab 0,16 $/h.',
+      'Cloud-GPUs bei Runpod und Lambda: RTX 4090 0,34-0,89 $/h, A100 80 GB 1,19-3,19 $/h, H100 80 GB 1,99-4,89 $/h. Am günstigsten geprüft: RTX A5000 ab 0,16 $/h.',
     toc: [
       { label: 'Beste Wahl nach Workload', anchor: '#best-pick' },
       { label: 'Stundentarife je Karte', anchor: '#comparison' },
@@ -241,10 +241,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Wie viel kostet eine Cloud-GPU pro Stunde 2026?',
-        answer: 'RTX 4090: 0,34-0,89 $/h. A100 80 GB: 1,19-3,19 $/h. H100 80 GB: 1,99-4,89 $/h. Am günstigsten in den geprüften RunPod- und Lambda-Angeboten: RTX A5000 ab 0,16 $/h.',
+        answer: 'RTX 4090: 0,34-0,89 $/h. A100 80 GB: 1,19-3,19 $/h. H100 80 GB: 1,99-4,89 $/h. Am günstigsten in den geprüften Runpod- und Lambda-Angeboten: RTX A5000 ab 0,16 $/h.',
         bullets: [
-          'RunPod listet die RTX 4090 mit 0,34 $/h in der Community Cloud und 0,89 $/h in der Secure Cloud.',
-          'Lambda berechnet 3,79 $/h für eine H100 PCIe und 4,59-4,89 $/h für eine H100 SXM; RunPod listet eine H100 PCIe ab 1,99 $/h.',
+          'Runpod listet die RTX 4090 mit 0,34 $/h in der Community Cloud und 0,89 $/h in der Secure Cloud.',
+          'Lambda berechnet 3,79 $/h für eine H100 PCIe und 4,59-4,89 $/h für eine H100 SXM; Runpod listet eine H100 PCIe ab 1,99 $/h.',
           'Vast.ai ist ein Marktplatz: Preise unterscheiden sich je Host, unterbrechbare Mieten sind günstiger — das Live-Raster prüfen.',
         ],
         updatedDate: '2026-11',
@@ -255,10 +255,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090: 0,34-0,89 $/h bei RunPod',
-          'A100 80 GB kostet 1,19-3,19 $/h bei RunPod und Lambda und ist das Arbeitstier für 70B-Inferenz und die meisten Fine-Tuning-Jobs',
+          'RTX 4090: 0,34-0,89 $/h bei Runpod',
+          'A100 80 GB kostet 1,19-3,19 $/h bei Runpod und Lambda und ist das Arbeitstier für 70B-Inferenz und die meisten Fine-Tuning-Jobs',
           'H100 80 GB kostet 1,99-4,89 $/h und lohnt sich nur für große Trainings oder latenzkritisches Serving',
-          'In den geprüften RunPod- und Lambda-Angeboten sind die günstigsten Cloud-GPUs pro Stunde ältere 24-GB-Karten ab 0,16 $/h — Tarife ändern sich oft, vor der Buchung die Anbieterseite prüfen',
+          'In den geprüften Runpod- und Lambda-Angeboten sind die günstigsten Cloud-GPUs pro Stunde ältere 24-GB-Karten ab 0,16 $/h — Tarife ändern sich oft, vor der Buchung die Anbieterseite prüfen',
         ],
       },
       bestPick: {
@@ -266,15 +266,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Beste Wahl: die Karte zum Workload passen',
         content: [
           '<strong>Die günstigste brauchbare Cloud-GPU ist die, die zum Modell mit dem kleinsten VRAM-Spielraum passt.</strong> Eine H100 für bis zu 4,89 $/h zu mieten, um ein 13B-Modell auszuführen, verschwendet 60+ GB VRAM, für die Sie zahlen.',
-          'Für 7B-13B-Inferenz: eine RTX 4090 24 GB für 0,34-0,89 $/h bei RunPod oder ein Marktplatz-Host bei Vast.ai. 24 GB VRAM reichen aus, und Consumer-Karten-Pools unterbieten Managed-Clouds.',
+          'Für 7B-13B-Inferenz: eine RTX 4090 24 GB für 0,34-0,89 $/h bei Runpod oder ein Marktplatz-Host bei Vast.ai. 24 GB VRAM reichen aus, und Consumer-Karten-Pools unterbieten Managed-Clouds.',
           'Für 70B-Inferenz oder mittleres Fine-Tuning: eine A100 80 GB für 1,19-3,19 $/h. Die 80 GB VRAM passen ein 70B-Modell bei Q4 mit Kontext-Reserve. Für Frontier-Modell-Training oder Produktions-Serving mit harten Latenzzielen: eine H100 80 GB für 1,99-4,89 $/h — nur dann sinnvoll, wenn nachhaltiger Durchsatz der Engpass ist.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod Cloud-GPUs',
+            productName: 'Runpod Cloud-GPUs',
             productCategory: 'cloud-gpu',
-            label: 'Aktuelle RunPod-GPU-Tarife prüfen',
+            label: 'Aktuelle Runpod-GPU-Tarife prüfen',
           },
           {
             url: 'https://www.vast.ai',
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Cloud-GPU-Stundentarife je Karte',
         content: [
-          '<strong>Die Bereiche unten kombinieren die On-Demand-Listenpreise von RunPod (Community und Secure Cloud) und Lambda.</strong> Das untere Ende ist RunPod Community Cloud; das obere Ende ist der höchste On-Demand-Listenpreis beider Anbieter. Vast.ai-Marktplatzpreise variieren je Host und sind nicht enthalten.',
+          '<strong>Die Bereiche unten kombinieren die On-Demand-Listenpreise von Runpod (Community und Secure Cloud) und Lambda.</strong> Das untere Ende ist Runpod Community Cloud; das obere Ende ist der höchste On-Demand-Listenpreis beider Anbieter. Vast.ai-Marktplatzpreise variieren je Host und sind nicht enthalten.',
         ],
         columns: ['GPU', 'VRAM', 'Stundenpreis', 'Geeignet für'],
         rows: [
@@ -328,7 +328,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: 'Günstigste Cloud-GPUs pro Stunde',
         content: [
-          '<strong>Unter den geprüften RunPod- und Lambda-Angeboten sind ältere 24-GB- und 48-GB-Karten pro Stunde am günstigsten, ab 0,16 $/h.</strong> RunPod listet diese Tarife für Community und Secure Cloud; sie eignen sich für Inferenz mit kleinen Modellen und Tests, nicht für große Trainingsläufe.',
+          '<strong>Unter den geprüften Runpod- und Lambda-Angeboten sind ältere 24-GB- und 48-GB-Karten pro Stunde am günstigsten, ab 0,16 $/h.</strong> Runpod listet diese Tarife für Community und Secure Cloud; sie eignen sich für Inferenz mit kleinen Modellen und Tests, nicht für große Trainingsläufe.',
         ],
         columns: ['GPU', 'VRAM', 'Stundenpreis', 'Geeignet für'],
         rows: [
@@ -366,7 +366,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Zusammenfassung',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Cloud-GPUs kosten etwa 0,34-0,89 $/h für eine RTX 4090, 1,19-3,19 $/h für eine A100 80 GB und 1,99-4,89 $/h für eine H100 80 GB.' },
-          { type: 'plain-terms', text: 'Eine GPU in der Cloud zu mieten wird pro Stunde abgerechnet; der Preis hängt von Karte, Anbieter und Unterbrechbarkeit ab. Bei RunPod und Lambda sind kleinere 24-GB-Karten am günstigsten und bewältigen kleine bis mittlere Modelle; A100- und H100-Karten kosten mehr und eignen sich für große Modelle und Training.' },
+          { type: 'plain-terms', text: 'Eine GPU in der Cloud zu mieten wird pro Stunde abgerechnet; der Preis hängt von Karte, Anbieter und Unterbrechbarkeit ab. Bei Runpod und Lambda sind kleinere 24-GB-Karten am günstigsten und bewältigen kleine bis mittlere Modelle; A100- und H100-Karten kosten mehr und eignen sich für große Modelle und Training.' },
         ],
       },
       faq: {
@@ -375,11 +375,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Wie viel kostet die GPU-Miete pro Stunde?',
-            a: 'Die GPU-Miete kostet bei RunPod und Lambda 0,16-0,89 $/h für 24-GB-Consumer-Karten, 1,19-3,19 $/h für eine A100 80 GB und 1,99-4,89 $/h für eine H100 80 GB. Marktplatzpreise bei Vast.ai variieren je Host.',
+            a: 'Die GPU-Miete kostet bei Runpod und Lambda 0,16-0,89 $/h für 24-GB-Consumer-Karten, 1,19-3,19 $/h für eine A100 80 GB und 1,99-4,89 $/h für eine H100 80 GB. Marktplatzpreise bei Vast.ai variieren je Host.',
           },
           {
             q: 'Welche GPU ist pro Stunde am günstigsten zu mieten?',
-            a: 'Unter den geprüften RunPod-Angeboten ist die RTX A5000 mit 0,16 $/h in der Community Cloud am günstigsten, gefolgt von der RTX 3090 mit 0,22 $/h. Beide haben 24 GB VRAM und eignen sich für Inferenz mit kleinen Modellen, nicht für Training.',
+            a: 'Unter den geprüften Runpod-Angeboten ist die RTX A5000 mit 0,16 $/h in der Community Cloud am günstigsten, gefolgt von der RTX 3090 mit 0,22 $/h. Beide haben 24 GB VRAM und eignen sich für Inferenz mit kleinen Modellen, nicht für Training.',
           },
           {
             q: 'Wann ist Miete günstiger als Kauf einer GPU?',
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Wie finde ich gerade die günstigste GPU für meinen Workload?',
-            a: 'Mindestens zwei Anbieter vor der Buchung prüfen — RunPod (Managed) und Vast.ai (Marktplatz) decken beide Enden des Spektrums ab. Nach benötigtem VRAM filtern, dann nach Preis sortieren.',
+            a: 'Mindestens zwei Anbieter vor der Buchung prüfen — Runpod (Managed) und Vast.ai (Marktplatz) decken beide Enden des Spektrums ab. Nach benötigtem VRAM filtern, dann nach Preis sortieren.',
           },
         ],
       },
@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Weiterführende Artikel',
         items: [
-          '[RunPod vs Vast.ai Preise](/prompt-bites/runpod-vs-vastai-pricing) — Managed vs Marktplatz im Vergleich',
+          '[Runpod vs Vast.ai Preise](/prompt-bites/runpod-vs-vastai-pricing) — Managed vs Marktplatz im Vergleich',
           '[Beste GPU unter 800 € für lokale LLMs](/prompt-bites/best-gpu-under-600-local-llm) — Kontext zur Kauf-vs-Miet-Entscheidung',
           '[GPU-Kaufberatung für lokale LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — vollständige Hardware-Kaufübersicht',
           '[Lokale GPU vs. Cloud-GPU: Kosten-Break-even](/local-llms/local-llm-vs-cloud-gpu-cost) — Break-even-Stunden und Kosten pro Token',
@@ -418,7 +418,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-fr.webp',
     title: 'Combien coûte un GPU cloud par heure en 2026 ?',
     seoTitle: 'Coût horaire d\'un GPU cloud 2026 : RTX 4090, A100, H100',
-    metaDescription: 'Coût horaire d\'un GPU cloud : RTX 4090 dès 0,34 $, A100 80 GB 1,19-3,19 $, H100 1,99-4,89 $. Les GPU cloud les moins chers, tarifs RunPod et Lambda.',
+    metaDescription: 'Coût horaire d\'un GPU cloud : RTX 4090 dès 0,34 $, A100 80 GB 1,19-3,19 $, H100 1,99-4,89 $. Les GPU cloud les moins chers, tarifs Runpod et Lambda.',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -433,7 +433,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4 min de lecture',
     leadAnswerBlock:
-      'GPU cloud chez RunPod et Lambda : RTX 4090 0,34-0,89 $/h, A100 80 GB 1,19-3,19 $/h, H100 80 GB 1,99-4,89 $/h. Le moins cher vérifié : RTX A5000 dès 0,16 $/h.',
+      'GPU cloud chez Runpod et Lambda : RTX 4090 0,34-0,89 $/h, A100 80 GB 1,19-3,19 $/h, H100 80 GB 1,99-4,89 $/h. Le moins cher vérifié : RTX A5000 dès 0,16 $/h.',
     toc: [
       { label: 'Meilleur choix selon la charge', anchor: '#best-pick' },
       { label: 'Tarifs horaires par carte', anchor: '#comparison' },
@@ -446,10 +446,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Combien coûte un GPU cloud par heure en 2026 ?',
-        answer: 'RTX 4090 : 0,34-0,89 $/h. A100 80 GB : 1,19-3,19 $/h. H100 80 GB : 1,99-4,89 $/h. Moins cher dans les offres RunPod et Lambda vérifiées : RTX A5000 dès 0,16 $/h.',
+        answer: 'RTX 4090 : 0,34-0,89 $/h. A100 80 GB : 1,19-3,19 $/h. H100 80 GB : 1,99-4,89 $/h. Moins cher dans les offres Runpod et Lambda vérifiées : RTX A5000 dès 0,16 $/h.',
         bullets: [
-          'RunPod affiche la RTX 4090 à 0,34 $/h en Community Cloud et 0,89 $/h en Secure Cloud.',
-          'Lambda facture 3,79 $/h pour une H100 PCIe et 4,59-4,89 $/h pour une H100 SXM ; RunPod affiche une H100 PCIe dès 1,99 $/h.',
+          'Runpod affiche la RTX 4090 à 0,34 $/h en Community Cloud et 0,89 $/h en Secure Cloud.',
+          'Lambda facture 3,79 $/h pour une H100 PCIe et 4,59-4,89 $/h pour une H100 SXM ; Runpod affiche une H100 PCIe dès 1,99 $/h.',
           'Vast.ai est une place de marché : les prix varient selon l\'hôte et les locations interruptibles coûtent moins ; consultez la grille en direct.',
         ],
         updatedDate: '2026-11',
@@ -460,10 +460,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090 : 0,34-0,89 $/h chez RunPod',
-          'L\'A100 80 GB coûte 1,19-3,19 $/h chez RunPod et Lambda et reste la valeur sûre pour l\'inférence 70B et la plupart des fine-tunings',
+          'RTX 4090 : 0,34-0,89 $/h chez Runpod',
+          'L\'A100 80 GB coûte 1,19-3,19 $/h chez Runpod et Lambda et reste la valeur sûre pour l\'inférence 70B et la plupart des fine-tunings',
           'La H100 80 GB coûte 1,99-4,89 $/h et ne vaut la peine que pour les gros entraînements ou le service à latence critique',
-          'Parmi les offres RunPod et Lambda vérifiées, les GPU cloud les moins chers à l\'heure sont d\'anciennes cartes de 24 GB dès 0,16 $/h — les tarifs changent souvent, vérifiez la page du fournisseur avant de réserver',
+          'Parmi les offres Runpod et Lambda vérifiées, les GPU cloud les moins chers à l\'heure sont d\'anciennes cartes de 24 GB dès 0,16 $/h — les tarifs changent souvent, vérifiez la page du fournisseur avant de réserver',
         ],
       },
       bestPick: {
@@ -471,15 +471,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Meilleur choix : adapter la carte à la charge',
         content: [
           '<strong>Le GPU cloud le moins cher est celui qui accueille votre modèle avec le moins de VRAM excédentaire.</strong> Louer une H100 jusqu\'à 4,89 $/h pour un modèle 13B gaspille plus de 60 GB de VRAM que vous payez.',
-          'Pour l\'inférence 7B-13B : une RTX 4090 24 GB à 0,34-0,89 $/h chez RunPod, ou un hôte de la place de marché Vast.ai. 24 GB de VRAM suffisent, et les parcs de cartes grand public sont moins chers que les clouds gérés.',
+          'Pour l\'inférence 7B-13B : une RTX 4090 24 GB à 0,34-0,89 $/h chez Runpod, ou un hôte de la place de marché Vast.ai. 24 GB de VRAM suffisent, et les parcs de cartes grand public sont moins chers que les clouds gérés.',
           'Pour l\'inférence 70B ou le fine-tuning de taille moyenne : une A100 80 GB à 1,19-3,19 $/h. Les 80 GB de VRAM accueillent un modèle 70B en Q4 avec de la marge de contexte. Pour l\'entraînement de modèles de pointe ou le service de production à latence stricte : une H100 80 GB à 1,99-4,89 $/h — utile seulement quand le débit soutenu est la contrainte.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU cloud',
+            productName: 'Runpod GPU cloud',
             productCategory: 'cloud-gpu',
-            label: 'Vérifier les tarifs GPU actuels sur RunPod',
+            label: 'Vérifier les tarifs GPU actuels sur Runpod',
           },
           {
             url: 'https://www.vast.ai',
@@ -499,7 +499,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Tarifs horaires GPU cloud par carte',
         content: [
-          '<strong>Les plages ci-dessous combinent les prix catalogue à la demande de RunPod (Community et Secure Cloud) et de Lambda.</strong> La borne basse correspond à RunPod Community Cloud ; la borne haute au prix catalogue à la demande le plus élevé des deux fournisseurs. Les tarifs de la place de marché Vast.ai varient selon l\'hôte et ne sont pas inclus.',
+          '<strong>Les plages ci-dessous combinent les prix catalogue à la demande de Runpod (Community et Secure Cloud) et de Lambda.</strong> La borne basse correspond à Runpod Community Cloud ; la borne haute au prix catalogue à la demande le plus élevé des deux fournisseurs. Les tarifs de la place de marché Vast.ai varient selon l\'hôte et ne sont pas inclus.',
         ],
         columns: ['GPU', 'VRAM', 'Tarif horaire', 'Idéal pour'],
         rows: [
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: 'GPU cloud les moins chers à l\'heure',
         content: [
-          '<strong>Parmi les offres RunPod et Lambda examinées, les GPU cloud les moins chers à l\'heure sont d\'anciennes cartes de 24 GB et 48 GB, dès 0,16 $/h.</strong> RunPod affiche ces tarifs Community et Secure Cloud ; ils conviennent à l\'inférence de petits modèles et aux tests, pas aux gros entraînements.',
+          '<strong>Parmi les offres Runpod et Lambda examinées, les GPU cloud les moins chers à l\'heure sont d\'anciennes cartes de 24 GB et 48 GB, dès 0,16 $/h.</strong> Runpod affiche ces tarifs Community et Secure Cloud ; ils conviennent à l\'inférence de petits modèles et aux tests, pas aux gros entraînements.',
         ],
         columns: ['GPU', 'VRAM', 'Tarif horaire', 'Idéal pour'],
         rows: [
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Résumé',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Un GPU cloud coûte environ 0,34-0,89 $/h pour une RTX 4090, 1,19-3,19 $/h pour une A100 80 GB et 1,99-4,89 $/h pour une H100 80 GB.' },
-          { type: 'plain-terms', text: 'La location d\'un GPU dans le cloud est facturée à l\'heure ; le prix dépend de la carte, du fournisseur et de l\'interruptibilité. Chez RunPod et Lambda, les cartes de 24 GB sont les moins chères et gèrent les modèles petits et moyens ; les A100 et H100 coûtent plus cher et conviennent aux grands modèles et à l\'entraînement.' },
+          { type: 'plain-terms', text: 'La location d\'un GPU dans le cloud est facturée à l\'heure ; le prix dépend de la carte, du fournisseur et de l\'interruptibilité. Chez Runpod et Lambda, les cartes de 24 GB sont les moins chères et gèrent les modèles petits et moyens ; les A100 et H100 coûtent plus cher et conviennent aux grands modèles et à l\'entraînement.' },
         ],
       },
       faq: {
@@ -580,11 +580,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Combien coûte la location d\'un GPU à l\'heure ?',
-            a: 'La location d\'un GPU coûte 0,16-0,89 $/h pour les cartes grand public de 24 GB, 1,19-3,19 $/h pour une A100 80 GB et 1,99-4,89 $/h pour une H100 80 GB chez RunPod et Lambda. Les tarifs de la place de marché Vast.ai varient selon l\'hôte.',
+            a: 'La location d\'un GPU coûte 0,16-0,89 $/h pour les cartes grand public de 24 GB, 1,19-3,19 $/h pour une A100 80 GB et 1,99-4,89 $/h pour une H100 80 GB chez Runpod et Lambda. Les tarifs de la place de marché Vast.ai varient selon l\'hôte.',
           },
           {
             q: 'Quel est le GPU le moins cher à louer à l\'heure ?',
-            a: 'Parmi les offres RunPod examinées, la RTX A5000 est la moins chère à 0,16 $/h en Community Cloud, suivie de la RTX 3090 à 0,22 $/h. Toutes deux ont 24 GB de VRAM et conviennent à l\'inférence de petits modèles, pas à l\'entraînement.',
+            a: 'Parmi les offres Runpod examinées, la RTX A5000 est la moins chère à 0,16 $/h en Community Cloud, suivie de la RTX 3090 à 0,22 $/h. Toutes deux ont 24 GB de VRAM et conviennent à l\'inférence de petits modèles, pas à l\'entraînement.',
           },
           {
             q: 'Quand louer un GPU cloud revient-il moins cher qu\'en acheter un ?',
@@ -600,7 +600,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Comment trouver le GPU le moins cher pour ma charge de travail ?',
-            a: 'Comparez au moins deux fournisseurs avant de réserver — RunPod (géré) et Vast.ai (place de marché) couvrent les deux extrémités du spectre. Filtrez par VRAM requise, puis triez par prix.',
+            a: 'Comparez au moins deux fournisseurs avant de réserver — Runpod (géré) et Vast.ai (place de marché) couvrent les deux extrémités du spectre. Filtrez par VRAM requise, puis triez par prix.',
           },
         ],
       },
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Lectures complémentaires',
         items: [
-          '[RunPod vs Vast.ai prix](/prompt-bites/runpod-vs-vastai-pricing) — managé vs marketplace',
+          '[Runpod vs Vast.ai prix](/prompt-bites/runpod-vs-vastai-pricing) — managé vs marketplace',
           '[Meilleur GPU sous 600 € pour LLM local](/prompt-bites/best-gpu-under-600-local-llm) — contexte acheter vs louer',
           '[Guide d\'achat GPU pour LLM local 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — vue d\'achat matériel complète',
           '[GPU local vs cloud pour LLM : seuil de rentabilité](/local-llms/local-llm-vs-cloud-gpu-cost) — heures de rentabilité et coût par token',
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-ja.webp',
     title: '2026年、クラウドGPUの時間料金はいくら？',
     seoTitle: 'クラウドGPU 時間料金 2026 | Prompt Bites',
-    metaDescription: 'クラウドGPUの時間料金:RTX 4090は$0.34から、A100 80 GBは$1.19-3.19、H100は$1.99-4.89。RunPodとLambdaの料金で見る時間あたり最安のクラウドGPU。',
+    metaDescription: 'クラウドGPUの時間料金:RTX 4090は$0.34から、A100 80 GBは$1.19-3.19、H100は$1.99-4.89。RunpodとLambdaの料金で見る時間あたり最安のクラウドGPU。',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4分で読める',
     leadAnswerBlock:
-      'クラウドGPUの料金は、RunPodとLambdaでRTX 4090が$0.34-0.89/h、A100 80 GBが$1.19-3.19/h、H100 80 GBが$1.99-4.89/hです。確認した掲載で最安はRTX A5000の$0.16/hからです。Vast.aiはホストごとに価格が変わります。',
+      'クラウドGPUの料金は、RunpodとLambdaでRTX 4090が$0.34-0.89/h、A100 80 GBが$1.19-3.19/h、H100 80 GBが$1.99-4.89/hです。確認した掲載で最安はRTX A5000の$0.16/hからです。Vast.aiはホストごとに価格が変わります。',
     toc: [
       { label: 'ワークロード別ベストピック', anchor: '#best-pick' },
       { label: 'カード別クラウドGPU時間料金', anchor: '#comparison' },
@@ -651,10 +651,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ja: {
         question: '2026年、クラウドGPUの時間料金はいくら？',
-        answer: 'RTX 4090: $0.34-0.89/h。A100 80 GB: $1.19-3.19/h。H100 80 GB: $1.99-4.89/h。確認したRunPodとLambdaの掲載で時間あたり最安: RTX A5000が$0.16/hから。',
+        answer: 'RTX 4090: $0.34-0.89/h。A100 80 GB: $1.19-3.19/h。H100 80 GB: $1.99-4.89/h。確認したRunpodとLambdaの掲載で時間あたり最安: RTX A5000が$0.16/hから。',
         bullets: [
-          'RunPodはRTX 4090をCommunity Cloudで$0.34/h、Secure Cloudで$0.89/hと掲載しています。',
-          'LambdaはH100 PCIeを$3.79/h、H100 SXMを$4.59-4.89/hで提供。RunPodのH100 PCIeは$1.99/hからです。',
+          'RunpodはRTX 4090をCommunity Cloudで$0.34/h、Secure Cloudで$0.89/hと掲載しています。',
+          'LambdaはH100 PCIeを$3.79/h、H100 SXMを$4.59-4.89/hで提供。RunpodのH100 PCIeは$1.99/hからです。',
           'Vast.aiはマーケットプレイスで、価格はホストごとに異なり、中断可能なレンタルは安くなります。ライブ一覧を確認してください。',
         ],
         updatedDate: '2026-11',
@@ -665,10 +665,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090 24 GBはRunPodで$0.34-0.89/h — 13B-30B推論向けの低コストな選択肢',
-          'A100 80 GBはRunPodとLambdaで$1.19-3.19/hで、70B推論とほとんどのファインチューニングの主力',
+          'RTX 4090 24 GBはRunpodで$0.34-0.89/h — 13B-30B推論向けの低コストな選択肢',
+          'A100 80 GBはRunpodとLambdaで$1.19-3.19/hで、70B推論とほとんどのファインチューニングの主力',
           'H100 80 GBは$1.99-4.89/hで、大規模トレーニングやレイテンシ重視のサービングでのみ価値がある',
-          '確認したRunPodとLambdaの掲載では、時間あたり最安のクラウドGPUは$0.16/hからの旧世代24 GBカード — 料金は頻繁に変わるため、予約前に各社ページを確認',
+          '確認したRunpodとLambdaの掲載では、時間あたり最安のクラウドGPUは$0.16/hからの旧世代24 GBカード — 料金は頻繁に変わるため、予約前に各社ページを確認',
         ],
       },
       bestPick: {
@@ -676,15 +676,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'ベストピック：ワークロードに合うカードを選ぶ',
         content: [
           '<strong>最も安く使えるクラウドGPUとは、モデルが収まる最小限のVRAMを持つGPUです。</strong>13Bモデルのために最大$4.89/hのH100を借りると、支払っているVRAMの60 GB以上が無駄になります。',
-          '7B-13B推論には、RunPodで$0.34-0.89/hのRTX 4090 24 GB、またはVast.aiのマーケットプレイスホスト。24 GBのVRAMで十分で、コンシューマーカードのプールはマネージドクラウドより安価です。',
+          '7B-13B推論には、Runpodで$0.34-0.89/hのRTX 4090 24 GB、またはVast.aiのマーケットプレイスホスト。24 GBのVRAMで十分で、コンシューマーカードのプールはマネージドクラウドより安価です。',
           '70B推論や中規模ファインチューニングには、$1.19-3.19/hのA100 80 GB。80 GBのVRAMなら70BモデルをQ4でコンテキストの余裕を持って載せられます。最先端モデルのトレーニングや厳しいレイテンシ目標の本番サービングには、$1.99-4.89/hのH100 80 GB — 持続スループットが制約になる場合のみ価値があります。',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPodクラウドGPU',
+            productName: 'RunpodクラウドGPU',
             productCategory: 'cloud-gpu',
-            label: 'RunPodの現在のGPU料金を確認',
+            label: 'Runpodの現在のGPU料金を確認',
           },
           {
             url: 'https://www.vast.ai',
@@ -704,7 +704,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'カード別クラウドGPU時間料金',
         content: [
-          '<strong>以下の範囲は、RunPod(Community CloudとSecure Cloud)とLambdaのオンデマンド定価を合わせたものです。</strong>下限はRunPod Community Cloud、上限は両社のオンデマンド定価の最高値です。Vast.aiのマーケットプレイス価格はホストごとに異なるため含めていません。',
+          '<strong>以下の範囲は、Runpod(Community CloudとSecure Cloud)とLambdaのオンデマンド定価を合わせたものです。</strong>下限はRunpod Community Cloud、上限は両社のオンデマンド定価の最高値です。Vast.aiのマーケットプレイス価格はホストごとに異なるため含めていません。',
         ],
         columns: ['GPU', 'VRAM', '時間料金', '適した用途'],
         rows: [
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: '時間あたり最安のクラウドGPU',
         content: [
-          '<strong>確認したRunPodとLambdaの掲載の中で、時間あたり最も安いクラウドGPUは$0.16/hからの旧世代24 GB・48 GBカードです。</strong>RunPodがCommunity CloudとSecure Cloudの料金を掲載しており、小型モデルの推論やテスト向きで、大規模トレーニングには向きません。',
+          '<strong>確認したRunpodとLambdaの掲載の中で、時間あたり最も安いクラウドGPUは$0.16/hからの旧世代24 GB・48 GBカードです。</strong>RunpodがCommunity CloudとSecure Cloudの料金を掲載しており、小型モデルの推論やテスト向きで、大規模トレーニングには向きません。',
         ],
         columns: ['GPU', 'VRAM', '時間料金', '適した用途'],
         rows: [
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '要約',
         snippetBlocks: [
           { type: 'one-sentence', text: 'クラウドGPUの料金は、RTX 4090が約$0.34-0.89/h、A100 80 GBが$1.19-3.19/h、H100 80 GBが$1.99-4.89/hです。' },
-          { type: 'plain-terms', text: 'クラウドでGPUを借りる料金は時間単位で課金され、カードの種類、プロバイダー、中断可能かどうかで決まります。RunPodとLambdaの掲載では、24 GBクラスの小型カードが最も安く、小〜中規模モデルに対応します。A100とH100は高価で、大規模モデルやトレーニング向きです。' },
+          { type: 'plain-terms', text: 'クラウドでGPUを借りる料金は時間単位で課金され、カードの種類、プロバイダー、中断可能かどうかで決まります。RunpodとLambdaの掲載では、24 GBクラスの小型カードが最も安く、小〜中規模モデルに対応します。A100とH100は高価で、大規模モデルやトレーニング向きです。' },
         ],
       },
       faq: {
@@ -785,11 +785,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'GPUレンタルの時間料金はいくらですか？',
-            a: 'RunPodとLambdaでは、24 GBのコンシューマーカードが$0.16-0.89/h、A100 80 GBが$1.19-3.19/h、H100 80 GBが$1.99-4.89/hです。Vast.aiのマーケットプレイス料金はホストごとに異なります。',
+            a: 'RunpodとLambdaでは、24 GBのコンシューマーカードが$0.16-0.89/h、A100 80 GBが$1.19-3.19/h、H100 80 GBが$1.99-4.89/hです。Vast.aiのマーケットプレイス料金はホストごとに異なります。',
           },
           {
             q: '時間単位で借りられる最も安いGPUは？',
-            a: '確認したRunPodの掲載では、Community CloudのRTX A5000が$0.16/hで最安、次いでRTX 3090が$0.22/hです。どちらも24 GBのVRAMで、トレーニングではなく小型モデルの推論向きです。',
+            a: '確認したRunpodの掲載では、Community CloudのRTX A5000が$0.16/hで最安、次いでRTX 3090が$0.22/hです。どちらも24 GBのVRAMで、トレーニングではなく小型モデルの推論向きです。',
           },
           {
             q: 'クラウドGPUを借りる方が購入より安いのはいつですか？',
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '今の自分のワークロードに最も安いGPUを見つけるには？',
-            a: '予約前に少なくとも2社を確認してください。RunPod(マネージド)とVast.ai(マーケットプレイス)で両極をカバーできます。必要なVRAMで絞り込み、価格順に並べ替えます。',
+            a: '予約前に少なくとも2社を確認してください。Runpod(マネージド)とVast.ai(マーケットプレイス)で両極をカバーできます。必要なVRAMで絞り込み、価格順に並べ替えます。',
           },
         ],
       },
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: '関連記事',
         items: [
-          '[RunPod vs Vast.ai 料金](/prompt-bites/runpod-vs-vastai-pricing) — マネージド対マーケットのトレードオフ',
+          '[Runpod vs Vast.ai 料金](/prompt-bites/runpod-vs-vastai-pricing) — マネージド対マーケットのトレードオフ',
           '[600ドル以下のローカルLLM向けベストGPU](/prompt-bites/best-gpu-under-600-local-llm) — 購入対レンタルの判断材料',
           '[2026年ローカルLLM向けGPU購入ガイド](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — ハードウェア購入の全体像',
           '[LLM向けローカルGPUとクラウドGPUの費用：損益分岐](/local-llms/local-llm-vs-cloud-gpu-cost) — 損益分岐の時間と1トークンあたりの費用',
@@ -828,7 +828,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-zh.webp',
     title: '2026年云GPU每小时多少钱？',
     seoTitle: '云GPU每小时价格 2026 | Prompt Bites',
-    metaDescription: '云GPU每小时价格:RTX 4090 起价$0.34,A100 80 GB $1.19-3.19,H100 $1.99-4.89。附RunPod和Lambda报价的最便宜按小时计费云GPU。',
+    metaDescription: '云GPU每小时价格:RTX 4090 起价$0.34,A100 80 GB $1.19-3.19,H100 $1.99-4.89。附Runpod和Lambda报价的最便宜按小时计费云GPU。',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -843,7 +843,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '阅读约4分钟',
     leadAnswerBlock:
-      '在RunPod和Lambda上,云GPU价格为:RTX 4090 $0.34-0.89/h,A100 80 GB $1.19-3.19/h,H100 80 GB $1.99-4.89/h。在已查看的报价中最便宜的是RTX A5000,$0.16/h起。Vast.ai价格因主机而异。',
+      '在Runpod和Lambda上,云GPU价格为:RTX 4090 $0.34-0.89/h,A100 80 GB $1.19-3.19/h,H100 80 GB $1.99-4.89/h。在已查看的报价中最便宜的是RTX A5000,$0.16/h起。Vast.ai价格因主机而异。',
     toc: [
       { label: '按负载的最佳选择', anchor: '#best-pick' },
       { label: '按卡型的云GPU小时价', anchor: '#comparison' },
@@ -856,10 +856,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '2026年云GPU每小时多少钱？',
-        answer: 'RTX 4090: $0.34-0.89/h。A100 80 GB: $1.19-3.19/h。H100 80 GB: $1.99-4.89/h。在已查看的RunPod和Lambda报价中按小时最便宜: RTX A5000起价$0.16/h。',
+        answer: 'RTX 4090: $0.34-0.89/h。A100 80 GB: $1.19-3.19/h。H100 80 GB: $1.99-4.89/h。在已查看的Runpod和Lambda报价中按小时最便宜: RTX A5000起价$0.16/h。',
         bullets: [
-          'RunPod列出的RTX 4090价格为:Community Cloud $0.34/h,Secure Cloud $0.89/h。',
-          'Lambda的H100 PCIe为$3.79/h,H100 SXM为$4.59-4.89/h;RunPod的H100 PCIe起价$1.99/h。',
+          'Runpod列出的RTX 4090价格为:Community Cloud $0.34/h,Secure Cloud $0.89/h。',
+          'Lambda的H100 PCIe为$3.79/h,H100 SXM为$4.59-4.89/h;Runpod的H100 PCIe起价$1.99/h。',
           'Vast.ai是市场模式:价格因主机而异,可中断租用更便宜,请查看实时列表。',
         ],
         updatedDate: '2026-11',
@@ -870,10 +870,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090 24 GB在RunPod上为$0.34-0.89/h——13B-30B推理的低成本选择',
-          'A100 80 GB在RunPod和Lambda为$1.19-3.19/h,是70B推理和大多数微调任务的主力',
+          'RTX 4090 24 GB在Runpod上为$0.34-0.89/h——13B-30B推理的低成本选择',
+          'A100 80 GB在Runpod和Lambda为$1.19-3.19/h,是70B推理和大多数微调任务的主力',
           'H100 80 GB为$1.99-4.89/h,只有大规模训练或对延迟要求严格的服务才值得',
-          '在已查看的RunPod和Lambda报价中,按小时计最便宜的云GPU是起价$0.16/h的旧款24 GB显卡——价格经常变动,预订前请查看服务商页面',
+          '在已查看的Runpod和Lambda报价中,按小时计最便宜的云GPU是起价$0.16/h的旧款24 GB显卡——价格经常变动,预订前请查看服务商页面',
         ],
       },
       bestPick: {
@@ -881,15 +881,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '最佳选择:让卡匹配负载',
         content: [
           '<strong>最便宜的可行云GPU,是刚好能装下模型、VRAM余量最小的那一款。</strong>为运行13B模型而租用最高$4.89/h的H100,会浪费你所付费的60 GB以上VRAM。',
-          '7B-13B推理:RunPod上$0.34-0.89/h的RTX 4090 24 GB,或Vast.ai市场上的主机。24 GB VRAM已足够,消费级显卡池比托管云更便宜。',
+          '7B-13B推理:Runpod上$0.34-0.89/h的RTX 4090 24 GB,或Vast.ai市场上的主机。24 GB VRAM已足够,消费级显卡池比托管云更便宜。',
           '70B推理或中等规模微调:$1.19-3.19/h的A100 80 GB。80 GB VRAM可在Q4下容纳70B模型并保留上下文余量。前沿模型训练或有严格延迟目标的生产服务:$1.99-4.89/h的H100 80 GB——仅当持续吞吐量是瓶颈时才值得。',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod云GPU',
+            productName: 'Runpod云GPU',
             productCategory: 'cloud-gpu',
-            label: '查看RunPod当前GPU费率',
+            label: '查看Runpod当前GPU费率',
           },
           {
             url: 'https://www.vast.ai',
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: '按卡型云GPU小时价',
         content: [
-          '<strong>下列区间综合了RunPod(Community Cloud和Secure Cloud)与Lambda的按需标价。</strong>下限为RunPod Community Cloud;上限为两家服务商中最高的按需标价。Vast.ai市场价格因主机而异,未计入。',
+          '<strong>下列区间综合了Runpod(Community Cloud和Secure Cloud)与Lambda的按需标价。</strong>下限为Runpod Community Cloud;上限为两家服务商中最高的按需标价。Vast.ai市场价格因主机而异,未计入。',
         ],
         columns: ['GPU', 'VRAM', '每小时价格', '适用场景'],
         rows: [
@@ -943,7 +943,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: '按小时计最便宜的云GPU',
         content: [
-          '<strong>在已核对的RunPod和Lambda报价中,按小时计最便宜的云GPU是旧款24 GB和48 GB显卡,起价$0.16/h。</strong>RunPod列出了这些Community Cloud和Secure Cloud价格;适合小模型推理和测试,不适合大型训练。',
+          '<strong>在已核对的Runpod和Lambda报价中,按小时计最便宜的云GPU是旧款24 GB和48 GB显卡,起价$0.16/h。</strong>Runpod列出了这些Community Cloud和Secure Cloud价格;适合小模型推理和测试,不适合大型训练。',
         ],
         columns: ['GPU', 'VRAM', '每小时价格', '适用场景'],
         rows: [
@@ -981,7 +981,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '摘要',
         snippetBlocks: [
           { type: 'one-sentence', text: '云GPU价格约为:RTX 4090 $0.34-0.89/h,A100 80 GB $1.19-3.19/h,H100 80 GB $1.99-4.89/h。' },
-          { type: 'plain-terms', text: '在云端租用GPU按小时计费,价格取决于显卡型号、服务商以及租用是否可中断。在RunPod和Lambda的报价中,24 GB级的小型显卡最便宜,可运行中小型模型;A100和H100价格更高,适合大模型和训练。' },
+          { type: 'plain-terms', text: '在云端租用GPU按小时计费,价格取决于显卡型号、服务商以及租用是否可中断。在Runpod和Lambda的报价中,24 GB级的小型显卡最便宜,可运行中小型模型;A100和H100价格更高,适合大模型和训练。' },
         ],
       },
       faq: {
@@ -990,11 +990,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '按小时租用GPU要多少钱？',
-            a: '在RunPod和Lambda,24 GB消费级显卡每小时$0.16-0.89,A100 80 GB为$1.19-3.19,H100 80 GB为$1.99-4.89。Vast.ai市场价格因主机而异。',
+            a: '在Runpod和Lambda,24 GB消费级显卡每小时$0.16-0.89,A100 80 GB为$1.19-3.19,H100 80 GB为$1.99-4.89。Vast.ai市场价格因主机而异。',
           },
           {
             q: '按小时租用,最便宜的GPU是哪款？',
-            a: '在已核对的RunPod报价中,Community Cloud的RTX A5000最便宜,为$0.16/h,其次是RTX 3090,为$0.22/h。两者都有24 GB VRAM,适合小模型推理而非训练。',
+            a: '在已核对的Runpod报价中,Community Cloud的RTX A5000最便宜,为$0.16/h,其次是RTX 3090,为$0.22/h。两者都有24 GB VRAM,适合小模型推理而非训练。',
           },
           {
             q: '租用云GPU什么时候比购买更划算？',
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '如何找到当前最适合我任务的最便宜GPU？',
-            a: '预订前至少比较两家服务商——RunPod(托管)和Vast.ai(市场)覆盖了两个极端。先按所需VRAM筛选,再按价格排序。',
+            a: '预订前至少比较两家服务商——Runpod(托管)和Vast.ai(市场)覆盖了两个极端。先按所需VRAM筛选,再按价格排序。',
           },
         ],
       },
@@ -1018,7 +1018,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: '延伸阅读',
         items: [
-          '[RunPod vs Vast.ai 价格](/prompt-bites/runpod-vs-vastai-pricing) — 托管vs市场权衡',
+          '[Runpod vs Vast.ai 价格](/prompt-bites/runpod-vs-vastai-pricing) — 托管vs市场权衡',
           '[600美元以下本地LLM最佳GPU](/prompt-bites/best-gpu-under-600-local-llm) — 买与租决策背景',
           '[2026本地LLM GPU购买指南](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 硬件购买全景',
           '[LLM本地GPU与云GPU成本：盈亏平衡](/local-llms/local-llm-vs-cloud-gpu-cost) — 盈亏平衡小时数与每token成本',
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-pt.webp',
     title: 'Quanto custa uma GPU na nuvem por hora em 2026?',
     seoTitle: 'Preço de GPU na nuvem por hora 2026 | Prompt Bites',
-    metaDescription: 'Custo de GPU na nuvem por hora: RTX 4090 a partir de $0,34, A100 80 GB $1,19–3,19, H100 $1,99–4,89. As mais baratas, com preços da RunPod e Lambda.',
+    metaDescription: 'Custo de GPU na nuvem por hora: RTX 4090 a partir de $0,34, A100 80 GB $1,19–3,19, H100 $1,99–4,89. As mais baratas, com preços da Runpod e Lambda.',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4 min de leitura',
     leadAnswerBlock:
-      'GPU na nuvem na RunPod e na Lambda: RTX 4090 $0,34–0,89/h, A100 80 GB $1,19–3,19/h, H100 80 GB $1,99–4,89/h. A mais barata verificada: RTX A5000 desde $0,16/h.',
+      'GPU na nuvem na Runpod e na Lambda: RTX 4090 $0,34–0,89/h, A100 80 GB $1,19–3,19/h, H100 80 GB $1,99–4,89/h. A mais barata verificada: RTX A5000 desde $0,16/h.',
     toc: [
       { label: 'Melhor opção por carga de trabalho', anchor: '#best-pick' },
       { label: 'Tarifas horárias de GPU por placa', anchor: '#comparison' },
@@ -1061,10 +1061,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Quanto custa uma GPU na nuvem por hora em 2026?',
-        answer: 'RTX 4090: $0,34–0,89/h. A100 80 GB: $1,19–3,19/h. H100 80 GB: $1,99–4,89/h. Mais barata nas ofertas RunPod e Lambda verificadas: RTX A5000 a partir de $0,16/h.',
+        answer: 'RTX 4090: $0,34–0,89/h. A100 80 GB: $1,19–3,19/h. H100 80 GB: $1,99–4,89/h. Mais barata nas ofertas Runpod e Lambda verificadas: RTX A5000 a partir de $0,16/h.',
         bullets: [
-          'A RunPod lista a RTX 4090 a $0,34/h na Community Cloud e $0,89/h na Secure Cloud.',
-          'A Lambda cobra $3,79/h por uma H100 PCIe e $4,59–4,89/h por uma H100 SXM; a RunPod lista uma H100 PCIe a partir de $1,99/h.',
+          'A Runpod lista a RTX 4090 a $0,34/h na Community Cloud e $0,89/h na Secure Cloud.',
+          'A Lambda cobra $3,79/h por uma H100 PCIe e $4,59–4,89/h por uma H100 SXM; a Runpod lista uma H100 PCIe a partir de $1,99/h.',
           'A Vast.ai é um marketplace: os preços variam por host e aluguéis interrompíveis custam menos; consulte a grade ao vivo.',
         ],
         updatedDate: '2026-11',
@@ -1075,10 +1075,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090: $0,34–0,89/h na RunPod',
-          'A A100 80 GB custa $1,19–3,19/h na RunPod e na Lambda e é a base para inferência de 70B e a maioria dos fine-tunings',
+          'RTX 4090: $0,34–0,89/h na Runpod',
+          'A A100 80 GB custa $1,19–3,19/h na Runpod e na Lambda e é a base para inferência de 70B e a maioria dos fine-tunings',
           'A H100 80 GB custa $1,99–4,89/h e só vale a pena para treinamento em grande escala ou serviço com latência crítica',
-          'Nas ofertas RunPod e Lambda verificadas, as GPUs na nuvem mais baratas por hora são placas antigas de 24 GB a partir de $0,16/h — os preços mudam com frequência; confira a página do provedor antes de reservar',
+          'Nas ofertas Runpod e Lambda verificadas, as GPUs na nuvem mais baratas por hora são placas antigas de 24 GB a partir de $0,16/h — os preços mudam com frequência; confira a página do provedor antes de reservar',
         ],
       },
       bestPick: {
@@ -1086,15 +1086,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Melhor opção: ajuste a placa à carga de trabalho',
         content: [
           '<strong>A GPU na nuvem mais barata é a que comporta o seu modelo com a menor sobra de VRAM.</strong> Alugar uma H100 por até $4,89/h para rodar um modelo de 13B desperdiça mais de 60 GB de VRAM pelos quais você paga.',
-          'Para inferência de 7B–13B: uma RTX 4090 24 GB a $0,34–0,89/h na RunPod, ou um host do marketplace da Vast.ai. 24 GB de VRAM são suficientes, e os pools de placas de consumo custam menos que as nuvens gerenciadas.',
+          'Para inferência de 7B–13B: uma RTX 4090 24 GB a $0,34–0,89/h na Runpod, ou um host do marketplace da Vast.ai. 24 GB de VRAM são suficientes, e os pools de placas de consumo custam menos que as nuvens gerenciadas.',
           'Para inferência de 70B ou fine-tuning de porte médio: uma A100 80 GB a $1,19–3,19/h. Os 80 GB de VRAM comportam um modelo de 70B em Q4 com folga de contexto. Para treinamento de modelos de ponta ou serviço de produção com metas de latência rígidas: uma H100 80 GB a $1,99–4,89/h — só vale quando a vazão sustentada é a restrição.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod cloud GPUs',
+            productName: 'Runpod cloud GPUs',
             productCategory: 'cloud-gpu',
-            label: 'Ver tarifas atuais de GPU no RunPod',
+            label: 'Ver tarifas atuais de GPU no Runpod',
           },
           {
             url: 'https://www.vast.ai',
@@ -1114,7 +1114,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Tarifas horárias de GPU na nuvem por placa',
         content: [
-          '<strong>As faixas abaixo combinam os preços de tabela sob demanda da RunPod (Community e Secure Cloud) e da Lambda.</strong> O limite inferior é a RunPod Community Cloud; o superior é o maior preço de tabela sob demanda entre os dois provedores. Os preços do marketplace da Vast.ai variam por host e não estão incluídos.',
+          '<strong>As faixas abaixo combinam os preços de tabela sob demanda da Runpod (Community e Secure Cloud) e da Lambda.</strong> O limite inferior é a Runpod Community Cloud; o superior é o maior preço de tabela sob demanda entre os dois provedores. Os preços do marketplace da Vast.ai variam por host e não estão incluídos.',
         ],
         columns: ['GPU', 'VRAM', 'Preço por hora', 'Ideal para'],
         rows: [
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: 'GPUs na nuvem mais baratas por hora',
         content: [
-          '<strong>Entre as ofertas da RunPod e da Lambda verificadas, as GPUs na nuvem mais baratas por hora são placas antigas de 24 GB e 48 GB, a partir de $0,16/h.</strong> A RunPod lista essas tarifas da Community e da Secure Cloud; servem para inferência de modelos pequenos e testes, não para grandes treinamentos.',
+          '<strong>Entre as ofertas da Runpod e da Lambda verificadas, as GPUs na nuvem mais baratas por hora são placas antigas de 24 GB e 48 GB, a partir de $0,16/h.</strong> A Runpod lista essas tarifas da Community e da Secure Cloud; servem para inferência de modelos pequenos e testes, não para grandes treinamentos.',
         ],
         columns: ['GPU', 'VRAM', 'Preço por hora', 'Ideal para'],
         rows: [
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Resumo',
         snippetBlocks: [
           { type: 'one-sentence', text: 'GPUs na nuvem custam cerca de $0,34–0,89/h para uma RTX 4090, $1,19–3,19/h para uma A100 80 GB e $1,99–4,89/h para uma H100 80 GB.' },
-          { type: 'plain-terms', text: 'Alugar uma GPU na nuvem é cobrado por hora, e o preço depende da placa, do provedor e de o aluguel poder ser interrompido. Na RunPod e na Lambda, placas menores de 24 GB são as mais baratas e atendem modelos pequenos e médios; A100 e H100 custam mais e servem para modelos grandes e treinamento.' },
+          { type: 'plain-terms', text: 'Alugar uma GPU na nuvem é cobrado por hora, e o preço depende da placa, do provedor e de o aluguel poder ser interrompido. Na Runpod e na Lambda, placas menores de 24 GB são as mais baratas e atendem modelos pequenos e médios; A100 e H100 custam mais e servem para modelos grandes e treinamento.' },
         ],
       },
       faq: {
@@ -1195,11 +1195,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Quanto custa alugar uma GPU por hora?',
-            a: 'Na RunPod e na Lambda, o aluguel custa $0,16–0,89/h para placas de consumo de 24 GB, $1,19–3,19/h para uma A100 80 GB e $1,99–4,89/h para uma H100 80 GB. Os preços do marketplace da Vast.ai variam por host.',
+            a: 'Na Runpod e na Lambda, o aluguel custa $0,16–0,89/h para placas de consumo de 24 GB, $1,19–3,19/h para uma A100 80 GB e $1,99–4,89/h para uma H100 80 GB. Os preços do marketplace da Vast.ai variam por host.',
           },
           {
             q: 'Qual é a GPU mais barata para alugar por hora?',
-            a: 'Entre as ofertas da RunPod verificadas, a RTX A5000 é a mais barata, a $0,16/h na Community Cloud, seguida pela RTX 3090 a $0,22/h. Ambas têm 24 GB de VRAM e servem para inferência de modelos pequenos, não para treinamento.',
+            a: 'Entre as ofertas da Runpod verificadas, a RTX A5000 é a mais barata, a $0,16/h na Community Cloud, seguida pela RTX 3090 a $0,22/h. Ambas têm 24 GB de VRAM e servem para inferência de modelos pequenos, não para treinamento.',
           },
           {
             q: 'Quando alugar uma GPU na nuvem compensa mais do que comprar?',
@@ -1215,7 +1215,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Como encontro a GPU mais barata para minha carga agora?',
-            a: 'Compare ao menos dois provedores antes de reservar — RunPod (gerenciado) e Vast.ai (marketplace) cobrem os dois extremos. Filtre pela VRAM necessária e ordene por preço.',
+            a: 'Compare ao menos dois provedores antes de reservar — Runpod (gerenciado) e Vast.ai (marketplace) cobrem os dois extremos. Filtre pela VRAM necessária e ordene por preço.',
           },
         ],
       },
@@ -1223,7 +1223,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Leituras relacionadas',
         items: [
-          '[RunPod vs Vast.ai Preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — prós e contras de gerenciado vs marketplace',
+          '[Runpod vs Vast.ai Preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — prós e contras de gerenciado vs marketplace',
           '[Melhor GPU por menos de $600 para LLMs locais](/pt/prompt-bites/best-gpu-under-600-local-llm) — contexto para decidir entre comprar e alugar',
           '[Guia completo de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — panorama completo de compra de hardware',
           '[GPU local vs na nuvem para LLM: ponto de equilíbrio](/local-llms/local-llm-vs-cloud-gpu-cost) — horas de equilíbrio e custo por token',
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-es.webp',
     title: '¿Cuánto cuesta un GPU en la nube por hora en 2026?',
     seoTitle: 'Precio GPU en la nube por hora 2026 | Prompt Bites',
-    metaDescription: 'Costo de GPU en la nube por hora: RTX 4090 desde $0,34, A100 80 GB $1,19–3,19, H100 $1,99–4,89. Las más baratas, con tarifas de RunPod y Lambda.',
+    metaDescription: 'Costo de GPU en la nube por hora: RTX 4090 desde $0,34, A100 80 GB $1,19–3,19, H100 $1,99–4,89. Las más baratas, con tarifas de Runpod y Lambda.',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -1253,7 +1253,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4 min de lectura',
     leadAnswerBlock:
-      'GPU en la nube en RunPod y Lambda: RTX 4090 $0,34–0,89/h, A100 80 GB $1,19–3,19/h, H100 80 GB $1,99–4,89/h. La más barata revisada: RTX A5000 desde $0,16/h.',
+      'GPU en la nube en Runpod y Lambda: RTX 4090 $0,34–0,89/h, A100 80 GB $1,19–3,19/h, H100 80 GB $1,99–4,89/h. La más barata revisada: RTX A5000 desde $0,16/h.',
     toc: [
       { label: 'Mejor opción según la carga de trabajo', anchor: '#best-pick' },
       { label: 'Tarifas horarias de GPU por tarjeta', anchor: '#comparison' },
@@ -1266,10 +1266,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Cuánto cuesta un GPU en la nube por hora en 2026?',
-        answer: 'RTX 4090: $0,34–0,89/h. A100 80 GB: $1,19–3,19/h. H100 80 GB: $1,99–4,89/h. Más barata en las ofertas de RunPod y Lambda revisadas: RTX A5000 desde $0,16/h.',
+        answer: 'RTX 4090: $0,34–0,89/h. A100 80 GB: $1,19–3,19/h. H100 80 GB: $1,99–4,89/h. Más barata en las ofertas de Runpod y Lambda revisadas: RTX A5000 desde $0,16/h.',
         bullets: [
-          'RunPod lista la RTX 4090 a $0,34/h en Community Cloud y $0,89/h en Secure Cloud.',
-          'Lambda cobra $3,79/h por una H100 PCIe y $4,59–4,89/h por una H100 SXM; RunPod lista una H100 PCIe desde $1,99/h.',
+          'Runpod lista la RTX 4090 a $0,34/h en Community Cloud y $0,89/h en Secure Cloud.',
+          'Lambda cobra $3,79/h por una H100 PCIe y $4,59–4,89/h por una H100 SXM; Runpod lista una H100 PCIe desde $1,99/h.',
           'Vast.ai es un marketplace: los precios varían según el host y los alquileres interrumpibles cuestan menos; consulte la cuadrícula en vivo.',
         ],
         updatedDate: '2026-11',
@@ -1280,10 +1280,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090: $0,34–0,89/h en RunPod',
-          'La A100 80 GB cuesta $1,19–3,19/h en RunPod y Lambda y es la base para inferencia de 70B y la mayoría del fine-tuning',
+          'RTX 4090: $0,34–0,89/h en Runpod',
+          'La A100 80 GB cuesta $1,19–3,19/h en Runpod y Lambda y es la base para inferencia de 70B y la mayoría del fine-tuning',
           'La H100 80 GB cuesta $1,99–4,89/h y solo vale la pena para entrenamiento a gran escala o servicio con latencia crítica',
-          'En las ofertas de RunPod y Lambda revisadas, las GPU en la nube más baratas por hora son tarjetas antiguas de 24 GB desde $0,16/h — las tarifas cambian a menudo; revise la página del proveedor antes de reservar',
+          'En las ofertas de Runpod y Lambda revisadas, las GPU en la nube más baratas por hora son tarjetas antiguas de 24 GB desde $0,16/h — las tarifas cambian a menudo; revise la página del proveedor antes de reservar',
         ],
       },
       bestPick: {
@@ -1291,15 +1291,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Mejor opción: ajusta la tarjeta a la carga de trabajo',
         content: [
           '<strong>La GPU en la nube más barata es la que aloja su modelo con el menor excedente de VRAM.</strong> Alquilar una H100 por hasta $4,89/h para ejecutar un modelo de 13B desperdicia más de 60 GB de VRAM que usted paga.',
-          'Para inferencia de 7B–13B: una RTX 4090 24 GB a $0,34–0,89/h en RunPod, o un host del marketplace de Vast.ai. 24 GB de VRAM son suficientes, y los pools de tarjetas de consumo cuestan menos que las nubes gestionadas.',
+          'Para inferencia de 7B–13B: una RTX 4090 24 GB a $0,34–0,89/h en Runpod, o un host del marketplace de Vast.ai. 24 GB de VRAM son suficientes, y los pools de tarjetas de consumo cuestan menos que las nubes gestionadas.',
           'Para inferencia de 70B o fine-tuning de escala media: una A100 80 GB a $1,19–3,19/h. Los 80 GB de VRAM alojan un modelo de 70B en Q4 con margen de contexto. Para entrenar modelos de frontera o servir en producción con objetivos de latencia estrictos: una H100 80 GB a $1,99–4,89/h — solo vale cuando el rendimiento sostenido es la restricción.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod cloud GPUs',
+            productName: 'Runpod cloud GPUs',
             productCategory: 'cloud-gpu',
-            label: 'Ver tarifas actuales de GPU en RunPod',
+            label: 'Ver tarifas actuales de GPU en Runpod',
           },
           {
             url: 'https://www.vast.ai',
@@ -1319,7 +1319,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Tarifas horarias de GPU en la nube por tarjeta',
         content: [
-          '<strong>Los rangos siguientes combinan los precios de lista bajo demanda de RunPod (Community y Secure Cloud) y Lambda.</strong> El extremo bajo es RunPod Community Cloud; el alto es el precio de lista bajo demanda más alto de ambos proveedores. Los precios del marketplace de Vast.ai varían según el host y no se incluyen.',
+          '<strong>Los rangos siguientes combinan los precios de lista bajo demanda de Runpod (Community y Secure Cloud) y Lambda.</strong> El extremo bajo es Runpod Community Cloud; el alto es el precio de lista bajo demanda más alto de ambos proveedores. Los precios del marketplace de Vast.ai varían según el host y no se incluyen.',
         ],
         columns: ['GPU', 'VRAM', 'Tarifa por hora', 'Ideal para'],
         rows: [
@@ -1353,7 +1353,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: 'GPU en la nube más baratas por hora',
         content: [
-          '<strong>Entre las ofertas de RunPod y Lambda revisadas, las GPU en la nube más baratas por hora son tarjetas antiguas de 24 GB y 48 GB, desde $0,16/h.</strong> RunPod lista estas tarifas de Community y Secure Cloud; sirven para inferencia con modelos pequeños y pruebas, no para grandes entrenamientos.',
+          '<strong>Entre las ofertas de Runpod y Lambda revisadas, las GPU en la nube más baratas por hora son tarjetas antiguas de 24 GB y 48 GB, desde $0,16/h.</strong> Runpod lista estas tarifas de Community y Secure Cloud; sirven para inferencia con modelos pequeños y pruebas, no para grandes entrenamientos.',
         ],
         columns: ['GPU', 'VRAM', 'Tarifa por hora', 'Ideal para'],
         rows: [
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Resumen',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Las GPU en la nube cuestan unos $0,34–0,89/h para una RTX 4090, $1,19–3,19/h para una A100 80 GB y $1,99–4,89/h para una H100 80 GB.' },
-          { type: 'plain-terms', text: 'Alquilar una GPU en la nube se factura por hora, y el precio depende de la tarjeta, el proveedor y si el alquiler puede interrumpirse. En RunPod y Lambda, las tarjetas pequeñas de 24 GB son las más baratas y manejan modelos pequeños y medianos; las A100 y H100 cuestan más y sirven para modelos grandes y entrenamiento.' },
+          { type: 'plain-terms', text: 'Alquilar una GPU en la nube se factura por hora, y el precio depende de la tarjeta, el proveedor y si el alquiler puede interrumpirse. En Runpod y Lambda, las tarjetas pequeñas de 24 GB son las más baratas y manejan modelos pequeños y medianos; las A100 y H100 cuestan más y sirven para modelos grandes y entrenamiento.' },
         ],
       },
       faq: {
@@ -1400,11 +1400,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Cuánto cuesta alquilar una GPU por hora?',
-            a: 'En RunPod y Lambda, alquilar una GPU cuesta $0,16–0,89/h para tarjetas de consumo de 24 GB, $1,19–3,19/h para una A100 80 GB y $1,99–4,89/h para una H100 80 GB. Los precios del marketplace de Vast.ai varían según el host.',
+            a: 'En Runpod y Lambda, alquilar una GPU cuesta $0,16–0,89/h para tarjetas de consumo de 24 GB, $1,19–3,19/h para una A100 80 GB y $1,99–4,89/h para una H100 80 GB. Los precios del marketplace de Vast.ai varían según el host.',
           },
           {
             q: '¿Cuál es la GPU más barata para alquilar por hora?',
-            a: 'Entre las ofertas de RunPod revisadas, la RTX A5000 es la más barata, a $0,16/h en Community Cloud, seguida de la RTX 3090 a $0,22/h. Ambas tienen 24 GB de VRAM y sirven para inferencia con modelos pequeños, no para entrenamiento.',
+            a: 'Entre las ofertas de Runpod revisadas, la RTX A5000 es la más barata, a $0,16/h en Community Cloud, seguida de la RTX 3090 a $0,22/h. Ambas tienen 24 GB de VRAM y sirven para inferencia con modelos pequeños, no para entrenamiento.',
           },
           {
             q: '¿Cuándo es más barato alquilar una GPU en la nube que comprarla?',
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cómo encuentro la GPU más barata para mi carga ahora mismo?',
-            a: 'Compare al menos dos proveedores antes de reservar — RunPod (gestionado) y Vast.ai (marketplace) cubren ambos extremos. Filtre por la VRAM necesaria y ordene por precio.',
+            a: 'Compare al menos dos proveedores antes de reservar — Runpod (gestionado) y Vast.ai (marketplace) cubren ambos extremos. Filtre por la VRAM necesaria y ordene por precio.',
           },
         ],
       },
@@ -1428,7 +1428,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Lecturas relacionadas',
         items: [
-          '[RunPod vs Vast.ai Precios](/es/prompt-bites/runpod-vs-vastai-pricing) — ventajas y desventajas de gestionado vs marketplace',
+          '[Runpod vs Vast.ai Precios](/es/prompt-bites/runpod-vs-vastai-pricing) — ventajas y desventajas de gestionado vs marketplace',
           '[Mejor GPU por menos de $600 para LLMs locales](/es/prompt-bites/best-gpu-under-600-local-llm) — contexto para decidir entre comprar y alquilar',
           '[Guía completa para comprar GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — panorama completo de compra de hardware',
           '[GPU local vs en la nube para LLM: punto de equilibrio](/local-llms/local-llm-vs-cloud-gpu-cost) — horas de equilibrio y costo por token',
@@ -1443,7 +1443,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-ar.webp',
     title: 'كم تكلّف وحدة ⁨GPU⁩ السحابية في الساعة عام ⁨2026⁩؟',
     seoTitle: 'تكلفة ⁨GPU⁩ السحابية في الساعة ⁨2026⁩ | ⁨Prompt Bites⁩',
-    metaDescription: 'تكلفة ⁨GPU⁩ السحابية في الساعة: ⁨RTX 4090⁩ من ⁨$0.34⁩، و⁨A100 80 GB⁩ من ⁨$1.19⁩ إلى ⁨$3.19⁩، و⁨H100⁩ من ⁨$1.99⁩ إلى ⁨$4.89⁩ لدى ⁨RunPod⁩ و⁨Lambda⁩.',
+    metaDescription: 'تكلفة ⁨GPU⁩ السحابية في الساعة: ⁨RTX 4090⁩ من ⁨$0.34⁩، و⁨A100 80 GB⁩ من ⁨$1.19⁩ إلى ⁨$3.19⁩، و⁨H100⁩ من ⁨$1.99⁩ إلى ⁨$4.89⁩ لدى ⁨Runpod⁩ و⁨Lambda⁩.',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -1458,7 +1458,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4 دقائق للقراءة',
     leadAnswerBlock:
-      'لدى ⁨RunPod⁩ و⁨Lambda⁩: ⁨RTX 4090⁩ من ⁨$0.34⁩ إلى ⁨$0.89⁩ في الساعة، و⁨A100 80 GB⁩ من ⁨$1.19⁩ إلى ⁨$3.19⁩، و⁨H100 80 GB⁩ من ⁨$1.99⁩ إلى ⁨$4.89⁩. الأرخص في العروض المفحوصة: ⁨RTX A5000⁩ من ⁨$0.16⁩.',
+      'لدى ⁨Runpod⁩ و⁨Lambda⁩: ⁨RTX 4090⁩ من ⁨$0.34⁩ إلى ⁨$0.89⁩ في الساعة، و⁨A100 80 GB⁩ من ⁨$1.19⁩ إلى ⁨$3.19⁩، و⁨H100 80 GB⁩ من ⁨$1.99⁩ إلى ⁨$4.89⁩. الأرخص في العروض المفحوصة: ⁨RTX A5000⁩ من ⁨$0.16⁩.',
     toc: [
       { label: 'أفضل اختيار حسب حمل العمل', anchor: '#best-pick' },
       { label: 'أسعار GPU السحابية بالساعة حسب الكرت', anchor: '#comparison' },
@@ -1471,10 +1471,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'كم تكلّف وحدة GPU السحابية في الساعة عام 2026؟',
-        answer: '⁨RTX 4090⁩: ⁨$0.34–0.89⁩/ساعة. ⁨A100 80 GB⁩: ⁨$1.19–3.19⁩/ساعة. ⁨H100 80 GB⁩: ⁨$1.99–4.89⁩/ساعة. الأرخص في عروض ⁨RunPod⁩ و⁨Lambda⁩ التي جرى فحصها: ⁨RTX A5000⁩ من ⁨$0.16⁩/ساعة.',
+        answer: '⁨RTX 4090⁩: ⁨$0.34–0.89⁩/ساعة. ⁨A100 80 GB⁩: ⁨$1.19–3.19⁩/ساعة. ⁨H100 80 GB⁩: ⁨$1.99–4.89⁩/ساعة. الأرخص في عروض ⁨Runpod⁩ و⁨Lambda⁩ التي جرى فحصها: ⁨RTX A5000⁩ من ⁨$0.16⁩/ساعة.',
         bullets: [
-          'تُدرج ⁨RunPod⁩ بطاقة ⁨RTX 4090⁩ بسعر ⁨$0.34⁩/ساعة في ⁨Community Cloud⁩ و⁨$0.89⁩/ساعة في ⁨Secure Cloud⁩.',
-          'تتقاضى ⁨Lambda⁩ مبلغ ⁨$3.79⁩/ساعة لبطاقة ⁨H100 PCIe⁩ و⁨$4.59–4.89⁩/ساعة لبطاقة ⁨H100 SXM⁩؛ وتُدرج ⁨RunPod⁩ بطاقة ⁨H100 PCIe⁩ من ⁨$1.99⁩/ساعة.',
+          'تُدرج ⁨Runpod⁩ بطاقة ⁨RTX 4090⁩ بسعر ⁨$0.34⁩/ساعة في ⁨Community Cloud⁩ و⁨$0.89⁩/ساعة في ⁨Secure Cloud⁩.',
+          'تتقاضى ⁨Lambda⁩ مبلغ ⁨$3.79⁩/ساعة لبطاقة ⁨H100 PCIe⁩ و⁨$4.59–4.89⁩/ساعة لبطاقة ⁨H100 SXM⁩؛ وتُدرج ⁨Runpod⁩ بطاقة ⁨H100 PCIe⁩ من ⁨$1.99⁩/ساعة.',
           '⁨Vast.ai⁩ سوق مفتوح: تختلف الأسعار حسب المضيف، والإيجارات القابلة للمقاطعة أرخص، فراجع القائمة المباشرة.',
         ],
         updatedDate: '2026-11',
@@ -1485,10 +1485,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '⁨RTX 4090⁩: ⁨$0.34–0.89⁩ لدى ⁨RunPod⁩',
-          'تكلف ⁨A100 80 GB⁩ ما بين ⁨$1.19⁩ و⁨$3.19⁩ في الساعة لدى ⁨RunPod⁩ و⁨Lambda⁩ وهي الخيار الأساسي لاستنتاج ⁨70B⁩ ومعظم الضبط الدقيق',
+          '⁨RTX 4090⁩: ⁨$0.34–0.89⁩ لدى ⁨Runpod⁩',
+          'تكلف ⁨A100 80 GB⁩ ما بين ⁨$1.19⁩ و⁨$3.19⁩ في الساعة لدى ⁨Runpod⁩ و⁨Lambda⁩ وهي الخيار الأساسي لاستنتاج ⁨70B⁩ ومعظم الضبط الدقيق',
           'تكلف ⁨H100 80 GB⁩ ما بين ⁨$1.99⁩ و⁨$4.89⁩ في الساعة ولا تستحق ذلك إلا للتدريب الواسع أو الخدمة الحساسة للتأخير',
-          'ضمن عروض ⁨RunPod⁩ و⁨Lambda⁩ التي جرى فحصها، أرخص وحدات ⁨GPU⁩ السحابية بالساعة هي بطاقات ⁨24 GB⁩ الأقدم من ⁨$0.16⁩ في الساعة — تتغير الأسعار كثيرًا، فتحقق من صفحة المزوّد قبل الحجز',
+          'ضمن عروض ⁨Runpod⁩ و⁨Lambda⁩ التي جرى فحصها، أرخص وحدات ⁨GPU⁩ السحابية بالساعة هي بطاقات ⁨24 GB⁩ الأقدم من ⁨$0.16⁩ في الساعة — تتغير الأسعار كثيرًا، فتحقق من صفحة المزوّد قبل الحجز',
         ],
       },
       bestPick: {
@@ -1496,15 +1496,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'أفضل اختيار: طابق الكرت مع حمل العمل',
         content: [
           '<strong>أرخص وحدة ⁨GPU⁩ سحابية عملية هي التي تتسع لنموذجك بأقل فائض من ⁨VRAM⁩.</strong> استئجار ⁨H100⁩ بسعر يصل إلى ⁨$4.89⁩ في الساعة لتشغيل نموذج ⁨13B⁩ يهدر أكثر من ⁨60 GB⁩ من ⁨VRAM⁩ تدفع ثمنها.',
-          'لاستنتاج ⁨7B–13B⁩: بطاقة ⁨RTX 4090 24 GB⁩ بسعر ⁨$0.34–0.89⁩ في الساعة لدى ⁨RunPod⁩، أو مضيف من سوق ⁨Vast.ai⁩. تكفي ⁨24 GB⁩ من ⁨VRAM⁩، وتبيع مجمّعات بطاقات المستهلك بأقل من السحابات المُدارة.',
+          'لاستنتاج ⁨7B–13B⁩: بطاقة ⁨RTX 4090 24 GB⁩ بسعر ⁨$0.34–0.89⁩ في الساعة لدى ⁨Runpod⁩، أو مضيف من سوق ⁨Vast.ai⁩. تكفي ⁨24 GB⁩ من ⁨VRAM⁩، وتبيع مجمّعات بطاقات المستهلك بأقل من السحابات المُدارة.',
           'لاستنتاج ⁨70B⁩ أو الضبط الدقيق متوسط الحجم: بطاقة ⁨A100 80 GB⁩ بسعر ⁨$1.19–3.19⁩ في الساعة. تتسع ⁨80 GB⁩ من ⁨VRAM⁩ لنموذج ⁨70B⁩ بتكميم ⁨Q4⁩ مع هامش للسياق. لتدريب النماذج الرائدة أو الخدمة الإنتاجية ذات أهداف التأخير الصارمة: بطاقة ⁨H100 80 GB⁩ بسعر ⁨$1.99–4.89⁩ في الساعة — لا تستحق ذلك إلا حين يكون الإنتاجية المستمرة هي القيد.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod cloud GPUs',
+            productName: 'Runpod cloud GPUs',
             productCategory: 'cloud-gpu',
-            label: 'مشاهدة أسعار GPU الحالية في RunPod',
+            label: 'مشاهدة أسعار GPU الحالية في Runpod',
           },
           {
             url: 'https://www.vast.ai',
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'أسعار GPU السحابية بالساعة حسب الكرت',
         content: [
-          '<strong>تجمع النطاقات أدناه أسعار القائمة عند الطلب من ⁨RunPod⁩ (⁨Community⁩ و⁨Secure Cloud⁩) و⁨Lambda⁩.</strong> الحد الأدنى هو ⁨RunPod Community Cloud⁩، والحد الأعلى هو أعلى سعر قائمة عند الطلب لدى أي من المزوّدين. أسعار سوق ⁨Vast.ai⁩ تختلف حسب المضيف ولذلك لم تُدرج.',
+          '<strong>تجمع النطاقات أدناه أسعار القائمة عند الطلب من ⁨Runpod⁩ (⁨Community⁩ و⁨Secure Cloud⁩) و⁨Lambda⁩.</strong> الحد الأدنى هو ⁨Runpod Community Cloud⁩، والحد الأعلى هو أعلى سعر قائمة عند الطلب لدى أي من المزوّدين. أسعار سوق ⁨Vast.ai⁩ تختلف حسب المضيف ولذلك لم تُدرج.',
         ],
         columns: ['⁨GPU⁩', '⁨VRAM⁩', 'السعر بالساعة', 'الأنسب لـ'],
         rows: [
@@ -1558,7 +1558,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: 'أرخص وحدات ⁨GPU⁩ السحابية بالساعة',
         content: [
-          '<strong>من بين عروض ⁨RunPod⁩ و⁨Lambda⁩ التي جرى فحصها، أرخص وحدات ⁨GPU⁩ السحابية بالساعة هي بطاقات ⁨24 GB⁩ و⁨48 GB⁩ الأقدم، بدءًا من ⁨$0.16⁩ في الساعة.</strong> تُدرج ⁨RunPod⁩ هذه الأسعار في ⁨Community⁩ و⁨Secure Cloud⁩؛ وهي مناسبة لاستنتاج النماذج الصغيرة والاختبار، لا لعمليات التدريب الكبيرة.',
+          '<strong>من بين عروض ⁨Runpod⁩ و⁨Lambda⁩ التي جرى فحصها، أرخص وحدات ⁨GPU⁩ السحابية بالساعة هي بطاقات ⁨24 GB⁩ و⁨48 GB⁩ الأقدم، بدءًا من ⁨$0.16⁩ في الساعة.</strong> تُدرج ⁨Runpod⁩ هذه الأسعار في ⁨Community⁩ و⁨Secure Cloud⁩؛ وهي مناسبة لاستنتاج النماذج الصغيرة والاختبار، لا لعمليات التدريب الكبيرة.',
         ],
         columns: ['⁨GPU⁩', '⁨VRAM⁩', 'السعر بالساعة', 'الأنسب لـ'],
         rows: [
@@ -1596,7 +1596,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'ملخص',
         snippetBlocks: [
           { type: 'one-sentence', text: 'تكلف وحدات ⁨GPU⁩ السحابية نحو ⁨$0.34–0.89⁩ في الساعة لبطاقة ⁨RTX 4090⁩، و⁨$1.19–3.19⁩ لبطاقة ⁨A100 80 GB⁩، و⁨$1.99–4.89⁩ لبطاقة ⁨H100 80 GB⁩.' },
-          { type: 'plain-terms', text: 'يُحاسَب استئجار ⁨GPU⁩ في السحابة بالساعة، ويعتمد السعر على البطاقة والمزوّد وإمكانية مقاطعة الإيجار. لدى ⁨RunPod⁩ و⁨Lambda⁩، البطاقات الصغيرة ذات ⁨24 GB⁩ هي الأرخص وتتعامل مع النماذج الصغيرة والمتوسطة؛ أما ⁨A100⁩ و⁨H100⁩ فأغلى وتناسب النماذج الكبيرة والتدريب.' },
+          { type: 'plain-terms', text: 'يُحاسَب استئجار ⁨GPU⁩ في السحابة بالساعة، ويعتمد السعر على البطاقة والمزوّد وإمكانية مقاطعة الإيجار. لدى ⁨Runpod⁩ و⁨Lambda⁩، البطاقات الصغيرة ذات ⁨24 GB⁩ هي الأرخص وتتعامل مع النماذج الصغيرة والمتوسطة؛ أما ⁨A100⁩ و⁨H100⁩ فأغلى وتناسب النماذج الكبيرة والتدريب.' },
         ],
       },
       faq: {
@@ -1605,11 +1605,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'كم تبلغ تكلفة استئجار ⁨GPU⁩ بالساعة؟',
-            a: 'لدى ⁨RunPod⁩ و⁨Lambda⁩، يكلف استئجار ⁨GPU⁩ بين ⁨$0.16⁩ و⁨$0.89⁩ في الساعة لبطاقات المستهلك ذات ⁨24 GB⁩، وبين ⁨$1.19⁩ و⁨$3.19⁩ لبطاقة ⁨A100 80 GB⁩، وبين ⁨$1.99⁩ و⁨$4.89⁩ لبطاقة ⁨H100 80 GB⁩. تختلف أسعار سوق ⁨Vast.ai⁩ حسب المضيف.',
+            a: 'لدى ⁨Runpod⁩ و⁨Lambda⁩، يكلف استئجار ⁨GPU⁩ بين ⁨$0.16⁩ و⁨$0.89⁩ في الساعة لبطاقات المستهلك ذات ⁨24 GB⁩، وبين ⁨$1.19⁩ و⁨$3.19⁩ لبطاقة ⁨A100 80 GB⁩، وبين ⁨$1.99⁩ و⁨$4.89⁩ لبطاقة ⁨H100 80 GB⁩. تختلف أسعار سوق ⁨Vast.ai⁩ حسب المضيف.',
           },
           {
             q: 'ما أرخص ⁨GPU⁩ للاستئجار بالساعة؟',
-            a: 'من بين عروض ⁨RunPod⁩ التي جرى فحصها، أرخصها بطاقة ⁨RTX A5000⁩ بسعر ⁨$0.16⁩ في الساعة في ⁨Community Cloud⁩، تليها ⁨RTX 3090⁩ بسعر ⁨$0.22⁩. كلتاهما بذاكرة ⁨VRAM⁩ تبلغ ⁨24 GB⁩ وتناسبان استنتاج النماذج الصغيرة لا التدريب.',
+            a: 'من بين عروض ⁨Runpod⁩ التي جرى فحصها، أرخصها بطاقة ⁨RTX A5000⁩ بسعر ⁨$0.16⁩ في الساعة في ⁨Community Cloud⁩، تليها ⁨RTX 3090⁩ بسعر ⁨$0.22⁩. كلتاهما بذاكرة ⁨VRAM⁩ تبلغ ⁨24 GB⁩ وتناسبان استنتاج النماذج الصغيرة لا التدريب.',
           },
           {
             q: 'متى يكون استئجار ⁨GPU⁩ سحابية أرخص من شرائها؟',
@@ -1625,7 +1625,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'كيف أجد أرخص ⁨GPU⁩ لحمل عملي الآن؟',
-            a: 'قارن بين مزوّدين اثنين على الأقل قبل الحجز — ⁨RunPod⁩ (مُدار) و⁨Vast.ai⁩ (سوق) يغطيان طرفي الطيف. صفِّ حسب ⁨VRAM⁩ المطلوبة ثم رتّب حسب السعر.',
+            a: 'قارن بين مزوّدين اثنين على الأقل قبل الحجز — ⁨Runpod⁩ (مُدار) و⁨Vast.ai⁩ (سوق) يغطيان طرفي الطيف. صفِّ حسب ⁨VRAM⁩ المطلوبة ثم رتّب حسب السعر.',
           },
         ],
       },
@@ -1633,7 +1633,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'قراءات ذات صلة',
         items: [
-          '[RunPod مقابل Vast.ai الأسعار](/ar/prompt-bites/runpod-vs-vastai-pricing) — المقايضات بين المُدار والسوق',
+          '[Runpod مقابل Vast.ai الأسعار](/ar/prompt-bites/runpod-vs-vastai-pricing) — المقايضات بين المُدار والسوق',
           '[أفضل GPU بأقل من $600 لنماذج LLM المحلية](/ar/prompt-bites/best-gpu-under-600-local-llm) — سياق قرار الشراء مقابل الإيجار',
           '[دليل شراء GPU لنماذج LLM المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — نظرة شاملة على شراء الأجهزة',
           '[تكلفة GPU محلية مقابل سحابية لـ LLM: التعادل](/local-llms/local-llm-vs-cloud-gpu-cost) — ساعات التعادل والتكلفة لكل token',
@@ -1648,7 +1648,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-ko.webp',
     title: '2026년 클라우드 GPU 시간당 비용은 얼마입니까?',
     seoTitle: '클라우드 GPU 시간당 가격 2026 | Prompt Bites',
-    metaDescription: '클라우드 GPU 시간당 비용: RTX 4090 $0.34부터, A100 80 GB $1.19–3.19, H100 $1.99–4.89. RunPod·Lambda 요금 기준.',
+    metaDescription: '클라우드 GPU 시간당 비용: RTX 4090 $0.34부터, A100 80 GB $1.19–3.19, H100 $1.99–4.89. Runpod·Lambda 요금 기준.',
     publishDate: '2026-05-22',
     dateModified: '2026-11-22',
     freshness_tier: 'semi_annual',
@@ -1663,7 +1663,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4분 분량',
     leadAnswerBlock:
-      '클라우드 GPU는 RunPod와 Lambda에서 RTX 4090 $0.34–0.89/시간, A100 80 GB $1.19–3.19/시간, H100 80 GB $1.99–4.89/시간입니다. 확인한 목록 중 최저가는 RTX A5000 $0.16/시간부터입니다. Vast.ai 가격은 호스트마다 다릅니다.',
+      '클라우드 GPU는 Runpod와 Lambda에서 RTX 4090 $0.34–0.89/시간, A100 80 GB $1.19–3.19/시간, H100 80 GB $1.99–4.89/시간입니다. 확인한 목록 중 최저가는 RTX A5000 $0.16/시간부터입니다. Vast.ai 가격은 호스트마다 다릅니다.',
     toc: [
       { label: '워크로드별 최적 선택', anchor: '#best-pick' },
       { label: 'GPU 카드별 시간당 요금 비교', anchor: '#comparison' },
@@ -1676,10 +1676,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '2026년 클라우드 GPU 시간당 비용은 얼마입니까?',
-        answer: 'RTX 4090: $0.34–0.89/시간. A100 80 GB: $1.19–3.19/시간. H100 80 GB: $1.99–4.89/시간. 확인한 RunPod·Lambda 목록 중 시간당 최저가: RTX A5000 $0.16/시간부터.',
+        answer: 'RTX 4090: $0.34–0.89/시간. A100 80 GB: $1.19–3.19/시간. H100 80 GB: $1.99–4.89/시간. 확인한 Runpod·Lambda 목록 중 시간당 최저가: RTX A5000 $0.16/시간부터.',
         bullets: [
-          'RunPod는 RTX 4090을 Community Cloud에서 $0.34/시간, Secure Cloud에서 $0.89/시간으로 게시합니다.',
-          'Lambda는 H100 PCIe를 $3.79/시간, H100 SXM을 $4.59–4.89/시간에 제공하며, RunPod의 H100 PCIe는 $1.99/시간부터입니다.',
+          'Runpod는 RTX 4090을 Community Cloud에서 $0.34/시간, Secure Cloud에서 $0.89/시간으로 게시합니다.',
+          'Lambda는 H100 PCIe를 $3.79/시간, H100 SXM을 $4.59–4.89/시간에 제공하며, Runpod의 H100 PCIe는 $1.99/시간부터입니다.',
           'Vast.ai는 마켓플레이스로, 가격은 호스트마다 다르고 중단 가능한 대여는 더 저렴합니다. 실시간 목록을 확인하세요.',
         ],
         updatedDate: '2026-11',
@@ -1690,10 +1690,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'RTX 4090 24 GB는 RunPod에서 $0.34–0.89/시간 — 13B–30B 추론을 위한 저비용 선택지',
-          'A100 80 GB는 RunPod와 Lambda에서 $1.19–3.19/시간으로, 70B 추론과 대부분의 파인튜닝의 주력',
+          'RTX 4090 24 GB는 Runpod에서 $0.34–0.89/시간 — 13B–30B 추론을 위한 저비용 선택지',
+          'A100 80 GB는 Runpod와 Lambda에서 $1.19–3.19/시간으로, 70B 추론과 대부분의 파인튜닝의 주력',
           'H100 80 GB는 $1.99–4.89/시간이며, 대규모 학습이나 지연 시간이 중요한 서빙에서만 가치가 있음',
-          '확인한 RunPod·Lambda 목록 중 시간당 가장 저렴한 클라우드 GPU는 $0.16/시간부터 시작하는 구형 24 GB 카드 — 요금은 자주 바뀌므로 예약 전 제공업체 페이지를 확인',
+          '확인한 Runpod·Lambda 목록 중 시간당 가장 저렴한 클라우드 GPU는 $0.16/시간부터 시작하는 구형 24 GB 카드 — 요금은 자주 바뀌므로 예약 전 제공업체 페이지를 확인',
         ],
       },
       bestPick: {
@@ -1701,15 +1701,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '최적 선택: 워크로드에 맞는 카드를 고르십시오',
         content: [
           '<strong>가장 저렴하게 쓸 수 있는 클라우드 GPU는 모델이 들어가는 가장 작은 VRAM의 GPU입니다.</strong> 13B 모델을 돌리려고 최대 $4.89/시간의 H100을 빌리면 비용을 내는 VRAM 60 GB 이상이 낭비됩니다.',
-          '7B–13B 추론: RunPod의 $0.34–0.89/시간 RTX 4090 24 GB 또는 Vast.ai 마켓플레이스 호스트. 24 GB VRAM이면 충분하고, 소비자용 카드 풀은 관리형 클라우드보다 저렴합니다.',
+          '7B–13B 추론: Runpod의 $0.34–0.89/시간 RTX 4090 24 GB 또는 Vast.ai 마켓플레이스 호스트. 24 GB VRAM이면 충분하고, 소비자용 카드 풀은 관리형 클라우드보다 저렴합니다.',
           '70B 추론이나 중간 규모 파인튜닝: $1.19–3.19/시간의 A100 80 GB. 80 GB VRAM이면 70B 모델을 Q4로 컨텍스트 여유를 두고 올릴 수 있습니다. 최첨단 모델 학습이나 엄격한 지연 시간 목표의 프로덕션 서빙: $1.99–4.89/시간의 H100 80 GB — 지속 처리량이 제약일 때만 가치가 있습니다.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.runpod.io',
-            productName: 'RunPod cloud GPUs',
+            productName: 'Runpod cloud GPUs',
             productCategory: 'cloud-gpu',
-            label: 'RunPod 현재 GPU 요금 보기',
+            label: 'Runpod 현재 GPU 요금 보기',
           },
           {
             url: 'https://www.vast.ai',
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'GPU 카드별 클라우드 시간당 요금',
         content: [
-          '<strong>아래 범위는 RunPod(Community Cloud와 Secure Cloud)와 Lambda의 온디맨드 정가를 합친 것입니다.</strong> 하한은 RunPod Community Cloud, 상한은 두 업체 중 가장 높은 온디맨드 정가입니다. Vast.ai 마켓플레이스 가격은 호스트마다 달라 포함하지 않았습니다.',
+          '<strong>아래 범위는 Runpod(Community Cloud와 Secure Cloud)와 Lambda의 온디맨드 정가를 합친 것입니다.</strong> 하한은 Runpod Community Cloud, 상한은 두 업체 중 가장 높은 온디맨드 정가입니다. Vast.ai 마켓플레이스 가격은 호스트마다 달라 포함하지 않았습니다.',
         ],
         columns: ['GPU', 'VRAM', '시간당 가격', '적합한 용도'],
         rows: [
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cheapest',
         title: '시간당 가장 저렴한 클라우드 GPU',
         content: [
-          '<strong>확인한 RunPod와 Lambda 목록 중 시간당 가장 저렴한 클라우드 GPU는 $0.16/시간부터 시작하는 구형 24 GB 및 48 GB 카드입니다.</strong> RunPod가 Community Cloud와 Secure Cloud 요금을 게시하며, 소형 모델 추론과 테스트에 적합하고 대규모 학습에는 맞지 않습니다.',
+          '<strong>확인한 Runpod와 Lambda 목록 중 시간당 가장 저렴한 클라우드 GPU는 $0.16/시간부터 시작하는 구형 24 GB 및 48 GB 카드입니다.</strong> Runpod가 Community Cloud와 Secure Cloud 요금을 게시하며, 소형 모델 추론과 테스트에 적합하고 대규모 학습에는 맞지 않습니다.',
         ],
         columns: ['GPU', 'VRAM', '시간당 가격', '적합한 용도'],
         rows: [
@@ -1801,7 +1801,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '요약 정보',
         snippetBlocks: [
           { type: 'one-sentence', text: '클라우드 GPU 비용은 RTX 4090이 시간당 약 $0.34–0.89, A100 80 GB가 $1.19–3.19, H100 80 GB가 $1.99–4.89입니다.' },
-          { type: 'plain-terms', text: '클라우드에서 GPU를 빌리는 비용은 시간 단위로 청구되며, 카드 종류, 제공업체, 대여 중단 가능 여부에 따라 달라집니다. RunPod와 Lambda에서는 24 GB급 소형 카드가 가장 저렴하고 소형·중형 모델에 적합하며, A100과 H100은 더 비싸고 대형 모델과 학습에 쓰입니다.' },
+          { type: 'plain-terms', text: '클라우드에서 GPU를 빌리는 비용은 시간 단위로 청구되며, 카드 종류, 제공업체, 대여 중단 가능 여부에 따라 달라집니다. Runpod와 Lambda에서는 24 GB급 소형 카드가 가장 저렴하고 소형·중형 모델에 적합하며, A100과 H100은 더 비싸고 대형 모델과 학습에 쓰입니다.' },
         ],
       },
       faq: {
@@ -1810,11 +1810,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'GPU를 시간 단위로 빌리면 얼마입니까?',
-            a: 'RunPod와 Lambda에서 24 GB 소비자용 카드는 시간당 $0.16–0.89, A100 80 GB는 $1.19–3.19, H100 80 GB는 $1.99–4.89입니다. Vast.ai 마켓플레이스 요금은 호스트마다 다릅니다.',
+            a: 'Runpod와 Lambda에서 24 GB 소비자용 카드는 시간당 $0.16–0.89, A100 80 GB는 $1.19–3.19, H100 80 GB는 $1.99–4.89입니다. Vast.ai 마켓플레이스 요금은 호스트마다 다릅니다.',
           },
           {
             q: '시간 단위로 빌릴 수 있는 가장 저렴한 GPU는 무엇입니까?',
-            a: '확인한 RunPod 목록 중에서는 Community Cloud의 RTX A5000가 $0.16/시간으로 가장 저렴하고, 그다음이 $0.22/시간의 RTX 3090입니다. 둘 다 VRAM 24 GB이며 학습이 아닌 소형 모델 추론에 적합합니다.',
+            a: '확인한 Runpod 목록 중에서는 Community Cloud의 RTX A5000가 $0.16/시간으로 가장 저렴하고, 그다음이 $0.22/시간의 RTX 3090입니다. 둘 다 VRAM 24 GB이며 학습이 아닌 소형 모델 추론에 적합합니다.',
           },
           {
             q: '클라우드 GPU를 빌리는 것이 구매보다 저렴한 때는 언제입니까?',
@@ -1830,7 +1830,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '지금 내 작업에 가장 저렴한 GPU를 찾으려면 어떻게 합니까?',
-            a: '예약 전에 최소 두 곳을 확인하세요. RunPod(관리형)와 Vast.ai(마켓플레이스)가 양 끝을 모두 다룹니다. 필요한 VRAM으로 필터링한 뒤 가격순으로 정렬하세요.',
+            a: '예약 전에 최소 두 곳을 확인하세요. Runpod(관리형)와 Vast.ai(마켓플레이스)가 양 끝을 모두 다룹니다. 필요한 VRAM으로 필터링한 뒤 가격순으로 정렬하세요.',
           },
         ],
       },
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: '관련 읽을거리',
         items: [
-          '[RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 관리형 대 마켓플레이스 장단점',
+          '[Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 관리형 대 마켓플레이스 장단점',
           '[로컬 LLM용 $600 이하 최적 GPU](/ko/prompt-bites/best-gpu-under-600-local-llm) — 구매 대 임대 결정을 위한 맥락',
           '[로컬 LLM용 GPU 구매 완전 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 하드웨어 구매 전체 개요',
           '[LLM용 로컬 GPU vs 클라우드 GPU 비용: 손익분기](/local-llms/local-llm-vs-cloud-gpu-cost) — 손익분기 시간과 token당 비용',

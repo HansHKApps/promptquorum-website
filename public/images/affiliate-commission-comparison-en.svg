@@ -35,8 +35,8 @@
   <text x="195" y="272" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="end">Cursor</text>
   <rect x="200" y="252" width="110" height="28" rx="4" fill="#6750A4"/>
   <text x="316" y="272" font-family="system-ui, sans-serif" font-size="12" fill="#49454F" dx="6">~20%</text>
-  <!-- RunPod: 10% → 55px -->
-  <text x="195" y="317" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="end">RunPod</text>
+  <!-- Runpod: 10% → 55px -->
+  <text x="195" y="317" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="end">Runpod</text>
   <rect x="200" y="297" width="55" height="28" rx="4" fill="#6750A4"/>
   <text x="261" y="317" font-family="system-ui, sans-serif" font-size="12" fill="#49454F" dx="6">10% cash</text>
   <!-- Amazon: 4% → 22px -->

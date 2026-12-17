@@ -72,7 +72,7 @@ export const PICTURE_BUTTON_PAGES: ReadonlySet<string> = new Set([
  * Order matters: the first match wins, so specific names come before their short forms (RTX 4060 Ti before RTX 4060).
  */
 const BRANDS: ReadonlyArray<{ match: string; key: string; alt: string; exact?: boolean }> = [
-  { match: 'runpod', key: 'runpod', alt: 'RunPod' },
+  { match: 'runpod', key: 'runpod', alt: 'Runpod' },
   { match: 'vast', key: 'vastai', alt: 'Vast.ai' },
   { match: 'lambda', key: 'lambda', alt: 'Lambda' },
   { match: 'elevenlabs', key: 'elevenlabs', alt: 'ElevenLabs' },
@@ -393,7 +393,7 @@ const BRANDS: ReadonlyArray<{ match: string; key: string; alt: string; exact?: b
 
 /** Provider host (or registrable suffix) -> picture key + brand name; used when the product name matches no keyword (retailers, localized names). */
 const HOSTS: Record<string, [string, string]> = {
-  'runpod.io': ['runpod', 'RunPod'], 'vast.ai': ['vastai', 'Vast.ai'], 'lambda.ai': ['lambda', 'Lambda'], 'lambda.com': ['lambda', 'Lambda'],
+  'runpod.io': ['runpod', 'Runpod'], 'vast.ai': ['vastai', 'Vast.ai'], 'lambda.ai': ['lambda', 'Lambda'], 'lambda.com': ['lambda', 'Lambda'],
   'vultr.com': ['vultr', 'Vultr'], 'digitalocean.com': ['digitalocean', 'DigitalOcean'], 'upcloud.com': ['upcloud', 'UpCloud'],
   'clore.ai': ['clore', 'Clore.ai'], 'novita.ai': ['novita', 'Novita AI'], 'bodegaone.ai': ['bodega', 'Bodega One'],
   'minisforum.com': ['minisforum', 'Minisforum'], 'gmktec.com': ['gmktec', 'GMKtec'], 'ecoflow.com': ['ecoflow', 'EcoFlow'],

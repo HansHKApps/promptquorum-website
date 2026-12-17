@@ -17,9 +17,9 @@ const AFFILIATE_LINKS_EN = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
-    label: 'Check RunPod pricing for multi-GPU testing',
+    label: 'Check Runpod pricing for multi-GPU testing',
   },
 ]
 
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**vLLM ist eine weit verbreitete Open-Source-Option für Enterprise-Multi-GPU-Serving von LLMs; NVIDIA NIM ist die kostenpflichtige, herstellergestützte Option; Hugging Face TGI befindet sich im Wartungsmodus (Repository archiviert), und Ollama ist auf den Einzelnutzerbetrieb ausgelegt.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Lambda Labs Enterprise-GPU-Preise prüfen' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod Cloud-GPU', productCategory: 'cloud-gpu', label: 'RunPod-Preise für Multi-GPU-Tests prüfen' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod Cloud-GPU', productCategory: 'cloud-gpu', label: 'Runpod-Preise für Multi-GPU-Tests prüfen' },
     ],
     quickAnswerTop: {
       de: {
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**vLLM est une option open source largement utilisée pour servir des LLM en entreprise sur plusieurs GPU ; NVIDIA NIM est l\'option payante avec support éditeur ; Hugging Face TGI est en mode maintenance (dépôt archivé) et Ollama est conçu pour un usage mono-utilisateur.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Voir les tarifs GPU entreprise de Lambda Labs' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod GPU cloud', productCategory: 'cloud-gpu', label: 'Voir les tarifs RunPod pour tester en multi-GPU' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod GPU cloud', productCategory: 'cloud-gpu', label: 'Voir les tarifs Runpod pour tester en multi-GPU' },
     ],
     quickAnswerTop: {
       fr: {
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**vLLM es una opción open source muy utilizada para servir LLM en empresa con varias GPU; NVIDIA NIM es la opción de pago con soporte del fabricante; Hugging Face TGI está en modo de mantenimiento (repositorio archivado) y Ollama está orientado al uso de un solo usuario.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Ver precios de GPU empresarial de Lambda Labs' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod GPU en la nube', productCategory: 'cloud-gpu', label: 'Ver precios de RunPod para pruebas multi-GPU' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod GPU en la nube', productCategory: 'cloud-gpu', label: 'Ver precios de Runpod para pruebas multi-GPU' },
     ],
     quickAnswerTop: {
       es: {
@@ -1310,7 +1310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**O vLLM é uma opção open source amplamente usada para servir LLMs em empresas com várias GPUs; o NVIDIA NIM é a opção paga com suporte do fabricante; o Hugging Face TGI está em modo de manutenção (repositório arquivado) e o Ollama é voltado ao uso de um único usuário.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Ver preços de GPU corporativa da Lambda Labs' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod GPU em nuvem', productCategory: 'cloud-gpu', label: 'Ver preços da RunPod para testes multi-GPU' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod GPU em nuvem', productCategory: 'cloud-gpu', label: 'Ver preços da Runpod para testes multi-GPU' },
     ],
     quickAnswerTop: {
       pt: {
@@ -1622,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**vLLMはエンタープライズのマルチGPU LLMサービングにおける広く使われているオープンソースの選択肢です。NVIDIA NIMは有償でベンダーサポート付きの選択肢、Hugging Face TGIはメンテナンスモード(リポジトリはアーカイブ済み)、Ollamaはシングルユーザー利用を主眼に設計されています。**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Lambda Labsのエンタープライズ向けGPU料金を確認' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod クラウドGPU', productCategory: 'cloud-gpu', label: 'マルチGPU検証用にRunPodの料金を確認' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod クラウドGPU', productCategory: 'cloud-gpu', label: 'マルチGPU検証用にRunpodの料金を確認' },
     ],
     quickAnswerTop: {
       ja: {
@@ -1934,7 +1934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**vLLM 是企业多 GPU LLM 服务中应用广泛的开源选项；NVIDIA NIM 是付费且有厂商支持的方案；Hugging Face TGI 已进入维护模式（仓库已归档）；Ollama 主要面向单用户场景设计。**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU云(A100/H100)', productCategory: 'cloud-gpu', label: '查看Lambda Labs企业级GPU价格' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod云GPU', productCategory: 'cloud-gpu', label: '查看RunPod多GPU测试价格' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod云GPU', productCategory: 'cloud-gpu', label: '查看Runpod多GPU测试价格' },
     ],
     quickAnswerTop: {
       zh: {
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**يُعد vLLM خيارًا مفتوح المصدر واسع الاستخدام لخدمة نماذج LLM في المؤسسات على عدة وحدات GPU؛ أما NVIDIA NIM فهو الخيار المدفوع بدعم من الشركة المصنّعة؛ وقد دخل Hugging Face TGI وضع الصيانة (المستودع مؤرشف)؛ بينما صُمّم Ollama أساسًا للاستخدام من قِبل مستخدم واحد.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'تحقق من أسعار وحدات معالجة رسومات Lambda Labs للمؤسسات' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod GPU سحابي', productCategory: 'cloud-gpu', label: 'تحقق من أسعار RunPod لاختبار متعدد وحدات المعالجة الرسومية' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod GPU سحابي', productCategory: 'cloud-gpu', label: 'تحقق من أسعار Runpod لاختبار متعدد وحدات المعالجة الرسومية' },
     ],
     quickAnswerTop: {
       ar: {
@@ -2558,7 +2558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**vLLM은 엔터프라이즈 멀티 GPU LLM 서빙에서 널리 쓰이는 오픈소스 선택지이고, NVIDIA NIM은 벤더 지원이 있는 유료 옵션이며, Hugging Face TGI는 유지보수 모드(저장소 보관 처리)이고, Ollama는 단일 사용자 사용을 중심으로 설계되었습니다.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Lambda Labs 엔터프라이즈 GPU 요금 확인' },
-      { url: 'https://www.runpod.io/console/signup', productName: 'RunPod 클라우드 GPU', productCategory: 'cloud-gpu', label: '멀티 GPU 테스트용 RunPod 요금 확인' },
+      { url: 'https://www.runpod.io/console/signup', productName: 'Runpod 클라우드 GPU', productCategory: 'cloud-gpu', label: '멀티 GPU 테스트용 Runpod 요금 확인' },
     ],
     quickAnswerTop: {
       ko: {

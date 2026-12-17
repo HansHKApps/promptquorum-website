@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: 'Related Guides',
         items: [
-          'US Cloud GPU Comparison (/local-llms/cloud-gpu-rental-comparison-2026) — RunPod, Vast.ai, Lambda Labs for non-EU buyers',
+          'US Cloud GPU Comparison (/local-llms/cloud-gpu-rental-comparison-2026) — Runpod, Vast.ai, Lambda Labs for non-EU buyers',
           'Local LLM for Sensitive Data (/local-llms/private-local-llm-sensitive-data) — When cloud isn\'t enough',
           'Enterprise Compliance (/local-llms/enterprise-compliance-local-llms) — GDPR, HIPAA, SOC2 overview',
           'Local vs Cloud Cost (/local-llms/local-llm-vs-cloud-gpu-cost) — Buy vs rent analysis',
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: 'Guías Relacionadas',
         items: [
-          'Comparativa GPU Cloud EE.UU. (/es/local-llms/cloud-gpu-rental-comparison-2026) — RunPod, Vast.ai, Lambda Labs para compradores fuera de la UE',
+          'Comparativa GPU Cloud EE.UU. (/es/local-llms/cloud-gpu-rental-comparison-2026) — Runpod, Vast.ai, Lambda Labs para compradores fuera de la UE',
           'LLM local para datos sensibles (/es/local-llms/private-local-llm-sensitive-data) — Cuando la nube no es suficiente',
           'Cumplimiento empresarial (/es/local-llms/enterprise-compliance-local-llms) — RGPD, HIPAA, SOC2 resumen',
           'Costo local vs cloud (/es/local-llms/local-llm-vs-cloud-gpu-cost) — Análisis comprar vs arrendar',
@@ -1004,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: 'أدلة ذات صلة',
         items: [
-          'مقارنة GPU السحابية الأمريكية (/ar/local-llms/cloud-gpu-rental-comparison-2026) — RunPod، Vast.ai، Lambda Labs للمشترين خارج الاتحاد الأوروبي',
+          'مقارنة GPU السحابية الأمريكية (/ar/local-llms/cloud-gpu-rental-comparison-2026) — Runpod، Vast.ai، Lambda Labs للمشترين خارج الاتحاد الأوروبي',
           'LLM محلي للبيانات الحساسة (/ar/local-llms/private-local-llm-sensitive-data) — حين لا تكفي السحابة',
           'الامتثال المؤسسي (/ar/local-llms/enterprise-compliance-local-llms) — ملخص GDPR وHIPAA وSOC2',
           'تكلفة المحلي مقابل السحابة (/ar/local-llms/local-llm-vs-cloud-gpu-cost) — تحليل الشراء مقابل الاستئجار',
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: 'Verwandte Leitfäden',
         items: [
-          'US Cloud-GPU-Vergleich (/de/local-llms/us-cloud-gpu-comparison-2026) — RunPod, Vast.ai, Lambda Labs',
+          'US Cloud-GPU-Vergleich (/de/local-llms/us-cloud-gpu-comparison-2026) — Runpod, Vast.ai, Lambda Labs',
           'Lokales LLM für sensible Daten (/de/local-llms/private-local-llm-sensitive-data) — Wenn Cloud nicht ausreicht',
           'Enterprise-Konformität (/de/local-llms/enterprise-compliance-local-llms) — DSGVO, HIPAA, SOC2 Übersicht',
           'Lokal vs Cloud-Kosten (/de/local-llms/local-llm-vs-cloud-gpu-cost) — Kauf- vs Miet-Analyse',
@@ -1859,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: 'Guides associés',
         items: [
-          'Comparaison GPU Cloud US (/fr/local-llms/us-cloud-gpu-comparison-2026) — RunPod, Vast.ai, Lambda Labs',
+          'Comparaison GPU Cloud US (/fr/local-llms/us-cloud-gpu-comparison-2026) — Runpod, Vast.ai, Lambda Labs',
           'LLM local pour données sensibles (/fr/local-llms/private-local-llm-sensitive-data) — Quand cloud insuffisant',
           'Conformité entreprise (/fr/local-llms/enterprise-compliance-local-llms) — RGPD, HIPAA, SOC2 aperçu',
           'Local vs Cloud coûts (/fr/local-llms/local-llm-vs-cloud-gpu-cost) — Analyse achat vs location',
@@ -2192,7 +2192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: '関連ガイド',
         items: [
-          'US Cloud GPU Comparison (/ja/local-llms/us-cloud-gpu-comparison-2026) — RunPod、Vast.ai、Lambda Labs',
+          'US Cloud GPU Comparison (/ja/local-llms/us-cloud-gpu-comparison-2026) — Runpod、Vast.ai、Lambda Labs',
           'Sensitive Data用Local LLM (/ja/local-llms/private-local-llm-sensitive-data) — クラウドが不十分な場合',
           'Enterprise Compliance (/ja/local-llms/enterprise-compliance-local-llms) — GDPR、HIPAA、SOC2概要',
           'Local vs Cloud Cost (/ja/local-llms/local-llm-vs-cloud-gpu-cost) — 買vs Rent分析',
@@ -2525,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: '相关指南',
         items: [
-          'US云GPU对比 (/zh/local-llms/us-cloud-gpu-comparison-2026) — RunPod、Vast.ai、Lambda Labs',
+          'US云GPU对比 (/zh/local-llms/us-cloud-gpu-comparison-2026) — Runpod、Vast.ai、Lambda Labs',
           '敏感数据本地LLM (/zh/local-llms/private-local-llm-sensitive-data) — 当云不足时',
           '企业合规性 (/zh/local-llms/enterprise-compliance-local-llms) — GDPR、HIPAA、SOC2概述',
           '本地vs云成本 (/zh/local-llms/local-llm-vs-cloud-gpu-cost) — 购买vs租赁分析',
@@ -2885,7 +2885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related',
         title: '관련 가이드',
         items: [
-          'US 클라우드 GPU 비교 (/ko/local-llms/cloud-gpu-rental-comparison-2026) — EU 이외 구매자를 위한 RunPod, Vast.ai, Lambda Labs',
+          'US 클라우드 GPU 비교 (/ko/local-llms/cloud-gpu-rental-comparison-2026) — EU 이외 구매자를 위한 Runpod, Vast.ai, Lambda Labs',
           '민감한 데이터를 위한 로컬 LLM (/ko/local-llms/private-local-llm-sensitive-data) — 클라우드가 충분하지 않을 때',
           '엔터프라이즈 규정 준수 (/ko/local-llms/enterprise-compliance-local-llms) — GDPR, HIPAA, SOC2 개요',
           '로컬 대 클라우드 비용 (/ko/local-llms/local-llm-vs-cloud-gpu-cost) — 구매 대 임대 분석',

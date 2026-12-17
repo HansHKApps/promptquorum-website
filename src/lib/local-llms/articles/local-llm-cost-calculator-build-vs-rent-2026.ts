@@ -14,7 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-en.webp',
     title: 'Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026',
     seoTitle: 'Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026',
-    metaDescription: 'Compare owning a local GPU with renting a cloud GPU for LLMs: worked break-even example, RunPod and Vast.ai prices, and a calculator for your own numbers.',
+    metaDescription: 'Compare owning a local GPU with renting a cloud GPU for LLMs: worked break-even example, Runpod and Vast.ai prices, and a calculator for your own numbers.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     affiliatePage: true,
@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Local hardware or a rented cloud GPU: the cheaper option depends mainly on your hours per month. Enter your own numbers in the calculator below for the break-even.**',
     quickAnswerTop: {
       question: 'Is it cheaper to build a local LLM server or rent cloud GPU?',
-      answer: 'It depends on usage volume, not a fixed rule. As rules of thumb: under 100 hours/month, cloud GPU rental (RunPod, Vast.ai) is usually cheaper because there is no upfront cost. Above roughly 500 hours/month or for 24/7 workloads, owning hardware can win once electricity and eventual resale value are factored in. Use the calculator below with your own hours, hardware price, and electricity rate for an exact break-even.',
+      answer: 'It depends on usage volume, not a fixed rule. As rules of thumb: under 100 hours/month, cloud GPU rental (Runpod, Vast.ai) is usually cheaper because there is no upfront cost. Above roughly 500 hours/month or for 24/7 workloads, owning hardware can win once electricity and eventual resale value are factored in. Use the calculator below with your own hours, hardware price, and electricity rate for an exact break-even.',
       bullets: [
         'Under 20 hr/month: rent — local is unlikely to pay back',
         '20–100 hr/month: usually rent — local rarely pays back in time',
@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     affiliateLinks: [
       {
-        productName: 'RunPod GPU Rental',
+        productName: 'Runpod GPU Rental',
         url: 'https://www.runpod.io',
         productCategory: 'cloud-gpu',
       },
@@ -66,7 +66,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'The core question is hours per month, not a fixed rule',
-          'RunPod lists an RTX 4090 at $0.34/hr (Community) and $0.89/hr (Secure); Vast.ai interruptible offers ran $0.26–0.60/hr (read 22 November 2026)',
+          'Runpod lists an RTX 4090 at $0.34/hr (Community) and $0.89/hr (Secure); Vast.ai interruptible offers ran $0.26–0.60/hr (read 22 November 2026)',
           'Example inputs: a $3,300 local RTX 4090 system, 450 W and $0.17/kWh, about $0.08/hr in electricity — replace them with your own',
           'Break-even in that example: about 4,060 hours (17 months at 240 hr/month) against $0.89/hr and about 12,520 hours (52 months) against $0.34/hr',
           'With $1,000 of resale value, the same example breaks even after about 2,830 and 8,730 hours',
@@ -95,11 +95,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: 'Worked Example: Break-Even for an RTX 4090 System',
-        content: '**Break-even hours = (hardware price − resale value) ÷ (cloud rate per hour − electricity per hour).** Electricity per hour = watts ÷ 1,000 × price per kWh.\n\nExample inputs, to replace with your own: $3,300 for an RTX 4090 system ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) gives an undated US figure of $2,000–3,000 for the new card alone, read 27 November 2026), 450 W at $0.17/kWh (0.45 × 0.17 = $0.0765/hr) and 240 hours of use per month. Cloud rates are RunPod list prices for an RTX 4090, read on 22 November 2026.\n\nAt 240 hours a month the cloud bill is about $214 (Secure) or $82 (Community), against about $18 of electricity for the local system. The result ignores repairs, your time and price changes on either side; the calculator above runs the same formula with your numbers.',
+        content: '**Break-even hours = (hardware price − resale value) ÷ (cloud rate per hour − electricity per hour).** Electricity per hour = watts ÷ 1,000 × price per kWh.\n\nExample inputs, to replace with your own: $3,300 for an RTX 4090 system ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) gives an undated US figure of $2,000–3,000 for the new card alone, read 27 November 2026), 450 W at $0.17/kWh (0.45 × 0.17 = $0.0765/hr) and 240 hours of use per month. Cloud rates are Runpod list prices for an RTX 4090, read on 22 November 2026.\n\nAt 240 hours a month the cloud bill is about $214 (Secure) or $82 (Community), against about $18 of electricity for the local system. The result ignores repairs, your time and price changes on either side; the calculator above runs the same formula with your numbers.',
         columns: ['Cloud rate', 'Break-even', 'At 240 hr/month', 'With $1,000 resale'],
         rows: [
-          { 'Cloud rate': '$0.89/hr (RunPod Secure Cloud)', 'Break-even': '≈4,060 hours', 'At 240 hr/month': '≈17 months', 'With $1,000 resale': '≈2,830 hours (≈12 months)' },
-          { 'Cloud rate': '$0.34/hr (RunPod Community Cloud)', 'Break-even': '≈12,520 hours', 'At 240 hr/month': '≈52 months', 'With $1,000 resale': '≈8,730 hours (≈36 months)' },
+          { 'Cloud rate': '$0.89/hr (Runpod Secure Cloud)', 'Break-even': '≈4,060 hours', 'At 240 hr/month': '≈17 months', 'With $1,000 resale': '≈2,830 hours (≈12 months)' },
+          { 'Cloud rate': '$0.34/hr (Runpod Community Cloud)', 'Break-even': '≈12,520 hours', 'At 240 hr/month': '≈52 months', 'With $1,000 resale': '≈8,730 hours (≈36 months)' },
         ],
       },
       hardwareDecision: {
@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: 'Path 1 — Low Usage: Rent a Cloud GPU',
-        content: 'Renting is the right call for experimentation, occasional fine-tuning runs, variable workloads, or testing a model before you commit to hardware. You pay only for the hours you use, with no maintenance and instant access to GPU tiers (H100, A100 80GB) that would cost thousands to own.\n\nCompare current cloud GPU prices before renting: [RunPod pricing](https://www.runpod.io/pricing) and [Vast.ai pricing](https://vast.ai/pricing) are editorial references, not affiliate links — PromptQuorum has no commission relationship with either provider.',
+        content: 'Renting is the right call for experimentation, occasional fine-tuning runs, variable workloads, or testing a model before you commit to hardware. You pay only for the hours you use, with no maintenance and instant access to GPU tiers (H100, A100 80GB) that would cost thousands to own.\n\nCompare current cloud GPU prices before renting: [Runpod pricing](https://www.runpod.io/pricing) and [Vast.ai pricing](https://vast.ai/pricing) are editorial references, not affiliate links — PromptQuorum has no commission relationship with either provider.',
       },
       miniPcPath: {
         title: 'Path 2 — Medium Usage: A Mini PC May Beat a GPU Workstation',
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '"What Should I Buy?" By Price Tier',
-        content: '**Under $500** — For most uses, hold off on dedicated AI hardware: use what you own, or rent a cloud GPU for occasional needs. The exception is an N150-class mini PC for light 7B chat.\n\n**$500–1,000** — A Ryzen mini PC with 32 GB+ of RAM. See the [best AMD mini PC for local LLMs](/local-llms/best-amd-mini-pc-local-llm-2026) and the [Beelink SER8 review](/smart-home/beelink-ser8-local-ai-review).\n\n**$1,000–1,800** — A more powerful mini PC. See the [best mini PCs for local LLMs guide](/local-llms/best-mini-pcs-local-llm) and the [best GPU under $500 guide](/local-llms/best-gpu-for-llm-inference-under-500-2026) for entry GPU context.\n\n**Used RTX 3090 build** — The card alone: $1,500–1,725 (median $1,650; 225 US eBay sold listings, 13–23 November 2026, excluding shipping; [InsiderLLM used-GPU guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). The rest of the system comes on top; this page does not price it, so it gives no total for this build. See the [local LLM workstation build guide](/local-llms/local-llm-workstation-build).\n\n**RTX 4090 workstation or large-memory Mac** — An RTX 4090 workstation (card alone per [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): $2,575–3,010 in used sold listings, October 2026, and an undated $2,000–3,000 new, plus the rest of the system), or a Mac with large unified memory. See the [workstation build guide](/local-llms/local-llm-workstation-build) and the [Apple Silicon local LLM guide](/local-llms/apple-silicon-local-llm-guide-2026).\n\n**$5,000+** — 48 GB+ of VRAM, multi-GPU or workstation-class builds (two used RTX 3090 cards alone come to about $3,000–3,450 at the InsiderLLM sold-listing range; one RTX PRO 6000 Blackwell 96 GB was listed at about $16,000 per [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) on 2026-08-13). Calculate your utilization first: this tier only pays back at sustained, heavy usage. See [PromptQuorum\'s GPU workstation build guide](/power-local-llm/best-workstation-build-local-ai-2026).\n\nNot ready to buy yet? You can rent instead: [compare cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), read the [RunPod review](/power-local-llm/runpod-review), the [Vast.ai review](/power-local-llm/vast-ai-review) or the [Clore.ai review](/power-local-llm/clore-ai-review), or look at [GPU server hosting providers](/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
+        content: '**Under $500** — For most uses, hold off on dedicated AI hardware: use what you own, or rent a cloud GPU for occasional needs. The exception is an N150-class mini PC for light 7B chat.\n\n**$500–1,000** — A Ryzen mini PC with 32 GB+ of RAM. See the [best AMD mini PC for local LLMs](/local-llms/best-amd-mini-pc-local-llm-2026) and the [Beelink SER8 review](/smart-home/beelink-ser8-local-ai-review).\n\n**$1,000–1,800** — A more powerful mini PC. See the [best mini PCs for local LLMs guide](/local-llms/best-mini-pcs-local-llm) and the [best GPU under $500 guide](/local-llms/best-gpu-for-llm-inference-under-500-2026) for entry GPU context.\n\n**Used RTX 3090 build** — The card alone: $1,500–1,725 (median $1,650; 225 US eBay sold listings, 13–23 November 2026, excluding shipping; [InsiderLLM used-GPU guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). The rest of the system comes on top; this page does not price it, so it gives no total for this build. See the [local LLM workstation build guide](/local-llms/local-llm-workstation-build).\n\n**RTX 4090 workstation or large-memory Mac** — An RTX 4090 workstation (card alone per [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): $2,575–3,010 in used sold listings, October 2026, and an undated $2,000–3,000 new, plus the rest of the system), or a Mac with large unified memory. See the [workstation build guide](/local-llms/local-llm-workstation-build) and the [Apple Silicon local LLM guide](/local-llms/apple-silicon-local-llm-guide-2026).\n\n**$5,000+** — 48 GB+ of VRAM, multi-GPU or workstation-class builds (two used RTX 3090 cards alone come to about $3,000–3,450 at the InsiderLLM sold-listing range; one RTX PRO 6000 Blackwell 96 GB was listed at about $16,000 per [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) on 2026-08-13). Calculate your utilization first: this tier only pays back at sustained, heavy usage. See [PromptQuorum\'s GPU workstation build guide](/power-local-llm/best-workstation-build-local-ai-2026).\n\nNot ready to buy yet? You can rent instead: [compare cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), read the [Runpod review](/power-local-llm/runpod-review), the [Vast.ai review](/power-local-llm/vast-ai-review) or the [Clore.ai review](/power-local-llm/clore-ai-review), or look at [GPU server hosting providers](/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
       },
       hardwarePicks: {
         title: 'Hardware Picks by Category',
@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'List prices for an RTX 4090, read on 22 November 2026. Vast.ai figures are single-GPU offers from its public offers API and change by the minute.',
         columns: ['Provider', 'RTX 4090', 'Billing', 'Note'],
         rows: [
-          { 'Provider': 'RunPod', 'RTX 4090': '$0.34–0.89/hr (Community–Secure)', 'Billing': 'per second', 'Note': 'Consumer and data-center GPUs in one list' },
+          { 'Provider': 'Runpod', 'RTX 4090': '$0.34–0.89/hr (Community–Secure)', 'Billing': 'per second', 'Note': 'Consumer and data-center GPUs in one list' },
           { 'Provider': 'Vast.ai', 'RTX 4090': '$0.26–0.60/hr interruptible, $0.38–2.34/hr on-demand', 'Billing': 'per second', 'Note': 'Marketplace; host quality varies per offer' },
           { 'Provider': 'Lambda', 'RTX 4090': 'not listed', 'Billing': 'per minute', 'Note': 'H100 $3.79–4.89/hr, A100 40 GB $1.99/hr' },
         ],
@@ -202,7 +202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How many hours before buying local hardware makes sense?',
-            a: 'For the example $3,300 RTX 4090 system, break-even against RunPod Secure Cloud ($0.89/hr) is about 4,060 hours (17 months at 240 hr/month); against Community Cloud ($0.34/hr) it is about 12,520 hours (52 months). A $1,000 resale value shortens that to about 2,830 and 8,730 hours. Hardware price, wattage and electricity are example inputs, so run the calculator above with your own.',
+            a: 'For the example $3,300 RTX 4090 system, break-even against Runpod Secure Cloud ($0.89/hr) is about 4,060 hours (17 months at 240 hr/month); against Community Cloud ($0.34/hr) it is about 12,520 hours (52 months). A $1,000 resale value shortens that to about 2,830 and 8,730 hours. Hardware price, wattage and electricity are example inputs, so run the calculator above with your own.',
           },
           {
             q: 'Is electricity included in local AI cost estimates?',
@@ -210,7 +210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What does it cost to run a local LLM compared with the cloud?',
-            a: 'In the worked example, renting an RTX 4090 on RunPod costs about $82 a month at $0.34/hr or $214 at $0.89/hr for 240 hours, with no upfront cost. The local system costs $3,300 upfront plus about $18 a month in electricity. Which is cheaper depends on how long you keep using it: see the break-even table above.',
+            a: 'In the worked example, renting an RTX 4090 on Runpod costs about $82 a month at $0.34/hr or $214 at $0.89/hr for 240 hours, with no upfront cost. The local system costs $3,300 upfront plus about $18 a month in electricity. Which is cheaper depends on how long you keep using it: see the break-even table above.',
           },
           {
             q: 'Is an AI subscription cheaper than renting or buying a GPU?',
@@ -242,13 +242,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         items: [
           '[Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) -- break-even hours and cost per token',
-          '[RunPod vs Vast.ai vs Lambda Labs for LLM Inference 2026](/local-llms/cloud-gpu-rental-comparison-2026) -- hourly prices, billing and regions',
+          '[Runpod vs Vast.ai vs Lambda Labs for LLM Inference 2026](/local-llms/cloud-gpu-rental-comparison-2026) -- hourly prices, billing and regions',
           '[Local LLM Workstation Build Guide](/local-llms/local-llm-workstation-build) -- parts lists for a local GPU system',
           '[Best GPU for LLM Inference Under $500 (2026)](/local-llms/best-gpu-for-llm-inference-under-500-2026) -- entry GPU options',
           '[GPU vs ChatGPT Plus 2026: When Buying a GPU Pays Back the Subscription](/local-llms/gpu-vs-ai-subscription-roi) -- buy versus subscribe',
           '[Best Mini PCs for Local LLMs](/local-llms/best-mini-pcs-local-llm) -- low-power options for a 24/7 server',
           '[Apple Silicon Local LLM Guide 2026](/local-llms/apple-silicon-local-llm-guide-2026) -- Macs with unified memory',
-          'Rent instead of buy: [compare cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), [RunPod review](/power-local-llm/runpod-review), [Vast.ai review](/power-local-llm/vast-ai-review), [Clore.ai review](/power-local-llm/clore-ai-review) and [GPU server hosting providers](/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          'Rent instead of buy: [compare cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), [Runpod review](/power-local-llm/runpod-review), [Vast.ai review](/power-local-llm/vast-ai-review), [Clore.ai review](/power-local-llm/clore-ai-review) and [GPU server hosting providers](/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: 'Related Reading',
       },
@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[RunPod pricing](https://www.runpod.io/pricing), read 22 November 2026',
+          '[Runpod pricing](https://www.runpod.io/pricing), read 22 November 2026',
           '[Vast.ai pricing](https://vast.ai/pricing) and its public offers API (single-GPU RTX 4090 offers), read 22 November 2026',
           '[Lambda pricing](https://lambda.com/pricing), read 22 November 2026',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), RTX 4090 prices (used: sold, October 2026; new: undated), read 27 November 2026',
@@ -272,7 +272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-de.webp',
     title: 'Lokale KI vs. Cloud-KI: Kostenrechner (Kaufen vs. Mieten) 2026',
     seoTitle: 'Lokale KI vs. Cloud-KI: Kostenrechner Kaufen vs. Mieten',
-    metaDescription: 'Lokale GPU kaufen oder Cloud-GPU mieten? Rechenbeispiel zum Break-even, RunPod- und Vast.ai-Preise sowie ein Rechner für Ihre eigenen Zahlen.',
+    metaDescription: 'Lokale GPU kaufen oder Cloud-GPU mieten? Rechenbeispiel zum Break-even, Runpod- und Vast.ai-Preise sowie ein Rechner für Ihre eigenen Zahlen.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Lokale Hardware oder gemietete Cloud-GPU: Was günstiger ist, hängt vor allem von Ihren Stunden pro Monat ab. Geben Sie im Rechner unten Ihre eigenen Zahlen ein.**',
     quickAnswerTop: {
       question: 'Ist es günstiger, eine lokale LLM-Workstation zu bauen oder Cloud-GPUs zu mieten?',
-      answer: 'Das hängt vom Nutzungsvolumen ab, nicht von einer festen Regel. Als Faustregel: Unter 100 Std./Monat ist Cloud-GPU-Miete (RunPod, Vast.ai) meist günstiger, da keine Anfangsinvestition anfällt. Über etwa 500 Std./Monat oder bei Dauerbetrieb kann sich eigene Hardware durchsetzen, sobald Strom und Wiederverkaufswert eingerechnet werden. Nutzen Sie den Rechner unten mit Ihren eigenen Stunden, Hardwarepreis und Strompreis für den genauen Break-even.',
+      answer: 'Das hängt vom Nutzungsvolumen ab, nicht von einer festen Regel. Als Faustregel: Unter 100 Std./Monat ist Cloud-GPU-Miete (Runpod, Vast.ai) meist günstiger, da keine Anfangsinvestition anfällt. Über etwa 500 Std./Monat oder bei Dauerbetrieb kann sich eigene Hardware durchsetzen, sobald Strom und Wiederverkaufswert eingerechnet werden. Nutzen Sie den Rechner unten mit Ihren eigenen Stunden, Hardwarepreis und Strompreis für den genauen Break-even.',
       bullets: [
         'Unter 20 Std./Monat: Cloud mieten — lokal amortisiert sich kaum',
         '20–100 Std./Monat: meist Cloud mieten',
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090 (Amazon)', url: 'https://www.amazon.de/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -311,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Die Kernfrage lautet: Stunden pro Monat, keine feste Regel',
-          'RunPod listet eine RTX 4090 mit 0,34 $/Std. (Community) und 0,89 $/Std. (Secure); unterbrechbare Vast.ai-Angebote lagen bei 0,26–0,60 $/Std. (gelesen am 22. November 2026)',
+          'Runpod listet eine RTX 4090 mit 0,34 $/Std. (Community) und 0,89 $/Std. (Secure); unterbrechbare Vast.ai-Angebote lagen bei 0,26–0,60 $/Std. (gelesen am 22. November 2026)',
           'Beispielwerte: lokales RTX-4090-System für 3.300 $, 450 W und 0,17 $/kWh, etwa 0,08 $/Std. Strom — ersetzen Sie sie durch Ihre eigenen',
           'Break-even im Beispiel: etwa 4.060 Stunden (17 Monate bei 240 Std./Monat) gegenüber 0,89 $/Std. und etwa 12.520 Stunden (52 Monate) gegenüber 0,34 $/Std.',
           'Mit 1.000 $ Wiederverkaufswert liegt der Break-even im selben Beispiel bei etwa 2.830 bzw. 8.730 Stunden',
@@ -340,11 +340,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: 'Rechenbeispiel: Break-even für ein RTX-4090-System',
-        content: '**Break-even-Stunden = (Hardwarepreis − Wiederverkaufswert) ÷ (Cloud-Preis pro Stunde − Stromkosten pro Stunde).** Stromkosten pro Stunde = Watt ÷ 1.000 × Preis pro kWh.\n\nBeispielwerte, die Sie durch Ihre eigenen ersetzen sollten: 3.300 $ für ein RTX-4090-System ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) nennt für die neue Karte allein ohne Datumsangabe 2.000–3.000 $ im US-Markt, abgerufen am 27. November 2026), 450 W bei 0,17 $/kWh (0,45 × 0,17 = 0,0765 $/Std.) und 240 Nutzungsstunden pro Monat. Die Cloud-Preise sind RunPod-Listenpreise für eine RTX 4090, gelesen am 22. November 2026.\n\nBei 240 Stunden im Monat beträgt die Cloud-Rechnung etwa 214 $ (Secure) bzw. 82 $ (Community), gegenüber etwa 18 $ Strom für das lokale System. Das Ergebnis ignoriert Reparaturen, Ihre Zeit und Preisänderungen auf beiden Seiten; der Rechner oben nutzt dieselbe Formel mit Ihren Zahlen.',
+        content: '**Break-even-Stunden = (Hardwarepreis − Wiederverkaufswert) ÷ (Cloud-Preis pro Stunde − Stromkosten pro Stunde).** Stromkosten pro Stunde = Watt ÷ 1.000 × Preis pro kWh.\n\nBeispielwerte, die Sie durch Ihre eigenen ersetzen sollten: 3.300 $ für ein RTX-4090-System ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) nennt für die neue Karte allein ohne Datumsangabe 2.000–3.000 $ im US-Markt, abgerufen am 27. November 2026), 450 W bei 0,17 $/kWh (0,45 × 0,17 = 0,0765 $/Std.) und 240 Nutzungsstunden pro Monat. Die Cloud-Preise sind Runpod-Listenpreise für eine RTX 4090, gelesen am 22. November 2026.\n\nBei 240 Stunden im Monat beträgt die Cloud-Rechnung etwa 214 $ (Secure) bzw. 82 $ (Community), gegenüber etwa 18 $ Strom für das lokale System. Das Ergebnis ignoriert Reparaturen, Ihre Zeit und Preisänderungen auf beiden Seiten; der Rechner oben nutzt dieselbe Formel mit Ihren Zahlen.',
         columns: ['Cloud-Preis', 'Break-even', 'Bei 240 Std./Monat', 'Mit 1.000 $ Wiederverkauf'],
         rows: [
-          { 'Cloud-Preis': '0,89 $/Std. (RunPod Secure Cloud)', 'Break-even': '≈4.060 Stunden', 'Bei 240 Std./Monat': '≈17 Monate', 'Mit 1.000 $ Wiederverkauf': '≈2.830 Std. (≈12 Monate)' },
-          { 'Cloud-Preis': '0,34 $/Std. (RunPod Community Cloud)', 'Break-even': '≈12.520 Stunden', 'Bei 240 Std./Monat': '≈52 Monate', 'Mit 1.000 $ Wiederverkauf': '≈8.730 Std. (≈36 Monate)' },
+          { 'Cloud-Preis': '0,89 $/Std. (Runpod Secure Cloud)', 'Break-even': '≈4.060 Stunden', 'Bei 240 Std./Monat': '≈17 Monate', 'Mit 1.000 $ Wiederverkauf': '≈2.830 Std. (≈12 Monate)' },
+          { 'Cloud-Preis': '0,34 $/Std. (Runpod Community Cloud)', 'Break-even': '≈12.520 Stunden', 'Bei 240 Std./Monat': '≈52 Monate', 'Mit 1.000 $ Wiederverkauf': '≈8.730 Std. (≈36 Monate)' },
         ],
       },
       hardwareDecision: {
@@ -362,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: 'Weg 1 — Geringe Nutzung: Cloud-GPU mieten',
-        content: 'Mieten ist richtig für Experimente, gelegentliches Fine-Tuning, wechselnde Workloads oder zum Testen vor der Anschaffung. Sie zahlen nur genutzte Stunden, ohne Wartung und mit sofortigem Zugriff auf GPU-Klassen (H100, A100 80GB), die im Kauf tausende Dollar kosten würden.\n\nAktuelle Cloud-GPU-Preise vergleichen: [RunPod-Preise](https://www.runpod.io/pricing) und [Vast.ai-Preise](https://vast.ai/pricing) sind redaktionelle Referenzlinks, keine Affiliate-Links — PromptQuorum hat mit keinem der beiden Anbieter eine Provisionsbeziehung.',
+        content: 'Mieten ist richtig für Experimente, gelegentliches Fine-Tuning, wechselnde Workloads oder zum Testen vor der Anschaffung. Sie zahlen nur genutzte Stunden, ohne Wartung und mit sofortigem Zugriff auf GPU-Klassen (H100, A100 80GB), die im Kauf tausende Dollar kosten würden.\n\nAktuelle Cloud-GPU-Preise vergleichen: [Runpod-Preise](https://www.runpod.io/pricing) und [Vast.ai-Preise](https://vast.ai/pricing) sind redaktionelle Referenzlinks, keine Affiliate-Links — PromptQuorum hat mit keinem der beiden Anbieter eine Provisionsbeziehung.',
       },
       miniPcPath: {
         title: 'Weg 2 — Mittlere Nutzung: Ein Mini-PC schlägt oft die GPU-Workstation',
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '"Was soll ich kaufen?" nach Preisklasse',
-        content: '**Unter 500 $** — In den meisten Fällen mit dedizierter KI-Hardware warten: Nutzen Sie vorhandene Geräte oder mieten Sie für gelegentlichen Bedarf eine Cloud-GPU. Ausnahme ist ein Mini-PC der N150-Klasse für leichten 7B-Chat.\n\n**500–1.000 $** — Ein Ryzen-Mini-PC mit 32 GB+ RAM. Siehe den [besten AMD-Mini-PC für lokale LLMs](/de/local-llms/best-amd-mini-pc-local-llm-2026) und den [Beelink-SER8-Test](/de/smart-home/beelink-ser8-local-ai-review).\n\n**1.000–1.800 $** — Ein leistungsstärkerer Mini-PC. Siehe den [Guide zu den besten Mini-PCs](/de/local-llms/best-mini-pcs-local-llm) und die [beste GPU unter 500 $](/de/local-llms/best-gpu-for-llm-inference-under-500-2026) als Einstiegskontext.\n\n**Build mit gebrauchter RTX 3090** — Die Karte allein: 1.500–1.725 $ (Median 1.650 $; 225 verkaufte eBay-US-Angebote, 13.–23. November 2026, ohne Versand; [InsiderLLM-Ratgeber für gebrauchte GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Das übrige System kommt hinzu; diese Seite erfasst dessen Preise nicht und nennt daher keine Gesamtsumme für diesen Build. Siehe den [Guide zum Bau einer lokalen LLM-Workstation](/de/local-llms/local-llm-workstation-build).\n\n**RTX-4090-Workstation oder Mac mit viel Speicher** — Eine RTX-4090-Workstation (Karte allein laut [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): 2.575–3.010 $ in verkauften gebrauchten Angeboten, Oktober 2026, und neu 2.000–3.000 $ ohne Datumsangabe, dazu das übrige System) oder ein Mac mit großem Unified Memory. Siehe den [Workstation-Build-Guide](/de/local-llms/local-llm-workstation-build) und den [Apple-Silicon-Guide](/de/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5.000 $+** — 48 GB+ VRAM, Multi-GPU oder Workstation-Klasse (zwei gebrauchte RTX 3090 allein kommen im verkauften Angebotsbereich von InsiderLLM auf etwa 3.000–3.450 $; eine RTX PRO 6000 Blackwell mit 96 GB wurde laut [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) am 2026-08-13 mit rund 16.000 $ gelistet). Kalkulieren Sie die Auslastung zuerst: Diese Stufe rechnet sich nur bei intensiver Dauernutzung. Siehe [PromptQuorums GPU-Workstation-Build-Guide](/de/power-local-llm/best-workstation-build-local-ai-2026).\n\nNoch nicht zum Kauf bereit? Dann können Sie stattdessen mieten: Sie können [Cloud-GPU-Anbieter vergleichen](/de/power-local-llm/best-cloud-gpu-providers), die [RunPod-Bewertung](/de/power-local-llm/runpod-review), die [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review) oder die [Clore.ai-Bewertung](/de/power-local-llm/clore-ai-review) lesen oder sich [GPU-Server-Hosting-Anbieter](/de/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart) ansehen.',
+        content: '**Unter 500 $** — In den meisten Fällen mit dedizierter KI-Hardware warten: Nutzen Sie vorhandene Geräte oder mieten Sie für gelegentlichen Bedarf eine Cloud-GPU. Ausnahme ist ein Mini-PC der N150-Klasse für leichten 7B-Chat.\n\n**500–1.000 $** — Ein Ryzen-Mini-PC mit 32 GB+ RAM. Siehe den [besten AMD-Mini-PC für lokale LLMs](/de/local-llms/best-amd-mini-pc-local-llm-2026) und den [Beelink-SER8-Test](/de/smart-home/beelink-ser8-local-ai-review).\n\n**1.000–1.800 $** — Ein leistungsstärkerer Mini-PC. Siehe den [Guide zu den besten Mini-PCs](/de/local-llms/best-mini-pcs-local-llm) und die [beste GPU unter 500 $](/de/local-llms/best-gpu-for-llm-inference-under-500-2026) als Einstiegskontext.\n\n**Build mit gebrauchter RTX 3090** — Die Karte allein: 1.500–1.725 $ (Median 1.650 $; 225 verkaufte eBay-US-Angebote, 13.–23. November 2026, ohne Versand; [InsiderLLM-Ratgeber für gebrauchte GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Das übrige System kommt hinzu; diese Seite erfasst dessen Preise nicht und nennt daher keine Gesamtsumme für diesen Build. Siehe den [Guide zum Bau einer lokalen LLM-Workstation](/de/local-llms/local-llm-workstation-build).\n\n**RTX-4090-Workstation oder Mac mit viel Speicher** — Eine RTX-4090-Workstation (Karte allein laut [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): 2.575–3.010 $ in verkauften gebrauchten Angeboten, Oktober 2026, und neu 2.000–3.000 $ ohne Datumsangabe, dazu das übrige System) oder ein Mac mit großem Unified Memory. Siehe den [Workstation-Build-Guide](/de/local-llms/local-llm-workstation-build) und den [Apple-Silicon-Guide](/de/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5.000 $+** — 48 GB+ VRAM, Multi-GPU oder Workstation-Klasse (zwei gebrauchte RTX 3090 allein kommen im verkauften Angebotsbereich von InsiderLLM auf etwa 3.000–3.450 $; eine RTX PRO 6000 Blackwell mit 96 GB wurde laut [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) am 2026-08-13 mit rund 16.000 $ gelistet). Kalkulieren Sie die Auslastung zuerst: Diese Stufe rechnet sich nur bei intensiver Dauernutzung. Siehe [PromptQuorums GPU-Workstation-Build-Guide](/de/power-local-llm/best-workstation-build-local-ai-2026).\n\nNoch nicht zum Kauf bereit? Dann können Sie stattdessen mieten: Sie können [Cloud-GPU-Anbieter vergleichen](/de/power-local-llm/best-cloud-gpu-providers), die [Runpod-Bewertung](/de/power-local-llm/runpod-review), die [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review) oder die [Clore.ai-Bewertung](/de/power-local-llm/clore-ai-review) lesen oder sich [GPU-Server-Hosting-Anbieter](/de/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart) ansehen.',
       },
       hardwarePicks: {
         title: 'Hardware-Empfehlungen nach Kategorie',
@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Listenpreise für eine RTX 4090, gelesen am 22. November 2026. Die Vast.ai-Werte sind Einzel-GPU-Angebote aus der öffentlichen Offers-API und ändern sich minütlich.',
         columns: ['Anbieter', 'RTX 4090', 'Abrechnung', 'Hinweis'],
         rows: [
-          { 'Anbieter': 'RunPod', 'RTX 4090': '0,34–0,89 $/Std. (Community–Secure)', 'Abrechnung': 'pro Sekunde', 'Hinweis': 'Consumer- und Rechenzentrums-GPUs in einer Liste' },
+          { 'Anbieter': 'Runpod', 'RTX 4090': '0,34–0,89 $/Std. (Community–Secure)', 'Abrechnung': 'pro Sekunde', 'Hinweis': 'Consumer- und Rechenzentrums-GPUs in einer Liste' },
           { 'Anbieter': 'Vast.ai', 'RTX 4090': '0,26–0,60 $/Std. unterbrechbar, 0,38–2,34 $/Std. on-demand', 'Abrechnung': 'pro Sekunde', 'Hinweis': 'Marktplatz; Hostqualität variiert je Angebot' },
           { 'Anbieter': 'Lambda', 'RTX 4090': 'nicht gelistet', 'Abrechnung': 'pro Minute', 'Hinweis': 'H100 3,79–4,89 $/Std., A100 40 GB 1,99 $/Std.' },
         ],
@@ -447,7 +447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ab wie vielen Stunden lohnt sich der Kauf lokaler Hardware?',
-            a: 'Für das Beispielsystem mit RTX 4090 für 3.300 $ liegt der Break-even gegenüber RunPod Secure Cloud (0,89 $/Std.) bei etwa 4.060 Stunden (17 Monate bei 240 Std./Monat), gegenüber Community Cloud (0,34 $/Std.) bei etwa 12.520 Stunden (52 Monate). Mit 1.000 $ Wiederverkaufswert sinkt er auf etwa 2.830 bzw. 8.730 Stunden. Hardwarepreis, Leistungsaufnahme und Strompreis sind Beispielwerte; nutzen Sie den Rechner oben mit Ihren eigenen.',
+            a: 'Für das Beispielsystem mit RTX 4090 für 3.300 $ liegt der Break-even gegenüber Runpod Secure Cloud (0,89 $/Std.) bei etwa 4.060 Stunden (17 Monate bei 240 Std./Monat), gegenüber Community Cloud (0,34 $/Std.) bei etwa 12.520 Stunden (52 Monate). Mit 1.000 $ Wiederverkaufswert sinkt er auf etwa 2.830 bzw. 8.730 Stunden. Hardwarepreis, Leistungsaufnahme und Strompreis sind Beispielwerte; nutzen Sie den Rechner oben mit Ihren eigenen.',
           },
           {
             q: 'Sind Stromkosten in Kostenschätzungen für lokale KI enthalten?',
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was kostet der Betrieb eines lokalen LLM im Vergleich zur Cloud?',
-            a: 'Im Rechenbeispiel kostet die Miete einer RTX 4090 bei RunPod für 240 Stunden etwa 82 $ im Monat bei 0,34 $/Std. oder 214 $ bei 0,89 $/Std., ohne Anfangsinvestition. Das lokale System kostet 3.300 $ im Voraus plus etwa 18 $ Strom im Monat. Was günstiger ist, hängt davon ab, wie lange Sie es nutzen: siehe die Break-even-Tabelle oben.',
+            a: 'Im Rechenbeispiel kostet die Miete einer RTX 4090 bei Runpod für 240 Stunden etwa 82 $ im Monat bei 0,34 $/Std. oder 214 $ bei 0,89 $/Std., ohne Anfangsinvestition. Das lokale System kostet 3.300 $ im Voraus plus etwa 18 $ Strom im Monat. Was günstiger ist, hängt davon ab, wie lange Sie es nutzen: siehe die Break-even-Tabelle oben.',
           },
           {
             q: 'Ist ein KI-Abo günstiger als eine gemietete oder gekaufte GPU?',
@@ -493,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs KI-Abonnement ROI](/de/local-llms/gpu-vs-ai-subscription-roi) -- Kaufen oder abonnieren',
           '[Beste Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm) -- Stromsparende Optionen für einen 24/7-Server',
           '[Apple Silicon Local LLM Guide 2026](/de/local-llms/apple-silicon-local-llm-guide-2026) -- Macs mit Unified Memory',
-          'Mieten statt kaufen: [Cloud-GPU-Anbieter vergleichen](/de/power-local-llm/best-cloud-gpu-providers), [RunPod-Bewertung](/de/power-local-llm/runpod-review), [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review), [Clore.ai-Bewertung](/de/power-local-llm/clore-ai-review) und [GPU-Server-Hosting-Anbieter](/de/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          'Mieten statt kaufen: [Cloud-GPU-Anbieter vergleichen](/de/power-local-llm/best-cloud-gpu-providers), [Runpod-Bewertung](/de/power-local-llm/runpod-review), [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review), [Clore.ai-Bewertung](/de/power-local-llm/clore-ai-review) und [GPU-Server-Hosting-Anbieter](/de/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: 'Weiterführende Artikel',
       },
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[RunPod-Preise](https://www.runpod.io/pricing), gelesen am 22. November 2026',
+          '[Runpod-Preise](https://www.runpod.io/pricing), gelesen am 22. November 2026',
           '[Vast.ai-Preise](https://vast.ai/pricing) und die öffentliche Offers-API (Einzel-GPU-Angebote für RTX 4090), gelesen am 22. November 2026',
           '[Lambda-Preise](https://lambda.com/pricing), gelesen am 22. November 2026',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), RTX-4090-Preise (gebraucht: verkauft, Oktober 2026; neu: ohne Datum), abgerufen am 27. November 2026',
@@ -517,7 +517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-fr.webp',
     title: 'IA locale vs IA cloud : calculateur de coût (construire vs louer) 2026',
     seoTitle: 'IA locale vs cloud : calculateur de coût, acheter ou louer',
-    metaDescription: 'Acheter un GPU local ou louer un GPU cloud ? Exemple de seuil de rentabilité, prix RunPod et Vast.ai et calculateur pour vos propres chiffres.',
+    metaDescription: 'Acheter un GPU local ou louer un GPU cloud ? Exemple de seuil de rentabilité, prix Runpod et Vast.ai et calculateur pour vos propres chiffres.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Matériel local ou GPU cloud loué : le moins cher dépend surtout de vos heures par mois. Saisissez vos propres chiffres dans le calculateur ci-dessous.**',
     quickAnswerTop: {
       question: 'Est-il moins cher de construire un serveur LLM local ou de louer un GPU cloud ?',
-      answer: 'Cela dépend du volume d\'utilisation, pas d\'une règle fixe. En règle empirique, en dessous de 100 h/mois, la location de GPU cloud (RunPod, Vast.ai) est généralement moins chère, car sans investissement initial. Au-delà d\'environ 500 h/mois ou en usage continu, posséder le matériel peut l\'emporter une fois l\'électricité et la valeur de revente prises en compte. Utilisez le calculateur ci-dessous avec vos propres chiffres pour un seuil de rentabilité exact.',
+      answer: 'Cela dépend du volume d\'utilisation, pas d\'une règle fixe. En règle empirique, en dessous de 100 h/mois, la location de GPU cloud (Runpod, Vast.ai) est généralement moins chère, car sans investissement initial. Au-delà d\'environ 500 h/mois ou en usage continu, posséder le matériel peut l\'emporter une fois l\'électricité et la valeur de revente prises en compte. Utilisez le calculateur ci-dessous avec vos propres chiffres pour un seuil de rentabilité exact.',
       bullets: [
         'Moins de 20 h/mois : louer — le local se rentabilise difficilement',
         '20–100 h/mois : généralement louer',
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090 (Amazon)', url: 'https://www.amazon.fr/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'La question clé : les heures par mois, pas une règle fixe',
-          'RunPod liste une RTX 4090 à 0,34 $/h (Community) et 0,89 $/h (Secure) ; les offres interruptibles de Vast.ai allaient de 0,26 à 0,60 $/h (relevé le 22 novembre 2026)',
+          'Runpod liste une RTX 4090 à 0,34 $/h (Community) et 0,89 $/h (Secure) ; les offres interruptibles de Vast.ai allaient de 0,26 à 0,60 $/h (relevé le 22 novembre 2026)',
           'Valeurs d\'exemple : système RTX 4090 local à 3 300 $, 450 W et 0,17 $/kWh, soit environ 0,08 $/h d\'électricité — remplacez-les par les vôtres',
           'Seuil de rentabilité dans cet exemple : environ 4 060 heures (17 mois à 240 h/mois) face à 0,89 $/h et environ 12 520 heures (52 mois) face à 0,34 $/h',
           'Avec 1 000 $ de valeur de revente, le même exemple devient rentable après environ 2 830 et 8 730 heures',
@@ -585,11 +585,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: 'Exemple chiffré : seuil de rentabilité d\'un système RTX 4090',
-        content: '**Heures de rentabilité = (prix du matériel − valeur de revente) ÷ (tarif cloud par heure − électricité par heure).** Électricité par heure = watts ÷ 1 000 × prix du kWh.\n\nValeurs d\'exemple, à remplacer par les vôtres : 3 300 $ pour un système RTX 4090 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) indique, sans date, 2 000–3 000 $ pour la carte neuve seule sur le marché américain, consulté le 27 novembre 2026), 450 W à 0,17 $/kWh (0,45 × 0,17 = 0,0765 $/h) et 240 heures d\'usage par mois. Les tarifs cloud sont les prix catalogue RunPod pour une RTX 4090, relevés le 22 novembre 2026.\n\nÀ 240 heures par mois, la facture cloud est d\'environ 214 $ (Secure) ou 82 $ (Community), contre environ 18 $ d\'électricité pour le système local. Le résultat ignore les réparations, votre temps et les variations de prix des deux côtés ; le calculateur ci-dessus applique la même formule à vos chiffres.',
+        content: '**Heures de rentabilité = (prix du matériel − valeur de revente) ÷ (tarif cloud par heure − électricité par heure).** Électricité par heure = watts ÷ 1 000 × prix du kWh.\n\nValeurs d\'exemple, à remplacer par les vôtres : 3 300 $ pour un système RTX 4090 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) indique, sans date, 2 000–3 000 $ pour la carte neuve seule sur le marché américain, consulté le 27 novembre 2026), 450 W à 0,17 $/kWh (0,45 × 0,17 = 0,0765 $/h) et 240 heures d\'usage par mois. Les tarifs cloud sont les prix catalogue Runpod pour une RTX 4090, relevés le 22 novembre 2026.\n\nÀ 240 heures par mois, la facture cloud est d\'environ 214 $ (Secure) ou 82 $ (Community), contre environ 18 $ d\'électricité pour le système local. Le résultat ignore les réparations, votre temps et les variations de prix des deux côtés ; le calculateur ci-dessus applique la même formule à vos chiffres.',
         columns: ['Tarif cloud', 'Seuil de rentabilité', 'À 240 h/mois', 'Avec 1 000 $ de revente'],
         rows: [
-          { 'Tarif cloud': '0,89 $/h (RunPod Secure Cloud)', 'Seuil de rentabilité': '≈4 060 heures', 'À 240 h/mois': '≈17 mois', 'Avec 1 000 $ de revente': '≈2 830 h (≈12 mois)' },
-          { 'Tarif cloud': '0,34 $/h (RunPod Community Cloud)', 'Seuil de rentabilité': '≈12 520 heures', 'À 240 h/mois': '≈52 mois', 'Avec 1 000 $ de revente': '≈8 730 h (≈36 mois)' },
+          { 'Tarif cloud': '0,89 $/h (Runpod Secure Cloud)', 'Seuil de rentabilité': '≈4 060 heures', 'À 240 h/mois': '≈17 mois', 'Avec 1 000 $ de revente': '≈2 830 h (≈12 mois)' },
+          { 'Tarif cloud': '0,34 $/h (Runpod Community Cloud)', 'Seuil de rentabilité': '≈12 520 heures', 'À 240 h/mois': '≈52 mois', 'Avec 1 000 $ de revente': '≈8 730 h (≈36 mois)' },
         ],
       },
       hardwareDecision: {
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: 'Voie 1 — Usage faible : louer un GPU cloud',
-        content: 'La location convient à l\'expérimentation, au fine-tuning occasionnel, aux charges variables ou aux tests avant achat. Vous ne payez que les heures utilisées, sans entretien, avec un accès immédiat à des GPU (H100, A100 80 Go) qui coûteraient des milliers de dollars à l\'achat.\n\nComparez les prix cloud actuels : [tarifs RunPod](https://www.runpod.io/pricing) et [tarifs Vast.ai](https://vast.ai/pricing) sont des liens éditoriaux de référence, non des liens d\'affiliation — PromptQuorum n\'a de relation de commission avec aucun des deux fournisseurs.',
+        content: 'La location convient à l\'expérimentation, au fine-tuning occasionnel, aux charges variables ou aux tests avant achat. Vous ne payez que les heures utilisées, sans entretien, avec un accès immédiat à des GPU (H100, A100 80 Go) qui coûteraient des milliers de dollars à l\'achat.\n\nComparez les prix cloud actuels : [tarifs Runpod](https://www.runpod.io/pricing) et [tarifs Vast.ai](https://vast.ai/pricing) sont des liens éditoriaux de référence, non des liens d\'affiliation — PromptQuorum n\'a de relation de commission avec aucun des deux fournisseurs.',
       },
       miniPcPath: {
         title: 'Voie 2 — Usage moyen : un mini PC peut battre une workstation GPU',
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '« Que dois-je acheter ? » par gamme de prix',
-        content: '**Moins de 500 $** — Dans la plupart des cas, attendez avant d\'acheter du matériel IA dédié : utilisez ce que vous avez ou louez un GPU cloud pour des besoins occasionnels. L\'exception est un mini PC de classe N150 pour un chat 7B léger.\n\n**500–1 000 $** — Un mini PC Ryzen avec 32 Go+ de RAM. Voir le [meilleur mini PC AMD pour LLM local](/fr/local-llms/best-amd-mini-pc-local-llm-2026) et le [test Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review).\n\n**1 000–1 800 $** — Un mini PC plus puissant. Voir le [guide des meilleurs mini PC](/fr/local-llms/best-mini-pcs-local-llm) et le [guide meilleur GPU sous 500 $](/fr/local-llms/best-gpu-for-llm-inference-under-500-2026) pour le contexte des GPU d\'entrée.\n\n**Configuration avec RTX 3090 d\'occasion** — La carte seule : 1 500–1 725 $ (médiane 1 650 $ ; 225 ventes conclues sur eBay US, 13–23 novembre 2026, hors frais de port ; [guide InsiderLLM des GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Le reste du système s\'ajoute ; cette page ne le chiffre pas et ne donne donc pas de total pour cette configuration. Voir le [guide de build workstation](/fr/local-llms/local-llm-workstation-build).\n\n**Workstation RTX 4090 ou Mac à grande mémoire** — Une workstation RTX 4090 (carte seule selon [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) : 2 575–3 010 $ en ventes d\'occasion conclues, octobre 2026, et 2 000–3 000 $ neuve sans date, plus le reste du système), ou un Mac à grande mémoire unifiée. Voir le [guide de build workstation](/fr/local-llms/local-llm-workstation-build) et le [guide Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5 000 $+** — 48 Go+ de VRAM, multi-GPU ou classe workstation (deux RTX 3090 d\'occasion seules représentent environ 3 000–3 450 $ dans la fourchette d\'annonces vendues d\'InsiderLLM ; une RTX PRO 6000 Blackwell 96 Go était listée à environ 16 000 $ selon [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) le 2026-08-13). Calculez d\'abord votre taux d\'utilisation : ce niveau ne se rentabilise qu\'en usage intensif soutenu. Voir le [guide de build workstation GPU de PromptQuorum](/fr/power-local-llm/best-workstation-build-local-ai-2026).\n\nPas encore prêt à acheter ? Vous pouvez louer à la place : [comparer les fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), lisez l\'[avis sur RunPod](/fr/power-local-llm/runpod-review), l\'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review) ou l\'[avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), ou consultez les [hébergeurs de serveurs GPU](/fr/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
+        content: '**Moins de 500 $** — Dans la plupart des cas, attendez avant d\'acheter du matériel IA dédié : utilisez ce que vous avez ou louez un GPU cloud pour des besoins occasionnels. L\'exception est un mini PC de classe N150 pour un chat 7B léger.\n\n**500–1 000 $** — Un mini PC Ryzen avec 32 Go+ de RAM. Voir le [meilleur mini PC AMD pour LLM local](/fr/local-llms/best-amd-mini-pc-local-llm-2026) et le [test Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review).\n\n**1 000–1 800 $** — Un mini PC plus puissant. Voir le [guide des meilleurs mini PC](/fr/local-llms/best-mini-pcs-local-llm) et le [guide meilleur GPU sous 500 $](/fr/local-llms/best-gpu-for-llm-inference-under-500-2026) pour le contexte des GPU d\'entrée.\n\n**Configuration avec RTX 3090 d\'occasion** — La carte seule : 1 500–1 725 $ (médiane 1 650 $ ; 225 ventes conclues sur eBay US, 13–23 novembre 2026, hors frais de port ; [guide InsiderLLM des GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Le reste du système s\'ajoute ; cette page ne le chiffre pas et ne donne donc pas de total pour cette configuration. Voir le [guide de build workstation](/fr/local-llms/local-llm-workstation-build).\n\n**Workstation RTX 4090 ou Mac à grande mémoire** — Une workstation RTX 4090 (carte seule selon [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) : 2 575–3 010 $ en ventes d\'occasion conclues, octobre 2026, et 2 000–3 000 $ neuve sans date, plus le reste du système), ou un Mac à grande mémoire unifiée. Voir le [guide de build workstation](/fr/local-llms/local-llm-workstation-build) et le [guide Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5 000 $+** — 48 Go+ de VRAM, multi-GPU ou classe workstation (deux RTX 3090 d\'occasion seules représentent environ 3 000–3 450 $ dans la fourchette d\'annonces vendues d\'InsiderLLM ; une RTX PRO 6000 Blackwell 96 Go était listée à environ 16 000 $ selon [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) le 2026-08-13). Calculez d\'abord votre taux d\'utilisation : ce niveau ne se rentabilise qu\'en usage intensif soutenu. Voir le [guide de build workstation GPU de PromptQuorum](/fr/power-local-llm/best-workstation-build-local-ai-2026).\n\nPas encore prêt à acheter ? Vous pouvez louer à la place : [comparer les fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), lisez l\'[avis sur Runpod](/fr/power-local-llm/runpod-review), l\'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review) ou l\'[avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), ou consultez les [hébergeurs de serveurs GPU](/fr/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
       },
       hardwarePicks: {
         title: 'Sélections matérielles par catégorie',
@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Prix catalogue pour une RTX 4090, relevés le 22 novembre 2026. Les chiffres Vast.ai sont des offres à un seul GPU issues de son API publique d\'offres et changent à la minute.',
         columns: ['Fournisseur', 'RTX 4090', 'Facturation', 'Remarque'],
         rows: [
-          { 'Fournisseur': 'RunPod', 'RTX 4090': '0,34–0,89 $/h (Community–Secure)', 'Facturation': 'à la seconde', 'Remarque': 'GPU grand public et datacenter dans une liste' },
+          { 'Fournisseur': 'Runpod', 'RTX 4090': '0,34–0,89 $/h (Community–Secure)', 'Facturation': 'à la seconde', 'Remarque': 'GPU grand public et datacenter dans une liste' },
           { 'Fournisseur': 'Vast.ai', 'RTX 4090': '0,26–0,60 $/h interruptible, 0,38–2,34 $/h à la demande', 'Facturation': 'à la seconde', 'Remarque': 'Place de marché ; qualité d\'hôte variable' },
           { 'Fournisseur': 'Lambda', 'RTX 4090': 'non listée', 'Facturation': 'à la minute', 'Remarque': 'H100 3,79–4,89 $/h, A100 40 Go 1,99 $/h' },
         ],
@@ -692,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'À partir de combien d\'heures l\'achat de matériel local devient-il rentable ?',
-            a: 'Pour le système d\'exemple RTX 4090 à 3 300 $, le seuil de rentabilité face à RunPod Secure Cloud (0,89 $/h) est d\'environ 4 060 heures (17 mois à 240 h/mois) ; face à Community Cloud (0,34 $/h), il est d\'environ 12 520 heures (52 mois). Avec 1 000 $ de valeur de revente, il passe à environ 2 830 et 8 730 heures. Prix du matériel, puissance et électricité sont des valeurs d\'exemple : utilisez le calculateur ci-dessus avec les vôtres.',
+            a: 'Pour le système d\'exemple RTX 4090 à 3 300 $, le seuil de rentabilité face à Runpod Secure Cloud (0,89 $/h) est d\'environ 4 060 heures (17 mois à 240 h/mois) ; face à Community Cloud (0,34 $/h), il est d\'environ 12 520 heures (52 mois). Avec 1 000 $ de valeur de revente, il passe à environ 2 830 et 8 730 heures. Prix du matériel, puissance et électricité sont des valeurs d\'exemple : utilisez le calculateur ci-dessus avec les vôtres.',
           },
           {
             q: 'L\'électricité est-elle incluse dans les estimations de coût de l\'IA locale ?',
@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Combien coûte l\'exécution d\'un LLM local par rapport au cloud ?',
-            a: 'Dans l\'exemple chiffré, la location d\'une RTX 4090 chez RunPod coûte environ 82 $ par mois à 0,34 $/h ou 214 $ à 0,89 $/h pour 240 heures, sans coût initial. Le système local coûte 3 300 $ au départ plus environ 18 $ d\'électricité par mois. Le moins cher dépend de la durée d\'utilisation : voir le tableau de seuil de rentabilité ci-dessus.',
+            a: 'Dans l\'exemple chiffré, la location d\'une RTX 4090 chez Runpod coûte environ 82 $ par mois à 0,34 $/h ou 214 $ à 0,89 $/h pour 240 heures, sans coût initial. Le système local coûte 3 300 $ au départ plus environ 18 $ d\'électricité par mois. Le moins cher dépend de la durée d\'utilisation : voir le tableau de seuil de rentabilité ci-dessus.',
           },
           {
             q: 'Un abonnement IA est-il moins cher que louer ou acheter un GPU ?',
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs abonnement IA ROI](/fr/local-llms/gpu-vs-ai-subscription-roi) -- acheter ou s\'abonner',
           '[Meilleurs mini PC pour LLM local](/fr/local-llms/best-mini-pcs-local-llm) -- options basse consommation pour un serveur 24/7',
           '[Guide Apple Silicon pour LLM local 2026](/fr/local-llms/apple-silicon-local-llm-guide-2026) -- Mac à mémoire unifiée',
-          'Louer plutôt qu\'acheter : [comparer les fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), [avis sur RunPod](/fr/power-local-llm/runpod-review), [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review), [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) et [hébergeurs de serveurs GPU](/fr/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          'Louer plutôt qu\'acheter : [comparer les fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), [avis sur Runpod](/fr/power-local-llm/runpod-review), [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review), [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) et [hébergeurs de serveurs GPU](/fr/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: 'Lectures recommandées',
       },
@@ -746,7 +746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Tarifs RunPod](https://www.runpod.io/pricing), relevés le 22 novembre 2026',
+          '[Tarifs Runpod](https://www.runpod.io/pricing), relevés le 22 novembre 2026',
           '[Tarifs Vast.ai](https://vast.ai/pricing) et son API publique d\'offres (offres RTX 4090 à un seul GPU), relevés le 22 novembre 2026',
           '[Tarifs Lambda](https://lambda.com/pricing), relevés le 22 novembre 2026',
           '[InsiderLLM : NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), prix de la RTX 4090 (occasion : ventes, octobre 2026 ; neuf : sans date), consulté le 27 novembre 2026',
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-ja.webp',
     title: 'ローカルAI vs クラウドAI：コスト計算機（購入 vs レンタル）2026年版',
     seoTitle: 'ローカルAI vs クラウドAI：コスト計算機 2026',
-    metaDescription: 'ローカルGPUを買うかクラウドGPUを借りるか。損益分岐の計算例、RunPodとVast.aiの料金、自分の数値で試せる計算機をまとめました。',
+    metaDescription: 'ローカルGPUを買うかクラウドGPUを借りるか。損益分岐の計算例、RunpodとVast.aiの料金、自分の数値で試せる計算機をまとめました。',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**ローカルGPUかクラウドGPUのどちらが安いかは、月間の利用時間で決まります。下の計算機に自分の数値を入れて損益分岐を確認してください。**',
     quickAnswerTop: {
       question: 'ローカルLLMサーバーを構築するのとクラウドGPUを借りるのはどちらが安いですか？',
-      answer: '固定ルールではなく使用量次第です。目安として、月100時間未満なら、初期費用のかからないクラウドGPUレンタル（RunPod、Vast.ai）が通常は安くなります。月500時間程度を超える、または常時稼働の場合、電気代と将来の売却価値を考慮するとハードウェア購入が有利になる場合があります。正確な損益分岐点は、以下の計算機にご自身の使用時間・ハードウェア価格・電気料金を入力してください。',
+      answer: '固定ルールではなく使用量次第です。目安として、月100時間未満なら、初期費用のかからないクラウドGPUレンタル（Runpod、Vast.ai）が通常は安くなります。月500時間程度を超える、または常時稼働の場合、電気代と将来の売却価値を考慮するとハードウェア購入が有利になる場合があります。正確な損益分岐点は、以下の計算機にご自身の使用時間・ハードウェア価格・電気料金を入力してください。',
       bullets: [
         '月20時間未満：レンタル——ローカルは元が取りにくいです',
         '月20〜100時間：通常はレンタルが有利',
@@ -792,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090（Amazon）', url: 'https://www.amazon.co.jp/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '決め手は月間の利用時間です',
-          'RunPodのRTX 4090は0.34ドル/時（Community）と0.89ドル/時（Secure）、Vast.aiの中断可能オファーは0.26〜0.60ドル/時でした（2026年11月22日確認）',
+          'RunpodのRTX 4090は0.34ドル/時（Community）と0.89ドル/時（Secure）、Vast.aiの中断可能オファーは0.26〜0.60ドル/時でした（2026年11月22日確認）',
           '例の前提：ローカルRTX 4090システム3,300ドル、450W、0.17ドル/kWh（電気代は約0.08ドル/時）——自分の値に置き換えてください',
           'この例の損益分岐：0.89ドル/時に対して約4,060時間（月240時間で17ヶ月）、0.34ドル/時に対して約12,520時間（52ヶ月）',
           '売却価値1,000ドルを見込むと、同じ例の損益分岐は約2,830時間と約8,730時間になります',
@@ -830,11 +830,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: '計算例：RTX 4090システムの損益分岐',
-        content: '**損益分岐時間＝（ハードウェア価格－売却価値）÷（クラウド料金/時－電気代/時）。** 電気代/時＝ワット数÷1,000×1kWhあたりの料金。\n\n例の前提（自分の値に置き換えてください）：RTX 4090システム3,300ドル（新品カード単体について[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)は米国市場で2,000〜3,000ドルと記載。掲載日の記載はなし、2026年11月27日確認）、450W・0.17ドル/kWh（0.45×0.17＝0.0765ドル/時）、月240時間の利用。クラウド料金はRunPodのRTX 4090の定価で、2026年11月22日に確認しました。\n\n月240時間の利用では、クラウドの請求は約214ドル（Secure）または約82ドル（Community）、ローカルの電気代は約18ドルです。結果には修理費、あなたの時間、両側の価格変動は含まれません。上の計算機は同じ式を自分の数値で計算します。',
+        content: '**損益分岐時間＝（ハードウェア価格－売却価値）÷（クラウド料金/時－電気代/時）。** 電気代/時＝ワット数÷1,000×1kWhあたりの料金。\n\n例の前提（自分の値に置き換えてください）：RTX 4090システム3,300ドル（新品カード単体について[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)は米国市場で2,000〜3,000ドルと記載。掲載日の記載はなし、2026年11月27日確認）、450W・0.17ドル/kWh（0.45×0.17＝0.0765ドル/時）、月240時間の利用。クラウド料金はRunpodのRTX 4090の定価で、2026年11月22日に確認しました。\n\n月240時間の利用では、クラウドの請求は約214ドル（Secure）または約82ドル（Community）、ローカルの電気代は約18ドルです。結果には修理費、あなたの時間、両側の価格変動は含まれません。上の計算機は同じ式を自分の数値で計算します。',
         columns: ['クラウド料金', '損益分岐', '月240時間の場合', '売却1,000ドル見込み'],
         rows: [
-          { 'クラウド料金': '0.89ドル/時（RunPod Secure Cloud）', '損益分岐': '約4,060時間', '月240時間の場合': '約17ヶ月', '売却1,000ドル見込み': '約2,830時間（約12ヶ月）' },
-          { 'クラウド料金': '0.34ドル/時（RunPod Community Cloud）', '損益分岐': '約12,520時間', '月240時間の場合': '約52ヶ月', '売却1,000ドル見込み': '約8,730時間（約36ヶ月）' },
+          { 'クラウド料金': '0.89ドル/時（Runpod Secure Cloud）', '損益分岐': '約4,060時間', '月240時間の場合': '約17ヶ月', '売却1,000ドル見込み': '約2,830時間（約12ヶ月）' },
+          { 'クラウド料金': '0.34ドル/時（Runpod Community Cloud）', '損益分岐': '約12,520時間', '月240時間の場合': '約52ヶ月', '売却1,000ドル見込み': '約8,730時間（約36ヶ月）' },
         ],
       },
       hardwareDecision: {
@@ -852,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: 'パス1 — 少ない使用量：クラウドGPUをレンタル',
-        content: '実験、たまのファインチューニング、変動するワークロード、購入前のテストにはレンタルが適しています。使った時間分だけ支払い、メンテナンス不要で、購入すれば数千ドルするGPU（H100、A100 80GB）にも即座にアクセスできます。\n\n現在のクラウドGPU価格を比較：[RunPod料金](https://www.runpod.io/pricing)と[Vast.ai料金](https://vast.ai/pricing)は編集上の参考リンクであり、アフィリエイトリンクではありません——PromptQuorumはどちらのプロバイダーとも報酬関係はありません。',
+        content: '実験、たまのファインチューニング、変動するワークロード、購入前のテストにはレンタルが適しています。使った時間分だけ支払い、メンテナンス不要で、購入すれば数千ドルするGPU（H100、A100 80GB）にも即座にアクセスできます。\n\n現在のクラウドGPU価格を比較：[Runpod料金](https://www.runpod.io/pricing)と[Vast.ai料金](https://vast.ai/pricing)は編集上の参考リンクであり、アフィリエイトリンクではありません——PromptQuorumはどちらのプロバイダーとも報酬関係はありません。',
       },
       miniPcPath: {
         title: 'パス2 — 中程度の使用量：ミニPCがGPUワークステーションを上回る場合',
@@ -864,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '「何を買うべきか」価格帯別',
-        content: '**500ドル未満** — ほとんどの場合、専用AIハードウェアの購入は見送り、手持ちの機材を使うか、たまの用途にはクラウドGPUをレンタルしてください。例外は軽い7Bチャット向けのN150クラスのミニPCです。\n\n**500〜1,000ドル** — 32GB以上のRAMを積んだRyzenミニPC。[ローカルLLM向けベストAMDミニPC](/ja/local-llms/best-amd-mini-pc-local-llm-2026)と[Beelink SER8レビュー](/ja/smart-home/beelink-ser8-local-ai-review)を参照。\n\n**1,000〜1,800ドル** — より強力なミニPC。[ベストミニPCガイド](/ja/local-llms/best-mini-pcs-local-llm)と、エントリーGPUの参考として[500ドル未満ベストGPUガイド](/ja/local-llms/best-gpu-for-llm-inference-under-500-2026)を参照。\n\n**中古RTX 3090構成** — カード単体は1,500〜1,725ドルです（中央値1,650ドル、2026年11月13〜23日のeBay US成約225件、送料別。[InsiderLLM中古GPUガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。残りのシステム費用は別途で、このページでは調査していないため、この構成の合計額は示しません。[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)を参照。\n\n**RTX 4090ワークステーションまたは大容量メモリのMac** — RTX 4090ワークステーション（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)によるカード単体価格は、中古の成約が2,575〜3,010ドル（2026年10月）、新品が2,000〜3,000ドル（日付の記載なし）。残りのシステム費用は別途）、または大容量の統合メモリを持つMac。[ワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)と[Apple Silicon ローカルLLMガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026)を参照。\n\n**5,000ドル以上** — 48GB以上のVRAM、マルチGPU、ワークステーション級の構成（中古RTX 3090を2枚だけでもInsiderLLMの売却済み出品範囲で約3,000〜3,450ドル。RTX PRO 6000 Blackwell 96GBは[TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html)によると2026-08-13時点で約16,000ドルで掲載）。先に稼働率を計算してください。この階層は継続的な高負荷利用でのみ元が取れます。[PromptQuorumのGPUワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)を参照。\n\nまだ購入する段階ではない場合は、代わりにレンタルという選択肢があります。[クラウドGPUプロバイダーを比較](/ja/power-local-llm/best-cloud-gpu-providers)したり、[RunPodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)を読んだり、[GPUサーバーホスティング事業者](/ja/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)を確認したりできます。',
+        content: '**500ドル未満** — ほとんどの場合、専用AIハードウェアの購入は見送り、手持ちの機材を使うか、たまの用途にはクラウドGPUをレンタルしてください。例外は軽い7Bチャット向けのN150クラスのミニPCです。\n\n**500〜1,000ドル** — 32GB以上のRAMを積んだRyzenミニPC。[ローカルLLM向けベストAMDミニPC](/ja/local-llms/best-amd-mini-pc-local-llm-2026)と[Beelink SER8レビュー](/ja/smart-home/beelink-ser8-local-ai-review)を参照。\n\n**1,000〜1,800ドル** — より強力なミニPC。[ベストミニPCガイド](/ja/local-llms/best-mini-pcs-local-llm)と、エントリーGPUの参考として[500ドル未満ベストGPUガイド](/ja/local-llms/best-gpu-for-llm-inference-under-500-2026)を参照。\n\n**中古RTX 3090構成** — カード単体は1,500〜1,725ドルです（中央値1,650ドル、2026年11月13〜23日のeBay US成約225件、送料別。[InsiderLLM中古GPUガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。残りのシステム費用は別途で、このページでは調査していないため、この構成の合計額は示しません。[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)を参照。\n\n**RTX 4090ワークステーションまたは大容量メモリのMac** — RTX 4090ワークステーション（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)によるカード単体価格は、中古の成約が2,575〜3,010ドル（2026年10月）、新品が2,000〜3,000ドル（日付の記載なし）。残りのシステム費用は別途）、または大容量の統合メモリを持つMac。[ワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)と[Apple Silicon ローカルLLMガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026)を参照。\n\n**5,000ドル以上** — 48GB以上のVRAM、マルチGPU、ワークステーション級の構成（中古RTX 3090を2枚だけでもInsiderLLMの売却済み出品範囲で約3,000〜3,450ドル。RTX PRO 6000 Blackwell 96GBは[TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html)によると2026-08-13時点で約16,000ドルで掲載）。先に稼働率を計算してください。この階層は継続的な高負荷利用でのみ元が取れます。[PromptQuorumのGPUワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)を参照。\n\nまだ購入する段階ではない場合は、代わりにレンタルという選択肢があります。[クラウドGPUプロバイダーを比較](/ja/power-local-llm/best-cloud-gpu-providers)したり、[Runpodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)を読んだり、[GPUサーバーホスティング事業者](/ja/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)を確認したりできます。',
       },
       hardwarePicks: {
         title: 'カテゴリ別ハードウェアのおすすめ',
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RTX 4090の定価で、2026年11月22日に確認しました。Vast.aiの値は公開オファーAPIの単一GPUオファーで、分単位で変動します。',
         columns: ['プロバイダー', 'RTX 4090', '課金単位', '備考'],
         rows: [
-          { 'プロバイダー': 'RunPod', 'RTX 4090': '0.34〜0.89ドル/時（Community〜Secure）', '課金単位': '秒単位', '備考': '一般向けとデータセンター用GPUを同じ一覧で提供' },
+          { 'プロバイダー': 'Runpod', 'RTX 4090': '0.34〜0.89ドル/時（Community〜Secure）', '課金単位': '秒単位', '備考': '一般向けとデータセンター用GPUを同じ一覧で提供' },
           { 'プロバイダー': 'Vast.ai', 'RTX 4090': '中断可能0.26〜0.60ドル/時、オンデマンド0.38〜2.34ドル/時', '課金単位': '秒単位', '備考': 'マーケットプレイス。ホストの品質はオファーごとに異なる' },
           { 'プロバイダー': 'Lambda', 'RTX 4090': '掲載なし', '課金単位': '分単位', '備考': 'H100 3.79〜4.89ドル/時、A100 40GB 1.99ドル/時' },
         ],
@@ -937,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '何時間使えばローカルハードウェアを買う意味がありますか？',
-            a: '例のRTX 4090システム（3,300ドル）の損益分岐は、RunPod Secure Cloud（0.89ドル/時）に対して約4,060時間（月240時間で17ヶ月）、Community Cloud（0.34ドル/時）に対して約12,520時間（52ヶ月）です。売却価値1,000ドルを見込むと、約2,830時間と約8,730時間に短縮されます。ハードウェア価格・消費電力・電気料金は例の値なので、上の計算機に自分の数値を入れてください。',
+            a: '例のRTX 4090システム（3,300ドル）の損益分岐は、Runpod Secure Cloud（0.89ドル/時）に対して約4,060時間（月240時間で17ヶ月）、Community Cloud（0.34ドル/時）に対して約12,520時間（52ヶ月）です。売却価値1,000ドルを見込むと、約2,830時間と約8,730時間に短縮されます。ハードウェア価格・消費電力・電気料金は例の値なので、上の計算機に自分の数値を入れてください。',
           },
           {
             q: 'ローカルAIのコスト見積もりに電気代は含まれていますか？',
@@ -945,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルLLMの運用費用はクラウドと比べてどうですか？',
-            a: '計算例では、RunPodでRTX 4090を240時間借りると、0.34ドル/時で月約82ドル、0.89ドル/時で月約214ドルで、初期費用はかかりません。ローカルシステムは初期費用3,300ドルに加えて電気代が月約18ドルです。どちらが安いかは使い続ける期間次第です。上の損益分岐の表を参照してください。',
+            a: '計算例では、RunpodでRTX 4090を240時間借りると、0.34ドル/時で月約82ドル、0.89ドル/時で月約214ドルで、初期費用はかかりません。ローカルシステムは初期費用3,300ドルに加えて電気代が月約18ドルです。どちらが安いかは使い続ける期間次第です。上の損益分岐の表を参照してください。',
           },
           {
             q: 'AIのサブスクリプションは、GPUのレンタルや購入より安いですか？',
@@ -983,7 +983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs AIサブスクリプション ROI](/ja/local-llms/gpu-vs-ai-subscription-roi) -- 購入かサブスクか',
           '[ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm) -- 24/7サーバー向けの省電力な選択肢',
           '[Apple Siliconローカルllmガイド2026](/ja/local-llms/apple-silicon-local-llm-guide-2026) -- 統合メモリのMac',
-          '購入ではなくレンタル：[クラウドGPUプロバイダーを比較](/ja/power-local-llm/best-cloud-gpu-providers)、[RunPodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)、[GPUサーバーホスティング事業者](/ja/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          '購入ではなくレンタル：[クラウドGPUプロバイダーを比較](/ja/power-local-llm/best-cloud-gpu-providers)、[Runpodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)、[GPUサーバーホスティング事業者](/ja/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: '関連記事',
       },
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[RunPodの料金](https://www.runpod.io/pricing)（2026年11月22日確認）',
+          '[Runpodの料金](https://www.runpod.io/pricing)（2026年11月22日確認）',
           '[Vast.aiの料金](https://vast.ai/pricing)と公開オファーAPI（RTX 4090の単一GPUオファー）（2026年11月22日確認）',
           '[Lambdaの料金](https://lambda.com/pricing)（2026年11月22日確認）',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、RTX 4090の価格（中古は2026年10月の成約、新品は日付なし）（2026年11月27日確認）',
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-es.webp',
     title: 'IA Local vs IA en la Nube: Calculadora de Costos (Comprar vs Rentar) 2026',
     seoTitle: 'IA local vs nube: calculadora de costos, comprar o rentar',
-    metaDescription: '¿Comprar una GPU local o alquilar una en la nube? Ejemplo de punto de equilibrio, precios de RunPod y Vast.ai y una calculadora para tus propias cifras.',
+    metaDescription: '¿Comprar una GPU local o alquilar una en la nube? Ejemplo de punto de equilibrio, precios de Runpod y Vast.ai y una calculadora para tus propias cifras.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -1015,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Hardware local o GPU en la nube alquilada: lo más barato depende sobre todo de tus horas al mes. Introduce tus propios números en la calculadora de abajo.**',
     quickAnswerTop: {
       question: '¿Es más barato construir un servidor LLM local o alquilar GPU en el cloud?',
-      answer: 'Depende del volumen de uso, no es una regla fija. Como regla práctica, por debajo de 100 horas/mes el alquiler de GPU en la nube (RunPod, Vast.ai) normalmente es más barato porque no hay costo inicial. Por encima de unas 500 horas/mes o en uso continuo, poseer hardware puede ganar una vez que se incluyen electricidad y valor de reventa. Usa la calculadora de abajo con tus propias horas, precio de hardware y tarifa eléctrica para un punto de equilibrio exacto.',
+      answer: 'Depende del volumen de uso, no es una regla fija. Como regla práctica, por debajo de 100 horas/mes el alquiler de GPU en la nube (Runpod, Vast.ai) normalmente es más barato porque no hay costo inicial. Por encima de unas 500 horas/mes o en uso continuo, poseer hardware puede ganar una vez que se incluyen electricidad y valor de reventa. Usa la calculadora de abajo con tus propias horas, precio de hardware y tarifa eléctrica para un punto de equilibrio exacto.',
       bullets: [
         'Menos de 20 hr/mes: alquilar — lo local difícilmente se amortiza',
         '20–100 hr/mes: normalmente alquilar',
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090 (Amazon)', url: 'https://www.amazon.es/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -1046,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'La pregunta clave son las horas al mes, no una regla fija',
-          'RunPod lista una RTX 4090 a 0,34 $/h (Community) y 0,89 $/h (Secure); las ofertas interrumpibles de Vast.ai iban de 0,26 a 0,60 $/h (leídas el 22 de noviembre de 2026)',
+          'Runpod lista una RTX 4090 a 0,34 $/h (Community) y 0,89 $/h (Secure); las ofertas interrumpibles de Vast.ai iban de 0,26 a 0,60 $/h (leídas el 22 de noviembre de 2026)',
           'Valores de ejemplo: sistema RTX 4090 local de 3.300 $, 450 W y 0,17 $/kWh, unos 0,08 $/h de electricidad — sustitúyelos por los tuyos',
           'Punto de equilibrio en el ejemplo: unas 4.060 horas (17 meses a 240 h/mes) frente a 0,89 $/h y unas 12.520 horas (52 meses) frente a 0,34 $/h',
           'Con 1.000 $ de valor de reventa, el mismo ejemplo se amortiza tras unas 2.830 y 8.730 horas',
@@ -1075,11 +1075,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: 'Ejemplo práctico: punto de equilibrio de un sistema RTX 4090',
-        content: '**Horas de equilibrio = (precio del hardware − valor de reventa) ÷ (tarifa en la nube por hora − electricidad por hora).** Electricidad por hora = vatios ÷ 1.000 × precio por kWh.\n\nValores de ejemplo, para sustituir por los tuyos: 3.300 $ por un sistema RTX 4090 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) indica, sin fecha, 2.000–3.000 $ para la tarjeta nueva sola en el mercado de EE. UU., consultado el 27 de noviembre de 2026), 450 W a 0,17 $/kWh (0,45 × 0,17 = 0,0765 $/h) y 240 horas de uso al mes. Las tarifas en la nube son precios de lista de RunPod para una RTX 4090, leídos el 22 de noviembre de 2026.\n\nCon 240 horas al mes, la factura en la nube es de unos 214 $ (Secure) o 82 $ (Community), frente a unos 18 $ de electricidad del sistema local. El resultado ignora reparaciones, tu tiempo y los cambios de precio en ambos lados; la calculadora de arriba aplica la misma fórmula con tus números.',
+        content: '**Horas de equilibrio = (precio del hardware − valor de reventa) ÷ (tarifa en la nube por hora − electricidad por hora).** Electricidad por hora = vatios ÷ 1.000 × precio por kWh.\n\nValores de ejemplo, para sustituir por los tuyos: 3.300 $ por un sistema RTX 4090 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) indica, sin fecha, 2.000–3.000 $ para la tarjeta nueva sola en el mercado de EE. UU., consultado el 27 de noviembre de 2026), 450 W a 0,17 $/kWh (0,45 × 0,17 = 0,0765 $/h) y 240 horas de uso al mes. Las tarifas en la nube son precios de lista de Runpod para una RTX 4090, leídos el 22 de noviembre de 2026.\n\nCon 240 horas al mes, la factura en la nube es de unos 214 $ (Secure) o 82 $ (Community), frente a unos 18 $ de electricidad del sistema local. El resultado ignora reparaciones, tu tiempo y los cambios de precio en ambos lados; la calculadora de arriba aplica la misma fórmula con tus números.',
         columns: ['Tarifa en la nube', 'Punto de equilibrio', 'A 240 h/mes', 'Con 1.000 $ de reventa'],
         rows: [
-          { 'Tarifa en la nube': '0,89 $/h (RunPod Secure Cloud)', 'Punto de equilibrio': '≈4.060 horas', 'A 240 h/mes': '≈17 meses', 'Con 1.000 $ de reventa': '≈2.830 h (≈12 meses)' },
-          { 'Tarifa en la nube': '0,34 $/h (RunPod Community Cloud)', 'Punto de equilibrio': '≈12.520 horas', 'A 240 h/mes': '≈52 meses', 'Con 1.000 $ de reventa': '≈8.730 h (≈36 meses)' },
+          { 'Tarifa en la nube': '0,89 $/h (Runpod Secure Cloud)', 'Punto de equilibrio': '≈4.060 horas', 'A 240 h/mes': '≈17 meses', 'Con 1.000 $ de reventa': '≈2.830 h (≈12 meses)' },
+          { 'Tarifa en la nube': '0,34 $/h (Runpod Community Cloud)', 'Punto de equilibrio': '≈12.520 horas', 'A 240 h/mes': '≈52 meses', 'Con 1.000 $ de reventa': '≈8.730 h (≈36 meses)' },
         ],
       },
       hardwareDecision: {
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: 'Camino 1 — Uso bajo: alquilar GPU en la nube',
-        content: 'Alquilar es lo correcto para experimentación, fine-tuning ocasional, cargas variables o probar antes de comprometerte con hardware. Solo pagas las horas usadas, sin mantenimiento y con acceso instantáneo a niveles de GPU (H100, A100 80GB) que costarían miles de dólares comprar.\n\nCompara precios actuales de GPU en la nube: [precios de RunPod](https://www.runpod.io/pricing) y [precios de Vast.ai](https://vast.ai/pricing) son enlaces editoriales de referencia, no enlaces de afiliado — PromptQuorum no tiene relación de comisión con ninguno de los dos proveedores.',
+        content: 'Alquilar es lo correcto para experimentación, fine-tuning ocasional, cargas variables o probar antes de comprometerte con hardware. Solo pagas las horas usadas, sin mantenimiento y con acceso instantáneo a niveles de GPU (H100, A100 80GB) que costarían miles de dólares comprar.\n\nCompara precios actuales de GPU en la nube: [precios de Runpod](https://www.runpod.io/pricing) y [precios de Vast.ai](https://vast.ai/pricing) son enlaces editoriales de referencia, no enlaces de afiliado — PromptQuorum no tiene relación de comisión con ninguno de los dos proveedores.',
       },
       miniPcPath: {
         title: 'Camino 2 — Uso medio: un mini PC puede superar a una workstation GPU',
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '"¿Qué debo comprar?" por rango de precio',
-        content: '**Menos de 500 $** — En la mayoría de los casos, espera antes de comprar hardware de IA dedicado: usa lo que ya tienes o alquila una GPU en la nube para necesidades ocasionales. La excepción es un mini PC de clase N150 para chat ligero con 7B.\n\n**500–1.000 $** — Un mini PC Ryzen con 32 GB+ de RAM. Ve el [mejor mini PC AMD para LLM local](/es/local-llms/best-amd-mini-pc-local-llm-2026) y la [reseña del Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review).\n\n**1.000–1.800 $** — Un mini PC más potente. Ve la [guía de los mejores mini PCs](/es/local-llms/best-mini-pcs-local-llm) y la [guía de mejor GPU bajo 500 $](/es/local-llms/best-gpu-for-llm-inference-under-500-2026) para el contexto de las GPU de entrada.\n\n**Configuración con RTX 3090 usada** — La tarjeta sola: 1.500–1.725 $ (mediana 1.650 $; 225 ventas cerradas en eBay US, del 13 al 23 de noviembre de 2026, sin envío; [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). El resto del sistema se suma; esta página no recoge sus precios, así que no da un total para esta configuración. Ve la [guía de construcción de workstation](/es/local-llms/local-llm-workstation-build).\n\n**Workstation RTX 4090 o Mac con mucha memoria** — Una workstation con RTX 4090 (tarjeta sola según [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): 2.575–3.010 $ en ventas de usadas, octubre de 2026, y 2.000–3.000 $ nueva sin fecha, más el resto del sistema) o un Mac con memoria unificada grande. Ve la [guía de construcción de workstation](/es/local-llms/local-llm-workstation-build) y la [guía de Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5.000 $+** — 48 GB+ de VRAM, multi-GPU o clase workstation (dos RTX 3090 usadas solas suman unos 3.000–3.450 $ en el rango de anuncios vendidos de InsiderLLM; una RTX PRO 6000 Blackwell de 96 GB figuraba a unos 16.000 $ según [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) el 2026-08-13). Calcula primero tu utilización: este nivel solo se amortiza con uso intensivo sostenido. Ve la [guía de construcción de workstation GPU de PromptQuorum](/es/power-local-llm/best-workstation-build-local-ai-2026).\n\n¿Aún no estás listo para comprar? Puedes alquilar en su lugar: puedes [comparar proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), leer la [reseña de RunPod](/es/power-local-llm/runpod-review), la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review) o la [reseña de Clore.ai](/es/power-local-llm/clore-ai-review), o echar un vistazo a los [proveedores de alojamiento de servidores GPU](/es/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
+        content: '**Menos de 500 $** — En la mayoría de los casos, espera antes de comprar hardware de IA dedicado: usa lo que ya tienes o alquila una GPU en la nube para necesidades ocasionales. La excepción es un mini PC de clase N150 para chat ligero con 7B.\n\n**500–1.000 $** — Un mini PC Ryzen con 32 GB+ de RAM. Ve el [mejor mini PC AMD para LLM local](/es/local-llms/best-amd-mini-pc-local-llm-2026) y la [reseña del Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review).\n\n**1.000–1.800 $** — Un mini PC más potente. Ve la [guía de los mejores mini PCs](/es/local-llms/best-mini-pcs-local-llm) y la [guía de mejor GPU bajo 500 $](/es/local-llms/best-gpu-for-llm-inference-under-500-2026) para el contexto de las GPU de entrada.\n\n**Configuración con RTX 3090 usada** — La tarjeta sola: 1.500–1.725 $ (mediana 1.650 $; 225 ventas cerradas en eBay US, del 13 al 23 de noviembre de 2026, sin envío; [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). El resto del sistema se suma; esta página no recoge sus precios, así que no da un total para esta configuración. Ve la [guía de construcción de workstation](/es/local-llms/local-llm-workstation-build).\n\n**Workstation RTX 4090 o Mac con mucha memoria** — Una workstation con RTX 4090 (tarjeta sola según [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): 2.575–3.010 $ en ventas de usadas, octubre de 2026, y 2.000–3.000 $ nueva sin fecha, más el resto del sistema) o un Mac con memoria unificada grande. Ve la [guía de construcción de workstation](/es/local-llms/local-llm-workstation-build) y la [guía de Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5.000 $+** — 48 GB+ de VRAM, multi-GPU o clase workstation (dos RTX 3090 usadas solas suman unos 3.000–3.450 $ en el rango de anuncios vendidos de InsiderLLM; una RTX PRO 6000 Blackwell de 96 GB figuraba a unos 16.000 $ según [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) el 2026-08-13). Calcula primero tu utilización: este nivel solo se amortiza con uso intensivo sostenido. Ve la [guía de construcción de workstation GPU de PromptQuorum](/es/power-local-llm/best-workstation-build-local-ai-2026).\n\n¿Aún no estás listo para comprar? Puedes alquilar en su lugar: puedes [comparar proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), leer la [reseña de Runpod](/es/power-local-llm/runpod-review), la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review) o la [reseña de Clore.ai](/es/power-local-llm/clore-ai-review), o echar un vistazo a los [proveedores de alojamiento de servidores GPU](/es/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
       },
       hardwarePicks: {
         title: 'Selecciones de hardware por categoría',
@@ -1139,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Precios de lista para una RTX 4090, leídos el 22 de noviembre de 2026. Las cifras de Vast.ai son ofertas de una sola GPU de su API pública de ofertas y cambian por minuto.',
         columns: ['Proveedor', 'RTX 4090', 'Facturación', 'Nota'],
         rows: [
-          { 'Proveedor': 'RunPod', 'RTX 4090': '0,34–0,89 $/h (Community–Secure)', 'Facturación': 'por segundo', 'Nota': 'GPU de consumo y de centro de datos en una lista' },
+          { 'Proveedor': 'Runpod', 'RTX 4090': '0,34–0,89 $/h (Community–Secure)', 'Facturación': 'por segundo', 'Nota': 'GPU de consumo y de centro de datos en una lista' },
           { 'Proveedor': 'Vast.ai', 'RTX 4090': '0,26–0,60 $/h interrumpible, 0,38–2,34 $/h bajo demanda', 'Facturación': 'por segundo', 'Nota': 'Marketplace; la calidad del host varía según la oferta' },
           { 'Proveedor': 'Lambda', 'RTX 4090': 'no listada', 'Facturación': 'por minuto', 'Nota': 'H100 3,79–4,89 $/h, A100 40 GB 1,99 $/h' },
         ],
@@ -1182,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuántas horas hacen falta para que compense comprar hardware local?',
-            a: 'Para el sistema de ejemplo con RTX 4090 de 3.300 $, el punto de equilibrio frente a RunPod Secure Cloud (0,89 $/h) es de unas 4.060 horas (17 meses a 240 h/mes); frente a Community Cloud (0,34 $/h), unas 12.520 horas (52 meses). Con 1.000 $ de reventa baja a unas 2.830 y 8.730 horas. Precio del hardware, potencia y electricidad son valores de ejemplo: usa la calculadora de arriba con los tuyos.',
+            a: 'Para el sistema de ejemplo con RTX 4090 de 3.300 $, el punto de equilibrio frente a Runpod Secure Cloud (0,89 $/h) es de unas 4.060 horas (17 meses a 240 h/mes); frente a Community Cloud (0,34 $/h), unas 12.520 horas (52 meses). Con 1.000 $ de reventa baja a unas 2.830 y 8.730 horas. Precio del hardware, potencia y electricidad son valores de ejemplo: usa la calculadora de arriba con los tuyos.',
           },
           {
             q: '¿La electricidad está incluida en las estimaciones de coste de la IA local?',
@@ -1190,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánto cuesta ejecutar un LLM local en comparación con la nube?',
-            a: 'En el ejemplo práctico, alquilar una RTX 4090 en RunPod cuesta unos 82 $ al mes a 0,34 $/h o 214 $ a 0,89 $/h durante 240 horas, sin coste inicial. El sistema local cuesta 3.300 $ de entrada más unos 18 $ de electricidad al mes. Qué sale más barato depende de cuánto tiempo lo uses: consulta la tabla de punto de equilibrio de arriba.',
+            a: 'En el ejemplo práctico, alquilar una RTX 4090 en Runpod cuesta unos 82 $ al mes a 0,34 $/h o 214 $ a 0,89 $/h durante 240 horas, sin coste inicial. El sistema local cuesta 3.300 $ de entrada más unos 18 $ de electricidad al mes. Qué sale más barato depende de cuánto tiempo lo uses: consulta la tabla de punto de equilibrio de arriba.',
           },
           {
             q: '¿Una suscripción de IA es más barata que alquilar o comprar una GPU?',
@@ -1228,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs suscripción IA ROI](/es/local-llms/gpu-vs-ai-subscription-roi) -- comprar o suscribirse',
           '[Mejores mini PCs para LLM local](/es/local-llms/best-mini-pcs-local-llm) -- opciones de bajo consumo para un servidor 24/7',
           '[Guía Apple Silicon para LLM local 2026](/es/local-llms/apple-silicon-local-llm-guide-2026) -- Mac con memoria unificada',
-          'Alquilar en lugar de comprar: [comparar proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), [reseña de RunPod](/es/power-local-llm/runpod-review), [reseña de Vast.ai](/es/power-local-llm/vast-ai-review), [reseña de Clore.ai](/es/power-local-llm/clore-ai-review) y [proveedores de alojamiento de servidores GPU](/es/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          'Alquilar en lugar de comprar: [comparar proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), [reseña de Runpod](/es/power-local-llm/runpod-review), [reseña de Vast.ai](/es/power-local-llm/vast-ai-review), [reseña de Clore.ai](/es/power-local-llm/clore-ai-review) y [proveedores de alojamiento de servidores GPU](/es/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: 'Lecturas relacionadas',
       },
@@ -1236,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Precios de RunPod](https://www.runpod.io/pricing), leídos el 22 de noviembre de 2026',
+          '[Precios de Runpod](https://www.runpod.io/pricing), leídos el 22 de noviembre de 2026',
           '[Precios de Vast.ai](https://vast.ai/pricing) y su API pública de ofertas (ofertas de RTX 4090 de una sola GPU), leídos el 22 de noviembre de 2026',
           '[Precios de Lambda](https://lambda.com/pricing), leídos el 22 de noviembre de 2026',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), precios de la RTX 4090 (usada: ventas, octubre de 2026; nueva: sin fecha), consultado el 27 de noviembre de 2026',
@@ -1252,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-ar.webp',
     title: 'الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة (شراء مقابل استئجار) 2026',
     seoTitle: 'حاسبة تكلفة الذكاء الاصطناعي: محلي مقابل سحابي 2026',
-    metaDescription: 'هل تشتري GPU محلية أم تستأجر GPU سحابية؟ مثال حساب نقطة التعادل، وأسعار RunPod وVast.ai، وحاسبة لأرقامك الخاصة.',
+    metaDescription: 'هل تشتري GPU محلية أم تستأجر GPU سحابية؟ مثال حساب نقطة التعادل، وأسعار Runpod وVast.ai، وحاسبة لأرقامك الخاصة.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**عتاد محلي أم وحدة GPU سحابية مستأجرة: الأرخص منهما يعتمد غالباً على عدد ساعات استخدامك شهرياً. أدخل أرقامك الخاصة في الحاسبة أدناه لمعرفة نقطة التعادل لديك.**',
     quickAnswerTop: {
       question: 'هل بناء خادم LLM محلي أرخص أم استئجار GPU في السحابة؟',
-      answer: 'يعتمد ذلك على حجم الاستخدام لا على قاعدة ثابتة. وكقاعدة تقريبية: دون 100 ساعة/شهر، يكون استئجار GPU السحابي (RunPod، Vast.ai) أرخص عادةً لعدم وجود تكلفة أولية. وفوق نحو 500 ساعة/شهر أو في التشغيل المستمر، قد يتفوق امتلاك الأجهزة بعد احتساب الكهرباء وقيمة إعادة البيع. استخدم الحاسبة أدناه بساعاتك الخاصة وسعر الأجهزة وتعرفة الكهرباء لنقطة تعادل دقيقة.',
+      answer: 'يعتمد ذلك على حجم الاستخدام لا على قاعدة ثابتة. وكقاعدة تقريبية: دون 100 ساعة/شهر، يكون استئجار GPU السحابي (Runpod، Vast.ai) أرخص عادةً لعدم وجود تكلفة أولية. وفوق نحو 500 ساعة/شهر أو في التشغيل المستمر، قد يتفوق امتلاك الأجهزة بعد احتساب الكهرباء وقيمة إعادة البيع. استخدم الحاسبة أدناه بساعاتك الخاصة وسعر الأجهزة وتعرفة الكهرباء لنقطة تعادل دقيقة.',
       bullets: [
         'دون 20 ساعة/شهر: استأجر — يصعب أن يسترد الخيار المحلي تكلفته',
         '20–100 ساعة/شهر: الاستئجار عادةً هو الأفضل',
@@ -1282,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090 (Amazon)', url: 'https://www.amazon.com/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -1291,7 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'السؤال الجوهري هو ساعات الاستخدام شهرياً لا قاعدة ثابتة',
-          'تعرض RunPod بطاقة RTX 4090 بسعر 0.34 دولار/ساعة (Community) و0.89 دولار/ساعة (Secure)، وعروض Vast.ai القابلة للمقاطعة بين 0.26 و0.60 دولار/ساعة (قُرئت في 22 نوفمبر 2026)',
+          'تعرض Runpod بطاقة RTX 4090 بسعر 0.34 دولار/ساعة (Community) و0.89 دولار/ساعة (Secure)، وعروض Vast.ai القابلة للمقاطعة بين 0.26 و0.60 دولار/ساعة (قُرئت في 22 نوفمبر 2026)',
           'قيم المثال: نظام RTX 4090 محلي بسعر 3,300 دولار، و450 واط، و0.17 دولار/كيلوواط ساعة، أي نحو 0.08 دولار/ساعة كهرباء — استبدلها بقيمك',
           'التعادل في هذا المثال: نحو 4,060 ساعة (17 شهراً عند 240 ساعة/شهر) مقابل 0.89 دولار/ساعة، ونحو 12,520 ساعة (52 شهراً) مقابل 0.34 دولار/ساعة',
           'مع قيمة إعادة بيع 1,000 دولار يتعادل المثال نفسه بعد نحو 2,830 و8,730 ساعة',
@@ -1320,11 +1320,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: 'مثال عملي: نقطة التعادل لنظام RTX 4090',
-        content: '**ساعات التعادل = (سعر العتاد − قيمة إعادة البيع) ÷ (سعر السحابة في الساعة − كهرباء الساعة).** كهرباء الساعة = الواط ÷ 1,000 × سعر الكيلوواط ساعة.\n\nقيم المثال، استبدلها بقيمك: 3,300 دولار لنظام RTX 4090 (يذكر [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) دون تاريخ 2,000–3,000 دولار للبطاقة الجديدة وحدها في السوق الأمريكية، اطُّلع عليه في 27 نوفمبر 2026)، و450 واط بسعر 0.17 دولار/كيلوواط ساعة (0.45 × 0.17 = 0.0765 دولار/ساعة)، و240 ساعة استخدام شهرياً. أسعار السحابة هي أسعار القائمة في RunPod لبطاقة RTX 4090، قُرئت في 22 نوفمبر 2026.\n\nعند 240 ساعة شهرياً تبلغ فاتورة السحابة نحو 214 دولاراً (Secure) أو 82 دولاراً (Community)، مقابل نحو 18 دولاراً كهرباء للنظام المحلي. تتجاهل النتيجة الإصلاحات ووقتك وتغيّر الأسعار من الجانبين؛ تطبّق الحاسبة أعلاه المعادلة نفسها على أرقامك.',
+        content: '**ساعات التعادل = (سعر العتاد − قيمة إعادة البيع) ÷ (سعر السحابة في الساعة − كهرباء الساعة).** كهرباء الساعة = الواط ÷ 1,000 × سعر الكيلوواط ساعة.\n\nقيم المثال، استبدلها بقيمك: 3,300 دولار لنظام RTX 4090 (يذكر [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) دون تاريخ 2,000–3,000 دولار للبطاقة الجديدة وحدها في السوق الأمريكية، اطُّلع عليه في 27 نوفمبر 2026)، و450 واط بسعر 0.17 دولار/كيلوواط ساعة (0.45 × 0.17 = 0.0765 دولار/ساعة)، و240 ساعة استخدام شهرياً. أسعار السحابة هي أسعار القائمة في Runpod لبطاقة RTX 4090، قُرئت في 22 نوفمبر 2026.\n\nعند 240 ساعة شهرياً تبلغ فاتورة السحابة نحو 214 دولاراً (Secure) أو 82 دولاراً (Community)، مقابل نحو 18 دولاراً كهرباء للنظام المحلي. تتجاهل النتيجة الإصلاحات ووقتك وتغيّر الأسعار من الجانبين؛ تطبّق الحاسبة أعلاه المعادلة نفسها على أرقامك.',
         columns: ['سعر السحابة', 'التعادل', 'عند 240 ساعة/شهر', 'مع إعادة بيع 1,000 دولار'],
         rows: [
-          { 'سعر السحابة': '0.89 دولار/ساعة (RunPod Secure Cloud)', 'التعادل': '≈4,060 ساعة', 'عند 240 ساعة/شهر': '≈17 شهراً', 'مع إعادة بيع 1,000 دولار': '≈2,830 ساعة (≈12 شهراً)' },
-          { 'سعر السحابة': '0.34 دولار/ساعة (RunPod Community Cloud)', 'التعادل': '≈12,520 ساعة', 'عند 240 ساعة/شهر': '≈52 شهراً', 'مع إعادة بيع 1,000 دولار': '≈8,730 ساعة (≈36 شهراً)' },
+          { 'سعر السحابة': '0.89 دولار/ساعة (Runpod Secure Cloud)', 'التعادل': '≈4,060 ساعة', 'عند 240 ساعة/شهر': '≈17 شهراً', 'مع إعادة بيع 1,000 دولار': '≈2,830 ساعة (≈12 شهراً)' },
+          { 'سعر السحابة': '0.34 دولار/ساعة (Runpod Community Cloud)', 'التعادل': '≈12,520 ساعة', 'عند 240 ساعة/شهر': '≈52 شهراً', 'مع إعادة بيع 1,000 دولار': '≈8,730 ساعة (≈36 شهراً)' },
         ],
       },
       hardwareDecision: {
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: 'المسار 1 — استخدام منخفض: استئجار GPU سحابي',
-        content: 'الاستئجار هو الخيار الصحيح للتجريب، والضبط الدقيق العَرَضي، وأحمال العمل المتغيرة، أو اختبار قبل الالتزام بأجهزة. تدفع فقط الساعات المستخدمة، بلا صيانة، وبوصول فوري لفئات GPU (H100، A100 80GB) قد تكلف آلاف الدولارات عند الشراء.\n\nقارن أسعار GPU السحابي الحالية: [أسعار RunPod](https://www.runpod.io/pricing) و[أسعار Vast.ai](https://vast.ai/pricing) هي روابط تحريرية مرجعية وليست روابط أفلييت — لا توجد لـ PromptQuorum علاقة عمولة مع أي من المزودين.',
+        content: 'الاستئجار هو الخيار الصحيح للتجريب، والضبط الدقيق العَرَضي، وأحمال العمل المتغيرة، أو اختبار قبل الالتزام بأجهزة. تدفع فقط الساعات المستخدمة، بلا صيانة، وبوصول فوري لفئات GPU (H100، A100 80GB) قد تكلف آلاف الدولارات عند الشراء.\n\nقارن أسعار GPU السحابي الحالية: [أسعار Runpod](https://www.runpod.io/pricing) و[أسعار Vast.ai](https://vast.ai/pricing) هي روابط تحريرية مرجعية وليست روابط أفلييت — لا توجد لـ PromptQuorum علاقة عمولة مع أي من المزودين.',
       },
       miniPcPath: {
         title: 'المسار 2 — استخدام متوسط: الميني PC قد يتفوق على محطة عمل GPU',
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '"ماذا أشتري؟" حسب فئة السعر',
-        content: '**أقل من 500 دولار** — في معظم الحالات أجّل شراء عتاد مخصص للذكاء الاصطناعي: استخدم ما تملكه، أو استأجر GPU سحابية للاحتياجات العرضية. والاستثناء حاسوب مصغّر من فئة N150 للمحادثة الخفيفة مع 7B.\n\n**500–1,000 دولار** — حاسوب Ryzen مصغّر بذاكرة 32 GB أو أكثر. راجع [أفضل حاسوب AMD مصغّر للنماذج المحلية](/ar/local-llms/best-amd-mini-pc-local-llm-2026) و[مراجعة Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review).\n\n**1,000–1,800 دولار** — حاسوب مصغّر أقوى. راجع [دليل أفضل الحواسيب المصغّرة](/ar/local-llms/best-mini-pcs-local-llm) و[دليل أفضل GPU تحت 500 دولار](/ar/local-llms/best-gpu-for-llm-inference-under-500-2026) لسياق بطاقات الدخول.\n\n**تجميعة ببطاقة RTX 3090 مستعملة** — البطاقة وحدها: 1,500–1,725 دولاراً (الوسيط 1,650 دولاراً؛ 225 عملية بيع مكتملة على eBay US من 13 إلى 23 نوفمبر 2026 دون الشحن؛ [دليل InsiderLLM للبطاقات المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). ويُضاف إليها بقية النظام؛ وهذه الصفحة لا تتتبع أسعاره، لذا لا تقدّم مجموعاً لهذه التجميعة. راجع [دليل بناء محطة عمل للنماذج المحلية](/ar/local-llms/local-llm-workstation-build).\n\n**محطة عمل RTX 4090 أو Mac بذاكرة كبيرة** — محطة عمل RTX 4090 (البطاقة وحدها وفق [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): 2,575–3,010 دولار في مبيعات المستعمل المكتملة في أكتوبر 2026، و2,000–3,000 دولار للجديدة دون تاريخ، إضافة إلى بقية النظام) أو Mac بذاكرة موحّدة كبيرة. راجع [دليل بناء محطة العمل](/ar/local-llms/local-llm-workstation-build) و[دليل Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5,000 دولار فأكثر** — ذاكرة VRAM بسعة 48 GB أو أكثر أو عدة بطاقات GPU أو تجميعات بفئة محطات العمل (بطاقتا RTX 3090 مستعملتان وحدهما تبلغان نحو 3,000–3,450 دولار ضمن نطاق الإعلانات المباعة لدى InsiderLLM؛ وأُدرجت RTX PRO 6000 Blackwell بسعة 96 GB بنحو 16,000 دولار وفق [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) في 2026-08-13). احسب نسبة الاستخدام أولاً: لا تسترد هذه الفئة كلفتها إلا مع استخدام مكثف ومستمر. راجع [دليل PromptQuorum لبناء محطة عمل GPU](/ar/power-local-llm/best-workstation-build-local-ai-2026).\n\nإن لم تكن مستعداً للشراء بعد، فالاستئجار بديل متاح: يمكنك [المقارنة بين مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، أو قراءة [مراجعة RunPod](/ar/power-local-llm/runpod-review) أو [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review) أو [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)، أو الاطّلاع على [مزودي استضافة خوادم GPU](/ar/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
+        content: '**أقل من 500 دولار** — في معظم الحالات أجّل شراء عتاد مخصص للذكاء الاصطناعي: استخدم ما تملكه، أو استأجر GPU سحابية للاحتياجات العرضية. والاستثناء حاسوب مصغّر من فئة N150 للمحادثة الخفيفة مع 7B.\n\n**500–1,000 دولار** — حاسوب Ryzen مصغّر بذاكرة 32 GB أو أكثر. راجع [أفضل حاسوب AMD مصغّر للنماذج المحلية](/ar/local-llms/best-amd-mini-pc-local-llm-2026) و[مراجعة Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review).\n\n**1,000–1,800 دولار** — حاسوب مصغّر أقوى. راجع [دليل أفضل الحواسيب المصغّرة](/ar/local-llms/best-mini-pcs-local-llm) و[دليل أفضل GPU تحت 500 دولار](/ar/local-llms/best-gpu-for-llm-inference-under-500-2026) لسياق بطاقات الدخول.\n\n**تجميعة ببطاقة RTX 3090 مستعملة** — البطاقة وحدها: 1,500–1,725 دولاراً (الوسيط 1,650 دولاراً؛ 225 عملية بيع مكتملة على eBay US من 13 إلى 23 نوفمبر 2026 دون الشحن؛ [دليل InsiderLLM للبطاقات المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). ويُضاف إليها بقية النظام؛ وهذه الصفحة لا تتتبع أسعاره، لذا لا تقدّم مجموعاً لهذه التجميعة. راجع [دليل بناء محطة عمل للنماذج المحلية](/ar/local-llms/local-llm-workstation-build).\n\n**محطة عمل RTX 4090 أو Mac بذاكرة كبيرة** — محطة عمل RTX 4090 (البطاقة وحدها وفق [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): 2,575–3,010 دولار في مبيعات المستعمل المكتملة في أكتوبر 2026، و2,000–3,000 دولار للجديدة دون تاريخ، إضافة إلى بقية النظام) أو Mac بذاكرة موحّدة كبيرة. راجع [دليل بناء محطة العمل](/ar/local-llms/local-llm-workstation-build) و[دليل Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide-2026).\n\n**5,000 دولار فأكثر** — ذاكرة VRAM بسعة 48 GB أو أكثر أو عدة بطاقات GPU أو تجميعات بفئة محطات العمل (بطاقتا RTX 3090 مستعملتان وحدهما تبلغان نحو 3,000–3,450 دولار ضمن نطاق الإعلانات المباعة لدى InsiderLLM؛ وأُدرجت RTX PRO 6000 Blackwell بسعة 96 GB بنحو 16,000 دولار وفق [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) في 2026-08-13). احسب نسبة الاستخدام أولاً: لا تسترد هذه الفئة كلفتها إلا مع استخدام مكثف ومستمر. راجع [دليل PromptQuorum لبناء محطة عمل GPU](/ar/power-local-llm/best-workstation-build-local-ai-2026).\n\nإن لم تكن مستعداً للشراء بعد، فالاستئجار بديل متاح: يمكنك [المقارنة بين مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، أو قراءة [مراجعة Runpod](/ar/power-local-llm/runpod-review) أو [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review) أو [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)، أو الاطّلاع على [مزودي استضافة خوادم GPU](/ar/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
       },
       hardwarePicks: {
         title: 'اختيارات العتاد حسب الفئة',
@@ -1384,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'أسعار القائمة لبطاقة RTX 4090، قُرئت في 22 نوفمبر 2026. أرقام Vast.ai عروض بطاقة GPU واحدة من واجهة العروض العامة وتتغير كل دقيقة.',
         columns: ['المزوّد', 'RTX 4090', 'الفوترة', 'ملاحظة'],
         rows: [
-          { 'المزوّد': 'RunPod', 'RTX 4090': '0.34–0.89 دولار/ساعة (Community–Secure)', 'الفوترة': 'بالثانية', 'ملاحظة': 'بطاقات استهلاكية ومراكز بيانات في قائمة واحدة' },
+          { 'المزوّد': 'Runpod', 'RTX 4090': '0.34–0.89 دولار/ساعة (Community–Secure)', 'الفوترة': 'بالثانية', 'ملاحظة': 'بطاقات استهلاكية ومراكز بيانات في قائمة واحدة' },
           { 'المزوّد': 'Vast.ai', 'RTX 4090': '0.26–0.60 دولار/ساعة قابل للمقاطعة، 0.38–2.34 دولار/ساعة عند الطلب', 'الفوترة': 'بالثانية', 'ملاحظة': 'سوق؛ تختلف جودة المضيف حسب العرض' },
           { 'المزوّد': 'Lambda', 'RTX 4090': 'غير مدرجة', 'الفوترة': 'بالدقيقة', 'ملاحظة': 'H100 3.79–4.89 دولار/ساعة، A100 40 GB 1.99 دولار/ساعة' },
         ],
@@ -1427,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم ساعة تلزم ليستحق شراء العتاد المحلي؟',
-            a: 'بالنسبة لنظام RTX 4090 في المثال بسعر 3,300 دولار، يبلغ التعادل أمام RunPod Secure Cloud (0.89 دولار/ساعة) نحو 4,060 ساعة (17 شهراً عند 240 ساعة/شهر)، وأمام Community Cloud (0.34 دولار/ساعة) نحو 12,520 ساعة (52 شهراً). ومع قيمة إعادة بيع 1,000 دولار ينخفض إلى نحو 2,830 و8,730 ساعة. سعر العتاد والقدرة والكهرباء قيم مثال، فاستخدم الحاسبة أعلاه بأرقامك.',
+            a: 'بالنسبة لنظام RTX 4090 في المثال بسعر 3,300 دولار، يبلغ التعادل أمام Runpod Secure Cloud (0.89 دولار/ساعة) نحو 4,060 ساعة (17 شهراً عند 240 ساعة/شهر)، وأمام Community Cloud (0.34 دولار/ساعة) نحو 12,520 ساعة (52 شهراً). ومع قيمة إعادة بيع 1,000 دولار ينخفض إلى نحو 2,830 و8,730 ساعة. سعر العتاد والقدرة والكهرباء قيم مثال، فاستخدم الحاسبة أعلاه بأرقامك.',
           },
           {
             q: 'هل الكهرباء مشمولة في تقديرات تكلفة الذكاء الاصطناعي المحلي؟',
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم يكلف تشغيل LLM محلي مقارنة بالسحابة؟',
-            a: 'في المثال العملي، يكلف استئجار RTX 4090 على RunPod لمدة 240 ساعة نحو 82 دولاراً شهرياً بسعر 0.34 دولار/ساعة أو 214 دولاراً بسعر 0.89 دولار/ساعة، دون تكلفة أولية. أما النظام المحلي فيكلف 3,300 دولار مقدماً إضافة إلى نحو 18 دولاراً كهرباء شهرياً. الأرخص يعتمد على مدة استخدامك: راجع جدول التعادل أعلاه.',
+            a: 'في المثال العملي، يكلف استئجار RTX 4090 على Runpod لمدة 240 ساعة نحو 82 دولاراً شهرياً بسعر 0.34 دولار/ساعة أو 214 دولاراً بسعر 0.89 دولار/ساعة، دون تكلفة أولية. أما النظام المحلي فيكلف 3,300 دولار مقدماً إضافة إلى نحو 18 دولاراً كهرباء شهرياً. الأرخص يعتمد على مدة استخدامك: راجع جدول التعادل أعلاه.',
           },
           {
             q: 'هل اشتراك الذكاء الاصطناعي أرخص من استئجار GPU أو شرائها؟',
@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU مقابل اشتراك الذكاء الاصطناعي العائد على الاستثمار](/ar/local-llms/gpu-vs-ai-subscription-roi) -- الشراء أم الاشتراك',
           '[أفضل أجهزة ميني PC لـ LLM المحلي](/ar/local-llms/best-mini-pcs-local-llm) -- خيارات منخفضة الاستهلاك لخادم على مدار الساعة',
           '[دليل Apple Silicon لـ LLM المحلي 2026](/ar/local-llms/apple-silicon-local-llm-guide-2026) -- أجهزة Mac بذاكرة موحّدة',
-          'الاستئجار بدلاً من الشراء: [المقارنة بين مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، [مراجعة RunPod](/ar/power-local-llm/runpod-review)، [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)، [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)، [مزودي استضافة خوادم GPU](/ar/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          'الاستئجار بدلاً من الشراء: [المقارنة بين مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، [مراجعة Runpod](/ar/power-local-llm/runpod-review)، [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)، [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)، [مزودي استضافة خوادم GPU](/ar/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: 'قراءات ذات صلة',
       },
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[أسعار RunPod](https://www.runpod.io/pricing)، قُرئت في 22 نوفمبر 2026',
+          '[أسعار Runpod](https://www.runpod.io/pricing)، قُرئت في 22 نوفمبر 2026',
           '[أسعار Vast.ai](https://vast.ai/pricing) وواجهة العروض العامة (عروض RTX 4090 ببطاقة GPU واحدة)، قُرئت في 22 نوفمبر 2026',
           '[أسعار Lambda](https://lambda.com/pricing)، قُرئت في 22 نوفمبر 2026',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، أسعار RTX 4090 (المستعملة: مبيعات أكتوبر 2026؛ الجديدة: دون تاريخ)، اطُّلع عليه في 27 نوفمبر 2026',
@@ -1497,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-zh.webp',
     title: '本地AI vs 云端AI：成本计算器（自建 vs 租用）2026',
     seoTitle: '本地AI vs 云端AI：成本计算器（自建 vs 租用）2026',
-    metaDescription: '购买本地GPU还是租用云GPU？含盈亏平衡计算示例、RunPod和Vast.ai的价格对比，以及可输入自己数据的计算器，帮你算清哪种方式更划算。',
+    metaDescription: '购买本地GPU还是租用云GPU？含盈亏平衡计算示例、Runpod和Vast.ai的价格对比，以及可输入自己数据的计算器，帮你算清哪种方式更划算。',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -1505,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**本地硬件还是租用云GPU更便宜，主要取决于你每月的使用小时数。请在下方计算器中输入自己的数据，查看盈亏平衡点。**',
     quickAnswerTop: {
       question: '自建本地LLM服务器和租用云GPU哪个更便宜？',
-      answer: '这取决于使用量而非固定规则。按经验法则，每月不足100小时时，云GPU租用（RunPod、Vast.ai）通常更便宜，因为没有前期成本。超过约500小时/月或全天候使用时，计入电费和最终转售价值后，自建硬件可能更划算。请在下方计算器中输入您的使用时长、硬件价格和电费，获得精确的损益平衡点。',
+      answer: '这取决于使用量而非固定规则。按经验法则，每月不足100小时时，云GPU租用（Runpod、Vast.ai）通常更便宜，因为没有前期成本。超过约500小时/月或全天候使用时，计入电费和最终转售价值后，自建硬件可能更划算。请在下方计算器中输入您的使用时长、硬件价格和电费，获得精确的损益平衡点。',
       bullets: [
         '每月不足20小时：租用——本地很难回本',
         '每月20–100小时：通常租用更划算',
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090（Amazon）', url: 'https://www.amazon.com/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -1536,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '关键是每月使用小时数',
-          'RunPod的RTX 4090标价为0.34美元/小时（Community）和0.89美元/小时（Secure）；Vast.ai可中断报价为0.26–0.60美元/小时（2026年11月22日读取）',
+          'Runpod的RTX 4090标价为0.34美元/小时（Community）和0.89美元/小时（Secure）；Vast.ai可中断报价为0.26–0.60美元/小时（2026年11月22日读取）',
           '示例输入：本地RTX 4090整机3,300美元、450W、0.17美元/kWh，电费约0.08美元/小时——请换成你自己的数值',
           '该示例的盈亏平衡：对比0.89美元/小时约4,060小时（每月240小时约17个月），对比0.34美元/小时约12,520小时（52个月）',
           '若计入1,000美元转售价值，同一示例的盈亏平衡约为2,830小时和8,730小时',
@@ -1565,11 +1565,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: '计算示例：RTX 4090整机的盈亏平衡',
-        content: '**盈亏平衡小时数 =（硬件价格 − 转售价值）÷（云每小时费率 − 每小时电费）。** 每小时电费 = 瓦数 ÷ 1,000 × 每kWh电价。\n\n示例输入（请换成你自己的数值）：RTX 4090整机3,300美元（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)给出的美国市场新卡单卡价格为2,000–3,000美元，未标日期，2026年11月27日读取）、450W、0.17美元/kWh（0.45 × 0.17 = 0.0765美元/小时），每月使用240小时。云费率为RunPod的RTX 4090标价，2026年11月22日读取。\n\n每月240小时，云账单约为214美元（Secure）或82美元（Community），本地系统电费约18美元。结果未计入维修、你的时间以及两边的价格变动；上方计算器用同一公式处理你的数据。',
+        content: '**盈亏平衡小时数 =（硬件价格 − 转售价值）÷（云每小时费率 − 每小时电费）。** 每小时电费 = 瓦数 ÷ 1,000 × 每kWh电价。\n\n示例输入（请换成你自己的数值）：RTX 4090整机3,300美元（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)给出的美国市场新卡单卡价格为2,000–3,000美元，未标日期，2026年11月27日读取）、450W、0.17美元/kWh（0.45 × 0.17 = 0.0765美元/小时），每月使用240小时。云费率为Runpod的RTX 4090标价，2026年11月22日读取。\n\n每月240小时，云账单约为214美元（Secure）或82美元（Community），本地系统电费约18美元。结果未计入维修、你的时间以及两边的价格变动；上方计算器用同一公式处理你的数据。',
         columns: ['云费率', '盈亏平衡', '每月240小时', '转售1,000美元时'],
         rows: [
-          { '云费率': '0.89美元/小时（RunPod Secure Cloud）', '盈亏平衡': '约4,060小时', '每月240小时': '约17个月', '转售1,000美元时': '约2,830小时（约12个月）' },
-          { '云费率': '0.34美元/小时（RunPod Community Cloud）', '盈亏平衡': '约12,520小时', '每月240小时': '约52个月', '转售1,000美元时': '约8,730小时（约36个月）' },
+          { '云费率': '0.89美元/小时（Runpod Secure Cloud）', '盈亏平衡': '约4,060小时', '每月240小时': '约17个月', '转售1,000美元时': '约2,830小时（约12个月）' },
+          { '云费率': '0.34美元/小时（Runpod Community Cloud）', '盈亏平衡': '约12,520小时', '每月240小时': '约52个月', '转售1,000美元时': '约8,730小时（约36个月）' },
         ],
       },
       hardwareDecision: {
@@ -1587,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: '路径一 — 使用量低：租用云GPU',
-        content: '租用适合实验、偶尔的微调、变化的工作负载，或在投入硬件前先测试。您只需为实际使用的时长付费，无需维护，还能即时获得购买需数千美元的GPU等级（H100、A100 80GB）的访问权限。\n\n比较当前云GPU价格：[RunPod价格](https://www.runpod.io/pricing)和[Vast.ai价格](https://vast.ai/pricing)为编辑参考链接，不是联盟链接——PromptQuorum与这两家提供商均无佣金关系。',
+        content: '租用适合实验、偶尔的微调、变化的工作负载，或在投入硬件前先测试。您只需为实际使用的时长付费，无需维护，还能即时获得购买需数千美元的GPU等级（H100、A100 80GB）的访问权限。\n\n比较当前云GPU价格：[Runpod价格](https://www.runpod.io/pricing)和[Vast.ai价格](https://vast.ai/pricing)为编辑参考链接，不是联盟链接——PromptQuorum与这两家提供商均无佣金关系。',
       },
       miniPcPath: {
         title: '路径二 — 使用量中等：迷你主机可能优于GPU工作站',
@@ -1599,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '“我该买什么？”按价格档位',
-        content: '**低于500美元** — 多数情况下暂缓购买专用AI硬件：使用现有设备，偶尔需要时租用云GPU。例外是用于轻量7B聊天的N150级迷你主机。\n\n**500–1,000美元** — 配备32GB以上内存的Ryzen迷你主机。参见[本地LLM最佳AMD迷你主机](/zh/local-llms/best-amd-mini-pc-local-llm-2026)和[Beelink SER8评测](/zh/smart-home/beelink-ser8-local-ai-review)。\n\n**1,000–1,800美元** — 性能更强的迷你主机。参见[最佳迷你主机指南](/zh/local-llms/best-mini-pcs-local-llm)，入门GPU背景参见[500美元以下最佳GPU指南](/zh/local-llms/best-gpu-for-llm-inference-under-500-2026)。\n\n**二手RTX 3090整机** — 单卡1,500–1,725美元（中位数1,650美元；2026年11月13–23日eBay US成交225笔，不含运费；[InsiderLLM二手GPU指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。其余部件费用另计；本页未统计这部分价格，因此不给出整机总价。参见[本地LLM工作站搭建指南](/zh/local-llms/local-llm-workstation-build)。\n\n**RTX 4090工作站或大内存Mac** — RTX 4090工作站（据[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，单卡二手成交价2,575–3,010美元（2026年10月），新品2,000–3,000美元（未标日期）；其余系统部件费用另计），或大容量统一内存的Mac。参见[工作站搭建指南](/zh/local-llms/local-llm-workstation-build)和[Apple Silicon本地LLM指南](/zh/local-llms/apple-silicon-local-llm-guide-2026)。\n\n**5,000美元以上** — 48GB以上显存、多GPU或工作站级配置（仅两张二手RTX 3090，按InsiderLLM已售出挂牌价范围约3,000–3,450美元；据[TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html)报道，一张RTX PRO 6000 Blackwell 96GB于2026-08-13标价约16,000美元）。请先计算利用率：这一档只有在持续高负载使用时才能回本。参见[PromptQuorum的GPU工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)。\n\n如果暂时不打算购买，也可以选择租用：可以[对比云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)，阅读[RunPod评测](/zh/power-local-llm/runpod-review)、[Vast.ai评测](/zh/power-local-llm/vast-ai-review)或[Clore.ai评测](/zh/power-local-llm/clore-ai-review)，也可以查看[GPU服务器托管提供商](/zh/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)。',
+        content: '**低于500美元** — 多数情况下暂缓购买专用AI硬件：使用现有设备，偶尔需要时租用云GPU。例外是用于轻量7B聊天的N150级迷你主机。\n\n**500–1,000美元** — 配备32GB以上内存的Ryzen迷你主机。参见[本地LLM最佳AMD迷你主机](/zh/local-llms/best-amd-mini-pc-local-llm-2026)和[Beelink SER8评测](/zh/smart-home/beelink-ser8-local-ai-review)。\n\n**1,000–1,800美元** — 性能更强的迷你主机。参见[最佳迷你主机指南](/zh/local-llms/best-mini-pcs-local-llm)，入门GPU背景参见[500美元以下最佳GPU指南](/zh/local-llms/best-gpu-for-llm-inference-under-500-2026)。\n\n**二手RTX 3090整机** — 单卡1,500–1,725美元（中位数1,650美元；2026年11月13–23日eBay US成交225笔，不含运费；[InsiderLLM二手GPU指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。其余部件费用另计；本页未统计这部分价格，因此不给出整机总价。参见[本地LLM工作站搭建指南](/zh/local-llms/local-llm-workstation-build)。\n\n**RTX 4090工作站或大内存Mac** — RTX 4090工作站（据[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，单卡二手成交价2,575–3,010美元（2026年10月），新品2,000–3,000美元（未标日期）；其余系统部件费用另计），或大容量统一内存的Mac。参见[工作站搭建指南](/zh/local-llms/local-llm-workstation-build)和[Apple Silicon本地LLM指南](/zh/local-llms/apple-silicon-local-llm-guide-2026)。\n\n**5,000美元以上** — 48GB以上显存、多GPU或工作站级配置（仅两张二手RTX 3090，按InsiderLLM已售出挂牌价范围约3,000–3,450美元；据[TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html)报道，一张RTX PRO 6000 Blackwell 96GB于2026-08-13标价约16,000美元）。请先计算利用率：这一档只有在持续高负载使用时才能回本。参见[PromptQuorum的GPU工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)。\n\n如果暂时不打算购买，也可以选择租用：可以[对比云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)，阅读[Runpod评测](/zh/power-local-llm/runpod-review)、[Vast.ai评测](/zh/power-local-llm/vast-ai-review)或[Clore.ai评测](/zh/power-local-llm/clore-ai-review)，也可以查看[GPU服务器托管提供商](/zh/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)。',
       },
       hardwarePicks: {
         title: '按类别的硬件推荐',
@@ -1629,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RTX 4090的标价，2026年11月22日读取。Vast.ai的数字来自其公开报价API的单GPU报价，按分钟变动。',
         columns: ['服务商', 'RTX 4090', '计费', '备注'],
         rows: [
-          { '服务商': 'RunPod', 'RTX 4090': '0.34–0.89美元/小时（Community–Secure）', '计费': '按秒', '备注': '消费级和数据中心GPU在同一列表' },
+          { '服务商': 'Runpod', 'RTX 4090': '0.34–0.89美元/小时（Community–Secure）', '计费': '按秒', '备注': '消费级和数据中心GPU在同一列表' },
           { '服务商': 'Vast.ai', 'RTX 4090': '可中断0.26–0.60美元/小时，按需0.38–2.34美元/小时', '计费': '按秒', '备注': '交易市场；主机质量因报价而异' },
           { '服务商': 'Lambda', 'RTX 4090': '未列出', '计费': '按分钟', '备注': 'H100 3.79–4.89美元/小时，A100 40GB 1.99美元/小时' },
         ],
@@ -1672,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '用多少小时购买本地硬件才划算？',
-            a: '对示例的RTX 4090整机（3,300美元），对比RunPod Secure Cloud（0.89美元/小时）盈亏平衡约4,060小时（每月240小时约17个月）；对比Community Cloud（0.34美元/小时）约12,520小时（52个月）。若计入1,000美元转售价值，则缩短到约2,830小时和8,730小时。硬件价格、功耗和电价是示例输入，请在上方计算器中输入你自己的数值。',
+            a: '对示例的RTX 4090整机（3,300美元），对比Runpod Secure Cloud（0.89美元/小时）盈亏平衡约4,060小时（每月240小时约17个月）；对比Community Cloud（0.34美元/小时）约12,520小时（52个月）。若计入1,000美元转售价值，则缩短到约2,830小时和8,730小时。硬件价格、功耗和电价是示例输入，请在上方计算器中输入你自己的数值。',
           },
           {
             q: '本地AI的成本估算包含电费吗？',
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '运行本地LLM与云相比要花多少钱？',
-            a: '在计算示例中，在RunPod上租用RTX 4090运行240小时，按0.34美元/小时约每月82美元，按0.89美元/小时约214美元，没有前期成本。本地系统前期3,300美元，另加每月约18美元电费。哪个更便宜取决于你使用多久：见上方的盈亏平衡表。',
+            a: '在计算示例中，在Runpod上租用RTX 4090运行240小时，按0.34美元/小时约每月82美元，按0.89美元/小时约214美元，没有前期成本。本地系统前期3,300美元，另加每月约18美元电费。哪个更便宜取决于你使用多久：见上方的盈亏平衡表。',
           },
           {
             q: 'AI订阅比租用或购买GPU更便宜吗？',
@@ -1718,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs AI订阅ROI](/zh/local-llms/gpu-vs-ai-subscription-roi) — 购买还是订阅',
           '[本地LLM最佳迷你主机](/zh/local-llms/best-mini-pcs-local-llm) — 适合24/7服务器的低功耗选择',
           '[Apple Silicon本地LLM指南2026](/zh/local-llms/apple-silicon-local-llm-guide-2026) — 统一内存的Mac',
-          '租用而非购买：[对比云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)、[RunPod评测](/zh/power-local-llm/runpod-review)、[Vast.ai评测](/zh/power-local-llm/vast-ai-review)、[Clore.ai评测](/zh/power-local-llm/clore-ai-review)和[GPU服务器托管提供商](/zh/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          '租用而非购买：[对比云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)、[Runpod评测](/zh/power-local-llm/runpod-review)、[Vast.ai评测](/zh/power-local-llm/vast-ai-review)、[Clore.ai评测](/zh/power-local-llm/clore-ai-review)和[GPU服务器托管提供商](/zh/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: '相关阅读',
       },
@@ -1726,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[RunPod价格](https://www.runpod.io/pricing)，读取于2026年11月22日',
+          '[Runpod价格](https://www.runpod.io/pricing)，读取于2026年11月22日',
           '[Vast.ai价格](https://vast.ai/pricing)及其公开报价API（RTX 4090单GPU报价），读取于2026年11月22日',
           '[Lambda价格](https://lambda.com/pricing)，读取于2026年11月22日',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，RTX 4090价格（二手为2026年10月成交价；新品未标日期），读取于2026年11月27日',
@@ -1742,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-pt.webp',
     title: 'IA Local vs IA na Nuvem: Calculadora de Custo (Montar vs Alugar) 2026',
     seoTitle: 'IA local vs nuvem: calculadora de custo (montar vs alugar)',
-    metaDescription: 'Comprar uma GPU local ou alugar uma na nuvem? Exemplo de ponto de equilíbrio, preços da RunPod e Vast.ai e uma calculadora para seus próprios números.',
+    metaDescription: 'Comprar uma GPU local ou alugar uma na nuvem? Exemplo de ponto de equilíbrio, preços da Runpod e Vast.ai e uma calculadora para seus próprios números.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Hardware local ou GPU na nuvem alugada: o mais barato depende sobretudo das suas horas por mês. Informe os seus próprios números na calculadora abaixo.**',
     quickAnswerTop: {
       question: 'É mais barato montar um servidor de LLM local ou alugar GPU na nuvem?',
-      answer: 'Depende do volume de uso, não de uma regra fixa. Como regra prática, abaixo de 100 horas/mês o aluguel de GPU na nuvem (RunPod, Vast.ai) geralmente é mais barato, pois não há custo inicial. Acima de cerca de 500 horas/mês ou em uso contínuo, possuir o hardware pode vencer depois de incluir eletricidade e valor de revenda. Use a calculadora abaixo com suas próprias horas, preço do hardware e tarifa de energia para um ponto de equilíbrio exato.',
+      answer: 'Depende do volume de uso, não de uma regra fixa. Como regra prática, abaixo de 100 horas/mês o aluguel de GPU na nuvem (Runpod, Vast.ai) geralmente é mais barato, pois não há custo inicial. Acima de cerca de 500 horas/mês ou em uso contínuo, possuir o hardware pode vencer depois de incluir eletricidade e valor de revenda. Use a calculadora abaixo com suas próprias horas, preço do hardware e tarifa de energia para um ponto de equilíbrio exato.',
       bullets: [
         'Menos de 20 h/mês: alugar — o local dificilmente se paga',
         '20–100 h/mês: geralmente alugar',
@@ -1772,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090 (Amazon)', url: 'https://www.amazon.com.br/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -1781,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'A pergunta central são as horas por mês, não uma regra fixa',
-          'A RunPod lista uma RTX 4090 a US$ 0,34/h (Community) e US$ 0,89/h (Secure); as ofertas interrompíveis da Vast.ai ficaram em US$ 0,26–0,60/h (lidas em 22 de novembro de 2026)',
+          'A Runpod lista uma RTX 4090 a US$ 0,34/h (Community) e US$ 0,89/h (Secure); as ofertas interrompíveis da Vast.ai ficaram em US$ 0,26–0,60/h (lidas em 22 de novembro de 2026)',
           'Valores de exemplo: sistema local com RTX 4090 por US$ 3.300, 450 W e US$ 0,17/kWh, cerca de US$ 0,08/h de energia — troque pelos seus',
           'Ponto de equilíbrio no exemplo: cerca de 4.060 horas (17 meses a 240 h/mês) contra US$ 0,89/h e cerca de 12.520 horas (52 meses) contra US$ 0,34/h',
           'Com US$ 1.000 de valor de revenda, o mesmo exemplo se paga após cerca de 2.830 e 8.730 horas',
@@ -1810,11 +1810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: 'Exemplo prático: ponto de equilíbrio de um sistema RTX 4090',
-        content: '**Horas de equilíbrio = (preço do hardware − valor de revenda) ÷ (tarifa da nuvem por hora − energia por hora).** Energia por hora = watts ÷ 1.000 × preço por kWh.\n\nValores de exemplo, para trocar pelos seus: US$ 3.300 por um sistema RTX 4090 (a [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) indica, sem data, US$ 2.000–3.000 para a placa nova sozinha no mercado dos EUA, consultado em 27 de novembro de 2026), 450 W a US$ 0,17/kWh (0,45 × 0,17 = US$ 0,0765/h) e 240 horas de uso por mês. As tarifas da nuvem são preços de tabela da RunPod para uma RTX 4090, lidos em 22 de novembro de 2026.\n\nCom 240 horas por mês, a conta da nuvem fica em cerca de US$ 214 (Secure) ou US$ 82 (Community), contra cerca de US$ 18 de energia do sistema local. O resultado ignora reparos, o seu tempo e variações de preço dos dois lados; a calculadora acima aplica a mesma fórmula com os seus números.',
+        content: '**Horas de equilíbrio = (preço do hardware − valor de revenda) ÷ (tarifa da nuvem por hora − energia por hora).** Energia por hora = watts ÷ 1.000 × preço por kWh.\n\nValores de exemplo, para trocar pelos seus: US$ 3.300 por um sistema RTX 4090 (a [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) indica, sem data, US$ 2.000–3.000 para a placa nova sozinha no mercado dos EUA, consultado em 27 de novembro de 2026), 450 W a US$ 0,17/kWh (0,45 × 0,17 = US$ 0,0765/h) e 240 horas de uso por mês. As tarifas da nuvem são preços de tabela da Runpod para uma RTX 4090, lidos em 22 de novembro de 2026.\n\nCom 240 horas por mês, a conta da nuvem fica em cerca de US$ 214 (Secure) ou US$ 82 (Community), contra cerca de US$ 18 de energia do sistema local. O resultado ignora reparos, o seu tempo e variações de preço dos dois lados; a calculadora acima aplica a mesma fórmula com os seus números.',
         columns: ['Tarifa da nuvem', 'Ponto de equilíbrio', 'A 240 h/mês', 'Com US$ 1.000 de revenda'],
         rows: [
-          { 'Tarifa da nuvem': 'US$ 0,89/h (RunPod Secure Cloud)', 'Ponto de equilíbrio': '≈4.060 horas', 'A 240 h/mês': '≈17 meses', 'Com US$ 1.000 de revenda': '≈2.830 h (≈12 meses)' },
-          { 'Tarifa da nuvem': 'US$ 0,34/h (RunPod Community Cloud)', 'Ponto de equilíbrio': '≈12.520 horas', 'A 240 h/mês': '≈52 meses', 'Com US$ 1.000 de revenda': '≈8.730 h (≈36 meses)' },
+          { 'Tarifa da nuvem': 'US$ 0,89/h (Runpod Secure Cloud)', 'Ponto de equilíbrio': '≈4.060 horas', 'A 240 h/mês': '≈17 meses', 'Com US$ 1.000 de revenda': '≈2.830 h (≈12 meses)' },
+          { 'Tarifa da nuvem': 'US$ 0,34/h (Runpod Community Cloud)', 'Ponto de equilíbrio': '≈12.520 horas', 'A 240 h/mês': '≈52 meses', 'Com US$ 1.000 de revenda': '≈8.730 h (≈36 meses)' },
         ],
       },
       hardwareDecision: {
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: 'Caminho 1 — Uso baixo: alugar GPU na nuvem',
-        content: 'Alugar é a escolha certa para experimentação, fine-tuning ocasional, cargas variáveis ou testar antes de investir em hardware. Você paga só as horas usadas, sem manutenção, com acesso imediato a níveis de GPU (H100, A100 80GB) que custariam milhares de dólares para comprar.\n\nCompare preços atuais de GPU na nuvem: [preços do RunPod](https://www.runpod.io/pricing) e [preços do Vast.ai](https://vast.ai/pricing) são links editoriais de referência, não links de afiliado — a PromptQuorum não tem relação de comissão com nenhum dos dois provedores.',
+        content: 'Alugar é a escolha certa para experimentação, fine-tuning ocasional, cargas variáveis ou testar antes de investir em hardware. Você paga só as horas usadas, sem manutenção, com acesso imediato a níveis de GPU (H100, A100 80GB) que custariam milhares de dólares para comprar.\n\nCompare preços atuais de GPU na nuvem: [preços do Runpod](https://www.runpod.io/pricing) e [preços do Vast.ai](https://vast.ai/pricing) são links editoriais de referência, não links de afiliado — a PromptQuorum não tem relação de comissão com nenhum dos dois provedores.',
       },
       miniPcPath: {
         title: 'Caminho 2 — Uso médio: um mini PC pode superar uma workstation GPU',
@@ -1844,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '"O que devo comprar?" por faixa de preço',
-        content: '**Menos de US$ 500** — Na maioria dos casos, espere antes de comprar hardware de IA dedicado: use o que você já tem ou alugue uma GPU na nuvem para necessidades ocasionais. A exceção é um mini PC da classe N150 para chat leve com 7B.\n\n**US$ 500–1.000** — Um mini PC Ryzen com 32 GB+ de RAM. Veja o [melhor mini PC AMD para LLM local](/pt/local-llms/best-amd-mini-pc-local-llm-2026) e a [análise do Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review).\n\n**US$ 1.000–1.800** — Um mini PC mais potente. Veja o [guia dos melhores mini PCs](/pt/local-llms/best-mini-pcs-local-llm) e o [guia da melhor GPU abaixo de US$ 500](/pt/local-llms/best-gpu-for-llm-inference-under-500-2026) para o contexto das GPUs de entrada.\n\n**Montagem com RTX 3090 usada** — A placa sozinha: US$ 1.500–1.725 (mediana US$ 1.650; 225 vendas concluídas no eBay US, 13 a 23 de novembro de 2026, sem frete; [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). O restante do sistema vem à parte; esta página não levanta esses preços, por isso não dá um total para essa montagem. Veja o [guia de montagem de workstation](/pt/local-llms/local-llm-workstation-build).\n\n**Workstation RTX 4090 ou Mac com muita memória** — Uma workstation com RTX 4090 (placa sozinha segundo a [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): US$ 2.575–3.010 em vendas de usadas, outubro de 2026, e US$ 2.000–3.000 nova, sem data, mais o restante do sistema) ou um Mac com memória unificada grande. Veja o [guia de montagem de workstation](/pt/local-llms/local-llm-workstation-build) e o [guia de Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide-2026).\n\n**US$ 5.000+** — 48 GB+ de VRAM, multi-GPU ou classe workstation (duas RTX 3090 usadas sozinhas somam cerca de US$ 3.000–3.450 na faixa de anúncios vendidos da InsiderLLM; uma RTX PRO 6000 Blackwell de 96 GB constava a cerca de US$ 16.000 segundo a [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) em 2026-08-13). Calcule antes a sua utilização: essa faixa só se paga com uso intenso e contínuo. Veja o [guia de montagem de workstation GPU da PromptQuorum](/pt/power-local-llm/best-workstation-build-local-ai-2026).\n\nAinda não está pronto para comprar? Você pode alugar em vez disso: pode [comparar provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), ler a [análise do RunPod](/pt/power-local-llm/runpod-review), a [análise do Vast.ai](/pt/power-local-llm/vast-ai-review) ou a [análise do Clore.ai](/pt/power-local-llm/clore-ai-review), ou ver os [provedores de hospedagem de servidores GPU](/pt/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
+        content: '**Menos de US$ 500** — Na maioria dos casos, espere antes de comprar hardware de IA dedicado: use o que você já tem ou alugue uma GPU na nuvem para necessidades ocasionais. A exceção é um mini PC da classe N150 para chat leve com 7B.\n\n**US$ 500–1.000** — Um mini PC Ryzen com 32 GB+ de RAM. Veja o [melhor mini PC AMD para LLM local](/pt/local-llms/best-amd-mini-pc-local-llm-2026) e a [análise do Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review).\n\n**US$ 1.000–1.800** — Um mini PC mais potente. Veja o [guia dos melhores mini PCs](/pt/local-llms/best-mini-pcs-local-llm) e o [guia da melhor GPU abaixo de US$ 500](/pt/local-llms/best-gpu-for-llm-inference-under-500-2026) para o contexto das GPUs de entrada.\n\n**Montagem com RTX 3090 usada** — A placa sozinha: US$ 1.500–1.725 (mediana US$ 1.650; 225 vendas concluídas no eBay US, 13 a 23 de novembro de 2026, sem frete; [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). O restante do sistema vem à parte; esta página não levanta esses preços, por isso não dá um total para essa montagem. Veja o [guia de montagem de workstation](/pt/local-llms/local-llm-workstation-build).\n\n**Workstation RTX 4090 ou Mac com muita memória** — Uma workstation com RTX 4090 (placa sozinha segundo a [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): US$ 2.575–3.010 em vendas de usadas, outubro de 2026, e US$ 2.000–3.000 nova, sem data, mais o restante do sistema) ou um Mac com memória unificada grande. Veja o [guia de montagem de workstation](/pt/local-llms/local-llm-workstation-build) e o [guia de Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide-2026).\n\n**US$ 5.000+** — 48 GB+ de VRAM, multi-GPU ou classe workstation (duas RTX 3090 usadas sozinhas somam cerca de US$ 3.000–3.450 na faixa de anúncios vendidos da InsiderLLM; uma RTX PRO 6000 Blackwell de 96 GB constava a cerca de US$ 16.000 segundo a [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html) em 2026-08-13). Calcule antes a sua utilização: essa faixa só se paga com uso intenso e contínuo. Veja o [guia de montagem de workstation GPU da PromptQuorum](/pt/power-local-llm/best-workstation-build-local-ai-2026).\n\nAinda não está pronto para comprar? Você pode alugar em vez disso: pode [comparar provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), ler a [análise do Runpod](/pt/power-local-llm/runpod-review), a [análise do Vast.ai](/pt/power-local-llm/vast-ai-review) ou a [análise do Clore.ai](/pt/power-local-llm/clore-ai-review), ou ver os [provedores de hospedagem de servidores GPU](/pt/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart).',
       },
       hardwarePicks: {
         title: 'Seleções de hardware por categoria',
@@ -1874,7 +1874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Preços de tabela para uma RTX 4090, lidos em 22 de novembro de 2026. Os números da Vast.ai são ofertas de uma única GPU da sua API pública de ofertas e mudam a cada minuto.',
         columns: ['Provedor', 'RTX 4090', 'Cobrança', 'Observação'],
         rows: [
-          { 'Provedor': 'RunPod', 'RTX 4090': 'US$ 0,34–0,89/h (Community–Secure)', 'Cobrança': 'por segundo', 'Observação': 'GPUs de consumo e de data center numa lista' },
+          { 'Provedor': 'Runpod', 'RTX 4090': 'US$ 0,34–0,89/h (Community–Secure)', 'Cobrança': 'por segundo', 'Observação': 'GPUs de consumo e de data center numa lista' },
           { 'Provedor': 'Vast.ai', 'RTX 4090': 'US$ 0,26–0,60/h interrompível, US$ 0,38–2,34/h sob demanda', 'Cobrança': 'por segundo', 'Observação': 'Marketplace; qualidade do host varia por oferta' },
           { 'Provedor': 'Lambda', 'RTX 4090': 'não listada', 'Cobrança': 'por minuto', 'Observação': 'H100 US$ 3,79–4,89/h, A100 40 GB US$ 1,99/h' },
         ],
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quantas horas são necessárias para comprar hardware local compensar?',
-            a: 'Para o sistema de exemplo com RTX 4090 de US$ 3.300, o ponto de equilíbrio contra a RunPod Secure Cloud (US$ 0,89/h) é de cerca de 4.060 horas (17 meses a 240 h/mês); contra a Community Cloud (US$ 0,34/h), cerca de 12.520 horas (52 meses). Com US$ 1.000 de revenda, cai para cerca de 2.830 e 8.730 horas. Preço do hardware, potência e energia são valores de exemplo: use a calculadora acima com os seus.',
+            a: 'Para o sistema de exemplo com RTX 4090 de US$ 3.300, o ponto de equilíbrio contra a Runpod Secure Cloud (US$ 0,89/h) é de cerca de 4.060 horas (17 meses a 240 h/mês); contra a Community Cloud (US$ 0,34/h), cerca de 12.520 horas (52 meses). Com US$ 1.000 de revenda, cai para cerca de 2.830 e 8.730 horas. Preço do hardware, potência e energia são valores de exemplo: use a calculadora acima com os seus.',
           },
           {
             q: 'A energia elétrica está incluída nas estimativas de custo da IA local?',
@@ -1925,7 +1925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quanto custa rodar um LLM local em comparação com a nuvem?',
-            a: 'No exemplo prático, alugar uma RTX 4090 na RunPod custa cerca de US$ 82 por mês a US$ 0,34/h ou US$ 214 a US$ 0,89/h por 240 horas, sem custo inicial. O sistema local custa US$ 3.300 de entrada mais cerca de US$ 18 de energia por mês. O que sai mais barato depende de quanto tempo você o usar: veja a tabela de ponto de equilíbrio acima.',
+            a: 'No exemplo prático, alugar uma RTX 4090 na Runpod custa cerca de US$ 82 por mês a US$ 0,34/h ou US$ 214 a US$ 0,89/h por 240 horas, sem custo inicial. O sistema local custa US$ 3.300 de entrada mais cerca de US$ 18 de energia por mês. O que sai mais barato depende de quanto tempo você o usar: veja a tabela de ponto de equilíbrio acima.',
           },
           {
             q: 'Uma assinatura de IA é mais barata que alugar ou comprar uma GPU?',
@@ -1963,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs Assinatura de IA ROI](/pt/local-llms/gpu-vs-ai-subscription-roi) -- comprar ou assinar',
           '[Melhores Mini PCs para LLM Local](/pt/local-llms/best-mini-pcs-local-llm) -- opções de baixo consumo para um servidor 24/7',
           '[Guia de Apple Silicon para LLM Local 2026](/pt/local-llms/apple-silicon-local-llm-guide-2026) -- Macs com memória unificada',
-          'Alugar em vez de comprar: [comparar provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), [análise do RunPod](/pt/power-local-llm/runpod-review), [análise do Vast.ai](/pt/power-local-llm/vast-ai-review), [análise do Clore.ai](/pt/power-local-llm/clore-ai-review) e [provedores de hospedagem de servidores GPU](/pt/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          'Alugar em vez de comprar: [comparar provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), [análise do Runpod](/pt/power-local-llm/runpod-review), [análise do Vast.ai](/pt/power-local-llm/vast-ai-review), [análise do Clore.ai](/pt/power-local-llm/clore-ai-review) e [provedores de hospedagem de servidores GPU](/pt/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: 'Leitura Relacionada',
       },
@@ -1971,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Preços da RunPod](https://www.runpod.io/pricing), lidos em 22 de novembro de 2026',
+          '[Preços da Runpod](https://www.runpod.io/pricing), lidos em 22 de novembro de 2026',
           '[Preços da Vast.ai](https://vast.ai/pricing) e a sua API pública de ofertas (ofertas de RTX 4090 de uma única GPU), lidos em 22 de novembro de 2026',
           '[Preços da Lambda](https://lambda.com/pricing), lidos em 22 de novembro de 2026',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), preços da RTX 4090 (usada: vendas, outubro de 2026; nova: sem data), consultado em 27 de novembro de 2026',
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-llm-cost-calculator-build-vs-rent-2026-overview-hero-ko.webp',
     title: '로컬 AI vs 클라우드 AI: 비용 계산기(구매 vs 렌탈) 2026',
     seoTitle: '로컬 AI vs 클라우드 AI: 비용 계산기(구매 vs 렌탈)',
-    metaDescription: '로컬 GPU 구매와 클라우드 GPU 임대 비용 비교: 손익분기 계산 예시, RunPod·Vast.ai 가격, 직접 입력하는 계산기.',
+    metaDescription: '로컬 GPU 구매와 클라우드 GPU 임대 비용 비교: 손익분기 계산 예시, Runpod·Vast.ai 가격, 직접 입력하는 계산기.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
@@ -1995,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**로컬 GPU와 클라우드 GPU 중 무엇이 저렴한지는 월 사용 시간이 좌우합니다. 아래 계산기에 직접 숫자를 넣어 손익분기를 확인하십시오.**',
     quickAnswerTop: {
       question: '로컬 LLM 서버를 직접 구축하는 것과 클라우드 GPU를 렌탈하는 것 중 어느 쪽이 더 저렴합니까?',
-      answer: '고정된 규칙이 아니라 사용량에 달려 있습니다. 경험칙으로, 월 100시간 미만이라면 클라우드 GPU 렌탈(RunPod, Vast.ai)이 초기 비용이 없어 대체로 더 저렴합니다. 월 약 500시간을 초과하거나 상시 가동하는 경우, 전기 요금과 향후 재판매 가치를 반영하면 하드웨어 구매가 유리할 수 있습니다. 정확한 손익분기점을 알려면 아래 계산기에 본인의 사용 시간, 하드웨어 가격, 전기 요금을 입력하세요.',
+      answer: '고정된 규칙이 아니라 사용량에 달려 있습니다. 경험칙으로, 월 100시간 미만이라면 클라우드 GPU 렌탈(Runpod, Vast.ai)이 초기 비용이 없어 대체로 더 저렴합니다. 월 약 500시간을 초과하거나 상시 가동하는 경우, 전기 요금과 향후 재판매 가치를 반영하면 하드웨어 구매가 유리할 수 있습니다. 정확한 손익분기점을 알려면 아래 계산기에 본인의 사용 시간, 하드웨어 가격, 전기 요금을 입력하세요.',
       bullets: [
         '월 20시간 미만: 렌탈 — 로컬은 회수하기 어렵습니다',
         '월 20~100시간: 대체로 렌탈이 유리',
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     affiliateLinks: [
-      { productName: 'RunPod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
+      { productName: 'Runpod GPU Rental', url: 'https://www.runpod.io', productCategory: 'cloud-gpu' },
       { productName: 'Vast.ai GPU Rental', url: 'https://vast.ai', productCategory: 'cloud-gpu' },
       { productName: 'RTX 4090 (Amazon)', url: 'https://www.amazon.com/s?k=RTX+4090', productCategory: 'gpu' },
     ],
@@ -2026,7 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '핵심은 월 사용 시간입니다',
-          'RunPod는 RTX 4090을 0.34달러/시간(Community)과 0.89달러/시간(Secure)에 올려 두었고, Vast.ai의 중단 가능 오퍼는 0.26~0.60달러/시간이었습니다(2026년 11월 22일 확인)',
+          'Runpod는 RTX 4090을 0.34달러/시간(Community)과 0.89달러/시간(Secure)에 올려 두었고, Vast.ai의 중단 가능 오퍼는 0.26~0.60달러/시간이었습니다(2026년 11월 22일 확인)',
           '예시 입력: 로컬 RTX 4090 시스템 3,300달러, 450W, 0.17달러/kWh(전기료 약 0.08달러/시간) — 본인 값으로 바꾸십시오',
           '이 예시의 손익분기: 0.89달러/시간 대비 약 4,060시간(월 240시간 기준 17개월), 0.34달러/시간 대비 약 12,520시간(52개월)',
           '재판매 가치 1,000달러를 반영하면 같은 예시의 손익분기는 약 2,830시간과 8,730시간입니다',
@@ -2055,11 +2055,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       workedExample: {
         title: '계산 예시: RTX 4090 시스템의 손익분기',
-        content: '**손익분기 시간 = (하드웨어 가격 − 재판매 가치) ÷ (클라우드 시간당 요금 − 시간당 전기료).** 시간당 전기료 = 와트 ÷ 1,000 × kWh당 요금.\n\n예시 입력(본인 값으로 바꾸십시오): RTX 4090 시스템 3,300달러([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)은 미국 시장의 신품 카드 단품을 날짜 표기 없이 2,000~3,000달러로 제시합니다. 2026년 11월 27일 확인), 450W, 0.17달러/kWh(0.45 × 0.17 = 0.0765달러/시간), 월 240시간 사용. 클라우드 요금은 RunPod의 RTX 4090 정가이며 2026년 11월 22일에 확인했습니다.\n\n월 240시간 기준 클라우드 청구액은 약 214달러(Secure) 또는 약 82달러(Community)이고, 로컬 시스템의 전기료는 약 18달러입니다. 이 결과에는 수리비, 본인의 시간, 양쪽의 가격 변동이 포함되지 않습니다. 위 계산기는 같은 공식으로 본인의 숫자를 계산합니다.',
+        content: '**손익분기 시간 = (하드웨어 가격 − 재판매 가치) ÷ (클라우드 시간당 요금 − 시간당 전기료).** 시간당 전기료 = 와트 ÷ 1,000 × kWh당 요금.\n\n예시 입력(본인 값으로 바꾸십시오): RTX 4090 시스템 3,300달러([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)은 미국 시장의 신품 카드 단품을 날짜 표기 없이 2,000~3,000달러로 제시합니다. 2026년 11월 27일 확인), 450W, 0.17달러/kWh(0.45 × 0.17 = 0.0765달러/시간), 월 240시간 사용. 클라우드 요금은 Runpod의 RTX 4090 정가이며 2026년 11월 22일에 확인했습니다.\n\n월 240시간 기준 클라우드 청구액은 약 214달러(Secure) 또는 약 82달러(Community)이고, 로컬 시스템의 전기료는 약 18달러입니다. 이 결과에는 수리비, 본인의 시간, 양쪽의 가격 변동이 포함되지 않습니다. 위 계산기는 같은 공식으로 본인의 숫자를 계산합니다.',
         columns: ['클라우드 요금', '손익분기', '월 240시간 기준', '재판매 1,000달러 반영'],
         rows: [
-          { '클라우드 요금': '0.89달러/시간 (RunPod Secure Cloud)', '손익분기': '약 4,060시간', '월 240시간 기준': '약 17개월', '재판매 1,000달러 반영': '약 2,830시간(약 12개월)' },
-          { '클라우드 요금': '0.34달러/시간 (RunPod Community Cloud)', '손익분기': '약 12,520시간', '월 240시간 기준': '약 52개월', '재판매 1,000달러 반영': '약 8,730시간(약 36개월)' },
+          { '클라우드 요금': '0.89달러/시간 (Runpod Secure Cloud)', '손익분기': '약 4,060시간', '월 240시간 기준': '약 17개월', '재판매 1,000달러 반영': '약 2,830시간(약 12개월)' },
+          { '클라우드 요금': '0.34달러/시간 (Runpod Community Cloud)', '손익분기': '약 12,520시간', '월 240시간 기준': '약 52개월', '재판매 1,000달러 반영': '약 8,730시간(약 36개월)' },
         ],
       },
       hardwareDecision: {
@@ -2077,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       rentPath: {
         title: '경로 1 — 낮은 사용량: 클라우드 GPU 렌탈',
-        content: '실험, 가끔 하는 파인튜닝, 변동성 있는 워크로드, 또는 하드웨어 투자 전 테스트에는 렌탈이 적합합니다. 사용한 시간만큼만 비용을 지불하며 유지 관리가 필요 없고, 구매 시 수천 달러가 드는 GPU 등급(H100, A100 80GB)에도 즉시 접근할 수 있습니다.\n\n현재 클라우드 GPU 가격 비교: [RunPod 가격](https://www.runpod.io/pricing)과 [Vast.ai 가격](https://vast.ai/pricing)은 편집상 참고 링크이며 제휴 링크가 아닙니다 — PromptQuorum은 두 제공업체 어디와도 수수료 관계가 없습니다.',
+        content: '실험, 가끔 하는 파인튜닝, 변동성 있는 워크로드, 또는 하드웨어 투자 전 테스트에는 렌탈이 적합합니다. 사용한 시간만큼만 비용을 지불하며 유지 관리가 필요 없고, 구매 시 수천 달러가 드는 GPU 등급(H100, A100 80GB)에도 즉시 접근할 수 있습니다.\n\n현재 클라우드 GPU 가격 비교: [Runpod 가격](https://www.runpod.io/pricing)과 [Vast.ai 가격](https://vast.ai/pricing)은 편집상 참고 링크이며 제휴 링크가 아닙니다 — PromptQuorum은 두 제공업체 어디와도 수수료 관계가 없습니다.',
       },
       miniPcPath: {
         title: '경로 2 — 중간 사용량: 미니 PC가 GPU 워크스테이션을 능가할 수 있음',
@@ -2089,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whatToBuy: {
         title: '"무엇을 사야 할까?" 가격대별',
-        content: '**500달러 미만** — 대부분의 경우 전용 AI 하드웨어 구매는 미루고, 이미 가진 장비를 쓰거나 가끔 필요할 때 클라우드 GPU를 임대하십시오. 예외는 가벼운 7B 채팅용 N150급 미니 PC입니다.\n\n**500~1,000달러** — RAM 32GB 이상의 Ryzen 미니 PC. [로컬 LLM용 최고의 AMD 미니 PC](/ko/local-llms/best-amd-mini-pc-local-llm-2026)와 [Beelink SER8 리뷰](/ko/smart-home/beelink-ser8-local-ai-review)를 참고하십시오.\n\n**1,000~1,800달러** — 더 강력한 미니 PC. [최고의 미니 PC 가이드](/ko/local-llms/best-mini-pcs-local-llm)와 입문용 GPU 배경으로 [500달러 미만 최고의 GPU 가이드](/ko/local-llms/best-gpu-for-llm-inference-under-500-2026)를 참고하십시오.\n\n**중고 RTX 3090 구성** — 카드 단품은 1,500~1,725달러입니다(중앙값 1,650달러, 2026년 11월 13~23일 eBay US 판매 완료 225건, 배송비 제외, [InsiderLLM 중고 GPU 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). 나머지 시스템 비용은 별도이며, 이 페이지는 그 가격을 조사하지 않았으므로 이 구성의 총액은 제시하지 않습니다. [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build)를 참고하십시오.\n\n**RTX 4090 워크스테이션 또는 대용량 메모리 Mac** — RTX 4090 워크스테이션([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) 기준 카드 단품은 중고 판매 완료 2,575~3,010달러(2026년 10월), 신품 2,000~3,000달러(날짜 표기 없음)이며 나머지 시스템 비용은 별도) 또는 대용량 통합 메모리 Mac. [워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build)와 [Apple Silicon 로컬 LLM 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026)를 참고하십시오.\n\n**5,000달러 이상** — VRAM 48GB 이상, 멀티 GPU 또는 워크스테이션급 구성(중고 RTX 3090 2장만으로도 InsiderLLM 판매 완료 매물 범위에서 약 3,000~3,450달러이며, RTX PRO 6000 Blackwell 96GB는 [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html)에 따르면 2026-08-13 기준 약 16,000달러로 게재). 먼저 가동률을 계산하십시오. 이 구간은 꾸준하고 높은 사용에서만 본전을 뽑습니다. [PromptQuorum의 GPU 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026)를 참고하십시오.\n\n아직 구매할 준비가 되지 않았다면 대신 대여할 수 있습니다. [클라우드 GPU 제공업체 비교](/ko/power-local-llm/best-cloud-gpu-providers)를 보시거나 [RunPod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review)를 읽어 보시고, [GPU 서버 호스팅 제공업체](/ko/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)도 확인해 보십시오.',
+        content: '**500달러 미만** — 대부분의 경우 전용 AI 하드웨어 구매는 미루고, 이미 가진 장비를 쓰거나 가끔 필요할 때 클라우드 GPU를 임대하십시오. 예외는 가벼운 7B 채팅용 N150급 미니 PC입니다.\n\n**500~1,000달러** — RAM 32GB 이상의 Ryzen 미니 PC. [로컬 LLM용 최고의 AMD 미니 PC](/ko/local-llms/best-amd-mini-pc-local-llm-2026)와 [Beelink SER8 리뷰](/ko/smart-home/beelink-ser8-local-ai-review)를 참고하십시오.\n\n**1,000~1,800달러** — 더 강력한 미니 PC. [최고의 미니 PC 가이드](/ko/local-llms/best-mini-pcs-local-llm)와 입문용 GPU 배경으로 [500달러 미만 최고의 GPU 가이드](/ko/local-llms/best-gpu-for-llm-inference-under-500-2026)를 참고하십시오.\n\n**중고 RTX 3090 구성** — 카드 단품은 1,500~1,725달러입니다(중앙값 1,650달러, 2026년 11월 13~23일 eBay US 판매 완료 225건, 배송비 제외, [InsiderLLM 중고 GPU 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). 나머지 시스템 비용은 별도이며, 이 페이지는 그 가격을 조사하지 않았으므로 이 구성의 총액은 제시하지 않습니다. [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build)를 참고하십시오.\n\n**RTX 4090 워크스테이션 또는 대용량 메모리 Mac** — RTX 4090 워크스테이션([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) 기준 카드 단품은 중고 판매 완료 2,575~3,010달러(2026년 10월), 신품 2,000~3,000달러(날짜 표기 없음)이며 나머지 시스템 비용은 별도) 또는 대용량 통합 메모리 Mac. [워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build)와 [Apple Silicon 로컬 LLM 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026)를 참고하십시오.\n\n**5,000달러 이상** — VRAM 48GB 이상, 멀티 GPU 또는 워크스테이션급 구성(중고 RTX 3090 2장만으로도 InsiderLLM 판매 완료 매물 범위에서 약 3,000~3,450달러이며, RTX PRO 6000 Blackwell 96GB는 [TweakTown](https://www.tweaktown.com/news/113098/nvidias-rtx-pro-6000-blackwell-gpu-price-almost-doubles-reaching-16-000/index.html)에 따르면 2026-08-13 기준 약 16,000달러로 게재). 먼저 가동률을 계산하십시오. 이 구간은 꾸준하고 높은 사용에서만 본전을 뽑습니다. [PromptQuorum의 GPU 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026)를 참고하십시오.\n\n아직 구매할 준비가 되지 않았다면 대신 대여할 수 있습니다. [클라우드 GPU 제공업체 비교](/ko/power-local-llm/best-cloud-gpu-providers)를 보시거나 [Runpod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review)를 읽어 보시고, [GPU 서버 호스팅 제공업체](/ko/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)도 확인해 보십시오.',
       },
       hardwarePicks: {
         title: '카테고리별 하드웨어 추천',
@@ -2119,7 +2119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'RTX 4090 정가이며 2026년 11월 22일에 확인했습니다. Vast.ai 수치는 공개 오퍼 API의 단일 GPU 오퍼이며 분 단위로 바뀝니다.',
         columns: ['제공업체', 'RTX 4090', '과금 단위', '비고'],
         rows: [
-          { '제공업체': 'RunPod', 'RTX 4090': '0.34~0.89달러/시간(Community~Secure)', '과금 단위': '초 단위', '비고': '일반용과 데이터센터용 GPU를 한 목록에 제공' },
+          { '제공업체': 'Runpod', 'RTX 4090': '0.34~0.89달러/시간(Community~Secure)', '과금 단위': '초 단위', '비고': '일반용과 데이터센터용 GPU를 한 목록에 제공' },
           { '제공업체': 'Vast.ai', 'RTX 4090': '중단 가능 0.26~0.60달러/시간, 온디맨드 0.38~2.34달러/시간', '과금 단위': '초 단위', '비고': '마켓플레이스. 호스트 품질은 오퍼마다 다름' },
           { '제공업체': 'Lambda', 'RTX 4090': '목록에 없음', '과금 단위': '분 단위', '비고': 'H100 3.79~4.89달러/시간, A100 40GB 1.99달러/시간' },
         ],
@@ -2162,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '몇 시간을 써야 로컬 하드웨어를 사는 것이 이득입니까?',
-            a: '예시 RTX 4090 시스템(3,300달러)의 손익분기는 RunPod Secure Cloud(0.89달러/시간) 대비 약 4,060시간(월 240시간 기준 17개월), Community Cloud(0.34달러/시간) 대비 약 12,520시간(52개월)입니다. 재판매 가치 1,000달러를 반영하면 약 2,830시간과 8,730시간으로 줄어듭니다. 하드웨어 가격, 소비 전력, 전기 요금은 예시 입력이므로 위 계산기에 본인의 숫자를 넣어 보십시오.',
+            a: '예시 RTX 4090 시스템(3,300달러)의 손익분기는 Runpod Secure Cloud(0.89달러/시간) 대비 약 4,060시간(월 240시간 기준 17개월), Community Cloud(0.34달러/시간) 대비 약 12,520시간(52개월)입니다. 재판매 가치 1,000달러를 반영하면 약 2,830시간과 8,730시간으로 줄어듭니다. 하드웨어 가격, 소비 전력, 전기 요금은 예시 입력이므로 위 계산기에 본인의 숫자를 넣어 보십시오.',
           },
           {
             q: '로컬 AI 비용 추정에 전기료가 포함됩니까?',
@@ -2170,7 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 LLM 운영 비용은 클라우드와 비교하면 어떻습니까?',
-            a: '계산 예시에서 RunPod의 RTX 4090을 240시간 임대하면 0.34달러/시간일 때 월 약 82달러, 0.89달러/시간일 때 약 214달러이며 초기 비용은 없습니다. 로컬 시스템은 초기 3,300달러에 월 약 18달러의 전기료가 듭니다. 어느 쪽이 저렴한지는 얼마나 오래 쓰느냐에 달려 있습니다. 위의 손익분기 표를 참고하십시오.',
+            a: '계산 예시에서 Runpod의 RTX 4090을 240시간 임대하면 0.34달러/시간일 때 월 약 82달러, 0.89달러/시간일 때 약 214달러이며 초기 비용은 없습니다. 로컬 시스템은 초기 3,300달러에 월 약 18달러의 전기료가 듭니다. 어느 쪽이 저렴한지는 얼마나 오래 쓰느냐에 달려 있습니다. 위의 손익분기 표를 참고하십시오.',
           },
           {
             q: 'AI 구독이 GPU 임대나 구매보다 저렴합니까?',
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs AI 구독 ROI](/ko/local-llms/gpu-vs-ai-subscription-roi) -- 구매할까 구독할까',
           '[로컬 LLM 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm) -- 24/7 서버용 저전력 선택지',
           '[Apple Silicon 로컬 LLM 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide-2026) -- 통합 메모리 Mac',
-          '구매 대신 대여: [클라우드 GPU 제공업체 비교](/ko/power-local-llm/best-cloud-gpu-providers), [RunPod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review), [GPU 서버 호스팅 제공업체](/ko/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
+          '구매 대신 대여: [클라우드 GPU 제공업체 비교](/ko/power-local-llm/best-cloud-gpu-providers), [Runpod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review), [GPU 서버 호스팅 제공업체](/ko/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart)',
         ],
         title: '관련 읽을거리',
       },
@@ -2216,7 +2216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[RunPod 가격](https://www.runpod.io/pricing), 2026년 11월 22일 확인',
+          '[Runpod 가격](https://www.runpod.io/pricing), 2026년 11월 22일 확인',
           '[Vast.ai 가격](https://vast.ai/pricing) 및 공개 오퍼 API(RTX 4090 단일 GPU 오퍼), 2026년 11월 22일 확인',
           '[Lambda 가격](https://lambda.com/pricing), 2026년 11월 22일 확인',
           '[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), RTX 4090 가격(중고: 2026년 10월 판매 완료가, 신품: 날짜 없음), 2026년 11월 27일 확인',

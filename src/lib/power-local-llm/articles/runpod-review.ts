@@ -17,18 +17,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/runpod-review-overview-hero-en.webp',
     affiliateDisclosure: true,
     affiliatePage: true,
-    title: 'RunPod Review (2026): Pods, Serverless and Real Costs',
-    seoTitle: 'RunPod Review 2026: Pods, Serverless and Real Costs',
+    title: 'Runpod Review (2026): Pods, Serverless and Real Costs',
+    seoTitle: 'Runpod Review 2026: Pods, Serverless and Real Costs',
     intro:
-      'RunPod rents NVIDIA GPUs by the second, either as Pods (a GPU container you control) or as Serverless endpoints (workers that scale to zero). If you are comparing the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) for running open-weight models, RunPod publishes a wide GPU list, from the RTX 3090 up to the B300. Its pricing page, checked 2026-11-22, lists the RTX 4090 at $0.89 per hour on Secure Cloud and $0.34 per hour on Community Cloud. This review covers the two billing products, how Secure and Community Cloud differ, what the docs say about data handling, and the costs that are easy to miss, such as idle storage and what happens when credits run out.',
+      'Runpod rents NVIDIA GPUs by the second, either as Pods (a GPU container you control) or as Serverless endpoints (workers that scale to zero). If you are comparing the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) for running open-weight models, Runpod publishes a wide GPU list, from the RTX 3090 up to the B300. Its pricing page, checked 2026-11-22, lists the RTX 4090 at $0.89 per hour on Secure Cloud and $0.34 per hour on Community Cloud. This review covers the two billing products, how Secure and Community Cloud differ, what the docs say about data handling, and the costs that are easy to miss, such as idle storage and what happens when credits run out.',
     metaDescription:
-      'RunPod review: Pods vs Serverless, Secure vs Community Cloud, per-second billing, RTX 4090 from $0.34/hr (RunPod pricing page, 2026-11-22), storage and data handling.',
+      'Runpod review: Pods vs Serverless, Secure vs Community Cloud, per-second billing, RTX 4090 from $0.34/hr (Runpod pricing page, 2026-11-22), storage and data handling.',
     twitterDescription:
-      'RunPod (2026): per-second GPU billing, Pods and Serverless, Secure vs Community Cloud. Checked prices, scorecard, and the costs that surprise first-time renters.',
+      'Runpod (2026): per-second GPU billing, Pods and Serverless, Secure vs Community Cloud. Checked prices, scorecard, and the costs that surprise first-time renters.',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'Developers and small teams renting cloud GPUs to run or fine-tune open-weight LLMs',
-    primaryTerm: 'RunPod review',
+    primaryTerm: 'Runpod review',
     targetKeywords: [
       'runpod review',
       'runpod pricing',
@@ -39,12 +39,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'is runpod worth it',
     ],
     leadAnswerBlock:
-      '**RunPod is a per-second GPU rental service with two products: Pods (a persistent GPU container) and Serverless (autoscaling workers that scale to zero); the pricing page, checked 2026-11-22, lists an RTX 4090 at $0.89/hr on Secure Cloud and $0.34/hr on Community Cloud.** PromptQuorum\'s assessment, built from RunPod\'s own pricing page and documentation rather than a hands-on lab test: 8.5/10 overall. Strengths are GPU range and billing flexibility; weak points are idle-storage charges, non-refundable prepaid credits, and Community Cloud, whose security the documentation pages reviewed (checked 2026-11-22) describe only as container isolation. → [Check RunPod GPU pricing](https://www.runpod.io/pricing)',
+      '**Runpod is a per-second GPU rental service with two products: Pods (a persistent GPU container) and Serverless (autoscaling workers that scale to zero); the pricing page, checked 2026-11-22, lists an RTX 4090 at $0.89/hr on Secure Cloud and $0.34/hr on Community Cloud.** PromptQuorum\'s assessment, built from Runpod\'s own pricing page and documentation rather than a hands-on lab test: 8.5/10 overall. Strengths are GPU range and billing flexibility; weak points are idle-storage charges, non-refundable prepaid credits, and Community Cloud, whose security the documentation pages reviewed (checked 2026-11-22) describe only as container isolation. → [Check Runpod GPU pricing](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       en: {
-        question: 'Is RunPod good for running open-weight LLMs?',
+        question: 'Is Runpod good for running open-weight LLMs?',
         answer:
-          'Yes for renting GPUs by the hour or second without a contract, with caveats on cost control and data sensitivity. Pods give you a GPU container for interactive work, fine-tuning, or a long-running server. Serverless runs workers that scale to zero and offers a documented vLLM worker with an OpenAI-compatible API. RunPod lists billing per second with no ingress or egress fees. Secure Cloud runs in T3/T4 data centers; Community Cloud connects individual compute providers that RunPod describes as vetted, at lower prices. Prices below are from RunPod\'s pricing page, checked 2026-11-22.',
+          'Yes for renting GPUs by the hour or second without a contract, with caveats on cost control and data sensitivity. Pods give you a GPU container for interactive work, fine-tuning, or a long-running server. Serverless runs workers that scale to zero and offers a documented vLLM worker with an OpenAI-compatible API. Runpod lists billing per second with no ingress or egress fees. Secure Cloud runs in T3/T4 data centers; Community Cloud connects individual compute providers that Runpod describes as vetted, at lower prices. Prices below are from Runpod\'s pricing page, checked 2026-11-22.',
         bullets: [
           'Pods: RTX 4090 at $0.89/hr (Secure Cloud) or $0.34/hr (Community Cloud)',
           'Serverless: 24 GB GPUs from $0.75/hr and H100 80 GB at $5.89/hr, scaling to zero when idle',
@@ -60,7 +60,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Scorecard', anchor: 'scorecard' },
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'Verdict', anchor: 'verdict' },
-      { label: 'How RunPod Works', anchor: 'how-it-works' },
+      { label: 'How Runpod Works', anchor: 'how-it-works' },
       { label: 'Pricing and Real Costs', anchor: 'pricing' },
       { label: 'Which Models Fit', anchor: 'inference-fit' },
       { label: 'What You Can Build', anchor: 'use-cases' },
@@ -72,7 +72,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'RunPod rents NVIDIA GPUs billed per second, as Pods for persistent work or Serverless endpoints that scale to zero, with Secure Cloud and lower-priced Community Cloud tiers.' },
+      { type: 'one-sentence', content: 'Runpod rents NVIDIA GPUs billed per second, as Pods for persistent work or Serverless endpoints that scale to zero, with Secure Cloud and lower-priced Community Cloud tiers.' },
       { type: 'plain-terms', content: 'Instead of buying a graphics card, you rent one over the internet and pay only for the seconds it runs. A Pod is a rented machine you log in to. Serverless is a rented machine that switches itself on when a request arrives and off when it is idle. The cheaper tier uses hardware owned by other people, so it suits non-sensitive work.' },
     ],
     sections: {
@@ -82,28 +82,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: 'Quick decision guide. PromptQuorum\'s verdict: a strong default for renting GPUs by the second, as long as you manage storage and credits actively.',
         items: [
-          '**Choose RunPod if:**',
+          '**Choose Runpod if:**',
           'You want per-second GPU billing with no contract',
           'You need a wide GPU choice, from 24 GB consumer cards to H100, H200 and B200',
           'You want an autoscaling inference endpoint that scales to zero',
           'You want a documented vLLM worker with an OpenAI-compatible API',
           'You can run non-sensitive workloads on Community Cloud, or pay for Secure Cloud',
-          '**Skip RunPod if:**',
+          '**Skip Runpod if:**',
           'You need refundable credits or invoiced billing at small volumes (credits are non-refundable)',
           'You need documented data-center locations per region (the docs name only "European data center regions")',
           'You process sensitive personal data and need Community Cloud security guarantees (the docs do not describe them)',
           'You only run a 7B model occasionally and a local GPU already covers it',
         ],
         affiliateLinks: [
-          { label: 'Check RunPod GPU pricing →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 from $0.34/hr (Community), $0.89/hr (Secure)' },
+          { label: 'Check Runpod GPU pricing →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 from $0.34/hr (Community), $0.89/hr (Secure)' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'RunPod Scorecard',
+        title: 'Runpod Scorecard',
         content:
-          '**PromptQuorum assessment, based on RunPod\'s own pricing page and documentation checked 2026-11-22 — not a hands-on lab test of the service.** Scores reflect fit for running or fine-tuning open-weight LLMs.',
+          '**PromptQuorum assessment, based on Runpod\'s own pricing page and documentation checked 2026-11-22 — not a hands-on lab test of the service.** Scores reflect fit for running or fine-tuning open-weight LLMs.',
         columns: ['Category', 'Score', 'Why'],
         rows: [
           { Category: 'Price', Score: '8/10', Why: 'Community Cloud and per-second billing are cheap; idle storage adds up' },
@@ -113,14 +113,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Category: 'Support and docs', Score: '8.5/10', Why: 'Detailed docs on billing, storage and Serverless' },
           { Category: 'Overall', Score: '8.5/10', Why: 'Flexible GPU rental; manage storage, credits and data sensitivity' },
         ],
-        note: 'These scores are PromptQuorum\'s editorial assessment derived from RunPod\'s published pricing and documentation (see "How We Evaluate" below). They are not the result of PromptQuorum running benchmarks or long-term tests on the service.',
+        note: 'These scores are PromptQuorum\'s editorial assessment derived from Runpod\'s published pricing and documentation (see "How We Evaluate" below). They are not the result of PromptQuorum running benchmarks or long-term tests on the service.',
       },
       tldr: {
         id: 'tldr',
         title: 'TL;DR',
         isTldr: true,
         items: [
-          'RunPod sells GPU time per second, in two products: Pods and Serverless (pricing page, checked 2026-11-22)',
+          'Runpod sells GPU time per second, in two products: Pods and Serverless (pricing page, checked 2026-11-22)',
           'RTX 4090: $0.89/hr Secure Cloud, $0.34/hr Community Cloud; H100 SXM: $4.39/hr Secure, $2.69/hr Community',
           'Serverless is priced per hour on the page, for example 24 GB GPUs at $0.75/hr and H100 80 GB at $5.89/hr',
           'Storage is separate: network storage $0.07/GB/month under 1 TB, volume disk $0.20/GB/month while idle',
@@ -131,30 +131,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: 'Verdict: Who Should Use RunPod',
+        title: 'Verdict: Who Should Use Runpod',
         content:
-          '**Use RunPod if you want to rent a specific GPU by the second, and you are willing to watch storage charges and your credit balance.** Its pricing page, checked 2026-11-22, lists GPUs from the RTX 3090 to the B300, and Community Cloud puts an RTX 4090 at $0.34/hr. For a one-off fine-tuning run or a weekend of testing, per-second billing means you pay for the minutes you use.\n\n**RunPod is not the right choice because it is cheapest on every line; it is the right choice when GPU variety, per-second billing and a documented serverless vLLM path matter more than a refund policy.** Credits are non-refundable, and the docs do not describe Community Cloud security, so keep sensitive data on Secure Cloud or off the platform.\n\nIf the main question is price against a peer-to-peer marketplace, read the [RunPod vs Vast.ai pricing comparison](/prompt-bites/runpod-vs-vastai-pricing) before topping up credits.',
+          '**Use Runpod if you want to rent a specific GPU by the second, and you are willing to watch storage charges and your credit balance.** Its pricing page, checked 2026-11-22, lists GPUs from the RTX 3090 to the B300, and Community Cloud puts an RTX 4090 at $0.34/hr. For a one-off fine-tuning run or a weekend of testing, per-second billing means you pay for the minutes you use.\n\n**Runpod is not the right choice because it is cheapest on every line; it is the right choice when GPU variety, per-second billing and a documented serverless vLLM path matter more than a refund policy.** Credits are non-refundable, and the docs do not describe Community Cloud security, so keep sensitive data on Secure Cloud or off the platform.\n\nIf the main question is price against a peer-to-peer marketplace, read the [Runpod vs Vast.ai pricing comparison](/prompt-bites/runpod-vs-vastai-pricing) before topping up credits.',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'How RunPod Works: Pods, Serverless and Cloud Tiers',
+        title: 'How Runpod Works: Pods, Serverless and Cloud Tiers',
         content:
-          '**RunPod has two compute products and two hardware tiers: Pods or Serverless, on Secure Cloud or Community Cloud.** Per the docs, Pods and Serverless workers each run in their own container with separation from other workloads, and both are billed by the second.',
+          '**Runpod has two compute products and two hardware tiers: Pods or Serverless, on Secure Cloud or Community Cloud.** Per the docs, Pods and Serverless workers each run in their own container with separation from other workloads, and both are billed by the second.',
         columns: ['Option', 'What it is'],
         rows: [
           { Option: 'Pod', 'What it is': 'GPU container you control; billed while it runs' },
           { Option: 'Serverless', 'What it is': 'Workers that scale to zero; billed while workers run' },
           { Option: 'Secure Cloud', 'What it is': 'T3/T4 data centers, aimed at production use' },
-          { Option: 'Community Cloud', 'What it is': 'Individual providers (RunPod: "vetted"), lower prices' },
+          { Option: 'Community Cloud', 'What it is': 'Individual providers (Runpod: "vetted"), lower prices' },
           { Option: 'Container disk', 'What it is': 'Temporary; lost when the Pod stops or is deleted' },
           { Option: 'Volume disk', 'What it is': 'Persists across stop/reboot; mounted at /workspace' },
           { Option: 'Network volume', 'What it is': 'Independent storage attachable to Pods or endpoints' },
         ],
         items: [
           '**Pods vs Serverless:** use a Pod for interactive work, fine-tuning and long-running servers; use Serverless when requests arrive in bursts and idle time should cost nothing.',
-          '**Cold starts:** a worker is billed during cold start and during its idle timeout. RunPod documents FlashBoot as retaining worker state after spin-down for faster revival; the docs give no timing numbers, and say it works best on endpoints with consistent traffic.',
+          '**Cold starts:** a worker is billed during cold start and during its idle timeout. Runpod documents FlashBoot as retaining worker state after spin-down for faster revival; the docs give no timing numbers, and say it works best on endpoints with consistent traffic.',
           '**Active workers:** the default is 0. Setting 1 or more removes cold starts but, per the docs, incurs charges continuously, including when there are no jobs. Defaults checked: idle timeout 5 seconds (console), max workers 3.',
-          '**vLLM on Serverless:** RunPod documents a vLLM worker deployable from the RunPod Hub, described as a drop-in replacement for the OpenAI API (change the endpoint URL and API key). Setup details are in the [RunPod vLLM worker docs](https://docs.runpod.io/serverless/vllm/overview). For background on the engine, see [vLLM explained](/power-local-llm/vllm-explained).',
+          '**vLLM on Serverless:** Runpod documents a vLLM worker deployable from the Runpod Hub, described as a drop-in replacement for the OpenAI API (change the endpoint URL and API key). Setup details are in the [Runpod vLLM worker docs](https://docs.runpod.io/serverless/vllm/overview). For background on the engine, see [vLLM explained](/power-local-llm/vllm-explained).',
           '**Network volume:** keeps model weights outside any single Pod, so you do not re-download them each time.',
         ],
       },
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Pricing and Real Costs',
         content:
-          '**Pods are priced per GPU per hour and billed per second; Community Cloud is lower than Secure Cloud on every GPU in the table.** All prices are USD from [RunPod\'s pricing page](https://www.runpod.io/pricing), checked 2026-11-22, and can change.',
+          '**Pods are priced per GPU per hour and billed per second; Community Cloud is lower than Secure Cloud on every GPU in the table.** All prices are USD from [Runpod\'s pricing page](https://www.runpod.io/pricing), checked 2026-11-22, and can change.',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { GPU: 'RTX 3090', Secure: '$0.50/hr', Community: '$0.22/hr' },
@@ -184,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'For hourly rates across providers, see [cloud GPU cost per hour](/prompt-bites/cloud-gpu-cost-per-hour).',
         ],
         affiliateLinks: [
-          { label: 'See RunPod Pod and Serverless prices →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'See Runpod Pod and Serverless prices →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -193,24 +193,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Which Models Fit Which GPU',
         content:
           '**A single 24 GB card covers models up to roughly 32B at Q4, and a 70B model at Q4 needs about 44 GB of VRAM, so it needs a 48 GB card or more.** Sizes come from PromptQuorum\'s [DeepSeek-R1 distill VRAM cheatsheet](/prompt-bites/deepseek-r1-distill-vram-cheatsheet) (Q4_K_M). Speed in tokens per second is not stated because it was not measured for this review.',
-        columns: ['Model size (Q4)', 'VRAM needed', 'RunPod GPU class'],
+        columns: ['Model size (Q4)', 'VRAM needed', 'Runpod GPU class'],
         rows: [
-          { 'Model size (Q4)': '7B–8B', 'VRAM needed': '~5.5–6 GB', 'RunPod GPU class': 'Any 16–24 GB card (A4000, L4, 3090)' },
-          { 'Model size (Q4)': '14B', 'VRAM needed': '~9.5 GB', 'RunPod GPU class': '16–24 GB card' },
-          { 'Model size (Q4)': '32B', 'VRAM needed': '~20.5 GB', 'RunPod GPU class': '24 GB card (4090, tight) or 32–48 GB' },
-          { 'Model size (Q4)': '70B', 'VRAM needed': '~44 GB', 'RunPod GPU class': '48 GB card (tight) or A100/H100 80 GB' },
+          { 'Model size (Q4)': '7B–8B', 'VRAM needed': '~5.5–6 GB', 'Runpod GPU class': 'Any 16–24 GB card (A4000, L4, 3090)' },
+          { 'Model size (Q4)': '14B', 'VRAM needed': '~9.5 GB', 'Runpod GPU class': '16–24 GB card' },
+          { 'Model size (Q4)': '32B', 'VRAM needed': '~20.5 GB', 'Runpod GPU class': '24 GB card (4090, tight) or 32–48 GB' },
+          { 'Model size (Q4)': '70B', 'VRAM needed': '~44 GB', 'Runpod GPU class': '48 GB card (tight) or A100/H100 80 GB' },
         ],
         items: [
           'PromptQuorum assessment: a 70B model at Q4 leaves little memory for context on a 48 GB card; an 80 GB card gives headroom for longer prompts.',
           'The Serverless table lists A100 and H100 at 80 GB and L40/L40S at 48 GB, so those are the entry points for 70B on endpoints.',
           'To check any other model, use the [VRAM guide for local LLMs](/local-llms/how-much-vram-local-llm). To compare renting with owning, use the [build vs rent cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
-          'On a Pod, you can install [Ollama](/local-llms/how-to-install-ollama) or vLLM yourself; PromptQuorum has not benchmarked either on RunPod hardware.',
+          'On a Pod, you can install [Ollama](/local-llms/how-to-install-ollama) or vLLM yourself; PromptQuorum has not benchmarked either on Runpod hardware.',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: 'What You Can Build With It',
-        content: '**RunPod suits work where you need a GPU for hours or days, or an endpoint that sits idle between bursts.**',
+        content: '**Runpod suits work where you need a GPU for hours or days, or an endpoint that sits idle between bursts.**',
         items: [
           '**Good fit:** fine-tuning runs, experiments with 7B–32B models, and batch jobs billed only while they run. See [best cloud GPU for fine-tuning under $1 per hour](/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
           '**Good fit:** an inference API on Serverless with the vLLM worker when traffic is bursty. For production-scale server choices, see [enterprise LLM inference servers](/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
@@ -222,22 +222,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: 'Risk and Trust',
         content:
-          '**Facts only, from RunPod\'s documentation checked 2026-11-22: payment is prepaid credit, Secure Cloud is hosted in T3/T4 data centers, and Community Cloud uses individual compute providers.** PromptQuorum has not audited RunPod or its hosts.',
+          '**Facts only, from Runpod\'s documentation checked 2026-11-22: payment is prepaid credit, Secure Cloud is hosted in T3/T4 data centers, and Community Cloud uses individual compute providers.** PromptQuorum has not audited Runpod or its hosts.',
         items: [
           '**Billing model:** prepaid credits; per-second billing for compute and storage; credits are non-refundable and cannot be withdrawn; auto-pay needs a saved card.',
-          '**Where hardware comes from:** Secure Cloud runs in T3/T4 data centers. Community Cloud connects individual compute providers to users through what RunPod calls a vetted, peer-to-peer system.',
+          '**Where hardware comes from:** Secure Cloud runs in T3/T4 data centers. Community Cloud connects individual compute providers to users through what Runpod calls a vetted, peer-to-peer system.',
           '**Isolation:** the docs say each Pod or worker runs in its own container with strict separation from other workloads.',
-          '**Host access:** RunPod\'s terms prohibit hosts from inspecting Pod or worker data; the docs do not say how this is technically enforced.',
-          '**Certifications:** the docs state that Secure Cloud infrastructure partners meet SOC 2, ISO 27001 and PCI DSS. This is attributed to the partners, not stated as RunPod\'s own certification. The docs do not describe Community Cloud security.',
-          '**GDPR:** the docs state GDPR compliance for data processed in European data center regions and list no specific locations. The privacy policy covers website data and says RunPod is headquartered in the United States.',
+          '**Host access:** Runpod\'s terms prohibit hosts from inspecting Pod or worker data; the docs do not say how this is technically enforced.',
+          '**Certifications:** the docs state that Secure Cloud infrastructure partners meet SOC 2, ISO 27001 and PCI DSS. This is attributed to the partners, not stated as Runpod\'s own certification. The docs do not describe Community Cloud security.',
+          '**GDPR:** the docs state GDPR compliance for data processed in European data center regions and list no specific locations. The privacy policy covers website data and says Runpod is headquartered in the United States.',
           '**Refunds and credits:** none beyond the non-refundable statement above; no savings-plan terms were found on the billing page.',
-          '**Practical rule (PromptQuorum assessment):** keep sensitive personal data off Community Cloud and review RunPod\'s data processing terms before using it for regulated data. This is not legal advice; whether a given use is lawful is for you and your data-protection adviser to decide.',
+          '**Practical rule (PromptQuorum assessment):** keep sensitive personal data off Community Cloud and review Runpod\'s data processing terms before using it for regulated data. This is not legal advice; whether a given use is lawful is for you and your data-protection adviser to decide.',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: 'Pros & Cons',
-        content: '**RunPod trades refund flexibility for GPU variety and per-second billing.** Balanced view below.',
+        content: '**Runpod trades refund flexibility for GPU variety and per-second billing.** Balanced view below.',
         items: [
           '**Pros**',
           'Per-second billing with no commitment and no ingress or egress fees',
@@ -259,15 +259,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Create an account on [runpod.io](https://www.runpod.io/), add prepaid credits, then pick a Pod template or deploy a Serverless endpoint.** Check the live prices before you commit; the figures here were checked 2026-11-22.',
         items: [
-          'Step 1: create a RunPod account and add credits (the docs say you can start with as little as $10; prepaid cards need $100 per transaction).',
+          'Step 1: create a Runpod account and add credits (the docs say you can start with as little as $10; prepaid cards need $100 per transaction).',
           'Step 2: decide Secure Cloud or Community Cloud based on data sensitivity, then pick a GPU from the model-fit table above.',
           'Step 3: attach a network volume if you want weights or checkpoints to survive a Pod being stopped or terminated.',
           'Step 4: set a low-balance email alert in billing, so a zero balance does not stop a Pod unexpectedly.',
-          'Step 5: for Serverless, deploy the vLLM worker from the RunPod Hub and keep active workers at 0 unless you need to remove cold starts.',
+          'Step 5: for Serverless, deploy the vLLM worker from the Runpod Hub and keep active workers at 0 unless you need to remove cold starts.',
         ],
         affiliateLinks: [
-          { label: 'Create a RunPod account →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'Check RunPod GPU pricing →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Create a Runpod account →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'Check Runpod GPU pricing →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -285,9 +285,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: 'How We Evaluate',
         content:
-          '**This review was not hands-on tested by PromptQuorum.** PromptQuorum did not rent GPUs, run benchmarks, or measure tokens per second or cold-start times for this page. It is built from RunPod\'s own pages, fetched 2026-11-22.',
+          '**This review was not hands-on tested by PromptQuorum.** PromptQuorum did not rent GPUs, run benchmarks, or measure tokens per second or cold-start times for this page. It is built from Runpod\'s own pages, fetched 2026-11-22.',
         items: [
-          '**Provider-stated:** prices, billing granularity, storage types, defaults and security statements from [RunPod pricing](https://www.runpod.io/pricing), [billing docs](https://docs.runpod.io/get-started/billing-information), [Pods overview](https://docs.runpod.io/pods/overview), [Serverless endpoint configuration](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [security and compliance docs](https://docs.runpod.io/references/security-and-compliance) and the [privacy policy](https://www.runpod.io/legal/privacy-policy).',
+          '**Provider-stated:** prices, billing granularity, storage types, defaults and security statements from [Runpod pricing](https://www.runpod.io/pricing), [billing docs](https://docs.runpod.io/get-started/billing-information), [Pods overview](https://docs.runpod.io/pods/overview), [Serverless endpoint configuration](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [security and compliance docs](https://docs.runpod.io/references/security-and-compliance) and the [privacy policy](https://www.runpod.io/legal/privacy-policy).',
           '**PromptQuorum assessment:** the scorecard, model-fit judgments and buy/skip advice, applied to the provider-stated facts above. VRAM sizes come from the PromptQuorum cheatsheet linked in the model-fit section.',
           '**Not verified:** data-center locations, Community Cloud security posture, per-second Serverless rates and cold-start timings.',
           'Criteria scored: price, reliability, ease of setup, GPU choice, support and docs.',
@@ -297,18 +297,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'What is RunPod?', a: 'RunPod is a cloud service that rents NVIDIA GPUs billed per second. It offers Pods (a GPU container you control) and Serverless (autoscaling workers that scale to zero), on Secure Cloud and Community Cloud tiers.' },
-          { q: 'How much does an RTX 4090 cost on RunPod?', a: 'The RunPod pricing page, checked 2026-11-22, lists the RTX 4090 at $0.89 per hour on Secure Cloud and $0.34 per hour on Community Cloud. Serverless lists 24 GB class GPUs separately; the 4090 is $1.34 per hour there. Prices can change, so check the live page.' },
-          { q: 'What is the difference between Secure Cloud and Community Cloud?', a: 'Per RunPod\'s docs, Secure Cloud runs in T3/T4 data centers aimed at production use, while Community Cloud connects individual compute providers to users through what RunPod describes as a vetted, peer-to-peer system at lower prices. The documentation pages reviewed give no Community Cloud security description beyond container isolation, and list no data-center locations, so keep sensitive data off it.' },
-          { q: 'How does RunPod bill?', a: 'Compute and storage are billed per second from prepaid credits, with no ingress or egress fees. The billing docs say you can start with as little as $10, prepaid cards must deposit at least $100 per transaction, and credits are non-refundable.' },
-          { q: 'What happens when my RunPod balance reaches zero?', a: 'Running Pods are stopped. A Pod with a network volume keeps its data; a Pod without one is terminated and its data cannot be recovered. Network volume storage keeps accruing while Pods are stopped, so set a low-balance alert.' },
-          { q: 'Does RunPod Serverless support vLLM?', a: 'Yes. RunPod documents a vLLM worker you can deploy from the RunPod Hub or customize from the worker-vllm repository. The docs describe it as a drop-in replacement for the OpenAI API: change the endpoint URL and API key.' },
-          { q: 'What does FlashBoot do?', a: 'The docs say FlashBoot reduces cold starts by retaining worker state after spin-down, allowing faster revival than a fresh boot. It works best on endpoints with consistent traffic. RunPod publishes no timing numbers, and PromptQuorum did not measure any.' },
+          { q: 'What is Runpod?', a: 'Runpod is a cloud service that rents NVIDIA GPUs billed per second. It offers Pods (a GPU container you control) and Serverless (autoscaling workers that scale to zero), on Secure Cloud and Community Cloud tiers.' },
+          { q: 'How much does an RTX 4090 cost on Runpod?', a: 'The Runpod pricing page, checked 2026-11-22, lists the RTX 4090 at $0.89 per hour on Secure Cloud and $0.34 per hour on Community Cloud. Serverless lists 24 GB class GPUs separately; the 4090 is $1.34 per hour there. Prices can change, so check the live page.' },
+          { q: 'What is the difference between Secure Cloud and Community Cloud?', a: 'Per Runpod\'s docs, Secure Cloud runs in T3/T4 data centers aimed at production use, while Community Cloud connects individual compute providers to users through what Runpod describes as a vetted, peer-to-peer system at lower prices. The documentation pages reviewed give no Community Cloud security description beyond container isolation, and list no data-center locations, so keep sensitive data off it.' },
+          { q: 'How does Runpod bill?', a: 'Compute and storage are billed per second from prepaid credits, with no ingress or egress fees. The billing docs say you can start with as little as $10, prepaid cards must deposit at least $100 per transaction, and credits are non-refundable.' },
+          { q: 'What happens when my Runpod balance reaches zero?', a: 'Running Pods are stopped. A Pod with a network volume keeps its data; a Pod without one is terminated and its data cannot be recovered. Network volume storage keeps accruing while Pods are stopped, so set a low-balance alert.' },
+          { q: 'Does Runpod Serverless support vLLM?', a: 'Yes. Runpod documents a vLLM worker you can deploy from the Runpod Hub or customize from the worker-vllm repository. The docs describe it as a drop-in replacement for the OpenAI API: change the endpoint URL and API key.' },
+          { q: 'What does FlashBoot do?', a: 'The docs say FlashBoot reduces cold starts by retaining worker state after spin-down, allowing faster revival than a fresh boot. It works best on endpoints with consistent traffic. Runpod publishes no timing numbers, and PromptQuorum did not measure any.' },
           { q: 'Do active workers cost money when idle?', a: 'Yes. The docs say active workers incur charges continuously, including when they have no jobs. The default is 0 active workers; setting 1 or more removes cold starts but adds a constant cost.' },
-          { q: 'Is RunPod storage free?', a: 'No. The pricing page lists container disk at $0.10 per GB per month, volume disk at $0.10 while running and $0.20 while idle, and network storage at $0.07 per GB per month under 1 TB, $0.05 above, as checked 2026-11-22.' },
-          { q: 'Can RunPod run a 70B model?', a: 'Yes, on a card with enough memory. A 70B model at Q4 needs about 44 GB of VRAM per PromptQuorum\'s cheatsheet, so use a 48 GB card (tight) or an 80 GB A100 or H100. Speed was not measured for this review.' },
-          { q: 'What does RunPod\'s documentation say about GDPR?', a: 'RunPod\'s security and compliance page states GDPR compliance for data processed in European data center regions, without listing locations. PromptQuorum has not audited this; review the data processing terms before using personal data. Whether your use is compliant depends on your own lawful basis, a data processing agreement and any transfer mechanism, because RunPod is headquartered in the United States.' },
-          { q: 'Can I get a refund for unused RunPod credits?', a: 'The billing docs say credits are non-refundable, cannot be withdrawn once deposited, and can only be used for RunPod services. Add only what you expect to use.' },
+          { q: 'Is Runpod storage free?', a: 'No. The pricing page lists container disk at $0.10 per GB per month, volume disk at $0.10 while running and $0.20 while idle, and network storage at $0.07 per GB per month under 1 TB, $0.05 above, as checked 2026-11-22.' },
+          { q: 'Can Runpod run a 70B model?', a: 'Yes, on a card with enough memory. A 70B model at Q4 needs about 44 GB of VRAM per PromptQuorum\'s cheatsheet, so use a 48 GB card (tight) or an 80 GB A100 or H100. Speed was not measured for this review.' },
+          { q: 'What does Runpod\'s documentation say about GDPR?', a: 'Runpod\'s security and compliance page states GDPR compliance for data processed in European data center regions, without listing locations. PromptQuorum has not audited this; review the data processing terms before using personal data. Whether your use is compliant depends on your own lawful basis, a data processing agreement and any transfer mechanism, because Runpod is headquartered in the United States.' },
+          { q: 'Can I get a refund for unused Runpod credits?', a: 'The billing docs say credits are non-refundable, cannot be withdrawn once deposited, and can only be used for Runpod services. Add only what you expect to use.' },
         ],
       },
       relatedReading: {
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Best Cloud GPU Providers](/power-local-llm/best-cloud-gpu-providers): the hub this review belongs to',
           '[Vast.ai Review](/power-local-llm/vast-ai-review): the marketplace alternative',
           '[Clore.ai Review](/power-local-llm/clore-ai-review): the crypto-denominated marketplace',
-          '[RunPod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing): head-to-head rates',
+          '[Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing): head-to-head rates',
           '[Cloud GPU Cost Per Hour](/prompt-bites/cloud-gpu-cost-per-hour): rates across providers',
           '[Build vs Rent Cost Calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026): when owning wins',
           '[How Much VRAM for a Local LLM](/local-llms/how-much-vram-local-llm): size your GPU',
@@ -330,9 +330,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'RunPod Review (2026): Pods, Serverless and Real Costs',
+      name: 'Runpod Review (2026): Pods, Serverless and Real Costs',
       reviewBody:
-        'RunPod rents NVIDIA GPUs billed per second, as Pods or Serverless endpoints, on Secure Cloud and Community Cloud. Its pricing page, checked 2026-11-22, lists an RTX 4090 at $0.89/hr (Secure) and $0.34/hr (Community). Credits are prepaid and non-refundable. PromptQuorum\'s assessment scores it 8.5/10 overall based on RunPod\'s own pricing page and documentation, not a hands-on test.',
+        'Runpod rents NVIDIA GPUs billed per second, as Pods or Serverless endpoints, on Secure Cloud and Community Cloud. Its pricing page, checked 2026-11-22, lists an RTX 4090 at $0.89/hr (Secure) and $0.34/hr (Community). Credits are prepaid and non-refundable. PromptQuorum\'s assessment scores it 8.5/10 overall based on Runpod\'s own pricing page and documentation, not a hands-on test.',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -345,10 +345,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: 'Cloud GPU rental',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'Per-second GPU rental with Pods and Serverless endpoints on Secure Cloud and Community Cloud.',
       },
     },
@@ -366,18 +366,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-de.webp',
     affiliateDisclosure: true,
-    title: 'RunPod Review (2026): Pods, Serverless und die echten Kosten',
-    seoTitle: 'RunPod Review 2026: Pods, Serverless und echte Kosten',
+    title: 'Runpod Review (2026): Pods, Serverless und die echten Kosten',
+    seoTitle: 'Runpod Review 2026: Pods, Serverless und echte Kosten',
     intro:
-      'RunPod vermietet NVIDIA-GPUs sekundengenau, entweder als Pods (ein GPU-Container, den Sie selbst steuern) oder als Serverless-Endpoints (Worker, die auf null herunterskalieren). Wenn Sie die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) für den Betrieb von Open-Weight-Modellen vergleichen: RunPod veröffentlicht eine breite GPU-Liste, von der RTX 3090 bis zur B300. Die Preisseite, geprüft am 2026-11-22, nennt für die RTX 4090 0,89 US-Dollar pro Stunde in der Secure Cloud und 0,34 US-Dollar pro Stunde in der Community Cloud. Diese Rezension behandelt die beiden Abrechnungsprodukte, den Unterschied zwischen Secure und Community Cloud, die Angaben der Dokumentation zum Umgang mit Daten und die leicht übersehenen Kosten, etwa für ungenutzten Speicher und das Verhalten bei aufgebrauchtem Guthaben.',
+      'Runpod vermietet NVIDIA-GPUs sekundengenau, entweder als Pods (ein GPU-Container, den Sie selbst steuern) oder als Serverless-Endpoints (Worker, die auf null herunterskalieren). Wenn Sie die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) für den Betrieb von Open-Weight-Modellen vergleichen: Runpod veröffentlicht eine breite GPU-Liste, von der RTX 3090 bis zur B300. Die Preisseite, geprüft am 2026-11-22, nennt für die RTX 4090 0,89 US-Dollar pro Stunde in der Secure Cloud und 0,34 US-Dollar pro Stunde in der Community Cloud. Diese Rezension behandelt die beiden Abrechnungsprodukte, den Unterschied zwischen Secure und Community Cloud, die Angaben der Dokumentation zum Umgang mit Daten und die leicht übersehenen Kosten, etwa für ungenutzten Speicher und das Verhalten bei aufgebrauchtem Guthaben.',
     metaDescription:
-      'RunPod Review: Pods vs. Serverless, Secure vs. Community Cloud, Abrechnung pro Sekunde, RTX 4090 ab 0,34 $/Std. (RunPod-Preisseite, 2026-11-22), Speicher und Datenumgang.',
+      'Runpod Review: Pods vs. Serverless, Secure vs. Community Cloud, Abrechnung pro Sekunde, RTX 4090 ab 0,34 $/Std. (Runpod-Preisseite, 2026-11-22), Speicher und Datenumgang.',
     twitterDescription:
-      'RunPod (2026): GPU-Abrechnung pro Sekunde, Pods und Serverless, Secure vs. Community Cloud. Geprüfte Preise, Scorecard und die Kosten, die Erstmieter überraschen.',
+      'Runpod (2026): GPU-Abrechnung pro Sekunde, Pods und Serverless, Secure vs. Community Cloud. Geprüfte Preise, Scorecard und die Kosten, die Erstmieter überraschen.',
     readTime: '10 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler und kleine Teams, die Cloud-GPUs mieten, um Open-Weight-LLMs zu betreiben oder zu feintunen',
-    primaryTerm: 'RunPod Review',
+    primaryTerm: 'Runpod Review',
     targetKeywords: [
       'runpod review',
       'runpod preise',
@@ -388,12 +388,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lohnt sich runpod',
     ],
     leadAnswerBlock:
-      '**RunPod ist ein sekundengenauer GPU-Mietservice mit zwei Produkten: Pods (ein dauerhafter GPU-Container) und Serverless (autoskalierende Worker, die auf null herunterskalieren); die Preisseite, geprüft am 2026-11-22, nennt für eine RTX 4090 0,89 $/Std. in der Secure Cloud und 0,34 $/Std. in der Community Cloud.** Einschätzung von PromptQuorum, erstellt aus RunPods eigener Preisseite und Dokumentation statt aus einem praktischen Labortest: 8,5/10 insgesamt. Stärken sind die GPU-Auswahl und die flexible Abrechnung; Schwächen sind Gebühren für ungenutzten Speicher, nicht erstattbares Prepaid-Guthaben und die Community Cloud, zu der die geprüften Dokumentationsseiten (geprüft am 2026-11-22) über die Container-Isolierung hinaus keine Sicherheitsbeschreibung enthalten. → [RunPod-GPU-Preise prüfen](https://www.runpod.io/pricing)',
+      '**Runpod ist ein sekundengenauer GPU-Mietservice mit zwei Produkten: Pods (ein dauerhafter GPU-Container) und Serverless (autoskalierende Worker, die auf null herunterskalieren); die Preisseite, geprüft am 2026-11-22, nennt für eine RTX 4090 0,89 $/Std. in der Secure Cloud und 0,34 $/Std. in der Community Cloud.** Einschätzung von PromptQuorum, erstellt aus Runpods eigener Preisseite und Dokumentation statt aus einem praktischen Labortest: 8,5/10 insgesamt. Stärken sind die GPU-Auswahl und die flexible Abrechnung; Schwächen sind Gebühren für ungenutzten Speicher, nicht erstattbares Prepaid-Guthaben und die Community Cloud, zu der die geprüften Dokumentationsseiten (geprüft am 2026-11-22) über die Container-Isolierung hinaus keine Sicherheitsbeschreibung enthalten. → [Runpod-GPU-Preise prüfen](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       de: {
-        question: 'Eignet sich RunPod für den Betrieb von Open-Weight-LLMs?',
+        question: 'Eignet sich Runpod für den Betrieb von Open-Weight-LLMs?',
         answer:
-          'Ja, um GPUs ohne Vertrag stundenweise oder sekundengenau zu mieten, mit Einschränkungen bei Kostenkontrolle und Datensensibilität. Pods geben Ihnen einen GPU-Container für interaktive Arbeit, Fine-Tuning oder einen dauerhaft laufenden Server. Serverless führt Worker aus, die auf null herunterskalieren, und bietet einen dokumentierten vLLM-Worker mit OpenAI-kompatibler API. RunPod nennt Abrechnung pro Sekunde ohne Ingress- oder Egress-Gebühren. Die Secure Cloud läuft in T3/T4-Rechenzentren; die Community Cloud verbindet einzelne Compute-Anbieter, die RunPod als geprüft beschreibt, zu niedrigeren Preisen. Die Preise unten stammen von RunPods Preisseite, geprüft am 2026-11-22.',
+          'Ja, um GPUs ohne Vertrag stundenweise oder sekundengenau zu mieten, mit Einschränkungen bei Kostenkontrolle und Datensensibilität. Pods geben Ihnen einen GPU-Container für interaktive Arbeit, Fine-Tuning oder einen dauerhaft laufenden Server. Serverless führt Worker aus, die auf null herunterskalieren, und bietet einen dokumentierten vLLM-Worker mit OpenAI-kompatibler API. Runpod nennt Abrechnung pro Sekunde ohne Ingress- oder Egress-Gebühren. Die Secure Cloud läuft in T3/T4-Rechenzentren; die Community Cloud verbindet einzelne Compute-Anbieter, die Runpod als geprüft beschreibt, zu niedrigeren Preisen. Die Preise unten stammen von Runpods Preisseite, geprüft am 2026-11-22.',
         bullets: [
           'Pods: RTX 4090 für 0,89 $/Std. (Secure Cloud) oder 0,34 $/Std. (Community Cloud)',
           'Serverless: 24-GB-GPUs ab 0,75 $/Std. und H100 80 GB für 5,89 $/Std., skaliert bei Leerlauf auf null',
@@ -409,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Scorecard', anchor: 'scorecard' },
       { label: 'Zusammenfassung', anchor: 'tldr' },
       { label: 'Fazit', anchor: 'verdict' },
-      { label: 'So funktioniert RunPod', anchor: 'how-it-works' },
+      { label: 'So funktioniert Runpod', anchor: 'how-it-works' },
       { label: 'Preise und echte Kosten', anchor: 'pricing' },
       { label: 'Welche Modelle passen', anchor: 'inference-fit' },
       { label: 'Was Sie damit bauen können', anchor: 'use-cases' },
@@ -421,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'RunPod vermietet NVIDIA-GPUs mit sekundengenauer Abrechnung, als Pods für dauerhafte Arbeit oder als Serverless-Endpoints, die auf null herunterskalieren, mit Secure Cloud und der günstigeren Community Cloud.' },
+      { type: 'one-sentence', content: 'Runpod vermietet NVIDIA-GPUs mit sekundengenauer Abrechnung, als Pods für dauerhafte Arbeit oder als Serverless-Endpoints, die auf null herunterskalieren, mit Secure Cloud und der günstigeren Community Cloud.' },
       { type: 'plain-terms', content: 'Statt eine Grafikkarte zu kaufen, mieten Sie eine über das Internet und zahlen nur für die Sekunden, in denen sie läuft. Ein Pod ist eine gemietete Maschine, auf die Sie sich einloggen. Serverless ist eine gemietete Maschine, die sich bei einer Anfrage selbst einschaltet und im Leerlauf wieder ausschaltet. Die günstigere Stufe nutzt Hardware, die anderen Personen gehört, und eignet sich daher für nicht sensible Arbeit.' },
     ],
     sections: {
@@ -431,28 +431,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: 'Kurzer Entscheidungsleitfaden. Das Urteil von PromptQuorum: eine starke Standardwahl, um GPUs sekundengenau zu mieten, solange Sie Speicher und Guthaben aktiv im Blick behalten.',
         items: [
-          '**RunPod wählen, wenn:**',
+          '**Runpod wählen, wenn:**',
           'Sie GPU-Abrechnung pro Sekunde ohne Vertrag wünschen',
           'Sie eine breite GPU-Auswahl brauchen, von Consumer-Karten mit 24 GB bis H100, H200 und B200',
           'Sie einen autoskalierenden Inferenz-Endpoint wollen, der auf null herunterskaliert',
           'Sie einen dokumentierten vLLM-Worker mit OpenAI-kompatibler API wollen',
           'Sie nicht sensible Workloads in der Community Cloud betreiben oder die Secure Cloud bezahlen können',
-          '**RunPod überspringen, wenn:**',
+          '**Runpod überspringen, wenn:**',
           'Sie bei kleinen Volumen erstattbares Guthaben oder Rechnungsstellung brauchen (Guthaben ist nicht erstattbar)',
           'Sie dokumentierte Rechenzentrumsstandorte pro Region brauchen (die Dokumentation nennt nur „europäische Rechenzentrumsregionen“)',
           'Sie sensible personenbezogene Daten verarbeiten und Sicherheitszusagen für die Community Cloud brauchen (die Dokumentation beschreibt keine)',
           'Sie nur gelegentlich ein 7B-Modell betreiben und eine lokale GPU das bereits abdeckt',
         ],
         affiliateLinks: [
-          { label: 'RunPod-GPU-Preise prüfen →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 ab 0,34 $/Std. (Community), 0,89 $/Std. (Secure)' },
+          { label: 'Runpod-GPU-Preise prüfen →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 ab 0,34 $/Std. (Community), 0,89 $/Std. (Secure)' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'RunPod-Scorecard',
+        title: 'Runpod-Scorecard',
         content:
-          '**Einschätzung von PromptQuorum auf Basis von RunPods eigener Preisseite und Dokumentation, geprüft am 2026-11-22 — kein praktischer Labortest des Dienstes.** Die Bewertungen spiegeln die Eignung für den Betrieb oder das Fine-Tuning von Open-Weight-LLMs wider.',
+          '**Einschätzung von PromptQuorum auf Basis von Runpods eigener Preisseite und Dokumentation, geprüft am 2026-11-22 — kein praktischer Labortest des Dienstes.** Die Bewertungen spiegeln die Eignung für den Betrieb oder das Fine-Tuning von Open-Weight-LLMs wider.',
         columns: ['Kategorie', 'Bewertung', 'Begründung'],
         rows: [
           { Kategorie: 'Preis', Bewertung: '8/10', Begründung: 'Günstig pro Sekunde; Leerlaufspeicher summiert sich' },
@@ -462,14 +462,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Kategorie: 'Support und Doku', Bewertung: '8,5/10', Begründung: 'Ausführliche Doku zu Abrechnung, Speicher und Serverless' },
           { Kategorie: 'Gesamt', Bewertung: '8,5/10', Begründung: 'Flexible Miete; Speicher, Guthaben, Daten im Blick' },
         ],
-        note: 'Diese Bewertungen sind die redaktionelle Einschätzung von PromptQuorum, abgeleitet aus RunPods veröffentlichten Preisen und der Dokumentation (siehe „Wie wir bewerten“ unten). Sie sind nicht das Ergebnis von Benchmarks oder Langzeittests, die PromptQuorum mit dem Dienst durchgeführt hat.',
+        note: 'Diese Bewertungen sind die redaktionelle Einschätzung von PromptQuorum, abgeleitet aus Runpods veröffentlichten Preisen und der Dokumentation (siehe „Wie wir bewerten“ unten). Sie sind nicht das Ergebnis von Benchmarks oder Langzeittests, die PromptQuorum mit dem Dienst durchgeführt hat.',
       },
       tldr: {
         id: 'tldr',
         title: 'Zusammenfassung',
         isTldr: true,
         items: [
-          'RunPod verkauft GPU-Zeit pro Sekunde, in zwei Produkten: Pods und Serverless (Preisseite, geprüft am 2026-11-22)',
+          'Runpod verkauft GPU-Zeit pro Sekunde, in zwei Produkten: Pods und Serverless (Preisseite, geprüft am 2026-11-22)',
           'RTX 4090: 0,89 $/Std. Secure Cloud, 0,34 $/Std. Community Cloud; H100 SXM: 4,39 $/Std. Secure, 2,69 $/Std. Community',
           'Serverless wird auf der Seite pro Stunde ausgewiesen, zum Beispiel 24-GB-GPUs für 0,75 $/Std. und H100 80 GB für 5,89 $/Std.',
           'Speicher kommt separat dazu: Netzwerkspeicher 0,07 $/GB/Monat unter 1 TB, Volume-Disk 0,20 $/GB/Monat im Leerlauf',
@@ -480,30 +480,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: 'Fazit: Für wen sich RunPod eignet',
+        title: 'Fazit: Für wen sich Runpod eignet',
         content:
-          '**Nutzen Sie RunPod, wenn Sie eine bestimmte GPU sekundengenau mieten möchten und bereit sind, Speichergebühren und Ihr Guthaben im Auge zu behalten.** Die Preisseite, geprüft am 2026-11-22, listet GPUs von der RTX 3090 bis zur B300, und die Community Cloud setzt eine RTX 4090 bei 0,34 $/Std. an. Für einen einmaligen Fine-Tuning-Lauf oder ein Test-Wochenende bedeutet die Abrechnung pro Sekunde, dass Sie nur die genutzten Minuten bezahlen.\n\n**RunPod ist nicht deshalb die richtige Wahl, weil es in jeder Zeile am günstigsten wäre; es ist die richtige Wahl, wenn GPU-Vielfalt, Abrechnung pro Sekunde und ein dokumentierter Serverless-vLLM-Pfad wichtiger sind als eine Erstattungsregel.** Guthaben ist nicht erstattbar, und die Dokumentation beschreibt die Sicherheit der Community Cloud nicht; halten Sie sensible Daten daher in der Secure Cloud oder ganz von der Plattform fern.\n\nWenn die Hauptfrage der Preis gegenüber einem Peer-to-Peer-Marktplatz ist, lesen Sie vor dem Aufladen den [Preisvergleich RunPod vs. Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Nutzen Sie Runpod, wenn Sie eine bestimmte GPU sekundengenau mieten möchten und bereit sind, Speichergebühren und Ihr Guthaben im Auge zu behalten.** Die Preisseite, geprüft am 2026-11-22, listet GPUs von der RTX 3090 bis zur B300, und die Community Cloud setzt eine RTX 4090 bei 0,34 $/Std. an. Für einen einmaligen Fine-Tuning-Lauf oder ein Test-Wochenende bedeutet die Abrechnung pro Sekunde, dass Sie nur die genutzten Minuten bezahlen.\n\n**Runpod ist nicht deshalb die richtige Wahl, weil es in jeder Zeile am günstigsten wäre; es ist die richtige Wahl, wenn GPU-Vielfalt, Abrechnung pro Sekunde und ein dokumentierter Serverless-vLLM-Pfad wichtiger sind als eine Erstattungsregel.** Guthaben ist nicht erstattbar, und die Dokumentation beschreibt die Sicherheit der Community Cloud nicht; halten Sie sensible Daten daher in der Secure Cloud oder ganz von der Plattform fern.\n\nWenn die Hauptfrage der Preis gegenüber einem Peer-to-Peer-Marktplatz ist, lesen Sie vor dem Aufladen den [Preisvergleich Runpod vs. Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'So funktioniert RunPod: Pods, Serverless und Cloud-Stufen',
+        title: 'So funktioniert Runpod: Pods, Serverless und Cloud-Stufen',
         content:
-          '**RunPod hat zwei Compute-Produkte und zwei Hardwarestufen: Pods oder Serverless, in der Secure Cloud oder der Community Cloud.** Laut Dokumentation läuft jeder Pod und jeder Serverless-Worker in einem eigenen Container mit Trennung von anderen Workloads, und beide werden sekundengenau abgerechnet.',
+          '**Runpod hat zwei Compute-Produkte und zwei Hardwarestufen: Pods oder Serverless, in der Secure Cloud oder der Community Cloud.** Laut Dokumentation läuft jeder Pod und jeder Serverless-Worker in einem eigenen Container mit Trennung von anderen Workloads, und beide werden sekundengenau abgerechnet.',
         columns: ['Option', 'Was es ist'],
         rows: [
           { Option: 'Pod', 'Was es ist': 'GPU-Container unter Ihrer Kontrolle; Laufzeit abgerechnet' },
           { Option: 'Serverless', 'Was es ist': 'Worker skalieren auf null; Abrechnung bei Laufzeit' },
           { Option: 'Secure Cloud', 'Was es ist': 'T3/T4-Rechenzentren, auf Produktionseinsatz ausgelegt' },
-          { Option: 'Community Cloud', 'Was es ist': 'Einzelne Anbieter (RunPod: „geprüft“), niedrigere Preise' },
+          { Option: 'Community Cloud', 'Was es ist': 'Einzelne Anbieter (Runpod: „geprüft“), niedrigere Preise' },
           { Option: 'Container-Disk', 'Was es ist': 'Temporär; weg, wenn der Pod stoppt oder gelöscht wird' },
           { Option: 'Volume-Disk', 'Was es ist': 'Bleibt bei Stopp/Neustart; eingebunden unter /workspace' },
           { Option: 'Netzwerk-Volume', 'Was es ist': 'Unabhängiger Speicher, an Pods oder Endpoints anhängbar' },
         ],
         items: [
           '**Pods vs. Serverless:** Nutzen Sie einen Pod für interaktive Arbeit, Fine-Tuning und dauerhaft laufende Server; nutzen Sie Serverless, wenn Anfragen schubweise eintreffen und Leerlauf nichts kosten soll.',
-          '**Kaltstarts:** Ein Worker wird während des Kaltstarts und während seines Leerlauf-Timeouts abgerechnet. RunPod dokumentiert FlashBoot als Verfahren, das den Worker-Zustand nach dem Herunterfahren behält, um schneller wieder zu starten; die Dokumentation nennt keine Zeitwerte und sagt, es funktioniere am besten bei Endpoints mit gleichmäßigem Traffic.',
+          '**Kaltstarts:** Ein Worker wird während des Kaltstarts und während seines Leerlauf-Timeouts abgerechnet. Runpod dokumentiert FlashBoot als Verfahren, das den Worker-Zustand nach dem Herunterfahren behält, um schneller wieder zu starten; die Dokumentation nennt keine Zeitwerte und sagt, es funktioniere am besten bei Endpoints mit gleichmäßigem Traffic.',
           '**Aktive Worker:** Der Standard ist 0. Ein Wert ab 1 beseitigt Kaltstarts, verursacht laut Dokumentation aber dauerhaft Kosten, auch wenn keine Jobs anliegen. Geprüfte Standardwerte: Leerlauf-Timeout 5 Sekunden (Konsole), maximal 3 Worker.',
-          '**vLLM auf Serverless:** RunPod dokumentiert einen vLLM-Worker, der sich über den RunPod Hub bereitstellen lässt und als Drop-in-Ersatz für die OpenAI-API beschrieben wird (Endpoint-URL und API-Schlüssel ändern). Einrichtungsdetails stehen in der [RunPod-vLLM-Worker-Dokumentation](https://docs.runpod.io/serverless/vllm/overview). Hintergründe zur Engine finden Sie unter [vLLM erklärt](/de/power-local-llm/vllm-explained).',
+          '**vLLM auf Serverless:** Runpod dokumentiert einen vLLM-Worker, der sich über den Runpod Hub bereitstellen lässt und als Drop-in-Ersatz für die OpenAI-API beschrieben wird (Endpoint-URL und API-Schlüssel ändern). Einrichtungsdetails stehen in der [Runpod-vLLM-Worker-Dokumentation](https://docs.runpod.io/serverless/vllm/overview). Hintergründe zur Engine finden Sie unter [vLLM erklärt](/de/power-local-llm/vllm-explained).',
           '**Netzwerk-Volume:** Hält Modellgewichte außerhalb eines einzelnen Pods, sodass Sie sie nicht jedes Mal neu herunterladen müssen.',
         ],
       },
@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Preise und echte Kosten',
         content:
-          '**Pods werden pro GPU und Stunde bepreist und sekundengenau abgerechnet; die Community Cloud ist bei jeder GPU der Tabelle günstiger als die Secure Cloud.** Alle Preise sind in US-Dollar von [RunPods Preisseite](https://www.runpod.io/pricing), geprüft am 2026-11-22, und können sich ändern.',
+          '**Pods werden pro GPU und Stunde bepreist und sekundengenau abgerechnet; die Community Cloud ist bei jeder GPU der Tabelle günstiger als die Secure Cloud.** Alle Preise sind in US-Dollar von [Runpods Preisseite](https://www.runpod.io/pricing), geprüft am 2026-11-22, und können sich ändern.',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { GPU: 'RTX 3090', Secure: '0,50 $/Std.', Community: '0,22 $/Std.' },
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stundenpreise verschiedener Anbieter finden Sie unter [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour).',
         ],
         affiliateLinks: [
-          { label: 'RunPod-Preise für Pod und Serverless ansehen →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Runpod-Preise für Pod und Serverless ansehen →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -542,24 +542,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Welches Modell auf welche GPU passt',
         content:
           '**Eine einzelne 24-GB-Karte deckt Modelle bis etwa 32B mit Q4 ab, und ein 70B-Modell mit Q4 braucht rund 44 GB VRAM, also eine 48-GB-Karte oder mehr.** Die Größen stammen aus dem [VRAM-Spickzettel für DeepSeek-R1-Distill](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) von PromptQuorum (Q4_K_M). Die Geschwindigkeit in Tokens pro Sekunde wird nicht genannt, weil sie für diese Rezension nicht gemessen wurde.',
-        columns: ['Modellgröße (Q4)', 'Benötigter VRAM', 'RunPod-GPU-Klasse'],
+        columns: ['Modellgröße (Q4)', 'Benötigter VRAM', 'Runpod-GPU-Klasse'],
         rows: [
-          { 'Modellgröße (Q4)': '7B–8B', 'Benötigter VRAM': '~5,5–6 GB', 'RunPod-GPU-Klasse': 'Jede 16–24-GB-Karte (A4000, L4, 3090)' },
-          { 'Modellgröße (Q4)': '14B', 'Benötigter VRAM': '~9,5 GB', 'RunPod-GPU-Klasse': '16–24-GB-Karte' },
-          { 'Modellgröße (Q4)': '32B', 'Benötigter VRAM': '~20,5 GB', 'RunPod-GPU-Klasse': '24-GB-Karte (4090, knapp) oder 32–48 GB' },
-          { 'Modellgröße (Q4)': '70B', 'Benötigter VRAM': '~44 GB', 'RunPod-GPU-Klasse': '48-GB-Karte (knapp) oder A100/H100 80 GB' },
+          { 'Modellgröße (Q4)': '7B–8B', 'Benötigter VRAM': '~5,5–6 GB', 'Runpod-GPU-Klasse': 'Jede 16–24-GB-Karte (A4000, L4, 3090)' },
+          { 'Modellgröße (Q4)': '14B', 'Benötigter VRAM': '~9,5 GB', 'Runpod-GPU-Klasse': '16–24-GB-Karte' },
+          { 'Modellgröße (Q4)': '32B', 'Benötigter VRAM': '~20,5 GB', 'Runpod-GPU-Klasse': '24-GB-Karte (4090, knapp) oder 32–48 GB' },
+          { 'Modellgröße (Q4)': '70B', 'Benötigter VRAM': '~44 GB', 'Runpod-GPU-Klasse': '48-GB-Karte (knapp) oder A100/H100 80 GB' },
         ],
         items: [
           'Einschätzung von PromptQuorum: Ein 70B-Modell mit Q4 lässt auf einer 48-GB-Karte wenig Speicher für den Kontext; eine 80-GB-Karte bietet Spielraum für längere Prompts.',
           'Die Serverless-Tabelle nennt A100 und H100 mit 80 GB sowie L40/L40S mit 48 GB; das sind die Einstiegspunkte für 70B auf Endpoints.',
           'Um ein anderes Modell zu prüfen, nutzen Sie den [VRAM-Leitfaden für lokale LLMs](/de/local-llms/how-much-vram-local-llm). Für den Vergleich zwischen Mieten und Besitzen dient der [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
-          'Auf einem Pod können Sie [Ollama](/de/local-llms/how-to-install-ollama) oder vLLM selbst installieren; PromptQuorum hat keines von beiden auf RunPod-Hardware gebenchmarkt.',
+          'Auf einem Pod können Sie [Ollama](/de/local-llms/how-to-install-ollama) oder vLLM selbst installieren; PromptQuorum hat keines von beiden auf Runpod-Hardware gebenchmarkt.',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: 'Was Sie damit bauen können',
-        content: '**RunPod eignet sich für Arbeit, bei der Sie eine GPU für Stunden oder Tage brauchen, oder für einen Endpoint, der zwischen Lastspitzen ungenutzt bleibt.**',
+        content: '**Runpod eignet sich für Arbeit, bei der Sie eine GPU für Stunden oder Tage brauchen, oder für einen Endpoint, der zwischen Lastspitzen ungenutzt bleibt.**',
         items: [
           '**Gut geeignet:** Fine-Tuning-Läufe, Experimente mit 7B–32B-Modellen und Batch-Jobs, die nur während der Laufzeit abgerechnet werden. Siehe [beste Cloud-GPU für Fine-Tuning unter 1 Dollar pro Stunde](/de/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
           '**Gut geeignet:** eine Inferenz-API auf Serverless mit dem vLLM-Worker bei schwankendem Traffic. Zur Serverwahl im Produktionsmaßstab siehe [Enterprise-LLM-Inferenzserver](/de/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
@@ -571,22 +571,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: 'Risiko und Vertrauen',
         content:
-          '**Nur Fakten, aus RunPods Dokumentation, geprüft am 2026-11-22: Bezahlt wird mit Prepaid-Guthaben, die Secure Cloud wird in T3/T4-Rechenzentren betrieben, und die Community Cloud nutzt einzelne Compute-Anbieter.** PromptQuorum hat weder RunPod noch dessen Hosts geprüft.',
+          '**Nur Fakten, aus Runpods Dokumentation, geprüft am 2026-11-22: Bezahlt wird mit Prepaid-Guthaben, die Secure Cloud wird in T3/T4-Rechenzentren betrieben, und die Community Cloud nutzt einzelne Compute-Anbieter.** PromptQuorum hat weder Runpod noch dessen Hosts geprüft.',
         items: [
           '**Abrechnungsmodell:** Prepaid-Guthaben; Abrechnung von Compute und Speicher pro Sekunde; Guthaben ist nicht erstattbar und nicht auszahlbar; Auto-Pay setzt eine hinterlegte Karte voraus.',
-          '**Woher die Hardware kommt:** Die Secure Cloud läuft in T3/T4-Rechenzentren. Die Community Cloud verbindet einzelne Compute-Anbieter mit Nutzern über ein System, das RunPod als geprüft und Peer-to-Peer beschreibt.',
+          '**Woher die Hardware kommt:** Die Secure Cloud läuft in T3/T4-Rechenzentren. Die Community Cloud verbindet einzelne Compute-Anbieter mit Nutzern über ein System, das Runpod als geprüft und Peer-to-Peer beschreibt.',
           '**Isolation:** Laut Dokumentation läuft jeder Pod oder Worker in einem eigenen Container mit strikter Trennung von anderen Workloads.',
-          '**Zugriff durch Hosts:** RunPods Bedingungen untersagen Hosts, Pod- oder Worker-Daten einzusehen; die Dokumentation sagt nicht, wie das technisch durchgesetzt wird.',
-          '**Zertifizierungen:** Die Dokumentation gibt an, dass die Infrastrukturpartner der Secure Cloud SOC 2, ISO 27001 und PCI DSS erfüllen. Das wird den Partnern zugeschrieben und nicht als eigene Zertifizierung von RunPod angegeben. Die Sicherheit der Community Cloud beschreibt die Dokumentation nicht.',
-          '**DSGVO:** Die Dokumentation gibt DSGVO-Konformität für Daten an, die in europäischen Rechenzentrumsregionen verarbeitet werden, und nennt keine konkreten Standorte. Die Datenschutzerklärung betrifft Website-Daten und nennt die Vereinigten Staaten als Unternehmenssitz von RunPod.',
+          '**Zugriff durch Hosts:** Runpods Bedingungen untersagen Hosts, Pod- oder Worker-Daten einzusehen; die Dokumentation sagt nicht, wie das technisch durchgesetzt wird.',
+          '**Zertifizierungen:** Die Dokumentation gibt an, dass die Infrastrukturpartner der Secure Cloud SOC 2, ISO 27001 und PCI DSS erfüllen. Das wird den Partnern zugeschrieben und nicht als eigene Zertifizierung von Runpod angegeben. Die Sicherheit der Community Cloud beschreibt die Dokumentation nicht.',
+          '**DSGVO:** Die Dokumentation gibt DSGVO-Konformität für Daten an, die in europäischen Rechenzentrumsregionen verarbeitet werden, und nennt keine konkreten Standorte. Die Datenschutzerklärung betrifft Website-Daten und nennt die Vereinigten Staaten als Unternehmenssitz von Runpod.',
           '**Erstattungen und Guthaben:** keine über die obige Nicht-Erstattbarkeit hinaus; auf der Abrechnungsseite wurden keine Bedingungen für Sparpläne gefunden.',
-          '**Praktische Regel (Einschätzung von PromptQuorum):** Halten Sie sensible personenbezogene Daten aus der Community Cloud heraus und prüfen Sie RunPods Auftragsverarbeitungsbedingungen, bevor Sie regulierte Daten verwenden. Dies ist keine Rechtsberatung; ob eine konkrete Nutzung zulässig ist, entscheiden Sie gemeinsam mit Ihrer Datenschutzberatung.',
+          '**Praktische Regel (Einschätzung von PromptQuorum):** Halten Sie sensible personenbezogene Daten aus der Community Cloud heraus und prüfen Sie Runpods Auftragsverarbeitungsbedingungen, bevor Sie regulierte Daten verwenden. Dies ist keine Rechtsberatung; ob eine konkrete Nutzung zulässig ist, entscheiden Sie gemeinsam mit Ihrer Datenschutzberatung.',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: 'Vorteile & Nachteile',
-        content: '**RunPod tauscht Erstattungsflexibilität gegen GPU-Vielfalt und Abrechnung pro Sekunde.** Ausgewogene Übersicht unten.',
+        content: '**Runpod tauscht Erstattungsflexibilität gegen GPU-Vielfalt und Abrechnung pro Sekunde.** Ausgewogene Übersicht unten.',
         items: [
           '**Vorteile**',
           'Abrechnung pro Sekunde ohne Bindung und ohne Ingress- oder Egress-Gebühren',
@@ -608,15 +608,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Legen Sie ein Konto auf [runpod.io](https://www.runpod.io/) an, laden Sie Prepaid-Guthaben auf und wählen Sie dann eine Pod-Vorlage oder stellen Sie einen Serverless-Endpoint bereit.** Prüfen Sie die aktuellen Preise, bevor Sie sich festlegen; die Zahlen hier wurden am 2026-11-22 geprüft.',
         items: [
-          'Schritt 1: Konto bei RunPod anlegen und Guthaben aufladen (laut Dokumentation genügen 10 $ zum Start; Prepaid-Karten brauchen 100 $ pro Transaktion).',
+          'Schritt 1: Konto bei Runpod anlegen und Guthaben aufladen (laut Dokumentation genügen 10 $ zum Start; Prepaid-Karten brauchen 100 $ pro Transaktion).',
           'Schritt 2: Secure Cloud oder Community Cloud nach Datensensibilität wählen, dann eine GPU aus der Modell-Tabelle oben aussuchen.',
           'Schritt 3: Ein Netzwerk-Volume anhängen, wenn Gewichte oder Checkpoints erhalten bleiben sollen, falls ein Pod gestoppt oder beendet wird.',
           'Schritt 4: In der Abrechnung eine E-Mail-Warnung für niedriges Guthaben einrichten, damit ein Guthaben von null einen Pod nicht unerwartet stoppt.',
-          'Schritt 5: Für Serverless den vLLM-Worker aus dem RunPod Hub bereitstellen und aktive Worker auf 0 lassen, außer Sie müssen Kaltstarts beseitigen.',
+          'Schritt 5: Für Serverless den vLLM-Worker aus dem Runpod Hub bereitstellen und aktive Worker auf 0 lassen, außer Sie müssen Kaltstarts beseitigen.',
         ],
         affiliateLinks: [
-          { label: 'RunPod-Konto anlegen →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'RunPod-GPU-Preise prüfen →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Runpod-Konto anlegen →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'Runpod-GPU-Preise prüfen →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -634,9 +634,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: 'Wie wir bewerten',
         content:
-          '**Diese Rezension wurde von PromptQuorum nicht praktisch getestet.** PromptQuorum hat keine GPUs gemietet, keine Benchmarks ausgeführt und weder Tokens pro Sekunde noch Kaltstartzeiten für diese Seite gemessen. Sie basiert auf RunPods eigenen Seiten, abgerufen am 2026-11-22.',
+          '**Diese Rezension wurde von PromptQuorum nicht praktisch getestet.** PromptQuorum hat keine GPUs gemietet, keine Benchmarks ausgeführt und weder Tokens pro Sekunde noch Kaltstartzeiten für diese Seite gemessen. Sie basiert auf Runpods eigenen Seiten, abgerufen am 2026-11-22.',
         items: [
-          '**Vom Anbieter angegeben:** Preise, Abrechnungsgranularität, Speichertypen, Standardwerte und Sicherheitsangaben aus [RunPod-Preisen](https://www.runpod.io/pricing), [Abrechnungsdokumentation](https://docs.runpod.io/get-started/billing-information), [Pods-Übersicht](https://docs.runpod.io/pods/overview), [Serverless-Endpoint-Konfiguration](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [Sicherheits- und Compliance-Dokumentation](https://docs.runpod.io/references/security-and-compliance) und der [Datenschutzerklärung](https://www.runpod.io/legal/privacy-policy).',
+          '**Vom Anbieter angegeben:** Preise, Abrechnungsgranularität, Speichertypen, Standardwerte und Sicherheitsangaben aus [Runpod-Preisen](https://www.runpod.io/pricing), [Abrechnungsdokumentation](https://docs.runpod.io/get-started/billing-information), [Pods-Übersicht](https://docs.runpod.io/pods/overview), [Serverless-Endpoint-Konfiguration](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [Sicherheits- und Compliance-Dokumentation](https://docs.runpod.io/references/security-and-compliance) und der [Datenschutzerklärung](https://www.runpod.io/legal/privacy-policy).',
           '**Einschätzung von PromptQuorum:** die Scorecard, die Modelleignung und die Kauf-/Überspringen-Empfehlung, angewandt auf die oben genannten, vom Anbieter angegebenen Fakten. Die VRAM-Größen stammen aus dem PromptQuorum-Spickzettel, der im Abschnitt zur Modelleignung verlinkt ist.',
           '**Nicht verifiziert:** Rechenzentrumsstandorte, Sicherheitslage der Community Cloud, Serverless-Sekundenpreise und Kaltstartzeiten.',
           'Bewertete Kriterien: Preis, Zuverlässigkeit, Einrichtungsaufwand, GPU-Auswahl, Support und Doku.',
@@ -646,18 +646,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Was ist RunPod?', a: 'RunPod ist ein Cloud-Dienst, der NVIDIA-GPUs mit sekundengenauer Abrechnung vermietet. Er bietet Pods (einen GPU-Container unter Ihrer Kontrolle) und Serverless (autoskalierende Worker, die auf null herunterskalieren), in den Stufen Secure Cloud und Community Cloud.' },
-          { q: 'Was kostet eine RTX 4090 bei RunPod?', a: 'Die RunPod-Preisseite, geprüft am 2026-11-22, nennt für die RTX 4090 0,89 US-Dollar pro Stunde in der Secure Cloud und 0,34 US-Dollar pro Stunde in der Community Cloud. Serverless führt GPUs der 24-GB-Klasse separat auf; die 4090 kostet dort 1,34 US-Dollar pro Stunde. Preise können sich ändern, prüfen Sie daher die aktuelle Seite.' },
-          { q: 'Was ist der Unterschied zwischen Secure Cloud und Community Cloud?', a: 'Laut RunPods Dokumentation läuft die Secure Cloud in T3/T4-Rechenzentren, die auf Produktionseinsatz ausgelegt sind, während die Community Cloud einzelne Compute-Anbieter über ein von RunPod als geprüft beschriebenes Peer-to-Peer-System zu niedrigeren Preisen mit Nutzern verbindet. Die geprüften Dokumentationsseiten enthalten über die Container-Isolierung hinaus keine Sicherheitsbeschreibung der Community Cloud und nennen keine Rechenzentrumsstandorte; halten Sie sensible Daten daher fern.' },
-          { q: 'Wie rechnet RunPod ab?', a: 'Compute und Speicher werden pro Sekunde aus Prepaid-Guthaben abgerechnet, ohne Ingress- oder Egress-Gebühren. Laut Abrechnungsdokumentation können Sie mit nur 10 US-Dollar starten, Prepaid-Karten müssen mindestens 100 US-Dollar pro Transaktion einzahlen, und Guthaben ist nicht erstattbar.' },
-          { q: 'Was passiert, wenn mein RunPod-Guthaben null erreicht?', a: 'Laufende Pods werden gestoppt. Ein Pod mit Netzwerk-Volume behält seine Daten; ein Pod ohne Netzwerk-Volume wird beendet, und seine Daten sind nicht wiederherstellbar. Der Netzwerk-Volume-Speicher läuft weiter auf, während Pods gestoppt sind; richten Sie daher eine Warnung für niedriges Guthaben ein.' },
-          { q: 'Unterstützt RunPod Serverless vLLM?', a: 'Ja. RunPod dokumentiert einen vLLM-Worker, den Sie über den RunPod Hub bereitstellen oder aus dem worker-vllm-Repository anpassen können. Die Dokumentation beschreibt ihn als Drop-in-Ersatz für die OpenAI-API: Endpoint-URL und API-Schlüssel ändern.' },
-          { q: 'Was macht FlashBoot?', a: 'Laut Dokumentation verkürzt FlashBoot Kaltstarts, indem der Worker-Zustand nach dem Herunterfahren erhalten bleibt und so ein schnelleres Wiederanlaufen als bei einem frischen Start möglich ist. Es funktioniert am besten bei Endpoints mit gleichmäßigem Traffic. RunPod veröffentlicht keine Zeitwerte, und PromptQuorum hat keine gemessen.' },
+          { q: 'Was ist Runpod?', a: 'Runpod ist ein Cloud-Dienst, der NVIDIA-GPUs mit sekundengenauer Abrechnung vermietet. Er bietet Pods (einen GPU-Container unter Ihrer Kontrolle) und Serverless (autoskalierende Worker, die auf null herunterskalieren), in den Stufen Secure Cloud und Community Cloud.' },
+          { q: 'Was kostet eine RTX 4090 bei Runpod?', a: 'Die Runpod-Preisseite, geprüft am 2026-11-22, nennt für die RTX 4090 0,89 US-Dollar pro Stunde in der Secure Cloud und 0,34 US-Dollar pro Stunde in der Community Cloud. Serverless führt GPUs der 24-GB-Klasse separat auf; die 4090 kostet dort 1,34 US-Dollar pro Stunde. Preise können sich ändern, prüfen Sie daher die aktuelle Seite.' },
+          { q: 'Was ist der Unterschied zwischen Secure Cloud und Community Cloud?', a: 'Laut Runpods Dokumentation läuft die Secure Cloud in T3/T4-Rechenzentren, die auf Produktionseinsatz ausgelegt sind, während die Community Cloud einzelne Compute-Anbieter über ein von Runpod als geprüft beschriebenes Peer-to-Peer-System zu niedrigeren Preisen mit Nutzern verbindet. Die geprüften Dokumentationsseiten enthalten über die Container-Isolierung hinaus keine Sicherheitsbeschreibung der Community Cloud und nennen keine Rechenzentrumsstandorte; halten Sie sensible Daten daher fern.' },
+          { q: 'Wie rechnet Runpod ab?', a: 'Compute und Speicher werden pro Sekunde aus Prepaid-Guthaben abgerechnet, ohne Ingress- oder Egress-Gebühren. Laut Abrechnungsdokumentation können Sie mit nur 10 US-Dollar starten, Prepaid-Karten müssen mindestens 100 US-Dollar pro Transaktion einzahlen, und Guthaben ist nicht erstattbar.' },
+          { q: 'Was passiert, wenn mein Runpod-Guthaben null erreicht?', a: 'Laufende Pods werden gestoppt. Ein Pod mit Netzwerk-Volume behält seine Daten; ein Pod ohne Netzwerk-Volume wird beendet, und seine Daten sind nicht wiederherstellbar. Der Netzwerk-Volume-Speicher läuft weiter auf, während Pods gestoppt sind; richten Sie daher eine Warnung für niedriges Guthaben ein.' },
+          { q: 'Unterstützt Runpod Serverless vLLM?', a: 'Ja. Runpod dokumentiert einen vLLM-Worker, den Sie über den Runpod Hub bereitstellen oder aus dem worker-vllm-Repository anpassen können. Die Dokumentation beschreibt ihn als Drop-in-Ersatz für die OpenAI-API: Endpoint-URL und API-Schlüssel ändern.' },
+          { q: 'Was macht FlashBoot?', a: 'Laut Dokumentation verkürzt FlashBoot Kaltstarts, indem der Worker-Zustand nach dem Herunterfahren erhalten bleibt und so ein schnelleres Wiederanlaufen als bei einem frischen Start möglich ist. Es funktioniert am besten bei Endpoints mit gleichmäßigem Traffic. Runpod veröffentlicht keine Zeitwerte, und PromptQuorum hat keine gemessen.' },
           { q: 'Kosten aktive Worker im Leerlauf Geld?', a: 'Ja. Laut Dokumentation verursachen aktive Worker fortlaufend Kosten, auch wenn sie keine Jobs haben. Der Standard sind 0 aktive Worker; ein Wert ab 1 beseitigt Kaltstarts, verursacht aber konstante Kosten.' },
-          { q: 'Ist der RunPod-Speicher kostenlos?', a: 'Nein. Die Preisseite nennt (Stand der Prüfung 2026-11-22) für die Container-Disk 0,10 US-Dollar pro GB und Monat, für die Volume-Disk 0,10 US-Dollar im Betrieb und 0,20 US-Dollar im Leerlauf sowie für Netzwerkspeicher 0,07 US-Dollar pro GB und Monat unter 1 TB und 0,05 US-Dollar darüber.' },
-          { q: 'Kann RunPod ein 70B-Modell ausführen?', a: 'Ja, auf einer Karte mit genügend Speicher. Ein 70B-Modell mit Q4 braucht laut Spickzettel von PromptQuorum etwa 44 GB VRAM; nutzen Sie also eine 48-GB-Karte (knapp) oder eine A100 oder H100 mit 80 GB. Die Geschwindigkeit wurde für diese Rezension nicht gemessen.' },
-          { q: 'Was sagt die RunPod-Dokumentation zur DSGVO?', a: 'RunPods Sicherheits- und Compliance-Seite gibt DSGVO-Konformität für Daten an, die in europäischen Rechenzentrumsregionen verarbeitet werden, ohne Standorte zu nennen. PromptQuorum hat das nicht geprüft; lesen Sie die Auftragsverarbeitungsbedingungen, bevor Sie personenbezogene Daten verwenden. Ob Ihre Nutzung konform ist, hängt von Ihrer eigenen Rechtsgrundlage, einem Auftragsverarbeitungsvertrag und einem etwaigen Übermittlungsmechanismus ab, da RunPod seinen Sitz in den Vereinigten Staaten hat.' },
-          { q: 'Kann ich nicht genutztes RunPod-Guthaben erstattet bekommen?', a: 'Laut Abrechnungsdokumentation ist Guthaben nicht erstattbar, nach der Einzahlung nicht auszahlbar und nur für RunPod-Dienste nutzbar. Laden Sie nur auf, was Sie voraussichtlich verbrauchen.' },
+          { q: 'Ist der Runpod-Speicher kostenlos?', a: 'Nein. Die Preisseite nennt (Stand der Prüfung 2026-11-22) für die Container-Disk 0,10 US-Dollar pro GB und Monat, für die Volume-Disk 0,10 US-Dollar im Betrieb und 0,20 US-Dollar im Leerlauf sowie für Netzwerkspeicher 0,07 US-Dollar pro GB und Monat unter 1 TB und 0,05 US-Dollar darüber.' },
+          { q: 'Kann Runpod ein 70B-Modell ausführen?', a: 'Ja, auf einer Karte mit genügend Speicher. Ein 70B-Modell mit Q4 braucht laut Spickzettel von PromptQuorum etwa 44 GB VRAM; nutzen Sie also eine 48-GB-Karte (knapp) oder eine A100 oder H100 mit 80 GB. Die Geschwindigkeit wurde für diese Rezension nicht gemessen.' },
+          { q: 'Was sagt die Runpod-Dokumentation zur DSGVO?', a: 'Runpods Sicherheits- und Compliance-Seite gibt DSGVO-Konformität für Daten an, die in europäischen Rechenzentrumsregionen verarbeitet werden, ohne Standorte zu nennen. PromptQuorum hat das nicht geprüft; lesen Sie die Auftragsverarbeitungsbedingungen, bevor Sie personenbezogene Daten verwenden. Ob Ihre Nutzung konform ist, hängt von Ihrer eigenen Rechtsgrundlage, einem Auftragsverarbeitungsvertrag und einem etwaigen Übermittlungsmechanismus ab, da Runpod seinen Sitz in den Vereinigten Staaten hat.' },
+          { q: 'Kann ich nicht genutztes Runpod-Guthaben erstattet bekommen?', a: 'Laut Abrechnungsdokumentation ist Guthaben nicht erstattbar, nach der Einzahlung nicht auszahlbar und nur für Runpod-Dienste nutzbar. Laden Sie nur auf, was Sie voraussichtlich verbrauchen.' },
         ],
       },
       relatedReading: {
@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers): der Überblick, zu dem diese Rezension gehört',
           '[Vast.ai-Review](/de/power-local-llm/vast-ai-review): die Marktplatz-Alternative',
           '[Clore.ai-Review](/de/power-local-llm/clore-ai-review): der Krypto-denominierte Marktplatz',
-          '[RunPod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing): Preise im direkten Vergleich',
+          '[Runpod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing): Preise im direkten Vergleich',
           '[Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour): Preise über Anbieter hinweg',
           '[Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026): wann Besitzen gewinnt',
           '[Wie viel VRAM für ein lokales LLM](/de/local-llms/how-much-vram-local-llm): die GPU richtig dimensionieren',
@@ -679,9 +679,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'RunPod Review (2026): Pods, Serverless und die echten Kosten',
+      name: 'Runpod Review (2026): Pods, Serverless und die echten Kosten',
       reviewBody:
-        'RunPod vermietet NVIDIA-GPUs mit sekundengenauer Abrechnung, als Pods oder Serverless-Endpoints, in der Secure Cloud und der Community Cloud. Die Preisseite, geprüft am 2026-11-22, nennt für eine RTX 4090 0,89 $/Std. (Secure) und 0,34 $/Std. (Community). Guthaben ist Prepaid und nicht erstattbar. Die Einschätzung von PromptQuorum bewertet den Dienst mit 8,5/10 insgesamt, auf Basis von RunPods eigener Preisseite und Dokumentation, nicht eines praktischen Tests.',
+        'Runpod vermietet NVIDIA-GPUs mit sekundengenauer Abrechnung, als Pods oder Serverless-Endpoints, in der Secure Cloud und der Community Cloud. Die Preisseite, geprüft am 2026-11-22, nennt für eine RTX 4090 0,89 $/Std. (Secure) und 0,34 $/Std. (Community). Guthaben ist Prepaid und nicht erstattbar. Die Einschätzung von PromptQuorum bewertet den Dienst mit 8,5/10 insgesamt, auf Basis von Runpods eigener Preisseite und Dokumentation, nicht eines praktischen Tests.',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -694,10 +694,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: 'Cloud-GPU-Vermietung',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'GPU-Vermietung mit Abrechnung pro Sekunde, mit Pods und Serverless-Endpoints in der Secure Cloud und der Community Cloud.',
       },
     },
@@ -715,18 +715,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-fr.webp',
     affiliateDisclosure: true,
-    title: 'Avis sur RunPod (2026) : Pods, Serverless et coûts réels',
-    seoTitle: 'Avis sur RunPod 2026 : Pods, Serverless et coûts réels',
+    title: 'Avis sur Runpod (2026) : Pods, Serverless et coûts réels',
+    seoTitle: 'Avis sur Runpod 2026 : Pods, Serverless et coûts réels',
     intro:
-      'RunPod loue des GPU NVIDIA à la seconde, sous forme de Pods (un conteneur GPU que vous contrôlez) ou d\'endpoints Serverless (des workers qui redescendent à zéro). Si vous comparez les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) pour exécuter des modèles à poids ouverts, RunPod publie une large liste de GPU, de la RTX 3090 jusqu\'au B300. Sa page de tarifs, consultée le 2026-11-22, affiche la RTX 4090 à 0.89 $ par heure sur Secure Cloud et à 0.34 $ par heure sur Community Cloud. Cet avis présente les deux produits de facturation, les différences entre Secure et Community Cloud, ce que la documentation dit du traitement des données, et les coûts faciles à oublier, comme le stockage inactif et ce qui se passe quand les crédits s\'épuisent.',
+      'Runpod loue des GPU NVIDIA à la seconde, sous forme de Pods (un conteneur GPU que vous contrôlez) ou d\'endpoints Serverless (des workers qui redescendent à zéro). Si vous comparez les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) pour exécuter des modèles à poids ouverts, Runpod publie une large liste de GPU, de la RTX 3090 jusqu\'au B300. Sa page de tarifs, consultée le 2026-11-22, affiche la RTX 4090 à 0.89 $ par heure sur Secure Cloud et à 0.34 $ par heure sur Community Cloud. Cet avis présente les deux produits de facturation, les différences entre Secure et Community Cloud, ce que la documentation dit du traitement des données, et les coûts faciles à oublier, comme le stockage inactif et ce qui se passe quand les crédits s\'épuisent.',
     metaDescription:
-      'Avis sur RunPod : Pods vs Serverless, Secure vs Community Cloud, facturation à la seconde, RTX 4090 dès 0.34 $/h (page de tarifs RunPod, 2026-11-22), stockage et données.',
+      'Avis sur Runpod : Pods vs Serverless, Secure vs Community Cloud, facturation à la seconde, RTX 4090 dès 0.34 $/h (page de tarifs Runpod, 2026-11-22), stockage et données.',
     twitterDescription:
-      'RunPod (2026) : GPU facturés à la seconde, Pods et Serverless, Secure vs Community Cloud. Prix vérifiés, notation et les coûts qui surprennent les nouveaux utilisateurs.',
+      'Runpod (2026) : GPU facturés à la seconde, Pods et Serverless, Secure vs Community Cloud. Prix vérifiés, notation et les coûts qui surprennent les nouveaux utilisateurs.',
     readTime: '10 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs et petites équipes qui louent des GPU cloud pour exécuter ou affiner des LLM à poids ouverts',
-    primaryTerm: 'test RunPod',
+    primaryTerm: 'test Runpod',
     targetKeywords: [
       'test runpod',
       'tarifs runpod',
@@ -737,12 +737,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'runpod avis',
     ],
     leadAnswerBlock:
-      '**RunPod est un service de location de GPU facturé à la seconde, avec deux produits : les Pods (un conteneur GPU persistant) et Serverless (des workers à mise à l\'échelle automatique qui redescendent à zéro) ; la page de tarifs, consultée le 2026-11-22, affiche une RTX 4090 à 0.89 $/h sur Secure Cloud et à 0.34 $/h sur Community Cloud.** Évaluation de PromptQuorum, fondée sur la page de tarifs et la documentation de RunPod, et non sur un test en laboratoire : 8.5/10 au global. Ses points forts sont l\'étendue des GPU et la souplesse de facturation ; ses points faibles sont les frais de stockage inactif, les crédits prépayés non remboursables et Community Cloud, dont les pages de documentation consultées (vérifiées le 2026-11-22) ne donnent aucune description de sécurité au-delà de l\'isolation des conteneurs. → [Vérifier les tarifs GPU de RunPod](https://www.runpod.io/pricing)',
+      '**Runpod est un service de location de GPU facturé à la seconde, avec deux produits : les Pods (un conteneur GPU persistant) et Serverless (des workers à mise à l\'échelle automatique qui redescendent à zéro) ; la page de tarifs, consultée le 2026-11-22, affiche une RTX 4090 à 0.89 $/h sur Secure Cloud et à 0.34 $/h sur Community Cloud.** Évaluation de PromptQuorum, fondée sur la page de tarifs et la documentation de Runpod, et non sur un test en laboratoire : 8.5/10 au global. Ses points forts sont l\'étendue des GPU et la souplesse de facturation ; ses points faibles sont les frais de stockage inactif, les crédits prépayés non remboursables et Community Cloud, dont les pages de documentation consultées (vérifiées le 2026-11-22) ne donnent aucune description de sécurité au-delà de l\'isolation des conteneurs. → [Vérifier les tarifs GPU de Runpod](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       fr: {
-        question: 'RunPod convient-il pour exécuter des LLM à poids ouverts ?',
+        question: 'Runpod convient-il pour exécuter des LLM à poids ouverts ?',
         answer:
-          'Oui, pour louer des GPU à l\'heure ou à la seconde sans engagement, avec des réserves sur la maîtrise des coûts et la sensibilité des données. Les Pods offrent un conteneur GPU pour le travail interactif, le fine-tuning ou un serveur de longue durée. Serverless exécute des workers qui redescendent à zéro et propose un worker vLLM documenté avec une API compatible OpenAI. RunPod indique une facturation à la seconde, sans frais d\'entrée ni de sortie de données. Secure Cloud tourne dans des centres de données T3/T4 ; Community Cloud met en relation des fournisseurs de calcul individuels que RunPod décrit comme sélectionnés, à des prix plus bas. Les prix ci-dessous proviennent de la page de tarifs de RunPod, consultée le 2026-11-22.',
+          'Oui, pour louer des GPU à l\'heure ou à la seconde sans engagement, avec des réserves sur la maîtrise des coûts et la sensibilité des données. Les Pods offrent un conteneur GPU pour le travail interactif, le fine-tuning ou un serveur de longue durée. Serverless exécute des workers qui redescendent à zéro et propose un worker vLLM documenté avec une API compatible OpenAI. Runpod indique une facturation à la seconde, sans frais d\'entrée ni de sortie de données. Secure Cloud tourne dans des centres de données T3/T4 ; Community Cloud met en relation des fournisseurs de calcul individuels que Runpod décrit comme sélectionnés, à des prix plus bas. Les prix ci-dessous proviennent de la page de tarifs de Runpod, consultée le 2026-11-22.',
         bullets: [
           'Pods : RTX 4090 à 0.89 $/h (Secure Cloud) ou 0.34 $/h (Community Cloud)',
           'Serverless : GPU de 24 Go dès 0.75 $/h et H100 80 Go à 5.89 $/h, avec retour à zéro à l\'inactivité',
@@ -758,7 +758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Notation', anchor: 'scorecard' },
       { label: 'Points clés', anchor: 'tldr' },
       { label: 'Verdict', anchor: 'verdict' },
-      { label: 'Fonctionnement de RunPod', anchor: 'how-it-works' },
+      { label: 'Fonctionnement de Runpod', anchor: 'how-it-works' },
       { label: 'Tarifs et coûts réels', anchor: 'pricing' },
       { label: 'Quels modèles tiennent', anchor: 'inference-fit' },
       { label: 'Ce que vous pouvez construire', anchor: 'use-cases' },
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'RunPod loue des GPU NVIDIA facturés à la seconde, en Pods pour le travail persistant ou en endpoints Serverless qui redescendent à zéro, avec un niveau Secure Cloud et un niveau Community Cloud moins cher.' },
+      { type: 'one-sentence', content: 'Runpod loue des GPU NVIDIA facturés à la seconde, en Pods pour le travail persistant ou en endpoints Serverless qui redescendent à zéro, avec un niveau Secure Cloud et un niveau Community Cloud moins cher.' },
       { type: 'plain-terms', content: 'Au lieu d\'acheter une carte graphique, vous en louez une par Internet et ne payez que les secondes de fonctionnement. Un Pod est une machine louée sur laquelle vous vous connectez. Serverless est une machine louée qui s\'allume toute seule quand une requête arrive et s\'éteint à l\'inactivité. Le niveau le moins cher utilise du matériel appartenant à d\'autres personnes : il convient donc aux travaux non sensibles.' },
     ],
     sections: {
@@ -780,28 +780,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: 'Guide de décision rapide. Verdict de PromptQuorum : un bon choix par défaut pour louer des GPU à la seconde, à condition de gérer activement le stockage et les crédits.',
         items: [
-          '**Choisissez RunPod si :**',
+          '**Choisissez Runpod si :**',
           'Vous voulez une facturation GPU à la seconde, sans contrat',
           'Vous avez besoin d\'un large choix de GPU, des cartes grand public de 24 Go jusqu\'aux H100, H200 et B200',
           'Vous voulez un endpoint d\'inférence à mise à l\'échelle automatique qui redescend à zéro',
           'Vous voulez un worker vLLM documenté avec une API compatible OpenAI',
           'Vous pouvez exécuter des charges non sensibles sur Community Cloud, ou payer pour Secure Cloud',
-          '**Évitez RunPod si :**',
+          '**Évitez Runpod si :**',
           'Vous avez besoin de crédits remboursables ou d\'une facturation sur facture à petit volume (les crédits ne sont pas remboursables)',
           'Vous avez besoin d\'emplacements de centres de données documentés par région (la documentation ne cite que des « régions de centres de données européens »)',
           'Vous traitez des données personnelles sensibles et avez besoin de garanties de sécurité sur Community Cloud (la documentation n\'en décrit aucune)',
           'Vous n\'exécutez un modèle 7B qu\'occasionnellement et un GPU local suffit déjà',
         ],
         affiliateLinks: [
-          { label: 'Vérifier les tarifs GPU de RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 dès 0.34 $/h (Community), 0.89 $/h (Secure)' },
+          { label: 'Vérifier les tarifs GPU de Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 dès 0.34 $/h (Community), 0.89 $/h (Secure)' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'Notation de RunPod',
+        title: 'Notation de Runpod',
         content:
-          '**Évaluation de PromptQuorum, fondée sur la page de tarifs et la documentation de RunPod consultées le 2026-11-22 — pas un test en laboratoire du service.** Les notes reflètent l\'adéquation pour exécuter ou affiner des LLM à poids ouverts.',
+          '**Évaluation de PromptQuorum, fondée sur la page de tarifs et la documentation de Runpod consultées le 2026-11-22 — pas un test en laboratoire du service.** Les notes reflètent l\'adéquation pour exécuter ou affiner des LLM à poids ouverts.',
         columns: ['Catégorie', 'Note', 'Pourquoi'],
         rows: [
           { 'Catégorie': 'Prix', 'Note': '8/10', 'Pourquoi': 'Community Cloud et facturation à la seconde : bon marché ; le stockage inactif s\'additionne' },
@@ -811,14 +811,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Catégorie': 'Support et documentation', 'Note': '8.5/10', 'Pourquoi': 'Documentation détaillée sur la facturation, le stockage et Serverless' },
           { 'Catégorie': 'Global', 'Note': '8.5/10', 'Pourquoi': 'Location de GPU souple ; gérez stockage, crédits et sensibilité des données' },
         ],
-        note: 'Ces notes sont l\'évaluation éditoriale de PromptQuorum, déduite des tarifs et de la documentation publiés par RunPod (voir « Notre méthode d\'évaluation » ci-dessous). Elles ne résultent pas de benchmarks ni de tests de longue durée réalisés par PromptQuorum sur le service.',
+        note: 'Ces notes sont l\'évaluation éditoriale de PromptQuorum, déduite des tarifs et de la documentation publiés par Runpod (voir « Notre méthode d\'évaluation » ci-dessous). Elles ne résultent pas de benchmarks ni de tests de longue durée réalisés par PromptQuorum sur le service.',
       },
       tldr: {
         id: 'tldr',
         title: 'Points clés',
         isTldr: true,
         items: [
-          'RunPod vend du temps GPU à la seconde, en deux produits : Pods et Serverless (page de tarifs, consultée le 2026-11-22)',
+          'Runpod vend du temps GPU à la seconde, en deux produits : Pods et Serverless (page de tarifs, consultée le 2026-11-22)',
           'RTX 4090 : 0.89 $/h Secure Cloud, 0.34 $/h Community Cloud ; H100 SXM : 4.39 $/h Secure, 2.69 $/h Community',
           'Serverless est tarifé à l\'heure sur la page, par exemple 0.75 $/h pour les GPU de 24 Go et 5.89 $/h pour le H100 80 Go',
           'Le stockage est à part : stockage réseau 0.07 $/Go/mois sous 1 To, disque de volume 0.20 $/Go/mois à l\'inactivité',
@@ -829,30 +829,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: 'Verdict : qui devrait utiliser RunPod',
+        title: 'Verdict : qui devrait utiliser Runpod',
         content:
-          '**Utilisez RunPod si vous voulez louer un GPU précis à la seconde, et que vous acceptez de surveiller les frais de stockage et votre solde de crédits.** Sa page de tarifs, consultée le 2026-11-22, liste des GPU de la RTX 3090 au B300, et Community Cloud place une RTX 4090 à 0.34 $/h. Pour un fine-tuning ponctuel ou un week-end de tests, la facturation à la seconde signifie que vous payez les minutes utilisées.\n\n**RunPod n\'est pas le bon choix parce qu\'il serait le moins cher sur chaque ligne ; c\'est le bon choix quand la variété des GPU, la facturation à la seconde et une voie vLLM serverless documentée comptent plus qu\'une politique de remboursement.** Les crédits ne sont pas remboursables et la documentation ne décrit pas la sécurité de Community Cloud : gardez donc les données sensibles sur Secure Cloud, ou hors de la plateforme.\n\nSi la question principale est le prix face à une place de marché pair à pair, lisez la [comparaison des tarifs RunPod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) avant de recharger des crédits.',
+          '**Utilisez Runpod si vous voulez louer un GPU précis à la seconde, et que vous acceptez de surveiller les frais de stockage et votre solde de crédits.** Sa page de tarifs, consultée le 2026-11-22, liste des GPU de la RTX 3090 au B300, et Community Cloud place une RTX 4090 à 0.34 $/h. Pour un fine-tuning ponctuel ou un week-end de tests, la facturation à la seconde signifie que vous payez les minutes utilisées.\n\n**Runpod n\'est pas le bon choix parce qu\'il serait le moins cher sur chaque ligne ; c\'est le bon choix quand la variété des GPU, la facturation à la seconde et une voie vLLM serverless documentée comptent plus qu\'une politique de remboursement.** Les crédits ne sont pas remboursables et la documentation ne décrit pas la sécurité de Community Cloud : gardez donc les données sensibles sur Secure Cloud, ou hors de la plateforme.\n\nSi la question principale est le prix face à une place de marché pair à pair, lisez la [comparaison des tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) avant de recharger des crédits.',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'Fonctionnement de RunPod : Pods, Serverless et niveaux de cloud',
+        title: 'Fonctionnement de Runpod : Pods, Serverless et niveaux de cloud',
         content:
-          '**RunPod propose deux produits de calcul et deux niveaux de matériel : Pods ou Serverless, sur Secure Cloud ou Community Cloud.** Selon la documentation, les Pods et les workers Serverless s\'exécutent chacun dans leur propre conteneur, isolé des autres charges, et tous deux sont facturés à la seconde.',
+          '**Runpod propose deux produits de calcul et deux niveaux de matériel : Pods ou Serverless, sur Secure Cloud ou Community Cloud.** Selon la documentation, les Pods et les workers Serverless s\'exécutent chacun dans leur propre conteneur, isolé des autres charges, et tous deux sont facturés à la seconde.',
         columns: ['Option', 'Description'],
         rows: [
           { 'Option': 'Pod', 'Description': 'Conteneur GPU que vous contrôlez ; facturé pendant l\'exécution' },
           { 'Option': 'Serverless', 'Description': 'Workers qui redescendent à zéro ; facturés pendant l\'exécution' },
           { 'Option': 'Secure Cloud', 'Description': 'Centres de données T3/T4, destinés à la production' },
-          { 'Option': 'Community Cloud', 'Description': 'Fournisseurs individuels (RunPod : « sélectionnés »), prix plus bas' },
+          { 'Option': 'Community Cloud', 'Description': 'Fournisseurs individuels (Runpod : « sélectionnés »), prix plus bas' },
           { 'Option': 'Disque de conteneur', 'Description': 'Temporaire ; perdu à l\'arrêt ou à la suppression du Pod' },
           { 'Option': 'Disque de volume', 'Description': 'Persiste après arrêt/redémarrage ; monté sur /workspace' },
           { 'Option': 'Volume réseau', 'Description': 'Stockage indépendant rattachable aux Pods ou endpoints' },
         ],
         items: [
           '**Pods ou Serverless :** utilisez un Pod pour le travail interactif, le fine-tuning et les serveurs de longue durée ; utilisez Serverless quand les requêtes arrivent par rafales et que l\'inactivité ne doit rien coûter.',
-          '**Démarrages à froid :** un worker est facturé pendant son démarrage à froid et pendant son délai d\'inactivité. RunPod décrit FlashBoot comme un mécanisme qui conserve l\'état du worker après l\'arrêt pour le relancer plus vite ; la documentation ne donne aucun chiffre de durée et précise qu\'il fonctionne mieux sur les endpoints au trafic régulier.',
+          '**Démarrages à froid :** un worker est facturé pendant son démarrage à froid et pendant son délai d\'inactivité. Runpod décrit FlashBoot comme un mécanisme qui conserve l\'état du worker après l\'arrêt pour le relancer plus vite ; la documentation ne donne aucun chiffre de durée et précise qu\'il fonctionne mieux sur les endpoints au trafic régulier.',
           '**Workers actifs :** la valeur par défaut est 0. En définir 1 ou plus supprime les démarrages à froid mais, selon la documentation, entraîne une facturation continue, y compris sans tâche. Valeurs par défaut vérifiées : délai d\'inactivité de 5 secondes (console), 3 workers maximum.',
-          '**vLLM sur Serverless :** RunPod documente un worker vLLM déployable depuis le RunPod Hub, présenté comme un remplacement direct de l\'API OpenAI (il suffit de changer l\'URL de l\'endpoint et la clé d\'API). Les détails de mise en place figurent dans la [documentation du worker vLLM de RunPod](https://docs.runpod.io/serverless/vllm/overview). Pour comprendre le moteur, voir [vLLM expliqué](/fr/power-local-llm/vllm-explained).',
+          '**vLLM sur Serverless :** Runpod documente un worker vLLM déployable depuis le Runpod Hub, présenté comme un remplacement direct de l\'API OpenAI (il suffit de changer l\'URL de l\'endpoint et la clé d\'API). Les détails de mise en place figurent dans la [documentation du worker vLLM de Runpod](https://docs.runpod.io/serverless/vllm/overview). Pour comprendre le moteur, voir [vLLM expliqué](/fr/power-local-llm/vllm-explained).',
           '**Volume réseau :** conserve les poids du modèle en dehors de tout Pod, afin de ne pas les retélécharger à chaque fois.',
         ],
       },
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Tarifs et coûts réels',
         content:
-          '**Les Pods sont tarifés par GPU et par heure et facturés à la seconde ; Community Cloud est moins cher que Secure Cloud pour chaque GPU du tableau.** Tous les prix sont en USD, tirés de la [page de tarifs de RunPod](https://www.runpod.io/pricing), consultée le 2026-11-22, et peuvent changer.',
+          '**Les Pods sont tarifés par GPU et par heure et facturés à la seconde ; Community Cloud est moins cher que Secure Cloud pour chaque GPU du tableau.** Tous les prix sont en USD, tirés de la [page de tarifs de Runpod](https://www.runpod.io/pricing), consultée le 2026-11-22, et peuvent changer.',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { 'GPU': 'RTX 3090', 'Secure': '0.50 $/h', 'Community': '0.22 $/h' },
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pour comparer les tarifs horaires entre fournisseurs, voir [coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour).',
         ],
         affiliateLinks: [
-          { label: 'Voir les prix des Pods et de Serverless RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Voir les prix des Pods et de Serverless Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -891,24 +891,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quel modèle pour quel GPU',
         content:
           '**Une seule carte de 24 Go couvre les modèles jusqu\'à environ 32B en Q4, et un modèle 70B en Q4 demande environ 44 Go de VRAM : il faut donc une carte de 48 Go ou plus.** Les tailles proviennent de l\'[aide-mémoire VRAM des distillations DeepSeek-R1](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de PromptQuorum (Q4_K_M). La vitesse en tokens par seconde n\'est pas indiquée, faute de mesure pour ce test.',
-        columns: ['Taille du modèle (Q4)', 'VRAM requise', 'Classe de GPU RunPod'],
+        columns: ['Taille du modèle (Q4)', 'VRAM requise', 'Classe de GPU Runpod'],
         rows: [
-          { 'Taille du modèle (Q4)': '7B–8B', 'VRAM requise': '~5.5–6 Go', 'Classe de GPU RunPod': 'Carte de 16–24 Go (A4000, L4, 3090)' },
-          { 'Taille du modèle (Q4)': '14B', 'VRAM requise': '~9.5 Go', 'Classe de GPU RunPod': 'Carte de 16–24 Go' },
-          { 'Taille du modèle (Q4)': '32B', 'VRAM requise': '~20.5 Go', 'Classe de GPU RunPod': 'Carte 24 Go (4090, juste) ou 32–48 Go' },
-          { 'Taille du modèle (Q4)': '70B', 'VRAM requise': '~44 Go', 'Classe de GPU RunPod': 'Carte 48 Go (juste) ou A100/H100 80 Go' },
+          { 'Taille du modèle (Q4)': '7B–8B', 'VRAM requise': '~5.5–6 Go', 'Classe de GPU Runpod': 'Carte de 16–24 Go (A4000, L4, 3090)' },
+          { 'Taille du modèle (Q4)': '14B', 'VRAM requise': '~9.5 Go', 'Classe de GPU Runpod': 'Carte de 16–24 Go' },
+          { 'Taille du modèle (Q4)': '32B', 'VRAM requise': '~20.5 Go', 'Classe de GPU Runpod': 'Carte 24 Go (4090, juste) ou 32–48 Go' },
+          { 'Taille du modèle (Q4)': '70B', 'VRAM requise': '~44 Go', 'Classe de GPU Runpod': 'Carte 48 Go (juste) ou A100/H100 80 Go' },
         ],
         items: [
           'Évaluation de PromptQuorum : un modèle 70B en Q4 laisse peu de mémoire pour le contexte sur une carte de 48 Go ; une carte de 80 Go offre de la marge pour des prompts plus longs.',
           'Le tableau Serverless liste l\'A100 et le H100 à 80 Go et les L40/L40S à 48 Go : ce sont donc les points d\'entrée pour un 70B sur des endpoints.',
           'Pour vérifier un autre modèle, utilisez le [guide de la VRAM pour les LLM locaux](/fr/local-llms/how-much-vram-local-llm). Pour comparer location et achat, utilisez le [calculateur de coût achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
-          'Sur un Pod, vous pouvez installer vous-même [Ollama](/fr/local-llms/how-to-install-ollama) ou vLLM ; PromptQuorum n\'a testé ni l\'un ni l\'autre sur du matériel RunPod.',
+          'Sur un Pod, vous pouvez installer vous-même [Ollama](/fr/local-llms/how-to-install-ollama) ou vLLM ; PromptQuorum n\'a testé ni l\'un ni l\'autre sur du matériel Runpod.',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: 'Ce que vous pouvez construire',
-        content: '**RunPod convient aux travaux qui demandent un GPU pendant des heures ou des jours, ou à un endpoint qui reste inactif entre deux rafales.**',
+        content: '**Runpod convient aux travaux qui demandent un GPU pendant des heures ou des jours, ou à un endpoint qui reste inactif entre deux rafales.**',
         items: [
           '**Bon choix :** exécutions de fine-tuning, expériences avec des modèles 7B–32B et traitements par lots facturés uniquement pendant leur exécution. Voir [le meilleur GPU cloud pour le fine-tuning à moins de 1 $ par heure](/fr/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
           '**Bon choix :** une API d\'inférence sur Serverless avec le worker vLLM quand le trafic est irrégulier. Pour les serveurs à l\'échelle de la production, voir [les serveurs d\'inférence LLM pour l\'entreprise](/fr/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
@@ -920,22 +920,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: 'Risques et confiance',
         content:
-          '**Faits uniquement, d\'après la documentation de RunPod consultée le 2026-11-22 : le paiement se fait par crédit prépayé, Secure Cloud est hébergé dans des centres de données T3/T4, et Community Cloud s\'appuie sur des fournisseurs de calcul individuels.** PromptQuorum n\'a audité ni RunPod ni ses hôtes.',
+          '**Faits uniquement, d\'après la documentation de Runpod consultée le 2026-11-22 : le paiement se fait par crédit prépayé, Secure Cloud est hébergé dans des centres de données T3/T4, et Community Cloud s\'appuie sur des fournisseurs de calcul individuels.** PromptQuorum n\'a audité ni Runpod ni ses hôtes.',
         items: [
           '**Modèle de facturation :** crédits prépayés ; facturation à la seconde pour le calcul et le stockage ; crédits non remboursables et non retirables ; le paiement automatique exige une carte enregistrée.',
-          '**Origine du matériel :** Secure Cloud tourne dans des centres de données T3/T4. Community Cloud met en relation des fournisseurs de calcul individuels et des utilisateurs via ce que RunPod appelle un système pair à pair sélectionné.',
+          '**Origine du matériel :** Secure Cloud tourne dans des centres de données T3/T4. Community Cloud met en relation des fournisseurs de calcul individuels et des utilisateurs via ce que Runpod appelle un système pair à pair sélectionné.',
           '**Isolation :** la documentation indique que chaque Pod ou worker s\'exécute dans son propre conteneur, avec une séparation stricte des autres charges.',
-          '**Accès de l\'hôte :** les conditions de RunPod interdisent aux hôtes d\'inspecter les données des Pods ou des workers ; la documentation ne précise pas comment cette interdiction est appliquée techniquement.',
-          '**Certifications :** la documentation indique que les partenaires d\'infrastructure de Secure Cloud respectent SOC 2, ISO 27001 et PCI DSS. Cela est attribué aux partenaires et non présenté comme une certification de RunPod lui-même. La documentation ne décrit pas la sécurité de Community Cloud.',
-          '**RGPD :** la documentation affirme la conformité au RGPD pour les données traitées dans les régions de centres de données européens, sans citer d\'emplacements précis. La politique de confidentialité couvre les données du site web et indique que RunPod a son siège aux États-Unis.',
+          '**Accès de l\'hôte :** les conditions de Runpod interdisent aux hôtes d\'inspecter les données des Pods ou des workers ; la documentation ne précise pas comment cette interdiction est appliquée techniquement.',
+          '**Certifications :** la documentation indique que les partenaires d\'infrastructure de Secure Cloud respectent SOC 2, ISO 27001 et PCI DSS. Cela est attribué aux partenaires et non présenté comme une certification de Runpod lui-même. La documentation ne décrit pas la sécurité de Community Cloud.',
+          '**RGPD :** la documentation affirme la conformité au RGPD pour les données traitées dans les régions de centres de données européens, sans citer d\'emplacements précis. La politique de confidentialité couvre les données du site web et indique que Runpod a son siège aux États-Unis.',
           '**Remboursements et crédits :** rien au-delà de la mention de non-remboursement ci-dessus ; aucune condition de plan d\'économies n\'a été trouvée sur la page de facturation.',
-          '**Règle pratique (évaluation de PromptQuorum) :** gardez les données personnelles sensibles hors de Community Cloud et examinez les conditions de traitement des données de RunPod avant de l\'utiliser pour des données réglementées. Ceci ne constitue pas un conseil juridique ; il vous appartient, avec votre conseiller en protection des données, de décider si un usage donné est licite.',
+          '**Règle pratique (évaluation de PromptQuorum) :** gardez les données personnelles sensibles hors de Community Cloud et examinez les conditions de traitement des données de Runpod avant de l\'utiliser pour des données réglementées. Ceci ne constitue pas un conseil juridique ; il vous appartient, avec votre conseiller en protection des données, de décider si un usage donné est licite.',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: 'Avantages et inconvénients',
-        content: '**RunPod échange la souplesse de remboursement contre la variété des GPU et la facturation à la seconde.** Vue d\'ensemble ci-dessous.',
+        content: '**Runpod échange la souplesse de remboursement contre la variété des GPU et la facturation à la seconde.** Vue d\'ensemble ci-dessous.',
         items: [
           '**Avantages**',
           'Facturation à la seconde, sans engagement ni frais d\'entrée et de sortie',
@@ -957,15 +957,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Créez un compte sur [runpod.io](https://www.runpod.io/), ajoutez des crédits prépayés, puis choisissez un modèle de Pod ou déployez un endpoint Serverless.** Vérifiez les prix en vigueur avant de vous engager ; les chiffres ci-dessus ont été consultés le 2026-11-22.',
         items: [
-          'Étape 1 : créez un compte RunPod et ajoutez des crédits (la documentation indique que vous pouvez commencer dès 10 $ ; les cartes prépayées exigent 100 $ par transaction).',
+          'Étape 1 : créez un compte Runpod et ajoutez des crédits (la documentation indique que vous pouvez commencer dès 10 $ ; les cartes prépayées exigent 100 $ par transaction).',
           'Étape 2 : choisissez Secure Cloud ou Community Cloud selon la sensibilité des données, puis un GPU d\'après le tableau d\'adéquation des modèles ci-dessus.',
           'Étape 3 : rattachez un volume réseau si vous voulez que poids et checkpoints survivent à l\'arrêt ou à la suppression d\'un Pod.',
           'Étape 4 : définissez une alerte e-mail de solde bas dans la facturation, pour qu\'un solde nul n\'arrête pas un Pod par surprise.',
-          'Étape 5 : pour Serverless, déployez le worker vLLM depuis le RunPod Hub et laissez les workers actifs à 0, sauf si vous devez supprimer les démarrages à froid.',
+          'Étape 5 : pour Serverless, déployez le worker vLLM depuis le Runpod Hub et laissez les workers actifs à 0, sauf si vous devez supprimer les démarrages à froid.',
         ],
         affiliateLinks: [
-          { label: 'Créer un compte RunPod →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'Vérifier les tarifs GPU de RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Créer un compte Runpod →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'Vérifier les tarifs GPU de Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -983,9 +983,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: 'Notre méthode d\'évaluation',
         content:
-          '**Ce test n\'a pas été réalisé en conditions réelles par PromptQuorum.** PromptQuorum n\'a pas loué de GPU, ni exécuté de benchmarks, ni mesuré de tokens par seconde ou de durées de démarrage à froid pour cette page. Il repose sur les pages de RunPod, consultées le 2026-11-22.',
+          '**Ce test n\'a pas été réalisé en conditions réelles par PromptQuorum.** PromptQuorum n\'a pas loué de GPU, ni exécuté de benchmarks, ni mesuré de tokens par seconde ou de durées de démarrage à froid pour cette page. Il repose sur les pages de Runpod, consultées le 2026-11-22.',
         items: [
-          '**Déclaré par le fournisseur :** prix, granularité de facturation, types de stockage, valeurs par défaut et déclarations de sécurité tirés de [la page de tarifs de RunPod](https://www.runpod.io/pricing), de la [documentation de facturation](https://docs.runpod.io/get-started/billing-information), de la [présentation des Pods](https://docs.runpod.io/pods/overview), de la [configuration des endpoints Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), de la [documentation sur la sécurité et la conformité](https://docs.runpod.io/references/security-and-compliance) et de la [politique de confidentialité](https://www.runpod.io/legal/privacy-policy).',
+          '**Déclaré par le fournisseur :** prix, granularité de facturation, types de stockage, valeurs par défaut et déclarations de sécurité tirés de [la page de tarifs de Runpod](https://www.runpod.io/pricing), de la [documentation de facturation](https://docs.runpod.io/get-started/billing-information), de la [présentation des Pods](https://docs.runpod.io/pods/overview), de la [configuration des endpoints Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), de la [documentation sur la sécurité et la conformité](https://docs.runpod.io/references/security-and-compliance) et de la [politique de confidentialité](https://www.runpod.io/legal/privacy-policy).',
           '**Évaluation de PromptQuorum :** la notation, les jugements d\'adéquation des modèles et les conseils d\'achat ou d\'abstention, appliqués aux faits déclarés ci-dessus. Les tailles de VRAM proviennent de l\'aide-mémoire PromptQuorum cité dans la section d\'adéquation des modèles.',
           '**Non vérifié :** emplacements des centres de données, niveau de sécurité de Community Cloud, tarifs Serverless à la seconde et durées de démarrage à froid.',
           'Critères notés : prix, fiabilité, facilité de mise en place, choix de GPU, support et documentation.',
@@ -995,18 +995,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Qu\'est-ce que RunPod ?', a: 'RunPod est un service cloud qui loue des GPU NVIDIA facturés à la seconde. Il propose des Pods (un conteneur GPU que vous contrôlez) et Serverless (des workers à mise à l\'échelle automatique qui redescendent à zéro), sur les niveaux Secure Cloud et Community Cloud.' },
-          { q: 'Combien coûte une RTX 4090 sur RunPod ?', a: 'La page de tarifs de RunPod, consultée le 2026-11-22, affiche la RTX 4090 à 0.89 $ par heure sur Secure Cloud et à 0.34 $ par heure sur Community Cloud. Serverless liste séparément les GPU de la classe 24 Go ; la 4090 y est à 1.34 $ par heure. Les prix peuvent changer : consultez la page en ligne.' },
-          { q: 'Quelle est la différence entre Secure Cloud et Community Cloud ?', a: 'Selon la documentation de RunPod, Secure Cloud tourne dans des centres de données T3/T4 destinés à la production, tandis que Community Cloud met en relation des fournisseurs de calcul individuels et des utilisateurs via un système pair à pair que RunPod décrit comme sélectionné, à des prix plus bas. Les pages de documentation consultées ne donnent aucune description de sécurité de Community Cloud au-delà de l\'isolation des conteneurs et n\'y listent pas les emplacements des centres de données : gardez-y les données sensibles à l\'écart.' },
-          { q: 'Comment RunPod facture-t-il ?', a: 'Le calcul et le stockage sont facturés à la seconde à partir de crédits prépayés, sans frais d\'entrée ni de sortie. La documentation de facturation indique que vous pouvez commencer dès 10 $, que les cartes prépayées doivent déposer au moins 100 $ par transaction et que les crédits ne sont pas remboursables.' },
-          { q: 'Que se passe-t-il quand mon solde RunPod atteint zéro ?', a: 'Les Pods en cours sont arrêtés. Un Pod avec volume réseau conserve ses données ; un Pod sans volume réseau est supprimé et ses données sont irrécupérables. Le stockage du volume réseau continue d\'être facturé pendant que les Pods sont arrêtés : définissez donc une alerte de solde bas.' },
-          { q: 'RunPod Serverless prend-il en charge vLLM ?', a: 'Oui. RunPod documente un worker vLLM que vous pouvez déployer depuis le RunPod Hub ou personnaliser à partir du dépôt worker-vllm. La documentation le décrit comme un remplacement direct de l\'API OpenAI : il suffit de changer l\'URL de l\'endpoint et la clé d\'API.' },
-          { q: 'À quoi sert FlashBoot ?', a: 'La documentation indique que FlashBoot réduit les démarrages à froid en conservant l\'état du worker après l\'arrêt, ce qui permet une remise en service plus rapide qu\'un démarrage complet. Il fonctionne mieux sur les endpoints au trafic régulier. RunPod ne publie aucune durée et PromptQuorum n\'en a mesuré aucune.' },
+          { q: 'Qu\'est-ce que Runpod ?', a: 'Runpod est un service cloud qui loue des GPU NVIDIA facturés à la seconde. Il propose des Pods (un conteneur GPU que vous contrôlez) et Serverless (des workers à mise à l\'échelle automatique qui redescendent à zéro), sur les niveaux Secure Cloud et Community Cloud.' },
+          { q: 'Combien coûte une RTX 4090 sur Runpod ?', a: 'La page de tarifs de Runpod, consultée le 2026-11-22, affiche la RTX 4090 à 0.89 $ par heure sur Secure Cloud et à 0.34 $ par heure sur Community Cloud. Serverless liste séparément les GPU de la classe 24 Go ; la 4090 y est à 1.34 $ par heure. Les prix peuvent changer : consultez la page en ligne.' },
+          { q: 'Quelle est la différence entre Secure Cloud et Community Cloud ?', a: 'Selon la documentation de Runpod, Secure Cloud tourne dans des centres de données T3/T4 destinés à la production, tandis que Community Cloud met en relation des fournisseurs de calcul individuels et des utilisateurs via un système pair à pair que Runpod décrit comme sélectionné, à des prix plus bas. Les pages de documentation consultées ne donnent aucune description de sécurité de Community Cloud au-delà de l\'isolation des conteneurs et n\'y listent pas les emplacements des centres de données : gardez-y les données sensibles à l\'écart.' },
+          { q: 'Comment Runpod facture-t-il ?', a: 'Le calcul et le stockage sont facturés à la seconde à partir de crédits prépayés, sans frais d\'entrée ni de sortie. La documentation de facturation indique que vous pouvez commencer dès 10 $, que les cartes prépayées doivent déposer au moins 100 $ par transaction et que les crédits ne sont pas remboursables.' },
+          { q: 'Que se passe-t-il quand mon solde Runpod atteint zéro ?', a: 'Les Pods en cours sont arrêtés. Un Pod avec volume réseau conserve ses données ; un Pod sans volume réseau est supprimé et ses données sont irrécupérables. Le stockage du volume réseau continue d\'être facturé pendant que les Pods sont arrêtés : définissez donc une alerte de solde bas.' },
+          { q: 'Runpod Serverless prend-il en charge vLLM ?', a: 'Oui. Runpod documente un worker vLLM que vous pouvez déployer depuis le Runpod Hub ou personnaliser à partir du dépôt worker-vllm. La documentation le décrit comme un remplacement direct de l\'API OpenAI : il suffit de changer l\'URL de l\'endpoint et la clé d\'API.' },
+          { q: 'À quoi sert FlashBoot ?', a: 'La documentation indique que FlashBoot réduit les démarrages à froid en conservant l\'état du worker après l\'arrêt, ce qui permet une remise en service plus rapide qu\'un démarrage complet. Il fonctionne mieux sur les endpoints au trafic régulier. Runpod ne publie aucune durée et PromptQuorum n\'en a mesuré aucune.' },
           { q: 'Les workers actifs coûtent-ils de l\'argent à l\'inactivité ?', a: 'Oui. La documentation indique que les workers actifs sont facturés en continu, y compris sans tâche. La valeur par défaut est de 0 worker actif ; en définir 1 ou plus supprime les démarrages à froid mais ajoute un coût constant.' },
-          { q: 'Le stockage RunPod est-il gratuit ?', a: 'Non. La page de tarifs liste le disque de conteneur à 0.10 $ par Go et par mois, le disque de volume à 0.10 $ en fonctionnement et 0.20 $ à l\'inactivité, et le stockage réseau à 0.07 $ par Go et par mois sous 1 To, 0.05 $ au-delà, d\'après la consultation du 2026-11-22.' },
-          { q: 'RunPod peut-il exécuter un modèle 70B ?', a: 'Oui, sur une carte dotée d\'assez de mémoire. Un modèle 70B en Q4 demande environ 44 Go de VRAM d\'après l\'aide-mémoire de PromptQuorum : utilisez donc une carte de 48 Go (juste) ou un A100 ou H100 de 80 Go. La vitesse n\'a pas été mesurée pour ce test.' },
-          { q: 'Que dit la documentation de RunPod sur le RGPD ?', a: 'La page de sécurité et de conformité de RunPod affirme la conformité au RGPD pour les données traitées dans les régions de centres de données européens, sans citer d\'emplacements. PromptQuorum ne l\'a pas audité ; examinez les conditions de traitement des données avant d\'y placer des données personnelles. La conformité de votre usage dépend de votre propre base légale, d\'un accord de traitement des données et de tout mécanisme de transfert, car RunPod a son siège aux États-Unis.' },
-          { q: 'Puis-je me faire rembourser des crédits RunPod inutilisés ?', a: 'La documentation de facturation indique que les crédits ne sont pas remboursables, ne peuvent pas être retirés une fois déposés et ne servent qu\'aux services RunPod. N\'ajoutez que ce que vous comptez utiliser.' },
+          { q: 'Le stockage Runpod est-il gratuit ?', a: 'Non. La page de tarifs liste le disque de conteneur à 0.10 $ par Go et par mois, le disque de volume à 0.10 $ en fonctionnement et 0.20 $ à l\'inactivité, et le stockage réseau à 0.07 $ par Go et par mois sous 1 To, 0.05 $ au-delà, d\'après la consultation du 2026-11-22.' },
+          { q: 'Runpod peut-il exécuter un modèle 70B ?', a: 'Oui, sur une carte dotée d\'assez de mémoire. Un modèle 70B en Q4 demande environ 44 Go de VRAM d\'après l\'aide-mémoire de PromptQuorum : utilisez donc une carte de 48 Go (juste) ou un A100 ou H100 de 80 Go. La vitesse n\'a pas été mesurée pour ce test.' },
+          { q: 'Que dit la documentation de Runpod sur le RGPD ?', a: 'La page de sécurité et de conformité de Runpod affirme la conformité au RGPD pour les données traitées dans les régions de centres de données européens, sans citer d\'emplacements. PromptQuorum ne l\'a pas audité ; examinez les conditions de traitement des données avant d\'y placer des données personnelles. La conformité de votre usage dépend de votre propre base légale, d\'un accord de traitement des données et de tout mécanisme de transfert, car Runpod a son siège aux États-Unis.' },
+          { q: 'Puis-je me faire rembourser des crédits Runpod inutilisés ?', a: 'La documentation de facturation indique que les crédits ne sont pas remboursables, ne peuvent pas être retirés une fois déposés et ne servent qu\'aux services Runpod. N\'ajoutez que ce que vous comptez utiliser.' },
         ],
       },
       relatedReading: {
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) : le comparatif dont fait partie ce test',
           '[Test de Vast.ai](/fr/power-local-llm/vast-ai-review) : l\'alternative en place de marché',
           '[Test de Clore.ai](/fr/power-local-llm/clore-ai-review) : la place de marché libellée en crypto',
-          '[Tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) : comparaison directe des tarifs',
+          '[Tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) : comparaison directe des tarifs',
           '[Coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour) : tarifs de plusieurs fournisseurs',
           '[Calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) : quand l\'achat l\'emporte',
           '[Combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm) : dimensionner votre GPU',
@@ -1028,9 +1028,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'Avis sur RunPod (2026) : Pods, Serverless et coûts réels',
+      name: 'Avis sur Runpod (2026) : Pods, Serverless et coûts réels',
       reviewBody:
-        'RunPod loue des GPU NVIDIA facturés à la seconde, en Pods ou en endpoints Serverless, sur Secure Cloud et Community Cloud. Sa page de tarifs, consultée le 2026-11-22, affiche une RTX 4090 à 0.89 $/h (Secure) et 0.34 $/h (Community). Les crédits sont prépayés et non remboursables. L\'évaluation de PromptQuorum lui attribue 8.5/10 au global, d\'après la page de tarifs et la documentation de RunPod, et non d\'après un test pratique.',
+        'Runpod loue des GPU NVIDIA facturés à la seconde, en Pods ou en endpoints Serverless, sur Secure Cloud et Community Cloud. Sa page de tarifs, consultée le 2026-11-22, affiche une RTX 4090 à 0.89 $/h (Secure) et 0.34 $/h (Community). Les crédits sont prépayés et non remboursables. L\'évaluation de PromptQuorum lui attribue 8.5/10 au global, d\'après la page de tarifs et la documentation de Runpod, et non d\'après un test pratique.',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -1043,10 +1043,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: 'Location de GPU cloud',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'Location de GPU à la seconde avec Pods et endpoints Serverless sur Secure Cloud et Community Cloud.',
       },
     },
@@ -1064,18 +1064,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-es.webp',
     affiliateDisclosure: true,
-    title: 'Análisis de RunPod (2026): Pods, Serverless y costes reales',
-    seoTitle: 'Análisis de RunPod 2026: Pods, Serverless y costes reales',
+    title: 'Análisis de Runpod (2026): Pods, Serverless y costes reales',
+    seoTitle: 'Análisis de Runpod 2026: Pods, Serverless y costes reales',
     intro:
-      'RunPod alquila GPUs de NVIDIA por segundos, ya sea como Pods (un contenedor con GPU que controlas tú) o como endpoints Serverless (workers que escalan a cero). Si estás comparando los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) para ejecutar modelos de pesos abiertos, RunPod publica una lista amplia de GPUs, desde la RTX 3090 hasta la B300. Su página de precios, consultada el 2026-11-22, lista la RTX 4090 a $0.89 por hora en Secure Cloud y a $0.34 por hora en Community Cloud. Este análisis cubre los dos productos de facturación, en qué se diferencian Secure y Community Cloud, qué dicen los docs sobre el tratamiento de datos y los costes fáciles de pasar por alto, como el almacenamiento inactivo y lo que ocurre cuando se agotan los créditos.',
+      'Runpod alquila GPUs de NVIDIA por segundos, ya sea como Pods (un contenedor con GPU que controlas tú) o como endpoints Serverless (workers que escalan a cero). Si estás comparando los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) para ejecutar modelos de pesos abiertos, Runpod publica una lista amplia de GPUs, desde la RTX 3090 hasta la B300. Su página de precios, consultada el 2026-11-22, lista la RTX 4090 a $0.89 por hora en Secure Cloud y a $0.34 por hora en Community Cloud. Este análisis cubre los dos productos de facturación, en qué se diferencian Secure y Community Cloud, qué dicen los docs sobre el tratamiento de datos y los costes fáciles de pasar por alto, como el almacenamiento inactivo y lo que ocurre cuando se agotan los créditos.',
     metaDescription:
-      'Análisis de RunPod: Pods vs Serverless, Secure vs Community Cloud, facturación por segundo, RTX 4090 desde $0.34/h (página de precios de RunPod, 2026-11-22), almacenamiento y datos.',
+      'Análisis de Runpod: Pods vs Serverless, Secure vs Community Cloud, facturación por segundo, RTX 4090 desde $0.34/h (página de precios de Runpod, 2026-11-22), almacenamiento y datos.',
     twitterDescription:
-      'RunPod (2026): GPU facturada por segundo, Pods y Serverless, Secure vs Community Cloud. Precios consultados, puntuación y los costes que sorprenden a quien alquila por primera vez.',
+      'Runpod (2026): GPU facturada por segundo, Pods y Serverless, Secure vs Community Cloud. Precios consultados, puntuación y los costes que sorprenden a quien alquila por primera vez.',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores y equipos pequeños que alquilan GPUs en la nube para ejecutar o ajustar LLMs de pesos abiertos',
-    primaryTerm: 'análisis de RunPod',
+    primaryTerm: 'análisis de Runpod',
     targetKeywords: [
       'análisis runpod',
       'precios runpod',
@@ -1086,12 +1086,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'vale la pena runpod',
     ],
     leadAnswerBlock:
-      '**RunPod es un servicio de alquiler de GPUs por segundo con dos productos: Pods (un contenedor con GPU persistente) y Serverless (workers con autoescalado que escalan a cero); la página de precios, consultada el 2026-11-22, lista una RTX 4090 a $0.89/h en Secure Cloud y a $0.34/h en Community Cloud.** Valoración de PromptQuorum, basada en la página de precios y la documentación de RunPod y no en una prueba práctica de laboratorio: 8.5/10 en conjunto. Sus puntos fuertes son la variedad de GPUs y la flexibilidad de facturación; los débiles, los cargos por almacenamiento inactivo, los créditos prepagados no reembolsables y Community Cloud, cuya seguridad las páginas de documentación revisadas (consultadas el 2026-11-22) no describen más allá del aislamiento de contenedores. → [Consulta los precios de GPU de RunPod](https://www.runpod.io/pricing)',
+      '**Runpod es un servicio de alquiler de GPUs por segundo con dos productos: Pods (un contenedor con GPU persistente) y Serverless (workers con autoescalado que escalan a cero); la página de precios, consultada el 2026-11-22, lista una RTX 4090 a $0.89/h en Secure Cloud y a $0.34/h en Community Cloud.** Valoración de PromptQuorum, basada en la página de precios y la documentación de Runpod y no en una prueba práctica de laboratorio: 8.5/10 en conjunto. Sus puntos fuertes son la variedad de GPUs y la flexibilidad de facturación; los débiles, los cargos por almacenamiento inactivo, los créditos prepagados no reembolsables y Community Cloud, cuya seguridad las páginas de documentación revisadas (consultadas el 2026-11-22) no describen más allá del aislamiento de contenedores. → [Consulta los precios de GPU de Runpod](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       es: {
-        question: '¿Es RunPod una buena opción para ejecutar LLMs de pesos abiertos?',
+        question: '¿Es Runpod una buena opción para ejecutar LLMs de pesos abiertos?',
         answer:
-          'Sí, para alquilar GPUs por horas o segundos sin contrato, con reservas en el control de costes y en la sensibilidad de los datos. Los Pods te dan un contenedor con GPU para trabajo interactivo, fine-tuning o un servidor de larga duración. Serverless ejecuta workers que escalan a cero y ofrece un worker de vLLM documentado con una API compatible con OpenAI. RunPod indica facturación por segundo sin cargos de entrada ni de salida de datos. Secure Cloud funciona en centros de datos T3/T4; Community Cloud conecta proveedores de cómputo individuales que RunPod describe como verificados, a precios más bajos. Los precios de abajo proceden de la página de precios de RunPod, consultada el 2026-11-22.',
+          'Sí, para alquilar GPUs por horas o segundos sin contrato, con reservas en el control de costes y en la sensibilidad de los datos. Los Pods te dan un contenedor con GPU para trabajo interactivo, fine-tuning o un servidor de larga duración. Serverless ejecuta workers que escalan a cero y ofrece un worker de vLLM documentado con una API compatible con OpenAI. Runpod indica facturación por segundo sin cargos de entrada ni de salida de datos. Secure Cloud funciona en centros de datos T3/T4; Community Cloud conecta proveedores de cómputo individuales que Runpod describe como verificados, a precios más bajos. Los precios de abajo proceden de la página de precios de Runpod, consultada el 2026-11-22.',
         bullets: [
           'Pods: RTX 4090 a $0.89/h (Secure Cloud) o $0.34/h (Community Cloud)',
           'Serverless: GPUs de 24 GB desde $0.75/h y H100 de 80 GB a $5.89/h, con escalado a cero en reposo',
@@ -1107,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Puntuación', anchor: 'scorecard' },
       { label: 'Puntos clave', anchor: 'tldr' },
       { label: 'Veredicto', anchor: 'verdict' },
-      { label: 'Cómo funciona RunPod', anchor: 'how-it-works' },
+      { label: 'Cómo funciona Runpod', anchor: 'how-it-works' },
       { label: 'Precios y costes reales', anchor: 'pricing' },
       { label: 'Qué modelos caben', anchor: 'inference-fit' },
       { label: 'Qué puedes construir', anchor: 'use-cases' },
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'RunPod alquila GPUs de NVIDIA facturadas por segundo, como Pods para trabajo persistente o como endpoints Serverless que escalan a cero, con niveles Secure Cloud y Community Cloud, este último más barato.' },
+      { type: 'one-sentence', content: 'Runpod alquila GPUs de NVIDIA facturadas por segundo, como Pods para trabajo persistente o como endpoints Serverless que escalan a cero, con niveles Secure Cloud y Community Cloud, este último más barato.' },
       { type: 'plain-terms', content: 'En lugar de comprar una tarjeta gráfica, alquilas una por internet y pagas solo los segundos que funciona. Un Pod es una máquina alquilada a la que te conectas. Serverless es una máquina alquilada que se enciende sola cuando llega una petición y se apaga cuando está inactiva. El nivel más barato usa hardware de otras personas, así que conviene para trabajo no sensible.' },
     ],
     sections: {
@@ -1129,28 +1129,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: 'Guía rápida de decisión. Veredicto de PromptQuorum: una opción por defecto sólida para alquilar GPUs por segundo, siempre que gestiones activamente el almacenamiento y los créditos.',
         items: [
-          '**Elige RunPod si:**',
+          '**Elige Runpod si:**',
           'Quieres facturación por segundo de GPU y sin contrato',
           'Necesitas mucha variedad de GPUs, desde tarjetas de consumo de 24 GB hasta H100, H200 y B200',
           'Quieres un endpoint de inferencia con autoescalado que escale a cero',
           'Quieres un worker de vLLM documentado con una API compatible con OpenAI',
           'Puedes ejecutar cargas no sensibles en Community Cloud, o pagar Secure Cloud',
-          '**Evita RunPod si:**',
+          '**Evita Runpod si:**',
           'Necesitas créditos reembolsables o facturación con factura en volúmenes pequeños (los créditos no son reembolsables)',
           'Necesitas ubicaciones de centros de datos documentadas por región (los docs solo mencionan "regiones de centros de datos europeos")',
           'Procesas datos personales sensibles y necesitas garantías de seguridad en Community Cloud (los docs no las describen)',
           'Solo ejecutas un modelo de 7B de vez en cuando y una GPU local ya lo cubre',
         ],
         affiliateLinks: [
-          { label: 'Consulta los precios de GPU de RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 desde $0.34/h (Community), $0.89/h (Secure)' },
+          { label: 'Consulta los precios de GPU de Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 desde $0.34/h (Community), $0.89/h (Secure)' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'Puntuación de RunPod',
+        title: 'Puntuación de Runpod',
         content:
-          '**Valoración de PromptQuorum, basada en la página de precios y la documentación de RunPod consultadas el 2026-11-22; no es una prueba práctica de laboratorio del servicio.** Las puntuaciones reflejan la idoneidad para ejecutar o ajustar LLMs de pesos abiertos.',
+          '**Valoración de PromptQuorum, basada en la página de precios y la documentación de Runpod consultadas el 2026-11-22; no es una prueba práctica de laboratorio del servicio.** Las puntuaciones reflejan la idoneidad para ejecutar o ajustar LLMs de pesos abiertos.',
         columns: ['Categoría', 'Puntuación', 'Motivo'],
         rows: [
           { 'Categoría': 'Precio', 'Puntuación': '8/10', 'Motivo': 'Community Cloud y la facturación por segundo son baratas; el almacenamiento inactivo suma' },
@@ -1160,14 +1160,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Categoría': 'Soporte y docs', 'Puntuación': '8.5/10', 'Motivo': 'Docs detallados sobre facturación, almacenamiento y Serverless' },
           { 'Categoría': 'Global', 'Puntuación': '8.5/10', 'Motivo': 'Alquiler flexible; gestiona almacenamiento, créditos y sensibilidad de datos' },
         ],
-        note: 'Estas puntuaciones son la valoración editorial de PromptQuorum a partir de los precios y la documentación publicados por RunPod (consulta "Cómo evaluamos" más abajo). No son el resultado de que PromptQuorum haya ejecutado benchmarks ni pruebas prolongadas en el servicio.',
+        note: 'Estas puntuaciones son la valoración editorial de PromptQuorum a partir de los precios y la documentación publicados por Runpod (consulta "Cómo evaluamos" más abajo). No son el resultado de que PromptQuorum haya ejecutado benchmarks ni pruebas prolongadas en el servicio.',
       },
       tldr: {
         id: 'tldr',
         title: 'Puntos clave',
         isTldr: true,
         items: [
-          'RunPod vende tiempo de GPU por segundo, en dos productos: Pods y Serverless (página de precios, consultada el 2026-11-22)',
+          'Runpod vende tiempo de GPU por segundo, en dos productos: Pods y Serverless (página de precios, consultada el 2026-11-22)',
           'RTX 4090: $0.89/h en Secure Cloud, $0.34/h en Community Cloud; H100 SXM: $4.39/h en Secure, $2.69/h en Community',
           'Serverless se muestra por hora en la página, por ejemplo GPUs de 24 GB a $0.75/h y H100 de 80 GB a $5.89/h',
           'El almacenamiento va aparte: almacenamiento en red $0.07/GB/mes por debajo de 1 TB, disco de volumen $0.20/GB/mes mientras está inactivo',
@@ -1178,30 +1178,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: 'Veredicto: quién debería usar RunPod',
+        title: 'Veredicto: quién debería usar Runpod',
         content:
-          '**Usa RunPod si quieres alquilar una GPU concreta por segundos y estás dispuesto a vigilar los cargos de almacenamiento y tu saldo de créditos.** Su página de precios, consultada el 2026-11-22, lista GPUs desde la RTX 3090 hasta la B300, y Community Cloud sitúa una RTX 4090 a $0.34/h. Para una sesión puntual de fine-tuning o un fin de semana de pruebas, la facturación por segundo significa que pagas los minutos que usas.\n\n**RunPod no es la elección correcta por ser la más barata en todas las líneas; es la correcta cuando la variedad de GPUs, la facturación por segundo y una vía documentada de vLLM serverless pesan más que una política de reembolso.** Los créditos no son reembolsables y los docs no describen la seguridad de Community Cloud, así que mantén los datos sensibles en Secure Cloud o fuera de la plataforma.\n\nSi la duda principal es el precio frente a un marketplace entre pares, lee la [comparativa de precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) antes de recargar créditos.',
+          '**Usa Runpod si quieres alquilar una GPU concreta por segundos y estás dispuesto a vigilar los cargos de almacenamiento y tu saldo de créditos.** Su página de precios, consultada el 2026-11-22, lista GPUs desde la RTX 3090 hasta la B300, y Community Cloud sitúa una RTX 4090 a $0.34/h. Para una sesión puntual de fine-tuning o un fin de semana de pruebas, la facturación por segundo significa que pagas los minutos que usas.\n\n**Runpod no es la elección correcta por ser la más barata en todas las líneas; es la correcta cuando la variedad de GPUs, la facturación por segundo y una vía documentada de vLLM serverless pesan más que una política de reembolso.** Los créditos no son reembolsables y los docs no describen la seguridad de Community Cloud, así que mantén los datos sensibles en Secure Cloud o fuera de la plataforma.\n\nSi la duda principal es el precio frente a un marketplace entre pares, lee la [comparativa de precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) antes de recargar créditos.',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'Cómo funciona RunPod: Pods, Serverless y niveles de nube',
+        title: 'Cómo funciona Runpod: Pods, Serverless y niveles de nube',
         content:
-          '**RunPod tiene dos productos de cómputo y dos niveles de hardware: Pods o Serverless, en Secure Cloud o en Community Cloud.** Según los docs, los Pods y los workers de Serverless se ejecutan cada uno en su propio contenedor, separado de otras cargas, y ambos se facturan por segundo.',
+          '**Runpod tiene dos productos de cómputo y dos niveles de hardware: Pods o Serverless, en Secure Cloud o en Community Cloud.** Según los docs, los Pods y los workers de Serverless se ejecutan cada uno en su propio contenedor, separado de otras cargas, y ambos se facturan por segundo.',
         columns: ['Opción', 'Qué es'],
         rows: [
           { 'Opción': 'Pod', 'Qué es': 'Contenedor con GPU que controlas; facturado en uso' },
           { 'Opción': 'Serverless', 'Qué es': 'Workers que escalan a cero; se factura mientras trabajan' },
           { 'Opción': 'Secure Cloud', 'Qué es': 'Centros de datos T3/T4, orientado a producción' },
-          { 'Opción': 'Community Cloud', 'Qué es': 'Proveedores individuales (RunPod: «verificados»), precios más bajos' },
+          { 'Opción': 'Community Cloud', 'Qué es': 'Proveedores individuales (Runpod: «verificados»), precios más bajos' },
           { 'Opción': 'Disco de contenedor', 'Qué es': 'Temporal; se pierde al detener o eliminar el Pod' },
           { 'Opción': 'Disco de volumen', 'Qué es': 'Persiste al detener/reiniciar; montado en /workspace' },
           { 'Opción': 'Volumen de red', 'Qué es': 'Almacenamiento independiente conectable a Pods o endpoints' },
         ],
         items: [
           '**Pods vs Serverless:** usa un Pod para trabajo interactivo, fine-tuning y servidores de larga duración; usa Serverless cuando las peticiones llegan a ráfagas y el tiempo inactivo no debe costar nada.',
-          '**Arranques en frío:** un worker se factura durante el arranque en frío y durante su tiempo de espera inactivo. RunPod documenta FlashBoot como la retención del estado del worker tras apagarse para reactivarlo más rápido; los docs no dan cifras de tiempo y dicen que funciona mejor en endpoints con tráfico constante.',
+          '**Arranques en frío:** un worker se factura durante el arranque en frío y durante su tiempo de espera inactivo. Runpod documenta FlashBoot como la retención del estado del worker tras apagarse para reactivarlo más rápido; los docs no dan cifras de tiempo y dicen que funciona mejor en endpoints con tráfico constante.',
           '**Workers activos:** el valor por defecto es 0. Fijar 1 o más elimina los arranques en frío pero, según los docs, genera cargos continuos, incluso cuando no hay trabajos. Valores por defecto consultados: tiempo de espera inactivo de 5 segundos (consola), máximo de 3 workers.',
-          '**vLLM en Serverless:** RunPod documenta un worker de vLLM que se puede desplegar desde RunPod Hub, descrito como sustituto directo de la API de OpenAI (cambia la URL del endpoint y la clave de API). Los detalles de configuración están en los [docs del worker de vLLM de RunPod](https://docs.runpod.io/serverless/vllm/overview). Para conocer el motor, consulta [vLLM explicado](/es/power-local-llm/vllm-explained).',
+          '**vLLM en Serverless:** Runpod documenta un worker de vLLM que se puede desplegar desde Runpod Hub, descrito como sustituto directo de la API de OpenAI (cambia la URL del endpoint y la clave de API). Los detalles de configuración están en los [docs del worker de vLLM de Runpod](https://docs.runpod.io/serverless/vllm/overview). Para conocer el motor, consulta [vLLM explicado](/es/power-local-llm/vllm-explained).',
           '**Volumen de red:** conserva los pesos del modelo fuera de cualquier Pod concreto, así no los descargas de nuevo cada vez.',
         ],
       },
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Precios y costes reales',
         content:
-          '**Los Pods se cobran por GPU y hora y se facturan por segundo; Community Cloud es más barato que Secure Cloud en todas las GPUs de la tabla.** Todos los precios están en USD y proceden de la [página de precios de RunPod](https://www.runpod.io/pricing), consultada el 2026-11-22, y pueden cambiar.',
+          '**Los Pods se cobran por GPU y hora y se facturan por segundo; Community Cloud es más barato que Secure Cloud en todas las GPUs de la tabla.** Todos los precios están en USD y proceden de la [página de precios de Runpod](https://www.runpod.io/pricing), consultada el 2026-11-22, y pueden cambiar.',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { 'GPU': 'RTX 3090', 'Secure': '$0.50/h', 'Community': '$0.22/h' },
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para tarifas por hora entre proveedores, consulta [coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour).',
         ],
         affiliateLinks: [
-          { label: 'Ver precios de Pods y Serverless de RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Ver precios de Pods y Serverless de Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -1240,24 +1240,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qué modelos caben en cada GPU',
         content:
           '**Una sola tarjeta de 24 GB cubre modelos de hasta unos 32B en Q4, y un modelo de 70B en Q4 necesita unos 44 GB de VRAM, así que requiere una tarjeta de 48 GB o más.** Los tamaños proceden de la [hoja de referencia de VRAM de los destilados de DeepSeek-R1](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de PromptQuorum (Q4_K_M). La velocidad en tokens por segundo no se indica porque no se midió para este análisis.',
-        columns: ['Tamaño del modelo (Q4)', 'VRAM necesaria', 'Clase de GPU en RunPod'],
+        columns: ['Tamaño del modelo (Q4)', 'VRAM necesaria', 'Clase de GPU en Runpod'],
         rows: [
-          { 'Tamaño del modelo (Q4)': '7B–8B', 'VRAM necesaria': '~5.5–6 GB', 'Clase de GPU en RunPod': 'Cualquier tarjeta de 16–24 GB (A4000, L4, 3090)' },
-          { 'Tamaño del modelo (Q4)': '14B', 'VRAM necesaria': '~9.5 GB', 'Clase de GPU en RunPod': 'Tarjeta de 16–24 GB' },
-          { 'Tamaño del modelo (Q4)': '32B', 'VRAM necesaria': '~20.5 GB', 'Clase de GPU en RunPod': 'Tarjeta de 24 GB (4090, justa) o 32–48 GB' },
-          { 'Tamaño del modelo (Q4)': '70B', 'VRAM necesaria': '~44 GB', 'Clase de GPU en RunPod': 'Tarjeta de 48 GB (justa) o A100/H100 de 80 GB' },
+          { 'Tamaño del modelo (Q4)': '7B–8B', 'VRAM necesaria': '~5.5–6 GB', 'Clase de GPU en Runpod': 'Cualquier tarjeta de 16–24 GB (A4000, L4, 3090)' },
+          { 'Tamaño del modelo (Q4)': '14B', 'VRAM necesaria': '~9.5 GB', 'Clase de GPU en Runpod': 'Tarjeta de 16–24 GB' },
+          { 'Tamaño del modelo (Q4)': '32B', 'VRAM necesaria': '~20.5 GB', 'Clase de GPU en Runpod': 'Tarjeta de 24 GB (4090, justa) o 32–48 GB' },
+          { 'Tamaño del modelo (Q4)': '70B', 'VRAM necesaria': '~44 GB', 'Clase de GPU en Runpod': 'Tarjeta de 48 GB (justa) o A100/H100 de 80 GB' },
         ],
         items: [
           'Valoración de PromptQuorum: un modelo de 70B en Q4 deja poca memoria para el contexto en una tarjeta de 48 GB; una de 80 GB da margen para prompts más largos.',
           'La tabla de Serverless lista A100 y H100 a 80 GB y L40/L40S a 48 GB, así que son los puntos de entrada para 70B en endpoints.',
           'Para comprobar cualquier otro modelo, usa la [guía de VRAM para LLMs locales](/es/local-llms/how-much-vram-local-llm). Para comparar alquilar con comprar, usa la [calculadora de coste: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
-          'En un Pod puedes instalar [Ollama](/es/local-llms/how-to-install-ollama) o vLLM por tu cuenta; PromptQuorum no ha hecho benchmarks de ninguno en hardware de RunPod.',
+          'En un Pod puedes instalar [Ollama](/es/local-llms/how-to-install-ollama) o vLLM por tu cuenta; PromptQuorum no ha hecho benchmarks de ninguno en hardware de Runpod.',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: 'Qué puedes construir con él',
-        content: '**RunPod encaja en trabajos que necesitan una GPU durante horas o días, o en un endpoint que queda inactivo entre ráfagas.**',
+        content: '**Runpod encaja en trabajos que necesitan una GPU durante horas o días, o en un endpoint que queda inactivo entre ráfagas.**',
         items: [
           '**Buen ajuste:** ejecuciones de fine-tuning, experimentos con modelos de 7B–32B y trabajos por lotes facturados solo mientras se ejecutan. Consulta la [mejor GPU en la nube para fine-tuning por menos de $1 la hora](/es/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
           '**Buen ajuste:** una API de inferencia en Serverless con el worker de vLLM cuando el tráfico llega a ráfagas. Para elegir servidores a escala de producción, consulta los [servidores de inferencia LLM empresariales](/es/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
@@ -1269,22 +1269,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: 'Riesgo y confianza',
         content:
-          '**Solo hechos, según la documentación de RunPod consultada el 2026-11-22: el pago es crédito prepagado, Secure Cloud está alojado en centros de datos T3/T4 y Community Cloud usa proveedores de cómputo individuales.** PromptQuorum no ha auditado a RunPod ni a sus hosts.',
+          '**Solo hechos, según la documentación de Runpod consultada el 2026-11-22: el pago es crédito prepagado, Secure Cloud está alojado en centros de datos T3/T4 y Community Cloud usa proveedores de cómputo individuales.** PromptQuorum no ha auditado a Runpod ni a sus hosts.',
         items: [
           '**Modelo de facturación:** créditos prepagados; facturación por segundo del cómputo y el almacenamiento; los créditos no son reembolsables ni se pueden retirar; el pago automático requiere una tarjeta guardada.',
-          '**Origen del hardware:** Secure Cloud funciona en centros de datos T3/T4. Community Cloud conecta a proveedores de cómputo individuales con los usuarios mediante lo que RunPod llama un sistema entre pares verificado.',
+          '**Origen del hardware:** Secure Cloud funciona en centros de datos T3/T4. Community Cloud conecta a proveedores de cómputo individuales con los usuarios mediante lo que Runpod llama un sistema entre pares verificado.',
           '**Aislamiento:** los docs dicen que cada Pod o worker se ejecuta en su propio contenedor con una separación estricta de otras cargas.',
-          '**Acceso del host:** los términos de RunPod prohíben a los hosts inspeccionar los datos de un Pod o worker; los docs no explican cómo se aplica esto técnicamente.',
-          '**Certificaciones:** los docs indican que los socios de infraestructura de Secure Cloud cumplen SOC 2, ISO 27001 y PCI DSS. Esto se atribuye a los socios, no se presenta como certificación propia de RunPod. Los docs no describen la seguridad de Community Cloud.',
-          '**RGPD (GDPR):** los docs afirman el cumplimiento del RGPD para los datos procesados en regiones de centros de datos europeos y no listan ubicaciones concretas. La política de privacidad cubre los datos del sitio web e indica que RunPod tiene su sede en Estados Unidos.',
+          '**Acceso del host:** los términos de Runpod prohíben a los hosts inspeccionar los datos de un Pod o worker; los docs no explican cómo se aplica esto técnicamente.',
+          '**Certificaciones:** los docs indican que los socios de infraestructura de Secure Cloud cumplen SOC 2, ISO 27001 y PCI DSS. Esto se atribuye a los socios, no se presenta como certificación propia de Runpod. Los docs no describen la seguridad de Community Cloud.',
+          '**RGPD (GDPR):** los docs afirman el cumplimiento del RGPD para los datos procesados en regiones de centros de datos europeos y no listan ubicaciones concretas. La política de privacidad cubre los datos del sitio web e indica que Runpod tiene su sede en Estados Unidos.',
           '**Reembolsos y créditos:** ninguno más allá de lo no reembolsable indicado arriba; en la página de facturación no se encontraron condiciones de planes de ahorro.',
-          '**Regla práctica (valoración de PromptQuorum):** mantén los datos personales sensibles fuera de Community Cloud y revisa los términos de tratamiento de datos de RunPod antes de usarlo con datos regulados. Esto no es asesoramiento jurídico; decidir si un uso concreto es lícito te corresponde a ti y a tu asesor de protección de datos.',
+          '**Regla práctica (valoración de PromptQuorum):** mantén los datos personales sensibles fuera de Community Cloud y revisa los términos de tratamiento de datos de Runpod antes de usarlo con datos regulados. Esto no es asesoramiento jurídico; decidir si un uso concreto es lícito te corresponde a ti y a tu asesor de protección de datos.',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: 'Pros y contras',
-        content: '**RunPod cambia flexibilidad de reembolso por variedad de GPUs y facturación por segundo.** Visión equilibrada a continuación.',
+        content: '**Runpod cambia flexibilidad de reembolso por variedad de GPUs y facturación por segundo.** Visión equilibrada a continuación.',
         items: [
           '**Pros**',
           'Facturación por segundo, sin compromiso y sin cargos de entrada ni salida',
@@ -1306,15 +1306,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Crea una cuenta en [runpod.io](https://www.runpod.io/), añade créditos prepagados y elige una plantilla de Pod o despliega un endpoint Serverless.** Comprueba los precios actuales antes de comprometerte; las cifras de aquí se consultaron el 2026-11-22.',
         items: [
-          'Paso 1: crea una cuenta de RunPod y añade créditos (los docs dicen que puedes empezar con solo $10; las tarjetas prepago necesitan $100 por transacción).',
+          'Paso 1: crea una cuenta de Runpod y añade créditos (los docs dicen que puedes empezar con solo $10; las tarjetas prepago necesitan $100 por transacción).',
           'Paso 2: decide entre Secure Cloud y Community Cloud según la sensibilidad de los datos y elige una GPU de la tabla de ajuste de modelos de arriba.',
           'Paso 3: conecta un volumen de red si quieres que los pesos o checkpoints sobrevivan a que un Pod se detenga o se termine.',
           'Paso 4: configura una alerta por correo de saldo bajo en facturación, para que un saldo cero no detenga un Pod de forma inesperada.',
-          'Paso 5: para Serverless, despliega el worker de vLLM desde RunPod Hub y deja los workers activos en 0 salvo que necesites eliminar los arranques en frío.',
+          'Paso 5: para Serverless, despliega el worker de vLLM desde Runpod Hub y deja los workers activos en 0 salvo que necesites eliminar los arranques en frío.',
         ],
         affiliateLinks: [
-          { label: 'Crear una cuenta de RunPod →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'Consulta los precios de GPU de RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Crear una cuenta de Runpod →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'Consulta los precios de GPU de Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -1332,9 +1332,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: 'Cómo evaluamos',
         content:
-          '**PromptQuorum no ha probado este análisis de forma práctica.** PromptQuorum no alquiló GPUs, no ejecutó benchmarks ni midió tokens por segundo ni tiempos de arranque en frío para esta página. Se basa en las propias páginas de RunPod, consultadas el 2026-11-22.',
+          '**PromptQuorum no ha probado este análisis de forma práctica.** PromptQuorum no alquiló GPUs, no ejecutó benchmarks ni midió tokens por segundo ni tiempos de arranque en frío para esta página. Se basa en las propias páginas de Runpod, consultadas el 2026-11-22.',
         items: [
-          '**Declarado por el proveedor:** precios, granularidad de facturación, tipos de almacenamiento, valores por defecto y declaraciones de seguridad de [precios de RunPod](https://www.runpod.io/pricing), [docs de facturación](https://docs.runpod.io/get-started/billing-information), [resumen de Pods](https://docs.runpod.io/pods/overview), [configuración de endpoints Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [docs de seguridad y cumplimiento](https://docs.runpod.io/references/security-and-compliance) y la [política de privacidad](https://www.runpod.io/legal/privacy-policy).',
+          '**Declarado por el proveedor:** precios, granularidad de facturación, tipos de almacenamiento, valores por defecto y declaraciones de seguridad de [precios de Runpod](https://www.runpod.io/pricing), [docs de facturación](https://docs.runpod.io/get-started/billing-information), [resumen de Pods](https://docs.runpod.io/pods/overview), [configuración de endpoints Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [docs de seguridad y cumplimiento](https://docs.runpod.io/references/security-and-compliance) y la [política de privacidad](https://www.runpod.io/legal/privacy-policy).',
           '**Valoración de PromptQuorum:** la puntuación, los juicios de ajuste de modelos y los consejos de compra/evitar, aplicados a los hechos declarados por el proveedor. Los tamaños de VRAM proceden de la hoja de referencia de PromptQuorum enlazada en la sección de ajuste de modelos.',
           '**No verificado:** ubicaciones de centros de datos, postura de seguridad de Community Cloud, tarifas por segundo de Serverless y tiempos de arranque en frío.',
           'Criterios puntuados: precio, fiabilidad, facilidad de configuración, variedad de GPUs, soporte y docs.',
@@ -1344,18 +1344,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Qué es RunPod?', a: 'RunPod es un servicio en la nube que alquila GPUs de NVIDIA facturadas por segundo. Ofrece Pods (un contenedor con GPU que controlas) y Serverless (workers con autoescalado que escalan a cero), en los niveles Secure Cloud y Community Cloud.' },
-          { q: '¿Cuánto cuesta una RTX 4090 en RunPod?', a: 'La página de precios de RunPod, consultada el 2026-11-22, lista la RTX 4090 a $0.89 por hora en Secure Cloud y a $0.34 por hora en Community Cloud. Serverless lista aparte las GPUs de clase 24 GB; la 4090 cuesta allí $1.34 por hora. Los precios pueden cambiar, así que consulta la página actual.' },
-          { q: '¿Cuál es la diferencia entre Secure Cloud y Community Cloud?', a: 'Según los docs de RunPod, Secure Cloud funciona en centros de datos T3/T4 orientados a producción, mientras que Community Cloud conecta a proveedores de cómputo individuales con los usuarios mediante un sistema entre pares que RunPod describe como verificado y a precios más bajos. Las páginas de documentación revisadas no dan una descripción de seguridad de Community Cloud más allá del aislamiento de contenedores ni listan ubicaciones de centros de datos, así que mantén los datos sensibles fuera.' },
-          { q: '¿Cómo factura RunPod?', a: 'El cómputo y el almacenamiento se facturan por segundo con créditos prepagados, sin cargos de entrada ni salida. Los docs de facturación dicen que puedes empezar con solo $10, que las tarjetas prepago deben ingresar al menos $100 por transacción y que los créditos no son reembolsables.' },
-          { q: '¿Qué pasa cuando mi saldo de RunPod llega a cero?', a: 'Los Pods en ejecución se detienen. Un Pod con volumen de red conserva sus datos; uno sin volumen se termina y sus datos no se pueden recuperar. El almacenamiento del volumen de red sigue acumulando cargos mientras los Pods están detenidos, así que configura una alerta de saldo bajo.' },
-          { q: '¿Serverless de RunPod admite vLLM?', a: 'Sí. RunPod documenta un worker de vLLM que puedes desplegar desde RunPod Hub o personalizar desde el repositorio worker-vllm. Los docs lo describen como un sustituto directo de la API de OpenAI: cambia la URL del endpoint y la clave de API.' },
-          { q: '¿Qué hace FlashBoot?', a: 'Los docs dicen que FlashBoot reduce los arranques en frío al retener el estado del worker tras apagarse, lo que permite reactivarlo más rápido que un arranque nuevo. Funciona mejor en endpoints con tráfico constante. RunPod no publica cifras de tiempo y PromptQuorum no midió ninguna.' },
+          { q: '¿Qué es Runpod?', a: 'Runpod es un servicio en la nube que alquila GPUs de NVIDIA facturadas por segundo. Ofrece Pods (un contenedor con GPU que controlas) y Serverless (workers con autoescalado que escalan a cero), en los niveles Secure Cloud y Community Cloud.' },
+          { q: '¿Cuánto cuesta una RTX 4090 en Runpod?', a: 'La página de precios de Runpod, consultada el 2026-11-22, lista la RTX 4090 a $0.89 por hora en Secure Cloud y a $0.34 por hora en Community Cloud. Serverless lista aparte las GPUs de clase 24 GB; la 4090 cuesta allí $1.34 por hora. Los precios pueden cambiar, así que consulta la página actual.' },
+          { q: '¿Cuál es la diferencia entre Secure Cloud y Community Cloud?', a: 'Según los docs de Runpod, Secure Cloud funciona en centros de datos T3/T4 orientados a producción, mientras que Community Cloud conecta a proveedores de cómputo individuales con los usuarios mediante un sistema entre pares que Runpod describe como verificado y a precios más bajos. Las páginas de documentación revisadas no dan una descripción de seguridad de Community Cloud más allá del aislamiento de contenedores ni listan ubicaciones de centros de datos, así que mantén los datos sensibles fuera.' },
+          { q: '¿Cómo factura Runpod?', a: 'El cómputo y el almacenamiento se facturan por segundo con créditos prepagados, sin cargos de entrada ni salida. Los docs de facturación dicen que puedes empezar con solo $10, que las tarjetas prepago deben ingresar al menos $100 por transacción y que los créditos no son reembolsables.' },
+          { q: '¿Qué pasa cuando mi saldo de Runpod llega a cero?', a: 'Los Pods en ejecución se detienen. Un Pod con volumen de red conserva sus datos; uno sin volumen se termina y sus datos no se pueden recuperar. El almacenamiento del volumen de red sigue acumulando cargos mientras los Pods están detenidos, así que configura una alerta de saldo bajo.' },
+          { q: '¿Serverless de Runpod admite vLLM?', a: 'Sí. Runpod documenta un worker de vLLM que puedes desplegar desde Runpod Hub o personalizar desde el repositorio worker-vllm. Los docs lo describen como un sustituto directo de la API de OpenAI: cambia la URL del endpoint y la clave de API.' },
+          { q: '¿Qué hace FlashBoot?', a: 'Los docs dicen que FlashBoot reduce los arranques en frío al retener el estado del worker tras apagarse, lo que permite reactivarlo más rápido que un arranque nuevo. Funciona mejor en endpoints con tráfico constante. Runpod no publica cifras de tiempo y PromptQuorum no midió ninguna.' },
           { q: '¿Cuestan dinero los workers activos cuando están inactivos?', a: 'Sí. Los docs dicen que los workers activos generan cargos de forma continua, incluso cuando no tienen trabajos. El valor por defecto es 0 workers activos; fijar 1 o más elimina los arranques en frío pero añade un coste constante.' },
-          { q: '¿Es gratis el almacenamiento de RunPod?', a: 'No. La página de precios lista el disco de contenedor a $0.10 por GB al mes, el disco de volumen a $0.10 en uso y $0.20 inactivo, y el almacenamiento en red a $0.07 por GB al mes por debajo de 1 TB y $0.05 por encima, según lo consultado el 2026-11-22.' },
-          { q: '¿Puede RunPod ejecutar un modelo de 70B?', a: 'Sí, en una tarjeta con memoria suficiente. Un modelo de 70B en Q4 necesita unos 44 GB de VRAM según la hoja de referencia de PromptQuorum, así que usa una tarjeta de 48 GB (justa) o una A100 o H100 de 80 GB. La velocidad no se midió para este análisis.' },
-          { q: '¿Qué dice la documentación de RunPod sobre el RGPD (GDPR)?', a: 'La página de seguridad y cumplimiento de RunPod afirma el cumplimiento del RGPD para los datos procesados en regiones de centros de datos europeos, sin listar ubicaciones. PromptQuorum no lo ha auditado; revisa los términos de tratamiento de datos antes de usar datos personales. Que tu uso sea conforme depende de tu propia base jurídica, de un contrato de encargado del tratamiento y de cualquier mecanismo de transferencia, porque RunPod tiene su sede en Estados Unidos.' },
-          { q: '¿Puedo obtener un reembolso de los créditos de RunPod no usados?', a: 'Los docs de facturación dicen que los créditos no son reembolsables, no se pueden retirar una vez ingresados y solo sirven para servicios de RunPod. Añade solo lo que esperas usar.' },
+          { q: '¿Es gratis el almacenamiento de Runpod?', a: 'No. La página de precios lista el disco de contenedor a $0.10 por GB al mes, el disco de volumen a $0.10 en uso y $0.20 inactivo, y el almacenamiento en red a $0.07 por GB al mes por debajo de 1 TB y $0.05 por encima, según lo consultado el 2026-11-22.' },
+          { q: '¿Puede Runpod ejecutar un modelo de 70B?', a: 'Sí, en una tarjeta con memoria suficiente. Un modelo de 70B en Q4 necesita unos 44 GB de VRAM según la hoja de referencia de PromptQuorum, así que usa una tarjeta de 48 GB (justa) o una A100 o H100 de 80 GB. La velocidad no se midió para este análisis.' },
+          { q: '¿Qué dice la documentación de Runpod sobre el RGPD (GDPR)?', a: 'La página de seguridad y cumplimiento de Runpod afirma el cumplimiento del RGPD para los datos procesados en regiones de centros de datos europeos, sin listar ubicaciones. PromptQuorum no lo ha auditado; revisa los términos de tratamiento de datos antes de usar datos personales. Que tu uso sea conforme depende de tu propia base jurídica, de un contrato de encargado del tratamiento y de cualquier mecanismo de transferencia, porque Runpod tiene su sede en Estados Unidos.' },
+          { q: '¿Puedo obtener un reembolso de los créditos de Runpod no usados?', a: 'Los docs de facturación dicen que los créditos no son reembolsables, no se pueden retirar una vez ingresados y solo sirven para servicios de Runpod. Añade solo lo que esperas usar.' },
         ],
       },
       relatedReading: {
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers): la guía a la que pertenece este análisis',
           '[Análisis de Vast.ai](/es/power-local-llm/vast-ai-review): la alternativa de marketplace',
           '[Análisis de Clore.ai](/es/power-local-llm/clore-ai-review): el marketplace denominado en cripto',
-          '[Precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing): tarifas cara a cara',
+          '[Precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing): tarifas cara a cara',
           '[Coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour): tarifas entre proveedores',
           '[Calculadora de coste: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026): cuándo conviene comprar',
           '[Cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm): dimensiona tu GPU',
@@ -1377,9 +1377,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'Análisis de RunPod (2026): Pods, Serverless y costes reales',
+      name: 'Análisis de Runpod (2026): Pods, Serverless y costes reales',
       reviewBody:
-        'RunPod alquila GPUs de NVIDIA facturadas por segundo, como Pods o endpoints Serverless, en Secure Cloud y Community Cloud. Su página de precios, consultada el 2026-11-22, lista una RTX 4090 a $0.89/h (Secure) y $0.34/h (Community). Los créditos son prepagados y no reembolsables. La valoración de PromptQuorum le da 8.5/10 en conjunto, basada en la página de precios y la documentación de RunPod, no en una prueba práctica.',
+        'Runpod alquila GPUs de NVIDIA facturadas por segundo, como Pods o endpoints Serverless, en Secure Cloud y Community Cloud. Su página de precios, consultada el 2026-11-22, lista una RTX 4090 a $0.89/h (Secure) y $0.34/h (Community). Los créditos son prepagados y no reembolsables. La valoración de PromptQuorum le da 8.5/10 en conjunto, basada en la página de precios y la documentación de Runpod, no en una prueba práctica.',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -1392,10 +1392,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: 'Alquiler de GPU en la nube',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'Alquiler de GPU por segundo con Pods y endpoints Serverless en Secure Cloud y Community Cloud.',
       },
     },
@@ -1413,18 +1413,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-ja.webp',
     affiliateDisclosure: true,
-    title: 'RunPodレビュー（2026）：PodとServerlessの仕組みと実際のコスト',
-    seoTitle: 'RunPodレビュー2026：Podと実際のコスト',
+    title: 'Runpodレビュー（2026）：PodとServerlessの仕組みと実際のコスト',
+    seoTitle: 'Runpodレビュー2026：Podと実際のコスト',
     intro:
-      'RunPodは、NVIDIA GPUを秒単位で借りられるサービスです。自分で操作できるGPUコンテナの「Pod」と、ゼロまでスケールダウンする「Serverless」エンドポイントの2種類があります。オープンウェイトモデルを動かす[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を比較している方に向けて、RunPodはRTX 3090からB300まで幅広いGPUを掲載しています。料金ページ（2026-11-22確認）では、RTX 4090がSecure Cloudで1時間あたり0.89ドル、Community Cloudで0.34ドルです。このレビューでは、2つの課金製品、Secure CloudとCommunity Cloudの違い、公式ドキュメントが述べるデータの扱い、アイドル中のストレージ料金やクレジット残高がゼロになったときの挙動など、見落としやすいコストを解説します。',
+      'Runpodは、NVIDIA GPUを秒単位で借りられるサービスです。自分で操作できるGPUコンテナの「Pod」と、ゼロまでスケールダウンする「Serverless」エンドポイントの2種類があります。オープンウェイトモデルを動かす[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を比較している方に向けて、RunpodはRTX 3090からB300まで幅広いGPUを掲載しています。料金ページ（2026-11-22確認）では、RTX 4090がSecure Cloudで1時間あたり0.89ドル、Community Cloudで0.34ドルです。このレビューでは、2つの課金製品、Secure CloudとCommunity Cloudの違い、公式ドキュメントが述べるデータの扱い、アイドル中のストレージ料金やクレジット残高がゼロになったときの挙動など、見落としやすいコストを解説します。',
     metaDescription:
-      'RunPodレビュー：PodとServerless、Secure CloudとCommunity Cloudの違い、秒単位課金、RTX 4090は1時間0.34ドルから（RunPod料金ページ、2026-11-22）、ストレージ料金とデータの扱い。',
+      'Runpodレビュー：PodとServerless、Secure CloudとCommunity Cloudの違い、秒単位課金、RTX 4090は1時間0.34ドルから（Runpod料金ページ、2026-11-22）、ストレージ料金とデータの扱い。',
     twitterDescription:
-      'RunPod（2026）：秒単位のGPU課金、PodとServerless、Secure CloudとCommunity Cloudの違い。確認済みの料金、スコアカード、初めて借りる人が驚きやすいコストを解説。',
+      'Runpod（2026）：秒単位のGPU課金、PodとServerless、Secure CloudとCommunity Cloudの違い。確認済みの料金、スコアカード、初めて借りる人が驚きやすいコストを解説。',
     readTime: '10分で読める',
     educationalLevel: 'Intermediate',
     audience: 'オープンウェイトLLMの実行やファインチューニングのためにクラウドGPUを借りる開発者と小規模チーム',
-    primaryTerm: 'RunPod レビュー',
+    primaryTerm: 'Runpod レビュー',
     targetKeywords: [
       'runpod レビュー',
       'runpod 料金',
@@ -1435,12 +1435,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'runpod おすすめ',
     ],
     leadAnswerBlock:
-      '**RunPodは秒単位でGPUを借りるサービスで、Pod（常駐するGPUコンテナ）とServerless（ゼロまでスケールダウンする自動スケーリングのワーカー）の2製品があります。料金ページ（2026-11-22確認）では、RTX 4090がSecure Cloudで1時間0.89ドル、Community Cloudで0.34ドルです。** PromptQuorumの評価（RunPod公式の料金ページとドキュメントに基づくもので、実機ラボテストではありません）：総合8.5/10。強みはGPUの種類の多さと課金の柔軟性、弱みはアイドル中のストレージ料金、返金不可のプリペイドクレジット、そしてCommunity Cloud（確認したドキュメントページには、2026-11-22時点でコンテナ分離以外のセキュリティ説明がありません）です。→ [RunPodのGPU料金を確認](https://www.runpod.io/pricing)',
+      '**Runpodは秒単位でGPUを借りるサービスで、Pod（常駐するGPUコンテナ）とServerless（ゼロまでスケールダウンする自動スケーリングのワーカー）の2製品があります。料金ページ（2026-11-22確認）では、RTX 4090がSecure Cloudで1時間0.89ドル、Community Cloudで0.34ドルです。** PromptQuorumの評価（Runpod公式の料金ページとドキュメントに基づくもので、実機ラボテストではありません）：総合8.5/10。強みはGPUの種類の多さと課金の柔軟性、弱みはアイドル中のストレージ料金、返金不可のプリペイドクレジット、そしてCommunity Cloud（確認したドキュメントページには、2026-11-22時点でコンテナ分離以外のセキュリティ説明がありません）です。→ [RunpodのGPU料金を確認](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       ja: {
-        question: 'RunPodはオープンウェイトLLMの実行に向いていますか？',
+        question: 'RunpodはオープンウェイトLLMの実行に向いていますか？',
         answer:
-          '契約なしでGPUを時間単位・秒単位で借りたい場合には向いています。ただしコスト管理とデータの機密性には注意が必要です。Podは対話的な作業、ファインチューニング、長時間稼働のサーバー向けのGPUコンテナです。Serverlessはゼロまでスケールダウンするワーカーで、ドキュメントで案内されているOpenAI互換APIのvLLMワーカーが用意されています。RunPodは秒単位課金で、ingressとegressの料金はないと記載しています。Secure CloudはT3/T4データセンターで稼働し、Community Cloudは、RunPodが審査済みと説明する個人のコンピュート提供者を低価格で利用する仕組みです。以下の料金はRunPodの料金ページ（2026-11-22確認）によるものです。',
+          '契約なしでGPUを時間単位・秒単位で借りたい場合には向いています。ただしコスト管理とデータの機密性には注意が必要です。Podは対話的な作業、ファインチューニング、長時間稼働のサーバー向けのGPUコンテナです。Serverlessはゼロまでスケールダウンするワーカーで、ドキュメントで案内されているOpenAI互換APIのvLLMワーカーが用意されています。Runpodは秒単位課金で、ingressとegressの料金はないと記載しています。Secure CloudはT3/T4データセンターで稼働し、Community Cloudは、Runpodが審査済みと説明する個人のコンピュート提供者を低価格で利用する仕組みです。以下の料金はRunpodの料金ページ（2026-11-22確認）によるものです。',
         bullets: [
           'Pod：RTX 4090は1時間0.89ドル（Secure Cloud）または0.34ドル（Community Cloud）',
           'Serverless：24GB GPUは1時間0.75ドルから、H100 80GBは5.89ドル。アイドル時はゼロまでスケールダウン',
@@ -1456,7 +1456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'スコアカード', anchor: 'scorecard' },
       { label: '重要ポイント', anchor: 'tldr' },
       { label: '総合評価', anchor: 'verdict' },
-      { label: 'RunPodの仕組み', anchor: 'how-it-works' },
+      { label: 'Runpodの仕組み', anchor: 'how-it-works' },
       { label: '料金と実際のコスト', anchor: 'pricing' },
       { label: '動かせるモデル', anchor: 'inference-fit' },
       { label: 'できること', anchor: 'use-cases' },
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'よくある質問', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'RunPodはNVIDIA GPUを秒単位課金で貸し出すサービスで、常駐作業向けのPodと、ゼロまでスケールダウンするServerlessエンドポイントがあり、Secure Cloudと低価格のCommunity Cloudの2つの階層があります。' },
+      { type: 'one-sentence', content: 'RunpodはNVIDIA GPUを秒単位課金で貸し出すサービスで、常駐作業向けのPodと、ゼロまでスケールダウンするServerlessエンドポイントがあり、Secure Cloudと低価格のCommunity Cloudの2つの階層があります。' },
       { type: 'plain-terms', content: 'グラフィックスカードを買う代わりに、インターネット経由で借りて、動いた秒数分だけ支払います。Podはログインして使う借り物のマシンです。Serverlessはリクエストが来ると自動で起動し、使われないときは止まるマシンです。安い階層は他の人が所有するハードウェアを使うため、機密性の低い作業に向いています。' },
     ],
     sections: {
@@ -1478,28 +1478,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: '簡単な判断ガイドです。PromptQuorumの結論：ストレージとクレジットを自分で管理できるなら、秒単位でGPUを借りる用途の有力な選択肢です。',
         items: [
-          '**RunPodを選ぶ場合：**',
+          '**Runpodを選ぶ場合：**',
           '契約なしで秒単位のGPU課金を使いたい',
           '24GBのコンシューマー向けカードからH100、H200、B200まで、幅広いGPUから選びたい',
           'ゼロまでスケールダウンする自動スケーリングの推論エンドポイントが欲しい',
           'OpenAI互換APIを備えた、ドキュメント化されたvLLMワーカーを使いたい',
           '機密性の低い処理はCommunity Cloudで動かせる、またはSecure Cloudの料金を払える',
-          '**RunPodを見送る場合：**',
+          '**Runpodを見送る場合：**',
           '返金可能なクレジットや、少額での請求書払いが必要（クレジットは返金不可）',
           'リージョンごとのデータセンター所在地の記載が必要（ドキュメントには「European data center regions」としか書かれていません）',
           '機微な個人データを扱い、Community Cloudにセキュリティ保証が必要（ドキュメントには説明がありません）',
           '7Bモデルをたまに動かすだけで、手元のGPUで足りている',
         ],
         affiliateLinks: [
-          { label: 'RunPodのGPU料金を確認 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090は1時間0.34ドル（Community）、0.89ドル（Secure）' },
+          { label: 'RunpodのGPU料金を確認 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090は1時間0.34ドル（Community）、0.89ドル（Secure）' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'RunPod スコアカード',
+        title: 'Runpod スコアカード',
         content:
-          '**PromptQuorumの評価です。RunPod公式の料金ページとドキュメント（2026-11-22確認）に基づくもので、サービスの実機ラボテストではありません。** スコアは、オープンウェイトLLMの実行やファインチューニングへの適合度を示します。',
+          '**PromptQuorumの評価です。Runpod公式の料金ページとドキュメント（2026-11-22確認）に基づくもので、サービスの実機ラボテストではありません。** スコアは、オープンウェイトLLMの実行やファインチューニングへの適合度を示します。',
         columns: ['項目', 'スコア', '理由'],
         rows: [
           { '項目': '価格', 'スコア': '8/10', '理由': 'Community Cloudと秒単位課金は安価。アイドル中のストレージ料金がかさむ' },
@@ -1509,14 +1509,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'サポートとドキュメント', 'スコア': '8.5/10', '理由': '課金、ストレージ、Serverlessの詳しい資料がある' },
           { '項目': '総合', 'スコア': '8.5/10', '理由': '柔軟なGPUレンタル。ストレージ、クレジット、データの機密性は要管理' },
         ],
-        note: 'このスコアは、RunPodが公開している料金とドキュメント（下の「評価方法」を参照）に基づくPromptQuorumの編集上の評価です。PromptQuorumがこのサービスでベンチマークや長期テストを実施した結果ではありません。',
+        note: 'このスコアは、Runpodが公開している料金とドキュメント（下の「評価方法」を参照）に基づくPromptQuorumの編集上の評価です。PromptQuorumがこのサービスでベンチマークや長期テストを実施した結果ではありません。',
       },
       tldr: {
         id: 'tldr',
         title: '重要ポイント',
         isTldr: true,
         items: [
-          'RunPodはGPU時間を秒単位で販売し、PodとServerlessの2製品があります（料金ページ、2026-11-22確認）',
+          'RunpodはGPU時間を秒単位で販売し、PodとServerlessの2製品があります（料金ページ、2026-11-22確認）',
           'RTX 4090：Secure Cloudで1時間0.89ドル、Community Cloudで0.34ドル。H100 SXM：Secureで4.39ドル、Communityで2.69ドル',
           'Serverlessはページ上で1時間単位の料金表示。例：24GB GPUは0.75ドル、H100 80GBは5.89ドル',
           'ストレージは別料金：ネットワークストレージは1TB未満で月額GBあたり0.07ドル、ボリュームディスクはアイドル中に月額GBあたり0.20ドル',
@@ -1527,30 +1527,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: '総合評価：RunPodを使うべき人',
+        title: '総合評価：Runpodを使うべき人',
         content:
-          '**特定のGPUを秒単位で借りたく、ストレージ料金とクレジット残高を自分で見張れるなら、RunPodは有力な選択肢です。** 料金ページ（2026-11-22確認）にはRTX 3090からB300までのGPUが並び、Community CloudならRTX 4090が1時間0.34ドルです。1回限りのファインチューニングや週末のテストなら、秒単位課金により使った分だけの支払いで済みます。\n\n**RunPodは、すべての項目で最安だから選ぶものではありません。GPUの種類、秒単位課金、ドキュメント化されたServerless vLLMの手順が、返金ポリシーよりも重要なときに選ぶサービスです。** クレジットは返金不可で、Community Cloudのセキュリティはドキュメントに説明がないため、機微なデータはSecure Cloudで扱うか、プラットフォームに載せないでください。\n\n価格を主眼にピアツーピア型マーケットプレイスと比べたい場合は、クレジットをチャージする前に[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。',
+          '**特定のGPUを秒単位で借りたく、ストレージ料金とクレジット残高を自分で見張れるなら、Runpodは有力な選択肢です。** 料金ページ（2026-11-22確認）にはRTX 3090からB300までのGPUが並び、Community CloudならRTX 4090が1時間0.34ドルです。1回限りのファインチューニングや週末のテストなら、秒単位課金により使った分だけの支払いで済みます。\n\n**Runpodは、すべての項目で最安だから選ぶものではありません。GPUの種類、秒単位課金、ドキュメント化されたServerless vLLMの手順が、返金ポリシーよりも重要なときに選ぶサービスです。** クレジットは返金不可で、Community Cloudのセキュリティはドキュメントに説明がないため、機微なデータはSecure Cloudで扱うか、プラットフォームに載せないでください。\n\n価格を主眼にピアツーピア型マーケットプレイスと比べたい場合は、クレジットをチャージする前に[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'RunPodの仕組み：Pod、Serverless、クラウド階層',
+        title: 'Runpodの仕組み：Pod、Serverless、クラウド階層',
         content:
-          '**RunPodには、2つのコンピュート製品と2つのハードウェア階層があります。PodまたはServerlessを、Secure CloudまたはCommunity Cloud上で使います。** ドキュメントによると、PodとServerlessのワーカーはそれぞれ独自のコンテナで動作して他のワークロードから分離され、どちらも秒単位で課金されます。',
+          '**Runpodには、2つのコンピュート製品と2つのハードウェア階層があります。PodまたはServerlessを、Secure CloudまたはCommunity Cloud上で使います。** ドキュメントによると、PodとServerlessのワーカーはそれぞれ独自のコンテナで動作して他のワークロードから分離され、どちらも秒単位で課金されます。',
         columns: ['項目', '内容'],
         rows: [
           { '項目': 'Pod', '内容': '自分で操作するGPUコンテナ。稼働中に課金' },
           { '項目': 'Serverless', '内容': 'ゼロまでスケールダウンするワーカー。稼働中に課金' },
           { '項目': 'Secure Cloud', '内容': 'T3/T4データセンター。本番利用向け' },
-          { '項目': 'Community Cloud', '内容': '個人提供者（RunPod説明：「審査済み」）。低価格' },
+          { '項目': 'Community Cloud', '内容': '個人提供者（Runpod説明：「審査済み」）。低価格' },
           { '項目': 'コンテナディスク', '内容': '一時的。Pod停止・削除で消える' },
           { '項目': 'ボリュームディスク', '内容': '停止・再起動後も残る。/workspaceにマウント' },
           { '項目': 'ネットワークボリューム', '内容': '独立したストレージ。Podやエンドポイントに接続可能' },
         ],
         items: [
           '**PodとServerlessの使い分け：** 対話的な作業、ファインチューニング、長時間稼働のサーバーにはPod、リクエストが断続的で、アイドル時間に費用をかけたくない場合はServerlessを使います。',
-          '**コールドスタート：** ワーカーはコールドスタート中とアイドルタイムアウト中も課金されます。RunPodは、FlashBootをスピンダウン後にワーカーの状態を保持して復帰を速める機能と説明しています。ドキュメントに所要時間の数値はなく、一定のトラフィックがあるエンドポイントで効果が高いとされています。',
+          '**コールドスタート：** ワーカーはコールドスタート中とアイドルタイムアウト中も課金されます。Runpodは、FlashBootをスピンダウン後にワーカーの状態を保持して復帰を速める機能と説明しています。ドキュメントに所要時間の数値はなく、一定のトラフィックがあるエンドポイントで効果が高いとされています。',
           '**アクティブワーカー：** 既定値は0です。1以上にするとコールドスタートはなくなりますが、ドキュメントによると、ジョブがないときも含めて継続的に課金されます。確認した既定値：アイドルタイムアウトは5秒（コンソール）、最大ワーカー数は3です。',
-          '**Serverless上のvLLM：** RunPodは、RunPod HubからデプロイできるvLLMワーカーを案内しており、OpenAI APIの置き換えとして使える（エンドポイントURLとAPIキーを変更するだけ）と説明しています。設定の詳細は[RunPodのvLLMワーカーのドキュメント](https://docs.runpod.io/serverless/vllm/overview)にあります。エンジンの背景は[vLLMの解説](/ja/power-local-llm/vllm-explained)をご覧ください。',
+          '**Serverless上のvLLM：** Runpodは、Runpod HubからデプロイできるvLLMワーカーを案内しており、OpenAI APIの置き換えとして使える（エンドポイントURLとAPIキーを変更するだけ）と説明しています。設定の詳細は[RunpodのvLLMワーカーのドキュメント](https://docs.runpod.io/serverless/vllm/overview)にあります。エンジンの背景は[vLLMの解説](/ja/power-local-llm/vllm-explained)をご覧ください。',
           '**ネットワークボリューム：** モデルの重みを個々のPodの外に保存できるため、毎回ダウンロードし直す必要がありません。',
         ],
       },
@@ -1559,7 +1559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '料金と実際のコスト',
         content:
-          '**Podは1GPUあたりの時間単価で表示され、秒単位で課金されます。表のすべてのGPUで、Community CloudはSecure Cloudより安くなっています。** すべての料金はUSDで、[RunPodの料金ページ](https://www.runpod.io/pricing)（2026-11-22確認）によるものです。変更される可能性があります。',
+          '**Podは1GPUあたりの時間単価で表示され、秒単位で課金されます。表のすべてのGPUで、Community CloudはSecure Cloudより安くなっています。** すべての料金はUSDで、[Runpodの料金ページ](https://www.runpod.io/pricing)（2026-11-22確認）によるものです。変更される可能性があります。',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { GPU: 'RTX 3090', Secure: '$0.50/hr', Community: '$0.22/hr' },
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'プロバイダー間の時間単価は、[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)をご覧ください。',
         ],
         affiliateLinks: [
-          { label: 'RunPodのPodとServerlessの料金を見る →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'RunpodのPodとServerlessの料金を見る →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -1589,24 +1589,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'モデルサイズ別の適合GPU',
         content:
           '**24GBカード1枚でQ4の約32Bまでのモデルに対応でき、70BのQ4には約44GBのVRAMが必要なため、48GBカード以上が必要です。** サイズは、PromptQuorumの[DeepSeek-R1蒸留モデルのVRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)（Q4_K_M）によるものです。このレビューでは測定していないため、毎秒トークン数は記載していません。',
-        columns: ['モデルサイズ（Q4）', '必要なVRAM', 'RunPodのGPUクラス'],
+        columns: ['モデルサイズ（Q4）', '必要なVRAM', 'RunpodのGPUクラス'],
         rows: [
-          { 'モデルサイズ（Q4）': '7B〜8B', '必要なVRAM': '~5.5〜6 GB', 'RunPodのGPUクラス': '16〜24GBのカード（A4000、L4、3090）' },
-          { 'モデルサイズ（Q4）': '14B', '必要なVRAM': '~9.5 GB', 'RunPodのGPUクラス': '16〜24GBのカード' },
-          { 'モデルサイズ（Q4）': '32B', '必要なVRAM': '~20.5 GB', 'RunPodのGPUクラス': '24GB（4090、ぎりぎり）か32〜48GB' },
-          { 'モデルサイズ（Q4）': '70B', '必要なVRAM': '~44 GB', 'RunPodのGPUクラス': '48GB（ぎりぎり）かA100/H100 80GB' },
+          { 'モデルサイズ（Q4）': '7B〜8B', '必要なVRAM': '~5.5〜6 GB', 'RunpodのGPUクラス': '16〜24GBのカード（A4000、L4、3090）' },
+          { 'モデルサイズ（Q4）': '14B', '必要なVRAM': '~9.5 GB', 'RunpodのGPUクラス': '16〜24GBのカード' },
+          { 'モデルサイズ（Q4）': '32B', '必要なVRAM': '~20.5 GB', 'RunpodのGPUクラス': '24GB（4090、ぎりぎり）か32〜48GB' },
+          { 'モデルサイズ（Q4）': '70B', '必要なVRAM': '~44 GB', 'RunpodのGPUクラス': '48GB（ぎりぎり）かA100/H100 80GB' },
         ],
         items: [
           'PromptQuorumの評価：70BのQ4は48GBカードだとコンテキスト用のメモリに余裕がほとんどありません。80GBカードなら、より長いプロンプトにも余裕があります。',
           'Serverlessの料金表にはA100とH100が80GB、L40/L40Sが48GBと記載されており、エンドポイントで70Bを動かす入口はこれらです。',
           'その他のモデルを確認するには、[ローカルLLMのVRAMガイド](/ja/local-llms/how-much-vram-local-llm)をご利用ください。借りる場合と所有する場合の比較には、[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)が役立ちます。',
-          'Pod上では[Ollama](/ja/local-llms/how-to-install-ollama)やvLLMを自分でインストールできます。PromptQuorumはRunPodのハードウェアで、どちらもベンチマークしていません。',
+          'Pod上では[Ollama](/ja/local-llms/how-to-install-ollama)やvLLMを自分でインストールできます。PromptQuorumはRunpodのハードウェアで、どちらもベンチマークしていません。',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: 'どんなことに使えるか',
-        content: '**RunPodは、数時間から数日GPUが必要な作業や、断続的なアクセスの合間にアイドルになるエンドポイントに向いています。**',
+        content: '**Runpodは、数時間から数日GPUが必要な作業や、断続的なアクセスの合間にアイドルになるエンドポイントに向いています。**',
         items: [
           '**向いている用途：** ファインチューニング、7B〜32Bモデルの実験、実行中だけ課金されるバッチジョブ。[1時間1ドル未満で借りるファインチューニング向けクラウドGPU](/ja/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)をご覧ください。',
           '**向いている用途：** トラフィックが断続的な場合の、vLLMワーカーを使ったServerless上の推論API。本番規模のサーバー選びは、[エンタープライズ向けLLM推論サーバー](/ja/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026)をご覧ください。',
@@ -1618,22 +1618,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: 'リスクと信頼性',
         content:
-          '**RunPodのドキュメント（2026-11-22確認）に基づく事実のみ：支払いはプリペイドクレジット、Secure CloudはT3/T4データセンターに設置され、Community Cloudは個人のコンピュート提供者を利用します。** PromptQuorumは、RunPodやそのホストを監査していません。',
+          '**Runpodのドキュメント（2026-11-22確認）に基づく事実のみ：支払いはプリペイドクレジット、Secure CloudはT3/T4データセンターに設置され、Community Cloudは個人のコンピュート提供者を利用します。** PromptQuorumは、Runpodやそのホストを監査していません。',
         items: [
           '**課金モデル：** プリペイドクレジット。コンピュートとストレージは秒単位で課金。クレジットは返金不可で引き出しもできません。自動支払いには保存済みカードが必要です。',
-          '**ハードウェアの出どころ：** Secure CloudはT3/T4データセンターで稼働します。Community Cloudは、RunPodが審査済みのピアツーピアシステムと呼ぶ仕組みで、個人のコンピュート提供者とユーザーをつなぎます。',
+          '**ハードウェアの出どころ：** Secure CloudはT3/T4データセンターで稼働します。Community Cloudは、Runpodが審査済みのピアツーピアシステムと呼ぶ仕組みで、個人のコンピュート提供者とユーザーをつなぎます。',
           '**分離：** ドキュメントによると、各Podまたはワーカーは独自のコンテナで動作し、他のワークロードと厳密に分離されます。',
-          '**ホストのアクセス：** RunPodの利用規約はホストによるPodやワーカーのデータの閲覧を禁止していますが、技術的にどう担保されるかはドキュメントに記載がありません。',
-          '**認証：** ドキュメントには、Secure CloudのインフラパートナーがSOC 2、ISO 27001、PCI DSSを満たすと記載されています。これはパートナーに帰属する記述で、RunPod自身の認証としては示されていません。Community Cloudのセキュリティについてはドキュメントに説明がありません。',
-          '**GDPR：** ドキュメントには、欧州のデータセンターリージョンで処理されるデータについてGDPRに準拠すると記載されていますが、具体的な所在地は挙げられていません。プライバシーポリシーはウェブサイトのデータを対象とし、RunPodの本社は米国にあると述べています。',
+          '**ホストのアクセス：** Runpodの利用規約はホストによるPodやワーカーのデータの閲覧を禁止していますが、技術的にどう担保されるかはドキュメントに記載がありません。',
+          '**認証：** ドキュメントには、Secure CloudのインフラパートナーがSOC 2、ISO 27001、PCI DSSを満たすと記載されています。これはパートナーに帰属する記述で、Runpod自身の認証としては示されていません。Community Cloudのセキュリティについてはドキュメントに説明がありません。',
+          '**GDPR：** ドキュメントには、欧州のデータセンターリージョンで処理されるデータについてGDPRに準拠すると記載されていますが、具体的な所在地は挙げられていません。プライバシーポリシーはウェブサイトのデータを対象とし、Runpodの本社は米国にあると述べています。',
           '**返金とクレジット：** 上記の返金不可の記載以外はありません。課金ページにセービングプランの条件は見当たりませんでした。',
-          '**実践上のルール（PromptQuorumの評価）：** 機微な個人データはCommunity Cloudに置かず、規制対象のデータに使う前にRunPodのデータ処理条項を確認してください。これは法的助言ではありません。具体的な利用が適法かどうかは、ご自身とデータ保護の専門家が判断してください。',
+          '**実践上のルール（PromptQuorumの評価）：** 機微な個人データはCommunity Cloudに置かず、規制対象のデータに使う前にRunpodのデータ処理条項を確認してください。これは法的助言ではありません。具体的な利用が適法かどうかは、ご自身とデータ保護の専門家が判断してください。',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: '長所と短所',
-        content: '**RunPodは、返金の柔軟性と引き換えに、GPUの種類の多さと秒単位課金を提供します。** 以下にバランスよくまとめます。',
+        content: '**Runpodは、返金の柔軟性と引き換えに、GPUの種類の多さと秒単位課金を提供します。** 以下にバランスよくまとめます。',
         items: [
           '**長所**',
           '契約なしの秒単位課金で、ingressとegressの料金なし',
@@ -1655,15 +1655,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**[runpod.io](https://www.runpod.io/)でアカウントを作成し、プリペイドクレジットを追加してから、Podテンプレートを選ぶか、Serverlessエンドポイントをデプロイします。** 申し込む前に最新の料金を確認してください。ここに記載した数値は2026-11-22に確認したものです。',
         items: [
-          'ステップ1：RunPodアカウントを作成し、クレジットを追加します（ドキュメントによると最少10ドルから。プリペイドカードは1回の入金で100ドルが必要）。このページの価格は米ドルで記載しています。',
+          'ステップ1：Runpodアカウントを作成し、クレジットを追加します（ドキュメントによると最少10ドルから。プリペイドカードは1回の入金で100ドルが必要）。このページの価格は米ドルで記載しています。',
           'ステップ2：データの機密性に応じてSecure CloudかCommunity Cloudかを決め、上のモデル適合表からGPUを選びます。',
           'ステップ3：Podを停止または終了しても重みやチェックポイントを残したい場合は、ネットワークボリュームを接続します。',
           'ステップ4：残高ゼロでPodが突然止まらないように、課金設定で残高不足のメール通知を設定します。',
-          'ステップ5：Serverlessの場合は、RunPod HubからvLLMワーカーをデプロイし、コールドスタートをなくす必要がない限り、アクティブワーカーは0のままにします。',
+          'ステップ5：Serverlessの場合は、Runpod HubからvLLMワーカーをデプロイし、コールドスタートをなくす必要がない限り、アクティブワーカーは0のままにします。',
         ],
         affiliateLinks: [
-          { label: 'RunPodアカウントを作成 →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'RunPodのGPU料金を確認 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Runpodアカウントを作成 →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'RunpodのGPU料金を確認 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -1681,9 +1681,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: '評価方法',
         content:
-          '**このレビューは、PromptQuorumが実機で検証したものではありません。** PromptQuorumは、このページのためにGPUを借りたり、ベンチマークを実行したり、毎秒トークン数やコールドスタート時間を測定したりしていません。2026-11-22に取得したRunPod公式ページに基づいています。',
+          '**このレビューは、PromptQuorumが実機で検証したものではありません。** PromptQuorumは、このページのためにGPUを借りたり、ベンチマークを実行したり、毎秒トークン数やコールドスタート時間を測定したりしていません。2026-11-22に取得したRunpod公式ページに基づいています。',
         items: [
-          '**プロバイダーの記載：** 料金、課金単位、ストレージの種類、既定値、セキュリティに関する記述は、[RunPodの料金ページ](https://www.runpod.io/pricing)、[課金ドキュメント](https://docs.runpod.io/get-started/billing-information)、[Podの概要](https://docs.runpod.io/pods/overview)、[Serverlessエンドポイントの設定](https://docs.runpod.io/serverless/endpoints/endpoint-configurations)、[セキュリティとコンプライアンスのドキュメント](https://docs.runpod.io/references/security-and-compliance)、[プライバシーポリシー](https://www.runpod.io/legal/privacy-policy)によります。',
+          '**プロバイダーの記載：** 料金、課金単位、ストレージの種類、既定値、セキュリティに関する記述は、[Runpodの料金ページ](https://www.runpod.io/pricing)、[課金ドキュメント](https://docs.runpod.io/get-started/billing-information)、[Podの概要](https://docs.runpod.io/pods/overview)、[Serverlessエンドポイントの設定](https://docs.runpod.io/serverless/endpoints/endpoint-configurations)、[セキュリティとコンプライアンスのドキュメント](https://docs.runpod.io/references/security-and-compliance)、[プライバシーポリシー](https://www.runpod.io/legal/privacy-policy)によります。',
           '**PromptQuorumの評価：** スコアカード、モデル適合の判断、買う／見送るのアドバイスは、上記のプロバイダー記載の事実に基づく判断です。VRAMのサイズは、モデル適合の項目にリンクしたPromptQuorumのチートシートによります。',
           '**未確認：** データセンターの所在地、Community Cloudのセキュリティ体制、Serverlessの秒単位料金、コールドスタートの所要時間。',
           '採点基準：価格、信頼性、導入のしやすさ、GPUの選択肢、サポートとドキュメント。',
@@ -1693,18 +1693,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'RunPodとは何ですか？', a: 'RunPodは、NVIDIA GPUを秒単位課金で貸し出すクラウドサービスです。自分で操作するGPUコンテナの「Pod」と、ゼロまでスケールダウンする自動スケーリングのワーカー「Serverless」を、Secure CloudとCommunity Cloudの階層で提供しています。' },
-          { q: 'RunPodでRTX 4090はいくらですか？', a: 'RunPodの料金ページ（2026-11-22確認）では、RTX 4090はSecure Cloudで1時間0.89ドル、Community Cloudで0.34ドルです。Serverlessでは24GBクラスのGPUが別に掲載されており、4090は1時間1.34ドルです。料金は変更される可能性があるため、最新のページをご確認ください。' },
-          { q: 'Secure CloudとCommunity Cloudの違いは何ですか？', a: 'RunPodのドキュメントによると、Secure Cloudは本番利用向けのT3/T4データセンターで稼働し、Community CloudはRunPodが審査済みと説明するピアツーピアシステムで個人のコンピュート提供者とユーザーをつなぎ、より低価格で提供されます。確認したドキュメントページにはCommunity Cloudについてコンテナ分離以外のセキュリティ説明がなく、データセンターの所在地も記載されていないため、機微なデータは置かないでください。' },
-          { q: 'RunPodの課金はどのように行われますか？', a: 'コンピュートとストレージは、プリペイドクレジットから秒単位で課金され、ingressとegressの料金はありません。課金ドキュメントによると、最少10ドルから始められ、プリペイドカードは1回の入金で100ドル以上が必要で、クレジットは返金不可です。このページの価格は米ドルで記載しています。' },
-          { q: 'RunPodの残高がゼロになるとどうなりますか？', a: '稼働中のPodは停止されます。ネットワークボリュームのあるPodはデータが残りますが、ないPodは終了され、データは復元できません。ネットワークボリュームのストレージ料金はPodが停止中でも発生し続けるため、残高不足の通知を設定してください。' },
-          { q: 'RunPod ServerlessはvLLMに対応していますか？', a: 'はい。RunPodは、RunPod Hubからデプロイできる、またはworker-vllmリポジトリからカスタマイズできるvLLMワーカーを案内しています。ドキュメントでは、OpenAI APIの置き換えとして使える（エンドポイントURLとAPIキーを変更するだけ）と説明されています。' },
-          { q: 'FlashBootは何をしますか？', a: 'ドキュメントによると、FlashBootはスピンダウン後にワーカーの状態を保持することでコールドスタートを減らし、通常の起動よりも速く復帰できるようにします。一定のトラフィックがあるエンドポイントで効果が高いとされています。RunPodは所要時間の数値を公開しておらず、PromptQuorumも測定していません。' },
+          { q: 'Runpodとは何ですか？', a: 'Runpodは、NVIDIA GPUを秒単位課金で貸し出すクラウドサービスです。自分で操作するGPUコンテナの「Pod」と、ゼロまでスケールダウンする自動スケーリングのワーカー「Serverless」を、Secure CloudとCommunity Cloudの階層で提供しています。' },
+          { q: 'RunpodでRTX 4090はいくらですか？', a: 'Runpodの料金ページ（2026-11-22確認）では、RTX 4090はSecure Cloudで1時間0.89ドル、Community Cloudで0.34ドルです。Serverlessでは24GBクラスのGPUが別に掲載されており、4090は1時間1.34ドルです。料金は変更される可能性があるため、最新のページをご確認ください。' },
+          { q: 'Secure CloudとCommunity Cloudの違いは何ですか？', a: 'Runpodのドキュメントによると、Secure Cloudは本番利用向けのT3/T4データセンターで稼働し、Community CloudはRunpodが審査済みと説明するピアツーピアシステムで個人のコンピュート提供者とユーザーをつなぎ、より低価格で提供されます。確認したドキュメントページにはCommunity Cloudについてコンテナ分離以外のセキュリティ説明がなく、データセンターの所在地も記載されていないため、機微なデータは置かないでください。' },
+          { q: 'Runpodの課金はどのように行われますか？', a: 'コンピュートとストレージは、プリペイドクレジットから秒単位で課金され、ingressとegressの料金はありません。課金ドキュメントによると、最少10ドルから始められ、プリペイドカードは1回の入金で100ドル以上が必要で、クレジットは返金不可です。このページの価格は米ドルで記載しています。' },
+          { q: 'Runpodの残高がゼロになるとどうなりますか？', a: '稼働中のPodは停止されます。ネットワークボリュームのあるPodはデータが残りますが、ないPodは終了され、データは復元できません。ネットワークボリュームのストレージ料金はPodが停止中でも発生し続けるため、残高不足の通知を設定してください。' },
+          { q: 'Runpod ServerlessはvLLMに対応していますか？', a: 'はい。Runpodは、Runpod Hubからデプロイできる、またはworker-vllmリポジトリからカスタマイズできるvLLMワーカーを案内しています。ドキュメントでは、OpenAI APIの置き換えとして使える（エンドポイントURLとAPIキーを変更するだけ）と説明されています。' },
+          { q: 'FlashBootは何をしますか？', a: 'ドキュメントによると、FlashBootはスピンダウン後にワーカーの状態を保持することでコールドスタートを減らし、通常の起動よりも速く復帰できるようにします。一定のトラフィックがあるエンドポイントで効果が高いとされています。Runpodは所要時間の数値を公開しておらず、PromptQuorumも測定していません。' },
           { q: 'アクティブワーカーはアイドル中も費用がかかりますか？', a: 'はい。ドキュメントによると、アクティブワーカーはジョブがないときも含めて継続的に課金されます。既定値はアクティブワーカー0で、1以上にするとコールドスタートはなくなりますが、一定のコストが加わります。' },
-          { q: 'RunPodのストレージは無料ですか？', a: 'いいえ。料金ページ（2026-11-22確認）では、コンテナディスクは月額GBあたり0.10ドル、ボリュームディスクは稼働中0.10ドル・アイドル中0.20ドル、ネットワークストレージは1TB未満で0.07ドル・1TB以上で0.05ドルと記載されています。' },
-          { q: 'RunPodで70Bモデルを動かせますか？', a: 'はい。十分なメモリを持つカードなら可能です。PromptQuorumのチートシートでは、70BのQ4には約44GBのVRAMが必要なため、48GBカード（ぎりぎり）か、80GBのA100またはH100を使ってください。速度はこのレビューでは測定していません。' },
-          { q: 'RunPodのドキュメントはGDPRについて何と述べていますか？', a: 'RunPodのセキュリティとコンプライアンスのページには、欧州のデータセンターリージョンで処理されるデータについてGDPRに準拠すると記載されていますが、所在地は示されていません。PromptQuorumはこれを監査していません。個人データを使う前に、データ処理条項を確認してください。お使いの用途が適法かどうかは、ご自身の適法根拠、データ処理契約、および必要な移転手段によって決まります。RunPodの本社は米国にあるためです。' },
-          { q: '使わなかったRunPodのクレジットは返金できますか？', a: '課金ドキュメントによると、クレジットは返金不可で、一度入金すると引き出すことはできず、RunPodのサービスにのみ使えます。使う予定の分だけチャージしてください。' },
+          { q: 'Runpodのストレージは無料ですか？', a: 'いいえ。料金ページ（2026-11-22確認）では、コンテナディスクは月額GBあたり0.10ドル、ボリュームディスクは稼働中0.10ドル・アイドル中0.20ドル、ネットワークストレージは1TB未満で0.07ドル・1TB以上で0.05ドルと記載されています。' },
+          { q: 'Runpodで70Bモデルを動かせますか？', a: 'はい。十分なメモリを持つカードなら可能です。PromptQuorumのチートシートでは、70BのQ4には約44GBのVRAMが必要なため、48GBカード（ぎりぎり）か、80GBのA100またはH100を使ってください。速度はこのレビューでは測定していません。' },
+          { q: 'RunpodのドキュメントはGDPRについて何と述べていますか？', a: 'Runpodのセキュリティとコンプライアンスのページには、欧州のデータセンターリージョンで処理されるデータについてGDPRに準拠すると記載されていますが、所在地は示されていません。PromptQuorumはこれを監査していません。個人データを使う前に、データ処理条項を確認してください。お使いの用途が適法かどうかは、ご自身の適法根拠、データ処理契約、および必要な移転手段によって決まります。Runpodの本社は米国にあるためです。' },
+          { q: '使わなかったRunpodのクレジットは返金できますか？', a: '課金ドキュメントによると、クレジットは返金不可で、一度入金すると引き出すことはできず、Runpodのサービスにのみ使えます。使う予定の分だけチャージしてください。' },
         ],
       },
       relatedReading: {
@@ -1714,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)：このレビューが属する比較記事',
           '[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)：マーケットプレイス型の代替',
           '[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)：暗号資産建てのマーケットプレイス',
-          '[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)：料金の直接比較',
+          '[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)：料金の直接比較',
           '[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)：プロバイダー別の料金',
           '[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)：所有が有利になるとき',
           '[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)：GPUのサイズを見極める',
@@ -1726,9 +1726,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'RunPodレビュー（2026）：PodとServerlessの仕組みと実際のコスト',
+      name: 'Runpodレビュー（2026）：PodとServerlessの仕組みと実際のコスト',
       reviewBody:
-        'RunPodは、NVIDIA GPUを秒単位課金で、PodまたはServerlessエンドポイントとして、Secure CloudとCommunity Cloudで提供しています。料金ページ（2026-11-22確認）では、RTX 4090が1時間0.89ドル（Secure）、0.34ドル（Community）です。クレジットはプリペイドで返金不可です。PromptQuorumの評価は総合8.5/10で、RunPod公式の料金ページとドキュメントに基づくものであり、実機テストではありません。',
+        'Runpodは、NVIDIA GPUを秒単位課金で、PodまたはServerlessエンドポイントとして、Secure CloudとCommunity Cloudで提供しています。料金ページ（2026-11-22確認）では、RTX 4090が1時間0.89ドル（Secure）、0.34ドル（Community）です。クレジットはプリペイドで返金不可です。PromptQuorumの評価は総合8.5/10で、Runpod公式の料金ページとドキュメントに基づくものであり、実機テストではありません。',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -1741,10 +1741,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: 'クラウドGPUレンタル',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'Secure CloudとCommunity Cloudで、PodとServerlessエンドポイントによる秒単位のGPUレンタルを提供。',
       },
     },
@@ -1762,18 +1762,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-zh.webp',
     affiliateDisclosure: true,
-    title: 'RunPod 评测（2026）：Pod、Serverless 与真实成本',
-    seoTitle: 'RunPod评测2026：Pod、Serverless与真实成本',
+    title: 'Runpod 评测（2026）：Pod、Serverless 与真实成本',
+    seoTitle: 'Runpod评测2026：Pod、Serverless与真实成本',
     intro:
-      'RunPod 按秒出租 NVIDIA GPU，形式有两种：Pod（由你控制的 GPU 容器）和 Serverless 端点（可缩减到零的工作节点）。如果你正在对比运行开源权重模型的[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)，RunPod 公布的 GPU 清单很宽，从 RTX 3090 一直到 B300。其定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure Cloud 为每小时 $0.89，在 Community Cloud 为每小时 $0.34。本评测涵盖两种计费产品、Secure Cloud 与 Community Cloud 的区别、官方文档对数据处理的说明，以及容易被忽略的成本，例如闲置存储费用和额度用完后会发生什么。',
+      'Runpod 按秒出租 NVIDIA GPU，形式有两种：Pod（由你控制的 GPU 容器）和 Serverless 端点（可缩减到零的工作节点）。如果你正在对比运行开源权重模型的[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)，Runpod 公布的 GPU 清单很宽，从 RTX 3090 一直到 B300。其定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure Cloud 为每小时 $0.89，在 Community Cloud 为每小时 $0.34。本评测涵盖两种计费产品、Secure Cloud 与 Community Cloud 的区别、官方文档对数据处理的说明，以及容易被忽略的成本，例如闲置存储费用和额度用完后会发生什么。',
     metaDescription:
-      'RunPod 评测：Pod 与 Serverless、Secure 与 Community Cloud、按秒计费，RTX 4090 低至 $0.34/小时（RunPod 定价页，2026-11-22），另含存储成本与数据处理说明。',
+      'Runpod 评测：Pod 与 Serverless、Secure 与 Community Cloud、按秒计费，RTX 4090 低至 $0.34/小时（Runpod 定价页，2026-11-22），另含存储成本与数据处理说明。',
     twitterDescription:
-      'RunPod（2026）：GPU 按秒计费，Pod 与 Serverless，Secure 与 Community Cloud。已核实的价格、评分卡，以及让首次租用者意外的成本。',
+      'Runpod（2026）：GPU 按秒计费，Pod 与 Serverless，Secure 与 Community Cloud。已核实的价格、评分卡，以及让首次租用者意外的成本。',
     readTime: '阅读约10分钟',
     educationalLevel: 'Intermediate',
     audience: '租用云 GPU 来运行或微调开源权重 LLM 的开发者和小型团队',
-    primaryTerm: 'RunPod review',
+    primaryTerm: 'Runpod review',
     targetKeywords: [
       'runpod 评测',
       'runpod 价格',
@@ -1784,12 +1784,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'runpod 值得用吗',
     ],
     leadAnswerBlock:
-      '**RunPod 是按秒计费的 GPU 租用服务，有两种产品：Pod（持久的 GPU 容器）和 Serverless（可缩减到零的自动扩缩工作节点）；其定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure Cloud 为 $0.89/小时，在 Community Cloud 为 $0.34/小时。** PromptQuorum 的评估基于 RunPod 自己的定价页和文档，而非实机测试：综合 8.5/10。优势是 GPU 选择范围和计费灵活性；弱点是闲置存储收费、预付额度不可退款，以及 Community Cloud（已查阅的文档页面除容器隔离外没有安全方面的描述，核实于 2026-11-22）。→ [查看 RunPod GPU 价格](https://www.runpod.io/pricing)',
+      '**Runpod 是按秒计费的 GPU 租用服务，有两种产品：Pod（持久的 GPU 容器）和 Serverless（可缩减到零的自动扩缩工作节点）；其定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure Cloud 为 $0.89/小时，在 Community Cloud 为 $0.34/小时。** PromptQuorum 的评估基于 Runpod 自己的定价页和文档，而非实机测试：综合 8.5/10。优势是 GPU 选择范围和计费灵活性；弱点是闲置存储收费、预付额度不可退款，以及 Community Cloud（已查阅的文档页面除容器隔离外没有安全方面的描述，核实于 2026-11-22）。→ [查看 Runpod GPU 价格](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       zh: {
-        question: 'RunPod 适合运行开源权重 LLM 吗？',
+        question: 'Runpod 适合运行开源权重 LLM 吗？',
         answer:
-          '适合：无需合同，按小时或按秒租用 GPU，但要注意成本控制和数据敏感性。Pod 提供 GPU 容器，适合交互式工作、微调或长期运行的服务。Serverless 运行可缩减到零的工作节点，并提供有文档说明的 vLLM 工作节点和兼容 OpenAI 的 API。RunPod 标明按秒计费，不收入站或出站流量费。Secure Cloud 运行在 T3/T4 数据中心；Community Cloud 连接 RunPod 描述为经审核的个人算力提供者，价格更低。以下价格来自 RunPod 定价页，核实于 2026-11-22。',
+          '适合：无需合同，按小时或按秒租用 GPU，但要注意成本控制和数据敏感性。Pod 提供 GPU 容器，适合交互式工作、微调或长期运行的服务。Serverless 运行可缩减到零的工作节点，并提供有文档说明的 vLLM 工作节点和兼容 OpenAI 的 API。Runpod 标明按秒计费，不收入站或出站流量费。Secure Cloud 运行在 T3/T4 数据中心；Community Cloud 连接 Runpod 描述为经审核的个人算力提供者，价格更低。以下价格来自 Runpod 定价页，核实于 2026-11-22。',
         bullets: [
           'Pod：RTX 4090 为 $0.89/小时（Secure Cloud）或 $0.34/小时（Community Cloud）',
           'Serverless：24 GB GPU 起价 $0.75/小时，H100 80 GB 为 $5.89/小时，空闲时缩减到零',
@@ -1805,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '评分卡', anchor: 'scorecard' },
       { label: '核心要点', anchor: 'tldr' },
       { label: '结论', anchor: 'verdict' },
-      { label: 'RunPod 的工作方式', anchor: 'how-it-works' },
+      { label: 'Runpod 的工作方式', anchor: 'how-it-works' },
       { label: '价格与真实成本', anchor: 'pricing' },
       { label: '哪些模型放得下', anchor: 'inference-fit' },
       { label: '可以用来做什么', anchor: 'use-cases' },
@@ -1817,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见问题', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'RunPod 按秒出租 NVIDIA GPU，分为适合持久工作的 Pod 和可缩减到零的 Serverless 端点，并提供 Secure Cloud 与价格更低的 Community Cloud 两个层级。' },
+      { type: 'one-sentence', content: 'Runpod 按秒出租 NVIDIA GPU，分为适合持久工作的 Pod 和可缩减到零的 Serverless 端点，并提供 Secure Cloud 与价格更低的 Community Cloud 两个层级。' },
       { type: 'plain-terms', content: '你不必买显卡，而是通过互联网租一张，只为它运行的秒数付费。Pod 是你登录使用的租用机器。Serverless 是请求到来时自动开机、空闲时自动关机的租用机器。较便宜的层级使用他人拥有的硬件，因此适合非敏感工作。' },
     ],
     sections: {
@@ -1827,28 +1827,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: '快速决策指南。PromptQuorum 的结论：只要你主动管理存储和额度，它是按秒租用 GPU 的一个很强的默认选择。',
         items: [
-          '**适合选择 RunPod 的情形：**',
+          '**适合选择 Runpod 的情形：**',
           '你想要按秒计费的 GPU 且无需合同',
           '你需要很宽的 GPU 选择范围，从 24 GB 消费级显卡到 H100、H200 和 B200',
           '你想要可缩减到零的自动扩缩推理端点',
           '你想要有文档说明、兼容 OpenAI API 的 vLLM 工作节点',
           '你可以在 Community Cloud 上运行非敏感工作负载，或为 Secure Cloud 付费',
-          '**建议跳过 RunPod 的情形：**',
+          '**建议跳过 Runpod 的情形：**',
           '你需要可退款的额度，或小额度下的发票结算（额度不可退款）',
           '你需要按地区列明的数据中心位置（文档只写了“欧洲数据中心区域”）',
           '你处理敏感个人数据，并需要 Community Cloud 的安全保证（文档没有描述）',
           '你只是偶尔运行 7B 模型，而本地 GPU 已经够用',
         ],
         affiliateLinks: [
-          { label: '查看 RunPod GPU 价格 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 起价 $0.34/小时（Community），$0.89/小时（Secure）' },
+          { label: '查看 Runpod GPU 价格 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 起价 $0.34/小时（Community），$0.89/小时（Secure）' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'RunPod 评分卡',
+        title: 'Runpod 评分卡',
         content:
-          '**PromptQuorum 评估，依据 RunPod 自己的定价页和文档（核实于 2026-11-22），并非对该服务的实机测试。** 评分反映其用于运行或微调开源权重 LLM 的适配程度。',
+          '**PromptQuorum 评估，依据 Runpod 自己的定价页和文档（核实于 2026-11-22），并非对该服务的实机测试。** 评分反映其用于运行或微调开源权重 LLM 的适配程度。',
         columns: ['类别', '评分', '原因'],
         rows: [
           { '类别': '价格', '评分': '8/10', '原因': 'Community Cloud 与按秒计费很便宜；闲置存储会累积' },
@@ -1858,14 +1858,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '类别': '支持与文档', '评分': '8.5/10', '原因': '计费、存储和 Serverless 文档详细' },
           { '类别': '综合', '评分': '8.5/10', '原因': 'GPU 租用灵活；需管理存储、额度和数据敏感性' },
         ],
-        note: '这些评分是 PromptQuorum 依据 RunPod 公布的价格和文档作出的编辑评估（见下文“我们的评测方法”）。它们不是 PromptQuorum 对该服务运行基准测试或长期测试的结果。',
+        note: '这些评分是 PromptQuorum 依据 Runpod 公布的价格和文档作出的编辑评估（见下文“我们的评测方法”）。它们不是 PromptQuorum 对该服务运行基准测试或长期测试的结果。',
       },
       tldr: {
         id: 'tldr',
         title: '核心要点',
         isTldr: true,
         items: [
-          'RunPod 按秒出售 GPU 时间，有两种产品：Pod 和 Serverless（定价页，核实于 2026-11-22）',
+          'Runpod 按秒出售 GPU 时间，有两种产品：Pod 和 Serverless（定价页，核实于 2026-11-22）',
           'RTX 4090：Secure Cloud $0.89/小时，Community Cloud $0.34/小时；H100 SXM：Secure $4.39/小时，Community $2.69/小时',
           'Serverless 在页面上按小时标价，例如 24 GB GPU 为 $0.75/小时，H100 80 GB 为 $5.89/小时',
           '存储另计：网络存储在 1 TB 以下每月每 GB $0.07，卷磁盘闲置时每月每 GB $0.20',
@@ -1876,30 +1876,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: '结论：谁应该使用 RunPod',
+        title: '结论：谁应该使用 Runpod',
         content:
-          '**如果你想按秒租用指定型号的 GPU，并愿意留意存储费用和额度余额，就选 RunPod。** 其定价页（核实于 2026-11-22）列出从 RTX 3090 到 B300 的 GPU，Community Cloud 上 RTX 4090 为 $0.34/小时。对于一次性微调或周末测试，按秒计费意味着你只为实际用到的分钟付费。\n\n**选择 RunPod 并不是因为它每一项都最便宜；而是当 GPU 种类、按秒计费和有文档的 Serverless vLLM 路径比退款政策更重要时，它才是合适的选择。** 额度不可退款，文档也没有描述 Community Cloud 的安全性，因此敏感数据应放在 Secure Cloud 上，或不要放在该平台。\n\n如果主要问题是与点对点市场比价，请在充值前先阅读 [RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
+          '**如果你想按秒租用指定型号的 GPU，并愿意留意存储费用和额度余额，就选 Runpod。** 其定价页（核实于 2026-11-22）列出从 RTX 3090 到 B300 的 GPU，Community Cloud 上 RTX 4090 为 $0.34/小时。对于一次性微调或周末测试，按秒计费意味着你只为实际用到的分钟付费。\n\n**选择 Runpod 并不是因为它每一项都最便宜；而是当 GPU 种类、按秒计费和有文档的 Serverless vLLM 路径比退款政策更重要时，它才是合适的选择。** 额度不可退款，文档也没有描述 Community Cloud 的安全性，因此敏感数据应放在 Secure Cloud 上，或不要放在该平台。\n\n如果主要问题是与点对点市场比价，请在充值前先阅读 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'RunPod 的工作方式：Pod、Serverless 与云层级',
+        title: 'Runpod 的工作方式：Pod、Serverless 与云层级',
         content:
-          '**RunPod 有两种计算产品和两个硬件层级：Pod 或 Serverless，运行在 Secure Cloud 或 Community Cloud 上。** 据文档所述，Pod 和 Serverless 工作节点各自运行在独立容器中，与其他工作负载隔离，两者均按秒计费。',
+          '**Runpod 有两种计算产品和两个硬件层级：Pod 或 Serverless，运行在 Secure Cloud 或 Community Cloud 上。** 据文档所述，Pod 和 Serverless 工作节点各自运行在独立容器中，与其他工作负载隔离，两者均按秒计费。',
         columns: ['选项', '说明'],
         rows: [
           { '选项': 'Pod', '说明': '由你控制的 GPU 容器；运行期间计费' },
           { '选项': 'Serverless', '说明': '可缩减到零的工作节点；节点运行时计费' },
           { '选项': 'Secure Cloud', '说明': 'T3/T4 数据中心，面向生产使用' },
-          { '选项': 'Community Cloud', '说明': '个人提供者（RunPod：“经审核”），价格更低' },
+          { '选项': 'Community Cloud', '说明': '个人提供者（Runpod：“经审核”），价格更低' },
           { '选项': '容器磁盘', '说明': '临时；Pod 停止或删除后丢失' },
           { '选项': '卷磁盘', '说明': '停止或重启后保留；挂载在 /workspace' },
           { '选项': '网络卷', '说明': '独立存储，可挂载到 Pod 或端点' },
         ],
         items: [
           '**Pod 与 Serverless：** 交互式工作、微调和长期运行的服务用 Pod；请求突发到来、空闲时间不应产生费用时用 Serverless。',
-          '**冷启动：** 工作节点在冷启动期间和空闲超时期间都会计费。RunPod 的文档说明 FlashBoot 会在节点缩容后保留其状态，以便更快恢复；文档没有给出时间数据，并称它在流量稳定的端点上效果最好。',
+          '**冷启动：** 工作节点在冷启动期间和空闲超时期间都会计费。Runpod 的文档说明 FlashBoot 会在节点缩容后保留其状态，以便更快恢复；文档没有给出时间数据，并称它在流量稳定的端点上效果最好。',
           '**活跃工作节点：** 默认值为 0。设为 1 或更多可消除冷启动，但据文档所述会持续计费，包括没有任务的时候。核实的默认值：空闲超时 5 秒（控制台），最大工作节点数 3。',
-          '**Serverless 上的 vLLM：** RunPod 文档介绍了可从 RunPod Hub 部署的 vLLM 工作节点，称其可直接替换 OpenAI API（更改端点 URL 和 API 密钥即可）。设置细节见 [RunPod vLLM 工作节点文档](https://docs.runpod.io/serverless/vllm/overview)。关于该引擎的背景，请参阅 [vLLM 详解](/zh/power-local-llm/vllm-explained)。',
+          '**Serverless 上的 vLLM：** Runpod 文档介绍了可从 Runpod Hub 部署的 vLLM 工作节点，称其可直接替换 OpenAI API（更改端点 URL 和 API 密钥即可）。设置细节见 [Runpod vLLM 工作节点文档](https://docs.runpod.io/serverless/vllm/overview)。关于该引擎的背景，请参阅 [vLLM 详解](/zh/power-local-llm/vllm-explained)。',
           '**网络卷：** 把模型权重保存在任何单个 Pod 之外，这样每次都不必重新下载。',
         ],
       },
@@ -1908,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '价格与真实成本',
         content:
-          '**Pod 按每张 GPU 每小时定价、按秒计费；表中每款 GPU 的 Community Cloud 价格都低于 Secure Cloud。** 所有价格均为美元，来自 [RunPod 定价页](https://www.runpod.io/pricing)，核实于 2026-11-22，可能变动。',
+          '**Pod 按每张 GPU 每小时定价、按秒计费；表中每款 GPU 的 Community Cloud 价格都低于 Secure Cloud。** 所有价格均为美元，来自 [Runpod 定价页](https://www.runpod.io/pricing)，核实于 2026-11-22，可能变动。',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { 'GPU': 'RTX 3090', 'Secure': '$0.50/小时', 'Community': '$0.22/小时' },
@@ -1929,7 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '各服务商的每小时费率请参阅[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)。',
         ],
         affiliateLinks: [
-          { label: '查看 RunPod Pod 与 Serverless 价格 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: '查看 Runpod Pod 与 Serverless 价格 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -1938,24 +1938,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '哪些模型适配哪种 GPU',
         content:
           '**单张 24 GB 显卡可覆盖约 32B 以内的 Q4 模型，70B 的 Q4 模型约需 44 GB 显存，因此需要 48 GB 或更大的显卡。** 数据来自 PromptQuorum 的 [DeepSeek-R1 蒸馏模型显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)（Q4_K_M）。本评测未做测量，因此不给出每秒 token 速度。',
-        columns: ['模型规模（Q4）', '所需显存', 'RunPod GPU 级别'],
+        columns: ['模型规模（Q4）', '所需显存', 'Runpod GPU 级别'],
         rows: [
-          { '模型规模（Q4）': '7B–8B', '所需显存': '~5.5–6 GB', 'RunPod GPU 级别': '任意 16–24 GB 显卡（A4000、L4、3090）' },
-          { '模型规模（Q4）': '14B', '所需显存': '~9.5 GB', 'RunPod GPU 级别': '16–24 GB 显卡' },
-          { '模型规模（Q4）': '32B', '所需显存': '~20.5 GB', 'RunPod GPU 级别': '24 GB 显卡（4090，较紧）或 32–48 GB' },
-          { '模型规模（Q4）': '70B', '所需显存': '~44 GB', 'RunPod GPU 级别': '48 GB 显卡（较紧）或 A100/H100 80 GB' },
+          { '模型规模（Q4）': '7B–8B', '所需显存': '~5.5–6 GB', 'Runpod GPU 级别': '任意 16–24 GB 显卡（A4000、L4、3090）' },
+          { '模型规模（Q4）': '14B', '所需显存': '~9.5 GB', 'Runpod GPU 级别': '16–24 GB 显卡' },
+          { '模型规模（Q4）': '32B', '所需显存': '~20.5 GB', 'Runpod GPU 级别': '24 GB 显卡（4090，较紧）或 32–48 GB' },
+          { '模型规模（Q4）': '70B', '所需显存': '~44 GB', 'Runpod GPU 级别': '48 GB 显卡（较紧）或 A100/H100 80 GB' },
         ],
         items: [
           'PromptQuorum 评估：70B 的 Q4 模型在 48 GB 显卡上留给上下文的内存很少；80 GB 显卡能为更长的提示词留出余量。',
           'Serverless 价格表中 A100 和 H100 为 80 GB，L40/L40S 为 48 GB，因此这些是在端点上运行 70B 的入门选择。',
           '要检查其他模型，请使用[本地 LLM 显存指南](/zh/local-llms/how-much-vram-local-llm)。要比较租用与自购，请使用[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。',
-          '在 Pod 上，你可以自行安装 [Ollama](/zh/local-llms/how-to-install-ollama) 或 vLLM；PromptQuorum 没有在 RunPod 硬件上对二者做过基准测试。',
+          '在 Pod 上，你可以自行安装 [Ollama](/zh/local-llms/how-to-install-ollama) 或 vLLM；PromptQuorum 没有在 Runpod 硬件上对二者做过基准测试。',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: '可以用它来做什么',
-        content: '**RunPod 适合需要 GPU 连续用几小时或几天的工作，或是在两次突发请求之间闲置的端点。**',
+        content: '**Runpod 适合需要 GPU 连续用几小时或几天的工作，或是在两次突发请求之间闲置的端点。**',
         items: [
           '**适合：** 微调任务、7B–32B 模型的实验，以及只在运行期间计费的批处理任务。参见[每小时低于 $1 的最佳微调云 GPU](/zh/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)。',
           '**适合：** 流量突发时，在 Serverless 上用 vLLM 工作节点提供推理 API。生产规模的服务器选择，请参阅[企业级 LLM 推理服务器](/zh/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026)。',
@@ -1967,22 +1967,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: '风险与信任',
         content:
-          '**仅陈述事实，来自 RunPod 文档（核实于 2026-11-22）：付款方式是预付额度，Secure Cloud 托管在 T3/T4 数据中心，Community Cloud 使用个人算力提供者。** PromptQuorum 未对 RunPod 或其主机方进行审计。',
+          '**仅陈述事实，来自 Runpod 文档（核实于 2026-11-22）：付款方式是预付额度，Secure Cloud 托管在 T3/T4 数据中心，Community Cloud 使用个人算力提供者。** PromptQuorum 未对 Runpod 或其主机方进行审计。',
         items: [
           '**计费模式：** 预付额度；计算和存储均按秒计费；额度不可退款，也不能提现；自动支付需要保存的银行卡。',
-          '**硬件来源：** Secure Cloud 运行在 T3/T4 数据中心。Community Cloud 通过 RunPod 所称经审核的点对点系统，把个人算力提供者与用户连接起来。',
+          '**硬件来源：** Secure Cloud 运行在 T3/T4 数据中心。Community Cloud 通过 Runpod 所称经审核的点对点系统，把个人算力提供者与用户连接起来。',
           '**隔离：** 文档称每个 Pod 或工作节点都运行在自己的容器中，与其他工作负载严格隔离。',
-          '**主机访问：** RunPod 的条款禁止主机方查看 Pod 或工作节点的数据；文档没有说明如何从技术上落实这一点。',
-          '**认证：** 文档称 Secure Cloud 的基础设施合作伙伴符合 SOC 2、ISO 27001 和 PCI DSS。这是归于合作伙伴的说法，并非 RunPod 自身的认证。文档没有描述 Community Cloud 的安全性。',
-          '**GDPR：** 文档称在欧洲数据中心区域处理的数据符合 GDPR，但没有列出具体地点。隐私政策涵盖网站数据，并称 RunPod 总部位于美国。',
+          '**主机访问：** Runpod 的条款禁止主机方查看 Pod 或工作节点的数据；文档没有说明如何从技术上落实这一点。',
+          '**认证：** 文档称 Secure Cloud 的基础设施合作伙伴符合 SOC 2、ISO 27001 和 PCI DSS。这是归于合作伙伴的说法，并非 Runpod 自身的认证。文档没有描述 Community Cloud 的安全性。',
+          '**GDPR：** 文档称在欧洲数据中心区域处理的数据符合 GDPR，但没有列出具体地点。隐私政策涵盖网站数据，并称 Runpod 总部位于美国。',
           '**退款与额度：** 除上述不可退款的说明外没有其他规定；计费页上也没有找到储蓄计划条款。',
-          '**实用规则（PromptQuorum 评估）：** 敏感个人数据不要放在 Community Cloud 上，用于受监管数据之前请先审阅 RunPod 的数据处理条款。这不构成法律意见；具体使用是否合法，应由你与你的数据保护顾问判断。',
+          '**实用规则（PromptQuorum 评估）：** 敏感个人数据不要放在 Community Cloud 上，用于受监管数据之前请先审阅 Runpod 的数据处理条款。这不构成法律意见；具体使用是否合法，应由你与你的数据保护顾问判断。',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: '优点与缺点',
-        content: '**RunPod 用退款灵活性换来了 GPU 多样性和按秒计费。** 以下为均衡的看法。',
+        content: '**Runpod 用退款灵活性换来了 GPU 多样性和按秒计费。** 以下为均衡的看法。',
         items: [
           '**优点**',
           '按秒计费，无承诺，无入站或出站流量费',
@@ -2004,15 +2004,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**在 [runpod.io](https://www.runpod.io/) 创建账户，充值预付额度，然后选择 Pod 模板或部署 Serverless 端点。** 在决定之前请查看最新价格；这里的数字核实于 2026-11-22。',
         items: [
-          '第 1 步：创建 RunPod 账户并充值（文档称最低 $10 即可开始；预付卡每笔需充值 $100）。',
+          '第 1 步：创建 Runpod 账户并充值（文档称最低 $10 即可开始；预付卡每笔需充值 $100）。',
           '第 2 步：根据数据敏感性选择 Secure Cloud 或 Community Cloud，然后参照上面的模型适配表选择 GPU。',
           '第 3 步：如果希望权重或检查点在 Pod 停止或终止后仍然保留，请挂载网络卷。',
           '第 4 步：在计费设置中开启低余额邮件提醒，避免余额归零导致 Pod 意外停止。',
-          '第 5 步：使用 Serverless 时，从 RunPod Hub 部署 vLLM 工作节点，除非需要消除冷启动，否则把活跃工作节点保持为 0。',
+          '第 5 步：使用 Serverless 时，从 Runpod Hub 部署 vLLM 工作节点，除非需要消除冷启动，否则把活跃工作节点保持为 0。',
         ],
         affiliateLinks: [
-          { label: '创建 RunPod 账户 →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: '查看 RunPod GPU 价格 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: '创建 Runpod 账户 →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: '查看 Runpod GPU 价格 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -2030,9 +2030,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: '我们的评测方法',
         content:
-          '**本评测未经 PromptQuorum 实机测试。** PromptQuorum 没有为本页租用 GPU、运行基准测试，也没有测量每秒 token 数或冷启动时间。内容基于 RunPod 自己的页面，获取于 2026-11-22。',
+          '**本评测未经 PromptQuorum 实机测试。** PromptQuorum 没有为本页租用 GPU、运行基准测试，也没有测量每秒 token 数或冷启动时间。内容基于 Runpod 自己的页面，获取于 2026-11-22。',
         items: [
-          '**厂商声明：** 价格、计费粒度、存储类型、默认值和安全声明，来自 [RunPod 定价页](https://www.runpod.io/pricing)、[计费文档](https://docs.runpod.io/get-started/billing-information)、[Pod 概览](https://docs.runpod.io/pods/overview)、[Serverless 端点配置](https://docs.runpod.io/serverless/endpoints/endpoint-configurations)、[安全与合规文档](https://docs.runpod.io/references/security-and-compliance)和[隐私政策](https://www.runpod.io/legal/privacy-policy)。',
+          '**厂商声明：** 价格、计费粒度、存储类型、默认值和安全声明，来自 [Runpod 定价页](https://www.runpod.io/pricing)、[计费文档](https://docs.runpod.io/get-started/billing-information)、[Pod 概览](https://docs.runpod.io/pods/overview)、[Serverless 端点配置](https://docs.runpod.io/serverless/endpoints/endpoint-configurations)、[安全与合规文档](https://docs.runpod.io/references/security-and-compliance)和[隐私政策](https://www.runpod.io/legal/privacy-policy)。',
           '**PromptQuorum 评估：** 评分卡、模型适配判断和购买/跳过建议，是把上述厂商声明的事实套用后的结果。显存数据来自模型适配部分链接的 PromptQuorum 速查表。',
           '**未核实：** 数据中心位置、Community Cloud 的安全状况、Serverless 按秒费率和冷启动时间。',
           '评分标准：价格、可靠性、上手难度、GPU 选择、支持与文档。',
@@ -2042,18 +2042,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: 'RunPod 是什么？', a: 'RunPod 是一项按秒计费的 NVIDIA GPU 云租用服务。它提供 Pod（由你控制的 GPU 容器）和 Serverless（可缩减到零的自动扩缩工作节点），分为 Secure Cloud 和 Community Cloud 两个层级。' },
-          { q: 'RunPod 上的 RTX 4090 多少钱？', a: 'RunPod 定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure Cloud 为每小时 $0.89，在 Community Cloud 为每小时 $0.34。Serverless 单独列出 24 GB 级 GPU；4090 在那里为每小时 $1.34。价格可能变动，请查看最新页面。' },
-          { q: 'Secure Cloud 和 Community Cloud 有什么区别？', a: '据 RunPod 文档，Secure Cloud 运行在面向生产使用的 T3/T4 数据中心，而 Community Cloud 通过 RunPod 所称经审核的点对点系统把个人算力提供者与用户连接起来，价格更低。已查阅的文档页面除容器隔离外没有 Community Cloud 的安全描述，也没有列出数据中心位置，因此敏感数据不要放在上面。' },
-          { q: 'RunPod 如何计费？', a: '计算和存储均按秒从预付额度中扣费，不收入站或出站流量费。计费文档称最低 $10 即可开始，预付卡每笔至少充值 $100，额度不可退款。' },
-          { q: '我的 RunPod 余额归零会怎样？', a: '运行中的 Pod 会被停止。带网络卷的 Pod 保留数据；没有网络卷的 Pod 会被终止，数据无法恢复。Pod 停止期间，网络卷存储仍会继续计费，因此请设置低余额提醒。' },
-          { q: 'RunPod Serverless 支持 vLLM 吗？', a: '支持。RunPod 文档介绍了一个 vLLM 工作节点，可从 RunPod Hub 部署，也可基于 worker-vllm 仓库自定义。文档称它可直接替换 OpenAI API：更改端点 URL 和 API 密钥即可。' },
-          { q: 'FlashBoot 有什么作用？', a: '文档称 FlashBoot 通过在缩容后保留工作节点状态来减少冷启动，恢复速度比全新启动更快。它在流量稳定的端点上效果最好。RunPod 没有公布时间数据，PromptQuorum 也没有测量过。' },
+          { q: 'Runpod 是什么？', a: 'Runpod 是一项按秒计费的 NVIDIA GPU 云租用服务。它提供 Pod（由你控制的 GPU 容器）和 Serverless（可缩减到零的自动扩缩工作节点），分为 Secure Cloud 和 Community Cloud 两个层级。' },
+          { q: 'Runpod 上的 RTX 4090 多少钱？', a: 'Runpod 定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure Cloud 为每小时 $0.89，在 Community Cloud 为每小时 $0.34。Serverless 单独列出 24 GB 级 GPU；4090 在那里为每小时 $1.34。价格可能变动，请查看最新页面。' },
+          { q: 'Secure Cloud 和 Community Cloud 有什么区别？', a: '据 Runpod 文档，Secure Cloud 运行在面向生产使用的 T3/T4 数据中心，而 Community Cloud 通过 Runpod 所称经审核的点对点系统把个人算力提供者与用户连接起来，价格更低。已查阅的文档页面除容器隔离外没有 Community Cloud 的安全描述，也没有列出数据中心位置，因此敏感数据不要放在上面。' },
+          { q: 'Runpod 如何计费？', a: '计算和存储均按秒从预付额度中扣费，不收入站或出站流量费。计费文档称最低 $10 即可开始，预付卡每笔至少充值 $100，额度不可退款。' },
+          { q: '我的 Runpod 余额归零会怎样？', a: '运行中的 Pod 会被停止。带网络卷的 Pod 保留数据；没有网络卷的 Pod 会被终止，数据无法恢复。Pod 停止期间，网络卷存储仍会继续计费，因此请设置低余额提醒。' },
+          { q: 'Runpod Serverless 支持 vLLM 吗？', a: '支持。Runpod 文档介绍了一个 vLLM 工作节点，可从 Runpod Hub 部署，也可基于 worker-vllm 仓库自定义。文档称它可直接替换 OpenAI API：更改端点 URL 和 API 密钥即可。' },
+          { q: 'FlashBoot 有什么作用？', a: '文档称 FlashBoot 通过在缩容后保留工作节点状态来减少冷启动，恢复速度比全新启动更快。它在流量稳定的端点上效果最好。Runpod 没有公布时间数据，PromptQuorum 也没有测量过。' },
           { q: '活跃工作节点空闲时也会收费吗？', a: '会。文档称活跃工作节点会持续计费，包括没有任务的时候。默认值为 0 个活跃工作节点；设为 1 或更多可消除冷启动，但会增加固定成本。' },
-          { q: 'RunPod 的存储免费吗？', a: '不免费。定价页（核实于 2026-11-22）列出容器磁盘每月每 GB $0.10，卷磁盘运行时 $0.10、闲置时 $0.20，网络存储在 1 TB 以下每月每 GB $0.07，超出部分 $0.05。' },
-          { q: 'RunPod 能运行 70B 模型吗？', a: '能，只要显卡内存足够。据 PromptQuorum 速查表，70B 的 Q4 模型约需 44 GB 显存，因此请使用 48 GB 显卡（较紧）或 80 GB 的 A100 或 H100。本评测没有测量速度。' },
-          { q: 'RunPod 的文档对 GDPR 是怎么说的？', a: 'RunPod 的安全与合规页称，在欧洲数据中心区域处理的数据符合 GDPR，但没有列出具体地点。PromptQuorum 未对此进行审计；使用个人数据之前请先审阅数据处理条款。你的使用是否合规，取决于你自己的合法性基础、数据处理协议以及任何跨境传输机制，因为 RunPod 总部位于美国。' },
-          { q: '未使用的 RunPod 额度可以退款吗？', a: '计费文档称额度不可退款，存入后不能提现，只能用于 RunPod 的服务。请只充值你预计会用到的金额。' },
+          { q: 'Runpod 的存储免费吗？', a: '不免费。定价页（核实于 2026-11-22）列出容器磁盘每月每 GB $0.10，卷磁盘运行时 $0.10、闲置时 $0.20，网络存储在 1 TB 以下每月每 GB $0.07，超出部分 $0.05。' },
+          { q: 'Runpod 能运行 70B 模型吗？', a: '能，只要显卡内存足够。据 PromptQuorum 速查表，70B 的 Q4 模型约需 44 GB 显存，因此请使用 48 GB 显卡（较紧）或 80 GB 的 A100 或 H100。本评测没有测量速度。' },
+          { q: 'Runpod 的文档对 GDPR 是怎么说的？', a: 'Runpod 的安全与合规页称，在欧洲数据中心区域处理的数据符合 GDPR，但没有列出具体地点。PromptQuorum 未对此进行审计；使用个人数据之前请先审阅数据处理条款。你的使用是否合规，取决于你自己的合法性基础、数据处理协议以及任何跨境传输机制，因为 Runpod 总部位于美国。' },
+          { q: '未使用的 Runpod 额度可以退款吗？', a: '计费文档称额度不可退款，存入后不能提现，只能用于 Runpod 的服务。请只充值你预计会用到的金额。' },
         ],
       },
       relatedReading: {
@@ -2063,7 +2063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)：本评测所属的总览',
           '[Vast.ai 评测](/zh/power-local-llm/vast-ai-review)：市场型替代方案',
           '[Clore.ai 评测](/zh/power-local-llm/clore-ai-review)：以加密货币计价的市场',
-          '[RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)：正面对比费率',
+          '[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)：正面对比费率',
           '[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)：各服务商费率',
           '[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)：自购何时更划算',
           '[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)：确定 GPU 规格',
@@ -2075,9 +2075,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'RunPod 评测（2026）：Pod、Serverless 与真实成本',
+      name: 'Runpod 评测（2026）：Pod、Serverless 与真实成本',
       reviewBody:
-        'RunPod 按秒出租 NVIDIA GPU，提供 Pod 和 Serverless 端点，分为 Secure Cloud 和 Community Cloud。其定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure 为 $0.89/小时，在 Community 为 $0.34/小时。额度为预付，不可退款。PromptQuorum 的评估基于 RunPod 自己的定价页和文档而非实机测试，综合评分 8.5/10。',
+        'Runpod 按秒出租 NVIDIA GPU，提供 Pod 和 Serverless 端点，分为 Secure Cloud 和 Community Cloud。其定价页（核实于 2026-11-22）列出 RTX 4090 在 Secure 为 $0.89/小时，在 Community 为 $0.34/小时。额度为预付，不可退款。PromptQuorum 的评估基于 Runpod 自己的定价页和文档而非实机测试，综合评分 8.5/10。',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -2090,10 +2090,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: '云 GPU 租用',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: '按秒计费的 GPU 租用服务，提供 Pod 和 Serverless 端点，分为 Secure Cloud 和 Community Cloud。',
       },
     },
@@ -2111,18 +2111,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-ko.webp',
     affiliateDisclosure: true,
-    title: 'RunPod 리뷰 (2026): Pod, Serverless, 실제 비용',
-    seoTitle: 'RunPod 리뷰 2026: Pod·Serverless·실제 비용',
+    title: 'Runpod 리뷰 (2026): Pod, Serverless, 실제 비용',
+    seoTitle: 'Runpod 리뷰 2026: Pod·Serverless·실제 비용',
     intro:
-      'RunPod는 NVIDIA GPU를 초 단위로 대여하는 서비스로, 직접 제어하는 GPU 컨테이너인 Pod와 사용량이 없으면 0으로 줄어드는 Serverless 엔드포인트 두 가지 방식을 제공합니다. 오픈 웨이트 모델을 돌릴 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 비교 중이라면, RunPod는 RTX 3090부터 B300까지 폭넓은 GPU 목록을 공개하고 있습니다. 2026-11-22에 확인한 가격 페이지에는 RTX 4090이 Secure Cloud에서 시간당 $0.89, Community Cloud에서 시간당 $0.34로 표시되어 있습니다. 이 리뷰는 두 가지 과금 제품, Secure Cloud와 Community Cloud의 차이, 문서에 나온 데이터 처리 방식, 그리고 유휴 스토리지와 크레딧 소진 시 동작처럼 놓치기 쉬운 비용을 다룹니다.',
+      'Runpod는 NVIDIA GPU를 초 단위로 대여하는 서비스로, 직접 제어하는 GPU 컨테이너인 Pod와 사용량이 없으면 0으로 줄어드는 Serverless 엔드포인트 두 가지 방식을 제공합니다. 오픈 웨이트 모델을 돌릴 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 비교 중이라면, Runpod는 RTX 3090부터 B300까지 폭넓은 GPU 목록을 공개하고 있습니다. 2026-11-22에 확인한 가격 페이지에는 RTX 4090이 Secure Cloud에서 시간당 $0.89, Community Cloud에서 시간당 $0.34로 표시되어 있습니다. 이 리뷰는 두 가지 과금 제품, Secure Cloud와 Community Cloud의 차이, 문서에 나온 데이터 처리 방식, 그리고 유휴 스토리지와 크레딧 소진 시 동작처럼 놓치기 쉬운 비용을 다룹니다.',
     metaDescription:
-      'RunPod 리뷰: Pod와 Serverless, Secure·Community Cloud 차이, 초 단위 과금, RTX 4090 시간당 $0.34부터(RunPod 가격 페이지, 2026-11-22), 스토리지 비용과 데이터 처리.',
+      'Runpod 리뷰: Pod와 Serverless, Secure·Community Cloud 차이, 초 단위 과금, RTX 4090 시간당 $0.34부터(Runpod 가격 페이지, 2026-11-22), 스토리지 비용과 데이터 처리.',
     twitterDescription:
-      'RunPod(2026): 초 단위 GPU 과금, Pod와 Serverless, Secure Cloud와 Community Cloud 비교. 확인한 가격, 평가 점수표, 처음 대여할 때 놀라기 쉬운 비용을 정리했습니다.',
+      'Runpod(2026): 초 단위 GPU 과금, Pod와 Serverless, Secure Cloud와 Community Cloud 비교. 확인한 가격, 평가 점수표, 처음 대여할 때 놀라기 쉬운 비용을 정리했습니다.',
     readTime: '10분 읽기',
     educationalLevel: 'Intermediate',
     audience: '오픈 웨이트 LLM을 실행하거나 파인튜닝하기 위해 클라우드 GPU를 대여하는 개발자와 소규모 팀',
-    primaryTerm: 'RunPod 리뷰',
+    primaryTerm: 'Runpod 리뷰',
     targetKeywords: [
       'runpod 리뷰',
       'runpod 가격',
@@ -2133,12 +2133,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'runpod 쓸만한가',
     ],
     leadAnswerBlock:
-      '**RunPod는 Pod(지속되는 GPU 컨테이너)와 Serverless(0까지 줄어드는 자동 확장 워커) 두 제품을 제공하는 초 단위 GPU 대여 서비스이며, 2026-11-22에 확인한 가격 페이지에는 RTX 4090이 Secure Cloud 시간당 $0.89, Community Cloud 시간당 $0.34로 표시되어 있습니다.** PromptQuorum의 평가는 직접 실험실에서 테스트한 결과가 아니라 RunPod의 공식 가격 페이지와 문서를 근거로 하며, 종합 8.5/10점입니다. 강점은 GPU 선택 폭과 과금의 유연성이고, 약점은 유휴 스토리지 요금, 환불되지 않는 선불 크레딧, 문서 페이지에서 컨테이너 격리 외의 보안 설명을 찾을 수 없었던(2026-11-22 확인) Community Cloud입니다. → [RunPod GPU 가격 확인](https://www.runpod.io/pricing)',
+      '**Runpod는 Pod(지속되는 GPU 컨테이너)와 Serverless(0까지 줄어드는 자동 확장 워커) 두 제품을 제공하는 초 단위 GPU 대여 서비스이며, 2026-11-22에 확인한 가격 페이지에는 RTX 4090이 Secure Cloud 시간당 $0.89, Community Cloud 시간당 $0.34로 표시되어 있습니다.** PromptQuorum의 평가는 직접 실험실에서 테스트한 결과가 아니라 Runpod의 공식 가격 페이지와 문서를 근거로 하며, 종합 8.5/10점입니다. 강점은 GPU 선택 폭과 과금의 유연성이고, 약점은 유휴 스토리지 요금, 환불되지 않는 선불 크레딧, 문서 페이지에서 컨테이너 격리 외의 보안 설명을 찾을 수 없었던(2026-11-22 확인) Community Cloud입니다. → [Runpod GPU 가격 확인](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       ko: {
-        question: 'RunPod는 오픈 웨이트 LLM을 실행하기에 적합합니까?',
+        question: 'Runpod는 오픈 웨이트 LLM을 실행하기에 적합합니까?',
         answer:
-          '계약 없이 시간 단위 또는 초 단위로 GPU를 빌리는 용도에는 적합하지만, 비용 관리와 데이터 민감도에는 주의가 필요합니다. Pod는 대화형 작업, 파인튜닝, 장시간 서버용 GPU 컨테이너를 제공합니다. Serverless는 0까지 줄어드는 워커를 실행하며, OpenAI 호환 API를 갖춘 문서화된 vLLM 워커를 제공합니다. RunPod는 초 단위 과금이며 수신·송신 트래픽 요금이 없다고 밝힙니다. Secure Cloud는 T3/T4 데이터 센터에서 운영되고, Community Cloud는 RunPod가 검증되었다고 설명하는 개인 컴퓨팅 제공자를 더 낮은 가격으로 연결합니다. 아래 가격은 2026-11-22에 확인한 RunPod 가격 페이지 기준입니다.',
+          '계약 없이 시간 단위 또는 초 단위로 GPU를 빌리는 용도에는 적합하지만, 비용 관리와 데이터 민감도에는 주의가 필요합니다. Pod는 대화형 작업, 파인튜닝, 장시간 서버용 GPU 컨테이너를 제공합니다. Serverless는 0까지 줄어드는 워커를 실행하며, OpenAI 호환 API를 갖춘 문서화된 vLLM 워커를 제공합니다. Runpod는 초 단위 과금이며 수신·송신 트래픽 요금이 없다고 밝힙니다. Secure Cloud는 T3/T4 데이터 센터에서 운영되고, Community Cloud는 Runpod가 검증되었다고 설명하는 개인 컴퓨팅 제공자를 더 낮은 가격으로 연결합니다. 아래 가격은 2026-11-22에 확인한 Runpod 가격 페이지 기준입니다.',
         bullets: [
           'Pod: RTX 4090 시간당 $0.89(Secure Cloud) 또는 $0.34(Community Cloud)',
           'Serverless: 24 GB GPU 시간당 $0.75부터, H100 80 GB 시간당 $5.89, 유휴 시 0으로 축소',
@@ -2154,7 +2154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '평가 점수표', anchor: 'scorecard' },
       { label: '핵심 요약', anchor: 'tldr' },
       { label: '결론', anchor: 'verdict' },
-      { label: 'RunPod 작동 방식', anchor: 'how-it-works' },
+      { label: 'Runpod 작동 방식', anchor: 'how-it-works' },
       { label: '가격과 실제 비용', anchor: 'pricing' },
       { label: '적합한 모델', anchor: 'inference-fit' },
       { label: '활용 사례', anchor: 'use-cases' },
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'RunPod는 NVIDIA GPU를 초 단위로 대여하는 서비스로, 지속 작업용 Pod와 0까지 줄어드는 Serverless 엔드포인트를 제공하며 Secure Cloud와 더 저렴한 Community Cloud 등급이 있습니다.' },
+      { type: 'one-sentence', content: 'Runpod는 NVIDIA GPU를 초 단위로 대여하는 서비스로, 지속 작업용 Pod와 0까지 줄어드는 Serverless 엔드포인트를 제공하며 Secure Cloud와 더 저렴한 Community Cloud 등급이 있습니다.' },
       { type: 'plain-terms', content: '그래픽 카드를 사는 대신 인터넷으로 빌리고, 실제로 작동한 초 단위 시간만큼만 비용을 냅니다. Pod는 직접 접속하는 대여 머신입니다. Serverless는 요청이 오면 스스로 켜지고 쉬면 꺼지는 대여 머신입니다. 더 저렴한 등급은 다른 사람이 소유한 하드웨어를 쓰므로 민감하지 않은 작업에 적합합니다.' },
     ],
     sections: {
@@ -2176,28 +2176,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: '빠른 판단 가이드입니다. PromptQuorum의 결론: 스토리지와 크레딧을 적극적으로 관리한다면 GPU를 초 단위로 빌리는 용도의 강력한 기본 선택지입니다.',
         items: [
-          '**RunPod를 선택해야 하는 경우:**',
+          '**Runpod를 선택해야 하는 경우:**',
           '계약 없이 초 단위 GPU 과금을 원합니다',
           '24 GB 소비자용 카드부터 H100, H200, B200까지 폭넓은 GPU 선택이 필요합니다',
           '0까지 줄어드는 자동 확장 추론 엔드포인트가 필요합니다',
           'OpenAI 호환 API를 갖춘 문서화된 vLLM 워커를 원합니다',
           '민감하지 않은 작업은 Community Cloud에서 실행하거나 Secure Cloud 요금을 지불할 수 있습니다',
-          '**RunPod를 건너뛰어야 하는 경우:**',
+          '**Runpod를 건너뛰어야 하는 경우:**',
           '소액 이용 시에도 환불 가능한 크레딧이나 청구서 결제가 필요합니다(크레딧은 환불되지 않습니다)',
           '지역별 데이터 센터 위치가 문서로 명시되어야 합니다(문서에는 "유럽 데이터 센터 지역"만 나옵니다)',
           '민감한 개인정보를 처리하며 Community Cloud의 보안 보장이 필요합니다(문서에 설명이 없습니다)',
           '7B 모델을 가끔 돌리는 정도이고 로컬 GPU로 이미 충분합니다',
         ],
         affiliateLinks: [
-          { label: 'RunPod GPU 가격 확인 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 시간당 $0.34부터(Community), $0.89(Secure)' },
+          { label: 'Runpod GPU 가격 확인 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 시간당 $0.34부터(Community), $0.89(Secure)' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'RunPod 평가 점수표',
+        title: 'Runpod 평가 점수표',
         content:
-          '**PromptQuorum 평가이며, 2026-11-22에 확인한 RunPod의 공식 가격 페이지와 문서를 근거로 합니다. 서비스를 직접 실험실에서 테스트한 결과가 아닙니다.** 점수는 오픈 웨이트 LLM 실행 및 파인튜닝에 대한 적합도를 반영합니다.',
+          '**PromptQuorum 평가이며, 2026-11-22에 확인한 Runpod의 공식 가격 페이지와 문서를 근거로 합니다. 서비스를 직접 실험실에서 테스트한 결과가 아닙니다.** 점수는 오픈 웨이트 LLM 실행 및 파인튜닝에 대한 적합도를 반영합니다.',
         columns: ['항목', '점수', '근거'],
         rows: [
           { '항목': '가격', '점수': '8/10', '근거': 'Community Cloud와 초 단위 과금은 저렴하지만 유휴 스토리지 비용이 쌓임' },
@@ -2207,14 +2207,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '지원 및 문서', '점수': '8.5/10', '근거': '과금, 스토리지, Serverless에 대한 상세한 문서' },
           { '항목': '종합', '점수': '8.5/10', '근거': '유연한 GPU 대여, 스토리지·크레딧·데이터 민감도 관리 필요' },
         ],
-        note: '이 점수는 RunPod가 공개한 가격과 문서에서 도출한 PromptQuorum의 편집 평가입니다(아래 "평가 방법" 참조). PromptQuorum가 서비스에서 벤치마크나 장기 테스트를 실행한 결과가 아닙니다.',
+        note: '이 점수는 Runpod가 공개한 가격과 문서에서 도출한 PromptQuorum의 편집 평가입니다(아래 "평가 방법" 참조). PromptQuorum가 서비스에서 벤치마크나 장기 테스트를 실행한 결과가 아닙니다.',
       },
       tldr: {
         id: 'tldr',
         title: '핵심 요약',
         isTldr: true,
         items: [
-          'RunPod는 GPU 시간을 초 단위로 판매하며, Pod와 Serverless 두 제품이 있습니다(가격 페이지, 2026-11-22 확인)',
+          'Runpod는 GPU 시간을 초 단위로 판매하며, Pod와 Serverless 두 제품이 있습니다(가격 페이지, 2026-11-22 확인)',
           'RTX 4090: Secure Cloud 시간당 $0.89, Community Cloud 시간당 $0.34. H100 SXM: Secure $4.39, Community $2.69',
           'Serverless는 페이지에 시간당으로 표시됩니다. 예를 들어 24 GB GPU는 $0.75, H100 80 GB는 $5.89',
           '스토리지는 별도: 네트워크 스토리지 1 TB 미만 월 GB당 $0.07, 볼륨 디스크는 유휴 시 월 GB당 $0.20',
@@ -2225,30 +2225,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: '결론: RunPod를 써야 하는 사람',
+        title: '결론: Runpod를 써야 하는 사람',
         content:
-          '**특정 GPU를 초 단위로 빌리고 싶고, 스토리지 요금과 크레딧 잔액을 직접 챙길 의향이 있다면 RunPod를 사용하십시오.** 2026-11-22에 확인한 가격 페이지에는 RTX 3090부터 B300까지 GPU가 표시되어 있고, Community Cloud에서는 RTX 4090이 시간당 $0.34입니다. 일회성 파인튜닝이나 주말 테스트라면 초 단위 과금 덕분에 실제로 사용한 시간만큼만 비용을 냅니다.\n\n**RunPod가 모든 항목에서 가장 저렴해서 맞는 선택인 것은 아닙니다. GPU 종류, 초 단위 과금, 문서화된 Serverless vLLM 경로가 환불 정책보다 중요할 때 맞는 선택입니다.** 크레딧은 환불되지 않고 문서에 Community Cloud 보안에 대한 설명이 없으므로, 민감한 데이터는 Secure Cloud에 두거나 이 플랫폼에 올리지 마십시오.\n\n핵심 질문이 피어 투 피어 마켓플레이스와의 가격 비교라면, 크레딧을 충전하기 전에 [RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 읽어 보십시오.',
+          '**특정 GPU를 초 단위로 빌리고 싶고, 스토리지 요금과 크레딧 잔액을 직접 챙길 의향이 있다면 Runpod를 사용하십시오.** 2026-11-22에 확인한 가격 페이지에는 RTX 3090부터 B300까지 GPU가 표시되어 있고, Community Cloud에서는 RTX 4090이 시간당 $0.34입니다. 일회성 파인튜닝이나 주말 테스트라면 초 단위 과금 덕분에 실제로 사용한 시간만큼만 비용을 냅니다.\n\n**Runpod가 모든 항목에서 가장 저렴해서 맞는 선택인 것은 아닙니다. GPU 종류, 초 단위 과금, 문서화된 Serverless vLLM 경로가 환불 정책보다 중요할 때 맞는 선택입니다.** 크레딧은 환불되지 않고 문서에 Community Cloud 보안에 대한 설명이 없으므로, 민감한 데이터는 Secure Cloud에 두거나 이 플랫폼에 올리지 마십시오.\n\n핵심 질문이 피어 투 피어 마켓플레이스와의 가격 비교라면, 크레딧을 충전하기 전에 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 읽어 보십시오.',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'RunPod 작동 방식: Pod, Serverless, 클라우드 등급',
+        title: 'Runpod 작동 방식: Pod, Serverless, 클라우드 등급',
         content:
-          '**RunPod에는 두 가지 컴퓨팅 제품과 두 가지 하드웨어 등급이 있습니다. Pod 또는 Serverless를 Secure Cloud 또는 Community Cloud에서 실행합니다.** 문서에 따르면 Pod와 Serverless 워커는 각각 다른 워크로드와 분리된 자체 컨테이너에서 실행되며, 둘 다 초 단위로 과금됩니다.',
+          '**Runpod에는 두 가지 컴퓨팅 제품과 두 가지 하드웨어 등급이 있습니다. Pod 또는 Serverless를 Secure Cloud 또는 Community Cloud에서 실행합니다.** 문서에 따르면 Pod와 Serverless 워커는 각각 다른 워크로드와 분리된 자체 컨테이너에서 실행되며, 둘 다 초 단위로 과금됩니다.',
         columns: ['옵션', '설명'],
         rows: [
           { '옵션': 'Pod', '설명': '직접 제어하는 GPU 컨테이너, 실행 중에만 과금' },
           { '옵션': 'Serverless', '설명': '0까지 줄어드는 워커, 워커 실행 중에만 과금' },
           { '옵션': 'Secure Cloud', '설명': 'T3/T4 데이터 센터, 프로덕션 용도 겨냥' },
-          { '옵션': 'Community Cloud', '설명': '개인 제공자(RunPod 설명: "검증됨"), 더 낮은 가격' },
+          { '옵션': 'Community Cloud', '설명': '개인 제공자(Runpod 설명: "검증됨"), 더 낮은 가격' },
           { '옵션': '컨테이너 디스크', '설명': '임시, Pod 중지 또는 삭제 시 사라짐' },
           { '옵션': '볼륨 디스크', '설명': '중지·재부팅 후에도 유지, /workspace에 마운트' },
           { '옵션': '네트워크 볼륨', '설명': 'Pod나 엔드포인트에 연결 가능한 독립 스토리지' },
         ],
         items: [
           '**Pod와 Serverless:** 대화형 작업, 파인튜닝, 장시간 서버에는 Pod를 사용하고, 요청이 몰려서 오고 유휴 시간에 비용이 없어야 한다면 Serverless를 사용하십시오.',
-          '**콜드 스타트:** 워커는 콜드 스타트 중과 유휴 타임아웃 동안에도 과금됩니다. RunPod는 FlashBoot를 스핀다운 후에도 워커 상태를 유지해 더 빠르게 되살리는 기능으로 설명합니다. 문서에는 시간 수치가 없으며, 트래픽이 꾸준한 엔드포인트에서 가장 잘 작동한다고 안내합니다.',
+          '**콜드 스타트:** 워커는 콜드 스타트 중과 유휴 타임아웃 동안에도 과금됩니다. Runpod는 FlashBoot를 스핀다운 후에도 워커 상태를 유지해 더 빠르게 되살리는 기능으로 설명합니다. 문서에는 시간 수치가 없으며, 트래픽이 꾸준한 엔드포인트에서 가장 잘 작동한다고 안내합니다.',
           '**액티브 워커:** 기본값은 0입니다. 1 이상으로 설정하면 콜드 스타트가 사라지지만, 문서에 따르면 작업이 없을 때도 계속 요금이 발생합니다. 확인한 기본값: 유휴 타임아웃 5초(콘솔), 최대 워커 3개.',
-          '**Serverless의 vLLM:** RunPod는 RunPod Hub에서 배포할 수 있는 vLLM 워커를 OpenAI API의 대체품으로 설명합니다(엔드포인트 URL과 API 키만 변경). 설정 세부 사항은 [RunPod vLLM 워커 문서](https://docs.runpod.io/serverless/vllm/overview)에 있습니다. 엔진 배경은 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참고하십시오.',
+          '**Serverless의 vLLM:** Runpod는 Runpod Hub에서 배포할 수 있는 vLLM 워커를 OpenAI API의 대체품으로 설명합니다(엔드포인트 URL과 API 키만 변경). 설정 세부 사항은 [Runpod vLLM 워커 문서](https://docs.runpod.io/serverless/vllm/overview)에 있습니다. 엔진 배경은 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참고하십시오.',
           '**네트워크 볼륨:** 모델 가중치를 특정 Pod 밖에 보관하므로 매번 다시 내려받지 않아도 됩니다.',
         ],
       },
@@ -2257,7 +2257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '가격과 실제 비용',
         content:
-          '**Pod는 GPU당 시간 단위로 가격이 매겨지고 초 단위로 과금됩니다. 표의 모든 GPU에서 Community Cloud가 Secure Cloud보다 저렴합니다.** 모든 가격은 USD이며 [RunPod 가격 페이지](https://www.runpod.io/pricing) 기준으로 2026-11-22에 확인했고, 변경될 수 있습니다.',
+          '**Pod는 GPU당 시간 단위로 가격이 매겨지고 초 단위로 과금됩니다. 표의 모든 GPU에서 Community Cloud가 Secure Cloud보다 저렴합니다.** 모든 가격은 USD이며 [Runpod 가격 페이지](https://www.runpod.io/pricing) 기준으로 2026-11-22에 확인했고, 변경될 수 있습니다.',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { 'GPU': 'RTX 3090', 'Secure': '$0.50/hr', 'Community': '$0.22/hr' },
@@ -2278,7 +2278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '제공업체별 시간당 요금은 [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour)을 참고하십시오.',
         ],
         affiliateLinks: [
-          { label: 'RunPod Pod 및 Serverless 가격 보기 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Runpod Pod 및 Serverless 가격 보기 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -2287,24 +2287,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '어떤 모델이 어떤 GPU에 맞는가',
         content:
           '**24 GB 카드 한 장은 Q4 기준 약 32B 모델까지 감당하고, Q4 70B 모델은 VRAM이 약 44 GB 필요하므로 48 GB 이상의 카드가 필요합니다.** 크기는 PromptQuorum의 [DeepSeek-R1 distill VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)(Q4_K_M) 기준입니다. 이 리뷰에서는 측정하지 않았으므로 초당 토큰 속도는 기재하지 않았습니다.',
-        columns: ['모델 크기 (Q4)', '필요 VRAM', 'RunPod GPU 등급'],
+        columns: ['모델 크기 (Q4)', '필요 VRAM', 'Runpod GPU 등급'],
         rows: [
-          { '모델 크기 (Q4)': '7B–8B', '필요 VRAM': '~5.5–6 GB', 'RunPod GPU 등급': '16–24 GB 카드 아무거나 (A4000, L4, 3090)' },
-          { '모델 크기 (Q4)': '14B', '필요 VRAM': '~9.5 GB', 'RunPod GPU 등급': '16–24 GB 카드' },
-          { '모델 크기 (Q4)': '32B', '필요 VRAM': '~20.5 GB', 'RunPod GPU 등급': '24 GB 카드 (4090, 빠듯함) 또는 32–48 GB' },
-          { '모델 크기 (Q4)': '70B', '필요 VRAM': '~44 GB', 'RunPod GPU 등급': '48 GB 카드 (빠듯함) 또는 A100/H100 80 GB' },
+          { '모델 크기 (Q4)': '7B–8B', '필요 VRAM': '~5.5–6 GB', 'Runpod GPU 등급': '16–24 GB 카드 아무거나 (A4000, L4, 3090)' },
+          { '모델 크기 (Q4)': '14B', '필요 VRAM': '~9.5 GB', 'Runpod GPU 등급': '16–24 GB 카드' },
+          { '모델 크기 (Q4)': '32B', '필요 VRAM': '~20.5 GB', 'Runpod GPU 등급': '24 GB 카드 (4090, 빠듯함) 또는 32–48 GB' },
+          { '모델 크기 (Q4)': '70B', '필요 VRAM': '~44 GB', 'Runpod GPU 등급': '48 GB 카드 (빠듯함) 또는 A100/H100 80 GB' },
         ],
         items: [
           'PromptQuorum 평가: 48 GB 카드에서 Q4 70B 모델은 컨텍스트에 쓸 메모리가 거의 남지 않습니다. 80 GB 카드는 더 긴 프롬프트를 위한 여유를 줍니다.',
           'Serverless 표에는 A100과 H100이 80 GB, L40/L40S가 48 GB로 나와 있으므로, 엔드포인트에서 70B를 쓰려면 이 GPU들이 진입점입니다.',
           '다른 모델을 확인하려면 [로컬 LLM VRAM 가이드](/ko/local-llms/how-much-vram-local-llm)를 사용하십시오. 대여와 구매를 비교하려면 [구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)를 사용하십시오.',
-          'Pod에는 [Ollama](/ko/local-llms/how-to-install-ollama)나 vLLM을 직접 설치할 수 있습니다. PromptQuorum은 RunPod 하드웨어에서 두 가지 모두 벤치마크하지 않았습니다.',
+          'Pod에는 [Ollama](/ko/local-llms/how-to-install-ollama)나 vLLM을 직접 설치할 수 있습니다. PromptQuorum은 Runpod 하드웨어에서 두 가지 모두 벤치마크하지 않았습니다.',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: '활용 사례',
-        content: '**RunPod는 GPU가 몇 시간에서 며칠 필요한 작업, 또는 요청 사이에 유휴 상태인 엔드포인트에 적합합니다.**',
+        content: '**Runpod는 GPU가 몇 시간에서 며칠 필요한 작업, 또는 요청 사이에 유휴 상태인 엔드포인트에 적합합니다.**',
         items: [
           '**적합:** 파인튜닝 실행, 7B–32B 모델 실험, 실행 중에만 과금되는 배치 작업. [시간당 $1 미만 파인튜닝용 클라우드 GPU](/ko/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)를 참고하십시오.',
           '**적합:** 트래픽이 불규칙할 때 vLLM 워커를 사용하는 Serverless 추론 API. 프로덕션 규모의 서버 선택은 [엔터프라이즈 LLM 추론 서버](/ko/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026)를 참고하십시오.',
@@ -2316,22 +2316,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: '위험과 신뢰',
         content:
-          '**2026-11-22에 확인한 RunPod 문서 기준의 사실만 정리합니다. 결제는 선불 크레딧이고, Secure Cloud는 T3/T4 데이터 센터에서 호스팅되며, Community Cloud는 개인 컴퓨팅 제공자를 사용합니다.** PromptQuorum은 RunPod나 호스트를 감사하지 않았습니다.',
+          '**2026-11-22에 확인한 Runpod 문서 기준의 사실만 정리합니다. 결제는 선불 크레딧이고, Secure Cloud는 T3/T4 데이터 센터에서 호스팅되며, Community Cloud는 개인 컴퓨팅 제공자를 사용합니다.** PromptQuorum은 Runpod나 호스트를 감사하지 않았습니다.',
         items: [
           '**과금 모델:** 선불 크레딧, 컴퓨팅과 스토리지 모두 초 단위 과금, 크레딧은 환불되지 않고 인출할 수 없으며, 자동 결제에는 저장된 카드가 필요합니다.',
-          '**하드웨어 출처:** Secure Cloud는 T3/T4 데이터 센터에서 운영됩니다. Community Cloud는 RunPod가 검증된 피어 투 피어 시스템이라고 부르는 방식으로 개인 컴퓨팅 제공자와 사용자를 연결합니다.',
+          '**하드웨어 출처:** Secure Cloud는 T3/T4 데이터 센터에서 운영됩니다. Community Cloud는 Runpod가 검증된 피어 투 피어 시스템이라고 부르는 방식으로 개인 컴퓨팅 제공자와 사용자를 연결합니다.',
           '**격리:** 문서에 따르면 각 Pod 또는 워커는 다른 워크로드와 엄격히 분리된 자체 컨테이너에서 실행됩니다.',
-          '**호스트 접근:** RunPod 약관은 호스트가 Pod나 워커의 데이터를 열람하는 것을 금지합니다. 이를 기술적으로 어떻게 강제하는지는 문서에 나와 있지 않습니다.',
-          '**인증:** 문서에는 Secure Cloud 인프라 파트너가 SOC 2, ISO 27001, PCI DSS를 충족한다고 나와 있습니다. 이는 RunPod 자체 인증이 아니라 파트너에 대한 설명입니다. Community Cloud의 보안은 문서에 설명되어 있지 않습니다.',
-          '**GDPR:** 문서에는 유럽 데이터 센터 지역에서 처리되는 데이터에 대해 GDPR 준수가 명시되어 있으나 구체적인 위치는 나와 있지 않습니다. 개인정보 처리방침은 웹사이트 데이터를 다루며 RunPod의 본사가 미국에 있다고 밝힙니다.',
+          '**호스트 접근:** Runpod 약관은 호스트가 Pod나 워커의 데이터를 열람하는 것을 금지합니다. 이를 기술적으로 어떻게 강제하는지는 문서에 나와 있지 않습니다.',
+          '**인증:** 문서에는 Secure Cloud 인프라 파트너가 SOC 2, ISO 27001, PCI DSS를 충족한다고 나와 있습니다. 이는 Runpod 자체 인증이 아니라 파트너에 대한 설명입니다. Community Cloud의 보안은 문서에 설명되어 있지 않습니다.',
+          '**GDPR:** 문서에는 유럽 데이터 센터 지역에서 처리되는 데이터에 대해 GDPR 준수가 명시되어 있으나 구체적인 위치는 나와 있지 않습니다. 개인정보 처리방침은 웹사이트 데이터를 다루며 Runpod의 본사가 미국에 있다고 밝힙니다.',
           '**환불과 크레딧:** 위에 적은 환불 불가 외에는 없으며, 과금 페이지에서 절약형 요금제(savings plan) 조건은 찾지 못했습니다.',
-          '**실무 원칙(PromptQuorum 평가):** 민감한 개인정보는 Community Cloud에 올리지 말고, 규제 대상 데이터에 사용하기 전에 RunPod의 데이터 처리 약관을 검토하십시오. 이것은 법률 자문이 아닙니다. 구체적인 사용이 적법한지는 귀하와 개인정보 보호 자문가가 판단해야 합니다.',
+          '**실무 원칙(PromptQuorum 평가):** 민감한 개인정보는 Community Cloud에 올리지 말고, 규제 대상 데이터에 사용하기 전에 Runpod의 데이터 처리 약관을 검토하십시오. 이것은 법률 자문이 아닙니다. 구체적인 사용이 적법한지는 귀하와 개인정보 보호 자문가가 판단해야 합니다.',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: '장점과 단점',
-        content: '**RunPod는 환불 유연성을 내주고 GPU 선택 폭과 초 단위 과금을 얻습니다.** 균형 잡힌 비교는 아래와 같습니다.',
+        content: '**Runpod는 환불 유연성을 내주고 GPU 선택 폭과 초 단위 과금을 얻습니다.** 균형 잡힌 비교는 아래와 같습니다.',
         items: [
           '**장점**',
           '약정 없는 초 단위 과금, 수신·송신 트래픽 요금 없음',
@@ -2353,15 +2353,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**[runpod.io](https://www.runpod.io/)에서 계정을 만들고 선불 크레딧을 충전한 다음, Pod 템플릿을 고르거나 Serverless 엔드포인트를 배포하십시오.** 결정하기 전에 실시간 가격을 확인하십시오. 여기 수치는 2026-11-22에 확인한 값입니다.',
         items: [
-          '1단계: RunPod 계정을 만들고 크레딧을 충전합니다(문서에는 최소 $10부터 시작할 수 있고, 선불 카드는 거래당 $100가 필요하다고 나와 있습니다).',
+          '1단계: Runpod 계정을 만들고 크레딧을 충전합니다(문서에는 최소 $10부터 시작할 수 있고, 선불 카드는 거래당 $100가 필요하다고 나와 있습니다).',
           '2단계: 데이터 민감도에 따라 Secure Cloud와 Community Cloud 중 하나를 정하고, 위의 모델 적합 표를 보고 GPU를 고릅니다.',
           '3단계: Pod가 중지되거나 종료돼도 가중치나 체크포인트가 남기를 원하면 네트워크 볼륨을 연결합니다.',
           '4단계: 잔액이 0이 되어 Pod가 갑자기 중지되지 않도록 과금 설정에서 잔액 부족 이메일 알림을 설정합니다.',
-          '5단계: Serverless는 RunPod Hub에서 vLLM 워커를 배포하고, 콜드 스타트를 없애야 하는 경우가 아니라면 액티브 워커를 0으로 유지합니다.',
+          '5단계: Serverless는 Runpod Hub에서 vLLM 워커를 배포하고, 콜드 스타트를 없애야 하는 경우가 아니라면 액티브 워커를 0으로 유지합니다.',
         ],
         affiliateLinks: [
-          { label: 'RunPod 계정 만들기 →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'RunPod GPU 가격 확인 →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Runpod 계정 만들기 →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'Runpod GPU 가격 확인 →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -2379,9 +2379,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: '평가 방법',
         content:
-          '**이 리뷰는 PromptQuorum이 직접 테스트한 것이 아닙니다.** PromptQuorum은 이 페이지를 위해 GPU를 대여하거나 벤치마크를 실행하거나 초당 토큰 수 또는 콜드 스타트 시간을 측정하지 않았습니다. 2026-11-22에 가져온 RunPod의 공식 페이지를 근거로 작성했습니다.',
+          '**이 리뷰는 PromptQuorum이 직접 테스트한 것이 아닙니다.** PromptQuorum은 이 페이지를 위해 GPU를 대여하거나 벤치마크를 실행하거나 초당 토큰 수 또는 콜드 스타트 시간을 측정하지 않았습니다. 2026-11-22에 가져온 Runpod의 공식 페이지를 근거로 작성했습니다.',
         items: [
-          '**제공업체 명시 정보:** 가격, 과금 단위, 스토리지 유형, 기본값, 보안 관련 설명은 [RunPod 가격](https://www.runpod.io/pricing), [과금 문서](https://docs.runpod.io/get-started/billing-information), [Pod 개요](https://docs.runpod.io/pods/overview), [Serverless 엔드포인트 설정](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [보안 및 규정 준수 문서](https://docs.runpod.io/references/security-and-compliance), [개인정보 처리방침](https://www.runpod.io/legal/privacy-policy)에서 가져왔습니다.',
+          '**제공업체 명시 정보:** 가격, 과금 단위, 스토리지 유형, 기본값, 보안 관련 설명은 [Runpod 가격](https://www.runpod.io/pricing), [과금 문서](https://docs.runpod.io/get-started/billing-information), [Pod 개요](https://docs.runpod.io/pods/overview), [Serverless 엔드포인트 설정](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [보안 및 규정 준수 문서](https://docs.runpod.io/references/security-and-compliance), [개인정보 처리방침](https://www.runpod.io/legal/privacy-policy)에서 가져왔습니다.',
           '**PromptQuorum 평가:** 위의 제공업체 명시 정보에 적용한 점수표, 모델 적합 판단, 구매/건너뛰기 조언입니다. VRAM 크기는 모델 적합 섹션에 링크한 PromptQuorum 치트시트에서 가져왔습니다.',
           '**확인하지 못한 항목:** 데이터 센터 위치, Community Cloud 보안 상태, Serverless 초 단위 요금, 콜드 스타트 시간.',
           '평가 기준: 가격, 안정성, 설정 용이성, GPU 선택폭, 지원 및 문서.',
@@ -2391,18 +2391,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: 'RunPod란 무엇입니까?', a: 'RunPod는 NVIDIA GPU를 초 단위로 과금해 대여하는 클라우드 서비스입니다. Secure Cloud와 Community Cloud 등급에서 Pod(직접 제어하는 GPU 컨테이너)와 Serverless(0까지 줄어드는 자동 확장 워커)를 제공합니다.' },
-          { q: 'RunPod에서 RTX 4090은 얼마입니까?', a: '2026-11-22에 확인한 RunPod 가격 페이지에는 RTX 4090이 Secure Cloud에서 시간당 $0.89, Community Cloud에서 시간당 $0.34로 표시되어 있습니다. Serverless는 24 GB급 GPU를 따로 표시하며, 4090은 시간당 $1.34입니다. 가격은 변경될 수 있으므로 실시간 페이지를 확인하십시오.' },
-          { q: 'Secure Cloud와 Community Cloud는 어떻게 다릅니까?', a: 'RunPod 문서에 따르면 Secure Cloud는 프로덕션 용도를 겨냥한 T3/T4 데이터 센터에서 운영되고, Community Cloud는 RunPod가 검증되었다고 설명하는 피어 투 피어 시스템으로 개인 컴퓨팅 제공자와 사용자를 더 낮은 가격에 연결합니다. 확인한 문서 페이지에는 Community Cloud에 대해 컨테이너 격리 외의 보안 설명과 데이터 센터 위치가 없으므로 민감한 데이터는 올리지 마십시오.' },
-          { q: 'RunPod는 어떻게 과금합니까?', a: '컴퓨팅과 스토리지는 선불 크레딧에서 초 단위로 과금되며 수신·송신 트래픽 요금은 없습니다. 과금 문서에는 최소 $10부터 시작할 수 있고, 선불 카드는 거래당 최소 $100를 충전해야 하며, 크레딧은 환불되지 않는다고 나와 있습니다.' },
-          { q: 'RunPod 잔액이 0이 되면 어떻게 됩니까?', a: '실행 중인 Pod가 중지됩니다. 네트워크 볼륨이 있는 Pod는 데이터가 유지되고, 없는 Pod는 종료되어 데이터를 복구할 수 없습니다. 네트워크 볼륨 스토리지는 Pod가 중지된 동안에도 계속 요금이 발생하므로 잔액 부족 알림을 설정하십시오.' },
-          { q: 'RunPod Serverless는 vLLM을 지원합니까?', a: '네. RunPod는 RunPod Hub에서 배포하거나 worker-vllm 저장소에서 커스터마이즈할 수 있는 vLLM 워커를 문서로 안내합니다. 문서는 이를 OpenAI API의 대체품으로 설명하며, 엔드포인트 URL과 API 키만 바꾸면 됩니다.' },
-          { q: 'FlashBoot는 무엇을 합니까?', a: '문서에 따르면 FlashBoot는 스핀다운 후에도 워커 상태를 유지해 새로 부팅하는 것보다 더 빠르게 되살려 콜드 스타트를 줄입니다. 트래픽이 꾸준한 엔드포인트에서 가장 잘 작동합니다. RunPod는 시간 수치를 공개하지 않으며, PromptQuorum도 측정하지 않았습니다.' },
+          { q: 'Runpod란 무엇입니까?', a: 'Runpod는 NVIDIA GPU를 초 단위로 과금해 대여하는 클라우드 서비스입니다. Secure Cloud와 Community Cloud 등급에서 Pod(직접 제어하는 GPU 컨테이너)와 Serverless(0까지 줄어드는 자동 확장 워커)를 제공합니다.' },
+          { q: 'Runpod에서 RTX 4090은 얼마입니까?', a: '2026-11-22에 확인한 Runpod 가격 페이지에는 RTX 4090이 Secure Cloud에서 시간당 $0.89, Community Cloud에서 시간당 $0.34로 표시되어 있습니다. Serverless는 24 GB급 GPU를 따로 표시하며, 4090은 시간당 $1.34입니다. 가격은 변경될 수 있으므로 실시간 페이지를 확인하십시오.' },
+          { q: 'Secure Cloud와 Community Cloud는 어떻게 다릅니까?', a: 'Runpod 문서에 따르면 Secure Cloud는 프로덕션 용도를 겨냥한 T3/T4 데이터 센터에서 운영되고, Community Cloud는 Runpod가 검증되었다고 설명하는 피어 투 피어 시스템으로 개인 컴퓨팅 제공자와 사용자를 더 낮은 가격에 연결합니다. 확인한 문서 페이지에는 Community Cloud에 대해 컨테이너 격리 외의 보안 설명과 데이터 센터 위치가 없으므로 민감한 데이터는 올리지 마십시오.' },
+          { q: 'Runpod는 어떻게 과금합니까?', a: '컴퓨팅과 스토리지는 선불 크레딧에서 초 단위로 과금되며 수신·송신 트래픽 요금은 없습니다. 과금 문서에는 최소 $10부터 시작할 수 있고, 선불 카드는 거래당 최소 $100를 충전해야 하며, 크레딧은 환불되지 않는다고 나와 있습니다.' },
+          { q: 'Runpod 잔액이 0이 되면 어떻게 됩니까?', a: '실행 중인 Pod가 중지됩니다. 네트워크 볼륨이 있는 Pod는 데이터가 유지되고, 없는 Pod는 종료되어 데이터를 복구할 수 없습니다. 네트워크 볼륨 스토리지는 Pod가 중지된 동안에도 계속 요금이 발생하므로 잔액 부족 알림을 설정하십시오.' },
+          { q: 'Runpod Serverless는 vLLM을 지원합니까?', a: '네. Runpod는 Runpod Hub에서 배포하거나 worker-vllm 저장소에서 커스터마이즈할 수 있는 vLLM 워커를 문서로 안내합니다. 문서는 이를 OpenAI API의 대체품으로 설명하며, 엔드포인트 URL과 API 키만 바꾸면 됩니다.' },
+          { q: 'FlashBoot는 무엇을 합니까?', a: '문서에 따르면 FlashBoot는 스핀다운 후에도 워커 상태를 유지해 새로 부팅하는 것보다 더 빠르게 되살려 콜드 스타트를 줄입니다. 트래픽이 꾸준한 엔드포인트에서 가장 잘 작동합니다. Runpod는 시간 수치를 공개하지 않으며, PromptQuorum도 측정하지 않았습니다.' },
           { q: '액티브 워커는 유휴 상태에서도 비용이 듭니까?', a: '네. 문서에 따르면 액티브 워커는 작업이 없을 때도 계속 요금이 발생합니다. 기본값은 액티브 워커 0개이며, 1개 이상으로 설정하면 콜드 스타트가 사라지지만 고정 비용이 추가됩니다.' },
-          { q: 'RunPod 스토리지는 무료입니까?', a: '아닙니다. 2026-11-22에 확인한 가격 페이지에는 컨테이너 디스크 월 GB당 $0.10, 볼륨 디스크 실행 중 $0.10 및 유휴 시 $0.20, 네트워크 스토리지 1 TB 미만 월 GB당 $0.07 및 초과분 $0.05로 표시되어 있습니다.' },
-          { q: 'RunPod에서 70B 모델을 실행할 수 있습니까?', a: '메모리가 충분한 카드라면 가능합니다. PromptQuorum 치트시트 기준 Q4 70B 모델은 VRAM이 약 44 GB 필요하므로 48 GB 카드(빠듯함) 또는 80 GB A100이나 H100을 사용하십시오. 이 리뷰에서는 속도를 측정하지 않았습니다.' },
-          { q: 'RunPod 문서는 GDPR에 대해 무엇을 말합니까?', a: 'RunPod의 보안 및 규정 준수 페이지에는 유럽 데이터 센터 지역에서 처리되는 데이터에 대해 GDPR 준수가 명시되어 있으나 위치는 나와 있지 않습니다. PromptQuorum은 이를 감사하지 않았으므로, 개인정보를 사용하기 전에 데이터 처리 약관을 검토하십시오. 귀하의 사용이 적법한지는 귀하 자신의 법적 근거, 데이터 처리 계약, 그리고 필요한 이전 수단에 따라 달라집니다. RunPod의 본사가 미국에 있기 때문입니다.' },
-          { q: '사용하지 않은 RunPod 크레딧을 환불받을 수 있습니까?', a: '과금 문서에는 크레딧이 환불되지 않으며, 한 번 충전하면 인출할 수 없고 RunPod 서비스에만 사용할 수 있다고 나와 있습니다. 사용할 예정인 만큼만 충전하십시오.' },
+          { q: 'Runpod 스토리지는 무료입니까?', a: '아닙니다. 2026-11-22에 확인한 가격 페이지에는 컨테이너 디스크 월 GB당 $0.10, 볼륨 디스크 실행 중 $0.10 및 유휴 시 $0.20, 네트워크 스토리지 1 TB 미만 월 GB당 $0.07 및 초과분 $0.05로 표시되어 있습니다.' },
+          { q: 'Runpod에서 70B 모델을 실행할 수 있습니까?', a: '메모리가 충분한 카드라면 가능합니다. PromptQuorum 치트시트 기준 Q4 70B 모델은 VRAM이 약 44 GB 필요하므로 48 GB 카드(빠듯함) 또는 80 GB A100이나 H100을 사용하십시오. 이 리뷰에서는 속도를 측정하지 않았습니다.' },
+          { q: 'Runpod 문서는 GDPR에 대해 무엇을 말합니까?', a: 'Runpod의 보안 및 규정 준수 페이지에는 유럽 데이터 센터 지역에서 처리되는 데이터에 대해 GDPR 준수가 명시되어 있으나 위치는 나와 있지 않습니다. PromptQuorum은 이를 감사하지 않았으므로, 개인정보를 사용하기 전에 데이터 처리 약관을 검토하십시오. 귀하의 사용이 적법한지는 귀하 자신의 법적 근거, 데이터 처리 계약, 그리고 필요한 이전 수단에 따라 달라집니다. Runpod의 본사가 미국에 있기 때문입니다.' },
+          { q: '사용하지 않은 Runpod 크레딧을 환불받을 수 있습니까?', a: '과금 문서에는 크레딧이 환불되지 않으며, 한 번 충전하면 인출할 수 없고 Runpod 서비스에만 사용할 수 있다고 나와 있습니다. 사용할 예정인 만큼만 충전하십시오.' },
         ],
       },
       relatedReading: {
@@ -2412,7 +2412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers): 이 리뷰가 속한 종합 비교',
           '[Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review): 마켓플레이스 대안',
           '[Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review): 암호화폐 결제 마켓플레이스',
-          '[RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing): 직접 비교한 요금',
+          '[Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing): 직접 비교한 요금',
           '[클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour): 제공업체별 요금',
           '[구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026): 소유가 유리해지는 시점',
           '[로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm): GPU 크기 정하기',
@@ -2424,9 +2424,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'RunPod 리뷰 (2026): Pod, Serverless, 실제 비용',
+      name: 'Runpod 리뷰 (2026): Pod, Serverless, 실제 비용',
       reviewBody:
-        'RunPod는 Secure Cloud와 Community Cloud에서 Pod 또는 Serverless 엔드포인트로 NVIDIA GPU를 초 단위로 과금해 대여합니다. 2026-11-22에 확인한 가격 페이지에는 RTX 4090이 시간당 $0.89(Secure), $0.34(Community)로 표시되어 있습니다. 크레딧은 선불이며 환불되지 않습니다. PromptQuorum의 평가는 직접 테스트가 아닌 RunPod의 공식 가격 페이지와 문서를 근거로 종합 8.5/10점입니다.',
+        'Runpod는 Secure Cloud와 Community Cloud에서 Pod 또는 Serverless 엔드포인트로 NVIDIA GPU를 초 단위로 과금해 대여합니다. 2026-11-22에 확인한 가격 페이지에는 RTX 4090이 시간당 $0.89(Secure), $0.34(Community)로 표시되어 있습니다. 크레딧은 선불이며 환불되지 않습니다. PromptQuorum의 평가는 직접 테스트가 아닌 Runpod의 공식 가격 페이지와 문서를 근거로 종합 8.5/10점입니다.',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -2439,10 +2439,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: '클라우드 GPU 대여',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'Secure Cloud와 Community Cloud에서 Pod와 Serverless 엔드포인트를 제공하는 초 단위 GPU 대여 서비스.',
       },
     },
@@ -2460,18 +2460,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-pt.webp',
     affiliateDisclosure: true,
-    title: 'Análise da RunPod (2026): Pods, Serverless e Custos Reais',
-    seoTitle: 'Análise RunPod 2026: Pods, Serverless e Custos Reais',
+    title: 'Análise da Runpod (2026): Pods, Serverless e Custos Reais',
+    seoTitle: 'Análise Runpod 2026: Pods, Serverless e Custos Reais',
     intro:
-      'A RunPod aluga GPUs NVIDIA por segundo, como Pods (um contêiner com GPU que você controla) ou como endpoints Serverless (workers que escalam até zero). Se você está comparando os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) para rodar modelos de pesos abertos, a RunPod publica uma lista ampla de GPUs, da RTX 3090 até a B300. A página de preços, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89 por hora no Secure Cloud e a US$ 0.34 por hora no Community Cloud. Esta análise cobre os dois produtos de cobrança, a diferença entre Secure e Community Cloud, o que a documentação diz sobre o tratamento de dados e os custos fáceis de passar despercebidos, como armazenamento ocioso e o que acontece quando os créditos acabam.',
+      'A Runpod aluga GPUs NVIDIA por segundo, como Pods (um contêiner com GPU que você controla) ou como endpoints Serverless (workers que escalam até zero). Se você está comparando os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) para rodar modelos de pesos abertos, a Runpod publica uma lista ampla de GPUs, da RTX 3090 até a B300. A página de preços, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89 por hora no Secure Cloud e a US$ 0.34 por hora no Community Cloud. Esta análise cobre os dois produtos de cobrança, a diferença entre Secure e Community Cloud, o que a documentação diz sobre o tratamento de dados e os custos fáceis de passar despercebidos, como armazenamento ocioso e o que acontece quando os créditos acabam.',
     metaDescription:
-      'Análise RunPod: Pods vs Serverless, Secure vs Community Cloud, cobrança por segundo, RTX 4090 a partir de US$ 0.34/h (página de preços da RunPod, 2026-11-22), armazenamento e dados.',
+      'Análise Runpod: Pods vs Serverless, Secure vs Community Cloud, cobrança por segundo, RTX 4090 a partir de US$ 0.34/h (página de preços da Runpod, 2026-11-22), armazenamento e dados.',
     twitterDescription:
-      'RunPod (2026): GPU cobrada por segundo, Pods e Serverless, Secure vs Community Cloud. Preços conferidos, scorecard e os custos que surpreendem quem aluga pela primeira vez.',
+      'Runpod (2026): GPU cobrada por segundo, Pods e Serverless, Secure vs Community Cloud. Preços conferidos, scorecard e os custos que surpreendem quem aluga pela primeira vez.',
     readTime: '10 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores e pequenas equipes que alugam GPUs na nuvem para rodar ou fazer fine-tuning de LLMs de pesos abertos',
-    primaryTerm: 'RunPod review',
+    primaryTerm: 'Runpod review',
     targetKeywords: [
       'análise runpod',
       'preço runpod',
@@ -2482,12 +2482,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'runpod vale a pena',
     ],
     leadAnswerBlock:
-      '**A RunPod é um serviço de aluguel de GPU cobrado por segundo, com dois produtos: Pods (um contêiner de GPU persistente) e Serverless (workers com autoescala que vão a zero); a página de preços, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89/h no Secure Cloud e a US$ 0.34/h no Community Cloud.** Avaliação do PromptQuorum, feita a partir da página de preços e da documentação da própria RunPod, e não de um teste prático em laboratório: 8.5/10 no geral. Os pontos fortes são a variedade de GPUs e a flexibilidade de cobrança; os pontos fracos são as cobranças de armazenamento ocioso, os créditos pré-pagos não reembolsáveis e o Community Cloud, cuja segurança as páginas de documentação consultadas (conferidas em 2026-11-22) não descrevem além do isolamento de contêineres. → [Ver preços de GPU da RunPod](https://www.runpod.io/pricing)',
+      '**A Runpod é um serviço de aluguel de GPU cobrado por segundo, com dois produtos: Pods (um contêiner de GPU persistente) e Serverless (workers com autoescala que vão a zero); a página de preços, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89/h no Secure Cloud e a US$ 0.34/h no Community Cloud.** Avaliação do PromptQuorum, feita a partir da página de preços e da documentação da própria Runpod, e não de um teste prático em laboratório: 8.5/10 no geral. Os pontos fortes são a variedade de GPUs e a flexibilidade de cobrança; os pontos fracos são as cobranças de armazenamento ocioso, os créditos pré-pagos não reembolsáveis e o Community Cloud, cuja segurança as páginas de documentação consultadas (conferidas em 2026-11-22) não descrevem além do isolamento de contêineres. → [Ver preços de GPU da Runpod](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       pt: {
-        question: 'A RunPod é boa para rodar LLMs de pesos abertos?',
+        question: 'A Runpod é boa para rodar LLMs de pesos abertos?',
         answer:
-          'Sim, para alugar GPUs por hora ou por segundo sem contrato, com ressalvas sobre controle de custos e sensibilidade dos dados. Os Pods oferecem um contêiner com GPU para trabalho interativo, fine-tuning ou um servidor de longa duração. O Serverless roda workers que escalam até zero e tem um worker vLLM documentado com API compatível com a da OpenAI. A RunPod informa cobrança por segundo, sem taxas de entrada ou saída de dados. O Secure Cloud roda em data centers T3/T4; o Community Cloud conecta provedores individuais de computação que a RunPod descreve como selecionados, a preços menores. Os preços abaixo vêm da página de preços da RunPod, conferida em 2026-11-22.',
+          'Sim, para alugar GPUs por hora ou por segundo sem contrato, com ressalvas sobre controle de custos e sensibilidade dos dados. Os Pods oferecem um contêiner com GPU para trabalho interativo, fine-tuning ou um servidor de longa duração. O Serverless roda workers que escalam até zero e tem um worker vLLM documentado com API compatível com a da OpenAI. A Runpod informa cobrança por segundo, sem taxas de entrada ou saída de dados. O Secure Cloud roda em data centers T3/T4; o Community Cloud conecta provedores individuais de computação que a Runpod descreve como selecionados, a preços menores. Os preços abaixo vêm da página de preços da Runpod, conferida em 2026-11-22.',
         bullets: [
           'Pods: RTX 4090 a US$ 0.89/h (Secure Cloud) ou US$ 0.34/h (Community Cloud)',
           'Serverless: GPUs de 24 GB a partir de US$ 0.75/h e H100 de 80 GB a US$ 5.89/h, escalando a zero quando ociosas',
@@ -2503,7 +2503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Scorecard', anchor: 'scorecard' },
       { label: 'Pontos principais', anchor: 'tldr' },
       { label: 'Veredito', anchor: 'verdict' },
-      { label: 'Como a RunPod Funciona', anchor: 'how-it-works' },
+      { label: 'Como a Runpod Funciona', anchor: 'how-it-works' },
       { label: 'Preços e Custos Reais', anchor: 'pricing' },
       { label: 'Quais Modelos Cabem', anchor: 'inference-fit' },
       { label: 'O Que Você Pode Construir', anchor: 'use-cases' },
@@ -2515,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Perguntas Frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'A RunPod aluga GPUs NVIDIA cobradas por segundo, como Pods para trabalho persistente ou endpoints Serverless que escalam a zero, com os níveis Secure Cloud e Community Cloud, este último de preço menor.' },
+      { type: 'one-sentence', content: 'A Runpod aluga GPUs NVIDIA cobradas por segundo, como Pods para trabalho persistente ou endpoints Serverless que escalam a zero, com os níveis Secure Cloud e Community Cloud, este último de preço menor.' },
       { type: 'plain-terms', content: 'Em vez de comprar uma placa de vídeo, você aluga uma pela internet e paga só pelos segundos em que ela funciona. Um Pod é uma máquina alugada na qual você faz login. O Serverless é uma máquina alugada que liga sozinha quando chega uma requisição e desliga quando fica ociosa. O nível mais barato usa hardware de outras pessoas, por isso serve para trabalho não sensível.' },
     ],
     sections: {
@@ -2525,28 +2525,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: 'Guia rápido de decisão. Veredito do PromptQuorum: uma opção padrão sólida para alugar GPUs por segundo, desde que você gerencie armazenamento e créditos de forma ativa.',
         items: [
-          '**Escolha a RunPod se:**',
+          '**Escolha a Runpod se:**',
           'Você quer cobrança de GPU por segundo, sem contrato',
           'Você precisa de ampla escolha de GPUs, de placas de consumo de 24 GB até H100, H200 e B200',
           'Você quer um endpoint de inferência com autoescala que vai a zero',
           'Você quer um worker vLLM documentado com API compatível com a da OpenAI',
           'Você pode rodar cargas não sensíveis no Community Cloud, ou pagar pelo Secure Cloud',
-          '**Evite a RunPod se:**',
+          '**Evite a Runpod se:**',
           'Você precisa de créditos reembolsáveis ou de cobrança com fatura em volumes pequenos (os créditos não são reembolsáveis)',
           'Você precisa de locais de data center documentados por região (a documentação cita apenas "regiões de data center europeias")',
           'Você processa dados pessoais sensíveis e precisa de garantias de segurança do Community Cloud (a documentação não as descreve)',
           'Você só roda um modelo de 7B de vez em quando e uma GPU local já resolve',
         ],
         affiliateLinks: [
-          { label: 'Ver preços de GPU da RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 a partir de US$ 0.34/h (Community), US$ 0.89/h (Secure)' },
+          { label: 'Ver preços de GPU da Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 a partir de US$ 0.34/h (Community), US$ 0.89/h (Secure)' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'Scorecard da RunPod',
+        title: 'Scorecard da Runpod',
         content:
-          '**Avaliação do PromptQuorum, baseada na página de preços e na documentação da própria RunPod, conferidas em 2026-11-22 — não é um teste prático em laboratório do serviço.** As notas refletem a adequação para rodar ou fazer fine-tuning de LLMs de pesos abertos.',
+          '**Avaliação do PromptQuorum, baseada na página de preços e na documentação da própria Runpod, conferidas em 2026-11-22 — não é um teste prático em laboratório do serviço.** As notas refletem a adequação para rodar ou fazer fine-tuning de LLMs de pesos abertos.',
         columns: ['Categoria', 'Nota', 'Por quê'],
         rows: [
           { Categoria: 'Preço', Nota: '8/10', 'Por quê': 'Community Cloud barato; armazenamento ocioso pesa' },
@@ -2556,14 +2556,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Categoria: 'Suporte e documentação', Nota: '8.5/10', 'Por quê': 'Documentação detalhada de cobrança e Serverless' },
           { Categoria: 'Geral', Nota: '8.5/10', 'Por quê': 'Aluguel flexível; gerencie armazenamento, créditos e dados' },
         ],
-        note: 'Estas notas são a avaliação editorial do PromptQuorum, derivada dos preços e da documentação publicados pela RunPod (veja "Como Avaliamos" abaixo). Não resultam de benchmarks nem de testes de longo prazo feitos pelo PromptQuorum no serviço.',
+        note: 'Estas notas são a avaliação editorial do PromptQuorum, derivada dos preços e da documentação publicados pela Runpod (veja "Como Avaliamos" abaixo). Não resultam de benchmarks nem de testes de longo prazo feitos pelo PromptQuorum no serviço.',
       },
       tldr: {
         id: 'tldr',
         title: 'Pontos principais',
         isTldr: true,
         items: [
-          'A RunPod vende tempo de GPU por segundo, em dois produtos: Pods e Serverless (página de preços, conferida em 2026-11-22)',
+          'A Runpod vende tempo de GPU por segundo, em dois produtos: Pods e Serverless (página de preços, conferida em 2026-11-22)',
           'RTX 4090: US$ 0.89/h no Secure Cloud, US$ 0.34/h no Community Cloud; H100 SXM: US$ 4.39/h no Secure, US$ 2.69/h no Community',
           'O Serverless é precificado por hora na página, por exemplo GPUs de 24 GB a US$ 0.75/h e H100 de 80 GB a US$ 5.89/h',
           'O armazenamento é separado: armazenamento em rede a US$ 0.07/GB/mês abaixo de 1 TB, disco de volume a US$ 0.20/GB/mês quando ocioso',
@@ -2574,30 +2574,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: 'Veredito: Quem Deve Usar a RunPod',
+        title: 'Veredito: Quem Deve Usar a Runpod',
         content:
-          '**Use a RunPod se quiser alugar uma GPU específica por segundo e estiver disposto a acompanhar as cobranças de armazenamento e o saldo de créditos.** A página de preços, conferida em 2026-11-22, lista GPUs da RTX 3090 até a B300, e o Community Cloud coloca uma RTX 4090 a US$ 0.34/h. Para uma rodada pontual de fine-tuning ou um fim de semana de testes, a cobrança por segundo faz você pagar pelos minutos que usa.\n\n**A RunPod não é a escolha certa por ser a mais barata em todos os itens; é a escolha certa quando variedade de GPUs, cobrança por segundo e um caminho serverless com vLLM documentado importam mais do que uma política de reembolso.** Os créditos não são reembolsáveis e a documentação não descreve a segurança do Community Cloud, então mantenha dados sensíveis no Secure Cloud ou fora da plataforma.\n\nSe a dúvida principal é preço em comparação a um marketplace peer-to-peer, leia a [comparação de preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) antes de recarregar créditos.',
+          '**Use a Runpod se quiser alugar uma GPU específica por segundo e estiver disposto a acompanhar as cobranças de armazenamento e o saldo de créditos.** A página de preços, conferida em 2026-11-22, lista GPUs da RTX 3090 até a B300, e o Community Cloud coloca uma RTX 4090 a US$ 0.34/h. Para uma rodada pontual de fine-tuning ou um fim de semana de testes, a cobrança por segundo faz você pagar pelos minutos que usa.\n\n**A Runpod não é a escolha certa por ser a mais barata em todos os itens; é a escolha certa quando variedade de GPUs, cobrança por segundo e um caminho serverless com vLLM documentado importam mais do que uma política de reembolso.** Os créditos não são reembolsáveis e a documentação não descreve a segurança do Community Cloud, então mantenha dados sensíveis no Secure Cloud ou fora da plataforma.\n\nSe a dúvida principal é preço em comparação a um marketplace peer-to-peer, leia a [comparação de preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) antes de recarregar créditos.',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'Como a RunPod Funciona: Pods, Serverless e Níveis de Nuvem',
+        title: 'Como a Runpod Funciona: Pods, Serverless e Níveis de Nuvem',
         content:
-          '**A RunPod tem dois produtos de computação e dois níveis de hardware: Pods ou Serverless, no Secure Cloud ou no Community Cloud.** Segundo a documentação, Pods e workers Serverless rodam cada um em seu próprio contêiner, isolado de outras cargas, e ambos são cobrados por segundo.',
+          '**A Runpod tem dois produtos de computação e dois níveis de hardware: Pods ou Serverless, no Secure Cloud ou no Community Cloud.** Segundo a documentação, Pods e workers Serverless rodam cada um em seu próprio contêiner, isolado de outras cargas, e ambos são cobrados por segundo.',
         columns: ['Opção', 'O que é'],
         rows: [
           { 'Opção': 'Pod', 'O que é': 'Contêiner de GPU que você controla; cobrado enquanto roda' },
           { 'Opção': 'Serverless', 'O que é': 'Workers que escalam a zero; cobrado enquanto rodam' },
           { 'Opção': 'Secure Cloud', 'O que é': 'Data centers T3/T4, voltado para uso em produção' },
-          { 'Opção': 'Community Cloud', 'O que é': 'Provedores individuais (RunPod: "selecionados"), preços menores' },
+          { 'Opção': 'Community Cloud', 'O que é': 'Provedores individuais (Runpod: "selecionados"), preços menores' },
           { 'Opção': 'Disco do contêiner', 'O que é': 'Temporário; perdido quando o Pod para ou é excluído' },
           { 'Opção': 'Disco de volume', 'O que é': 'Persiste após parar/reiniciar; montado em /workspace' },
           { 'Opção': 'Volume de rede', 'O que é': 'Armazenamento independente, anexável a Pods ou endpoints' },
         ],
         items: [
           '**Pods vs Serverless:** use um Pod para trabalho interativo, fine-tuning e servidores de longa duração; use o Serverless quando as requisições chegam em rajadas e o tempo ocioso não deve custar nada.',
-          '**Cold starts:** um worker é cobrado durante o cold start e durante o tempo limite de ociosidade. A RunPod documenta o FlashBoot como a retenção do estado do worker após o desligamento, para uma reativação mais rápida; a documentação não dá números de tempo e diz que ele funciona melhor em endpoints com tráfego constante.',
+          '**Cold starts:** um worker é cobrado durante o cold start e durante o tempo limite de ociosidade. A Runpod documenta o FlashBoot como a retenção do estado do worker após o desligamento, para uma reativação mais rápida; a documentação não dá números de tempo e diz que ele funciona melhor em endpoints com tráfego constante.',
           '**Workers ativos:** o padrão é 0. Definir 1 ou mais elimina os cold starts, mas, segundo a documentação, gera cobrança contínua, inclusive quando não há jobs. Padrões conferidos: tempo limite de ociosidade de 5 segundos (console), máximo de 3 workers.',
-          '**vLLM no Serverless:** a RunPod documenta um worker vLLM que pode ser implantado pelo RunPod Hub, descrito como substituto direto da API da OpenAI (troque a URL do endpoint e a chave de API). Os detalhes de configuração estão na [documentação do worker vLLM da RunPod](https://docs.runpod.io/serverless/vllm/overview). Para entender melhor o motor, veja [vLLM explicado](/pt/power-local-llm/vllm-explained).',
+          '**vLLM no Serverless:** a Runpod documenta um worker vLLM que pode ser implantado pelo Runpod Hub, descrito como substituto direto da API da OpenAI (troque a URL do endpoint e a chave de API). Os detalhes de configuração estão na [documentação do worker vLLM da Runpod](https://docs.runpod.io/serverless/vllm/overview). Para entender melhor o motor, veja [vLLM explicado](/pt/power-local-llm/vllm-explained).',
           '**Volume de rede:** mantém os pesos do modelo fora de qualquer Pod específico, para que você não precise baixá-los de novo a cada vez.',
         ],
       },
@@ -2606,7 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Preços e Custos Reais',
         content:
-          '**Os Pods são precificados por GPU por hora e cobrados por segundo; o Community Cloud é mais barato que o Secure Cloud em todas as GPUs da tabela.** Todos os preços estão em USD e vêm da [página de preços da RunPod](https://www.runpod.io/pricing), conferida em 2026-11-22, e podem mudar.',
+          '**Os Pods são precificados por GPU por hora e cobrados por segundo; o Community Cloud é mais barato que o Secure Cloud em todas as GPUs da tabela.** Todos os preços estão em USD e vêm da [página de preços da Runpod](https://www.runpod.io/pricing), conferida em 2026-11-22, e podem mudar.',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { GPU: 'RTX 3090', Secure: '$0.50/h', Community: '$0.22/h' },
@@ -2627,7 +2627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para valores por hora entre provedores, veja [custo de GPU na nuvem por hora](/pt/prompt-bites/cloud-gpu-cost-per-hour).',
         ],
         affiliateLinks: [
-          { label: 'Ver preços de Pods e Serverless da RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Ver preços de Pods e Serverless da Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -2636,24 +2636,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quais Modelos Cabem em Cada GPU',
         content:
           '**Uma única placa de 24 GB comporta modelos de até cerca de 32B em Q4, e um modelo de 70B em Q4 precisa de cerca de 44 GB de VRAM, portanto exige uma placa de 48 GB ou mais.** Os tamanhos vêm da [tabela de VRAM dos modelos DeepSeek-R1 distill](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) do PromptQuorum (Q4_K_M). A velocidade em tokens por segundo não é informada porque não foi medida nesta análise.',
-        columns: ['Tamanho do modelo (Q4)', 'VRAM necessária', 'Classe de GPU RunPod'],
+        columns: ['Tamanho do modelo (Q4)', 'VRAM necessária', 'Classe de GPU Runpod'],
         rows: [
-          { 'Tamanho do modelo (Q4)': '7B–8B', 'VRAM necessária': '~5.5–6 GB', 'Classe de GPU RunPod': 'Qualquer placa de 16–24 GB (A4000, L4, 3090)' },
-          { 'Tamanho do modelo (Q4)': '14B', 'VRAM necessária': '~9.5 GB', 'Classe de GPU RunPod': 'Placa de 16–24 GB' },
-          { 'Tamanho do modelo (Q4)': '32B', 'VRAM necessária': '~20.5 GB', 'Classe de GPU RunPod': 'Placa de 24 GB (4090, justo) ou 32–48 GB' },
-          { 'Tamanho do modelo (Q4)': '70B', 'VRAM necessária': '~44 GB', 'Classe de GPU RunPod': 'Placa de 48 GB (justo) ou A100/H100 de 80 GB' },
+          { 'Tamanho do modelo (Q4)': '7B–8B', 'VRAM necessária': '~5.5–6 GB', 'Classe de GPU Runpod': 'Qualquer placa de 16–24 GB (A4000, L4, 3090)' },
+          { 'Tamanho do modelo (Q4)': '14B', 'VRAM necessária': '~9.5 GB', 'Classe de GPU Runpod': 'Placa de 16–24 GB' },
+          { 'Tamanho do modelo (Q4)': '32B', 'VRAM necessária': '~20.5 GB', 'Classe de GPU Runpod': 'Placa de 24 GB (4090, justo) ou 32–48 GB' },
+          { 'Tamanho do modelo (Q4)': '70B', 'VRAM necessária': '~44 GB', 'Classe de GPU Runpod': 'Placa de 48 GB (justo) ou A100/H100 de 80 GB' },
         ],
         items: [
           'Avaliação do PromptQuorum: um modelo de 70B em Q4 deixa pouca memória para contexto em uma placa de 48 GB; uma placa de 80 GB dá folga para prompts mais longos.',
           'A tabela do Serverless lista A100 e H100 com 80 GB e L40/L40S com 48 GB, então esses são os pontos de entrada para 70B em endpoints.',
           'Para verificar qualquer outro modelo, use o [guia de VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm). Para comparar alugar com comprar, use a [calculadora de custo comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
-          'Em um Pod, você mesmo pode instalar o [Ollama](/pt/local-llms/how-to-install-ollama) ou o vLLM; o PromptQuorum não fez benchmark de nenhum dos dois em hardware da RunPod.',
+          'Em um Pod, você mesmo pode instalar o [Ollama](/pt/local-llms/how-to-install-ollama) ou o vLLM; o PromptQuorum não fez benchmark de nenhum dos dois em hardware da Runpod.',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: 'O Que Você Pode Construir',
-        content: '**A RunPod serve para trabalhos em que você precisa de uma GPU por horas ou dias, ou de um endpoint que fica ocioso entre rajadas.**',
+        content: '**A Runpod serve para trabalhos em que você precisa de uma GPU por horas ou dias, ou de um endpoint que fica ocioso entre rajadas.**',
         items: [
           '**Boa opção:** rodadas de fine-tuning, experimentos com modelos de 7B–32B e jobs em lote cobrados apenas enquanto rodam. Veja [melhor GPU na nuvem para fine-tuning por menos de US$ 1 por hora](/pt/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
           '**Boa opção:** uma API de inferência no Serverless com o worker vLLM quando o tráfego é em rajadas. Para escolhas de servidor em escala de produção, veja [servidores de inferência de LLM para empresas](/pt/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
@@ -2665,22 +2665,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: 'Riscos e Confiança',
         content:
-          '**Apenas fatos, da documentação da RunPod conferida em 2026-11-22: o pagamento é por crédito pré-pago, o Secure Cloud fica em data centers T3/T4 e o Community Cloud usa provedores individuais de computação.** O PromptQuorum não auditou a RunPod nem seus hosts.',
+          '**Apenas fatos, da documentação da Runpod conferida em 2026-11-22: o pagamento é por crédito pré-pago, o Secure Cloud fica em data centers T3/T4 e o Community Cloud usa provedores individuais de computação.** O PromptQuorum não auditou a Runpod nem seus hosts.',
         items: [
           '**Modelo de cobrança:** créditos pré-pagos; cobrança por segundo para computação e armazenamento; os créditos não são reembolsáveis nem podem ser sacados; o pagamento automático exige um cartão salvo.',
-          '**De onde vem o hardware:** o Secure Cloud roda em data centers T3/T4. O Community Cloud conecta provedores individuais de computação aos usuários por meio do que a RunPod chama de sistema peer-to-peer selecionado.',
+          '**De onde vem o hardware:** o Secure Cloud roda em data centers T3/T4. O Community Cloud conecta provedores individuais de computação aos usuários por meio do que a Runpod chama de sistema peer-to-peer selecionado.',
           '**Isolamento:** a documentação diz que cada Pod ou worker roda em seu próprio contêiner, com separação rigorosa de outras cargas.',
-          '**Acesso do host:** os termos da RunPod proíbem os hosts de inspecionar dados de Pods ou workers; a documentação não diz como isso é imposto tecnicamente.',
-          '**Certificações:** a documentação afirma que os parceiros de infraestrutura do Secure Cloud atendem SOC 2, ISO 27001 e PCI DSS. Isso é atribuído aos parceiros, não declarado como certificação da própria RunPod. A documentação não descreve a segurança do Community Cloud.',
-          '**GDPR:** a documentação afirma conformidade com o GDPR para dados processados em regiões de data center europeias e não lista locais específicos. A política de privacidade cobre dados do site e diz que a RunPod tem sede nos Estados Unidos.',
+          '**Acesso do host:** os termos da Runpod proíbem os hosts de inspecionar dados de Pods ou workers; a documentação não diz como isso é imposto tecnicamente.',
+          '**Certificações:** a documentação afirma que os parceiros de infraestrutura do Secure Cloud atendem SOC 2, ISO 27001 e PCI DSS. Isso é atribuído aos parceiros, não declarado como certificação da própria Runpod. A documentação não descreve a segurança do Community Cloud.',
+          '**GDPR:** a documentação afirma conformidade com o GDPR para dados processados em regiões de data center europeias e não lista locais específicos. A política de privacidade cobre dados do site e diz que a Runpod tem sede nos Estados Unidos.',
           '**Reembolsos e créditos:** nada além da declaração de não reembolso acima; nenhum termo de plano de economia foi encontrado na página de cobrança.',
-          '**Regra prática (avaliação do PromptQuorum):** mantenha dados pessoais sensíveis fora do Community Cloud e revise os termos de processamento de dados da RunPod antes de usá-la com dados regulados. Isto não é aconselhamento jurídico; cabe a você e ao seu consultor de proteção de dados decidir se um uso específico é lícito.',
+          '**Regra prática (avaliação do PromptQuorum):** mantenha dados pessoais sensíveis fora do Community Cloud e revise os termos de processamento de dados da Runpod antes de usá-la com dados regulados. Isto não é aconselhamento jurídico; cabe a você e ao seu consultor de proteção de dados decidir se um uso específico é lícito.',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: 'Prós e Contras',
-        content: '**A RunPod troca flexibilidade de reembolso por variedade de GPUs e cobrança por segundo.** Visão equilibrada abaixo.',
+        content: '**A Runpod troca flexibilidade de reembolso por variedade de GPUs e cobrança por segundo.** Visão equilibrada abaixo.',
         items: [
           '**Prós**',
           'Cobrança por segundo, sem compromisso e sem taxas de entrada ou saída',
@@ -2702,15 +2702,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Crie uma conta em [runpod.io](https://www.runpod.io/), adicione créditos pré-pagos e depois escolha um template de Pod ou implante um endpoint Serverless.** Confira os preços atuais antes de se comprometer; os valores aqui foram conferidos em 2026-11-22.',
         items: [
-          'Passo 1: crie uma conta na RunPod e adicione créditos (a documentação diz que você pode começar com apenas US$ 10; cartões pré-pagos exigem US$ 100 por transação).',
+          'Passo 1: crie uma conta na Runpod e adicione créditos (a documentação diz que você pode começar com apenas US$ 10; cartões pré-pagos exigem US$ 100 por transação).',
           'Passo 2: decida entre Secure Cloud e Community Cloud conforme a sensibilidade dos dados e escolha uma GPU na tabela de adequação de modelos acima.',
           'Passo 3: anexe um volume de rede se quiser que pesos ou checkpoints sobrevivam a um Pod parado ou encerrado.',
           'Passo 4: configure um alerta de saldo baixo por e-mail na cobrança, para que um saldo zero não pare um Pod de surpresa.',
-          'Passo 5: para o Serverless, implante o worker vLLM a partir do RunPod Hub e mantenha os workers ativos em 0, a menos que precise eliminar cold starts.',
+          'Passo 5: para o Serverless, implante o worker vLLM a partir do Runpod Hub e mantenha os workers ativos em 0, a menos que precise eliminar cold starts.',
         ],
         affiliateLinks: [
-          { label: 'Criar uma conta na RunPod →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'Ver preços de GPU da RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'Criar uma conta na Runpod →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'Ver preços de GPU da Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -2728,9 +2728,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: 'Como Avaliamos',
         content:
-          '**Esta análise não foi testada na prática pelo PromptQuorum.** O PromptQuorum não alugou GPUs, não rodou benchmarks nem mediu tokens por segundo ou tempos de cold start para esta página. Ela se baseia nas próprias páginas da RunPod, consultadas em 2026-11-22.',
+          '**Esta análise não foi testada na prática pelo PromptQuorum.** O PromptQuorum não alugou GPUs, não rodou benchmarks nem mediu tokens por segundo ou tempos de cold start para esta página. Ela se baseia nas próprias páginas da Runpod, consultadas em 2026-11-22.',
         items: [
-          '**Informado pelo provedor:** preços, granularidade de cobrança, tipos de armazenamento, padrões e declarações de segurança vindos de [preços da RunPod](https://www.runpod.io/pricing), [documentação de cobrança](https://docs.runpod.io/get-started/billing-information), [visão geral dos Pods](https://docs.runpod.io/pods/overview), [configuração de endpoints Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [documentação de segurança e conformidade](https://docs.runpod.io/references/security-and-compliance) e [política de privacidade](https://www.runpod.io/legal/privacy-policy).',
+          '**Informado pelo provedor:** preços, granularidade de cobrança, tipos de armazenamento, padrões e declarações de segurança vindos de [preços da Runpod](https://www.runpod.io/pricing), [documentação de cobrança](https://docs.runpod.io/get-started/billing-information), [visão geral dos Pods](https://docs.runpod.io/pods/overview), [configuração de endpoints Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations), [documentação de segurança e conformidade](https://docs.runpod.io/references/security-and-compliance) e [política de privacidade](https://www.runpod.io/legal/privacy-policy).',
           '**Avaliação do PromptQuorum:** o scorecard, os julgamentos de adequação de modelos e os conselhos de compra aplicados aos fatos informados pelo provedor acima. Os tamanhos de VRAM vêm da tabela do PromptQuorum linkada na seção de adequação de modelos.',
           '**Não verificado:** locais de data center, postura de segurança do Community Cloud, tarifas por segundo do Serverless e tempos de cold start.',
           'Critérios avaliados: preço, confiabilidade, facilidade de configuração, escolha de GPU, suporte e documentação.',
@@ -2740,18 +2740,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas Frequentes',
         faqs: [
-          { q: 'O que é a RunPod?', a: 'A RunPod é um serviço de nuvem que aluga GPUs NVIDIA cobradas por segundo. Oferece Pods (um contêiner com GPU que você controla) e Serverless (workers com autoescala que vão a zero), nos níveis Secure Cloud e Community Cloud.' },
-          { q: 'Quanto custa uma RTX 4090 na RunPod?', a: 'A página de preços da RunPod, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89 por hora no Secure Cloud e a US$ 0.34 por hora no Community Cloud. O Serverless lista as GPUs da classe de 24 GB separadamente; a 4090 custa US$ 1.34 por hora ali. Os preços podem mudar, então consulte a página atual.' },
-          { q: 'Qual é a diferença entre Secure Cloud e Community Cloud?', a: 'Segundo a documentação da RunPod, o Secure Cloud roda em data centers T3/T4 voltados para produção, enquanto o Community Cloud conecta provedores individuais de computação aos usuários por meio de um sistema peer-to-peer que a RunPod descreve como selecionado, a preços menores. As páginas de documentação consultadas não trazem descrição de segurança do Community Cloud além do isolamento de contêineres nem listam os locais dos data centers, então mantenha dados sensíveis fora dele.' },
-          { q: 'Como a RunPod cobra?', a: 'Computação e armazenamento são cobrados por segundo a partir de créditos pré-pagos, sem taxas de entrada ou saída. A documentação de cobrança diz que você pode começar com apenas US$ 10, cartões pré-pagos devem depositar pelo menos US$ 100 por transação e os créditos não são reembolsáveis.' },
-          { q: 'O que acontece quando meu saldo na RunPod chega a zero?', a: 'Os Pods em execução são parados. Um Pod com volume de rede mantém seus dados; um Pod sem volume é encerrado e seus dados não podem ser recuperados. O armazenamento em volume de rede continua sendo cobrado enquanto os Pods estão parados, então configure um alerta de saldo baixo.' },
-          { q: 'O Serverless da RunPod suporta vLLM?', a: 'Sim. A RunPod documenta um worker vLLM que você pode implantar pelo RunPod Hub ou personalizar a partir do repositório worker-vllm. A documentação o descreve como um substituto direto da API da OpenAI: basta trocar a URL do endpoint e a chave de API.' },
-          { q: 'O que o FlashBoot faz?', a: 'A documentação diz que o FlashBoot reduz os cold starts ao reter o estado do worker após o desligamento, permitindo uma reativação mais rápida do que uma inicialização do zero. Funciona melhor em endpoints com tráfego constante. A RunPod não publica números de tempo, e o PromptQuorum não mediu nenhum.' },
+          { q: 'O que é a Runpod?', a: 'A Runpod é um serviço de nuvem que aluga GPUs NVIDIA cobradas por segundo. Oferece Pods (um contêiner com GPU que você controla) e Serverless (workers com autoescala que vão a zero), nos níveis Secure Cloud e Community Cloud.' },
+          { q: 'Quanto custa uma RTX 4090 na Runpod?', a: 'A página de preços da Runpod, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89 por hora no Secure Cloud e a US$ 0.34 por hora no Community Cloud. O Serverless lista as GPUs da classe de 24 GB separadamente; a 4090 custa US$ 1.34 por hora ali. Os preços podem mudar, então consulte a página atual.' },
+          { q: 'Qual é a diferença entre Secure Cloud e Community Cloud?', a: 'Segundo a documentação da Runpod, o Secure Cloud roda em data centers T3/T4 voltados para produção, enquanto o Community Cloud conecta provedores individuais de computação aos usuários por meio de um sistema peer-to-peer que a Runpod descreve como selecionado, a preços menores. As páginas de documentação consultadas não trazem descrição de segurança do Community Cloud além do isolamento de contêineres nem listam os locais dos data centers, então mantenha dados sensíveis fora dele.' },
+          { q: 'Como a Runpod cobra?', a: 'Computação e armazenamento são cobrados por segundo a partir de créditos pré-pagos, sem taxas de entrada ou saída. A documentação de cobrança diz que você pode começar com apenas US$ 10, cartões pré-pagos devem depositar pelo menos US$ 100 por transação e os créditos não são reembolsáveis.' },
+          { q: 'O que acontece quando meu saldo na Runpod chega a zero?', a: 'Os Pods em execução são parados. Um Pod com volume de rede mantém seus dados; um Pod sem volume é encerrado e seus dados não podem ser recuperados. O armazenamento em volume de rede continua sendo cobrado enquanto os Pods estão parados, então configure um alerta de saldo baixo.' },
+          { q: 'O Serverless da Runpod suporta vLLM?', a: 'Sim. A Runpod documenta um worker vLLM que você pode implantar pelo Runpod Hub ou personalizar a partir do repositório worker-vllm. A documentação o descreve como um substituto direto da API da OpenAI: basta trocar a URL do endpoint e a chave de API.' },
+          { q: 'O que o FlashBoot faz?', a: 'A documentação diz que o FlashBoot reduz os cold starts ao reter o estado do worker após o desligamento, permitindo uma reativação mais rápida do que uma inicialização do zero. Funciona melhor em endpoints com tráfego constante. A Runpod não publica números de tempo, e o PromptQuorum não mediu nenhum.' },
           { q: 'Os workers ativos custam dinheiro quando estão ociosos?', a: 'Sim. A documentação diz que os workers ativos geram cobrança contínua, inclusive quando não têm jobs. O padrão é 0 workers ativos; definir 1 ou mais elimina os cold starts, mas adiciona um custo constante.' },
-          { q: 'O armazenamento da RunPod é gratuito?', a: 'Não. A página de preços lista o disco do contêiner a US$ 0.10 por GB ao mês, o disco de volume a US$ 0.10 em execução e US$ 0.20 quando ocioso, e o armazenamento em rede a US$ 0.07 por GB ao mês abaixo de 1 TB e US$ 0.05 acima, conforme conferido em 2026-11-22.' },
-          { q: 'A RunPod consegue rodar um modelo de 70B?', a: 'Sim, em uma placa com memória suficiente. Um modelo de 70B em Q4 precisa de cerca de 44 GB de VRAM segundo a tabela do PromptQuorum, então use uma placa de 48 GB (justo) ou uma A100 ou H100 de 80 GB. A velocidade não foi medida nesta análise.' },
-          { q: 'O que a documentação da RunPod diz sobre o GDPR?', a: 'A página de segurança e conformidade da RunPod afirma conformidade com o GDPR para dados processados em regiões de data center europeias, sem listar locais. O PromptQuorum não auditou isso; revise os termos de processamento de dados antes de usar dados pessoais. Se o seu uso está em conformidade depende da sua própria base legal, de um contrato de tratamento de dados e de qualquer mecanismo de transferência, porque a RunPod tem sede nos Estados Unidos.' },
-          { q: 'Posso pedir reembolso de créditos não usados da RunPod?', a: 'A documentação de cobrança diz que os créditos não são reembolsáveis, não podem ser sacados depois de depositados e só podem ser usados em serviços da RunPod. Adicione apenas o que você espera usar.' },
+          { q: 'O armazenamento da Runpod é gratuito?', a: 'Não. A página de preços lista o disco do contêiner a US$ 0.10 por GB ao mês, o disco de volume a US$ 0.10 em execução e US$ 0.20 quando ocioso, e o armazenamento em rede a US$ 0.07 por GB ao mês abaixo de 1 TB e US$ 0.05 acima, conforme conferido em 2026-11-22.' },
+          { q: 'A Runpod consegue rodar um modelo de 70B?', a: 'Sim, em uma placa com memória suficiente. Um modelo de 70B em Q4 precisa de cerca de 44 GB de VRAM segundo a tabela do PromptQuorum, então use uma placa de 48 GB (justo) ou uma A100 ou H100 de 80 GB. A velocidade não foi medida nesta análise.' },
+          { q: 'O que a documentação da Runpod diz sobre o GDPR?', a: 'A página de segurança e conformidade da Runpod afirma conformidade com o GDPR para dados processados em regiões de data center europeias, sem listar locais. O PromptQuorum não auditou isso; revise os termos de processamento de dados antes de usar dados pessoais. Se o seu uso está em conformidade depende da sua própria base legal, de um contrato de tratamento de dados e de qualquer mecanismo de transferência, porque a Runpod tem sede nos Estados Unidos.' },
+          { q: 'Posso pedir reembolso de créditos não usados da Runpod?', a: 'A documentação de cobrança diz que os créditos não são reembolsáveis, não podem ser sacados depois de depositados e só podem ser usados em serviços da Runpod. Adicione apenas o que você espera usar.' },
         ],
       },
       relatedReading: {
@@ -2761,7 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Melhores Provedores de GPU na Nuvem](/pt/power-local-llm/best-cloud-gpu-providers): o guia ao qual esta análise pertence',
           '[Análise da Vast.ai](/pt/power-local-llm/vast-ai-review): a alternativa em formato de marketplace',
           '[Análise da Clore.ai](/pt/power-local-llm/clore-ai-review): o marketplace denominado em cripto',
-          '[Preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing): tarifas frente a frente',
+          '[Preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing): tarifas frente a frente',
           '[Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour): tarifas entre provedores',
           '[Calculadora de Custo Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026): quando comprar compensa',
           '[Quanta VRAM Para um LLM Local](/pt/local-llms/how-much-vram-local-llm): dimensione sua GPU',
@@ -2773,9 +2773,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'Análise da RunPod (2026): Pods, Serverless e Custos Reais',
+      name: 'Análise da Runpod (2026): Pods, Serverless e Custos Reais',
       reviewBody:
-        'A RunPod aluga GPUs NVIDIA cobradas por segundo, como Pods ou endpoints Serverless, no Secure Cloud e no Community Cloud. A página de preços, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89/h (Secure) e US$ 0.34/h (Community). Os créditos são pré-pagos e não reembolsáveis. A avaliação do PromptQuorum dá nota 8.5/10 no geral, com base na página de preços e na documentação da própria RunPod, e não em um teste prático.',
+        'A Runpod aluga GPUs NVIDIA cobradas por segundo, como Pods ou endpoints Serverless, no Secure Cloud e no Community Cloud. A página de preços, conferida em 2026-11-22, lista a RTX 4090 a US$ 0.89/h (Secure) e US$ 0.34/h (Community). Os créditos são pré-pagos e não reembolsáveis. A avaliação do PromptQuorum dá nota 8.5/10 no geral, com base na página de preços e na documentação da própria Runpod, e não em um teste prático.',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -2788,10 +2788,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: 'Aluguel de GPU na nuvem',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'Aluguel de GPU cobrado por segundo, com Pods e endpoints Serverless no Secure Cloud e no Community Cloud.',
       },
     },
@@ -2809,18 +2809,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/runpod-review-overview-hero-ar.webp',
     affiliateDisclosure: true,
-    title: 'مراجعة RunPod (2026): Pods وServerless والتكاليف الفعلية',
-    seoTitle: 'مراجعة RunPod 2026: Pods وServerless والتكاليف الفعلية',
+    title: 'مراجعة Runpod (2026): Pods وServerless والتكاليف الفعلية',
+    seoTitle: 'مراجعة Runpod 2026: Pods وServerless والتكاليف الفعلية',
     intro:
-      'تؤجّر RunPod وحدات NVIDIA GPU بالثانية، إمّا في صورة Pods (حاوية GPU تتحكم بها) أو نقاط نهاية Serverless (عمّال يتقلص عددهم إلى الصفر). إذا كنت تقارن [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) لتشغيل النماذج مفتوحة الأوزان، فإن RunPod تنشر قائمة واسعة من وحدات GPU، من RTX 3090 حتى B300. وتُدرج صفحة أسعارها، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89 للساعة في Secure Cloud و$0.34 للساعة في Community Cloud. تغطي هذه المراجعة منتجَي الفوترة، والفرق بين Secure Cloud وCommunity Cloud، وما تقوله الوثائق عن التعامل مع البيانات، والتكاليف التي يسهل إغفالها، مثل رسوم التخزين الخامل وما يحدث عند نفاد الرصيد.',
+      'تؤجّر Runpod وحدات NVIDIA GPU بالثانية، إمّا في صورة Pods (حاوية GPU تتحكم بها) أو نقاط نهاية Serverless (عمّال يتقلص عددهم إلى الصفر). إذا كنت تقارن [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) لتشغيل النماذج مفتوحة الأوزان، فإن Runpod تنشر قائمة واسعة من وحدات GPU، من RTX 3090 حتى B300. وتُدرج صفحة أسعارها، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89 للساعة في Secure Cloud و$0.34 للساعة في Community Cloud. تغطي هذه المراجعة منتجَي الفوترة، والفرق بين Secure Cloud وCommunity Cloud، وما تقوله الوثائق عن التعامل مع البيانات، والتكاليف التي يسهل إغفالها، مثل رسوم التخزين الخامل وما يحدث عند نفاد الرصيد.',
     metaDescription:
-      'مراجعة RunPod: Pods مقابل Serverless، وSecure Cloud مقابل Community Cloud، فوترة بالثانية، وRTX 4090 من $0.34/ساعة (صفحة أسعار RunPod، 2026-11-22)، وتكاليف التخزين.',
+      'مراجعة Runpod: Pods مقابل Serverless، وSecure Cloud مقابل Community Cloud، فوترة بالثانية، وRTX 4090 من $0.34/ساعة (صفحة أسعار Runpod، 2026-11-22)، وتكاليف التخزين.',
     twitterDescription:
-      'RunPod (2026): فوترة GPU بالثانية، وPods وServerless، وSecure Cloud مقابل Community Cloud. أسعار مُتحقَّق منها، وبطاقة تقييم، والتكاليف التي تفاجئ مستأجري GPU الجدد.',
+      'Runpod (2026): فوترة GPU بالثانية، وPods وServerless، وSecure Cloud مقابل Community Cloud. أسعار مُتحقَّق منها، وبطاقة تقييم، والتكاليف التي تفاجئ مستأجري GPU الجدد.',
     readTime: '10 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'المطورون والفرق الصغيرة التي تستأجر GPU سحابية لتشغيل نماذج LLM مفتوحة الأوزان أو ضبطها',
-    primaryTerm: 'مراجعة RunPod',
+    primaryTerm: 'مراجعة Runpod',
     targetKeywords: [
       'مراجعة runpod',
       'أسعار runpod',
@@ -2831,12 +2831,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'هل runpod يستحق',
     ],
     leadAnswerBlock:
-      '**RunPod خدمة لتأجير GPU بالثانية بمنتجين: Pods (حاوية GPU دائمة) وServerless (عمّال يتغير عددهم تلقائيًا ويتقلص إلى الصفر)؛ وتُدرج صفحة الأسعار، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89/ساعة في Secure Cloud و$0.34/ساعة في Community Cloud.** تقييم PromptQuorum، المبني على صفحة أسعار RunPod ووثائقها لا على اختبار عملي في مختبر: 8.5/10 إجمالًا. تتمثل نقاط القوة في تنوع وحدات GPU ومرونة الفوترة؛ أما نقاط الضعف فهي رسوم التخزين الخامل، والرصيد المدفوع مسبقًا غير القابل للاسترداد، وCommunity Cloud الذي لا تتضمن صفحات الوثائق التي جرت مراجعتها (بتاريخ 2026-11-22) وصفًا أمنيًا له يتجاوز عزل الحاويات. → [تحقق من أسعار GPU في RunPod](https://www.runpod.io/pricing)',
+      '**Runpod خدمة لتأجير GPU بالثانية بمنتجين: Pods (حاوية GPU دائمة) وServerless (عمّال يتغير عددهم تلقائيًا ويتقلص إلى الصفر)؛ وتُدرج صفحة الأسعار، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89/ساعة في Secure Cloud و$0.34/ساعة في Community Cloud.** تقييم PromptQuorum، المبني على صفحة أسعار Runpod ووثائقها لا على اختبار عملي في مختبر: 8.5/10 إجمالًا. تتمثل نقاط القوة في تنوع وحدات GPU ومرونة الفوترة؛ أما نقاط الضعف فهي رسوم التخزين الخامل، والرصيد المدفوع مسبقًا غير القابل للاسترداد، وCommunity Cloud الذي لا تتضمن صفحات الوثائق التي جرت مراجعتها (بتاريخ 2026-11-22) وصفًا أمنيًا له يتجاوز عزل الحاويات. → [تحقق من أسعار GPU في Runpod](https://www.runpod.io/pricing)',
     quickAnswerTop: {
       ar: {
-        question: 'هل RunPod مناسبة لتشغيل نماذج LLM مفتوحة الأوزان؟',
+        question: 'هل Runpod مناسبة لتشغيل نماذج LLM مفتوحة الأوزان؟',
         answer:
-          'نعم لاستئجار GPU بالساعة أو بالثانية دون عقد، مع تحفظات تخص ضبط التكلفة وحساسية البيانات. تمنحك Pods حاوية GPU للعمل التفاعلي أو الضبط الدقيق أو خادم طويل التشغيل. وتشغّل Serverless عمّالًا يتقلص عددهم إلى الصفر، وتوفر عاملًا موثقًا لـ vLLM بواجهة API متوافقة مع OpenAI. وتذكر RunPod أن الفوترة بالثانية دون رسوم دخول أو خروج للبيانات. يعمل Secure Cloud في مراكز بيانات T3/T4، بينما يربط Community Cloud مزودي حوسبة أفرادًا تصفهم RunPod بأنهم خضعوا للفحص، بأسعار أقل. الأسعار أدناه من صفحة أسعار RunPod، وقد جرى التحقق منها بتاريخ 2026-11-22.',
+          'نعم لاستئجار GPU بالساعة أو بالثانية دون عقد، مع تحفظات تخص ضبط التكلفة وحساسية البيانات. تمنحك Pods حاوية GPU للعمل التفاعلي أو الضبط الدقيق أو خادم طويل التشغيل. وتشغّل Serverless عمّالًا يتقلص عددهم إلى الصفر، وتوفر عاملًا موثقًا لـ vLLM بواجهة API متوافقة مع OpenAI. وتذكر Runpod أن الفوترة بالثانية دون رسوم دخول أو خروج للبيانات. يعمل Secure Cloud في مراكز بيانات T3/T4، بينما يربط Community Cloud مزودي حوسبة أفرادًا تصفهم Runpod بأنهم خضعوا للفحص، بأسعار أقل. الأسعار أدناه من صفحة أسعار Runpod، وقد جرى التحقق منها بتاريخ 2026-11-22.',
         bullets: [
           'Pods: ‏RTX 4090 بسعر $0.89/ساعة (Secure Cloud) أو $0.34/ساعة (Community Cloud)',
           'Serverless: وحدات GPU بسعة 24 GB من $0.75/ساعة وH100 80 GB بسعر $5.89/ساعة، مع التقلص إلى الصفر عند الخمول',
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'بطاقة التقييم', anchor: 'scorecard' },
       { label: 'الخلاصة', anchor: 'tldr' },
       { label: 'الحكم', anchor: 'verdict' },
-      { label: 'كيف تعمل RunPod', anchor: 'how-it-works' },
+      { label: 'كيف تعمل Runpod', anchor: 'how-it-works' },
       { label: 'الأسعار والتكاليف الفعلية', anchor: 'pricing' },
       { label: 'النماذج المناسبة', anchor: 'inference-fit' },
       { label: 'ما يمكنك بناؤه', anchor: 'use-cases' },
@@ -2864,7 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'تؤجّر RunPod وحدات NVIDIA GPU بفوترة بالثانية، في صورة Pods للعمل الدائم أو نقاط نهاية Serverless تتقلص إلى الصفر، مع مستويين: Secure Cloud وCommunity Cloud الأقل سعرًا.' },
+      { type: 'one-sentence', content: 'تؤجّر Runpod وحدات NVIDIA GPU بفوترة بالثانية، في صورة Pods للعمل الدائم أو نقاط نهاية Serverless تتقلص إلى الصفر، مع مستويين: Secure Cloud وCommunity Cloud الأقل سعرًا.' },
       { type: 'plain-terms', content: 'بدلًا من شراء بطاقة رسوميات، تستأجر واحدة عبر الإنترنت وتدفع فقط عن الثواني التي تعمل فيها. الـ Pod جهاز مستأجر تسجّل الدخول إليه. أما Serverless فجهاز مستأجر يعمل تلقائيًا عند وصول طلب ويتوقف عند الخمول. المستوى الأرخص يستخدم عتادًا يملكه آخرون، لذا يناسب الأعمال غير الحساسة.' },
     ],
     sections: {
@@ -2874,28 +2874,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: 'دليل قرار سريع. حكم PromptQuorum: خيار افتراضي قوي لاستئجار GPU بالثانية، بشرط أن تدير التخزين والرصيد بنشاط.',
         items: [
-          '**اختر RunPod إذا:**',
+          '**اختر Runpod إذا:**',
           'كنت تريد فوترة GPU بالثانية دون عقد',
           'كنت تحتاج تنوعًا واسعًا في وحدات GPU، من بطاقات المستهلك بسعة 24 GB إلى H100 وH200 وB200',
           'كنت تريد نقطة نهاية للاستدلال تتغير تلقائيًا وتتقلص إلى الصفر',
           'كنت تريد عاملًا موثقًا لـ vLLM بواجهة API متوافقة مع OpenAI',
           'كان بإمكانك تشغيل أعمال غير حساسة على Community Cloud، أو الدفع مقابل Secure Cloud',
-          '**تخطَّ RunPod إذا:**',
+          '**تخطَّ Runpod إذا:**',
           'كنت تحتاج رصيدًا قابلًا للاسترداد أو فوترة بفواتير بأحجام صغيرة (الرصيد غير قابل للاسترداد)',
           'كنت تحتاج مواقع مراكز بيانات موثقة لكل منطقة (تذكر الوثائق فقط «مناطق مراكز بيانات أوروبية»)',
           'كنت تعالج بيانات شخصية حساسة وتحتاج ضمانات أمان في Community Cloud (لا تصفها الوثائق)',
           'كنت تشغّل نموذج 7B أحيانًا فقط وتكفيك بطاقة GPU محلية',
         ],
         affiliateLinks: [
-          { label: 'تحقق من أسعار GPU في RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 من $0.34/ساعة (Community)، و$0.89/ساعة (Secure)' },
+          { label: 'تحقق من أسعار GPU في Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU Cloud', productCategory: 'Cloud GPU', priceRange: 'RTX 4090 من $0.34/ساعة (Community)، و$0.89/ساعة (Secure)' },
         ],
       },
       scorecard: {
         id: 'scorecard',
         itemHeadings: true,
-        title: 'بطاقة تقييم RunPod',
+        title: 'بطاقة تقييم Runpod',
         content:
-          '**تقييم PromptQuorum، مبني على صفحة أسعار RunPod ووثائقها التي جرى التحقق منها بتاريخ 2026-11-22 — وليس اختبارًا عمليًا في مختبر للخدمة.** تعكس الدرجات الملاءمة لتشغيل نماذج LLM مفتوحة الأوزان أو ضبطها.',
+          '**تقييم PromptQuorum، مبني على صفحة أسعار Runpod ووثائقها التي جرى التحقق منها بتاريخ 2026-11-22 — وليس اختبارًا عمليًا في مختبر للخدمة.** تعكس الدرجات الملاءمة لتشغيل نماذج LLM مفتوحة الأوزان أو ضبطها.',
         columns: ['الفئة', 'الدرجة', 'السبب'],
         rows: [
           { 'الفئة': 'السعر', 'الدرجة': '8/10', 'السبب': 'الفوترة بالثانية وCommunity رخيصان؛ والتخزين الخامل يتراكم' },
@@ -2905,14 +2905,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الفئة': 'الدعم والوثائق', 'الدرجة': '8.5/10', 'السبب': 'وثائق مفصلة عن الفوترة والتخزين وServerless' },
           { 'الفئة': 'الإجمالي', 'الدرجة': '8.5/10', 'السبب': 'تأجير GPU مرن؛ أدِر التخزين والرصيد وحساسية البيانات' },
         ],
-        note: 'هذه الدرجات تقييم تحريري من PromptQuorum مستمد من أسعار RunPod المنشورة ووثائقها (راجع «كيف نقيّم» أدناه). وليست نتيجة تشغيل PromptQuorum لاختبارات أداء أو اختبارات طويلة الأمد على الخدمة.',
+        note: 'هذه الدرجات تقييم تحريري من PromptQuorum مستمد من أسعار Runpod المنشورة ووثائقها (راجع «كيف نقيّم» أدناه). وليست نتيجة تشغيل PromptQuorum لاختبارات أداء أو اختبارات طويلة الأمد على الخدمة.',
       },
       tldr: {
         id: 'tldr',
         title: 'الخلاصة',
         isTldr: true,
         items: [
-          'تبيع RunPod وقت GPU بالثانية، في منتجين: Pods وServerless (صفحة الأسعار، جرى التحقق منها بتاريخ 2026-11-22)',
+          'تبيع Runpod وقت GPU بالثانية، في منتجين: Pods وServerless (صفحة الأسعار، جرى التحقق منها بتاريخ 2026-11-22)',
           'RTX 4090: ‏$0.89/ساعة في Secure Cloud، و$0.34/ساعة في Community Cloud؛ وH100 SXM: ‏$4.39/ساعة في Secure، و$2.69/ساعة في Community',
           'تُسعَّر Serverless بالساعة في الصفحة، مثل وحدات GPU بسعة 24 GB بسعر $0.75/ساعة وH100 80 GB بسعر $5.89/ساعة',
           'التخزين منفصل: التخزين الشبكي $0.07/GB/شهر لما دون 1 TB، وقرص الحجم $0.20/GB/شهر أثناء الخمول',
@@ -2923,30 +2923,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       verdict: {
         id: 'verdict',
-        title: 'الحكم: لمن تناسب RunPod',
+        title: 'الحكم: لمن تناسب Runpod',
         content:
-          '**استخدم RunPod إذا كنت تريد استئجار وحدة GPU محددة بالثانية، وكنت مستعدًا لمراقبة رسوم التخزين ورصيد حسابك.** تُدرج صفحة أسعارها، التي جرى التحقق منها بتاريخ 2026-11-22، وحدات GPU من RTX 3090 إلى B300، ويضع Community Cloud سعر RTX 4090 عند $0.34/ساعة. وفي جولة ضبط دقيق لمرة واحدة أو عطلة أسبوع من الاختبار، تعني الفوترة بالثانية أنك تدفع عن الدقائق التي تستخدمها فقط.\n\n**RunPod ليست الخيار الصحيح لأنها الأرخص في كل بند؛ بل هي الخيار الصحيح عندما يهمك تنوع GPU والفوترة بالثانية ومسار vLLM الموثق على Serverless أكثر من سياسة الاسترداد.** الرصيد غير قابل للاسترداد، ولا تصف الوثائق أمان Community Cloud، لذا أبقِ البيانات الحساسة على Secure Cloud أو خارج المنصة.\n\nإذا كان السؤال الأساسي هو السعر مقارنةً بسوق نظير إلى نظير، فاقرأ [مقارنة أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) قبل شحن الرصيد.',
+          '**استخدم Runpod إذا كنت تريد استئجار وحدة GPU محددة بالثانية، وكنت مستعدًا لمراقبة رسوم التخزين ورصيد حسابك.** تُدرج صفحة أسعارها، التي جرى التحقق منها بتاريخ 2026-11-22، وحدات GPU من RTX 3090 إلى B300، ويضع Community Cloud سعر RTX 4090 عند $0.34/ساعة. وفي جولة ضبط دقيق لمرة واحدة أو عطلة أسبوع من الاختبار، تعني الفوترة بالثانية أنك تدفع عن الدقائق التي تستخدمها فقط.\n\n**Runpod ليست الخيار الصحيح لأنها الأرخص في كل بند؛ بل هي الخيار الصحيح عندما يهمك تنوع GPU والفوترة بالثانية ومسار vLLM الموثق على Serverless أكثر من سياسة الاسترداد.** الرصيد غير قابل للاسترداد، ولا تصف الوثائق أمان Community Cloud، لذا أبقِ البيانات الحساسة على Secure Cloud أو خارج المنصة.\n\nإذا كان السؤال الأساسي هو السعر مقارنةً بسوق نظير إلى نظير، فاقرأ [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) قبل شحن الرصيد.',
       },
       howItWorks: {
         id: 'how-it-works',
-        title: 'كيف تعمل RunPod: Pods وServerless ومستويات السحابة',
+        title: 'كيف تعمل Runpod: Pods وServerless ومستويات السحابة',
         content:
-          '**لدى RunPod منتجا حوسبة ومستويان للعتاد: Pods أو Serverless، على Secure Cloud أو Community Cloud.** بحسب الوثائق، يعمل كل من Pods وعمّال Serverless في حاوية خاصة به معزولة عن الأحمال الأخرى، وتُفوتر كلتاهما بالثانية.',
+          '**لدى Runpod منتجا حوسبة ومستويان للعتاد: Pods أو Serverless، على Secure Cloud أو Community Cloud.** بحسب الوثائق، يعمل كل من Pods وعمّال Serverless في حاوية خاصة به معزولة عن الأحمال الأخرى، وتُفوتر كلتاهما بالثانية.',
         columns: ['الخيار', 'ما هو'],
         rows: [
           { 'الخيار': 'Pod', 'ما هو': 'حاوية GPU تتحكم بها؛ تُفوتر أثناء تشغيلها' },
           { 'الخيار': 'Serverless', 'ما هو': 'عمّال يتقلصون إلى الصفر؛ تُفوتر أثناء عملهم' },
           { 'الخيار': 'Secure Cloud', 'ما هو': 'مراكز بيانات T3/T4، موجهة للإنتاج' },
-          { 'الخيار': 'Community Cloud', 'ما هو': 'مزودون أفراد (RunPod: "تم فحصهم")، بأسعار أقل' },
+          { 'الخيار': 'Community Cloud', 'ما هو': 'مزودون أفراد (Runpod: "تم فحصهم")، بأسعار أقل' },
           { 'الخيار': 'قرص الحاوية', 'ما هو': 'مؤقت؛ يُفقد عند إيقاف الـ Pod أو حذفه' },
           { 'الخيار': 'قرص الحجم', 'ما هو': 'يبقى بعد الإيقاف/إعادة التشغيل؛ مركّب في /workspace' },
           { 'الخيار': 'الحجم الشبكي', 'ما هو': 'تخزين مستقل يمكن إرفاقه بـ Pods أو نقاط النهاية' },
         ],
         items: [
           '**Pods مقابل Serverless:** استخدم Pod للعمل التفاعلي والضبط الدقيق والخوادم طويلة التشغيل؛ واستخدم Serverless عندما تصل الطلبات على دفعات ويجب ألا يكلّف الخمول شيئًا.',
-          '**بدء التشغيل البارد (cold start):** يُفوتر العامل أثناء البدء البارد وأثناء مهلة الخمول. توثّق RunPod ميزة FlashBoot على أنها تحتفظ بحالة العامل بعد إيقافه لإحيائه أسرع؛ ولا تذكر الوثائق أي أزمنة، وتقول إنها تعمل بأفضل شكل مع نقاط النهاية ذات الحركة المنتظمة.',
+          '**بدء التشغيل البارد (cold start):** يُفوتر العامل أثناء البدء البارد وأثناء مهلة الخمول. توثّق Runpod ميزة FlashBoot على أنها تحتفظ بحالة العامل بعد إيقافه لإحيائه أسرع؛ ولا تذكر الوثائق أي أزمنة، وتقول إنها تعمل بأفضل شكل مع نقاط النهاية ذات الحركة المنتظمة.',
           '**العمّال النشطون:** القيمة الافتراضية 0. وتعيين 1 أو أكثر يزيل البدء البارد لكنه، بحسب الوثائق، يُحمّل رسومًا باستمرار، حتى عند عدم وجود مهام. القيم الافتراضية التي جرى التحقق منها: مهلة الخمول 5 ثوانٍ (في وحدة التحكم)، وأقصى عدد عمّال 3.',
-          '**vLLM على Serverless:** توثّق RunPod عاملًا لـ vLLM يمكن نشره من RunPod Hub، ويوصف بأنه بديل مباشر لواجهة OpenAI API (غيّر عنوان نقطة النهاية ومفتاح API). تفاصيل الإعداد في [وثائق عامل vLLM من RunPod](https://docs.runpod.io/serverless/vllm/overview). وللاطلاع على خلفية المحرك، راجع [شرح vLLM](/ar/power-local-llm/vllm-explained).',
+          '**vLLM على Serverless:** توثّق Runpod عاملًا لـ vLLM يمكن نشره من Runpod Hub، ويوصف بأنه بديل مباشر لواجهة OpenAI API (غيّر عنوان نقطة النهاية ومفتاح API). تفاصيل الإعداد في [وثائق عامل vLLM من Runpod](https://docs.runpod.io/serverless/vllm/overview). وللاطلاع على خلفية المحرك، راجع [شرح vLLM](/ar/power-local-llm/vllm-explained).',
           '**الحجم الشبكي:** يحفظ أوزان النموذج خارج أي Pod منفرد، فلا تعيد تنزيلها في كل مرة.',
         ],
       },
@@ -2955,7 +2955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'الأسعار والتكاليف الفعلية',
         content:
-          '**تُسعَّر Pods لكل GPU في الساعة وتُفوتر بالثانية؛ وسعر Community Cloud أقل من Secure Cloud لكل وحدة GPU في الجدول.** جميع الأسعار بالدولار الأمريكي من [صفحة أسعار RunPod](https://www.runpod.io/pricing)، وجرى التحقق منها بتاريخ 2026-11-22، وقد تتغير.',
+          '**تُسعَّر Pods لكل GPU في الساعة وتُفوتر بالثانية؛ وسعر Community Cloud أقل من Secure Cloud لكل وحدة GPU في الجدول.** جميع الأسعار بالدولار الأمريكي من [صفحة أسعار Runpod](https://www.runpod.io/pricing)، وجرى التحقق منها بتاريخ 2026-11-22، وقد تتغير.',
         columns: ['GPU', 'Secure', 'Community'],
         rows: [
           { 'GPU': 'RTX 3090', 'Secure': '$0.50/ساعة', 'Community': '$0.22/ساعة' },
@@ -2976,7 +2976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لمعرفة الأسعار بالساعة عبر المزودين، راجع [تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour).',
         ],
         affiliateLinks: [
-          { label: 'اطّلع على أسعار Pod وServerless في RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'اطّلع على أسعار Pod وServerless في Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       inferenceFit: {
@@ -2985,24 +2985,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أي النماذج تناسب أي GPU',
         content:
           '**تغطي بطاقة واحدة بسعة 24 GB النماذج حتى نحو 32B بتكميم Q4، ويحتاج نموذج 70B بتكميم Q4 نحو 44 GB من VRAM، فيتطلب بطاقة 48 GB أو أكثر.** الأحجام من [ورقة مرجعية لـ VRAM لنماذج DeepSeek-R1 المقطَّرة](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) من PromptQuorum (Q4_K_M). لم تُذكر السرعة بالـ tokens في الثانية لأنها لم تُقَس في هذه المراجعة.',
-        columns: ['حجم النموذج (Q4)', 'VRAM المطلوبة', 'فئة GPU في RunPod'],
+        columns: ['حجم النموذج (Q4)', 'VRAM المطلوبة', 'فئة GPU في Runpod'],
         rows: [
-          { 'حجم النموذج (Q4)': '7B–8B', 'VRAM المطلوبة': '~5.5–6 GB', 'فئة GPU في RunPod': 'أي بطاقة 16–24 GB (A4000 وL4 و3090)' },
-          { 'حجم النموذج (Q4)': '14B', 'VRAM المطلوبة': '~9.5 GB', 'فئة GPU في RunPod': 'بطاقة 16–24 GB' },
-          { 'حجم النموذج (Q4)': '32B', 'VRAM المطلوبة': '~20.5 GB', 'فئة GPU في RunPod': 'بطاقة 24 GB (4090، بالكاد) أو 32–48 GB' },
-          { 'حجم النموذج (Q4)': '70B', 'VRAM المطلوبة': '~44 GB', 'فئة GPU في RunPod': 'بطاقة 48 GB (بالكاد) أو A100/H100 80 GB' },
+          { 'حجم النموذج (Q4)': '7B–8B', 'VRAM المطلوبة': '~5.5–6 GB', 'فئة GPU في Runpod': 'أي بطاقة 16–24 GB (A4000 وL4 و3090)' },
+          { 'حجم النموذج (Q4)': '14B', 'VRAM المطلوبة': '~9.5 GB', 'فئة GPU في Runpod': 'بطاقة 16–24 GB' },
+          { 'حجم النموذج (Q4)': '32B', 'VRAM المطلوبة': '~20.5 GB', 'فئة GPU في Runpod': 'بطاقة 24 GB (4090، بالكاد) أو 32–48 GB' },
+          { 'حجم النموذج (Q4)': '70B', 'VRAM المطلوبة': '~44 GB', 'فئة GPU في Runpod': 'بطاقة 48 GB (بالكاد) أو A100/H100 80 GB' },
         ],
         items: [
           'تقييم PromptQuorum: نموذج 70B بتكميم Q4 يترك ذاكرة ضئيلة للسياق على بطاقة 48 GB؛ أما بطاقة 80 GB فتمنح هامشًا للمطالبات الأطول.',
           'يُدرج جدول Serverless كلًّا من A100 وH100 بسعة 80 GB وL40/L40S بسعة 48 GB، فهي نقاط الدخول لنموذج 70B على نقاط النهاية.',
           'للتحقق من أي نموذج آخر، استخدم [دليل VRAM لنماذج LLM المحلية](/ar/local-llms/how-much-vram-local-llm). وللمقارنة بين الاستئجار والامتلاك، استخدم [حاسبة التكلفة: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
-          'على الـ Pod يمكنك تثبيت [Ollama](/ar/local-llms/how-to-install-ollama) أو vLLM بنفسك؛ ولم تُجرِ PromptQuorum اختبارات أداء لأيٍّ منهما على عتاد RunPod.',
+          'على الـ Pod يمكنك تثبيت [Ollama](/ar/local-llms/how-to-install-ollama) أو vLLM بنفسك؛ ولم تُجرِ PromptQuorum اختبارات أداء لأيٍّ منهما على عتاد Runpod.',
         ],
       },
       useCases: {
         id: 'use-cases',
         title: 'ما يمكنك بناؤه بها',
-        content: '**تناسب RunPod الأعمال التي تحتاج فيها GPU لساعات أو أيام، أو نقطة نهاية تبقى خاملة بين الدفعات.**',
+        content: '**تناسب Runpod الأعمال التي تحتاج فيها GPU لساعات أو أيام، أو نقطة نهاية تبقى خاملة بين الدفعات.**',
         items: [
           '**ملاءمة جيدة:** جولات الضبط الدقيق، وتجارب نماذج 7B–32B، والمهام الدفعية التي تُفوتر أثناء تشغيلها فقط. راجع [أفضل GPU سحابية للضبط الدقيق بأقل من $1 في الساعة](/ar/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
           '**ملاءمة جيدة:** واجهة API للاستدلال على Serverless مع عامل vLLM عندما تكون الحركة متقطعة. ولخيارات الخوادم على نطاق الإنتاج، راجع [خوادم استدلال LLM للمؤسسات](/ar/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
@@ -3014,22 +3014,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'risk-and-trust',
         title: 'المخاطر والثقة',
         content:
-          '**حقائق فقط، من وثائق RunPod التي جرى التحقق منها بتاريخ 2026-11-22: الدفع برصيد مدفوع مسبقًا، ويُستضاف Secure Cloud في مراكز بيانات T3/T4، ويستخدم Community Cloud مزودي حوسبة أفرادًا.** لم تُجرِ PromptQuorum تدقيقًا لـ RunPod أو لمضيفيها.',
+          '**حقائق فقط، من وثائق Runpod التي جرى التحقق منها بتاريخ 2026-11-22: الدفع برصيد مدفوع مسبقًا، ويُستضاف Secure Cloud في مراكز بيانات T3/T4، ويستخدم Community Cloud مزودي حوسبة أفرادًا.** لم تُجرِ PromptQuorum تدقيقًا لـ Runpod أو لمضيفيها.',
         items: [
           '**نموذج الفوترة:** رصيد مدفوع مسبقًا؛ فوترة بالثانية للحوسبة والتخزين؛ الرصيد غير قابل للاسترداد ولا يمكن سحبه؛ والدفع التلقائي يتطلب بطاقة محفوظة.',
-          '**مصدر العتاد:** يعمل Secure Cloud في مراكز بيانات T3/T4. ويربط Community Cloud مزودي حوسبة أفرادًا بالمستخدمين عبر ما تسميه RunPod نظام نظير إلى نظير خاضعًا للفحص.',
+          '**مصدر العتاد:** يعمل Secure Cloud في مراكز بيانات T3/T4. ويربط Community Cloud مزودي حوسبة أفرادًا بالمستخدمين عبر ما تسميه Runpod نظام نظير إلى نظير خاضعًا للفحص.',
           '**العزل:** تذكر الوثائق أن كل Pod أو عامل يعمل في حاويته الخاصة مع فصل صارم عن الأحمال الأخرى.',
-          '**وصول المضيف:** تمنع شروط RunPod المضيفين من فحص بيانات الـ Pod أو العامل؛ ولا تذكر الوثائق كيف يُفرض ذلك تقنيًا.',
-          '**الشهادات:** تذكر الوثائق أن شركاء بنية Secure Cloud التحتية يستوفون SOC 2 وISO 27001 وPCI DSS. وهذا منسوب إلى الشركاء، لا بوصفه شهادة تخص RunPod نفسها. ولا تصف الوثائق أمان Community Cloud.',
-          '**GDPR:** تذكر الوثائق الامتثال لـ GDPR للبيانات المعالجة في مناطق مراكز البيانات الأوروبية ولا تُدرج مواقع محددة. وتغطي سياسة الخصوصية بيانات الموقع وتذكر أن مقر RunPod في الولايات المتحدة.',
+          '**وصول المضيف:** تمنع شروط Runpod المضيفين من فحص بيانات الـ Pod أو العامل؛ ولا تذكر الوثائق كيف يُفرض ذلك تقنيًا.',
+          '**الشهادات:** تذكر الوثائق أن شركاء بنية Secure Cloud التحتية يستوفون SOC 2 وISO 27001 وPCI DSS. وهذا منسوب إلى الشركاء، لا بوصفه شهادة تخص Runpod نفسها. ولا تصف الوثائق أمان Community Cloud.',
+          '**GDPR:** تذكر الوثائق الامتثال لـ GDPR للبيانات المعالجة في مناطق مراكز البيانات الأوروبية ولا تُدرج مواقع محددة. وتغطي سياسة الخصوصية بيانات الموقع وتذكر أن مقر Runpod في الولايات المتحدة.',
           '**الاسترداد والرصيد:** لا شيء سوى عبارة عدم الاسترداد أعلاه؛ ولم نجد شروط خطط توفير في صفحة الفوترة.',
-          '**قاعدة عملية (تقييم PromptQuorum):** أبقِ البيانات الشخصية الحساسة بعيدًا عن Community Cloud، وراجع شروط معالجة البيانات لدى RunPod قبل استخدامها مع بيانات خاضعة للتنظيم. هذا ليس استشارة قانونية؛ والحكم على مشروعية استخدام معيّن يعود إليك وإلى مستشار حماية البيانات لديك.',
+          '**قاعدة عملية (تقييم PromptQuorum):** أبقِ البيانات الشخصية الحساسة بعيدًا عن Community Cloud، وراجع شروط معالجة البيانات لدى Runpod قبل استخدامها مع بيانات خاضعة للتنظيم. هذا ليس استشارة قانونية؛ والحكم على مشروعية استخدام معيّن يعود إليك وإلى مستشار حماية البيانات لديك.',
         ],
       },
       prosCons: {
         id: 'pros-cons',
         title: 'المزايا والعيوب',
-        content: '**تقايض RunPod مرونة الاسترداد بتنوع GPU والفوترة بالثانية.** عرض متوازن أدناه.',
+        content: '**تقايض Runpod مرونة الاسترداد بتنوع GPU والفوترة بالثانية.** عرض متوازن أدناه.',
         items: [
           '**المزايا**',
           'فوترة بالثانية دون التزام ودون رسوم دخول أو خروج',
@@ -3051,15 +3051,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**أنشئ حسابًا على [runpod.io](https://www.runpod.io/)، وأضف رصيدًا مدفوعًا مسبقًا، ثم اختر قالب Pod أو انشر نقطة نهاية Serverless.** تحقق من الأسعار الحالية قبل الالتزام؛ فالأرقام هنا جرى التحقق منها بتاريخ 2026-11-22.',
         items: [
-          'الخطوة 1: أنشئ حساب RunPod وأضف رصيدًا (تذكر الوثائق أن بإمكانك البدء بمبلغ لا يقل عن $10؛ والبطاقات مسبقة الدفع تحتاج $100 لكل معاملة).',
+          'الخطوة 1: أنشئ حساب Runpod وأضف رصيدًا (تذكر الوثائق أن بإمكانك البدء بمبلغ لا يقل عن $10؛ والبطاقات مسبقة الدفع تحتاج $100 لكل معاملة).',
           'الخطوة 2: قرر بين Secure Cloud وCommunity Cloud بحسب حساسية البيانات، ثم اختر GPU من جدول ملاءمة النماذج أعلاه.',
           'الخطوة 3: أرفق حجمًا شبكيًا إذا أردت أن تبقى الأوزان أو نقاط الحفظ بعد إيقاف الـ Pod أو إنهائه.',
           'الخطوة 4: اضبط تنبيه بريد إلكتروني لانخفاض الرصيد في صفحة الفوترة، حتى لا يوقف الرصيد الصفري الـ Pod على نحو مفاجئ.',
-          'الخطوة 5: لـ Serverless، انشر عامل vLLM من RunPod Hub وأبقِ العمّال النشطين عند 0 ما لم تحتج إلى إزالة البدء البارد.',
+          'الخطوة 5: لـ Serverless، انشر عامل vLLM من Runpod Hub وأبقِ العمّال النشطين عند 0 ما لم تحتج إلى إزالة البدء البارد.',
         ],
         affiliateLinks: [
-          { label: 'أنشئ حساب RunPod →', url: 'https://www.runpod.io/', productName: 'RunPod', productCategory: 'Cloud GPU' },
-          { label: 'تحقق من أسعار GPU في RunPod →', url: 'https://www.runpod.io/pricing', productName: 'RunPod GPU pricing', productCategory: 'Cloud GPU' },
+          { label: 'أنشئ حساب Runpod →', url: 'https://www.runpod.io/', productName: 'Runpod', productCategory: 'Cloud GPU' },
+          { label: 'تحقق من أسعار GPU في Runpod →', url: 'https://www.runpod.io/pricing', productName: 'Runpod GPU pricing', productCategory: 'Cloud GPU' },
         ],
       },
       alternatives: {
@@ -3077,9 +3077,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: 'كيف نقيّم',
         content:
-          '**لم تختبر PromptQuorum هذه المراجعة عمليًا.** لم تستأجر PromptQuorum وحدات GPU، ولم تجرِ اختبارات أداء، ولم تقس الـ tokens في الثانية ولا أزمنة البدء البارد لهذه الصفحة. المراجعة مبنية على صفحات RunPod نفسها، التي جُلبت بتاريخ 2026-11-22.',
+          '**لم تختبر PromptQuorum هذه المراجعة عمليًا.** لم تستأجر PromptQuorum وحدات GPU، ولم تجرِ اختبارات أداء، ولم تقس الـ tokens في الثانية ولا أزمنة البدء البارد لهذه الصفحة. المراجعة مبنية على صفحات Runpod نفسها، التي جُلبت بتاريخ 2026-11-22.',
         items: [
-          '**ما يذكره المزود:** الأسعار، وتفصيل الفوترة، وأنواع التخزين، والقيم الافتراضية، وبيانات الأمان من [أسعار RunPod](https://www.runpod.io/pricing) و[وثائق الفوترة](https://docs.runpod.io/get-started/billing-information) و[نظرة عامة على Pods](https://docs.runpod.io/pods/overview) و[إعدادات نقاط نهاية Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations) و[وثائق الأمان والامتثال](https://docs.runpod.io/references/security-and-compliance) و[سياسة الخصوصية](https://www.runpod.io/legal/privacy-policy).',
+          '**ما يذكره المزود:** الأسعار، وتفصيل الفوترة، وأنواع التخزين، والقيم الافتراضية، وبيانات الأمان من [أسعار Runpod](https://www.runpod.io/pricing) و[وثائق الفوترة](https://docs.runpod.io/get-started/billing-information) و[نظرة عامة على Pods](https://docs.runpod.io/pods/overview) و[إعدادات نقاط نهاية Serverless](https://docs.runpod.io/serverless/endpoints/endpoint-configurations) و[وثائق الأمان والامتثال](https://docs.runpod.io/references/security-and-compliance) و[سياسة الخصوصية](https://www.runpod.io/legal/privacy-policy).',
           '**تقييم PromptQuorum:** بطاقة التقييم وأحكام ملاءمة النماذج ونصائح الشراء/التخطي، مطبقة على الحقائق التي ذكرها المزود أعلاه. وأحجام VRAM من الورقة المرجعية لـ PromptQuorum المرتبطة في قسم ملاءمة النماذج.',
           '**لم يُتحقق منه:** مواقع مراكز البيانات، ووضع أمان Community Cloud، وأسعار الثانية في Serverless، وأزمنة البدء البارد.',
           'المعايير المقيَّمة: السعر، والموثوقية، وسهولة الإعداد، وتنوع GPU، والدعم والوثائق.',
@@ -3089,18 +3089,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'ما هي RunPod؟', a: 'RunPod خدمة سحابية تؤجّر وحدات NVIDIA GPU بفوترة بالثانية. وتقدّم Pods (حاوية GPU تتحكم بها) وServerless (عمّال يتغير عددهم تلقائيًا ويتقلص إلى الصفر)، على مستويي Secure Cloud وCommunity Cloud.' },
-          { q: 'كم تكلّف RTX 4090 على RunPod؟', a: 'تُدرج صفحة أسعار RunPod، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89 للساعة في Secure Cloud و$0.34 للساعة في Community Cloud. وتُدرج Serverless وحدات GPU من فئة 24 GB بشكل منفصل؛ وسعر 4090 هناك $1.34 للساعة. قد تتغير الأسعار، فتحقق من الصفحة الحالية.' },
-          { q: 'ما الفرق بين Secure Cloud وCommunity Cloud؟', a: 'بحسب وثائق RunPod، يعمل Secure Cloud في مراكز بيانات T3/T4 موجهة للإنتاج، بينما يربط Community Cloud مزودي حوسبة أفرادًا بالمستخدمين عبر نظام نظير إلى نظير تصفه RunPod بأنه خضع للفحص، بأسعار أقل. ولا تتضمن صفحات الوثائق التي جرت مراجعتها وصفًا أمنيًا لـ Community Cloud يتجاوز عزل الحاويات ولا تدرج مواقع مراكز البيانات، لذا أبقِ البيانات الحساسة بعيدًا عنه.' },
-          { q: 'كيف تعمل الفوترة في RunPod؟', a: 'تُفوتر الحوسبة والتخزين بالثانية من رصيد مدفوع مسبقًا، دون رسوم دخول أو خروج. وتذكر وثائق الفوترة أن بإمكانك البدء بمبلغ لا يقل عن $10، وأن البطاقات مسبقة الدفع يجب أن تودع $100 على الأقل في كل معاملة، وأن الرصيد غير قابل للاسترداد.' },
-          { q: 'ماذا يحدث عندما يصل رصيدي في RunPod إلى الصفر؟', a: 'تُوقف الـ Pods العاملة. الـ Pod الذي يملك حجمًا شبكيًا يحتفظ ببياناته؛ أما الذي لا يملكه فيُنهى ولا يمكن استرداد بياناته. ويستمر تراكم رسوم تخزين الحجم الشبكي أثناء توقف الـ Pods، لذا اضبط تنبيهًا لانخفاض الرصيد.' },
-          { q: 'هل تدعم RunPod Serverless محرك vLLM؟', a: 'نعم. توثّق RunPod عاملًا لـ vLLM يمكنك نشره من RunPod Hub أو تخصيصه من مستودع worker-vllm. وتصفه الوثائق بأنه بديل مباشر لواجهة OpenAI API: غيّر عنوان نقطة النهاية ومفتاح API.' },
-          { q: 'ماذا تفعل ميزة FlashBoot؟', a: 'تذكر الوثائق أن FlashBoot تقلل البدء البارد بالاحتفاظ بحالة العامل بعد إيقافه، ما يتيح إحياءً أسرع من التشغيل الجديد. وهي تعمل بأفضل شكل مع نقاط النهاية ذات الحركة المنتظمة. ولا تنشر RunPod أي أزمنة، ولم تقس PromptQuorum أيًّا منها.' },
+          { q: 'ما هي Runpod؟', a: 'Runpod خدمة سحابية تؤجّر وحدات NVIDIA GPU بفوترة بالثانية. وتقدّم Pods (حاوية GPU تتحكم بها) وServerless (عمّال يتغير عددهم تلقائيًا ويتقلص إلى الصفر)، على مستويي Secure Cloud وCommunity Cloud.' },
+          { q: 'كم تكلّف RTX 4090 على Runpod؟', a: 'تُدرج صفحة أسعار Runpod، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89 للساعة في Secure Cloud و$0.34 للساعة في Community Cloud. وتُدرج Serverless وحدات GPU من فئة 24 GB بشكل منفصل؛ وسعر 4090 هناك $1.34 للساعة. قد تتغير الأسعار، فتحقق من الصفحة الحالية.' },
+          { q: 'ما الفرق بين Secure Cloud وCommunity Cloud؟', a: 'بحسب وثائق Runpod، يعمل Secure Cloud في مراكز بيانات T3/T4 موجهة للإنتاج، بينما يربط Community Cloud مزودي حوسبة أفرادًا بالمستخدمين عبر نظام نظير إلى نظير تصفه Runpod بأنه خضع للفحص، بأسعار أقل. ولا تتضمن صفحات الوثائق التي جرت مراجعتها وصفًا أمنيًا لـ Community Cloud يتجاوز عزل الحاويات ولا تدرج مواقع مراكز البيانات، لذا أبقِ البيانات الحساسة بعيدًا عنه.' },
+          { q: 'كيف تعمل الفوترة في Runpod؟', a: 'تُفوتر الحوسبة والتخزين بالثانية من رصيد مدفوع مسبقًا، دون رسوم دخول أو خروج. وتذكر وثائق الفوترة أن بإمكانك البدء بمبلغ لا يقل عن $10، وأن البطاقات مسبقة الدفع يجب أن تودع $100 على الأقل في كل معاملة، وأن الرصيد غير قابل للاسترداد.' },
+          { q: 'ماذا يحدث عندما يصل رصيدي في Runpod إلى الصفر؟', a: 'تُوقف الـ Pods العاملة. الـ Pod الذي يملك حجمًا شبكيًا يحتفظ ببياناته؛ أما الذي لا يملكه فيُنهى ولا يمكن استرداد بياناته. ويستمر تراكم رسوم تخزين الحجم الشبكي أثناء توقف الـ Pods، لذا اضبط تنبيهًا لانخفاض الرصيد.' },
+          { q: 'هل تدعم Runpod Serverless محرك vLLM؟', a: 'نعم. توثّق Runpod عاملًا لـ vLLM يمكنك نشره من Runpod Hub أو تخصيصه من مستودع worker-vllm. وتصفه الوثائق بأنه بديل مباشر لواجهة OpenAI API: غيّر عنوان نقطة النهاية ومفتاح API.' },
+          { q: 'ماذا تفعل ميزة FlashBoot؟', a: 'تذكر الوثائق أن FlashBoot تقلل البدء البارد بالاحتفاظ بحالة العامل بعد إيقافه، ما يتيح إحياءً أسرع من التشغيل الجديد. وهي تعمل بأفضل شكل مع نقاط النهاية ذات الحركة المنتظمة. ولا تنشر Runpod أي أزمنة، ولم تقس PromptQuorum أيًّا منها.' },
           { q: 'هل يكلّف العمّال النشطون مالًا عند الخمول؟', a: 'نعم. تذكر الوثائق أن العمّال النشطين يتحملون رسومًا باستمرار، حتى عند عدم وجود مهام لديهم. القيمة الافتراضية 0 عامل نشط؛ وتعيين 1 أو أكثر يزيل البدء البارد لكنه يضيف تكلفة ثابتة.' },
-          { q: 'هل تخزين RunPod مجاني؟', a: 'لا. تُدرج صفحة الأسعار قرص الحاوية بسعر $0.10 لكل GB شهريًا، وقرص الحجم بسعر $0.10 أثناء التشغيل و$0.20 أثناء الخمول، والتخزين الشبكي بسعر $0.07 لكل GB شهريًا لما دون 1 TB و$0.05 لما فوقه، بحسب التحقق بتاريخ 2026-11-22.' },
-          { q: 'هل تستطيع RunPod تشغيل نموذج 70B؟', a: 'نعم، على بطاقة ذات ذاكرة كافية. يحتاج نموذج 70B بتكميم Q4 نحو 44 GB من VRAM بحسب الورقة المرجعية لـ PromptQuorum، لذا استخدم بطاقة 48 GB (بالكاد) أو A100 أو H100 بسعة 80 GB. ولم تُقَس السرعة في هذه المراجعة.' },
-          { q: 'ماذا تقول وثائق RunPod عن GDPR؟', a: 'تذكر صفحة الأمان والامتثال لدى RunPod الامتثال لـ GDPR للبيانات المعالجة في مناطق مراكز البيانات الأوروبية، دون إدراج المواقع. ولم تدقق PromptQuorum ذلك؛ راجع شروط معالجة البيانات قبل استخدام بيانات شخصية. ويعتمد ما إذا كان استخدامك متوافقًا على أساسك القانوني الخاص واتفاقية معالجة البيانات وأي آلية لنقل البيانات، لأن مقر RunPod في الولايات المتحدة.' },
-          { q: 'هل يمكنني استرداد الرصيد غير المستخدم في RunPod؟', a: 'تذكر وثائق الفوترة أن الرصيد غير قابل للاسترداد، ولا يمكن سحبه بعد إيداعه، ولا يُستخدم إلا في خدمات RunPod. أضف فقط ما تتوقع استخدامه.' },
+          { q: 'هل تخزين Runpod مجاني؟', a: 'لا. تُدرج صفحة الأسعار قرص الحاوية بسعر $0.10 لكل GB شهريًا، وقرص الحجم بسعر $0.10 أثناء التشغيل و$0.20 أثناء الخمول، والتخزين الشبكي بسعر $0.07 لكل GB شهريًا لما دون 1 TB و$0.05 لما فوقه، بحسب التحقق بتاريخ 2026-11-22.' },
+          { q: 'هل تستطيع Runpod تشغيل نموذج 70B؟', a: 'نعم، على بطاقة ذات ذاكرة كافية. يحتاج نموذج 70B بتكميم Q4 نحو 44 GB من VRAM بحسب الورقة المرجعية لـ PromptQuorum، لذا استخدم بطاقة 48 GB (بالكاد) أو A100 أو H100 بسعة 80 GB. ولم تُقَس السرعة في هذه المراجعة.' },
+          { q: 'ماذا تقول وثائق Runpod عن GDPR؟', a: 'تذكر صفحة الأمان والامتثال لدى Runpod الامتثال لـ GDPR للبيانات المعالجة في مناطق مراكز البيانات الأوروبية، دون إدراج المواقع. ولم تدقق PromptQuorum ذلك؛ راجع شروط معالجة البيانات قبل استخدام بيانات شخصية. ويعتمد ما إذا كان استخدامك متوافقًا على أساسك القانوني الخاص واتفاقية معالجة البيانات وأي آلية لنقل البيانات، لأن مقر Runpod في الولايات المتحدة.' },
+          { q: 'هل يمكنني استرداد الرصيد غير المستخدم في Runpod؟', a: 'تذكر وثائق الفوترة أن الرصيد غير قابل للاسترداد، ولا يمكن سحبه بعد إيداعه، ولا يُستخدم إلا في خدمات Runpod. أضف فقط ما تتوقع استخدامه.' },
         ],
       },
       relatedReading: {
@@ -3110,7 +3110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers): المحور الذي تنتمي إليه هذه المراجعة',
           '[مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review): البديل القائم على السوق',
           '[مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review): السوق المقوّم بالعملات المشفرة',
-          '[مقارنة أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing): الأسعار وجهًا لوجه',
+          '[مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing): الأسعار وجهًا لوجه',
           '[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour): الأسعار عبر المزودين',
           '[حاسبة التكلفة: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026): متى يكسب الامتلاك',
           '[كم VRAM يلزم لنموذج LLM محلي](/ar/local-llms/how-much-vram-local-llm): حدّد حجم GPU المناسب',
@@ -3122,9 +3122,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'Review',
-      name: 'مراجعة RunPod (2026): Pods وServerless والتكاليف الفعلية',
+      name: 'مراجعة Runpod (2026): Pods وServerless والتكاليف الفعلية',
       reviewBody:
-        'تؤجّر RunPod وحدات NVIDIA GPU بفوترة بالثانية، في صورة Pods أو نقاط نهاية Serverless، على Secure Cloud وCommunity Cloud. وتُدرج صفحة أسعارها، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89/ساعة (Secure) و$0.34/ساعة (Community). الرصيد مدفوع مسبقًا وغير قابل للاسترداد. وتمنحها PromptQuorum في تقييمها 8.5/10 إجمالًا بناءً على صفحة أسعار RunPod ووثائقها، لا على اختبار عملي.',
+        'تؤجّر Runpod وحدات NVIDIA GPU بفوترة بالثانية، في صورة Pods أو نقاط نهاية Serverless، على Secure Cloud وCommunity Cloud. وتُدرج صفحة أسعارها، التي جرى التحقق منها بتاريخ 2026-11-22، RTX 4090 بسعر $0.89/ساعة (Secure) و$0.34/ساعة (Community). الرصيد مدفوع مسبقًا وغير قابل للاسترداد. وتمنحها PromptQuorum في تقييمها 8.5/10 إجمالًا بناءً على صفحة أسعار Runpod ووثائقها، لا على اختبار عملي.',
       datePublished: '2026-11-22',
       dateModified: '2026-11-22',
       author: authorPerson(),
@@ -3137,10 +3137,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/runpod-review',
       itemReviewed: {
         '@type': 'Service',
-        name: 'RunPod GPU Cloud',
+        name: 'Runpod GPU Cloud',
         serviceType: 'تأجير GPU سحابية',
         url: 'https://www.runpod.io/',
-        provider: { '@type': 'Organization', name: 'RunPod', url: 'https://www.runpod.io/' },
+        provider: { '@type': 'Organization', name: 'Runpod', url: 'https://www.runpod.io/' },
         description: 'تأجير GPU بالثانية مع Pods ونقاط نهاية Serverless على Secure Cloud وCommunity Cloud.',
       },
     },

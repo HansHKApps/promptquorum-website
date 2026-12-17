@@ -33,7 +33,7 @@ const H = {
 
 const T = {
   'best-cloud-gpu-providers': { title: mk(['Cloud GPU Providers Compared', 'Cloud-GPU-Anbieter im Vergleich', 'Fournisseurs de GPU cloud comparés', 'Proveedores de GPU en la nube comparados', 'クラウドGPUプロバイダー比較', '云 GPU 服务商对比', '클라우드 GPU 제공업체 비교', 'Provedores de GPU na Nuvem Comparados', 'مقارنة مزودي GPU السحابية']), hl: ['HUB1', 'HUB2', 'DOCS_COMPARE'] },
-  'runpod-review': { title: mk(['RunPod Review', 'RunPod Review', 'Test de RunPod', 'Análisis de RunPod', 'RunPodレビュー', 'RunPod 评测', 'RunPod 리뷰', 'Análise da RunPod', 'مراجعة RunPod']), hl: ['PODS', 'SECCOM', 'DOCS_REVIEW'] },
+  'runpod-review': { title: mk(['Runpod Review', 'Runpod Review', 'Test de Runpod', 'Análisis de Runpod', 'Runpodレビュー', 'Runpod 评测', 'Runpod 리뷰', 'Análise da Runpod', 'مراجعة Runpod']), hl: ['PODS', 'SECCOM', 'DOCS_REVIEW'] },
   'vast-ai-review': { title: mk(['Vast.ai Review', 'Vast.ai Review', 'Test de Vast.ai', 'Análisis de Vast.ai', 'Vast.aiレビュー', 'Vast.ai 评测', 'Vast.ai 리뷰', 'Análise da Vast.ai', 'مراجعة Vast.ai']), hl: ['MARKET', 'ONDINT', 'DOCS_REVIEW'] },
   'clore-ai-review': { title: mk(['Clore.ai Review', 'Clore.ai Review', 'Test de Clore.ai', 'Análisis de Clore.ai', 'Clore.aiレビュー', 'Clore.ai 评测', 'Clore.ai 리뷰', 'Análise da Clore.ai', 'مراجعة Clore.ai']), hl: ['CRYPTO', 'SPOT', 'DOCS_REVIEW'] },
   'novita-ai-review': { title: mk(['Novita AI Review', 'Novita AI Review', 'Test de Novita AI', 'Análisis de Novita AI', 'Novita AIレビュー', 'Novita AI 评测', 'Novita AI 리뷰', 'Análise da Novita AI', 'مراجعة Novita AI']), hl: ['MODELAPI', 'SLGPU', 'DOCS_REVIEW'] },

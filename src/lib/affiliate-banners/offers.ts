@@ -41,7 +41,7 @@ const DEFS: Record<OfferId, OfferDef> = {
   'mini-pc': { category: 'mini-pc', query: 'mini PC 32GB RAM', merchants: [{ retail: 0 }, { retail: 1 }, { retail: 2 }] },
   mac: { category: 'mac', query: 'Mac mini M4 32GB', merchants: [{ apple: true }, { retail: 0 }, { retail: 1 }] },
   laptop: { category: 'laptop', query: 'laptop RTX 16GB RAM', merchants: [{ retail: 0 }, { retail: 1 }, { retail: 2 }] },
-  'cloud-gpu': { category: 'cloud-gpu', query: '', merchants: [fixed('RunPod', 'https://www.runpod.io/'), fixed('Vast.ai', 'https://vast.ai/'), fixed('Lambda', 'https://lambda.ai/')] },
+  'cloud-gpu': { category: 'cloud-gpu', query: '', merchants: [fixed('Runpod', 'https://www.runpod.io/'), fixed('Vast.ai', 'https://vast.ai/'), fixed('Lambda', 'https://lambda.ai/')] },
   nas: { category: 'nas', query: 'NAS 4-bay', merchants: [{ retail: 0 }, fixed('Synology', 'https://www.synology.com/'), fixed('QNAP', 'https://www.qnap.com/')] },
   vpn: { category: 'vpn', query: '', merchants: [fixed('Proton VPN', 'https://protonvpn.com/'), fixed('Mullvad', 'https://mullvad.net/'), fixed('NordVPN', 'https://nordvpn.com/')] },
   'solar-kit': { category: 'solar', query: 'balcony solar kit microinverter', merchants: [{ retail: 0 }, fixed('EcoFlow', 'https://www.ecoflow.com/'), fixed('Anker SOLIX', 'https://www.anker.com/')] },

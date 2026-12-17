@@ -170,7 +170,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'What is the best budget laptop for local LLMs and machine learning under $1,000?',
-            a: 'A discounted gaming laptop with an NVIDIA RTX 5050 or RTX 4060 GPU (8 GB VRAM) and 16 GB of RAM; an RTX 4050 (6 GB) works if it is clearly cheaper. GPU acceleration via Ollama or llama.cpp beats CPU-only inference at a similar price. If you can\'t find that deal, a 16 GB-RAM Ryzen 7 / Core i7 without a discrete GPU still works for CPU-based learning and inference, just noticeably slower. For real training of larger models, use a cloud GPU (Colab, RunPod) rather than any sub-$1,000 laptop — the local machine is for prototyping and inference, not training.',
+            a: 'A discounted gaming laptop with an NVIDIA RTX 5050 or RTX 4060 GPU (8 GB VRAM) and 16 GB of RAM; an RTX 4050 (6 GB) works if it is clearly cheaper. GPU acceleration via Ollama or llama.cpp beats CPU-only inference at a similar price. If you can\'t find that deal, a 16 GB-RAM Ryzen 7 / Core i7 without a discrete GPU still works for CPU-based learning and inference, just noticeably slower. For real training of larger models, use a cloud GPU (Colab, Runpod) rather than any sub-$1,000 laptop — the local machine is for prototyping and inference, not training.',
           },
           {
             q: 'Is a CPU-only Ryzen 7 laptop or an RTX 4050/4060 laptop the better pick under $1,000?',
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Was ist das beste Budget-Notebook für lokale LLMs und Machine Learning unter 1.000 €?',
-            a: 'Ein reduziertes Gaming-Notebook mit einer NVIDIA RTX 5050 oder RTX 4060 GPU (8 GB VRAM) und 16 GB RAM; eine RTX 4050 (6 GB) reicht, wenn sie deutlich günstiger ist. GPU-Beschleunigung über Ollama oder llama.cpp schlägt reine CPU-Inferenz bei ähnlichem Preis. Wer dieses Angebot nicht findet: Ein Ryzen 7 / Core i7 mit 16 GB RAM ohne dedizierte GPU funktioniert weiterhin für CPU-basiertes Lernen und Inferenz, nur spürbar langsamer. Für echtes Training größerer Modelle eine Cloud-GPU (Colab, RunPod) statt eines Notebooks unter 1.000 € nutzen — der lokale Rechner dient dem Prototyping und der Inferenz, nicht dem Training.',
+            a: 'Ein reduziertes Gaming-Notebook mit einer NVIDIA RTX 5050 oder RTX 4060 GPU (8 GB VRAM) und 16 GB RAM; eine RTX 4050 (6 GB) reicht, wenn sie deutlich günstiger ist. GPU-Beschleunigung über Ollama oder llama.cpp schlägt reine CPU-Inferenz bei ähnlichem Preis. Wer dieses Angebot nicht findet: Ein Ryzen 7 / Core i7 mit 16 GB RAM ohne dedizierte GPU funktioniert weiterhin für CPU-basiertes Lernen und Inferenz, nur spürbar langsamer. Für echtes Training größerer Modelle eine Cloud-GPU (Colab, Runpod) statt eines Notebooks unter 1.000 € nutzen — der lokale Rechner dient dem Prototyping und der Inferenz, nicht dem Training.',
           },
           {
             q: 'Ist ein reines CPU-Notebook mit Ryzen 7 oder ein RTX-4050/4060-Notebook unter 1.000 € die bessere Wahl?',
@@ -624,7 +624,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Quel est le meilleur portable pour les LLM locaux et le machine learning à moins de 1 000 $ ?',
-            a: 'Un portable gaming en promo avec un GPU NVIDIA RTX 5050 ou RTX 4060 (8 Go de VRAM) et 16 Go de RAM ; une RTX 4050 (6 Go) convient si elle est nettement moins chère. L\'accélération GPU via Ollama ou llama.cpp bat l\'inférence CPU seule à prix comparable. Si vous ne trouvez pas cette offre, un Ryzen 7 / Core i7 avec 16 Go de RAM sans GPU dédié reste utilisable pour l\'apprentissage et l\'inférence sur CPU, nettement plus lent. Pour un vrai entraînement de modèles plus grands, utilisez un GPU cloud (Colab, RunPod) plutôt qu\'un portable à moins de 1 000 $ — la machine locale sert au prototypage et à l\'inférence, pas à l\'entraînement.',
+            a: 'Un portable gaming en promo avec un GPU NVIDIA RTX 5050 ou RTX 4060 (8 Go de VRAM) et 16 Go de RAM ; une RTX 4050 (6 Go) convient si elle est nettement moins chère. L\'accélération GPU via Ollama ou llama.cpp bat l\'inférence CPU seule à prix comparable. Si vous ne trouvez pas cette offre, un Ryzen 7 / Core i7 avec 16 Go de RAM sans GPU dédié reste utilisable pour l\'apprentissage et l\'inférence sur CPU, nettement plus lent. Pour un vrai entraînement de modèles plus grands, utilisez un GPU cloud (Colab, Runpod) plutôt qu\'un portable à moins de 1 000 $ — la machine locale sert au prototypage et à l\'inférence, pas à l\'entraînement.',
           },
           {
             q: 'Un portable Ryzen 7 sans GPU ou un portable RTX 4050/4060 est-il le meilleur choix sous 1 000 $ ?',
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '1,000ドル以下でローカルLLMや機械学習に使えるベストな予算ノートPCは？',
-            a: 'NVIDIA RTX 5050またはRTX 4060（VRAM 8GB）搭載＆RAM 16GBの値引きゲーミングノートです。大幅に安ければRTX 4050（6GB）も選べます。Ollamaやllama.cpp経由のGPU加速は、同価格帯のCPU限定推論を上回ります。そのセールが見つからない場合でも、独立GPUなしのRAM 16GB Ryzen 7 / Core i7機はCPUベースの学習・推論に使えますが、目に見えて遅くなります。より大きなモデルの本格的な学習には、1,000ドル以下のノートPCではなくクラウドGPU（Colab、RunPod）を使いましょう — ローカル機はプロトタイピングと推論用であり、学習用ではありません。',
+            a: 'NVIDIA RTX 5050またはRTX 4060（VRAM 8GB）搭載＆RAM 16GBの値引きゲーミングノートです。大幅に安ければRTX 4050（6GB）も選べます。Ollamaやllama.cpp経由のGPU加速は、同価格帯のCPU限定推論を上回ります。そのセールが見つからない場合でも、独立GPUなしのRAM 16GB Ryzen 7 / Core i7機はCPUベースの学習・推論に使えますが、目に見えて遅くなります。より大きなモデルの本格的な学習には、1,000ドル以下のノートPCではなくクラウドGPU（Colab、Runpod）を使いましょう — ローカル機はプロトタイピングと推論用であり、学習用ではありません。',
           },
           {
             q: 'CPU限定のRyzen 7ノートとRTX 4050/4060ノート、1,000ドル以下ではどちらが優れていますか？',
@@ -1071,7 +1071,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Cuál es el mejor laptop económico para LLMs locales y machine learning por menos de $1,000?',
-            a: 'Un laptop gaming rebajado con GPU NVIDIA RTX 5050 o RTX 4060 (8 GB de VRAM) y 16 GB de RAM; una RTX 4050 (6 GB) sirve si es claramente más barata. La aceleración GPU con Ollama o llama.cpp supera a la inferencia solo en CPU a un precio similar. Si no encuentras esa oferta, un Ryzen 7 / Core i7 con 16 GB de RAM sin GPU dedicada aún funciona para aprendizaje e inferencia en CPU, solo que notablemente más lento. Para el entrenamiento real de modelos más grandes, usa una GPU en la nube (Colab, RunPod) en lugar de cualquier laptop por menos de $1,000 — el equipo local es para prototipar e inferir, no para entrenar.',
+            a: 'Un laptop gaming rebajado con GPU NVIDIA RTX 5050 o RTX 4060 (8 GB de VRAM) y 16 GB de RAM; una RTX 4050 (6 GB) sirve si es claramente más barata. La aceleración GPU con Ollama o llama.cpp supera a la inferencia solo en CPU a un precio similar. Si no encuentras esa oferta, un Ryzen 7 / Core i7 con 16 GB de RAM sin GPU dedicada aún funciona para aprendizaje e inferencia en CPU, solo que notablemente más lento. Para el entrenamiento real de modelos más grandes, usa una GPU en la nube (Colab, Runpod) en lugar de cualquier laptop por menos de $1,000 — el equipo local es para prototipar e inferir, no para entrenar.',
           },
           {
             q: '¿Es mejor un laptop solo CPU Ryzen 7 o un laptop RTX 4050/4060 por menos de $1,000?',
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Qual é o melhor notebook econômico para LLMs locais e machine learning por menos de $1.000?',
-            a: 'Um notebook gamer com desconto e GPU NVIDIA RTX 5050 ou RTX 4060 (8 GB de VRAM) e 16 GB de RAM; uma RTX 4050 (6 GB) serve se for bem mais barata. A aceleração por GPU via Ollama ou llama.cpp supera a inferência só de CPU em preço similar. Se você não encontrar essa oferta, um Ryzen 7 / Core i7 com 16 GB de RAM sem GPU dedicada ainda funciona para aprendizado e inferência baseados em CPU, só que visivelmente mais lento. Para treinamento real de modelos maiores, use uma GPU em nuvem (Colab, RunPod) em vez de qualquer notebook abaixo de $1.000 — a máquina local serve para prototipagem e inferência, não para treinamento.',
+            a: 'Um notebook gamer com desconto e GPU NVIDIA RTX 5050 ou RTX 4060 (8 GB de VRAM) e 16 GB de RAM; uma RTX 4050 (6 GB) serve se for bem mais barata. A aceleração por GPU via Ollama ou llama.cpp supera a inferência só de CPU em preço similar. Se você não encontrar essa oferta, um Ryzen 7 / Core i7 com 16 GB de RAM sem GPU dedicada ainda funciona para aprendizado e inferência baseados em CPU, só que visivelmente mais lento. Para treinamento real de modelos maiores, use uma GPU em nuvem (Colab, Runpod) em vez de qualquer notebook abaixo de $1.000 — a máquina local serve para prototipagem e inferência, não para treinamento.',
           },
           {
             q: 'Um notebook Ryzen 7 só de CPU ou um notebook RTX 4050/4060 é a melhor escolha por menos de $1.000?',
@@ -1519,7 +1519,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'ما هو أفضل حاسب محمول اقتصادي للنماذج اللغوية المحلية وتعلم الآلة بأقل من 1,000 دولار؟',
-            a: 'حاسب ألعاب مخفّض بمعالج رسومات NVIDIA RTX 5050 أو RTX 4060 (8 GB VRAM) و16 GB من RAM؛ ويصلح RTX 4050 (6 GB) إن كان أرخص بوضوح. يتفوق الاستدلال المُسرَّع بمعالج الرسومات عبر Ollama أو llama.cpp على الاستدلال القائم على CPU فقط بسعر مماثل. إن تعذّر إيجاد هذا العرض، فإن حاسب Ryzen 7 / Core i7 بذاكرة 16 GB RAM دون معالج رسومات منفصل يظل صالحاً للتعلم والاستدلال القائم على CPU، لكن أبطأ بوضوح. أما للتدريب الفعلي للنماذج الأكبر، فاستخدم معالج رسومات سحابياً (Colab أو RunPod) بدلاً من أي حاسب محمول بأقل من 1,000 دولار — فالجهاز المحلي مخصص للنمذجة الأولية والاستدلال، لا للتدريب.',
+            a: 'حاسب ألعاب مخفّض بمعالج رسومات NVIDIA RTX 5050 أو RTX 4060 (8 GB VRAM) و16 GB من RAM؛ ويصلح RTX 4050 (6 GB) إن كان أرخص بوضوح. يتفوق الاستدلال المُسرَّع بمعالج الرسومات عبر Ollama أو llama.cpp على الاستدلال القائم على CPU فقط بسعر مماثل. إن تعذّر إيجاد هذا العرض، فإن حاسب Ryzen 7 / Core i7 بذاكرة 16 GB RAM دون معالج رسومات منفصل يظل صالحاً للتعلم والاستدلال القائم على CPU، لكن أبطأ بوضوح. أما للتدريب الفعلي للنماذج الأكبر، فاستخدم معالج رسومات سحابياً (Colab أو Runpod) بدلاً من أي حاسب محمول بأقل من 1,000 دولار — فالجهاز المحلي مخصص للنمذجة الأولية والاستدلال، لا للتدريب.',
           },
           {
             q: 'هل حاسب Ryzen 7 بمعالج CPU فقط أم حاسب RTX 4050/4060 هو الاختيار الأفضل بأقل من 1,000 دولار؟',
@@ -1744,7 +1744,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '1,000美元以下最适合本地LLM和机器学习的预算笔记本是哪款？',
-            a: '搭载NVIDIA RTX 5050或RTX 4060显卡（8GB VRAM）、16GB内存的打折游戏本；如果便宜很多，RTX 4050（6GB）也可以。通过Ollama或llama.cpp进行GPU加速，在同价位下胜过纯CPU推理。如果找不到这样的优惠，无独立显卡的16GB内存Ryzen 7 / Core i7同样能用于CPU学习和推理，只是明显更慢。要真正训练更大的模型，请使用云端GPU（Colab、RunPod），而不是任何1,000美元以下的笔记本 — 本地机器用于原型验证和推理，而非训练。',
+            a: '搭载NVIDIA RTX 5050或RTX 4060显卡（8GB VRAM）、16GB内存的打折游戏本；如果便宜很多，RTX 4050（6GB）也可以。通过Ollama或llama.cpp进行GPU加速，在同价位下胜过纯CPU推理。如果找不到这样的优惠，无独立显卡的16GB内存Ryzen 7 / Core i7同样能用于CPU学习和推理，只是明显更慢。要真正训练更大的模型，请使用云端GPU（Colab、Runpod），而不是任何1,000美元以下的笔记本 — 本地机器用于原型验证和推理，而非训练。',
           },
           {
             q: '1,000美元以下，纯CPU的Ryzen 7笔记本和RTX 4050/4060笔记本哪个更好？',
@@ -1968,7 +1968,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '1,000달러 이하에서 로컬 LLM과 머신러닝에 가장 적합한 예산형 노트북은 무엇입니까?',
-            a: 'NVIDIA RTX 5050 또는 RTX 4060 GPU(8GB VRAM)와 16GB RAM을 갖춘 할인된 게이밍 노트북입니다. 훨씬 저렴하다면 RTX 4050(6GB)도 괜찮습니다. Ollama나 llama.cpp를 통한 GPU 가속은 비슷한 가격의 CPU 전용 추론을 앞섭니다. 이런 매물을 찾지 못했다면, 전용 GPU가 없는 16GB RAM Ryzen 7 / Core i7도 CPU 기반 학습과 추론에는 여전히 쓸 수 있지만 눈에 띄게 느립니다. 더 큰 모델의 실제 학습에는 1,000달러 이하 노트북 대신 클라우드 GPU(Colab, RunPod)를 사용하십시오 — 로컬 머신은 학습이 아니라 프로토타이핑과 추론을 위한 것입니다.',
+            a: 'NVIDIA RTX 5050 또는 RTX 4060 GPU(8GB VRAM)와 16GB RAM을 갖춘 할인된 게이밍 노트북입니다. 훨씬 저렴하다면 RTX 4050(6GB)도 괜찮습니다. Ollama나 llama.cpp를 통한 GPU 가속은 비슷한 가격의 CPU 전용 추론을 앞섭니다. 이런 매물을 찾지 못했다면, 전용 GPU가 없는 16GB RAM Ryzen 7 / Core i7도 CPU 기반 학습과 추론에는 여전히 쓸 수 있지만 눈에 띄게 느립니다. 더 큰 모델의 실제 학습에는 1,000달러 이하 노트북 대신 클라우드 GPU(Colab, Runpod)를 사용하십시오 — 로컬 머신은 학습이 아니라 프로토타이핑과 추론을 위한 것입니다.',
           },
           {
             q: 'CPU 전용 Ryzen 7 노트북과 RTX 4050/4060 노트북 중 1,000달러 이하에서 어느 쪽이 더 나은 선택입니까?',

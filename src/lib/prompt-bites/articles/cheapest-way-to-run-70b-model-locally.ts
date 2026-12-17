@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Cheapest 48 GB of GPU memory priced here: 2× used Tesla P40, $500–640 for the cards',
           'Complete new 64 GB machine: GMKtec EVO-X2 at $2,199.99; about 4–6 tok/s is cited for this chip family',
           'Faster build: 2× used RTX 3090, $3,000–3,450 for the cards, 19.5–31.9 tok/s in a third-party test',
-          'Occasional use: rent a 48 GB cloud GPU from $0.33 an hour (RunPod, 28 November 2026)',
+          'Occasional use: rent a 48 GB cloud GPU from $0.33 an hour (Runpod, 28 November 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -213,15 +213,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Occasional Use: Rent a 48 GB Cloud GPU',
         content: [
-          '<strong>On 28 November 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod\'s pricing page</a> listed the 48 GB RTX A6000 at $0.33 an hour on Community Cloud and $0.69 on Secure Cloud, and the 48 GB A40 at $0.35 and $0.59.</strong> Availability varies and storage can cost extra. Hosted APIs that serve Llama 3.3 70B per token are another option. Neither is local: your data is processed on someone else\'s hardware.',
+          '<strong>On 28 November 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod\'s pricing page</a> listed the 48 GB RTX A6000 at $0.33 an hour on Community Cloud and $0.69 on Secure Cloud, and the 48 GB A40 at $0.35 and $0.59.</strong> Availability varies and storage can cost extra. Hosted APIs that serve Llama 3.3 70B per token are another option. Neither is local: your data is processed on someone else\'s hardware.',
           'At $0.33 an hour, $570 equals about 1,700 rental hours, $2,199.99 about 6,700 hours and $3,000–3,450 about 9,100–10,500 hours. At two hours a day, that is roughly 2.4 years, 9 years and 12–14 years. This only divides purchase price by rental rate. It ignores electricity, the PC around card-only prices, storage fees, resale value, price changes and speed differences between the GPUs.',
           'To try 70B models before buying hardware, <a href="/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">compare providers to rent a GPU for 70B models</a>, or read the <a href="/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai review</a> and the <a href="/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.ai marketplace review</a>.',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What is the cheapest way to run a 70B model without buying hardware?',
-            a: 'Rent a GPU or use an API. On 28 November 2026, RunPod listed 48 GB GPUs from $0.33 an hour (RTX A6000, Community Cloud). APIs that charge per token are the other route, and this page does not compare their prices. Neither is local, and prices change.',
+            a: 'Rent a GPU or use an API. On 28 November 2026, Runpod listed 48 GB GPUs from $0.33 an hour (RTX A6000, Community Cloud). APIs that charge per token are the other route, and this page does not compare their prices. Neither is local, and prices change.',
           },
           {
             q: 'Can the new Mac mini run a 70B model?',
@@ -345,7 +345,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Günstigste hier bepreiste 48 GB GPU-Speicher: 2× gebrauchte Tesla P40, 500–640 $ für die Karten',
           'Komplettes Neugerät mit 64 GB: GMKtec EVO-X2 für 2.199,99 $; für diese Chipfamilie werden ca. 4–6 Tok/s zitiert',
           'Schnellerer Aufbau: 2× gebrauchte RTX 3090, 3.000–3.450 $ für die Karten, 19,5–31,9 Tok/s in einem Drittanbieter-Test',
-          'Gelegentliche Nutzung: 48-GB-Cloud-GPU ab 0,33 $ pro Stunde mieten (RunPod, 28. November 2026)',
+          'Gelegentliche Nutzung: 48-GB-Cloud-GPU ab 0,33 $ pro Stunde mieten (Runpod, 28. November 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -514,15 +514,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Gelegentliche Nutzung: eine 48-GB-Cloud-GPU mieten',
         content: [
-          '<strong>Am 28. November 2026 listete <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">die Preisseite von RunPod</a> die RTX A6000 mit 48 GB für 0,33 $ pro Stunde in der Community Cloud und 0,69 $ in der Secure Cloud, die A40 mit 48 GB für 0,35 $ und 0,59 $.</strong> Die Verfügbarkeit schwankt, Speicherplatz kann extra kosten. Gehostete APIs, die Llama 3.3 70B pro Token abrechnen, sind eine weitere Möglichkeit. Beides ist nicht lokal: Ihre Daten werden auf fremder Hardware verarbeitet.',
+          '<strong>Am 28. November 2026 listete <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">die Preisseite von Runpod</a> die RTX A6000 mit 48 GB für 0,33 $ pro Stunde in der Community Cloud und 0,69 $ in der Secure Cloud, die A40 mit 48 GB für 0,35 $ und 0,59 $.</strong> Die Verfügbarkeit schwankt, Speicherplatz kann extra kosten. Gehostete APIs, die Llama 3.3 70B pro Token abrechnen, sind eine weitere Möglichkeit. Beides ist nicht lokal: Ihre Daten werden auf fremder Hardware verarbeitet.',
           'Bei 0,33 $ pro Stunde entsprechen 570 $ etwa 1.700 Mietstunden, 2.199,99 $ etwa 6.700 Stunden und 3.000–3.450 $ etwa 9.100–10.500 Stunden. Bei zwei Stunden täglich sind das grob 2,4 Jahre, 9 Jahre und 12–14 Jahre. Hier wird nur der Kaufpreis durch den Mietpreis geteilt. Strom, der PC rund um die reinen Kartenpreise, Speichergebühren, Wiederverkaufswert, Preisänderungen und Tempounterschiede der GPUs bleiben unberücksichtigt.',
           'Um 70B-Modelle vor dem Hardwarekauf auszuprobieren, <a href="/de/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">vergleichen Sie Anbieter, um eine GPU für 70B-Modelle zu mieten</a>, oder lesen Sie den <a href="/de/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai-Test</a> und den <a href="/de/power-local-llm/clore-ai-review" class="text-primary hover:underline">Test des Clore.ai-Marktplatzes</a>.',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was ist der günstigste Weg, ein 70B-Modell ohne Hardwarekauf zu betreiben?',
-            a: 'Eine GPU mieten oder eine API nutzen. Am 28. November 2026 listete RunPod 48-GB-GPUs ab 0,33 $ pro Stunde (RTX A6000, Community Cloud). APIs mit Abrechnung pro Token sind der andere Weg; ihre Preise vergleicht diese Seite nicht. Beides ist nicht lokal, und Preise ändern sich.',
+            a: 'Eine GPU mieten oder eine API nutzen. Am 28. November 2026 listete Runpod 48-GB-GPUs ab 0,33 $ pro Stunde (RTX A6000, Community Cloud). APIs mit Abrechnung pro Token sind der andere Weg; ihre Preise vergleicht diese Seite nicht. Beides ist nicht lokal, und Preise ändern sich.',
           },
           {
             q: 'Kann der neue Mac mini ein 70B-Modell betreiben?',
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '48 Go de mémoire GPU les moins chers chiffrés ici : 2× Tesla P40 d\'occasion, 500–640 $ pour les cartes',
           'Machine neuve complète de 64 Go : GMKtec EVO-X2 à 2 199,99 $ ; env. 4–6 tok/s sont cités pour cette famille de puces',
           'Montage plus rapide : 2× RTX 3090 d\'occasion, 3 000–3 450 $ pour les cartes, 19.5–31.9 tok/s dans un test tiers',
-          'Usage occasionnel : louer un GPU cloud 48 Go à partir de 0,33 $ de l\'heure (RunPod, 28 novembre 2026)',
+          'Usage occasionnel : louer un GPU cloud 48 Go à partir de 0,33 $ de l\'heure (Runpod, 28 novembre 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -815,15 +815,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Usage occasionnel : louer un GPU cloud de 48 Go',
         content: [
-          '<strong>Le 28 novembre 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">la page tarifaire de RunPod</a> affichait la RTX A6000 48 Go à 0,33 $ de l\'heure en Community Cloud et 0,69 $ en Secure Cloud, et l\'A40 48 Go à 0,35 $ et 0,59 $.</strong> La disponibilité varie et le stockage peut être facturé en plus. Les API hébergées qui facturent Llama 3.3 70B au token sont une autre option. Aucune des deux n\'est locale : vos données sont traitées sur le matériel d\'un tiers.',
+          '<strong>Le 28 novembre 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">la page tarifaire de Runpod</a> affichait la RTX A6000 48 Go à 0,33 $ de l\'heure en Community Cloud et 0,69 $ en Secure Cloud, et l\'A40 48 Go à 0,35 $ et 0,59 $.</strong> La disponibilité varie et le stockage peut être facturé en plus. Les API hébergées qui facturent Llama 3.3 70B au token sont une autre option. Aucune des deux n\'est locale : vos données sont traitées sur le matériel d\'un tiers.',
           'À 0,33 $ de l\'heure, 570 $ équivalent à environ 1 700 heures de location, 2 199,99 $ à environ 6 700 heures et 3 000–3 450 $ à environ 9 100–10 500 heures. À raison de deux heures par jour, cela représente à peu près 2,4 ans, 9 ans et 12–14 ans. Ce calcul divise seulement le prix d\'achat par le tarif de location. Il ignore l\'électricité, le PC nécessaire aux prix « cartes seules », les frais de stockage, la revente, les variations de prix et les écarts de vitesse entre GPU.',
           'Pour essayer des modèles 70B avant d\'acheter, <a href="/fr/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">comparez les fournisseurs pour louer un GPU adapté aux modèles 70B</a>, ou lisez l\'<a href="/fr/power-local-llm/vast-ai-review" class="text-primary hover:underline">avis sur Vast.ai</a> et l\'<a href="/fr/power-local-llm/clore-ai-review" class="text-primary hover:underline">avis sur la place de marché Clore.ai</a>.',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle est la façon la moins chère d\'utiliser un modèle 70B sans acheter de matériel ?',
-            a: 'Louer un GPU ou utiliser une API. Le 28 novembre 2026, RunPod affichait des GPU de 48 Go à partir de 0,33 $ de l\'heure (RTX A6000, Community Cloud). Les API facturées au token sont l\'autre voie ; cette page ne compare pas leurs prix. Aucune n\'est locale, et les prix changent.',
+            a: 'Louer un GPU ou utiliser une API. Le 28 novembre 2026, Runpod affichait des GPU de 48 Go à partir de 0,33 $ de l\'heure (RTX A6000, Community Cloud). Les API facturées au token sont l\'autre voie ; cette page ne compare pas leurs prix. Aucune n\'est locale, et les prix changent.',
           },
           {
             q: 'Le nouveau Mac mini peut-il faire tourner un modèle 70B ?',
@@ -947,7 +947,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'ここで確認した最安の48GB GPUメモリ：中古Tesla P40 ×2、カード代500〜640ドル',
           '新品の64GB完成機：GMKtec EVO-X2が2,199.99ドル。このチップ系列では約4〜6 tok/sという値が引用されています',
           'より速い構成：中古RTX 3090 ×2、カード代3,000〜3,450ドル、第三者テストで19.5〜31.9 tok/s',
-          'たまに使う場合：48GBクラウドGPUを1時間0.33ドルからレンタル（RunPod、2026年11月28日時点）',
+          'たまに使う場合：48GBクラウドGPUを1時間0.33ドルからレンタル（Runpod、2026年11月28日時点）',
         ],
         updatedDate: '2026-11',
       },
@@ -1091,15 +1091,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'たまに使うなら：48GBクラウドGPUをレンタル',
         content: [
-          '<strong>2026年11月28日時点で、<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPodの料金ページ</a>では、48GBのRTX A6000がCommunity Cloudで1時間0.33ドル、Secure Cloudで0.69ドル、48GBのA40がそれぞれ0.35ドルと0.59ドルでした。</strong> 空き状況は変動し、ストレージ料金が別途かかる場合があります。Llama 3.3 70Bをトークン単位で提供するホスト型APIも選択肢です。どちらもローカルではなく、データは他社のハードウェアで処理されます。',
+          '<strong>2026年11月28日時点で、<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpodの料金ページ</a>では、48GBのRTX A6000がCommunity Cloudで1時間0.33ドル、Secure Cloudで0.69ドル、48GBのA40がそれぞれ0.35ドルと0.59ドルでした。</strong> 空き状況は変動し、ストレージ料金が別途かかる場合があります。Llama 3.3 70Bをトークン単位で提供するホスト型APIも選択肢です。どちらもローカルではなく、データは他社のハードウェアで処理されます。',
           '1時間0.33ドルで換算すると、570ドルはレンタル約1,700時間分、2,199.99ドルは約6,700時間分、3,000〜3,450ドルは約9,100〜10,500時間分です。1日2時間なら、それぞれおよそ2.4年、9年、12〜14年になります。これは購入価格をレンタル料金で割っただけの計算です。電気代、「カードのみ」の価格に必要なPC、ストレージ料金、売却価格、価格変動、GPU間の速度差は考慮していません。',
           'ハードウェアを買う前に70Bモデルを試すには、<a href="/ja/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">70Bモデル向けGPUレンタル事業者の比較</a>、<a href="/ja/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.aiレビュー</a>、<a href="/ja/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.aiマーケットプレイスのレビュー</a>をご覧ください。',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ハードウェアを買わずに70Bモデルを最も安く使うには？',
-            a: 'GPUをレンタルするか、APIを使います。2026年11月28日時点で、RunPodは48GB GPUを1時間0.33ドルから掲載していました（RTX A6000、Community Cloud）。トークン課金のAPIという方法もありますが、このページでは料金を比較していません。どちらもローカルではなく、料金は変動します。',
+            a: 'GPUをレンタルするか、APIを使います。2026年11月28日時点で、Runpodは48GB GPUを1時間0.33ドルから掲載していました（RTX A6000、Community Cloud）。トークン課金のAPIという方法もありますが、このページでは料金を比較していません。どちらもローカルではなく、料金は変動します。',
           },
           {
             q: '新しいMac miniで70Bモデルは動きますか？',
@@ -1223,7 +1223,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Los 48 GB de memoria de GPU más baratos tasados aquí: 2× Tesla P40 usadas, 500–640 $ por las tarjetas',
           'Equipo nuevo completo de 64 GB: GMKtec EVO-X2 por 2.199,99 $; para esta familia de chips se citan unos 4–6 tok/s',
           'Montaje más rápido: 2× RTX 3090 usadas, 3.000–3.450 $ por las tarjetas, 19.5–31.9 tok/s en una prueba de terceros',
-          'Uso ocasional: alquila una GPU en la nube de 48 GB desde 0,33 $ por hora (RunPod, 28 de noviembre de 2026)',
+          'Uso ocasional: alquila una GPU en la nube de 48 GB desde 0,33 $ por hora (Runpod, 28 de noviembre de 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -1392,15 +1392,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Uso ocasional: alquila una GPU en la nube de 48 GB',
         content: [
-          '<strong>El 28 de noviembre de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">la página de precios de RunPod</a> listaba la RTX A6000 de 48 GB a 0,33 $ por hora en Community Cloud y 0,69 $ en Secure Cloud, y la A40 de 48 GB a 0,35 $ y 0,59 $.</strong> La disponibilidad varía y el almacenamiento puede cobrarse aparte. Las API alojadas que sirven Llama 3.3 70B con precio por token son otra opción. Ninguna es local: tus datos se procesan en hardware ajeno.',
+          '<strong>El 28 de noviembre de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">la página de precios de Runpod</a> listaba la RTX A6000 de 48 GB a 0,33 $ por hora en Community Cloud y 0,69 $ en Secure Cloud, y la A40 de 48 GB a 0,35 $ y 0,59 $.</strong> La disponibilidad varía y el almacenamiento puede cobrarse aparte. Las API alojadas que sirven Llama 3.3 70B con precio por token son otra opción. Ninguna es local: tus datos se procesan en hardware ajeno.',
           'A 0,33 $ por hora, 570 $ equivalen a unas 1.700 horas de alquiler, 2.199,99 $ a unas 6.700 horas y 3.000–3.450 $ a unas 9.100–10.500 horas. Con dos horas al día, son aproximadamente 2,4 años, 9 años y 12–14 años. Solo se divide el precio de compra entre la tarifa de alquiler. No incluye la electricidad, el PC que exigen los precios de solo tarjetas, el almacenamiento, el valor de reventa, los cambios de precio ni las diferencias de velocidad entre GPU.',
           'Para probar modelos 70B antes de comprar hardware, <a href="/es/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">compara proveedores para alquilar una GPU para modelos 70B</a> o lee la <a href="/es/power-local-llm/vast-ai-review" class="text-primary hover:underline">reseña de Vast.ai</a> y la <a href="/es/power-local-llm/clore-ai-review" class="text-primary hover:underline">reseña del mercado Clore.ai</a>.',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cuál es la forma más barata de usar un modelo 70B sin comprar hardware?',
-            a: 'Alquilar una GPU o usar una API. El 28 de noviembre de 2026, RunPod listaba GPU de 48 GB desde 0,33 $ por hora (RTX A6000, Community Cloud). Las API con precio por token son la otra vía; esta página no compara sus precios. Ninguna es local y los precios cambian.',
+            a: 'Alquilar una GPU o usar una API. El 28 de noviembre de 2026, Runpod listaba GPU de 48 GB desde 0,33 $ por hora (RTX A6000, Community Cloud). Las API con precio por token son la otra vía; esta página no compara sus precios. Ninguna es local y los precios cambian.',
           },
           {
             q: '¿Puede el nuevo Mac mini ejecutar un modelo 70B?',
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '本页核价中最便宜的48GB显存：2× 二手Tesla P40，显卡500–640美元',
           '全新64GB整机：GMKtec EVO-X2，2,199.99美元；该芯片系列被引用的速度约为4–6 tok/s',
           '更快的方案：2× 二手RTX 3090，显卡3,000–3,450美元，第三方测试中19.5–31.9 tok/s',
-          '偶尔使用：租用48GB云GPU，每小时0.33美元起（RunPod，2026年11月28日）',
+          '偶尔使用：租用48GB云GPU，每小时0.33美元起（Runpod，2026年11月28日）',
         ],
         updatedDate: '2026-11',
       },
@@ -1648,15 +1648,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: '偶尔使用：租一块48GB云GPU',
         content: [
-          '<strong>2026年11月28日，<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod价格页</a>列出48GB的RTX A6000在Community Cloud每小时0.33美元、Secure Cloud 0.69美元，48GB的A40分别为0.35美元和0.59美元。</strong> 可用性会变化，存储可能另外收费。按token计费提供Llama 3.3 70B的托管API是另一种选择。两者都不是本地运行：您的数据在他人的硬件上处理。',
+          '<strong>2026年11月28日，<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod价格页</a>列出48GB的RTX A6000在Community Cloud每小时0.33美元、Secure Cloud 0.69美元，48GB的A40分别为0.35美元和0.59美元。</strong> 可用性会变化，存储可能另外收费。按token计费提供Llama 3.3 70B的托管API是另一种选择。两者都不是本地运行：您的数据在他人的硬件上处理。',
           '按每小时0.33美元换算，570美元约合1,700小时租用，2,199.99美元约6,700小时，3,000–3,450美元约9,100–10,500小时。每天使用两小时，大约分别是2.4年、9年和12–14年。这只是用购买价除以租金，未计入电费、仅显卡价格所需的主机、存储费、转售价值、价格变动以及各GPU的速度差异。',
           '想在购买硬件前试用70B模型，可以<a href="/zh/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">比较可租用70B模型GPU的服务商</a>，或阅读<a href="/zh/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai评测</a>和<a href="/zh/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.ai市场评测</a>。',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -1699,7 +1699,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '70B模型用Q4的质量够用吗？', a: 'Q4_K_M是常见起点。与更高精度相比损失多少取决于模型和任务，本站没有做过测量。请用您自己的提示词测试。' },
           {
             q: '不买硬件的话，运行70B模型最便宜的方式是什么？',
-            a: '租用GPU或使用API。2026年11月28日，RunPod列出的48GB GPU为每小时0.33美元起（RTX A6000，Community Cloud）。按token计费的API是另一条路，本页未比较其价格。两者都不是本地运行，价格也会变化。',
+            a: '租用GPU或使用API。2026年11月28日，Runpod列出的48GB GPU为每小时0.33美元起（RTX A6000，Community Cloud）。按token计费的API是另一条路，本页未比较其价格。两者都不是本地运行，价格也会变化。',
           },
           {
             q: '新款Mac mini能运行70B模型吗？',
@@ -1774,7 +1774,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Os 48 GB de memória de GPU mais baratos cotados aqui: 2× Tesla P40 usadas, US$ 500–640 pelas placas',
           'Máquina nova completa de 64 GB: GMKtec EVO-X2 por US$ 2.199,99; para essa família de chips são citados cerca de 4–6 tok/s',
           'Montagem mais rápida: 2× RTX 3090 usadas, US$ 3.000–3.450 pelas placas, 19.5–31.9 tok/s em um teste de terceiros',
-          'Uso ocasional: alugue uma GPU na nuvem de 48 GB a partir de US$ 0,33 por hora (RunPod, 28 de novembro de 2026)',
+          'Uso ocasional: alugue uma GPU na nuvem de 48 GB a partir de US$ 0,33 por hora (Runpod, 28 de novembro de 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -1943,15 +1943,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Uso ocasional: alugue uma GPU na nuvem de 48 GB',
         content: [
-          '<strong>Em 28 de novembro de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">a página de preços da RunPod</a> listava a RTX A6000 de 48 GB por US$ 0,33 por hora no Community Cloud e US$ 0,69 no Secure Cloud, e a A40 de 48 GB por US$ 0,35 e US$ 0,59.</strong> A disponibilidade varia, e o armazenamento pode ser cobrado à parte. APIs hospedadas que oferecem o Llama 3.3 70B com cobrança por token são outra opção. Nenhuma delas é local: seus dados são processados em hardware de terceiros.',
+          '<strong>Em 28 de novembro de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">a página de preços da Runpod</a> listava a RTX A6000 de 48 GB por US$ 0,33 por hora no Community Cloud e US$ 0,69 no Secure Cloud, e a A40 de 48 GB por US$ 0,35 e US$ 0,59.</strong> A disponibilidade varia, e o armazenamento pode ser cobrado à parte. APIs hospedadas que oferecem o Llama 3.3 70B com cobrança por token são outra opção. Nenhuma delas é local: seus dados são processados em hardware de terceiros.',
           'A US$ 0,33 por hora, US$ 570 equivalem a cerca de 1.700 horas de aluguel, US$ 2.199,99 a cerca de 6.700 horas e US$ 3.000–3.450 a cerca de 9.100–10.500 horas. Com duas horas por dia, são aproximadamente 2,4 anos, 9 anos e 12–14 anos. A conta apenas divide o preço de compra pela tarifa de aluguel. Ela ignora energia, o PC exigido pelos preços só das placas, armazenamento, valor de revenda, mudanças de preço e diferenças de velocidade entre as GPUs.',
           'Para testar modelos 70B antes de comprar hardware, <a href="/pt/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">compare provedores para alugar uma GPU para modelos 70B</a> ou leia a <a href="/pt/power-local-llm/vast-ai-review" class="text-primary hover:underline">análise da Vast.ai</a> e a <a href="/pt/power-local-llm/clore-ai-review" class="text-primary hover:underline">análise do marketplace Clore.ai</a>.',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -2000,7 +2000,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual é a forma mais barata de usar um modelo 70B sem comprar hardware?',
-            a: 'Alugar uma GPU ou usar uma API. Em 28 de novembro de 2026, a RunPod listava GPUs de 48 GB a partir de US$ 0,33 por hora (RTX A6000, Community Cloud). APIs com cobrança por token são o outro caminho; esta página não compara os preços delas. Nenhuma é local, e os preços mudam.',
+            a: 'Alugar uma GPU ou usar uma API. Em 28 de novembro de 2026, a Runpod listava GPUs de 48 GB a partir de US$ 0,33 por hora (RTX A6000, Community Cloud). APIs com cobrança por token são o outro caminho; esta página não compara os preços delas. Nenhuma é local, e os preços mudam.',
           },
           {
             q: 'O novo Mac mini consegue rodar um modelo 70B?',
@@ -2075,7 +2075,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'أرخص 48 جيجابايت من ذاكرة GPU سُعّرت هنا: بطاقتا Tesla P40 مستعملتان، 500–640 دولارًا للبطاقتين',
           'جهاز جديد كامل بذاكرة 64 جيجابايت: GMKtec EVO-X2 بسعر 2,199.99 دولارًا؛ ويُستشهد لهذه الفئة من الرقاقات بنحو 4–6 رمز/ثانية',
           'تجميع أسرع: بطاقتا RTX 3090 مستعملتان، 3,000–3,450 دولارًا للبطاقتين، و19.5–31.9 رمز/ثانية في اختبار طرف ثالث',
-          'للاستخدام المتقطع: استأجر GPU سحابيًا بسعة 48 جيجابايت ابتداءً من 0.33 دولار في الساعة (RunPod، 28 نوفمبر 2026)',
+          'للاستخدام المتقطع: استأجر GPU سحابيًا بسعة 48 جيجابايت ابتداءً من 0.33 دولار في الساعة (Runpod، 28 نوفمبر 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -2244,15 +2244,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'للاستخدام المتقطع: استأجر GPU سحابيًا بسعة 48 جيجابايت',
         content: [
-          '<strong>في 28 نوفمبر 2026 أدرجت <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">صفحة أسعار RunPod</a> بطاقة RTX A6000 بسعة 48 جيجابايت بسعر 0.33 دولار في الساعة على Community Cloud و0.69 على Secure Cloud، وبطاقة A40 بسعة 48 جيجابايت بسعر 0.35 و0.59 دولار.</strong> يتغير التوفر، وقد يُحتسب التخزين على حدة. وواجهات API المستضافة التي تقدم Llama 3.3 70B بسعر لكل رمز خيار آخر. وكلاهما ليس محليًا: إذ تُعالَج بياناتك على عتاد جهة أخرى.',
+          '<strong>في 28 نوفمبر 2026 أدرجت <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">صفحة أسعار Runpod</a> بطاقة RTX A6000 بسعة 48 جيجابايت بسعر 0.33 دولار في الساعة على Community Cloud و0.69 على Secure Cloud، وبطاقة A40 بسعة 48 جيجابايت بسعر 0.35 و0.59 دولار.</strong> يتغير التوفر، وقد يُحتسب التخزين على حدة. وواجهات API المستضافة التي تقدم Llama 3.3 70B بسعر لكل رمز خيار آخر. وكلاهما ليس محليًا: إذ تُعالَج بياناتك على عتاد جهة أخرى.',
           'بسعر 0.33 دولار في الساعة، تعادل 570 دولارًا نحو 1,700 ساعة استئجار، و2,199.99 دولارًا نحو 6,700 ساعة، و3,000–3,450 دولارًا نحو 9,100–10,500 ساعة. وبمعدل ساعتين يوميًا يعني ذلك تقريبًا 2.4 سنة و9 سنوات و12–14 سنة. هذا مجرد قسمة سعر الشراء على سعر الإيجار، ولا يشمل الكهرباء، والحاسوب اللازم للأسعار المقتصرة على البطاقات، ورسوم التخزين، وقيمة إعادة البيع، وتغيّر الأسعار، وفروق السرعة بين البطاقات.',
           'لتجربة نماذج 70B قبل شراء العتاد، <a href="/ar/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">قارن مزودي استئجار GPU لنماذج 70B</a>، أو اقرأ <a href="/ar/power-local-llm/vast-ai-review" class="text-primary hover:underline">مراجعة Vast.ai</a> و<a href="/ar/power-local-llm/clore-ai-review" class="text-primary hover:underline">مراجعة سوق Clore.ai</a>.',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -2301,7 +2301,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما أرخص طريقة لاستخدام نموذج 70B دون شراء عتاد؟',
-            a: 'استئجار GPU أو استخدام API. في 28 نوفمبر 2026 أدرجت RunPod بطاقات بسعة 48 جيجابايت ابتداءً من 0.33 دولار في الساعة (RTX A6000، Community Cloud). وواجهات API المحاسَبة لكل رمز هي الطريق الآخر، ولا تقارن هذه الصفحة أسعارها. وكلاهما ليس محليًا، والأسعار تتغير.',
+            a: 'استئجار GPU أو استخدام API. في 28 نوفمبر 2026 أدرجت Runpod بطاقات بسعة 48 جيجابايت ابتداءً من 0.33 دولار في الساعة (RTX A6000، Community Cloud). وواجهات API المحاسَبة لكل رمز هي الطريق الآخر، ولا تقارن هذه الصفحة أسعارها. وكلاهما ليس محليًا، والأسعار تتغير.',
           },
           {
             q: 'هل يستطيع Mac mini الجديد تشغيل نموذج 70B؟',
@@ -2376,7 +2376,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '여기서 확인한 가장 저렴한 48GB GPU 메모리: 중고 Tesla P40 2장, 카드 500~640달러',
           '새 64GB 완제품: GMKtec EVO-X2 2,199.99달러. 이 칩 계열에는 약 4~6 tok/s가 인용됩니다',
           '더 빠른 구성: 중고 RTX 3090 2장, 카드 3,000~3,450달러, 제3자 테스트에서 19.5~31.9 tok/s',
-          '가끔 사용: 48GB 클라우드 GPU를 시간당 0.33달러부터 대여(RunPod, 2026년 11월 28일)',
+          '가끔 사용: 48GB 클라우드 GPU를 시간당 0.33달러부터 대여(Runpod, 2026년 11월 28일)',
         ],
         updatedDate: '2026-11',
       },
@@ -2535,15 +2535,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: '가끔 사용한다면: 48GB 클라우드 GPU 대여',
         content: [
-          '<strong>2026년 11월 28일 <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">RunPod 요금 페이지</a>에는 48GB RTX A6000이 Community Cloud 시간당 0.33달러, Secure Cloud 0.69달러로, 48GB A40이 각각 0.35달러와 0.59달러로 등록되어 있었습니다.</strong> 재고는 수시로 바뀌며 저장 공간은 별도 요금이 붙을 수 있습니다. Llama 3.3 70B를 토큰 단위로 제공하는 호스팅 API도 선택지입니다. 둘 다 로컬이 아니며, 데이터는 다른 업체의 하드웨어에서 처리됩니다.',
+          '<strong>2026년 11월 28일 <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod 요금 페이지</a>에는 48GB RTX A6000이 Community Cloud 시간당 0.33달러, Secure Cloud 0.69달러로, 48GB A40이 각각 0.35달러와 0.59달러로 등록되어 있었습니다.</strong> 재고는 수시로 바뀌며 저장 공간은 별도 요금이 붙을 수 있습니다. Llama 3.3 70B를 토큰 단위로 제공하는 호스팅 API도 선택지입니다. 둘 다 로컬이 아니며, 데이터는 다른 업체의 하드웨어에서 처리됩니다.',
           '시간당 0.33달러로 환산하면 570달러는 대여 약 1,700시간, 2,199.99달러는 약 6,700시간, 3,000~3,450달러는 약 9,100~10,500시간에 해당합니다. 하루 2시간이면 각각 약 2.4년, 9년, 12~14년입니다. 구매 가격을 대여 요금으로 나눈 계산일 뿐입니다. 전기료, 카드 전용 가격에 필요한 PC, 저장 요금, 재판매 가치, 가격 변동, GPU 간 속도 차이는 반영하지 않았습니다.',
           '하드웨어를 사기 전에 70B 모델을 써 보려면 <a href="/ko/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">70B 모델용 GPU 대여 업체를 비교</a>하거나 <a href="/ko/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai 리뷰</a>와 <a href="/ko/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.ai 마켓플레이스 리뷰</a>를 읽어 보십시오.',
         ],
         affiliateLinks: [
           {
-            label: 'RunPod GPU Cloud',
+            label: 'Runpod GPU Cloud',
             url: 'https://www.runpod.io',
-            productName: 'RunPod GPU Cloud',
+            productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
           },
         ],
@@ -2592,7 +2592,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '하드웨어를 사지 않고 70B 모델을 가장 저렴하게 사용하는 방법은 무엇입니까?',
-            a: 'GPU를 대여하거나 API를 사용합니다. 2026년 11월 28일 RunPod에는 48GB GPU가 시간당 0.33달러부터(RTX A6000, Community Cloud) 등록되어 있었습니다. 토큰 단위 과금 API도 방법이지만 이 페이지는 그 가격을 비교하지 않습니다. 둘 다 로컬이 아니며 가격은 바뀝니다.',
+            a: 'GPU를 대여하거나 API를 사용합니다. 2026년 11월 28일 Runpod에는 48GB GPU가 시간당 0.33달러부터(RTX A6000, Community Cloud) 등록되어 있었습니다. 토큰 단위 과금 API도 방법이지만 이 페이지는 그 가격을 비교하지 않습니다. 둘 다 로컬이 아니며 가격은 바뀝니다.',
           },
           {
             q: '신형 Mac mini로 70B 모델을 실행할 수 있습니까?',

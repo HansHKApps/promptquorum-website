@@ -28,10 +28,10 @@ const AFFILIATE_LINKS_EN = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0.34-4.39/hr',
-    label: 'Check RunPod pricing for load-testing before you buy hardware',
+    label: 'Check Runpod pricing for load-testing before you buy hardware',
   },
 ]
 const AFFILIATE_LINKS_DE = [
@@ -44,10 +44,10 @@ const AFFILIATE_LINKS_DE = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod Cloud-GPU',
+    productName: 'Runpod Cloud-GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-4,39 $/Std.',
-    label: 'RunPod-Preise für Lasttests vor dem Hardwarekauf prüfen',
+    label: 'Runpod-Preise für Lasttests vor dem Hardwarekauf prüfen',
   },
 ]
 const AFFILIATE_LINKS_FR = [
@@ -60,10 +60,10 @@ const AFFILIATE_LINKS_FR = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-4,39 $/h',
-    label: 'Voir les tarifs RunPod pour tester la charge avant d\'acheter',
+    label: 'Voir les tarifs Runpod pour tester la charge avant d\'acheter',
   },
 ]
 const AFFILIATE_LINKS_JA = [
@@ -76,10 +76,10 @@ const AFFILIATE_LINKS_JA = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod クラウドGPU',
+    productName: 'Runpod クラウドGPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-4.39/時間',
-    label: 'ハードウェア購入前の負荷テスト用RunPod料金を見る',
+    label: 'ハードウェア購入前の負荷テスト用Runpod料金を見る',
   },
 ]
 const AFFILIATE_LINKS_ZH = [
@@ -92,10 +92,10 @@ const AFFILIATE_LINKS_ZH = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod 云GPU',
+    productName: 'Runpod 云GPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-4.39/小时',
-    label: '购买硬件前查看RunPod负载测试价格',
+    label: '购买硬件前查看Runpod负载测试价格',
   },
 ]
 const AFFILIATE_LINKS_ES = [
@@ -108,10 +108,10 @@ const AFFILIATE_LINKS_ES = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-4,39 $/h',
-    label: 'Ver precios de RunPod para pruebas de carga antes de comprar hardware',
+    label: 'Ver precios de Runpod para pruebas de carga antes de comprar hardware',
   },
 ]
 const AFFILIATE_LINKS_PT = [
@@ -124,10 +124,10 @@ const AFFILIATE_LINKS_PT = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: 'US$ 0,34-4,39/h',
-    label: 'Ver preços da RunPod para testes de carga antes de comprar hardware',
+    label: 'Ver preços da Runpod para testes de carga antes de comprar hardware',
   },
 ]
 const AFFILIATE_LINKS_AR = [
@@ -140,10 +140,10 @@ const AFFILIATE_LINKS_AR = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0.34-4.39$/ساعة',
-    label: 'تحقق من أسعار RunPod لاختبار الحمل قبل شراء الأجهزة',
+    label: 'تحقق من أسعار Runpod لاختبار الحمل قبل شراء الأجهزة',
   },
 ]
 const AFFILIATE_LINKS_KO = [
@@ -156,10 +156,10 @@ const AFFILIATE_LINKS_KO = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod 클라우드 GPU',
+    productName: 'Runpod 클라우드 GPU',
     productCategory: 'cloud-gpu',
     priceRange: '시간당 $0.34-4.39',
-    label: '하드웨어 구매 전 부하 테스트용 RunPod 가격 확인',
+    label: '하드웨어 구매 전 부하 테스트용 Runpod 가격 확인',
   },
 ]
 

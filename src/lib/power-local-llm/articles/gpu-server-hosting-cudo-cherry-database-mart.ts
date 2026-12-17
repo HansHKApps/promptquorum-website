@@ -166,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Pricing: What Each Host Published on 2026-11-22',
         content:
-          '**Every number below comes from the provider\'s own page, checked 2026-11-22, in USD.** Cherry Servers rates are "from" prices; Database Mart prices include sale prices that can end. Monthly figures are the provider\'s own listed rates, not the hourly rate times 730 hours. For per-hour rental comparisons across other hosts, see [RunPod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing) and the [build-versus-rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Every number below comes from the provider\'s own page, checked 2026-11-22, in USD.** Cherry Servers rates are "from" prices; Database Mart prices include sale prices that can end. Monthly figures are the provider\'s own listed rates, not the hourly rate times 730 hours. For per-hour rental comparisons across other hosts, see [Runpod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing) and the [build-versus-rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
         columns: ['Provider / plan', 'GPU and VRAM', 'Price'],
         rows: [
           { 'Provider / plan': 'CUDO Compute', 'GPU and VRAM': 'Blackwell clusters', Price: 'Not published, request form' },
@@ -324,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Best Cloud GPU Providers](/power-local-llm/best-cloud-gpu-providers) — the hub this page belongs to',
           '[Vultr, DigitalOcean and UpCloud GPU Cloud](/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — hourly regional GPU cloud',
           '[Cloud GPU Cost Per Hour](/prompt-bites/cloud-gpu-cost-per-hour) — hourly price comparison',
-          '[RunPod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) — two hourly marketplaces',
+          '[Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) — two hourly marketplaces',
           '[Build vs Rent Calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — when renting stops paying off',
           '[How Much VRAM a Local LLM Needs](/local-llms/how-much-vram-local-llm) — match model size to a card',
           '[How to Install Ollama](/local-llms/how-to-install-ollama) — run a model on a rented server',
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Preise: Was jeder Hoster am 2026-11-22 veröffentlicht hat',
         content:
-          '**Jede Zahl unten stammt von der eigenen Seite des Anbieters, geprüft am 2026-11-22, in US-Dollar.** Die Preise von Cherry Servers sind „ab“-Preise; die Preise von Database Mart enthalten Aktionspreise, die enden können. Die Monatswerte sind die vom Anbieter selbst veröffentlichten Preise, nicht der Stundenpreis mal 730 Stunden. Für Preisvergleiche pro Stunde bei anderen Hostern siehe die [Preise von RunPod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing) und den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Jede Zahl unten stammt von der eigenen Seite des Anbieters, geprüft am 2026-11-22, in US-Dollar.** Die Preise von Cherry Servers sind „ab“-Preise; die Preise von Database Mart enthalten Aktionspreise, die enden können. Die Monatswerte sind die vom Anbieter selbst veröffentlichten Preise, nicht der Stundenpreis mal 730 Stunden. Für Preisvergleiche pro Stunde bei anderen Hostern siehe die [Preise von Runpod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing) und den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
         columns: ['Anbieter / Tarif', 'GPU und VRAM', 'Preis'],
         rows: [
           { 'Anbieter / Tarif': 'CUDO Compute', 'GPU und VRAM': 'Blackwell-Cluster', Preis: 'Nicht veröffentlicht, Anfrageformular' },
@@ -680,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Überblick, zu dem diese Seite gehört',
           '[GPU-Cloud von Vultr, DigitalOcean und UpCloud](/de/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — stündliche regionale GPU-Cloud',
           '[Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Vergleich der Stundenpreise',
-          '[RunPod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei stündliche Marktplätze',
+          '[Runpod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei stündliche Marktplätze',
           '[Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — wann sich Mieten nicht mehr lohnt',
           '[Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm) — Modellgröße und Karte abstimmen',
           '[Ollama installieren](/de/local-llms/how-to-install-ollama) — ein Modell auf einem gemieteten Server ausführen',
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Tarifs : ce que chaque hébergeur a publié le 2026-11-22',
         content:
-          '**Chaque chiffre ci-dessous provient de la page du fournisseur lui-même, consultée le 2026-11-22, en USD.** Les tarifs de Cherry Servers sont des prix « dès » ; les prix de Database Mart incluent des prix promotionnels qui peuvent prendre fin. Les montants mensuels sont les tarifs publiés par le fournisseur lui-même, et non le tarif horaire multiplié par 730 heures. Pour comparer la location à l\'heure chez d\'autres hébergeurs, voir les [tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) et le [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Chaque chiffre ci-dessous provient de la page du fournisseur lui-même, consultée le 2026-11-22, en USD.** Les tarifs de Cherry Servers sont des prix « dès » ; les prix de Database Mart incluent des prix promotionnels qui peuvent prendre fin. Les montants mensuels sont les tarifs publiés par le fournisseur lui-même, et non le tarif horaire multiplié par 730 heures. Pour comparer la location à l\'heure chez d\'autres hébergeurs, voir les [tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) et le [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
         columns: ['Fournisseur / offre', 'GPU et VRAM', 'Prix'],
         rows: [
           { 'Fournisseur / offre': 'CUDO Compute', 'GPU et VRAM': 'Clusters Blackwell', 'Prix': 'Non publié, formulaire de demande' },
@@ -1036,7 +1036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — la vue d\'ensemble dont fait partie cette page',
           '[GPU cloud Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU cloud régional à l\'heure',
           '[Coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour) — comparaison des prix horaires',
-          '[Tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure',
+          '[Tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure',
           '[Calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location cesse d\'être rentable',
           '[Combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm) — adapter la taille du modèle à une carte',
           '[Installer Ollama](/fr/local-llms/how-to-install-ollama) — exécuter un modèle sur un serveur loué',
@@ -1234,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Precios: lo que publicó cada host el 2026-11-22',
         content:
-          '**Cada cifra de abajo procede de la propia página del proveedor, consultada el 2026-11-22, en USD.** Las tarifas de Cherry Servers son precios "desde"; los precios de Database Mart incluyen precios de oferta que pueden terminar. Las cifras mensuales son las tarifas que publica el propio proveedor, no la tarifa por hora multiplicada por 730 horas. Para comparar alquileres por horas con otros hosts, consulta los [precios de RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) y la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Cada cifra de abajo procede de la propia página del proveedor, consultada el 2026-11-22, en USD.** Las tarifas de Cherry Servers son precios "desde"; los precios de Database Mart incluyen precios de oferta que pueden terminar. Las cifras mensuales son las tarifas que publica el propio proveedor, no la tarifa por hora multiplicada por 730 horas. Para comparar alquileres por horas con otros hosts, consulta los [precios de Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) y la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
         columns: ['Proveedor / plan', 'GPU y VRAM', 'Precio'],
         rows: [
           { 'Proveedor / plan': 'CUDO Compute', 'GPU y VRAM': 'Clústeres Blackwell', 'Precio': 'No publicado, formulario de solicitud' },
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — la guía a la que pertenece esta página',
           '[GPU en la nube de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU en la nube regional por horas',
           '[Coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour) — comparativa de precios por hora',
-          '[Precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por horas',
+          '[Precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por horas',
           '[Calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo alquilar deja de compensar',
           '[Cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm) — ajusta el tamaño del modelo a una tarjeta',
           '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) — ejecuta un modelo en un servidor alquilado',
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '料金：各ホストが2026-11-22に公開していた内容',
         content:
-          '**以下の数値はすべて、2026-11-22に確認したプロバイダー自身のページに基づくUSD建てです。** Cherry Serversの料金は「from」価格で、Database Martの料金には終了する可能性のあるセール価格が含まれます。月額は、プロバイダー自身が掲載している料金であり、1時間あたりの料金に730時間を掛けた値ではありません。他のホストとの1時間単位のレンタルの比較は、[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)と[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)をご覧ください。',
+          '**以下の数値はすべて、2026-11-22に確認したプロバイダー自身のページに基づくUSD建てです。** Cherry Serversの料金は「from」価格で、Database Martの料金には終了する可能性のあるセール価格が含まれます。月額は、プロバイダー自身が掲載している料金であり、1時間あたりの料金に730時間を掛けた値ではありません。他のホストとの1時間単位のレンタルの比較は、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)と[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)をご覧ください。',
         columns: ['プロバイダー / プラン', 'GPUとVRAM', '料金'],
         rows: [
           { 'プロバイダー / プラン': 'CUDO Compute', 'GPUとVRAM': 'Blackwellクラスター', '料金': '非公開、問い合わせフォーム' },
@@ -1748,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属する比較記事',
           '[VultrとDigitalOceanとUpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 1時間単位の地域GPUクラウド',
           '[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour) — 時間単価の比較',
-          '[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 1時間単位の2つのマーケットプレイス',
+          '[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 1時間単位の2つのマーケットプレイス',
           '[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが割に合わなくなるとき',
           '[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm) — モデルのサイズに合うカードを選ぶ',
           '[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — 借りたサーバーでモデルを動かす',
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '价格：各托管商 2026-11-22 公布的内容',
         content:
-          '**以下每个数字都来自服务商自己的页面，核实于 2026-11-22，单位为美元。** Cherry Servers 的费率是“起价”；Database Mart 的价格包含可能结束的促销价。月费是服务商自己公布的价格，而不是小时费率乘以 730 小时。其他托管商按小时租用的比较，请参阅 [RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)和[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。',
+          '**以下每个数字都来自服务商自己的页面，核实于 2026-11-22，单位为美元。** Cherry Servers 的费率是“起价”；Database Mart 的价格包含可能结束的促销价。月费是服务商自己公布的价格，而不是小时费率乘以 730 小时。其他托管商按小时租用的比较，请参阅 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)和[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。',
         columns: ['服务商 / 套餐', 'GPU 与显存', '价格'],
         rows: [
           { '服务商 / 套餐': 'CUDO Compute', 'GPU 与显存': 'Blackwell 集群', '价格': '未公布，申请表单' },
@@ -2104,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的总览',
           '[Vultr、DigitalOcean 与 UpCloud GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 按小时的区域 GPU 云',
           '[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 每小时价格对比',
-          '[RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing) — 两个按小时的市场',
+          '[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing) — 两个按小时的市场',
           '[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 租用何时不再划算',
           '[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm) — 让模型规模与显卡匹配',
           '[如何安装 Ollama](/zh/local-llms/how-to-install-ollama) — 在租用的服务器上运行模型',
@@ -2302,7 +2302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '가격: 2026-11-22에 각 호스트가 공개한 내용',
         content:
-          '**아래 수치는 모두 2026-11-22에 확인한 업체의 자체 페이지에서 가져온 USD 가격입니다.** Cherry Servers 요금은 "부터" 가격이고, Database Mart 가격에는 종료될 수 있는 할인가가 포함되어 있습니다. 월 요금은 업체가 직접 공개한 요금이며, 시간당 요금에 730시간을 곱한 값이 아닙니다. 다른 호스트의 시간 단위 대여 비교는 [RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)와 [구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)를 참고하십시오.',
+          '**아래 수치는 모두 2026-11-22에 확인한 업체의 자체 페이지에서 가져온 USD 가격입니다.** Cherry Servers 요금은 "부터" 가격이고, Database Mart 가격에는 종료될 수 있는 할인가가 포함되어 있습니다. 월 요금은 업체가 직접 공개한 요금이며, 시간당 요금에 730시간을 곱한 값이 아닙니다. 다른 호스트의 시간 단위 대여 비교는 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)와 [구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)를 참고하십시오.',
         columns: ['제공업체 / 플랜', 'GPU와 VRAM', '가격'],
         rows: [
           { '제공업체 / 플랜': 'CUDO Compute', 'GPU와 VRAM': 'Blackwell 클러스터', '가격': '미공개, 신청 양식' },
@@ -2460,7 +2460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 이 페이지가 속한 종합 비교',
           '[Vultr, DigitalOcean, UpCloud GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 시간 단위 지역 GPU 클라우드',
           '[클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간당 가격 비교',
-          '[RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳',
+          '[Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳',
           '[구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 대여가 더는 이득이 아닌 시점',
           '[로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm) — 모델 크기에 맞는 카드 고르기',
           '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 대여 서버에서 모델 실행하기',
@@ -2658,7 +2658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Preços: O Que Cada Host Publicou em 2026-11-22',
         content:
-          '**Todo número abaixo vem da página do próprio provedor, conferida em 2026-11-22, em USD.** As tarifas da Cherry Servers são preços "a partir de"; os preços da Database Mart incluem preços promocionais que podem acabar. Os valores mensais são as tarifas publicadas pelo próprio provedor, não a tarifa por hora multiplicada por 730 horas. Para comparações de aluguel por hora entre outros hosts, veja [preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) e a [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Todo número abaixo vem da página do próprio provedor, conferida em 2026-11-22, em USD.** As tarifas da Cherry Servers são preços "a partir de"; os preços da Database Mart incluem preços promocionais que podem acabar. Os valores mensais são as tarifas publicadas pelo próprio provedor, não a tarifa por hora multiplicada por 730 horas. Para comparações de aluguel por hora entre outros hosts, veja [preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) e a [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
         columns: ['Provedor / plano', 'GPU e VRAM', 'Preço'],
         rows: [
           { 'Provedor / plano': 'CUDO Compute', 'GPU e VRAM': 'Clusters Blackwell', Preço: 'Não publicado, formulário' },
@@ -2816,7 +2816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Melhores Provedores de GPU na Nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o guia ao qual esta página pertence',
           '[Nuvem de GPU da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — nuvem de GPU regional por hora',
           '[Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour) — comparação de preços por hora',
-          '[Preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora',
+          '[Preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora',
           '[Calculadora Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar deixa de compensar',
           '[Quanta VRAM um LLM Local Precisa](/pt/local-llms/how-much-vram-local-llm) — combine o tamanho do modelo com uma placa',
           '[Como Instalar o Ollama](/pt/local-llms/how-to-install-ollama) — rode um modelo em um servidor alugado',
@@ -3014,7 +3014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'الأسعار: ما نشره كل مضيف بتاريخ 2026-11-22',
         content:
-          '**كل رقم أدناه من صفحة المزود نفسه، فُحصت بتاريخ 2026-11-22، بالدولار الأمريكي.** أسعار Cherry Servers هي أسعار "من"؛ وأسعار Database Mart تشمل أسعار تخفيضات قد تنتهي. القيم الشهرية هي الأسعار التي ينشرها المزود نفسه، وليست سعر الساعة مضروبًا في 730 ساعة. ولمقارنات التأجير بالساعة عبر مضيفين آخرين، راجع [أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) و[حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**كل رقم أدناه من صفحة المزود نفسه، فُحصت بتاريخ 2026-11-22، بالدولار الأمريكي.** أسعار Cherry Servers هي أسعار "من"؛ وأسعار Database Mart تشمل أسعار تخفيضات قد تنتهي. القيم الشهرية هي الأسعار التي ينشرها المزود نفسه، وليست سعر الساعة مضروبًا في 730 ساعة. ولمقارنات التأجير بالساعة عبر مضيفين آخرين، راجع [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) و[حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
         columns: ['المزود / الخطة', 'GPU وVRAM', 'السعر'],
         rows: [
           { 'المزود / الخطة': 'CUDO Compute', 'GPU وVRAM': 'عناقيد Blackwell', 'السعر': 'غير منشور، نموذج طلب' },
@@ -3172,7 +3172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) — المحور الذي تنتمي إليه هذه الصفحة',
           '[سحابة GPU لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — سحابة GPU إقليمية بالساعة',
           '[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — مقارنة الأسعار بالساعة',
-          '[أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة',
+          '[أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة',
           '[حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يتوقف الاستئجار عن الجدوى',
           '[كم VRAM يلزم لنموذج LLM محلي](/ar/local-llms/how-much-vram-local-llm) — طابِق حجم النموذج مع البطاقة',
           '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل نموذجًا على خادم مؤجَّر',

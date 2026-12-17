@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Free download with in-app purchases: Tina Pro $1.99 and a $12.99 yearly option.',
           'Connects to Ollama, llama.cpp and on-device models; image generation via ComfyUI with a node editor.',
-          'Integrations listed for Home Assistant, Firecrawl, Proxmox and RunPod.',
+          'Integrations listed for Home Assistant, Firecrawl, Proxmox and Runpod.',
           'Needs iOS, macOS (Apple silicon) or visionOS 26.0 or later.',
           'Closed source; the privacy label lists usage and diagnostics data, not linked to you.',
           'Your server must accept network connections before the iPhone can reach it.',
@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Version reviewed: 1.5.2, the developer\'s last update on 13 November 2026, per the [App Store listing](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571).',
           'Price: free to download; Tina Pro $1.99 and a $12.99 yearly option are listed as in-app purchases (US store).',
-          'Connections: Ollama, llama.cpp, on-device models and ComfyUI, plus Home Assistant, Firecrawl, Proxmox and RunPod integrations.',
+          'Connections: Ollama, llama.cpp, on-device models and ComfyUI, plus Home Assistant, Firecrawl, Proxmox and Runpod integrations.',
           'Platform: iPhone, Mac with Apple silicon, and Apple Vision Pro, all on version 26.0 or later.',
           'Openness: closed source; no public repository or product site was found.',
         ],
@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optional: add ComfyUI and integrations',
-            whyItMatters: 'Link a ComfyUI instance for image generation, and Home Assistant, Firecrawl, Proxmox or RunPod if you use them.',
+            whyItMatters: 'Link a ComfyUI instance for image generation, and Home Assistant, Firecrawl, Proxmox or Runpod if you use them.',
           },
         ],
       },
@@ -193,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat with LLMs.** Talk to models served by Ollama or llama.cpp, or to models on the device.',
           '**ComfyUI image generation.** The listing describes full ComfyUI support with a node editor inside the app.',
           '**Voice.** Voice and text-to-speech support are listed.',
-          '**Homelab integrations.** Home Assistant, Firecrawl, Proxmox and RunPod are named; the listing gives no detail on what each integration can do.',
+          '**Homelab integrations.** Home Assistant, Firecrawl, Proxmox and Runpod are named; the listing gives no detail on what each integration can do.',
           '**Multiple Apple platforms.** One listing covers iPhone, Mac and Apple Vision Pro.',
           '**Added in October and November 2026.** The version history lists MCP server integration (1.4.0), an SSH client, a decision model playground, a background Ollama downloader and a better Hugging Face browser (1.5.0), and a larger context for on-device models (1.5.2).',
         ],
@@ -357,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which integrations does Tina list?',
-            a: 'Home Assistant, Firecrawl, Proxmox and RunPod. The listing gives no detail on how each one works.',
+            a: 'Home Assistant, Firecrawl, Proxmox and Runpod. The listing gives no detail on how each one works.',
           },
         ],
       },
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Kostenloser Download mit In-App-Käufen: Tina Pro für 1,99 € und eine jährliche Option für 14,99 €.',
           'Verbindet sich mit Ollama, llama.cpp und On-Device-Modellen; Bildgenerierung über ComfyUI mit Node-Editor.',
-          'Gelistete Integrationen: Home Assistant, Firecrawl, Proxmox und RunPod.',
+          'Gelistete Integrationen: Home Assistant, Firecrawl, Proxmox und Runpod.',
           'Benötigt iOS, macOS (Apple silicon) oder visionOS 26.0 oder neuer.',
           'Nicht quelloffen; die Datenschutzangabe listet Nutzungs- und Diagnosedaten, die nicht mit Ihnen verknüpft sind.',
           'Ihr Server muss Netzwerkverbindungen annehmen, bevor das iPhone ihn erreicht.',
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Geprüfte Version: 1.5.2, letzte Aktualisierung durch den Entwickler am 13. November 2026, laut [App-Store-Eintrag](https://apps.apple.com/de/app/tina-private-local-ai/id6751924571).',
           'Preis: kostenloser Download; Tina Pro für 1,99 € und eine jährliche Option für 14,99 € sind als In-App-Käufe gelistet (deutscher Store).',
-          'Verbindungen: Ollama, llama.cpp, On-Device-Modelle und ComfyUI sowie die Integrationen Home Assistant, Firecrawl, Proxmox und RunPod.',
+          'Verbindungen: Ollama, llama.cpp, On-Device-Modelle und ComfyUI sowie die Integrationen Home Assistant, Firecrawl, Proxmox und Runpod.',
           'Plattform: iPhone, Mac mit Apple silicon und Apple Vision Pro, jeweils ab Version 26.0.',
           'Offenheit: nicht quelloffen; weder ein öffentliches Repository noch eine Produkt-Website wurde gefunden.',
         ],
@@ -557,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optional: ComfyUI und Integrationen hinzufügen',
-            whyItMatters: 'Verknüpfen Sie eine ComfyUI-Instanz für die Bildgenerierung sowie Home Assistant, Firecrawl, Proxmox oder RunPod, sofern Sie diese nutzen.',
+            whyItMatters: 'Verknüpfen Sie eine ComfyUI-Instanz für die Bildgenerierung sowie Home Assistant, Firecrawl, Proxmox oder Runpod, sofern Sie diese nutzen.',
           },
         ],
       },
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat mit LLMs.** Sprechen Sie mit Modellen, die Ollama oder llama.cpp bereitstellt, oder mit Modellen auf dem Gerät.',
           '**Bildgenerierung mit ComfyUI.** Der Eintrag beschreibt volle ComfyUI-Unterstützung mit einem Node-Editor in der App.',
           '**Sprache.** Sprachunterstützung und Text-to-Speech sind gelistet.',
-          '**Homelab-Integrationen.** Home Assistant, Firecrawl, Proxmox und RunPod werden genannt; der Eintrag gibt keine Details dazu, was die einzelnen Integrationen können.',
+          '**Homelab-Integrationen.** Home Assistant, Firecrawl, Proxmox und Runpod werden genannt; der Eintrag gibt keine Details dazu, was die einzelnen Integrationen können.',
           '**Mehrere Apple-Plattformen.** Ein Eintrag deckt iPhone, Mac und Apple Vision Pro ab.',
           '**Neu seit Oktober und November 2026.** Die Versionshistorie nennt eine MCP-Server-Anbindung (1.4.0), einen SSH-Client, einen Playground für Entscheidungsmodelle, einen Ollama-Downloader im Hintergrund und einen besseren Hugging-Face-Browser (1.5.0) sowie einen größeren Kontext für On-Device-Modelle (1.5.2).',
         ],
@@ -749,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Integrationen listet Tina?',
-            a: 'Home Assistant, Firecrawl, Proxmox und RunPod. Der Eintrag gibt keine Details dazu, wie die einzelnen Integrationen funktionieren.',
+            a: 'Home Assistant, Firecrawl, Proxmox und Runpod. Der Eintrag gibt keine Details dazu, wie die einzelnen Integrationen funktionieren.',
           },
         ],
       },
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Téléchargement gratuit avec achats intégrés : Tina Pro à 1,99 € et une option annuelle à 14,99 €.',
           'Se connecte à Ollama, llama.cpp et à des modèles sur l\'appareil ; génération d\'images via ComfyUI avec éditeur de nœuds.',
-          'Intégrations listées pour Home Assistant, Firecrawl, Proxmox et RunPod.',
+          'Intégrations listées pour Home Assistant, Firecrawl, Proxmox et Runpod.',
           'Nécessite iOS, macOS (Apple silicon) ou visionOS 26.0 ou ultérieur.',
           'Code source fermé ; l\'étiquette de confidentialité liste des données d\'usage et de diagnostic, non liées à vous.',
           'Votre serveur doit accepter les connexions réseau pour que l\'iPhone l\'atteigne.',
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Version examinée : 1.5.2, dernière mise à jour du développeur le 13 novembre 2026, selon la [fiche App Store](https://apps.apple.com/fr/app/tina-private-local-ai/id6751924571).',
           'Prix : téléchargement gratuit ; Tina Pro à 1,99 € et une option annuelle à 14,99 € figurent en achats intégrés (boutique française).',
-          'Connexions : Ollama, llama.cpp, modèles sur l\'appareil et ComfyUI, plus des intégrations Home Assistant, Firecrawl, Proxmox et RunPod.',
+          'Connexions : Ollama, llama.cpp, modèles sur l\'appareil et ComfyUI, plus des intégrations Home Assistant, Firecrawl, Proxmox et Runpod.',
           'Plateforme : iPhone, Mac avec Apple silicon et Apple Vision Pro, tous en version 26.0 ou ultérieure.',
           'Ouverture : code source fermé ; aucun dépôt public ni site produit n\'a été trouvé.',
         ],
@@ -949,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Facultatif : ajouter ComfyUI et des intégrations',
-            whyItMatters: 'Reliez une instance ComfyUI pour la génération d\'images, ainsi que Home Assistant, Firecrawl, Proxmox ou RunPod si vous les utilisez.',
+            whyItMatters: 'Reliez une instance ComfyUI pour la génération d\'images, ainsi que Home Assistant, Firecrawl, Proxmox ou Runpod si vous les utilisez.',
           },
         ],
       },
@@ -977,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat avec des LLM.** Dialoguez avec des modèles servis par Ollama ou llama.cpp, ou avec des modèles sur l\'appareil.',
           '**Génération d\'images ComfyUI.** La fiche décrit une prise en charge complète de ComfyUI, avec un éditeur de nœuds intégré à l\'application.',
           '**Voix.** La voix et la synthèse vocale sont listées.',
-          '**Intégrations homelab.** Home Assistant, Firecrawl, Proxmox et RunPod sont cités ; la fiche ne détaille pas ce que chaque intégration permet de faire.',
+          '**Intégrations homelab.** Home Assistant, Firecrawl, Proxmox et Runpod sont cités ; la fiche ne détaille pas ce que chaque intégration permet de faire.',
           '**Plusieurs plateformes Apple.** Une seule fiche couvre l\'iPhone, le Mac et l\'Apple Vision Pro.',
           '**Ajouts d\'octobre et novembre 2026.** L\'historique des versions cite l\'intégration de serveurs MCP (1.4.0), un client SSH, un espace d\'essai pour modèles de décision, un téléchargement Ollama en arrière-plan et un meilleur navigateur Hugging Face (1.5.0), puis un contexte plus grand pour les modèles sur l\'appareil (1.5.2).',
         ],
@@ -1141,7 +1141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles intégrations Tina liste-t-elle ?',
-            a: 'Home Assistant, Firecrawl, Proxmox et RunPod. La fiche ne détaille pas le fonctionnement de chacune.',
+            a: 'Home Assistant, Firecrawl, Proxmox et Runpod. La fiche ne détaille pas le fonctionnement de chacune.',
           },
         ],
       },
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'ダウンロードは無料でアプリ内課金あり:Tina Proは¥300、年額プランは¥2,000。',
           'Ollama、llama.cpp、オンデバイスモデルに接続。ComfyUIによる画像生成はノードエディタ付き。',
-          'Home Assistant、Firecrawl、Proxmox、RunPodとの連携が記載されている。',
+          'Home Assistant、Firecrawl、Proxmox、Runpodとの連携が記載されている。',
           'iOS、macOS(Apple silicon)、visionOSのいずれも26.0以降が必要。',
           'クローズドソース。プライバシー表示には、ユーザーに紐付かない利用状況と診断データが記載されている。',
           'iPhoneから接続するには、サーバー側でネットワーク接続を許可する必要があります。',
@@ -1270,7 +1270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'レビュー対象は1.5.2で、開発者による最終更新は2026年11月13日です（[App Storeの掲載情報](https://apps.apple.com/jp/app/tina-private-local-ai/id6751924571)）。',
           '価格：ダウンロードは無料。アプリ内課金としてTina Proが¥300、年額プランが¥2,000で掲載されています（日本のストア）。',
-          '接続先:Ollama、llama.cpp、オンデバイスモデル、ComfyUIに加え、Home Assistant、Firecrawl、Proxmox、RunPodとの連携。',
+          '接続先:Ollama、llama.cpp、オンデバイスモデル、ComfyUIに加え、Home Assistant、Firecrawl、Proxmox、Runpodとの連携。',
           'プラットフォーム:iPhone、Apple siliconのMac、Apple Vision Proで、いずれもバージョン26.0以降。',
           'オープン性:クローズドソース。公開リポジトリも製品サイトも見つからなかった。',
         ],
@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '任意:ComfyUIと連携機能を追加する',
-            whyItMatters: '画像生成のためにComfyUIのインスタンスをリンクし、使っていればHome Assistant、Firecrawl、Proxmox、RunPodも連携させます。',
+            whyItMatters: '画像生成のためにComfyUIのインスタンスをリンクし、使っていればHome Assistant、Firecrawl、Proxmox、Runpodも連携させます。',
           },
         ],
       },
@@ -1369,7 +1369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LLMとのチャット。** Ollamaやllama.cppが提供するモデル、または端末上のモデルと会話できる。',
           '**ComfyUIによる画像生成。** 掲載情報は、アプリ内のノードエディタを備えた、ComfyUIへの完全な対応を説明している。',
           '**音声。** 音声とテキスト読み上げへの対応が記載されている。',
-          '**ホームラボとの連携。** Home Assistant、Firecrawl、Proxmox、RunPodが挙げられている。各連携で何ができるかは、掲載情報に詳細がない。',
+          '**ホームラボとの連携。** Home Assistant、Firecrawl、Proxmox、Runpodが挙げられている。各連携で何ができるかは、掲載情報に詳細がない。',
           '**複数のAppleプラットフォーム。** ひとつの掲載情報でiPhone、Mac、Apple Vision Proに対応している。',
           '**2026年10月と11月の追加機能。** バージョン履歴には、MCPサーバー連携（1.4.0）、SSHクライアント、判断モデルの試用画面、Ollamaのバックグラウンドダウンロード、改善されたHugging Faceブラウザー（1.5.0）、端末上モデルのコンテキスト拡大（1.5.2）が挙げられています。',
         ],
@@ -1533,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Tinaはどの連携機能を挙げていますか?',
-            a: 'Home Assistant、Firecrawl、Proxmox、RunPodです。それぞれがどう動作するかは、掲載情報に詳細がありません。',
+            a: 'Home Assistant、Firecrawl、Proxmox、Runpodです。それぞれがどう動作するかは、掲載情報に詳細がありません。',
           },
         ],
       },
@@ -1617,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '免费下载，含应用内购买：Tina Pro $1.99，以及$12.99的年度选项。',
           '可连接Ollama、llama.cpp和设备端模型；通过ComfyUI生成图像，并带有节点编辑器。',
-          '列出的集成包括Home Assistant、Firecrawl、Proxmox和RunPod。',
+          '列出的集成包括Home Assistant、Firecrawl、Proxmox和Runpod。',
           '需要iOS、macOS（Apple silicon）或visionOS 26.0或更高版本。',
           '闭源；隐私标签列出了使用情况和诊断数据，且不与您关联。',
           '服务器需要先允许网络连接，iPhone才能访问。',
@@ -1662,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '评测版本：1.5.2，开发者最后一次更新为2026年11月13日，见[App Store页面](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571)。',
           '价格：免费下载；Tina Pro $1.99和$12.99的年度选项列为应用内购买（美国区）。',
-          '连接：Ollama、llama.cpp、设备端模型和ComfyUI，以及Home Assistant、Firecrawl、Proxmox和RunPod集成。',
+          '连接：Ollama、llama.cpp、设备端模型和ComfyUI，以及Home Assistant、Firecrawl、Proxmox和Runpod集成。',
           '平台：iPhone、搭载Apple silicon的Mac和Apple Vision Pro，均需26.0或更高版本。',
           '开放性：闭源；没有找到公开的代码仓库或产品网站。',
         ],
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '可选：添加ComfyUI和集成',
-            whyItMatters: '关联ComfyUI实例以生成图像；如果您使用Home Assistant、Firecrawl、Proxmox或RunPod，也可一并关联。',
+            whyItMatters: '关联ComfyUI实例以生成图像；如果您使用Home Assistant、Firecrawl、Proxmox或Runpod，也可一并关联。',
           },
         ],
       },
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**与大语言模型聊天。** 可与Ollama或llama.cpp提供的模型对话，也可与设备上的模型对话。',
           '**ComfyUI图像生成。** 应用页面称其完整支持ComfyUI，并在应用内提供节点编辑器。',
           '**语音。** 页面列出了语音和文本转语音支持。',
-          '**家庭实验室集成。** 页面列出了Home Assistant、Firecrawl、Proxmox和RunPod；对于每项集成能做什么，页面没有给出详情。',
+          '**家庭实验室集成。** 页面列出了Home Assistant、Firecrawl、Proxmox和Runpod；对于每项集成能做什么，页面没有给出详情。',
           '**多个Apple平台。** 同一个页面涵盖iPhone、Mac和Apple Vision Pro。',
           '**2026年10月和11月新增。** 版本记录列出MCP服务器集成（1.4.0），SSH客户端、决策模型试验场、Ollama后台下载和改进的Hugging Face浏览器（1.5.0），以及更大的设备端模型上下文（1.5.2）。',
         ],
@@ -1925,7 +1925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Tina列出了哪些集成？',
-            a: 'Home Assistant、Firecrawl、Proxmox和RunPod。页面没有给出每项集成如何工作的详情。',
+            a: 'Home Assistant、Firecrawl、Proxmox和Runpod。页面没有给出每项集成如何工作的详情。',
           },
         ],
       },
@@ -2009,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Descarga gratuita con compras dentro de la app: Tina Pro a 1,99 € y una opción anual de 14,99 €.',
           'Se conecta a Ollama, llama.cpp y modelos en el dispositivo; generación de imágenes con ComfyUI y un editor de nodos.',
-          'Integraciones indicadas para Home Assistant, Firecrawl, Proxmox y RunPod.',
+          'Integraciones indicadas para Home Assistant, Firecrawl, Proxmox y Runpod.',
           'Requiere iOS, macOS (Apple silicon) o visionOS 26.0 o posterior.',
           'Código cerrado; la etiqueta de privacidad indica datos de uso y diagnóstico, no vinculados a ti.',
           'Tu servidor debe aceptar conexiones de red para que el iPhone lo alcance.',
@@ -2054,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Versión reseñada: 1.5.2, última actualización del desarrollador el 13 de noviembre de 2026, según la [ficha de la App Store](https://apps.apple.com/es/app/tina-private-local-ai/id6751924571).',
           'Precio: descarga gratuita; Tina Pro a 1,99 € y una opción anual de 14,99 € figuran como compras dentro de la app (tienda española).',
-          'Conexiones: Ollama, llama.cpp, modelos en el dispositivo y ComfyUI, además de las integraciones con Home Assistant, Firecrawl, Proxmox y RunPod.',
+          'Conexiones: Ollama, llama.cpp, modelos en el dispositivo y ComfyUI, además de las integraciones con Home Assistant, Firecrawl, Proxmox y Runpod.',
           'Plataforma: iPhone, Mac con Apple silicon y Apple Vision Pro, todos con la versión 26.0 o posterior.',
           'Apertura: código cerrado; no se encontró ningún repositorio público ni sitio del producto.',
         ],
@@ -2125,7 +2125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Opcional: añade ComfyUI e integraciones',
-            whyItMatters: 'Enlaza una instancia de ComfyUI para generar imágenes, y Home Assistant, Firecrawl, Proxmox o RunPod si los usas.',
+            whyItMatters: 'Enlaza una instancia de ComfyUI para generar imágenes, y Home Assistant, Firecrawl, Proxmox o Runpod si los usas.',
           },
         ],
       },
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat con LLM.** Habla con modelos servidos por Ollama o llama.cpp, o con modelos del dispositivo.',
           '**Generación de imágenes con ComfyUI.** La ficha describe una compatibilidad completa con ComfyUI, con un editor de nodos dentro de la app.',
           '**Voz.** Figuran la voz y el texto a voz.',
-          '**Integraciones de homelab.** Se nombran Home Assistant, Firecrawl, Proxmox y RunPod; la ficha no da detalles de lo que puede hacer cada integración.',
+          '**Integraciones de homelab.** Se nombran Home Assistant, Firecrawl, Proxmox y Runpod; la ficha no da detalles de lo que puede hacer cada integración.',
           '**Varias plataformas de Apple.** Una sola ficha cubre iPhone, Mac y Apple Vision Pro.',
           '**Añadido en octubre y noviembre de 2026.** El historial de versiones cita integración con servidores MCP (1.4.0), un cliente SSH, un entorno de prueba para modelos de decisión, descarga de Ollama en segundo plano y un mejor explorador de Hugging Face (1.5.0), y más contexto para modelos en el dispositivo (1.5.2).',
         ],
@@ -2317,7 +2317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué integraciones indica Tina?',
-            a: 'Home Assistant, Firecrawl, Proxmox y RunPod. La ficha no da detalles de cómo funciona cada una.',
+            a: 'Home Assistant, Firecrawl, Proxmox y Runpod. La ficha no da detalles de cómo funciona cada una.',
           },
         ],
       },
@@ -2401,7 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Download gratuito com compras no aplicativo: Tina Pro por R$ 12,90 e uma opção anual de R$ 79,90.',
           'Conecta-se ao Ollama, ao llama.cpp e a modelos no dispositivo; geração de imagens via ComfyUI com editor de nós.',
-          'Integrações listadas para Home Assistant, Firecrawl, Proxmox e RunPod.',
+          'Integrações listadas para Home Assistant, Firecrawl, Proxmox e Runpod.',
           'Exige iOS, macOS (Apple silicon) ou visionOS 26.0 ou posterior.',
           'Código fechado; o selo de privacidade lista dados de uso e diagnóstico, não vinculados a você.',
           'Seu servidor precisa aceitar conexões de rede para o iPhone alcançá-lo.',
@@ -2446,7 +2446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Versão analisada: 1.5.2, última atualização do desenvolvedor em 13 de novembro de 2026, conforme a [ficha da App Store](https://apps.apple.com/br/app/tina-private-local-ai/id6751924571).',
           'Preço: download gratuito; o Tina Pro por R$ 12,90 e uma opção anual de R$ 79,90 aparecem como compras no aplicativo (loja brasileira).',
-          'Conexões: Ollama, llama.cpp, modelos no dispositivo e ComfyUI, além de integrações com Home Assistant, Firecrawl, Proxmox e RunPod.',
+          'Conexões: Ollama, llama.cpp, modelos no dispositivo e ComfyUI, além de integrações com Home Assistant, Firecrawl, Proxmox e Runpod.',
           'Plataforma: iPhone, Mac com Apple silicon e Apple Vision Pro, todos na versão 26.0 ou posterior.',
           'Abertura: código fechado; não foi encontrado repositório público nem site do produto.',
         ],
@@ -2517,7 +2517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Opcional: adicione o ComfyUI e as integrações',
-            whyItMatters: 'Vincule uma instância do ComfyUI para gerar imagens e, se você os usa, o Home Assistant, o Firecrawl, o Proxmox ou o RunPod.',
+            whyItMatters: 'Vincule uma instância do ComfyUI para gerar imagens e, se você os usa, o Home Assistant, o Firecrawl, o Proxmox ou o Runpod.',
           },
         ],
       },
@@ -2545,7 +2545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat com LLMs.** Converse com modelos servidos pelo Ollama ou pelo llama.cpp, ou com modelos no próprio aparelho.',
           '**Geração de imagens com ComfyUI.** A ficha descreve suporte completo ao ComfyUI, com um editor de nós dentro do aplicativo.',
           '**Voz.** Suporte a voz e a conversão de texto em fala é listado.',
-          '**Integrações de homelab.** Home Assistant, Firecrawl, Proxmox e RunPod são citados; a ficha não detalha o que cada integração pode fazer.',
+          '**Integrações de homelab.** Home Assistant, Firecrawl, Proxmox e Runpod são citados; a ficha não detalha o que cada integração pode fazer.',
           '**Várias plataformas Apple.** Uma única ficha cobre iPhone, Mac e Apple Vision Pro.',
           '**Novidades de outubro e novembro de 2026.** O histórico de versões cita integração com servidores MCP (1.4.0), um cliente SSH, um ambiente de teste para modelos de decisão, download do Ollama em segundo plano e um navegador melhor do Hugging Face (1.5.0), além de mais contexto para modelos no aparelho (1.5.2).',
         ],
@@ -2709,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais integrações o Tina lista?',
-            a: 'Home Assistant, Firecrawl, Proxmox e RunPod. A ficha não detalha como cada uma funciona.',
+            a: 'Home Assistant, Firecrawl, Proxmox e Runpod. A ficha não detalha como cada uma funciona.',
           },
         ],
       },
@@ -2793,7 +2793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'تنزيل مجاني مع مشتريات داخل التطبيق: Tina Pro بسعر $1.99 وخيار سنوي بسعر $12.99.',
           'يتصل بـ Ollama وllama.cpp والنماذج على الجهاز؛ وتوليد الصور عبر ComfyUI مع محرر عُقد (node editor).',
-          'تكاملات مدرجة مع Home Assistant وFirecrawl وProxmox وRunPod.',
+          'تكاملات مدرجة مع Home Assistant وFirecrawl وProxmox وRunpod.',
           'يتطلب iOS أو macOS (Apple silicon) أو visionOS بالإصدار 26.0 أو أحدث.',
           'مغلق المصدر؛ وتدرج تسمية الخصوصية بيانات الاستخدام والتشخيص، غير مرتبطة بهويتك.',
           'يجب أن يقبل خادمك اتصالات الشبكة حتى يصل إليه iPhone.',
@@ -2838,7 +2838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الإصدار المراجَع: 1.5.2، وآخر تحديث من المطوّر في 13 نوفمبر 2026 بحسب [صفحة App Store](https://apps.apple.com/us/app/tina-private-local-ai/id6751924571).',
           'السعر: التنزيل مجاني؛ ويُدرج Tina Pro بسعر $1.99 وخيار سنوي بسعر $12.99 كمشتريات داخل التطبيق (المتجر الأمريكي).',
-          'الاتصالات: Ollama وllama.cpp والنماذج على الجهاز وComfyUI، إضافة إلى تكاملات Home Assistant وFirecrawl وProxmox وRunPod.',
+          'الاتصالات: Ollama وllama.cpp والنماذج على الجهاز وComfyUI، إضافة إلى تكاملات Home Assistant وFirecrawl وProxmox وRunpod.',
           'المنصة: آيفون وماك بمعالج Apple silicon وApple Vision Pro، جميعها بالإصدار 26.0 أو أحدث.',
           'الانفتاح: مغلق المصدر؛ ولم يُعثر على مستودع علني ولا موقع للمنتج.',
         ],
@@ -2909,7 +2909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'اختياري: أضف ComfyUI والتكاملات',
-            whyItMatters: 'اربط نسخة ComfyUI لتوليد الصور، وHome Assistant أو Firecrawl أو Proxmox أو RunPod إذا كنت تستخدمها.',
+            whyItMatters: 'اربط نسخة ComfyUI لتوليد الصور، وHome Assistant أو Firecrawl أو Proxmox أو Runpod إذا كنت تستخدمها.',
           },
         ],
       },
@@ -2937,7 +2937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الدردشة مع النماذج اللغوية.** تحدّث مع نماذج يخدمها Ollama أو llama.cpp، أو مع نماذج على الجهاز.',
           '**توليد الصور عبر ComfyUI.** تصف الصفحة دعمًا كاملًا لـ ComfyUI مع محرر عُقد داخل التطبيق.',
           '**الصوت.** يُدرج دعم الصوت وتحويل النص إلى كلام.',
-          '**تكاملات homelab.** تُذكر Home Assistant وFirecrawl وProxmox وRunPod؛ ولا تعطي الصفحة تفاصيل عمّا يستطيع كل تكامل فعله.',
+          '**تكاملات homelab.** تُذكر Home Assistant وFirecrawl وProxmox وRunpod؛ ولا تعطي الصفحة تفاصيل عمّا يستطيع كل تكامل فعله.',
           '**عدة منصات من Apple.** صفحة واحدة تغطي الآيفون وماك وApple Vision Pro.',
           '**إضافات أكتوبر ونوفمبر 2026.** يذكر سجل الإصدارات تكامل خوادم MCP (1.4.0)، وعميل SSH، وساحة تجربة لنماذج القرار، وتنزيل Ollama في الخلفية، ومتصفح Hugging Face محسّن (1.5.0)، وسياقًا أكبر للنماذج على الجهاز (1.5.2).',
         ],
@@ -3101,7 +3101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما التكاملات التي يدرجها Tina؟',
-            a: 'Home Assistant وFirecrawl وProxmox وRunPod. ولا تعطي الصفحة تفاصيل عن كيفية عمل كل منها.',
+            a: 'Home Assistant وFirecrawl وProxmox وRunpod. ولا تعطي الصفحة تفاصيل عن كيفية عمل كل منها.',
           },
         ],
       },
@@ -3185,7 +3185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '앱 내 구매가 있는 무료 다운로드: Tina Pro ￦3,300와 연간 옵션 ￦22,000.',
           'Ollama, llama.cpp, 온디바이스 모델에 연결; 노드 편집기를 갖춘 ComfyUI로 이미지 생성.',
-          'Home Assistant, Firecrawl, Proxmox, RunPod 연동이 표시되어 있음.',
+          'Home Assistant, Firecrawl, Proxmox, Runpod 연동이 표시되어 있음.',
           'iOS, macOS(Apple silicon) 또는 visionOS 26.0 이상 필요.',
           '비공개 소스; 개인정보 보호 라벨에는 사용자와 연결되지 않은 사용 및 진단 데이터가 표시됨.',
           '아이폰이 접속하려면 서버가 네트워크 연결을 허용해야 합니다.',
@@ -3230,7 +3230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '검토한 버전은 1.5.2이며, 개발자의 마지막 업데이트는 2026년 11월 13일입니다([App Store 목록](https://apps.apple.com/kr/app/tina-private-local-ai/id6751924571)).',
           '가격: 내려받기는 무료이며, 한국 스토어에는 Tina Pro ￦3,300와 연간 옵션 ￦22,000가 앱 내 구매로 표시되어 있습니다.',
-          '연결: Ollama, llama.cpp, 온디바이스 모델, ComfyUI와 더불어 Home Assistant, Firecrawl, Proxmox, RunPod 연동.',
+          '연결: Ollama, llama.cpp, 온디바이스 모델, ComfyUI와 더불어 Home Assistant, Firecrawl, Proxmox, Runpod 연동.',
           '플랫폼: 아이폰, Apple silicon Mac, Apple Vision Pro이며 모두 버전 26.0 이상.',
           '개방성: 비공개 소스; 공개 저장소나 제품 사이트를 찾지 못함.',
         ],
@@ -3301,7 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '선택 사항: ComfyUI와 연동 추가하기',
-            whyItMatters: '이미지 생성을 위해 ComfyUI 인스턴스를 연결하고, 사용 중이라면 Home Assistant, Firecrawl, Proxmox, RunPod도 연결하세요.',
+            whyItMatters: '이미지 생성을 위해 ComfyUI 인스턴스를 연결하고, 사용 중이라면 Home Assistant, Firecrawl, Proxmox, Runpod도 연결하세요.',
           },
         ],
       },
@@ -3329,7 +3329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LLM과 채팅.** Ollama나 llama.cpp가 제공하는 모델, 또는 기기 내 모델과 대화할 수 있습니다.',
           '**ComfyUI 이미지 생성.** 목록은 앱 안에서 노드 편집기를 갖춘 ComfyUI를 완전히 지원한다고 설명합니다.',
           '**음성.** 음성 및 텍스트 음성 변환 지원이 표시되어 있습니다.',
-          '**홈랩 연동.** Home Assistant, Firecrawl, Proxmox, RunPod가 명시되어 있으며, 각 연동으로 무엇을 할 수 있는지는 목록에 나와 있지 않습니다.',
+          '**홈랩 연동.** Home Assistant, Firecrawl, Proxmox, Runpod가 명시되어 있으며, 각 연동으로 무엇을 할 수 있는지는 목록에 나와 있지 않습니다.',
           '**여러 Apple 플랫폼.** 하나의 목록이 아이폰, Mac, Apple Vision Pro를 모두 포함합니다.',
           '**2026년 10월과 11월에 추가된 기능.** 버전 기록에는 MCP 서버 연동(1.4.0), SSH 클라이언트, 결정 모델 실험 화면, Ollama 백그라운드 다운로드, 개선된 Hugging Face 탐색기(1.5.0), 더 커진 기기 내 모델 컨텍스트(1.5.2)가 적혀 있습니다.',
         ],
@@ -3493,7 +3493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Tina는 어떤 연동을 표시하나요?',
-            a: 'Home Assistant, Firecrawl, Proxmox, RunPod입니다. 각 연동이 어떻게 작동하는지는 목록에 나와 있지 않습니다.',
+            a: 'Home Assistant, Firecrawl, Proxmox, Runpod입니다. 각 연동이 어떻게 작동하는지는 목록에 나와 있지 않습니다.',
           },
         ],
       },

@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Skip Clore.ai if:**',
           'You need to process personal, client or confidential data',
           'You need a card-billed invoice, a formal SLA or a support contract',
-          'You want one-click managed endpoints. Look at [Vast.ai](/power-local-llm/vast-ai-review) or [RunPod](/power-local-llm/runpod-review) instead',
+          'You want one-click managed endpoints. Look at [Vast.ai](/power-local-llm/vast-ai-review) or [Runpod](/power-local-llm/runpod-review) instead',
         ],
         affiliateLinks: [
           { label: 'Check Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict: Who Should Use Clore.ai',
         content:
-          '**Use Clore.ai if you are comfortable with crypto payments and your LLM work can survive a host going offline.** Its documented fee model is transparent: a 10% base fee on On-Demand orders and 2.5% on Spot orders, with Proof-of-Holding discounts on top. The trade-off is trust. Hosts are independent operators, the docs state that compensation after an outage is not guaranteed, and container data disappears when an order ends.\n\n**Clore.ai is not the right place for private data, regulated workloads or anything that needs a formal service agreement.** For those, use a provider with company-operated infrastructure. For a closer marketplace comparison, read the [Vast.ai review](/power-local-llm/vast-ai-review) and then the [RunPod review](/power-local-llm/runpod-review).',
+          '**Use Clore.ai if you are comfortable with crypto payments and your LLM work can survive a host going offline.** Its documented fee model is transparent: a 10% base fee on On-Demand orders and 2.5% on Spot orders, with Proof-of-Holding discounts on top. The trade-off is trust. Hosts are independent operators, the docs state that compensation after an outage is not guaranteed, and container data disappears when an order ends.\n\n**Clore.ai is not the right place for private data, regulated workloads or anything that needs a formal service agreement.** For those, use a provider with company-operated infrastructure. For a closer marketplace comparison, read the [Vast.ai review](/power-local-llm/vast-ai-review) and then the [Runpod review](/power-local-llm/runpod-review).',
         affiliateLinks: [
           { label: 'Check Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -256,8 +256,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**If the crypto flow or the host trust model is a blocker, these are the closest options.**',
         items: [
           '**Closest marketplace comparison:** [Vast.ai review](/power-local-llm/vast-ai-review), another host-supplied marketplace.',
-          '**Managed pods and serverless:** [RunPod review](/power-local-llm/runpod-review).',
-          '**Price side by side:** [RunPod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing) and [cloud GPU cost per hour](/prompt-bites/cloud-gpu-cost-per-hour).',
+          '**Managed pods and serverless:** [Runpod review](/power-local-llm/runpod-review).',
+          '**Price side by side:** [Runpod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing) and [cloud GPU cost per hour](/prompt-bites/cloud-gpu-cost-per-hour).',
           '**Big 70B models on a budget:** [cheapest way to run a 70B model](/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -295,8 +295,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Best Cloud GPU Providers](/power-local-llm/best-cloud-gpu-providers): the full provider comparison',
           '[Vast.ai Review](/power-local-llm/vast-ai-review): the closest marketplace alternative',
-          '[RunPod Review](/power-local-llm/runpod-review): managed pods and serverless',
-          '[RunPod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Runpod Review](/power-local-llm/runpod-review): managed pods and serverless',
+          '[Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing)',
           '[Cloud GPU Cost per Hour](/prompt-bites/cloud-gpu-cost-per-hour)',
           '[Local LLM Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[How Much VRAM Does a Local LLM Need?](/local-llms/how-much-vram-local-llm)',
@@ -416,7 +416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Clore.ai überspringen, wenn:**',
           'Sie personenbezogene, Kunden- oder vertrauliche Daten verarbeiten müssen',
           'Sie eine per Karte bezahlte Rechnung, ein formales SLA oder einen Supportvertrag brauchen',
-          'Sie verwaltete Endpoints mit einem Klick wollen. Schauen Sie stattdessen auf [Vast.ai](/de/power-local-llm/vast-ai-review) oder [RunPod](/de/power-local-llm/runpod-review)',
+          'Sie verwaltete Endpoints mit einem Klick wollen. Schauen Sie stattdessen auf [Vast.ai](/de/power-local-llm/vast-ai-review) oder [Runpod](/de/power-local-llm/runpod-review)',
         ],
         affiliateLinks: [
           { label: 'Clore.ai prüfen →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -457,7 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit: Für wen sich Clore.ai eignet',
         content:
-          '**Nutzen Sie Clore.ai, wenn Sie mit Krypto-Zahlungen vertraut sind und Ihre LLM-Arbeit den Ausfall eines Hosts verkraftet.** Das dokumentierte Gebührenmodell ist transparent: eine Basisgebühr von 10 % auf On-Demand- und 2,5 % auf Spot-Aufträge, dazu Rabatte durch Proof-of-Holding. Der Preis dafür ist Vertrauen. Hosts sind unabhängige Betreiber, die Doku sagt, dass eine Entschädigung nach einem Ausfall nicht garantiert ist, und Container-Daten verschwinden, wenn ein Auftrag endet.\n\n**Clore.ai ist nicht der richtige Ort für private Daten, regulierte Workloads oder alles, was einen formalen Servicevertrag braucht.** Nutzen Sie dafür einen Anbieter mit unternehmenseigener Infrastruktur. Für einen engeren Marktplatzvergleich lesen Sie das [Vast.ai-Review](/de/power-local-llm/vast-ai-review) und danach das [RunPod-Review](/de/power-local-llm/runpod-review).',
+          '**Nutzen Sie Clore.ai, wenn Sie mit Krypto-Zahlungen vertraut sind und Ihre LLM-Arbeit den Ausfall eines Hosts verkraftet.** Das dokumentierte Gebührenmodell ist transparent: eine Basisgebühr von 10 % auf On-Demand- und 2,5 % auf Spot-Aufträge, dazu Rabatte durch Proof-of-Holding. Der Preis dafür ist Vertrauen. Hosts sind unabhängige Betreiber, die Doku sagt, dass eine Entschädigung nach einem Ausfall nicht garantiert ist, und Container-Daten verschwinden, wenn ein Auftrag endet.\n\n**Clore.ai ist nicht der richtige Ort für private Daten, regulierte Workloads oder alles, was einen formalen Servicevertrag braucht.** Nutzen Sie dafür einen Anbieter mit unternehmenseigener Infrastruktur. Für einen engeren Marktplatzvergleich lesen Sie das [Vast.ai-Review](/de/power-local-llm/vast-ai-review) und danach das [Runpod-Review](/de/power-local-llm/runpod-review).',
         affiliateLinks: [
           { label: 'Clore.ai prüfen →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -584,8 +584,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Wenn der Krypto-Ablauf oder das Host-Vertrauensmodell ein Hindernis ist, sind dies die nächstliegenden Optionen.**',
         items: [
           '**Nächstliegender Marktplatzvergleich:** [Vast.ai-Review](/de/power-local-llm/vast-ai-review), ein weiterer Marktplatz mit von Hosts gestellten GPUs.',
-          '**Verwaltete Pods und Serverless:** [RunPod-Review](/de/power-local-llm/runpod-review).',
-          '**Preise im direkten Vergleich:** [RunPod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing) und [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour).',
+          '**Verwaltete Pods und Serverless:** [Runpod-Review](/de/power-local-llm/runpod-review).',
+          '**Preise im direkten Vergleich:** [Runpod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing) und [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour).',
           '**Große 70B-Modelle mit knappem Budget:** [der günstigste Weg, ein 70B-Modell zu betreiben](/de/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -623,8 +623,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers): der vollständige Anbietervergleich',
           '[Vast.ai-Review](/de/power-local-llm/vast-ai-review): die nächstliegende Marktplatz-Alternative',
-          '[RunPod-Review](/de/power-local-llm/runpod-review): verwaltete Pods und Serverless',
-          '[RunPod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Runpod-Review](/de/power-local-llm/runpod-review): verwaltete Pods und Serverless',
+          '[Runpod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing)',
           '[Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour)',
           '[Kostenrechner für lokale LLMs: Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[Wie viel VRAM braucht ein lokales LLM?](/de/local-llms/how-much-vram-local-llm)',
@@ -744,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Évitez Clore.ai si :**',
           'Vous devez traiter des données personnelles, clients ou confidentielles',
           'Vous avez besoin d\'une facture réglée par carte, d\'un SLA formel ou d\'un contrat de support',
-          'Vous voulez des endpoints gérés en un clic. Regardez plutôt [Vast.ai](/fr/power-local-llm/vast-ai-review) ou [RunPod](/fr/power-local-llm/runpod-review)',
+          'Vous voulez des endpoints gérés en un clic. Regardez plutôt [Vast.ai](/fr/power-local-llm/vast-ai-review) ou [Runpod](/fr/power-local-llm/runpod-review)',
         ],
         affiliateLinks: [
           { label: 'Voir Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict : qui devrait utiliser Clore.ai',
         content:
-          '**Utilisez Clore.ai si vous êtes à l\'aise avec les paiements en crypto et que votre travail LLM peut survivre à la mise hors ligne d\'un hôte.** Son modèle de frais documenté est transparent : des frais de base de 10 % sur les commandes On-Demand et de 2,5 % sur les commandes Spot, avec des remises Proof-of-Holding en sus. Le compromis porte sur la confiance. Les hôtes sont des opérateurs indépendants, la documentation indique qu\'une compensation après une panne n\'est pas garantie, et les données du conteneur disparaissent à la fin d\'une commande.\n\n**Clore.ai n\'est pas l\'endroit pour des données privées, des charges réglementées ou tout ce qui exige un accord de service formel.** Dans ces cas, utilisez un fournisseur doté d\'une infrastructure exploitée par l\'entreprise. Pour une comparaison plus proche entre places de marché, lisez le [test de Vast.ai](/fr/power-local-llm/vast-ai-review), puis le [test de RunPod](/fr/power-local-llm/runpod-review).',
+          '**Utilisez Clore.ai si vous êtes à l\'aise avec les paiements en crypto et que votre travail LLM peut survivre à la mise hors ligne d\'un hôte.** Son modèle de frais documenté est transparent : des frais de base de 10 % sur les commandes On-Demand et de 2,5 % sur les commandes Spot, avec des remises Proof-of-Holding en sus. Le compromis porte sur la confiance. Les hôtes sont des opérateurs indépendants, la documentation indique qu\'une compensation après une panne n\'est pas garantie, et les données du conteneur disparaissent à la fin d\'une commande.\n\n**Clore.ai n\'est pas l\'endroit pour des données privées, des charges réglementées ou tout ce qui exige un accord de service formel.** Dans ces cas, utilisez un fournisseur doté d\'une infrastructure exploitée par l\'entreprise. Pour une comparaison plus proche entre places de marché, lisez le [test de Vast.ai](/fr/power-local-llm/vast-ai-review), puis le [test de Runpod](/fr/power-local-llm/runpod-review).',
         affiliateLinks: [
           { label: 'Voir Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -912,8 +912,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Si le flux crypto ou le modèle de confiance envers les hôtes est bloquant, voici les options les plus proches.**',
         items: [
           '**Comparaison la plus proche entre places de marché :** [test de Vast.ai](/fr/power-local-llm/vast-ai-review), une autre place de marché alimentée par des hôtes.',
-          '**Pods gérés et serverless :** [test de RunPod](/fr/power-local-llm/runpod-review).',
-          '**Prix côte à côte :** [tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) et [coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour).',
+          '**Pods gérés et serverless :** [test de Runpod](/fr/power-local-llm/runpod-review).',
+          '**Prix côte à côte :** [tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) et [coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour).',
           '**Gros modèles 70B à petit budget :** [le moyen le moins cher d\'exécuter un modèle 70B](/fr/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -951,8 +951,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) : le comparatif complet des fournisseurs',
           '[Test de Vast.ai](/fr/power-local-llm/vast-ai-review) : l\'alternative la plus proche en place de marché',
-          '[Test de RunPod](/fr/power-local-llm/runpod-review) : pods gérés et serverless',
-          '[Tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Test de Runpod](/fr/power-local-llm/runpod-review) : pods gérés et serverless',
+          '[Tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing)',
           '[Coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour)',
           '[Calculateur de coûts des LLM locaux : achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[Combien de VRAM pour un LLM local ?](/fr/local-llms/how-much-vram-local-llm)',
@@ -1072,7 +1072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Evita Clore.ai si:**',
           'Necesitas procesar datos personales, de clientes o confidenciales',
           'Necesitas una factura pagada con tarjeta, un SLA formal o un contrato de soporte',
-          'Quieres endpoints gestionados con un clic. Mira mejor [Vast.ai](/es/power-local-llm/vast-ai-review) o [RunPod](/es/power-local-llm/runpod-review)',
+          'Quieres endpoints gestionados con un clic. Mira mejor [Vast.ai](/es/power-local-llm/vast-ai-review) o [Runpod](/es/power-local-llm/runpod-review)',
         ],
         affiliateLinks: [
           { label: 'Consulta Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -1113,7 +1113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto: quién debería usar Clore.ai',
         content:
-          '**Usa Clore.ai si te sientes cómodo con los pagos en cripto y tu trabajo con LLMs puede sobrevivir a que un host se desconecte.** Su modelo de comisiones documentado es transparente: una comisión base del 10% en pedidos On-Demand y del 2,5% en pedidos Spot, con descuentos de Proof-of-Holding encima. La contrapartida es la confianza. Los hosts son operadores independientes, los docs indican que la compensación tras una caída no está garantizada y los datos del contenedor desaparecen al terminar un pedido.\n\n**Clore.ai no es el lugar para datos privados, cargas reguladas ni nada que requiera un acuerdo de servicio formal.** Para eso, usa un proveedor con infraestructura operada por una empresa. Para una comparación de marketplace más cercana, lee el [análisis de Vast.ai](/es/power-local-llm/vast-ai-review) y después el [análisis de RunPod](/es/power-local-llm/runpod-review).',
+          '**Usa Clore.ai si te sientes cómodo con los pagos en cripto y tu trabajo con LLMs puede sobrevivir a que un host se desconecte.** Su modelo de comisiones documentado es transparente: una comisión base del 10% en pedidos On-Demand y del 2,5% en pedidos Spot, con descuentos de Proof-of-Holding encima. La contrapartida es la confianza. Los hosts son operadores independientes, los docs indican que la compensación tras una caída no está garantizada y los datos del contenedor desaparecen al terminar un pedido.\n\n**Clore.ai no es el lugar para datos privados, cargas reguladas ni nada que requiera un acuerdo de servicio formal.** Para eso, usa un proveedor con infraestructura operada por una empresa. Para una comparación de marketplace más cercana, lee el [análisis de Vast.ai](/es/power-local-llm/vast-ai-review) y después el [análisis de Runpod](/es/power-local-llm/runpod-review).',
         affiliateLinks: [
           { label: 'Consulta Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -1240,8 +1240,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Si el flujo en cripto o el modelo de confianza en los hosts es un obstáculo, estas son las opciones más cercanas.**',
         items: [
           '**Comparación de marketplace más cercana:** [análisis de Vast.ai](/es/power-local-llm/vast-ai-review), otro marketplace con GPUs aportadas por hosts.',
-          '**Pods gestionados y serverless:** [análisis de RunPod](/es/power-local-llm/runpod-review).',
-          '**Precios lado a lado:** [precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) y [coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour).',
+          '**Pods gestionados y serverless:** [análisis de Runpod](/es/power-local-llm/runpod-review).',
+          '**Precios lado a lado:** [precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) y [coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour).',
           '**Modelos grandes de 70B con poco presupuesto:** [la forma más barata de ejecutar un modelo de 70B](/es/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -1279,8 +1279,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers): la comparativa completa de proveedores',
           '[Análisis de Vast.ai](/es/power-local-llm/vast-ai-review): la alternativa de marketplace más cercana',
-          '[Análisis de RunPod](/es/power-local-llm/runpod-review): pods gestionados y serverless',
-          '[Precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Análisis de Runpod](/es/power-local-llm/runpod-review): pods gestionados y serverless',
+          '[Precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing)',
           '[Coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour)',
           '[Calculadora de coste de LLM local: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[¿Cuánta VRAM necesita un LLM local?](/es/local-llms/how-much-vram-local-llm)',
@@ -1400,7 +1400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Clore.aiを見送る場合：**',
           '個人データ、顧客データ、機密データを処理する必要がある',
           'カード払いの請求書、正式なSLA、サポート契約が必要',
-          'ワンクリックのマネージドエンドポイントが欲しい。代わりに[Vast.ai](/ja/power-local-llm/vast-ai-review)か[RunPod](/ja/power-local-llm/runpod-review)をご覧ください',
+          'ワンクリックのマネージドエンドポイントが欲しい。代わりに[Vast.ai](/ja/power-local-llm/vast-ai-review)か[Runpod](/ja/power-local-llm/runpod-review)をご覧ください',
         ],
         affiliateLinks: [
           { label: 'Clore.aiを確認 →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総合評価：Clore.aiを使うべき人',
         content:
-          '**暗号資産での支払いに抵抗がなく、LLM作業がホストのオフラインに耐えられるなら、Clore.aiを使う価値があります。** 文書化された手数料モデルは明快で、オンデマンド注文に10%、スポット注文に2.5%の基本手数料がかかり、その上にProof-of-Holdingの割引があります。トレードオフは信頼性です。ホストは独立した運営者で、ドキュメントには障害後の補償は保証されないとあり、注文が終了するとコンテナのデータは消えます。\n\n**Clore.aiは、プライベートなデータ、規制対象のワークロード、正式なサービス契約が必要な用途には適していません。** そうした用途には、会社が運営するインフラのプロバイダーを使ってください。マーケットプレイス同士のより近い比較には、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)を読んでから、[RunPodレビュー](/ja/power-local-llm/runpod-review)をご覧ください。',
+          '**暗号資産での支払いに抵抗がなく、LLM作業がホストのオフラインに耐えられるなら、Clore.aiを使う価値があります。** 文書化された手数料モデルは明快で、オンデマンド注文に10%、スポット注文に2.5%の基本手数料がかかり、その上にProof-of-Holdingの割引があります。トレードオフは信頼性です。ホストは独立した運営者で、ドキュメントには障害後の補償は保証されないとあり、注文が終了するとコンテナのデータは消えます。\n\n**Clore.aiは、プライベートなデータ、規制対象のワークロード、正式なサービス契約が必要な用途には適していません。** そうした用途には、会社が運営するインフラのプロバイダーを使ってください。マーケットプレイス同士のより近い比較には、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)を読んでから、[Runpodレビュー](/ja/power-local-llm/runpod-review)をご覧ください。',
         affiliateLinks: [
           { label: 'Clore.aiを確認 →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -1568,8 +1568,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**暗号資産の流れやホストの信頼モデルが障害になる場合の、最も近い選択肢です。**',
         items: [
           '**最も近いマーケットプレイスの比較：** ホストが提供する別のマーケットプレイスである[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。',
-          '**マネージド型PodとServerless：** [RunPodレビュー](/ja/power-local-llm/runpod-review)。',
-          '**料金を並べて比較：** [RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)と[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)。',
+          '**マネージド型PodとServerless：** [Runpodレビュー](/ja/power-local-llm/runpod-review)。',
+          '**料金を並べて比較：** [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)と[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)。',
           '**大きな70Bモデルを低予算で：** [70Bモデルを動かす最安の方法](/ja/prompt-bites/cheapest-way-to-run-70b-model-locally)。',
         ],
       },
@@ -1607,8 +1607,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)：プロバイダーの総合比較',
           '[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)：最も近いマーケットプレイスの代替',
-          '[RunPodレビュー](/ja/power-local-llm/runpod-review)：マネージド型PodとServerless',
-          '[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Runpodレビュー](/ja/power-local-llm/runpod-review)：マネージド型PodとServerless',
+          '[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)',
           '[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)',
           '[ローカルLLMのコスト計算ツール：購入とレンタル](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[ローカルLLMに必要なVRAMは？](/ja/local-llms/how-much-vram-local-llm)',
@@ -1728,7 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**建议跳过 Clore.ai 的情形：**',
           '你需要处理个人、客户或机密数据',
           '你需要银行卡结算的发票、正式 SLA 或支持合同',
-          '你想要一键式托管端点。请改看 [Vast.ai](/zh/power-local-llm/vast-ai-review) 或 [RunPod](/zh/power-local-llm/runpod-review)',
+          '你想要一键式托管端点。请改看 [Vast.ai](/zh/power-local-llm/vast-ai-review) 或 [Runpod](/zh/power-local-llm/runpod-review)',
         ],
         affiliateLinks: [
           { label: '查看 Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -1769,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论：谁应该使用 Clore.ai',
         content:
-          '**如果你习惯用加密货币付款，并且你的 LLM 工作能承受主机下线，就可以使用 Clore.ai。** 其文档标明的费用模型很透明：按需订单基础手续费 10%，Spot 订单 2.5%，另有持币证明折扣。代价是信任。主机方是独立运营者，文档称停机后不保证补偿，订单结束后容器数据也会消失。\n\n**Clore.ai 不适合存放私密数据、受监管的工作负载，或任何需要正式服务协议的场景。** 这些情况请选择由公司运营基础设施的服务商。要更贴近地比较市场型服务，请阅读 [Vast.ai 评测](/zh/power-local-llm/vast-ai-review)，再读 [RunPod 评测](/zh/power-local-llm/runpod-review)。',
+          '**如果你习惯用加密货币付款，并且你的 LLM 工作能承受主机下线，就可以使用 Clore.ai。** 其文档标明的费用模型很透明：按需订单基础手续费 10%，Spot 订单 2.5%，另有持币证明折扣。代价是信任。主机方是独立运营者，文档称停机后不保证补偿，订单结束后容器数据也会消失。\n\n**Clore.ai 不适合存放私密数据、受监管的工作负载，或任何需要正式服务协议的场景。** 这些情况请选择由公司运营基础设施的服务商。要更贴近地比较市场型服务，请阅读 [Vast.ai 评测](/zh/power-local-llm/vast-ai-review)，再读 [Runpod 评测](/zh/power-local-llm/runpod-review)。',
         affiliateLinks: [
           { label: '查看 Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -1896,8 +1896,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**如果加密货币流程或主机信任模型是障碍，以下是最接近的选项。**',
         items: [
           '**最接近的市场对比：**[Vast.ai 评测](/zh/power-local-llm/vast-ai-review)，同样是由主机方供应的市场。',
-          '**托管 Pod 和 Serverless：**[RunPod 评测](/zh/power-local-llm/runpod-review)。',
-          '**价格并排对比：**[RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)和[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)。',
+          '**托管 Pod 和 Serverless：**[Runpod 评测](/zh/power-local-llm/runpod-review)。',
+          '**价格并排对比：**[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)和[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)。',
           '**低预算运行大型 70B 模型：**[运行 70B 模型最便宜的方式](/zh/prompt-bites/cheapest-way-to-run-70b-model-locally)。',
         ],
       },
@@ -1935,8 +1935,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)：完整的服务商对比',
           '[Vast.ai 评测](/zh/power-local-llm/vast-ai-review)：最接近的市场型替代方案',
-          '[RunPod 评测](/zh/power-local-llm/runpod-review)：托管 Pod 和 Serverless',
-          '[RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Runpod 评测](/zh/power-local-llm/runpod-review)：托管 Pod 和 Serverless',
+          '[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)',
           '[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)',
           '[本地 LLM 成本计算器：自建与租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[本地 LLM 需要多少显存？](/zh/local-llms/how-much-vram-local-llm)',
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Clore.ai를 건너뛰어야 하는 경우:**',
           '개인정보, 고객 데이터, 기밀 데이터를 처리해야 합니다',
           '카드 결제 청구서, 공식 SLA, 지원 계약이 필요합니다',
-          '원클릭 관리형 엔드포인트를 원합니다. 대신 [Vast.ai](/ko/power-local-llm/vast-ai-review)나 [RunPod](/ko/power-local-llm/runpod-review)를 살펴보십시오',
+          '원클릭 관리형 엔드포인트를 원합니다. 대신 [Vast.ai](/ko/power-local-llm/vast-ai-review)나 [Runpod](/ko/power-local-llm/runpod-review)를 살펴보십시오',
         ],
         affiliateLinks: [
           { label: 'Clore.ai 확인 →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -2097,7 +2097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론: Clore.ai를 써야 하는 사람',
         content:
-          '**암호화폐 결제가 편하고 LLM 작업이 호스트의 오프라인 전환을 견딜 수 있다면 Clore.ai를 사용하십시오.** 문서화된 수수료 모델은 투명합니다. 온디맨드 주문에 기본 수수료 10%, 스팟 주문에 2.5%이고, 여기에 Proof-of-Holding 할인이 더해집니다. 대가는 신뢰입니다. 호스트는 독립 운영자이고, 문서에는 장애 후 보상이 보장되지 않는다고 나와 있으며, 주문이 끝나면 컨테이너 데이터가 사라집니다.\n\n**Clore.ai는 개인 데이터, 규제 대상 워크로드, 공식 서비스 계약이 필요한 작업을 맡길 곳이 아닙니다.** 그런 경우에는 회사가 운영하는 인프라의 제공업체를 사용하십시오. 마켓플레이스를 더 가까이 비교하려면 [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)를 읽고 이어서 [RunPod 리뷰](/ko/power-local-llm/runpod-review)를 읽어 보십시오.',
+          '**암호화폐 결제가 편하고 LLM 작업이 호스트의 오프라인 전환을 견딜 수 있다면 Clore.ai를 사용하십시오.** 문서화된 수수료 모델은 투명합니다. 온디맨드 주문에 기본 수수료 10%, 스팟 주문에 2.5%이고, 여기에 Proof-of-Holding 할인이 더해집니다. 대가는 신뢰입니다. 호스트는 독립 운영자이고, 문서에는 장애 후 보상이 보장되지 않는다고 나와 있으며, 주문이 끝나면 컨테이너 데이터가 사라집니다.\n\n**Clore.ai는 개인 데이터, 규제 대상 워크로드, 공식 서비스 계약이 필요한 작업을 맡길 곳이 아닙니다.** 그런 경우에는 회사가 운영하는 인프라의 제공업체를 사용하십시오. 마켓플레이스를 더 가까이 비교하려면 [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)를 읽고 이어서 [Runpod 리뷰](/ko/power-local-llm/runpod-review)를 읽어 보십시오.',
         affiliateLinks: [
           { label: 'Clore.ai 확인 →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -2224,8 +2224,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**암호화폐 결제 흐름이나 호스트 신뢰 모델이 걸림돌이라면, 가장 가까운 선택지는 다음과 같습니다.**',
         items: [
           '**가장 가까운 마켓플레이스 비교:** 호스트가 제공하는 또 다른 마켓플레이스인 [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).',
-          '**관리형 Pod와 Serverless:** [RunPod 리뷰](/ko/power-local-llm/runpod-review).',
-          '**가격 나란히 비교:** [RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)와 [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour).',
+          '**관리형 Pod와 Serverless:** [Runpod 리뷰](/ko/power-local-llm/runpod-review).',
+          '**가격 나란히 비교:** [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)와 [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour).',
           '**예산으로 큰 70B 모델 실행:** [70B 모델을 가장 저렴하게 실행하는 방법](/ko/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -2263,8 +2263,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers): 전체 제공업체 비교',
           '[Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review): 가장 가까운 마켓플레이스 대안',
-          '[RunPod 리뷰](/ko/power-local-llm/runpod-review): 관리형 Pod와 Serverless',
-          '[RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Runpod 리뷰](/ko/power-local-llm/runpod-review): 관리형 Pod와 Serverless',
+          '[Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)',
           '[클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour)',
           '[로컬 LLM 비용 계산기: 구매 vs 대여](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/local-llms/how-much-vram-local-llm)',
@@ -2384,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Evite a Clore.ai se:**',
           'Você precisa processar dados pessoais, de clientes ou confidenciais',
           'Você precisa de fatura com cobrança no cartão, de um SLA formal ou de um contrato de suporte',
-          'Você quer endpoints gerenciados com um clique. Veja a [Vast.ai](/pt/power-local-llm/vast-ai-review) ou a [RunPod](/pt/power-local-llm/runpod-review)',
+          'Você quer endpoints gerenciados com um clique. Veja a [Vast.ai](/pt/power-local-llm/vast-ai-review) ou a [Runpod](/pt/power-local-llm/runpod-review)',
         ],
         affiliateLinks: [
           { label: 'Conhecer a Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -2425,7 +2425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito: Quem Deve Usar a Clore.ai',
         content:
-          '**Use a Clore.ai se você se sente à vontade com pagamentos em cripto e seu trabalho com LLMs consegue sobreviver a um host que sai do ar.** O modelo de taxas documentado é transparente: uma taxa-base de 10% em pedidos On-Demand e 2,5% em pedidos Spot, com descontos do Proof-of-Holding por cima. O custo da troca é a confiança. Os hosts são operadores independentes, a documentação afirma que a compensação após uma queda não é garantida, e os dados do contêiner desaparecem quando um pedido termina.\n\n**A Clore.ai não é o lugar para dados privados, cargas regulamentadas ou qualquer coisa que exija um contrato de serviço formal.** Para esses casos, use um provedor com infraestrutura operada pela própria empresa. Para uma comparação mais próxima entre marketplaces, leia a [análise da Vast.ai](/pt/power-local-llm/vast-ai-review) e depois a [análise da RunPod](/pt/power-local-llm/runpod-review).',
+          '**Use a Clore.ai se você se sente à vontade com pagamentos em cripto e seu trabalho com LLMs consegue sobreviver a um host que sai do ar.** O modelo de taxas documentado é transparente: uma taxa-base de 10% em pedidos On-Demand e 2,5% em pedidos Spot, com descontos do Proof-of-Holding por cima. O custo da troca é a confiança. Os hosts são operadores independentes, a documentação afirma que a compensação após uma queda não é garantida, e os dados do contêiner desaparecem quando um pedido termina.\n\n**A Clore.ai não é o lugar para dados privados, cargas regulamentadas ou qualquer coisa que exija um contrato de serviço formal.** Para esses casos, use um provedor com infraestrutura operada pela própria empresa. Para uma comparação mais próxima entre marketplaces, leia a [análise da Vast.ai](/pt/power-local-llm/vast-ai-review) e depois a [análise da Runpod](/pt/power-local-llm/runpod-review).',
         affiliateLinks: [
           { label: 'Conhecer a Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -2552,8 +2552,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Se o fluxo em cripto ou o modelo de confiança nos hosts for um impedimento, estas são as opções mais próximas.**',
         items: [
           '**Comparação mais próxima de marketplace:** [análise da Vast.ai](/pt/power-local-llm/vast-ai-review), outro marketplace com GPUs fornecidas por hosts.',
-          '**Pods gerenciados e serverless:** [análise da RunPod](/pt/power-local-llm/runpod-review).',
-          '**Preços lado a lado:** [preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) e [custo de GPU na nuvem por hora](/pt/prompt-bites/cloud-gpu-cost-per-hour).',
+          '**Pods gerenciados e serverless:** [análise da Runpod](/pt/power-local-llm/runpod-review).',
+          '**Preços lado a lado:** [preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) e [custo de GPU na nuvem por hora](/pt/prompt-bites/cloud-gpu-cost-per-hour).',
           '**Modelos grandes de 70B com orçamento limitado:** [o jeito mais barato de rodar um modelo de 70B](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -2591,8 +2591,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Melhores Provedores de GPU na Nuvem](/pt/power-local-llm/best-cloud-gpu-providers): a comparação completa de provedores',
           '[Análise da Vast.ai](/pt/power-local-llm/vast-ai-review): a alternativa de marketplace mais próxima',
-          '[Análise da RunPod](/pt/power-local-llm/runpod-review): pods gerenciados e serverless',
-          '[Preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing)',
+          '[Análise da Runpod](/pt/power-local-llm/runpod-review): pods gerenciados e serverless',
+          '[Preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing)',
           '[Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour)',
           '[Calculadora de Custo de LLM Local: Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[Quanta VRAM um LLM Local Precisa?](/pt/local-llms/how-much-vram-local-llm)',
@@ -2712,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تخطَّ Clore.ai إذا:**',
           'كنت تحتاج إلى معالجة بيانات شخصية أو بيانات عملاء أو بيانات سرية',
           'كنت تحتاج فاتورة بالبطاقة أو اتفاقية مستوى خدمة رسمية أو عقد دعم',
-          'كنت تريد نقاط نهاية مُدارة بنقرة واحدة. انظر إلى [Vast.ai](/ar/power-local-llm/vast-ai-review) أو [RunPod](/ar/power-local-llm/runpod-review) بدلًا من ذلك',
+          'كنت تريد نقاط نهاية مُدارة بنقرة واحدة. انظر إلى [Vast.ai](/ar/power-local-llm/vast-ai-review) أو [Runpod](/ar/power-local-llm/runpod-review) بدلًا من ذلك',
         ],
         affiliateLinks: [
           { label: 'تحقق من Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
@@ -2753,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم: لمن تناسب Clore.ai',
         content:
-          '**استخدم Clore.ai إذا كنت مرتاحًا للدفع بالعملات المشفرة وكان عملك في LLM يحتمل انقطاع مضيف.** نموذج رسومها الموثق شفاف: رسم أساسي 10% على طلبات On-Demand و2.5% على طلبات Spot، مع خصومات Proof-of-Holding فوق ذلك. المقايضة هي الثقة. فالمضيفون مشغّلون مستقلون، وتنص الوثائق على أن التعويض بعد الانقطاع غير مضمون، وتختفي بيانات الحاوية عند انتهاء الطلب.\n\n**Clore.ai ليست المكان المناسب للبيانات الخاصة أو الأعمال الخاضعة للتنظيم أو أي شيء يحتاج اتفاقية خدمة رسمية.** لهذه الحالات استخدم مزودًا ببنية تحتية تشغّلها شركة. وللمقارنة الأقرب بين الأسواق، اقرأ [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review) ثم [مراجعة RunPod](/ar/power-local-llm/runpod-review).',
+          '**استخدم Clore.ai إذا كنت مرتاحًا للدفع بالعملات المشفرة وكان عملك في LLM يحتمل انقطاع مضيف.** نموذج رسومها الموثق شفاف: رسم أساسي 10% على طلبات On-Demand و2.5% على طلبات Spot، مع خصومات Proof-of-Holding فوق ذلك. المقايضة هي الثقة. فالمضيفون مشغّلون مستقلون، وتنص الوثائق على أن التعويض بعد الانقطاع غير مضمون، وتختفي بيانات الحاوية عند انتهاء الطلب.\n\n**Clore.ai ليست المكان المناسب للبيانات الخاصة أو الأعمال الخاضعة للتنظيم أو أي شيء يحتاج اتفاقية خدمة رسمية.** لهذه الحالات استخدم مزودًا ببنية تحتية تشغّلها شركة. وللمقارنة الأقرب بين الأسواق، اقرأ [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review) ثم [مراجعة Runpod](/ar/power-local-llm/runpod-review).',
         affiliateLinks: [
           { label: 'تحقق من Clore.ai →', url: 'https://clore.ai/', productName: 'Clore.ai GPU marketplace', productCategory: 'GPU Cloud' },
         ],
@@ -2880,8 +2880,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**إذا كان مسار العملات المشفرة أو نموذج الثقة بالمضيفين عائقًا، فهذه أقرب الخيارات.**',
         items: [
           '**أقرب مقارنة بين الأسواق:** [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)، وهي سوق آخر يوفر المضيفون فيه وحدات GPU.',
-          '**Pods مُدارة وServerless:** [مراجعة RunPod](/ar/power-local-llm/runpod-review).',
-          '**الأسعار جنبًا إلى جنب:** [مقارنة أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) و[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour).',
+          '**Pods مُدارة وServerless:** [مراجعة Runpod](/ar/power-local-llm/runpod-review).',
+          '**الأسعار جنبًا إلى جنب:** [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) و[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour).',
           '**نماذج 70B الكبيرة بميزانية محدودة:** [أرخص طريقة لتشغيل نموذج 70B](/ar/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -2919,8 +2919,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers): المقارنة الكاملة بين المزودين',
           '[مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review): أقرب بديل من الأسواق',
-          '[مراجعة RunPod](/ar/power-local-llm/runpod-review): Pods مُدارة وServerless',
-          '[مقارنة أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing)',
+          '[مراجعة Runpod](/ar/power-local-llm/runpod-review): Pods مُدارة وServerless',
+          '[مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing)',
           '[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour)',
           '[حاسبة تكلفة LLM المحلي: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
           '[كم VRAM يحتاج نموذج LLM محلي؟](/ar/local-llms/how-much-vram-local-llm)',

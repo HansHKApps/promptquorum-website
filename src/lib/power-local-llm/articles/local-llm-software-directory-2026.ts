@@ -107,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. Local LLM Runtimes & Inference Engines',
         itemHeadings: true,
         content:
-          '**A runtime is the engine that loads model weights into memory and turns prompts into tokens.** It is the first decision in a local-LLM stack and the one that constrains everything above it — every desktop app, web UI, and coding harness ultimately calls a runtime. Ollama dominates user-facing share in 2026 because it ships an OpenAI-compatible API and a one-command install; llama.cpp is the C++ engine underneath most of the others; vLLM is the right pick when you need to serve concurrent users on a real GPU. To rent a GPU instead of running a runtime on your own hardware, see the [cloud GPU providers](/power-local-llm/best-cloud-gpu-providers); the [RunPod GPU cloud review](/power-local-llm/runpod-review), [Vast.ai marketplace review](/power-local-llm/vast-ai-review) and [Clore.ai marketplace review](/power-local-llm/clore-ai-review) cover three of them. To call hosted models through an API instead of running them yourself, the [Novita AI review](/power-local-llm/novita-ai-review) covers one provider.',
+          '**A runtime is the engine that loads model weights into memory and turns prompts into tokens.** It is the first decision in a local-LLM stack and the one that constrains everything above it — every desktop app, web UI, and coding harness ultimately calls a runtime. Ollama dominates user-facing share in 2026 because it ships an OpenAI-compatible API and a one-command install; llama.cpp is the C++ engine underneath most of the others; vLLM is the right pick when you need to serve concurrent users on a real GPU. To rent a GPU instead of running a runtime on your own hardware, see the [cloud GPU providers](/power-local-llm/best-cloud-gpu-providers); the [Runpod GPU cloud review](/power-local-llm/runpod-review), [Vast.ai marketplace review](/power-local-llm/vast-ai-review) and [Clore.ai marketplace review](/power-local-llm/clore-ai-review) cover three of them. To call hosted models through an API instead of running them yourself, the [Novita AI review](/power-local-llm/novita-ai-review) covers one provider.',
         columns: ['Tool', 'Link', 'Description', 'License', 'Stars'],
         rows: [
           { 'Tool': '**Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Description': 'Easiest overall — one-command install, OpenAI-compatible API, huge model library', 'License': 'MIT' },
@@ -133,10 +133,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'Check RunPod pricing and sign up',
+            label: 'Check Runpod pricing and sign up',
           },
           {
             url: 'https://vast.ai/',
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Haystack Review: deepset\'s RAG Framework vs. LangChain and LlamaIndex](/power-local-llm/haystack-deepset-rag-framework-review) — a code-first Python framework with explicit Pipeline/Component architecture, for production search and RAG.',
           '[Dify Review: Open-Source LLMOps Platform](/power-local-llm/dify-ai-workflow-builder-review) — an all-in-one workflow builder, RAG pipeline, and agent framework, and how its license differs from plain Apache 2.0.',
           '[Open Interpreter Review 2026: Same Name, Rust Core, New License](/power-local-llm/open-interpreter-review) — the Rust rewrite, Codex fork, and Apache 2.0 switch behind the tool listed above.',
-          '[cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) — providers compared, with individual reviews: [RunPod GPU cloud review](/power-local-llm/runpod-review), [Vast.ai marketplace review](/power-local-llm/vast-ai-review), [Clore.ai marketplace review](/power-local-llm/clore-ai-review).',
+          '[cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) — providers compared, with individual reviews: [Runpod GPU cloud review](/power-local-llm/runpod-review), [Vast.ai marketplace review](/power-local-llm/vast-ai-review), [Clore.ai marketplace review](/power-local-llm/clore-ai-review).',
           '[Novita AI review](/power-local-llm/novita-ai-review) — hosted model API provider reviewed',
         ],
       },
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. Lokale LLM-Laufzeitumgebungen & Inferenz-Engines',
         itemHeadings: true,
         content:
-          '**Eine Laufzeitumgebung ist die Engine, die Modellgewichte in den Speicher lädt und Eingaben in Token umwandelt.** Sie ist die erste Entscheidung in einem lokalen LLM-Stack und schränkt alles darüber ein — jede Desktop-App, jedes Web-UI und jede Coding-Integration ruft letztlich eine Laufzeitumgebung auf. Ollama dominiert 2026 den nutzerseitigen Marktanteil, weil es eine OpenAI-kompatible API und eine Ein-Befehl-Installation mitbringt; llama.cpp ist die C++-Engine unter den meisten anderen Tools; vLLM ist die richtige Wahl, wenn Sie gleichzeitige Anfragen mehrerer Nutzer auf einer echten GPU bedienen müssen. Wer eine GPU lieber mietet, statt eine Runtime auf eigener Hardware zu betreiben, findet bei den [Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) eine Übersicht; der [RunPod-GPU-Cloud-Test](/de/power-local-llm/runpod-review), der [Vast.ai-Marktplatz-Test](/de/power-local-llm/vast-ai-review) und der [Clore.ai-Marktplatz-Test](/de/power-local-llm/clore-ai-review) stellen drei davon im Detail vor. Wer gehostete Modelle lieber per API aufruft, statt sie selbst zu betreiben, findet im [Novita-AI-Test](/de/power-local-llm/novita-ai-review) einen Anbieter im Detail.',
+          '**Eine Laufzeitumgebung ist die Engine, die Modellgewichte in den Speicher lädt und Eingaben in Token umwandelt.** Sie ist die erste Entscheidung in einem lokalen LLM-Stack und schränkt alles darüber ein — jede Desktop-App, jedes Web-UI und jede Coding-Integration ruft letztlich eine Laufzeitumgebung auf. Ollama dominiert 2026 den nutzerseitigen Marktanteil, weil es eine OpenAI-kompatible API und eine Ein-Befehl-Installation mitbringt; llama.cpp ist die C++-Engine unter den meisten anderen Tools; vLLM ist die richtige Wahl, wenn Sie gleichzeitige Anfragen mehrerer Nutzer auf einer echten GPU bedienen müssen. Wer eine GPU lieber mietet, statt eine Runtime auf eigener Hardware zu betreiben, findet bei den [Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) eine Übersicht; der [Runpod-GPU-Cloud-Test](/de/power-local-llm/runpod-review), der [Vast.ai-Marktplatz-Test](/de/power-local-llm/vast-ai-review) und der [Clore.ai-Marktplatz-Test](/de/power-local-llm/clore-ai-review) stellen drei davon im Detail vor. Wer gehostete Modelle lieber per API aufruft, statt sie selbst zu betreiben, findet im [Novita-AI-Test](/de/power-local-llm/novita-ai-review) einen Anbieter im Detail.',
         columns: ['Tool', 'Link', 'Beschreibung', 'Lizenz', 'Sterne'],
         rows: [
           { 'Tool': '**Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Beschreibung': 'Einfachster Einstieg — Ein-Befehl-Installation, OpenAI-kompatible API, umfangreiche Modellbibliothek', 'Lizenz': 'MIT' },
@@ -745,10 +745,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'RunPod-Preise prüfen und registrieren',
+            label: 'Runpod-Preise prüfen und registrieren',
           },
           {
             url: 'https://vast.ai/',
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Dify im Test: Open-Source-LLMOps-Plattform](/de/power-local-llm/dify-ai-workflow-builder-review) — Workflow-Builder, RAG-Pipeline und Agenten-Framework in einem, plus wie sich die Lizenz von reinem Apache 2.0 unterscheidet.',
           '[txtai im Test 2026: Vektordatenbank ohne separaten Server](/de/power-local-llm/txtai-embedded-vector-database-review) — eine Ein-Paket-Alternative zu Vektordatenbank plus separatem RAG-Framework.',
           '[Open Interpreter 2026 im Test: Rust-Kern statt Python, Apache statt AGPL](/de/power-local-llm/open-interpreter-review) — die Rust-Neuschreibung, der Codex-Fork und der Wechsel zu Apache 2.0 hinter dem oben gelisteten Tool.',
-          '[Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — Anbieter im Vergleich, mit Einzeltests: [RunPod-GPU-Cloud-Test](/de/power-local-llm/runpod-review), [Vast.ai-Marktplatz-Test](/de/power-local-llm/vast-ai-review), [Clore.ai-Marktplatz-Test](/de/power-local-llm/clore-ai-review).',
+          '[Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — Anbieter im Vergleich, mit Einzeltests: [Runpod-GPU-Cloud-Test](/de/power-local-llm/runpod-review), [Vast.ai-Marktplatz-Test](/de/power-local-llm/vast-ai-review), [Clore.ai-Marktplatz-Test](/de/power-local-llm/clore-ai-review).',
           '[Novita-AI-Test](/de/power-local-llm/novita-ai-review) — gehosteter Modell-API-Anbieter im Test',
         ],
       },
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. Runtimes & moteurs d\'inférence LLM locaux',
         itemHeadings: true,
         content:
-          '**Un runtime est le moteur qui charge les poids du modèle en mémoire et transforme les invites en tokens.** C\'est le premier choix d\'une stack LLM locale et celui qui conditionne tout ce qui se trouve au-dessus. Ollama domine la part de marché en 2026 grâce à son API compatible OpenAI et son installation en une commande ; llama.cpp est le moteur C++ sous-jacent à la plupart des autres outils ; vLLM est le choix pour les déploiements à accès concurrent sur GPU. Pour louer un GPU plutôt que de faire tourner un runtime sur son propre matériel, consultez les [fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) ; le [test du cloud GPU RunPod](/fr/power-local-llm/runpod-review), le [test de la place de marché Vast.ai](/fr/power-local-llm/vast-ai-review) et le [test de la place de marché Clore.ai](/fr/power-local-llm/clore-ai-review) en détaillent trois. Pour appeler des modèles hébergés via une API plutôt que de les exécuter soi-même, l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review) détaille un fournisseur.',
+          '**Un runtime est le moteur qui charge les poids du modèle en mémoire et transforme les invites en tokens.** C\'est le premier choix d\'une stack LLM locale et celui qui conditionne tout ce qui se trouve au-dessus. Ollama domine la part de marché en 2026 grâce à son API compatible OpenAI et son installation en une commande ; llama.cpp est le moteur C++ sous-jacent à la plupart des autres outils ; vLLM est le choix pour les déploiements à accès concurrent sur GPU. Pour louer un GPU plutôt que de faire tourner un runtime sur son propre matériel, consultez les [fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) ; le [test du cloud GPU Runpod](/fr/power-local-llm/runpod-review), le [test de la place de marché Vast.ai](/fr/power-local-llm/vast-ai-review) et le [test de la place de marché Clore.ai](/fr/power-local-llm/clore-ai-review) en détaillent trois. Pour appeler des modèles hébergés via une API plutôt que de les exécuter soi-même, l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review) détaille un fournisseur.',
         columns: ['Tool', 'Link', 'Description', 'Licence', 'Étoiles'],
         rows: [
           { 'Tool': '**Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Description': 'Le plus simple — installation en une commande, API compatible OpenAI, vaste bibliothèque de modèles', 'Licence': 'MIT' },
@@ -1360,10 +1360,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'Vérifier les tarifs RunPod et s\'inscrire',
+            label: 'Vérifier les tarifs Runpod et s\'inscrire',
           },
           {
             url: 'https://vast.ai/',
@@ -1837,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis Dify : plateforme LLMOps open source](/fr/power-local-llm/dify-ai-workflow-builder-review) — constructeur de workflows, pipeline RAG et framework d\'agents réunis, et en quoi sa licence diffère d\'Apache 2.0 pur.',
           '[txtai : la base vectorielle embarquée, sans serveur à déployer (2026)](/fr/power-local-llm/txtai-embedded-vector-database-review) — une alternative en un seul paquet à une base vectorielle plus un framework RAG séparé.',
           '[Open Interpreter en 2026 : agent de code Rust pour modèles ouverts](/fr/power-local-llm/open-interpreter-review) — la réécriture en Rust, le fork de Codex et le passage à Apache 2.0 derrière l\'outil listé ci-dessus.',
-          '[fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — fournisseurs comparés, avec des tests individuels : [test du cloud GPU RunPod](/fr/power-local-llm/runpod-review), [test de la place de marché Vast.ai](/fr/power-local-llm/vast-ai-review), [test de la place de marché Clore.ai](/fr/power-local-llm/clore-ai-review).',
+          '[fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — fournisseurs comparés, avec des tests individuels : [test du cloud GPU Runpod](/fr/power-local-llm/runpod-review), [test de la place de marché Vast.ai](/fr/power-local-llm/vast-ai-review), [test de la place de marché Clore.ai](/fr/power-local-llm/clore-ai-review).',
           '[avis sur Novita AI](/fr/power-local-llm/novita-ai-review) — fournisseur d\'API de modèles hébergés testé',
         ],
       },
@@ -1940,7 +1940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. ローカルLLMランタイム & 推論エンジン',
         itemHeadings: true,
         content:
-          '**ランタイムはモデルの重みをメモリに読み込み、プロンプトをトークンに変換するエンジンです。** ローカルLLMスタックの最初の選択肢であり、その上のすべて（デスクトップアプリ、Web UI、コーディング統合）を制約します。Ollamaは2026年にOpenAI互換APIとワンコマンドインストールでユーザーシェアを獲得しています。llama.cppは他の多くのツールの基盤C++エンジン。vLLMはGPU上で複数ユーザーの同時リクエストを処理する場合の選択肢です。 自前のハードウェアでランタイムを動かす代わりにGPUを借りたい場合は、[クラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)をご覧ください。[RunPod GPUクラウドのレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiマーケットプレイスのレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiマーケットプレイスのレビュー](/ja/power-local-llm/clore-ai-review)ではそのうち3つを詳しく紹介しています。 モデルを自分で動かす代わりにAPI経由でホスト型モデルを呼び出したい場合は、[Novita AIレビュー](/ja/power-local-llm/novita-ai-review)で1社を詳しく紹介しています。',
+          '**ランタイムはモデルの重みをメモリに読み込み、プロンプトをトークンに変換するエンジンです。** ローカルLLMスタックの最初の選択肢であり、その上のすべて（デスクトップアプリ、Web UI、コーディング統合）を制約します。Ollamaは2026年にOpenAI互換APIとワンコマンドインストールでユーザーシェアを獲得しています。llama.cppは他の多くのツールの基盤C++エンジン。vLLMはGPU上で複数ユーザーの同時リクエストを処理する場合の選択肢です。 自前のハードウェアでランタイムを動かす代わりにGPUを借りたい場合は、[クラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)をご覧ください。[Runpod GPUクラウドのレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiマーケットプレイスのレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiマーケットプレイスのレビュー](/ja/power-local-llm/clore-ai-review)ではそのうち3つを詳しく紹介しています。 モデルを自分で動かす代わりにAPI経由でホスト型モデルを呼び出したい場合は、[Novita AIレビュー](/ja/power-local-llm/novita-ai-review)で1社を詳しく紹介しています。',
         columns: ['Tool', 'Link', '概要', 'ライセンス', 'スター'],
         rows: [
           { 'Tool': '**Ollama**', 'Link': '[ollama.com](https://ollama.com)', '概要': '最も簡単 — ワンコマンドインストール、OpenAI互換API、豊富なモデルライブラリ', 'ライセンス': 'MIT' },
@@ -1966,10 +1966,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'RunPodの料金を確認して登録する',
+            label: 'Runpodの料金を確認して登録する',
           },
           {
             url: 'https://vast.ai/',
@@ -2445,7 +2445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Dify レビュー：OSSのLLMOpsプラットフォーム](/ja/power-local-llm/dify-ai-workflow-builder-review) — ワークフロービルダー、RAGパイプライン、エージェントフレームワークを統合し、ライセンスが純粋なApache 2.0とどう違うかを解説。',
           '[txtai比較2026:サーバー不要の組み込みベクトルDB](/ja/power-local-llm/txtai-embedded-vector-database-review) — ベクトルデータベースと別のRAGフレームワークの代わりになる1パッケージの選択肢。',
           '[Open Interpreterレビュー2026:Kimi K3対応のRustコーディングエージェント](/ja/power-local-llm/open-interpreter-review) — 上記ツールの背景にあるRust書き直し、Codexフォーク、Apache 2.0への移行を解説。',
-          '[クラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — プロバイダーを比較。個別レビュー：[RunPod GPUクラウドのレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiマーケットプレイスのレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiマーケットプレイスのレビュー](/ja/power-local-llm/clore-ai-review)。',
+          '[クラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — プロバイダーを比較。個別レビュー：[Runpod GPUクラウドのレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiマーケットプレイスのレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiマーケットプレイスのレビュー](/ja/power-local-llm/clore-ai-review)。',
           '[Novita AIレビュー](/ja/power-local-llm/novita-ai-review) — ホスト型モデルAPIプロバイダーのレビュー',
         ],
       },
@@ -2548,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. 本地LLM运行时与推理引擎',
         itemHeadings: true,
         content:
-          '**运行时是将模型权重加载到内存、将提示词转换为token的核心引擎。**它是本地LLM技术栈的第一个决策，也制约着上层所有组件——每个桌面应用、Web界面和编程助手最终都会调用某个运行时。Ollama在2026年主导用户侧份额，原因在于它提供OpenAI兼容API并支持一条命令安装；llama.cpp是大多数其他工具底层的C++引擎；vLLM是在真实GPU上为多用户提供并发服务的首选。 如果想租用GPU,而不是在自己的硬件上运行运行时,请参阅[云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers);[RunPod GPU云评测](/zh/power-local-llm/runpod-review)、[Vast.ai市场评测](/zh/power-local-llm/vast-ai-review)和[Clore.ai市场评测](/zh/power-local-llm/clore-ai-review)详细介绍了其中三家。 如果想通过API调用托管模型，而不是自己运行，请参阅[Novita AI评测](/zh/power-local-llm/novita-ai-review)，其中详细介绍了一家提供商。',
+          '**运行时是将模型权重加载到内存、将提示词转换为token的核心引擎。**它是本地LLM技术栈的第一个决策，也制约着上层所有组件——每个桌面应用、Web界面和编程助手最终都会调用某个运行时。Ollama在2026年主导用户侧份额，原因在于它提供OpenAI兼容API并支持一条命令安装；llama.cpp是大多数其他工具底层的C++引擎；vLLM是在真实GPU上为多用户提供并发服务的首选。 如果想租用GPU,而不是在自己的硬件上运行运行时,请参阅[云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers);[Runpod GPU云评测](/zh/power-local-llm/runpod-review)、[Vast.ai市场评测](/zh/power-local-llm/vast-ai-review)和[Clore.ai市场评测](/zh/power-local-llm/clore-ai-review)详细介绍了其中三家。 如果想通过API调用托管模型，而不是自己运行，请参阅[Novita AI评测](/zh/power-local-llm/novita-ai-review)，其中详细介绍了一家提供商。',
         columns: ['Tool', 'Link', '描述', '许可证', '星标'],
         rows: [
           { 'Tool': '**Ollama**', 'Link': '[ollama.com](https://ollama.com)', '描述': '整体最易上手——一条命令安装，OpenAI兼容API，庞大的模型库', '许可证': 'MIT' },
@@ -2574,10 +2574,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: '查看RunPod价格并注册',
+            label: '查看Runpod价格并注册',
           },
           {
             url: 'https://vast.ai/',
@@ -3053,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Dify 评测：开源 LLMOps 平台](/zh/power-local-llm/dify-ai-workflow-builder-review) — 集工作流构建器、RAG 流水线和智能体框架于一体，以及其许可证与纯 Apache 2.0 的区别。',
           '[txtai 2026评测:无需服务器的嵌入式向量数据库](/zh/power-local-llm/txtai-embedded-vector-database-review) — 替代向量数据库加独立RAG框架组合的单包方案。',
           '[Open Interpreter 2026款评测:面向开源模型的Rust编码代理](/zh/power-local-llm/open-interpreter-review) — 上述工具背后的Rust重写、Codex分叉与Apache 2.0许可证变更。',
-          '[云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers) — 提供商对比,另有单独评测:[RunPod GPU云评测](/zh/power-local-llm/runpod-review)、[Vast.ai市场评测](/zh/power-local-llm/vast-ai-review)、[Clore.ai市场评测](/zh/power-local-llm/clore-ai-review)。',
+          '[云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers) — 提供商对比,另有单独评测:[Runpod GPU云评测](/zh/power-local-llm/runpod-review)、[Vast.ai市场评测](/zh/power-local-llm/vast-ai-review)、[Clore.ai市场评测](/zh/power-local-llm/clore-ai-review)。',
           '[Novita AI评测](/zh/power-local-llm/novita-ai-review) — 托管模型API提供商评测',
         ],
       },
@@ -3156,7 +3156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. Runtimes y motores de inferencia LLM local',
         itemHeadings: true,
         content:
-          '**Un runtime es el motor que carga los pesos del modelo en memoria y convierte prompts en tokens.** Es la primera decisión en un stack LLM local y la que condiciona todo lo que está por encima — cada app de escritorio, interfaz web y asistente de código llama en última instancia a un runtime. Ollama domina la cuota de mercado orientada al usuario en 2026 porque incluye una API compatible con OpenAI y una instalación de un solo comando; llama.cpp es el motor C++ que subyace a la mayoría de las otras herramientas; vLLM es la opción adecuada cuando necesitas atender usuarios concurrentes en una GPU real. Para alquilar una GPU en lugar de ejecutar un runtime en tu propio hardware, consulta los [proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers); la [reseña de la nube de GPU RunPod](/es/power-local-llm/runpod-review), la [reseña del marketplace Vast.ai](/es/power-local-llm/vast-ai-review) y la [reseña del marketplace Clore.ai](/es/power-local-llm/clore-ai-review) cubren tres de ellos. Para llamar a modelos alojados mediante una API en lugar de ejecutarlos tú mismo, la [reseña de Novita AI](/es/power-local-llm/novita-ai-review) detalla un proveedor.',
+          '**Un runtime es el motor que carga los pesos del modelo en memoria y convierte prompts en tokens.** Es la primera decisión en un stack LLM local y la que condiciona todo lo que está por encima — cada app de escritorio, interfaz web y asistente de código llama en última instancia a un runtime. Ollama domina la cuota de mercado orientada al usuario en 2026 porque incluye una API compatible con OpenAI y una instalación de un solo comando; llama.cpp es el motor C++ que subyace a la mayoría de las otras herramientas; vLLM es la opción adecuada cuando necesitas atender usuarios concurrentes en una GPU real. Para alquilar una GPU en lugar de ejecutar un runtime en tu propio hardware, consulta los [proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers); la [reseña de la nube de GPU Runpod](/es/power-local-llm/runpod-review), la [reseña del marketplace Vast.ai](/es/power-local-llm/vast-ai-review) y la [reseña del marketplace Clore.ai](/es/power-local-llm/clore-ai-review) cubren tres de ellos. Para llamar a modelos alojados mediante una API en lugar de ejecutarlos tú mismo, la [reseña de Novita AI](/es/power-local-llm/novita-ai-review) detalla un proveedor.',
         columns: ['Tool', 'Link', 'Descripción', 'Licencia', 'Estrellas'],
         rows: [
           { 'Tool': '**Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Descripción': 'El más fácil en general — instalación de un comando, API compatible con OpenAI, enorme biblioteca de modelos', 'Licencia': 'MIT' },
@@ -3182,10 +3182,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'Ver precios de RunPod y registrarse',
+            label: 'Ver precios de Runpod y registrarse',
           },
           {
             url: 'https://vast.ai/',
@@ -3661,7 +3661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de Dify: plataforma LLMOps open source](/es/power-local-llm/dify-ai-workflow-builder-review) — constructor de workflows, pipeline RAG y framework de agentes en uno, y en qué se diferencia su licencia de la Apache 2.0 pura.',
           '[txtai 2026: la base de datos vectorial embebida que no necesita servidor](/es/power-local-llm/txtai-embedded-vector-database-review) — una alternativa en un solo paquete a una base de datos vectorial más un framework RAG separado.',
           '[Open Interpreter 2026: agente de código en Rust para modelos abiertos](/es/power-local-llm/open-interpreter-review) — la reescritura en Rust, la bifurcación de Codex y el cambio a Apache 2.0 detrás de la herramienta anterior.',
-          '[proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — proveedores comparados, con reseñas individuales: [reseña de la nube de GPU RunPod](/es/power-local-llm/runpod-review), [reseña del marketplace Vast.ai](/es/power-local-llm/vast-ai-review), [reseña del marketplace Clore.ai](/es/power-local-llm/clore-ai-review).',
+          '[proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — proveedores comparados, con reseñas individuales: [reseña de la nube de GPU Runpod](/es/power-local-llm/runpod-review), [reseña del marketplace Vast.ai](/es/power-local-llm/vast-ai-review), [reseña del marketplace Clore.ai](/es/power-local-llm/clore-ai-review).',
           '[reseña de Novita AI](/es/power-local-llm/novita-ai-review) — proveedor de API de modelos alojados analizado',
         ],
       },
@@ -3778,7 +3778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. Runtimes e motores de inferência LLM local',
         itemHeadings: true,
         content:
-          '**Um runtime é o motor que carrega os pesos do modelo na memória e converte prompts em tokens.** É a primeira decisão em um stack LLM local e a que condiciona tudo que está acima — cada app de desktop, interface web e assistente de código chama em última instância um runtime. O Ollama domina a participação de mercado orientada ao usuário em 2026 porque inclui uma API compatível com OpenAI e uma instalação de um único comando; o llama.cpp é o motor C++ que sustenta a maioria das outras ferramentas; o vLLM é a opção adequada quando você precisa atender usuários concorrentes em uma GPU real. Para alugar uma GPU em vez de rodar um runtime no seu próprio hardware, veja os [provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers); a [análise da nuvem de GPU RunPod](/pt/power-local-llm/runpod-review), a [análise do marketplace Vast.ai](/pt/power-local-llm/vast-ai-review) e a [análise do marketplace Clore.ai](/pt/power-local-llm/clore-ai-review) cobrem três deles. Para chamar modelos hospedados por API em vez de executá-los você mesmo, a [análise da Novita AI](/pt/power-local-llm/novita-ai-review) detalha um provedor.',
+          '**Um runtime é o motor que carrega os pesos do modelo na memória e converte prompts em tokens.** É a primeira decisão em um stack LLM local e a que condiciona tudo que está acima — cada app de desktop, interface web e assistente de código chama em última instância um runtime. O Ollama domina a participação de mercado orientada ao usuário em 2026 porque inclui uma API compatível com OpenAI e uma instalação de um único comando; o llama.cpp é o motor C++ que sustenta a maioria das outras ferramentas; o vLLM é a opção adequada quando você precisa atender usuários concorrentes em uma GPU real. Para alugar uma GPU em vez de rodar um runtime no seu próprio hardware, veja os [provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers); a [análise da nuvem de GPU Runpod](/pt/power-local-llm/runpod-review), a [análise do marketplace Vast.ai](/pt/power-local-llm/vast-ai-review) e a [análise do marketplace Clore.ai](/pt/power-local-llm/clore-ai-review) cobrem três deles. Para chamar modelos hospedados por API em vez de executá-los você mesmo, a [análise da Novita AI](/pt/power-local-llm/novita-ai-review) detalha um provedor.',
         columns: ['Ferramenta', 'Link', 'Descrição', 'Licença', 'Estrelas'],
         rows: [
           { 'Ferramenta': '**Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Descrição': 'O mais fácil em geral — instalação de um comando, API compatível com OpenAI, enorme biblioteca de modelos', 'Licença': 'MIT' },
@@ -3804,10 +3804,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'Ver preços do RunPod e registrar-se',
+            label: 'Ver preços do Runpod e registrar-se',
           },
           {
             url: 'https://vast.ai/',
@@ -4283,7 +4283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Dify: plataforma LLMOps open source](/pt/power-local-llm/dify-ai-workflow-builder-review) — construtor de workflows, pipeline RAG e framework de agentes reunidos, e como sua licença difere da Apache 2.0 pura.',
           '[txtai 2026: o banco de dados vetorial embutido que dispensa servidor](/pt/power-local-llm/txtai-embedded-vector-database-review) — uma alternativa em um único pacote a um banco de dados vetorial mais um framework RAG separado.',
           '[Open Interpreter 2026: agente de código em Rust para modelos abertos](/pt/power-local-llm/open-interpreter-review) — a reescrita em Rust, o fork do Codex e a mudança para Apache 2.0 por trás da ferramenta acima.',
-          '[provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — provedores comparados, com análises individuais: [análise da nuvem de GPU RunPod](/pt/power-local-llm/runpod-review), [análise do marketplace Vast.ai](/pt/power-local-llm/vast-ai-review), [análise do marketplace Clore.ai](/pt/power-local-llm/clore-ai-review).',
+          '[provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — provedores comparados, com análises individuais: [análise da nuvem de GPU Runpod](/pt/power-local-llm/runpod-review), [análise do marketplace Vast.ai](/pt/power-local-llm/vast-ai-review), [análise do marketplace Clore.ai](/pt/power-local-llm/clore-ai-review).',
           '[análise da Novita AI](/pt/power-local-llm/novita-ai-review) — provedor de API de modelos hospedados analisado',
         ],
       },
@@ -4399,7 +4399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. رuntimes ومحركات استدلال النماذج اللغوية المحلية',
         itemHeadings: true,
         content:
-          '**الـruntime هو المحرك الذي يحمِّل أوزان النموذج في الذاكرة ويحوِّل الأوامر إلى رموز.** هو القرار الأول في stack النماذج اللغوية المحلية والذي يُحدِّد كل ما فوقه — كل تطبيق سطح مكتب وواجهة ويب ومساعد كود يستدعي في النهاية runtime. يسيطر Ollama على الحصة الموجهة للمستخدمين في 2026 لأنه يتضمن API متوافقة مع OpenAI وتثبيتاً بأمر واحد؛ llama.cpp هو محرك C++ الأساسي الذي يقوم عليه معظم الأدوات الأخرى؛ vLLM هو الخيار المناسب حين تحتاج خدمة مستخدمين متزامنين على GPU حقيقي. لاستئجار وحدة معالجة رسومات بدلاً من تشغيل بيئة تشغيل على عتادك الخاص، راجع [مزودي وحدات معالجة الرسومات السحابية](/ar/power-local-llm/best-cloud-gpu-providers)؛ وتغطي [مراجعة سحابة GPU من RunPod](/ar/power-local-llm/runpod-review) و[مراجعة سوق Vast.ai](/ar/power-local-llm/vast-ai-review) و[مراجعة سوق Clore.ai](/ar/power-local-llm/clore-ai-review) ثلاثة منهم. ولاستدعاء نماذج مستضافة عبر API بدلاً من تشغيلها بنفسك، تتناول [مراجعة Novita AI](/ar/power-local-llm/novita-ai-review) أحد المزوّدين بالتفصيل.',
+          '**الـruntime هو المحرك الذي يحمِّل أوزان النموذج في الذاكرة ويحوِّل الأوامر إلى رموز.** هو القرار الأول في stack النماذج اللغوية المحلية والذي يُحدِّد كل ما فوقه — كل تطبيق سطح مكتب وواجهة ويب ومساعد كود يستدعي في النهاية runtime. يسيطر Ollama على الحصة الموجهة للمستخدمين في 2026 لأنه يتضمن API متوافقة مع OpenAI وتثبيتاً بأمر واحد؛ llama.cpp هو محرك C++ الأساسي الذي يقوم عليه معظم الأدوات الأخرى؛ vLLM هو الخيار المناسب حين تحتاج خدمة مستخدمين متزامنين على GPU حقيقي. لاستئجار وحدة معالجة رسومات بدلاً من تشغيل بيئة تشغيل على عتادك الخاص، راجع [مزودي وحدات معالجة الرسومات السحابية](/ar/power-local-llm/best-cloud-gpu-providers)؛ وتغطي [مراجعة سحابة GPU من Runpod](/ar/power-local-llm/runpod-review) و[مراجعة سوق Vast.ai](/ar/power-local-llm/vast-ai-review) و[مراجعة سوق Clore.ai](/ar/power-local-llm/clore-ai-review) ثلاثة منهم. ولاستدعاء نماذج مستضافة عبر API بدلاً من تشغيلها بنفسك، تتناول [مراجعة Novita AI](/ar/power-local-llm/novita-ai-review) أحد المزوّدين بالتفصيل.',
         columns: ['الأداة', 'الرابط', 'الوصف', 'الترخيص', 'النجوم'],
         rows: [
           { 'الأداة': '**Ollama**', 'الرابط': '[ollama.com](https://ollama.com)', 'الوصف': 'الأسهل بشكل عام — تثبيت بأمر واحد، API متوافقة مع OpenAI، مكتبة نماذج ضخمة', 'الترخيص': 'MIT' },
@@ -4425,10 +4425,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'عرض أسعار RunPod والتسجيل',
+            label: 'عرض أسعار Runpod والتسجيل',
           },
           {
             url: 'https://vast.ai/',
@@ -4904,7 +4904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Dify: منصة LLMOps مفتوحة المصدر](/ar/power-local-llm/dify-ai-workflow-builder-review) — أداة بناء سير عمل وخط أنابيب RAG وإطار عمل وكلاء في منصة واحدة، وكيف تختلف رخصتها عن Apache 2.0 الخالصة.',
           '[مراجعة txtai 2026: قاعدة بيانات متجهية مضمّنة بلا خادم](/ar/power-local-llm/txtai-embedded-vector-database-review) — بديل بحزمة واحدة عن قاعدة بيانات متجهية مع إطار عمل RAG منفصل.',
           '[مراجعة Open Interpreter 2026: من AGPL إلى Rust مبني على Codex](/ar/power-local-llm/open-interpreter-review) — إعادة الكتابة بلغة Rust واشتقاق Codex والتحول إلى Apache 2.0 خلف الأداة المذكورة أعلاه.',
-          '[مزودي وحدات معالجة الرسومات السحابية](/ar/power-local-llm/best-cloud-gpu-providers) — مقارنة بين المزودين، مع مراجعات فردية: [مراجعة سحابة GPU من RunPod](/ar/power-local-llm/runpod-review) و[مراجعة سوق Vast.ai](/ar/power-local-llm/vast-ai-review) و[مراجعة سوق Clore.ai](/ar/power-local-llm/clore-ai-review).',
+          '[مزودي وحدات معالجة الرسومات السحابية](/ar/power-local-llm/best-cloud-gpu-providers) — مقارنة بين المزودين، مع مراجعات فردية: [مراجعة سحابة GPU من Runpod](/ar/power-local-llm/runpod-review) و[مراجعة سوق Vast.ai](/ar/power-local-llm/vast-ai-review) و[مراجعة سوق Clore.ai](/ar/power-local-llm/clore-ai-review).',
           '[مراجعة Novita AI](/ar/power-local-llm/novita-ai-review) — مراجعة مزوّد واجهة نماذج مستضافة',
         ],
       },
@@ -5024,7 +5024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '1. 로컬 LLM 런타임 및 추론 엔진',
         itemHeadings: true,
         content:
-          '**런타임은 모델 가중치를 메모리에 로드하고 프롬프트를 토큰으로 변환하는 엔진입니다.** 로컬 LLM 스택에서 첫 번째 결정이며 그 위의 모든 것을 결정합니다 — 데스크톱 앱, 웹 UI, 코딩 어시스턴트는 모두 결국 런타임을 호출합니다. Ollama는 2026년 사용자 지향 시장 점유율을 지배합니다. OpenAI 호환 API와 단일 명령 설치를 제공하기 때문입니다. llama.cpp는 대부분의 다른 도구 기반에 있는 C++ 엔진이며, vLLM은 실제 GPU에서 동시 사용자를 서비스해야 할 때 적합한 선택입니다. 자체 하드웨어에서 런타임을 실행하는 대신 GPU를 대여하려면 [클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 참고하십시오. [RunPod GPU 클라우드 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 마켓플레이스 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 마켓플레이스 리뷰](/ko/power-local-llm/clore-ai-review)에서 그중 세 곳을 자세히 다룹니다. 모델을 직접 실행하는 대신 API로 호스팅 모델을 호출하려면 [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)에서 한 곳의 제공업체를 자세히 다룹니다.',
+          '**런타임은 모델 가중치를 메모리에 로드하고 프롬프트를 토큰으로 변환하는 엔진입니다.** 로컬 LLM 스택에서 첫 번째 결정이며 그 위의 모든 것을 결정합니다 — 데스크톱 앱, 웹 UI, 코딩 어시스턴트는 모두 결국 런타임을 호출합니다. Ollama는 2026년 사용자 지향 시장 점유율을 지배합니다. OpenAI 호환 API와 단일 명령 설치를 제공하기 때문입니다. llama.cpp는 대부분의 다른 도구 기반에 있는 C++ 엔진이며, vLLM은 실제 GPU에서 동시 사용자를 서비스해야 할 때 적합한 선택입니다. 자체 하드웨어에서 런타임을 실행하는 대신 GPU를 대여하려면 [클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 참고하십시오. [Runpod GPU 클라우드 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 마켓플레이스 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 마켓플레이스 리뷰](/ko/power-local-llm/clore-ai-review)에서 그중 세 곳을 자세히 다룹니다. 모델을 직접 실행하는 대신 API로 호스팅 모델을 호출하려면 [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)에서 한 곳의 제공업체를 자세히 다룹니다.',
         columns: ['도구', '링크', '설명', '라이선스', '스타'],
         rows: [
           { '도구': '**Ollama**', '링크': '[ollama.com](https://ollama.com)', '설명': '전반적으로 가장 쉬운 — 단일 명령 설치, OpenAI 호환 API, 대형 모델 라이브러리', '라이선스': 'MIT' },
@@ -5050,10 +5050,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           {
             url: 'https://www.runpod.io/console/signup',
-            productName: 'RunPod cloud GPU',
+            productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
             priceRange: '0.34-2.69/hr',
-            label: 'RunPod 가격 확인 및 회원가입',
+            label: 'Runpod 가격 확인 및 회원가입',
           },
           {
             url: 'https://vast.ai/',
@@ -5529,7 +5529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Dify 리뷰: 오픈소스 LLMOps 플랫폼](/ko/power-local-llm/dify-ai-workflow-builder-review) — 워크플로 빌더, RAG 파이프라인, 에이전트 프레임워크를 하나로 통합했으며, 라이선스가 순수 Apache 2.0과 어떻게 다른지 설명합니다.',
           '[txtai 2026 리뷰: 서버 없는 임베디드 벡터 DB](/ko/power-local-llm/txtai-embedded-vector-database-review) — 벡터 데이터베이스와 별도 RAG 프레임워크 조합을 대체하는 단일 패키지 대안.',
           '[Open Interpreter 리뷰 2026: Kimi K3 대응 Rust 코딩 에이전트](/ko/power-local-llm/open-interpreter-review) — 위 도구의 배경이 된 Rust 재작성, Codex 포크, Apache 2.0 전환을 다룹니다.',
-          '[클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 제공업체 비교와 개별 리뷰: [RunPod GPU 클라우드 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 마켓플레이스 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 마켓플레이스 리뷰](/ko/power-local-llm/clore-ai-review).',
+          '[클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 제공업체 비교와 개별 리뷰: [Runpod GPU 클라우드 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 마켓플레이스 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 마켓플레이스 리뷰](/ko/power-local-llm/clore-ai-review).',
           '[Novita AI 리뷰](/ko/power-local-llm/novita-ai-review) — 호스팅 모델 API 제공업체 리뷰',
         ],
       },

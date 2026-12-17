@@ -97,48 +97,48 @@ const SPECS = {
   },
   "cloud-gpu-rental-comparison-2026-overview": {
     "en": {
-      "title": "RunPod vs Vast.ai vs Lambda Labs for LLM Inference (July 2026)",
-      "subtitle": "RunPod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, A100, H100, RTX 5090 hourly pricing, u",
+      "title": "Runpod vs Vast.ai vs Lambda Labs for LLM Inference (July 2026)",
+      "subtitle": "Runpod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, A100, H100, RTX 5090 hourly pricing, u",
       "footer": "PromptQuorum Guide"
     },
     "de": {
-      "title": "RunPod vs Vast.ai vs Lambda Labs für LLM-Inferenz (Juli 2026)",
-      "subtitle": "RunPod vs Vast.ai vs Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, A100, H100, RTX 5090,",
+      "title": "Runpod vs Vast.ai vs Lambda Labs für LLM-Inferenz (Juli 2026)",
+      "subtitle": "Runpod vs Vast.ai vs Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, A100, H100, RTX 5090,",
       "footer": "PromptQuorum-Leitfaden"
     },
     "fr": {
-      "title": "RunPod vs Vast.ai vs Lambda Labs pour l'inférence LLM (Juillet 2026)",
-      "subtitle": "RunPod vs Vast.ai vs Lambda Labs pour l'inférence LLM : tarifs horaires RTX 4090, A100, H100, RTX 50",
+      "title": "Runpod vs Vast.ai vs Lambda Labs pour l'inférence LLM (Juillet 2026)",
+      "subtitle": "Runpod vs Vast.ai vs Lambda Labs pour l'inférence LLM : tarifs horaires RTX 4090, A100, H100, RTX 50",
       "footer": "Guide PromptQuorum"
     },
     "ja": {
-      "title": "RunPod vs Vast.ai vs Lambda Labs：LLM推論向けGPUレンタル比較(2026年7月版)",
-      "subtitle": "LLM推論向けRunPod・Vast.ai・Lambda Labs比較:RTX 4090・A100・H100・RTX 5090の時間料金、稼働率SLA、GDPR対応。2026年7月更新。",
+      "title": "Runpod vs Vast.ai vs Lambda Labs：LLM推論向けGPUレンタル比較(2026年7月版)",
+      "subtitle": "LLM推論向けRunpod・Vast.ai・Lambda Labs比較:RTX 4090・A100・H100・RTX 5090の時間料金、稼働率SLA、GDPR対応。2026年7月更新。",
       "footer": "PromptQuorumガイド"
     },
     "zh": {
-      "title": "RunPod vs Vast.ai vs Lambda Labs：LLM推理云GPU租赁对比(2026年7月)",
-      "subtitle": "面向LLM推理的RunPod、Vast.ai、Lambda Labs对比:RTX 4090、A100、H100、RTX 5090的每小时价格、正常运行时间SLA、GDPR合规性。2026年7月更新。",
+      "title": "Runpod vs Vast.ai vs Lambda Labs：LLM推理云GPU租赁对比(2026年7月)",
+      "subtitle": "面向LLM推理的Runpod、Vast.ai、Lambda Labs对比:RTX 4090、A100、H100、RTX 5090的每小时价格、正常运行时间SLA、GDPR合规性。2026年7月更新。",
       "footer": "PromptQuorum 指南"
     },
     "es": {
-      "title": "RunPod vs Vast.ai vs Lambda Labs para Inferencia LLM (Julio 2026)",
-      "subtitle": "RunPod vs Vast.ai vs Lambda Labs para inferencia LLM: precios por hora de RTX 4090, A100, H100 y RTX",
+      "title": "Runpod vs Vast.ai vs Lambda Labs para Inferencia LLM (Julio 2026)",
+      "subtitle": "Runpod vs Vast.ai vs Lambda Labs para inferencia LLM: precios por hora de RTX 4090, A100, H100 y RTX",
       "footer": "Guía de PromptQuorum"
     },
     "pt": {
-      "title": "Aluguel de GPU na Nuvem 2026: RunPod vs Vast.ai vs Lambda Labs (Testado Maio 2026)",
-      "subtitle": "Compare RunPod, Vast.ai e Lambda Labs para inferência LLM: preços ($0,34–$2,99/hr), SLA de uptime, c",
+      "title": "Aluguel de GPU na Nuvem 2026: Runpod vs Vast.ai vs Lambda Labs (Testado Maio 2026)",
+      "subtitle": "Compare Runpod, Vast.ai e Lambda Labs para inferência LLM: preços ($0,34–$2,99/hr), SLA de uptime, c",
       "footer": "Guia PromptQuorum"
     },
     "ar": {
-      "title": "RunPod مقابل Vast.ai مقابل Lambda Labs لاستدلال LLM (يوليو 2026)",
-      "subtitle": "RunPod مقابل Vast.ai مقابل Lambda Labs لاستدلال LLM: أسعار RTX 4090 وA100 وH100 وRTX 5090 بالساعة، و",
+      "title": "Runpod مقابل Vast.ai مقابل Lambda Labs لاستدلال LLM (يوليو 2026)",
+      "subtitle": "Runpod مقابل Vast.ai مقابل Lambda Labs لاستدلال LLM: أسعار RTX 4090 وA100 وH100 وRTX 5090 بالساعة، و",
       "footer": "دليل PromptQuorum"
     },
     "ko": {
-      "title": "클라우드 GPU 렌탈 2026: RunPod vs Vast.ai vs Lambda Labs (2026년 5월 테스트)",
-      "subtitle": "로컬 LLM 추론을 위한 RunPod, Vast.ai, Lambda Labs 비교: 가격($0.34–$2.99/시간), 가동률 SLA, GDPR 준수 여부, 설정 시간. 2026년",
+      "title": "클라우드 GPU 렌탈 2026: Runpod vs Vast.ai vs Lambda Labs (2026년 5월 테스트)",
+      "subtitle": "로컬 LLM 추론을 위한 Runpod, Vast.ai, Lambda Labs 비교: 가격($0.34–$2.99/시간), 가동률 SLA, GDPR 준수 여부, 설정 시간. 2026년",
       "footer": "PromptQuorum 가이드"
     }
   },

@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          '**Choose DigitalOcean if you want the one hourly GPU price table PromptQuorum read in full (the Vultr and UpCloud tables were not read here) and a Droplet-based workflow; choose Vultr if its documented GPUs (for example NVIDIA GH200, A16 or AMD Instinct) fit your workload; choose UpCloud if a Finland-based provider matters to you.** All three are sensible when your other infrastructure is already there.\n\nIf the goal is the lowest possible hourly price, marketplaces are the usual first stop for the lowest hourly price. Compare the marketplaces in [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) and the [RunPod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing) comparison instead.\n\nPromptQuorum read only DigitalOcean\'s full price table; the Vultr and UpCloud prices were not read by PromptQuorum, so no price comparison is made. That is not a statement that DigitalOcean is cheaper.',
+          '**Choose DigitalOcean if you want the one hourly GPU price table PromptQuorum read in full (the Vultr and UpCloud tables were not read here) and a Droplet-based workflow; choose Vultr if its documented GPUs (for example NVIDIA GH200, A16 or AMD Instinct) fit your workload; choose UpCloud if a Finland-based provider matters to you.** All three are sensible when your other infrastructure is already there.\n\nIf the goal is the lowest possible hourly price, marketplaces are the usual first stop for the lowest hourly price. Compare the marketplaces in [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) and the [Runpod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing) comparison instead.\n\nPromptQuorum read only DigitalOcean\'s full price table; the Vultr and UpCloud prices were not read by PromptQuorum, so no price comparison is made. That is not a statement that DigitalOcean is cheaper.',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternatives',
         content: '**If these three do not fit, step sideways to a specialist or move up to a hyperscaler.**',
         items: [
-          '**Marketplaces to compare for hourly price:** [RunPod](/power-local-llm/runpod-review) or [Vast.ai](/power-local-llm/vast-ai-review); see also [RunPod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Marketplaces to compare for hourly price:** [Runpod](/power-local-llm/runpod-review) or [Vast.ai](/power-local-llm/vast-ai-review); see also [Runpod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing).',
           '**Hyperscaler comparison:** [DigitalOcean vs AWS for AI companies](/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies).',
           '**EU data rules:** [EU cloud GPU and GDPR](/local-llms/eu-cloud-gpu-gdpr-2026) and [data residency and sovereign AI](/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise).',
           '**Hourly price context:** [cloud GPU cost per hour](/prompt-bites/cloud-gpu-cost-per-hour) and [build vs rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What does DigitalOcean\'s DPA say about GDPR?', a: 'DigitalOcean publishes a data processing agreement that references the GDPR and relies on the EU-U.S. Data Privacy Framework or Standard Contractual Clauses for transfers outside the EEA; the framework\'s legal status can change. The GPU Droplet page itself has no GDPR statement. This is not legal advice; ask your data protection officer.' },
           { q: 'Can I run Kubernetes with GPUs on these providers?', a: 'DigitalOcean says GPU Droplets integrate with its Kubernetes service, and UpCloud documents a GPU Nodes page for Managed Kubernetes. Vultr Kubernetes GPU support was not verified here.' },
           { q: 'Does DigitalOcean offer bare-metal GPU servers?', a: 'Yes, 8-GPU servers with NVIDIA H100, H200 or AMD MI300X, listed in NYC1 and AMS3. They are provisioned by contract through DigitalOcean sales, list no price, and are billed through a Paperspace account (per the provider\'s docs, checked 2026-11-22).' },
-          { q: 'Are these providers cheaper than RunPod or Vast.ai?', a: 'PromptQuorum has not verified that. They are general-purpose clouds aimed at teams that want GPUs in the same account as other services; marketplaces are often where buyers look for the lowest hourly rate. Compare live prices on each page.' },
+          { q: 'Are these providers cheaper than Runpod or Vast.ai?', a: 'PromptQuorum has not verified that. They are general-purpose clouds aimed at teams that want GPUs in the same account as other services; marketplaces are often where buyers look for the lowest hourly rate. Compare live prices on each page.' },
           { q: 'Which is best for a 70B model?', a: 'A 70B model at 4-bit generally needs around 40 GB or more of VRAM, so a 48 GB GPU is tight and an 80 GB or larger GPU gives headroom. DigitalOcean lists the HGX H100 (80 GB) at $4.41 per GPU-hour on demand (checked 2026-11-22).' },
           { q: 'Does a stopped GPU server still cost money?', a: 'On DigitalOcean, powered-off GPU Droplets are still billed until destroyed (per the provider\'s docs, checked 2026-11-22). On UpCloud, attached storage and reserved IPs keep billing while a spot server is stopped. Destroy servers you no longer need.' },
           { q: 'Is this comparison a lab test?', a: 'No. It is based on provider pages and documentation. No fit scores are given, and the recommendations are PromptQuorum\'s assessment. PromptQuorum did not benchmark GPU servers at these providers.' },
@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Best Cloud GPU Providers](/power-local-llm/best-cloud-gpu-providers) — the overview this page belongs to',
-          '[RunPod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) — marketplace price comparison',
+          '[Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) — marketplace price comparison',
           '[Cloud GPU Cost per Hour](/prompt-bites/cloud-gpu-cost-per-hour) — hourly rate context',
           '[Local LLM Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — when renting wins',
           '[How Much VRAM Do Local LLMs Need?](/local-llms/how-much-vram-local-llm) — size the GPU first',
@@ -454,7 +454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          '**Wählen Sie DigitalOcean, wenn Sie die einzige GPU-Stundenpreistabelle, die PromptQuorum vollständig gelesen hat (die Tabellen von Vultr und UpCloud wurden hier nicht gelesen), und einen Droplet-basierten Workflow wollen; wählen Sie Vultr, wenn dessen dokumentierte GPUs (zum Beispiel NVIDIA GH200, A16 oder AMD Instinct) zu Ihrer Workload passen; wählen Sie UpCloud, wenn Ihnen ein Anbieter mit Sitz in Finnland wichtig ist.** Alle drei sind sinnvoll, wenn Ihre übrige Infrastruktur bereits dort liegt.\n\nWenn das Ziel der niedrigstmögliche Stundenpreis ist, sind Marktplätze meist die erste Anlaufstelle. Vergleichen Sie stattdessen die Marktplätze unter [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) und den Vergleich der [Preise von RunPod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).\n\nPromptQuorum hat nur die vollständige Preistabelle von DigitalOcean gelesen; die Preise von Vultr und UpCloud hat PromptQuorum nicht gelesen, daher erfolgt kein Preisvergleich. Das ist keine Aussage, dass DigitalOcean günstiger ist.',
+          '**Wählen Sie DigitalOcean, wenn Sie die einzige GPU-Stundenpreistabelle, die PromptQuorum vollständig gelesen hat (die Tabellen von Vultr und UpCloud wurden hier nicht gelesen), und einen Droplet-basierten Workflow wollen; wählen Sie Vultr, wenn dessen dokumentierte GPUs (zum Beispiel NVIDIA GH200, A16 oder AMD Instinct) zu Ihrer Workload passen; wählen Sie UpCloud, wenn Ihnen ein Anbieter mit Sitz in Finnland wichtig ist.** Alle drei sind sinnvoll, wenn Ihre übrige Infrastruktur bereits dort liegt.\n\nWenn das Ziel der niedrigstmögliche Stundenpreis ist, sind Marktplätze meist die erste Anlaufstelle. Vergleichen Sie stattdessen die Marktplätze unter [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) und den Vergleich der [Preise von Runpod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).\n\nPromptQuorum hat nur die vollständige Preistabelle von DigitalOcean gelesen; die Preise von Vultr und UpCloud hat PromptQuorum nicht gelesen, daher erfolgt kein Preisvergleich. Das ist keine Aussage, dass DigitalOcean günstiger ist.',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativen',
         content: '**Wenn diese drei nicht passen, wechseln Sie zu einem Spezialisten oder gehen Sie zu einem Hyperscaler.**',
         items: [
-          '**Marktplätze zum Vergleich der Stundenpreise:** [RunPod](/de/power-local-llm/runpod-review) oder [Vast.ai](/de/power-local-llm/vast-ai-review); siehe auch [Preise von RunPod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Marktplätze zum Vergleich der Stundenpreise:** [Runpod](/de/power-local-llm/runpod-review) oder [Vast.ai](/de/power-local-llm/vast-ai-review); siehe auch [Preise von Runpod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
           '**Vergleich mit Hyperscalern:** [DigitalOcean vs. AWS für KI-Unternehmen](/de/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies).',
           '**EU-Datenvorgaben:** [EU-Cloud-GPU und DSGVO](/de/local-llms/eu-cloud-gpu-gdpr-2026) und [Datenresidenz und souveräne KI](/de/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise).',
           '**Einordnung der Stundenpreise:** [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) und [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was sagt die Auftragsverarbeitungsvereinbarung von DigitalOcean zur DSGVO?', a: 'DigitalOcean veröffentlicht eine Auftragsverarbeitungsvereinbarung, die auf die DSGVO verweist und sich für Übermittlungen außerhalb des EWR auf das EU-U.S. Data Privacy Framework oder Standardvertragsklauseln stützt; der Rechtsstatus des Frameworks kann sich ändern. Die GPU-Droplet-Seite selbst enthält keine DSGVO-Aussage. Dies ist keine Rechtsberatung; fragen Sie Ihren Datenschutzbeauftragten.' },
           { q: 'Kann ich bei diesen Anbietern Kubernetes mit GPUs betreiben?', a: 'DigitalOcean gibt an, dass sich GPU Droplets mit seinem Kubernetes-Dienst integrieren lassen, und UpCloud dokumentiert eine Seite zu GPU Nodes für Managed Kubernetes. Die GPU-Unterstützung von Vultr Kubernetes wurde hier nicht verifiziert.' },
           { q: 'Bietet DigitalOcean Bare-Metal-GPU-Server an?', a: 'Ja, 8-GPU-Server mit NVIDIA H100, H200 oder AMD MI300X, gelistet in NYC1 und AMS3. Sie werden per Vertrag über den DigitalOcean-Vertrieb bereitgestellt, nennen keinen Preis und werden über ein Paperspace-Konto abgerechnet (laut Anbieter-Doku, geprüft am 2026-11-22).' },
-          { q: 'Sind diese Anbieter günstiger als RunPod oder Vast.ai?', a: 'PromptQuorum hat das nicht verifiziert. Es sind Allzweck-Clouds für Teams, die GPUs im selben Konto wie andere Dienste wollen; Marktplätze sind oft die Anlaufstelle, wenn Käufer den niedrigsten Stundenpreis suchen. Vergleichen Sie die aktuellen Preise auf den jeweiligen Seiten.' },
+          { q: 'Sind diese Anbieter günstiger als Runpod oder Vast.ai?', a: 'PromptQuorum hat das nicht verifiziert. Es sind Allzweck-Clouds für Teams, die GPUs im selben Konto wie andere Dienste wollen; Marktplätze sind oft die Anlaufstelle, wenn Käufer den niedrigsten Stundenpreis suchen. Vergleichen Sie die aktuellen Preise auf den jeweiligen Seiten.' },
           { q: 'Was passt am besten für ein 70B-Modell?', a: 'Ein 70B-Modell mit 4 Bit braucht in der Regel etwa 40 GB VRAM oder mehr; eine 48-GB-GPU ist daher knapp, und eine GPU mit 80 GB oder mehr bietet Reserve. DigitalOcean listet die HGX H100 (80 GB) mit 4,41 $ pro GPU-Stunde On-Demand (geprüft am 2026-11-22).' },
           { q: 'Kostet ein gestoppter GPU-Server weiter Geld?', a: 'Bei DigitalOcean werden ausgeschaltete GPU Droplets weiter berechnet, bis sie zerstört werden (laut Anbieter-Doku, geprüft am 2026-11-22). Bei UpCloud laufen angehängter Speicher und reservierte IPs weiter auf, während ein Spot-Server gestoppt ist. Zerstören Sie Server, die Sie nicht mehr brauchen.' },
           { q: 'Ist dieser Vergleich ein Labortest?', a: 'Nein. Er beruht auf Anbieterseiten und Dokumentation. Es werden keine Eignungsnoten vergeben, und die Empfehlungen sind Einschätzungen von PromptQuorum. PromptQuorum hat bei diesen Anbietern keine GPU-Server gebenchmarkt.' },
@@ -621,7 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Überblick, zu dem diese Seite gehört',
-          '[RunPod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — Preisvergleich der Marktplätze',
+          '[Runpod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — Preisvergleich der Marktplätze',
           '[Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Einordnung der Stundenpreise',
           '[Kostenrechner für lokale LLMs: Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — wann Mieten gewinnt',
           '[Wie viel VRAM brauchen lokale LLMs?](/de/local-llms/how-much-vram-local-llm) — zuerst die GPU dimensionieren',
@@ -777,7 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          '**Choisissez DigitalOcean si vous voulez la seule grille de prix horaires GPU que PromptQuorum a lue en entier (celles de Vultr et d\'UpCloud n\'ont pas été lues ici) et un flux de travail basé sur les Droplets ; choisissez Vultr si les GPU qu\'il documente (par exemple NVIDIA GH200, A16 ou AMD Instinct) conviennent à votre charge de travail ; choisissez UpCloud si un fournisseur basé en Finlande compte pour vous.** Les trois se défendent quand le reste de votre infrastructure s\'y trouve déjà.\n\nSi l\'objectif est le prix horaire le plus bas possible, les places de marché sont en général la première étape. Comparez plutôt les places de marché dans les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) et la comparaison des [tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).\n\nPromptQuorum n\'a lu que le tableau de prix complet de DigitalOcean ; les prix de Vultr et d\'UpCloud n\'ont pas été lus par PromptQuorum : aucune comparaison de prix n\'est donc faite. Cela ne signifie pas que DigitalOcean est moins cher.',
+          '**Choisissez DigitalOcean si vous voulez la seule grille de prix horaires GPU que PromptQuorum a lue en entier (celles de Vultr et d\'UpCloud n\'ont pas été lues ici) et un flux de travail basé sur les Droplets ; choisissez Vultr si les GPU qu\'il documente (par exemple NVIDIA GH200, A16 ou AMD Instinct) conviennent à votre charge de travail ; choisissez UpCloud si un fournisseur basé en Finlande compte pour vous.** Les trois se défendent quand le reste de votre infrastructure s\'y trouve déjà.\n\nSi l\'objectif est le prix horaire le plus bas possible, les places de marché sont en général la première étape. Comparez plutôt les places de marché dans les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) et la comparaison des [tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).\n\nPromptQuorum n\'a lu que le tableau de prix complet de DigitalOcean ; les prix de Vultr et d\'UpCloud n\'ont pas été lus par PromptQuorum : aucune comparaison de prix n\'est donc faite. Cela ne signifie pas que DigitalOcean est moins cher.',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -902,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternatives',
         content: '**Si ces trois ne conviennent pas, passez à un spécialiste ou montez vers un hyperscaler.**',
         items: [
-          '**Places de marché à comparer pour le prix horaire :** [RunPod](/fr/power-local-llm/runpod-review) ou [Vast.ai](/fr/power-local-llm/vast-ai-review) ; voir aussi [tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Places de marché à comparer pour le prix horaire :** [Runpod](/fr/power-local-llm/runpod-review) ou [Vast.ai](/fr/power-local-llm/vast-ai-review) ; voir aussi [tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
           '**Comparaison avec un hyperscaler :** [DigitalOcean vs AWS pour les entreprises d\'IA](/fr/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies).',
           '**Règles de données dans l\'UE :** [GPU cloud dans l\'UE et RGPD](/fr/local-llms/eu-cloud-gpu-gdpr-2026) et [résidence des données et IA souveraine](/fr/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise).',
           '**Repères de prix horaires :** [coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour) et [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Que dit l\'accord de traitement des données de DigitalOcean sur le RGPD ?', a: 'DigitalOcean publie un accord de traitement des données qui fait référence au RGPD et s\'appuie sur l\'EU-U.S. Data Privacy Framework ou sur les clauses contractuelles types pour les transferts hors de l\'EEE ; le statut juridique de ce cadre peut changer. La page des GPU Droplets elle-même ne contient aucune déclaration sur le RGPD. Ce n\'est pas un avis juridique : demandez à votre délégué à la protection des données.' },
           { q: 'Puis-je exécuter Kubernetes avec des GPU chez ces fournisseurs ?', a: 'DigitalOcean indique que les GPU Droplets s\'intègrent à son service Kubernetes, et UpCloud documente une page GPU Nodes pour Managed Kubernetes. La prise en charge des GPU par Kubernetes chez Vultr n\'a pas été vérifiée ici.' },
           { q: 'DigitalOcean propose-t-il des serveurs GPU bare metal ?', a: 'Oui, des serveurs à 8 GPU avec NVIDIA H100, H200 ou AMD MI300X, listés à NYC1 et AMS3. Ils sont provisionnés sur contrat par l\'équipe commerciale de DigitalOcean, n\'affichent aucun prix et sont facturés via un compte Paperspace (selon la documentation du fournisseur, consultée le 2026-11-22).' },
-          { q: 'Ces fournisseurs sont-ils moins chers que RunPod ou Vast.ai ?', a: 'PromptQuorum ne l\'a pas vérifié. Ce sont des clouds généralistes destinés aux équipes qui veulent des GPU dans le même compte que d\'autres services ; les places de marché sont souvent l\'endroit où les acheteurs cherchent le tarif horaire le plus bas. Comparez les prix en vigueur sur chaque page.' },
+          { q: 'Ces fournisseurs sont-ils moins chers que Runpod ou Vast.ai ?', a: 'PromptQuorum ne l\'a pas vérifié. Ce sont des clouds généralistes destinés aux équipes qui veulent des GPU dans le même compte que d\'autres services ; les places de marché sont souvent l\'endroit où les acheteurs cherchent le tarif horaire le plus bas. Comparez les prix en vigueur sur chaque page.' },
           { q: 'Lequel convient le mieux pour un modèle 70B ?', a: 'Un modèle 70B en 4 bits demande en général environ 40 Go de VRAM ou plus : un GPU de 48 Go est juste et un GPU de 80 Go ou plus offre de la marge. DigitalOcean liste le HGX H100 (80 Go) à 4,41 $ par GPU-heure à la demande (consulté le 2026-11-22).' },
           { q: 'Un serveur GPU arrêté coûte-t-il encore de l\'argent ?', a: 'Chez DigitalOcean, les GPU Droplets éteints sont encore facturés jusqu\'à leur destruction (selon la documentation du fournisseur, vérifié le 2026-11-22). Chez UpCloud, le stockage attaché et les IP réservées continuent d\'être facturés pendant qu\'un serveur spot est arrêté. Détruisez les serveurs dont vous n\'avez plus besoin.' },
           { q: 'Cette comparaison est-elle un test en laboratoire ?', a: 'Non. Elle repose sur les pages et la documentation des fournisseurs. Aucune note d\'adéquation n\'est attribuée, et les recommandations sont une évaluation de PromptQuorum. PromptQuorum n\'a pas testé de serveurs GPU chez ces fournisseurs.' },
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pour aller plus loin',
         items: [
           '[Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — la vue d\'ensemble dont fait partie cette page',
-          '[Tarifs RunPod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) — comparaison de prix entre places de marché',
+          '[Tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) — comparaison de prix entre places de marché',
           '[Coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour) — repères de tarifs horaires',
           '[Calculateur de coûts des LLM locaux : achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location l\'emporte',
           '[Combien de VRAM pour un LLM local ?](/fr/local-llms/how-much-vram-local-llm) — dimensionner le GPU d\'abord',
@@ -1100,7 +1100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          '**Elige DigitalOcean si quieres la única tabla de precios de GPU por hora que PromptQuorum leyó completa (las de Vultr y UpCloud no se leyeron aquí) y un flujo de trabajo basado en Droplets; elige Vultr si las GPUs que documenta (por ejemplo NVIDIA GH200, A16 o AMD Instinct) encajan con tu carga de trabajo; elige UpCloud si te importa que el proveedor tenga sede en Finlandia.** Los tres son razonables cuando el resto de tu infraestructura ya está allí.\n\nSi el objetivo es el precio por hora más bajo posible, los marketplaces suelen ser la primera parada. Compara en su lugar los marketplaces de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y la comparativa de [precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).\n\nPromptQuorum solo leyó la tabla completa de precios de DigitalOcean; los precios de Vultr y UpCloud no los leyó PromptQuorum, así que no se hace ninguna comparación de precios. Eso no significa que DigitalOcean sea más barata.',
+          '**Elige DigitalOcean si quieres la única tabla de precios de GPU por hora que PromptQuorum leyó completa (las de Vultr y UpCloud no se leyeron aquí) y un flujo de trabajo basado en Droplets; elige Vultr si las GPUs que documenta (por ejemplo NVIDIA GH200, A16 o AMD Instinct) encajan con tu carga de trabajo; elige UpCloud si te importa que el proveedor tenga sede en Finlandia.** Los tres son razonables cuando el resto de tu infraestructura ya está allí.\n\nSi el objetivo es el precio por hora más bajo posible, los marketplaces suelen ser la primera parada. Compara en su lugar los marketplaces de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y la comparativa de [precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).\n\nPromptQuorum solo leyó la tabla completa de precios de DigitalOcean; los precios de Vultr y UpCloud no los leyó PromptQuorum, así que no se hace ninguna comparación de precios. Eso no significa que DigitalOcean sea más barata.',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativas',
         content: '**Si estos tres no encajan, da un paso lateral hacia un especialista o sube a un hiperescalador.**',
         items: [
-          '**Marketplaces para comparar el precio por hora:** [RunPod](/es/power-local-llm/runpod-review) o [Vast.ai](/es/power-local-llm/vast-ai-review); consulta también [precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Marketplaces para comparar el precio por hora:** [Runpod](/es/power-local-llm/runpod-review) o [Vast.ai](/es/power-local-llm/vast-ai-review); consulta también [precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
           '**Comparación con hiperescaladores:** [DigitalOcean vs AWS para empresas de IA](/es/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies).',
           '**Reglas de datos de la UE:** [GPU en la nube de la UE y RGPD](/es/local-llms/eu-cloud-gpu-gdpr-2026) y [residencia de datos e IA soberana](/es/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise).',
           '**Contexto de precios por hora:** [coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour) y [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué dice el acuerdo de tratamiento de datos de DigitalOcean sobre el RGPD?', a: 'DigitalOcean publica un acuerdo de tratamiento de datos que hace referencia al RGPD y se apoya en el EU-U.S. Data Privacy Framework o en Cláusulas Contractuales Tipo para las transferencias fuera del EEE; el estatus jurídico de ese marco puede cambiar. La propia página de GPU Droplets no contiene ninguna declaración sobre el RGPD. Esto no es asesoramiento legal; consulta a tu delegado de protección de datos.' },
           { q: '¿Puedo ejecutar Kubernetes con GPUs en estos proveedores?', a: 'DigitalOcean dice que los GPU Droplets se integran con su servicio de Kubernetes, y UpCloud documenta una página de GPU Nodes para Managed Kubernetes. El soporte de GPU en Kubernetes de Vultr no se verificó aquí.' },
           { q: '¿Ofrece DigitalOcean servidores bare metal con GPU?', a: 'Sí, servidores de 8 GPUs con NVIDIA H100, H200 o AMD MI300X, listados en NYC1 y AMS3. Se aprovisionan por contrato a través de ventas de DigitalOcean, no listan precio y se facturan mediante una cuenta de Paperspace (según la documentación del proveedor, consultada el 2026-11-22).' },
-          { q: '¿Son más baratos estos proveedores que RunPod o Vast.ai?', a: 'PromptQuorum no lo ha verificado. Son nubes de uso general dirigidas a equipos que quieren GPUs en la misma cuenta que otros servicios; los marketplaces suelen ser donde los compradores buscan la tarifa por hora más baja. Compara los precios vigentes en cada página.' },
+          { q: '¿Son más baratos estos proveedores que Runpod o Vast.ai?', a: 'PromptQuorum no lo ha verificado. Son nubes de uso general dirigidas a equipos que quieren GPUs en la misma cuenta que otros servicios; los marketplaces suelen ser donde los compradores buscan la tarifa por hora más baja. Compara los precios vigentes en cada página.' },
           { q: '¿Cuál es mejor para un modelo de 70B?', a: 'Un modelo de 70B en 4 bits suele necesitar alrededor de 40 GB o más de VRAM, así que una GPU de 48 GB es justa y una de 80 GB o más da margen. DigitalOcean lista la HGX H100 (80 GB) a $4,41 por GPU-hora bajo demanda (consultado el 2026-11-22).' },
           { q: '¿Sigue costando dinero un servidor con GPU detenido?', a: 'En DigitalOcean, los GPU Droplets apagados se siguen facturando hasta que se destruyen (según la documentación del proveedor, comprobado el 2026-11-22). En UpCloud, el almacenamiento adjunto y las IPs reservadas siguen facturándose mientras un servidor spot está detenido. Destruye los servidores que ya no necesites.' },
           { q: '¿Es esta comparativa una prueba de laboratorio?', a: 'No. Se basa en las páginas y la documentación de los proveedores. No se asignan puntuaciones de idoneidad, y las recomendaciones son una valoración de PromptQuorum. PromptQuorum no hizo benchmarks de servidores con GPU en estos proveedores.' },
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — la guía a la que pertenece esta página',
-          '[Precios RunPod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) — comparativa de precios de marketplaces',
+          '[Precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) — comparativa de precios de marketplaces',
           '[Coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour) — contexto de tarifas por hora',
           '[Calculadora de coste de LLM local: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo gana alquilar',
           '[¿Cuánta VRAM necesitan los LLMs locales?](/es/local-llms/how-much-vram-local-llm) — dimensiona primero la GPU',
@@ -1423,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総合評価',
         content:
-          '**PromptQuorumが全体を読み取れた唯一のGPU時間単価表（VultrとUpCloudの料金表はここでは読み取っていません）とDropletベースのワークフローが欲しいならDigitalOcean、Vultrがドキュメントに載せているGPU（例：NVIDIA GH200、A16、AMD Instinct）がワークロードに合うならVultr、フィンランド拠点のプロバイダーが重要ならUpCloudを選びましょう。** 他のインフラがすでにそこにあるなら、3社とも妥当な選択です。\n\n1時間あたりの最安値が目的なら、マーケットプレイスが最初の選択肢になるのが一般的です。代わりに、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)のマーケットプレイスと、[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。\n\nPromptQuorumが全料金表を読み取ったのはDigitalOceanだけで、VultrとUpCloudの料金は読み取っていないため、料金の比較は行っていません。DigitalOceanのほうが安いという意味ではありません。',
+          '**PromptQuorumが全体を読み取れた唯一のGPU時間単価表（VultrとUpCloudの料金表はここでは読み取っていません）とDropletベースのワークフローが欲しいならDigitalOcean、Vultrがドキュメントに載せているGPU（例：NVIDIA GH200、A16、AMD Instinct）がワークロードに合うならVultr、フィンランド拠点のプロバイダーが重要ならUpCloudを選びましょう。** 他のインフラがすでにそこにあるなら、3社とも妥当な選択です。\n\n1時間あたりの最安値が目的なら、マーケットプレイスが最初の選択肢になるのが一般的です。代わりに、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)のマーケットプレイスと、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。\n\nPromptQuorumが全料金表を読み取ったのはDigitalOceanだけで、VultrとUpCloudの料金は読み取っていないため、料金の比較は行っていません。DigitalOceanのほうが安いという意味ではありません。',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '代替サービス',
         content: '**この3社が合わない場合は、専門サービスに乗り換えるか、ハイパースケーラーに移りましょう。**',
         items: [
-          '**時間単価を比較するマーケットプレイス：** [RunPod](/ja/power-local-llm/runpod-review)または[Vast.ai](/ja/power-local-llm/vast-ai-review)。[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)もご覧ください。',
+          '**時間単価を比較するマーケットプレイス：** [Runpod](/ja/power-local-llm/runpod-review)または[Vast.ai](/ja/power-local-llm/vast-ai-review)。[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)もご覧ください。',
           '**ハイパースケーラーとの比較：** [AI企業向けのDigitalOceanとAWSの比較](/ja/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies)。',
           '**EUのデータ規則：** [EUのクラウドGPUとGDPR](/ja/local-llms/eu-cloud-gpu-gdpr-2026)と[データ所在地とソブリンAI](/ja/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise)。',
           '**時間単価の目安：** [クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)と[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。',
@@ -1579,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'DigitalOceanのデータ処理契約はGDPRについて何と述べていますか？', a: 'DigitalOceanは、GDPRに言及したデータ処理契約を公開しており、EEA外への移転にはEU-U.S. Data Privacy Frameworkまたは標準契約条項に依拠していますが、このフレームワークの法的地位は変わる可能性があります。GPU Dropletのページ自体にGDPRの記載はありません。法的助言ではありませんので、データ保護責任者にご相談ください。' },
           { q: 'これらのプロバイダーでGPU付きのKubernetesを使えますか？', a: 'DigitalOceanは、GPU Dropletが自社のKubernetesサービスと連携すると述べており、UpCloudはManaged Kubernetes向けのGPU Nodesのページを記載しています。VultrのKubernetesでのGPU対応は、ここでは確認していません。' },
           { q: 'DigitalOceanはベアメタルのGPUサーバーを提供していますか？', a: 'はい。NVIDIA H100、H200、またはAMD MI300Xを搭載した8GPUのサーバーが、NYC1とAMS3に掲載されています。DigitalOceanの営業を通じた契約で提供され、料金は載っておらず、Paperspaceアカウントを通じて課金されます（プロバイダーのドキュメントによる、2026-11-22確認）。' },
-          { q: 'これらのプロバイダーはRunPodやVast.aiより安いですか？', a: 'PromptQuorumはそれを確認していません。これらは、他のサービスと同じアカウントでGPUを使いたいチーム向けの汎用クラウドで、1時間あたりの最安値を探す場合はマーケットプレイスを見るのが一般的です。各ページの最新料金を比較してください。' },
+          { q: 'これらのプロバイダーはRunpodやVast.aiより安いですか？', a: 'PromptQuorumはそれを確認していません。これらは、他のサービスと同じアカウントでGPUを使いたいチーム向けの汎用クラウドで、1時間あたりの最安値を探す場合はマーケットプレイスを見るのが一般的です。各ページの最新料金を比較してください。' },
           { q: '70Bモデルにはどれが向いていますか？', a: '70Bモデルを4ビットで動かすには、一般に約40GB以上のVRAMが必要なため、48GBのGPUはぎりぎりで、80GB以上のGPUなら余裕があります。DigitalOceanはHGX H100（80GB）をオンデマンドでGPU1時間あたり4.41ドルと記載しています（2026-11-22確認）。' },
           { q: '停止したGPUサーバーにも費用がかかりますか？', a: 'DigitalOceanでは、電源オフのGPU Dropletも破棄するまで課金されます（プロバイダーのドキュメントによる、2026-11-22確認）。UpCloudでは、スポットサーバーの停止中も、接続されたストレージと予約済みIPの課金が続きます。不要になったサーバーは破棄してください。' },
           { q: 'この比較はラボテストの結果ですか？', a: 'いいえ。各プロバイダーのページとドキュメントに基づいています。適合度のスコアは付けておらず、推奨はPromptQuorumの評価です。PromptQuorumはこれらのプロバイダーのGPUサーバーでベンチマークを行っていません。' },
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属する概要記事',
-          '[RunPodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — マーケットプレイスの料金比較',
+          '[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — マーケットプレイスの料金比較',
           '[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour) — 時間単価の目安',
           '[ローカルLLMのコスト計算ツール：購入とレンタル](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが有利なとき',
           '[ローカルLLMに必要なVRAMは？](/ja/local-llms/how-much-vram-local-llm) — まずGPUのサイズを決める',
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          '**如果你想要 PromptQuorum 完整读取过的唯一一份 GPU 每小时价格表（Vultr 和 UpCloud 的价格表此处未读取）和基于 Droplet 的工作流，选 DigitalOcean；如果 Vultr 文档列出的 GPU（例如 NVIDIA GH200、A16 或 AMD Instinct）适合你的工作负载，选 Vultr；如果总部位于芬兰的服务商对你很重要，选 UpCloud。** 当你的其他基础设施已经在那里时，三者都说得通。\n\n如果目标是尽可能低的每小时价格，市场型方案通常是首选。请改为比较[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)中的市场型方案，以及 [RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。\n\nPromptQuorum 只读取了 DigitalOcean 的完整价格表，没有读取 Vultr 和 UpCloud 的价格，因此不做价格比较。这并不是说 DigitalOcean 更便宜。',
+          '**如果你想要 PromptQuorum 完整读取过的唯一一份 GPU 每小时价格表（Vultr 和 UpCloud 的价格表此处未读取）和基于 Droplet 的工作流，选 DigitalOcean；如果 Vultr 文档列出的 GPU（例如 NVIDIA GH200、A16 或 AMD Instinct）适合你的工作负载，选 Vultr；如果总部位于芬兰的服务商对你很重要，选 UpCloud。** 当你的其他基础设施已经在那里时，三者都说得通。\n\n如果目标是尽可能低的每小时价格，市场型方案通常是首选。请改为比较[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)中的市场型方案，以及 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。\n\nPromptQuorum 只读取了 DigitalOcean 的完整价格表，没有读取 Vultr 和 UpCloud 的价格，因此不做价格比较。这并不是说 DigitalOcean 更便宜。',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -1871,7 +1871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '替代方案',
         content: '**如果这三家都不合适，可以平移到专门的服务商，或升级到超大规模云。**',
         items: [
-          '**可比较每小时价格的市场型方案：** [RunPod](/zh/power-local-llm/runpod-review) 或 [Vast.ai](/zh/power-local-llm/vast-ai-review)；另见 [RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
+          '**可比较每小时价格的市场型方案：** [Runpod](/zh/power-local-llm/runpod-review) 或 [Vast.ai](/zh/power-local-llm/vast-ai-review)；另见 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
           '**超大规模云对比：** [AI 公司用 DigitalOcean 还是 AWS](/zh/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies)。',
           '**欧盟数据规则：** [欧盟云 GPU 与 GDPR](/zh/local-llms/eu-cloud-gpu-gdpr-2026)以及[数据驻留与主权 AI](/zh/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise)。',
           '**每小时价格背景：** [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)和[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。',
@@ -1902,7 +1902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'DigitalOcean 的数据处理协议对 GDPR 是怎么说的？', a: 'DigitalOcean 公布了一份引用 GDPR 的数据处理协议，对于向欧洲经济区以外的传输，依赖欧美数据隐私框架或标准合同条款；该框架的法律地位可能发生变化。GPU Droplet 页面本身没有 GDPR 声明。这不是法律建议；请咨询你的数据保护官。' },
           { q: '这些服务商能运行带 GPU 的 Kubernetes 吗？', a: 'DigitalOcean 称 GPU Droplet 与其 Kubernetes 服务集成，UpCloud 在文档中为托管 Kubernetes 提供了 GPU 节点页面。Vultr Kubernetes 的 GPU 支持在此未核实。' },
           { q: 'DigitalOcean 提供裸金属 GPU 服务器吗？', a: '提供，配备 NVIDIA H100、H200 或 AMD MI300X 的 8 GPU 服务器，列在 NYC1 和 AMS3。它们通过 DigitalOcean 销售按合同开通，没有列出价格，并通过 Paperspace 账户计费（据服务商文档，核实于 2026-11-22）。' },
-          { q: '这些服务商比 RunPod 或 Vast.ai 便宜吗？', a: 'PromptQuorum 没有核实这一点。它们是通用型云，面向希望在与其他服务相同的账户中使用 GPU 的团队；买家通常会去市场型平台寻找最低的每小时价格。请在各页面上比较实时价格。' },
+          { q: '这些服务商比 Runpod 或 Vast.ai 便宜吗？', a: 'PromptQuorum 没有核实这一点。它们是通用型云，面向希望在与其他服务相同的账户中使用 GPU 的团队；买家通常会去市场型平台寻找最低的每小时价格。请在各页面上比较实时价格。' },
           { q: '哪个最适合 70B 模型？', a: '4-bit 的 70B 模型通常需要约 40 GB 或更多显存，因此 48 GB 的 GPU 较紧，80 GB 或更大的 GPU 才有余量。DigitalOcean 列出 HGX H100（80 GB）按需每 GPU 小时 $4.41（核实于 2026-11-22）。' },
           { q: '已停止的 GPU 服务器还会产生费用吗？', a: '在 DigitalOcean 上，已关机的 GPU Droplet 在销毁前仍会计费（依据服务商文档，2026-11-22 核对）。在 UpCloud 上，Spot 服务器停止期间，挂载的存储和预留 IP 仍会计费。请销毁你不再需要的服务器。' },
           { q: '这篇对比是实验室测试吗？', a: '不是。本文依据服务商页面和文档撰写。本文不给出适配评分，建议属于 PromptQuorum 的评估。PromptQuorum 没有对这些服务商的 GPU 服务器做基准测试。' },
@@ -1913,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的总览',
-          '[RunPod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing) — 市场型价格对比',
+          '[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing) — 市场型价格对比',
           '[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 每小时费率背景',
           '[本地 LLM 成本计算器：自建与租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 何时租用更划算',
           '[本地 LLM 需要多少显存？](/zh/local-llms/how-much-vram-local-llm) — 先确定 GPU 规格',
@@ -2069,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          '**PromptQuorum이 전체를 읽은 유일한 GPU 시간당 가격표(Vultr와 UpCloud의 가격표는 여기서 읽지 않았습니다)와 Droplet 기반 워크플로를 원하면 DigitalOcean, Vultr가 문서화한 GPU(예: NVIDIA GH200, A16, AMD Instinct)가 워크로드에 맞으면 Vultr, 핀란드 기반 제공업체가 중요하면 UpCloud를 선택하십시오.** 세 곳 모두 다른 인프라가 이미 그곳에 있을 때 합리적인 선택입니다.\n\n가능한 한 낮은 시간당 가격이 목표라면 마켓플레이스가 보통 가장 먼저 살펴볼 곳입니다. 대신 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)의 마켓플레이스와 [RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 비교하십시오.\n\nPromptQuorum은 DigitalOcean의 전체 가격표만 읽었고 Vultr와 UpCloud의 가격은 읽지 않았으므로 가격 비교는 하지 않습니다. DigitalOcean이 더 저렴하다는 뜻은 아닙니다.',
+          '**PromptQuorum이 전체를 읽은 유일한 GPU 시간당 가격표(Vultr와 UpCloud의 가격표는 여기서 읽지 않았습니다)와 Droplet 기반 워크플로를 원하면 DigitalOcean, Vultr가 문서화한 GPU(예: NVIDIA GH200, A16, AMD Instinct)가 워크로드에 맞으면 Vultr, 핀란드 기반 제공업체가 중요하면 UpCloud를 선택하십시오.** 세 곳 모두 다른 인프라가 이미 그곳에 있을 때 합리적인 선택입니다.\n\n가능한 한 낮은 시간당 가격이 목표라면 마켓플레이스가 보통 가장 먼저 살펴볼 곳입니다. 대신 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)의 마켓플레이스와 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 비교하십시오.\n\nPromptQuorum은 DigitalOcean의 전체 가격표만 읽었고 Vultr와 UpCloud의 가격은 읽지 않았으므로 가격 비교는 하지 않습니다. DigitalOcean이 더 저렴하다는 뜻은 아닙니다.',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -2194,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '대안',
         content: '**이 세 곳이 맞지 않으면 전문 제공업체로 옮기거나 하이퍼스케일러로 올라가십시오.**',
         items: [
-          '**시간당 가격을 비교할 마켓플레이스:** [RunPod](/ko/power-local-llm/runpod-review) 또는 [Vast.ai](/ko/power-local-llm/vast-ai-review). [RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 참고하십시오.',
+          '**시간당 가격을 비교할 마켓플레이스:** [Runpod](/ko/power-local-llm/runpod-review) 또는 [Vast.ai](/ko/power-local-llm/vast-ai-review). [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 참고하십시오.',
           '**하이퍼스케일러 비교:** [AI 기업을 위한 DigitalOcean vs AWS](/ko/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies).',
           '**EU 데이터 규정:** [EU 클라우드 GPU와 GDPR](/ko/local-llms/eu-cloud-gpu-gdpr-2026), [데이터 거주지와 소버린 AI](/ko/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise).',
           '**시간당 가격 맥락:** [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour), [구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -2225,7 +2225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'DigitalOcean의 데이터 처리 계약은 GDPR에 대해 무엇이라고 말합니까?', a: 'DigitalOcean은 GDPR을 언급하는 데이터 처리 계약을 공개하며, EEA 밖으로의 전송에는 EU-U.S. Data Privacy Framework 또는 표준 계약 조항에 의존합니다. 이 프레임워크의 법적 지위는 바뀔 수 있습니다. GPU Droplet 페이지 자체에는 GDPR에 대한 언급이 없습니다. 법률 자문이 아니므로 개인정보 보호 책임자에게 문의하십시오.' },
           { q: '이 제공업체들에서 GPU와 함께 Kubernetes를 실행할 수 있습니까?', a: 'DigitalOcean은 GPU Droplet이 자사 Kubernetes 서비스와 통합된다고 안내하고, UpCloud는 Managed Kubernetes용 GPU Nodes 페이지를 문서화합니다. Vultr의 Kubernetes GPU 지원은 여기서 확인하지 못했습니다.' },
           { q: 'DigitalOcean은 베어메탈 GPU 서버를 제공합니까?', a: '네. NVIDIA H100, H200 또는 AMD MI300X를 탑재한 8-GPU 서버가 NYC1과 AMS3에 표시되어 있습니다. DigitalOcean 영업팀을 통한 계약으로 프로비저닝되고, 가격은 표시되지 않으며, Paperspace 계정을 통해 과금됩니다(제공업체 문서 기준, 2026-11-22 확인).' },
-          { q: '이 제공업체들은 RunPod나 Vast.ai보다 저렴합니까?', a: 'PromptQuorum은 이를 확인하지 않았습니다. 이들은 다른 서비스와 같은 계정에서 GPU를 쓰려는 팀을 위한 범용 클라우드이며, 시간당 최저 요금은 보통 마켓플레이스에서 찾습니다. 각 페이지에서 실시간 가격을 비교하십시오.' },
+          { q: '이 제공업체들은 Runpod나 Vast.ai보다 저렴합니까?', a: 'PromptQuorum은 이를 확인하지 않았습니다. 이들은 다른 서비스와 같은 계정에서 GPU를 쓰려는 팀을 위한 범용 클라우드이며, 시간당 최저 요금은 보통 마켓플레이스에서 찾습니다. 각 페이지에서 실시간 가격을 비교하십시오.' },
           { q: '70B 모델에는 어느 쪽이 가장 좋습니까?', a: '4비트 70B 모델은 일반적으로 VRAM이 약 40 GB 이상 필요하므로 48 GB GPU는 빠듯하고 80 GB 이상 GPU가 여유를 줍니다. DigitalOcean은 HGX H100(80 GB)을 온디맨드 GPU당 시간당 $4.41로 표시합니다(2026-11-22 확인).' },
           { q: '중지한 GPU 서버에도 비용이 듭니까?', a: 'DigitalOcean에서는 전원이 꺼진 GPU Droplet도 삭제할 때까지 과금됩니다(제공업체 문서 기준, 2026-11-22 확인). UpCloud에서는 스팟 서버가 중지된 동안에도 연결된 스토리지와 예약된 IP가 계속 과금됩니다. 더 이상 필요 없는 서버는 삭제하십시오.' },
           { q: '이 비교는 실험실 테스트입니까?', a: '아닙니다. 제공업체의 페이지와 문서를 근거로 합니다. 적합도 점수는 매기지 않으며, 권장 사항은 PromptQuorum의 평가입니다. PromptQuorum은 이 제공업체들의 GPU 서버를 벤치마크하지 않았습니다.' },
@@ -2236,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '함께 읽으면 좋은 글',
         items: [
           '[최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 이 페이지가 속한 종합 비교',
-          '[RunPod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 마켓플레이스 가격 비교',
+          '[Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 마켓플레이스 가격 비교',
           '[클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간당 요금 맥락',
           '[로컬 LLM 비용 계산기: 구매 vs 대여](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 대여가 유리한 경우',
           '[로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/local-llms/how-much-vram-local-llm) — 먼저 GPU 크기 정하기',
@@ -2392,7 +2392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          '**Escolha a DigitalOcean se quiser a única tabela de preços de GPU por hora que o PromptQuorum leu por completo (as da Vultr e da UpCloud não foram lidas aqui) e um fluxo baseado em Droplets; escolha a Vultr se as GPUs que ela documenta (por exemplo NVIDIA GH200, A16 ou AMD Instinct) atenderem à sua carga de trabalho; escolha a UpCloud se um provedor sediado na Finlândia for importante para você.** Os três fazem sentido quando sua outra infraestrutura já está lá.\n\nSe o objetivo é o menor preço possível por hora, os marketplaces costumam ser a primeira parada. Compare os marketplaces nos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e a comparação de [preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).\n\nO PromptQuorum leu apenas a tabela completa de preços da DigitalOcean; os preços da Vultr e da UpCloud não foram lidos pelo PromptQuorum, então nenhuma comparação de preços é feita. Isso não significa que a DigitalOcean seja mais barata.',
+          '**Escolha a DigitalOcean se quiser a única tabela de preços de GPU por hora que o PromptQuorum leu por completo (as da Vultr e da UpCloud não foram lidas aqui) e um fluxo baseado em Droplets; escolha a Vultr se as GPUs que ela documenta (por exemplo NVIDIA GH200, A16 ou AMD Instinct) atenderem à sua carga de trabalho; escolha a UpCloud se um provedor sediado na Finlândia for importante para você.** Os três fazem sentido quando sua outra infraestrutura já está lá.\n\nSe o objetivo é o menor preço possível por hora, os marketplaces costumam ser a primeira parada. Compare os marketplaces nos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e a comparação de [preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).\n\nO PromptQuorum leu apenas a tabela completa de preços da DigitalOcean; os preços da Vultr e da UpCloud não foram lidos pelo PromptQuorum, então nenhuma comparação de preços é feita. Isso não significa que a DigitalOcean seja mais barata.',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -2517,7 +2517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativas',
         content: '**Se estes três não servem, vá para um especialista ou suba para um hyperscaler.**',
         items: [
-          '**Marketplaces para comparar o preço por hora:** [RunPod](/pt/power-local-llm/runpod-review) ou [Vast.ai](/pt/power-local-llm/vast-ai-review); veja também [preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Marketplaces para comparar o preço por hora:** [Runpod](/pt/power-local-llm/runpod-review) ou [Vast.ai](/pt/power-local-llm/vast-ai-review); veja também [preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
           '**Comparação com hyperscaler:** [DigitalOcean vs AWS para empresas de IA](/pt/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies).',
           '**Regras de dados na UE:** [GPU na nuvem na UE e GDPR](/pt/local-llms/eu-cloud-gpu-gdpr-2026) e [residência de dados e IA soberana](/pt/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise).',
           '**Contexto de preço por hora:** [custo de GPU na nuvem por hora](/pt/prompt-bites/cloud-gpu-cost-per-hour) e [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -2548,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O que o acordo de processamento de dados da DigitalOcean diz sobre o GDPR?', a: 'A DigitalOcean publica um acordo de processamento de dados que faz referência ao GDPR e se apoia no EU-U.S. Data Privacy Framework ou nas Cláusulas Contratuais Padrão para transferências para fora do EEE; o status jurídico desse framework pode mudar. A própria página de GPU Droplets não traz declaração sobre o GDPR. Isto não é aconselhamento jurídico; consulte seu encarregado de proteção de dados.' },
           { q: 'Posso rodar Kubernetes com GPUs nesses provedores?', a: 'A DigitalOcean diz que os GPU Droplets se integram ao seu serviço Kubernetes, e a UpCloud documenta uma página de GPU Nodes para o Managed Kubernetes. O suporte a GPU no Kubernetes da Vultr não foi verificado aqui.' },
           { q: 'A DigitalOcean oferece servidores bare metal com GPU?', a: 'Sim, servidores com 8 GPUs NVIDIA H100, H200 ou AMD MI300X, listados em NYC1 e AMS3. Eles são provisionados por contrato pelo time de vendas da DigitalOcean, não listam preço e são cobrados por meio de uma conta Paperspace (segundo a documentação do provedor, conferida em 2026-11-22).' },
-          { q: 'Esses provedores são mais baratos que a RunPod ou a Vast.ai?', a: 'O PromptQuorum não verificou isso. São nuvens de uso geral voltadas a equipes que querem GPUs na mesma conta de outros serviços; os marketplaces costumam ser onde os compradores procuram a menor tarifa por hora. Compare os preços atuais em cada página.' },
+          { q: 'Esses provedores são mais baratos que a Runpod ou a Vast.ai?', a: 'O PromptQuorum não verificou isso. São nuvens de uso geral voltadas a equipes que querem GPUs na mesma conta de outros serviços; os marketplaces costumam ser onde os compradores procuram a menor tarifa por hora. Compare os preços atuais em cada página.' },
           { q: 'Qual é a melhor para um modelo de 70B?', a: 'Um modelo de 70B em 4 bits geralmente precisa de cerca de 40 GB ou mais de VRAM, então uma GPU de 48 GB é justa e uma GPU de 80 GB ou maior dá folga. A DigitalOcean lista a HGX H100 (80 GB) a US$ 4,41 por GPU-hora sob demanda (conferido em 2026-11-22).' },
           { q: 'Um servidor com GPU parado ainda custa dinheiro?', a: 'Na DigitalOcean, GPU Droplets desligados continuam sendo cobrados até serem destruídos (conforme a documentação do provedor, verificado em 2026-11-22). Na UpCloud, o armazenamento anexado e os IPs reservados continuam cobrando enquanto um servidor spot está parado. Destrua os servidores de que você não precisa mais.' },
           { q: 'Esta comparação é um teste de laboratório?', a: 'Não. Ela se baseia nas páginas e na documentação dos provedores. Não são dadas notas de adequação, e as recomendações são uma avaliação do PromptQuorum. O PromptQuorum não fez benchmark de servidores com GPU nesses provedores.' },
@@ -2559,7 +2559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura Relacionada',
         items: [
           '[Melhores Provedores de GPU na Nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o panorama ao qual esta página pertence',
-          '[Preços RunPod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) — comparação de preços de marketplaces',
+          '[Preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) — comparação de preços de marketplaces',
           '[Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour) — contexto de tarifas por hora',
           '[Calculadora de Custo de LLM Local: Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar vence',
           '[Quanta VRAM os LLMs Locais Precisam?](/pt/local-llms/how-much-vram-local-llm) — dimensione a GPU primeiro',
@@ -2715,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم',
         content:
-          '**اختر DigitalOcean إذا أردت جدول أسعار GPU بالساعة الوحيد الذي قرأته PromptQuorum كاملًا (لم تُقرأ جداول Vultr وUpCloud هنا) وسير عمل قائمًا على Droplets؛ واختر Vultr إذا كانت وحدات GPU الموثقة لديها (مثل NVIDIA GH200 أو A16 أو AMD Instinct) تناسب حملك؛ واختر UpCloud إذا كان مزود مقره فنلندا يهمّك.** الثلاثة معقولة حين تكون بقية بنيتك التحتية لديها أصلًا.\n\nإذا كان الهدف أقل سعر ممكن بالساعة، فالأسواق هي المحطة الأولى المعتادة. قارن الأسواق في [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) ومقارنة [أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) بدلًا من ذلك.\n\nوقرأت PromptQuorum جدول أسعار DigitalOcean الكامل فقط ولم تقرأ أسعار Vultr وUpCloud، فلا تُجرى مقارنة أسعار. وهذا ليس تصريحًا بأن DigitalOcean أرخص.',
+          '**اختر DigitalOcean إذا أردت جدول أسعار GPU بالساعة الوحيد الذي قرأته PromptQuorum كاملًا (لم تُقرأ جداول Vultr وUpCloud هنا) وسير عمل قائمًا على Droplets؛ واختر Vultr إذا كانت وحدات GPU الموثقة لديها (مثل NVIDIA GH200 أو A16 أو AMD Instinct) تناسب حملك؛ واختر UpCloud إذا كان مزود مقره فنلندا يهمّك.** الثلاثة معقولة حين تكون بقية بنيتك التحتية لديها أصلًا.\n\nإذا كان الهدف أقل سعر ممكن بالساعة، فالأسواق هي المحطة الأولى المعتادة. قارن الأسواق في [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) ومقارنة [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) بدلًا من ذلك.\n\nوقرأت PromptQuorum جدول أسعار DigitalOcean الكامل فقط ولم تقرأ أسعار Vultr وUpCloud، فلا تُجرى مقارنة أسعار. وهذا ليس تصريحًا بأن DigitalOcean أرخص.',
       },
       howItWorks: {
         id: 'how-it-works',
@@ -2840,7 +2840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'البدائل',
         content: '**إذا لم تناسبك هذه الثلاثة، فانتقل جانبيًا إلى مزود متخصص أو اصعد إلى سحابة كبرى.**',
         items: [
-          '**أسواق لمقارنة السعر بالساعة:** [RunPod](/ar/power-local-llm/runpod-review) أو [Vast.ai](/ar/power-local-llm/vast-ai-review)؛ وراجع أيضًا [أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
+          '**أسواق لمقارنة السعر بالساعة:** [Runpod](/ar/power-local-llm/runpod-review) أو [Vast.ai](/ar/power-local-llm/vast-ai-review)؛ وراجع أيضًا [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
           '**مقارنة السحابات الكبرى:** [DigitalOcean مقابل AWS لشركات الذكاء الاصطناعي](/ar/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies).',
           '**قواعد بيانات الاتحاد الأوروبي:** [سحابة GPU في الاتحاد الأوروبي وGDPR](/ar/local-llms/eu-cloud-gpu-gdpr-2026) و[إقامة البيانات والذكاء الاصطناعي السيادي](/ar/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise).',
           '**سياق السعر بالساعة:** [تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) و[حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ماذا تقول اتفاقية معالجة البيانات لدى DigitalOcean عن GDPR؟', a: 'تنشر DigitalOcean اتفاقية معالجة بيانات تشير إلى GDPR وتعتمد على EU-U.S. Data Privacy Framework أو البنود التعاقدية القياسية (Standard Contractual Clauses) للنقل خارج المنطقة الاقتصادية الأوروبية؛ وقد يتغير الوضع القانوني لهذا الإطار. ولا تتضمن صفحة GPU Droplets نفسها أي بيان عن GDPR. وهذا ليس استشارة قانونية؛ اسأل مسؤول حماية البيانات لديك.' },
           { q: 'هل يمكنني تشغيل Kubernetes مع GPU لدى هؤلاء المزودين؟', a: 'تذكر DigitalOcean أن GPU Droplets تتكامل مع خدمة Kubernetes لديها، وتوثّق UpCloud صفحة GPU Nodes لـ Kubernetes المُدار. ولم يُتحقق هنا من دعم GPU في Kubernetes لدى Vultr.' },
           { q: 'هل تقدم DigitalOcean خوادم GPU من نوع bare metal؟', a: 'نعم، خوادم بثماني وحدات GPU من NVIDIA H100 أو H200 أو AMD MI300X، مُدرجة في NYC1 وAMS3. وتُجهَّز بعقد عبر مبيعات DigitalOcean، ولا تُدرج سعرًا، وتُفوتر عبر حساب Paperspace (بحسب وثائق المزود، جرى التحقق بتاريخ 2026-11-22).' },
-          { q: 'هل هؤلاء المزودون أرخص من RunPod أو Vast.ai؟', a: 'لم تتحقق PromptQuorum من ذلك. فهي سحابات عامة الغرض موجهة للفرق التي تريد GPU في الحساب نفسه مع الخدمات الأخرى؛ أما الأسواق فغالبًا ما يبحث فيها المشترون عن أقل سعر بالساعة. قارن الأسعار الحالية في كل صفحة.' },
+          { q: 'هل هؤلاء المزودون أرخص من Runpod أو Vast.ai؟', a: 'لم تتحقق PromptQuorum من ذلك. فهي سحابات عامة الغرض موجهة للفرق التي تريد GPU في الحساب نفسه مع الخدمات الأخرى؛ أما الأسواق فغالبًا ما يبحث فيها المشترون عن أقل سعر بالساعة. قارن الأسعار الحالية في كل صفحة.' },
           { q: 'أي منها الأفضل لنموذج 70B؟', a: 'يحتاج نموذج 70B بتكميم 4-bit عمومًا إلى نحو 40 GB أو أكثر من VRAM، فبطاقة 48 GB بالكاد تكفي، وبطاقة 80 GB أو أكبر تمنح هامشًا. وتُدرج DigitalOcean وحدة HGX H100 (80 GB) بسعر $4.41 لكل GPU-ساعة عند الطلب (جرى التحقق بتاريخ 2026-11-22).' },
           { q: 'هل يظل خادم GPU المتوقف يكلّف مالًا؟', a: 'لدى DigitalOcean، تظل GPU Droplets المُطفأة تُفوتر حتى تُدمَّر (بحسب وثائق المزود، جرى التحقق بتاريخ 2026-11-22). ولدى UpCloud، يواصل التخزين المرفق وعناوين IP المحجوزة الفوترة بينما يكون الخادم الفوري متوقفًا. دمّر الخوادم التي لم تعد تحتاجها.' },
           { q: 'هل هذه المقارنة اختبار مختبري؟', a: 'لا. فهي تستند إلى صفحات المزودين ووثائقهم. ولا تُمنح درجات للملاءمة، والتوصيات تقييم من PromptQuorum. ولم تجرِ PromptQuorum اختبارات أداء لخوادم GPU لدى هؤلاء المزودين.' },
@@ -2882,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) — النظرة العامة التي تنتمي إليها هذه الصفحة',
-          '[أسعار RunPod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — مقارنة أسعار الأسواق',
+          '[أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — مقارنة أسعار الأسواق',
           '[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — سياق السعر بالساعة',
           '[حاسبة تكلفة LLM المحلي: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يفوز الاستئجار',
           '[كم VRAM تحتاج نماذج LLM المحلية؟](/ar/local-llms/how-much-vram-local-llm) — حدّد حجم GPU أولًا',

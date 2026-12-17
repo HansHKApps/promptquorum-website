@@ -28,10 +28,10 @@ const AFFILIATE_LINKS_EN = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0.34-3.99/hr',
-    label: 'Check RunPod pricing for load-testing before you commit to hardware',
+    label: 'Check Runpod pricing for load-testing before you commit to hardware',
   },
 ]
 const AFFILIATE_LINKS_DE = [
@@ -44,10 +44,10 @@ const AFFILIATE_LINKS_DE = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod Cloud-GPU',
+    productName: 'Runpod Cloud-GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-3,99 $/Std.',
-    label: 'RunPod-Preise für Lasttests vor dem Hardwarekauf prüfen',
+    label: 'Runpod-Preise für Lasttests vor dem Hardwarekauf prüfen',
   },
 ]
 const AFFILIATE_LINKS_FR = [
@@ -60,10 +60,10 @@ const AFFILIATE_LINKS_FR = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-3,99 $/h',
-    label: 'Voir les tarifs RunPod pour tester la charge avant d\'investir',
+    label: 'Voir les tarifs Runpod pour tester la charge avant d\'investir',
   },
 ]
 const AFFILIATE_LINKS_JA = [
@@ -76,10 +76,10 @@ const AFFILIATE_LINKS_JA = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod クラウドGPU',
+    productName: 'Runpod クラウドGPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-3.99/時間',
-    label: 'ハードウェア導入前の負荷テスト用RunPod料金を見る',
+    label: 'ハードウェア導入前の負荷テスト用Runpod料金を見る',
   },
 ]
 const AFFILIATE_LINKS_ZH = [
@@ -92,10 +92,10 @@ const AFFILIATE_LINKS_ZH = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod 云GPU',
+    productName: 'Runpod 云GPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-3.99/小时',
-    label: '投入硬件前查看RunPod负载测试价格',
+    label: '投入硬件前查看Runpod负载测试价格',
   },
 ]
 const AFFILIATE_LINKS_ES = [
@@ -108,10 +108,10 @@ const AFFILIATE_LINKS_ES = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-3,99 $/h',
-    label: 'Ver precios de RunPod para pruebas de carga antes de invertir',
+    label: 'Ver precios de Runpod para pruebas de carga antes de invertir',
   },
 ]
 const AFFILIATE_LINKS_PT = [
@@ -124,10 +124,10 @@ const AFFILIATE_LINKS_PT = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: 'US$ 0,34-3,99/h',
-    label: 'Ver preços da RunPod para testes de carga antes de investir',
+    label: 'Ver preços da Runpod para testes de carga antes de investir',
   },
 ]
 const AFFILIATE_LINKS_AR = [
@@ -140,10 +140,10 @@ const AFFILIATE_LINKS_AR = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0.34-3.99$/ساعة',
-    label: 'تحقق من أسعار RunPod لاختبار الحمل قبل الاستثمار في الأجهزة',
+    label: 'تحقق من أسعار Runpod لاختبار الحمل قبل الاستثمار في الأجهزة',
   },
 ]
 const AFFILIATE_LINKS_KO = [
@@ -156,10 +156,10 @@ const AFFILIATE_LINKS_KO = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod 클라우드 GPU',
+    productName: 'Runpod 클라우드 GPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-3.99/시간',
-    label: '하드웨어 투자 전 부하 테스트용 RunPod 가격 확인',
+    label: '하드웨어 투자 전 부하 테스트용 Runpod 가격 확인',
   },
 ]
 
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**EU AI Act classification:** AI systems used for recruitment, candidate screening, and worker-performance evaluation are categorized as high-risk under Annex III of Regulation (EU) 2024/1689.',
           '**NYC Local Law 144:** requires an independent bias audit, published results, and candidate notice for any "automated employment decision tool" used to substantially assist hiring decisions in New York City.',
           '**Mainstream platforms compared here:** Workday, HireVue, Paradox (Olivia), Lattice, 15Five, Culture Amp, Textio, and Eightfold AI — each a real, currently active product, not a hypothetical.',
-          '**Self-hosted infrastructure cost range:** roughly $0.34–$4.29/hour for on-demand cloud GPUs from RTX 4090 to H100 class (RunPod and Lambda price pages), suitable for a mid-size (7–32B parameter) model pilot, before factoring in engineering time.',
+          '**Self-hosted infrastructure cost range:** roughly $0.34–$4.29/hour for on-demand cloud GPUs from RTX 4090 to H100 class (Runpod and Lambda price pages), suitable for a mid-size (7–32B parameter) model pilot, before factoring in engineering time.',
           '**This is not legal advice** — regulatory obligations for AI in hiring and HR vary by jurisdiction and change over time; verify current requirements with counsel before deployment.',
         ],
       },
@@ -409,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Regulation (EU) 2026/1744 (AI Omnibus), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — secondary report of the 24 July 2026 publication and the 2 December 2027 date for stand-alone Annex III systems; confirm against the Official Journal.',
           '[GDPR Article 22](https://gdpr-info.eu/art-22-gdpr/) — right not to be subject to decisions based solely on automated processing.',
           '[LGPD (Lei 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — Article 20, review of automated decisions.',
-          'Vendor price pages used for the figures in this guide: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [RunPod](https://www.runpod.io/pricing) — prices change, check the vendor page.',
+          'Vendor price pages used for the figures in this guide: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [Runpod](https://www.runpod.io/pricing) — prices change, check the vendor page.',
         ],
       },
       faq: {
@@ -564,7 +564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**EU-KI-Gesetz-Einstufung:** KI-Systeme für Recruiting, Bewerber-Screening und Leistungsbewertung von Beschäftigten gelten nach Anhang III der Verordnung (EU) 2024/1689 als hochriskant.',
           '**NYC Local Law 144:** verlangt ein unabhängiges Bias-Audit, veröffentlichte Ergebnisse und Bewerber-Information für jedes "automatisierte Einstellungsentscheidungs-Werkzeug", das Einstellungsentscheidungen in New York City wesentlich unterstützt.',
           '**Hier verglichene gängige Plattformen:** Workday, HireVue, Paradox (Olivia), Lattice, 15Five, Culture Amp, Textio und Eightfold AI — jeweils reale, aktuell aktive Produkte, keine hypothetischen Beispiele.',
-          '**Kostenspanne für selbst gehostete Infrastruktur:** etwa 0,34–4,29 $/Stunde für On-Demand-Cloud-GPUs von der RTX-4090- bis zur H100-Klasse (Preisseiten von RunPod und Lambda), geeignet für einen Pilot mit einem mittelgroßen Modell (7–32B Parameter), vor Berücksichtigung des Entwicklungsaufwands.',
+          '**Kostenspanne für selbst gehostete Infrastruktur:** etwa 0,34–4,29 $/Stunde für On-Demand-Cloud-GPUs von der RTX-4090- bis zur H100-Klasse (Preisseiten von Runpod und Lambda), geeignet für einen Pilot mit einem mittelgroßen Modell (7–32B Parameter), vor Berücksichtigung des Entwicklungsaufwands.',
           '**Dies ist keine Rechtsberatung** — regulatorische Pflichten für KI in Recruiting und HR variieren je nach Rechtsraum und ändern sich; aktuelle Anforderungen vor dem Einsatz mit Rechtsberatung prüfen.',
         ],
       },
@@ -711,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Verordnung (EU) 2026/1744 (KI-Omnibus), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — Sekundärbericht zur Veröffentlichung am 24. Juli 2026 und zum 2. Dezember 2027 für eigenständige Anhang-III-Systeme; mit dem Amtsblatt abgleichen.',
           '[DSGVO Art. 22](https://gdpr-info.eu/art-22-gdpr/) — Recht, keiner ausschließlich automatisierten Entscheidung unterworfen zu werden.',
           '[LGPD (Lei 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — Art. 20, Überprüfung automatisierter Entscheidungen.',
-          'Preisseiten der Anbieter für die Angaben in diesem Leitfaden: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [RunPod](https://www.runpod.io/pricing) — Preise ändern sich, prüfen Sie die Anbieterseite.',
+          'Preisseiten der Anbieter für die Angaben in diesem Leitfaden: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [Runpod](https://www.runpod.io/pricing) — Preise ändern sich, prüfen Sie die Anbieterseite.',
         ],
       },
       faq: {
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Classification règlement IA UE :** les systèmes IA utilisés pour le recrutement, le tri de candidats et l\'évaluation de la performance des travailleurs sont classés à haut risque à l\'annexe III du règlement (UE) 2024/1689.',
           '**Local Law 144 de New York :** exige un audit de biais indépendant, des résultats publiés et une notification aux candidats pour tout « outil automatisé de décision d\'emploi » assistant substantiellement une décision d\'embauche à New York.',
           '**Plateformes courantes comparées ici :** Workday, HireVue, Paradox (Olivia), Lattice, 15Five, Culture Amp, Textio et Eightfold AI — des produits réels et actuellement actifs, pas hypothétiques.',
-          '**Fourchette de coût de l\'infrastructure auto-hébergée :** environ 0,34 à 4,29 $/heure pour des GPU cloud à la demande, de la classe RTX 4090 à H100 (pages tarifs de RunPod et Lambda), adaptés à un pilote de modèle de taille moyenne (7 à 32 milliards de paramètres), hors temps d\'ingénierie.',
+          '**Fourchette de coût de l\'infrastructure auto-hébergée :** environ 0,34 à 4,29 $/heure pour des GPU cloud à la demande, de la classe RTX 4090 à H100 (pages tarifs de Runpod et Lambda), adaptés à un pilote de modèle de taille moyenne (7 à 32 milliards de paramètres), hors temps d\'ingénierie.',
           '**Ceci n\'est pas un conseil juridique** — les obligations réglementaires pour l\'IA en recrutement et RH varient selon la juridiction et évoluent ; vérifiez les exigences actuelles auprès d\'un conseil juridique avant le déploiement.',
         ],
       },
@@ -1013,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Règlement (UE) 2026/1744 (omnibus IA), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — compte rendu secondaire de la publication du 24 juillet 2026 et de la date du 2 décembre 2027 pour les systèmes autonomes de l\'annexe III ; à vérifier au Journal officiel.',
           '[RGPD, article 22](https://gdpr-info.eu/art-22-gdpr/) — droit de ne pas faire l\'objet d\'une décision fondée exclusivement sur un traitement automatisé.',
           '[LGPD (Lei 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — article 20, révision des décisions automatisées.',
-          'Pages tarifs des éditeurs utilisées pour les chiffres de ce guide : [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [RunPod](https://www.runpod.io/pricing) — les prix changent, vérifiez la page de l\'éditeur.',
+          'Pages tarifs des éditeurs utilisées pour les chiffres de ce guide : [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [Runpod](https://www.runpod.io/pricing) — les prix changent, vérifiez la page de l\'éditeur.',
         ],
       },
       faq: {
@@ -1168,7 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**EU AI法の分類：** 採用・候補者スクリーニング・労働者の業績評価に使われるAIシステムは、規則（EU）2024/1689の附属書IIIで高リスクに分類される。',
           '**NYC Local Law 144：** ニューヨーク市の採用判断を実質的に支援する「自動雇用意思決定ツール」には、独立したバイアス監査、結果の公表、候補者への通知が義務付けられる。',
           '**本記事で比較した大手プラットフォーム：** Workday、HireVue、Paradox（Olivia）、Lattice、15Five、Culture Amp、Textio、Eightfold AI——いずれも仮定の例ではなく、現在実際に稼働している製品。',
-          '**セルフホスト基盤のコスト目安：** RTX 4090クラスからH100クラスまでのオンデマンドクラウドGPUで、時間あたり約0.34〜4.29ドル（RunPodとLambdaの料金ページ）。中規模（70億〜320億パラメータ）モデルのパイロットに適しており、エンジニアリング工数は含みません。',
+          '**セルフホスト基盤のコスト目安：** RTX 4090クラスからH100クラスまでのオンデマンドクラウドGPUで、時間あたり約0.34〜4.29ドル（RunpodとLambdaの料金ページ）。中規模（70億〜320億パラメータ）モデルのパイロットに適しており、エンジニアリング工数は含みません。',
           '**本記事は法的助言ではありません**——採用・HRにおけるAI活用の規制上の義務は法域により異なり変化するため、導入前に弁護士へ現行要件を確認してください。',
         ],
       },
@@ -1315,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[規則(EU) 2026/1744（AIオムニバス）、National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — 2026年7月24日の公布と、附属書III単独型システムの2027年12月2日適用を伝える二次報道。EU官報で確認してください。',
           '[GDPR第22条](https://gdpr-info.eu/art-22-gdpr/) — 自動処理のみに基づく決定の対象とされない権利。',
           '[LGPD (Lei 13.709/2018)、Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — 第20条、自動化された決定の見直し。',
-          '本ガイドの数値に使用した各社の料金ページ：[Lattice](https://lattice.com/pricing)、[15Five](https://www.15five.com/pricing)、[Culture Amp](https://www.cultureamp.com/pricing)、[Lambda](https://lambda.ai/pricing)、[RunPod](https://www.runpod.io/pricing) — 価格は変わるため各社のページで確認してください。',
+          '本ガイドの数値に使用した各社の料金ページ：[Lattice](https://lattice.com/pricing)、[15Five](https://www.15five.com/pricing)、[Culture Amp](https://www.cultureamp.com/pricing)、[Lambda](https://lambda.ai/pricing)、[Runpod](https://www.runpod.io/pricing) — 価格は変わるため各社のページで確認してください。',
         ],
       },
       faq: {
@@ -1472,7 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**欧盟AI法案分类：** 根据第（EU）2024/1689号条例附件III，用于招聘、候选人筛选和员工绩效评估的AI系统被归类为高风险。',
           '**NYC Local Law 144：** 要求在纽约市使用实质性辅助招聘决策的"自动化就业决策工具"时，进行独立偏见审计、公布结果摘要并告知候选人。',
           '**本文对比的主流平台：** Workday、HireVue、Paradox（Olivia）、Lattice、15Five、Culture Amp、Textio和Eightfold AI——均为真实、目前正在运营的产品，而非假设案例。',
-          '**自托管基础设施成本区间：** 按需云GPU（RTX 4090至H100级别，参见RunPod与Lambda价格页）每小时约0.34至4.29美元，适合中等规模（70亿至320亿参数）模型试点，不含工程投入时间。',
+          '**自托管基础设施成本区间：** 按需云GPU（RTX 4090至H100级别，参见Runpod与Lambda价格页）每小时约0.34至4.29美元，适合中等规模（70亿至320亿参数）模型试点，不含工程投入时间。',
           '**本文不构成法律意见**——招聘和HR中AI应用的监管义务因司法辖区而异且会变化；部署前请与律师核实现行要求。',
         ],
       },
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[法规(EU) 2026/1744（AI综合修订）, National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — 关于2026年7月24日公布及附件III独立系统2027年12月2日适用的二手报道；请以官方公报为准。',
           '[GDPR第22条](https://gdpr-info.eu/art-22-gdpr/) — 不受仅基于自动化处理的决定约束的权利。',
           '[LGPD (Lei 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — 第20条，自动化决定的复核。',
-          '本指南数据所用的厂商价格页：[Lattice](https://lattice.com/pricing)、[15Five](https://www.15five.com/pricing)、[Culture Amp](https://www.cultureamp.com/pricing)、[Lambda](https://lambda.ai/pricing)、[RunPod](https://www.runpod.io/pricing) — 价格会变动，请以厂商页面为准。',
+          '本指南数据所用的厂商价格页：[Lattice](https://lattice.com/pricing)、[15Five](https://www.15five.com/pricing)、[Culture Amp](https://www.cultureamp.com/pricing)、[Lambda](https://lambda.ai/pricing)、[Runpod](https://www.runpod.io/pricing) — 价格会变动，请以厂商页面为准。',
         ],
       },
       faq: {
@@ -1776,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Clasificación del Reglamento de IA de la UE:** los sistemas de IA usados para reclutamiento, filtrado de candidatos y evaluación del desempeño de trabajadores se clasifican como de alto riesgo bajo el Anexo III del Reglamento (UE) 2024/1689.',
           '**Local Law 144 de Nueva York:** exige una auditoría de sesgo independiente, resultados publicados y notificación a candidatos para toda "herramienta automatizada de decisión de empleo" usada para asistir sustancialmente decisiones de contratación en Nueva York.',
           '**Plataformas habituales comparadas aquí:** Workday, HireVue, Paradox (Olivia), Lattice, 15Five, Culture Amp, Textio y Eightfold AI —cada una un producto real y actualmente activo, no hipotético.',
-          '**Rango de costo de infraestructura autoalojada:** aproximadamente entre 0,34 y 4,29 $/hora por GPU en la nube bajo demanda, de la clase RTX 4090 a H100 (páginas de precios de RunPod y Lambda), adecuado para un piloto de modelo de tamaño medio (7-32 mil millones de parámetros), sin contar el tiempo de ingeniería.',
+          '**Rango de costo de infraestructura autoalojada:** aproximadamente entre 0,34 y 4,29 $/hora por GPU en la nube bajo demanda, de la clase RTX 4090 a H100 (páginas de precios de Runpod y Lambda), adecuado para un piloto de modelo de tamaño medio (7-32 mil millones de parámetros), sin contar el tiempo de ingeniería.',
           '**Esto no es asesoramiento legal** —las obligaciones regulatorias para la IA en reclutamiento y RR. HH. varían según la jurisdicción y cambian con el tiempo; verifica los requisitos vigentes con un abogado antes del despliegue.',
         ],
       },
@@ -1923,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reglamento (UE) 2026/1744 (ómnibus de IA), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — informe secundario sobre la publicación del 24 de julio de 2026 y la fecha del 2 de diciembre de 2027 para sistemas independientes del anexo III; contrasta con el Diario Oficial.',
           '[RGPD, artículo 22](https://gdpr-info.eu/art-22-gdpr/) — derecho a no ser objeto de decisiones basadas únicamente en tratamiento automatizado.',
           '[LGPD (Lei 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — artículo 20, revisión de decisiones automatizadas.',
-          'Páginas de precios de los proveedores usadas para las cifras de esta guía: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [RunPod](https://www.runpod.io/pricing) — los precios cambian, revisa la página del proveedor.',
+          'Páginas de precios de los proveedores usadas para las cifras de esta guía: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [Runpod](https://www.runpod.io/pricing) — los precios cambian, revisa la página del proveedor.',
         ],
       },
       faq: {
@@ -2078,7 +2078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Classificação do AI Act da UE:** sistemas de IA usados para recrutamento, triagem de candidatos e avaliação de desempenho de trabalhadores são classificados como alto risco no Anexo III do Regulamento (UE) 2024/1689.',
           '**Local Law 144 de Nova York:** exige auditoria de viés independente, resultados publicados e notificação a candidatos para qualquer "ferramenta automatizada de decisão de emprego" usada para apoiar substancialmente decisões de contratação em Nova York.',
           '**Plataformas usuais comparadas aqui:** Workday, HireVue, Paradox (Olivia), Lattice, 15Five, Culture Amp, Textio e Eightfold AI — todos produtos reais e atualmente ativos, não hipotéticos.',
-          '**Faixa de custo da infraestrutura auto-hospedada:** aproximadamente US$ 0,34–4,29/hora por GPU em nuvem sob demanda, da classe RTX 4090 à H100 (páginas de preços da RunPod e da Lambda), adequada para um piloto de modelo de porte médio (7–32 bilhões de parâmetros), antes de contar o tempo de engenharia.',
+          '**Faixa de custo da infraestrutura auto-hospedada:** aproximadamente US$ 0,34–4,29/hora por GPU em nuvem sob demanda, da classe RTX 4090 à H100 (páginas de preços da Runpod e da Lambda), adequada para um piloto de modelo de porte médio (7–32 bilhões de parâmetros), antes de contar o tempo de engenharia.',
           '**Isto não é aconselhamento jurídico** — obrigações regulatórias para IA em recrutamento e RH variam por jurisdição e mudam com o tempo; verifique os requisitos atuais com um advogado antes da implantação.',
         ],
       },
@@ -2225,7 +2225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Regulamento (UE) 2026/1744 (omnibus de IA), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — relato secundário da publicação de 24 de julho de 2026 e da data de 2 de dezembro de 2027 para sistemas autônomos do Anexo III; confirme no Jornal Oficial.',
           '[GDPR, art. 22](https://gdpr-info.eu/art-22-gdpr/) — direito de não ser submetido a decisões baseadas unicamente em tratamento automatizado.',
           '[LGPD (Lei 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — art. 20, revisão de decisões automatizadas.',
-          'Páginas de preços dos fornecedores usadas para os números deste guia: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [RunPod](https://www.runpod.io/pricing) — os preços mudam, confira a página do fornecedor.',
+          'Páginas de preços dos fornecedores usadas para os números deste guia: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [Runpod](https://www.runpod.io/pricing) — os preços mudam, confira a página do fornecedor.',
         ],
       },
       faq: {
@@ -2380,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تصنيف قانون الذكاء الاصطناعي الأوروبي:** تُصنَّف أنظمة الذكاء الاصطناعي المستخدمة في التوظيف وفرز المرشحين وتقييم أداء العاملين على أنها عالية المخاطر بموجب الملحق الثالث من اللائحة (EU) 2024/1689.',
           '**قانون نيويورك المحلي رقم 144:** يشترط تدقيق تحيز مستقل ونشر النتائج وإشعار المرشحين لأي "أداة قرار توظيف آلية" تُستخدم للمساعدة الجوهرية في قرارات التوظيف داخل مدينة نيويورك.',
           '**المنصات الشائعة التي تمت مقارنتها هنا:** Workday وHireVue وParadox (Olivia) وLattice و15Five وCulture Amp وTextio وEightfold AI — جميعها منتجات حقيقية ونشطة حاليًا، وليست افتراضية.',
-          '**نطاق تكلفة البنية التحتية المستضافة ذاتيًا:** حوالي 0.34–4.29 دولارًا في الساعة لوحدات GPU سحابية عند الطلب من فئة RTX 4090 إلى H100 (صفحتا أسعار RunPod وLambda)، مناسبة لتجربة نموذج متوسط الحجم (7–32 مليار معلمة)، دون احتساب وقت الهندسة.',
+          '**نطاق تكلفة البنية التحتية المستضافة ذاتيًا:** حوالي 0.34–4.29 دولارًا في الساعة لوحدات GPU سحابية عند الطلب من فئة RTX 4090 إلى H100 (صفحتا أسعار Runpod وLambda)، مناسبة لتجربة نموذج متوسط الحجم (7–32 مليار معلمة)، دون احتساب وقت الهندسة.',
           '**هذا ليس استشارة قانونية** — تختلف الالتزامات التنظيمية للذكاء الاصطناعي في التوظيف والموارد البشرية باختلاف الولاية القضائية وتتغير مع الوقت؛ تحقق من المتطلبات الحالية مع محامٍ قبل النشر.',
         ],
       },
@@ -2527,7 +2527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[اللائحة (EU) 2026/1744 (حزمة تبسيط الذكاء الاصطناعي)، National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — تقرير ثانوي عن النشر في 24 يوليو 2026 وموعد 2 ديسمبر 2027 للأنظمة المستقلة في الملحق III؛ قارنه بالجريدة الرسمية.',
           '[المادة 22 من GDPR](https://gdpr-info.eu/art-22-gdpr/) — الحق في عدم الخضوع لقرار مبني على المعالجة الآلية وحدها.',
           '[قانون LGPD (Lei 13.709/2018)، Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — المادة 20، مراجعة القرارات الآلية.',
-          'صفحات أسعار الموردين المستخدمة لأرقام هذا الدليل: [Lattice](https://lattice.com/pricing)، [15Five](https://www.15five.com/pricing)، [Culture Amp](https://www.cultureamp.com/pricing)، [Lambda](https://lambda.ai/pricing)، [RunPod](https://www.runpod.io/pricing) — الأسعار تتغير، فراجع صفحة المورّد.',
+          'صفحات أسعار الموردين المستخدمة لأرقام هذا الدليل: [Lattice](https://lattice.com/pricing)، [15Five](https://www.15five.com/pricing)، [Culture Amp](https://www.cultureamp.com/pricing)، [Lambda](https://lambda.ai/pricing)، [Runpod](https://www.runpod.io/pricing) — الأسعار تتغير، فراجع صفحة المورّد.',
         ],
       },
       faq: {
@@ -2684,7 +2684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**EU AI법 분류:** 채용, 후보자 심사, 근로자 성과 평가에 사용되는 AI 시스템은 규정(EU) 2024/1689의 부속서 III에 따라 고위험으로 분류됩니다.',
           '**NYC Local Law 144:** 뉴욕시에서 채용 결정을 실질적으로 보조하는 "자동화된 고용 의사결정 도구"를 사용하는 경우 독립적인 편향 감사, 결과 공개, 후보자 통지를 요구합니다.',
           '**본 글에서 비교한 주요 플랫폼:** Workday, HireVue, Paradox(Olivia), Lattice, 15Five, Culture Amp, Textio, Eightfold AI — 모두 가상의 예시가 아닌 현재 실제로 운영 중인 제품입니다.',
-          '**자체 호스팅 인프라 비용 범위:** RTX 4090급부터 H100급까지 온디맨드 클라우드 GPU 기준 시간당 약 0.34~4.29달러(RunPod·Lambda 가격 페이지)이며, 중형(70억~320억 매개변수) 모델 파일럿에 적합하고 엔지니어링 투입 시간은 별도입니다.',
+          '**자체 호스팅 인프라 비용 범위:** RTX 4090급부터 H100급까지 온디맨드 클라우드 GPU 기준 시간당 약 0.34~4.29달러(Runpod·Lambda 가격 페이지)이며, 중형(70억~320억 매개변수) 모델 파일럿에 적합하고 엔지니어링 투입 시간은 별도입니다.',
           '**본 글은 법적 자문이 아닙니다** — 채용 및 HR 분야 AI 활용에 대한 규제 의무는 관할권마다 다르며 변화하므로, 도입 전 변호사와 현행 요건을 확인하십시오.',
         ],
       },
@@ -2831,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[규정 (EU) 2026/1744 (AI 옴니버스), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — 2026년 7월 24일 게재와 부속서 III 독립형 시스템의 2027년 12월 2일 적용을 전하는 2차 보도이며, EU 관보로 확인하십시오.',
           '[GDPR 제22조](https://gdpr-info.eu/art-22-gdpr/) — 자동화된 처리만에 의한 결정의 대상이 되지 않을 권리.',
           '[LGPD (Lei 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — 제20조, 자동화된 결정의 검토.',
-          '이 가이드의 수치에 사용한 공급업체 가격 페이지: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [RunPod](https://www.runpod.io/pricing) — 가격은 바뀌므로 공급업체 페이지를 확인하십시오.',
+          '이 가이드의 수치에 사용한 공급업체 가격 페이지: [Lattice](https://lattice.com/pricing), [15Five](https://www.15five.com/pricing), [Culture Amp](https://www.cultureamp.com/pricing), [Lambda](https://lambda.ai/pricing), [Runpod](https://www.runpod.io/pricing) — 가격은 바뀌므로 공급업체 페이지를 확인하십시오.',
         ],
       },
       faq: {

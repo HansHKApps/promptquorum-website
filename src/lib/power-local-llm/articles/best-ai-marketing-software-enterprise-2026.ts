@@ -33,10 +33,10 @@ const AFFILIATE_LINKS_EN = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0.34-4.39/hr',
-    label: 'Check RunPod pricing for load-testing before you commit to hardware',
+    label: 'Check Runpod pricing for load-testing before you commit to hardware',
   },
 ]
 
@@ -50,10 +50,10 @@ const AFFILIATE_LINKS_DE = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod Cloud-GPU',
+    productName: 'Runpod Cloud-GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-4,39 $/Std.',
-    label: 'RunPod-Preise für Lasttests vor dem Hardwarekauf prüfen',
+    label: 'Runpod-Preise für Lasttests vor dem Hardwarekauf prüfen',
   },
 ]
 
@@ -67,10 +67,10 @@ const AFFILIATE_LINKS_FR = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-4,39 $/h',
-    label: "Voir les tarifs RunPod pour tester la charge avant d'investir",
+    label: "Voir les tarifs Runpod pour tester la charge avant d'investir",
   },
 ]
 
@@ -84,10 +84,10 @@ const AFFILIATE_LINKS_JA = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod クラウドGPU',
+    productName: 'Runpod クラウドGPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-4.39/時間',
-    label: 'ハードウェア導入前の負荷テスト用RunPod料金を見る',
+    label: 'ハードウェア導入前の負荷テスト用Runpod料金を見る',
   },
 ]
 
@@ -101,10 +101,10 @@ const AFFILIATE_LINKS_ZH = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod 云GPU',
+    productName: 'Runpod 云GPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-4.39/小时',
-    label: '投入硬件前查看RunPod负载测试价格',
+    label: '投入硬件前查看Runpod负载测试价格',
   },
 ]
 
@@ -118,10 +118,10 @@ const AFFILIATE_LINKS_ES = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0,34-4,39 $/h',
-    label: 'Ver precios de RunPod para pruebas de carga antes de invertir',
+    label: 'Ver precios de Runpod para pruebas de carga antes de invertir',
   },
 ]
 
@@ -135,10 +135,10 @@ const AFFILIATE_LINKS_PT = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: 'US$ 0,34-4,39/h',
-    label: 'Ver preços da RunPod para testes de carga antes de investir',
+    label: 'Ver preços da Runpod para testes de carga antes de investir',
   },
 ]
 
@@ -152,10 +152,10 @@ const AFFILIATE_LINKS_AR = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod cloud GPU',
+    productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
     priceRange: '0.34-4.39$/ساعة',
-    label: 'تحقق من أسعار RunPod لاختبار الحمل قبل الاستثمار في الأجهزة',
+    label: 'تحقق من أسعار Runpod لاختبار الحمل قبل الاستثمار في الأجهزة',
   },
 ]
 
@@ -169,10 +169,10 @@ const AFFILIATE_LINKS_KO = [
   },
   {
     url: 'https://www.runpod.io/console/signup',
-    productName: 'RunPod 클라우드 GPU',
+    productName: 'Runpod 클라우드 GPU',
     productCategory: 'cloud-gpu',
     priceRange: '$0.34-4.39/시간',
-    label: '하드웨어 투자 전 부하 테스트용 RunPod 가격 확인',
+    label: '하드웨어 투자 전 부하 테스트용 Runpod 가격 확인',
   },
 ]
 
@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** California consumers can opt out of the sale or sharing of personal information, including for cross-context behavioral advertising. The CPPA\'s rules on automated decision-making technology (compliance from 1 January 2027) state that advertising to a consumer is not a "significant decision" under those rules.',
           '**Mainstream platforms compared here:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly and GenStudio), Jasper, Persado, and Jacquard.',
           '**EU AI Act Article 50:** applies from 2 August 2026. Providers must mark synthetic output in machine-readable form; deployers must disclose deepfakes and AI-generated text published to inform the public on matters of public interest, with exceptions.',
-          '**Cloud GPU list prices:** about $0.34–$3.19 per GPU-hour, from an RTX 4090 on RunPod to an A100 80 GB on Lambda (list prices dated 13 December 2026), before engineering time.',
+          '**Cloud GPU list prices:** about $0.34–$3.19 per GPU-hour, from an RTX 4090 on Runpod to an A100 80 GB on Lambda (list prices dated 13 December 2026), before engineering time.',
           '**This is not legal advice** — regulatory obligations for AI in marketing and advertising vary by jurisdiction and change over time; verify current requirements with counsel before deployment.',
         ],
       },
@@ -430,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Regulation (EU) 2024/1689 (the EU AI Act), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — Article 50 transparency obligations for AI systems generating synthetic content.',
           '[vLLM documentation](https://docs.vllm.ai/) — OpenAI-compatible serving layer referenced for the self-hosted deployment pattern.',
           '[CPPA: approved regulations text on automated decision-making technology](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definition of significant decision and compliance date.',
-          'Vendor pricing pages: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
+          'Vendor pricing pages: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [Runpod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
@@ -589,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** Verbraucher in Kalifornien können dem Verkauf oder der Weitergabe personenbezogener Daten widersprechen, auch für kontextübergreifende verhaltensbasierte Werbung. Die CPPA-Regeln zu automatisierten Entscheidungstechnologien (Einhaltung ab 1. Januar 2027) stellen klar, dass Werbung an Verbraucher keine „significant decision“ im Sinne dieser Regeln ist.',
           '**Hier verglichene etablierte Plattformen:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly und GenStudio), Jasper, Persado und Jacquard.',
           '**Artikel 50 der EU-KI-Verordnung:** gilt seit dem 2. August 2026. Anbieter müssen synthetische Ausgaben maschinenlesbar markieren; Betreiber müssen Deepfakes und KI-generierte Texte zu Themen von öffentlichem Interesse offenlegen, mit Ausnahmen.',
-          '**Listenpreise für Cloud-GPUs:** etwa 0,34–3,19 $ pro GPU-Stunde, von einer RTX 4090 bei RunPod bis zu einer A100 80 GB bei Lambda (Listenpreise Stand 13. Dezember 2026), ohne Engineering-Aufwand.',
+          '**Listenpreise für Cloud-GPUs:** etwa 0,34–3,19 $ pro GPU-Stunde, von einer RTX 4090 bei Runpod bis zu einer A100 80 GB bei Lambda (Listenpreise Stand 13. Dezember 2026), ohne Engineering-Aufwand.',
           '**Dies ist keine Rechtsberatung** — regulatorische Pflichten für KI im Marketing und in der Werbung unterscheiden sich je nach Rechtsraum und ändern sich mit der Zeit; aktuelle Anforderungen vor der Umsetzung mit Rechtsberatung abklären.',
         ],
       },
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Verordnung (EU) 2024/1689 (EU-KI-Verordnung), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — Artikel-50-Transparenzpflichten für KI-Systeme, die synthetische Inhalte generieren.',
           '[vLLM-Dokumentation](https://docs.vllm.ai/) — OpenAI-kompatible Serving-Schicht, referenziert für das selbst gehostete Bereitstellungsmuster.',
           '[CPPA: beschlossener Verordnungstext zu automatisierten Entscheidungstechnologien](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — Definition der „significant decision“ und Stichtag.',
-          'Preisseiten der Anbieter: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
+          'Preisseiten der Anbieter: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [Runpod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA :** les consommateurs californiens peuvent refuser la vente ou le partage de leurs informations personnelles, y compris pour la publicité comportementale intercontextuelle. Les règles de la CPPA sur la décision automatisée (conformité à partir du 1er janvier 2027) précisent que la publicité adressée à un consommateur n\'est pas une « significant decision » au sens de ces règles.',
           '**Plateformes courantes comparées ici :** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly et GenStudio), Jasper, Persado et Jacquard.',
           '**Article 50 de l\'AI Act :** applicable depuis le 2 août 2026. Les fournisseurs doivent marquer les sorties synthétiques de façon lisible par machine ; les déployeurs doivent signaler les deepfakes et les textes générés par IA destinés à informer le public sur des sujets d\'intérêt public, sauf exceptions.',
-          '**Tarifs publics des GPU cloud :** environ 0,34–3,19 $ par GPU et par heure, d\'une RTX 4090 chez RunPod à une A100 80 Go chez Lambda (tarifs au 13 décembre 2026), hors temps d\'ingénierie.',
+          '**Tarifs publics des GPU cloud :** environ 0,34–3,19 $ par GPU et par heure, d\'une RTX 4090 chez Runpod à une A100 80 Go chez Lambda (tarifs au 13 décembre 2026), hors temps d\'ingénierie.',
           "**Ceci n'est pas un conseil juridique** — les obligations réglementaires pour l'IA en marketing et publicité varient selon la juridiction et évoluent dans le temps ; vérifiez les exigences actuelles avec un conseil avant le déploiement.",
         ],
       },
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Règlement (UE) 2024/1689 (loi européenne sur l'IA), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — obligations de transparence de l'article 50 pour les systèmes d'IA générant du contenu synthétique.",
           '[Documentation vLLM](https://docs.vllm.ai/) — couche de service compatible OpenAI référencée pour le schéma de déploiement auto-hébergé.',
           '[CPPA : texte réglementaire approuvé sur la décision automatisée](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — définition de la « significant decision » et date de conformité.',
-          'Pages tarifaires : [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
+          'Pages tarifaires : [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [Runpod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** カリフォルニア州の消費者は、クロスコンテキスト行動広告を含め、個人情報の販売・共有を拒否できます。CPPAの自動意思決定技術に関する規則(2027年1月1日から遵守)は、消費者への広告はこの規則の「重要な決定」に当たらないと定めています。',
           '**本記事で比較する主流プラットフォーム:** HubSpot、Salesforce Marketing Cloud、Adobe(FireflyとGenStudio)、Jasper、Persado、Jacquard。',
           '**EU AI法第50条:** 2026年8月2日から適用。提供者は合成出力に機械可読な印を付け、利用事業者はディープフェイクと、公共の関心事を一般に知らせるためのAI生成テキストを開示する必要があります(例外あり)。',
-          '**クラウドGPUの定価:** GPU1基・1時間あたり約$0.34〜3.19(RunPodのRTX 4090からLambdaのA100 80GBまで、2026年12月13日時点の定価)。エンジニアリング工数は別です。',
+          '**クラウドGPUの定価:** GPU1基・1時間あたり約$0.34〜3.19(RunpodのRTX 4090からLambdaのA100 80GBまで、2026年12月13日時点の定価)。エンジニアリング工数は別です。',
           '**本記事は法的助言ではない**——マーケティング・広告におけるAIの規制上の義務は法域により異なり時間とともに変化する。導入前に最新の要件を弁護士に確認すること。',
         ],
       },
@@ -1366,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[規則(EU)2024/1689(EU AI法)、EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)——合成コンテンツを生成するAIシステムに対する第50条の透明性義務。',
           '[vLLMドキュメント](https://docs.vllm.ai/)——セルフホスト導入パターンの参考として挙げるOpenAI互換サービング層。',
           '[CPPA: 自動意思決定技術に関する承認済み規則本文](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — 「重要な決定」の定義と遵守開始日。',
-          '料金ページ: [HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[RunPod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。',
+          '料金ページ: [HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[Runpod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。',
         ],
       },
       faq: {
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** 加州消费者可以拒绝出售或共享其个人信息,包括用于跨情境行为广告。CPPA关于自动化决策技术的规则(自2027年1月1日起须遵守)明确,向消费者投放广告不属于该规则所称的“重大决定”。',
           '**本文比较的主流平台:** HubSpot、Salesforce Marketing Cloud、Adobe(Firefly与GenStudio)、Jasper、Persado和Jacquard。',
           '**欧盟AI法案第50条:** 自2026年8月2日起适用。提供方须以机器可读方式标记合成输出;部署方须披露深度伪造内容,以及为向公众通报公共利益事项而发布的AI生成文本(有例外)。',
-          '**云GPU标价:** 每GPU每小时约$0.34–3.19,从RunPod的RTX 4090到Lambda的A100 80GB(2026年12月13日标价),不含工程投入。',
+          '**云GPU标价:** 每GPU每小时约$0.34–3.19,从Runpod的RTX 4090到Lambda的A100 80GB(2026年12月13日标价),不含工程投入。',
           '**本文不构成法律建议**——营销和广告领域AI相关的监管义务因司法辖区而异,并随时间变化;部署前请向法律顾问核实最新要求。',
         ],
       },
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[《条例(EU)2024/1689》(欧盟AI法案),EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)——针对生成合成内容的AI系统的第50条透明度义务。',
           '[vLLM文档](https://docs.vllm.ai/)——本文引用作为自托管部署模式参考的OpenAI兼容服务层。',
           '[CPPA:自动化决策技术的已批准法规文本](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — “重大决定”的定义与合规日期。',
-          '厂商价格页:[HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[RunPod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。',
+          '厂商价格页:[HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[Runpod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。',
         ],
       },
       faq: {
@@ -1839,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** los consumidores de California pueden excluirse de la venta o compartición de su información personal, también para publicidad conductual entre contextos. Las normas de la CPPA sobre decisiones automatizadas (cumplimiento desde el 1 de enero de 2027) establecen que la publicidad dirigida a un consumidor no es una «significant decision» según esas normas.',
           '**Plataformas habituales comparadas aquí:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly y GenStudio), Jasper, Persado y Jacquard.',
           '**Artículo 50 de la Ley de IA de la UE:** se aplica desde el 2 de agosto de 2026. Los proveedores deben marcar las salidas sintéticas de forma legible por máquina; los responsables del despliegue deben revelar deepfakes y textos generados por IA publicados para informar al público sobre asuntos de interés público, con excepciones.',
-          '**Precios de lista de GPU en la nube:** unos 0,34–3,19 $ por GPU y hora, de una RTX 4090 en RunPod a una A100 de 80 GB en Lambda (precios de lista a 13 de diciembre de 2026), sin contar ingeniería.',
+          '**Precios de lista de GPU en la nube:** unos 0,34–3,19 $ por GPU y hora, de una RTX 4090 en Runpod a una A100 de 80 GB en Lambda (precios de lista a 13 de diciembre de 2026), sin contar ingeniería.',
           '**Esto no es asesoramiento legal** —las obligaciones regulatorias para la IA en marketing y publicidad varían según la jurisdicción y cambian con el tiempo; verifica los requisitos actuales con un abogado antes del despliegue.',
         ],
       },
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reglamento (UE) 2024/1689 (Ley de IA de la UE), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — obligaciones de transparencia del artículo 50 para sistemas de IA que generan contenido sintético.',
           '[Documentación de vLLM](https://docs.vllm.ai/) — capa de servicio compatible con OpenAI referenciada para el patrón de despliegue autoalojado.',
           '[CPPA: texto aprobado sobre tecnologías de decisión automatizada](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definición de «significant decision» y fecha de cumplimiento.',
-          'Páginas de precios: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
+          'Páginas de precios: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [Runpod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** consumidores da Califórnia podem recusar a venda ou o compartilhamento de informações pessoais, inclusive para publicidade comportamental entre contextos. As regras da CPPA sobre tecnologia de decisão automatizada (cumprimento a partir de 1º de janeiro de 2027) definem que publicidade ao consumidor não é uma "significant decision" para essas regras.',
           '**Plataformas conhecidas comparadas aqui:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly e GenStudio), Jasper, Persado e Jacquard.',
           '**Artigo 50 da Lei de IA da UE:** aplica-se desde 2 de agosto de 2026. Fornecedores devem marcar saídas sintéticas de forma legível por máquina; quem implanta deve informar deepfakes e textos gerados por IA publicados para informar o público sobre temas de interesse público, com exceções.',
-          '**Preços de tabela de GPU em nuvem:** cerca de US$ 0,34–3,19 por GPU-hora, de uma RTX 4090 na RunPod a uma A100 de 80 GB na Lambda (preços de tabela em 13 de dezembro de 2026), sem contar engenharia.',
+          '**Preços de tabela de GPU em nuvem:** cerca de US$ 0,34–3,19 por GPU-hora, de uma RTX 4090 na Runpod a uma A100 de 80 GB na Lambda (preços de tabela em 13 de dezembro de 2026), sem contar engenharia.',
           '**Isto não é aconselhamento jurídico** — as obrigações regulatórias para IA em marketing e publicidade variam por jurisdição e mudam ao longo do tempo; verifique os requisitos atuais com um advogado antes da implantação.',
         ],
       },
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Regulamento (UE) 2024/1689 (Lei de IA da UE), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — obrigações de transparência do artigo 50 para sistemas de IA que geram conteúdo sintético.',
           '[Documentação do vLLM](https://docs.vllm.ai/) — camada de serviço compatível com OpenAI referenciada para o padrão de implantação autogerenciada.',
           '[CPPA: texto aprovado sobre tecnologia de decisão automatizada](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definição de "significant decision" e data de cumprimento.',
-          'Páginas de preços: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
+          'Páginas de preços: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [Runpod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
@@ -2463,7 +2463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** يحق لمستهلكي كاليفورنيا الانسحاب من بيع معلوماتهم الشخصية أو مشاركتها، ومنها لأغراض الإعلان السلوكي عبر السياقات. وتنص قواعد CPPA بشأن تقنيات اتخاذ القرار الآلي (الامتثال من 1 يناير 2027) على أن توجيه الإعلان إلى المستهلك لا يُعدّ «قرارًا مهمًا» بموجب تلك القواعد.',
           '**المنصات الشائعة المقارنة هنا:** HubSpot وSalesforce Marketing Cloud وAdobe (Firefly وGenStudio) وJasper وPersado وJacquard.',
           '**المادة 50 من قانون الذكاء الاصطناعي الأوروبي:** تنطبق منذ 2 أغسطس 2026. على المزوّدين وسم المخرجات الاصطناعية بصيغة مقروءة آليًا، وعلى الجهات المستخدمة الإفصاح عن التزييف العميق والنصوص المولّدة التي تُنشر لإعلام الجمهور بشأن مسائل ذات مصلحة عامة، مع استثناءات.',
-          '**أسعار القائمة لوحدات GPU السحابية:** نحو 0.34–3.19$ لكل وحدة في الساعة، من RTX 4090 لدى RunPod إلى A100 بسعة 80GB لدى Lambda (أسعار القائمة في 13 ديسمبر 2026)، دون احتساب وقت الهندسة.',
+          '**أسعار القائمة لوحدات GPU السحابية:** نحو 0.34–3.19$ لكل وحدة في الساعة، من RTX 4090 لدى Runpod إلى A100 بسعة 80GB لدى Lambda (أسعار القائمة في 13 ديسمبر 2026)، دون احتساب وقت الهندسة.',
           '**هذا ليس استشارة قانونية** — تختلف الالتزامات التنظيمية للذكاء الاصطناعي في التسويق والإعلان حسب الولاية القضائية وتتغير بمرور الوقت؛ تحقق من المتطلبات الحالية مع محامٍ قبل النشر.',
         ],
       },
@@ -2616,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[اللائحة (EU) 2024/1689 (قانون الذكاء الاصطناعي الأوروبي)، EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — التزامات الشفافية بموجب المادة 50 لأنظمة الذكاء الاصطناعي التي تُنتج محتوى اصطناعيًا.',
           '[وثائق vLLM](https://docs.vllm.ai/) — طبقة خدمة متوافقة مع OpenAI مُشار إليها لنمط النشر المستضاف ذاتيًا.',
           '[CPPA: النص المعتمد بشأن تقنيات اتخاذ القرار الآلي](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — تعريف «القرار المهم» وتاريخ الامتثال.',
-          'صفحات الأسعار: [HubSpot](https://www.hubspot.com/pricing/marketing) و[Salesforce](https://www.salesforce.com/marketing/pricing/) و[Jasper](https://www.jasper.ai/pricing) و[RunPod](https://www.runpod.io/pricing) و[Lambda](https://lambda.com/pricing).',
+          'صفحات الأسعار: [HubSpot](https://www.hubspot.com/pricing/marketing) و[Salesforce](https://www.salesforce.com/marketing/pricing/) و[Jasper](https://www.jasper.ai/pricing) و[Runpod](https://www.runpod.io/pricing) و[Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
@@ -2776,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** 캘리포니아 소비자는 교차 맥락 행태 광고를 포함해 개인정보의 판매 또는 공유를 거부할 수 있습니다. CPPA의 자동화 의사결정 기술 규칙(2027년 1월 1일부터 준수)은 소비자 대상 광고가 해당 규칙상의 "중대한 결정"이 아니라고 규정합니다.',
           '**여기서 비교하는 주요 플랫폼:** HubSpot, Salesforce Marketing Cloud, Adobe(Firefly 및 GenStudio), Jasper, Persado, Jacquard.',
           '**EU AI법 제50조:** 2026년 8월 2일부터 적용됩니다. 제공자는 합성 출력물에 기계 판독 가능한 표시를 해야 하며, 배포자는 딥페이크와 공익 사안을 대중에게 알리기 위한 AI 생성 텍스트를 공개해야 합니다(예외 있음).',
-          '**클라우드 GPU 정가:** GPU당 시간당 약 $0.34–3.19(RunPod의 RTX 4090부터 Lambda의 A100 80GB까지, 2026년 12월 13일 정가 기준)이며 엔지니어링 시간은 별도입니다.',
+          '**클라우드 GPU 정가:** GPU당 시간당 약 $0.34–3.19(Runpod의 RTX 4090부터 Lambda의 A100 80GB까지, 2026년 12월 13일 정가 기준)이며 엔지니어링 시간은 별도입니다.',
           '**본 글은 법률 자문이 아닙니다**—마케팅 및 광고 분야 AI 관련 규제 의무는 관할권에 따라 다르며 시간이 지남에 따라 변경됩니다. 도입 전 법률 자문을 통해 최신 요건을 확인하십시오.',
         ],
       },
@@ -2929,7 +2929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[규정 (EU) 2024/1689(EU AI법), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)—합성 콘텐츠를 생성하는 AI 시스템에 대한 제50조 투명성 의무.',
           '[vLLM 문서](https://docs.vllm.ai/)—셀프 호스팅형 구축 패턴을 위해 참조한 OpenAI 호환 서빙 계층.',
           '[CPPA: 자동화 의사결정 기술에 관한 승인 규정 본문](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — "중대한 결정"의 정의와 준수 시점.',
-          '업체 가격 페이지: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
+          '업체 가격 페이지: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [Runpod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {

@@ -25,7 +25,7 @@ async function main() {
   const { trackAffiliateClick } = await import('../src/lib/tracking/affiliate')
   const { trackAffBanner } = await import('../src/lib/tracking/affiliate-banner')
   const { trackAskHansLink } = await import('../src/lib/tracking/askhans-links')
-  const base = { productName: 'RunPod', productCategory: 'cloud-gpu', lang: 'de' }
+  const base = { productName: 'Runpod', productCategory: 'cloud-gpu', lang: 'de' }
 
   t('picture-button click: button_format picture, page_format and page_tag (untagged) carry the page path', () => {
     const s = stub('/de/power-local-llm/runpod-review')
@@ -84,7 +84,7 @@ async function main() {
   })
 
   const ctx: any = { bannerId: 'b1', cell: 'A1', format: 'single', merchantCount: 1, placement: 'AP1', phase: 2, category: 'cloud-gpu' }
-  const click: any = { vendor: 'RunPod', url: 'https://www.runpod.io', slot: 1, market: 'global', productKey: 'k', priceShown: false }
+  const click: any = { vendor: 'Runpod', url: 'https://www.runpod.io', slot: 1, market: 'global', productKey: 'k', priceShown: false }
 
   t('one banner click = exactly one event (aff_banner_click)', () => {
     const s = stub('/power-local-llm/x')
@@ -148,10 +148,10 @@ async function main() {
     return s.calls[0].data
   }
   const pageFor = (arm: string, device: boolean) => Object.keys(INLINE_BUTTON_TEST_ARMS).find((p) => INLINE_BUTTON_TEST_ARMS[p] === arm && isDeviceButtonPage(p) === device)
-  const product = { productName: 'RunPod', productCategory: 'cloud-gpu', url: 'https://www.runpod.io', lang: 'de', variant: 'button' as const }
+  const product = { productName: 'Runpod', productCategory: 'cloud-gpu', url: 'https://www.runpod.io', lang: 'de', variant: 'button' as const }
   const deviceLink = { productName: 'Beelink SER8', productCategory: 'mini-pc', url: 'https://www.amazon.com/s?k=x', lang: 'de', variant: 'button' as const }
   const FORMAT: Record<string, string> = { P0: 'picture', T0: 'text', W: 'picture-text', S: 'picture-small' }
-  assert.ok(pictureButtonFor('RunPod', product.url), 'the non-device sample needs a brand picture')
+  assert.ok(pictureButtonFor('Runpod', product.url), 'the non-device sample needs a brand picture')
 
   for (const arm of ['P0', 'T0', 'W1', 'W2', 'W3', 'S1', 'S2', 'S3']) {
     const group = arm.replace(/\d$/, '') === 'P' ? 'P0' : arm === 'T0' ? 'T0' : arm === 'P0' ? 'P0' : arm[0]
