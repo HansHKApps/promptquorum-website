@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Izwi Review: Local Voice AI for TTS, STT, and Cloning',
     seoTitle: 'Izwi Review 2026: Local Text-to-Speech & STT Runtime',
     intro: 'Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) is a free, open-source, local-first voice AI runtime that bundles text-to-speech, speech-to-text, speaker diarization, and voice cloning behind one OpenAI-compatible API, available as a desktop app, web UI, and command-line tool. "Izwi" is the Zulu and Xhosa word for "voice." This review covers what it does, which models it supports, its hardware requirements, and who it fits.',
-    metaDescription: 'Izwi is a free, open-source, local voice AI runtime with TTS, speech-to-text, diarization, and voice cloning behind one OpenAI-compatible API. Here is how it works.',
+    metaDescription: 'Izwi is a free, open-source (Apache 2.0) voice AI runtime on GitHub: local speech-to-text, TTS, diarization, voice cloning and an OpenAI-compatible API.',
     readTime: '10 min read',
     targetKeywords: [
       'Izwi review',
@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Izwi vs Whisper Piper',
       'izwi-ai github',
     ],
-    leadAnswerBlock: '**Izwi is a free, open-source, local-first voice AI runtime that combines text-to-speech, speech-to-text, speaker diarization, and voice cloning behind one OpenAI-compatible API, so you can run it as a drop-in local replacement for several separate cloud voice services at once.** It ships as a desktop app for macOS, Linux, and Windows, plus a web UI and a CLI, and it is Apache 2.0 licensed with no account or API key required for local inference.',
+    leadAnswerBlock: '**Izwi is a free, open-source (Apache 2.0), local-first voice AI runtime that bundles text-to-speech, speech-to-text, speaker diarization, and voice cloning behind one OpenAI-compatible API.** It ships as a desktop app for macOS, Linux, and Windows, plus a web UI and a CLI.',
     quickAnswerTop: {
       en: {
         question: 'What is Izwi and how much does it cost?',
@@ -76,7 +76,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Apache 2.0 licensed, confirmed via the GitHub repository\'s LICENSE file',
           'Ships as a desktop app (macOS, Linux, Windows), a web UI, and a command-line tool, all built on the same local inference server',
           `Over ${ST.en('izwi')} GitHub stars and 50 forks as of this review`,
-          'Last upstream update: December 11, 2026 (latest commit on the main branch; latest release v0.2.0 on December 10, 2026) — no stale-project warning applies',
+          'Last upstream update: December 10, 2026 (latest commit on the main branch; latest release v0.2.0 on December 10, 2026) — no stale-project warning applies',
           'Latest release: v0.2.0 (December 10, 2026), published on GitHub as a regular release rather than a pre-release; the project is still pre-1.0',
         ],
         callouts: [
@@ -126,7 +126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Task': 'Diarization & alignment', 'Supported model families (per Izwi\'s catalog)': 'Streaming Sortformer and Nemotron 3 Diarization (diarization), Qwen3-ForcedAligner (timestamp alignment)' },
           { 'Task': 'Chat', 'Supported model families (per Izwi\'s catalog)': 'Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, and others; LFM2.5 Audio and LFM3 Audio cover speech-to-speech voice chat' },
         ],
-        note: 'Run `izwi list` locally to see the current catalog, since supported models change between releases. Model weights carry their own licenses, separate from Izwi\'s Apache 2.0 code — per the README, Voxtral 4B TTS is CC BY-NC 4.0 (no commercial use), Fish Audio S2 Pro uses the Fish Audio Research License, the LFM2.5 and LFM3 models use the LFM Open License v1.0, and Fish Audio Drama 3 needs a separate license from Fish Audio to be offered as a hosted speech service. Check the Models Guide on [izwiai.com/docs/models](https://izwiai.com/docs/models) before redistribution or commercial use.',
+        note: 'Run `izwi list` locally to see the current catalog, since supported models change between releases. Model weights carry their own licenses, separate from Izwi\'s Apache 2.0 code — per the README, Voxtral 4B TTS is CC BY-NC 4.0 (no commercial use), Fish Audio S2 Pro uses the Fish Audio Research License, the LFM2.5 and LFM3 models use the LFM Open License v1.0, and Fish Audio Drama 3 needs a separate license from Fish Audio to be offered as a hosted speech service. Check the Models Guide on [izwiai.com/docs/models](https://izwiai.com/docs/models) before redistribution or commercial use. Cloning a real person\'s voice can raise consent and personality-rights questions; only clone voices you have permission to use.',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -306,7 +306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Izwi Review: Lokale Sprach-KI für TTS, STT und Cloning',
     seoTitle: 'Izwi Review 2026: Lokale Text-to-Speech- & STT-Laufzeit',
     intro: 'Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) ist eine kostenlose, quelloffene, lokal-first laufende Sprach-KI-Laufzeitumgebung, die Text-to-Speech, Speech-to-Text, Sprecherdiarisierung und Voice-Cloning hinter einer einzigen OpenAI-kompatiblen API bündelt, verfügbar als Desktop-App, Web-UI und Kommandozeilen-Tool. "Izwi" ist das Zulu- und Xhosa-Wort für "Stimme". Diese Review beschreibt, was es tut, welche Modelle es unterstützt, welche Hardware-Anforderungen bestehen und für wen es geeignet ist.',
-    metaDescription: 'Izwi ist eine kostenlose, quelloffene, lokale Sprach-KI-Laufzeitumgebung mit TTS, Speech-to-Text, Diarisierung und Voice-Cloning hinter einer OpenAI-kompatiblen API. So funktioniert sie.',
+    metaDescription: 'Izwi: freie, quelloffene (Apache 2.0) Sprach-KI auf GitHub mit lokalem Speech-to-Text, TTS, Diarisierung, Voice-Cloning und OpenAI-kompatibler API.',
     readTime: '10 Min. Lesezeit',
     targetKeywords: [
       'Izwi Review',
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Izwi vs Whisper Piper',
       'izwi-ai github',
     ],
-    leadAnswerBlock: '**Izwi ist eine kostenlose, quelloffene, lokal-first laufende Sprach-KI-Laufzeitumgebung, die Text-to-Speech, Speech-to-Text, Sprecherdiarisierung und Voice-Cloning hinter einer einzigen OpenAI-kompatiblen API kombiniert, sodass Sie sie als direkten lokalen Ersatz für mehrere separate Cloud-Sprachdienste gleichzeitig einsetzen können.** Sie wird als Desktop-App für macOS, Linux und Windows ausgeliefert, zusätzlich als Web-UI und CLI, ist Apache 2.0-lizenziert und benötigt für lokale Inferenz kein Konto und keinen API-Schlüssel.',
+    leadAnswerBlock: '**Izwi ist eine kostenlose, quelloffene (Apache 2.0) Lokal-first-Sprach-KI-Laufzeitumgebung, die Text-to-Speech, Speech-to-Text, Sprechertrennung und Voice-Cloning hinter einer OpenAI-kompatiblen API bündelt.** Sie gibt es als Desktop-App für macOS, Linux und Windows sowie als Web-UI und CLI.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Izwi und was kostet es?',
@@ -360,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Apache 2.0-lizenziert, bestätigt über die LICENSE-Datei des GitHub-Repositorys',
           'Verfügbar als Desktop-App (macOS, Linux, Windows), Web-UI und Kommandozeilen-Tool, alle auf demselben lokalen Inferenzserver aufgebaut',
           `Über ${ST.de('izwi')} GitHub-Stars und 50 Forks zum Zeitpunkt dieser Review`,
-          'Letztes Upstream-Update: 11. Dezember 2026 (jüngster Commit im Hauptzweig; jüngstes Release v0.2.0 am 10. Dezember 2026) — es gilt kein Hinweis auf ein veraltetes Projekt',
+          'Letztes Upstream-Update: 10. Dezember 2026 (jüngster Commit im Hauptzweig; jüngstes Release v0.2.0 am 10. Dezember 2026) — es gilt kein Hinweis auf ein veraltetes Projekt',
           'Neuestes Release: v0.2.0 (10. Dezember 2026), auf GitHub als reguläres Release statt als Pre-Release veröffentlicht; das Projekt ist weiterhin vor 1.0',
         ],
         callouts: [
@@ -410,7 +410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Aufgabe': 'Diarisierung & Ausrichtung', 'Unterstützte Modellfamilien (laut Izwis Katalog)': 'Streaming Sortformer und Nemotron 3 Diarization (Diarisierung), Qwen3-ForcedAligner (Zeitstempel-Ausrichtung)' },
           { 'Aufgabe': 'Chat', 'Unterstützte Modellfamilien (laut Izwis Katalog)': 'Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini sowie weitere; LFM2.5 Audio und LFM3 Audio decken Speech-to-Speech-Sprachchat ab' },
         ],
-        note: 'Führen Sie `izwi list` lokal aus, um den aktuellen Katalog zu sehen, da sich die unterstützten Modelle zwischen Releases ändern. Modellgewichte haben eigene Lizenzen, getrennt vom Apache-2.0-Code von Izwi — laut README steht Voxtral 4B TTS unter CC BY-NC 4.0 (keine kommerzielle Nutzung), Fish Audio S2 Pro unter der Fish Audio Research License, die Modelle LFM2.5 und LFM3 unter der LFM Open License v1.0, und Fish Audio Drama 3 benötigt eine separate Lizenz von Fish Audio, um als gehosteter Sprachdienst angeboten zu werden. Prüfen Sie den Models Guide unter [izwiai.com/docs/models](https://izwiai.com/docs/models), bevor Sie Modelle weitergeben oder kommerziell nutzen.',
+        note: 'Führen Sie `izwi list` lokal aus, um den aktuellen Katalog zu sehen, da sich die unterstützten Modelle zwischen Releases ändern. Modellgewichte haben eigene Lizenzen, getrennt vom Apache-2.0-Code von Izwi — laut README steht Voxtral 4B TTS unter CC BY-NC 4.0 (keine kommerzielle Nutzung), Fish Audio S2 Pro unter der Fish Audio Research License, die Modelle LFM2.5 und LFM3 unter der LFM Open License v1.0, und Fish Audio Drama 3 benötigt eine separate Lizenz von Fish Audio, um als gehosteter Sprachdienst angeboten zu werden. Prüfen Sie den Models Guide unter [izwiai.com/docs/models](https://izwiai.com/docs/models), bevor Sie Modelle weitergeben oder kommerziell nutzen. Das Klonen der Stimme einer realen Person kann Einwilligungs- und Persönlichkeitsrechtsfragen aufwerfen; klonen Sie nur Stimmen, für die Sie eine Erlaubnis haben.',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Izwi : IA vocale locale pour la synthèse, la transcription et le clonage',
     seoTitle: 'Avis Izwi 2026 : runtime local de synthèse vocale et STT',
     intro: 'Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) est un runtime d\'IA vocale gratuit, open source et local qui regroupe la synthèse vocale, la reconnaissance vocale, la diarisation des locuteurs et le clonage de voix derrière une seule API compatible OpenAI, disponible sous forme d\'application de bureau, d\'interface web et d\'outil en ligne de commande. « Izwi » est le mot zoulou et xhosa pour « voix ». Cette revue présente ce qu\'il fait, quels modèles il prend en charge, ses exigences matérielles, et à qui il s\'adresse.',
-    metaDescription: 'Izwi est un runtime d\'IA vocale local, gratuit et open source, avec synthèse vocale, reconnaissance vocale, diarisation et clonage de voix derrière une seule API compatible OpenAI. Voici comment il fonctionne.',
+    metaDescription: 'Izwi : IA vocale open source (Apache 2.0) sur GitHub, avec reconnaissance vocale, synthèse, diarisation, clonage de voix et API compatible OpenAI.',
     readTime: '10 min de lecture',
     targetKeywords: [
       'Izwi avis',
@@ -599,7 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Izwi vs Whisper Piper',
       'izwi-ai github',
     ],
-    leadAnswerBlock: '**Izwi est un runtime d\'IA vocale gratuit, open source et local qui combine synthèse vocale, reconnaissance vocale, diarisation des locuteurs et clonage de voix derrière une seule API compatible OpenAI, ce qui permet de l\'utiliser comme remplacement local direct de plusieurs services vocaux cloud à la fois.** Il est livré sous forme d\'application de bureau pour macOS, Linux et Windows, ainsi qu\'en interface web et en CLI, et il est sous licence Apache 2.0, sans compte ni clé API nécessaire pour l\'inférence locale.',
+    leadAnswerBlock: '**Izwi est un runtime d\'IA vocale local-first, gratuit et open source (Apache 2.0), qui réunit synthèse vocale, reconnaissance vocale, diarisation et clonage de voix derrière une seule API compatible OpenAI.** Il existe en application de bureau pour macOS, Linux et Windows, avec interface web et CLI.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'Izwi et combien coûte-t-il ?',
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sous licence Apache 2.0, confirmée via le fichier LICENSE du dépôt GitHub',
           'Livré sous forme d\'application de bureau (macOS, Linux, Windows), d\'interface web et d\'outil en ligne de commande, tous construits sur le même serveur d\'inférence local',
           `Plus de ${ST.fr('izwi')} étoiles GitHub et 50 forks au moment de cette revue`,
-          'Dernière mise à jour en amont : 11 décembre 2026 (dernier commit de la branche principale ; dernière version v0.2.0 le 10 décembre 2026) — aucun avertissement de projet délaissé ne s\'applique',
+          'Dernière mise à jour en amont : 10 décembre 2026 (dernier commit de la branche principale ; dernière version v0.2.0 le 10 décembre 2026) — aucun avertissement de projet délaissé ne s\'applique',
           'Dernière version : v0.2.0 (10 décembre 2026), publiée sur GitHub comme version normale et non comme pré-version ; le projet reste avant la 1.0',
         ],
         callouts: [
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tâche': 'Diarisation et alignement', 'Familles de modèles prises en charge (selon le catalogue d\'Izwi)': 'Streaming Sortformer et Nemotron 3 Diarization (diarisation), Qwen3-ForcedAligner (alignement des horodatages)' },
           { 'Tâche': 'Chat', 'Familles de modèles prises en charge (selon le catalogue d\'Izwi)': 'Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, et d\'autres ; LFM2.5 Audio et LFM3 Audio couvrent le chat vocal parole-à-parole' },
         ],
-        note: 'Exécutez `izwi list` en local pour voir le catalogue actuel, car les modèles pris en charge changent d\'une version à l\'autre. Les poids des modèles ont leurs propres licences, distinctes du code Apache 2.0 d\'Izwi — d\'après le README, Voxtral 4B TTS est sous CC BY-NC 4.0 (usage commercial interdit), Fish Audio S2 Pro sous la Fish Audio Research License, les modèles LFM2.5 et LFM3 sous la LFM Open License v1.0, et Fish Audio Drama 3 exige une licence distincte de Fish Audio pour être proposé comme service vocal hébergé. Consultez le Models Guide sur [izwiai.com/docs/models](https://izwiai.com/docs/models) avant toute redistribution ou usage commercial.',
+        note: 'Exécutez `izwi list` en local pour voir le catalogue actuel, car les modèles pris en charge changent d\'une version à l\'autre. Les poids des modèles ont leurs propres licences, distinctes du code Apache 2.0 d\'Izwi — d\'après le README, Voxtral 4B TTS est sous CC BY-NC 4.0 (usage commercial interdit), Fish Audio S2 Pro sous la Fish Audio Research License, les modèles LFM2.5 et LFM3 sous la LFM Open License v1.0, et Fish Audio Drama 3 exige une licence distincte de Fish Audio pour être proposé comme service vocal hébergé. Consultez le Models Guide sur [izwiai.com/docs/models](https://izwiai.com/docs/models) avant toute redistribution ou usage commercial. Cloner la voix d\'une personne réelle peut soulever des questions de consentement et de droits de la personnalité ; ne clonez que des voix pour lesquelles vous avez une autorisation.',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '個別のクラウドAPIをテキスト読み上げ・文字起こし・音声クローンごとに使い分けるのではなく、単一のローカルランタイムで済ませたい開発者',
     primaryTerm: 'Izwi',
     title: 'Izwiレビュー: TTS・STT・音声クローン対応のローカル音声AI',
-    seoTitle: 'Izwiレビュー2026: ローカルテキスト読み上げ・STTランタイム',
+    seoTitle: 'Izwiレビュー2026：ローカルSTT・TTSランタイム',
     intro: 'Izwi([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi))は、テキスト読み上げ、音声認識、話者ダイアライゼーション、音声クローンを1つのOpenAI互換APIの背後にまとめた、無料・オープンソースのローカルファースト音声AIランタイムです。デスクトップアプリ、Web UI、コマンドラインツールとして利用できます。「Izwi」はズールー語・コーサ語で「声」を意味します。本レビューでは、その機能、対応モデル、ハードウェア要件、そしてどのような人に向いているかを解説します。',
     metaDescription: 'Izwiは、TTS・音声認識・ダイアライゼーション・音声クローンを1つのOpenAI互換APIにまとめた、無料・オープンソースのローカル音声AIランタイムです。その仕組みを解説します。',
     readTime: '10分で読める',
@@ -928,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Apache 2.0ライセンス。GitHubリポジトリのLICENSEファイルで確認済み',
           '同じローカル推論サーバー上に構築されたデスクトップアプリ(macOS、Linux、Windows)、Web UI、コマンドラインツールとして提供',
           `本レビュー時点でGitHubスター${ST.ja('izwi')}超、フォーク50`,
-          'アップストリームの最終更新：2026年12月11日（メインブランチの最新コミット。最新リリースはv0.2.0、2026年12月10日）— 放置プロジェクトの警告は適用されません',
+          'アップストリームの最終更新：2026年12月10日（メインブランチの最新コミット。最新リリースはv0.2.0、2026年12月10日）— 放置プロジェクトの警告は適用されません',
           '最新リリース：v0.2.0（2026年12月10日）。GitHubではプレリリースではなく通常のリリースとして公開されています。プロジェクトはまだ1.0前です',
         ],
         callouts: [
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'タスク': 'ダイアライゼーション・アライメント', '対応モデルファミリー(Izwiのカタログより)': 'Streaming SortformerとNemotron 3 Diarization（話者分離）、Qwen3-ForcedAligner（タイムスタンプのアライメント）' },
           { 'タスク': 'チャット', '対応モデルファミリー(Izwiのカタログより)': 'Qwen3.5、Qwen3.6、Qwen3.8、Qwen4、LFM2.5、LFM3、Inkling 2 Miniほか。LFM2.5 AudioとLFM3 Audioがスピーチ・トゥ・スピーチの音声チャットに対応' },
         ],
-        note: 'サポートされるモデルはリリースごとに変わるため、ローカルで `izwi list` を実行して最新のカタログを確認してください。モデルの重みにはIzwiのApache 2.0コードとは別の独自ライセンスがあります — READMEによれば、Voxtral 4B TTSはCC BY-NC 4.0（商用利用不可）、Fish Audio S2 ProはFish Audio Research License、LFM2.5とLFM3のモデルはLFM Open License v1.0で、Fish Audio Drama 3をホスト型の音声サービスとして提供するにはFish Audioとの別途のライセンスが必要です。再配布や商用利用の前に、[izwiai.com/docs/models](https://izwiai.com/docs/models) のModels Guideを確認してください。',
+        note: 'サポートされるモデルはリリースごとに変わるため、ローカルで `izwi list` を実行して最新のカタログを確認してください。モデルの重みにはIzwiのApache 2.0コードとは別の独自ライセンスがあります — READMEによれば、Voxtral 4B TTSはCC BY-NC 4.0（商用利用不可）、Fish Audio S2 ProはFish Audio Research License、LFM2.5とLFM3のモデルはLFM Open License v1.0で、Fish Audio Drama 3をホスト型の音声サービスとして提供するにはFish Audioとの別途のライセンスが必要です。再配布や商用利用の前に、[izwiai.com/docs/models](https://izwiai.com/docs/models) のModels Guideを確認してください。実在の人物の声をクローンすると、同意や人格権の問題が生じる可能性があります。使用許可のある声のみをクローンしてください。',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -1212,7 +1212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '采用Apache 2.0许可，通过GitHub仓库的LICENSE文件确认',
           '提供桌面应用（macOS、Linux、Windows）、Web界面和命令行工具，均构建于同一个本地推理服务器之上',
           `截至本次评测，GitHub星标超过${ST.zh('izwi')}，fork数为50`,
-          '上游最近更新：2026年12月11日（主分支最新提交；最新发布版本为2026年12月10日的 v0.2.0）— 不适用项目停更警告',
+          '上游最近更新：2026年12月10日（主分支最新提交；最新发布版本为2026年12月10日的 v0.2.0）— 不适用项目停更警告',
           '最新发布：v0.2.0（2026年12月10日），在GitHub上以正式版而非预发布版发布；项目仍处于1.0之前',
         ],
         callouts: [
@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '任务': '说话人分离与对齐', 'Izwi目录中支持的模型系列': 'Streaming Sortformer 与 Nemotron 3 Diarization（说话人分离）、Qwen3-ForcedAligner（时间戳对齐）' },
           { '任务': '聊天', 'Izwi目录中支持的模型系列': 'Qwen3.5、Qwen3.6、Qwen3.8、Qwen4、LFM2.5、LFM3、Inkling 2 Mini 等；LFM2.5 Audio 和 LFM3 Audio 支持语音到语音的语音聊天' },
         ],
-        note: '请在本地运行 `izwi list` 查看当前模型目录，因为受支持的模型会随版本变化。模型权重有各自的许可证，与 Izwi 的 Apache 2.0 代码相互独立 — 据 README，Voxtral 4B TTS 采用 CC BY-NC 4.0（禁止商业使用），Fish Audio S2 Pro 采用 Fish Audio Research License，LFM2.5 和 LFM3 模型采用 LFM Open License v1.0，而若要把 Fish Audio Drama 3 作为托管语音服务对外提供，则需要 Fish Audio 另行授权。再分发或商用前，请查看 [izwiai.com/docs/models](https://izwiai.com/docs/models) 的 Models Guide。',
+        note: '请在本地运行 `izwi list` 查看当前模型目录，因为受支持的模型会随版本变化。模型权重有各自的许可证，与 Izwi 的 Apache 2.0 代码相互独立 — 据 README，Voxtral 4B TTS 采用 CC BY-NC 4.0（禁止商业使用），Fish Audio S2 Pro 采用 Fish Audio Research License，LFM2.5 和 LFM3 模型采用 LFM Open License v1.0，而若要把 Fish Audio Drama 3 作为托管语音服务对外提供，则需要 Fish Audio 另行授权。再分发或商用前，请查看 [izwiai.com/docs/models](https://izwiai.com/docs/models) 的 Models Guide。克隆真实人物的声音可能涉及同意和人格权问题；请仅克隆你已获授权使用的声音。',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -1440,9 +1440,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Desarrolladores que quieren un único runtime local para texto a voz, transcripción y clonación de voz, en lugar de APIs en la nube independientes para cada una',
     primaryTerm: 'Izwi',
     title: 'Izwi: IA de voz local para TTS, STT y clonación',
-    seoTitle: 'Izwi 2026: runtime local de texto a voz y STT',
+    seoTitle: 'Izwi 2026: runtime local de voz a texto y texto a voz',
     intro: 'Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) es un runtime de IA de voz gratuito, de código abierto y local que agrupa texto a voz, voz a texto, diarización de hablantes y clonación de voz detrás de una única API compatible con OpenAI, disponible como aplicación de escritorio, interfaz web y herramienta de línea de comandos. "Izwi" es la palabra zulú y xhosa para "voz". Esta reseña cubre qué hace, qué modelos admite, sus requisitos de hardware y para quién es adecuada.',
-    metaDescription: 'Izwi es un runtime de IA de voz local, gratuito y de código abierto, con TTS, voz a texto, diarización y clonación de voz detrás de una única API compatible con OpenAI. Así funciona.',
+    metaDescription: 'Izwi es un runtime de IA de voz gratuito y de código abierto (Apache 2.0) en GitHub: voz a texto, TTS, diarización y clonación con API OpenAI.',
     readTime: '9 min de lectura',
     targetKeywords: [
       'Izwi reseña',
@@ -1451,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Izwi vs Whisper Piper',
       'izwi-ai github',
     ],
-    leadAnswerBlock: '**Izwi es un runtime de IA de voz gratuito, de código abierto y local que combina texto a voz, voz a texto, diarización de hablantes y clonación de voz detrás de una única API compatible con OpenAI, de modo que puedes usarlo como reemplazo local directo de varios servicios de voz en la nube a la vez.** Se distribuye como aplicación de escritorio para macOS, Linux y Windows, además de una interfaz web y una CLI, y tiene licencia Apache 2.0 sin necesidad de cuenta ni clave de API para la inferencia local.',
+    leadAnswerBlock: '**Izwi es un runtime de IA de voz local-first, gratuito y de código abierto (Apache 2.0), que reúne texto a voz, voz a texto, diarización y clonación de voz en una API compatible con OpenAI.** Es una app de escritorio (macOS, Linux, Windows) con interfaz web y CLI.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Izwi y cuánto cuesta?',
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Con licencia Apache 2.0, confirmada mediante el archivo LICENSE del repositorio de GitHub',
           'Se distribuye como aplicación de escritorio (macOS, Linux, Windows), interfaz web y herramienta de línea de comandos, todas construidas sobre el mismo servidor de inferencia local',
           `Más de ${ST.es('izwi')} estrellas en GitHub y 50 forks al momento de esta reseña`,
-          'Última actualización upstream: 11 de diciembre de 2026 (último commit de la rama principal; última versión v0.2.0 el 10 de diciembre de 2026) — no se aplica ningún aviso de proyecto abandonado',
+          'Última actualización upstream: 10 de diciembre de 2026 (último commit de la rama principal; última versión v0.2.0 el 10 de diciembre de 2026) — no se aplica ningún aviso de proyecto abandonado',
           'Última versión: v0.2.0 (10 de diciembre de 2026), publicada en GitHub como versión normal y no como pre-lanzamiento; el proyecto sigue siendo anterior a la 1.0',
         ],
         callouts: [
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tarea': 'Diarización y alineación', 'Familias de modelos admitidas (según el catálogo de Izwi)': 'Streaming Sortformer y Nemotron 3 Diarization (diarización), Qwen3-ForcedAligner (alineación de marcas de tiempo)' },
           { 'Tarea': 'Chat', 'Familias de modelos admitidas (según el catálogo de Izwi)': 'Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, entre otros; LFM2.5 Audio y LFM3 Audio cubren el chat de voz a voz' },
         ],
-        note: 'Ejecuta `izwi list` en local para ver el catálogo actual, ya que los modelos admitidos cambian entre versiones. Los pesos de los modelos tienen sus propias licencias, distintas del código Apache 2.0 de Izwi — según el README, Voxtral 4B TTS usa CC BY-NC 4.0 (sin uso comercial), Fish Audio S2 Pro usa la Fish Audio Research License, los modelos LFM2.5 y LFM3 usan la LFM Open License v1.0, y Fish Audio Drama 3 requiere una licencia aparte de Fish Audio para ofrecerse como servicio de voz alojado. Revisa el Models Guide en [izwiai.com/docs/models](https://izwiai.com/docs/models) antes de redistribuir o usar los modelos comercialmente.',
+        note: 'Ejecuta `izwi list` en local para ver el catálogo actual, ya que los modelos admitidos cambian entre versiones. Los pesos de los modelos tienen sus propias licencias, distintas del código Apache 2.0 de Izwi — según el README, Voxtral 4B TTS usa CC BY-NC 4.0 (sin uso comercial), Fish Audio S2 Pro usa la Fish Audio Research License, los modelos LFM2.5 y LFM3 usan la LFM Open License v1.0, y Fish Audio Drama 3 requiere una licencia aparte de Fish Audio para ofrecerse como servicio de voz alojado. Revisa el Models Guide en [izwiai.com/docs/models](https://izwiai.com/docs/models) antes de redistribuir o usar los modelos comercialmente. Clonar la voz de una persona real puede plantear cuestiones de consentimiento y derechos de la personalidad; clona solo voces que tengas permiso para usar.',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -1726,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Izwi: IA de voz local para TTS, STT e clonagem',
     seoTitle: 'Izwi 2026: runtime local de texto-para-voz e STT',
     intro: 'Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) é um runtime de IA de voz gratuito, de código aberto e local, que reúne texto-para-voz, voz-para-texto, diarização de locutores e clonagem de voz atrás de uma única API compatível com OpenAI, disponível como app desktop, interface web e ferramenta de linha de comando. "Izwi" é a palavra zulu e xhosa para "voz". Esta análise cobre o que ele faz, quais modelos suporta, seus requisitos de hardware e para quem é indicado.',
-    metaDescription: 'Izwi é um runtime de IA de voz local, gratuito e de código aberto, com TTS, voz-para-texto, diarização e clonagem de voz atrás de uma única API compatível com OpenAI. Veja como ele funciona.',
+    metaDescription: 'Izwi é um runtime de IA de voz gratuito e de código aberto (Apache 2.0) no GitHub: voz para texto, TTS, diarização e clonagem com API OpenAI.',
     readTime: '10 min de leitura',
     targetKeywords: [
       'Izwi análise',
@@ -1735,7 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Izwi vs Whisper Piper',
       'izwi-ai github',
     ],
-    leadAnswerBlock: '**O Izwi é um runtime de IA de voz gratuito, de código aberto e local, que combina texto-para-voz, voz-para-texto, diarização de locutores e clonagem de voz atrás de uma única API compatível com OpenAI, permitindo usá-lo como substituto local direto para várias APIs de voz na nuvem ao mesmo tempo.** Ele é distribuído como app desktop para macOS, Linux e Windows, além de uma interface web e uma CLI, e é licenciado sob Apache 2.0, sem exigir conta ou chave de API para inferência local.',
+    leadAnswerBlock: '**O Izwi é um runtime de IA de voz local-first, gratuito e de código aberto (Apache 2.0), que reúne texto para voz, voz para texto, diarização e clonagem de voz em uma API compatível com OpenAI.** App de desktop (macOS, Linux, Windows) com interface web e CLI.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Izwi e quanto custa?',
@@ -1780,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licenciado sob Apache 2.0, confirmado pelo arquivo LICENSE do repositório no GitHub',
           'Distribuído como app desktop (macOS, Linux, Windows), uma interface web e uma ferramenta de linha de comando, todos construídos sobre o mesmo servidor de inferência local',
           `Mais de ${ST.pt('izwi')} estrelas no GitHub e 50 forks no momento desta análise`,
-          'Última atualização upstream: 11 de dezembro de 2026 (último commit da branch principal; versão mais recente v0.2.0 em 10 de dezembro de 2026) — nenhum aviso de projeto abandonado se aplica',
+          'Última atualização upstream: 10 de dezembro de 2026 (último commit da branch principal; versão mais recente v0.2.0 em 10 de dezembro de 2026) — nenhum aviso de projeto abandonado se aplica',
           'Versão mais recente: v0.2.0 (10 de dezembro de 2026), publicada no GitHub como versão normal, e não como pré-lançamento; o projeto ainda é anterior à 1.0',
         ],
         callouts: [
@@ -1830,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tarefa': 'Diarização e alinhamento', 'Famílias de modelos suportadas (catálogo do Izwi)': 'Streaming Sortformer e Nemotron 3 Diarization (diarização), Qwen3-ForcedAligner (alinhamento de timestamps)' },
           { 'Tarefa': 'Chat', 'Famílias de modelos suportadas (catálogo do Izwi)': 'Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini, entre outros; LFM2.5 Audio e LFM3 Audio cobrem o chat de voz de fala para fala' },
         ],
-        note: 'Execute `izwi list` localmente para ver o catálogo atual, pois os modelos suportados mudam entre versões. Os pesos dos modelos têm licenças próprias, separadas do código Apache 2.0 do Izwi — segundo o README, o Voxtral 4B TTS usa CC BY-NC 4.0 (sem uso comercial), o Fish Audio S2 Pro usa a Fish Audio Research License, os modelos LFM2.5 e LFM3 usam a LFM Open License v1.0, e o Fish Audio Drama 3 exige uma licença separada da Fish Audio para ser oferecido como serviço de fala hospedado. Consulte o Models Guide em [izwiai.com/docs/models](https://izwiai.com/docs/models) antes de redistribuir ou usar comercialmente.',
+        note: 'Execute `izwi list` localmente para ver o catálogo atual, pois os modelos suportados mudam entre versões. Os pesos dos modelos têm licenças próprias, separadas do código Apache 2.0 do Izwi — segundo o README, o Voxtral 4B TTS usa CC BY-NC 4.0 (sem uso comercial), o Fish Audio S2 Pro usa a Fish Audio Research License, os modelos LFM2.5 e LFM3 usam a LFM Open License v1.0, e o Fish Audio Drama 3 exige uma licença separada da Fish Audio para ser oferecido como serviço de fala hospedado. Consulte o Models Guide em [izwiai.com/docs/models](https://izwiai.com/docs/models) antes de redistribuir ou usar comercialmente. Clonar a voz de uma pessoa real pode levantar questões de consentimento e direitos de personalidade; clone apenas vozes que você tenha permissão para usar.',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -2008,9 +2008,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'المطورون الذين يريدون بيئة تشغيل محلية واحدة للتحويل من نص إلى كلام، والنسخ الصوتي، واستنساخ الصوت، بدلاً من واجهات برمجة تطبيقات سحابية منفصلة لكل مهمة',
     primaryTerm: 'Izwi',
     title: 'مراجعة Izwi: ذكاء اصطناعي صوتي محلي للتحويل إلى كلام والتعرف على الكلام والاستنساخ',
-    seoTitle: 'مراجعة Izwi 2026: بيئة تشغيل محلية للتحويل من نص إلى كلام والتعرف على الكلام',
+    seoTitle: 'مراجعة Izwi 2026: بيئة تشغيل محلية للصوت STT وTTS',
     intro: 'Izwi ([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi)) بيئة تشغيل مجانية ومفتوحة المصدر للذكاء الاصطناعي الصوتي، محلية أولاً، تجمع التحويل من نص إلى كلام، والتحويل من كلام إلى نص، وفصل المتحدثين (diarization)، واستنساخ الصوت خلف واجهة برمجة تطبيقات واحدة متوافقة مع OpenAI، وهي متاحة كتطبيق سطح مكتب، وواجهة ويب، وأداة سطر أوامر. "Izwi" كلمة من لغتي الزولو والخوسا تعني "الصوت". تغطي هذه المراجعة ما تفعله، والنماذج التي تدعمها، ومتطلباتها من العتاد، ولمن تناسب.',
-    metaDescription: 'Izwi بيئة تشغيل صوتية محلية مجانية ومفتوحة المصدر، تجمع التحويل إلى كلام، والتعرف على الكلام، وفصل المتحدثين، واستنساخ الصوت خلف واجهة برمجة تطبيقات متوافقة مع OpenAI. إليك كيف تعمل.',
+    metaDescription: 'Izwi بيئة تشغيل صوتية مجانية ومفتوحة المصدر (Apache 2.0) على GitHub: تعرّف على الكلام وتحويل نص إلى كلام وفصل المتحدثين واستنساخ الصوت عبر OpenAI.',
     readTime: '10 دقائق للقراءة',
     targetKeywords: [
       'مراجعة Izwi',
@@ -2019,7 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Izwi مقابل Whisper وPiper',
       'izwi-ai github',
     ],
-    leadAnswerBlock: '**Izwi بيئة تشغيل مجانية ومفتوحة المصدر للذكاء الاصطناعي الصوتي، محلية أولاً، تجمع بين التحويل من نص إلى كلام، والتحويل من كلام إلى نص، وفصل المتحدثين، واستنساخ الصوت خلف واجهة برمجة تطبيقات واحدة متوافقة مع OpenAI، بحيث يمكنك تشغيلها كبديل محلي جاهز لعدة خدمات صوتية سحابية منفصلة في آن واحد.** تُشحَن كتطبيق سطح مكتب لأنظمة macOS وLinux وWindows، إضافة إلى واجهة ويب وأداة سطر أوامر، وهي مرخّصة بموجب Apache 2.0 دون حاجة إلى حساب أو مفتاح واجهة برمجة تطبيقات للاستدلال المحلي.',
+    leadAnswerBlock: '**Izwi بيئة تشغيل صوتية محلية أولًا ومجانية ومفتوحة المصدر (Apache 2.0)، تجمع تحويل النص إلى كلام والتعرف على الكلام وفصل المتحدثين واستنساخ الصوت خلف واجهة برمجية واحدة متوافقة مع OpenAI.** تتوفر كتطبيق سطح مكتب لأنظمة macOS وLinux وWindows مع واجهة ويب وCLI.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Izwi وكم تكلفته؟',
@@ -2064,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مرخّصة بموجب Apache 2.0، وتم تأكيد ذلك عبر ملف LICENSE في مستودع GitHub',
           'تُشحَن كتطبيق سطح مكتب (macOS وLinux وWindows)، وواجهة ويب، وأداة سطر أوامر، وكلها مبنية على خادم الاستدلال المحلي نفسه',
           `أكثر من ${ST.ar('izwi')} نجمة على GitHub و50 فرعاً (forks) وقت إعداد هذه المراجعة`,
-          'آخر تحديث من المصدر الأصلي: 11 ديسمبر 2026 (أحدث commit في الفرع الرئيسي؛ وأحدث إصدار v0.2.0 في 10 ديسمبر 2026) — لا ينطبق تحذير المشروع المتوقف',
+          'آخر تحديث من المصدر الأصلي: 10 ديسمبر 2026 (أحدث commit في الفرع الرئيسي؛ وأحدث إصدار v0.2.0 في 10 ديسمبر 2026) — لا ينطبق تحذير المشروع المتوقف',
           'أحدث إصدار: v0.2.0 (10 ديسمبر 2026)، نُشر على GitHub كإصدار عادي لا كإصدار تمهيدي؛ ولا يزال المشروع قبل 1.0',
         ],
         callouts: [
@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المهمة': 'فصل المتحدثين والمحاذاة', 'النماذج المدعومة (كتالوج Izwi)': 'Streaming Sortformer وNemotron 3 Diarization (فصل المتحدثين)، وQwen3-ForcedAligner (مواءمة الطوابع الزمنية)' },
           { 'المهمة': 'الدردشة', 'النماذج المدعومة (كتالوج Izwi)': 'Qwen3.5 وQwen3.6 وQwen3.8 وQwen4 وLFM2.5 وLFM3 وInkling 2 Mini وغيرها؛ ويغطي LFM2.5 Audio وLFM3 Audio الدردشة الصوتية من الكلام إلى الكلام' },
         ],
-        note: 'شغّل `izwi list` محليًا لرؤية الكتالوج الحالي، فالنماذج المدعومة تتغير بين الإصدارات. لأوزان النماذج تراخيصها الخاصة المنفصلة عن شيفرة Izwi بترخيص Apache 2.0 — فبحسب README، يستخدم Voxtral 4B TTS ترخيص CC BY-NC 4.0 (دون استخدام تجاري)، ويستخدم Fish Audio S2 Pro ترخيص Fish Audio Research License، وتستخدم نماذج LFM2.5 وLFM3 ترخيص LFM Open License v1.0، ويحتاج Fish Audio Drama 3 إلى ترخيص منفصل من Fish Audio لتقديمه كخدمة كلام مستضافة. راجع Models Guide على [izwiai.com/docs/models](https://izwiai.com/docs/models) قبل إعادة التوزيع أو الاستخدام التجاري.',
+        note: 'شغّل `izwi list` محليًا لرؤية الكتالوج الحالي، فالنماذج المدعومة تتغير بين الإصدارات. لأوزان النماذج تراخيصها الخاصة المنفصلة عن شيفرة Izwi بترخيص Apache 2.0 — فبحسب README، يستخدم Voxtral 4B TTS ترخيص CC BY-NC 4.0 (دون استخدام تجاري)، ويستخدم Fish Audio S2 Pro ترخيص Fish Audio Research License، وتستخدم نماذج LFM2.5 وLFM3 ترخيص LFM Open License v1.0، ويحتاج Fish Audio Drama 3 إلى ترخيص منفصل من Fish Audio لتقديمه كخدمة كلام مستضافة. راجع Models Guide على [izwiai.com/docs/models](https://izwiai.com/docs/models) قبل إعادة التوزيع أو الاستخدام التجاري. قد يثير استنساخ صوت شخص حقيقي مسائل تتعلق بالموافقة وحقوق الشخصية؛ استنسخ فقط الأصوات التي لديك إذن باستخدامها.',
       },
       usageExamples: {
         id: 'usage-examples',
@@ -2292,9 +2292,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '텍스트 음성 변환, 전사(transcription), 음성 복제를 각각 별도의 클라우드 API 대신 하나의 로컬 런타임으로 처리하고 싶은 개발자',
     primaryTerm: 'Izwi',
     title: 'Izwi 리뷰: TTS·STT·음성 복제를 위한 로컬 음성 AI',
-    seoTitle: 'Izwi 리뷰 2026: 로컬 텍스트 음성 변환 및 STT 런타임',
+    seoTitle: 'Izwi 리뷰 2026: STT 무료 로컬 음성 AI',
     intro: 'Izwi([github.com/izwi-ai/izwi](https://github.com/izwi-ai/izwi))는 텍스트 음성 변환, 음성 인식(STT), 화자 분리(diarization), 음성 복제를 하나의 OpenAI 호환 API 뒤에 묶은 무료 오픈소스 로컬 우선 음성 AI 런타임으로, 데스크톱 앱, 웹 UI, 명령줄 도구로 제공됩니다. "Izwi"는 줄루어와 코사어로 "목소리"를 뜻합니다. 이 리뷰에서는 Izwi가 무엇을 하는지, 어떤 모델을 지원하는지, 하드웨어 요구 사항은 무엇인지, 그리고 누구에게 적합한지 다룹니다.',
-    metaDescription: 'Izwi는 TTS, 음성 인식, 화자 분리, 음성 복제를 하나의 OpenAI 호환 API 뒤에 묶은 무료 오픈소스 로컬 음성 AI 런타임입니다. 어떻게 작동하는지 설명합니다.',
+    metaDescription: '무료 STT와 TTS를 로컬에서 실행하는 오픈소스 음성 AI 런타임 Izwi. 화자 분리, 음성 복제, OpenAI 호환 API와 모델 라이선스 주의점을 설명합니다.',
     readTime: '10분 읽기',
     targetKeywords: [
       'Izwi 리뷰',
@@ -2348,7 +2348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GitHub 저장소의 LICENSE 파일로 확인된 Apache 2.0 라이선스',
           '동일한 로컬 추론 서버를 기반으로 하는 데스크톱 앱(macOS, Linux, Windows), 웹 UI, 명령줄 도구로 제공됨',
           `이 리뷰 시점 기준 GitHub 스타 ${ST.ko('izwi')}개 이상, 포크 50개`,
-          '업스트림 마지막 업데이트: 2026년 12월 11일(메인 브랜치 최신 커밋, 최신 릴리스는 2026년 12월 10일의 v0.2.0) — 방치된 프로젝트 경고는 적용되지 않습니다',
+          '업스트림 마지막 업데이트: 2026년 12월 10일(메인 브랜치 최신 커밋, 최신 릴리스는 2026년 12월 10일의 v0.2.0) — 방치된 프로젝트 경고는 적용되지 않습니다',
           '최신 릴리스: v0.2.0(2026년 12월 10일), GitHub에 사전 릴리스가 아닌 일반 릴리스로 게시되었으며, 프로젝트는 아직 1.0 이전입니다',
         ],
         callouts: [
@@ -2398,7 +2398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '작업': '화자 분리 및 정렬', 'Izwi가 지원하는 모델 계열(카탈로그 기준)': 'Streaming Sortformer 및 Nemotron 3 Diarization(화자 분리), Qwen3-ForcedAligner(타임스탬프 정렬)' },
           { '작업': '채팅', 'Izwi가 지원하는 모델 계열(카탈로그 기준)': 'Qwen3.5, Qwen3.6, Qwen3.8, Qwen4, LFM2.5, LFM3, Inkling 2 Mini 등; LFM2.5 Audio와 LFM3 Audio가 음성-음성 음성 채팅을 담당' },
         ],
-        note: '지원 모델은 릴리스마다 바뀌므로 로컬에서 `izwi list`를 실행해 현재 카탈로그를 확인하십시오. 모델 가중치에는 Izwi의 Apache 2.0 코드와 별개의 자체 라이선스가 있습니다 — README에 따르면 Voxtral 4B TTS는 CC BY-NC 4.0(상업적 사용 불가), Fish Audio S2 Pro는 Fish Audio Research License, LFM2.5와 LFM3 모델은 LFM Open License v1.0을 따르며, Fish Audio Drama 3을 호스팅형 음성 서비스로 제공하려면 Fish Audio의 별도 라이선스가 필요합니다. 재배포나 상업적 사용 전에 [izwiai.com/docs/models](https://izwiai.com/docs/models)의 Models Guide를 확인하십시오.',
+        note: '지원 모델은 릴리스마다 바뀌므로 로컬에서 `izwi list`를 실행해 현재 카탈로그를 확인하십시오. 모델 가중치에는 Izwi의 Apache 2.0 코드와 별개의 자체 라이선스가 있습니다 — README에 따르면 Voxtral 4B TTS는 CC BY-NC 4.0(상업적 사용 불가), Fish Audio S2 Pro는 Fish Audio Research License, LFM2.5와 LFM3 모델은 LFM Open License v1.0을 따르며, Fish Audio Drama 3을 호스팅형 음성 서비스로 제공하려면 Fish Audio의 별도 라이선스가 필요합니다. 재배포나 상업적 사용 전에 [izwiai.com/docs/models](https://izwiai.com/docs/models)의 Models Guide를 확인하십시오. 실제 인물의 목소리를 복제하면 동의와 인격권 문제가 생길 수 있으므로, 사용 허가를 받은 목소리만 복제하십시오.',
       },
       usageExamples: {
         id: 'usage-examples',
