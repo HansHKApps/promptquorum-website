@@ -2049,6 +2049,11 @@
     "urlSlug": "phosphene-review",
     "url": "/power-local-llm/phosphene-review"
   },
+  "llm-radar": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llm-radar-review",
+    "url": "/power-local-llm/llm-radar-review"
+  },
   "amical": {
     "cluster": "power-local-llm",
     "urlSlug": "amical-review",

@@ -180,6 +180,7 @@ import { app as app_exprism } from './apps/exprism'
 import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_phosphene } from './apps/phosphene'
+import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_amical } from './apps/amical'
 import { app as app_argos_translate } from './apps/argos-translate'
 import { app as app_linguister } from './apps/linguister'
@@ -873,6 +874,7 @@ export const localAiApps: ToolRecord[] = [
   app_vanta_client,
   app_diffusionbear,
   app_phosphene,
+  app_llm_radar,
   app_amical,
   app_argos_translate,
   app_linguister,

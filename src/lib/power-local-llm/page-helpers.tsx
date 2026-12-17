@@ -791,6 +791,7 @@ const HUB_THEMES: Array<{
       'deepseek-vs-qwen-local-comparison-2026',
       'docker-model-runner-review',
       'llmfit-review',
+      'llm-radar-review',
       'ai-tool-licenses-explained',
       'uncensored-llm-models',
       'exllamav2-explained',

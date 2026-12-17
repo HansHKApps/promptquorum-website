@@ -874,6 +874,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // DiffusionBear review (Image & Video Generation, free MIT image studio for Apple silicon Macs on MLX) — 2026-12-07
   'diffusionbear-review',
   'phosphene-review',
+  'llm-radar-review',
 
 ])
 
