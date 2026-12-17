@@ -490,6 +490,7 @@ https://www.promptquorum.com/power-local-llm/llamatik-review
 https://www.promptquorum.com/power-local-llm/llava-review
 https://www.promptquorum.com/power-local-llm/llm-farm-review
 https://www.promptquorum.com/power-local-llm/llm-hub-review
+https://www.promptquorum.com/power-local-llm/llm-radar-review
 https://www.promptquorum.com/power-local-llm/llm-studio-go-review
 https://www.promptquorum.com/power-local-llm/llm-vision-review
 https://www.promptquorum.com/power-local-llm/llmfit-review
@@ -597,6 +598,7 @@ https://www.promptquorum.com/power-local-llm/nekoni-review
 https://www.promptquorum.com/power-local-llm/newelle-review
 https://www.promptquorum.com/power-local-llm/next-ai-draw-io-review
 https://www.promptquorum.com/power-local-llm/noema-review
+https://www.promptquorum.com/power-local-llm/nosignal-ai-review
 https://www.promptquorum.com/power-local-llm/novita-ai-review
 https://www.promptquorum.com/power-local-llm/nutrient-review
 https://www.promptquorum.com/power-local-llm/nvidia-g-assist-review
