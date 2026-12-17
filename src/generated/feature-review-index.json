@@ -2019,6 +2019,11 @@
     "urlSlug": "chocky-review",
     "url": "/power-local-llm/chocky-review"
   },
+  "nosignal-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nosignal-ai-review",
+    "url": "/power-local-llm/nosignal-ai-review"
+  },
   "local-ai-huaxiaoman": {
     "cluster": "power-local-llm",
     "urlSlug": "local-ai-huaxiaoman-review",
@@ -2048,6 +2053,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "phosphene-review",
     "url": "/power-local-llm/phosphene-review"
+  },
+  "llm-radar": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llm-radar-review",
+    "url": "/power-local-llm/llm-radar-review"
   },
   "amical": {
     "cluster": "power-local-llm",

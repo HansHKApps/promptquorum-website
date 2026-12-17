@@ -151,3 +151,32 @@
 - [GreenCube 업데이트 피드](https://models.greencube.app/updates/latest.json) — 버전 0.1.54, 2026년 12월 11일 공개.
 - [GreenCube 개인정보 처리방침](https://legal.greencube.app/privacy) — 데이터 처리와 법적 근거, 2026년 12월 2일 시행.
 - [GreenCube 변경 이력](https://blog.greencube.app/blog/changelog) — 0.1.52~0.1.54 버전, 2026년 12월 14일 확인.
+
+## 2026-12-17 (vs HEAD)
+- **Email, files and drafts.** Since version 0.1.52, per the maker: questions about Gmail, iCloud, Yahoo and other IMAP mail (with an app password), drafted replies and WhatsApp messages, inbox tidying, a list of your subscriptions taken from receipts with the page to cancel each (you press the final 
+- [GreenCube changelog](https://blog.greencube.app/blog/changelog) — versions 0.1.52 to 0.1.54, checked 17 December 2026.
+- [What GreenCube connects to](https://greencube.app/connections) — the maker\'s list of outside services, checked 17 December 2026.
+- **E-Mail, Dateien und Entwürfe.** Seit Version 0.1.52 laut Entwickler: Fragen zu Gmail, iCloud, Yahoo und anderen IMAP-Postfächern (mit App-Passwort), vorbereitete Antworten und WhatsApp-Nachrichten, Aufräumen des Posteingangs, eine Liste Ihrer Abos aus Ihren Belegen mit der jeweiligen Kündigungssei
+- [Änderungsprotokoll von GreenCube](https://blog.greencube.app/blog/changelog) — Versionen 0.1.52 bis 0.1.54, geprüft am 17. Dezember 2026.
+- [Womit sich GreenCube verbindet](https://greencube.app/connections) — Liste der externen Dienste vom Entwickler, geprüft am 17. Dezember 2026.
+- **Correo, archivos y borradores.** Desde la versión 0.1.52, según el desarrollador: preguntas sobre Gmail, iCloud, Yahoo y otros correos IMAP (con contraseña de aplicación), respuestas y mensajes de WhatsApp preparados, orden de la bandeja de entrada, una lista de tus suscripciones sacada de los rec
+- [Registro de cambios de GreenCube](https://blog.greencube.app/blog/changelog) — versiones 0.1.52 a 0.1.54, consultado el 17 de diciembre de 2026.
+- [A qué se conecta GreenCube](https://greencube.app/connections) — lista de servicios externos del desarrollador, consultada el 17 de diciembre de 2026.
+- **E-mails, fichiers et brouillons.** Depuis la version 0.1.52, selon l\'éditeur : questions sur Gmail, iCloud, Yahoo et d\'autres messageries IMAP (avec un mot de passe d\'application), réponses et messages WhatsApp préparés, rangement de la boîte de réception, liste de vos abonnements tirée de vos 
+- [Journal des modifications de GreenCube](https://blog.greencube.app/blog/changelog) — versions 0.1.52 à 0.1.54, consulté le 17 décembre 2026.
+- [Ce à quoi GreenCube se connecte](https://greencube.app/connections) — liste des services externes établie par l\'éditeur, consultée le 17 décembre 2026.
+- **メール、ファイル、下書き。** 開発者によれば、バージョン0.1.52から、Gmail、iCloud、Yahooなどのメール（IMAP、アプリパスワード使用）についての質問、返信やWhatsAppメッセージの下書き、受信トレイの整理、領収書をもとにしたサブスクリプション一覧の作成（解約ページも表示し、最後のボタンは自分で押します）、「ドキュメント」「デスクトップ」「ダウンロード」内のファイルを名前で検索し、中身を読んで回答することができます。OutlookとMicrosoft 365には対応していません。
+- [GreenCubeの変更履歴](https://blog.greencube.app/blog/changelog) — バージョン0.1.52〜0.1.54（2026年12月17日確認）。
+- [GreenCubeの接続先](https://greencube.app/connections) — 開発者による外部サービスの一覧（2026年12月17日確認）。
+- **E-mail, arquivos e rascunhos.** Desde a versão 0.1.52, segundo o desenvolvedor: perguntas sobre Gmail, iCloud, Yahoo e outros e-mails IMAP (com senha de app), respostas e mensagens de WhatsApp preparadas, organização da caixa de entrada, uma lista das suas assinaturas tirada dos recibos, com a pág
+- [Changelog do GreenCube](https://blog.greencube.app/blog/changelog) — versões 0.1.52 a 0.1.54, consultado em 17 de dezembro de 2026.
+- [A que o GreenCube se conecta](https://greencube.app/connections) — lista de serviços externos do desenvolvedor, consultada em 17 de dezembro de 2026.
+- **البريد والملفات والمسودات.** منذ الإصدار 0.1.52، بحسب المطوّر: أسئلة عن Gmail وiCloud وYahoo وغيرها من بريد IMAP (بكلمة مرور خاصة بالتطبيق)، وإعداد ردود ورسائل WhatsApp، وترتيب صندوق الوارد، وقائمة باشتراكاتك مستخرجة من الإيصالات مع صفحة إلغاء كل منها (وأنت من يضغط الزر الأخير)، والعثور على الملفا
+- [سجل تغييرات GreenCube](https://blog.greencube.app/blog/changelog) — الإصدارات من 0.1.52 إلى 0.1.54، بحسب الاطلاع في 17 ديسمبر 2026.
+- [ما الذي يتصل به GreenCube](https://greencube.app/connections) — قائمة المطوّر بالخدمات الخارجية، بحسب الاطلاع في 17 ديسمبر 2026.
+- **邮件、文件与草稿。** 据开发者称，自 0.1.52 版起：可就 Gmail、iCloud、Yahoo 及其他 IMAP 邮箱（使用应用专用密码）提问，起草回复和 WhatsApp 消息，整理收件箱，根据收据列出您的订阅并给出各自的取消页面（最后一步由您自己点击），以及在“文档”“桌面”和“下载”中按文件名查找文件，再读取文件内容来回答您。不支持 Outlook 和 Microsoft 365。
+- [GreenCube 更新日志](https://blog.greencube.app/blog/changelog) — 0.1.52 至 0.1.54 版，2026 年 12 月 17 日查阅。
+- [GreenCube 的连接对象](https://greencube.app/connections) — 开发者列出的外部服务，2026 年 12 月 17 日查阅。
+- **이메일, 파일, 초안.** 개발자에 따르면 0.1.52 버전부터 Gmail, iCloud, Yahoo 및 기타 IMAP 메일(앱 비밀번호 사용)에 관한 질문, 답장과 WhatsApp 메시지 초안, 받은편지함 정리, 영수증을 바탕으로 한 구독 목록 작성(해지 페이지를 함께 보여 주며 마지막 버튼은 직접 누릅니다), 문서·바탕 화면·다운로드 폴더에서 이름으로 파일을 찾은 뒤 내용을 읽고 답하기가 가능합니다. Outlook과 Microsoft 365는 지원하지 않습니다.
+- [GreenCube 변경 이력](https://blog.greencube.app/blog/changelog) — 0.1.52~0.1.54 버전, 2026년 12월 17일 확인.
+- [GreenCube가 연결하는 곳](https://greencube.app/connections) — 개발자가 정리한 외부 서비스 목록, 2026년 12월 17일 확인.

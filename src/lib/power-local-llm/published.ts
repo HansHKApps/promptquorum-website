@@ -865,6 +865,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'pocketbot-review',
   // Chocky review (Mobile & Edge LLMs, offline assistant for iPhone, iPad and Mac with a model built in) — 2026-12-07
   'chocky-review',
+  'nosignal-ai-review',
   'local-ai-huaxiaoman-review',
   // Locul review (Overview & Reference, scheduled AI bots with note memory, Mac and Windows) — 2026-12-14
   'locul-review',
@@ -874,6 +875,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // DiffusionBear review (Image & Video Generation, free MIT image studio for Apple silicon Macs on MLX) — 2026-12-07
   'diffusionbear-review',
   'phosphene-review',
+  'llm-radar-review',
 
 ])
 

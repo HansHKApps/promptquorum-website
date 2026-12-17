@@ -59,4 +59,4 @@ Wording rules: bare action phrases, no price claim, no "best / cheap / lowest / 
 
 ## Deploy record
 - First version: 2026-12-15 08:51 UTC (deploy commit eb9efb11b, confirmed in Vercel). Device cards were not in the test, so that period is not part of round 1.
-- **Round 1 start: 2026-12-16 21:01:00 UTC** (deploy commit 192df1a9e, triggered 20:52 UTC; serving time observed on the live site). Read dates: first look 2026-12-24, round 1 read 2027-01-07. Set the repo variable `INLINE_BUTTON_LAUNCH` to `2026-12-16T21:01:00Z`.
+- **Round 1 start: 2026-12-17 05:33:08 UTC** (deploy commit 5ed6f601c: wording below the picture button). Set the repo variable `INLINE_BUTTON_LAUNCH` to `2026-12-17T05:33:08Z`. Read dates: first look 2026-12-24, round 1 read 2027-01-07. The 2026-12-16 21:01 to 2026-12-17 05:33 UTC period (deploy 192df1a9e, wording on top of the picture) is outside round 1.
