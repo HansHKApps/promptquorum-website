@@ -4,6 +4,7 @@ import { starsFor } from '@/lib/power-local-llm/app-facts'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 
 // ChatterMate review, added 2026-12-11. Facts from chattermate.chat, the GitHub repository and releases. Not run by PromptQuorum.
+// 2026-12-17: maker corrections and founder comment (mail from Olivia) applied; founder-reviewed.
 // Star counts come from the directory tile (GEO Rule 49).
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -13,7 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "Teams that want a customer support chat and helpdesk they can run on their own server with their own model",
     "primaryTerm": "ChatterMate",
@@ -35,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Can ChatterMate run locally?",
         "answer": "Yes, if you self-host it and point it at a model server you run, such as Ollama. With the cloud edition or a hosted model provider, message text leaves your server.",
         "bullets": [
-          "Current release: v1.0.42; last repository update on " + formatDisplayDate('2026-12-11', 'en') + "",
+          "Current release: v1.0.43; last repository update on " + formatDisplayDate('2026-12-16', 'en') + "",
           "GitHub stars: " + starsFor('en')('chattermate') + "",
           "PromptQuorum has not installed or tested it"
         ],
@@ -72,6 +73,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "From the Maker",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "Frequently Asked Questions",
         "anchor": "faq"
       }
@@ -94,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "The self-hosted code is free under the Apache-2.0 licence",
           "Some features exist only in the paid hosted edition",
-          "The maker names 8 GB of RAM and 2 vCPUs as a starting point, before any local model",
+          "The maker says ChatterMate uses about 1.6 GB of RAM at idle, so 4 GB and 2 vCPUs are enough before a local model; the self-hosted page still suggests 8 GB to start",
           "There is no desktop installer: setup uses a terminal and Docker"
         ]
       },
@@ -146,7 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The notes call for a model with tool calling of 7B or larger; llama.cpp needs the `--jinja` flag",
           "On a CPU or a small GPU, the notes suggest raising `AGENT_RUN_TIMEOUT` to 300–600 seconds"
         ],
-        "note": "Wording to check before you use the cloud edition: the privacy policy says customer data is not used to train or fine-tune AI models, while the terms say that \"machine learning improvements use anonymized patterns only\". Ask the maker if this matters to you."
+        "note": "AI training: the privacy policy and the terms (updated December 17, 2026) both say that conversations, knowledge bases and other customer data are not used to train or fine-tune any AI model."
       },
       "downloads": {
         "id": "download-links",
@@ -178,6 +183,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Command or link": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "Option": "Coolify",
+            "Command or link": "[Coolify guide with compose file](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "Option": "Panelica",
+            "Command or link": "[Panelica one-click install (Docker Manager)](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "Option": "Source code",
             "Command or link": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -187,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "ChatterMate Pricing and License",
-        "content": "**Self-hosting costs nothing in licence fees; the cloud edition is billed by the number of AI replies.** Prices in US dollars as listed on December 11, 2026.",
+        "content": "**Self-hosting costs nothing in licence fees; the cloud edition is billed by the number of AI replies.** Prices in US dollars as listed on December 17, 2026.",
         "columns": [
           "Plan",
           "Price and AI replies"
@@ -202,10 +215,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Price and AI replies": "$0 / 50 per month"
           },
           {
-            "Plan": "Cloud Starter",
-            "Price and AI replies": "$4.99 per month / 1,000"
-          },
-          {
             "Plan": "Cloud Growth",
             "Price and AI replies": "$9.99 per month / 2,500"
           },
@@ -218,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Price and AI replies": "Custom price"
           }
         ],
-        "note": "This is an open-core product. According to the maker, the command-line tool for the hosted service, the MCP server, access tokens, billing, the managed AI model, one-click Meta sign-in and the Shopify admin app are not in the open-source code."
+        "note": "This is an open-core product. According to the maker, the command-line tool for the hosted service, the MCP server, access tokens, billing, the managed AI model, one-click Meta sign-in and the Shopify admin app are not in the open-source code. Yearly billing: Growth $99.90, Pro $249.90. According to the maker, new accounts get 14 days of Growth without a card, and on paid plans replies that use your own AI key are not counted."
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -267,6 +276,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "See the [Local LLM Software Directory](/directory) for the full catalog."
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "From the Maker",
+        "content": [
+          "Olivia of ChatterMate replied to this review with corrections on pricing, the current release, server size, self-hosting options and the terms; they are applied. The note below, from founder Runix B, is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "“I built ChatterMate because the chatbot platforms I saw were fitting AI into whatever they already had. None of them was designed around AI from the start, and none used what it can really do. ChatterMate is built for the AI era: it’s quick to set up, the AI handles most of the work, and your team gets its time back for the conversations that need a person. I made it open source so others don’t have to reinvent it.”"
+        ],
+        "note": "— Runix B, founder of ChatterMate"
       },
       "faq": {
         "id": "faq",
@@ -325,6 +343,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "Terms of use"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "Deployment with Coolify"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Docker setup and hosting panels"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "Source code, README and licence"
@@ -354,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "Teams, die einen Support-Chat mit Helpdesk auf eigenem Server und mit eigenem Modell betreiben möchten",
     "primaryTerm": "ChatterMate",
@@ -376,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Läuft ChatterMate lokal?",
         "answer": "Ja, wenn Sie es selbst hosten und mit einem eigenen Modellserver wie Ollama verbinden. Bei der Cloud-Ausgabe oder einem gehosteten Modellanbieter verlassen Nachrichtentexte Ihren Server.",
         "bullets": [
-          "Aktuelle Version: v1.0.42; letzte Aktualisierung des Repositorys am " + formatDisplayDate('2026-12-11', 'de') + "",
+          "Aktuelle Version: v1.0.43; letzte Aktualisierung des Repositorys am " + formatDisplayDate('2026-12-16', 'de') + "",
           "GitHub-Sterne: " + starsFor('de')('chattermate') + "",
           "PromptQuorum hat die Software weder installiert noch getestet"
         ],
@@ -413,6 +441,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "Vom Entwickler",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "Häufige Fragen",
         "anchor": "faq"
       }
@@ -435,7 +467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Der selbst gehostete Code ist unter der Apache-2.0-Lizenz kostenlos",
           "Einige Funktionen gibt es nur in der kostenpflichtigen gehosteten Ausgabe",
-          "Der Hersteller nennt 8 GB RAM und 2 vCPUs als Einstieg, ohne lokales Modell",
+          "Laut Hersteller belegt ChatterMate im Leerlauf etwa 1,6 GB RAM, daher reichen 4 GB und 2 vCPUs ohne lokales Modell; die Self-Hosted-Seite empfiehlt zum Start noch 8 GB",
           "Es gibt kein Installationsprogramm: Die Einrichtung läuft über Terminal und Docker"
         ]
       },
@@ -487,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Hinweise verlangen ein Modell mit Tool-Calling ab 7B; llama.cpp braucht die Option `--jinja`",
           "Auf CPU oder kleiner GPU empfehlen die Hinweise, `AGENT_RUN_TIMEOUT` auf 300–600 Sekunden zu erhöhen"
         ],
-        "note": "Vor Nutzung der Cloud-Ausgabe prüfen: Laut Datenschutzerklärung werden Kundendaten nicht zum Training oder Fine-Tuning von KI-Modellen verwendet; in den Nutzungsbedingungen steht dagegen „Machine learning improvements use anonymized patterns only“ (Verbesserungen durch maschinelles Lernen nutzen nur anonymisierte Muster). Fragen Sie beim Anbieter nach, wenn das für Sie wichtig ist."
+        "note": "KI-Training: Datenschutzerklärung und Nutzungsbedingungen (Stand 17. Dezember 2026) sagen übereinstimmend, dass Gespräche, Wissensdatenbanken und andere Kundendaten nicht zum Training oder Fine-Tuning von KI-Modellen verwendet werden."
       },
       "downloads": {
         "id": "download-links",
@@ -519,6 +551,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Befehl oder Link": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "Option": "Coolify",
+            "Befehl oder Link": "[Coolify-Anleitung mit Compose-Datei](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "Option": "Panelica",
+            "Befehl oder Link": "[Panelica: Installation per Klick (Docker Manager)](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "Option": "Quellcode",
             "Befehl oder Link": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -528,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "Preise und Lizenz von ChatterMate",
-        "content": "**Selbsthosten kostet keine Lizenzgebühr; die Cloud-Ausgabe wird nach Zahl der KI-Antworten abgerechnet.** Preise in US-Dollar laut Anbieterseite am 11. Dezember 2026.",
+        "content": "**Selbsthosten kostet keine Lizenzgebühr; die Cloud-Ausgabe wird nach Zahl der KI-Antworten abgerechnet.** Preise in US-Dollar laut Anbieterseite am 17. Dezember 2026.",
         "columns": [
           "Tarif",
           "Preis und KI-Antworten"
@@ -543,10 +583,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preis und KI-Antworten": "$0 / 50 pro Monat"
           },
           {
-            "Tarif": "Cloud Starter",
-            "Preis und KI-Antworten": "$4,99 pro Monat / 1.000"
-          },
-          {
             "Tarif": "Cloud Growth",
             "Preis und KI-Antworten": "$9,99 pro Monat / 2.500"
           },
@@ -559,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preis und KI-Antworten": "Individueller Preis"
           }
         ],
-        "note": "Es handelt sich um ein Open-Core-Produkt. Laut Hersteller sind das Kommandozeilenwerkzeug für den gehosteten Dienst, der MCP-Server, Zugriffstoken, Abrechnung, das verwaltete KI-Modell, die Meta-Anmeldung per Klick und die Shopify-Admin-App nicht im Open-Source-Code enthalten."
+        "note": "Es handelt sich um ein Open-Core-Produkt. Laut Hersteller sind das Kommandozeilenwerkzeug für den gehosteten Dienst, der MCP-Server, Zugriffstoken, Abrechnung, das verwaltete KI-Modell, die Meta-Anmeldung per Klick und die Shopify-Admin-App nicht im Open-Source-Code enthalten. Jährliche Zahlung: Growth $99,90, Pro $249,90. Laut Hersteller erhalten neue Konten 14 Tage Growth ohne Kreditkarte, und in Bezahltarifen zählen Antworten mit eigenem KI-Schlüssel nicht mit."
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -608,6 +644,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Den vollständigen Katalog finden Sie im [Verzeichnis für lokale LLM-Software](/directory)."
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Vom Entwickler",
+        "content": [
+          "Olivia von ChatterMate hat auf diese Übersicht mit Korrekturen zu Preisen, aktueller Version, Serverbedarf, Selbsthosting und Nutzungsbedingungen geantwortet; sie sind eingearbeitet. Die folgende Notiz von Gründer Runix B gibt die Worte des Herstellers wieder, keine unabhängige Bewertung von PromptQuorum.",
+          "„Ich habe ChatterMate gebaut, weil die Chatbot-Plattformen, die ich sah, KI in das einpassten, was sie schon hatten. Keine war von Anfang an um KI herum entworfen, und keine nutzte, was KI wirklich kann. ChatterMate ist für das KI-Zeitalter gebaut: schnell eingerichtet, die KI übernimmt den größten Teil der Arbeit, und Ihr Team gewinnt Zeit für die Gespräche, die einen Menschen brauchen. Ich habe es als Open Source veröffentlicht, damit andere es nicht neu erfinden müssen.“"
+        ],
+        "note": "— Runix B, Gründer von ChatterMate"
       },
       "faq": {
         "id": "faq",
@@ -666,6 +711,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "Nutzungsbedingungen"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "Installation mit Coolify"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Docker-Einrichtung und Hosting-Panels"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "Quellcode, README und Lizenz"
@@ -695,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "Équipes qui veulent un chat de support et un helpdesk sur leur propre serveur, avec leur propre modèle",
     "primaryTerm": "ChatterMate",
@@ -717,7 +772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "ChatterMate fonctionne-t-il en local ?",
         "answer": "Oui, si vous l’hébergez vous-même et le reliez à votre propre serveur de modèles, par exemple Ollama. Avec le cloud ou un fournisseur de modèles hébergé, le texte des messages quitte votre serveur.",
         "bullets": [
-          "Version actuelle : v1.0.42 ; dernière mise à jour du dépôt le " + formatDisplayDate('2026-12-11', 'fr') + "",
+          "Version actuelle : v1.0.43 ; dernière mise à jour du dépôt le " + formatDisplayDate('2026-12-16', 'fr') + "",
           "Étoiles GitHub : " + starsFor('fr')('chattermate') + "",
           "PromptQuorum ne l’a ni installé ni testé"
         ],
@@ -754,6 +809,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "Le mot du créateur",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "Questions fréquentes",
         "anchor": "faq"
       }
@@ -776,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Le code auto-hébergé est gratuit sous licence Apache-2.0",
           "Certaines fonctions n’existent que dans l’édition hébergée payante",
-          "L’éditeur indique 8 Go de RAM et 2 vCPU pour débuter, hors modèle local",
+          "Selon l’éditeur, ChatterMate utilise environ 1,6 Go de RAM au repos : 4 Go et 2 vCPU suffisent hors modèle local ; la page d’auto-hébergement conseille encore 8 Go pour débuter",
           "Pas d’installateur graphique : il faut un terminal et Docker"
         ]
       },
@@ -828,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Il faut un modèle avec appel d’outils d’au moins 7B ; llama.cpp nécessite l’option `--jinja`",
           "Sur CPU ou petit GPU, les notes conseillent de porter `AGENT_RUN_TIMEOUT` à 300–600 secondes"
         ],
-        "note": "À vérifier avant d’utiliser le cloud : la politique de confidentialité indique que les données clients ne servent pas à entraîner ou affiner des modèles d’IA, tandis que les conditions précisent « Machine learning improvements use anonymized patterns only » (les améliorations par apprentissage automatique n’utilisent que des schémas anonymisés). Interrogez l’éditeur si ce point compte pour vous."
+        "note": "Entraînement de l’IA : la politique de confidentialité et les conditions (mises à jour le 17 décembre 2026) indiquent toutes deux que les conversations, bases de connaissances et autres données clients ne servent pas à entraîner ni à affiner de modèle d’IA."
       },
       "downloads": {
         "id": "download-links",
@@ -860,6 +919,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Commande ou lien": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "Option": "Coolify",
+            "Commande ou lien": "[Guide Coolify avec fichier compose](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "Option": "Panelica",
+            "Commande ou lien": "[Panelica : installation en un clic (Docker Manager)](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "Option": "Code source",
             "Commande ou lien": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -869,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "Prix et licence de ChatterMate",
-        "content": "**L’auto-hébergement n’implique aucun frais de licence ; le cloud est facturé selon le nombre de réponses IA.** Prix en dollars US affichés par l’éditeur le 11 décembre 2026.",
+        "content": "**L’auto-hébergement n’implique aucun frais de licence ; le cloud est facturé selon le nombre de réponses IA.** Prix en dollars US affichés par l’éditeur le 17 décembre 2026.",
         "columns": [
           "Offre",
           "Prix et réponses IA"
@@ -884,10 +951,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Prix et réponses IA": "$0 / 50 par mois"
           },
           {
-            "Offre": "Cloud Starter",
-            "Prix et réponses IA": "$4.99 par mois / 1 000"
-          },
-          {
             "Offre": "Cloud Growth",
             "Prix et réponses IA": "$9.99 par mois / 2 500"
           },
@@ -900,7 +963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Prix et réponses IA": "Sur devis"
           }
         ],
-        "note": "C’est un produit open core. Selon l’éditeur, l’outil en ligne de commande du service hébergé, le serveur MCP, les jetons d’accès, la facturation, le modèle IA géré, la connexion Meta en un clic et l’application d’administration Shopify ne figurent pas dans le code open source."
+        "note": "C’est un produit open core. Selon l’éditeur, l’outil en ligne de commande du service hébergé, le serveur MCP, les jetons d’accès, la facturation, le modèle IA géré, la connexion Meta en un clic et l’application d’administration Shopify ne figurent pas dans le code open source. Facturation annuelle : Growth $99.90, Pro $249.90. Selon l’éditeur, les nouveaux comptes ont 14 jours de Growth sans carte bancaire et, sur les offres payantes, les réponses utilisant votre propre clé d’IA ne sont pas décomptées."
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -949,6 +1012,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Consultez l’[annuaire des logiciels LLM locaux](/directory) pour le catalogue complet."
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Le mot du créateur",
+        "content": [
+          "Olivia, de ChatterMate, a répondu à cette présentation avec des corrections sur les tarifs, la version actuelle, la taille du serveur, l’auto-hébergement et les conditions ; elles sont intégrées. Le texte ci-dessous, du fondateur Runix B, reprend les mots du créateur et non une évaluation indépendante de PromptQuorum.",
+          "« J’ai créé ChatterMate parce que les plateformes de chatbot que je voyais ajoutaient l’IA à ce qu’elles avaient déjà. Aucune n’avait été conçue autour de l’IA dès le départ, et aucune n’exploitait ce qu’elle sait vraiment faire. ChatterMate est conçu pour l’ère de l’IA : il se met en place vite, l’IA fait l’essentiel du travail et votre équipe récupère du temps pour les conversations qui demandent une personne. Je l’ai publié en open source pour que d’autres n’aient pas à le réinventer. »"
+        ],
+        "note": "— Runix B, fondateur de ChatterMate"
       },
       "faq": {
         "id": "faq",
@@ -1007,6 +1079,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "Conditions d’utilisation"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "Déploiement avec Coolify"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Installation Docker et panneaux d’hébergement"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "Code source, README et licence"
@@ -1036,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "Equipos que quieren un chat de soporte y un helpdesk en su propio servidor y con su propio modelo",
     "primaryTerm": "ChatterMate",
@@ -1058,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "¿ChatterMate funciona en local?",
         "answer": "Sí, si lo alojas tú y lo conectas a tu propio servidor de modelos, como Ollama. Con la nube o un proveedor de modelos alojado, el texto de los mensajes sale de tu servidor.",
         "bullets": [
-          "Versión actual: v1.0.42; última actualización del repositorio el " + formatDisplayDate('2026-12-11', 'es') + "",
+          "Versión actual: v1.0.43; última actualización del repositorio el " + formatDisplayDate('2026-12-16', 'es') + "",
           "Estrellas en GitHub: " + starsFor('es')('chattermate') + "",
           "PromptQuorum no lo ha instalado ni probado"
         ],
@@ -1095,6 +1177,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "Del creador",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "Preguntas frecuentes",
         "anchor": "faq"
       }
@@ -1117,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "El código autoalojado es gratuito con licencia Apache-2.0",
           "Algunas funciones solo existen en la edición alojada de pago",
-          "El fabricante indica 8 GB de RAM y 2 vCPU para empezar, sin contar un modelo local",
+          "Según el fabricante, ChatterMate usa unos 1,6 GB de RAM en reposo, así que bastan 4 GB y 2 vCPU sin contar un modelo local; la página de autoalojamiento aún sugiere 8 GB para empezar",
           "No hay instalador: la configuración usa terminal y Docker"
         ]
       },
@@ -1169,7 +1255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Piden un modelo con llamada a herramientas de 7B o más; llama.cpp necesita la opción `--jinja`",
           "En CPU o una GPU pequeña, sugieren subir `AGENT_RUN_TIMEOUT` a 300–600 segundos"
         ],
-        "note": "Revísalo antes de usar la nube: la política de privacidad dice que los datos de clientes no se usan para entrenar ni ajustar modelos de IA, mientras que los términos dicen «Machine learning improvements use anonymized patterns only» (las mejoras de aprendizaje automático usan solo patrones anonimizados). Pregunta al fabricante si te afecta."
+        "note": "Entrenamiento de IA: la política de privacidad y los términos (actualizados el 17 de diciembre de 2026) dicen que las conversaciones, las bases de conocimiento y demás datos de clientes no se usan para entrenar ni ajustar ningún modelo de IA."
       },
       "downloads": {
         "id": "download-links",
@@ -1201,6 +1287,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comando o enlace": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "Opción": "Coolify",
+            "Comando o enlace": "[Guía de Coolify con archivo compose](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "Opción": "Panelica",
+            "Comando o enlace": "[Panelica: instalación en un clic (Docker Manager)](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "Opción": "Código fuente",
             "Comando o enlace": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -1210,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "Precios y licencia de ChatterMate",
-        "content": "**Autoalojarlo no tiene coste de licencia; la nube se cobra según el número de respuestas de IA.** Precios en dólares estadounidenses publicados el 11 de diciembre de 2026.",
+        "content": "**Autoalojarlo no tiene coste de licencia; la nube se cobra según el número de respuestas de IA.** Precios en dólares estadounidenses publicados el 17 de diciembre de 2026.",
         "columns": [
           "Plan",
           "Precio y respuestas IA"
@@ -1225,10 +1319,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Precio y respuestas IA": "$0 / 50 al mes"
           },
           {
-            "Plan": "Cloud Starter",
-            "Precio y respuestas IA": "$4.99 al mes / 1,000"
-          },
-          {
             "Plan": "Cloud Growth",
             "Precio y respuestas IA": "$9.99 al mes / 2,500"
           },
@@ -1241,7 +1331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Precio y respuestas IA": "A medida"
           }
         ],
-        "note": "Es un producto open core. Según el fabricante, la herramienta de línea de comandos del servicio alojado, el servidor MCP, los tokens de acceso, la facturación, el modelo de IA gestionado, el inicio con Meta en un clic y la app de administración de Shopify no están en el código abierto."
+        "note": "Es un producto open core. Según el fabricante, la herramienta de línea de comandos del servicio alojado, el servidor MCP, los tokens de acceso, la facturación, el modelo de IA gestionado, el inicio con Meta en un clic y la app de administración de Shopify no están en el código abierto. Pago anual: Growth $99.90, Pro $249.90. Según el fabricante, las cuentas nuevas tienen 14 días de Growth sin tarjeta y, en los planes de pago, las respuestas con tu propia clave de IA no se cuentan."
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -1290,6 +1380,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Consulta el [directorio de software LLM local](/directory) para ver el catálogo completo."
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Del creador",
+        "content": [
+          "Olivia, de ChatterMate, respondió a este análisis con correcciones sobre precios, versión actual, tamaño del servidor, autoalojamiento y términos; ya están aplicadas. El texto siguiente, del fundador Runix B, son palabras del creador y no una evaluación independiente de PromptQuorum.",
+          "«Creé ChatterMate porque las plataformas de chatbot que veía encajaban la IA en lo que ya tenían. Ninguna se había diseñado desde el principio en torno a la IA y ninguna aprovechaba lo que realmente puede hacer. ChatterMate está hecho para la era de la IA: se configura rápido, la IA hace la mayor parte del trabajo y tu equipo recupera tiempo para las conversaciones que necesitan a una persona. Lo publiqué como código abierto para que otros no tengan que reinventarlo.»"
+        ],
+        "note": "— Runix B, fundador de ChatterMate"
       },
       "faq": {
         "id": "faq",
@@ -1348,6 +1447,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "Términos de uso"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "Despliegue con Coolify"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Instalación con Docker y paneles de hosting"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "Código, README y licencia"
@@ -1377,7 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "Equipes que querem um chat de suporte com helpdesk no próprio servidor e com o próprio modelo",
     "primaryTerm": "ChatterMate",
@@ -1399,7 +1508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "O ChatterMate roda localmente?",
         "answer": "Sim, se você hospedar e conectar a um servidor de modelos seu, como o Ollama. Na nuvem ou com um provedor de modelos hospedado, o texto das mensagens sai do seu servidor.",
         "bullets": [
-          "Versão atual: v1.0.42; última atualização do repositório em " + formatDisplayDate('2026-12-11', 'pt') + "",
+          "Versão atual: v1.0.43; última atualização do repositório em " + formatDisplayDate('2026-12-16', 'pt') + "",
           "Estrelas no GitHub: " + starsFor('pt')('chattermate') + "",
           "O PromptQuorum não instalou nem testou o software"
         ],
@@ -1436,6 +1545,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "Do criador",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "Perguntas frequentes",
         "anchor": "faq"
       }
@@ -1458,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "O código auto-hospedado é gratuito sob a licença Apache-2.0",
           "Alguns recursos existem só na edição hospedada paga",
-          "O fabricante indica 8 GB de RAM e 2 vCPUs para começar, sem contar um modelo local",
+          "Segundo o fabricante, o ChatterMate usa cerca de 1,6 GB de RAM em repouso, portanto 4 GB e 2 vCPUs bastam sem contar um modelo local; a página de auto-hospedagem ainda sugere 8 GB para começar",
           "Não há instalador: a configuração usa terminal e Docker"
         ]
       },
@@ -1510,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "É preciso um modelo com chamada de ferramentas de 7B ou mais; o llama.cpp precisa da opção `--jinja`",
           "Em CPU ou GPU pequena, as notas sugerem aumentar `AGENT_RUN_TIMEOUT` para 300–600 segundos"
         ],
-        "note": "Confira antes de usar a nuvem: a política de privacidade diz que dados de clientes não são usados para treinar ou ajustar modelos de IA, enquanto os termos dizem \"Machine learning improvements use anonymized patterns only\" (melhorias de aprendizado de máquina usam apenas padrões anonimizados). Pergunte ao fabricante se isso for importante para você."
+        "note": "Treinamento de IA: a política de privacidade e os termos (atualizados em 17 de dezembro de 2026) dizem que conversas, bases de conhecimento e outros dados de clientes não são usados para treinar ou ajustar nenhum modelo de IA."
       },
       "downloads": {
         "id": "download-links",
@@ -1542,6 +1655,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comando ou link": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "Opção": "Coolify",
+            "Comando ou link": "[Guia do Coolify com arquivo compose](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "Opção": "Panelica",
+            "Comando ou link": "[Panelica: instalação com um clique (Docker Manager)](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "Opção": "Código-fonte",
             "Comando ou link": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -1551,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "Preços e licença do ChatterMate",
-        "content": "**Hospedar por conta própria não tem taxa de licença; a nuvem é cobrada pelo número de respostas de IA.** Preços em dólares americanos publicados em 11 de dezembro de 2026.",
+        "content": "**Hospedar por conta própria não tem taxa de licença; a nuvem é cobrada pelo número de respostas de IA.** Preços em dólares americanos publicados em 17 de dezembro de 2026.",
         "columns": [
           "Plano",
           "Preço e respostas de IA"
@@ -1566,10 +1687,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preço e respostas de IA": "$0 / 50 por mês"
           },
           {
-            "Plano": "Cloud Starter",
-            "Preço e respostas de IA": "$4.99 por mês / 1.000"
-          },
-          {
             "Plano": "Cloud Growth",
             "Preço e respostas de IA": "$9.99 por mês / 2.500"
           },
@@ -1582,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preço e respostas de IA": "Sob consulta"
           }
         ],
-        "note": "É um produto open core. Segundo o fabricante, a ferramenta de linha de comando do serviço hospedado, o servidor MCP, os tokens de acesso, a cobrança, o modelo de IA gerenciado, o login da Meta em um clique e o app de administração da Shopify não estão no código aberto."
+        "note": "É um produto open core. Segundo o fabricante, a ferramenta de linha de comando do serviço hospedado, o servidor MCP, os tokens de acesso, a cobrança, o modelo de IA gerenciado, o login da Meta em um clique e o app de administração da Shopify não estão no código aberto. Cobrança anual: Growth $99.90, Pro $249.90. Segundo o fabricante, contas novas têm 14 dias de Growth sem cartão e, nos planos pagos, respostas que usam sua própria chave de IA não são contadas."
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -1631,6 +1748,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Veja o [diretório de software LLM local](/directory) para o catálogo completo."
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Do criador",
+        "content": [
+          "Olivia, do ChatterMate, respondeu a esta análise com correções sobre preços, versão atual, tamanho do servidor, auto-hospedagem e termos; elas foram aplicadas. O texto abaixo, do fundador Runix B, são palavras do criador, não uma avaliação independente da PromptQuorum.",
+          "“Criei o ChatterMate porque as plataformas de chatbot que eu via encaixavam a IA no que já tinham. Nenhuma foi projetada desde o início em torno da IA, e nenhuma usava o que ela realmente sabe fazer. O ChatterMate foi feito para a era da IA: é rápido de configurar, a IA cuida da maior parte do trabalho e sua equipe ganha tempo para as conversas que precisam de uma pessoa. Publiquei como código aberto para que outros não precisem reinventá-lo.”"
+        ],
+        "note": "— Runix B, fundador do ChatterMate"
       },
       "faq": {
         "id": "faq",
@@ -1689,6 +1815,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "Termos de uso"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "Implantação com Coolify"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Instalação com Docker e painéis de hospedagem"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "Código, README e licença"
@@ -1718,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "自社サーバーと自分のモデルで、サポートチャットとヘルプデスクを運用したいチーム",
     "primaryTerm": "ChatterMate",
@@ -1740,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "ChatterMateはローカルで動きますか？",
         "answer": "はい。自己ホストして、Ollamaなど自分のモデルサーバーに接続すれば可能です。クラウド版や外部のモデル事業者を使うと、メッセージ本文は自社サーバーの外に送られます。",
         "bullets": [
-          "現行バージョン：v1.0.42、リポジトリの最終更新日：" + formatDisplayDate('2026-12-11', 'ja') + "",
+          "現行バージョン：v1.0.43、リポジトリの最終更新日：" + formatDisplayDate('2026-12-16', 'ja') + "",
           "GitHubスター数：" + starsFor('ja')('chattermate') + "",
           "PromptQuorumはインストールもテストもしていません"
         ],
@@ -1777,6 +1913,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "開発者より",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "よくある質問",
         "anchor": "faq"
       }
@@ -1799,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "自己ホスト版のコードはApache-2.0ライセンスで無料です",
           "一部の機能は有料のホスト版にしかありません",
-          "開発元は最低構成としてRAM 8 GBと2 vCPUを挙げています（ローカルモデル分は別）",
+          "開発元によると、ChatterMateの待機時のRAM使用量は約1.6 GBで、ローカルモデル分を除けば4 GBと2 vCPUで足ります（セルフホストのページでは開始時の目安として今も8 GBを案内しています）",
           "インストーラーはなく、ターミナルとDockerで導入します"
         ]
       },
@@ -1851,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ツール呼び出しに対応した7B以上のモデルが必要で、llama.cppには`--jinja`オプションが必要です",
           "CPUや小型GPUでは`AGENT_RUN_TIMEOUT`を300〜600秒に延ばすことが推奨されています"
         ],
-        "note": "クラウド版を使う前の確認点：プライバシーポリシーは顧客データをAIモデルの学習やファインチューニングに使わないとしていますが、利用規約には「Machine learning improvements use anonymized patterns only」（機械学習の改善には匿名化されたパターンのみを使う）とあります。気になる場合は開発元に問い合わせてください。"
+        "note": "AI学習：プライバシーポリシーと利用規約（2026年12月17日更新）はいずれも、会話、ナレッジベース、その他の顧客データをAIモデルの学習やファインチューニングに使わないとしています。"
       },
       "downloads": {
         "id": "download-links",
@@ -1883,6 +2023,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "コマンドまたはリンク": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "項目": "Coolify",
+            "コマンドまたはリンク": "[compose ファイル付きの Coolify ガイド](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "項目": "Panelica",
+            "コマンドまたはリンク": "[Panelica のワンクリック導入（Docker Manager）](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "項目": "ソースコード",
             "コマンドまたはリンク": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -1892,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "ChatterMateの料金とライセンス",
-        "content": "**自己ホストはライセンス料がかかりません。クラウド版はAIの返信数に応じた料金です。** 2026年12月11日に掲載されていた米ドル価格です。",
+        "content": "**自己ホストはライセンス料がかかりません。クラウド版はAIの返信数に応じた料金です。** 2026年12月17日に掲載されていた米ドル価格です。",
         "columns": [
           "プラン",
           "料金とAI返信数"
@@ -1907,10 +2055,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "料金とAI返信数": "$0／月50件"
           },
           {
-            "プラン": "Cloud Starter",
-            "料金とAI返信数": "月$4.99／1,000件"
-          },
-          {
             "プラン": "Cloud Growth",
             "料金とAI返信数": "月$9.99／2,500件"
           },
@@ -1923,7 +2067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "料金とAI返信数": "個別見積もり"
           }
         ],
-        "note": "オープンコア製品です。開発元によると、ホスト版用のコマンドラインツール、MCPサーバー、アクセストークン、課金機能、マネージドAIモデル、ワンクリックのMetaサインイン、Shopify管理アプリはオープンソースのコードに含まれません。"
+        "note": "オープンコア製品です。開発元によると、ホスト版用のコマンドラインツール、MCPサーバー、アクセストークン、課金機能、マネージドAIモデル、ワンクリックのMetaサインイン、Shopify管理アプリはオープンソースのコードに含まれません。年払いはGrowthが$99.90、Proが$249.90です。開発元によると、新規アカウントはカード登録なしでGrowthを14日間利用でき、有料プランでは自分のAIキーを使う返信はカウントされません。"
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -1972,6 +2116,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "全カタログは[ローカルLLMソフトウェア一覧](/directory)をご覧ください。"
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "開発者より",
+        "content": [
+          "ChatterMateのOlivia氏から、料金、現行バージョン、サーバー要件、セルフホスト、利用規約についての訂正が届き、反映しました。以下は創業者Runix B氏の言葉であり、PromptQuorumによる独自の評価ではありません。",
+          "「私がChatterMateを作ったのは、目にしたチャットボット基盤が、どれも既存の仕組みにAIをはめ込んでいたからです。最初からAIを中心に設計されたものはなく、AIの本当の力を使っているものもありませんでした。ChatterMateはAI時代のために作られています。すぐに導入でき、作業の大半はAIが担い、チームは人が必要な会話に時間を使えます。ほかの人が作り直さなくて済むように、オープンソースにしました。」"
+        ],
+        "note": "— Runix B氏、ChatterMate創業者"
       },
       "faq": {
         "id": "faq",
@@ -2030,6 +2183,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "利用規約"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "Coolify での導入"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Docker の設定とホスティングパネル"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "ソースコード、README、ライセンス"
@@ -2059,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "希望在自有服务器上用自己的模型运行客服聊天和工单系统的团队",
     "primaryTerm": "ChatterMate",
@@ -2081,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "ChatterMate 能在本地运行吗？",
         "answer": "可以，前提是自托管并连接你自己的模型服务器（如 Ollama）。使用云端版或第三方模型服务时，消息文本会离开你的服务器。",
         "bullets": [
-          "当前版本：v1.0.42；代码库最后更新于 " + formatDisplayDate('2026-12-11', 'zh') + "",
+          "当前版本：v1.0.43；代码库最后更新于 " + formatDisplayDate('2026-12-16', 'zh') + "",
           "GitHub 星标：" + starsFor('zh')('chattermate') + "",
           "PromptQuorum 未安装或测试过该软件"
         ],
@@ -2118,6 +2281,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "开发者的话",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "常见问题",
         "anchor": "faq"
       }
@@ -2140,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "自托管代码按 Apache-2.0 许可证免费",
           "部分功能仅在付费托管版中提供",
-          "厂商给出的起步配置为 8 GB 内存和 2 个 vCPU，不含本地模型",
+          "厂商表示 ChatterMate 空闲时约占用 1.6 GB 内存，因此不含本地模型时 4 GB 内存和 2 个 vCPU 就够用；其自托管页面仍建议以 8 GB 起步",
           "没有图形安装程序，需要用终端和 Docker 部署"
         ]
       },
@@ -2192,7 +2359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "需要支持工具调用的 7B 或更大模型；llama.cpp 需加 `--jinja` 参数",
           "在 CPU 或小显存 GPU 上，建议把 `AGENT_RUN_TIMEOUT` 提高到 300–600 秒"
         ],
-        "note": "使用云端版前请留意：隐私政策称客户数据不会用于训练或微调 AI 模型，而服务条款写道 \"Machine learning improvements use anonymized patterns only\"（机器学习改进仅使用匿名化模式）。如果你在意这一点，请向厂商确认。"
+        "note": "AI 训练：隐私政策和服务条款（2026年12月17日更新）均表示，对话、知识库及其他客户数据不会用于训练或微调任何 AI 模型。"
       },
       "downloads": {
         "id": "download-links",
@@ -2224,6 +2391,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "命令或链接": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "项目": "Coolify",
+            "命令或链接": "[附 compose 文件的 Coolify 指南](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "项目": "Panelica",
+            "命令或链接": "[Panelica 一键安装（Docker Manager）](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "项目": "源代码",
             "命令或链接": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -2233,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "ChatterMate 的价格与许可证",
-        "content": "**自托管无需许可费；云端版按 AI 回复数量计费。** 以下为 2026 年 12 月 11 日官网列出的美元价格。",
+        "content": "**自托管无需许可费；云端版按 AI 回复数量计费。** 以下为 2026 年 12 月 17 日官网列出的美元价格。",
         "columns": [
           "方案",
           "价格与 AI 回复数"
@@ -2248,10 +2423,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "价格与 AI 回复数": "$0／每月 50 条"
           },
           {
-            "方案": "Cloud Starter",
-            "价格与 AI 回复数": "每月 $4.99／1,000 条"
-          },
-          {
             "方案": "Cloud Growth",
             "价格与 AI 回复数": "每月 $9.99／2,500 条"
           },
@@ -2264,7 +2435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "价格与 AI 回复数": "定制报价"
           }
         ],
-        "note": "这是开放核心产品。据厂商说明，托管版命令行工具、MCP 服务器、访问令牌、计费、托管 AI 模型、一键 Meta 登录和 Shopify 管理应用不在开源代码中。"
+        "note": "这是开放核心产品。据厂商说明，托管版命令行工具、MCP 服务器、访问令牌、计费、托管 AI 模型、一键 Meta 登录和 Shopify 管理应用不在开源代码中。年付价格：Growth $99.90，Pro $249.90。厂商表示，新账户无需信用卡即可试用 14 天 Growth；付费方案中使用你自己 AI 密钥的回复不计数。"
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -2313,6 +2484,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "完整目录见[本地 LLM 软件目录](/directory)。"
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "开发者的话",
+        "content": [
+          "ChatterMate 的 Olivia 就本文发来了关于价格、当前版本、服务器配置、自托管方式和服务条款的更正，均已采纳。下面是创始人 Runix B 本人的话，并非 PromptQuorum 的独立评价。",
+          "“我开发 ChatterMate，是因为我看到的聊天机器人平台都在把 AI 塞进已有的东西里。没有一个从一开始就围绕 AI 设计，也没有一个用上了 AI 的真正能力。ChatterMate 是为 AI 时代打造的：部署很快，大部分工作由 AI 完成，你的团队可以把时间留给真正需要人来处理的对话。我把它开源，是为了让别人不必重新发明一遍。”"
+        ],
+        "note": "— Runix B，ChatterMate 创始人"
       },
       "faq": {
         "id": "faq",
@@ -2371,6 +2551,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "服务条款"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "使用 Coolify 部署"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Docker 安装与主机面板"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "源代码、README 和许可证"
@@ -2400,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "الفرق التي تريد دردشة دعم ومكتب مساعدة على خادمها وبنموذجها الخاص",
     "primaryTerm": "ChatterMate",
@@ -2422,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "هل يعمل ChatterMate محليًا؟",
         "answer": "نعم، إذا استضفته بنفسك وربطته بخادم نماذج تشغّله، مثل Ollama. أما مع النسخة السحابية أو مزوّد نماذج خارجي فيغادر نص الرسائل خادمك.",
         "bullets": [
-          "الإصدار الحالي: v1.0.42؛ آخر تحديث للمستودع في " + formatDisplayDate('2026-12-11', 'ar') + "",
+          "الإصدار الحالي: v1.0.43؛ آخر تحديث للمستودع في " + formatDisplayDate('2026-12-16', 'ar') + "",
           "نجوم GitHub: " + starsFor('ar')('chattermate') + "",
           "لم يقم PromptQuorum بتثبيته أو اختباره"
         ],
@@ -2459,6 +2649,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "من المطوّر",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "الأسئلة الشائعة",
         "anchor": "faq"
       }
@@ -2481,7 +2675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "الشيفرة ذاتية الاستضافة مجانية برخصة Apache-2.0",
           "بعض الميزات متاحة في النسخة المستضافة المدفوعة وحدها",
-          "يذكر المطوّر 8 GB من RAM و2 vCPU كبداية، دون حساب النموذج المحلي",
+          "يقول المطوّر إن ChatterMate يستهلك نحو 1.6 GB من RAM في وضع الخمول، لذا تكفي 4 GB و2 vCPU دون حساب النموذج المحلي؛ وما زالت صفحة الاستضافة الذاتية تقترح 8 GB كبداية",
           "لا يوجد برنامج تثبيت: يتم الإعداد عبر سطر الأوامر وDocker"
         ]
       },
@@ -2533,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يلزم نموذج يدعم استدعاء الأدوات بحجم 7B فأكثر، ويحتاج llama.cpp إلى الخيار `--jinja`",
           "على CPU أو GPU صغير، تقترح الملاحظات رفع `AGENT_RUN_TIMEOUT` إلى 300–600 ثانية"
         ],
-        "note": "تحقق قبل استخدام النسخة السحابية: تقول سياسة الخصوصية إن بيانات العملاء لا تُستخدم لتدريب نماذج الذكاء الاصطناعي أو ضبطها، بينما تنص الشروط على \"Machine learning improvements use anonymized patterns only\" (تحسينات تعلّم الآلة تستخدم أنماطًا مجهَّلة الهوية فقط). اسأل المطوّر إذا كان الأمر يهمك."
+        "note": "تدريب الذكاء الاصطناعي: تنص كل من سياسة الخصوصية والشروط (المحدّثة في 17 ديسمبر 2026) على أن المحادثات وقواعد المعرفة وغيرها من بيانات العملاء لا تُستخدم لتدريب أي نموذج ذكاء اصطناعي أو ضبطه."
       },
       "downloads": {
         "id": "download-links",
@@ -2565,6 +2759,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الأمر أو الرابط": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "الخيار": "Coolify",
+            "الأمر أو الرابط": "[دليل Coolify مع ملف compose](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "الخيار": "Panelica",
+            "الأمر أو الرابط": "[تثبيت بنقرة واحدة في Panelica (Docker Manager)](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "الخيار": "الشيفرة المصدرية",
             "الأمر أو الرابط": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -2574,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "أسعار ChatterMate ورخصته",
-        "content": "**لا رسوم ترخيص على الاستضافة الذاتية، أما السحابة فتُحاسَب بعدد ردود الذكاء الاصطناعي.** الأسعار بالدولار الأمريكي كما نشرها المطوّر في 11 ديسمبر 2026.",
+        "content": "**لا رسوم ترخيص على الاستضافة الذاتية، أما السحابة فتُحاسَب بعدد ردود الذكاء الاصطناعي.** الأسعار بالدولار الأمريكي كما نشرها المطوّر في 17 ديسمبر 2026.",
         "columns": [
           "الخطة",
           "السعر وعدد الردود"
@@ -2589,10 +2791,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "السعر وعدد الردود": "$0 / 50 شهريًا"
           },
           {
-            "الخطة": "Cloud Starter",
-            "السعر وعدد الردود": "$4.99 شهريًا / 1,000"
-          },
-          {
             "الخطة": "Cloud Growth",
             "السعر وعدد الردود": "$9.99 شهريًا / 2,500"
           },
@@ -2605,7 +2803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "السعر وعدد الردود": "سعر مخصص"
           }
         ],
-        "note": "هذا منتج مفتوح النواة. بحسب المطوّر، لا تتضمن الشيفرة المفتوحة أداة سطر الأوامر الخاصة بالخدمة المستضافة، وخادم MCP، ورموز الوصول، والفوترة، ونموذج الذكاء الاصطناعي المُدار، وتسجيل الدخول إلى Meta بنقرة، وتطبيق إدارة Shopify."
+        "note": "هذا منتج مفتوح النواة. بحسب المطوّر، لا تتضمن الشيفرة المفتوحة أداة سطر الأوامر الخاصة بالخدمة المستضافة، وخادم MCP، ورموز الوصول، والفوترة، ونموذج الذكاء الاصطناعي المُدار، وتسجيل الدخول إلى Meta بنقرة، وتطبيق إدارة Shopify. الدفع السنوي: Growth بسعر $99.90 وPro بسعر $249.90. وبحسب المطوّر، تحصل الحسابات الجديدة على 14 يومًا من Growth دون بطاقة، ولا تُحتسب في الخطط المدفوعة الردود التي تستخدم مفتاحك الخاص."
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -2654,6 +2852,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "راجع [دليل برامج LLM المحلية](/directory) للاطلاع على القائمة الكاملة."
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "من المطوّر",
+        "content": [
+          "ردّت Olivia من ChatterMate على هذه المراجعة بتصحيحات تخص الأسعار والإصدار الحالي وحجم الخادم والاستضافة الذاتية والشروط، وقد أُدرجت. النص التالي من المؤسس Runix B هو كلام المطوّر نفسه، وليس تقييمًا مستقلًا من PromptQuorum.",
+          "«بنيتُ ChatterMate لأن منصات روبوتات الدردشة التي رأيتها كانت تُدخل الذكاء الاصطناعي في ما لديها أصلًا. لم تُصمَّم أي منها حول الذكاء الاصطناعي من البداية، ولم تستفد أي منها من قدراته الحقيقية. صُمّم ChatterMate لعصر الذكاء الاصطناعي: إعداده سريع، ويتولى الذكاء الاصطناعي معظم العمل، ويستعيد فريقك وقته للمحادثات التي تحتاج إلى إنسان. جعلته مفتوح المصدر كي لا يضطر غيري إلى اختراعه من جديد.»"
+        ],
+        "note": "— Runix B، مؤسس ChatterMate"
       },
       "faq": {
         "id": "faq",
@@ -2712,6 +2919,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "description": "شروط الاستخدام"
           },
           {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "النشر باستخدام Coolify"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "إعداد Docker ولوحات الاستضافة"
+          },
+          {
             "url": "https://github.com/chattermate/chattermate.chat",
             "title": "chattermate/chattermate.chat (GitHub)",
             "description": "الشيفرة وملف README والرخصة"
@@ -2741,7 +2958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "semi_annual",
     "next_refresh_due": "2027-06-11",
     "publishDate": "2026-12-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-17",
     "educationalLevel": "Intermediate",
     "audience": "자체 서버와 자체 모델로 고객 지원 채팅과 헬프데스크를 운영하려는 팀",
     "primaryTerm": "ChatterMate",
@@ -2763,7 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "ChatterMate는 로컬에서 실행됩니까?",
         "answer": "직접 호스팅하고 Ollama처럼 자체 모델 서버에 연결하면 가능합니다. 클라우드판이나 외부 모델 제공업체를 쓰면 메시지 본문이 서버 밖으로 전송됩니다.",
         "bullets": [
-          "현재 버전: v1.0.42, 저장소 최종 업데이트: " + formatDisplayDate('2026-12-11', 'ko') + "",
+          "현재 버전: v1.0.43, 저장소 최종 업데이트: " + formatDisplayDate('2026-12-16', 'ko') + "",
           "GitHub 스타: " + starsFor('ko')('chattermate') + "",
           "PromptQuorum은 설치하거나 테스트하지 않았습니다"
         ],
@@ -2800,6 +3017,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "competitors"
       },
       {
+        "label": "개발자의 말",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "자주 묻는 질문",
         "anchor": "faq"
       }
@@ -2822,7 +3043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "직접 호스팅하는 코드는 Apache-2.0 라이선스로 무료입니다",
           "일부 기능은 유료 호스팅판에만 있습니다",
-          "개발사는 시작 사양으로 RAM 8 GB와 vCPU 2개를 제시합니다(로컬 모델 제외)",
+          "개발사에 따르면 ChatterMate는 유휴 상태에서 RAM을 약 1.6 GB 사용하므로 로컬 모델을 제외하면 4 GB와 vCPU 2개로 충분합니다. 셀프 호스팅 페이지는 여전히 시작 사양으로 8 GB를 권장합니다",
           "설치 프로그램이 없어 터미널과 Docker로 설정합니다"
         ]
       },
@@ -2874,7 +3095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "도구 호출을 지원하는 7B 이상 모델이 필요하며, llama.cpp에는 `--jinja` 옵션이 필요합니다",
           "CPU나 작은 GPU에서는 `AGENT_RUN_TIMEOUT`을 300–600초로 늘리라고 안내합니다"
         ],
-        "note": "클라우드판 사용 전 확인할 점: 개인정보 처리방침은 고객 데이터를 AI 모델 학습이나 파인튜닝에 쓰지 않는다고 하지만, 이용 약관에는 \"Machine learning improvements use anonymized patterns only\"(머신러닝 개선에는 익명화된 패턴만 사용)라고 되어 있습니다. 중요하다면 개발사에 문의하십시오."
+        "note": "AI 학습: 개인정보 처리방침과 이용 약관(2026년 12월 17일 갱신) 모두 대화, 지식 베이스 및 기타 고객 데이터를 어떤 AI 모델의 학습이나 파인튜닝에도 사용하지 않는다고 명시합니다."
       },
       "downloads": {
         "id": "download-links",
@@ -2906,6 +3127,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "명령 또는 링크": "`cd my-chattermate && chattermate-deploy start`"
           },
           {
+            "항목": "Coolify",
+            "명령 또는 링크": "[compose 파일이 포함된 Coolify 가이드](https://docs.chattermate.chat/deployment/coolify)"
+          },
+          {
+            "항목": "Panelica",
+            "명령 또는 링크": "[Panelica 원클릭 설치(Docker Manager)](https://docs.chattermate.chat/deployment/docker#one-click-install-on-hosting-panels)"
+          },
+          {
             "항목": "소스 코드",
             "명령 또는 링크": "[github.com/chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)"
           }
@@ -2915,7 +3144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "pricing": {
         "id": "pricing",
         "title": "ChatterMate 요금과 라이선스",
-        "content": "**셀프 호스팅은 라이선스 비용이 없고, 클라우드판은 AI 답변 수에 따라 과금합니다.** 2026년 12월 11일 공식 페이지의 미국 달러 가격입니다.",
+        "content": "**셀프 호스팅은 라이선스 비용이 없고, 클라우드판은 AI 답변 수에 따라 과금합니다.** 2026년 12월 17일 공식 페이지의 미국 달러 가격입니다.",
         "columns": [
           "요금제",
           "가격과 AI 답변 수"
@@ -2930,10 +3159,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격과 AI 답변 수": "$0 / 월 50건"
           },
           {
-            "요금제": "Cloud Starter",
-            "가격과 AI 답변 수": "월 $4.99 / 1,000건"
-          },
-          {
             "요금제": "Cloud Growth",
             "가격과 AI 답변 수": "월 $9.99 / 2,500건"
           },
@@ -2946,7 +3171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격과 AI 답변 수": "별도 견적"
           }
         ],
-        "note": "오픈 코어 제품입니다. 개발사에 따르면 호스팅 서비스용 명령줄 도구, MCP 서버, 액세스 토큰, 결제, 관리형 AI 모델, 원클릭 Meta 로그인, Shopify 관리 앱은 오픈 소스 코드에 없습니다."
+        "note": "오픈 코어 제품입니다. 개발사에 따르면 호스팅 서비스용 명령줄 도구, MCP 서버, 액세스 토큰, 결제, 관리형 AI 모델, 원클릭 Meta 로그인, Shopify 관리 앱은 오픈 소스 코드에 없습니다. 연간 결제: Growth $99.90, Pro $249.90. 개발사에 따르면 신규 계정은 카드 없이 Growth를 14일간 이용할 수 있고, 유료 요금제에서 본인의 AI 키를 사용한 답변은 차감되지 않습니다."
       },
       "whoShouldUse": {
         "id": "who-should-use-chattermate",
@@ -2995,6 +3220,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "전체 목록은 [로컬 LLM 소프트웨어 디렉터리](/directory)에서 확인하십시오."
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "개발자의 말",
+        "content": [
+          "ChatterMate의 Olivia가 요금, 현재 버전, 서버 사양, 셀프 호스팅 방법, 이용 약관에 대한 정정 사항을 보내 주어 반영했습니다. 아래는 창업자 Runix B의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "“ChatterMate를 만든 이유는 제가 본 챗봇 플랫폼들이 이미 있던 것에 AI를 끼워 넣고 있었기 때문입니다. 처음부터 AI를 중심으로 설계된 곳도, AI의 진짜 능력을 활용하는 곳도 없었습니다. ChatterMate는 AI 시대를 위해 만들었습니다. 빠르게 설정할 수 있고, 대부분의 일은 AI가 처리하며, 팀은 사람이 필요한 대화에 쓸 시간을 되찾습니다. 다른 사람이 다시 만들지 않아도 되도록 오픈 소스로 공개했습니다.”"
+        ],
+        "note": "— Runix B, ChatterMate 창업자"
       },
       "faq": {
         "id": "faq",
@@ -3051,6 +3285,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "url": "https://chattermate.chat/terms-and-conditions/",
             "title": "ChatterMate: terms",
             "description": "이용 약관"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/coolify",
+            "title": "ChatterMate docs: Coolify",
+            "description": "Coolify로 배포하기"
+          },
+          {
+            "url": "https://docs.chattermate.chat/deployment/docker",
+            "title": "ChatterMate docs: Docker",
+            "description": "Docker 설정과 호스팅 패널"
           },
           {
             "url": "https://github.com/chattermate/chattermate.chat",
