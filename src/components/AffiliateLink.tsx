@@ -190,30 +190,29 @@ export function AffiliateLink({
             data-format={format}
             {...testAttrs}
             aria-label={wording ? `${pb.alt}: ${wording}` : pb.alt}
-            className={`affiliate-link affiliate-picture-button relative block max-w-full overflow-hidden no-underline ${
-              small ? `w-[200px] ${SMALL_BUTTON_CLASS}` : 'w-[320px] rounded-lg'
-            }`}
-            style={{ aspectRatio: '32 / 5' }}
+            className={`affiliate-link affiliate-picture-button flex max-w-full flex-col items-end gap-0.5 no-underline ${small ? 'w-[200px]' : 'w-[320px]'}`}
           >
-            <img
-              src={pb.src1x}
-              srcSet={small ? undefined : `${pb.src1x} 320w, ${pb.src2x} 640w`}
-              sizes={small ? '200px' : '320px'}
-              alt={pb.alt}
-              width={small ? 320 : 640}
-              height={small ? 50 : 100}
-              loading="lazy"
-              decoding="async"
-              className="block h-full w-full object-cover"
-              style={BUTTON_FEATHER_STYLE}
-            />
+            <span className={`block w-full overflow-hidden ${small ? SMALL_BUTTON_CLASS : 'rounded-lg'}`} style={{ aspectRatio: '32 / 5' }}>
+              <img
+                src={pb.src1x}
+                srcSet={small ? undefined : `${pb.src1x} 320w, ${pb.src2x} 640w`}
+                sizes={small ? '200px' : '320px'}
+                alt={pb.alt}
+                width={small ? 320 : 640}
+                height={small ? 50 : 100}
+                loading="lazy"
+                decoding="async"
+                className="block h-full w-full object-cover"
+                style={BUTTON_FEATHER_STYLE}
+              />
+            </span>
             {wording ? (
-              // Action wording is real HTML on top of the picture (name left in the picture, action right). Physical right/left on purpose:
-              // the picture is not mirrored on RTL pages, so the pill must stay on the side without the brand name.
+              // Action wording is real HTML BELOW the picture: the brand name in the picture can be long, so nothing may lie on top of it.
               <span
                 aria-hidden="true"
-                className={`pointer-events-none absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-white/95 font-semibold leading-tight text-slate-900 shadow ${
-                  small ? 'max-w-[52%] px-1.5 py-px text-[10px] leading-[11px]' : 'max-w-[50%] px-2.5 py-0.5 text-[12px]'
+                dir="auto"
+                className={`max-w-full rounded-full bg-white font-semibold text-slate-900 shadow-sm ring-1 ring-slate-300 ${
+                  small ? 'px-1.5 py-px text-[10px] leading-[12px]' : 'px-2.5 py-0.5 text-[12px] leading-tight'
                 }`}
               >
                 {wording}
