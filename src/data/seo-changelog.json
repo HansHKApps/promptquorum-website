@@ -111350,5 +111350,77 @@
       "period": "28d to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "88aa731b-73d0-4044-b60a-de1322a31ebc",
+    "slug": "/fr/power-local-llm/local-pdf-parsers-compared",
+    "date": "2026-12-18T18:41:30.667Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Analyseurs PDF locaux comparés 2026 : formats, OCR, licences",
+        "new": "Analyseurs PDF locaux 2026 : formats, OCR, licences"
+      }
+    ],
+    "reason": "title/description within length budget",
+    "queries": [
+      "pdf parser"
+    ],
+    "baseline": {
+      "position": 7.58,
+      "impressions": 83,
+      "clicks": 2,
+      "ctr": 0.024096385542168676,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c4b415c7-2f8b-4cf0-8e80-2dccee087d89",
+    "slug": "/es/power-local-llm/local-pdf-parsers-compared",
+    "date": "2026-12-18T18:41:30.778Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Compara ${PP_TOTAL} analizadores de PDF locales: Docling, Marker, MinerU, OpenDataLoader PDF y más. Formatos, OCR, tablas y licencias según la documentación oficial.",
+        "new": "Compara ${PP_TOTAL} analizadores de PDF locales: Docling, Marker, MinerU, OpenDataLoader PDF y más. Formatos, OCR, tablas y licencias según su documentación."
+      }
+    ],
+    "reason": "title/description within length budget",
+    "queries": [
+      "pdf parser"
+    ],
+    "baseline": {
+      "position": 9.24,
+      "impressions": 79,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fa2f1ccd-f6dc-4fe7-8ed9-2d4fb6e224d0",
+    "slug": "/pt/power-local-llm/local-pdf-parsers-compared",
+    "date": "2026-12-18T18:41:30.893Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Compare ${PP_TOTAL} analisadores de PDF locais: Docling, Marker, MinerU, OpenDataLoader PDF e mais. Formatos, OCR, tabelas e licenças segundo a documentação oficial.",
+        "new": "Compare ${PP_TOTAL} analisadores de PDF locais: Docling, Marker, MinerU, OpenDataLoader PDF e mais. Formatos, OCR, tabelas e licenças segundo a documentação."
+      }
+    ],
+    "reason": "title/description within length budget",
+    "queries": [
+      "pdf parser"
+    ],
+    "baseline": {
+      "position": 7.78,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
