@@ -383,6 +383,8 @@ Pushing/merging to `main` NEVER deploys by itself — `scripts/vercel-ignore-bui
 
 **3-hour gap (owner rule 2026-12-12, cost):** `scripts/deploy.sh` refuses to deploy if the last production build was triggered less than 3 hours ago. When it refuses, report the remaining minutes and stop. Use `scripts/deploy.sh --force` only when the owner explicitly asks to force the deploy; a plain "deploy" or "ship" is not a force. Never get around the gap by writing a deploy commit by hand.
 
+**No automatic deploys (owner 2026-12-18):** the daily schedule in `.github/workflows/deploy-batched.yml` is removed. Three hours passing never deploys anything by itself; a deploy needs the owner's go-ahead. Do not add a schedule or other automatic trigger.
+
 ## GSC data before page edits (standing rule, owner 2026-11-02)
 
 The `gsc` MCP tool is connected. I never paste GSC data by hand; Claude pulls it. Whenever I ask to update, rewrite or optimise a specific page (including `/updater` and `/geo-meta-optimizer` runs):

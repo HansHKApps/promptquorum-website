@@ -2,18 +2,11 @@
 // Added 2026-10-23 at the owner's request. Maker feedback received 2026-10-23 (Obscurify.ai media relations + founder Tony Davis):
 // name is "Obscurify.ai" (plain "Obscurify" is an unrelated Spotify stats app); service launched Nov 2023 as CryptoTalks, renamed July 2025,
 // listed on Monerica since March 2024 (maker's statements, not independently verified); GitHub repos are new only because the clients were published 2026-10-21.
-// Verified on 2026-10-23 against: the official website obscurify.ai (home, /about, /pricing, /privacy, /blog, /tutorials),
-// the GitHub organisation github.com/Obscurify-ai (web_client: GPL-3.0, created 2026-10-21, last push 2026-10-21, 0 stars, no
-// releases; obscurify-android: GPL-3.0, created 2026-10-21, releases v0.4.0 and v0.4.1 on 2026-10-21 with asset obscurify-0.4.1.apk).
-// Product facts as the site states them: anonymous AI chat ("your VPN for AI") with 200+ models behind one account number (no email,
-// phone or password); plans Guest (free, up to 30 messages an hour, one open model), Pay As You Go ($0/mo, prepaid balance),
-// Casual ($20/mo, $15 usage included), Pro ($45/mo, $35 usage included, OpenAI-compatible API, uncensored models); payments by
-// blind vouchers (Monero, Bitcoin, Lightning via the operator's own BTCPay server, or card via Stripe); optional local mode that
-// runs GGUF models in the browser (llama.cpp compiled to WebAssembly, BrowserAgentKit, Apache-2.0); Tor hidden service.
-// Privacy policy last updated 2026-10-22: chat prompts and replies are not saved on the servers, IP address and user agent kept 30 days,
-// providers OpenRouter (zero-data-retention routes) and NanoGPT. The operator entity, address and jurisdiction are not stated anywhere
-// on the site. The model catalog page (/model_cards) renders client-side and was not readable, so no local model list is stated.
-// There is no App Store or Google Play listing; the Android app is a sideloaded APK from GitHub Releases. Prices are USD only.
+// Re-verified 2026-12-18 against obscurify.ai (home, /about, /pricing, /privacy, /terms, /android, /changelog, Encrypted Mode page,
+// Local Mode tutorial), github.com/Obscurify-ai and the Google Play listing (ai.obscurify.play, updated 2026-12-16).
+// Privacy policy and terms (updated 2026-12-11) name CryptoTalks, LLC (US). Terms: 18+, not offered in the United Kingdom.
+// Accounts: random 20-character code. Plans: Guest, Pay As You Go, Basic $29, Pro $39, Dev $349, Max $649 per month.
+// The policy no longer names OpenRouter or NanoGPT, so they are not listed in worksWith. The live server code is not published.
 
 import type { ToolRecord } from './types'
 
@@ -24,12 +17,12 @@ export const app: ToolRecord = {
   interfaces: ['web', 'mobile'],
   locality: 'hybrid', // default is cloud models via the operator's servers; optional local mode runs GGUF models in the browser
   platforms: ['web', 'android'], // website (any browser, plus a Tor hidden service); Android APK from GitHub Releases
-  worksWith: ['OpenRouter', 'NanoGPT', 'llama.cpp'], // privacy policy names the two providers; local mode uses llama.cpp compiled to WebAssembly
+  worksWith: ['llama.cpp'], // local mode uses llama.cpp compiled to WebAssembly; current cloud providers are not named in the policy
   engine: 'builtin', // cloud routing is the operator's own; local mode ships its own in-browser engine
-  license: 'GPL-3.0 (clients); server not published', // web client and Android app are GPL-3.0; no server repository found
-  price: 'freemium', // free guest chat; Pay As You Go prepaid balance; Casual $20/mo; Pro $45/mo
+  license: 'GPL-3.0 (clients); server not published', // web client and Android app are GPL-3.0; no live-server repository found
+  price: 'freemium', // free guest chat; prepaid Pay As You Go; monthly plans Basic $29 to Max $649
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // only local mode uses the device; depends on the model loaded
-  stars: 0, // github.com/Obscurify-ai/web_client, read 2026-10-23
+  stars: 0, // github.com/Obscurify-ai/web_client, read 2026-12-18
   addedDate: '2026-10-23',
   status: 'listed',
   uses: ['chat'],
@@ -37,36 +30,37 @@ export const app: ToolRecord = {
   storeLinks: {
     github: 'https://github.com/Obscurify-ai',
     web: 'https://obscurify.ai',
+    googlePlay: 'https://play.google.com/store/apps/details?id=ai.obscurify.play',
   },
   installEffort: 'hosted',
   installOn: ['web'],
   installEvidence:
-    'obscurify.ai opens in the browser with guest chat and no sign-up (home and /pricing, read 2026-10-23); the Android app is a separate APK (obscurify-0.4.1.apk on GitHub Releases) that has to be sideloaded — no Google Play listing was found.',
+    'obscurify.ai opens in the browser with guest chat and no sign-up (home and /pricing, read 2026-12-18); Android: Google Play listing ai.obscurify.play (updated 2026-12-16) and obscurify.apk on GitHub Releases v0.8.78.',
   tagline: {
-    en: 'Anonymous AI chat in the browser and on Android: 200+ cloud models behind a random account number, paid with unlinkable vouchers, plus an optional mode that runs GGUF models locally',
-    de: 'Anonymer KI-Chat im Browser und auf Android: über 200 Cloud-Modelle hinter einer zufälligen Kontonummer, bezahlt mit nicht verknüpfbaren Gutscheinen, dazu ein optionaler Modus für lokale GGUF-Modelle',
-    fr: 'Chat IA anonyme dans le navigateur et sur Android : plus de 200 modèles cloud derrière un numéro de compte aléatoire, payés par bons non traçables, avec un mode optionnel exécutant des modèles GGUF en local',
-    ja: 'ブラウザとAndroidで使える匿名AIチャット。ランダムなアカウント番号の裏で200以上のクラウドモデルを利用でき、追跡できないバウチャーで支払い。GGUFモデルをローカル実行する任意モードも搭載',
-    zh: '浏览器和 Android 上的匿名 AI 聊天：随机账号背后提供 200 多个云端模型，用无法关联的代金券付款，另有可选的本地 GGUF 模型模式',
-    es: 'Chat de IA anónimo en el navegador y en Android: más de 200 modelos en la nube tras un número de cuenta aleatorio, pagados con vales no vinculables, y un modo opcional que ejecuta modelos GGUF en local',
-    pt: 'Chat de IA anônimo no navegador e no Android: mais de 200 modelos na nuvem atrás de um número de conta aleatório, pagos com vouchers não vinculáveis, mais um modo opcional que roda modelos GGUF localmente',
-    ar: 'دردشة ذكاء اصطناعي مجهولة الهوية في المتصفح وعلى Android: أكثر من 200 نموذج سحابي خلف رقم حساب عشوائي، ويُدفع ثمنها بقسائم لا يمكن ربطها بالدافع، مع وضع اختياري لتشغيل نماذج GGUF محليًا',
-    ko: '브라우저와 Android에서 쓰는 익명 AI 채팅: 무작위 계정 번호 뒤에서 200개 이상의 클라우드 모델을 제공하고 연결할 수 없는 바우처로 결제하며, GGUF 모델을 로컬로 실행하는 선택 모드도 지원',
+    en: 'Anonymous AI chat in the browser and on Android: 300+ cloud models behind a random account code, with optional blind-voucher payment and a local mode for small GGUF models',
+    de: 'Anonymer KI-Chat im Browser und auf Android: über 300 Cloud-Modelle hinter einem zufälligen Kontocode, optional mit Blind-Gutschein bezahlt, dazu ein lokaler Modus für kleine GGUF-Modelle',
+    fr: 'Chat IA anonyme dans le navigateur et sur Android : plus de 300 modèles cloud derrière un code de compte aléatoire, paiement optionnel par bon aveugle et mode local pour de petits modèles GGUF',
+    ja: 'ブラウザとAndroidで使える匿名AIチャット。ランダムなアカウントコードで300以上のクラウドモデルを利用でき、ブラインドバウチャー払いも選択可能。小型GGUFモデルのローカルモードも搭載',
+    zh: '浏览器和 Android 上的匿名 AI 聊天：随机账户代码背后提供 300 多个云端模型，可选盲代金券付款，另有运行小型 GGUF 模型的本地模式',
+    es: 'Chat de IA anónimo en el navegador y en Android: más de 300 modelos en la nube tras un código de cuenta aleatorio, pago opcional con vales ciegos y un modo local para modelos GGUF pequeños',
+    pt: 'Chat de IA anônimo no navegador e no Android: mais de 300 modelos na nuvem atrás de um código de conta aleatório, pagamento opcional com voucher cego e um modo local para pequenos modelos GGUF',
+    ar: 'دردشة ذكاء اصطناعي مجهولة الهوية في المتصفح وعلى Android: أكثر من 300 نموذج سحابي خلف رمز حساب عشوائي، مع دفع اختياري بقسائم عمياء ووضع محلي لنماذج GGUF صغيرة',
+    ko: '브라우저와 Android에서 쓰는 익명 AI 채팅: 무작위 계정 코드로 300개 이상의 클라우드 모델을 제공하고, 블라인드 바우처 결제를 선택할 수 있으며, 소형 GGUF 모델용 로컬 모드도 지원',
   },
-  // Each value taken from the Android README (image attachments) on 2026-10-23; a missing key = not stated, never false.
+  // Image attachments: Android README, re-read 2026-12-18; a missing key = not stated, never false.
   compare: { visionInput: true },
-  lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-10-21', // GitHub Releases: obscurify-android v0.4.1 published 2026-10-21 (web_client last push the same day), read 2026-10-23
-  lastUpstreamUpdateSource: 'https://github.com/Obscurify-ai/obscurify-android/releases/tag/v0.4.1',
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-16', // GitHub Releases: obscurify-android v0.8.78 published 2026-12-16, read 2026-12-18
+  lastUpstreamUpdateSource: 'https://github.com/Obscurify-ai/obscurify-android/releases/tag/v0.8.78',
   founderReviewedDate: '2026-10-23', // maker's media relations team reviewed the finished review, corrected name + history, said the rest matches what they publish; drives the Founder-reviewed banner + star
   reviewSlug: 'obscurify-review',
   pqReview: {
-    date: '2026-10-23',
-    version: '0.4.1', // Android app version; the website and web client carry no version number
-    versionSourceUrl: 'https://github.com/Obscurify-ai/obscurify-android/releases/tag/v0.4.1',
+    date: '2026-12-18',
+    version: '0.8.78', // Android app version; the website and web client carry no version number
+    versionSourceUrl: 'https://github.com/Obscurify-ai/obscurify-android/releases/tag/v0.8.78',
   },
   verdict:
-    'Best for people who want to use cloud AI models without an email, phone number or identity and can accept a service whose operator is not named and whose "no logs" claim still includes 30-day IP retention; limited by paid plans for frontier and uncensored models, a recently published public codebase, and an Android app that has to be sideloaded',
+    'Best for people who want to use cloud AI models without an email or phone number and accept that the live server code is unpublished, web server logs keep IP addresses for 30 days and model providers receive cloud prompts; frontier and uncensored models need a paid plan',
   founder: {
     who: {
       en: 'Tony Davis, founder of Obscurify.ai',
