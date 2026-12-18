@@ -43,7 +43,7 @@ body{width:1200px;height:675px;overflow:hidden;background:#674ea7;color:#fff;fon
 main{height:100%;display:flex;flex-direction:column;justify-content:center;padding:60px 80px}
 h1{font-size:68px;font-weight:700;line-height:1.3;text-wrap:balance}
 footer{position:absolute;bottom:36px;inset-inline-end:80px;font-size:22px;color:#ece8f6}
-</style></head><body><main><h1>${esc(title)}</h1></main><footer dir="ltr">promptquorum.com</footer></body></html>`
+</style></head><body><main><h1>${lang === 'ja' ? esc(title).replace('小規模', '<br>小規模') : esc(title)}</h1></main><footer dir="ltr">promptquorum.com</footer></body></html>`
 
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1200, height: 675 } })
