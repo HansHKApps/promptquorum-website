@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Foundations',
     heroImage: '/images/balcony-solar-battery-storage-standard-2027-overview-hero-pt.webp',
     title: 'Baterias para energia solar de varanda em 2027: viram padrão?',
-    seoTitle: 'Bateria solar de varanda 2027: regras e preços',
+    seoTitle: 'Bateria solar de varanda 2027: novas regras e preços',
     intro: 'A bateria é um complemento cada vez mais comum da energia solar de varanda na Alemanha e na UE, mas não é obrigatória nem adequada para todas as casas. A reforma da lei alemã de energias renováveis (EEG 2027) passou pelo Bundesrat em 18 de dezembro de 2026, enquanto as normas técnicas para armazenamento continuam incompletas. Esta página resume o estado das regras, os preços de baterias de expansão e o que a pesquisa sobre arbitragem tarifária mostra ou não mostra. É um panorama de mercado, não uma recomendação de compra nem aconselhamento jurídico ou elétrico.',
     metaDescription: 'A EEG 2027 alemã inclui a bateria na definição do solar plug-in, mas a norma de segurança ainda a exclui. Veja regras, preços e quando a bateria compensa.',
     publishDate: '2026-07-18',
