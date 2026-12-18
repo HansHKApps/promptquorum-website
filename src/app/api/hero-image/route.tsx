@@ -123,7 +123,8 @@ export async function POST(request: Request) {
     return new Response('Rejected: title is required.', { status: 400 })
   }
 
-  const title = stripMarkdown(spec.title)
+  // A newline in the title is kept as a forced line break (CJK headlines that would split a word).
+  const title = spec.title.split('\n').map(stripMarkdown).join('\n')
   const lines = punchLines(spec)
   const showFormula = !!spec.callout && !spec.bullets?.length
   const fontSize = titleSize(title, spec.lang)
@@ -184,6 +185,7 @@ export async function POST(request: Request) {
               letterSpacing: isRtl ? 'normal' : '-0.02em',
               textAlign,
               textShadow: '0 4px 24px rgba(0,0,0,0.35)',
+              ...(title.includes('\n') ? { whiteSpace: 'pre-wrap' as const } : {}),
             }}
           >
             {/* RTL: Satori picks the paragraph direction from the first strong char, so a title starting with a Latin brand name (e.g. "DeepSeek V4 مقابل …") renders with reversed word order. Word-per-flex-item + row-reverse (same trick as the highlight lines) keeps logical order; join Latin multi-word names with NBSP in the caller. */}

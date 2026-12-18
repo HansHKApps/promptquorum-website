@@ -109462,5 +109462,259 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "837c2004-ff0a-4e69-b3dd-fca032df8a8e",
+    "slug": "/power-local-llm/on-device-ai-translator-review",
+    "date": "2026-12-18T13:02:11.046Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "On-Device AI Translator review: a closed-source iPhone app that translates with Hy-MT2, TranslateGemma and Qwen on the device. Plans and privacy.",
+        "new": "On-Device AI Translator review: on-device translation on iPhone with local AI models Hy-MT2, TranslateGemma and Qwen. Licenses, plans and privacy."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "On-Device AI Translator im Test: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Preise, Datenschutz.",
+        "new": "On-Device AI Translator Rezension: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Bezahlpläne, Datenschutz."
+      }
+    ],
+    "reason": "Full refresh: rating, platforms, model licences, online-use wording, 9 locales",
+    "queries": [
+      "on device translation",
+      "apple ai translate",
+      "translategemma gguf"
+    ],
+    "baseline": {
+      "position": 8.56,
+      "impressions": 290,
+      "clicks": 6,
+      "ctr": 0.020689655172413793,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "42e4d54f-a8a3-4b86-8291-5d0110b96a7a",
+    "slug": "/power-local-llm/ai-notebook-review",
+    "date": "2026-12-18T13:36:49.667Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "AI Notebook review: free MIT-licensed Mac and Windows notebook that answers over your documents with citations and can run on Ollama. Not hands-on tested.",
+        "new": "AI Notebook review: free, open-source NotebookLM alternative for Mac and Windows with cited answers and local AI via Ollama. Not hands-on tested."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "AI Notebook Rezension: kostenloses Notizbuch (MIT) für Mac und Windows, das Dokumente mit Quellen beantwortet und lokal über Ollama läuft. Ungetestet.",
+        "new": "AI Notebook Rezension: freie NotebookLM-Alternative für Mac und Windows mit Quellenangaben und lokaler KI über Ollama. Nicht selbst getestet."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d’AI Notebook : carnet gratuit (MIT) pour Mac et Windows qui répond sur vos documents avec citations et peut tourner en local avec Ollama. Non testé.",
+        "new": "Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de AI Notebook: cuaderno gratuito (MIT) para Mac y Windows que responde sobre tus documentos con citas y funciona en local con Ollama. Sin probar.",
+        "new": "Reseña de AI Notebook: alternativa abierta a NotebookLM para Mac y Windows con respuestas citadas e IA local mediante Ollama. Sin probar en práctica."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do AI Notebook: caderno gratuito (MIT) para Mac e Windows que responde sobre seus documentos com citações e roda local com Ollama. Não testado.",
+        "new": "Análise do AI Notebook: alternativa aberta ao NotebookLM para Mac e Windows, com respostas citadas e IA local via Ollama. Não testado na prática."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "AI Notebookのレビュー。MacとWindows向けの無料ノートブック（MIT）で、文書への質問に引用つきで回答し、Ollamaでローカル実行も可能。実機テストは未実施です。",
+        "new": "AI Notebookレビュー：Mac・Windows向けの無料NotebookLM代替。引用つき回答とOllamaによるローカルAIに対応。実機テストは未実施です。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AI Notebook评测：适用于Mac和Windows的免费笔记本（MIT），基于你的文档带引用地回答，可通过Ollama在本地运行。未经实际测试。",
+        "new": "AI Notebook评测：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "AI Notebook 리뷰: Mac·Windows용 무료 노트북 앱(MIT)으로 내 문서에 인용과 함께 답하며 Ollama로 로컬 실행도 가능합니다. 직접 테스트하지 않았습니다.",
+        "new": "AI Notebook 리뷰: Mac·Windows용 무료 NotebookLM 대안. 인용이 붙는 답변과 Ollama 로컬 AI를 지원합니다. 직접 테스트하지 않았습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة AI Notebook: دفتر ملاحظات مجاني (MIT) لأجهزة Mac وWindows يجيب عن أسئلة مستنداتك مع استشهادات، ويمكن تشغيله محليًا عبر Ollama. لم يُختبر عمليًا بعد.",
+        "new": "مراجعة AI Notebook: بديل مفتوح المصدر لـ NotebookLM على Mac وWindows بإجابات موثّقة وذكاء اصطناعي محلي عبر Ollama. لم يُختبر عمليًا."
+      }
+    ],
+    "reason": "Full refresh: online-use wording, web search, alternatives, 9 locales",
+    "queries": [
+      "notebook ai",
+      "notebook llm",
+      "notebook ia"
+    ],
+    "baseline": {
+      "position": 14.4,
+      "impressions": 237,
+      "clicks": 2,
+      "ctr": 0.008438818565400843,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "de69b844-fbdc-4c5b-aa4c-1ca608fd3848",
+    "slug": "/power-local-llm/picoclaw-review",
+    "date": "2026-12-18T13:37:51.941Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "PicoClaw Review: Open-Source AI Agent for Small Devices",
+        "new": "PicoClaw Review: Open-Source Agent for Local AI on Small Devices"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "PicoClaw Review: Small Open-Source AI Agent in Go",
+        "new": "PicoClaw Review: Agent for Local AI, Android APK, Ollama"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "PicoClaw review: free MIT-licensed AI agent in Go by Sipeed for small boards, Android and desktops, with Ollama and vLLM support. Early-stage; untested.",
+        "new": "PicoClaw review: free MIT-licensed Go agent for local AI with Ollama or vLLM, or cloud models. Android APK, setup, security reports, maintenance status."
+      },
+      {
+        "field": "de.title",
+        "old": "PicoClaw-Rezension: Open-Source-KI-Agent für kleine Geräte",
+        "new": "PicoClaw-Rezension: Open-Source-Agent für lokale KI auf kleinen Geräten"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "PicoClaw-Rezension: Kleiner Open-Source-KI-Agent in Go",
+        "new": "PicoClaw-Rezension: Agent für lokale KI, Android-APK"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "PicoClaw-Rezension: kostenloser KI-Agent in Go von Sipeed für kleine Boards, Android und Desktop, mit Ollama und vLLM. Frühes Stadium; ungetestet.",
+        "new": "PicoClaw-Rezension: kostenloser Go-Agent für lokale KI mit Ollama oder vLLM, auch mit Cloud-Modellen. Android-APK, Einrichtung, Sicherheit und Pflegestand."
+      },
+      {
+        "field": "es.title",
+        "old": "Reseña de PicoClaw: agente de IA de código abierto para dispositivos pequeños",
+        "new": "Reseña de PicoClaw: agente de código abierto para IA local en dispositivos pequeños"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de PicoClaw: agente de IA ligero de código abierto",
+        "new": "Reseña de PicoClaw: agente para IA local con Ollama"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de PicoClaw: agente de IA gratuito en Go de Sipeed para placas pequeñas, Android y escritorio, con Ollama y vLLM. Fase temprana; sin probar.",
+        "new": "Reseña de PicoClaw: agente gratuito en Go para IA local con Ollama o vLLM, o modelos en la nube. APK de Android, instalación, seguridad y mantenimiento."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de PicoClaw : agent IA open source pour petits appareils",
+        "new": "PicoClaw, avis : agent open source pour l’IA locale sur petits appareils"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de PicoClaw : agent IA open source léger en Go",
+        "new": "PicoClaw, avis : agent open source pour l’IA locale"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de PicoClaw : agent IA gratuit en Go de Sipeed pour petites cartes, Android et ordinateurs, avec Ollama et vLLM. Stade précoce ; non testé.",
+        "new": "PicoClaw, notre avis : agent gratuit en Go pour l’IA locale avec Ollama ou vLLM, ou des modèles cloud. APK Android, installation, sécurité, maintenance."
+      },
+      {
+        "field": "ja.title",
+        "old": "PicoClawレビュー：小型デバイス向けオープンソースAIエージェント",
+        "new": "PicoClawレビュー：小型デバイスのローカルAI向けオープンソースエージェント"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "PicoClawレビュー：Go製オープンソースAIエージェント",
+        "new": "PicoClawレビュー：ローカルAI向けGo製エージェント"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "PicoClawレビュー：Sipeed製のGo言語AIエージェント。小型ボード、Android、デスクトップで動作し、OllamaとvLLMに対応。無料のMITライセンス。初期段階で未検証。",
+        "new": "PicoClawレビュー：OllamaやvLLMのローカルAIにもクラウドにも接続できる、Go製の無料エージェント。Android版APK、導入方法、セキュリティ報告、保守状況をまとめます。"
+      },
+      {
+        "field": "pt.title",
+        "old": "Análise do PicoClaw: agente de IA de código aberto para dispositivos pequenos",
+        "new": "Análise do PicoClaw: agente de código aberto para IA local em dispositivos pequenos"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do PicoClaw: agente de IA leve e de código aberto",
+        "new": "Análise do PicoClaw: agente de IA local para Android"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do PicoClaw: agente de IA gratuito em Go da Sipeed para placas pequenas, Android e desktop, com suporte a Ollama e vLLM. Fase inicial; não testado.",
+        "new": "Análise do PicoClaw: agente gratuito em Go para IA local com Ollama ou vLLM, ou modelos na nuvem. APK para Android, instalação, segurança e manutenção."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة PicoClaw: وكيل ذكاء اصطناعي مفتوح المصدر للأجهزة الصغيرة",
+        "new": "مراجعة PicoClaw: وكيل مفتوح المصدر للذكاء الاصطناعي المحلي على الأجهزة الصغيرة"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة PicoClaw: وكيل ذكاء اصطناعي خفيف مفتوح المصدر",
+        "new": "مراجعة PicoClaw: وكيل للذكاء الاصطناعي المحلي وAndroid"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة PicoClaw: وكيل ذكاء اصطناعي مجاني بلغة Go من Sipeed للوحات الصغيرة وAndroid وسطح المكتب، يدعم Ollama وvLLM. في مرحلة مبكرة وغير مُجرَّب.",
+        "new": "مراجعة PicoClaw: وكيل مجاني بلغة Go للذكاء الاصطناعي المحلي عبر Ollama أو vLLM أو مع النماذج السحابية. ملف APK والإعداد وبلاغات الأمان وحالة الصيانة."
+      },
+      {
+        "field": "zh.title",
+        "old": "PicoClaw 评测：面向小型设备的开源 AI 智能体",
+        "new": "PicoClaw 点评：适合小型设备本地 AI 的开源智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "PicoClaw 评测：Go 编写的轻量开源 AI 智能体",
+        "new": "PicoClaw 点评：本地 AI 开源智能体与安卓版"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "PicoClaw 评测：Sipeed 用 Go 编写的免费 AI 智能体，适用于小型开发板、Android 和桌面，支持 Ollama 与 vLLM，MIT 许可证。处于早期阶段，尚未验证。",
+        "new": "PicoClaw 点评：用 Go 编写的免费开源智能体，可接入 Ollama 或 vLLM 的本地 AI，也可用云端模型。介绍安卓 APK、安装步骤、已公开的安全报告与维护现状。"
+      },
+      {
+        "field": "ko.title",
+        "old": "PicoClaw 리뷰: 소형 기기용 오픈소스 AI 에이전트",
+        "new": "PicoClaw 리뷰: 소형 기기의 로컬 AI를 위한 오픈소스 에이전트"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "PicoClaw 리뷰: Go로 만든 가벼운 오픈소스 AI 에이전트",
+        "new": "PicoClaw 리뷰: 로컬 AI 에이전트, GitHub·Sipeed"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "PicoClaw 리뷰: Sipeed의 무료 Go 기반 AI 에이전트. 소형 보드, Android, 데스크톱에서 실행되며 Ollama와 vLLM을 지원합니다. 초기 단계, 직접 테스트 안 함.",
+        "new": "PicoClaw 리뷰: Sipeed가 GitHub에 공개한 무료 Go 에이전트. Ollama·vLLM 로컬 AI나 클라우드에 연결합니다. Android APK, 보안 보고, 유지 관리 현황."
+      }
+    ],
+    "reason": "Full refresh: stale warning, security reports, Android setup, 9 locales",
+    "queries": [
+      "picoclaw",
+      "pico claw",
+      "picoclaw github",
+      "picoclaw android"
+    ],
+    "baseline": {
+      "position": 13.1,
+      "impressions": 463,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
