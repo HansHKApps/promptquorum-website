@@ -109493,5 +109493,71 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "42e4d54f-a8a3-4b86-8291-5d0110b96a7a",
+    "slug": "/power-local-llm/ai-notebook-review",
+    "date": "2026-12-18T13:36:49.667Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "AI Notebook review: free MIT-licensed Mac and Windows notebook that answers over your documents with citations and can run on Ollama. Not hands-on tested.",
+        "new": "AI Notebook review: free, open-source NotebookLM alternative for Mac and Windows with cited answers and local AI via Ollama. Not hands-on tested."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "AI Notebook Rezension: kostenloses Notizbuch (MIT) für Mac und Windows, das Dokumente mit Quellen beantwortet und lokal über Ollama läuft. Ungetestet.",
+        "new": "AI Notebook Rezension: freie NotebookLM-Alternative für Mac und Windows mit Quellenangaben und lokaler KI über Ollama. Nicht selbst getestet."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d’AI Notebook : carnet gratuit (MIT) pour Mac et Windows qui répond sur vos documents avec citations et peut tourner en local avec Ollama. Non testé.",
+        "new": "Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de AI Notebook: cuaderno gratuito (MIT) para Mac y Windows que responde sobre tus documentos con citas y funciona en local con Ollama. Sin probar.",
+        "new": "Reseña de AI Notebook: alternativa abierta a NotebookLM para Mac y Windows con respuestas citadas e IA local mediante Ollama. Sin probar en práctica."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do AI Notebook: caderno gratuito (MIT) para Mac e Windows que responde sobre seus documentos com citações e roda local com Ollama. Não testado.",
+        "new": "Análise do AI Notebook: alternativa aberta ao NotebookLM para Mac e Windows, com respostas citadas e IA local via Ollama. Não testado na prática."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "AI Notebookのレビュー。MacとWindows向けの無料ノートブック（MIT）で、文書への質問に引用つきで回答し、Ollamaでローカル実行も可能。実機テストは未実施です。",
+        "new": "AI Notebookレビュー：Mac・Windows向けの無料NotebookLM代替。引用つき回答とOllamaによるローカルAIに対応。実機テストは未実施です。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AI Notebook评测：适用于Mac和Windows的免费笔记本（MIT），基于你的文档带引用地回答，可通过Ollama在本地运行。未经实际测试。",
+        "new": "AI Notebook评测：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "AI Notebook 리뷰: Mac·Windows용 무료 노트북 앱(MIT)으로 내 문서에 인용과 함께 답하며 Ollama로 로컬 실행도 가능합니다. 직접 테스트하지 않았습니다.",
+        "new": "AI Notebook 리뷰: Mac·Windows용 무료 NotebookLM 대안. 인용이 붙는 답변과 Ollama 로컬 AI를 지원합니다. 직접 테스트하지 않았습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة AI Notebook: دفتر ملاحظات مجاني (MIT) لأجهزة Mac وWindows يجيب عن أسئلة مستنداتك مع استشهادات، ويمكن تشغيله محليًا عبر Ollama. لم يُختبر عمليًا بعد.",
+        "new": "مراجعة AI Notebook: بديل مفتوح المصدر لـ NotebookLM على Mac وWindows بإجابات موثّقة وذكاء اصطناعي محلي عبر Ollama. لم يُختبر عمليًا."
+      }
+    ],
+    "reason": "Full refresh: online-use wording, web search, alternatives, 9 locales",
+    "queries": [
+      "notebook ai",
+      "notebook llm",
+      "notebook ia"
+    ],
+    "baseline": {
+      "position": 14.4,
+      "impressions": 237,
+      "clicks": 2,
+      "ctr": 0.008438818565400843,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
