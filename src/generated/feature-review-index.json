@@ -2059,6 +2059,11 @@
     "urlSlug": "llm-radar-review",
     "url": "/power-local-llm/llm-radar-review"
   },
+  "docsgpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "docsgpt-review",
+    "url": "/power-local-llm/docsgpt-review"
+  },
   "frigate": {
     "cluster": "power-local-llm",
     "urlSlug": "frigate-review",

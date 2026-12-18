@@ -6129,7 +6129,7 @@
       "images": []
     },
     "local-coding-llm-without-internet": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6144,28 +6144,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-coding-llm-offline-stack-en.svg",
-          "title": "Offline coding stack — 5 core components: Continue.dev + Qwen3-Coder 30B (~18 GB), Devdocs/Zeal (~3–5 GB), Verdaccio for npm, devpi/wheelhouse for Python packages, and ripgrep + rga for local code and PDF search."
-        },
-        {
-          "url": "/images/local-coding-llm-pre-flight-checklist-en.svg",
-          "title": "Offline coding pre-flight checklist — 5 steps: (1) pull LLM via ollama pull, (2) warm package cache with npm install / pip install / cargo build, (3) sync Devdocs (~3–5 GB), (4) clone repos with git clone --mirror, (5) lights-off test for 30 minutes before the trip."
-        },
-        {
-          "url": "/images/local-coding-llm-hardware-comparison-en.svg",
-          "title": "Hardware comparison for offline coding: Apple M5 MacBook Pro 64 GB is the recommended choice (35–50 tok/s, 6–8 hr battery, full 30B model support); RTX 4090 laptop wins on tokens/sec but runs ~2 hrs under inference load; RTX 4070/4090 are limited to the 7B model at 8–16 GB VRAM."
-        },
-        {
-          "url": "/images/local-coding-llm-model-choice-en.svg",
-          "title": "Local coding models for offline work: Qwen3-Coder 30B Q4_K_M (~18 GB, 24 GB RAM) is the recommended default; Qwen2.5-Coder 7B (~5 GB, 8 GB RAM) is the lightweight fallback; DeepSeek-V3 (~25 GB) for 128K-context workflows; Codestral 22B for fastest autocomplete."
-        },
-        {
-          "url": "/images/local-coding-llm-what-breaks-en.svg",
-          "title": "What breaks offline and the fix: (1) uncached packages — pre-install before takeoff; (2) post-cutoff API knowledge — clone source and use ripgrep; (3) OAuth round-trips — complete auth before signal loss; (4) remote API tests — mock with msw/nock; (5) missing Docker images — docker pull before flight."
-        }
-      ]
+      "images": []
     },
     "local-llm-code-review-ci-cd": {
       "dateModified": "2026-12-11",
@@ -6204,7 +6183,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 455 listed projects."
+          "title": "The 14 categories of the directory, covering 456 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11115,6 +11094,24 @@
       ],
       "images": []
     },
+    "docsgpt-review": {
+      "dateModified": "2026-12-18",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-18",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "frigate-review": {
       "dateModified": "2026-12-18",
       "lastFactChecked": null,
@@ -11260,7 +11257,7 @@
       "images": []
     },
     "ai-notebook-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-14",
       "hasSections": true,
@@ -12430,7 +12427,7 @@
       "images": []
     },
     "picoclaw-review": {
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-01",
       "hasSections": true,

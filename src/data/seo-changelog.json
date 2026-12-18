@@ -109716,5 +109716,442 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ceec7399-dac2-4ca6-9df8-c97cc9e058a3",
+    "slug": "/prompt-bites/run-local-llm-on-xperia-japan",
+    "date": "2026-12-18T14:03:43.638Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local LLM on Xperia Japan 2026 | Prompt Bites | PromptQuorum",
+        "new": "Local LLM on Xperia (2026): Which Models Fit Your RAM"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Xperia 1 VIII (16 GB) and Xperia 1 VI (12 GB) handle Phi-4 Q4 and Rinna 3.6B. Xperia 5 V (8 GB) runs 3B models. Xperia 10 VI (6 GB) is limited to TinyLlama.",
+        "new": "Run a local LLM on Xperia: RAM by 1, 5 and 10 series phone, which model files suit 6 to 16 GB, and how to set up PocketPal AI from Google Play."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "LLM auf Xperia Japan 2026 | Prompt Bites | PromptQuorum",
+        "new": "Lokales LLM auf dem Xperia (2026): Modelle nach RAM"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Xperia 1 VIII (16 GB) und Xperia 1 VI (12 GB): Phi-4 Q4 + Rinna 3.6B via MLC Chat. Xperia 5 V (8 GB): 3B-Modelle. Xperia 10 VI (6 GB): nur TinyLlama.",
+        "new": "Lokales LLM auf dem Xperia: RAM der 1er-, 5er- und 10er-Modelle, passende Modelldateien für 6 bis 16 GB und PocketPal AI aus Google Play einrichten."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "LLM sur Xperia Japon 2026 | Prompt Bites | PromptQuorum",
+        "new": "LLM local sur Xperia (2026) : le modèle selon la RAM"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Xperia 1 VIII (16 Go) et Xperia 1 VI (12 Go) : Phi-4 Q4, Rinna 3.6B. Xperia 5 V (8 Go) : modèles 3B. Xperia 10 VI (6 Go) : TinyLlama. Via MLC Chat.",
+        "new": "LLM local sur Xperia : la RAM des séries 1, 5 et 10, les fichiers de modèles adaptés à 6–16 Go et l\\'installation de PocketPal AI depuis Google Play."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Xperia ローカルLLM 日本 2026年版 | Prompt Bites | PromptQuorum",
+        "new": "XperiaでローカルLLM：RAM別の対応モデル【2026年】"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Xperia 1 VIII（16 GB RAM）とXperia 1 VI（12 GB）はMLC Chat経由でPhi-4 Q4とRinna 3.6Bを実行できます。Xperia 5 Vは軽量モデルに対応。Xperia 10 VIはTinyLlamaのみ。",
+        "new": "XperiaでローカルLLMを動かす方法。1・5・10シリーズのRAM容量、6〜16 GBに合うモデルファイル、Google PlayからのPocketPal AI導入手順を解説します。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLM local no Xperia Japão 2026 | Prompt Bites | PromptQuorum",
+        "new": "LLM local no Xperia (2026): que modelo cabe na sua RAM"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Xperia 1 VIII (16 GB) e Xperia 1 VI (12 GB) executam Phi-4 Q4 e Rinna 3.6B; Xperia 5 V (8 GB) roda modelos 3B; Xperia 10 VI (6 GB), apenas TinyLlama.",
+        "new": "LLM local no Xperia: a RAM das linhas 1, 5 e 10, quais arquivos de modelo servem de 6 a 16 GB e como configurar o PocketPal AI pelo Google Play."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLM local en Xperia Japón 2026 | Prompt Bites | PromptQuorum",
+        "new": "LLM local en Xperia (2026): qué modelo cabe en tu RAM"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "El Xperia 1 VIII (16 GB) y el Xperia 1 VI (12 GB) ejecutan Phi-4 Q4 y Rinna 3.6B; el Xperia 5 V (8 GB) corre modelos 3B; el 10 VI (6 GB), solo TinyLlama.",
+        "new": "LLM local en Xperia: la RAM de las series 1, 5 y 10, qué archivos de modelo convienen de 6 a 16 GB y cómo configurar PocketPal AI desde Google Play."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Xperia本地LLM日本2026 | Prompt Bites | PromptQuorum",
+        "new": "Xperia本地LLM（2026）：按内存选择可用模型"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "可以——Xperia 1 VIII（16 GB内存）和Xperia 1 VI（12 GB）可通过MLC Chat运行Phi-4 Q4和Rinna 3.6B。Xperia 5 V支持轻量模型。Xperia 10 VI仅限TinyLlama。",
+        "new": "在Xperia上运行本地LLM：1、5、10系列的内存容量，6至16 GB适合哪些模型文件，以及如何从Google Play安装并设置PocketPal AI。"
+      },
+      {
+        "field": "ar.title",
+        "old": "هل يمكنك تشغيل نموذج لغة محلي على هاتف ⁨Xperia⁩؟",
+        "new": "هل يستطيع هاتف Xperia تشغيل نموذج لغة محلي؟"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLM⁩ محلي على ⁨Xperia⁩ باليابان ⁨2026⁩ | ⁨PromptQuorum⁩",
+        "new": "نموذج لغة محلي على Xperia (2026): ما يناسب ذاكرتك"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨Xperia 1 VIII⁩ (⁨16 GB⁩) و⁨Xperia 1 VI⁩ (⁨12 GB⁩) يشغّلان ⁨Phi-4 Q4⁩ و⁨Rinna 3.6B⁩ عبر ⁨MLC Chat. Xperia 5 V⁩ (⁨8 GB⁩): نماذج ⁨3B. Xperia 10 VI⁩ (⁨6 GB⁩): ⁨TinyLlama⁩ فقط.",
+        "new": "تشغيل نموذج لغة محلي على Xperia: ذاكرة هواتف السلاسل 1 و5 و10، وملفات النماذج المناسبة من 6 إلى 16 GB، وإعداد PocketPal AI من Google Play."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Xperia 로컬 LLM 일본 2026 | Prompt Bites | PromptQuorum",
+        "new": "Xperia 로컬 LLM(2026): RAM별로 쓸 수 있는 모델"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Xperia 1 VIII (16 GB)와 Xperia 1 VI (12 GB)에서 MLC Chat으로 Phi-4 Q4와 Rinna 3.6B 실행 가능합니다. Xperia 5 V (8 GB)는 3B 모델, Xperia 10 VI (6 GB)는 TinyLlama만 지원합니다.",
+        "new": "Xperia에서 로컬 LLM 실행하기: 1·5·10 시리즈의 RAM 용량, 6~16 GB에 맞는 모델 파일, Google Play의 PocketPal AI 설정 방법을 안내합니다."
+      }
+    ],
+    "reason": "Full rewrite: verified Xperia specs, model sizes, setup steps, 9 locales",
+    "queries": [
+      "xperia ローカルLLM",
+      "local llm xperia"
+    ],
+    "baseline": {
+      "position": 7.05,
+      "impressions": 116,
+      "clicks": 5,
+      "ctr": 0.04310344827586207,
+      "period": "28 days to 2026-12-18 (ja)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7ffaccd0-d238-4291-aff6-89f6e8c45a66",
+    "slug": "/prompt-bites/convert-ollama-model-to-mlx",
+    "date": "2026-12-18T14:11:20.782Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Convert Ollama Model to MLX 2026 | Prompt Bites | PromptQuorum",
+        "new": "Convert Ollama, GGUF or Safetensors to MLX (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "You cannot directly convert Ollama models to MLX. Instead, use Hugging Face weights + mlx-lm convert. Most popular models already have pre-converted MLX versions on Hugging Face.",
+        "new": "mlx-lm cannot convert Ollama or GGUF files directly. Get a ready model from mlx-community or convert Hugging Face safetensors with mlx_lm.convert."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Ollama-Modell zu MLX konvertieren 2026",
+        "new": "Ollama, GGUF, Safetensors zu MLX konvertieren 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ollama-Modelle lassen sich nicht direkt in MLX konvertieren. Nutzen Sie Hugging-Face-Gewichte + mlx-lm convert. Viele Modelle gibt es bereits vorkonvertiert.",
+        "new": "mlx-lm konvertiert Ollama- oder GGUF-Dateien nicht direkt. Laden Sie ein MLX-Modell von mlx-community oder wandeln Sie Safetensors mit mlx_lm.convert um."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Convertir un modèle Ollama en MLX 2026 | Prompt Bites | PromptQuorum",
+        "new": "Convertir Ollama, GGUF ou safetensors en MLX (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Vous ne pouvez pas convertir directement les modèles Ollama en MLX. Utilisez plutôt les poids Hugging Face + mlx-lm convert. La plupart des modèles populaires disposent déjà de versions MLX pré-converties sur Hugging Face.",
+        "new": "mlx-lm ne convertit pas directement les fichiers Ollama ou GGUF. Prenez un modèle prêt sur mlx-community ou convertissez des safetensors Hugging Face."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "OllamaモデルをMLXに変換 2026 | Prompt Bites | PromptQuorum",
+        "new": "Ollama・GGUFをMLXに変換する方法 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "OllamaモデルをMLXに直接変換することはできません。代わりにHugging Faceの重みとmlx-lm convertを使用してください。Qwen 3をはじめ多くの人気モデルはHugging Faceにすでに事前変換済みMLXバージョンが存在します。",
+        "new": "mlx-lmはOllamaやGGUFのファイルを直接変換できません。mlx-communityの変換済みモデルを使うか、Hugging Faceのsafetensorsをmlx_lm.convertで変換します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "将 Ollama 模型转换为 MLX 2026 | Prompt Bites | PromptQuorum",
+        "new": "将 Ollama、GGUF 模型转换为 MLX（2026）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "您无法直接将 Ollama 模型转换为 MLX 格式。请改用 Hugging Face 权重 + mlx-lm convert。大多数流行模型在 Hugging Face 上已有预转换的 MLX 版本。",
+        "new": "mlx-lm 无法直接转换 Ollama 或 GGUF 文件。可从 mlx-community 下载现成的 MLX 模型，或用 mlx_lm.convert 转换 safetensors 权重。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Converter modelos do Ollama para MLX 2026 | PromptQuorum",
+        "new": "Converter Ollama, GGUF ou safetensors em MLX (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Você não pode converter modelos do Ollama para MLX diretamente. Use pesos do Hugging Face + mlx-lm convert. A maioria dos modelos populares já tem versão MLX pré-convertida.",
+        "new": "O mlx-lm não converte arquivos do Ollama ou GGUF diretamente. Use um modelo pronto da mlx-community ou converta safetensors do Hugging Face."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Convertir modelos de Ollama a MLX 2026 | PromptQuorum",
+        "new": "Convertir Ollama, GGUF o safetensors a MLX (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "No puedes convertir modelos de Ollama a MLX directamente. Usa pesos de Hugging Face + mlx-lm convert. La mayoría de modelos populares ya tienen versión MLX.",
+        "new": "mlx-lm no convierte directamente archivos de Ollama o GGUF. Usa un modelo listo de mlx-community o convierte safetensors de Hugging Face a MLX."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "تحويل نماذج ⁨Ollama⁩ إلى ⁨MLX 2026⁩ | ⁨PromptQuorum⁩",
+        "new": "تحويل نماذج Ollama وGGUF إلى MLX على Mac (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "معظم نماذج ⁨Llama 3⁩ و⁨Qwen⁩ و⁨Mistral⁩ لها نسخ ⁨MLX⁩ جاهزة على ⁨Hugging Face⁩. لا يمكن تحويل نماذج ⁨Ollama⁩ مباشرةً؛ استخدم ⁨mlx-lm convert⁩.",
+        "new": "لا يحوّل mlx-lm ملفات Ollama أو GGUF مباشرةً. نزّل نموذج MLX جاهزًا من mlx-community أو حوّل أوزان safetensors من Hugging Face بالأمر mlx_lm.convert."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Ollama 모델 MLX 변환 2026 | PromptQuorum",
+        "new": "Ollama·GGUF 모델 MLX 변환 방법 (2026)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Ollama 모델을 MLX로 직접 변환할 수 없습니다. Hugging Face 가중치와 mlx-lm convert를 사용하십시오. 대부분의 인기 모델은 이미 MLX 버전이 존재합니다.",
+        "new": "mlx-lm은 Ollama·GGUF 파일을 직접 변환하지 못합니다. mlx-community 모델을 쓰거나 safetensors를 변환하십시오."
+      }
+    ],
+    "reason": "Full refresh: verified convert flags, GGUF route, Ollama MLX status, 9 locales",
+    "queries": [
+      "convert safetensors to mlx",
+      "ollama mlx models",
+      "convert gguf to mlx"
+    ],
+    "baseline": {
+      "position": 8.2,
+      "impressions": 800,
+      "clicks": 9,
+      "ctr": 0.01125,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2da3a58c-b141-4929-a157-199b05f7ee46",
+    "slug": "/power-local-llm/local-coding-llm-without-internet",
+    "date": "2026-12-18T14:13:43.639Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local Coding LLM Without Internet: Fully Offline Dev Setup 2026",
+        "new": "Local Coding LLM Without Internet: Offline Setup 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Offline coding stack tested on a 14-hour flight. Local LLM, cached npm/pip, Devdocs, ripgrep — ~60 GB on disk, zero network calls. Pre-flight checklist included.",
+        "new": "Offline coding stack tested on a 14-hour flight: local LLM, cached npm and pip, DevDocs and ripgrep, about 60 GB on disk. Pre-flight checklist included."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLM local para programar sin internet: setup offline 2026",
+        "new": "LLM local para programar sin internet: guía offline 2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Stack de programación offline probado en un vuelo de 14 horas: LLM local, npm/pip en caché, Devdocs y ripgrep. ~60 GB en disco, cero red. Con checklist previa.",
+        "new": "Stack de programación offline probado en un vuelo de 14 horas: LLM local, npm y pip en caché, DevDocs y ripgrep, unos 60 GB en disco. Con checklist."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLM local para programar sem internet: setup offline 2026",
+        "new": "LLM local para programar sem internet: guia offline 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Stack de programação offline testada em um voo de 14 horas: LLM local, npm/pip em cache, Devdocs e ripgrep. ~60 GB em disco, zero rede. Com checklist prévio.",
+        "new": "Stack de programação offline testada em um voo de 14 horas: LLM local, npm e pip em cache, DevDocs e ripgrep, cerca de 60 GB em disco. Com checklist."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Offline-Coding: Lokales LLM ohne Internet 2026",
+        "new": "Lokales Coding-LLM ohne Internet: Offline-Setup 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Offline programmieren auf einem 14-Stunden-Flug getestet: lokales LLM, gepufferte npm/pip, DevDocs und ripgrep (~60 GB). Mit Pre-Flight-Checkliste.",
+        "new": "Offline-Coding auf einem 14-Stunden-Flug getestet: lokales LLM, gepuffertes npm und pip, DevDocs und ripgrep, etwa 60 GB Speicher. Mit Checkliste."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Coder avec un LLM local sans internet 2026",
+        "new": "LLM de code local sans internet : guide hors ligne 2026"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Programmation hors ligne testée lors d\\'un vol de 14 heures. LLM local, npm/pip en cache, Devdocs, ripgrep – ~60 Go sur disque, zéro appels réseau. Liste de contrôle pré-vol incluse.",
+        "new": "Pile de code hors ligne testée sur un vol de 14 heures : LLM local, npm et pip en cache, DevDocs et ripgrep, environ 60 Go de disque. Avec checklist."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "オフラインコーディング：インターネットなしのローカルLLM 2026",
+        "new": "ネット不要のローカルLLMコーディング環境 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "14時間のフライトでテストされたオフラインコーディング。ローカルLLM、キャッシュされたnpm/pip、Devdocs、ripgrep – ディスク上約60GB、ゼロネットワーク呼び出し。フライト前チェックリスト付属。",
+        "new": "14時間のフライトで試したオフライン開発環境。ローカルLLM、npmとpipのキャッシュ、DevDocs、ripgrepで約60 GB。チェックリスト付き。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "离线编码：无互联网的本地LLM 2026",
+        "new": "断网可用的本地LLM编程环境离线搭建指南 2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "在14小时飞行上测试离线编码。本地LLM、缓存npm/pip、Devdocs、ripgrep – 磁盘上约60GB、零网络调用。包括离飞前检查清单。",
+        "new": "在14小时航班上测试过的离线编程方案:本地LLM模型、npm与pip软件包缓存、DevDocs离线文档和ripgrep本地搜索,约占60 GB磁盘,附起飞前检查清单。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLM⁩ برمجة محلي بدون إنترنت: إعداد ⁨offline⁩ كامل ⁨2026⁩",
+        "new": "LLM محلي للبرمجة بلا إنترنت: إعداد كامل 2026"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "إعداد برمجة دون إنترنت اختُبر على رحلة 14 ساعة: Qwen3-Coder 30B، وContinue.dev، وDevdocs، ونحو 60 غيغابايت على القرص. قائمة مراجعة ما قبل الرحلة.",
+        "new": "إعداد برمجة دون إنترنت اختُبر على رحلة 14 ساعة: نموذج محلي، وذاكرة npm وpip، وDevDocs وripgrep، ونحو 60 غيغابايت على القرص. مع قائمة مراجعة."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "인터넷 없이 코딩하는 로컬 LLM: 오프라인 설정 2026",
+        "new": "로컬 LLM 코딩: 인터넷 없는 오프라인 설정 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "14시간 비행으로 검증된 오프라인 코딩 스택: 로컬 LLM, npm/pip 캐시, Devdocs, ripgrep. 디스크 ~60 GB, 네트워크 완전 차단. 비행 전 체크리스트 포함.",
+        "new": "14시간 비행에서 검증한 오프라인 LLM 코딩 환경: 로컬 LLM, npm·pip 캐시, DevDocs, ripgrep, 디스크 약 60 GB. 비행 전 체크리스트 포함."
+      }
+    ],
+    "reason": "Full refresh: verified offline setup steps, current tools and models, 9 locales",
+    "queries": [
+      "로컬 llm 코딩",
+      "offline llm coding"
+    ],
+    "baseline": {
+      "position": 7.44,
+      "impressions": 255,
+      "clicks": 5,
+      "ctr": 0.0196078431372549,
+      "period": "28 days to 2026-12-18 (ko)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8c1d59e1-6533-461b-ac21-fb743d906084",
+    "slug": "/prompt-bites/jan-vs-lm-studio",
+    "date": "2026-12-18T14:19:08.986Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Jan vs LM Studio 2026: Which to Use? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: Which Local AI App to Use?"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Jan vs LM Studio 2026: Was wählen? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: Welche lokale KI-App passt?"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Anpassung: Jan, Komfort: LM Studio.",
+        "new": "Jan (Apache 2.0, MCP) oder LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Was passt zu Ihnen?"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Jan ou LM Studio 2026 : que choisir ? | PromptQuorum",
+        "new": "Jan ou LM Studio 2026 : quelle app d’IA locale choisir ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interface soignée, boutique de modèles) : gratuits, hors ligne, sur Mac, Windows et Linux. Jan pour personnaliser, LM Studio pour la facilité.",
+        "new": "Jan (Apache 2.0, MCP) ou LM Studio (interface soignée, boutique de modèles) : gratuits, hors ligne, sur Mac, Windows et Linux. Lequel choisir ?"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Jan vs LM Studio 2026：どちらを選ぶ？ | PromptQuorum",
+        "new": "Jan vs LM Studio 2026：どちらを選ぶ？"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Jan vs LM Studio 2026：该选哪个？ | PromptQuorum",
+        "new": "Jan vs LM Studio 2026：该选哪个？"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Jan vs LM Studio 2026: qual usar? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: qual app de IA local usar?"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interface refinada, loja de modelos): ambos gratuitos, offline, em Mac, Windows e Linux. Jan para personalizar, LM Studio pela facilidade.",
+        "new": "Jan (Apache 2.0, MCP) ou LM Studio (interface refinada, loja de modelos): ambos gratuitos e offline em Mac, Windows e Linux. Veja qual escolher."
+      },
+      {
+        "field": "es.title",
+        "old": "¿Jan vs LM Studio: Cuál es mejor?",
+        "new": "Jan vs LM Studio: ¿cuál es mejor?"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Jan vs LM Studio 2026: ¿cuál usar? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: ¿qué app de IA local usar?"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interfaz pulida, tienda de modelos): ambos gratis, sin conexión, en Mac, Windows y Linux. Jan para personalizar, LM Studio por su facilidad.",
+        "new": "Jan (Apache 2.0, MCP) o LM Studio (interfaz pulida, tienda de modelos): ambos gratis y sin conexión en Mac, Windows y Linux. Descubre cuál elegir."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Jan مقابل LM Studio 2026: أيهما تختار؟ | PromptQuorum",
+        "new": "Jan مقابل LM Studio 2026: أي تطبيق ذكاء اصطناعي محلي؟"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨Jan⁩ (⁨Apache 2.0⁩ مع ⁨MCP⁩) مقابل ⁨LM Studio⁩ (واجهة مصقولة ومتجر نماذج): كلاهما مجاني ويعمل دون إنترنت على ⁨Mac⁩ و⁨Windows⁩ و⁨Linux⁩. ⁨Jan⁩ للتخصيص و⁨LM Studio⁩ للسهولة.",
+        "new": "مقارنة Jan (ترخيص Apache 2.0 مع MCP) وLM Studio (واجهة مصقولة ومتجر نماذج): كلاهما مجاني ويعمل دون إنترنت على Mac وWindows وLinux."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Jan vs LM Studio 2026: 무엇을 선택할까? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: 무엇을 선택할까?"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 커스터마이징은 Jan, 편의성은 LM Studio.",
+        "new": "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 무엇을 고를까요?"
+      }
+    ],
+    "reason": "Full refresh: current releases, API formats, requirements, privacy, 9 locales",
+    "queries": [
+      "jan vs lm studio",
+      "lm studio vs jan",
+      "lmstudio vs jan"
+    ],
+    "baseline": {
+      "position": 7.05,
+      "impressions": 373,
+      "clicks": 7,
+      "ctr": 0.01876675603217158,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
