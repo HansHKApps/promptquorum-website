@@ -2,9 +2,9 @@
 ## 2026-12-18 (vs origin/main)
 - injected energy is not compensated
 - Greece allows plug-in balcony solar: a ministerial decision published in Government Gazette B\' 5573 on 14 September 2026 creates a category for plug-in systems of up to 800 W generation and 1,000 W installed power per supply point, for self-consumption only. Energy that reaches the grid is not paid
-- Balcony solar is legal in Greece: up to 800 W, unpaid surplus. DEDDIE safety rules are out, but homes wired from 2024 must wait. What applies now.
-- **Yes. Greece allows plug-in balcony solar up to 800 W output and 1,000 W of panels per supply, for self-consumption. DEDDIE has published the safety specification, but homes wired under ELOT 60364 (from 2024) cannot connect one yet.** Not legal or safety advice.
-- Yes, with conditions. The ministerial decision of 14 September 2026 (Government Gazette B\' 5573, issued under Law 5299/2026) allows plug-in systems of up to 800 W generation and 1,000 W installed power per supply point, for self-consumption; injected energy is not paid for. The decision permits ins
+- Balcony solar is legal in Greece: up to 800 W, unpaid surplus. DEDDIE safety rules are out, but circuits wired from 2024 must wait. What applies now.
+- **Yes. Greece allows plug-in balcony solar up to 800 W output and 1,000 W of panels per supply, for self-consumption. DEDDIE has published the safety specification, but circuits wired under ELOT 60364 (from 2024) cannot be used yet.** Not legal or safety advice.
+- Yes, with conditions. The ministerial decision of 14 September 2026 (Government Gazette B\' 5573, issued under Law 5299/2026) allows plug-in systems of up to 800 W generation and 1,000 W installed power per supply point, for self-consumption; injected energy is not paid for. On timing the decision c
 - Legal basis: the ministerial decision in Government Gazette B\' 5573/14.09.2026, issued under Law 5299/2026 (A\'/67/05.05.2026)
 - Limits: up to 800 W inverter output and 1,000 W of panels, one plug-in system per electricity supply
 - No connection contract, permit or connection fee; a notification to DEDDIE, a valid installer declaration (YDE) and an installer or engineer declaration are required
@@ -14,9 +14,10 @@
 - Limits: up to 800 W generation and 1,000 W installed power per supply point. DEDDIE\'s specification allows one plug-in system per supply and bars larger inverters that are only throttled to 800 W.
 - Self-consumption only: energy that reaches the grid is not paid for or netted. Standalone batteries without panels are also allowed, with no grid injection.
 - No connection contract and no connection fee, but you must notify DEDDIE through a digital portal, hold a valid installer declaration (YDE) and have an installer or engineer declare compliance with the specification.
-- Installation is permitted now that the specification is posted (Article 15(7)); systems installed before the portal starts are notified within 30 days of its start.
+- When you may install is unclear: Article 15(7) permits it now that the specification is posted (notify within 30 days of the portal start), but Article 13a ties installation to the portal start. Ask DEDDIE first, or wait for the portal.
 - Important exception: under the current ELOT 60364 edition, DEDDIE\'s specification does not allow connection to circuits built to that standard (installations from January 2024).
 - Cost: Greek press quotes kits from about €500, with some above €1,000, and no subsidy for plug-in kits appears in the coverage reviewed. This page is not legal or electrical-safety advice.
+- The Balcony Solar Law in Greece: Ministerial Decision and Draft Changes
 - **Law 5299/2026 is the broad renewable-energy law (Government Gazette A\'/67, 5 May 2026); the balcony-solar rules are set by ministerial decision ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958, published in Government Gazette B\' 5573 on 14 September 2026, which also replaces the 2024 self-consumption decision.** It took
 - **The public consultation on the draft closed on 20 July 2026.** The draft named 900 W of installed capacity; the published decision sets 800 W generation and 1,000 W installed power per supply point. It keeps the notification through a portal with Taxisnet login and leaves energy injected into the 
 - This page summarizes the Gazette text (B\' 5573/14.09.2026) and the DEDDIE specification (first edition, October 2026). Status on 18 December 2026. It is not legal or electrical-safety advice. Read the official texts and use a licensed electrician.
@@ -27,18 +28,21 @@
 - **Standalone batteries are a separate category:** batteries without a PV system are allowed for individuals and companies with no grid injection, controlled by a direction sensor and telemetry (Article 8a of the decision).
 - **DEDDIE has published the technical specification for plug-in systems (first edition, October 2026).** It relies mainly on the German standard DIN VDE V 0126-95:2025-12 and requires: one system per supply; an inverter of at most 800 W, not a larger one throttled down; panels of at most 1,000 W and 
 - **Your wiring decides whether you may plug in.** The plug goes directly into a fixed Schuko (CEE 7/7) socket, with no multi-sockets or extension leads. The circuit needs a residual current device of 30 mA or less; a type AC device is replaced by type A unless the inverter maker specifies another typ
-- **Homes wired from 2024 have to wait.** DEDDIE\'s specification states that the current edition of ELOT 60364 does not permit this connection in installations built to it (from January 2024). ELOT, the Greek standards body, opened a public consultation on an amendment on 30 October 2026 that closes 
+- **DEDDIE also flags mounting and load risks (section 4.2.3).** It says installations should be avoided on wooden balconies and on facades clad in wood, metal or composite panels (ACM/MCM) or high-pressure laminate (HPL). It advises against large loads on the same circuit and names swapping a 16 A ci
+- **Circuits wired from 2024 have to wait.** DEDDIE\'s specification states that the current edition of ELOT 60364 does not permit this connection in installations built to it (from January 2024). ELOT, the Greek standards body, opened a public consultation on an amendment on 30 October 2026 that clos
 - **Greek press puts a plug-in kit from about €500, with some systems above €1,000, and no subsidy for plug-in kits appears in the coverage reviewed.** NewMoney.gr (15 September 2026) gave that range. On 18 December 2026, two Greek online shops listed 800 W kits at €480 and €695 including VAT. The onl
 - **Greek shops sell 800 W kits, but a listing does not show that a kit meets the DEDDIE specification.** Ask the seller for the CE declaration of conformity, the inverter\'s anti-islanding test evidence (EN 62116), the IP ratings and Greek instructions, and have an installer or engineer confirm compl
-- Yes, with conditions. The decision in Government Gazette B\' 5573 of 14 September 2026 allows plug-in PV of up to 800 W generation and 1,000 W installed power per supply point, for self-consumption. Homes with circuits built under ELOT 60364 (from 2024) cannot connect under the current edition of th
+- Yes, with conditions. The decision in Government Gazette B\' 5573 of 14 September 2026 allows plug-in PV of up to 800 W generation and 1,000 W installed power per supply point, for self-consumption. According to DEDDIE, circuits built under ELOT 60364 (from 2024) cannot be used under the current edi
 - Why is surplus balcony solar not paid in Greece?
 - The ministerial decision states that energy injected by plug-in systems is not compensated. Press coverage links the design to a grid that already curtails solar output at peak times, and industry figures have warned of grid strain from unrestricted extra PV.
+- How big can plug in solar panels be in Greece?
 - At most 800 W generation and 1,000 W installed power per electricity supply point. DEDDIE\'s specification allows one plug-in system per supply and does not allow a larger inverter that is only limited to 800 W.
+- How do I register balcony solar in Greece with DEDDIE?
 - It is a notification, not a permit: no connection contract or connection fee. You declare the supply point to the seller where possible, then notify DEDDIE through its digital portal (Taxisnet login) with a valid installer declaration and the installer\'s or engineer\'s compliance declaration. The p
 - Can I earn money from surplus balcony solar in Greece?
 - No. Plug-in systems are for self-consumption, and energy that reaches the grid is neither paid for nor credited against your bill.
 - When can I install and register?
-- The decision permits installation once the DEDDIE specification is posted, which has happened, if your wiring qualifies. Registration follows through the portal: DEDDIE must announce its start date by 31 December 2026, and systems installed earlier must be notified within 30 days of that start.
+- The decision conflicts on this. Transitional Article 15(7) permits installation once the DEDDIE specification is posted, which has happened, with notification within 30 days of the portal start. Article 13a ties installation and notification to the portal start date, which DEDDIE must announce by 31
 - Yes, under the specification a battery is optional: lithium-ion only, with a battery management system, CE marked, and it may not supply the home during a power cut. Standalone batteries without panels are also allowed, with no grid injection.
 - What safety rules apply to plug-in balcony solar in Greece?
 - DEDDIE\'s specification requires, among other things, a direct connection to a fixed Schuko socket with no extension leads or multi-sockets, a residual current device of 30 mA or less, at most 800 W inverter output and 1,000 W of panels, IP55 parts with an IP44 plug, secure mounting and Greek instru
@@ -70,26 +74,28 @@
 - 800 W balcony kit listing — GoSolar
 - Retail price including VAT on 18 December 2026
 - Griechenland erlaubt steckerfertige Balkonkraftwerke: Eine Ministerialentscheidung, veröffentlicht im Regierungsanzeiger Β\' 5573 vom 14. September 2026, schafft eine Kategorie für Steckergeräte mit bis zu 800 W Erzeugungsleistung und 1.000 W installierter Leistung je Stromanschluss, nur zur Eigenve
-- Balkonkraftwerk in Griechenland: legal bis 800 W, Überschuss unbezahlt. DEDDIE-Regeln sind da, Installationen nach Norm ab 2024 müssen noch warten.
-- **Ja. Griechenland erlaubt Balkonkraftwerke bis 800 W Ausgangsleistung und 1.000 W Modulleistung je Anschluss zur Eigenversorgung. DEDDIE hat die Sicherheitsvorgaben veröffentlicht, doch Installationen nach ELOT 60364 (ab 2024) dürfen noch keins anschließen.** Keine Rechts- oder Sicherheitsberatung.
+- Balkonkraftwerk in Griechenland: legal bis 800 W, Überschuss unbezahlt. DEDDIE-Regeln sind da, Stromkreise nach Norm ab 2024 müssen noch warten.
+- **Ja. Griechenland erlaubt Balkonkraftwerke bis 800 W Ausgang und 1.000 W Module je Anschluss zur Eigenversorgung. DEDDIE hat Sicherheitsvorgaben veröffentlicht, doch Stromkreise nach ELOT 60364 (ab 2024) müssen noch warten.** Keine Rechts- oder Sicherheitsberatung.
 - Ja, unter Bedingungen. Die Ministerialentscheidung vom 14. September 2026 (Regierungsanzeiger Β\' 5573, erlassen auf Grundlage des Gesetzes 5299/2026) erlaubt Steckergeräte bis 800 W Erzeugung und 1.000 W installierter Leistung je Anschluss zur Eigenversorgung; eingespeiste Energie wird nicht vergüt
 - Rechtsgrundlage: Ministerialentscheidung im Regierungsanzeiger Β\' 5573/14.09.2026, erlassen auf Grundlage des Gesetzes 5299/2026 (Α\'/67/05.05.2026)
 - Grenzen: bis 800 W Wechselrichterleistung und 1.000 W Module, ein Steckergerät je Stromanschluss
 - Kein Anschlussvertrag, keine Genehmigung, keine Anschlussgebühr; erforderlich sind eine Meldung an DEDDIE, eine gültige Installateurserklärung (YDE) und eine Erklärung von Installateur oder Ingenieur
 - DEDDIE-Spezifikation: direkt in eine feste Schukosteckdose, keine Verlängerungen oder Mehrfachstecker, Fehlerstromschutzschalter mit höchstens 30 mA
 - Noch offen: der Portalstart (Ankündigung durch DEDDIE bis 31. Dezember 2026) und die Änderung von ELOT 60364, in öffentlicher Anhörung bis 30. Dezember 2026
+- Photovoltaik in Griechenland startet nicht bei null
 - Warum Überschuss unbezahlt bleibt
 - Sicherheitsregeln von DEDDIE
 - Griechenland erlaubt steckerfertige Balkonkraftwerke per Ministerialentscheidung im Regierungsanzeiger Β\' 5573 vom 14. September 2026, erlassen auf Grundlage des Gesetzes 5299/2026. Sie gilt seit der Veröffentlichung.
 - Grenzen: bis 800 W Erzeugung und 1.000 W installierte Leistung je Anschluss. Die DEDDIE-Spezifikation erlaubt ein Steckergerät je Anschluss und verbietet größere, nur auf 800 W gedrosselte Wechselrichter.
 - Nur Eigenversorgung: Strom, der ins Netz gelangt, wird weder bezahlt noch verrechnet. Eigenständige Batteriespeicher ohne Module sind ebenfalls erlaubt, ohne Netzeinspeisung.
 - Kein Anschlussvertrag und keine Anschlussgebühr, aber Meldung an DEDDIE über ein digitales Portal, gültige Installateurserklärung (YDE) und Konformitätserklärung von Installateur oder Ingenieur.
-- Die Installation ist zulässig, seit die Spezifikation veröffentlicht ist (Artikel 15 Absatz 7); vorher installierte Anlagen sind binnen 30 Tagen nach dem Portalstart zu melden.
+- Ab wann installiert werden darf, ist unklar: Artikel 15 Absatz 7 erlaubt es seit Veröffentlichung der Spezifikation (Meldung binnen 30 Tagen nach dem Portalstart), Artikel 13a knüpft die Installation an den Portalstart. Fragen Sie zuerst bei DEDDIE nach oder warten Sie auf das Portal.
 - Wichtige Ausnahme: Mit der aktuellen Ausgabe von ELOT 60364 erlaubt die DEDDIE-Spezifikation keinen Anschluss an Stromkreise nach dieser Norm (Installationen ab Januar 2024).
 - Kosten: Die griechische Presse nennt Sets ab etwa 500 €, einzelne über 1.000 €; eine Förderung für Steckergeräte taucht in der geprüften Berichterstattung nicht auf. Diese Seite ist keine Rechts- oder Elektrosicherheitsberatung.
 - **Das Gesetz 5299/2026 ist das breite Gesetz zu erneuerbaren Energien (Regierungsanzeiger Α\'/67, 5. Mai 2026); die Balkonregeln stehen in der Ministerialentscheidung ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958 im Regierungsanzeiger Β\' 5573 vom 14. September 2026, die zugleich die Eigenversorgungsentscheidung von 2024
 - **Die öffentliche Konsultation zum Entwurf endete am 20. Juli 2026.** Der Entwurf nannte 900 W installierte Leistung; die veröffentlichte Entscheidung setzt 800 W Erzeugung und 1.000 W installierte Leistung je Anschluss fest. Die Meldung über ein Portal mit Taxisnet-Login bleibt, und eingespeister S
 - Diese Seite fasst den Text des Regierungsanzeigers (Β\' 5573/14.09.2026) und die DEDDIE-Spezifikation (1. Ausgabe, Oktober 2026) zusammen. Stand: 18. Dezember 2026. Sie ist keine Rechts- oder Elektrosicherheitsberatung. Lesen Sie die amtlichen Texte und beauftragen Sie eine Elektrofachkraft.
+- Photovoltaik in Griechenland startet nicht bei null
 - Warum Überschuss unbezahlt bleibt — und warum jetzt
 - **Nach der Entscheidung wird Strom, den ein Steckergerät ins Netz abgibt, nicht vergütet; der Nutzen entsteht also durch den Verbrauch im Haushalt während der Erzeugung.** Griechische und Fachmedien stellen das vor den Hintergrund eines Netzes, das Solarstrom an vielen Tagen zu Spitzenzeiten stunden
 - **Die Registrierung ist eine Meldung, keine Genehmigung: kein Anschlussvertrag mit DEDDIE/HEDNO, keine weitere Zustimmung und keine Anschlussgebühr (die 370 € gehören zum separaten Verfahren für reguläre Eigenversorgungsanlagen).** Beim Kauf nennt der Käufer dem Verkäufer nach Möglichkeit die Anschl
@@ -98,7 +104,8 @@
 - Sicherheitsregeln von DEDDIE
 - **DEDDIE hat die technische Spezifikation für Steckergeräte veröffentlicht (1. Ausgabe, Oktober 2026).** Sie stützt sich vor allem auf die deutsche Norm DIN VDE V 0126-95:2025-12 und verlangt: ein Gerät je Anschluss; höchstens 800 W Wechselrichter, kein größerer gedrosselter; höchstens 1.000 W Modul
 - **Ihre Elektroinstallation entscheidet, ob Sie einstecken dürfen.** Der Stecker kommt direkt in eine feste Schukosteckdose (CEE 7/7), ohne Mehrfachstecker oder Verlängerung. Der Stromkreis braucht einen Fehlerstromschutzschalter mit höchstens 30 mA; ein Typ AC wird durch Typ A ersetzt, sofern der We
-- **Installationen ab 2024 müssen warten.** Laut DEDDIE erlaubt die aktuelle Ausgabe von ELOT 60364 diesen Anschluss in danach errichteten Installationen (ab Januar 2024) nicht. Die griechische Normungsorganisation ELOT hat am 30. Oktober 2026 eine öffentliche Anhörung zu einer Änderung eröffnet, die 
+- **DEDDIE weist auch auf Montage- und Lastrisiken hin (Abschnitt 4.2.3).** Vermieden werden sollen Installationen auf Holzbalkonen sowie an Fassaden mit Verkleidungen aus Holz, Metall, Verbundplatten (ACM/MCM) oder Hochdrucklaminat (HPL). DEDDIE rät von großen Verbrauchern am selben Stromkreis ab und
+- **Stromkreise ab 2024 müssen warten.** Laut DEDDIE erlaubt die aktuelle Ausgabe von ELOT 60364 diesen Anschluss in danach errichteten Installationen (ab Januar 2024) nicht. Die griechische Normungsorganisation ELOT hat am 30. Oktober 2026 eine öffentliche Anhörung zu einer Änderung eröffnet, die am 
 - **Die griechische Presse nennt Steckergeräte ab etwa 500 €, einzelne Systeme über 1.000 €; eine Förderung für Steckergeräte taucht in der geprüften Berichterstattung nicht auf.** NewMoney.gr (15. September 2026) gab diese Spanne an. Am 18. Dezember 2026 boten zwei griechische Onlineshops 800-W-Sets 
 - **Griechische Händler verkaufen 800-W-Sets, doch ein Angebot belegt nicht, dass es die DEDDIE-Spezifikation erfüllt.** Verlangen Sie die CE-Konformitätserklärung, den Nachweis der Netztrennung (EN 62116), die IP-Schutzarten und eine griechische Anleitung, und lassen Sie die Konformität vor dem Ansch
 - Ist ein Balkonkraftwerk in Griechenland erlaubt?
@@ -106,13 +113,13 @@
 - Warum wird überschüssiger Balkonstrom in Griechenland nicht bezahlt?
 - Die Ministerialentscheidung legt fest, dass eingespeiste Energie aus Steckergeräten nicht vergütet wird. Medien verbinden das mit einem Netz, das Solarstrom zu Spitzenzeiten bereits abregelt, und Branchenvertreter warnten vor Netzbelastung durch unbegrenzte zusätzliche PV.
 - Höchstens 800 W Erzeugung und 1.000 W installierte Leistung je Stromanschluss. Die DEDDIE-Spezifikation erlaubt ein Steckergerät je Anschluss und keinen größeren, nur auf 800 W begrenzten Wechselrichter.
-- Wie melde ich ein Balkonkraftwerk in Griechenland an (Taxisnet)?
+- Balkonkraftwerk in Griechenland: Wie läuft die Anmeldung (Taxisnet) und was kostet sie?
 - Es ist eine Meldung, keine Genehmigung, ohne Anschlussvertrag oder Anschlussgebühr. Sie nennen dem Verkäufer nach Möglichkeit den Anschlusspunkt und melden die Anlage dann im digitalen DEDDIE-Portal (Taxisnet-Login) mit gültiger Installateurserklärung und Konformitätserklärung. Ein Starttermin des P
 - Kann ich in Griechenland mit überschüssigem Balkonstrom Geld verdienen?
 - Nein. Steckeranlagen dienen der Eigenversorgung; eingespeiste Energie wird weder bezahlt noch mit der Stromrechnung verrechnet.
 - Wann darf ich installieren und melden?
-- Die Entscheidung erlaubt die Installation, sobald die DEDDIE-Spezifikation veröffentlicht ist, was geschehen ist, sofern Ihre Elektroinstallation geeignet ist. Die Meldung folgt im Portal: DEDDIE muss den Start bis 31. Dezember 2026 ankündigen, und vorher installierte Anlagen sind binnen 30 Tagen na
-- Darf ich ein Balkonkraftwerk mit Speicher betreiben?
+- Hier widerspricht sich die Entscheidung. Die Übergangsvorschrift in Artikel 15 Absatz 7 erlaubt die Installation, sobald die DEDDIE-Spezifikation veröffentlicht ist, was geschehen ist, mit Meldung binnen 30 Tagen nach dem Portalstart. Artikel 13a knüpft Installation und Meldung an den Portalstart, d
+- Darf ich in Griechenland ein Balkonkraftwerk mit Speicher betreiben?
 - Ja, laut Spezifikation ist eine Batterie optional: nur Lithium-Ionen mit Batteriemanagement und CE-Kennzeichen, und sie darf bei Stromausfall nicht ins Hausnetz liefern. Auch eigenständige Speicher ohne Module sind erlaubt, ohne Netzeinspeisung.
 - Welche Sicherheitsregeln gelten für Balkonkraftwerke in Griechenland?
 - Die DEDDIE-Spezifikation verlangt unter anderem den direkten Anschluss an eine feste Schukosteckdose ohne Verlängerung oder Mehrfachstecker, einen Fehlerstromschutzschalter bis 30 mA, höchstens 800 W Wechselrichter und 1.000 W Module, IP55 mit IP44-Stecker, sichere Befestigung und griechische Anleit
@@ -144,9 +151,9 @@
 - Angebot 800-W-Balkonset — GoSolar
 - Verkaufspreis inklusive Mehrwertsteuer am 18. Dezember 2026
 - Grecia permite la energía solar de balcón enchufable: una decisión ministerial publicada en el Boletín Oficial Β\' 5573 el 14 de septiembre de 2026 crea una categoría para equipos de hasta 800 W de generación y 1.000 W instalados por punto de suministro, solo para autoconsumo. La energía que llega a
-- Solar de balcón en Grecia: legal hasta 800 W y sin pago por excedentes. Ya hay reglas de DEDDIE, pero las instalaciones desde 2024 deben esperar.
-- **Sí. Grecia permite el solar de balcón enchufable de hasta 800 W de salida y 1.000 W de paneles por suministro, para autoconsumo. DEDDIE ya publicó las condiciones de seguridad, pero las instalaciones según ELOT 60364 (desde 2024) aún no pueden conectarlo.** No es asesoramiento legal ni de segurida
-- Sí, con condiciones. La decisión ministerial del 14 de septiembre de 2026 (Boletín Oficial Β\' 5573, dictada al amparo de la Ley 5299/2026) permite equipos enchufables de hasta 800 W de generación y 1.000 W instalados por suministro, para autoconsumo; la energía inyectada no se paga. La decisión per
+- Solar de balcón en Grecia: legal hasta 800 W y sin pago por excedentes. Ya hay reglas de DEDDIE, pero los circuitos desde 2024 deben esperar.
+- **Sí. Grecia permite el solar de balcón enchufable de hasta 800 W de salida y 1.000 W de paneles por suministro, para autoconsumo. DEDDIE ya publicó las condiciones de seguridad, pero los circuitos según ELOT 60364 (desde 2024) aún no sirven.** No es asesoramiento legal ni de seguridad.
+- Sí, con condiciones. La decisión ministerial del 14 de septiembre de 2026 (Boletín Oficial Β\' 5573, dictada al amparo de la Ley 5299/2026) permite equipos enchufables de hasta 800 W de generación y 1.000 W instalados por suministro, para autoconsumo; la energía inyectada no se paga. Sobre el moment
 - Base legal: decisión ministerial en el Boletín Oficial Β\' 5573/14.09.2026, dictada al amparo de la Ley 5299/2026 (Α\'/67/05.05.2026)
 - Límites: hasta 800 W de inversor y 1.000 W de paneles, un equipo enchufable por suministro
 - Sin contrato de conexión, permiso ni tasa; se exigen notificación a DEDDIE, declaración de instalador vigente (YDE) y declaración del instalador o ingeniero
@@ -158,7 +165,7 @@
 - Límites: hasta 800 W de generación y 1.000 W instalados por suministro. La especificación de DEDDIE admite un equipo por suministro y prohíbe inversores mayores solo limitados a 800 W.
 - Solo autoconsumo: la energía que llega a la red no se paga ni se compensa. Las baterías independientes sin paneles también están permitidas, sin inyección a la red.
 - Sin contrato ni tasa de conexión, pero hay que notificar a DEDDIE por un portal digital, tener la declaración de instalador vigente (YDE) y que un instalador o ingeniero declare el cumplimiento.
-- La instalación está permitida desde que la especificación se publicó (artículo 15.7); los equipos anteriores al portal se notifican en los 30 días siguientes a su inicio.
+- No está claro desde cuándo se puede instalar: el artículo 15.7 lo permite ya que la especificación está publicada (notificando en los 30 días siguientes al arranque del portal), pero el artículo 13a vincula la instalación a ese arranque. Pregunte primero a DEDDIE o espere al portal.
 - Excepción importante: con la edición actual de ELOT 60364, la especificación de DEDDIE no permite conectar a circuitos construidos según esa norma (instalaciones desde enero de 2024).
 - Coste: la prensa griega cita equipos desde unos 500 €, algunos por encima de 1.000 €; no aparece ninguna ayuda para equipos enchufables en la cobertura revisada. Esta página no es asesoramiento legal ni de seguridad eléctrica.
 - **La Ley 5299/2026 es la ley amplia de energías renovables (Boletín Oficial Α\'/67, 5 de mayo de 2026); las reglas del solar de balcón están en la decisión ministerial ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958, publicada en el Boletín Β\' 5573 el 14 de septiembre de 2026, que además sustituye la decisión de autoconsu
@@ -172,7 +179,8 @@
 - Reglas de seguridad de DEDDIE
 - **DEDDIE ha publicado la especificación técnica para equipos enchufables (primera edición, octubre de 2026).** Se apoya sobre todo en la norma alemana DIN VDE V 0126-95:2025-12 y exige: un equipo por suministro; inversor de 800 W como máximo, no uno mayor limitado; paneles de 1.000 W como máximo y 1
 - **Su instalación eléctrica decide si puede enchufarlo.** El enchufe va directo a una toma Schuko (CEE 7/7) fija, sin regletas ni alargadores. El circuito necesita un diferencial de 30 mA o menos; uno de tipo AC se sustituye por tipo A salvo que el fabricante del inversor indique otro, y debe funcion
-- **Las instalaciones desde 2024 deben esperar.** DEDDIE indica que la edición actual de ELOT 60364 no permite esta conexión en instalaciones hechas según ella (desde enero de 2024). ELOT, el organismo griego de normalización, abrió el 30 de octubre de 2026 una consulta pública sobre una modificación 
+- **DEDDIE advierte además de riesgos de montaje y de carga (apartado 4.2.3).** Indica que deben evitarse las instalaciones en balcones de madera y en fachadas revestidas de madera, metal, paneles composite (ACM/MCM) o laminado de alta presión (HPL). Desaconseja grandes consumos en el mismo circuito y
+- **Los circuitos desde 2024 deben esperar.** DEDDIE indica que la edición actual de ELOT 60364 no permite esta conexión en instalaciones hechas según ella (desde enero de 2024). ELOT, el organismo griego de normalización, abrió el 30 de octubre de 2026 una consulta pública sobre una modificación que 
 - **La prensa griega sitúa un equipo enchufable desde unos 500 €, algunos por encima de 1.000 €; no aparece ninguna ayuda para equipos enchufables en la cobertura revisada.** NewMoney.gr (15 de septiembre de 2026) dio ese rango. El 18 de diciembre de 2026, dos tiendas online griegas anunciaban equipos
 - **Las tiendas griegas venden equipos de 800 W, pero un anuncio no demuestra que cumplan la especificación de DEDDIE.** Pida la declaración CE de conformidad, la prueba de desconexión ante fallo de red (EN 62116), los grados IP e instrucciones en griego, y que un instalador o ingeniero confirme el cu
 - Sí, con condiciones. La decisión del Boletín Oficial Β\' 5573 del 14 de septiembre de 2026 permite equipos de hasta 800 W de generación y 1.000 W instalados por suministro, para autoconsumo. Según DEDDIE, los circuitos hechos según ELOT 60364 (desde 2024) no pueden usarse con la edición actual de la
@@ -184,7 +192,7 @@
 - ¿Puedo ganar dinero con el excedente solar de balcón en Grecia?
 - No. Son equipos para autoconsumo; la energía que llega a la red no se paga ni se descuenta de la factura.
 - ¿Cuándo puedo instalar y registrar?
-- La decisión permite instalar cuando la especificación de DEDDIE esté publicada, lo que ya ocurre, si su cableado es apto. La notificación se hace después en el portal: DEDDIE debe anunciar su inicio antes del 31 de diciembre de 2026 y los equipos anteriores se notifican en los 30 días siguientes.
+- La decisión se contradice en este punto. El artículo transitorio 15.7 permite instalar tras publicarse la especificación de DEDDIE, lo que ya ha ocurrido, con notificación en los 30 días siguientes al arranque del portal. El artículo 13a vincula instalación y notificación a ese arranque, que DEDDIE 
 - Sí, según la especificación la batería es opcional: solo iones de litio con sistema de gestión y marcado CE, y no puede alimentar la vivienda en un apagón. También se permiten baterías independientes sin paneles, sin inyección a la red.
 - ¿Qué reglas de seguridad rigen en Grecia?
 - La especificación de DEDDIE exige, entre otras cosas, conexión directa a una toma Schuko fija sin alargadores ni regletas, diferencial de hasta 30 mA, inversor de 800 W y paneles de 1.000 W como máximo, componentes IP55 con enchufe IP44, montaje seguro e instrucciones en griego. Haga revisar el circ
@@ -218,9 +226,9 @@
 - Anuncio de equipo de balcón de 800 W — GoSolar
 - Precio de venta con IVA el 18 de diciembre de 2026
 - La Grèce autorise le solaire de balcon enfichable : une décision ministérielle publiée au Journal officiel Β\' 5573 le 14 septembre 2026 crée une catégorie pour des équipements jusqu\'à 800 W de production et 1 000 W installés par point de livraison, en autoconsommation uniquement. L\'énergie qui re
-- Solaire de balcon en Grèce : légal jusqu\'à 800 W, surplus non payé. Les règles DEDDIE sont publiées, mais les installations depuis 2024 attendent.
-- **Oui. La Grèce autorise le solaire de balcon enfichable jusqu\'à 800 W en sortie et 1 000 W de panneaux par raccordement, en autoconsommation. DEDDIE a publié les conditions de sécurité, mais les installations ELOT 60364 (dès 2024) ne peuvent pas encore le brancher.** Ni avis juridique ni conseil d
-- Oui, sous conditions. La décision ministérielle du 14 septembre 2026 (Journal officiel Β\' 5573, prise en application de la loi 5299/2026) autorise des kits enfichables jusqu\'à 800 W de production et 1 000 W installés par raccordement, en autoconsommation ; l\'énergie injectée n\'est pas payée. La 
+- Solaire de balcon en Grèce : légal jusqu\'à 800 W, surplus non payé. Les règles DEDDIE sont publiées, mais les circuits posés depuis 2024 attendent.
+- **Oui. La Grèce autorise le solaire de balcon jusqu\'à 800 W en sortie et 1 000 W de panneaux par raccordement, en autoconsommation. DEDDIE a publié les règles de sécurité, mais les circuits ELOT 60364 (dès 2024) doivent attendre.** Pas un avis juridique ni de sécurité.
+- Oui, sous conditions. La décision ministérielle du 14 septembre 2026 (Journal officiel Β\' 5573, prise en application de la loi 5299/2026) autorise des kits enfichables jusqu\'à 800 W de production et 1 000 W installés par raccordement, en autoconsommation ; l\'énergie injectée n\'est pas payée. Sur
 - Base légale : décision ministérielle au Journal officiel Β\' 5573/14.09.2026, prise en application de la loi 5299/2026 (Α\'/67/05.05.2026)
 - Limites : 800 W d\'onduleur et 1 000 W de panneaux au maximum, un seul kit enfichable par raccordement
 - Ni contrat de raccordement, ni permis, ni frais ; il faut une déclaration à DEDDIE, une attestation d\'installateur valide (YDE) et une déclaration de l\'installateur ou de l\'ingénieur
@@ -232,7 +240,7 @@
 - Limites : 800 W de production et 1 000 W installés par raccordement. La spécification DEDDIE admet un kit par raccordement et interdit les onduleurs plus puissants simplement bridés à 800 W.
 - Autoconsommation uniquement : l\'énergie qui rejoint le réseau n\'est ni payée ni déduite. Les batteries autonomes sans panneaux sont aussi autorisées, sans injection.
 - Ni contrat ni frais de raccordement, mais il faut déclarer le kit à DEDDIE sur un portail numérique, disposer d\'une attestation d\'installateur valide (YDE) et faire déclarer la conformité par un installateur ou un ingénieur.
-- L\'installation est permise depuis la publication de la spécification (article 15, paragraphe 7) ; les kits posés avant le portail sont déclarés dans les 30 jours suivant son lancement.
+- La date à partir de laquelle on peut poser n\'est pas claire : l\'article 15, paragraphe 7, le permet depuis la publication de la spécification (déclaration dans les 30 jours suivant le lancement du portail), mais l\'article 13a lie la pose à ce lancement. Interrogez d\'abord DEDDIE, ou attendez le 
 - Exception importante : avec l\'édition actuelle d\'ELOT 60364, la spécification DEDDIE n\'autorise pas le branchement sur des circuits réalisés selon cette norme (installations depuis janvier 2024).
 - Coût : la presse grecque cite des kits à partir d\'environ 500 €, certains au-delà de 1 000 € ; aucune aide pour les kits enfichables n\'apparaît dans les sources consultées. Cette page n\'est pas un avis juridique ni un conseil de sécurité électrique.
 - **La loi 5299/2026 est la loi générale sur les énergies renouvelables (Journal officiel Α\'/67, 5 mai 2026) ; les règles du solaire de balcon figurent dans la décision ministérielle ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958, publiée au Journal officiel Β\' 5573 le 14 septembre 2026, qui remplace aussi la décision d\'
@@ -246,7 +254,8 @@
 - Règles de sécurité de DEDDIE
 - **DEDDIE a publié la spécification technique des kits enfichables (première édition, octobre 2026).** Elle s\'appuie surtout sur la norme allemande DIN VDE V 0126-95:2025-12 et impose : un kit par raccordement ; un onduleur de 800 W au maximum, et non un modèle plus puissant bridé ; 1 000 W de panne
 - **Votre installation électrique décide si vous pouvez brancher.** La fiche se branche directement sur une prise Schuko (CEE 7/7) fixe, sans multiprise ni rallonge. Le circuit doit avoir un différentiel de 30 mA au maximum ; un type AC est remplacé par un type A sauf indication contraire du fabricant
-- **Les installations depuis 2024 doivent attendre.** DEDDIE indique que l\'édition actuelle d\'ELOT 60364 ne permet pas ce branchement dans les installations réalisées selon elle (à partir de janvier 2024). L\'organisme grec de normalisation ELOT a ouvert le 30 octobre 2026 une consultation publique 
+- **DEDDIE signale aussi des risques de fixation et de charge (section 4.2.3).** Les installations sont à éviter sur les balcons en bois et sur les façades habillées de bois, de métal, de panneaux composites (ACM/MCM) ou de stratifié haute pression (HPL). DEDDIE déconseille les gros consommateurs sur 
+- **Les circuits posés depuis 2024 doivent attendre.** DEDDIE indique que l\'édition actuelle d\'ELOT 60364 ne permet pas ce branchement dans les installations réalisées selon elle (à partir de janvier 2024). L\'organisme grec de normalisation ELOT a ouvert le 30 octobre 2026 une consultation publique
 - **La presse grecque situe un kit enfichable à partir d\'environ 500 €, certains au-delà de 1 000 € ; aucune aide pour les kits enfichables n\'apparaît dans les sources consultées.** NewMoney.gr (15 septembre 2026) donnait cette fourchette. Le 18 décembre 2026, deux boutiques en ligne grecques affich
 - **Des boutiques grecques vendent des kits de 800 W, mais une annonce ne prouve pas qu\'ils respectent la spécification DEDDIE.** Demandez la déclaration CE de conformité, la preuve de découplage en cas de coupure réseau (EN 62116), les indices IP et une notice en grec, et faites confirmer la conform
 - Oui, sous conditions. La décision du Journal officiel Β\' 5573 du 14 septembre 2026 autorise des kits jusqu\'à 800 W de production et 1 000 W installés par raccordement, en autoconsommation. Selon DEDDIE, les circuits ELOT 60364 (dès 2024) ne peuvent pas être utilisés avec l\'édition actuelle de la 
@@ -258,7 +267,7 @@
 - Peut-on gagner de l\'argent avec le surplus en Grèce ?
 - Non. Ces kits sont réservés à l\'autoconsommation ; l\'énergie qui rejoint le réseau n\'est ni payée ni déduite de la facture.
 - Quand peut-on installer et déclarer ?
-- La décision permet la pose dès la publication de la spécification DEDDIE, ce qui est fait, si votre câblage convient. La déclaration se fait ensuite sur le portail : DEDDIE doit annoncer son lancement avant le 31 décembre 2026, et les kits posés avant sont déclarés dans les 30 jours suivants.
+- La décision se contredit sur ce point. L\'article transitoire 15, paragraphe 7, permet la pose dès la publication de la spécification DEDDIE, ce qui est fait, avec déclaration dans les 30 jours suivant le lancement du portail. L\'article 13a lie pose et déclaration à ce lancement, que DEDDIE doit an
 - Peut-on ajouter une batterie à un kit en Grèce ?
 - Oui, la batterie est facultative selon la spécification : lithium-ion uniquement, avec système de gestion et marquage CE, sans alimentation du logement en cas de coupure. Les batteries autonomes sans panneaux sont aussi autorisées, sans injection.
 - Quelles règles de sécurité s\'appliquent en Grèce ?
@@ -293,9 +302,9 @@
 - Annonce d\'un kit de balcon 800 W — GoSolar
 - Prix de vente TTC au 18 décembre 2026
 - تسمح اليونان بالطاقة الشمسية القابلة للتوصيل على الشرفات: أنشأ قرار وزاري نُشر في الجريدة الرسمية Β\' 5573 بتاريخ 14 سبتمبر 2026 فئة لأنظمة بحد أقصى 800 واط توليدًا و1,000 واط قدرة مركّبة لكل نقطة إمداد، للاستهلاك الذاتي فقط. ولا يُدفع مقابل للطاقة التي تصل إلى الشبكة. ونشر مشغل شبكة التوزيع DEDDIE/
-- الطاقة الشمسية للشرفات قانونية في اليونان حتى 800 واط دون مقابل للفائض. صدرت قواعد DEDDIE لكن التمديدات منذ 2024 تنتظر تعديل المعيار.
-- **نعم. تسمح اليونان بأنظمة الشرفات القابلة للتوصيل حتى 800 واط خرجًا و1,000 واط ألواحًا لكل إمداد للاستهلاك الذاتي. نشرت DEDDIE مواصفة السلامة، لكن التمديدات وفق ELOT 60364 (منذ 2024) لا يمكنها التوصيل بعد.** ليست استشارة قانونية أو استشارة سلامة.
-- نعم، بشروط. يسمح القرار الوزاري المؤرخ في 14 سبتمبر 2026 (الجريدة الرسمية Β\' 5573، الصادر استنادًا إلى القانون 5299/2026) بأنظمة قابلة للتوصيل حتى 800 واط توليدًا و1,000 واط قدرة مركّبة لكل نقطة إمداد للاستهلاك الذاتي، دون مقابل للطاقة المحقونة. ويجيز القرار التركيب بعد نشر DEDDIE للمواصفة، وقد نُش
+- الطاقة الشمسية للشرفات قانونية في اليونان حتى 800 واط دون مقابل للفائض. صدرت قواعد DEDDIE لكن الدوائر المنفذة منذ 2024 تنتظر تعديل المعيار.
+- **نعم. تسمح اليونان بأنظمة الشرفات القابلة للتوصيل حتى 800 واط خرجًا و1,000 واط ألواحًا لكل إمداد للاستهلاك الذاتي. نشرت DEDDIE مواصفة السلامة، لكن الدوائر وفق ELOT 60364 (منذ 2024) لا يمكن استخدامها بعد.** ليست استشارة قانونية أو استشارة سلامة.
+- نعم، بشروط. يسمح القرار الوزاري المؤرخ في 14 سبتمبر 2026 (الجريدة الرسمية Β\' 5573، الصادر استنادًا إلى القانون 5299/2026) بأنظمة قابلة للتوصيل حتى 800 واط توليدًا و1,000 واط قدرة مركّبة لكل نقطة إمداد للاستهلاك الذاتي، دون مقابل للطاقة المحقونة. وفي التوقيت يتعارض القرار مع نفسه: فالمادة الانتقالية
 - الأساس القانوني: القرار الوزاري في الجريدة الرسمية Β\' 5573/14.09.2026 استنادًا إلى القانون 5299/2026 (Α\'/67/05.05.2026)
 - الحدود: عاكس بحد أقصى 800 واط وألواح بحد أقصى 1,000 واط، ونظام واحد لكل إمداد
 - دون عقد توصيل أو تصريح أو رسوم؛ ويلزم إخطار DEDDIE وإقرار مُركِّب ساري (YDE) وإقرار من المُركِّب أو المهندس
@@ -305,7 +314,7 @@
 - الحدود: حتى 800 واط توليدًا و1,000 واط مركّبة لكل إمداد. وتسمح مواصفة DEDDIE بنظام واحد لكل إمداد وتمنع العواكس الأكبر المقيَّدة فقط عند 800 واط.
 - للاستهلاك الذاتي فقط: لا يُدفع للطاقة التي تصل إلى الشبكة ولا تُحتسب مقاصّة. كما يُسمح بالبطاريات المستقلة دون ألواح دون ضخ في الشبكة.
 - دون عقد توصيل أو رسوم، لكن يجب إخطار DEDDIE عبر بوابة رقمية، وحيازة إقرار مُركِّب ساري (YDE)، وإقرار مطابقة من مُركِّب أو مهندس.
-- التركيب مسموح منذ نشر المواصفة (المادة 15 الفقرة 7)؛ وتُخطَر الأنظمة المركّبة قبل البوابة خلال 30 يومًا من إطلاقها.
+- موعد السماح بالتركيب غير واضح: فالمادة 15 الفقرة 7 تجيزه بعد نشر المواصفة (مع الإخطار خلال 30 يومًا من إطلاق البوابة)، لكن المادة 13a تربط التركيب بإطلاق البوابة. اسأل DEDDIE أولًا، أو انتظر البوابة.
 - استثناء مهم: في ظل الإصدار الحالي من ELOT 60364 لا تسمح مواصفة DEDDIE بالتوصيل بدوائر منفذة وفق هذا المعيار (التمديدات منذ يناير 2024).
 - التكلفة: تذكر الصحافة اليونانية أنظمة من نحو 500 يورو، وبعضها يتجاوز 1,000 يورو؛ ولا يظهر في التغطية المراجعة دعم للأنظمة القابلة للتوصيل. هذه الصفحة ليست استشارة قانونية أو استشارة سلامة كهربائية.
 - **القانون 5299/2026 هو القانون العام للطاقة المتجددة (الجريدة الرسمية Α\'/67، 5 مايو 2026)؛ أما قواعد الشرفات فيحددها القرار الوزاري ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958 المنشور في الجريدة الرسمية Β\' 5573 بتاريخ 14 سبتمبر 2026، الذي يحل أيضًا محل قرار الاستهلاك الذاتي لعام 2024.** وقد سرى من تاريخ نشره.
@@ -314,11 +323,12 @@
 - لماذا لا يُدفع للفائض — ولماذا الآن
 - **بموجب القرار لا تُعوَّض الطاقة التي يضخها النظام في الشبكة، لذا تأتي الفائدة من استهلاكها في المنزل وقت إنتاجها.** وتضع الصحافة اليونانية والمتخصصة ذلك في سياق شبكة تقلّص بالفعل إنتاج الشمس لساعات في أيام كثيرة وقت الذروة.
 - **التسجيل إخطار وليس تصريحًا: لا عقد توصيل مع DEDDIE/HEDNO ولا موافقة أخرى ولا رسوم توصيل (رسم 370 يورو يخص الإجراء المنفصل لمنشآت الاستهلاك الذاتي العادية).** عند الشراء يقدّم المشتري للبائع بيانات نقطة الإمداد إن أمكن، وعلى البائع إبلاغ DEDDIE بها. وقبل التركيب يُخطر صاحب الشأن DEDDIE عبر بوابة خا
-- **المواصفة صدرت لكن موعد البوابة لم يصدر.** على DEDDIE أن تعلن بحلول 31 ديسمبر 2026 موعد بدء البوابة. وتجيز المادة 15 الفقرة 7 من القرار التركيب والتشغيل بعد نشر المواصفة، وتُخطَر الأنظمة المركّبة قبل تشغيل البوابة خلال 30 يومًا من بدئها. وتصف بعض التغطية الصحفية البوابة بأنها الخطوة الأخيرة قبل الا
+- **المواصفة صدرت لكن موعد البوابة لم يصدر.** على DEDDIE أن تعلن بحلول 31 ديسمبر 2026 موعد بدء البوابة. وتجيز المادة 15 الفقرة 7 من القرار التركيب والتشغيل بعد نشر المواصفة، وتُخطَر الأنظمة المركّبة قبل تشغيل البوابة خلال 30 يومًا من بدئها. والقرار غير متسق بشأن التوقيت: فالمادة 13a الفقرة 3B تربط بدء
 - **البطاريات المستقلة فئة منفصلة:** يُسمح للأفراد والشركات ببطاريات دون نظام كهروضوئي دون ضخ في الشبكة، مع حساس اتجاه وقياس عن بُعد (المادة 8a من القرار).
 - **نشرت DEDDIE المواصفة الفنية للأنظمة القابلة للتوصيل (الإصدار الأول، أكتوبر 2026).** وتستند أساسًا إلى المعيار الألماني DIN VDE V 0126-95:2025-12 وتشترط: نظامًا واحدًا لكل إمداد؛ وعاكسًا لا يتجاوز 800 واط، لا عاكسًا أكبر مقيَّدًا؛ وألواحًا لا تتجاوز 1,000 واط وجهد دائرة مفتوحة 120 فولت تيارًا مستمر
 - **تمديدات منزلك الكهربائية تحدد إمكانية التوصيل.** يوصَل القابس مباشرة بمقبس Schuko (CEE 7/7) ثابت، دون مقابس متعددة أو وصلات تمديد. وتحتاج الدائرة إلى قاطع تسرب تيار 30 مللي أمبير أو أقل؛ ويُستبدل النوع AC بالنوع A ما لم يحدد صانع العاكس نوعًا آخر، ويجب أن يعمل في الاتجاهين ما لم يشهد صانعه بصلاحيت
-- **التمديدات منذ 2024 عليها الانتظار.** تذكر DEDDIE أن الإصدار الحالي من ELOT 60364 لا يسمح بهذا التوصيل في التمديدات المنفذة وفقه (منذ يناير 2024). وفتحت هيئة التقييس اليونانية ELOT في 30 أكتوبر 2026 تشاورًا عامًا على تعديل ينتهي في 30 ديسمبر 2026. وللتمديدات الأقدم (من 1950 إلى مارس 2006، وELOT HD 
+- **تنبّه DEDDIE أيضًا إلى مخاطر التثبيت والأحمال (القسم 4.2.3).** وتقول إنه ينبغي تجنب التركيب على الشرفات الخشبية وعلى الواجهات المكسوة بالخشب أو المعدن أو الألواح المركّبة (ACM/MCM) أو صفائح الضغط العالي (HPL). وتنصح بعدم تشغيل أحمال كبيرة على الدائرة نفسها، وتذكر أن استبدال قاطع 16 أمبير بآخر 10 أ
+- **الدوائر المنفذة منذ 2024 عليها الانتظار.** تذكر DEDDIE أن الإصدار الحالي من ELOT 60364 لا يسمح بهذا التوصيل في التمديدات المنفذة وفقه (منذ يناير 2024). وفتحت هيئة التقييس اليونانية ELOT في 30 أكتوبر 2026 تشاورًا عامًا على تعديل ينتهي في 30 ديسمبر 2026. وللتمديدات الأقدم (من 1950 إلى مارس 2006، وEL
 - **تذكر الصحافة اليونانية أن سعر المجموعة يبدأ من نحو 500 يورو وبعضها يتجاوز 1,000 يورو؛ ولا يظهر في التغطية المراجعة دعم للأنظمة القابلة للتوصيل.** ذكر موقع NewMoney.gr (15 سبتمبر 2026) هذا النطاق. وفي 18 ديسمبر 2026 عرض متجران إلكترونيان يونانيان مجموعات 800 واط بسعر 480 و695 يورو شاملة ضريبة القيم
 - **تبيع متاجر يونانية مجموعات 800 واط، لكن العرض التجاري لا يثبت مطابقتها لمواصفة DEDDIE.** اطلب إقرار المطابقة CE، ودليل الفصل عند انقطاع الشبكة (EN 62116)، ودرجات IP وتعليمات باليونانية، واطلب من مُركِّب أو مهندس تأكيد المطابقة قبل التوصيل. ولا تقدّر هذه الصفحة فترة الاسترداد؛ أما تخفيض 20–30% الذي
 - هل الطاقة الشمسية للشرفات قانونية في اليونان؟
@@ -332,7 +342,7 @@
 - هل يمكنني كسب المال من الفائض في اليونان؟
 - لا. هذه الأنظمة للاستهلاك الذاتي، ولا يُدفع للطاقة التي تصل إلى الشبكة ولا تُخصم من الفاتورة.
 - متى يمكنني التركيب والتسجيل؟
-- يجيز القرار التركيب بعد نشر مواصفة DEDDIE، وقد نُشرت، إذا كانت تمديداتك مؤهلة. ثم يأتي الإخطار عبر البوابة: على DEDDIE إعلان موعدها بحلول 31 ديسمبر 2026، وتُخطَر الأنظمة المركّبة قبلها خلال 30 يومًا من بدئها.
+- القرار متعارض في هذه النقطة. فالمادة الانتقالية 15 الفقرة 7 تجيز التركيب بعد نشر مواصفة DEDDIE، وقد نُشرت، مع الإخطار خلال 30 يومًا من إطلاق البوابة. أما المادة 13a فتربط التركيب والإخطار بموعد الإطلاق الذي على DEDDIE إعلانه بحلول 31 ديسمبر 2026. اسأل DEDDIE قبل التركيب، أو انتظر البوابة. وفي الحالت
 - هل يمكن إضافة بطارية لنظام الشرفة في اليونان؟
 - نعم، البطارية اختيارية وفق المواصفة: ليثيوم أيون فقط مع نظام إدارة وعلامة CE، ولا تغذي المنزل عند انقطاع الكهرباء. كما يُسمح بالبطاريات المستقلة دون ألواح ودون ضخ في الشبكة.
 - ما قواعد السلامة في اليونان؟
@@ -366,10 +376,10 @@
 - https://gosolar.gr/en/product/plug-amp-play-solar-kit-800w-for-balconies/
 - عرض مجموعة شرفة 800 واط — GoSolar
 - سعر البيع شامل الضريبة، في 18 ديسمبر 2026
-- ギリシャではプラグイン式のバルコニー太陽光が認められています。2026年9月14日の官報Β\' 5573に掲載された閣僚決定が、供給地点ごとに発電800W・設置容量1,000Wまでのプラグイン式システムという区分を設けました。用途は自家消費のみで、系統に流れた電力に対価は支払われません。配電事業者DEDDIE/HEDNOは技術仕様書（第1版、2026年10月）を公表済みです。届出ポータルの開始日はまだ発表されておらず、2024年以降の規格で配線された住宅は当面接続できません。
+- ギリシャではプラグイン式のバルコニー太陽光が認められています。2026年9月14日の官報Β\' 5573に掲載された閣僚決定が、供給地点ごとに発電800W・設置容量1,000Wまでのプラグイン式システムという区分を設けました。用途は自家消費のみで、系統に流れた電力に対価は支払われません。配電事業者DEDDIE/HEDNOは技術仕様書（第1版、2026年10月）を公表済みです。届出ポータルの開始日はまだ発表されておらず、2024年以降の規格で施工された回路には当面接続できません。
 - ギリシャのバルコニー太陽光は800Wまで合法、余剰電力は無償です。DEDDIEの安全仕様は公表済みですが、2024年以降の配線は接続を待つ必要があります。
 - **はい。ギリシャは自家消費向けに、供給地点ごとに出力800W・パネル1,000Wまでのプラグイン式を認めています。DEDDIEは安全仕様を公表しましたが、ELOT 60364（2024年以降）の配線にはまだ接続できません。** 法的・安全上の助言ではありません。
-- はい、条件付きです。2026年9月14日の閣僚決定（官報Β\' 5573、法律5299/2026に基づく）は、供給地点ごとに発電800W・設置容量1,000Wまでのプラグイン式を自家消費用に認め、系統に注入した電力は補償されません。決定はDEDDIEが仕様書を公表した後の設置を認めており、仕様書は公表済みです。ポータル開始前に設置した場合は、開始後30日以内に届け出ます。DEDDIEの仕様書は、ELOT 60364（2024年1月以降）で施工された回路は、現行版の規格では使えないともしています。
+- はい、条件付きです。2026年9月14日の閣僚決定（官報Β\' 5573、法律5299/2026に基づく）は、供給地点ごとに発電800W・設置容量1,000Wまでのプラグイン式を自家消費用に認め、系統に注入した電力は補償されません。時期については決定内に食い違いがあります。経過規定の第15条第7項は仕様書が公表された今の設置を認め、第13a条は設置をポータル開始に結び付けています。設置前にDEDDIEに確認するか、ポータルを待ってください。ポータル開始前に設置した場合は、開始後30日以内に届け出ます。DEDDIEの仕様書は、ELOT 60364（2024年1月以降）で施工された回路は、現行版の
 - 法的根拠：官報Β\' 5573/14.09.2026の閣僚決定（法律5299/2026、Α\'/67/05.05.2026に基づく）
 - 上限：インバーター800W、パネル1,000W、供給地点ごとに1システム
 - 接続契約・許可・接続料は不要。DEDDIEへの届出、有効な施工者宣言（YDE）、施工者または技術者の宣言が必要
@@ -379,7 +389,7 @@
 - 上限は供給地点ごとに発電800W・設置容量1,000W。DEDDIE仕様は1地点1システムとし、800Wに出力制限しただけの大型インバーターは認めません。
 - 自家消費のみ：系統に流れた電力は支払いも相殺もありません。パネルのない単独蓄電池も、系統注入なしで認められます。
 - 接続契約と接続料は不要ですが、デジタルポータルでDEDDIEに届け出て、有効な施工者宣言（YDE）と、施工者または技術者の適合宣言を用意します。
-- 仕様書の公表後は設置が認められます（第15条第7項）。ポータル開始前の設置は開始後30日以内に届け出ます。
+- いつから設置できるかは明確ではありません。第15条第7項は仕様書公表後の設置を認めますが（ポータル開始後30日以内に届出）、第13a条は設置をポータル開始に結び付けています。先にDEDDIEに確認するか、ポータルを待ってください。
 - 重要な例外：現行版ELOT 60364では、同規格で施工された回路（2024年1月以降の配線）への接続をDEDDIE仕様は認めていません。
 - 費用：ギリシャの報道では約500ユーロからで、1,000ユーロ超のものもあります。確認した報道にプラグイン式向け補助金は見当たりません。本ページは法的助言でも電気安全の助言でもありません。
 - **法律5299/2026は広範な再生可能エネルギー法（官報Α\'/67、2026年5月5日）で、バルコニー太陽光の規則は閣僚決定ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958（2026年9月14日の官報Β\' 5573に掲載）で定められ、2024年の自家消費決定も置き換えています。** 公布日に施行されました。
@@ -387,10 +397,11 @@
 - 本ページは官報（Β\' 5573/14.09.2026）とDEDDIE仕様書（第1版、2026年10月）の内容を要約したもの（状況は2026年12月18日のもの）で、法的助言でも電気安全の助言でもありません。公式文書を読み、有資格の電気工事士に依頼してください。
 - **決定により、プラグイン式が系統に注入した電力は補償されないため、利点は発電中に自宅で使うことから生まれます。** ギリシャや専門メディアは、日射の強い時間帯に太陽光の出力が何時間も抑制されている系統の状況を背景に挙げています。
 - **登録は許可ではなく届出です。DEDDIE/HEDNOとの接続契約もその他の承認も接続料も不要です（370ユーロは通常の自家消費設備の別手続きの料金です）。** 購入時、買い手は可能な場合に供給地点の情報を販売者に伝え、販売者はDEDDIEに通知する義務があります。設置前に、Taxisnetでログインする専用ポータルで、本人、施工者または技術者、供給地点、システムの情報をDEDDIEに届け出ます。有効な施工者宣言（YDE）と、DEDDIE仕様を満たすという施工者または有資格技術者の宣言が必要です。
-- **仕様書は公表済みですが、ポータルの開始日は未発表です。** DEDDIEは2026年12月31日までに開始時期を発表しなければなりません。決定第15条第7項は仕様書公表後の設置と運転開始を認め、ポータル稼働前に設置したシステムは開始後30日以内に届け出ます。ポータルを使用前の最後の段階と伝える報道もあるため、不明な場合はDEDDIEに確認してください。DEDDIEは計測データ用の遠隔計測を設置し、抜き取り検査を予定し、接続できない配電線を公表できます。
+- **仕様書は公表済みですが、ポータルの開始日は未発表です。** DEDDIEは2026年12月31日までに開始時期を発表しなければなりません。決定第15条第7項は仕様書公表後の設置と運転開始を認め、ポータル稼働前に設置したシステムは開始後30日以内に届け出ます。ただし時期については決定内に食い違いがあります。第13a条第3B項は設置と届出の開始をポータル開始日に結び付け、設置前の届出を求める一方、経過規定の第15条第7項は仕様書公表後の設置を認めています。設置前にDEDDIEに確認するか、ポータルの開始を待ってください。DEDDIEは計測データ用の遠隔計測を設置し、抜き取り検査を予定し、接続で
 - **単独蓄電池は別の区分です。** 太陽光のない蓄電池は個人と企業に認められ、系統への注入はできず、方向センサーと遠隔計測で管理します（決定第8a条）。
 - **DEDDIEはプラグイン式システムの技術仕様書（第1版、2026年10月）を公表しました。** 主にドイツ規格DIN VDE V 0126-95:2025-12に基づき、次を求めています。供給地点ごとに1システム、インバーターは最大800W（大型機を制限したものは不可）、パネルは最大1,000Wで開放電圧は直流120V以下、システム部品はIP55以上でプラグはIP44以上、ギリシャ語の説明書。結束バンド、ロープ、テープ、ゴムひも、ベルトだけに頼る固定は認められません。蓄電池は任意で、管理システム付きのリチウムイオンに限り、停電時に住宅へ給電してはなりません。
-- **接続できるかは住宅の配線で決まります。** プラグは固定のSchuko（CEE 7/7）コンセントに直接差し込み、タップや延長コードは使えません。回路には30mA以下の漏電遮断器が必要で、インバーターのメーカーが別の型を指定しない限りAC型はA型に交換し、メーカーが適合を証明しない限り双方向で動作するものが必要です。古いコンセントは交換が必要な場合があります。点検と工事は有資格の電気工事士が行い、設備が変わる場合は新しい施工者宣言を提出します。
+- **接続できるかは住宅の配線で決まります。** プラグは固定のSchuko（CEE 7/7）コンセントに直接差し込み、タップや延長コードは使えません。回路には30mA以下の漏電遮断器が必要で、インバーターのメーカーが別の型を指定しない限りAC型はA型に交換し、メーカーが適合を証明しない限り双方向で動作するものが必要です。古いコンセントは交換が必要な場合があります。点検と工事は有資格の電気工事士が行い、設備が変わる場合は新しい施工者宣言を提出します。別の箇所（4.6節）には、ACケーブルを延長する必要がある場合は、屋外対応（IP44以上）で適切な太さの、切れ目のない1本のケーブルを使うとあります
+- **DEDDIEは設置場所と負荷のリスクも指摘しています（4.2.3節）。** 木製バルコニーや、木材、金属、複合パネル（ACM/MCM）、高圧ラミネート（HPL）で仕上げた外壁への設置は避けるべきとしています。同じ回路で大きな負荷を使わないよう勧め、16Aの遮断器を10Aに交換することを適切な対策に挙げています。交換は有資格の電気工事士が行い、新しい施工者宣言（YDE）を提出します。
 - **2024年以降の配線は待つ必要があります。** DEDDIEは、現行版ELOT 60364ではこの規格で施工した設備（2024年1月以降）への接続は認められないとしています。ギリシャの規格団体ELOTは2026年10月30日に改正案の意見公募を開始し、12月30日に締め切ります。古い設備（1950年〜2006年3月、およびELOT HD 384の2023年12月まで）には別の条件があります。販売店がプラグアンドプレイと呼んでも、これらの規則を満たす証明にはなりません。本項は要約であり、法的助言でも電気安全の助言でもありません。
 - **ギリシャの報道ではプラグイン式は約500ユーロからで、1,000ユーロを超えるものもあり、確認した報道にプラグイン式向け補助金は見当たりません。** NewMoney.gr（2026年9月15日）がこの価格帯を示しました。2026年12月18日時点で、ギリシャの通販2店が800Wキットを税込480ユーロと695ユーロで掲載していました。pv magazineの報道にある唯一の補助額は4億7600万ユーロの島嶼脱炭素基金で、バルコニーキットではなく島の自家消費事業向けです。
 - **ギリシャの販売店は800Wキットを販売していますが、掲載だけではDEDDIE仕様への適合は分かりません。** CE適合宣言、系統停電時の遮断の証拠（EN 62116）、IP等級、ギリシャ語の説明書を販売者に求め、接続前に施工者か技術者に適合を確認してもらってください。本ページは回収期間を試算しません。省庁が挙げた20〜30%削減は上で扱っています。
@@ -399,7 +410,7 @@
 - 供給地点ごとに発電800W・設置容量1,000Wまでです。DEDDIE仕様は1地点1システムとし、800Wに制限しただけの大型インバーターは認めません。
 - 許可ではなく届出で、接続契約も接続料も不要です。可能なら供給地点を販売者に伝え、DEDDIEのポータル（Taxisnetログイン）で施工者宣言と適合宣言を添えて届け出ます。ポータル開始日は未発表です。
 - いいえ。自家消費用のため、系統に流れた電力は支払われず、料金からも差し引かれません。
-- 配線が適合すれば、仕様書の公表により設置は認められています。登録はその後ポータルで行います。DEDDIEは2026年12月31日までに開始日を発表し、先に設置した場合は開始後30日以内に届け出ます。
+- この点は決定内で食い違っています。経過規定の第15条第7項は、DEDDIEの仕様書公表後（公表済み）の設置を認め、ポータル開始後30日以内の届出を求めます。第13a条は設置と届出をポータル開始日に結び付けており、DEDDIEはその日を2026年12月31日までに発表しなければなりません。設置前にDEDDIEに確認するか、ポータルを待ってください。いずれの場合も配線が適合している必要があります。
 - はい。仕様書では任意で、管理システム付きのCEマークのリチウムイオンに限り、停電時に住宅へ給電できません。パネルなしの単独蓄電池も系統注入なしで認められます。
 - DEDDIE仕様は、延長コードやタップを使わない固定Schukoコンセントへの直接接続、30mA以下の漏電遮断器、インバーター800W・パネル1,000Wまで、部品IP55とプラグIP44、確実な固定、ギリシャ語の説明書などを求めます。回路は有資格の電気工事士に確認してもらってください。
 - NewMoney.grは約500ユーロから、1,000ユーロ超もあると伝えました。2026年12月18日には通販2店が800Wキットを税込480ユーロと695ユーロで掲載していました。確認した報道に補助金は見当たりません。
@@ -425,10 +436,10 @@
 - 2026年12月18日の税込販売価格（ギリシャ語）
 - https://gosolar.gr/en/product/plug-amp-play-solar-kit-800w-for-balconies/
 - 800Wバルコニーキットの掲載 — GoSolar
-- 그리스는 플러그인 발코니 태양광을 허용합니다. 2026년 9월 14일 관보 Β\' 5573에 게재된 장관령이 공급 지점당 발전 800W, 설치 용량 1,000W 이하의 플러그인 시스템 범주를 신설했으며 자가소비 전용입니다. 계통으로 흘러간 전력에는 대가가 지급되지 않습니다. 배전망 운영자 DEDDIE/HEDNO는 기술 사양서(초판, 2026년 10월)를 공개했습니다. 신고 포털의 시작일은 아직 발표되지 않았으며, 2024년부터 적용되는 규격으로 배선된 주택은 현재 연결할 수 없습니다.
-- 그리스 발코니 태양광은 800W까지 합법이며 잉여 전력은 무상입니다. DEDDIE 안전 사양은 공개됐지만 2024년 이후 배선 주택은 아직 연결을 기다려야 합니다.
+- 그리스는 플러그인 발코니 태양광을 허용합니다. 2026년 9월 14일 관보 Β\' 5573에 게재된 장관령이 공급 지점당 발전 800W, 설치 용량 1,000W 이하의 플러그인 시스템 범주를 신설했으며 자가소비 전용입니다. 계통으로 흘러간 전력에는 대가가 지급되지 않습니다. 배전망 운영자 DEDDIE/HEDNO는 기술 사양서(초판, 2026년 10월)를 공개했습니다. 신고 포털의 시작일은 아직 발표되지 않았으며, 2024년부터 적용되는 규격으로 배선된 회로에는 현재 연결할 수 없습니다.
+- 그리스 발코니 태양광은 800W까지 합법이며 잉여 전력은 무상입니다. DEDDIE 안전 사양은 공개됐지만 2024년 이후 배선 회로는 아직 연결을 기다려야 합니다.
 - **네. 그리스는 공급 지점당 출력 800W, 패널 1,000W 이하의 플러그인 발코니 태양광을 자가소비용으로 허용합니다. DEDDIE가 안전 사양을 공개했지만 ELOT 60364(2024년 이후) 배선에는 아직 연결할 수 없습니다.** 법률·안전 자문이 아닙니다.
-- 네, 조건부입니다. 2026년 9월 14일 장관령(관보 Β\' 5573, 법률 5299/2026에 근거)은 공급 지점당 발전 800W, 설치 용량 1,000W 이하의 플러그인 시스템을 자가소비용으로 허용하며 계통에 주입한 전력은 보상하지 않습니다. 장관령은 DEDDIE가 사양서를 게시한 이후의 설치를 허용하며 사양서는 이미 게시되었습니다. 포털 시작 전에 설치한 시스템은 시작일로부터 30일 이내에 신고해야 합니다. DEDDIE 사양서는 ELOT 60364로 시공한 회로(2024년 1월 이후)는 현행판 규격에서는 사용할 수 없다고도 
+- 네, 조건부입니다. 2026년 9월 14일 장관령(관보 Β\' 5573, 법률 5299/2026에 근거)은 공급 지점당 발전 800W, 설치 용량 1,000W 이하의 플러그인 시스템을 자가소비용으로 허용하며 계통에 주입한 전력은 보상하지 않습니다. 시기에 관해서는 장관령이 서로 어긋납니다. 경과 규정인 제15조 제7항은 사양서가 게시된 지금 설치를 허용하지만, 제13a조는 설치를 포털 시작에 연결합니다. 설치 전에 DEDDIE에 문의하거나 포털을 기다리십시오. 포털 시작 전에 설치한 시스템은 시작일로부터 30일 이내에 신고해야 합니
 - 법적 근거: 관보 Β\' 5573/14.09.2026의 장관령(법률 5299/2026, Α\'/67/05.05.2026에 근거)
 - 한도: 인버터 800W, 패널 1,000W 이하, 공급 지점당 한 세트
 - 접속 계약·허가·접속료 불필요. DEDDIE 신고, 유효한 설치자 선언(YDE), 설치자 또는 엔지니어의 선언 필요
@@ -438,7 +449,7 @@
 - 한도는 공급 지점당 발전 800W, 설치 용량 1,000W입니다. DEDDIE 사양은 지점당 한 세트만 허용하고 800W로 제한만 건 더 큰 인버터는 금지합니다.
 - 자가소비 전용: 계통으로 흘러간 전력은 지급도 상계도 없습니다. 패널 없는 단독 배터리도 계통 주입 없이 허용됩니다.
 - 접속 계약과 접속료는 없지만, 디지털 포털로 DEDDIE에 신고하고 유효한 설치자 선언(YDE)과 설치자 또는 엔지니어의 적합 선언을 갖춰야 합니다.
-- 사양서가 게시된 후 설치가 허용됩니다(제15조 제7항). 포털 시작 전 설치분은 시작 후 30일 이내에 신고합니다.
+- 언제부터 설치할 수 있는지는 분명하지 않습니다. 제15조 제7항은 사양서 게시 후 설치를 허용하지만(포털 시작 후 30일 이내 신고), 제13a조는 설치를 포털 시작에 연결합니다. 먼저 DEDDIE에 문의하거나 포털을 기다리십시오.
 - 중요한 예외: 현행판 ELOT 60364에서는 해당 규격으로 시공한 회로(2024년 1월 이후 배선)에 연결하는 것을 DEDDIE 사양이 허용하지 않습니다.
 - 비용: 그리스 언론은 약 500유로부터, 일부는 1,000유로를 넘는다고 전합니다. 검토한 보도에서 플러그인 키트 보조금은 확인되지 않습니다. 이 페이지는 법률 자문이나 전기 안전 자문이 아닙니다.
 - **법률 5299/2026은 광범위한 재생에너지 법(관보 Α\'/67, 2026년 5월 5일)이며, 발코니 태양광 규정은 2026년 9월 14일 관보 Β\' 5573에 게재된 장관령 ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958이 정하고 2024년 자가소비 결정도 대체합니다.** 게재와 동시에 시행되었습니다.
@@ -446,10 +457,11 @@
 - 이 페이지는 관보(Β\' 5573/14.09.2026)와 DEDDIE 사양서(초판, 2026년 10월)의 요약입니다(2026년 12월 18일 현재). 법률 자문이나 전기 안전 자문이 아닙니다. 공식 문서를 확인하고 자격 있는 전기 기술자에게 맡기십시오.
 - **장관령에 따라 플러그인 시스템이 계통에 주입한 전력은 보상되지 않으므로, 이득은 발전 중에 집에서 직접 쓰는 데서 나옵니다.** 그리스 언론과 업계 매체는 일사량이 많은 시간대에 태양광 출력이 여러 날 몇 시간씩 제한되는 계통 상황을 배경으로 듭니다.
 - **등록은 허가가 아니라 신고입니다. DEDDIE/HEDNO와의 접속 계약, 다른 승인, 접속료가 모두 필요 없습니다(370유로는 일반 자가소비 설비의 별도 절차에 해당합니다).** 구매할 때 가능하면 공급 지점 정보를 판매자에게 알리고, 판매자는 DEDDIE에 통지해야 합니다. 설치 전에 Taxisnet으로 로그인하는 전용 포털에서 본인, 설치자 또는 엔지니어, 공급 지점, 시스템 정보를 DEDDIE에 신고합니다. 유효한 설치자 선언(YDE)과 DEDDIE 사양을 충족한다는 설치자 또는 자격 있는 엔지니어의 선언이 필요합니다.
-- **사양서는 나왔지만 포털 날짜는 아직입니다.** DEDDIE는 2026년 12월 31일까지 포털 시작 시점을 발표해야 합니다. 장관령 제15조 제7항은 사양서 게시 후 설치와 가동을 허용하며, 포털 운영 전에 설치한 시스템은 시작 후 30일 이내에 신고합니다. 일부 보도는 포털을 사용 전 마지막 단계로 설명하므로 불확실하면 DEDDIE에 확인하십시오. DEDDIE는 계량 데이터용 원격 측정 장치를 설치하고 표본 점검을 계획하며, 연결이 허용되지 않는 선로를 공지할 수 있습니다.
+- **사양서는 나왔지만 포털 날짜는 아직입니다.** DEDDIE는 2026년 12월 31일까지 포털 시작 시점을 발표해야 합니다. 장관령 제15조 제7항은 사양서 게시 후 설치와 가동을 허용하며, 포털 운영 전에 설치한 시스템은 시작 후 30일 이내에 신고합니다. 다만 시기에 관해서는 장관령 내부가 엇갈립니다. 제13a조 3B항은 설치와 신고의 시작을 포털 시작일에 연결하고 설치 전 신고를 요구하는 반면, 경과 규정인 제15조 제7항은 사양서 게시 후 설치를 허용합니다. 설치 전에 DEDDIE에 문의하거나 포털 시작을 기다리십시오. 
 - **단독 배터리는 별도 범주입니다.** 태양광 없는 배터리는 개인과 기업에 허용되며 계통 주입은 불가하고 방향 센서와 원격 측정으로 관리합니다(장관령 제8a조).
 - **DEDDIE는 플러그인 시스템의 기술 사양서(초판, 2026년 10월)를 공개했습니다.** 주로 독일 표준 DIN VDE V 0126-95:2025-12를 바탕으로 다음을 요구합니다. 공급 지점당 한 세트, 인버터 최대 800W(출력을 제한한 더 큰 제품은 불가), 패널 최대 1,000W 및 직류 개방 전압 120V 이하, 시스템 부품 IP55 이상과 플러그 IP44 이상, 그리스어 설명서. 케이블 타이, 로프, 테이프, 고무줄, 벨트에만 의존하는 고정은 허용되지 않습니다. 배터리는 선택 사항이며 관리 시스템이 있는 리튬이온이어
-- **연결 가능 여부는 주택 배선에 달려 있습니다.** 플러그는 고정 Schuko(CEE 7/7) 콘센트에 직접 꽂아야 하며 멀티탭과 연장선은 금지됩니다. 회로에는 30mA 이하의 누전차단기가 필요합니다. 인버터 제조사가 다른 형식을 지정하지 않는 한 AC형은 A형으로 교체하고, 제조사가 적합성을 인증하지 않는 한 양방향으로 작동해야 합니다. 오래된 콘센트는 교체가 필요할 수 있습니다. 점검과 공사는 자격 있는 전기 기술자의 일이며 설비가 바뀌면 새 설치자 선언을 제출합니다.
+- **연결 가능 여부는 주택 배선에 달려 있습니다.** 플러그는 고정 Schuko(CEE 7/7) 콘센트에 직접 꽂아야 하며 멀티탭과 연장선은 금지됩니다. 회로에는 30mA 이하의 누전차단기가 필요합니다. 인버터 제조사가 다른 형식을 지정하지 않는 한 AC형은 A형으로 교체하고, 제조사가 적합성을 인증하지 않는 한 양방향으로 작동해야 합니다. 오래된 콘센트는 교체가 필요할 수 있습니다. 점검과 공사는 자격 있는 전기 기술자의 일이며 설비가 바뀌면 새 설치자 선언을 제출합니다. 다른 대목(4.6절)은 AC 케이블을 연장해야 하면 실외용
+- **DEDDIE는 설치 위치와 부하 위험도 지적합니다(4.2.3절).** 목재 발코니와 목재, 금속, 복합 패널(ACM/MCM), 고압 라미네이트(HPL)로 마감한 외벽에는 설치를 피해야 한다고 합니다. 같은 회로에 큰 부하를 걸지 말 것을 권하고, 16A 차단기를 10A로 바꾸는 것을 적절한 방법으로 듭니다. 교체는 자격 있는 전기 기술자가 하고 새 설치자 선언(YDE)을 제출합니다.
 - **2024년 이후 배선은 기다려야 합니다.** DEDDIE는 현행판 ELOT 60364가 이 규격으로 시공한 설비(2024년 1월 이후)에서는 이 연결을 허용하지 않는다고 밝힙니다. 그리스 표준화 기구 ELOT는 2026년 10월 30일 개정안 의견 수렴을 시작했고 12월 30일에 마감합니다. 이전 설비(1950년~2006년 3월, ELOT HD 384는 2023년 12월까지)에는 별도 조건이 있습니다. 판매점이 플러그 앤 플레이라고 해도 이 규정을 충족한다는 증거는 아닙니다. 이 내용은 요약이며 법률 자문이나 전기 안전 자문이 
 - **그리스 언론은 플러그인 키트가 약 500유로부터이며 일부는 1,000유로를 넘는다고 전하고, 검토한 보도에서 보조금은 확인되지 않습니다.** NewMoney.gr(2026년 9월 15일)이 이 범위를 제시했습니다. 2026년 12월 18일 그리스 온라인 상점 두 곳은 800W 키트를 부가세 포함 480유로와 695유로에 게시했습니다. pv magazine 보도의 유일한 지원 금액은 4억 7,600만 유로의 도서 탈탄소 기금으로, 발코니 키트가 아닌 섬의 자가소비 사업용입니다.
 - **그리스 상점은 800W 키트를 판매하지만 상품 게시만으로는 DEDDIE 사양 충족을 알 수 없습니다.** CE 적합성 선언, 정전 시 분리 기능 증빙(EN 62116), IP 등급, 그리스어 설명서를 요청하고 연결 전에 설치자나 엔지니어에게 적합 여부를 확인받으십시오. 이 페이지는 투자 회수 기간을 추정하지 않으며, 부처가 언급한 20~30% 절감은 위에서 다룹니다.
@@ -457,8 +469,10 @@
 - 장관령은 플러그인 시스템이 주입한 전력을 보상하지 않는다고 정합니다. 언론은 피크 시간에 이미 태양광을 제한하는 계통과 연결지으며, 업계 관계자들은 계통 부담을 경고했습니다.
 - 공급 지점당 발전 800W, 설치 용량 1,000W까지입니다. DEDDIE 사양은 지점당 한 세트만 허용하며 800W로 제한한 더 큰 인버터는 인정하지 않습니다.
 - 허가가 아닌 신고이며 접속 계약과 접속료가 없습니다. 가능하면 판매자에게 공급 지점을 알리고 DEDDIE 포털(Taxisnet 로그인)에서 설치자 선언과 적합 선언을 첨부해 신고합니다. 포털 시작일은 미발표입니다.
+- 그리스에서 잉여 전력으로 수익을 낼 수 있나요?
 - 아니요. 자가소비용이므로 계통으로 흘러간 전력은 지급되지 않고 요금에서 차감되지도 않습니다.
-- 배선이 적합하면 사양서가 게시되었으므로 설치가 허용됩니다. 등록은 이후 포털에서 합니다. DEDDIE는 2026년 12월 31일까지 시작일을 발표해야 하며, 그전 설치분은 시작 후 30일 이내에 신고합니다.
+- 그리스에서는 언제 설치하고 등록할 수 있나요?
+- 이 점은 장관령 내부가 엇갈립니다. 경과 규정인 제15조 제7항은 DEDDIE 사양서 게시(이미 완료) 후 설치를 허용하고 포털 시작 후 30일 이내 신고를 요구합니다. 제13a조는 설치와 신고를 포털 시작일에 연결하며, DEDDIE는 그 날짜를 2026년 12월 31일까지 발표해야 합니다. 설치 전에 DEDDIE에 문의하거나 포털을 기다리십시오. 어느 경우든 배선이 적합해야 합니다.
 - 네. 사양상 선택 사항이며 관리 시스템과 CE 마크가 있는 리튬이온만 가능하고 정전 시 주택에 공급할 수 없습니다. 패널 없는 단독 배터리도 계통 주입 없이 허용됩니다.
 - DEDDIE 사양은 연장선이나 멀티탭 없이 고정 Schuko 콘센트 직접 연결, 30mA 이하 누전차단기, 인버터 800W·패널 1,000W 이하, 부품 IP55와 플러그 IP44, 견고한 고정, 그리스어 설명서 등을 요구합니다. 회로는 자격 있는 전기 기술자에게 점검받으십시오.
 - NewMoney.gr은 약 500유로부터, 일부는 1,000유로 이상이라고 전했습니다. 2026년 12월 18일에는 그리스 상점 두 곳이 800W 키트를 부가세 포함 480유로와 695유로에 게시했습니다. 검토한 보도에서 보조금은 확인되지 않습니다.
@@ -485,9 +499,9 @@
 - https://gosolar.gr/en/product/plug-amp-play-solar-kit-800w-for-balconies/
 - 2026년 12월 18일의 부가세 포함 판매가
 - A Grécia permite a energia solar de varanda plug-in: uma decisão ministerial publicada no Diário Oficial Β\' 5573 em 14 de setembro de 2026 cria uma categoria para equipamentos de até 800 W de geração e 1.000 W instalados por ponto de fornecimento, só para autoconsumo. A energia que chega à rede não
-- Solar de varanda na Grécia: legal até 800 W, excedente não pago. Já há regras da DEDDIE, mas instalações a partir de 2024 ainda precisam esperar.
-- **Sim. A Grécia permite solar de varanda plug-in de até 800 W de saída e 1.000 W de painéis por fornecimento, para autoconsumo. A DEDDIE já publicou as regras de segurança, mas instalações segundo ELOT 60364 (a partir de 2024) ainda não podem conectá-lo.** Não é orientação jurídica nem de segurança.
-- Sim, com condições. A decisão ministerial de 14 de setembro de 2026 (Diário Oficial Β\' 5573, com base na Lei 5299/2026) permite kits plug-in de até 800 W de geração e 1.000 W instalados por fornecimento, para autoconsumo; a energia injetada não é paga. A decisão permite instalar depois que a DEDDIE
+- Solar de varanda na Grécia: legal até 800 W, excedente não pago. Já há regras da DEDDIE, mas circuitos feitos a partir de 2024 ainda precisam esperar.
+- **Sim. A Grécia permite solar de varanda plug-in até 800 W de saída e 1.000 W de painéis por fornecimento, para autoconsumo. A DEDDIE publicou as regras de segurança, mas circuitos ELOT 60364 (desde 2024) precisam esperar.** Não é orientação jurídica nem de segurança.
+- Sim, com condições. A decisão ministerial de 14 de setembro de 2026 (Diário Oficial Β\' 5573, com base na Lei 5299/2026) permite kits plug-in de até 800 W de geração e 1.000 W instalados por fornecimento, para autoconsumo; a energia injetada não é paga. Quanto ao momento, a decisão se contradiz: o a
 - Base legal: decisão ministerial no Diário Oficial Β\' 5573/14.09.2026, com base na Lei 5299/2026 (Α\'/67/05.05.2026)
 - Limites: até 800 W de inversor e 1.000 W de painéis, um kit plug-in por fornecimento
 - Sem contrato de conexão, licença nem taxa; exigem-se notificação à DEDDIE, declaração de instalador válida (YDE) e declaração do instalador ou engenheiro
@@ -499,7 +513,7 @@
 - Limites: até 800 W de geração e 1.000 W instalados por fornecimento. A especificação da DEDDIE admite um kit por fornecimento e proíbe inversores maiores apenas limitados a 800 W.
 - Só autoconsumo: a energia que chega à rede não é paga nem compensada. Baterias independentes sem painéis também são permitidas, sem injeção na rede.
 - Sem contrato nem taxa de conexão, mas é preciso notificar a DEDDIE por um portal digital, ter a declaração de instalador válida (YDE) e a declaração de conformidade do instalador ou engenheiro.
-- A instalação é permitida desde a publicação da especificação (artigo 15, parágrafo 7); kits anteriores ao portal são notificados em até 30 dias após o início dele.
+- Não está claro a partir de quando se pode instalar: o artigo 15, parágrafo 7, permite desde a publicação da especificação (notificando em até 30 dias após o início do portal), mas o artigo 13a vincula a instalação a esse início. Consulte primeiro a DEDDIE ou aguarde o portal.
 - Exceção importante: com a edição atual da ELOT 60364, a especificação da DEDDIE não permite conectar a circuitos feitos segundo essa norma (instalações a partir de janeiro de 2024).
 - Custo: a imprensa grega cita kits a partir de cerca de € 500, alguns acima de € 1.000; não aparece subsídio para kits plug-in na cobertura analisada. Esta página não é orientação jurídica nem de segurança elétrica.
 - **A Lei 5299/2026 é a lei geral de energias renováveis (Diário Oficial Α\'/67, 5 de maio de 2026); as regras do solar de varanda estão na decisão ministerial ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958, publicada no Diário Oficial Β\' 5573 em 14 de setembro de 2026, que também substitui a decisão de autoconsumo de 2024
@@ -513,7 +527,8 @@
 - Regras de segurança da DEDDIE
 - **A DEDDIE publicou a especificação técnica para kits plug-in (primeira edição, outubro de 2026).** Ela se baseia principalmente na norma alemã DIN VDE V 0126-95:2025-12 e exige: um kit por fornecimento; inversor de no máximo 800 W, não um maior limitado; painéis de no máximo 1.000 W e 120 V em circ
 - **A sua instalação elétrica decide se pode conectar.** O plugue vai direto em tomada Schuko (CEE 7/7) fixa, sem benjamins nem extensões. O circuito precisa de um dispositivo DR de 30 mA ou menos; um do tipo AC é trocado por tipo A, salvo se o fabricante do inversor indicar outro, e deve funcionar no
-- **Instalações a partir de 2024 precisam esperar.** A DEDDIE informa que a edição atual da ELOT 60364 não permite essa conexão em instalações feitas segundo ela (a partir de janeiro de 2024). A ELOT, órgão grego de normalização, abriu em 30 de outubro de 2026 uma consulta pública sobre uma alteração,
+- **A DEDDIE também aponta riscos de fixação e de carga (seção 4.2.3).** Segundo ela, devem ser evitadas instalações em varandas de madeira e em fachadas revestidas de madeira, metal, painéis compostos (ACM/MCM) ou laminado de alta pressão (HPL). A DEDDIE desaconselha cargas grandes no mesmo circuito 
+- **Circuitos feitos a partir de 2024 precisam esperar.** A DEDDIE informa que a edição atual da ELOT 60364 não permite essa conexão em instalações feitas segundo ela (a partir de janeiro de 2024). A ELOT, órgão grego de normalização, abriu em 30 de outubro de 2026 uma consulta pública sobre uma alter
 - **A imprensa grega situa um kit plug-in a partir de cerca de € 500, alguns acima de € 1.000; não aparece subsídio para kits plug-in na cobertura analisada.** A NewMoney.gr (15 de setembro de 2026) citou essa faixa. Em 18 de dezembro de 2026, duas lojas online gregas anunciavam kits de 800 W por € 48
 - **Lojas gregas vendem kits de 800 W, mas um anúncio não prova que atendem à especificação da DEDDIE.** Peça a declaração CE de conformidade, a prova de desligamento em falta de rede (EN 62116), os graus IP e manual em grego, e peça a um instalador ou engenheiro que confirme a conformidade antes de c
 - Sim, com condições. A decisão do Diário Oficial Β\' 5573 de 14 de setembro de 2026 permite kits de até 800 W de geração e 1.000 W instalados por fornecimento, para autoconsumo. Segundo a DEDDIE, circuitos feitos segundo a ELOT 60364 (a partir de 2024) não podem ser usados com a edição atual da norma
@@ -526,7 +541,7 @@
 - Posso ganhar dinheiro com o excedente na Grécia?
 - Não. Esses kits são para autoconsumo; a energia que chega à rede não é paga nem abatida da conta.
 - Quando posso instalar e registrar?
-- A decisão permite instalar quando a especificação da DEDDIE estiver publicada, o que já ocorreu, se a sua fiação for adequada. Depois vem a notificação no portal: a DEDDIE deve anunciar o início até 31 de dezembro de 2026, e kits anteriores são notificados em até 30 dias.
+- A decisão se contradiz nesse ponto. O artigo transitório 15, parágrafo 7, permite instalar após a publicação da especificação da DEDDIE, o que já ocorreu, com notificação em até 30 dias após o início do portal. O artigo 13a vincula instalação e notificação a essa data de início, que a DEDDIE deve an
 - Posso adicionar uma bateria a um kit na Grécia?
 - Sim, pela especificação a bateria é opcional: apenas íons de lítio com sistema de gestão e marcação CE, sem alimentar a casa em um apagão. Baterias independentes sem painéis também são permitidas, sem injeção na rede.
 - Quais regras de segurança valem na Grécia?
@@ -560,10 +575,10 @@
 - https://gosolar.gr/en/product/plug-amp-play-solar-kit-800w-for-balconies/
 - Anúncio de kit de varanda de 800 W — GoSolar
 - Preço de venda com IVA em 18 de dezembro de 2026
-- 希腊允许插电式阳台光伏：2026年9月14日刊登于政府公报Β\' 5573的部长级决定设立了一个类别，每个供电点发电功率最高800瓦、装机容量最高1,000瓦，仅限自发自用。流入电网的电量不予付费。配电网运营商DEDDIE/HEDNO已发布技术规范（第一版，2026年10月）。申报门户的启用日期尚未公布，按2024年起适用标准布线的住宅目前还不能接入。
-- 希腊阳台光伏合法：最高800瓦，余电不付费。DEDDIE安全规范已发布，但2024年起按新标准布线的住宅暂时还不能接入电网，本页说明现行要求。
-- **是的。希腊允许插电式阳台光伏，每个供电点输出最高800瓦、组件最高1,000瓦，仅限自用。DEDDIE已发布安全规范，但按ELOT 60364布线（2024年起）的住宅暂时还不能接入。** 本页不是法律或安全建议。
-- 是的，但有条件。2026年9月14日的部长级决定（政府公报Β\' 5573，依据第5299/2026号法律发布）允许每个供电点发电功率最高800瓦、装机容量最高1,000瓦的插电式系统用于自用，注入电网的电量不予补偿。决定规定在DEDDIE发布规范后即可安装，而规范已经发布。在门户启用前安装的系统须在启用后30天内申报。DEDDIE的规范还指出，在ELOT 60364现行版本下，不得使用按该标准施工的回路（2024年1月起）。
+- 希腊允许插电式阳台光伏：2026年9月14日刊登于政府公报Β\' 5573的部长级决定设立了一个类别，每个供电点发电功率最高800瓦、装机容量最高1,000瓦，仅限自发自用。流入电网的电量不予付费。配电网运营商DEDDIE/HEDNO已发布技术规范（第一版，2026年10月）。申报门户的启用日期尚未公布，按2024年起适用标准布线的回路目前还不能接入。
+- 希腊阳台光伏合法：最高800瓦，余电不付费。DEDDIE安全规范已发布，但2024年起按新标准布线的回路暂时还不能接入电网，本页说明现行要求。
+- **是的。希腊允许插电式阳台光伏，每个供电点输出最高800瓦、组件最高1,000瓦，仅限自用。DEDDIE已发布安全规范，但按ELOT 60364布线（2024年起）的回路暂时还不能接入。** 本页不是法律或安全建议。
+- 是的，但有条件。2026年9月14日的部长级决定（政府公报Β\' 5573，依据第5299/2026号法律发布）允许每个供电点发电功率最高800瓦、装机容量最高1,000瓦的插电式系统用于自用，注入电网的电量不予补偿。在安装时间上，该决定自相矛盾：过渡性的第15条第7款允许在规范已发布的现在安装，而第13a条将安装与门户启用挂钩。安装前请向DEDDIE确认，或等门户启用。在门户启用前安装的系统须在启用后30天内申报。DEDDIE的规范还指出，在ELOT 60364现行版本下，不得使用按该标准施工的回路（2024年1月起）。
 - 法律依据：政府公报Β\' 5573/14.09.2026的部长级决定，依据第5299/2026号法律（Α\'/67/05.05.2026）
 - 上限：逆变器最高800瓦、组件最高1,000瓦，每个供电点一套
 - 无需并网合同、许可或并网费；须向DEDDIE申报，持有有效的安装人员声明（YDE）以及安装人员或工程师的声明
@@ -573,7 +588,7 @@
 - 上限：每个供电点发电800瓦、装机1,000瓦。DEDDIE规范只允许每个供电点一套，并禁止仅靠限功率到800瓦的更大逆变器。
 - 仅限自用：流入电网的电量既不付费也不抵扣电费。不带组件的独立电池也允许安装，但不得向电网注入。
 - 没有并网合同和并网费，但须通过数字门户向DEDDIE申报，持有有效的安装人员声明（YDE）以及安装人员或工程师的合规声明。
-- 规范发布后即允许安装（第15条第7款）；门户启用前安装的系统在启用后30天内申报。
+- 何时可以安装并不明确：第15条第7款允许在规范发布后安装（门户启用后30天内申报），但第13a条将安装与门户启用挂钩。请先向DEDDIE确认，或等门户启用。
 - 重要例外：在ELOT 60364现行版本下，DEDDIE规范不允许接入按该标准施工的回路（2024年1月起的布线）。
 - 费用：希腊媒体称套件约500欧元起，部分超过1,000欧元；在所查阅的报道中未见针对插电式套件的补贴。本页不是法律或电气安全建议。
 - **第5299/2026号法律是涵盖面广的可再生能源法（政府公报Α\'/67，2026年5月5日）；阳台光伏规则由部长级决定ΥΠΕΝ/ΔΑΠΕΕΚ/102876/1958确定，该决定于2026年9月14日刊登于政府公报Β\' 5573，并取代2024年的自发自用决定。** 自公布之日起生效。
@@ -581,19 +596,20 @@
 - 本页概述政府公报（Β\' 5573/14.09.2026）和DEDDIE规范（第一版，2026年10月），内容反映2026年12月18日的情况。本页不是法律或电气安全建议。请阅读官方文本并聘请持证电工。
 - **根据该决定，插电式系统注入电网的电量不予补偿，因此收益来自发电时在家中直接使用。** 希腊媒体和行业媒体将此放在电网背景下：在日照最强的时段，太阳能出力在许多日子里已被限发数小时。
 - **登记是申报而非许可：无需与DEDDIE/HEDNO签订并网合同，无需其他批准，也没有并网费（370欧元属于常规自发自用设施的另一套程序）。** 购买时，买方在可能的情况下向卖方提供供电点信息，卖方须告知DEDDIE。安装前，当事人通过使用Taxisnet登录的专用门户向DEDDIE申报个人、安装人员或工程师、供电点和系统信息。须有有效的安装人员声明（YDE），以及安装人员或合格工程师关于符合DEDDIE规范的声明。
-- **规范已出，门户日期未定。** DEDDIE须在2026年12月31日前公布门户启用时间。决定第15条第7款允许在规范发布后安装和投运，门户运行前安装的系统须在启用后30天内申报。部分报道把门户说成使用前的最后一步，如有疑问请向DEDDIE确认。DEDDIE将安装计量数据的远程采集装置、计划抽查，并可公布不允许接入的线路。
+- **规范已出，门户日期未定。** DEDDIE须在2026年12月31日前公布门户启用时间。决定第15条第7款允许在规范发布后安装和投运，门户运行前安装的系统须在启用后30天内申报。不过，该决定在时间上前后不一：第13a条第3B款将安装和申报的起点与门户启用日期挂钩，并要求安装前申报，而过渡性的第15条第7款则允许在规范发布后安装。安装前请向DEDDIE确认，或等门户启用。DEDDIE将安装计量数据的远程采集装置、计划抽查，并可公布不允许接入的线路。
 - **独立电池是单独类别：** 不带光伏系统的电池允许个人和企业安装，不得向电网注入，须配方向传感器和远程监测（决定第8a条）。
 - **DEDDIE已发布插电式系统的技术规范（第一版，2026年10月）。** 它主要依据德国标准DIN VDE V 0126-95:2025-12，要求：每个供电点一套；逆变器最高800瓦，不得用限功率的更大机型；组件最高1,000瓦，直流开路电压不超过120伏；系统部件至少IP55，插头至少IP44；说明书为希腊语。仅靠扎带、绳索、胶带、弹力绳或绑带固定是不允许的。电池为选配，须为带管理系统的锂离子电池，停电时不得向住宅供电。
-- **能否插电取决于你家的布线。** 插头须直接插入固定的Schuko（CEE 7/7）插座，不得使用插排或延长线。回路需有不超过30毫安的剩余电流保护器；除非逆变器厂家另有指定，AC型须换为A型，且须支持双向工作，除非其厂家证明适用。老式插座可能需要更换。这些检查和改造应由持证电工完成，设施变更时须提交新的安装人员声明。
-- **2024年起布线的住宅还需等待。** DEDDIE指出，ELOT 60364现行版本不允许在按该标准施工的设施中（2024年1月起）进行此类连接。希腊标准化机构ELOT于2026年10月30日就修订案公开征求意见，12月30日结束。更早的设施（1950年至2006年3月，以及截至2023年12月的ELOT HD 384）另有条件。商家称某套件为即插即用，并不能证明它符合这些规则。本节仅为概述，不是法律或电气安全建议。
+- **能否插电取决于你家的布线。** 插头须直接插入固定的Schuko（CEE 7/7）插座，不得使用插排或延长线。回路需有不超过30毫安的剩余电流保护器；除非逆变器厂家另有指定，AC型须换为A型，且须支持双向工作，除非其厂家证明适用。老式插座可能需要更换。这些检查和改造应由持证电工完成，设施变更时须提交新的安装人员声明。另一处（第4.6节）写明：如需加长交流电缆，应使用一根中间无接头、适合户外（IP44或更高）且截面合适的电缆。两处说法并不一致，因此未经电工或DEDDIE确认，不要使用任何延长线。
+- **DEDDIE还提示了安装位置和负载风险（第4.2.3节）。** 应避免安装在木质阳台上，以及以木材、金属、复合板（ACM/MCM）或高压层压板（HPL）作饰面的外墙上。DEDDIE不建议在同一回路上接大功率负载，并称将16安断路器换成10安是合适的做法，须由持证电工完成并提交新的安装人员声明（YDE）。
+- **2024年起布线的回路还需等待。** DEDDIE指出，ELOT 60364现行版本不允许在按该标准施工的设施中（2024年1月起）进行此类连接。希腊标准化机构ELOT于2026年10月30日就修订案公开征求意见，12月30日结束。更早的设施（1950年至2006年3月，以及截至2023年12月的ELOT HD 384）另有条件。商家称某套件为即插即用，并不能证明它符合这些规则。本节仅为概述，不是法律或电气安全建议。
 - **希腊媒体称插电式套件约500欧元起，部分超过1,000欧元；在所查阅的报道中未见针对插电式套件的补贴。** NewMoney.gr（2026年9月15日）给出了这一区间。2026年12月18日，两家希腊网店标价800瓦套件分别为480欧元和695欧元（含增值税）。pv magazine报道中唯一的补贴金额是4.76亿欧元的岛屿脱碳基金，用于岛屿自发自用项目，而非阳台套件。
-- **希腊商家在售800瓦套件，但商品页面不能证明其符合DEDDIE规范。** 请向卖方索要CE符合性声明、电网断电时脱网的证明（EN 62116）、IP防护等级和希腊语说明书，并在接入前请安装人员或工程师确认合规。本页不估算回本时间；部门提到的电费下降20%至30%见上文。
+- **希腊商家在售800瓦套件，但商品页面不能证明其符合DEDDIE规范。** 请向卖方索要CE符合性声明、电网断电时脱网的证明（EN 62116）、IP防护等级和希腊语说明书，并在接入前请安装人员或工程师确认合规。本页不估算回本时间；部委提到的电费下降20%至30%见上文。
 - 是的，但有条件。2026年9月14日政府公报Β\' 5573的决定允许每个供电点发电最高800瓦、装机最高1,000瓦用于自用。据DEDDIE，按ELOT 60364施工（2024年起）的回路在该标准现行版本下不能使用。
 - 部长级决定规定插电式系统注入的电量不予补偿。媒体将其与高峰时段已在限发太阳能的电网联系起来，业内人士曾警告电网压力。
 - 每个供电点最高发电800瓦、装机1,000瓦。DEDDIE规范只允许一套，不接受仅限功率至800瓦的更大逆变器。
 - 这是申报而非许可，没有并网合同和并网费。尽量把供电点信息告知卖方，再通过DEDDIE门户（Taxisnet登录）提交安装人员声明和合规声明。门户启用日期尚未公布。
 - 不能。此类系统仅供自用，流入电网的电量既不付费，也不抵扣电费。
-- 只要布线符合条件，规范发布后即可安装。登记随后在门户上完成：DEDDIE须在2026年12月31日前公布启用日期，此前安装的系统在启用后30天内申报。
+- 该决定在这一点上前后矛盾。过渡性的第15条第7款允许在DEDDIE规范发布后安装（规范已发布），并在门户启用后30天内申报。第13a条则将安装和申报与门户启用日期挂钩，DEDDIE须在2026年12月31日前公布该日期。安装前请向DEDDIE确认，或等门户启用。无论哪种情况，布线都必须符合条件。
 - 可以。规范规定电池为选配：仅限带管理系统和CE标志的锂离子电池，停电时不得向住宅供电。不带组件的独立电池也允许，但不得向电网注入。
 - DEDDIE规范要求直接插入固定Schuko插座且不用延长线或插排、剩余电流保护器不超过30毫安、逆变器不超过800瓦且组件不超过1,000瓦、部件IP55且插头IP44、固定牢靠并配希腊语说明书等。请持证电工检查回路。
 - NewMoney.gr称约500欧元起，部分超过1,000欧元；2026年12月18日两家希腊网店标价800瓦套件480欧元和695欧元（含税）。所查阅报道中未见插电式套件补贴。
@@ -626,3 +642,7 @@
 5. Smart-meter requirement attributed to pv magazine: risk fix. The provisions read require DSO telemetry, and no smart-meter precondition for plug-in systems was found.
 6. "Coverage names no Greek retailer / kits sold internationally": verified wrong fact. Greek online shops list 800 W kits (18 December 2026).
 7. Generic et.gr source link: replaced by the specific Gazette record and the DEDDIE specification PDF.
+8. Island-battery sentence: removed on purpose. It concerned netting-scheme self-consumption storage on non-interconnected islands (Gazette Article 8(3): no absorption from or injection into the grid), not the plug-in category under Article 13a(3B), whose injected energy is not compensated.
+9. "Installation is permitted now" and "Some press coverage describes...": replaced. The Gazette conflicts with itself: Article 13a(3B) ties installation and notification to the portal start date, transitional Article 15(7) permits installation once the specification is posted. The page states the conflict and says to ask DEDDIE or wait for the portal.
+10. "Homes wired from 2024": replaced by "circuits wired from 2024" (the specification restricts circuits, not homes).
+11. Added: DEDDIE mounting and load warnings (specification section 4.2.3) and the section 4.6 extension-cable passage beside the no-extension-lead rule.
