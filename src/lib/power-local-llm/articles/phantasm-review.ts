@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm es una app de chat gratuita para iPhone para tu propio servidor Ollama, vLLM o llama.cpp; no ejecuta modelos en el teléfono.** No se actualiza desde el 16 de agosto de 2026 y el 18 de diciembre de 2026 no figuraba en la App Store de España. Sin probar.",
+    "leadAnswerBlock": "**Phantasm es una app de chat gratuita en iPhone para tu propio servidor Ollama, vLLM o llama.cpp; no ejecuta modelos en el teléfono.** No se actualiza desde el 16 de agosto de 2026 y el 18 de diciembre de 2026 no figuraba en la App Store de España. Sin probar.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Phantasm ejecuta modelos de IA en el iPhone?",
