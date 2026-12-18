@@ -111302,5 +111302,53 @@
       "period": "28d to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "447d5fa1-fc1f-4c96-ac70-0d86746f84cf",
+    "slug": "/de/power-local-llm/local-pdf-parsers-compared",
+    "date": "2026-12-18T18:41:18.824Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Lokale PDF-Parser im Vergleich 2026: Formate, OCR, Lizenzen",
+        "new": "Lokale PDF-Parser Vergleich 2026: Formate, OCR, Lizenzen"
+      }
+    ],
+    "reason": "title/description within length budget",
+    "queries": [
+      "pdf parser"
+    ],
+    "baseline": {
+      "position": 11.63,
+      "impressions": 200,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3b983d95-f07a-4c69-9556-09464dcf7663",
+    "slug": "/es/power-local-llm/local-pdf-parsers-compared",
+    "date": "2026-12-18T18:41:18.933Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Analizadores de PDF locales comparados 2026: formatos y OCR",
+        "new": "Analizadores de PDF locales 2026: comparativa de OCR"
+      }
+    ],
+    "reason": "title/description within length budget",
+    "queries": [
+      "pdf parser"
+    ],
+    "baseline": {
+      "position": 9.24,
+      "impressions": 79,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
