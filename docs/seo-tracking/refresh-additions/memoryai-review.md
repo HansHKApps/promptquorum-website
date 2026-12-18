@@ -892,3 +892,33 @@ Primary sources rechecked (App Store description via iTunes lookup, Google Play 
 | Quick answer, step 3 | Added Android dictation caveat and the store-versus-manual difference |
 | ja, ar, zh, ko twitter descriptions | Parity with the shortened other locales |
 | Tile code comment (hardware) | Attribution corrected to Google Play |
+
+## 2026-12-18 (vs origin/main)
+- Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=de) und im [App Store](https://apps.apple.com/de/app/memoryai-offline-private-ai/id6758719586).
+- [App Store](https://apps.apple.com/de/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 oder neuer, 200,4 MB)
+- [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=de) (Android 9 oder neuer, laut Website und Handbuch des Entwicklers)
+- [MemoryAI-Handbuch](https://alessandrofacchini.github.io/memoryai/de/guide/) (beschreibt die Android-App, Version 1.0.85, mit Hinweisen zu Abweichungen auf dem iPhone)
+- **Grenzen.** Laut Entwickler verringert der Modus unsichere Inhalte, schließt sie aber nicht aus, und vorhandene Chats bleiben in der Liste. In Deutschland stuft Google Play die App mit USK ab 16 Jahren ein, der App Store ab 13 Jahren.
+- Wie schnell und wie gut antwortet MemoryAI auf dem Telefon?
+- Laut der [Modellseite des Entwicklers](https://alessandrofacchini.github.io/memoryai/de/models/) (Stand 8. Dezember 2026, aus anonymen Nutzungsstatistiken) liegt der Median bei 15,7 Token pro Sekunde für Gemma 4 E2B, 6,0 für Qwen 2.5 1.5B und 9,6 für Qwen3 0.6B; bei Gemma 4 E2B reicht die mittlere H
+- [MemoryAI im App Store](https://apps.apple.com/de/app/memoryai-offline-private-ai/id6758719586) — Preis, Versionshistorie, Anforderungen, Datenschutzlabel und Beschreibung.
+- [MemoryAI bei Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=de) — Beschreibung, Versionshinweise, Download-Zahl, Abschnitt „Datensicherheit“ und Datum der letzten Aktualisierung.
+- [MemoryAI-Benutzerhandbuch](https://alessandrofacchini.github.io/memoryai/de/guide/) und [Modellseite](https://alessandrofacchini.github.io/memoryai/de/models/) — die Angaben des Entwicklers zu Einrichtung, Sprache, Kindermodus und Modellwahl.
+- [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ja)と[App Store](https://apps.apple.com/jp/app/memoryai-offline-private-ai/id6758719586)で無料。
+- [App Store](https://apps.apple.com/jp/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4以降、200.4 MB)
+- [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ja)(開発者の公式サイトとマニュアルによればAndroid 9以降)
+- **限界。** 開発者は、このモードは有害な内容を減らすものの完全には排除できないとしており、端末に既にあるチャットは一覧に残ります。日本のストアの年齢区分は、Google Playが12歳以上、App Storeが13歳以上です。
+- アプリの画面は日本語に対応していません。ストアに記載された言語は英語、イタリア語、ドイツ語、フランス語、スペイン語、ポルトガル語で、[開発者のマニュアル](https://alessandrofacchini.github.io/memoryai/guide/)によれば音声機能もアプリの言語に従います。[App Storeのバージョン履歴](https://apps.apple.com/jp/app/id6758719586)(1.0.52)では、iPhoneの言語が非対応の場合、アプリと音声認識は英語が既定になります。マニュアルには、使いたい言語などを指示文に書いた自分用のアシスタントを作る
+- [開発者の公式サイト](https://alessandrofacchini.github.io/memoryai/)は、不適切な単語や話題のフィルターがアプリの6言語で働くと案内しており、日本語はその6言語に含まれません(2026年12月18日確認)。お子さまが日本語で入力する場合はフィルターに頼らず、そばで見守ってください。
+- [開発者のモデルページ](https://alessandrofacchini.github.io/memoryai/models/)は、匿名の利用統計をもとにした中央値として、Gemma 4 E2Bが毎秒15.7トークン、Qwen 2.5 1.5Bが6.0トークン、Qwen3 0.6Bが9.6トークンと公開しています(2026年12月8日時点)。Gemma 4 E2Bは中央の半数が4.4〜27.7トークンと、端末による差が大きくなっています。開発者の公表値であり、PromptQuorumが測定したものではありません。
+- [App StoreのMemoryAI](https://apps.apple.com/jp/app/memoryai-offline-private-ai/id6758719586) — 価格、バージョン履歴、要件、プライバシーラベル、説明文。
+- [Google PlayのMemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ja) — 説明文、リリースノート、ダウンロード数、Data safety、更新日。
+- [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ko)와 [App Store](https://apps.apple.com/kr/app/memoryai-offline-private-ai/id6758719586)에서 무료.
+- [App Store](https://apps.apple.com/kr/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4 이상, 200.4 MB)
+- [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ko) (개발자 웹사이트와 설명서 기준 Android 9 이상)
+- **한계.** 개발자는 이 모드가 안전하지 않은 콘텐츠를 줄이지만 없애지는 못한다고 밝히며, 이미 있던 채팅은 목록에 남습니다. 한국 스토어의 연령 등급은 Google Play와 App Store 모두 12세 이상입니다.
+- 앱 화면은 한국어를 지원하지 않습니다. 스토어에 표시된 언어는 영어, 이탈리아어, 독일어, 프랑스어, 스페인어, 포르투갈어이며, [개발자 설명서](https://alessandrofacchini.github.io/memoryai/guide/)에 따르면 음성 기능도 앱 언어를 따릅니다. [App Store 버전 기록](https://apps.apple.com/kr/app/id6758719586)(1.0.52)에 따르면 iPhone 언어가 지원 대상이 아니면 앱과 음성 인식은 영어가 기본값입니다. 설명서에는 원하는 언어 등을 지시문에 
+- [개발자 웹사이트](https://alessandrofacchini.github.io/memoryai/)는 안전하지 않은 단어와 주제의 필터가 앱의 6개 언어에서 작동한다고 안내하며, 한국어는 그 6개에 포함되지 않습니다(2026년 12월 18일 확인). 따라서 아이가 한국어로 입력하는 경우 필터에 의존해서는 안 되며, 곁에서 함께 사용해야 합니다.
+- [개발자의 모델 페이지](https://alessandrofacchini.github.io/memoryai/models/)는 익명 사용 통계를 바탕으로 중앙값을 Gemma 4 E2B 초당 15.7토큰, Qwen 2.5 1.5B 6.0토큰, Qwen3 0.6B 9.6토큰으로 공개합니다(2026년 12월 8일 기준). Gemma 4 E2B는 중간 절반의 범위가 4.4~27.7토큰으로 휴대폰에 따라 차이가 큽니다. 이는 개발자가 낸 수치이며 PromptQuorum이 측정한 값이 아닙니다.
+- [App Store의 MemoryAI](https://apps.apple.com/kr/app/memoryai-offline-private-ai/id6758719586) — 가격, 버전 기록, 요구 사항, 개인정보 보호 라벨, 설명.
+- [Google Play의 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ko) — 설명, 업데이트 노트, 다운로드 수, 데이터 보안 항목, 업데이트 날짜.
