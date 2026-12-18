@@ -107583,5 +107583,240 @@
       "period": "en+de+ja 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "e13ca787-49af-457f-ae8c-7cd85d9a7b33",
+    "slug": "/power-local-llm/logseq-review",
+    "date": "2026-12-18T09:19:41.853Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Logseq Review: Local-First Notes and an Optional AI Server",
+        "new": "Logseq Review: Local-First Notes and a Local MCP Server"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Logseq review: open-source notes app that keeps data on your device, with an optional MCP server for AI tools. Install, pricing, privacy, untested points.",
+        "new": "Logseq review: open-source notes kept on your device, with a local MCP server for local models via LM Studio. Version 2.0.4, price, privacy."
+      },
+      {
+        "field": "de.title",
+        "old": "Logseq-Rezension: Quelloffener Outliner mit lokalen Notizen",
+        "new": "Logseq-Rezension: Vorteile fürs Wissensmanagement"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Logseq-Rezension: Lokale Notizen und optionaler KI-Server",
+        "new": "Logseq-Rezension: Vorteile fürs Wissensmanagement"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Logseq-Rezension: quelloffene Notiz-App mit Daten auf Ihrem Gerät und optionalem MCP-Server für KI-Werkzeuge. Installation, Preis, Datenschutz.",
+        "new": "Logseq-Rezension: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam."
+      },
+      {
+        "field": "es.title",
+        "old": "Reseña de Logseq: esquema de código abierto y notas locales",
+        "new": "Qué es Logseq: reseña del outliner de notas en local"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Logseq: notas locales y servidor de IA opcional",
+        "new": "Qué es Logseq: reseña, notas en local y servidor MCP"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Logseq: app de notas de código abierto con datos en tu dispositivo y servidor MCP opcional para herramientas de IA. Instalación y precio.",
+        "new": "Qué es Logseq: notas de código abierto guardadas en tu dispositivo, con servidor MCP local para modelos locales vía LM Studio. Versión y precio."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Logseq : outliner open source et notes locales",
+        "new": "Logseq : présentation de l’outliner open source à notes locales"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Logseq : notes locales et serveur IA optionnel",
+        "new": "Logseq : présentation de l’outliner open source local"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Logseq : application de notes open source qui garde les données sur votre appareil, avec serveur MCP optionnel pour outils d’IA. Prix.",
+        "new": "Présentation de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites."
+      },
+      {
+        "field": "ja.title",
+        "old": "Logseqレビュー：ローカル保存のオープンソース・アウトライナー",
+        "new": "Logseqとは？ローカル保存ノートと同期をレビュー"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Logseqレビュー：ローカル保存ノートと任意のAIサーバー",
+        "new": "Logseqとは？ローカル保存ノートと同期をレビュー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Logseqレビュー：データを端末に置くオープンソースのノートアプリ。AIツール向けの任意MCPサーバーを備えます。導入方法、料金、プライバシー、未検証の点を解説します。",
+        "new": "Logseqとは何かを解説：端末にノートを保存するオープンソースのアウトライナー。同期とセルフホスト、ローカルLLM向けMCPサーバー、最新版2.0.4、料金を確認。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Logseq: notas locais e servidor de IA opcional",
+        "new": "Análise do Logseq: notas locais e servidor MCP local"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Logseq: app de notas de código aberto com dados no seu dispositivo e servidor MCP opcional para ferramentas de IA. Instalação e preço.",
+        "new": "Análise do Logseq: notas de código aberto guardadas no seu dispositivo, servidor MCP local para modelos locais via LM Studio. Versão e preço."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Logseq: ملاحظات محلية وخادم ذكاء اصطناعي اختياري",
+        "new": "مراجعة Logseq: ملاحظات محلية وخادم MCP محلي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Logseq: تطبيق ملاحظات مفتوح المصدر يبقي البيانات على جهازك مع خادم MCP اختياري لأدوات الذكاء الاصطناعي. طريقة التثبيت والسعر والخصوصية.",
+        "new": "مراجعة Logseq: ملاحظات مفتوحة المصدر تبقى على جهازك، مع خادم MCP محلي للنماذج المحلية عبر LM Studio. الإصدار 2.0.4 والسعر والخصوصية."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Logseq 评测：本地优先笔记应用与可选的 AI 服务器",
+        "new": "Logseq 评测：本地优先笔记应用与本地 MCP 服务器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Logseq 评测：把数据留在设备上的开源笔记应用，可选 MCP 服务器连接 AI 工具。安装方式、价格、隐私，以及来源未能确认的内容一并说明，PromptQuorum 未实测。",
+        "new": "Logseq 评测：笔记保存在设备上的开源大纲应用，本地 MCP 服务器可接入 LM Studio 等本地模型。说明最新版 2.0.4、价格、隐私与同步，PromptQuorum 未实测。"
+      },
+      {
+        "field": "ko.title",
+        "old": "Logseq 리뷰: 로컬 저장 오픈소스 아웃라이너",
+        "new": "Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Logseq 리뷰: 로컬 우선 노트와 선택형 AI 서버",
+        "new": "Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Logseq 리뷰: 데이터를 기기에 두는 오픈소스 노트 앱, AI 도구용 선택형 MCP 서버 제공. 설치 방법, 가격, 개인정보, 미확인 사항을 정리했습니다.",
+        "new": "Logseq 리뷰: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: titles and metas from GSC queries (Logseq 2.0)",
+    "queries": [
+      "logseq portable windows",
+      "logseq review",
+      "logseq mcp",
+      "logseq vorteile",
+      "logseq 후기"
+    ],
+    "baseline": {
+      "position": 11.9,
+      "impressions": 2122,
+      "clicks": 19,
+      "ctr": 0.008953817153628653,
+      "period": "all locales 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b2eccff2-030e-4dae-85b8-ccebd3976b6f",
+    "slug": "/power-local-llm/marker-review",
+    "date": "2026-12-18T09:40:51.683Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Marker Review: PDF-to-Markdown Converter with OCR",
+        "new": "Marker PDF to Markdown Review: Install, Modes, OCR"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Marker review: PDF-to-Markdown converter with Surya OCR and table extraction. Code is Apache-2.0; model weights have a separate licence. Python 3.10+.",
+        "new": "Marker (marker-pdf) turns PDFs into Markdown: pip install, four modes, local viewer, Python use. Code is Apache-2.0; model weights have their own licence."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Marker Review: PDF-zu-Markdown-Konverter mit Surya OCR",
+        "new": "Marker: PDF zu Markdown, Installation, Modi und OCR"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Marker Rezension: PDF-zu-Markdown-Konverter mit Surya-OCR und Tabellenextraktion. Code Apache-2.0, Modellgewichte mit eigener Lizenz. Python 3.10+.",
+        "new": "Marker (marker-pdf) wandelt PDF in Markdown um: pip install, vier Modi, lokaler Viewer, Python. Code Apache-2.0, Modellgewichte mit eigener Lizenz."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis Marker\\u00a0: convertisseur PDF vers Markdown avec OCR",
+        "new": "Marker PDF vers Markdown : installation, modes, OCR"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis Marker\\u00a0: convertisseur PDF vers Markdown avec OCR Surya et extraction de tableaux. Code Apache-2.0, poids du modèle sous licence distincte.",
+        "new": "Marker (marker-pdf) convertit les PDF en Markdown : pip install, quatre modes, visionneuse locale, Python. Code Apache-2.0, poids sous licence distincte."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Markerレビュー：PDF→Markdown変換ツール",
+        "new": "Marker PDF→Markdown変換：導入とモード、OCR"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Markerレビュー：Surya OCRと表抽出に対応したPDF→Markdown変換ツール。コードはApache-2.0、モデルの重みは別ライセンス。Python 3.10+。",
+        "new": "Marker（marker-pdf）はPDFをMarkdownに変換するツール。pip install、4つのモード、ローカルビューア、Python利用を解説。コードはApache-2.0、モデルの重みは別ライセンス。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Marker 评测：支持 Surya OCR 和表格提取的 PDF 转 Markdown 工具。代码为 Apache-2.0，模型权重使用单独许可证。Python 3.10+。",
+        "new": "Marker 评测：支持 OCR 和表格提取的 PDF 转 Markdown 工具。代码为 Apache-2.0，模型权重使用单独许可证。Python 3.10+。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña Marker: conversor de PDF a Markdown con OCR",
+        "new": "Marker: PDF a Markdown, instalación, modos y OCR"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Marker: conversor de PDF a Markdown con OCR Surya y extracción de tablas. Código Apache-2.0; los pesos del modelo tienen otra licencia.",
+        "new": "Qué es Marker (marker-pdf): convierte PDF a Markdown con pip install, cuatro modos, visor local y Python. Código Apache-2.0; pesos con otra licencia."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Avaliação do Marker: conversor de PDF para Markdown com OCR Surya e extração de tabelas. Código Apache-2.0; os pesos do modelo têm outra licença.",
+        "new": "Avaliação do Marker: conversor de PDF para Markdown com OCR e extração de tabelas. Código Apache-2.0; os pesos do modelo têm outra licença."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Marker: محوّل PDF إلى Markdown مع OCR Surya واستخراج الجداول. الكود بترخيص Apache-2.0 وأوزان النموذج بترخيص مستقل. Python 3.10+.",
+        "new": "مراجعة Marker: محوّل PDF إلى Markdown مع OCR واستخراج الجداول. الكود بترخيص Apache-2.0 وأوزان النموذج بترخيص مستقل. Python 3.10+."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Marker 리뷰: OCR 지원 PDF→Markdown 변환기",
+        "new": "Marker PDF→Markdown 사용법: 설치·모드·OCR"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Marker 리뷰: Surya OCR·표 추출 지원 PDF→Markdown 변환기. 코드는 Apache-2.0, 모델 가중치는 별도 라이선스입니다. Python 3.10+.",
+        "new": "Marker(marker-pdf) 사용법: PDF를 Markdown으로 변환하는 설치, 네 가지 모드, 로컬 뷰어, Python 활용. 코드는 Apache-2.0, 모델 가중치는 별도 라이선스."
+      }
+    ],
+    "reason": "Full refresh: titles and metas from GSC queries (Marker 2.x)",
+    "queries": [
+      "marker github",
+      "marker pdf to markdown",
+      "marker-pdf",
+      "marker ocr"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 3048,
+      "clicks": 25,
+      "ctr": 0.008202099737532808,
+      "period": "all locales 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]

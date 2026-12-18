@@ -1,0 +1,781 @@
+
+## 2026-12-18 (vs origin/main)
+- Castmates: AI Characters is an iPhone app for roleplay and character chat, listed on the App Store under the seller name Josip Markovic and, according to its privacy policy, developed and operated from Croatia. It was first released on 6 July 2026. This review reflects its App Store listing, website
+- **Castmates (version 1.3.14, released 17 December 2026) is a free iPhone and iPad app that, per its maker, generates character chats on the device after a one-time model download of about 1.8 GB.** It has 35 ready-made characters and needs no account.
+- Group scenes and holiday characters (version 1.3.11): two characters in one chat, English chats only; six Winter Nights characters until 6 January.
+- Character cards (versions 1.2.2 and 1.3.2): import SillyTavern, Chub, JanitorAI and RisuAI cards, plus CHARX and BYAF files, per the website and release notes.
+- Chat and interface in English, plus Spanish, French, Italian and Portuguese (beta); voice calls are English only. No Android or desktop version is mentioned.
+- Maintenance: the first release was on 6 July 2026 and version 1.3.14 followed on 17 December 2026, so no stale-project warning applies.
+- Platforms: iPhone and iPad on iOS or iPadOS 17.0 or later, in English plus four beta languages (Spanish, French, Italian, Portuguese).
+- This review is based on the App Store listing, the developer\'s website and its privacy and content pages as they stood on 18 December 2026. PromptQuorum has not installed, tested or benchmarked the app.
+- **Castmates is a roleplay app where you chat with fictional characters, each with a backstory, an opening line and several scenarios.** The website lists 35 hand-written characters across eight genres (Companions, Romance, Fantasy, Sci-Fi, Anime, Historical, Mystery & Horror and Adventure), 127 scen
+- The App Store subtitle is "Private offline story game", and the app takes its name from its cast of characters, the "castmates".
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS or iPadOS 17.0 or later, 83 MB)
+- [get-castmates.com/privacy](https://get-castmates.com/privacy) (dated 10 October 2026)
+- Version reviewed: 1.3.14, released on 17 December 2026 per the App Store listing. The listing asks for an iPhone 12 Pro, 13 Pro, 14 or newer, or an iPad with 6 GB of memory or more (the 1.2.8 release note of 3 November had named 4 GB iPhones too). That note announced a new local model; neither the l
+- **Castmates is free to download, and Pro is sold as a monthly or annual subscription or as a one-time lifetime purchase.** The prices below are from the US App Store on 18 December 2026 and differ by storefront. Subscriptions renew until you cancel in the App Store.
+- 30 msgs, 3 call + 5 group a day; 1 custom character
+- The German, Spanish and French stores show €7.99, €34.99 and €49.99; the Japanese store ¥1,100, ¥5,000 and ¥7,000; the Brazilian store R$ 49,90, R$ 199,90 and R$ 299,90. The free tier includes the whole standard cast and needs no account. Release notes add 5 free group messages a day and 3 free impo
+- The first run fetches a one-time model file of about 1.8 GB, which you can delete later to free space. After that, the developer says the app works without a connection.
+- Pro removes the daily limit and is required for the Mature mode; the content page says the device needs enough memory to run the mature model.
+- **Voice calls (1.2.3).** Tap the phone in a chat to call a character. The release notes and the website say speech recognition and the spoken voice both run on the iPhone, so calls also work offline, with English voices only and a one-time download of about 360 MB; the free plan includes 3 call mess
+- **Character cards (1.2.2 and 1.3.2).** Castmates imports SillyTavern, Chub, JanitorAI and RisuAI cards as PNG or JSON (V1, V2 and V3), including lorebooks and alternate greetings, and exports your own characters as cards. Version 1.3.2 added CHARX and BYAF files, pasted Chub or RisuRealm links and, 
+- **Group scenes (1.3.11).** Two characters can share one chat; name one to pick who answers. The release note says 5 group messages a day are free, Pro is unlimited, and group scenes work in English chats only for now.
+- **Languages (1.3.0).** Chat in Spanish, French, Italian or Portuguese (beta) and get answers in that language; with the iPhone set to one of them the app is translated too. Voice calls are English only.
+- **Old chats and writing help (1.3.4 and 1.3.5).** The release notes add import of chat histories from SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga or KoboldAI Lite, and a "Write for me" button that suggests three replies.
+- **Winter Nights (1.3.11).** A holiday event until 6 January with six new characters (Santa, Mrs. Claus, Sable, Rowan, Theo and Clara) and new holiday scenes for six existing ones.
+- **The developer says conversations, custom characters, avatars and memories stay on the iPhone and that the company never receives, sees or stores them.** The policy names one kind of remote download: the one-time language-model files, fetched from models.get-castmates.com on Cloudflare R2.
+- The App Store label reads "Data Not Linked to You", in line with the [privacy policy](https://get-castmates.com/privacy), dated 10 October 2026, which says anonymous usage events go to Mixpanel (app opens, onboarding progress, paywall views and message counts, tied to a random on-device identifier, 
+- **The privacy policy does not mention voice calls (1.2.3).** It is dated 10 October 2026, before they shipped, and says nothing about speech recognition, voice output or the voice download. The website and the release notes say recognition and the voice both run on the phone, so audio stays on the p
+- **Voice calls and card import.** PromptQuorum did not try either. The on-device recognition and voice, the 360 MB voice download and the supported card formats come from the website, the release notes and the developer, and the privacy policy predates voice calls. Group scenes and the translated int
+- **Track record.** The app is a little over five months old and the sources give no support commitment.
+- Per the website, yes: Castmates imports SillyTavern, Chub, JanitorAI and RisuAI cards as PNG or JSON (V1, V2 and V3), including lorebooks, and can export your own characters. Version 1.3.2 added CHARX and BYAF files and Chub or RisuRealm links. The release note says the first 3 imports are free; the
+- The listing allows iPhone and iPad on version 17.0 or later; none of the sources mention an Android version. The listing names iPhone 12 Pro, 13 Pro, 14 or newer, or an iPad with 6 GB of memory or more.
+- Which languages does Castmates support?
+- English, plus Spanish, French, Italian and Portuguese in beta since version 1.3.0, both for chat and, when the iPhone is set to that language, for the interface. Voice calls and group scenes are English only.
+- Can two characters chat with me at once?
+- Yes, since version 1.3.11. Start a group scene from Discover or from the More menu in a chat. Per the release note, 5 group messages a day are free, Pro is unlimited, and it works in English chats only for now.
+- Does Castmates still use Impish Llama 3B?
+- The current model is not named on the listing or website. The developer named Impish Llama 3B (Llama 3 based, Q4_K_M, via llama.cpp) on 19 October 2026; the 1.2.8 release note of 3 November announced a new, smaller local model.
+- Is Castmates one word, or Cast Mates?
+- It is one word, Castmates, according to the website. The name refers to the cast of characters you chat with, each one a castmate.
+- Castmates is a free iPhone roleplay app that says its character chat runs on the device, with 35 ready-made characters, custom characters, group scenes, session memory and age controls for its optional Mature mode. It is updated often: version 1.3.14 arrived on 17 December 2026. Against that, it is 
+- [Castmates on the App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — price, version history, requirements, age rating and privacy label, read on 18 December 2026.
+- [Castmates website](https://get-castmates.com) — features, pricing, on-device claims and FAQ, read on 18 December 2026.
+- [Castmates privacy policy](https://get-castmates.com/privacy) — data handling, analytics and model hosting, dated 10 October 2026.
+- Castmates: AI Characters ist eine iPhone-App für Rollenspiele und Charakterchats, die im App Store unter dem Verkäufernamen Josip Markovic geführt wird und laut Datenschutzerklärung in Kroatien entwickelt und betrieben wird. Sie erschien erstmals am 6. Juli 2026. Diese Rezension gibt den App-Store-E
+- **Castmates (Version 1.3.14, erschienen am 17. Dezember 2026) ist eine kostenlose App für iPhone und iPad, die laut Entwickler Charakterchats nach einem einmaligen Modell-Download von etwa 1,8 GB auf dem Gerät erzeugt.** Sie bietet 35 fertige Charaktere und braucht kein Konto.
+- Gruppenszenen und Feiertagscharaktere (Version 1.3.11): zwei Charaktere in einem Chat, nur in englischen Chats; sechs Winter-Nights-Charaktere bis 6. Januar.
+- Charakterkarten (Versionen 1.2.2 und 1.3.2): laut Website und Release Notes Import von SillyTavern-, Chub-, JanitorAI- und RisuAI-Karten sowie von CHARX- und BYAF-Dateien.
+- Chat und Oberfläche auf Englisch sowie Spanisch, Französisch, Italienisch und Portugiesisch (Beta); Sprachanrufe nur auf Englisch. Eine Android- oder Desktop-Version wird nicht erwähnt.
+- Pflege: Die erste Veröffentlichung erfolgte am 6. Juli 2026, Version 1.3.14 folgte am 17. Dezember 2026, daher gilt keine Warnung vor einem veralteten Projekt.
+- Plattformen: iPhone und iPad ab iOS bzw. iPadOS 17.0, auf Englisch sowie in vier Beta-Sprachen (Spanisch, Französisch, Italienisch, Portugiesisch).
+- Diese Rezension stützt sich auf den App-Store-Eintrag, die Website des Entwicklers sowie dessen Datenschutz- und Inhaltsseiten, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet oder gemessen.
+- **Castmates ist eine Rollenspiel-App, in der Sie mit fiktiven Charakteren chatten, die jeweils eine Hintergrundgeschichte, einen Eröffnungssatz und mehrere Szenarien haben.** Die Website nennt 35 handgeschriebene Charaktere in acht Genres (Begleiter, Romantik, Fantasy, Sci-Fi, Anime, Historisch, Mys
+- Der Untertitel im App Store lautet „Private offline story game“, und die App trägt ihren Namen nach ihrer Besetzung aus Charakteren, den „Castmates“.
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (ab iOS bzw. iPadOS 17.0, 83 MB)
+- Geprüfte Version: 1.3.14, laut App-Store-Eintrag am 17. Dezember 2026 veröffentlicht. Der Eintrag verlangt ein iPhone 12 Pro, 13 Pro, 14 oder neuer oder ein iPad mit mindestens 6 GB Arbeitsspeicher (die Release Note zu 1.2.8 vom 3. November hatte auch iPhones mit 4 GB genannt). Diese Release Note kü
+- **Castmates ist kostenlos ladbar, und Pro wird als Monats- oder Jahresabo oder als einmaliger Lifetime-Kauf verkauft.** Die Preise stammen aus dem deutschen App Store (Stand 18. Dezember 2026) und unterscheiden sich je nach Storefront. Abos verlängern sich, bis Sie im App Store kündigen.
+- Pro Tag 30, Anruf 3, Gruppe 5; 1 eigener Charakter
+- Der US-Store zeigt 6,99 $, 29,99 $ und 44,99 $. Die kostenlose Stufe enthält die gesamte Standardbesetzung und erfordert kein Konto. Die Release Notes nennen zusätzlich 5 kostenlose Gruppennachrichten pro Tag und 3 kostenlose importierte Charaktere; laut Website zählt eine importierte Karte weiterhi
+- Beim ersten Start wird eine einmalige Modelldatei von etwa 1,8 GB geladen, die Sie später löschen können, um Speicher freizugeben. Danach funktioniert die App laut Entwickler ohne Verbindung.
+- Pro hebt das Tageslimit auf und ist für den Mature-Modus nötig; laut Inhaltsseite braucht das Gerät genug Arbeitsspeicher für das Mature-Modell.
+- **Sprachanrufe (1.2.3).** Tippen Sie in einem Chat auf das Telefon, um einen Charakter anzurufen. Release Notes und Website sagen, dass Spracherkennung und gesprochene Stimme beide auf dem iPhone laufen, Anrufe also auch offline funktionieren, mit ausschließlich englischen Stimmen und einem einmalig
+- **Charakterkarten (1.2.2 und 1.3.2).** Castmates importiert Karten von SillyTavern, Chub, JanitorAI und RisuAI als PNG oder JSON (V1, V2 und V3), samt Lorebooks und alternativen Begrüßungen, und exportiert eigene Charaktere als Karten. Version 1.3.2 ergänzte CHARX- und BYAF-Dateien, eingefügte Chub-
+- **Gruppenszenen (1.3.11).** Zwei Charaktere können sich einen Chat teilen; wer namentlich angesprochen wird, antwortet. Laut Release Note sind 5 Gruppennachrichten pro Tag kostenlos, Pro ist unbegrenzt, und Gruppenszenen funktionieren vorerst nur in englischen Chats.
+- **Sprachen (1.3.0).** Sie können auf Spanisch, Französisch, Italienisch oder Portugiesisch (Beta) chatten und erhalten Antworten in dieser Sprache; ist das iPhone darauf eingestellt, ist auch die App übersetzt. Sprachanrufe gibt es nur auf Englisch.
+- **Alte Chats und Schreibhilfe (1.3.4 und 1.3.5).** Die Release Notes ergänzen den Import von Chatverläufen aus SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga oder KoboldAI Lite und eine Schaltfläche „Write for me“ mit drei Antwortvorschlägen.
+- **Winter Nights (1.3.11).** Ein Feiertagsereignis bis 6. Januar mit sechs neuen Charakteren (Santa, Mrs. Claus, Sable, Rowan, Theo und Clara) und neuen Feiertagsszenen für sechs vorhandene.
+- **Laut Entwickler bleiben Gespräche, eigene Charaktere, Avatare und Erinnerungen auf dem iPhone, und das Unternehmen erhält, sieht oder speichert sie nie.** Die Erklärung nennt eine Art von Fremd-Download: die einmaligen Sprachmodell-Dateien von models.get-castmates.com, gehostet bei Cloudflare R2.
+- **Sprachanrufe und Kartenimport.** PromptQuorum hat keines von beiden ausprobiert. Die Erkennung und Stimme auf dem Gerät, der Sprach-Download von 360 MB und die unterstützten Kartenformate stammen von Website, Release Notes und Entwickler, und die Datenschutzerklärung ist älter als die Sprachanrufe
+- **Erfahrungswerte.** Die App ist gut fünf Monate alt, und die Quellen machen keine Support-Zusage.
+- Laut Website ja: Castmates importiert Karten von SillyTavern, Chub, JanitorAI und RisuAI als PNG oder JSON (V1, V2 und V3), samt Lorebooks, und kann eigene Charaktere exportieren. Version 1.3.2 ergänzte CHARX- und BYAF-Dateien sowie Chub- oder RisuRealm-Links. Laut Release Note sind die ersten 3 Imp
+- Der Eintrag erlaubt iPhone und iPad ab Version 17.0; keine der Quellen erwähnt eine Android-Version. Der Eintrag nennt iPhone 12 Pro, 13 Pro, 14 oder neuer oder ein iPad mit mindestens 6 GB Arbeitsspeicher.
+- Welche Sprachen unterstützt Castmates?
+- Englisch sowie seit Version 1.3.0 Spanisch, Französisch, Italienisch und Portugiesisch als Beta, für den Chat und, wenn das iPhone auf diese Sprache eingestellt ist, für die Oberfläche. Deutsch nennt keine der Quellen. Sprachanrufe und Gruppenszenen gibt es nur auf Englisch.
+- Können zwei Charaktere gleichzeitig mit mir chatten?
+- Ja, seit Version 1.3.11. Eine Gruppenszene starten Sie über Discover oder über das More-Menü eines Chats. Laut Release Note sind 5 Gruppennachrichten pro Tag kostenlos, Pro ist unbegrenzt, und es funktioniert vorerst nur in englischen Chats.
+- Nutzt Castmates noch Impish Llama 3B als lokales Modell?
+- Eintrag und Website nennen das aktuelle Modell nicht. Der Entwickler hatte am 19. Oktober 2026 Impish Llama 3B (auf Llama 3 basierend, Q4_K_M, über llama.cpp) genannt; die Release Note zu 1.2.8 vom 3. November kündigte ein neues, kleineres lokales Modell an.
+- Heißt es Castmates oder Cast Mates?
+- Laut Website ist es ein Wort: Castmates. Der Name bezieht sich auf die Besetzung der Charaktere, mit denen Sie chatten, jeder davon ein Castmate.
+- Castmates ist eine kostenlose iPhone-Rollenspiel-App, die laut Entwickler ihren Charakterchat auf dem Gerät ausführt, mit 35 fertigen Charakteren, eigenen Charakteren, Gruppenszenen, Sitzungsgedächtnis und Alterskontrollen für den optionalen Mature-Modus. Sie wird häufig aktualisiert: Version 1.3.14
+- [Castmates im App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — Preis, Versionshistorie, Anforderungen, Altersfreigabe und Datenschutzlabel, geprüft am 18. Dezember 2026.
+- [Castmates-Website](https://get-castmates.com) — Funktionen, Preise, Angaben zur Ausführung auf dem Gerät und FAQ, geprüft am 18. Dezember 2026.
+- Castmates: AI Characters es una app para iPhone de rol y chat con personajes, publicada en el App Store con el nombre de vendedor Josip Markovic y, según su política de privacidad, desarrollada y operada desde Croacia. Se lanzó por primera vez el 6 de julio de 2026. Esta reseña refleja su ficha del 
+- **Castmates (versión 1.3.14, publicada el 17 de diciembre de 2026) es una app gratuita para iPhone y iPad que, según su desarrollador, genera los chats con personajes en el dispositivo tras una descarga única de unos 1,8 GB.** Trae 35 personajes y no pide cuenta.
+- Escenas en grupo y personajes navideños (versión 1.3.11): dos personajes en un chat, solo en inglés; seis personajes de Winter Nights hasta el 6 de enero.
+- Fichas de personaje (versiones 1.2.2 y 1.3.2): según la web y las notas de versión, importa fichas de SillyTavern, Chub, JanitorAI y RisuAI, además de archivos CHARX y BYAF.
+- Chat e interfaz en inglés, más español, francés, italiano y portugués (beta); las llamadas de voz son solo en inglés. No se menciona versión para Android ni escritorio.
+- Mantenimiento: la primera versión salió el 6 de julio de 2026 y la 1.3.14 el 17 de diciembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.
+- Plataformas: iPhone y iPad con iOS o iPadOS 17.0 o posterior, en inglés y en cuatro idiomas en beta (español, francés, italiano y portugués).
+- Esta reseña se basa en la ficha del App Store, el sitio web del desarrollador y sus páginas de privacidad y contenido, comprobados el 18 de diciembre de 2026. PromptQuorum no ha instalado, probado ni medido la app.
+- **Castmates es una app de rol en la que chateas con personajes ficticios, cada uno con una historia, una frase de apertura y varios escenarios.** El sitio web enumera 35 personajes escritos a mano en ocho géneros (Compañeros, Romance, Fantasía, Ciencia ficción, Anime, Histórico, Misterio y terror y 
+- El subtítulo en el App Store es «Private offline story game», y la app toma su nombre de su reparto de personajes, los «castmates».
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS o iPadOS 17.0 o posterior, 83 MB)
+- Versión analizada: 1.3.14, publicada el 17 de diciembre de 2026 según la ficha de App Store. La ficha exige un iPhone 12 Pro, 13 Pro, 14 o posterior, o un iPad con 6 GB de memoria o más (la nota de la 1.2.8, del 3 de noviembre, mencionaba también iPhones de 4 GB). Esa nota anunció un nuevo modelo lo
+- **Castmates se descarga gratis, y Pro se vende como suscripción mensual o anual o como compra única de por vida.** Los precios de abajo son del App Store de España a 18 de diciembre de 2026 y varían según la tienda. Las suscripciones se renuevan hasta que las canceles en el App Store.
+- Al día: 30, llamada 3, grupo 5; 1 personaje propio
+- La tienda de EE. UU. muestra 6,99 $, 29,99 $ y 44,99 $. El nivel gratuito incluye todo el reparto estándar y no requiere cuenta. Las notas de versión añaden 5 mensajes de grupo gratis al día y 3 personajes importados gratis; la web aún dice que una ficha importada cuenta como personaje propio.
+- El primer arranque descarga un archivo de modelo único de unos 1.8 GB, que puedes borrar después para liberar espacio. Luego, según el desarrollador, la app funciona sin conexión.
+- Pro elimina el límite diario y es necesario para el modo Mature; según la página de contenido, el dispositivo necesita memoria suficiente para ejecutar el modelo Mature.
+- **Llamadas de voz (1.2.3).** Toca el teléfono en un chat para llamar a un personaje. Las notas de la versión y el sitio web dicen que el reconocimiento de voz y la voz hablada se ejecutan en el iPhone, así que las llamadas también funcionan sin conexión, solo con voces en inglés y una descarga única
+- **Fichas de personaje (1.2.2 y 1.3.2).** Castmates importa fichas de SillyTavern, Chub, JanitorAI y RisuAI en PNG o JSON (V1, V2 y V3), con lorebooks y saludos alternativos, y exporta tus personajes como fichas. La versión 1.3.2 añadió archivos CHARX y BYAF, enlaces pegados de Chub o RisuRealm y, se
+- **Escenas en grupo (1.3.11).** Dos personajes pueden compartir un chat; si nombras a uno, responde ese. Según la nota de versión, hay 5 mensajes de grupo gratis al día, Pro es ilimitado y por ahora solo funciona en chats en inglés.
+- **Idiomas (1.3.0).** Puedes chatear en español, francés, italiano o portugués (beta) y recibir respuesta en ese idioma; con el iPhone en uno de ellos, la app también aparece traducida. Las llamadas de voz son solo en inglés.
+- **Chats anteriores y ayuda al escribir (1.3.4 y 1.3.5).** Las notas añaden la importación de historiales de SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga o KoboldAI Lite, y un botón «Write for me» que propone tres respuestas.
+- **Winter Nights (1.3.11).** Un evento navideño hasta el 6 de enero con seis personajes nuevos (Santa, Mrs. Claus, Sable, Rowan, Theo y Clara) y escenas navideñas nuevas para seis ya existentes.
+- **El desarrollador dice que las conversaciones, los personajes propios, los avatares y los recuerdos se quedan en el iPhone y que la empresa nunca los recibe, ve ni almacena.** La política nombra un tipo de descarga remota: los archivos del modelo de lenguaje, que se bajan una vez desde models.get-c
+- **Llamadas de voz e importación de tarjetas.** PromptQuorum no probó ninguna de las dos. El reconocimiento y la voz en el dispositivo, la descarga de voz de 360 MB y los formatos de tarjeta admitidos proceden del sitio web, las notas de la versión y el desarrollador, y la política de privacidad es a
+- **Trayectoria.** La app tiene algo más de cinco meses y las fuentes no ofrecen ningún compromiso de soporte.
+- Según la web, sí: Castmates importa fichas de SillyTavern, Chub, JanitorAI y RisuAI en PNG o JSON (V1, V2 y V3), con lorebooks, y puede exportar tus personajes. La versión 1.3.2 añadió archivos CHARX y BYAF y enlaces de Chub o RisuRealm. Según la nota de versión, las 3 primeras importaciones son gra
+- La ficha permite iPhone y iPad con la versión 17.0 o posterior; ninguna fuente menciona una versión para Android. La ficha indica iPhone 12 Pro, 13 Pro, 14 o posterior, o un iPad con 6 GB de memoria o más.
+- ¿En qué idiomas funciona Castmates?
+- En inglés y, en beta desde la versión 1.3.0, en español, francés, italiano y portugués, tanto en el chat como en la interfaz si el iPhone está en ese idioma. Las llamadas de voz y las escenas en grupo son solo en inglés.
+- ¿Pueden chatear conmigo dos personajes a la vez?
+- Sí, desde la versión 1.3.11. Inicia una escena en grupo desde Discover o desde el menú More de un chat. Según la nota de versión, hay 5 mensajes de grupo gratis al día, Pro es ilimitado y por ahora solo funciona en inglés.
+- ¿Sigue Castmates usando el modelo local Impish Llama 3B?
+- Ni la ficha ni la web nombran el modelo actual. El desarrollador citó Impish Llama 3B (basado en Llama 3, Q4_K_M, con llama.cpp) el 19 de octubre de 2026; la nota de la 1.2.8, del 3 de noviembre, anunció un modelo local nuevo y más pequeño.
+- ¿Se escribe Castmates o Cast Mates?
+- Según la web es una sola palabra: Castmates. El nombre alude al reparto de personajes con los que chateas, cada uno un castmate.
+- Castmates es una app gratuita de rol para iPhone que dice ejecutar el chat de personajes en el dispositivo, con 35 personajes incluidos, personajes propios, escenas en grupo, memoria de sesiones y controles de edad para su modo Mature opcional. Se actualiza a menudo: la versión 1.3.14 llegó el 17 de
+- [Castmates en el App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — precio, historial de versiones, requisitos, clasificación por edad y etiqueta de privacidad, comprobados el 18 de diciembre de 2026.
+- [Sitio web de Castmates](https://get-castmates.com) — funciones, precios, afirmaciones sobre el funcionamiento en el dispositivo y preguntas frecuentes, comprobados el 18 de diciembre de 2026.
+- Castmates: AI Characters est une application iPhone de jeu de rôle et de chat avec des personnages, publiée sur l\'App Store sous le nom de vendeur Josip Markovic et, selon sa politique de confidentialité, développée et exploitée depuis la Croatie. Elle est sortie pour la première fois le 6 juillet 
+- **Castmates (version 1.3.14, parue le 17 décembre 2026) est une appli gratuite pour iPhone et iPad qui, selon son développeur, génère les discussions avec les personnages sur l’appareil après un téléchargement unique d’environ 1,8 Go.** Elle propose 35 personnages, sans compte.
+- Scènes de groupe et personnages de fêtes (version 1.3.11) : deux personnages dans une discussion, en anglais uniquement ; six personnages Winter Nights jusqu’au 6 janvier.
+- Cartes de personnage (versions 1.2.2 et 1.3.2) : selon le site et les notes de version, import des cartes SillyTavern, Chub, JanitorAI et RisuAI, ainsi que des fichiers CHARX et BYAF.
+- Discussion et interface en anglais, plus espagnol, français, italien et portugais (bêta) ; les appels vocaux sont en anglais uniquement. Aucune version Android ou de bureau n’est mentionnée.
+- Maintenance : la première version date du 6 juillet 2026 et la 1.3.14 du 17 décembre 2026, aucune alerte de projet à l’abandon ne s’applique donc.
+- Plateformes : iPhone et iPad sous iOS ou iPadOS 17.0 ou ultérieur, en anglais et dans quatre langues en bêta (espagnol, français, italien, portugais).
+- Ce test repose sur la fiche App Store, le site du développeur et ses pages de confidentialité et de contenu, vérifiés le 18 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'appli.
+- **Castmates est une appli de jeu de rôle où vous discutez avec des personnages fictifs, chacun doté d\'un passé, d\'une phrase d\'ouverture et de plusieurs scénarios.** Le site recense 35 personnages écrits à la main dans huit genres (Compagnons, Romance, Fantasy, Science-fiction, Anime, Historique,
+- Le sous-titre sur l\'App Store est « Private offline story game », et l\'appli tire son nom de sa distribution de personnages, les « castmates ».
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS ou iPadOS 17.0 ou plus récent, 83 Mo)
+- Version examinée : 1.3.14, parue le 17 décembre 2026 selon la fiche App Store. La fiche demande un iPhone 12 Pro, 13 Pro, 14 ou plus récent, ou un iPad avec au moins 6 Go de mémoire (la note de la 1.2.8, du 3 novembre, citait aussi les iPhone de 4 Go). Cette note annonçait un nouveau modèle local ; 
+- **Castmates se télécharge gratuitement, et Pro se vend en abonnement mensuel ou annuel, ou en achat unique à vie.** Les prix ci-dessous viennent de l\'App Store français au 18 décembre 2026 et varient selon la boutique. Les abonnements se renouvellent jusqu\'à résiliation dans l\'App Store.
+- Par jour : 30, appel 3, groupe 5 ; 1 personnage perso
+- La boutique américaine affiche 6,99 $, 29,99 $ et 44,99 $. Le niveau gratuit inclut toute la distribution standard et ne demande aucun compte. Les notes de version ajoutent 5 messages de groupe gratuits par jour et 3 personnages importés gratuits ; le site indique toujours qu’une carte importée comp
+- Le premier lancement récupère un fichier de modèle unique d\'environ 1.8 Go, que vous pouvez supprimer ensuite pour libérer de l\'espace. Ensuite, selon le développeur, l\'appli fonctionne sans connexion.
+- Pro supprime la limite quotidienne et il est requis pour le mode Mature ; selon la page sur les contenus, l’appareil doit avoir assez de mémoire pour exécuter le modèle Mature.
+- **Appels vocaux (1.2.3).** Touchez le téléphone dans un chat pour appeler un personnage. Les notes de version et le site indiquent que la reconnaissance vocale et la voix parlée s\'exécutent toutes deux sur l\'iPhone, donc les appels fonctionnent aussi hors ligne, avec des voix en anglais uniquement
+- **Cartes de personnage (1.2.2 et 1.3.2).** Castmates importe les cartes SillyTavern, Chub, JanitorAI et RisuAI en PNG ou JSON (V1, V2 et V3), lorebooks et salutations alternatives compris, et exporte vos personnages en cartes. La version 1.3.2 a ajouté les fichiers CHARX et BYAF, les liens Chub ou R
+- **Scènes de groupe (1.3.11).** Deux personnages peuvent partager une discussion ; nommez-en un pour choisir qui répond. Selon la note de version, 5 messages de groupe par jour sont gratuits, Pro est illimité, et cela ne fonctionne pour l’instant qu’en anglais.
+- **Langues (1.3.0).** Vous pouvez discuter en espagnol, français, italien ou portugais (bêta) et recevoir les réponses dans cette langue ; si l’iPhone est réglé sur l’une d’elles, l’appli est aussi traduite. Les appels vocaux sont en anglais uniquement.
+- **Anciennes discussions et aide à l’écriture (1.3.4 et 1.3.5).** Les notes ajoutent l’import d’historiques depuis SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga ou KoboldAI Lite, et un bouton « Write for me » qui propose trois réponses.
+- **Winter Nights (1.3.11).** Un événement de fêtes jusqu’au 6 janvier avec six nouveaux personnages (Santa, Mrs. Claus, Sable, Rowan, Theo et Clara) et de nouvelles scènes de fêtes pour six personnages existants.
+- **Selon le développeur, les conversations, personnages personnalisés, avatars et souvenirs restent sur l’iPhone et la société ne les reçoit, ne les voit ni ne les stocke jamais.** La politique nomme un seul type de téléchargement distant : les fichiers du modèle de langage, récupérés une fois sur mo
+- **Appels vocaux et import de cartes.** PromptQuorum n\'a essayé ni l\'un ni l\'autre. La reconnaissance et la voix sur l\'appareil, le téléchargement vocal de 360 Mo et les formats de carte pris en charge proviennent du site, des notes de version et du développeur, et la politique de confidentialité
+- **Recul.** L’appli a un peu plus de cinq mois et les sources ne prennent aucun engagement de support.
+- Selon le site, oui : Castmates importe les cartes SillyTavern, Chub, JanitorAI et RisuAI en PNG ou JSON (V1, V2 et V3), lorebooks compris, et peut exporter vos personnages. La version 1.3.2 a ajouté les fichiers CHARX et BYAF et les liens Chub ou RisuRealm. Selon la note de version, les 3 premiers i
+- La fiche autorise iPhone et iPad à partir de la version 17.0 ; aucune source ne mentionne de version Android. La fiche cite l’iPhone 12 Pro, 13 Pro, 14 ou plus récent, ou un iPad avec au moins 6 Go de mémoire.
+- Quelles langues Castmates prend-il en charge ?
+- L’anglais et, en bêta depuis la version 1.3.0, l’espagnol, le français, l’italien et le portugais, pour la discussion et, si l’iPhone est réglé sur cette langue, pour l’interface. Les appels vocaux et les scènes de groupe sont en anglais uniquement.
+- Deux personnages peuvent-ils discuter avec moi en même temps ?
+- Oui, depuis la version 1.3.11. Lancez une scène de groupe depuis Discover ou le menu More d’une discussion. Selon la note de version, 5 messages de groupe par jour sont gratuits, Pro est illimité, et seul l’anglais fonctionne pour l’instant.
+- Castmates utilise-t-il toujours le modèle local Impish Llama 3B ?
+- Ni la fiche ni le site ne nomment le modèle actuel. Le développeur avait indiqué Impish Llama 3B (basé sur Llama 3, Q4_K_M, via llama.cpp) le 19 octobre 2026 ; la note de la 1.2.8, du 3 novembre, a annoncé un nouveau modèle local plus petit.
+- Faut-il écrire Castmates ou Cast Mates ?
+- Selon le site, c’est un seul mot : Castmates. Le nom renvoie à la distribution de personnages avec qui vous discutez, chacun étant un castmate.
+- Castmates est une appli de jeu de rôle gratuite pour iPhone qui dit exécuter la discussion de personnages sur l’appareil, avec 35 personnages prêts à l’emploi, des personnages personnalisés, des scènes de groupe, une mémoire des sessions et des contrôles d’âge pour son mode Mature facultatif. Elle e
+- [Castmates sur l\'App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — prix, historique des versions, prérequis, classification d\'âge et étiquette de confidentialité, vérifiés le 18 décembre 2026.
+- [Site web de Castmates](https://get-castmates.com) — fonctions, tarifs, affirmations sur le fonctionnement sur l\'appareil et FAQ, vérifiés le 18 décembre 2026.
+- Castmates: AI Charactersは、ロールプレイとキャラクターチャット向けのiPhoneアプリです。App Storeでは販売元名Josip Markovicで掲載され、プライバシーポリシーによればクロアチアで開発・運営されています。初回リリースは2026年7月6日です。本レビューは、2026年12月18日に確認したApp Storeの掲載情報、公式サイト、プライバシーポリシーに基づいています。
+- **Castmates（バージョン1.3.14、2026年12月17日公開）は、約1.8 GBのモデルを一度ダウンロードすれば、開発者によるとキャラクターとの会話を端末上で生成する、iPhone・iPad向けの無料アプリです。**35体のキャラクターを収録し、アカウントは不要です。
+- グループシーンと季節限定キャラクター（バージョン1.3.11）：1つのチャットに2体が参加（英語チャットのみ）。Winter Nightsの6体は1月6日までのイベントで登場。
+- キャラクターカード（バージョン1.2.2と1.3.2）：公式サイトとリリースノートによると、SillyTavern、Chub、JanitorAI、RisuAIのカードに加え、CHARXとBYAFのファイルも読み込めます。
+- チャットと画面表示は英語に加え、スペイン語、フランス語、イタリア語、ポルトガル語（ベータ）に対応。音声通話は英語のみ。Android版やデスクトップ版の記載はありません。
+- 保守状況：初回公開は2026年7月6日、バージョン1.3.14は2026年12月17日に公開されており、放置プロジェクトの警告は該当しません。
+- 対応環境：iOSまたはiPadOS 17.0以降のiPhoneとiPad。英語に加え、4言語がベータ対応（スペイン語、フランス語、イタリア語、ポルトガル語）。日本語への対応はどの情報源にも記載がありません。
+- 本レビューは、2026年12月18日に確認したApp Storeの掲載情報、開発者の公式サイトとそのプライバシー・コンテンツのページに基づいています。PromptQuorumはアプリをインストールしておらず、テストも計測もしていません。
+- **Castmatesは、背景設定、最初のセリフ、複数のシナリオを持つ架空のキャラクターとチャットするロールプレイアプリです。** 公式サイトによると、手書きの35キャラクターが8ジャンル（コンパニオン、ロマンス、ファンタジー、SF、アニメ、歴史、ミステリー＆ホラー、冒険）に分かれ、シナリオは合計127。キャラクターは一言ではなく、動作や場面描写を交えて返答するとされています。名前、キャッチコピー、ペルソナ、あいさつ、外見、口調、タグ、最初のシナリオを指定して自分のキャラクターを作り、友情、ロマンス、メンター、ライバル、冒険といったスタイルを選ぶこともできます。1月6日まで開催されるイベントW
+- App Storeのサブタイトルは「Private offline story game」で、アプリ名は登場キャラクター（「castmates」）に由来します。
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS／iPadOS 17.0以降、83 MB）
+- 確認したバージョン：1.3.14（App Storeの掲載情報では2026年12月17日公開）。掲載情報ではiPhone 12 Pro、13 Pro、14以降、またはメモリ6 GB以上のiPadが必要です（11月3日の1.2.8のリリースノートは4 GBのiPhoneも挙げていました）。このノートは新しいローカルモデルを告知しましたが、掲載情報にも公式サイトにもモデル名はありません。開発者は2026年10月19日時点でImpish Llama 3Bと説明していました。公式サイトはモデルを約1.8 GB、別途必要な音声データを約360 MBとしています（1.2.9のリリースノートでは約220 M
+- **Castmatesは無料でダウンロードでき、Proは月額・年額のサブスクリプションか、買い切りの永久版として販売されています。** 以下の価格は2026年12月18日時点の日本のApp Storeのもので、ストアによって異なります。サブスクリプションは、App Storeで解約するまで更新されます。
+- 米国ストアでは$6.99、$29.99、$44.99です。無料枠には標準キャラクター全員が含まれ、アカウントは不要です。リリースノートによると、このほかグループメッセージが1日5件無料、読み込んだキャラクター3体が無料です。公式サイトは引き続き、読み込んだカードはカスタムキャラクターとして数えると記載しています。
+- 初回起動時に約1.8 GBのモデルファイルを一度だけ取得します。後で削除して容量を空けることもできます。その後は、開発者によれば通信なしで動作します。
+- Proで1日の上限が外れ、Matureモードにも必要です。コンテンツに関するページによると、Matureモデルを動かせる十分なメモリを備えた端末が必要です。
+- **音声通話（1.2.3）。** チャット内の電話アイコンをタップしてキャラクターに電話をかけます。リリースノートと公式サイトによれば、音声認識と読み上げ音声はどちらもiPhone上で動作するため、通話はオフラインでも使えます。音声は英語のみで、約360 MBを一度ダウンロードし、無料プランには通話メッセージが1日3件含まれます。開発者は、認識にAppleの端末上のSpeechAnalyzer（iOS 26）またはSFSpeechRecognizer（それ以前）、音声にKokoroを使っていると説明しています（開発者の説明）。リリースノートによると、バージョン1.2.9以降は各キャラクターが固
+- **キャラクターカード（1.2.2と1.3.2）。**CastmatesはSillyTavern、Chub、JanitorAI、RisuAIのカードをPNGまたはJSON（V1、V2、V3）で、ロアブックや別の挨拶文も含めて読み込み、自作キャラクターをカードとして書き出せます。1.3.2ではCHARXとBYAFのファイル、ChubやRisuRealmのリンク貼り付け、リリースノートによると読み込みキャラクター3体の無料枠が追加されました。APIキーは不要です。
+- **グループシーン（1.3.11）。**2体のキャラクターが1つのチャットに参加でき、名前を呼ぶと誰が答えるかを指定できます。リリースノートによると、グループメッセージは1日5件まで無料、Proは無制限で、現時点では英語チャットのみです。
+- **対応言語（1.3.0）。**スペイン語、フランス語、イタリア語、ポルトガル語（ベータ）でチャットすると、その言語で返答します。iPhoneをこれらの言語に設定すると画面表示も翻訳されます。音声通話は英語のみです。
+- **過去の会話と入力支援（1.3.4と1.3.5）。**リリースノートによると、SillyTavern、Chub、Character.AI（CAI Tools）、Agnai、RisuAI、oobabooga、KoboldAI Liteの会話履歴を読み込めるほか、返信案を3つ示す「Write for me」ボタンが追加されました。
+- **Winter Nights（1.3.11）。**1月6日までの季節イベントで、新キャラクター6体（Santa、Mrs. Claus、Sable、Rowan、Theo、Clara）と、既存6体の新しいシーンが加わります。
+- **開発者によると、会話、カスタムキャラクター、アバター、記憶はiPhone内に留まり、会社が受け取る、閲覧する、保存することはありません。**ポリシーが挙げる外部ダウンロードは、言語モデルのファイルのみです。Cloudflare R2上のmodels.get-castmates.comから一度だけ取得します。
+- **音声通話とカードのインポート。** PromptQuorumはどちらも試していません。端末上の認識と音声、360 MBの音声データ、対応するカード形式は、公式サイト、リリースノート、開発者の説明によるもので、プライバシーポリシーは音声通話の提供前のものです。グループシーンと翻訳された画面表示も試しておらず、現在のモデル名を示す情報源はありません。
+- **実績。**公開から5か月あまりのアプリで、情報源にサポートの約束は見当たりません。
+- 公式サイトによると可能です。SillyTavern、Chub、JanitorAI、RisuAIのカードをPNGまたはJSON（V1、V2、V3）で、ロアブックも含めて読み込め、自作キャラクターの書き出しもできます。1.3.2でCHARXとBYAFのファイル、ChubやRisuRealmのリンクに対応しました。リリースノートでは最初の3件の読み込みは無料、公式サイトでは読み込んだカードはカスタムキャラクターとして数えます。PromptQuorumは読み込みを試していません。
+- 掲載情報はバージョン17.0以降のiPhoneとiPadを対象としています。Android版に触れている情報源はありません。掲載情報はiPhone 12 Pro、13 Pro、14以降、またはメモリ6 GB以上のiPadを挙げています。
+- 情報源に日本語の記載はありません。対応言語は英語と、バージョン1.3.0からベータのスペイン語、フランス語、イタリア語、ポルトガル語です。音声通話とグループシーンは英語のみです。
+- はい、バージョン1.3.11から可能です。Discover、またはチャットのMoreメニューからグループシーンを始めます。リリースノートによると1日5件まで無料、Proは無制限で、現時点では英語チャットのみです。
+- CastmatesのローカルAIモデルは今もImpish Llama 3Bですか？
+- 掲載情報にも公式サイトにも現在のモデル名はありません。開発者は2026年10月19日にImpish Llama 3B（Llama 3ベース、Q4_K_M、llama.cpp）と説明しましたが、11月3日の1.2.8のリリースノートは、より小さい新しいローカルモデルを告知しています。
+- CastmatesとCast Matesのどちらが正しい表記ですか？
+- 公式サイトによると1語のCastmatesです。会話相手となるキャラクターの「キャスト」に由来し、その一人ひとりがcastmateです。
+- Castmatesは、キャラクターとの会話を端末上で実行するとしている無料のiPhone向けロールプレイアプリです。35体のキャラクター、自作キャラクター、グループシーン、会話の記憶、任意のMatureモード向けの年齢確認を備えます。更新は頻繁で、バージョン1.3.14が2026年12月17日に公開されました。一方、ソースコードは非公開、公開から5か月あまりで評価件数は少なく、英語以外の言語はベータで、メモリ6 GB以上の比較的新しいiPhoneが必要です。アカウントなしでキャラクターチャットを楽しみたく、若いクローズドなアプリを受け入れられる成人に向いています。公開コードや自分のモデルを使い
+- [App StoreのCastmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 価格、バージョン履歴、要件、年齢区分、プライバシーラベル。2026年12月18日確認。
+- [Castmates公式サイト](https://get-castmates.com) — 機能、料金、端末上での動作に関する主張、FAQ。2026年12月18日確認。
+- O Castmates: AI Characters é um app para iPhone de roleplay e chat com personagens, listado na App Store com o nome de vendedor Josip Markovic e, segundo sua política de privacidade, desenvolvido e operado na Croácia. Foi lançado pela primeira vez em 6 de julho de 2026. Esta análise reflete a página
+- **O Castmates (versão 1.3.14, lançada em 17 de dezembro de 2026) é um app gratuito para iPhone e iPad que, segundo o desenvolvedor, gera as conversas com personagens no aparelho após um download único de cerca de 1,8 GB.** Traz 35 personagens e dispensa conta.
+- Cenas em grupo e personagens de fim de ano (versão 1.3.11): dois personagens no mesmo chat, só em inglês; seis personagens do Winter Nights até 6 de janeiro.
+- Cartões de personagem (versões 1.2.2 e 1.3.2): segundo o site e as notas de versão, importa cartões do SillyTavern, Chub, JanitorAI e RisuAI, além de arquivos CHARX e BYAF.
+- Chat e interface em inglês, além de espanhol, francês, italiano e português (beta); as chamadas de voz são só em inglês. Não há menção a versão para Android ou desktop.
+- Manutenção: a primeira versão saiu em 6 de julho de 2026 e a 1.3.14 em 17 de dezembro de 2026, portanto não se aplica aviso de projeto parado.
+- Plataformas: iPhone e iPad com iOS ou iPadOS 17.0 ou posterior, em inglês e em quatro idiomas beta (espanhol, francês, italiano e português).
+- Esta análise se baseia na página da App Store, no site do desenvolvedor e em suas páginas de privacidade e conteúdo, verificados em 18 de dezembro de 2026. A PromptQuorum não instalou, testou nem mediu o app.
+- **O Castmates é um app de roleplay em que você conversa com personagens fictícios, cada um com uma história, uma fala de abertura e vários cenários.** O site lista 35 personagens escritos à mão em oito gêneros (Companheiros, Romance, Fantasia, Ficção científica, Anime, Histórico, Mistério e terror e
+- O subtítulo na App Store é "Private offline story game", e o app tira o nome do seu elenco de personagens, os "castmates".
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS ou iPadOS 17.0 ou posterior, 83 MB)
+- Versão analisada: 1.3.14, lançada em 17 de dezembro de 2026 segundo a página da App Store. A página exige iPhone 12 Pro, 13 Pro, 14 ou mais novo, ou um iPad com 6 GB de memória ou mais (a nota da 1.2.8, de 3 de novembro, citava também iPhones com 4 GB). Essa nota anunciou um novo modelo local; nem a
+- **O Castmates é gratuito para baixar, e o Pro é vendido como assinatura mensal ou anual ou como compra única vitalícia.** Os preços abaixo são da App Store do Brasil em 18 de dezembro de 2026 e variam conforme a loja. As assinaturas renovam até você cancelar na App Store.
+- Por dia: 30, chamada 3, grupo 5; 1 personagem próprio
+- A loja dos EUA mostra US$ 6,99, US$ 29,99 e US$ 44,99. O nível gratuito inclui todo o elenco padrão e não exige conta. As notas de versão acrescentam 5 mensagens em grupo grátis por dia e 3 personagens importados grátis; o site ainda diz que um cartão importado conta como personagem próprio.
+- Na primeira execução, o app busca um arquivo de modelo único de cerca de 1.8 GB, que você pode apagar depois para liberar espaço. Depois disso, segundo o desenvolvedor, o app funciona sem conexão.
+- O Pro remove o limite diário e é necessário para o modo Mature; segundo a página de conteúdo, o aparelho precisa de memória suficiente para rodar o modelo Mature.
+- **Chamadas de voz (1.2.3).** Toque no telefone em um chat para ligar para um personagem. As notas da versão e o site dizem que o reconhecimento de voz e a voz falada rodam no iPhone, então as chamadas funcionam também offline, só com vozes em inglês e um download único de cerca de 360 MB; o plano gr
+- **Cartões de personagem (1.2.2 e 1.3.2).** O Castmates importa cartões do SillyTavern, Chub, JanitorAI e RisuAI em PNG ou JSON (V1, V2 e V3), com lorebooks e saudações alternativas, e exporta seus personagens como cartões. A versão 1.3.2 trouxe arquivos CHARX e BYAF, links colados do Chub ou RisuRea
+- **Cenas em grupo (1.3.11).** Dois personagens podem dividir um chat; cite o nome de um para escolher quem responde. Segundo a nota de versão, há 5 mensagens em grupo grátis por dia, o Pro é ilimitado e por enquanto só funciona em chats em inglês.
+- **Idiomas (1.3.0).** Dá para conversar em espanhol, francês, italiano ou português (beta) e receber respostas nesse idioma; com o iPhone em um deles, o app também aparece traduzido. As chamadas de voz são só em inglês.
+- **Conversas antigas e ajuda para escrever (1.3.4 e 1.3.5).** As notas incluem a importação de históricos do SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga ou KoboldAI Lite e um botão "Write for me" que sugere três respostas.
+- **Winter Nights (1.3.11).** Evento de fim de ano até 6 de janeiro com seis personagens novos (Santa, Mrs. Claus, Sable, Rowan, Theo e Clara) e novas cenas para seis já existentes.
+- **Segundo o desenvolvedor, conversas, personagens próprios, avatares e memórias ficam no iPhone e a empresa nunca os recebe, vê ou armazena.** A política cita um único tipo de download remoto: os arquivos do modelo de linguagem, baixados uma vez de models.get-castmates.com, hospedado no Cloudflare R
+- **Chamadas de voz e importação de cartões.** A PromptQuorum não testou nenhuma das duas. O reconhecimento e a voz no aparelho, o download de voz de 360 MB e os formatos de cartão aceitos vêm do site, das notas da versão e do desenvolvedor, e a política de privacidade é anterior às chamadas de voz. A
+- **Histórico.** O app tem pouco mais de cinco meses e as fontes não assumem compromisso de suporte.
+- Segundo o site, sim: o Castmates importa cartões do SillyTavern, Chub, JanitorAI e RisuAI em PNG ou JSON (V1, V2 e V3), com lorebooks, e exporta seus personagens. A versão 1.3.2 trouxe arquivos CHARX e BYAF e links do Chub ou RisuRealm. Segundo a nota de versão, as 3 primeiras importações são grátis
+- A página permite iPhone e iPad na versão 17.0 ou posterior; nenhuma fonte menciona uma versão para Android. A página cita iPhone 12 Pro, 13 Pro, 14 ou mais novo, ou um iPad com 6 GB de memória ou mais.
+- Em quais idiomas o Castmates funciona?
+- Em inglês e, em beta desde a versão 1.3.0, em espanhol, francês, italiano e português, no chat e, com o iPhone nesse idioma, na interface. As chamadas de voz e as cenas em grupo são só em inglês.
+- Dois personagens podem conversar comigo ao mesmo tempo?
+- Sim, desde a versão 1.3.11. Inicie uma cena em grupo pelo Discover ou pelo menu More de um chat. Segundo a nota de versão, há 5 mensagens em grupo grátis por dia, o Pro é ilimitado e por ora só funciona em inglês.
+- O Castmates ainda usa o modelo local Impish Llama 3B?
+- Nem a página nem o site informam o modelo atual. O desenvolvedor citou o Impish Llama 3B (baseado em Llama 3, Q4_K_M, com llama.cpp) em 19 de outubro de 2026; a nota da 1.2.8, de 3 de novembro, anunciou um modelo local novo e menor.
+- O certo é Castmates ou Cast Mates?
+- Segundo o site, é uma palavra só: Castmates. O nome se refere ao elenco de personagens com quem você conversa, cada um deles um castmate.
+- O Castmates é um app gratuito de roleplay para iPhone que diz rodar o chat de personagens no aparelho, com 35 personagens prontos, personagens próprios, cenas em grupo, memória de sessões e controles de idade para o modo Mature opcional. É atualizado com frequência: a versão 1.3.14 chegou em 17 de d
+- [Castmates na App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — preço, histórico de versões, requisitos, classificação etária e rótulo de privacidade, verificados em 18 de dezembro de 2026.
+- [Site do Castmates](https://get-castmates.com) — recursos, preços, afirmações sobre o funcionamento no aparelho e FAQ, verificados em 18 de dezembro de 2026.
+- Castmates: AI Characters تطبيق iPhone للعب الأدوار ودردشة الشخصيات، مدرج في App Store باسم البائع Josip Markovic، وتفيد سياسة الخصوصية بأنه يُطوَّر ويُدار من كرواتيا. صدر لأول مرة في 6 يوليو 2026. تعكس هذه المراجعة صفحة App Store والموقع وسياسة الخصوصية كما جرى التحقق منها في 18 ديسمبر 2026.
+- **Castmates (الإصدار 1.3.14، صدر في 17 ديسمبر 2026) تطبيق مجاني على iPhone وiPad يولّد، بحسب مطوّره، محادثات الشخصيات على الجهاز بعد تنزيل النموذج مرة واحدة بحجم نحو 1.8 GB.** يضم 35 شخصية جاهزة ولا يطلب حسابًا.
+- مشاهد جماعية وشخصيات موسمية (الإصدار 1.3.11): شخصيتان في محادثة واحدة بالإنجليزية فقط، وست شخصيات ضمن Winter Nights حتى 6 يناير.
+- بطاقات الشخصيات (الإصداران 1.2.2 و1.3.2): بحسب الموقع وملاحظات الإصدار، استيراد بطاقات SillyTavern وChub وJanitorAI وRisuAI إضافة إلى ملفات CHARX وBYAF.
+- المحادثة والواجهة بالإنجليزية، إضافة إلى الإسبانية والفرنسية والإيطالية والبرتغالية (تجريبية)؛ المكالمات الصوتية بالإنجليزية فقط. لا ذكر لإصدار Android أو سطح المكتب.
+- الصيانة: صدر الإصدار الأول في 6 يوليو 2026، وصدر الإصدار 1.3.14 في 17 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- المنصات: iPhone وiPad بنظام iOS أو iPadOS 17.0 أو أحدث، بالإنجليزية وأربع لغات تجريبية (الإسبانية والفرنسية والإيطالية والبرتغالية). ولا يذكر أي مصدر دعم العربية.
+- تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وصفحتي الخصوصية والمحتوى فيه، وقد جرى التحقق منها في 18 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه.
+- **Castmates تطبيق للعب الأدوار تدردش فيه مع شخصيات خيالية، لكل منها قصة خلفية وجملة افتتاحية وعدة سيناريوهات.** يسرد الموقع 35 شخصية مكتوبة يدويًا في ثمانية أنواع (الرفاق، الرومانسية، الفانتازيا، الخيال العلمي، الأنمي، التاريخي، الغموض والرعب، المغامرة)، بمجموع 127 سيناريو، ويقول إن الشخصيات تردّ بأ
+- العنوان الفرعي في App Store هو "Private offline story game"، ويستمد التطبيق اسمه من طاقم شخصياته، أي "castmates".
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS أو iPadOS 17.0 أو أحدث، 83 MB)
+- الإصدار المُراجَع: 1.3.14، صدر في 17 ديسمبر 2026 بحسب صفحة App Store. تشترط الصفحة iPhone 12 Pro أو 13 Pro أو 14 أو أحدث، أو iPad بذاكرة 6 GB أو أكثر (وكانت ملاحظة الإصدار 1.2.8 بتاريخ 3 نوفمبر قد ذكرت أيضًا هواتف بذاكرة 4 GB). أعلنت تلك الملاحظة عن نموذج محلي جديد لا تسمّيه الصفحة ولا الموقع، وكان 
+- **تنزيل Castmates مجاني، وتُباع Pro باشتراك شهري أو سنوي أو بشراء لمرة واحدة مدى الحياة.** الأسعار أدناه من App Store الأمريكي حتى 18 ديسمبر 2026 وتختلف بحسب المتجر. تتجدد الاشتراكات حتى تلغيها في App Store.
+- يوميًا: 30، مكالمة 3، جماعية 5؛ شخصية مخصصة واحدة
+- تعرض متاجر ألمانيا وإسبانيا وفرنسا €7.99 و€34.99 و€49.99، والمتجر الياباني ¥1,100 و¥5,000 و¥7,000، والمتجر البرازيلي R$ 49,90 وR$ 199,90 وR$ 299,90. تشمل الفئة المجانية كل الشخصيات القياسية ولا تتطلب حسابًا. وتضيف ملاحظات الإصدار 5 رسائل جماعية مجانية يوميًا و3 شخصيات مستوردة مجانًا، بينما لا يزال ا
+- يجلب التشغيل الأول ملف نموذج لمرة واحدة بحجم نحو 1.8 GB يمكنك حذفه لاحقًا لتوفير المساحة. بعد ذلك يعمل التطبيق دون اتصال بحسب المطوّر.
+- تزيل Pro الحد اليومي وهي مطلوبة لوضع Mature؛ وتقول صفحة المحتوى إن الجهاز يحتاج إلى ذاكرة كافية لتشغيل نموذج Mature.
+- **المكالمات الصوتية (1.2.3).** اضغط على الهاتف في دردشة لتتصل بالشخصية. تقول ملاحظات الإصدار والموقع إن التعرف على الكلام والصوت المنطوق يعملان معًا على iPhone، فتعمل المكالمات دون اتصال أيضًا، بأصوات إنجليزية فقط وتنزيل لمرة واحدة بحجم نحو 360 MB؛ وتشمل الخطة المجانية 3 رسائل مكالمات يوميًا. ويذكر 
+- **بطاقات الشخصيات (1.2.2 و1.3.2).** يستورد Castmates بطاقات SillyTavern وChub وJanitorAI وRisuAI بصيغة PNG أو JSON (V1 وV2 وV3) مع lorebooks والتحيات البديلة، ويصدّر شخصياتك كبطاقات. وأضاف الإصدار 1.3.2 ملفات CHARX وBYAF ولصق روابط Chub أو RisuRealm، وبحسب ملاحظته 3 شخصيات مستوردة مجانًا. لا حاجة إل
+- **المشاهد الجماعية (1.3.11).** يمكن لشخصيتين مشاركة محادثة واحدة، وتسمية إحداهما تحدد من يجيب. بحسب ملاحظة الإصدار، 5 رسائل جماعية يوميًا مجانية وPro بلا حدود، وتعمل حاليًا في المحادثات الإنجليزية فقط.
+- **اللغات (1.3.0).** يمكنك المحادثة بالإسبانية أو الفرنسية أو الإيطالية أو البرتغالية (تجريبية) وتتلقى الرد باللغة نفسها، وإذا كان الهاتف مضبوطًا على إحداها تُترجَم الواجهة أيضًا. المكالمات الصوتية بالإنجليزية فقط.
+- **المحادثات السابقة والمساعدة في الكتابة (1.3.4 و1.3.5).** تضيف ملاحظات الإصدار استيراد سجلات المحادثة من SillyTavern وChub وCharacter.AI (CAI Tools) وAgnai وRisuAI وoobabooga وKoboldAI Lite، وزر "Write for me" الذي يقترح ثلاثة ردود.
+- **Winter Nights (1.3.11).** حدث موسمي حتى 6 يناير يضم ست شخصيات جديدة (Santa وMrs. Claus وSable وRowan وTheo وClara) ومشاهد موسمية جديدة لست شخصيات موجودة.
+- **يقول المطوّر إن المحادثات والشخصيات المخصصة والصور الرمزية والذكريات تبقى على iPhone، وإن الشركة لا تستلمها ولا تطّلع عليها ولا تخزنها أبدًا.** تذكر السياسة نوعًا واحدًا من التنزيل الخارجي: ملفات النموذج اللغوي التي تُنزَّل مرة واحدة من models.get-castmates.com المستضاف على Cloudflare R2.
+- **المكالمات الصوتية واستيراد البطاقات.** لم تجرّب PromptQuorum أيًّا منهما. التعرف والصوت على الجهاز وتنزيل الصوت بحجم 360 MB وصيغ البطاقات المدعومة مصدرها الموقع وملاحظات الإصدار والمطوّر، وسياسة الخصوصية أقدم من المكالمات الصوتية. كما لم تُجرَّب المشاهد الجماعية ولا الواجهة المترجمة، ولا يسمّي أي 
+- **السجل.** عمر التطبيق يزيد قليلًا على خمسة أشهر، ولا تقدم المصادر التزامًا بالدعم.
+- بحسب الموقع، نعم: يستورد Castmates بطاقات SillyTavern وChub وJanitorAI وRisuAI بصيغة PNG أو JSON (V1 وV2 وV3) مع lorebooks، ويمكنه تصدير شخصياتك. أضاف الإصدار 1.3.2 ملفات CHARX وBYAF وروابط Chub أو RisuRealm. تقول ملاحظة الإصدار إن أول 3 عمليات استيراد مجانية، ويقول الموقع إن البطاقة المستوردة تُحتس
+- تتيح الصفحة iPhone وiPad بالإصدار 17.0 أو أحدث؛ ولا يذكر أي مصدر إصدارًا لـ Android. وتذكر الصفحة iPhone 12 Pro أو 13 Pro أو 14 أو أحدث، أو iPad بذاكرة 6 GB أو أكثر.
+- هل يدعم Castmates اللغة العربية؟
+- لا يذكر أي مصدر العربية. اللغات هي الإنجليزية، ومنذ الإصدار 1.3.0 الإسبانية والفرنسية والإيطالية والبرتغالية بصورة تجريبية. المكالمات الصوتية والمشاهد الجماعية بالإنجليزية فقط.
+- هل يمكن لشخصيتين محادثتي في الوقت نفسه؟
+- نعم، منذ الإصدار 1.3.11. ابدأ مشهدًا جماعيًا من Discover أو من قائمة More في المحادثة. بحسب ملاحظة الإصدار، 5 رسائل جماعية يوميًا مجانية وPro بلا حدود، وبالإنجليزية فقط حاليًا.
+- هل ما زال Castmates يستخدم النموذج المحلي Impish Llama 3B؟
+- لا تسمّي الصفحة ولا الموقع النموذج الحالي. ذكر المطوّر Impish Llama 3B (مبني على Llama 3، بتكميم Q4_K_M، عبر llama.cpp) في 19 أكتوبر 2026، ثم أعلنت ملاحظة الإصدار 1.2.8 في 3 نوفمبر عن نموذج محلي جديد أصغر.
+- هل الاسم Castmates أم Cast Mates؟
+- بحسب الموقع هو كلمة واحدة: Castmates. ويشير الاسم إلى طاقم الشخصيات التي تحادثها، وكل منها castmate.
+- Castmates تطبيق iPhone مجاني للعب الأدوار يقول مطوّره إنه يشغّل محادثة الشخصيات على الجهاز، مع 35 شخصية جاهزة وشخصيات مخصصة ومشاهد جماعية وذاكرة للجلسات وضوابط عمرية لوضع Mature الاختياري. ويُحدَّث كثيرًا: صدر الإصدار 1.3.14 في 17 ديسمبر 2026. في المقابل هو مغلق المصدر، عمره يزيد قليلًا على خمسة أشه
+- [Castmates على App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — السعر وسجل الإصدارات والمتطلبات والتصنيف العمري وبطاقة الخصوصية، جرى التحقق منها في 18 ديسمبر 2026.
+- [موقع Castmates](https://get-castmates.com) — الميزات والأسعار وادعاءات التشغيل على الجهاز والأسئلة الشائعة، جرى التحقق منها في 18 ديسمبر 2026.
+- Castmates: AI Characters 是一款面向角色扮演和角色聊天的 iPhone 应用，在 App Store 中以卖家名称 Josip Markovic 上架，据其隐私政策，由位于克罗地亚的开发者开发并运营。它于 2026 年 7 月 6 日首次发布。本评测基于 2026 年 12 月 18 日核对的 App Store 页面、官网和隐私政策。
+- **Castmates（版本 1.3.14，2026年12月17日发布）是一款免费的 iPhone 和 iPad 应用，据开发者称，在一次性下载约 1.8 GB 的模型后，角色对话在设备上生成。**内置 35 个角色，无需账号。
+- 群组场景与节日角色（1.3.11 版）：两个角色同处一个聊天，仅限英语聊天；Winter Nights 活动的六个角色开放至1月6日。
+- 角色卡（1.2.2 和 1.3.2 版）：据官网和版本说明，可导入 SillyTavern、Chub、JanitorAI 和 RisuAI 角色卡，以及 CHARX 和 BYAF 文件。
+- 聊天和界面支持英语，以及西班牙语、法语、意大利语和葡萄牙语（测试版）；语音通话仅限英语。未提及 Android 或桌面版本。
+- 维护情况：首个版本于2026年7月6日发布，1.3.14 版于2026年12月17日发布，因此不适用项目停滞警告。
+- 平台：运行 iOS 或 iPadOS 17.0 及以上的 iPhone 和 iPad；支持英语和四种测试版语言（西班牙语、法语、意大利语、葡萄牙语）。任何来源都未提及中文支持。
+- 本评测基于 2026 年 12 月 18 日核对的 App Store 页面、开发者官网及其隐私和内容页面。PromptQuorum 没有安装、测试或评测该应用。
+- **Castmates 是一款角色扮演应用，你可以与虚构角色聊天，每个角色都有背景故事、开场白和多个场景。** 官网列出 35 个手写角色，分属八个类型（陪伴、浪漫、奇幻、科幻、动漫、历史、悬疑与恐怖、冒险），场景共 127 个，并称角色会用动作和场景描写来回应，而不是只回一两句话。你也可以通过名称、标语、人设、问候语、外貌、语气、标签和开场场景来创建角色，并选择友谊、浪漫、导师、对手或冒险等风格。持续到1月6日的 Winter Nights 活动新增六个节日角色，每个角色都有三段式故事。
+- App Store 副标题为“Private offline story game”，应用名称取自其角色阵容“castmates”。
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS 或 iPadOS 17.0 及以上，83 MB）
+- 评测版本：1.3.14，据 App Store 页面于2026年12月17日发布。页面要求 iPhone 12 Pro、13 Pro、14 或更新机型，或内存 6 GB 及以上的 iPad（11月3日的 1.2.8 版本说明还提到过 4 GB 内存的 iPhone）。该说明宣布换用新的本地模型，但页面和官网都未给出名称；开发者在2026年10月19日所说的是 Impish Llama 3B。官网称模型约 1.8 GB，另需下载约 360 MB 的语音数据（1.2.9 版本说明写的是约 220 MB）。
+- **Castmates 可免费下载，Pro 以月度或年度订阅，或一次性买断的方式销售。** 以下为 2026 年 12 月 18 日美国 App Store 的价格，各地区商店价格不同。订阅会持续续费，直到你在 App Store 中取消。
+- 每天 30 条、通话 3 条、群组 5 条；1 个自定义角色
+- 德国、西班牙和法国的商店显示 €7.99、€34.99 和 €49.99，日本商店显示 ¥1,100、¥5,000 和 ¥7,000，巴西商店显示 R$ 49,90、R$ 199,90 和 R$ 299,90。免费版包含全部标准角色，且无需账号。版本说明另提到每天 5 条免费群组消息和 3 个免费导入角色；官网仍写明导入的角色卡计为自定义角色。
+- 首次运行会获取一个约 1.8 GB 的一次性模型文件，之后可以删除以释放空间。此后，据开发者称，应用无需联网即可运行。
+- Pro 取消每日限制，也是 Mature 模式的前提；内容说明页面称，设备需要有足够内存来运行 Mature 模型。
+- **语音通话（1.2.3）。** 在聊天中点按电话图标即可呼叫角色。更新说明和官网称，语音识别和语音合成都在 iPhone 上运行，因此通话离线也能用；仅有英语声音，需一次性下载约 360 MB；免费方案每天包含 3 条通话消息。开发者称，识别使用 Apple 的设备端 SpeechAnalyzer（iOS 26）或 SFSpeechRecognizer（更早版本），语音使用 Kokoro（开发者说明）。据版本说明，自 1.2.9 版起每个角色都有自己的声音，因此10月26日提到的语音引擎可能已经更换。
+- **角色卡（1.2.2 和 1.3.2）。**Castmates 可导入 PNG 或 JSON（V1、V2、V3）格式的 SillyTavern、Chub、JanitorAI 和 RisuAI 角色卡，包含世界书和备选开场白，也可将自建角色导出为角色卡。1.3.2 版增加了 CHARX 和 BYAF 文件、粘贴 Chub 或 RisuRealm 链接，版本说明还称有 3 个免费导入角色。无需 API 密钥。
+- **群组场景（1.3.11）。**两个角色可共享一个聊天，点名即可指定由谁回答。版本说明称每天 5 条群组消息免费，Pro 不限量，目前仅支持英语聊天。
+- **语言（1.3.0）。**可用西班牙语、法语、意大利语或葡萄牙语（测试版）聊天并获得同语言回复；iPhone 设为这些语言时应用界面也会翻译。语音通话仅限英语。
+- **旧聊天与写作辅助（1.3.4 和 1.3.5）。**版本说明新增从 SillyTavern、Chub、Character.AI（CAI Tools）、Agnai、RisuAI、oobabooga 或 KoboldAI Lite 导入聊天记录，以及给出三条回复建议的“Write for me”按钮。
+- **Winter Nights（1.3.11）。**持续到1月6日的节日活动，新增六个角色（Santa、Mrs. Claus、Sable、Rowan、Theo 和 Clara），另有六个现有角色的节日新场景。
+- **开发者称对话、自定义角色、头像和记忆都保留在 iPhone 上，公司从不接收、查看或存储。**政策只列出一类远程下载：一次性下载的语言模型文件，来自托管在 Cloudflare R2 上的 models.get-castmates.com。
+- **语音通话与角色卡导入。** PromptQuorum 两者都没有试用。设备端识别与语音、360 MB 语音下载以及支持的角色卡格式来自官网、更新说明和开发者，隐私政策早于语音通话。群组场景和翻译后的界面同样未试用，任何来源都未给出当前模型名称。
+- **使用记录。**应用发布仅五个多月，来源中没有任何支持承诺。
+- 据官网可以：Castmates 支持导入 PNG 或 JSON（V1、V2、V3）格式的 SillyTavern、Chub、JanitorAI 和 RisuAI 角色卡（含世界书），也能导出自建角色。1.3.2 版增加了 CHARX、BYAF 文件和 Chub 或 RisuRealm 链接。版本说明称前 3 次导入免费，官网称导入的角色卡计为自定义角色。PromptQuorum 未测试导入功能。
+- 商店页面支持 17.0 及以上版本的 iPhone 和 iPad；没有来源提到 Android 版本。页面列出的要求是 iPhone 12 Pro、13 Pro、14 或更新机型，或内存 6 GB 及以上的 iPad。
+- 任何来源都未提及中文。支持的语言是英语，以及自 1.3.0 版起以测试版提供的西班牙语、法语、意大利语和葡萄牙语。语音通话和群组场景仅限英语。
+- 可以，自 1.3.11 版起。可从 Discover 或聊天中的 More 菜单发起群组场景。版本说明称每天 5 条群组消息免费，Pro 不限量，目前仅支持英语聊天。
+- Castmates 的本地 AI 模型还是 Impish Llama 3B 吗？
+- 页面和官网都未给出当前模型名称。开发者在2026年10月19日称使用 Impish Llama 3B（基于 Llama 3，Q4_K_M，经 llama.cpp 运行）；11月3日的 1.2.8 版本说明宣布换用更小的新本地模型。
+- 应该写作 Castmates 还是 Cast Mates？
+- 据官网是一个词：Castmates。名称指的是与你聊天的角色阵容，每个角色都是一个 castmate。
+- Castmates 是一款免费的 iPhone 角色扮演应用，称角色聊天在设备上运行，提供 35 个现成角色、自定义角色、群组场景、会话记忆，以及针对可选 Mature 模式的年龄控制。它更新频繁：1.3.14 版于2026年12月17日发布。另一方面，它是闭源的，发布仅五个多月，评分人数很少，英语以外的语言仍是测试版，并且需要内存 6 GB 及以上的较新 iPhone。适合想要免账号角色聊天、能接受一款年轻闭源应用的成年人；想要开源代码和自选模型的读者可对比 [SillyTavern](/zh/local-llms/sillytavern-review) 或 [PocketPal AI](/
+- [App Store 上的 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 价格、版本历史、系统要求、年龄分级和隐私标签，2026 年 12 月 18 日核对。
+- [Castmates 官网](https://get-castmates.com) — 功能、价格、设备上运行的说法和常见问题，2026 年 12 月 18 日核对。
+- Castmates: AI Characters는 롤플레이와 캐릭터 채팅을 위한 iPhone 앱으로, App Store에는 판매자명 Josip Markovic으로 등록되어 있으며 개인정보 처리방침에 따르면 크로아티아에서 개발·운영됩니다. 2026년 7월 6일에 처음 출시되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 웹사이트, 개인정보 처리방침을 반영합니다.
+- **Castmates(버전 1.3.14, 2026년 12월 17일 출시)는 개발자에 따르면 약 1.8 GB 모델을 한 번 내려받은 뒤 캐릭터 대화를 기기에서 생성하는 무료 iPhone·iPad 앱입니다.** 기본 캐릭터 35종을 제공하며 계정이 필요 없습니다.
+- 그룹 장면과 연말 캐릭터(버전 1.3.11): 한 채팅에 캐릭터 두 명, 영어 채팅에서만 지원합니다. Winter Nights 캐릭터 6종은 1월 6일까지 진행되는 이벤트로 제공됩니다.
+- 캐릭터 카드(버전 1.2.2 및 1.3.2): 웹사이트와 릴리스 노트에 따르면 SillyTavern, Chub, JanitorAI, RisuAI 카드와 CHARX, BYAF 파일을 가져올 수 있습니다.
+- 채팅과 화면은 영어와 스페인어, 프랑스어, 이탈리아어, 포르투갈어(베타)를 지원하며, 음성 통화는 영어만 됩니다. Android나 데스크톱 버전은 언급이 없습니다.
+- 유지 관리: 첫 출시는 2026년 7월 6일, 버전 1.3.14는 2026년 12월 17일에 나왔으므로 방치 프로젝트 경고는 해당하지 않습니다.
+- 플랫폼: iOS 또는 iPadOS 17.0 이상의 iPhone과 iPad이며, 영어와 베타 언어 4종(스페인어, 프랑스어, 이탈리아어, 포르투갈어)을 지원합니다. 한국어 지원은 어느 출처에도 없습니다.
+- 이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 개발자 웹사이트와 개인정보·콘텐츠 페이지에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다.
+- **Castmates는 배경 이야기, 첫 대사, 여러 시나리오를 가진 가상의 캐릭터와 채팅하는 롤플레이 앱입니다.** 웹사이트에는 직접 쓴 캐릭터 35종이 여덟 개 장르(컴패니언, 로맨스, 판타지, SF, 애니메, 역사, 미스터리·호러, 모험)로 나뉘어 있고 시나리오는 총 127개이며, 캐릭터는 한 줄 답변이 아니라 행동과 장면 묘사를 곁들여 답한다고 나와 있습니다. 이름, 한 줄 소개, 페르소나, 인사말, 외모, 말투, 태그, 첫 시나리오를 정해 직접 캐릭터를 만들고 우정, 로맨스, 멘토링, 라이벌, 모험 같은 스타일을 고를 수도
+- App Store 부제는 "Private offline story game"이며, 앱 이름은 캐릭터 출연진을 뜻하는 "castmates"에서 따왔습니다.
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS 또는 iPadOS 17.0 이상, 83 MB)
+- 검토 버전: 1.3.14, App Store 페이지 기준 2026년 12월 17일 출시. 페이지는 iPhone 12 Pro, 13 Pro, 14 이상 또는 메모리 6 GB 이상의 iPad를 요구합니다(11월 3일자 1.2.8 릴리스 노트는 4 GB iPhone도 언급했습니다). 이 노트는 새 로컬 모델을 알렸지만 페이지와 웹사이트 모두 이름을 밝히지 않으며, 개발자는 2026년 10월 19일에 Impish Llama 3B라고 설명했습니다. 웹사이트는 모델을 약 1.8 GB, 별도의 음성 데이터를 약 360 MB로 안내합니다(1.2.
+- **Castmates는 무료로 내려받을 수 있으며 Pro는 월간·연간 구독 또는 한 번 결제하는 평생 구매로 판매됩니다.** 아래 가격은 2026년 12월 18일 기준 미국 App Store 가격이며 스토어마다 다릅니다. 구독은 App Store에서 해지할 때까지 갱신됩니다.
+- 하루 30건·통화 3건·그룹 5건, 커스텀 1개
+- 독일, 스페인, 프랑스 스토어는 €7.99, €34.99, €49.99를, 일본 스토어는 ¥1,100, ¥5,000, ¥7,000을, 브라질 스토어는 R$ 49,90, R$ 199,90, R$ 299,90을 표시합니다. 한국 스토어 가격은 확인하지 못했습니다. 무료 단계에는 모든 기본 캐릭터가 포함되며 계정이 필요 없습니다. 릴리스 노트에는 하루 무료 그룹 메시지 5건과 무료 가져오기 캐릭터 3개가 추가로 나오며, 웹사이트는 여전히 가져온 카드를 커스텀 캐릭터로 센다고 안내합니다.
+- 첫 실행 때 약 1.8 GB의 일회성 모델 파일을 가져오며, 나중에 삭제해 저장 공간을 확보할 수 있습니다. 이후에는 개발자에 따르면 연결 없이 작동합니다.
+- Pro는 일일 한도를 없애며 Mature 모드에 필요합니다. 콘텐츠 안내 페이지에 따르면 Mature 모델을 실행할 수 있는 충분한 메모리를 갖춘 기기가 필요합니다.
+- **음성 통화(1.2.3).** 채팅에서 전화 아이콘을 탭해 캐릭터에게 전화합니다. 릴리스 노트와 웹사이트에 따르면 음성 인식과 음성 출력이 모두 iPhone에서 실행되므로 통화는 오프라인에서도 작동하며, 영어 음성만 지원하고 약 360 MB를 한 번 내려받아야 합니다. 무료 플랜에는 하루 3개의 통화 메시지가 포함됩니다. 개발자는 인식에 Apple의 기기 내 SpeechAnalyzer(iOS 26) 또는 SFSpeechRecognizer(이전 버전), 음성에 Kokoro를 사용한다고 밝혔습니다(개발자 설명). 릴리스 노트에 따르면
+- **캐릭터 카드(1.2.2 및 1.3.2).** Castmates는 SillyTavern, Chub, JanitorAI, RisuAI 카드를 PNG 또는 JSON(V1, V2, V3)으로, 로어북과 대체 인사말까지 가져오며 직접 만든 캐릭터를 카드로 내보냅니다. 1.3.2에서는 CHARX와 BYAF 파일, Chub·RisuRealm 링크 붙여넣기, 릴리스 노트 기준 무료 가져오기 캐릭터 3개가 추가됐습니다. API 키는 필요 없습니다.
+- **그룹 장면(1.3.11).** 캐릭터 두 명이 한 채팅에 함께할 수 있으며, 이름을 부르면 누가 답할지 정해집니다. 릴리스 노트에 따르면 하루 그룹 메시지 5건이 무료이고 Pro는 무제한이며, 현재는 영어 채팅에서만 됩니다.
+- **언어(1.3.0).** 스페인어, 프랑스어, 이탈리아어, 포르투갈어(베타)로 대화하면 같은 언어로 답하며, iPhone을 해당 언어로 설정하면 앱 화면도 번역됩니다. 음성 통화는 영어만 지원합니다.
+- **이전 대화와 작성 도움(1.3.4 및 1.3.5).** 릴리스 노트에 따르면 SillyTavern, Chub, Character.AI(CAI Tools), Agnai, RisuAI, oobabooga, KoboldAI Lite의 대화 기록을 가져올 수 있고, 답장 세 개를 제안하는 "Write for me" 버튼이 추가됐습니다.
+- **Winter Nights(1.3.11).** 1월 6일까지의 연말 이벤트로, 새 캐릭터 6종(Santa, Mrs. Claus, Sable, Rowan, Theo, Clara)과 기존 캐릭터 6종의 새 장면이 더해집니다.
+- **개발자는 대화, 커스텀 캐릭터, 아바타, 메모리가 iPhone에 머물며 회사가 이를 받거나 보거나 저장하지 않는다고 설명합니다.** 정책이 언급하는 원격 다운로드는 언어 모델 파일 한 종류이며, Cloudflare R2에서 호스팅되는 models.get-castmates.com에서 한 번 내려받습니다.
+- **음성 통화와 카드 가져오기.** PromptQuorum은 둘 다 사용해 보지 않았습니다. 기기 내 인식과 음성, 360 MB 음성 다운로드, 지원되는 카드 형식은 웹사이트, 릴리스 노트, 개발자에게서 나온 것이며 개인정보 처리방침은 음성 통화보다 앞선 것입니다. 그룹 장면과 번역된 화면도 시험하지 않았으며, 현재 모델 이름을 밝힌 출처는 없습니다.
+- **실적.** 출시된 지 다섯 달이 조금 넘었고, 출처에는 지원 약속이 없습니다.
+- 웹사이트에 따르면 가능합니다. SillyTavern, Chub, JanitorAI, RisuAI 카드를 PNG 또는 JSON(V1, V2, V3)으로 로어북까지 가져오고, 직접 만든 캐릭터도 내보낼 수 있습니다. 1.3.2에서 CHARX, BYAF 파일과 Chub·RisuRealm 링크가 추가됐습니다. 릴리스 노트는 처음 3건의 가져오기가 무료라고 하고, 웹사이트는 가져온 카드를 커스텀 캐릭터로 센다고 합니다. PromptQuorum은 가져오기를 시험하지 않았습니다.
+- 페이지는 버전 17.0 이상의 iPhone과 iPad를 지원합니다. Android 버전을 언급한 출처는 없습니다. 페이지는 iPhone 12 Pro, 13 Pro, 14 이상 또는 메모리 6 GB 이상의 iPad를 명시합니다.
+- 어느 출처에도 한국어는 없습니다. 지원 언어는 영어와, 버전 1.3.0부터 베타로 제공되는 스페인어, 프랑스어, 이탈리아어, 포르투갈어입니다. 음성 통화와 그룹 장면은 영어만 됩니다.
+- 네, 버전 1.3.11부터 가능합니다. Discover나 채팅의 More 메뉴에서 그룹 장면을 시작합니다. 릴리스 노트에 따르면 하루 5건이 무료이고 Pro는 무제한이며, 현재는 영어 채팅만 지원합니다.
+- Castmates는 아직도 로컬 모델 Impish Llama 3B를 쓰나요?
+- 페이지와 웹사이트 모두 현재 모델 이름을 밝히지 않습니다. 개발자는 2026년 10월 19일에 Impish Llama 3B(Llama 3 기반, Q4_K_M, llama.cpp)라고 설명했고, 11월 3일자 1.2.8 릴리스 노트는 더 작은 새 로컬 모델을 알렸습니다.
+- Castmates와 Cast Mates 중 어느 표기가 맞나요?
+- 웹사이트에 따르면 한 단어인 Castmates입니다. 대화 상대가 되는 캐릭터 출연진을 뜻하며, 각 캐릭터가 castmate입니다.
+- Castmates는 캐릭터 채팅을 기기에서 실행한다고 밝히는 무료 iPhone 롤플레이 앱으로, 기본 캐릭터 35종, 커스텀 캐릭터, 그룹 장면, 세션 메모리, 선택형 Mature 모드의 연령 통제를 갖췄습니다. 업데이트가 잦아 버전 1.3.14가 2026년 12월 17일에 나왔습니다. 반면 소스가 비공개이고, 출시 다섯 달 남짓이며, 평가 수가 적고, 영어 외 언어는 베타이며, 메모리 6 GB 이상의 비교적 최신 iPhone이 필요합니다. 계정 없이 캐릭터 채팅을 원하고 신생 비공개 앱을 받아들일 수 있는 성인에게 맞습니다. 공개
+- [App Store의 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 가격, 버전 기록, 요구 사항, 연령 등급, 개인정보 라벨. 2026년 12월 18일 확인.
+- [Castmates 웹사이트](https://get-castmates.com) — 기능, 가격, 기기 내 실행 주장, FAQ. 2026년 12월 18일 확인.
+
+## 2026-12-18 (vs origin/main)
+- AI Character Chat: Castmates is an iPhone app for roleplay and character chat, listed on the App Store under the seller name Josip Markovic and, according to its privacy policy, developed and operated from Croatia. It was first released on 6 July 2026. This review reflects its App Store listing, web
+- **Castmates (version 1.3.14, released 17 December 2026) is a free iPhone and iPad app that, per its maker, generates character chats on the device after a one-time model download of about 1.8 GB.** It has 35 ready-made characters and needs no account.
+- Group scenes and holiday characters (version 1.3.11): two characters in one chat, English chats only; six Winter Nights characters until 6 January.
+- Character cards (versions 1.2.2 and 1.3.2): import SillyTavern, Chub, JanitorAI and RisuAI cards, plus CHARX and BYAF files, per the website and release notes.
+- Chat and interface in English, plus Spanish, French, Italian and Portuguese (beta); voice calls are English only. No Android or desktop version is mentioned.
+- Maintenance: the first release was on 6 July 2026 and version 1.3.14 followed on 17 December 2026, so no stale-project warning applies.
+- Platforms: iPhone and iPad on iOS or iPadOS 17.0 or later, in English plus four beta languages (Spanish, French, Italian, Portuguese).
+- This review is based on the App Store listing, the developer\'s website and its privacy and content pages as they stood on 18 December 2026. PromptQuorum has not installed, tested or benchmarked the app.
+- **Castmates is a roleplay app where you chat with fictional characters, each with a backstory, an opening line and several scenarios.** The website lists 35 hand-written characters across eight genres (Companions, Romance, Fantasy, Sci-Fi, Anime, Historical, Mystery & Horror and Adventure), 127 scen
+- The App Store subtitle is "Private offline story game", and the app takes its name from its cast of characters, the "castmates".
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB; listing: up to 1.9 GB)
+- [get-castmates.com/privacy](https://get-castmates.com/privacy) (dated 10 October 2026)
+- Version reviewed: 1.3.14, released on 17 December 2026 per the App Store listing. The listing asks for an iPhone 12 Pro, 13 Pro, 14 or newer, or an iPad with 6 GB of memory or more (the 1.2.8 release note of 3 November had named 4 GB iPhones too). That note announced a new local model; neither the l
+- **Castmates is free to download, and Pro is sold as a monthly or annual subscription or as a one-time lifetime purchase.** The prices below are from the US App Store on 18 December 2026 and differ by storefront. Subscriptions renew until you cancel in the App Store.
+- Per day: 30 msgs, 3 call, 5 group msgs; 1 custom character
+- The German, Spanish and French stores show €7.99, €34.99 and €49.99; the Japanese store ¥1,100, ¥5,000 and ¥7,000; the Brazilian store R$ 49,90, R$ 199,90 and R$ 299,90. The free tier includes the whole standard cast and needs no account. Release notes add 5 free group messages a day and 3 free impo
+- The first run fetches a one-time model file of about 1.8 GB, which you can delete later to free space. After that, the developer says the app works without a connection.
+- Tap the phone in a chat to talk to the character out loud. The voice is a one-time download of about 360 MB, fetched ahead on Wi-Fi since version 1.3.13, and the free plan allows 3 call messages a day.
+- Pro removes the daily limit and is required for the Mature mode; the content page says the device needs enough memory to run the mature model.
+- **Voice calls (1.2.3).** Tap the phone in a chat to call a character. The release notes and the website say speech recognition and the spoken voice both run on the iPhone, so calls also work offline, with English voices only and a one-time download of about 360 MB; the free plan includes 3 call mess
+- **Character cards (1.2.2 and 1.3.2).** Castmates imports SillyTavern, Chub, JanitorAI and RisuAI cards as PNG or JSON (V1, V2 and V3), including lorebooks and alternate greetings, and exports your own characters as cards. Version 1.3.2 added CHARX and BYAF files, pasted Chub or RisuRealm links and, 
+- **Battery use.** The FAQ says replies draw power much like a game and that nothing runs in the background; the 1.3.1 release note says messages your characters send while you are away are written in the background.
+- **Group scenes (1.3.11).** Two characters can share one chat; name one to pick who answers. The release note says 5 group messages a day are free, Pro is unlimited, and group scenes work in English chats only for now.
+- **Languages (1.3.0).** Chat in Spanish, French, Italian or Portuguese (beta) and get answers in that language; with the iPhone set to one of them the app is translated too. Voice calls are English only.
+- **Old chats and writing help (1.3.4 and 1.3.5).** The release notes add import of chat histories from SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga or KoboldAI Lite, and a "Write for me" button that suggests three replies.
+- **Winter Nights (1.3.11).** A holiday event until 6 January with six new characters (Santa, Mrs. Claus, Sable, Rowan, Theo and Clara) and new holiday scenes for six existing ones.
+- **The developer says conversations, custom characters, avatars and memories stay on the iPhone and that the company never receives, sees or stores them.** The policy names one kind of remote download: the one-time language-model files, fetched from models.get-castmates.com on Cloudflare R2.
+- The App Store label reads "Data Not Linked to You", in line with the [privacy policy](https://get-castmates.com/privacy), dated 10 October 2026, which says anonymous usage events go to Mixpanel (app opens, onboarding progress, paywall views and message counts, tied to a random on-device identifier, 
+- **The privacy policy does not mention voice calls (1.2.3).** It is dated 10 October 2026, before they shipped, and says nothing about speech recognition, voice output or the voice download. The website and the release notes say recognition and the voice both run on the phone, so audio stays on the p
+- **The App Store rates Castmates 18+ and flags frequent sexual content or nudity and suggestive themes; the developer\'s content page says it runs by default in a safe-for-work mode (no explicit content), and the age rating remains 18+.** The details below come from that page, and PromptQuorum has no
+- **Always blocked.** Per that page, an on-device filter on chat messages and created characters is meant to block any sexualization of minors and other clearly illegal content in every mode.
+- **Voice calls and card import.** PromptQuorum did not try either. The on-device recognition and voice, the 360 MB voice download and the supported card formats come from the website, the release notes and the developer, and the privacy policy predates voice calls. Group scenes and the translated int
+- **Company details.** The website shows "© 2026 Castmates" and a support email, the App Store copyright line names Markovic Software, obrt za usluge, and the privacy policy names no legal entity.
+- **Track record.** The app is a little over five months old and the sources give no support commitment.
+- Per the website, yes: Castmates imports SillyTavern, Chub, JanitorAI and RisuAI cards as PNG or JSON (V1, V2 and V3), including lorebooks, and can export your own characters. Version 1.3.2 added CHARX and BYAF files and Chub or RisuRealm links. The release note says the first 3 imports are free; the
+- The listing allows iPhone and iPad on version 17.0 or later; none of the sources mention an Android version. The listing names iPhone 12 Pro, 13 Pro, 14 or newer, or an iPad with 6 GB of memory or more.
+- The App Store listing says nothing is logged on the developer\'s servers or used to train models. The privacy policy says the company never receives, sees or stores conversations. PromptQuorum has not verified this.
+- Which languages does Castmates support?
+- English, plus Spanish, French, Italian and Portuguese in beta since version 1.3.0, both for chat and, when the iPhone is set to that language, for the interface. Voice calls and group scenes are English only.
+- Can two characters chat with me at once?
+- Yes, since version 1.3.11. Start a group scene from Discover or from the More menu in a chat. Per the release note, 5 group messages a day are free, Pro is unlimited, and it works in English chats only for now.
+- Does Castmates still use Impish Llama 3B?
+- The current model is not named on the listing or website. The developer named Impish Llama 3B (Llama 3 based, Q4_K_M, via llama.cpp) on 19 October 2026; the 1.2.8 release note of 3 November announced a new, smaller local model.
+- Is Castmates one word, or Cast Mates?
+- It is one word, Castmates, according to the website. The name refers to the cast of characters you chat with, each one a castmate.
+- Developer update, 26 October 2026 (before 1.2.8): version 1.2.2 added character-card import and export, version 1.2.3 added voice calls, and three Halloween characters brought the cast to 35 characters and 127 scenarios. According to the developer, the model, the RAM requirement and the privacy labe
+- Castmates is a free iPhone roleplay app that says its character chat runs on the device, with 35 ready-made characters, custom characters, group scenes, session memory and age controls for its optional Mature mode. It is updated often: version 1.3.14 arrived on 17 December 2026. Against that, it is 
+- [Castmates on the App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — price, version history, requirements, age rating and privacy label, read on 18 December 2026.
+- [Castmates website](https://get-castmates.com) — features, pricing, on-device claims and FAQ, read on 18 December 2026.
+- [Castmates privacy policy](https://get-castmates.com/privacy) — data handling, analytics and model hosting, dated 10 October 2026.
+- [Castmates content and safety page](https://get-castmates.com/age-suitability) — age gating, Mature mode and content filter (dated 30 June 2026).
+- KI-Figuren-Chat: Castmates ist eine iPhone-App für Rollenspiele und Charakterchats, die im App Store unter dem Verkäufernamen Josip Markovic geführt wird und laut Datenschutzerklärung in Kroatien entwickelt und betrieben wird. Sie erschien erstmals am 6. Juli 2026. Diese Rezension gibt den App-Store
+- **Castmates (Version 1.3.14, erschienen am 17. Dezember 2026) ist eine kostenlose App für iPhone und iPad, die laut Entwickler Charakterchats nach einem einmaligen Modell-Download von etwa 1,8 GB auf dem Gerät erzeugt.** Sie bietet 35 fertige Charaktere und braucht kein Konto.
+- Gruppenszenen und Feiertagscharaktere (Version 1.3.11): zwei Charaktere in einem Chat, nur in englischen Chats; sechs Winter-Nights-Charaktere bis 6. Januar.
+- Charakterkarten (Versionen 1.2.2 und 1.3.2): laut Website und Release Notes Import von SillyTavern-, Chub-, JanitorAI- und RisuAI-Karten sowie von CHARX- und BYAF-Dateien.
+- Chat und Oberfläche auf Englisch sowie Spanisch, Französisch, Italienisch und Portugiesisch (Beta); Sprachanrufe nur auf Englisch. Eine Android- oder Desktop-Version wird nicht erwähnt.
+- Pflege: Die erste Veröffentlichung erfolgte am 6. Juli 2026, Version 1.3.14 folgte am 17. Dezember 2026, daher gilt keine Warnung vor einem veralteten Projekt.
+- Plattformen: iPhone und iPad ab iOS bzw. iPadOS 17.0, auf Englisch sowie in vier Beta-Sprachen (Spanisch, Französisch, Italienisch, Portugiesisch).
+- Diese Rezension stützt sich auf den App-Store-Eintrag, die Website des Entwicklers sowie dessen Datenschutz- und Inhaltsseiten, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet oder gemessen.
+- **Castmates ist eine Rollenspiel-App, in der Sie mit fiktiven Charakteren chatten, die jeweils eine Hintergrundgeschichte, einen Eröffnungssatz und mehrere Szenarien haben.** Die Website nennt 35 handgeschriebene Charaktere in acht Genres (Begleiter, Romantik, Fantasy, Sci-Fi, Anime, Historisch, Mys
+- Der Untertitel im App Store lautet „Private offline story game“, und die App trägt ihren Namen nach ihrer Besetzung aus Charakteren, den „Castmates“.
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS ab 17.0, 83 MB; Eintrag: bis 1,9 GB)
+- Geprüfte Version: 1.3.14, laut App-Store-Eintrag am 17. Dezember 2026 veröffentlicht. Der Eintrag verlangt ein iPhone 12 Pro, 13 Pro, 14 oder neuer oder ein iPad mit mindestens 6 GB Arbeitsspeicher (die Release Note zu 1.2.8 vom 3. November hatte auch iPhones mit 4 GB genannt). Diese Release Note kü
+- **Castmates ist kostenlos ladbar, und Pro wird als Monats- oder Jahresabo oder als einmaliger Lifetime-Kauf verkauft.** Die Preise stammen aus dem deutschen App Store (Stand 18. Dezember 2026) und unterscheiden sich je nach Storefront. Abos verlängern sich, bis Sie im App Store kündigen.
+- Pro Tag: 30 Nachr., 3 Anruf, 5 Gruppe; 1 eigener Charakter
+- Der US-Store zeigt 6,99 $, 29,99 $ und 44,99 $. Die kostenlose Stufe enthält die gesamte Standardbesetzung und erfordert kein Konto. Die Release Notes nennen zusätzlich 5 kostenlose Gruppennachrichten pro Tag und 3 kostenlose importierte Charaktere; laut Website zählt eine importierte Karte weiterhi
+- Beim ersten Start wird eine einmalige Modelldatei von etwa 1,8 GB geladen, die Sie später löschen können, um Speicher freizugeben. Danach funktioniert die App laut Entwickler ohne Verbindung.
+- Tippen Sie in einem Chat auf das Telefon-Symbol, um laut mit dem Charakter zu sprechen. Die Stimme ist ein einmaliger Download von etwa 360 MB, der seit Version 1.3.13 vorab per WLAN geladen wird, und die kostenlose Stufe erlaubt 3 Anruf-Nachrichten pro Tag.
+- Pro hebt das Tageslimit auf und ist für den Mature-Modus nötig; laut Inhaltsseite braucht das Gerät genug Arbeitsspeicher für das Mature-Modell.
+- **Sprachanrufe (1.2.3).** Tippen Sie in einem Chat auf das Telefon, um einen Charakter anzurufen. Release Notes und Website sagen, dass Spracherkennung und gesprochene Stimme beide auf dem iPhone laufen, Anrufe also auch offline funktionieren, mit ausschließlich englischen Stimmen und einem einmalig
+- **Charakterkarten (1.2.2 und 1.3.2).** Castmates importiert Karten von SillyTavern, Chub, JanitorAI und RisuAI als PNG oder JSON (V1, V2 und V3), samt Lorebooks und alternativen Begrüßungen, und exportiert eigene Charaktere als Karten. Version 1.3.2 ergänzte CHARX- und BYAF-Dateien, eingefügte Chub-
+- **Akkuverbrauch.** Laut FAQ verbrauchen Antworten ähnlich viel Strom wie ein Spiel, und im Hintergrund läuft nichts; laut der Release Note zu 1.3.1 werden Nachrichten, die Charaktere während Ihrer Abwesenheit senden, im Hintergrund geschrieben.
+- **Gruppenszenen (1.3.11).** Zwei Charaktere können sich einen Chat teilen; wer namentlich angesprochen wird, antwortet. Laut Release Note sind 5 Gruppennachrichten pro Tag kostenlos, Pro ist unbegrenzt, und Gruppenszenen funktionieren vorerst nur in englischen Chats.
+- **Sprachen (1.3.0).** Sie können auf Spanisch, Französisch, Italienisch oder Portugiesisch (Beta) chatten und erhalten Antworten in dieser Sprache; ist das iPhone darauf eingestellt, ist auch die App übersetzt. Sprachanrufe gibt es nur auf Englisch.
+- **Alte Chats und Schreibhilfe (1.3.4 und 1.3.5).** Die Release Notes ergänzen den Import von Chatverläufen aus SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga oder KoboldAI Lite und eine Schaltfläche „Write for me“ mit drei Antwortvorschlägen.
+- **Winter Nights (1.3.11).** Ein Feiertagsereignis bis 6. Januar mit sechs neuen Charakteren (Santa, Mrs. Claus, Sable, Rowan, Theo und Clara) und neuen Feiertagsszenen für sechs vorhandene.
+- **Laut Entwickler bleiben Gespräche, eigene Charaktere, Avatare und Erinnerungen auf dem iPhone, und das Unternehmen erhält, sieht oder speichert sie nie.** Die Erklärung nennt eine Art von Fremd-Download: die einmaligen Sprachmodell-Dateien von models.get-castmates.com, gehostet bei Cloudflare R2.
+- **Die Datenschutzerklärung erwähnt Sprachanrufe (1.2.3) nicht.** Sie wurde zuletzt am 10. Oktober 2026 aktualisiert, vor deren Erscheinen, und sagt nichts zu Spracherkennung, Sprachausgabe oder Sprach-Download. Laut Website und Release Notes laufen Erkennung und Stimme beide auf dem Telefon, das Aud
+- **Der App Store stuft Castmates ab 18 ein und nennt häufige sexuelle Inhalte oder Nacktheit sowie anzügliche Themen; die Inhaltsseite des Entwicklers sagt, die App laufe standardmäßig in einem Safe-for-Work-Modus (ohne explizite Inhalte); die Altersfreigabe bleibt ab 18.** Die Details stammen von di
+- **Immer gesperrt.** Laut dieser Seite soll ein Filter auf dem Gerät für Chatnachrichten und erstellte Charaktere in jedem Modus jede Sexualisierung Minderjähriger und andere eindeutig illegale Inhalte blockieren.
+- **Sprachanrufe und Kartenimport.** PromptQuorum hat keines von beiden ausprobiert. Die Erkennung und Stimme auf dem Gerät, der Sprach-Download von 360 MB und die unterstützten Kartenformate stammen von Website, Release Notes und Entwickler, und die Datenschutzerklärung ist älter als die Sprachanrufe
+- **Unternehmensangaben.** Die Website zeigt „© 2026 Castmates“ und eine Support-E-Mail, die Copyright-Zeile im App Store nennt Markovic Software, obrt za usluge, und die Datenschutzerklärung nennt keine juristische Person.
+- **Erfahrungswerte.** Die App ist gut fünf Monate alt, und die Quellen machen keine Support-Zusage.
+- Laut Website ja: Castmates importiert Karten von SillyTavern, Chub, JanitorAI und RisuAI als PNG oder JSON (V1, V2 und V3), samt Lorebooks, und kann eigene Charaktere exportieren. Version 1.3.2 ergänzte CHARX- und BYAF-Dateien sowie Chub- oder RisuRealm-Links. Laut Release Note sind die ersten 3 Imp
+- Der Eintrag erlaubt iPhone und iPad ab Version 17.0; keine der Quellen erwähnt eine Android-Version. Der Eintrag nennt iPhone 12 Pro, 13 Pro, 14 oder neuer oder ein iPad mit mindestens 6 GB Arbeitsspeicher.
+- Laut App-Store-Eintrag wird nichts auf den Servern des Entwicklers protokolliert oder zum Training von Modellen verwendet. Die Datenschutzerklärung sagt, das Unternehmen erhalte, sehe oder speichere Gespräche nie. PromptQuorum hat das nicht überprüft.
+- Welche Sprachen unterstützt Castmates?
+- Englisch sowie seit Version 1.3.0 Spanisch, Französisch, Italienisch und Portugiesisch als Beta, für den Chat und, wenn das iPhone auf diese Sprache eingestellt ist, für die Oberfläche. Deutsch nennt keine der Quellen. Sprachanrufe und Gruppenszenen gibt es nur auf Englisch.
+- Können zwei Charaktere gleichzeitig mit mir chatten?
+- Ja, seit Version 1.3.11. Eine Gruppenszene starten Sie über Discover oder über das More-Menü eines Chats. Laut Release Note sind 5 Gruppennachrichten pro Tag kostenlos, Pro ist unbegrenzt, und es funktioniert vorerst nur in englischen Chats.
+- Nutzt Castmates noch Impish Llama 3B als lokales Modell?
+- Eintrag und Website nennen das aktuelle Modell nicht. Der Entwickler hatte am 19. Oktober 2026 Impish Llama 3B (auf Llama 3 basierend, Q4_K_M, über llama.cpp) genannt; die Release Note zu 1.2.8 vom 3. November kündigte ein neues, kleineres lokales Modell an.
+- Heißt es Castmates oder Cast Mates?
+- Laut Website ist es ein Wort: Castmates. Der Name bezieht sich auf die Besetzung der Charaktere, mit denen Sie chatten, jeder davon ein Castmate.
+- Update des Entwicklers, 26. Oktober 2026 (vor 1.2.8): Version 1.2.2 brachte Import und Export von Charakterkarten, Version 1.2.3 brachte Sprachanrufe, und drei Halloween-Charaktere erweiterten die Besetzung auf 35 Charaktere und 127 Szenarien. Laut Entwickler sind Modell, RAM-Anforderung und Datensc
+- Castmates ist eine kostenlose iPhone-Rollenspiel-App, die laut Entwickler ihren Charakterchat auf dem Gerät ausführt, mit 35 fertigen Charakteren, eigenen Charakteren, Gruppenszenen, Sitzungsgedächtnis und Alterskontrollen für den optionalen Mature-Modus. Sie wird häufig aktualisiert: Version 1.3.14
+- [Castmates im App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — Preis, Versionshistorie, Anforderungen, Altersfreigabe und Datenschutzlabel, geprüft am 18. Dezember 2026.
+- [Castmates-Website](https://get-castmates.com) — Funktionen, Preise, Angaben zur Ausführung auf dem Gerät und FAQ, geprüft am 18. Dezember 2026.
+- [Castmates-Seite zu Inhalten und Sicherheit](https://get-castmates.com/age-suitability) — Altersprüfung, Mature-Modus und Inhaltsfilter. Stand 30. Juni 2026.
+- Personajes IA: Castmates es una app para iPhone de rol y chat con personajes, publicada en el App Store con el nombre de vendedor Josip Markovic y, según su política de privacidad, desarrollada y operada desde Croacia. Se lanzó por primera vez el 6 de julio de 2026. Esta reseña refleja su ficha del 
+- **Castmates (versión 1.3.14, publicada el 17 de diciembre de 2026) es una app gratuita para iPhone y iPad que, según su desarrollador, genera los chats con personajes en el dispositivo tras una descarga única de unos 1,8 GB.** Trae 35 personajes y no pide cuenta.
+- Escenas en grupo y personajes navideños (versión 1.3.11): dos personajes en un chat, solo en inglés; seis personajes de Winter Nights hasta el 6 de enero.
+- Fichas de personaje (versiones 1.2.2 y 1.3.2): según la web y las notas de versión, importa fichas de SillyTavern, Chub, JanitorAI y RisuAI, además de archivos CHARX y BYAF.
+- Chat e interfaz en inglés, más español, francés, italiano y portugués (beta); las llamadas de voz son solo en inglés. No se menciona versión para Android ni escritorio.
+- Mantenimiento: la primera versión salió el 6 de julio de 2026 y la 1.3.14 el 17 de diciembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.
+- Plataformas: iPhone y iPad con iOS o iPadOS 17.0 o posterior, en inglés y en cuatro idiomas en beta (español, francés, italiano y portugués).
+- Esta reseña se basa en la ficha del App Store, el sitio web del desarrollador y sus páginas de privacidad y contenido, comprobados el 18 de diciembre de 2026. PromptQuorum no ha instalado, probado ni medido la app.
+- **Castmates es una app de rol en la que chateas con personajes ficticios, cada uno con una historia, una frase de apertura y varios escenarios.** El sitio web enumera 35 personajes escritos a mano en ocho géneros (Compañeros, Romance, Fantasía, Ciencia ficción, Anime, Histórico, Misterio y terror y 
+- El subtítulo en el App Store es «Private offline story game», y la app toma su nombre de su reparto de personajes, los «castmates».
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB; ficha: hasta 1,9 GB)
+- Versión analizada: 1.3.14, publicada el 17 de diciembre de 2026 según la ficha de App Store. La ficha exige un iPhone 12 Pro, 13 Pro, 14 o posterior, o un iPad con 6 GB de memoria o más (la nota de la 1.2.8, del 3 de noviembre, mencionaba también iPhones de 4 GB). Esa nota anunció un nuevo modelo lo
+- **Castmates se descarga gratis, y Pro se vende como suscripción mensual o anual o como compra única de por vida.** Los precios de abajo son del App Store de España a 18 de diciembre de 2026 y varían según la tienda. Las suscripciones se renuevan hasta que las canceles en el App Store.
+- Al día: 30 mens., 3 de llamada, 5 de grupo; 1 propio
+- La tienda de EE. UU. muestra 6,99 $, 29,99 $ y 44,99 $. El nivel gratuito incluye todo el reparto estándar y no requiere cuenta. Las notas de versión añaden 5 mensajes de grupo gratis al día y 3 personajes importados gratis; la web aún dice que una ficha importada cuenta como personaje propio.
+- El primer arranque descarga un archivo de modelo único de unos 1,8 GB, que puedes borrar después para liberar espacio. Luego, según el desarrollador, la app funciona sin conexión.
+- Toca el teléfono en un chat para hablar en voz alta con el personaje. La voz es una descarga única de unos 360 MB, que desde la versión 1.3.13 se baja por adelantado con Wi-Fi, y el plan gratuito permite 3 mensajes de llamada al día.
+- Pro elimina el límite diario y es necesario para el modo Mature; según la página de contenido, el dispositivo necesita memoria suficiente para ejecutar el modelo Mature.
+- **Llamadas de voz (1.2.3).** Toca el teléfono en un chat para llamar a un personaje. Las notas de la versión y el sitio web dicen que el reconocimiento de voz y la voz hablada se ejecutan en el iPhone, así que las llamadas también funcionan sin conexión, solo con voces en inglés y una descarga única
+- **Fichas de personaje (1.2.2 y 1.3.2).** Castmates importa fichas de SillyTavern, Chub, JanitorAI y RisuAI en PNG o JSON (V1, V2 y V3), con lorebooks y saludos alternativos, y exporta tus personajes como fichas. La versión 1.3.2 añadió archivos CHARX y BYAF, enlaces pegados de Chub o RisuRealm y, se
+- **Uso de batería.** Las preguntas frecuentes dicen que las respuestas consumen energía como un juego y que nada se ejecuta en segundo plano; la nota de la 1.3.1 dice que los mensajes que los personajes envían mientras no estás se escriben en segundo plano.
+- **Escenas en grupo (1.3.11).** Dos personajes pueden compartir un chat; si nombras a uno, responde ese. Según la nota de versión, hay 5 mensajes de grupo gratis al día, Pro es ilimitado y por ahora solo funciona en chats en inglés.
+- **Idiomas (1.3.0).** Puedes chatear en español, francés, italiano o portugués (beta) y recibir respuesta en ese idioma; con el iPhone en uno de ellos, la app también aparece traducida. Las llamadas de voz son solo en inglés.
+- **Chats anteriores y ayuda al escribir (1.3.4 y 1.3.5).** Las notas añaden la importación de historiales de SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga o KoboldAI Lite, y un botón «Write for me» que propone tres respuestas.
+- **Winter Nights (1.3.11).** Un evento navideño hasta el 6 de enero con seis personajes nuevos (Santa, Mrs. Claus, Sable, Rowan, Theo y Clara) y escenas navideñas nuevas para seis ya existentes.
+- **El desarrollador dice que las conversaciones, los personajes propios, los avatares y los recuerdos se quedan en el iPhone y que la empresa nunca los recibe, ve ni almacena.** La política nombra un tipo de descarga remota: los archivos del modelo de lenguaje, que se bajan una vez desde models.get-c
+- **La política de privacidad no menciona las llamadas de voz (1.2.3).** Se actualizó por última vez el 10 de octubre de 2026, antes de su lanzamiento, y no dice nada sobre el reconocimiento de voz, la salida de voz ni la descarga de voz. Según el sitio web y las notas de la versión, el reconocimiento
+- **El App Store clasifica Castmates para mayores de 18 y señala contenido sexual o desnudez frecuentes y temas sugerentes; la página de contenido del desarrollador dice que por defecto funciona en un modo «safe-for-work» (sin contenido explícito); la clasificación sigue siendo para mayores de 18.** L
+- **Siempre bloqueado.** Según esa página, un filtro en el dispositivo para mensajes y personajes creados está pensado para bloquear en todos los modos cualquier sexualización de menores y otros contenidos claramente ilegales.
+- **Llamadas de voz e importación de tarjetas.** PromptQuorum no probó ninguna de las dos. El reconocimiento y la voz en el dispositivo, la descarga de voz de 360 MB y los formatos de tarjeta admitidos proceden del sitio web, las notas de la versión y el desarrollador, y la política de privacidad es a
+- **Datos de la empresa.** El sitio web muestra «© 2026 Castmates» y un correo de soporte, la línea de copyright del App Store nombra a Markovic Software, obrt za usluge, y la política de privacidad no indica una entidad legal.
+- **Trayectoria.** La app tiene algo más de cinco meses y las fuentes no ofrecen ningún compromiso de soporte.
+- Según la web, sí: Castmates importa fichas de SillyTavern, Chub, JanitorAI y RisuAI en PNG o JSON (V1, V2 y V3), con lorebooks, y puede exportar tus personajes. La versión 1.3.2 añadió archivos CHARX y BYAF y enlaces de Chub o RisuRealm. Según la nota de versión, las 3 primeras importaciones son gra
+- La ficha permite iPhone y iPad con la versión 17.0 o posterior; ninguna fuente menciona una versión para Android. La ficha indica iPhone 12 Pro, 13 Pro, 14 o posterior, o un iPad con 6 GB de memoria o más.
+- Según la ficha del App Store, nada se registra en los servidores del desarrollador ni se usa para entrenar modelos. La política de privacidad dice que la empresa nunca recibe, ve ni almacena las conversaciones. PromptQuorum no lo ha verificado.
+- ¿En qué idiomas funciona Castmates?
+- En inglés y, en beta desde la versión 1.3.0, en español, francés, italiano y portugués, tanto en el chat como en la interfaz si el iPhone está en ese idioma. Las llamadas de voz y las escenas en grupo son solo en inglés.
+- ¿Pueden chatear conmigo dos personajes a la vez?
+- Sí, desde la versión 1.3.11. Inicia una escena en grupo desde Discover o desde el menú More de un chat. Según la nota de versión, hay 5 mensajes de grupo gratis al día, Pro es ilimitado y por ahora solo funciona en inglés.
+- ¿Sigue Castmates usando el modelo local Impish Llama 3B?
+- Ni la ficha ni la web nombran el modelo actual. El desarrollador citó Impish Llama 3B (basado en Llama 3, Q4_K_M, con llama.cpp) el 19 de octubre de 2026; la nota de la 1.2.8, del 3 de noviembre, anunció un modelo local nuevo y más pequeño.
+- ¿Se escribe Castmates o Cast Mates?
+- Según la web es una sola palabra: Castmates. El nombre alude al reparto de personajes con los que chateas, cada uno un castmate.
+- Actualización del desarrollador, 26 de octubre de 2026 (antes de la 1.2.8): la versión 1.2.2 añadió la importación y exportación de tarjetas de personaje, la versión 1.2.3 añadió las llamadas de voz y tres personajes de Halloween llevaron el reparto a 35 personajes y 127 escenarios. Según el desarro
+- Castmates es una app gratuita de rol para iPhone que dice ejecutar el chat de personajes en el dispositivo, con 35 personajes incluidos, personajes propios, escenas en grupo, memoria de sesiones y controles de edad para su modo Mature opcional. Se actualiza a menudo: la versión 1.3.14 llegó el 17 de
+- [Castmates en el App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — precio, historial de versiones, requisitos, clasificación por edad y etiqueta de privacidad, comprobados el 18 de diciembre de 2026.
+- [Sitio web de Castmates](https://get-castmates.com) — funciones, precios, afirmaciones sobre el funcionamiento en el dispositivo y preguntas frecuentes, comprobados el 18 de diciembre de 2026.
+- [Página de contenido y seguridad de Castmates](https://get-castmates.com/age-suitability) — verificación de edad, modo Mature y filtro de contenido. Actualizada el 30 de junio de 2026.
+- Personnages IA : Castmates est une application iPhone de jeu de rôle et de chat avec des personnages, publiée sur l\'App Store sous le nom de vendeur Josip Markovic et, selon sa politique de confidentialité, développée et exploitée depuis la Croatie. Elle est sortie pour la première fois le 6 juille
+- **Castmates (version 1.3.14, parue le 17 décembre 2026) est une appli gratuite pour iPhone et iPad qui, selon son développeur, génère les discussions avec les personnages sur l’appareil après un téléchargement unique d’environ 1,8 Go.** Elle propose 35 personnages, sans compte.
+- Scènes de groupe et personnages de fêtes (version 1.3.11) : deux personnages dans une discussion, en anglais uniquement ; six personnages Winter Nights jusqu’au 6 janvier.
+- Cartes de personnage (versions 1.2.2 et 1.3.2) : selon le site et les notes de version, import des cartes SillyTavern, Chub, JanitorAI et RisuAI, ainsi que des fichiers CHARX et BYAF.
+- Discussion et interface en anglais, plus espagnol, français, italien et portugais (bêta) ; les appels vocaux sont en anglais uniquement. Aucune version Android ou de bureau n’est mentionnée.
+- Maintenance : la première version date du 6 juillet 2026 et la 1.3.14 du 17 décembre 2026, aucune alerte de projet à l’abandon ne s’applique donc.
+- Plateformes : iPhone et iPad sous iOS ou iPadOS 17.0 ou ultérieur, en anglais et dans quatre langues en bêta (espagnol, français, italien, portugais).
+- Ce test repose sur la fiche App Store, le site du développeur et ses pages de confidentialité et de contenu, vérifiés le 18 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'appli.
+- **Castmates est une appli de jeu de rôle où vous discutez avec des personnages fictifs, chacun doté d\'un passé, d\'une phrase d\'ouverture et de plusieurs scénarios.** Le site recense 35 personnages écrits à la main dans huit genres (Compagnons, Romance, Fantasy, Science-fiction, Anime, Historique,
+- Le sous-titre sur l\'App Store est « Private offline story game », et l\'appli tire son nom de sa distribution de personnages, les « castmates ».
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 Mo ; fiche : jusqu’à 1,9 Go)
+- Version examinée : 1.3.14, parue le 17 décembre 2026 selon la fiche App Store. La fiche demande un iPhone 12 Pro, 13 Pro, 14 ou plus récent, ou un iPad avec au moins 6 Go de mémoire (la note de la 1.2.8, du 3 novembre, citait aussi les iPhone de 4 Go). Cette note annonçait un nouveau modèle local ; 
+- **Castmates se télécharge gratuitement, et Pro se vend en abonnement mensuel ou annuel, ou en achat unique à vie.** Les prix ci-dessous viennent de l\'App Store français au 18 décembre 2026 et varient selon la boutique. Les abonnements se renouvellent jusqu\'à résiliation dans l\'App Store.
+- Par jour : 30 msg, 3 en appel, 5 en groupe ; 1 perso
+- La boutique américaine affiche 6,99 $, 29,99 $ et 44,99 $. Le niveau gratuit inclut toute la distribution standard et ne demande aucun compte. Les notes de version ajoutent 5 messages de groupe gratuits par jour et 3 personnages importés gratuits ; le site indique toujours qu’une carte importée comp
+- Le premier lancement récupère un fichier de modèle unique d\'environ 1,8 Go, que vous pouvez supprimer ensuite pour libérer de l\'espace. Ensuite, selon le développeur, l\'appli fonctionne sans connexion.
+- Touchez le téléphone dans un chat pour parler à voix haute au personnage. La voix est un téléchargement unique d\'environ 360 Mo, récupéré à l\'avance en Wi-Fi depuis la version 1.3.13, et l\'offre gratuite autorise 3 messages d\'appel par jour.
+- Pro supprime la limite quotidienne et il est requis pour le mode Mature ; selon la page sur les contenus, l’appareil doit avoir assez de mémoire pour exécuter le modèle Mature.
+- **Appels vocaux (1.2.3).** Touchez le téléphone dans un chat pour appeler un personnage. Les notes de version et le site indiquent que la reconnaissance vocale et la voix parlée s\'exécutent toutes deux sur l\'iPhone, donc les appels fonctionnent aussi hors ligne, avec des voix en anglais uniquement
+- **Cartes de personnage (1.2.2 et 1.3.2).** Castmates importe les cartes SillyTavern, Chub, JanitorAI et RisuAI en PNG ou JSON (V1, V2 et V3), lorebooks et salutations alternatives compris, et exporte vos personnages en cartes. La version 1.3.2 a ajouté les fichiers CHARX et BYAF, les liens Chub ou R
+- **Consommation de batterie.** La FAQ indique que les réponses consomment à peu près comme un jeu et que rien ne tourne en arrière-plan ; la note de la 1.3.1 indique que les messages envoyés par les personnages en votre absence sont rédigés en arrière-plan.
+- **Scènes de groupe (1.3.11).** Deux personnages peuvent partager une discussion ; nommez-en un pour choisir qui répond. Selon la note de version, 5 messages de groupe par jour sont gratuits, Pro est illimité, et cela ne fonctionne pour l’instant qu’en anglais.
+- **Langues (1.3.0).** Vous pouvez discuter en espagnol, français, italien ou portugais (bêta) et recevoir les réponses dans cette langue ; si l’iPhone est réglé sur l’une d’elles, l’appli est aussi traduite. Les appels vocaux sont en anglais uniquement.
+- **Anciennes discussions et aide à l’écriture (1.3.4 et 1.3.5).** Les notes ajoutent l’import d’historiques depuis SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga ou KoboldAI Lite, et un bouton « Write for me » qui propose trois réponses.
+- **Winter Nights (1.3.11).** Un événement de fêtes jusqu’au 6 janvier avec six nouveaux personnages (Santa, Mrs. Claus, Sable, Rowan, Theo et Clara) et de nouvelles scènes de fêtes pour six personnages existants.
+- **Selon le développeur, les conversations, personnages personnalisés, avatars et souvenirs restent sur l’iPhone et la société ne les reçoit, ne les voit ni ne les stocke jamais.** La politique nomme un seul type de téléchargement distant : les fichiers du modèle de langage, récupérés une fois sur mo
+- **La politique de confidentialité ne mentionne pas les appels vocaux (1.2.3).** Elle a été mise à jour pour la dernière fois le 10 octobre 2026, avant leur arrivée, et ne dit rien de la reconnaissance vocale, de la sortie vocale ni du téléchargement vocal. Selon le site et les notes de version, la r
+- **L\'App Store classe Castmates 18+ et signale du contenu sexuel ou de la nudité fréquents ainsi que des thèmes suggestifs ; la page de contenu du développeur indique qu\'elle fonctionne par défaut en mode « safe-for-work » (sans contenu explicite) ; la classification reste 18+.** Les détails ci-des
+- **Toujours bloqué.** Selon cette page, un filtre sur l’appareil, appliqué aux messages et aux personnages créés, est censé bloquer dans tous les modes toute sexualisation de mineurs et les autres contenus clairement illégaux.
+- **Appels vocaux et import de cartes.** PromptQuorum n\'a essayé ni l\'un ni l\'autre. La reconnaissance et la voix sur l\'appareil, le téléchargement vocal de 360 Mo et les formats de carte pris en charge proviennent du site, des notes de version et du développeur, et la politique de confidentialité
+- **Informations sur la société.** Le site affiche « © 2026 Castmates » et une adresse de support, la mention de copyright de l\'App Store nomme Markovic Software, obrt za usluge, et la politique de confidentialité ne donne aucune entité juridique.
+- **Recul.** L’appli a un peu plus de cinq mois et les sources ne prennent aucun engagement de support.
+- Selon le site, oui : Castmates importe les cartes SillyTavern, Chub, JanitorAI et RisuAI en PNG ou JSON (V1, V2 et V3), lorebooks compris, et peut exporter vos personnages. La version 1.3.2 a ajouté les fichiers CHARX et BYAF et les liens Chub ou RisuRealm. Selon la note de version, les 3 premiers i
+- La fiche autorise iPhone et iPad à partir de la version 17.0 ; aucune source ne mentionne de version Android. La fiche cite l’iPhone 12 Pro, 13 Pro, 14 ou plus récent, ou un iPad avec au moins 6 Go de mémoire.
+- Selon la fiche App Store, rien n’est journalisé sur les serveurs du développeur ni utilisé pour entraîner des modèles. La politique de confidentialité dit que la société ne reçoit, ne voit ni ne stocke jamais les conversations. PromptQuorum ne l’a pas vérifié.
+- Quelles langues Castmates prend-il en charge ?
+- L’anglais et, en bêta depuis la version 1.3.0, l’espagnol, le français, l’italien et le portugais, pour la discussion et, si l’iPhone est réglé sur cette langue, pour l’interface. Les appels vocaux et les scènes de groupe sont en anglais uniquement.
+- Deux personnages peuvent-ils discuter avec moi en même temps ?
+- Oui, depuis la version 1.3.11. Lancez une scène de groupe depuis Discover ou le menu More d’une discussion. Selon la note de version, 5 messages de groupe par jour sont gratuits, Pro est illimité, et seul l’anglais fonctionne pour l’instant.
+- Castmates utilise-t-il toujours le modèle local Impish Llama 3B ?
+- Ni la fiche ni le site ne nomment le modèle actuel. Le développeur avait indiqué Impish Llama 3B (basé sur Llama 3, Q4_K_M, via llama.cpp) le 19 octobre 2026 ; la note de la 1.2.8, du 3 novembre, a annoncé un nouveau modèle local plus petit.
+- Faut-il écrire Castmates ou Cast Mates ?
+- Selon le site, c’est un seul mot : Castmates. Le nom renvoie à la distribution de personnages avec qui vous discutez, chacun étant un castmate.
+- Mise à jour du développeur, 26 octobre 2026 (avant la 1.2.8) : la version 1.2.2 a ajouté l\'import et l\'export de cartes de personnage, la version 1.2.3 les appels vocaux, et trois personnages d\'Halloween ont porté la distribution à 35 personnages et 127 scénarios. Selon le développeur, le modèle,
+- Castmates est une appli de jeu de rôle gratuite pour iPhone qui dit exécuter la discussion de personnages sur l’appareil, avec 35 personnages prêts à l’emploi, des personnages personnalisés, des scènes de groupe, une mémoire des sessions et des contrôles d’âge pour son mode Mature facultatif. Elle e
+- [Castmates sur l\'App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — prix, historique des versions, prérequis, classification d\'âge et étiquette de confidentialité, vérifiés le 18 décembre 2026.
+- [Site web de Castmates](https://get-castmates.com) — fonctions, tarifs, affirmations sur le fonctionnement sur l\'appareil et FAQ, vérifiés le 18 décembre 2026.
+- [Page contenu et sécurité de Castmates](https://get-castmates.com/age-suitability) — vérification d\'âge, mode Mature et filtre de contenu. Mise à jour le 30 juin 2026.
+- AIキャラとチャット: Castmatesは、ロールプレイとキャラクターチャット向けのiPhoneアプリです。App Storeでは販売元名Josip Markovicで掲載され、プライバシーポリシーによればクロアチアで開発・運営されています。初回リリースは2026年7月6日です。本レビューは、2026年12月18日に確認したApp Storeの掲載情報、公式サイト、プライバシーポリシーに基づいています。
+- **Castmates（バージョン1.3.14、2026年12月17日公開）は、約1.8 GBのモデルを一度ダウンロードすれば、開発者によるとキャラクターとの会話を端末上で生成する、iPhone・iPad向けの無料アプリです。**35体のキャラクターを収録し、アカウントは不要です。
+- グループシーンと季節限定キャラクター（バージョン1.3.11）：1つのチャットに2体が参加（英語チャットのみ）。Winter Nightsの6体は1月6日までのイベントで登場。
+- キャラクターカード（バージョン1.2.2と1.3.2）：公式サイトとリリースノートによると、SillyTavern、Chub、JanitorAI、RisuAIのカードに加え、CHARXとBYAFのファイルも読み込めます。
+- チャットと画面表示は英語に加え、スペイン語、フランス語、イタリア語、ポルトガル語（ベータ）に対応。音声通話は英語のみ。Android版やデスクトップ版の記載はありません。
+- 保守状況：初回公開は2026年7月6日、バージョン1.3.14は2026年12月17日に公開されており、放置プロジェクトの警告は該当しません。
+- 対応環境：iOSまたはiPadOS 17.0以降のiPhoneとiPad。英語に加え、4言語がベータ対応（スペイン語、フランス語、イタリア語、ポルトガル語）。日本語への対応はどの情報源にも記載がありません。
+- 本レビューは、2026年12月18日に確認したApp Storeの掲載情報、開発者の公式サイトとそのプライバシー・コンテンツのページに基づいています。PromptQuorumはアプリをインストールしておらず、テストも計測もしていません。
+- **Castmatesは、背景設定、最初のセリフ、複数のシナリオを持つ架空のキャラクターとチャットするロールプレイアプリです。** 公式サイトによると、手書きの35キャラクターが8ジャンル（コンパニオン、ロマンス、ファンタジー、SF、アニメ、歴史、ミステリー＆ホラー、冒険）に分かれ、シナリオは合計127。キャラクターは一言ではなく、動作や場面描写を交えて返答するとされています。名前、キャッチコピー、ペルソナ、あいさつ、外見、口調、タグ、最初のシナリオを指定して自分のキャラクターを作り、友情、ロマンス、メンター、ライバル、冒険といったスタイルを選ぶこともできます。1月6日まで開催されるイベントW
+- App Storeのサブタイトルは「Private offline story game」で、アプリ名は登場キャラクター（「castmates」）に由来します。
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS／iPadOS 17.0以降、83 MB。掲載情報：最大1.9 GB）
+- 確認したバージョン：1.3.14（App Storeの掲載情報では2026年12月17日公開）。掲載情報ではiPhone 12 Pro、13 Pro、14以降、またはメモリ6 GB以上のiPadが必要です（11月3日の1.2.8のリリースノートは4 GBのiPhoneも挙げていました）。このノートは新しいローカルモデルを告知しましたが、掲載情報にも公式サイトにもモデル名はありません。開発者は2026年10月19日時点でImpish Llama 3Bと説明していました。公式サイトはモデルを約1.8 GB、別途必要な音声データを約360 MBとしています（1.2.9のリリースノートでは約220 M
+- **Castmatesは無料でダウンロードでき、Proは月額・年額のサブスクリプションか、買い切りの永久版として販売されています。** 以下の価格は2026年12月18日時点の日本のApp Storeのもので、ストアによって異なります。サブスクリプションは、App Storeで解約するまで更新されます。
+- 1日：通常30件・通話3件・グループ5件、自作1体
+- 米国ストアでは$6.99、$29.99、$44.99です。無料枠には標準キャラクター全員が含まれ、アカウントは不要です。リリースノートによると、このほかグループメッセージが1日5件無料、読み込んだキャラクター3体が無料です。公式サイトは引き続き、読み込んだカードはカスタムキャラクターとして数えると記載しています。
+- 初回起動時に約1.8 GBのモデルファイルを一度だけ取得します。後で削除して容量を空けることもできます。その後は、開発者によれば通信なしで動作します。
+- チャット内の電話アイコンをタップすると、キャラクターと声で会話できます。約360 MBの音声データは一度きりのダウンロードで、バージョン1.3.13以降はWi-Fi経由で事前に取得されます。無料プランでは通話メッセージが1日3件までです。
+- Proで1日の上限が外れ、Matureモードにも必要です。コンテンツに関するページによると、Matureモデルを動かせる十分なメモリを備えた端末が必要です。
+- **音声通話（1.2.3）。** チャット内の電話アイコンをタップしてキャラクターに電話をかけます。リリースノートと公式サイトによれば、音声認識と読み上げ音声はどちらもiPhone上で動作するため、通話はオフラインでも使えます。音声は英語のみで、約360 MBを一度ダウンロードし、無料プランには通話メッセージが1日3件含まれます。開発者は、認識にAppleの端末上のSpeechAnalyzer（iOS 26）またはSFSpeechRecognizer（それ以前）、音声にKokoroを使っていると説明しています（開発者の説明）。リリースノートによると、バージョン1.2.9以降は各キャラクターが固
+- **キャラクターカード（1.2.2と1.3.2）。**CastmatesはSillyTavern、Chub、JanitorAI、RisuAIのカードをPNGまたはJSON（V1、V2、V3）で、ロアブックや別の挨拶文も含めて読み込み、自作キャラクターをカードとして書き出せます。1.3.2ではCHARXとBYAFのファイル、ChubやRisuRealmのリンク貼り付け、リリースノートによると読み込みキャラクター3体の無料枠が追加されました。APIキーは不要です。
+- **バッテリー消費。** FAQによると、返答時の消費電力はゲームと同程度で、バックグラウンドでは何も動きません。一方、1.3.1のリリースノートは、不在中にキャラクターが送るメッセージはバックグラウンドで作成されるとしています。
+- **グループシーン（1.3.11）。**2体のキャラクターが1つのチャットに参加でき、名前を呼ぶと誰が答えるかを指定できます。リリースノートによると、グループメッセージは1日5件まで無料、Proは無制限で、現時点では英語チャットのみです。
+- **対応言語（1.3.0）。**スペイン語、フランス語、イタリア語、ポルトガル語（ベータ）でチャットすると、その言語で返答します。iPhoneをこれらの言語に設定すると画面表示も翻訳されます。音声通話は英語のみです。
+- **過去の会話と入力支援（1.3.4と1.3.5）。**リリースノートによると、SillyTavern、Chub、Character.AI（CAI Tools）、Agnai、RisuAI、oobabooga、KoboldAI Liteの会話履歴を読み込めるほか、返信案を3つ示す「Write for me」ボタンが追加されました。
+- **Winter Nights（1.3.11）。**1月6日までの季節イベントで、新キャラクター6体（Santa、Mrs. Claus、Sable、Rowan、Theo、Clara）と、既存6体の新しいシーンが加わります。
+- **開発者によると、会話、カスタムキャラクター、アバター、記憶はiPhone内に留まり、会社が受け取る、閲覧する、保存することはありません。**ポリシーが挙げる外部ダウンロードは、言語モデルのファイルのみです。Cloudflare R2上のmodels.get-castmates.comから一度だけ取得します。
+- **プライバシーポリシーは音声通話（1.2.3）に触れていません。** 最終更新は提供前の2026年10月10日で、音声認識、音声出力、音声データのダウンロードについての記載はありません。公式サイトとリリースノートによれば、認識と音声はどちらも端末上で動作するため、音声は端末内にとどまります。約360 MBの音声データの一度きりのダウンロードは2つ目の外部ダウンロードで、配信元はどの情報源にも記載がありません。1.3.3のリリースノートには、Wi-Fi接続時のみバックグラウンドで届く48 MBのダウンロードも記載されています。
+- **App StoreはCastmatesを18歳以上とし、頻繁な性的コンテンツや露出、きわどいテーマを挙げています。開発者のコンテンツページでは、初期状態では露骨な内容を含まないSFW（職場でも安全な）モードで動作するとされています。年齢区分は18歳以上のままです。** 以下の詳細はそのページに基づいており、PromptQuorumは制御がどれほど機能するかをテストしていません。
+- **常にブロック。** 同ページによると、チャットメッセージと作成したキャラクターに適用される端末上のフィルターは、未成年者の性的描写やその他の明らかに違法なコンテンツを、すべてのモードでブロックすることを意図しています。
+- **音声通話とカードのインポート。** PromptQuorumはどちらも試していません。端末上の認識と音声、360 MBの音声データ、対応するカード形式は、公式サイト、リリースノート、開発者の説明によるもので、プライバシーポリシーは音声通話の提供前のものです。グループシーンと翻訳された画面表示も試しておらず、現在のモデル名を示す情報源はありません。
+- **会社情報。** 公式サイトには「© 2026 Castmates」とサポート用メールアドレスがあり、App Storeの著作権表示にはMarkovic Software, obrt za uslugeの名があります。プライバシーポリシーに法人名はありません。
+- **実績。**公開から5か月あまりのアプリで、情報源にサポートの約束は見当たりません。
+- 公式サイトによると可能です。SillyTavern、Chub、JanitorAI、RisuAIのカードをPNGまたはJSON（V1、V2、V3）で、ロアブックも含めて読み込め、自作キャラクターの書き出しもできます。1.3.2でCHARXとBYAFのファイル、ChubやRisuRealmのリンクに対応しました。リリースノートでは最初の3件の読み込みは無料、公式サイトでは読み込んだカードはカスタムキャラクターとして数えます。PromptQuorumは読み込みを試していません。
+- 掲載情報はバージョン17.0以降のiPhoneとiPadを対象としています。Android版に触れている情報源はありません。掲載情報はiPhone 12 Pro、13 Pro、14以降、またはメモリ6 GB以上のiPadを挙げています。
+- App Storeの掲載情報では、開発者のサーバーには何も記録されず、モデルの学習にも使われないとされています。プライバシーポリシーは、同社が会話を受け取ったり、見たり、保存したりすることはないとしています。PromptQuorumはこれを検証していません。
+- 情報源に日本語の記載はありません。対応言語は英語と、バージョン1.3.0からベータのスペイン語、フランス語、イタリア語、ポルトガル語です。音声通話とグループシーンは英語のみです。
+- はい、バージョン1.3.11から可能です。Discover、またはチャットのMoreメニューからグループシーンを始めます。リリースノートによると1日5件まで無料、Proは無制限で、現時点では英語チャットのみです。
+- CastmatesのローカルAIモデルは今もImpish Llama 3Bですか？
+- 掲載情報にも公式サイトにも現在のモデル名はありません。開発者は2026年10月19日にImpish Llama 3B（Llama 3ベース、Q4_K_M、llama.cpp）と説明しましたが、11月3日の1.2.8のリリースノートは、より小さい新しいローカルモデルを告知しています。
+- CastmatesとCast Matesのどちらが正しい表記ですか？
+- 公式サイトによると1語のCastmatesです。会話相手となるキャラクターの「キャスト」に由来し、その一人ひとりがcastmateです。
+- 開発者からの更新（2026年10月26日、1.2.8より前）：バージョン1.2.2でキャラクターカードのインポートとエクスポートが、1.2.3で音声通話が加わり、ハロウィンの3キャラクターによってキャラクターは35体、シナリオは127になりました。開発者によれば、モデル、必要RAM、プライバシーラベルは変わっていません。
+- Castmatesは、キャラクターとの会話を端末上で実行するとしている無料のiPhone向けロールプレイアプリです。35体のキャラクター、自作キャラクター、グループシーン、会話の記憶、任意のMatureモード向けの年齢確認を備えます。更新は頻繁で、バージョン1.3.14が2026年12月17日に公開されました。一方、ソースコードは非公開、公開から5か月あまりで評価件数は少なく、英語以外の言語はベータで、メモリ6 GB以上の比較的新しいiPhoneが必要です。アカウントなしでキャラクターチャットを楽しみたく、若いクローズドなアプリを受け入れられる成人に向いています。公開コードや自分のモデルを使い
+- [App StoreのCastmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 価格、バージョン履歴、要件、年齢区分、プライバシーラベル。2026年12月18日確認。
+- [Castmates公式サイト](https://get-castmates.com) — 機能、料金、端末上での動作に関する主張、FAQ。2026年12月18日確認。
+- [Castmatesのコンテンツと安全のページ](https://get-castmates.com/age-suitability) — 年齢確認、Matureモード、コンテンツフィルター。2026年6月30日更新。
+- O Personagens IA: Castmates é um app para iPhone de roleplay e chat com personagens, listado na App Store com o nome de vendedor Josip Markovic e, segundo sua política de privacidade, desenvolvido e operado na Croácia. Foi lançado pela primeira vez em 6 de julho de 2026. Esta análise reflete a págin
+- **O Castmates (versão 1.3.14, lançada em 17 de dezembro de 2026) é um app gratuito para iPhone e iPad que, segundo o desenvolvedor, gera as conversas com personagens no aparelho após um download único de cerca de 1,8 GB.** Traz 35 personagens e dispensa conta.
+- Cenas em grupo e personagens de fim de ano (versão 1.3.11): dois personagens no mesmo chat, só em inglês; seis personagens do Winter Nights até 6 de janeiro.
+- Cartões de personagem (versões 1.2.2 e 1.3.2): segundo o site e as notas de versão, importa cartões do SillyTavern, Chub, JanitorAI e RisuAI, além de arquivos CHARX e BYAF.
+- Chat e interface em inglês, além de espanhol, francês, italiano e português (beta); as chamadas de voz são só em inglês. Não há menção a versão para Android ou desktop.
+- Manutenção: a primeira versão saiu em 6 de julho de 2026 e a 1.3.14 em 17 de dezembro de 2026, portanto não se aplica aviso de projeto parado.
+- Plataformas: iPhone e iPad com iOS ou iPadOS 17.0 ou posterior, em inglês e em quatro idiomas beta (espanhol, francês, italiano e português).
+- Esta análise se baseia na página da App Store, no site do desenvolvedor e em suas páginas de privacidade e conteúdo, verificados em 18 de dezembro de 2026. A PromptQuorum não instalou, testou nem mediu o app.
+- **O Castmates é um app de roleplay em que você conversa com personagens fictícios, cada um com uma história, uma fala de abertura e vários cenários.** O site lista 35 personagens escritos à mão em oito gêneros (Companheiros, Romance, Fantasia, Ficção científica, Anime, Histórico, Mistério e terror e
+- O subtítulo na App Store é "Private offline story game", e o app tira o nome do seu elenco de personagens, os "castmates".
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB; página: até 1,9 GB)
+- Versão analisada: 1.3.14, lançada em 17 de dezembro de 2026 segundo a página da App Store. A página exige iPhone 12 Pro, 13 Pro, 14 ou mais novo, ou um iPad com 6 GB de memória ou mais (a nota da 1.2.8, de 3 de novembro, citava também iPhones com 4 GB). Essa nota anunciou um novo modelo local; nem a
+- **O Castmates é gratuito para baixar, e o Pro é vendido como assinatura mensal ou anual ou como compra única vitalícia.** Os preços abaixo são da App Store do Brasil em 18 de dezembro de 2026 e variam conforme a loja. As assinaturas renovam até você cancelar na App Store.
+- Por dia: 30 msgs, 3 em chamada, 5 em grupo; 1 próprio
+- A loja dos EUA mostra US$ 6,99, US$ 29,99 e US$ 44,99. O nível gratuito inclui todo o elenco padrão e não exige conta. As notas de versão acrescentam 5 mensagens em grupo grátis por dia e 3 personagens importados grátis; o site ainda diz que um cartão importado conta como personagem próprio.
+- Na primeira execução, o app busca um arquivo de modelo único de cerca de 1,8 GB, que você pode apagar depois para liberar espaço. Depois disso, segundo o desenvolvedor, o app funciona sem conexão.
+- Toque no telefone em um chat para falar em voz alta com o personagem. A voz é um download único de cerca de 360 MB, baixado com antecedência no Wi-Fi desde a versão 1.3.13, e o plano gratuito permite 3 mensagens de chamada por dia.
+- O Pro remove o limite diário e é necessário para o modo Mature; segundo a página de conteúdo, o aparelho precisa de memória suficiente para rodar o modelo Mature.
+- **Chamadas de voz (1.2.3).** Toque no telefone em um chat para ligar para um personagem. As notas da versão e o site dizem que o reconhecimento de voz e a voz falada rodam no iPhone, então as chamadas funcionam também offline, só com vozes em inglês e um download único de cerca de 360 MB; o plano gr
+- **Cartões de personagem (1.2.2 e 1.3.2).** O Castmates importa cartões do SillyTavern, Chub, JanitorAI e RisuAI em PNG ou JSON (V1, V2 e V3), com lorebooks e saudações alternativas, e exporta seus personagens como cartões. A versão 1.3.2 trouxe arquivos CHARX e BYAF, links colados do Chub ou RisuRea
+- **Uso de bateria.** O FAQ diz que as respostas consomem energia como um jogo e que nada roda em segundo plano; a nota da 1.3.1 diz que as mensagens que os personagens enviam enquanto você está fora são escritas em segundo plano.
+- **Cenas em grupo (1.3.11).** Dois personagens podem dividir um chat; cite o nome de um para escolher quem responde. Segundo a nota de versão, há 5 mensagens em grupo grátis por dia, o Pro é ilimitado e por enquanto só funciona em chats em inglês.
+- **Idiomas (1.3.0).** Dá para conversar em espanhol, francês, italiano ou português (beta) e receber respostas nesse idioma; com o iPhone em um deles, o app também aparece traduzido. As chamadas de voz são só em inglês.
+- **Conversas antigas e ajuda para escrever (1.3.4 e 1.3.5).** As notas incluem a importação de históricos do SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga ou KoboldAI Lite e um botão "Write for me" que sugere três respostas.
+- **Winter Nights (1.3.11).** Evento de fim de ano até 6 de janeiro com seis personagens novos (Santa, Mrs. Claus, Sable, Rowan, Theo e Clara) e novas cenas para seis já existentes.
+- **Segundo o desenvolvedor, conversas, personagens próprios, avatares e memórias ficam no iPhone e a empresa nunca os recebe, vê ou armazena.** A política cita um único tipo de download remoto: os arquivos do modelo de linguagem, baixados uma vez de models.get-castmates.com, hospedado no Cloudflare R
+- **A política de privacidade não menciona as chamadas de voz (1.2.3).** Foi atualizada pela última vez em 10 de outubro de 2026, antes de elas serem lançadas, e não diz nada sobre reconhecimento de voz, saída de voz nem sobre o download de voz. Segundo o site e as notas da versão, o reconhecimento e 
+- **A App Store classifica o Castmates como 18+ e aponta conteúdo sexual ou nudez frequentes e temas sugestivos; a página de conteúdo do desenvolvedor diz que, por padrão, ele funciona em um modo "safe-for-work" (sem conteúdo explícito); a classificação continua 18+.** Os detalhes abaixo vêm dessa pág
+- **Sempre bloqueado.** Segundo essa página, um filtro no aparelho para mensagens e personagens criados se destina a bloquear em todos os modos qualquer sexualização de menores e outros conteúdos claramente ilegais.
+- **Chamadas de voz e importação de cartões.** A PromptQuorum não testou nenhuma das duas. O reconhecimento e a voz no aparelho, o download de voz de 360 MB e os formatos de cartão aceitos vêm do site, das notas da versão e do desenvolvedor, e a política de privacidade é anterior às chamadas de voz. A
+- **Dados da empresa.** O site mostra "© 2026 Castmates" e um e-mail de suporte, a linha de copyright da App Store cita Markovic Software, obrt za usluge, e a política de privacidade não informa uma entidade legal.
+- **Histórico.** O app tem pouco mais de cinco meses e as fontes não assumem compromisso de suporte.
+- Segundo o site, sim: o Castmates importa cartões do SillyTavern, Chub, JanitorAI e RisuAI em PNG ou JSON (V1, V2 e V3), com lorebooks, e exporta seus personagens. A versão 1.3.2 trouxe arquivos CHARX e BYAF e links do Chub ou RisuRealm. Segundo a nota de versão, as 3 primeiras importações são grátis
+- A página permite iPhone e iPad na versão 17.0 ou posterior; nenhuma fonte menciona uma versão para Android. A página cita iPhone 12 Pro, 13 Pro, 14 ou mais novo, ou um iPad com 6 GB de memória ou mais.
+- Segundo a página da App Store, nada é registrado nos servidores do desenvolvedor nem usado para treinar modelos. A política de privacidade diz que a empresa nunca recebe, vê ou armazena conversas. A PromptQuorum não verificou isso.
+- Em quais idiomas o Castmates funciona?
+- Em inglês e, em beta desde a versão 1.3.0, em espanhol, francês, italiano e português, no chat e, com o iPhone nesse idioma, na interface. As chamadas de voz e as cenas em grupo são só em inglês.
+- Dois personagens podem conversar comigo ao mesmo tempo?
+- Sim, desde a versão 1.3.11. Inicie uma cena em grupo pelo Discover ou pelo menu More de um chat. Segundo a nota de versão, há 5 mensagens em grupo grátis por dia, o Pro é ilimitado e por ora só funciona em inglês.
+- O Castmates ainda usa o modelo local Impish Llama 3B?
+- Nem a página nem o site informam o modelo atual. O desenvolvedor citou o Impish Llama 3B (baseado em Llama 3, Q4_K_M, com llama.cpp) em 19 de outubro de 2026; a nota da 1.2.8, de 3 de novembro, anunciou um modelo local novo e menor.
+- O certo é Castmates ou Cast Mates?
+- Segundo o site, é uma palavra só: Castmates. O nome se refere ao elenco de personagens com quem você conversa, cada um deles um castmate.
+- Atualização do desenvolvedor, 26 de outubro de 2026 (antes da 1.2.8): a versão 1.2.2 acrescentou a importação e a exportação de cartões de personagem, a versão 1.2.3 acrescentou as chamadas de voz e três personagens de Halloween levaram o elenco a 35 personagens e 127 cenários. Segundo o desenvolved
+- O Castmates é um app gratuito de roleplay para iPhone que diz rodar o chat de personagens no aparelho, com 35 personagens prontos, personagens próprios, cenas em grupo, memória de sessões e controles de idade para o modo Mature opcional. É atualizado com frequência: a versão 1.3.14 chegou em 17 de d
+- [Castmates na App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — preço, histórico de versões, requisitos, classificação etária e rótulo de privacidade, verificados em 18 de dezembro de 2026.
+- [Site do Castmates](https://get-castmates.com) — recursos, preços, afirmações sobre o funcionamento no aparelho e FAQ, verificados em 18 de dezembro de 2026.
+- [Página de conteúdo e segurança do Castmates](https://get-castmates.com/age-suitability) — verificação de idade, modo Mature e filtro de conteúdo. Atualizada em 30 de junho de 2026.
+- AI Character Chat: Castmates تطبيق iPhone للعب الأدوار ودردشة الشخصيات، مدرج في App Store باسم البائع Josip Markovic، وتفيد سياسة الخصوصية بأنه يُطوَّر ويُدار من كرواتيا. صدر لأول مرة في 6 يوليو 2026. تعكس هذه المراجعة صفحة App Store والموقع وسياسة الخصوصية كما جرى التحقق منها في 18 ديسمبر 2026.
+- **Castmates (الإصدار 1.3.14، صدر في 17 ديسمبر 2026) تطبيق مجاني على iPhone وiPad يولّد، بحسب مطوّره، محادثات الشخصيات على الجهاز بعد تنزيل النموذج مرة واحدة بحجم نحو 1.8 GB.** يضم 35 شخصية جاهزة ولا يطلب حسابًا.
+- مشاهد جماعية وشخصيات موسمية (الإصدار 1.3.11): شخصيتان في محادثة واحدة بالإنجليزية فقط، وست شخصيات ضمن Winter Nights حتى 6 يناير.
+- بطاقات الشخصيات (الإصداران 1.2.2 و1.3.2): بحسب الموقع وملاحظات الإصدار، استيراد بطاقات SillyTavern وChub وJanitorAI وRisuAI إضافة إلى ملفات CHARX وBYAF.
+- المحادثة والواجهة بالإنجليزية، إضافة إلى الإسبانية والفرنسية والإيطالية والبرتغالية (تجريبية)؛ المكالمات الصوتية بالإنجليزية فقط. لا ذكر لإصدار Android أو سطح المكتب.
+- الصيانة: صدر الإصدار الأول في 6 يوليو 2026، وصدر الإصدار 1.3.14 في 17 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- المنصات: iPhone وiPad بنظام iOS أو iPadOS 17.0 أو أحدث، بالإنجليزية وأربع لغات تجريبية (الإسبانية والفرنسية والإيطالية والبرتغالية). ولا يذكر أي مصدر دعم العربية.
+- تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وصفحتي الخصوصية والمحتوى فيه، وقد جرى التحقق منها في 18 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه.
+- **Castmates تطبيق للعب الأدوار تدردش فيه مع شخصيات خيالية، لكل منها قصة خلفية وجملة افتتاحية وعدة سيناريوهات.** يسرد الموقع 35 شخصية مكتوبة يدويًا في ثمانية أنواع (الرفاق، الرومانسية، الفانتازيا، الخيال العلمي، الأنمي، التاريخي، الغموض والرعب، المغامرة)، بمجموع 127 سيناريو، ويقول إن الشخصيات تردّ بأ
+- العنوان الفرعي في App Store هو "Private offline story game"، ويستمد التطبيق اسمه من طاقم شخصياته، أي "castmates".
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+، 83 MB؛ الصفحة: حتى 1.9 GB)
+- الإصدار المُراجَع: 1.3.14، صدر في 17 ديسمبر 2026 بحسب صفحة App Store. تشترط الصفحة iPhone 12 Pro أو 13 Pro أو 14 أو أحدث، أو iPad بذاكرة 6 GB أو أكثر (وكانت ملاحظة الإصدار 1.2.8 بتاريخ 3 نوفمبر قد ذكرت أيضًا هواتف بذاكرة 4 GB). أعلنت تلك الملاحظة عن نموذج محلي جديد لا تسمّيه الصفحة ولا الموقع، وكان 
+- **تنزيل Castmates مجاني، وتُباع Pro باشتراك شهري أو سنوي أو بشراء لمرة واحدة مدى الحياة.** الأسعار أدناه من App Store الأمريكي حتى 18 ديسمبر 2026 وتختلف بحسب المتجر. تتجدد الاشتراكات حتى تلغيها في App Store.
+- يوميًا: 30 رسالة، 3 للمكالمات، 5 جماعية؛ شخصية مخصصة واحدة
+- تعرض متاجر ألمانيا وإسبانيا وفرنسا €7.99 و€34.99 و€49.99، والمتجر الياباني ¥1,100 و¥5,000 و¥7,000، والمتجر البرازيلي R$ 49,90 وR$ 199,90 وR$ 299,90. تشمل الفئة المجانية كل الشخصيات القياسية ولا تتطلب حسابًا. وتضيف ملاحظات الإصدار 5 رسائل جماعية مجانية يوميًا و3 شخصيات مستوردة مجانًا، بينما لا يزال ا
+- يجلب التشغيل الأول ملف نموذج لمرة واحدة بحجم نحو 1.8 GB يمكنك حذفه لاحقًا لتوفير المساحة. بعد ذلك يعمل التطبيق دون اتصال بحسب المطوّر.
+- اضغط على أيقونة الهاتف في دردشة لتتحدث بصوتك مع الشخصية. بيانات الصوت تنزيل لمرة واحدة بحجم نحو 360 MB، تُجلب مسبقًا عبر Wi-Fi منذ الإصدار 1.3.13، وتسمح الخطة المجانية بـ 3 رسائل مكالمات يوميًا.
+- تزيل Pro الحد اليومي وهي مطلوبة لوضع Mature؛ وتقول صفحة المحتوى إن الجهاز يحتاج إلى ذاكرة كافية لتشغيل نموذج Mature.
+- **المكالمات الصوتية (1.2.3).** اضغط على الهاتف في دردشة لتتصل بالشخصية. تقول ملاحظات الإصدار والموقع إن التعرف على الكلام والصوت المنطوق يعملان معًا على iPhone، فتعمل المكالمات دون اتصال أيضًا، بأصوات إنجليزية فقط وتنزيل لمرة واحدة بحجم نحو 360 MB؛ وتشمل الخطة المجانية 3 رسائل مكالمات يوميًا. ويذكر 
+- **بطاقات الشخصيات (1.2.2 و1.3.2).** يستورد Castmates بطاقات SillyTavern وChub وJanitorAI وRisuAI بصيغة PNG أو JSON (V1 وV2 وV3) مع lorebooks والتحيات البديلة، ويصدّر شخصياتك كبطاقات. وأضاف الإصدار 1.3.2 ملفات CHARX وBYAF ولصق روابط Chub أو RisuRealm، وبحسب ملاحظته 3 شخصيات مستوردة مجانًا. لا حاجة إل
+- **استهلاك البطارية.** تقول الأسئلة الشائعة إن الردود تستهلك الطاقة كما تفعل لعبة وإن شيئًا لا يعمل في الخلفية؛ لكن ملاحظة الإصدار 1.3.1 تقول إن الرسائل التي ترسلها الشخصيات أثناء غيابك تُكتب في الخلفية.
+- **المشاهد الجماعية (1.3.11).** يمكن لشخصيتين مشاركة محادثة واحدة، وتسمية إحداهما تحدد من يجيب. بحسب ملاحظة الإصدار، 5 رسائل جماعية يوميًا مجانية وPro بلا حدود، وتعمل حاليًا في المحادثات الإنجليزية فقط.
+- **اللغات (1.3.0).** يمكنك المحادثة بالإسبانية أو الفرنسية أو الإيطالية أو البرتغالية (تجريبية) وتتلقى الرد باللغة نفسها، وإذا كان الهاتف مضبوطًا على إحداها تُترجَم الواجهة أيضًا. المكالمات الصوتية بالإنجليزية فقط.
+- **المحادثات السابقة والمساعدة في الكتابة (1.3.4 و1.3.5).** تضيف ملاحظات الإصدار استيراد سجلات المحادثة من SillyTavern وChub وCharacter.AI (CAI Tools) وAgnai وRisuAI وoobabooga وKoboldAI Lite، وزر "Write for me" الذي يقترح ثلاثة ردود.
+- **Winter Nights (1.3.11).** حدث موسمي حتى 6 يناير يضم ست شخصيات جديدة (Santa وMrs. Claus وSable وRowan وTheo وClara) ومشاهد موسمية جديدة لست شخصيات موجودة.
+- **يقول المطوّر إن المحادثات والشخصيات المخصصة والصور الرمزية والذكريات تبقى على iPhone، وإن الشركة لا تستلمها ولا تطّلع عليها ولا تخزنها أبدًا.** تذكر السياسة نوعًا واحدًا من التنزيل الخارجي: ملفات النموذج اللغوي التي تُنزَّل مرة واحدة من models.get-castmates.com المستضاف على Cloudflare R2.
+- **لا تذكر سياسة الخصوصية المكالمات الصوتية (1.2.3).** حُدّثت آخر مرة في 10 أكتوبر 2026، قبل إطلاقها، ولا تقول شيئًا عن التعرف على الكلام ولا الإخراج الصوتي ولا تنزيل بيانات الصوت. يقول الموقع وملاحظات الإصدار إن التعرف والصوت يعملان على الهاتف، فيبقى الصوت على الجهاز؛ أما تنزيل بيانات الصوت لمرة واح
+- **يصنّف App Store تطبيق Castmates 18+ ويشير إلى محتوى جنسي أو عري متكرر وموضوعات إيحائية؛ وتقول صفحة المحتوى لدى المطوّر إنه يعمل افتراضيًا في وضع آمن للعمل (دون محتوى صريح)، ويبقى التصنيف العمري 18+.** التفاصيل أدناه مأخوذة من تلك الصفحة، ولم تختبر PromptQuorum مدى فعالية الضوابط.
+- **محظور دائمًا.** بحسب تلك الصفحة، يُفترض أن يحجب مرشّح على الجهاز لرسائل الدردشة والشخصيات المنشأة أي تصوير جنسي للقاصرين وغيره من المحتوى غير القانوني بوضوح في كل الأوضاع.
+- **المكالمات الصوتية واستيراد البطاقات.** لم تجرّب PromptQuorum أيًّا منهما. التعرف والصوت على الجهاز وتنزيل الصوت بحجم 360 MB وصيغ البطاقات المدعومة مصدرها الموقع وملاحظات الإصدار والمطوّر، وسياسة الخصوصية أقدم من المكالمات الصوتية. كما لم تُجرَّب المشاهد الجماعية ولا الواجهة المترجمة، ولا يسمّي أي 
+- **بيانات الشركة.** يعرض الموقع "© 2026 Castmates" وبريدًا للدعم، ويذكر سطر حقوق النشر في App Store اسم Markovic Software, obrt za usluge، ولا تذكر سياسة الخصوصية كيانًا قانونيًا.
+- **السجل.** عمر التطبيق يزيد قليلًا على خمسة أشهر، ولا تقدم المصادر التزامًا بالدعم.
+- بحسب الموقع، نعم: يستورد Castmates بطاقات SillyTavern وChub وJanitorAI وRisuAI بصيغة PNG أو JSON (V1 وV2 وV3) مع lorebooks، ويمكنه تصدير شخصياتك. أضاف الإصدار 1.3.2 ملفات CHARX وBYAF وروابط Chub أو RisuRealm. تقول ملاحظة الإصدار إن أول 3 عمليات استيراد مجانية، ويقول الموقع إن البطاقة المستوردة تُحتس
+- تتيح الصفحة iPhone وiPad بالإصدار 17.0 أو أحدث؛ ولا يذكر أي مصدر إصدارًا لـ Android. وتذكر الصفحة iPhone 12 Pro أو 13 Pro أو 14 أو أحدث، أو iPad بذاكرة 6 GB أو أكثر.
+- تقول صفحة App Store إنه لا يُسجَّل شيء على خوادم المطوّر ولا يُستخدم لتدريب النماذج. وتقول سياسة الخصوصية إن الشركة لا تتلقى المحادثات ولا تراها ولا تخزّنها أبدًا. لم تتحقق PromptQuorum من ذلك.
+- هل يدعم Castmates اللغة العربية؟
+- لا يذكر أي مصدر العربية. اللغات هي الإنجليزية، ومنذ الإصدار 1.3.0 الإسبانية والفرنسية والإيطالية والبرتغالية بصورة تجريبية. المكالمات الصوتية والمشاهد الجماعية بالإنجليزية فقط.
+- هل يمكن لشخصيتين محادثتي في الوقت نفسه؟
+- نعم، منذ الإصدار 1.3.11. ابدأ مشهدًا جماعيًا من Discover أو من قائمة More في المحادثة. بحسب ملاحظة الإصدار، 5 رسائل جماعية يوميًا مجانية وPro بلا حدود، وبالإنجليزية فقط حاليًا.
+- هل ما زال Castmates يستخدم النموذج المحلي Impish Llama 3B؟
+- لا تسمّي الصفحة ولا الموقع النموذج الحالي. ذكر المطوّر Impish Llama 3B (مبني على Llama 3، بتكميم Q4_K_M، عبر llama.cpp) في 19 أكتوبر 2026، ثم أعلنت ملاحظة الإصدار 1.2.8 في 3 نوفمبر عن نموذج محلي جديد أصغر.
+- هل الاسم Castmates أم Cast Mates؟
+- بحسب الموقع هو كلمة واحدة: Castmates. ويشير الاسم إلى طاقم الشخصيات التي تحادثها، وكل منها castmate.
+- تحديث من المطوّر، 26 أكتوبر 2026 (قبل الإصدار 1.2.8): أضاف الإصدار 1.2.2 استيراد بطاقات الشخصيات وتصديرها، وأضاف الإصدار 1.2.3 المكالمات الصوتية، ورفعت ثلاث شخصيات لعيد الهالوين عدد الشخصيات إلى 35 شخصية و127 سيناريو. وبحسب المطوّر، لم يتغير النموذج ولا متطلب الذاكرة ولا بطاقة الخصوصية.
+- Castmates تطبيق iPhone مجاني للعب الأدوار يقول مطوّره إنه يشغّل محادثة الشخصيات على الجهاز، مع 35 شخصية جاهزة وشخصيات مخصصة ومشاهد جماعية وذاكرة للجلسات وضوابط عمرية لوضع Mature الاختياري. ويُحدَّث كثيرًا: صدر الإصدار 1.3.14 في 17 ديسمبر 2026. في المقابل هو مغلق المصدر، عمره يزيد قليلًا على خمسة أشه
+- [Castmates على App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — السعر وسجل الإصدارات والمتطلبات والتصنيف العمري وبطاقة الخصوصية، جرى التحقق منها في 18 ديسمبر 2026.
+- [موقع Castmates](https://get-castmates.com) — الميزات والأسعار وادعاءات التشغيل على الجهاز والأسئلة الشائعة، جرى التحقق منها في 18 ديسمبر 2026.
+- [صفحة المحتوى والأمان في Castmates](https://get-castmates.com/age-suitability) — التحقق من العمر ووضع Mature ومرشّح المحتوى. محدّثة في 30 يونيو 2026.
+- AI角色聊天：Castmates 是一款面向角色扮演和角色聊天的 iPhone 应用，在 App Store 中以卖家名称 Josip Markovic 上架，据其隐私政策，由位于克罗地亚的开发者开发并运营。它于 2026 年 7 月 6 日首次发布。本评测基于 2026 年 12 月 18 日核对的 App Store 页面、官网和隐私政策。
+- **Castmates（版本 1.3.14，2026年12月17日发布）是一款免费的 iPhone 和 iPad 应用，据开发者称，在一次性下载约 1.8 GB 的模型后，角色对话在设备上生成。**内置 35 个角色，无需账号。
+- 群组场景与节日角色（1.3.11 版）：两个角色同处一个聊天，仅限英语聊天；Winter Nights 活动的六个角色开放至1月6日。
+- 角色卡（1.2.2 和 1.3.2 版）：据官网和版本说明，可导入 SillyTavern、Chub、JanitorAI 和 RisuAI 角色卡，以及 CHARX 和 BYAF 文件。
+- 聊天和界面支持英语，以及西班牙语、法语、意大利语和葡萄牙语（测试版）；语音通话仅限英语。未提及 Android 或桌面版本。
+- 维护情况：首个版本于2026年7月6日发布，1.3.14 版于2026年12月17日发布，因此不适用项目停滞警告。
+- 平台：运行 iOS 或 iPadOS 17.0 及以上的 iPhone 和 iPad；支持英语和四种测试版语言（西班牙语、法语、意大利语、葡萄牙语）。任何来源都未提及中文支持。
+- 本评测基于 2026 年 12 月 18 日核对的 App Store 页面、开发者官网及其隐私和内容页面。PromptQuorum 没有安装、测试或评测该应用。
+- **Castmates 是一款角色扮演应用，你可以与虚构角色聊天，每个角色都有背景故事、开场白和多个场景。** 官网列出 35 个手写角色，分属八个类型（陪伴、浪漫、奇幻、科幻、动漫、历史、悬疑与恐怖、冒险），场景共 127 个，并称角色会用动作和场景描写来回应，而不是只回一两句话。你也可以通过名称、标语、人设、问候语、外貌、语气、标签和开场场景来创建角色，并选择友谊、浪漫、导师、对手或冒险等风格。持续到1月6日的 Winter Nights 活动新增六个节日角色，每个角色都有三段式故事。
+- App Store 副标题为“Private offline story game”，应用名称取自其角色阵容“castmates”。
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS/iPadOS 17.0+，83 MB；页面：最高 1.9 GB）
+- 评测版本：1.3.14，据 App Store 页面于2026年12月17日发布。页面要求 iPhone 12 Pro、13 Pro、14 或更新机型，或内存 6 GB 及以上的 iPad（11月3日的 1.2.8 版本说明还提到过 4 GB 内存的 iPhone）。该说明宣布换用新的本地模型，但页面和官网都未给出名称；开发者在2026年10月19日所说的是 Impish Llama 3B。官网称模型约 1.8 GB，另需下载约 360 MB 的语音数据（1.2.9 版本说明写的是约 220 MB）。
+- **Castmates 可免费下载，Pro 以月度或年度订阅，或一次性买断的方式销售。** 以下为 2026 年 12 月 18 日美国 App Store 的价格，各地区商店价格不同。订阅会持续续费，直到你在 App Store 中取消。
+- 每天：消息 30 条、通话 3 条、群组 5 条；1 个自定义角色
+- 德国、西班牙和法国的商店显示 €7.99、€34.99 和 €49.99，日本商店显示 ¥1,100、¥5,000 和 ¥7,000，巴西商店显示 R$ 49,90、R$ 199,90 和 R$ 299,90。免费版包含全部标准角色，且无需账号。版本说明另提到每天 5 条免费群组消息和 3 个免费导入角色；官网仍写明导入的角色卡计为自定义角色。
+- 首次运行会获取一个约 1.8 GB 的一次性模型文件，之后可以删除以释放空间。此后，据开发者称，应用无需联网即可运行。
+- 在聊天中点按电话图标，即可对角色开口说话。语音数据约 360 MB，只需下载一次，自 1.3.13 版起会提前通过 Wi-Fi 下载；免费方案每天可发 3 条通话消息。
+- Pro 取消每日限制，也是 Mature 模式的前提；内容说明页面称，设备需要有足够内存来运行 Mature 模型。
+- **语音通话（1.2.3）。** 在聊天中点按电话图标即可呼叫角色。更新说明和官网称，语音识别和语音合成都在 iPhone 上运行，因此通话离线也能用；仅有英语声音，需一次性下载约 360 MB；免费方案每天包含 3 条通话消息。开发者称，识别使用 Apple 的设备端 SpeechAnalyzer（iOS 26）或 SFSpeechRecognizer（更早版本），语音使用 Kokoro（开发者说明）。据版本说明，自 1.2.9 版起每个角色都有自己的声音，因此10月26日提到的语音引擎可能已经更换。
+- **角色卡（1.2.2 和 1.3.2）。**Castmates 可导入 PNG 或 JSON（V1、V2、V3）格式的 SillyTavern、Chub、JanitorAI 和 RisuAI 角色卡，包含世界书和备选开场白，也可将自建角色导出为角色卡。1.3.2 版增加了 CHARX 和 BYAF 文件、粘贴 Chub 或 RisuRealm 链接，版本说明还称有 3 个免费导入角色。无需 API 密钥。
+- **耗电。** 常见问题称，回复时的耗电与玩游戏相当，后台不运行任何内容；而 1.3.1 版本说明称，你离开时角色发来的消息是在后台写好的。
+- **群组场景（1.3.11）。**两个角色可共享一个聊天，点名即可指定由谁回答。版本说明称每天 5 条群组消息免费，Pro 不限量，目前仅支持英语聊天。
+- **语言（1.3.0）。**可用西班牙语、法语、意大利语或葡萄牙语（测试版）聊天并获得同语言回复；iPhone 设为这些语言时应用界面也会翻译。语音通话仅限英语。
+- **旧聊天与写作辅助（1.3.4 和 1.3.5）。**版本说明新增从 SillyTavern、Chub、Character.AI（CAI Tools）、Agnai、RisuAI、oobabooga 或 KoboldAI Lite 导入聊天记录，以及给出三条回复建议的“Write for me”按钮。
+- **Winter Nights（1.3.11）。**持续到1月6日的节日活动，新增六个角色（Santa、Mrs. Claus、Sable、Rowan、Theo 和 Clara），另有六个现有角色的节日新场景。
+- **开发者称对话、自定义角色、头像和记忆都保留在 iPhone 上，公司从不接收、查看或存储。**政策只列出一类远程下载：一次性下载的语言模型文件，来自托管在 Cloudflare R2 上的 models.get-castmates.com。
+- **隐私政策没有提到语音通话（1.2.3）。** 政策最后更新于 2026 年 10 月 10 日，早于其上线，对语音识别、语音输出和语音数据下载只字未提。官网和更新说明称，识别和语音都在手机上运行，因此音频留在设备上；一次性下载约 360 MB 的语音数据是第二个远程下载，各来源均未说明其托管位置。1.3.3 版本说明还提到一个仅限 Wi-Fi、在后台下载的 48 MB 更新数据。
+- **App Store 将 Castmates 标为 18+，并列出频繁出现的性内容或裸露以及暗示性主题；开发者的内容页面称，应用默认以 SFW（适合工作场合、不含露骨内容）模式运行；年龄分级仍为 18+。** 以下细节来自该页面，PromptQuorum 没有测试这些控制的实际效果。
+- **始终拦截。** 据该页面，设备上针对聊天消息和自建角色的过滤器旨在于所有模式下拦截任何涉及未成年人的性化内容及其他明显违法的内容。
+- **语音通话与角色卡导入。** PromptQuorum 两者都没有试用。设备端识别与语音、360 MB 语音下载以及支持的角色卡格式来自官网、更新说明和开发者，隐私政策早于语音通话。群组场景和翻译后的界面同样未试用，任何来源都未给出当前模型名称。
+- **公司信息。** 官网显示“© 2026 Castmates”和一个支持邮箱，App Store 的版权行写的是 Markovic Software, obrt za usluge，隐私政策没有给出法律实体。
+- **使用记录。**应用发布仅五个多月，来源中没有任何支持承诺。
+- 据官网可以：Castmates 支持导入 PNG 或 JSON（V1、V2、V3）格式的 SillyTavern、Chub、JanitorAI 和 RisuAI 角色卡（含世界书），也能导出自建角色。1.3.2 版增加了 CHARX、BYAF 文件和 Chub 或 RisuRealm 链接。版本说明称前 3 次导入免费，官网称导入的角色卡计为自定义角色。PromptQuorum 未测试导入功能。
+- 商店页面支持 17.0 及以上版本的 iPhone 和 iPad；没有来源提到 Android 版本。页面列出的要求是 iPhone 12 Pro、13 Pro、14 或更新机型，或内存 6 GB 及以上的 iPad。
+- App Store 页面称，开发者的服务器不记录任何内容，也不会用于训练模型。隐私政策称公司从不接收、查看或存储对话。PromptQuorum 没有核实这一点。
+- 任何来源都未提及中文。支持的语言是英语，以及自 1.3.0 版起以测试版提供的西班牙语、法语、意大利语和葡萄牙语。语音通话和群组场景仅限英语。
+- 可以，自 1.3.11 版起。可从 Discover 或聊天中的 More 菜单发起群组场景。版本说明称每天 5 条群组消息免费，Pro 不限量，目前仅支持英语聊天。
+- Castmates 的本地 AI 模型还是 Impish Llama 3B 吗？
+- 页面和官网都未给出当前模型名称。开发者在2026年10月19日称使用 Impish Llama 3B（基于 Llama 3，Q4_K_M，经 llama.cpp 运行）；11月3日的 1.2.8 版本说明宣布换用更小的新本地模型。
+- 应该写作 Castmates 还是 Cast Mates？
+- 据官网是一个词：Castmates。名称指的是与你聊天的角色阵容，每个角色都是一个 castmate。
+- 开发者更新（2026 年 10 月 26 日，早于 1.2.8 版）：1.2.2 版新增角色卡导入与导出，1.2.3 版新增语音通话，三个万圣节角色使阵容达到 35 个角色和 127 个场景。据开发者称，模型、内存要求和隐私标签均未改变。
+- Castmates 是一款免费的 iPhone 角色扮演应用，称角色聊天在设备上运行，提供 35 个现成角色、自定义角色、群组场景、会话记忆，以及针对可选 Mature 模式的年龄控制。它更新频繁：1.3.14 版于2026年12月17日发布。另一方面，它是闭源的，发布仅五个多月，评分人数很少，英语以外的语言仍是测试版，并且需要内存 6 GB 及以上的较新 iPhone。适合想要免账号角色聊天、能接受一款年轻闭源应用的成年人；想要开源代码和自选模型的读者可对比 [SillyTavern](/zh/local-llms/sillytavern-review) 或 [PocketPal AI](/
+- [App Store 上的 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 价格、版本历史、系统要求、年龄分级和隐私标签，2026 年 12 月 18 日核对。
+- [Castmates 官网](https://get-castmates.com) — 功能、价格、设备上运行的说法和常见问题，2026 年 12 月 18 日核对。
+- [Castmates 内容与安全页面](https://get-castmates.com/age-suitability) — 年龄验证、Mature 模式和内容过滤器。2026 年 6 月 30 日更新。
+- AI Character Chat: Castmates는 롤플레이와 캐릭터 채팅을 위한 iPhone 앱으로, App Store에는 판매자명 Josip Markovic으로 등록되어 있으며 개인정보 처리방침에 따르면 크로아티아에서 개발·운영됩니다. 2026년 7월 6일에 처음 출시되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 웹사이트, 개인정보 처리방침을 반영합니다.
+- **Castmates(버전 1.3.14, 2026년 12월 17일 출시)는 개발자에 따르면 약 1.8 GB 모델을 한 번 내려받은 뒤 캐릭터 대화를 기기에서 생성하는 무료 iPhone·iPad 앱입니다.** 기본 캐릭터 35종을 제공하며 계정이 필요 없습니다.
+- 그룹 장면과 연말 캐릭터(버전 1.3.11): 한 채팅에 캐릭터 두 명, 영어 채팅에서만 지원합니다. Winter Nights 캐릭터 6종은 1월 6일까지 진행되는 이벤트로 제공됩니다.
+- 캐릭터 카드(버전 1.2.2 및 1.3.2): 웹사이트와 릴리스 노트에 따르면 SillyTavern, Chub, JanitorAI, RisuAI 카드와 CHARX, BYAF 파일을 가져올 수 있습니다.
+- 채팅과 화면은 영어와 스페인어, 프랑스어, 이탈리아어, 포르투갈어(베타)를 지원하며, 음성 통화는 영어만 됩니다. Android나 데스크톱 버전은 언급이 없습니다.
+- 유지 관리: 첫 출시는 2026년 7월 6일, 버전 1.3.14는 2026년 12월 17일에 나왔으므로 방치 프로젝트 경고는 해당하지 않습니다.
+- 플랫폼: iOS 또는 iPadOS 17.0 이상의 iPhone과 iPad이며, 영어와 베타 언어 4종(스페인어, 프랑스어, 이탈리아어, 포르투갈어)을 지원합니다. 한국어 지원은 어느 출처에도 없습니다.
+- 이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 개발자 웹사이트와 개인정보·콘텐츠 페이지에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다.
+- **Castmates는 배경 이야기, 첫 대사, 여러 시나리오를 가진 가상의 캐릭터와 채팅하는 롤플레이 앱입니다.** 웹사이트에는 직접 쓴 캐릭터 35종이 여덟 개 장르(컴패니언, 로맨스, 판타지, SF, 애니메, 역사, 미스터리·호러, 모험)로 나뉘어 있고 시나리오는 총 127개이며, 캐릭터는 한 줄 답변이 아니라 행동과 장면 묘사를 곁들여 답한다고 나와 있습니다. 이름, 한 줄 소개, 페르소나, 인사말, 외모, 말투, 태그, 첫 시나리오를 정해 직접 캐릭터를 만들고 우정, 로맨스, 멘토링, 라이벌, 모험 같은 스타일을 고를 수도
+- App Store 부제는 "Private offline story game"이며, 앱 이름은 캐릭터 출연진을 뜻하는 "castmates"에서 따왔습니다.
+- [App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB, 페이지 표기 최대 1.9 GB)
+- 검토 버전: 1.3.14, App Store 페이지 기준 2026년 12월 17일 출시. 페이지는 iPhone 12 Pro, 13 Pro, 14 이상 또는 메모리 6 GB 이상의 iPad를 요구합니다(11월 3일자 1.2.8 릴리스 노트는 4 GB iPhone도 언급했습니다). 이 노트는 새 로컬 모델을 알렸지만 페이지와 웹사이트 모두 이름을 밝히지 않으며, 개발자는 2026년 10월 19일에 Impish Llama 3B라고 설명했습니다. 웹사이트는 모델을 약 1.8 GB, 별도의 음성 데이터를 약 360 MB로 안내합니다(1.2.
+- **Castmates는 무료로 내려받을 수 있으며 Pro는 월간·연간 구독 또는 한 번 결제하는 평생 구매로 판매됩니다.** 아래 가격은 2026년 12월 18일 기준 미국 App Store 가격이며 스토어마다 다릅니다. 구독은 App Store에서 해지할 때까지 갱신됩니다.
+- 하루: 메시지 30건·통화 3건·그룹 5건, 커스텀 1개
+- 독일, 스페인, 프랑스 스토어는 €7.99, €34.99, €49.99를, 일본 스토어는 ¥1,100, ¥5,000, ¥7,000을, 브라질 스토어는 R$ 49,90, R$ 199,90, R$ 299,90을 표시합니다. 한국 스토어 가격은 확인하지 못했습니다. 무료 단계에는 모든 기본 캐릭터가 포함되며 계정이 필요 없습니다. 릴리스 노트에는 하루 무료 그룹 메시지 5건과 무료 가져오기 캐릭터 3개가 추가로 나오며, 웹사이트는 여전히 가져온 카드를 커스텀 캐릭터로 센다고 안내합니다.
+- 첫 실행 때 약 1.8 GB의 일회성 모델 파일을 가져오며, 나중에 삭제해 저장 공간을 확보할 수 있습니다. 이후에는 개발자에 따르면 연결 없이 작동합니다.
+- 채팅에서 전화 아이콘을 탭하면 캐릭터와 소리 내어 대화할 수 있습니다. 음성 데이터(약 360 MB)는 한 번만 내려받으며 버전 1.3.13부터는 Wi-Fi로 미리 받습니다. 무료 플랜은 하루 3개의 통화 메시지를 허용합니다.
+- Pro는 일일 한도를 없애며 Mature 모드에 필요합니다. 콘텐츠 안내 페이지에 따르면 Mature 모델을 실행할 수 있는 충분한 메모리를 갖춘 기기가 필요합니다.
+- **음성 통화(1.2.3).** 채팅에서 전화 아이콘을 탭해 캐릭터에게 전화합니다. 릴리스 노트와 웹사이트에 따르면 음성 인식과 음성 출력이 모두 iPhone에서 실행되므로 통화는 오프라인에서도 작동하며, 영어 음성만 지원하고 약 360 MB를 한 번 내려받아야 합니다. 무료 플랜에는 하루 3개의 통화 메시지가 포함됩니다. 개발자는 인식에 Apple의 기기 내 SpeechAnalyzer(iOS 26) 또는 SFSpeechRecognizer(이전 버전), 음성에 Kokoro를 사용한다고 밝혔습니다(개발자 설명). 릴리스 노트에 따르면
+- **캐릭터 카드(1.2.2 및 1.3.2).** Castmates는 SillyTavern, Chub, JanitorAI, RisuAI 카드를 PNG 또는 JSON(V1, V2, V3)으로, 로어북과 대체 인사말까지 가져오며 직접 만든 캐릭터를 카드로 내보냅니다. 1.3.2에서는 CHARX와 BYAF 파일, Chub·RisuRealm 링크 붙여넣기, 릴리스 노트 기준 무료 가져오기 캐릭터 3개가 추가됐습니다. API 키는 필요 없습니다.
+- **배터리 사용.** FAQ에 따르면 응답은 게임과 비슷한 전력을 쓰며 백그라운드에서는 아무것도 실행되지 않습니다. 다만 1.3.1 릴리스 노트는 자리를 비운 동안 캐릭터가 보내는 메시지를 백그라운드에서 작성한다고 설명합니다.
+- **그룹 장면(1.3.11).** 캐릭터 두 명이 한 채팅에 함께할 수 있으며, 이름을 부르면 누가 답할지 정해집니다. 릴리스 노트에 따르면 하루 그룹 메시지 5건이 무료이고 Pro는 무제한이며, 현재는 영어 채팅에서만 됩니다.
+- **언어(1.3.0).** 스페인어, 프랑스어, 이탈리아어, 포르투갈어(베타)로 대화하면 같은 언어로 답하며, iPhone을 해당 언어로 설정하면 앱 화면도 번역됩니다. 음성 통화는 영어만 지원합니다.
+- **이전 대화와 작성 도움(1.3.4 및 1.3.5).** 릴리스 노트에 따르면 SillyTavern, Chub, Character.AI(CAI Tools), Agnai, RisuAI, oobabooga, KoboldAI Lite의 대화 기록을 가져올 수 있고, 답장 세 개를 제안하는 "Write for me" 버튼이 추가됐습니다.
+- **Winter Nights(1.3.11).** 1월 6일까지의 연말 이벤트로, 새 캐릭터 6종(Santa, Mrs. Claus, Sable, Rowan, Theo, Clara)과 기존 캐릭터 6종의 새 장면이 더해집니다.
+- **개발자는 대화, 커스텀 캐릭터, 아바타, 메모리가 iPhone에 머물며 회사가 이를 받거나 보거나 저장하지 않는다고 설명합니다.** 정책이 언급하는 원격 다운로드는 언어 모델 파일 한 종류이며, Cloudflare R2에서 호스팅되는 models.get-castmates.com에서 한 번 내려받습니다.
+- **개인정보 처리방침은 음성 통화(1.2.3)를 언급하지 않습니다.** 방침은 음성 통화가 출시되기 전인 2026년 10월 10일에 마지막으로 갱신되었고, 음성 인식, 음성 출력, 음성 데이터 다운로드에 대해 아무 말도 하지 않습니다. 웹사이트와 릴리스 노트에 따르면 인식과 음성은 모두 휴대폰에서 실행되므로 오디오는 기기에 머뭅니다. 약 360 MB의 음성 데이터 일회성 다운로드는 두 번째 원격 다운로드이며, 어느 출처도 호스팅 위치를 밝히지 않습니다. 1.3.3 릴리스 노트에는 Wi-Fi에서만 백그라운드로 받는 48 MB 다운로드
+- **App Store는 Castmates를 18+로 분류하며 빈번한 성적 콘텐츠 또는 노출과 암시적인 주제를 표시합니다. 개발자의 콘텐츠 페이지는 기본적으로 노골적인 내용이 없는 SFW(직장에서도 안전한) 모드로 실행된다고 설명하며, 연령 등급은 18+ 그대로입니다.** 아래 세부 내용은 그 페이지에 근거하며, PromptQuorum은 제어 기능이 얼마나 잘 작동하는지 테스트하지 않았습니다.
+- **항상 차단.** 해당 페이지에 따르면 채팅 메시지와 만든 캐릭터에 적용되는 기기 내 필터는 모든 모드에서 미성년자를 성적으로 묘사하는 내용과 명백히 불법적인 그 밖의 콘텐츠를 차단하도록 만들어졌습니다.
+- **음성 통화와 카드 가져오기.** PromptQuorum은 둘 다 사용해 보지 않았습니다. 기기 내 인식과 음성, 360 MB 음성 다운로드, 지원되는 카드 형식은 웹사이트, 릴리스 노트, 개발자에게서 나온 것이며 개인정보 처리방침은 음성 통화보다 앞선 것입니다. 그룹 장면과 번역된 화면도 시험하지 않았으며, 현재 모델 이름을 밝힌 출처는 없습니다.
+- **회사 정보.** 웹사이트에는 "© 2026 Castmates"와 지원 이메일이 있고, App Store 저작권 표시에는 Markovic Software, obrt za usluge가 적혀 있으며, 개인정보 처리방침에는 법인명이 없습니다.
+- **실적.** 출시된 지 다섯 달이 조금 넘었고, 출처에는 지원 약속이 없습니다.
+- 웹사이트에 따르면 가능합니다. SillyTavern, Chub, JanitorAI, RisuAI 카드를 PNG 또는 JSON(V1, V2, V3)으로 로어북까지 가져오고, 직접 만든 캐릭터도 내보낼 수 있습니다. 1.3.2에서 CHARX, BYAF 파일과 Chub·RisuRealm 링크가 추가됐습니다. 릴리스 노트는 처음 3건의 가져오기가 무료라고 하고, 웹사이트는 가져온 카드를 커스텀 캐릭터로 센다고 합니다. PromptQuorum은 가져오기를 시험하지 않았습니다.
+- 페이지는 버전 17.0 이상의 iPhone과 iPad를 지원합니다. Android 버전을 언급한 출처는 없습니다. 페이지는 iPhone 12 Pro, 13 Pro, 14 이상 또는 메모리 6 GB 이상의 iPad를 명시합니다.
+- App Store 페이지에 따르면 개발자의 서버에는 아무것도 기록되지 않으며 모델 학습에도 쓰이지 않습니다. 개인정보 처리방침은 회사가 대화를 받거나 보거나 저장하지 않는다고 합니다. PromptQuorum은 이를 검증하지 않았습니다.
+- 어느 출처에도 한국어는 없습니다. 지원 언어는 영어와, 버전 1.3.0부터 베타로 제공되는 스페인어, 프랑스어, 이탈리아어, 포르투갈어입니다. 음성 통화와 그룹 장면은 영어만 됩니다.
+- 네, 버전 1.3.11부터 가능합니다. Discover나 채팅의 More 메뉴에서 그룹 장면을 시작합니다. 릴리스 노트에 따르면 하루 5건이 무료이고 Pro는 무제한이며, 현재는 영어 채팅만 지원합니다.
+- Castmates는 아직도 로컬 모델 Impish Llama 3B를 쓰나요?
+- 페이지와 웹사이트 모두 현재 모델 이름을 밝히지 않습니다. 개발자는 2026년 10월 19일에 Impish Llama 3B(Llama 3 기반, Q4_K_M, llama.cpp)라고 설명했고, 11월 3일자 1.2.8 릴리스 노트는 더 작은 새 로컬 모델을 알렸습니다.
+- Castmates와 Cast Mates 중 어느 표기가 맞나요?
+- 웹사이트에 따르면 한 단어인 Castmates입니다. 대화 상대가 되는 캐릭터 출연진을 뜻하며, 각 캐릭터가 castmate입니다.
+- 개발자 업데이트(2026년 10월 26일, 1.2.8 이전): 버전 1.2.2에서 캐릭터 카드 가져오기와 내보내기가, 1.2.3에서 음성 통화가 추가되었고, 할로윈 캐릭터 세 개로 캐릭터는 35종, 시나리오는 127개가 되었습니다. 개발자에 따르면 모델, RAM 요구 사항, 개인정보 라벨은 그대로입니다.
+- Castmates는 캐릭터 채팅을 기기에서 실행한다고 밝히는 무료 iPhone 롤플레이 앱으로, 기본 캐릭터 35종, 커스텀 캐릭터, 그룹 장면, 세션 메모리, 선택형 Mature 모드의 연령 통제를 갖췄습니다. 업데이트가 잦아 버전 1.3.14가 2026년 12월 17일에 나왔습니다. 반면 소스가 비공개이고, 출시 다섯 달 남짓이며, 평가 수가 적고, 영어 외 언어는 베타이며, 메모리 6 GB 이상의 비교적 최신 iPhone이 필요합니다. 계정 없이 캐릭터 채팅을 원하고 신생 비공개 앱을 받아들일 수 있는 성인에게 맞습니다. 공개
+- [App Store의 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 가격, 버전 기록, 요구 사항, 연령 등급, 개인정보 라벨. 2026년 12월 18일 확인.
+- [Castmates 웹사이트](https://get-castmates.com) — 기능, 가격, 기기 내 실행 주장, FAQ. 2026년 12월 18일 확인.
+- [Castmates 콘텐츠 및 안전 페이지](https://get-castmates.com/age-suitability) — 연령 확인, Mature 모드, 콘텐츠 필터. 2026년 6월 30일 업데이트.
