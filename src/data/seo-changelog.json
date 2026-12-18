@@ -111278,5 +111278,29 @@
       "period": "28d to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8313d56b-d7fd-470d-811c-bbf8dbb5638f",
+    "slug": "/prompt-bites/ollama-128k-context-models",
+    "date": "2026-12-18T18:26:53.832Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Ollama 128Kコンテキスト2026 | Prompt Bites | PromptQuorum",
+        "new": "Ollamaの128Kコンテキスト対応モデル2026"
+      }
+    ],
+    "reason": "ja/zh/ko titles and ko/ar descriptions over budget (EN unchanged)",
+    "queries": [
+      "ollama context length 128k"
+    ],
+    "baseline": {
+      "position": 6.67,
+      "impressions": 172,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
