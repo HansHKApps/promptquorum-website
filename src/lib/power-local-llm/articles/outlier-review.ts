@@ -1,7 +1,9 @@
 // Outlier Review: native Mac app for local AI chat and coding (Apple silicon)
 // Slug: outlier-review
 // Facts verified 2026-12-10 against outlier.host (home, /privacy.html, /terms.html, /about/, /help/, /developers/) and github.com/Outlier-host/outlier-app-releases/releases.
-// Version 1.11.1020 (2026-11-22). Stale-project warning OFF. Not hands-on tested. HQ US (privacy page).
+// Version 1.11.1020 (Mac, 2026-11-22); Windows 1.11.1022 (2026-12-14). Stale-project warning OFF. Not hands-on tested. HQ US (privacy page).
+// 2026-12-18: maker (Matthew Kerr) confirmed the review is accurate; Windows release, Pro sale price ($19.50 through 2026-12-31) and maker comment added.
+// Windows facts: outlier.host homepage + /download/ + GitHub release v1.11.1022 (2026-12-14). Homepage and maker: only Nano and Lite on Windows, even with Pro.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -11,14 +13,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-en.webp",
     "title": "Outlier Review: Local AI Chat and Coding App for Mac",
     "seoTitle": "Outlier Review: Local AI Chat and Coding App for Mac",
-    "intro": "Outlier is a native Mac app that runs open AI models on your own computer for chat, coding tasks and research. This review covers what runs locally, what still uses the network, what the free and paid versions include, and which similar apps to compare it with.",
-    "metaDescription": "Outlier review: a Mac app that runs open AI models locally for chat and coding. Free tier, one-time Pro licence, Apple silicon only. Privacy and options.",
+    "intro": "Outlier is a desktop app for Mac and Windows that runs open AI models on your own computer for chat, coding tasks and research. This review covers what runs locally, what still uses the network, what the free and paid versions include, and which similar apps to compare it with.",
+    "metaDescription": "Outlier review: app that runs open AI models locally for chat and coding on Apple-silicon Macs and Windows. Free tier, one-time Pro licence. Privacy.",
     "twitterDescription": "Outlier review: local AI chat and coding on Apple-silicon Macs. Free tier, one-time Pro licence, closed source.",
     "audience": "Mac users with Apple silicon who want to chat and code with AI models that run on their own computer.",
     "readTime": "4 min read",
@@ -36,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Mac with Apple silicon"
     ],
-    "leadAnswerBlock": "**Outlier is a closed-source Mac app for Apple silicon that runs open AI models on your own machine, so per the maker your chats and code stay there unless you turn on web search, Research or a cloud model.** This review is based on the maker’s public pages, not on hands-on testing.",
+    "leadAnswerBlock": "**Outlier is a closed-source app for Apple-silicon Macs and, with its two free models, for Windows that runs open AI models on your own machine, so per the maker your chats and code stay there unless you turn on web search, Research or a cloud model.** This review is based on the maker’s public pages, not on hands-on testing.",
     "quickAnswerTop": {
       "en": {
         "question": "Is Outlier worth trying for local AI on a Mac?",
@@ -46,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Check your memory size before choosing a larger model.",
           "Leave web search and cloud models off for sensitive material."
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -77,6 +79,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "From the Maker",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -111,8 +117,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Price: a free version with two small models, and a Pro licence paid once.",
-          "Platform: Macs with an M1 chip or newer and macOS 15 or later; Intel Macs are not supported.",
+          "Price: a free version with two small models, and a Pro licence paid once ($39; $19.50 through 31 December 2026).",
+          "Platform: Macs with an M1 chip or newer and macOS 15 or later; Intel Macs are not supported. On Windows 10 22H2 or 11 (64-bit, AVX2) only the free Nano and Lite models run for now.",
           "Engine: models run on the device through MLX, Apple’s machine-learning framework.",
           "Maker: Kerr & Company LLC in Grand Rapids, Michigan, a one-person project.",
           "Source: the app’s code is not public."
@@ -150,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Release notes](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "A Windows version is described as in testing, with a waitlist only. No Linux version is listed."
+        "note": "Outlier also runs on Windows 10 22H2 or Windows 11 (64-bit x86 processor with AVX2); the [download page](https://outlier.host/download/) lists Mac and Windows. Only Nano and Lite are available there for now, even with Pro. No Linux version is listed."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -162,11 +168,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Outlier": "1.11.1020 (22 November 2026)"
+            "Outlier": "Mac 1.11.1020 (22 November 2026); Windows 1.11.1022 (14 December 2026)"
           },
           {
             "Attribute": "Platforms",
-            "Outlier": "Mac, Apple silicon only"
+            "Outlier": "Mac (Apple silicon); Windows 10 22H2 or 11 (Nano and Lite only)"
           },
           {
             "Attribute": "Minimum memory",
@@ -198,7 +204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Models and Price",
         "content": [
-          "**The free version needs no account; Pro costs $39 once, with no subscription, and can be active on up to three Macs.** The terms offer a 30-day refund. Free chats are limited to an 8K context, Pro to 128K."
+          "**The free version needs no account; Pro costs $39 once, with no subscription, and can be active on up to three Macs. Through 31 December 2026 the maker offers it at 50% off, for $19.50.** The terms offer a 30-day refund. Free chats are limited to an 8K context, Pro on Mac to 128K. On Windows, only Nano and Lite are available for now, even with Pro."
         ],
         "columns": [
           "Tier",
@@ -276,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "App": "Outlier",
-            "Platforms": "Mac (Apple silicon)",
+            "Platforms": "Mac (Apple silicon), Windows",
             "Price and license": "Freemium, proprietary",
             "Key difference": "Chat, file agent and research in one app"
           },
@@ -301,6 +307,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Features and prices change; check each project before deciding."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "From the Maker",
+        "content": [
+          "Matthew Kerr, the maker of Outlier, confirmed that this review is accurate and sent two updates, the Windows release and the year-end price, which are applied. The note below is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "“The idea behind Outlier is one Mac app where chat, your files and web research all stay on your own computer, paid for once instead of every month. The file agent asks before it changes anything, Research cites its sources, and Pro’s local API lets tools like Claude Code use the same models on your Mac.”"
+        ],
+        "note": "— Matthew Kerr, maker of Outlier"
+      },
       "faq": {
         "id": "faq",
         "title": "Frequently Asked Questions",
@@ -308,6 +323,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Does Outlier run on an Intel Mac?",
             "a": "No. The maker lists Apple-silicon chips only, starting with the M1."
+          },
+          {
+            "q": "Does Outlier run on Windows?",
+            "a": "Yes. Per the maker, Windows 10 22H2 or Windows 11 on a 64-bit x86 processor with AVX2 is supported, and the download is on the maker’s download page. For now only the Nano and Lite models run there, even with Pro."
+          },
+          {
+            "q": "How much does Outlier Pro cost?",
+            "a": "$39 once, with no subscription. Through 31 December 2026 the maker offers it at 50% off, for $19.50."
           },
           {
             "q": "Can I use my own OpenAI or Anthropic key?",
@@ -328,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Outlier is worth a try if you want local chat and coding help on an Apple-silicon Mac without setting up a model server yourself.",
-          "The limits: it is closed source, built by one person, Mac only, and the larger models, long context and local API require Pro. If open source matters to you, compare Jan or Osaurus first."
+          "The limits: it is closed source, built by one person, limited to the free Nano and Lite models on Windows, and the larger models, long context and local API require Pro. If open source matters to you, compare Jan or Osaurus first."
         ]
       },
       "sources": {
@@ -336,6 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[Outlier website](https://outlier.host/) — product, models, price and requirements",
+          "[Outlier download page](https://outlier.host/download/) — Mac and Windows downloads and requirements",
           "[Outlier privacy policy](https://outlier.host/privacy.html) — data handling and network connections",
           "[Outlier terms](https://outlier.host/terms.html) — licence, refund and model licences",
           "[About Outlier](https://outlier.host/about/) — maker",
@@ -360,14 +384,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-de.webp",
     "title": "Outlier Test: Lokale KI für Chat und Code auf dem Mac",
     "seoTitle": "Outlier Test: Lokale KI für Chat und Code auf dem Mac",
-    "intro": "Outlier ist eine native Mac-App, die offene KI-Modelle auf Ihrem eigenen Rechner für Chat, Programmieraufgaben und Recherche ausführt. Dieser Test zeigt, was lokal läuft, was weiterhin das Netz nutzt, was die Gratis- und die Bezahlversion enthalten und welche ähnlichen Apps sich zum Vergleich anbieten.",
-    "metaDescription": "Outlier im Test: Mac-App führt offene KI-Modelle lokal für Chat und Code aus. Gratis-Stufe, Pro als Einmalkauf, nur Apple Silicon. Datenschutz im Check.",
+    "intro": "Outlier ist eine Desktop-App für Mac und Windows, die offene KI-Modelle auf Ihrem eigenen Rechner für Chat, Programmieraufgaben und Recherche ausführt. Dieser Test zeigt, was lokal läuft, was weiterhin das Netz nutzt, was die Gratis- und die Bezahlversion enthalten und welche ähnlichen Apps sich zum Vergleich anbieten.",
+    "metaDescription": "Outlier im Test: App führt offene KI-Modelle lokal für Chat und Code aus, auf Apple-Silicon-Macs und unter Windows. Gratis-Stufe, Pro als Einmalkauf.",
     "twitterDescription": "Outlier im Test: lokale KI für Chat und Code auf Macs mit Apple Silicon. Gratis-Stufe, Pro als Einmalkauf, Closed Source.",
     "audience": "Mac-Nutzer mit Apple Silicon, die mit KI-Modellen auf dem eigenen Rechner chatten und programmieren möchten.",
     "readTime": "4 Min. Lesezeit",
@@ -385,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Mac mit Apple Silicon"
     ],
-    "leadAnswerBlock": "**Outlier ist eine Mac-App für Apple Silicon mit geschlossenem Quellcode, die offene KI-Modelle auf Ihrem eigenen Gerät ausführt; laut Anbieter bleiben Chats und Code dort, solange Sie weder Websuche noch Research noch ein Cloud-Modell einschalten.** Dieser Test stützt sich auf die öffentlichen Seiten des Anbieters, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Outlier ist eine App mit geschlossenem Quellcode für Macs mit Apple Silicon und, mit den beiden Gratis-Modellen, für Windows; sie führt offene KI-Modelle auf Ihrem eigenen Gerät aus, und laut Anbieter bleiben Chats und Code dort, solange Sie weder Websuche noch Research noch ein Cloud-Modell einschalten.** Dieser Test stützt sich auf die öffentlichen Seiten des Anbieters, nicht auf eigene Praxistests.",
     "quickAnswerTop": {
       "de": {
         "question": "Lohnt sich Outlier für lokale KI auf dem Mac?",
@@ -395,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prüfen Sie Ihren Arbeitsspeicher, bevor Sie ein größeres Modell wählen.",
           "Lassen Sie Websuche und Cloud-Modelle bei sensiblen Inhalten ausgeschaltet."
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -426,6 +450,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativen",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Vom Entwickler",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -460,8 +488,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Preis: eine Gratisversion mit zwei kleinen Modellen und eine Pro-Lizenz als Einmalzahlung.",
-          "Plattform: Macs ab M1-Chip mit macOS 15 oder neuer; Intel-Macs werden nicht unterstützt.",
+          "Preis: eine Gratisversion mit zwei kleinen Modellen und eine Pro-Lizenz als Einmalzahlung (39 US-Dollar; bis 31. Dezember 2026 für 19,50 US-Dollar).",
+          "Plattform: Macs ab M1-Chip mit macOS 15 oder neuer; Intel-Macs werden nicht unterstützt. Unter Windows 10 22H2 oder 11 (64 Bit, AVX2) laufen vorerst nur die Gratis-Modelle Nano und Lite.",
           "Engine: Die Modelle laufen über MLX, Apples Framework für maschinelles Lernen, auf dem Gerät.",
           "Anbieter: Kerr & Company LLC in Grand Rapids, Michigan, ein Ein-Personen-Projekt.",
           "Quelltext: Der Code der App ist nicht öffentlich."
@@ -499,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Release Notes](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "Eine Windows-Version ist laut Anbieter im Test und nur über eine Warteliste erreichbar. Eine Linux-Version wird nicht genannt."
+        "note": "Outlier läuft auch unter Windows 10 22H2 oder Windows 11 (64-Bit-x86-Prozessor mit AVX2); auf der [Download-Seite](https://outlier.host/download/) stehen Mac und Windows. Dort sind vorerst nur Nano und Lite verfügbar, auch mit Pro. Eine Linux-Version wird nicht genannt."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -511,11 +539,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Outlier": "1.11.1020 (22. November 2026)"
+            "Outlier": "Mac 1.11.1020 (22. November 2026); Windows 1.11.1022 (14. Dezember 2026)"
           },
           {
             "Merkmal": "Plattformen",
-            "Outlier": "Mac, nur Apple Silicon"
+            "Outlier": "Mac (Apple Silicon); Windows 10 22H2 oder 11 (nur Nano und Lite)"
           },
           {
             "Merkmal": "Mindestspeicher",
@@ -547,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelle und Preis",
         "content": [
-          "**Die Gratisversion braucht kein Konto; Pro kostet einmalig 39 US-Dollar ohne Abo und lässt sich auf bis zu drei Macs aktivieren.** Die Nutzungsbedingungen sehen eine Rückerstattung innerhalb von 30 Tagen vor. Gratis-Chats sind auf 8K Kontext begrenzt, Pro auf 128K."
+          "**Die Gratisversion braucht kein Konto; Pro kostet einmalig 39 US-Dollar ohne Abo und lässt sich auf bis zu drei Macs aktivieren. Bis zum 31. Dezember 2026 bietet der Anbieter Pro mit 50 % Rabatt für 19,50 US-Dollar an.** Die Nutzungsbedingungen sehen eine Rückerstattung innerhalb von 30 Tagen vor. Gratis-Chats sind auf 8K Kontext begrenzt, Pro am Mac auf 128K. Unter Windows sind vorerst nur Nano und Lite verfügbar, auch mit Pro."
         ],
         "columns": [
           "Stufe",
@@ -625,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "App": "Outlier",
-            "Plattformen": "Mac (Apple Silicon)",
+            "Plattformen": "Mac (Apple Silicon), Windows",
             "Preis und Lizenz": "Freemium, proprietär",
             "Wichtigster Unterschied": "Chat, Datei-Agent und Recherche in einer App"
           },
@@ -650,6 +678,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Funktionen und Preise ändern sich; prüfen Sie jedes Projekt vor der Entscheidung."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Vom Entwickler",
+        "content": [
+          "Matthew Kerr, der Entwickler von Outlier, hat bestätigt, dass dieser Test zutrifft, und zwei Aktualisierungen geschickt, die Windows-Version und den Jahresendpreis; beide sind eingearbeitet. Die Anmerkung unten stammt vom Entwickler selbst und ist keine unabhängige Einschätzung von PromptQuorum.",
+          "„Die Idee hinter Outlier ist eine Mac-App, in der Chat, Ihre Dateien und die Websuche alle auf Ihrem eigenen Rechner bleiben und die Sie einmal bezahlen statt jeden Monat. Der Datei-Agent fragt nach, bevor er etwas ändert, Research nennt seine Quellen, und die lokale API von Pro lässt Werkzeuge wie Claude Code dieselben Modelle auf Ihrem Mac nutzen.“"
+        ],
+        "note": "— Matthew Kerr, Entwickler von Outlier"
+      },
       "faq": {
         "id": "faq",
         "title": "Häufige Fragen",
@@ -657,6 +694,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Läuft Outlier auf einem Intel-Mac?",
             "a": "Nein. Der Anbieter nennt nur Apple-Silicon-Chips ab dem M1."
+          },
+          {
+            "q": "Läuft Outlier unter Windows?",
+            "a": "Ja. Laut Anbieter werden Windows 10 22H2 und Windows 11 auf einem 64-Bit-x86-Prozessor mit AVX2 unterstützt; der Download steht auf der Download-Seite des Anbieters. Vorerst laufen dort nur die Modelle Nano und Lite, auch mit Pro."
+          },
+          {
+            "q": "Was kostet Outlier Pro?",
+            "a": "Einmalig 39 US-Dollar, ohne Abo. Bis zum 31. Dezember 2026 bietet der Anbieter Pro mit 50 % Rabatt für 19,50 US-Dollar an."
           },
           {
             "q": "Kann ich meinen eigenen OpenAI- oder Anthropic-Schlüssel nutzen?",
@@ -677,7 +722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Outlier ist einen Versuch wert, wenn Sie auf einem Mac mit Apple Silicon lokal chatten und programmieren möchten, ohne selbst einen Modellserver einzurichten.",
-          "Die Grenzen: geschlossener Quellcode, Entwicklung durch eine Person, nur Mac, und größere Modelle, langer Kontext und lokale API gibt es nur mit Pro. Wenn Ihnen Open Source wichtig ist, vergleichen Sie zuerst Jan oder Osaurus."
+          "Die Grenzen: geschlossener Quellcode, Entwicklung durch eine Person, unter Windows nur die Gratis-Modelle Nano und Lite, und größere Modelle, langer Kontext und lokale API gibt es nur mit Pro. Wenn Ihnen Open Source wichtig ist, vergleichen Sie zuerst Jan oder Osaurus."
         ]
       },
       "sources": {
@@ -685,6 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[Outlier-Website](https://outlier.host/) — Produkt, Modelle, Preis und Anforderungen",
+          "[Download-Seite von Outlier](https://outlier.host/download/) — Downloads für Mac und Windows, Anforderungen",
           "[Datenschutzerklärung von Outlier](https://outlier.host/privacy.html) — Datenverarbeitung und Netzwerkverbindungen",
           "[Nutzungsbedingungen von Outlier](https://outlier.host/terms.html) — Lizenz, Rückerstattung und Modelllizenzen",
           "[Über Outlier](https://outlier.host/about/) — Anbieter",
@@ -709,14 +755,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-es.webp",
     "title": "Reseña de Outlier: IA local para chat y código en Mac",
     "seoTitle": "Reseña de Outlier: IA local para chat y código en Mac",
-    "intro": "Outlier es una app nativa para Mac que ejecuta modelos de IA abiertos en tu propio equipo para chat, tareas de programación e investigación. Esta reseña explica qué funciona en local, qué sigue usando la red, qué incluyen las versiones gratis y de pago, y con qué apps similares compararla.",
-    "metaDescription": "Reseña de Outlier: app para Mac que ejecuta modelos de IA en local para chat y código. Plan gratis, Pro de pago único, solo Apple silicon. Privacidad.",
+    "intro": "Outlier es una app de escritorio para Mac y Windows que ejecuta modelos de IA abiertos en tu propio equipo para chat, tareas de programación e investigación. Esta reseña explica qué funciona en local, qué sigue usando la red, qué incluyen las versiones gratis y de pago, y con qué apps similares compararla.",
+    "metaDescription": "Reseña de Outlier: app que ejecuta modelos de IA en local para chat y código en Mac con Apple silicon y Windows. Plan gratis, Pro de pago único. Privacidad.",
     "twitterDescription": "Reseña de Outlier: IA local para chat y código en Mac con Apple silicon. Plan gratis, Pro de pago único, código cerrado.",
     "audience": "Usuarios de Mac con Apple silicon que quieren chatear y programar con modelos de IA que se ejecutan en su equipo.",
     "readTime": "4 min de lectura",
@@ -734,7 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Mac con Apple silicon"
     ],
-    "leadAnswerBlock": "**Outlier es una app de código cerrado para Mac con Apple silicon que ejecuta modelos de IA abiertos en tu equipo; según su desarrollador, tus chats y tu código se quedan ahí salvo que actives la búsqueda web, Research o un modelo en la nube.** Esta reseña se basa en las páginas públicas del desarrollador, no en pruebas propias.",
+    "leadAnswerBlock": "**Outlier es una app de código cerrado para Mac con Apple silicon y, con sus dos modelos gratuitos, para Windows; ejecuta modelos de IA abiertos en tu equipo y, según su desarrollador, tus chats y tu código se quedan ahí salvo que actives la búsqueda web, Research o un modelo en la nube.** Esta reseña se basa en las páginas públicas del desarrollador, no en pruebas propias.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Vale la pena Outlier para usar IA local en un Mac?",
@@ -744,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Revisa cuánta memoria tienes antes de elegir un modelo mayor.",
           "Deja desactivadas la búsqueda web y la nube con material sensible."
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -775,6 +821,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Del creador",
+        "anchor": "from-the-maker"
       },
       {
         "label": "Preguntas frecuentes",
@@ -809,8 +859,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Precio: versión gratis con dos modelos pequeños y licencia Pro de pago único.",
-          "Plataforma: Mac con chip M1 o posterior y macOS 15 o superior; los Mac con Intel no son compatibles.",
+          "Precio: versión gratis con dos modelos pequeños y licencia Pro de pago único (39 dólares; 19,50 dólares hasta el 31 de diciembre de 2026).",
+          "Plataforma: Mac con chip M1 o posterior y macOS 15 o superior; los Mac con Intel no son compatibles. En Windows 10 22H2 u 11 (64 bits, AVX2) por ahora solo se ejecutan los modelos gratuitos Nano y Lite.",
           "Motor: los modelos se ejecutan en el equipo con MLX, el framework de aprendizaje automático de Apple.",
           "Desarrollador: Kerr & Company LLC, en Grand Rapids (Michigan), un proyecto de una sola persona.",
           "Código: el de la app no es público."
@@ -848,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Notas de versión](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "La versión para Windows figura como en pruebas, solo con lista de espera. No se menciona versión para Linux."
+        "note": "Outlier funciona también en Windows 10 22H2 o Windows 11 (procesador x86 de 64 bits con AVX2); la [página de descarga](https://outlier.host/download/) incluye Mac y Windows. Por ahora solo están disponibles Nano y Lite, incluso con Pro. No se menciona versión para Linux."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -860,11 +910,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versión",
-            "Outlier": "1.11.1020 (22 de noviembre de 2026)"
+            "Outlier": "Mac 1.11.1020 (22 de noviembre de 2026); Windows 1.11.1022 (14 de diciembre de 2026)"
           },
           {
             "Característica": "Plataformas",
-            "Outlier": "Mac, solo Apple silicon"
+            "Outlier": "Mac (Apple silicon); Windows 10 22H2 u 11 (solo Nano y Lite)"
           },
           {
             "Característica": "Memoria mínima",
@@ -896,7 +946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelos y precio",
         "content": [
-          "**La versión gratis no requiere cuenta; Pro cuesta 39 dólares una sola vez, sin suscripción, y puede estar activa en hasta tres Mac.** Las condiciones prevén reembolso en 30 días. Los chats gratis tienen un contexto de 8K y los de Pro, de 128K."
+          "**La versión gratis no requiere cuenta; Pro cuesta 39 dólares una sola vez, sin suscripción, y puede estar activa en hasta tres Mac. Hasta el 31 de diciembre de 2026 el desarrollador lo ofrece con un 50 % de descuento, por 19,50 dólares.** Las condiciones prevén reembolso en 30 días. Los chats gratis tienen un contexto de 8K y los de Pro en Mac, de 128K. En Windows, por ahora solo están disponibles Nano y Lite, incluso con Pro."
         ],
         "columns": [
           "Nivel",
@@ -974,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "App": "Outlier",
-            "Plataformas": "Mac (Apple silicon)",
+            "Plataformas": "Mac (Apple silicon), Windows",
             "Precio y licencia": "Freemium, propietaria",
             "Diferencia principal": "Chat, agente de archivos e investigación"
           },
@@ -999,6 +1049,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Las funciones y los precios cambian; revisa cada proyecto antes de decidir."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Del creador",
+        "content": [
+          "Matthew Kerr, desarrollador de Outlier, confirmó que esta reseña es correcta y envió dos novedades, la versión para Windows y el precio de fin de año, que ya están aplicadas. La nota de abajo son palabras del propio desarrollador, no una valoración independiente de PromptQuorum.",
+          "«La idea de Outlier es una sola app para Mac donde el chat, tus archivos y la investigación en la web se quedan en tu propio equipo, y se paga una vez en lugar de cada mes. El agente de archivos pregunta antes de cambiar nada, Research cita sus fuentes y la API local de Pro permite que herramientas como Claude Code usen los mismos modelos en tu Mac.»"
+        ],
+        "note": "— Matthew Kerr, creador de Outlier"
+      },
       "faq": {
         "id": "faq",
         "title": "Preguntas frecuentes",
@@ -1006,6 +1065,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Funciona Outlier en un Mac con Intel?",
             "a": "No. El desarrollador solo indica chips Apple silicon, a partir del M1."
+          },
+          {
+            "q": "¿Funciona Outlier en Windows?",
+            "a": "Sí. Según el desarrollador, se admite Windows 10 22H2 o Windows 11 con un procesador x86 de 64 bits con AVX2, y la descarga está en su página de descargas. Por ahora solo se ejecutan allí los modelos Nano y Lite, incluso con Pro."
+          },
+          {
+            "q": "¿Cuánto cuesta Outlier Pro?",
+            "a": "39 dólares una sola vez, sin suscripción. Hasta el 31 de diciembre de 2026 el desarrollador lo ofrece con un 50 % de descuento, por 19,50 dólares."
           },
           {
             "q": "¿Puedo usar mi propia clave de OpenAI o Anthropic?",
@@ -1026,7 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Outlier merece una prueba si quieres chatear y programar en local en un Mac con Apple silicon sin montar tú un servidor de modelos.",
-          "Sus límites: código cerrado, un solo desarrollador, solo Mac, y los modelos grandes, el contexto largo y la API local exigen Pro. Si el código abierto te importa, compara antes Jan u Osaurus."
+          "Sus límites: código cerrado, un solo desarrollador, en Windows solo los modelos gratuitos Nano y Lite, y los modelos grandes, el contexto largo y la API local exigen Pro. Si el código abierto te importa, compara antes Jan u Osaurus."
         ]
       },
       "sources": {
@@ -1034,6 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[Sitio de Outlier](https://outlier.host/) — producto, modelos, precio y requisitos",
+          "[Descargas de Outlier](https://outlier.host/download/) — descargas para Mac y Windows y requisitos",
           "[Política de privacidad de Outlier](https://outlier.host/privacy.html) — tratamiento de datos y conexiones",
           "[Condiciones de Outlier](https://outlier.host/terms.html) — licencia, reembolso y licencias de modelos",
           "[Acerca de Outlier](https://outlier.host/about/) — desarrollador",
@@ -1058,14 +1126,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-fr.webp",
     "title": "Test d’Outlier : IA locale pour discuter et coder sur Mac",
     "seoTitle": "Test d’Outlier : IA locale pour discuter et coder sur Mac",
-    "intro": "Outlier est une application Mac native qui exécute des modèles d’IA ouverts sur votre ordinateur pour discuter, coder et faire des recherches. Ce test détaille ce qui tourne en local, ce qui utilise encore le réseau, le contenu des versions gratuite et payante et les applications similaires à comparer.",
-    "metaDescription": "Test d’Outlier : une app Mac qui exécute des modèles d’IA en local pour discuter et coder. Offre gratuite, Pro en achat unique, Apple silicon seul.",
+    "intro": "Outlier est une application de bureau pour Mac et Windows qui exécute des modèles d’IA ouverts sur votre ordinateur pour discuter, coder et faire des recherches. Ce test détaille ce qui tourne en local, ce qui utilise encore le réseau, le contenu des versions gratuite et payante et les applications similaires à comparer.",
+    "metaDescription": "Test d’Outlier : app qui exécute des modèles d’IA en local pour discuter et coder sur Mac Apple silicon et Windows. Offre gratuite, Pro en achat unique.",
     "twitterDescription": "Test d’Outlier : IA locale pour discuter et coder sur Mac Apple silicon. Offre gratuite, Pro en achat unique, code fermé.",
     "audience": "Utilisateurs de Mac Apple silicon qui veulent discuter et coder avec des modèles d’IA exécutés sur leur machine.",
     "readTime": "4 min de lecture",
@@ -1083,7 +1151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Mac Apple silicon"
     ],
-    "leadAnswerBlock": "**Outlier est une application à code fermé pour Mac Apple silicon qui exécute des modèles d’IA ouverts sur votre machine ; selon l’éditeur, vos conversations et votre code y restent tant que vous n’activez ni la recherche web, ni Research, ni un modèle cloud.** Ce test s’appuie sur les pages publiques de l’éditeur, pas sur un essai pratique.",
+    "leadAnswerBlock": "**Outlier est une application à code fermé pour Mac Apple silicon et, avec ses deux modèles gratuits, pour Windows ; elle exécute des modèles d’IA ouverts sur votre machine et, selon l’éditeur, vos conversations et votre code y restent tant que vous n’activez ni la recherche web, ni Research, ni un modèle cloud.** Ce test s’appuie sur les pages publiques de l’éditeur, pas sur un essai pratique.",
     "quickAnswerTop": {
       "fr": {
         "question": "Outlier vaut-il le coup pour l’IA locale sur Mac ?",
@@ -1093,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Vérifiez votre mémoire avant de choisir un modèle plus grand.",
           "Laissez la recherche web et le cloud désactivés pour les contenus sensibles."
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -1124,6 +1192,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Le mot du créateur",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -1158,8 +1230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Prix : une version gratuite avec deux petits modèles, et une licence Pro payée une seule fois.",
-          "Plateforme : Mac avec puce M1 ou plus récente sous macOS 15 ou ultérieur ; les Mac Intel ne sont pas pris en charge.",
+          "Prix : une version gratuite avec deux petits modèles, et une licence Pro payée une seule fois (39 dollars ; 19,50 dollars jusqu’au 31 décembre 2026).",
+          "Plateforme : Mac avec puce M1 ou plus récente sous macOS 15 ou ultérieur ; les Mac Intel ne sont pas pris en charge. Sous Windows 10 22H2 ou 11 (64 bits, AVX2), seuls les modèles gratuits Nano et Lite tournent pour l’instant.",
           "Moteur : les modèles tournent sur l’appareil avec MLX, le framework d’apprentissage automatique d’Apple.",
           "Éditeur : Kerr & Company LLC à Grand Rapids (Michigan), projet d’une seule personne.",
           "Code : celui de l’application n’est pas public."
@@ -1197,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Notes de version](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "Une version Windows est annoncée en cours de test, avec liste d’attente uniquement. Aucune version Linux n’est indiquée."
+        "note": "Outlier fonctionne aussi sous Windows 10 22H2 ou Windows 11 (processeur x86 64 bits avec AVX2) ; la [page de téléchargement](https://outlier.host/download/) propose Mac et Windows. Pour l’instant, seuls Nano et Lite y sont disponibles, même avec Pro. Aucune version Linux n’est indiquée."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1209,11 +1281,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Outlier": "1.11.1020 (22 novembre 2026)"
+            "Outlier": "Mac 1.11.1020 (22 novembre 2026) ; Windows 1.11.1022 (14 décembre 2026)"
           },
           {
             "Critère": "Plateformes",
-            "Outlier": "Mac, Apple silicon uniquement"
+            "Outlier": "Mac (Apple silicon) ; Windows 10 22H2 ou 11 (Nano et Lite uniquement)"
           },
           {
             "Critère": "Mémoire minimale",
@@ -1245,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modèles et prix",
         "content": [
-          "**La version gratuite ne demande pas de compte ; Pro coûte 39 dollars une seule fois, sans abonnement, et peut être activé sur trois Mac au maximum.** Les conditions prévoient un remboursement sous 30 jours. Le contexte est limité à 8K en gratuit et 128K en Pro."
+          "**La version gratuite ne demande pas de compte ; Pro coûte 39 dollars une seule fois, sans abonnement, et peut être activé sur trois Mac au maximum. Jusqu’au 31 décembre 2026, l’éditeur le propose à moitié prix, soit 19,50 dollars.** Les conditions prévoient un remboursement sous 30 jours. Le contexte est limité à 8K en gratuit et 128K en Pro sur Mac. Sous Windows, seuls Nano et Lite sont disponibles pour l’instant, même avec Pro."
         ],
         "columns": [
           "Niveau",
@@ -1323,7 +1395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Application": "Outlier",
-            "Plateformes": "Mac (Apple silicon)",
+            "Plateformes": "Mac (Apple silicon), Windows",
             "Prix et licence": "Freemium, propriétaire",
             "Différence principale": "Chat, agent de fichiers et recherche réunis"
           },
@@ -1348,6 +1420,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Fonctions et prix évoluent ; vérifiez chaque projet avant de choisir."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Le mot du créateur",
+        "content": [
+          "Matthew Kerr, créateur d’Outlier, a confirmé que ce test est exact et a envoyé deux mises à jour, la version Windows et le prix de fin d’année, qui sont appliquées. La note ci-dessous reprend les mots du créateur, pas une évaluation indépendante de PromptQuorum.",
+          "« L’idée d’Outlier, c’est une seule application Mac où le chat, vos fichiers et la recherche web restent sur votre propre ordinateur, payée une fois plutôt que chaque mois. L’agent de fichiers demande avant de modifier quoi que ce soit, Research cite ses sources, et l’API locale de Pro permet à des outils comme Claude Code d’utiliser les mêmes modèles sur votre Mac. »"
+        ],
+        "note": "— Matthew Kerr, créateur d’Outlier"
+      },
       "faq": {
         "id": "faq",
         "title": "Questions fréquentes",
@@ -1355,6 +1436,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Outlier fonctionne-t-il sur un Mac Intel ?",
             "a": "Non. L’éditeur n’indique que les puces Apple silicon, à partir de la M1."
+          },
+          {
+            "q": "Outlier fonctionne-t-il sous Windows ?",
+            "a": "Oui. Selon l’éditeur, Windows 10 22H2 et Windows 11 sont pris en charge sur un processeur x86 64 bits avec AVX2, et le téléchargement se trouve sur sa page de téléchargement. Pour l’instant, seuls les modèles Nano et Lite y tournent, même avec Pro."
+          },
+          {
+            "q": "Combien coûte Outlier Pro ?",
+            "a": "39 dollars une seule fois, sans abonnement. Jusqu’au 31 décembre 2026, l’éditeur le propose à moitié prix, soit 19,50 dollars."
           },
           {
             "q": "Puis-je utiliser ma clé OpenAI ou Anthropic ?",
@@ -1375,7 +1464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Outlier mérite un essai si vous voulez discuter et coder en local sur un Mac Apple silicon sans installer vous-même un serveur de modèles.",
-          "Ses limites : code fermé, un seul développeur, Mac uniquement, et les grands modèles, le contexte long et l’API locale réservés à Pro. Si l’open source compte pour vous, comparez d’abord Jan ou Osaurus."
+          "Ses limites : code fermé, un seul développeur, sous Windows seulement les modèles gratuits Nano et Lite, et les grands modèles, le contexte long et l’API locale réservés à Pro. Si l’open source compte pour vous, comparez d’abord Jan ou Osaurus."
         ]
       },
       "sources": {
@@ -1383,6 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[Site d’Outlier](https://outlier.host/) — produit, modèles, prix et configuration",
+          "[Page de téléchargement d’Outlier](https://outlier.host/download/) — téléchargements Mac et Windows, configuration requise",
           "[Politique de confidentialité d’Outlier](https://outlier.host/privacy.html) — traitement des données et connexions",
           "[Conditions d’Outlier](https://outlier.host/terms.html) — licence, remboursement et licences des modèles",
           "[À propos d’Outlier](https://outlier.host/about/) — éditeur",
@@ -1407,14 +1497,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-ja.webp",
     "title": "Outlierレビュー：MacでローカルAIチャットとコーディング",
     "seoTitle": "Outlierレビュー：MacのローカルAIチャットとコード支援",
-    "intro": "Outlierは、オープンなAIモデルを自分のMacで動かし、チャット、コーディング、調査に使えるネイティブアプリです。このレビューでは、ローカルで動く部分、通信が発生する部分、無料版と有料版の違い、比較したい類似アプリを紹介します。",
-    "metaDescription": "OutlierレビューはMacでAIモデルをローカル実行するアプリを解説します。無料版あり、Proは買い切り、Apple silicon専用。通信内容と代替アプリも紹介します。",
+    "intro": "Outlierは、オープンなAIモデルを自分のMacやWindowsパソコンで動かし、チャット、コーディング、調査に使えるデスクトップアプリです。このレビューでは、ローカルで動く部分、通信が発生する部分、無料版と有料版の違い、比較したい類似アプリを紹介します。",
+    "metaDescription": "OutlierレビューはApple silicon MacとWindowsでAIモデルをローカル実行するアプリを解説します。無料版あり、Proは買い切り。通信内容と代替アプリも紹介。",
     "twitterDescription": "Outlierレビュー：Apple silicon MacでローカルAIチャットとコーディング。無料版あり、Proは買い切り、ソース非公開。",
     "audience": "自分のMac上で動くAIモデルとチャットやコーディングをしたいApple silicon搭載Macのユーザー。",
     "readTime": "4分で読める",
@@ -1432,7 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Apple silicon搭載Mac"
     ],
-    "leadAnswerBlock": "**Outlierは、オープンなAIモデルを手元のマシンで実行する、ソース非公開のApple silicon Mac向けアプリです。開発元によると、ウェブ検索、Research、クラウドモデルを有効にしない限り、チャットとコードはMac内に残ります。** このレビューは開発元の公開ページに基づくもので、実機テストは行っていません。",
+    "leadAnswerBlock": "**Outlierは、オープンなAIモデルを手元のマシンで実行する、ソース非公開のアプリです。Apple silicon Macに対応し、Windowsでは無料の2モデルが使えます。開発元によると、ウェブ検索、Research、クラウドモデルを有効にしない限り、チャットとコードは手元のマシン内に残ります。** このレビューは開発元の公開ページに基づくもので、実機テストは行っていません。",
     "quickAnswerTop": {
       "ja": {
         "question": "MacでローカルAIを使うならOutlierは試す価値がありますか？",
@@ -1442,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "大きなモデルを選ぶ前にメモリ容量を確認してください。",
           "機密情報を扱うときはウェブ検索とクラウドモデルをオフにしてください。"
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -1473,6 +1563,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "代替アプリ",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "開発者より",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -1507,8 +1601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "価格：小型モデル2種が使える無料版と、買い切りのProライセンスがあります。",
-          "対応環境：M1以降のチップとmacOS 15以降。Intel Macは非対応です。",
+          "価格：小型モデル2種が使える無料版と、買い切りのProライセンスがあります（39ドル。2026年12月31日までは19.50ドル）。",
+          "対応環境：M1以降のチップとmacOS 15以降。Intel Macは非対応です。Windows 10 22H2または11（64ビット、AVX2対応）では、当面は無料のNanoとLiteのみ動作します。",
           "エンジン：Appleの機械学習フレームワークMLXで、モデルは端末内で動きます。",
           "開発元：米ミシガン州グランドラピッズのKerr & Company LLC。個人開発のプロジェクトです。",
           "ソースコード：アプリのコードは公開されていません。"
@@ -1546,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[リリースノート](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "Windows版はテスト中とされ、現在はウェイトリストのみです。Linux版の記載はありません。"
+        "note": "OutlierはWindows 10 22H2またはWindows 11（AVX2対応の64ビットx86プロセッサ）でも使えます。[ダウンロードページ](https://outlier.host/download/)にMac版とWindows版があります。Windowsでは当面、Proでも利用できるのはNanoとLiteのみです。Linux版の記載はありません。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1558,11 +1652,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Outlier": "1.11.1020（2026年11月22日）"
+            "Outlier": "Mac 1.11.1020（2026年11月22日）、Windows 1.11.1022（2026年12月14日）"
           },
           {
             "項目": "対応環境",
-            "Outlier": "Apple silicon Macのみ"
+            "Outlier": "Mac（Apple silicon）、Windows 10 22H2/11（NanoとLiteのみ）"
           },
           {
             "項目": "最小メモリ",
@@ -1594,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "モデルと価格",
         "content": [
-          "**無料版はアカウント不要です。Proは39ドルの買い切りでサブスクリプションはなく、最大3台のMacで有効化できます。** 利用規約には30日間の返金が定められています。コンテキストは無料版が8K、Proが128Kです。"
+          "**無料版はアカウント不要です。Proは39ドルの買い切りでサブスクリプションはなく、最大3台のMacで有効化できます。開発元は2026年12月31日まで50％オフの19.50ドルで提供しています。** 利用規約には30日間の返金が定められています。コンテキストは無料版が8K、MacのProが128Kです。Windowsでは当面、Proでも利用できるのはNanoとLiteのみです。"
         ],
         "columns": [
           "区分",
@@ -1672,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "アプリ": "Outlier",
-            "対応環境": "Mac（Apple silicon）",
+            "対応環境": "Mac（Apple silicon）、Windows",
             "価格とライセンス": "フリーミアム、プロプライエタリ",
             "主な違い": "チャット、エージェント、調査が一体"
           },
@@ -1697,6 +1791,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "機能と価格は変わるため、導入前に各プロジェクトで確認してください。"
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "開発者より",
+        "content": [
+          "Outlier開発者のMatthew Kerr氏は、このレビューの内容が正確であることを確認し、Windows版のリリースと年末の特別価格という2点の更新情報を寄せました。いずれも反映済みです。以下は開発者自身の言葉であり、PromptQuorumの独自評価ではありません。",
+          "「Outlierの発想は、チャット、ファイル、ウェブ調査のすべてを自分のコンピューター上にとどめ、毎月ではなく一度だけ支払って使える、Mac向けの1つのアプリです。ファイルエージェントは変更する前に確認し、Researchは出典を示し、ProのローカルAPIを使えばClaude Codeのようなツールが同じモデルをMac上で利用できます。」"
+        ],
+        "note": "— Matthew Kerr氏、Outlier開発者"
+      },
       "faq": {
         "id": "faq",
         "title": "よくある質問",
@@ -1704,6 +1807,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Intel Macで動きますか？",
             "a": "動きません。開発元が対応としているのはM1以降のApple siliconのみです。"
+          },
+          {
+            "q": "Windowsで動きますか？",
+            "a": "動きます。開発元によると、AVX2対応の64ビットx86プロセッサを搭載したWindows 10 22H2またはWindows 11に対応し、開発元のダウンロードページから入手できます。当面は、Proを使ってもNanoとLiteのみ動作します。"
+          },
+          {
+            "q": "Outlier Proはいくらですか？",
+            "a": "39ドルの買い切りで、サブスクリプションはありません。開発元は2026年12月31日まで50％オフの19.50ドルで提供しています。"
           },
           {
             "q": "自分のOpenAIやAnthropicのキーは使えますか？",
@@ -1724,7 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "自分でモデルサーバーを構築せず、Apple silicon MacでローカルのチャットやコーディングをしたいならOutlierは試す価値があります。",
-          "制約は、ソース非公開、個人開発、Mac専用であること、そして大きなモデル、長いコンテキスト、ローカルAPIがProに限られることです。オープンソースを重視するなら、先にJanやOsaurusと比較してください。"
+          "制約は、ソース非公開、個人開発、Windowsでは無料のNanoとLiteのみであること、そして大きなモデル、長いコンテキスト、ローカルAPIがProに限られることです。オープンソースを重視するなら、先にJanやOsaurusと比較してください。"
         ]
       },
       "sources": {
@@ -1732,6 +1843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[Outlier公式サイト](https://outlier.host/) — 製品、モデル、価格、動作環境",
+          "[Outlierダウンロードページ](https://outlier.host/download/) — Mac版とWindows版のダウンロードと動作環境",
           "[Outlierプライバシーポリシー](https://outlier.host/privacy.html) — データの扱いと通信",
           "[Outlier利用規約](https://outlier.host/terms.html) — ライセンス、返金、モデルのライセンス",
           "[Outlierについて](https://outlier.host/about/) — 開発元",
@@ -1756,14 +1868,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-pt.webp",
     "title": "Análise do Outlier: IA local para chat e código no Mac",
     "seoTitle": "Análise do Outlier: IA local para chat e código no Mac",
-    "intro": "Outlier é um app nativo para Mac que roda modelos de IA abertos no seu próprio computador para chat, tarefas de programação e pesquisa. Esta análise mostra o que funciona localmente, o que ainda usa a rede, o que as versões grátis e paga incluem e com quais apps parecidos compará-lo.",
-    "metaDescription": "Análise do Outlier: app para Mac que roda modelos de IA localmente para chat e código. Plano grátis, Pro com pagamento único, só Apple silicon.",
+    "intro": "Outlier é um app de desktop para Mac e Windows que roda modelos de IA abertos no seu próprio computador para chat, tarefas de programação e pesquisa. Esta análise mostra o que funciona localmente, o que ainda usa a rede, o que as versões grátis e paga incluem e com quais apps parecidos compará-lo.",
+    "metaDescription": "Análise do Outlier: app que roda modelos de IA localmente para chat e código em Macs com Apple silicon e Windows. Plano grátis, Pro com pagamento único.",
     "twitterDescription": "Análise do Outlier: IA local para chat e código em Macs com Apple silicon. Plano grátis, Pro com pagamento único, código fechado.",
     "audience": "Usuários de Mac com Apple silicon que querem conversar e programar com modelos de IA que rodam no próprio computador.",
     "readTime": "4 min de leitura",
@@ -1781,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Mac com Apple silicon"
     ],
-    "leadAnswerBlock": "**Outlier é um app de código fechado para Mac com Apple silicon que roda modelos de IA abertos na sua máquina; segundo o desenvolvedor, seus chats e seu código ficam nela, a menos que você ative a busca na web, o Research ou um modelo na nuvem.** Esta análise se baseia nas páginas públicas do desenvolvedor, não em testes práticos.",
+    "leadAnswerBlock": "**Outlier é um app de código fechado para Macs com Apple silicon e, com seus dois modelos grátis, para Windows; ele roda modelos de IA abertos na sua máquina e, segundo o desenvolvedor, seus chats e seu código ficam nela, a menos que você ative a busca na web, o Research ou um modelo na nuvem.** Esta análise se baseia nas páginas públicas do desenvolvedor, não em testes práticos.",
     "quickAnswerTop": {
       "pt": {
         "question": "Vale a pena usar o Outlier para IA local no Mac?",
@@ -1791,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Confira a memória do seu Mac antes de escolher um modelo maior.",
           "Deixe a busca na web e a nuvem desligadas para material sensível."
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -1822,6 +1934,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Do criador",
+        "anchor": "from-the-maker"
       },
       {
         "label": "Perguntas frequentes",
@@ -1856,8 +1972,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Preço: versão grátis com dois modelos pequenos e licença Pro com pagamento único.",
-          "Plataforma: Macs com chip M1 ou mais novo e macOS 15 ou superior; Macs com Intel não são compatíveis.",
+          "Preço: versão grátis com dois modelos pequenos e licença Pro com pagamento único (US$ 39; US$ 19,50 até 31 de dezembro de 2026).",
+          "Plataforma: Macs com chip M1 ou mais novo e macOS 15 ou superior; Macs com Intel não são compatíveis. No Windows 10 22H2 ou 11 (64 bits, AVX2), por enquanto só rodam os modelos grátis Nano e Lite.",
           "Motor: os modelos rodam no dispositivo com MLX, o framework de aprendizado de máquina da Apple.",
           "Desenvolvedor: Kerr & Company LLC, em Grand Rapids (Michigan), projeto de uma só pessoa.",
           "Código: o do app não é público."
@@ -1895,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Notas de versão](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "A versão para Windows aparece como em testes, apenas com lista de espera. Nenhuma versão para Linux é citada."
+        "note": "O Outlier também roda no Windows 10 22H2 ou Windows 11 (processador x86 de 64 bits com AVX2); a [página de download](https://outlier.host/download/) traz Mac e Windows. Por enquanto, só Nano e Lite estão disponíveis, mesmo com o Pro. Nenhuma versão para Linux é citada."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1907,11 +2023,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versão",
-            "Outlier": "1.11.1020 (22 de novembro de 2026)"
+            "Outlier": "Mac 1.11.1020 (22 de novembro de 2026); Windows 1.11.1022 (14 de dezembro de 2026)"
           },
           {
             "Característica": "Plataformas",
-            "Outlier": "Mac, somente Apple silicon"
+            "Outlier": "Mac (Apple silicon); Windows 10 22H2 ou 11 (somente Nano e Lite)"
           },
           {
             "Característica": "Memória mínima",
@@ -1943,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelos e preço",
         "content": [
-          "**A versão grátis não exige conta; o Pro custa US$ 39 uma única vez, sem assinatura, e pode ficar ativo em até três Macs.** Os termos preveem reembolso em 30 dias. O contexto é limitado a 8K na versão grátis e 128K no Pro."
+          "**A versão grátis não exige conta; o Pro custa US$ 39 uma única vez, sem assinatura, e pode ficar ativo em até três Macs. Até 31 de dezembro de 2026, o desenvolvedor o oferece com 50% de desconto, por US$ 19,50.** Os termos preveem reembolso em 30 dias. O contexto é limitado a 8K na versão grátis e 128K no Pro para Mac. No Windows, por enquanto só Nano e Lite estão disponíveis, mesmo com o Pro."
         ],
         "columns": [
           "Nível",
@@ -2021,7 +2137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "App": "Outlier",
-            "Plataformas": "Mac (Apple silicon)",
+            "Plataformas": "Mac (Apple silicon), Windows",
             "Preço e licença": "Freemium, proprietário",
             "Principal diferença": "Chat, agente de arquivos e pesquisa juntos"
           },
@@ -2046,6 +2162,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Recursos e preços mudam; confira cada projeto antes de decidir."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Do criador",
+        "content": [
+          "Matthew Kerr, criador do Outlier, confirmou que esta análise está correta e enviou duas atualizações, a versão para Windows e o preço de fim de ano, que foram aplicadas. A nota abaixo traz as palavras do próprio criador, não uma avaliação independente da PromptQuorum.",
+          "“A ideia do Outlier é um só app para Mac em que o chat, seus arquivos e a pesquisa na web ficam no seu próprio computador, com pagamento único em vez de mensal. O agente de arquivos pergunta antes de alterar qualquer coisa, o Research cita suas fontes e a API local do Pro permite que ferramentas como o Claude Code usem os mesmos modelos no seu Mac.”"
+        ],
+        "note": "— Matthew Kerr, criador do Outlier"
+      },
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
@@ -2053,6 +2178,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "O Outlier roda em Mac com Intel?",
             "a": "Não. O desenvolvedor lista apenas chips Apple silicon, a partir do M1."
+          },
+          {
+            "q": "O Outlier roda no Windows?",
+            "a": "Sim. Segundo o desenvolvedor, há suporte para Windows 10 22H2 ou Windows 11 em processador x86 de 64 bits com AVX2, e o download fica na página de downloads dele. Por enquanto, só os modelos Nano e Lite rodam lá, mesmo com o Pro."
+          },
+          {
+            "q": "Quanto custa o Outlier Pro?",
+            "a": "US$ 39 uma única vez, sem assinatura. Até 31 de dezembro de 2026, o desenvolvedor o oferece com 50% de desconto, por US$ 19,50."
           },
           {
             "q": "Posso usar minha própria chave da OpenAI ou da Anthropic?",
@@ -2073,7 +2206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "Vale testar o Outlier se você quer conversar e programar localmente em um Mac com Apple silicon sem configurar um servidor de modelos.",
-          "Os limites: código fechado, um único desenvolvedor, só Mac, e os modelos maiores, o contexto longo e a API local exigem o Pro. Se código aberto é importante, compare antes o Jan ou o Osaurus."
+          "Os limites: código fechado, um único desenvolvedor, no Windows apenas os modelos grátis Nano e Lite, e os modelos maiores, o contexto longo e a API local exigem o Pro. Se código aberto é importante, compare antes o Jan ou o Osaurus."
         ]
       },
       "sources": {
@@ -2081,6 +2214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[Site do Outlier](https://outlier.host/) — produto, modelos, preço e requisitos",
+          "[Página de download do Outlier](https://outlier.host/download/) — downloads para Mac e Windows e requisitos",
           "[Política de privacidade do Outlier](https://outlier.host/privacy.html) — tratamento de dados e conexões",
           "[Termos do Outlier](https://outlier.host/terms.html) — licença, reembolso e licenças dos modelos",
           "[Sobre o Outlier](https://outlier.host/about/) — desenvolvedor",
@@ -2105,14 +2239,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-ar.webp",
     "title": "مراجعة Outlier: محادثة وبرمجة بذكاء اصطناعي محلي على Mac",
     "seoTitle": "مراجعة Outlier: ذكاء اصطناعي محلي للمحادثة والكود على Mac",
-    "intro": "Outlier تطبيق أصلي لأجهزة Mac يشغّل نماذج ذكاء اصطناعي مفتوحة على جهازك للمحادثة ومهام البرمجة والبحث. توضّح هذه المراجعة ما يعمل محليًا، وما يزال يستخدم الشبكة، وما تتضمنه النسختان المجانية والمدفوعة، والتطبيقات المشابهة الجديرة بالمقارنة.",
-    "metaDescription": "مراجعة Outlier: تطبيق Mac يشغّل نماذج ذكاء اصطناعي محليًا للمحادثة والبرمجة. خطة مجانية ونسخة Pro بدفعة واحدة، لشرائح Apple فقط. الخصوصية والبدائل.",
+    "intro": "Outlier تطبيق سطح مكتب لأجهزة Mac وWindows يشغّل نماذج ذكاء اصطناعي مفتوحة على جهازك للمحادثة ومهام البرمجة والبحث. توضّح هذه المراجعة ما يعمل محليًا، وما يزال يستخدم الشبكة، وما تتضمنه النسختان المجانية والمدفوعة، والتطبيقات المشابهة الجديرة بالمقارنة.",
+    "metaDescription": "مراجعة Outlier: تطبيق يشغّل نماذج ذكاء اصطناعي محليًا للمحادثة والبرمجة على Mac بشرائح Apple وعلى Windows. خطة مجانية ونسخة Pro بدفعة واحدة. الخصوصية.",
     "twitterDescription": "مراجعة Outlier: محادثة وبرمجة محلية على أجهزة Mac بشرائح Apple. خطة مجانية وPro بدفعة واحدة، مغلق المصدر.",
     "audience": "مستخدمو Mac بشرائح Apple الذين يريدون المحادثة والبرمجة مع نماذج تعمل على أجهزتهم.",
     "readTime": "4 دقائق للقراءة",
@@ -2130,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Mac بشريحة Apple silicon"
     ],
-    "leadAnswerBlock": "**Outlier تطبيق مغلق المصدر لأجهزة Mac بشرائح Apple يشغّل نماذج ذكاء اصطناعي مفتوحة على جهازك، ووفقًا لمطوّره تبقى محادثاتك وشفرتك عليه ما لم تفعّل البحث على الويب أو Research أو نموذجًا سحابيًا.** تستند هذه المراجعة إلى صفحات المطوّر العامة، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**Outlier تطبيق مغلق المصدر لأجهزة Mac بشرائح Apple، ولنظام Windows مع نموذجيه المجانيين، يشغّل نماذج ذكاء اصطناعي مفتوحة على جهازك، ووفقًا لمطوّره تبقى محادثاتك وشفرتك عليه ما لم تفعّل البحث على الويب أو Research أو نموذجًا سحابيًا.** تستند هذه المراجعة إلى صفحات المطوّر العامة، لا إلى تجربة عملية.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستحق Outlier التجربة للذكاء الاصطناعي المحلي على Mac؟",
@@ -2140,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تحقق من حجم الذاكرة قبل اختيار نموذج أكبر.",
           "أبقِ البحث على الويب والنماذج السحابية متوقفة مع المحتوى الحساس."
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -2171,6 +2305,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "البدائل",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "من المطوّر",
+        "anchor": "from-the-maker"
       },
       {
         "label": "الأسئلة الشائعة",
@@ -2205,8 +2343,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "السعر: نسخة مجانية بنموذجين صغيرين، ورخصة Pro تُدفع مرة واحدة.",
-          "المنصة: أجهزة Mac بشريحة M1 أو أحدث ونظام macOS 15 أو أحدث، ولا تُدعم أجهزة Intel.",
+          "السعر: نسخة مجانية بنموذجين صغيرين، ورخصة Pro تُدفع مرة واحدة (39 دولارًا، و19.50 دولارًا حتى 31 ديسمبر 2026).",
+          "المنصة: أجهزة Mac بشريحة M1 أو أحدث ونظام macOS 15 أو أحدث، ولا تُدعم أجهزة Intel. وعلى Windows 10 22H2 أو 11 (64 بت مع AVX2) يعمل حاليًا النموذجان المجانيان Nano وLite فقط.",
           "المحرك: تعمل النماذج على الجهاز عبر MLX، إطار تعلّم الآلة من Apple.",
           "المطوّر: شركة Kerr & Company LLC في غراند رابيدز بولاية ميشيغان، وهو مشروع شخص واحد.",
           "المصدر: شفرة التطبيق غير منشورة."
@@ -2244,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[ملاحظات الإصدار](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "يذكر المطوّر أن نسخة Windows قيد الاختبار مع قائمة انتظار فقط. ولا توجد نسخة Linux معلنة."
+        "note": "يعمل Outlier أيضًا على Windows 10 22H2 أو Windows 11 (معالج x86 بنظام 64 بت يدعم AVX2)، وتتضمن [صفحة التنزيل](https://outlier.host/download/) نسختي Mac وWindows. المتاح هناك حاليًا Nano وLite فقط، حتى مع Pro. ولا توجد نسخة Linux معلنة."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2256,11 +2394,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخاصية": "الإصدار",
-            "Outlier": "1.11.1020 (22 نوفمبر 2026)"
+            "Outlier": "Mac 1.11.1020 (22 نوفمبر 2026)؛ Windows 1.11.1022 (14 ديسمبر 2026)"
           },
           {
             "الخاصية": "المنصات",
-            "Outlier": "Mac بشرائح Apple فقط"
+            "Outlier": "Mac بشرائح Apple؛ Windows 10 22H2 أو 11 (Nano وLite فقط)"
           },
           {
             "الخاصية": "الحد الأدنى للذاكرة",
@@ -2292,7 +2430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "النماذج والسعر",
         "content": [
-          "**النسخة المجانية لا تتطلب حسابًا، ونسخة Pro بسعر 39 دولارًا تُدفع مرة واحدة دون اشتراك، ويمكن تفعيلها على ثلاثة أجهزة Mac.** تنص الشروط على استرداد خلال 30 يومًا. السياق محدود بـ 8K في المجانية و128K في Pro."
+          "**النسخة المجانية لا تتطلب حسابًا، ونسخة Pro بسعر 39 دولارًا تُدفع مرة واحدة دون اشتراك، ويمكن تفعيلها على ثلاثة أجهزة Mac. وحتى 31 ديسمبر 2026 يعرضها المطوّر بخصم 50% مقابل 19.50 دولارًا.** تنص الشروط على استرداد خلال 30 يومًا. السياق محدود بـ 8K في المجانية و128K في Pro على Mac. وعلى Windows يتوفر حاليًا Nano وLite فقط، حتى مع Pro."
         ],
         "columns": [
           "الفئة",
@@ -2370,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "التطبيق": "Outlier",
-            "المنصات": "Mac (Apple silicon)",
+            "المنصات": "Mac (Apple silicon)، Windows",
             "السعر والترخيص": "مجاني جزئيًا، مملوك",
             "الفرق الرئيسي": "محادثة ووكيل ملفات وبحث معًا"
           },
@@ -2395,6 +2533,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "تتغير الميزات والأسعار، فتحقق من كل مشروع قبل القرار."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "من المطوّر",
+        "content": [
+          "أكّد Matthew Kerr، مطوّر Outlier، أن هذه المراجعة دقيقة، وأرسل تحديثين هما إصدار Windows وسعر نهاية العام، وقد طُبّقا. الملاحظة أدناه من كلام المطوّر نفسه، وليست تقييمًا مستقلًا من PromptQuorum.",
+          "«فكرة Outlier هي تطبيق واحد لجهاز Mac تبقى فيه المحادثة وملفاتك والبحث على الويب كلها على حاسوبك، ويُدفع ثمنه مرة واحدة بدل دفعه كل شهر. وكيل الملفات يسأل قبل أن يغيّر أي شيء، وResearch يذكر مصادره، وواجهة API المحلية في Pro تتيح لأدوات مثل Claude Code استخدام النماذج نفسها على جهاز Mac لديك.»"
+        ],
+        "note": "— Matthew Kerr، مطوّر Outlier"
+      },
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
@@ -2402,6 +2549,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "هل يعمل Outlier على Mac بمعالج Intel؟",
             "a": "لا. يذكر المطوّر شرائح Apple فقط بدءًا من M1."
+          },
+          {
+            "q": "هل يعمل Outlier على Windows؟",
+            "a": "نعم. وفقًا للمطوّر يُدعم Windows 10 22H2 وWindows 11 على معالج x86 بنظام 64 بت يدعم AVX2، والتنزيل متاح في صفحة التنزيل لدى المطوّر. ولا يعمل هناك حاليًا سوى النموذجين Nano وLite، حتى مع Pro."
+          },
+          {
+            "q": "كم تكلفة Outlier Pro؟",
+            "a": "39 دولارًا تُدفع مرة واحدة دون اشتراك. وحتى 31 ديسمبر 2026 يعرضها المطوّر بخصم 50% مقابل 19.50 دولارًا."
           },
           {
             "q": "هل يمكنني استخدام مفتاح OpenAI أو Anthropic الخاص بي؟",
@@ -2422,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يستحق Outlier التجربة إذا أردت المحادثة والبرمجة محليًا على Mac بشريحة Apple دون إعداد خادم نماذج بنفسك.",
-          "حدوده: مصدر مغلق، ومطوّر واحد، ويعمل على Mac فقط، والنماذج الأكبر والسياق الطويل وواجهة API المحلية تتطلب Pro. إذا كان المصدر المفتوح مهمًا لك فقارن أولًا Jan أو Osaurus."
+          "حدوده: مصدر مغلق، ومطوّر واحد، وعلى Windows يتوفر النموذجان المجانيان Nano وLite فقط، والنماذج الأكبر والسياق الطويل وواجهة API المحلية تتطلب Pro. إذا كان المصدر المفتوح مهمًا لك فقارن أولًا Jan أو Osaurus."
         ]
       },
       "sources": {
@@ -2430,6 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[موقع Outlier](https://outlier.host/) — المنتج والنماذج والسعر والمتطلبات",
+          "[صفحة تنزيل Outlier](https://outlier.host/download/) — تنزيلات Mac وWindows والمتطلبات",
           "[سياسة خصوصية Outlier](https://outlier.host/privacy.html) — معالجة البيانات والاتصالات",
           "[شروط Outlier](https://outlier.host/terms.html) — الترخيص والاسترداد وتراخيص النماذج",
           "[حول Outlier](https://outlier.host/about/) — المطوّر",
@@ -2454,14 +2610,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-zh.webp",
     "title": "Outlier 评测：在 Mac 上本地运行的 AI 聊天与编程应用",
     "seoTitle": "Outlier 评测：Mac 本地 AI 聊天与编程应用详解",
-    "intro": "Outlier 是一款原生 Mac 应用，可在你自己的电脑上运行开放 AI 模型，用于聊天、编程和研究。本评测说明哪些功能在本地运行、哪些仍需联网、免费版与付费版包含什么，以及值得对比的同类应用。",
-    "metaDescription": "Outlier 评测：一款在 Mac 本地运行开放 AI 模型的应用，支持聊天与编程。提供免费版，Pro 版一次性购买，仅限 Apple 芯片。本文介绍联网情况与替代方案。",
+    "intro": "Outlier 是一款适用于 Mac 和 Windows 的桌面应用，可在你自己的电脑上运行开放 AI 模型，用于聊天、编程和研究。本评测说明哪些功能在本地运行、哪些仍需联网、免费版与付费版包含什么，以及值得对比的同类应用。",
+    "metaDescription": "Outlier 评测：一款在 Apple 芯片 Mac 和 Windows 上本地运行开放 AI 模型的应用，支持聊天与编程。提供免费版，Pro 版一次性购买。本文介绍联网情况与替代方案。",
     "twitterDescription": "Outlier 评测：在 Apple 芯片 Mac 上进行本地 AI 聊天与编程。有免费版，Pro 一次性购买，闭源。",
     "audience": "希望用运行在自己电脑上的 AI 模型聊天和编程的 Apple 芯片 Mac 用户。",
     "readTime": "阅读约4分钟",
@@ -2479,7 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Apple 芯片 Mac"
     ],
-    "leadAnswerBlock": "**Outlier 是一款面向 Apple 芯片 Mac 的闭源应用，在你自己的设备上运行开放 AI 模型；开发者称，只要不开启网页搜索、Research 或云端模型，聊天内容和代码就留在本机。** 本评测基于开发者的公开页面，未做实际测试。",
+    "leadAnswerBlock": "**Outlier 是一款闭源应用，支持 Apple 芯片 Mac，在 Windows 上可使用其两个免费模型；它在你自己的设备上运行开放 AI 模型，开发者称，只要不开启网页搜索、Research 或云端模型，聊天内容和代码就留在本机。** 本评测基于开发者的公开页面，未做实际测试。",
     "quickAnswerTop": {
       "zh": {
         "question": "想在 Mac 上用本地 AI，Outlier 值得一试吗？",
@@ -2489,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "选择更大的模型前先确认内存容量。",
           "处理敏感内容时关闭网页搜索和云端模型。"
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -2520,6 +2676,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "替代方案",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "开发者的话",
+        "anchor": "from-the-maker"
       },
       {
         "label": "常见问题",
@@ -2554,8 +2714,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "价格：免费版包含两个小模型，Pro 许可证一次性付费。",
-          "平台：M1 或更新芯片、macOS 15 或更高版本；不支持 Intel Mac。",
+          "价格：免费版包含两个小模型，Pro 许可证一次性付费（39 美元；2026 年 12 月 31 日前为 19.50 美元）。",
+          "平台：M1 或更新芯片、macOS 15 或更高版本；不支持 Intel Mac。在 Windows 10 22H2 或 11（64 位，支持 AVX2）上，目前只能运行免费的 Nano 和 Lite。",
           "引擎：模型通过苹果的机器学习框架 MLX 在设备上运行。",
           "开发者：位于美国密歇根州大急流城的 Kerr & Company LLC，为单人项目。",
           "源代码：应用代码未公开。"
@@ -2593,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[版本说明](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "Windows 版据称正在测试，目前仅开放候补名单。未列出 Linux 版。"
+        "note": "Outlier 也支持 Windows 10 22H2 或 Windows 11（支持 AVX2 的 64 位 x86 处理器）；[下载页面](https://outlier.host/download/)提供 Mac 和 Windows 版本。目前 Windows 上只有 Nano 和 Lite 可用，即使购买 Pro 也一样。未列出 Linux 版。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2605,11 +2765,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "属性": "版本",
-            "Outlier": "1.11.1020（2026年11月22日）"
+            "Outlier": "Mac 1.11.1020（2026年11月22日）；Windows 1.11.1022（2026年12月14日）"
           },
           {
             "属性": "平台",
-            "Outlier": "仅限 Apple 芯片 Mac"
+            "Outlier": "Apple 芯片 Mac；Windows 10 22H2 或 11（仅 Nano 和 Lite）"
           },
           {
             "属性": "最低内存",
@@ -2641,7 +2801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "模型与价格",
         "content": [
-          "**免费版无需账户；Pro 版一次性支付 39 美元，无订阅，最多可在三台 Mac 上激活。** 条款规定 30 天内可退款。免费版上下文上限为 8K，Pro 版为 128K。"
+          "**免费版无需账户；Pro 版一次性支付 39 美元，无订阅，最多可在三台 Mac 上激活。开发者在 2026 年 12 月 31 日前提供五折优惠，价格为 19.50 美元。** 条款规定 30 天内可退款。免费版上下文上限为 8K，Mac 上的 Pro 版为 128K。在 Windows 上目前只有 Nano 和 Lite 可用，即使购买 Pro 也一样。"
         ],
         "columns": [
           "档位",
@@ -2719,7 +2879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "应用": "Outlier",
-            "平台": "Mac（Apple 芯片）",
+            "平台": "Mac（Apple 芯片）、Windows",
             "价格与许可": "免费增值，专有",
             "主要区别": "聊天、文件代理和研究合一"
           },
@@ -2744,6 +2904,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "功能和价格可能变化，决定前请查看各项目。"
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "开发者的话",
+        "content": [
+          "Outlier 开发者 Matthew Kerr 确认本评测内容准确，并提供了两项更新：Windows 版发布和年末优惠价，均已采纳。下方内容是开发者本人的话，不代表 PromptQuorum 的独立评估。",
+          "“Outlier 的理念是一款 Mac 应用，让聊天、你的文件和网络研究都留在你自己的电脑上，一次付费，而不是按月订阅。文件代理在改动任何内容之前都会先询问，Research 会注明来源，Pro 的本地 API 则让 Claude Code 等工具可以在你的 Mac 上使用同样的模型。”"
+        ],
+        "note": "— Matthew Kerr，Outlier 开发者"
+      },
       "faq": {
         "id": "faq",
         "title": "常见问题",
@@ -2751,6 +2920,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Outlier 能在 Intel Mac 上运行吗？",
             "a": "不能。开发者只列出 M1 及之后的 Apple 芯片。"
+          },
+          {
+            "q": "Outlier 能在 Windows 上运行吗？",
+            "a": "可以。据开发者称，支持搭载支持 AVX2 的 64 位 x86 处理器的 Windows 10 22H2 或 Windows 11，可在开发者的下载页面获取。目前 Windows 上只能运行 Nano 和 Lite，即使购买 Pro 也一样。"
+          },
+          {
+            "q": "Outlier Pro 多少钱？",
+            "a": "一次性 39 美元，无订阅。开发者在 2026 年 12 月 31 日前提供五折优惠，价格为 19.50 美元。"
           },
           {
             "q": "可以使用自己的 OpenAI 或 Anthropic 密钥吗？",
@@ -2771,7 +2948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "如果你想在 Apple 芯片 Mac 上本地聊天和编程，又不想自己搭建模型服务，Outlier 值得一试。",
-          "局限在于：闭源、单人开发、仅支持 Mac，而且大模型、长上下文和本地 API 需要 Pro。如果你看重开源，请先对比 Jan 或 Osaurus。"
+          "局限在于：闭源、单人开发、Windows 上只有免费的 Nano 和 Lite，而且大模型、长上下文和本地 API 需要 Pro。如果你看重开源，请先对比 Jan 或 Osaurus。"
         ]
       },
       "sources": {
@@ -2779,6 +2956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[Outlier 官网](https://outlier.host/) — 产品、模型、价格和系统要求",
+          "[Outlier 下载页面](https://outlier.host/download/) — Mac 和 Windows 下载及系统要求",
           "[Outlier 隐私政策](https://outlier.host/privacy.html) — 数据处理与网络连接",
           "[Outlier 使用条款](https://outlier.host/terms.html) — 许可、退款和模型许可",
           "[关于 Outlier](https://outlier.host/about/) — 开发者",
@@ -2803,14 +2981,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-06-10",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/outlier-review-hero-ko.webp",
     "title": "Outlier 리뷰: Mac에서 실행하는 로컬 AI 채팅·코딩 앱",
     "seoTitle": "Outlier 리뷰: Mac 로컬 AI 채팅·코딩 앱 살펴보기",
-    "intro": "Outlier는 공개 AI 모델을 내 Mac에서 실행해 채팅, 코딩, 리서치에 사용하는 네이티브 앱입니다. 이 리뷰에서는 로컬로 작동하는 부분, 네트워크를 사용하는 부분, 무료와 유료 버전의 차이, 비교할 만한 앱을 정리합니다.",
-    "metaDescription": "Outlier 리뷰: 공개 AI 모델을 Mac에서 로컬로 실행하는 채팅·코딩 앱입니다. 무료 버전과 1회 구매 Pro, Apple silicon 전용. 통신 내용과 대안을 정리했습니다.",
+    "intro": "Outlier는 공개 AI 모델을 내 컴퓨터에서 실행해 채팅, 코딩, 리서치에 사용하는 Mac·Windows용 데스크톱 앱입니다. 이 리뷰에서는 로컬로 작동하는 부분, 네트워크를 사용하는 부분, 무료와 유료 버전의 차이, 비교할 만한 앱을 정리합니다.",
+    "metaDescription": "Outlier 리뷰: 공개 AI 모델을 Apple silicon Mac과 Windows에서 로컬로 실행하는 채팅·코딩 앱입니다. 무료 버전과 1회 구매 Pro. 통신 내용과 대안을 정리했습니다.",
     "twitterDescription": "Outlier 리뷰: Apple silicon Mac의 로컬 AI 채팅과 코딩. 무료 버전, 1회 구매 Pro, 비공개 소스.",
     "audience": "내 컴퓨터에서 실행되는 AI 모델로 채팅하고 코딩하려는 Apple silicon Mac 사용자.",
     "readTime": "4분 읽기",
@@ -2828,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Apple silicon Mac"
     ],
-    "leadAnswerBlock": "**Outlier는 공개 AI 모델을 내 기기에서 실행하는 Apple silicon Mac용 비공개 소스 앱입니다. 개발사에 따르면 웹 검색, Research, 클라우드 모델을 켜지 않는 한 채팅과 코드는 기기에 남습니다.** 이 리뷰는 개발사의 공개 페이지를 바탕으로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Outlier는 공개 AI 모델을 내 기기에서 실행하는 비공개 소스 앱으로, Apple silicon Mac을 지원하며 Windows에서는 무료 모델 두 개를 쓸 수 있습니다. 개발사에 따르면 웹 검색, Research, 클라우드 모델을 켜지 않는 한 채팅과 코드는 기기에 남습니다.** 이 리뷰는 개발사의 공개 페이지를 바탕으로 했으며 직접 테스트하지 않았습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Mac에서 로컬 AI를 쓰려면 Outlier를 써 볼 만합니까?",
@@ -2838,7 +3016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "더 큰 모델을 고르기 전에 메모리 용량을 확인하십시오.",
           "민감한 자료를 다룰 때는 웹 검색과 클라우드 모델을 꺼 두십시오."
         ],
-        "updatedDate": "2026-12-10"
+        "updatedDate": "2026-12-18"
       }
     },
     "toc": [
@@ -2869,6 +3047,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "대안",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "개발자의 말",
+        "anchor": "from-the-maker"
       },
       {
         "label": "자주 묻는 질문",
@@ -2903,8 +3085,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "가격: 작은 모델 두 개를 쓰는 무료 버전과 1회 결제 Pro 라이선스가 있습니다.",
-          "플랫폼: M1 이상 칩과 macOS 15 이상이 필요하며 Intel Mac은 지원하지 않습니다.",
+          "가격: 작은 모델 두 개를 쓰는 무료 버전과 1회 결제 Pro 라이선스가 있습니다(39달러, 2026년 12월 31일까지 19.50달러).",
+          "플랫폼: M1 이상 칩과 macOS 15 이상이 필요하며 Intel Mac은 지원하지 않습니다. Windows 10 22H2 또는 11(64비트, AVX2)에서는 당분간 무료 모델인 Nano와 Lite만 실행됩니다.",
           "엔진: 모델은 Apple의 머신러닝 프레임워크 MLX로 기기에서 실행됩니다.",
           "개발사: 미국 미시간주 그랜드래피즈의 Kerr & Company LLC이며 1인 프로젝트입니다.",
           "소스: 앱 코드는 공개되어 있지 않습니다."
@@ -2942,7 +3124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[릴리스 노트](https://github.com/Outlier-host/outlier-app-releases/releases)"
           }
         ],
-        "note": "Windows 버전은 테스트 중이며 대기자 등록만 가능합니다. Linux 버전은 안내되어 있지 않습니다."
+        "note": "Outlier는 Windows 10 22H2 또는 Windows 11(AVX2를 지원하는 64비트 x86 프로세서)에서도 실행됩니다. [다운로드 페이지](https://outlier.host/download/)에서 Mac과 Windows 버전을 받을 수 있습니다. Windows에서는 당분간 Pro를 써도 Nano와 Lite만 사용할 수 있습니다. Linux 버전은 안내되어 있지 않습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2954,11 +3136,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "속성": "버전",
-            "Outlier": "1.11.1020 (2026년 11월 22일)"
+            "Outlier": "Mac 1.11.1020(2026년 11월 22일), Windows 1.11.1022(2026년 12월 14일)"
           },
           {
             "속성": "플랫폼",
-            "Outlier": "Apple silicon Mac 전용"
+            "Outlier": "Apple silicon Mac, Windows 10 22H2/11(Nano와 Lite만)"
           },
           {
             "속성": "최소 메모리",
@@ -2990,7 +3172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "모델과 가격",
         "content": [
-          "**무료 버전은 계정이 필요 없습니다. Pro는 39달러를 한 번 결제하며 구독이 없고 Mac 세 대까지 활성화할 수 있습니다.** 약관에는 30일 환불이 명시되어 있습니다. 컨텍스트는 무료 8K, Pro 128K입니다."
+          "**무료 버전은 계정이 필요 없습니다. Pro는 39달러를 한 번 결제하며 구독이 없고 Mac 세 대까지 활성화할 수 있습니다. 개발사는 2026년 12월 31일까지 50% 할인된 19.50달러에 제공합니다.** 약관에는 30일 환불이 명시되어 있습니다. 컨텍스트는 무료 8K, Mac의 Pro 128K입니다. Windows에서는 당분간 Pro를 써도 Nano와 Lite만 사용할 수 있습니다."
         ],
         "columns": [
           "등급",
@@ -3068,7 +3250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "앱": "Outlier",
-            "플랫폼": "Mac (Apple silicon)",
+            "플랫폼": "Mac (Apple silicon), Windows",
             "가격과 라이선스": "부분 유료, 독점",
             "주요 차이": "채팅, 파일 에이전트, 리서치 통합"
           },
@@ -3093,6 +3275,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "기능과 가격은 바뀔 수 있으므로 결정 전에 각 프로젝트를 확인하십시오."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "개발자의 말",
+        "content": [
+          "Outlier 개발자 Matthew Kerr는 이 리뷰가 정확하다고 확인했으며, Windows 버전 출시와 연말 가격이라는 두 가지 업데이트를 보내왔습니다. 두 내용 모두 반영했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "“Outlier의 아이디어는 채팅, 내 파일, 웹 리서치가 모두 내 컴퓨터 안에 머물고, 매달이 아니라 한 번만 결제하는 하나의 Mac 앱입니다. 파일 에이전트는 무엇이든 바꾸기 전에 먼저 묻고, Research는 출처를 밝히며, Pro의 로컬 API를 쓰면 Claude Code 같은 도구가 Mac에서 같은 모델을 사용할 수 있습니다.”"
+        ],
+        "note": "— Matthew Kerr, Outlier 개발자"
+      },
       "faq": {
         "id": "faq",
         "title": "자주 묻는 질문",
@@ -3100,6 +3291,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Intel Mac에서 실행됩니까?",
             "a": "아닙니다. 개발사는 M1 이상의 Apple silicon만 안내합니다."
+          },
+          {
+            "q": "Windows에서도 실행됩니까?",
+            "a": "예. 개발사에 따르면 AVX2를 지원하는 64비트 x86 프로세서의 Windows 10 22H2 또는 Windows 11을 지원하며, 개발사의 다운로드 페이지에서 받을 수 있습니다. 당분간 Pro를 써도 Nano와 Lite만 실행됩니다."
+          },
+          {
+            "q": "Outlier Pro는 얼마입니까?",
+            "a": "39달러를 한 번 결제하며 구독이 없습니다. 개발사는 2026년 12월 31일까지 50% 할인된 19.50달러에 제공합니다."
           },
           {
             "q": "내 OpenAI나 Anthropic 키를 사용할 수 있습니까?",
@@ -3120,7 +3319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "모델 서버를 직접 구축하지 않고 Apple silicon Mac에서 로컬로 채팅하고 코딩하려면 Outlier를 써 볼 만합니다.",
-          "한계는 비공개 소스, 1인 개발, Mac 전용이며 큰 모델, 긴 컨텍스트, 로컬 API는 Pro에서만 제공된다는 점입니다. 오픈 소스가 중요하다면 Jan이나 Osaurus를 먼저 비교하십시오."
+          "한계는 비공개 소스, 1인 개발, Windows에서는 무료 모델인 Nano와 Lite만 쓸 수 있다는 점이며 큰 모델, 긴 컨텍스트, 로컬 API는 Pro에서만 제공된다는 점입니다. 오픈 소스가 중요하다면 Jan이나 Osaurus를 먼저 비교하십시오."
         ]
       },
       "sources": {
@@ -3128,6 +3327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[Outlier 웹사이트](https://outlier.host/) — 제품, 모델, 가격, 요구 사양",
+          "[Outlier 다운로드 페이지](https://outlier.host/download/) — Mac·Windows 다운로드와 요구 사양",
           "[Outlier 개인정보 처리방침](https://outlier.host/privacy.html) — 데이터 처리와 네트워크 연결",
           "[Outlier 이용 약관](https://outlier.host/terms.html) — 라이선스, 환불, 모델 라이선스",
           "[Outlier 소개](https://outlier.host/about/) — 개발사",
