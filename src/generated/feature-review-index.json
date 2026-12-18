@@ -2059,6 +2059,11 @@
     "urlSlug": "llm-radar-review",
     "url": "/power-local-llm/llm-radar-review"
   },
+  "mtplx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mtplx-review",
+    "url": "/power-local-llm/mtplx-review"
+  },
   "amical": {
     "cluster": "power-local-llm",
     "urlSlug": "amical-review",
