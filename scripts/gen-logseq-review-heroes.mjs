@@ -20,14 +20,14 @@ const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([
 
 const L = {
   en: { hl: ['Local-first notes, open source', 'Optional MCP server for AI tools', 'Free app, paid Sync add-on'], price: 'Price', priceV: 'Free + Sync', lic: 'License', licV: 'AGPL-3.0', plat: 'Platforms', platV: 'Desktop, web, mobile', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Lokale Notizen, quelloffen', 'Optionaler MCP-Server für KI', 'Gratis-App, Sync kostenpflichtig'], price: 'Preis', priceV: 'Gratis + Sync', lic: 'Lizenz', licV: 'AGPL-3.0', plat: 'Plattformen', platV: 'Desktop, Web, Mobil', footer: 'PromptQuorum-Leitfaden' },
+  de: { hl: ['Lokale Notizen, quelloffen', 'Optionaler lokaler MCP-Server', 'Gratis-App, Sync kostenpflichtig'], price: 'Preis', priceV: 'Gratis + Sync', lic: 'Lizenz', licV: 'AGPL-3.0', plat: 'Plattformen', platV: 'Desktop, Web, Mobil', footer: 'PromptQuorum-Leitfaden' },
   fr: { hl: ['Notes locales, open source', 'Serveur MCP optionnel pour l’IA', 'App gratuite, Sync payant'], price: 'Prix', priceV: 'Gratuit + Sync', lic: 'Licence', licV: 'AGPL-3.0', plat: 'Plateformes', platV: 'Bureau, web, mobile', footer: 'Guide PromptQuorum' },
-  es: { hl: ['Notas locales, código abierto', 'Servidor MCP opcional para IA', 'App gratis, Sync de pago'], price: 'Precio', priceV: 'Gratis + Sync', lic: 'Licencia', licV: 'AGPL-3.0', plat: 'Plataformas', platV: 'Escritorio, web, móvil', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['ローカル保存のオープンソース', 'AI向けの任意MCPサーバー', 'アプリ無料、Syncは有料'], price: '価格', priceV: '無料＋Sync', lic: 'ライセンス', licV: 'AGPL-3.0', plat: '対応プラットフォーム', platV: 'PC・ウェブ・モバイル', footer: 'PromptQuorumガイド' },
+  es: { hl: ['Notas locales, código abierto', 'Servidor MCP local y opcional', 'App gratis, Sync de pago'], price: 'Precio', priceV: 'Gratis + Sync', lic: 'Licencia', licV: 'AGPL-3.0', plat: 'Plataformas', platV: 'Escritorio, web, móvil', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['ローカル保存のオープンソース', '任意のローカルMCPサーバー', 'アプリ無料、Syncは有料'], price: '価格', priceV: '無料＋Sync', lic: 'ライセンス', licV: 'AGPL-3.0', plat: '対応プラットフォーム', platV: 'PC・ウェブ・モバイル', footer: 'PromptQuorumガイド' },
   zh: { hl: ['本地优先的开源笔记', '可选 MCP 服务器连接 AI', '应用免费，Sync 付费'], price: '价格', priceV: '免费 + Sync', lic: '许可证', licV: 'AGPL-3.0', plat: '支持平台', platV: '桌面、网页、移动', footer: 'PromptQuorum 指南' },
   pt: { hl: ['Notas locais, código aberto', 'Servidor MCP opcional para IA', 'App grátis, Sync pago'], price: 'Preço', priceV: 'Grátis + Sync', lic: 'Licença', licV: 'AGPL-3.0', plat: 'Plataformas', platV: 'Desktop, web, mobile', footer: 'Guia PromptQuorum' },
   ar: { hl: ['ملاحظات محلية مفتوحة المصدر', 'خادم MCP اختياري للذكاء', 'التطبيق مجاني وSync مدفوع'], price: 'السعر', priceV: 'مجاني + Sync', lic: 'الرخصة', licV: 'AGPL-3.0', plat: 'المنصات', platV: 'سطح المكتب والويب والجوال', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['로컬 우선 오픈소스 노트', 'AI용 선택형 MCP 서버', '앱 무료, Sync는 유료'], price: '가격', priceV: '무료 + Sync', lic: '라이선스', licV: 'AGPL-3.0', plat: '플랫폼', platV: '데스크톱·웹·모바일', footer: 'PromptQuorum 가이드' },
+  ko: { hl: ['로컬 우선 오픈소스 노트', '선택형 로컬 MCP 서버', '앱 무료, Sync는 유료'], price: '가격', priceV: '무료 + Sync', lic: '라이선스', licV: 'AGPL-3.0', plat: '플랫폼', platV: '데스크톱·웹·모바일', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0

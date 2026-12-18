@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'iPhone and iPad',
-            'How to get it': 'The DB-version iOS app has a TestFlight beta ([join the beta](https://testflight.apple.com/join/eBcJ9Hpc)), and the 2.0.2 notes said that release was under App Store review; the US [App Store listing](https://apps.apple.com/us/app/logseq/id1601013908) still showed version 0.10.9 from April 2024 on 18 December 2026',
+            'How to get it': 'The DB-version iOS app has a TestFlight beta ([join the beta](https://testflight.apple.com/join/eBcJ9Hpc)), and the 2.0.2 notes said that release was under App Store review; the [App Store listing](https://apps.apple.com/us/app/logseq/id1601013908) still showed version 0.10.9 from April 2024 on 18 December 2026',
           },
           {
             Option: 'Android',
@@ -269,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           {
-            q: 'Can I host Sync and Publish myself?',
+            q: 'Can Logseq Sync and Publish be self hosted?',
             a: 'Yes, per the docs: set a Sync Server URL or Publish Server URL under Settings, Advanced. Self-hosting Publish also needs a Cloudflare account.',
           },
           {
@@ -281,11 +281,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'The release notes speak of end-to-end encrypted graphs, and the docs say to set an encryption password under Settings, Encryption before creating a synced graph. The docs do not describe the cryptography, and PromptQuorum has not checked for an independent audit.',
           },
           {
-            q: 'Does Logseq have a command line?',
+            q: 'Is there a Logseq CLI (command line)?',
             a: 'For DB graphs, yes: a logseq CLI runs commands independently of the app, for example in CI, and comes with the nightly desktop build. It can also start the MCP server without the app.',
           },
           {
-            q: 'How many plugins work with the database version?',
+            q: 'How many plugins, including AI plugins, work with the Logseq database version?',
             a: 'The docs count more than 65 plugins that support DB graphs. AI plugins are community-made, so check each plugin\'s README for the model it calls; [logseq-copilot](/power-local-llm/logseq-copilot-review) is reviewed separately.',
           },
           {
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'iPhone und iPad',
-            Bezug: 'Für die iOS-App der DB-Version gibt es eine TestFlight-Beta ([Beta beitreten](https://testflight.apple.com/join/eBcJ9Hpc)); laut den Notizen zu 2.0.2 lag diese Version in der App-Store-Prüfung. Der US-[App-Store-Eintrag](https://apps.apple.com/us/app/logseq/id1601013908) zeigte am 18. Dezember 2026 weiterhin Version 0.10.9 vom April 2024',
+            Bezug: 'Für die iOS-App der DB-Version gibt es eine TestFlight-Beta ([Beta beitreten](https://testflight.apple.com/join/eBcJ9Hpc)); laut den Notizen zu 2.0.2 lag diese Version in der App-Store-Prüfung. Der [App-Store-Eintrag](https://apps.apple.com/de/app/logseq/id1601013908) zeigte am 18. Dezember 2026 weiterhin Version 0.10.9 vom April 2024',
           },
           {
             Option: 'Android',
@@ -697,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Die Dokumentation zählt mehr als 65 Plugins mit DB-Unterstützung. KI-Plugins stammen aus der Community; prüfen Sie in der README jedes Plugins, welches Modell es aufruft. [logseq-copilot](/de/power-local-llm/logseq-copilot-review) wird separat besprochen.',
           },
           {
-            q: 'Welche Vorteile hat Logseq, und ist es kostenlos?',
+            q: 'Welche Vorteile hat Logseq als Wiki, und ist es kostenlos?',
             a: 'Laut Website ist Logseq für den persönlichen Gebrauch dauerhaft kostenlos, der Code steht unter AGPL-3.0. Die wichtigsten Punkte: ein verlinkender Outliner, der sich als persönliches Wiki nutzen lässt, Notizen auf dem eigenen Gerät und ein optionaler MCP-Server. Sync ist kostenpflichtig für Open-Collective-Unterstützer (5 US-Dollar im Monat) und Sponsoren (15 US-Dollar im Monat) oder selbst hostbar.',
           },
           {
@@ -713,8 +713,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '[Logseq OG](https://github.com/logseq/og) führt den früheren Ansatz mit Markdown-Dateien auf der Festplatte fort. Laut README ist das Haupt-Repository von Logseq seit 2.0 auf eine Graphdatenbank umgestiegen.',
           },
           {
-            q: 'Was unterscheidet Logseq von Roam Research?',
-            a: 'Die README von Logseq nennt Roam Research als eine Inspiration. Für Logseq belegen die Quellen quelloffenen Code, Notizen auf dem eigenen Gerät, kostenlose private Nutzung und einen selbst hostbaren Sync-Server. PromptQuorum hat Roam Research nicht rezensiert; Funktionen und Preis finden Sie auf [roamresearch.com](https://roamresearch.com).',
+            q: 'Logseq oder Roam im Vergleich: Welche Unterschiede gibt es, und ist Logseq besser als Roam?',
+            a: 'Die README von Logseq nennt Roam Research als eine Inspiration. Für Logseq belegen die Quellen quelloffenen Code, Notizen auf dem eigenen Gerät, kostenlose private Nutzung und einen selbst hostbaren Sync-Server. PromptQuorum hat Roam Research nicht rezensiert; Funktionen und Preis finden Sie auf [roamresearch.com](https://roamresearch.com). Welches der beiden Werkzeuge besser ist, bewertet diese Rezension deshalb nicht.',
           },
         ],
       },
@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Logseq-Website](https://logseq.com) — Produktaussagen und Download-Seite, geprüft am 18. Dezember 2026.',
           '[Logseq-Datenschutzerklärung](https://logseq.com/privacy-policy) — erhobene Daten, zuletzt aktualisiert am 28. Juli 2023.',
           '[Logseq-Dokumentation zur DB-Version](https://github.com/logseq/docs/blob/master/db-version.md) — MCP-Server, Sync, Publish, Plugins, Importer und CLI.',
-          '[Logseq im App Store](https://apps.apple.com/us/app/logseq/id1601013908) — älterer iOS-Eintrag mit Version und Veröffentlichungsdatum.',
+          '[Logseq im App Store](https://apps.apple.com/de/app/logseq/id1601013908) — älterer iOS-Eintrag mit Version und Veröffentlichungsdatum.',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — Release-Notes und Dateien, 4. Dezember 2026.',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — Release-Notes, 3. Dezember 2026.',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Funktionsweise der Markdown-Kopie.',
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Escribes notas enlazadas como viñetas anidadas que se quedan en tu ordenador o teléfono; si quieres que una IA ayude, conectas tú mismo una herramienta de IA aparte a Logseq.',
+            text: 'Escribes notas enlazadas como viñetas anidadas que se quedan en tu equipo o teléfono; si quieres que una IA ayude, conectas tú mismo una herramienta de IA aparte a Logseq.',
           },
         ],
         items: [
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         itemHeadings: true,
-        title: 'Dónde conseguirlo',
+        title: 'Descargar Logseq: Windows, macOS, Linux y Android',
         content: [
           '**Logseq se descarga gratis para macOS, Windows y Linux desde la página de Releases de GitHub, que ofrece instaladores listos, así que no hace falta usar la terminal.**',
         ],
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opción': 'iPhone y iPad',
-            'Cómo conseguirlo': 'La app de iOS de la versión DB tiene una beta en TestFlight ([unirse a la beta](https://testflight.apple.com/join/eBcJ9Hpc)) y las notas de la 2.0.2 decían que esa versión estaba en revisión en la App Store; la [ficha de la App Store](https://apps.apple.com/us/app/logseq/id1601013908) de EE. UU. seguía mostrando la versión 0.10.9 de abril de 2024 el 18 de diciembre de 2026',
+            'Cómo conseguirlo': 'La app de iOS de la versión DB tiene una beta en TestFlight ([unirse a la beta](https://testflight.apple.com/join/eBcJ9Hpc)) y las notas de la 2.0.2 decían que esa versión estaba en revisión en la App Store; la [ficha de la App Store](https://apps.apple.com/es/app/logseq/id1601013908) seguía mostrando la versión 0.10.9 de abril de 2024 el 18 de diciembre de 2026',
           },
           {
             'Opción': 'Android',
@@ -1068,7 +1068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Sitio web de Logseq](https://logseq.com) — afirmaciones del producto y página de descarga, consultados el 24 de octubre de 2026.',
           '[Política de privacidad de Logseq](https://logseq.com/privacy-policy) — datos recopilados, actualizada por última vez el 28 de julio de 2023.',
           '[Documentación de la versión DB de Logseq](https://github.com/logseq/docs/blob/master/db-version.md) — servidor MCP, Sync, Publish, plugins, importador y CLI.',
-          '[Logseq en la App Store](https://apps.apple.com/us/app/logseq/id1601013908) — ficha antigua de iOS con su versión y fecha de publicación.',
+          '[Logseq en la App Store](https://apps.apple.com/es/app/logseq/id1601013908) — ficha antigua de iOS con su versión y fecha de publicación.',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — notas de versión y archivos, 4 de diciembre de 2026.',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — notas de versión, 3 de diciembre de 2026.',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — cómo funciona la copia Markdown.',
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'iPhone et iPad',
-            'Comment l’obtenir': 'L’application iOS de la version DB a une bêta TestFlight ([rejoindre la bêta](https://testflight.apple.com/join/eBcJ9Hpc)) et les notes de la 2.0.2 indiquaient que cette version était en cours d’examen par l’App Store ; la [fiche App Store](https://apps.apple.com/us/app/logseq/id1601013908) américaine affichait toujours la version 0.10.9 d’avril 2024 le 18 décembre 2026',
+            'Comment l’obtenir': 'L’application iOS de la version DB a une bêta TestFlight ([rejoindre la bêta](https://testflight.apple.com/join/eBcJ9Hpc)) et les notes de la 2.0.2 indiquaient que cette version était en cours d’examen par l’App Store ; la [fiche App Store](https://apps.apple.com/fr/app/logseq/id1601013908) affichait toujours la version 0.10.9 d’avril 2024 le 18 décembre 2026',
           },
           {
             Option: 'Android',
@@ -1403,7 +1403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site web de Logseq](https://logseq.com) — affirmations sur le produit et page de téléchargement, consultés le 24 octobre 2026.',
           '[Politique de confidentialité de Logseq](https://logseq.com/privacy-policy) — données collectées, mise à jour pour la dernière fois le 28 juillet 2023.',
           '[Documentation de la version DB de Logseq](https://github.com/logseq/docs/blob/master/db-version.md) — serveur MCP, Sync, Publish, plugins, importateur et CLI.',
-          '[Logseq sur l’App Store](https://apps.apple.com/us/app/logseq/id1601013908) — ancienne fiche iOS avec sa version et sa date de publication.',
+          '[Logseq sur l’App Store](https://apps.apple.com/fr/app/logseq/id1601013908) — ancienne fiche iOS avec sa version et sa date de publication.',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — notes de version et fichiers, 4 décembre 2026.',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — notes de version, 3 décembre 2026.',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — fonctionnement de la copie Markdown.',
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'iPhone・iPad',
-            '入手方法': 'DB版のiOSアプリにはTestFlightベータがあります（[ベータに参加](https://testflight.apple.com/join/eBcJ9Hpc)）。2.0.2のノートでは同版がApp Storeの審査中とされていました。米国の[App Store掲載](https://apps.apple.com/us/app/logseq/id1601013908)は2026年12月18日時点でも2024年4月のバージョン0.10.9でした',
+            '入手方法': 'DB版のiOSアプリにはTestFlightベータがあります（[ベータに参加](https://testflight.apple.com/join/eBcJ9Hpc)）。2.0.2のノートでは同版がApp Storeの審査中とされていました。[App Store掲載](https://apps.apple.com/jp/app/logseq/id1601013908)は2026年12月18日時点でも2024年4月のバージョン0.10.9でした',
           },
           {
             '項目': 'Android',
@@ -1684,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           {
-            q: 'SyncとPublishを自分でホストできますか？',
+            q: 'Logseq Sync と Publish の server は self host（セルフホスト）できますか？',
             a: 'ドキュメントによれば可能です。Settings、AdvancedでSyncサーバーURLまたはPublishサーバーURLを設定します。Publishをセルフホストするには、Cloudflareのアカウントも必要です。',
           },
           {
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Logseq公式サイト](https://logseq.com) — 製品の説明とダウンロードページ（2026年12月18日確認）。',
           '[Logseqのプライバシーポリシー](https://logseq.com/privacy-policy) — 収集されるデータ（2023年7月28日更新）。',
           '[LogseqのDB版ドキュメント](https://github.com/logseq/docs/blob/master/db-version.md) — MCPサーバー、Sync、Publish、プラグイン、インポーター、CLI。',
-          '[App StoreのLogseq](https://apps.apple.com/us/app/logseq/id1601013908) — バージョンと公開日が分かる古いiOS掲載。',
+          '[App StoreのLogseq](https://apps.apple.com/jp/app/logseq/id1601013908) — バージョンと公開日が分かる古いiOS掲載。',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — リリースノートと配布ファイル（2026年12月4日）。',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — リリースノート（2026年12月3日）。',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdownコピーの仕組み。',
@@ -1914,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opção': 'iPhone e iPad',
-            'Onde obter': 'O app de iOS da versão DB tem uma beta no TestFlight ([entrar na beta](https://testflight.apple.com/join/eBcJ9Hpc)) e as notas da 2.0.2 diziam que essa versão estava em análise na App Store; a [ficha da App Store](https://apps.apple.com/us/app/logseq/id1601013908) dos EUA ainda mostrava a versão 0.10.9 de abril de 2024 em 18 de dezembro de 2026',
+            'Onde obter': 'O app de iOS da versão DB tem uma beta no TestFlight ([entrar na beta](https://testflight.apple.com/join/eBcJ9Hpc)) e as notas da 2.0.2 diziam que essa versão estava em análise na App Store; a [ficha da App Store](https://apps.apple.com/br/app/logseq/id1601013908) ainda mostrava a versão 0.10.9 de abril de 2024 em 18 de dezembro de 2026',
           },
           {
             'Opção': 'Android',
@@ -2073,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site do Logseq](https://logseq.com) — afirmações sobre o produto e página de download, consultados em 24 de outubro de 2026.',
           '[Política de privacidade do Logseq](https://logseq.com/privacy-policy) — dados coletados, atualizada pela última vez em 28 de julho de 2023.',
           '[Documentação da versão DB do Logseq](https://github.com/logseq/docs/blob/master/db-version.md) — servidor MCP, Sync, Publish, plugins, importador e CLI.',
-          '[Logseq na App Store](https://apps.apple.com/us/app/logseq/id1601013908) — ficha antiga do iOS com versão e data de lançamento.',
+          '[Logseq na App Store](https://apps.apple.com/br/app/logseq/id1601013908) — ficha antiga do iOS com versão e data de lançamento.',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — notas de versão e arquivos, 4 de dezembro de 2026.',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — notas de versão, 3 de dezembro de 2026.',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — como funciona a cópia Markdown.',
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخيار': 'iPhone وiPad',
-            'مصدر الحصول عليه': 'لتطبيق iOS من إصدار DB نسخة تجريبية عبر TestFlight ([الانضمام إلى النسخة التجريبية](https://testflight.apple.com/join/eBcJ9Hpc))، وذكرت ملاحظات 2.0.2 أن ذلك الإصدار قيد مراجعة App Store؛ أما [صفحة App Store](https://apps.apple.com/us/app/logseq/id1601013908) الأمريكية فكانت في 18 ديسمبر 2026 تعرض الإصدار 0.10.9 من أبريل 2024',
+            'مصدر الحصول عليه': 'لتطبيق iOS من إصدار DB نسخة تجريبية عبر TestFlight ([الانضمام إلى النسخة التجريبية](https://testflight.apple.com/join/eBcJ9Hpc))، وذكرت ملاحظات 2.0.2 أن ذلك الإصدار قيد مراجعة App Store؛ أما [صفحة App Store](https://apps.apple.com/sa/app/logseq/id1601013908) فكانت في 18 ديسمبر 2026 تعرض الإصدار 0.10.9 من أبريل 2024',
           },
           {
             'الخيار': 'Android',
@@ -2407,7 +2407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[موقع Logseq](https://logseq.com) — ادعاءات المنتج وصفحة التنزيل، اطُّلع عليهما في 24 أكتوبر 2026.',
           '[سياسة خصوصية Logseq](https://logseq.com/privacy-policy) — البيانات المجموعة، حُدّثت آخر مرة في 28 يوليو 2023.',
           '[توثيق إصدار DB من Logseq](https://github.com/logseq/docs/blob/master/db-version.md) — خادم MCP وSync وPublish والإضافات وأداة الاستيراد وCLI.',
-          '[Logseq على App Store](https://apps.apple.com/us/app/logseq/id1601013908) — صفحة iOS أقدم تعرض الإصدار وتاريخ صدوره.',
+          '[Logseq على App Store](https://apps.apple.com/sa/app/logseq/id1601013908) — صفحة iOS أقدم تعرض الإصدار وتاريخ صدوره.',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — ملاحظات الإصدار والملفات، 4 ديسمبر 2026.',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — ملاحظات الإصدار، 3 ديسمبر 2026.',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — طريقة عمل نسخة Markdown.',
@@ -2583,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '选项': 'iPhone 和 iPad',
-            '获取方式': 'DB 版 iOS 应用提供 TestFlight 测试版（[加入测试](https://testflight.apple.com/join/eBcJ9Hpc)），2.0.2 版本说明称该版本正在 App Store 审核中；截至 2026 年 12 月 18 日，美国区 [App Store 页面](https://apps.apple.com/us/app/logseq/id1601013908) 仍显示 2024 年 4 月的 0.10.9 版',
+            '获取方式': 'DB 版 iOS 应用提供 TestFlight 测试版（[加入测试](https://testflight.apple.com/join/eBcJ9Hpc)），2.0.2 版本说明称该版本正在 App Store 审核中；截至 2026 年 12 月 18 日，[App Store 页面](https://apps.apple.com/cn/app/logseq/id1601013908) 仍显示 2024 年 4 月的 0.10.9 版',
           },
           {
             '选项': 'Android',
@@ -2742,7 +2742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Logseq 官网](https://logseq.com) — 产品说明和下载页面，核查于 2026 年 12 月 18 日。',
           '[Logseq 隐私政策](https://logseq.com/privacy-policy) — 所收集的数据，最近更新于 2023 年 7 月 28 日。',
           '[Logseq DB 版文档](https://github.com/logseq/docs/blob/master/db-version.md) — MCP 服务器、Sync、Publish、插件、导入器和 CLI。',
-          '[App Store 上的 Logseq](https://apps.apple.com/us/app/logseq/id1601013908) — 带有版本和发布日期的较早 iOS 页面。',
+          '[App Store 上的 Logseq](https://apps.apple.com/cn/app/logseq/id1601013908) — 带有版本和发布日期的较早 iOS 页面。',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — 版本说明与安装文件，2026 年 12 月 4 日。',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — 版本说明，2026 年 12 月 3 日。',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdown 副本的工作方式。',
@@ -2799,8 +2799,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**Logseq 2.0.4는 2026년 12월 4일 공개된 베타로, 노트를 사용자의 기기에 보관하는 오픈소스 아웃라이너입니다.** 프로젝트는 데이터 손실 가능성을 경고하며 자동 백업을 권장합니다. 모든 내용은 웹사이트, 저장소, 문서에서 가져왔습니다.',
     quickAnswerTop: {
       ko: {
-        question: 'Logseq는 내 기기에서 AI 모델을 실행하나요?',
-        answer: '아니요. 출처에는 Logseq 자체에 언어 모델이 들어 있다는 설명이 없습니다. AI는 선택형 MCP 서버를 통해 연결되며, Settings, AI에서 켜면 외부 클라이언트가 그래프를 다룰 수 있습니다. 문서는 예시 클라이언트로 모델을 로컬에서 실행하는 LM Studio와 클라우드 기반의 Gemini CLI를 듭니다.',
+        question: 'Logseq는 내 기기에서 AI 모델을 실행합니까?',
+        answer: '아닙니다. 출처에는 Logseq 자체에 언어 모델이 들어 있다는 설명이 없습니다. AI는 선택형 MCP 서버를 통해 연결되며, Settings, AI에서 켜면 외부 클라이언트가 그래프를 다룰 수 있습니다. 문서는 예시 클라이언트로 모델을 로컬에서 실행하는 LM Studio와 클라우드 기반의 Gemini CLI를 듭니다.',
         bullets: [
           '서버는 127.0.0.1에서 대기하며, 직접 만든 Bearer 토큰이 필요합니다.',
           '이를 통한 변경은 앱에서 되돌릴 수 있고, "pretend" 옵션으로 편집 결과를 미리 확인할 수 있습니다.',
@@ -2919,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '옵션': 'iPhone·iPad',
-            '입수 방법': 'DB 버전의 iOS 앱은 TestFlight 베타가 있으며([베타 참여](https://testflight.apple.com/join/eBcJ9Hpc)), 2.0.2 노트는 해당 버전이 App Store 심사 중이라고 밝혔습니다. 2026년 12월 18일 현재 미국 [App Store 항목](https://apps.apple.com/us/app/logseq/id1601013908)에는 여전히 2024년 4월의 0.10.9 버전이 표시됩니다',
+            '입수 방법': 'DB 버전의 iOS 앱은 TestFlight 베타가 있으며([베타 참여](https://testflight.apple.com/join/eBcJ9Hpc)), 2.0.2 노트는 해당 버전이 App Store 심사 중이라고 밝혔습니다. 2026년 12월 18일 현재 [App Store 항목](https://apps.apple.com/kr/app/logseq/id1601013908)에는 여전히 2024년 4월의 0.10.9 버전이 표시됩니다',
           },
           {
             '옵션': 'Android',
@@ -3016,58 +3016,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이점': '셀프 호스팅 노트이며 RAG 검색이 기본적으로 외부 LLM을 호출',
           },
         ],
-        note: 'PromptQuorum 리뷰가 있는 노트 앱만 나열했습니다. 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 사이트에서 확인하세요.',
+        note: 'PromptQuorum 리뷰가 있는 노트 앱만 나열했습니다. 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 사이트에서 확인하시기 바랍니다.',
       },
       faq: {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
           {
-            q: 'Sync와 Publish를 직접 호스팅할 수 있나요?',
+            q: 'Sync와 Publish를 직접 호스팅할 수 있습니까?',
             a: '네, 문서에 따르면 가능합니다. Settings, Advanced에서 Sync 서버 URL 또는 Publish 서버 URL을 지정합니다. Publish를 직접 호스팅하려면 Cloudflare 계정도 필요합니다.',
           },
           {
-            q: '기존 파일 그래프를 데이터베이스 버전으로 옮길 수 있나요?',
+            q: '기존 파일 그래프를 데이터베이스 버전으로 옮길 수 있습니까?',
             a: '가능합니다. 문서에는 점 세 개 메뉴의 Import 아래에 있는 "File to DB graph" 가져오기 도구가 설명되어 있고, 2.0.3 노트에는 예상 페이지·저널·블록 수와 건너뛴 항목 보고서를 확인하는 미리보기가 추가되었습니다. 쿼리, 임베드, 인용이 여러 개 들어 있는 블록은 종류별로 첫 번째만 가져옵니다.',
           },
           {
-            q: 'Sync는 무엇을 암호화하나요?',
+            q: 'Sync는 무엇을 암호화합니까?',
             a: '릴리스 노트는 종단간 암호화 그래프를 언급하며, 문서는 동기화 그래프를 만들기 전에 Settings, Encryption에서 암호화 비밀번호를 설정하라고 안내합니다. 암호 방식은 설명하지 않으며, PromptQuorum은 독립 감사가 있는지 확인하지 않았습니다.',
           },
           {
-            q: 'Logseq에 명령줄 도구가 있나요?',
+            q: 'Logseq에 CLI(명령줄 도구)가 있습니까?',
             a: 'DB 그래프용으로 있습니다. logseq CLI는 앱과 별개로 명령을 실행하며, 예를 들어 CI에서 쓸 수 있고 nightly 데스크톱 빌드에 포함됩니다. 앱 없이 MCP 서버를 시작할 수도 있습니다.',
           },
           {
-            q: '데이터베이스 버전에서 동작하는 플러그인은 몇 개인가요?',
-            a: '문서는 DB 그래프를 지원하는 플러그인을 65개 이상으로 집계합니다. AI 플러그인은 커뮤니티가 만든 것이므로 어떤 모델을 호출하는지 각 플러그인의 README에서 확인하세요. [logseq-copilot](/ko/power-local-llm/logseq-copilot-review)은 따로 리뷰했습니다.',
+            q: '데이터베이스 버전에서 동작하는 플러그인은 몇 개입니까?',
+            a: '문서는 DB 그래프를 지원하는 플러그인을 65개 이상으로 집계합니다. AI 플러그인은 커뮤니티가 만든 것이므로 어떤 모델을 호출하는지 각 플러그인의 README에서 확인하시기 바랍니다. [logseq-copilot](/ko/power-local-llm/logseq-copilot-review)은 따로 리뷰했습니다.',
           },
           {
-            q: 'Logseq는 무료인가요? 주요 장점은 무엇인가요?',
+            q: 'Logseq는 무료입니까? 주요 장점은 무엇입니까?',
             a: '웹사이트에 따르면 개인 사용은 평생 무료이며 코드는 AGPL-3.0입니다. 핵심은 링크로 연결하는 아웃라이너, 기기에 저장되는 노트, 선택형 MCP 서버입니다. Sync는 유료로 Open Collective 후원자(월 5달러)와 스폰서(월 15달러)가 이용할 수 있고, 직접 호스팅할 수도 있습니다.',
           },
           {
-            q: '로컬 LLM을 Logseq에 어떻게 연결하나요?',
+            q: '로컬 LLM을 Logseq에 어떻게 연결합니까?',
             a: '문서에 따르면 Settings, AI에서 MCP Server를 켜고 HTTP 서버용 토큰을 만들어 서버를 시작한 뒤, LM Studio 같은 MCP 클라이언트에 http://127.0.0.1:12315/mcp 와 "Authorization: Bearer TOKEN" 헤더를 등록합니다. 커뮤니티 대안인 [mcp-logseq](https://github.com/ergut/mcp-logseq)(MIT)는 로컬 Ollama 임베딩을 이용한 의미 검색을 선택적으로 제공합니다. 호스팅 임베딩 서비스를 쓰면 노트 본문이 해당 업체로 전송됩니다.',
           },
           {
-            q: 'Windows용 포터블 버전이 있나요?',
+            q: 'Windows용 Logseq 포터블 버전이 있습니까?',
             a: '2.0.4 릴리스에는 .exe 설치 파일 외에 x64와 ARM64용 .zip 빌드가 있습니다. 프로젝트가 이를 포터블 버전이라고 부르지는 않으며, .zip 사본이 설정과 데이터를 어디에 저장하는지는 PromptQuorum이 확인하지 않았습니다.',
           },
           {
-            q: 'Logseq와 Logseq OG는 어떻게 다른가요?',
+            q: 'Logseq와 Logseq OG는 어떻게 다릅니까?',
             a: '[Logseq OG](https://github.com/logseq/og)는 디스크의 Markdown 파일을 사용하는 이전 방식을 유지합니다. README에 따르면 Logseq 본 저장소는 2.0부터 그래프 데이터베이스로 전환했습니다.',
           },
           {
-            q: 'Logseq는 Roam Research와 무엇이 다른가요?',
-            a: 'Logseq의 README는 영감을 준 도구 중 하나로 Roam Research를 꼽습니다. Logseq에 대해 출처로 확인되는 것은 오픈소스 코드, 기기에 남는 노트, 무료 개인 사용, 직접 호스팅할 수 있는 동기화 서버입니다. PromptQuorum은 Roam Research를 리뷰하지 않았으므로 기능과 가격은 [roamresearch.com](https://roamresearch.com)에서 확인하세요.',
+            q: 'Logseq는 Roam Research와 무엇이 다릅니까?',
+            a: 'Logseq의 README는 영감을 준 도구 중 하나로 Roam Research를 꼽습니다. Logseq에 대해 출처로 확인되는 것은 오픈소스 코드, 기기에 남는 노트, 무료 개인 사용, 직접 호스팅할 수 있는 동기화 서버입니다. PromptQuorum은 Roam Research를 리뷰하지 않았으므로 기능과 가격은 [roamresearch.com](https://roamresearch.com)에서 확인하시기 바랍니다.',
           },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
-        content: 'Logseq는 활발히 업데이트되는 오픈소스·로컬 우선 노트 도구이며, AI에서의 역할은 의도적으로 작습니다. 외부 클라이언트가 선택형 서버를 통해 연결하는 방식입니다. 반면 이 글이 다룬 버전은 베타이고, 모바일 제공 상황은 고르지 않으며, 직접 테스트는 하지 않았습니다. 베타를 감수하고 자신의 AI 도구를 가져올 수 있는 분께 맞습니다. 안정된 환경이 필요하다면 실제 노트를 옮기기 전에 어느 릴리스 계열을 설치하는지 확인하세요.',
+        content: 'Logseq는 활발히 업데이트되는 오픈소스·로컬 우선 노트 도구이며, AI에서의 역할은 의도적으로 작습니다. 외부 클라이언트가 선택형 서버를 통해 연결하는 방식입니다. 반면 이 글이 다룬 버전은 베타이고, 모바일 제공 상황은 고르지 않으며, 직접 테스트는 하지 않았습니다. 베타를 감수하고 자신의 AI 도구를 가져올 수 있는 분께 맞습니다. 안정된 환경이 필요하다면 실제 노트를 옮기기 전에 어느 릴리스 계열을 설치하는지 확인하시기 바랍니다.',
       },
       sources: {
         id: 'sources',
@@ -3078,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Logseq 웹사이트](https://logseq.com) — 제품 설명과 다운로드 페이지. 2026년 12월 18일 확인.',
           '[Logseq 개인정보 처리방침](https://logseq.com/privacy-policy) — 수집 데이터. 2023년 7월 28일 마지막 갱신.',
           '[Logseq DB 버전 문서](https://github.com/logseq/docs/blob/master/db-version.md) — MCP 서버, Sync, Publish, 플러그인, 가져오기 도구, CLI.',
-          '[App Store의 Logseq](https://apps.apple.com/us/app/logseq/id1601013908) — 버전과 공개일이 표시된 이전 iOS 항목.',
+          '[App Store의 Logseq](https://apps.apple.com/kr/app/logseq/id1601013908) — 버전과 공개일이 표시된 이전 iOS 항목.',
           '[Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — 릴리스 노트와 배포 파일, 2026년 12월 4일.',
           '[Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — 릴리스 노트, 2026년 12월 3일.',
           '[Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdown 사본의 동작 방식.',
