@@ -478,3 +478,25 @@
 - #152 `ko.sources.items.1`: "[Phantasm 공식 웹사이트](https://getphantasm.com) — 기능 목록과 설정 단계. 2026년 11월 13일 확인." -> ko source line (website): re-opened on 18 December, date updated.
 - #153 `ko.sources.items.3`: "[Phantasm 지원 페이지](https://getphantasm.com/support.html) — 설정과 연락처. 2026년 11월 13일 확인." -> ko source line (support page): re-opened on 18 December, date updated.
 - #154 `ko.sources.items.4`: "[GitHub의 Phantasm](https://github.com/benthecarman/phantasm) — README, 커밋, 태그, 파일 목록. 2026" -> ko source line (GitHub repository): re-opened on 18 December, date updated.
+
+## 2026-12-18 (vs origin/main)
+- **Zugriff auf das lokale Netzwerk abgelehnt.** iOS fragt um Erlaubnis, wenn eine App erstmals Geräte im lokalen Netz sucht. Prüfen Sie unter Einstellungen > Datenschutz & Sicherheit > [Lokales Netzwerk](https://support.apple.com/de-de/102229), ob Phantasm eingeschaltet ist.
+- **Von unterwegs verbinden.** Die lokale Ollama-API verlangt [keine Anmeldung](https://docs.ollama.com/api/authentication); geben Sie Port 11434 deshalb nicht am Router ins Internet frei. Beim privaten VPN Tailscale ist der [Personal-Tarif kostenlos](https://tailscale.com/pricing) (geprüft am 18. Dez
+- Welche Alternative zu Phantasm gibt es im deutschen App Store?
+- Am 18. Dezember 2026 lieferte Apples Abfrage für Deutschland und Österreich Einträge für [LM Mini](https://apps.apple.com/de/app/lm-mini/id6751125309), [Enchanted](https://apps.apple.com/de/app/enchanted-developers-only/id6474268307) und [Reins](https://apps.apple.com/de/app/id6739738501), alle als 
+- [Apple-Support: lokales Netzwerk](https://support.apple.com/de-de/102229) — Berechtigung in den Einstellungen.
+- [Ollama-Dokumentation zur Anmeldung](https://docs.ollama.com/api/authentication) — lokale API ohne Authentifizierung.
+- [Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve) und [Tarife](https://tailscale.com/pricing) — HTTPS im eigenen Tailnet, abgerufen am 18. Dezember 2026.
+- [Info.plist der iOS-App](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist) — Ausnahme nur für das lokale Netzwerk.
+- **ローカルネットワークの許可を拒否した。** アプリがローカルネットワーク上の機器を初めて探すとき、iOSが許可を求めます。「設定」＞「プライバシーとセキュリティ」＞[「ローカルネットワーク」](https://support.apple.com/ja-jp/102229)でPhantasmがオンか確認します。
+- **外出先から接続する。** OllamaのローカルAPIには[認証がない](https://docs.ollama.com/api/authentication)ため、ルーターでポート11434をインターネットに開放しないでください。プライベートVPNのTailscaleは[個人向けプランが無料](https://tailscale.com/pricing)で（2026年12月18日確認）、[Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)を使うと自分のtailnet内だけで使えるHTTPSアドレスを用意できます。
+- [Appleサポート：ローカルネットワーク](https://support.apple.com/ja-jp/102229) — 設定の許可項目。
+- [Ollamaの認証ドキュメント](https://docs.ollama.com/api/authentication) — ローカルAPIは認証なし。
+- [Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)と[料金プラン](https://tailscale.com/pricing) — 自分のtailnet内のHTTPS。2026年12月18日確認。
+- [iOSアプリのInfo.plist](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist) — ローカルネットワークのみの例外。
+- **로컬 네트워크 권한을 거부했습니다.** 앱이 로컬 네트워크의 기기를 처음 찾을 때 iOS가 권한을 묻습니다. 설정 > 개인정보 보호 및 보안 > [로컬 네트워크](https://support.apple.com/ko-kr/102229)에서 Phantasm이 켜져 있는지 확인합니다.
+- **집 밖에서 접속하기.** Ollama의 로컬 API에는 [인증이 없으므로](https://docs.ollama.com/api/authentication) 공유기에서 11434 포트를 인터넷에 열지 마십시오. 사설 VPN인 Tailscale은 [개인용 플랜이 무료](https://tailscale.com/pricing)이며(2026년 12월 18일 확인), [Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)로 자신의 tailnet 안에서만 접속되는 HTTPS 주소를 
+- [Apple 지원: 로컬 네트워크](https://support.apple.com/ko-kr/102229) — 설정의 권한 항목.
+- [Ollama 인증 문서](https://docs.ollama.com/api/authentication) — 로컬 API는 인증 없음.
+- [Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)와 [요금제](https://tailscale.com/pricing) — 자신의 tailnet 안의 HTTPS. 2026년 12월 18일 확인.
+- [iOS 앱 Info.plist](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist) — 로컬 네트워크에만 둔 예외.
