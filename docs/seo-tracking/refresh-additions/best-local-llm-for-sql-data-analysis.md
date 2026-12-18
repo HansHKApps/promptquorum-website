@@ -1,0 +1,182 @@
+
+## 2026-12-18 (vs origin/main)
+- <strong>The best local LLM for SQL and data analysis is a coding-tuned model with room for your full schema.</strong> It can write SQL or pandas code that you run.
+- Set Up the Schema Prompt and Context Window
+- Check Generated Queries Before You Trust Them
+- Set Up the Schema Prompt and Context Window
+- <strong>A text-to-SQL prompt works best when it gives the model the real table definitions, not a description from memory.</strong> Send these five things, then reuse them for every question in the session:
+- The database engine and version, for example PostgreSQL, MySQL, SQLite or DuckDB
+- The CREATE TABLE statements, including primary and foreign keys, so joins do not have to be guessed
+- Three to five sample rows per table, with sensitive values replaced by dummy ones
+- Short notes on columns whose names do not explain themselves, such as status codes, units or time zones
+- The question, plus the columns and sort order you expect in the result
+- Check the context length your runtime actually uses. [Ollama\'s documentation](https://docs.ollama.com/context-length) lists defaults of 4k below 24 GiB of VRAM, 32k from 24 to 48 GiB and 256k from 48 GiB, so a large schema can exceed the default on a smaller GPU. You can raise it in the app setting
+- For model candidates, compare [the 14B coding models](/prompt-bites/best-14b-models-coding), [Qwen Coder and DeepSeek Coder](/prompt-bites/qwen-coder-vs-deepseek-coder) or the wider [list of local coding models](/local-llms/best-local-llms-for-coding).
+- Check Generated Queries Before You Trust Them
+- <strong>A query that runs without an error can still return the wrong answer, so check both.</strong> Give the model a read-only connection: SQLite can open a file with [mode=ro in its URI](https://www.sqlite.org/uri.html), and in PostgreSQL you can use a role that is [granted only SELECT](https://w
+- When a query fails, paste the database error message back to the model and ask for a corrected version. Stop after a few attempts and fix the schema notes instead, because repeated failures usually point to missing information in the prompt.
+- Keep a small test set of 10 to 20 questions from your own database with results you have verified, and run it again whenever you change the model, the quantization or the prompt. Public text-to-SQL benchmarks such as [BIRD](https://bird-bench.github.io/) and [Spider 2.0](https://spider2-sql.github.i
+- Which local LLM is best for text-to-SQL?
+- There is no single winner for every schema and database engine. Start with two or three coding-tuned models that fit your memory with room for the context, run the same test questions against your own tables, and keep the one whose results match your verified answers most often.
+- What hardware do I need for local data analysis with an LLM?
+- The model weights and the context both have to fit, ideally in GPU VRAM or in unified memory on a Mac. A larger schema needs a longer context and therefore more memory, so size the hardware for your biggest realistic prompt, not only for the model file.
+- <strong>Das beste lokale LLM für SQL und Daten ist ein Code-Modell, in das Ihr Schema passt.</strong> Es schreibt das SQL, das Sie am PC selbst testen.
+- Schema-Prompt und Kontextfenster richtig einrichten
+- Generierte Abfragen prüfen, bevor Sie ihnen vertrauen
+- Schema-Prompt und Kontextfenster richtig einrichten
+- <strong>Ein Text-to-SQL-Prompt funktioniert am besten, wenn das Modell die echten Tabellendefinitionen erhält und keine Beschreibung aus dem Gedächtnis.</strong> Übergeben Sie diese fünf Angaben und verwenden Sie sie für jede Frage der Sitzung wieder:
+- Datenbank-Engine und Version, zum Beispiel PostgreSQL, MySQL, SQLite oder DuckDB
+- Die CREATE-TABLE-Anweisungen einschließlich Primär- und Fremdschlüsseln, damit Joins nicht erraten werden müssen
+- Drei bis fünf Beispielzeilen pro Tabelle, wobei sensible Werte durch Platzhalter ersetzt sind
+- Kurze Hinweise zu Spalten, deren Namen sich nicht selbst erklären, etwa Statuscodes, Einheiten oder Zeitzonen
+- Die Frage sowie die Spalten und die Sortierung, die Sie im Ergebnis erwarten
+- Prüfen Sie, welche Kontextlänge Ihre Laufzeitumgebung tatsächlich verwendet. Die [Ollama-Dokumentation](https://docs.ollama.com/context-length) nennt als Standard 4k unter 24 GiB VRAM, 32k von 24 bis 48 GiB und 256k ab 48 GiB. Ein großes Schema kann den Standard auf einer kleineren GPU also überschr
+- Als Modellkandidaten eignen sich die [14B-Coding-Modelle](/de/prompt-bites/best-14b-models-coding), [Qwen Coder und DeepSeek Coder](/de/prompt-bites/qwen-coder-vs-deepseek-coder) oder die ausführlichere [Liste lokaler Coding-Modelle](/de/local-llms/best-local-llms-for-coding).
+- Generierte Abfragen prüfen, bevor Sie ihnen vertrauen
+- <strong>Eine Abfrage, die ohne Fehlermeldung läuft, kann trotzdem ein falsches Ergebnis liefern, prüfen Sie also beides.</strong> Geben Sie dem Modell nur eine schreibgeschützte Verbindung: SQLite öffnet eine Datei mit [mode=ro in der URI](https://www.sqlite.org/uri.html), und in PostgreSQL können S
+- Schlägt eine Abfrage fehl, geben Sie dem Modell die Fehlermeldung der Datenbank zurück und bitten um eine korrigierte Version. Brechen Sie nach wenigen Versuchen ab und ergänzen Sie stattdessen die Schema-Hinweise, denn wiederholte Fehler deuten meist auf fehlende Informationen im Prompt hin.
+- Legen Sie einen kleinen Testsatz mit 10 bis 20 Fragen aus Ihrer eigenen Datenbank und geprüften Ergebnissen an und führen Sie ihn erneut aus, sobald Sie Modell, Quantisierung oder Prompt ändern. Öffentliche Text-to-SQL-Benchmarks wie [BIRD](https://bird-bench.github.io/) und [Spider 2.0](https://spi
+- Welches lokale LLM ist am besten für Text-to-SQL?
+- Es gibt keinen Sieger für jedes Schema und jede Datenbank-Engine. Beginnen Sie mit zwei oder drei Coding-Modellen, die samt Kontext in Ihren Speicher passen, stellen Sie ihnen dieselben Testfragen zu Ihren eigenen Tabellen und behalten Sie das Modell, dessen Ergebnisse am häufigsten mit Ihren geprüf
+- Welche Hardware brauche ich für lokale Datenanalyse mit einem LLM?
+- Modellgewichte und Kontext müssen beide Platz finden, idealerweise im VRAM der GPU oder im gemeinsamen Speicher eines Mac. Ein größeres Schema braucht einen längeren Kontext und damit mehr Speicher. Legen Sie die Hardware daher auf Ihren größten realistischen Prompt aus, nicht nur auf die Modelldate
+- Quel LLM local choisir pour l\'analyse de données et le SQL ? Prenez un modèle de code à long contexte et faites-lui écrire du SQL ou du code pandas.
+- <strong>Le meilleur LLM local pour le SQL et les données est un modèle de code qui contient votre schéma.</strong> Il écrit le SQL que vous exécutez.
+- Préparer le prompt de schéma et la fenêtre de contexte
+- Vérifier les requêtes générées avant de s\'y fier
+- Préparer le prompt de schéma et la fenêtre de contexte
+- <strong>Un prompt text-to-SQL fonctionne mieux quand le modèle reçoit les vraies définitions de tables plutôt qu\'une description de mémoire.</strong> Transmettez ces cinq éléments, puis réutilisez-les pour chaque question de la session :
+- Le moteur de base de données et sa version, par exemple PostgreSQL, MySQL, SQLite ou DuckDB
+- Les instructions CREATE TABLE, clés primaires et étrangères comprises, pour que les jointures ne soient pas devinées
+- Trois à cinq lignes d\'exemple par table, en remplaçant les valeurs sensibles par des valeurs fictives
+- De courtes notes sur les colonnes dont le nom ne suffit pas, comme les codes de statut, les unités ou les fuseaux horaires
+- La question, ainsi que les colonnes et le tri attendus dans le résultat
+- Vérifiez la longueur de contexte réellement utilisée par votre moteur d\'exécution. La [documentation d\'Ollama](https://docs.ollama.com/context-length) indique par défaut 4k sous 24 GiB de VRAM, 32k de 24 à 48 GiB et 256k à partir de 48 GiB : un gros schéma peut donc dépasser la valeur par défaut s
+- Pour choisir des modèles candidats, comparez les [modèles de code 14B](/fr/prompt-bites/best-14b-models-coding), [Qwen Coder et DeepSeek Coder](/fr/prompt-bites/qwen-coder-vs-deepseek-coder) ou la [liste plus large des modèles de code locaux](/fr/local-llms/best-local-llms-for-coding).
+- Vérifier les requêtes générées avant de s\'y fier
+- <strong>Une requête qui s\'exécute sans erreur peut quand même renvoyer un résultat faux : vérifiez les deux.</strong> Donnez au modèle une connexion en lecture seule : SQLite peut ouvrir un fichier avec [mode=ro dans son URI](https://www.sqlite.org/uri.html), et sous PostgreSQL vous pouvez utiliser
+- Quand une requête échoue, recopiez le message d\'erreur de la base dans la conversation et demandez une version corrigée. Arrêtez-vous après quelques essais et complétez plutôt les notes de schéma, car des échecs répétés signalent le plus souvent une information absente du prompt.
+- Conservez un petit jeu de 10 à 20 questions issues de votre base, avec des résultats vérifiés, et relancez-le dès que vous changez de modèle, de quantification ou de prompt. Les benchmarks text-to-SQL publics comme [BIRD](https://bird-bench.github.io/) et [Spider 2.0](https://spider2-sql.github.io/)
+- Quel LLM local est le meilleur pour le text-to-SQL ?
+- Aucun modèle ne l\'emporte pour tous les schémas et tous les moteurs. Commencez avec deux ou trois modèles de code qui tiennent dans votre mémoire avec le contexte, posez-leur les mêmes questions de test sur vos propres tables et gardez celui dont les résultats concordent le plus souvent avec vos ré
+- Quel matériel faut-il pour analyser des données en local avec un LLM ?
+- Les poids du modèle et le contexte doivent tous deux tenir, idéalement dans la VRAM du GPU ou dans la mémoire unifiée d\'un Mac. Un schéma plus grand exige un contexte plus long, donc plus de mémoire : dimensionnez le matériel pour votre plus gros prompt réaliste, pas seulement pour le fichier du mo
+- <strong>SQLとデータ分析に向くローカルLLMは、スキーマ全体を読み込めるコーディング特化モデルです。</strong>実行するSQLやpandasのコードを作成できます。
+- <strong>Text-to-SQLでは、記憶を頼りにした説明ではなく、実際のテーブル定義をモデルに渡すと精度が安定します。</strong>次の5点を渡し、同じセッション内の質問で使い回します。
+- データベースエンジンとバージョン（PostgreSQL、MySQL、SQLite、DuckDBなど）
+- 主キーと外部キーを含むCREATE TABLE文（結合条件を推測させないため）
+- テーブルごとに3〜5行のサンプル（機密の値はダミーに置き換えます）
+- ステータスコード、単位、タイムゾーンなど、名前だけでは意味が分からない列の短い説明
+- ランタイムが実際に使うコンテキスト長を確認してください。[Ollamaのドキュメント](https://docs.ollama.com/context-length)によると、既定値はVRAM 24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256kです。そのため、小さめのGPUでは大きなスキーマが既定値を超えることがあります。アプリの設定か環境変数OLLAMA_CONTEXT_LENGTHで増やせます。使用中の値はollama psコマンドのCONTEXT列で確認できます。コンテキストを長くするほどメモリが必要です。詳しくは[ローカルLLMに必要なVRAM](/ja/p
+- 候補モデルは、[14Bのコーディングモデル](/ja/prompt-bites/best-14b-models-coding)、[Qwen CoderとDeepSeek Coderの比較](/ja/prompt-bites/qwen-coder-vs-deepseek-coder)、[ローカル向けコーディングモデル一覧](/ja/local-llms/best-local-llms-for-coding)で比べられます。
+- <strong>エラーなく実行できるクエリでも、結果が誤っていることがあります。両方を確認してください。</strong>モデルには読み取り専用の接続だけを渡します。SQLiteは[URIにmode=roを指定](https://www.sqlite.org/uri.html)してファイルを開けます。PostgreSQLでは、必要なテーブルに対して[SELECT権限だけを付与した](https://www.postgresql.org/docs/current/sql-grant.html)ロールを使えます。
+- クエリが失敗したら、データベースのエラーメッセージをそのままモデルに返して修正を依頼します。数回で直らなければ打ち切り、スキーマの補足を見直してください。失敗が続く場合は、プロンプトに情報が足りないことがほとんどです。
+- 自分のデータベースに関する質問を10〜20件と、確認済みの正解を用意しておき、モデル、量子化、プロンプトを変えるたびに再実行します。[BIRD](https://bird-bench.github.io/)や[Spider 2.0](https://spider2-sql.github.io/)などの公開Text-to-SQLベンチマークは候補の絞り込みに役立ちますが、そのスコアから自分のスキーマでの性能は分かりません。
+- Text-to-SQLに最適なローカルLLMはどれですか？
+- すべてのスキーマとデータベースエンジンで最良といえるモデルはありません。コンテキストを含めてメモリに収まるコーディング特化モデルを2〜3個選び、自分のテーブルに対して同じテスト質問を実行して、確認済みの正解と最も多く一致するモデルを残してください。
+- LLMでローカルにデータ分析するには、どんなハードウェアが必要ですか？
+- モデルの重みとコンテキストの両方が収まる必要があり、GPUのVRAMかMacのユニファイドメモリに載せるのが理想です。スキーマが大きいほど長いコンテキストとメモリが必要になるため、モデルファイルだけでなく、現実的に最も大きいプロンプトを基準に選んでください。
+- <strong>Text-to-SQL提示词应当向模型提供真实的表定义，而不是凭记忆写出的描述。</strong>请提供以下五项内容，并在同一会话的每个问题中重复使用：
+- 数据库引擎及版本，例如PostgreSQL、MySQL、SQLite或DuckDB
+- 包含主键和外键的CREATE TABLE语句，避免模型猜测连接条件
+- 对名称无法自解释的列做简短说明，例如状态码、单位或时区
+- 请确认运行环境实际使用的上下文长度。[Ollama文档](https://docs.ollama.com/context-length)列出的默认值是：显存低于24 GiB为4k，24到48 GiB为32k，48 GiB及以上为256k。因此在较小的GPU上，大型表结构可能超出默认值。可以在应用设置中或通过环境变量OLLAMA_CONTEXT_LENGTH调高，命令ollama ps的CONTEXT列会显示当前值。上下文越长，占用内存越多，参见[本地LLM需要多少显存](/zh/prompt-bites/how-much-vram-for-local-llm)。
+- 挑选候选模型时，可以比较[14B代码模型](/zh/prompt-bites/best-14b-models-coding)、[Qwen Coder与DeepSeek Coder](/zh/prompt-bites/qwen-coder-vs-deepseek-coder)，或查看更完整的[本地代码模型清单](/zh/local-llms/best-local-llms-for-coding)。
+- <strong>能够无错误运行的查询，结果仍然可能是错的，因此两方面都要检查。</strong>只给模型只读连接：SQLite可以[在URI中使用mode=ro](https://www.sqlite.org/uri.html)打开文件；在PostgreSQL中，可以使用对所需表[仅授予SELECT权限](https://www.postgresql.org/docs/current/sql-grant.html)的角色。
+- 查询失败时，把数据库的错误信息原样贴给模型，请它给出修正版本。尝试几次仍不成功就停下来，改为补充表结构说明，因为反复失败通常意味着提示词里缺少信息。
+- 准备一个小型测试集：10到20个来自你自己数据库的问题，并附上经过核实的结果；每次更换模型、量化方式或提示词后重新运行。[BIRD](https://bird-bench.github.io/)和[Spider 2.0](https://spider2-sql.github.io/)等公开的Text-to-SQL基准有助于初步筛选，但分数并不能说明模型在你的表结构上表现如何。
+- 没有一个模型能在所有表结构和数据库引擎上都胜出。先选两三个连同上下文能装进内存的代码专精模型，用同一组测试问题查询你自己的表，保留结果与已核实答案吻合最多的那一个。
+- 模型权重和上下文都要装得下，最好放在GPU显存或Mac的统一内存中。表结构越大，需要的上下文越长，占用的内存也越多，所以应按实际可能出现的最大提示词来选硬件，而不只看模型文件大小。
+- ¿Qué LLM local elegir para SQL y análisis de datos? Usa un modelo de código con contexto largo y haz que escriba SQL o código pandas que ejecutas tú.
+- <strong>El mejor LLM local para SQL y datos es un modelo de código en el que cabe tu esquema.</strong> Él escribe el SQL y tú lo pruebas.
+- Prepara el prompt del esquema y la ventana de contexto
+- Verifica las consultas generadas antes de confiar en ellas
+- Prepara el prompt del esquema y la ventana de contexto
+- <strong>Un prompt de texto a SQL funciona mejor cuando el modelo recibe las definiciones reales de las tablas y no una descripción de memoria.</strong> Envía estos cinco elementos y reutilízalos en cada pregunta de la sesión:
+- El motor de base de datos y su versión, por ejemplo PostgreSQL, MySQL, SQLite o DuckDB
+- Las sentencias CREATE TABLE, con claves primarias y foráneas, para que no tenga que adivinar los joins
+- De tres a cinco filas de ejemplo por tabla, sustituyendo los valores sensibles por datos ficticios
+- Notas breves sobre las columnas cuyo nombre no basta, como códigos de estado, unidades o zonas horarias
+- La pregunta, junto con las columnas y el orden que esperas en el resultado
+- Comprueba qué longitud de contexto usa realmente tu entorno de ejecución. La [documentación de Ollama](https://docs.ollama.com/context-length) indica como valores predeterminados 4k por debajo de 24 GiB de VRAM, 32k de 24 a 48 GiB y 256k a partir de 48 GiB, así que un esquema grande puede superar el
+- Para elegir candidatos, compara los [modelos de código de 14B](/es/prompt-bites/best-14b-models-coding), [Qwen Coder y DeepSeek Coder](/es/prompt-bites/qwen-coder-vs-deepseek-coder) o la [lista más amplia de modelos locales para programar](/es/local-llms/best-local-llms-for-coding).
+- Verifica las consultas generadas antes de confiar en ellas
+- <strong>Una consulta que se ejecuta sin errores puede devolver igualmente un resultado equivocado, así que revisa ambas cosas.</strong> Da al modelo una conexión de solo lectura: SQLite puede abrir un archivo con [mode=ro en su URI](https://www.sqlite.org/uri.html), y en PostgreSQL puedes usar un ro
+- Cuando una consulta falle, pega el mensaje de error de la base de datos y pide al modelo una versión corregida. Detente tras unos pocos intentos y completa las notas del esquema, porque los fallos repetidos suelen indicar que falta información en el prompt.
+- Guarda un pequeño conjunto de 10 a 20 preguntas de tu propia base de datos con resultados verificados y ejecútalo de nuevo cada vez que cambies de modelo, cuantización o prompt. Los benchmarks públicos de texto a SQL como [BIRD](https://bird-bench.github.io/) y [Spider 2.0](https://spider2-sql.githu
+- ¿Qué LLM local es el mejor para texto a SQL?
+- No hay un ganador para todos los esquemas y motores de base de datos. Empieza con dos o tres modelos especializados en código que quepan en tu memoria junto con el contexto, hazles las mismas preguntas de prueba sobre tus tablas y quédate con el que más veces coincida con tus respuestas verificadas.
+- ¿Qué hardware necesito para analizar datos en local con un LLM?
+- Deben caber tanto los pesos del modelo como el contexto, idealmente en la VRAM de la GPU o en la memoria unificada de un Mac. Un esquema mayor necesita un contexto más largo y por tanto más memoria, así que dimensiona el equipo para tu prompt realista más grande y no solo para el archivo del modelo.
+- Qual LLM local escolher para SQL e análise de dados? Use um modelo de código com contexto longo e deixe que ele escreva o SQL ou o pandas que você executa.
+- <strong>O melhor LLM local para SQL e dados é um modelo de código onde caiba o seu schema.</strong> Ele gera o SQL ou pandas que você executa.
+- Monte o prompt do schema e ajuste a janela de contexto
+- Confira as consultas geradas antes de confiar nelas
+- Monte o prompt do schema e ajuste a janela de contexto
+- <strong>Um prompt de texto para SQL funciona melhor quando o modelo recebe as definições reais das tabelas, e não uma descrição de memória.</strong> Envie estes cinco itens e reutilize-os em cada pergunta da sessão:
+- O banco de dados e a versão, por exemplo PostgreSQL, MySQL, SQLite ou DuckDB
+- Os comandos CREATE TABLE, com chaves primárias e estrangeiras, para que os joins não precisem ser adivinhados
+- De três a cinco linhas de exemplo por tabela, trocando valores sensíveis por dados fictícios
+- Observações curtas sobre colunas cujo nome não se explica, como códigos de status, unidades ou fusos horários
+- A pergunta, junto com as colunas e a ordenação esperadas no resultado
+- Verifique qual tamanho de contexto o seu ambiente de execução realmente usa. A [documentação do Ollama](https://docs.ollama.com/context-length) lista como padrão 4k abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB e 256k a partir de 48 GiB, portanto um schema grande pode ultrapassar o padrão em uma GPU 
+- Para escolher candidatos, compare os [modelos de código de 14B](/pt/prompt-bites/best-14b-models-coding), [Qwen Coder e DeepSeek Coder](/pt/prompt-bites/qwen-coder-vs-deepseek-coder) ou a [lista mais ampla de modelos locais para programação](/pt/local-llms/best-local-llms-for-coding).
+- Confira as consultas geradas antes de confiar nelas
+- <strong>Uma consulta que roda sem erro ainda pode trazer o resultado errado, então verifique as duas coisas.</strong> Dê ao modelo uma conexão somente leitura: o SQLite pode abrir um arquivo com [mode=ro na URI](https://www.sqlite.org/uri.html), e no PostgreSQL você pode usar um papel que tenha [ape
+- Quando uma consulta falhar, cole a mensagem de erro do banco de dados e peça ao modelo uma versão corrigida. Pare depois de poucas tentativas e complete as observações do schema, porque falhas repetidas geralmente indicam que falta informação no prompt.
+- Mantenha um pequeno conjunto de 10 a 20 perguntas do seu próprio banco com resultados conferidos e rode tudo de novo sempre que trocar o modelo, a quantização ou o prompt. Benchmarks públicos de texto para SQL, como [BIRD](https://bird-bench.github.io/) e [Spider 2.0](https://spider2-sql.github.io/)
+- Qual LLM local é o melhor para texto para SQL?
+- Não existe um vencedor para todos os schemas e bancos de dados. Comece com dois ou três modelos ajustados para código que caibam na sua memória junto com o contexto, faça as mesmas perguntas de teste sobre as suas tabelas e fique com aquele que mais vezes coincidir com as respostas conferidas.
+- Que hardware preciso para analisar dados localmente com um LLM?
+- Os pesos do modelo e o contexto precisam caber, de preferência na VRAM da GPU ou na memória unificada de um Mac. Um schema maior pede um contexto mais longo e, portanto, mais memória, então dimensione o equipamento para o maior prompt realista e não apenas para o arquivo do modelo.
+- <strong>أفضل نموذج لغوي محلي لـ SQL وتحليل البيانات هو نموذج برمجة يتسع لمخططك كاملاً داخل السياق.</strong> ويكتب شيفرة SQL أو pandas التي تشغّلها بنفسك على جهازك.
+- إعداد موجّه المخطط ونافذة السياق
+- تحقق من الاستعلامات المولَّدة قبل الوثوق بها
+- إعداد موجّه المخطط ونافذة السياق
+- <strong>يعمل موجّه تحويل النص إلى SQL على أفضل وجه عندما يتلقى النموذج تعريفات الجداول الحقيقية لا وصفاً من الذاكرة.</strong> أرسل هذه العناصر الخمسة ثم أعد استخدامها مع كل سؤال في الجلسة:
+- محرك قاعدة البيانات وإصداره، مثل PostgreSQL أو MySQL أو SQLite أو DuckDB
+- عبارات CREATE TABLE متضمنة المفاتيح الأساسية والأجنبية، حتى لا يضطر النموذج إلى تخمين عمليات الربط
+- من ثلاثة إلى خمسة صفوف نموذجية لكل جدول، مع استبدال القيم الحساسة بقيم وهمية
+- ملاحظات قصيرة عن الأعمدة التي لا تشرح أسماؤها معناها، مثل رموز الحالة أو وحدات القياس أو المناطق الزمنية
+- السؤال، مع الأعمدة وترتيب الفرز المتوقع في النتيجة
+- تحقق من طول السياق الذي تستخدمه بيئة التشغيل فعلياً. تذكر [وثائق Ollama](https://docs.ollama.com/context-length) قيماً افتراضية هي 4k عند أقل من 24 GiB من VRAM، و32k من 24 إلى 48 GiB، و256k من 48 GiB فأكثر، لذلك قد يتجاوز المخطط الكبير القيمة الافتراضية على معالج رسومي أصغر. يمكنك رفعها من إعدادات ا
+- لاختيار النماذج المرشحة، قارن [نماذج البرمجة بحجم 14B](/ar/prompt-bites/best-14b-models-coding)، أو [Qwen Coder وDeepSeek Coder](/ar/prompt-bites/qwen-coder-vs-deepseek-coder)، أو [القائمة الأوسع لنماذج البرمجة المحلية](/ar/local-llms/best-local-llms-for-coding).
+- تحقق من الاستعلامات المولَّدة قبل الوثوق بها
+- <strong>قد يعمل الاستعلام دون أي خطأ ويعيد مع ذلك نتيجة خاطئة، لذا تحقق من الأمرين.</strong> امنح النموذج اتصالاً للقراءة فقط: يستطيع SQLite فتح الملف باستخدام [mode=ro في عنوان URI](https://www.sqlite.org/uri.html)، وفي PostgreSQL يمكنك استخدام دور [مُنح صلاحية SELECT فقط](https://www.postgresql.or
+- عندما يفشل استعلام، ألصق رسالة الخطأ الصادرة عن قاعدة البيانات للنموذج واطلب نسخة مصححة. توقف بعد محاولات قليلة وأكمل ملاحظات المخطط بدلاً من ذلك، لأن تكرار الفشل يشير غالباً إلى معلومات ناقصة في الموجّه.
+- احتفظ بمجموعة اختبار صغيرة من 10 إلى 20 سؤالاً من قاعدة بياناتك مع نتائج تحققت منها، وأعد تشغيلها كلما غيّرت النموذج أو التكميم أو الموجّه. تساعد المعايير العامة لتحويل النص إلى SQL مثل [BIRD](https://bird-bench.github.io/) و[Spider 2.0](https://spider2-sql.github.io/) في إعداد قائمة أولية، لكن درجا
+- ما أفضل نموذج محلي لتحويل النص إلى SQL؟
+- لا يوجد نموذج يتفوق مع كل المخططات ومحركات قواعد البيانات. ابدأ بنموذجين أو ثلاثة متخصصة في البرمجة تتسع لها ذاكرتك مع السياق، واطرح عليها أسئلة الاختبار نفسها على جداولك، ثم احتفظ بالنموذج الذي تتطابق نتائجه أكثر مع الإجابات التي تحققت منها.
+- ما العتاد الذي أحتاجه لتحليل البيانات محلياً باستخدام نموذج لغوي؟
+- يجب أن تتسع الذاكرة لأوزان النموذج وللسياق معاً، والأفضل أن تكون ذاكرة VRAM للمعالج الرسومي أو الذاكرة الموحدة في أجهزة Mac. المخطط الأكبر يتطلب سياقاً أطول وبالتالي ذاكرة أكثر، لذا اختر العتاد بناءً على أكبر موجّه واقعي لديك لا على حجم ملف النموذج وحده.
+- <strong>SQL과 데이터 분석에 적합한 로컬 LLM은 전체 스키마를 담을 수 있는 코딩 특화 모델입니다.</strong> 직접 실행할 SQL이나 pandas 코드를 작성합니다.
+- <strong>Text-to-SQL 프롬프트는 기억에 의존한 설명이 아니라 실제 테이블 정의를 모델에 제공할 때 가장 잘 작동합니다.</strong> 다음 다섯 가지를 전달하고 같은 세션의 모든 질문에 다시 사용합니다.
+- 데이터베이스 엔진과 버전(예: PostgreSQL, MySQL, SQLite, DuckDB)
+- 기본 키와 외래 키를 포함한 CREATE TABLE 문(조인 조건을 추측하지 않도록 합니다)
+- 테이블당 3~5개의 샘플 행(민감한 값은 가짜 값으로 바꿉니다)
+- 상태 코드, 단위, 시간대처럼 이름만으로 뜻을 알 수 없는 열에 대한 짧은 설명
+- 실행 환경이 실제로 사용하는 컨텍스트 길이를 확인하십시오. [Ollama 문서](https://docs.ollama.com/context-length)에 따르면 기본값은 VRAM 24 GiB 미만에서 4k, 24~48 GiB에서 32k, 48 GiB 이상에서 256k입니다. 따라서 작은 GPU에서는 큰 스키마가 기본값을 넘을 수 있습니다. 앱 설정이나 OLLAMA_CONTEXT_LENGTH 변수로 늘릴 수 있으며, ollama ps 명령의 CONTEXT 열에 사용 중인 값이 표시됩니다. 컨텍스트가 길수록 메모리가 더 필요합니다. [
+- 후보 모델은 [14B 코딩 모델](/ko/prompt-bites/best-14b-models-coding), [Qwen Coder와 DeepSeek Coder](/ko/prompt-bites/qwen-coder-vs-deepseek-coder), 또는 더 넓은 [로컬 코딩 모델 목록](/ko/local-llms/best-local-llms-for-coding)에서 비교할 수 있습니다.
+- <strong>오류 없이 실행되는 쿼리도 틀린 결과를 반환할 수 있으므로 두 가지를 모두 확인하십시오.</strong> 모델에는 읽기 전용 연결만 제공합니다. SQLite는 [URI에 mode=ro를 지정](https://www.sqlite.org/uri.html)해 파일을 열 수 있고, PostgreSQL에서는 필요한 테이블에 [SELECT 권한만 부여한](https://www.postgresql.org/docs/current/sql-grant.html) 역할을 사용할 수 있습니다.
+- 쿼리가 실패하면 데이터베이스의 오류 메시지를 모델에 붙여 넣고 수정본을 요청하십시오. 몇 번 시도해도 해결되지 않으면 중단하고 스키마 설명을 보완하십시오. 실패가 반복되면 대개 프롬프트에 정보가 빠져 있기 때문입니다.
+- 자신의 데이터베이스에서 뽑은 10~20개의 질문과 검증한 정답으로 작은 테스트 세트를 만들고, 모델, 양자화, 프롬프트를 바꿀 때마다 다시 실행하십시오. [BIRD](https://bird-bench.github.io/)와 [Spider 2.0](https://spider2-sql.github.io/) 같은 공개 Text-to-SQL 벤치마크는 후보를 추리는 데 도움이 되지만, 그 점수로는 모델이 내 스키마를 어떻게 처리하는지 알 수 없습니다.
+- Text-to-SQL에 가장 좋은 로컬 LLM은 무엇입니까?
+- 모든 스키마와 데이터베이스 엔진에서 가장 좋은 모델은 없습니다. 컨텍스트까지 메모리에 들어가는 코딩 특화 모델 두세 개로 시작해 자신의 테이블에 같은 테스트 질문을 실행하고, 검증한 정답과 가장 자주 일치하는 모델을 선택하십시오.
+- LLM으로 로컬에서 데이터를 분석하려면 어떤 하드웨어가 필요합니까?
+- 모델 가중치와 컨텍스트가 모두 들어가야 하며, GPU의 VRAM이나 Mac의 통합 메모리에 올리는 것이 가장 좋습니다. 스키마가 클수록 더 긴 컨텍스트와 더 많은 메모리가 필요하므로, 모델 파일 크기만이 아니라 실제로 가장 큰 프롬프트를 기준으로 하드웨어를 고르십시오.
+
+## 2026-12-18 follow-up: justification for changed or removed lines
+- es, fr, pt metaDescription replaced: documented meta-budget fix (accepted). Old lengths es 162 and pt 176 characters were over the 155 limit; fr 139 was under the 140 minimum.
+- All 9 locales: comparative and reliability claims without a source ("outperform", "consistently", "noticeable in practice", "reliably", truncation "causes more errors") rewritten as hedged statements (risk fix). No topic or fact removed.
+- All 9 locales: the 15-30 tokens per column figure is now explicitly marked as a rough estimate, not a measured value.
+- en, de, fr, ja, zh, es, pt, ar, ko: relocated lead paragraph in "What Matters for SQL Tasks" reduced to its first sentence. Its second sentence is covered by the next paragraph, its third by "Data Analysis Beyond SQL".
+- All 9 locales: FAQ on context window size gained one sentence (send only the tables relevant to the question), from the AR and JA competitor check.
+- All 9 locales: quickAnswerTop question (schema only, never rendered) set to the visible page title so every FAQPage question is visible text (seo:gate B3 fix).
+- en, de, fr, es, pt, ar: CSV FAQ claim that models miscalculate sums is hedged to 'can' (risk fix); fr plural agreement fixed (hallucinés).
+
+## 2026-12-18 independent review fixes
+- zh: the lead had not been updated in the first pass and still carried an unsourced comparative. New short lead; the old first sentence moved to "What Matters for SQL Tasks". This replaces the earlier statement that zh kept its lead.
+- fr, de: lead wording made precise (full schema; de also names pandas code).
+- pt: "esquema" changed to "schema" for consistency. es: Key Takeaways bullet order restored.
+- All 9 locales: SQLite mode=ro sentence now says URI filenames must be enabled.
+- de, fr: first Key Takeaways bullet shortened (same hedged meaning) so it stays above the mobile fold with the longer lead.

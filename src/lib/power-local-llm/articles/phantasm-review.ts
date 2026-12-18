@@ -3,7 +3,8 @@
 // Companion to: reins-review, enchanted-review, lm-mini-review
 // Sources: the App Store listing (apps.apple.com/us/app/phantasm/id6785720059 and the iTunes lookup API), getphantasm.com, getphantasm.com/privacy.html
 // (last updated 2 July 2026), getphantasm.com/support.html and the GitHub repo benthecarman/phantasm (README, root listing, commits, tags), all checked
-// 2026-11-13 — no hands-on testing. The app is free in every storefront, so no per-storefront prices are needed.
+// 2026-11-13; re-checked 2026-12-18 (also the iTunes lookup per storefront: none of 27 EU storefronts or CN list the app; orchestrator/Cargo.toml says MIT) — no hands-on testing.
+// The app is free wherever listed, so no per-storefront prices are needed.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -13,13 +14,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-en.webp",
     "title": "Phantasm Review: Self-Hosted AI Chat App for iPhone",
     "seoTitle": "Phantasm Review: Self-Hosted AI Chat App for iPhone",
-    "intro": "Phantasm is a free iPhone chat app, listed under the developer Benjamin Carman, that connects to an AI backend you run yourself, such as Ollama, vLLM or llama.cpp, and needs no account. It does not run models on the phone: the app is the client, and an optional companion server adds web search and image generation. This review is based on the [App Store listing](https://apps.apple.com/us/app/phantasm/id6785720059), the [website](https://getphantasm.com), the [privacy policy](https://getphantasm.com/privacy.html) and the [GitHub repository](https://github.com/benthecarman/phantasm), checked on 13 November 2026. PromptQuorum has not installed or run it.",
+    "intro": "Phantasm is a free iPhone chat app, listed under the developer Benjamin Carman, that connects to a local AI backend you run yourself, such as Ollama, vLLM or llama.cpp, and needs no account. It does not run models on the phone: the app is the client, and an optional companion server adds web search and image generation. This review is based on the [App Store listing](https://apps.apple.com/us/app/phantasm/id6785720059), the [website](https://getphantasm.com), the [privacy policy](https://getphantasm.com/privacy.html) and the [GitHub repository](https://github.com/benthecarman/phantasm), checked on 18 December 2026. PromptQuorum has not installed or run it.",
     "metaDescription": "Phantasm review: free iPhone chat app for your own Ollama, vLLM or llama.cpp server. The developer says no account or telemetry. Untested by PromptQuorum.",
     "twitterDescription": "Phantasm review: a free iPhone chat client for your own Ollama, vLLM or llama.cpp server, with no account. What the sources confirm and what they do not.",
     "audience": "iPhone owners who run Ollama, vLLM or llama.cpp at home and want to know what Phantasm does, what it costs and which claims the sources leave unconfirmed.",
@@ -41,18 +42,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm (version 1.2 on the App Store, released on 25 July 2026) is a free iPhone chat app that talks to an OpenAI-compatible AI server you run yourself, so the models run on your hardware, not on the phone.** The developer says it has no accounts, no analytics and no telemetry, and every statement here comes from the App Store listing, the website, the privacy policy and the GitHub repository; PromptQuorum has not tested it.",
+    "leadAnswerBlock": "**Phantasm is a free iPhone chat app for your own Ollama, vLLM or llama.cpp server; it runs no model on the phone.** No update since 16 August 2026, and on 18 December 2026 we found no listing in EU or mainland China App Stores. PromptQuorum has not tested it.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Phantasm run AI models on the iPhone?",
-        "answer": "No. According to the developer, the app is a client: it sends your messages to the backend URL you enter, typically a machine on your own network, and only speech transcription runs on the device.",
+        "answer": "No. According to the developer, the app is a client: it sends your messages to the backend URL you enter, typically a machine on your own network; dictation is transcribed on the device.",
         "bullets": [
           "Any OpenAI-compatible server works, including a bare Ollama instance.",
           "An optional orchestrator server adds web search, image generation and research modes.",
           "Several backend profiles cover home network, VPN or tunnel setups.",
           "Photos and files can be attached to a chat, and dictation runs on the device."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -75,6 +76,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "How to Get Started",
         "anchor": "getting-started"
+      },
+      {
+        "label": "Connection Problems and Fixes",
+        "anchor": "connection-problems"
       },
       {
         "label": "Features Confirmed by the Sources",
@@ -129,16 +134,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: App Store version 1.2 is dated 25 July 2026, and the last repository commit, a build bump to 1.3, is dated 16 August 2026; the App Store did not list 1.3 on 13 November 2026.",
+          "Maintenance: no update since 16 August 2026, the date of the last repository commit (a build bump to 1.3); App Store version 1.2 is dated 25 July 2026. It may be unmaintained, so check before you rely on it.",
           "Cost: free download; the repository README calls accounts, billing and cloud sync a deferred premium layer.",
           "Platform: iPhone with iOS 18 or later; the listing also shows Mac and Apple Vision requirements but says the app is designed for iPhone.",
-          "Source: the website and privacy policy call the app and server open source, but the repository showed no licence file when checked.",
-          "Maker: Benjamin Carman is the App Store seller, and the first release was on 8 July 2026."
+          "Source: the website calls the app and server open source. The repository showed no licence file on 18 December 2026; only the orchestrator’s Cargo.toml declares MIT.",
+          "Maker: Benjamin Carman is the App Store seller, and the first release was on 8 July 2026.",
+          "Availability: on 18 December 2026 the App Store lookup found Phantasm in the US, UK and Japan, among others, but not in Germany, France, Spain or mainland China."
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "Maintenance warning: no update since 16 August 2026 (last repository commit). The project may be unmaintained, so check the repository before relying on it."
+          },
+          {
             "type": "note",
-            "text": "This review is based on the App Store listing, the website, the privacy policy, the support page and the GitHub repository, checked on 13 November 2026. PromptQuorum has not installed, run or benchmarked the app or the orchestrator, so speed, answer quality and setup effort are not assessed."
+            "text": "This review is based on the App Store listing, the website, the privacy policy, the support page and the GitHub repository, checked on 18 December 2026. PromptQuorum has not installed, run or benchmarked the app or the orchestrator, so speed, answer quality and setup effort are not assessed."
           }
         ]
       },
@@ -182,7 +192,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm), no licence file"
           }
         ],
-        "note": "Version reviewed: 1.2, released on 25 July 2026 per the App Store; the app is 19.1 MB. The app has no built-in model, so you also need a server to chat with. The listing shows the price as free and names no in-app purchases."
+        "note": "Version reviewed: 1.2, released on 25 July 2026 per the App Store; the app is 19.1 MB. The app has no built-in model, so you also need a server to chat with. The listing shows the price as free and names no in-app purchases.",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Not in every country’s App Store: on 18 December 2026 Apple’s public lookup returned no listing in any of the 27 European Union storefronts we checked, including Germany, France and Spain, or in mainland China. It did return one for the United States, United Kingdom, Switzerland, Japan, South Korea, Brazil and Saudi Arabia. The sources state no reason."
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -244,6 +260,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "Connection Problems and Fixes",
+        "content": [
+          "**Most first-run problems come down to whether the iPhone can reach the server.** The first three points follow the developer’s support page, the fourth the Ollama FAQ."
+        ],
+        "items": [
+          "**Cannot connect.** Check that the phone can reach the server’s address, for example on the same Wi-Fi network, and that the URL includes the right port.",
+          "**Model list is empty.** Check the token, and that Ollama has at least one model downloaded.",
+          "**No web search or image buttons.** They appear only when the app points at the orchestrator and it offers those functions; a bare Ollama server gives plain chat.",
+          "**Ollama on another computer.** By default Ollama listens only on 127.0.0.1, port 11434. To accept connections from the phone, set OLLAMA_HOST to 0.0.0.0:11434 and restart Ollama, as the [Ollama FAQ](https://docs.ollama.com/faq) describes."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Opening Ollama to your network lets other devices on that network reach it, so do this only on a network you trust. PromptQuorum has not run these steps with Phantasm."
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
@@ -288,9 +323,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Performance.** Speed, battery use and behaviour in very long chats are untested.",
           "**Orchestrator.** Web search, ComfyUI image generation and the tool loop were not run; the README calls the project an MVP build.",
-          "**Licence.** The site calls the app and server open source, but the repository showed no licence file on 13 November 2026, so the terms for reuse are not stated.",
+          "**Licence.** The site calls the app and server open source, but the repository showed no licence file on 18 December 2026. The orchestrator’s Cargo.toml declares MIT; nothing states terms for the iOS app.",
           "**Other devices.** The listing shows Mac and Apple Vision requirements yet says the app is designed for iPhone; iPad and Mac support is not described.",
-          "**Latest build.** The repository holds a version 1.3 build bump from 16 August 2026 that the App Store listing did not show on 13 November 2026."
+          "**Latest build.** The repository holds a version 1.3 build bump from 16 August 2026 that the App Store listing still did not show on 18 December 2026."
         ]
       },
       "vsAlternatives": {
@@ -331,7 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Does Phantasm work without a server?",
-            "a": "No. The App Store listing says it requires an OpenAI-compatible server that you provide, for example Ollama on your own machine; the privacy policy says only speech transcription runs on the phone."
+            "a": "No. The App Store listing says it requires an OpenAI-compatible server that you provide, for example Ollama on your own machine; the privacy policy says messages go only to the backend URL you enter."
           },
           {
             "q": "Can I use Phantasm away from home?",
@@ -344,23 +379,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Can I use Phantasm with Siri?",
             "a": "The listing says you can ask Phantasm from Siri and Shortcuts; how deep that integration goes is not described."
+          },
+          {
+            "q": "Is Phantasm available in every App Store country?",
+            "a": "No. On 18 December 2026 Apple’s public lookup found it in the United States, United Kingdom, Switzerland, Japan, South Korea, Brazil and Saudi Arabia, but in none of the 27 EU storefronts we checked and not in mainland China. The sources give no reason, and this can change, so check your own store."
+          },
+          {
+            "q": "Why can’t Phantasm connect to my Ollama server?",
+            "a": "Ollama listens only on 127.0.0.1, port 11434, by default, so a phone cannot reach it until you set OLLAMA_HOST, for example to 0.0.0.0:11434. Also check that phone and computer are on the same network or VPN and that the URL includes the port. Do this only on a network you trust."
+          },
+          {
+            "q": "Is there an iPad version of Phantasm?",
+            "a": "The App Store page says “Only for iPhone” and “Designed for iPhone”. The sources describe no dedicated iPad interface."
+          },
+          {
+            "q": "Does Phantasm cost anything?",
+            "a": "The App Store lists it as free and names no in-app purchases. The README calls accounts, billing and cloud sync a deferred premium layer, so this could change. The server and models run on your own hardware."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Phantasm is a young project with recent commits that gives an iPhone a free, account-free way to reach a home Ollama, vLLM or llama.cpp server, and its privacy policy declares no data collection. Against that, it is only a client, it needs a server you run, its repository showed no licence file on 13 November 2026 although the site calls it open source, and its newest repository build was not on the App Store when checked. It suits people who already host models and want a native front end; anyone who needs audited privacy claims should treat the policy as a declaration, not proof."
+        "content": "Phantasm gives an iPhone a free, account-free way to reach a home Ollama, vLLM or llama.cpp server, and its privacy policy declares no data collection. Against that, it has had no update since 16 August 2026 and may be unmaintained, so check before you rely on it. It is only a client that needs a server you run, its repository showed no licence file on 18 December 2026 although the site calls it open source, and we found no listing in EU or mainland China storefronts. It suits people who already host models and can get it from their App Store; anyone who needs audited privacy claims should treat the policy as a declaration, not proof."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Phantasm on the App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — description, version history, requirements and privacy label, checked 13 November 2026.",
-          "[Phantasm website](https://getphantasm.com) — feature list and setup steps, checked 13 November 2026.",
+          "[Phantasm on the App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — description, version history, requirements and privacy label, checked 18 December 2026.",
+          "[Phantasm website](https://getphantasm.com) — feature list and setup steps, checked 18 December 2026.",
           "[Phantasm privacy policy](https://getphantasm.com/privacy.html) — data flow, storage and on-device transcription, last updated 2 July 2026.",
-          "[Phantasm support page](https://getphantasm.com/support.html) — setup and contact information, checked 13 November 2026.",
-          "[Phantasm on GitHub](https://github.com/benthecarman/phantasm) — README, commits, tags and file listing, checked 13 November 2026."
+          "[Phantasm support page](https://getphantasm.com/support.html) — setup and contact information, checked 18 December 2026.",
+          "[Phantasm on GitHub](https://github.com/benthecarman/phantasm) — README, commits, tags and file listing, checked 18 December 2026.",
+          "[Apple iTunes lookup, German storefront](https://itunes.apple.com/lookup?id=6785720059&country=de) — storefront availability, repeated for other countries, checked 18 December 2026.",
+          "[Orchestrator Cargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — package version and declared licence, checked 18 December 2026.",
+          "[Ollama FAQ](https://docs.ollama.com/faq) — default address, port and OLLAMA_HOST, checked 18 December 2026."
         ]
       },
       "relatedReading": {
@@ -374,92 +428,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools."
         ]
       }
-    },
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Phantasm Review: Self-Hosted AI Chat App for iPhone",
-      "description": "Phantasm review: a free iPhone chat app for self-hosted Ollama, vLLM and llama.cpp servers with an optional orchestrator server. Requirements, privacy and what the sources leave unconfirmed.",
-      "url": "https://www.promptquorum.com/power-local-llm/phantasm-review",
-      "inLanguage": "en",
-      "datePublished": "2026-11-13",
-      "dateModified": "2026-11-13",
-      "author": {
-        "@type": "Person",
-        "name": "Hans Kuepper",
-        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "PromptQuorum",
-        "url": "https://www.promptquorum.com"
-      },
-      "educationalLevel": "Beginner",
-      "proficiencyLevel": "Beginner",
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "iPhone users evaluating a chat client for a self-hosted AI server"
-      },
-      "about": [
-        {
-          "@type": "Thing",
-          "name": "Phantasm"
-        },
-        {
-          "@type": "Thing",
-          "name": "Ollama"
-        },
-        {
-          "@type": "Thing",
-          "name": "Self-hosted AI"
-        },
-        {
-          "@type": "Thing",
-          "name": "iOS apps"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.promptquorum.com/power-local-llm/phantasm-review"
-      }
-    },
-    "breadcrumbSchema": {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.promptquorum.com"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Power Local LLM",
-          "item": "https://www.promptquorum.com/power-local-llm"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Phantasm Review",
-          "item": "https://www.promptquorum.com/power-local-llm/phantasm-review"
-        }
-      ]
     }
   },
   de: {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-de.webp",
     "title": "Phantasm-Rezension: Self-Hosted-KI-Chat-App für das iPhone",
     "seoTitle": "Phantasm-Rezension: Self-Hosted-KI-Chat-App fürs iPhone",
-    "intro": "Phantasm ist eine kostenlose iPhone-Chat-App, die unter dem Entwickler Benjamin Carman geführt wird, sich mit einem KI-Backend verbindet, das Sie selbst betreiben (etwa Ollama, vLLM oder llama.cpp), und kein Konto verlangt. Modelle laufen nicht auf dem Telefon: Die App ist der Client, und ein optionaler Begleitserver ergänzt Websuche und Bildgenerierung. Diese Rezension stützt sich auf den [App-Store-Eintrag](https://apps.apple.com/us/app/phantasm/id6785720059), die [Website](https://getphantasm.com), die [Datenschutzerklärung](https://getphantasm.com/privacy.html) und das [GitHub-Repository](https://github.com/benthecarman/phantasm), geprüft am 13. November 2026. PromptQuorum hat die App weder installiert noch ausgeführt.",
-    "metaDescription": "Phantasm-Rezension: kostenlose iPhone-Chat-App für Ihren Ollama-, vLLM- oder llama.cpp-Server. Laut Entwickler ohne Konto und Telemetrie. Ungetestet.",
+    "intro": "Phantasm ist eine kostenlose iPhone-Chat-App, die unter dem Entwickler Benjamin Carman geführt wird, sich mit einem lokalen KI-Backend verbindet, das Sie selbst betreiben (etwa Ollama, vLLM oder llama.cpp), und kein Konto verlangt. Modelle laufen nicht auf dem Telefon: Die App ist der Client, und ein optionaler Begleitserver ergänzt Websuche und Bildgenerierung. Diese Rezension stützt sich auf den [App-Store-Eintrag](https://apps.apple.com/us/app/phantasm/id6785720059), die [Website](https://getphantasm.com), die [Datenschutzerklärung](https://getphantasm.com/privacy.html) und das [GitHub-Repository](https://github.com/benthecarman/phantasm), geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch ausgeführt.",
+    "metaDescription": "Phantasm-Rezension: iPhone-Chat-App für eigene Ollama-, vLLM- und llama.cpp-Server. Am 18.12.2026 nicht im deutschen App Store gelistet. Ungetestet.",
     "twitterDescription": "Phantasm-Rezension: ein kostenloser iPhone-Chat-Client für Ihren eigenen Ollama-, vLLM- oder llama.cpp-Server, ohne Konto. Was die Quellen bestätigen und was nicht.",
     "audience": "iPhone-Nutzer, die Ollama, vLLM oder llama.cpp zu Hause betreiben und wissen möchten, was Phantasm kann, was es kostet und welche Aussagen die Quellen offenlassen.",
     "readTime": "6 Min. Lesezeit",
@@ -480,18 +462,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm (Version 1.2 im App Store, veröffentlicht am 25. Juli 2026) ist eine kostenlose iPhone-Chat-App, die mit einem OpenAI-kompatiblen KI-Server spricht, den Sie selbst betreiben – die Modelle laufen also auf Ihrer Hardware, nicht auf dem Telefon.** Laut Entwickler gibt es keine Konten, keine Analyse- und keine Telemetriedaten; jede Aussage hier stammt aus dem App-Store-Eintrag, der Website, der Datenschutzerklärung und dem GitHub-Repository, und PromptQuorum hat die App nicht getestet.",
+    "leadAnswerBlock": "**Phantasm ist eine kostenlose iPhone-Chat-App für Ihren eigenen Ollama-, vLLM- oder llama.cpp-Server; auf dem Telefon läuft kein Modell.** Seit dem 16. August 2026 gab es kein Update, und am 18. Dezember 2026 war sie nicht im deutschen App Store gelistet. PromptQuorum hat sie nicht getestet.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt Phantasm KI-Modelle auf dem iPhone aus?",
-        "answer": "Nein. Laut Entwickler ist die App ein Client: Sie sendet Ihre Nachrichten an die eingegebene Backend-URL, in der Regel ein Rechner in Ihrem eigenen Netzwerk; nur die Spracherkennung läuft auf dem Gerät.",
+        "answer": "Nein. Laut Entwickler ist die App ein Client: Sie sendet Ihre Nachrichten an die eingegebene Backend-URL, in der Regel ein Rechner in Ihrem eigenen Netzwerk; Diktate werden auf dem Gerät transkribiert.",
         "bullets": [
           "Jeder OpenAI-kompatible Server funktioniert, auch eine einfache Ollama-Instanz.",
           "Ein optionaler Orchestrator-Server ergänzt Websuche, Bildgenerierung und Recherchemodi.",
           "Mehrere Backend-Profile decken Heimnetz-, VPN- und Tunnel-Setups ab.",
           "Fotos und Dateien lassen sich an einen Chat anhängen, das Diktieren läuft auf dem Gerät."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -514,6 +496,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "So legen Sie los",
         "anchor": "getting-started"
+      },
+      {
+        "label": "Verbindungsprobleme und Lösungen",
+        "anchor": "connection-problems"
       },
       {
         "label": "Von den Quellen bestätigte Funktionen",
@@ -568,16 +554,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Die App-Store-Version 1.2 stammt vom 25. Juli 2026, der letzte Repository-Commit, ein Build-Hochzählen auf 1.3, vom 16. August 2026; der App Store führte 1.3 am 13. November 2026 nicht auf.",
+          "Pflege: seit dem 16. August 2026 kein Update – das ist der letzte Repository-Commit (Build-Hochzählen auf 1.3); die App-Store-Version 1.2 stammt vom 25. Juli 2026. Das Projekt wird womöglich nicht mehr gepflegt: Prüfen Sie das, bevor Sie sich darauf verlassen.",
           "Kosten: kostenloser Download; die README des Repositorys nennt Konten, Abrechnung und Cloud-Sync eine zurückgestellte Premium-Ebene.",
           "Plattform: iPhone mit iOS 18 oder neuer; der Eintrag zeigt auch Anforderungen für Mac und Apple Vision, nennt die App aber für das iPhone konzipiert.",
-          "Quellcode: Website und Datenschutzerklärung nennen App und Server Open Source, doch das Repository zeigte bei der Prüfung keine Lizenzdatei.",
-          "Anbieter: Benjamin Carman ist der Verkäufer im App Store, die erste Version erschien am 8. Juli 2026."
+          "Quellcode: Die Website nennt App und Server Open Source. Das Repository zeigte am 18. Dezember 2026 keine Lizenzdatei; nur die Cargo.toml des Orchestrators gibt MIT an.",
+          "Anbieter: Benjamin Carman ist der Verkäufer im App Store, die erste Version erschien am 8. Juli 2026.",
+          "Verfügbarkeit: Am 18. Dezember 2026 fand die App-Store-Abfrage Phantasm unter anderem in den USA, in der Schweiz und in Japan, nicht aber in Deutschland, Österreich, Frankreich oder Festlandchina."
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "Wartungswarnung: seit dem 16. August 2026 kein Update (letzter Repository-Commit). Das Projekt wird möglicherweise nicht mehr gepflegt – prüfen Sie das Repository, bevor Sie sich darauf verlassen."
+          },
+          {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf den App-Store-Eintrag, die Website, die Datenschutzerklärung, die Support-Seite und das GitHub-Repository, geprüft am 13. November 2026. PromptQuorum hat die App und den Orchestrator weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Antwortqualität und Einrichtungsaufwand sind daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf den App-Store-Eintrag, die Website, die Datenschutzerklärung, die Support-Seite und das GitHub-Repository, geprüft am 18. Dezember 2026. PromptQuorum hat die App und den Orchestrator weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Antwortqualität und Einrichtungsaufwand sind daher nicht bewertet."
           }
         ]
       },
@@ -593,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Bezugsquellen",
         "content": [
-          "**Phantasm ist ein kostenloser App-Store-Download für das iPhone; die Quellen nennen keine Android-, Windows- oder Web-Version.**"
+          "**Phantasm ist für das iPhone dort, wo die App gelistet ist, kostenlos im App Store erhältlich; die Quellen nennen keine Android-, Windows- oder Web-Version.**"
         ],
         "columns": [
           "Option",
@@ -602,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "iPhone",
-            "So erhalten Sie es": "[Phantasm im App Store](https://apps.apple.com/us/app/phantasm/id6785720059), kostenloser Download"
+            "So erhalten Sie es": "[Phantasm im App Store](https://apps.apple.com/us/app/phantasm/id6785720059), kostenlos, wo gelistet"
           },
           {
             "Option": "Website",
@@ -621,7 +612,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So erhalten Sie es": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm), keine Lizenzdatei"
           }
         ],
-        "note": "Geprüfte Version: 1.2, laut App Store am 25. Juli 2026 veröffentlicht; die App ist 19,1 MB groß. Die App enthält kein Modell, Sie benötigen also zusätzlich einen Server zum Chatten. Der Eintrag zeigt den Preis als kostenlos und nennt keine In-App-Käufe."
+        "note": "Geprüfte Version: 1.2, laut App Store am 25. Juli 2026 veröffentlicht; die App ist 19,1 MB groß. Die App enthält kein Modell, Sie benötigen also zusätzlich einen Server zum Chatten. Der Eintrag zeigt den Preis als kostenlos und nennt keine In-App-Käufe.",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Nicht in jedem App Store: Am 18. Dezember 2026 lieferte Apples öffentliche Abfrage in keinem der 27 geprüften EU-Stores einen Eintrag, auch nicht in Deutschland und Österreich, und auch nicht in Festlandchina. Für die USA, Großbritannien, die Schweiz, Japan, Südkorea, Brasilien und Saudi-Arabien gab es einen. Die Quellen nennen keinen Grund."
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -683,6 +680,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "Verbindungsprobleme und Lösungen",
+        "content": [
+          "**Die meisten Probleme beim ersten Start hängen davon ab, ob das iPhone den Server erreicht.** Die ersten drei Punkte folgen der Support-Seite des Entwicklers, der vierte der Ollama-FAQ."
+        ],
+        "items": [
+          "**Keine Verbindung.** Prüfen Sie, ob das Telefon die Server-Adresse erreicht, etwa im selben WLAN, und ob die URL den richtigen Port enthält.",
+          "**Leere Modellliste.** Prüfen Sie das Token und ob in Ollama mindestens ein Modell heruntergeladen ist.",
+          "**Keine Schaltflächen für Websuche oder Bilder.** Sie erscheinen nur, wenn die App auf den Orchestrator zeigt und dieser die Funktionen anbietet; ein reiner Ollama-Server liefert nur Chat.",
+          "**Ollama auf einem anderen Rechner.** Standardmäßig lauscht Ollama nur auf 127.0.0.1, Port 11434. Damit das Telefon sich verbinden kann, setzen Sie OLLAMA_HOST auf 0.0.0.0:11434 und starten Ollama neu, wie es die [Ollama-FAQ](https://docs.ollama.com/faq) beschreibt."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Wenn Sie Ollama für Ihr Netzwerk öffnen, können andere Geräte darin darauf zugreifen; tun Sie das nur in einem Netzwerk, dem Sie vertrauen. PromptQuorum hat diese Schritte nicht mit Phantasm ausgeführt."
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Von den Quellen bestätigte Funktionen",
@@ -727,9 +743,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Leistung.** Geschwindigkeit, Akkuverbrauch und Verhalten in sehr langen Chats sind ungetestet.",
           "**Orchestrator.** Websuche, Bildgenerierung über ComfyUI und die Werkzeugschleife wurden nicht ausgeführt; die README nennt das Projekt einen MVP-Stand.",
-          "**Lizenz.** Die Website nennt App und Server Open Source, doch das Repository zeigte am 13. November 2026 keine Lizenzdatei; die Bedingungen für eine Weiterverwendung sind daher nicht angegeben.",
+          "**Lizenz.** Die Website nennt App und Server Open Source, doch das Repository zeigte am 18. Dezember 2026 keine Lizenzdatei. Die Cargo.toml des Orchestrators gibt MIT an; für die iOS-App sind keine Bedingungen genannt.",
           "**Andere Geräte.** Der Eintrag zeigt Anforderungen für Mac und Apple Vision, nennt die App aber für das iPhone konzipiert; Unterstützung für iPad und Mac wird nicht beschrieben.",
-          "**Neuester Build.** Das Repository enthält ein Build-Hochzählen auf Version 1.3 vom 16. August 2026, das der App-Store-Eintrag am 13. November 2026 nicht zeigte."
+          "**Neuester Build.** Das Repository enthält ein Build-Hochzählen auf Version 1.3 vom 16. August 2026, das der App-Store-Eintrag auch am 18. Dezember 2026 nicht zeigte."
         ]
       },
       "vsAlternatives": {
@@ -770,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Funktioniert Phantasm ohne Server?",
-            "a": "Nein. Laut App-Store-Eintrag benötigt die App einen OpenAI-kompatiblen Server, den Sie bereitstellen, zum Beispiel Ollama auf Ihrem eigenen Rechner; laut Datenschutzerklärung läuft nur die Spracherkennung auf dem Telefon."
+            "a": "Nein. Laut App-Store-Eintrag benötigt die App einen OpenAI-kompatiblen Server, den Sie bereitstellen, zum Beispiel Ollama auf Ihrem eigenen Rechner; laut Datenschutzerklärung gehen Nachrichten nur an die von Ihnen eingegebene Backend-URL."
           },
           {
             "q": "Kann ich Phantasm unterwegs nutzen?",
@@ -783,23 +799,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Kann ich Phantasm mit Siri nutzen?",
             "a": "Laut Eintrag können Sie Phantasm über Siri und Kurzbefehle ansprechen; wie tief diese Integration geht, wird nicht beschrieben."
+          },
+          {
+            "q": "Gibt es Phantasm im deutschen App Store?",
+            "a": "Am 18. Dezember 2026 nicht: Apples öffentliche Abfrage fand die App in keinem der 27 geprüften EU-Stores und nicht in Festlandchina, wohl aber in den USA, Großbritannien, der Schweiz, Japan, Südkorea, Brasilien und Saudi-Arabien. Ein Grund wird nicht genannt, und das kann sich ändern."
+          },
+          {
+            "q": "Warum verbindet sich Phantasm nicht mit meinem Ollama-Server?",
+            "a": "Ollama lauscht standardmäßig nur auf 127.0.0.1, Port 11434. Ein Telefon erreicht es erst, wenn Sie OLLAMA_HOST setzen, zum Beispiel auf 0.0.0.0:11434. Prüfen Sie auch, ob Telefon und Rechner im selben Netz oder VPN sind und die URL den Port enthält. Tun Sie das nur in einem vertrauenswürdigen Netzwerk."
+          },
+          {
+            "q": "Gibt es eine iPad-Version von Phantasm?",
+            "a": "Die App-Store-Seite (englisch) sagt „Only for iPhone“ und „Designed for iPhone“. Eine eigene iPad-Oberfläche beschreiben die Quellen nicht."
+          },
+          {
+            "q": "Kostet Phantasm etwas?",
+            "a": "Der App Store führt die App als kostenlos und nennt keine In-App-Käufe. Die README bezeichnet Konten, Abrechnung und Cloud-Sync als zurückgestellte Premium-Ebene, das kann sich also ändern. Server und Modelle laufen auf Ihrer eigenen Hardware."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Phantasm ist ein junges Projekt mit aktuellen Commits, das dem iPhone einen kostenlosen, kontofreien Zugang zu einem Ollama-, vLLM- oder llama.cpp-Server zu Hause gibt; die Datenschutzerklärung erklärt, keine Daten zu erfassen. Dagegen ist es nur ein Client, setzt einen selbst betriebenen Server voraus, sein Repository zeigte am 13. November 2026 keine Lizenzdatei, obwohl die Website es Open Source nennt, und der neueste Repository-Build war bei der Prüfung nicht im App Store. Die App passt zu Menschen, die bereits Modelle hosten und eine native Oberfläche wollen; wer geprüfte Datenschutzzusagen braucht, sollte die Erklärung als Angabe und nicht als Beleg lesen."
+        "content": "Phantasm gibt dem iPhone einen kostenlosen, kontofreien Zugang zu einem Ollama-, vLLM- oder llama.cpp-Server zu Hause; die Datenschutzerklärung erklärt, keine Daten zu erfassen. Dagegen gab es seit dem 16. August 2026 kein Update, das Projekt wird womöglich nicht mehr gepflegt – prüfen Sie das, bevor Sie sich darauf verlassen. Die App ist nur ein Client und braucht einen selbst betriebenen Server, das Repository zeigte am 18. Dezember 2026 keine Lizenzdatei, obwohl die Website es Open Source nennt, und in den EU-Stores sowie in Festlandchina fanden wir keinen Eintrag. Sie passt zu Menschen, die bereits Modelle hosten und die App in ihrem App Store bekommen; wer geprüfte Datenschutzzusagen braucht, sollte die Erklärung als Angabe und nicht als Beleg lesen."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Phantasm im App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — Beschreibung, Versionsverlauf, Anforderungen und Datenschutzlabel, geprüft am 13. November 2026.",
-          "[Phantasm-Website](https://getphantasm.com) — Funktionsliste und Einrichtungsschritte, geprüft am 13. November 2026.",
+          "[Phantasm im App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — Beschreibung, Versionsverlauf, Anforderungen und Datenschutzlabel, geprüft am 18. Dezember 2026.",
+          "[Phantasm-Website](https://getphantasm.com) — Funktionsliste und Einrichtungsschritte, geprüft am 18. Dezember 2026.",
           "[Phantasm-Datenschutzerklärung](https://getphantasm.com/privacy.html) — Datenfluss, Speicherung und Spracherkennung auf dem Gerät, zuletzt aktualisiert am 2. Juli 2026.",
-          "[Phantasm-Support-Seite](https://getphantasm.com/support.html) — Einrichtung und Kontaktdaten, geprüft am 13. November 2026.",
-          "[Phantasm auf GitHub](https://github.com/benthecarman/phantasm) — README, Commits, Tags und Dateiliste, geprüft am 13. November 2026."
+          "[Phantasm-Support-Seite](https://getphantasm.com/support.html) — Einrichtung und Kontaktdaten, geprüft am 18. Dezember 2026.",
+          "[Phantasm auf GitHub](https://github.com/benthecarman/phantasm) — README, Commits, Tags und Dateiliste, geprüft am 18. Dezember 2026.",
+          "[Apple-iTunes-Abfrage, deutscher Store](https://itunes.apple.com/lookup?id=6785720059&country=de) — Verfügbarkeit je Store, für andere Länder wiederholt, geprüft am 18. Dezember 2026.",
+          "[Cargo.toml des Orchestrators](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — Paketversion und angegebene Lizenz, geprüft am 18. Dezember 2026.",
+          "[Ollama-FAQ](https://docs.ollama.com/faq) — Standardadresse, Port und OLLAMA_HOST, geprüft am 18. Dezember 2026."
         ]
       },
       "relatedReading": {
@@ -819,14 +854,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-es.webp",
     "title": "Reseña de Phantasm: app de chat con IA autoalojada para iPhone",
     "seoTitle": "Reseña de Phantasm: chat de IA autoalojada para iPhone",
-    "intro": "Phantasm es una app de chat gratuita para iPhone, publicada bajo el desarrollador Benjamin Carman, que se conecta a un backend de IA que tú mismo ejecutas, como Ollama, vLLM o llama.cpp, y no pide cuenta. No ejecuta modelos en el teléfono: la app es el cliente, y un servidor complementario opcional añade búsqueda web y generación de imágenes. Esta reseña se basa en la [ficha de la App Store](https://apps.apple.com/us/app/phantasm/id6785720059), el [sitio web](https://getphantasm.com), la [política de privacidad](https://getphantasm.com/privacy.html) y el [repositorio de GitHub](https://github.com/benthecarman/phantasm), consultados el 13 de noviembre de 2026. PromptQuorum no la ha instalado ni ejecutado.",
-    "metaDescription": "Reseña de Phantasm: app de chat gratuita para iPhone y tu servidor Ollama, vLLM o llama.cpp. Según el desarrollador, sin cuenta ni telemetría. Sin probar.",
+    "intro": "Phantasm es una app de chat gratuita para iPhone, publicada bajo el desarrollador Benjamin Carman, que se conecta a un backend de IA local que tú mismo ejecutas, como Ollama, vLLM o llama.cpp, y no pide cuenta. No ejecuta modelos en el teléfono: la app es el cliente, y un servidor complementario opcional añade búsqueda web y generación de imágenes. Esta reseña se basa en la [ficha de la App Store](https://apps.apple.com/us/app/phantasm/id6785720059), el [sitio web](https://getphantasm.com), la [política de privacidad](https://getphantasm.com/privacy.html) y el [repositorio de GitHub](https://github.com/benthecarman/phantasm), consultados el 18 de diciembre de 2026. PromptQuorum no la ha instalado ni ejecutado.",
+    "metaDescription": "Reseña de Phantasm: app de iPhone para tu servidor Ollama, vLLM o llama.cpp. El 18/12/2026 no figuraba en la App Store de España. Sin probar.",
     "twitterDescription": "Reseña de Phantasm: un cliente de chat gratuito para iPhone que se conecta a tu propio servidor Ollama, vLLM o llama.cpp, sin cuenta. Qué confirman las fuentes y qué no.",
     "audience": "Propietarios de iPhone que ejecutan Ollama, vLLM o llama.cpp en casa y quieren saber qué hace Phantasm, cuánto cuesta y qué afirmaciones dejan sin confirmar las fuentes.",
     "readTime": "6 min de lectura",
@@ -847,18 +882,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm (versión 1.2 en la App Store, publicada el 25 de julio de 2026) es una app de chat gratuita para iPhone que habla con un servidor de IA compatible con OpenAI que tú mismo ejecutas, así que los modelos corren en tu hardware, no en el teléfono.** El desarrollador afirma que no hay cuentas, análisis ni telemetría; cada dato de esta reseña procede de la ficha de la App Store, el sitio web, la política de privacidad y el repositorio de GitHub, y PromptQuorum no la ha probado.",
+    "leadAnswerBlock": "**Phantasm es una app de chat gratuita en iPhone para tu propio servidor Ollama, vLLM o llama.cpp; no ejecuta modelos en el teléfono.** No se actualiza desde el 16 de agosto de 2026 y el 18 de diciembre de 2026 no figuraba en la App Store de España. Sin probar.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Phantasm ejecuta modelos de IA en el iPhone?",
-        "answer": "No. Según el desarrollador, la app es un cliente: envía tus mensajes a la URL del backend que introduces, normalmente un equipo de tu propia red, y solo la transcripción de voz se ejecuta en el dispositivo.",
+        "answer": "No. Según el desarrollador, la app es un cliente: envía tus mensajes a la URL del backend que introduces, normalmente un equipo de tu propia red; el dictado se transcribe en el dispositivo.",
         "bullets": [
           "Sirve cualquier servidor compatible con OpenAI, incluida una instancia sencilla de Ollama.",
           "Un servidor orquestador opcional añade búsqueda web, generación de imágenes y modos de investigación.",
           "Varios perfiles de backend cubren redes domésticas, VPN o túneles.",
           "Se pueden adjuntar fotos y archivos a un chat, y el dictado se ejecuta en el dispositivo."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -881,6 +916,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Primeros pasos",
         "anchor": "getting-started"
+      },
+      {
+        "label": "Problemas de conexión y soluciones",
+        "anchor": "connection-problems"
       },
       {
         "label": "Funciones confirmadas por las fuentes",
@@ -935,16 +974,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 1.2 de la App Store es del 25 de julio de 2026, y el último commit del repositorio, un aumento de compilación a 1.3, es del 16 de agosto de 2026; la App Store no mostraba la 1.3 el 13 de noviembre de 2026.",
+          "Mantenimiento: sin actualizaciones desde el 16 de agosto de 2026, fecha del último commit del repositorio (aumento de compilación a 1.3); la versión 1.2 de la App Store es del 25 de julio de 2026. Puede que el proyecto ya no se mantenga: compruébalo antes de depender de él.",
           "Coste: descarga gratuita; el README del repositorio llama capa premium aplazada a las cuentas, la facturación y la sincronización en la nube.",
           "Plataforma: iPhone con iOS 18 o posterior; la ficha también muestra requisitos para Mac y Apple Vision, pero dice que la app está diseñada para iPhone.",
-          "Código: el sitio web y la política de privacidad llaman de código abierto a la app y al servidor, pero el repositorio no mostraba archivo de licencia al comprobarlo.",
-          "Autor: Benjamin Carman figura como vendedor en la App Store, y la primera versión salió el 8 de julio de 2026."
+          "Código: el sitio web llama de código abierto a la app y al servidor. El repositorio no mostraba archivo de licencia el 18 de diciembre de 2026; solo el Cargo.toml del orquestador declara MIT.",
+          "Autor: Benjamin Carman figura como vendedor en la App Store, y la primera versión salió el 8 de julio de 2026.",
+          "Disponibilidad: el 18 de diciembre de 2026 la consulta de la App Store encontraba Phantasm en Estados Unidos, México y Japón, entre otros, pero no en España, Alemania, Francia ni China continental."
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "Aviso de mantenimiento: sin actualizaciones desde el 16 de agosto de 2026 (último commit del repositorio). Puede que el proyecto ya no se mantenga: revisa el repositorio antes de depender de él."
+          },
+          {
             "type": "note",
-            "text": "Esta reseña se basa en la ficha de la App Store, el sitio web, la política de privacidad, la página de soporte y el repositorio de GitHub, consultados el 13 de noviembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la app ni el orquestador, así que no se evalúan la velocidad, la calidad de las respuestas ni el esfuerzo de configuración."
+            "text": "Esta reseña se basa en la ficha de la App Store, el sitio web, la política de privacidad, la página de soporte y el repositorio de GitHub, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la app ni el orquestador, así que no se evalúan la velocidad, la calidad de las respuestas ni el esfuerzo de configuración."
           }
         ]
       },
@@ -960,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Cómo conseguirla",
         "content": [
-          "**Phantasm es una descarga gratuita de la App Store para iPhone; las fuentes no mencionan versión para Android, Windows ni web.**"
+          "**Phantasm es una descarga gratuita para iPhone en las App Store donde figura; las fuentes no mencionan versión para Android, Windows ni web.**"
         ],
         "columns": [
           "Opción",
@@ -969,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opción": "iPhone",
-            "Cómo conseguirla": "[Phantasm en la App Store](https://apps.apple.com/us/app/phantasm/id6785720059), descarga gratuita"
+            "Cómo conseguirla": "[Phantasm en la App Store](https://apps.apple.com/us/app/phantasm/id6785720059), descarga gratuita donde figura"
           },
           {
             "Opción": "Sitio web",
@@ -988,7 +1032,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirla": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm), sin archivo de licencia"
           }
         ],
-        "note": "Versión revisada: 1.2, publicada el 25 de julio de 2026 según la App Store; la app pesa 19.1 MB. La app no incluye ningún modelo, así que además necesitas un servidor con el que chatear. La ficha muestra el precio como gratuito y no menciona compras dentro de la app."
+        "note": "Versión revisada: 1.2, publicada el 25 de julio de 2026 según la App Store; la app pesa 19,1 MB. La app no incluye ningún modelo, así que además necesitas un servidor con el que chatear. La ficha muestra el precio como gratuito y no menciona compras dentro de la app.",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "No está en todas las App Store: el 18 de diciembre de 2026 la consulta pública de Apple no devolvía ficha en ninguna de las 27 tiendas de la Unión Europea que revisamos, incluida España, ni en China continental. Sí la devolvía en Estados Unidos, México, Argentina, Colombia, Japón, Brasil y Reino Unido, entre otros. Las fuentes no indican el motivo."
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1050,6 +1100,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "Problemas de conexión y soluciones",
+        "content": [
+          "**La mayoría de los problemas al empezar dependen de si el iPhone llega al servidor.** Los tres primeros puntos siguen la página de soporte del desarrollador y el cuarto, las preguntas frecuentes de Ollama."
+        ],
+        "items": [
+          "**No conecta.** Comprueba que el teléfono llega a la dirección del servidor, por ejemplo en la misma red wifi, y que la URL incluye el puerto correcto.",
+          "**La lista de modelos está vacía.** Revisa el token y que Ollama tenga al menos un modelo descargado.",
+          "**Faltan los botones de búsqueda web o imágenes.** Solo aparecen si la app apunta al orquestador y este ofrece esas funciones; un servidor Ollama solo da chat simple.",
+          "**Ollama en otro ordenador.** Por defecto, Ollama solo escucha en 127.0.0.1, puerto 11434. Para aceptar conexiones desde el teléfono, define OLLAMA_HOST como 0.0.0.0:11434 y reinicia Ollama, como explican las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Abrir Ollama a tu red permite que otros dispositivos de esa red accedan a él; hazlo solo en una red de confianza. PromptQuorum no ha ejecutado estos pasos con Phantasm."
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
@@ -1094,9 +1163,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Rendimiento.** La velocidad, el consumo de batería y el comportamiento en chats muy largos no se han probado.",
           "**Orquestador.** No se ejecutaron la búsqueda web, la generación de imágenes con ComfyUI ni el bucle de herramientas; el README llama al proyecto una versión MVP.",
-          "**Licencia.** El sitio web llama de código abierto a la app y al servidor, pero el repositorio no mostraba archivo de licencia el 13 de noviembre de 2026, así que no se indican las condiciones de reutilización.",
+          "**Licencia.** El sitio web llama de código abierto a la app y al servidor, pero el repositorio no mostraba archivo de licencia el 18 de diciembre de 2026. El Cargo.toml del orquestador declara MIT; no se indican condiciones para la app de iOS.",
           "**Otros dispositivos.** La ficha muestra requisitos para Mac y Apple Vision, pero dice que la app está diseñada para iPhone; no se describe la compatibilidad con iPad ni Mac.",
-          "**Última compilación.** El repositorio contiene un aumento de compilación a la versión 1.3 del 16 de agosto de 2026 que la ficha de la App Store no mostraba el 13 de noviembre de 2026."
+          "**Última compilación.** El repositorio contiene un aumento de compilación a la versión 1.3 del 16 de agosto de 2026 que la ficha de la App Store seguía sin mostrar el 18 de diciembre de 2026."
         ]
       },
       "vsAlternatives": {
@@ -1137,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Funciona Phantasm sin servidor?",
-            "a": "No. La ficha de la App Store dice que requiere un servidor compatible con OpenAI que tú aportes, por ejemplo Ollama en tu propio equipo; según la política de privacidad, solo la transcripción de voz se ejecuta en el teléfono."
+            "a": "No. La ficha de la App Store dice que requiere un servidor compatible con OpenAI que tú aportes, por ejemplo Ollama en tu propio equipo; según la política de privacidad, los mensajes van solo a la URL de backend que introduces."
           },
           {
             "q": "¿Puedo usar Phantasm fuera de casa?",
@@ -1150,23 +1219,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Puedo usar Phantasm con Siri?",
             "a": "La ficha dice que puedes preguntar a Phantasm desde Siri y Atajos; no se describe hasta dónde llega esa integración."
+          },
+          {
+            "q": "¿Está Phantasm en la App Store de España?",
+            "a": "El 18 de diciembre de 2026 no: la consulta pública de Apple no la encontraba en ninguna de las 27 tiendas de la UE revisadas ni en China continental, pero sí en Estados Unidos, México, Argentina, Colombia, Reino Unido, Japón y Brasil, entre otros. No se indica el motivo y puede cambiar."
+          },
+          {
+            "q": "¿Por qué Phantasm no se conecta a mi servidor Ollama?",
+            "a": "Por defecto, Ollama solo escucha en 127.0.0.1, puerto 11434, así que el teléfono no llega hasta que definas OLLAMA_HOST, por ejemplo como 0.0.0.0:11434. Comprueba también que teléfono y ordenador estén en la misma red o VPN y que la URL incluya el puerto. Hazlo solo en una red de confianza."
+          },
+          {
+            "q": "¿Hay versión de Phantasm para iPad?",
+            "a": "La página de la App Store (en inglés) dice «Only for iPhone» y «Designed for iPhone». Las fuentes no describen una interfaz propia para iPad."
+          },
+          {
+            "q": "¿Phantasm cuesta dinero?",
+            "a": "La App Store la muestra como gratuita y no menciona compras integradas. El README llama a las cuentas, la facturación y la sincronización en la nube una capa premium aplazada, así que podría cambiar. El servidor y los modelos corren en tu propio hardware."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Phantasm es un proyecto joven con commits recientes que da al iPhone una forma gratuita y sin cuenta de llegar a un servidor Ollama, vLLM o llama.cpp en casa, y su política de privacidad declara que no recopila datos. En contra, es solo un cliente, exige un servidor que tú ejecutes, su repositorio no mostraba archivo de licencia el 13 de noviembre de 2026 aunque el sitio lo llama de código abierto, y su compilación más reciente del repositorio no estaba en la App Store al comprobarlo. Encaja con quienes ya alojan modelos y quieren una interfaz nativa; quien necesite afirmaciones de privacidad auditadas debería leer la política como una declaración, no como una prueba."
+        "content": "Phantasm da al iPhone una forma gratuita y sin cuenta de llegar a un servidor Ollama, vLLM o llama.cpp en casa, y su política de privacidad declara que no recopila datos. En contra, no se actualiza desde el 16 de agosto de 2026 y puede que ya no se mantenga: compruébalo antes de depender de él. Es solo un cliente que exige un servidor que tú ejecutes, el repositorio no mostraba archivo de licencia el 18 de diciembre de 2026 aunque el sitio lo llama de código abierto, y no encontramos ficha en las tiendas de la UE ni en China continental. Encaja con quienes ya alojan modelos y pueden conseguirla en su App Store; quien necesite afirmaciones de privacidad auditadas debería leer la política como una declaración, no como una prueba."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Phantasm en la App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — descripción, historial de versiones, requisitos y etiqueta de privacidad, consultados el 13 de noviembre de 2026.",
-          "[Sitio web de Phantasm](https://getphantasm.com) — lista de funciones y pasos de configuración, consultados el 13 de noviembre de 2026.",
+          "[Phantasm en la App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — descripción, historial de versiones, requisitos y etiqueta de privacidad, consultados el 18 de diciembre de 2026.",
+          "[Sitio web de Phantasm](https://getphantasm.com) — lista de funciones y pasos de configuración, consultados el 18 de diciembre de 2026.",
           "[Política de privacidad de Phantasm](https://getphantasm.com/privacy.html) — flujo de datos, almacenamiento y transcripción en el dispositivo, actualizada por última vez el 2 de julio de 2026.",
-          "[Página de soporte de Phantasm](https://getphantasm.com/support.html) — configuración e información de contacto, consultada el 13 de noviembre de 2026.",
-          "[Phantasm en GitHub](https://github.com/benthecarman/phantasm) — README, commits, etiquetas y lista de archivos, consultados el 13 de noviembre de 2026."
+          "[Página de soporte de Phantasm](https://getphantasm.com/support.html) — configuración e información de contacto, consultada el 18 de diciembre de 2026.",
+          "[Phantasm en GitHub](https://github.com/benthecarman/phantasm) — README, commits, etiquetas y lista de archivos, consultados el 18 de diciembre de 2026.",
+          "[Consulta iTunes de Apple, tienda alemana](https://itunes.apple.com/lookup?id=6785720059&country=de) — disponibilidad por tienda, repetida para otros países, consultada el 18 de diciembre de 2026.",
+          "[Cargo.toml del orquestador](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — versión del paquete y licencia declarada, consultado el 18 de diciembre de 2026.",
+          "[Preguntas frecuentes de Ollama](https://docs.ollama.com/faq) — dirección, puerto y OLLAMA_HOST por defecto, consultadas el 18 de diciembre de 2026."
         ]
       },
       "relatedReading": {
@@ -1186,14 +1274,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-fr.webp",
     "title": "Test de Phantasm : appli de chat IA auto-hébergée pour iPhone",
     "seoTitle": "Test de Phantasm : chat IA auto-hébergé pour iPhone",
-    "intro": "Phantasm est une appli de chat gratuite pour iPhone, listée sous le développeur Benjamin Carman, qui se connecte à un serveur d’IA que vous exploitez vous-même, comme Ollama, vLLM ou llama.cpp, et ne demande aucun compte. Elle n’exécute pas de modèles sur le téléphone : l’appli est le client, et un serveur complémentaire facultatif ajoute la recherche web et la génération d’images. Ce test s’appuie sur la [fiche App Store](https://apps.apple.com/us/app/phantasm/id6785720059), le [site web](https://getphantasm.com), la [politique de confidentialité](https://getphantasm.com/privacy.html) et le [dépôt GitHub](https://github.com/benthecarman/phantasm), consultés le 13 novembre 2026. PromptQuorum ne l’a ni installée ni exécutée.",
-    "metaDescription": "Test de Phantasm : appli de chat gratuite pour iPhone et votre serveur Ollama, vLLM ou llama.cpp. Selon l’éditeur, sans compte ni télémétrie. Non testée.",
+    "intro": "Phantasm est une appli de chat gratuite pour iPhone, listée sous le développeur Benjamin Carman, qui se connecte à un serveur d’IA locale que vous exploitez vous-même, comme Ollama, vLLM ou llama.cpp, et ne demande aucun compte. Elle n’exécute pas de modèles sur le téléphone : l’appli est le client, et un serveur complémentaire facultatif ajoute la recherche web et la génération d’images. Ce test s’appuie sur la [fiche App Store](https://apps.apple.com/us/app/phantasm/id6785720059), le [site web](https://getphantasm.com), la [politique de confidentialité](https://getphantasm.com/privacy.html) et le [dépôt GitHub](https://github.com/benthecarman/phantasm), consultés le 18 décembre 2026. PromptQuorum ne l’a ni installée ni exécutée.",
+    "metaDescription": "Test de Phantasm : appli iPhone pour serveur Ollama, vLLM ou llama.cpp. Le 18/12/2026, elle n’était pas référencée dans l’App Store français.",
     "twitterDescription": "Test de Phantasm : un client de chat gratuit pour iPhone qui se connecte à votre propre serveur Ollama, vLLM ou llama.cpp, sans compte. Ce que confirment les sources, et ce qu’elles ne confirment pas.",
     "audience": "Les propriétaires d’iPhone qui font tourner Ollama, vLLM ou llama.cpp chez eux et veulent savoir ce que fait Phantasm, ce qu’elle coûte et quelles affirmations les sources laissent sans confirmation.",
     "readTime": "6 min de lecture",
@@ -1214,18 +1302,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm (version 1.2 sur l’App Store, publiée le 25 juillet 2026) est une appli de chat gratuite pour iPhone qui dialogue avec un serveur d’IA compatible OpenAI que vous exploitez vous-même ; les modèles tournent donc sur votre matériel, pas sur le téléphone.** Le développeur affirme qu’il n’y a ni comptes, ni analyses, ni télémétrie ; chaque affirmation ici provient de la fiche App Store, du site web, de la politique de confidentialité et du dépôt GitHub, et PromptQuorum ne l’a pas testée.",
+    "leadAnswerBlock": "**Phantasm est une appli de chat gratuite pour iPhone destinée à votre propre serveur Ollama, vLLM ou llama.cpp ; aucun modèle ne tourne sur le téléphone.** Aucune mise à jour depuis le 16 août 2026, et le 18 décembre 2026 elle n’était pas référencée dans l’App Store français. Non testée.",
     "quickAnswerTop": {
       "fr": {
         "question": "Phantasm exécute-t-elle des modèles d’IA sur l’iPhone ?",
-        "answer": "Non. Selon le développeur, l’appli est un client : elle envoie vos messages à l’URL du serveur que vous saisissez, généralement une machine de votre propre réseau, et seule la transcription vocale s’exécute sur l’appareil.",
+        "answer": "Non. Selon le développeur, l’appli est un client : elle envoie vos messages à l’URL du serveur que vous saisissez, généralement une machine de votre propre réseau ; la dictée est transcrite sur l’appareil.",
         "bullets": [
           "Tout serveur compatible OpenAI fonctionne, y compris une simple instance Ollama.",
           "Un serveur orchestrateur facultatif ajoute la recherche web, la génération d’images et des modes de recherche.",
           "Plusieurs profils de serveur couvrent les réseaux domestiques, les VPN ou les tunnels.",
           "Des photos et des fichiers peuvent être joints à une conversation, et la dictée s’exécute sur l’appareil."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1248,6 +1336,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Pour commencer",
         "anchor": "getting-started"
+      },
+      {
+        "label": "Problèmes de connexion et solutions",
+        "anchor": "connection-problems"
       },
       {
         "label": "Fonctions confirmées par les sources",
@@ -1302,16 +1394,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 1.2 de l’App Store date du 25 juillet 2026, et le dernier commit du dépôt, une incrémentation de build vers 1.3, du 16 août 2026 ; l’App Store ne listait pas la 1.3 le 13 novembre 2026.",
+          "Maintenance : aucune mise à jour depuis le 16 août 2026, date du dernier commit du dépôt (incrémentation de build vers 1.3) ; la version 1.2 de l’App Store date du 25 juillet 2026. Le projet n’est peut-être plus maintenu : vérifiez avant de vous y fier.",
           "Coût : téléchargement gratuit ; le README du dépôt décrit les comptes, la facturation et la synchronisation cloud comme une couche premium différée.",
           "Plateforme : iPhone avec iOS 18 ou plus récent ; la fiche affiche aussi des exigences pour Mac et Apple Vision, mais indique que l’appli est conçue pour iPhone.",
-          "Code source : le site web et la politique de confidentialité parlent d’open source pour l’appli et le serveur, mais le dépôt ne montrait aucun fichier de licence lors de la vérification.",
-          "Éditeur : Benjamin Carman est le vendeur sur l’App Store, et la première version date du 8 juillet 2026."
+          "Code source : le site web présente l’appli et le serveur comme open source. Le dépôt ne montrait aucun fichier de licence le 18 décembre 2026 ; seul le Cargo.toml de l’orchestrateur déclare MIT.",
+          "Éditeur : Benjamin Carman est le vendeur sur l’App Store, et la première version date du 8 juillet 2026.",
+          "Disponibilité : le 18 décembre 2026, la recherche App Store trouvait Phantasm aux États-Unis, en Suisse et au Japon notamment, mais pas en France, en Belgique, en Allemagne ni en Chine continentale."
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "Alerte maintenance : aucune mise à jour depuis le 16 août 2026 (dernier commit du dépôt). Le projet n’est peut-être plus maintenu : vérifiez le dépôt avant de vous y fier."
+          },
+          {
             "type": "note",
-            "text": "Ce test s’appuie sur la fiche App Store, le site web, la politique de confidentialité, la page d’assistance et le dépôt GitHub, consultés le 13 novembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ou l’orchestrateur ; la vitesse, la qualité des réponses et l’effort de mise en place ne sont donc pas évalués."
+            "text": "Ce test s’appuie sur la fiche App Store, le site web, la politique de confidentialité, la page d’assistance et le dépôt GitHub, consultés le 18 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ou l’orchestrateur ; la vitesse, la qualité des réponses et l’effort de mise en place ne sont donc pas évalués."
           }
         ]
       },
@@ -1327,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Où l’obtenir",
         "content": [
-          "**Phantasm est un téléchargement gratuit sur l’App Store pour iPhone ; les sources ne mentionnent aucune version Android, Windows ou web.**"
+          "**Phantasm est un téléchargement gratuit pour iPhone sur les App Store où elle est référencée ; les sources ne mentionnent aucune version Android, Windows ou web.**"
         ],
         "columns": [
           "Option",
@@ -1336,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "iPhone",
-            "Comment l’obtenir": "[Phantasm sur l’App Store](https://apps.apple.com/us/app/phantasm/id6785720059), téléchargement gratuit"
+            "Comment l’obtenir": "[Phantasm sur l’App Store](https://apps.apple.com/us/app/phantasm/id6785720059), téléchargement gratuit là où l’appli est référencée"
           },
           {
             "Option": "Site web",
@@ -1355,7 +1452,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm), aucun fichier de licence"
           }
         ],
-        "note": "Version examinée : 1.2, publiée le 25 juillet 2026 selon l’App Store ; l’appli pèse 19.1 Mo. Elle n’intègre aucun modèle : il vous faut donc aussi un serveur avec lequel discuter. La fiche affiche le prix comme gratuit et ne mentionne aucun achat intégré."
+        "note": "Version examinée : 1.2, publiée le 25 juillet 2026 selon l’App Store ; l’appli pèse 19,1 Mo. Elle n’intègre aucun modèle : il vous faut donc aussi un serveur avec lequel discuter. La fiche affiche le prix comme gratuit et ne mentionne aucun achat intégré.",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Pas dans tous les App Store : le 18 décembre 2026, la recherche publique d’Apple ne renvoyait aucune fiche dans les 27 boutiques de l’Union européenne vérifiées, dont la France et la Belgique, ni en Chine continentale. Elle en renvoyait une pour les États-Unis, le Royaume-Uni, la Suisse, le Japon, la Corée du Sud, le Brésil et l’Arabie saoudite. Les sources ne donnent aucune raison."
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1417,6 +1520,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "Problèmes de connexion et solutions",
+        "content": [
+          "**La plupart des problèmes au premier lancement tiennent à la capacité de l’iPhone à joindre le serveur.** Les trois premiers points suivent la page d’assistance du développeur, le quatrième la FAQ d’Ollama."
+        ],
+        "items": [
+          "**Connexion impossible.** Vérifiez que le téléphone peut joindre l’adresse du serveur, par exemple sur le même réseau Wi-Fi, et que l’URL contient le bon port.",
+          "**Liste de modèles vide.** Vérifiez le jeton et qu’au moins un modèle est téléchargé dans Ollama.",
+          "**Pas de boutons de recherche web ou d’images.** Ils n’apparaissent que si l’appli pointe vers l’orchestrateur et que celui-ci propose ces fonctions ; un serveur Ollama seul donne un chat simple.",
+          "**Ollama sur un autre ordinateur.** Par défaut, Ollama n’écoute que sur 127.0.0.1, port 11434. Pour accepter les connexions du téléphone, réglez OLLAMA_HOST sur 0.0.0.0:11434 et redémarrez Ollama, comme l’explique la [FAQ d’Ollama](https://docs.ollama.com/faq)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Ouvrir Ollama à votre réseau permet aux autres appareils de ce réseau d’y accéder ; faites-le uniquement sur un réseau de confiance. PromptQuorum n’a pas exécuté ces étapes avec Phantasm."
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
@@ -1461,9 +1583,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Performances.** La vitesse, la consommation de batterie et le comportement dans de très longues conversations ne sont pas testés.",
           "**Orchestrateur.** La recherche web, la génération d’images via ComfyUI et la boucle d’outils n’ont pas été exécutées ; le README qualifie le projet de version MVP.",
-          "**Licence.** Le site web parle d’open source pour l’appli et le serveur, mais le dépôt ne montrait aucun fichier de licence le 13 novembre 2026 : les conditions de réutilisation ne sont donc pas indiquées.",
+          "**Licence.** Le site web parle d’open source, mais le dépôt ne montrait aucun fichier de licence le 18 décembre 2026. Le Cargo.toml de l’orchestrateur déclare MIT ; aucune condition n’est indiquée pour l’appli iOS.",
           "**Autres appareils.** La fiche affiche des exigences pour Mac et Apple Vision mais indique que l’appli est conçue pour iPhone ; la prise en charge d’iPad et de Mac n’est pas décrite.",
-          "**Dernier build.** Le dépôt contient une incrémentation de build vers la version 1.3 datée du 16 août 2026 que la fiche App Store ne montrait pas le 13 novembre 2026."
+          "**Dernier build.** Le dépôt contient une incrémentation de build vers la version 1.3 datée du 16 août 2026 que la fiche App Store ne montrait toujours pas le 18 décembre 2026."
         ]
       },
       "vsAlternatives": {
@@ -1504,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Phantasm fonctionne-t-elle sans serveur ?",
-            "a": "Non. La fiche App Store indique qu’elle exige un serveur compatible OpenAI que vous fournissez, par exemple Ollama sur votre propre machine ; selon la politique de confidentialité, seule la transcription vocale s’exécute sur le téléphone."
+            "a": "Non. La fiche App Store indique qu’elle exige un serveur compatible OpenAI que vous fournissez, par exemple Ollama sur votre propre machine ; selon la politique de confidentialité, les messages vont uniquement à l’URL de serveur que vous saisissez."
           },
           {
             "q": "Puis-je utiliser Phantasm hors de chez moi ?",
@@ -1517,23 +1639,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Puis-je utiliser Phantasm avec Siri ?",
             "a": "La fiche indique qu’on peut interroger Phantasm depuis Siri et Raccourcis ; la profondeur de cette intégration n’est pas décrite."
+          },
+          {
+            "q": "Phantasm est-elle disponible dans l’App Store français ?",
+            "a": "Pas le 18 décembre 2026 : la recherche publique d’Apple ne la trouvait dans aucune des 27 boutiques de l’UE vérifiées ni en Chine continentale, mais la trouvait aux États-Unis, au Royaume-Uni, en Suisse, au Japon, en Corée du Sud, au Brésil et en Arabie saoudite. Aucune raison n’est donnée, et cela peut changer."
+          },
+          {
+            "q": "Pourquoi Phantasm ne se connecte-t-elle pas à mon serveur Ollama ?",
+            "a": "Par défaut, Ollama n’écoute que sur 127.0.0.1, port 11434 : un téléphone ne peut pas le joindre tant que vous n’avez pas réglé OLLAMA_HOST, par exemple sur 0.0.0.0:11434. Vérifiez aussi que le téléphone et l’ordinateur sont sur le même réseau ou VPN et que l’URL contient le port. Faites-le uniquement sur un réseau de confiance."
+          },
+          {
+            "q": "Existe-t-il une version iPad de Phantasm ?",
+            "a": "La page App Store (en anglais) indique « Only for iPhone » et « Designed for iPhone ». Les sources ne décrivent aucune interface iPad dédiée."
+          },
+          {
+            "q": "Phantasm est-elle payante ?",
+            "a": "L’App Store la présente comme gratuite et ne mentionne aucun achat intégré. Le README qualifie les comptes, la facturation et la synchronisation cloud de couche premium reportée : cela pourrait donc changer. Le serveur et les modèles tournent sur votre propre matériel."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Phantasm est un projet jeune, avec des commits récents, qui offre à l’iPhone un accès gratuit et sans compte à un serveur Ollama, vLLM ou llama.cpp domestique ; sa politique de confidentialité déclare ne collecter aucune donnée. En contrepartie, ce n’est qu’un client, il faut un serveur que vous exploitez, son dépôt ne montrait aucun fichier de licence le 13 novembre 2026 alors que le site la dit open source, et son build le plus récent du dépôt n’était pas sur l’App Store lors de la vérification. Elle convient à ceux qui hébergent déjà des modèles et veulent une interface native ; qui exige des garanties de confidentialité auditées devrait lire la politique comme une déclaration, non comme une preuve."
+        "content": "Phantasm offre à l’iPhone un accès gratuit et sans compte à un serveur Ollama, vLLM ou llama.cpp domestique ; sa politique de confidentialité déclare ne collecter aucune donnée. En contrepartie, aucune mise à jour depuis le 16 août 2026 : le projet n’est peut-être plus maintenu, vérifiez avant de vous y fier. Ce n’est qu’un client qui exige un serveur que vous exploitez, le dépôt ne montrait aucun fichier de licence le 18 décembre 2026 alors que le site la dit open source, et nous n’avons trouvé aucune fiche dans les boutiques de l’UE ni en Chine continentale. Elle convient à ceux qui hébergent déjà des modèles et peuvent l’obtenir dans leur App Store ; qui exige des garanties de confidentialité auditées devrait lire la politique comme une déclaration, non comme une preuve."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Phantasm sur l’App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — description, historique des versions, exigences et étiquette de confidentialité, consultés le 13 novembre 2026.",
-          "[Site web de Phantasm](https://getphantasm.com) — liste des fonctions et étapes de mise en place, consultés le 13 novembre 2026.",
+          "[Phantasm sur l’App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — description, historique des versions, exigences et étiquette de confidentialité, consultés le 18 décembre 2026.",
+          "[Site web de Phantasm](https://getphantasm.com) — liste des fonctions et étapes de mise en place, consultés le 18 décembre 2026.",
           "[Politique de confidentialité de Phantasm](https://getphantasm.com/privacy.html) — flux de données, stockage et transcription sur l’appareil, mise à jour le 2 juillet 2026.",
-          "[Page d’assistance de Phantasm](https://getphantasm.com/support.html) — mise en place et contact, consultée le 13 novembre 2026.",
-          "[Phantasm sur GitHub](https://github.com/benthecarman/phantasm) — README, commits, tags et liste des fichiers, consultés le 13 novembre 2026."
+          "[Page d’assistance de Phantasm](https://getphantasm.com/support.html) — mise en place et contact, consultée le 18 décembre 2026.",
+          "[Phantasm sur GitHub](https://github.com/benthecarman/phantasm) — README, commits, tags et liste des fichiers, consultés le 18 décembre 2026.",
+          "[Recherche iTunes d’Apple, boutique allemande](https://itunes.apple.com/lookup?id=6785720059&country=de) — disponibilité par boutique, répétée pour d’autres pays, consultée le 18 décembre 2026.",
+          "[Cargo.toml de l’orchestrateur](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — version du paquet et licence déclarée, consulté le 18 décembre 2026.",
+          "[FAQ d’Ollama](https://docs.ollama.com/faq) — adresse et port par défaut et OLLAMA_HOST, consultée le 18 décembre 2026."
         ]
       },
       "relatedReading": {
@@ -1553,13 +1694,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-ja.webp",
     "title": "Phantasmレビュー：iPhone向けセルフホストAIチャットアプリ",
     "seoTitle": "Phantasmレビュー：iPhone用セルフホストAIチャット",
-    "intro": "Phantasmは、開発者Benjamin Carman名義で公開されている無料のiPhoneチャットアプリです。Ollama、vLLM、llama.cppなど自分で運用するAIバックエンドに接続し、アカウントは不要です。モデルをスマートフォン上で動かすのではなく、アプリはクライアントとして働き、任意の補助サーバーでWeb検索と画像生成を追加できます。このレビューは、[App Storeの掲載情報](https://apps.apple.com/us/app/phantasm/id6785720059)、[公式サイト](https://getphantasm.com)、[プライバシーポリシー](https://getphantasm.com/privacy.html)、[GitHubリポジトリ](https://github.com/benthecarman/phantasm)を2026年11月13日に確認した内容に基づいています。PromptQuorumはインストールも実行もしていません。",
+    "intro": "Phantasmは、開発者Benjamin Carman名義で公開されている無料のiPhoneチャットアプリです。Ollama、vLLM、llama.cppなど自分で運用するローカルAIバックエンドに接続し、アカウントは不要です。モデルをスマートフォン上で動かすのではなく、アプリはクライアントとして働き、任意の補助サーバーでWeb検索と画像生成を追加できます。このレビューは、[App Storeの掲載情報](https://apps.apple.com/jp/app/phantasm/id6785720059)、[公式サイト](https://getphantasm.com)、[プライバシーポリシー](https://getphantasm.com/privacy.html)、[GitHubリポジトリ](https://github.com/benthecarman/phantasm)を2026年12月18日に確認した内容に基づいています。PromptQuorumはインストールも実行もしていません。",
     "metaDescription": "Phantasmのレビュー。自分のOllama、vLLM、llama.cppサーバーにつなぐ無料のiPhoneチャットアプリ。開発者によればアカウントもテレメトリも不要。動作は未検証です。",
     "twitterDescription": "Phantasmのレビュー：自分のOllama、vLLM、llama.cppサーバーにつなぐ無料のiPhoneチャットクライアント。アカウント不要。情報源が裏付けること、裏付けないこと。",
     "audience": "自宅でOllama、vLLM、llama.cppを運用するiPhoneユーザーで、Phantasmの機能、費用、情報源が確認していない点を知りたい方。",
@@ -1581,18 +1722,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm（App Storeのバージョン1.2、2026年7月25日公開）は、自分で運用するOpenAI互換のAIサーバーと会話する無料のiPhoneチャットアプリで、モデルは自分のハードウェア上で動き、スマートフォン上では動きません。** 開発者はアカウント、分析、テレメトリはないと説明しています。ここに書いた内容はすべてApp Storeの掲載情報、公式サイト、プライバシーポリシー、GitHubリポジトリに基づいており、PromptQuorumは動作を検証していません。",
+    "leadAnswerBlock": "**Phantasmは、自分で運用するOllama、vLLM、llama.cppサーバー向けの無料iPhoneチャットアプリで、端末上ではモデルを動かしません。** 2026年8月16日以降、更新がありません。PromptQuorumは動作を検証していません。",
     "quickAnswerTop": {
       "ja": {
         "question": "PhantasmはiPhone上でAIモデルを実行しますか？",
-        "answer": "いいえ。開発者によると、アプリはクライアントです。入力したバックエンドのURL（通常は自分のネットワーク内のマシン）にメッセージを送り、端末上で動くのは音声の文字起こしだけです。",
+        "answer": "いいえ。開発者によると、アプリはクライアントです。入力したバックエンドのURL（通常は自分のネットワーク内のマシン）にメッセージを送ります。音声入力の文字起こしは端末上で行われます。",
         "bullets": [
           "OpenAI互換のサーバーならどれでも使え、素のOllamaにも対応します。",
           "任意のオーケストレーターサーバーで、Web検索、画像生成、リサーチモードを追加できます。",
           "複数のバックエンドプロファイルで、自宅ネットワーク、VPN、トンネルの構成に対応します。",
           "チャットに写真やファイルを添付でき、音声入力は端末上で動きます。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1615,6 +1756,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "使い始める手順",
         "anchor": "getting-started"
+      },
+      {
+        "label": "接続のトラブルと対処",
+        "anchor": "connection-problems"
       },
       {
         "label": "情報源が確認している機能",
@@ -1669,16 +1814,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：App Storeのバージョン1.2は2026年7月25日付、リポジトリの最新コミット（1.3へのビルド番号更新）は2026年8月16日付です。App Storeは2026年11月13日時点で1.3を掲載していませんでした。",
+          "メンテナンス：2026年8月16日（リポジトリの最新コミット、1.3へのビルド番号更新）以降、更新がありません。App Storeのバージョン1.2は2026年7月25日付です。保守されていない可能性があるため、利用前にご確認ください。",
           "費用：ダウンロードは無料です。リポジトリのREADMEは、アカウント、課金、クラウド同期を先送りしたプレミアム層としています。",
           "プラットフォーム：iOS 18以降のiPhone。掲載情報にはMacとApple Visionの要件も表示されますが、iPhone向けに設計されたアプリとされています。",
-          "ソース：公式サイトとプライバシーポリシーはアプリとサーバーをオープンソースとしていますが、確認時点でリポジトリにライセンスファイルは見当たりませんでした。",
-          "提供元：App Storeの販売元はBenjamin Carmanで、最初のリリースは2026年7月8日です。"
+          "ソース：公式サイトはアプリとサーバーをオープンソースとしています。2026年12月18日時点でリポジトリにライセンスファイルは見当たらず、オーケストレーターのCargo.tomlのみがMITと記載しています。",
+          "提供元：App Storeの販売元はBenjamin Carmanで、最初のリリースは2026年7月8日です。",
+          "入手先：2026年12月18日のApp Store検索では、日本や米国などでは掲載がありましたが、ドイツ、フランス、スペイン、中国本土では見つかりませんでした。"
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "メンテナンス警告：2026年8月16日（リポジトリの最新コミット）以降、更新がありません。保守されていない可能性があるため、利用前にリポジトリをご確認ください。"
+          },
+          {
             "type": "note",
-            "text": "このレビューは、App Storeの掲載情報、公式サイト、プライバシーポリシー、サポートページ、GitHubリポジトリを2026年11月13日に確認した内容に基づいています。PromptQuorumはアプリもオーケストレーターもインストール、実行、ベンチマークしていないため、速度、回答品質、セットアップの手間は評価していません。"
+            "text": "このレビューは、App Storeの掲載情報、公式サイト、プライバシーポリシー、サポートページ、GitHubリポジトリを2026年12月18日に確認した内容に基づいています。PromptQuorumはアプリもオーケストレーターもインストール、実行、ベンチマークしていないため、速度、回答品質、セットアップの手間は評価していません。"
           }
         ]
       },
@@ -1703,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "選択肢": "iPhone",
-            "入手方法": "[App StoreのPhantasm](https://apps.apple.com/us/app/phantasm/id6785720059)、無料ダウンロード"
+            "入手方法": "[App StoreのPhantasm](https://apps.apple.com/jp/app/phantasm/id6785720059)、無料ダウンロード"
           },
           {
             "選択肢": "公式サイト",
@@ -1722,7 +1872,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm)、ライセンスファイルなし"
           }
         ],
-        "note": "確認したバージョン：1.2（App Storeによると2026年7月25日公開）、アプリのサイズは19.1 MBです。アプリにモデルは内蔵されていないため、会話相手となるサーバーが別途必要です。掲載情報では価格は無料で、アプリ内課金の記載はありません。"
+        "note": "確認したバージョン：1.2（App Storeによると2026年7月25日公開）、アプリのサイズは19.1 MBです。アプリにモデルは内蔵されていないため、会話相手となるサーバーが別途必要です。掲載情報では価格は無料で、アプリ内課金の記載はありません。",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "すべての国のApp Storeにあるわけではありません。2026年12月18日のAppleの公開検索では、確認したEU27か国のストアと中国本土には掲載がありませんでした。日本、米国、英国、スイス、韓国、ブラジル、サウジアラビアには掲載がありました。理由は公開情報に示されていません。"
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1784,6 +1940,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "接続のトラブルと対処",
+        "content": [
+          "**初回のトラブルの多くは、iPhoneがサーバーに到達できるかどうかに関係します。** 最初の3項目は開発者のサポートページ、4項目目はOllamaのFAQに基づきます。"
+        ],
+        "items": [
+          "**接続できない。** 同じWi-Fiネットワークなどでサーバーのアドレスに到達できるか、URLのポート番号が正しいかを確認します。",
+          "**モデル一覧が空。** トークンと、Ollamaにモデルが1つ以上ダウンロードされているかを確認します。",
+          "**Web検索や画像のボタンがない。** アプリがオーケストレーターを指し、その機能が提供されている場合にのみ表示されます。Ollama単体では通常のチャットだけです。",
+          "**別のパソコンのOllama。** Ollamaは初期設定では127.0.0.1のポート11434でのみ待ち受けます。スマートフォンから接続するには、[OllamaのFAQ](https://docs.ollama.com/faq)のとおりOLLAMA_HOSTを0.0.0.0:11434に設定して再起動します。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Ollamaをネットワークに公開すると、同じネットワークの他の端末からもアクセスできます。信頼できるネットワークでのみ行ってください。PromptQuorumはこの手順をPhantasmで実行していません。"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "情報源が確認している機能",
@@ -1828,9 +2003,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**性能。** 速度、バッテリー消費、非常に長いチャットでの動作は未検証です。",
           "**オーケストレーター。** Web検索、ComfyUIでの画像生成、ツールループは実行していません。READMEはプロジェクトをMVPビルドとしています。",
-          "**ライセンス。** 公式サイトはアプリとサーバーをオープンソースとしていますが、2026年11月13日時点でリポジトリにライセンスファイルが見当たらなかったため、再利用の条件は示されていません。",
+          "**ライセンス。** 公式サイトはオープンソースとしていますが、2026年12月18日時点でリポジトリにライセンスファイルは見当たりません。オーケストレーターのCargo.tomlはMITと記載していますが、iOSアプリの条件は示されていません。",
           "**その他のデバイス。** 掲載情報にはMacとApple Visionの要件が表示されますが、iPhone向けに設計されたアプリとされており、iPadやMacへの対応は説明されていません。",
-          "**最新ビルド。** リポジトリには2026年8月16日付のバージョン1.3へのビルド番号更新がありますが、App Storeの掲載情報は2026年11月13日時点でそれを示していませんでした。"
+          "**最新ビルド。** リポジトリには2026年8月16日付のバージョン1.3へのビルド番号更新がありますが、App Storeの掲載情報は2026年12月18日時点でもそれを示していません。"
         ]
       },
       "vsAlternatives": {
@@ -1871,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Phantasmはサーバーなしで使えますか？",
-            "a": "いいえ。App Storeの掲載情報によると、自分で用意するOpenAI互換サーバー（たとえば自分のマシン上のOllama）が必要です。プライバシーポリシーによると、スマートフォン上で実行されるのは音声の文字起こしだけです。"
+            "a": "いいえ。App Storeの掲載情報によると、自分で用意するOpenAI互換サーバー（たとえば自分のマシン上のOllama）が必要です。プライバシーポリシーによると、メッセージは入力したバックエンドのURLにだけ送られます。"
           },
           {
             "q": "外出先でもPhantasmを使えますか？",
@@ -1884,23 +2059,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "PhantasmをSiriで使えますか？",
             "a": "掲載情報によると、SiriとShortcutsからPhantasmに尋ねることができます。連携がどこまで深いかは説明されていません。"
+          },
+          {
+            "q": "Phantasmはすべての国のApp Storeで入手できますか？",
+            "a": "いいえ。2026年12月18日のAppleの公開検索では、日本、米国、英国、スイス、韓国、ブラジル、サウジアラビアでは掲載がありましたが、確認したEU27か国と中国本土にはありませんでした。理由は示されておらず、変わる可能性があります。"
+          },
+          {
+            "q": "PhantasmがOllamaサーバーに接続できないのはなぜですか？",
+            "a": "Ollamaは初期設定で127.0.0.1のポート11434でのみ待ち受けるため、OLLAMA_HOSTを0.0.0.0:11434などに設定するまでスマートフォンからは届きません。同じネットワークかVPNにいること、URLにポートが含まれることも確認してください。信頼できるネットワークでのみ行ってください。"
+          },
+          {
+            "q": "PhantasmにiPad版はありますか？",
+            "a": "App Storeの英語ページには「Only for iPhone」と「Designed for iPhone」が記載されています。専用のiPad画面は公開情報に記載がありません。"
+          },
+          {
+            "q": "Phantasmは有料ですか？",
+            "a": "App Storeでは無料と表示され、アプリ内課金の記載はありません。READMEはアカウント、課金、クラウド同期を後回しにしたプレミアム機能と呼んでいるため、今後変わる可能性があります。サーバーとモデルは自分のハードウェアで動きます。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "Phantasmは、最近もコミットのある若いプロジェクトで、iPhoneから自宅のOllama、vLLM、llama.cppサーバーへ、無料でアカウントなしにつなぐ手段を提供し、プライバシーポリシーはデータを収集しないと申告しています。一方で、クライアントにすぎず、自分で運用するサーバーが必要で、公式サイトはオープンソースとしていますが2026年11月13日時点でリポジトリにライセンスファイルが見当たらず、確認時点でリポジトリの最新ビルドはApp Storeにありませんでした。すでにモデルをホストしていてネイティブのフロントエンドが欲しい人に向いています。監査済みのプライバシー保証が必要な人は、ポリシーを証明ではなく申告として読んでください。"
+        "content": "Phantasmは、iPhoneから自宅のOllama、vLLM、llama.cppサーバーへ無料でアカウントなしにつなげるアプリで、プライバシーポリシーはデータを収集しないと申告しています。一方、2026年8月16日以降更新がなく、保守されていない可能性があるため、利用前にご確認ください。クライアントにすぎず自分で運用するサーバーが必要で、公式サイトはオープンソースとしていますが2026年12月18日時点でライセンスファイルは見当たらず、EUと中国本土のストアには掲載が見つかりませんでした。すでにモデルをホストしていて自国のApp Storeで入手できる人に向いています。監査済みのプライバシー保証が必要な人は、ポリシーを証明ではなく申告として読んでください。"
       },
       "sources": {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[App StoreのPhantasm](https://apps.apple.com/us/app/phantasm/id6785720059) — 説明、バージョン履歴、要件、プライバシー表示。2026年11月13日確認。",
-          "[Phantasm公式サイト](https://getphantasm.com) — 機能一覧とセットアップ手順。2026年11月13日確認。",
+          "[App StoreのPhantasm](https://apps.apple.com/jp/app/phantasm/id6785720059) — 説明、バージョン履歴、要件、プライバシー表示。2026年12月18日確認。",
+          "[Phantasm公式サイト](https://getphantasm.com) — 機能一覧とセットアップ手順。2026年12月18日確認。",
           "[Phantasmのプライバシーポリシー](https://getphantasm.com/privacy.html) — データの流れ、保存、端末上の文字起こし。2026年7月2日更新。",
-          "[Phantasmのサポートページ](https://getphantasm.com/support.html) — セットアップと連絡先。2026年11月13日確認。",
-          "[GitHubのPhantasm](https://github.com/benthecarman/phantasm) — README、コミット、タグ、ファイル一覧。2026年11月13日確認。"
+          "[Phantasmのサポートページ](https://getphantasm.com/support.html) — セットアップと連絡先。2026年12月18日確認。",
+          "[GitHubのPhantasm](https://github.com/benthecarman/phantasm) — README、コミット、タグ、ファイル一覧。2026年12月18日確認。",
+          "[AppleのiTunes検索（ドイツのストア）](https://itunes.apple.com/lookup?id=6785720059&country=de) — ストアごとの掲載状況。他の国でも同じ方法で確認。2026年12月18日確認。",
+          "[オーケストレーターのCargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — パッケージのバージョンと記載されたライセンス。2026年12月18日確認。",
+          "[OllamaのFAQ](https://docs.ollama.com/faq) — 初期のアドレス、ポート、OLLAMA_HOST。2026年12月18日確認。"
         ]
       },
       "relatedReading": {
@@ -1920,13 +2114,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-pt.webp",
     "title": "Análise do Phantasm: app de chat com IA auto-hospedada para iPhone",
     "seoTitle": "Análise do Phantasm: chat de IA auto-hospedada no iPhone",
-    "intro": "O Phantasm é um app de chat gratuito para iPhone, listado sob o desenvolvedor Benjamin Carman, que se conecta a um backend de IA que você mesmo executa, como Ollama, vLLM ou llama.cpp, e não exige conta. Ele não executa modelos no celular: o app é o cliente, e um servidor complementar opcional adiciona busca na web e geração de imagens. Esta análise se baseia na [página da App Store](https://apps.apple.com/us/app/phantasm/id6785720059), no [site](https://getphantasm.com), na [política de privacidade](https://getphantasm.com/privacy.html) e no [repositório do GitHub](https://github.com/benthecarman/phantasm), consultados em 13 de novembro de 2026. A PromptQuorum não o instalou nem o executou.",
+    "intro": "O Phantasm é um app de chat gratuito para iPhone, listado sob o desenvolvedor Benjamin Carman, que se conecta a um backend de IA local que você mesmo executa, como Ollama, vLLM ou llama.cpp, e não exige conta. Ele não executa modelos no celular: o app é o cliente, e um servidor complementar opcional adiciona busca na web e geração de imagens. Esta análise se baseia na [página da App Store](https://apps.apple.com/br/app/phantasm/id6785720059), no [site](https://getphantasm.com), na [política de privacidade](https://getphantasm.com/privacy.html) e no [repositório do GitHub](https://github.com/benthecarman/phantasm), consultados em 18 de dezembro de 2026. A PromptQuorum não o instalou nem o executou.",
     "metaDescription": "Análise do Phantasm: app de chat gratuito para iPhone e seu servidor Ollama, vLLM ou llama.cpp. Segundo o dev, sem conta nem telemetria. Não testado.",
     "twitterDescription": "Análise do Phantasm: um cliente de chat gratuito para iPhone que se conecta ao seu próprio servidor Ollama, vLLM ou llama.cpp, sem conta. O que as fontes confirmam e o que não confirmam.",
     "audience": "Donos de iPhone que executam Ollama, vLLM ou llama.cpp em casa e querem saber o que o Phantasm faz, quanto custa e quais afirmações as fontes deixam sem confirmação.",
@@ -1948,18 +2142,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**O Phantasm (versão 1.2 na App Store, lançada em 25 de julho de 2026) é um app de chat gratuito para iPhone que conversa com um servidor de IA compatível com a OpenAI que você mesmo executa, de modo que os modelos rodam no seu hardware, não no celular.** O desenvolvedor diz que não há contas, análises nem telemetria; cada afirmação aqui vem da página da App Store, do site, da política de privacidade e do repositório do GitHub, e a PromptQuorum não o testou.",
+    "leadAnswerBlock": "**O Phantasm é um app de chat gratuito no iPhone para seu próprio servidor Ollama, vLLM ou llama.cpp; nenhum modelo roda no celular.** Sem atualização desde 16 de agosto de 2026; em 18 de dezembro de 2026, ausente da App Store na UE e na China continental. Não testado.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Phantasm executa modelos de IA no iPhone?",
-        "answer": "Não. Segundo o desenvolvedor, o app é um cliente: ele envia suas mensagens para a URL do backend que você informa, normalmente um computador da sua própria rede, e só a transcrição de voz roda no aparelho.",
+        "answer": "Não. Segundo o desenvolvedor, o app é um cliente: ele envia suas mensagens para a URL do backend que você informa, normalmente um computador da sua própria rede; o ditado é transcrito no aparelho.",
         "bullets": [
           "Qualquer servidor compatível com a OpenAI funciona, inclusive uma instância simples do Ollama.",
           "Um servidor orquestrador opcional adiciona busca na web, geração de imagens e modos de pesquisa.",
           "Vários perfis de backend cobrem rede doméstica, VPN ou túnel.",
           "Fotos e arquivos podem ser anexados a um chat, e o ditado roda no aparelho."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1982,6 +2176,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Como começar",
         "anchor": "getting-started"
+      },
+      {
+        "label": "Problemas de conexão e soluções",
+        "anchor": "connection-problems"
       },
       {
         "label": "Recursos confirmados pelas fontes",
@@ -2036,16 +2234,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 1.2 da App Store é de 25 de julho de 2026, e o último commit do repositório, um aumento de build para 1.3, é de 16 de agosto de 2026; a App Store não listava a 1.3 em 13 de novembro de 2026.",
+          "Manutenção: sem atualização desde 16 de agosto de 2026, data do último commit do repositório (aumento de build para 1.3); a versão 1.2 da App Store é de 25 de julho de 2026. O projeto pode não ter mais manutenção: confira antes de depender dele.",
           "Custo: download gratuito; o README do repositório chama contas, cobrança e sincronização na nuvem de uma camada premium adiada.",
           "Plataforma: iPhone com iOS 18 ou posterior; a página também mostra requisitos para Mac e Apple Vision, mas diz que o app foi projetado para iPhone.",
-          "Código: o site e a política de privacidade chamam o app e o servidor de código aberto, mas o repositório não mostrava arquivo de licença na verificação.",
-          "Autoria: Benjamin Carman consta como vendedor na App Store, e a primeira versão saiu em 8 de julho de 2026."
+          "Código: o site chama o app e o servidor de código aberto. O repositório não mostrava arquivo de licença em 18 de dezembro de 2026; só o Cargo.toml do orquestrador declara MIT.",
+          "Autoria: Benjamin Carman consta como vendedor na App Store, e a primeira versão saiu em 8 de julho de 2026.",
+          "Disponibilidade: em 18 de dezembro de 2026 a consulta da App Store encontrava o Phantasm no Brasil, nos Estados Unidos e no Japão, entre outros, mas não em Portugal, na Alemanha, na França nem na China continental."
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "Alerta de manutenção: sem atualização desde 16 de agosto de 2026 (último commit do repositório). O projeto pode não ter mais manutenção: confira o repositório antes de depender dele."
+          },
+          {
             "type": "note",
-            "text": "Esta análise se baseia na página da App Store, no site, na política de privacidade, na página de suporte e no repositório do GitHub, consultados em 13 de novembro de 2026. A PromptQuorum não instalou, executou nem mediu o app ou o orquestrador, portanto velocidade, qualidade das respostas e esforço de configuração não são avaliados."
+            "text": "Esta análise se baseia na página da App Store, no site, na política de privacidade, na página de suporte e no repositório do GitHub, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o app ou o orquestrador, portanto velocidade, qualidade das respostas e esforço de configuração não são avaliados."
           }
         ]
       },
@@ -2070,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opção": "iPhone",
-            "Como obter": "[Phantasm na App Store](https://apps.apple.com/us/app/phantasm/id6785720059), download gratuito"
+            "Como obter": "[Phantasm na App Store](https://apps.apple.com/br/app/phantasm/id6785720059), download gratuito"
           },
           {
             "Opção": "Site",
@@ -2089,7 +2292,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm), sem arquivo de licença"
           }
         ],
-        "note": "Versão analisada: 1.2, lançada em 25 de julho de 2026 segundo a App Store; o app tem 19.1 MB. O app não traz nenhum modelo, então você também precisa de um servidor para conversar. A página mostra o preço como gratuito e não cita compras no app."
+        "note": "Versão analisada: 1.2, lançada em 25 de julho de 2026 segundo a App Store; o app tem 19,1 MB. O app não traz nenhum modelo, então você também precisa de um servidor para conversar. A página mostra o preço como gratuito e não cita compras no app.",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Não está em todas as App Stores: em 18 de dezembro de 2026 a consulta pública da Apple não retornava página em nenhuma das 27 lojas da União Europeia verificadas, incluindo Portugal, nem na China continental. Retornava no Brasil, nos Estados Unidos, no Reino Unido, na Suíça, no Japão, na Coreia do Sul e na Arábia Saudita. As fontes não informam o motivo."
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2151,6 +2360,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "Problemas de conexão e soluções",
+        "content": [
+          "**A maioria dos problemas no primeiro uso depende de o iPhone conseguir alcançar o servidor.** Os três primeiros pontos seguem a página de suporte do desenvolvedor; o quarto, o FAQ do Ollama."
+        ],
+        "items": [
+          "**Não conecta.** Verifique se o celular alcança o endereço do servidor, por exemplo na mesma rede Wi-Fi, e se a URL inclui a porta correta.",
+          "**Lista de modelos vazia.** Confira o token e se o Ollama tem pelo menos um modelo baixado.",
+          "**Sem botões de busca na web ou de imagens.** Eles só aparecem quando o app aponta para o orquestrador e ele oferece essas funções; um servidor Ollama sozinho dá apenas chat.",
+          "**Ollama em outro computador.** Por padrão, o Ollama só escuta em 127.0.0.1, porta 11434. Para aceitar conexões do celular, defina OLLAMA_HOST como 0.0.0.0:11434 e reinicie o Ollama, como descreve o [FAQ do Ollama](https://docs.ollama.com/faq)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Abrir o Ollama para a sua rede permite que outros dispositivos dela o acessem; faça isso apenas em uma rede de confiança. A PromptQuorum não executou esses passos com o Phantasm."
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
@@ -2195,9 +2423,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Desempenho.** Velocidade, consumo de bateria e comportamento em chats muito longos não foram testados.",
           "**Orquestrador.** Busca na web, geração de imagens com ComfyUI e o laço de ferramentas não foram executados; o README chama o projeto de versão MVP.",
-          "**Licença.** O site chama o app e o servidor de código aberto, mas o repositório não mostrava arquivo de licença em 13 de novembro de 2026, então as condições de reutilização não estão indicadas.",
+          "**Licença.** O site chama o app e o servidor de código aberto, mas o repositório não mostrava arquivo de licença em 18 de dezembro de 2026. O Cargo.toml do orquestrador declara MIT; não há condições indicadas para o app iOS.",
           "**Outros dispositivos.** A página mostra requisitos para Mac e Apple Vision, mas diz que o app foi projetado para iPhone; o suporte a iPad e Mac não é descrito.",
-          "**Build mais recente.** O repositório contém um aumento de build para a versão 1.3 de 16 de agosto de 2026 que a página da App Store não mostrava em 13 de novembro de 2026."
+          "**Build mais recente.** O repositório contém um aumento de build para a versão 1.3 de 16 de agosto de 2026 que a página da App Store ainda não mostrava em 18 de dezembro de 2026."
         ]
       },
       "vsAlternatives": {
@@ -2238,7 +2466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "O Phantasm funciona sem servidor?",
-            "a": "Não. A página da App Store diz que ele exige um servidor compatível com a OpenAI que você fornece, por exemplo o Ollama no seu próprio computador; segundo a política de privacidade, só a transcrição de voz roda no celular."
+            "a": "Não. A página da App Store diz que ele exige um servidor compatível com a OpenAI que você fornece, por exemplo o Ollama no seu próprio computador; segundo a política de privacidade, as mensagens vão apenas para a URL de backend que você informa."
           },
           {
             "q": "Posso usar o Phantasm fora de casa?",
@@ -2251,23 +2479,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Posso usar o Phantasm com a Siri?",
             "a": "A página diz que você pode chamar o Phantasm pela Siri e pelos Atalhos; a profundidade dessa integração não é descrita."
+          },
+          {
+            "q": "O Phantasm está disponível na App Store do Brasil?",
+            "a": "Sim. Em 18 de dezembro de 2026 a consulta pública da Apple o encontrava no Brasil, nos Estados Unidos, no Reino Unido, na Suíça, no Japão, na Coreia do Sul e na Arábia Saudita, mas em nenhuma das 27 lojas da UE verificadas, incluindo Portugal, nem na China continental."
+          },
+          {
+            "q": "Por que o Phantasm não conecta ao meu servidor Ollama?",
+            "a": "Por padrão, o Ollama só escuta em 127.0.0.1, porta 11434, então o celular não o alcança até você definir OLLAMA_HOST, por exemplo como 0.0.0.0:11434. Verifique também se celular e computador estão na mesma rede ou VPN e se a URL inclui a porta. Faça isso apenas em uma rede de confiança."
+          },
+          {
+            "q": "Existe versão do Phantasm para iPad?",
+            "a": "A página da App Store (em inglês) diz “Only for iPhone” e “Designed for iPhone”. As fontes não descrevem uma interface própria para iPad."
+          },
+          {
+            "q": "O Phantasm é pago?",
+            "a": "A App Store o mostra como gratuito e não cita compras no app. O README chama contas, cobrança e sincronização na nuvem de camada premium adiada, então isso pode mudar. O servidor e os modelos rodam no seu próprio hardware."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Phantasm é um projeto jovem, com commits recentes, que dá ao iPhone um acesso gratuito e sem conta a um servidor Ollama, vLLM ou llama.cpp doméstico; sua política de privacidade declara não coletar dados. Em contrapartida, é só um cliente, exige um servidor que você executa, seu repositório não mostrava arquivo de licença em 13 de novembro de 2026 embora o site o chame de código aberto, e seu build mais recente do repositório não estava na App Store na verificação. Serve para quem já hospeda modelos e quer uma interface nativa; quem precisa de garantias de privacidade auditadas deve ler a política como uma declaração, não como prova."
+        "content": "O Phantasm dá ao iPhone um acesso gratuito e sem conta a um servidor Ollama, vLLM ou llama.cpp doméstico; sua política de privacidade declara não coletar dados. Em contrapartida, está sem atualização desde 16 de agosto de 2026 e pode não ter mais manutenção: confira antes de depender dele. É só um cliente que exige um servidor que você executa, o repositório não mostrava arquivo de licença em 18 de dezembro de 2026 embora o site o chame de código aberto, e não encontramos página nas lojas da UE nem na China continental. Serve para quem já hospeda modelos e consegue baixá-lo na sua App Store; quem precisa de garantias de privacidade auditadas deve ler a política como uma declaração, não como prova."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Phantasm na App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — descrição, histórico de versões, requisitos e rótulo de privacidade, consultados em 13 de novembro de 2026.",
-          "[Site do Phantasm](https://getphantasm.com) — lista de recursos e passos de configuração, consultados em 13 de novembro de 2026.",
+          "[Phantasm na App Store](https://apps.apple.com/br/app/phantasm/id6785720059) — descrição, histórico de versões, requisitos e rótulo de privacidade, consultados em 18 de dezembro de 2026.",
+          "[Site do Phantasm](https://getphantasm.com) — lista de recursos e passos de configuração, consultados em 18 de dezembro de 2026.",
           "[Política de privacidade do Phantasm](https://getphantasm.com/privacy.html) — fluxo de dados, armazenamento e transcrição no aparelho, atualizada pela última vez em 2 de julho de 2026.",
-          "[Página de suporte do Phantasm](https://getphantasm.com/support.html) — configuração e contato, consultada em 13 de novembro de 2026.",
-          "[Phantasm no GitHub](https://github.com/benthecarman/phantasm) — README, commits, tags e lista de arquivos, consultados em 13 de novembro de 2026."
+          "[Página de suporte do Phantasm](https://getphantasm.com/support.html) — configuração e contato, consultada em 18 de dezembro de 2026.",
+          "[Phantasm no GitHub](https://github.com/benthecarman/phantasm) — README, commits, tags e lista de arquivos, consultados em 18 de dezembro de 2026.",
+          "[Consulta iTunes da Apple, loja alemã](https://itunes.apple.com/lookup?id=6785720059&country=de) — disponibilidade por loja, repetida para outros países, consultada em 18 de dezembro de 2026.",
+          "[Cargo.toml do orquestrador](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — versão do pacote e licença declarada, consultado em 18 de dezembro de 2026.",
+          "[FAQ do Ollama](https://docs.ollama.com/faq) — endereço, porta e OLLAMA_HOST padrão, consultado em 18 de dezembro de 2026."
         ]
       },
       "relatedReading": {
@@ -2287,13 +2534,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-ar.webp",
     "title": "مراجعة Phantasm: تطبيق دردشة بالذكاء الاصطناعي المستضاف ذاتيًا لـ iPhone",
     "seoTitle": "مراجعة Phantasm: دردشة ذكاء اصطناعي لخادمك على iPhone",
-    "intro": "Phantasm تطبيق دردشة مجاني لـ iPhone مدرج باسم المطوّر Benjamin Carman، يتصل بخادم ذكاء اصطناعي تشغّله بنفسك مثل Ollama أو vLLM أو llama.cpp ولا يطلب حسابًا. لا يشغّل التطبيق النماذج على الهاتف: فهو العميل فقط، ويضيف خادم مساعد اختياري البحث على الويب وتوليد الصور. تستند هذه المراجعة إلى [صفحة App Store](https://apps.apple.com/us/app/phantasm/id6785720059) و[الموقع الرسمي](https://getphantasm.com) و[سياسة الخصوصية](https://getphantasm.com/privacy.html) و[مستودع GitHub](https://github.com/benthecarman/phantasm)، وقد جرى الاطلاع عليها في 13 نوفمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله.",
+    "intro": "Phantasm تطبيق دردشة مجاني لـ iPhone مدرج باسم المطوّر Benjamin Carman، يتصل بخادم ذكاء اصطناعي محلي تشغّله بنفسك مثل Ollama أو vLLM أو llama.cpp ولا يطلب حسابًا. لا يشغّل التطبيق النماذج على الهاتف: فهو العميل فقط، ويضيف خادم مساعد اختياري البحث على الويب وتوليد الصور. تستند هذه المراجعة إلى [صفحة App Store](https://apps.apple.com/sa/app/phantasm/id6785720059?l=ar) و[الموقع الرسمي](https://getphantasm.com) و[سياسة الخصوصية](https://getphantasm.com/privacy.html) و[مستودع GitHub](https://github.com/benthecarman/phantasm)، وقد جرى الاطلاع عليها في 18 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله.",
     "metaDescription": "مراجعة Phantasm: تطبيق دردشة مجاني لـ iPhone يتصل بخادم Ollama أو vLLM أو llama.cpp. بحسب المطوّر لا حساب ولا قياس عن بُعد. لم تختبره PromptQuorum.",
     "twitterDescription": "مراجعة Phantasm: عميل دردشة مجاني لـ iPhone يتصل بخادم Ollama أو vLLM أو llama.cpp الخاص بك، بلا حساب. ما تؤكده المصادر وما لا تؤكده.",
     "audience": "مالكو iPhone الذين يشغّلون Ollama أو vLLM أو llama.cpp في المنزل ويريدون معرفة ما يفعله Phantasm وكم يكلّف وما الادعاءات التي تتركها المصادر دون تأكيد.",
@@ -2315,18 +2562,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm (الإصدار 1.2 على App Store، صدر في 25 يوليو 2026) تطبيق دردشة مجاني لـ iPhone يتحدث مع خادم ذكاء اصطناعي متوافق مع OpenAI تشغّله بنفسك، فتعمل النماذج على عتادك أنت لا على الهاتف.** يقول المطوّر إنه لا توجد حسابات ولا تحليلات ولا قياس عن بُعد؛ وكل ما هنا مأخوذ من صفحة App Store والموقع الرسمي وسياسة الخصوصية ومستودع GitHub، ولم تختبر PromptQuorum التطبيق.",
+    "leadAnswerBlock": "**Phantasm تطبيق دردشة مجاني لـ iPhone يتصل بخادم Ollama أو vLLM أو llama.cpp الذي تشغّله بنفسك، ولا يشغّل أي نموذج على الهاتف.** لم يصدر أي تحديث منذ 16 أغسطس 2026. لم تختبره PromptQuorum.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Phantasm نماذج الذكاء الاصطناعي على iPhone؟",
-        "answer": "لا. بحسب المطوّر، التطبيق عميل فقط: يرسل رسائلك إلى عنوان الخادم الذي تدخله، وهو عادةً جهاز في شبكتك الخاصة، ولا يعمل على الجهاز سوى تحويل الكلام إلى نص.",
+        "answer": "لا. بحسب المطوّر، التطبيق عميل فقط: يرسل رسائلك إلى عنوان الخادم الذي تدخله، وهو عادةً جهاز في شبكتك الخاصة، ويجري تحويل الإملاء إلى نص على الجهاز.",
         "bullets": [
           "يعمل أي خادم متوافق مع OpenAI، بما في ذلك نسخة Ollama بسيطة.",
           "يضيف خادم منسّق اختياري البحث على الويب وتوليد الصور وأوضاع البحث.",
           "تغطي ملفات تعريف الخوادم المتعددة الشبكة المنزلية وVPN والأنفاق.",
           "يمكن إرفاق الصور والملفات بالدردشة، ويعمل الإملاء الصوتي على الجهاز."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2349,6 +2596,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "كيف تبدأ",
         "anchor": "getting-started"
+      },
+      {
+        "label": "مشكلات الاتصال وحلولها",
+        "anchor": "connection-problems"
       },
       {
         "label": "الميزات التي تؤكدها المصادر",
@@ -2403,16 +2654,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: إصدار App Store 1.2 مؤرخ في 25 يوليو 2026، وآخر إيداع (commit) في المستودع، وهو رفع رقم البناء إلى 1.3، مؤرخ في 16 أغسطس 2026؛ ولم يعرض App Store الإصدار 1.3 في 13 نوفمبر 2026.",
+          "الصيانة: لا تحديث منذ 16 أغسطس 2026، وهو تاريخ آخر إيداع (commit) في المستودع (رفع رقم البناء إلى 1.3)؛ وإصدار App Store 1.2 مؤرخ في 25 يوليو 2026. قد يكون المشروع بلا صيانة، فتحقّق قبل الاعتماد عليه.",
           "التكلفة: تنزيل مجاني؛ ويصف ملف README في المستودع الحسابات والفوترة والمزامنة السحابية بأنها طبقة مميزة مؤجلة.",
           "المنصة: iPhone بنظام iOS 18 أو أحدث؛ وتعرض الصفحة أيضًا متطلبات Mac وApple Vision لكنها تقول إن التطبيق مصمم لـ iPhone.",
-          "الشيفرة: يصف الموقع وسياسة الخصوصية التطبيق والخادم بأنهما مفتوحا المصدر، لكن المستودع لم يُظهر ملف ترخيص عند التحقق.",
-          "الجهة المطوّرة: Benjamin Carman هو البائع على App Store، وصدر أول إصدار في 8 يوليو 2026."
+          "الشيفرة: يصف الموقع التطبيق والخادم بأنهما مفتوحا المصدر. لم يُظهر المستودع ملف ترخيص في 18 ديسمبر 2026، ووحده ملف Cargo.toml للمنسّق يعلن MIT.",
+          "الجهة المطوّرة: Benjamin Carman هو البائع على App Store، وصدر أول إصدار في 8 يوليو 2026.",
+          "التوفر: في 18 ديسمبر 2026 وجد استعلام App Store تطبيق Phantasm في السعودية والإمارات ومصر والولايات المتحدة وغيرها، ولم يجده في ألمانيا أو فرنسا أو إسبانيا أو البر الرئيسي للصين."
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "تحذير بشأن الصيانة: لم يصدر أي تحديث منذ 16 أغسطس 2026 (آخر إيداع في المستودع). قد يكون المشروع بلا صيانة، فتحقّق من المستودع قبل الاعتماد عليه."
+          },
+          {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى صفحة App Store والموقع الرسمي وسياسة الخصوصية وصفحة الدعم ومستودع GitHub، وقد جرى الاطلاع عليها في 13 نوفمبر 2026. لم تثبّت PromptQuorum التطبيق أو المنسّق ولم تشغّلهما ولم تقِس أداءهما، لذا لا تُقيَّم السرعة ولا جودة الإجابات ولا جهد الإعداد."
+            "text": "تستند هذه المراجعة إلى صفحة App Store والموقع الرسمي وسياسة الخصوصية وصفحة الدعم ومستودع GitHub، وقد جرى الاطلاع عليها في 18 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق أو المنسّق ولم تشغّلهما ولم تقِس أداءهما، لذا لا تُقيَّم السرعة ولا جودة الإجابات ولا جهد الإعداد."
           }
         ]
       },
@@ -2437,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخيار": "iPhone",
-            "كيف تحصل عليه": "[Phantasm على App Store](https://apps.apple.com/us/app/phantasm/id6785720059)، تنزيل مجاني"
+            "كيف تحصل عليه": "[Phantasm على App Store](https://apps.apple.com/sa/app/phantasm/id6785720059?l=ar)، تنزيل مجاني"
           },
           {
             "الخيار": "الموقع",
@@ -2456,7 +2712,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "كيف تحصل عليه": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm)، بلا ملف ترخيص"
           }
         ],
-        "note": "الإصدار الذي رُوجع: 1.2، صدر في 25 يوليو 2026 بحسب App Store؛ وحجم التطبيق 19.1 MB. لا يتضمن التطبيق نموذجًا مدمجًا، لذا تحتاج أيضًا إلى خادم تتحدث معه. تعرض الصفحة السعر مجانيًا ولا تذكر مشتريات داخل التطبيق."
+        "note": "الإصدار الذي رُوجع: 1.2، صدر في 25 يوليو 2026 بحسب App Store؛ وحجم التطبيق 19.1 MB. لا يتضمن التطبيق نموذجًا مدمجًا، لذا تحتاج أيضًا إلى خادم تتحدث معه. تعرض الصفحة السعر مجانيًا ولا تذكر مشتريات داخل التطبيق.",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "ليس متاحًا في كل متاجر App Store: في 18 ديسمبر 2026 لم يُرجع استعلام Apple العام أي صفحة في أي من متاجر الاتحاد الأوروبي الـ27 التي تحققنا منها ولا في البر الرئيسي للصين. وأرجع صفحة في السعودية والإمارات ومصر والولايات المتحدة والمملكة المتحدة واليابان وغيرها. ولا تذكر المصادر سببًا."
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2518,6 +2780,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "مشكلات الاتصال وحلولها",
+        "content": [
+          "**تتعلق معظم مشكلات البداية بقدرة iPhone على الوصول إلى الخادم.** تستند النقاط الثلاث الأولى إلى صفحة دعم المطوّر، والرابعة إلى الأسئلة الشائعة في Ollama."
+        ],
+        "items": [
+          "**تعذّر الاتصال.** تأكد من أن الهاتف يصل إلى عنوان الخادم، مثلًا على شبكة Wi-Fi نفسها، وأن الرابط يتضمن المنفذ الصحيح.",
+          "**قائمة النماذج فارغة.** تحقّق من الرمز (token) ومن وجود نموذج واحد على الأقل منزَّل في Ollama.",
+          "**لا تظهر أزرار البحث على الويب أو الصور.** تظهر فقط عندما يشير التطبيق إلى المنسّق ويوفّر هذه الوظائف؛ وخادم Ollama وحده يقدّم دردشة عادية.",
+          "**Ollama على حاسوب آخر.** يستمع Ollama افتراضيًا على 127.0.0.1 بالمنفذ 11434 فقط. ليقبل اتصال الهاتف اضبط OLLAMA_HOST على 0.0.0.0:11434 وأعد تشغيل Ollama، كما توضح [الأسئلة الشائعة في Ollama](https://docs.ollama.com/faq)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "فتح Ollama على شبكتك يتيح للأجهزة الأخرى فيها الوصول إليه، فلا تفعل ذلك إلا على شبكة تثق بها. لم تنفّذ PromptQuorum هذه الخطوات مع Phantasm."
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات التي تؤكدها المصادر",
@@ -2562,9 +2843,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**الأداء.** لم تُختبر السرعة ولا استهلاك البطارية ولا السلوك في الدردشات الطويلة جدًا.",
           "**المنسّق.** لم يُشغَّل البحث على الويب ولا توليد الصور عبر ComfyUI ولا حلقة الأدوات؛ ويصف README المشروع بأنه إصدار MVP.",
-          "**الترخيص.** يصف الموقع التطبيق والخادم بأنهما مفتوحا المصدر، لكن المستودع لم يُظهر ملف ترخيص في 13 نوفمبر 2026، فلا تُذكر شروط إعادة الاستخدام.",
+          "**الترخيص.** يصف الموقع التطبيق والخادم بأنهما مفتوحا المصدر، لكن المستودع لم يُظهر ملف ترخيص في 18 ديسمبر 2026. يعلن ملف Cargo.toml للمنسّق رخصة MIT، ولا تُذكر شروط لتطبيق iOS.",
           "**أجهزة أخرى.** تعرض الصفحة متطلبات Mac وApple Vision لكنها تقول إن التطبيق مصمم لـ iPhone؛ ولا يُوصَف دعم iPad وMac.",
-          "**أحدث بناء.** يحتوي المستودع على رفع لرقم البناء إلى الإصدار 1.3 بتاريخ 16 أغسطس 2026 لم تعرضه صفحة App Store في 13 نوفمبر 2026."
+          "**أحدث بناء.** يحتوي المستودع على رفع لرقم البناء إلى الإصدار 1.3 بتاريخ 16 أغسطس 2026 لم تكن صفحة App Store تعرضه حتى 18 ديسمبر 2026."
         ]
       },
       "vsAlternatives": {
@@ -2605,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل يعمل Phantasm دون خادم؟",
-            "a": "لا. تقول صفحة App Store إنه يتطلب خادمًا متوافقًا مع OpenAI توفّره بنفسك، مثل Ollama على جهازك؛ وبحسب سياسة الخصوصية لا يعمل على الهاتف سوى تحويل الكلام إلى نص."
+            "a": "لا. تقول صفحة App Store إنه يتطلب خادمًا متوافقًا مع OpenAI توفّره بنفسك، مثل Ollama على جهازك؛ وبحسب سياسة الخصوصية تذهب الرسائل إلى عنوان الخادم الذي تدخله فقط."
           },
           {
             "q": "هل يمكنني استخدام Phantasm خارج المنزل؟",
@@ -2618,23 +2899,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "هل يمكنني استخدام Phantasm مع Siri؟",
             "a": "تقول الصفحة إنه يمكنك سؤال Phantasm عبر Siri والاختصارات؛ ولا يُوصَف مدى عمق هذا التكامل."
+          },
+          {
+            "q": "هل يتوفر Phantasm في كل متاجر App Store؟",
+            "a": "لا. في 18 ديسمبر 2026 وجده استعلام Apple العام في السعودية والإمارات ومصر والولايات المتحدة والمملكة المتحدة واليابان وغيرها، ولم يجده في أي من متاجر الاتحاد الأوروبي الـ27 التي تحققنا منها ولا في البر الرئيسي للصين. لا يُذكر سبب، وقد يتغير ذلك."
+          },
+          {
+            "q": "لماذا لا يتصل Phantasm بخادم Ollama لديّ؟",
+            "a": "يستمع Ollama افتراضيًا على 127.0.0.1 بالمنفذ 11434 فقط، فلا يصل إليه الهاتف حتى تضبط OLLAMA_HOST على 0.0.0.0:11434 مثلًا. تحقّق أيضًا من أن الهاتف والحاسوب على الشبكة أو VPN نفسها وأن الرابط يتضمن المنفذ. لا تفعل ذلك إلا على شبكة تثق بها."
+          },
+          {
+            "q": "هل توجد نسخة iPad من Phantasm؟",
+            "a": "تذكر صفحة App Store الإنجليزية «Only for iPhone» و«Designed for iPhone». لا تصف المصادر واجهة مخصصة لـ iPad."
+          },
+          {
+            "q": "هل Phantasm مدفوع؟",
+            "a": "يعرضه App Store على أنه مجاني ولا يذكر عمليات شراء داخل التطبيق. ويصف ملف README الحسابات والفوترة والمزامنة السحابية بأنها طبقة مدفوعة مؤجلة، فقد يتغير ذلك. يعمل الخادم والنماذج على عتادك أنت."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "Phantasm مشروع فتيّ بإيداعات (commits) حديثة يمنح iPhone طريقة مجانية وبلا حساب للوصول إلى خادم Ollama أو vLLM أو llama.cpp في المنزل، وتعلن سياسة الخصوصية أنه لا يجمع بيانات. في المقابل هو عميل فقط، ويحتاج إلى خادم تشغّله بنفسك، ولم يُظهر مستودعه ملف ترخيص في 13 نوفمبر 2026 مع أن الموقع يصفه بأنه مفتوح المصدر، ولم يكن أحدث بناء في المستودع على App Store عند التحقق. يناسب من يستضيفون النماذج أصلًا ويريدون واجهة أصلية؛ ومن يحتاج إلى ضمانات خصوصية مدقَّقة فعليه أن يقرأ السياسة بوصفها إفادة لا دليلًا."
+        "content": "يمنح Phantasm هاتف iPhone طريقة مجانية وبلا حساب للوصول إلى خادم Ollama أو vLLM أو llama.cpp في المنزل، وتعلن سياسة الخصوصية أنه لا يجمع بيانات. في المقابل لم يصدر أي تحديث منذ 16 أغسطس 2026 وقد يكون بلا صيانة، فتحقّق قبل الاعتماد عليه. وهو عميل فقط يحتاج إلى خادم تشغّله بنفسك، ولم يُظهر المستودع ملف ترخيص في 18 ديسمبر 2026 مع أن الموقع يصفه بأنه مفتوح المصدر، ولم نجد له صفحة في متاجر الاتحاد الأوروبي ولا في البر الرئيسي للصين. يناسب من يستضيفون النماذج أصلًا ويستطيعون الحصول عليه من متجرهم؛ ومن يحتاج إلى ضمانات خصوصية مدقَّقة فعليه أن يقرأ السياسة بوصفها إفادة لا دليلًا."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[Phantasm على App Store](https://apps.apple.com/us/app/phantasm/id6785720059) — الوصف وسجل الإصدارات والمتطلبات وبطاقة الخصوصية، اطُّلع عليها في 13 نوفمبر 2026.",
-          "[موقع Phantasm](https://getphantasm.com) — قائمة الميزات وخطوات الإعداد، اطُّلع عليه في 13 نوفمبر 2026.",
+          "[Phantasm على App Store](https://apps.apple.com/sa/app/phantasm/id6785720059?l=ar) — الوصف وسجل الإصدارات والمتطلبات وبطاقة الخصوصية، اطُّلع عليها في 18 ديسمبر 2026.",
+          "[موقع Phantasm](https://getphantasm.com) — قائمة الميزات وخطوات الإعداد، اطُّلع عليه في 18 ديسمبر 2026.",
           "[سياسة خصوصية Phantasm](https://getphantasm.com/privacy.html) — تدفق البيانات والتخزين والتحويل الصوتي على الجهاز، حُدّثت آخر مرة في 2 يوليو 2026.",
-          "[صفحة دعم Phantasm](https://getphantasm.com/support.html) — الإعداد ومعلومات التواصل، اطُّلع عليها في 13 نوفمبر 2026.",
-          "[Phantasm على GitHub](https://github.com/benthecarman/phantasm) — README والإيداعات والوسوم وقائمة الملفات، اطُّلع عليها في 13 نوفمبر 2026."
+          "[صفحة دعم Phantasm](https://getphantasm.com/support.html) — الإعداد ومعلومات التواصل، اطُّلع عليها في 18 ديسمبر 2026.",
+          "[Phantasm على GitHub](https://github.com/benthecarman/phantasm) — README والإيداعات والوسوم وقائمة الملفات، اطُّلع عليها في 18 ديسمبر 2026.",
+          "[استعلام iTunes من Apple، المتجر الألماني](https://itunes.apple.com/lookup?id=6785720059&country=de) — التوفر حسب المتجر، وكُرّر لبلدان أخرى، اطُّلع عليه في 18 ديسمبر 2026.",
+          "[ملف Cargo.toml للمنسّق](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — إصدار الحزمة والرخصة المعلنة، اطُّلع عليه في 18 ديسمبر 2026.",
+          "[الأسئلة الشائعة في Ollama](https://docs.ollama.com/faq) — العنوان والمنفذ الافتراضيان وOLLAMA_HOST، اطُّلع عليها في 18 ديسمبر 2026."
         ]
       },
       "relatedReading": {
@@ -2654,14 +2954,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-zh.webp",
     "title": "Phantasm 评测：面向 iPhone 的自托管 AI 聊天应用",
     "seoTitle": "Phantasm 评测：iPhone 自托管 AI 聊天应用",
-    "intro": "Phantasm 是一款免费的 iPhone 聊天应用，开发者署名为 Benjamin Carman，可连接你自己运行的 AI 后端（如 Ollama、vLLM 或 llama.cpp），无需账号。它不在手机上运行模型：应用只是客户端，可选的配套服务器负责补充网页搜索和图像生成。本评测基于 [App Store 页面](https://apps.apple.com/us/app/phantasm/id6785720059)、[官方网站](https://getphantasm.com)、[隐私政策](https://getphantasm.com/privacy.html)和 [GitHub 仓库](https://github.com/benthecarman/phantasm)，查证日期为 2026 年 11 月 13 日。PromptQuorum 没有安装或运行过它。",
-    "metaDescription": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天应用，开发者称无账号、无遥测。尚未实测。",
+    "intro": "Phantasm 是一款免费的 iPhone 聊天应用，开发者署名为 Benjamin Carman，可连接你自己运行的本地 AI 后端（如 Ollama、vLLM 或 llama.cpp），无需账号。它不在手机上运行模型：应用只是客户端，可选的配套服务器负责补充网页搜索和图像生成。本评测基于 [App Store 页面](https://apps.apple.com/us/app/phantasm/id6785720059)、[官方网站](https://getphantasm.com)、[隐私政策](https://getphantasm.com/privacy.html)和 [GitHub 仓库](https://github.com/benthecarman/phantasm)，查证日期为 2026 年 12 月 18 日。PromptQuorum 没有安装或运行过它。",
+    "metaDescription": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的 iPhone 聊天应用。2026年12月18日中国大陆 App Store 未收录。尚未实测。",
     "twitterDescription": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天客户端，无需账号。来源能证实什么，不能证实什么。",
     "audience": "在家运行 Ollama、vLLM 或 llama.cpp 的 iPhone 用户，想了解 Phantasm 的功能、费用，以及来源尚未证实的说法。",
     "readTime": "阅读约6分钟",
@@ -2682,18 +2982,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm（App Store 版本 1.2，2026 年 7 月 25 日发布）是一款免费的 iPhone 聊天应用，连接你自己运行的 OpenAI 兼容 AI 服务器，因此模型运行在你的硬件上，而不是手机上。** 开发者表示没有账号、分析和遥测；本文所有说法均来自 App Store 页面、官方网站、隐私政策和 GitHub 仓库，PromptQuorum 没有测试过该应用。",
+    "leadAnswerBlock": "**Phantasm 是一款免费的 iPhone 聊天应用，用于连接你自己运行的 Ollama、vLLM 或 llama.cpp 服务器，手机上不运行模型。** 它自 2026 年 8 月 16 日起没有更新，且 2026 年 12 月 18 日中国大陆 App Store 未收录。PromptQuorum 未测试过。",
     "quickAnswerTop": {
       "zh": {
         "question": "Phantasm 会在 iPhone 上运行 AI 模型吗？",
-        "answer": "不会。据开发者说明，应用只是客户端：它把你的消息发送到你填写的后端地址（通常是你自己网络中的一台机器），只有语音转写在设备上运行。",
+        "answer": "不会。据开发者说明，应用只是客户端：它把你的消息发送到你填写的后端地址（通常是你自己网络中的一台机器）；语音输入在设备上转写。",
         "bullets": [
           "任何 OpenAI 兼容服务器都可使用，包括未加任何扩展的 Ollama 实例。",
           "可选的编排器服务器可增加网页搜索、图像生成和研究模式。",
           "多个后端配置文件覆盖家庭网络、VPN 或隧道方案。",
           "可以向聊天附加照片和文件，语音输入在设备上运行。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2716,6 +3016,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "上手步骤",
         "anchor": "getting-started"
+      },
+      {
+        "label": "连接问题与解决办法",
+        "anchor": "connection-problems"
       },
       {
         "label": "来源证实的功能",
@@ -2770,16 +3074,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：App Store 版本 1.2 的日期为 2026 年 7 月 25 日，仓库最近一次提交（构建号升至 1.3）为 2026 年 8 月 16 日；截至 2026 年 11 月 13 日，App Store 尚未列出 1.3。",
+          "维护情况：自 2026 年 8 月 16 日（仓库最近一次提交，构建号升至 1.3）以来没有更新；App Store 版本 1.2 的日期为 2026 年 7 月 25 日。该项目可能已无人维护，使用前请自行核实。",
           "费用：免费下载；仓库 README 将账号、计费和云同步称为推迟的高级层。",
           "平台：iOS 18 及以上的 iPhone；页面也显示了 Mac 和 Apple Vision 的要求，但称该应用是为 iPhone 设计的。",
-          "源代码：官网和隐私政策称应用与服务器为开源，但查证时仓库中未见许可证文件。",
-          "开发方：App Store 上的销售方是 Benjamin Carman，首个版本发布于 2026 年 7 月 8 日。"
+          "源代码：官网称应用与服务器为开源。截至 2026 年 12 月 18 日仓库中未见许可证文件，只有编排器的 Cargo.toml 声明为 MIT。",
+          "开发方：App Store 上的销售方是 Benjamin Carman，首个版本发布于 2026 年 7 月 8 日。",
+          "上架范围：2026 年 12 月 18 日的 App Store 查询在美国、日本等地区找到了 Phantasm，但在中国大陆、德国、法国和西班牙未找到。"
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "维护警告：自 2026 年 8 月 16 日（仓库最近一次提交）以来没有更新。该项目可能已无人维护，使用前请查看仓库。"
+          },
+          {
             "type": "note",
-            "text": "本评测基于 App Store 页面、官方网站、隐私政策、支持页面和 GitHub 仓库，查证日期为 2026 年 11 月 13 日。PromptQuorum 没有安装、运行或测评该应用及编排器，因此速度、回答质量和部署难度均未评估。"
+            "text": "本评测基于 App Store 页面、官方网站、隐私政策、支持页面和 GitHub 仓库，查证日期为 2026 年 12 月 18 日。PromptQuorum 没有安装、运行或测评该应用及编排器，因此速度、回答质量和部署难度均未评估。"
           }
         ]
       },
@@ -2795,7 +3104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "获取方式",
         "content": [
-          "**Phantasm 是 iPhone 上的免费 App Store 下载项；来源中没有提到 Android、Windows 或网页版本。**"
+          "**Phantasm 在已上架的 App Store 中可免费下载到 iPhone；来源中没有提到 Android、Windows 或网页版本。**"
         ],
         "columns": [
           "选项",
@@ -2804,7 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "选项": "iPhone",
-            "获取方式": "[App Store 上的 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059)，免费下载"
+            "获取方式": "[App Store 上的 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059)，在已上架地区免费下载"
           },
           {
             "选项": "官方网站",
@@ -2823,7 +3132,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm)，无许可证文件"
           }
         ],
-        "note": "评测版本：1.2，据 App Store 发布于 2026 年 7 月 25 日；应用大小为 19.1 MB。应用不内置模型，因此你还需要一台可对话的服务器。页面显示价格为免费，未提到应用内购买。"
+        "note": "评测版本：1.2，据 App Store 发布于 2026 年 7 月 25 日；应用大小为 19.1 MB。应用不内置模型，因此你还需要一台可对话的服务器。页面显示价格为免费，未提到应用内购买。",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "并非所有国家和地区的 App Store 都有：2026 年 12 月 18 日，苹果公开查询接口在我们查验的 27 个欧盟商店以及中国大陆均未返回该应用；在美国、英国、瑞士、日本、韩国、巴西和沙特阿拉伯则有收录。公开资料未说明原因。"
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2885,6 +3200,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "连接问题与解决办法",
+        "content": [
+          "**首次使用的问题大多取决于 iPhone 能否访问服务器。** 前三点依据开发者的支持页面，第四点依据 Ollama 常见问题。"
+        ],
+        "items": [
+          "**无法连接。** 确认手机能访问服务器地址（例如处于同一 Wi-Fi 网络），且 URL 中的端口正确。",
+          "**模型列表为空。** 检查令牌，并确认 Ollama 中至少下载了一个模型。",
+          "**没有网页搜索或图像按钮。** 只有当应用指向编排器且其提供这些功能时才会出现；单独的 Ollama 服务器只能进行普通聊天。",
+          "**另一台电脑上的 Ollama。** Ollama 默认只监听 127.0.0.1 的 11434 端口。要让手机连接，请按 [Ollama 常见问题](https://docs.ollama.com/faq)将 OLLAMA_HOST 设为 0.0.0.0:11434 并重启 Ollama。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "将 Ollama 开放到网络后，同一网络中的其他设备也能访问它，请只在可信网络中这样做。PromptQuorum 没有用 Phantasm 执行过这些步骤。"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "来源证实的功能",
@@ -2929,9 +3263,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**性能。** 速度、耗电以及在超长聊天中的表现均未测试。",
           "**编排器。** 网页搜索、ComfyUI 图像生成和工具循环均未运行；README 称该项目为 MVP 构建。",
-          "**许可证。** 官网称应用与服务器为开源，但截至 2026 年 11 月 13 日仓库中未见许可证文件，因此未说明复用条款。",
+          "**许可证。** 官网称应用与服务器为开源，但截至 2026 年 12 月 18 日仓库中未见许可证文件。编排器的 Cargo.toml 声明为 MIT，iOS 应用的条款未说明。",
           "**其他设备。** 页面显示了 Mac 和 Apple Vision 的要求，却称应用是为 iPhone 设计的；未描述对 iPad 和 Mac 的支持。",
-          "**最新构建。** 仓库中有一个 2026 年 8 月 16 日的 1.3 版构建号提升，而 App Store 页面在 2026 年 11 月 13 日并未显示。"
+          "**最新构建。** 仓库中有一个 2026 年 8 月 16 日的 1.3 版构建号提升，截至 2026 年 12 月 18 日 App Store 页面仍未显示。"
         ]
       },
       "vsAlternatives": {
@@ -2972,7 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "没有服务器，Phantasm 能用吗？",
-            "a": "不能。App Store 页面称它需要你自己提供的 OpenAI 兼容服务器，例如你自己机器上的 Ollama；据隐私政策，只有语音转写在手机上运行。"
+            "a": "不能。App Store 页面称它需要你自己提供的 OpenAI 兼容服务器，例如你自己机器上的 Ollama；据隐私政策，消息只发送到你填写的后端地址。"
           },
           {
             "q": "出门在外还能用 Phantasm 吗？",
@@ -2985,23 +3319,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "能通过 Siri 使用 Phantasm 吗？",
             "a": "页面称可以通过 Siri 和快捷指令向 Phantasm 提问；这种集成有多深，未作说明。"
+          },
+          {
+            "q": "中国大陆 App Store 能下载 Phantasm 吗？",
+            "a": "2026 年 12 月 18 日不能查到：苹果公开查询接口在中国大陆以及我们查验的 27 个欧盟商店均未返回该应用，而在美国、英国、瑞士、日本、韩国、巴西和沙特阿拉伯有收录。公开资料未说明原因，情况可能变化。"
+          },
+          {
+            "q": "为什么 Phantasm 连不上我的 Ollama 服务器？",
+            "a": "Ollama 默认只监听 127.0.0.1 的 11434 端口，在你将 OLLAMA_HOST 设为例如 0.0.0.0:11434 之前，手机无法访问。还请确认手机和电脑在同一网络或 VPN 中，且 URL 包含端口。请只在可信网络中这样做。"
+          },
+          {
+            "q": "Phantasm 有 iPad 版吗？",
+            "a": "App Store 英文页面标注“Only for iPhone”和“Designed for iPhone”。公开资料未描述专门的 iPad 界面。"
+          },
+          {
+            "q": "Phantasm 收费吗？",
+            "a": "App Store 标为免费，未列出 App 内购买。README 将账号、计费和云同步称为推后的高级功能层，因此今后可能变化。服务器和模型运行在你自己的硬件上。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Phantasm 是一个近期仍有提交的年轻项目，为 iPhone 提供了免费、无账号地连接家中 Ollama、vLLM 或 llama.cpp 服务器的方式，其隐私政策声明不收集数据。另一方面，它只是客户端，需要你自己运行服务器，官网称其开源，但截至 2026 年 11 月 13 日仓库中未见许可证文件，且查证时仓库中最新的构建并未上架 App Store。它适合已经托管模型并想要原生前端的人；需要经过审计的隐私保证的人，应把该政策视为声明而非证明。"
+        "content": "Phantasm 让 iPhone 可以免费、无账号地连接家中的 Ollama、vLLM 或 llama.cpp 服务器，其隐私政策声明不收集数据。另一方面，它自 2026 年 8 月 16 日起没有更新，可能已无人维护，使用前请自行核实。它只是客户端，需要你自己运行服务器；官网称其开源，但截至 2026 年 12 月 18 日仓库中未见许可证文件；在欧盟和中国大陆的商店中我们未找到它。它适合已经托管模型并能在自己所在地区 App Store 下载到它的人；需要经过审计的隐私保证的人，应把该政策视为声明而非证明。"
       },
       "sources": {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[App Store 上的 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059) — 描述、版本历史、要求和隐私标签，查证于 2026 年 11 月 13 日。",
-          "[Phantasm 官方网站](https://getphantasm.com) — 功能列表和设置步骤，查证于 2026 年 11 月 13 日。",
+          "[App Store 上的 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059) — 描述、版本历史、要求和隐私标签，查证于 2026 年 12 月 18 日。",
+          "[Phantasm 官方网站](https://getphantasm.com) — 功能列表和设置步骤，查证于 2026 年 12 月 18 日。",
           "[Phantasm 隐私政策](https://getphantasm.com/privacy.html) — 数据流向、存储和设备端转写，最后更新于 2026 年 7 月 2 日。",
-          "[Phantasm 支持页面](https://getphantasm.com/support.html) — 设置和联系方式，查证于 2026 年 11 月 13 日。",
-          "[GitHub 上的 Phantasm](https://github.com/benthecarman/phantasm) — README、提交、标签和文件列表，查证于 2026 年 11 月 13 日。"
+          "[Phantasm 支持页面](https://getphantasm.com/support.html) — 设置和联系方式，查证于 2026 年 12 月 18 日。",
+          "[GitHub 上的 Phantasm](https://github.com/benthecarman/phantasm) — README、提交、标签和文件列表，查证于 2026 年 12 月 18 日。",
+          "[苹果 iTunes 查询（德国商店）](https://itunes.apple.com/lookup?id=6785720059&country=de) — 各商店上架情况，其他地区用同样方式核对，查证于 2026 年 12 月 18 日。",
+          "[编排器 Cargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — 软件包版本和声明的许可证，查证于 2026 年 12 月 18 日。",
+          "[Ollama 常见问题](https://docs.ollama.com/faq) — 默认地址、端口和 OLLAMA_HOST，查证于 2026 年 12 月 18 日。"
         ]
       },
       "relatedReading": {
@@ -3021,13 +3374,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
-    "next_refresh_due": "2027-05-13",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-18",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/phantasm-review-hero-ko.webp",
     "title": "Phantasm 리뷰: iPhone용 셀프호스팅 AI 채팅 앱",
     "seoTitle": "Phantasm 리뷰: iPhone용 셀프호스팅 AI 채팅 앱",
-    "intro": "Phantasm은 개발자 Benjamin Carman 명의로 등록된 무료 iPhone 채팅 앱으로, Ollama, vLLM, llama.cpp처럼 직접 운영하는 AI 백엔드에 연결하며 계정이 필요 없습니다. 모델을 휴대폰에서 실행하지 않습니다. 앱은 클라이언트 역할만 하고, 선택 사항인 보조 서버가 웹 검색과 이미지 생성을 더합니다. 이 리뷰는 2026년 11월 13일에 확인한 [App Store 페이지](https://apps.apple.com/us/app/phantasm/id6785720059), [공식 웹사이트](https://getphantasm.com), [개인정보 처리방침](https://getphantasm.com/privacy.html), [GitHub 저장소](https://github.com/benthecarman/phantasm)를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 실행해 보지 않았습니다.",
+    "intro": "Phantasm은 개발자 Benjamin Carman 명의로 등록된 무료 iPhone 채팅 앱으로, Ollama, vLLM, llama.cpp처럼 직접 운영하는 로컬 AI 백엔드에 연결하며 계정이 필요 없습니다. 모델을 휴대폰에서 실행하지 않습니다. 앱은 클라이언트 역할만 하고, 선택 사항인 보조 서버가 웹 검색과 이미지 생성을 더합니다. 이 리뷰는 2026년 12월 18일에 확인한 [App Store 페이지](https://apps.apple.com/kr/app/phantasm/id6785720059), [공식 웹사이트](https://getphantasm.com), [개인정보 처리방침](https://getphantasm.com/privacy.html), [GitHub 저장소](https://github.com/benthecarman/phantasm)를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 실행해 보지 않았습니다.",
     "metaDescription": "Phantasm 리뷰: 직접 운영하는 Ollama, vLLM, llama.cpp 서버용 무료 iPhone 채팅 앱. 개발자에 따르면 계정과 텔레메트리가 없습니다. 직접 테스트하지 않았습니다.",
     "twitterDescription": "Phantasm 리뷰: 직접 운영하는 Ollama, vLLM, llama.cpp 서버에 연결하는 무료 iPhone 채팅 클라이언트. 계정이 필요 없습니다. 출처가 확인하는 것과 확인하지 못한 것.",
     "audience": "집에서 Ollama, vLLM, llama.cpp를 운영하며 Phantasm이 무엇을 하는지, 비용은 얼마인지, 출처가 확인하지 못한 주장은 무엇인지 알고 싶은 iPhone 사용자.",
@@ -3049,18 +3402,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Mac"
     ],
-    "leadAnswerBlock": "**Phantasm(App Store 버전 1.2, 2026년 7월 25일 출시)은 직접 운영하는 OpenAI 호환 AI 서버와 대화하는 무료 iPhone 채팅 앱이며, 모델은 휴대폰이 아니라 사용자의 하드웨어에서 실행됩니다.** 개발자는 계정, 분석, 텔레메트리가 없다고 밝히고 있으며, 이 글의 모든 내용은 App Store 페이지, 공식 웹사이트, 개인정보 처리방침, GitHub 저장소에서 가져왔습니다. PromptQuorum은 앱을 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Phantasm은 직접 운영하는 Ollama, vLLM, llama.cpp 서버에 연결하는 무료 iPhone 채팅 앱이며, 휴대폰에서는 모델을 실행하지 않습니다.** 2026년 8월 16일 이후 업데이트가 없습니다. PromptQuorum은 테스트하지 않았습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Phantasm은 iPhone에서 AI 모델을 실행합니까?",
-        "answer": "아닙니다. 개발자에 따르면 앱은 클라이언트입니다. 입력한 백엔드 URL(보통 자신의 네트워크에 있는 컴퓨터)로 메시지를 보내며, 기기에서 실행되는 것은 음성 받아쓰기뿐입니다.",
+        "answer": "아닙니다. 개발자에 따르면 앱은 클라이언트입니다. 입력한 백엔드 URL(보통 자신의 네트워크에 있는 컴퓨터)로 메시지를 보냅니다. 음성 받아쓰기는 기기에서 처리됩니다.",
         "bullets": [
           "OpenAI 호환 서버라면 모두 사용할 수 있으며, 기본 Ollama 인스턴스도 가능합니다.",
           "선택 사항인 오케스트레이터 서버가 웹 검색, 이미지 생성, 리서치 모드를 더합니다.",
           "여러 백엔드 프로필로 홈 네트워크, VPN, 터널 구성을 지원합니다.",
           "채팅에 사진과 파일을 첨부할 수 있고, 음성 입력은 기기에서 실행됩니다."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -3083,6 +3436,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "시작하는 방법",
         "anchor": "getting-started"
+      },
+      {
+        "label": "연결 문제와 해결 방법",
+        "anchor": "connection-problems"
       },
       {
         "label": "출처가 확인한 기능",
@@ -3137,16 +3494,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: App Store 버전 1.2는 2026년 7월 25일자이고, 저장소의 마지막 커밋(1.3으로의 빌드 번호 증가)은 2026년 8월 16일자입니다. App Store는 2026년 11월 13일에 1.3을 표시하지 않았습니다.",
+          "유지 관리: 2026년 8월 16일(저장소의 마지막 커밋, 1.3으로의 빌드 번호 증가) 이후 업데이트가 없습니다. App Store 버전 1.2는 2026년 7월 25일자입니다. 더 이상 관리되지 않을 수 있으므로 의존하기 전에 확인하십시오.",
           "비용: 무료로 내려받을 수 있으며, 저장소 README는 계정, 결제, 클라우드 동기화를 보류된 프리미엄 계층으로 설명합니다.",
           "플랫폼: iOS 18 이상의 iPhone입니다. 페이지에는 Mac과 Apple Vision 요구 사항도 표시되지만 iPhone용으로 설계된 앱이라고 되어 있습니다.",
-          "소스: 공식 웹사이트와 개인정보 처리방침은 앱과 서버를 오픈소스라고 하지만, 확인 시점에 저장소에서 라이선스 파일이 보이지 않았습니다.",
-          "제작자: App Store 판매자는 Benjamin Carman이며, 첫 출시는 2026년 7월 8일입니다."
+          "소스: 공식 웹사이트는 앱과 서버를 오픈소스라고 합니다. 2026년 12월 18일 기준 저장소에 라이선스 파일이 보이지 않았으며, 오케스트레이터의 Cargo.toml만 MIT로 표기합니다.",
+          "제작자: App Store 판매자는 Benjamin Carman이며, 첫 출시는 2026년 7월 8일입니다.",
+          "배포 지역: 2026년 12월 18일 App Store 조회에서 한국, 미국, 일본 등에서는 확인되었지만 독일, 프랑스, 스페인, 중국 본토에서는 확인되지 않았습니다."
         ],
         "callouts": [
           {
+            "type": "warning",
+            "text": "유지 관리 경고: 2026년 8월 16일(저장소의 마지막 커밋) 이후 업데이트가 없습니다. 더 이상 관리되지 않을 수 있으므로 의존하기 전에 저장소를 확인하십시오."
+          },
+          {
             "type": "note",
-            "text": "이 리뷰는 2026년 11월 13일에 확인한 App Store 페이지, 공식 웹사이트, 개인정보 처리방침, 지원 페이지, GitHub 저장소를 바탕으로 합니다. PromptQuorum은 앱과 오케스트레이터를 설치, 실행, 벤치마크하지 않았으므로 속도, 답변 품질, 설정 난이도는 평가하지 않았습니다."
+            "text": "이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 공식 웹사이트, 개인정보 처리방침, 지원 페이지, GitHub 저장소를 바탕으로 합니다. PromptQuorum은 앱과 오케스트레이터를 설치, 실행, 벤치마크하지 않았으므로 속도, 답변 품질, 설정 난이도는 평가하지 않았습니다."
           }
         ]
       },
@@ -3171,7 +3533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "옵션": "iPhone",
-            "받는 방법": "[App Store의 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059), 무료 다운로드"
+            "받는 방법": "[App Store의 Phantasm](https://apps.apple.com/kr/app/phantasm/id6785720059), 무료 다운로드"
           },
           {
             "옵션": "웹사이트",
@@ -3190,7 +3552,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "받는 방법": "[github.com/benthecarman/phantasm](https://github.com/benthecarman/phantasm), 라이선스 파일 없음"
           }
         ],
-        "note": "확인한 버전: 1.2, App Store 기준 2026년 7월 25일 출시이며 앱 크기는 19.1 MB입니다. 앱에는 모델이 내장되어 있지 않으므로 대화할 서버가 따로 필요합니다. 페이지에는 가격이 무료로 표시되며 앱 내 구입은 언급되어 있지 않습니다."
+        "note": "확인한 버전: 1.2, App Store 기준 2026년 7월 25일 출시이며 앱 크기는 19.1 MB입니다. 앱에는 모델이 내장되어 있지 않으므로 대화할 서버가 따로 필요합니다. 페이지에는 가격이 무료로 표시되며 앱 내 구입은 언급되어 있지 않습니다.",
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "모든 국가의 App Store에 있지는 않습니다. 2026년 12월 18일 Apple의 공개 조회에서 확인한 유럽연합 27개 스토어와 중국 본토에는 페이지가 없었고, 한국, 미국, 영국, 스위스, 일본, 브라질, 사우디아라비아에는 있었습니다. 이유는 공개 자료에 나와 있지 않습니다."
+          }
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -3252,6 +3620,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "troubleshooting": {
+        "id": "connection-problems",
+        "title": "연결 문제와 해결 방법",
+        "content": [
+          "**처음 사용할 때의 문제는 대부분 iPhone이 서버에 접속할 수 있는지에 달려 있습니다.** 앞의 세 항목은 개발자의 지원 페이지를, 네 번째 항목은 Ollama FAQ를 따릅니다."
+        ],
+        "items": [
+          "**연결할 수 없습니다.** 같은 Wi-Fi 네트워크처럼 휴대폰이 서버 주소에 접속할 수 있는지, URL의 포트가 맞는지 확인합니다.",
+          "**모델 목록이 비어 있습니다.** 토큰과 함께 Ollama에 모델이 하나 이상 내려받아져 있는지 확인합니다.",
+          "**웹 검색이나 이미지 버튼이 없습니다.** 앱이 오케스트레이터를 가리키고 해당 기능이 제공될 때만 나타납니다. Ollama 서버만으로는 일반 채팅만 됩니다.",
+          "**다른 컴퓨터의 Ollama.** Ollama는 기본적으로 127.0.0.1의 11434 포트에서만 수신합니다. 휴대폰에서 접속하려면 [Ollama FAQ](https://docs.ollama.com/faq)의 설명대로 OLLAMA_HOST를 0.0.0.0:11434로 설정하고 다시 시작합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Ollama를 네트워크에 공개하면 같은 네트워크의 다른 기기도 접속할 수 있으므로 신뢰하는 네트워크에서만 하십시오. PromptQuorum은 이 단계를 Phantasm으로 실행해 보지 않았습니다."
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "출처가 확인한 기능",
@@ -3296,9 +3683,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**성능.** 속도, 배터리 사용량, 매우 긴 채팅에서의 동작은 테스트하지 않았습니다.",
           "**오케스트레이터.** 웹 검색, ComfyUI 이미지 생성, 도구 루프는 실행하지 않았으며, README는 프로젝트를 MVP 빌드라고 설명합니다.",
-          "**라이선스.** 공식 웹사이트는 앱과 서버를 오픈소스라고 하지만 2026년 11월 13일 기준 저장소에 라이선스 파일이 보이지 않아 재사용 조건이 명시되어 있지 않습니다.",
+          "**라이선스.** 공식 웹사이트는 오픈소스라고 하지만 2026년 12월 18일 기준 저장소에 라이선스 파일이 보이지 않았습니다. 오케스트레이터의 Cargo.toml은 MIT로 표기하지만 iOS 앱의 조건은 명시되어 있지 않습니다.",
           "**다른 기기.** 페이지에는 Mac과 Apple Vision 요구 사항이 표시되지만 iPhone용으로 설계된 앱이라고 되어 있으며, iPad와 Mac 지원은 설명되어 있지 않습니다.",
-          "**최신 빌드.** 저장소에는 2026년 8월 16일자 버전 1.3 빌드 번호 증가가 있으나 App Store 페이지는 2026년 11월 13일에 이를 표시하지 않았습니다."
+          "**최신 빌드.** 저장소에는 2026년 8월 16일자 버전 1.3 빌드 번호 증가가 있으나 App Store 페이지는 2026년 12월 18일에도 이를 표시하지 않았습니다."
         ]
       },
       "vsAlternatives": {
@@ -3339,7 +3726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Phantasm은 서버 없이 작동합니까?",
-            "a": "아닙니다. App Store 페이지에 따르면 직접 마련하는 OpenAI 호환 서버(예: 자신의 컴퓨터에서 실행하는 Ollama)가 필요하며, 개인정보 처리방침에 따르면 휴대폰에서 실행되는 것은 음성 받아쓰기뿐입니다."
+            "a": "아닙니다. App Store 페이지에 따르면 직접 마련하는 OpenAI 호환 서버(예: 자신의 컴퓨터에서 실행하는 Ollama)가 필요하며, 개인정보 처리방침에 따르면 메시지는 입력한 백엔드 URL로만 전송됩니다."
           },
           {
             "q": "집 밖에서도 Phantasm을 쓸 수 있습니까?",
@@ -3352,23 +3739,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Phantasm을 Siri와 함께 쓸 수 있습니까?",
             "a": "페이지에 따르면 Siri와 단축어에서 Phantasm에 물어볼 수 있습니다. 이 연동이 얼마나 깊은지는 설명되어 있지 않습니다."
+          },
+          {
+            "q": "Phantasm은 모든 국가의 App Store에서 받을 수 있습니까?",
+            "a": "아닙니다. 2026년 12월 18일 Apple의 공개 조회에서 한국, 미국, 영국, 스위스, 일본, 브라질, 사우디아라비아에서는 확인되었지만, 확인한 유럽연합 27개 스토어와 중국 본토에서는 확인되지 않았습니다. 이유는 나와 있지 않으며 바뀔 수 있습니다."
+          },
+          {
+            "q": "Phantasm이 Ollama 서버에 연결되지 않는 이유는 무엇입니까?",
+            "a": "Ollama는 기본적으로 127.0.0.1의 11434 포트에서만 수신하므로, OLLAMA_HOST를 예를 들어 0.0.0.0:11434로 설정하기 전에는 휴대폰에서 접속할 수 없습니다. 같은 네트워크 또는 VPN에 있는지, URL에 포트가 있는지도 확인하십시오. 신뢰하는 네트워크에서만 하십시오."
+          },
+          {
+            "q": "Phantasm의 iPad 버전이 있습니까?",
+            "a": "영문 App Store 페이지에는 “Only for iPhone”과 “Designed for iPhone”이 표시되어 있습니다. 전용 iPad 화면은 공개 자료에 설명되어 있지 않습니다."
+          },
+          {
+            "q": "Phantasm은 유료입니까?",
+            "a": "App Store에는 무료로 표시되고 앱 내 구입은 나와 있지 않습니다. README는 계정, 결제, 클라우드 동기화를 뒤로 미룬 프리미엄 계층이라고 하므로 바뀔 수 있습니다. 서버와 모델은 직접 보유한 하드웨어에서 실행됩니다."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "Phantasm은 최근에도 커밋이 이어지는 젊은 프로젝트로, iPhone에서 집의 Ollama, vLLM, llama.cpp 서버에 무료로 계정 없이 접속하는 방법을 제공하며 개인정보 처리방침은 데이터를 수집하지 않는다고 밝힙니다. 반면 클라이언트일 뿐이어서 직접 운영하는 서버가 필요하고, 공식 웹사이트는 오픈소스라고 하지만 2026년 11월 13일 기준 저장소에 라이선스 파일이 보이지 않았고, 확인 시점에 저장소의 최신 빌드는 App Store에 올라와 있지 않았습니다. 이미 모델을 호스팅하고 있고 네이티브 프런트엔드를 원하는 분께 적합합니다. 감사를 거친 개인정보 보장이 필요한 분은 방침을 증거가 아닌 선언으로 읽어야 합니다."
+        "content": "Phantasm은 iPhone에서 집의 Ollama, vLLM, llama.cpp 서버에 무료로 계정 없이 접속하는 방법을 제공하며, 개인정보 처리방침은 데이터를 수집하지 않는다고 밝힙니다. 반면 2026년 8월 16일 이후 업데이트가 없어 더 이상 관리되지 않을 수 있으므로 의존하기 전에 확인하십시오. 클라이언트일 뿐이어서 직접 운영하는 서버가 필요하고, 공식 웹사이트는 오픈소스라고 하지만 2026년 12월 18일 기준 라이선스 파일이 보이지 않았으며, 유럽연합과 중국 본토 스토어에서는 찾지 못했습니다. 이미 모델을 호스팅하고 있고 거주 국가의 App Store에서 받을 수 있는 분께 적합합니다. 감사를 거친 개인정보 보장이 필요한 분은 방침을 증거가 아닌 선언으로 읽어야 합니다."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[App Store의 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059) — 설명, 버전 기록, 요구 사항, 개인정보 보호 라벨. 2026년 11월 13일 확인.",
-          "[Phantasm 공식 웹사이트](https://getphantasm.com) — 기능 목록과 설정 단계. 2026년 11월 13일 확인.",
+          "[App Store의 Phantasm](https://apps.apple.com/kr/app/phantasm/id6785720059) — 설명, 버전 기록, 요구 사항, 개인정보 보호 라벨. 2026년 12월 18일 확인.",
+          "[Phantasm 공식 웹사이트](https://getphantasm.com) — 기능 목록과 설정 단계. 2026년 12월 18일 확인.",
           "[Phantasm 개인정보 처리방침](https://getphantasm.com/privacy.html) — 데이터 흐름, 저장, 기기 내 받아쓰기. 2026년 7월 2일 마지막 갱신.",
-          "[Phantasm 지원 페이지](https://getphantasm.com/support.html) — 설정과 연락처. 2026년 11월 13일 확인.",
-          "[GitHub의 Phantasm](https://github.com/benthecarman/phantasm) — README, 커밋, 태그, 파일 목록. 2026년 11월 13일 확인."
+          "[Phantasm 지원 페이지](https://getphantasm.com/support.html) — 설정과 연락처. 2026년 12월 18일 확인.",
+          "[GitHub의 Phantasm](https://github.com/benthecarman/phantasm) — README, 커밋, 태그, 파일 목록. 2026년 12월 18일 확인.",
+          "[Apple iTunes 조회(독일 스토어)](https://itunes.apple.com/lookup?id=6785720059&country=de) — 스토어별 등록 여부. 다른 국가도 같은 방식으로 확인. 2026년 12월 18일 확인.",
+          "[오케스트레이터 Cargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — 패키지 버전과 표기된 라이선스. 2026년 12월 18일 확인.",
+          "[Ollama FAQ](https://docs.ollama.com/faq) — 기본 주소, 포트, OLLAMA_HOST. 2026년 12월 18일 확인."
         ]
       },
       "relatedReading": {
