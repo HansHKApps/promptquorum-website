@@ -1,23 +1,13 @@
 name: Batched Production Deploy
 
-# One production build per day instead of one per article (owner decision 2026-11-06).
+# MANUAL ONLY (owner decision 2026-12-18): no schedule. Nothing deploys without the owner's go-ahead.
+# Do not add a schedule or any other automatic trigger.
 #
-# Why: a production build compiles the whole content corpus (~240 MB of article TypeScript) and
-# takes 20-30+ minutes on Vercel, no matter whether one article or fifty changed. Sessions merge to
-# main freely; nothing deploys until a commit carries [force-deploy] (scripts/vercel-ignore-build-step.sh).
-# This workflow is the "everything lands on main, then ships together" step.
-#
-# Rule: ship if main has changes that affect the site since the last [force-deploy] commit, OR if the
-# last deploy is older than HEARTBEAT_DAYS (pages are now fully static between deploys, so date-based
-# badges such as the 90-day stale-app warning only refresh on a deploy). Docs, markdown, the SEO
-# changelog, the weekly homepage-feed snapshot and CI files alone never trigger a deploy.
-#
-# Manual use still works: scripts/deploy.sh (urgent fix) or the "Run workflow" button here.
-# Right after a deploy it runs the SEO "mark deployed" step (repo CLAUDE.md, "Deployments are on demand").
+# Normal way to ship: scripts/deploy.sh (or the Deploy button), only when the owner says so. Both keep
+# a minimum of 3 hours between production builds; only the owner can ask for a force deploy.
+# The "Run workflow" button here does the same one build, then marks the SEO changes live.
 
 on:
-  schedule:
-    - cron: '23 3 * * *' # daily ~03:23 UTC (04:23/05:23 in Germany); avoid :00/:30
   workflow_dispatch:
     inputs:
       force:
