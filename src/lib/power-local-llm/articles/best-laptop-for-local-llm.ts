@@ -1015,6 +1015,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Frankreich:** Amazon.fr und die französischen Hersteller-Stores; die Preisgestaltung ähnelt Deutschland mit 20 % enthaltener Mehrwertsteuer.',
           '**Japan:** Amazon.co.jp und die japanischen Hersteller-Stores; die Konfigurationsoptionen orientieren sich an den USA.',
           '**Kaufen Sie nahe einer Modellauffrischung, wenn** Sie warten können — die vorherige Generation fällt oft im Preis, wenn eine neue erscheint, und ein gebrauchter oder generalüberholter Gaming-Laptop umgeht einen Großteil des Neumodell-Aufschlags.',
+          '**Einstiegspreise im deutschen Apple Store (geprüft am 18. Dezember 2026):** Das [MacBook Neo](https://www.apple.com/de/shop/buy-mac/macbook-neo) kostet ab 799 €. Das [MacBook Pro](https://www.apple.com/de/shop/buy-mac/macbook-pro) mit 14 Zoll gibt es mit M6 ab 2.299 €, mit M5 Pro ab 2.899 € und mit M5 Max ab 4.799 €, das 16-Zoll-Modell mit M5 Pro ab 3.399 € und mit M5 Max ab 5.099 €. Das sind Preise der Grundkonfigurationen; mehr Arbeitsspeicher kostet Aufpreis.',
+          '**Linux ab Werk:** Wer kein Windows möchte, findet beim deutschen Anbieter TUXEDO das [Stellaris 16 Gen8](https://www.tuxedocomputers.com/de/TUXEDO-Stellaris-16-Gen8.tuxedo) mit RTX 5070 Ti, 5080 oder 5090, bis zu 128 GB RAM und 99-Wh-Akku; TUXEDO installiert Ubuntu oder TUXEDO OS vor (Herstellerangaben, geprüft am 18. Dezember 2026). Die 128 GB sind Systemspeicher, nicht VRAM. Ein eigener Test dieses Geräts liegt uns nicht vor.',
+          '**Bei der RTX 5070 auf den VRAM achten:** Die [NVIDIA-Vergleichstabelle für Notebook-GPUs](https://www.nvidia.com/de-de/geforce/laptops/compare/) führt die RTX 5070 Laptop GPU mit 8 GB und mit 12 GB (geprüft am 18. Dezember 2026). Wo dieser Ratgeber 8 GB nennt, ist die 8-GB-Variante gemeint. Steht im Angebot nur der GPU-Name, prüfen Sie den Grafikspeicher im Datenblatt.',
         ],
         callouts: [
           {
@@ -1079,6 +1082,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — Testbericht mit Startpreis von 599 US-Dollar.',
           '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — unabhängiger Ratgeber mit Modell-Speicher-Tabelle, bandbreitenbasierter Geschwindigkeitstabelle und Hinweisen zum Energiemodus.',
           '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27. Oktober 2026: M6-Chip, Startpreis 1.999 US-Dollar, 16 GB Unified Memory als Einstieg.',
+          '[Ollama: Hardware-Unterstützung](https://docs.ollama.com/gpu) — unterstützte Beschleunigungswege (NVIDIA, AMD, Metal, Vulkan).',
+          '[Microsoft Learn: Copilot+ PCs und NPU](https://learn.microsoft.com/de-de/windows/ai/npu-devices/) — NPU-Schwelle (über 40 TOPS) und Voraussetzungen.',
+          '[NVIDIA: Vergleich der GeForce-RTX-Notebook-GPUs](https://www.nvidia.com/de-de/geforce/laptops/compare/) — Speicherausstattung je GPU.',
+          '[TUXEDO Stellaris 16 Gen8](https://www.tuxedocomputers.com/de/TUXEDO-Stellaris-16-Gen8.tuxedo) — Herstellerseite zum Linux-Notebook.',
         ],
       },
       faq: {
@@ -1152,6 +1159,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Braucht ein längeres Kontextfenster auf dem Laptop mehr Speicher?',
             a: 'Ja. Der KV-Cache wächst mit jedem Token Kontext und liegt neben dem Modell im Speicher. Bei Qwen3-8B (laut Hugging-Face-Konfiguration 36 Schichten, 8 Key-Value-Köpfe und Kopfdimension 128) mit 16-Bit-Genauigkeit braucht jedes Token 2 x 36 x 8 x 128 x 2 Byte, also etwa 144 KiB; ein Kontext von 32.768 Token benötigt damit rund 4,5 GiB zusätzlich zu den Modellgewichten. Planen Sie mehr Speicher ein, wenn Sie die Kontextlänge erhöhen.',
+          },
+          {
+            q: 'Macht ein KI-Notebook mit NPU (Copilot+ PC) lokale LLMs schneller?',
+            a: 'Aus der NPU-Angabe allein lässt sich das nicht ableiten. Laut [Microsoft](https://learn.microsoft.com/de-de/windows/ai/npu-devices/) sind Copilot+ PCs Windows-11-Rechner mit einer NPU von mehr als 40 TOPS, und Software muss gezielt für die NPU programmiert sein. Die [Hardware-Dokumentation von Ollama](https://docs.ollama.com/gpu) nennt als Beschleunigungswege NVIDIA, AMD, Apple Metal und Vulkan, eine NPU kommt dort nicht vor (geprüft am 18. Dezember 2026). Wenn Sie Ollama nutzen wollen, vergleichen Sie deshalb zuerst VRAM oder Unified Memory und nicht die TOPS-Zahl.',
           },
         ],
       },
@@ -2183,6 +2194,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**フランス：** Amazon.frとメーカーのフランス向けストア。価格設定はドイツと同様で、20%の付加価値税が含まれています。',
           '**日本：** Amazon.co.jpとメーカーの日本向けストア。構成の選択肢は米国に準じます。',
           '**モデル更新の近くで買うべき場合：** 待てるのであれば — 新しい世代が登場すると前の世代はしばしば値下がりし、中古または整備済みのゲーミングノートパソコンは新モデルのプレミアムの多くを回避できます。',
+          '**Apple日本のオンラインストア開始価格（2026年12月18日確認）：** [MacBook Neo](https://www.apple.com/jp/shop/buy-mac/macbook-neo)は119,800円からです。[MacBook Pro](https://www.apple.com/jp/shop/buy-mac/macbook-pro)は14インチがM6で339,800円、M5 Proで429,800円、M5 Maxで699,800円から、16インチがM5 Proで519,800円、M5 Maxで749,800円からです。いずれも基本構成の価格で、メモリを増やすと上がります。',
+          '**キーボード配列：** AppleのMacBook Pro注文ページでは、日本語（JIS）や英語（US）などの配列を選べます。US配列にしたい場合は、注文時に選択内容を確認してください（2026年12月18日確認）。',
+          '**RTX 5070搭載ノートはVRAMを確認：** [NVIDIAのノートPC向けGPU比較表](https://www.nvidia.com/ja-jp/geforce/laptops/compare/)では、RTX 5070 Laptop GPUのメモリ構成は8 GBと12 GBの2種類です（2026年12月18日確認）。このガイドでRTX 5070を8 GBとしている箇所は、8 GB構成を指します。国内のBTOや量販店で買う場合も、GPU名だけでなくVRAM容量を仕様欄で確かめてください。',
         ],
         callouts: [
           {
@@ -2247,6 +2261,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 開始価格$599を伝えるレビュー。',
           '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — モデルとメモリの対応表、帯域幅に基づく速度表、電源モードの注記を含む独立ガイド。',
           '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom、2026年10月27日：M6チップ、開始価格$1,999、unified memoryは16 GBから。',
+          '[Ollamaのハードウェア対応資料](https://docs.ollama.com/gpu) — 高速化に対応するGPU経路（NVIDIA、AMD、Metal、Vulkan）。',
+          '[Microsoft Learn：Copilot+ PCとNPU](https://learn.microsoft.com/ja-jp/windows/ai/npu-devices/) — NPUの基準（40 TOPS超）と利用条件。',
+          '[NVIDIA GeForce RTXノートPC向けGPUの比較](https://www.nvidia.com/ja-jp/geforce/laptops/compare/) — GPUごとのメモリ構成。',
         ],
       },
       faq: {
@@ -2316,6 +2333,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'コンテキストを長くすると、ノートPCではメモリをより多く使いますか？',
             a: 'はい。KVキャッシュはコンテキストのトークンごとに増え、モデルと並んでメモリに載ります。Qwen3-8B（Hugging Faceの設定では36層、8個のキー・バリューヘッド、ヘッド次元128）を16ビット精度で使う場合、1トークンあたり2 x 36 x 8 x 128 x 2バイト、約144 KiBが必要で、32,768トークンのコンテキストではモデルの重みに加えて約4.5 GiBが必要です。コンテキスト長を伸ばすときは、メモリに余裕を持たせてください。',
+          },
+          {
+            q: 'NPU搭載のAI PC（Copilot+ PC）ならローカルLLMは速くなりますか？',
+            a: 'NPUの数値だけでは判断できません。[Microsoftの資料](https://learn.microsoft.com/ja-jp/windows/ai/npu-devices/)によると、Copilot+ PCは40 TOPSを超えるNPUを備えたWindows 11 PCで、NPUの利用にはソフトウェア側の対応が必要です。[Ollamaのハードウェア資料](https://docs.ollama.com/gpu)が挙げる高速化の対象はNVIDIA、AMD、Apple Metal、Vulkanで、NPUは記載されていません（2026年12月18日確認）。Ollamaを使うなら、TOPSよりもVRAMまたはユニファイドメモリの容量を先に比べてください。',
           },
         ],
       },
@@ -5094,6 +5115,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**일본:** Amazon.co.jp와 일본 제조사 스토어; 구성 옵션은 미국과 동일합니다.',
           '**한국:** 다나와에서 여러 판매처의 가격을 비교하고 쿠팡 등 주요 쇼핑몰에서 재고와 가격을 확인하세요. 아래 링크에서 다나와의 최신 최저가를 바로 확인할 수 있습니다. 국내 정식 유통 제품인지, 국내 AS가 가능한지 구매 전에 확인하는 것이 좋습니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하세요.',
           '**모델 업데이트 근처에서 구매하는 경우:** 새로운 세대가 출시될 때 이전 세대 가격이 떨어지는 경우가 많으며, 중고 또는 리퍼비시 게이밍 노트북은 신제품 프리미엄의 많은 부분을 피할 수 있습니다.',
+          '**Apple 한국 온라인 스토어 시작가 (2026년 12월 18일 확인):** [MacBook Neo](https://www.apple.com/kr/shop/buy-mac/macbook-neo)는 ₩1,190,000부터입니다. [MacBook Pro](https://www.apple.com/kr/shop/buy-mac/macbook-pro) 14형은 M6 ₩3,290,000, M5 Pro ₩4,190,000, M5 Max ₩6,990,000부터이며, 16형은 M5 Pro ₩4,990,000, M5 Max ₩7,490,000부터입니다. 모두 기본 구성 가격이므로 메모리를 늘리면 금액이 올라갑니다. 키보드는 주문할 때 한국어 또는 영어(미국) 배열 등에서 고를 수 있습니다.',
+          '**삼성 갤럭시 북6 울트라:** RTX 5070·5060 외장 그래픽을 탑재한 16형 Windows 노트북입니다(인텔 내장 그래픽 모델도 있습니다). [삼성전자 뉴스룸](https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%816-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%816-%ED%94%84%EB%A1%9C-%EA%B5%AD%EB%82%B4-%EC%B6%9C)이 발표한 출시 가격은 사양에 따라 462만 원부터 493만 원까지입니다. [삼성닷컴 제품 페이지](https://www.samsung.com/sec/galaxybook/galaxy-book6-ultra-nt960ujh-xc72y/NT960UJH-XC72Y)는 메모리를 구매 후 업그레이드할 수 없다고 안내하므로 처음 구성을 신중히 고르십시오(2026년 12월 18일 확인).',
+          '**RTX 5070 노트북은 VRAM을 꼭 확인하십시오:** [NVIDIA 노트북 GPU 비교표](https://www.nvidia.com/ko-kr/geforce/laptops/compare/)에는 RTX 5070 Laptop GPU가 8 GB와 12 GB 두 가지 메모리 구성으로 올라 있습니다(2026년 12월 18일 확인). 이 가이드에서 RTX 5070을 8 GB로 적은 부분은 8 GB 구성 기준입니다. 상품명에 GPU 이름만 있다면 상세 사양에서 그래픽 메모리 용량을 확인하십시오.',
         ],
         callouts: [
           {
@@ -5158,6 +5182,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 시작 가격 $599를 보도한 리뷰.',
           '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — 모델-메모리 표, 대역폭 기반 속도 표, 전원 모드 메모가 담긴 독립 가이드.',
           '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple 뉴스룸, 2026년 10월 27일: M6 칩, 시작 가격 $1,999, 통합 메모리 16 GB부터.',
+          '[Ollama 하드웨어 지원 문서](https://docs.ollama.com/gpu) — 가속이 지원되는 GPU 경로(NVIDIA, AMD, Metal, Vulkan).',
+          '[Microsoft Learn: Copilot+ PC와 NPU](https://learn.microsoft.com/ko-kr/windows/ai/npu-devices/) — NPU 기준(40 TOPS 초과)과 사용 조건.',
+          '[NVIDIA GeForce RTX 노트북 GPU 비교](https://www.nvidia.com/ko-kr/geforce/laptops/compare/) — 노트북 GPU별 메모리 구성.',
         ],
       },
       faq: {
@@ -5227,6 +5254,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '컨텍스트 창이 길어지면 노트북에서 메모리를 더 쓰나요?',
             a: '네. KV 캐시는 컨텍스트 토큰마다 커지며 모델과 함께 메모리에 올라갑니다. Qwen3-8B(Hugging Face 설정 기준 36개 레이어, 8개의 키-값 헤드, 헤드 차원 128)를 16비트 정밀도로 쓰면 토큰당 2 x 36 x 8 x 128 x 2바이트, 약 144 KiB가 필요하므로 32,768토큰 컨텍스트는 모델 가중치 외에 약 4.5 GiB를 더 사용합니다. 컨텍스트 길이를 늘릴 때는 메모리 여유를 두십시오.',
+          },
+          {
+            q: 'NPU가 있는 AI 노트북(Copilot+ PC)이면 로컬 LLM이 빨라집니까?',
+            a: 'NPU 수치만 보고 판단해서는 안 됩니다. [Microsoft 문서](https://learn.microsoft.com/ko-kr/windows/ai/npu-devices/)에 따르면 Copilot+ PC는 40 TOPS를 넘는 NPU를 갖춘 Windows 11 PC이며, NPU를 쓰려면 소프트웨어가 그에 맞게 작성되어 있어야 합니다. [Ollama 하드웨어 문서](https://docs.ollama.com/gpu)가 안내하는 가속 대상은 NVIDIA, AMD, Apple Metal, Vulkan이며 NPU는 나오지 않습니다(2026년 12월 18일 확인). Ollama를 쓸 계획이라면 TOPS보다 VRAM 또는 통합 메모리 용량을 먼저 비교하십시오.',
           },
         ],
       },
