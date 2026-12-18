@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': 'Source code', 'Where to get it': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Platform': 'Privacy policy', 'Where to get it': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (updated 18 September 2026)' },
         ],
-        note: 'Latest release: v2.4.0, published on 24 November 2026 per the GitHub release page; this review was first written against v2.2.2. The downloads page lists no system requirements.',
+        note: 'Latest release: v2.4.0, published on 24 November 2026 per the GitHub release page. The downloads page lists no system requirements.',
       },
       pricing: {
         id: 'pricing',
@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': 'Quellcode', 'Bezugsquelle': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plattform': 'Datenschutzerklärung', 'Bezugsquelle': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (Stand 18. September 2026)' },
         ],
-        note: 'Neueste Version: v2.4.0, laut GitHub-Release-Seite am 24. November 2026 veröffentlicht; diese Rezension entstand ursprünglich auf Basis von v2.2.2. Die Download-Seite nennt keine Systemanforderungen.',
+        note: 'Neueste Version: v2.4.0, laut GitHub-Release-Seite am 24. November 2026 veröffentlicht. Die Download-Seite nennt keine Systemanforderungen.',
       },
       pricing: {
         id: 'pricing',
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Código fuente', 'Dónde conseguirla': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plataforma': 'Política de privacidad', 'Dónde conseguirla': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (actualizada el 18 de septiembre de 2026)' },
         ],
-        note: 'Última versión: v2.4.0, publicada el 24 de noviembre de 2026 según GitHub; esta reseña se redactó originalmente con la v2.2.2. La página de descargas no indica requisitos del sistema.',
+        note: 'Última versión: v2.4.0, publicada el 24 de noviembre de 2026 según GitHub. La página de descargas no indica requisitos del sistema.',
       },
       pricing: {
         id: 'pricing',
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': 'Code source', 'Où l’obtenir': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plateforme': 'Politique de confidentialité', 'Où l’obtenir': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (mise à jour le 18 septembre 2026)' },
         ],
-        note: 'Dernière version : v2.4.0, publiée le 24 novembre 2026 selon GitHub ; cet avis a d’abord été rédigé sur la v2.2.2. La page de téléchargement n’indique aucune configuration requise.',
+        note: 'Dernière version : v2.4.0, publiée le 24 novembre 2026 selon GitHub. La page de téléchargement n’indique aucune configuration requise.',
       },
       pricing: {
         id: 'pricing',
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': 'ソースコード', '入手先': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'プラットフォーム': 'プライバシーポリシー', '入手先': '[surfsense.com/privacy](https://www.surfsense.com/privacy)（2026年9月18日更新）' },
         ],
-        note: '最新版：v2.4.0（GitHubのリリースページによれば2026年11月24日公開）。このレビューはもともとv2.2.2を基に執筆しました。ダウンロードページにシステム要件の記載はありません。',
+        note: '最新版：v2.4.0（GitHubのリリースページによれば2026年11月24日公開）。ダウンロードページにシステム要件の記載はありません。',
       },
       pricing: {
         id: 'pricing',
@@ -1582,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Código-fonte', 'Onde obter': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plataforma': 'Política de privacidade', 'Onde obter': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (atualizada em 18 de setembro de 2026)' },
         ],
-        note: 'Versão mais recente: v2.4.0, publicada em 24 de novembro de 2026 segundo o GitHub; esta análise foi escrita originalmente com base na v2.2.2. A página de downloads não lista requisitos de sistema.',
+        note: 'Versão mais recente: v2.4.0, publicada em 24 de novembro de 2026 segundo o GitHub. A página de downloads não lista requisitos de sistema.',
       },
       pricing: {
         id: 'pricing',
@@ -1867,7 +1867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'الشيفرة المصدرية', 'مصدر الحصول عليه': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'المنصة': 'سياسة الخصوصية', 'مصدر الحصول عليه': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (حُدّثت في 18 سبتمبر 2026)' },
         ],
-        note: 'أحدث إصدار: v2.4.0 المنشور في 24 نوفمبر 2026 وفق صفحة الإصدارات على GitHub، وقد كُتبت هذه المراجعة أصلاً على أساس v2.2.2. لا تذكر صفحة التنزيل متطلبات للنظام.',
+        note: 'أحدث إصدار: v2.4.0 المنشور في 24 نوفمبر 2026 وفق صفحة الإصدارات على GitHub. لا تذكر صفحة التنزيل متطلبات للنظام.',
       },
       pricing: {
         id: 'pricing',
@@ -2152,7 +2152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '源代码', '获取方式': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { '平台': '隐私政策', '获取方式': '[surfsense.com/privacy](https://www.surfsense.com/privacy)（2026 年 9 月 18 日更新）' },
         ],
-        note: '最新版本：v2.4.0（据 GitHub 发布页于 2026年11月24日发布）；本评测最初基于 v2.2.2 撰写。下载页未列出系统要求。',
+        note: '最新版本：v2.4.0（据 GitHub 发布页于 2026年11月24日发布）；下载页未列出系统要求。',
       },
       pricing: {
         id: 'pricing',
@@ -2437,7 +2437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '소스 코드', '입수처': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { '플랫폼': '개인정보 처리방침', '입수처': '[surfsense.com/privacy](https://www.surfsense.com/privacy)(2026년 9월 18일 업데이트)' },
         ],
-        note: '최신 버전: v2.4.0(GitHub 릴리스 페이지 기준 2026년 11월 24일 공개). 이 리뷰는 원래 v2.2.2를 기준으로 작성했습니다. 다운로드 페이지에 시스템 요구 사항은 없습니다.',
+        note: '최신 버전: v2.4.0(GitHub 릴리스 페이지 기준 2026년 11월 24일 공개). 다운로드 페이지에 시스템 요구 사항은 없습니다.',
       },
       pricing: {
         id: 'pricing',
