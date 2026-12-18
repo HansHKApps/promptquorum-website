@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, multiFormat: true, desktopApp: true, voice: true, toolUse: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-08-02', // GitHub release/last commit, read 2026-12-11
+  lastUpstreamUpdate: '2026-12-18', // GitHub last commit (newer than release 2.0.0-beta.28 of 2026-03-26)
   lastUpstreamUpdateSource: 'https://github.com/khoj-ai/khoj/commits',
 }

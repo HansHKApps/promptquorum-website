@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: 'Developers and teams evaluating Quivr for search and alerts over incoming documents, and readers who still think of Quivr as a self-hosted "second brain" chat app',
     primaryTerm: 'Quivr',
@@ -240,7 +240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr vs. Alternatives',
-        content: 'The tools below solve a related problem with a different shape. AnythingLLM, Khoj and PrivateGPT are aimed at chatting with documents. Khoj\'s last commit is more than three months old.',
+        content: 'The tools below solve a related problem with a different shape. AnythingLLM, Khoj and PrivateGPT are aimed at chatting with documents.',
         columns: [
           'Tool',
           'Shape',
@@ -268,7 +268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Shape: 'Chat app with agents',
             License: 'AGPL-3.0',
             'Best For': 'Personal "second brain" with automations',
-            'Last Commit': 'August 2, 2026',
+            'Last Commit': 'December 18, 2026',
           },
           {
             Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler und Teams, die Quivr für Suche und Benachrichtigungen über eingehende Dokumente prüfen, sowie Leser, die Quivr noch für eine selbst gehostete „Second Brain“-Chat-App halten',
     primaryTerm: 'Quivr',
@@ -627,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr vs. Alternativen',
-        content: 'Die folgenden Tools lösen ein verwandtes Problem in anderer Form. AnythingLLM, Khoj und PrivateGPT zielen auf den Chat mit Dokumenten. Der letzte Commit von Khoj ist mehr als drei Monate alt.',
+        content: 'Die folgenden Tools lösen ein verwandtes Problem in anderer Form. AnythingLLM, Khoj und PrivateGPT zielen auf den Chat mit Dokumenten.',
         columns: [
           'Tool',
           'Form',
@@ -655,7 +655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Form: 'Chat-App mit Agenten',
             Lizenz: 'AGPL-3.0',
             'Am besten für': 'Persönliches „Second Brain“ mit Automatisierung',
-            'Letzter Commit': '2. August 2026',
+            'Letzter Commit': '18. Dezember 2026',
           },
           {
             Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -789,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs et équipes évaluant Quivr pour la recherche et les alertes sur des documents entrants, et lecteurs qui voient encore Quivr comme une appli de chat « second cerveau » auto-hébergée',
     primaryTerm: 'Quivr',
@@ -1014,7 +1014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr vs. alternatives',
-        content: 'Les outils ci-dessous répondent à un besoin voisin sous une autre forme. AnythingLLM, Khoj et PrivateGPT visent le chat avec des documents. Le dernier commit de Khoj a plus de trois mois.',
+        content: 'Les outils ci-dessous répondent à un besoin voisin sous une autre forme. AnythingLLM, Khoj et PrivateGPT visent le chat avec des documents.',
         columns: [
           'Outil',
           'Forme',
@@ -1042,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Forme: 'Appli de chat avec agents',
             Licence: 'AGPL-3.0',
             'Idéal pour': '« Second cerveau » personnel avec automatisations',
-            'Dernier commit': '2 août 2026',
+            'Dernier commit': '18 décembre 2026',
           },
           {
             Outil: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -1176,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: '受信文書の検索とアラートにQuivrを検討する開発者とチーム、そしてQuivrを今も自前ホストの「セカンドブレイン」チャットアプリだと考えている読者',
     primaryTerm: 'Quivr',
@@ -1401,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivrと代替ツールの比較',
-        content: '以下のツールは近い課題を別の形で解決します。AnythingLLM、Khoj、PrivateGPTは文書とのチャット向けです。Khojの最新コミットは3か月以上前です。',
+        content: '以下のツールは近い課題を別の形で解決します。AnythingLLM、Khoj、PrivateGPTは文書とのチャット向けです。',
         columns: [
           'ツール',
           '形態',
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '形態': 'エージェント付きチャットアプリ',
             'ライセンス': 'AGPL-3.0',
             '向いている用途': '自動化できる個人の「第二の脳」',
-            '最新コミット': '2026年8月2日',
+            '最新コミット': '2026年12月18日',
           },
           {
             'ツール': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -1563,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: '评估用 Quivr 做新进文档搜索与提醒的开发者和团队，以及仍把 Quivr 当作自托管“第二大脑”聊天应用的读者',
     primaryTerm: 'Quivr',
@@ -1788,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr 与替代方案对比',
-        content: '下列工具以不同形态解决相近问题。AnythingLLM、Khoj 和 PrivateGPT 面向文档对话。Khoj 最近一次提交已超过三个月。',
+        content: '下列工具以不同形态解决相近问题。AnythingLLM、Khoj 和 PrivateGPT 面向文档对话。',
         columns: [
           '工具',
           '形态',
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '形态': '带智能体的聊天应用',
             '许可证': 'AGPL-3.0',
             '适合场景': '带自动化的个人“第二大脑”',
-            '最近提交': '2026年8月2日',
+            '最近提交': '2026年12月18日',
           },
           {
             '工具': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -1950,7 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores y equipos que evalúan Quivr para búsqueda y alertas sobre documentos entrantes, y lectores que aún ven Quivr como una app de chat «segundo cerebro» autoalojada',
     primaryTerm: 'Quivr',
@@ -2175,7 +2175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr frente a las alternativas',
-        content: 'Estas herramientas resuelven un problema parecido con otra forma. AnythingLLM, Khoj y PrivateGPT se centran en chatear con documentos. El último commit de Khoj tiene más de tres meses.',
+        content: 'Estas herramientas resuelven un problema parecido con otra forma. AnythingLLM, Khoj y PrivateGPT se centran en chatear con documentos.',
         columns: [
           'Herramienta',
           'Forma',
@@ -2203,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Forma: 'App de chat con agentes',
             Licencia: 'AGPL-3.0',
             'Ideal para': '«Segundo cerebro» personal con automatizaciones',
-            'Último commit': '2 de agosto de 2026',
+            'Último commit': '18 de diciembre de 2026',
           },
           {
             Herramienta: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -2337,7 +2337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores e equipes avaliando o Quivr para busca e alertas sobre documentos que chegam, e leitores que ainda veem o Quivr como um app de chat “segundo cérebro” auto-hospedado',
     primaryTerm: 'Quivr',
@@ -2562,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr vs. alternativas',
-        content: 'As ferramentas abaixo resolvem um problema parecido em outro formato. AnythingLLM, Khoj e PrivateGPT focam em conversar com documentos. O último commit do Khoj tem mais de três meses.',
+        content: 'As ferramentas abaixo resolvem um problema parecido em outro formato. AnythingLLM, Khoj e PrivateGPT focam em conversar com documentos.',
         columns: [
           'Ferramenta',
           'Formato',
@@ -2590,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Formato: 'App de chat com agentes',
             Licença: 'AGPL-3.0',
             'Melhor para': '“Segundo cérebro” pessoal com automações',
-            'Último commit': '2 de agosto de 2026',
+            'Último commit': '18 de dezembro de 2026',
           },
           {
             Ferramenta: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -2724,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: 'المطورون والفرق الذين يقيّمون Quivr للبحث والتنبيهات على المستندات الواردة، والقراء الذين ما زالوا يرونه تطبيق دردشة "دماغاً ثانياً" مستضافاً ذاتياً',
     primaryTerm: 'Quivr',
@@ -2949,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr مقابل البدائل',
-        content: 'تعالج الأدوات التالية مشكلة قريبة بشكل مختلف. يستهدف AnythingLLM وKhoj وPrivateGPT الدردشة مع المستندات. وقد مضى على آخر التزام في Khoj أكثر من ثلاثة أشهر.',
+        content: 'تعالج الأدوات التالية مشكلة قريبة بشكل مختلف. يستهدف AnythingLLM وKhoj وPrivateGPT الدردشة مع المستندات.',
         columns: [
           'الأداة',
           'الشكل',
@@ -2977,7 +2977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الشكل': 'تطبيق دردشة مع وكلاء',
             'الرخصة': 'AGPL-3.0',
             'الأنسب لـ': '"دماغ ثانٍ" شخصي مع أتمتة',
-            'آخر التزام': '2 أغسطس 2026',
+            'آخر التزام': '18 ديسمبر 2026',
           },
           {
             'الأداة': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
@@ -3111,7 +3111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-13',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     educationalLevel: 'Intermediate',
     audience: '들어오는 문서의 검색과 알림에 Quivr를 검토하는 개발자와 팀, 그리고 Quivr를 아직 자체 호스팅 "세컨드 브레인" 채팅 앱으로 알고 있는 독자',
     primaryTerm: 'Quivr',
@@ -3336,7 +3336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'quivr-vs-alternatives',
         title: 'Quivr와 대안 비교',
-        content: '아래 도구는 비슷한 문제를 다른 형태로 해결합니다. AnythingLLM, Khoj, PrivateGPT는 문서와 대화하는 용도입니다. Khoj의 마지막 커밋은 3개월이 넘었습니다.',
+        content: '아래 도구는 비슷한 문제를 다른 형태로 해결합니다. AnythingLLM, Khoj, PrivateGPT는 문서와 대화하는 용도입니다.',
         columns: [
           '도구',
           '형태',
@@ -3364,7 +3364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '형태': '에이전트를 갖춘 채팅 앱',
             '라이선스': 'AGPL-3.0',
             '적합한 용도': '자동화가 되는 개인 "세컨드 브레인"',
-            '마지막 커밋': '2026년 8월 2일',
+            '마지막 커밋': '2026년 12월 18일',
           },
           {
             '도구': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)',
