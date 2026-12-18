@@ -108589,5 +108589,70 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "49831bd7-b238-418e-9272-1d0d040e13af",
+    "slug": "/power-local-llm/memoryai-review",
+    "date": "2026-12-18T11:22:56.895Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "MemoryAI review: free, closed-source offline AI chat for iPhone and Android with document Q&A, editable Agent Memory and voice. Privacy and limits.",
+        "new": "MemoryAI review: free, closed-source offline AI chat for iPhone and Android with editable Agent Memory, document Q&A and optional web search. Privacy."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "MemoryAI-Rezension: kostenlose, nicht quelloffene Offline-KI-Chat-App für iPhone und Android mit Dokumenten-Q&A, Agent Memory, Sprache. Datenschutz.",
+        "new": "MemoryAI-Rezension: kostenlose Offline-KI-Chat-App für iPhone und Android ohne offenen Code, mit Agent Memory, Dokumenten-Q&A und Websuche. Datenschutz."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de MemoryAI: chat de IA offline, gratuito y de código cerrado para iPhone y Android, con memoria editable y voz. Privacidad y límites.",
+        "new": "Análisis de MemoryAI: chat de IA offline, gratis y de código cerrado para iPhone y Android, con memoria editable, documentos y búsqueda web. Privacidad."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis MemoryAI : appli de chat IA gratuite, code fermé, hors ligne, sur iPhone et Android, avec Q&R sur documents, Agent Memory, voix et contrôle parental.",
+        "new": "Test de MemoryAI : chat IA hors ligne gratuit et propriétaire sur iPhone et Android, avec mémoire modifiable, documents et recherche web. Confidentialité."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "MemoryAIレビュー:ドキュメントQ&A、編集可能なAgent Memory、音声、ペアレンタルコントロールを備えた無料のオフラインAIチャット。プライバシーと制約を解説します。",
+        "new": "MemoryAIレビュー:iPhone・Android向けの無料オフラインAIチャット(非公開ソース)。編集できるメモリ、文書Q&A、任意のWeb検索に対応。プライバシーと制限も解説します。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do MemoryAI: chat de IA offline, grátis e de código fechado para iPhone e Android, com perguntas sobre documentos, memória editável e voz.",
+        "new": "Análise do MemoryAI: chat de IA offline, grátis e de código fechado para iPhone e Android, com memória editável, documentos e busca na web. Privacidade."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة MemoryAI: تطبيق دردشة مجاني ومغلق المصدر دون اتصال لـ iPhone وأندرويد مع أسئلة على المستندات وذاكرة قابلة للتعديل وصوت. الخصوصية والقيود.",
+        "new": "مراجعة MemoryAI: دردشة ذكاء اصطناعي مجانية ومغلقة المصدر دون اتصال لـ iPhone وأندرويد، بذاكرة قابلة للتعديل وأسئلة المستندات وبحث ويب اختياري."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MemoryAI 评测:免费、闭源的 iPhone 和 Android 离线 AI 聊天应用,支持文档问答、可编辑 Agent Memory、语音模式与家长控制。涵盖隐私与局限。",
+        "new": "MemoryAI 评测:面向 iPhone 和 Android 的免费闭源离线 AI 聊天应用,支持可编辑记忆、文档问答和可选网页搜索。介绍隐私与局限。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "MemoryAI 리뷰: 문서 Q&A, 편집 가능한 Agent Memory, 음성 모드, 자녀 보호 기능을 갖춘 iPhone·Android용 무료 비공개 소스 오프라인 AI 앱. 개인정보와 한계.",
+        "new": "MemoryAI 리뷰: iPhone·Android용 무료 비공개 소스 오프라인 AI 채팅 앱. 편집 가능한 메모리, 문서 질의응답, 선택형 웹 검색과 개인정보를 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: current versions, privacy corrections, less repetition",
+    "queries": [
+      "memoryai",
+      "ai memory app"
+    ],
+    "baseline": {
+      "position": 12.04,
+      "impressions": 325,
+      "clicks": 11,
+      "ctr": 0.033846153846153845,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
