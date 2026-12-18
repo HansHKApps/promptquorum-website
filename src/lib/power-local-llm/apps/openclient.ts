@@ -3,8 +3,10 @@
 // arturocarreterocalvo.com/openclient-llm and its privacy page (policy dated 15 July 2026), the GitHub repo artcc/openclient-llm
 // (README, AGPL-3.0 licence field, Releases), and the App Store listing id6761379499 via the iTunes lookup API (free in the US, DE, FR,
 // JP, ES, BR and KR storefronts; v1.7.30 current since 2026-10-23). No hands-on testing, no maker comment yet.
-// It is a pure client: it ships no model or inference engine and only talks to an Ollama, LiteLLM or OpenAI-compatible server the user runs,
-// so `locality` is hybrid (what happens behind that server is the user's setup) and hardware is whatever the server needs.
+// Refreshed 2026-12-18: since App Store v1.8.0 (2026-12-18) it also runs models on the device (Apple Intelligence or a downloaded MLX model)
+// and names LM Studio as a server (App Store notes, GitHub README, maker's site, privacy policy and terms dated 2026-12-14). `locality` stays
+// hybrid because the user chooses between on-device and server models. Free; optional tips/subscriptions (US $2.99 to $8.99, checked 2026-12-18).
+// No company country is named on the privacy or terms pages, so no hqCountry.
 
 import type { ToolRecord } from './types'
 
@@ -15,12 +17,12 @@ export const app: ToolRecord = {
   interfaces: ['mobile', 'desktop'],
   locality: 'hybrid', // client for a server the user configures (Ollama, LiteLLM or any OpenAI-compatible API); that server may forward to cloud providers
   platforms: ['ios', 'mac'], // iPhone, iPad (App Store) and Mac (App Store + signed .dmg on GitHub Releases); all need version 26 of the OS
-  worksWith: ['Ollama', 'LiteLLM', 'OpenAI-compatible servers'],
-  engine: 'external', // ships no model runtime; README: connects to the server you configure
+  worksWith: ['Ollama', 'LiteLLM', 'LM Studio', 'OpenAI-compatible servers', 'MLX', 'Apple Foundation Models'],
+  engine: 'both', // runs MLX / Apple Foundation Models on the device AND connects to servers (README, v1.8.0 notes, read 2026-12-18)
   license: 'AGPL-3.0', // GitHub API licence field spdx AGPL-3.0 + README, read 2026-10-24
   price: 'free', // App Store price "Free" in 7 storefronts; privacy page mentions voluntary StoreKit purchases (README: tip jar)
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // the client needs iOS/iPadOS/macOS 26; the hardware floor is the connected server's
-  stars: 33, // github.com/artcc/openclient-llm via GitHub API, read 2026-10-24
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // needs iOS/iPadOS/macOS 26.6; on-device use depends on the device, server use on the server
+  stars: 45, // github.com/artcc/openclient-llm via GitHub API, read 2026-12-18
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['chat', 'phone'],
@@ -30,29 +32,29 @@ export const app: ToolRecord = {
     github: 'https://github.com/artcc/openclient-llm',
   },
   installEffort: 'installer', // see InstallEffortKey in ./types.ts
-  installEvidence: 'App Store listing id6761379499 (free, iPhone/iPad/Mac, v1.7.30 updated 2026-10-23); GitHub Releases v1.7.30-build-127-macos ships OpenClient-LLM-1.7.30-build-127.dmg, which the README calls signed and notarized; a TestFlight beta also exists. It still needs a separate Ollama/LiteLLM/OpenAI-compatible server to talk to. checked 2026-10-24',
+  installEvidence: 'App Store listing id6761379499 (free, iPhone/iPad/Mac, v1.8.0 updated 2026-12-18); GitHub Releases v1.8.5-build-162 (2026-12-15) ships a macOS .dmg, which the README calls signed and notarized; a TestFlight beta also exists. checked 2026-12-18',
   tagline: {
-    en: 'Free, open-source iPhone, iPad and Mac chat client for your own Ollama, LiteLLM or OpenAI-compatible server',
-    de: 'Kostenloser, quelloffener Chat-Client für iPhone, iPad und Mac für Ihren eigenen Ollama-, LiteLLM- oder OpenAI-kompatiblen Server',
-    fr: 'Client de chat gratuit et open source pour iPhone, iPad et Mac, pour votre propre serveur Ollama, LiteLLM ou compatible OpenAI',
-    ja: '自分のOllama・LiteLLM・OpenAI互換サーバーにつなぐ、無料のオープンソースiPhone/iPad/Mac用チャットクライアント',
-    zh: '免费开源的 iPhone、iPad 和 Mac 聊天客户端，连接你自己的 Ollama、LiteLLM 或兼容 OpenAI 的服务器',
-    es: 'Cliente de chat gratuito y de código abierto para iPhone, iPad y Mac para tu propio servidor Ollama, LiteLLM o compatible con OpenAI',
-    pt: 'Cliente de chat gratuito e de código aberto para iPhone, iPad e Mac, para o seu próprio servidor Ollama, LiteLLM ou compatível com OpenAI',
-    ar: 'عميل دردشة مجاني ومفتوح المصدر لأجهزة iPhone وiPad وMac، يتصل بخادم Ollama أو LiteLLM أو خادم متوافق مع OpenAI تديره بنفسك',
-    ko: '직접 운영하는 Ollama, LiteLLM, OpenAI 호환 서버에 연결하는 무료 오픈소스 iPhone·iPad·Mac 채팅 클라이언트',
+    en: 'Free, open-source iPhone, iPad and Mac chat app: on-device models or your own Ollama, LM Studio or LiteLLM server',
+    de: 'Kostenlose, quelloffene Chat-App für iPhone, iPad und Mac: Modelle auf dem Gerät oder eigener Ollama-, LM-Studio- oder LiteLLM-Server',
+    fr: 'App de chat gratuite et open source pour iPhone, iPad et Mac : modèles sur l’appareil ou votre serveur Ollama, LM Studio ou LiteLLM',
+    ja: '端末上のモデルか自分のOllama・LM Studio・LiteLLMサーバーを使う、無料のオープンソースiPhone/iPad/Mac用チャットアプリ',
+    zh: '免费开源的 iPhone、iPad 和 Mac 聊天应用：设备端模型，或你自己的 Ollama、LM Studio、LiteLLM 服务器',
+    es: 'App de chat gratuita y de código abierto para iPhone, iPad y Mac: modelos en el dispositivo o tu servidor Ollama, LM Studio o LiteLLM',
+    pt: 'App de chat gratuito e de código aberto para iPhone, iPad e Mac: modelos no aparelho ou seu servidor Ollama, LM Studio ou LiteLLM',
+    ar: 'تطبيق دردشة مجاني ومفتوح المصدر لـ iPhone وiPad وMac: نماذج على الجهاز أو خادم Ollama أو LM Studio أو LiteLLM الخاص بك',
+    ko: '기기 내 모델 또는 직접 운영하는 Ollama·LM Studio·LiteLLM 서버를 쓰는 무료 오픈소스 iPhone·iPad·Mac 채팅 앱',
   },
   mcpSupport: true, // README: MCP tools exposed through the LiteLLM backend can be discovered, enabled and run from the chat bar
   reviewSlug: 'openclient-review',
-  // Comparison attributes (desktop + mobile chat segments), each read from the README / maker's page on 2026-10-24; a missing key = not stated, never false.
-  compare: { builtInEngine: false, ollama: true, customEndpoint: true, mcp: true, voice: true, visionInput: true },
+  // Comparison attributes (desktop + mobile chat segments), each read from the README / maker's page on 2026-10-24, engine re-read 2026-12-18; a missing key = not stated, never false.
+  compare: { builtInEngine: true, ollama: true, customEndpoint: true, mcp: true, voice: true, visionInput: true },
   pqReview: {
-    date: '2026-10-24',
-    version: '1.7.30',
+    date: '2026-12-18',
+    version: '1.8.0',
     versionSourceUrl: 'https://apps.apple.com/us/app/id6761379499',
   },
-  verdict: 'Best for Apple users who already run Ollama or LiteLLM and want a native, open-source chat front end for it; useless without your own server, requires OS 26, and the project is under seven months old with a single maintainer.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-23', // App Store: v1.7.30 current version date 2026-10-23T15:27Z (iTunes lookup); GitHub release v1.7.30-build-127 published 2026-10-22
+  verdict: 'Best for Apple users who want one native, open-source app for on-device chat and their own Ollama, LM Studio or LiteLLM server; requires OS 26.6, on-device use needs supported hardware, and the project is under nine months old with a single maintainer.',
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-18', // App Store v1.8.0 current version date 2026-12-18T12:04Z (iTunes lookup); newest GitHub release v1.8.5 2026-12-15
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6761379499',
 }

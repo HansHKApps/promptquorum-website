@@ -20,15 +20,15 @@ const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([
 
 const PLAT = 'iPhone · iPad · Mac'
 const L = {
-  en: { hl: ['Native iPhone, iPad, Mac client', 'Your Ollama or LiteLLM server', 'Free, open source (AGPL)'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'AGPL-3.0', plat: 'Platforms', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Nativer Client für iPhone, iPad, Mac', 'Ihr Ollama- oder LiteLLM-Server', 'Kostenlos, quelloffen (AGPL)'], price: 'Preis', priceV: 'Kostenlos', lic: 'Lizenz', licV: 'AGPL-3.0', plat: 'Plattformen', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Client natif iPhone, iPad, Mac', 'Votre serveur Ollama ou LiteLLM', 'Gratuit, open source (AGPL)'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'AGPL-3.0', plat: 'Plateformes', footer: 'Guide PromptQuorum' },
-  es: { hl: ['Cliente nativo para iPhone, iPad, Mac', 'Tu servidor Ollama o LiteLLM', 'Gratis, código abierto (AGPL)'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'AGPL-3.0', plat: 'Plataformas', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['iPhone・iPad・Mac対応', 'OllamaとLiteLLM対応', '無料・AGPL公開'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'AGPL-3.0', plat: '対応プラットフォーム', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['iPhone、iPad、Mac 原生', '连接你的 Ollama 服务器', '免费开源（AGPL）'], price: '价格', priceV: '免费', lic: '许可证', licV: 'AGPL-3.0', plat: '支持平台', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['Cliente nativo para iPhone, iPad, Mac', 'Seu servidor Ollama ou LiteLLM', 'Grátis, código aberto (AGPL)'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'AGPL-3.0', plat: 'Plataformas', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['عميل أصلي لـ iPhone وiPad وMac', 'خادم Ollama أو LiteLLM الخاص بك', 'مجاني ومفتوح المصدر (AGPL)'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'AGPL-3.0', plat: 'المنصات', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['Apple 네이티브 클라이언트', 'Ollama 서버에 연결', '무료 오픈소스 (AGPL)'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'AGPL-3.0', plat: '플랫폼', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['On-device models or your server', 'Ollama, LM Studio, LiteLLM', 'Free, open source (AGPL)'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'AGPL-3.0', plat: 'Platforms', footer: 'PromptQuorum Guide' },
+  de: { hl: ['Modelle am Gerät oder eigener Server', 'Ollama, LM Studio, LiteLLM', 'Kostenlos, quelloffen (AGPL)'], price: 'Preis', priceV: 'Kostenlos', lic: 'Lizenz', licV: 'AGPL-3.0', plat: 'Plattformen', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Modèles locaux ou votre serveur', 'Ollama, LM Studio, LiteLLM', 'Gratuit, open source (AGPL)'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'AGPL-3.0', plat: 'Plateformes', footer: 'Guide PromptQuorum' },
+  es: { hl: ['Modelos locales o tu servidor', 'Ollama, LM Studio, LiteLLM', 'Gratis, código abierto (AGPL)'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'AGPL-3.0', plat: 'Plataformas', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['端末モデルか自分のサーバー', 'Ollama・LM Studio対応', '無料・AGPL公開'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'AGPL-3.0', plat: '対応プラットフォーム', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['设备端模型或自有服务器', '支持 Ollama、LM Studio', '免费开源（AGPL）'], price: '价格', priceV: '免费', lic: '许可证', licV: 'AGPL-3.0', plat: '支持平台', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['Modelos locais ou seu servidor', 'Ollama, LM Studio, LiteLLM', 'Grátis, código aberto (AGPL)'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'AGPL-3.0', plat: 'Plataformas', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['نماذج على الجهاز أو خادمك', 'Ollama, LM Studio, LiteLLM', 'مجاني ومفتوح المصدر (AGPL)'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'AGPL-3.0', plat: 'المنصات', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['기기 모델 또는 내 서버', 'Ollama·LM Studio 지원', '무료 오픈소스 (AGPL)'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'AGPL-3.0', plat: '플랫폼', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
