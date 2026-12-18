@@ -109,7 +109,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: 'The slide deck below covers: how tokenization converts text to token IDs, how transformer attention creates the lost-in-the-middle effect, RLHF vs pretraining differences, and inference parameter reference table (temperature 0.0–2.0, top-p, max tokens). Download the PDF as an LLM architecture reference card.',
+      gammaDescription: 'The slide deck below covers: how tokenization converts text to token IDs, how transformer attention works, the lost-in-the-middle effect, RLHF vs pretraining differences, and inference parameter reference table (temperature 0.0–2.0, top-p, max tokens). Download the PDF as an LLM architecture reference card.',
       sections: {
         definition: {
           title: 'What an LLM Actually Is',
@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**LLMs predict tokens, not answers.** They generate statistically probable text sequences — not retrieved facts, logical deductions, or verified information.',
-            '**1 token ≈ 0.75 English words.** A 1,000-word document uses ~1,300 tokens. Chinese and Japanese are ~50% denser.',
+            '**1 token ≈ 0.75 English words.** A 1,000-word document uses ~1,300 tokens. Other languages have different ratios.',
             "**[Temperature](/prompt-engineering/prompt-engineering-glossary#temperature) controls creativity vs. determinism.** Temperature 0 = close to deterministic. Temperature 1.0 = proportional sampling. Above 1.5 = high hallucination risk. Many cloud models no longer accept it.",
             '**[Context windows](/prompt-engineering/prompt-engineering-glossary#context-window) are not memory.** GPT-6.3 Astra: 1.05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. Nothing persists between sessions.',
             "**Position matters.** Models tend to use information at the start and end of a long context better than information in the middle. Put critical instructions first and last.",
@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[Tokenization](/prompt-engineering/prompt-engineering-glossary#tokenization): How Text Becomes Numbers',
           content: [
             "**Before an LLM can process any text, it must convert it into a sequence of integer token IDs — a process called [tokenization](/prompt-engineering/prompt-engineering-glossary#tokenization).** OpenAI's published tiktoken tokenizers use Byte Pair Encoding (BPE), which splits text into frequently occurring subword units. Other vendors use their own subword schemes, so the same text can produce different counts.",
-            "Tokenization is language-dependent. English text averages approximately 1 token per 0.75 words. Chinese and Japanese average 1 token per 0.5 words — meaning the same document costs roughly twice as many tokens in Chinese as in English, which directly affects API cost and context window usage. The examples below were counted with OpenAI's o200k_base encoding. The older cl100k_base encoding splits \"ChatGPT\" into three tokens and \"你好世界\" into five. Treat these ratios as rough rules of thumb: they differ a lot between tokenizers.",
+            "Tokenization is language-dependent. English text averages approximately 1 token per 0.75 words. Other languages, including Chinese and Japanese, follow different ratios and can need more tokens for the same content, which affects API cost and context window usage, so count with your model's tokenizer. The examples below were counted with OpenAI's o200k_base encoding. The older cl100k_base encoding splits \"ChatGPT\" into three tokens and \"你好世界\" into five. Treat these ratios as rough rules of thumb: they differ a lot between tokenizers.",
           ],
           tableFormat: true,
           columns: ['Input text', 'Tokens', 'Token count'],
@@ -182,7 +182,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**Pretraining:** Unsupervised next-token prediction on web-scale data. Encodes language patterns, world knowledge, and reasoning shortcuts into model weights. Open-weight models range from about 1B to more than 1T parameters; mixture-of-experts models advertise a total far above what is active per token, so compare active parameters when estimating cost and hardware.",
             '**Supervised Fine-Tuning (SFT):** The model is trained on curated instruction-response pairs to behave like an assistant rather than a raw text predictor.',
             "**RLHF / DPO:** Human preferences guide the model toward helpful, harmless, and honest outputs. DPO (Direct Preference Optimization) is a more compute-efficient alternative used for the Llama 3 models.",
-            '**Constitutional AI (Anthropic):** Claude is additionally trained using a set of principles ("constitution") to reduce reliance on human feedback for every edge case — Claude Opus 5.5 uses this approach.',
+            '**Constitutional AI (Anthropic):** Anthropic trains Claude with a written set of principles (a "constitution"). Its 2022 Constitutional AI research used AI feedback guided by such principles to reduce reliance on human labels.',
           ],
         },
 
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**The [context window](/prompt-engineering/prompt-engineering-glossary#context-window) is the maximum number of tokens the model can process in a single inference call — combining the system prompt, conversation history, documents, and the current user message.** Nothing persists between sessions; the model starts fresh every time.',
             'Context window size varies significantly by model and directly affects which use cases are practical:',
-            "The figures above are model maximums. A local AI runtime often loads less: Ollama defaults to 4k tokens below 24 GiB of VRAM, 32k at 24 to 48 GiB and 256k at 48 GiB or more, so raise the setting before you send long documents.",
+            "Word counts for GPT-6.3 Astra, Gemini 4 Carbon and Llama are estimates at about 0.75 English words per token (the Claude figure is Anthropic’s), and page counts are rough. The figures above are model maximums. A local AI runtime often loads less: Ollama defaults to 4k tokens below 24 GiB of VRAM, 32k at 24 to 48 GiB and 256k at 48 GiB or more, so raise the setting before you send long documents.",
           ],
           tableFormat: true,
           columns: ['Model', 'Context window', 'Approximate word equivalent', 'Practical document limit'],
@@ -228,10 +228,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Place critical instructions first.** The system prompt is processed before any user message. Instructions buried in the middle of long prompts are more easily missed because of the \"lost in the middle\" effect. Put constraints and role definitions in the system prompt.",
-            '**Temperature is a dial, not a binary switch.** Use temperature 0 for code generation and factual tasks. Use 0.5–0.7 for content generation. Above 1.0 increases diversity but raises hallucination risk significantly.',
+            '**Temperature is a dial, not a binary switch.** Where the model accepts it, use temperature 0 for code generation and factual tasks. Use 0.5–0.7 for content generation. Above 1.0 increases diversity but raises hallucination risk significantly.',
             '**Token count affects cost and latency linearly.** API pricing is per token (input and output). A 10,000-token system prompt with 100 daily users costs 1,000,000 tokens/day in input alone — compress instructions ruthlessly.',
             '**Models do not "know" they are wrong.** Hallucination is a structural property of token prediction — the model outputs what is statistically probable, not what is verified. Always validate factual claims for high-stakes outputs.',
-            '**Context window ≠ attention quality.** A 1,000,000-token context window does not mean the model attends equally to all 1,000,000 tokens. For documents longer than ~50,000 tokens, consider chunking with RAG instead of full-context stuffing.',
+            '**Context window ≠ attention quality.** A 1,000,000-token context window does not mean the model attends equally to all 1,000,000 tokens. For very long documents, consider splitting them and retrieving only the relevant parts (RAG) instead of sending everything.',
           ],
         },
 
@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'LLM Architecture Differences by Region',
           content: [
-            '**LLM architecture and performance vary significantly by training data composition, tokenization strategy, and regulatory constraints across regions.** Understanding these differences is critical for teams deploying models globally.',
+            '**LLM families differ in training data and tokenization, and the rules for using them differ by market.** Understanding these differences is critical for teams deploying models globally.',
             "**Qwen publishes open-weight models such as Qwen4-35B-A3B**, whose model card lists a native context of 1,048,576 tokens and a hybrid linear and sparse attention design. Tokenizers differ between model families, so the same Chinese, Japanese or Korean text can produce different token counts. Count with the tokenizer of the model you actually use.",
             "**Mistral AI, based in France, offers Mistral Small 4 and Mistral Large 4.** Its documentation describes Large 4 as an open-weight mixture-of-experts model with a 1M-token context and more than 160 languages. Mistral states that it does not disclose its training datasets, so check GDPR and EU AI Act compliance for your own deployment instead of inferring it from where the vendor is based.",
             "**DeepSeek publishes DeepSeek-V4 as open weights.** The model card describes V4-Pro as a mixture-of-experts model with 1.6T total and 49B activated parameters, V4-Flash with 284B total and 13B activated, a 1M-token context and hybrid attention. A newer V4.1-Flash is also published.",
@@ -293,15 +293,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Frequently Asked Questions',
           faqs: [
             { q: 'Do LLMs understand text the way humans do?', a: 'No. LLMs do not understand text in the human sense. They predict the statistically most probable next token given the tokens before it, based on patterns learned during training. There is no comprehension, intent, or awareness — only weighted probability distributions over a vocabulary of roughly 100,000–200,000 tokens.' },
-            { q: 'What is a token in an LLM?', a: 'A token is the smallest unit an LLM processes — roughly 0.75 words in English and 0.5 words in Chinese or Japanese. Words, sub-words, punctuation, and spaces all become tokens. OpenAI\'s published tiktoken tokenizers use BPE (Byte Pair Encoding) to split text into tokens. A 1,000-word document becomes approximately 1,300 tokens in English.' },
+            { q: 'What is a token in an LLM?', a: 'A token is the smallest unit an LLM processes — roughly 0.75 words in English; the ratio differs in other languages. Words, sub-words, punctuation, and spaces all become tokens. OpenAI\'s published tiktoken tokenizers use BPE (Byte Pair Encoding) to split text into tokens. A 1,000-word document becomes approximately 1,300 tokens in English.' },
             { q: 'What does temperature do in an LLM?', a: "Temperature controls how randomly the model samples from its probability distribution. Temperature 0 always picks the highest-probability next token (deterministic). Temperature 1.0 samples proportionally from the distribution. Temperature above 1.5 flattens the distribution and increases hallucination risk. Most production use cases work best between 0.1 and 0.7. Many cloud frontier models, including Claude Opus 5.5 and GPT-6.3 Astra, no longer accept a custom temperature; local AI runtimes do." },
             { q: 'Why does the position of information in a prompt matter?', a: "Models tend to use information near the beginning and end of a long context better than information in the middle — the \"lost in the middle\" effect documented by Liu et al. (2023). For long prompts, place the most critical instruction at the start and repeat key constraints at the end." },
             { q: 'What is RLHF and how does it affect model outputs?', a: 'Reinforcement Learning from Human Feedback (RLHF) is a post-training step where human raters score model outputs and a reward model is trained on those ratings. The base LLM is fine-tuned to maximize reward. RLHF shapes refusals, tone, helpfulness, and safety behavior — it is why models from different labs behave differently on the same prompt even with similar benchmark scores.' },
             { q: 'What is the difference between a context window and memory?', a: 'The context window is all text the model can see during one inference call — system prompt, history, and current message. It is not persistent: when the conversation ends, the model retains nothing. GPT-6.3 Astra: 1,050,000 tokens. Claude Opus 5.5: 1,000,000 tokens. Gemini 4 Carbon: 1,048,576 tokens.' },
             { q: 'What is the "lost in the middle" effect and how do I avoid it?', a: "The \"lost in the middle\" effect, described by Liu et al. (2023), is a drop in performance when the relevant information sits in the middle of a long context instead of at the start or end. To reduce it, place critical instructions in the system prompt, keep the most important material near the start and repeat the key constraint at the end. For very long document sets, retrieval-augmented generation (RAG) is often better than sending everything." },
-            { q: 'How does RLHF differ from Constitutional AI?', a: 'RLHF (Reinforcement Learning from Human Feedback) uses human raters to score outputs, trains a reward model, and fine-tunes the LLM to maximize reward. Constitutional AI (used by Anthropic for Claude) extends RLHF by adding a set of written principles ("constitution") that guide behavior without needing human feedback for every edge case. This reduces reliance on human raters while maintaining consistent alignment with values.' },
-            { q: 'What is the difference between GPT-6.3 Astra, Claude, and Gemini architecturally?', a: 'All three are transformer-based LLMs trained on massive text corpora but differ in scale and post-training. GPT-6.3 Astra (OpenAI) has a 1.05M-token context window. Claude Opus 5.5 (Anthropic) has 1M tokens and uses Constitutional AI for alignment. Gemini 4 Carbon (Google DeepMind) has a 1M-token context window. Context windows are now roughly equal at the top tier, so the differences that matter are post-training, cost, latency, and suitability for different tasks.' },
-            { q: 'How many tokens is 1000 words?', a: 'In English, 1,000 words ≈ 1,300–1,350 tokens with typical BPE tokenizers such as those of OpenAI\'s earlier GPT models. Roughly 1 token = 0.75 words. For Chinese or Japanese, use 1 token ≈ 0.5 words — so 1,000 Chinese/Japanese words ≈ 2,000 tokens. Token count directly affects API cost and context window consumption, so understanding the ratio is critical for budgeting. Tokenizers differ by vendor: Anthropic states that 1M tokens is roughly 555k words on its current tokenizer, i.e. about 1,800 tokens per 1,000 words.' },
+            { q: 'How does RLHF differ from Constitutional AI?', a: 'RLHF (Reinforcement Learning from Human Feedback) uses human raters to score outputs, trains a reward model, and fine-tunes the LLM to maximize reward. Constitutional AI, described by Anthropic in 2022, has the model critique and revise its answers against written principles and then learns from AI preference judgments, which needs far fewer human labels for harmlessness.' },
+            { q: 'What is the difference between GPT-6.3 Astra, Claude, and Gemini architecturally?', a: 'All three are transformer-based LLMs trained on massive text corpora but differ in scale and post-training. GPT-6.3 Astra (OpenAI) has a 1.05M-token context window. Claude Opus 5.5 (Anthropic) has 1M tokens and Anthropic says a written constitution shapes its training. Gemini 4 Carbon (Google DeepMind) has a 1M-token context window. Context windows are now roughly equal at the top tier, so the differences that matter are post-training, cost, latency, and suitability for different tasks.' },
+            { q: 'How many tokens is 1000 words?', a: 'In English, 1,000 words ≈ 1,300–1,350 tokens with typical BPE tokenizers such as those of OpenAI\'s earlier GPT models. Roughly 1 token = 0.75 words. Other languages, including Chinese and Japanese, have different ratios, so count with your model\'s tokenizer. Token count directly affects API cost and context window consumption, so understanding the ratio is critical for budgeting. Tokenizers differ by vendor: Anthropic states that 1M tokens is roughly 555k words on its current tokenizer, i.e. about 1,800 tokens per 1,000 words.' },
             { q: 'What is the difference between temperature and top-p?', a: "Temperature sharpens or flattens the entire probability distribution — temperature 0 is deterministic, 1.0 is the default, and 2.0 is very random. Top-p (nucleus sampling) instead restricts sampling to the smallest set of tokens whose cumulative probability reaches p. For most tasks, tune top-p (0.8–0.95) rather than temperature; temperature is best reserved for dialling creativity up or down. Many cloud frontier models, including Claude Opus 5.5 and GPT-6.3 Astra, no longer accept a custom temperature; local AI runtimes do." },
             { q: "What does a 100 million token context window mean?", a: "It means a model could read 100 million tokens in a single request. Magic, which announced a research model called LTM-2-mini with such a window in August 2024, puts that at roughly 10 million lines of code or about 750 novels. GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Carbon offer about 1M tokens, roughly 100 times less. Window size says how much fits, not how reliably the model uses every part." },
             { q: "How do tokens affect the quality and length of LLM answers?", a: "Your input and the answer share the context window, and each model also caps output length: 128,000 tokens for GPT-6.3 Astra and Claude Opus 5.5. A low max-tokens setting can cut an answer off mid-sentence. Long inputs cost more and respond more slowly, and accuracy can fall as the window fills, so send the relevant material rather than everything." },
@@ -336,7 +336,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/how-llms-actually-work-overview-hero-de.webp',
       title: 'Wie LLMs wirklich funktionieren: Tokens, Attention und Inferenz',
-      intro: 'Große Sprachmodelle sagen das nächste Token per Wahrscheinlichkeitsverteilung voraus — kein Verstehen, kein Abrufen. Lerne Tokenisierung, Attention, RLHF und Inferenzparameter.',
+      intro: 'Große Sprachmodelle sagen das nächste Token per Wahrscheinlichkeitsverteilung voraus — kein Verstehen, kein Abrufen. Lernen Sie Tokenisierung, Attention, RLHF und Inferenzparameter kennen.',
       leadAnswerBlock: '**Ein LLM zerlegt Ihren Text in Tokens, setzt sie per Transformer-Attention in Beziehung und sagt Schritt für Schritt das nächste Token aus einer Wahrscheinlichkeitsverteilung voraus. Von sich aus schlägt es keine Fakten nach und kann deshalb überzeugend klingen und trotzdem falschliegen.**',
       publishDate: '2026-03-30',
       seoTitle: "Wie LLMs funktionieren: Tokens, Attention und Kontext",
@@ -364,7 +364,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/de/prompt-engineering/how-llms-actually-work',
         inLanguage: 'de',
         headline: 'Wie LLMs wirklich funktionieren: Tokens, Attention und Inferenz',
-        description: 'Große Sprachmodelle sagen das nächste Token per Wahrscheinlichkeitsverteilung voraus — kein Verstehen, kein Abrufen. Lerne Tokenisierung, Attention, RLHF und Inferenzparameter.',
+        description: 'Große Sprachmodelle sagen das nächste Token per Wahrscheinlichkeitsverteilung voraus — kein Verstehen, kein Abrufen. Lernen Sie Tokenisierung, Attention, RLHF und Inferenzparameter kennen.',
         datePublished: '2026-03-30',
         dateModified: '2026-12-18',
         keywords: ['große Sprachmodelle', 'LLM-Architektur', 'Transformer', 'Tokenisierung', 'Aufmerksamkeitsmechanismus', 'RLHF', 'Temperatur', 'Kontextfenster', 'Prompt Engineering', 'GPT-6.3 Astra', 'Claude'],
@@ -378,7 +378,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: 'Das Foliendeck behandelt: wie Tokenisierung Text in Token-IDs umwandelt, wie Transformer-Attention den „Lost-in-the-Middle"-Effekt erzeugt, RLHF vs. Pretraining-Unterschiede und eine Referenztabelle für Inferenzparameter (Temperatur 0,0–2,0, Top-p, max Token). PDF als LLM-Architektur-Referenzkarte herunterladen.',
+      gammaDescription: 'Das Foliendeck behandelt: wie Tokenisierung Text in Token-IDs umwandelt, wie Transformer-Attention funktioniert, den „Lost-in-the-Middle"-Effekt, RLHF vs. Pretraining-Unterschiede und eine Referenztabelle für Inferenzparameter (Temperatur 0,0–2,0, Top-p, max Token). PDF als LLM-Architektur-Referenzkarte herunterladen.',
       sections: {
         definition: {
           title: 'Was ein LLM wirklich ist',
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           content: [
             '**Ein LLM (Large Language Model) ist ein transformerbasiertes neuronales Netz, das darauf trainiert wurde, das wahrscheinlichste nächste Token für eine gegebene Eingabesequenz vorherzusagen — es ist keine Datenbank, keine Suchmaschine und kein Reasoning-System.** Das Modell lernt statistische Beziehungen zwischen Tokens, indem es während des Trainings hunderte Milliarden Wörter aus Webseiten, Büchern, Code und anderen Texten verarbeitet.',
-            'Wenn du einen Prompt eingibst, wandelt das Modell deinen Text in eine Folge numerischer Token-IDs um, leitet sie durch dutzende Transformer-Schichten und gibt eine Wahrscheinlichkeitsverteilung über sein gesamtes Vokabular aus (typischerweise 100.000–200.000 Tokens). Es wählt einen Token aus dieser Verteilung aus, hängt ihn an die Sequenz an und wiederholt diesen Vorgang, bis ein Stop-Token erzeugt wird oder das Ausgabelimit erreicht ist.',
+            'Wenn Sie einen Prompt eingeben, wandelt das Modell Ihren Text in eine Folge numerischer Token-IDs um, leitet sie durch dutzende Transformer-Schichten und gibt eine Wahrscheinlichkeitsverteilung über sein gesamtes Vokabular aus (typischerweise 100.000–200.000 Tokens). Es wählt einen Token aus dieser Verteilung aus, hängt ihn an die Sequenz an und wiederholt diesen Vorgang, bis ein Stop-Token erzeugt wird oder das Ausgabelimit erreicht ist.',
             'Diese Architektur erklärt mehrere Verhaltensweisen, die Nutzer verwirren: warum LLMs plausible, aber falsche Fakten "[halluzinieren](/de/prompt-engineering/prompt-engineering-glossary#hallucination)" (sie sagen wahrscheinlichen Text voraus, keine verifizierten Wahrheiten), warum sie bei Arithmetik versagen können (Token-Muster, keine echte Berechnung), und warum eine Umformulierung des Prompts die Ausgabe verändert (verschiedene Token-Sequenzen lösen andere Wahrscheinlichkeitsverteilungen aus).',
           ],
           tableFormat: true,
@@ -406,7 +406,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**LLMs sagen Tokens voraus, keine Antworten.** Sie erzeugen statistisch wahrscheinliche Textsequenzen — keine abgerufenen Fakten, logischen Schlussfolgerungen oder verifizierten Informationen.',
-            '**1 Token ≈ 0,75 englische Wörter.** Ein 1.000-Wort-Dokument verwendet ~1.300 Tokens. Chinesisch und Japanisch sind ~50 % dichter.',
+            '**1 Token ≈ 0,75 englische Wörter.** Ein 1.000-Wort-Dokument verwendet ~1.300 Tokens. In anderen Sprachen gelten andere Verhältnisse.',
             "**[Temperatur](/de/prompt-engineering/prompt-engineering-glossary#temperature) steuert Kreativität oder Determinismus.** Temperatur 0 = nahezu deterministisch. Temperatur 1,0 = proportionales Sampling. Über 1,5 = hohes Halluzinationsrisiko. Viele Cloud-Modelle nehmen sie nicht mehr an.",
             '**[Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#context-window) sind kein Gedächtnis.** GPT-6.3 Astra: 1,05M Tokens. Claude Opus 5.5: 1M Tokens. Gemini 4 Carbon: 1 Mio. Tokens. Nichts bleibt zwischen Sitzungen erhalten.',
             "**Die Position zählt.** Modelle nutzen Informationen am Anfang und Ende eines langen Kontexts meist besser als solche in der Mitte. Setzen Sie kritische Anweisungen an den Anfang und ans Ende.",
@@ -417,7 +417,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[Tokenisierung](/de/prompt-engineering/prompt-engineering-glossary#tokenization): Wie Text zu Zahlen wird',
           content: [
             "**Bevor ein LLM Text verarbeiten kann, muss es ihn in eine Folge ganzzahliger Token-IDs umwandeln – dieser Vorgang heißt [Tokenisierung](/de/prompt-engineering/prompt-engineering-glossary#tokenization).** Die veröffentlichten tiktoken-Tokenizer von OpenAI nutzen Byte Pair Encoding (BPE), das Text in häufige Teilwörter zerlegt. Andere Anbieter verwenden eigene Teilwort-Verfahren, derselbe Text kann also unterschiedlich viele Tokens ergeben.",
-            "Tokenisierung ist sprachabhängig. Englischer Text umfasst durchschnittlich 1 Token pro 0,75 Wörtern. Chinesisch und Japanisch kommen auf 1 Token pro 0,5 Wörtern — dasselbe Dokument kostet auf Chinesisch also etwa doppelt so viele Tokens wie auf Englisch, was sich direkt auf API-Kosten und die Nutzung des Kontextfensters auswirkt. Die Beispiele unten wurden mit der OpenAI-Kodierung o200k_base gezählt. Die ältere Kodierung cl100k_base zerlegt \"ChatGPT\" in drei und \"你好世界\" in fünf Tokens. Diese Verhältnisse sind nur grobe Faustregeln und unterscheiden sich je nach Tokenizer stark.",
+            "Tokenisierung ist sprachabhängig. Englischer Text umfasst durchschnittlich 1 Token pro 0,75 Wörtern. Für andere Sprachen, darunter Chinesisch und Japanisch, gelten andere Verhältnisse, und derselbe Inhalt kann mehr Tokens benötigen. Das wirkt sich auf API-Kosten und Kontextfenster aus, zählen Sie daher mit dem Tokenizer Ihres Modells. Die Beispiele unten wurden mit der OpenAI-Kodierung o200k_base gezählt. Die ältere Kodierung cl100k_base zerlegt \"ChatGPT\" in drei und \"你好世界\" in fünf Tokens. Diese Verhältnisse sind nur grobe Faustregeln und unterscheiden sich je nach Tokenizer stark.",
           ],
           tableFormat: true,
           columns: ['Eingabetext', 'Tokens', 'Anzahl Tokens'],
@@ -447,13 +447,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**Pretraining:** Unüberwachte Vorhersage des nächsten Tokens auf Daten im Web-Maßstab. Sprachmuster, Weltwissen und Abkürzungen beim Schlussfolgern werden in den Modellgewichten kodiert. Modelle mit offenen Gewichten reichen von etwa 1 Mrd. bis über 1 Billion Parameter; Mixture-of-Experts-Modelle nennen eine Gesamtzahl weit über dem, was pro Token aktiv ist. Vergleichen Sie für Kosten und Hardware deshalb die aktiven Parameter.",
             '**Supervised Fine-Tuning (SFT):** Das Modell wird auf kuratierten Anweisungs-Antwort-Paaren trainiert, um sich wie ein Assistent zu verhalten statt wie ein reiner Textprediktor.',
             "**RLHF / DPO:** Menschliche Präferenzen lenken das Modell zu hilfreichen, unschädlichen und ehrlichen Ausgaben. DPO (Direct Preference Optimization) ist eine rechensparsamere Alternative, die bei den Llama-3-Modellen eingesetzt wurde.",
-            '**Constitutional AI (Anthropic):** Claude wird zusätzlich mit einem Satz von Prinzipien ("Verfassung") trainiert, um die Abhängigkeit von menschlichem Feedback bei Randfällen zu reduzieren — Claude Opus 5.5 verwendet diesen Ansatz.',
+            '**Constitutional AI (Anthropic):** Anthropic trainiert Claude mit schriftlichen Prinzipien (einer „Verfassung"). In der Constitutional-AI-Forschung von 2022 verringerte KI-Feedback nach solchen Prinzipien den Bedarf an menschlichen Bewertungen.',
           ],
         },
         inference: {
           title: 'Wie Inferenz funktioniert: Sampling und Decoding',
           content: [
-            '**Während der Inferenz erzeugt das Modell die Ausgabe Token für Token — berechnet eine Wahrscheinlichkeitsverteilung über das gesamte Vokabular und wählt gemäß den von dir kontrollierten Decoding-Parametern daraus.** Die drei wichtigsten Parameter sind [Temperatur](/de/prompt-engineering/prompt-engineering-glossary#temperature), [Top-p](/de/prompt-engineering/prompt-engineering-glossary#top-p) (Nucleus Sampling) und Max Tokens.',
+            '**Während der Inferenz erzeugt das Modell die Ausgabe Token für Token — berechnet eine Wahrscheinlichkeitsverteilung über das gesamte Vokabular und wählt gemäß den von Ihnen kontrollierten Decoding-Parametern daraus.** Die drei wichtigsten Parameter sind [Temperatur](/de/prompt-engineering/prompt-engineering-glossary#temperature), [Top-p](/de/prompt-engineering/prompt-engineering-glossary#top-p) (Nucleus Sampling) und Max Tokens.',
             "Die Inferenz hat zwei Phasen. Beim Prefill verarbeitet das Modell Ihren gesamten Prompt auf einmal, beim Decoding erzeugt es die Antwort Token für Token. Ein KV-Cache speichert die bereits berechneten Key- und Value-Vektoren, damit sie nicht für jedes neue Token neu berechnet werden. Er beschleunigt die Ausgabe, belegt aber Speicher, der mit der Kontextlänge wächst – ein Grund, warum lange Kontexte bei lokaler KI mehr VRAM brauchen.",
             "**Viele Cloud-Spitzenmodelle nehmen diese Einstellungen nicht mehr an.** Claude Opus 5.5 meldet bei abweichender Temperatur, Top-p oder Top-k einen Fehler. OpenAI rät, Temperatur und Top-p bei GPT-6 Astra mit aktivem Reasoning wegzulassen. Laut Google ignorieren Gemini 3.6 und neuere Modelle eigene Werte. Die Tabelle gilt daher vor allem für lokale KI-Modelle in Ollama, LM Studio oder llama.cpp und für APIs, die die Parameter noch akzeptieren.",
           ],
@@ -472,7 +472,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Das [Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#context-window) ist die maximale Anzahl von Tokens, die das Modell in einem einzelnen Inferenzaufruf verarbeiten kann — kombiniert aus System-Prompt, Gesprächsverlauf, Dokumenten und der aktuellen Nutzernachricht.** Nichts bleibt zwischen Sitzungen erhalten; das Modell startet jedes Mal neu.',
             'Die Größe des Kontextfensters variiert je nach Modell erheblich und beeinflusst direkt, welche Anwendungsfälle praktikabel sind:',
-            "Die Werte oben sind Modell-Maxima. Lokale KI lädt oft weniger: Ollama nutzt standardmäßig 4k Tokens unter 24 GiB VRAM, 32k bei 24 bis 48 GiB und 256k ab 48 GiB. Erhöhen Sie die Einstellung, bevor Sie lange Dokumente senden.",
+            "Die Wortzahlen für GPT-6.3 Astra, Gemini 4 Carbon und Llama sind Schätzungen mit etwa 0,75 englischen Wörtern pro Token (der Claude-Wert stammt von Anthropic), die Seitenzahlen sind grobe Richtwerte. Die Werte oben sind Modell-Maxima. Lokale KI lädt oft weniger: Ollama nutzt standardmäßig 4k Tokens unter 24 GiB VRAM, 32k bei 24 bis 48 GiB und 256k ab 48 GiB. Erhöhen Sie die Einstellung, bevor Sie lange Dokumente senden.",
           ],
           tableFormat: true,
           columns: ['Modell', 'Kontextfenster', 'Ungefähres Wortäquivalent', 'Praktisches Dokumentenlimit'],
@@ -490,10 +490,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Kritische Anweisungen zuerst.** Der System-Prompt wird vor jeder Nutzernachricht verarbeitet. Anweisungen in der Mitte langer Prompts werden wegen des „Lost in the Middle“-Effekts leichter übersehen. Vorgaben und Rollendefinitionen gehören in den System-Prompt.",
-            '**Temperatur ist kein An-/Ausschalter.** Temperatur 0 für Code-Generierung und sachliche Aufgaben. 0,5–0,7 für Content-Generierung. Über 1,0 erhöht die Vielfalt, steigert aber das Halluzinationsrisiko erheblich.',
+            '**Temperatur ist kein An-/Ausschalter.** Wenn das Modell die Einstellung annimmt: Temperatur 0 für Code-Generierung und sachliche Aufgaben. 0,5–0,7 für Content-Generierung. Über 1,0 erhöht die Vielfalt, steigert aber das Halluzinationsrisiko erheblich.',
             '**Token-Anzahl beeinflusst Kosten und Latenz linear.** API-Preisgestaltung erfolgt pro Token (Eingabe und Ausgabe). Ein 10.000-Token-System-Prompt mit 100 täglichen Nutzern kostet allein durch Eingaben 1.000.000 Tokens/Tag — Anweisungen kompromisslos komprimieren.',
             '**Modelle "wissen" nicht, dass sie falsch liegen.** Halluzination ist eine strukturelle Eigenschaft der Token-Vorhersage — das Modell gibt aus, was statistisch wahrscheinlich ist, nicht was verifiziert ist. Bei kritischen Anwendungen immer sachliche Behauptungen validieren.',
-            '**Kontextfenster ≠ Aufmerksamkeitsqualität.** Ein 1.000.000-Token-Kontextfenster bedeutet nicht, dass das Modell alle 1.000.000 Tokens gleich stark beachtet. Bei Dokumenten über ~50.000 Tokens Chunking mit RAG statt vollständigem Kontext-Stuffing erwägen.',
+            '**Kontextfenster ≠ Aufmerksamkeitsqualität.** Ein 1.000.000-Token-Kontextfenster bedeutet nicht, dass das Modell alle 1.000.000 Tokens gleich stark beachtet. Erwägen Sie bei sehr langen Dokumenten, sie aufzuteilen und nur die relevanten Teile abzurufen (RAG), statt alles zu senden.',
           ],
         },
         misconceptions: {
@@ -519,7 +519,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'LLM-Architekturunterschiede nach Region',
           content: [
-            '**LLM-Architektur und -Leistung variieren je nach Trainingsdatenzusammensetzung, Tokenisierungsstrategie und regulatorischen Anforderungen erheblich zwischen Regionen.** Das Verstehen dieser Unterschiede ist entscheidend für Teams, die Modelle global einsetzen.',
+            '**LLM-Familien unterscheiden sich bei Trainingsdaten und Tokenisierung, und die Regeln für ihren Einsatz unterscheiden sich je nach Markt.** Das Verstehen dieser Unterschiede ist entscheidend für Teams, die Modelle global einsetzen.',
             "**Qwen veröffentlicht Modelle mit offenen Gewichten wie Qwen4-35B-A3B**, dessen Modellkarte einen nativen Kontext von 1.048.576 Tokens und eine Hybridarchitektur aus Linear- und Sparse-Attention nennt. Tokenizer unterscheiden sich je nach Modellfamilie, derselbe chinesische, japanische oder koreanische Text kann also unterschiedlich viele Tokens ergeben. Zählen Sie mit dem Tokenizer des Modells, das Sie tatsächlich nutzen.",
             "**Mistral AI mit Sitz in Frankreich bietet Mistral Small 4 und Mistral Large 4 an.** Die Dokumentation beschreibt Large 4 als Mixture-of-Experts-Modell mit offenen Gewichten, 1 Mio. Tokens Kontext und mehr als 160 Sprachen. Mistral erklärt, seine Trainingsdatensätze nicht offenzulegen. Prüfen Sie DSGVO- und EU-KI-Verordnungs-Konformität deshalb für Ihren eigenen Einsatz, statt sie aus dem Firmensitz abzuleiten.",
             "**DeepSeek veröffentlicht DeepSeek-V4 mit offenen Gewichten.** Laut Modellkarte ist V4-Pro ein Mixture-of-Experts-Modell mit 1,6 Billionen Parametern insgesamt und 49 Mrd. aktivierten, V4-Flash hat 284 Mrd. insgesamt und 13 Mrd. aktivierte, dazu 1 Mio. Tokens Kontext und hybride Attention. Ein neueres V4.1-Flash ist ebenfalls veröffentlicht.",
@@ -554,7 +554,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Was ist ein Token in einem LLM?',
-              a: 'Ein Token ist die kleinste Einheit, die ein LLM verarbeitet — etwa 0,75 Wörter auf Englisch und 0,5 Wörter auf Chinesisch oder Japanisch. Wörter, Subwörter, Satzzeichen und Leerzeichen werden alle zu Tokens. Die veröffentlichten tiktoken-Tokenizer von OpenAI verwenden BPE (Byte Pair Encoding), um Text in Tokens aufzuteilen. Ein 1.000-Wort-Dokument ergibt auf Englisch etwa 1.300 Tokens.',
+              a: 'Ein Token ist die kleinste Einheit, die ein LLM verarbeitet — etwa 0,75 Wörter auf Englisch; in anderen Sprachen gelten andere Verhältnisse. Wörter, Subwörter, Satzzeichen und Leerzeichen werden alle zu Tokens. Die veröffentlichten tiktoken-Tokenizer von OpenAI verwenden BPE (Byte Pair Encoding), um Text in Tokens aufzuteilen. Ein 1.000-Wort-Dokument ergibt auf Englisch etwa 1.300 Tokens.',
             },
             {
               q: 'Was bewirkt die Temperatur in einem LLM?',
@@ -578,15 +578,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Wie unterscheidet sich RLHF von Constitutional AI?',
-              a: 'RLHF ist eine Post-Training-Technik, bei der menschliche Bewerter Modellausgaben beurteilen, ein Belohnungsmodell trainiert wird und das LLM fine-getuned wird, den Reward zu maximieren. Constitutional AI (von Anthropic für Claude) erweitert RLHF durch einen Satz schriftlicher Prinzipien ("Verfassung"), die das Modellverhalten leiten — dies reduziert die Abhängigkeit von menschlichem Feedback bei Randfällen.',
+              a: 'RLHF ist eine Post-Training-Technik, bei der menschliche Bewerter Modellausgaben beurteilen, ein Belohnungsmodell trainiert wird und das LLM fine-getuned wird, den Reward zu maximieren. Bei Constitutional AI, 2022 von Anthropic beschrieben, prüft und überarbeitet das Modell seine Antworten anhand schriftlicher Prinzipien und lernt dann aus KI-Präferenzurteilen. Dafür sind für Harmlosigkeit deutlich weniger menschliche Bewertungen nötig.',
             },
             {
               q: 'Was ist der Unterschied zwischen GPT-6.3 Astra, Claude und Gemini in der Architektur?',
-              a: 'Alle drei sind transformerbasierte LLMs, unterscheiden sich aber in Skalierung und Post-Training. GPT-6.3 Astra (OpenAI): 1.050.000 Tokens. Claude Opus 5.5 (Anthropic): 1.000.000 Tokens, verwendet Constitutional AI. Gemini 4 Carbon (Google DeepMind): 1.048.576 Tokens. Die Kontextfenster liegen in der Spitzenklasse inzwischen auf ähnlichem Niveau – entscheidend sind daher Post-Training, Kosten, Latenz und Eignung für die jeweilige Aufgabe.',
+              a: 'Alle drei sind transformerbasierte LLMs, unterscheiden sich aber in Skalierung und Post-Training. GPT-6.3 Astra (OpenAI): 1.050.000 Tokens. Claude Opus 5.5 (Anthropic): 1.000.000 Tokens, laut Anthropic prägt eine schriftliche „Verfassung" sein Training. Gemini 4 Carbon (Google DeepMind): 1.048.576 Tokens. Die Kontextfenster liegen in der Spitzenklasse inzwischen auf ähnlichem Niveau – entscheidend sind daher Post-Training, Kosten, Latenz und Eignung für die jeweilige Aufgabe.',
             },
             {
               q: 'Wie viele Tokens hat ein Text von 1.000 Wörtern?',
-              a: 'Auf Englisch entsprechen 1.000 Wörter ungefähr 1.300–1.350 Tokens. Etwa 1 Token = 0,75 Wörter. Für Chinesisch oder Japanisch gilt: 1 Token ≈ 0,5 Wörter — 1.000 chinesische Wörter ≈ 2.000 Tokens. Die Token-Anzahl beeinflusst direkt API-Kosten und Kontextfenster-Verbrauch. Die Tokenizer unterscheiden sich je nach Anbieter: Anthropic gibt an, dass 1 Mio. Tokens mit dem aktuellen Tokenizer etwa 555.000 Wörtern entsprechen – das sind rund 1.800 Tokens pro 1.000 Wörter.',
+              a: 'Auf Englisch entsprechen 1.000 Wörter ungefähr 1.300–1.350 Tokens. Etwa 1 Token = 0,75 Wörter. Für andere Sprachen, darunter Chinesisch und Japanisch, gelten andere Verhältnisse, zählen Sie daher mit dem Tokenizer Ihres Modells. Die Token-Anzahl beeinflusst direkt API-Kosten und Kontextfenster-Verbrauch. Die Tokenizer unterscheiden sich je nach Anbieter: Anthropic gibt an, dass 1 Mio. Tokens mit dem aktuellen Tokenizer etwa 555.000 Wörtern entsprechen – das sind rund 1.800 Tokens pro 1.000 Wörter.',
             },
             {
               q: 'Was ist der Unterschied zwischen Temperatur und Top-p?',
@@ -668,7 +668,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: 'El deck cubre: cómo la tokenización convierte texto en IDs de token, cómo el transformer attention crea el efecto "lost in the middle", diferencias entre RLHF y pretraining, y tabla de referencia de parámetros de inferencia (temperatura 0.0–2.0, top-p, max tokens). Descarga el PDF como tarjeta de referencia de arquitectura LLM.',
+      gammaDescription: 'El deck cubre: cómo la tokenización convierte texto en IDs de token, cómo funciona el transformer attention, el efecto "lost in the middle", diferencias entre RLHF y pretraining, y tabla de referencia de parámetros de inferencia (temperatura 0.0–2.0, top-p, max tokens). Descarga el PDF como tarjeta de referencia de arquitectura LLM.',
       sections: {
         definition: {
           title: 'Qué es realmente un LLM',
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**Los LLMs predicen tokens, no respuestas.** Generan secuencias de texto estadísticamente probables — no hechos recuperados, deducciones lógicas ni información verificada.',
-            '**1 token ≈ 0.75 palabras en inglés.** Un documento de 1.000 palabras usa ~1.300 tokens. El chino y el japonés son ~50% más densos.',
+            '**1 token ≈ 0.75 palabras en inglés.** Un documento de 1.000 palabras usa ~1.300 tokens. En otros idiomas la proporción es distinta.',
             "**La [temperatura](/es/prompt-engineering/prompt-engineering-glossary#temperature) regula creatividad frente a determinismo.** Temperatura 0 = casi determinista. Temperatura 1,0 = muestreo proporcional. Por encima de 1,5 = alto riesgo de alucinación. Muchos modelos en la nube ya no la aceptan.",
             '**Los [context windows](/es/prompt-engineering/prompt-engineering-glossary#context-window) no son memoria.** GPT-6.3 Astra: 1.05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. Nada persiste entre sesiones.',
             "**La posición importa.** Los modelos suelen aprovechar mejor la información del principio y del final de un contexto largo que la del medio. Coloca las instrucciones críticas al principio y al final.",
@@ -707,7 +707,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[Tokenización](/es/prompt-engineering/prompt-engineering-glossary#tokenization): Cómo el texto se convierte en números',
           content: [
             "**Antes de que un LLM pueda procesar texto, debe convertirlo en una secuencia de identificadores de token enteros, un proceso llamado [tokenización](/es/prompt-engineering/prompt-engineering-glossary#tokenization).** Los tokenizadores tiktoken publicados por OpenAI usan Byte Pair Encoding (BPE), que divide el texto en fragmentos de palabra frecuentes. Otros proveedores usan sus propios esquemas, así que un mismo texto puede dar recuentos distintos.",
-            "La tokenización depende del idioma. El texto en inglés promedia aproximadamente 1 token por 0.75 palabras. El chino y el japonés promedian 1 token por 0.5 palabras — lo que significa que el mismo documento cuesta aproximadamente el doble de tokens en chino que en inglés, lo que afecta directamente al coste de la API y al uso del context window. Los ejemplos siguientes se contaron con la codificación o200k_base de OpenAI. La anterior, cl100k_base, divide \"ChatGPT\" en tres tokens y \"你好世界\" en cinco. Toma estas proporciones como reglas aproximadas: varían mucho según el tokenizador.",
+            "La tokenización depende del idioma. El texto en inglés promedia aproximadamente 1 token por 0.75 palabras. Otros idiomas, como el chino y el japonés, siguen proporciones distintas y pueden necesitar más tokens para el mismo contenido, lo que afecta al coste de la API y al uso del context window, así que cuenta con el tokenizador de tu modelo. Los ejemplos siguientes se contaron con la codificación o200k_base de OpenAI. La anterior, cl100k_base, divide \"ChatGPT\" en tres tokens y \"你好世界\" en cinco. Toma estas proporciones como reglas aproximadas: varían mucho según el tokenizador.",
           ],
           tableFormat: true,
           columns: ['Texto de entrada', 'Tokens', 'Número de tokens'],
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**Preentrenamiento:** predicción no supervisada del siguiente token sobre datos a escala de la web. Codifica patrones del lenguaje, conocimiento del mundo y atajos de razonamiento en los pesos. Los modelos de pesos abiertos van desde unos 1.000 millones hasta más de un billón de parámetros; los de mixture-of-experts anuncian un total muy superior a lo que se activa por token, así que compara los parámetros activos al estimar coste y hardware.",
             '**Supervised Fine-Tuning (SFT):** El modelo se entrena en pares instrucción-respuesta curados para comportarse como un asistente en lugar de un predictor de texto puro.',
             "**RLHF / DPO:** las preferencias humanas orientan el modelo hacia respuestas útiles, inofensivas y honestas. DPO (Direct Preference Optimization) es una alternativa que requiere menos cómputo y se usó en los modelos Llama 3.",
-            '**Constitutional AI (Anthropic):** Claude se entrena adicionalmente usando un conjunto de principios ("constitución") para reducir la dependencia de la retroalimentación humana en casos extremos — Claude Opus 5.5 usa este enfoque.',
+            '**Constitutional AI (Anthropic):** Anthropic entrena a Claude con un conjunto de principios escritos (una "constitución"). En su investigación de 2022, la retroalimentación de IA guiada por esos principios redujo la dependencia de etiquetas humanas.',
           ],
         },
         inference: {
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**El [context window](/es/prompt-engineering/prompt-engineering-glossary#context-window) es el número máximo de tokens que el modelo puede procesar en una sola llamada de inferencia — combinando el system prompt, el historial de conversación, los documentos y el user message actual.** Nada persiste entre sesiones; el modelo empieza de cero cada vez.',
             'El tamaño del context window varía significativamente según el modelo y afecta directamente a qué casos de uso son prácticos:',
-            "Las cifras anteriores son máximos del modelo. La IA local suele cargar menos: Ollama usa por defecto 4k tokens con menos de 24 GiB de VRAM, 32k entre 24 y 48 GiB y 256k con 48 GiB o más, así que sube el ajuste antes de enviar documentos largos.",
+            "Las palabras de GPT-6.3 Astra, Gemini 4 Carbon y Llama son estimaciones con unas 0,75 palabras en inglés por token (la cifra de Claude es de Anthropic) y las páginas son aproximadas. Las cifras anteriores son máximos del modelo. La IA local suele cargar menos: Ollama usa por defecto 4k tokens con menos de 24 GiB de VRAM, 32k entre 24 y 48 GiB y 256k con 48 GiB o más, así que sube el ajuste antes de enviar documentos largos.",
           ],
           tableFormat: true,
           columns: ['Modelo', 'Context window', 'Equivalente aproximado en palabras', 'Límite práctico de documento'],
@@ -780,10 +780,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Pon primero las instrucciones críticas.** El system prompt se procesa antes que cualquier mensaje del usuario. Las instrucciones enterradas en medio de prompts largos se pasan por alto con más facilidad por el efecto «lost in the middle». Pon las restricciones y la definición del rol en el system prompt.",
-            '**La temperatura es un dial, no un interruptor binario.** Usa temperatura 0 para generación de código y tareas de hechos. Usa 0.5–0.7 para generación de contenido. Por encima de 1.0 aumenta la diversidad pero eleva significativamente el riesgo de alucinación.',
+            '**La temperatura es un dial, no un interruptor binario.** Si el modelo lo admite, usa temperatura 0 para generación de código y tareas de hechos. Usa 0.5–0.7 para generación de contenido. Por encima de 1.0 aumenta la diversidad pero eleva significativamente el riesgo de alucinación.',
             '**El número de tokens afecta al coste y la latencia de forma lineal.** Los precios de la API son por token (input y output). Un system prompt de 10.000 tokens con 100 usuarios diarios cuesta 1.000.000 tokens/día solo en input — comprime las instrucciones sin piedad.',
             '**Los modelos no "saben" que están equivocados.** La alucinación es una propiedad estructural de la predicción de tokens — el modelo produce lo que es estadísticamente probable, no lo que está verificado. Valida siempre las afirmaciones de hechos para outputs de alto riesgo.',
-            '**Context window ≠ calidad de attention.** Un context window de 1.000.000 tokens no significa que el modelo preste igual atención a todos los 1.000.000 tokens. Para documentos de más de ~50.000 tokens, considera el chunking con RAG en lugar de rellenar todo el contexto.',
+            '**Context window ≠ calidad de attention.** Un context window de 1.000.000 tokens no significa que el modelo preste igual atención a todos los 1.000.000 tokens. Con documentos muy largos, considera dividirlos y recuperar solo las partes relevantes (RAG) en lugar de enviarlo todo.',
           ],
         },
         misconceptions: {
@@ -810,7 +810,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'Diferencias de arquitectura LLM por región',
           content: [
-            '**La arquitectura y el rendimiento de los LLMs varían significativamente según la composición de los datos de entrenamiento, la estrategia de tokenización y las restricciones regulatorias entre regiones.** Entender estas diferencias es fundamental para los equipos que despliegan modelos globalmente.',
+            '**Las familias de LLM se diferencian en datos de entrenamiento y tokenización, y las normas para usarlas cambian según el mercado.** Entender estas diferencias es fundamental para los equipos que despliegan modelos globalmente.',
             "**Qwen publica modelos de pesos abiertos como Qwen4-35B-A3B**, cuya ficha indica un contexto nativo de 1.048.576 tokens y un diseño híbrido de atención lineal y dispersa. Los tokenizadores difieren entre familias de modelos, así que un mismo texto en chino, japonés o coreano puede dar recuentos distintos. Cuenta con el tokenizador del modelo que realmente uses.",
             "**Mistral AI, con sede en Francia, ofrece Mistral Small 4 y Mistral Large 4.** Su documentación describe Large 4 como un modelo mixture-of-experts de pesos abiertos con 1 millón de tokens de contexto y más de 160 idiomas. Mistral declara que no divulga sus conjuntos de entrenamiento, así que comprueba el cumplimiento del RGPD y del Reglamento de IA de la UE en tu propio despliegue en lugar de deducirlo de la sede del proveedor.",
             "**DeepSeek publica DeepSeek-V4 con pesos abiertos.** Su ficha describe V4-Pro como un modelo mixture-of-experts con 1,6 billones de parámetros en total y 49.000 millones activados, V4-Flash con 284.000 millones en total y 13.000 millones activados, 1 millón de tokens de contexto y atención híbrida. También está publicado un V4.1-Flash más reciente.",
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿Qué es un token en un LLM?',
-              a: 'Un token es la unidad más pequeña que procesa un LLM — aproximadamente 0.75 palabras en inglés y 0.5 palabras en chino o japonés. Las palabras, las subpalabras, la puntuación y los espacios se convierten en tokens. Los tokenizadores tiktoken publicados por OpenAI usan BPE (Byte Pair Encoding) para dividir el texto en tokens. Un documento de 1.000 palabras se convierte en aproximadamente 1.300 tokens en inglés.',
+              a: 'Un token es la unidad más pequeña que procesa un LLM — aproximadamente 0.75 palabras en inglés; en otros idiomas la proporción es distinta. Las palabras, las subpalabras, la puntuación y los espacios se convierten en tokens. Los tokenizadores tiktoken publicados por OpenAI usan BPE (Byte Pair Encoding) para dividir el texto en tokens. Un documento de 1.000 palabras se convierte en aproximadamente 1.300 tokens en inglés.',
             },
             {
               q: '¿Qué hace la temperatura en un LLM?',
@@ -870,15 +870,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿En qué se diferencia RLHF de Constitutional AI?',
-              a: 'RLHF usa evaluadores humanos para puntuar outputs, entrena un modelo de recompensa y ajusta el LLM para maximizar la recompensa. Constitutional AI (usado por Anthropic para Claude) extiende RLHF añadiendo un conjunto de principios escritos ("constitución") que guían el comportamiento sin necesitar retroalimentación humana para cada caso extremo. Esto reduce la dependencia de los evaluadores humanos mientras mantiene una alineación consistente.',
+              a: 'RLHF usa evaluadores humanos para puntuar outputs, entrena un modelo de recompensa y ajusta el LLM para maximizar la recompensa. En Constitutional AI, descrito por Anthropic en 2022, el modelo critica y revisa sus respuestas según principios escritos y luego aprende de juicios de preferencia generados por IA, lo que requiere muchas menos etiquetas humanas sobre daños.',
             },
             {
               q: '¿Cuál es la diferencia entre GPT-6.3 Astra, Claude y Gemini arquitecturalmente?',
-              a: 'Los tres son LLMs basados en transformer pero difieren en escala y post-entrenamiento. GPT-6.3 Astra (OpenAI): 1.050.000 tokens. Claude Opus 5.5 (Anthropic): 1.000.000 tokens, usa Constitutional AI para la alineación. Gemini 4 Carbon (Google DeepMind): 1.048.576 tokens. En la gama alta los context windows ya son similares, así que lo que marca la diferencia es el post-entrenamiento, el coste, la latencia y la idoneidad para cada tarea.',
+              a: 'Los tres son LLMs basados en transformer pero difieren en escala y post-entrenamiento. GPT-6.3 Astra (OpenAI): 1.050.000 tokens. Claude Opus 5.5 (Anthropic): 1.000.000 tokens, según Anthropic, una "constitución" escrita orienta su entrenamiento. Gemini 4 Carbon (Google DeepMind): 1.048.576 tokens. En la gama alta los context windows ya son similares, así que lo que marca la diferencia es el post-entrenamiento, el coste, la latencia y la idoneidad para cada tarea.',
             },
             {
               q: '¿Cuántos tokens tiene un texto de 1000 palabras?',
-              a: 'En inglés, 1.000 palabras ≈ 1.300–1.350 tokens. Aproximadamente 1 token = 0.75 palabras. Para el chino o el japonés, usa 1 token ≈ 0.5 palabras — 1.000 palabras en chino/japonés ≈ 2.000 tokens. El número de tokens afecta directamente al coste de la API y al consumo del context window. Los tokenizadores varían según el proveedor: Anthropic indica que 1 millón de tokens equivale a unas 555.000 palabras con su tokenizador actual, es decir, unos 1.800 tokens por cada 1.000 palabras.',
+              a: 'En inglés, 1.000 palabras ≈ 1.300–1.350 tokens. Aproximadamente 1 token = 0.75 palabras. Otros idiomas, como el chino y el japonés, tienen proporciones distintas, así que cuenta con el tokenizador de tu modelo. El número de tokens afecta directamente al coste de la API y al consumo del context window. Los tokenizadores varían según el proveedor: Anthropic indica que 1 millón de tokens equivale a unas 555.000 palabras con su tokenizador actual, es decir, unos 1.800 tokens por cada 1.000 palabras.',
             },
             {
               q: '¿Cuál es la diferencia entre temperatura y top-p?',
@@ -958,7 +958,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: 'يغطي العرض التقديمي: كيف يحوّل التحليل إلى رموز النصَّ إلى معرّفات، وكيف يُنشئ انتباه المحوّل تأثير "الضياع في المنتصف"، والفروق بين RLHF والتدريب المسبق، وجدول مرجعي لمعاملات الاستدلال (درجة الحرارة 0.0–2.0، top-p، الحد الأقصى للرموز). نزّل ملف PDF كبطاقة مرجعية لبنية LLM.',
+      gammaDescription: 'يغطي العرض التقديمي: كيف يحوّل التحليل إلى رموز النصَّ إلى معرّفات، وكيف يعمل انتباه المحوّل، وتأثير "الضياع في المنتصف"، والفروق بين RLHF والتدريب المسبق، وجدول مرجعي لمعاملات الاستدلال (درجة الحرارة 0.0–2.0، top-p، الحد الأقصى للرموز). نزّل ملف PDF كبطاقة مرجعية لبنية LLM.',
       sections: {
         definition: {
           title: 'ما هو نموذج LLM فعلاً',
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**تتنبأ نماذج LLM بالرموز لا بالإجابات.** تُولّد تسلسلات نصية محتملة إحصائياً — لا حقائق مُسترجَعة أو استنتاجات منطقية أو معلومات مُتحقَّق منها.',
-            '**1 رمز ≈ 0.75 كلمة بالإنجليزية.** مستند من 1,000 كلمة يستخدم ~1,300 رمز. الصينية واليابانية أكثف بنسبة ~50%.',
+            '**1 رمز ≈ 0.75 كلمة بالإنجليزية.** مستند من 1,000 كلمة يستخدم ~1,300 رمز. وتختلف النسبة في اللغات الأخرى.',
             "**[درجة الحرارة](/ar/prompt-engineering/prompt-engineering-glossary#temperature) توازن بين الإبداع والحتمية.** درجة الحرارة 0 قريبة من الحتمية، و1.0 أخذ عيّنات تناسبي، وما فوق 1.5 خطر هلوسة مرتفع. ولم تعد نماذج سحابية كثيرة تقبلها.",
             '**[نوافذ السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window) ليست ذاكرة.** GPT-6.3 Astra: 1.05M رمز. Claude Opus 5.5: 1M رمز. Gemini 4 Carbon: 1M رمز. لا شيء يستمر بين الجلسات.',
             "**الموضع مهم.** تستفيد النماذج عادةً من معلومات بداية السياق الطويل ونهايته أكثر من معلومات وسطه. ضع التعليمات الحاسمة في البداية والنهاية.",
@@ -997,7 +997,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[التحليل إلى رموز](/ar/prompt-engineering/prompt-engineering-glossary#tokenization): كيف يتحوّل النص إلى أرقام',
           content: [
             "**قبل أن يعالج نموذج LLM أي نص يجب تحويله إلى تسلسل من معرّفات رموز صحيحة، وتُسمى هذه العملية [التحليل إلى رموز](/ar/prompt-engineering/prompt-engineering-glossary#tokenization).** تستخدم محلّلات tiktoken التي تنشرها OpenAI ترميز الأزواج الثنائية (BPE) الذي يقسّم النص إلى أجزاء كلمات متكررة. ولدى الشركات الأخرى طرقها الخاصة، لذا قد يختلف عدد الرموز للنص نفسه.",
-            "يعتمد التحليل إلى رموز على اللغة. يبلغ متوسط النص الإنجليزي حوالي رمز واحد لكل 0.75 كلمة. أما الصينية واليابانية فمتوسطها رمز واحد لكل 0.5 كلمة — مما يعني أن المستند ذاته يكلّف ضعف عدد الرموز بالصينية مقارنةً بالإنجليزية، مما يؤثر مباشرةً على تكلفة الواجهة البرمجية واستخدام نافذة السياق. حُسبت الأمثلة أدناه بترميز o200k_base من OpenAI. أما الترميز الأقدم cl100k_base فيقسّم \"ChatGPT\" إلى ثلاثة رموز و\"你好世界\" إلى خمسة. وهذه النسب قواعد تقريبية فقط وتختلف كثيراً بين محلّلات الرموز.",
+            "يعتمد التحليل إلى رموز على اللغة. يبلغ متوسط النص الإنجليزي حوالي رمز واحد لكل 0.75 كلمة. أما اللغات الأخرى، ومنها الصينية واليابانية، فتختلف فيها النسبة وقد يحتاج المحتوى نفسه إلى رموز أكثر، مما يؤثر على تكلفة الواجهة البرمجية واستخدام نافذة السياق، لذا احسب العدد بمحلّل نموذجك. حُسبت الأمثلة أدناه بترميز o200k_base من OpenAI. أما الترميز الأقدم cl100k_base فيقسّم \"ChatGPT\" إلى ثلاثة رموز و\"你好世界\" إلى خمسة. وهذه النسب قواعد تقريبية فقط وتختلف كثيراً بين محلّلات الرموز.",
           ],
           tableFormat: true,
           columns: ['نص المدخل', 'الرموز', 'عدد الرموز'],
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**التدريب المسبق:** تنبؤ غير خاضع للإشراف بالرمز التالي على بيانات بحجم الويب، تُرمَّز خلاله أنماط اللغة ومعرفة العالم واختصارات الاستدلال في الأوزان. تتراوح النماذج مفتوحة الأوزان بين نحو مليار وأكثر من تريليون معامل، وتذكر نماذج mixture-of-experts إجمالياً يفوق كثيراً ما يُفعَّل لكل رمز، لذا قارن المعاملات النشطة عند تقدير التكلفة والعتاد.",
             '**الضبط الدقيق الخاضع للإشراف (SFT):** يُدرَّب النموذج على أزواج تعليمة-استجابة منتقاة للتصرف كمساعد بدلاً من مُتنبئ نص خالص.',
             "**RLHF / DPO:** توجّه التفضيلات البشرية النموذج نحو مخرجات مفيدة وغير ضارة وصادقة. وDPO (التحسين المباشر للتفضيل) بديل أقل استهلاكاً للحوسبة استُخدم في نماذج Llama 3.",
-            '**الذكاء الاصطناعي الدستوري (Anthropic):** يُدرَّب Claude إضافياً باستخدام مجموعة من المبادئ ("الدستور") لتقليل الاعتماد على التغذية الراجعة البشرية في الحالات القصوى — يستخدم Claude Opus 5.5 هذا النهج.',
+            '**الذكاء الاصطناعي الدستوري (Anthropic):** تدرّب Anthropic نموذج Claude بمجموعة من المبادئ المكتوبة ("الدستور"). وفي بحثها عام 2022 استُخدمت تغذية راجعة من الذكاء الاصطناعي وفق هذه المبادئ لتقليل الاعتماد على التقييمات البشرية.',
           ],
         },
         inference: {
@@ -1052,7 +1052,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**[نافذة السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window) هي الحد الأقصى لعدد الرموز التي يستطيع النموذج معالجتها في استدعاء استدلال واحد — جامعةً التلقيح النظامي وتاريخ المحادثة والمستندات والرسالة الحالية للمستخدم.** لا شيء يستمر بين الجلسات؛ يبدأ النموذج من الصفر في كل مرة.',
             'يتباين حجم نافذة السياق تبايناً ملحوظاً بين النماذج ويؤثر مباشرةً على حالات الاستخدام العملية:',
-            "الأرقام أعلاه هي الحدود القصوى للنماذج. وغالباً ما يحمّل الذكاء الاصطناعي المحلي أقل من ذلك: يستخدم Ollama افتراضياً 4k رمز عند أقل من 24 GiB من VRAM، و32k بين 24 و48 GiB، و256k عند 48 GiB فأكثر، لذا ارفع الإعداد قبل إرسال المستندات الطويلة.",
+            "أعداد الكلمات لنماذج GPT-6.3 Astra وGemini 4 Carbon وLlama تقديرية بمعدل نحو 0.75 كلمة إنجليزية لكل رمز (رقم Claude صادر عن Anthropic)، وأعداد الصفحات تقريبية. الأرقام أعلاه هي الحدود القصوى للنماذج. وغالباً ما يحمّل الذكاء الاصطناعي المحلي أقل من ذلك: يستخدم Ollama افتراضياً 4k رمز عند أقل من 24 GiB من VRAM، و32k بين 24 و48 GiB، و256k عند 48 GiB فأكثر، لذا ارفع الإعداد قبل إرسال المستندات الطويلة.",
           ],
           tableFormat: true,
           columns: ['النموذج', 'نافذة السياق', 'ما يعادله تقريباً بالكلمات', 'الحد العملي للمستند'],
@@ -1070,10 +1070,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**ضع التعليمات الحاسمة أولاً.** يُعالَج التلقيح النظامي قبل أي رسالة من المستخدم. والتعليمات المدفونة في وسط تلقيح طويل يسهل إغفالها بسبب تأثير \"الضياع في المنتصف\". ضع القيود وتعريف الدور في التلقيح النظامي.",
-            '**درجة الحرارة مقياس تدريجي لا مفتاح ثنائي.** استخدم درجة الحرارة 0 لتوليد الكود والمهام الواقعية. استخدم 0.5–0.7 لتوليد المحتوى. فوق 1.0 يزيد التنوع لكن يرفع مخاطر الهلوسة بشكل ملحوظ.',
+            '**درجة الحرارة مقياس تدريجي لا مفتاح ثنائي.** إذا كان النموذج يقبلها، استخدم درجة الحرارة 0 لتوليد الكود والمهام الواقعية. استخدم 0.5–0.7 لتوليد المحتوى. فوق 1.0 يزيد التنوع لكن يرفع مخاطر الهلوسة بشكل ملحوظ.',
             '**عدد الرموز يؤثر على التكلفة والكمون خطياً.** أسعار الواجهة البرمجية لكل رمز (مدخل ومخرج). تلقيح نظامي من 10,000 رمز مع 100 مستخدم يومياً يُكلّف 1,000,000 رمز/يوم من المدخلات فقط — اضغط التعليمات بلا رحمة.',
             '**النماذج "لا تعرف" أنها مخطئة.** الهلوسة خاصية بنيوية للتنبؤ بالرموز — النموذج يُنتج ما هو محتمل إحصائياً لا ما هو مُتحقَّق منه. دائماً تحقق من ادعاءات الحقائق في المخرجات عالية المخاطر.',
-            '**نافذة السياق ≠ جودة الانتباه.** نافذة سياق من 1,000,000 رمز لا تعني انتباه النموذج المتساوي لجميع الرموز. للمستندات التي تتجاوز ~50,000 رمز، فكّر في التقطيع مع RAG بدلاً من ملء السياق بالكامل.',
+            '**نافذة السياق ≠ جودة الانتباه.** نافذة سياق من 1,000,000 رمز لا تعني انتباه النموذج المتساوي لجميع الرموز. مع المستندات الطويلة جداً فكّر في تقسيمها واسترجاع الأجزاء ذات الصلة فقط (RAG) بدلاً من إرسال كل شيء.',
           ],
         },
         misconceptions: {
@@ -1099,7 +1099,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'الاختلافات المعمارية لنماذج LLM حسب المنطقة',
           content: [
-            '**تتباين بنية نماذج LLM وأداؤها تبايناً ملحوظاً بحسب تكوين بيانات التدريب واستراتيجية التحليل إلى رموز والقيود التنظيمية عبر المناطق.** إن فهم هذه الاختلافات جوهري للفرق التي تنشر نماذج عالمياً.',
+            '**تختلف عائلات نماذج LLM في بيانات التدريب والتحليل إلى رموز، وتختلف قواعد استخدامها من سوق إلى آخر.** إن فهم هذه الاختلافات جوهري للفرق التي تنشر نماذج عالمياً.',
             "**تنشر Qwen نماذج مفتوحة الأوزان مثل Qwen4-35B-A3B**، وتذكر بطاقة النموذج سياقاً أصلياً من 1,048,576 رمزاً وتصميماً هجيناً يجمع الانتباه الخطي والمتناثر. تختلف محلّلات الرموز بين عائلات النماذج، فقد يختلف عدد الرموز للنص الصيني أو الياباني أو الكوري نفسه. احسب بمحلّل النموذج الذي تستخدمه فعلاً.",
             "**تقدّم Mistral AI، ومقرها فرنسا، نموذجَي Mistral Small 4 وMistral Large 4.** تصف وثائقها Large 4 بأنه نموذج mixture-of-experts مفتوح الأوزان بسياق من مليون رمز وأكثر من 160 لغة. وتصرّح Mistral بأنها لا تكشف عن مجموعات بيانات التدريب، لذا تحقق من الامتثال للائحة GDPR وقانون الذكاء الاصطناعي الأوروبي في استخدامك أنت بدل استنتاجه من مقر الشركة.",
             "**تنشر DeepSeek نموذج DeepSeek-V4 بأوزان مفتوحة.** تصف بطاقة النموذج V4-Pro بأنه mixture-of-experts بإجمالي 1.6 تريليون معامل منها 49 ملياراً نشطة، وV4-Flash بإجمالي 284 ملياراً منها 13 ملياراً نشطة، مع سياق من مليون رمز وانتباه هجين. ونُشر أيضاً إصدار أحدث هو V4.1-Flash.",
@@ -1135,7 +1135,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'ما هو الرمز في نموذج LLM؟',
-              a: 'الرمز هو أصغر وحدة تعالجها نماذج LLM — حوالي 0.75 كلمة بالإنجليزية و0.5 كلمة بالصينية أو اليابانية. تُحوَّل الكلمات والكلمات الفرعية وعلامات الترقيم والمسافات إلى رموز. تستخدم محلّلات tiktoken التي تنشرها OpenAI ترميز BPE (ترميز الأزواج الثنائية) لتقسيم النص إلى رموز. مستند من 1,000 كلمة يُصبح حوالي 1,300 رمز بالإنجليزية.',
+              a: 'الرمز هو أصغر وحدة تعالجها نماذج LLM — حوالي 0.75 كلمة بالإنجليزية، وتختلف النسبة في اللغات الأخرى. تُحوَّل الكلمات والكلمات الفرعية وعلامات الترقيم والمسافات إلى رموز. تستخدم محلّلات tiktoken التي تنشرها OpenAI ترميز BPE (ترميز الأزواج الثنائية) لتقسيم النص إلى رموز. مستند من 1,000 كلمة يُصبح حوالي 1,300 رمز بالإنجليزية.',
             },
             {
               q: 'ما الذي تفعله درجة الحرارة في نموذج LLM؟',
@@ -1159,15 +1159,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'ما الفرق بين RLHF والذكاء الاصطناعي الدستوري؟',
-              a: 'يستخدم RLHF مُقيّمين بشريين لتقييم المخرجات، ويُدرّب نموذج مكافأة، ويضبط نموذج LLM لتعظيم المكافأة. الذكاء الاصطناعي الدستوري (المستخدم من Anthropic لـClaude) يمتد RLHF بإضافة مجموعة من المبادئ المكتوبة ("الدستور") التي توجّه السلوك دون الحاجة إلى تغذية راجعة بشرية لكل حالة قصوى. يُقلّل هذا من الاعتماد على المُقيّمين البشريين مع الحفاظ على مواءمة متسقة.',
+              a: 'يستخدم RLHF مُقيّمين بشريين لتقييم المخرجات، ويُدرّب نموذج مكافأة، ويضبط نموذج LLM لتعظيم المكافأة. أما الذكاء الاصطناعي الدستوري الذي وصفته Anthropic عام 2022 فيقوم فيه النموذج بنقد إجاباته ومراجعتها وفق مبادئ مكتوبة، ثم يتعلم من أحكام تفضيل يصدرها الذكاء الاصطناعي، مما يتطلب تقييمات بشرية أقل بكثير بشأن الضرر.',
             },
             {
               q: 'ما الفرق المعماري بين GPT-6.3 Astra وClaude وGemini؟',
-              a: 'الثلاثة نماذج LLM قائمة على المحوّل لكنها تختلف في الحجم وما بعد التدريب. GPT-6.3 Astra (OpenAI): 1,050,000 رمز. Claude Opus 5.5 (Anthropic): 1,000,000 رمز، يستخدم الذكاء الاصطناعي الدستوري للمواءمة. Gemini 4 Carbon (Google DeepMind): 1,048,576 رمز. أصبحت نوافذ السياق في الفئة العليا متقاربة، لذا فإن الفروق المهمة هي ما بعد التدريب والتكلفة والكمون والملاءمة لمهام مختلفة.',
+              a: 'الثلاثة نماذج LLM قائمة على المحوّل لكنها تختلف في الحجم وما بعد التدريب. GPT-6.3 Astra (OpenAI): 1,050,000 رمز. Claude Opus 5.5 (Anthropic): 1,000,000 رمز، وتقول Anthropic إن "دستوراً" مكتوباً يوجّه تدريبه. Gemini 4 Carbon (Google DeepMind): 1,048,576 رمز. أصبحت نوافذ السياق في الفئة العليا متقاربة، لذا فإن الفروق المهمة هي ما بعد التدريب والتكلفة والكمون والملاءمة لمهام مختلفة.',
             },
             {
               q: 'كم عدد رموز نص من 1000 كلمة؟',
-              a: 'بالإنجليزية، 1,000 كلمة ≈ 1,300–1,350 رمز. تقريباً 1 رمز = 0.75 كلمة. للصينية أو اليابانية، استخدم 1 رمز ≈ 0.5 كلمة — 1,000 كلمة صينية/يابانية ≈ 2,000 رمز. يؤثر عدد الرموز مباشرةً على تكلفة الواجهة البرمجية واستهلاك نافذة السياق. تختلف أدوات التحليل إلى رموز باختلاف المزوّد: تذكر Anthropic أن مليون رمز يعادل نحو 555,000 كلمة على أداة التحليل الحالية لديها، أي نحو 1,800 رمز لكل 1,000 كلمة.',
+              a: 'بالإنجليزية، 1,000 كلمة ≈ 1,300–1,350 رمز. تقريباً 1 رمز = 0.75 كلمة. أما اللغات الأخرى، ومنها الصينية واليابانية، فتختلف فيها النسبة، لذا احسب العدد بمحلّل نموذجك. يؤثر عدد الرموز مباشرةً على تكلفة الواجهة البرمجية واستهلاك نافذة السياق. تختلف أدوات التحليل إلى رموز باختلاف المزوّد: تذكر Anthropic أن مليون رمز يعادل نحو 555,000 كلمة على أداة التحليل الحالية لديها، أي نحو 1,800 رمز لكل 1,000 كلمة.',
             },
             {
               q: 'ما الفرق بين درجة الحرارة وtop-p؟',
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: 'Le diaporama ci-dessous couvre : la tokenisation convertit le texte en ID de jetons, comment l\'attention du transformateur crée l\'effet « perdu au milieu », les différences entre RLHF et préentraînement, et un tableau de référence des paramètres d\'inférence (température 0,0–2,0, top-p, max tokens). Télécharger le PDF comme carte de référence d\'architecture LLM.',
+      gammaDescription: 'Le diaporama ci-dessous couvre : la tokenisation convertit le texte en ID de jetons, comment fonctionne l\'attention du transformateur, l\'effet « perdu au milieu », les différences entre RLHF et préentraînement, et un tableau de référence des paramètres d\'inférence (température 0,0–2,0, top-p, max tokens). Télécharger le PDF comme carte de référence d\'architecture LLM.',
       sections: {
         definition: {
           title: 'Ce qu\'est vraiment un LLM',
@@ -1273,7 +1273,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**Les LLMs prédisent des tokens, pas des réponses.** Ils génèrent des séquences de texte statistiquement probables — pas des faits récupérés, des déductions logiques ou des informations vérifiées.',
-            '**1 token ≈ 0,75 mot en anglais.** Un document de 1 000 mots utilise ~1 300 tokens. Le chinois et le japonais sont ~50 % plus denses.',
+            '**1 token ≈ 0,75 mot en anglais.** Un document de 1 000 mots utilise ~1 300 tokens. Le ratio diffère dans les autres langues.',
             "**La [température](/fr/prompt-engineering/prompt-engineering-glossary#temperature) arbitre entre créativité et déterminisme.** Température 0 = quasi déterministe. Température 1,0 = échantillonnage proportionnel. Au-delà de 1,5 = risque élevé d’hallucination. Beaucoup de modèles cloud ne l’acceptent plus.",
             '**Les [fenêtres de contexte](/fr/prompt-engineering/prompt-engineering-glossary#context-window) ne sont pas de la mémoire.** GPT-6.3 Astra : 1,05M tokens. Claude Opus 5.5 : 1M tokens. Gemini 4 Carbon : 1 M de tokens. Rien ne persiste entre les sessions.',
             "**La position compte.** Les modèles exploitent généralement mieux le début et la fin d’un long contexte que le milieu. Placez les consignes critiques au début et à la fin.",
@@ -1284,7 +1284,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[Tokenisation](/fr/prompt-engineering/prompt-engineering-glossary#tokenization) : comment le texte devient des nombres',
           content: [
             "**Avant de pouvoir traiter un texte, un LLM doit le convertir en une suite d’identifiants de tokens entiers : c’est la [tokenisation](/fr/prompt-engineering/prompt-engineering-glossary#tokenization).** Les tokenizers tiktoken publiés par OpenAI utilisent le Byte Pair Encoding (BPE), qui découpe le texte en sous-mots fréquents. Les autres fournisseurs ont leurs propres schémas : un même texte peut donc donner des décomptes différents.",
-            "La tokenisation dépend de la langue. Le texte anglais représente en moyenne 1 token pour 0,75 mots. Le chinois et le japonais atteignent 1 token pour 0,5 mots — le même document coûte donc environ deux fois plus de tokens en chinois qu'en anglais, ce qui affecte directement le coût de l'API et l'utilisation de la fenêtre de contexte. Les exemples ci-dessous ont été comptés avec l’encodage o200k_base d’OpenAI. L’ancien encodage cl100k_base découpe « ChatGPT » en trois tokens et « 你好世界 » en cinq. Ces ratios ne sont que des ordres de grandeur et varient beaucoup selon le tokenizer.",
+            "La tokenisation dépend de la langue. Le texte anglais représente en moyenne 1 token pour 0,75 mots. Les autres langues, dont le chinois et le japonais, suivent d’autres ratios et un même contenu peut demander plus de tokens, ce qui affecte le coût de l’API et l’utilisation de la fenêtre de contexte : comptez avec le tokenizer de votre modèle. Les exemples ci-dessous ont été comptés avec l’encodage o200k_base d’OpenAI. L’ancien encodage cl100k_base découpe « ChatGPT » en trois tokens et « 你好世界 » en cinq. Ces ratios ne sont que des ordres de grandeur et varient beaucoup selon le tokenizer.",
           ],
           tableFormat: true,
           columns: ['Texte d\'entrée', 'Tokens', 'Nombre de tokens'],
@@ -1314,7 +1314,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**Pré-entraînement :** prédiction non supervisée du token suivant sur des données à l’échelle du web. Les motifs de la langue, des connaissances sur le monde et des raccourcis de raisonnement sont encodés dans les poids. Les modèles à poids ouverts vont d’environ 1 milliard à plus de 1 000 milliards de paramètres ; les modèles mixture-of-experts annoncent un total bien supérieur à ce qui est actif par token, comparez donc les paramètres actifs pour estimer le coût et le matériel.",
             '**Supervised Fine-Tuning (SFT) :** Le modèle est entraîné sur des paires instruction-réponse soigneusement sélectionnées pour se comporter comme un assistant plutôt que comme un simple prédicteur de texte.',
             "**RLHF / DPO :** les préférences humaines orientent le modèle vers des réponses utiles, inoffensives et honnêtes. Le DPO (Direct Preference Optimization), moins gourmand en calcul, a été utilisé pour les modèles Llama 3.",
-            '**Constitutional AI (Anthropic) :** Claude est en plus entraîné avec un ensemble de principes (« constitution ») pour réduire la dépendance aux retours humains pour chaque cas limite — Claude Opus 5.5 utilise cette approche.',
+            '**Constitutional AI (Anthropic) :** Anthropic entraîne Claude avec des principes écrits (une « constitution »). Dans ses travaux de 2022, un retour fourni par l’IA selon ces principes réduisait le besoin d’annotations humaines.',
           ],
         },
         inference: {
@@ -1339,7 +1339,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**La [fenêtre de contexte](/fr/prompt-engineering/prompt-engineering-glossary#context-window) est le nombre maximum de tokens que le modèle peut traiter en un seul appel d\'inférence — combinant le system prompt, l\'historique de conversation, les documents et le message utilisateur actuel.** Rien ne persiste entre les sessions ; le modèle repart à zéro à chaque fois.',
             'La taille de la fenêtre de contexte varie considérablement selon les modèles et affecte directement quels cas d\'usage sont pratiques :',
-            "Les valeurs ci-dessus sont des maximums. En IA locale, on charge souvent moins : Ollama utilise par défaut 4k tokens sous 24 Gio de VRAM, 32k entre 24 et 48 Gio et 256k à partir de 48 Gio. Augmentez ce réglage avant d’envoyer de longs documents.",
+            "Les nombres de mots pour GPT-6.3 Astra, Gemini 4 Carbon et Llama sont des estimations à environ 0,75 mot anglais par token (le chiffre de Claude vient d’Anthropic) et les nombres de pages sont indicatifs. Les valeurs ci-dessus sont des maximums. En IA locale, on charge souvent moins : Ollama utilise par défaut 4k tokens sous 24 Gio de VRAM, 32k entre 24 et 48 Gio et 256k à partir de 48 Gio. Augmentez ce réglage avant d’envoyer de longs documents.",
           ],
           tableFormat: true,
           columns: ['Modèle', 'Fenêtre de contexte', 'Équivalent en mots approximatif', 'Limite pratique pour les documents'],
@@ -1357,10 +1357,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Placez les consignes critiques en premier.** Le system prompt est traité avant tout message utilisateur. Une consigne enfouie au milieu d’un long prompt risque davantage d’être ignorée à cause de l’effet « lost in the middle ». Mettez contraintes et définition du rôle dans le system prompt.",
-            '**La température est un réglage graduel, pas un interrupteur.** Température 0 pour la génération de code et les tâches factuelles. 0,5–0,7 pour la génération de contenu. Au-dessus de 1,0, la diversité augmente mais le risque d\'hallucination aussi.',
+            '**La température est un réglage graduel, pas un interrupteur.** Si le modèle l’accepte : température 0 pour la génération de code et les tâches factuelles. 0,5–0,7 pour la génération de contenu. Au-dessus de 1,0, la diversité augmente mais le risque d\'hallucination aussi.',
             '**Le nombre de tokens affecte le coût et la latence de façon linéaire.** La tarification API est par token (entrée et sortie). Un system prompt de 10 000 tokens avec 100 utilisateurs quotidiens coûte 1 000 000 tokens/jour en entrée seule — compressez les instructions sans compromis.',
             '**Les modèles ne « savent » pas qu\'ils ont tort.** L\'hallucination est une propriété structurelle de la prédiction de tokens — le modèle produit ce qui est statistiquement probable, pas ce qui est vérifié. Validez toujours les affirmations factuelles pour les cas d\'usage à enjeux élevés.',
-            '**Fenêtre de contexte ≠ qualité d\'attention.** Une fenêtre de contexte de 1 000 000 tokens ne signifie pas que le modèle accorde une attention égale aux 1 000 000 tokens. Pour les documents de plus de ~50 000 tokens, envisagez le chunking avec RAG plutôt que le context stuffing complet.',
+            '**Fenêtre de contexte ≠ qualité d\'attention.** Une fenêtre de contexte de 1 000 000 tokens ne signifie pas que le modèle accorde une attention égale aux 1 000 000 tokens. Pour les documents très longs, envisagez de les découper et de ne récupérer que les passages utiles (RAG) au lieu de tout envoyer.',
           ],
         },
         misconceptions: {
@@ -1387,7 +1387,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'Différences d\'architecture LLM par région',
           content: [
-            '**L\'architecture et les performances des LLMs varient considérablement selon la composition des données d\'entraînement, la stratégie de tokenisation et les contraintes réglementaires d\'une région à l\'autre.** Comprendre ces différences est crucial pour les équipes déployant des modèles à l\'échelle mondiale.',
+            '**Les familles de LLM diffèrent par leurs données d\'entraînement et leur tokenisation, et les règles qui encadrent leur usage varient selon le marché.** Comprendre ces différences est crucial pour les équipes déployant des modèles à l\'échelle mondiale.',
             "**Qwen publie des modèles à poids ouverts comme Qwen4-35B-A3B**, dont la fiche indique un contexte natif de 1 048 576 tokens et une attention hybride linéaire et clairsemée. Les tokenizers diffèrent d’une famille à l’autre : un même texte chinois, japonais ou coréen peut donner des décomptes différents. Comptez avec le tokenizer du modèle que vous utilisez réellement.",
             "**Mistral AI, établie en France, propose Mistral Small 4 et Mistral Large 4.** Sa documentation décrit Large 4 comme un modèle mixture-of-experts à poids ouverts, avec 1 million de tokens de contexte et plus de 160 langues. Mistral indique ne pas divulguer ses jeux de données d’entraînement : vérifiez la conformité au RGPD et au règlement européen sur l’IA pour votre propre déploiement au lieu de la déduire du siège du fournisseur.",
             "**DeepSeek publie DeepSeek-V4 en poids ouverts.** Sa fiche décrit V4-Pro comme un modèle mixture-of-experts de 1 600 milliards de paramètres au total dont 49 milliards activés, V4-Flash avec 284 milliards au total et 13 milliards activés, 1 million de tokens de contexte et une attention hybride. Un V4.1-Flash plus récent est aussi publié.",
@@ -1422,7 +1422,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Qu\'est-ce qu\'un token dans un LLM ?',
-              a: 'Un token est la plus petite unité traitée par un LLM — environ 0,75 mot en anglais et 0,5 mot en chinois ou japonais. Les mots, sous-mots, ponctuation et espaces deviennent tous des tokens. Les tokenizers tiktoken publiés par OpenAI utilisent le BPE (Byte Pair Encoding) pour diviser le texte en tokens. Un document de 1 000 mots représente environ 1 300 tokens en anglais.',
+              a: 'Un token est la plus petite unité traitée par un LLM — environ 0,75 mot en anglais ; le ratio diffère dans les autres langues. Les mots, sous-mots, ponctuation et espaces deviennent tous des tokens. Les tokenizers tiktoken publiés par OpenAI utilisent le BPE (Byte Pair Encoding) pour diviser le texte en tokens. Un document de 1 000 mots représente environ 1 300 tokens en anglais.',
             },
             {
               q: 'Que fait la température dans un LLM ?',
@@ -1446,19 +1446,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'En quoi le RLHF diffère-t-il du Constitutional AI ?',
-              a: 'Le RLHF est une technique post-entraînement où des évaluateurs humains notent les sorties, un modèle de récompense est entraîné et le LLM est fine-tuné pour maximiser la récompense. Le Constitutional AI (utilisé par Anthropic pour Claude) étend le RLHF en ajoutant un ensemble de principes écrits (« constitution ») qui guident le comportement du modèle — ce qui réduit la dépendance aux retours humains pour chaque cas limite.',
+              a: 'Le RLHF est une technique post-entraînement où des évaluateurs humains notent les sorties, un modèle de récompense est entraîné et le LLM est fine-tuné pour maximiser la récompense. Avec le Constitutional AI, décrit par Anthropic en 2022, le modèle critique et révise ses réponses selon des principes écrits, puis apprend de jugements de préférence produits par une IA, ce qui demande bien moins d’annotations humaines sur la nocivité.',
             },
             {
               q: 'Quelle est la différence architecturale entre GPT-6.3 Astra, Claude et Gemini ?',
-              a: 'Tous trois sont des LLMs basés sur transformer mais diffèrent par leur taille et leur post-entraînement. GPT-6.3 Astra (OpenAI) : 1 050 000 tokens. Claude Opus 5.5 (Anthropic) : 1 000 000 tokens, utilise le Constitutional AI. Gemini 4 Carbon (Google DeepMind) : 1 048 576 tokens. Les fenêtres de contexte sont désormais proches dans le haut de gamme ; ce qui compte, c\'est le post-entraînement, le coût, la latence et l\'adéquation à chaque tâche.',
+              a: 'Tous trois sont des LLMs basés sur transformer mais diffèrent par leur taille et leur post-entraînement. GPT-6.3 Astra (OpenAI) : 1 050 000 tokens. Claude Opus 5.5 (Anthropic) : 1 000 000 tokens, Anthropic indique qu’une « constitution » écrite guide son entraînement. Gemini 4 Carbon (Google DeepMind) : 1 048 576 tokens. Les fenêtres de contexte sont désormais proches dans le haut de gamme ; ce qui compte, c\'est le post-entraînement, le coût, la latence et l\'adéquation à chaque tâche.',
             },
             {
               q: 'Combien de tokens représentent 1 000 mots ?',
-              a: 'En anglais, 1 000 mots représentent environ 1 300–1 350 tokens. Soit ~1 token = 0,75 mot. Pour le chinois ou le japonais : 1 token ≈ 0,5 mot — 1 000 mots chinois ≈ 2 000 tokens. Le nombre de tokens affecte directement le coût API et la consommation de la fenêtre de contexte. Les tokeniseurs varient selon le fournisseur : Anthropic indique que 1 M de tokens correspond à environ 555 000 mots avec son tokeniseur actuel, soit environ 1 800 tokens pour 1 000 mots.',
+              a: 'En anglais, 1 000 mots représentent environ 1 300–1 350 tokens. Soit ~1 token = 0,75 mot. Les autres langues, dont le chinois et le japonais, ont d’autres ratios : comptez avec le tokenizer de votre modèle. Le nombre de tokens affecte directement le coût API et la consommation de la fenêtre de contexte. Les tokeniseurs varient selon le fournisseur : Anthropic indique que 1 M de tokens correspond à environ 555 000 mots avec son tokeniseur actuel, soit environ 1 800 tokens pour 1 000 mots.',
             },
             {
               q: 'Quelle est la différence entre la température et le top-p ?',
-              a: "La température affûte ou aplatit l'ensemble de la distribution de probabilités — température 0 = déterministe, température 1,0 = standard, température 2,0 = très aléatoire. Le top-p (nucleus sampling) limite l'échantillonnage au plus petit ensemble de tokens dont la probabilité cumulée atteint p. Pour la plupart des tâches, ajustez le top-p (0,8–0,95) plutôt que la température ; la température est mieux réservée au contrôle de la créativité. Beaucoup de modèles cloud de pointe, dont Claude Opus 5.5 et GPT-6.3 Astra, n’acceptent plus de température personnalisée ; les moteurs d’IA locale, si.",
+              a: "La température affûte ou aplatit l'ensemble de la distribution de probabilités — température 0 = déterministe, température 1,0 = standard, température 2,0 = très aléatoire. Le top-p (nucleus sampling) ne tire que parmi les tokens les plus probables, jusqu’à ce que leurs probabilités additionnées atteignent p. Pour la plupart des tâches, ajustez le top-p (0,8–0,95) plutôt que la température ; la température est mieux réservée au contrôle de la créativité. Beaucoup de modèles cloud de pointe, dont Claude Opus 5.5 et GPT-6.3 Astra, n’acceptent plus de température personnalisée ; les moteurs d’IA locale, si.",
             },
             { q: "Que signifie une fenêtre de contexte de 100 millions de tokens ?", a: "Qu’un modèle pourrait lire 100 millions de tokens en une seule requête. Magic, qui a annoncé en août 2024 un modèle de recherche nommé LTM-2-mini doté d’une telle fenêtre, l’évalue à environ 10 millions de lignes de code ou 750 romans. GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon offrent environ 1 million de tokens, soit 100 fois moins. La taille indique ce qui tient dans la fenêtre, pas la fiabilité avec laquelle le modèle en exploite chaque partie." },
             { q: "Comment les tokens influencent-ils la qualité et la longueur des réponses des LLM ?", a: "L’entrée et la réponse partagent la fenêtre de contexte, et chaque modèle plafonne aussi la sortie : 128 000 tokens pour GPT-6.3 Astra et Claude Opus 5.5. Une limite de tokens trop basse peut couper une réponse en pleine phrase. Les entrées longues coûtent plus cher et répondent plus lentement, et la précision peut baisser à mesure que la fenêtre se remplit : envoyez l’utile plutôt que tout." },
@@ -1534,7 +1534,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: '以下のスライドデッキは次をカバーします：テキストをトークンIDに変換するトークン化、トランスフォーマーアテンションが「中間で失われる」効果を作成する方法、RLHFと事前学習の違い、推論パラメータ参照表（温度0.0～2.0、Top-p、最大トークン数）。PDFをLLMアーキテクチャリファレンスカードとしてダウンロードしてください。',
+      gammaDescription: '以下のスライドデッキは次をカバーします：テキストをトークンIDに変換するトークン化、トランスフォーマーアテンションの仕組み、「中間で失われる」効果、RLHFと事前学習の違い、推論パラメータ参照表（温度0.0～2.0、Top-p、最大トークン数）。PDFをLLMアーキテクチャリファレンスカードとしてダウンロードしてください。',
       sections: {
         definition: {
           title: 'LLMが本当に何であるか',
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: '行儀のよい検索エンジンではありません。むしろ、桁外れに博識なオートコンプリートに近いものです。「普通はこう続く」語を出力するため、慣れた領域では見事に振る舞い、その境界を一歩出た途端に自信満々で間違えます。' },
           ],
           content: [
-            '**LLM（大規模言語モデル）は、トランスフォーマーベースのニューラルネットワークで、与えられた入力シーケンスの最も可能性の高い次のトークンを予測するように訓練されています — データベース、検索エンジン、推論システムではありません。** このモデルは、トレーニング中にWebページ、書籍、コード、その他のテキストから数百億語を処理することで、トークン間の統計的な関係を学習します。',
+            '**LLM（大規模言語モデル）は、トランスフォーマーベースのニューラルネットワークで、与えられた入力シーケンスの最も可能性の高い次のトークンを予測するように訓練されています — データベース、検索エンジン、推論システムではありません。** このモデルは、トレーニング中にWebページ、書籍、コード、その他のテキストから数千億語を処理することで、トークン間の統計的な関係を学習します。',
             'プロンプトを入力すると、モデルはテキストを数値トークンIDのシーケンスに変換し、数十のトランスフォーマーレイヤーを通して渡し、そのボキャブラリー全体（通常100,000〜200,000トークン）上の確率分布を出力します。その分布からトークンを選択し、シーケンスに追加し、停止トークンが生成されるか出力制限に達するまで繰り返します。',
             'このアーキテクチャは、ユーザーを混乱させるいくつかの動作を説明します。なぜLLMは信じ得るが間違った事実「[幻覚](/ja/prompt-engineering/prompt-engineering-glossary#hallucination)」するのか（検証された真実ではなく、可能性の高いテキストを予測）、なぜ算術に失敗できるのか（トークンパターン、実際の計算ではない）、そしてなぜプロンプトを言い換えると出力が変わるのか（異なるトークンシーケンスが異なる確率分布をトリガー）。',
           ],
@@ -1563,7 +1563,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**LLMはトークンを予測し、回答を予測しません。** これらは統計的に可能性の高いテキストシーケンスを生成します — 取得された事実、論理的推論、または検証された情報ではありません。',
-            '**1トークン≈0.75英語単語。** 1,000語のドキュメントは〜1,300トークンを使用します。中国語と日本語は〜50％密です。',
+            '**1トークン≈0.75英語単語。** 1,000語のドキュメントは〜1,300トークンを使用します。他の言語では比率が異なります。',
             "**[温度](/ja/prompt-engineering/prompt-engineering-glossary#temperature)は創造性と決定性のバランスを決めます。** 温度0はほぼ決定的、温度1.0は確率に比例したサンプリング、1.5超は幻覚のリスクが高くなります。多くのクラウドモデルは温度指定を受け付けなくなっています。",
             '**[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#context-window)はメモリではありません。** GPT-6.3 Astra：105万トークン。Claude Opus 5.5：100万トークン。Gemini 4 Carbon：100万トークン。セッション間で何も保持されません。',
             "**位置が重要です。** モデルは一般に、長いコンテキストの中央よりも先頭と末尾の情報をうまく使います。重要な指示は最初と最後に置いてください。",
@@ -1575,7 +1575,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[トークン化](/ja/prompt-engineering/prompt-engineering-glossary#tokenization)：テキストが数字になる方法',
           content: [
             "**LLMがテキストを処理するには、まず整数のトークンIDの並びに変換する必要があります。これを[トークン化](/ja/prompt-engineering/prompt-engineering-glossary#tokenization)と呼びます。** OpenAIが公開しているtiktokenトークナイザーはバイトペアエンコーディング（BPE）を使い、テキストをよく現れる部分単語に分割します。他社は独自の方式を使うため、同じ文章でもトークン数は異なることがあります。",
-            "トークン化は言語に依存しています。英語のテキストは平均1トークンあたり0.75単語です。中国語と日本語は1トークンあたり0.5単語になります — 同じドキュメントは中国語では英語の約2倍のトークンがかかり、APIコストとコンテキストウィンドウの使用法に直接影響します。下の例はOpenAIのo200k_baseエンコーディングで数えたものです。以前のcl100k_baseでは「ChatGPT」は3トークン、「你好世界」は5トークンになります。これらの比率は大まかな目安で、トークナイザーによって大きく異なります。",
+            "トークン化は言語に依存しています。英語のテキストは平均1トークンあたり0.75単語です。中国語や日本語などの他の言語では比率が異なり、同じ内容でより多くのトークンが必要になることがあります。APIコストとコンテキストウィンドウの使用量に影響するため、使うモデルのトークナイザーで数えてください。下の例はOpenAIのo200k_baseエンコーディングで数えたものです。以前のcl100k_baseでは「ChatGPT」は3トークン、「你好世界」は5トークンになります。これらの比率は大まかな目安で、トークナイザーによって大きく異なります。",
           ],
           tableFormat: true,
           columns: ['入力テキスト', 'トークン', 'トークン数'],
@@ -1600,14 +1600,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'LLMがトレーニングされる方法：事前トレーニングとRLHF',
           content: [
             '**LLMトレーニングは2つの明確に分離された段階で行われます。事前トレーニング（生のテキストから言語パターンを学習する）およびポストトレーニングアライメント（人的フィードバックを通じて動作を調整する）。** これらの段階は異なる機能を作成し、異なるラボからのモデルが同様のベンチマーク結果でも異なる反応をする理由を説明します。',
-            '事前トレーニング中、モデルは大量のコーパスを処理します — MetaはLlama 3ファミリーについて約15兆トークンという数値を公表しています。OpenAI、Anthropic、Google DeepMindはクローズドなフロンティアモデルのコーパス規模を公開していないため、GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonについて挙げられる数値は公表値ではなく推定値です。目標は単純です。次のトークンを予測してください。明示的な知識は保存されません；すべての情報がモデルウェイトの統計的パターンとしてエンコードされます。',
+            '事前トレーニング中、モデルは大量のコーパスを処理します — MetaはLlama 3ファミリーについて約15兆トークンという数値を公表しています。OpenAI、Anthropic、Google DeepMindはクローズドなフロンティアモデルのコーパス規模を公開していないため、GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonについて挙げられる数値は公表値ではなく推定値です。目標は単純です。次のトークンを予測することです。明示的な知識は保存されません；すべての情報がモデルウェイトの統計的パターンとしてエンコードされます。',
             'ポストトレーニングアライメント — 通常、強化学習から人的フィードバック（RLHF）またはその変種（RLAIF、DPO） — がモデルを有用なアシスタントに形作ります。人間の評価者は、有用性、無害性、誠実さの出力を評価します。報酬モデルはこれらの評価で訓練され、ベースLLMはその後、報酬を最大化するために微調整されます。RLHFは拒否動作、トーン、セキュリティメカニズムを決定します — ベースアーキテクチャではなく。',
           ],
           items: [
             "**事前学習：** ウェブ規模のデータで次のトークンを教師なしで予測します。言語のパターン、世界知識、推論の近道がモデルの重みに蓄えられます。オープンウェイトモデルは約10億から1兆超のパラメータまであります。Mixture-of-Expertsモデルはトークンごとに稼働する数よりはるかに大きい総数を掲げるため、コストとハードウェアは稼働パラメータで比較してください。",
             '**教師ありファインチューニング（SFT）：** モデルは、純粋なテキスト予測器ではなくアシスタントとして動作するために、厳選された指示応答ペアで訓練されます。',
             "**RLHF / DPO：** 人の好みによって、有用で無害かつ誠実な出力へとモデルを導きます。DPO（Direct Preference Optimization）は計算負荷の小さい代替手法で、Llama 3モデルで使われました。",
-            '**Constitutional AI（Anthropic）：** Claudeは、エッジケースで人的フィードバックへの依存性を減らすために、原則のセット（「憲法」）を使って追加でトレーニングされます — Claude Opus 5.5はこのアプローチを使用します。',
+            '**Constitutional AI（Anthropic）：** Anthropicは書面の原則（「憲法」）を使ってClaudeを訓練しています。2022年の研究では、その原則に基づくAIフィードバックにより、人間のラベルへの依存を減らしました。',
           ],
         },
 
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#context-window)は、単一の推論呼び出しでモデルが処理できる最大トークン数です — システムプロンプト、会話履歴、ドキュメント、現在のユーザーメッセージを組み合わせたもの。** セッション間で何も保持されません；モデルは毎回最初からリセットされます。',
             'コンテキストウィンドウのサイズはモデルによって大きく異なり、どのユースケースが実践的であるかに直接影響します。',
-            "上の数値はモデルの上限です。ローカルAIではより小さく読み込まれることが多く、Ollamaの既定値はVRAMが24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256kトークンです。長い文書を送る前に設定を引き上げてください。",
+            "GPT-6.3 Astra、Gemini 4 Carbon、Llamaの単語数は1トークン約0.75英単語で見積もった値で（Claudeの値はAnthropicによる）、ページ数は目安です。上の数値はモデルの上限です。ローカルAIではより小さく読み込まれることが多く、Ollamaの既定値はVRAMが24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256kトークンです。長い文書を送る前に設定を引き上げてください。",
           ],
           tableFormat: true,
           columns: ['モデル', 'コンテキストウィンドウ', '概算単語相当', '実用的なドキュメント制限'],
@@ -1653,10 +1653,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**重要な指示を最初に置いてください。** システムプロンプトはユーザーのメッセージより前に処理されます。長いプロンプトの中央に埋もれた指示は、「Lost in the Middle」効果で見落とされやすくなります。制約や役割の定義はシステムプロンプトに書きましょう。",
-            '**温度はオンオフスイッチではありません。** コード生成と事実関連タスクについて0。コンテンツ生成については0.5〜0.7。1.0を超えると、多様性が増加しますが、幻覚リスクは大幅に増加します。',
+            '**温度はオンオフスイッチではありません。** モデルが指定を受け付ける場合、コード生成と事実関連タスクには0。コンテンツ生成については0.5〜0.7。1.0を超えると、多様性が増加しますが、幻覚リスクは大幅に増加します。',
             '**トークン数はコストと遅延に線形に影響します。** APIの価格設定はトークンごとに行われます（入力と出力）。毎日100人が使う10,000トークンのシステムプロンプトは、入力だけで100万トークン/日かかります — 指示を容赦なく圧縮します。',
             '**モデルは彼らが間違っていることを「知らない」。** 幻覚はトークン予測の構造的特性です — モデルは統計的に可能性の高いもの、検証されたもの、ではなく、出力します。重要なアプリケーションでは、常に事実的な主張を検証します。',
-            '**コンテキストウィンドウ≠注意品質。** 1,000,000トークンのコンテキストウィンドウは、モデルが同じように1,000,000トークンすべてに注意を払っていることを意味しません。〜50,000トークンを超えるドキュメントの場合、完全なコンテキスト詰め込みの代わりにRAGを使用してチャンキングを考慮してください。',
+            '**コンテキストウィンドウ≠注意品質。** 1,000,000トークンのコンテキストウィンドウは、モデルが同じように1,000,000トークンすべてに注意を払っていることを意味しません。非常に長いドキュメントでは、すべてを送るのではなく、分割して関連部分だけを取得する方法（RAG）を検討してください。',
           ],
         },
 
@@ -1669,7 +1669,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { '誤解': '"モデルが私のドキュメントを読んで理解します"', '実際に何が起こるか': 'モデルはトークンシーケンスを処理し、継続を予測します — 読む理解はありません', 'プロンプトエンジニアリングへの影響': '何を抽出するかを明示的に述べます；モデルが目的を推測することを想定しないでください' },
             { '誤解': '"モデルは私たちの最後の会話を覚えています"', '実際に何が起こるか': 'すべてのAPI呼び出しはステートレスです；履歴はコンテキストウィンドウに明示的に含まれる必要があります', 'プロンプトエンジニアリングへの影響': 'システムプロンプトまたは会話履歴に関連する以前のコンテキストを含めます' },
             { '誤解': '"モデルは今日の日付を知っています"', '実際に何が起こるか': 'モデルにはトレーニングカットオフがあり、今日の日付が伝えられない限り知りません', 'プロンプトエンジニアリングへの影響': '日付に敏感なタスクのシステムプロンプトに現在の日付を挿入してください' },
-            { '誤解': '"より高い温度=より賢い出力"', '実際に何が起こるか': '温度はサンプリングのランダム性を制御し、能力やパフォーマンスではありません', 'プロンプトエンジニアリングへの影響': 'より高い温度ではなく、分析タスクについて低温度（0.0–0.3）を使用；創造的なバリエーションに関して高い' },
+            { '誤解': '"より高い温度=より賢い出力"', '実際に何が起こるか': '温度はサンプリングのランダム性を制御し、能力やパフォーマンスではありません', 'プロンプトエンジニアリングへの影響': '分析タスクには低い温度（0.0–0.3）、創造的なバリエーションには高い温度を使用してください' },
             { '誤解': '"モデルは確実に文字を数えることができます"', '実際に何が起こるか': 'トークン境界はサブワードユニットです；正確な文字またはワード数はネイティブ機能ではありません', 'プロンプトエンジニアリングへの影響': 'モデルに正確なワード数を信頼しないでください；後処理またはコードを使用してください' },
           ],
         },
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'LLMアーキテクチャ地域別の違い',
           content: [
-            '**LLMアーキテクチャとパフォーマンスは、トレーニングデータの構成、トークン化戦略、地域全体の規制要件によって大きく異なります。** グローバルモデルを展開するチームにとって、これらの違いを理解することは重要です。',
+            '**LLMのモデル系列は学習データやトークン化の方法が異なり、利用に適用されるルールも市場ごとに異なります。** グローバルモデルを展開するチームにとって、これらの違いを理解することは重要です。',
             "**QwenはQwen4-35B-A3Bなどのオープンウェイトモデルを公開しています。** モデルカードには1,048,576トークンのネイティブコンテキストと、線形アテンションとスパースアテンションのハイブリッド構成が記載されています。トークナイザーはモデルファミリーごとに異なるため、同じ中国語、日本語、韓国語の文章でもトークン数は変わります。実際に使うモデルのトークナイザーで数えてください。",
             "**フランスに拠点を置くMistral AIは、Mistral Small 4とMistral Large 4を提供しています。** 公式ドキュメントはLarge 4を、100万トークンのコンテキストと160以上の言語に対応するオープンウェイトのMixture-of-Expertsモデルと説明しています。Mistralは学習データセットを開示しないと述べているため、GDPRやEU AI法への適合は所在地から推測せず、自社の運用ごとに確認してください。",
             "**DeepSeekはDeepSeek-V4をオープンウェイトで公開しています。** モデルカードによると、V4-Proは総パラメータ1.6兆、稼働490億のMixture-of-Expertsモデル、V4-Flashは総数2,840億、稼働130億で、100万トークンのコンテキストとハイブリッドアテンションを備えます。より新しいV4.1-Flashも公開されています。",
@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '関連する読み物',
           items: [
             '[基礎：プロンプトエンジニアリングとは？](/ja/prompt-engineering/what-is-prompt-engineering) — LLMアーキテクチャの知識を体系的なプロンプト設計に適用する方法',
-            '[基礎：コンテキストウィンドウの説明 — AIが忘れる理由](/ja/prompt-engineering/context-windows-explained-why-ai-forgets) — コンテキストウィンドウの制限と検索戦略への深い潜在',
+            '[基礎：コンテキストウィンドウの説明 — AIが忘れる理由](/ja/prompt-engineering/context-windows-explained-why-ai-forgets) — コンテキストウィンドウの制限と検索戦略への詳しい解説',
             '[基礎：トークン、コスト＆制限：AIプロンプティングの経済学](/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — トークン価格設定、レート制限、およびGPT-6.3 Astra、Claude、Gemini全体のコスト最適化',
             '[基礎：AI幻覚が説明 — LLMなぜ物を作る](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — トークン予測と不足した事実検索がどのように信頼エラーに導くか',
           ],
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'LLMのトークンは何ですか？',
-              a: 'トークンはLLMが処理する最小単位です — 英語では約0.75単語であり、中国語または日本語では約0.5単語です。単語、部分単語、句読点、スペースはすべてトークンです。OpenAIが公開しているtiktokenトークナイザーは、BPE（バイトペアエンコーディング）でテキストをトークンに分割します。1,000語のドキュメントは英語で約1,300トークンを生成します。',
+              a: 'トークンはLLMが処理する最小単位です — 英語では約0.75単語です。他の言語では比率が異なります。単語、部分単語、句読点、スペースはすべてトークンです。OpenAIが公開しているtiktokenトークナイザーは、BPE（バイトペアエンコーディング）でテキストをトークンに分割します。1,000語のドキュメントは英語で約1,300トークンを生成します。',
             },
             {
               q: 'LLMの温度は何をしますか？',
@@ -1735,11 +1735,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'RLHFは何ですか、そしてそれはモデル出力にどのように影響しますか？',
-              a: '強化学習から人的フィードバック（RLHF）は、人間の評価者がモデル出力を評価し、報酬モデルがこれらの評価で訓練されるポストトレーニングステップです。ベースLLMはその後、報酬を最大化するために微調整されます。RLHFは拒否動作、トーン、有用性、セキュリティ — ベースアーキテクチャに対して、異なるラボからのモデルが同じプロンプトで異なる反応をする理由。',
+              a: '強化学習から人的フィードバック（RLHF）は、人間の評価者がモデル出力を評価し、報酬モデルがこれらの評価で訓練されるポストトレーニングステップです。ベースLLMはその後、報酬を最大化するために微調整されます。RLHFは拒否の挙動、トーン、有用性、安全性を形作ります。そのため、ベンチマーク結果が似ていても、ラボが異なるモデルは同じプロンプトに違う反応をします。',
             },
             {
               q: 'コンテキストウィンドウとメモリの違いは何ですか？',
-              a: 'コンテキストウィンドウは、推論呼び出し中にモデルが見ることができるすべてのテキストをカバーしています — システムプロンプト、履歴、現在のメッセージ。永続的なメモリではありません。会話が終わると、モデルは何も保持します。GPT-6.3 Astra：1,050,000トークン。Claude Opus 5.5：1,000,000トークン。Gemini 4 Carbon：1,048,576トークン。',
+              a: 'コンテキストウィンドウは、推論呼び出し中にモデルが見ることができるすべてのテキストをカバーしています — システムプロンプト、履歴、現在のメッセージ。永続的なメモリではありません。会話が終わると、モデルは何も保持しません。GPT-6.3 Astra：1,050,000トークン。Claude Opus 5.5：1,000,000トークン。Gemini 4 Carbon：1,048,576トークン。',
             },
             {
               q: '「Lost in the Middle」効果は何ですか、そしてどのようにそれを避けますか？',
@@ -1747,15 +1747,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'RLHFとConstitutional AIはどのように異なりますか？',
-              a: 'RLHFは、人間の評価者がモデル出力を評価し、報酬モデルが訓練され、LLMがその報酬を最大化するために微調整されるポストトレーニング技術です。Constitutional AI（ClaudeのAnthropicによって）は、モデルの動作をガイドする書き込みの原則（「憲法」）のセットでRLHFを拡張します — これにより、エッジケースで人的フィードバックへの依存性が低下します。',
+              a: 'RLHFは、人間の評価者がモデル出力を評価し、報酬モデルを訓練して、その報酬を最大化するようにLLMを微調整する事後学習の手法です。2022年にAnthropicが発表したConstitutional AIでは、モデルが書面の原則に照らして自分の回答を批評・修正し、その後AIによる選好判断から学習します。有害性に関する人間のラベルは大幅に少なくて済みます。',
             },
             {
               q: 'アーキテクチャのGPT-6.3 Astra、Claude、Geminiはどのように異なりますか？',
-              a: '3つはすべてトランスフォーマーベースのLLMですが、スケールとポストトレーニングが異なります。GPT-6.3 Astra（OpenAI）：1,050,000トークン。Claude Opus 5.5（Anthropic）：1,000,000トークン、Constitutional AIを使用します。Gemini 4 Carbon（Google DeepMind）：1,048,576トークン。最上位クラスではコンテキストウィンドウが同程度になったため、重要な違いはポストトレーニング、コスト、遅延、タスクへの適合性です。',
+              a: '3つはすべてトランスフォーマーベースのLLMですが、スケールとポストトレーニングが異なります。GPT-6.3 Astra（OpenAI）：1,050,000トークン。Claude Opus 5.5（Anthropic）：1,000,000トークン、Anthropicは書面の「憲法」が訓練を方向づけるとしています。Gemini 4 Carbon（Google DeepMind）：1,048,576トークン。最上位クラスではコンテキストウィンドウが同程度になったため、重要な違いはポストトレーニング、コスト、遅延、タスクへの適合性です。',
             },
             {
-              q: '1,000文字のテキストにはいくつのトークンがありますか？',
-              a: '英語では、1,000語は約1,300–1,350トークンに相当します。約1トークン= 0.75単語。中国語または日本語：1トークン≈0.5単語 — 1,000の中国語単語≈2,000トークン。トークン数はAPIコストとコンテキストウィンドウ消費に直接影響します。ただし、トークナイザーはベンダーごとに異なります。Anthropicは、現行のトークナイザーでは100万トークンが約555,000語に相当すると説明しており、これは1,000語あたり約1,800トークンです。',
+              q: '1,000語のテキストにはいくつのトークンがありますか？',
+              a: '英語では、1,000語は約1,300–1,350トークンに相当します。約1トークン= 0.75単語。中国語や日本語などの他の言語では比率が異なるため、使うモデルのトークナイザーで数えてください。トークン数はAPIコストとコンテキストウィンドウ消費に直接影響します。ただし、トークナイザーはベンダーごとに異なります。Anthropicは、現行のトークナイザーでは100万トークンが約555,000語に相当すると説明しており、これは1,000語あたり約1,800トークンです。',
             },
             {
               q: '温度とトップpの違いは何ですか？',
@@ -1836,7 +1836,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: '以下幻灯片涵盖：标记化如何将文本转换为标记ID、转换器注意力如何创建"中间遗失"效果、RLHF与预训练的区别、推理参数参考表（温度0.0-2.0、Top-p、最大标记数）。下载PDF作为LLM架构参考卡。',
+      gammaDescription: '以下幻灯片涵盖：标记化如何将文本转换为标记ID、转换器注意力如何运作、"中间遗失"效果、RLHF与预训练的区别、推理参数参考表（温度0.0-2.0、Top-p、最大标记数）。下载PDF作为LLM架构参考卡。',
       sections: {
         definition: {
           title: 'LLM究竟是什么',
@@ -1865,7 +1865,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**LLM预测令牌，而非答案。** 它们生成统计上可能的文本序列——不是检索到的事实、逻辑推理或经过验证的信息。',
-            '**1个令牌≈0.75个英语单词。** 1,000词的文档使用约1,300个令牌。中文和日文密度约高50%。',
+            '**1个令牌≈0.75个英语单词。** 1,000词的文档使用约1,300个令牌。其他语言的比例有所不同。',
             "**[温度](/zh/prompt-engineering/prompt-engineering-glossary#temperature)决定创意与确定性的取舍。** 温度0接近确定性，温度1.0按概率比例采样，超过1.5幻觉风险很高。许多云端模型已不再接受该设置。",
             '**[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#context-window)不是记忆。** GPT-6.3 Astra：105万令牌。Claude Opus 5.5：100万令牌。Gemini 4 Carbon：100万令牌。会话之间不保留任何内容。',
             "**位置很重要。** 模型通常更善于利用长上下文开头和结尾的信息，而不是中间部分。请把关键指令放在开头和结尾。",
@@ -1877,7 +1877,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[令牌化](/zh/prompt-engineering/prompt-engineering-glossary#tokenization)：文本如何变为数字',
           content: [
             "**LLM处理文本之前，必须先把它转换为整数令牌ID序列，这一过程称为[令牌化](/zh/prompt-engineering/prompt-engineering-glossary#tokenization)。** OpenAI公开的tiktoken分词器使用字节对编码（BPE），把文本切分为常见的子词单元。其他厂商采用各自的方案，因此同一段文本的令牌数可能不同。",
-            "令牌化取决于语言。英文文本平均每0.75个单词对应1个令牌。中文和日文为每0.5个词对应1个令牌——同一文档的中文版本需要约英文版两倍的令牌，直接影响API成本和上下文窗口使用。下表示例使用OpenAI的o200k_base编码计数。较早的cl100k_base编码会把\"ChatGPT\"切成3个令牌，把\"你好世界\"切成5个。这些比例只是粗略的经验值，不同分词器差别很大。",
+            "令牌化取决于语言。英文文本平均每0.75个单词对应1个令牌。中文、日文等其他语言的比例不同，同样的内容可能需要更多令牌，从而影响API成本和上下文窗口使用，因此请用所用模型的分词器计数。下表示例使用OpenAI的o200k_base编码计数。较早的cl100k_base编码会把\"ChatGPT\"切成3个令牌，把\"你好世界\"切成5个。这些比例只是粗略的经验值，不同分词器差别很大。",
           ],
           tableFormat: true,
           columns: ['输入文本', '令牌', '令牌数量'],
@@ -1909,7 +1909,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**预训练：** 在网络规模数据上进行无监督的下一个令牌预测，把语言模式、世界知识和推理捷径编码进模型权重。开放权重模型的参数量约从10亿到超过1万亿；混合专家（MoE）模型标称的总参数远高于每个令牌实际激活的数量，估算成本和硬件时应比较激活参数。",
             '**监督微调（SFT）：** 在精心策划的指令-响应对上训练模型，使其表现得像助手而非纯文本预测器。',
             "**RLHF / DPO：** 人类偏好引导模型给出有用、无害且诚实的输出。DPO（直接偏好优化）是计算开销更低的替代方法，Llama 3系列使用了它。",
-            '**Constitutional AI（Anthropic）：** Claude额外使用一套原则（"宪法"）进行训练，以减少对边缘案例中人类反馈的依赖——Claude Opus 5.5使用此方法。',
+            '**Constitutional AI（Anthropic）：** Anthropic用一套书面原则（"宪法"）训练Claude。其2022年的研究用依据这些原则的AI反馈，减少了对人类标注的依赖。',
           ],
         },
 
@@ -1936,7 +1936,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#context-window)是模型在单次推理调用中能处理的最大令牌数——包括系统提示、对话历史、文档和当前用户消息的组合。** 会话之间不保留任何内容；模型每次都从头开始。',
             '上下文窗口大小因模型而异，直接影响哪些使用场景是可行的：',
-            "以上数值是模型上限。本地AI实际加载的往往更小：Ollama默认在显存低于24 GiB时使用4k令牌，24至48 GiB时为32k，48 GiB及以上为256k。发送长文档前请调高该设置。",
+            "GPT-6.3 Astra、Gemini 4 Carbon 和 Llama 的词数按每个令牌约0.75个英语单词估算（Claude 的数字来自 Anthropic），页数仅为粗略参考。以上数值是模型上限。本地AI实际加载的往往更小：Ollama默认在显存低于24 GiB时使用4k令牌，24至48 GiB时为32k，48 GiB及以上为256k。发送长文档前请调高该设置。",
           ],
           tableFormat: true,
           columns: ['模型', '上下文窗口', '近似单词当量', '实际文档限制'],
@@ -1955,10 +1955,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**把关键指令放在最前面。** 系统提示在任何用户消息之前处理。由于\"Lost in the Middle\"效应，埋在长提示中间的指令更容易被忽略。请把约束和角色定义写进系统提示。",
-            '**温度不是开关。** 代码生成和事实性任务为0。内容生成为0.5–0.7。超过1.0会增加多样性，但会显著提高幻觉风险。',
+            '**温度不是开关。** 在模型支持该设置时，代码生成和事实性任务用0。内容生成为0.5–0.7。超过1.0会增加多样性，但会显著提高幻觉风险。',
             '**令牌数量对成本和延迟有线性影响。** API定价按令牌计算（输入和输出）。拥有100名日常用户的10,000令牌系统提示仅输入每天花费100万令牌——无情地压缩指令。',
             '**模型"不知道"自己是错的。** 幻觉是令牌预测的结构性特征——模型输出统计上可能的内容，而非经过验证的内容。对于关键应用，始终验证事实性声明。',
-            '**上下文窗口≠注意力质量。** 1,000,000令牌的上下文窗口并不意味着模型对所有1,000,000个令牌给予同等的注意力。对于超过约50,000令牌的文档，考虑使用RAG进行分块，而非完整上下文填充。',
+            '**上下文窗口≠注意力质量。** 1,000,000令牌的上下文窗口并不意味着模型对所有1,000,000个令牌给予同等的注意力。对于很长的文档，可考虑分块并只检索相关部分（RAG），而不是全部发送。',
           ],
         },
 
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'LLM架构的地区差异',
           content: [
-            '**LLM架构和性能因训练数据构成、令牌化策略和法规要求在不同地区存在显著差异。** 对于全球部署模型的团队来说，理解这些差异至关重要。',
+            '**不同LLM系列在训练数据和令牌化方式上有所不同，各市场对其使用的规定也不相同。** 对于全球部署模型的团队来说，理解这些差异至关重要。',
             "**Qwen发布了Qwen4-35B-A3B等开放权重模型。** 其模型卡列出原生1,048,576令牌的上下文，以及线性与稀疏注意力结合的混合设计。不同模型家族的分词器不同，同一段中文、日文或韩文的令牌数可能不一样，请用实际使用的模型的分词器计数。",
             "**总部位于法国的Mistral AI提供Mistral Small 4和Mistral Large 4。** 其文档将Large 4描述为开放权重的混合专家模型，支持100万令牌上下文和160多种语言。Mistral表示不披露其训练数据集，因此请针对自己的部署核查是否符合GDPR和欧盟《人工智能法案》，不要仅凭厂商所在地推断。",
             "**DeepSeek以开放权重发布DeepSeek-V4。** 模型卡称V4-Pro是混合专家模型，总参数1.6万亿、激活490亿；V4-Flash总参数2840亿、激活130亿；支持100万令牌上下文和混合注意力。更新的V4.1-Flash也已发布。",
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'LLM中的令牌是什么？',
-              a: '令牌是LLM处理的最小单位——英语约0.75个单词，中文或日文约0.5个词。单词、子词、标点符号和空格都是令牌。OpenAI公开的tiktoken分词器使用字节对编码（BPE）将文本分割为令牌。1,000词的文档在英语中产生约1,300个令牌。',
+              a: '令牌是LLM处理的最小单位——英语约0.75个单词，其他语言的比例有所不同。单词、子词、标点符号和空格都是令牌。OpenAI公开的tiktoken分词器使用字节对编码（BPE）将文本分割为令牌。1,000词的文档在英语中产生约1,300个令牌。',
             },
             {
               q: 'LLM中的温度有什么作用？',
@@ -2049,15 +2049,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'RLHF和Constitutional AI有什么区别？',
-              a: 'RLHF是一种训练后技术，人类评估者对模型输出进行评分，训练奖励模型，然后对LLM进行微调以最大化该奖励。Constitutional AI（Anthropic为Claude开发）通过一套书面原则（"宪法"）扩展了RLHF以指导模型行为——这减少了边缘案例中对人类反馈的依赖。',
+              a: 'RLHF是一种训练后技术，人类评估者对模型输出进行评分，训练奖励模型，然后对LLM进行微调以最大化该奖励。Anthropic于2022年提出的Constitutional AI让模型依据书面原则批评并修改自己的回答，再从AI给出的偏好判断中学习，因此在无害性方面需要的人类标注少得多。',
             },
             {
               q: 'GPT-6.3 Astra、Claude和Gemini在架构上有何不同？',
-              a: '三者都是基于Transformer的LLM，但在规模和训练后处理上有所不同。GPT-6.3 Astra（OpenAI）：1,050,000令牌。Claude Opus 5.5（Anthropic）：1,000,000令牌，使用Constitutional AI。Gemini 4 Carbon（Google DeepMind）：1,048,576令牌。顶级模型的上下文窗口如今已大致相当，因此真正有意义的差异在于训练后处理、成本、延迟以及对不同任务的适用性。',
+              a: '三者都是基于Transformer的LLM，但在规模和训练后处理上有所不同。GPT-6.3 Astra（OpenAI）：1,050,000令牌。Claude Opus 5.5（Anthropic）：1,000,000令牌，Anthropic表示其训练受书面"宪法"指导。Gemini 4 Carbon（Google DeepMind）：1,048,576令牌。顶级模型的上下文窗口如今已大致相当，因此真正有意义的差异在于训练后处理、成本、延迟以及对不同任务的适用性。',
             },
             {
               q: '1,000词的文本有多少个令牌？',
-              a: '英语中，1,000词约对应1,300–1,350个令牌。约1个令牌=0.75个单词。中文或日文：1个令牌≈0.5个词——1,000个中文词≈2,000个令牌。令牌数量直接影响API成本和上下文窗口消耗。分词器因厂商而异：Anthropic 表示，其当前分词器下 100 万令牌约相当于 555,000 个词，即每 1,000 词约 1,800 个令牌。',
+              a: '英语中，1,000词约对应1,300–1,350个令牌。约1个令牌=0.75个单词。中文、日文等其他语言的比例不同，请用所用模型的分词器计数。令牌数量直接影响API成本和上下文窗口消耗。分词器因厂商而异：Anthropic 表示，其当前分词器下 100 万令牌约相当于 555,000 个词，即每 1,000 词约 1,800 个令牌。',
             },
             {
               q: '温度和Top-p有什么区别？',
@@ -2140,7 +2140,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: 'O deck de slides cobre: como a tokenização converte texto em IDs de token, como o transformer attention cria o efeito "lost in the middle", diferenças entre RLHF e pré-treinamento, e tabela de referência de parâmetros de inferência (temperatura 0,0–2,0, top-p, max tokens). Faça o download do PDF como cartão de referência da arquitetura LLM.',
+      gammaDescription: 'O deck de slides cobre: como a tokenização converte texto em IDs de token, como funciona o transformer attention, o efeito "lost in the middle", diferenças entre RLHF e pré-treinamento, e tabela de referência de parâmetros de inferência (temperatura 0,0–2,0, top-p, max tokens). Faça o download do PDF como cartão de referência da arquitetura LLM.',
       sections: {
         definition: {
           title: 'O Que é Realmente um LLM',
@@ -2168,7 +2168,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**LLMs preveem tokens, não respostas.** Geram sequências de texto estatisticamente prováveis — não fatos recuperados, deduções lógicas ou informações verificadas.',
-            '**1 token ≈ 0,75 palavras em inglês.** Um documento de 1.000 palavras usa ~1.300 tokens. Chinês e japonês são ~50% mais densos.',
+            '**1 token ≈ 0,75 palavras em inglês.** Um documento de 1.000 palavras usa ~1.300 tokens. Em outros idiomas a proporção é diferente.',
             "**A [temperatura](/pt/prompt-engineering/prompt-engineering-glossary#temperature) regula criatividade ou determinismo.** Temperatura 0 = quase determinístico. Temperatura 1,0 = amostragem proporcional. Acima de 1,5 = alto risco de alucinação. Muitos modelos em nuvem já não a aceitam.",
             '**Os [context windows](/pt/prompt-engineering/prompt-engineering-glossary#context-window) não são memória.** GPT-6.3 Astra: 1,05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. Nada persiste entre sessões.',
             "**A posição importa.** Os modelos costumam aproveitar melhor as informações do início e do fim de um contexto longo do que as do meio. Coloque as instruções críticas no início e no fim.",
@@ -2179,7 +2179,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[Tokenização](/pt/prompt-engineering/prompt-engineering-glossary#tokenization): Como o Texto Vira Números',
           content: [
             "**Antes de processar qualquer texto, um LLM precisa convertê-lo em uma sequência de IDs de token inteiros, processo chamado [tokenização](/pt/prompt-engineering/prompt-engineering-glossary#tokenization).** Os tokenizadores tiktoken publicados pela OpenAI usam Byte Pair Encoding (BPE), que divide o texto em pedaços de palavras frequentes. Outros fornecedores usam esquemas próprios, então o mesmo texto pode gerar contagens diferentes.",
-            "A tokenização depende do idioma. O texto em inglês tem em média aproximadamente 1 token por 0,75 palavras. Chinês e japonês têm em média 1 token por 0,5 palavras — o que significa que o mesmo documento custa aproximadamente o dobro de tokens em chinês do que em inglês, afetando diretamente o custo da API e o uso do context window. Os exemplos abaixo foram contados com a codificação o200k_base da OpenAI. A codificação anterior, cl100k_base, divide \"ChatGPT\" em três tokens e \"你好世界\" em cinco. Trate essas proporções como regras aproximadas: variam muito entre tokenizadores.",
+            "A tokenização depende do idioma. O texto em inglês tem em média aproximadamente 1 token por 0,75 palavras. Outros idiomas, como chinês e japonês, seguem proporções diferentes e o mesmo conteúdo pode exigir mais tokens, o que afeta o custo da API e o uso do context window, por isso conte com o tokenizador do seu modelo. Os exemplos abaixo foram contados com a codificação o200k_base da OpenAI. A codificação anterior, cl100k_base, divide \"ChatGPT\" em três tokens e \"你好世界\" em cinco. Trate essas proporções como regras aproximadas: variam muito entre tokenizadores.",
           ],
           tableFormat: true,
           columns: ['Texto de entrada', 'Tokens', 'Número de tokens'],
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**Pré-treinamento:** previsão não supervisionada do próximo token em dados na escala da web. Codifica padrões de linguagem, conhecimento de mundo e atalhos de raciocínio nos pesos. Modelos de pesos abertos vão de cerca de 1 bilhão a mais de 1 trilhão de parâmetros; modelos mixture-of-experts anunciam um total muito acima do que fica ativo por token, então compare os parâmetros ativos ao estimar custo e hardware.",
             '**Supervised Fine-Tuning (SFT):** O modelo é treinado em pares instrução-resposta curados para se comportar como um assistente, e não como um preditor de texto puro.',
             "**RLHF / DPO:** as preferências humanas orientam o modelo para respostas úteis, inofensivas e honestas. O DPO (Direct Preference Optimization), que exige menos computação, foi usado nos modelos Llama 3.",
-            '**Constitutional AI (Anthropic):** O Claude é adicionalmente treinado usando um conjunto de princípios ("constituição") para reduzir a dependência de feedback humano em casos extremos — o Claude Opus 5.5 usa essa abordagem.',
+            '**Constitutional AI (Anthropic):** A Anthropic treina o Claude com um conjunto de princípios escritos (uma "constituição"). Na pesquisa de 2022, o feedback de IA guiado por esses princípios reduziu a dependência de rótulos humanos.',
           ],
         },
         inference: {
@@ -2234,7 +2234,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**O [context window](/pt/prompt-engineering/prompt-engineering-glossary#context-window) é o número máximo de tokens que o modelo pode processar em uma única chamada de inferência — combinando o system prompt, o histórico de conversa, documentos e a mensagem atual do usuário.** Nada persiste entre sessões; o modelo começa do zero a cada vez.',
             'O tamanho do context window varia significativamente por modelo e afeta diretamente quais casos de uso são práticos:',
-            "Os valores acima são máximos do modelo. A IA local costuma carregar menos: o Ollama usa por padrão 4k tokens abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB e 256k a partir de 48 GiB. Aumente o ajuste antes de enviar documentos longos.",
+            "As contagens de palavras de GPT-6.3 Astra, Gemini 4 Carbon e Llama são estimativas com cerca de 0,75 palavra em inglês por token (o número do Claude é da Anthropic) e as páginas são aproximadas. Os valores acima são máximos do modelo. A IA local costuma carregar menos: o Ollama usa por padrão 4k tokens abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB e 256k a partir de 48 GiB. Aumente o ajuste antes de enviar documentos longos.",
           ],
           tableFormat: true,
           columns: ['Modelo', 'Context window', 'Equivalente aproximado em palavras', 'Limite prático de documento'],
@@ -2252,10 +2252,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Coloque as instruções críticas primeiro.** O system prompt é processado antes de qualquer mensagem do usuário. Instruções enterradas no meio de prompts longos são ignoradas com mais facilidade por causa do efeito \"lost in the middle\". Coloque restrições e definição de papel no system prompt.",
-            '**A temperatura é um controle gradual, não um interruptor binário.** Use temperatura 0 para geração de código e tarefas factuais. Use 0,5–0,7 para geração de conteúdo. Acima de 1,0, a diversidade aumenta mas o risco de alucinação sobe significativamente.',
+            '**A temperatura é um controle gradual, não um interruptor binário.** Se o modelo aceitar, use temperatura 0 para geração de código e tarefas factuais. Use 0,5–0,7 para geração de conteúdo. Acima de 1,0, a diversidade aumenta mas o risco de alucinação sobe significativamente.',
             '**O número de tokens afeta custo e latência de forma linear.** O preço da API é por token (entrada e saída). Um system prompt de 10.000 tokens com 100 usuários diários custa 1.000.000 tokens/dia só em entrada — comprima as instruções sem piedade.',
             '**Os modelos não "sabem" que estão errados.** A alucinação é uma propriedade estrutural da previsão de tokens — o modelo produz o que é estatisticamente provável, não o que é verificado. Sempre valide afirmações factuais para saídas de alto risco.',
-            '**Context window ≠ qualidade de atenção.** Um context window de 1.000.000 tokens não significa que o modelo presta atenção igualmente a todos os 1.000.000 tokens. Para documentos com mais de ~50.000 tokens, considere chunking com RAG em vez de context stuffing completo.',
+            '**Context window ≠ qualidade de atenção.** Um context window de 1.000.000 tokens não significa que o modelo presta atenção igualmente a todos os 1.000.000 tokens. Em documentos muito longos, considere dividi-los e recuperar apenas os trechos relevantes (RAG) em vez de enviar tudo.',
           ],
         },
         misconceptions: {
@@ -2282,7 +2282,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: 'Diferenças de Arquitetura LLM por Região',
           content: [
-            '**A arquitetura e o desempenho dos LLMs variam significativamente pela composição dos dados de treinamento, estratégia de tokenização e restrições regulatórias entre regiões.** Compreender essas diferenças é fundamental para equipes que implantam modelos globalmente.',
+            '**As famílias de LLM diferem nos dados de treinamento e na tokenização, e as regras de uso mudam conforme o mercado.** Compreender essas diferenças é fundamental para equipes que implantam modelos globalmente.',
             "**A Qwen publica modelos de pesos abertos como o Qwen4-35B-A3B**, cuja ficha indica contexto nativo de 1.048.576 tokens e atenção híbrida linear e esparsa. Os tokenizadores variam entre famílias de modelos, então o mesmo texto em chinês, japonês ou coreano pode gerar contagens diferentes. Conte com o tokenizador do modelo que você realmente usa.",
             "**A Mistral AI, sediada na França, oferece o Mistral Small 4 e o Mistral Large 4.** A documentação descreve o Large 4 como um modelo mixture-of-experts de pesos abertos com 1 milhão de tokens de contexto e mais de 160 idiomas. A Mistral declara que não divulga seus conjuntos de treinamento, então verifique a conformidade com o GDPR e a Lei de IA da UE na sua própria implantação em vez de deduzi-la da sede do fornecedor.",
             "**A DeepSeek publica o DeepSeek-V4 com pesos abertos.** A ficha descreve o V4-Pro como um modelo mixture-of-experts com 1,6 trilhão de parâmetros no total e 49 bilhões ativados, o V4-Flash com 284 bilhões no total e 13 bilhões ativados, contexto de 1 milhão de tokens e atenção híbrida. Um V4.1-Flash mais novo também foi publicado.",
@@ -2318,7 +2318,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'O que é um token em um LLM?',
-              a: 'Um token é a menor unidade que um LLM processa — aproximadamente 0,75 palavras em inglês e 0,5 palavras em chinês ou japonês. Palavras, subpalavras, pontuação e espaços se tornam tokens. Os tokenizadores tiktoken publicados pela OpenAI usam BPE (Byte Pair Encoding) para dividir o texto em tokens. Um documento de 1.000 palavras se torna aproximadamente 1.300 tokens em inglês.',
+              a: 'Um token é a menor unidade que um LLM processa — aproximadamente 0,75 palavras em inglês; em outros idiomas a proporção é diferente. Palavras, subpalavras, pontuação e espaços se tornam tokens. Os tokenizadores tiktoken publicados pela OpenAI usam BPE (Byte Pair Encoding) para dividir o texto em tokens. Um documento de 1.000 palavras se torna aproximadamente 1.300 tokens em inglês.',
             },
             {
               q: 'O que a temperatura faz em um LLM?',
@@ -2342,15 +2342,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Como o RLHF difere do Constitutional AI?',
-              a: 'RLHF (Reinforcement Learning from Human Feedback) usa avaliadores humanos para pontuar saídas, treina um modelo de recompensa e ajusta o LLM para maximizar a recompensa. O Constitutional AI (usado pela Anthropic para o Claude) estende o RLHF adicionando um conjunto de princípios escritos ("constituição") que guiam o comportamento do modelo — isso reduz a dependência de feedback humano para cada caso extremo, mantendo um alinhamento consistente com os valores.',
+              a: 'RLHF (Reinforcement Learning from Human Feedback) usa avaliadores humanos para pontuar saídas, treina um modelo de recompensa e ajusta o LLM para maximizar a recompensa. No Constitutional AI, descrito pela Anthropic em 2022, o modelo critica e revisa as próprias respostas com base em princípios escritos e depois aprende com julgamentos de preferência feitos por IA, o que exige muito menos rótulos humanos sobre danos.',
             },
             {
               q: 'Qual é a diferença arquitetural entre GPT-6.3 Astra, Claude e Gemini?',
-              a: 'Os três são LLMs baseados em transformer mas diferem em escala e pós-treinamento. GPT-6.3 Astra (OpenAI): 1.050.000 tokens. Claude Opus 5.5 (Anthropic): 1.000.000 tokens, usa Constitutional AI para alinhamento. Gemini 4 Carbon (Google DeepMind): 1.048.576 tokens. Na faixa de topo, os context windows agora são parecidos; o que importa são o pós-treinamento, o custo, a latência e a adequação a cada tarefa.',
+              a: 'Os três são LLMs baseados em transformer mas diferem em escala e pós-treinamento. GPT-6.3 Astra (OpenAI): 1.050.000 tokens. Claude Opus 5.5 (Anthropic): 1.000.000 tokens, segundo a Anthropic, uma "constituição" escrita orienta o treinamento. Gemini 4 Carbon (Google DeepMind): 1.048.576 tokens. Na faixa de topo, os context windows agora são parecidos; o que importa são o pós-treinamento, o custo, a latência e a adequação a cada tarefa.',
             },
             {
               q: 'Quantos tokens tem um texto de 1.000 palavras?',
-              a: 'Em inglês, 1.000 palavras ≈ 1.300–1.350 tokens. Aproximadamente 1 token = 0,75 palavras. Para chinês ou japonês, use 1 token ≈ 0,5 palavras — 1.000 palavras em chinês/japonês ≈ 2.000 tokens. O número de tokens afeta diretamente o custo da API e o consumo do context window. Os tokenizadores variam conforme o fornecedor: a Anthropic informa que 1 milhão de tokens equivale a cerca de 555.000 palavras no tokenizador atual dela, ou seja, cerca de 1.800 tokens por 1.000 palavras.',
+              a: 'Em inglês, 1.000 palavras ≈ 1.300–1.350 tokens. Aproximadamente 1 token = 0,75 palavras. Outros idiomas, como chinês e japonês, têm proporções diferentes, por isso conte com o tokenizador do seu modelo. O número de tokens afeta diretamente o custo da API e o consumo do context window. Os tokenizadores variam conforme o fornecedor: a Anthropic informa que 1 milhão de tokens equivale a cerca de 555.000 palavras no tokenizador atual dela, ou seja, cerca de 1.800 tokens por 1.000 palavras.',
             },
             {
               q: 'Qual é a diferença entre temperatura e top-p?',
@@ -2432,7 +2432,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       },
       gammaEmbedUrl: '/presentations/how-llms-actually-work-static.html',
-      gammaDescription: '아래 슬라이드 덱은 다음 내용을 다룹니다: 토크나이제이션이 텍스트를 토큰 ID로 변환하는 방법, 트랜스포머 어텐션이 "중간 손실" 효과를 만드는 방법, RLHF와 사전 학습의 차이, 그리고 추론 매개변수 참조 표(온도 0.0–2.0, top-p, 최대 토큰 수). PDF를 LLM 아키텍처 참조 카드로 다운로드하십시오.',
+      gammaDescription: '아래 슬라이드 덱은 다음 내용을 다룹니다: 토크나이제이션이 텍스트를 토큰 ID로 변환하는 방법, 트랜스포머 어텐션의 작동 방식, "중간 손실" 효과, RLHF와 사전 학습의 차이, 그리고 추론 매개변수 참조 표(온도 0.0–2.0, top-p, 최대 토큰 수). PDF를 LLM 아키텍처 참조 카드로 다운로드하십시오.',
       sections: {
         definition: {
           title: 'LLM이란 실제로 무엇인가',
@@ -2460,7 +2460,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           isTldr: true,
           items: [
             '**LLM은 답변이 아닌 토큰을 예측합니다.** 통계적으로 확률이 높은 텍스트 시퀀스를 생성합니다 — 검색된 사실, 논리적 추론, 또는 검증된 정보가 아닙니다.',
-            '**1 토큰 ≈ 영어 단어 0.75개.** 1,000단어 문서는 약 1,300개의 토큰을 사용합니다. 중국어와 일본어는 약 50% 더 밀도가 높습니다.',
+            '**1 토큰 ≈ 영어 단어 0.75개.** 1,000단어 문서는 약 1,300개의 토큰을 사용합니다. 다른 언어에서는 비율이 다릅니다.',
             "**[온도](/ko/prompt-engineering/prompt-engineering-glossary#temperature)는 창의성과 결정성의 균형을 조절합니다.** 온도 0은 거의 결정적이고, 1.0은 확률에 비례한 샘플링이며, 1.5를 넘으면 환각 위험이 커집니다. 많은 클라우드 모델은 이 설정을 더 이상 받지 않습니다.",
             '**[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window)는 메모리가 아닙니다.** GPT-6.3 Astra: 105만 토큰. Claude Opus 5.5: 100만 토큰. Gemini 4 Carbon: 100만 토큰. 세션 간에는 아무것도 유지되지 않습니다.',
             "**위치가 중요합니다.** 모델은 대체로 긴 컨텍스트의 중간보다 처음과 끝의 정보를 더 잘 활용합니다. 핵심 지시는 처음과 끝에 두십시오.",
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '[토크나이제이션](/ko/prompt-engineering/prompt-engineering-glossary#tokenization): 텍스트가 숫자가 되는 방법',
           content: [
             "**LLM이 텍스트를 처리하려면 먼저 정수 토큰 ID의 나열로 바꿔야 하며, 이 과정을 [토크나이제이션](/ko/prompt-engineering/prompt-engineering-glossary#tokenization)이라고 합니다.** OpenAI가 공개한 tiktoken 토크나이저는 바이트 페어 인코딩(BPE)을 사용해 텍스트를 자주 나오는 하위 단어로 나눕니다. 다른 업체는 자체 방식을 쓰므로 같은 글이라도 토큰 수가 다를 수 있습니다.",
-            "토크나이제이션은 언어에 따라 다릅니다. 영어 텍스트는 평균적으로 단어 0.75개당 토큰 1개에 해당합니다. 중국어와 일본어는 단어 0.5개당 토큰 1개에 해당합니다 — 동일한 문서가 영어보다 중국어로 작성될 때 약 두 배의 토큰이 필요하며, 이는 API 비용과 컨텍스트 윈도우 사용에 직접적인 영향을 미칩니다. 아래 예시는 OpenAI의 o200k_base 인코딩으로 센 것입니다. 이전의 cl100k_base 인코딩은 \"ChatGPT\"를 3개, \"你好世界\"를 5개 토큰으로 나눕니다. 이 비율은 대략적인 경험칙일 뿐이며 토크나이저에 따라 크게 다릅니다.",
+            "토크나이제이션은 언어에 따라 다릅니다. 영어 텍스트는 평균적으로 단어 0.75개당 토큰 1개에 해당합니다. 중국어와 일본어를 비롯한 다른 언어는 비율이 다르며 같은 내용에 더 많은 토큰이 필요할 수 있습니다. 이는 API 비용과 컨텍스트 윈도우 사용에 영향을 주므로 사용하는 모델의 토크나이저로 세어 보십시오. 아래 예시는 OpenAI의 o200k_base 인코딩으로 센 것입니다. 이전의 cl100k_base 인코딩은 \"ChatGPT\"를 3개, \"你好世界\"를 5개 토큰으로 나눕니다. 이 비율은 대략적인 경험칙일 뿐이며 토크나이저에 따라 크게 다릅니다.",
           ],
           tableFormat: true,
           columns: ['입력 텍스트', '토큰', '토큰 수'],
@@ -2501,7 +2501,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "**사전 학습:** 웹 규모의 데이터에서 다음 토큰을 비지도 방식으로 예측합니다. 언어 패턴, 세계 지식, 추론의 지름길이 모델 가중치에 담깁니다. 공개 가중치 모델은 약 10억 개에서 1조 개 이상의 파라미터까지 다양합니다. 전문가 혼합(MoE) 모델은 토큰당 활성화되는 수보다 훨씬 큰 총량을 내세우므로 비용과 하드웨어를 가늠할 때는 활성 파라미터를 비교하십시오.",
             '**지도 파인튜닝(SFT):** 순수 텍스트 예측기가 아닌 어시스턴트처럼 행동하도록 선별된 지시-응답 쌍으로 모델을 학습합니다.',
             "**RLHF / DPO:** 사람의 선호가 모델을 유용하고 무해하며 정직한 출력으로 이끕니다. DPO(Direct Preference Optimization)는 연산 부담이 더 적은 대안으로 Llama 3 모델에 사용되었습니다.",
-            '**Constitutional AI (Anthropic):** Claude는 엣지 케이스에서 인간 피드백에 대한 의존도를 줄이기 위해 원칙 집합("헌법")을 사용하여 추가로 학습됩니다 — Claude Opus 5.5이 이 방식을 사용합니다.',
+            '**Constitutional AI (Anthropic):** Anthropic은 서면 원칙("헌법")으로 Claude를 학습시킵니다. 2022년 연구에서는 이 원칙에 따른 AI 피드백으로 사람의 평가에 대한 의존을 줄였습니다.',
           ],
         },
         inference: {
@@ -2526,7 +2526,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window)는 모델이 단일 추론 호출에서 처리할 수 있는 최대 토큰 수입니다 — 시스템 프롬프트, 대화 기록, 문서, 현재 사용자 메시지를 모두 합한 것입니다.** 세션 간에는 아무것도 유지되지 않으며, 모델은 매번 새롭게 시작합니다.',
             '컨텍스트 윈도우 크기는 모델에 따라 크게 다르며, 어떤 사용 사례가 실용적인지에 직접적으로 영향을 미칩니다:',
-            "위 수치는 모델의 최대치입니다. 로컬 AI는 더 작게 불러오는 경우가 많습니다. Ollama의 기본값은 VRAM 24 GiB 미만에서 4k, 24~48 GiB에서 32k, 48 GiB 이상에서 256k 토큰이므로 긴 문서를 보내기 전에 설정을 올리십시오.",
+            "GPT-6.3 Astra, Gemini 4 Carbon, Llama의 단어 수는 토큰당 영어 단어 약 0.75개로 추정한 값이며(Claude 수치는 Anthropic 자료), 페이지 수는 대략적인 값입니다. 위 수치는 모델의 최대치입니다. 로컬 AI는 더 작게 불러오는 경우가 많습니다. Ollama의 기본값은 VRAM 24 GiB 미만에서 4k, 24~48 GiB에서 32k, 48 GiB 이상에서 256k 토큰이므로 긴 문서를 보내기 전에 설정을 올리십시오.",
           ],
           tableFormat: true,
           columns: ['모델', '컨텍스트 윈도우', '대략적인 단어 수 환산', '실용적인 문서 한계'],
@@ -2544,10 +2544,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**핵심 지시를 먼저 배치하십시오.** 시스템 프롬프트는 모든 사용자 메시지보다 먼저 처리됩니다. 긴 프롬프트 중간에 묻힌 지시는 \"중간 손실\" 효과 때문에 놓치기 쉽습니다. 제약과 역할 정의는 시스템 프롬프트에 두십시오.",
-            '**온도는 이진 스위치가 아닌 조절 다이얼입니다.** 코드 생성과 사실 기반 과제에는 온도 0을 사용하십시오. 콘텐츠 생성에는 0.5–0.7을 사용하십시오. 1.0 초과는 다양성을 높이지만 환각 위험도 크게 증가합니다.',
+            '**온도는 이진 스위치가 아닌 조절 다이얼입니다.** 모델이 이 설정을 받는다면 코드 생성과 사실 기반 과제에는 온도 0을 사용하십시오. 콘텐츠 생성에는 0.5–0.7을 사용하십시오. 1.0 초과는 다양성을 높이지만 환각 위험도 크게 증가합니다.',
             '**토큰 수는 비용과 지연 시간에 선형적으로 영향을 미칩니다.** API 가격은 토큰당(입력 및 출력) 책정됩니다. 일일 사용자 100명의 10,000 토큰 시스템 프롬프트는 입력만으로도 하루 100만 토큰의 비용이 발생합니다 — 지시사항을 철저하게 압축하십시오.',
             '**모델은 자신이 틀렸다는 것을 "알지" 못합니다.** 환각은 토큰 예측의 구조적 특성입니다 — 모델은 검증된 정보가 아닌 통계적으로 확률이 높은 것을 출력합니다. 중요한 응용 프로그램에서는 항상 사실 주장을 검증하십시오.',
-            '**컨텍스트 윈도우 ≠ 어텐션 품질.** 1,000,000 토큰 컨텍스트 윈도우가 모델이 모든 1,000,000 토큰에 동등하게 주의를 기울인다는 의미는 아닙니다. 약 50,000 토큰을 초과하는 문서의 경우 전체 컨텍스트 채우기 대신 RAG를 이용한 청킹을 고려하십시오.',
+            '**컨텍스트 윈도우 ≠ 어텐션 품질.** 1,000,000 토큰 컨텍스트 윈도우가 모델이 모든 1,000,000 토큰에 동등하게 주의를 기울인다는 의미는 아닙니다. 매우 긴 문서는 모두 보내기보다 나누어 관련 부분만 검색하는 방식(RAG)을 고려하십시오.',
           ],
         },
         misconceptions: {
@@ -2573,7 +2573,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         globalContext: {
           title: '지역별 LLM 아키텍처 차이',
           content: [
-            '**LLM의 아키텍처와 성능은 학습 데이터 구성, 토크나이제이션 전략, 규제 제약 등에 따라 지역별로 크게 다릅니다.** 이러한 차이를 이해하는 것은 모델을 전 세계적으로 배포하는 팀에게 매우 중요합니다.',
+            '**LLM 계열마다 학습 데이터와 토크나이제이션이 다르며, 사용에 적용되는 규정도 시장마다 다릅니다.** 이러한 차이를 이해하는 것은 모델을 전 세계적으로 배포하는 팀에게 매우 중요합니다.',
             "**Qwen은 Qwen4-35B-A3B 같은 공개 가중치 모델을 배포합니다.** 모델 카드에는 1,048,576 토큰의 기본 컨텍스트와 선형 어텐션과 희소 어텐션을 결합한 하이브리드 구조가 적혀 있습니다. 모델 계열마다 토크나이저가 달라 같은 중국어, 일본어, 한국어 글도 토큰 수가 다를 수 있으므로 실제로 쓰는 모델의 토크나이저로 세십시오.",
             "**프랑스에 본사를 둔 Mistral AI는 Mistral Small 4와 Mistral Large 4를 제공합니다.** 공식 문서는 Large 4를 100만 토큰 컨텍스트와 160개 이상의 언어를 지원하는 공개 가중치 전문가 혼합 모델로 설명합니다. Mistral은 학습 데이터셋을 공개하지 않는다고 밝히고 있으므로, GDPR과 EU AI 법 준수 여부는 업체 소재지로 추정하지 말고 자체 배포 환경에서 확인하십시오.",
             "**DeepSeek은 DeepSeek-V4를 공개 가중치로 배포합니다.** 모델 카드에 따르면 V4-Pro는 총 1.6조 개, 활성 490억 개 파라미터의 전문가 혼합 모델이고, V4-Flash는 총 2,840억 개, 활성 130억 개이며, 100만 토큰 컨텍스트와 하이브리드 어텐션을 갖춥니다. 더 새로운 V4.1-Flash도 공개되어 있습니다.",
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'LLM에서 토큰이란 무엇입니까?',
-              a: '토큰은 LLM이 처리하는 가장 작은 단위입니다 — 영어에서는 약 단어 0.75개, 중국어나 일본어에서는 약 0.5개에 해당합니다. 단어, 서브워드, 구두점, 공백이 모두 토큰이 됩니다. OpenAI가 공개한 tiktoken 토크나이저는 BPE(Byte Pair Encoding)로 텍스트를 토큰으로 분할합니다. 1,000단어 문서는 영어로 약 1,300개의 토큰이 됩니다.',
+              a: '토큰은 LLM이 처리하는 가장 작은 단위입니다 — 영어에서는 약 단어 0.75개에 해당하며, 다른 언어에서는 비율이 다릅니다. 단어, 서브워드, 구두점, 공백이 모두 토큰이 됩니다. OpenAI가 공개한 tiktoken 토크나이저는 BPE(Byte Pair Encoding)로 텍스트를 토큰으로 분할합니다. 1,000단어 문서는 영어로 약 1,300개의 토큰이 됩니다.',
             },
             {
               q: 'LLM에서 온도는 무엇을 합니까?',
@@ -2633,15 +2633,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'RLHF와 Constitutional AI의 차이는 무엇입니까?',
-              a: 'RLHF(인간 피드백 강화 학습)는 인간 평가자가 출력을 채점하고, 보상 모델을 학습하며, LLM을 파인튜닝하여 보상을 최대화하는 학습 후 기법입니다. Constitutional AI(Anthropic이 Claude에 사용)는 모든 엣지 케이스에 대한 인간 피드백 없이 행동을 안내하는 서면 원칙 집합("헌법")을 추가함으로써 RLHF를 확장합니다. 이는 일관된 가치 정렬을 유지하면서 인간 평가자에 대한 의존도를 줄여 줍니다.',
+              a: 'RLHF(인간 피드백 강화 학습)는 인간 평가자가 출력을 채점하고, 보상 모델을 학습하며, 보상을 최대화하도록 LLM을 파인튜닝하는 학습 후 기법입니다. Anthropic이 2022년에 발표한 Constitutional AI에서는 모델이 서면 원칙에 따라 자신의 답변을 비판하고 수정한 뒤 AI의 선호 판단에서 학습하므로, 유해성에 관한 사람의 평가가 훨씬 적게 필요합니다.',
             },
             {
               q: 'GPT-6.3 Astra, Claude, Gemini의 아키텍처적 차이는 무엇입니까?',
-              a: '세 모델 모두 트랜스포머 기반 LLM이지만 규모와 학습 후 처리에서 차이가 있습니다. GPT-6.3 Astra(OpenAI): 1,050,000 토큰. Claude Opus 5.5(Anthropic): 1,000,000 토큰, 정렬을 위해 Constitutional AI 사용. Gemini 4 Carbon(Google DeepMind): 1,048,576 토큰. 최상위 모델의 컨텍스트 윈도우가 이제 비슷한 수준이므로, 중요한 차이는 학습 후 처리, 비용, 지연 시간, 과제별 적합성입니다.',
+              a: '세 모델 모두 트랜스포머 기반 LLM이지만 규모와 학습 후 처리에서 차이가 있습니다. GPT-6.3 Astra(OpenAI): 1,050,000 토큰. Claude Opus 5.5(Anthropic): 1,000,000 토큰, Anthropic은 서면 "헌법"이 학습 방향을 정한다고 밝힙니다. Gemini 4 Carbon(Google DeepMind): 1,048,576 토큰. 최상위 모델의 컨텍스트 윈도우가 이제 비슷한 수준이므로, 중요한 차이는 학습 후 처리, 비용, 지연 시간, 과제별 적합성입니다.',
             },
             {
               q: '1,000단어 텍스트의 토큰 수는 몇 개입니까?',
-              a: '영어에서 1,000단어 ≈ 1,300–1,350 토큰입니다. 대략 1 토큰 = 0.75단어입니다. 중국어나 일본어의 경우 1 토큰 ≈ 0.5단어를 사용하십시오 — 중국어/일본어 1,000단어 ≈ 2,000 토큰입니다. 토큰 수는 API 비용과 컨텍스트 윈도우 소비에 직접적으로 영향을 미칩니다. 토크나이저는 공급사마다 다릅니다. Anthropic은 현행 토크나이저에서 100만 토큰이 약 555,000단어에 해당한다고 밝히고 있으며, 이는 1,000단어당 약 1,800토큰입니다.',
+              a: '영어에서 1,000단어 ≈ 1,300–1,350 토큰입니다. 대략 1 토큰 = 0.75단어입니다. 중국어와 일본어를 비롯한 다른 언어는 비율이 다르므로 사용하는 모델의 토크나이저로 세어 보십시오. 토큰 수는 API 비용과 컨텍스트 윈도우 소비에 직접적으로 영향을 미칩니다. 토크나이저는 공급사마다 다릅니다. Anthropic은 현행 토크나이저에서 100만 토큰이 약 555,000단어에 해당한다고 밝히고 있으며, 이는 1,000단어당 약 1,800토큰입니다.',
             },
             {
               q: '온도와 top-p의 차이는 무엇입니까?',

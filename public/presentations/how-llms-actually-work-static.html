@@ -460,7 +460,7 @@
                         items: [
                             '<strong>Q/K/V vectors</strong> — each token computes Query, Key, Value vectors; attention scores measure token-to-token relationships.',
                             '<strong>Multi-head attention</strong> — runs attention in parallel across multiple heads, each learning different patterns (syntax, semantics, coreference).',
-                            '<strong>"Lost in the Middle" effect</strong> — transformer attention weighs context beginning/end more than middle. Place critical instructions at start and end.'
+                            '<strong>"Lost in the Middle" effect</strong> — models tend to use information at the start and end of a long context better than in the middle (Liu et al., 2023). Place critical instructions at start and end.'
                         ]
                     },
                     {
@@ -535,9 +535,9 @@
                         h2: 'Frequently Asked Questions',
                         faqs: [
                             { q: 'Do LLMs understand text like humans?', a: 'No. They predict statistically probable tokens based on training patterns. No comprehension, intent, or awareness — only weighted probability distributions.' },
-                            { q: 'What is a token?', a: 'The smallest unit an LLM processes. ~0.75 words in English, ~0.5 words in Chinese/Japanese. OpenAI tiktoken tokenizers use Byte Pair Encoding.' },
+                            { q: 'What is a token?', a: 'The smallest unit an LLM processes. ~0.75 words in English; other languages differ. OpenAI tiktoken tokenizers use Byte Pair Encoding.' },
                             { q: 'What does temperature do?', a: 'Controls sampling randomness. Temperature 0 = deterministic. 1.0 = standard. >1.5 = flattened distribution and high hallucination risk.' },
-                            { q: 'Why does position in prompts matter?', a: 'Transformer attention weighs beginning and end tokens more heavily than middle (lost in the middle effect). Place critical instructions at start and end.' }
+                            { q: 'Why does position in prompts matter?', a: 'Models tend to use information at the start and end of a long context better than in the middle (Liu et al., 2023). Place critical instructions at start and end.' }
                         ]
                     },
                     {
@@ -545,10 +545,10 @@
                         h2: 'Key Takeaways',
                         items: [
                             '<strong>LLMs predict tokens, not answers</strong> — statistically probable sequences, not verified facts',
-                            '<strong>1 token ≈ 0.75 words</strong> in English (50% denser in Chinese/Japanese)',
+                            '<strong>1 token ≈ 0.75 words</strong> in English (other languages differ)',
                             '<strong>Temperature controls creativity vs. determinism</strong> — 0 for facts, 0.7 for balanced, >1.5 for high hallucination',
                             '<strong>Context windows aren\'t memory</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M tokens',
-                            '<strong>Position is critical</strong> — transformers weight start/end more than middle (lost in the middle)',
+                            '<strong>Position is critical</strong> — information in the middle of a long context is used less reliably (lost in the middle)',
                             '<strong>RLHF shapes behavior, not core capability</strong> — refusals and tone come from fine-tuning'
                         ]
                     },
@@ -610,7 +610,7 @@
                         items: [
                             '<strong>Q/K/V Vektoren</strong> — jeder Token berechnet Query-, Key-, Value-Vektoren; Aufmerksamkeitswerte messen Token-zu-Token-Beziehungen.',
                             '<strong>Multi-Head Attention</strong> — läuft parallel über mehrere Köpfe, jeder lernt andere Muster (Syntax, Semantik, Koreferenz).',
-                            '<strong>"Lost in the Middle"-Effekt</strong> — Transformer gewichtet Kontextanfang/Ende stärker als Mitte. Kritische Anweisungen an Anfang und Ende.'
+                            '<strong>"Lost in the Middle"-Effekt</strong> — Modelle nutzen Informationen am Anfang und Ende eines langen Kontexts meist besser als in der Mitte (Liu et al., 2023). Kritische Anweisungen an Anfang und Ende.'
                         ]
                     },
                     {
@@ -685,9 +685,9 @@
                         h2: 'Häufig gestellte Fragen',
                         faqs: [
                             { q: 'Verstehen LLMs Text wie Menschen?', a: 'Nein. Sie sagen statistisch wahrscheinliche Tokens basierend auf Trainingsmuster voraus. Kein Verständnis, keine Absicht, kein Bewusstsein.' },
-                            { q: 'Was ist ein Token?', a: '~0,75 Wörter Englisch, ~0,5 Wörter Chinesisch/Japanisch. Die tiktoken-Tokenizer von OpenAI nutzen Byte Pair Encoding.' },
+                            { q: 'Was ist ein Token?', a: '~0,75 Wörter im Englischen, andere Sprachen abweichend. Die tiktoken-Tokenizer von OpenAI nutzen Byte Pair Encoding.' },
                             { q: 'Was macht Temperatur?', a: 'Steuert Sampling-Zufälligkeit. 0 = deterministisch. 1,0 = Standard. >1,5 = abgeflacht und hohe Halluzination.' },
-                            { q: 'Warum ist Position in Prompts wichtig?', a: 'Transformer gewichtet Anfang/Ende stärker als Mitte (lost in the middle). Kritische Anweisungen an Anfang und Ende.' }
+                            { q: 'Warum ist Position in Prompts wichtig?', a: 'Modelle nutzen Informationen am Anfang und Ende eines langen Kontexts meist besser als in der Mitte (lost in the middle). Kritische Anweisungen an Anfang und Ende.' }
                         ]
                     },
                     {
@@ -695,10 +695,10 @@
                         h2: 'Wichtige Erkenntnisse',
                         items: [
                             '<strong>LLMs sagen Tokens voraus, nicht Antworten</strong> — statistisch wahrscheinliche Sequenzen, nicht überprüfte Fakten',
-                            '<strong>1 Token ≈ 0,75 Wörter</strong> Englisch (50% dichter in Chinesisch/Japanisch)',
+                            '<strong>1 Token ≈ 0,75 Wörter</strong> Englisch (andere Sprachen abweichend)',
                             '<strong>Temperatur steuert Kreativität vs. Determinismus</strong> — 0 für Fakten, 0,7 für balanciert, >1,5 für hohe Halluzination',
                             '<strong>Kontextfenster sind keine Erinnerung</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M Tokens',
-                            '<strong>Position ist kritisch</strong> — Transformer gewichten Anfang/Ende mehr als Mitte',
+                            '<strong>Position ist kritisch</strong> — Informationen in der Mitte langer Kontexte werden weniger zuverlässig genutzt',
                             '<strong>RLHF formt Verhalten, nicht Kernfähigkeit</strong> — Verweigerungen und Ton kommen aus Fine-Tuning'
                         ]
                     },
@@ -760,7 +760,7 @@
                         items: [
                             '<strong>Vecteurs Q/K/V</strong> — chaque token calcule Query, Key, Value; scores mesurent relations token-à-token.',
                             '<strong>Attention multi-tête</strong> — exécute en parallèle sur plusieurs têtes, chacune apprend des motifs différents (syntaxe, sémantique, coréférence).',
-                            '<strong>Effet « lost in the middle »</strong> — l\'attention pèse début/fin plus que le milieu. Placez instructions critiques en début et fin.'
+                            '<strong>Effet « lost in the middle »</strong> — les modèles exploitent souvent mieux le début et la fin d’un long contexte que son milieu (Liu et al., 2023). Placez les instructions critiques au début et à la fin.'
                         ]
                     },
                     {
@@ -835,9 +835,9 @@
                         h2: 'Questions frequentes',
                         faqs: [
                             { q: 'Les LLMs comprennent-ils comme humains?', a: 'Non. Ils prédisent tokens statistiquement probables basé sur patterns entraînement. Pas compréhension, pas intention, pas conscience.' },
-                            { q: 'Qu\'est-ce qu\'un token?', a: '~0,75 mots anglais, ~0,5 mots chinois/japonais. Les tokenizers tiktoken d’OpenAI utilisent le Byte Pair Encoding.' },
+                            { q: 'Qu\'est-ce qu\'un token?', a: '~0,75 mot anglais ; les autres langues diffèrent. Les tokenizers tiktoken d’OpenAI utilisent le Byte Pair Encoding.' },
                             { q: 'Que fait la température?', a: 'Contrôle aléatoire sampling. 0 = déterministe. 1,0 = standard. >1,5 = distribution aplatie et hallucination élevée.' },
-                            { q: 'Pourquoi position importante dans prompts?', a: 'Attention pèse début/fin plus lourd que milieu (lost in middle). Placez instructions critiques début et fin.' }
+                            { q: 'Pourquoi position importante dans prompts?', a: 'Les modèles exploitent souvent mieux le début et la fin d’un long contexte que son milieu (lost in the middle). Placez les instructions critiques au début et à la fin.' }
                         ]
                     },
                     {
@@ -845,10 +845,10 @@
                         h2: 'Points cles',
                         items: [
                             '<strong>LLMs prédisent tokens, pas réponses</strong> — séquences probables, pas faits vérifiés',
-                            '<strong>1 token ≈ 0,75 mots</strong> anglais (50% plus dense chinois/japonais)',
+                            '<strong>1 token ≈ 0,75 mots</strong> anglais (les autres langues diffèrent)',
                             '<strong>Température contrôle créativité vs déterminisme</strong> — 0 faits, 0,7 équilibré, >1,5 hallucination haute',
                             '<strong>Fenetres contexte ne sont pas mémoire</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M tokens',
-                            '<strong>Position critique</strong> — transformers pèsent début/fin plus que milieu',
+                            '<strong>Position critique</strong> — les informations au milieu d’un long contexte sont exploitées moins sûrement',
                             '<strong>RLHF façonne comportement, pas capacité</strong> — refus et ton viennent fine-tuning'
                         ]
                     },
@@ -910,7 +910,7 @@
                         items: [
                             '<strong>Q/K/Vベクトル</strong> — 各トークンはQuery、Key、Valueを計算；注意スコアはトークン間関係を測定。',
                             '<strong>マルチヘッド注意</strong> — 複数ヘッド並列実行、各々異なるパターン学習（構文、意味論、照応）。',
-                            '<strong>「Lost in the Middle」効果</strong> — トランスフォーマー注意は開始/終了をより重くウェイト。重要な指示を最初と最後に。'
+                            '<strong>「Lost in the Middle」効果</strong> — 長いコンテキストでは、中間より最初と最後の情報の方が活用されやすい傾向があります（Liu et al., 2023）。重要な指示は最初と最後に。'
                         ]
                     },
                     {
@@ -985,9 +985,9 @@
                         h2: 'よくある質問',
                         faqs: [
                             { q: 'LLMは人間のように理解?', a: 'いいえ。訓練パターンに基づき統計上可能性最高トークン予測。理解、意図、意識なし。' },
-                            { q: 'トークンとは?', a: '英語~0.75語、中国語/日本語~0.5語。OpenAIのtiktokenはByte Pair Encodingを使用。' },
+                            { q: 'トークンとは?', a: '英語で約0.75語。他の言語では異なります。OpenAIのtiktokenはByte Pair Encodingを使用。' },
                             { q: '温度は何をする?', a: 'サンプリング随意性制御。0=決定的。1.0=標準。>1.5=平坦化と高幻覚。' },
-                            { q: 'なぜプロンプト位置重要?', a: '注意は開始/終了をより重くウェイト（lost in middle）。重要指示開始/終了に。' }
+                            { q: 'なぜプロンプト位置重要?', a: '長いコンテキストでは中間より最初と最後の情報が活用されやすい傾向（lost in the middle）。重要な指示は最初と最後に。' }
                         ]
                     },
                     {
@@ -995,7 +995,7 @@
                         h2: '重要なポイント',
                         items: [
                             '<strong>LLMはトークン予測、回答ではなく</strong> — 統計可能シーケンス、検証事実ではなく',
-                            '<strong>1トークン≈0.75語</strong>英語（中国語/日本語50%密）',
+                            '<strong>1トークン≈0.75語</strong>英語（他の言語では異なる）',
                             '<strong>温度は創造対決定性制御</strong> — 0事実、0.7バランス、>1.5高幻覚',
                             '<strong>コンテキストウィンドウはメモリではない</strong> — GPT-6.3 Astra: 1.05M、Claude: 1M、Gemini: 1M',
                             '<strong>位置は重要</strong> — トランスフォーマーは開始/終了をより重くウェイト',
@@ -1060,7 +1060,7 @@
                         items: [
                             '<strong>Q/K/V向量</strong> — 每令牌计算查询、键、值；注意力分数测令牌关系。',
                             '<strong>多头注意力</strong> — 并行运行多个头，各学不同模式（句法、语义、指代）。',
-                            '<strong>"Lost in the Middle"效应</strong> — 注意力权重开始/结束比中间重。关键指令放开始和结尾。'
+                            '<strong>"Lost in the Middle"效应</strong> — 在长上下文中，模型对开头和结尾信息的利用往往好于中间（Liu et al., 2023）。关键指令放在开头和结尾。'
                         ]
                     },
                     {
@@ -1135,9 +1135,9 @@
                         h2: '常见问题',
                         faqs: [
                             { q: 'LLM像人类一样理解文本吗?', a: '否。基于训练模式预测统计上最可能的令牌。无理解、意图或意识。' },
-                            { q: '什么是令牌?', a: '英语约0.75个词，中文/日文约0.5个词。OpenAI的tiktoken使用字节对编码。' },
+                            { q: '什么是令牌?', a: '英语约0.75个词，其他语言有所不同。OpenAI的tiktoken使用字节对编码。' },
                             { q: '温度做什么?', a: '控制采样随机性。0=确定性。1.0=标准。>1.5=平坦化和高幻觉。' },
-                            { q: '为什么提示中位置重要?', a: '注意力权重开始/结尾比中间重（lost in middle）。关键指令放开始/结尾。' }
+                            { q: '为什么提示中位置重要?', a: '在长上下文中，模型对开头和结尾信息的利用往往好于中间（lost in the middle）。关键指令放在开头和结尾。' }
                         ]
                     },
                     {
@@ -1145,7 +1145,7 @@
                         h2: '核心要点',
                         items: [
                             '<strong>LLM预测令牌，非答案</strong> — 统计上可能的序列，非已验证事实',
-                            '<strong>1令牌≈0.75词</strong>英文（中文/日文密度高50%）',
+                            '<strong>1令牌≈0.75词</strong>英文（其他语言有所不同）',
                             '<strong>温度控制创意对确定性</strong> — 0事实，0.7平衡，>1.5高幻觉',
                             '<strong>上下文窗口非记忆</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M',
                             '<strong>位置关键</strong> — Transformer权重开始/结尾比中间',
