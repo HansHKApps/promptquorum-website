@@ -22,8 +22,10 @@ if [ "$FORCE" = 0 ] && [ -n "$LAST" ]; then
     exit 1
   fi
 fi
+GAP_FLAG=""
+if [ "$FORCE" = 1 ]; then GAP_FLAG=" [force-gap]"; fi
 git -C "$REPO" worktree add -q -b "tmp/deploy-$$" "$TMP" origin/main
 trap 'git -C "$REPO" worktree remove --force "$TMP" >/dev/null 2>&1; git -C "$REPO" branch -D "tmp/deploy-$$" >/dev/null 2>&1' EXIT
-git -C "$TMP" commit -q --allow-empty --no-verify -m "chore: [force-deploy] ship ${1:-all merged work}"
+git -C "$TMP" commit -q --allow-empty --no-verify -m "chore: [force-deploy] ship ${1:-all merged work}${GAP_FLAG}"
 git -C "$TMP" push -q origin "HEAD:main"
 echo "Deploy triggered for $(git -C "$TMP" rev-parse --short HEAD). One production build will run."

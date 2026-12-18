@@ -68,8 +68,28 @@ if [ "${VERCEL_ENV:-}" != "production" ]; then
   exit 0
 fi
 
+# 3-hour gap (owner rule, cost): also enforced here so a hand-written deploy commit cannot
+# get around scripts/deploy.sh. Only [force-gap] (deploy.sh --force, owner's word) skips it.
+# Last deploy = newer of the live build's start and the previous deploy commit (the latter
+# covers a build still running). If neither can be read, the build proceeds.
+gap_too_short() {
+  case "${VERCEL_GIT_COMMIT_MESSAGE:-}" in *"[force-gap]"*) return 1 ;; esac
+  local live prev last
+  live=$(curl -fsS --max-time 15 https://www.promptquorum.com/build-info.json 2>/dev/null \
+    | grep -oE '"buildStartedAt":[0-9]+' | grep -oE '[0-9]+$')
+  [ -n "$live" ] && live=$((live / 1000))
+  prev=$(git log -1 --skip=1 --fixed-strings --grep='[force-deploy]' --format=%ct HEAD 2>/dev/null)
+  last=${live:-0}
+  [ "${prev:-0}" -gt "$last" ] && last=$prev
+  [ $(($(date +%s) - last)) -lt $((3 * 60 * 60)) ]
+}
+
 case "${VERCEL_GIT_COMMIT_MESSAGE:-}" in
   *"[force-deploy]"*)
+    if gap_too_short; then
+      echo "Last production build is less than 3 hours old; skipping. Only an owner-ordered force deploy skips the gap."
+      exit 0
+    fi
     echo "[force-deploy] flag found in commit message; shipping this production build on demand. Proceeding."
     exit 1
     ;;

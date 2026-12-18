@@ -75,7 +75,9 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git commit --allow-empty --no-verify -m "chore: [force-deploy] batched ship (${{ steps.decide.outputs.reason }})"
+          flag=""
+          if [ "${{ github.event.inputs.force || 'false' }}" = "true" ]; then flag=" [force-gap]"; fi
+          git commit --allow-empty --no-verify -m "chore: [force-deploy] batched ship (${{ steps.decide.outputs.reason }})$flag"
           git push origin HEAD:main
           echo "Deploy triggered for $(git rev-parse --short HEAD)."
 
