@@ -110153,5 +110153,114 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "04f779c1-897c-449b-ab64-5e8d38a94d2e",
+    "slug": "/smart-home/local-small-language-models-smart-home",
+    "date": "2026-12-18T14:20:01.531Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Small Language Models for Smart Home (2026)",
+        "new": "Small Language Models for Smart Home & Appliances (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Why smart home voice and automation control favors small language models over large general-purpose LLMs — latency, on-device feasibility, and function-calling trade-offs.",
+        "new": "Which small local AI models can run smart home or appliance commands: Home Assistant tool support, public benchmark scores, model sizes and safety limits."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Kleine Sprachmodelle für Smart Home (2026)",
+        "new": "Kleine Sprachmodelle für Smart Home und Geräte (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Warum die Sprach- und Automatisierungssteuerung im Smart Home kleine Sprachmodelle gegenüber großen, universell einsetzbaren LLMs bevorzugt — Latenz, Machbarkeit auf dem Gerät und Function-Calling-Kompromisse.",
+        "new": "Welche kleinen lokalen KI-Modelle steuern Smart Home oder Geräte: Tool-Support in Home Assistant, öffentliche Benchmarkwerte, Modellgrößen, Sicherheit."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Petits modèles de langage pour maison connectée (2026)",
+        "new": "Petits modèles de langage : maison connectée (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Pourquoi le contrôle vocal et l'automatisation de la maison connectée privilégient les petits modèles de langage par rapport aux grands LLM généralistes — latence, faisabilité sur l'appareil, et compromis liés à l'appel de fonctions.",
+        "new": "Quels petits modèles d\\'IA locale pour commander la maison ou un appareil : outils dans Home Assistant, résultats publics, taille des modèles, sécurité."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "スマートホーム向け小規模言語モデル（2026年）",
+        "new": "スマートホーム・家電向け小規模言語モデル（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "スマートホームの音声・自動化制御が大規模な汎用LLMより小規模言語モデルを優先する理由——レイテンシ、デバイス上での実現可能性、ファンクションコールのトレードオフ。",
+        "new": "家や家電を操作できる小型のローカルAIモデルはどれか。Home Assistantのツール対応、公開ベンチマークの結果、サイズの目安、安全上の注意をまとめて解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "智能家居小型语言模型（2026年）",
+        "new": "智能家居与家电的小型语言模型怎么选（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "为什么智能家居语音和自动化控制偏好小型语言模型而非大型通用LLM——延迟、设备端可行性以及函数调用方面的权衡。",
+        "new": "哪些小型本地 AI 模型能控制智能家居或家电：Home Assistant 的工具支持要求、公开基准测试成绩、模型下载大小的参考数值，以及门锁、车库门和供暖等语音控制需要注意的安全事项。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Modelos de lenguaje pequeños para hogar inteligente (2026)",
+        "new": "Modelos de lenguaje pequeños: hogar inteligente (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Por qué el control por voz y la automatización del hogar inteligente favorecen los modelos de lenguaje pequeños frente a los grandes LLM de propósito general — latencia, viabilidad en el dispositivo y compromisos de la llamada a funciones.",
+        "new": "Qué modelos pequeños de IA local controlan la casa o un electrodoméstico: herramientas en Home Assistant, resultados públicos, tamaños y seguridad."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Modelos de linguagem pequenos para casa inteligente (2026)",
+        "new": "Modelos de linguagem pequenos: casa inteligente (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Por que o controle por voz e a automação da casa inteligente favorecem modelos de linguagem pequenos em vez de LLMs grandes de propósito geral — latência, viabilidade no dispositivo e trade-offs de chamada de função.",
+        "new": "Quais modelos pequenos de IA local controlam a casa ou um aparelho: ferramentas no Home Assistant, resultados públicos, tamanhos e segurança."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "نماذج اللغة الصغيرة للمنزل الذكي (⁨2026⁩)",
+        "new": "نماذج اللغة الصغيرة للمنزل الذكي والأجهزة (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "لماذا يفضّل التحكم الصوتي والأتمتة في المنزل الذكي نماذج اللغة الصغيرة على نماذج اللغة الكبيرة متعددة الأغراض — زمن الاستجابة، وقابلية التشغيل على الجهاز، ومقايضات استدعاء الوظائف.",
+        "new": "ما نماذج الذكاء الاصطناعي المحلي الصغيرة التي تتحكم بالمنزل أو الأجهزة: دعم الأدوات في Home Assistant، ونتائج معيارية عامة، وأحجام النماذج، والسلامة."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "스마트홈용 소형 언어 모델 (2026년)",
+        "new": "스마트홈·가전용 소형 언어 모델 선택 (2026년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "스마트홈 음성 및 자동화 제어가 대형 범용 LLM보다 소형 언어 모델을 선호하는 이유—지연 시간, 온디바이스 실현 가능성, 함수 호출 트레이드오프.",
+        "new": "집이나 가전을 제어할 수 있는 소형 로컬 AI 모델은 무엇일까요. Home Assistant의 도구 지원 조건, 공개 벤치마크 점수, 모델 크기, 안전 주의점을 정리합니다."
+      }
+    ],
+    "reason": "Full refresh: benchmark table, safety and setup steps, 9 locales",
+    "queries": [
+      "small on-device models smart home appliance commands"
+    ],
+    "baseline": {
+      "position": 10.24,
+      "impressions": 243,
+      "clicks": 5,
+      "ctr": 0.0205761316872428,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
