@@ -15023,6 +15023,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fish-speech-review",
+        "title": "Fish Speech Review: Local Voice Cloning and Text-to-Speech",
+        "url": "/power-local-llm/fish-speech-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "marker-review",
         "title": "Marker Review: PDF-to-Markdown Converter with OCR and Table Extraction",
         "url": "/power-local-llm/marker-review",
@@ -15060,17 +15068,9 @@
         "url": "/power-local-llm/pixlstash-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 314,
+    "totalCount": 315,
     "capped": true
   },
   "Qdrant": {
@@ -17675,6 +17675,36 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Fish Speech": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fish-speech-review",
+        "title": "Fish Speech Review: Local Voice Cloning and Text-to-Speech",
+        "url": "/power-local-llm/fish-speech-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-tts-nvidia-gpu",
+        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
+        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "MTPLX": {

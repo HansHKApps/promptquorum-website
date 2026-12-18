@@ -182,6 +182,7 @@ import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_llm_radar } from './apps/llm-radar'
+import { app as app_fish_speech } from './apps/fish-speech'
 import { app as app_mtplx } from './apps/mtplx'
 import { app as app_amical } from './apps/amical'
 import { app as app_argos_translate } from './apps/argos-translate'
@@ -878,6 +879,7 @@ export const localAiApps: ToolRecord[] = [
   app_diffusionbear,
   app_phosphene,
   app_llm_radar,
+  app_fish_speech,
   app_mtplx,
   app_amical,
   app_argos_translate,
