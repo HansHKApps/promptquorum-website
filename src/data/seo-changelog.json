@@ -109716,5 +109716,120 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ceec7399-dac2-4ca6-9df8-c97cc9e058a3",
+    "slug": "/prompt-bites/run-local-llm-on-xperia-japan",
+    "date": "2026-12-18T14:03:43.638Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local LLM on Xperia Japan 2026 | Prompt Bites | PromptQuorum",
+        "new": "Local LLM on Xperia (2026): Which Models Fit Your RAM"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Xperia 1 VIII (16 GB) and Xperia 1 VI (12 GB) handle Phi-4 Q4 and Rinna 3.6B. Xperia 5 V (8 GB) runs 3B models. Xperia 10 VI (6 GB) is limited to TinyLlama.",
+        "new": "Run a local LLM on Xperia: RAM by 1, 5 and 10 series phone, which model files suit 6 to 16 GB, and how to set up PocketPal AI from Google Play."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "LLM auf Xperia Japan 2026 | Prompt Bites | PromptQuorum",
+        "new": "Lokales LLM auf dem Xperia (2026): Modelle nach RAM"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Xperia 1 VIII (16 GB) und Xperia 1 VI (12 GB): Phi-4 Q4 + Rinna 3.6B via MLC Chat. Xperia 5 V (8 GB): 3B-Modelle. Xperia 10 VI (6 GB): nur TinyLlama.",
+        "new": "Lokales LLM auf dem Xperia: RAM der 1er-, 5er- und 10er-Modelle, passende Modelldateien für 6 bis 16 GB und PocketPal AI aus Google Play einrichten."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "LLM sur Xperia Japon 2026 | Prompt Bites | PromptQuorum",
+        "new": "LLM local sur Xperia (2026) : le modèle selon la RAM"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Xperia 1 VIII (16 Go) et Xperia 1 VI (12 Go) : Phi-4 Q4, Rinna 3.6B. Xperia 5 V (8 Go) : modèles 3B. Xperia 10 VI (6 Go) : TinyLlama. Via MLC Chat.",
+        "new": "LLM local sur Xperia : la RAM des séries 1, 5 et 10, les fichiers de modèles adaptés à 6–16 Go et l\\'installation de PocketPal AI depuis Google Play."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Xperia ローカルLLM 日本 2026年版 | Prompt Bites | PromptQuorum",
+        "new": "XperiaでローカルLLM：RAM別の対応モデル【2026年】"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Xperia 1 VIII（16 GB RAM）とXperia 1 VI（12 GB）はMLC Chat経由でPhi-4 Q4とRinna 3.6Bを実行できます。Xperia 5 Vは軽量モデルに対応。Xperia 10 VIはTinyLlamaのみ。",
+        "new": "XperiaでローカルLLMを動かす方法。1・5・10シリーズのRAM容量、6〜16 GBに合うモデルファイル、Google PlayからのPocketPal AI導入手順を解説します。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLM local no Xperia Japão 2026 | Prompt Bites | PromptQuorum",
+        "new": "LLM local no Xperia (2026): que modelo cabe na sua RAM"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Xperia 1 VIII (16 GB) e Xperia 1 VI (12 GB) executam Phi-4 Q4 e Rinna 3.6B; Xperia 5 V (8 GB) roda modelos 3B; Xperia 10 VI (6 GB), apenas TinyLlama.",
+        "new": "LLM local no Xperia: a RAM das linhas 1, 5 e 10, quais arquivos de modelo servem de 6 a 16 GB e como configurar o PocketPal AI pelo Google Play."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLM local en Xperia Japón 2026 | Prompt Bites | PromptQuorum",
+        "new": "LLM local en Xperia (2026): qué modelo cabe en tu RAM"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "El Xperia 1 VIII (16 GB) y el Xperia 1 VI (12 GB) ejecutan Phi-4 Q4 y Rinna 3.6B; el Xperia 5 V (8 GB) corre modelos 3B; el 10 VI (6 GB), solo TinyLlama.",
+        "new": "LLM local en Xperia: la RAM de las series 1, 5 y 10, qué archivos de modelo convienen de 6 a 16 GB y cómo configurar PocketPal AI desde Google Play."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Xperia本地LLM日本2026 | Prompt Bites | PromptQuorum",
+        "new": "Xperia本地LLM（2026）：按内存选择可用模型"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "可以——Xperia 1 VIII（16 GB内存）和Xperia 1 VI（12 GB）可通过MLC Chat运行Phi-4 Q4和Rinna 3.6B。Xperia 5 V支持轻量模型。Xperia 10 VI仅限TinyLlama。",
+        "new": "在Xperia上运行本地LLM：1、5、10系列的内存容量，6至16 GB适合哪些模型文件，以及如何从Google Play安装并设置PocketPal AI。"
+      },
+      {
+        "field": "ar.title",
+        "old": "هل يمكنك تشغيل نموذج لغة محلي على هاتف ⁨Xperia⁩؟",
+        "new": "هل يستطيع هاتف Xperia تشغيل نموذج لغة محلي؟"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLM⁩ محلي على ⁨Xperia⁩ باليابان ⁨2026⁩ | ⁨PromptQuorum⁩",
+        "new": "نموذج لغة محلي على Xperia (2026): ما يناسب ذاكرتك"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨Xperia 1 VIII⁩ (⁨16 GB⁩) و⁨Xperia 1 VI⁩ (⁨12 GB⁩) يشغّلان ⁨Phi-4 Q4⁩ و⁨Rinna 3.6B⁩ عبر ⁨MLC Chat. Xperia 5 V⁩ (⁨8 GB⁩): نماذج ⁨3B. Xperia 10 VI⁩ (⁨6 GB⁩): ⁨TinyLlama⁩ فقط.",
+        "new": "تشغيل نموذج لغة محلي على Xperia: ذاكرة هواتف السلاسل 1 و5 و10، وملفات النماذج المناسبة من 6 إلى 16 GB، وإعداد PocketPal AI من Google Play."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Xperia 로컬 LLM 일본 2026 | Prompt Bites | PromptQuorum",
+        "new": "Xperia 로컬 LLM(2026): RAM별로 쓸 수 있는 모델"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Xperia 1 VIII (16 GB)와 Xperia 1 VI (12 GB)에서 MLC Chat으로 Phi-4 Q4와 Rinna 3.6B 실행 가능합니다. Xperia 5 V (8 GB)는 3B 모델, Xperia 10 VI (6 GB)는 TinyLlama만 지원합니다.",
+        "new": "Xperia에서 로컬 LLM 실행하기: 1·5·10 시리즈의 RAM 용량, 6~16 GB에 맞는 모델 파일, Google Play의 PocketPal AI 설정 방법을 안내합니다."
+      }
+    ],
+    "reason": "Full rewrite: verified Xperia specs, model sizes, setup steps, 9 locales",
+    "queries": [
+      "xperia ローカルLLM",
+      "local llm xperia"
+    ],
+    "baseline": {
+      "position": 7.05,
+      "impressions": 116,
+      "clicks": 5,
+      "ctr": 0.04310344827586207,
+      "period": "28 days to 2026-12-18 (ja)"
+    },
+    "deployedAt": null
   }
 ]
