@@ -536,6 +536,10 @@ a: 'A preview in Home Assistant Labs since 2026.12 that double-checks the wake w
         anchor: 'requirements',
       },
       {
+        label: 'Deutsch: Erkennung und Stimmen',
+        anchor: 'language-support',
+      },
+      {
         label: 'So gelingt der Einstieg',
         anchor: 'getting-started',
       },
@@ -707,6 +711,20 @@ Bezug: '[Nabu Casa](https://www.nabucasa.com/pricing/): 7,50 €/Monat oder 75 �
         note:
           'Die Qualität hängt von der Sprache ab; prüfen Sie daher vor dem Hardwarekauf die Sprachtabelle für jede Option.',
       },
+      languageSupport: {
+        id: 'language-support',
+        title: 'Deutsch im Detail: Erkennungsmodell, eingebaute Befehle, Stimmen',
+        content: [
+          '**Für Deutsch gibt es zwei lokale Erkennungswege: die Whisper-App, die dafür inzwischen ein anderes Modell wählt, und Speech-to-Phrase.** Stand 18. Dezember 2026, aus Dokumentation und Changelogs, nicht selbst gemessen.',
+        ],
+        items: [
+          '**Neues Erkennungsmodell.** Ab Version 3.8.0 wählt die [Whisper-App](https://github.com/home-assistant/apps/blob/master/whisper/CHANGELOG.md) für Deutsch bei den Voreinstellungen (model und stt_library auf auto) das Modell Fluid Speech Pro, eine Weiterentwicklung von Parakeet v3. Laut [Dokumentation](https://github.com/home-assistant/apps/blob/master/whisper/DOCS.md) braucht ein Befehl auf einem Raspberry Pi 5 etwa 0,35 Sekunden; der erste Start lädt rund 800 MB. Die oben genannten Whisper-Zeiten aus der Anleitung gelten für dieses Modell nicht.',
+          '**Speech-to-Phrase.** Deutsch steht in der [Sprachliste der App](https://github.com/home-assistant/apps/blob/master/speech_to_phrase/DOCS.md). Die Erkennung bleibt auf bekannte Befehle beschränkt.',
+          '**Eingebaute Befehle.** Das [Satzpaket 2026.12.1](https://pypi.org/project/home-assistant-intents/2026.12.1/), das Home Assistant 2026.12.2 nutzt, deckt für Deutsch 42 Arten von Aktionen ab, darunter Timer, Listen, Klima, Medien und Durchsagen.',
+          '**Stimmen.** Für Piper gibt es mehrere deutsche Stimmen, zum Beispiel Thorsten in den Qualitätsstufen low, medium und high ([Stimmenverzeichnis](https://huggingface.co/rhasspy/piper-voices/tree/main)).',
+          '**Schweiz.** Der Sprachprüfer auf der [Seite zur Voice Preview Edition](https://www.home-assistant.io/voice-pe/) zeigt für Deutsch (Deutschland) lokale Verarbeitung als unterstützt an, für Deutsch (Schweiz) dagegen als nicht unterstützt.',
+        ],
+      },
       gettingStarted: {
         id: 'getting-started',
         title: 'So gelingt der Einstieg',
@@ -875,6 +893,10 @@ a: 'Die Dokumentation veröffentlicht keine Genauigkeitsrangliste. Speech-to-Phr
 q: 'Was ist die Sprachsteuerung der nächsten Generation?',
 a: 'Eine Vorschau in Home Assistant Labs seit 2026.12, die das Wake Word mit einem größeren Modell auf Ihrer Hardware gegenprüft und Wake Word und Befehl in einem Zug erlaubt.',
 },
+          {
+            q: 'Funktioniert die lokale Sprachsteuerung auf Deutsch?',
+            a: 'Laut Dokumentation ja: Speech-to-Phrase unterstützt Deutsch, die Whisper-App wählt ab Version 3.8.0 standardmäßig Fluid Speech Pro, und Piper bietet deutsche Stimmen. Für die Spracheinstellung Deutsch (Schweiz) weist der Sprachprüfer keine lokale Verarbeitung aus.',
+          },
         ],
       },
       verdict: {
@@ -903,6 +925,11 @@ a: 'Eine Vorschau in Home Assistant Labs seit 2026.12, die das Wake Word mit ein
 '[LLM-Integration](https://www.home-assistant.io/integrations/llm/) — Werkzeugsets für Konversationsagenten.',
 '[Kritisches Sicherheitsupdate 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — betroffene Versionen und Fernzugriff.',
 '[Datenschutz bei Nabu Casa](https://www.nabucasa.com/privacy/) — Umgang mit Sprachdaten.',
+          '[Whisper-App: Dokumentation](https://github.com/home-assistant/apps/blob/master/whisper/DOCS.md) — Modellwahl je Sprache.',
+          '[Whisper-App: Changelog](https://github.com/home-assistant/apps/blob/master/whisper/CHANGELOG.md) — Modellwechsel in Version 3.8.0.',
+          '[Speech-to-Phrase-App](https://github.com/home-assistant/apps/blob/master/speech_to_phrase/DOCS.md) — unterstützte Sprachen.',
+          '[home-assistant-intents 2026.12.1](https://pypi.org/project/home-assistant-intents/2026.12.1/) — eingebaute Sätze je Sprache.',
+          '[Piper-Stimmenverzeichnis](https://huggingface.co/rhasspy/piper-voices/tree/main) — deutsche Stimmen.',
         ],
       },
       relatedReading: {
@@ -1906,6 +1933,10 @@ a: 'Un aperçu dans Home Assistant Labs depuis 2026.12 qui revérifie le mot d�
         anchor: 'requirements',
       },
       {
+        label: '日本語対応の現状',
+        anchor: 'language-support',
+      },
+      {
         label: '始め方',
         anchor: 'getting-started',
       },
@@ -2069,6 +2100,20 @@ anchor: 'home-assistant-link',
         ],
         note: '品質は言語によって異なるため、ハードウェアを買う前に各オプションの言語対応表を確認してください。',
       },
+      languageSupport: {
+        id: 'language-support',
+        title: '日本語対応の現状：音声認識・内蔵コマンド・読み上げ',
+        content: [
+          '**日本語はローカルの音声認識と読み上げの手段がありますが、内蔵コマンドは少なく、Speech-to-Phraseには対応していません。** 以下は2026年12月18日に確認した内容で、実機テストではありません。',
+        ],
+        items: [
+          '**音声認識。** [Whisperアプリのドキュメント](https://github.com/home-assistant/apps/blob/master/whisper/DOCS.md)によると、言語をja、モデルとライブラリをautoにすると、WhisperではなくSenseVoiceモデルが選ばれます。言語をautoにすると大幅に遅くなるため、jaの指定が推奨されています。',
+          '**Speech-to-Phrase。** [アプリの対応言語一覧](https://github.com/home-assistant/apps/blob/master/speech_to_phrase/DOCS.md)に日本語はありません。日本語をローカルで認識するにはWhisperアプリを選びます。',
+          '**内蔵コマンド。** Home Assistant 2026.12.2が使う[文章パッケージ2026.12.1](https://pypi.org/project/home-assistant-intents/2026.12.1/)では、日本語は4種類（オン、オフ、照明の設定、現在時刻）だけです。ドイツ語は42種類です。タイマーや天気などはこの内蔵コマンドに含まれないため、カスタム文章やLLMエージェントを検討してください。',
+          '**読み上げ。** Piperで日本語の音声を使うには、[アプリの設定](https://github.com/home-assistant/apps/blob/master/piper/DOCS.md)でenable_japaneseを有効にします。初回起動時に約350 MBを追加でダウンロードします。',
+          '**公式の言語チェッカー。** [Voice Preview Editionのページ](https://www.home-assistant.io/voice-pe/)の言語確認ツールには、確認した時点で日本語の項目がありません。購入前に、Assistのチャットと音声の両方で試してください。',
+        ],
+      },
       gettingStarted: {
         id: 'getting-started',
         title: '始め方',
@@ -2132,6 +2177,7 @@ items: [
 '**音声処理。** Assist向けの音声認識と読み上げを担うので、非力なマシンで実行せずに済みます。',
 '**その他の特典。** [料金ページ](https://www.nabucasa.com/pricing/)によれば、リモートアクセス、オフサイトバックアップ、AlexaとGoogle Homeでの音声操作、カメラと音楽配信の改善があります。',
 '**セキュリティ上の注意。** Nabu Casaは2026.12.1以前の[Linkのリモートアクセスを停止しました](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)。2026.12.2では再び利用できます。',
+'**円表示。** 2026年12月18日時点の[料金ページ](https://www.nabucasa.com/pricing/)で選べる通貨はUSD、CAD、EUR、GBPで、円建ての価格は掲載されていません。',
 ],
 note: '名称は[Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/)で変わりました。2026.11以前ではCloudの名称が表示される場合があります。',
 },
@@ -2222,6 +2268,10 @@ a: 'ドキュメントに精度の順位はありません。決まったコマ�
 q: '次世代音声とは何ですか？',
 a: '2026.12からHome Assistant Labsで試せるプレビュー機能です。自分のハードウェア上の大きなモデルでウェイクワードを再確認し、ウェイクワードと命令を続けて言えます。',
 },
+          {
+            q: 'Home Assistantの音声アシスタントは日本語で使えますか？',
+            a: 'Whisperアプリはjaに対してSenseVoiceモデルを選び、Piperはenable_japaneseを有効にすると日本語音声を使えます。ただし2026.12.2の内蔵コマンドはオン、オフ、照明の設定、現在時刻の4種類で、Speech-to-Phraseは日本語に対応していません。',
+          },
         ],
       },
       verdict: {
@@ -2250,6 +2300,10 @@ a: '2026.12からHome Assistant Labsで試せるプレビュー機能です。�
 '[LLM統合](https://www.home-assistant.io/integrations/llm/) — 会話エージェントのツールセット。',
 '[2026.12.2の重大なセキュリティ更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 対象バージョンとリモートアクセス。',
 '[Nabu Casaのプライバシー](https://www.nabucasa.com/privacy/) — 音声データの扱い。',
+          '[Whisperアプリのドキュメント](https://github.com/home-assistant/apps/blob/master/whisper/DOCS.md) — 言語ごとの認識モデルと設定。',
+          '[Speech-to-Phraseアプリのドキュメント](https://github.com/home-assistant/apps/blob/master/speech_to_phrase/DOCS.md) — 対応言語。',
+          '[home-assistant-intents 2026.12.1](https://pypi.org/project/home-assistant-intents/2026.12.1/) — 言語ごとの内蔵文章。',
+          '[Piperアプリのドキュメント](https://github.com/home-assistant/apps/blob/master/piper/DOCS.md) — 日本語音声のオプション。',
         ],
       },
       relatedReading: {
@@ -3664,6 +3718,10 @@ a: '自 2026.12 起在 Home Assistant Labs 提供的预览功能：用你硬件�
         anchor: 'requirements',
       },
       {
+        label: '한국어 지원 현황',
+        anchor: 'language-support',
+      },
+      {
         label: '시작하는 방법',
         anchor: 'getting-started',
       },
@@ -3827,6 +3885,20 @@ anchor: 'home-assistant-link',
         ],
         note: '품질은 언어마다 다르므로 하드웨어를 구입하기 전에 각 옵션의 언어 지원표를 확인하세요.',
       },
+      languageSupport: {
+        id: 'language-support',
+        title: '한국어 지원 현황: 음성 인식, 내장 문장, 음성 출력',
+        content: [
+          '**한국어는 로컬 음성 인식과 음성 출력 모델이 있지만, Speech-to-Phrase는 지원하지 않고 내장 명령 범위도 독일어보다 좁습니다.** 아래는 2026년 12월 18일에 확인한 내용이며 직접 테스트한 것은 아닙니다.',
+        ],
+        items: [
+          '**음성 인식.** [Whisper 앱 문서](https://github.com/home-assistant/apps/blob/master/whisper/DOCS.md)에 따르면 언어를 ko로 지정하고 모델과 라이브러리를 auto로 두면 Whisper 대신 SenseVoice 모델이 선택됩니다. 언어를 auto로 두면 훨씬 느려지므로 ko를 직접 지정하라고 안내합니다.',
+          '**Speech-to-Phrase.** [앱 문서의 언어 목록](https://github.com/home-assistant/apps/blob/master/speech_to_phrase/DOCS.md)에 한국어가 없습니다. 한국어로 로컬 인식을 하려면 Whisper 앱을 선택해야 합니다.',
+          '**내장 문장.** Home Assistant 2026.12.2가 사용하는 [문장 패키지 2026.12.1](https://pypi.org/project/home-assistant-intents/2026.12.1/)에서 한국어는 21종의 동작을 다룹니다(켜기·끄기, 조명, 온도, 날씨, 타이머, 장보기 목록 등). 독일어는 42종이며, 방송, 음량 조절, 타이머 시간 늘리기는 한국어 목록에 없습니다.',
+          '**음성 출력.** Piper에는 한국어 음성 ko_KR-kss-medium이 있습니다. [모델 카드](https://huggingface.co/rhasspy/piper-voices/blob/main/ko/ko_KR/kss/medium/MODEL_CARD)에 적힌 학습 데이터셋 라이선스는 CC BY-NC-SA 4.0(비영리)이므로 상업적 용도라면 먼저 확인하십시오.',
+          '**공식 평가.** [Voice Preview Edition 페이지](https://www.home-assistant.io/voice-pe/)의 언어 확인 도구는 한국어의 로컬 처리를 "지원하지 않음", Home Assistant Link 처리를 "지원"으로 표시합니다. 위의 SenseVoice 안내와 별개의 평가이므로 하드웨어를 사기 전에 채팅과 음성으로 직접 확인하십시오.',
+        ],
+      },
       gettingStarted: {
         id: 'getting-started',
         title: '시작하는 방법',
@@ -3982,6 +4054,10 @@ a: '문서는 정확도 순위를 공개하지 않습니다. 정해진 명령으
 q: '차세대 음성이란 무엇입니까?',
 a: '2026.12부터 Home Assistant Labs에서 제공하는 미리보기로, 내 하드웨어의 더 큰 모델로 호출어를 다시 확인하며 호출어와 명령을 한 번에 말할 수 있습니다.',
 },
+          {
+            q: '한국어 음성 명령을 로컬에서 쓸 수 있습니까?',
+            a: 'Whisper 앱은 ko에 SenseVoice 모델을 선택하고 Piper에는 한국어 음성이 있습니다. 다만 Speech-to-Phrase는 한국어를 지원하지 않으며, Voice Preview Edition 페이지는 한국어 로컬 처리를 지원하지 않음으로 평가합니다(2026년 12월 18일 확인).',
+          },
         ],
       },
       verdict: {
@@ -4010,6 +4086,11 @@ a: '2026.12부터 Home Assistant Labs에서 제공하는 미리보기로, 내 �
 '[LLM 통합](https://www.home-assistant.io/integrations/llm/) — 대화 에이전트 도구 세트.',
 '[2026.12.2 긴급 보안 업데이트](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 영향 버전과 원격 접속.',
 '[Nabu Casa 개인정보](https://www.nabucasa.com/privacy/) — 음성 데이터 처리.',
+          '[Whisper 앱 문서](https://github.com/home-assistant/apps/blob/master/whisper/DOCS.md) — 언어별 인식 모델과 설정.',
+          '[Speech-to-Phrase 앱 문서](https://github.com/home-assistant/apps/blob/master/speech_to_phrase/DOCS.md) — 지원 언어 목록.',
+          '[home-assistant-intents 2026.12.1](https://pypi.org/project/home-assistant-intents/2026.12.1/) — 언어별 내장 문장.',
+          '[Piper 앱 문서](https://github.com/home-assistant/apps/blob/master/piper/DOCS.md) — 음성 옵션.',
+          '[kss 모델 카드](https://huggingface.co/rhasspy/piper-voices/blob/main/ko/ko_KR/kss/medium/MODEL_CARD) — 한국어 음성의 데이터셋 라이선스.',
         ],
       },
       relatedReading: {
