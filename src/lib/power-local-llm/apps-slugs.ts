@@ -235,6 +235,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'diffusionbear':                           'diffusionbear',
   'phosphene':                               'phosphene',
   'llm-radar':                               'llm-radar',
+  'frigate': 'frigate',
   'gpt-researcher': 'gpt-researcher',
   'fish-speech': 'fish-speech',
   'mtplx':                                   'mtplx',
