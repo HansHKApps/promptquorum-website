@@ -107196,5 +107196,141 @@
       "t14": "2026-12-30",
       "t28": "2027-01-13"
     }
+  },
+  {
+    "id": "1533ad60-3023-4ebc-8b00-de03e79f2ed7",
+    "slug": "/power-local-llm/best-laptop-for-local-llm",
+    "date": "2026-12-18T07:09:42.250Z",
+    "fields": [
+      {
+        "field": "ja seoTitle",
+        "old": "ローカルLLM向けノートPCおすすめ2026：MacとThinkPad",
+        "new": "ローカルLLMノートPCおすすめ：Mac・ThinkPad"
+      },
+      {
+        "field": "ja metaDescription",
+        "old": "…必要なRAM・VRAM・unified memoryを購入スタイル別に比較します。",
+        "new": "…RAM・VRAM・unified memoryを購入スタイル別に比較。"
+      },
+      {
+        "field": "ko seoTitle",
+        "old": "로컬 LLM 노트북 추천 2026: MacBook부터 ThinkPad까지",
+        "new": "로컬 LLM 노트북 추천 2026: MacBook·ThinkPad"
+      }
+    ],
+    "reason": "Full refresh 2026-12-18: RTX Spark family, M6 MacBook Pro, FAQs (bandwidth ceiling, KV cache, MacBook Neo), lead + first bullet shortened for above-the-fold; ja/ko titles and ja description shortened to meet locale length budgets (not a ranking-driven rewrite). EN title/meta unchanged.",
+    "queries": [
+      "best laptop to run llm locally",
+      "local llm laptop",
+      "best computer to run local llm"
+    ],
+    "baseline": {
+      "position": 5.99,
+      "impressions": 9550,
+      "clicks": 131,
+      "ctr": 0.013717277486910994,
+      "period": "28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "38957417-f074-4487-8321-adeebe7544a5",
+    "slug": "/power-local-llm/llama-cpp-explained",
+    "date": "2026-12-18T08:26:18.484Z",
+    "fields": [
+      {
+        "field": "ja.seoTitle",
+        "old": "llama.cpp とは？導入手順と最初のコマンド",
+        "new": "llama.cpp とは？使い方と導入手順・最初のコマンド"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "llama.cppはLLMをローカルで動かす無料のC/C++エンジン（MIT）。ワンライナーで導入し、llama cli -hf で対話、llama serve でAPIサーバーを起動できます。",
+        "new": "llama.cppはLLMをローカルで動かす無料のC/C++エンジン（MIT）。使い方は、ワンライナーで導入し、llama cli -hfで対話、llama serveでAPIサーバーを起動します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "llama.cpp是什么？安装方法与第一条运行命令",
+        "new": "llama.cpp是什么？下载安装方法与第一条运行命令"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "llama.cpp是在本地运行LLM的免费C/C++引擎（MIT）。一条命令安装，再用llama cli -hf对话，或用llama serve启动API服务器。",
+        "new": "llama.cpp是在本地运行LLM的免费C/C++引擎（MIT）。下载并一条命令安装，再用llama cli -hf对话，或用llama serve启动API服务器。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "llama.cpp란? 설치 방법과 첫 실행 명령어 정리",
+        "new": "llama.cpp란? 사용법과 설치 방법, 첫 실행 명령어"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "llama.cpp는 LLM을 로컬에서 실행하는 무료 C/C++ 엔진(MIT)입니다. 한 줄 명령으로 설치하고 llama cli -hf로 대화하거나 llama serve로 서버를 시작합니다.",
+        "new": "llama.cpp 사용법: LLM을 로컬에서 실행하는 무료 C/C++ 엔진(MIT). 윈도우·맥·리눅스에 한 줄로 설치하고 llama cli -hf로 대화합니다."
+      }
+    ],
+    "reason": "Full refresh: ja/zh/ko title and meta adapted to GSC queries (usage, download, Windows install)",
+    "queries": [
+      "llama.cpp 使い方",
+      "llama.cpp是什么",
+      "llama.cpp 下载",
+      "llama.cpp 사용법",
+      "llama.cpp 윈도우 설치"
+    ],
+    "baseline": {
+      "position": 6,
+      "impressions": 4504,
+      "clicks": 72,
+      "ctr": 0.015985790408525755,
+      "period": "ja+zh+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a3b8a031-5f7b-4a41-ac43-23e8c06523ad",
+    "slug": "/local-llms/best-local-llms-for-creative-writing",
+    "date": "2026-12-18T08:27:35.445Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Best local LLMs for creative writing and poetry in 2026: Gemma 4 31B and Qwen3.8-27B on 24 GB, plus picks for 8, 12, 16 and 48 GB with Ollama tags.",
+        "new": "Best local AI models for creative writing in 2026: Gemma 4 31B and Qwen3.8-27B on 24 GB, picks for 8 to 48 GB, Ollama tags, editing and non-English tips."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "創作向けローカルLLM 2026年版: VRAM別おすすめ",
+        "new": "小説・創作向けローカルLLM 2026: VRAM別おすすめ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年の創作・小説・詩向けローカルLLMを紹介。24 GBなら Gemma 4 31B と Qwen3.8-27B、8・12・16・48 GB向けの候補とOllamaタグもまとめました。",
+        "new": "2026年の小説・創作向けローカルLLMを紹介。24 GBはGemma 4 31BとQwen3.8-27B、8〜48 GBの候補、Ollamaタグ、日本語で書くコツもまとめました。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "창작 글쓰기 로컬 LLM 2026: VRAM별 추천",
+        "new": "소설 쓰기 로컬 AI·LLM 추천 2026: VRAM별"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 창작 글쓰기, 소설, 시에 맞는 로컬 LLM 추천. 24 GB는 Gemma 4 31B와 Qwen3.8-27B, 8·12·16·48 GB 구간 추천과 Ollama 태그를 정리했습니다.",
+        "new": "2026년 소설·창작 글쓰기용 로컬 AI·LLM 추천. 24 GB는 Gemma 4 31B와 Qwen3.8-27B, 8~48 GB 구간, Ollama 태그, 한국어 글쓰기 팁을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: en meta, ja/ko title and meta adapted to GSC queries",
+    "queries": [
+      "小説 ローカルllm",
+      "創作 ローカルllm",
+      "소설 쓰기 로컬 llm",
+      "local llm creative writing"
+    ],
+    "baseline": {
+      "position": 7.9,
+      "impressions": 7077,
+      "clicks": 199,
+      "ctr": 0.02811925957326551,
+      "period": "en+ja+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
