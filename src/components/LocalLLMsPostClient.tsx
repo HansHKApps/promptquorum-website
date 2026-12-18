@@ -2,6 +2,7 @@
 
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
+import { withCodeSpans } from '@/lib/withCodeSpans'
 import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
 import { videosFor } from '@/lib/videos/registry'
 import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
@@ -280,8 +281,10 @@ const SPONSORED_HOSTS = ['orangehardwares.com']
 function renderInlineLinksNoBold(
   text: string,
   lang: Language = 'en',
-  slug = ''
-) {
+  slug = '',
+  codeDone = false
+): React.ReactNode {
+  if (!codeDone && /`[^`\n]+`/.test(text)) return withCodeSpans(text, (s) => renderInlineLinksNoBold(s, lang, slug, true))
   const parts = text.split(/(\[[^\]]+\]\([^\)]+\)|\[[^\]]+\])/g)
   return parts.map((part, i) => {
     // Handle markdown links: [text](url)

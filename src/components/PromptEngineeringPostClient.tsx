@@ -2,6 +2,7 @@
 
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AskHansBannerSlot, AskHansBannerPanels } from '@/components/ask-hans-banner/AskHansBanner'
+import { withCodeSpans } from '@/lib/withCodeSpans'
 import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { promoMidArticleIndex } from '@/lib/promo/config'
@@ -703,7 +704,8 @@ function renderInlineLinks(text: string, lang: Language = 'en') {
   return renderInlineLinksNoBold(text, lang)
 }
 
-function renderInlineLinksNoBold(text: string, lang: Language = 'en') {
+function renderInlineLinksNoBold(text: string, lang: Language = 'en', codeDone = false): React.ReactNode {
+  if (!codeDone && /`[^`\n]+`/.test(text)) return withCodeSpans(text, (s) => renderInlineLinksNoBold(s, lang, true))
   // Split on both markdown links [text](url) and bracketed labels [text]
   const parts = text.split(/(\[[^\]]+\]\([^\)]+\)|\[[^\]]+\])/g)
   return parts.map((part, i) => {

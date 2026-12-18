@@ -254,6 +254,7 @@ function localizeHref(url: string, lang: Language): string {
 
 function mdLinksToHtml(text: string, lang: Language): string {
   return text
+    .replace(/`([^`\n]+)`/g, (_m, code: string) => `<code class="bg-gray-100 text-text-primary px-1 py-0.5 rounded text-sm font-mono break-all">${code.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</code>`)
     .replace(
       /\[([^\]]+)\]\(([^)]+)\)/g,
       (_match, label: string, url: string) => `<a href="${localizeHref(url, lang)}" class="text-primary hover:underline">${label}</a>`
