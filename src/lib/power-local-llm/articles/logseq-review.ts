@@ -1,9 +1,10 @@
 // Logseq Review: open-source, local-first outliner with an optional MCP server for AI tools
 // Slug: logseq-review
 // Companion to: logseq-copilot-review (a third-party AI plugin, NOT Logseq itself), obsidian-logseq-ai-plugins, siyuan-review, blinko-review
-// Sources: github.com/logseq/logseq (README, Releases 2.0.2 of 2026-10-07, licence AGPL-3.0), logseq.com and its privacy policy
-// (last updated 2023-07-28, read from the site's page script), github.com/logseq/docs db-version.md, the App Store listing id1601013908
-// (iTunes lookup API), all checked 2026-10-24 — no hands-on testing. Sync prices are the Open Collective tiers quoted in the docs (USD), never converted.
+// Sources: github.com/logseq/logseq (README, Releases 2.0.2 to 2.0.4, latest 2.0.4 of 2026-12-04, licence AGPL-3.0), logseq.com and its
+// privacy policy (last updated 2023-07-28, read from the site's page script), github.com/logseq/docs db-version.md, github.com/logseq/og,
+// the App Store listing id1601013908 (iTunes lookup API), all checked 2026-12-18 — no hands-on testing. Sync prices are the Open Collective
+// tiers quoted in the docs (USD), never converted.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -425,10 +426,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/logseq-review-hero-de.webp',
-    title: 'Logseq-Test: Wissensmanagement mit lokalen Notizen',
-    seoTitle: 'Logseq-Test: Wissensmanagement, Vorteile, lokale Notizen',
+    title: 'Logseq-Rezension: Vorteile fürs Wissensmanagement',
+    seoTitle: 'Logseq-Rezension: Vorteile fürs Wissensmanagement',
     intro: 'Logseq ist ein quelloffener Outliner und Wissensspeicher von [Logseq, Inc.](https://logseq.com), der Ihre Notizen auf Ihrem eigenen Gerät hält. Die App enthält kein eigenes KI-Modell; die aktuelle Beta der Datenbankversion ergänzt einen optionalen MCP-Server, über den ein externer KI-Client einen Graphen lesen und bearbeiten kann. Diese Rezension stützt sich auf die Website des Projekts, das GitHub-Repository, die Dokumentation und die Datenschutzerklärung, geprüft am 18. Dezember 2026; PromptQuorum hat die App nicht selbst getestet. Das KI-Plugin [logseq-copilot](/de/power-local-llm/logseq-copilot-review) ist ein eigenständiges Drittprojekt und nicht Logseq selbst.',
-    metaDescription: 'Logseq im Test: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam.',
+    metaDescription: 'Logseq-Rezension: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam.',
     twitterDescription: 'Logseq-Rezension: lokale, quelloffene Notizen ohne eingebaute KI, aber mit optionalem MCP-Server. Was die Quellen bestätigen und was nicht.',
     audience: 'Notizen-Schreibende, die wissen möchten, ob Logseq Daten auf dem Gerät belässt, wie sich KI-Werkzeuge anbinden lassen und was die Quellen offenlassen.',
     readTime: '6 Min. Lesezeit',
@@ -1097,16 +1098,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/logseq-review-hero-fr.webp',
-    title: 'Test de Logseq : outliner open source et notes locales',
-    seoTitle: 'Test de Logseq : notes locales et serveur MCP local',
+    title: 'Logseq : présentation de l’outliner open source à notes locales',
+    seoTitle: 'Logseq : présentation de l’outliner open source local',
     intro: 'Logseq est un outliner et une base de connaissances open source de [Logseq, Inc.](https://logseq.com) qui garde vos notes sur votre propre appareil. L’application n’embarque aucun modèle d’IA ; la bêta actuelle de la version à base de données ajoute un serveur MCP optionnel qui permet à un client d’IA externe de lire et de modifier un graphe. Ce test s’appuie sur le site du projet, son dépôt GitHub, sa documentation et sa politique de confidentialité, consultés le 18 décembre 2026 ; PromptQuorum n’a pas testé l’application en pratique. Le plugin d’IA [logseq-copilot](/fr/power-local-llm/logseq-copilot-review) est un projet tiers distinct, et non Logseq lui-même.',
-    metaDescription: 'Test de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites.',
-    twitterDescription: 'Test de Logseq : notes locales et open source sans IA intégrée, mais avec un serveur MCP optionnel. Ce que les sources confirment ou non.',
+    metaDescription: 'Présentation de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites.',
+    twitterDescription: 'Présentation de Logseq : notes locales et open source sans IA intégrée, mais avec un serveur MCP optionnel. Ce que les sources confirment ou non.',
     audience: 'Les personnes qui prennent des notes et veulent savoir si Logseq garde les données sur l’appareil, comment y brancher des outils d’IA et ce que les sources laissent sans réponse.',
     readTime: '6 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'test Logseq',
+    primaryTerm: 'présentation Logseq',
     targetKeywords: [
       'test logseq',
       'logseq ia',
@@ -1415,7 +1416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test de logseq-copilot](/fr/power-local-llm/logseq-copilot-review) — le plugin d’IA tiers pour Logseq, analysé séparément.',
+          '[Présentation de logseq-copilot](/fr/power-local-llm/logseq-copilot-review) — le plugin d’IA tiers pour Logseq, analysé séparément.',
           '[Plugins d’IA pour Obsidian et Logseq : comparatif](/fr/power-local-llm/obsidian-logseq-ai-plugins) — les options de plugins d’IA pour les deux applications de notes.',
           '[LLM local avec Logseq et Joplin](/fr/power-local-llm/local-llm-with-logseq-and-joplin) — faire tourner des modèles locaux avec ces applications de notes.',
           '[Outils locaux de connaissance et de recherche : comparatif](/fr/power-local-llm/local-llm-knowledge-retrieval-compared) — le comparatif de catégorie pour les intégrations de notes.',
@@ -1684,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           {
-            q: 'Logseq Sync と Publish の server は self host（セルフホスト）できますか？',
+            q: 'Logseq SyncとPublishはセルフホストできますか？',
             a: 'ドキュメントによれば可能です。Settings、AdvancedでSyncサーバーURLまたはPublishサーバーURLを設定します。Publishをセルフホストするには、Cloudflareのアカウントも必要です。',
           },
           {
@@ -2771,10 +2772,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/logseq-review-hero-ko.webp',
-    title: 'Logseq 후기: 로컬 노트, 동기화, 로컬 MCP 서버',
-    seoTitle: 'Logseq 후기: 로컬 노트, 동기화, 로컬 MCP 서버',
+    title: 'Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버',
+    seoTitle: 'Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버',
     intro: 'Logseq는 [Logseq, Inc.](https://logseq.com)가 만든 오픈소스 아웃라이너 겸 지식 베이스로, 노트를 사용자의 기기에 보관합니다. 앱 자체에는 AI 모델이 없으며, 현재의 데이터베이스 버전 베타에는 외부 AI 클라이언트가 그래프를 읽고 편집할 수 있는 선택형 MCP 서버가 추가되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 프로젝트 웹사이트, GitHub 저장소, 문서, 개인정보 처리방침을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다. AI 플러그인 [logseq-copilot](/ko/power-local-llm/logseq-copilot-review)은 별도의 서드파티 프로젝트이며 Logseq 자체가 아닙니다.',
-    metaDescription: 'Logseq 후기: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다.',
+    metaDescription: 'Logseq 리뷰: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다.',
     twitterDescription: 'Logseq 리뷰: AI가 내장되지 않은 로컬 우선 오픈소스 노트와 선택형 MCP 서버. 출처로 확인된 것과 확인되지 않은 것.',
     audience: 'Logseq가 데이터를 기기에 두는지, AI 도구를 어떻게 연결할 수 있는지, 출처가 무엇을 확인하지 못했는지 알고 싶은 노트 사용자를 위한 글입니다.',
     readTime: '6분 읽기',

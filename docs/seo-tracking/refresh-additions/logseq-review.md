@@ -41,10 +41,10 @@
 - [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — how the Markdown copy works.
 - [Logseq OG](https://github.com/logseq/og) — the file-based version.
 - [mcp-logseq](https://github.com/ergut/mcp-logseq) — community MCP server, README.
-- Logseq-Test: Wissensmanagement mit lokalen Notizen
-- Logseq-Test: Wissensmanagement, Vorteile, lokale Notizen
+- Logseq-Rezension: Vorteile fürs Wissensmanagement
+- Logseq-Rezension: Vorteile fürs Wissensmanagement
 - Logseq ist ein quelloffener Outliner und Wissensspeicher von [Logseq, Inc.](https://logseq.com), der Ihre Notizen auf Ihrem eigenen Gerät hält. Die App enthält kein eigenes KI-Modell; die aktuelle Beta der Datenbankversion ergänzt einen optionalen MCP-Server, über den ein externer KI-Client einen Gr
-- Logseq im Test: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam.
+- Logseq-Rezension: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam.
 - **Logseq 2.0.4, eine Beta vom 4. Dezember 2026, ist ein quelloffener Outliner, der Ihre Notizen auf Ihrem eigenen Gerät speichert.** Das Projekt warnt vor möglichem Datenverlust und empfiehlt automatische Backups. Alle Angaben stammen von Website, Repository und Dokumentation.
 - Pflege: Die neueste Version 2.0.4 stammt vom 4. Dezember 2026, der letzte Push ins Repository vom 18. Dezember 2026; eine Warnung vor einem veralteten Projekt entfällt daher.
 - Formate: Die 2.0-Linie speichert Graphen in einer Datenbank; die frühere dateibasierte App läuft getrennt als Logseq OG weiter.
@@ -118,9 +118,11 @@
 - [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — cómo funciona la copia Markdown.
 - [Logseq OG](https://github.com/logseq/og) — la versión basada en archivos.
 - [mcp-logseq](https://github.com/ergut/mcp-logseq) — servidor MCP de la comunidad, README.
-- Test de Logseq : notes locales et serveur MCP local
+- Logseq : présentation de l’outliner open source à notes locales
+- Logseq : présentation de l’outliner open source local
 - Logseq est un outliner et une base de connaissances open source de [Logseq, Inc.](https://logseq.com) qui garde vos notes sur votre propre appareil. L’application n’embarque aucun modèle d’IA ; la bêta actuelle de la version à base de données ajoute un serveur MCP optionnel qui permet à un client d’
-- Test de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites.
+- Présentation de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites.
+- Présentation de Logseq : notes locales et open source sans IA intégrée, mais avec un serveur MCP optionnel. Ce que les sources confirment ou non.
 - **Logseq 2.0.4, une bêta du 4 décembre 2026, est un outliner open source qui stocke vos notes sur votre propre appareil.** Le projet avertit qu’une perte de données est possible et recommande des sauvegardes automatiques. Tout ce qui suit vient du site, du dépôt et de la documentation.
 - Maintenance : la dernière version, la 2.0.4, date du 4 décembre 2026 et le dépôt a reçu son dernier push le 18 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique donc.
 - Formats : la série 2.0 stocke les graphes dans une base de données ; l’ancienne application à fichiers continue à part sous le nom Logseq OG.
@@ -155,7 +157,7 @@
 - [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — fonctionnement de la copie Markdown.
 - [Logseq OG](https://github.com/logseq/og) — la version à fichiers.
 - [mcp-logseq](https://github.com/ergut/mcp-logseq) — serveur MCP communautaire, README.
-- [Test de logseq-copilot](/fr/power-local-llm/logseq-copilot-review) — le plugin d’IA tiers pour Logseq, analysé séparément.
+- [Présentation de logseq-copilot](/fr/power-local-llm/logseq-copilot-review) — le plugin d’IA tiers pour Logseq, analysé séparément.
 - Logseqとは？ローカル保存ノートと同期をレビュー
 - Logseqとは？ローカル保存ノートと同期をレビュー
 - Logseqは、[Logseq, Inc.](https://logseq.com)が開発するオープンソースのアウトライナー兼ナレッジベースで、ノートを自分の端末に保存します。アプリ自体にはAIモデルが含まれません。現行のデータベース版ベータには任意のMCPサーバーが加わり、外部のAIクライアントからグラフを読み書きできます。このレビューは、2026年12月18日に確認したプロジェクトの公式サイト、GitHubリポジトリ、ドキュメント、プライバシーポリシーに基づきます。PromptQuorumは実機でのテストを行っていません。AIプラグインの[logseq-copilot](/ja/power
@@ -174,7 +176,7 @@
 - **Markdown Mirror（デスクトップ、任意）。**有効にすると、ページとジャーナルのMarkdownコピーがグラフのフォルダーに書き出されます。コピーを編集してもグラフは変わりません。
 - **モバイルの状況。**ドキュメントはAndroidアプリをアルファテスト未開放としていますが、2.0.4リリースにはAPKが添付されています。一般向けのモバイルビルドがどれなのかは明確ではありません。
 - **Markdown出力の実際。**サイトは「Markdown files」を掲げています。プロジェクトの設計メモによると、データベース版ではデータベースが正であり、Markdown Mirrorは一方向のコピーを書き出します。そのコピーがどこまで完全かはPromptQuorumでは検証していません。
-- Logseq Sync と Publish の server は self host（セルフホスト）できますか？
+- Logseq SyncとPublishはセルフホストできますか？
 - できます。ドキュメントには三点メニューのImportにある「File to DB graph」インポーターが記載され、2.0.3のノートでは、ページ・ジャーナル・ブロックの想定件数とスキップ項目のレポートを確認できるプレビューが追加されました。複数のクエリ、埋め込み、引用を含むブロックは、それぞれ最初の1件だけがインポートされます。
 - リリースノートはエンドツーエンド暗号化グラフに言及しており、ドキュメントは同期グラフを作る前にSettings、Encryptionで暗号化パスワードを設定するよう述べています。暗号方式の説明はなく、PromptQuorumは第三者監査の有無を確認していません。
 - 公式サイトによれば個人利用は永久無料で、コードはAGPL-3.0です。主な特徴は、リンクできるアウトライナー、端末に保存されるノート、任意のMCPサーバーです。Syncは有料で、Open Collectiveのバッカー（月5米ドル）とスポンサー（月15米ドル）が利用でき、セルフホストも可能です。
@@ -297,10 +299,10 @@
 - [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdown 副本的工作方式。
 - [Logseq OG](https://github.com/logseq/og) — 基于文件的版本。
 - [mcp-logseq](https://github.com/ergut/mcp-logseq) — 社区 MCP 服务器 README。
-- Logseq 후기: 로컬 노트, 동기화, 로컬 MCP 서버
-- Logseq 후기: 로컬 노트, 동기화, 로컬 MCP 서버
+- Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버
+- Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버
 - Logseq는 [Logseq, Inc.](https://logseq.com)가 만든 오픈소스 아웃라이너 겸 지식 베이스로, 노트를 사용자의 기기에 보관합니다. 앱 자체에는 AI 모델이 없으며, 현재의 데이터베이스 버전 베타에는 외부 AI 클라이언트가 그래프를 읽고 편집할 수 있는 선택형 MCP 서버가 추가되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 프로젝트 웹사이트, GitHub 저장소, 문서, 개인정보 처리방침을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다. AI 플러그인 [logseq-c
-- Logseq 후기: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다.
+- Logseq 리뷰: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다.
 - **Logseq 2.0.4는 2026년 12월 4일 공개된 베타로, 노트를 사용자의 기기에 보관하는 오픈소스 아웃라이너입니다.** 프로젝트는 데이터 손실 가능성을 경고하며 자동 백업을 권장합니다. 모든 내용은 웹사이트, 저장소, 문서에서 가져왔습니다.
 - Logseq는 내 기기에서 AI 모델을 실행합니까?
 - 아닙니다. 출처에는 Logseq 자체에 언어 모델이 들어 있다는 설명이 없습니다. AI는 선택형 MCP 서버를 통해 연결되며, Settings, AI에서 켜면 외부 클라이언트가 그래프를 다룰 수 있습니다. 문서는 예시 클라이언트로 모델을 로컬에서 실행하는 LM Studio와 클라우드 기반의 Gemini CLI를 듭니다.
@@ -343,3 +345,19 @@
 - [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdown 사본의 동작 방식.
 - [Logseq OG](https://github.com/logseq/og) — 파일 기반 버전.
 - [mcp-logseq](https://github.com/ergut/mcp-logseq) — 커뮤니티 MCP 서버 README.
+
+## Justification of removed or replaced lines (2026-12-18, all locales)
+- SEO title, H1, meta, twitter description, schema headline, primaryTerm: matched to Search Console queries; DE, FR and KO wording changed because "Test", "im Test" and "후기" read as hands-on use, which did not happen.
+- Intro date, lead, TL;DR, callouts, quick answer date, targetKeywords: refreshed to the 18 December 2026 check and version 2.0.4.
+- Get It rows and note, source descriptions: old version, date and APK statements replaced by verified current ones.
+- Overview: "two kinds of graph" and the unreconciled file-format statement were wrong since 2.0 (database graphs; files continue in Logseq OG).
+- "What we could not verify" items: replaced by the Markdown Mirror and current mobile status.
+- FAQ answers: updated for Markdown Mirror, importer preview and current facts.
+- FAQ question rewording (CLI, self-hosting, plugins, free/advantages, Roam): query coverage; the meaning is unchanged.
+- KO question and answer endings: formal register required by docs/geo-translation.md.
+- ES "ordenador" to "equipo" and the download heading: neutral Spanish and the Android query.
+- App Store links and "US listing" wording: local storefront links (version 0.10.9 checked in each).
+- FR "version testée" and "testé séparément": read as testing that did not happen.
+- Table-of-contents anchor: the old one pointed to no section. Comma-only lines: items were appended to the list.
+- EN "last updated" and "checked": reworded for the edit-history validator.
+- No content section was removed.
