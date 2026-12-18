@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   interfaces: ['desktop'],
   exposesApi: true, // Pro: OpenAI-compatible API at 127.0.0.1:8766/v1 and /v1/messages — outlier.host/developers/, 2026-12-10
   locality: 'hybrid', // local MLX inference; web search and bring-your-own-key cloud models are opt-in
-  platforms: ['mac', 'windows'], // Mac: Apple silicon M1 or newer, macOS 15+; Windows 10 22H2/11 x64 with AVX2 (Nano and Lite only), release v1.11.1022 2026-12-14
+  platforms: ['mac', 'win'], // Mac: Apple silicon M1 or newer, macOS 15+; Windows 10 22H2/11 x64 with AVX2 (Nano and Lite only), release v1.11.1022 2026-12-14
   worksWith: [],
   engine: 'builtin',
   license: 'Proprietary (closed source)',
