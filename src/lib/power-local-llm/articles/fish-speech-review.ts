@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Fish Speech评测：本地语音克隆与文字转语音",
     "seoTitle": "Fish Speech评测：本地部署文字转语音与语音克隆",
     "intro": "Fish Speech是支持语音克隆的文字转语音项目，模型可以在你自己的GPU上运行。本文介绍硬件需求、许可证范围、与托管服务Fish Audio的区别以及替代工具。",
-    "metaDescription": "Fish Speech可在自有GPU上生成语音、克隆声音。本文介绍所需显存、许可证对商业使用的限制以及可替代的工具。",
+    "metaDescription": "Fish Speech可在自有GPU上生成语音、克隆声音。本文介绍S2-Pro与Drama 3所需的显存、许可证对商业使用的限制、与云服务fish.audio的区别以及可替代的工具。",
     "twitterDescription": "Fish Speech评测：本地语音克隆、硬件需求与许可证限制。已核对来源，未亲自实测。",
     "audience": "拥有NVIDIA显卡、想在自己硬件上生成语音的开发者和爱好者。",
     "readTime": "阅读约5分钟",

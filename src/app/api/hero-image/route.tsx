@@ -27,6 +27,8 @@ const MAX_CJK_CHARS_PER_LINE = 20
 type HeroSpec = {
   lang: string
   title: string
+  // Optional forced line breaks for the headline (LTR only), e.g. CJK titles that would split a word.
+  titleLines?: string[]
   subtitle?: string
   // Preferred: up to 3 hand-written lines, ~7 words each (~30 words total
   // with the title). Anything over the per-line budget is dropped.
@@ -121,7 +123,8 @@ export async function POST(request: Request) {
     return new Response('Rejected: title is required.', { status: 400 })
   }
 
-  const title = stripMarkdown(spec.title)
+  // A newline in the title is kept as a forced line break (CJK headlines that would split a word).
+  const title = spec.title.split('\n').map(stripMarkdown).join('\n')
   const lines = punchLines(spec)
   const showFormula = !!spec.callout && !spec.bullets?.length
   const fontSize = titleSize(title, spec.lang)
@@ -175,16 +178,18 @@ export async function POST(request: Request) {
             style={{
               display: 'flex',
               ...(isRtl ? { flexDirection: 'row-reverse' as const, flexWrap: 'wrap' as const, columnGap: '0.28em' } : {}),
+              ...(!isRtl && spec.titleLines?.length ? { flexDirection: 'column' as const } : {}),
               fontSize: `${fontSize}px`,
               fontWeight: 800,
               lineHeight: 1.08,
               letterSpacing: isRtl ? 'normal' : '-0.02em',
               textAlign,
               textShadow: '0 4px 24px rgba(0,0,0,0.35)',
+              ...(title.includes('\n') ? { whiteSpace: 'pre-wrap' as const } : {}),
             }}
           >
             {/* RTL: Satori picks the paragraph direction from the first strong char, so a title starting with a Latin brand name (e.g. "DeepSeek V4 مقابل …") renders with reversed word order. Word-per-flex-item + row-reverse (same trick as the highlight lines) keeps logical order; join Latin multi-word names with NBSP in the caller. */}
-            {isRtl ? renderRtlRuns(title, fontSize) : title}
+            {isRtl ? renderRtlRuns(title, fontSize) : spec.titleLines?.length ? spec.titleLines.map((l) => <div key={l} style={{ display: 'flex' }}>{l}</div>) : title}
           </div>
 
           {showFormula && (

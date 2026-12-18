@@ -51,38 +51,38 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "home-assistant-assist-review",
-        "title": "Home Assistant Assist Review: Local Voice Control and LLM Agents",
-        "url": "/power-local-llm/home-assistant-assist-review",
+        "slug": "deepseek-r1-vs-distills-explained-2026",
+        "title": "DeepSeek-R1 vs Distills 2026: What You Actually Lose",
+        "url": "/power-local-llm/deepseek-r1-vs-distills-explained-2026",
         "dateModified": "2026-12-18",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "home-generative-agent-review",
-        "title": "Home Generative Agent Review: AI Agent for Home Assistant",
-        "url": "/power-local-llm/home-generative-agent-review",
+        "slug": "docsgpt-review",
+        "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
+        "url": "/power-local-llm/docsgpt-review",
         "dateModified": "2026-12-18",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "llama-cpp-explained",
-        "title": "llama.cpp: What It Is, How to Install, First Command",
-        "url": "/power-local-llm/llama-cpp-explained",
+        "slug": "frigate-review",
+        "title": "Frigate Review: Local NVR with AI Object Detection",
+        "url": "/power-local-llm/frigate-review",
         "dateModified": "2026-12-18",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "llm-vision-review",
-        "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
-        "url": "/power-local-llm/llm-vision-review",
+        "slug": "gpt-researcher-review",
+        "title": "GPT Researcher Review: Research Reports with a Local LLM",
+        "url": "/power-local-llm/gpt-researcher-review",
         "dateModified": "2026-12-18",
         "tier": "about"
       }
     ],
-    "totalCount": 424,
+    "totalCount": 427,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 119,
+    "totalCount": 120,
     "capped": true
   },
   "LocalAI": {
@@ -901,6 +901,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localmind-review",
+        "title": "LocalMind Review: Free Chat App for On-Device and Self-Hosted Models",
+        "url": "/power-local-llm/localmind-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-mac",
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
         "url": "/power-local-llm/best-local-llm-apps-mac",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/best-ai-coding-tools-comparison-2026",
         "dateModified": "2026-12-15",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
-        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
-        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
-        "dateModified": "2026-12-15",
-        "tier": "about"
       }
     ],
-    "totalCount": 209,
+    "totalCount": 210,
     "capped": true
   },
   "Atomic Chat": {
@@ -1549,6 +1549,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localmind-review",
+        "title": "LocalMind Review: Free Chat App for On-Device and Self-Hosted Models",
+        "url": "/power-local-llm/localmind-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "sidekick-review",
         "title": "Sidekick Review: A Free, Native macOS Local AI Chat App",
         "url": "/power-local-llm/sidekick-review",
@@ -1568,14 +1576,6 @@
         "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
         "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
         "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ekorbia-review",
-        "title": "Ekorbia Review: Free Open-Source Local AI Desktop App",
-        "url": "/power-local-llm/ekorbia-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -4420,7 +4420,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 44,
     "capped": true
   },
   "CrewAI": {
@@ -7338,7 +7338,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 37,
+    "totalCount": 38,
     "capped": true
   },
   "ComfyUI": {
@@ -12719,6 +12719,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gpt-researcher-review",
+        "title": "GPT Researcher Review: Research Reports with a Local LLM",
+        "url": "/power-local-llm/gpt-researcher-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "localmind-review",
+        "title": "LocalMind Review: Free Chat App for On-Device and Self-Hosted Models",
+        "url": "/power-local-llm/localmind-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "msty-review",
         "title": "Msty Review: Local + Cloud Chat in One Desktop App",
         "url": "/power-local-llm/msty-review",
@@ -12740,25 +12756,9 @@
         "url": "/power-local-llm/onyx-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "off-grid-ai-review",
-        "title": "Off Grid AI Review: Local AI for iOS, Android, macOS, Windows and Linux",
-        "url": "/power-local-llm/off-grid-ai-review",
-        "dateModified": "2026-12-04",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "blorple-review",
-        "title": "Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android",
-        "url": "/power-local-llm/blorple-review",
-        "dateModified": "2026-12-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 13,
     "capped": true
   },
   "Linkwarden": {
@@ -14656,6 +14656,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "docsgpt-review",
+        "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
+        "url": "/power-local-llm/docsgpt-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "corporate-rag-local-llms",
         "title": "Corporate RAG With Local LLMs: Document Q&A for Organizations",
@@ -14678,17 +14686,9 @@
         "url": "/power-local-llm/maxkb-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "txtai-embedded-vector-database-review",
-        "title": "txtai Review: The Embedded Vector Database That Skips the Server",
-        "url": "/power-local-llm/txtai-embedded-vector-database-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Mission Control": {
@@ -15031,6 +15031,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localmind-review",
+        "title": "LocalMind Review: Free Chat App for On-Device and Self-Hosted Models",
+        "url": "/power-local-llm/localmind-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "marker-review",
         "title": "Marker Review: PDF-to-Markdown Converter with OCR and Table Extraction",
         "url": "/power-local-llm/marker-review",
@@ -15055,17 +15063,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "phantasm-review",
-        "title": "Phantasm Review: Self-Hosted AI Chat App for iPhone",
-        "url": "/power-local-llm/phantasm-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pixlstash-review",
-        "title": "PixlStash Review: Self-Hosted Image Library Manager with Local AI Tagging",
-        "url": "/power-local-llm/pixlstash-review",
+        "slug": "on-device-ai-translator-review",
+        "title": "On-Device AI Translator Review: Offline LLM Translation for iPhone",
+        "url": "/power-local-llm/on-device-ai-translator-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
       }
@@ -15156,7 +15156,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Rapid-MLX": {
@@ -15855,6 +15855,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "on-device-ai-translator-review",
+        "title": "On-Device AI Translator Review: Offline LLM Translation for iPhone",
+        "url": "/power-local-llm/on-device-ai-translator-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "honey-llm-review",
         "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
         "url": "/power-local-llm/honey-llm-review",
@@ -15874,14 +15882,6 @@
         "slug": "anyllm-review",
         "title": "AnyLLM Review: BYOK AI Chat Client for Android",
         "url": "/power-local-llm/anyllm-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "laria-review",
-        "title": "Laria Review: Paid Android AI Assistant With Local Models",
-        "url": "/power-local-llm/laria-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -16004,7 +16004,7 @@
         "slug": "localmind-review",
         "title": "LocalMind Review: Free Chat App for On-Device and Self-Hosted Models",
         "url": "/power-local-llm/localmind-review",
-        "dateModified": "2026-10-17",
+        "dateModified": "2026-12-18",
         "tier": "about"
       },
       {
@@ -16780,7 +16780,7 @@
         "slug": "on-device-ai-translator-review",
         "title": "On-Device AI Translator Review: Offline LLM Translation for iPhone",
         "url": "/power-local-llm/on-device-ai-translator-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-18",
         "tier": "about"
       },
       {
@@ -17675,6 +17675,64 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "DocsGPT": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "docsgpt-review",
+        "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
+        "url": "/power-local-llm/docsgpt-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Frigate": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "frigate-review",
+        "title": "Frigate Review: Local NVR with AI Object Detection",
+        "url": "/power-local-llm/frigate-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "llm-vision-review",
+        "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
+        "url": "/power-local-llm/llm-vision-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "GPT Researcher": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "gpt-researcher-review",
+        "title": "GPT Researcher Review: Research Reports with a Local LLM",
+        "url": "/power-local-llm/gpt-researcher-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Fish Speech": {

@@ -9,6 +9,7 @@
 //     (effective 1 January 2025; names only "Local AI Translate"; says llama.cpp inference, no analytics, text never leaves the device, model downloads only).
 //     The GitHub org On-Device-AI-Application holds only website repos (no app source, no licence) -> licence recorded as closed source.
 //   - The app name differs by place: "On-Device AI Translator" (US App Store), "AI Translator" (description), "Local AI Translate" (developer site and policy), "本地 AI 翻译" (other storefronts).
+// Re-read 2026-12-18: still 1.2; US rating 2.3 from 4 (one written review reports bugs and unbuyable upgrades); iPhone design, Mac listed as compatible; iPad models appear in Apple's lookup data.
 // No hands-on testing. Not a general chat client: it only translates (plus voice conversations as of 1.2), hence personal-assistants, like Local AI Mail.
 
 import type { ToolRecord } from './types'
@@ -50,14 +51,14 @@ export const app: ToolRecord = {
   // localLlm = on-device LLMs do the translation; voice = two-way voice conversations and continuous listening (1.2 release notes).
   // memory and toolUse stay unset: neither is described.
   compare: { localLlm: true, voice: true },
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-19', // App Store currentVersionReleaseDate of 1.2 (iTunes lookup, read 2026-10-24)
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-10-19', // App Store currentVersionReleaseDate of 1.2 (iTunes lookup, read 2026-10-24, unchanged 2026-12-18)
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/on-device-ai-translator/id6759458075',
   reviewSlug: 'on-device-ai-translator-review',
   pqReview: {
-    date: '2026-10-24',
+    date: '2026-12-18',
     version: '1.2',
     versionSourceUrl: 'https://apps.apple.com/us/app/on-device-ai-translator/id6759458075',
   },
-  verdict: 'Best for iPhone users on iOS 18.4 or later who want text translated by downloadable on-device models (Hy-MT2, TranslateGemma, Qwen) instead of a cloud service, with 20 languages and a free Apple-translation fallback; limited by being closed source and young (2 App Store ratings), by a privacy policy dated before the app existed, and by unpublished prices for the Lifetime and Pro purchases that unlock the larger models.',
+  verdict: 'Best for iPhone users on iOS 18.4 or later who want text translated by downloadable on-device models (Hy-MT2, TranslateGemma, Qwen) instead of a cloud service, with 20 languages and a free Apple-translation engine; limited by being closed source and young (4 US App Store ratings, 2.3 average), by a privacy policy dated before the app existed, and by unpublished prices for the Lifetime and Pro purchases that unlock the larger models.',
 }
