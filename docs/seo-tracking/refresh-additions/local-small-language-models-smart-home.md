@@ -1,0 +1,1156 @@
+# local-small-language-models-smart-home: refresh additions
+
+## Removed or replaced text, 2026-12-18 (one line each)
+
+Reasons were assigned by field path after reading the EN lines; the other 8 locales carry the same reason as their EN counterpart at the same path.
+
+- en seoTitle: "Small Language Models for Smart Home (2026)" -> under the title budget or did not cover the appliance query; replaced by a budget-length title
+- en intro: "Small language models — roughly 1B to 4B parameters — are th" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- en metaDescription: "Why smart home voice and automation control favors small lan" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- en twitterDescription: "Small language models for smart home control: why 1-4B param" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- en leadAnswerBlock: "**Smart home voice and automation control favors small langu" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- en quickAnswerTop.en.answer: "Smart home control is a narrow task — interpreting a spoken " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en quickAnswerTop.en.bullets.0: "Task is narrow: parse command → call device function, not op" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en quickAnswerTop.en.bullets.1: "Small models (roughly 1B-4B parameters) run with much lower " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en quickAnswerTop.en.bullets.2: "A capable integrated GPU/NPU is enough — no discrete GPU req" -> "integrated GPU/NPU is enough" had no source; removed
+- en quickAnswerTop.en.bullets.3: "Larger models remain useful for open-ended questions, routed" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en quickAnswerTop.en.bullets.4: "See the model-picks shortlist for specific current model rec" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en snippetBlocks.0.content: "Small language models (roughly 1B–4B parameters) handle smar" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en snippetBlocks.1.content: "A big AI model is like a generalist who knows a lot about ev" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en sections.tldr.items.0: "Smart home control is a narrow task (parse command → call fu" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en sections.tldr.items.1: "Small models (roughly 1B–4B parameters) run with lower laten" -> "integrated GPU/NPU is enough" had no source; removed
+- en sections.tldr.items.2: "Function-calling accuracy matters more than general knowledg" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en sections.tldr.items.3: "Larger models remain useful for open-ended questions — a set" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en sections.tldr.items.4: "For specific current model recommendations, see the best loc" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en sections.tldr.items.5: "For smart appliances, models below 1B parameters (for exampl" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en sections.whySmall.content: "**Latency is the deciding factor for voice control — a smart" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- en sections.whySmall.items.0: "A large model needs substantially more compute per token gen" -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- en sections.whySmall.items.2: "Running a small model locally also means lower hardware requ" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- en sections.functionCalling.content: "**The capability that actually matters for smart home contro" -> now states the documented tool-support requirement and default model of the Ollama integration
+- en sections.functionCalling.items.0: "A model fine-tuned or specifically capable at function calli" -> now states the documented tool-support requirement and default model of the Ollama integration
+- en sections.functionCalling.items.2: "Evaluate a candidate model on function-calling accuracy for " -> now states the documented tool-support requirement and default model of the Ollama integration
+- en sections.appliances.content: "**For smart appliances, the practical range extends below 1B" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- en sections.appliances.items.0: "**FunctionGemma (Google, 270M):** a [Gemma 3 270M variant tu" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- en sections.appliances.items.2: "**Qwen3 0.6B–4B (Alibaba):** a dense model family with tool-" -> Qwen3 entry extended with Qwen3.5
+- en sections.appliances.items.3: "**Llama 3.2 1B and 3B (Meta):** designed for on-device use, " -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- en sections.appliances.items.4: "**Gemma 3 1B/4B and Phi-4-mini (3.8B):** 1B–4B options when " -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- en sections.appliances.items.5: "The model receives text, not audio: a separate speech-to-tex" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- en sections.appliances.items.6: "We found no public head-to-head function-calling comparison " -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- en sections.limits.content: "**Small models are the right choice for structured command p" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- en sections.limits.items.1: "Small models are more prone to misinterpreting ambiguous phr" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- en sections.differs.content: "**This article explains why small models are the right archi" -> reader-facing "cross-cluster" jargon removed
+- en sections.differs.items.2: "For mobile-device-specific small language model options (a d" -> reader-facing "cross-cluster" jargon removed
+- en sections.faqSection.faqs.0.a: "Not necessarily for this specific task — function-calling ac" -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- en sections.faqSection.faqs.1.a: "Roughly 1B to 4B parameters is the practical range discussed" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- en sections.faqSection.faqs.2.a: "Very small models can run on a Pi, though slowly — see the b" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- en sections.faqSection.faqs.4.a: "A smaller, well-scoped model that only needs to map commands" -> "inherently less prone" was an unsupported safety claim
+- en sections.faqSection.faqs.6.a: "Yes — smaller parameter counts translate directly into lower" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- en sections.faqSection.faqs.7.a: "Common starting points are Google's FunctionGemma (270M) and" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- en sections.faqSection.faqs.8.a: "Its size makes it a candidate for low-resource hardware: the" -> extended with the untuned benchmark result
+- en sections.relatedReading.items.3: "[Mobile LLM Models: Phi, Gemma, SmolLM](/power-local-llm/mob" -> reader-facing "cross-cluster" jargon removed
+- en schema.description: "Why smart home voice and automation control favors small lan" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- en schema.url: "https://www.promptquorum.com/smart-home/local-small-language" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- en schema.author.sameAs: "https://www.linkedin.com/in/hanskuepper/" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- en schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- en faqSchema.mainEntity.0.acceptedAnswer.text: "Not necessarily — function-calling accuracy for structured c" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- en faqSchema.mainEntity.1.acceptedAnswer.text: "Roughly 1B to 4B parameters — small enough to run responsive" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- en faqSchema.mainEntity.3.acceptedAnswer.text: "Yes — smaller parameter counts translate directly into lower" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- en faqSchema.mainEntity.4.acceptedAnswer.text: "Common starting points are Google's FunctionGemma (270M) and" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- en faqSchema.mainEntity.5.acceptedAnswer.text: "Its size makes it a candidate for low-resource hardware: the" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- de seoTitle: "Kleine Sprachmodelle für Smart Home (2026)" -> under the title budget or did not cover the appliance query; replaced by a budget-length title
+- de intro: "Kleine Sprachmodelle — etwa 1 bis 4 Milliarden Parameter — s" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- de metaDescription: "Warum die Sprach- und Automatisierungssteuerung im Smart Hom" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- de twitterDescription: "Kleine Sprachmodelle für die Smart-Home-Steuerung: Warum Mod" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- de leadAnswerBlock: "**Die Sprach- und Automatisierungssteuerung im Smart Home be" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- de quickAnswerTop.de.answer: "Die Smart-Home-Steuerung ist eine eng begrenzte Aufgabe — ei" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de quickAnswerTop.de.bullets.0: "Die Aufgabe ist eng begrenzt: Befehl parsen → Gerätefunktion" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de quickAnswerTop.de.bullets.1: "Kleine Modelle (etwa 1-4 Milliarden Parameter) laufen mit de" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de quickAnswerTop.de.bullets.2: "Eine leistungsfähige integrierte GPU/NPU reicht aus — für di" -> "integrated GPU/NPU is enough" had no source; removed
+- de quickAnswerTop.de.bullets.3: "Größere Modelle bleiben für offene Fragen nützlich und werde" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de quickAnswerTop.de.bullets.4: "Konkrete aktuelle Modellempfehlungen findest du in der Model" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de snippetBlocks.0.content: "Kleine Sprachmodelle (etwa 1-4 Milliarden Parameter) überneh" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de snippetBlocks.1.content: "Ein großes KI-Modell ist wie ein Generalist, der über vieles" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de sections.tldr.items.0: "Die Smart-Home-Steuerung ist eine eng begrenzte Aufgabe (Bef" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de sections.tldr.items.1: "Kleine Modelle (etwa 1-4 Milliarden Parameter) laufen mit ge" -> "integrated GPU/NPU is enough" had no source; removed
+- de sections.tldr.items.2: "Function-Calling-Genauigkeit zählt für diese spezifische Auf" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de sections.tldr.items.3: "Größere Modelle bleiben für offene Fragen nützlich — ein Set" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de sections.tldr.items.4: "Konkrete aktuelle Modellempfehlungen findest du in der Kurzl" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de sections.tldr.items.5: "Für Smart-Home-Geräte genügen Modelle unter 1 Milliarde Para" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de sections.whySmall.content: "**Latenz ist der entscheidende Faktor bei der Sprachsteuerun" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- de sections.whySmall.items.0: "Ein großes Modell benötigt deutlich mehr Rechenleistung pro " -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- de sections.whySmall.items.2: "Ein kleines Modell lokal auszuführen bedeutet außerdem gerin" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- de sections.functionCalling.content: "**Die Fähigkeit, die für die Smart-Home-Steuerung tatsächlic" -> now states the documented tool-support requirement and default model of the Ollama integration
+- de sections.functionCalling.items.0: "Ein Modell, das für Function Calling feinabgestimmt oder spe" -> now states the documented tool-support requirement and default model of the Ollama integration
+- de sections.functionCalling.items.2: "Bewerte ein Kandidatenmodell bei der Wahl zwischen kleinen M" -> now states the documented tool-support requirement and default model of the Ollama integration
+- de sections.appliances.content: "**Für Smart-Home-Geräte reicht der praktische Bereich unter " -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- de sections.appliances.items.0: "**FunctionGemma (Google, 270M):** eine [auf Function Calling" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- de sections.appliances.items.1: "**Home-FunctionGemma-270m (Community, 270M):** ein [Fine-Tun" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- de sections.appliances.items.2: "**Qwen3 0.6B–4B (Alibaba):** eine Familie dichter Modelle mi" -> Qwen3 entry extended with Qwen3.5
+- de sections.appliances.items.3: "**Llama 3.2 1B und 3B (Meta):** für den Einsatz auf dem Gerä" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- de sections.appliances.items.4: "**Gemma 3 1B/4B und Phi-4-mini (3,8B):** Optionen mit 1–4 Mi" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- de sections.appliances.items.5: "Das Modell erhält Text, kein Audio: Ein separater Speech-to-" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- de sections.appliances.items.6: "Für Smart-Home-Befehle in diesen Größen haben wir keinen öff" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- de sections.limits.content: "**Kleine Modelle sind die richtige Wahl für strukturiertes B" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- de sections.limits.items.1: "Kleine Modelle neigen eher als größere dazu, mehrdeutige For" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- de sections.differs.content: "**Dieser Artikel erklärt, warum kleine Modelle die richtige " -> reader-facing "cross-cluster" jargon removed
+- de sections.differs.items.2: "Für spezifische Optionen kleiner Sprachmodelle auf Mobilgerä" -> reader-facing "cross-cluster" jargon removed
+- de sections.faqSection.faqs.0.a: "Nicht zwangsläufig für diese spezifische Aufgabe — die Funct" -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- de sections.faqSection.faqs.1.a: "Etwa 1 bis 4 Milliarden Parameter ist der praktische Bereich" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- de sections.faqSection.faqs.2.a: "Sehr kleine Modelle können auf einem Pi laufen, wenn auch la" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- de sections.faqSection.faqs.4.a: "Ein kleineres, gut abgegrenztes Modell, das Befehle nur eine" -> "inherently less prone" was an unsupported safety claim
+- de sections.faqSection.faqs.6.a: "Ja — eine geringere Parameteranzahl übersetzt sich direkt in" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- de sections.faqSection.faqs.7.a: "Gängige Ausgangspunkte sind Googles FunctionGemma (270M) und" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- de sections.faqSection.faqs.8.a: "Die Größe macht es zu einem Kandidaten für Hardware mit weni" -> extended with the untuned benchmark result
+- de sections.relatedReading.items.3: "[Mobile LLM-Modelle: Phi, Gemma, SmolLM](/de/power-local-llm" -> reader-facing "cross-cluster" jargon removed
+- de schema.description: "Warum die Sprach- und Automatisierungssteuerung im Smart Hom" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- de schema.url: "https://www.promptquorum.com/de/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- de schema.author.sameAs: "https://www.linkedin.com/in/hanskuepper/" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- de schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- de faqSchema.mainEntity.0.acceptedAnswer.text: "Nicht zwangsläufig — die Function-Calling-Genauigkeit für st" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- de faqSchema.mainEntity.1.acceptedAnswer.text: "Etwa 1 bis 4 Milliarden Parameter — klein genug, um auf der " -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- de faqSchema.mainEntity.3.acceptedAnswer.text: "Ja — eine geringere Parameteranzahl übersetzt sich direkt in" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- de faqSchema.mainEntity.4.acceptedAnswer.text: "Gängige Ausgangspunkte sind Googles FunctionGemma (270M) und" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- de faqSchema.mainEntity.5.acceptedAnswer.text: "Die Größe macht es zu einem Kandidaten für Hardware mit weni" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- fr seoTitle: "Petits modèles de langage pour maison connectée (2026)" -> under the title budget or did not cover the appliance query; replaced by a budget-length title
+- fr intro: "Les petits modèles de langage — environ 1 à 4 milliards de p" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- fr metaDescription: "Pourquoi le contrôle vocal et l'automatisation de la maison " -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- fr twitterDescription: "Petits modèles de langage pour le contrôle de la maison conn" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- fr leadAnswerBlock: "**Le contrôle vocal et l'automatisation de la maison connect" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- fr quickAnswerTop.fr.answer: "Le contrôle de la maison connectée est une tâche étroite — i" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr quickAnswerTop.fr.bullets.0: "La tâche est étroite : analyser la commande → appeler la fon" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr quickAnswerTop.fr.bullets.1: "Les petits modèles (environ 1 à 4 milliards de paramètres) t" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr quickAnswerTop.fr.bullets.2: "Un GPU/NPU intégré capable suffit — aucun GPU dédié n'est re" -> "integrated GPU/NPU is enough" had no source; removed
+- fr quickAnswerTop.fr.bullets.3: "Les modèles plus grands restent utiles pour les questions ou" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr quickAnswerTop.fr.bullets.4: "Consultez la liste de modèles recommandés pour des recommand" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr toc.3.label: "Petits modèles pour appareils connectés" -> table-of-contents label follows the new section set and titles
+- fr snippetBlocks.0.content: "Les petits modèles de langage (environ 1 à 4 milliards de pa" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr snippetBlocks.1.content: "Un grand modèle d'IA est comme un généraliste qui en sait be" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr sections.tldr.items.0: "Le contrôle de la maison connectée est une tâche étroite (an" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr sections.tldr.items.1: "Les petits modèles (environ 1 à 4 milliards de paramètres) t" -> "integrated GPU/NPU is enough" had no source; removed
+- fr sections.tldr.items.2: "La précision de l'appel de fonctions compte plus que l'étend" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr sections.tldr.items.3: "Les modèles plus grands restent utiles pour les questions ou" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr sections.tldr.items.4: "Pour des recommandations précises et actuelles, consultez la" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr sections.tldr.items.5: "Pour les appareils connectés, des modèles sous 1 milliard de" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr sections.whySmall.content: "**La latence est le facteur décisif pour le contrôle vocal —" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- fr sections.whySmall.items.0: "Un grand modèle nécessite nettement plus de calcul par token" -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- fr sections.whySmall.items.2: "Exécuter un petit modèle en local signifie aussi des exigenc" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- fr sections.functionCalling.content: "**La capacité qui compte réellement pour le contrôle de la m" -> now states the documented tool-support requirement and default model of the Ollama integration
+- fr sections.functionCalling.items.0: "Un modèle affiné ou spécifiquement doué pour l'appel de fonc" -> now states the documented tool-support requirement and default model of the Ollama integration
+- fr sections.functionCalling.items.2: "Évaluez un modèle candidat sur la précision de l'appel de fo" -> now states the documented tool-support requirement and default model of the Ollama integration
+- fr sections.appliances.content: "**Pour les appareils connectés, la plage pratique descend so" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- fr sections.appliances.items.0: "**FunctionGemma (Google, 270M) :** une [variante de Gemma 3 " -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- fr sections.appliances.items.1: "**Home-FunctionGemma-270m (communauté, 270M) :** un [fine-tu" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- fr sections.appliances.items.2: "**Qwen3 0.6B–4B (Alibaba) :** une famille de modèles denses " -> Qwen3 entry extended with Qwen3.5
+- fr sections.appliances.items.3: "**Llama 3.2 1B et 3B (Meta) :** conçus pour l'exécution sur " -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- fr sections.appliances.items.4: "**Gemma 3 1B/4B et Phi-4-mini (3,8B) :** options de 1 à 4 mi" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- fr sections.appliances.items.5: "Le modèle reçoit du texte, pas de l'audio : une étape distin" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- fr sections.appliances.items.6: "Nous n'avons trouvé aucun comparatif public direct de l'appe" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- fr sections.limits.content: "**Les petits modèles sont le bon choix pour l'analyse de com" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- fr sections.limits.items.1: "Les petits modèles sont plus enclins que les grands à mal in" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- fr sections.differs.content: "**Cet article explique pourquoi les petits modèles constitue" -> reader-facing "cross-cluster" jargon removed
+- fr sections.differs.items.2: "Pour des options de petits modèles de langage spécifiques au" -> reader-facing "cross-cluster" jargon removed
+- fr sections.faqSection.faqs.0.a: "Pas nécessairement pour cette tâche spécifique — la précisio" -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- fr sections.faqSection.faqs.1.a: "Environ 1 à 4 milliards de paramètres est la plage pratique " -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- fr sections.faqSection.faqs.2.a: "Des modèles très petits peuvent tourner sur un Pi, bien que " -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- fr sections.faqSection.faqs.4.a: "Un modèle plus petit et bien délimité, qui n'a besoin que de" -> "inherently less prone" was an unsupported safety claim
+- fr sections.faqSection.faqs.5.a: "Cet article cite des modèles d'exemple dans la section « Pet" -> section name in the answer now matches the section heading
+- fr sections.faqSection.faqs.6.a: "Oui — un nombre de paramètres plus faible se traduit directe" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- fr sections.faqSection.faqs.7.a: "Points de départ courants : FunctionGemma de Google (270M) e" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- fr sections.faqSection.faqs.8.a: "Sa taille en fait un candidat pour du matériel peu puissant " -> extended with the untuned benchmark result
+- fr sections.relatedReading.items.3: "[Modèles LLM mobiles : Phi, Gemma, SmolLM](/fr/power-local-l" -> reader-facing "cross-cluster" jargon removed
+- fr schema.description: "Pourquoi le contrôle vocal et l'automatisation de la maison " -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- fr schema.url: "https://www.promptquorum.com/fr/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- fr schema.author.sameAs: "https://www.linkedin.com/in/hanskuepper/" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- fr schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- fr schema.about.0.name: "Petits modèles de langage" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- fr schema.about.2.name: "IA pour l'automatisation domestique" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- fr faqSchema.mainEntity.0.acceptedAnswer.text: "Pas nécessairement — la précision de l'appel de fonctions po" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- fr faqSchema.mainEntity.1.acceptedAnswer.text: "Environ 1 à 4 milliards de paramètres — assez petit pour tou" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- fr faqSchema.mainEntity.2.acceptedAnswer.text: "Cet article cite des modèles d'exemple dans la section « Pet" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- fr faqSchema.mainEntity.3.acceptedAnswer.text: "Oui — un nombre de paramètres plus faible se traduit directe" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- fr faqSchema.mainEntity.4.acceptedAnswer.text: "Points de départ courants : FunctionGemma de Google (270M) e" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- fr faqSchema.mainEntity.5.acceptedAnswer.text: "Sa taille en fait un candidat pour du matériel peu puissant " -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ja intro: "小規模言語モデル——おおよそ10億〜40億パラメータ——は、スマートホームの音声・自動化制御にとって現実的な選択肢です。" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- ja metaDescription: "スマートホームの音声・自動化制御が大規模な汎用LLMより小規模言語モデルを優先する理由——レイテンシ、デバイス上での実現" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- ja twitterDescription: "スマートホーム制御のための小規模言語モデル：10億〜40億パラメータのモデルがレイテンシとデバイス上での実現可能性で大規" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- ja leadAnswerBlock: "**スマートホームの音声・自動化制御は、大規模な汎用LLMよりも小規模言語モデル（おおよそ10億〜40億パラメータ）を優" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- ja quickAnswerTop.ja.answer: "スマートホーム制御は狭いタスクです——話されたり入力されたりした指示を解釈し、特定のデバイス操作に対応付ける——これは、" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja quickAnswerTop.ja.bullets.0: "タスクは狭い：指示を解析→デバイス関数を呼び出す、オープンエンドな推論ではない" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja quickAnswerTop.ja.bullets.1: "小規模モデル（おおよそ10億〜40億パラメータ）は控えめなハードウェア上でもはるかに低いレイテンシで動作する" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja quickAnswerTop.ja.bullets.2: "有能な統合GPU/NPUで十分——この特定のタスクにディスクリートGPUは不要" -> "integrated GPU/NPU is enough" had no source; removed
+- ja quickAnswerTop.ja.bullets.3: "より大規模なモデルはオープンエンドな質問に引き続き有用で、必要に応じて別途ルーティングされる" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja quickAnswerTop.ja.bullets.4: "現在の具体的なモデル推奨についてはモデル選定の短いリストを参照" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja snippetBlocks.0.content: "小規模言語モデル（おおよそ10億〜40億パラメータ）は、大規模な汎用LLMよりも低いレイテンシでスマートホームの指示解析" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja snippetBlocks.1.content: "大きなAIモデルは、あらゆることに広く詳しいけれど答えるのに時間がかかるゼネラリストのようなものです。小さなモデルは、一" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja sections.tldr.items.0: "スマートホーム制御は狭いタスク（指示を解析→関数を呼び出す）であり、小規模モデルがうまくこなせる" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja sections.tldr.items.1: "小規模モデル（おおよそ10億〜40億パラメータ）は控えめなローカルハードウェア上でも低いレイテンシで動作する——有能なi" -> "integrated GPU/NPU is enough" had no source; removed
+- ja sections.tldr.items.2: "この特定の仕事では、ファンクションコールの精度が一般知識の広さよりも重要になる" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja sections.tldr.items.3: "より大規模なモデルはオープンエンドな質問に引き続き有用——必要に応じてセットアップから別途ルーティングできる" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja sections.tldr.items.4: "現在の具体的なモデル推奨については、スマートホーム制御向けベストなローカルLLMモデルの短いリストを参照" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja sections.tldr.items.5: "スマート家電では、固定のアクション一覧なら10億パラメータ未満(例:FunctionGemmaの270M)で足り、10億" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja sections.whySmall.content: "**音声制御ではレイテンシが決定的な要因です——スマートホームの指示はほぼリアルタイムで実行される必要があり、同じローカ" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ja sections.whySmall.items.0: "大規模モデルは生成トークンごとに大幅に多くの計算量を必要とし、これは同じローカルハードウェア上での応答速度の低下に直結し" -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- ja sections.whySmall.items.2: "小規模モデルをローカルで実行することは、ハードウェア要件の低減にもつながります——小規模モデル向けのマシンと、より大規模" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- ja sections.functionCalling.content: "**スマートホーム制御にとって実際に重要な能力は、信頼性の高いファンクションコール——自然言語を特定のHome Assi" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ja sections.functionCalling.items.0: "ファンクションコールに特化してファインチューニングされた、あるいは元来得意なモデルは、「リビングを暖かくして」を正しい空" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ja sections.functionCalling.items.2: "小規模モデル間で選ぶ際は、一般的なベンチマークスコアではなく、あなたの具体的なエンティティリストに対するファンクションコ" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ja sections.appliances.content: "**スマート家電では、実用的な範囲は10億パラメータ未満まで広がります。2億7,000万パラメータの関数呼び出し特化モデ" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ja sections.appliances.items.0: "**FunctionGemma(Google、270M):** [関数呼び出し向けに調整されたGemma 3 270Mの" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ja sections.appliances.items.1: "**Home-FunctionGemma-270m(コミュニティ、270M):** Home AssistantのAss" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ja sections.appliances.items.2: "**Qwen3 0.6B〜4B(Alibaba):** ツール呼び出しに対応する密(dense)モデル群で、4Bは[モデ" -> Qwen3 entry extended with Qwen3.5
+- ja sections.appliances.items.3: "**Llama 3.2 1B・3B(Meta):** デバイス上での実行を想定して設計され、ツール呼び出しに対応していま" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ja sections.appliances.items.4: "**Gemma 3 1B/4B と Phi-4-mini(3.8B):** 指示の言い回しが自由な場合の10億〜40億パ" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- ja sections.appliances.items.5: "モデルが受け取るのは音声ではなくテキストです。まず別の音声認識(音声→テキスト)の工程が、話された指示をテキストに変換し" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ja sections.appliances.items.6: "このサイズ帯でスマートホーム向け指示の関数呼び出しを直接比較した公開ベンチマークは見つかりませんでした。決める前に、自分" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- ja sections.limits.content: "**小規模モデルは構造化された指示解析には適切な選択ですが、オープンエンドな質問、複雑な多段階推論、広範な世界知識を必要" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- ja sections.limits.items.1: "小規模モデルは大規模モデルよりも曖昧な言い回しを誤解しやすい傾向があります——明確で一貫した指示の言い回しと、範囲を絞っ" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- ja sections.differs.content: "**この記事は、スマートホーム制御にとって小規模モデルが正しいアーキテクチャ選択である理由を説明しています。モデル選定の" -> reader-facing "cross-cluster" jargon removed
+- ja sections.differs.items.2: "モバイルデバイス向けの小規模言語モデルの選択肢（異なるハードウェアの文脈）については、モバイルLLMモデルに関するクラス" -> reader-facing "cross-cluster" jargon removed
+- ja sections.faqSection.faqs.0.a: "この特定のタスクに関しては必ずしもそうではありません——構造化された指示に対するファンクションコールの精度は、パラメータ" -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- ja sections.faqSection.faqs.1.a: "この記事で扱う実用的な範囲はおおよそ10億〜40億パラメータです——ディスクリートGPUを必要とせず、ミニPCの統合GP" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ja sections.faqSection.faqs.2.a: "非常に小さなモデルはPiで動作しますが、速度は遅くなります——このワークロードにおけるPiとミニPCのトレードオフについ" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ja sections.faqSection.faqs.4.a: "既知のエンティティリストにコマンドを対応付けるだけでよい、小規模で範囲が絞られたモデルは、より広範に推論するよう求められ" -> "inherently less prone" was an unsupported safety claim
+- ja sections.faqSection.faqs.6.a: "はい——パラメータ数が少ないことは直接的にメモリ要件の低下につながり、これが小規模モデルがディスクリートGPUを必要とせ" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ja sections.faqSection.faqs.7.a: "一般的な出発点は、固定のアクション一覧向けのGoogleのFunctionGemma(270M)とそのHome Assi" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- ja sections.faqSection.faqs.8.a: "サイズ的には低リソースのハードウェアの候補になります。コミュニティ版のHome-FunctionGemma-270mはR" -> extended with the untuned benchmark result
+- ja sections.relatedReading.items.3: "[モバイルLLMモデル：Phi、Gemma、SmolLM](/ja/power-local-llm/mobile-llm" -> reader-facing "cross-cluster" jargon removed
+- ja schema.description: "スマートホームの音声・自動化制御が大規模な汎用LLMより小規模言語モデルを優先する理由。" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ja schema.url: "https://www.promptquorum.com/ja/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ja schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ja faqSchema.mainEntity.0.acceptedAnswer.text: "必ずしもそうではありません——構造化された指示に対するファンクションコールの精度は、パラメータ数全体よりもタスクへの適合" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ja faqSchema.mainEntity.1.acceptedAnswer.text: "おおよそ10億〜40億パラメータです——ミニPCの統合GPUやNPU上で応答性よく動作するのに十分な小ささです。" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ja faqSchema.mainEntity.3.acceptedAnswer.text: "はい——パラメータ数が少ないことは直接的にメモリ要件の低下につながります。" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ja faqSchema.mainEntity.4.acceptedAnswer.text: "一般的な出発点は、固定のアクション一覧向けのGoogleのFunctionGemma(270M)とそのHome Assi" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ja faqSchema.mainEntity.5.acceptedAnswer.text: "サイズ的には低リソースのハードウェアの候補になります。コミュニティ版のHome-FunctionGemma-270mはR" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- zh intro: "小型语言模型——大约10亿到40亿参数——是智能家居语音和自动化控制的实用选择，这不是因为它们整体能力较弱，而是因为它们" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- zh metaDescription: "为什么智能家居语音和自动化控制偏好小型语言模型而非大型通用LLM——延迟、设备端可行性以及函数调用方面的权衡。" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- zh twitterDescription: "智能家居控制的小型语言模型：为什么10-40亿参数的模型在延迟和设备端可行性上胜过大型LLM。" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- zh leadAnswerBlock: "**智能家居语音和自动化控制偏好小型语言模型（大约10亿-40亿参数）而非大型通用LLM，因为任务范围狭窄——解析指令、" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- zh quickAnswerTop.zh.answer: "智能家居控制是一项狭窄的任务——解读口头或文字输入的指令，并将其映射到特定的设备操作——小型、快速、擅长函数调用的模型能" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh quickAnswerTop.zh.bullets.0: "任务范围狭窄：解析指令→调用设备函数，而非开放式推理" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh quickAnswerTop.zh.bullets.1: "小型模型（大约10亿-40亿参数）在配置一般的硬件上运行延迟低得多" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh quickAnswerTop.zh.bullets.2: "一颗给力的集成显卡/NPU就够了——这项特定任务不需要独立显卡" -> "integrated GPU/NPU is enough" had no source; removed
+- zh snippetBlocks.0.content: "小型语言模型（大约10亿-40亿参数）处理智能家居指令解析和函数调用时延迟低于大型通用LLM，这对这项狭窄任务来说比广泛" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh snippetBlocks.1.content: "大型AI模型就像一位通才，对各种事情都了解不少，但回答起来需要更长时间。小型模型就像一位专为单一工作训练的专才——把"关" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh sections.tldr.items.0: "智能家居控制是一项狭窄的任务（解析指令→调用函数），小型模型能很好地胜任" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh sections.tldr.items.1: "小型模型（大约10亿-40亿参数）在配置一般的本地硬件上延迟更低——一颗给力的iGPU/NPU就够用" -> "integrated GPU/NPU is enough" had no source; removed
+- zh sections.tldr.items.2: "对于这项特定工作，函数调用的准确性比通识知识的广度更重要" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh sections.tldr.items.3: "更大的模型对开放式问题仍然有用——需要时系统可单独路由过去" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh sections.tldr.items.4: "具体的当前模型推荐请参见智能家居控制最佳本地LLM模型简明清单" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh sections.tldr.items.5: "对于智能家电,固定动作列表用10亿参数以下的模型(如FunctionGemma的270M)即可;10亿至40亿参数对随意" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh sections.whySmall.content: "**延迟是语音控制的决定性因素——智能家居指令需要接近实时执行，而在本地硬件上，小型模型的响应速度比大型模型在相同硬件上" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- zh sections.whySmall.items.0: "大型模型每生成一个token所需的计算量要大得多，这直接转化为在相同本地硬件上更慢的响应速度——表现为从说出指令到灯真正" -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- zh sections.whySmall.items.2: "在本地运行小型模型也意味着更低的硬件要求——关于适合小型模型的设备与更大模型所需设备的区别，请参见本地智能家居最佳硬件指" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- zh sections.functionCalling.content: "**对智能家居控制真正重要的能力是可靠的函数调用——把自然语言转化为对特定Home Assistant服务的、结构正确的" -> now states the documented tool-support requirement and default model of the Ollama integration
+- zh sections.functionCalling.items.0: "一个经过微调或本身就擅长函数调用的模型，能够可靠地将"让客厅暖和一点"映射到正确的气候控制服务调用，这是一项比开放式聊天" -> now states the documented tool-support requirement and default model of the Ollama integration
+- zh sections.functionCalling.items.2: "在小型模型之间做选择时，应根据候选模型在你具体实体列表上的函数调用准确性来评估，而不是依据通用的基准分数。" -> now states the documented tool-support requirement and default model of the Ollama integration
+- zh sections.appliances.content: "**对于智能家电,实用范围可延伸到10亿参数以下:2.7亿参数的函数调用模型可以把日常指令映射到固定的动作列表,而10亿" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- zh sections.appliances.items.0: "**FunctionGemma(Google,270M):** [针对函数调用调优的Gemma 3 270M变体](ht" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- zh sections.appliances.items.1: "**Home-FunctionGemma-270m(社区,270M):** 针对Home Assistant的Assis" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- zh sections.appliances.items.2: "**Qwen3 0.6B–4B(阿里巴巴):** 支持工具调用的稠密模型系列;4B版本在[模型推荐清单](/zh/sma" -> Qwen3 entry extended with Qwen3.5
+- zh sections.appliances.items.3: "**Llama 3.2 1B和3B(Meta):** 为设备端运行而设计,支持工具调用;3B版本同样在推荐清单中。" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- zh sections.appliances.items.4: "**Gemma 3 1B/4B和Phi-4-mini(3.8B):** 指令说法比较随意时可选的10亿至40亿参数方案;" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- zh sections.appliances.items.5: "模型接收的是文本而不是音频:先由独立的语音转文字步骤把口头指令转换成文本。" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- zh sections.appliances.items.6: "我们没有找到针对这些规模、专门比较智能家居指令函数调用能力的公开基准——决定之前,请用你自己的实体列表和说法测试每个候选" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- zh sections.limits.content: "**小型模型是结构化指令解析的正确选择，但不适合开放式问题、复杂的多步推理，或需要广泛世界知识的任务。**" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- zh sections.limits.items.1: "相比大型模型，小型模型更容易误解含糊不清的措辞——清晰一致的指令措辞和范围明确的实体名称，比单纯升级模型规模更能降低这一" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- zh sections.differs.content: "**本文解释了为什么小型模型是智能家居控制的正确架构选择；模型推荐简明清单则推荐了当前应实际使用的具体模型。**" -> reader-facing "cross-cluster" jargon removed
+- zh sections.differs.items.2: "有关移动设备专用的小型语言模型选项（一种不同的硬件场景），请参见跨系列的移动LLM模型指南。" -> reader-facing "cross-cluster" jargon removed
+- zh sections.faqSection.faqs.0.a: "对这项特定任务而言未必如此——结构化指令的函数调用准确性，更多取决于模型对这项狭窄任务的适配程度，而非整体参数量。一个大" -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- zh sections.faqSection.faqs.1.a: "本文讨论的实用范围大约是10亿到40亿参数——足够小，能在迷你主机的集成显卡或NPU上响应灵敏地运行，无需独立显卡。面向" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- zh sections.faqSection.faqs.2.a: "非常小的模型可以在树莓派上运行，但速度较慢——关于树莓派与迷你主机在这项工作负载上的权衡，请参见本地智能家居最佳硬件指南" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- zh sections.faqSection.faqs.4.a: "一个更小、范围明确的模型，只需要将指令映射到已知的实体列表，相比被要求进行更广泛推理的通用模型，本质上更不容易凭空捏造设" -> "inherently less prone" was an unsupported safety claim
+- zh sections.faqSection.faqs.6.a: "是的——较少的参数量直接转化为更低的内存要求，这也是小型模型能在迷你主机的集成硬件上良好运行、而无需独立显卡的部分原因。" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- zh sections.faqSection.faqs.7.a: "常见的起点包括:适用于固定动作列表的Google FunctionGemma(270M)及其Home Assistant" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- zh sections.faqSection.faqs.8.a: "就体积而言,它适合低资源硬件:社区模型Home-FunctionGemma-270m已针对Raspberry Pi等设备" -> extended with the untuned benchmark result
+- zh sections.relatedReading.items.3: "[移动LLM模型：Phi、Gemma、SmolLM](/zh/power-local-llm/mobile-llm-mo" -> reader-facing "cross-cluster" jargon removed
+- zh schema.description: "为什么智能家居语音和自动化控制偏好小型语言模型而非大型通用LLM。" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- zh schema.url: "https://www.promptquorum.com/zh/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- zh schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- zh faqSchema.mainEntity.0.acceptedAnswer.text: "未必——结构化指令的函数调用准确性，更多取决于任务适配度，而非整体参数量。" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- zh faqSchema.mainEntity.1.acceptedAnswer.text: "大约10亿到40亿参数——足够小，能在迷你主机的集成显卡或NPU上响应灵敏地运行。" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- zh faqSchema.mainEntity.4.acceptedAnswer.text: "常见的起点包括:适用于固定动作列表的Google FunctionGemma(270M)及其Home Assistant" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- zh faqSchema.mainEntity.5.acceptedAnswer.text: "就体积而言,它适合低资源硬件:社区模型Home-FunctionGemma-270m已针对Raspberry Pi等设备" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- es seoTitle: "Modelos de lenguaje pequeños para hogar inteligente (2026)" -> under the title budget or did not cover the appliance query; replaced by a budget-length title
+- es intro: "Los modelos de lenguaje pequeños — de aproximadamente 1.000 " -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- es metaDescription: "Por qué el control por voz y la automatización del hogar int" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- es twitterDescription: "Modelos de lenguaje pequeños para el control del hogar intel" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- es leadAnswerBlock: "**El control por voz y la automatización del hogar inteligen" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- es quickAnswerTop.es.answer: "El control del hogar inteligente es una tarea acotada — inte" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es quickAnswerTop.es.bullets.0: "La tarea es acotada: analizar el comando → llamar a la funci" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es quickAnswerTop.es.bullets.1: "Los modelos pequeños (aproximadamente 1.000-4.000 millones d" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es quickAnswerTop.es.bullets.2: "Una GPU/NPU integrada capaz es suficiente — no se requiere u" -> "integrated GPU/NPU is enough" had no source; removed
+- es quickAnswerTop.es.bullets.3: "Los modelos más grandes siguen siendo útiles para preguntas " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es quickAnswerTop.es.bullets.4: "Consulta la lista breve de modelos recomendados para recomen" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es toc.3.label: "Modelos pequeños para electrodomésticos" -> table-of-contents label follows the new section set and titles
+- es snippetBlocks.0.content: "Los modelos de lenguaje pequeños (aproximadamente 1.000-4.00" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es snippetBlocks.1.content: "Un modelo de IA grande es como un generalista que sabe mucho" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es sections.tldr.items.0: "El control del hogar inteligente es una tarea acotada (anali" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es sections.tldr.items.1: "Los modelos pequeños (aproximadamente 1.000-4.000 millones d" -> "integrated GPU/NPU is enough" had no source; removed
+- es sections.tldr.items.2: "La precisión de la llamada a funciones importa más que la am" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es sections.tldr.items.3: "Los modelos más grandes siguen siendo útiles para preguntas " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es sections.tldr.items.4: "Para recomendaciones actuales y específicas, consulta la lis" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es sections.tldr.items.5: "En electrodomésticos inteligentes bastan modelos de menos de" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es sections.whySmall.content: "**La latencia es el factor decisivo para el control por voz " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- es sections.whySmall.items.0: "Un modelo grande necesita sustancialmente más cómputo por to" -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- es sections.whySmall.items.2: "Ejecutar un modelo pequeño localmente también implica menore" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- es sections.functionCalling.content: "**La capacidad que realmente importa para el control del hog" -> now states the documented tool-support requirement and default model of the Ollama integration
+- es sections.functionCalling.items.0: "Un modelo afinado o especialmente capaz en la llamada a func" -> now states the documented tool-support requirement and default model of the Ollama integration
+- es sections.functionCalling.items.2: "Evalúa un modelo candidato según la precisión de la llamada " -> now states the documented tool-support requirement and default model of the Ollama integration
+- es sections.appliances.content: "**En electrodomésticos inteligentes, el rango práctico se ex" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- es sections.appliances.items.0: "**FunctionGemma (Google, 270M):** una [variante de Gemma 3 2" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- es sections.appliances.items.1: "**Home-FunctionGemma-270m (comunidad, 270M):** un [fine-tune" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- es sections.appliances.items.2: "**Qwen3 0.6B–4B (Alibaba):** una familia de modelos densos c" -> Qwen3 entry extended with Qwen3.5
+- es sections.appliances.items.3: "**Llama 3.2 1B y 3B (Meta):** diseñados para ejecutarse en e" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- es sections.appliances.items.4: "**Gemma 3 1B/4B y Phi-4-mini (3,8B):** opciones de 1 a 4 mil" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- es sections.appliances.items.5: "El modelo recibe texto, no audio: un paso independiente de v" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- es sections.appliances.items.6: "No encontramos una comparación pública directa de llamada a " -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- es sections.limits.content: "**Los modelos pequeños son la opción correcta para el anális" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- es sections.limits.items.1: "Los modelos pequeños son más propensos que los grandes a mal" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- es sections.differs.content: "**Este artículo explica por qué los modelos pequeños son la " -> reader-facing "cross-cluster" jargon removed
+- es sections.differs.items.2: "Para opciones de modelos de lenguaje pequeños específicas de" -> reader-facing "cross-cluster" jargon removed
+- es sections.faqSection.faqs.0.a: "No necesariamente para esta tarea específica — la precisión " -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- es sections.faqSection.faqs.1.a: "Aproximadamente entre 1.000 y 4.000 millones de parámetros e" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- es sections.faqSection.faqs.2.a: "Los modelos muy pequeños pueden ejecutarse en una Pi, aunque" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- es sections.faqSection.faqs.4.a: "Un modelo más pequeño y bien delimitado que solo necesita as" -> "inherently less prone" was an unsupported safety claim
+- es sections.faqSection.faqs.5.a: "Este artículo cita modelos de ejemplo en la sección «Modelos" -> section name in the answer now matches the section heading
+- es sections.faqSection.faqs.6.a: "Sí — un menor número de parámetros se traduce directamente e" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- es sections.faqSection.faqs.7.a: "Puntos de partida habituales: FunctionGemma de Google (270M)" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- es sections.faqSection.faqs.8.a: "Su tamaño lo convierte en candidato para hardware de pocos r" -> extended with the untuned benchmark result
+- es sections.relatedReading.items.3: "[Modelos LLM móviles: Phi, Gemma, SmolLM](/es/power-local-ll" -> reader-facing "cross-cluster" jargon removed
+- es schema.description: "Por qué el control por voz y la automatización del hogar int" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- es schema.url: "https://www.promptquorum.com/es/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- es schema.author.sameAs: "https://www.linkedin.com/in/hanskuepper/" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- es schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- es schema.about.0.name: "Modelos de lenguaje pequeños" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- es schema.about.2.name: "IA para automatización del hogar" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- es faqSchema.mainEntity.0.acceptedAnswer.text: "No necesariamente — la precisión de la llamada a funciones p" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- es faqSchema.mainEntity.1.acceptedAnswer.text: "Aproximadamente entre 1.000 y 4.000 millones de parámetros —" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- es faqSchema.mainEntity.2.acceptedAnswer.text: "Este artículo cita modelos de ejemplo en la sección «Modelos" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- es faqSchema.mainEntity.3.acceptedAnswer.text: "Sí — un menor número de parámetros se traduce directamente e" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- es faqSchema.mainEntity.4.acceptedAnswer.text: "Puntos de partida habituales: FunctionGemma de Google (270M)" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- es faqSchema.mainEntity.5.acceptedAnswer.text: "Su tamaño lo convierte en candidato para hardware de pocos r" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- pt seoTitle: "Modelos de linguagem pequenos para casa inteligente (2026)" -> under the title budget or did not cover the appliance query; replaced by a budget-length title
+- pt intro: "Os modelos de linguagem pequenos — aproximadamente 1 a 4 bil" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- pt metaDescription: "Por que o controle por voz e a automação da casa inteligente" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- pt twitterDescription: "Modelos de linguagem pequenos para o controle da casa inteli" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- pt leadAnswerBlock: "**O controle por voz e a automação da casa inteligente favor" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- pt quickAnswerTop.pt.answer: "O controle da casa inteligente é uma tarefa restrita — inter" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt quickAnswerTop.pt.bullets.0: "A tarefa é restrita: analisar o comando → chamar a função do" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt quickAnswerTop.pt.bullets.1: "Modelos pequenos (aproximadamente 1-4 bilhões de parâmetros)" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt quickAnswerTop.pt.bullets.2: "Uma GPU/NPU integrada capaz já é suficiente — nenhuma GPU de" -> "integrated GPU/NPU is enough" had no source; removed
+- pt quickAnswerTop.pt.bullets.3: "Modelos maiores continuam úteis para perguntas abertas, rote" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt quickAnswerTop.pt.bullets.4: "Veja a lista curta de modelos recomendados para recomendaçõe" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt toc.3.label: "Modelos pequenos para eletrodomésticos" -> table-of-contents label follows the new section set and titles
+- pt snippetBlocks.0.content: "Modelos de linguagem pequenos (aproximadamente 1-4 bilhões d" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt snippetBlocks.1.content: "Um modelo de IA grande é como um generalista que sabe muito " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt sections.tldr.items.0: "O controle da casa inteligente é uma tarefa restrita (analis" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt sections.tldr.items.1: "Modelos pequenos (aproximadamente 1-4 bilhões de parâmetros)" -> "integrated GPU/NPU is enough" had no source; removed
+- pt sections.tldr.items.2: "A precisão de chamada de função importa mais do que a amplit" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt sections.tldr.items.3: "Modelos maiores continuam úteis para perguntas abertas — uma" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt sections.tldr.items.4: "Para recomendações específicas e atuais, veja a lista curta " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt sections.tldr.items.5: "Em eletrodomésticos inteligentes, modelos abaixo de 1 bilhão" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt sections.whySmall.content: "**A latência é o fator decisivo para o controle por voz — um" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- pt sections.whySmall.items.0: "Um modelo grande precisa de substancialmente mais computação" -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- pt sections.whySmall.items.2: "Executar um modelo pequeno localmente também significa menor" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- pt sections.functionCalling.content: "**A capacidade que realmente importa para o controle da casa" -> now states the documented tool-support requirement and default model of the Ollama integration
+- pt sections.functionCalling.items.0: "Um modelo ajustado ou especificamente capaz em chamada de fu" -> now states the documented tool-support requirement and default model of the Ollama integration
+- pt sections.functionCalling.items.2: "Avalie um modelo candidato pela precisão de chamada de funçã" -> now states the documented tool-support requirement and default model of the Ollama integration
+- pt sections.appliances.content: "**Em eletrodomésticos inteligentes, a faixa prática vai abai" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- pt sections.appliances.items.0: "**FunctionGemma (Google, 270M):** uma [variante do Gemma 3 2" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- pt sections.appliances.items.1: "**Home-FunctionGemma-270m (comunidade, 270M):** um [fine-tun" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- pt sections.appliances.items.2: "**Qwen3 0.6B–4B (Alibaba):** uma família de modelos densos c" -> Qwen3 entry extended with Qwen3.5
+- pt sections.appliances.items.3: "**Llama 3.2 1B e 3B (Meta):** projetados para rodar no dispo" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- pt sections.appliances.items.4: "**Gemma 3 1B/4B e Phi-4-mini (3,8B):** opções de 1 a 4 bilhõ" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- pt sections.appliances.items.5: "O modelo recebe texto, não áudio: uma etapa separada de fala" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- pt sections.appliances.items.6: "Não encontramos uma comparação pública direta de chamada de " -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- pt sections.limits.content: "**Modelos pequenos são a escolha certa para a análise de com" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- pt sections.limits.items.1: "Modelos pequenos são mais propensos do que os grandes a inte" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- pt sections.differs.content: "**Este artigo explica por que modelos pequenos são a escolha" -> reader-facing "cross-cluster" jargon removed
+- pt sections.differs.items.2: "Para opções de modelos de linguagem pequenos específicas par" -> reader-facing "cross-cluster" jargon removed
+- pt sections.faqSection.faqs.0.a: "Não necessariamente para essa tarefa específica — a precisão" -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- pt sections.faqSection.faqs.1.a: "Aproximadamente 1 a 4 bilhões de parâmetros é a faixa prátic" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- pt sections.faqSection.faqs.2.a: "Modelos muito pequenos podem rodar em um Pi, embora lentamen" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- pt sections.faqSection.faqs.4.a: "Um modelo menor e bem delimitado, que só precisa mapear coma" -> "inherently less prone" was an unsupported safety claim
+- pt sections.faqSection.faqs.5.a: "Este artigo cita modelos de exemplo na seção “Modelos pequen" -> section name in the answer now matches the section heading
+- pt sections.faqSection.faqs.6.a: "Sim — uma contagem menor de parâmetros se traduz diretamente" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- pt sections.faqSection.faqs.7.a: "Pontos de partida comuns: o FunctionGemma do Google (270M) e" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- pt sections.faqSection.faqs.8.a: "O tamanho o torna candidato para hardware com poucos recurso" -> extended with the untuned benchmark result
+- pt sections.relatedReading.items.3: "[Modelos LLM móveis: Phi, Gemma, SmolLM](/pt/power-local-llm" -> reader-facing "cross-cluster" jargon removed
+- pt schema.description: "Por que o controle por voz e a automação da casa inteligente" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- pt schema.url: "https://www.promptquorum.com/pt/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- pt schema.author.sameAs: "https://www.linkedin.com/in/hanskuepper/" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- pt schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- pt schema.about.0.name: "Modelos de linguagem pequenos" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- pt schema.about.2.name: "IA para automação residencial" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- pt faqSchema.mainEntity.0.acceptedAnswer.text: "Não necessariamente — a precisão de chamada de função para c" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- pt faqSchema.mainEntity.1.acceptedAnswer.text: "Aproximadamente 1 a 4 bilhões de parâmetros — pequeno o sufi" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- pt faqSchema.mainEntity.2.acceptedAnswer.text: "Este artigo cita modelos de exemplo na seção “Modelos pequen" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- pt faqSchema.mainEntity.3.acceptedAnswer.text: "Sim — uma contagem menor de parâmetros se traduz diretamente" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- pt faqSchema.mainEntity.4.acceptedAnswer.text: "Pontos de partida comuns: o FunctionGemma do Google (270M) e" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- pt faqSchema.mainEntity.5.acceptedAnswer.text: "O tamanho o torna candidato para hardware com poucos recurso" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ar seoTitle: "نماذج اللغة الصغيرة للمنزل الذكي (⁨2026⁩)" -> under the title budget or did not cover the appliance query; replaced by a budget-length title
+- ar intro: "نماذج اللغة الصغيرة — التي تتراوح تقريبًا بين مليار و4 مليار" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- ar metaDescription: "لماذا يفضّل التحكم الصوتي والأتمتة في المنزل الذكي نماذج الل" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- ar twitterDescription: "نماذج اللغة الصغيرة للتحكم في المنزل الذكي: لماذا تتفوق النم" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- ar leadAnswerBlock: "**يفضّل التحكم الصوتي والأتمتة في المنزل الذكي نماذج اللغة ا" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- ar quickAnswerTop.ar.answer: "التحكم في المنزل الذكي مهمة ضيقة — تفسير أمر منطوق أو مكتوب " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar quickAnswerTop.ar.bullets.0: "المهمة ضيقة: تحليل الأمر → استدعاء وظيفة الجهاز، وليست استدل" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar quickAnswerTop.ar.bullets.1: "تعمل النماذج الصغيرة (بين مليار و4 مليارات معلمة تقريبًا) بز" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar quickAnswerTop.ar.bullets.2: "تكفي وحدة معالجة رسومات/معالج عصبي مدمج قادر — لا حاجة إلى و" -> "integrated GPU/NPU is enough" had no source; removed
+- ar quickAnswerTop.ar.bullets.3: "تظل النماذج الأكبر مفيدة للأسئلة المفتوحة، ويتم توجيهها بشكل" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar quickAnswerTop.ar.bullets.4: "راجع القائمة المختصرة لاختيار النماذج للحصول على توصيات محدد" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar snippetBlocks.0.content: "تتعامل نماذج اللغة الصغيرة (بين مليار و4 مليارات معلمة تقريب" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar snippetBlocks.1.content: "نموذج الذكاء الاصطناعي الكبير أشبه بموسوعي يعرف الكثير عن كل" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar sections.tldr.items.0: "التحكم في المنزل الذكي مهمة ضيقة (تحليل الأمر → استدعاء الوظ" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar sections.tldr.items.1: "تعمل النماذج الصغيرة (بين مليار و4 مليارات معلمة تقريبًا) بز" -> "integrated GPU/NPU is enough" had no source; removed
+- ar sections.tldr.items.2: "تهم دقة استدعاء الوظائف أكثر من اتساع المعرفة العامة لهذه ال" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar sections.tldr.items.3: "تظل النماذج الأكبر مفيدة للأسئلة المفتوحة — يمكن للإعداد الت" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar sections.tldr.items.4: "للحصول على توصيات محددة وحالية، راجع القائمة المختصرة لأفضل " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar sections.tldr.items.5: "في الأجهزة المنزلية الذكية تكفي النماذج دون مليار معامل (مثل" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar sections.whySmall.content: "**زمن الاستجابة هو العامل الحاسم في التحكم الصوتي — يحتاج أم" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ar sections.whySmall.items.0: "يحتاج النموذج الكبير إلى حساب أكبر بكثير لكل رمز يتم توليده،" -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- ar sections.whySmall.items.2: "يعني تشغيل نموذج صغير محليًا أيضًا متطلبات أجهزة أقل — راجع " -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- ar sections.functionCalling.content: "**القدرة التي تهم فعليًا للتحكم في المنزل الذكي هي استدعاء ا" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ar sections.functionCalling.items.0: "يمكن لنموذج تم ضبطه بدقة أو قادر تحديدًا على استدعاء الوظائف" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ar sections.functionCalling.items.2: "قيّم نموذجًا مرشحًا بناءً على دقة استدعاء الوظائف لقائمة الك" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ar sections.appliances.content: "**في الأجهزة المنزلية الذكية يمتد النطاق العملي إلى ما دون م" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ar sections.appliances.items.0: "**FunctionGemma (Google, 270M):** [نسخة من Gemma 3 270M مضبو" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ar sections.appliances.items.1: "**Home-FunctionGemma-270m (المجتمع, 270M):** [نسخة مضبوطة من" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ar sections.appliances.items.2: "**Qwen3 0.6B–4B (Alibaba):** عائلة من النماذج الكثيفة تدعم ا" -> Qwen3 entry extended with Qwen3.5
+- ar sections.appliances.items.3: "**Llama 3.2 1B و3B (Meta):** مصمَّمة للتشغيل على الجهاز مع د" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ar sections.appliances.items.4: "**Gemma 3 1B/4B وPhi-4-mini (3.8B):** خيارات من 1 إلى 4 مليا" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- ar sections.appliances.items.5: "يستقبل النموذج نصًا وليس صوتًا: تتولى خطوة منفصلة لتحويل الك" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ar sections.appliances.items.6: "لم نجد مقارنة عامة مباشرة لاستدعاء الدوال في أوامر المنزل ال" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- ar sections.limits.content: "**النماذج الصغيرة هي الخيار الصحيح لتحليل الأوامر المنظمة، و" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- ar sections.limits.items.1: "النماذج الصغيرة أكثر عرضة من الكبيرة لإساءة تفسير الصياغات ا" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- ar sections.differs.content: "**يوضح هذا المقال لماذا تُعد النماذج الصغيرة الاختيار المعما" -> reader-facing "cross-cluster" jargon removed
+- ar sections.differs.items.2: "للحصول على خيارات نماذج لغة صغيرة خاصة بالأجهزة المحمولة (سي" -> reader-facing "cross-cluster" jargon removed
+- ar sections.faqSection.faqs.0.a: "ليس بالضرورة لهذه المهمة المحددة — تعتمد دقة استدعاء الوظائف" -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- ar sections.faqSection.faqs.1.a: "النطاق العملي الذي يتناوله هذا المقال هو تقريبًا بين مليار و" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ar sections.faqSection.faqs.2.a: "يمكن تشغيل نماذج صغيرة جدًا على جهاز Pi، وإن كان ذلك ببطء — " -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ar sections.faqSection.faqs.4.a: "النموذج الأصغر والمحدد النطاق جيدًا، والذي يحتاج فقط إلى ربط" -> "inherently less prone" was an unsupported safety claim
+- ar sections.faqSection.faqs.6.a: "نعم — يترجم عدد المعلمات الأصغر مباشرة إلى متطلبات ذاكرة أقل" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ar sections.faqSection.faqs.7.a: "نقاط انطلاق شائعة: FunctionGemma من Google (270M) ونسخته الم" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- ar sections.faqSection.faqs.8.a: "يجعله حجمه مرشحًا للعتاد محدود الموارد: فالنموذج المجتمعي Ho" -> extended with the untuned benchmark result
+- ar sections.relatedReading.items.3: "[نماذج LLM للأجهزة المحمولة: Phi وGemma وSmolLM](/ar/power-l" -> reader-facing "cross-cluster" jargon removed
+- ar schema.description: "لماذا يفضّل التحكم الصوتي والأتمتة في المنزل الذكي نماذج الل" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ar schema.url: "https://www.promptquorum.com/ar/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ar schema.author.sameAs: "https://www.linkedin.com/in/hanskuepper/" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ar schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ar schema.about.2.name: "ذكاء اصطناعي لأتمتة المنزل" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ar faqSchema.mainEntity.0.acceptedAnswer.text: "ليس بالضرورة — تعتمد دقة استدعاء الوظائف للأوامر المنظمة على" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ar faqSchema.mainEntity.1.acceptedAnswer.text: "تقريبًا بين مليار و4 مليارات معلمة — صغير بما يكفي للعمل بسر" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ar faqSchema.mainEntity.3.acceptedAnswer.text: "نعم — يترجم عدد المعلمات الأصغر مباشرة إلى متطلبات ذاكرة أقل" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ar faqSchema.mainEntity.4.acceptedAnswer.text: "نقاط انطلاق شائعة: FunctionGemma من Google (270M) ونسخته الم" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ar faqSchema.mainEntity.5.acceptedAnswer.text: "يجعله حجمه مرشحًا للعتاد محدود الموارد: فالنموذج المجتمعي Ho" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ko intro: "소형 언어 모델—대략 10억~40억 파라미터—은 스마트홈 음성 및 자동화 제어에 실용적인 선택입니다. 전반적" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- ko metaDescription: "스마트홈 음성 및 자동화 제어가 대형 범용 LLM보다 소형 언어 모델을 선호하는 이유—지연 시간, 온디바이스" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- ko twitterDescription: "스마트홈 제어를 위한 소형 언어 모델: 10억~40억 파라미터 모델이 지연 시간과 온디바이스 실현 가능성에서" -> over or off the meta budget and promised a small-beats-large verdict; replaced by what the page now shows
+- ko leadAnswerBlock: "**스마트홈 음성 및 자동화 제어는 대형 범용 LLM보다 소형 언어 모델(대략 10억~40억 파라미터)을 선" -> fixed 1B-4B framing was too narrow and the lead did not mention built-in commands; rewritten answer-first
+- ko quickAnswerTop.ko.answer: "스마트홈 제어는 좁은 작업입니다—음성 또는 텍스트로 입력된 명령을 해석하여 특정 기기 동작에 매핑하는 것—대" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko quickAnswerTop.ko.bullets.0: "작업이 좁음: 명령 파싱 → 기기 함수 호출, 개방형 추론이 아님" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko quickAnswerTop.ko.bullets.1: "소형 모델(대략 10억~40억 파라미터)은 사양이 소박한 하드웨어에서도 훨씬 낮은 지연 시간으로 실행됨" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko quickAnswerTop.ko.bullets.2: "성능이 좋은 내장 GPU/NPU면 충분함—이 특정 작업에는 개별 GPU가 필요하지 않음" -> "integrated GPU/NPU is enough" had no source; removed
+- ko quickAnswerTop.ko.bullets.3: "더 큰 모델은 개방형 질문에 여전히 유용하며, 필요 시 별도로 라우팅됨" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko quickAnswerTop.ko.bullets.4: "구체적인 현재 모델 추천은 모델 추천 목록을 참조하세요" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko snippetBlocks.0.content: "소형 언어 모델(대략 10억~40억 파라미터)은 대형 범용 LLM보다 낮은 지연 시간으로 스마트홈 명령 파싱" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko snippetBlocks.1.content: "거대한 AI 모델은 모든 것에 대해 많이 알지만 답하는 데 시간이 더 걸리는 제너럴리스트와 같습니다. 소형 " -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko sections.tldr.items.0: "스마트홈 제어는 좁은 작업(명령 파싱 → 함수 호출)이며, 소형 모델이 이를 잘 처리함" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko sections.tldr.items.1: "소형 모델(대략 10억~40억 파라미터)은 사양이 소박한 로컬 하드웨어에서도 낮은 지연 시간으로 실행됨—성능" -> "integrated GPU/NPU is enough" had no source; removed
+- ko sections.tldr.items.2: "이 특정 작업에서는 함수 호출 정확도가 일반 지식의 폭보다 더 중요함" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko sections.tldr.items.3: "더 큰 모델은 개방형 질문에 여전히 유용함—필요 시 설정에서 별도로 라우팅할 수 있음" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko sections.tldr.items.4: "구체적인 현재 모델 추천은 스마트홈 제어용 최고의 로컬 LLM 모델 목록을 참조하세요" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko sections.tldr.items.5: "스마트 가전은 고정된 동작 목록이라면 10억 파라미터 미만(예: FunctionGemma 270M)으로 충분" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko sections.whySmall.content: "**음성 제어에서 결정적인 요인은 지연 시간입니다—스마트홈 명령은 실시간에 가깝게 실행되어야 하며, 로컬 하" -> restated to include Home Assistant local command handling and public benchmark results instead of unsupported latency certainty
+- ko sections.whySmall.items.0: "대형 모델은 생성되는 토큰마다 상당히 더 많은 연산을 필요로 하며, 이는 동일한 로컬 하드웨어에서 더 느린 " -> general compute argument now stated in the section lead; replaced by the documented local-command setting
+- ko sections.whySmall.items.2: "소형 모델을 로컬로 실행하면 하드웨어 요구 사항도 낮아집니다—소형 모델을 감당할 수 있는 기기와 더 큰 모델" -> same point kept, now with a link to the hardware guide and a measure-it caveat
+- ko sections.functionCalling.content: "**스마트홈 제어에 실제로 중요한 역량은 신뢰할 수 있는 함수 호출입니다—자연어를 특정 Home Assist" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ko sections.functionCalling.items.0: "함수 호출에 맞게 미세 조정되었거나 본래 그 능력이 뛰어난 모델은 "거실을 더 따뜻하게 해줘"를 올바른 온도" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ko sections.functionCalling.items.2: "소형 모델 중에서 선택할 때는 일반적인 벤치마크 점수가 아니라, 당신의 구체적인 엔티티 목록에 대한 함수 호" -> now states the documented tool-support requirement and default model of the Ollama integration
+- ko sections.appliances.content: "**스마트 가전에서는 실용적인 범위가 10억 파라미터 미만까지 내려갑니다. 2억 7천만 파라미터의 함수 호출" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ko sections.appliances.items.0: "**FunctionGemma(Google, 270M):** [함수 호출용으로 조정된 Gemma 3 270M " -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ko sections.appliances.items.1: "**Home-FunctionGemma-270m(커뮤니티, 270M):** Home Assistant의 Ass" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ko sections.appliances.items.2: "**Qwen3 0.6B–4B(Alibaba):** 도구 호출을 지원하는 dense 모델 계열이며, 4B는 [" -> Qwen3 entry extended with Qwen3.5
+- ko sections.appliances.items.3: "**Llama 3.2 1B·3B(Meta):** 기기 내 실행을 염두에 두고 설계되었고 도구 호출을 지원합니" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ko sections.appliances.items.4: "**Gemma 3 1B/4B 및 Phi-4-mini(3.8B):** 명령 표현이 자유로울 때 고려할 10억~" -> Gemma 3 was offered for device control although its Ollama entry has no tools tag; corrected
+- ko sections.appliances.items.5: "모델이 받는 것은 오디오가 아니라 텍스트입니다. 별도의 음성 인식(음성→텍스트) 단계가 먼저 음성 명령을 텍" -> updated with primary-source detail (link moved, licence, speech-to-text timings, caveats)
+- ko sections.appliances.items.6: "이 크기대에서 스마트홈 명령의 함수 호출을 직접 비교한 공개 벤치마크는 찾지 못했습니다. 결정하기 전에 직접" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- ko sections.limits.content: "**소형 모델은 구조화된 명령 파싱에는 올바른 선택이지만, 개방형 질문, 복잡한 다단계 추론, 또는 폭넓은 " -> unsupported comparison or absolute wording softened (risk-checker finding)
+- ko sections.limits.items.1: "소형 모델은 대형 모델보다 모호한 표현을 잘못 해석하기 쉽습니다—명확하고 일관된 명령 표현과 범위가 잘 정해" -> unsupported comparison or absolute wording softened (risk-checker finding)
+- ko sections.differs.content: "**이 글은 왜 소형 모델이 스마트홈 제어에 올바른 아키텍처 선택인지 설명하며, 모델 추천 목록은 실제로 실" -> reader-facing "cross-cluster" jargon removed
+- ko sections.differs.items.2: "모바일 기기 전용 소형 언어 모델 옵션(다른 하드웨어 맥락)은 클러스터 간 모바일 LLM 모델 가이드를 참조" -> reader-facing "cross-cluster" jargon removed
+- ko sections.faqSection.faqs.0.a: "이 특정 작업에서는 반드시 그렇지는 않습니다—구조화된 명령에 대한 함수 호출 정확도는 전체 파라미터 수보다 " -> "not necessarily less accurate" contradicted by public scores for untuned small models
+- ko sections.faqSection.faqs.1.a: "이 글에서 다루는 실용적인 범위는 대략 10억에서 40억 파라미터입니다—개별 GPU 없이도 미니 PC의 내장" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ko sections.faqSection.faqs.2.a: "매우 작은 모델은 Pi에서 실행할 수 있지만 속도는 느립니다—이 작업 부하에 대해 Pi와 미니 PC 사이의 " -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ko sections.faqSection.faqs.4.a: "알려진 엔티티 목록에 명령을 매핑하기만 하면 되는, 더 작고 범위가 잘 정해진 모델은 더 폭넓게 추론하도록 " -> "inherently less prone" was an unsupported safety claim
+- ko sections.faqSection.faqs.6.a: "네—더 적은 파라미터 수는 직접적으로 더 낮은 메모리 요구 사항으로 이어지며, 이는 소형 모델이 개별 GPU" -> iGPU/NPU and memory wording replaced by sourced download sizes and a measure-it caveat
+- ko sections.faqSection.faqs.7.a: "일반적인 출발점은 고정된 동작 목록용인 Google의 FunctionGemma(270M)와 그 Home As" -> "no public head-to-head comparison" was wrong: the Home LLM Leaderboard exists
+- ko sections.faqSection.faqs.8.a: "크기로 보면 저사양 하드웨어의 후보가 됩니다. 커뮤니티 모델 Home-FunctionGemma-270m은 R" -> extended with the untuned benchmark result
+- ko sections.relatedReading.items.3: "[모바일 LLM 모델: Phi, Gemma, SmolLM](/ko/power-local-llm/mobile-" -> reader-facing "cross-cluster" jargon removed
+- ko schema.description: "스마트홈 음성 및 자동화 제어가 대형 범용 LLM보다 소형 언어 모델을 선호하는 이유." -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ko schema.url: "https://www.promptquorum.com/ko/smart-home/local-small-langu" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ko schema.author.sameAs: "https://www.linkedin.com/in/hanskuepper/" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ko schema.publisher.url: "https://www.promptquorum.com" -> hand-written TechArticle block removed: the renderer generates it, with the canonical author from src/lib/author.ts (inline author object broke Rule 50)
+- ko faqSchema.mainEntity.0.acceptedAnswer.text: "반드시 그렇지는 않습니다—구조화된 명령에 대한 함수 호출 정확도는 전체 파라미터 수보다 작업 적합성에 더 좌" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ko faqSchema.mainEntity.1.acceptedAnswer.text: "대략 10억에서 40억 파라미터입니다—미니 PC의 내장 GPU나 NPU에서 반응성 있게 실행될 만큼 충분히 " -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ko faqSchema.mainEntity.3.acceptedAnswer.text: "네—더 적은 파라미터 수는 직접적으로 더 낮은 메모리 요구 사항으로 이어집니다." -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ko faqSchema.mainEntity.4.acceptedAnswer.text: "일반적인 출발점은 고정된 동작 목록용인 Google의 FunctionGemma(270M)와 그 Home As" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+- ko faqSchema.mainEntity.5.acceptedAnswer.text: "크기로 보면 저사양 하드웨어의 후보가 됩니다. 커뮤니티 모델 Home-FunctionGemma-270m은 R" -> hand-written FAQPage removed: it held 6 of 9 FAQs with shortened answers; the renderer generates it from the visible text
+
+- "Small Language Models for Smart Home Control (2026)" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "Which specific small models should I use?" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "This article names example models in its "Small Models for S" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "Kleine Sprachmodelle für die Smart-Home-Steuerung (2026)" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "Welche konkreten kleinen Modelle sollte ich verwenden?" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "Dieser Artikel nennt Beispielmodelle im Abschnitt „Kleine Mo" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "Petits modèles de langage pour le contrôle de la maison conn" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "スマートホーム制御のための小規模言語モデル（2026年）" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "この記事では「スマート家電向けの小型モデル」の節で例となるモデルを挙げています。Ollamaタグとハードウェア別の目安を" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "本文在“适用于智能家电的小型模型”一节列出了示例模型;如需包含Ollama标签和硬件档位、面向Home Assistan" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "Modelos de lenguaje pequeños para el control del hogar intel" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "Modelos de linguagem pequenos para o controle da casa inteli" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "نماذج اللغة الصغيرة للتحكم في المنزل الذكي (⁨2026⁩)" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "ما النماذج الصغيرة المحددة التي يجب أن أستخدمها؟" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "يذكر هذا المقال نماذج أمثلة في قسم «نماذج صغيرة للأجهزة المن" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "스마트홈 제어를 위한 소형 언어 모델 (2026년)" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "구체적으로 어떤 소형 모델을 사용해야 하나요?" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+- "이 글은 ‘스마트 가전을 위한 소형 모델’ 섹션에서 예시 모델을 소개합니다. Ollama 태그와 하드웨어 등" -> duplicate inside the removed hand-written schema/faqSchema block; the same text is still on the page
+
+## 2026-12-18 (vs 7dc3dced6)
+- Small Language Models for Smart Home & Appliances (2026)
+- Small language models, from a few hundred million to about 4 billion parameters, can turn a spoken or typed command into a device action on your own hardware. This article explains which sizes work, what public test data shows, which commands need no model at all, and what to keep out of voice contr
+- Which small local AI models can run smart home or appliance commands: Home Assistant tool support, public benchmark scores, model sizes and safety limits.
+- Small local AI models for smart home commands: what a public Home Assistant benchmark shows, which need tool support, and what to keep off voice control.
+- **For local smart home control, start with Home Assistant\'s built-in commands and add a small local AI model only for looser phrasing.** On one public Home Assistant benchmark, Qwen3.5 4B scored far higher than untuned models under 2B parameters.
+- Turning a command into a device action is a narrow task, and a smaller model needs less memory and compute than a larger one, so it answers sooner on the same hardware. Home Assistant\'s built-in agent handles standard commands without any language model. A model helps with looser phrasing, but very
+- Standard commands: Home Assistant handles them without a language model
+- Looser phrasing: a local model with tool support, for example Qwen3.5 4B
+- Fixed action lists: small fine-tuned models, tested on your own devices
+- Very small untuned models scored low on a public benchmark
+- Expose only the devices you want voice control to reach
+- Keep Locks, Heating and Alarms Under Control
+- Small language models (up to about 4B parameters) can map smart home commands to device actions on local hardware, but accuracy drops sharply for the smallest untuned ones.
+- A big AI model is like a generalist who knows a lot but takes longer to answer. A small model is like a specialist that needs less powerful hardware. A very small one that was not trained for your devices will often pick the wrong action.
+- Turning a command into a device action is a narrow task that small local AI models can do
+- Home Assistant\'s built-in agent handles standard commands first, without a language model
+- On a public Home Assistant benchmark small-home set, Qwen3.5 4B scored 88.3%, Qwen3 1.7B 60.2% and untuned FunctionGemma 270M 9.4%
+- Home Assistant AI tools need a model with tool support; Gemma 3 in the Ollama library has no tools tag
+- Check what is exposed before adding voice control: locks, garage doors and heating need deliberate choices
+- For current model picks and hardware tiers, see the [best local LLM models for smart home control](/smart-home/best-local-llm-models-smart-home) shortlist
+- **Voice control feels slow when the model is too big for the hardware: on the same machine, a smaller model needs less memory and compute per answer than a larger one.**
+- Home Assistant\'s [Prefer handling commands locally](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) setting is on by default: the built-in agent tries each command first and answers quickly, and only commands it does not understand go to the AI model.
+- Smaller models need less hardware — see the [best hardware for a local smart home](/smart-home/best-hardware-for-local-smart-home) guide. How fast a model answers depends on your hardware and on how many devices you expose, so measure it.
+- **Home Assistant can only let a model control devices if the model supports tools, also called function calling.**
+- A model with tool support can map "make the living room warmer" to a climate action, but it can also pick the wrong device or value.
+- In the [Ollama integration](https://www.home-assistant.io/integrations/ollama/), only models that support tools can use AI tools. The default model is qwen3:4b-instruct, Home Assistant warns that smaller local models are more likely to make mistakes, and some small models chat less well once AI tool
+- Test each candidate with your own entity list and your own phrasing, not with general benchmark scores.
+- **On the [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), a community project, results below the 4B class vary widely: Ministral 3 3B comes close to the 4B models, while Qwen3 1.7B and untuned FunctionGemma 270M score far lower.** The small-
+- hua-1.7b (Qwen3 1.7B fine-tune)
+- FunctionGemma 270M (untuned)
+- These are not our tests. The scores come from different dates and software setups and have error margins of several points.
+- Hardware differs: most small local models there ran on an 8 GB GeForce GTX 1070, FunctionGemma ran on a CPU only, and Gemma 4 E2B ran with reasoning disabled.
+- Llama 3.2 1B and 3B, Gemma 3 and Phi-4-mini have no result on this leaderboard.
+- **For smart appliances, the range extends below 1B parameters, but a 270M model needs fine-tuning for your action list, while models around 4B handle looser phrasing better.** Which one fits depends on how many actions the appliance exposes and how much memory it has.
+- **FunctionGemma (Google, 270M):** a [Gemma 3 270M variant for function calling](https://gemma.ai/models/functiongemma/). Google names smart home as a fit for an application with a defined set of actions and recommends fine-tuning; its [model card](https://gemma.ai/models/functiongemma/model-card/) s
+- **Qwen3 and Qwen3.5 (Alibaba):** dense model families with tool-calling support; Qwen3.5 4B is on the [model-picks shortlist](/smart-home/best-local-llm-models-smart-home).
+- **Llama 3.2 1B and 3B (Meta):** meant for on-device use, with tool-calling support, under the [Llama 3.2 Community License](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct); the 3B size is on the shortlist.
+- **Phi-4-mini (3.8B, Microsoft, MIT license):** supports tool calling; its [model card](https://huggingface.co/microsoft/Phi-4-mini-instruct) notes that it can sometimes invent function names.
+- **Gemma 3 1B and 4B:** they can chat, but their Ollama library entry has no tools tag, so Home Assistant\'s Ollama integration cannot use them to control devices. Gemma 4 E2B does have tool support.
+- The language model receives text, not audio. In Home Assistant\'s [local voice pipeline](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/), Speech-to-Phrase takes under a second on a Home Assistant Green or Raspberry Pi 4 but supports only a subset of commands; Whisper takes
+- If you build your own appliance, check every model output in code against the allowed actions and value ranges before anything is switched.
+- **Small models suit structured command parsing, but not open-ended questions, complex multi-step reasoning, or tasks requiring broad world knowledge.**
+- Small models are more prone to misinterpreting ambiguous phrasing than larger models — clear, consistent command phrasing and well-scoped entity names reduce this risk, but they do not remove it.
+- Keep Locks, Heating and Alarms Under Control
+- **Home Assistant [exposes common devices automatically](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/), including lights, switches and covers, and garage doors and gates count as covers, so check the list before adding voice control.**
+- Locks, alarm control panels and scripts stay unexposed until you expose them. Do so only deliberately, and do not let unlocking or opening depend on a voice command alone.
+- Expose as few entities as you need ([best practices](https://www.home-assistant.io/voice_control/best_practices/)), and consider turning off the option that exposes new entities.
+- The "Home Assistant" tool set in the [Ollama integration](https://www.home-assistant.io/integrations/ollama/) can reach all entities, including ones you never exposed. It is meant for administrators, not voice satellites; use the Assist tool set for voice.
+- Keep heating limits, smoke and CO alarms and safety cut-offs in the devices themselves; do not rely on a model for them.
+- Commands stay on your network only if speech-to-text, the model and text-to-speech all run locally. A cloud model or cloud speech service sends data out, and downloads and updates use the internet.
+- **This article explains why small models can be a good fit for smart home control; the model-picks shortlist recommends specific current models to run.**
+- For small language models on phones and tablets, a different hardware context, see the guide on [mobile LLM models](/power-local-llm/mobile-llm-models-phi4-gemma-smollm).
+- Often, yes, if it is not tuned for the task: on the Home LLM Leaderboard small-home set, Qwen3 1.7B scored 60.2% against 88.3% for Qwen3.5 4B. Fine-tuning can close much of the gap: hua-1.7b, a Qwen3 1.7B fine-tune, scored 89.8% on that set, but 68.0% against 81.1% on the full set.
+- Here, models from a few hundred million to about 4 billion parameters. Google\'s FunctionGemma, with 270 million, is at the low end.
+- Very small models can run on a Raspberry Pi, and Home-FunctionGemma-270m is quantized for such hardware. Larger models respond slowly there, so see the best hardware for a local smart home guide and measure before relying on it.
+- Limiting a model to a known list of devices gives it fewer things to confuse, but small models still make more mistakes, so size alone does not prevent errors. See the hallucination-reduction guide for specific techniques.
+- Yes. In the Ollama library, FunctionGemma is a download of about 0.3 GB, Qwen3 1.7B about 1.4 GB and Qwen3 4B about 2.5 GB. Running a model needs additional memory for the context, which is 8,192 tokens by default in Home Assistant.
+- For looser phrasing, start with a model around 4B that supports tools, such as Qwen3.5 4B. For a fixed action list, a small fine-tuned model such as Home-FunctionGemma-270m can be a candidate. Public results cover only some of these models, so test on your own devices.
+- Its size makes it a candidate for low-resource hardware: FunctionGemma is about a 0.3 GB download, and the community Home-FunctionGemma-270m is quantized for devices such as a Raspberry Pi. Untuned, it scored 9.4% on a public Home Assistant benchmark, so fine-tune it and measure on your own hardware
+- [Mobile LLM Models: Phi, Gemma, SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — small language models on mobile hardware
+- [Home Assistant: Ollama integration](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant: AI conversation agent and local command handling](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant: exposing devices to voice assistants](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant: voice best practices](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant: fully local voice assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard (home-assistant-datasets)](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [FunctionGemma model card](https://gemma.ai/models/functiongemma/model-card/)
+- [Home-FunctionGemma-270m model card](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Phi-4-mini model card](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Ollama model library](https://ollama.com/library)
+- Kleine Sprachmodelle für Smart Home und Geräte (2026)
+- Kleine Sprachmodelle, von einigen hundert Millionen bis etwa 4 Milliarden Parametern, können einen gesprochenen oder getippten Befehl auf deiner eigenen Hardware in eine Geräteaktion umsetzen. Dieser Artikel erklärt, welche Größen funktionieren, was öffentliche Testdaten zeigen, welche Befehle gar k
+- Welche kleinen lokalen KI-Modelle steuern Smart Home oder Geräte: Tool-Support in Home Assistant, öffentliche Benchmarkwerte, Modellgrößen, Sicherheit.
+- Kleine lokale KI-Modelle für Smart-Home-Befehle: Was ein öffentlicher Home-Assistant-Benchmark zeigt, welche Tool-Support brauchen und was du schützt.
+- **Für die lokale Smart-Home-Steuerung beginnst du mit den eingebauten Befehlen von Home Assistant und ergänzt ein kleines lokales KI-Modell nur für freiere Formulierungen.** In einem öffentlichen Home-Assistant-Benchmark schnitt Qwen3.5 4B weit besser ab als untrainierte Modelle unter 2 Milliarden P
+- Einen Befehl in eine Geräteaktion umzusetzen ist eine eng begrenzte Aufgabe, und ein kleineres Modell braucht weniger Speicher und Rechenleistung als ein größeres, antwortet also auf derselben Hardware früher. Der eingebaute Agent von Home Assistant verarbeitet Standardbefehle ganz ohne Sprachmodell
+- Standardbefehle: Home Assistant verarbeitet sie ohne Sprachmodell
+- Freiere Formulierungen: ein lokales Modell mit Tool-Support, etwa Qwen3.5 4B
+- Feste Aktionslisten: kleine feinabgestimmte Modelle, getestet auf deinen Geräten
+- Sehr kleine untrainierte Modelle schnitten in einem öffentlichen Benchmark schwach ab
+- Gib nur die Geräte frei, die die Sprachsteuerung erreichen soll
+- Öffentliche Benchmarkergebnisse
+- Schlösser, Heizung und Alarm unter Kontrolle behalten
+- Kleine Sprachmodelle (bis etwa 4 Milliarden Parameter) können Smart-Home-Befehle auf lokaler Hardware in Geräteaktionen umsetzen, doch bei den kleinsten untrainierten sinkt die Genauigkeit stark.
+- Ein großes KI-Modell ist wie ein Generalist, der viel weiß, aber länger für eine Antwort braucht. Ein kleines Modell ist wie ein Spezialist, der weniger leistungsfähige Hardware braucht. Ein sehr kleines, das nicht auf deine Geräte trainiert wurde, wählt oft die falsche Aktion.
+- Einen Befehl in eine Geräteaktion umzusetzen ist eine eng begrenzte Aufgabe, die kleine lokale KI-Modelle erledigen können
+- Der eingebaute Agent von Home Assistant verarbeitet Standardbefehle zuerst, ohne Sprachmodell
+- Im Small-Home-Set eines öffentlichen Home-Assistant-Benchmarks erreichte Qwen3.5 4B 88,3 %, Qwen3 1.7B 60,2 % und das untrainierte FunctionGemma 270M 9,4 %
+- Für KI-Tools in Home Assistant braucht das Modell Tool-Support; Gemma 3 hat in der Ollama-Bibliothek kein Tools-Tag
+- Prüfe vor der Sprachsteuerung, was freigegeben ist: Schlösser, Garagentore und Heizung brauchen bewusste Entscheidungen
+- Aktuelle Modellempfehlungen und Hardwarestufen findest du in der Auswahl der [besten lokalen LLM-Modelle für die Smart-Home-Steuerung](/de/smart-home/best-local-llm-models-smart-home)
+- **Sprachsteuerung wirkt träge, wenn das Modell zu groß für die Hardware ist: Auf demselben Rechner braucht ein kleineres Modell weniger Speicher und Rechenleistung pro Antwort als ein größeres.**
+- Die Einstellung [Befehle bevorzugt lokal verarbeiten](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) („Prefer handling commands locally“) von Home Assistant ist standardmäßig aktiv: Der eingebaute Agent versucht jeden Befehl zuerst und antwortet schnell, und nur Befe
+- Kleinere Modelle brauchen weniger Hardware — siehe den Guide zur [besten Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home). Wie schnell ein Modell antwortet, hängt von deiner Hardware und der Zahl der freigegebenen Geräte ab, also miss es nach.
+- **Home Assistant lässt ein Modell nur dann Geräte steuern, wenn es Tools unterstützt, auch Function Calling genannt.**
+- Ein Modell mit Tool-Support kann „mach das Wohnzimmer wärmer“ auf eine Klima-Aktion abbilden, es kann aber auch das falsche Gerät oder den falschen Wert wählen.
+- In der [Ollama-Integration](https://www.home-assistant.io/integrations/ollama/) können nur Modelle mit Tool-Support KI-Tools nutzen. Standardmodell ist qwen3:4b-instruct, Home Assistant warnt, dass kleinere lokale Modelle eher Fehler machen, und manche kleinen Modelle chatten schlechter, sobald KI-T
+- Teste jeden Kandidaten mit deiner eigenen Entitätenliste und deinen eigenen Formulierungen, nicht mit allgemeinen Benchmarkwerten.
+- Öffentliche Benchmarkergebnisse
+- **Im [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), einem Community-Projekt, gehen die Ergebnisse unterhalb der 4B-Klasse weit auseinander: Ministral 3 3B kommt an die 4B-Modelle heran, während Qwen3 1.7B und das untrainierte FunctionGemma
+- hua-1.7b (Qwen3-1.7B-Feinabstimmung)
+- FunctionGemma 270M (untrainiert)
+- Das sind nicht unsere Tests. Die Werte stammen von verschiedenen Zeitpunkten und Software-Setups und haben Fehlerspannen von mehreren Punkten.
+- Die Hardware unterscheidet sich: Die meisten kleinen lokalen Modelle liefen dort auf einer GeForce GTX 1070 mit 8 GB, FunctionGemma lief nur auf der CPU, und Gemma 4 E2B lief mit deaktiviertem Reasoning.
+- Llama 3.2 1B und 3B, Gemma 3 und Phi-4-mini haben in diesem Leaderboard kein Ergebnis.
+- **Für smarte Geräte reicht die Spanne unter 1 Milliarde Parameter, doch ein 270M-Modell braucht eine Feinabstimmung auf deine Aktionsliste, während Modelle um 4B freie Formulierungen besser verkraften.** Welches passt, hängt davon ab, wie viele Aktionen das Gerät anbietet und wie viel Speicher es ha
+- **FunctionGemma (Google, 270M):** eine [Gemma-3-270M-Variante für Function Calling](https://gemma.ai/models/functiongemma/). Google nennt Smart Home als passend für eine Anwendung mit fest definierten Aktionen und empfiehlt Feinabstimmung; laut [Model Card](https://gemma.ai/models/functiongemma/mode
+- **Home-FunctionGemma-270m (Community, 270M):** eine [Feinabstimmung von FunctionGemma](https://huggingface.co/acon96/Home-FunctionGemma-270m) für die Assist API von Home Assistant, quantisiert für sparsame Hardware wie einen Raspberry Pi. Die Model Card nennt keine Genauigkeits-Benchmarks, und es gi
+- **Qwen3 und Qwen3.5 (Alibaba):** dichte Modellfamilien mit Tool-Calling-Support; Qwen3.5 4B steht in der [Modellauswahl](/de/smart-home/best-local-llm-models-smart-home).
+- **Llama 3.2 1B und 3B (Meta):** für den Einsatz auf Endgeräten gedacht, mit Tool-Calling-Support, unter der [Llama 3.2 Community License](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct); die 3B-Größe steht in der Auswahl.
+- **Phi-4-mini (3.8B, Microsoft, MIT-Lizenz):** unterstützt Tool Calling; laut [Model Card](https://huggingface.co/microsoft/Phi-4-mini-instruct) kann es gelegentlich Funktionsnamen erfinden.
+- **Gemma 3 1B und 4B:** Sie können chatten, haben in der Ollama-Bibliothek aber kein Tools-Tag, daher kann die Ollama-Integration von Home Assistant damit keine Geräte steuern. Gemma 4 E2B unterstützt Tools.
+- Das Sprachmodell erhält Text, kein Audio. In der [lokalen Sprach-Pipeline](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) von Home Assistant braucht Speech-to-Phrase auf einem Home Assistant Green oder Raspberry Pi 4 unter einer Sekunde, unterstützt aber nur einen Teil de
+- Wenn du ein eigenes Gerät baust, prüfe jede Modellausgabe im Code gegen die erlaubten Aktionen und Wertebereiche, bevor etwas geschaltet wird.
+- **Kleine Modelle eignen sich für strukturiertes Befehls-Parsing, nicht für offene Fragen, komplexes mehrstufiges Schlussfolgern oder Aufgaben, die breites Weltwissen erfordern.**
+- Kleine Modelle neigen eher als größere dazu, mehrdeutige Formulierungen misszuverstehen — klare, konsistente Befehlsformulierungen und gut abgegrenzte Entitätsnamen reduzieren dieses Risiko, beseitigen es aber nicht.
+- Schlösser, Heizung und Alarm unter Kontrolle behalten
+- **Home Assistant [gibt gängige Geräte automatisch frei](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/), darunter Lichter, Schalter und Abdeckungen, und Garagentore und Tore zählen als Abdeckungen. Prüfe also die Liste, bevor du Sprachsteuerung einrichtest.**
+- Schlösser, Alarmzentralen und Skripte bleiben nicht freigegeben, bis du sie freigibst. Tu das nur bewusst und lass Aufschließen oder Öffnen nicht allein von einem Sprachbefehl abhängen.
+- Gib so wenige Entitäten frei wie nötig ([Best Practices](https://www.home-assistant.io/voice_control/best_practices/)) und erwäge, die automatische Freigabe neuer Entitäten abzuschalten.
+- Das Tool-Set „Home Assistant“ in der [Ollama-Integration](https://www.home-assistant.io/integrations/ollama/) erreicht alle Entitäten, auch solche, die du nie freigegeben hast. Es ist für Administratoren gedacht, nicht für Sprachsatelliten; nutze für Sprache das Tool-Set Assist.
+- Heizungsgrenzen, Rauch- und CO-Melder und Sicherheitsabschaltungen gehören in die Geräte selbst; verlass dich dafür nicht auf ein Modell.
+- Befehle bleiben nur dann in deinem Netzwerk, wenn Spracherkennung, Modell und Sprachausgabe lokal laufen. Ein Cloud-Modell oder Cloud-Sprachdienst sendet Daten nach außen, und Downloads und Updates nutzen das Internet.
+- **Dieser Artikel erklärt, warum kleine Modelle gut zur Smart-Home-Steuerung passen können; die Model-Picks-Kurzliste empfiehlt konkrete, aktuell einzusetzende Modelle.**
+- Zu kleinen Sprachmodellen auf Smartphones und Tablets, einem anderen Hardware-Kontext, siehe den Guide zu [mobilen LLM-Modellen](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm).
+- Oft ja, wenn es nicht auf die Aufgabe abgestimmt ist: Im Small-Home-Set des Home LLM Leaderboard erreichte Qwen3 1.7B 60,2 % gegenüber 88,3 % bei Qwen3.5 4B. Feinabstimmung kann die Lücke weitgehend schließen: hua-1.7b, eine Feinabstimmung von Qwen3 1.7B, erreichte dort 89,8 %, im vollen Set aber 68
+- Hier Modelle von einigen hundert Millionen bis etwa 4 Milliarden Parametern. Googles FunctionGemma mit 270 Millionen liegt am unteren Ende.
+- Sehr kleine Modelle laufen auf einem Raspberry Pi, und Home-FunctionGemma-270m ist für solche Hardware quantisiert. Größere Modelle antworten dort langsam; sieh dir den Guide zur besten Hardware für ein lokales Smart Home an und miss nach, bevor du dich darauf verlässt.
+- Beschränkt man ein Modell auf eine bekannte Geräteliste, hat es weniger, was es verwechseln kann, doch kleine Modelle machen trotzdem mehr Fehler. Die Größe allein verhindert sie also nicht. Konkrete Techniken findest du im Guide zur Reduzierung von Halluzinationen.
+- Ja. In der Ollama-Bibliothek ist FunctionGemma ein Download von etwa 0,3 GB, Qwen3 1.7B etwa 1,4 GB und Qwen3 4B etwa 2,5 GB. Zum Ausführen braucht ein Modell zusätzlich Speicher für den Kontext, in Home Assistant standardmäßig 8.192 Tokens.
+- Für freiere Formulierungen beginnst du mit einem Modell um 4B mit Tool-Support, etwa Qwen3.5 4B. Für eine feste Aktionsliste kann ein kleines feinabgestimmtes Modell wie Home-FunctionGemma-270m in Frage kommen. Öffentliche Ergebnisse decken nur einige dieser Modelle ab, also teste auf deinen eigenen
+- Die Größe macht es zu einem Kandidaten für sparsame Hardware: FunctionGemma ist ein Download von etwa 0,3 GB, und das Community-Modell Home-FunctionGemma-270m ist für Geräte wie einen Raspberry Pi quantisiert. Untrainiert erreichte es in einem öffentlichen Home-Assistant-Benchmark 9,4 %, also stimme
+- [Mobile LLM-Modelle: Phi, Gemma, SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — kleine Sprachmodelle auf mobiler Hardware
+- [Home Assistant: Ollama-Integration](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant: KI-Agent und lokale Befehlsverarbeitung](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant: Geräte für Sprachassistenten freigeben](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant: Best Practices für Sprachsteuerung](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant: vollständig lokaler Sprachassistent](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard (home-assistant-datasets)](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [FunctionGemma Model Card](https://gemma.ai/models/functiongemma/model-card/)
+- [Home-FunctionGemma-270m Model Card](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Phi-4-mini Model Card](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Ollama-Modellbibliothek](https://ollama.com/library)
+- Petits modèles de langage : maison connectée (2026)
+- Les petits modèles de langage, de quelques centaines de millions à environ 4 milliards de paramètres, peuvent transformer une commande parlée ou écrite en action sur un appareil, sur votre propre matériel. Cet article explique quelles tailles fonctionnent, ce que montrent les tests publics, quelles 
+- Quels petits modèles d\'IA locale pour commander la maison ou un appareil : outils dans Home Assistant, résultats publics, taille des modèles, sécurité.
+- Petits modèles d\'IA locale pour la maison connectée : résultats d\'un benchmark public Home Assistant, modèles à outils et commandes à protéger.
+- **Pour piloter la maison en local, commencez par les commandes intégrées de Home Assistant et n\'ajoutez un petit modèle d\'IA locale que pour les formulations libres.** Dans un benchmark public, Qwen3.5 4B a obtenu bien plus que les modèles non ajustés de moins de 2 milliards de paramètres.
+- Transformer une commande en action est une tâche étroite, et un modèle plus petit demande moins de mémoire et de calcul qu\'un grand : il répond donc plus tôt sur le même matériel. L\'agent intégré de Home Assistant traite les commandes standard sans aucun modèle de langage. Un modèle aide pour les 
+- Commandes standard : Home Assistant les traite sans modèle de langage
+- Formulations libres : un modèle local avec outils, par exemple Qwen3.5 4B
+- Listes d\'actions fixes : petits modèles ajustés, testés sur vos appareils
+- Les très petits modèles non ajustés ont eu de faibles scores sur un benchmark public
+- N\'exposez que les appareils que la voix doit atteindre
+- Résultats de benchmarks publics
+- Petits modèles pour les appareils domestiques connectés
+- Garder la maîtrise des serrures, du chauffage et des alarmes
+- Les petits modèles de langage (jusqu\'à environ 4 milliards de paramètres) peuvent convertir des commandes domotiques en actions sur du matériel local, mais la précision chute nettement pour les plus petits non ajustés.
+- Un grand modèle d\'IA est comme un généraliste qui sait beaucoup mais répond plus lentement. Un petit modèle est comme un spécialiste qui demande moins de puissance. Un très petit modèle non entraîné sur vos appareils choisira souvent la mauvaise action.
+- Transformer une commande en action est une tâche étroite que de petits modèles d\'IA locale peuvent accomplir
+- L\'agent intégré de Home Assistant traite d\'abord les commandes standard, sans modèle de langage
+- Sur le jeu « petite maison » d\'un benchmark public Home Assistant, Qwen3.5 4B a obtenu 88,3 %, Qwen3 1.7B 60,2 % et FunctionGemma 270M non ajusté 9,4 %
+- Les outils d\'IA de Home Assistant exigent un modèle compatible ; Gemma 3 n\'a pas l\'étiquette tools dans la bibliothèque Ollama
+- Vérifiez ce qui est exposé avant d\'ajouter la voix : serrures, portes de garage et chauffage demandent des choix réfléchis
+- Pour les modèles recommandés et les niveaux de matériel, voir la sélection des [meilleurs modèles LLM locaux pour la maison connectée](/fr/smart-home/best-local-llm-models-smart-home)
+- **La commande vocale paraît lente quand le modèle est trop grand pour le matériel : sur la même machine, un modèle plus petit demande moins de mémoire et de calcul par réponse qu\'un grand.**
+- Le réglage de Home Assistant [traiter les commandes localement en priorité](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (« Prefer handling commands locally ») est activé par défaut : l\'agent intégré essaie d\'abord chaque commande et répond vite ; seules les comm
+- Des modèles plus petits demandent moins de matériel — voir le guide du [meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home). La vitesse de réponse dépend de votre matériel et du nombre d\'appareils exposés : mesurez-la.
+- **Home Assistant ne laisse un modèle piloter des appareils que s\'il prend en charge les outils, aussi appelés appel de fonctions.**
+- Un modèle avec outils peut traduire « réchauffe le salon » en action de climatisation, mais il peut aussi choisir le mauvais appareil ou la mauvaise valeur.
+- Dans l\'[intégration Ollama](https://www.home-assistant.io/integrations/ollama/), seuls les modèles compatibles avec les outils peuvent utiliser les outils d\'IA. Le modèle par défaut est qwen3:4b-instruct, Home Assistant prévient que les petits modèles locaux se trompent plus souvent, et certains p
+- Testez chaque candidat avec votre propre liste d\'entités et vos propres formulations, pas avec des scores génériques.
+- Résultats de benchmarks publics
+- **Dans le [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), un projet communautaire, les résultats sous la classe 4B varient fortement : Ministral 3 3B s\'approche des modèles 4B, tandis que Qwen3 1.7B et FunctionGemma 270M non ajusté obtienn
+- hua-1.7b (Qwen3 1.7B ajusté)
+- FunctionGemma 270M (non ajusté)
+- Ce ne sont pas nos tests. Les scores datent de moments et d\'installations différents et ont des marges d\'erreur de plusieurs points.
+- Le matériel varie : la plupart des petits modèles locaux y ont tourné sur une GeForce GTX 1070 de 8 Go, FunctionGemma sur CPU uniquement, et Gemma 4 E2B avec le raisonnement désactivé.
+- Llama 3.2 1B et 3B, Gemma 3 et Phi-4-mini n\'ont aucun résultat dans ce classement.
+- **Pour les appareils connectés, la plage descend sous 1 milliard de paramètres, mais un modèle de 270M doit être ajusté à votre liste d\'actions, tandis que les modèles d\'environ 4B gèrent mieux les formulations libres.** Le bon choix dépend du nombre d\'actions proposées par l\'appareil et de sa m
+- **FunctionGemma (Google, 270M) :** une [variante de Gemma 3 270M pour l\'appel de fonctions](https://gemma.ai/models/functiongemma/). Google cite la maison connectée pour une application aux actions définies et recommande l\'ajustement ; sa [fiche modèle](https://gemma.ai/models/functiongemma/model-
+- **Home-FunctionGemma-270m (communauté, 270M) :** un [ajustement de FunctionGemma](https://huggingface.co/acon96/Home-FunctionGemma-270m) pour l\'API Assist de Home Assistant, quantifié pour du matériel modeste comme un Raspberry Pi. Sa fiche ne donne aucun benchmark de précision, et il relève de la 
+- **Qwen3 et Qwen3.5 (Alibaba) :** familles de modèles denses avec appel d\'outils ; Qwen3.5 4B figure dans la [sélection de modèles](/fr/smart-home/best-local-llm-models-smart-home).
+- **Llama 3.2 1B et 3B (Meta) :** conçus pour l\'usage sur appareil, avec appel d\'outils, sous la [licence communautaire Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) ; la taille 3B figure dans la sélection.
+- **Phi-4-mini (3.8B, Microsoft, licence MIT) :** prend en charge l\'appel d\'outils ; sa [fiche modèle](https://huggingface.co/microsoft/Phi-4-mini-instruct) signale qu\'il peut parfois inventer des noms de fonctions.
+- **Gemma 3 1B et 4B :** ils savent discuter, mais leur entrée dans la bibliothèque Ollama n\'a pas l\'étiquette tools ; l\'intégration Ollama de Home Assistant ne peut donc pas les utiliser pour piloter des appareils. Gemma 4 E2B prend en charge les outils.
+- Le modèle de langage reçoit du texte, pas de l\'audio. Dans le [pipeline vocal local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) de Home Assistant, Speech-to-Phrase prend moins d\'une seconde sur un Home Assistant Green ou un Raspberry Pi 4 mais ne couvre qu\'une part
+- Si vous concevez votre propre appareil, vérifiez dans le code chaque sortie du modèle par rapport aux actions et plages de valeurs autorisées avant tout actionnement.
+- **Les petits modèles conviennent à l\'analyse de commandes structurées, mais pas aux questions ouvertes, au raisonnement complexe en plusieurs étapes ou aux tâches nécessitant de vastes connaissances générales.**
+- Les petits modèles sont plus enclins que les grands à mal interpréter des formulations ambiguës — des formulations de commande claires et cohérentes, ainsi que des noms d\'entités bien délimités, réduisent ce risque sans le supprimer.
+- Garder la maîtrise des serrures, du chauffage et des alarmes
+- **Home Assistant [expose automatiquement les appareils courants](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/), dont les lumières, les interrupteurs et les ouvrants, et les portes de garage et portails comptent comme ouvrants : vérifiez la liste avant d\'ajouter la voix.*
+- Les serrures, centrales d\'alarme et scripts ne sont pas exposés tant que vous ne les exposez pas. Ne le faites qu\'en connaissance de cause et ne laissez pas le déverrouillage ou l\'ouverture dépendre d\'une seule commande vocale.
+- Exposez le moins d\'entités possible ([bonnes pratiques](https://www.home-assistant.io/voice_control/best_practices/)) et envisagez de désactiver l\'exposition des nouvelles entités.
+- Le jeu d\'outils « Home Assistant » de l\'[intégration Ollama](https://www.home-assistant.io/integrations/ollama/) atteint toutes les entités, même jamais exposées. Il est destiné aux administrateurs, pas aux satellites vocaux ; utilisez le jeu d\'outils Assist pour la voix.
+- Gardez les limites de chauffage, les détecteurs de fumée et de CO et les coupures de sécurité dans les appareils eux-mêmes ; ne les confiez pas à un modèle.
+- Les commandes restent sur votre réseau seulement si la reconnaissance vocale, le modèle et la synthèse vocale tournent en local. Un modèle cloud ou un service vocal cloud envoie des données à l\'extérieur, et les téléchargements et mises à jour utilisent Internet.
+- **Cet article explique pourquoi les petits modèles peuvent bien convenir au contrôle de la maison connectée ; la liste de modèles recommandés propose des modèles précis et actuels à utiliser.**
+- Pour les petits modèles de langage sur téléphones et tablettes, un autre contexte matériel, voir le guide des [modèles LLM mobiles](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm).
+- Souvent oui, s\'il n\'est pas ajusté à la tâche : sur le jeu « petite maison » du Home LLM Leaderboard, Qwen3 1.7B a obtenu 60,2 % contre 88,3 % pour Qwen3.5 4B. L\'ajustement peut combler une grande partie de l\'écart : hua-1.7b, un Qwen3 1.7B ajusté, a obtenu 89,8 % sur ce jeu, mais 68,0 % contre 
+- Ici, des modèles de quelques centaines de millions à environ 4 milliards de paramètres. FunctionGemma de Google, avec 270 millions, se situe en bas.
+- Les très petits modèles peuvent tourner sur un Raspberry Pi, et Home-FunctionGemma-270m est quantifié pour ce type de matériel. Les modèles plus grands y répondent lentement : consultez le guide du meilleur matériel pour une maison connectée locale et mesurez avant de vous y fier.
+- Limiter un modèle à une liste d\'appareils connue lui laisse moins à confondre, mais les petits modèles font quand même plus d\'erreurs : la taille seule ne les empêche pas. Voir le guide de réduction des hallucinations pour les techniques précises.
+- Cet article cite des modèles d\'exemple dans la section « Petits modèles pour les appareils domestiques connectés » ; pour la sélection centrée sur Home Assistant avec tags Ollama et niveaux de matériel, consultez le guide des meilleurs modèles LLM locaux pour la domotique.
+- Oui. Dans la bibliothèque Ollama, FunctionGemma est un téléchargement d\'environ 0,3 Go, Qwen3 1.7B d\'environ 1,4 Go et Qwen3 4B d\'environ 2,5 Go. L\'exécution demande aussi de la mémoire pour le contexte, 8 192 jetons par défaut dans Home Assistant.
+- Pour des formulations libres, commencez par un modèle d\'environ 4B avec outils, comme Qwen3.5 4B. Pour une liste d\'actions fixe, un petit modèle ajusté comme Home-FunctionGemma-270m peut être un candidat. Les résultats publics ne couvrent qu\'une partie de ces modèles : testez sur vos appareils.
+- Sa taille en fait un candidat pour du matériel modeste : FunctionGemma est un téléchargement d\'environ 0,3 Go, et le modèle communautaire Home-FunctionGemma-270m est quantifié pour des appareils comme un Raspberry Pi. Sans ajustement, il a obtenu 9,4 % à un benchmark public Home Assistant : ajustez
+- [Modèles LLM mobiles : Phi, Gemma, SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — petits modèles de langage sur matériel mobile
+- [Home Assistant : intégration Ollama](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant : agent d\'IA et traitement local des commandes](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant : exposer des appareils aux assistants vocaux](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant : bonnes pratiques pour la voix](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant : assistant vocal entièrement local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard (home-assistant-datasets)](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [Fiche modèle FunctionGemma](https://gemma.ai/models/functiongemma/model-card/)
+- [Fiche modèle Home-FunctionGemma-270m](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Fiche modèle Phi-4-mini](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Bibliothèque de modèles Ollama](https://ollama.com/library)
+- スマートホーム・家電向け小規模言語モデル（2026年）
+- 数億から約40億パラメータの小規模言語モデルは、話した指示や入力した指示を、自分のハードウェア上で機器の操作に変換できます。本記事では、どのサイズが使えるか、公開テストデータが何を示すか、モデルが不要な指示はどれか、音声操作から外すべきものは何かを解説します。
+- 家や家電を操作できる小型のローカルAIモデルはどれか。Home Assistantのツール対応、公開ベンチマークの結果、サイズの目安、安全上の注意をまとめて解説します。
+- スマートホーム向け小型ローカルAIモデル。公開されたHome Assistantベンチマークの結果、ツール対応の有無、音声操作から外すべきものを解説します。
+- **ローカルでのスマートホーム操作は、まずHome Assistantの組み込みコマンドを使い、自由な言い回しの分だけ小型のローカルAIモデルを足すのが基本です。** 公開ベンチマークでは、Qwen3.5 4Bが20億パラメータ未満の未調整モデルを大きく上回りました。
+- 指示を機器の操作に変換するのは狭いタスクで、小さいモデルは大きいモデルより必要なメモリと計算が少ないため、同じハードウェアでより早く応答します。標準的な指示は、Home Assistantの組み込みエージェントが言語モデルなしで処理します。モデルは自由な言い回しに役立ちますが、ごく小さい未調整モデルは間違いが増えます。
+- 標準的な指示：Home Assistantが言語モデルなしで処理する
+- 自由な言い回し：ツール対応のローカルモデル（例：Qwen3.5 4B）
+- 固定の操作リスト：小さな調整済みモデルを自分の機器でテストする
+- ごく小さい未調整モデルは公開ベンチマークで低いスコアだった
+- 小規模言語モデル（約40億パラメータまで）は、ローカルハードウェア上でスマートホームの指示を機器の操作に変換できますが、ごく小さい未調整モデルでは精度が大きく下がります。
+- 大きなAIモデルは、何でも知っているが返事に時間がかかる何でも屋のようなものです。小さなモデルは、性能の低いハードウェアでも動く専門家です。ただし、自分の機器向けに学習していないごく小さいモデルは、誤った操作を選びがちです。
+- 指示を機器の操作に変換するのは狭いタスクで、小型のローカルAIモデルでこなせる
+- Home Assistantの組み込みエージェントは、標準的な指示を言語モデルなしで先に処理する
+- 公開Home Assistantベンチマークの小規模住宅セットで、Qwen3.5 4Bは88.3%、Qwen3 1.7Bは60.2%、未調整のFunctionGemma 270Mは9.4%
+- Home AssistantのAIツールにはツール対応モデルが必要。OllamaライブラリのGemma 3にはtoolsタグがない
+- 音声操作を足す前に公開対象を確認する。鍵、ガレージ扉、暖房は意図して決める
+- 推奨モデルとハードウェアの目安は[スマートホーム向けローカルLLMモデルの比較](/ja/smart-home/best-local-llm-models-smart-home)を参照
+- **モデルがハードウェアに対して大きすぎると、音声操作は遅く感じます。同じマシンでは、小さいモデルのほうが1回の応答に必要なメモリと計算が少なくて済みます。**
+- Home Assistantの[コマンドをローカルで優先処理する設定](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)（Prefer handling commands locally）は初期状態でオンです。組み込みエージェントがまず各指示を試して素早く応答し、理解できない指示だけがAIモデルに渡ります。
+- 小さいモデルは必要なハードウェアも控えめです。[ローカルスマートホーム向けハードウェアガイド](/ja/smart-home/best-hardware-for-local-smart-home)を参照してください。応答の速さはハードウェアと公開する機器の数で変わるため、実測してください。
+- **Home Assistantでモデルに機器を操作させるには、ツール（ファンクションコール）に対応したモデルが必要です。**
+- ツール対応モデルは「リビングを暖かくして」を空調の操作に変換できますが、機器や値を取り違えることもあります。
+- [Ollama統合](https://www.home-assistant.io/integrations/ollama/)では、ツール対応モデルだけがAIツールを使えます。既定モデルはqwen3:4b-instructで、Home Assistantは小さいローカルモデルほど間違いやすいと注意しており、AIツールを選ぶと会話の質が落ちる小型モデルもあります。
+- 一般的なベンチマークの点数ではなく、自分のエンティティ一覧と言い回しで各候補を試してください。
+- **コミュニティプロジェクトの[Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)では、40億パラメータ級未満の結果には大きな差があります。Ministral 3 3Bは4B級に近い一方、Qwen3 1.7Bと未調整のFunctionGemma 270Mは大きく下回ります。** 小規模住宅セットは196タスクで、各タスクのエンティティは通常5個未満です。全体セットはより大きな住宅の460タスクです。
+- これは当サイトのテストではありません。スコアは測定時期やソフトウェア構成が異なり、数ポイントの誤差があります。
+- ハードウェアも異なります。小型ローカルモデルの多くは8GBのGeForce GTX 1070で、FunctionGemmaはCPUのみで、Gemma 4 E2Bは推論（reasoning）を無効にして実行されています。
+- Llama 3.2 1B・3B、Gemma 3、Phi-4-miniの結果はこのリーダーボードにありません。
+- **スマート家電では10億パラメータ未満も選択肢になりますが、2.7億パラメータのモデルは操作リストに合わせた調整が必要で、約40億パラメータのモデルは自由な言い回しに強くなります。** どれが合うかは、家電が持つ操作の数とメモリ量で決まります。
+- **FunctionGemma（Google、270M）：** [ファンクションコール向けのGemma 3 270M派生モデル](https://gemma.ai/models/functiongemma/)です。Googleは操作が定義されたアプリケーションの例としてスマートホームを挙げ、調整を推奨しています。[モデルカード](https://gemma.ai/models/functiongemma/model-card/)によれば、直接の対話向けではありません。
+- **Home-FunctionGemma-270m（コミュニティ、270M）：** Home AssistantのAssist API向けに[FunctionGemmaを調整したモデル](https://huggingface.co/acon96/Home-FunctionGemma-270m)で、Raspberry Piのような低リソース機向けに量子化されています。モデルカードに精度ベンチマークはなく、Gemmaライセンスが適用されます。
+- **Qwen3とQwen3.5（Alibaba）：** ツール呼び出しに対応した密なモデル群です。Qwen3.5 4Bは[モデル選定一覧](/ja/smart-home/best-local-llm-models-smart-home)に含まれます。
+- **Llama 3.2 1Bと3B（Meta）：** 端末上での利用を想定し、ツール呼び出しに対応します。[Llama 3.2コミュニティライセンス](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct)が適用され、3Bは選定一覧に含まれます。
+- **Phi-4-mini（3.8B、Microsoft、MITライセンス）：** ツール呼び出しに対応します。[モデルカード](https://huggingface.co/microsoft/Phi-4-mini-instruct)は、関数名を作り出してしまうことがあると記しています。
+- **Gemma 3 1Bと4B：** 会話はできますが、Ollamaライブラリの掲載にtoolsタグがないため、Home AssistantのOllama統合では機器の操作に使えません。Gemma 4 E2Bはツールに対応します。
+- 言語モデルが受け取るのは音声ではなくテキストです。Home Assistantの[ローカル音声パイプライン](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)では、Speech-to-PhraseはHome Assistant GreenやRaspberry Pi 4でも1秒未満ですが、対応する指示は一部だけです。WhisperはPi 4で約8秒、Intel NUCでは1秒未満です。
+- 自作の家電に組み込む場合は、何かを作動させる前に、許可した操作と値の範囲にモデルの出力が収まるかをコードで確認してください。
+- **小規模モデルは構造化された指示解析には向いていますが、オープンエンドな質問、複雑な多段階推論、広範な世界知識を必要とするタスクには向いていません。**
+- 小規模モデルは大規模モデルよりも曖昧な言い回しを誤解しやすい傾向があります——明確で一貫した指示の言い回しと、範囲を絞ったエンティティ名は、このリスクを減らしますが、なくすわけではありません。
+- **Home Assistantは照明、スイッチ、カバー類などの一般的な機器を[自動的に公開](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)します。ガレージ扉や門扉もカバー類に含まれるため、音声操作を加える前に一覧を確認してください。**
+- 鍵、アラームパネル、スクリプトは、自分で公開しない限り非公開です。公開は意図して行い、解錠や開扉が音声指示だけで決まる構成にしないでください。
+- 公開するエンティティは必要最小限にし（[ベストプラクティス](https://www.home-assistant.io/voice_control/best_practices/)）、新しいエンティティを公開する設定のオフも検討してください。
+- [Ollama統合](https://www.home-assistant.io/integrations/ollama/)の「Home Assistant」ツールセットは、公開していないものを含むすべてのエンティティに届きます。管理者向けで、音声端末向けではありません。音声にはAssistツールセットを使ってください。
+- 暖房の上限、煙・一酸化炭素警報器、安全遮断は機器側で管理し、モデルに任せないでください。
+- 指示がネットワーク内にとどまるのは、音声認識・モデル・音声合成がすべてローカルで動く場合だけです。クラウドのモデルや音声サービスは外部にデータを送り、ダウンロードと更新はインターネットを使います。
+- **この記事は、スマートホーム制御にとって小規模モデルが適した選択になり得る理由を説明しています。モデル選定の短いリストは、実際に使用すべき具体的な現行モデルを推奨しています。**
+- スマートフォンやタブレットという別のハードウェア向けの小規模言語モデルは、[モバイルLLMモデルのガイド](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)を参照してください。
+- タスク向けに調整していなければ、そうなることが多いです。Home LLM Leaderboardの小規模住宅セットで、Qwen3 1.7Bは60.2%、Qwen3.5 4Bは88.3%でした。調整で差の多くは埋められます。Qwen3 1.7Bの調整版hua-1.7bは同じセットで89.8%でしたが、全体セットでは81.1%に対して68.0%でした。
+- ここでは数億から約40億パラメータのモデルを指します。2.7億パラメータのGoogleのFunctionGemmaは下限側です。
+- ごく小さいモデルはRaspberry Piで動作し、Home-FunctionGemma-270mはそうした機器向けに量子化されています。大きいモデルは応答が遅くなるため、ローカルスマートホーム向けハードウェアガイドを参考に、頼る前に実測してください。
+- モデルを既知の機器一覧に限定すれば取り違える対象は減りますが、小型モデルはそれでも間違いが多いため、サイズだけでは誤りを防げません。具体的な対策はハルシネーション低減ガイドを参照してください。
+- はい。Ollamaライブラリでは、FunctionGemmaは約0.3GB、Qwen3 1.7Bは約1.4GB、Qwen3 4Bは約2.5GBのダウンロードです。実行にはコンテキスト用のメモリも必要で、Home Assistantの既定は8,192トークンです。
+- 自由な言い回しには、Qwen3.5 4Bのような約40億パラメータのツール対応モデルから始めます。固定の操作リストには、Home-FunctionGemma-270mのような小さな調整済みモデルが候補になります。公開結果があるのは一部のモデルだけなので、自分の機器で試してください。
+- サイズ面では低リソース機の候補になります。FunctionGemmaは約0.3GBのダウンロードで、コミュニティ版のHome-FunctionGemma-270mはRaspberry Piなどの機器向けに量子化されています。未調整では公開Home Assistantベンチマークで9.4%だったため、調整したうえで自分のハードウェアで測定してください。
+- [モバイルLLMモデル：Phi、Gemma、SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — モバイル機器向けの小規模言語モデル
+- [Home Assistant：Ollama統合](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant：AI会話エージェントとローカルでの指示処理](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant：音声アシスタントへの機器の公開](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant：音声操作のベストプラクティス](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant：完全ローカルの音声アシスタント](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard（home-assistant-datasets）](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [FunctionGemmaモデルカード](https://gemma.ai/models/functiongemma/model-card/)
+- [Home-FunctionGemma-270mモデルカード](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Phi-4-miniモデルカード](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Ollamaモデルライブラリ](https://ollama.com/library)
+- 参数量从几亿到约 40 亿的小型语言模型，可以在你自己的硬件上把说出或输入的指令转成设备动作。本文说明哪些规模可行、公开测试数据显示了什么、哪些指令根本不需要模型，以及哪些内容应排除在语音控制之外。
+- 哪些小型本地 AI 模型能控制智能家居或家电：Home Assistant 的工具支持要求、公开基准测试成绩、模型下载大小的参考数值，以及门锁、车库门和供暖等语音控制需要注意的安全事项。
+- 面向智能家居指令的小型本地 AI 模型：公开的 Home Assistant 基准测试结果、哪些支持工具调用、哪些设备不应交给语音控制。
+- **本地控制智能家居，先用 Home Assistant 内置指令，只有自由表达才需要加一个小型本地 AI 模型。** 在一项公开基准测试中，Qwen3.5 4B 的成绩远高于参数量不足 20 亿的未微调模型。
+- 把指令转成设备动作是一项范围很窄的任务，较小的模型比大模型占用更少内存和算力，因此在同样的硬件上回应更快。Home Assistant 内置代理无需任何语言模型就能处理标准指令。模型有助于理解更自由的说法，但很小的未微调模型错误更多。
+- 标准指令：Home Assistant 无需语言模型即可处理
+- 自由表达：支持工具调用的本地模型，例如 Qwen3.5 4B
+- 小型语言模型（约 40 亿参数以内）能在本地硬件上把智能家居指令转成设备动作，但最小的未微调模型准确率明显下降。
+- 大型 AI 模型像知识面广但回答慢的通才；小模型像对硬件要求较低的专才。但很小且没有针对你的设备训练过的模型，常常选错动作。
+- 把指令转成设备动作是范围很窄的任务，小型本地 AI 模型可以胜任
+- Home Assistant 内置代理会先处理标准指令，不需要语言模型
+- 在公开的 Home Assistant 基准测试小型住宅集上，Qwen3.5 4B 得分 88.3%，Qwen3 1.7B 为 60.2%，未微调的 FunctionGemma 270M 为 9.4%
+- Home Assistant 的 AI 工具需要支持工具调用的模型；Ollama 模型库中的 Gemma 3 没有 tools 标签
+- 加语音控制前先检查开放了什么：门锁、车库门和供暖需要有意识地决定
+- 当前模型推荐与硬件档位见[智能家居本地大模型推荐](/zh/smart-home/best-local-llm-models-smart-home)
+- **当模型相对硬件过大时，语音控制就会显得迟缓：在同一台机器上，较小的模型每次回答占用的内存和算力更少。**
+- Home Assistant 的[优先在本地处理指令](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)（Prefer handling commands locally）设置默认开启：内置代理先尝试处理每条指令并快速回应，只有它听不懂的指令才交给 AI 模型。
+- 较小的模型对硬件要求更低——参见[本地智能家居硬件指南](/zh/smart-home/best-hardware-for-local-smart-home)。回答速度取决于硬件和开放设备的数量，请实际测量。
+- **Home Assistant 只有在模型支持工具调用（即函数调用）时，才能让它控制设备。**
+- 支持工具调用的模型可以把“让客厅暖和一点”转成空调动作，但也可能选错设备或数值。
+- 在 [Ollama 集成](https://www.home-assistant.io/integrations/ollama/)中，只有支持工具的模型才能使用 AI 工具。默认模型是 qwen3:4b-instruct，Home Assistant 提醒较小的本地模型更容易出错，有些小模型在启用 AI 工具后聊天质量会变差。
+- 请用自己的实体清单和说法测试每个候选模型，而不是看通用基准分数。
+- **在社区项目 [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) 中，40 亿参数级别以下的结果差异很大：Ministral 3 3B 接近 4B 模型，而 Qwen3 1.7B 和未微调的 FunctionGemma 270M 得分低得多。** 小型住宅集含 196 个任务，每个通常少于 5 个实体；完整集含 460 个任务，住宅规模更大。
+- 这不是本站的测试。各项分数来自不同时间和软件环境，误差达数个百分点。
+- 硬件也不同：多数小型本地模型在 8GB 的 GeForce GTX 1070 上运行，FunctionGemma 仅用 CPU 运行，Gemma 4 E2B 运行时关闭了推理。
+- 该榜单上没有 Llama 3.2 1B/3B、Gemma 3 和 Phi-4-mini 的结果。
+- **智能家电的可选范围可低于 10 亿参数，但 2.7 亿参数模型需要按你的动作清单微调，约 40 亿参数的模型更能应对自由表达。** 选哪个取决于家电提供多少动作以及内存大小。
+- **FunctionGemma（Google，270M）：**一个[面向函数调用的 Gemma 3 270M 变体](https://gemma.ai/models/functiongemma/)。Google 把智能家居列为“动作集合已定义”应用的适用场景，并建议微调；其[模型卡](https://gemma.ai/models/functiongemma/model-card/)说明它并非用于直接对话。
+- **Home-FunctionGemma-270m（社区，270M）：**针对 Home Assistant Assist API 的[FunctionGemma 微调版](https://huggingface.co/acon96/Home-FunctionGemma-270m)，为树莓派等低资源硬件做了量化。其模型卡未列出准确率基准，适用 Gemma 许可。
+- **Qwen3 与 Qwen3.5（阿里巴巴）：**支持工具调用的稠密模型系列；Qwen3.5 4B 在[模型推荐清单](/zh/smart-home/best-local-llm-models-smart-home)中。
+- **Llama 3.2 1B 与 3B（Meta）：**面向端侧使用，支持工具调用，适用 [Llama 3.2 社区许可](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct)；3B 版本在推荐清单中。
+- **Phi-4-mini（3.8B，微软，MIT 许可）：**支持工具调用；其[模型卡](https://huggingface.co/microsoft/Phi-4-mini-instruct)指出它有时会编造函数名。
+- **Gemma 3 1B 与 4B：**可以聊天，但它们在 Ollama 模型库中没有 tools 标签，因此 Home Assistant 的 Ollama 集成无法用它们控制设备。Gemma 4 E2B 支持工具调用。
+- 语言模型接收的是文本而非音频。在 Home Assistant 的[本地语音流程](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)中，Speech-to-Phrase 在 Home Assistant Green 或树莓派 4 上不到 1 秒，但只支持部分指令；Whisper 在树莓派 4 上约需 8 秒，在 Intel NUC 上不到 1 秒。
+- 如果你自行开发家电，请在执行任何动作前用代码检查模型输出是否在允许的动作和数值范围内。
+- **小型模型适合结构化指令解析，但不适合开放式问题、复杂的多步推理，或需要广泛世界知识的任务。**
+- 相比大型模型，小型模型更容易误解含糊不清的措辞——清晰一致的指令措辞和范围明确的实体名称，可以降低这一风险，但无法消除。
+- **Home Assistant 会[自动开放常见设备](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)，包括灯、开关和遮盖类设备，车库门和大门也算遮盖类，因此加语音控制前请检查清单。**
+- 门锁、报警面板和脚本在你手动开放之前不会开放。仅在深思熟虑后开放，且不要让开锁或开门只凭一句语音指令完成。
+- 只开放必需的实体（[最佳实践](https://www.home-assistant.io/voice_control/best_practices/)），并考虑关闭自动开放新实体的选项。
+- [Ollama 集成](https://www.home-assistant.io/integrations/ollama/)中的“Home Assistant”工具集能访问所有实体，包括从未开放的实体。它面向管理员，不适用于语音终端；语音请使用 Assist 工具集。
+- 供暖上限、烟雾与一氧化碳警报器以及安全切断应保留在设备本身，不要依赖模型。
+- 只有语音识别、模型和语音合成都在本地运行时，指令才会留在你的网络内。云端模型或云端语音服务会把数据发到外部，下载和更新也需要联网。
+- **本文解释了为什么小型模型可能适合智能家居控制；模型推荐简明清单则推荐了当前应实际使用的具体模型。**
+- 手机和平板是另一类硬件场景，其小型语言模型请见[移动端大模型指南](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)。
+- 如果没有针对任务调整，往往如此：在 Home LLM Leaderboard 的小型住宅集上，Qwen3 1.7B 得分 60.2%，Qwen3.5 4B 为 88.3%。微调可以弥补大部分差距：Qwen3 1.7B 的微调版 hua-1.7b 在该集上得分 89.8%，但在完整集上为 68.0%，而 Qwen3.5 4B 为 81.1%。
+- 本文指参数量从几亿到约 40 亿的模型。Google 的 FunctionGemma 有 2.7 亿参数，处于下限。
+- 很小的模型可以在树莓派上运行，Home-FunctionGemma-270m 就为这类硬件做了量化。较大的模型在上面回应很慢，请参考本地智能家居硬件指南，并在依赖它之前实际测量。
+- 把模型限定在已知设备清单内，可以减少它混淆的对象，但小模型仍然错误更多，单靠模型大小无法避免错误。具体方法见减少幻觉指南。
+- 是的。在 Ollama 模型库中，FunctionGemma 下载约 0.3GB，Qwen3 1.7B 约 1.4GB，Qwen3 4B 约 2.5GB。运行时还需要上下文内存，Home Assistant 默认上下文为 8,192 个词元。
+- 自由表达可先从约 40 亿参数、支持工具调用的模型开始，例如 Qwen3.5 4B。固定动作清单则可考虑 Home-FunctionGemma-270m 这类小型微调模型。公开结果只覆盖部分模型，请在自己的设备上测试。
+- 从大小看它可作为低资源硬件的候选：FunctionGemma 下载约 0.3GB，社区版 Home-FunctionGemma-270m 为树莓派等设备做了量化。未微调时它在公开的 Home Assistant 基准测试中得分 9.4%，请先微调并在自己的硬件上测量。
+- [移动端大模型：Phi、Gemma、SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 移动硬件上的小型语言模型
+- [Home Assistant：Ollama 集成](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant：AI 对话代理与本地指令处理](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant：向语音助手开放设备](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant：语音控制最佳实践](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant：完全本地的语音助手](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard（home-assistant-datasets）](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [FunctionGemma 模型卡](https://gemma.ai/models/functiongemma/model-card/)
+- [Home-FunctionGemma-270m 模型卡](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Phi-4-mini 模型卡](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Ollama 模型库](https://ollama.com/library)
+- Modelos de lenguaje pequeños: hogar inteligente (2026)
+- Los modelos de lenguaje pequeños, desde unos cientos de millones hasta unos 4.000 millones de parámetros, pueden convertir un comando hablado o escrito en una acción de un dispositivo en tu propio hardware. Este artículo explica qué tamaños funcionan, qué muestran las pruebas públicas, qué comandos 
+- Qué modelos pequeños de IA local controlan la casa o un electrodoméstico: herramientas en Home Assistant, resultados públicos, tamaños y seguridad.
+- Modelos pequeños de IA local para el hogar inteligente: qué muestra un benchmark público de Home Assistant, cuáles admiten herramientas y qué proteger.
+- **Para controlar la casa en local, empieza con los comandos integrados de Home Assistant y añade un modelo pequeño de IA local solo para frases libres.** En un benchmark público, Qwen3.5 4B obtuvo mucho más que los modelos sin ajustar de menos de 2.000 millones de parámetros.
+- Convertir un comando en una acción es una tarea acotada, y un modelo más pequeño necesita menos memoria y cómputo que uno grande, así que responde antes en el mismo hardware. El agente integrado de Home Assistant atiende los comandos estándar sin ningún modelo de lenguaje. Un modelo ayuda con frases
+- Comandos estándar: Home Assistant los atiende sin modelo de lenguaje
+- Frases libres: un modelo local con herramientas, por ejemplo Qwen3.5 4B
+- Listas de acciones fijas: modelos pequeños ajustados, probados en tus dispositivos
+- Los muy pequeños sin ajustar puntuaron bajo en un benchmark público
+- Expón solo los dispositivos que la voz deba alcanzar
+- Resultados de benchmarks públicos
+- Modelos pequeños para electrodomésticos inteligentes
+- Mantén bajo control cerraduras, calefacción y alarmas
+- Los modelos de lenguaje pequeños (hasta unos 4.000 millones de parámetros) pueden convertir comandos del hogar en acciones en hardware local, pero la precisión cae mucho en los más pequeños sin ajustar.
+- Un modelo de IA grande es como un generalista que sabe mucho pero tarda más en responder. Un modelo pequeño es como un especialista que necesita menos hardware. Uno muy pequeño que no se haya entrenado con tus dispositivos elegirá a menudo la acción equivocada.
+- Convertir un comando en una acción es una tarea acotada que los modelos pequeños de IA local pueden hacer
+- El agente integrado de Home Assistant atiende primero los comandos estándar, sin modelo de lenguaje
+- En el conjunto de casa pequeña de un benchmark público de Home Assistant, Qwen3.5 4B logró 88,3 %, Qwen3 1.7B 60,2 % y FunctionGemma 270M sin ajustar 9,4 %
+- Las herramientas de IA de Home Assistant necesitan un modelo compatible; Gemma 3 no tiene la etiqueta tools en la biblioteca de Ollama
+- Revisa qué está expuesto antes de añadir voz: cerraduras, puertas de garaje y calefacción requieren decisiones conscientes
+- Para modelos recomendados y niveles de hardware, consulta la selección de [mejores modelos LLM locales para el hogar inteligente](/es/smart-home/best-local-llm-models-smart-home)
+- **El control por voz se siente lento cuando el modelo es demasiado grande para el hardware: en la misma máquina, un modelo más pequeño necesita menos memoria y cómputo por respuesta que uno grande.**
+- El ajuste de Home Assistant [preferir el procesamiento local de comandos](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) («Prefer handling commands locally») viene activado: el agente integrado intenta cada comando primero y responde rápido, y solo los que no entiend
+- Los modelos más pequeños necesitan menos hardware: consulta la guía del [mejor hardware para un hogar inteligente local](/es/smart-home/best-hardware-for-local-smart-home). La rapidez depende de tu hardware y de cuántos dispositivos expongas, así que mídela.
+- **Home Assistant solo permite que un modelo controle dispositivos si admite herramientas, también llamadas llamada a funciones.**
+- Un modelo con herramientas puede traducir «calienta el salón» en una acción de climatización, pero también puede elegir el dispositivo o el valor equivocado.
+- En la [integración de Ollama](https://www.home-assistant.io/integrations/ollama/), solo los modelos que admiten herramientas pueden usar las herramientas de IA. El modelo predeterminado es qwen3:4b-instruct, Home Assistant advierte que los modelos locales pequeños se equivocan más, y algunos convers
+- Prueba cada candidato con tu propia lista de entidades y tus propias frases, no con puntuaciones generales.
+- Resultados de benchmarks públicos
+- **En el [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), un proyecto de la comunidad, los resultados por debajo de la clase 4B varían mucho: Ministral 3 3B se acerca a los modelos 4B, mientras que Qwen3 1.7B y FunctionGemma 270M sin ajustar 
+- hua-1.7b (ajuste de Qwen3 1.7B)
+- FunctionGemma 270M (sin ajustar)
+- No son nuestras pruebas. Las puntuaciones son de fechas y montajes distintos y tienen márgenes de error de varios puntos.
+- El hardware varía: la mayoría de los modelos locales pequeños se ejecutaron en una GeForce GTX 1070 de 8 GB, FunctionGemma solo en CPU y Gemma 4 E2B con el razonamiento desactivado.
+- Llama 3.2 1B y 3B, Gemma 3 y Phi-4-mini no tienen resultado en esta clasificación.
+- **Para electrodomésticos, el rango baja de 1.000 millones de parámetros, pero un modelo de 270M necesita ajuste a tu lista de acciones, mientras que los de unos 4B toleran mejor las frases libres.** Cuál encaja depende de cuántas acciones ofrece el aparato y de su memoria.
+- **FunctionGemma (Google, 270M):** una [variante de Gemma 3 270M para llamada a funciones](https://gemma.ai/models/functiongemma/). Google cita el hogar inteligente como caso adecuado para aplicaciones con acciones definidas y recomienda ajustarlo; su [ficha del modelo](https://gemma.ai/models/functi
+- **Home-FunctionGemma-270m (comunidad, 270M):** un [ajuste de FunctionGemma](https://huggingface.co/acon96/Home-FunctionGemma-270m) para la API Assist de Home Assistant, cuantizado para hardware modesto como una Raspberry Pi. Su ficha no publica benchmarks de precisión y se rige por la licencia Gemma
+- **Qwen3 y Qwen3.5 (Alibaba):** familias de modelos densos con llamada a herramientas; Qwen3.5 4B está en la [selección de modelos](/es/smart-home/best-local-llm-models-smart-home).
+- **Llama 3.2 1B y 3B (Meta):** pensados para ejecutarse en el dispositivo, con llamada a herramientas, bajo la [licencia comunitaria de Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct); el tamaño 3B está en la selección.
+- **Phi-4-mini (3.8B, Microsoft, licencia MIT):** admite llamada a herramientas; su [ficha del modelo](https://huggingface.co/microsoft/Phi-4-mini-instruct) señala que a veces puede inventar nombres de funciones.
+- **Gemma 3 1B y 4B:** pueden conversar, pero su entrada en la biblioteca de Ollama no tiene la etiqueta tools, así que la integración de Ollama de Home Assistant no puede usarlos para controlar dispositivos. Gemma 4 E2B sí admite herramientas.
+- El modelo de lenguaje recibe texto, no audio. En el [canal de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) de Home Assistant, Speech-to-Phrase tarda menos de un segundo en un Home Assistant Green o una Raspberry Pi 4, pero solo admite parte de los comandos; W
+- Si construyes tu propio aparato, comprueba en el código cada salida del modelo contra las acciones y los rangos de valores permitidos antes de accionar nada.
+- **Los modelos pequeños sirven para el análisis de comandos estructurados, no para preguntas abiertas, razonamiento complejo de varios pasos, ni tareas que requieran conocimiento amplio del mundo.**
+- Los modelos pequeños son más propensos que los grandes a malinterpretar frases ambiguas — una redacción de comandos clara y consistente, junto con nombres de entidades bien delimitados, reduce este riesgo, pero no lo elimina.
+- Mantén bajo control cerraduras, calefacción y alarmas
+- **Home Assistant [expone automáticamente los dispositivos habituales](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/), como luces, interruptores y cubiertas, y las puertas de garaje y portones cuentan como cubiertas: revisa la lista antes de añadir voz.**
+- Las cerraduras, los paneles de alarma y los scripts no se exponen hasta que tú lo hagas. Hazlo solo de forma deliberada y no dejes que desbloquear o abrir dependa de una sola orden de voz.
+- Expón las menos entidades posibles ([buenas prácticas](https://www.home-assistant.io/voice_control/best_practices/)) y valora desactivar la exposición de entidades nuevas.
+- El conjunto de herramientas «Home Assistant» de la [integración de Ollama](https://www.home-assistant.io/integrations/ollama/) alcanza todas las entidades, incluso las nunca expuestas. Está pensado para administradores, no para satélites de voz; usa el conjunto Assist para la voz.
+- Mantén los límites de calefacción, los detectores de humo y CO y los cortes de seguridad en los propios aparatos; no dependas de un modelo para ello.
+- Los comandos se quedan en tu red solo si el reconocimiento de voz, el modelo y la síntesis de voz se ejecutan en local. Un modelo o servicio de voz en la nube envía datos fuera, y las descargas y actualizaciones usan internet.
+- **Este artículo explica por qué los modelos pequeños pueden encajar bien en el control del hogar inteligente; la lista breve de modelos recomendados sugiere modelos actuales específicos para ejecutar.**
+- Para modelos de lenguaje pequeños en móviles y tabletas, otro contexto de hardware, consulta la guía de [modelos LLM móviles](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm).
+- A menudo sí, si no está ajustado a la tarea: en el conjunto de casa pequeña del Home LLM Leaderboard, Qwen3 1.7B logró 60,2 % frente a 88,3 % de Qwen3.5 4B. El ajuste puede cerrar gran parte de la brecha: hua-1.7b, un Qwen3 1.7B ajustado, logró 89,8 % en ese conjunto, pero 68,0 % frente a 81,1 % en 
+- Aquí, modelos desde unos cientos de millones hasta unos 4.000 millones de parámetros. FunctionGemma de Google, con 270 millones, está en el extremo bajo.
+- Los modelos muy pequeños pueden funcionar en una Raspberry Pi, y Home-FunctionGemma-270m está cuantizado para ese hardware. Los más grandes responden despacio allí: consulta la guía del mejor hardware para un hogar inteligente local y mide antes de depender de ello.
+- Limitar un modelo a una lista de dispositivos conocida le da menos cosas que confundir, pero los modelos pequeños cometen igualmente más errores, así que el tamaño por sí solo no los evita. Consulta la guía para reducir alucinaciones.
+- Este artículo cita modelos de ejemplo en la sección «Modelos pequeños para electrodomésticos inteligentes»; para la selección centrada en Home Assistant con etiquetas de Ollama y niveles de hardware, consulta la guía de los mejores modelos LLM locales para el control del hogar inteligente.
+- Sí. En la biblioteca de Ollama, FunctionGemma es una descarga de unos 0,3 GB, Qwen3 1.7B de unos 1,4 GB y Qwen3 4B de unos 2,5 GB. Ejecutarlo requiere además memoria para el contexto, que en Home Assistant es de 8.192 tokens por defecto.
+- Para frases libres, empieza con un modelo de unos 4B con herramientas, como Qwen3.5 4B. Para una lista de acciones fija, un modelo pequeño ajustado como Home-FunctionGemma-270m puede ser candidato. Los resultados públicos solo cubren algunos de estos modelos, así que prueba en tus dispositivos.
+- Su tamaño lo hace candidato para hardware modesto: FunctionGemma es una descarga de unos 0,3 GB, y el modelo comunitario Home-FunctionGemma-270m está cuantizado para dispositivos como una Raspberry Pi. Sin ajustar obtuvo 9,4 % en un benchmark público de Home Assistant, así que ajústalo y mide en tu 
+- [Modelos LLM móviles: Phi, Gemma, SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — modelos de lenguaje pequeños en hardware móvil
+- [Home Assistant: integración de Ollama](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant: agente de IA y gestión local de comandos](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant: exponer dispositivos a asistentes de voz](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant: buenas prácticas de voz](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant: asistente de voz totalmente local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard (home-assistant-datasets)](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [Ficha del modelo FunctionGemma](https://gemma.ai/models/functiongemma/model-card/)
+- [Ficha del modelo Home-FunctionGemma-270m](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Ficha del modelo Phi-4-mini](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Biblioteca de modelos de Ollama](https://ollama.com/library)
+- Modelos de linguagem pequenos: casa inteligente (2026)
+- Modelos de linguagem pequenos, de algumas centenas de milhões até cerca de 4 bilhões de parâmetros, podem transformar um comando falado ou digitado em uma ação de um dispositivo no seu próprio hardware. Este artigo explica quais tamanhos funcionam, o que os testes públicos mostram, quais comandos nã
+- Quais modelos pequenos de IA local controlam a casa ou um aparelho: ferramentas no Home Assistant, resultados públicos, tamanhos e segurança.
+- Modelos pequenos de IA local para a casa inteligente: o que mostra um benchmark público do Home Assistant, quais aceitam ferramentas e o que proteger.
+- **Para controlar a casa localmente, comece pelos comandos integrados do Home Assistant e adicione um modelo pequeno de IA local só para frases livres.** Em um benchmark público, o Qwen3.5 4B foi muito melhor que modelos sem ajuste com menos de 2 bilhões de parâmetros.
+- Transformar um comando em uma ação é uma tarefa restrita, e um modelo menor precisa de menos memória e processamento que um grande, por isso responde antes no mesmo hardware. O agente integrado do Home Assistant atende comandos padrão sem nenhum modelo de linguagem. Um modelo ajuda com frases mais l
+- Comandos padrão: o Home Assistant os atende sem modelo de linguagem
+- Frases livres: um modelo local com ferramentas, por exemplo Qwen3.5 4B
+- Listas de ações fixas: modelos pequenos ajustados, testados nos seus dispositivos
+- Os muito pequenos sem ajuste tiveram notas baixas em um benchmark público
+- Exponha só os dispositivos que a voz deve alcançar
+- Resultados de benchmarks públicos
+- Modelos pequenos para eletrodomésticos inteligentes
+- Mantenha fechaduras, aquecimento e alarmes sob controle
+- Modelos de linguagem pequenos (até cerca de 4 bilhões de parâmetros) podem converter comandos da casa em ações em hardware local, mas a precisão cai muito nos menores sem ajuste.
+- Um modelo de IA grande é como um generalista que sabe muito, mas demora mais para responder. Um modelo pequeno é como um especialista que precisa de menos hardware. Um muito pequeno, não treinado nos seus dispositivos, costuma escolher a ação errada.
+- Transformar um comando em uma ação é uma tarefa restrita que modelos pequenos de IA local conseguem fazer
+- O agente integrado do Home Assistant atende primeiro os comandos padrão, sem modelo de linguagem
+- No conjunto de casa pequena de um benchmark público do Home Assistant, o Qwen3.5 4B fez 88,3%, o Qwen3 1.7B 60,2% e o FunctionGemma 270M sem ajuste 9,4%
+- As ferramentas de IA do Home Assistant exigem modelo compatível; o Gemma 3 não tem a etiqueta tools na biblioteca do Ollama
+- Confira o que está exposto antes de adicionar voz: fechaduras, portões de garagem e aquecimento exigem decisões conscientes
+- Para modelos recomendados e faixas de hardware, veja a seleção dos [melhores modelos LLM locais para a casa inteligente](/pt/smart-home/best-local-llm-models-smart-home)
+- **O controle por voz parece lento quando o modelo é grande demais para o hardware: na mesma máquina, um modelo menor precisa de menos memória e processamento por resposta que um grande.**
+- A configuração do Home Assistant [preferir o processamento local de comandos](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (“Prefer handling commands locally”) vem ligada: o agente integrado tenta cada comando primeiro e responde rápido, e só o que ele não entende 
+- Modelos menores exigem menos hardware — veja o guia do [melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home). A velocidade depende do seu hardware e de quantos dispositivos você expõe, então meça.
+- **O Home Assistant só deixa um modelo controlar dispositivos se ele aceitar ferramentas, também chamadas de chamada de função.**
+- Um modelo com ferramentas pode traduzir “deixe a sala mais quente” em uma ação de climatização, mas também pode escolher o dispositivo ou o valor errado.
+- Na [integração do Ollama](https://www.home-assistant.io/integrations/ollama/), só modelos que aceitam ferramentas podem usar as ferramentas de IA. O modelo padrão é o qwen3:4b-instruct, o Home Assistant avisa que modelos locais menores erram mais, e alguns conversam pior quando as ferramentas estão 
+- Teste cada candidato com sua própria lista de entidades e suas próprias frases, não com notas genéricas.
+- Resultados de benchmarks públicos
+- **No [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), um projeto da comunidade, os resultados abaixo da classe 4B variam muito: o Ministral 3 3B chega perto dos modelos 4B, enquanto o Qwen3 1.7B e o FunctionGemma 270M sem ajuste ficam bem ab
+- hua-1.7b (ajuste do Qwen3 1.7B)
+- FunctionGemma 270M (sem ajuste)
+- Não são testes nossos. As notas vêm de datas e montagens diferentes e têm margens de erro de vários pontos.
+- O hardware varia: a maioria dos modelos locais pequenos rodou em uma GeForce GTX 1070 de 8 GB, o FunctionGemma só em CPU e o Gemma 4 E2B com o raciocínio desativado.
+- Llama 3.2 1B e 3B, Gemma 3 e Phi-4-mini não têm resultado nesse ranking.
+- **Para aparelhos inteligentes, a faixa desce abaixo de 1 bilhão de parâmetros, mas um modelo de 270M precisa de ajuste à sua lista de ações, enquanto modelos de cerca de 4B lidam melhor com frases livres.** A escolha depende de quantas ações o aparelho oferece e da memória disponível.
+- **FunctionGemma (Google, 270M):** uma [variante do Gemma 3 270M para chamada de função](https://gemma.ai/models/functiongemma/). O Google cita a casa inteligente como caso adequado a aplicações com ações definidas e recomenda o ajuste; a [ficha do modelo](https://gemma.ai/models/functiongemma/model-
+- **Home-FunctionGemma-270m (comunidade, 270M):** um [ajuste do FunctionGemma](https://huggingface.co/acon96/Home-FunctionGemma-270m) para a API Assist do Home Assistant, quantizado para hardware modesto como um Raspberry Pi. A ficha não traz benchmarks de precisão e vale a licença Gemma.
+- **Qwen3 e Qwen3.5 (Alibaba):** famílias de modelos densos com chamada de ferramentas; o Qwen3.5 4B está na [seleção de modelos](/pt/smart-home/best-local-llm-models-smart-home).
+- **Llama 3.2 1B e 3B (Meta):** feitos para rodar no próprio dispositivo, com chamada de ferramentas, sob a [licença comunitária do Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct); o tamanho 3B está na seleção.
+- **Phi-4-mini (3.8B, Microsoft, licença MIT):** aceita chamada de ferramentas; a [ficha do modelo](https://huggingface.co/microsoft/Phi-4-mini-instruct) alerta que às vezes ele pode inventar nomes de funções.
+- **Gemma 3 1B e 4B:** conversam, mas a entrada deles na biblioteca do Ollama não tem a etiqueta tools, então a integração Ollama do Home Assistant não consegue usá-los para controlar dispositivos. O Gemma 4 E2B aceita ferramentas.
+- O modelo de linguagem recebe texto, não áudio. No [pipeline de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) do Home Assistant, o Speech-to-Phrase leva menos de um segundo em um Home Assistant Green ou Raspberry Pi 4, mas só cobre parte dos comandos; o Whisper
+- Se você construir seu próprio aparelho, confira no código cada saída do modelo contra as ações e faixas de valores permitidas antes de acionar qualquer coisa.
+- **Modelos pequenos servem para a análise de comandos estruturados, não para perguntas abertas, raciocínio complexo em múltiplas etapas, ou tarefas que exijam amplo conhecimento de mundo.**
+- Modelos pequenos são mais propensos do que os grandes a interpretar mal frases ambíguas — uma fraseologia de comando clara e consistente, junto com nomes de entidades bem delimitados, reduz esse risco, mas não o elimina.
+- Mantenha fechaduras, aquecimento e alarmes sob controle
+- **O Home Assistant [expõe automaticamente os dispositivos comuns](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/), como luzes, interruptores e coberturas, e portões de garagem e portões contam como coberturas: confira a lista antes de adicionar voz.**
+- Fechaduras, painéis de alarme e scripts ficam sem exposição até você expô-los. Faça isso só de forma deliberada e não deixe que destrancar ou abrir dependa apenas de um comando de voz.
+- Exponha o mínimo de entidades necessário ([boas práticas](https://www.home-assistant.io/voice_control/best_practices/)) e considere desligar a exposição de entidades novas.
+- O conjunto de ferramentas “Home Assistant” na [integração do Ollama](https://www.home-assistant.io/integrations/ollama/) alcança todas as entidades, inclusive as nunca expostas. É voltado a administradores, não a satélites de voz; para voz, use o conjunto Assist.
+- Mantenha limites de aquecimento, detectores de fumaça e CO e desligamentos de segurança nos próprios aparelhos; não dependa de um modelo para isso.
+- Os comandos ficam na sua rede só se o reconhecimento de voz, o modelo e a síntese de voz rodarem localmente. Um modelo ou serviço de voz na nuvem envia dados para fora, e downloads e atualizações usam a internet.
+- **Este artigo explica por que modelos pequenos podem se encaixar bem no controle da casa inteligente; a lista curta de modelos recomendados sugere modelos atuais específicos para executar.**
+- Para modelos de linguagem pequenos em celulares e tablets, outro contexto de hardware, veja o guia de [modelos LLM para dispositivos móveis](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm).
+- Muitas vezes sim, se não for ajustado para a tarefa: no conjunto de casa pequena do Home LLM Leaderboard, o Qwen3 1.7B fez 60,2% contra 88,3% do Qwen3.5 4B. O ajuste pode fechar boa parte da diferença: o hua-1.7b, um Qwen3 1.7B ajustado, fez 89,8% nesse conjunto, mas 68,0% contra 81,1% no completo.
+- Aqui, modelos de algumas centenas de milhões até cerca de 4 bilhões de parâmetros. O FunctionGemma do Google, com 270 milhões, fica na ponta baixa.
+- Modelos muito pequenos podem rodar em um Raspberry Pi, e o Home-FunctionGemma-270m é quantizado para esse hardware. Modelos maiores respondem devagar ali: veja o guia do melhor hardware para uma casa inteligente local e meça antes de depender disso.
+- Limitar um modelo a uma lista conhecida de dispositivos dá menos coisas para confundir, mas modelos pequenos ainda erram mais, então o tamanho sozinho não evita erros. Veja o guia de redução de alucinações.
+- Este artigo cita modelos de exemplo na seção “Modelos pequenos para eletrodomésticos inteligentes”; para a seleção focada em Home Assistant, com tags do Ollama e faixas de hardware, veja o guia dos melhores modelos LLM locais para o controle da casa inteligente.
+- Sim. Na biblioteca do Ollama, o FunctionGemma é um download de cerca de 0,3 GB, o Qwen3 1.7B cerca de 1,4 GB e o Qwen3 4B cerca de 2,5 GB. Para rodar, o modelo precisa também de memória para o contexto, que no Home Assistant é de 8.192 tokens por padrão.
+- Para frases mais livres, comece com um modelo de cerca de 4B com ferramentas, como o Qwen3.5 4B. Para uma lista de ações fixa, um modelo pequeno ajustado como o Home-FunctionGemma-270m pode ser um candidato. Os resultados públicos cobrem só parte desses modelos, então teste nos seus dispositivos.
+- O tamanho o torna candidato a hardware modesto: o FunctionGemma é um download de cerca de 0,3 GB, e o modelo comunitário Home-FunctionGemma-270m é quantizado para aparelhos como um Raspberry Pi. Sem ajuste, ele fez 9,4% em um benchmark público do Home Assistant, então ajuste-o e meça no seu hardware
+- [Modelos LLM para celular: Phi, Gemma, SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — modelos de linguagem pequenos em hardware móvel
+- [Home Assistant: integração do Ollama](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant: agente de IA e processamento local de comandos](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant: expor dispositivos a assistentes de voz](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant: boas práticas de voz](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant: assistente de voz totalmente local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard (home-assistant-datasets)](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [Ficha do modelo FunctionGemma](https://gemma.ai/models/functiongemma/model-card/)
+- [Ficha do modelo Home-FunctionGemma-270m](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Ficha do modelo Phi-4-mini](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Biblioteca de modelos do Ollama](https://ollama.com/library)
+- نماذج اللغة الصغيرة للمنزل الذكي والأجهزة (2026)
+- يمكن لنماذج اللغة الصغيرة، من بضع مئات من ملايين المعلمات إلى نحو 4 مليارات، أن تحوّل أمرًا منطوقًا أو مكتوبًا إلى إجراء على جهاز فوق عتادك الخاص. يشرح هذا المقال الأحجام المناسبة، وما تُظهره بيانات الاختبار العامة، والأوامر التي لا تحتاج إلى أي نموذج، وما ينبغي إبعاده عن التحكم الصوتي.
+- ما نماذج الذكاء الاصطناعي المحلي الصغيرة التي تتحكم بالمنزل أو الأجهزة: دعم الأدوات في Home Assistant، ونتائج معيارية عامة، وأحجام النماذج، والسلامة.
+- نماذج ذكاء اصطناعي محلي صغيرة لأوامر المنزل الذكي: نتائج معيار عام لـ Home Assistant، ومن يدعم الأدوات، وما يجب إبعاده عن التحكم الصوتي.
+- **للتحكم المحلي بالمنزل الذكي، ابدأ بأوامر Home Assistant المدمجة، وأضف نموذج ذكاء اصطناعي محلي صغيرًا للعبارات الحرة فقط.** في معيار عام، تفوق Qwen3.5 4B بوضوح على النماذج غير المضبوطة التي تقل عن ملياري معلمة.
+- تحويل الأمر إلى إجراء على جهاز مهمة ضيقة، والنموذج الأصغر يحتاج ذاكرة وحوسبة أقل من الأكبر، فيستجيب أسرع على العتاد نفسه. يعالج الوكيل المدمج في Home Assistant الأوامر القياسية دون أي نموذج لغوي. يفيد النموذج مع العبارات الحرة، لكن النماذج الصغيرة جدًا غير المضبوطة تخطئ أكثر.
+- الأوامر القياسية: يعالجها Home Assistant دون نموذج لغوي
+- العبارات الحرة: نموذج محلي يدعم الأدوات، مثل Qwen3.5 4B
+- قوائم الإجراءات الثابتة: نماذج صغيرة مضبوطة، تُختبر على أجهزتك
+- النماذج الصغيرة جدًا غير المضبوطة نالت درجات منخفضة في معيار عام
+- اعرض فقط الأجهزة التي تريد أن يصل إليها التحكم الصوتي
+- أبقِ الأقفال والتدفئة والإنذارات تحت السيطرة
+- يمكن لنماذج اللغة الصغيرة (حتى نحو 4 مليارات معلمة) تحويل أوامر المنزل الذكي إلى إجراءات على عتاد محلي، لكن الدقة تتراجع بشدة لدى أصغرها غير المضبوطة.
+- النموذج الكبير كالموسوعي الذي يعرف الكثير لكنه يتأخر في الرد، والنموذج الصغير كالمتخصص الذي يكفيه عتاد أضعف. لكن النموذج الصغير جدًا غير المدرَّب على أجهزتك كثيرًا ما يختار الإجراء الخطأ.
+- تحويل الأمر إلى إجراء مهمة ضيقة تستطيع نماذج الذكاء الاصطناعي المحلي الصغيرة أداءها
+- يعالج الوكيل المدمج في Home Assistant الأوامر القياسية أولًا دون نموذج لغوي
+- في مجموعة المنزل الصغير من معيار عام لـ Home Assistant: نال Qwen3.5 4B نسبة 88.3%، وQwen3 1.7B نسبة 60.2%، وFunctionGemma 270M غير المضبوط 9.4%
+- تتطلب أدوات الذكاء الاصطناعي في Home Assistant نموذجًا يدعم الأدوات؛ وGemma 3 في مكتبة Ollama بلا وسم tools
+- راجع ما هو معروض قبل إضافة الصوت: الأقفال وأبواب المرآب والتدفئة تحتاج قرارات واعية
+- للنماذج الموصى بها ومستويات العتاد، راجع قائمة [أفضل نماذج LLM المحلية للتحكم بالمنزل الذكي](/ar/smart-home/best-local-llm-models-smart-home)
+- **يبدو التحكم الصوتي بطيئًا حين يكون النموذج أكبر من قدرة العتاد: على الجهاز نفسه، يحتاج النموذج الأصغر ذاكرة وحوسبة أقل لكل إجابة.**
+- إعداد Home Assistant [تفضيل معالجة الأوامر محليًا](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (Prefer handling commands locally) مفعّل افتراضيًا: يجرّب الوكيل المدمج كل أمر أولًا ويرد سريعًا، ولا يصل إلى نموذج الذكاء الاصطناعي إلا ما لا يفهمه.
+- النماذج الأصغر تحتاج عتادًا أقل — راجع دليل [أفضل عتاد لمنزل ذكي محلي](/ar/smart-home/best-hardware-for-local-smart-home). وتعتمد سرعة الرد على عتادك وعدد الأجهزة المعروضة، فقِسها بنفسك.
+- **لا يسمح Home Assistant للنموذج بالتحكم بالأجهزة إلا إذا كان يدعم الأدوات، أي استدعاء الوظائف.**
+- يستطيع النموذج الداعم للأدوات تحويل «اجعل غرفة المعيشة أدفأ» إلى إجراء تكييف، لكنه قد يختار الجهاز أو القيمة الخطأ.
+- في [تكامل Ollama](https://www.home-assistant.io/integrations/ollama/) لا تستخدم أدوات الذكاء الاصطناعي إلا النماذج الداعمة للأدوات. النموذج الافتراضي qwen3:4b-instruct، ويحذّر Home Assistant من أن النماذج المحلية الأصغر أكثر عرضة للخطأ، وبعض النماذج الصغيرة تضعف محادثتها عند تفعيل الأدوات.
+- اختبر كل مرشح بقائمة كياناتك وعباراتك أنت، لا بدرجات معيارية عامة.
+- **في [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)، وهو مشروع مجتمعي، تتباين النتائج دون فئة 4B تباينًا كبيرًا: يقترب Ministral 3 3B من نماذج 4B، بينما ينال Qwen3 1.7B وFunctionGemma 270M غير المضبوط درجات أدنى بكثير.** تضم مجموعة المنزل ا
+- hua-1.7b (ضبط دقيق لـ Qwen3 1.7B)
+- FunctionGemma 270M (غير مضبوط)
+- هذه ليست اختباراتنا. تعود الدرجات إلى أوقات وإعدادات برمجية مختلفة، ولها هوامش خطأ تبلغ عدة نقاط.
+- العتاد مختلف: شُغّلت معظم النماذج المحلية الصغيرة هناك على GeForce GTX 1070 بسعة 8 GB، وFunctionGemma على المعالج المركزي فقط، وGemma 4 E2B مع تعطيل التفكير الاستدلالي.
+- لا توجد نتيجة لنماذج Llama 3.2 1B و3B وGemma 3 وPhi-4-mini في هذه القائمة.
+- **للأجهزة الذكية يمتد النطاق إلى ما دون مليار معلمة، لكن نموذج 270M يحتاج ضبطًا دقيقًا على قائمة إجراءاتك، بينما تتعامل نماذج نحو 4B مع العبارات الحرة أفضل.** يعتمد الاختيار على عدد إجراءات الجهاز وذاكرته.
+- **FunctionGemma (Google، 270M):** [متغير من Gemma 3 270M لاستدعاء الوظائف](https://gemma.ai/models/functiongemma/). تذكر Google المنزل الذكي مثالًا لتطبيق بإجراءات محددة وتوصي بالضبط الدقيق؛ وتقول [بطاقة النموذج](https://gemma.ai/models/functiongemma/model-card/) إنه غير مخصص للحوار المباشر.
+- **Home-FunctionGemma-270m (مجتمعي، 270M):** [ضبط دقيق لـ FunctionGemma](https://huggingface.co/acon96/Home-FunctionGemma-270m) لواجهة Assist API في Home Assistant، مكمَّم لعتاد محدود مثل Raspberry Pi. لا تذكر بطاقته معايير دقة، ويخضع لترخيص Gemma.
+- **Qwen3 وQwen3.5 (Alibaba):** عائلات نماذج كثيفة تدعم استدعاء الأدوات؛ وQwen3.5 4B ضمن [قائمة النماذج المختارة](/ar/smart-home/best-local-llm-models-smart-home).
+- **Llama 3.2 1B و3B (Meta):** مخصصة للتشغيل على الجهاز وتدعم استدعاء الأدوات، بموجب [ترخيص Llama 3.2 المجتمعي](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct)؛ وحجم 3B ضمن القائمة المختارة.
+- **Phi-4-mini (3.8B، Microsoft، ترخيص MIT):** يدعم استدعاء الأدوات؛ وتشير [بطاقة النموذج](https://huggingface.co/microsoft/Phi-4-mini-instruct) إلى أنه قد يختلق أحيانًا أسماء وظائف.
+- **Gemma 3 1B و4B:** يمكنها المحادثة، لكن مدخلها في مكتبة Ollama بلا وسم tools، لذا لا يستطيع تكامل Ollama في Home Assistant استخدامها للتحكم بالأجهزة. أما Gemma 4 E2B فيدعم الأدوات.
+- يستقبل النموذج اللغوي نصًا لا صوتًا. في [مسار الصوت المحلي](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) في Home Assistant يستغرق Speech-to-Phrase أقل من ثانية على Home Assistant Green أو Raspberry Pi 4 لكنه يدعم جزءًا من الأوامر فقط؛ ويستغرق Whisper نحو 8 ثوانٍ على Pi 
+- إن كنت تبني جهازك الخاص، فتحقق برمجيًا من أن كل مخرجات النموذج ضمن الإجراءات ونطاقات القيم المسموحة قبل تشغيل أي شيء.
+- **تناسب النماذج الصغيرة تحليل الأوامر المنظمة، وليست للأسئلة المفتوحة، أو الاستدلال المعقد متعدد الخطوات، أو المهام التي تتطلب معرفة واسعة بالعالم.**
+- النماذج الصغيرة أكثر عرضة من الكبيرة لإساءة تفسير الصياغات الغامضة — تقلل صياغة الأوامر الواضحة والمتسقة وأسماء الكيانات محددة النطاق بشكل جيد من هذا الخطر، لكنها لا تزيله.
+- أبقِ الأقفال والتدفئة والإنذارات تحت السيطرة
+- **يعرض Home Assistant [الأجهزة الشائعة تلقائيًا](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)، ومنها الأضواء والمفاتيح والأغطية، وأبواب المرآب والبوابات تُعد أغطية، فراجع القائمة قبل إضافة التحكم الصوتي.**
+- تبقى الأقفال ولوحات الإنذار والنصوص البرمجية غير معروضة حتى تعرضها أنت. افعل ذلك عن قصد فقط، ولا تجعل فتح القفل أو الباب يعتمد على أمر صوتي وحده.
+- اعرض أقل عدد لازم من الكيانات ([أفضل الممارسات](https://www.home-assistant.io/voice_control/best_practices/))، وفكّر في إيقاف خيار عرض الكيانات الجديدة.
+- مجموعة أدوات «Home Assistant» في [تكامل Ollama](https://www.home-assistant.io/integrations/ollama/) تصل إلى كل الكيانات، حتى التي لم تعرضها قط. وهي للمسؤولين لا للأجهزة الصوتية الطرفية؛ استخدم مجموعة Assist للصوت.
+- أبقِ حدود التدفئة وكواشف الدخان وأول أكسيد الكربون وقواطع السلامة في الأجهزة نفسها، ولا تعتمد على نموذج فيها.
+- تبقى الأوامر داخل شبكتك فقط إذا كان التعرف على الكلام والنموذج وتوليد الصوت يعمل محليًا. فالنموذج السحابي أو خدمة الصوت السحابية يرسلان البيانات خارجًا، والتنزيلات والتحديثات تستخدم الإنترنت.
+- **يوضح هذا المقال لماذا قد تناسب النماذج الصغيرة التحكم في المنزل الذكي؛ توصي القائمة المختصرة لاختيار النماذج بنماذج حالية محددة للتشغيل.**
+- لنماذج اللغة الصغيرة على الهواتف والأجهزة اللوحية، وهو سياق عتاد مختلف، راجع دليل [نماذج LLM للأجهزة المحمولة](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm).
+- غالبًا نعم، إن لم يُضبط للمهمة: في مجموعة المنزل الصغير من Home LLM Leaderboard نال Qwen3 1.7B نسبة 60.2% مقابل 88.3% لـ Qwen3.5 4B. ويمكن للضبط الدقيق سد جزء كبير من الفجوة: نال hua-1.7b، وهو ضبط لـ Qwen3 1.7B، نسبة 89.8% في تلك المجموعة، لكنه نال 68.0% مقابل 81.1% في المجموعة الكاملة.
+- نقصد هنا نماذج من بضع مئات من ملايين المعلمات إلى نحو 4 مليارات. ويقع FunctionGemma من Google بـ 270 مليونًا عند الطرف الأدنى.
+- يمكن للنماذج الصغيرة جدًا العمل على Raspberry Pi، وHome-FunctionGemma-270m مكمَّم لمثل هذا العتاد. تستجيب النماذج الأكبر هناك ببطء، فراجع دليل أفضل عتاد لمنزل ذكي محلي وقِس قبل الاعتماد عليها.
+- تقييد النموذج بقائمة أجهزة معروفة يقلل ما قد يخلط بينه، لكن النماذج الصغيرة تظل أكثر خطأً، فالحجم وحده لا يمنع الأخطاء. راجع دليل تقليل الهلوسة للتقنيات المحددة.
+- نعم. في مكتبة Ollama يبلغ تنزيل FunctionGemma نحو 0.3 GB، وQwen3 1.7B نحو 1.4 GB، وQwen3 4B نحو 2.5 GB. ويحتاج التشغيل ذاكرة إضافية للسياق، وهو 8,192 رمزًا افتراضيًا في Home Assistant.
+- للعبارات الحرة ابدأ بنموذج نحو 4B يدعم الأدوات، مثل Qwen3.5 4B. ولقائمة إجراءات ثابتة قد يكون نموذج صغير مضبوط مثل Home-FunctionGemma-270m مرشحًا. تغطي النتائج العامة بعض هذه النماذج فقط، فاختبر على أجهزتك.
+- حجمه يجعله مرشحًا للعتاد المحدود: تنزيل FunctionGemma نحو 0.3 GB، والنموذج المجتمعي Home-FunctionGemma-270m مكمَّم لأجهزة مثل Raspberry Pi. ومن دون ضبط نال 9.4% في معيار عام لـ Home Assistant، لذا اضبطه وقِس على عتادك.
+- [نماذج LLM للأجهزة المحمولة: Phi وGemma وSmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — نماذج اللغة الصغيرة على عتاد محمول
+- [Home Assistant: تكامل Ollama](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant: وكيل المحادثة ومعالجة الأوامر محليًا](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant: عرض الأجهزة للمساعدات الصوتية](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant: أفضل ممارسات الصوت](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant: مساعد صوتي محلي بالكامل](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard (home-assistant-datasets)](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [بطاقة نموذج FunctionGemma](https://gemma.ai/models/functiongemma/model-card/)
+- [بطاقة نموذج Home-FunctionGemma-270m](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [بطاقة نموذج Phi-4-mini](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [مكتبة نماذج Ollama](https://ollama.com/library)
+- 스마트홈·가전용 소형 언어 모델 선택 (2026년)
+- 수억에서 약 40억 파라미터의 소형 언어 모델은 말하거나 입력한 명령을 자신의 하드웨어에서 기기 동작으로 바꿀 수 있습니다. 이 글은 어떤 크기가 통하는지, 공개 테스트 데이터가 무엇을 보여주는지, 모델이 전혀 필요 없는 명령은 무엇인지, 음성 제어에서 제외해야 할 것은 무엇인지 설명합니다.
+- 집이나 가전을 제어할 수 있는 소형 로컬 AI 모델은 무엇일까요. Home Assistant의 도구 지원 조건, 공개 벤치마크 점수, 모델 크기, 안전 주의점을 정리합니다.
+- 스마트홈 명령용 소형 로컬 AI 모델: 공개 Home Assistant 벤치마크 결과, 도구 지원 여부, 음성 제어에서 제외할 것을 정리합니다.
+- **로컬 스마트홈 제어는 먼저 Home Assistant의 기본 명령을 사용하고, 자유로운 표현에만 소형 로컬 AI 모델을 더하는 것이 좋습니다.** 공개 벤치마크에서 Qwen3.5 4B는 20억 파라미터 미만의 미세 조정 전 모델보다 훨씬 높은 점수를 냈습니다.
+- 명령을 기기 동작으로 바꾸는 일은 범위가 좁고, 작은 모델은 큰 모델보다 메모리와 연산이 적게 들어 같은 하드웨어에서 더 빨리 응답합니다. 표준 명령은 Home Assistant의 내장 에이전트가 언어 모델 없이 처리합니다. 모델은 자유로운 표현에 도움이 되지만, 아주 작은 미세 조정 전 모델은 실수가 더 많습니다.
+- 표준 명령: Home Assistant가 언어 모델 없이 처리
+- 자유로운 표현: 도구를 지원하는 로컬 모델(예: Qwen3.5 4B)
+- 고정 동작 목록: 작은 미세 조정 모델을 내 기기에서 시험
+- 아주 작은 미세 조정 전 모델은 공개 벤치마크 점수가 낮음
+- 소형 언어 모델(약 40억 파라미터 이하)은 로컬 하드웨어에서 스마트홈 명령을 기기 동작으로 바꿀 수 있지만, 가장 작은 미세 조정 전 모델은 정확도가 크게 떨어집니다.
+- 큰 AI 모델은 아는 것은 많지만 대답이 느린 만능인과 같습니다. 작은 모델은 더 낮은 사양에서도 되는 전문가입니다. 다만 내 기기에 맞춰 학습하지 않은 아주 작은 모델은 엉뚱한 동작을 고르는 일이 잦습니다.
+- 명령을 기기 동작으로 바꾸는 좁은 작업은 소형 로컬 AI 모델이 해낼 수 있음
+- Home Assistant 내장 에이전트가 표준 명령을 언어 모델 없이 먼저 처리함
+- 공개 Home Assistant 벤치마크의 소형 주택 세트에서 Qwen3.5 4B 88.3%, Qwen3 1.7B 60.2%, 미세 조정 전 FunctionGemma 270M 9.4%
+- Home Assistant의 AI 도구에는 도구 지원 모델이 필요함. Ollama 라이브러리의 Gemma 3에는 tools 태그가 없음
+- 음성 제어를 추가하기 전에 노출 항목을 확인할 것: 잠금장치, 차고문, 난방은 의식적으로 결정
+- 현재 추천 모델과 하드웨어 등급은 [스마트홈용 최고의 로컬 LLM 모델](/ko/smart-home/best-local-llm-models-smart-home) 목록 참고
+- **모델이 하드웨어에 비해 너무 크면 음성 제어가 느리게 느껴집니다. 같은 기기라면 작은 모델이 응답당 메모리와 연산을 덜 씁니다.**
+- Home Assistant의 [명령을 로컬에서 우선 처리하는 설정](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)(Prefer handling commands locally)은 기본으로 켜져 있습니다. 내장 에이전트가 각 명령을 먼저 시도해 빠르게 응답하고, 이해하지 못한 명령만 AI 모델로 보냅니다.
+- 작은 모델은 하드웨어 요구도 낮습니다. [로컬 스마트홈 하드웨어 가이드](/ko/smart-home/best-hardware-for-local-smart-home)를 참고하세요. 응답 속도는 하드웨어와 노출한 기기 수에 따라 다르므로 직접 측정하세요.
+- **Home Assistant에서 모델이 기기를 제어하려면 도구(함수 호출)를 지원해야 합니다.**
+- 도구를 지원하는 모델은 "거실을 더 따뜻하게"를 냉난방 동작으로 바꿀 수 있지만, 기기나 값을 잘못 고를 수도 있습니다.
+- [Ollama 통합](https://www.home-assistant.io/integrations/ollama/)에서는 도구를 지원하는 모델만 AI 도구를 쓸 수 있습니다. 기본 모델은 qwen3:4b-instruct이며, Home Assistant는 작은 로컬 모델일수록 실수하기 쉽다고 경고하고, 일부 소형 모델은 AI 도구를 선택하면 대화 품질이 떨어집니다.
+- 일반 벤치마크 점수가 아니라 자신의 엔티티 목록과 말투로 후보를 시험하세요.
+- **커뮤니티 프로젝트 [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)에서 40억 파라미터급 아래의 결과는 편차가 큽니다. Ministral 3 3B는 4B 모델에 근접하지만, Qwen3 1.7B와 미세 조정 전 FunctionGemma 270M은 훨씬 낮습니다.** 소형 주택 세트는 196개 과제이며 보통 엔티티가 5개 미만이고, 전체 세트는 더 큰 주택의 460개 과제입니다.
+- hua-1.7b (Qwen3 1.7B 미세 조정)
+- FunctionGemma 270M (미세 조정 전)
+- 저희가 한 시험이 아닙니다. 점수는 측정 시점과 소프트웨어 구성이 서로 다르며 몇 점의 오차가 있습니다.
+- 하드웨어도 다릅니다. 대부분의 소형 로컬 모델은 8GB GeForce GTX 1070에서, FunctionGemma는 CPU에서만, Gemma 4 E2B는 추론(reasoning)을 끄고 실행했습니다.
+- Llama 3.2 1B·3B, Gemma 3, Phi-4-mini는 이 순위표에 결과가 없습니다.
+- **스마트 가전은 10억 파라미터 미만도 가능하지만, 2.7억 모델은 동작 목록에 맞춘 미세 조정이 필요하고 약 40억 모델은 자유로운 표현을 더 잘 처리합니다.** 무엇이 맞는지는 가전의 동작 수와 메모리에 달려 있습니다.
+- **FunctionGemma (Google, 270M):** [함수 호출용 Gemma 3 270M 변형](https://gemma.ai/models/functiongemma/)입니다. Google은 동작이 정해진 애플리케이션의 예로 스마트홈을 들며 미세 조정을 권장합니다. [모델 카드](https://gemma.ai/models/functiongemma/model-card/)에 따르면 직접 대화용이 아닙니다.
+- **Home-FunctionGemma-270m (커뮤니티, 270M):** Home Assistant Assist API용 [FunctionGemma 미세 조정 모델](https://huggingface.co/acon96/Home-FunctionGemma-270m)로, 라즈베리 파이 같은 저사양 하드웨어에 맞게 양자화되었습니다. 모델 카드에 정확도 벤치마크는 없으며 Gemma 라이선스가 적용됩니다.
+- **Qwen3 및 Qwen3.5 (Alibaba):** 도구 호출을 지원하는 밀집 모델 계열이며, Qwen3.5 4B는 [추천 모델 목록](/ko/smart-home/best-local-llm-models-smart-home)에 있습니다.
+- **Llama 3.2 1B 및 3B (Meta):** 기기 내 실행을 염두에 둔 모델로 도구 호출을 지원하며 [Llama 3.2 커뮤니티 라이선스](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct)가 적용됩니다. 3B는 추천 목록에 있습니다.
+- **Phi-4-mini (3.8B, Microsoft, MIT 라이선스):** 도구 호출을 지원합니다. [모델 카드](https://huggingface.co/microsoft/Phi-4-mini-instruct)는 가끔 함수 이름을 지어낼 수 있다고 밝힙니다.
+- **Gemma 3 1B·4B:** 대화는 가능하지만 Ollama 라이브러리 항목에 tools 태그가 없어 Home Assistant의 Ollama 통합으로는 기기를 제어할 수 없습니다. Gemma 4 E2B는 도구를 지원합니다.
+- 언어 모델은 음성이 아니라 텍스트를 받습니다. Home Assistant의 [로컬 음성 파이프라인](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)에서 Speech-to-Phrase는 Home Assistant Green이나 라즈베리 파이 4에서 1초 미만이지만 일부 명령만 지원하며, Whisper는 Pi 4에서 약 8초, Intel NUC에서 1초 미만입니다.
+- 직접 가전을 만든다면, 무엇을 작동시키기 전에 모델 출력이 허용된 동작과 값 범위에 있는지 코드로 확인하세요.
+- **소형 모델은 구조화된 명령 파싱에는 적합하지만, 개방형 질문, 복잡한 다단계 추론, 또는 폭넓은 세계 지식을 요구하는 작업에는 적합하지 않습니다.**
+- 소형 모델은 대형 모델보다 모호한 표현을 잘못 해석하기 쉽습니다—명확하고 일관된 명령 표현과 범위가 잘 정해진 엔티티 이름이 이 위험을 줄여주지만 없애지는 못합니다.
+- **Home Assistant는 조명, 스위치, 커버 등 흔한 기기를 [자동으로 노출](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)하며 차고문과 대문도 커버에 해당하므로, 음성 제어를 추가하기 전에 목록을 확인하세요.**
+- 잠금장치, 경보 패널, 스크립트는 직접 노출하기 전까지 노출되지 않습니다. 신중하게 노출하고, 잠금 해제나 열기가 음성 명령 하나에만 의존하지 않게 하세요.
+- 필요한 최소한의 엔티티만 노출하고([모범 사례](https://www.home-assistant.io/voice_control/best_practices/)), 새 엔티티 노출 옵션을 끄는 것도 고려하세요.
+- [Ollama 통합](https://www.home-assistant.io/integrations/ollama/)의 "Home Assistant" 도구 세트는 노출한 적 없는 것까지 모든 엔티티에 접근합니다. 관리자용이며 음성 위성용이 아니므로, 음성에는 Assist 도구 세트를 사용하세요.
+- 난방 한계값, 연기·일산화탄소 경보기, 안전 차단은 기기 자체에 두고 모델에 맡기지 마세요.
+- 음성 인식, 모델, 음성 합성이 모두 로컬에서 실행될 때만 명령이 네트워크 안에 머뭅니다. 클라우드 모델이나 클라우드 음성 서비스는 데이터를 밖으로 보내며, 다운로드와 업데이트는 인터넷을 사용합니다.
+- **이 글은 왜 소형 모델이 스마트홈 제어에 적합할 수 있는지 설명하며, 모델 추천 목록은 실제로 실행할 구체적인 현재 모델을 추천합니다.**
+- 휴대폰·태블릿이라는 다른 하드웨어 환경의 소형 언어 모델은 [모바일 LLM 모델 가이드](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm)를 참고하세요.
+- 작업에 맞춰 조정하지 않으면 그런 경우가 많습니다. Home LLM Leaderboard의 소형 주택 세트에서 Qwen3 1.7B는 60.2%, Qwen3.5 4B는 88.3%였습니다. 미세 조정으로 격차를 상당 부분 줄일 수 있습니다. Qwen3 1.7B를 조정한 hua-1.7b는 같은 세트에서 89.8%였지만 전체 세트에서는 81.1% 대비 68.0%였습니다.
+- 여기서는 수억에서 약 40억 파라미터 모델을 말합니다. 2.7억 파라미터인 Google의 FunctionGemma가 하한에 해당합니다.
+- 아주 작은 모델은 라즈베리 파이에서 실행되며 Home-FunctionGemma-270m은 이런 하드웨어에 맞게 양자화되었습니다. 큰 모델은 응답이 느리므로 로컬 스마트홈 하드웨어 가이드를 참고하고 의존하기 전에 측정하세요.
+- 모델을 알려진 기기 목록으로 제한하면 헷갈릴 대상은 줄지만 소형 모델은 여전히 실수가 더 많으므로 크기만으로는 오류를 막을 수 없습니다. 구체적인 방법은 환각 줄이기 가이드를 참고하세요.
+- 네. Ollama 라이브러리에서 FunctionGemma는 약 0.3GB, Qwen3 1.7B는 약 1.4GB, Qwen3 4B는 약 2.5GB를 내려받습니다. 실행에는 컨텍스트용 메모리가 추가로 필요하며 Home Assistant 기본값은 8,192토큰입니다.
+- 자유로운 표현에는 Qwen3.5 4B처럼 도구를 지원하는 약 40억 파라미터 모델부터 시작하세요. 동작 목록이 고정되어 있다면 Home-FunctionGemma-270m 같은 작은 미세 조정 모델이 후보입니다. 공개 결과는 일부 모델만 다루므로 내 기기에서 시험하세요.
+- 크기만 보면 저사양 하드웨어의 후보입니다. FunctionGemma는 약 0.3GB이고 커뮤니티 모델 Home-FunctionGemma-270m은 라즈베리 파이 같은 기기에 맞게 양자화되었습니다. 조정 전에는 공개 Home Assistant 벤치마크에서 9.4%였으므로 미세 조정한 뒤 자신의 하드웨어에서 측정하세요.
+- [모바일 LLM 모델: Phi, Gemma, SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 모바일 하드웨어의 소형 언어 모델
+- [Home Assistant: Ollama 통합](https://www.home-assistant.io/integrations/ollama/)
+- [Home Assistant: AI 대화 에이전트와 로컬 명령 처리](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)
+- [Home Assistant: 음성 비서에 기기 노출하기](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)
+- [Home Assistant: 음성 제어 모범 사례](https://www.home-assistant.io/voice_control/best_practices/)
+- [Home Assistant: 완전 로컬 음성 비서](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Home LLM Leaderboard (home-assistant-datasets)](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)
+- [FunctionGemma 모델 카드](https://gemma.ai/models/functiongemma/model-card/)
+- [Home-FunctionGemma-270m 모델 카드](https://huggingface.co/acon96/Home-FunctionGemma-270m)
+- [Phi-4-mini 모델 카드](https://huggingface.co/microsoft/Phi-4-mini-instruct)
+- [Ollama 모델 라이브러리](https://ollama.com/library)
