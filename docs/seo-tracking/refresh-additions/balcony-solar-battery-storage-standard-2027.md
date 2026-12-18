@@ -1,0 +1,926 @@
+
+## 2026-12-18 (vs cccff8551b7f43e443e57412d7edff0ab0532117)
+- WattCycle 10,240 Wh balcony battery
+- Balcony Solar Batteries 2027: New EEG Rules, Prices
+- Battery storage is a growing add-on for balcony solar in Germany and the EU, but it is neither required nor right for every household. Germany\'s amended Renewable Energy Sources Act (EEG 2027) passed the Bundesrat on 18 December 2026, while the technical standards for storage are still incomplete. 
+- Germany\'s EEG 2027 adds battery storage to the plug-in solar definition, but the safety standard still excludes it. Rules, prices and when a battery pays.
+- **Battery storage is optional for balcony solar, not standard.** Germany\'s new EEG counts a battery behind the same inverter as part of the plug-in device, but the product standard still excludes storage, and payoff depends on your household.
+- It is becoming more common, but it is not required and not right for every household. Germany\'s EEG 2027 now names storage behind the same inverter as part of a plug-in device, yet the product standard DIN VDE V 0126-95 still covers devices without storage only. Whether a battery pays off depends m
+- Germany\'s amended EEG passed the Bundesrat on 18 December 2026; most of it takes effect on 1 January 2027, once signed and published
+- The new definition of a plug-in solar device includes a battery behind the same inverter; AC storage with its own inverter is not part of it
+- For new plug-in devices up to 2 kW of solar power and 800 VA of inverter output, the law provides no feed-in tariff
+- DIN VDE V 0126-95 (published December 2025) still covers devices without storage only; with an ordinary household plug it allows up to 960 W of modules
+- German Rules for Plug-In Storage: What the EEG 2027 Changes
+- Hardware: Entry Prices and Manufacturer Claims
+- The amended Renewable Energy Sources Act (EEG 2027) passed the Bundesrat on 18 December 2026 and takes effect for the most part on 1 January 2027, once signed and published.
+- It counts a battery behind the same inverter as part of a plug-in solar device, and gives new plug-in devices up to 2 kW and 800 VA no feed-in tariff. AC storage with its own inverter is not part of the definition.
+- The product standard DIN VDE V 0126-95 still excludes storage. Guidance differs: the Verbraucherzentrale (21 October 2026) says to report storage to the grid operator, while the ADAC (2 December 2026) says separate registration is no longer needed, mainly for DC storage. Confirm with your operator b
+- Entry prices: the ADAC (2 December 2026) puts storage alone with about 1 to 3 kWh at roughly €300 to €1,000. WattCycle described up to 10,240 Wh and states no EU price.
+- This page describes a market trend. It does not override the household test in "Do You Need a Battery for Balcony Solar?": a battery pays off only if the grid power it lets you avoid buying is worth more than the battery costs.
+- German Rules for Plug-In Storage: What the EEG 2027 Changes
+- **Germany\'s amended EEG has cleared parliament.** On 18 December 2026 the Bundesrat let the EEG 2027 bill pass without calling the mediation committee. The Bundesrat states that the law can now be signed and published and takes effect for the most part on 1 January 2027; check the Federal Law Gazet
+- **The law\'s new definition includes storage in one setup only.** In the text recommended by the Bundestag committee (Drucksache 21/9691), a plug-in solar device (Steckersolargerät) consists of one or more solar installations, an inverter, a connection cable, a plug into a final consumer\'s circuit 
+- **New plug-in devices get no feed-in tariff.** The bill text excludes devices up to 2 kW of solar power and 800 VA of inverter output, behind a consumer\'s point of withdrawal, from the feed-in tariff and the market premium. Unpaid supply to the grid or direct marketing without subsidy remain possib
+- **Registration: the law asks less than some guidance written before it passed.** Under § 8(5a) EEG, a plug-in device up to 2 kW and 800 VA that sits behind a consumer\'s withdrawal point and is assigned to unpaid supply may be connected without additional notifications to the grid operator beyond th
+- **The technical rules still apply, and they lag behind.** DKE states that DIN VDE V 0126-95, published in December 2025, does not cover plug-in devices with storage; committee DKE/K 373 has started planning a further part without a timeline. For devices without storage it allows up to 800 VA of inve
+- **Courts have acted against dealers of a storage unit.** According to reports, in May 2026 the regional courts of Bochum and Osnabrück barred dealers from selling a balcony storage unit that connects more than 960 W of solar power to a household socket without line overload protection. The cases wer
+- **Landlords:** § 554 BGB lets tenants ask permission for plug-in solar devices unless that is unreasonable for the landlord. On 25 November 2026 the Federal Court of Justice (VIII ZR 248/25) held that a housing cooperative could not demand removal of balcony panels merely because they changed the ap
+- Hardware: Entry Prices and Manufacturer Claims
+- **A low-priced add-on battery was on promotion.** Lidl sold a TRONIC 2.24 kWh LiFePO4 add-on battery in Germany from May 21 to 27, 2026 for €399, or €299 with the Lidl Plus app. It has no built-in inverter, so it extends an existing balcony system; the promotion has likely ended, so check current pr
+- **Typical prices (ADAC, 2 December 2026):** storage alone with about 1 to 3 kWh costs about €300 to €1,000. DC retrofit units without an inverter (0.96 to 2.24 kWh) run about €300 to €750, compact all-in-one units (1.024 to 2.7 kWh) about €350 to €1,000 and AC retrofit units (1.6 to 2.4 kWh) about €
+- **New products come with manufacturer claims, not independent tests.** In a June 22, 2026 blog post about Intersolar Europe 2026, WattCycle described a balcony storage system with up to 10,240 Wh, in versions with 2.5 kW or 5 kW bidirectional power (manufacturer claims). The post states no EU price 
+- **Batteries are spreading, but this does not mean one is required or that it pays off for every household.** The individual decision still comes down to the test in [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar): is the grid power it lets you avoid buy
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Standards body: the standard does not cover plug-in devices with storage; 800 VA and 960 W limits; DKE/K 373 planning a storage part
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Consumer-protection guidance (updated October 21, 2026) on storage registration, MaStR, form F
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Official summary of the 18 December 2026 session: law passed, entry into force (German)
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Committee text of the EEG 2027: plug-in solar definition and feed-in rules (German PDF)
+- [§ 8 EEG — gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — Current law on connecting plug-in solar devices without extra notifications (German)
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Price ranges for storage, MaStR registration, sizing and payback examples (dated 2 December 2026)
+- [homeandsmart — Lidl TRONIC 2.24 kWh battery](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — Promotion dates, €399/€299 prices, no built-in inverter
+- [WattCycle — Intersolar Europe 2026 blog post](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — Manufacturer claims: up to 10,240 Wh, 2.5 kW or 5 kW
+- [Lorenz et al. — Energy Policy 209 (2026), article 114952](https://doi.org/10.1016/j.enpol.2025.114952) — Simulation study with 448 households: dynamic tariffs and residential PV-battery gains
+- [solarserver — court decisions on balcony storage](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — Report on Bochum and Osnabrück regional court decisions (22 June 2026, German)
+- [t-online — court decisions on a balcony storage unit](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — Report on both courts and on appeal status (22 June 2026, German)
+- [balkon-kraft-werke.de — what the courts decided](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — Report describing both decisions as interim injunctions against dealers (German)
+- [§ 554 BGB — gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — Tenant\'s claim to permission for plug-in solar devices (German)
+- [beck-aktuell — BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — Report on the 25 November 2026 Federal Court of Justice judgment on balcony panels (German)
+- [drweb.de — Vonovia and balcony solar storage](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — Report on Vonovia\'s guideline banning storage and the contested legal assessment
+- No. Nothing requires one. Whether a battery pays off for your household depends on how much grid power it lets you avoid buying compared with what it costs; see "Do You Need a Battery for Balcony Solar?" for the test.
+- Register the solar system and the battery in the Marktstammdatenregister (the ADAC says separately, within one month). Under § 8(5a) EEG, devices up to 2 kW and 800 VA behind your withdrawal point and assigned to unpaid supply need no additional grid-operator notification, subject to the grid-connec
+- According to the ADAC (2 December 2026), storage alone with about 1 to 3 kWh costs about €300 to €1,000. For complete sets with 2 to 4 modules and storage, the body of the ADAC article gives €600 to €1,600, while the summary at its top says €700 to €1,700. Prices change often, and in the ADAC\'s exa
+- It adds a battery behind the same inverter to the definition of a plug-in solar device and provides no feed-in tariff for new plug-in devices up to 2 kW and 800 VA. It passed the Bundesrat on 18 December 2026 and takes effect for the most part on 1 January 2027, once signed and published. It does no
+- Will balcony solar become more expensive in 2027?
+- We found no reliable price forecast for 2027 hardware. What the law changes is on the income side: new plug-in devices get no feed-in tariff, and the 50% feed-in cap does not apply to them. Check current prices before you buy.
+- How large may a balcony solar battery be?
+- The EEG definition we read sets no kWh limit; its thresholds concern solar power (2 kW) and inverter output (800 VA). For sizing, the ADAC cites an HTW Berlin rule of thumb of at most 1.5 kWh of usable capacity per kWp of modules, so about 1 to 1.5 kWh for a two-module system. Also check the safety 
+- According to a WattCycle blog post of June 22, 2026, a balcony storage system with up to 10,240 Wh in versions with 2.5 kW or 5 kW bidirectional power. These are manufacturer claims, and the post states no EU price or availability date.
+- Not automatically, but details are open. § 554 BGB gives tenants a claim to permission for plug-in solar devices unless unreasonable for the landlord; the Federal Court of Justice ruling of 25 November 2026 concerned panels, not batteries. A 17 July 2026 report by drweb.de, citing inside digital, qu
+- [Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management-2027) — load-shifting automation for stored energy
+- بطاريات الشرفة الشمسية 2027: قواعد جديدة وأسعار
+- يتزايد استخدام تخزين البطاريات كإضافة للطاقة الشمسية للشرفة في ألمانيا والاتحاد الأوروبي، لكنه ليس إلزاميًا ولا يناسب كل أسرة. أقرّ المجلس الاتحادي (Bundesrat) قانون الطاقة المتجددة الألماني المعدّل (EEG 2027) في 18 ديسمبر 2026، بينما لا تزال المعايير الفنية للتخزين غير مكتملة. تلخّص هذه الصفحة وضع 
+- يضم قانون EEG 2027 الألماني البطارية إلى تعريف المنظومة القابلة للتوصيل بالمقبس، لكن معيار السلامة يستثنيها بعد. القواعد والأسعار ومتى يجدي التخزين.
+- **بطارية الشرفة خيار وليست معيارًا.** يعدّ قانون EEG الألماني الجديد البطارية خلف العاكس نفسه جزءًا من الجهاز القابل للتوصيل بالمقبس، لكن معيار المنتج يستثني التخزين بعد، وتتوقف الجدوى على أسرتك.
+- يزداد انتشاره، لكنه ليس إلزاميًا ولا يناسب كل أسرة. ينص EEG 2027 الآن على أن التخزين خلف العاكس نفسه جزء من الجهاز القابل للتوصيل بالمقبس، لكن معيار المنتج DIN VDE V 0126-95 لا يزال يغطي الأجهزة دون تخزين فقط. وتعتمد جدوى البطارية أساسًا على مقدار ما توفّره من كهرباء كنت ستشتريها من الشبكة.
+- أقرّ المجلس الاتحادي تعديل EEG في 18 ديسمبر 2026؛ ويدخل معظمه حيز التنفيذ في 1 يناير 2027 بعد التوقيع والنشر
+- يشمل التعريف الجديد للجهاز الشمسي القابل للتوصيل بالمقبس البطارية خلف العاكس نفسه؛ ولا يشمل التخزين بالتيار المتردد الذي له عاكس خاص
+- لا ينص القانون على تعرفة تغذية للأجهزة الجديدة القابلة للتوصيل بالمقبس حتى 2 kW من القدرة الشمسية و800 VA للعاكس
+- لا يزال DIN VDE V 0126-95 (الصادر في ديسمبر 2025) يغطي الأجهزة دون تخزين فقط؛ ومع مقبس منزلي عادي يسمح بقدرة ألواح تصل إلى 960 W
+- القواعد الألمانية الجديدة للتخزين القابل للتوصيل بالمقبس: ما الذي يغيّره EEG 2027
+- العتاد: أسعار الدخول وادعاءات المصنّعين
+- أقرّ المجلس الاتحادي قانون الطاقة المتجددة المعدّل (EEG 2027) في 18 ديسمبر 2026، ويدخل معظمه حيز التنفيذ في 1 يناير 2027 بعد التوقيع والنشر.
+- يعدّ البطارية خلف العاكس نفسه جزءًا من الجهاز الشمسي القابل للتوصيل بالمقبس، ولا يمنح الأجهزة الجديدة حتى 2 kW و800 VA تعرفة تغذية. ولا يشمل التعريف التخزين بالتيار المتردد الذي له عاكس خاص.
+- لا يزال معيار المنتج DIN VDE V 0126-95 يستثني التخزين. تختلف الإرشادات: تقول Verbraucherzentrale (21 أكتوبر 2026) بإبلاغ مشغّل الشبكة بالتخزين، بينما يقول ADAC (2 ديسمبر 2026) إن الإبلاغ المنفصل لم يعد لازمًا، خصوصًا لتخزين التيار المستمر. أكّد ذلك مع المشغّل قبل الشراء.
+- أسعار الدخول: يقدّر ADAC (2 ديسمبر 2026) سعر التخزين وحده بسعة نحو 1 إلى 3 kWh بنحو 300 إلى 1,000 يورو. وذكرت WattCycle سعة تصل إلى 10,240 Wh دون سعر في الاتحاد الأوروبي.
+- تصف هذه الصفحة اتجاهًا في السوق ولا تحل محل اختبار الأسرة في «هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟»: لا تُجدي البطارية إلا إذا كانت قيمة كهرباء الشبكة التي تغنيك عن شرائها أكبر من تكلفتها.
+- القواعد الألمانية الجديدة للتخزين القابل للتوصيل بالمقبس: ما الذي يغيّره EEG 2027
+- **أُقرّ تعديل EEG في البرلمان.** في 18 ديسمبر 2026 مرّر المجلس الاتحادي قانون EEG 2027 دون طلب عقد لجنة الوساطة. ويذكر المجلس أنه يمكن الآن توقيع القانون ونشره، وأن معظمه يدخل حيز التنفيذ في 1 يناير 2027؛ تحقق من النص المنشور في الجريدة القانونية الاتحادية.
+- **التعريف الجديد يشمل التخزين في تركيبة واحدة فقط.** وفق النص الذي أوصت به لجنة البوندستاغ (Drucksache 21/9691)، يتكوّن الجهاز الشمسي القابل للتوصيل بالمقبس (Steckersolargerät) من منشأة شمسية واحدة أو أكثر، وعاكس، وكابل توصيل، وقابس إلى دائرة المستهلك النهائي، وبطارية تعمل خلف العاكس نفسه إن وُجدت. 
+- **لا تعرفة تغذية للأجهزة الجديدة القابلة للتوصيل بالمقبس.** يستثني نص المشروع من تعرفة التغذية وعلاوة السوق الأجهزة حتى 2 kW من القدرة الشمسية و800 VA للعاكس خلف نقطة سحب المستهلك. ويظل التزويد المجاني للشبكة أو التسويق المباشر دون دعم ممكنًا، ولا ينطبق سقف التغذية البالغ 50% على هذه الأجهزة. وإذا ك
+- **التسجيل: ما يطلبه القانون أقل مما ورد في بعض الإرشادات السابقة لإقراره.** وفق المادة 8 (5a) من EEG، يجوز توصيل جهاز حتى 2 kW و800 VA يقع خلف نقطة سحب المستهلك ومخصّص للتزويد المجاني دون إخطارات إضافية لمشغّل الشبكة سوى التسجيل في Marktstammdatenregister (MaStR)، مع مراعاة قواعد التوصيل، ويبقي القا
+- **القواعد الفنية لا تزال سارية، وهي متأخرة.** تذكر DKE أن DIN VDE V 0126-95 الصادر في ديسمبر 2025 لا يغطي الأجهزة المزوّدة بتخزين؛ وقد بدأت اللجنة DKE/K 373 التخطيط لجزء إضافي دون جدول زمني. وللأجهزة دون تخزين يسمح بخرج عاكس يصل إلى 800 VA وبقدرة ألواح تصل إلى 960 W مع مقبس منزلي عادي، أو حتى 2,000 
+- **تدخّلت المحاكم ضد موزّعي جهاز تخزين.** وفق تقارير، منعت المحكمتان الإقليميتان في بوخوم وأوسنابروك في مايو 2026 موزّعين من بيع جهاز تخزين للشرفة يوصل أكثر من 960 W من الطاقة الشمسية بمقبس منزلي دون حماية الخط من الحمل الزائد. ورفعت الدعاوى Indielux، وهي شركة في السوق لديها تقنيتها الخاصة؛ وتختلف ال
+- **المؤجّرون:** تتيح المادة 554 من القانون المدني الألماني (BGB) للمستأجرين طلب الإذن بتركيب أجهزة شمسية قابلة للتوصيل بالمقبس ما لم يكن ذلك غير معقول بالنسبة إلى المؤجّر. وفي 25 نوفمبر 2026 قضت المحكمة الاتحادية العليا (VIII ZR 248/25) بأنه لا يجوز لتعاونية سكنية المطالبة بإزالة ألواح الشرفة لمجرد ت
+- العتاد: أسعار الدخول وادعاءات المصنّعين
+- **طُرحت بطارية توسعة منخفضة السعر في عرض ترويجي.** باعت Lidl في ألمانيا، من 21 إلى 27 مايو 2026، بطارية توسعة TRONIC بسعة 2.24 kWh (LiFePO4) بسعر 399 يورو، أو 299 يورو عبر تطبيق Lidl Plus. ليس فيها عاكس مدمج، لذا فهي توسّع منشأة شرفة قائمة؛ ومن المرجح أن العرض انتهى، فتحقق من الأسعار الحالية.
+- **الأسعار المعتادة (ADAC، 2 ديسمبر 2026):** يكلّف التخزين وحده بسعة نحو 1 إلى 3 kWh قرابة 300 إلى 1,000 يورو. وتكلّف وحدات التوسعة بالتيار المستمر دون عاكس (0.96 إلى 2.24 kWh) نحو 300 إلى 750 يورو، والوحدات المدمجة المتكاملة (1.024 إلى 2.7 kWh) نحو 350 إلى 1,000 يورو، ووحدات التوسعة بالتيار المتردد 
+- **تأتي المنتجات الجديدة بادعاءات المصنّعين لا باختبارات مستقلة.** في تدوينة بتاريخ 22 يونيو 2026 عن Intersolar Europe 2026، وصفت WattCycle نظام تخزين للشرفة بسعة تصل إلى 10,240 Wh، بإصدارين بقدرة ثنائية الاتجاه 2.5 kW أو 5 kW (ادعاءات المصنّع). ولا تذكر التدوينة سعرًا في الاتحاد الأوروبي ولا موعد تو
+- **تنتشر البطاريات، لكن هذا لا يعني أن واحدة منها إلزامية أو أنها تُجدي كل أسرة.** يظل القرار الفردي معتمدًا على اختبار [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar): هل قيمة كهرباء الشبكة التي تغنيك عن شرائها أكبر من التكلفة الإضافية؟ وحيث ينتهي 
+- [DKE — الأسئلة الشائعة حول DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — هيئة المعايير: المعيار لا يغطي الأجهزة القابلة للتوصيل بالمقبس مع التخزين؛ حدّا 800 VA و960 W؛ DKE/K 373 تخطط لجزء خاص بالتخزين
+- [Verbraucherzentrale — القوانين والمعايير الخاصة بالطاقة الشمسية القابلة للتوصيل بالمقبس](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — معلومات للمستهلك (محدّثة في 21 أكتوبر 2026) حول تسجيل التخزين وM
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — الملخص الرسمي لجلسة 18 ديسمبر 2026: إقرار القانون وموعد نفاذه (بالألمانية)
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — نص اللجنة لقانون EEG 2027: تعريف المنظومة القابلة للتوصيل بالمقبس وقواعد التغذية (PDF بالألمانية)
+- [§ 8 EEG — gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — القانون الساري بشأن توصيل الأجهزة دون إخطارات إضافية (بالألمانية)
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — نطاقات الأسعار وتسجيل MaStR واختيار السعة وأمثلة استرداد التكلفة (2 ديسمبر 2026، بالألمانية)
+- [homeandsmart — بطارية Lidl TRONIC بسعة 2.24 kWh](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — مدة العرض وأسعار 399 يورو/299 يورو وعدم وجود عاكس مدمج
+- [WattCycle — تدوينة Intersolar Europe 2026](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — ادعاءات المصنّع: حتى 10,240 Wh، و2.5 kW أو 5 kW (بالإنجليزية)
+- [Lorenz وآخرون — Energy Policy 209 (2026)، المقالة 114952](https://doi.org/10.1016/j.enpol.2025.114952) — دراسة محاكاة على 448 أسرة: التعرفة الديناميكية ومكاسب منظومات الخلايا الشمسية مع البطاريات
+- [solarserver — قرارات قضائية بشأن تخزين الشرفة](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — تقرير عن قراري محكمتي بوخوم وأوسنابروك (22 يونيو 2026، بالألمانية)
+- [t-online — قرارات قضائية بشأن جهاز تخزين للشرفة](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — تقرير عن المحكمتين وحالة الطعون (22 يونيو 2026، بالألمانية)
+- [balkon-kraft-werke.de — ماذا قررت المحاكم](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — تقرير يصف القرارين بأنهما أمران قضائيان مؤقتان ضد موزّعين (بالألمانية)
+- [§ 554 BGB — gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — حق المستأجر في طلب الإذن بالأجهزة القابلة للتوصيل بالمقبس (بالألمانية)
+- [beck-aktuell — BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — تقرير عن حكم 25 نوفمبر 2026 بشأن ألواح الشرفة (بالألمانية)
+- [drweb.de — Vonovia وتخزين الطاقة في منظومات الشرفة](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — تقرير عن إرشادات Vonovia التي تحظر التخزين والتقييم القانوني المختلف عليه
+- لا. لا شيء يفرض واحدة. وتعتمد جدوى البطارية لأسرتك على مقدار ما توفّره من كهرباء الشبكة مقارنةً بتكلفتها؛ والاختبار موجود في «هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟».
+- سجّل المنظومة الشمسية والبطارية في Marktstammdatenregister (وفق ADAC كلًّا على حدة وخلال شهر). وفق المادة 8 (5a) من EEG لا تحتاج الأجهزة حتى 2 kW و800 VA خلف نقطة السحب والمخصّصة للتزويد المجاني إلى إخطار إضافي لمشغّل الشبكة، مع مراعاة قواعد التوصيل؛ ولم يُحسم ما إذا كان ذلك يشمل بطاريتك قبل 2027. ت
+- وفق ADAC (2 ديسمبر 2026)، يكلّف التخزين وحده بسعة نحو 1 إلى 3 kWh قرابة 300 إلى 1,000 يورو. وللأطقم الكاملة بألواح من 2 إلى 4 مع تخزين، يذكر متن مقال ADAC 600 إلى 1,600 يورو بينما يذكر الملخص في أعلى ذلك المقال 700 إلى 1,700 يورو. تتغير الأسعار كثيرًا، وفي مثال الحساب لدى ADAC يطيل التخزين مدة استرد
+- يضيف إلى تعريف الجهاز الشمسي القابل للتوصيل بالمقبس البطارية خلف العاكس نفسه، ولا ينص على تعرفة تغذية للأجهزة الجديدة حتى 2 kW و800 VA. أقرّه المجلس الاتحادي في 18 ديسمبر 2026 ويدخل معظمه حيز التنفيذ في 1 يناير 2027 بعد التوقيع والنشر. ولا يحل محل المعايير الفنية.
+- هل ستصبح الطاقة الشمسية للشرفة أغلى في 2027؟
+- لم نعثر على توقعات موثوقة لأسعار العتاد في 2027. ما يغيّره القانون يخص العائد: لا تعرفة تغذية للأجهزة الجديدة القابلة للتوصيل بالمقبس، ولا ينطبق عليها سقف 50%. تحقق من الأسعار الحالية قبل الشراء.
+- ما أقصى حجم لبطارية الشرفة الشمسية؟
+- لا يضع تعريف EEG الذي قرأناه حدًا بالكيلوواط ساعة؛ فعتباته تخص القدرة الشمسية (2 kW) وخرج العاكس (800 VA). ولاختيار السعة يورد ADAC قاعدة تقريبية من HTW برلين: سعة قابلة للاستخدام لا تتجاوز 1.5 kWh لكل kWp من الألواح، أي نحو 1 إلى 1.5 kWh مع لوحين. وتحقق أيضًا من وثائق السلامة الخاصة بالمنتج.
+- وفق تدوينة WattCycle بتاريخ 22 يونيو 2026، هو نظام تخزين للشرفة بسعة تصل إلى 10,240 Wh بإصدارين بقدرة ثنائية الاتجاه 2.5 kW أو 5 kW. هذه ادعاءات المصنّع، ولا تذكر التدوينة سعرًا في الاتحاد الأوروبي ولا موعد توفّر.
+- ليس تلقائيًا، لكن تبقى تفاصيل مفتوحة. تمنح المادة 554 من BGB المستأجرين حق طلب الإذن بالأجهزة الشمسية القابلة للتوصيل بالمقبس ما لم يكن ذلك غير معقول للمؤجّر؛ وحكم المحكمة الاتحادية العليا في 25 نوفمبر 2026 يتعلق بالألواح لا بالبطاريات. ذكر تقرير نشره drweb.de في 17 يوليو 2026، نقلًا عن inside digit
+- [إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management-2027) — أتمتة نقل الأحمال للطاقة المخزّنة
+- Balkonkraftwerk 2027: Neue Regelung für Speicher
+- Batteriespeicher sind für Balkonkraftwerke in Deutschland und der EU ein wachsendes Zubehör, aber weder vorgeschrieben noch für jeden Haushalt sinnvoll. Der Bundesrat hat die EEG-Novelle (EEG 2027) am 18. Dezember 2026 passieren lassen, die technischen Normen für Speicher sind aber noch unvollständi
+- Neue Regelung 2027: Das EEG nimmt Speicher in die Steckersolar-Definition auf, die Norm schließt sie noch aus. Änderungen, Preise und wann es sich lohnt.
+- **Ein Speicher ist beim Balkonkraftwerk optional, kein Standard.** Das neue EEG zählt Speicher hinter demselben Wechselrichter zum Steckersolargerät, doch die Produktnorm schließt Speicher noch aus, und ob er sich lohnt, hängt von Ihrem Haushalt ab.
+- Er wird häufiger, ist aber nicht vorgeschrieben und nicht für jeden Haushalt sinnvoll. Das EEG 2027 nennt jetzt Speicher hinter demselben Wechselrichter als Teil eines Steckersolargeräts, die Produktnorm DIN VDE V 0126-95 deckt aber weiterhin nur Geräte ohne Speicher ab. Ob sich ein Speicher lohnt, 
+- Der Bundesrat hat die EEG-Novelle am 18. Dezember 2026 passieren lassen; sie tritt größtenteils am 1. Januar 2027 in Kraft, sobald sie ausgefertigt und verkündet ist
+- Die neue Definition des Steckersolargeräts umfasst einen Speicher hinter demselben Wechselrichter; AC-Speicher mit eigenem Wechselrichter gehören nicht dazu
+- Für neue Steckersolargeräte bis 2 kW Solarleistung und 800 VA Wechselrichterleistung sieht das Gesetz keine Einspeisevergütung vor
+- DIN VDE V 0126-95 (veröffentlicht im Dezember 2025) gilt weiterhin nur für Geräte ohne Speicher; mit normalem Haushaltsstecker erlaubt sie bis zu 960 W Modulleistung
+- Neue Regelung 2027 für Balkonkraftwerk mit Speicher: Die Änderungen
+- Hardware: Einstiegspreise und Herstellerangaben
+- Der Bundesrat hat die EEG-Novelle (EEG 2027) am 18. Dezember 2026 passieren lassen; sie tritt größtenteils am 1. Januar 2027 in Kraft, sobald sie ausgefertigt und verkündet ist.
+- Sie zählt einen Speicher hinter demselben Wechselrichter zum Steckersolargerät und gibt neuen Steckersolargeräten bis 2 kW und 800 VA keine Einspeisevergütung. AC-Speicher mit eigenem Wechselrichter gehören nicht zur Definition.
+- Die Produktnorm DIN VDE V 0126-95 schließt Speicher weiterhin aus. Die Angaben unterscheiden sich: Laut Verbraucherzentrale (21. Oktober 2026) ist der Speicher dem Netzbetreiber zu melden, laut ADAC (2. Dezember 2026) ist eine gesonderte Anmeldung nicht mehr nötig, vor allem bei DC-Speichern. Klären
+- Einstiegspreise: Der ADAC (2. Dezember 2026) beziffert Speicher allein mit etwa 1 bis 3 kWh auf grob 300 bis 1.000 €. WattCycle beschrieb bis zu 10.240 Wh und nennt keinen EU-Preis.
+- Diese Seite beschreibt einen Markttrend. Sie ersetzt nicht den Haushaltstest in „Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?“: Ein Speicher lohnt sich nur, wenn der Netzstrom, den er einspart, mehr wert ist, als der Speicher kostet.
+- Neue Regelung 2027 für Balkonkraftwerk mit Speicher: Die Änderungen
+- **Die EEG-Novelle hat das Parlament passiert.** Am 18. Dezember 2026 ließ der Bundesrat das EEG 2027 passieren, ohne den Vermittlungsausschuss anzurufen. Laut Bundesrat kann das Gesetz nun ausgefertigt und verkündet werden und tritt größtenteils am 1. Januar 2027 in Kraft; prüfen Sie den verkündeten
+- **Die neue Definition erfasst Speicher nur in einer Bauweise.** Nach dem vom Bundestagsausschuss empfohlenen Text (Drucksache 21/9691) besteht ein Steckersolargerät aus einer oder mehreren Solaranlagen, einem Wechselrichter, einer Anschlussleitung, einem Stecker zum Endstromkreis eines Letztverbrauc
+- **Neue Steckersolargeräte erhalten keine Einspeisevergütung.** Der Gesetzestext nimmt Geräte bis 2 kW Solarleistung und 800 VA Wechselrichterleistung hinter der Entnahmestelle eines Letztverbrauchers von Einspeisevergütung und Marktprämie aus. Unentgeltliche Abnahme oder ungeförderte Direktvermarktu
+- **Anmeldung: Das Gesetz verlangt weniger als manche Hinweise von vor der Verabschiedung.** Nach § 8 Abs. 5a EEG darf ein Steckersolargerät bis 2 kW und 800 VA, das hinter der Entnahmestelle betrieben wird und der unentgeltlichen Abnahme zugeordnet ist, ohne zusätzliche Meldungen an den Netzbetreiber
+- **Die technischen Regeln gelten weiter, und sie hinken hinterher.** Laut DKE deckt die im Dezember 2025 veröffentlichte DIN VDE V 0126-95 Steckersolargeräte mit Speicher nicht ab; das Komitee DKE/K 373 hat die Planung eines weiteren Teils begonnen, ohne Zeitplan. Für Geräte ohne Speicher erlaubt sie
+- **Gerichte sind gegen Händler eines Speichers vorgegangen.** Berichten zufolge untersagten die Landgerichte Bochum und Osnabrück im Mai 2026 Händlern den Vertrieb eines Balkonspeichers, der mehr als 960 W Solarleistung ohne Leitungsüberlastschutz an eine Haushaltssteckdose koppelt. Geklagt hatte Ind
+- **Vermieter:** Nach § 554 BGB können Mieter die Erlaubnis für Steckersolargeräte verlangen, sofern sie dem Vermieter nicht unzumutbar ist. Am 25. November 2026 entschied der Bundesgerichtshof (VIII ZR 248/25), dass eine Wohnungsgenossenschaft die Entfernung von Balkonmodulen nicht allein wegen der v
+- Hardware: Einstiegspreise und Herstellerangaben
+- **Ein günstiger Zusatzspeicher war im Angebot.** Lidl verkaufte vom 21. bis 27. Mai 2026 in Deutschland einen TRONIC-Zusatzspeicher mit 2,24 kWh (LiFePO4) für 399 €, mit der Lidl-Plus-App für 299 €. Er hat keinen integrierten Wechselrichter und erweitert daher eine bestehende Balkonanlage; die Aktio
+- **Typische Preise (ADAC, 2. Dezember 2026):** Ein Speicher allein mit etwa 1 bis 3 kWh kostet rund 300 bis 1.000 €. DC-Nachrüstspeicher ohne Wechselrichter (0,96 bis 2,24 kWh) liegen bei etwa 300 bis 750 €, kompakte All-in-one-Geräte (1,024 bis 2,7 kWh) bei etwa 350 bis 1.000 € und AC-Nachrüstspeich
+- **Neue Produkte kommen mit Herstellerangaben, nicht mit unabhängigen Tests.** In einem Blogbeitrag vom 22. Juni 2026 zur Intersolar Europe 2026 beschrieb WattCycle ein Balkon-Speichersystem mit bis zu 10.240 Wh in Varianten mit 2,5 kW oder 5 kW bidirektionaler Leistung (Herstellerangaben). Der Beitr
+- **Speicher verbreiten sich, das heißt aber nicht, dass einer vorgeschrieben ist oder sich für jeden Haushalt lohnt.** Die Entscheidung hängt weiterhin vom Test in [Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) ab: Ist der Netzstr
+- [DKE – FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Normungsgremium: Die Norm deckt Steckersolargeräte mit Speicher nicht ab; Grenzen von 800 VA und 960 W; DKE/K 373 plant einen Speicherteil
+- [Verbraucherzentrale – Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Verbraucherinformation (Stand 21. Oktober 2026) zu Speicheranmeldung, MaStR, Formular F.1.2 un
+- [Bundesrat – EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Amtlicher Bericht zur Sitzung vom 18. Dezember 2026: Gesetz beschlossen, Inkrafttreten
+- [Deutscher Bundestag – Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Ausschussfassung zum EEG 2027: Definition des Steckersolargeräts und Vergütungsregeln (PDF)
+- [§ 8 EEG – gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — Geltendes Recht zum Anschluss von Steckersolargeräten ohne zusätzliche Meldungen
+- [ADAC – Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Preisspannen für Speicher, MaStR-Anmeldung, Auslegung und Amortisationsbeispiele (Stand 2. Dezember 2026)
+- [homeandsmart – Lidl TRONIC 2,24 kWh Speicher](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — Aktionszeitraum, Preise 399 €/299 €, kein integrierter Wechselrichter
+- [WattCycle – Blogbeitrag zur Intersolar Europe 2026](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — Herstellerangaben: bis zu 10.240 Wh, 2,5 kW oder 5 kW (Englisch)
+- [Lorenz et al. – Energy Policy 209 (2026), Artikel 114952](https://doi.org/10.1016/j.enpol.2025.114952) — Simulationsstudie mit 448 Haushalten: dynamische Tarife und Gewinne von PV-Speicher-Systemen
+- [solarserver – Gerichtsentscheidungen zu Balkonspeichern](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — Bericht über die Entscheidungen der Landgerichte Bochum und Osnabrück (22. Juni 2026)
+- [t-online — Gerichtsentscheidungen zu einem Balkonspeicher](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — Bericht zu beiden Gerichten und zum Stand der Rechtsmittel (22. Juni 2026)
+- [balkon-kraft-werke.de — was die Gerichte entschieden haben](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — Darstellung beider Entscheidungen als einstweilige Verfügungen gegen Händler
+- [§ 554 BGB – gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — Anspruch von Mietern auf Erlaubnis für Steckersolargeräte
+- [beck-aktuell – BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — Bericht über das BGH-Urteil vom 25. November 2026 zu Balkonmodulen
+- [drweb.de – Vonovia und Balkonkraftwerk-Speicher](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — Bericht über die Vonovia-Richtlinie mit Speicherverbot und die umstrittene rechtliche Bewertung
+- Nein. Nichts schreibt einen vor. Ob sich ein Speicher für Ihren Haushalt lohnt, hängt davon ab, wie viel Netzstrom Sie damit nicht kaufen müssen, verglichen mit seinen Kosten; den Test finden Sie in „Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?“.
+- Tragen Sie Solaranlage und Speicher ins Marktstammdatenregister ein (laut ADAC getrennt, innerhalb eines Monats). Nach § 8 Abs. 5a EEG brauchen Geräte bis 2 kW und 800 VA hinter der Entnahmestelle mit unentgeltlicher Abnahme keine zusätzliche Meldung an den Netzbetreiber, vorbehaltlich der Netzansch
+- Laut ADAC (2. Dezember 2026) kostet ein Speicher allein mit etwa 1 bis 3 kWh rund 300 bis 1.000 €. Für Komplettsets mit 2 bis 4 Modulen und Speicher nennt der Text des ADAC-Artikels 600 bis 1.600 €, dessen Kurzübersicht am Anfang dagegen 700 bis 1.700 €. Die Preise ändern sich häufig, und in der Bei
+- Es nimmt einen Speicher hinter demselben Wechselrichter in die Definition des Steckersolargeräts auf und sieht für neue Steckersolargeräte bis 2 kW und 800 VA keine Einspeisevergütung vor. Der Bundesrat ließ es am 18. Dezember 2026 passieren, und es tritt größtenteils am 1. Januar 2027 in Kraft, sob
+- Werden Balkonkraftwerke 2027 teurer?
+- Eine verlässliche Preisprognose für die Hardware 2027 haben wir nicht gefunden. Das Gesetz ändert die Einnahmeseite: Neue Steckersolargeräte erhalten keine Einspeisevergütung, und die 50-%-Kappung gilt für sie nicht. Prüfen Sie vor dem Kauf aktuelle Preise.
+- Wie groß darf ein Balkonkraftwerk-Speicher sein?
+- Die von uns gelesene EEG-Definition setzt keine kWh-Grenze; ihre Schwellen betreffen Solarleistung (2 kW) und Wechselrichterleistung (800 VA). Zur Auslegung nennt der ADAC eine Faustformel der HTW Berlin von höchstens 1,5 kWh nutzbarer Kapazität je kWp Modulleistung, also etwa 1 bis 1,5 kWh bei zwei
+- Laut einem Blogbeitrag von WattCycle vom 22. Juni 2026 ein Balkon-Speichersystem mit bis zu 10.240 Wh in Varianten mit 2,5 kW oder 5 kW bidirektionaler Leistung. Das sind Herstellerangaben, und der Beitrag nennt weder einen EU-Preis noch einen Liefertermin.
+- Nicht automatisch, aber Details sind offen. § 554 BGB gibt Mietern einen Anspruch auf Erlaubnis für Steckersolargeräte, sofern diese dem Vermieter nicht unzumutbar ist; das BGH-Urteil vom 25. November 2026 betraf Module, keine Speicher. Ein Bericht von drweb.de vom 17. Juli 2026 zitiert unter Berufu
+- [Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management-2027) — Lastverschiebung für gespeicherte Energie
+- Batería de balcón 2027: nuevas reglas y sus precios
+- La batería es un complemento cada vez más habitual de la energía solar de balcón en Alemania y la UE, pero no es obligatoria ni adecuada para todos los hogares. La reforma de la ley alemana de energías renovables (EEG 2027) superó el Bundesrat el 18 de diciembre de 2026, mientras que las normas técn
+- Alemania incluye la batería en la definición del solar enchufable desde la EEG 2027, pero la norma de seguridad aún la excluye. Reglas, precios y utilidad.
+- **La batería de balcón es opcional, no estándar.** La nueva EEG alemana cuenta como parte del equipo enchufable la batería tras el mismo inversor, pero la norma de producto aún excluye el almacenamiento, y su rentabilidad depende de tu hogar.
+- Se está volviendo más común, pero no es obligatorio ni adecuado para todos los hogares. La EEG 2027 ya nombra el almacenamiento tras el mismo inversor como parte de un dispositivo enchufable, pero la norma de producto DIN VDE V 0126-95 sigue cubriendo solo dispositivos sin almacenamiento. Que una ba
+- La reforma de la EEG superó el Bundesrat el 18 de diciembre de 2026; entra en vigor en su mayor parte el 1 de enero de 2027, una vez firmada y publicada
+- La nueva definición de dispositivo solar enchufable incluye una batería tras el mismo inversor; el almacenamiento en CA con inversor propio no forma parte de ella
+- Para los dispositivos enchufables nuevos de hasta 2 kW de potencia solar y 800 VA de inversor, la ley no prevé tarifa de inyección
+- La DIN VDE V 0126-95 (publicada en diciembre de 2025) sigue cubriendo solo dispositivos sin almacenamiento; con un enchufe doméstico normal permite hasta 960 W de módulos
+- Batería de balcón en Alemania: qué cambia con la EEG 2027
+- Hardware: precios de entrada y afirmaciones de los fabricantes
+- La reforma de la ley de energías renovables (EEG 2027) superó el Bundesrat el 18 de diciembre de 2026 y entra en vigor en su mayor parte el 1 de enero de 2027, una vez firmada y publicada.
+- Cuenta la batería tras el mismo inversor como parte de un dispositivo solar enchufable y no da tarifa de inyección a los dispositivos nuevos de hasta 2 kW y 800 VA. El almacenamiento en CA con inversor propio no forma parte de la definición.
+- La norma de producto DIN VDE V 0126-95 sigue excluyendo el almacenamiento. Las indicaciones difieren: la Verbraucherzentrale (21 de octubre de 2026) pide comunicar la batería al operador de red; el ADAC (2 de diciembre de 2026) dice que ya no hace falta un registro aparte, sobre todo con baterías en
+- Precios de entrada: el ADAC (2 de diciembre de 2026) sitúa la batería sola, de 1 a 3 kWh aproximadamente, en unos 300 a 1000 €. WattCycle describió hasta 10 240 Wh y no indica precio en la UE.
+- Esta página describe una tendencia del mercado. No sustituye la prueba de «¿Necesitas una batería para la energía solar de balcón?»: una batería solo compensa si la electricidad de red que evita comprar vale más que lo que cuesta.
+- Batería de balcón en Alemania: qué cambia con la EEG 2027
+- **La reforma alemana de la EEG ya superó el Parlamento.** El 18 de diciembre de 2026, el Bundesrat dejó pasar la EEG 2027 sin convocar la comisión de mediación. El Bundesrat indica que la ley ya puede firmarse y publicarse y que entra en vigor en su mayor parte el 1 de enero de 2027; consulta el tex
+- **La nueva definición incluye el almacenamiento en una sola configuración.** Según el texto recomendado por la comisión del Bundestag (Drucksache 21/9691), un dispositivo solar enchufable (Steckersolargerät) consta de una o varias instalaciones solares, un inversor, un cable de conexión, un enchufe 
+- **Los dispositivos enchufables nuevos no reciben tarifa de inyección.** El texto del proyecto excluye de la tarifa de inyección y de la prima de mercado a los dispositivos de hasta 2 kW de potencia solar y 800 VA de inversor conectados tras el punto de consumo de un consumidor. Siguen siendo posible
+- **Registro: la ley exige menos que algunas orientaciones anteriores a su aprobación.** Según el § 8(5a) EEG, un dispositivo enchufable de hasta 2 kW y 800 VA, situado tras el punto de consumo y asignado a la entrega no retribuida, puede conectarse sin notificaciones adicionales al operador de red má
+- **Las reglas técnicas siguen vigentes y van por detrás.** La DKE indica que la DIN VDE V 0126-95, publicada en diciembre de 2025, no cubre dispositivos enchufables con almacenamiento; el comité DKE/K 373 ha empezado a planificar otra parte, sin calendario. Para dispositivos sin almacenamiento permit
+- **Los tribunales han actuado contra distribuidores de una batería.** Según se ha informado, en mayo de 2026 los tribunales regionales de Bochum y Osnabrück prohibieron a distribuidores vender una batería de balcón que conecta más de 960 W solares a un enchufe doméstico sin protección contra sobrecar
+- **Arrendadores:** el § 554 BGB permite a los inquilinos pedir permiso para dispositivos solares enchufables salvo que no sea razonable exigírselo al arrendador. El 25 de noviembre de 2026, el Tribunal Federal de Justicia (VIII ZR 248/25) resolvió que una cooperativa de vivienda no podía exigir la re
+- Hardware: precios de entrada y afirmaciones de los fabricantes
+- **Una batería de ampliación barata estuvo en oferta.** Lidl vendió en Alemania del 21 al 27 de mayo de 2026 una batería de ampliación TRONIC de 2,24 kWh (LiFePO4) por 399 €, o 299 € con la app Lidl Plus. No tiene inversor integrado, por lo que amplía una instalación de balcón existente; es probable 
+- **Precios habituales (ADAC, 2 de diciembre de 2026):** una batería sola de 1 a 3 kWh cuesta unos 300 a 1000 €. Las unidades de ampliación en CC sin inversor (0,96 a 2,24 kWh) rondan los 300 a 750 €, las compactas todo en uno (1,024 a 2,7 kWh) unos 350 a 1000 € y las de ampliación en CA (1,6 a 2,4 kW
+- **Los productos nuevos llegan con afirmaciones de los fabricantes, no con pruebas independientes.** En una entrada de blog del 22 de junio de 2026 sobre Intersolar Europe 2026, WattCycle describió un sistema de almacenamiento de balcón de hasta 10 240 Wh, en versiones de 2,5 kW o 5 kW de potencia bi
+- **Las baterías se extienden, pero eso no significa que una sea obligatoria ni que compense en todos los hogares.** La decisión individual sigue dependiendo de la prueba de [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar): ¿vale la elect
+- [DKE – FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Organismo de normalización: la norma no cubre los dispositivos plug-in con almacenamiento; límites de 800 VA y 960 W; DKE/K 373 planifica una parte de almacenamiento
+- [Verbraucherzentrale – Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Información al consumidor (actualizada el 21 de octubre de 2026) sobre el registro del almacen
+- [Bundesrat – EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Resumen oficial de la sesión del 18 de diciembre de 2026: ley aprobada y entrada en vigor (en alemán)
+- [Deutscher Bundestag – Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texto de la comisión sobre la EEG 2027: definición del solar enchufable y reglas de inyección (PDF en alemán)
+- [§ 8 EEG – gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — Ley vigente sobre la conexión de dispositivos enchufables sin notificaciones adicionales (en alemán)
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Rangos de precios, registro en el MaStR, dimensionado y ejemplos de amortización (2 de diciembre de 2026, en alemán)
+- [homeandsmart – batería Lidl TRONIC de 2,24 kWh](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — Fechas de la promoción, precios de 399 €/299 €, sin inversor integrado
+- [WattCycle – entrada de blog sobre Intersolar Europe 2026](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — Afirmaciones del fabricante: hasta 10 240 Wh, 2,5 kW o 5 kW (en inglés)
+- [Lorenz et al. – Energy Policy 209 (2026), artículo 114952](https://doi.org/10.1016/j.enpol.2025.114952) — Estudio de simulación con 448 hogares: tarifas dinámicas y ganancias de sistemas fotovoltaicos con batería
+- [solarserver – resoluciones judiciales sobre baterías de balcón](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — Informe sobre las resoluciones de Bochum y Osnabrück (22 de junio de 2026, en alemán)
+- [t-online — resoluciones judiciales sobre una batería de balcón](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — Informe sobre ambos tribunales y el estado de los recursos (22 de junio de 2026, en alemán)
+- [balkon-kraft-werke.de — qué decidieron los tribunales](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — Informe que describe ambas resoluciones como medidas cautelares contra distribuidores (en alemán)
+- [§ 554 BGB – gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — Derecho del inquilino a pedir permiso para dispositivos enchufables (en alemán)
+- [beck-aktuell – BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — Informe sobre la sentencia del 25 de noviembre de 2026 sobre paneles de balcón (en alemán)
+- [drweb.de – Vonovia y el almacenamiento en solar de balcón](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — Informe sobre la directriz de Vonovia que prohíbe el almacenamiento y la valoración jurídica discutida
+- No. Nada obliga a instalar una. Que una batería compense en tu hogar depende de cuánta electricidad de la red te ahorra comprar frente a lo que cuesta; la prueba está en «¿Necesitas una batería para la energía solar de balcón?».
+- Inscribe la instalación solar y la batería en el Marktstammdatenregister (según el ADAC, por separado y en el plazo de un mes). Según el § 8(5a) EEG, los equipos de hasta 2 kW y 800 VA, tras el punto de consumo y con entrega no retribuida, no requieren notificación adicional al operador de red, con 
+- Según el ADAC (2 de diciembre de 2026), una batería sola de 1 a 3 kWh cuesta unos 300 a 1000 €. Para kits completos con 2 a 4 módulos y batería, el cuerpo del artículo del ADAC indica 600 a 1600 €, mientras que su resumen inicial dice 700 a 1700 €. Los precios cambian a menudo, y en el cálculo de ej
+- ¿Qué cambia la EEG 2027 para las baterías de balcón?
+- Añade a la definición de dispositivo solar enchufable la batería tras el mismo inversor y no prevé tarifa de inyección para los dispositivos nuevos de hasta 2 kW y 800 VA. Superó el Bundesrat el 18 de diciembre de 2026 y entra en vigor en su mayor parte el 1 de enero de 2027, una vez firmada y publi
+- ¿Será más caro el solar de balcón en 2027?
+- No encontramos una previsión de precios fiable para el hardware de 2027. Lo que cambia la ley está en los ingresos: los dispositivos enchufables nuevos no reciben tarifa de inyección y el límite de inyección del 50 % no se les aplica. Consulta los precios actuales antes de comprar.
+- ¿Qué tamaño puede tener una batería de balcón?
+- La definición de la EEG que leímos no fija un límite en kWh; sus umbrales se refieren a la potencia solar (2 kW) y a la salida del inversor (800 VA). Para dimensionar, el ADAC cita una regla orientativa de HTW Berlín de como máximo 1,5 kWh de capacidad útil por kWp de módulos, es decir, unos 1 a 1,5
+- Según una entrada de blog de WattCycle del 22 de junio de 2026, un sistema de almacenamiento de balcón de hasta 10 240 Wh, en versiones de 2,5 kW o 5 kW de potencia bidireccional. Son afirmaciones del fabricante, y la entrada no indica precio ni fecha de disponibilidad en la UE.
+- No automáticamente, pero quedan detalles abiertos. El § 554 BGB da a los inquilinos derecho a pedir permiso para dispositivos solares enchufables salvo que no sea razonable exigírselo al arrendador; la sentencia del Tribunal Federal de Justicia del 25 de noviembre de 2026 trataba de paneles, no de b
+- [Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management-2027) — automatización del desplazamiento de carga para la energía almacenada
+- Batterie solaire de balcon 2027 : règles et prix
+- La batterie est un complément de plus en plus courant pour le solaire de balcon en Allemagne et dans l\'UE, mais elle n\'est ni obligatoire ni adaptée à tous les foyers. La réforme de la loi allemande sur les énergies renouvelables (EEG 2027) a franchi le Bundesrat le 18 décembre 2026, tandis que le
+- L\'EEG 2027 allemande intègre la batterie à la définition du solaire enfichable, mais la norme de sécurité l\'exclut encore. Règles, prix et rentabilité.
+- **La batterie de balcon est une option, pas une norme.** La nouvelle EEG allemande rattache au kit enfichable la batterie placée derrière le même onduleur, mais la norme produit exclut encore le stockage, et sa rentabilité dépend de votre foyer.
+- Il se répand, mais il n\'est pas obligatoire ni adapté à tous les foyers. L\'EEG 2027 cite désormais le stockage derrière le même onduleur comme partie d\'un appareil enfichable, mais la norme produit DIN VDE V 0126-95 ne couvre toujours que les appareils sans stockage. L\'intérêt d\'une batterie dé
+- La réforme de l\'EEG a franchi le Bundesrat le 18 décembre 2026 ; elle entre en vigueur pour l\'essentiel le 1er janvier 2027, une fois signée et publiée
+- La nouvelle définition de l\'appareil solaire enfichable inclut une batterie derrière le même onduleur ; le stockage en courant alternatif avec onduleur propre n\'en fait pas partie
+- Pour les nouveaux appareils enfichables jusqu\'à 2 kW de puissance solaire et 800 VA d\'onduleur, la loi ne prévoit aucun tarif d\'injection
+- La DIN VDE V 0126-95 (publiée en décembre 2025) ne couvre toujours que les appareils sans stockage ; avec une prise domestique normale, elle autorise jusqu\'à 960 W de modules
+- Stockage enfichable en Allemagne : ce que change l\'EEG 2027
+- Matériel : prix d\'entrée et déclarations des fabricants
+- La réforme de la loi sur les énergies renouvelables (EEG 2027) a franchi le Bundesrat le 18 décembre 2026 et entre en vigueur pour l\'essentiel le 1er janvier 2027, une fois signée et publiée.
+- Elle rattache à l\'appareil solaire enfichable la batterie placée derrière le même onduleur et n\'accorde aucun tarif d\'injection aux nouveaux appareils jusqu\'à 2 kW et 800 VA. Le stockage en courant alternatif avec onduleur propre n\'entre pas dans la définition.
+- La norme produit DIN VDE V 0126-95 exclut toujours le stockage. Les indications divergent : la Verbraucherzentrale (21 octobre 2026) demande de déclarer le stockage au gestionnaire de réseau, l\'ADAC (2 décembre 2026) juge une déclaration séparée inutile, surtout pour le stockage en courant continu.
+- Prix d\'entrée : l\'ADAC (2 décembre 2026) situe le stockage seul d\'environ 1 à 3 kWh à 300 à 1 000 €. WattCycle a décrit jusqu\'à 10 240 Wh et n\'indique aucun prix dans l\'UE.
+- Cette page décrit une tendance du marché. Elle ne remplace pas le test de « Faut-il une batterie pour le solaire de balcon ? » : une batterie n\'est rentable que si l\'électricité du réseau qu\'elle évite d\'acheter vaut plus que son coût.
+- Stockage enfichable en Allemagne : ce que change l\'EEG 2027
+- **La réforme allemande de l\'EEG a passé le Parlement.** Le 18 décembre 2026, le Bundesrat a laissé passer l\'EEG 2027 sans saisir la commission de médiation. Il indique que la loi peut désormais être signée et publiée et qu\'elle entre en vigueur pour l\'essentiel le 1er janvier 2027 ; consultez le
+- **La nouvelle définition n\'inclut le stockage que dans une seule configuration.** Selon le texte recommandé par la commission du Bundestag (Drucksache 21/9691), un appareil solaire enfichable (Steckersolargerät) se compose d\'une ou plusieurs installations solaires, d\'un onduleur, d\'un câble de r
+- **Les nouveaux appareils enfichables ne reçoivent pas de tarif d\'injection.** Le texte exclut du tarif d\'injection et de la prime de marché les appareils jusqu\'à 2 kW de puissance solaire et 800 VA d\'onduleur placés derrière le point de soutirage d\'un consommateur. L\'injection non rémunérée ou
+- **Déclaration : la loi demande moins que certaines indications antérieures au vote.** Selon le § 8 (5a) EEG, un appareil enfichable jusqu\'à 2 kW et 800 VA, placé derrière le point de soutirage et affecté à l\'injection non rémunérée, peut être raccordé sans déclaration supplémentaire au gestionnair
+- **Les règles techniques restent applicables et sont en retard.** La DKE indique que la DIN VDE V 0126-95, publiée en décembre 2025, ne couvre pas les appareils enfichables avec stockage ; le comité DKE/K 373 a commencé à planifier une autre partie, sans calendrier. Pour les appareils sans stockage, 
+- **Des tribunaux sont intervenus contre des revendeurs d\'une batterie.** Selon la presse, en mai 2026, les tribunaux régionaux de Bochum et d\'Osnabrück ont interdit à des revendeurs de vendre une batterie de balcon qui raccorde plus de 960 W solaires à une prise domestique sans protection contre la
+- **Bailleurs :** le § 554 BGB permet aux locataires de demander l\'autorisation d\'installer des appareils solaires enfichables, sauf si cela ne peut raisonnablement être exigé du bailleur. Le 25 novembre 2026, la Cour fédérale de justice (VIII ZR 248/25) a jugé qu\'une coopérative de logement ne pou
+- Matériel : prix d\'entrée et déclarations des fabricants
+- **Une batterie d\'appoint bon marché a été en promotion.** Lidl a vendu en Allemagne du 21 au 27 mai 2026 une batterie d\'appoint TRONIC de 2,24 kWh (LiFePO4) à 399 €, ou 299 € avec l\'application Lidl Plus. Elle n\'a pas d\'onduleur intégré et complète donc une installation de balcon existante ; la
+- **Prix courants (ADAC, 2 décembre 2026) :** un stockage seul d\'environ 1 à 3 kWh coûte 300 à 1 000 €. Les unités d\'appoint en courant continu sans onduleur (0,96 à 2,24 kWh) coûtent environ 300 à 750 €, les modèles compacts tout-en-un (1,024 à 2,7 kWh) environ 350 à 1 000 € et les unités d\'appoin
+- **Les nouveaux produits s\'accompagnent d\'affirmations de fabricants, pas de tests indépendants.** Dans un billet de blog du 22 juin 2026 sur l\'Intersolar Europe 2026, WattCycle a décrit un système de stockage de balcon jusqu\'à 10 240 Wh, en versions de 2,5 kW ou 5 kW de puissance bidirectionnell
+- **Les batteries se répandent, mais cela ne signifie pas qu\'une batterie soit obligatoire ou rentable pour chaque foyer.** La décision repose toujours sur le test de [Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) : l\'électricité du réseau q
+- [DKE – FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Organisme de normalisation : la norme ne couvre pas les appareils plug-in avec stockage ; limites de 800 VA et 960 W ; DKE/K 373 planifie une partie stockage
+- [Verbraucherzentrale – Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Information aux consommateurs (mise à jour le 21 octobre 2026) sur la déclaration du stockage,
+- [Bundesrat – EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Compte rendu officiel de la séance du 18 décembre 2026 : loi adoptée et entrée en vigueur (en allemand)
+- [Deutscher Bundestag – Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texte de commission sur l\'EEG 2027 : définition du solaire enfichable et règles d\'injection (PDF en allemand)
+- [§ 8 EEG – gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — Droit en vigueur sur le raccordement des appareils enfichables sans déclaration supplémentaire (en allemand)
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Fourchettes de prix, déclaration au MaStR, dimensionnement et exemples d\'amortissement (2 décembre 2026, en allemand)
+- [homeandsmart – batterie Lidl TRONIC 2,24 kWh](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — Dates de la promotion, prix de 399 €/299 €, pas d\'onduleur intégré
+- [WattCycle – billet de blog Intersolar Europe 2026](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — Affirmations du fabricant : jusqu\'à 10 240 Wh, 2,5 kW ou 5 kW (en anglais)
+- [Lorenz et al. – Energy Policy 209 (2026), article 114952](https://doi.org/10.1016/j.enpol.2025.114952) — Étude de simulation sur 448 foyers : tarifs dynamiques et gains des systèmes PV-batterie
+- [solarserver – décisions de justice sur les batteries de balcon](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — Article sur les décisions de Bochum et Osnabrück (22 juin 2026, en allemand)
+- [t-online — décisions de justice sur une batterie de balcon](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — Article sur les deux tribunaux et les recours (22 juin 2026, en allemand)
+- [balkon-kraft-werke.de — ce que les tribunaux ont décidé](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — Article présentant les deux décisions comme des injonctions provisoires contre des revendeurs (en allemand)
+- [§ 554 BGB – gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — Droit du locataire à demander l\'autorisation d\'appareils enfichables (en allemand)
+- [beck-aktuell – BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — Article sur l\'arrêt du 25 novembre 2026 concernant des panneaux de balcon (en allemand)
+- [drweb.de – Vonovia et le stockage pour solaire de balcon](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — Article sur la directive de Vonovia interdisant le stockage et l\'évaluation juridique contestée
+- Non. Rien n\'en impose une. L\'intérêt d\'une batterie pour votre foyer dépend de la quantité d\'électricité du réseau qu\'elle vous évite d\'acheter, comparée à son coût ; le test se trouve dans « Faut-il une batterie pour le solaire de balcon ? ».
+- Inscrivez l\'installation solaire et la batterie au Marktstammdatenregister (selon l\'ADAC, séparément et dans le mois). Selon le § 8 (5a) EEG, les appareils jusqu\'à 2 kW et 800 VA, derrière le point de soutirage et en injection non rémunérée, ne nécessitent pas de déclaration supplémentaire au ges
+- Selon l\'ADAC (2 décembre 2026), un stockage seul d\'environ 1 à 3 kWh coûte 300 à 1 000 €. Pour les kits complets avec 2 à 4 modules et stockage, le corps de l\'article de l\'ADAC indique 600 à 1 600 €, tandis que le résumé en tête de cet article indique 700 à 1 700 €. Les prix changent souvent, et
+- Elle ajoute à la définition de l\'appareil solaire enfichable une batterie placée derrière le même onduleur et ne prévoit aucun tarif d\'injection pour les nouveaux appareils jusqu\'à 2 kW et 800 VA. Elle a franchi le Bundesrat le 18 décembre 2026 et entre en vigueur pour l\'essentiel le 1er janvier
+- Le solaire de balcon sera-t-il plus cher en 2027 ?
+- Nous n\'avons trouvé aucune prévision de prix fiable pour le matériel de 2027. La loi modifie le côté recettes : les nouveaux appareils enfichables ne reçoivent pas de tarif d\'injection et le plafonnement à 50 % ne s\'applique pas à eux. Vérifiez les prix actuels avant d\'acheter.
+- Quelle taille peut avoir une batterie de balcon ?
+- La définition de l\'EEG que nous avons lue ne fixe pas de limite en kWh ; ses seuils portent sur la puissance solaire (2 kW) et la puissance de l\'onduleur (800 VA). Pour le dimensionnement, l\'ADAC cite une règle indicative de la HTW Berlin d\'au plus 1,5 kWh de capacité utile par kWc de modules, s
+- Selon un billet de blog de WattCycle du 22 juin 2026, un système de stockage de balcon jusqu\'à 10 240 Wh, en versions de 2,5 kW ou 5 kW de puissance bidirectionnelle. Ce sont des affirmations du fabricant, et le billet n\'indique ni prix ni date de disponibilité dans l\'UE.
+- Pas automatiquement, mais des points restent ouverts. Le § 554 BGB donne aux locataires le droit de demander l\'autorisation pour des appareils solaires enfichables, sauf si cela ne peut raisonnablement être exigé du bailleur ; l\'arrêt de la Cour fédérale de justice du 25 novembre 2026 portait sur 
+- [Gestion énergétique locale de la maison connectée](/fr/smart-home/local-smart-home-energy-management-2027) — l\'automatisation du report de charge pour l\'énergie stockée
+- 蓄電池は、ドイツやEUのバルコニーソーラーで増えつつあるオプションですが、必須ではなく、すべての世帯に向くわけでもありません。ドイツの改正再生可能エネルギー法（EEG 2027）は2026年12月18日に連邦参議院を通過しましたが、蓄電池の技術規格はまだ不十分です。このページでは、ルールの現状、増設用バッテリーの価格、料金裁定に関する研究が示すことと示さないことをまとめます。市場の概観であり、購入の推奨でも、法律・電気工事上の助言でもありません。
+- ドイツのEEG 2027は蓄電池をプラグイン式ソーラーの定義に加えましたが、安全規格はまだ対象外です。新ルール、登録、価格、蓄電池が元を取れる条件を整理します。
+- **バルコニー用蓄電池は標準ではなく任意です。** ドイツの新EEGは同じインバーターの背後の蓄電池をプラグイン機器に含めますが、製品規格はまだ蓄電池を対象外とし、採算は世帯次第です。
+- 普及は進んでいますが、必須ではなく、すべての世帯に向くわけでもありません。EEG 2027は同じインバーターの背後にある蓄電池をプラグイン機器の一部と定めましたが、製品規格DIN VDE V 0126-95は今も蓄電池なしの機器のみが対象です。蓄電池が元を取れるかは、主にどれだけ系統電力を買わずに済むかで決まります。
+- 改正EEGは2026年12月18日に連邦参議院を通過。署名・公布を経て、大部分が2027年1月1日に施行されます
+- プラグイン式ソーラー機器の新しい定義には、同じインバーターの背後の蓄電池が含まれます。独自のインバーターを持つAC蓄電池は含まれません
+- 太陽光出力2 kW・インバーター出力800 VAまでの新しいプラグイン機器に、固定価格の売電はありません
+- DIN VDE V 0126-95（2025年12月公表）は今も蓄電池なしの機器のみが対象で、通常の家庭用プラグではモジュール合計960 Wまでです
+- プラグイン式蓄電に関するドイツの新ルール：EEG 2027の変更点
+- 改正再生可能エネルギー法（EEG 2027）は2026年12月18日に連邦参議院を通過し、署名・公布を経て大部分が2027年1月1日に施行されます。
+- 同じインバーターの背後にある蓄電池をプラグイン式ソーラー機器の一部とし、2 kW・800 VAまでの新しい機器には固定価格の売電を認めません。独自のインバーターを持つAC蓄電池は定義に含まれません。
+- 製品規格DIN VDE V 0126-95は今も蓄電池を対象外としています。案内は分かれています。消費者センター（2026年10月21日）は蓄電池を系統事業者に届け出るとし、ADAC（2026年12月2日）は主にDC蓄電池では別途の届出は不要としています。購入前に事業者へ確認してください。
+- 入門価格：ADAC（2026年12月2日）は、約1〜3 kWhの蓄電池単体をおよそ300〜1,000ユーロとしています。WattCycleは最大10,240 Whを紹介していますが、EUでの価格は示していません。
+- このページは市場の動向を説明するものです。「バルコニーソーラーに蓄電池は必要？」の世帯向けテストに代わるものではありません。蓄電池が元を取れるのは、蓄電池によって買わずに済む系統電力の価値が費用を上回る場合だけです。
+- プラグイン式蓄電に関するドイツの新ルール：EEG 2027の変更点
+- **改正EEGは議会を通過しました。** 2026年12月18日、連邦参議院は両院協議委員会の招集を求めずにEEG 2027を通過させました。連邦参議院によると、この法律は署名・公布が可能となり、大部分が2027年1月1日に施行されます。公布された条文は連邦法律官報で確認してください。
+- **新しい定義に蓄電池が含まれるのは一つの構成だけです。** 連邦議会の委員会が推奨した条文（Drucksache 21/9691）では、プラグイン式ソーラー機器（Steckersolargerät）は、1つ以上の太陽光設備、インバーター、接続ケーブル、最終消費者の回路に差すプラグ、そして設ける場合は同じインバーターの背後で運用する蓄電池で構成されます。独自のインバーターを持つAC蓄電池はこの定義に含まれません。私たちが読んだ定義には蓄電容量の上限はありません。
+- **新しいプラグイン機器に固定価格の売電はありません。** 条文は、消費者の受電点の背後にある太陽光出力2 kW・インバーター出力800 VAまでの機器を、固定買取と市場プレミアムの対象から外しています。系統への無償供給や補助なしの直接販売は引き続き可能で、50％の出力抑制もこれらの機器には適用されません。すでに稼働中の設備は、どの経過措置が適用されるか確認してください。
+- **登録：法律の要件は、成立前の一部の案内より少なくなっています。** EEG第8条第5a項では、受電点の背後にあり無償供給に区分される2 kW・800 VAまでのプラグイン機器は、系統接続の規則に従うことを条件に、Marktstammdatenregister（MaStR）以外の追加の届出を系統事業者にせずに接続でき、改正法もこれを維持します。私たちの解釈では、新定義が適用されれば同じインバーターの背後の蓄電池にも及ぶはずですが、これは法的助言ではありません。消費者センターは（法成立前の2026年10月21日）、蓄電池はMaStRに加えて系統事業者への届出が必要で、簡易登録の対象にはまだなっ
+- **技術ルールは引き続き有効で、整備が遅れています。** DKEによると、2025年12月公表のDIN VDE V 0126-95は蓄電池付きのプラグイン機器を対象としていません。委員会DKE/K 373は追加部分の計画を始めましたが、時期は示されていません。蓄電池なしの機器については、インバーター出力は800 VAまで、通常の家庭用プラグではモジュール合計960 Wまで、電気工事士がコンセントを設置する専用エネルギープラグ（DIN VDE V 0628-1）では2,000 Wpまでです。消費者センターは800 Wまでの逆潮流について改訂版VDE-AR-N 4105の様式F.1.2を挙げ、すべ
+- **裁判所は蓄電池の販売店に対して判断を示しています。** 報道によると、2026年5月、ボーフムとオスナブリュックの地方裁判所は、電線の過負荷保護なしに960 Wを超える太陽光を家庭用コンセントにつなぐバルコニー蓄電池の販売を販売店に禁じました。申し立てたのは独自技術を持つ市場参加企業Indieluxです。判断が確定しているかは情報が分かれており、私たちは決定文を読んでいません。製品が認証されている範囲内で使い、不安な場合は電気工事士に相談してください。
+- **貸主：** ドイツ民法（BGB）第554条により、借主は、貸主に受忍を期待できない場合を除き、プラグイン式ソーラー機器の許可を求めることができます。2026年11月25日、連邦通常裁判所（VIII ZR 248/25）は、住宅協同組合は外観が変わるという理由だけではバルコニーのパネルの撤去を求められないと判断しました。許可は引き続き必要で、この事件の対象はパネルであり蓄電池ではありません。drweb.deの2026年7月17日付の報道は、inside digitalを引用して、Vonoviaの技術ガイドラインが防火上の理由からバルコニー設備への蓄電池の設置を禁止していると伝え、Vonovi
+- **低価格の増設用バッテリーがキャンペーン販売されました。** Lidlはドイツで2026年5月21〜27日に、TRONICの2.24 kWh増設用バッテリー（LiFePO4）を399ユーロ、Lidl Plusアプリ利用で299ユーロで販売しました。インバーターは内蔵されておらず、既存のバルコニー設備を拡張するものです。キャンペーンは終了している可能性が高いため、現在の価格を確認してください。
+- **一般的な価格（ADAC、2026年12月2日）：** 約1〜3 kWhの蓄電池単体はおよそ300〜1,000ユーロです。インバーターなしのDC増設型（0.96〜2.24 kWh）は約300〜750ユーロ、小型オールインワン型（1.024〜2.7 kWh）は約350〜1,000ユーロ、AC増設型（1.6〜2.4 kWh）は約450〜750ユーロです。AC蓄電池には通常、約70〜100ユーロのスマートメーターや読み取り装置も必要です。ADACによるHTWベルリンの880 Wシステムの試算では、元を取るまでの期間は1人世帯で蓄電池なしが約4年、ありが約5年、3人世帯では約3年と約4年です。ランキ
+- **新製品に付いてくるのは、独立した試験ではなくメーカーの主張です。** WattCycleはIntersolar Europe 2026に関する2026年6月22日のブログ記事で、最大10,240 Wh、双方向出力2.5 kWまたは5 kWのバルコニー蓄電システムを紹介しました（メーカーの主張）。記事にEUでの価格や提供時期の記載はありません。記事ではAC結合型とされています。ドイツのプラグイン機器（上限800 VA）に当たると考えないでください。
+- **蓄電池は広がっていますが、必須であるとも、すべての世帯で元が取れるとも言っていません。** 個別の判断は、引き続き[バルコニーソーラーに蓄電池は必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)のテストに従います。買わずに済む系統電力の価値は、追加費用を上回るでしょうか。オランダのように2027年1月1日にネットメータリングが終わる地域では、購入価格と売電価格の差が広がります。[オランダのネットメータリングが2027年に終了](/ja/balcony-solar/net-metering-rollback-balcony-
+- [DKE — DIN VDE V 0126-95に関するFAQ](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 規格団体：この規格は蓄電池付きのプラグイン機器を対象としない。800 VAと960 Wの上限。DKE/K 373が蓄電池部分を計画
+- [Verbraucherzentrale — プラグイン式ソーラーの法律と規格](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 蓄電池の登録、MaStR、様式F.1.2、系統事業者の規則に関する消費者向け情報（2026年10月21日更新）
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026年12月18日の会議の公式まとめ：法案可決と施行時期（ドイツ語）
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — EEG 2027の委員会案：プラグイン式ソーラーの定義と売電ルール（ドイツ語PDF）
+- [§ 8 EEG — gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — 追加の届出なしでのプラグイン機器接続に関する現行法（ドイツ語）
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 価格帯、MaStR登録、容量の目安、回収期間の試算例（2026年12月2日、ドイツ語）
+- [homeandsmart — Lidl TRONIC 2.24 kWhバッテリー](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — キャンペーン期間、399ユーロ／299ユーロの価格、インバーター非内蔵
+- [WattCycle — Intersolar Europe 2026のブログ記事](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — メーカーの主張：最大10,240 Wh、2.5 kWまたは5 kW（英語）
+- [Lorenz et al. — Energy Policy 209（2026）、論文114952](https://doi.org/10.1016/j.enpol.2025.114952) — 448世帯のシミュレーション研究：動的料金と住宅用PV蓄電池システムの利益
+- [solarserver — バルコニー蓄電池に関する裁判所の判断](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — ボーフムとオスナブリュックの地裁の判断に関する報道（2026年6月22日、ドイツ語）
+- [t-online — バルコニー蓄電池をめぐる裁判所の判断](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — 両裁判所と不服申し立ての状況に関する報道（2026年6月22日、ドイツ語）
+- [balkon-kraft-werke.de — 裁判所が決めたこと](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — 両判断を販売店に対する仮処分と説明する記事（ドイツ語）
+- [§ 554 BGB — gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — プラグイン式機器の許可を求める借主の権利（ドイツ語）
+- [beck-aktuell — BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — バルコニーのパネルに関する2026年11月25日の判決の報道（ドイツ語）
+- [drweb.de — Vonovia とバルコニーソーラーの蓄電池](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — Vonoviaの蓄電池禁止ガイドラインと、争いのある法的評価に関する報道
+- いいえ。設置を義務づけるものはありません。蓄電池が自分の世帯で元を取れるかは、費用に対してどれだけ系統電力を買わずに済むかで決まります。判断テストは「バルコニーソーラーに蓄電池は必要？」にあります。
+- 太陽光設備と蓄電池をMarktstammdatenregisterに登録します（ADACによると別々に、1か月以内）。EEG第8条第5a項では、系統接続の規則に従うことを条件に、受電点の背後で無償供給に区分される2 kW・800 VAまでの機器は系統事業者への追加の届出が不要です。2027年より前に蓄電池にも及ぶかは明確ではありません。案内は分かれています。消費者センター（法成立前の2026年10月21日）は蓄電池を系統事業者に届け出るとし、ADAC（2026年12月2日）は主にDC蓄電池では別途の届出は不要としています。独自のインバーターを持つAC蓄電池は新しい機器の定義に含まれません。系統
+- ADAC（2026年12月2日）によると、約1〜3 kWhの蓄電池単体はおよそ300〜1,000ユーロです。モジュール2〜4枚と蓄電池のフルセットについて、ADACの記事の本文は600〜1,600ユーロ、同記事の冒頭の要約は700〜1,700ユーロとしています。価格は頻繁に変わり、ADACの試算例では蓄電池により元を取るまでの期間が約1年延びます。
+- 同じインバーターの背後にある蓄電池をプラグイン式ソーラー機器の定義に加え、2 kW・800 VAまでの新しいプラグイン機器には固定価格の売電を認めません。2026年12月18日に連邦参議院を通過し、署名・公布を経て大部分が2027年1月1日に施行されます。技術規格に代わるものではありません。
+- 2027年にバルコニーソーラーは値上がりしますか？
+- 2027年の機器価格について信頼できる予測は見つかりませんでした。法改正で変わるのは収入面です。新しいプラグイン機器には固定価格の売電がなく、50％の出力抑制も適用されません。購入前に現在の価格を確認してください。
+- バルコニー用蓄電池はどのくらいの容量まで可能ですか？
+- 私たちが読んだEEGの定義にkWhの上限はなく、基準は太陽光出力（2 kW）とインバーター出力（800 VA）です。容量の目安としてADACはHTWベルリンの経験則を紹介しており、モジュール1 kWpあたり使用可能容量は最大1.5 kWh、モジュール2枚なら約1〜1.5 kWhです。製品の安全に関する資料も確認してください。
+- WattCycleの2026年6月22日のブログ記事によると、最大10,240 Wh、双方向出力2.5 kWまたは5 kWのバルコニー蓄電システムです。これらはメーカーの主張であり、記事にEUでの価格や提供時期の記載はありません。
+- 自動的に禁止できるわけではありませんが、不明な点が残ります。BGB第554条は、貸主に受忍を期待できない場合を除き、借主にプラグイン式ソーラー機器の許可を求める権利を認めています。2026年11月25日の連邦通常裁判所の判決はパネルに関するもので、蓄電池ではありません。drweb.deの2026年7月17日付の報道は、inside digitalを引用して、Vonoviaの技術ガイドラインが防火上の理由からバルコニー設備への蓄電池の設置を禁止していると伝え、Vonoviaがこの文書の真正性を認めたとしています。Deutsche UmwelthilfeとVerbraucherzentrale N
+- [スマートホームのローカルエネルギー管理](/ja/smart-home/local-smart-home-energy-management-2027) — 蓄えた電力を活用する負荷シフトの自動化
+- 발코니 태양광 배터리 2027: 새 규정과 가격 총정리
+- 배터리 저장장치는 독일과 EU의 발코니 태양광에서 점점 늘어나는 추가 옵션이지만, 필수가 아니며 모든 가구에 맞는 것도 아닙니다. 독일의 개정 재생에너지법(EEG 2027)은 2026년 12월 18일 연방상원을 통과했지만, 저장장치에 관한 기술 표준은 아직 미비합니다. 이 글은 규정 현황, 추가용 배터리 가격, 요금 차익 연구가 보여 주는 것과 보여 주지 않는 것을 정리합니다. 시장 개관이며 구매 권유나 법률·전기 관련 자문이 아닙니다.
+- 독일 EEG 2027은 배터리를 플러그인 태양광 정의에 포함했지만 안전 표준은 아직 저장장치를 제외합니다. 새 규정, 등록, 가격, 배터리가 이득이 되는 조건을 정리합니다.
+- **발코니 배터리는 표준이 아니라 선택 사항입니다.** 독일의 새 EEG는 같은 인버터 뒤의 배터리를 플러그인 장치에 포함하지만, 제품 표준은 아직 저장장치를 제외하며, 이득 여부는 가구에 따라 다릅니다.
+- 점점 흔해지고 있지만 필수는 아니며 모든 가구에 맞는 것도 아닙니다. EEG 2027은 같은 인버터 뒤의 저장장치를 플러그인 장치의 일부로 명시했지만, 제품 표준 DIN VDE V 0126-95는 여전히 저장장치가 없는 장치만 다룹니다. 배터리가 이득인지는 주로 계통 전력을 얼마나 덜 사게 해 주는지에 달려 있습니다.
+- 개정 EEG는 2026년 12월 18일 연방상원을 통과했습니다. 서명·공포되면 대부분 2027년 1월 1일에 시행됩니다
+- 플러그인 태양광 장치의 새 정의에는 같은 인버터 뒤의 배터리가 포함됩니다. 자체 인버터가 있는 AC 저장장치는 포함되지 않습니다
+- 태양광 출력 2 kW, 인버터 출력 800 VA 이하의 새 플러그인 장치에는 발전차액 매입 요금이 없습니다
+- DIN VDE V 0126-95(2025년 12월 발표)는 여전히 저장장치가 없는 장치만 다루며, 일반 가정용 플러그에서는 모듈 합계 960 W까지 허용합니다
+- 독일의 플러그인 저장장치 새 규정: EEG 2027이 바꾸는 것
+- 개정 재생에너지법(EEG 2027)은 2026년 12월 18일 연방상원을 통과했으며, 서명·공포되면 대부분 2027년 1월 1일에 시행됩니다.
+- 같은 인버터 뒤의 배터리를 플러그인 태양광 장치의 일부로 보고, 2 kW·800 VA 이하의 새 장치에는 매입 요금을 주지 않습니다. 자체 인버터가 있는 AC 저장장치는 정의에 포함되지 않습니다.
+- 제품 표준 DIN VDE V 0126-95는 여전히 저장장치를 제외합니다. 안내가 서로 다릅니다. 독일 소비자센터(2026년 10월 21일)는 저장장치를 계통 운영사에 신고하라고 하지만, ADAC(2026년 12월 2일)는 주로 DC 저장장치의 경우 별도 신고가 필요 없다고 합니다. 구매 전에 운영사에 확인하십시오.
+- 입문용 가격: ADAC(2026년 12월 2일)는 약 1~3 kWh 저장장치 단품을 대략 300~1,000유로로 제시합니다. WattCycle은 최대 10,240 Wh를 소개했으며 EU 가격은 밝히지 않았습니다.
+- 이 글은 시장 동향을 설명합니다. 「발코니 태양광에 배터리가 필요할까요?」의 가구별 테스트를 대신하지 않습니다. 배터리 덕분에 사지 않아도 되는 계통 전기의 가치가 배터리 비용보다 클 때만 이익이 됩니다.
+- 독일의 플러그인 저장장치 새 규정: EEG 2027이 바꾸는 것
+- **개정 EEG가 의회를 통과했습니다.** 2026년 12월 18일 연방상원은 조정위원회 소집을 요청하지 않고 EEG 2027을 통과시켰습니다. 연방상원에 따르면 이제 법률은 서명·공포될 수 있으며 대부분 2027년 1월 1일에 시행됩니다. 공포된 조문은 연방법률관보에서 확인하십시오.
+- **새 정의에 저장장치가 포함되는 것은 한 가지 구성뿐입니다.** 연방의회 위원회가 권고한 조문(Drucksache 21/9691)에 따르면 플러그인 태양광 장치(Steckersolargerät)는 하나 이상의 태양광 설비, 인버터, 접속선, 최종 소비자의 회로에 꽂는 플러그, 그리고 있는 경우 같은 인버터 뒤에서 운전되는 배터리로 구성됩니다. 자체 인버터가 있는 AC 저장장치는 이 정의에 속하지 않습니다. 확인한 정의에는 저장 용량 상한이 없습니다.
+- **새 플러그인 장치에는 매입 요금이 없습니다.** 법안 문구는 소비자의 인출 지점 뒤에 있는 태양광 출력 2 kW, 인버터 출력 800 VA 이하의 장치를 고정 매입 요금과 시장 프리미엄에서 제외합니다. 계통에 무상으로 공급하거나 보조 없이 직접 판매하는 것은 가능하며, 50% 출력 제한도 이 장치에는 적용되지 않습니다. 이미 가동 중인 설비라면 어떤 경과 규정이 적용되는지 확인하십시오.
+- **등록: 법의 요구는 통과 전 일부 안내보다 적습니다.** EEG 제8조 5a항에 따르면 인출 지점 뒤에 있고 무상 공급으로 분류된 2 kW·800 VA 이하의 플러그인 장치는 계통 접속 규정을 준수하는 조건으로 Marktstammdatenregister(MaStR) 외에 계통 운영사에 추가 통지 없이 연결할 수 있으며, 새 법도 이를 유지합니다. 저희 해석으로는 새 정의가 적용되면 같은 인버터 뒤의 저장장치에도 해당될 것으로 보이지만, 이는 법률 자문이 아닙니다. 독일 소비자센터는(법 통과 전인 2026년 10월 21일) 저장장
+- **기술 규정은 계속 적용되며 정비가 뒤처져 있습니다.** DKE는 2025년 12월 발표된 DIN VDE V 0126-95가 저장장치가 있는 플러그인 장치를 다루지 않는다고 밝힙니다. 위원회 DKE/K 373은 추가 부분의 계획을 시작했으나 일정은 없습니다. 저장장치가 없는 장치에는 인버터 출력 800 VA까지, 일반 가정용 플러그에서는 모듈 960 W까지, 전기 기술자가 콘센트를 설치하는 전용 에너지 플러그(DIN VDE V 0628-1)에서는 2,000 Wp까지 허용합니다. 독일 소비자센터는 800 W까지의 계통 공급에 개정 
+- **법원이 한 저장장치의 판매업체에 조치를 내렸습니다.** 보도에 따르면 2026년 5월 보훔과 오스나브뤼크 지방법원은 배선 과부하 보호 없이 960 W를 넘는 태양광을 가정용 콘센트에 연결하는 발코니 저장장치를 판매업체가 팔지 못하도록 했습니다. 소송은 자체 기술을 가진 시장 참여 기업 Indielux가 제기했으며, 확정 여부는 자료마다 다르고 저희는 결정문을 읽지 않았습니다. 제품이 인증받은 한도를 지키고, 의문이 있으면 전기 기술자에게 문의하십시오.
+- **임대인:** 독일 민법(BGB) 제554조에 따라, 임대인에게 수인을 기대할 수 없는 경우가 아니면 세입자는 플러그인 태양광 장치의 허가를 요청할 수 있습니다. 2026년 11월 25일 연방대법원(VIII ZR 248/25)은 주택협동조합이 외관이 달라진다는 이유만으로 발코니 패널의 철거를 요구할 수 없다고 판결했습니다. 허가는 여전히 필요하며, 이 사건은 배터리가 아닌 패널에 관한 것입니다. drweb.de의 2026년 7월 17일 보도는 inside digital을 인용하여 Vonovia의 기술 지침이 화재 방지를 이유로 발
+- **저가 추가용 배터리가 할인 판매된 적이 있습니다.** Lidl은 독일에서 2026년 5월 21~27일에 TRONIC 2.24 kWh 추가용 배터리(LiFePO4)를 399유로, Lidl Plus 앱 이용 시 299유로에 판매했습니다. 인버터가 내장되어 있지 않아 기존 발코니 설비를 확장하는 용도이며, 프로모션은 이미 끝났을 가능성이 높으므로 현재 가격을 확인하십시오.
+- **일반적인 가격(ADAC, 2026년 12월 2일):** 약 1~3 kWh 저장장치 단품은 약 300~1,000유로입니다. 인버터가 없는 DC 증설형(0.96~2.24 kWh)은 약 300~750유로, 소형 올인원형(1.024~2.7 kWh)은 약 350~1,000유로, AC 증설형(1.6~2.4 kWh)은 약 450~750유로이며, AC 저장장치에는 보통 약 70~100유로의 스마트 미터나 판독기도 필요합니다. ADAC가 인용한 HTW 베를린의 880 W 시스템 계산에서 투자 회수 기간은 1인 가구의 경우 저장장치 없이 약 4년
+- **신제품에는 독립 시험이 아닌 제조사의 주장이 따라옵니다.** WattCycle은 Intersolar Europe 2026에 관한 2026년 6월 22일 블로그 글에서 최대 10,240 Wh, 양방향 출력 2.5 kW 또는 5 kW 버전의 발코니 저장 시스템을 소개했습니다(제조사의 주장). 글에는 EU 가격이나 출시 시기가 없습니다. 글에서는 AC 결합형이라고 설명합니다. 독일의 플러그인 장치(한도 800 VA)에 해당한다고 가정하지 마십시오.
+- **배터리가 퍼지고 있다고 해서 필수라거나 모든 가구에서 이익이 된다는 뜻은 아닙니다.** 개별 결정은 여전히 [발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)의 테스트에 달려 있습니다. 사지 않아도 되는 계통 전기의 가치가 추가 비용보다 큰가 하는 것입니다. 네덜란드처럼 2027년 1월 1일에 넷미터링이 끝나는 곳에서는 구매 가격과 역송 가격의 차이가 커집니다. [네덜란드 넷미터링 2027년 종료](/ko/balcony-solar/net-me
+- [DKE — DIN VDE V 0126-95 FAQ](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 표준 기관: 이 표준은 저장장치가 포함된 플러그인 장치를 다루지 않음. 800 VA와 960 W 한도. DKE/K 373이 저장장치 부분을 계획
+- [Verbraucherzentrale — 플러그인 태양광의 법률과 표준](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 저장장치 등록, MaStR, 양식 F.1.2 및 계통 운영사 규정에 관한 소비자 정보(2026년 10월 21일 갱신)
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026년 12월 18일 회의 공식 요약: 법률 통과와 시행 시점(독일어)
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — EEG 2027 위원회안: 플러그인 태양광 정의와 계통 공급 규정(독일어 PDF)
+- [§ 8 EEG — gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — 추가 통지 없는 플러그인 장치 접속에 관한 현행법(독일어)
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 가격대, MaStR 등록, 용량 선정 및 투자 회수 예시(2026년 12월 2일, 독일어)
+- [homeandsmart — Lidl TRONIC 2.24 kWh 배터리](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — 프로모션 기간, 399유로/299유로 가격, 인버터 미내장
+- [WattCycle — Intersolar Europe 2026 블로그 글](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — 제조사의 주장: 최대 10,240 Wh, 2.5 kW 또는 5 kW(영어)
+- [Lorenz et al. — Energy Policy 209(2026), 논문 114952](https://doi.org/10.1016/j.enpol.2025.114952) — 448가구 시뮬레이션 연구: 동적 요금제와 주택용 PV-배터리 시스템의 이익
+- [solarserver — 발코니 저장장치 법원 결정](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — 보훔·오스나브뤼크 지방법원 결정 보도(2026년 6월 22일, 독일어)
+- [t-online — 발코니 저장장치에 관한 법원 결정](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — 두 법원과 불복 절차 상황에 관한 보도(2026년 6월 22일, 독일어)
+- [balkon-kraft-werke.de — 법원이 결정한 내용](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — 두 결정을 판매업체에 대한 가처분으로 설명한 글(독일어)
+- [§ 554 BGB — gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — 플러그인 장치 허가를 요청할 세입자의 권리(독일어)
+- [beck-aktuell — BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — 발코니 패널에 관한 2026년 11월 25일 판결 보도(독일어)
+- [drweb.de — Vonovia와 발코니 태양광 저장장치](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — 저장장치를 금지하는 Vonovia 지침과 논란이 있는 법적 평가에 관한 보도
+- 아니요. 설치를 요구하는 규정은 없습니다. 배터리가 우리 집에서 이득인지는 비용에 비해 계통 전력을 얼마나 덜 사게 해 주는지에 달려 있습니다. 판단 테스트는 「발코니 태양광에 배터리가 필요할까요?」에 있습니다.
+- 태양광 설비와 배터리를 Marktstammdatenregister에 등록하십시오(ADAC에 따르면 각각, 한 달 이내). EEG 제8조 5a항에 따르면 계통 접속 규정을 준수하는 조건으로, 인출 지점 뒤에 있고 무상 공급으로 분류된 2 kW·800 VA 이하 장치는 계통 운영사에 추가 통지가 필요 없습니다. 2027년 이전에 배터리에도 적용되는지는 분명하지 않습니다. 안내가 서로 다릅니다. 독일 소비자센터(법 통과 전인 2026년 10월 21일)는 저장장치를 계통 운영사에 신고하라고 하지만, ADAC(2026년 12월 2일)는 주로
+- ADAC(2026년 12월 2일)에 따르면 약 1~3 kWh 저장장치 단품은 약 300~1,000유로입니다. 모듈 2~4장과 저장장치가 포함된 완제품 세트에 대해 ADAC 기사 본문은 600~1,600유로, 같은 기사 첫머리 요약은 700~1,700유로로 제시합니다. 가격은 자주 바뀌며, ADAC의 예시 계산에서는 저장장치로 인해 투자 회수 기간이 약 1년 늘어납니다.
+- 같은 인버터 뒤의 배터리를 플러그인 태양광 장치의 정의에 추가하고, 2 kW·800 VA 이하의 새 플러그인 장치에는 매입 요금을 두지 않습니다. 2026년 12월 18일 연방상원을 통과했으며 서명·공포되면 대부분 2027년 1월 1일에 시행됩니다. 기술 표준을 대신하지는 않습니다.
+- 2027년 장비 가격에 대한 신뢰할 만한 전망은 찾지 못했습니다. 법이 바꾸는 것은 수익 측면입니다. 새 플러그인 장치에는 매입 요금이 없고 50% 출력 제한도 적용되지 않습니다. 구매 전에 현재 가격을 확인하십시오.
+- 확인한 EEG 정의에는 kWh 상한이 없으며, 기준은 태양광 출력(2 kW)과 인버터 출력(800 VA)입니다. 용량 선정에 대해 ADAC는 모듈 1 kWp당 가용 용량 최대 1.5 kWh라는 HTW 베를린의 경험칙을 소개합니다. 모듈 2장이면 약 1~1.5 kWh입니다. 제품의 안전 문서도 확인하십시오.
+- WattCycle의 2026년 6월 22일 블로그 글에 따르면 최대 10,240 Wh, 양방향 출력 2.5 kW 또는 5 kW 버전의 발코니 저장 시스템입니다. 이는 제조사의 주장이며, 글에는 EU 가격이나 출시 시기가 없습니다.
+- 당연히 금지할 수 있는 것은 아니지만 불분명한 부분이 남아 있습니다. BGB 제554조는 임대인에게 수인을 기대할 수 없는 경우가 아니면 세입자에게 플러그인 태양광 장치의 허가를 요청할 권리를 줍니다. 2026년 11월 25일 연방대법원 판결은 배터리가 아닌 패널에 관한 것입니다. drweb.de의 2026년 7월 17일 보도는 inside digital을 인용하여 Vonovia의 기술 지침이 화재 방지를 이유로 발코니 설비에 배터리 저장장치를 금지한다고 전하며 Vonovia가 해당 문서가 진본임을 확인했다고 밝힙니다. Deutsc
+- [스마트홈 로컬 에너지 관리](/ko/smart-home/local-smart-home-energy-management-2027) — 저장된 에너지를 위한 부하 이동 자동화
+- Bateria solar de varanda 2027: regras e preços
+- A bateria é um complemento cada vez mais comum da energia solar de varanda na Alemanha e na UE, mas não é obrigatória nem adequada para todas as casas. A reforma da lei alemã de energias renováveis (EEG 2027) passou pelo Bundesrat em 18 de dezembro de 2026, enquanto as normas técnicas para armazenam
+- A EEG 2027 alemã inclui a bateria na definição do solar plug-in, mas a norma de segurança ainda a exclui. Veja regras, preços e quando a bateria compensa.
+- **A bateria de varanda é opcional, não padrão.** A nova EEG alemã conta como parte do equipamento plug-in a bateria atrás do mesmo inversor, mas a norma de produto ainda exclui o armazenamento, e a vantagem depende da sua casa.
+- Está ficando mais comum, mas não é obrigatório nem adequado para todas as casas. A EEG 2027 agora cita o armazenamento atrás do mesmo inversor como parte de um dispositivo plug-in, mas a norma de produto DIN VDE V 0126-95 continua cobrindo apenas dispositivos sem armazenamento. Se uma bateria compen
+- A reforma da EEG passou pelo Bundesrat em 18 de dezembro de 2026; entra em vigor em sua maior parte em 1º de janeiro de 2027, depois de assinada e publicada
+- A nova definição de dispositivo solar plug-in inclui uma bateria atrás do mesmo inversor; o armazenamento em CA com inversor próprio não faz parte dela
+- Para dispositivos plug-in novos de até 2 kW de potência solar e 800 VA de inversor, a lei não prevê tarifa de injeção
+- A DIN VDE V 0126-95 (publicada em dezembro de 2025) ainda cobre apenas dispositivos sem armazenamento; com tomada doméstica normal, permite até 960 W de módulos
+- Armazenamento plug-in na Alemanha: o que a EEG 2027 muda
+- Hardware: preços de entrada e alegações dos fabricantes
+- A reforma da lei de energias renováveis (EEG 2027) passou pelo Bundesrat em 18 de dezembro de 2026 e entra em vigor em sua maior parte em 1º de janeiro de 2027, depois de assinada e publicada.
+- Ela conta a bateria atrás do mesmo inversor como parte de um dispositivo solar plug-in e não dá tarifa de injeção a dispositivos novos de até 2 kW e 800 VA. O armazenamento em CA com inversor próprio não faz parte da definição.
+- A norma de produto DIN VDE V 0126-95 continua excluindo o armazenamento. As orientações divergem: a Verbraucherzentrale (21 de outubro de 2026) manda comunicar a bateria à operadora; o ADAC (2 de dezembro de 2026) diz que não é mais preciso registro separado, sobretudo para armazenamento em CC. Conf
+- Preços de entrada: o ADAC (2 de dezembro de 2026) estima o armazenamento isolado, de cerca de 1 a 3 kWh, em aproximadamente € 300 a € 1.000. A WattCycle descreveu até 10.240 Wh e não informa preço na UE.
+- Esta página descreve uma tendência de mercado. Ela não substitui o teste de "Você precisa de uma bateria para energia solar de varanda?": uma bateria só compensa se a eletricidade da rede que ela evita comprar valer mais do que ela custa.
+- Armazenamento plug-in na Alemanha: o que a EEG 2027 muda
+- **A reforma alemã da EEG passou pelo Parlamento.** Em 18 de dezembro de 2026, o Bundesrat deixou a EEG 2027 passar sem convocar a comissão de mediação. Segundo o Bundesrat, a lei agora pode ser assinada e publicada e entra em vigor em sua maior parte em 1º de janeiro de 2027; consulte o texto public
+- **A nova definição inclui o armazenamento em apenas uma configuração.** No texto recomendado pela comissão do Bundestag (Drucksache 21/9691), um dispositivo solar plug-in (Steckersolargerät) consiste em uma ou mais instalações solares, um inversor, um cabo de conexão, um plugue para o circuito de um
+- **Dispositivos plug-in novos não recebem tarifa de injeção.** O texto exclui da tarifa de injeção e do prêmio de mercado os dispositivos de até 2 kW de potência solar e 800 VA de inversor ligados atrás do ponto de consumo de um consumidor. Continuam possíveis o fornecimento não remunerado à rede ou 
+- **Registro: a lei exige menos do que algumas orientações anteriores à aprovação.** Pelo § 8(5a) da EEG, um dispositivo plug-in de até 2 kW e 800 VA, ligado atrás do ponto de consumo e destinado ao fornecimento não remunerado, pode ser conectado sem notificações adicionais à operadora de rede além do
+- **As regras técnicas continuam valendo e estão atrasadas.** A DKE informa que a DIN VDE V 0126-95, publicada em dezembro de 2025, não cobre dispositivos plug-in com armazenamento; o comitê DKE/K 373 começou a planejar outra parte, sem cronograma. Para dispositivos sem armazenamento, ela permite até 
+- **Tribunais agiram contra revendedores de uma bateria.** Segundo reportagens, em maio de 2026 os tribunais regionais de Bochum e Osnabrück proibiram revendedores de vender uma bateria de varanda que liga mais de 960 W solares a uma tomada doméstica sem proteção contra sobrecarga da linha. As ações f
+- **Locadores:** o § 554 BGB permite que inquilinos peçam autorização para dispositivos solares plug-in, salvo se isso não puder ser razoavelmente exigido do locador. Em 25 de novembro de 2026, o Tribunal Federal de Justiça (VIII ZR 248/25) decidiu que uma cooperativa habitacional não podia exigir a r
+- Hardware: preços de entrada e alegações dos fabricantes
+- **Uma bateria de expansão barata esteve em promoção.** A Lidl vendeu na Alemanha, de 21 a 27 de maio de 2026, uma bateria de expansão TRONIC de 2,24 kWh (LiFePO4) por € 399, ou € 299 com o app Lidl Plus. Ela não tem inversor integrado e portanto amplia uma instalação de varanda existente; a promoção
+- **Preços típicos (ADAC, 2 de dezembro de 2026):** o armazenamento isolado de cerca de 1 a 3 kWh custa aproximadamente € 300 a € 1.000. Unidades de expansão em CC sem inversor (0,96 a 2,24 kWh) ficam em cerca de € 300 a € 750, modelos compactos tudo-em-um (1,024 a 2,7 kWh) em cerca de € 350 a € 1.000
+- **Produtos novos vêm com alegações dos fabricantes, não com testes independentes.** Em um post de blog de 22 de junho de 2026 sobre a Intersolar Europe 2026, a WattCycle descreveu um sistema de armazenamento de varanda de até 10.240 Wh, em versões de 2,5 kW ou 5 kW de potência bidirecional (alegaçõe
+- **As baterias estão se espalhando, mas isso não significa que uma seja obrigatória nem que compense em todas as casas.** A decisão individual continua dependendo do teste de [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar): a eletric
+- [DKE – FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Órgão de normalização: a norma não cobre dispositivos plug-in com armazenamento; limites de 800 VA e 960 W; DKE/K 373 planeja uma parte de armazenamento
+- [Verbraucherzentrale – Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Informação ao consumidor (atualizada em 21 de outubro de 2026) sobre registro de armazenamento
+- [Bundesrat – EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Resumo oficial da sessão de 18 de dezembro de 2026: lei aprovada e entrada em vigor (em alemão)
+- [Deutscher Bundestag – Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texto de comissão sobre a EEG 2027: definição do solar plug-in e regras de injeção (PDF em alemão)
+- [§ 8 EEG – gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — Lei vigente sobre a conexão de dispositivos plug-in sem notificações adicionais (em alemão)
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Faixas de preço, registro no MaStR, dimensionamento e exemplos de retorno (2 de dezembro de 2026, em alemão)
+- [homeandsmart – bateria Lidl TRONIC de 2,24 kWh](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — Datas da promoção, preços de € 399/€ 299, sem inversor integrado
+- [WattCycle – post de blog sobre a Intersolar Europe 2026](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — Alegações do fabricante: até 10.240 Wh, 2,5 kW ou 5 kW (em inglês)
+- [Lorenz et al. – Energy Policy 209 (2026), artigo 114952](https://doi.org/10.1016/j.enpol.2025.114952) — Estudo de simulação com 448 domicílios: tarifas dinâmicas e ganhos de sistemas fotovoltaicos com bateria
+- [solarserver – decisões sobre baterias de varanda](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — Reportagem sobre as decisões de Bochum e Osnabrück (22 de junho de 2026, em alemão)
+- [t-online — decisões judiciais sobre uma bateria de varanda](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — Reportagem sobre os dois tribunais e o estado dos recursos (22 de junho de 2026, em alemão)
+- [balkon-kraft-werke.de — o que os tribunais decidiram](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — Texto que descreve as duas decisões como liminares contra revendedores (em alemão)
+- [§ 554 BGB – gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — Direito do inquilino de pedir autorização para dispositivos plug-in (em alemão)
+- [beck-aktuell – BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — Reportagem sobre a decisão de 25 de novembro de 2026 sobre painéis de varanda (em alemão)
+- [drweb.de – Vonovia e armazenamento em solar de varanda](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — Reportagem sobre a diretriz da Vonovia que proíbe armazenamento e a avaliação jurídica contestada
+- Não. Nada exige uma. Se uma bateria compensa na sua casa depende de quanta energia da rede ela evita que você compre, comparado ao que custa; o teste está em "Você precisa de uma bateria para energia solar de varanda?".
+- Registre o sistema solar e a bateria no Marktstammdatenregister (segundo o ADAC, separadamente e em até um mês). Pelo § 8(5a) da EEG, dispositivos de até 2 kW e 800 VA, atrás do ponto de consumo e com fornecimento não remunerado, não exigem notificação adicional à operadora de rede, observadas as re
+- Segundo o ADAC (2 de dezembro de 2026), o armazenamento isolado de cerca de 1 a 3 kWh custa aproximadamente € 300 a € 1.000. Para kits completos com 2 a 4 módulos e bateria, o corpo do artigo do ADAC indica € 600 a € 1.600, enquanto o resumo no início desse artigo diz € 700 a € 1.700. Os preços muda
+- O que a EEG 2027 muda para as baterias de varanda?
+- Ela acrescenta à definição de dispositivo solar plug-in uma bateria atrás do mesmo inversor e não prevê tarifa de injeção para dispositivos novos de até 2 kW e 800 VA. Passou pelo Bundesrat em 18 de dezembro de 2026 e entra em vigor em sua maior parte em 1º de janeiro de 2027, depois de assinada e p
+- O solar de varanda vai ficar mais caro em 2027?
+- Não encontramos uma previsão de preços confiável para o hardware de 2027. O que a lei muda está na receita: dispositivos plug-in novos não recebem tarifa de injeção, e o limite de 50% não se aplica a eles. Confira os preços atuais antes de comprar.
+- Qual o tamanho máximo de uma bateria de varanda?
+- A definição da EEG que lemos não fixa limite em kWh; seus limites se referem à potência solar (2 kW) e à saída do inversor (800 VA). Para dimensionar, o ADAC cita uma regra prática da HTW Berlim de no máximo 1,5 kWh de capacidade útil por kWp de módulos, ou seja, cerca de 1 a 1,5 kWh com dois módulo
+- Segundo um post de blog da WattCycle de 22 de junho de 2026, um sistema de armazenamento de varanda de até 10.240 Wh, em versões de 2,5 kW ou 5 kW de potência bidirecional. São alegações do fabricante, e o post não informa preço nem data de disponibilidade na UE.
+- Não automaticamente, mas há pontos em aberto. O § 554 BGB dá aos inquilinos o direito de pedir autorização para dispositivos solares plug-in, salvo se isso não puder ser razoavelmente exigido do locador; a decisão do Tribunal Federal de Justiça de 25 de novembro de 2026 tratava de painéis, não de ba
+- [Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management-2027) — automação de deslocamento de carga para a energia armazenada
+- 电池储能正成为德国和欧盟阳台光伏越来越常见的配件，但它既不是强制要求，也不适合每个家庭。德国修订后的可再生能源法（EEG 2027）已于2026年12月18日通过联邦参议院，但储能的技术标准仍不完整。本页梳理规则现状、加装电池的价格，以及电价套利研究能说明和不能说明的内容。这是一份市场概览，不是购买建议，也不构成法律或电气方面的建议。
+- 德国EEG 2027把电池储能纳入插拔式光伏的定义，但安全标准仍未涵盖储能。本文梳理新规则、登记要求、电池价格，以及储能在什么情况下划算。
+- **阳台光伏电池是可选项，并非标配。** 德国新版EEG把同一逆变器之后的电池纳入插拔式设备，但产品标准仍不涵盖储能，是否划算取决于您的家庭情况。
+- 它正变得更常见，但并非强制要求，也不适合每个家庭。EEG 2027现在把同一逆变器之后的储能列为插拔式设备的一部分，但产品标准DIN VDE V 0126-95仍只涵盖不带储能的设备。电池是否划算，主要取决于它能让您少买多少电网电力。
+- 修订后的EEG已于2026年12月18日通过联邦参议院；在签署并公布后，大部分内容于2027年1月1日生效
+- 插拔式光伏设备的新定义包含同一逆变器之后的电池；带独立逆变器的交流储能不在其中
+- 对于光伏功率不超过2 kW、逆变器输出不超过800 VA的新插拔式设备，法律不提供固定上网电价
+- DIN VDE V 0126-95（2025年12月发布）仍只涵盖不带储能的设备；使用普通家用插头时组件功率合计最高960 W
+- 修订后的可再生能源法（EEG 2027）已于2026年12月18日通过联邦参议院，在签署并公布后，大部分内容于2027年1月1日生效。
+- 它把同一逆变器之后的电池视为插拔式光伏设备的一部分，并且不给予2 kW、800 VA以内的新设备固定上网电价。带独立逆变器的交流储能不在定义之内。
+- 产品标准DIN VDE V 0126-95仍不涵盖储能。各方指引不一：德国消费者中心（2026年10月21日）要求向电网运营商申报储能，而ADAC（2026年12月2日）称无需再单独申报，主要针对直流储能。购买前请向您的运营商确认。
+- 入门价格：ADAC（2026年12月2日）给出的约1至3 kWh单独储能价格大致为300至1,000欧元。WattCycle介绍了最高10,240 Wh的产品，但未给出欧盟价格。
+- 本页描述的是市场趋势，并不取代“阳台光伏需要电池吗？”中的家庭测试：只有当电池让您少购买的电网电力价值超过电池成本时，电池才划算。
+- **德国修订后的EEG已通过议会程序。** 2026年12月18日，联邦参议院未要求召开调解委员会，让EEG 2027获得通过。联邦参议院表示，该法律现在可以签署并公布，大部分内容于2027年1月1日生效；公布的正式文本请查阅联邦法律公报。
+- **新定义只在一种结构下纳入储能。** 根据联邦议院委员会建议的文本（Drucksache 21/9691），插拔式光伏设备（Steckersolargerät）由一个或多个光伏装置、一台逆变器、一根连接线、一个接入终端用户回路的插头，以及（如有）在同一逆变器之后运行的电池组成。带独立逆变器的交流储能不属于该定义。我们读到的定义没有设定储能容量上限。
+- **新的插拔式设备没有固定上网电价。** 法案文本将用户取电点之后、光伏功率不超过2 kW且逆变器输出不超过800 VA的设备排除在固定上网电价和市场溢价之外。向电网无偿供电或无补贴直接售电仍然可行，50%的馈入限幅也不适用于这类设备。如果您的系统已经在运行，请确认它适用哪些过渡规则。
+- **登记：法律的要求少于法律通过前的部分指引。** 根据EEG第8条第5a款，位于用户取电点之后、归入无偿上网类别且不超过2 kW和800 VA的插拔式设备在遵守并网规则的前提下，除在Marktstammdatenregister（MaStR）登记外，无需向电网运营商另行通知即可接入，新法保留了这一点。按我们的理解，新定义适用后，这应当也涵盖同一逆变器之后的储能，但这不构成法律建议。德国消费者中心（2026年10月21日，法律通过前）表示，储能除在MaStR登记外还须向电网运营商申报，且尚未纳入简化登记。ADAC（2026年12月2日）称无需再单独申报，主要针对直流储能；对交流耦合储能，许多电
+- **技术规则依然适用，而且进度滞后。** DKE表示，2025年12月发布的DIN VDE V 0126-95不涵盖带储能的插拔式设备；委员会DKE/K 373已开始规划另一部分，没有时间表。对于不带储能的设备，它允许逆变器输出最高800 VA、使用普通家用插头时组件最高960 W；若使用专用能源插头（DIN VDE V 0628-1）并由电工安装插座，则最高2,000 Wp。德国消费者中心针对不超过800 W的馈入指向修订版VDE-AR-N 4105的表格F.1.2，同时指出并非所有电网运营商都已接受，且在2027年3月1日前可继续使用旧版本。
+- **法院已对某储能产品的经销商作出裁决。** 据报道，2026年5月，波鸿和奥斯纳布吕克地方法院禁止经销商销售一款阳台储能产品，该产品在没有线路过载保护的情况下把超过960 W的光伏功率接到家用插座。案件由拥有自有技术的市场参与者Indielux提起；关于裁决是否已终局，各方说法不一，我们没有阅读裁决书。请不要超出产品认证的限值，如有疑问请咨询电工。
+- **房东：** 根据《德国民法典》第554条，除非对房东而言无法合理接受，租户可以要求获准安装插拔式光伏设备。2026年11月25日，联邦最高法院（VIII ZR 248/25）裁定，住房合作社不能仅因外观改变就要求拆除阳台组件；仍须取得许可，且该案涉及的是组件而非电池。drweb.de在2026年7月17日的报道援引inside digital，称Vonovia的技术指南以防火为由禁止在阳台系统上安装电池储能，并称Vonovia确认该文件属实；Deutsche Umwelthilfe和Verbraucherzentrale NRW认为一刀切的禁令有问题。该报道还称，Vonovia同时提到保险
+- **曾有一款低价加装电池促销。** Lidl于2026年5月21日至27日在德国销售TRONIC 2.24 kWh（磷酸铁锂）加装电池，常规价399欧元，使用Lidl Plus应用为299欧元。它不带内置逆变器，因此是对现有阳台系统的扩展；促销很可能已结束，请查看当前价格。
+- **常见价格（ADAC，2026年12月2日）：** 约1至3 kWh的单独储能约为300至1,000欧元。不带逆变器的直流扩展装置（0.96至2.24 kWh）约300至750欧元，紧凑型一体机（1.024至2.7 kWh）约350至1,000欧元，交流扩展装置（1.6至2.4 kWh）约450至750欧元；交流储能通常还需要约70至100欧元的智能电表或读表器。在ADAC引用的HTW柏林对880 W系统的测算中，单人家庭不带储能约4年回本、带储能约5年，三人家庭分别约3年和4年。带排名的选购指南请参阅[最佳阳台光伏电池](/zh/balcony-solar/best-balcony-sol
+- **新产品附带的是厂商宣称，而非独立测试。** WattCycle在2026年6月22日一篇关于Intersolar Europe 2026的博客文章中介绍了一款阳台储能系统，容量最高10,240 Wh，有2.5 kW或5 kW双向功率版本（厂商宣称）。文章未给出欧盟价格或上市时间。文章称其为交流耦合；请勿认为它在德国属于插拔式设备（上限800 VA）。
+- **电池正在普及，但这并不意味着必须安装，也不意味着每个家庭都划算。** 个人决策仍取决于[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)中的测试：电池让您少购买的电网电力，价值是否超过新增成本？在净计量终止的地方，例如荷兰自2027年1月1日起，购电价与上网价之间的差距会扩大；参见[荷兰净计量政策2027年终止](/zh/balcony-solar/net-metering-rollback-balcony-solar-2027)。
+- [DKE — DIN VDE V 0126-95常见问题](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 标准机构：该标准不涵盖带储能的插拔式设备；800 VA与960 W上限；DKE/K 373规划储能部分
+- [Verbraucherzentrale — 插拔式光伏的法律与标准](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 消费者信息（更新于2026年10月21日）：储能登记、MaStR、表格F.1.2及电网运营商规则
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026年12月18日会议的官方摘要：法律通过与生效时间（德语）
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — EEG 2027委员会文本：插拔式光伏定义与上网规则（德语PDF）
+- [§ 8 EEG — gesetze-im-internet.de](https://www.gesetze-im-internet.de/eeg_2014/__8.html) — 关于无需额外通知即可接入插拔式设备的现行法律（德语）
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 价格区间、MaStR登记、容量选择和回本示例（2026年12月2日，德语）
+- [homeandsmart — Lidl TRONIC 2.24 kWh电池](https://www.homeandsmart.de/billig-tricks-beim-lidl-speicher-0032-369875) — 促销日期、399欧元/299欧元价格、不带内置逆变器
+- [WattCycle — Intersolar Europe 2026博客文章](https://www.wattcycle.com/blogs/news/what-is-wattcycle-taking-to-intersolar-europe-2026) — 厂商宣称：最高10,240 Wh，2.5 kW或5 kW（英语）
+- [Lorenz et al. — Energy Policy 209（2026），文章114952](https://doi.org/10.1016/j.enpol.2025.114952) — 448户家庭的模拟研究：动态电价与住宅光伏电池系统的收益
+- [solarserver — 阳台储能相关裁决](https://www.solarserver.de/2026/06/22/landgerichte-verbieten-verkauf-normwidriger-balkonkraftwerk-speicher/) — 关于波鸿和奥斯纳布吕克地方法院裁决的报道（2026年6月22日，德语）
+- [t-online — 关于一款阳台储能产品的法院裁决](https://www.t-online.de/heim-garten/aktuelles/id_101306760/solarspeicher-foxess-avocado-22-gerichte-stoppen-verkauf-wegen-brandgefahr.html) — 关于两家法院及上诉状态的报道（2026年6月22日，德语）
+- [balkon-kraft-werke.de — 法院裁决了什么](https://balkon-kraft-werke.de/ratgeber/balkonspeicher-verbot-urteil-2026/) — 将两项裁决描述为针对经销商的临时禁令的文章（德语）
+- [§ 554 BGB — gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — 租户请求许可安装插拔式设备的权利（德语）
+- [beck-aktuell — BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — 关于2026年11月25日阳台组件判决的报道（德语）
+- [drweb.de — Vonovia与阳台光伏储能](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — 关于Vonovia禁止储能的指南及其有争议的法律评估的报道
+- 不必。没有任何规定要求安装。电池对您的家庭是否划算，取决于它能让您少买多少电网电力以及它的成本；测试方法见“阳台光伏需要电池吗？”。
+- 在Marktstammdatenregister中登记光伏系统和电池（ADAC称应分别登记，须在一个月内完成）。根据EEG第8条第5a款，在遵守并网规则的前提下，位于取电点之后、归入无偿上网且不超过2 kW和800 VA的设备无需向电网运营商额外通知；2027年之前是否也涵盖您的电池尚不明确。各方指引不一：德国消费者中心（2026年10月21日，法律通过前）要求向电网运营商申报储能，而ADAC（2026年12月2日）称无需再单独申报，主要针对直流储能。带独立逆变器的交流储能不属于新的设备定义。在您的电网运营商另行确认之前，请向其申报储能。
+- 据ADAC（2026年12月2日），约1至3 kWh的单独储能约为300至1,000欧元。对于含2至4块组件和储能的完整套装，ADAC文章的正文给出600至1,600欧元，而该文文首摘要写的是700至1,700欧元。价格变动频繁，在ADAC的示例测算中，储能会使回本期延长约一年。
+- 它把同一逆变器之后的电池纳入插拔式光伏设备的定义，并且对不超过2 kW和800 VA的新插拔式设备不提供固定上网电价。它于2026年12月18日通过联邦参议院，在签署并公布后，大部分内容于2027年1月1日生效。它并不替代技术标准。
+- 我们没有找到可靠的2027年硬件价格预测。法律改变的是收益端：新的插拔式设备没有固定上网电价，50%的馈入限幅也不适用于它们。购买前请查看当前价格。
+- 我们读到的EEG定义没有设定kWh上限；其门槛针对光伏功率（2 kW）和逆变器输出（800 VA）。在容量选择上，ADAC引用HTW柏林的经验法则：每kWp组件的可用容量最多1.5 kWh，两块组件约为1至1.5 kWh。同时请查看产品的安全文件。
+- 据WattCycle 2026年6月22日的博客文章，这是一款阳台储能系统，容量最高10,240 Wh，有2.5 kW或5 kW双向功率版本。这些是厂商宣称，文章未给出欧盟价格或上市时间。
+- 并非当然可以禁止，但仍有未决问题。《德国民法典》第554条赋予租户请求许可安装插拔式光伏设备的权利，除非对房东而言无法合理接受；联邦最高法院2026年11月25日的判决涉及组件，而非电池。drweb.de在2026年7月17日的报道援引inside digital，称Vonovia的技术指南以防火为由禁止在阳台系统上安装电池储能，并称Vonovia确认该文件属实；Deutsche Umwelthilfe和Verbraucherzentrale NRW认为一刀切的禁令有问题。该报道还称，Vonovia同时提到保险问题和保护建筑结构，并称该指南经过审核、符合法律。请以书面方式询问并寻求专业意见；这
+- [本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management-2027) — 为储存的电能做负荷转移的自动化
+
+## Removed or replaced lines (refresh of 18 December 2026)
+
+The reason belongs to the field; the nine language blocks are parallel, so the same field carries the same reason in each.
+
+### en
+
+- old line 15: "WattCycle 10 kWh balcony battery" -- Capacity updated to the figure in the manufacturer blog post now cited (10,240 Wh).
+- old line 19: "Balcony Solar Batteries 2027: Rules, Prices, Payoff" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 20: "Battery storage is a growing add-on for balcony solar in Germany and t" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 21: "The German plug-in standard excludes storage, registration rules are i" -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 34: "**Batteries are becoming a common add-on for balcony solar, but they a" -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 38: "It is becoming more common, but it is not required and not right for e" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 40: "DIN VDE V 0126-95 (published December 2025) covers plug-in solar devic" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 41: "The Verbraucherzentrale (page updated October 21, 2026) states that st" -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 42: "According to the Verbraucherzentrale, the revised VDE-AR-N 4105 provid" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 43: "A 2026 simulation study of 448 households found dynamic tariffs raised" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 50: "German Rules for Plug-In Storage Are Still Moving" -- Contents label now matches the new section heading.
+- old line 51: "Hardware: Falling Entry Prices and Manufacturer Claims" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 63: "The German product standard DIN VDE V 0126-95, published in December 2" -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 64: "The Verbraucherzentrale (page updated October 21, 2026) states that st" -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 65: "The EEG 2027 bill was adopted by the cabinet on July 29, 2026. Trade m" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 66: "Entry prices are falling. The ADAC (September 2026) puts storage alone" -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 68: "This page describes a market trend. It does not override the household" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 73: "German Rules for Plug-In Storage Are Still Moving" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 75: "**The German product standard DIN VDE V 0126-95 covers plug-in solar d" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 76: "**On registration, the Verbraucherzentrale (page updated October 21, 2" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 77: "**The rules are in motion, but not yet settled.** Trade media report t" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 78: "Landlord rules add another layer: A 17 July 2026 report by drweb.de, c" -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 83: "Hardware: Falling Entry Prices and Manufacturer Claims" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 85: "**Entry prices are falling.** Lidl sold a TRONIC 2.24 kWh LiFePO4 add-" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 86: "**Typical prices (ADAC, September 2026):** storage alone with 1.5 to 2" -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 87: "**New products come with manufacturer claims, not independent tests.**" -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 103: "**Batteries are spreading, but this does not mean one is required or t" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 122: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 123: "kleines kraftwerk — Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 124: "Retailer blog (not neutral): VDE-AR-N 4105:2026-03 and the earlier EEG" -- Description of the removed retailer-blog source.
+- old line 132: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 133: "WattCycle — Intersolar Europe 2026 press release (via Barchart)" -- Title of the replaced WattCycle source.
+- old line 134: "Manufacturer announcement: up to 10 kWh, 2.5 kW or 5 kW bidirectional " -- Description of the replaced WattCycle source.
+- old line 149: "Price ranges for storage, MaStR registration and payback examples" -- ADAC source description updated with sizing and page date.
+- old line 152: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 153: "Federal Ministry for Economic Affairs — EEG 2027 government bill" -- Title of the removed cabinet-draft source.
+- old line 154: "Cabinet draft of July 29, 2026 (German PDF); the storage definition is" -- Description of the removed cabinet-draft source.
+- old line 157: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 158: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 159: "Cabinet decision of July 29, 2026 and the Bundestag first reading and " -- Description of that removed source.
+- old line 169: "No. Batteries are becoming more common, but nothing requires one. Whet" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 181: "The Verbraucherzentrale (page updated October 21, 2026) states that st" -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 185: "According to the ADAC (September 2026), storage alone with 1.5 to 2 kW" -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 189: "Trade media report that the EEG 2027 bill, adopted by the cabinet on J" -- Superseded: said the bill is not law.
+- old line 193: "According to the manufacturer\'s June 20, 2026 press release, an all-i" -- Source and capacity updated to the manufacturer blog post.
+- old line 201: "This is contested. German tenant law gives tenants a claim to plug-in " -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 214: "[Local Smart Home Energy Management](/smart-home/local-smart-home-ener" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### ar
+
+- old line 223: "بطاريات الشرفة الشمسية 2027: القواعد والأسعار والجدوى" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 224: "يتزايد استخدام تخزين البطاريات كإضافة للطاقة الشمسية للشرفة في ألمانيا" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 225: "بطاريات الشرفة الشمسية 2027: المعيار الألماني للأجهزة القابلة للتوصيل " -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 238: "**أصبحت البطاريات إضافة شائعة للطاقة الشمسية في الشرفات، لكنها ليست إل" -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 242: "يزداد انتشاره، لكنه ليس إلزاميًا ولا يناسب كل أسرة. أصبحت بطاريات التو" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 244: "يغطي DIN VDE V 0126-95 (الصادر في ديسمبر 2025) الأجهزة الشمسية القابلة" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 245: "تذكر Verbraucherzentrale (الصفحة محدّثة في 21 أكتوبر 2026) أن التخزين " -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 246: "وفق Verbraucherzentrale، توفّر VDE-AR-N 4105 المنقّحة إجراءً مبسّطًا (" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 247: "وجدت دراسة محاكاة عام 2026 على 448 أسرة أن التعرفة الديناميكية رفعت صا" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 254: "القواعد الألمانية للمنظومات القابلة للتوصيل بالمقبس مع التخزين لا تزال" -- Contents label now matches the new section heading.
+- old line 255: "العتاد: انخفاض أسعار الدخول وادعاءات المصنّعين" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 267: "يغطي معيار المنتج الألماني DIN VDE V 0126-95، الصادر في ديسمبر 2025، ا" -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 268: "تذكر Verbraucherzentrale (الصفحة محدّثة في 21 أكتوبر 2026) أن التخزين " -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 269: "أقرّ مجلس الوزراء مشروع قانون EEG 2027 في 29 يوليو 2026. تفيد وسائل إع" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 270: "أسعار الدخول تنخفض. يقدّر ADAC (سبتمبر 2026) سعر التخزين وحده بسعة 1.5" -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 272: "تصف هذه الصفحة اتجاهًا في السوق ولا تحل محل اختبار الأسرة في «هل تحتاج" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 277: "القواعد الألمانية للمنظومات القابلة للتوصيل بالمقبس مع التخزين لا تزال" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 279: "**يغطي معيار المنتج الألماني DIN VDE V 0126-95 الأجهزة الشمسية القابلة" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 280: "**في ما يخص التسجيل، تذكر Verbraucherzentrale (الصفحة محدّثة في 21 أكت" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 281: "**القواعد في حالة تغيّر، لكنها لم تستقر بعد.** تفيد وسائل إعلام متخصصة" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 282: "وتضيف قواعد المؤجّرين طبقة أخرى: ذكر تقرير نشره drweb.de في 17 يوليو 2" -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 287: "العتاد: انخفاض أسعار الدخول وادعاءات المصنّعين" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 289: "**أسعار الدخول تنخفض.** باعت Lidl في ألمانيا، من 21 إلى 27 مايو 2026، " -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 290: "**الأسعار المعتادة (ADAC، سبتمبر 2026):** يكلّف التخزين وحده بسعة 1.5 " -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 291: "**تأتي المنتجات الجديدة بادعاءات المصنّعين لا باختبارات مستقلة.** في م" -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 307: "**تنتشر البطاريات، لكن هذا لا يعني أن واحدة منها إلزامية أو أنها تُجدي" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 326: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 327: "kleines kraftwerk — Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 328: "مدونة تاجر (غير محايدة): VDE-AR-N 4105:2026-03 ومسودة EEG 2027 السابقة" -- Description of the removed retailer-blog source.
+- old line 336: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 337: "WattCycle — بيان Intersolar Europe 2026 الصحفي (عبر Barchart)" -- Title of the replaced WattCycle source.
+- old line 338: "إعلان المصنّع: حتى 10 kWh وقدرة ثنائية الاتجاه 2.5 kW أو 5 kW" -- Description of the replaced WattCycle source.
+- old line 353: "نطاقات أسعار التخزين وتسجيل MaStR وأمثلة استرداد التكلفة" -- ADAC source description updated with sizing and page date.
+- old line 356: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 357: "وزارة الاقتصاد الاتحادية الألمانية — مشروع قانون EEG 2027" -- Title of the removed cabinet-draft source.
+- old line 358: "مشروع مجلس الوزراء بتاريخ 29 يوليو 2026 (ملف PDF بالألمانية)؛ وتعريف ا" -- Description of the removed cabinet-draft source.
+- old line 361: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 362: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 363: "قرار مجلس الوزراء في 29 يوليو 2026 والقراءة الأولى في البوندستاغ وجلسة" -- Description of that removed source.
+- old line 373: "لا. تزداد البطاريات شيوعًا لكن لا شيء يفرض واحدة. وتعتمد جدوى البطارية" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 385: "تذكر Verbraucherzentrale (الصفحة محدّثة في 21 أكتوبر 2026) أن التخزين " -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 389: "وفق ADAC (سبتمبر 2026)، يكلّف التخزين وحده بسعة 1.5 إلى 2 kWh نحو 300 " -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 393: "تفيد وسائل إعلام متخصصة بأن مشروع قانون EEG 2027 الذي أقرّه مجلس الوزر" -- Superseded: said the bill is not law.
+- old line 397: "وفق البيان الصحفي للمصنّع بتاريخ 20 يونيو 2026، هي نظام تخزين متكامل ل" -- Source and capacity updated to the manufacturer blog post.
+- old line 405: "هذا موضع خلاف. يمنح قانون الإيجار الألماني المستأجرين حقًا في الأجهزة " -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 418: "[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### de
+
+- old line 427: "Balkonkraftwerk-Speicher 2027: Regeln, Preise, Nutzen" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 428: "Batteriespeicher sind für Balkonkraftwerke in Deutschland und der EU e" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 429: "Batteriespeicher für Balkonkraftwerke: Die Norm schließt Speicher aus," -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 442: "**Batteriespeicher werden zum verbreiteten Zubehör für Balkonkraftwerk" -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 446: "Er wird häufiger, ist aber nicht vorgeschrieben und nicht für jeden Ha" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 448: "DIN VDE V 0126-95 (veröffentlicht im Dezember 2025) gilt für Steckerso" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 449: "Die Verbraucherzentrale gibt an (Stand 21. Oktober 2026), dass Speiche" -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 450: "Laut Verbraucherzentrale sieht die überarbeitete VDE-AR-N 4105 für Ein" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 451: "Eine Simulationsstudie von 2026 mit 448 Haushalten ermittelte, dass dy" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 458: "Die deutschen Regeln für Steckersolar mit Speicher sind noch im Fluss" -- Contents label now matches the new section heading.
+- old line 459: "Hardware: Sinkende Einstiegspreise und Herstellerangaben" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 471: "Die deutsche Produktnorm DIN VDE V 0126-95 vom Dezember 2025 gilt für " -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 472: "Die Verbraucherzentrale gibt an (Stand 21. Oktober 2026), dass Speiche" -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 473: "Der Entwurf zum EEG 2027 wurde am 29. Juli 2026 vom Kabinett beschloss" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 474: "Die Einstiegspreise sinken. Der ADAC (September 2026) beziffert Speich" -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 476: "Diese Seite beschreibt einen Markttrend. Sie ersetzt nicht den Haushal" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 481: "Die deutschen Regeln für Steckersolar mit Speicher sind noch im Fluss" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 483: "**Die deutsche Produktnorm DIN VDE V 0126-95 gilt für Steckersolargerä" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 484: "**Zur Anmeldung gibt die Verbraucherzentrale an (Stand 21. Oktober 202" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 485: "**Die Regeln sind in Bewegung, aber noch nicht abschließend.** Fachmed" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 486: "Hinzu kommen Vorgaben von Vermietern: Ein Bericht von drweb.de vom 17." -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 491: "Hardware: Sinkende Einstiegspreise und Herstellerangaben" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 493: "**Die Einstiegspreise sinken.** Lidl verkaufte vom 21. bis 27. Mai 202" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 494: "**Typische Preise (ADAC, September 2026):** Ein Speicher allein mit 1," -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 495: "**Neue Produkte kommen mit Herstellerangaben, nicht mit unabhängigen T" -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 511: "**Speicher verbreiten sich, das heißt aber nicht, dass einer vorgeschr" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 530: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 531: "kleines kraftwerk – Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 532: "Händler-Blog (nicht neutral): VDE-AR-N 4105:2026-03 und der frühere EE" -- Description of the removed retailer-blog source.
+- old line 540: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 541: "WattCycle – Pressemitteilung zur Intersolar Europe 2026 (via Barchart)" -- Title of the replaced WattCycle source.
+- old line 542: "Herstellerankündigung: bis zu 10 kWh, 2,5 kW oder 5 kW bidirektionale " -- Description of the replaced WattCycle source.
+- old line 557: "Preisspannen für Speicher, MaStR-Anmeldung und Amortisationsbeispiele" -- ADAC source description updated with sizing and page date.
+- old line 560: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 561: "Bundesministerium für Wirtschaft und Energie – Gesetzentwurf EEG 2027" -- Title of the removed cabinet-draft source.
+- old line 562: "Kabinettsentwurf vom 29. Juli 2026 (PDF); die Speicherdefinition nach " -- Description of the removed cabinet-draft source.
+- old line 565: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 566: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 567: "Kabinettsbeschluss vom 29. Juli 2026 sowie erste Lesung im Bundestag u" -- Description of that removed source.
+- old line 577: "Nein. Speicher werden häufiger, aber nichts schreibt einen vor. Ob sic" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 589: "Die Verbraucherzentrale gibt an (Stand 21. Oktober 2026), dass Speiche" -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 593: "Laut ADAC (September 2026) kostet ein Speicher allein mit 1,5 bis 2 kW" -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 597: "Fachmedien berichten, dass der vom Kabinett am 29. Juli 2026 beschloss" -- Superseded: said the bill is not law.
+- old line 601: "Laut Pressemitteilung des Herstellers vom 20. Juni 2026 ein Balkon-Spe" -- Source and capacity updated to the manufacturer blog post.
+- old line 609: "Das ist umstritten. Das deutsche Mietrecht gibt Mietern einen Anspruch" -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 622: "[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-h" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### es
+
+- old line 631: "Baterías solar de balcón 2027: reglas, precios, utilidad" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 632: "El almacenamiento en batería es un complemento cada vez más habitual d" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 633: "La norma plug-in alemana excluye el almacenamiento, el registro cambia" -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 646: "**Las baterías se están volviendo un complemento habitual del solar de" -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 650: "Se está volviendo más común, pero no es obligatorio ni adecuado para t" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 652: "La DIN VDE V 0126-95 (publicada en diciembre de 2025) cubre los dispos" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 653: "La Verbraucherzentrale indica (página actualizada el 21 de octubre de " -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 654: "Según la Verbraucherzentrale, la VDE-AR-N 4105 revisada prevé un proce" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 655: "Un estudio de simulación de 2026 con 448 hogares halló que las tarifas" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 662: "Las reglas alemanas para el plug-in con almacenamiento siguen cambiand" -- Contents label now matches the new section heading.
+- old line 663: "Hardware: precios de entrada a la baja y afirmaciones de los fabricant" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 675: "La norma de producto alemana DIN VDE V 0126-95, publicada en diciembre" -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 676: "La Verbraucherzentrale indica (página actualizada el 21 de octubre de " -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 677: "El proyecto de EEG 2027 fue aprobado por el gabinete el 29 de julio de" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 678: "Los precios de entrada bajan. El ADAC (septiembre de 2026) sitúa el al" -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 680: "Esta página describe una tendencia del mercado. No sustituye la prueba" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 685: "Las reglas alemanas para el plug-in con almacenamiento siguen cambiand" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 687: "**La norma de producto alemana DIN VDE V 0126-95 cubre los dispositivo" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 688: "**Sobre el registro, la Verbraucherzentrale indica (página actualizada" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 689: "**Las normas están en movimiento, pero aún no son definitivas.** Los m" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 690: "Las normas de los arrendadores añaden otra capa: un informe de drweb.d" -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 695: "Hardware: precios de entrada a la baja y afirmaciones de los fabricant" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 697: "**Los precios de entrada bajan.** Lidl vendió en Alemania del 21 al 27" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 698: "**Precios habituales (ADAC, septiembre de 2026):** un almacenamiento s" -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 699: "**Los productos nuevos llegan con afirmaciones de los fabricantes, no " -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 715: "**Las baterías se extienden, pero eso no significa que una sea obligat" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 734: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 735: "kleines kraftwerk – Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 736: "Blog de un minorista (no neutral): VDE-AR-N 4105:2026-03 y el borrador" -- Description of the removed retailer-blog source.
+- old line 744: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 745: "WattCycle – nota de prensa de Intersolar Europe 2026 (vía Barchart)" -- Title of the replaced WattCycle source.
+- old line 746: "Anuncio del fabricante: hasta 10 kWh, potencia bidireccional de 2,5 kW" -- Description of the replaced WattCycle source.
+- old line 761: "Rangos de precios del almacenamiento, registro en el MaStR y ejemplos " -- ADAC source description updated with sizing and page date.
+- old line 764: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 765: "Ministerio Federal de Economía — proyecto de ley EEG 2027" -- Title of the removed cabinet-draft source.
+- old line 766: "Proyecto del gabinete del 29 de julio de 2026 (PDF en alemán); la defi" -- Description of the removed cabinet-draft source.
+- old line 769: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 770: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 771: "Decisión del gabinete del 29 de julio de 2026, primera lectura en el B" -- Description of that removed source.
+- old line 781: "No. Las baterías se están volviendo más comunes, pero nada obliga a in" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 793: "La Verbraucherzentrale indica (página actualizada el 21 de octubre de " -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 797: "Según el ADAC (septiembre de 2026), un almacenamiento solo de 1,5 a 2 " -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 800: "¿Qué cambia el EEG 2027 para las baterías de balcón?" -- Grammar: the article before EEG corrected to the feminine form.
+- old line 801: "Los medios especializados informan de que el proyecto de EEG 2027, apr" -- Superseded: said the bill is not law.
+- old line 805: "Según la nota de prensa del fabricante del 20 de junio de 2026, un sis" -- Source and capacity updated to the manufacturer blog post.
+- old line 813: "Es un tema discutido. El derecho de arrendamientos alemán da a los inq" -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 826: "[Gestión local de energía en el hogar inteligente](/es/smart-home/loca" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### fr
+
+- old line 835: "Batteries solaire de balcon 2027 : règles, prix, intérêt" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 836: "Le stockage par batterie est un complément de plus en plus courant pou" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 837: "La norme plug-in allemande exclut le stockage, les règles d\'enregistr" -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 850: "**Les batteries deviennent un complément courant du solaire de balcon," -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 854: "Il se répand, mais il n\'est pas obligatoire ni adapté à tous les foye" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 856: "La DIN VDE V 0126-95 (publiée en décembre 2025) couvre les appareils s" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 857: "La Verbraucherzentrale indique (page mise à jour le 21 octobre 2026) q" -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 858: "Selon la Verbraucherzentrale, la VDE-AR-N 4105 révisée prévoit une pro" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 859: "Une étude de simulation de 2026 portant sur 448 foyers a trouvé que le" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 866: "Les règles allemandes pour le plug-in avec stockage évoluent encore" -- Contents label now matches the new section heading.
+- old line 867: "Matériel : baisse des prix d\'entrée et déclarations des fabricants" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 879: "La norme produit allemande DIN VDE V 0126-95, publiée en décembre 2025" -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 880: "La Verbraucherzentrale indique (page mise à jour le 21 octobre 2026) q" -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 881: "Le projet de loi EEG 2027 a été adopté par le cabinet le 29 juillet 20" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 882: "Les prix d\'entrée baissent. L\'ADAC (septembre 2026) situe le stockag" -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 884: "Cette page décrit une tendance du marché. Elle ne remplace pas le test" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 889: "Les règles allemandes pour le plug-in avec stockage évoluent encore" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 891: "**La norme produit allemande DIN VDE V 0126-95 couvre les appareils so" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 892: "**Concernant la déclaration, la Verbraucherzentrale indique (page mise" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 893: "**Les règles bougent, mais ne sont pas encore définitives.** La presse" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 894: "Les règles des bailleurs ajoutent une couche : un article de drweb.de " -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 899: "Matériel : baisse des prix d\'entrée et déclarations des fabricants" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 901: "**Les prix d\'entrée baissent.** Lidl a vendu en Allemagne du 21 au 27" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 902: "**Prix courants (ADAC, septembre 2026) :** un stockage seul de 1,5 à 2" -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 903: "**Les nouveaux produits s\'accompagnent d\'affirmations de fabricants," -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 919: "**Les batteries se répandent, mais cela ne signifie pas qu\'une batter" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 938: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 939: "kleines kraftwerk – Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 940: "Blog de revendeur (non neutre) : VDE-AR-N 4105:2026-03 et l\'avant-pro" -- Description of the removed retailer-blog source.
+- old line 948: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 949: "WattCycle – communiqué Intersolar Europe 2026 (via Barchart)" -- Title of the replaced WattCycle source.
+- old line 950: "Annonce du fabricant : jusqu\'à 10 kWh, puissance bidirectionnelle de " -- Description of the replaced WattCycle source.
+- old line 965: "Fourchettes de prix du stockage, déclaration au MaStR et exemples d\'a" -- ADAC source description updated with sizing and page date.
+- old line 968: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 969: "Ministère fédéral de l\'Économie — projet de loi EEG 2027" -- Title of the removed cabinet-draft source.
+- old line 970: "Projet du cabinet du 29 juillet 2026 (PDF en allemand) ; la définition" -- Description of the removed cabinet-draft source.
+- old line 973: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 974: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 975: "Décision du cabinet du 29 juillet 2026, première lecture au Bundestag " -- Description of that removed source.
+- old line 985: "Non. Les batteries se répandent, mais rien n\'en impose une. L\'intérê" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 997: "La Verbraucherzentrale indique (page mise à jour le 21 octobre 2026) q" -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 1001: "Selon l\'ADAC (septembre 2026), un stockage seul de 1,5 à 2 kWh coûte " -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 1005: "La presse spécialisée rapporte que le projet de loi EEG 2027, adopté p" -- Superseded: said the bill is not law.
+- old line 1009: "Selon le communiqué du fabricant du 20 juin 2026, un système de stocka" -- Source and capacity updated to the manufacturer blog post.
+- old line 1017: "C\'est contesté. Le droit locatif allemand donne aux locataires un dro" -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 1030: "[Gestion énergétique locale de la maison connectée](/fr/smart-home/loc" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### ja
+
+- old line 1039: "バルコニーソーラー蓄電池2027：規則・価格・採算" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 1040: "蓄電池は、ドイツやEUのバルコニーソーラーで増えつつあるオプションですが、必須ではなく、すべての世帯に向くわけでもありません。蓄電池付きプラ" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 1041: "バルコニーソーラー蓄電池2027：ドイツのプラグイン規格は蓄電池を対象外とし、登録ルールは流動的で、価格は下落中。確認済みの事実と採算の条件" -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 1049: "**バッテリーはバルコニーソーラーの追加機器として一般的になりつつありますが、必須ではなく、蓄電池付きプラグイン式システムに関するドイツの規" -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 1053: "普及は進んでいますが、必須ではなく、すべての世帯に向くわけでもありません。増設用バッテリーは安くなっています。ただし、ドイツの製品規格DIN" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 1055: "DIN VDE V 0126-95（2025年12月公表）は蓄電池なしのプラグイン式ソーラー機器が対象。蓄電池付き機器向けの部分は、DKE/" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 1056: "消費者センター（2026年10月21日更新のページ）によると、蓄電池は現在、MaStRへの登録に加えて系統事業者への届出が必要で、簡易登録の" -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 1057: "消費者センターによると、改訂版VDE-AR-N 4105は800 Wまでの逆潮流について簡易手続き（様式F.1.2）を定めていますが、すべて" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 1058: "2026年の448世帯のシミュレーション研究では、動的料金により10 kWh蓄電池の純利益が12.7％増加。対象は屋根設置のPV蓄電池システ" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 1065: "蓄電池付きプラグイン式に関するドイツのルールは変化の途中" -- Contents label now matches the new section heading.
+- old line 1078: "2025年12月に公表されたドイツの製品規格DIN VDE V 0126-95は、蓄電池なしのプラグイン式ソーラー機器を対象とします。規格委" -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 1079: "消費者センター（2026年10月21日更新のページ）によると、蓄電池は現在、MaStRへの登録に加えて系統事業者への届出が必要です。改訂版V" -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 1080: "EEG 2027法案は2026年7月29日に閣議決定されました。専門メディアによると、同じインバーターの背後にある蓄電池はプラグイン機器の一" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 1081: "入門価格は下がっています。ADAC（2026年9月）は、1.5〜2 kWhの蓄電池単体をおよそ300〜1,000ユーロとしています。Watt" -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 1083: "このページは市場の動向を説明するものです。「バルコニーソーラーに蓄電池は必要？」の世帯向けテストに代わるものではありません。蓄電池が元を取れ" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 1088: "蓄電池付きプラグイン式に関するドイツのルールは変化の途中" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 1090: "**ドイツの製品規格DIN VDE V 0126-95は、蓄電池なしのプラグイン式ソーラー機器を対象としています。** 規格団体DKEはFA" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 1091: "**登録について、消費者センターは（2026年10月21日更新のページで）、蓄電池は現在、Marktstammdatenregister（M" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 1092: "**規則は動いていますが、まだ確定していません。** 専門メディアによると、閣議は2026年7月29日にEEG 2027法案を決定し、同じイ" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 1093: "賃貸の場合は、貸主のルールも加わります。drweb.deの2026年7月17日付の報道は、inside digitalを引用して、Vonov" -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 1100: "**入門価格は下がっています。** Lidlはドイツで2026年5月21〜27日に、TRONICの2.24 kWh増設用バッテリー（LiFe" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 1101: "**一般的な価格（ADAC、2026年9月）：** 1.5〜2 kWhの蓄電池単体はおよそ300〜1,000ユーロです。インバーター非内蔵の" -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 1102: "**新製品に付いてくるのは、独立した試験ではなくメーカーの主張です。** WattCycleはミュンヘンのIntersolar Europe" -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 1118: "**蓄電池は広がっていますが、必須であるとも、すべての世帯で元が取れるとも言っていません。** 個別の判断は、引き続き[バルコニーソーラーに" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 1137: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 1138: "kleines kraftwerk — Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 1139: "販売店ブログ（中立ではありません）：VDE-AR-N 4105:2026-03と、2026年7月18日の以前のEEG 2027作業草案" -- Description of the removed retailer-blog source.
+- old line 1147: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 1148: "WattCycle — Intersolar Europe 2026プレスリリース（Barchart経由）" -- Title of the replaced WattCycle source.
+- old line 1149: "メーカー発表：最大10 kWh、双方向出力2.5 kWまたは5 kW" -- Description of the replaced WattCycle source.
+- old line 1167: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 1168: "連邦経済エネルギー省 — EEG 2027政府法案" -- Title of the removed cabinet-draft source.
+- old line 1169: "2026年7月29日の閣議決定案（ドイツ語PDF）。蓄電池の定義は専門メディアの報道による" -- Description of the removed cabinet-draft source.
+- old line 1172: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 1173: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 1174: "2026年7月29日の閣議決定、連邦議会の第一読会と専門家公聴会（2026年10月16日付のページ）" -- Description of that removed source.
+- old line 1184: "いいえ。蓄電池は増えていますが、設置を義務づけるものはありません。蓄電池が自分の世帯で元を取れるかは、購入価格と売電対価の差で決まります。判" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 1196: "消費者センター（2026年10月21日更新のページ）によると、蓄電池は現在、MaStRへの登録に加えて系統事業者への届出が必要で、簡易登録の" -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 1200: "ADAC（2026年9月）によると、1.5〜2 kWhの蓄電池単体はおよそ300〜1,000ユーロです。エントリーモデルは約300〜400ユ" -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 1204: "専門メディアによると、2026年7月29日に閣議決定されたEEG 2027法案は、同じインバーターの背後にある蓄電池をプラグイン機器の一部と" -- Superseded: said the bill is not law.
+- old line 1208: "メーカーの2026年6月20日のプレスリリースによると、最大10 kWh、双方向出力2.5 kWまたは5 kWのオールインワン型バルコニー蓄" -- Source and capacity updated to the manufacturer blog post.
+- old line 1216: "争いがあります。ドイツの賃貸法は借主にプラグイン式ソーラー機器を求める権利を認めています（BGB第554条）が、それが蓄電池を含むかどうかは" -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 1229: "[スマートホームのローカルエネルギー管理](/ja/smart-home/local-smart-home-energy-managemen" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### ko
+
+- old line 1238: "발코니 태양광 배터리 2027: 규정·가격·수익성" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 1239: "배터리 저장장치는 독일과 EU의 발코니 태양광에서 점점 늘어나는 추가 옵션이지만, 필수가 아니며 모든 가구에 맞는 것도 아닙니" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 1240: "발코니 태양광 배터리 2027: 독일 플러그인 표준은 저장장치를 제외하고, 등록 규정은 변동 중이며 가격은 하락합니다. 확인된" -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 1248: "**배터리는 발코니 태양광의 일반적인 추가 장비가 되어 가고 있지만 필수는 아니며, 저장장치가 있는 플러그인 시스템에 대한 독" -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 1252: "점점 흔해지고 있지만 필수는 아니며 모든 가구에 맞는 것도 아닙니다. 추가용 배터리는 저렴해지고 있습니다. 그러나 독일 제품 " -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 1254: "DIN VDE V 0126-95(2025년 12월 발표)는 저장장치가 없는 플러그인 태양광 장치를 다루며, 저장장치 포함 장치" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 1255: "독일 소비자센터(2026년 10월 21일 갱신된 페이지)에 따르면 저장장치는 현재 MaStR 등록과 별도로 계통 운영사에도 신" -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 1256: "독일 소비자센터에 따르면 개정된 VDE-AR-N 4105는 800 W까지의 계통 공급에 간소화 절차(양식 F.1.2)를 두고 " -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 1257: "2026년 448가구 시뮬레이션 연구에서 동적 요금제가 10 kWh 배터리의 순이익을 12.7% 높였습니다. 지붕형 PV-배터" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 1264: "저장장치가 포함된 플러그인 시스템에 대한 독일 규정은 아직 변동 중입니다" -- Contents label now matches the new section heading.
+- old line 1277: "2025년 12월에 발표된 독일 제품 표준 DIN VDE V 0126-95는 저장장치가 없는 플러그인 태양광 장치를 다룹니다." -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 1278: "독일 소비자센터(2026년 10월 21일 갱신된 페이지)에 따르면 저장장치는 현재 MaStR 등록과 별도로 계통 운영사에도 신" -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 1279: "EEG 2027 법안은 2026년 7월 29일 내각에서 의결되었습니다. 전문 매체는 같은 인버터 뒤의 저장장치는 플러그인 장치" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 1280: "입문용 가격은 내려가고 있습니다. ADAC(2026년 9월)는 1.5~2 kWh 저장장치 단품을 대략 300~1,000유로로 " -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 1282: "이 글은 시장 동향을 설명합니다. 「발코니 태양광에 배터리가 필요할까요?」의 가구별 테스트를 대신하지 않습니다. 구매 가격과 " -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 1287: "저장장치가 포함된 플러그인 시스템에 대한 독일 규정은 아직 변동 중입니다" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 1289: "**독일 제품 표준 DIN VDE V 0126-95는 저장장치가 없는 플러그인 태양광 장치를 다룹니다.** 표준 기관 DKE는" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 1290: "**등록과 관련하여 독일 소비자센터는 (2026년 10월 21일 갱신된 페이지에서) 저장장치를 현재 Marktstammdate" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 1291: "**규정은 움직이고 있지만 아직 확정되지 않았습니다.** 전문 매체는 내각이 2026년 7월 29일 EEG 2027 법안을 의" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 1292: "임대인의 규정이 또 하나의 층을 더합니다. drweb.de의 2026년 7월 17일 보도는 inside digital을 인용하" -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 1299: "**입문용 가격은 내려가고 있습니다.** Lidl은 독일에서 2026년 5월 21~27일에 TRONIC 2.24 kWh 추가용" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 1300: "**일반적인 가격(ADAC, 2026년 9월):** 1.5~2 kWh 저장장치 단품은 약 300~1,000유로입니다. 인버터가" -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 1301: "**신제품에는 독립 시험이 아닌 제조사의 주장이 따라옵니다.** WattCycle은 뮌헨에서 열린 Intersolar Euro" -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 1317: "**배터리가 퍼지고 있다고 해서 필수라거나 모든 가구에서 이익이 된다는 뜻은 아닙니다.** 개별 결정은 여전히 [발코니 태양광" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 1336: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 1337: "kleines kraftwerk — Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 1338: "판매업체 블로그(중립적이지 않음): VDE-AR-N 4105:2026-03 및 2026년 7월 18일의 이전 EEG 2027 " -- Description of the removed retailer-blog source.
+- old line 1346: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 1347: "WattCycle — Intersolar Europe 2026 보도자료(Barchart 경유)" -- Title of the replaced WattCycle source.
+- old line 1348: "제조사 발표: 최대 10 kWh, 양방향 출력 2.5 kW 또는 5 kW" -- Description of the replaced WattCycle source.
+- old line 1363: "저장장치 가격대, MaStR 등록 및 투자 회수 예시" -- ADAC source description updated with sizing and page date.
+- old line 1366: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 1367: "독일 연방경제부 — EEG 2027 정부 법안" -- Title of the removed cabinet-draft source.
+- old line 1368: "2026년 7월 29일 내각 초안(독일어 PDF); 저장장치 정의는 전문 매체 보도에 따름" -- Description of the removed cabinet-draft source.
+- old line 1371: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 1372: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 1373: "2026년 7월 29일 내각 의결, 연방의회 제1독회와 전문가 청문회(2026년 10월 16일자 페이지)" -- Description of that removed source.
+- old line 1383: "아니요. 배터리가 늘고 있지만 설치를 요구하는 규정은 없습니다. 배터리가 우리 집에서 이익이 되는지는 구매 가격과 역송 보상의" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 1395: "독일 소비자센터(2026년 10월 21일 갱신된 페이지)에 따르면 저장장치는 현재 MaStR 등록과 별도로 계통 운영사에도 신" -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 1399: "ADAC(2026년 9월)에 따르면 1.5~2 kWh 저장장치 단품은 약 300~1,000유로입니다. 보급형은 약 300~40" -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 1403: "전문 매체에 따르면 2026년 7월 29일 내각이 의결한 EEG 2027 법안은 같은 인버터 뒤의 저장장치를 플러그인 장치의 " -- Superseded: said the bill is not law.
+- old line 1407: "제조사의 2026년 6월 20일 보도자료에 따르면 최대 10 kWh, 양방향 출력 2.5 kW 또는 5 kW의 올인원 발코니 " -- Source and capacity updated to the manufacturer blog post.
+- old line 1415: "논란이 있습니다. 독일 임대차법은 세입자에게 플러그인 태양광 장치를 요구할 권리를 인정하지만(BGB 제554조), 이것이 저장" -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 1428: "[스마트홈 로컬 에너지 관리](/ko/smart-home/local-smart-home-energy-management-202" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### pt
+
+- old line 1437: "Baterias solar de varanda 2027: regras, preços, retorno" -- SEO title rewritten around the passed law and the searched wording; old one did not mention the new rules.
+- old line 1438: "O armazenamento em bateria é um complemento cada vez mais comum da ene" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 1439: "Baterias de varanda em 2027: a norma plug-in alemã exclui armazenament" -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 1452: "**As baterias estão se tornando um complemento comum do solar de varan" -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 1456: "Está ficando mais comum, mas não é obrigatório nem adequado para todas" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 1458: "A DIN VDE V 0126-95 (publicada em dezembro de 2025) cobre dispositivos" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 1459: "A Verbraucherzentrale informa (página atualizada em 21 de outubro de 2" -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 1460: "Segundo a Verbraucherzentrale, a VDE-AR-N 4105 revisada prevê um proce" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 1461: "Um estudo de simulação de 2026 com 448 domicílios constatou que tarifa" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 1468: "As regras alemãs para plug-in com armazenamento ainda estão mudando" -- Contents label now matches the new section heading.
+- old line 1469: "Hardware: preços de entrada em queda e alegações dos fabricantes" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 1481: "A norma de produto alemã DIN VDE V 0126-95, publicada em dezembro de 2" -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 1482: "A Verbraucherzentrale informa (página atualizada em 21 de outubro de 2" -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 1483: "O projeto de lei EEG 2027 foi aprovado pelo gabinete em 29 de julho de" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 1484: "Os preços de entrada estão caindo. O ADAC (setembro de 2026) estima o " -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 1486: "Esta página descreve uma tendência de mercado. Ela não substitui o tes" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 1491: "As regras alemãs para plug-in com armazenamento ainda estão mudando" -- Section heading replaced to name what the EEG 2027 changes.
+- old line 1493: "**A norma de produto alemã DIN VDE V 0126-95 cobre dispositivos solare" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 1494: "**Sobre o registro, a Verbraucherzentrale informa (página atualizada e" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 1495: "**As regras estão em movimento, mas ainda não são definitivas.** A míd" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 1496: "As regras dos locadores acrescentam outra camada: uma reportagem do dr" -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 1501: "Hardware: preços de entrada em queda e alegações dos fabricantes" -- Label/heading no longer claims falling entry prices: that rested on a single Lidl promotion.
+- old line 1503: "**Os preços de entrada estão caindo.** A Lidl vendeu na Alemanha, de 2" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 1504: "**Preços típicos (ADAC, setembro de 2026):** o armazenamento isolado d" -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 1505: "**Produtos novos vêm com alegações dos fabricantes, não com testes ind" -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 1521: "**As baterias estão se espalhando, mas isso não significa que uma seja" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 1540: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 1541: "kleines kraftwerk – Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 1542: "Blog de varejista (não neutro): VDE-AR-N 4105:2026-03 e o rascunho ant" -- Description of the removed retailer-blog source.
+- old line 1550: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 1551: "WattCycle – comunicado da Intersolar Europe 2026 (via Barchart)" -- Title of the replaced WattCycle source.
+- old line 1552: "Anúncio do fabricante: até 10 kWh, potência bidirecional de 2,5 kW ou " -- Description of the replaced WattCycle source.
+- old line 1567: "Faixas de preço do armazenamento, registro no MaStR e exemplos de reto" -- ADAC source description updated with sizing and page date.
+- old line 1570: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 1571: "Ministério Federal da Economia — projeto de lei EEG 2027" -- Title of the removed cabinet-draft source.
+- old line 1572: "Projeto do gabinete de 29 de julho de 2026 (PDF em alemão); a definiçã" -- Description of the removed cabinet-draft source.
+- old line 1575: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 1576: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 1577: "Decisão do gabinete de 29 de julho de 2026, primeira leitura no Bundes" -- Description of that removed source.
+- old line 1587: "Não. As baterias estão ficando mais comuns, mas nada exige uma. Se uma" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 1599: "A Verbraucherzentrale informa (página atualizada em 21 de outubro de 2" -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 1603: "Segundo o ADAC (setembro de 2026), o armazenamento isolado de 1,5 a 2 " -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 1606: "O que o EEG 2027 muda para as baterias de varanda?" -- Grammar: the article before EEG corrected to the feminine form.
+- old line 1607: "A mídia especializada relata que o projeto de lei EEG 2027, aprovado p" -- Superseded: said the bill is not law.
+- old line 1611: "Segundo o comunicado do fabricante de 20 de junho de 2026, um sistema " -- Source and capacity updated to the manufacturer blog post.
+- old line 1619: "Isso é contestado. O direito de locação alemão dá aos inquilinos um di" -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 1632: "[Gestão local de energia na casa inteligente](/pt/smart-home/local-sma" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+### zh
+
+- old line 1642: "电池储能正成为德国和欧盟阳台光伏越来越常见的配件，但它既不是强制要求，也不适合每个家庭，而且德国针对带储能的插拔式系统的规则仍在制定中。本页" -- Outdated: said the German rules are still being written; the EEG 2027 has since passed the Bundesrat (18 Dec 2026).
+- old line 1643: "德国插拔式光伏标准不含储能，登记规则仍在变动，入门价格下降。梳理阳台电池哪些信息已核实、储能何时划算，以及电价套利研究的适用范围。" -- Outdated: meta said registration rules are in flux without the passed law.
+- old line 1651: "**电池正在成为阳台光伏的常见加装件，但并非必需，德国针对带储能的即插即用系统的规则也尚未定论。** 2025年12月发布的产品标准DIN " -- Outdated (cabinet draft "not law yet", page dates of October) and far over the 25-50 word lead rule.
+- old line 1655: "它正变得更常见，但并非强制要求，也不适合每个家庭。加装电池越来越便宜，但德国产品标准DIN VDE V 0126-95并不涵盖带储能的插拔式" -- Outdated: quick answer predates the passed law and its "export payment" framing ignores the missing feed-in tariff.
+- old line 1657: "DIN VDE V 0126-95（2025年12月发布）涵盖不带储能的插拔式光伏设备；委员会DKE/K 373才刚开始规划针对带储能设备的" -- Replaced by a bullet that keeps the storage exclusion and adds the 960 W household-plug limit.
+- old line 1658: "德国消费者中心（页面更新于2026年10月21日）表示，储能目前除在MaStR登记外，还须向电网运营商申报；简化登记尚不适用于储能" -- Replaced by the statutory facts; the October 21 registration guidance stays, with its date, in the storage section and FAQ.
+- old line 1659: "据德国消费者中心称，修订后的VDE-AR-N 4105为不超过800 W的馈入提供了简化流程（表格F.1.2），但并非所有电网运营商都已接受" -- VDE-AR-N 4105 / F.1.2 / 1 March 2027 detail moved into the technical-rules paragraph.
+- old line 1660: "2026年一项涵盖448户家庭的模拟研究发现，动态电价使10 kWh电池的净收益提高12.7%；该研究模拟的是屋顶光伏电池系统，而非插拔式套" -- Simulation-study bullet moved out of the quick answer; the finding stays unchanged in its own section and FAQ.
+- old line 1680: "2025年12月发布的德国产品标准DIN VDE V 0126-95涵盖不带储能的插拔式光伏设备。标准委员会DKE/K 373已开始规划针对" -- Takeaway replaced: now states the law passed and when it applies; the standard exclusion is kept in takeaway 3.
+- old line 1681: "德国消费者中心（页面更新于2026年10月21日）表示，储能目前除在MaStR登记外，还须向电网运营商申报。修订后的VDE-AR-N 410" -- Takeaway replaced: definition and feed-in rule first; report-to-operator advice kept in takeaway 3.
+- old line 1682: "EEG 2027法案草案已于2026年7月29日由内阁通过。专业媒体报道称，位于同一逆变器之后的储能将被视为即插即用设备的一部分，而带独立逆" -- Superseded: cabinet-draft status "Parliament has not passed it" is no longer true.
+- old line 1683: "入门价格正在下降。ADAC（2026年9月）给出的1.5至2 kWh单独储能价格约为300至1,000欧元。WattCycle为Inters" -- Price range and date replaced by the current ADAC page (2 December 2026); WattCycle figure updated.
+- old line 1685: "本页描述的是市场趋势，并不取代“阳台光伏需要电池吗？”中的家庭测试：只有当购电价与上网补偿之间省下的差距超过电池成本时，电池才划算。" -- Payoff condition compared with an export payment that new plug-in devices do not get; now avoided grid purchases versus battery cost.
+- old line 1692: "**德国产品标准DIN VDE V 0126-95涵盖不带储能的插拔式光伏设备。** 标准机构DKE在其常见问题中说明，该标准不涵盖带储能单" -- Rewritten into the technical-rules paragraph; exclusion, committee status, 800 VA and 960 W are all kept.
+- old line 1693: "**关于登记，德国消费者中心表示（页面更新于2026年10月21日），储能目前除在Marktstammdatenregister（MaStR" -- Rewritten into the registration paragraph (keeps the Verbraucherzentrale advice and the Solarpaket I rule for devices without storage, adds § 8(5a) EEG with its conditions and the ADAC view) and the technical-rules paragraph.
+- old line 1694: "**规则正在变化，但尚未定论。** 专业媒体报道称，内阁于2026年7月29日通过了EEG 2027法案草案，位于同一逆变器之后的储能将被视" -- Superseded: "rules not settled", cabinet draft, first reading and the retailer-blog caveat; the law passed and that blog is no longer cited.
+- old line 1695: "房东的规定又增加了一层：drweb.de在2026年7月17日的报道援引inside digital，称Vonovia的技术指南以防火为由禁" -- Drweb/Vonovia sentences kept; lead-in changed (§ 554 BGB, BGH judgment of 25 November 2026) and the company response from the same report added.
+- old line 1702: "**入门价格正在下降。** Lidl于2026年5月21日至27日在德国销售TRONIC 2.24 kWh（磷酸铁锂）加装电池，常规价399" -- Lead sentence claimed a falling price trend from one promotion; replaced by a statement that the promotion happened. Lidl facts unchanged.
+- old line 1703: "**常见价格（ADAC，2026年9月）：** 1.5至2 kWh的单独储能约为300至1,000欧元。不带内置逆变器的入门型号约从300至" -- ADAC tiers (Budget/mid/premium) and 1.5-2 kWh are no longer on the ADAC page; replaced with its current categories. Payback figures kept.
+- old line 1704: "**新产品附带的是厂商宣称，而非独立测试。** 在慕尼黑举行的Intersolar Europe 2026上，WattCycle发布了一款一" -- Source changed from a press release on an aggregator to the manufacturer blog; figures follow that post; "manufacturer claims" caveat kept.
+- old line 1720: "**电池正在普及，但这并不意味着必须安装，也不意味着每个家庭都划算。** 个人决策仍取决于[阳台光伏需要电池吗？](/zh/balcony-" -- Only the payoff question changed: it compared with an export payment that new plug-in devices do not get; now avoided grid purchases.
+- old line 1739: "https://kleineskraftwerk.de/blogs/magazin/kommen-endlich-erleichterung" -- Source removed: retailer blog on a superseded working draft.
+- old line 1740: "kleines kraftwerk — Kommen endlich Erleichterungen für Steckerspeicher" -- Title of the removed retailer-blog source.
+- old line 1741: "零售商博客（非中立）：VDE-AR-N 4105:2026-03及2026年7月18日的早期EEG 2027工作草案" -- Description of the removed retailer-blog source.
+- old line 1749: "https://www.barchart.com/story/news/2566448/wattcycle-at-intersolar-eu" -- Aggregator link replaced by the manufacturer page.
+- old line 1750: "WattCycle — Intersolar Europe 2026新闻稿（经Barchart）" -- Title of the replaced WattCycle source.
+- old line 1751: "厂商发布：最高10 kWh，双向功率2.5 kW或5 kW" -- Description of the replaced WattCycle source.
+- old line 1769: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/Ges" -- Source removed: 29 July cabinet draft, superseded by Drucksache 21/9691 and the Bundesrat record.
+- old line 1771: "2026年7月29日内阁草案（德语PDF）；储能的定义以专业媒体报道为准" -- Description of the removed cabinet-draft source.
+- old line 1774: "https://www.solaranlage-ratgeber.de/eeg-novelle-die-neuen-uebergangsre" -- Source removed: secondary page on the pending vote, superseded by the Bundesrat record.
+- old line 1775: "solaranlage-ratgeber.de — EEG-Novelle 2026: Was für PV-Anlagen ab 2027" -- Title of that removed source.
+- old line 1776: "2026年7月29日内阁决定、联邦议院一读及专家听证（页面日期2026年10月16日）" -- Description of that removed source.
+- old line 1786: "不必。电池越来越常见，但没有任何规定要求安装。电池对您的家庭是否划算，取决于购电价与上网补偿之间的差距；测试方法见“阳台光伏需要电池吗？”。" -- FAQ answer reworded: the value test is now avoided grid purchases, since new devices get no feed-in tariff.
+- old line 1798: "德国消费者中心（页面更新于2026年10月21日）表示，储能目前除在MaStR登记外，还须向电网运营商申报，简化登记尚不适用于储能。修订后的" -- FAQ answer updated with § 8(5a) EEG and its conditions; Verbraucherzentrale and ADAC guidance both stated, with advice to report until the operator says otherwise.
+- old line 1802: "据ADAC（2026年9月），1.5至2 kWh的单独储能约为300至1,000欧元：入门型号约300至400欧元，中端约450至750欧元" -- FAQ price figures replaced by the current ADAC page; its two differing set prices are both stated.
+- old line 1806: "专业媒体报道称，内阁于2026年7月29日通过的EEG 2027法案草案会把位于同一逆变器之后的储能视为即插即用设备的一部分，而带独立逆变器" -- Superseded: said the bill is not law.
+- old line 1810: "据厂商2026年6月20日的新闻稿，这是一款一体化阳台储能系统，容量最高10 kWh，双向功率2.5 kW或5 kW，在Intersolar" -- Source and capacity updated to the manufacturer blog post.
+- old line 1818: "这存在争议。德国租赁法赋予租户安装插拔式光伏设备的请求权（BGB第554条），但是否包括储能存在争论。drweb.de在2026年7月17日" -- FAQ answer updated with the BGH judgment (panels, not batteries); Vonovia sentences kept.
+- old line 1831: "[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management-2027) —" -- Removed the internal term "cross-cluster" from reader-facing text; link and description kept.
+
+## Copy-overlap hits reviewed
+
+- "und sofern vorhanden einem hinter demselben Wechselrichter betriebenen": wording of the statutory definition (Drucksache 21/9691), attributed in the text.

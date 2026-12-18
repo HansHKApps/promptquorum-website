@@ -903,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avaliação do Marker: conversor de PDF para Markdown com OCR e extração de tabelas',
     seoTitle: 'Avaliação Marker: conversor de PDF para Markdown com OCR',
     intro: `Marker é uma biblioteca Python e CLI de código aberto que converte PDF, DOCX, PPTX, XLSX, HTML, EPUB e imagens para Markdown, JSON e HTML. É desenvolvida pela Datalab, que também oferece uma API hospedada em [datalab.to](https://datalab.to). A versão atual é a v2.2.1 e a última atualização do projeto foi em ${formatDisplayDate('2026-12-17', 'pt')}. Esta avaliação se baseia no [repositório GitHub do Marker](https://github.com/datalab-to/marker) e em [datalab.to](https://datalab.to), consultados em ${formatDisplayDate('2026-12-18', 'pt')}; o PromptQuorum não o instalou nem executou.`,
-    metaDescription: 'Avaliação do Marker: conversor de PDF para Markdown com OCR e extração de tabelas. Código Apache-2.0; os pesos do modelo têm outra licença.',
+    metaDescription: 'Avaliação do Marker: conversor de PDF para Markdown com OCR e extração de tabelas. Código Apache-2.0; os pesos do modelo têm uma licença diferente.',
     twitterDescription: 'Marker: conversor open source PDF→Markdown com OCR. Código Apache-2.0; verifique a licença dos pesos do modelo antes do uso comercial.',
     audience: 'Desenvolvedores que constroem pipelines RAG e querem entender o que o Marker produz e como ele difere do Docling.',
     readTime: '6 min de leitura',
