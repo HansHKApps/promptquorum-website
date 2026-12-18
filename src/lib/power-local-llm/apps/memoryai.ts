@@ -19,6 +19,8 @@
 // 2026-10-25: the developer wrote that 1.0.60 is out on Google Play and in Apple's review. Verified on Google Play 2026-10-25: 'Updated on Oct 25, 2026', build 1.0.60, What's new = first download starts by itself on Wi-Fi, models grouped by device fit, network-cut downloads resume. App Store lookup still v1.0.56 (2026-10-22). His claim of Gemma 4 E2B as first model on iPhones from 6 GB is email-only and NOT used. founderReviewedDate unchanged (1.0.60 text not re-approved by him).
 // 2026-10-28: the developer wrote that 1.0.60 has been on the App Store since 2026-10-25. Verified via iTunes lookup: v1.0.60, currentVersionReleaseDate 2026-10-25, same release notes as Google Play. His claim of Gemma 4 E2B as the first model on iPhones from 6 GB is not in the store text and is NOT used; his speed-figure offer was declined (no speed content added).
 
+// 2026-12-18 refresh: Google Play build 1.0.89, 'Updated on Dec 16, 2026', 5K+ downloads; App Store v1.0.66 (2026-11-10, iTunes lookup); privacy policy updated 2026-12-04 (web search, computer connection, Firebase Cloud Messaging from 1.0.70, OneSignal in older versions incl. iOS 1.0.66); manual (Android 1.0.85) says Android dictation may work online.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -28,11 +30,11 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'local', // chat, documents, voice and memories run on-device; model downloads (Hugging Face), optional backup, analytics and crash reports use the network
   platforms: ['ios', 'android'], // App Store listing also shows Apple-silicon Mac ("not verified for macOS") and visionOS; no native desktop build
-  worksWith: ['Hugging Face', 'llama.cpp', 'LiteRT'], // GGUF import from Hugging Face; two engines per the listings: llama.cpp and Google's MediaPipe/LiteRT
+  worksWith: ['Hugging Face', 'llama.cpp', 'LiteRT', 'Ollama', 'LM Studio'], // Ollama / LM Studio: Android only, computer on the user's network (manual, 2026-12-18) // GGUF import from Hugging Face; two engines per the listings: llama.cpp and Google's MediaPipe/LiteRT
   engine: 'builtin',
   license: 'Closed source', // no source repository; github.com/alessandrofacchini/memoryai-feedback holds issues and a README only
   price: 'free', // free on both stores; listings and the developer say no ads, subscriptions or in-app purchases
-  hardware: { ramGb: 4, vramGb: null, cpuOnly: null, variesByModel: true }, // both listings: "works on devices with 4 GB+ RAM"; models are 0.3–4 GB downloads
+  hardware: { ramGb: 4, vramGb: null, cpuOnly: null, variesByModel: true }, // Google Play listing: "works on devices with 4 GB+ RAM", models 0.3–4 GB (App Store text gives neither)
   stars: null,
   addedDate: '2026-10-19',
   status: 'listed',
@@ -43,7 +45,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=com.ts.memoryai',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6758719586 (free, iOS 16.4+, 198.7 MB) and Google Play listing com.ts.memoryai (free, 1K+ downloads), re-read 2026-10-23',
+  installEvidence: 'App Store listing id6758719586 (free, iOS 16.4+, 200.4 MB) and Google Play listing com.ts.memoryai (free, 5K+ downloads), re-read 2026-12-18',
   tagline: {
     en: 'Free offline AI chat for iPhone and Android with document Q&A, editable Agent Memory, hands-free voice and a PIN-locked Kid Mode',
     de: 'Kostenloser Offline-KI-Chat für iPhone und Android mit Dokumentenfragen, editierbarem Agent Memory, Freisprech-Sprachmodus und PIN-geschütztem Kindermodus',
@@ -59,8 +61,8 @@ export const app: ToolRecord = {
   // voice = on-device voice input plus text-to-speech and a hands-free continuous mode; visionInput = "Image Understanding"
   // with Vision AI models; importModels = custom GGUF import from Hugging Face.
   compare: { offline: true, importModels: true, modelDownloads: true, visionInput: true, voice: true },
-  lastVerifiedDate: '2026-10-28',
-  lastUpstreamUpdate: '2026-10-25', // Google Play "Updated on Oct 25, 2026" (build 1.0.60); App Store v1.0.60 currentVersionReleaseDate 2026-10-25T21:30Z (iTunes lookup, release notes identical); read 2026-10-28
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-16', // Google Play "Updated on Dec 16, 2026" (build 1.0.89); App Store v1.0.66 is older (2026-11-10); read 2026-12-18
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ts.memoryai',
   founderReviewedDate: '2026-10-19', // Alessandro Facchini reviewed the draft and supplied technical corrections plus a maker note 2026-10-19; drives the amber Founder-reviewed banner + star
   founder: {
@@ -148,9 +150,9 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'memoryai-review',
   pqReview: {
-    date: '2026-10-28',
-    version: '1.0.60',
-    versionSourceUrl: 'https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586',
+    date: '2026-12-18',
+    version: '1.0.89', // Android; iPhone is 1.0.66
+    versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.ts.memoryai',
   },
-  verdict: 'Best for iPhone and Android users who want a free, account-less offline chat app with document Q&A, an editable on-device memory, hands-free voice and a PIN-locked Kid Mode; limited by being closed source and young (first release 30 March 2026, 1K+ Play downloads), by small 0.3–4 GB models, and by analytics and crash reports that still leave the phone (without chat content, per the developer).',
+  verdict: 'Best for iPhone and Android users who want a free, account-less offline chat app with document Q&A, an editable on-device memory, hands-free voice and a PIN-locked Kid Mode; limited by being closed source and young (first release 30 March 2026, 5K+ Play downloads), by small 0.3–4 GB models, and by analytics and crash reports that still leave the phone (without chat content, per the developer).',
 }
