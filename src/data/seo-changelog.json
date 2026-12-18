@@ -110785,5 +110785,59 @@
       "period": "28d"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4a058376-3851-4bd2-8e7c-f16ded0c36c7",
+    "slug": "/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "date": "2026-12-18T15:44:50.887Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "NPUs sind in neuen Windows-Laptop-Chips Standard, doch die PC-Auslieferungen sanken im 3. Quartal 2026 um 20 %, KI-PC-Ziele verschoben sich. Ollama listet keine NPU.",
+        "new": "NPUs sind in neuen Windows-Laptop-Chips Standard, doch die PC-Auslieferungen sanken im 3. Quartal 2026 um 20 % (Speicherpreise). Ollama listet keine NPU."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les NPU sont la norme dans les nouvelles puces de portables Windows, mais les livraisons de PC ont chuté de 20 % au 3e trimestre 2026. Ollama ne liste aucun NPU.",
+        "new": "Les NPU sont la norme dans les nouvelles puces de portables Windows, mais les livraisons de PC ont chuté de 20 % au T3 2026. Ollama ne liste aucun NPU."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "AI PCとNPU:予測と実際の結果 | Prompt Bites",
+        "new": "AI PCとNPU:予測と現実 | Prompt Bites"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "新款Windows笔记本芯片已普遍配备NPU,但内存涨价使2026年第三季度PC出货下降20%,Ollama仍未列出NPU支持。",
+        "new": "新款Windows笔记本芯片已普遍配备NPU,但内存涨价使2026年第三季度PC出货量同比下降20%,Ollama的硬件文档至今仍未列出任何NPU支持。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "PC con IA y NPU: previsiones frente a la realidad | Prompt Bites",
+        "new": "PC con IA y NPU: previsión y realidad | Prompt Bites"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Las NPU ya son estándar en los chips de portátiles con Windows, pero los envíos de PC cayeron un 20 % en el 3T 2026 por el precio de la memoria. Ollama no lista NPU.",
+        "new": "Las NPU ya son estándar en portátiles con Windows, pero los envíos de PC cayeron un 20 % en el 3T 2026 por la memoria cara. Ollama no lista NPU."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أجهزة الكمبيوتر الذكية وNPU: التوقعات مقابل الواقع | Prompt Bites",
+        "new": "الحواسيب الذكية وNPU: التوقع والواقع | Prompt Bites"
+      }
+    ],
+    "reason": "full refresh: IDC/Omdia December figures, Apple M6, llama.cpp NPU facts, attribution",
+    "queries": [
+      "ai pc trends 2027, wohin entwickeln sich ki-pcs"
+    ],
+    "baseline": {
+      "position": 5.53,
+      "impressions": 435,
+      "clicks": 1,
+      "ctr": 0.0022988505747126436,
+      "period": "28d"
+    },
+    "deployedAt": null
   }
 ]
