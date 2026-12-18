@@ -1329,3 +1329,210 @@ Base commit 070a684de. Line numbers refer to the old file. Reasons were assigned
 - [OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — GPT-6.3 Astra의 컨텍스트 및 출력 한도
 - [Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Gemini 4 Carbon의 컨텍스트 및 출력 한도
 - [Ollama. Context Length](https://docs.ollama.com/context-length) — 로컬 AI의 기본 컨텍스트 길이
+
+## Slide deck: removed or replaced lines (how-llms-actually-work-static.html)
+
+### legacy ?lang= link replaced by locale path (8)
+
+- `content: "https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=" attr(data-lang);`
+- `link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=de'`
+- `link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=fr'`
+- `link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=ja'`
+- `link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=zh'`
+- `const articleUrl = 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=' + lang;`
+- `const footerLink = '<p style="position: absolute; bottom: 16px; right: 16px; font-size: 11px; color: #999;"><a`
+- `backLink.href += '?lang=${lang}';`
+
+### unsupported or wrong tokenization figure (13)
+
+- `'<strong>No understanding or retrieval</strong> — they process token sequences and output probability distribu`
+- `{ 'Input text': '中文 (Chinese)', Tokens: 'subword units', 'Token count': '2–4 per model' }`
+- `'<strong>1 token ≈ 0.75 words</strong> in English (50% denser in Chinese/Japanese)',`
+- `{ Eingabetext: '中文 (Chinesisch)', Tokens: 'Unterword-Einheiten', 'Anzahl Tokens': '2–4 pro Modell' }`
+- `'<strong>1 Token ≈ 0,75 Wörter</strong> Englisch (50% dichter in Chinesisch/Japanisch)',`
+- `{ 'Texte d entree': '中文 (Chinois)', Tokens: 'unités de sous-mots', 'Nombre de tokens': '2–4 par modèle' }`
+- `'<strong>1 token ≈ 0,75 mots</strong> anglais (50% plus dense chinois/japonais)',`
+- `'<strong>理解または取得なし</strong> — トークンシーケンスを処理し、約50,000–100,000トークン上の確率分布を出力。',`
+- `{ '入力テキスト': '中文 (中国語)', 'トークン': 'サブワード単位', 'トークン数': 'モデルごと2–4' }`
+- `'<strong>1トークン≈0.75語</strong>英語（中国語/日本語50%密）',`
+- `'<strong>无理解或检索</strong> — 处理令牌序列，输出约50,000–100,000令牌概率分布。',`
+- `{ '输入文本': '中文 (汉语)', '令牌': '子词单位', '令牌数量': '每模型2–4' }`
+- `'<strong>1令牌≈0.75词</strong>英文（中文/日文密度高50%）',`
+
+### outdated model, context size or token example (45)
+
+- `{ 'Input text': '"GPT-5.5"', Tokens: '"G", "PT", "-", "4", "o"', 'Token count': '5' },`
+- `{ Model: 'GPT-5.5', 'Context window': '128k tokens', '~Word equiv.': '96k words', 'Doc limit': '~200 pages' },`
+- `{ Model: 'Claude Opus 4.8', 'Context window': '200k tokens', '~Word equiv.': '150k words', 'Doc limit': '~300 `
+- `{ Model: 'Gemini 3.1 Pro', 'Context window': '2M tokens', '~Word equiv.': '1.5M words', 'Doc limit': '~3000 pa`
+- `{ Model: 'LLaMA 3.1 70B', 'Context window': '128k tokens', '~Word equiv.': '96k words', 'Doc limit': '~200 pag`
+- `'<strong>Context window ≠ quality</strong> — 200k tokens doesn\'t mean equal attention to all 200k'`
+- `'<strong>Know context window limits</strong> — GPT-5.5 sees 128k tokens; old info gets forgotten'`
+- `{ q: 'What is a token?', a: 'The smallest unit an LLM processes. ~0.75 words in English, ~0.5 words in Chinese`
+- `'<strong>Context windows aren\'t memory</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M tokens',`
+- `{ Eingabetext: '"GPT-5.5"', Tokens: '"G", "PT", "-", "4", "o"', 'Anzahl Tokens': '5' },`
+- `{ Modell: 'GPT-5.5', Kontextfenster: '128k Tokens', 'Wortäquiv.': '96k Wörter', 'Doku-Limit': '~200 Seiten' },`
+- `{ Modell: 'Claude Opus 4.8', Kontextfenster: '200k Tokens', 'Wortäquiv.': '150k Wörter', 'Doku-Limit': '~300 S`
+- `{ Modell: 'Gemini 3.1 Pro', Kontextfenster: '2M Tokens', 'Wortäquiv.': '1,5M Wörter', 'Doku-Limit': '~3000 Sei`
+- `{ Modell: 'LLaMA 3.1 70B', Kontextfenster: '128k Tokens', 'Wortäquiv.': '96k Wörter', 'Doku-Limit': '~200 Seit`
+- `'<strong>Kontextfenster ≠ Qualität</strong> — 200k Tokens bedeutet nicht gleiche Aufmerksamkeit für alle'`
+- `'<strong>Kennen Sie Kontextfenster-Grenzen</strong> — GPT-5.5 sieht 128k Tokens; alte Info wird vergessen'`
+- `{ q: 'Was ist ein Token?', a: '~0,75 Wörter Englisch, ~0,5 Wörter Chinesisch/Japanisch. GPT-5.5 nutzt Byte Pai`
+- `'<strong>Kontextfenster sind keine Erinnerung</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M Tokens',`
+- `{ 'Texte d entree': '"GPT-5.5"', Tokens: '"G", "PT", "-", "4", "o"', 'Nombre de tokens': '5' },`
+- `{ Modele: 'GPT-5.5', 'Fenetre contexte': '128k tokens', 'Equiv. mots': '96k mots', 'Limite docs': '~200 pages'`
+- `{ Modele: 'Claude Opus 4.8', 'Fenetre contexte': '200k tokens', 'Equiv. mots': '150k mots', 'Limite docs': '~3`
+- `{ Modele: 'Gemini 3.1 Pro', 'Fenetre contexte': '2M tokens', 'Equiv. mots': '1,5M mots', 'Limite docs': '~3000`
+- `{ Modele: 'LLaMA 3.1 70B', 'Fenetre contexte': '128k tokens', 'Equiv. mots': '96k mots', 'Limite docs': '~200 `
+- `'<strong>Fenetre contexte ≠ qualité</strong> — 200k tokens ne signifie pas attention égale sur tous 200k'`
+- `'<strong>Connaissez limites contexte</strong> — GPT-5.5 voit 128k; info ancienne oubliée'`
+- `{ q: 'Qu\'est-ce qu\'un token?', a: '~0,75 mots anglais, ~0,5 mots chinois/japonais. GPT-5.5 utilise Byte Pair`
+- `'<strong>Fenetres contexte ne sont pas mémoire</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M tokens',`
+- `{ '入力テキスト': '"GPT-5.5"', 'トークン': '"G", "PT", "-", "4", "o"', 'トークン数': '5' },`
+- `{ 'モデル': 'GPT-5.5', 'コンテキスト': '128kトークン', '単語相当': '96k語', '文書制限': '~200ページ' },`
+- `{ 'モデル': 'Claude Opus 4.8', 'コンテキスト': '200kトークン', '単語相当': '150k語', '文書制限': '~300ページ' },`
+- `{ 'モデル': 'Gemini 3.1 Pro', 'コンテキスト': '2Mトークン', '単語相当': '1.5M語', '文書制限': '~3000ページ' },`
+- `{ 'モデル': 'LLaMA 3.1 70B', 'コンテキスト': '128kトークン', '単語相当': '96k語', '文書制限': '~200ページ' }`
+- `'<strong>コンテキストウィンドウ≠品質</strong> — 200kトークンは全200k均等注意を意味しない'`
+- `'<strong>コンテキストウィンドウ制限知る</strong> — GPT-5.5 128kみえる；古情報忘れ'`
+- `{ q: 'トークンとは?', a: '英語~0.75語、中国語/日本語~0.5語。GPT-5.5はByte Pair Encodingを使用。' },`
+- `'<strong>コンテキストウィンドウはメモリではない</strong> — GPT-5.5: 128k、Claude: 200k、Gemini: 2M',`
+- `{ '输入文本': '"GPT-5.5"', '令牌': '"G", "PT", "-", "4", "o"', '令牌数量': '5' },`
+- `{ '模型': 'GPT-5.5', '上下文': '128k令牌', '单词约当': '96k词', '文档限制': '~200页' },`
+- `{ '模型': 'Claude Opus 4.8', '上下文': '200k令牌', '单词约当': '150k词', '文档限制': '~300页' },`
+- `{ '模型': 'Gemini 3.1 Pro', '上下文': '2M令牌', '单词约当': '150万词', '文档限制': '~3000页' },`
+- `{ '模型': 'LLaMA 3.1 70B', '上下文': '128k令牌', '单词约当': '96k词', '文档限制': '~200页' }`
+- `'<strong>上下文窗口≠质量</strong> — 200k令牌不等于对所有200k等同注意'`
+- `'<strong>知道上下文窗口限制</strong> — GPT-5.5看128k；旧信息被遗忘'`
+- `{ q: '什么是令牌?', a: '英语约0.75个词，中文/日文约0.5个词。GPT-5.5使用字节对编码。' },`
+- `'<strong>上下文窗口非记忆</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M',`
+
+### unsupported mechanism claim about attention or position (19)
+
+- `'<strong>Multi-head attention</strong> — runs attention in parallel across 96+ heads, each learning different `
+- `'<strong>"Lost in the Middle" effect</strong> — transformer attention weighs context beginning/end more than m`
+- `{ q: 'Why does position in prompts matter?', a: 'Transformer attention weighs beginning and end tokens more he`
+- `'<strong>Position is critical</strong> — transformers weight start/end more than middle (lost in the middle)',`
+- `'<strong>Multi-Head Attention</strong> — läuft parallel über 96+ Köpfe, jeder lernt andere Muster (Syntax, Sem`
+- `'<strong>"Lost in the Middle"-Effekt</strong> — Transformer gewichtet Kontextanfang/Ende stärker als Mitte. Kr`
+- `{ q: 'Warum ist Position in Prompts wichtig?', a: 'Transformer gewichtet Anfang/Ende stärker als Mitte (lost i`
+- `'<strong>Position ist kritisch</strong> — Transformer gewichten Anfang/Ende mehr als Mitte',`
+- `'<strong>Attention multi-tête</strong> — exécute en parallèle sur 96+ têtes, chacune apprend des motifs différ`
+- `'<strong>Effet « lost in the middle »</strong> — l\'attention pèse début/fin plus que le milieu. Placez instru`
+- `{ q: 'Pourquoi position importante dans prompts?', a: 'Attention pèse début/fin plus lourd que milieu (lost in`
+- `'<strong>Position critique</strong> — transformers pèsent début/fin plus que milieu',`
+- `'<strong>マルチヘッド注意</strong> — 96+ヘッド並列実行、各々異なるパターン学習（構文、意味論、照応）。',`
+- `'<strong>「Lost in the Middle」効果</strong> — トランスフォーマー注意は開始/終了をより重くウェイト。重要な指示を最初と最後に。'`
+- `{ q: 'なぜプロンプト位置重要?', a: '注意は開始/終了をより重くウェイト（lost in middle）。重要指示開始/終了に。' }`
+- `'<strong>多头注意力</strong> — 并行运行96+头，各学不同模式（句法、语义、指代）。',`
+- `'<strong>"Lost in the Middle"效应</strong> — 注意力权重开始/结束比中间重。关键指令放开始和结尾。'`
+- `{ q: '为什么提示中位置重要?', a: '注意力权重开始/结尾比中间重（lost in middle）。关键指令放开始/结尾。' }`
+- `'<strong>位置关键</strong> — Transformer权重开始/结尾比中间',`
+
+### language, accent, number-format or wording error corrected (same statement kept) (65)
+
+- `'Pretraining: unsupervised next-token prediction on billions of tokens (web scale)',`
+- `h2: 'Inference Parameters',`
+- `body: 'Apply LLM architecture understanding to your prompts. Use PromptQuorum to test temperature, top-p, and `
+- `'<strong>Kein Verständnis oder Abruf</strong> — sie verarbeiten Tokensequenzen und geben Wahrscheinlichkeitsve`
+- `'Vortraining: unüberwachte Vorhersage des nächsten Tokens auf Milliarden von Tokens',`
+- `h2: 'Inferenzparameter',`
+- `columns: ['Parameter', 'Bereich', 'Wirkung', 'Empfohlen fur'],`
+- `{ Parameter: 'Temperatur', Bereich: '0,0–2,0', Wirkung: 'Schärft (niedrig) oder verflacht (hoch) Wahrscheinlic`
+- `{ Parameter: 'Top-p', Bereich: '0,0–1,0', Wirkung: 'Sampelt nur Tokens bis kumulatives p', 'Empfohlen fur': '0`
+- `{ Parameter: 'Top-k', Bereich: '1 bis Vokabel', Wirkung: 'Begrenzt Sampling auf k wahrscheinlichste', 'Empfohl`
+- `{ Parameter: 'Max Tokens', Bereich: '1 bis Limit', Wirkung: 'Harter Stopp für Ausgangslänge', 'Empfohlen fur':`
+- `{ Parameter: 'Häufigkeitsstrafe', Bereich: '-2,0–2,0', Wirkung: 'Reduziert Wiederholung von Tokens', 'Empfohle`
+- `h2: 'Bedeutung fur das Prompting',`
+- `columns: ['Missverständnis', 'Was tatsächlich passiert', 'Bedeutung fur Prompts'],`
+- `{ Missverständnis: '"Modell liest mein Dokument"', 'Was tatsächlich passiert': 'Verarbeitet Tokensequenzen, sa`
+- `{ Missverständnis: '"Modell kennt heutiges Datum"', 'Was tatsächlich passiert': 'Hat Trainings-Cutoff; kennt D`
+- `{ Missverständnis: '"Höhere Temperatur = klüger"', 'Was tatsächlich passiert': 'Temperatur steuert Sampling-Zu`
+- `{ Missverständnis: '"Modell zählt Zeichen zuverlässig"', 'Was tatsächlich passiert': 'Token-Grenzen sind Unter`
+- `body: 'Wenden Sie LLM-Architektur-Verständnis auf Ihre Prompts an. Nutzen Sie PromptQuorum, um Temperatur und `
+- `'<strong>Pas de compréhension ou récupération</strong> — ils traitent des séquences de tokens et produisent de`
+- `columns: ['Propriete', 'LLM', 'Logiciel classique'],`
+- `{ Propriete: 'Fonctionnement', LLM: 'Prédit token via probabilité', 'Logiciel classique': 'Exécute instruction`
+- `{ Propriete: 'Sortie', LLM: 'Probabiliste — varie par exécution', 'Logiciel classique': 'Déterministe — même s`
+- `{ Propriete: 'Source de connaissance', LLM: 'Motifs dans poids du modèle (entraîné)', 'Logiciel classique': 'B`
+- `{ Propriete: 'Méthode de mise à jour', LLM: 'Réentraîner ou affinage', 'Logiciel classique': 'Changement code `
+- `columns: ['Texte d entree', 'Tokens', 'Nombre de tokens'],`
+- `{ 'Texte d entree': '"Hello, world!"', Tokens: '"Hello", ",", " world", "!"', 'Nombre de tokens': '4' },`
+- `{ 'Texte d entree': '"Tokenization"', Tokens: '"Token", "ization"', 'Nombre de tokens': '2' },`
+- `h2: 'Phases d\'entrainement des LLMs',`
+- `'Pré-entraînement : prédiction non supervisée du prochain token sur milliards de tokens',`
+- `h2: 'Parametres d\'inference',`
+- `columns: ['Parametre', 'Plage', 'Effet', 'Recommande pour'],`
+- `{ Parametre: 'Température', Plage: '0,0–2,0', Effet: 'Aiguise (bas) ou aplatit (haut) probabilité', 'Recommand`
+- `{ Parametre: 'Top-p', Plage: '0,0–1,0', Effet: 'Échantillonne tokens jusqu\'à p cumulatif', 'Recommande pour':`
+- `{ Parametre: 'Top-k', Plage: '1 vocab', Effet: 'Limite à k tokens probables', 'Recommande pour': 'Rarement; to`
+- `{ Parametre: 'Max tokens', Plage: '1 limite', Effet: 'Arrêt ferme longueur sortie', 'Recommande pour': 'Réglez`
+- `{ Parametre: 'Penalite fréquence', Plage: '-2,0–2,0', Effet: 'Réduit répétition', 'Recommande pour': '0,1–0,3 `
+- `h2: 'Fenetres de contexte par modele',`
+- `columns: ['Modele', 'Fenetre contexte', 'Equiv. mots', 'Limite docs'],`
+- `h2: 'Idees recues courantes',`
+- `columns: ['Idee recue', 'Ce qui se passe', 'Implication pour prompt'],`
+- `{ 'Idee recue': '"Modèle lit mon document"', 'Ce qui se passe': 'Traite séquences tokens, prédit continuations`
+- `{ 'Idee recue': '"Modèle connaît date"', 'Ce qui se passe': 'Cutoff entraînement; ne connaît pas sauf si dit',`
+- `{ 'Idee recue': '"Température haute = plus intelligent"', 'Ce qui se passe': 'Température contrôle aléatoire, `
+- `{ 'Idee recue': '"Modèle compte caractères"', 'Ce qui se passe': 'Limites tokens sous-mots; pas skill natif', `
+- `h2: 'Questions frequentes',`
+- `h2: 'Points cles',`
+- `h2: 'Commencez a prompter plus intelligemment',`
+- `body: 'Appliquez compréhension architecture LLM à vos prompts. Utilisez PromptQuorum tester température, top-p`
+- `'事前訓練：数十億トークン上の教師なし次トークン予測',`
+- `'教師あり微調整（SFT）：キュートされた指示応答ペアで訓練',`
+- `h2: '推論パラメータ',`
+- `{ 'パラメータ': 'Top-p', '範囲': '0.0–1.0', '効果': '累積pまでのトークンサンプル', '推奨される用途': 'ほぼ0.9–0.95；制限0.5' },`
+- `{ 'パラメータ': 'Top-k', '範囲': '1語彙', '効果': 'k最確トークンへサンプル制限', '推奨される用途': 'まれに使用；top-p推奨' },`
+- `{ 'パラメータ': '最大トークン', '範囲': '1制限', '効果': '出力長ハードストップ', '推奨される用途': '予想長の2×に設定' },`
+- `{ '誤解': '"モデルが日付知る"', '実際に何が起こるか': 'トレーニング日截断；告げられなければ知らない', 'プロンプトへの影響': '日付敏感用に日付注入' },`
+- `{ '誤解': '"モデル文字数信頼できる"', '実際に何が起こるか': 'トークン境界サブワード；ネイティブ技能ではない', 'プロンプトへの影響': '正確単語数を信頼しない' }`
+- `'<strong>位置は重要</strong> — トランスフォーマーは開始/終了をより重くウェイト',`
+- `body: 'LLMアーキテクチャ理解をプロンプトに適用。PromptQuorumで温度、top-pをモデル並べ比較テスト。',`
+- `'预训练：数十亿令牌上无监督下一令牌预测',`
+- `h2: '推理参数',`
+- `{ '参数': 'Top-k', '范围': '1词汇表', '效果': '限制至k最可能令牌', '推荐用途': '很少用；top-p优先' },`
+- `{ '参数': '最大令牌', '范围': '1限制', '效果': '输出长度硬停', '推荐用途': '设为预期长2倍' },`
+- `columns: ['模型', '上下文', '单词约当', '文档限制'],`
+- `body: '将LLM架构理解应用于提示。使用PromptQuorum并排测试温度、top-p和模型。',`
+
+### risk fix: overstated temperature, memory or method claim (29)
+
+- `'Constitutional AI: further refinement using principle-based guidelines'`
+- `'<strong>Temperature is a dial</strong> — 0 for code, 0.5–0.7 for content, >1.0 increases hallucination',`
+- `{ Misconception: '"Model remembers our chat"', 'What actually happens': 'Each API call is stateless; history m`
+- `{ q: 'What does temperature do?', a: 'Controls sampling randomness. Temperature 0 = deterministic. 1.0 = stand`
+- `'<strong>Temperature controls creativity vs. determinism</strong> — 0 for facts, 0.7 for balanced, >1.5 for hi`
+- `'Constitutional AI: weitere Verbesserung mit Prinzip-basierten Richtlinien'`
+- `'<strong>Temperatur ist ein Regler</strong> — 0 für Code, 0,5–0,7 für Inhalt, >1,0 erhöht Halluzination',`
+- `{ Missverständnis: '"Modell erinnert sich an unser Chat"', 'Was tatsächlich passiert': 'Jeder API-Aufruf ist z`
+- `{ q: 'Was macht Temperatur?', a: 'Steuert Sampling-Zufälligkeit. 0 = deterministisch. 1,0 = Standard. >1,5 = a`
+- `'<strong>Temperatur steuert Kreativität vs. Determinismus</strong> — 0 für Fakten, 0,7 für balanciert, >1,5 fü`
+- `{ Propriete: 'Type d\'erreur', LLM: 'Confiant mais faux (hallucination)', 'Logiciel classique': 'Crash ou code`
+- `'Constitutional AI : affinement supplémentaire avec directives basées sur principes'`
+- `'<strong>Température est un curseur</strong> — 0 code, 0,5–0,7 contenu, >1,0 augmente hallucination',`
+- `{ 'Idee recue': '"Modèle se souvient chat"', 'Ce qui se passe': 'Chaque appel sans état; historique doit être `
+- `{ q: 'Que fait la température?', a: 'Contrôle aléatoire sampling. 0 = déterministe. 1,0 = standard. >1,5 = dis`
+- `'<strong>Température contrôle créativité vs déterminisme</strong> — 0 faits, 0,7 équilibré, >1,5 hallucination`
+- `'Constitutional AI：原則ベースの指針でさらに洗練'`
+- `'<strong>温度はダイヤル</strong> — コード0、コンテンツ0.5–0.7、>1.0は幻覚増加',`
+- `{ '誤解': '"モデルがチャット記憶"', '実際に何が起こるか': '各API呼び出しステートレス；履歴はコンテキスト必要', 'プロンプトへの影響': '先前コンテキスト含める' },`
+- `{ '誤解': '"高温度 = より賢い"', '実際に何が起こるか': '温度サンプリング随意性制御、能力ではなく', 'プロンプトへの影響': '分析低、変動高使用' },`
+- `'<strong>幻覚なぜが理解</strong> — 可能性トークン予測、正事実ではなく',`
+- `{ q: '温度は何をする?', a: 'サンプリング随意性制御。0=決定的。1.0=標準。>1.5=平坦化と高幻覚。' },`
+- `'<strong>温度は創造対決定性制御</strong> — 0事実、0.7バランス、>1.5高幻覚',`
+- `'Constitutional AI：用原则引导进一步优化'`
+- `'<strong>温度是一个拨盘</strong> — 代码0，内容0.5–0.7，>1.0增加幻觉',`
+- `'<strong>模型设计上幻觉</strong> — 关键应用总是验证事实',`
+- `{ '误解': '"模型记得对话"', '实际发生的情况': '每个API调用无状态；历史需在上下文', '对提示的影响': '包含先前上下文在提示' },`
+- `{ q: '温度做什么?', a: '控制采样随机性。0=确定性。1.0=标准。>1.5=平坦化和高幻觉。' },`
+- `'<strong>温度控制创意对确定性</strong> — 0事实，0.7平衡，>1.5高幻觉',`
+
+### unsupported free claim removed (5)
+
+- `cta: 'Try PromptQuorum Free',`
+- `cta: 'PromptQuorum kostenlos testen',`
+- `cta: 'Essayez PromptQuorum Gratuit',`
+- `cta: 'PromptQuorum無料試用',`
+- `cta: '试用PromptQuorum免费',`

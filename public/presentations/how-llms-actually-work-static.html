@@ -264,6 +264,17 @@
       .controls button { padding: 6px 12px; font-size: 12px; }
     }
 
+    [dir="rtl"] td { unicode-bidi: plaintext; text-align: right; }
+
+    @media (max-height: 700px), (max-width: 640px) {
+      .slide { justify-content: safe center; overflow-y: auto; }
+      .slide.faq { padding-top: 12px; padding-bottom: 28px; }
+      .slide.faq h2 { font-size: 20px; margin-bottom: 0; }
+      .slide.faq div { margin-top: 8px !important; margin-bottom: 6px !important; }
+      .slide.faq p { font-size: 13px !important; margin: 2px 0 0 !important; line-height: 1.35; }
+      .slide.faq strong { font-size: 14px; }
+    }
+
     @media print {
             .slide, .slide * { animation: none !important; opacity: 1 !important; }
             * {
@@ -317,7 +328,7 @@
             }
 
             .slide::before {
-                content: "https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=" attr(data-lang);
+                content: "promptquorum.com";
                 position: absolute;
                 bottom: 15mm;
                 left: 24mm;
@@ -490,9 +501,9 @@
                         h2: 'Context Windows by Model',
                         columns: ['Model', 'Context window', '~Word equiv.', 'Doc limit'],
                         rows: [
-                            { Model: 'GPT-6.3 Astra', 'Context window': '1.05M tokens', '~Word equiv.': '790k words', 'Doc limit': '~1,600pages' },
-                            { Model: 'Claude Opus 5.5', 'Context window': '1M tokens', '~Word equiv.': '555k words', 'Doc limit': '~1,150pages' },
-                            { Model: 'Gemini 4 Carbon', 'Context window': '1M tokens', '~Word equiv.': '786k words', 'Doc limit': '~1,630pages' },
+                            { Model: 'GPT-6.3 Astra', 'Context window': '1.05M tokens', '~Word equiv.': '790k words', 'Doc limit': '~1,600 pages' },
+                            { Model: 'Claude Opus 5.5', 'Context window': '1M tokens', '~Word equiv.': '555k words', 'Doc limit': '~1,150 pages' },
+                            { Model: 'Gemini 4 Carbon', 'Context window': '1M tokens', '~Word equiv.': '786k words', 'Doc limit': '~1,630 pages' },
                             { Model: 'Llama 3.1 8B', 'Context window': '128k tokens', '~Word equiv.': '96k words', 'Doc limit': '~200pages' }
                         ]
                     },
@@ -556,7 +567,7 @@
                         type: 'cta',
                         h2: 'Start Prompting Smarter Today',
                         body: 'Apply LLM architecture understanding to your prompts. Use PromptQuorum to compare models side by side; test temperature and top-p where the model accepts them.',
-                        cta: 'Try PromptQuorum Free',
+                        cta: 'Try PromptQuorum',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -617,7 +628,7 @@
                         type: 'list',
                         h2: 'LLM-Trainingsphasen',
                         items: [
-                            'Vortraining: unüberwachte Vorhersage des nächsten Tokens auf Milliarden von Tokens',
+                            'Vortraining: unüberwachte Vorhersage des nächsten Tokens auf Daten im Web-Maßstab',
                             'Überwachtes Fine-Tuning: trainiert auf kuratierten Anweisung-Antwort-Paaren',
                             'RLHF / DPO: menschliches Feedback prägt Verhalten (Verweigerungen, Ton, Sicherheit)',
                             'Constitutional AI: Das Modell prüft und überarbeitet Antworten anhand schriftlicher Prinzipien (KI-Feedback)'
@@ -630,7 +641,7 @@
                         rows: [
                             { Parameter: 'Temperatur', Bereich: '0,0–2,0', Wirkung: 'Schärft (niedrig) oder verflacht (hoch) Wahrscheinlichkeit', 'Empfohlen für': '0 für Code/Fakten; 0,7 für Text; 1,0 für kreativ' },
                             { Parameter: 'Top-p', Bereich: '0,0–1,0', Wirkung: 'Sampelt nur Tokens bis kumulatives p', 'Empfohlen für': '0,9–0,95 für meiste; 0,5 für begrenzt' },
-                            { Parameter: 'Top-k', Bereich: '1 bis Vokabel', Wirkung: 'Begrenzt Sampling auf k wahrscheinlichste', 'Empfohlen für': 'Selten verwendet; Top-p bevorzugt' },
+                            { Parameter: 'Top-k', Bereich: '1 bis Vokabulargröße', Wirkung: 'Begrenzt Sampling auf k wahrscheinlichste', 'Empfohlen für': 'Selten verwendet; Top-p bevorzugt' },
                             { Parameter: 'Max Tokens', Bereich: '1 bis Limit', Wirkung: 'Harter Stopp für Ausgangslänge', 'Empfohlen für': 'Setzen auf 2× erwartete Länge' },
                             { Parameter: 'Häufigkeitsstrafe', Bereich: '-2,0–2,0', Wirkung: 'Reduziert Wiederholung von Tokens', 'Empfohlen für': '0,1–0,3 für lange Doku; 0 für Code' }
                         ]
@@ -663,7 +674,7 @@
                         columns: ['Missverständnis', 'Was tatsächlich passiert', 'Bedeutung für Prompts'],
                         rows: [
                             { Missverständnis: '"Modell liest mein Dokument"', 'Was tatsächlich passiert': 'Verarbeitet Tokensequenzen, sagt Fortsetzungen voraus — kein Verständnis', 'Bedeutung für Prompts': 'Seien Sie explizit; nehmen Sie keine Schlussfolgerungen an' },
-                            { Missverständnis: '"Modell erinnert sich an unser Chat"', 'Was tatsächlich passiert': 'Das Modell behält zwischen Aufrufen nichts; speichert die App den Verlauf nicht, geben Sie ihn mit', 'Bedeutung für Prompts': 'Beziehen Sie vorherigen Kontext ein' },
+                            { Missverständnis: '"Modell erinnert sich an unseren Chat"', 'Was tatsächlich passiert': 'Das Modell behält zwischen Aufrufen nichts; speichert die App den Verlauf nicht, geben Sie ihn mit', 'Bedeutung für Prompts': 'Beziehen Sie vorherigen Kontext ein' },
                             { Missverständnis: '"Modell kennt heutiges Datum"', 'Was tatsächlich passiert': 'Hat Trainings-Cutoff; kennt Datum nicht, es sei denn gesagt', 'Bedeutung für Prompts': 'Fügen Sie bei zeitabhängigen Aufgaben das aktuelle Datum ein' },
                             { Missverständnis: '"Höhere Temperatur = klüger"', 'Was tatsächlich passiert': 'Temperatur steuert Sampling-Zufälligkeit, nicht Fähigkeit', 'Bedeutung für Prompts': 'Nutzen Sie niedrig für Analyse, hoch für Variationen' },
                             { Missverständnis: '"Modell zählt Zeichen zuverlässig"', 'Was tatsächlich passiert': 'Token-Grenzen sind Unterword-Einheiten; keine native Fähigkeit', 'Bedeutung für Prompts': 'Vertrauen Sie Modell nicht für genaue Wortanzahl' }
@@ -706,7 +717,7 @@
                         type: 'cta',
                         h2: 'Noch heute smarter prompten',
                         body: 'Wenden Sie LLM-Architektur-Verständnis auf Ihre Prompts an. Vergleichen Sie Modelle mit PromptQuorum nebeneinander; testen Sie die Temperatur dort, wo das Modell sie annimmt.',
-                        cta: 'PromptQuorum kostenlos testen',
+                        cta: 'PromptQuorum testen',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -740,7 +751,7 @@
                             { Propriété: 'Sortie', LLM: 'Probabiliste — varie par exécution', 'Logiciel classique': 'Déterministe — même sortie toujours' },
                             { Propriété: 'Source de connaissance', LLM: 'Motifs dans poids du modèle (entraîné)', 'Logiciel classique': 'Bases de données ou fichiers (runtime)' },
                             { Propriété: 'Type d\'erreur', LLM: 'Confiant mais faux (hallucination)', 'Logiciel classique': 'Crash ou code d\'erreur' },
-                            { Propriété: 'Méthode de mise à jour', LLM: 'Réentraîner ou affinage', 'Logiciel classique': 'Changement code ou base de données' }
+                            { Propriété: 'Méthode de mise à jour', LLM: 'Réentraînement ou affinage', 'Logiciel classique': 'Changement code ou base de données' }
                         ]
                     },
                     {
@@ -767,7 +778,7 @@
                         type: 'list',
                         h2: 'Phases d\'entraînement des LLMs',
                         items: [
-                            'Pré-entraînement : prédiction non supervisée du prochain token sur milliards de tokens',
+                            'Pré-entraînement : prédiction non supervisée du prochain token sur des données à l’échelle du web',
                             'Affinage supervisé (SFT) : entraîné sur paires instruction-réponse curées',
                             'RLHF / DPO : rétroaction humaine façonne comportement (refus, ton, sécurité)',
                             'Constitutional AI : le modèle critique et révise ses réponses selon des principes écrits (retour de l’IA)'
@@ -780,8 +791,8 @@
                         rows: [
                             { Paramètre: 'Température', Plage: '0,0–2,0', Effet: 'Aiguise (bas) ou aplatit (haut) probabilité', 'Recommandé pour': '0 code/faits; 0,7 texte; 1,0 créatif' },
                             { Paramètre: 'Top-p', Plage: '0,0–1,0', Effet: 'Échantillonne tokens jusqu\'à p cumulatif', 'Recommandé pour': '0,9–0,95 plupart; 0,5 contraint' },
-                            { Paramètre: 'Top-k', Plage: '1 vocab', Effet: 'Limite à k tokens probables', 'Recommandé pour': 'Rarement; top-p préféré' },
-                            { Paramètre: 'Max tokens', Plage: '1 limite', Effet: 'Arrêt ferme longueur sortie', 'Recommandé pour': 'Réglez 2× longueur attendue' },
+                            { Paramètre: 'Top-k', Plage: '1 à taille du vocab.', Effet: 'Limite à k tokens probables', 'Recommandé pour': 'Rarement; top-p préféré' },
+                            { Paramètre: 'Max tokens', Plage: '1 à la limite', Effet: 'Arrêt ferme longueur sortie', 'Recommandé pour': 'Réglez 2× longueur attendue' },
                             { Paramètre: 'Pénalité fréquence', Plage: '-2,0–2,0', Effet: 'Réduit répétition', 'Recommandé pour': '0,1–0,3 docs; 0 code' }
                         ]
                     },
@@ -790,9 +801,9 @@
                         h2: 'Fenêtres de contexte par modele',
                         columns: ['Modèle', 'Fenêtre contexte', 'Équiv. mots', 'Limite docs'],
                         rows: [
-                            { Modèle: 'GPT-6.3 Astra', 'Fenêtre contexte': '1.05M tokens', 'Équiv. mots': '790k mots', 'Limite docs': '~1,600pages' },
-                            { Modèle: 'Claude Opus 5.5', 'Fenêtre contexte': '1M tokens', 'Équiv. mots': '555k mots', 'Limite docs': '~1,150pages' },
-                            { Modèle: 'Gemini 4 Carbon', 'Fenêtre contexte': '1M tokens', 'Équiv. mots': '786k mots', 'Limite docs': '~1,630pages' },
+                            { Modèle: 'GPT-6.3 Astra', 'Fenêtre contexte': '1.05M tokens', 'Équiv. mots': '790k mots', 'Limite docs': '~1 600 pages' },
+                            { Modèle: 'Claude Opus 5.5', 'Fenêtre contexte': '1M tokens', 'Équiv. mots': '555k mots', 'Limite docs': '~1 150 pages' },
+                            { Modèle: 'Gemini 4 Carbon', 'Fenêtre contexte': '1M tokens', 'Équiv. mots': '786k mots', 'Limite docs': '~1 630 pages' },
                             { Modèle: 'Llama 3.1 8B', 'Fenêtre contexte': '128k tokens', 'Équiv. mots': '96k mots', 'Limite docs': '~200pages' }
                         ]
                     },
@@ -856,7 +867,7 @@
                         type: 'cta',
                         h2: 'Commencez à prompter plus intelligemment',
                         body: 'Appliquez compréhension architecture LLM à vos prompts. Utilisez PromptQuorum pour comparer les modèles côte à côte ; testez température et top-p si le modèle les accepte.',
-                        cta: 'Essayez PromptQuorum Gratuit',
+                        cta: 'Essayez PromptQuorum',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -917,8 +928,8 @@
                         type: 'list',
                         h2: 'LLM訓練フェーズ',
                         items: [
-                            '事前訓練：数十億トークン上の教師なし次トークン予測',
-                            '教師あり微調整（SFT）：キュートされた指示応答ペアで訓練',
+                            '事前訓練：ウェブ規模のデータで次のトークンを教師なしで予測',
+                            '教師あり微調整（SFT）：厳選した指示応答ペアで訓練',
                             'RLHF / DPO：人的フィードバックが動作を形成（拒否、トーン、安全性）',
                             'Constitutional AI：書面の原則に照らしてモデルが回答を批評・修正する（AIフィードバック）'
                         ]
@@ -929,9 +940,9 @@
                         columns: ['パラメータ', '範囲', '効果', '推奨される用途'],
                         rows: [
                             { 'パラメータ': '温度', '範囲': '0.0–2.0', '効果': '確率を鋭く（低）または平坦化（高）', '推奨される用途': 'コード/事実0；テキスト0.7；創造1.0' },
-                            { 'パラメータ': 'Top-p', '範囲': '0.0–1.0', '効果': '累積pまでのトークンサンプル', '推奨される用途': 'ほぼ0.9–0.95；制限0.5' },
-                            { 'パラメータ': 'Top-k', '範囲': '1語彙', '効果': 'k最確トークンへサンプル制限', '推奨される用途': 'まれに使用；top-p推奨' },
-                            { 'パラメータ': '最大トークン', '範囲': '1制限', '効果': '出力長ハードストップ', '推奨される用途': '予想長の2×に設定' },
+                            { 'パラメータ': 'Top-p', '範囲': '0.0–1.0', '効果': '累積pまでのトークンサンプル', '推奨される用途': '大半は0.9–0.95；制限時は0.5' },
+                            { 'パラメータ': 'Top-k', '範囲': '1〜語彙数', '効果': 'k最確トークンへサンプル制限', '推奨される用途': 'まれに使用；top-p推奨' },
+                            { 'パラメータ': '最大トークン', '範囲': '1〜上限', '効果': '出力長ハードストップ', '推奨される用途': '予想長の2×に設定' },
                             { 'パラメータ': '頻度ペナルティ', '範囲': '-2.0–2.0', '効果': 'トークン繰り返し削減', '推奨される用途': '長文書0.1–0.3；コード0' }
                         ]
                     },
@@ -963,10 +974,10 @@
                         columns: ['誤解', '実際に何が起こるか', 'プロンプトへの影響'],
                         rows: [
                             { '誤解': '"モデルが文書を読む"', '実際に何が起こるか': 'トークンシーケンス処理、継続予測 — 理解なし', 'プロンプトへの影響': '明示的に；推論を仮定しない' },
-                            { '誤解': '"モデルがチャット記憶"', '実際に何が起こるか': 'モデル自体は呼び出し間で記憶しない。アプリが履歴を保存しない場合は自分で含める', 'プロンプトへの影響': '先前コンテキスト含める' },
-                            { '誤解': '"モデルが日付知る"', '実際に何が起こるか': 'トレーニング日截断；告げられなければ知らない', 'プロンプトへの影響': '日付敏感用に日付注入' },
+                            { '誤解': '"モデルがチャット記憶"', '実際に何が起こるか': 'モデル自体は呼び出し間で記憶しない。アプリが履歴を保存しない場合は自分で含める', 'プロンプトへの影響': '以前のコンテキストを含める' },
+                            { '誤解': '"モデルが日付知る"', '実際に何が起こるか': '学習データに締切日があり、教えなければ日付は分からない', 'プロンプトへの影響': '日付敏感用に日付注入' },
                             { '誤解': '"高温度 = より賢い"', '実際に何が起こるか': '温度サンプリングランダム性制御、能力ではなく', 'プロンプトへの影響': '分析低、変動高使用' },
-                            { '誤解': '"モデル文字数信頼できる"', '実際に何が起こるか': 'トークン境界サブワード；ネイティブ技能ではない', 'プロンプトへの影響': '正確単語数を信頼しない' }
+                            { '誤解': '"モデルは文字数を正確に数える"', '実際に何が起こるか': 'トークン境界サブワード；ネイティブ技能ではない', 'プロンプトへの影響': '正確単語数を信頼しない' }
                         ]
                     },
                     {
@@ -975,9 +986,9 @@
                         items: [
                             '<strong>トークンで開始</strong> — オンライントークナイザーでテキスト→トークン見る',
                             '<strong>トランスフォーマーアーキテクチャ学習</strong> — 埋め込み、注意、出力（概念的）',
-                            '<strong>幻覚なぜが理解</strong> — 可能性トークン予測、正事実ではなく',
+                            '<strong>幻覚の理由を理解</strong> — 可能性トークン予測、正しい事実ではなく',
                             '<strong>温度実験</strong> — T=0.0, 0.7, 1.5試す変動を見る',
-                            '<strong>コンテキストウィンドウ制限知る</strong> — モデルが見るトークン数には上限があり、古情報忘れ'
+                            '<strong>コンテキストウィンドウ制限知る</strong> — モデルが見るトークン数には上限があり、古い情報は忘れられる'
                         ]
                     },
                     {
@@ -1006,7 +1017,7 @@
                         type: 'cta',
                         h2: '今日からよりスマートにプロンプト',
                         body: 'LLMアーキテクチャ理解をプロンプトに適用。PromptQuorumでモデルを並べて比較し、対応するモデルでは温度とtop-pも試してください。',
-                        cta: 'PromptQuorum無料試用',
+                        cta: 'PromptQuorumを試す',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -1067,7 +1078,7 @@
                         type: 'list',
                         h2: 'LLM训练阶段',
                         items: [
-                            '预训练：数十亿令牌上无监督下一令牌预测',
+                            '预训练：在网络规模数据上进行无监督的下一令牌预测',
                             '监督微调（SFT）：在精选指令-响应对上训练',
                             'RLHF / DPO：人类反馈塑造行为（拒绝、语气、安全）',
                             'Constitutional AI：模型依据书面原则批评并修改回答（AI反馈）'
@@ -1080,20 +1091,20 @@
                         rows: [
                             { '参数': '温度', '范围': '0.0–2.0', '效果': '锐化（低）或平坦化（高）概率', '推荐用途': '代码/事实0；文本0.7；创意1.0' },
                             { '参数': 'Top-p', '范围': '0.0–1.0', '效果': '限制至累积概率p令牌', '推荐用途': '多数0.9–0.95；受限0.5' },
-                            { '参数': 'Top-k', '范围': '1词汇表', '效果': '限制至k最可能令牌', '推荐用途': '很少用；top-p优先' },
-                            { '参数': '最大令牌', '范围': '1限制', '效果': '输出长度硬停', '推荐用途': '设为预期长2倍' },
+                            { '参数': 'Top-k', '范围': '1至词汇表大小', '效果': '限制至k最可能令牌', '推荐用途': '很少用；top-p优先' },
+                            { '参数': '最大令牌', '范围': '1至上限', '效果': '输出长度硬停', '推荐用途': '设为预期长2倍' },
                             { '参数': '频率惩罚', '范围': '-2.0–2.0', '效果': '减少令牌重复', '推荐用途': '长文档0.1–0.3；代码0' }
                         ]
                     },
                     {
                         type: 'table',
                         h2: '各模型上下文窗口',
-                        columns: ['模型', '上下文', '单词约当', '文档限制'],
+                        columns: ['模型', '上下文', '约合词数', '文档限制'],
                         rows: [
-                            { '模型': 'GPT-6.3 Astra', '上下文': '1.05M令牌', '单词约当': '790k词', '文档限制': '~1,600页' },
-                            { '模型': 'Claude Opus 5.5', '上下文': '1M令牌', '单词约当': '555k词', '文档限制': '~1,150页' },
-                            { '模型': 'Gemini 4 Carbon', '上下文': '1M令牌', '单词约当': '786k词', '文档限制': '~1,630页' },
-                            { '模型': 'Llama 3.1 8B', '上下文': '128k令牌', '单词约当': '96k词', '文档限制': '~200页' }
+                            { '模型': 'GPT-6.3 Astra', '上下文': '1.05M令牌', '约合词数': '790k词', '文档限制': '~1,600页' },
+                            { '模型': 'Claude Opus 5.5', '上下文': '1M令牌', '约合词数': '555k词', '文档限制': '~1,150页' },
+                            { '模型': 'Gemini 4 Carbon', '上下文': '1M令牌', '约合词数': '786k词', '文档限制': '~1,630页' },
+                            { '模型': 'Llama 3.1 8B', '上下文': '128k令牌', '约合词数': '96k词', '文档限制': '~200页' }
                         ]
                     },
                     {
@@ -1103,7 +1114,7 @@
                             '<strong>令牌位置重要</strong> — 关键指令放开始和结尾，不是中间',
                             '<strong>温度是一个拨盘</strong> — 代码0，内容0.5–0.7，>1.0更多样，也更易出错',
                             '<strong>令牌数成本线性</strong> — 系统提示每令牌跨所有用户计费',
-                            '<strong>模型设计上幻觉</strong> — 关键应用总是验证事实',
+                            '<strong>幻觉源于模型的工作方式</strong> — 关键应用总是验证事实',
                             '<strong>上下文窗口≠质量</strong> — 1M令牌不等于对所有1M等同注意'
                         ]
                     },
@@ -1156,7 +1167,7 @@
                         type: 'cta',
                         h2: '立即开始更智能的提示',
                         body: '将LLM架构理解应用于提示。使用PromptQuorum并排比较模型；模型支持时再测试温度和top-p。',
-                        cta: '试用PromptQuorum免费',
+                        cta: '试用PromptQuorum',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -1323,19 +1334,19 @@
                                 "Modelo": "GPT-6.3 Astra",
                                 "Contexto (tokens)": "1.05M",
                                 "Palabras aprox.": "790k",
-                                "Páginas aprox.": "~1,600"
+                                "Páginas aprox.": "~1.600"
                             },
                             {
                                 "Modelo": "Claude Opus 5.5",
                                 "Contexto (tokens)": "1M",
                                 "Palabras aprox.": "555k",
-                                "Páginas aprox.": "~1,150"
+                                "Páginas aprox.": "~1.150"
                             },
                             {
                                 "Modelo": "Gemini 4 Carbon",
                                 "Contexto (tokens)": "1M",
                                 "Palabras aprox.": "786k",
-                                "Páginas aprox.": "~1,630"
+                                "Páginas aprox.": "~1.630"
                             },
                             {
                                 "Modelo": "Llama 3.1 8B",
@@ -1608,19 +1619,19 @@
                                 "Modelo": "GPT-6.3 Astra",
                                 "Contexto (tokens)": "1.05M",
                                 "Palavras aprox.": "790k",
-                                "Páginas aprox.": "~1,600"
+                                "Páginas aprox.": "~1.600"
                             },
                             {
                                 "Modelo": "Claude Opus 5.5",
                                 "Contexto (tokens)": "1M",
                                 "Palavras aprox.": "555k",
-                                "Páginas aprox.": "~1,150"
+                                "Páginas aprox.": "~1.150"
                             },
                             {
                                 "Modelo": "Gemini 4 Carbon",
                                 "Contexto (tokens)": "1M",
                                 "Palavras aprox.": "786k",
-                                "Páginas aprox.": "~1,630"
+                                "Páginas aprox.": "~1.630"
                             },
                             {
                                 "Modelo": "Llama 3.1 8B",
@@ -2305,7 +2316,7 @@
 
         function renderSlide(slide) {
             const articleUrl = 'https://www.promptquorum.com' + (CONTENT[lang] && lang !== 'en' ? '/' + lang : '') + '/prompt-engineering/how-llms-actually-work';
-            const footerLink = `<p style="position: absolute; bottom: 16px; right: 16px; font-size: 11px; color: #999;"><a href="${articleUrl}" style="color: #999; text-decoration: none; border-bottom: 1px solid #ddd;">← Article</a></p>`;
+            const footerLink = `<p style="position: absolute; bottom: 16px; right: 16px; font-size: 11px; color: #999;"><a href="${articleUrl}" style="color: #999; text-decoration: none; border-bottom: 1px solid #ddd;">${({de:'← Artikel',fr:'← Article',es:'← Artículo',pt:'← Artigo',ar:'المقال →',ja:'← 記事',zh:'← 文章',ko:'← 글'})[lang] || '← Article'}</a></p>`;
             let html = '';
 
             switch (slide.type) {
@@ -2385,11 +2396,13 @@
         const params = new URLSearchParams(window.location.search);
         const lang = params.get('lang') || 'en';
         const content = CONTENT[lang] || CONTENT.en;
-        if (lang === 'ar') { document.documentElement.lang = 'ar'; document.getElementById('slides-container').dir = 'rtl'; }
+        if (lang === 'ar') { document.getElementById('slides-container').dir = 'rtl'; }
 
         document.getElementById('header-title').textContent = content.title;
         const backLink = document.getElementById('back-link');
-        backLink.href += `?lang=${lang}`;
+        if (CONTENT[lang] && lang !== 'en') backLink.href = backLink.href.replace('.com/', '.com/' + lang + '/');
+        if (CONTENT[lang]) document.documentElement.lang = lang;
+        backLink.textContent = ({de:'← Zurück zum Artikel',fr:'← Retour à l’article',es:'← Volver al artículo',pt:'← Voltar ao artigo',ar:'العودة إلى المقال →',ja:'← 記事に戻る',zh:'← 返回文章',ko:'← 글로 돌아가기'})[lang] || backLink.textContent;
 
         // Set translated button labels
         document.getElementById('prevBtn').textContent = content.prevBtn || '← Prev';
