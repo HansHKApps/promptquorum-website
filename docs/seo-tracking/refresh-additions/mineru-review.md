@@ -1,0 +1,234 @@
+
+## 2026-12-18 (vs 6d4e1de8b)
+- MinerU Review: License, Install and PDF to Markdown
+- MinerU is a document parsing library with public source code, maintained by OpenDataLab and licensed under the MinerU Open Source License (Apache 2.0 plus additional terms), that converts PDF, DOCX, PPTX, XLSX, HTML, EPUB and images into Markdown, HTML, LaTeX, DOCX and EPUB for RAG and LLM pipelines
+- MinerU review: license thresholds, install steps and PDF to Markdown output. A local parser with OCR and cross-page tables, plus a free desktop client.
+- MinerU review: document parser for RAG under a custom Apache 2.0-based licence. Local by default, cross-page tables, OCR — facts from official project sources.
+- **MinerU (${st.en('mineru')} GitHub stars) turns PDF, Office files and images into Markdown for RAG, parses locally by default and is free below its licence thresholds.** Run it as a Python library, CLI or local web UI, or use the desktop client.
+- Cross-page table merging and block-level locators for citation, per the project documentation.
+- GPU auto-detected (NVIDIA, AMD, Intel, Apple Silicon); the MinerU changelog states ~2–3× CPU speed on representative inference workloads.
+- GPU auto-detected on NVIDIA, AMD, Intel and Apple Silicon; ~2–3× CPU speed on representative inference workloads, per the changelog.
+- PromptQuorum has not tested MinerU hands-on. All facts are from github.com/opendatalab/MinerU, mineru.net and opendatalab.com, read 2026-12-18.
+- **Input formats:** PDF, DOCX, PPTX, XLSX, HTML, EPUB, images and additional formats such as RTF, OpenDocument, OFD, MHTML and CSV; formats other than PDF and images are parsed at the flash tier only (per the project documentation, 2026-12-18).
+- **Output formats:** Markdown (default), HTML, LaTeX, DOCX and EPUB (among the export targets the project lists; each CLI/API exposes a subset).
+- **Cross-page table merging:** tables that span multiple PDF pages are detected and stitched together — described in the project documentation.
+- **GPU acceleration:** auto-detected on NVIDIA, AMD, Intel and Apple Silicon; the changelog states approximately 2–3× CPU speed on representative inference workloads.
+- MinerU requires Python 3.11–3.14. MinerU is a Python library and CLI. The project also links a hosted web version (mineru.net) and a desktop client; the README itself covers the Python install. A virtual environment is recommended.
+- **Desktop client:** free download from [mineru.net/client](https://mineru.net/client) for Windows and macOS, per the site (its data handling was not assessed).
+- **Install:** pip install mineru (the README also shows uv pip install -U "mineru>=4.0,<5")
+- **Command line:** mineru-kit parse document.pdf -o document.md --tier standard parses all pages of one file.
+- **Local web interface:** mineru-kit webui
+- **Online demo:** [MinerU web demo](https://opendatalab.github.io/MinerU/demo/)
+- **Website:** [mineru.net](https://mineru.net)
+- **Privacy policy:** [OpenDataLab privacy policy](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html) (in Chinese, linked from mineru.net)
+- What does MinerU offer that is distinctive in its documentation?
+- MinerU\'s documentation describes LaTeX output and cross-page table merging; check the Docling and Marker documentation for the same features before choosing.
+- No. MinerU runs on CPU. GPU acceleration is auto-detected on NVIDIA, AMD, Intel and Apple Silicon. The changelog states approximately 2–3× CPU speed on representative inference workloads; actual speed depends on your hardware and document type. The README lists minimum memory from 2 GB (basic tier, 
+- Run pip install mineru in a Python 3.11–3.14 environment; a virtual environment is recommended. If you prefer not to use a terminal, mineru.net offers a desktop client.
+- Markdown (default), HTML, LaTeX, DOCX and EPUB (among the export targets the project lists; each CLI/API exposes a subset).
+- The README describes no MCP server as of v4.4.6. For MCP integration, consider Docling\'s separate docling-mcp package.
+- v4.4.6, released 13 December 2026 (GitHub Releases); the repository was last updated on 18 December 2026. PromptQuorum checked this on 18 December 2026.
+- What does MinerU offer that is distinctive in its documentation?
+- MinerU\'s documentation describes LaTeX output and cross-page table merging; check the Docling and Marker documentation for the same features before choosing.
+- No. CPU works; the changelog states about 2–3× CPU speed on representative inference workloads, depending on hardware.
+- The README describes no MCP server as of v4.4.6; for MCP, consider Docling\'s separate docling-mcp package.
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) — README, documentation and release history, read 2026-12-18.
+- [opendatalab.com](https://opendatalab.com) — project website, read 2026-12-18.
+- [GitHub release mineru-4.4.6](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.6-released) published 2026-12-13; repository last pushed 2026-12-18.
+- [mineru.net/client](https://mineru.net/client) — desktop client page, read 2026-12-18.
+- MinerU Rezension: PDF zu Markdown für LLM, auch auf CPU
+- MinerU ist eine Python-Bibliothek von OpenDataLab mit einsehbarem Quellcode unter der MinerU Open Source License (Apache 2.0 mit Zusatzbedingungen), die PDF, DOCX, PPTX, XLSX, HTML, EPUB und Bilder in Markdown, HTML, LaTeX, DOCX und EPUB umwandelt. Diese Rezension basiert auf dem [MinerU-GitHub-Repo
+- **MinerU (${st.de('mineru')} GitHub-Sterne) wandelt PDF, Office-Dateien und Bilder für RAG in Markdown um, arbeitet standardmäßig lokal und ist unterhalb der Lizenzschwellen kostenlos.** Nutzbar als Python-Bibliothek, CLI, lokale Weboberfläche oder Desktop-App.
+- GPU auto-erkannt (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× schneller als nur CPU bei repräsentativen Inferenz-Workloads, laut Changelog.
+- GPU auto-erkannt (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× schneller als CPU-only bei repräsentativen Inferenz-Workloads, laut Changelog.
+- PromptQuorum hat MinerU nicht selbst getestet. Alle Angaben stammen aus github.com/opendatalab/MinerU und opendatalab.com, Stand 2026-12-18.
+- **Eingabeformate:** PDF, DOCX, PPTX, XLSX, HTML, EPUB, Bilder und weitere wie RTF, OpenDocument, OFD, MHTML und CSV; andere Formate als PDF und Bilder werden laut Dokumentation nur in der Stufe flash verarbeitet.
+- **Ausgabeformate:** Markdown (Standard), HTML, LaTeX, DOCX und EPUB (unter den vom Projekt genannten Exportzielen; jede CLI/API bietet nur einen Teil davon).
+- **Seitenübergreifende Tabellen:** Tabellen über mehrere Seiten werden zusammengeführt — in der Projektdokumentation beschrieben.
+- **GPU:** auto-erkannt; ~2–3× schneller als CPU-only bei repräsentativen Inferenz-Workloads, laut Changelog.
+- Erfordert Python 3.11–3.14. MinerU ist eine Python-Bibliothek und CLI. Das Projekt verlinkt zusätzlich eine gehostete Web-Version (mineru.net); dazu gibt es eine Desktop-App; das README selbst beschreibt die Python-Installation. Virtuelle Umgebung empfohlen.
+- **Desktop-App:** laut Website kostenloser Download für Windows und macOS unter [mineru.net/client](https://mineru.net/client) (Datenverarbeitung nicht geprüft).
+- **Kommandozeile:** mineru-kit parse dokument.pdf -o dokument.md --tier standard verarbeitet alle Seiten einer Datei.
+- **Lokale Weboberfläche:** mineru-kit webui
+- **Online-Demo:** [MinerU-Webdemo](https://opendatalab.github.io/MinerU/demo/)
+- **Website:** [mineru.net](https://mineru.net)
+- **Datenschutzerklärung:** [Datenschutzerklärung von OpenDataLab](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html) (auf Chinesisch, von mineru.net verlinkt)
+- Laut Projektdokumentation gibt MinerU LaTeX aus und führt seitenübergreifende Tabellen zusammen; prüfen Sie die Dokumentation von Docling und Marker auf dieselben Funktionen, bevor Sie sich entscheiden. Docling bietet MCP-Unterstützung über das separate Paket docling-mcp; Marker nutzt Surya-OCR.
+- Nein. MinerU läuft auf der CPU. GPU-Beschleunigung wird auf NVIDIA, AMD, Intel und Apple Silicon auto-erkannt; das Changelog nennt etwa 2–3× CPU-Geschwindigkeit bei repräsentativen Inferenz-Workloads, die tatsächliche Geschwindigkeit hängt von Hardware und Dokumenttyp ab. Als Mindest-RAM nennt das R
+- pip install mineru in einer Python-3.11–3.14-Umgebung; virtuelle Umgebung empfohlen. Ohne Terminal: mineru.net bietet eine Desktop-App.
+- Markdown (Standard), HTML, LaTeX, DOCX und EPUB (unter den vom Projekt genannten Exportzielen; jede CLI/API bietet nur einen Teil davon).
+- Das README beschreibt für v4.4.6 keinen MCP-Server. Für MCP-Integration eignet sich Docling (separates Paket docling-mcp).
+- v4.4.6, veröffentlicht am 13. Dezember 2026 (GitHub Releases); letzte Aktualisierung des Repositorys am 18. Dezember 2026. PromptQuorum hat dies am 18. Dezember 2026 geprüft.
+- Der lokale Modus verarbeitet Dokumente auf der eigenen Hardware. Für die Bibliothek muss Python 3.11–3.14 in der IT-Infrastruktur vorhanden sein; eine GPU ist optional; sie kann die Verarbeitung großer Dokumentenmengen beschleunigen (laut Changelog etwa 2–3× CPU-Geschwindigkeit bei repräsentativen I
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) — README und Release-Verlauf, gelesen 2026-12-18.
+- [opendatalab.com](https://opendatalab.com) — Projektwebsite, gelesen 2026-12-18.
+- MinerU est une bibliothèque Python au code source public, maintenue par OpenDataLab sous la MinerU Open Source License (Apache 2.0 avec conditions supplémentaires), qui convertit PDF, DOCX, PPTX, XLSX, HTML, EPUB et images en Markdown, HTML, LaTeX, DOCX et EPUB. Cette présentation repose sur le [dép
+- **MinerU (${st.fr('mineru')} étoiles GitHub) convertit PDF, fichiers Office et images en Markdown pour le RAG, en local par défaut, gratuit sous les seuils de sa licence.** Utilisable en bibliothèque Python, CLI, interface web locale ou application de bureau.
+- GPU auto-détecté (NVIDIA, AMD, Intel, Apple Silicon)\u00a0; ~2–3× plus rapide que CPU seul sur des charges d\u2019inférence représentatives, selon le journal des versions.
+- GPU auto-détecté (NVIDIA, AMD, Intel, Apple Silicon)\u00a0; ~2–3× plus rapide sur des charges d\u2019inférence représentatives, selon le journal des versions.
+- PromptQuorum n\u2019a pas testé MinerU en conditions réelles. Toutes les informations proviennent de github.com/opendatalab/MinerU et opendatalab.com, lus le 18 décembre 2026.
+- **Formats d\u2019entrée\u00a0:** PDF, DOCX, PPTX, XLSX, HTML, EPUB, images et d\u2019autres (RTF, OpenDocument, OFD, MHTML, CSV)\u00a0; hors PDF et images, la documentation indique que seul le niveau flash est utilisé.
+- **Formats de sortie\u00a0:** Markdown (par défaut), HTML, LaTeX, DOCX et EPUB (parmi les cibles d\u2019export listées par le projet\u00a0; chaque CLI/API n\u2019en expose qu\u2019une partie).
+- **GPU\u00a0:** auto-détecté\u00a0; ~2–3× plus rapide que CPU seul sur des charges d\u2019inférence représentatives, selon le journal des versions.
+- Nécessite Python 3.11–3.14. MinerU est une bibliothèque Python et une CLI. Le projet renvoie aussi vers une version web hébergée (mineru.net)\u00a0; il existe aussi une application de bureau\u00a0; le README décrit l\u2019installation Python. Un environnement virtuel est recommandé.
+- **Application de bureau\u00a0:** téléchargement gratuit pour Windows et macOS sur [mineru.net/client](https://mineru.net/client), selon le site (traitement des données non évalué).
+- **Ligne de commande\u00a0:** mineru-kit parse document.pdf -o document.md --tier standard analyse toutes les pages d\u2019un fichier.
+- **Interface web locale\u00a0:** mineru-kit webui
+- **Démo en ligne\u00a0:** [démo web MinerU](https://opendatalab.github.io/MinerU/demo/)
+- **Site web\u00a0:** [mineru.net](https://mineru.net)
+- **Politique de confidentialité\u00a0:** [politique d\u2019OpenDataLab](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html) (en chinois, liée depuis mineru.net)
+- Selon sa documentation, MinerU produit du LaTeX et fusionne les tableaux inter-pages\u00a0; consultez la documentation de Docling et de Marker pour les mêmes fonctions avant de choisir. Docling propose MCP via le paquet séparé docling-mcp\u00a0; Marker utilise Surya OCR.
+- Non. MinerU fonctionne sur CPU. Le GPU est détecté automatiquement sur NVIDIA, AMD, Intel et Apple Silicon\u00a0; le journal des versions indique environ 2–3× la vitesse du CPU sur des charges d\u2019inférence représentatives, la vitesse réelle dépend de votre matériel et du type de document. Le REA
+- pip install mineru dans un environnement Python 3.11–3.14. Sans terminal, mineru.net propose une application de bureau.
+- Markdown (par défaut), HTML, LaTeX, DOCX et EPUB (parmi les cibles d\u2019export listées par le projet\u00a0; chaque CLI/API n\u2019en expose qu\u2019une partie).
+- Le README ne décrit aucun serveur MCP pour la v4.4.6. Pour le MCP, envisagez Docling (paquet séparé docling-mcp).
+- v4.4.6, publiée le 13 décembre 2026 (GitHub Releases)\u00a0; dernière mise à jour du dépôt le 18 décembre 2026. Vérifié le 18 décembre 2026.
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (lu le 18 décembre 2026).
+- [opendatalab.com](https://opendatalab.com) (lu le 18 décembre 2026).
+- MinerUはOpenDataLabが開発するソースコード公開のPython製ライブラリで、MinerU Open Source License（Apache 2.0に追加条件を加えたもの）で提供されており、PDF・DOCX・PPTX・XLSX・HTML・EPUB・画像をMarkdown・HTML・LaTeX・DOCX・EPUBに変換します。本レビューは[MinerU GitHubリポジトリ](https://github.com/opendatalab/MinerU)と[opendatalab.com](https://opendatalab.com)（2026年12月18日参照）をもとに作
+- **MinerU（GitHub星${st.ja('mineru')}）はPDF・DOCX・PPTX・XLSX・HTML・EPUB・画像をMarkdown・HTML・LaTeX・DOCX・EPUBに変換します；デフォルトでローカル動作し、MinerU Open Source License（Apache 2.0＋追加条件）の範囲で無料、GPU加速・ページをまたぐ表結合に対応。** ローカルWeb画面があり、mineru.netはデスクトップアプリも提供。ライブラリのインストール：pip install mineru（Python 3.11–3.14）。
+- ページをまたぐ表結合とブロック単位の位置情報（引用用、ドキュメント記載）。
+- GPU自動検出（NVIDIA/AMD/Intel/Apple Silicon）；変更履歴によると代表的な推論ワークロードでCPU比約2–3倍速。
+- GPU自動検出；変更履歴によると代表的な推論ワークロードでCPU比約2–3倍速。
+- PromptQuorumはMinerUを実機テストしていません。すべての情報はgithub.com/opendatalab/MinerUおよびopendatalab.com（2026年12月18日参照）に基づいています。
+- **入力形式：** PDF・DOCX・PPTX・XLSX・HTML・EPUB・画像のほか、RTF・OpenDocument・OFD・MHTML・CSVなど。ドキュメントによるとPDFと画像以外はflash階層のみで解析されます。
+- **出力形式：** Markdown（デフォルト）・HTML・LaTeX・DOCX・EPUB（プロジェクトが挙げるエクスポート対象の一部。各CLI/APIが提供するのは一部のみ）。
+- **ページをまたぐ表結合：** 複数ページにまたがる表を1つに結合（ドキュメント記載）。
+- **GPU自動検出：** NVIDIA/AMD/Intel/Apple Siliconで、変更履歴によると代表的な推論ワークロードでCPU比約2–3倍速。
+- Python 3.11–3.14が必要。MinerUはPythonライブラリとCLIです。プロジェクトはホスト版Webサービス（mineru.net）も案内しており、デスクトップアプリもあります。READMEで説明されているのはPythonでの導入です。仮想環境推奨。
+- **デスクトップアプリ：** サイトによると[mineru.net/client](https://mineru.net/client)からWindows・macOS版を無料でダウンロードできます（データの扱いは未確認）。
+- **コマンドライン：** mineru-kit parse document.pdf -o document.md --tier standard で1ファイルの全ページを解析します。
+- **ローカルWeb画面：** mineru-kit webui
+- **オンラインデモ：** [MinerUウェブデモ](https://opendatalab.github.io/MinerU/demo/)
+- **公式サイト：** [mineru.net](https://mineru.net)
+- **プライバシーポリシー：** [OpenDataLabのポリシー](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html)（中国語、mineru.netからリンク）
+- READMEによると、Doclibコンポーネントには利用状況・診断テレメトリ（初期状態は有効、文書内容・抽出テキスト・ファイル名・検索クエリは含まれない）があり、mineru telemetry disableまたはDoclibサーバー環境でのMINERU_TELEMETRY_DISABLED=1で無効化できます。
+- MinerUのドキュメントにはLaTeX出力とページをまたぐ表結合が記載されています。DoclingとMarkerの同等機能は、選ぶ前にそれぞれのドキュメントでご確認ください。DoclingはMCPを別パッケージ（docling-mcp）で提供し、MarkerはSurya OCRを使用します。
+- いいえ。CPUで動作します。GPU（NVIDIA/AMD/Intel/Apple Silicon）は自動検出されます。変更履歴では代表的な推論ワークロードでCPUの約2–3倍の速度とされ、実際の速度はハードウェアと文書の種類によります。READMEの最小メモリは2GB（basic階層・ONNX）から16GBです。
+- Python 3.11–3.14環境でpip install mineruを実行してください。ターミナルを使わない場合はmineru.netのデスクトップアプリがあります。
+- Markdown（デフォルト）・HTML・LaTeX・DOCX・EPUB（プロジェクトが挙げるエクスポート対象の一部。各CLI/APIが提供するのは一部のみ）。
+- READMEにはv4.4.6のMCPサーバーの記載がありません。MCP統合にはDocling（別パッケージdocling-mcp）を検討してください。
+- 複数のPDFページにまたがる表を検出し、出力で1つの表として再構成します（ドキュメント記載の機能）。
+- v4.4.6（2026年12月13日リリース、GitHub Releases）。リポジトリの最終更新は2026年12月18日。2026年12月18日確認。
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU)（2026-12-18参照）。
+- [opendatalab.com](https://opendatalab.com)（2026-12-18参照）。
+- MinerU 是由 OpenDataLab 维护、源码公开的 Python 库，采用 MinerU Open Source License（在 Apache 2.0 基础上增加附加条款），可将 PDF、DOCX、PPTX、XLSX、HTML、EPUB 和图片转换为 Markdown、HTML、LaTeX、DOCX 和 EPUB，支持跨页表格合并、边界框和 GPU 加速。本评测基于 [MinerU GitHub 仓库](https://github.com/opendatalab/MinerU) 和 [opendatalab.com](https://opendatalab.com)（2026 
+- **MinerU（GitHub ${st.zh('mineru')} 星）将 PDF、DOCX、PPTX、XLSX、HTML、EPUB 和图片转换为 Markdown、HTML、LaTeX、DOCX 和 EPUB；默认在本地运行，在 MinerU Open Source License（Apache 2.0 加附加条款）范围内免费，支持 GPU 加速和跨页表格合并。** 提供本地网页界面，mineru.net 另有桌面客户端。库的安装命令：pip install mineru（Python 3.11–3.14）。
+- 跨页表格合并和用于引用的块级定位信息（文档记载）。
+- GPU 自动检测（NVIDIA/AMD/Intel/Apple Silicon）；更新日志称在代表性推理工作负载上约比 CPU 快 2–3 倍。
+- GPU 自动检测；更新日志称在代表性推理工作负载上约比 CPU 快 2–3 倍。
+- PromptQuorum 未对 MinerU 进行实机测试。所有信息来自 github.com/opendatalab/MinerU 和 opendatalab.com（2026 年 12 月 18 日查阅）。
+- **输入格式：** PDF、DOCX、PPTX、XLSX、HTML、EPUB 及常见图片格式，还包括 RTF、OpenDocument、OFD、MHTML、CSV 等；据文档，PDF 和图片以外的格式仅以 flash 档解析。
+- **输出格式：** Markdown（默认）、HTML、LaTeX、DOCX 和 EPUB（为项目所列导出目标中的一部分；各 CLI/API 仅提供其中一个子集）。
+- **GPU 自动检测：** NVIDIA/AMD/Intel/Apple Silicon，更新日志称在代表性推理工作负载上约快 2–3 倍。
+- 需要 Python 3.11–3.14。MinerU 是 Python 库和命令行工具；项目还链接了托管网页版（mineru.net），另有桌面客户端；README 介绍的是 Python 安装方式。推荐使用虚拟环境。
+- **桌面客户端：** 据官网，可在 [mineru.net/client](https://mineru.net/client) 免费下载 Windows 和 macOS 版（未评估其数据处理方式）。
+- **命令行：** mineru-kit parse document.pdf -o document.md --tier standard 解析单个文件的全部页面。
+- **本地网页界面：** mineru-kit webui
+- **在线演示：** [MinerU 网页演示](https://opendatalab.github.io/MinerU/demo/)
+- **官方网站：** [mineru.net](https://mineru.net)
+- **隐私政策：** [OpenDataLab 隐私政策](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html)（中文，由 mineru.net 链接）
+- MinerU 的文档记载了 LaTeX 输出和跨页表格合并；选择前请查阅 Docling 和 Marker 的文档，确认是否具备相同功能。Docling 通过独立软件包 docling-mcp 提供 MCP 支持；Marker 使用 Surya OCR。
+- 不需要。MinerU 可在 CPU 上运行。GPU 会被自动检测；更新日志称在代表性推理工作负载上约为 CPU 速度的 2–3 倍，实际速度取决于您的硬件和文档类型。README 列出的最低内存从 2 GB（basic 档，ONNX）到 16 GB。
+- 在 Python 3.11–3.14 环境中运行 pip install mineru，推荐使用虚拟环境。不想用终端的话，mineru.net 提供桌面客户端。
+- Markdown（默认）、HTML、LaTeX、DOCX 和 EPUB（为项目所列导出目标中的一部分；各 CLI/API 仅提供其中一个子集）。
+- README 未描述 v4.4.6 的 MCP 服务器。需要 MCP 集成时请考虑 Docling（独立软件包 docling-mcp）。
+- 能。跨多页的表格会被检测并合并为单个表格（文档记载的功能）。
+- v4.4.6，2026 年 12 月 13 日发布（GitHub Releases）；仓库最近更新于 2026 年 12 月 18 日。2026 年 12 月 18 日确认。
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU)（2026-12-18 查阅）。
+- [opendatalab.com](https://opendatalab.com)（2026-12-18 查阅）。
+- MinerU es una biblioteca Python con código fuente público, mantenida por OpenDataLab y distribuida bajo la MinerU Open Source License (Apache 2.0 con condiciones adicionales), que convierte PDF, DOCX, PPTX, XLSX, HTML, EPUB e imágenes a Markdown, HTML, LaTeX, DOCX y EPUB. Esta reseña se basa en el [
+- **MinerU (${st.es('mineru')} estrellas en GitHub) convierte PDF, archivos de Office e imágenes a Markdown para RAG, funciona en local por defecto y es gratuito bajo los umbrales de su licencia.** Se usa como biblioteca Python, CLI, web local o escritorio.
+- GPU auto-detectada (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× más rápido que CPU en cargas de inferencia representativas, según el registro de cambios.
+- GPU auto-detectada; ~2–3× más rápido que CPU solo en cargas de inferencia representativas, según el registro de cambios.
+- PromptQuorum no ha probado MinerU en condiciones reales. Toda la información proviene de github.com/opendatalab/MinerU y opendatalab.com, consultados el 18 de diciembre de 2026.
+- **Formatos de entrada:** PDF, DOCX, PPTX, XLSX, HTML, EPUB, imágenes y otros como RTF, OpenDocument, OFD, MHTML y CSV; según la documentación, los formatos distintos de PDF e imágenes solo se analizan en el nivel flash.
+- **Formatos de salida:** Markdown, HTML, LaTeX, DOCX y EPUB (entre los destinos de exportación que indica el proyecto; cada CLI/API solo ofrece un subconjunto).
+- **GPU auto-detectada:** NVIDIA, AMD, Intel, Apple Silicon; ~2–3× la velocidad de la CPU en cargas de inferencia representativas, según el registro de cambios.
+- Requiere Python 3.11–3.14. MinerU es una biblioteca Python y CLI. El proyecto también enlaza una versión web alojada (mineru.net); también hay una aplicación de escritorio; el README describe la instalación con Python. Se recomienda entorno virtual.
+- **Aplicación de escritorio:** descarga gratuita para Windows y macOS en [mineru.net/client](https://mineru.net/client), según el sitio (no se evaluó su tratamiento de datos).
+- **Línea de comandos:** mineru-kit parse document.pdf -o document.md --tier standard analiza todas las páginas de un archivo.
+- **Interfaz web local:** mineru-kit webui
+- **Demo en línea:** [demo web de MinerU](https://opendatalab.github.io/MinerU/demo/)
+- **Sitio web:** [mineru.net](https://mineru.net)
+- **Política de privacidad:** [política de OpenDataLab](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html) (en chino, enlazada desde mineru.net)
+- Según su documentación, MinerU produce LaTeX y fusiona tablas inter-página; consulta la documentación de Docling y Marker para comprobar si ofrecen lo mismo antes de elegir. Docling ofrece compatibilidad con MCP mediante el paquete independiente docling-mcp; Marker usa OCR Surya.
+- No. Funciona en CPU. La GPU se detecta automáticamente en NVIDIA, AMD, Intel y Apple Silicon; el registro de cambios indica aproximadamente 2–3× la velocidad de la CPU en cargas de inferencia representativas, y la velocidad real depende de tu hardware y del tipo de documento. El README indica una me
+- pip install mineru en un entorno Python 3.11–3.14. Si no quieres usar la terminal, mineru.net ofrece una aplicación de escritorio.
+- Markdown, HTML, LaTeX, DOCX y EPUB (entre los destinos de exportación que indica el proyecto; cada CLI/API solo ofrece un subconjunto).
+- El README no describe un servidor MCP para v4.4.6. Para MCP, considera Docling (paquete independiente docling-mcp).
+- v4.4.6, lanzada el 13 de diciembre de 2026 (GitHub Releases); última actualización del repositorio el 18 de diciembre de 2026. Verificado el 18 de diciembre de 2026.
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (consultado 2026-12-18).
+- [opendatalab.com](https://opendatalab.com) (consultado 2026-12-18).
+- MinerU é uma biblioteca Python com código-fonte público, mantida pelo OpenDataLab e distribuída sob a MinerU Open Source License (Apache 2.0 com condições adicionais), que converte PDF, DOCX, PPTX, XLSX, HTML, EPUB e imagens para Markdown, HTML, LaTeX, DOCX e EPUB. Esta avaliação baseia-se no [repos
+- **MinerU (${st.pt('mineru')} estrelas no GitHub) converte PDF, arquivos do Office e imagens em Markdown para RAG, roda localmente por padrão e é gratuito abaixo dos limites da licença.** Use como biblioteca Python, CLI, interface web ou desktop.
+- GPU auto-detectada (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× mais rápido que CPU em cargas de inferência representativas, segundo o registro de alterações.
+- GPU auto-detectada; ~2–3× mais rápido que apenas CPU em cargas de inferência representativas, segundo o registro de alterações.
+- O PromptQuorum não testou o MinerU. Todas as informações provêm de github.com/opendatalab/MinerU e opendatalab.com, consultados em 18/12/2026.
+- **Formatos de entrada:** PDF, DOCX, PPTX, XLSX, HTML, EPUB, imagens e outros como RTF, OpenDocument, OFD, MHTML e CSV; segundo a documentação, formatos além de PDF e imagens são analisados apenas no nível flash.
+- **Formatos de saída:** Markdown, HTML, LaTeX, DOCX e EPUB (entre os destinos de exportação listados pelo projeto; cada CLI/API oferece apenas um subconjunto).
+- **GPU auto-detectada:** NVIDIA, AMD, Intel, Apple Silicon; ~2–3× a velocidade da CPU em cargas de inferência representativas, segundo o registro de alterações.
+- Requer Python 3.11–3.14. MinerU é uma biblioteca Python e CLI. O projeto também aponta uma versão web hospedada (mineru.net); há também um aplicativo de desktop; o README descreve a instalação em Python. Ambiente virtual recomendado.
+- **Aplicativo de desktop:** download gratuito para Windows e macOS em [mineru.net/client](https://mineru.net/client), segundo o site (o tratamento de dados não foi avaliado).
+- **Linha de comando:** mineru-kit parse document.pdf -o document.md --tier standard analisa todas as páginas de um arquivo.
+- **Interface web local:** mineru-kit webui
+- **Demonstração online:** [demo web do MinerU](https://opendatalab.github.io/MinerU/demo/)
+- **Site:** [mineru.net](https://mineru.net)
+- **Política de privacidade:** [política do OpenDataLab](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html) (em chinês, com link no mineru.net)
+- Segundo a documentação, o MinerU produz LaTeX e funde tabelas entre páginas; consulte a documentação do Docling e do Marker para verificar se oferecem o mesmo antes de escolher. O Docling oferece suporte a MCP pelo pacote separado docling-mcp; o Marker usa OCR Surya.
+- Não. Funciona em CPU. A GPU é detectada automaticamente em NVIDIA, AMD, Intel e Apple Silicon; o registro de alterações indica aproximadamente 2–3× a velocidade da CPU em cargas de inferência representativas, e a velocidade real depende do seu hardware e do tipo de documento. O README indica memória
+- pip install mineru em um ambiente Python 3.11–3.14. Sem terminal, o mineru.net oferece um aplicativo de desktop.
+- Markdown, HTML, LaTeX, DOCX e EPUB (entre os destinos de exportação listados pelo projeto; cada CLI/API oferece apenas um subconjunto).
+- O README não descreve um servidor MCP para a v4.4.6. Para MCP, considere o Docling (pacote separado docling-mcp).
+- v4.4.6, lançada em 13 de dezembro de 2026 (GitHub Releases); última atualização do repositório em 18 de dezembro de 2026. Verificado em 18/12/2026.
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (consultado 18/12/2026).
+- [opendatalab.com](https://opendatalab.com) (consultado 18/12/2026).
+- MinerU مكتبة Python ذات شيفرة مصدرية متاحة يصونها OpenDataLab وتُوزَّع بموجب MinerU Open Source License (مبنية على Apache 2.0 مع شروط إضافية)، وتحوّل PDF وDOCX وPPTX وXLSX وHTML وEPUB والصور إلى Markdown وHTML وLaTeX وDOCX وEPUB. تستند هذه المراجعة إلى [مستودع MinerU على GitHub](https://github.com/o
+- مراجعة MinerU: محلّل بترخيص Apache 2.0 مع شروط إضافية وOCR ودمج الجداول عبر الصفحات وGPU. pip install mineru مع تطبيق سطح مكتب.
+- **MinerU (${st.ar('mineru')} نجمة على GitHub) يحوّل PDF وملفات Office والصور إلى Markdown لأنظمة RAG، ويعمل محليًا افتراضيًا ومجاني ضمن عتبات ترخيصه.** يُستخدم كمكتبة Python أو CLI أو واجهة ويب محلية أو تطبيق سطح مكتب.
+- GPU تلقائي (NVIDIA/AMD/Intel/Apple Silicon)؛ ~2–3× أسرع من CPU فقط في أحمال استدلال تمثيلية، بحسب سجل التغييرات.
+- GPU تلقائي (NVIDIA/AMD/Intel/Apple Silicon)؛ ~2–3× أسرع من CPU في أحمال استدلال تمثيلية، بحسب سجل التغييرات.
+- لم يختبر PromptQuorum MinerU بشكل عملي. جميع المعلومات مصدرها github.com/opendatalab/MinerU وopendatalab.com، تاريخ المراجعة 2026-12-18.
+- **صيغ الإدخال:** PDF وDOCX وPPTX وXLSX وHTML وEPUB والصور، وصيغ أخرى مثل RTF وOpenDocument وOFD وMHTML وCSV؛ وبحسب الوثائق تُحلَّل الصيغ غير PDF والصور بمستوى flash فقط.
+- **صيغ الإخراج:** Markdown وHTML وLaTeX وDOCX وEPUB (من بين أهداف التصدير التي يذكرها المشروع؛ وكل CLI/API يتيح مجموعة فرعية منها).
+- **GPU تلقائي:** NVIDIA/AMD/Intel/Apple Silicon؛ ~2–3× أسرع من CPU في أحمال استدلال تمثيلية، بحسب سجل التغييرات.
+- يتطلب Python 3.11–3.14. MinerU مكتبة Python وأداة CLI. يشير المشروع أيضًا إلى نسخة ويب مستضافة (mineru.net)، ويوجد أيضًا تطبيق لسطح المكتب، أما README فيشرح التثبيت عبر Python. البيئة الافتراضية موصى بها.
+- **تطبيق سطح المكتب:** تنزيل مجاني لنظامي Windows وmacOS من [mineru.net/client](https://mineru.net/client) بحسب الموقع (لم تُقيَّم طريقة معالجته للبيانات).
+- **سطر الأوامر:** mineru-kit parse document.pdf -o document.md --tier standard يحلل جميع صفحات ملف واحد.
+- **واجهة ويب محلية:** mineru-kit webui
+- **عرض تجريبي على الإنترنت:** [عرض MinerU](https://opendatalab.github.io/MinerU/demo/)
+- **الموقع الرسمي:** [mineru.net](https://mineru.net)
+- **سياسة الخصوصية:** [سياسة OpenDataLab](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html) (بالصينية، مرتبطة من mineru.net)
+- تذكر وثائق MinerU إخراج LaTeX ودمج الجداول عبر الصفحات؛ راجع وثائق Docling وMarker للتحقق من الميزات نفسها قبل الاختيار. يوفّر Docling دعم MCP عبر حزمة منفصلة هي docling-mcp؛ Marker يستخدم OCR Surya.
+- لا. يعمل على CPU. يُكتشف GPU تلقائيًا على NVIDIA وAMD وIntel وApple Silicon؛ ويذكر سجل التغييرات نحو 2–3× سرعة CPU في أحمال استدلال تمثيلية، وتعتمد السرعة الفعلية على عتادك ونوع المستند. ويذكر README حدًا أدنى للذاكرة من 2 جيجابايت (مستوى basic مع ONNX) إلى 16 جيجابايت.
+- pip install mineru في بيئة Python 3.11–3.14. ودون طرفية، يقدم mineru.net تطبيقًا لسطح المكتب.
+- Markdown وHTML وLaTeX وDOCX وEPUB (من بين أهداف التصدير التي يذكرها المشروع؛ وكل CLI/API يتيح مجموعة فرعية منها).
+- لا يصف README خادم MCP للإصدار v4.4.6. للتكامل مع MCP فكِّر في Docling (حزمة docling-mcp المنفصلة).
+- v4.4.6، صدر 13 ديسمبر 2026 (GitHub Releases)؛ وآخر تحديث للمستودع 18 ديسمبر 2026. تم التحقق في 18 ديسمبر 2026.
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (تاريخ المراجعة 2026-12-18).
+- [opendatalab.com](https://opendatalab.com) (تاريخ المراجعة 2026-12-18).
+- MinerU는 OpenDataLab이 유지 관리하는 소스 공개 Python 라이브러리로, MinerU Open Source License(Apache 2.0에 추가 조건을 더한 라이선스)로 배포되며, PDF·DOCX·PPTX·XLSX·HTML·EPUB·이미지를 Markdown·HTML·LaTeX·DOCX·EPUB으로 변환합니다. 본 리뷰는 [MinerU GitHub 저장소](https://github.com/opendatalab/MinerU)와 [opendatalab.com](https://opendatalab.com)을 기반으로 
+- **MinerU(GitHub 별 ${st.ko('mineru')}개)는 PDF·DOCX·PPTX·XLSX·HTML·EPUB·이미지를 Markdown·HTML·LaTeX·DOCX·EPUB으로 변환합니다; 기본적으로 로컬에서 동작하며 MinerU Open Source License(Apache 2.0+추가 조건) 범위 내에서 무료, GPU 가속·페이지 간 표 병합 지원.** 로컬 웹 화면이 있으며 mineru.net은 데스크톱 앱도 제공합니다. 라이브러리 설치: pip install mineru(Python 3.11–3.14).
+- 페이지 간 표 병합 및 인용용 블록 수준 위치 정보(문서 기재).
+- GPU 자동 감지(NVIDIA/AMD/Intel/Apple Silicon); 변경 로그에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도.
+- GPU 자동 감지; 변경 로그에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도.
+- PromptQuorum은 MinerU를 직접 테스트하지 않았습니다. 모든 정보는 github.com/opendatalab/MinerU와 opendatalab.com(2026년 12월 18일 조회)을 기반으로 합니다.
+- **입력 형식:** PDF·DOCX·PPTX·XLSX·HTML·EPUB 및 이미지, 그리고 RTF·OpenDocument·OFD·MHTML·CSV 등. 문서에 따르면 PDF와 이미지 외의 형식은 flash 등급으로만 파싱됩니다.
+- **출력 형식:** Markdown(기본)·HTML·LaTeX·DOCX·EPUB(프로젝트가 안내하는 내보내기 대상 중 일부이며, 각 CLI/API는 그중 일부만 제공).
+- **GPU 자동 감지:** NVIDIA/AMD/Intel/Apple Silicon; 변경 로그에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도.
+- Python 3.11–3.14 필요. MinerU는 Python 라이브러리 및 CLI입니다. 프로젝트는 호스팅 웹 버전(mineru.net)도 안내하며, 데스크톱 앱도 있고, README는 Python 설치를 설명합니다. 가상 환경 권장.
+- **데스크톱 앱:** 사이트에 따르면 [mineru.net/client](https://mineru.net/client)에서 Windows·macOS용을 무료로 내려받을 수 있습니다(데이터 처리 방식은 평가하지 않음).
+- **명령줄:** mineru-kit parse document.pdf -o document.md --tier standard 명령은 파일 하나의 모든 페이지를 파싱합니다.
+- **로컬 웹 화면:** mineru-kit webui
+- **온라인 데모:** [MinerU 웹 데모](https://opendatalab.github.io/MinerU/demo/)
+- **공식 웹사이트:** [mineru.net](https://mineru.net)
+- **개인정보 처리방침:** [OpenDataLab 처리방침](https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html)(중국어, mineru.net에서 연결)
+- MinerU의 문서에는 LaTeX 출력과 페이지 간 표 병합이 기재되어 있습니다. 선택하기 전에 Docling과 Marker 문서에서 같은 기능이 있는지 확인하세요. Docling은 별도 패키지 docling-mcp로 MCP를 지원하고, Marker는 Surya OCR을 사용합니다.
+- 아니요. CPU에서 동작하며, GPU는 NVIDIA/AMD/Intel/Apple Silicon에서 자동 감지됩니다. 변경 로그는 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도라고 밝히며, 실제 속도는 하드웨어와 문서 유형에 따라 다릅니다. README가 밝힌 최소 메모리는 2GB(basic 등급, ONNX)에서 16GB입니다.
+- Python 3.11–3.14 환경에서 pip install mineru를 실행합니다. 가상 환경 권장. 터미널 없이 쓰려면 mineru.net의 데스크톱 앱이 있습니다.
+- Markdown(기본)·HTML·LaTeX·DOCX·EPUB(프로젝트가 안내하는 내보내기 대상 중 일부이며, 각 CLI/API는 그중 일부만 제공).
+- README에는 v4.4.6의 MCP 서버에 대한 설명이 없습니다. MCP 통합은 Docling(별도 패키지 docling-mcp)을 고려하세요.
+- 여러 PDF 페이지에 걸친 표를 감지해 출력에서 하나의 표로 재구성합니다(문서 기재).
+- v4.4.6, 2026년 12월 13일 릴리스(GitHub Releases). 저장소의 마지막 업데이트는 2026년 12월 18일입니다. 2026년 12월 18일 확인.
+- [github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (2026-12-18 조회).
+- [opendatalab.com](https://opendatalab.com) (2026-12-18 조회).

@@ -1,6 +1,9 @@
 // Local AI App Directory — MinerU (layer: document parsing / extraction library for RAG and LLM pipelines)
 // Added 2026-11-15. Facts read 2026-11-15 from github.com/opendatalab/MinerU (README, LICENSE.md, GitHub API repo + releases).
 // Not tested hands-on.
+// REFRESH 2026-12-18: latest release mineru-4.4.6-released (2026-12-13), repo pushed 2026-12-18; README now lists minimum RAM
+// 2 GB (basic, ONNX) to 16 GB; mineru.net/client offers a desktop client (Windows/macOS seen) -> installEffort 'installer';
+// hqCountry CN from the OpenDataLab privacy policy linked by mineru.net (operator in Shanghai, data stored in China). Notes below dated 2026-11 are history.
 // WHAT: source-available document parser by OpenDataLab; PDF, DOCX, PPTX, XLSX, images, EPUB, HTML/MHTML, RTF, OFD,
 // ODT/ODS/ODP, CSV/TSV in; Markdown / HTML / LaTeX / DOCX / EPUB / PDF / Structured Content among the README's export targets (each CLI/API exposes a subset) out; cross-page table merging, bounding boxes, OCR.
 // MCP: MinerU has an "agent skill" system but no explicit MCP protocol; mcp omitted from compare.
@@ -37,7 +40,8 @@ export const app: ToolRecord = {
   engine: 'library',
   license: 'MinerU Open Source License', // Apache 2.0-based with additional terms (LICENSE.md): commercial thresholds + attribution for online services
   price: 'free', // free below the licence thresholds; no paid tier
-  hardware: { ramGb: null, vramGb: null, cpuOnly: false }, // no RAM/VRAM stated; GPU optional (auto-detected on Intel/AMD/NVIDIA/Apple Silicon)
+  hardware: { ramGb: 2, vramGb: null, cpuOnly: false }, // README 2026-12-18 minimum RAM for the basic ONNX tier; GPU optional
+  hqCountry: 'CN', // OpenDataLab privacy policy linked from mineru.net, read 2026-12-18
   stars: 83699, // github.com/opendatalab/MinerU, GitHub API 2026-11-15
   addedDate: '2026-11-15',
   status: 'listed',
@@ -47,8 +51,9 @@ export const app: ToolRecord = {
     web: 'https://opendatalab.com',
     github: 'https://github.com/opendatalab/MinerU',
   },
-  installEffort: 'one-command',
-  installEvidence: 'README (read 2026-11-15): pip install mineru; Python 3.11–3.14 required; virtual environment recommended. README does not describe a GUI installer.',
+  installEffort: 'installer',
+  installOn: ['win', 'mac'],
+  installEvidence: 'mineru.net/client (read 2026-12-18): desktop client downloads for Windows and macOS; README: pip install mineru, Python 3.11–3.14.',
   tagline: {
     en: 'Document parser with public source code that converts PDF, DOCX, PPTX, EPUB, HTML and images into Markdown, HTML and LaTeX with cross-page table merging and OCR; supports GPU acceleration on NVIDIA, AMD, Intel and Apple Silicon per the README',
     de: 'Dokumenten-Parser mit einsehbarem Quellcode, der PDF, DOCX, PPTX, EPUB, HTML und Bilder in Markdown, HTML und LaTeX umwandelt; unterstützt seitenübergreifende Tabellenzusammenführung, OCR und GPU-Beschleunigung auf NVIDIA, AMD, Intel und Apple Silicon laut README',
@@ -62,12 +67,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'mineru-review',
   pqReview: {
-    date: '2026-11-15',
-    version: 'v4.2.2',
-    versionSourceUrl: 'https://github.com/opendatalab/MinerU/releases/tag/mineru-4.2.2-released',
+    date: '2026-12-18',
+    version: 'v4.4.6',
+    versionSourceUrl: 'https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.6-released',
   },
   compare: { inputFormats: 'PDF, DOCX, PPTX, XLSX, HTML, EPUB, images', outputFormats: ['Markdown', 'HTML', 'LaTeX', 'DOCX', 'EPUB'], ocr: true, tableExtraction: true, boundingBoxes: true, languageBindings: 1 }, // verified 2026-11-15 from README, see header
-  lastVerifiedDate: '2026-11-15',
-  lastUpstreamUpdate: '2026-11-13', // GitHub API: pushed_at 2026-11-13 (latest release v4.2.2 on 2026-11-13), read 2026-11-15
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-18', // GitHub API: pushed_at 2026-12-18 (latest release v4.4.6 on 2026-12-13), read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/opendatalab/MinerU',
 }
