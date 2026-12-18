@@ -264,6 +264,17 @@
       .controls button { padding: 6px 12px; font-size: 12px; }
     }
 
+    [dir="rtl"] td { unicode-bidi: plaintext; text-align: right; }
+
+    @media (max-height: 700px), (max-width: 640px) {
+      .slide { justify-content: safe center; overflow-y: auto; }
+      .slide.faq { padding-top: 12px; padding-bottom: 28px; }
+      .slide.faq h2 { font-size: 20px; margin-bottom: 0; }
+      .slide.faq div { margin-top: 8px !important; margin-bottom: 6px !important; }
+      .slide.faq p { font-size: 13px !important; margin: 2px 0 0 !important; line-height: 1.35; }
+      .slide.faq strong { font-size: 14px; }
+    }
+
     @media print {
             .slide, .slide * { animation: none !important; opacity: 1 !important; }
             * {
@@ -317,7 +328,7 @@
             }
 
             .slide::before {
-                content: "https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=" attr(data-lang);
+                content: "promptquorum.com";
                 position: absolute;
                 bottom: 15mm;
                 left: 24mm;
@@ -427,7 +438,7 @@
                         h2: 'What an LLM Really Is',
                         items: [
                             '<strong>LLMs predict tokens</strong> — not facts. They generate statistically probable text sequences, not verified information.',
-                            '<strong>No understanding or retrieval</strong> — they process token sequences and output probability distributions across ~50,000–100,000 tokens.',
+                            '<strong>No understanding or retrieval</strong> — they process token sequences and output probability distributions across ~100,000–200,000 tokens.',
                             '<strong>Why they hallucinate</strong> — they predict likely text, not correct text. Contradictory training data = confident but false answers.'
                         ]
                     },
@@ -450,8 +461,8 @@
                         rows: [
                             { 'Input text': '"Hello, world!"', Tokens: '"Hello", ",", " world", "!"', 'Token count': '4' },
                             { 'Input text': '"Tokenization"', Tokens: '"Token", "ization"', 'Token count': '2' },
-                            { 'Input text': '"GPT-5.5"', Tokens: '"G", "PT", "-", "4", "o"', 'Token count': '5' },
-                            { 'Input text': '中文 (Chinese)', Tokens: 'subword units', 'Token count': '2–4 per model' }
+                            { 'Input text': '"ChatGPT"', Tokens: '"Chat", "GPT"', 'Token count': '2' },
+                            { 'Input text': '"你好世界" (Chinese)', Tokens: '"你好", "世界"', 'Token count': '2' }
                         ]
                     },
                     {
@@ -459,23 +470,23 @@
                         h2: 'How Transformer Attention Works',
                         items: [
                             '<strong>Q/K/V vectors</strong> — each token computes Query, Key, Value vectors; attention scores measure token-to-token relationships.',
-                            '<strong>Multi-head attention</strong> — runs attention in parallel across 96+ heads, each learning different patterns (syntax, semantics, coreference).',
-                            '<strong>"Lost in the Middle" effect</strong> — transformer attention weighs context beginning/end more than middle. Place critical instructions at start and end.'
+                            '<strong>Multi-head attention</strong> — runs attention in parallel across multiple heads, each learning different patterns (syntax, semantics, coreference).',
+                            '<strong>"Lost in the Middle" effect</strong> — models tend to use information at the start and end of a long context better than in the middle (Liu et al., 2023). Place critical instructions at start and end.'
                         ]
                     },
                     {
                         type: 'list',
                         h2: 'LLM Training Phases',
                         items: [
-                            'Pretraining: unsupervised next-token prediction on billions of tokens (web scale)',
+                            'Pretraining: unsupervised next-token prediction on web-scale data',
                             'Supervised Fine-Tuning (SFT): trained on curated instruction-response pairs',
                             'RLHF / DPO: human feedback shapes behavior (refusals, tone, safety guardrails)',
-                            'Constitutional AI: further refinement using principle-based guidelines'
+                            'Constitutional AI: the model critiques and revises answers against written principles (AI feedback)'
                         ]
                     },
                     {
                         type: 'table',
-                        h2: 'Inference Parameters',
+                        h2: 'Inference Parameters (where the model accepts them)',
                         columns: ['Parameter', 'Range', 'Effect', 'Recommended for'],
                         rows: [
                             { Parameter: 'Temperature', Range: '0.0–2.0', Effect: 'Sharpens (low) or flattens (high) probability', 'Recommended for': '0 for code/facts; 0.7 for text; 1.0 for creative' },
@@ -490,10 +501,10 @@
                         h2: 'Context Windows by Model',
                         columns: ['Model', 'Context window', '~Word equiv.', 'Doc limit'],
                         rows: [
-                            { Model: 'GPT-5.5', 'Context window': '128k tokens', '~Word equiv.': '96k words', 'Doc limit': '~200 pages' },
-                            { Model: 'Claude Opus 4.8', 'Context window': '200k tokens', '~Word equiv.': '150k words', 'Doc limit': '~300 pages' },
-                            { Model: 'Gemini 3.1 Pro', 'Context window': '2M tokens', '~Word equiv.': '1.5M words', 'Doc limit': '~3000 pages' },
-                            { Model: 'LLaMA 3.1 70B', 'Context window': '128k tokens', '~Word equiv.': '96k words', 'Doc limit': '~200 pages' }
+                            { Model: 'GPT-6.3 Astra', 'Context window': '1.05M tokens', '~Word equiv.': '790k words', 'Doc limit': '~1,600 pages' },
+                            { Model: 'Claude Opus 5.5', 'Context window': '1M tokens', '~Word equiv.': '555k words', 'Doc limit': '~1,150 pages' },
+                            { Model: 'Gemini 4 Carbon', 'Context window': '1M tokens', '~Word equiv.': '786k words', 'Doc limit': '~1,630 pages' },
+                            { Model: 'Llama 3.1 8B', 'Context window': '128k tokens', '~Word equiv.': '96k words', 'Doc limit': '~200pages' }
                         ]
                     },
                     {
@@ -501,10 +512,10 @@
                         h2: 'What This Means for Prompting',
                         items: [
                             '<strong>Token position matters</strong> — place critical instructions at start and end, not middle',
-                            '<strong>Temperature is a dial</strong> — 0 for code, 0.5–0.7 for content, >1.0 increases hallucination',
+                            '<strong>Temperature is a dial</strong> — 0 for code, 0.5–0.7 for content, >1.0 more varied, errors more likely',
                             '<strong>Token count is linear cost</strong> — every token in system prompt costs money across all users',
                             '<strong>Models hallucinate by design</strong> — always validate facts for high-stakes use',
-                            '<strong>Context window ≠ quality</strong> — 200k tokens doesn\'t mean equal attention to all 200k'
+                            '<strong>Context window ≠ quality</strong> — 1M tokens doesn\'t mean equal attention to all 1M'
                         ]
                     },
                     {
@@ -513,7 +524,7 @@
                         columns: ['Misconception', 'What actually happens', 'Prompt implication'],
                         rows: [
                             { Misconception: '"Model reads my document"', 'What actually happens': 'Processes token sequences, predicts continuations — no comprehension', 'Prompt implication': 'Be explicit about what to extract; don\'t assume inference' },
-                            { Misconception: '"Model remembers our chat"', 'What actually happens': 'Each API call is stateless; history must be in context window', 'Prompt implication': 'Include prior context in system prompt or history' },
+                            { Misconception: '"Model remembers our chat"', 'What actually happens': 'The model keeps no memory between calls; if the app does not store history, include it', 'Prompt implication': 'Include prior context in system prompt or history' },
                             { Misconception: '"Model knows today\'s date"', 'What actually happens': 'Has training cutoff; doesn\'t know current date unless told', 'Prompt implication': 'Inject current date for time-sensitive tasks' },
                             { Misconception: '"Higher temperature = smarter"', 'What actually happens': 'Temperature controls sampling randomness, not capability', 'Prompt implication': 'Use low T for analysis, high T for variations' },
                             { Misconception: '"Model counts characters reliably"', 'What actually happens': 'Token boundaries are subword units; not a native skill', 'Prompt implication': 'Don\'t trust model for precise word counts' }
@@ -527,7 +538,7 @@
                             '<strong>Learn transformer architecture</strong> — embeddings, attention, output projection (conceptually)',
                             '<strong>Understand why hallucination happens</strong> — they predict likely tokens, not correct facts',
                             '<strong>Experiment with temperature</strong> — try T=0.0, 0.7, 1.5 to see variation firsthand',
-                            '<strong>Know context window limits</strong> — GPT-5.5 sees 128k tokens; old info gets forgotten'
+                            '<strong>Know context window limits</strong> — the model sees a fixed number of tokens; older content drops out'
                         ]
                     },
                     {
@@ -535,9 +546,9 @@
                         h2: 'Frequently Asked Questions',
                         faqs: [
                             { q: 'Do LLMs understand text like humans?', a: 'No. They predict statistically probable tokens based on training patterns. No comprehension, intent, or awareness — only weighted probability distributions.' },
-                            { q: 'What is a token?', a: 'The smallest unit an LLM processes. ~0.75 words in English, ~0.5 words in Chinese/Japanese. GPT-5.5 uses Byte Pair Encoding.' },
-                            { q: 'What does temperature do?', a: 'Controls sampling randomness. Temperature 0 = deterministic. 1.0 = standard. >1.5 = flattened distribution and high hallucination risk.' },
-                            { q: 'Why does position in prompts matter?', a: 'Transformer attention weighs beginning and end tokens more heavily than middle (lost in the middle effect). Place critical instructions at start and end.' }
+                            { q: 'What is a token?', a: 'The smallest unit an LLM processes. ~0.75 words in English; other languages differ. OpenAI tiktoken tokenizers use Byte Pair Encoding.' },
+                            { q: 'What does temperature do?', a: 'Controls sampling randomness. Temperature 0 = close to deterministic. 1.0 = standard. >1.5 = much more random; errors more likely.' },
+                            { q: 'Why does position in prompts matter?', a: 'Models tend to use information at the start and end of a long context better than in the middle (Liu et al., 2023). Place critical instructions at start and end.' }
                         ]
                     },
                     {
@@ -545,18 +556,18 @@
                         h2: 'Key Takeaways',
                         items: [
                             '<strong>LLMs predict tokens, not answers</strong> — statistically probable sequences, not verified facts',
-                            '<strong>1 token ≈ 0.75 words</strong> in English (50% denser in Chinese/Japanese)',
-                            '<strong>Temperature controls creativity vs. determinism</strong> — 0 for facts, 0.7 for balanced, >1.5 for high hallucination',
-                            '<strong>Context windows aren\'t memory</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M tokens',
-                            '<strong>Position is critical</strong> — transformers weight start/end more than middle (lost in the middle)',
+                            '<strong>1 token ≈ 0.75 words</strong> in English (other languages differ)',
+                            '<strong>Temperature controls creativity vs. determinism</strong> — 0 for facts, 0.7 for balanced, >1.5 much more random',
+                            '<strong>Context windows aren\'t memory</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M tokens',
+                            '<strong>Position is critical</strong> — information in the middle of a long context is used less reliably (lost in the middle)',
                             '<strong>RLHF shapes behavior, not core capability</strong> — refusals and tone come from fine-tuning'
                         ]
                     },
                     {
                         type: 'cta',
                         h2: 'Start Prompting Smarter Today',
-                        body: 'Apply LLM architecture understanding to your prompts. Use PromptQuorum to test temperature, top-p, and model differences side by side.',
-                        cta: 'Try PromptQuorum Free',
+                        body: 'Apply LLM architecture understanding to your prompts. Use PromptQuorum to compare models side by side; test temperature and top-p where the model accepts them.',
+                        cta: 'Try PromptQuorum',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -570,14 +581,14 @@
                         type: 'title',
                         h1: 'Wie LLMs wirklich funktionieren',
                         subtitle: 'Tokens, Aufmerksamkeit, Training und Inferenzparameter verstehen',
-                        link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=de'
+                        link: 'https://www.promptquorum.com/de/prompt-engineering/how-llms-actually-work'
                     },
                     {
                         type: 'list',
                         h2: 'Was ein LLM wirklich ist',
                         items: [
                             '<strong>LLMs sagen Tokens voraus</strong> — keine Fakten. Sie generieren statistisch wahrscheinliche Textsequenzen, keine verifizierten Informationen.',
-                            '<strong>Kein Verständnis oder Abruf</strong> — sie verarbeiten Tokensequenzen und geben Wahrscheinlichkeitsverteilungen über ~50.000–100.000 Tokens aus.',
+                            '<strong>Kein Verständnis oder Abruf</strong> — sie verarbeiten Tokensequenzen und geben Wahrscheinlichkeitsverteilungen über ~100.000–200.000 Tokens aus.',
                             '<strong>Warum sie halluzinieren</strong> — sie sagen wahrscheinliche Texte voraus, nicht korrekte Texte. Widersprüchliche Trainingsdaten = zuversichtlich aber falsch.'
                         ]
                     },
@@ -600,8 +611,8 @@
                         rows: [
                             { Eingabetext: '"Hello, world!"', Tokens: '"Hello", ",", " world", "!"', 'Anzahl Tokens': '4' },
                             { Eingabetext: '"Tokenization"', Tokens: '"Token", "ization"', 'Anzahl Tokens': '2' },
-                            { Eingabetext: '"GPT-5.5"', Tokens: '"G", "PT", "-", "4", "o"', 'Anzahl Tokens': '5' },
-                            { Eingabetext: '中文 (Chinesisch)', Tokens: 'Unterword-Einheiten', 'Anzahl Tokens': '2–4 pro Modell' }
+                            { Eingabetext: '"ChatGPT"', Tokens: '"Chat", "GPT"', 'Anzahl Tokens': '2' },
+                            { Eingabetext: '"你好世界" (Chinesisch)', Tokens: '"你好", "世界"', 'Anzahl Tokens': '2' }
                         ]
                     },
                     {
@@ -609,30 +620,30 @@
                         h2: 'Wie Transformer-Attention funktioniert',
                         items: [
                             '<strong>Q/K/V Vektoren</strong> — jeder Token berechnet Query-, Key-, Value-Vektoren; Aufmerksamkeitswerte messen Token-zu-Token-Beziehungen.',
-                            '<strong>Multi-Head Attention</strong> — läuft parallel über 96+ Köpfe, jeder lernt andere Muster (Syntax, Semantik, Koreferenz).',
-                            '<strong>"Lost in the Middle"-Effekt</strong> — Transformer gewichtet Kontextanfang/Ende stärker als Mitte. Kritische Anweisungen an Anfang und Ende.'
+                            '<strong>Multi-Head Attention</strong> — läuft parallel über mehrere Köpfe, jeder lernt andere Muster (Syntax, Semantik, Koreferenz).',
+                            '<strong>"Lost in the Middle"-Effekt</strong> — Modelle nutzen Informationen am Anfang und Ende eines langen Kontexts meist besser als in der Mitte (Liu et al., 2023). Kritische Anweisungen an Anfang und Ende.'
                         ]
                     },
                     {
                         type: 'list',
                         h2: 'LLM-Trainingsphasen',
                         items: [
-                            'Vortraining: unüberwachte Vorhersage des nächsten Tokens auf Milliarden von Tokens',
+                            'Vortraining: unüberwachte Vorhersage des nächsten Tokens auf Daten im Web-Maßstab',
                             'Überwachtes Fine-Tuning: trainiert auf kuratierten Anweisung-Antwort-Paaren',
                             'RLHF / DPO: menschliches Feedback prägt Verhalten (Verweigerungen, Ton, Sicherheit)',
-                            'Constitutional AI: weitere Verbesserung mit Prinzip-basierten Richtlinien'
+                            'Constitutional AI: Das Modell prüft und überarbeitet Antworten anhand schriftlicher Prinzipien (KI-Feedback)'
                         ]
                     },
                     {
                         type: 'table',
-                        h2: 'Inferenzparameter',
-                        columns: ['Parameter', 'Bereich', 'Wirkung', 'Empfohlen fur'],
+                        h2: 'Inferenzparameter (wenn das Modell sie annimmt)',
+                        columns: ['Parameter', 'Bereich', 'Wirkung', 'Empfohlen für'],
                         rows: [
-                            { Parameter: 'Temperatur', Bereich: '0,0–2,0', Wirkung: 'Schärft (niedrig) oder verflacht (hoch) Wahrscheinlichkeit', 'Empfohlen fur': '0 für Code/Fakten; 0,7 für Text; 1,0 für kreativ' },
-                            { Parameter: 'Top-p', Bereich: '0,0–1,0', Wirkung: 'Sampelt nur Tokens bis kumulatives p', 'Empfohlen fur': '0,9–0,95 für meiste; 0,5 für begrenzt' },
-                            { Parameter: 'Top-k', Bereich: '1 bis Vokabel', Wirkung: 'Begrenzt Sampling auf k wahrscheinlichste', 'Empfohlen fur': 'Selten verwendet; Top-p bevorzugt' },
-                            { Parameter: 'Max Tokens', Bereich: '1 bis Limit', Wirkung: 'Harter Stopp für Ausgangslänge', 'Empfohlen fur': 'Setzen auf 2× erwartete Länge' },
-                            { Parameter: 'Häufigkeitsstrafe', Bereich: '-2,0–2,0', Wirkung: 'Reduziert Wiederholung von Tokens', 'Empfohlen fur': '0,1–0,3 für lange Doku; 0 für Code' }
+                            { Parameter: 'Temperatur', Bereich: '0,0–2,0', Wirkung: 'Schärft (niedrig) oder verflacht (hoch) Wahrscheinlichkeit', 'Empfohlen für': '0 für Code/Fakten; 0,7 für Text; 1,0 für kreativ' },
+                            { Parameter: 'Top-p', Bereich: '0,0–1,0', Wirkung: 'Sampelt nur Tokens bis kumulatives p', 'Empfohlen für': '0,9–0,95 für meiste; 0,5 für begrenzt' },
+                            { Parameter: 'Top-k', Bereich: '1 bis Vokabulargröße', Wirkung: 'Begrenzt Sampling auf k wahrscheinlichste', 'Empfohlen für': 'Selten verwendet; Top-p bevorzugt' },
+                            { Parameter: 'Max Tokens', Bereich: '1 bis Limit', Wirkung: 'Harter Stopp für Ausgangslänge', 'Empfohlen für': 'Setzen auf 2× erwartete Länge' },
+                            { Parameter: 'Häufigkeitsstrafe', Bereich: '-2,0–2,0', Wirkung: 'Reduziert Wiederholung von Tokens', 'Empfohlen für': '0,1–0,3 für lange Doku; 0 für Code' }
                         ]
                     },
                     {
@@ -640,33 +651,33 @@
                         h2: 'Kontextfenster nach Modell',
                         columns: ['Modell', 'Kontextfenster', 'Wortäquiv.', 'Doku-Limit'],
                         rows: [
-                            { Modell: 'GPT-5.5', Kontextfenster: '128k Tokens', 'Wortäquiv.': '96k Wörter', 'Doku-Limit': '~200 Seiten' },
-                            { Modell: 'Claude Opus 4.8', Kontextfenster: '200k Tokens', 'Wortäquiv.': '150k Wörter', 'Doku-Limit': '~300 Seiten' },
-                            { Modell: 'Gemini 3.1 Pro', Kontextfenster: '2M Tokens', 'Wortäquiv.': '1,5M Wörter', 'Doku-Limit': '~3000 Seiten' },
-                            { Modell: 'LLaMA 3.1 70B', Kontextfenster: '128k Tokens', 'Wortäquiv.': '96k Wörter', 'Doku-Limit': '~200 Seiten' }
+                            { Modell: 'GPT-6.3 Astra', Kontextfenster: '1,05M Tokens', 'Wortäquiv.': '790k Wörter', 'Doku-Limit': '~1.600 Seiten' },
+                            { Modell: 'Claude Opus 5.5', Kontextfenster: '1M Tokens', 'Wortäquiv.': '555k Wörter', 'Doku-Limit': '~1.150 Seiten' },
+                            { Modell: 'Gemini 4 Carbon', Kontextfenster: '1M Tokens', 'Wortäquiv.': '786k Wörter', 'Doku-Limit': '~1.630 Seiten' },
+                            { Modell: 'Llama 3.1 8B', Kontextfenster: '128k Tokens', 'Wortäquiv.': '96k Wörter', 'Doku-Limit': '~200 Seiten' }
                         ]
                     },
                     {
                         type: 'list',
-                        h2: 'Bedeutung fur das Prompting',
+                        h2: 'Bedeutung für das Prompting',
                         items: [
                             '<strong>Tokenposition wichtig</strong> — kritische Anweisungen an Anfang und Ende, nicht Mitte',
-                            '<strong>Temperatur ist ein Regler</strong> — 0 für Code, 0,5–0,7 für Inhalt, >1,0 erhöht Halluzination',
+                            '<strong>Temperatur ist ein Regler</strong> — 0 für Code, 0,5–0,7 für Inhalt, >1,0 vielfältiger, Fehler wahrscheinlicher',
                             '<strong>Tokenanzahl kostet linear</strong> — jeder Token im System-Prompt kostet über alle Nutzer',
                             '<strong>Modelle halluzinieren konstruktionsbedingt</strong> — validieren Sie Fakten immer für wichtige Anwendungen',
-                            '<strong>Kontextfenster ≠ Qualität</strong> — 200k Tokens bedeutet nicht gleiche Aufmerksamkeit für alle'
+                            '<strong>Kontextfenster ≠ Qualität</strong> — 1M Tokens bedeutet nicht gleiche Aufmerksamkeit für alle'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'Häufige Missverständnisse',
-                        columns: ['Missverständnis', 'Was tatsächlich passiert', 'Bedeutung fur Prompts'],
+                        columns: ['Missverständnis', 'Was tatsächlich passiert', 'Bedeutung für Prompts'],
                         rows: [
-                            { Missverständnis: '"Modell liest mein Dokument"', 'Was tatsächlich passiert': 'Verarbeitet Tokensequenzen, sagt Fortsetzungen voraus — kein Verständnis', 'Bedeutung fur Prompts': 'Seien Sie explizit; nehmen Sie keine Schlussfolgerungen an' },
-                            { Missverständnis: '"Modell erinnert sich an unser Chat"', 'Was tatsächlich passiert': 'Jeder API-Aufruf ist zustandslos; Verlauf muss im Kontext sein', 'Bedeutung fur Prompts': 'Beziehen Sie vorherigen Kontext ein' },
-                            { Missverständnis: '"Modell kennt heutiges Datum"', 'Was tatsächlich passiert': 'Hat Trainings-Cutoff; kennt Datum nicht, es sei denn gesagt', 'Bedeutung fur Prompts': 'Spritzen Sie aktuelles Datum für zeitabhängige Aufgaben' },
-                            { Missverständnis: '"Höhere Temperatur = klüger"', 'Was tatsächlich passiert': 'Temperatur steuert Sampling-Zufälligkeit, nicht Fähigkeit', 'Bedeutung fur Prompts': 'Nutzen Sie niedrig für Analyse, hoch für Variationen' },
-                            { Missverständnis: '"Modell zählt Zeichen zuverlässig"', 'Was tatsächlich passiert': 'Token-Grenzen sind Unterword-Einheiten; keine native Fähigkeit', 'Bedeutung fur Prompts': 'Vertrauen Sie Modell nicht für genaue Wortanzahl' }
+                            { Missverständnis: '"Modell liest mein Dokument"', 'Was tatsächlich passiert': 'Verarbeitet Tokensequenzen, sagt Fortsetzungen voraus — kein Verständnis', 'Bedeutung für Prompts': 'Seien Sie explizit; nehmen Sie keine Schlussfolgerungen an' },
+                            { Missverständnis: '"Modell erinnert sich an unseren Chat"', 'Was tatsächlich passiert': 'Das Modell behält zwischen Aufrufen nichts; speichert die App den Verlauf nicht, geben Sie ihn mit', 'Bedeutung für Prompts': 'Beziehen Sie vorherigen Kontext ein' },
+                            { Missverständnis: '"Modell kennt heutiges Datum"', 'Was tatsächlich passiert': 'Hat Trainings-Cutoff; kennt Datum nicht, es sei denn gesagt', 'Bedeutung für Prompts': 'Fügen Sie bei zeitabhängigen Aufgaben das aktuelle Datum ein' },
+                            { Missverständnis: '"Höhere Temperatur = klüger"', 'Was tatsächlich passiert': 'Temperatur steuert Sampling-Zufälligkeit, nicht Fähigkeit', 'Bedeutung für Prompts': 'Nutzen Sie niedrig für Analyse, hoch für Variationen' },
+                            { Missverständnis: '"Modell zählt Zeichen zuverlässig"', 'Was tatsächlich passiert': 'Token-Grenzen sind Unterword-Einheiten; keine native Fähigkeit', 'Bedeutung für Prompts': 'Vertrauen Sie Modell nicht für genaue Wortanzahl' }
                         ]
                     },
                     {
@@ -677,7 +688,7 @@
                             '<strong>Lernen Sie Transformer-Architektur</strong> — Embeddings, Attention, Output-Projektion (konzeptuell)',
                             '<strong>Verstehen Sie, warum Halluzinationen passieren</strong> — sie sagen wahrscheinliche Tokens voraus, nicht korrekte Fakten',
                             '<strong>Experimentieren Sie mit Temperatur</strong> — versuchen Sie T=0,0, 0,7, 1,5, um Variationen zu sehen',
-                            '<strong>Kennen Sie Kontextfenster-Grenzen</strong> — GPT-5.5 sieht 128k Tokens; alte Info wird vergessen'
+                            '<strong>Kennen Sie Kontextfenster-Grenzen</strong> — Das Modell sieht eine feste Zahl an Tokens; alte Info wird vergessen'
                         ]
                     },
                     {
@@ -685,9 +696,9 @@
                         h2: 'Häufig gestellte Fragen',
                         faqs: [
                             { q: 'Verstehen LLMs Text wie Menschen?', a: 'Nein. Sie sagen statistisch wahrscheinliche Tokens basierend auf Trainingsmuster voraus. Kein Verständnis, keine Absicht, kein Bewusstsein.' },
-                            { q: 'Was ist ein Token?', a: '~0,75 Wörter Englisch, ~0,5 Wörter Chinesisch/Japanisch. GPT-5.5 nutzt Byte Pair Encoding.' },
-                            { q: 'Was macht Temperatur?', a: 'Steuert Sampling-Zufälligkeit. 0 = deterministisch. 1,0 = Standard. >1,5 = abgeflacht und hohe Halluzination.' },
-                            { q: 'Warum ist Position in Prompts wichtig?', a: 'Transformer gewichtet Anfang/Ende stärker als Mitte (lost in the middle). Kritische Anweisungen an Anfang und Ende.' }
+                            { q: 'Was ist ein Token?', a: '~0,75 Wörter im Englischen, andere Sprachen abweichend. Die tiktoken-Tokenizer von OpenAI nutzen Byte Pair Encoding.' },
+                            { q: 'Was macht Temperatur?', a: 'Steuert Sampling-Zufälligkeit. 0 = nahezu deterministisch. 1,0 = Standard. >1,5 = deutlich zufälliger; Fehler wahrscheinlicher.' },
+                            { q: 'Warum ist Position in Prompts wichtig?', a: 'Modelle nutzen Informationen am Anfang und Ende eines langen Kontexts meist besser als in der Mitte (lost in the middle). Kritische Anweisungen an Anfang und Ende.' }
                         ]
                     },
                     {
@@ -695,18 +706,18 @@
                         h2: 'Wichtige Erkenntnisse',
                         items: [
                             '<strong>LLMs sagen Tokens voraus, nicht Antworten</strong> — statistisch wahrscheinliche Sequenzen, nicht überprüfte Fakten',
-                            '<strong>1 Token ≈ 0,75 Wörter</strong> Englisch (50% dichter in Chinesisch/Japanisch)',
-                            '<strong>Temperatur steuert Kreativität vs. Determinismus</strong> — 0 für Fakten, 0,7 für balanciert, >1,5 für hohe Halluzination',
-                            '<strong>Kontextfenster sind keine Erinnerung</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M Tokens',
-                            '<strong>Position ist kritisch</strong> — Transformer gewichten Anfang/Ende mehr als Mitte',
+                            '<strong>1 Token ≈ 0,75 Wörter</strong> Englisch (andere Sprachen abweichend)',
+                            '<strong>Temperatur steuert Kreativität vs. Determinismus</strong> — 0 für Fakten, 0,7 für balanciert, >1,5 deutlich zufälliger',
+                            '<strong>Kontextfenster sind keine Erinnerung</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M Tokens',
+                            '<strong>Position ist kritisch</strong> — Informationen in der Mitte langer Kontexte werden weniger zuverlässig genutzt',
                             '<strong>RLHF formt Verhalten, nicht Kernfähigkeit</strong> — Verweigerungen und Ton kommen aus Fine-Tuning'
                         ]
                     },
                     {
                         type: 'cta',
                         h2: 'Noch heute smarter prompten',
-                        body: 'Wenden Sie LLM-Architektur-Verständnis auf Ihre Prompts an. Nutzen Sie PromptQuorum, um Temperatur und Modelle Seite an Seite zu testen.',
-                        cta: 'PromptQuorum kostenlos testen',
+                        body: 'Wenden Sie LLM-Architektur-Verständnis auf Ihre Prompts an. Vergleichen Sie Modelle mit PromptQuorum nebeneinander; testen Sie die Temperatur dort, wo das Modell sie annimmt.',
+                        cta: 'PromptQuorum testen',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -720,38 +731,38 @@
                         type: 'title',
                         h1: 'Comment fonctionnent vraiment les LLMs',
                         subtitle: 'Comprendre les tokens, l\'attention, l\'entraînement et l\'inférence',
-                        link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=fr'
+                        link: 'https://www.promptquorum.com/fr/prompt-engineering/how-llms-actually-work'
                     },
                     {
                         type: 'list',
                         h2: 'Ce qu\'est vraiment un LLM',
                         items: [
                             '<strong>Les LLMs prédisent des tokens</strong> — pas des faits. Ils génèrent des séquences de texte statistiquement probables, pas des informations vérifiées.',
-                            '<strong>Pas de compréhension ou récupération</strong> — ils traitent des séquences de tokens et produisent des distributions de probabilité sur ~50 000–100 000 tokens.',
+                            '<strong>Pas de compréhension ou récupération</strong> — ils traitent des séquences de tokens et produisent des distributions de probabilité sur ~100 000–200 000 tokens.',
                             '<strong>Pourquoi ils hallucinent</strong> — ils prédisent du texte probable, pas du texte correct. Données d\'entraînement contradictoires = confident mais faux.'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'LLM vs. Logiciel classique',
-                        columns: ['Propriete', 'LLM', 'Logiciel classique'],
+                        columns: ['Propriété', 'LLM', 'Logiciel classique'],
                         rows: [
-                            { Propriete: 'Fonctionnement', LLM: 'Prédit token via probabilité', 'Logiciel classique': 'Exécute instructions déterministes' },
-                            { Propriete: 'Sortie', LLM: 'Probabiliste — varie par exécution', 'Logiciel classique': 'Déterministe — même sortie toujours' },
-                            { Propriete: 'Source de connaissance', LLM: 'Motifs dans poids du modèle (entraîné)', 'Logiciel classique': 'Bases de données ou fichiers (runtime)' },
-                            { Propriete: 'Type d\'erreur', LLM: 'Confiant mais faux (hallucination)', 'Logiciel classique': 'Crash ou code d\'erreur' },
-                            { Propriete: 'Méthode de mise à jour', LLM: 'Réentraîner ou affinage', 'Logiciel classique': 'Changement code ou base de données' }
+                            { Propriété: 'Fonctionnement', LLM: 'Prédit token via probabilité', 'Logiciel classique': 'Exécute instructions déterministes' },
+                            { Propriété: 'Sortie', LLM: 'Probabiliste — varie par exécution', 'Logiciel classique': 'Déterministe — même sortie toujours' },
+                            { Propriété: 'Source de connaissance', LLM: 'Motifs dans poids du modèle (entraîné)', 'Logiciel classique': 'Bases de données ou fichiers (runtime)' },
+                            { Propriété: 'Type d\'erreur', LLM: 'Confiant mais faux (hallucination)', 'Logiciel classique': 'Crash ou code d\'erreur' },
+                            { Propriété: 'Méthode de mise à jour', LLM: 'Réentraînement ou affinage', 'Logiciel classique': 'Changement code ou base de données' }
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'Tokenisation : texte en chiffres',
-                        columns: ['Texte d entree', 'Tokens', 'Nombre de tokens'],
+                        columns: ['Texte d’entrée', 'Tokens', 'Nombre de tokens'],
                         rows: [
-                            { 'Texte d entree': '"Hello, world!"', Tokens: '"Hello", ",", " world", "!"', 'Nombre de tokens': '4' },
-                            { 'Texte d entree': '"Tokenization"', Tokens: '"Token", "ization"', 'Nombre de tokens': '2' },
-                            { 'Texte d entree': '"GPT-5.5"', Tokens: '"G", "PT", "-", "4", "o"', 'Nombre de tokens': '5' },
-                            { 'Texte d entree': '中文 (Chinois)', Tokens: 'unités de sous-mots', 'Nombre de tokens': '2–4 par modèle' }
+                            { 'Texte d’entrée': '"Hello, world!"', Tokens: '"Hello", ",", " world", "!"', 'Nombre de tokens': '4' },
+                            { 'Texte d’entrée': '"Tokenization"', Tokens: '"Token", "ization"', 'Nombre de tokens': '2' },
+                            { 'Texte d’entrée': '"ChatGPT"', Tokens: '"Chat", "GPT"', 'Nombre de tokens': '2' },
+                            { 'Texte d’entrée': '"你好世界" (chinois)', Tokens: '"你好", "世界"', 'Nombre de tokens': '2' }
                         ]
                     },
                     {
@@ -759,41 +770,41 @@
                         h2: 'Comment fonctionne l\'attention',
                         items: [
                             '<strong>Vecteurs Q/K/V</strong> — chaque token calcule Query, Key, Value; scores mesurent relations token-à-token.',
-                            '<strong>Attention multi-tête</strong> — exécute en parallèle sur 96+ têtes, chacune apprend des motifs différents (syntaxe, sémantique, coréférence).',
-                            '<strong>Effet « lost in the middle »</strong> — l\'attention pèse début/fin plus que le milieu. Placez instructions critiques en début et fin.'
+                            '<strong>Attention multi-tête</strong> — exécute en parallèle sur plusieurs têtes, chacune apprend des motifs différents (syntaxe, sémantique, coréférence).',
+                            '<strong>Effet « lost in the middle »</strong> — les modèles exploitent souvent mieux le début et la fin d’un long contexte que son milieu (Liu et al., 2023). Placez les instructions critiques au début et à la fin.'
                         ]
                     },
                     {
                         type: 'list',
-                        h2: 'Phases d\'entrainement des LLMs',
+                        h2: 'Phases d\'entraînement des LLMs',
                         items: [
-                            'Pré-entraînement : prédiction non supervisée du prochain token sur milliards de tokens',
+                            'Pré-entraînement : prédiction non supervisée du prochain token sur des données à l’échelle du web',
                             'Affinage supervisé (SFT) : entraîné sur paires instruction-réponse curées',
                             'RLHF / DPO : rétroaction humaine façonne comportement (refus, ton, sécurité)',
-                            'Constitutional AI : affinement supplémentaire avec directives basées sur principes'
+                            'Constitutional AI : le modèle critique et révise ses réponses selon des principes écrits (retour de l’IA)'
                         ]
                     },
                     {
                         type: 'table',
-                        h2: 'Parametres d\'inference',
-                        columns: ['Parametre', 'Plage', 'Effet', 'Recommande pour'],
+                        h2: 'Paramètres d\'inférence (si le modèle les accepte)',
+                        columns: ['Paramètre', 'Plage', 'Effet', 'Recommandé pour'],
                         rows: [
-                            { Parametre: 'Température', Plage: '0,0–2,0', Effet: 'Aiguise (bas) ou aplatit (haut) probabilité', 'Recommande pour': '0 code/faits; 0,7 texte; 1,0 créatif' },
-                            { Parametre: 'Top-p', Plage: '0,0–1,0', Effet: 'Échantillonne tokens jusqu\'à p cumulatif', 'Recommande pour': '0,9–0,95 plupart; 0,5 contraint' },
-                            { Parametre: 'Top-k', Plage: '1 vocab', Effet: 'Limite à k tokens probables', 'Recommande pour': 'Rarement; top-p préféré' },
-                            { Parametre: 'Max tokens', Plage: '1 limite', Effet: 'Arrêt ferme longueur sortie', 'Recommande pour': 'Réglez 2× longueur attendue' },
-                            { Parametre: 'Penalite fréquence', Plage: '-2,0–2,0', Effet: 'Réduit répétition', 'Recommande pour': '0,1–0,3 docs; 0 code' }
+                            { Paramètre: 'Température', Plage: '0,0–2,0', Effet: 'Aiguise (bas) ou aplatit (haut) probabilité', 'Recommandé pour': '0 code/faits; 0,7 texte; 1,0 créatif' },
+                            { Paramètre: 'Top-p', Plage: '0,0–1,0', Effet: 'Échantillonne tokens jusqu\'à p cumulatif', 'Recommandé pour': '0,9–0,95 plupart; 0,5 contraint' },
+                            { Paramètre: 'Top-k', Plage: '1 à taille du vocab.', Effet: 'Limite à k tokens probables', 'Recommandé pour': 'Rarement; top-p préféré' },
+                            { Paramètre: 'Max tokens', Plage: '1 à la limite', Effet: 'Arrêt ferme longueur sortie', 'Recommandé pour': 'Réglez 2× longueur attendue' },
+                            { Paramètre: 'Pénalité fréquence', Plage: '-2,0–2,0', Effet: 'Réduit répétition', 'Recommandé pour': '0,1–0,3 docs; 0 code' }
                         ]
                     },
                     {
                         type: 'table',
-                        h2: 'Fenetres de contexte par modele',
-                        columns: ['Modele', 'Fenetre contexte', 'Equiv. mots', 'Limite docs'],
+                        h2: 'Fenêtres de contexte par modele',
+                        columns: ['Modèle', 'Fenêtre contexte', 'Équiv. mots', 'Limite docs'],
                         rows: [
-                            { Modele: 'GPT-5.5', 'Fenetre contexte': '128k tokens', 'Equiv. mots': '96k mots', 'Limite docs': '~200 pages' },
-                            { Modele: 'Claude Opus 4.8', 'Fenetre contexte': '200k tokens', 'Equiv. mots': '150k mots', 'Limite docs': '~300 pages' },
-                            { Modele: 'Gemini 3.1 Pro', 'Fenetre contexte': '2M tokens', 'Equiv. mots': '1,5M mots', 'Limite docs': '~3000 pages' },
-                            { Modele: 'LLaMA 3.1 70B', 'Fenetre contexte': '128k tokens', 'Equiv. mots': '96k mots', 'Limite docs': '~200 pages' }
+                            { Modèle: 'GPT-6.3 Astra', 'Fenêtre contexte': '1.05M tokens', 'Équiv. mots': '790k mots', 'Limite docs': '~1 600 pages' },
+                            { Modèle: 'Claude Opus 5.5', 'Fenêtre contexte': '1M tokens', 'Équiv. mots': '555k mots', 'Limite docs': '~1 150 pages' },
+                            { Modèle: 'Gemini 4 Carbon', 'Fenêtre contexte': '1M tokens', 'Équiv. mots': '786k mots', 'Limite docs': '~1 630 pages' },
+                            { Modèle: 'Llama 3.1 8B', 'Fenêtre contexte': '128k tokens', 'Équiv. mots': '96k mots', 'Limite docs': '~200pages' }
                         ]
                     },
                     {
@@ -801,22 +812,22 @@
                         h2: 'Ce que cela signifie pour les prompts',
                         items: [
                             '<strong>Position des tokens importe</strong> — placer instructions critiques début et fin, pas milieu',
-                            '<strong>Température est un curseur</strong> — 0 code, 0,5–0,7 contenu, >1,0 augmente hallucination',
+                            '<strong>Température est un curseur</strong> — 0 code, 0,5–0,7 contenu, >1,0 plus varié, erreurs plus probables',
                             '<strong>Coût tokens linéaire</strong> — chaque token système-prompt coûte sur tous les utilisateurs',
                             '<strong>Modèles hallucinent par conception</strong> — validez toujours faits pour utilisations critiques',
-                            '<strong>Fenetre contexte ≠ qualité</strong> — 200k tokens ne signifie pas attention égale sur tous 200k'
+                            '<strong>Fenêtre contexte ≠ qualité</strong> — 1M tokens ne signifie pas attention égale sur tous 1M'
                         ]
                     },
                     {
                         type: 'table',
-                        h2: 'Idees recues courantes',
-                        columns: ['Idee recue', 'Ce qui se passe', 'Implication pour prompt'],
+                        h2: 'Idées reçues courantes',
+                        columns: ['Idée reçue', 'Ce qui se passe', 'Implication pour prompt'],
                         rows: [
-                            { 'Idee recue': '"Modèle lit mon document"', 'Ce qui se passe': 'Traite séquences tokens, prédit continuations — pas compréhension', 'Implication pour prompt': 'Soyez explicite; n\'assumez pas déduction' },
-                            { 'Idee recue': '"Modèle se souvient chat"', 'Ce qui se passe': 'Chaque appel sans état; historique doit être contexte', 'Implication pour prompt': 'Incluez contexte précédent dans prompt' },
-                            { 'Idee recue': '"Modèle connaît date"', 'Ce qui se passe': 'Cutoff entraînement; ne connaît pas sauf si dit', 'Implication pour prompt': 'Injectez date pour tâches dépendant date' },
-                            { 'Idee recue': '"Température haute = plus intelligent"', 'Ce qui se passe': 'Température contrôle aléatoire, pas capacité', 'Implication pour prompt': 'Utilisez basse analyse, haute variations' },
-                            { 'Idee recue': '"Modèle compte caractères"', 'Ce qui se passe': 'Limites tokens sous-mots; pas skill natif', 'Implication pour prompt': 'Ne faites pas confiance pour compte exact' }
+                            { 'Idée reçue': '"Modèle lit mon document"', 'Ce qui se passe': 'Traite séquences tokens, prédit continuations — pas compréhension', 'Implication pour prompt': 'Soyez explicite; n\'assumez pas déduction' },
+                            { 'Idée reçue': '"Modèle se souvient chat"', 'Ce qui se passe': 'Le modèle ne retient rien entre les appels ; sans historique conservé par l’app, fournissez-le', 'Implication pour prompt': 'Incluez contexte précédent dans prompt' },
+                            { 'Idée reçue': '"Modèle connaît date"', 'Ce qui se passe': 'Cutoff entraînement; ne connaît pas sauf si dit', 'Implication pour prompt': 'Injectez date pour tâches dépendant date' },
+                            { 'Idée reçue': '"Température haute = plus intelligent"', 'Ce qui se passe': 'Température contrôle aléatoire, pas capacité', 'Implication pour prompt': 'Utilisez basse analyse, haute variations' },
+                            { 'Idée reçue': '"Modèle compte caractères"', 'Ce qui se passe': 'Limites tokens sous-mots; pas skill natif', 'Implication pour prompt': 'Ne faites pas confiance pour compte exact' }
                         ]
                     },
                     {
@@ -827,36 +838,36 @@
                             '<strong>Apprenez architecture transformer</strong> — embeddings, attention, projection (conceptuel)',
                             '<strong>Comprenez hallucinations</strong> — ils prédisent tokens probables, pas faits corrects',
                             '<strong>Expérimentez température</strong> — essayez T=0,0, 0,7, 1,5 pour voir variations',
-                            '<strong>Connaissez limites contexte</strong> — GPT-5.5 voit 128k; info ancienne oubliée'
+                            '<strong>Connaissez limites contexte</strong> — Le modèle voit un nombre fixe de tokens ; info ancienne oubliée'
                         ]
                     },
                     {
                         type: 'faq',
-                        h2: 'Questions frequentes',
+                        h2: 'Questions fréquentes',
                         faqs: [
                             { q: 'Les LLMs comprennent-ils comme humains?', a: 'Non. Ils prédisent tokens statistiquement probables basé sur patterns entraînement. Pas compréhension, pas intention, pas conscience.' },
-                            { q: 'Qu\'est-ce qu\'un token?', a: '~0,75 mots anglais, ~0,5 mots chinois/japonais. GPT-5.5 utilise Byte Pair Encoding.' },
-                            { q: 'Que fait la température?', a: 'Contrôle aléatoire sampling. 0 = déterministe. 1,0 = standard. >1,5 = distribution aplatie et hallucination élevée.' },
-                            { q: 'Pourquoi position importante dans prompts?', a: 'Attention pèse début/fin plus lourd que milieu (lost in middle). Placez instructions critiques début et fin.' }
+                            { q: 'Qu\'est-ce qu\'un token?', a: '~0,75 mot anglais ; les autres langues diffèrent. Les tokenizers tiktoken d’OpenAI utilisent le Byte Pair Encoding.' },
+                            { q: 'Que fait la température?', a: 'Contrôle aléatoire sampling. 0 = quasi déterministe. 1,0 = standard. >1,5 = bien plus aléatoire ; erreurs plus probables.' },
+                            { q: 'Pourquoi position importante dans prompts?', a: 'Les modèles exploitent souvent mieux le début et la fin d’un long contexte que son milieu (lost in the middle). Placez les instructions critiques au début et à la fin.' }
                         ]
                     },
                     {
                         type: 'list',
-                        h2: 'Points cles',
+                        h2: 'Points clés',
                         items: [
                             '<strong>LLMs prédisent tokens, pas réponses</strong> — séquences probables, pas faits vérifiés',
-                            '<strong>1 token ≈ 0,75 mots</strong> anglais (50% plus dense chinois/japonais)',
-                            '<strong>Température contrôle créativité vs déterminisme</strong> — 0 faits, 0,7 équilibré, >1,5 hallucination haute',
-                            '<strong>Fenetres contexte ne sont pas mémoire</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M tokens',
-                            '<strong>Position critique</strong> — transformers pèsent début/fin plus que milieu',
+                            '<strong>1 token ≈ 0,75 mots</strong> anglais (les autres langues diffèrent)',
+                            '<strong>Température contrôle créativité vs déterminisme</strong> — 0 faits, 0,7 équilibré, >1,5 bien plus aléatoire',
+                            '<strong>Fenêtres contexte ne sont pas mémoire</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M tokens',
+                            '<strong>Position critique</strong> — les informations au milieu d’un long contexte sont exploitées moins sûrement',
                             '<strong>RLHF façonne comportement, pas capacité</strong> — refus et ton viennent fine-tuning'
                         ]
                     },
                     {
                         type: 'cta',
-                        h2: 'Commencez a prompter plus intelligemment',
-                        body: 'Appliquez compréhension architecture LLM à vos prompts. Utilisez PromptQuorum tester température, top-p côte à côte.',
-                        cta: 'Essayez PromptQuorum Gratuit',
+                        h2: 'Commencez à prompter plus intelligemment',
+                        body: 'Appliquez compréhension architecture LLM à vos prompts. Utilisez PromptQuorum pour comparer les modèles côte à côte ; testez température et top-p si le modèle les accepte.',
+                        cta: 'Essayez PromptQuorum',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -870,14 +881,14 @@
                         type: 'title',
                         h1: 'LLMは実際にどのように機能するか',
                         subtitle: 'トークン、注意、訓練、推論パラメータを理解する',
-                        link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=ja'
+                        link: 'https://www.promptquorum.com/ja/prompt-engineering/how-llms-actually-work'
                     },
                     {
                         type: 'list',
                         h2: 'LLMが本当に何であるか',
                         items: [
                             '<strong>LLMはトークンを予測</strong> — 事実ではなく。統計的に可能性の高いテキストシーケンスを生成し、検証された情報ではない。',
-                            '<strong>理解または取得なし</strong> — トークンシーケンスを処理し、約50,000–100,000トークン上の確率分布を出力。',
+                            '<strong>理解または取得なし</strong> — トークンシーケンスを処理し、約100,000–200,000トークン上の確率分布を出力。',
                             '<strong>なぜ幻覚するか</strong> — 可能性の高いテキストを予測し、正しいテキストではない。矛盾するトレーニングデータ = 自信を持ちながら誤り。'
                         ]
                     },
@@ -900,8 +911,8 @@
                         rows: [
                             { '入力テキスト': '"Hello, world!"', 'トークン': '"Hello", ",", " world", "!"', 'トークン数': '4' },
                             { '入力テキスト': '"Tokenization"', 'トークン': '"Token", "ization"', 'トークン数': '2' },
-                            { '入力テキスト': '"GPT-5.5"', 'トークン': '"G", "PT", "-", "4", "o"', 'トークン数': '5' },
-                            { '入力テキスト': '中文 (中国語)', 'トークン': 'サブワード単位', 'トークン数': 'モデルごと2–4' }
+                            { '入力テキスト': '"ChatGPT"', 'トークン': '"Chat", "GPT"', 'トークン数': '2' },
+                            { '入力テキスト': '"你好世界"（中国語）', 'トークン': '"你好", "世界"', 'トークン数': '2' }
                         ]
                     },
                     {
@@ -909,29 +920,29 @@
                         h2: 'トランスフォーマー注意の仕組み',
                         items: [
                             '<strong>Q/K/Vベクトル</strong> — 各トークンはQuery、Key、Valueを計算；注意スコアはトークン間関係を測定。',
-                            '<strong>マルチヘッド注意</strong> — 96+ヘッド並列実行、各々異なるパターン学習（構文、意味論、照応）。',
-                            '<strong>「Lost in the Middle」効果</strong> — トランスフォーマー注意は開始/終了をより重くウェイト。重要な指示を最初と最後に。'
+                            '<strong>マルチヘッド注意</strong> — 複数ヘッド並列実行、各々異なるパターン学習（構文、意味論、照応）。',
+                            '<strong>「Lost in the Middle」効果</strong> — 長いコンテキストでは、中間より最初と最後の情報の方が活用されやすい傾向があります（Liu et al., 2023）。重要な指示は最初と最後に。'
                         ]
                     },
                     {
                         type: 'list',
                         h2: 'LLM訓練フェーズ',
                         items: [
-                            '事前訓練：数十億トークン上の教師なし次トークン予測',
-                            '教師あり微調整（SFT）：キュートされた指示応答ペアで訓練',
+                            '事前訓練：ウェブ規模のデータで次のトークンを教師なしで予測',
+                            '教師あり微調整（SFT）：厳選した指示応答ペアで訓練',
                             'RLHF / DPO：人的フィードバックが動作を形成（拒否、トーン、安全性）',
-                            'Constitutional AI：原則ベースの指針でさらに洗練'
+                            'Constitutional AI：書面の原則に照らしてモデルが回答を批評・修正する（AIフィードバック）'
                         ]
                     },
                     {
                         type: 'table',
-                        h2: '推論パラメータ',
+                        h2: '推論パラメータ（モデルが対応する場合）',
                         columns: ['パラメータ', '範囲', '効果', '推奨される用途'],
                         rows: [
                             { 'パラメータ': '温度', '範囲': '0.0–2.0', '効果': '確率を鋭く（低）または平坦化（高）', '推奨される用途': 'コード/事実0；テキスト0.7；創造1.0' },
-                            { 'パラメータ': 'Top-p', '範囲': '0.0–1.0', '効果': '累積pまでのトークンサンプル', '推奨される用途': 'ほぼ0.9–0.95；制限0.5' },
-                            { 'パラメータ': 'Top-k', '範囲': '1語彙', '効果': 'k最確トークンへサンプル制限', '推奨される用途': 'まれに使用；top-p推奨' },
-                            { 'パラメータ': '最大トークン', '範囲': '1制限', '効果': '出力長ハードストップ', '推奨される用途': '予想長の2×に設定' },
+                            { 'パラメータ': 'Top-p', '範囲': '0.0–1.0', '効果': '累積pまでのトークンサンプル', '推奨される用途': '大半は0.9–0.95；制限時は0.5' },
+                            { 'パラメータ': 'Top-k', '範囲': '1〜語彙数', '効果': 'k最確トークンへサンプル制限', '推奨される用途': 'まれに使用；top-p推奨' },
+                            { 'パラメータ': '最大トークン', '範囲': '1〜上限', '効果': '出力長ハードストップ', '推奨される用途': '予想長の2×に設定' },
                             { 'パラメータ': '頻度ペナルティ', '範囲': '-2.0–2.0', '効果': 'トークン繰り返し削減', '推奨される用途': '長文書0.1–0.3；コード0' }
                         ]
                     },
@@ -940,10 +951,10 @@
                         h2: 'モデル別コンテキストウィンドウ',
                         columns: ['モデル', 'コンテキスト', '単語相当', '文書制限'],
                         rows: [
-                            { 'モデル': 'GPT-5.5', 'コンテキスト': '128kトークン', '単語相当': '96k語', '文書制限': '~200ページ' },
-                            { 'モデル': 'Claude Opus 4.8', 'コンテキスト': '200kトークン', '単語相当': '150k語', '文書制限': '~300ページ' },
-                            { 'モデル': 'Gemini 3.1 Pro', 'コンテキスト': '2Mトークン', '単語相当': '1.5M語', '文書制限': '~3000ページ' },
-                            { 'モデル': 'LLaMA 3.1 70B', 'コンテキスト': '128kトークン', '単語相当': '96k語', '文書制限': '~200ページ' }
+                            { 'モデル': 'GPT-6.3 Astra', 'コンテキスト': '1.05Mトークン', '単語相当': '790k語', '文書制限': '~1,600ページ' },
+                            { 'モデル': 'Claude Opus 5.5', 'コンテキスト': '1Mトークン', '単語相当': '555k語', '文書制限': '~1,150ページ' },
+                            { 'モデル': 'Gemini 4 Carbon', 'コンテキスト': '1Mトークン', '単語相当': '786k語', '文書制限': '~1,630ページ' },
+                            { 'モデル': 'Llama 3.1 8B', 'コンテキスト': '128kトークン', '単語相当': '96k語', '文書制限': '~200ページ' }
                         ]
                     },
                     {
@@ -951,10 +962,10 @@
                         h2: 'プロンプティングへの意味',
                         items: [
                             '<strong>トークン位置が重要</strong> — 重要指示を開始と終了に、中間ではなく',
-                            '<strong>温度はダイヤル</strong> — コード0、コンテンツ0.5–0.7、>1.0は幻覚増加',
+                            '<strong>温度はダイヤル</strong> — コード0、コンテンツ0.5–0.7、>1.0は多様になり誤りも増える',
                             '<strong>トークンコスト線形</strong> — システムプロンプト各トークンが全ユーザーに費用',
                             '<strong>モデルは設計上幻覚</strong> — 重要用途に対して常にファクトチェック',
-                            '<strong>コンテキストウィンドウ≠品質</strong> — 200kトークンは全200k均等注意を意味しない'
+                            '<strong>コンテキストウィンドウ≠品質</strong> — 1Mトークンは全1M均等注意を意味しない'
                         ]
                     },
                     {
@@ -963,10 +974,10 @@
                         columns: ['誤解', '実際に何が起こるか', 'プロンプトへの影響'],
                         rows: [
                             { '誤解': '"モデルが文書を読む"', '実際に何が起こるか': 'トークンシーケンス処理、継続予測 — 理解なし', 'プロンプトへの影響': '明示的に；推論を仮定しない' },
-                            { '誤解': '"モデルがチャット記憶"', '実際に何が起こるか': '各API呼び出しステートレス；履歴はコンテキスト必要', 'プロンプトへの影響': '先前コンテキスト含める' },
-                            { '誤解': '"モデルが日付知る"', '実際に何が起こるか': 'トレーニング日截断；告げられなければ知らない', 'プロンプトへの影響': '日付敏感用に日付注入' },
-                            { '誤解': '"高温度 = より賢い"', '実際に何が起こるか': '温度サンプリング随意性制御、能力ではなく', 'プロンプトへの影響': '分析低、変動高使用' },
-                            { '誤解': '"モデル文字数信頼できる"', '実際に何が起こるか': 'トークン境界サブワード；ネイティブ技能ではない', 'プロンプトへの影響': '正確単語数を信頼しない' }
+                            { '誤解': '"モデルがチャット記憶"', '実際に何が起こるか': 'モデル自体は呼び出し間で記憶しない。アプリが履歴を保存しない場合は自分で含める', 'プロンプトへの影響': '以前のコンテキストを含める' },
+                            { '誤解': '"モデルが日付知る"', '実際に何が起こるか': '学習データに締切日があり、教えなければ日付は分からない', 'プロンプトへの影響': '日付敏感用に日付注入' },
+                            { '誤解': '"高温度 = より賢い"', '実際に何が起こるか': '温度サンプリングランダム性制御、能力ではなく', 'プロンプトへの影響': '分析低、変動高使用' },
+                            { '誤解': '"モデルは文字数を正確に数える"', '実際に何が起こるか': 'トークン境界サブワード；ネイティブ技能ではない', 'プロンプトへの影響': '正確単語数を信頼しない' }
                         ]
                     },
                     {
@@ -975,9 +986,9 @@
                         items: [
                             '<strong>トークンで開始</strong> — オンライントークナイザーでテキスト→トークン見る',
                             '<strong>トランスフォーマーアーキテクチャ学習</strong> — 埋め込み、注意、出力（概念的）',
-                            '<strong>幻覚なぜが理解</strong> — 可能性トークン予測、正事実ではなく',
+                            '<strong>幻覚の理由を理解</strong> — 可能性トークン予測、正しい事実ではなく',
                             '<strong>温度実験</strong> — T=0.0, 0.7, 1.5試す変動を見る',
-                            '<strong>コンテキストウィンドウ制限知る</strong> — GPT-5.5 128kみえる；古情報忘れ'
+                            '<strong>コンテキストウィンドウ制限知る</strong> — モデルが見るトークン数には上限があり、古い情報は忘れられる'
                         ]
                     },
                     {
@@ -985,9 +996,9 @@
                         h2: 'よくある質問',
                         faqs: [
                             { q: 'LLMは人間のように理解?', a: 'いいえ。訓練パターンに基づき統計上可能性最高トークン予測。理解、意図、意識なし。' },
-                            { q: 'トークンとは?', a: '英語~0.75語、中国語/日本語~0.5語。GPT-5.5はByte Pair Encodingを使用。' },
-                            { q: '温度は何をする?', a: 'サンプリング随意性制御。0=決定的。1.0=標準。>1.5=平坦化と高幻覚。' },
-                            { q: 'なぜプロンプト位置重要?', a: '注意は開始/終了をより重くウェイト（lost in middle）。重要指示開始/終了に。' }
+                            { q: 'トークンとは?', a: '英語で約0.75語。他の言語では異なります。OpenAIのtiktokenはByte Pair Encodingを使用。' },
+                            { q: '温度は何をする?', a: 'サンプリングランダム性制御。0=ほぼ決定的。1.0=標準。>1.5=ランダム性が大きく高まり誤りが増える。' },
+                            { q: 'なぜプロンプト位置重要?', a: '長いコンテキストでは中間より最初と最後の情報が活用されやすい傾向（lost in the middle）。重要な指示は最初と最後に。' }
                         ]
                     },
                     {
@@ -995,18 +1006,18 @@
                         h2: '重要なポイント',
                         items: [
                             '<strong>LLMはトークン予測、回答ではなく</strong> — 統計可能シーケンス、検証事実ではなく',
-                            '<strong>1トークン≈0.75語</strong>英語（中国語/日本語50%密）',
-                            '<strong>温度は創造対決定性制御</strong> — 0事実、0.7バランス、>1.5高幻覚',
-                            '<strong>コンテキストウィンドウはメモリではない</strong> — GPT-5.5: 128k、Claude: 200k、Gemini: 2M',
-                            '<strong>位置は重要</strong> — トランスフォーマーは開始/終了をより重くウェイト',
+                            '<strong>1トークン≈0.75語</strong>英語（他の言語では異なる）',
+                            '<strong>温度は創造対決定性制御</strong> — 0事実、0.7バランス、>1.5はランダム性が大きく増加',
+                            '<strong>コンテキストウィンドウはメモリではない</strong> — GPT-6.3 Astra: 1.05M、Claude: 1M、Gemini: 1M',
+                            '<strong>位置は重要</strong> — 長いコンテキストでは最初と最後の情報が活用されやすい傾向',
                             '<strong>RLHFは動作形成、能力ではなく</strong> — 拒否とトーンはファインチューニング由来'
                         ]
                     },
                     {
                         type: 'cta',
                         h2: '今日からよりスマートにプロンプト',
-                        body: 'LLMアーキテクチャ理解をプロンプトに適用。PromptQuorumで温度、top-pをモデル並べ比較テスト。',
-                        cta: 'PromptQuorum無料試用',
+                        body: 'LLMアーキテクチャ理解をプロンプトに適用。PromptQuorumでモデルを並べて比較し、対応するモデルでは温度とtop-pも試してください。',
+                        cta: 'PromptQuorumを試す',
                         href: 'https://www.promptquorum.com'
                     }
                 ]
@@ -1020,14 +1031,14 @@
                         type: 'title',
                         h1: '大型语言模型实际如何工作',
                         subtitle: '理解令牌、注意力、训练和推理参数',
-                        link: 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=zh'
+                        link: 'https://www.promptquorum.com/zh/prompt-engineering/how-llms-actually-work'
                     },
                     {
                         type: 'list',
                         h2: 'LLM究竟是什么',
                         items: [
                             '<strong>LLM预测令牌</strong> — 非事实。生成统计上可能的文本序列，非已验证信息。',
-                            '<strong>无理解或检索</strong> — 处理令牌序列，输出约50,000–100,000令牌概率分布。',
+                            '<strong>无理解或检索</strong> — 处理令牌序列，输出约100,000–200,000令牌概率分布。',
                             '<strong>为什么幻觉</strong> — 预测可能文本，非正确文本。矛盾训练数据 = 自信但错误。'
                         ]
                     },
@@ -1050,8 +1061,8 @@
                         rows: [
                             { '输入文本': '"Hello, world!"', '令牌': '"Hello", ",", " world", "!"', '令牌数量': '4' },
                             { '输入文本': '"Tokenization"', '令牌': '"Token", "ization"', '令牌数量': '2' },
-                            { '输入文本': '"GPT-5.5"', '令牌': '"G", "PT", "-", "4", "o"', '令牌数量': '5' },
-                            { '输入文本': '中文 (汉语)', '令牌': '子词单位', '令牌数量': '每模型2–4' }
+                            { '输入文本': '"ChatGPT"', '令牌': '"Chat", "GPT"', '令牌数量': '2' },
+                            { '输入文本': '"你好世界"（中文）', '令牌': '"你好", "世界"', '令牌数量': '2' }
                         ]
                     },
                     {
@@ -1059,41 +1070,41 @@
                         h2: 'Transformer注意力机制',
                         items: [
                             '<strong>Q/K/V向量</strong> — 每令牌计算查询、键、值；注意力分数测令牌关系。',
-                            '<strong>多头注意力</strong> — 并行运行96+头，各学不同模式（句法、语义、指代）。',
-                            '<strong>"Lost in the Middle"效应</strong> — 注意力权重开始/结束比中间重。关键指令放开始和结尾。'
+                            '<strong>多头注意力</strong> — 并行运行多个头，各学不同模式（句法、语义、指代）。',
+                            '<strong>"Lost in the Middle"效应</strong> — 在长上下文中，模型对开头和结尾信息的利用往往好于中间（Liu et al., 2023）。关键指令放在开头和结尾。'
                         ]
                     },
                     {
                         type: 'list',
                         h2: 'LLM训练阶段',
                         items: [
-                            '预训练：数十亿令牌上无监督下一令牌预测',
+                            '预训练：在网络规模数据上进行无监督的下一令牌预测',
                             '监督微调（SFT）：在精选指令-响应对上训练',
                             'RLHF / DPO：人类反馈塑造行为（拒绝、语气、安全）',
-                            'Constitutional AI：用原则引导进一步优化'
+                            'Constitutional AI：模型依据书面原则批评并修改回答（AI反馈）'
                         ]
                     },
                     {
                         type: 'table',
-                        h2: '推理参数',
+                        h2: '推理参数（模型支持时）',
                         columns: ['参数', '范围', '效果', '推荐用途'],
                         rows: [
                             { '参数': '温度', '范围': '0.0–2.0', '效果': '锐化（低）或平坦化（高）概率', '推荐用途': '代码/事实0；文本0.7；创意1.0' },
                             { '参数': 'Top-p', '范围': '0.0–1.0', '效果': '限制至累积概率p令牌', '推荐用途': '多数0.9–0.95；受限0.5' },
-                            { '参数': 'Top-k', '范围': '1词汇表', '效果': '限制至k最可能令牌', '推荐用途': '很少用；top-p优先' },
-                            { '参数': '最大令牌', '范围': '1限制', '效果': '输出长度硬停', '推荐用途': '设为预期长2倍' },
+                            { '参数': 'Top-k', '范围': '1至词汇表大小', '效果': '限制至k最可能令牌', '推荐用途': '很少用；top-p优先' },
+                            { '参数': '最大令牌', '范围': '1至上限', '效果': '输出长度硬停', '推荐用途': '设为预期长2倍' },
                             { '参数': '频率惩罚', '范围': '-2.0–2.0', '效果': '减少令牌重复', '推荐用途': '长文档0.1–0.3；代码0' }
                         ]
                     },
                     {
                         type: 'table',
                         h2: '各模型上下文窗口',
-                        columns: ['模型', '上下文', '单词约当', '文档限制'],
+                        columns: ['模型', '上下文', '约合词数', '文档限制'],
                         rows: [
-                            { '模型': 'GPT-5.5', '上下文': '128k令牌', '单词约当': '96k词', '文档限制': '~200页' },
-                            { '模型': 'Claude Opus 4.8', '上下文': '200k令牌', '单词约当': '150k词', '文档限制': '~300页' },
-                            { '模型': 'Gemini 3.1 Pro', '上下文': '2M令牌', '单词约当': '150万词', '文档限制': '~3000页' },
-                            { '模型': 'LLaMA 3.1 70B', '上下文': '128k令牌', '单词约当': '96k词', '文档限制': '~200页' }
+                            { '模型': 'GPT-6.3 Astra', '上下文': '1.05M令牌', '约合词数': '790k词', '文档限制': '~1,600页' },
+                            { '模型': 'Claude Opus 5.5', '上下文': '1M令牌', '约合词数': '555k词', '文档限制': '~1,150页' },
+                            { '模型': 'Gemini 4 Carbon', '上下文': '1M令牌', '约合词数': '786k词', '文档限制': '~1,630页' },
+                            { '模型': 'Llama 3.1 8B', '上下文': '128k令牌', '约合词数': '96k词', '文档限制': '~200页' }
                         ]
                     },
                     {
@@ -1101,10 +1112,10 @@
                         h2: '对提示工程的意义',
                         items: [
                             '<strong>令牌位置重要</strong> — 关键指令放开始和结尾，不是中间',
-                            '<strong>温度是一个拨盘</strong> — 代码0，内容0.5–0.7，>1.0增加幻觉',
+                            '<strong>温度是一个拨盘</strong> — 代码0，内容0.5–0.7，>1.0更多样，也更易出错',
                             '<strong>令牌数成本线性</strong> — 系统提示每令牌跨所有用户计费',
-                            '<strong>模型设计上幻觉</strong> — 关键应用总是验证事实',
-                            '<strong>上下文窗口≠质量</strong> — 200k令牌不等于对所有200k等同注意'
+                            '<strong>幻觉源于模型的工作方式</strong> — 关键应用总是验证事实',
+                            '<strong>上下文窗口≠质量</strong> — 1M令牌不等于对所有1M等同注意'
                         ]
                     },
                     {
@@ -1113,7 +1124,7 @@
                         columns: ['误解', '实际发生的情况', '对提示的影响'],
                         rows: [
                             { '误解': '"模型读懂文档"', '实际发生的情况': '处理令牌序列，预测继续 — 无理解', '对提示的影响': '显式说明；不要假设推理' },
-                            { '误解': '"模型记得对话"', '实际发生的情况': '每个API调用无状态；历史需在上下文', '对提示的影响': '包含先前上下文在提示' },
+                            { '误解': '"模型记得对话"', '实际发生的情况': '模型本身不在调用间保留记忆；应用不保存历史时需自行附上', '对提示的影响': '包含先前上下文在提示' },
                             { '误解': '"模型知道今天日期"', '实际发生的情况': '有训练截止日期；除非告知不知', '对提示的影响': '日期敏感任务注入当前日期' },
                             { '误解': '"高温度 = 更聪明"', '实际发生的情况': '温度控制采样随机性，非能力', '对提示的影响': '分析用低温，变体用高温' },
                             { '误解': '"模型可靠计数字符"', '实际发生的情况': '令牌边界是子词单位；非原生技能', '对提示的影响': '不信任模型精确单词数' }
@@ -1127,7 +1138,7 @@
                             '<strong>学习Transformer架构</strong> — 嵌入、注意、输出投影（概念上）',
                             '<strong>理解幻觉为何发生</strong> — 预测可能令牌，非正确事实',
                             '<strong>试验温度</strong> — 尝试T=0.0, 0.7, 1.5看变化',
-                            '<strong>知道上下文窗口限制</strong> — GPT-5.5看128k；旧信息被遗忘'
+                            '<strong>知道上下文窗口限制</strong> — 模型能看到的令牌数量有限；旧信息被遗忘'
                         ]
                     },
                     {
@@ -1135,9 +1146,9 @@
                         h2: '常见问题',
                         faqs: [
                             { q: 'LLM像人类一样理解文本吗?', a: '否。基于训练模式预测统计上最可能的令牌。无理解、意图或意识。' },
-                            { q: '什么是令牌?', a: '英语约0.75个词，中文/日文约0.5个词。GPT-5.5使用字节对编码。' },
-                            { q: '温度做什么?', a: '控制采样随机性。0=确定性。1.0=标准。>1.5=平坦化和高幻觉。' },
-                            { q: '为什么提示中位置重要?', a: '注意力权重开始/结尾比中间重（lost in middle）。关键指令放开始/结尾。' }
+                            { q: '什么是令牌?', a: '英语约0.75个词，其他语言有所不同。OpenAI的tiktoken使用字节对编码。' },
+                            { q: '温度做什么?', a: '控制采样随机性。0=接近确定性。1.0=标准。>1.5=随机性明显增大，更易出错。' },
+                            { q: '为什么提示中位置重要?', a: '在长上下文中，模型对开头和结尾信息的利用往往好于中间（lost in the middle）。关键指令放在开头和结尾。' }
                         ]
                     },
                     {
@@ -1145,27 +1156,1167 @@
                         h2: '核心要点',
                         items: [
                             '<strong>LLM预测令牌，非答案</strong> — 统计上可能的序列，非已验证事实',
-                            '<strong>1令牌≈0.75词</strong>英文（中文/日文密度高50%）',
-                            '<strong>温度控制创意对确定性</strong> — 0事实，0.7平衡，>1.5高幻觉',
-                            '<strong>上下文窗口非记忆</strong> — GPT-5.5: 128k, Claude: 200k, Gemini: 2M',
-                            '<strong>位置关键</strong> — Transformer权重开始/结尾比中间',
+                            '<strong>1令牌≈0.75词</strong>英文（其他语言有所不同）',
+                            '<strong>温度控制创意对确定性</strong> — 0事实，0.7平衡，>1.5随机性明显增大',
+                            '<strong>上下文窗口非记忆</strong> — GPT-6.3 Astra: 1.05M, Claude: 1M, Gemini: 1M',
+                            '<strong>位置关键</strong> — 长上下文中，开头和结尾的信息往往更容易被利用',
                             '<strong>RLHF塑造行为，非能力</strong> — 拒绝和语气来自微调'
                         ]
                     },
                     {
                         type: 'cta',
                         h2: '立即开始更智能的提示',
-                        body: '将LLM架构理解应用于提示。使用PromptQuorum并排测试温度、top-p和模型。',
-                        cta: '试用PromptQuorum免费',
+                        body: '将LLM架构理解应用于提示。使用PromptQuorum并排比较模型；模型支持时再测试温度和top-p。',
+                        cta: '试用PromptQuorum',
                         href: 'https://www.promptquorum.com'
+                    }
+                ]
+            },
+            es: {
+                "title": "Cómo funcionan realmente los LLMs: tokens, attention e inferencia",
+                "prevBtn": "← Anterior",
+                "nextBtn": "Siguiente →",
+                "slides": [
+                    {
+                        "type": "title",
+                        "h1": "Cómo funcionan realmente los LLMs",
+                        "subtitle": "Tokens, attention, entrenamiento y parámetros de inferencia",
+                        "link": "https://www.promptquorum.com/es/prompt-engineering/how-llms-actually-work"
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Qué es realmente un LLM",
+                        "items": [
+                            "<strong>Los LLMs predicen tokens</strong> — no hechos. Generan texto estadísticamente probable, no información verificada.",
+                            "<strong>Sin comprensión ni búsqueda</strong> — procesan secuencias de tokens y producen distribuciones de probabilidad sobre ~100.000–200.000 tokens.",
+                            "<strong>Por qué alucinan</strong> — predicen texto probable, no texto correcto."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "LLM frente a software tradicional",
+                        "columns": [
+                            "Propiedad",
+                            "LLM",
+                            "Software tradicional"
+                        ],
+                        "rows": [
+                            {
+                                "Propiedad": "Funcionamiento",
+                                "LLM": "Predice el siguiente token",
+                                "Software tradicional": "Ejecuta instrucciones deterministas"
+                            },
+                            {
+                                "Propiedad": "Salida",
+                                "LLM": "Probabilística",
+                                "Software tradicional": "Determinista"
+                            },
+                            {
+                                "Propiedad": "Conocimiento",
+                                "LLM": "Patrones en los pesos",
+                                "Software tradicional": "Bases de datos o archivos"
+                            },
+                            {
+                                "Propiedad": "Error",
+                                "LLM": "Seguro pero equivocado",
+                                "Software tradicional": "Fallo o código de error"
+                            },
+                            {
+                                "Propiedad": "Actualización",
+                                "LLM": "Reentrenar o ajustar",
+                                "Software tradicional": "Cambiar código o datos"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Tokenización: de texto a números",
+                        "columns": [
+                            "Texto de entrada",
+                            "Tokens",
+                            "Número de tokens"
+                        ],
+                        "rows": [
+                            {
+                                "Texto de entrada": "\"Hello, world!\"",
+                                "Tokens": "\"Hello\", \",\", \" world\", \"!\"",
+                                "Número de tokens": "4"
+                            },
+                            {
+                                "Texto de entrada": "\"Tokenization\"",
+                                "Tokens": "\"Token\", \"ization\"",
+                                "Número de tokens": "2"
+                            },
+                            {
+                                "Texto de entrada": "\"ChatGPT\"",
+                                "Tokens": "\"Chat\", \"GPT\"",
+                                "Número de tokens": "2"
+                            },
+                            {
+                                "Texto de entrada": "\"你好世界\" (chino)",
+                                "Tokens": "\"你好\", \"世界\"",
+                                "Número de tokens": "2"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Cómo funciona la attention",
+                        "items": [
+                            "<strong>Vectores Q/K/V</strong> — cada token calcula Query, Key y Value; las puntuaciones miden relaciones entre tokens.",
+                            "<strong>Varias cabezas</strong> — la attention se ejecuta en paralelo y cada cabeza aprende patrones distintos.",
+                            "<strong>Efecto «lost in the middle»</strong> — los modelos suelen aprovechar mejor el principio y el final de un contexto largo (Liu et al., 2023)."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Fases de entrenamiento",
+                        "items": [
+                            "Pretraining: predicción del siguiente token sobre datos a escala web",
+                            "Ajuste supervisado (SFT) con pares instrucción-respuesta",
+                            "RLHF / DPO: la retroalimentación humana da forma al comportamiento",
+                            "Constitutional AI: el modelo critica y revisa sus respuestas según principios escritos (retroalimentación de IA)"
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Parámetros de inferencia (si el modelo los admite)",
+                        "columns": [
+                            "Parámetro",
+                            "Rango",
+                            "Efecto",
+                            "Uso recomendado"
+                        ],
+                        "rows": [
+                            {
+                                "Parámetro": "Temperatura",
+                                "Rango": "0.0–2.0",
+                                "Efecto": "Aguza o aplana la probabilidad",
+                                "Uso recomendado": "0 código/hechos; 0.7 texto; 1.0 creativo"
+                            },
+                            {
+                                "Parámetro": "Top-p",
+                                "Rango": "0.0–1.0",
+                                "Efecto": "Limita a la probabilidad acumulada p",
+                                "Uso recomendado": "0.9–0.95 en la mayoría"
+                            },
+                            {
+                                "Parámetro": "Top-k",
+                                "Rango": "1 a vocabulario",
+                                "Efecto": "Limita a k tokens",
+                                "Uso recomendado": "Poco usado"
+                            },
+                            {
+                                "Parámetro": "Max tokens",
+                                "Rango": "1 al límite",
+                                "Efecto": "Corta la salida",
+                                "Uso recomendado": "2× la longitud esperada"
+                            },
+                            {
+                                "Parámetro": "Frequency penalty",
+                                "Rango": "-2.0–2.0",
+                                "Efecto": "Reduce repeticiones",
+                                "Uso recomendado": "0.1–0.3 textos largos; 0 código"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Ventanas de contexto",
+                        "columns": [
+                            "Modelo",
+                            "Contexto (tokens)",
+                            "Palabras aprox.",
+                            "Páginas aprox."
+                        ],
+                        "rows": [
+                            {
+                                "Modelo": "GPT-6.3 Astra",
+                                "Contexto (tokens)": "1.05M",
+                                "Palabras aprox.": "790k",
+                                "Páginas aprox.": "~1.600"
+                            },
+                            {
+                                "Modelo": "Claude Opus 5.5",
+                                "Contexto (tokens)": "1M",
+                                "Palabras aprox.": "555k",
+                                "Páginas aprox.": "~1.150"
+                            },
+                            {
+                                "Modelo": "Gemini 4 Carbon",
+                                "Contexto (tokens)": "1M",
+                                "Palabras aprox.": "786k",
+                                "Páginas aprox.": "~1.630"
+                            },
+                            {
+                                "Modelo": "Llama 3.1 8B",
+                                "Contexto (tokens)": "128k",
+                                "Palabras aprox.": "96k",
+                                "Páginas aprox.": "~200"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Qué implica para los prompts",
+                        "items": [
+                            "<strong>La posición importa</strong> — instrucciones críticas al principio y al final.",
+                            "<strong>La temperatura es un dial</strong> — 0 para código, 0.5–0.7 para contenido; por encima de 1.0 la salida varía más y hay más errores.",
+                            "<strong>Los tokens cuestan</strong> — cada token del system prompt se paga en cada petición.",
+                            "<strong>Valida los hechos</strong> — el modelo puede alucinar.",
+                            "<strong>Más contexto no es más calidad</strong> — 1M de tokens no implica la misma atención para todos."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Conceptos erróneos",
+                        "columns": [
+                            "Concepto erróneo",
+                            "Qué ocurre",
+                            "Consecuencia"
+                        ],
+                        "rows": [
+                            {
+                                "Concepto erróneo": "«Lee mi documento»",
+                                "Qué ocurre": "Procesa tokens, sin comprensión",
+                                "Consecuencia": "Di qué extraer"
+                            },
+                            {
+                                "Concepto erróneo": "«Recuerda nuestro chat»",
+                                "Qué ocurre": "El modelo no recuerda nada entre llamadas",
+                                "Consecuencia": "Si la app no guarda el historial, inclúyelo"
+                            },
+                            {
+                                "Concepto erróneo": "«Sabe la fecha»",
+                                "Qué ocurre": "Tiene un corte de entrenamiento",
+                                "Consecuencia": "Indica la fecha actual"
+                            },
+                            {
+                                "Concepto erróneo": "«Más temperatura, más inteligencia»",
+                                "Qué ocurre": "Solo cambia la aleatoriedad",
+                                "Consecuencia": "Baja para análisis"
+                            },
+                            {
+                                "Concepto erróneo": "«Cuenta caracteres bien»",
+                                "Qué ocurre": "Trabaja con subpalabras",
+                                "Consecuencia": "Usa código para contar"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "numbered",
+                        "h2": "Cómo entender los LLMs",
+                        "items": [
+                            "<strong>Empieza por los tokens</strong> — usa un tokenizador.",
+                            "<strong>Aprende la arquitectura transformer</strong> — embeddings, attention y proyección de salida.",
+                            "<strong>Entiende las alucinaciones</strong> — predicen tokens probables, no hechos.",
+                            "<strong>Experimenta con la temperatura</strong> — T=0.0, 0.7 y 1.5 en un modelo que lo admita.",
+                            "<strong>Conoce los límites del contexto</strong> — lo antiguo queda fuera."
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "Preguntas frecuentes",
+                        "faqs": [
+                            {
+                                "q": "¿Entienden los LLMs como las personas?",
+                                "a": "No. Predicen tokens probables a partir de patrones."
+                            },
+                            {
+                                "q": "¿Qué es un token?",
+                                "a": "La unidad mínima que procesa un LLM; ~0,75 palabras en inglés."
+                            },
+                            {
+                                "q": "¿Qué hace la temperatura?",
+                                "a": "Controla la aleatoriedad. 0 = casi determinista; por encima de 1,5 la salida es mucho más aleatoria."
+                            },
+                            {
+                                "q": "¿Por qué importa la posición?",
+                                "a": "El principio y el final de un contexto largo suelen aprovecharse mejor (Liu et al., 2023)."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Puntos clave",
+                        "items": [
+                            "<strong>Predicen tokens, no respuestas</strong> — secuencias probables, no hechos verificados.",
+                            "<strong>1 token ≈ 0,75 palabras</strong> — en inglés; otros idiomas difieren.",
+                            "<strong>La temperatura regula la aleatoriedad</strong> — 0 para hechos, 0,7 equilibrado.",
+                            "<strong>El contexto no es memoria</strong> — GPT-6.3 Astra 1,05M; Claude y Gemini 1M.",
+                            "<strong>La posición es clave</strong> — el centro de un contexto largo se usa peor.",
+                            "<strong>RLHF moldea el comportamiento</strong> — no la capacidad base."
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "Escribe mejores prompts",
+                        "body": "Compara modelos lado a lado con PromptQuorum; prueba temperatura y top-p donde el modelo los admita.",
+                        "cta": "Probar PromptQuorum",
+                        "href": "https://www.promptquorum.com/es"
+                    }
+                ]
+            },
+            pt: {
+                "title": "Como os LLMs realmente funcionam: tokens, atenção e inferência",
+                "prevBtn": "← Anterior",
+                "nextBtn": "Próximo →",
+                "slides": [
+                    {
+                        "type": "title",
+                        "h1": "Como os LLMs realmente funcionam",
+                        "subtitle": "Tokens, atenção, treinamento e parâmetros de inferência",
+                        "link": "https://www.promptquorum.com/pt/prompt-engineering/how-llms-actually-work"
+                    },
+                    {
+                        "type": "list",
+                        "h2": "O que é realmente um LLM",
+                        "items": [
+                            "<strong>LLMs preveem tokens</strong> — não fatos. Geram texto estatisticamente provável, não informação verificada.",
+                            "<strong>Sem compreensão nem busca</strong> — processam sequências de tokens e produzem distribuições de probabilidade sobre ~100.000–200.000 tokens.",
+                            "<strong>Por que alucinam</strong> — preveem texto provável, não texto correto."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "LLM e software tradicional",
+                        "columns": [
+                            "Propriedade",
+                            "LLM",
+                            "Software tradicional"
+                        ],
+                        "rows": [
+                            {
+                                "Propriedade": "Funcionamento",
+                                "LLM": "Prevê o próximo token",
+                                "Software tradicional": "Executa instruções determinísticas"
+                            },
+                            {
+                                "Propriedade": "Saída",
+                                "LLM": "Probabilística",
+                                "Software tradicional": "Determinística"
+                            },
+                            {
+                                "Propriedade": "Conhecimento",
+                                "LLM": "Padrões nos pesos",
+                                "Software tradicional": "Bancos de dados ou arquivos"
+                            },
+                            {
+                                "Propriedade": "Erro",
+                                "LLM": "Confiante mas errado",
+                                "Software tradicional": "Falha ou código de erro"
+                            },
+                            {
+                                "Propriedade": "Atualização",
+                                "LLM": "Retreinar ou ajustar",
+                                "Software tradicional": "Alterar código ou dados"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Tokenização: de texto a números",
+                        "columns": [
+                            "Texto de entrada",
+                            "Tokens",
+                            "Número de tokens"
+                        ],
+                        "rows": [
+                            {
+                                "Texto de entrada": "\"Hello, world!\"",
+                                "Tokens": "\"Hello\", \",\", \" world\", \"!\"",
+                                "Número de tokens": "4"
+                            },
+                            {
+                                "Texto de entrada": "\"Tokenization\"",
+                                "Tokens": "\"Token\", \"ization\"",
+                                "Número de tokens": "2"
+                            },
+                            {
+                                "Texto de entrada": "\"ChatGPT\"",
+                                "Tokens": "\"Chat\", \"GPT\"",
+                                "Número de tokens": "2"
+                            },
+                            {
+                                "Texto de entrada": "\"你好世界\" (chinês)",
+                                "Tokens": "\"你好\", \"世界\"",
+                                "Número de tokens": "2"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Como funciona a atenção",
+                        "items": [
+                            "<strong>Vetores Q/K/V</strong> — cada token calcula Query, Key e Value; as pontuações medem relações entre tokens.",
+                            "<strong>Várias cabeças</strong> — a atenção roda em paralelo e cada cabeça aprende padrões diferentes.",
+                            "<strong>Efeito \"lost in the middle\"</strong> — os modelos costumam aproveitar melhor o início e o fim de um contexto longo (Liu et al., 2023)."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Fases de treinamento",
+                        "items": [
+                            "Pré-treinamento: previsão do próximo token em dados na escala da web",
+                            "Ajuste supervisionado (SFT) com pares instrução-resposta",
+                            "RLHF / DPO: o feedback humano molda o comportamento",
+                            "Constitutional AI: o modelo critica e revisa as respostas com base em princípios escritos (feedback de IA)"
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Parâmetros de inferência (se o modelo aceitar)",
+                        "columns": [
+                            "Parâmetro",
+                            "Intervalo",
+                            "Efeito",
+                            "Uso recomendado"
+                        ],
+                        "rows": [
+                            {
+                                "Parâmetro": "Temperatura",
+                                "Intervalo": "0,0–2,0",
+                                "Efeito": "Aguça ou achata a probabilidade",
+                                "Uso recomendado": "0 código/fatos; 0,7 texto; 1,0 criativo"
+                            },
+                            {
+                                "Parâmetro": "Top-p",
+                                "Intervalo": "0,0–1,0",
+                                "Efeito": "Limita à probabilidade acumulada p",
+                                "Uso recomendado": "0,9–0,95 na maioria"
+                            },
+                            {
+                                "Parâmetro": "Top-k",
+                                "Intervalo": "1 ao vocabulário",
+                                "Efeito": "Limita a k tokens",
+                                "Uso recomendado": "Pouco usado"
+                            },
+                            {
+                                "Parâmetro": "Max tokens",
+                                "Intervalo": "1 ao limite",
+                                "Efeito": "Corta a saída",
+                                "Uso recomendado": "2× o tamanho esperado"
+                            },
+                            {
+                                "Parâmetro": "Frequency penalty",
+                                "Intervalo": "-2,0–2,0",
+                                "Efeito": "Reduz repetições",
+                                "Uso recomendado": "0,1–0,3 textos longos; 0 código"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Janelas de contexto",
+                        "columns": [
+                            "Modelo",
+                            "Contexto (tokens)",
+                            "Palavras aprox.",
+                            "Páginas aprox."
+                        ],
+                        "rows": [
+                            {
+                                "Modelo": "GPT-6.3 Astra",
+                                "Contexto (tokens)": "1.05M",
+                                "Palavras aprox.": "790k",
+                                "Páginas aprox.": "~1.600"
+                            },
+                            {
+                                "Modelo": "Claude Opus 5.5",
+                                "Contexto (tokens)": "1M",
+                                "Palavras aprox.": "555k",
+                                "Páginas aprox.": "~1.150"
+                            },
+                            {
+                                "Modelo": "Gemini 4 Carbon",
+                                "Contexto (tokens)": "1M",
+                                "Palavras aprox.": "786k",
+                                "Páginas aprox.": "~1.630"
+                            },
+                            {
+                                "Modelo": "Llama 3.1 8B",
+                                "Contexto (tokens)": "128k",
+                                "Palavras aprox.": "96k",
+                                "Páginas aprox.": "~200"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "O que isso significa para prompts",
+                        "items": [
+                            "<strong>A posição importa</strong> — instruções críticas no início e no fim.",
+                            "<strong>A temperatura é um controle gradual</strong> — 0 para código, 0,5–0,7 para conteúdo; acima de 1,0 a saída varia mais e há mais erros.",
+                            "<strong>Tokens custam</strong> — cada token do system prompt é pago em cada requisição.",
+                            "<strong>Valide os fatos</strong> — o modelo pode alucinar.",
+                            "<strong>Mais contexto não é mais qualidade</strong> — 1M de tokens não significa atenção igual a todos."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "Equívocos comuns",
+                        "columns": [
+                            "Equívoco",
+                            "O que acontece",
+                            "Consequência"
+                        ],
+                        "rows": [
+                            {
+                                "Equívoco": "\"Lê meu documento\"",
+                                "O que acontece": "Processa tokens, sem compreensão",
+                                "Consequência": "Diga o que extrair"
+                            },
+                            {
+                                "Equívoco": "\"Lembra da conversa\"",
+                                "O que acontece": "O modelo não retém nada entre chamadas",
+                                "Consequência": "Se o app não guardar o histórico, inclua-o"
+                            },
+                            {
+                                "Equívoco": "\"Sabe a data\"",
+                                "O que acontece": "Tem um corte de treinamento",
+                                "Consequência": "Informe a data atual"
+                            },
+                            {
+                                "Equívoco": "\"Mais temperatura, mais inteligência\"",
+                                "O que acontece": "Só muda a aleatoriedade",
+                                "Consequência": "Baixa para análise"
+                            },
+                            {
+                                "Equívoco": "\"Conta caracteres bem\"",
+                                "O que acontece": "Trabalha com subpalavras",
+                                "Consequência": "Use código para contar"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "numbered",
+                        "h2": "Como entender os LLMs",
+                        "items": [
+                            "<strong>Comece pelos tokens</strong> — use um tokenizador.",
+                            "<strong>Aprenda a arquitetura transformer</strong> — embeddings, atenção e projeção de saída.",
+                            "<strong>Entenda as alucinações</strong> — preveem tokens prováveis, não fatos.",
+                            "<strong>Experimente a temperatura</strong> — T=0,0, 0,7 e 1,5 em um modelo que aceite.",
+                            "<strong>Conheça os limites do contexto</strong> — o conteúdo antigo fica de fora."
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "Perguntas frequentes",
+                        "faqs": [
+                            {
+                                "q": "Os LLMs entendem como pessoas?",
+                                "a": "Não. Preveem tokens prováveis a partir de padrões."
+                            },
+                            {
+                                "q": "O que é um token?",
+                                "a": "A menor unidade que um LLM processa; ~0,75 palavra em inglês."
+                            },
+                            {
+                                "q": "O que faz a temperatura?",
+                                "a": "Controla a aleatoriedade. 0 = quase determinístico; acima de 1,5 a saída fica muito mais aleatória."
+                            },
+                            {
+                                "q": "Por que a posição importa?",
+                                "a": "O início e o fim de um contexto longo costumam ser mais bem aproveitados (Liu et al., 2023)."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Pontos-chave",
+                        "items": [
+                            "<strong>Preveem tokens, não respostas</strong> — sequências prováveis, não fatos verificados.",
+                            "<strong>1 token ≈ 0,75 palavra</strong> — em inglês; outros idiomas diferem.",
+                            "<strong>A temperatura regula a aleatoriedade</strong> — 0 para fatos, 0,7 equilibrado.",
+                            "<strong>Contexto não é memória</strong> — GPT-6.3 Astra 1,05M; Claude e Gemini 1M.",
+                            "<strong>A posição é decisiva</strong> — o meio de um contexto longo é menos aproveitado.",
+                            "<strong>RLHF molda o comportamento</strong> — não a capacidade base."
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "Escreva prompts melhores",
+                        "body": "Compare modelos lado a lado com o PromptQuorum; teste temperatura e top-p quando o modelo aceitar.",
+                        "cta": "Experimentar o PromptQuorum",
+                        "href": "https://www.promptquorum.com/pt"
+                    }
+                ]
+            },
+            ar: {
+                "title": "كيف تعمل نماذج اللغة الكبيرة فعلاً: الرموز والانتباه والاستدلال",
+                "prevBtn": "السابق",
+                "nextBtn": "التالي",
+                "slides": [
+                    {
+                        "type": "title",
+                        "h1": "كيف تعمل نماذج LLM فعلاً",
+                        "subtitle": "الرموز والانتباه والتدريب ومعاملات الاستدلال",
+                        "link": "https://www.promptquorum.com/ar/prompt-engineering/how-llms-actually-work"
+                    },
+                    {
+                        "type": "list",
+                        "h2": "ما هو نموذج LLM",
+                        "items": [
+                            "<strong>تتنبأ بالرموز</strong> — لا بالحقائق. تولّد نصاً محتملاً إحصائياً لا معلومات متحققاً منها.",
+                            "<strong>لا فهم ولا استرجاع</strong> — تعالج تسلسلات رموز وتنتج توزيعات احتمالية على نحو 100,000–200,000 رمز.",
+                            "<strong>لماذا تهلوس</strong> — تتنبأ بالنص المحتمل لا بالنص الصحيح."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "نموذج LLM والبرمجيات التقليدية",
+                        "columns": [
+                            "الخاصية",
+                            "LLM",
+                            "البرمجيات التقليدية"
+                        ],
+                        "rows": [
+                            {
+                                "الخاصية": "آلية العمل",
+                                "LLM": "يتنبأ بالرمز التالي",
+                                "البرمجيات التقليدية": "تنفذ تعليمات حتمية"
+                            },
+                            {
+                                "الخاصية": "المخرج",
+                                "LLM": "احتمالي",
+                                "البرمجيات التقليدية": "حتمي"
+                            },
+                            {
+                                "الخاصية": "المعرفة",
+                                "LLM": "أنماط في الأوزان",
+                                "البرمجيات التقليدية": "قواعد بيانات أو ملفات"
+                            },
+                            {
+                                "الخاصية": "الخطأ",
+                                "LLM": "واثق لكنه مخطئ",
+                                "البرمجيات التقليدية": "توقف أو رمز خطأ"
+                            },
+                            {
+                                "الخاصية": "التحديث",
+                                "LLM": "إعادة تدريب أو ضبط",
+                                "البرمجيات التقليدية": "تغيير الكود أو البيانات"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "التحليل إلى رموز",
+                        "columns": [
+                            "نص المدخل",
+                            "الرموز",
+                            "عدد الرموز"
+                        ],
+                        "rows": [
+                            {
+                                "نص المدخل": "\"Hello, world!\"",
+                                "الرموز": "\"Hello\", \",\", \" world\", \"!\"",
+                                "عدد الرموز": "4"
+                            },
+                            {
+                                "نص المدخل": "\"Tokenization\"",
+                                "الرموز": "\"Token\", \"ization\"",
+                                "عدد الرموز": "2"
+                            },
+                            {
+                                "نص المدخل": "\"ChatGPT\"",
+                                "الرموز": "\"Chat\", \"GPT\"",
+                                "عدد الرموز": "2"
+                            },
+                            {
+                                "نص المدخل": "\"你好世界\" (صينية)",
+                                "الرموز": "\"你好\", \"世界\"",
+                                "عدد الرموز": "2"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "كيف يعمل الانتباه",
+                        "items": [
+                            "<strong>متجهات Q/K/V</strong> — يحسب كل رمز الاستعلام والمفتاح والقيمة، وتقيس النتائج العلاقات بين الرموز.",
+                            "<strong>رؤوس متعددة</strong> — يعمل الانتباه بالتوازي ويتعلم كل رأس أنماطاً مختلفة.",
+                            "<strong>تأثير «الضياع في المنتصف»</strong> — تستفيد النماذج عادةً من بداية السياق الطويل ونهايته أكثر من وسطه (Liu et al., 2023)."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "مراحل التدريب",
+                        "items": [
+                            "التدريب المسبق: التنبؤ بالرمز التالي على بيانات بحجم الويب",
+                            "الضبط الخاضع للإشراف (SFT) على أزواج تعليمة واستجابة",
+                            "RLHF / DPO: التغذية الراجعة البشرية تشكّل السلوك",
+                            "Constitutional AI: ينقد النموذج إجاباته ويراجعها وفق مبادئ مكتوبة (تغذية راجعة من الذكاء الاصطناعي)"
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "معاملات الاستدلال (إذا قبلها النموذج)",
+                        "columns": [
+                            "المعامل",
+                            "النطاق",
+                            "التأثير",
+                            "الاستخدام"
+                        ],
+                        "rows": [
+                            {
+                                "المعامل": "درجة الحرارة",
+                                "النطاق": "0.0–2.0",
+                                "التأثير": "تحدد أو تسطح الاحتمالات",
+                                "الاستخدام": "0 للكود؛ 0.7 للنص؛ 1.0 للإبداع"
+                            },
+                            {
+                                "المعامل": "Top-p",
+                                "النطاق": "0.0–1.0",
+                                "التأثير": "يقصر على الاحتمال التراكمي p",
+                                "الاستخدام": "0.9–0.95 لمعظم المهام"
+                            },
+                            {
+                                "المعامل": "Top-k",
+                                "النطاق": "1 إلى المفردات",
+                                "التأثير": "يقصر على k رمزاً",
+                                "الاستخدام": "نادر الاستخدام"
+                            },
+                            {
+                                "المعامل": "Max tokens",
+                                "النطاق": "1 إلى الحد",
+                                "التأثير": "يوقف المخرج",
+                                "الاستخدام": "ضعف الطول المتوقع"
+                            },
+                            {
+                                "المعامل": "Frequency penalty",
+                                "النطاق": "-2.0–2.0",
+                                "التأثير": "يقلل التكرار",
+                                "الاستخدام": "0.1–0.3 للمستندات الطويلة"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "نوافذ السياق",
+                        "columns": [
+                            "النموذج",
+                            "السياق (رموز)",
+                            "كلمات تقريباً",
+                            "صفحات تقريباً"
+                        ],
+                        "rows": [
+                            {
+                                "النموذج": "GPT-6.3 Astra",
+                                "السياق (رموز)": "1.05M",
+                                "كلمات تقريباً": "790k",
+                                "صفحات تقريباً": "~1,600"
+                            },
+                            {
+                                "النموذج": "Claude Opus 5.5",
+                                "السياق (رموز)": "1M",
+                                "كلمات تقريباً": "555k",
+                                "صفحات تقريباً": "~1,150"
+                            },
+                            {
+                                "النموذج": "Gemini 4 Carbon",
+                                "السياق (رموز)": "1M",
+                                "كلمات تقريباً": "786k",
+                                "صفحات تقريباً": "~1,630"
+                            },
+                            {
+                                "النموذج": "Llama 3.1 8B",
+                                "السياق (رموز)": "128k",
+                                "كلمات تقريباً": "96k",
+                                "صفحات تقريباً": "~200"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "ما يعنيه ذلك للتلقيحات",
+                        "items": [
+                            "<strong>الموضع مهم</strong> — ضع التعليمات الحاسمة في البداية والنهاية.",
+                            "<strong>درجة الحرارة مقياس تدريجي</strong> — 0 للكود و0.5–0.7 للمحتوى؛ فوق 1.0 يزداد التنوع والأخطاء.",
+                            "<strong>للرموز تكلفة</strong> — تدفع ثمن رموز التلقيح النظامي في كل طلب.",
+                            "<strong>تحقق من الحقائق</strong> — قد يهلوس النموذج.",
+                            "<strong>السياق الأكبر ليس جودة أعلى</strong> — مليون رمز لا تعني انتباهاً متساوياً."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "مفاهيم خاطئة",
+                        "columns": [
+                            "المفهوم",
+                            "ما يحدث",
+                            "الأثر"
+                        ],
+                        "rows": [
+                            {
+                                "المفهوم": "«يقرأ مستندي»",
+                                "ما يحدث": "يعالج رموزاً بلا فهم",
+                                "الأثر": "حدد ما تريد استخلاصه"
+                            },
+                            {
+                                "المفهوم": "«يتذكر محادثتنا»",
+                                "ما يحدث": "النموذج لا يحتفظ بذاكرة بين الاستدعاءات",
+                                "الأثر": "إذا لم يحفظ التطبيق السجل فأرفقه"
+                            },
+                            {
+                                "المفهوم": "«يعرف التاريخ»",
+                                "ما يحدث": "له تاريخ قطع تدريب",
+                                "الأثر": "اذكر التاريخ الحالي"
+                            },
+                            {
+                                "المفهوم": "«حرارة أعلى تعني ذكاء أكبر»",
+                                "ما يحدث": "تغير العشوائية فقط",
+                                "الأثر": "منخفضة للتحليل"
+                            },
+                            {
+                                "المفهوم": "«يعدّ الأحرف بدقة»",
+                                "ما يحدث": "يعمل بأجزاء الكلمات",
+                                "الأثر": "استخدم الكود للعد"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "numbered",
+                        "h2": "كيف تفهم نماذج LLM",
+                        "items": [
+                            "<strong>ابدأ بالرموز</strong> — استخدم محلّل رموز.",
+                            "<strong>تعلّم بنية المحوّل</strong> — التضمينات والانتباه وإسقاط المخرج.",
+                            "<strong>افهم الهلوسة</strong> — تتنبأ برموز محتملة لا بحقائق.",
+                            "<strong>جرّب درجة الحرارة</strong> — T=0.0 و0.7 و1.5 على نموذج يقبلها.",
+                            "<strong>اعرف حدود السياق</strong> — المحتوى الأقدم يسقط من النافذة."
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "الأسئلة الشائعة",
+                        "faqs": [
+                            {
+                                "q": "هل تفهم النماذج كالبشر؟",
+                                "a": "لا. تتنبأ برموز محتملة اعتماداً على أنماط."
+                            },
+                            {
+                                "q": "ما هو الرمز؟",
+                                "a": "أصغر وحدة يعالجها النموذج؛ نحو 0.75 كلمة إنجليزية."
+                            },
+                            {
+                                "q": "ماذا تفعل درجة الحرارة؟",
+                                "a": "تتحكم في العشوائية. 0 قريبة من الحتمية، وفوق 1.5 يصبح المخرج أكثر عشوائية بكثير."
+                            },
+                            {
+                                "q": "لماذا يهم الموضع؟",
+                                "a": "تُستغل بداية السياق الطويل ونهايته أفضل عادةً (Liu et al., 2023)."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "النقاط الرئيسية",
+                        "items": [
+                            "<strong>تتنبأ بالرموز لا بالإجابات</strong> — تسلسلات محتملة لا حقائق مؤكدة.",
+                            "<strong>1 رمز ≈ 0.75 كلمة</strong> — بالإنجليزية وتختلف في اللغات الأخرى.",
+                            "<strong>الحرارة تضبط العشوائية</strong> — 0 للحقائق و0.7 للتوازن.",
+                            "<strong>السياق ليس ذاكرة</strong> — GPT-6.3 Astra: 1.05M، وClaude وGemini: 1M.",
+                            "<strong>الموضع حاسم</strong> — وسط السياق الطويل أقل استفادة.",
+                            "<strong>RLHF يشكل السلوك</strong> — لا القدرة الأساسية."
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "اكتب تلقيحات أفضل",
+                        "body": "قارن النماذج جنباً إلى جنب في PromptQuorum، واختبر درجة الحرارة وtop-p حيث يقبلها النموذج.",
+                        "cta": "جرّب PromptQuorum",
+                        "href": "https://www.promptquorum.com/ar"
+                    }
+                ]
+            },
+            ko: {
+                "title": "LLM이 실제로 작동하는 방식: 토큰, 어텐션, 추론",
+                "prevBtn": "← 이전",
+                "nextBtn": "다음 →",
+                "slides": [
+                    {
+                        "type": "title",
+                        "h1": "LLM은 실제로 어떻게 작동하는가",
+                        "subtitle": "토큰, 어텐션, 학습, 추론 매개변수",
+                        "link": "https://www.promptquorum.com/ko/prompt-engineering/how-llms-actually-work"
+                    },
+                    {
+                        "type": "list",
+                        "h2": "LLM이란 무엇인가",
+                        "items": [
+                            "<strong>LLM은 토큰을 예측합니다</strong> — 사실이 아닙니다. 검증된 정보가 아니라 확률적으로 그럴듯한 글을 만듭니다.",
+                            "<strong>이해나 검색이 아닙니다</strong> — 토큰 시퀀스를 처리해 약 100,000–200,000개 토큰에 대한 확률 분포를 냅니다.",
+                            "<strong>환각이 생기는 이유</strong> — 올바른 글이 아니라 그럴듯한 글을 예측합니다."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "LLM과 전통적 소프트웨어",
+                        "columns": [
+                            "속성",
+                            "LLM",
+                            "전통적 소프트웨어"
+                        ],
+                        "rows": [
+                            {
+                                "속성": "작동 방식",
+                                "LLM": "다음 토큰 예측",
+                                "전통적 소프트웨어": "결정론적 명령 실행"
+                            },
+                            {
+                                "속성": "출력",
+                                "LLM": "확률적",
+                                "전통적 소프트웨어": "결정론적"
+                            },
+                            {
+                                "속성": "지식 출처",
+                                "LLM": "가중치의 패턴",
+                                "전통적 소프트웨어": "데이터베이스나 파일"
+                            },
+                            {
+                                "속성": "오류",
+                                "LLM": "자신 있게 틀림",
+                                "전통적 소프트웨어": "충돌 또는 오류 코드"
+                            },
+                            {
+                                "속성": "업데이트",
+                                "LLM": "재학습 또는 파인튜닝",
+                                "전통적 소프트웨어": "코드나 데이터 변경"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "토크나이제이션: 텍스트에서 숫자로",
+                        "columns": [
+                            "입력 텍스트",
+                            "토큰",
+                            "토큰 수"
+                        ],
+                        "rows": [
+                            {
+                                "입력 텍스트": "\"Hello, world!\"",
+                                "토큰": "\"Hello\", \",\", \" world\", \"!\"",
+                                "토큰 수": "4"
+                            },
+                            {
+                                "입력 텍스트": "\"Tokenization\"",
+                                "토큰": "\"Token\", \"ization\"",
+                                "토큰 수": "2"
+                            },
+                            {
+                                "입력 텍스트": "\"ChatGPT\"",
+                                "토큰": "\"Chat\", \"GPT\"",
+                                "토큰 수": "2"
+                            },
+                            {
+                                "입력 텍스트": "\"你好世界\" (중국어)",
+                                "토큰": "\"你好\", \"世界\"",
+                                "토큰 수": "2"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "어텐션 작동 방식",
+                        "items": [
+                            "<strong>Q/K/V 벡터</strong> — 토큰마다 Query, Key, Value를 계산해 토큰 간 관계를 점수화합니다.",
+                            "<strong>멀티헤드</strong> — 여러 헤드가 병렬로 서로 다른 패턴을 학습합니다.",
+                            "<strong>\"중간 손실\" 효과</strong> — 긴 컨텍스트에서는 대체로 처음과 끝의 정보가 더 잘 활용됩니다(Liu et al., 2023)."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "학습 단계",
+                        "items": [
+                            "사전 학습: 웹 규모 데이터에서 다음 토큰 예측",
+                            "지도 파인튜닝(SFT): 지시-응답 쌍으로 학습",
+                            "RLHF / DPO: 사람의 피드백이 행동을 형성",
+                            "Constitutional AI: 모델이 서면 원칙에 따라 답변을 비판하고 수정(AI 피드백)"
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "추론 매개변수(모델이 받는 경우)",
+                        "columns": [
+                            "매개변수",
+                            "범위",
+                            "효과",
+                            "권장 용도"
+                        ],
+                        "rows": [
+                            {
+                                "매개변수": "온도",
+                                "범위": "0.0–2.0",
+                                "효과": "확률 분포를 날카롭게/평탄하게",
+                                "권장 용도": "코드 0; 글 0.7; 창작 1.0"
+                            },
+                            {
+                                "매개변수": "Top-p",
+                                "범위": "0.0–1.0",
+                                "효과": "누적 확률 p로 제한",
+                                "권장 용도": "대부분 0.9–0.95"
+                            },
+                            {
+                                "매개변수": "Top-k",
+                                "범위": "1–어휘 크기",
+                                "효과": "상위 k개로 제한",
+                                "권장 용도": "드물게 사용"
+                            },
+                            {
+                                "매개변수": "최대 토큰",
+                                "범위": "1–한계",
+                                "효과": "출력 중단",
+                                "권장 용도": "예상 길이의 2배"
+                            },
+                            {
+                                "매개변수": "빈도 패널티",
+                                "범위": "-2.0–2.0",
+                                "효과": "반복 감소",
+                                "권장 용도": "긴 문서 0.1–0.3"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "컨텍스트 윈도우",
+                        "columns": [
+                            "모델",
+                            "컨텍스트(토큰)",
+                            "단어(약)",
+                            "페이지(약)"
+                        ],
+                        "rows": [
+                            {
+                                "모델": "GPT-6.3 Astra",
+                                "컨텍스트(토큰)": "1.05M",
+                                "단어(약)": "790k",
+                                "페이지(약)": "~1,600"
+                            },
+                            {
+                                "모델": "Claude Opus 5.5",
+                                "컨텍스트(토큰)": "1M",
+                                "단어(약)": "555k",
+                                "페이지(약)": "~1,150"
+                            },
+                            {
+                                "모델": "Gemini 4 Carbon",
+                                "컨텍스트(토큰)": "1M",
+                                "단어(약)": "786k",
+                                "페이지(약)": "~1,630"
+                            },
+                            {
+                                "모델": "Llama 3.1 8B",
+                                "컨텍스트(토큰)": "128k",
+                                "단어(약)": "96k",
+                                "페이지(약)": "~200"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "프롬프트에 대한 시사점",
+                        "items": [
+                            "<strong>위치가 중요합니다</strong> — 핵심 지시는 처음과 끝에 두십시오.",
+                            "<strong>온도는 조절 다이얼입니다</strong> — 코드는 0, 콘텐츠는 0.5–0.7; 1.0을 넘으면 더 다양해지고 오류도 늘어납니다.",
+                            "<strong>토큰은 비용입니다</strong> — 시스템 프롬프트 토큰은 요청마다 과금됩니다.",
+                            "<strong>사실을 확인하십시오</strong> — 모델은 환각할 수 있습니다.",
+                            "<strong>긴 컨텍스트가 곧 품질은 아닙니다</strong> — 100만 토큰 모두에 같은 주의를 기울이지는 않습니다."
+                        ]
+                    },
+                    {
+                        "type": "table",
+                        "h2": "흔한 오해",
+                        "columns": [
+                            "오해",
+                            "실제",
+                            "시사점"
+                        ],
+                        "rows": [
+                            {
+                                "오해": "\"내 문서를 읽는다\"",
+                                "실제": "이해 없이 토큰 처리",
+                                "시사점": "추출할 내용을 명시"
+                            },
+                            {
+                                "오해": "\"대화를 기억한다\"",
+                                "실제": "모델은 호출 사이에 기억하지 않음",
+                                "시사점": "앱이 기록을 저장하지 않으면 직접 포함"
+                            },
+                            {
+                                "오해": "\"오늘 날짜를 안다\"",
+                                "실제": "학습 종료일이 있음",
+                                "시사점": "현재 날짜를 알려주기"
+                            },
+                            {
+                                "오해": "\"온도가 높으면 똑똑하다\"",
+                                "실제": "무작위성만 바뀜",
+                                "시사점": "분석에는 낮게"
+                            },
+                            {
+                                "오해": "\"글자 수를 잘 센다\"",
+                                "실제": "서브워드 단위로 처리",
+                                "시사점": "코드로 세기"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "numbered",
+                        "h2": "LLM 이해하는 법",
+                        "items": [
+                            "<strong>토큰부터</strong> — 토크나이저를 써 보십시오.",
+                            "<strong>트랜스포머 구조</strong> — 임베딩, 어텐션, 출력 프로젝션.",
+                            "<strong>환각 이해</strong> — 사실이 아니라 그럴듯한 토큰을 예측합니다.",
+                            "<strong>온도 실험</strong> — 받는 모델에서 T=0.0, 0.7, 1.5를 비교하십시오.",
+                            "<strong>컨텍스트 한계</strong> — 오래된 내용은 밖으로 밀려납니다."
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "자주 묻는 질문",
+                        "faqs": [
+                            {
+                                "q": "LLM은 사람처럼 이해합니까?",
+                                "a": "아닙니다. 패턴에 따라 그럴듯한 토큰을 예측합니다."
+                            },
+                            {
+                                "q": "토큰이란?",
+                                "a": "LLM이 처리하는 최소 단위이며 영어 단어 약 0.75개입니다."
+                            },
+                            {
+                                "q": "온도는 무엇을 합니까?",
+                                "a": "무작위성을 조절합니다. 0은 거의 결정적이고, 1.5를 넘으면 출력이 훨씬 무작위해집니다."
+                            },
+                            {
+                                "q": "위치가 왜 중요합니까?",
+                                "a": "긴 컨텍스트의 처음과 끝이 대체로 더 잘 활용됩니다(Liu et al., 2023)."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "핵심 요점",
+                        "items": [
+                            "<strong>답이 아닌 토큰을 예측</strong> — 검증된 사실이 아닙니다.",
+                            "<strong>1 토큰 ≈ 0.75단어</strong> — 영어 기준이며 다른 언어는 다릅니다.",
+                            "<strong>온도는 무작위성 조절</strong> — 사실은 0, 균형은 0.7.",
+                            "<strong>컨텍스트는 메모리가 아님</strong> — GPT-6.3 Astra 105만, Claude와 Gemini 100만.",
+                            "<strong>위치가 중요</strong> — 긴 컨텍스트의 중간은 덜 활용됩니다.",
+                            "<strong>RLHF는 행동을 형성</strong> — 기본 능력이 아닙니다."
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "더 나은 프롬프트 작성",
+                        "body": "PromptQuorum에서 모델을 나란히 비교하고, 모델이 받는 경우 온도와 top-p를 시험하십시오.",
+                        "cta": "PromptQuorum 사용해 보기",
+                        "href": "https://www.promptquorum.com/ko"
                     }
                 ]
             }
         };
 
         function renderSlide(slide) {
-            const articleUrl = 'https://www.promptquorum.com/prompt-engineering/how-llms-actually-work?lang=' + lang;
-            const footerLink = `<p style="position: absolute; bottom: 16px; right: 16px; font-size: 11px; color: #999;"><a href="${articleUrl}" style="color: #999; text-decoration: none; border-bottom: 1px solid #ddd;">← Article</a></p>`;
+            const articleUrl = 'https://www.promptquorum.com' + (CONTENT[lang] && lang !== 'en' ? '/' + lang : '') + '/prompt-engineering/how-llms-actually-work';
+            const footerLink = `<p style="position: absolute; bottom: 16px; right: 16px; font-size: 11px; color: #999;"><a href="${articleUrl}" style="color: #999; text-decoration: none; border-bottom: 1px solid #ddd;">${({de:'← Artikel',fr:'← Article',es:'← Artículo',pt:'← Artigo',ar:'المقال →',ja:'← 記事',zh:'← 文章',ko:'← 글'})[lang] || '← Article'}</a></p>`;
             let html = '';
 
             switch (slide.type) {
@@ -1245,10 +2396,13 @@
         const params = new URLSearchParams(window.location.search);
         const lang = params.get('lang') || 'en';
         const content = CONTENT[lang] || CONTENT.en;
+        if (lang === 'ar') { document.getElementById('slides-container').dir = 'rtl'; }
 
         document.getElementById('header-title').textContent = content.title;
         const backLink = document.getElementById('back-link');
-        backLink.href += `?lang=${lang}`;
+        if (CONTENT[lang] && lang !== 'en') backLink.href = backLink.href.replace('.com/', '.com/' + lang + '/');
+        if (CONTENT[lang]) document.documentElement.lang = lang;
+        backLink.textContent = ({de:'← Zurück zum Artikel',fr:'← Retour à l’article',es:'← Volver al artículo',pt:'← Voltar ao artigo',ar:'العودة إلى المقال →',ja:'← 記事に戻る',zh:'← 返回文章',ko:'← 글로 돌아가기'})[lang] || backLink.textContent;
 
         // Set translated button labels
         document.getElementById('prevBtn').textContent = content.prevBtn || '← Prev';
