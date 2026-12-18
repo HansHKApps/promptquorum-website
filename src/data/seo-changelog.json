@@ -107818,5 +107818,118 @@
       "period": "all locales 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "b60e6b8d-1cf6-433a-a64e-6592ee99b487",
+    "slug": "/smart-home/matter-1-6-explained",
+    "date": "2026-12-18T09:48:46.842Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Matter 1.6 & 1.6.1 Explained: Release Date, Features (2026)",
+        "new": "Matter 1.6 & 1.6.1: Release Date, Features, 1.7 Status (2026)"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Matter 1.6 & 1.6.1 Explained (2026)",
+        "new": "Matter 1.6 & 1.6.1 Release Date, 1.7 Status (2026)"
+      },
+      {
+        "field": "de.title",
+        "old": "Matter 1.6 & 1.6.1 erklärt: Release-Datum, Neuerungen (2026)",
+        "new": "Matter 1.6 & 1.6.1: Release-Datum, Neuerungen, Stand zu 1.7 (2026)"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Matter 1.6 & 1.6.1 erklärt (2026)",
+        "new": "Matter 1.6 & 1.6.1 Release-Datum, Stand zu 1.7 (2026)"
+      },
+      {
+        "field": "fr.title",
+        "old": "Matter 1.6 et 1.6.1 expliqués : date de sortie, nouveautés (2026)",
+        "new": "Matter 1.6 et 1.6.1 : date de sortie, nouveautés et état de la 1.7 (2026)"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Matter 1.6 et 1.6.1 expliqués (2026)",
+        "new": "Matter 1.6 et 1.6.1 : date de sortie, et la 1.7 ? (2026)"
+      },
+      {
+        "field": "ja.title",
+        "old": "Matter 1.6と1.6.1を解説：リリース日と新機能（2026）",
+        "new": "Matter 1.6と1.6.1を解説：リリース日、新機能、1.7の状況（2026）"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Matter 1.6と1.6.1を解説（2026）",
+        "new": "Matter 1.6のリリース日と1.7の状況（2026）"
+      },
+      {
+        "field": "zh.title",
+        "old": "Matter 1.6 与 1.6.1 详解：发布日期与新功能（2026）",
+        "new": "Matter 1.6 与 1.6.1 详解：发布日期、新功能与 1.7 进展（2026）"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Matter 1.6 与 1.6.1 详解（2026）",
+        "new": "Matter 1.6 发布日期与 1.7 进展（2026）"
+      },
+      {
+        "field": "es.title",
+        "old": "Matter 1.6 y 1.6.1 explicados: fecha de lanzamiento y novedades (2026)",
+        "new": "Matter 1.6 y 1.6.1: fecha de lanzamiento, novedades y estado de 1.7 (2026)"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Matter 1.6 y 1.6.1 explicados (2026)",
+        "new": "Matter 1.6 y 1.6.1: fecha de lanzamiento y 1.7 (2026)"
+      },
+      {
+        "field": "pt.title",
+        "old": "Matter 1.6 e 1.6.1 explicados: data de lançamento e novidades (2026)",
+        "new": "Matter 1.6 e 1.6.1: data de lançamento, novidades e status da 1.7 (2026)"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Matter 1.6 e 1.6.1 explicados (2026)",
+        "new": "Matter 1.6 e 1.6.1: data de lançamento e a 1.7 (2026)"
+      },
+      {
+        "field": "ar.title",
+        "old": "شرح Matter 1.6 و1.6.1: تاريخ الإصدار والميزات (⁨2026⁩)",
+        "new": "شرح Matter 1.6 و1.6.1: تاريخ الإصدار والميزات ووضع Matter 1.7 (⁨2026⁩)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "شرح Matter 1.6 و1.6.1 (⁨2026⁩)",
+        "new": "Matter 1.6 و1.6.1: تاريخ الإصدار ووضع 1.7 (⁨2026⁩)"
+      },
+      {
+        "field": "ko.title",
+        "old": "Matter 1.6과 1.6.1 해설: 출시일과 새 기능 (2026)",
+        "new": "Matter 1.6과 1.6.1 해설: 출시일, 새 기능, 1.7 현황 (2026)"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Matter 1.6과 1.6.1 해설 (2026)",
+        "new": "Matter 1.6·1.6.1 출시일과 1.7 현황 (2026)"
+      }
+    ],
+    "reason": "Full refresh: retargeted titles and metas to Matter 1.7 queries",
+    "queries": [
+      "matter 1.7",
+      "matter 1.6",
+      "latest matter version",
+      "matter 1.6 release date",
+      "matter specification 1.6"
+    ],
+    "baseline": {
+      "position": 7.5,
+      "impressions": 3400,
+      "clicks": 20,
+      "ctr": 0.0058823529411764705,
+      "period": "all locales 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
