@@ -412,3 +412,15 @@ Third pass, 2026-12-18:
 | Radar vs. camera privacy bullet | "avoid the privacy trade-off of a camera entirely" | Risk fix: absolute claim; now states that no images are recorded and that presence data can still reveal when someone is home. |
 | DE body text | "du" forms | Formal Sie throughout (docs/geo-translation.md, DE style). |
 
+Fourth pass, 2026-12-18 (independent review), all 9 locales unless noted:
+
+| Field | Removed or replaced | Why |
+|---|---|---|
+| Plain-terms snippet | Stationary-car comparison | Technically doubtful; replaced by breathing/micro-movement explanation. |
+| How-it-works item | "can also work through some materials and doesn't need line-of-sight" | Too broad; now limited to what the LD2410C manual states (hidden in a non-metal housing). |
+| Moisture callout | "must be waterproof" | Aqara says "should be waterproof". Added: self-built ESP32 sensor has no moisture rating. |
+| FP300 item | "Zigbee coordinator or Thread border router" | Aqara product page names a Matter controller for Thread mode. |
+| Loitering item | Two sentences on commercial restroom products | No vendor source listed on the page. |
+| LD2450 item (ja, ar, ko) | Wording reading as "not safe" | Meaning drift from EN. |
+| Community source link | post 732 | The quoted sentence is post 728. |
+

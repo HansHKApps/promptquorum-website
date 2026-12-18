@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Radar (mmWave) presence sensors detect room occupancy, including a stationary person, without capturing an image — more accurate than motion sensors and more private than a camera.' },
-      { type: 'plain-terms', content: 'A regular motion sensor only notices when something moves, so it can think a room is empty even while you\'re sitting still reading. A radar sensor uses radio waves instead of light, and can detect that a person is present even without motion — similar to how radar detects a stationary car — all without taking a picture of the room.' },
+      { type: 'plain-terms', content: 'A regular motion sensor only notices when something moves, so it can think a room is empty even while you\'re sitting still reading. A radar sensor uses radio waves instead of light and can pick up tiny movements such as breathing, so it can notice someone sitting still, all without taking a picture of the room.' },
     ],
     sections: {
       tldr: {
@@ -84,7 +84,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A radar sensor emits low-power radio waves and measures the reflections to detect movement and even micro-movements like breathing, which is what lets it register a stationary person as "present" rather than timing out.**',
         items: [
           'This is fundamentally different from a passive-infrared (PIR) motion sensor, which only detects heat-signature changes from movement and cannot distinguish a stationary occupant from an empty room.',
-          'Because it works via radio reflection rather than light or image capture, a radar sensor can also work through some materials and doesn\'t need line-of-sight the way an optical sensor does.',
+          'Because it works with radio waves rather than light or images, a radar module does not need a window in its case: Hi-Link says the LD2410C can work hidden inside a housing without holes, as long as the housing passes 24 GHz signals and contains no metal.',
           'Some radar sensors report distance and zone information in addition to a simple occupied/unoccupied state, letting automations react to where in a room someone is, not just whether the room is occupied — the Aqara FP2, for example, divides a monitored room into up to 30 zones and can track up to 5 people simultaneously. Aqara states these figures for wall mounting, in rooms of up to 40 m², with best results for no more than three people.',
         ],
       },
@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The LD2410C has Bluetooth with the default password HiLink: change it or turn Bluetooth off, so that people nearby cannot alter the settings.',
           'Do not point several 24 GHz radar modules at each other.',
         ],
-        callouts: [{ type: 'warning', text: 'Humid rooms: Aqara rates the FP2 sensor IPX5 but says its USB-A power adapter and the wall outlet must be waterproof. Do not open mains adapters or change fixed wiring, and follow local electrical rules. This is general information, not electrical advice; ask a qualified electrician if unsure.' }],
+        callouts: [{ type: 'warning', text: 'Humid rooms: Aqara rates the FP2 sensor IPX5 but says its USB-A power adapter and the wall outlet should be waterproof. Do not open mains adapters or change fixed wiring, and follow local electrical rules. This is general information, not electrical advice; ask a qualified electrician if unsure. A self-built ESP32 sensor has no moisture rating; do not use it in bathrooms or other wet areas.' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The Aqara FP2 connects over Wi-Fi (2.4GHz) plus Bluetooth, and pairs with Home Assistant through the local HomeKit Controller integration — no Aqara hub is required; Aqara notes that some newer features may require an Aqara subscription. Hi-Link LD2410/LD2410C/LD2450-based DIY builds run on an ESP32 with ESPHome, which is local by design. Check the specific product\'s integration method before buying if local control matters to you — not every radar sensor on the market avoids a cloud dependency.',
           'Because the entity behaves like a standard presence sensor, existing automations built around motion sensors can often be adapted to a radar sensor with minimal changes — replace the trigger entity, keep the automation logic.',
           'Combining radar with other sensor types (contact sensors, a camera, audio) via sensor fusion can reduce false positives further — see the sensor fusion in the smart home guide.',
-          'Battery-powered option: the Aqara FP300 combines PIR and 60 GHz mmWave radar, runs on two CR2450 cells (Aqara claims about 3 years on Zigbee, about 2 years on Thread) and lists at $49.99 in Aqara\'s US store (list price on 18 December 2026), with a claimed range of up to 6 m. It pairs through a Zigbee coordinator or Thread border router instead of Wi-Fi, which suits rooms without a nearby power outlet.',
+          'Battery-powered option: the Aqara FP300 combines PIR and 60 GHz mmWave radar, runs on two CR2450 cells (Aqara claims about 3 years on Zigbee, about 2 years on Thread) and lists at $49.99 in Aqara\'s US store (list price on 18 December 2026), with a claimed range of up to 6 m. It pairs through a Zigbee coordinator, or over Thread with a Matter controller that supports Thread, instead of Wi-Fi, which suits rooms without a nearby power outlet.',
         ],
       },
       cameraFreeSecurity: {
@@ -151,7 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Radar can raise an alert when a room has been occupied longer than expected, or when movement appears in a room that should be empty, without any image ever being captured — but it reports that someone is there, never who or what they are.**',
         items: [
-          'Loitering and overstay alerts are timer logic on top of a presence sensor: in Home Assistant, trigger when the presence entity stays on longer than a set time, for example a bathroom occupied for 30 minutes. Commercial restroom products use the same pattern with adjustable timers, and market it as camera-free; those privacy and accuracy claims come from vendors, not independent testing.',
+          'Loitering and overstay alerts are timer logic on top of a presence sensor: in Home Assistant, trigger when the presence entity stays on longer than a set time, for example a bathroom occupied for 30 minutes.',
           'For an empty-room alert, arm the automation only in away or night mode and notify when a radar entity in that room or zone turns on. Radar can mistake pets or moving objects for people unless you tune zones and sensitivity, so test for false alarms before relying on it as an alarm.',
           'Radar sensors such as the Aqara FP2 reach Home Assistant and HomeKit, which can send the notifications. Whether a professionally monitored alarm provider accepts third-party presence sensors depends on the provider, so ask before buying.',
           'Presence data can still be personal data when it is tied to a person or used to monitor employees or residents. In the EU, monitoring in a workplace or care facility can require a legal basis, notice and works-council involvement even without a camera; get legal advice before deploying it outside your own home.',
@@ -196,7 +196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – component documentation](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – component documentation](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device integration](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Home Assistant Community: LD2410 ESPHome tips (user report)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Home Assistant Community: LD2410 ESPHome tips (user report)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Radar-(mmWave-)Präsenzsensoren erkennen Raumbelegung, einschließlich einer regungslosen Person, ohne dabei ein Bild aufzunehmen — genauer als Bewegungsmelder und datenschutzfreundlicher als eine Kamera.' },
-      { type: 'plain-terms', content: 'Ein gewöhnlicher Bewegungsmelder bemerkt nur, wenn sich etwas bewegt, und kann deshalb glauben, ein Raum sei leer, obwohl Sie still sitzen und lesen. Ein Radarsensor nutzt stattdessen Radiowellen statt Licht und kann erkennen, dass eine Person anwesend ist, auch ohne Bewegung — ähnlich wie Radar ein stehendes Auto erkennt — all das, ohne ein Bild vom Raum aufzunehmen.' },
+      { type: 'plain-terms', content: 'Ein gewöhnlicher Bewegungsmelder bemerkt nur, wenn sich etwas bewegt, und kann deshalb glauben, ein Raum sei leer, obwohl Sie still sitzen und lesen. Ein Radarsensor nutzt Radiowellen statt Licht und erfasst auch kleinste Bewegungen wie das Atmen. So bemerkt er eine still sitzende Person, ohne ein Bild vom Raum aufzunehmen.' },
     ],
     sections: {
       tldr: {
@@ -296,7 +296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ein Radarsensor sendet energiearme Radiowellen aus und misst die Reflexionen, um Bewegung und sogar Mikrobewegungen wie Atmung zu erkennen — dadurch registriert er eine regungslose Person als „anwesend" statt sie nach einem Timeout als abwesend zu werten.**',
         items: [
           'Das unterscheidet sich grundlegend von einem passiven Infrarot-(PIR-)Bewegungsmelder, der nur Wärmesignaturänderungen durch Bewegung erkennt und eine regungslose anwesende Person nicht von einem leeren Raum unterscheiden kann.',
-          'Da er über Funkreflexion statt über Licht oder Bildaufnahme arbeitet, kann ein Radarsensor auch durch manche Materialien hindurch funktionieren und benötigt keine Sichtlinie wie ein optischer Sensor.',
+          'Da er mit Funkwellen statt mit Licht oder Bildern arbeitet, braucht ein Radarmodul keine Öffnung im Gehäuse: Laut Hi-Link funktioniert der LD2410C auch verdeckt in einem Gehäuse ohne Löcher, sofern dieses 24-GHz-Signale durchlässt und kein Metall enthält.',
           'Manche Radarsensoren melden zusätzlich zu einem einfachen Belegt/Unbelegt-Status auch Entfernungs- und Zoneninformationen, sodass Automatisierungen darauf reagieren können, wo genau sich jemand im Raum befindet, nicht nur ob der Raum belegt ist — der Aqara FP2 zum Beispiel unterteilt einen überwachten Raum in bis zu 30 Zonen und kann bis zu 5 Personen gleichzeitig verfolgen. Aqara nennt diese Werte für Wandmontage, in Räumen bis 40 m², mit den besten Ergebnissen bei höchstens drei Personen.',
         ],
       },
@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der LD2410C hat Bluetooth mit dem Standardpasswort HiLink: Ändern Sie es oder schalten Sie Bluetooth aus, damit Personen in der Nähe die Einstellungen nicht ändern können.',
           'Richten Sie nicht mehrere 24-GHz-Radarmodule aufeinander.',
         ],
-        callouts: [{ type: 'warning', text: 'Feuchträume: Aqara gibt für den FP2-Sensor IPX5 an, verlangt aber, dass USB-A-Netzteil und Steckdose wasserdicht sind. Öffnen Sie keine Netzteile, ändern Sie keine feste Verkabelung und beachten Sie die örtlichen Elektrovorschriften. Dies ist eine allgemeine Information, keine Elektroberatung; fragen Sie im Zweifel eine Elektrofachkraft.' }],
+        callouts: [{ type: 'warning', text: 'Feuchträume: Aqara gibt für den FP2-Sensor IPX5 an, weist aber darauf hin, dass USB-A-Netzteil und Steckdose wasserdicht sein sollten. Öffnen Sie keine Netzteile, ändern Sie keine feste Verkabelung und beachten Sie die örtlichen Elektrovorschriften. Dies ist eine allgemeine Information, keine Elektroberatung; fragen Sie im Zweifel eine Elektrofachkraft. Ein selbst gebauter ESP32-Sensor hat keine Schutzart gegen Feuchtigkeit; setzen Sie ihn nicht in Bädern oder anderen Nassbereichen ein.' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -354,7 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der Aqara FP2 verbindet sich über Wi-Fi (2,4 GHz) plus Bluetooth und koppelt sich über die lokale HomeKit-Controller-Integration mit Home Assistant — ein Aqara-Hub ist nicht nötig; Aqara weist darauf hin, dass einige neuere Funktionen ein Aqara-Abonnement erfordern können. DIY-Builds auf Basis von Hi-Link LD2410/LD2410C/LD2450 laufen auf einem ESP32 mit ESPHome, das von Haus aus lokal ist. Prüfen Sie vor dem Kauf die Integrationsmethode des konkreten Produkts, falls Ihnen lokale Steuerung wichtig ist — nicht jeder Radarsensor auf dem Markt vermeidet eine Cloud-Abhängigkeit.',
           'Da sich die Entität wie ein Standard-Präsenzsensor verhält, lassen sich bestehende, um Bewegungsmelder herum gebaute Automatisierungen oft mit minimalen Änderungen an einen Radarsensor anpassen — die Auslöser-Entität ersetzen, die Automatisierungslogik beibehalten.',
           'Das Kombinieren von Radar mit anderen Sensortypen (Kontaktsensoren, einer Kamera, Audio) per Sensor-Fusion kann Fehlalarme weiter reduzieren — Details im Leitfaden zur Sensor-Fusion im Smart Home.',
-          'Batteriebetriebene Option: Der Aqara FP300 kombiniert PIR und 60-GHz-mmWave-Radar, läuft mit zwei CR2450-Zellen (laut Aqara etwa 3 Jahre mit Zigbee, etwa 2 Jahre mit Thread) und hat im US-Shop von Aqara einen Listenpreis von 49,99 $ (geprüft am 18. Dezember 2026); die angegebene Reichweite beträgt bis zu 6 m. Er koppelt über einen Zigbee-Koordinator oder Thread-Border-Router statt über WLAN — passend für Räume ohne Steckdose in der Nähe.',
+          'Batteriebetriebene Option: Der Aqara FP300 kombiniert PIR und 60-GHz-mmWave-Radar, läuft mit zwei CR2450-Zellen (laut Aqara etwa 3 Jahre mit Zigbee, etwa 2 Jahre mit Thread) und hat im US-Shop von Aqara einen Listenpreis von 49,99 $ (geprüft am 18. Dezember 2026); die angegebene Reichweite beträgt bis zu 6 m. Er koppelt über einen Zigbee-Koordinator oder über Thread mit einem Thread-fähigen Matter-Controller statt über WLAN — passend für Räume ohne Steckdose in der Nähe.',
         ],
       },
       cameraFreeSecurity: {
@@ -363,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Radar kann einen Alarm auslösen, wenn ein Raum länger als erwartet belegt ist oder wenn sich in einem Raum, der leer sein sollte, etwas bewegt — ohne dass je ein Bild entsteht. Es meldet aber nur, dass jemand da ist, nie wer oder was.**',
         items: [
-          'Warnungen bei zu langer Verweildauer sind Timer-Logik auf einem Präsenzsensor: In Home Assistant löst die Automatisierung aus, wenn die Präsenz-Entität länger als eine festgelegte Zeit aktiv bleibt, etwa ein Badezimmer, das 30 Minuten belegt ist. Kommerzielle Toilettenprodukte nutzen dasselbe Muster mit einstellbaren Timern, und bewerben es als kamerafrei; diese Datenschutz- und Genauigkeitsangaben stammen von den Herstellern, nicht aus unabhängigen Tests.',
+          'Warnungen bei zu langer Verweildauer sind Timer-Logik auf einem Präsenzsensor: In Home Assistant löst die Automatisierung aus, wenn die Präsenz-Entität länger als eine festgelegte Zeit aktiv bleibt, etwa ein Badezimmer, das 30 Minuten belegt ist.',
           'Für einen Alarm in einem leeren Raum aktivieren Sie die Automatisierung nur im Abwesenheits- oder Nachtmodus und benachrichtigen, sobald eine Radar-Entität in diesem Raum oder dieser Zone auf „an“ springt. Radar kann Haustiere oder bewegte Gegenstände mit Personen verwechseln, wenn Zonen und Empfindlichkeit nicht abgestimmt sind; testen Sie daher auf Fehlalarme, bevor Sie sich als Alarmanlage darauf verlassen.',
           'Radarsensoren wie der Aqara FP2 lassen sich in Home Assistant und HomeKit einbinden, die die Benachrichtigungen senden können. Ob ein professionell überwachter Alarmdienst Präsenzsensoren von Drittanbietern akzeptiert, hängt vom Anbieter ab — fragen Sie vor dem Kauf nach.',
           'Präsenzdaten können personenbezogene Daten sein, wenn sie einer Person zugeordnet werden oder Beschäftigte oder Bewohner überwachen. In der EU kann eine Überwachung am Arbeitsplatz oder in Pflegeeinrichtungen auch ohne Kamera eine Rechtsgrundlage, Information und die Beteiligung des Betriebsrats erfordern; holen Sie rechtlichen Rat ein, bevor Sie sie außerhalb Ihres eigenen Zuhauses einsetzen.',
@@ -408,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – Komponentendokumentation](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – Komponentendokumentation](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: Integration HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Home-Assistant-Community: LD2410-ESPHome-Tipps (Nutzerbericht)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Home-Assistant-Community: LD2410-ESPHome-Tipps (Nutzerbericht)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: "Les capteurs de présence radar (mmWave) détectent l'occupation d'une pièce, y compris une personne immobile, sans capturer d'image — plus précis que les capteurs de mouvement et plus respectueux de la vie privée qu'une caméra." },
-      { type: 'plain-terms', content: "Un capteur de mouvement classique ne remarque que ce qui bouge, il peut donc penser qu'une pièce est vide alors que vous êtes assis immobile en train de lire. Un capteur radar utilise des ondes radio au lieu de la lumière et peut détecter la présence d'une personne même sans mouvement — un peu comme un radar détecte une voiture à l'arrêt — le tout sans prendre de photo de la pièce." },
+      { type: 'plain-terms', content: "Un capteur de mouvement classique ne remarque que ce qui bouge, il peut donc penser qu'une pièce est vide alors que vous êtes assis immobile en train de lire. Un capteur radar utilise des ondes radio au lieu de la lumière et capte de très petits mouvements comme la respiration : il repère ainsi une personne immobile, sans photographier la pièce." },
     ],
     sections: {
       tldr: {
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Un capteur radar émet des ondes radio à faible puissance et mesure les réflexions pour détecter le mouvement et même des micro-mouvements comme la respiration, ce qui lui permet d'enregistrer une personne immobile comme « présente » plutôt que de la considérer absente après un délai.**",
         items: [
           "Cela diffère fondamentalement d'un capteur de mouvement infrarouge passif (PIR), qui ne détecte que les changements de signature thermique dus au mouvement et ne peut pas distinguer un occupant immobile d'une pièce vide.",
-          "Comme il fonctionne par réflexion radio plutôt que par lumière ou capture d'image, un capteur radar peut aussi fonctionner à travers certains matériaux et n'a pas besoin de ligne de vue directe comme un capteur optique.",
+          'Comme il fonctionne avec des ondes radio et non avec la lumière ou des images, un module radar n\'a pas besoin d\'ouverture dans son boîtier : selon Hi-Link, le LD2410C peut fonctionner caché dans un boîtier sans trous, à condition que celui-ci laisse passer le 24 GHz et ne contienne pas de métal.',
           'Certains capteurs radar rapportent des informations de distance et de zone en plus d\'un simple état occupé/inoccupé, permettant aux automatisations de réagir à l\'endroit précis où se trouve quelqu\'un dans une pièce, pas seulement si la pièce est occupée — l\'Aqara FP2, par exemple, divise une pièce surveillée en jusqu\'à 30 zones et peut suivre jusqu\'à 5 personnes simultanément. Aqara annonce ces chiffres pour une pose murale, dans des pièces de 40 m² au maximum, avec les meilleurs résultats pour trois personnes au plus.',
         ],
       },
@@ -555,7 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le LD2410C dispose du Bluetooth avec le mot de passe par défaut HiLink : changez-le ou coupez le Bluetooth pour que des personnes à proximité ne puissent pas modifier les réglages.',
           'N\'orientez pas plusieurs modules radar 24 GHz les uns vers les autres.',
         ],
-        callouts: [{ type: 'warning', text: 'Pièces humides : Aqara classe le capteur FP2 IPX5 mais précise que l\'adaptateur USB-A et la prise murale doivent être étanches. N\'ouvrez pas les adaptateurs secteur, ne modifiez pas l\'installation fixe et respectez les règles électriques locales. Information générale, pas un conseil en électricité ; en cas de doute, consultez un électricien qualifié.' }],
+        callouts: [{ type: 'warning', text: 'Pièces humides : Aqara classe le capteur FP2 IPX5 mais précise que l\'adaptateur USB-A et la prise murale devraient être étanches. N\'ouvrez pas les adaptateurs secteur, ne modifiez pas l\'installation fixe et respectez les règles électriques locales. Information générale, pas un conseil en électricité ; en cas de doute, consultez un électricien qualifié. Un capteur ESP32 monté soi-même n\'a aucun indice de protection contre l\'humidité ; ne l\'installez pas dans une salle de bains ou une zone humide.' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -566,7 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'L\'Aqara FP2 se connecte en Wi-Fi (2,4 GHz) plus Bluetooth, et s\'associe à Home Assistant via l\'intégration locale HomeKit Controller — aucun hub Aqara n\'est requis ; Aqara précise que certaines fonctions récentes peuvent exiger un abonnement Aqara. Les montages DIY basés sur Hi-Link LD2410/LD2410C/LD2450 tournent sur un ESP32 avec ESPHome, qui est local par conception. Vérifiez la méthode d\'intégration du produit spécifique avant l\'achat si le contrôle local compte pour vous — tous les capteurs radar du marché n\'évitent pas une dépendance cloud.',
           "Comme l'entité se comporte comme un capteur de présence standard, les automatisations existantes construites autour de capteurs de mouvement peuvent souvent être adaptées à un capteur radar avec des changements minimes — remplacez l'entité déclencheuse, conservez la logique d'automatisation.",
           "Combiner le radar avec d'autres types de capteurs (capteurs de contact, une caméra, l'audio) via la fusion de capteurs peut réduire davantage les faux positifs — voir la fusion de capteurs dans le guide de la maison connectée.",
-          'Option sur batterie : l\'Aqara FP300 associe PIR et radar mmWave 60 GHz, fonctionne avec deux piles CR2450 (Aqara annonce environ 3 ans en Zigbee, environ 2 ans en Thread) et est affiché à 49,99 $ dans la boutique américaine d\'Aqara (vérifié le 18 décembre 2026), pour une portée annoncée jusqu\'à 6 m. Il s\'appaire via un coordinateur Zigbee ou un routeur de bordure Thread plutôt qu\'en Wi-Fi, ce qui convient aux pièces sans prise à proximité.',
+          'Option sur batterie : l\'Aqara FP300 associe PIR et radar mmWave 60 GHz, fonctionne avec deux piles CR2450 (Aqara annonce environ 3 ans en Zigbee, environ 2 ans en Thread) et est affiché à 49,99 $ dans la boutique américaine d\'Aqara (vérifié le 18 décembre 2026), pour une portée annoncée jusqu\'à 6 m. Il s\'appaire via un coordinateur Zigbee, ou en Thread avec un contrôleur Matter compatible Thread, plutôt qu\'en Wi-Fi, ce qui convient aux pièces sans prise à proximité.',
         ],
       },
       cameraFreeSecurity: {
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Un radar peut déclencher une alerte lorsqu\'une pièce est occupée plus longtemps que prévu, ou lorsqu\'un mouvement apparaît dans une pièce censée être vide, sans qu\'aucune image ne soit jamais capturée — mais il signale qu\'une personne est là, jamais qui ou quoi.**',
         items: [
-          'Les alertes de stationnement prolongé reposent sur une logique de minuterie ajoutée à un capteur de présence : dans Home Assistant, l\'automatisation se déclenche quand l\'entité de présence reste active au-delà d\'une durée définie, par exemple une salle de bain occupée pendant 30 minutes. Les produits commerciaux pour toilettes utilisent le même schéma avec des minuteries réglables, et les présentent comme sans caméra ; ces affirmations sur la confidentialité et la précision viennent des fabricants, pas de tests indépendants.',
+          'Les alertes de stationnement prolongé reposent sur une logique de minuterie ajoutée à un capteur de présence : dans Home Assistant, l\'automatisation se déclenche quand l\'entité de présence reste active au-delà d\'une durée définie, par exemple une salle de bain occupée pendant 30 minutes.',
           'Pour une alerte dans une pièce vide, n\'activez l\'automatisation qu\'en mode absence ou nuit et notifiez quand une entité radar de cette pièce ou zone passe à « actif ». Un radar peut confondre animaux ou objets en mouvement avec des personnes si vous ne réglez pas les zones et la sensibilité ; testez les fausses alarmes avant de vous y fier comme alarme.',
           'Des capteurs radar comme l\'Aqara FP2 se connectent à Home Assistant et HomeKit, qui peuvent envoyer les notifications. Qu\'un service d\'alarme télésurveillé accepte des capteurs de présence tiers dépend du prestataire : demandez avant d\'acheter.',
           'Les données de présence peuvent rester des données personnelles lorsqu\'elles sont liées à une personne ou servent à surveiller des salariés ou des résidents. Dans l\'UE, une surveillance sur un lieu de travail ou en établissement de soins peut exiger une base légale, une information et l\'implication des représentants du personnel, même sans caméra ; demandez un avis juridique avant un déploiement hors de votre domicile.',
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – documentation du composant](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – documentation du composant](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: intégration HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Communauté Home Assistant : astuces LD2410 ESPHome (retour d’utilisateur)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Communauté Home Assistant : astuces LD2410 ESPHome (retour d’utilisateur)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'レーダー（mmWave）人感センサーは、静止している人も含めて部屋の在室を検知しますが、画像は一切撮影しません — 人感センサーより正確で、カメラよりプライバシーに配慮しています。' },
-      { type: 'plain-terms', content: '通常の人感センサーは動いたものにしか気づかないため、あなたがじっと座って読書していても部屋が空だと判断してしまうことがあります。レーダーセンサーは光の代わりに電波を使い、動きがなくても人がいることを検知できます — レーダーが停止中の車を検知できるのと似ています — しかも部屋の写真は一切撮影しません。' },
+      { type: 'plain-terms', content: '通常の人感センサーは動いたものにしか気づかないため、あなたがじっと座って読書していても部屋が空だと判断してしまうことがあります。レーダーセンサーは光の代わりに電波を使い、呼吸のようなごく小さな動きも捉えるため、じっと座っている人にも気づけます。部屋の写真は一切撮影しません。' },
     ],
     sections: {
       tldr: {
@@ -720,7 +720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**レーダーセンサーは低出力の電波を発し、その反射を測定することで動きや呼吸のような微小な動きまで検知し、これにより静止している人をタイムアウトさせるのではなく「在室」として登録できます。**',
         items: [
           'これは、動きによる熱シグネチャの変化しか検知できず、静止している在室者と空の部屋を区別できないパッシブ赤外線（PIR）人感センサーとは根本的に異なります。',
-          '光や画像撮影ではなく電波の反射で動作するため、レーダーセンサーは一部の素材を通しても動作でき、光学センサーのように直接見通せる必要がありません。',
+          '光や画像ではなく電波で動作するため、レーダーモジュールはケースに開口部が必要ありません。Hi-Linkによると、LD2410Cは24 GHzの信号を通し金属を含まないケースであれば、穴のないケースに隠した状態でも動作します。',
           '一部のレーダーセンサーは、単純な在室/不在の状態に加えて距離やゾーン情報も報告するため、自動化は部屋が在室かどうかだけでなく、部屋のどこに人がいるかにも反応できます — 例えばAqara FP2は、監視対象の部屋を最大30ゾーンに分割し、最大5人を同時に追跡できます。Aqaraはこの数値を、壁設置かつ40 m²以下の部屋での値とし、3人以下で最も良い結果になるとしています。',
         ],
       },
@@ -749,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'LD2410Cのマニュアルは、動いている人、立っている人、座っている人、横になっている人を対象にしています。仕様表の調整範囲は0.75〜6 mですが、冒頭の説明では最大5 mです。',
-          'LD2450は動く対象を追跡するモジュールで、6 m以内の最大3つの対象の位置と速度を報告します。動きを前提にした設計のため、完全に静止している人が相手なら最初の選択肢としては安全ではありません。',
+          'LD2450は動く対象を追跡するモジュールで、6 m以内の最大3つの対象の位置と速度を報告します。動きを前提にした設計のため、完全に静止している人が相手なら最初の選択肢としてはあまり確実ではありません。',
           '安価でも省電力ではありません。5 Vで平均79 mAと120 mAを消費するため、両モジュールともUSBまたはACアダプター向けで、マニュアルは200 mAを超える電源を求めています。電池で使うならFP300のような完成品の電池式センサーを検討してください。',
           'ESPHomeには両方の組み込みコンポーネントがあります。LD2410用は動作と静止の在室、距離、ゲートごとの感度を、LD2450用は対象の位置と設定可能なゾーンを提供します。',
         ],
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LD2410CはBluetoothを備え、初期パスワードはHiLinkです。近くの人に設定を変えられないよう、パスワードを変更するかBluetoothをオフにしてください。',
           '複数の24 GHzレーダーモジュールを互いに向き合わせないでください。',
         ],
-        callouts: [{ type: 'warning', text: '湿気の多い部屋：AqaraはFP2センサーをIPX5としていますが、USB-A電源アダプターと壁のコンセントは防水である必要があるとしています。ACアダプターを分解したり固定配線を変更したりせず、現地の電気に関する規則に従ってください。これは一般的な情報であり、電気工事の助言ではありません。不明な場合は有資格の電気工事士に相談してください。' }],
+        callouts: [{ type: 'warning', text: '湿気の多い部屋：AqaraはFP2センサーをIPX5としていますが、USB-A電源アダプターと壁のコンセントは防水であることが望ましいとしています。ACアダプターを分解したり固定配線を変更したりせず、現地の電気に関する規則に従ってください。これは一般的な情報であり、電気工事の助言ではありません。不明な場合は有資格の電気工事士に相談してください。自作のESP32センサーには防水・防湿の保護等級がありません。浴室などの水回りでは使わないでください。' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -778,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aqara FP2はWi-Fi（2.4GHz）とBluetoothで接続し、ローカルのHomeKitコントローラー連携を通じてHome Assistantとペアリングします — Aqaraハブは不要です。ただしAqaraは、一部の新機能にはAqaraのサブスクリプションが必要な場合があるとしています。Hi-Link LD2410/LD2410C/LD2450ベースのDIYビルドは、本来ローカルであるESPHomeを使ってESP32上で動作します。ローカル制御が重要な場合は、購入前に具体的な製品の連携方法を確認してください — 市場のすべてのレーダーセンサーがクラウド依存を回避しているわけではありません。',
           'エンティティは標準的な人感センサーのように振る舞うため、人感センサーを中心に構築された既存の自動化は、多くの場合、最小限の変更でレーダーセンサーに適応できます — トリガーエンティティを置き換え、自動化ロジックはそのまま維持します。',
           'センサーフュージョンによりレーダーを他のセンサータイプ（接点センサー、カメラ、音声）と組み合わせることで、誤検知をさらに減らせます — スマートホームガイドのセンサーフュージョンを参照してください。',
-          '電池式の選択肢：Aqara FP300はPIRと60GHz mmWaveレーダーを組み合わせ、CR2450電池2個で動作します（Aqara公表値でZigbeeなら約3年、Threadなら約2年）。Aqara米国ストアの定価は49.99ドル（2026年12月18日確認）で、公称検知距離は最大6mです。Wi-FiではなくZigbeeコーディネーターまたはThreadボーダールーター経由でペアリングするため、近くにコンセントがない部屋に向いています。',
+          '電池式の選択肢：Aqara FP300はPIRと60GHz mmWaveレーダーを組み合わせ、CR2450電池2個で動作します（Aqara公表値でZigbeeなら約3年、Threadなら約2年）。Aqara米国ストアの定価は49.99ドル（2026年12月18日確認）で、公称検知距離は最大6mです。Wi-Fiではなく、Zigbeeコーディネーター経由、またはThread対応のMatterコントローラーを使うThread接続でペアリングするため、近くにコンセントがない部屋に向いています。',
         ],
       },
       cameraFreeSecurity: {
@@ -787,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**レーダーは、部屋が想定より長く使用されている場合や、無人のはずの部屋で動きがある場合に、画像を一切撮影せずにアラートを出せます。ただし分かるのは「誰かがいる」ことだけで、誰か・何かは分かりません。**',
         items: [
-          '長時間滞在のアラートは、在室センサーにタイマーを組み合わせた仕組みです。Home Assistantでは、在室エンティティが設定時間（例：バスルームが30分間使用中）を超えてオンのままのときに動作させます。業務用トイレ向け製品も同様の仕組みで、調整可能なタイマーを使い、カメラなしと謳っています。ただしプライバシーや精度に関する主張はメーカーによるもので、独立した検証ではありません。',
+          '長時間滞在のアラートは、在室センサーにタイマーを組み合わせた仕組みです。Home Assistantでは、在室エンティティが設定時間（例：バスルームが30分間使用中）を超えてオンのままのときに動作させます。',
           '無人の部屋の警報にするには、外出モードや夜間モードのときだけオートメーションを有効にし、その部屋やゾーンのレーダーエンティティがオンになったら通知します。ゾーンや感度を調整しないと、ペットや動く物を人と誤検知することがあるため、警報として頼る前に誤報をテストしてください。',
           'Aqara FP2のようなレーダーセンサーはHome AssistantやHomeKitに接続でき、通知を送れます。有人監視の警備サービスがサードパーティ製の在室センサーを受け付けるかは事業者によるため、購入前に確認してください。',
           '在室データも、特定の人に結び付けたり、従業員や入居者の監視に使ったりすれば個人データになり得ます。EUでは、カメラがなくても職場や介護施設での監視には法的根拠、通知、従業員代表の関与が必要になる場合があります。自宅以外で導入する前に法的助言を受けてください。',
@@ -832,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – コンポーネント文書](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – コンポーネント文書](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device連携](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Home Assistantコミュニティ：LD2410 ESPHomeのヒント（利用者の報告）](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Home Assistantコミュニティ：LD2410 ESPHomeのヒント（利用者の報告）](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: '雷达（毫米波）存在传感器可以检测房间占用情况，包括静止不动的人，且无需捕获图像——比运动传感器更准确，比摄像头更注重隐私。' },
-      { type: 'plain-terms', content: '普通运动传感器只能察觉到移动的物体，因此即使你静静地坐着阅读，它也可能认为房间是空的。雷达传感器使用无线电波而非光线，即使没有运动也能检测到有人在场——类似于雷达检测静止车辆的方式——而且全程不会拍摄房间的图像。' },
+      { type: 'plain-terms', content: '普通运动传感器只能察觉到移动的物体，因此即使你静静地坐着阅读，它也可能认为房间是空的。雷达传感器使用无线电波而非光线，能捕捉呼吸等极微小的动作，因此能发现静坐不动的人，而且全程不拍摄房间图像。' },
     ],
     sections: {
       tldr: {
@@ -932,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**雷达传感器发射低功率无线电波并测量其反射，以检测运动甚至呼吸等微小动作，这使其能够将静止不动的人识别为"在场"，而不是在超时后判定为无人。**',
         items: [
           '这与被动红外（PIR）运动传感器有本质区别，后者只能检测由运动引起的热特征变化，无法区分静止的在场人员与空房间。',
-          '由于它通过无线电反射而非光线或图像捕获工作，雷达传感器还可以穿透某些材料工作，也不像光学传感器那样需要直接视线。',
+          '由于它依靠无线电波而非光线或图像工作，雷达模块的外壳无需开孔：Hi-Link称，只要外壳能透过24 GHz信号且不含金属，LD2410C可以藏在无孔外壳内工作。',
           '除了简单的占用/未占用状态外，一些雷达传感器还能报告距离和区域信息，使自动化不仅能响应房间是否有人，还能响应房间内的具体位置——例如Aqara FP2可将监测房间划分为最多30个区域，并可同时追踪最多5人。Aqara称这些数值适用于壁装、面积不超过40平方米的房间，且人数不超过三人时效果最好。',
         ],
       },
@@ -979,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LD2410C带蓝牙，默认密码为HiLink：请修改密码或关闭蓝牙，避免附近的人更改设置。',
           '不要让多个24 GHz雷达模块相互对射。',
         ],
-        callouts: [{ type: 'warning', text: '潮湿房间：Aqara称FP2传感器为IPX5防护，但要求USB-A电源适配器和墙上插座具备防水条件。请勿拆开电源适配器或改动固定布线，并遵守当地电气规范。本内容为一般性信息，并非电气建议；如有疑问，请咨询有资质的电工。' }],
+        callouts: [{ type: 'warning', text: '潮湿房间：Aqara称FP2传感器为IPX5防护，但提示USB-A电源适配器和墙上插座应具备防水条件。请勿拆开电源适配器或改动固定布线，并遵守当地电气规范。本内容为一般性信息，并非电气建议；如有疑问，请咨询有资质的电工。自制的ESP32传感器没有防潮防水等级，请勿在浴室等潮湿区域使用。' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aqara FP2通过Wi-Fi（2.4GHz）加蓝牙连接，并通过本地HomeKit Controller集成与Home Assistant配对——无需Aqara网关；Aqara提示部分新功能可能需要Aqara订阅。基于Hi-Link LD2410/LD2410C/LD2450的DIY构建运行在ESP32上，使用天生本地化的ESPHome。如果本地控制对你很重要，购买前请确认具体产品的集成方式——并非市场上所有雷达传感器都能避免云依赖。',
           '由于该实体的行为与标准存在传感器相同，围绕运动传感器构建的现有自动化通常只需极少改动即可适配雷达传感器——替换触发实体，保留自动化逻辑不变。',
           '通过传感器融合将雷达与其他类型的传感器（接触传感器、摄像头、音频）结合，可进一步减少误报——请参阅智能家居指南中的传感器融合部分。',
-          '电池供电选项：Aqara FP300结合PIR与60 GHz mmWave雷达，使用两节CR2450电池（Aqara称Zigbee模式约3年、Thread模式约2年），Aqara美国商店标价49.99美元（2026年12月18日核实），标称探测距离最远6米。它通过Zigbee协调器或Thread边界路由器配对，而非Wi-Fi，适合附近没有插座的房间。',
+          '电池供电选项：Aqara FP300结合PIR与60 GHz mmWave雷达，使用两节CR2450电池（Aqara称Zigbee模式约3年、Thread模式约2年），Aqara美国商店标价49.99美元（2026年12月18日核实），标称探测距离最远6米。它通过Zigbee协调器配对，或通过支持Thread的Matter控制器以Thread方式配对，而非Wi-Fi，适合附近没有插座的房间。',
         ],
       },
       cameraFreeSecurity: {
@@ -999,7 +999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**雷达可以在房间被占用时间超出预期，或本应无人的房间出现移动时发出提醒，全程不采集任何图像——但它只能报告“有人在”，无法判断是谁或是什么。**',
         items: [
-          '滞留提醒是在存在传感器之上叠加计时逻辑：在Home Assistant中，当存在实体持续为开启状态超过设定时间（例如卫生间被占用30分钟）时触发。商用厕所产品采用相同模式，使用可调计时并宣传“无摄像头”；这些隐私和准确性说法来自厂商，而非独立测试。',
+          '滞留提醒是在存在传感器之上叠加计时逻辑：在Home Assistant中，当存在实体持续为开启状态超过设定时间（例如卫生间被占用30分钟）时触发。',
           '对于空房间提醒，仅在离家或夜间模式下启用自动化，并在该房间或区域的雷达实体变为开启时发送通知。如果不调整区域和灵敏度，雷达可能把宠物或移动物体误判为人，因此在将其作为警报依赖之前，请先测试误报。',
           'Aqara FP2等雷达传感器可接入Home Assistant和HomeKit，由它们发送通知。有专业监控的报警服务商是否接受第三方存在传感器取决于服务商，购买前请先询问。',
           '当存在数据与具体个人关联，或用于监控员工或住户时，仍可能属于个人数据。在欧盟，即使没有摄像头，工作场所或护理机构的监控也可能需要法律依据、告知以及劳资委员会的参与；在自己家之外部署前，请先获取法律意见。',
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – 组件文档](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – 组件文档](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device集成](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Home Assistant社区：LD2410 ESPHome技巧（用户反馈）](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Home Assistant社区：LD2410 ESPHome技巧（用户反馈）](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -1122,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Los sensores de presencia por radar (mmWave) detectan la ocupación de una habitación, incluida una persona inmóvil, sin capturar ninguna imagen: más precisos que los sensores de movimiento y más respetuosos con la privacidad que una cámara.' },
-      { type: 'plain-terms', content: 'Un sensor de movimiento normal solo detecta lo que se mueve, por lo que puede pensar que una habitación está vacía aunque estés sentado sin moverte leyendo. Un sensor de radar utiliza ondas de radio en lugar de luz y puede detectar que hay una persona presente incluso sin movimiento, de forma similar a como un radar detecta un coche parado, todo ello sin tomar ninguna imagen de la habitación.' },
+      { type: 'plain-terms', content: 'Un sensor de movimiento normal solo detecta lo que se mueve, por lo que puede pensar que una habitación está vacía aunque estés sentado sin moverte leyendo. Un sensor de radar usa ondas de radio en lugar de luz y capta movimientos mínimos como la respiración, así que puede notar a alguien sentado e inmóvil sin tomar ninguna imagen de la habitación.' },
     ],
     sections: {
       tldr: {
@@ -1144,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Un sensor de radar emite ondas de radio de baja potencia y mide las reflexiones para detectar movimiento e incluso micromovimientos como la respiración, lo que le permite registrar a una persona inmóvil como "presente" en lugar de darla por ausente tras un tiempo de espera.**',
         items: [
           'Esto difiere fundamentalmente de un sensor de movimiento por infrarrojos pasivo (PIR), que solo detecta cambios de firma térmica provocados por el movimiento y no puede distinguir a un ocupante inmóvil de una habitación vacía.',
-          'Como funciona mediante reflexión de radio en lugar de luz o captura de imagen, un sensor de radar también puede funcionar a través de algunos materiales y no necesita línea de visión directa como un sensor óptico.',
+          'Como funciona con ondas de radio y no con luz ni imágenes, un módulo de radar no necesita una abertura en su carcasa: según Hi-Link, el LD2410C puede funcionar oculto en una carcasa sin agujeros, siempre que esta deje pasar la señal de 24 GHz y no contenga metal.',
           'Algunos sensores de radar informan de la distancia y la zona además de un simple estado ocupado/desocupado, lo que permite que las automatizaciones reaccionen según dónde se encuentra alguien en la habitación, no solo si está ocupada: el Aqara FP2, por ejemplo, divide una habitación monitorizada en hasta 30 zonas y puede seguir hasta 5 personas simultáneamente. Aqara da estas cifras para montaje en pared, en habitaciones de hasta 40 m², con los mejores resultados con un máximo de tres personas.',
         ],
       },
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El LD2410C tiene Bluetooth con la contraseña predeterminada HiLink: cámbiala o desactiva el Bluetooth para que personas cercanas no puedan alterar los ajustes.',
           'No apuntes varios módulos de radar de 24 GHz entre sí.',
         ],
-        callouts: [{ type: 'warning', text: 'Estancias húmedas: Aqara califica el sensor FP2 como IPX5, pero indica que el adaptador USB-A y el enchufe de pared deben ser estancos. No abras adaptadores de corriente ni modifiques la instalación fija, y cumple la normativa eléctrica local. Es información general, no asesoramiento eléctrico; en caso de duda, consulta a un electricista cualificado.' }],
+        callouts: [{ type: 'warning', text: 'Estancias húmedas: Aqara califica el sensor FP2 como IPX5, pero indica que el adaptador USB-A y el enchufe de pared deberían ser estancos. No abras adaptadores de corriente ni modifiques la instalación fija, y cumple la normativa eléctrica local. Es información general, no asesoramiento eléctrico; en caso de duda, consulta a un electricista cualificado. Un sensor ESP32 montado en casa no tiene grado de protección contra la humedad; no lo uses en baños ni zonas húmedas.' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -1202,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El Aqara FP2 se conecta por Wi-Fi (2,4 GHz) además de Bluetooth, y se empareja con Home Assistant mediante la integración local de HomeKit Controller — no se necesita un hub Aqara; Aqara advierte de que algunas funciones nuevas pueden requerir una suscripción de Aqara. Los montajes DIY basados en Hi-Link LD2410/LD2410C/LD2450 funcionan en un ESP32 con ESPHome, que es local por diseño. Comprueba el método de integración del producto concreto antes de comprarlo si el control local te importa: no todos los sensores de radar del mercado evitan una dependencia de la nube.',
           'Como la entidad se comporta como un sensor de presencia estándar, las automatizaciones existentes creadas en torno a sensores de movimiento a menudo pueden adaptarse a un sensor de radar con cambios mínimos: sustituye la entidad activadora y mantén la lógica de la automatización.',
           'Combinar el radar con otros tipos de sensores (sensores de contacto, una cámara, audio) mediante fusión de sensores puede reducir aún más los falsos positivos: consulta la fusión de sensores en la guía de la casa inteligente.',
-          'Opción con batería: el Aqara FP300 combina PIR y radar mmWave de 60 GHz, funciona con dos pilas CR2450 (Aqara indica unos 3 años con Zigbee y unos 2 con Thread) y figura a 49,99 $ en la tienda estadounidense de Aqara (comprobado el 18 de diciembre de 2026), con un alcance declarado de hasta 6 m. Se empareja mediante un coordinador Zigbee o un border router Thread en lugar de Wi-Fi, lo que encaja en estancias sin enchufe cerca.',
+          'Opción con batería: el Aqara FP300 combina PIR y radar mmWave de 60 GHz, funciona con dos pilas CR2450 (Aqara indica unos 3 años con Zigbee y unos 2 con Thread) y figura a 49,99 $ en la tienda estadounidense de Aqara (comprobado el 18 de diciembre de 2026), con un alcance declarado de hasta 6 m. Se empareja mediante un coordinador Zigbee, o por Thread con un controlador Matter compatible con Thread, en lugar de Wi-Fi, lo que encaja en estancias sin enchufe cerca.',
         ],
       },
       cameraFreeSecurity: {
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Un radar puede lanzar una alerta cuando una sala lleva ocupada más tiempo del esperado, o cuando aparece movimiento en una sala que debería estar vacía, sin capturar nunca ninguna imagen; pero solo informa de que hay alguien, nunca de quién o qué es.**',
         items: [
-          'Las alertas de permanencia prolongada son lógica de temporizador sobre un sensor de presencia: en Home Assistant, la automatización se dispara cuando la entidad de presencia permanece activa más de un tiempo definido, por ejemplo un baño ocupado durante 30 minutos. Los productos comerciales para aseos usan el mismo esquema con temporizadores ajustables, y lo presentan como libre de cámaras; esas afirmaciones sobre privacidad y precisión proceden de los fabricantes, no de pruebas independientes.',
+          'Las alertas de permanencia prolongada son lógica de temporizador sobre un sensor de presencia: en Home Assistant, la automatización se dispara cuando la entidad de presencia permanece activa más de un tiempo definido, por ejemplo un baño ocupado durante 30 minutos.',
           'Para una alerta en una sala vacía, activa la automatización solo en modo ausente o nocturno y notifica cuando una entidad de radar de esa sala o zona pase a activa. El radar puede confundir mascotas u objetos en movimiento con personas si no ajustas zonas y sensibilidad; prueba las falsas alarmas antes de confiar en él como alarma.',
           'Sensores de radar como el Aqara FP2 se conectan a Home Assistant y HomeKit, que pueden enviar las notificaciones. Que un servicio de alarma con monitorización profesional acepte sensores de presencia de terceros depende del proveedor, así que pregunta antes de comprar.',
           'Los datos de presencia pueden seguir siendo datos personales cuando se vinculan a una persona o se usan para vigilar a empleados o residentes. En la UE, la vigilancia en un lugar de trabajo o un centro asistencial puede requerir base jurídica, información y participación de los representantes de los trabajadores aunque no haya cámara; consulta a un asesor jurídico antes de desplegarlo fuera de tu propia casa.',
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – documentación del componente](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – documentación del componente](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: integración HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Comunidad de Home Assistant: trucos LD2410 ESPHome (testimonio de usuario)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Comunidad de Home Assistant: trucos LD2410 ESPHome (testimonio de usuario)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Sensores de presença por radar (mmWave) detectam a ocupação de um ambiente, incluindo uma pessoa parada, sem captar nenhuma imagem — mais precisos que sensores de movimento e mais respeitosos com a privacidade que uma câmera.' },
-      { type: 'plain-terms', content: 'Um sensor de movimento comum só percebe o que se move, então pode achar que um ambiente está vazio mesmo enquanto você está sentado, parado, lendo. Um sensor de radar usa ondas de rádio em vez de luz, e pode detectar que uma pessoa está presente mesmo sem movimento — de forma parecida a como um radar detecta um carro parado — tudo isso sem tirar nenhuma foto do ambiente.' },
+      { type: 'plain-terms', content: 'Um sensor de movimento comum só percebe o que se move, então pode achar que um ambiente está vazio mesmo enquanto você está sentado, parado, lendo. Um sensor de radar usa ondas de rádio em vez de luz e capta movimentos mínimos como a respiração, por isso percebe alguém sentado e parado sem tirar nenhuma foto do ambiente.' },
     ],
     sections: {
       tldr: {
@@ -1356,7 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Um sensor de radar emite ondas de rádio de baixa potência e mede as reflexões para detectar movimento e até micromovimentos como a respiração, o que permite registrar uma pessoa parada como "presente" em vez de considerá-la ausente após um período de espera.**',
         items: [
           'Isso é fundamentalmente diferente de um sensor de movimento por infravermelho passivo (PIR), que detecta apenas mudanças na assinatura térmica causadas por movimento e não consegue distinguir um ocupante parado de um ambiente vazio.',
-          'Como funciona por reflexão de rádio em vez de luz ou captura de imagem, um sensor de radar também pode funcionar através de alguns materiais e não precisa de linha de visão direta como um sensor óptico.',
+          'Como funciona com ondas de rádio, e não com luz ou imagens, um módulo de radar não precisa de abertura na caixa: segundo a Hi-Link, o LD2410C pode funcionar escondido em uma caixa sem furos, desde que ela deixe passar o sinal de 24 GHz e não contenha metal.',
           'Alguns sensores de radar informam distância e informações de zona além de um simples estado ocupado/desocupado, permitindo que automações reajam a onde alguém está no ambiente, não apenas se o ambiente está ocupado — o Aqara FP2, por exemplo, divide um ambiente monitorado em até 30 zonas e pode rastrear até 5 pessoas simultaneamente. A Aqara informa esses números para instalação na parede, em ambientes de até 40 m², com os melhores resultados com no máximo três pessoas.',
         ],
       },
@@ -1403,7 +1403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O LD2410C tem Bluetooth com a senha padrão HiLink: troque-a ou desligue o Bluetooth para que pessoas próximas não alterem as configurações.',
           'Não aponte vários módulos de radar de 24 GHz um para o outro.',
         ],
-        callouts: [{ type: 'warning', text: 'Ambientes úmidos: a Aqara classifica o sensor FP2 como IPX5, mas diz que o adaptador USB-A e a tomada de parede precisam ser à prova d’água. Não abra fontes nem altere a fiação fixa, e siga as normas elétricas locais. Esta é uma informação geral, não uma orientação elétrica; em caso de dúvida, consulte um eletricista qualificado.' }],
+        callouts: [{ type: 'warning', text: 'Ambientes úmidos: a Aqara classifica o sensor FP2 como IPX5, mas diz que o adaptador USB-A e a tomada de parede devem, de preferência, ser à prova d’água. Não abra fontes nem altere a fiação fixa, e siga as normas elétricas locais. Esta é uma informação geral, não uma orientação elétrica; em caso de dúvida, consulte um eletricista qualificado. Um sensor ESP32 montado em casa não tem grau de proteção contra umidade; não o use em banheiros nem áreas molhadas.' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O Aqara FP2 se conecta via Wi-Fi (2,4 GHz) mais Bluetooth, e se conecta ao Home Assistant através da integração local HomeKit Controller — não é preciso um hub Aqara; a Aqara avisa que alguns recursos novos podem exigir uma assinatura Aqara. Montagens DIY baseadas em Hi-Link LD2410/LD2410C/LD2450 rodam em um ESP32 com ESPHome, que é local por design. Verifique o método de integração do produto específico antes de comprar se o controle local for importante para você — nem todo sensor de radar do mercado evita uma dependência de nuvem.',
           'Como a entidade se comporta como um sensor de presença padrão, automações existentes construídas em torno de sensores de movimento muitas vezes podem ser adaptadas para um sensor de radar com mudanças mínimas — substitua a entidade de gatilho, mantenha a lógica da automação.',
           'Combinar radar com outros tipos de sensores (sensores de contato, uma câmera, áudio) via fusão de sensores pode reduzir ainda mais os falsos positivos — veja a fusão de sensores no guia de casa inteligente.',
-          'Opção a bateria: o Aqara FP300 combina PIR e radar mmWave de 60 GHz, funciona com duas pilhas CR2450 (a Aqara informa cerca de 3 anos com Zigbee e cerca de 2 anos com Thread) e aparece por US$ 49,99 na loja da Aqara nos EUA (verificado em 18 de dezembro de 2026), com alcance declarado de até 6 m. Ele é pareado por um coordenador Zigbee ou um border router Thread, em vez de Wi-Fi, o que combina com cômodos sem tomada por perto.',
+          'Opção a bateria: o Aqara FP300 combina PIR e radar mmWave de 60 GHz, funciona com duas pilhas CR2450 (a Aqara informa cerca de 3 anos com Zigbee e cerca de 2 anos com Thread) e aparece por US$ 49,99 na loja da Aqara nos EUA (verificado em 18 de dezembro de 2026), com alcance declarado de até 6 m. Ele é pareado por um coordenador Zigbee, ou via Thread com um controlador Matter compatível com Thread, em vez de Wi-Fi, o que combina com cômodos sem tomada por perto.',
         ],
       },
       cameraFreeSecurity: {
@@ -1423,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Um radar pode disparar um alerta quando um cômodo fica ocupado por mais tempo que o esperado, ou quando surge movimento em um cômodo que deveria estar vazio, sem que nenhuma imagem seja capturada — mas ele informa apenas que há alguém, nunca quem ou o quê.**',
         items: [
-          'Alertas de permanência prolongada são lógica de temporizador sobre um sensor de presença: no Home Assistant, a automação dispara quando a entidade de presença permanece ativa por mais que um tempo definido, por exemplo um banheiro ocupado por 30 minutos. Produtos comerciais para banheiros públicos usam o mesmo padrão com temporizadores ajustáveis, e o divulgam como livre de câmeras; essas alegações de privacidade e precisão vêm dos fabricantes, não de testes independentes.',
+          'Alertas de permanência prolongada são lógica de temporizador sobre um sensor de presença: no Home Assistant, a automação dispara quando a entidade de presença permanece ativa por mais que um tempo definido, por exemplo um banheiro ocupado por 30 minutos.',
           'Para um alerta em um cômodo vazio, ative a automação apenas nos modos ausente ou noturno e notifique quando uma entidade de radar daquele cômodo ou zona ficar ativa. O radar pode confundir animais de estimação ou objetos em movimento com pessoas se você não ajustar zonas e sensibilidade; teste falsos alarmes antes de depender dele como alarme.',
           'Sensores de radar como o Aqara FP2 se conectam ao Home Assistant e ao HomeKit, que podem enviar as notificações. Se um serviço de alarme com monitoramento profissional aceita sensores de presença de terceiros depende do fornecedor, então pergunte antes de comprar.',
           'Dados de presença ainda podem ser dados pessoais quando vinculados a uma pessoa ou usados para monitorar funcionários ou moradores. Na UE, o monitoramento em local de trabalho ou instituição de cuidados pode exigir base legal, informação e participação dos representantes dos trabalhadores mesmo sem câmera; busque orientação jurídica antes de usar fora da sua própria casa.',
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – documentação do componente](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – documentação do componente](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: integração HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Comunidade do Home Assistant: dicas de LD2410 no ESPHome (relato de usuário)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Comunidade do Home Assistant: dicas de LD2410 no ESPHome (relato de usuário)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'تكتشف مستشعرات الحضور بالرادار (mmWave) إشغال الغرفة، بما في ذلك وجود شخص ثابت، دون التقاط أي صورة — أدق من مستشعرات الحركة وأكثر مراعاة للخصوصية من الكاميرا.' },
-      { type: 'plain-terms', content: 'لا يلاحظ مستشعر الحركة العادي سوى ما يتحرك، لذا قد يعتقد أن الغرفة فارغة حتى وأنت جالس بلا حراك تقرأ. يستخدم مستشعر الرادار موجات الراديو بدلًا من الضوء، ويمكنه اكتشاف وجود شخص حتى دون حركة — على غرار كيفية اكتشاف الرادار لسيارة متوقفة — كل ذلك دون التقاط أي صورة للغرفة.' },
+      { type: 'plain-terms', content: 'لا يلاحظ مستشعر الحركة العادي سوى ما يتحرك، لذا قد يعتقد أن الغرفة فارغة حتى وأنت جالس بلا حراك تقرأ. يستخدم مستشعر الرادار موجات الراديو بدلًا من الضوء، ويلتقط حركات دقيقة جدًا مثل التنفس، فيلاحظ شخصًا جالسًا بلا حراك دون التقاط أي صورة للغرفة.' },
     ],
     sections: {
       tldr: {
@@ -1568,7 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**يُصدر مستشعر الرادار موجات راديو منخفضة الطاقة ويقيس انعكاساتها لاكتشاف الحركة وحتى الحركات الدقيقة مثل التنفس، وهذا ما يتيح له تسجيل الشخص الثابت كـ"حاضر" بدلًا من اعتباره غير موجود بعد مهلة زمنية.**',
         items: [
           'يختلف هذا اختلافًا جوهريًا عن مستشعر الحركة بالأشعة تحت الحمراء السلبي (PIR)، الذي يكتشف فقط التغيرات في البصمة الحرارية الناتجة عن الحركة، ولا يستطيع التمييز بين شخص ثابت موجود وغرفة فارغة.',
-          'نظرًا لأنه يعمل عبر انعكاس الراديو بدلًا من الضوء أو التقاط الصور، يمكن لمستشعر الرادار أيضًا العمل عبر بعض المواد ولا يحتاج إلى خط رؤية مباشر كما هو الحال مع المستشعر البصري.',
+          'ولأنه يعمل بموجات الراديو لا بالضوء أو الصور، لا تحتاج وحدة الرادار إلى فتحة في غلافها: تقول Hi-Link إن LD2410C يمكن أن يعمل مخفيًا داخل غلاف بلا ثقوب، ما دام الغلاف يمرر إشارة 24 GHz ولا يحتوي على معدن.',
           'تُبلغ بعض مستشعرات الرادار عن معلومات المسافة والمنطقة بالإضافة إلى حالة بسيطة مشغول/غير مشغول، مما يتيح للأتمتة الاستجابة لمكان وجود الشخص داخل الغرفة، وليس فقط ما إذا كانت الغرفة مشغولة — فمثلًا يقسّم Aqara FP2 الغرفة المراقَبة إلى ما يصل إلى 30 منطقة، ويمكنه تتبع ما يصل إلى 5 أشخاص في آنٍ واحد. وتذكر Aqara هذه الأرقام للتركيب على الجدار، في غرف لا تتجاوز 40 م²، مع أفضل النتائج لثلاثة أشخاص على الأكثر.',
         ],
       },
@@ -1597,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'يشمل دليل LD2410C الأشخاص المتحركين والواقفين والجالسين والمستلقين. ويذكر جدول مواصفاته مدى قابلًا للضبط بين 0.75 و6 م، بينما تقول مقدمته إنه يصل إلى 5 م.',
-          'LD2450 وحدة لتتبع الأهداف المتحركة: تبلّغ عن موقع وسرعة ما يصل إلى ثلاثة أهداف ضمن 6 م. وهي مبنية على الحركة، لذا ليست الخيار الأول الأكثر أمانًا لشخص ساكن تمامًا.',
+          'LD2450 وحدة لتتبع الأهداف المتحركة: تبلّغ عن موقع وسرعة ما يصل إلى ثلاثة أهداف ضمن 6 م. وهي مبنية على الحركة، لذا ليست الخيار الأول الأضمن لشخص ساكن تمامًا.',
           'الرخيص لا يعني منخفض الاستهلاك: بمتوسط 79 mA و120 mA عند 5 V تناسب الوحدتان مقبس USB أو محول التيار، ويطلب الدليلان مصدرًا يزيد على 200 mA. للتشغيل بالبطارية انظر إلى مستشعر جاهز مثل FP300.',
           'يوفر ESPHome مكوّنًا مدمجًا لكليهما: مكوّن LD2410 يعرض الحضور المتحرك والساكن والمسافة وحساسية كل بوابة، ومكوّن LD2450 يعرض مواقع الأهداف ومناطق قابلة للإعداد.',
         ],
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يحتوي LD2410C على بلوتوث بكلمة المرور الافتراضية HiLink: غيّرها أو أوقف البلوتوث حتى لا يتمكن من حولك من تغيير الإعدادات.',
           'لا توجّه عدة وحدات رادار 24 GHz بعضها نحو بعض.',
         ],
-        callouts: [{ type: 'warning', text: 'الغرف الرطبة: تصنّف Aqara مستشعر FP2 بدرجة IPX5 لكنها تنص على أن محول الطاقة USB-A ومأخذ الجدار يجب أن يكونا مقاومين للماء. لا تفتح محولات التيار ولا تغيّر التمديدات الثابتة، واتبع القواعد الكهربائية المحلية. هذه معلومات عامة وليست استشارة كهربائية؛ استشر كهربائيًا مؤهلًا عند الشك.' }],
+        callouts: [{ type: 'warning', text: 'الغرف الرطبة: تصنّف Aqara مستشعر FP2 بدرجة IPX5 لكنها تنص على أن محول الطاقة USB-A ومأخذ الجدار ينبغي أن يكونا مقاومين للماء. لا تفتح محولات التيار ولا تغيّر التمديدات الثابتة، واتبع القواعد الكهربائية المحلية. هذه معلومات عامة وليست استشارة كهربائية؛ استشر كهربائيًا مؤهلًا عند الشك. لا يملك مستشعر ESP32 المصنوع ذاتيًا تصنيف حماية من الرطوبة، فلا تستخدمه في الحمامات أو الأماكن المبتلة.' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -1626,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يتصل Aqara FP2 عبر واي فاي (2.4 جيجاهرتز) بالإضافة إلى بلوتوث، ويقترن بـ Home Assistant من خلال تكامل HomeKit Controller المحلي — ولا يلزم محور Aqara؛ وتنبّه Aqara إلى أن بعض الميزات الأحدث قد تتطلب اشتراك Aqara. تعمل مشاريع التركيب الذاتي المعتمدة على Hi-Link LD2410/LD2410C/LD2450 على لوحة ESP32 باستخدام ESPHome، وهو محلي بطبيعته. تحقق من طريقة تكامل المنتج المحدد قبل الشراء إذا كان التحكم المحلي مهمًا بالنسبة لك — فليست كل مستشعرات الرادار في السوق تتجنب الاعتماد على السحابة.',
           'نظرًا لأن الكيان يتصرف مثل مستشعر حضور قياسي، يمكن غالبًا تكييف الأتمتة الحالية المبنية حول مستشعرات الحركة لتعمل مع مستشعر الرادار بتغييرات طفيفة — استبدل كيان التفعيل، واحتفظ بمنطق الأتمتة.',
           'يمكن أن يؤدي الجمع بين الرادار وأنواع مستشعرات أخرى (مستشعرات التلامس، كاميرا، الصوت) عبر دمج المستشعرات إلى تقليل الإيجابيات الكاذبة أكثر — راجع دمج المستشعرات في دليل المنزل الذكي.',
-          'خيار يعمل بالبطارية: يجمع Aqara FP300 بين PIR ورادار mmWave بتردد 60 GHz، ويعمل ببطاريتي CR2450 (تذكر Aqara نحو 3 سنوات مع Zigbee ونحو سنتين مع Thread)، وسعره المعلن في متجر Aqara الأمريكي 49.99 دولارًا (تم التحقق في 18 ديسمبر 2026)، بمدى معلن يصل إلى 6 م. يُقرن عبر منسّق Zigbee أو موجّه حدودي Thread بدل Wi-Fi، وهذا يناسب الغرف التي لا يوجد بقربها مأخذ كهرباء.',
+          'خيار يعمل بالبطارية: يجمع Aqara FP300 بين PIR ورادار mmWave بتردد 60 GHz، ويعمل ببطاريتي CR2450 (تذكر Aqara نحو 3 سنوات مع Zigbee ونحو سنتين مع Thread)، وسعره المعلن في متجر Aqara الأمريكي 49.99 دولارًا (تم التحقق في 18 ديسمبر 2026)، بمدى معلن يصل إلى 6 م. يُقرن عبر منسّق Zigbee، أو عبر Thread مع وحدة تحكم Matter تدعم Thread، بدل Wi-Fi، وهذا يناسب الغرف التي لا يوجد بقربها مأخذ كهرباء.',
         ],
       },
       cameraFreeSecurity: {
@@ -1635,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**يمكن للرادار إطلاق تنبيه عندما تبقى غرفة مشغولة أطول من المتوقع، أو عندما تظهر حركة في غرفة يُفترض أن تكون فارغة، دون التقاط أي صورة — لكنه يخبرك بوجود شخص فقط، ولا يخبرك من هو أو ما هو.**',
         items: [
-          'تنبيهات البقاء المطوّل هي منطق مؤقّت فوق حساس تواجد: في Home Assistant تُشغَّل الأتمتة عندما يبقى كيان التواجد قيد التشغيل أطول من مدة محددة، مثل حمّام مشغول لمدة 30 دقيقة. وتستخدم منتجات دورات المياه التجارية النمط نفسه بمؤقّتات قابلة للضبط، وتسوّقه على أنه بلا كاميرا؛ ومزاعم الخصوصية والدقة هذه صادرة عن المصنّعين وليست من اختبارات مستقلة.',
+          'تنبيهات البقاء المطوّل هي منطق مؤقّت فوق حساس تواجد: في Home Assistant تُشغَّل الأتمتة عندما يبقى كيان التواجد قيد التشغيل أطول من مدة محددة، مثل حمّام مشغول لمدة 30 دقيقة.',
           'لتنبيه غرفة فارغة، فعّل الأتمتة فقط في وضع الغياب أو الليل وأرسل إشعارًا عندما يتحول كيان الرادار في تلك الغرفة أو المنطقة إلى التشغيل. قد يخلط الرادار بين الحيوانات الأليفة أو الأجسام المتحركة والأشخاص ما لم تضبط المناطق والحساسية، لذا اختبر الإنذارات الكاذبة قبل الاعتماد عليه كجهاز إنذار.',
           'تتصل حساسات الرادار مثل Aqara FP2 مع Home Assistant وHomeKit اللذين يمكنهما إرسال الإشعارات. أما قبول خدمة إنذار بمراقبة احترافية لحساسات تواجد من جهات خارجية فيعتمد على المزوّد، لذا اسأل قبل الشراء.',
           'قد تبقى بيانات التواجد بيانات شخصية عندما تُربط بشخص أو تُستخدم لمراقبة الموظفين أو المقيمين. في الاتحاد الأوروبي قد تتطلب المراقبة في مكان العمل أو دور الرعاية أساسًا قانونيًا وإخطارًا ومشاركة ممثلي العاملين حتى دون كاميرا؛ احصل على استشارة قانونية قبل استخدامها خارج منزلك.',
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – توثيق المكوّن](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – توثيق المكوّن](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: تكامل HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[مجتمع Home Assistant: نصائح LD2410 ESPHome (تقرير مستخدم)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[مجتمع Home Assistant: نصائح LD2410 ESPHome (تقرير مستخدم)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: '레이더(mmWave) 존재 센서는 가만히 앉아 있는 사람을 포함해 방의 재실 여부를 이미지 촬영 없이 감지합니다 — 동작 센서보다 정확하고 카메라보다 프라이버시 친화적입니다.' },
-      { type: 'plain-terms', content: '일반 동작 센서는 움직이는 것만 감지하기 때문에, 당신이 가만히 앉아 책을 읽고 있어도 방이 비어 있다고 판단할 수 있습니다. 레이더 센서는 빛 대신 전파를 사용하며, 움직임이 없어도 사람이 있다는 것을 감지할 수 있습니다 — 레이더가 정지한 자동차를 감지하는 것과 비슷한 원리입니다 — 그리고 이 모든 과정에서 방의 사진을 전혀 찍지 않습니다.' },
+      { type: 'plain-terms', content: '일반 동작 센서는 움직이는 것만 감지하기 때문에, 당신이 가만히 앉아 책을 읽고 있어도 방이 비어 있다고 판단할 수 있습니다. 레이더 센서는 빛 대신 전파를 사용하며 호흡 같은 아주 작은 움직임까지 포착하므로, 가만히 앉아 있는 사람도 알아챌 수 있습니다. 방의 사진은 전혀 찍지 않습니다.' },
     ],
     sections: {
       tldr: {
@@ -1780,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**레이더 센서는 저출력 전파를 방출하고 반사파를 측정해 동작과 호흡 같은 미세한 움직임까지 감지하며, 이를 통해 가만히 있는 사람을 시간 초과로 처리하는 대신 "재실 중"으로 등록할 수 있습니다.**',
         items: [
           '이는 동작으로 인한 열 신호 변화만 감지할 수 있고 가만히 있는 재실자와 빈 방을 구분할 수 없는 수동 적외선(PIR) 동작 센서와는 근본적으로 다릅니다.',
-          '빛이나 이미지 촬영이 아닌 전파 반사를 통해 작동하기 때문에, 레이더 센서는 일부 재질을 통과해서도 작동할 수 있으며 광학 센서처럼 직접적인 시야가 필요하지 않습니다.',
+          '빛이나 이미지가 아니라 전파로 작동하므로 레이더 모듈은 케이스에 구멍을 낼 필요가 없습니다. Hi-Link에 따르면 LD2410C는 24GHz 신호를 통과시키고 금속이 없는 케이스라면 구멍 없는 케이스 안에 숨겨도 작동합니다.',
           '일부 레이더 센서는 단순한 재실/공실 상태 외에도 거리와 구역 정보를 보고하여, 자동화가 방이 재실 중인지 여부뿐 아니라 사람이 방 안 어디에 있는지에도 반응할 수 있게 합니다 — 예를 들어 Aqara FP2는 감시 대상 방을 최대 30개 구역으로 나누고 최대 5명을 동시에 추적할 수 있습니다. Aqara는 이 수치가 벽 설치, 40m² 이하의 방 기준이며 3명 이하일 때 결과가 가장 좋다고 설명합니다.',
         ],
       },
@@ -1809,7 +1809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'LD2410C 설명서는 움직이거나 서 있거나 앉아 있거나 누워 있는 사람을 다룹니다. 사양표에는 조절 범위가 0.75~6m로 나오지만 도입부에는 최대 5m라고 되어 있습니다.',
-          'LD2450은 움직이는 대상을 추적하는 모듈로, 6m 안의 대상 최대 3개의 위치와 속도를 보고합니다. 움직임을 중심으로 설계되었기 때문에 완전히 가만히 있는 사람에게는 더 안전한 첫 선택이 아닙니다.',
+          'LD2450은 움직이는 대상을 추적하는 모듈로, 6m 안의 대상 최대 3개의 위치와 속도를 보고합니다. 움직임을 중심으로 설계되었기 때문에 완전히 가만히 있는 사람에게는 더 확실한 첫 선택은 아닙니다.',
           '저렴하다고 저전력은 아닙니다. 5V에서 평균 79mA와 120mA이므로 두 모듈 모두 USB나 어댑터 전원에 적합하며, 설명서는 200mA가 넘는 전원을 요구합니다. 배터리로 쓰려면 FP300 같은 완제품 배터리 센서를 살펴보세요.',
           'ESPHome에는 두 모듈용 구성 요소가 모두 내장되어 있습니다. LD2410용은 움직임과 정지 재실, 거리, 게이트별 감도를 제공하고, LD2450용은 대상 위치와 설정 가능한 구역을 제공합니다.',
         ],
@@ -1827,7 +1827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LD2410C에는 기본 비밀번호가 HiLink인 블루투스가 있습니다. 주변 사람이 설정을 바꾸지 못하도록 비밀번호를 바꾸거나 블루투스를 끄세요.',
           '24GHz 레이더 모듈 여러 개를 서로 마주 보게 두지 마세요.',
         ],
-        callouts: [{ type: 'warning', text: '습한 공간: Aqara는 FP2 센서를 IPX5 등급이라고 하지만 USB-A 전원 어댑터와 벽면 콘센트는 방수여야 한다고 안내합니다. 전원 어댑터를 분해하거나 고정 배선을 변경하지 말고 현지 전기 규정을 따르세요. 이는 일반 정보이며 전기 자문이 아닙니다. 확실하지 않으면 자격을 갖춘 전기 기술자에게 문의하세요.' }],
+        callouts: [{ type: 'warning', text: '습한 공간: Aqara는 FP2 센서를 IPX5 등급이라고 하지만 USB-A 전원 어댑터와 벽면 콘센트는 방수인 것이 좋다고 안내합니다. 전원 어댑터를 분해하거나 고정 배선을 변경하지 말고 현지 전기 규정을 따르세요. 이는 일반 정보이며 전기 자문이 아닙니다. 확실하지 않으면 자격을 갖춘 전기 기술자에게 문의하세요. 직접 만든 ESP32 센서는 방수·방습 등급이 없으므로 욕실 등 물기 있는 곳에서는 사용하지 마세요.' }],
       },
       haIntegration: {
         id: 'ha-integration',
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aqara FP2는 Wi-Fi(2.4GHz)와 블루투스로 연결되며, 로컬 HomeKit Controller 연동을 통해 Home Assistant와 페어링됩니다 — Aqara 허브는 필요하지 않습니다. 다만 Aqara는 일부 최신 기능에 Aqara 구독이 필요할 수 있다고 안내합니다. Hi-Link LD2410/LD2410C/LD2450 기반 DIY 빌드는 본질적으로 로컬인 ESPHome을 사용해 ESP32에서 구동됩니다. 로컬 제어가 중요하다면 구매 전 해당 제품의 구체적인 연동 방식을 확인하세요 — 시장의 모든 레이더 센서가 클라우드 의존성을 피하는 것은 아닙니다.',
           '이 엔티티는 표준 존재 센서처럼 동작하므로, 동작 센서를 중심으로 구축된 기존 자동화는 대개 최소한의 변경만으로 레이더 센서에 맞게 조정할 수 있습니다 — 트리거 엔티티만 교체하고 자동화 로직은 그대로 유지하세요.',
           '센서 퓨전을 통해 레이더를 다른 유형의 센서(접촉 센서, 카메라, 오디오)와 결합하면 오탐을 더 줄일 수 있습니다 — 스마트홈 가이드의 센서 퓨전 부분을 참고하세요.',
-          '배터리 옵션: Aqara FP300은 PIR과 60GHz mmWave 레이더를 결합하고 CR2450 배터리 2개로 작동합니다(Aqara 발표 기준 Zigbee에서 약 3년, Thread에서 약 2년). Aqara 미국 스토어 표시가는 49.99달러(2026년 12월 18일 확인), 공칭 감지 거리는 최대 6m입니다. Wi-Fi 대신 Zigbee 코디네이터 또는 Thread 보더 라우터로 페어링하므로 근처에 콘센트가 없는 방에 적합합니다.',
+          '배터리 옵션: Aqara FP300은 PIR과 60GHz mmWave 레이더를 결합하고 CR2450 배터리 2개로 작동합니다(Aqara 발표 기준 Zigbee에서 약 3년, Thread에서 약 2년). Aqara 미국 스토어 표시가는 49.99달러(2026년 12월 18일 확인), 공칭 감지 거리는 최대 6m입니다. Wi-Fi 대신 Zigbee 코디네이터로, 또는 Thread를 지원하는 Matter 컨트롤러를 통해 Thread로 페어링하므로 근처에 콘센트가 없는 방에 적합합니다.',
         ],
       },
       cameraFreeSecurity: {
@@ -1847,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**레이더는 방이 예상보다 오래 사용 중이거나 비어 있어야 할 방에서 움직임이 나타나면 이미지를 전혀 촬영하지 않고도 알림을 보낼 수 있습니다. 다만 "누군가 있다"는 사실만 알려줄 뿐, 누구인지 무엇인지는 알려주지 않습니다.**',
         items: [
-          '장시간 체류 알림은 재실 센서 위에 타이머 로직을 얹은 것입니다. Home Assistant에서는 재실 엔티티가 정해진 시간(예: 욕실 30분 사용 중) 이상 켜져 있을 때 자동화가 동작합니다. 상업용 화장실 제품도 조절 가능한 타이머로 같은 방식을 쓰며 카메라가 없다고 홍보합니다. 다만 개인정보 보호와 정확도에 관한 주장은 제조사 측 설명이며 독립 검증이 아닙니다.',
+          '장시간 체류 알림은 재실 센서 위에 타이머 로직을 얹은 것입니다. Home Assistant에서는 재실 엔티티가 정해진 시간(예: 욕실 30분 사용 중) 이상 켜져 있을 때 자동화가 동작합니다.',
           '빈 방 알림은 외출 또는 야간 모드에서만 자동화를 활성화하고, 해당 방이나 구역의 레이더 엔티티가 켜지면 알림을 보내도록 설정하세요. 구역과 감도를 조정하지 않으면 레이더가 반려동물이나 움직이는 물체를 사람으로 오인할 수 있으므로, 경보로 의존하기 전에 오경보를 테스트하세요.',
           'Aqara FP2 같은 레이더 센서는 Home Assistant와 HomeKit에 연결되며, 이 플랫폼이 알림을 보낼 수 있습니다. 전문 관제 경보 서비스가 서드파티 재실 센서를 받아주는지는 업체에 따라 다르므로 구매 전에 문의하세요.',
           '재실 데이터도 특정인과 연결되거나 직원·거주자 감시에 쓰이면 개인정보가 될 수 있습니다. EU에서는 카메라가 없어도 직장이나 돌봄 시설의 모니터링에 법적 근거, 고지, 근로자 대표의 참여가 필요할 수 있습니다. 자택 밖에 설치하기 전에 법률 자문을 받으세요.',
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2410 – 구성 요소 문서](https://esphome.io/components/sensor/ld2410/)',
           '[ESPHome: LD2450 – 구성 요소 문서](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device 통합](https://www.home-assistant.io/integrations/homekit_controller/)',
-          '[Home Assistant 커뮤니티: LD2410 ESPHome 팁 (사용자 보고)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[Home Assistant 커뮤니티: LD2410 ESPHome 팁 (사용자 보고)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
