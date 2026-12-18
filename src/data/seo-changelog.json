@@ -111253,5 +111253,30 @@
       "period": "28d to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "7b135217-5697-429e-b95c-e68ccb4a4d75",
+    "slug": "/power-local-llm/local-pdf-parsers-compared",
+    "date": "2026-12-18T18:23:56.943Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Compare ${PP_TOTAL} local PDF parsers and tools side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
+        "new": "Compare ${PP_TOTAL} local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs."
+      }
+    ],
+    "reason": "description over budget",
+    "queries": [
+      "open source document parsers",
+      "pdf parser local"
+    ],
+    "baseline": {
+      "position": 19.67,
+      "impressions": 1277,
+      "clicks": 5,
+      "ctr": 0.003915426781519186,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
