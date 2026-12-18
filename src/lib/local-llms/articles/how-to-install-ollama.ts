@@ -160,6 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           codeBlock: '# Check service status\nsystemctl status ollama\n\n# Start / stop / restart\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# View logs\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-en.webp',
+          imageAlt: 'Four steps to run Ollama as a systemd service on Linux: install, status, control, logs',
           imageCaption: 'Four-step flow for running Ollama as a systemd service on Linux: install with `curl -fsSL https://ollama.com/install.sh | sh`, check status with `systemctl status ollama`, control it with `start`/`stop`/`restart`, and tail logs with `journalctl -u ollama -f`.',
         },
         installLinuxManual: {
@@ -258,6 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'troubleshooting',
           title: 'Troubleshooting Common Ollama Installation Issues',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-en.webp',
+          imageAlt: 'Table of five common Ollama installation errors and the fix command for each',
           imageCaption: 'Reference table of 5 common Ollama installation errors -- service not running, stalled 2-47 GB downloads, out-of-memory errors, undetected GPUs, and prompts truncated at 4096 tokens -- each mapped to its fix command.',
           faqs: [
             { q: 'Ollama says "could not connect to ollama app, is it running?"', a: 'Ollama is not running as a background service. On macOS: open the Ollama app from Applications. On Linux: run `systemctl start ollama` or `ollama serve` in a terminal. On Windows: launch Ollama from the Start menu.' },
@@ -500,6 +502,7 @@ schema: {
           codeBlock: '# Check service status\nsystemctl status ollama\n\n# Start / stop / restart\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# View logs\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-es.webp',
+          imageAlt: 'Cuatro pasos para usar Ollama como servicio systemd en Linux: instalar, estado, control y registros',
           imageCaption: 'Flujo de cuatro pasos para ejecutar Ollama como servicio systemd en Linux: instalar con `curl -fsSL https://ollama.com/install.sh | sh`, verificar el estado con `systemctl status ollama`, controlarlo con `start`/`stop`/`restart`, y seguir los logs con `journalctl -u ollama -f`.',
         },
         installLinuxManual: {
@@ -599,6 +602,7 @@ schema: {
           id: 'troubleshooting',
           title: 'Solución de problemas comunes de instalación de Ollama',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-es.webp',
+          imageAlt: 'Tabla de cinco errores comunes al instalar Ollama y el comando que corrige cada uno',
           imageCaption: 'Tabla de referencia de 5 errores comunes al instalar Ollama -- servicio inactivo, descargas de 2-47 GB detenidas, errores de memoria insuficiente, GPUs no detectadas y prompts truncados a 4096 tokens -- cada uno con su comando de solución.',
           faqs: [
             { q: 'Ollama dice "could not connect to ollama app, is it running?"', a: 'Ollama no se está ejecutando como servicio en segundo plano. En macOS: abre la app de Ollama desde Aplicaciones. En Linux: ejecuta `systemctl start ollama` o `ollama serve` en un terminal. En Windows: abre Ollama desde el menú Inicio.' },
@@ -848,6 +852,7 @@ schema: {
           codeBlock: '# Check service status\nsystemctl status ollama\n\n# Start / stop / restart\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# View logs\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-ar.webp',
+          imageAlt: 'أربع خطوات لتشغيل Ollama كخدمة systemd على Linux: التثبيت والحالة والتحكم والسجلات',
           imageCaption: 'مخطط من أربع خطوات لتشغيل Ollama كخدمة systemd على Linux: التثبيت باستخدام `curl -fsSL https://ollama.com/install.sh | sh`، التحقق من الحالة باستخدام `systemctl status ollama`، التحكم بها عبر `start`/`stop`/`restart`، ومتابعة السجلات باستخدام `journalctl -u ollama -f`.',
         },
         installLinuxManual: {
@@ -947,6 +952,7 @@ schema: {
           id: 'troubleshooting',
           title: 'حل مشكلات تثبيت Ollama الشائعة',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-ar.webp',
+          imageAlt: 'جدول بخمسة أخطاء شائعة عند تثبيت Ollama وأمر الإصلاح لكل منها',
           imageCaption: 'جدول مرجعي لـ 5 أخطاء شائعة عند تثبيت Ollama -- خدمة غير نشطة، توقف تنزيلات 2-47 جيجابايت، أخطاء نفاد الذاكرة، عدم اكتشاف GPU، واقتطاع الطلبات عند 4096 رمزاً -- مع أمر الحل لكل منها.',
           faqs: [
             { q: 'يقول Ollama "could not connect to ollama app, is it running?"', a: 'لا يعمل Ollama كخدمة في الخلفية. على macOS: افتح تطبيق Ollama من التطبيقات. على Linux: شغّل `systemctl start ollama` أو `ollama serve` في طرفية. على Windows: افتح Ollama من قائمة ابدأ.' },
@@ -1194,6 +1200,7 @@ schema: {
           codeBlock: '# Verificar status do serviço\nsystemctl status ollama\n\n# Iniciar / parar / reiniciar\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# Ver logs\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-pt.webp',
+          imageAlt: 'Quatro passos para usar o Ollama como serviço systemd no Linux: instalar, status, controle e logs',
           imageCaption: 'Fluxo de quatro etapas para executar o Ollama como serviço systemd no Linux: instalar com `curl -fsSL https://ollama.com/install.sh | sh`, verificar o status com `systemctl status ollama`, controlar com `start`/`stop`/`restart` e acompanhar os logs com `journalctl -u ollama -f`.',
         },
         installLinuxManual: {
@@ -1293,6 +1300,7 @@ schema: {
           id: 'troubleshooting',
           title: 'Solução de problemas comuns na instalação do Ollama',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-pt.webp',
+          imageAlt: 'Tabela com cinco erros comuns de instalação do Ollama e o comando que corrige cada um',
           imageCaption: 'Tabela de referência com 5 erros comuns na instalação do Ollama -- serviço parado, downloads de 2-47 GB travados, erros de memória insuficiente, GPUs não detectadas e prompts truncados em 4096 tokens -- cada um com o comando de solução.',
           faqs: [
             {
@@ -1566,6 +1574,7 @@ schema: {
           codeBlock: '# Dienststatus überprüfen\nsystemctl status ollama\n\n# Starten / Stoppen / Neustarten\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# Protokolle anzeigen\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-de.webp',
+          imageAlt: 'Vier Schritte für Ollama als systemd-Dienst unter Linux: Installation, Status, Steuerung, Logs',
           imageCaption: 'Vierstufiger Ablauf, um Ollama als systemd-Dienst unter Linux auszuführen: Installation mit `curl -fsSL https://ollama.com/install.sh | sh`, Statusprüfung mit `systemctl status ollama`, Steuerung über `start`/`stop`/`restart`, und Log-Verfolgung mit `journalctl -u ollama -f`.',
         },
         installLinuxManual: {
@@ -1666,6 +1675,7 @@ schema: {
           id: 'troubleshooting',
           title: 'Wie behebe ich häufige Probleme bei der Installation von Ollama?',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-de.webp',
+          imageAlt: 'Tabelle mit fünf häufigen Fehlern bei der Ollama-Installation und dem jeweiligen Befehl',
           imageCaption: 'Referenztabelle mit 5 häufigen Ollama-Installationsfehlern -- Dienst läuft nicht, gestoppte 2-47 GB Downloads, Speicherfehler, nicht erkannte GPUs und bei 4096 Tokens abgeschnittene Prompts -- jeweils mit passendem Fix-Befehl.',
           faqs: [
             {
@@ -2007,6 +2017,7 @@ schema: {
           codeBlock: '# Vérifier l\'état du service\nsystemctl status ollama\n\n# Démarrer / Arrêter / Redémarrer\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# Afficher les journaux\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-fr.webp',
+          imageAlt: 'Quatre étapes pour lancer Ollama en service systemd sous Linux : installation, état, contrôle, journaux',
           imageCaption: 'Flux en quatre étapes pour exécuter Ollama comme service systemd sur Linux : installer avec `curl -fsSL https://ollama.com/install.sh | sh`, vérifier le statut avec `systemctl status ollama`, le contrôler avec `start`/`stop`/`restart`, et suivre les logs avec `journalctl -u ollama -f`.',
         },
         installLinuxManual: {
@@ -2107,6 +2118,7 @@ schema: {
           id: 'troubleshooting',
           title: 'Comment résoudre les problèmes courants d\'installation d\'Ollama ?',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-fr.webp',
+          imageAlt: 'Tableau de cinq erreurs courantes d\'installation d\'Ollama et la commande qui corrige chacune',
           imageCaption: 'Tableau de référence de 5 erreurs courantes d\'installation d\'Ollama -- service inactif, téléchargements de 2-47 Go bloqués, erreurs de mémoire insuffisante, GPU non détectés et prompts tronqués à 4096 tokens -- chacune avec sa commande de correction.',
           faqs: [
             {
@@ -2418,6 +2430,7 @@ schema: {
           codeBlock: '# サービス ステータスを確認\nsystemctl status ollama\n\n# 開始 / 停止 / 再起動\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# ログを表示\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-ja.webp',
+          imageAlt: 'LinuxでOllamaをsystemdサービスとして使う4ステップ：導入、状態確認、操作、ログ',
           imageCaption: 'Linux で Ollama を systemd サービスとして実行する4ステップ: `curl -fsSL https://ollama.com/install.sh | sh` でインストール、`systemctl status ollama` でステータス確認、`start`/`stop`/`restart` で制御、`journalctl -u ollama -f` でログを追跡します。',
         },
         installLinuxManual: {
@@ -2518,6 +2531,7 @@ schema: {
           id: 'troubleshooting',
           title: 'Ollama インストール時の一般的な問題をトラブルシューティングするにはどうすればよいですか？',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-ja.webp',
+          imageAlt: 'Ollamaのインストールでよくある5つのエラーと修正コマンドの表',
           imageCaption: 'Ollama インストールでよくある5つのエラーのリファレンステーブル -- サービス未起動、2〜47GBのダウンロード停止、メモリ不足エラー、GPU未検出、4096トークンでのプロンプト切り捨て -- それぞれに対応する修正コマンド付き。',
           faqs: [
             {
@@ -2859,6 +2873,7 @@ schema: {
           codeBlock: '# 检查服务状态\nsystemctl status ollama\n\n# 启动 / 停止 / 重启\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# 查看日志\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-zh.webp',
+          imageAlt: '在Linux上将Ollama作为systemd服务运行的四个步骤：安装、状态、控制、日志',
           imageCaption: '在 Linux 上将 Ollama 作为 systemd 服务运行的四步流程：使用 `curl -fsSL https://ollama.com/install.sh | sh` 安装，用 `systemctl status ollama` 检查状态，通过 `start`/`stop`/`restart` 控制，并用 `journalctl -u ollama -f` 查看实时日志。',
         },
         installLinuxManual: {
@@ -2959,6 +2974,7 @@ schema: {
           id: 'troubleshooting',
           title: '如何解决 Ollama 安装中的常见问题？',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-zh.webp',
+          imageAlt: 'Ollama安装中五个常见错误及其修复命令对照表',
           imageCaption: '5 个常见 Ollama 安装错误参考表 -- 服务未运行、2-47GB 下载停滞、内存不足错误、GPU 未检测到、提示词在 4096 tokens 处被截断 -- 每项均附带修复命令。',
           faqs: [
             {
@@ -3291,6 +3307,7 @@ schema: {
           codeBlock: '# Check service status\nsystemctl status ollama\n\n# Start / stop / restart\nsystemctl start ollama\nsystemctl stop ollama\nsystemctl restart ollama\n\n# View logs\njournalctl -u ollama -f',
           codeLanguage: 'bash',
           image: '/images/how-to-install-ollama-linux-systemd-flow-hero-ko.webp',
+          imageAlt: 'Linux에서 Ollama를 systemd 서비스로 쓰는 4단계: 설치, 상태, 제어, 로그',
           imageCaption: 'Linux에서 Ollama를 systemd 서비스로 실행하는 4단계 흐름: `curl -fsSL https://ollama.com/install.sh | sh`로 설치, `systemctl status ollama`로 상태 확인, `start`/`stop`/`restart`로 제어, `journalctl -u ollama -f`로 로그 실시간 확인.',
         },
         installLinuxManual: {
@@ -3390,6 +3407,7 @@ schema: {
           id: 'troubleshooting',
           title: '일반적인 Ollama 설치 문제 해결',
           image: '/images/how-to-install-ollama-troubleshooting-table-hero-ko.webp',
+          imageAlt: 'Ollama 설치 시 흔한 오류 5가지와 수정 명령어 표',
           imageCaption: 'Ollama 설치 시 흔한 5가지 오류 참조표 -- 서비스 미실행, 2-47GB 다운로드 멈춤, 메모리 부족 오류, GPU 미감지, 4096 토큰에서 프롬프트 잘림 -- 각각의 해결 명령 포함.',
           faqs: [
             { q: 'Ollama에서 "could not connect to ollama app, is it running?"이라고 표시됩니다', a: 'Ollama가 백그라운드 서비스로 실행되고 있지 않습니다. macOS에서는 응용 프로그램에서 Ollama 앱을 여십시오. Linux에서는 `systemctl start ollama` 또는 터미널에서 `ollama serve`를 실행하십시오. Windows에서는 시작 메뉴에서 Ollama를 실행하십시오.' },
